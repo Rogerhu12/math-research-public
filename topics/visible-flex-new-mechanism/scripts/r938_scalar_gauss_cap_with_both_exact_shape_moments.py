@@ -3,8 +3,9 @@
 
 The .105 anisotropic ring is REPLACED by a straight cylinder of the same
 length. Its true terminal oval is W(u) at z=.1155, with inward T=e_z.
-The previous signed negative layer is kept with the ACTUALLY frozen source
-triple. Actual helical cone fields can be used unchanged because this ring
+The new .135 saddle and longer beta(5,3) positive tail have two exact
+radial moments, global initial reach .235, D<2.35 and pass every positive
+waist-window test on the full tail even at B=1/.235. Actual helical cone fields can be used unchanged because this ring
 replacement leaves the whole material inner cap identical. A slower pole
 clock uses min(t,.125) by default. No stored pole or cone is re-shot.
 The trace lift eliminates both Codazzi moments at every represented Fourier
@@ -22,8 +23,7 @@ import r938_signed_curvature_cone_budget_and_full_cap_fit as saddle
 
 he=saddle.he
 base=saddle.base
-SIGNED_SHA='a9368f8464bc80a76e2161ea10cc08482601989e643d1bed6ca6e575d2f5505f'
-B=1/.231
+B=1/.235
 TRAIN=(.25,.5,.75,1.)
 
 
@@ -54,15 +54,110 @@ def bump(x):
     z=np.clip(x,0,1); return 64*(z*(1-z))**3
 
 
+
+class LongSaddle:
+    """A new fixed metric. Its signed layer, polynomial tail and arclength
+    are actual source geometry; the signed three-parameter tuning is absent."""
+    def __init__(self,p):
+        self.old=p; self.lo=p.outer
+        self.pc=float(p.p(p.outer)); self.a=float(p.p(p.outer,1))
+        self.h=.135; self.gain=.04; self.flat=.002
+        self.A=self.a+self.gain; self.ps=self.pc+self.h*(self.a+self.gain/2)
+        self.tail=8*(1-self.ps)/(3*self.A)
+        self.length=self.h+self.tail+self.flat; self.hi=self.lo+self.length
+
+    def constants(self,c):
+        return self.h,self.gain,0.,self.A,self.ps,self.tail
+
+    def values(self,v,c):
+        y=np.asarray(v)-self.lo
+        w=np.clip(y/self.h,0,1); r=np.clip((self.h+self.tail-y)/self.tail,0,1)
+        A=self.A; g=self.gain; S=r**5*(21-35*r+15*r*r)
+        F=r**6*(3.5-5*r+1.875*r*r)
+        p0=self.pc+self.h*(self.a*w+g*(w**3-.5*w**4))
+        q0=self.a+g*w*w*(3-2*w); pp0=6*g*w*(1-w)/self.h
+        active=y<self.h+self.tail
+        get=lambda x,a,b:np.where(y<=self.h,x,np.where(active,a,b))
+        return np.stack((get(p0,1-A*self.tail*F,1.),get(q0,A*S,0.),
+                         get(pp0,-105*A*r**4*(1-r)**2/self.tail,0.)))
+
+    def z(self,v,c,order=24):
+        h,g,b,A,ps,T=self.constants(c); v=np.asarray(v); a,w=saddle.rule(order)
+        z=np.full(v.shape,base.old.H+base.old.D_STRAIGHT+base.old.LENGTH)
+        edges=[self.lo,self.lo+h,self.lo+h+T,self.hi]
+        for lo,hi in zip(edges[:-1],edges[1:]):
+            start=np.clip(v,lo,hi); width=hi-start
+            loc=start[...,None]+width[...,None]*(a+1)/2
+            q=self.values(loc,c)[1]
+            z+=width/2*np.einsum('...j,j->...',np.sqrt(1-q*q),w)
+        return z
+
+
+def reference_certificate():
+    from fractions import Fraction as R
+    # On the waist-to-cone tail both rational envelopes are monotone. Bound
+    # each rectangle by its left radial / right vertical upper coordinates.
+    def bounds(r):
+        S2=R(441,11)*r**11-R(1470,12)*r**12+R(1855,13)*r**13-R(1050,14)*r**14+15*r**15
+        F=r**6*(R(7,2)-5*r+R(15,8)*r*r)
+        return 1-R(759,1000)*F,R(1175,10000)+R(866,1000)*r-R(338,1000)*S2
+    points=[bounds(R(j,256)) for j in range(257)]
+    maxsq=max(points[j][0]**2+points[j+1][1]**2 for j in range(256))
+    if maxsq>=R(47,40)**2: raise ValueError('initial tail ball certificate failed')
+    return dict(exact_rational_rectangles=256,max_squared_upper=float(maxsq),
+          radius_limit=1.175,h=.135,g=.04,flat=.002,tail_range=[.851,.866],
+          weak_all_positive_windows='for B=1/.235, 2*.938*105*.893 < 16*B^2*.851^3; pK/B<1')
+
+
+def weak_window(g,s):
+    # The analytic test uses positive bend time measured from its true flat
+    # edge. The old anisotropic incidences do not enter this new metric.
+    ix=np.flatnonzero((g.t>=g.flat-1e-14)&(g.t<=g.t[-1]-g.metric.h+1e-14))
+    t=g.t[ix]-g.flat; p=g.p[ix]; source=g.K[ix]
+    counts=1024; W=base.old.oval(s,counts); kc=-dot(W[3],W[2]); u=2*np.pi*np.arange(counts)/counts
+    G=cum(cum(p,t)/p**2,t)
+    worst=(-1e6,0.,0.,0.)
+    for center in np.linspace(0,np.pi/2,17):
+        angle=abs(np.angle(np.exp(1j*(u-center))))
+        for w in np.linspace(.20,1.51,18):
+            weights=np.maximum(0,1-angle/w); mean=weights@kc/weights.sum()
+            excess=p*source/(1/.235)-mean-2*(1/.235)*G/w**2
+            j=int(np.argmax(excess)); candidate=(float(excess[j]),float(t[j]),float(center),float(w))
+            if candidate[0]>worst[0]: worst=candidate
+    return dict(B=1/.235,actual_max_necessary_excess=worst[0],at_t_center_width=list(worst[1:]))
+
+
+def position_radial(X,g):
+    # Independent derivatives of the actual saved/integrated Cartesian
+    # positions, including both one-sided stencils at the physical joins.
+    edges=[0.,g.flat,g.t[-1]-g.metric.h,g.t[-1]]; computed={}
+    d1=np.empty_like(X); d2=np.empty_like(X); jump=[0.,0.]
+    for lo,hi in zip(edges[:-1],edges[1:]):
+        ids=np.flatnonzero((g.t>=lo-1e-12)&(g.t<=hi+1e-12))
+        if len(ids)<5: raise ValueError('insufficient radial data at a physical join')
+        for i,k in enumerate(ids):
+            start=min(max(i-2,0),len(ids)-5); selected=ids[start:start+5]
+            dist=g.t[selected]-g.t[k]; scale=np.max(abs(dist))
+            V=np.stack([(dist/scale)**j for j in range(5)])
+            w=np.linalg.solve(V,np.eye(5)[:,[1,2]])
+            increments=X[selected]-X[k]
+            a=np.einsum('j,juc->uc',w[:,0],increments)/scale
+            b=2*np.einsum('j,juc->uc',w[:,1],increments)/scale**2
+            if k in computed:
+                jump[0]=max(jump[0],float(np.max(norm(d1[k]-a))))
+                jump[1]=max(jump[1],float(np.max(norm(d2[k]-b))))
+            d1[k],d2[k]=a,b; computed[k]=True
+    return d1,d2,jump
+
 class Chart:
     def __init__(self,metric,choice,n,r):
         self.metric=metric; self.n=n; self.u=2*np.pi*np.arange(n)/n
         H=metric.length; h,g,c,A,ps,T=metric.constants(choice)
         self.flat=H-h-T
         # Fixed physical knots of the new initial reference are always represented.
-        core=np.linspace(0,H,r)
-        t=np.unique(np.r_[core,self.flat,H-h,H,
-                 H-h+np.linspace(0,h,max(13,r//5))])
+        t=np.concatenate((np.linspace(0,self.flat,5),
+                 np.linspace(self.flat,H-h,max(21,round(r*T/H)))[1:],
+                 np.linspace(H-h,H,max(13,round(r*h/H)))[1:]))
         self.t=t; self.p,self.pv,self.pp=metric.values(metric.hi-t,choice)
         p=self.p; self.pt=-self.pv; self.K=-self.pp/p
         self.sy=np.sqrt(1-self.pv**2)
@@ -278,10 +373,13 @@ def validation(g,d,s,vec):
     # analytically and differentiate only the physical displacement by Fourier.
     disp=xp-d['X'][None]
     U=base.along(disp,1)+d['e'][None]; UU=base.along(disp,2)+d['UU'][None]
-    UT=base.along(vt,1); TT=-n[:,:,None]*normal
+    exactT=vt; formalTT=-n[:,:,None]*normal
+    vt,TT,join=position_radial(xp,g); UT=base.along(vt,1)
     jets=np.stack((xp,U,vt,UU,UT,TT)); metric=np.stack((np.broadcast_to(g.p[:,None],l.shape),
                       np.zeros_like(l),np.ones_like(l)))
     e,k1,k2,area,N=saddle.prior.spatial(jets,metric)
+    frame_g=saddle.prior.spatial(np.stack((xp,U,exactT,UU,base.along(exactT,1),formalTT)),metric)[0]
+    frame_op=(abs(frame_g[0]+frame_g[2])+np.hypot(frame_g[0]-frame_g[2],2*frame_g[1]))/2
     gram=(abs(e[0]+e[2])+np.hypot(e[0]-e[2],2*e[1]))/2
     chords,ids=saddle.prior.ordered_pairs(xp,N)
     cg=d['cone']; r=rot[0]; shift=tr[0]
@@ -291,7 +389,7 @@ def validation(g,d,s,vec):
           curvature_from_prescribed_shape=float(np.max(abs((l+n)/2)+np.hypot((l-n)/2,m))),
           sampled_normal_chord_radius=float(1/np.max(chords)),min_area=float(area.min()))
     trace_err=field[0,:,-1]-cg['shape']
-    strain.update(s=s,gauss=float(np.max(abs(l*n-m*m-g.K[:,None]))),
+    strain.update(s=s,frame_tangent_gram=float(frame_op.max()),independent_radial_jet_discrepancies=[float(np.max(norm(vt-exactT))),float(np.max(norm(TT-formalTT)))],one_sided_radial_join_differences=join,gauss=float(np.max(abs(l*n-m*m-g.K[:,None]))),
           source_cone_frame_gram=cg['frame_gram'],mean_cone_m=float(np.mean(cg['shape'][1])),
           end_three_shape_max=np.max(abs(trace_err),axis=1).tolist(),
           end_X_max=float(np.max(norm(X[0]-(cg['X']@r+shift)))),
@@ -315,17 +413,16 @@ def validation(g,d,s,vec):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--summary',required=True); ap.add_argument('--states-dir',required=True)
-    ap.add_argument('--signed-summary',required=True)
     ap.add_argument('--phase-summary'); ap.add_argument('--stop',type=float,default=.125)
     ap.add_argument('--phase',type=float); ap.add_argument('--sign',type=int,choices=(1,-1),default=1)
     ap.add_argument('--fit-evals',type=int,default=14)
     ap.add_argument('--output',default='r938_circle_moments_gauss.json')
     ap.add_argument('--state-dir',default='r938_circle_moments_states')
     args=ap.parse_args(); start=time.perf_counter_ns()
-    if saddle.digest(args.summary)!=saddle.SOURCE_HASH or saddle.digest(args.signed_summary)!=SIGNED_SHA:
-        raise ValueError('expected frozen physical helical and signed source receipts')
+    if saddle.digest(args.summary)!=saddle.SOURCE_HASH:
+        raise ValueError('expected frozen physical helical receipt')
     if args.stop not in he.TIMES or args.stop<=0: raise ValueError('choose a nonzero real stored pole endpoint')
-    signed=json.loads(Path(args.signed_summary).read_text()); c=np.array(signed['levels'][0]['normalized_controls'])
+    c=()  # all new geometry controls are the declared exact constants
     src=json.loads(Path(args.summary).read_text()); he.geometry('short-wide')
     phase=args.phase if args.phase is not None else 0.; sign=args.sign; phase_hash=None
     if args.phase_summary and args.phase is None:
@@ -334,14 +431,14 @@ def main():
         choices=[r for r in tester['levels'][-1]['choices'] if r['stop']==args.stop]
         best=min(choices,key=lambda r:r['min_worst']); phase=best['best_phase']; sign=best['sign']
     dest=Path(args.state_dir); dest.mkdir(parents=True,exist_ok=True)
-    out=dict(initial_metric='straight .105 circular cylinder and frozen signed saddle mantle',
-             source_sha256=saddle.digest(__file__),sources=[saddle.SOURCE_HASH,SIGNED_SHA,phase_hash],
-             normalized_controls=c.tolist(),pole_clock_stop=args.stop,material_phase=phase,material_sign=sign,
+    out=dict(initial_metric='straight .105 cylinder, .135 saddle, .002 flat and a longer beta(5,3) closing turn',
+             source_sha256=saddle.digest(__file__),sources=[saddle.SOURCE_HASH,phase_hash],
+             initial_proof=reference_certificate(),pole_clock_stop=args.stop,material_phase=phase,material_sign=sign,
              design_curvature=B,physical_times=he.TIMES,levels=[])
     vec=None
     for i,row in enumerate(src['levels']):
         begin=time.perf_counter_ns(); profile=he.IntegratedProfile(max(384,2*row['bend_steps']))
-        metric=saddle.SignedMetric(profile)
+        metric=LongSaddle(profile)
         path=Path(args.states_dir)/row['state_file']['name']
         if saddle.digest(path)!=row['state_file']['sha256']: raise ValueError('cone NPZ mismatch')
         # Use odd material grids so there is no self-conjugate Nyquist harmonic
@@ -352,6 +449,11 @@ def main():
         data={s:material(g,pose,s,phase,sign) for s,pose in poses.items()}
         info=dict(n=n,parent_n=row['n'],radial_nodes=len(g.t),times=[],source_physical_controls=metric.constants(c)[:3],
                   condition_k1=g.condition[1],max_unscaled_matrix_condition=max(g.condition.values()))
+        info['real_waist_windows']=weak_window(g,1.)
+        vgrid=metric.hi-g.t
+        zz=[metric.z(vgrid,c,o) for o in (12,24,48)]
+        info['independent_source_z_12_24_vs48']=[float(np.max(abs(z-zz[-1]))) for z in zz[:-1]]
+        print(json.dumps(dict(preflight_n=n,windows=info['real_waist_windows'],source=out['initial_proof'])),flush=True)
         if vec is None:
             vec,info['fit']=fit(g,{s:data[s] for s in TRAIN},args.fit_evals,out,dest,args.output,start)
         info['scalar_controls']=vec.tolist()
