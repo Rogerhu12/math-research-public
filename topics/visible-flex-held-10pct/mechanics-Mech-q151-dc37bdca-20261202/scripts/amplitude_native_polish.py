@@ -12,7 +12,8 @@ from amplitude_stability import stable_tangent
 
 
 def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
-                tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False):
+                tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False,
+                quadrature_config=None):
     shapes=[np.asarray(x).copy() for x in states]
     controls=[dict(c) for c in controls]
     histories=[[] for _ in shapes]
@@ -30,9 +31,10 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
             rays[key]=EqualitySystem(model,np.vstack((model.G,s@model.A)))
         return rays[key],e
 
-    def read(xs,cs):
+    def read(xs,cs,peak_search=False):
         return readback_many(model,xs,cache=cache,order=order,n_angle=n_angle,
-            controls=cs,tolerance=tolerance,return_gradients=True)
+            controls=cs,tolerance=tolerance,return_gradients=True,
+            quadrature_config=quadrature_config,peak_search=peak_search)
 
     def residual(rec,control):
         return (rec['projected_gradient_dual_norm'] if control['kind']=='fixed'
@@ -128,13 +130,16 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
             from pathlib import Path
             Path(checkpoint).write_text(json.dumps(dict(status='native_correction_in_progress',
                 iteration=iteration+1,histories=histories,elapsed_s=time.time()-started))+'\n')
+    # Search strain extrema only for the final states, using the identical
+    # positive-weight quadrature for the energy and residual audit.
+    records,gradients=read(shapes,controls,peak_search=True)
     audits=[]
     native_hessians={}
     stable_indices=[i for i,(r,c) in enumerate(zip(records,controls)) if gate(r,c)]
     if (stability or return_tangents) and stable_indices:
         from amplitude_native_tangent import native_hessian_many
         matrices=native_hessian_many(model,[shapes[i] for i in stable_indices],cache=cache,
-                                     order=order,n_angle=n_angle)
+                                     order=order,n_angle=n_angle,quadrature_config=quadrature_config)
         native_hessians=dict(zip(stable_indices,matrices))
     for i,(x,ctrl,r) in enumerate(zip(shapes,controls,records)):
         passed=gate(r,ctrl)
@@ -153,6 +158,8 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
             inertia=stable_tangent(native_hessians[i],system.rows,model.reference_hessian)
             audit.update(critical_tangent_inertia=inertia,
                 hessian_native_gauss_order=order,hessian_native_n_angle=n_angle,
+                hessian_quadrature_config=quadrature_config,
+                hessian_quadrature_identity=r.get('native_quadrature_identity'),
                 stable_computed_tangent=bool(inertia['negative']==0 and inertia['near_zero']==0))
         audits.append(audit)
     if checkpoint:
