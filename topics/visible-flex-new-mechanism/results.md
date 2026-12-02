@@ -266,3 +266,6 @@
 
 
 - **2026-12-02 / 实际数值证据**：[pinned harmonic一步与未闭的浮点周期](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)，run46964156125未接近共同g。[完整度数判据已证明](results/an-exact-periodic-deck-for-a-returned-positive-harmonic-annulus.md)，只有exact deck/正面/两rim/整面积实际通过才给有限PL同胚，不冒共形或reach。
+
+
+- **2026-12-02 / 已证明，纯可续算子尚未科学运行**：[正确regular复形上的完整真横向区间](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)精确求二次S/仿射梯度并有向推至真s，最终c456锁真实新权/全父和完整frontier；实际宽肩graph/reach仍须真正返回。

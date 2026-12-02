@@ -1,50 +1,50 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成；Astra-new-mechanism-4fe8b2c7-20261202。** 未有同时满足README全部门的闭同g宏族。每结论入库/推送，子题接open，不因队列、环境、时间或中间结果收尾。
+**进行中，未完成；Astra-new-mechanism-4fe8b2c7-20261202。** 未有闭连通、同一g、全时宏观柔性族通过全部README。每个新结论立推，子题接open，不因中间结果/环境/队列/时间收尾。
 
-## 规矩与实际同步
+## 规矩、真实同步与保存
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 20:40:33 UTC / fa63e46c5381a043ae15ac297e4d4d1206e1c26b**。
-私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE仍本会话2026-12-02进行中。
-native46950413777/job143709721771在20:40:31实际pull，NFF后20:40:33立即重pull/check，再于20:40:35真push **6cae2c8a6e189ffd0da31e1ec0d89900c8234f04**。artifact15653215309/1113B/ZIP72edac20f2bc1d1c6cfee861262cbd52959ba279915d29c4ecd151f0a8c01493。下一实际pull不迟于21:40 UTC。
-根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均已读，以上实际两轮未变。每pull含NFF立查；变只读diff并立即执行新规。
+私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE本会话2026-12-02进行中。
+native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。下一actual pull≤21:40 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
 
-19:23旧publisher的rebase失败和20:23因runner排队错过小时期限仍保留，不因恢复抹除。20:30:43小文本双父API合并09e6893bacc299c5c81cf4b5252a1a06ebbf2c68与终端同步分列；它不是pull。旧记录全文在[本页前状态](notes/2026-12-02-state-before-actual-local-graph-and-canonical-ports.md)，含更早LC/伴随前归档链，所有旧义务/费用/哈希持续有效。
-当前无可挂终端，公开Actions做真正partial clone/pull --rebase/push。新暂存分支astra-4fe8b2c7-true-graft-and-actual-ports从main e2c3cb527ffed01fef0ba581dfd5bb4b9f37a6a7续接；旧分支保留。集成只小文本<100KB。native只自动合并已逐字核定的两pull字段，实质双改交root具体合并，绝不force。
-20:47上下文工具store丢失后按已保存摘要和仓库/官方log恢复，三原agent仍在，不重科学输入。完整证明直接results；缺口open。科学全Actions，外内重叠收费不相加；只源/config/run/hash/必要小态入git，不保存可重算数据。H<10KB/open<30KB/md<100KB/topic<200MB。
+19:23旧rebase失败、20:23排队延期与随后恢复全部保留。无可挂终端，公开Actions做真partial clone/pull --rebase/push；native只自动合并逐字核过的两pull字段，实质冲突具体合并，不force。
+仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。
 
-
-21:01:23 UTC小文本双父API合并 **b47de3ba75725a4f87f840ec05d710a33a6a57c5** 已入main，父b90145affc7b5ac7ae18e78bc8f132ff81db9fb5/e0351ea4aa3eb10793bddd708426b9d915b17d3a，11路径逐blob核无冲突，双README未变；首entropy run46969789619已触发。新native46968707737/job143776908755仍queued。该API发布不更新20:40实际pull时间。
+[本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
 
 ## 完成标准
 
-闭连通M，全时C²嵌入及C²连续；固定同g/参数/[0,1]全域三相对Gram≤1e−6，空间/频率/时间真加密到求解或机器容差。D=diamF0；真材扣全O3和平移≥.3D，独立整像δE>0；全时reach≥.1D；可重建<5MB网格与严格存在缺口说明。之后.5D/最大值。初态、开带、有限jet、节点/端点或整像不动滑移不替代。
+闭连通M，全时C²嵌入且C²连续；固定同g/参数/[0,1]全域三相对Gram≤1e−6并空间/频率/时间真加密到求解或机器容差。D=diamF0；扣全O3+平移δmat≥.3D，独立δE>0；全时reach≥.1D；可重建若干<5MB网格与严格存在缺口。之后.5D/最大比例。初态、开带、有限jet、节点/端点或整像不动滑动都不代替。
 
-## 真带、精确接入与全reach
+## R938：真实初态过门，有限兼容仍开
 
-d2017304/46925676845：真O3 lower=.6585164101675685，Dupper=2413285256921/1099511627776，比.3000252241147526严格过；phase2351055684150053/2251799813685248。这是实际真带材料证，不能转借新闭graft的D/reach。
-**948712/46964156517实际返回**：4096节点、852真权点、13/25/49列。宽3/200与3/100整连续单图passed；E=.00016302765077/.00336372161013，m=.4881305995/.3519051986，|z|≤.000333983674/.009558601644。宽3/50虽管注入但所需根半宽.0696726248>.02，图未证。只C1,1局部图，非P相等/全reach/共同g；不重13/25/49。[完整实返/收费](notes/2026-12-02-actual-true-local-skin-graphs-and-first-entropy-input.md)。
-ce8a7fe7 entropy/graft首次配置现接真实local summary036b25bb/art15650830881：tau1e−8、保护宽.015、最大肩宽.06，锁18递归依赖；e770工作流先保存summary再结束外费。只在旧corrected-weight triangulation失败时生成一个新有理候选；保regular-state，不重局部图。接入前整层reach、接入闭C²/P精确保护领、整径与材界分别返回；接入后reach/共同g仍另门。
-全肩2×2 PSD定理f5e3已入results；纯最终145881源亦备。必须等actual graft及d961肩返回才配有向全cover。真frame Taylor盒、归一Gibbs pair Loewner界、interval Newton根、两sign PSD均须全域过；盒未决不算反例，点负二次型才算。远normal-ray接触按8c19/d961的a(g*−a)>2E、2ρ(g*−2ρ)>2E和a<2m/L独立核；不能转借接入前reach或样本κ。
+6af29575/46928487508真完整四jet：CAPD比<.000645、4/6/8非共振，初reach≥.235/D<2.181073；不是有限族。9886f3双首模/混合二阶的新g仍欠H10等高阶。
+fadd44/46933999476的2436逆函数材料已算，summary04dc0889、NPZca7ff9a0/art15639030976，不重扫。原2336 I3+1536.66279、条件macro.30330615；两个数值cubic零的macro仅.11845/.17828，后一厚度采样失败。
+**3d6/46964156527三严格初态**：[全法管证明](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)。原2336(h47/400)、缩2336/缩2326(h1/200)各自D_*B_*=9.999、真reach>.1D；summary5e74be0b/art15653947187，外518807282ns。条件终腰幅门过，未证明能以闭族达到。均零signed控，不能借给改后材料。
+**6be/46964155454真实partial**：[首案[1010,1864]七接受步+三冻结网](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)，fine I3−4.45561e−5/I5+.01106218、macro.119615未过。summary597072a1/NPZb0fc4a65，外7892909575ns。最后两独立场因numpy.bool_保存失败，complete0、后两案未开；54df/e312/f0b67恢复仅补未保存末读并首次后两案，**run46970630436/job143783942974 queued**。不重七步/三网。真complete行后才配9d14局域伴随。
 
-de284f/46933999156：原生PL闭torus22228点/44456面无非邻接触，667近core rim误差.00133，切图23661点/45790面全UV正；art15636177616含63fb66a6/477dc7ae/bcfd6eb2。23叶λ比22.87–83.86不近Killing。c423504/46964156125已返：22控一步RMS1.144945→1.144944、L∞3.158844，rim散布.897079仍大；45790正图但单位面积false。[官返/原账](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)。cb681/355只读末1d419030修冗余副本精确deck，首次入口不解势/22bump；仍无同g。d15159 phase首run46964155638待真返。
-7923881真边framing首run46964155928：只复用cloud和全有向同伦，非零lk才证真core essential，lk0不判。dabcef双rim理论允许整个动态Λ平移匹配，每rim一实点在nonseparating和capacity条件下锁全真领。87ca曲率矩/热尾要求独立Λ上界与真实有限矩；e336 site伴随保真cut/共享XYZ/两rim独立势。解析moving-frame锁类已排，世界Cartesian方向仍开。
+f596逆肩定理精确保整个外部/真实初D/reach/首trace，但需非平直首肩；真实3SL2权核上I3/I5 rank2和定量共同零另验。b141/9d14纯局域伴随已main：必要一趟15态dense对账后五伴随，非零残差不能冒根。已测广10控的SL2 rank3与核中双迹浮满秩只诊断。
+ff0c11/46964156358三规范口：[完整实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)。固定块持出≤1.72e−12，独立细化N3指标5.916e−5；零口I5仍1.7894497696e11、所需扭转宽−.28710。唯一提议总第三口正，独立精修域外失败，0新第五，不排整类。4d1b/270c新物理边角纯校正待根核，不重表/18路径，近源修根不作新第五搜索。
+4a3e/46933999522同g同a=.0005的9/13/17最大Gram到.000221435、材.000180908仍未过，fixed17=35aae8c1。完整l/m/n首次8d6541 **46964155532/job143760221478 queued**；原g只算子/已测第五诊断，不再正l拟合或归咎旧坐标。fine第五flux相对.000206仅诊断。
 
-## R938：真实输入和下一支
+## 真带→精确领→全reach→共同metric
 
-6af29575/46928487508严格完整V1…V4，CAPD比<.000645、4/6/8非共振，初reach≥.235、D<2.181073；不是有限族。9886f3双首模/全混合二阶厚初面另有新H10未解。
-fadd44/46933999476已算2436逆函数新行，NPZca7ff9a0/art15639030976/summary04dc0889。2336 I3+1536.66279、κD/10=.99645458、条件macro=.30330615；两个真实cubic零macro仅.11845/.17828，后一κD/10=3.69369。禁止重2436。
-signed6be/46964155454首案[1010,1864]七步全接受和48/96/192已保存；fine I3−4.45561e−5、I5+.01106218、条件macro.119615未过。最后numpy.bool_导致JSON失败，complete=0，后两案未开。[实际失败/恢复](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)：54df/e312/f0b67只恢复597072a1+signed_1 b0fc4a65，补两确实未保存独立末读，再首次后两案，不重七步/三网；完成行后才接9d14。normal tube3d6/46964156527零控三案全passed：[三严格初态](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)。原2336/缩2336/缩2326的D_*分别2.36900599/2.25652721/2.04408416，D_*B_*=9.999，各自真reach>.1D，条件终腰幅门过；不是有限族，不能移给signed末材。
-逆肩f596定理：非平直首肩真实三SL2方向与无限核可精确保整个外部/初D/reach/首trace。I3/I5的共同零未证。局域伴随b141完整证明与9d14纯源已main，只有真正完成signed行/NPZ才配；必要一趟15态dense逐末场对账后五伴随/五权，rank2和定量右逆须实际验证，非零残差不能冒共同零。
-ff0c11/46964156358三口已实返：固定块持出≤1.72e−12，但独立细化N3指标5.916e−5；零口I5仍1.7894497696e11，所需扭转宽−.28710。唯一提议本身第三总长度正，独立精修域外失败，0新合法第五；不排整个3口类。[完整实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)，不重旧18路径。N5/(d⁴H4³H6)、逐口deg≤26是规约，全部高频/均值仍另门。
-4a3e5b3/46933999522同g同a=.0005三Gram在9/13/17降至.000221435，材.000180908，未过；fixed17=35aae8c1。全l/m/n首8d6541 run46964155532/job143760221478从此同g输入继续，原g仅诊断算子/已测第五障碍，不再次正l拟合或归咎旧坐标。第五与扣零fine flux相对.000206仅诊断。
+d2017304/46925676845真带O3 lower=.6585164101675685、Dupper=2413285256921/1099511627776、比.3000252241147526；phase2351055684150053/2251799813685248。只既有真带量纲，不借新graft。
+948712/46964156517宽.015/.03真连续C1,1单图已过，宽.06根所需.0696726>.02未证；summary036b25bb/art15650830881，不重13/25/49。局部图不是P相等/全reach。
+ce8首次entropy **46969789619/job143780865492 queued**：tau1e−8/保护.015/最大肩.06，锁18依赖；e770/c995从真实local接入，corrected regular-state一次保，闭C²/P领/新D及材各自返回。接入前reach不转借接入后。
+[整条真ruling精确规约](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)已根/exact核：真实corrected regular face给全u精确二次S/仿射梯度，有向真s转移；最终c456源锁7父/权-tet raw hash/arithmetic源，有限frontier可续、已过片不重。须actual entropy态且实际需要才配，不空跑。
+145881真肩有向PSD纯源已main，f5e3完整证明；d961全ambient短法段/远normal-ray纯源已核。均等actual graft：先实际肩输出，再全cover曲率与远接触。负盒下界仅未决，点负二次型才证所选预算不合；真γ全法盘和各自短段/远接触门不可丢。
+de284f/46933999156原生PL闭torus/正UV图已返，art15636177616含63fb66a6/477dc7ae/bcfd6eb2，近core rim误差.00133，23叶λ比22.87–83.86。c423/46964156125仅22控一小步，RMS1.144944/L∞3.158844/rim散布.897079；末1d419030/art15654722973，非同g/严reach，不重22bump。
+cb681/355首次exact deck **46972623238/job143791239756 queued**：只接已返末势/原disk，修冗余副本精确整数L；完整degree1证明已main，45790面/边过渡/两rim/面积须实际全过。不能改善原density。
+792真framing **46964155928/job143760220827 queued**；非零lk才解除真core nonseparating前提，lk0不判。d151 native phase **46964155638/job143760219989 queued**。dabcef两rim动态Λ/capacity定全真领，87ca曲率矩热尾需独立全Λ界，e336 site伴随保真cut/共享XYZ/两rim独立势。解析Frenet锁类已排，世界Cartesian方向仍开。
 
-## R935：实际非空场再接共同g
+## R935：固定G与全域LC
 
-旧d0af完整Hopf细.05/.1全曲率.0344968/.163225、Gram.00079123/.00317772、材.0073848/.0145272已平台。1f8d/46933999313只身份检查失败levels=[]。84fca仅修original_identity为真实静态双子午线名称，所有来源hash/fee/严证门不改；修正首次求解run46964156251/job143760222585尚待非空actual。
-全局Gauss双有理chart、全时共同Γ消元、退化零允许的coercive逆度量恢复及未metricity时GL3真实XYZ已有完整证明。a7e590/ffdad7/2f34a6保D/C0num/DPb及各层G/DΓG/hG−P，不为读取重算。a0e1六真实有限差保近域成本；提时间degree不冒可达。
-真LC proof456e与纯80064a：G逆型、g=G⁻¹，K(E)精确换LC；真Gauss/Codazzi须用G二jet，不能以小E推曲率。时间分子仍≤6d；q=15π(M/m)f给相对真实Y0三Gram≤4q/(1−q)²。J4/J8仅设计候选，后续G固定；独立真实XYZ/初D/全reach/宏材另核。polar/global flags仍false，无非空affine不配置空run。
+1f8d首affine原仅身份失败levels=[]；84fca只修静态双子午线original_identity，hash/fee/根门全保。真正首次完整affine **46964156251/job143760222585 queued**。旧完整Hopf细.05/.1的连接曲率/Gram已平台，不重同源拟合或缩load冒精化。
+全局Gauss双chart/共Γ消元/退化零coercive逆g恢复/非metricity时真实XYZ已有完整证明。a7e590/ffdad7/2f34a6保既算D/C0num/DPb、G与各误差；a0e1六物理有限差保近域成本。456e/80064a真LC：G逆型、g=G⁻¹，二jet精算全Gauss/Codazzi，时间分子≤6d，q=15π(M/m)f给相对真实Y0三Gram≤4q/(1−q)²。J4/J8仅设计候选，后续G/材/时间固定；实际新Y0的D/材/全reach另核。
+新全球pole/冻结图proof6124932、corea7e827、provider1667d64已cap/作者核、root在读。真实有限t=−46初始化的极延拓、同C² not-a-knot和值样条导数、全2chart×time均需单一冻结定义；M/dM节点不冒函数。snapshot从既有base U一次保存，不另解PDE。真非空affine输入后才配runner/global检查，未作科学运行。
 
-## 分工与继续
+## 继续与分工
 
-cap：实际signed/三口/全三形→SL2叶共同低阶零及有限方程。exact：实际affine→固定G/真LC全空间全时。constructive：local→entropy→肩/远接触全reach→动态Λ共同g。root：实际官返、数学推进、登记与逐条push、每小时实际同步。旧R520/H118/H116/H101/Cubic/R940及全部归档义务按open持续，不因本页缩短关闭。
+cap接真实signed→局部SL2叶/完整帽；exact接affine→固定g全空间全时间；constructive接entropy→真肩全reach与动态metric；root读官返、推导/合并、逐结论推main、每小时实际同步。R520/H118/H116/H101/Cubic/R940及其所有未解量词按open与完整归档持续，全部完成前无收尾。
