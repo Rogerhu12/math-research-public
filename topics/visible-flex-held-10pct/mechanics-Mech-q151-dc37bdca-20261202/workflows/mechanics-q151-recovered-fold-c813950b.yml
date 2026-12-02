@@ -1,0 +1,140 @@
+name: q151 resume one terminal historical fold from its native state
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_recovered_fold_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  continuation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Match one immutable request to a terminal job
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          launch="$TASK_DIR/parameters/amplitude_recovered_fold_launch_c813950b.json"
+          python - "$launch" "$GITHUB_ENV" <<'PY'
+          import json,re,sys
+          from pathlib import Path
+          r=json.loads(Path(sys.argv[1]).read_text())
+          assert r["prior_run"]==46933018738 and re.fullmatch("[0-9a-f]{40}",r["numerical_source"])
+          for name in ("manifest_sha256","state_sha256"):
+              assert re.fullmatch("[0-9a-f]{64}",r[name])
+          assert re.fullmatch("amplitude_fold_recovery_[a-zA-Z0-9_]+[.]json",r["manifest"])
+          assert re.fullmatch("fold-H150-a(?:30|45|60|90)-P-F24-L(?:12x16|24x32)",r["prior_label"])
+          assert type(r["prior_job"]) is int and r["prior_job"]>0
+          with open(sys.argv[2],"a") as out:
+              for name,key in (("NUMERIC_SHA","numerical_source"),("MANIFEST","manifest"),("MANIFEST_SHA","manifest_sha256"),
+                               ("PRIOR_LABEL","prior_label"),("PRIOR_JOB","prior_job"),("ENTRY_SHA","state_sha256")):
+                  print(name+"="+str(r[key]),file=out)
+          PY
+          job="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["prior_job"])' "$launch")"
+          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$job" > "$RUNNER_TEMP/prior-job.json"
+          python - "$RUNNER_TEMP/prior-job.json" "$job" <<'PY'
+          import json,sys
+          j=json.load(open(sys.argv[1]))
+          assert j["id"]==int(sys.argv[2]) and j["run_id"]==46933018738
+          if j["status"]!="completed" or j["conclusion"]=="success":
+              sys.exit("The original case must be terminal and still require continuation.")
+          PY
+      - name: Freeze solver, original cap parameters and original numerical receipts
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$NUMERIC_SHA"
+          mkdir -p "$RUNNER_TEMP/frozen" "$RUNNER_TEMP/historical" "$RUNNER_TEMP/output" "$RUNNER_TEMP/states"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          target="$TASK_DIR/results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json"
+          git archive "$NUMERIC_SHA" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" "$target" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
+          frozen="$RUNNER_TEMP/frozen/$TASK_DIR"
+          echo "$MANIFEST_SHA  $frozen/parameters/$MANIFEST" | sha256sum --check
+          python - "$frozen/parameters/$MANIFEST" "$GITHUB_ENV" "$RUNNER_TEMP/prior-job.json" <<'PY'
+          import json,os,re,sys
+          d=json.load(open(sys.argv[1]));job=json.load(open(sys.argv[3]))
+          assert d["source_run"]==46933018738 and re.fullmatch("[0-9a-f]{40}",d["snapshot_commit"])
+          row=next(x for x in d["cases"] if x["label"]==os.environ["PRIOR_LABEL"])
+          a=row["alpha_deg"];level=row["level"]
+          assert a in [30,45,60,90] and level in ["P-F24-L12x16","P-F24-L24x32"]
+          assert row["job_id"]==int(os.environ["PRIOR_JOB"]) and job["name"]==f"fold ({a}, {level})"
+          assert row["entry"]["state_sha256"]==os.environ["ENTRY_SHA"]
+          with open(sys.argv[2],"a") as out:
+              for k,v in dict(ANGLE=a,LEVEL=level,SNAPSHOT=d["snapshot_commit"],LABEL=row["label"]+"-native-resumed").items():
+                  print(k+"="+str(v),file=out)
+          PY
+          snap="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["snapshot_commit"])' "$frozen/parameters/$MANIFEST")"
+          angle="$(python -c 'import json,sys; print(next(v["alpha_deg"] for v in json.load(open(sys.argv[1]))["cases"] if v["label"]==sys.argv[2]))' "$frozen/parameters/$MANIFEST" "$PRIOR_LABEL")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$snap"
+          base="$TASK_DIR/results/amplitude_c813950b"
+          git archive "$snap" "$base/status/$PRIOR_LABEL.json" "$base/runs/46933018738/$PRIOR_LABEL/seed_from_A.json" "$base/runs/46933018738/$PRIOR_LABEL/sections.json" | tar -x -C "$RUNNER_TEMP/historical"
+          git archive "$NUMERIC_SHA" "$TASK_DIR/results/runs/46923338874/extension-1-fold-a$angle-K12/output/fold.json" | tar -x -C "$RUNNER_TEMP/frozen"
+          echo "FROZEN=$frozen" >> "$GITHUB_ENV"
+          echo "DONOR=$RUNNER_TEMP/frozen/$donor" >> "$GITHUB_ENV"
+          echo "TARGET=$RUNNER_TEMP/frozen/$target" >> "$GITHUB_ENV"
+      - name: Restore the original declared coefficients inside this runner
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          name="q151-fold-c813950b-a$ANGLE-$LEVEL-46933018738"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/46933018738/artifacts?per_page=100" > "$RUNNER_TEMP/artifacts.json"
+          id="$(python -c 'import json,sys; a=[x["id"] for x in json.load(open(sys.argv[1]))["artifacts"] if x["name"]==sys.argv[2] and not x["expired"]]; assert len(a)<=1; print(a[0] if a else "")' "$RUNNER_TEMP/artifacts.json" "$name")"
+          common=(--historical-engineering-root "$RUNNER_TEMP/historical/$TASK_DIR" --parameters "$FROZEN/parameters/$MANIFEST" --label "$PRIOR_LABEL" --job-id "$PRIOR_JOB" --out "$RUNNER_TEMP/recovered")
+          if test -n "$id" && gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" > "$RUNNER_TEMP/original.zip" && python "$FROZEN/scripts/restore_historical_fold_sections_c813950b.py" "${common[@]}" --artifact "$RUNNER_TEMP/original.zip"; then
+            :
+          else
+            gh api "repos/$GITHUB_REPOSITORY/actions/jobs/$PRIOR_JOB/logs" > "$RUNNER_TEMP/original-job.txt"
+            python "$FROZEN/scripts/restore_historical_fold_sections_c813950b.py" "${common[@]}" --job-log "$RUNNER_TEMP/original-job.txt"
+            rm -f "$RUNNER_TEMP/original-job.txt"
+          fi
+          cp "$RUNNER_TEMP/recovered/resume_inputs.json" "$RUNNER_TEMP/output/"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Reconstitute source geometry and resume the native section
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/amplitude_exact_axes_bridge_c813950b.py" \
+            --frozen "$FROZEN" --cache "$RUNNER_TEMP/cache" --parameters "$FROZEN/parameters/amplitude_batch_c813950b.json" --expected-receipt "$TARGET" \
+            --donor "$DONOR" --donor-sha256 024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a --witness-dir "$RUNNER_TEMP/grid-witness" -- \
+            "$FROZEN/scripts/run_radial_fold_c813950b.py" --alpha "$ANGLE" --level "$LEVEL" --cache "$RUNNER_TEMP/cache" --states "$RUNNER_TEMP/states" --out "$RUNNER_TEMP/output" \
+            --resume "$RUNNER_TEMP/recovered" --restart-section-sha256 "$ENTRY_SHA" --native-jacobian --minutes 270
+      - name: Publish the resumed case receipts
+        if: ${{ always() && env.LABEL != '' }}
+        run: |
+          for report in "$RUNNER_TEMP"/grid-witness/host-*.json; do
+            if test -f "$report"; then cp "$report" "$RUNNER_TEMP/output/"; fi
+          done
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-recovered-fold-c813950b-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/output
+            ${{ runner.temp }}/states
+            ${{ runner.temp }}/grid-witness
+          retention-days: 5
