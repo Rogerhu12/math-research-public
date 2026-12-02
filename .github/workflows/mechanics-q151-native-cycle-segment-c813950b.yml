@@ -18,9 +18,13 @@ on:
         default: '7.5'
         type: string
       options:
-        description: 'Optional JSON with windows, min_step, refine_jump_fraction, peak_search or parameters'
+        description: 'Optional JSON with windows, min_step, refine_jump_fraction, peak_search, strict_zero_alias or parameters'
         required: false
         default: '{}'
+        type: string
+      software_check_receipt:
+        description: Project-relative passed QA receipt for a manually requested strict zero-alias cycle
+        required: false
         type: string
       resume_run_id:
         description: Previous segment run containing the verified trajectory artifact
@@ -47,6 +51,7 @@ jobs:
       CYCLE_LEVEL: ${{ inputs.level }}
       CYCLE_STEP: ${{ inputs.step_deg }}
       CYCLE_OPTIONS: ${{ inputs.options }}
+      MANUAL_CYCLE_QA: ${{ inputs.software_check_receipt }}
       RESUME_ID: ${{ inputs.resume_run_id }}
       SOURCE_REF: ${{ inputs.source_ref }}
       OPENBLAS_NUM_THREADS: '1'
@@ -126,6 +131,40 @@ jobs:
           git archive "$CYCLE_SOURCE" "$TASK/scripts" "$TASK/parameters" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$WORK/frozen"
           python -m pip install -r "$FROZEN/requirements.txt"
           python -m compileall -q "$FROZEN/scripts"
+          python - <<'PYCODE'
+          import hashlib,json,os
+          from pathlib import Path
+          env=os.environ
+          opts=json.loads(env.get("CYCLE_OPTIONS") or "{}")
+          enabled=opts.get("strict_zero_alias",False)
+          if not isinstance(enabled,bool):
+              raise ValueError("strict_zero_alias must be boolean")
+          if enabled:
+              req_path=env.get("Q151_LAUNCH_PARAMETER_PATH")
+              cfg=json.loads(Path(req_path).read_text()) if req_path else {}
+              relative=cfg.get("software_check_receipt") or env.get("MANUAL_CYCLE_QA")
+              if not relative:
+                  raise ValueError("A strict trajectory requires an explicit software QA receipt")
+              task=Path(env["TASK"]).resolve()
+              path=(task/relative).resolve()
+              if not path.is_relative_to(task/"results"):
+                  raise ValueError("Invalid QA receipt location")
+              check=json.loads(path.read_text())
+              if check.get("status")!="passed" or check.get("test_source_commit")!=env["CYCLE_SOURCE"]:
+                  raise ValueError("Strict cycle QA has not passed on the frozen numerical source")
+              scripts=Path(env["FROZEN"])/"scripts"
+              required={"native_cycle":"check_amplitude_native_cycle_c813950b.py",
+                        "strict_zero_driver":"check_amplitude_zero_alias_driver_c813950b.py"}
+              for key,entry in required.items():
+                  row,=[r for r in check["checks"] if r["name"]==key]
+                  if (row["passed"] is not True or row["exit_code"]!=0 or row["entrypoint"]!=entry or
+                          row["entrypoint_sha256"]!=hashlib.sha256((scripts/entry).read_bytes()).hexdigest()):
+                      raise ValueError("Missing passing frozen cycle software test: "+key)
+              for file in ("amplitude_native_cycle_c813950b.py","amplitude_strict_zero_alias_c813950b.py",
+                           "amplitude_cycle_segment_c813950b.py"):
+                  if check["script_sha256"].get(file)!=hashlib.sha256((scripts/file).read_bytes()).hexdigest():
+                      raise ValueError("Strict cycle solver source differs from tested software: "+file)
+          PYCODE
           python "$FROZEN/scripts/check_amplitude_native_cycle_c813950b.py"
           python "$FROZEN/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
       - name: Advance only from native equilibria
