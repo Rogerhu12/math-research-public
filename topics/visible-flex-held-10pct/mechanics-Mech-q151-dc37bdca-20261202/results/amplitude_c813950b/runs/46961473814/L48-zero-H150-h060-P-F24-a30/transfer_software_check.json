@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "scope": "actual 24x32 to 48x64 cubic transfer on a manufactured polar harmonic",
+  "source_coefficients": 2254,
+  "destination_coefficients": 9070,
+  "max_error_X_Xt_Xu_Xtt_Xtu_Xuu": [
+    5.776948108771052e-08,
+    1.7692400167135247e-06,
+    3.6736630923128732e-06,
+    0.00010447662043588934,
+    0.00011250909765569972,
+    0.0003574654796859589
+  ],
+  "common_enrichments_unchanged": true,
+  "same_basis_coefficients_identical": true
+}

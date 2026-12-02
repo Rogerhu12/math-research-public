@@ -2,10 +2,20 @@
   "run_id": "46961473814",
   "source_commit": "a4d5f23b2aa3a0a0191410706e7da40651d9a208",
   "label": "L48-zero-H150-h060-P-F24-a30",
-  "stage": "start",
-  "at_utc": "2026-12-02T20:47:28.691048+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-02T20:52:29.583484+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "pilot.json": "a9208008fed502286dd74fdd9f7d32224a51fbcddda39cc45c56dcb9b2bf6d6b",
+    "progress.json": "49cf49855a21e1d802801d69a42a6f5ae027af6dfde329563163efa99088b168",
+    "transfer_failed.json": "e399f9062d4843efc01ab4cd207791dce54061a4874df82b98fd0041ccf2aa6a",
+    "transfer_software_check.json": "491877562de6f3a20fdc8fa6b01f0da64ac2e809fc9286258ee5a8f60c255ed5"
+  },
+  "copied_small_files": [
+    "pilot.json",
+    "progress.json",
+    "transfer_failed.json",
+    "transfer_software_check.json"
+  ]
 }

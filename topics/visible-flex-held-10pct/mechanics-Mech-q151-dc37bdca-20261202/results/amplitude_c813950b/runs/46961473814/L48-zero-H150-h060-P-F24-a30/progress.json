@@ -1,0 +1,24 @@
+{
+  "run_id": "46961473814",
+  "source_commit": "a4d5f23b2aa3a0a0191410706e7da40651d9a208",
+  "case": "H150-h060",
+  "level": "P-F24-L48x64-S16",
+  "mode": "transfer",
+  "label": "L48-zero-H150-h060-P-F24-a30",
+  "at_utc": "2026-12-02T20:52:29.519273+00:00",
+  "elapsed_s": 176.818524523,
+  "process_returncode": 1,
+  "output_lines": 9,
+  "last_output": [
+    "{\"stage\": \"verified_source\", \"elapsed_s\": 0.009105570999963675, \"peak_RSS_bytes\": 105259008}",
+    "{\"stage\": \"constructed_destination\", \"elapsed_s\": 56.34666629099996, \"peak_RSS_bytes\": 3476398080}",
+    "Traceback (most recent call last):",
+    "  File \"/home/runner/work/_temp/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_l48_zero_pilot_c813950b.py\", line 351, in <module>",
+    "    raise SystemExit(0 if run(opts) else 2)",
+    "                          ^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_l48_zero_pilot_c813950b.py\", line 224, in run",
+    "    raise ArithmeticError(\"archived source energy does not replay on the positive nodes\")",
+    "ArithmeticError: archived source energy does not replay on the positive nodes"
+  ],
+  "status": "progress only; not acceptance"
+}
