@@ -1,0 +1,90 @@
+{
+  "size": "H150",
+  "phaseDeg": 45,
+  "coarseK": 160,
+  "fineK": 176,
+  "bothStationary": true,
+  "nativeRelative": {
+    "nativeUNmm": 0.0003294042099711767,
+    "torqueNmmPerRad": 0.00023483417671004553
+  },
+  "G4EnergyRelative": 0.00028027316096779366,
+  "globalSignedAndVMRelative": {
+    "faceMin": 0.007657554327853384,
+    "faceMax": 0.004973616852918679,
+    "faceVmMax": 0.0005380586510994733
+  },
+  "byPhysicalFace": {
+    "exterior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.007657554327853384,
+        "strainMax": 0.004973616852918679,
+        "vmMaxMPa": 0.0005380586510994733,
+        "collarStrainMin": 0.007384672665574475,
+        "collarStrainMax": 0.007384400950540217,
+        "collarVmMaxMPa": 0.007339833111583951
+      },
+      "global": {
+        "coarseAbsStrain": 0.007014412948504441,
+        "fineAbsStrain": 0.007049474332850524,
+        "coarseVMMPa": 12.83981252497696,
+        "fineVMMPa": 12.84672481640272,
+        "relativeAbsStrain": 0.004973616852918679,
+        "relativeVM": 0.0005380586510994733
+      },
+      "collar": {
+        "coarseAbsStrain": 0.0022573527700873426,
+        "fineAbsStrain": 0.0022408057618892715,
+        "coarseVMMPa": 3.0051288805440093,
+        "fineVMMPa": 2.983232452211714,
+        "relativeAbsStrain": 0.007384400950540217,
+        "relativeVM": 0.007339833111583951
+      }
+    },
+    "interior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.0018257670175370717,
+        "strainMax": 0.006128399907740193,
+        "vmMaxMPa": 0.007319793384543004,
+        "collarStrainMin": 0.014336157038203803,
+        "collarStrainMax": 0.02024255065959819,
+        "collarVmMaxMPa": 0.01440354418002477
+      },
+      "global": {
+        "coarseAbsStrain": 0.006862808199200542,
+        "fineAbsStrain": 0.006905125570107322,
+        "coarseVMMPa": 11.33175829578053,
+        "fineVMMPa": 11.249414902993617,
+        "relativeAbsStrain": 0.006128399907740193,
+        "relativeVM": 0.007319793384543004
+      },
+      "collar": {
+        "coarseAbsStrain": 0.0017219187669326786,
+        "fineAbsStrain": 0.0016975819652930153,
+        "coarseVMMPa": 2.2901884032198465,
+        "fineVMMPa": 2.2576699542893257,
+        "relativeAbsStrain": 0.014336157038203803,
+        "relativeVM": 0.01440354418002477
+      }
+    }
+  },
+  "perFaceRequiredRelative": {
+    "exterior/global/relativeAbsStrain": 0.004973616852918679,
+    "exterior/global/relativeVM": 0.0005380586510994733,
+    "exterior/collar/relativeAbsStrain": 0.007384400950540217,
+    "exterior/collar/relativeVM": 0.007339833111583951,
+    "interior/global/relativeAbsStrain": 0.006128399907740193,
+    "interior/global/relativeVM": 0.007319793384543004,
+    "interior/collar/relativeAbsStrain": 0.014336157038203803,
+    "interior/collar/relativeVM": 0.01440354418002477
+  },
+  "maximumSignedDiagnostic": 0.02024255065959819,
+  "allCheckedTargetsPassed": true,
+  "fineStateSHA256": "1530ce3e7bf0e7e62461d6516a336beb56fa1ded5067a1f6efb2b335efa8177d",
+  "fineG4SHA256": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e",
+  "predecessorK": 160,
+  "predecessorStateSHA256": "184fdb3322cf57b386da22679251c55e9e41b1564308e50e78f7e298b6622442",
+  "predecessorG4SHA256": "077f6ae3fb43ba177ad2884287814ea2a2a96b504b996d11760029a6d9384c18",
+  "precedingComparisonSHA256": "68543687a0c6e83fca29b3118bd568e83fa85181b0d7e8aae019fdf219f53ec2",
+  "predecessorIdentity": "Actions H150 refinement"
+}
