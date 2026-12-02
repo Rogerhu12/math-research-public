@@ -366,6 +366,19 @@ def go():
                     triangles=m.f,actual_centers=c,squared_radii=q2,h=0.)
             cp.save('independent_baseline_geometry_and_saved_indices',dict(geometry=m.stats(),
                     face_normal_sign_failures=int(np.sum(geomdot<=0)),minimum_normal_dot=geomdot.min()))
+            if o.cartesian_helper and not o.matched_state:
+                rho=float(rec['whole_skin_reach']);spacing=D/o.cartesian_grid;dcell=np.sqrt(3.)*spacing
+                df=np.max(m.length[m.eid],axis=1)
+                if dcell>=rho:raise ArithmeticError('Grid diameter exceeds the available whole-skin radius')
+                # Stable form of rho-sqrt(rho**2-df**2/3).
+                eps=(df*df/3)/(rho+np.sqrt(rho*rho-df*df/3))
+                slack=geomdot-(df+eps)/rho
+                cp.save('global_cartesian_coverage_and_one_sheet_margin',dict(
+                    source_R=rho,cell_diameter=dcell,physical_face_diameter=qtile(df),
+                    maximum_two_sided_Hausdorff_formula=float(eps.max()),
+                    one_sheet_normal_projection_margin=qtile(slack),failed_faces=int(sum(slack<=0)),
+                    worst_face=int(np.argmin(slack)),floating_all_faces_pass=bool(np.all(slack>0)),
+                    hypotheses='True root locations, grid signs, analytic normals and whole radius presently represented in floating point.'))
             if o.cartesian_helper and not o.matched_state and np.any(geomdot<=0):
                 raise ArithmeticError('Cartesian extraction has a true-normal orientation failure; the initial indexed state has been saved')
             end=mesh_from(p1,f,n1);grid=grid_points(o.grid)
