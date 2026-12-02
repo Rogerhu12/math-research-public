@@ -44,7 +44,7 @@
 
 **R472 当前补充：** R472证明两端偏移叶分别定向嵌入加无焦点，即由正Jac和带边度数推出整个开法管单射；不需逐个中间偏移叶。当前场两端叶的全时嵌入尚未支付。
 
-**fdae整肩释放：** [R9007](results/R9007-released-shoulders-and-four-definite-circles.md)真1683全肩非平面、四圈定号、自己嵌入/D/5%材料/δE均付，十网1604ppm。C3双极化aa0a真实三步至1484.66906ppm，开512径37角并保旧网；新图像管逐场另付。
+**fdae整肩释放：** [R9010](results/R9010-cyclic-field-without-meridian-mirror.md)实际C3双极化aa0a及512径37角46c各自四整圈/非经镜像/嵌入/D/5%材料/δE已证，真十一网五空间步1355.62ppm；[R9012](results/R9012-six-signed-curvature-obstructions-for-the-refined-field.md)进一步在另外六材料点严格证明旧53d正Kg/实K负，排46c的C²邻域准确实现。冻结全平均仅改善约9.34%且仍错签，不另开此g。真三时间控制115425位置未知首步cbc到九时十一网1337.28ppm，全时嵌入/四圈已证；共同轴图正在修复更多正K径带，新的位置须各自重审Gram/全管，不能停在原四圈。
 
 **fdae并行输入：** 固定53d已从错误38ppm支转3712→ebff双圈，再到R474四登记1840.10075和真实XYZ1769.07977；[完整源/实录](notes/2026-12-02-fdae-fixed-marked-registration-and-r475-boundary.md)。R475适用，停止保肩下降，现释放整肩非轴对称1-jet。R9002付新闭170场自身全部几何，但同g的正K错分支已证。下一R9003实际非圆外腰/双圆弧标记输入已有三阶兼容和完整Gauss联解生产；L2.2真66层独Gram .02275667、4/50正Kg圈仍错，[R9005有限阶迹](results/R9005-finite-cylindrical-cauchy-jets.md)已证；五阶204六实步独Gram .03933336但交错网Gauss更高。已统一固定32阶H的八网3步57d8，第九Gram .04882571/K2.727108仍未过；[共同矩与完整源](notes/2026-12-02-fdae-joint-cuff-angular-moments.md)。396双极化仍六阶端零，继续真XYZ及自己的全管。详见本会话HANDOFF及[新输入记录](notes/2026-12-02-fdae-two-cuff-cubic-gauss-discovery.md)。
 

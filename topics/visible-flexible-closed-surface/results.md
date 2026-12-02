@@ -1,6 +1,8 @@
 # 结论索引
 
 - [R477：非平面双rim、新完整固定g与真实时空闭族](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)（已证明）：三扇真实可展rim放开旧Cauchy数据，g89388固定；六步f545全时嵌入、D<3.698798164、材料比>.05007573375及δE>0。十网440ppm仍有限，新reach/全Gram未付。
+- [R9012：真46c另外六纬的固定g曲率矛盾](results/R9012-six-signed-curvature-obstructions-for-the-refined-field.md)（已证明）：准确53cc材料坐标/有向完整两jet给六处旧53d Kg>0而实K<0，四处新全SPD平均也反号；只排该实体C²邻域，不给C⁰ Gram正底、不排其他位置。四已证圈不替全正K域，后继真实修复。
+
 - [R9011：四步实际固定g位置自己的完整法管](results/R9011-fourth-fixed-metric-iterate-own-normal-tube.md)（已证明）：253356d7新全XYZ/真内窗/两极化全120度重算，4096×384两端叶零未决；全时reach>.12642689、D<1.25880、reach/D>.10043、材料比>.05489及δE>0。三个候选STL已交，Gram仍3247ppm。
 
 - [R9010：真实C3双极化场与四整圈定号](results/R9010-cyclic-field-without-meridian-mirror.md)（有限场几何已证明）：aa0a及真512径37角46c各自全时闭C²嵌入、5%材料、δE>0；全角相位不变量排指定经向镜像，每条原肩纬非平面。五真细化步十一网1355.62ppm仍数值，自己的管和独立时间收敛另付。
