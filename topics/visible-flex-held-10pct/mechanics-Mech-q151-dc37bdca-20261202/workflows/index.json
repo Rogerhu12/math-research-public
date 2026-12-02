@@ -1,0 +1,527 @@
+{
+  "repository": "Rogerhu12/math-research-public",
+  "sourceCommit": "4ceb0a5d2070bc7b3352780d797f506f4acaae02",
+  "project": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+  "workflowCount": 25,
+  "workflows": [
+    {
+      "originalPath": ".github/workflows/mechanics-q151-controlled-trace-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-controlled-trace-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "611d0e3e2fd3e37a9f72c9533a516da9a9e9d413",
+      "sha256": "d791a18ea4cc27c47ac7ae9a4fbb5aeccf062b929588becdbdee2b0bd20f5d71",
+      "bytes": 4821,
+      "name": "q151 controlled local clamp trace convergence dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_controlled_trace.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_controlled_edge.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-convergence-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-convergence-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "5fb025959b2c65ed0fd3da037d7706145aa91e9f",
+      "sha256": "5f1e50537cd5f76736d98193874e1d557c3a93792d5304a80aa5d662b29ba3e1",
+      "bytes": 4421,
+      "name": "q151 held convergence and exact preload dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-convergence-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_convergence.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_held_ultrafine.py",
+        "held_preload_path.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d150-45-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-d150-45-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "08d312f34d4a70dad1240cce733c0d08e10d8930",
+      "sha256": "1781e41c6ab49f425bf3b3b335da74e0c5bf249f1ca22b766cb89b3248835821",
+      "bytes": 4641,
+      "name": "q151 D150 45 degree face convergence dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-d150-45-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d150_45_extension.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_d150_45_refinement.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d150-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-d150-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "b4177bc5836935b94d0d28407f1ab9482134b432",
+      "sha256": "e067a8fcd3bbe176f19d89b2c9b7e4495128535996f24bed355aa57308934eeb",
+      "bytes": 5056,
+      "name": "q151 D150 held sensitivity dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d150.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_held_d150.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d150-fixed-b-7a71d21b.yml",
+      "archivedPath": "mechanics-q151-d150-fixed-b-7a71d21b.yml",
+      "sessionSuffix": "7a71d21b",
+      "gitBlob": "79ab600a2207057bb50bbcf72849417528e61857",
+      "sha256": "7f6e3a5ba370f9b5e2da8967e79bc77e4f4f3666d8870ffad349eea52e44dca0",
+      "bytes": 6295,
+      "name": "q151 D150 fixed-patch natural B",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-d150-fixed-b-7a71d21b.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d150_reference_clamps.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "solve_reference_d150.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d150-release-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-d150-release-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "471ffc5460e699f37367aab28ff8eaae35e652e1",
+      "sha256": "b80ffb6f82208bc707fceda9f8b7b58d5f7816f62203b7e51de198f34cc0ccc2",
+      "bytes": 4028,
+      "name": "q151 D150 independent releases dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-d150-release-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/run_d150_release.py"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_d150_release.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d45-next-7a71d21b.yml",
+      "archivedPath": "mechanics-q151-d45-next-7a71d21b.yml",
+      "sessionSuffix": "7a71d21b",
+      "gitBlob": "80deebd7c0001749d6d1a7538ef4b1fd0c8fd1a8",
+      "sha256": "d01b0231bd7b08750408cab95d1eb995a5749883bdbcbdec29002de1f2b1dca6",
+      "bytes": 4124,
+      "name": "q151 D150 45 degree next stationary face refinement",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-d45-next-7a71d21b.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d45_next.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "continue_d45_faces.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d45-replay-check-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-d45-replay-check-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "6376308c1b6734684cbeabd13884fe0034d1e57b",
+      "sha256": "c5901a5b9e3b967445d3fb05010aa54d370f9c64b8db84b604a347b2a8236e57",
+      "bytes": 11628,
+      "name": "q151 D45 local-input replay contract dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-d45-replay-check-dc37bdca.yml"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "local_replay.py",
+        "run_d150_45_refinement.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-d90-e192-7a71d21b.yml",
+      "archivedPath": "mechanics-q151-d90-e192-7a71d21b.yml",
+      "sessionSuffix": "7a71d21b",
+      "gitBlob": "c9accca4b6a5cbf8a8780dcb05dd9b9b96d4a7f9",
+      "sha256": "897e9f9bfa25d569253f75ccbbd666b4e5d2b9c4fdc35930e496a380e98c06c2",
+      "bytes": 7922,
+      "name": "q151 D150 90-degree radial C1 continuation 7a71d21b",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_d90_e192.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "extend_controlled_d90.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "693b1e4a04f054767b82396198a8fd066ccb52d1",
+      "sha256": "6b3ccfdf030037757cff71447c52450aae4f4aa931afbd7faacc0b2bff4225b8",
+      "bytes": 3917,
+      "name": "q151 shell mechanics dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_refinement.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-final-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-final-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "0ed716286945ee5e9b2c126d94470e8d1b27b1e6",
+      "sha256": "5e6bb123103418b284a33647ce340ab161cc758b2a5ee303b78a957a1c9ed1b6",
+      "bytes": 4048,
+      "name": "q151 final surface and Ritz checks dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-final-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_final.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_final_checks.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-h150-45-7a71d21b.yml",
+      "archivedPath": "mechanics-q151-h150-45-7a71d21b.yml",
+      "sessionSuffix": "7a71d21b",
+      "gitBlob": "78c28264558d4c24cc9e8e39b918f4c6635c0737",
+      "sha256": "6d86b6927df8d7b121b8fd0b390dddde5111503be275ca708f18d22c130b2bd8",
+      "bytes": 5479,
+      "name": "q151 H150 45 degree stationary face convergence 7a71d21b",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_h150_45.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "continue_h150_45.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-h150-45-face-readback-7a71d21b.yml",
+      "archivedPath": "mechanics-q151-h150-45-face-readback-7a71d21b.yml",
+      "sessionSuffix": "7a71d21b",
+      "gitBlob": "9c5d864a15cbb6f27b364fbdc7f950803f5f11c4",
+      "sha256": "e18f60cf49dbd686731572beec1f053b0eef3f0d6ce13a3c235446d145cb3b7e",
+      "bytes": 4080,
+      "name": "q151 H150 45-degree archived faces",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-h150-45-face-readback-7a71d21b.yml"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "check_h150_45_frozen.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-held-edge-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-held-edge-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "7a67f456c442e57f8eee4c15b4e3d2d9211311d3",
+      "sha256": "2d16375ea06d630e0104deada069b0cd9891df62f9d86436ae8ae9a0cdfb1dca",
+      "bytes": 4752,
+      "name": "q151 controlled one-sided clamp curvature dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_controlled_edge.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_controlled_edge.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-plot-torque-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-plot-torque-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "268427081bfa040cc80bd502d67e894074b9dc99",
+      "sha256": "9c5383faeaa5bc0197d2b72d4039ec573ae6585262f1f0164df28cc6c8fc0161",
+      "bytes": 5700,
+      "name": "q151 external phase torque figure dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-plot-torque-dc37bdca.yml"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "plot_report.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "1eb5bec0a5bfa18b4aea086edde2ced1860405cb",
+      "sha256": "96eec149bc5e47ecb507c41d62365db8e77a33a9e1c3fbf852789c5d79a862d1",
+      "bytes": 4185,
+      "name": "q151 natural revolution with held ends dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_reference_clamps.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_reference_clamps.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-edge-check-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-edge-check-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "56e61edfbe4223fc1c997e5bbd7ea63c9d40c75d",
+      "sha256": "ce92fcb83b01a9240ce89226be2c07a49f025c84e9175dc9b472c8f9b09a2670",
+      "bytes": 4278,
+      "name": "q151 independent B clamp-edge mode checks dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-edge-check-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_reference_clamps_edge_check.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "crosscheck_reference_clamps_edge.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-edge-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-edge-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "85cf7871e77bda67f6d3f00e0c31cee5c6480600",
+      "sha256": "5db1811a9e1b090dd585b2405962dbbbc0f04f393a4f81646382e39275add51b",
+      "bytes": 4880,
+      "name": "q151 C1 local clamp-edge curvature refinement dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-edge-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_reference_clamps_edge.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "refine_reference_clamps_edge.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-preload-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-preload-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "5b06a466d295caa3d10f1d50ac9c7e0655039ffc",
+      "sha256": "6d44b00753b29376f76734a50a0c1104381f687f9ae877151abe92814c8f153b",
+      "bytes": 4239,
+      "name": "q151 prescribed natural revolution clamp torque dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-preload-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_reference_clamps_preload.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "reference_clamps_preload.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-radial-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-radial-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "2d5519c68d7974c87bdfdde82feaff946f804d8d",
+      "sha256": "efa4544d201ad90949831219a5d4fd0b4b2ce5f0c385be32b4af1d7806dcd748",
+      "bytes": 4456,
+      "name": "q151 fixed-global B radial clamp convergence dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-radial-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/refine_reference_clamps_radial.py"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "refine_reference_clamps_radial.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-reference-clamps-refine-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-reference-clamps-refine-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "ce84b7cf166745a7e4223d5d86c7beec6527a531",
+      "sha256": "cc09425cce9bdb140779c0f8a329c9c0e289b192dd2d0aef2f5c3c8d877044b4",
+      "bytes": 4259,
+      "name": "q151 refined natural revolution with held ends dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-reference-clamps-refine-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_reference_clamps_refine.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "refine_reference_clamps.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-spectrum-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-spectrum-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "66a38509d1199e8449a23655349d2fc916878b71",
+      "sha256": "449bc5613f664529ae355674a38276f5607e2c1181a0eaeb4774bea30cc6874b",
+      "bytes": 2675,
+      "name": "q151 resolved phase spectrum dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-spectrum-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/check_phase_spectrum.py"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "check_phase_spectrum.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-stationary-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-stationary-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "ee57519345596e0c54c7255d212abd46504339cd",
+      "sha256": "36682521ad03b968f15db73ff0c189e30c33644ec2be251acf2ee281736aa3f7",
+      "bytes": 4142,
+      "name": "q151 H150 stationary refinement dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-stationary-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/run_h150_polish.py"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_h150_polish.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-summary-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-summary-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "0cc0ca5a361304890dbd25221bb8e496c07abe70",
+      "sha256": "f61e10fc3323af90673fea051afff051e5d35df2420b3ed2e44ccf98fc021186",
+      "bytes": 2764,
+      "name": "q151 engineering summary dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-summary-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_summary.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "build_summary.py"
+      ]
+    },
+    {
+      "originalPath": ".github/workflows/mechanics-q151-transverse-dc37bdca.yml",
+      "archivedPath": "mechanics-q151-transverse-dc37bdca.yml",
+      "sessionSuffix": "dc37bdca",
+      "gitBlob": "daf76e7caa193a2100dc82e8e46133c1820e731e",
+      "sha256": "8c734a72cf104ce762787c76264d40b8fdedc61271edeeb8a2fbe87c49e830a9",
+      "bytes": 3840,
+      "name": "q151 transverse mode check dc37bdca",
+      "triggers": {
+        "workflow_dispatch": "",
+        "push": {
+          "paths": [
+            ".github/workflows/mechanics-q151-transverse-dc37bdca.yml",
+            "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/run_request_transverse.json"
+          ]
+        }
+      },
+      "primaryScripts": [
+        "run_transverse_check.py"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "K": 176,
+  "run": "46863831316",
+  "source": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
+  "artifactId": 15605731888,
+  "archiveSHA256": "47ecb428717c21038ee1a3847ee63d1699e367fcb91538ea97a7e0a7cf2715cf",
+  "actualStateSHA256": "1530ce3e7bf0e7e62461d6516a336beb56fa1ded5067a1f6efb2b335efa8177d",
+  "previousStateSHA256": "184fdb3322cf57b386da22679251c55e9e41b1564308e50e78f7e298b6622442",
+  "actualG4SHA256": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e",
+  "nativeRelative": 0.0003294042099711767,
+  "G4Relative": 0.00028027316096779366,
+  "torqueRelative": 0.00023483417671004553,
+  "globalEnvelopeChanges": {
+    "faceMin": 0.007657554327853384,
+    "faceMax": 0.004973616852918679,
+    "faceVmMax": 0.0005380586510994733
+  },
+  "requiredPhysicalFaceChanges": {
+    "exterior/global/relativeAbsStrain": 0.004973616852918679,
+    "exterior/global/relativeVM": 0.0005380586510994733,
+    "exterior/collar/relativeAbsStrain": 0.007384400950540217,
+    "exterior/collar/relativeVM": 0.007339833111583951,
+    "interior/global/relativeAbsStrain": 0.006128399907740193,
+    "interior/global/relativeVM": 0.007319793384543004,
+    "interior/collar/relativeAbsStrain": 0.014336157038203803,
+    "interior/collar/relativeVM": 0.01440354418002477
+  },
+  "diagnosticSignedChanges": {
+    "exterior/strainMin": 0.007657554327853384,
+    "exterior/strainMax": 0.004973616852918679,
+    "exterior/vmMaxMPa": 0.0005380586510994733,
+    "exterior/collarStrainMin": 0.007384672665574475,
+    "exterior/collarStrainMax": 0.007384400950540217,
+    "exterior/collarVmMaxMPa": 0.007339833111583951,
+    "interior/strainMin": 0.0018257670175370717,
+    "interior/strainMax": 0.006128399907740193,
+    "interior/vmMaxMPa": 0.007319793384543004,
+    "interior/collarStrainMin": 0.014336157038203803,
+    "interior/collarStrainMax": 0.02024255065959819,
+    "interior/collarVmMaxMPa": 0.01440354418002477
+  },
+  "bothProjected": [
+    1.3206097608231097e-05,
+    4.899183479658585e-06
+  ],
+  "accepted": true,
+  "fineGlobalPeak": {
+    "MPa": 12.84672481640272,
+    "face": "exterior",
+    "side": 1,
+    "materialQ": 0.011288765011806217,
+    "geodesicPoleD": 0.7383519379928251,
+    "uDeg": 175.78125
+  },
+  "signedGlobal": [
+    -0.006482846510933373,
+    0.007049474332850524
+  ],
+  "G4EnergyNmm": 87.75663892392224,
+  "G4MembraneNmm": 2.985443473208094,
+  "G4BendingNmm": 84.77119545071415,
+  "amplitudeReactionN": 10.68786978665944,
+  "torqueNmmPerRad": 151.3012393303712,
+  "byPhysicalFace": {
+    "exterior": {
+      "strainMin": -0.006482846510933373,
+      "strainMax": 0.007049474332850524,
+      "vmMaxMPa": 12.84672481640272,
+      "collarStrainMin": -0.0017826287771233046,
+      "collarStrainMax": 0.0022408057618892715,
+      "collarVmMaxMPa": 2.983232452211714
+    },
+    "interior": {
+      "strainMin": -0.006297854987004825,
+      "strainMax": 0.006905125570107322,
+      "vmMaxMPa": 11.249414902993617,
+      "collarStrainMin": -0.0016975819652930153,
+      "collarStrainMax": 0.0014701581842215027,
+      "collarVmMaxMPa": 2.2576699542893257
+    }
+  },
+  "controlCosMm": 8.977427525441106,
+  "controlSinMm": -2.3282306526566328e-10,
+  "allArtifactMembersMatched": true,
+  "officialRunReceipt": "runs/46863831316/held-H150-45-K176/run.json",
+  "officialRunReceiptSHA256": "9f107b6d58e4ed2e676f83980dcdd96e298a7c0f428d371fa1a70f4f8301afe5",
+  "publishedReceiptCommit": "e6895172545d704fb0de1b067661a0a245dd2a0f",
+  "archiveAPIDigest": "sha256:47ecb428717c21038ee1a3847ee63d1699e367fcb91538ea97a7e0a7cf2715cf",
+  "archiveBytes": 147008,
+  "actualMemberSHA256": {
+    "H150-K160-G4.json": "077f6ae3fb43ba177ad2884287814ea2a2a96b504b996d11760029a6d9384c18",
+    "H150-K160-source.json": "536c0d60e7b8bc85a3a967ba7c8dc3baa90cbbbe59a3b9fe310e118a24d849f0",
+    "H150-K176-G4.json": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e",
+    "H150-K176-progress.json": "658d98cfc56b0392394aa6d5974d10991976a7746e7aad4d610b93e8ac7679c6",
+    "H150-K176-solve.json": "56fb06e65e728b3f270c2679954559c55b88443a93921efdc693af81f00da2fe",
+    "H150-K176-source.json": "b872aa96550967eb80402e34b59e1f230f636c2503463a2be717f6712b6bb733",
+    "comparison.json": "fd7a1e4123bee67bd1e859a3d760dc10d7183461f980e723c5ff8f5b828f1e85",
+    "heldPathPositive-extra-s176-u384-k176-m30-w0.05-centralEven-fullLobe-forward-45.npz": "1530ce3e7bf0e7e62461d6516a336beb56fa1ded5067a1f6efb2b335efa8177d"
+  },
+  "globalCompressionHotspot": {
+    "strain": -0.006482846510933373,
+    "face": "exterior",
+    "side": 1,
+    "materialQ": 0.11227794642981144,
+    "geodesicPoleD": 0.7044625591080752,
+    "uDeg": 355.78125,
+    "collarFraction": 12.089251182161501
+  },
+  "globalTensionHotspot": {
+    "strain": 0.007049474332850524,
+    "face": "exterior",
+    "side": -1,
+    "materialQ": 0.15671225002509384,
+    "geodesicPoleD": 0.6895515465731024,
+    "uDeg": 53.4375,
+    "collarFraction": 11.791030931462045
+  },
+  "nativeStationaryEnergyNmm": 87.75715618422366,
+  "fdAuditAcceptedStepTriple": [
+    0.1024,
+    0.0512,
+    0.0256
+  ],
+  "grid": {
+    "K": 176,
+    "M": 30,
+    "nr": 176,
+    "nt": 384,
+    "phaseDeg": 45
+  },
+  "secondPhaseK192JobConclusion": "skipped",
+  "allSignedWithinTwoPercent": false,
+  "requestedPerFaceWithinTwoPercent": true
+}

@@ -1,5 +1,6 @@
 {
   "control_A90_scope": "Separate pre-C1 global-K checks and local E checks at fixed K96. No coupled K/E convergence rate or continuum error bound.",
+  "A45_signed_diagnostic_scope": "For A45, per_face_signed_VM_max_diagnostic is the largest relative change among all twelve signed-strain and VM values. The acceptance checks use the signed whole-shell envelope and the eight per-face absolute-strain and VM peaks.",
   "scope": "0.6 mm physical shell. A: fixed end patches, phase and full lobe amplitude prescribed. B: fixed patches with lobe amplitude free.",
   "relative_difference": "abs(fine-coarse)/abs(fine), dimensionless. U and both components use the same physical original-span G4.",
   "rows": [
@@ -187,8 +188,35 @@
     },
     {
       "case": "H150_A45",
-      "status": "pending",
-      "reason": "No accepted adjacent physical-face and residual receipts selected."
+      "status": "accepted",
+      "level": "K176",
+      "U_J": 0.08775663892392224,
+      "Um_J": 0.002985443473208094,
+      "Ub_J": 0.08477119545071414,
+      "G4": "results/runs/46863831316/held-H150-45-K176/H150-K176-G4.json",
+      "residual": 4.899183479658585e-06,
+      "residual_kind": "projected",
+      "adjacent": {
+        "pair": "K160 -> K176",
+        "U": 0.00028027316096779366,
+        "torque": 0.00023483417671004553,
+        "per_face_abs_VM_max": 0.01440354418002477,
+        "signed_envelope_VM_max": 0.007657554327853384,
+        "native_U": 0.0003294042099711767,
+        "per_face_signed_VM_max_diagnostic": 0.02024255065959819
+      },
+      "evidence": [
+        "results/runs/46863831316/held-H150-45-K176/comparison.json",
+        "results/runs/46863831316/held-H150-45-K176/H150-K176-source.json"
+      ],
+      "exterior_abs_strain_pct": 0.7049474332850524,
+      "exterior_VM_MPa": 12.84672481640272,
+      "interior_abs_strain_pct": 0.6905125570107322,
+      "interior_VM_MPa": 11.249414902993617,
+      "run": 46863831316,
+      "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
+      "run_receipt": "results/runs/46863831316/held-H150-45-K176/run.json",
+      "G4_sha256": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e"
     },
     {
       "case": "D150_A45",
@@ -205,7 +233,8 @@
         "U": 0.00026399325689806556,
         "torque": 0.00019676859869368629,
         "per_face_abs_VM_max": 0.019505766633747344,
-        "signed_envelope_VM_max": 0.006485506515455818
+        "signed_envelope_VM_max": 0.006485506515455818,
+        "per_face_signed_VM_max_diagnostic": 0.019505766633747344
       },
       "evidence": [
         "results/runs/46866644043/held-d150-45/D150-45-adjacent.json"
@@ -262,6 +291,10 @@
     "results/fixed_b_faces/DK104.json": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
     "results/fixed_b_faces/DE96.json": "7080dfb88bba82ee1eed56d62e88f130ca73a99c1be17c6f5ce54b5edaf63b56",
     "results/runs/46840612420/reference-held-d150/run.json": "429473f4a4b41080022d300a4f3c596957e80d215485335541381e48611ade78",
+    "results/runs/46863831316/held-H150-45-K176/run.json": "9f107b6d58e4ed2e676f83980dcdd96e298a7c0f428d371fa1a70f4f8301afe5",
+    "results/runs/46863831316/held-H150-45-K176/comparison.json": "fd7a1e4123bee67bd1e859a3d760dc10d7183461f980e723c5ff8f5b828f1e85",
+    "results/runs/46863831316/held-H150-45-K176/H150-K176-source.json": "b872aa96550967eb80402e34b59e1f230f636c2503463a2be717f6712b6bb733",
+    "results/runs/46863831316/held-H150-45-K176/H150-K176-G4.json": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e",
     "results/runs/46866644043/held-d150-45/run.json": "489bcda372265a445b234625f8b28085c30a309c077f0b05f7ec8ff35ea565b1",
     "results/runs/46866644043/held-d150-45/D150-45-adjacent.json": "84d48102950251b081b4a0756785d77c27fbff60df3caa313e306d9f0e5385f2",
     "results/runs/46866644043/held-d150-45/D150-K176-G4.json": "51bff81dc33ab709a39ce3e5e5121db639e9764649896427c8d08f0c8a6ab63e"

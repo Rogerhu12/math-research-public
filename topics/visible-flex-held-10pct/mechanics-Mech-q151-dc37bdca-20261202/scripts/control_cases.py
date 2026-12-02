@@ -213,7 +213,8 @@ def a45(ev, size, directory):
         residual=native['projectedGradientInf']
         adjacent=dict(pair=f"K{c['coarseK']} -> K{k}", U=c['G4EnergyRelative'],
                       torque=c['nativeRelative']['torqueNmmPerRad'], per_face_abs_VM_max=max(c['perFaceRequiredRelative'].values()),
-                      signed_envelope_VM_max=max(c['globalSignedAndVMRelative'].values()), native_U=c['nativeRelative']['nativeUNmm'])
+                      signed_envelope_VM_max=max(c['globalSignedAndVMRelative'].values()), native_U=c['nativeRelative']['nativeUNmm'],
+                      per_face_signed_VM_max_diagnostic=c['maximumSignedDiagnostic'])
         evidence=['comparison.json',f'H150-K{k}-source.json']
     else:
         c = ev.published(directory,'D150-45-adjacent.json')
@@ -226,7 +227,8 @@ def a45(ev, size, directory):
         delta=hi['relativeToFiner']
         adjacent=dict(pair=f"K{lo['K']} -> K{k}", U=delta['G4UNmm'],torque=delta['torqueNmmPerRad'],
                       per_face_abs_VM_max=f['maximumRequestedRelative'],
-                      signed_envelope_VM_max=max(delta[n] for n in ('surfaceMin','surfaceMax','vonMisesMPa')))
+                      signed_envelope_VM_max=max(delta[n] for n in ('surfaceMin','surfaceMax','vonMisesMPa')),
+                      per_face_signed_VM_max_diagnostic=f['maximumSignedRelative'])
         evidence=['D150-45-adjacent.json']
         residual=hi['projectedGradientInf']
     name=f'{size}-K{k}-G4.json'
@@ -253,6 +255,7 @@ def main():
         if row['status'] == 'accepted':
             row['G4_sha256'] = ev.inputs[row['G4']]
     output=dict(control_A90_scope='Separate pre-C1 global-K checks and local E checks at fixed K96. No coupled K/E convergence rate or continuum error bound.',
+                A45_signed_diagnostic_scope='For A45, per_face_signed_VM_max_diagnostic is the largest relative change among all twelve signed-strain and VM values. The acceptance checks use the signed whole-shell envelope and the eight per-face absolute-strain and VM peaks.',
                 scope='0.6 mm physical shell. A: fixed end patches, phase and full lobe amplitude prescribed. B: fixed patches with lobe amplitude free.',
                 relative_difference='abs(fine-coarse)/abs(fine), dimensionless. U and both components use the same physical original-span G4.',
                 rows=rows,input_file_sha256=ev.inputs)

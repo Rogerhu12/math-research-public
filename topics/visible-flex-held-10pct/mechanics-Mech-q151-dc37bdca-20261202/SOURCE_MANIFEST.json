@@ -100,7 +100,7 @@
       "run": 46743470285,
       "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
       "scope": "H150 constrained Newton/Krylov stationarity polish in K80 and K96",
-      "completion_and_convergence": "Completed. Both K80/K96 and both45/90-degree states satisfy the original2e-5 projected-stationarity tolerance. Adjacent energy and phase-torque targets pass1%. Scope correction: the old signed-strain/VM crosscheck and stored held_K80/K96_G4 files cover90 degrees only. Actual45-degree saved fields were read independently on original-span G4 byrun46862625861 and did not pass the physical-face peak gate; necessary higher refinements continue inrun46863831316. The90-degree separate C1 clamp-edge enrichment remains accepted."
+      "completion_and_convergence": "Completed. Both K80/K96 and both45/90-degree states satisfy the original2e-5 projected-stationarity tolerance. Adjacent energy and phase-torque targets pass1%. Scope correction: the old signed-strain/VM crosscheck and stored held_K80/K96_G4 files cover90 degrees only. Actual45-degree saved fields were read independently on original-span G4 byrun46862625861 and did not pass the physical-face peak gate; necessary higher refinements were completed and accepted atK176 inrun46863831316. The90-degree separate C1 clamp-edge enrichment remains accepted."
     },
     {
       "run": 46743470377,
@@ -241,7 +241,7 @@
       "run": 46863831316,
       "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
       "scope": "Independent H15045 K112 and only necessary adjacent refinements from the actual K96 stationary field.",
-      "completion_and_convergence": "K160 has an actual stationary field (projected residual1.3206097608e-5). K144-to-K160 G4 U/torque changes0.0169554%/0.00266056% and all original global surface gates pass(max0.946269%); two interior-collar physical-face gates still fail2%(maxabs strain2.686192%,VM2.692058%). Only necessary K176 proceeds from actualK160. H15045 is not yet accepted.",
+      "completion_and_convergence": "Completed successfully at 2026-12-02T12:55:40Z. Actual K160-to-K176 accepted under all frozen required gates: projected residual4.899183479658585e-6; native/G4 energy relative changes0.0003294042099711767/0.00028027316096779366; torque0.00023483417671004553; original global signed-strain/VM maximum0.007657554327853384; eight required per-face maximum-absolute-strain/VM maximum0.01440354418002477. K192 skipped. The supplemental smaller interior-collar tensile-strain diagnostic is0.02024255065959819 and is preserved as above2%; it was never an additional required gate. Old unaccepted checkpoints remain unchanged.",
       "actual_checkpoint_artifacts": [
         {
           "K": 144,
@@ -262,8 +262,26 @@
           "gate_receipt": "results/H150_45_K160_gate_receipt.json",
           "gate_receipt_sha256": "ceaa38b3612a1901c44503cfaa46223a2989069c5ae7392be6d6e04b0851105e",
           "receipt_commit": "5e646ef12a02f8b3a8647d5b398e4ecad4b05bf7"
+        },
+        {
+          "K": 176,
+          "artifact_id": 15605731888,
+          "zip_sha256": "47ecb428717c21038ee1a3847ee63d1699e367fcb91538ea97a7e0a7cf2715cf",
+          "zip_bytes": 147008,
+          "state_sha256": "1530ce3e7bf0e7e62461d6516a336beb56fa1ded5067a1f6efb2b335efa8177d",
+          "G4_sha256": "f5c37ac337fd5b8a12350a35adb1bf711099e2f53905cec3d819404147ca8c8e",
+          "gate_receipt": "results/H150_45_K176_final_audit.json",
+          "gate_receipt_sha256": "7be6149a66b54fec29d0b399f03365a5741049fe5914b5591a7a830a54937a0a",
+          "receipt_commit": "e6895172545d704fb0de1b067661a0a245dd2a0f",
+          "official_run_json_sha256": "9f107b6d58e4ed2e676f83980dcdd96e298a7c0f428d371fa1a70f4f8301afe5",
+          "all_actual_artifact_members_verified": true
         }
-      ]
+      ],
+      "final_accepted_level": 176,
+      "K192_job": {
+        "id": 143477421144,
+        "conclusion": "skipped"
+      }
     },
     {
       "run": 46866644043,
@@ -287,24 +305,25 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "872163c6a69500131e85b5d39efbfcfc3dee303f",
-    "last_actual_pull_private_main": "3f0e11432b3b0172babf7a1a67e917607460ae1c",
-    "last_actual_pull_context": "Independent public/private actual pulls completed12:49:29 and12:49:38UTC, respectively. Public root/topic and private root README blobs remain unchanged. H15045 K176 continues; no private files were edited or pushed.",
+    "last_actual_pull_public_main": "4ceb0a5d2070bc7b3352780d797f506f4acaae02",
+    "last_actual_pull_private_main": "323911270d5216cbc196fe6af1384739e13f7d1d",
+    "last_actual_pull_context": "Public actual pull completed13:01:53UTC with unchanged root/topic README blobs. After host recovery and removal of a verified stale empty task-checkout index lock, private actual pull completed13:08:37UTC with unchanged README blob. Closing archive freezes the13:01 public checkout; no private edit or push.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-02T12:49:38.760987+00:00",
+    "last_actual_pull_verified_UTC": "2026-12-02T13:08:37.812360+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
-    "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
+    "last_terminal_retry_outcome": "The execution host disconnected during closing edits; supported GitHub reads and unreferenced blob creation preserved all drafts. Host later recovered with the public checkout intact; final files were saved and summary execution reverified.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
     "continuation_private_partial_clone_head": "cd21182b451289615a653055c50027dbc13e3037",
     "continuation_private_pull": "Completed after recreating the missing scratch directory and partial clone; only process-scoped command-line authentication was used.",
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
-    "last_actual_pull_private_UTC": "2026-12-02T12:49:38.760987+00:00",
-    "last_actual_pull_public_UTC": "2026-12-02T12:49:29.582920+00:00",
-    "last_public_actual_pull_UTC": "2026-12-02T12:49:29.582920+00:00",
-    "last_public_actual_pull_origin_head": "872163c6a69500131e85b5d39efbfcfc3dee303f",
-    "last_private_actual_pull_UTC": "2026-12-02T12:49:38.760987+00:00",
-    "last_private_actual_pull_head": "3f0e11432b3b0172babf7a1a67e917607460ae1c"
+    "last_actual_pull_private_UTC": "2026-12-02T13:08:37.812360+00:00",
+    "last_actual_pull_public_UTC": "2026-12-02T13:01:53.350884+00:00",
+    "last_public_actual_pull_UTC": "2026-12-02T13:01:53.350884+00:00",
+    "last_public_actual_pull_origin_head": "4ceb0a5d2070bc7b3352780d797f506f4acaae02",
+    "last_private_actual_pull_UTC": "2026-12-02T13:08:37.812360+00:00",
+    "last_private_actual_pull_head": "323911270d5216cbc196fe6af1384739e13f7d1d",
+    "last_cloud_check_public_main": "44d7eceff88c624c2cadb3faaaf1568e4c03e73a"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
@@ -346,7 +365,8 @@
       "public_initial_read_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
       "rule_blobs_unchanged": true,
       "user_scope": "Engineering continuation only; preserve research README, QUEUE, HANDOFF and all accepted results.",
-      "report_first_commit": "acece81a0c58dc9c34b12c1e7cc3b5e3c1cd783d"
+      "report_first_commit": "acece81a0c58dc9c34b12c1e7cc3b5e3c1cd783d",
+      "final_status": "All six control cases accepted under their frozen required gates; final report covers all six engineering questions, retains failed/interrupted history and finite-space limits, and archives25 task workflows."
     }
   ],
   "D150_reference_coordinate_audit": {
@@ -411,7 +431,8 @@
     "readbackRun": 46862625861,
     "comparisonSHA256": "f3a5b8e25b8ad588fd9e112666890db3edea1fccb0776cc7bae3f74450447063",
     "localInterruption": "results/h150_45_local_readback_interruption.json",
-    "note": "The original H150 crosscheck surface columns refer only to90 degrees. Preserve its bytes, correct the interpretive scope, and refine only unresolved45-degree quantities."
+    "note": "The original H150 crosscheck surface columns refer only to90 degrees. Preserve its bytes, correct the interpretive scope, and refine only unresolved45-degree quantities.",
+    "completion": "Original K80/K96 surface failure retained; necessary actual-field continuation accepted atK160-to-K176 inrun46863831316."
   },
   "D150_45_K144_to_K160": {
     "parameters": "parameters/d45_continuations/K144_to_K160.json",
@@ -442,12 +463,13 @@
     "status": "Completed and accepted atK176; no next-level request."
   },
   "control_cases_summary": {
-    "scope": "Small-JSON physical summary with separate pre-C1 K checks and fixed-K C1 local checks. Five accepted final controls including D15045 K176; H15045 remains pending.",
+    "scope": "Six accepted final controls from48 small JSON inputs: H150/D150 A45 atK176, H150 A90 K96/E96, D150 A90 K96/E192, H150/D150 fixed-patch naturalB K104/E96. Preserve separate pre-C1 global-K and fixed-K C1 local-E checks; do not imply coupled continuum convergence. A45 twelve signed/VM values remain supplemental diagnostics.",
     "filesSHA256": {
-      "scripts/control_cases.py": "d9d0b9a2eb266bfedeb1665ea0637c7d8ecacecf10a828f6be75bf5254a1c043",
-      "results/control_cases.json": "affc46fa66b8c12afed2861f613f3e4b4c57329ef8347bf73127e58c74451362",
-      "results/control_cases.csv": "e130fdae630fad1806b9a70c407c9baeaff1525c2bbb296c8f1c118d5e355b50"
-    }
+      "scripts/control_cases.py": "6ebd2e650c8ecc6487ec8f6ac4ac2ce1e254c5475872fdf186d0b36cad310b71",
+      "results/control_cases.json": "2188055c3099424d3d3190c3b604bd385e18645dfc293afe1e353be590fbe512",
+      "results/control_cases.csv": "9651e6e00a23ec9b482c0b346076a05bfb1257e827a0f1ed7aaad333e4835b0f"
+    },
+    "final_generator_execution": "After execution-host recovery, the modified standard-library helper was actually executed against the48 published small inputs. JSON and LF CSV matched the final SHA256 hashes exactly. No equilibrium was rerun."
   },
   "full_phase_surface_csv_scope": {
     "run": 46715502967,
@@ -473,5 +495,18 @@
       "results/runs/46749608839/reference-held-edge-check/fixed-local-global-crosscheck.json": "afac530cb51fe652c3c8fb537d1f26182a8d89e8d79be1929d936a4ef1f5a1f2"
     },
     "scope": "No independent final K104/E96 or D150 full Hessian spectrum was computed; accepted final-field stationarity and peak convergence are reported separately."
+  },
+  "workflow_archive": {
+    "source_commit": "4ceb0a5d2070bc7b3352780d797f506f4acaae02",
+    "workflow_count": 25,
+    "old_session_count": 20,
+    "continuation_session_count": 5,
+    "index": "workflows/index.json",
+    "index_sha256": "e601a83e57158de8b448482d1c1e9b3fc5c5ce2d5fda07a9e379290c00781e3d",
+    "guide": "workflows/ARCHIVE.md",
+    "guide_sha256": "6e4dcb5bef5dda213df993c59443cd973b300a82eca4a651368e9a944fdabc59",
+    "generator": "workflows/prepare_workflow_archive.py",
+    "generator_sha256": "65a92b3816caed663c81070ced7a57f6beb25129b2bad721171ef19ec3b65267",
+    "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   }
 }
