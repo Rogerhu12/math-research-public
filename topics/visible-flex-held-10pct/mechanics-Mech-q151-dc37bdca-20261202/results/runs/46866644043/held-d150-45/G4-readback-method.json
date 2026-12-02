@@ -1,0 +1,8 @@
+{
+  "method": "batched identical harmonic lookup",
+  "patchedModule": "held_peak.Basis",
+  "optimizerBasisModified": false,
+  "originalConstructionBlockRings": 120,
+  "originalApplicationBlockRings": 12,
+  "basisCheckSHA256": "90c455e95b98740dbf30ccb0065b6aeafd92c36a81e5afc79a476f3e6d6dd1ee"
+}

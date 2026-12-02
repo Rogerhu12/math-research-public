@@ -1,0 +1,15 @@
+{
+  "K": 176,
+  "predecessorK": 160,
+  "predecessorSHA256": "6d5680d98670d98a10c4a97faa30cfd99447a11b40147f55719c6c3bbc0c6973",
+  "initialCheck": {
+    "physicalU": 86.61280637854334,
+    "independentlyScaledU": 86.61280637854334,
+    "UrelativeError": 0.0,
+    "amplitudeGradientNmm": 94.02945349012984,
+    "amplitudeCenteredFDNmm": 94.02945411167705,
+    "amplitudeDerivativeRelativeError": 6.610133190131927e-09,
+    "admissibleWhitenedGradientL2": 0.20701904236353896
+  },
+  "note": "Transferred initial field, not a stationary or accepted new solution."
+}
