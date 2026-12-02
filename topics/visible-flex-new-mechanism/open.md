@@ -79,3 +79,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 三二型有限解的真实全域缺口
 
 [完整27组实返](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)已使旧‘full3待返’结束。K8小幅只给.00011409D下界；.0005真实Gram .0002569且第五通量残留，.0015真曲率707.6。所有幅值的非刚性图像直径见证为0，仅说明该单侧见证未成功。真实全域/全时同g/厚度/宏观仍开，不重复该原固定材料的同27点。
+
+
+## 真肩与更宽肩的新实际门
+
+[.03实返及严格后继](notes/2026-12-02-returned-physical-shoulder-of-the-first-proved-graft.md)：大采样曲率仍需真frame有向点；已配5e926/a6c21/b395，首次两峰/六全盖盒，独立真实Dlower使actual reach比可严格否决。若只预算失败则保范围。c456/117289/75cac首次.06 whole-ruling，不以部分passed格代全域；接入后全法射门和共同g各仍开。
