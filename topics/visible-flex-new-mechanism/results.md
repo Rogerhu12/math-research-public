@@ -99,3 +99,6 @@
 
 
 - **2026-12-02 / 条件式完整二阶、三阶已证明**：[真实首模的二阶闭合及三阶共振](results/R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md)给均值自动兼容、真实腰c4、整个球极Hopf系数及不可用三阶腰k2消去的Wronskian积分；不代有限族。[真实四返回](notes/2026-12-02-actual-flat-pole-opposite-work-and-full-material.md)明确首模改善、连续第五功真两侧及两条完整材料失败，后继继续。
+
+
+- **2026-12-02 / 全函数重建与误差界已证明**：[旋转多项式核及其积因子恢复共同材料](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)给全球rank5线与rank2的精确充要条件、Hodge三步构造和全时间物理Gram界；此前实际近核没有满足零条件。归一curl、两侧内点、真实极模三阶相容三条新输入继续实际计算。

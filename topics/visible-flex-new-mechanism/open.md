@@ -104,3 +104,6 @@ Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853
 ## 2026-12-02：真首模改善、两侧O5与完整材料失配
 
 [实际四返回](notes/2026-12-02-actual-flat-pole-opposite-work-and-full-material.md)及[必要小态](computations/flat-pole-and-physical-work-actual-states-20261202.json)保全部费用/hash。新平顶index3通过局部κ及整正腰窗浮数充分量、固定beta首模精化，仍须全reach/连续根/宏帽；[真实二阶与三阶共振](results/R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md)给完整条件式二/三jet，继续联合C32=0和全非线性。两新连续谱侧O5趋−662.690/+331.346，需真正新内点及误差控制，未宣称严格零根。kernelCartesian仍Gram.02876；宏态接真实S/物理curl。闭皮大材料位移虽>.3D，Gram约6且法向翻片/耦合违反jet，接全g图与合法速度，不能将其认定完成。
+
+
+[公共核及积分因子定理](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)是精确零条件与定量充分界；实际近核未满足。已发布新真实S归一全闭合、真两侧内点、首模+C32及真实空间jet三个公开入口，接旧真实archive且每新g冻结后才精化。严格连续根/全有限族/嵌入/全时厚度继续。
