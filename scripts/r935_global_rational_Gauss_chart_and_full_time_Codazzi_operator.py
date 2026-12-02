@@ -234,7 +234,7 @@ def bisect_bernstein(a):
     return np.stack(left),np.stack(right[::-1])
 
 
-def all_time_polynomials(chart,M,dM):
+def all_time_polynomials(chart,M,dM,common_connection=False):
     """Return D and D^3 times the true Codazzi residual.
 
     M has shape (degree+1, space...,2,2). dM has derivative slot first,
@@ -266,6 +266,8 @@ def all_time_polynomials(chart,M,dM):
     d0=convolution(dd[0],delta,times)
     d1=convolution(dd[1],delta,times)
     full-=2*(mv(d0,chart.frames[1])-mv(d1,chart.frames[0]))
+    if common_connection:
+        return D,full,convolution(D,P,times)
     return D,full
 
 
@@ -438,3 +440,56 @@ def complete_read(ref,seed,opt):
         actual_determinant_error_three_times=determinant,shape_derivative_Gauss_tangency=normal_projection,
         analytic_Jac_vs_centered_difference=step_difference,minimum_reference_shape_norm=float(np.sqrt(np.min(pair(ref.B,ref.B)))),
         scope="full time, archived finite space, floating arithmetic")
+
+def common_connection_projection(chart,D,numerator,DP,cutoff=2.e-12):
+    """Best unconstrained common torsion-free correction at each material point.
+
+    The initial b0 is kept Codazzi exactly. The physical time L2 products
+    of the polynomial numerator are integrated by a degree-exact Gaussian
+    rule before the two-column solve. The computed norm is diagnostic
+    when the spatial input or rank is unresolved; no interval rank or
+    metric compatibility is inferred. D is retained for a holdout envelope.
+    """
+    degree=len(numerator)-1
+    t,w=np.polynomial.legendre.leggauss(degree+1)
+    t=(t+1)/2
+    V=np.stack([comb(degree,k)*t**k*(1-t)**(degree-k) for k in range(degree+1)],axis=1)
+    V*=np.sqrt(w/2)[:,None]
+    coord=lambda b:np.stack((b[...,0,0],np.sqrt(2.)*b[...,0,1],b[...,1,1]),axis=-1)
+    init=coord(chart.B)
+    full=coord(DP)
+    z=full-(np.sum(full*init,axis=-1)/chart.q)[...,None]*init
+    x,y=chart.frames
+    area=x[...,0]*y[...,1]-x[...,1]*y[...,0]
+    if np.any(area<=0.):
+        raise ArithmeticError("the normalized material columns lost positive orientation")
+    target=numerator/area[None,...,None]
+    a=np.einsum("kn,n...j->...kj",V,z,optimize=True)
+    b=np.einsum("kn,n...j->...kj",V,target,optimize=True)
+    u,sv,vh=np.linalg.svd(a,full_matrices=False)
+    # The true third singular value is zero by the exact initial row.
+    # Keep its measured relative size as a diagnostic, even when the
+    # first two temporal directions nearly coincide.
+    good=sv>cutoff*sv[...,:1]
+    good[...,2]=False
+    inv=np.divide(1.,sv,out=np.zeros_like(sv),where=good)
+    coef=(adj(vh)*inv[...,None,:])@(adj(u)@b)
+    pin=np.einsum("...i,...ij->...j",init,coef,optimize=False)
+    coef-=init[...,None]*pin[...,None,:]/chart.q[...,None,None]
+    same=np.einsum("k...i,...ij->k...j",full,coef,optimize=True)*area[None,...,None]
+    residual=numerator-same
+    # r vectors multiply ordinary entries (a,h,c). The orthonormal
+    # off-diagonal slot was sqrt(2)*h, so undo this scale exactly once.
+    r=adj(coef).copy()
+    r[...,1]*=np.sqrt(2.)
+    G=np.zeros(chart.B.shape[:-2]+(2,2,2))
+    G[...,0,0,1]=G[...,0,1,0]=-r[...,0,0]
+    G[...,1,0,0]=r[...,0,2]
+    G[...,1,1,0]=G[...,1,0,1]=r[...,1,2]
+    G[...,0,1,1]=-r[...,1,0]
+    G[...,0,0,0]=r[...,0,1]+r[...,1,2]
+    G[...,1,1,1]=-r[...,0,0]-r[...,1,1]
+    gauss=lambda v:np.einsum("kn,n...j->...kj",V,v,optimize=True)
+    return dict(numerator=residual,Gamma_difference=G,singular=sv,rank=np.sum(good,axis=-1),
+                original_squared_L2=np.sum(gauss(numerator)**2,axis=(-2,-1)),
+                remaining_squared_L2=np.sum(gauss(residual)**2,axis=(-2,-1)),denominator=D)
