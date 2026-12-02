@@ -1,0 +1,41 @@
+[
+  {
+    "blocks": {
+      "shooting": 2.1697129845045208e-07,
+      "cut": 0.0,
+      "far": 3.3123836327446933e-45
+    },
+    "norm": 2.1697129845045208e-07,
+    "A": 0.9964781069169618,
+    "D": 1.0,
+    "input_fingerprint": "30444116a84b9bc0a0d06d1f013f9b3535d27266435503a0abe87f81998eadba",
+    "output_sha256": "23d07a435a04945b765a96ce58e9a68b5222d54998040294f02c3d5a8be89925"
+  },
+  {
+    "blocks": {
+      "shooting": 3.9499542913732976e-10,
+      "cut": 0.0,
+      "far": 2.4441077258874275e-25
+    },
+    "norm": 3.9499542913732976e-10,
+    "A": 0.9964781069266678,
+    "D": 1.0,
+    "input_fingerprint": "3da656d6a656feef0f48aa4e1f7288dcfa998b671fb671c8a21179ab709f0ca7",
+    "output_sha256": "48df6d3bda4132ced654141f53f3fb88c83ae9bf0d1ad119e52aee8c57539091"
+  },
+  {
+    "blocks": {
+      "shooting": 3.9499542913732976e-10,
+      "cut": 0.0,
+      "far": 2.4441077258874275e-25
+    },
+    "norm": 3.9499542913732976e-10,
+    "A": 0.9964781069266678,
+    "D": 1.0,
+    "input_fingerprint": "83730320e917bef0649974396803ca10403532e96a998071645f9f8b90652ed9",
+    "output_sha256": "e8515c44b372adcce614f4032295ff3840556832b3bf1cb13db7078bf05d3080",
+    "fresh_jacobian": true,
+    "accepted_node_state": "68b2f3a21e5f4215a861104f416d0319d4c45f0ab950609fdaf2c524bb38ba3b",
+    "native_recovery_source": "1bf9796c31e3ef31d2fd5e25e70d14ca2644b97f7e55aa0a936c19448d4d0cde"
+  }
+]

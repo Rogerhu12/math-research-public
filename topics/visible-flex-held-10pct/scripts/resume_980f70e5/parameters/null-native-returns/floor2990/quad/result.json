@@ -1,0 +1,38 @@
+{
+  "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+  "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+  "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+  "root": "34854ea8576ff10fbf65bcaef1467fa3c6337f118d92d1797c9c383cc410e813",
+  "tangents": "bb92df3c6fef51f46551b877f9a4ca5a91741d39ea9022fc0aba4f8a9d18fc1a",
+  "original_state_bundle": "d36578461401acc21e714543e32909a7f50a9ead07d31bb5c4ab841fff309d0a",
+  "original_blocks": {
+    "shooting": 5.94058827047676e-11,
+    "cut": 0.0,
+    "far": 6.625730971489348e-45
+  },
+  "input": "e6b38abcbd396b63293e79fcebdb96a9142acdf378338de3293bdceab5012158",
+  "output": "f7b9c570f4af883e97e3153b8cfa9a8919cbb2af259cf790014cb5aabf046036",
+  "FJ_receipt": "48bac699c1b74ebf1381f0fc95bfed5bca1dd1e9dfa045179e8214f6290f6459",
+  "binding": "ac92eecc412a337e59ee717808c7fdae6e101311805aebc985c848a07a7cc32f",
+  "source_native": "e7827989626b5ddf937d5250f06dcef7a5242fd5765eb7ef92c40c154feb9ea6",
+  "binary": "3de83a27bce20accf5518ad9b2c8633e718c6296c7433308a2c8e6dbdd76365d",
+  "quad_return": "cee2003c2d1ca6b0a84064bc410ed512074aea3a06885f55ee68f45f0655cd6b",
+  "quad_source": "8344d28957dd1b5ca3d01bf74fe745c1815a43be445fa58586d89f89d46f9188",
+  "quad_driver": "e0132bd4a2a1643b173898a2275f7d21ab52bb8a1ff5c55080876d2930ef6a3d",
+  "cut": "eedc1cfd1b6dc5d3febf74d7429b5e2943e5edbd89ed2bf63598f7897869d858",
+  "reentry": {
+    "residual": 1.5025900343623037e-11,
+    "min_domain": 0.9936808978270579,
+    "physical_inner_slope": 7.278715179930503e-54,
+    "physical_inner_second": 2.215163130321855e-22,
+    "accepted": true,
+    "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+    "geometry": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+    "cut": "eedc1cfd1b6dc5d3febf74d7429b5e2943e5edbd89ed2bf63598f7897869d858",
+    "binding": "ac92eecc412a337e59ee717808c7fdae6e101311805aebc985c848a07a7cc32f"
+  },
+  "outer": "b901ed12193bc9c5ee536130bb165bf05afe25b8c696f30ba7299bdb169f6410",
+  "outer_report": "1d3344b2aa5c82fb30c23f8bf5d95a5c6e84e9d45e2dd33dd1b715b0c21536f0",
+  "original_outer_rows": 1.5025900343623037e-11,
+  "exterior_backward": 3.118401638026462e-14
+}

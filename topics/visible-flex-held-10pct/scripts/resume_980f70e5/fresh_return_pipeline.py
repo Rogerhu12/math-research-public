@@ -42,8 +42,8 @@ def stage_paths(stage):
     return core + shoulder + native + quad + ('shoulder-only', 'shoulder-bound', 'columns')
 
 
-def checkpoint(out, stage, *, target=TARGET, earned_case=None):
-    names = stage_paths(stage)
+def checkpoint(out, stage, *, target=TARGET, earned_case=None, parent_artifact='15589554169', extra=()):
+    names = stage_paths(stage) + tuple(extra)
     if earned_case is not None:
         names += ('earned-null-pair.json', 'actual-spectra.json', 'verified.json', 'null-return-commands.jsonl')
     paths = [name for name in names if (out/name).exists()]
@@ -55,7 +55,7 @@ def checkpoint(out, stage, *, target=TARGET, earned_case=None):
                 sources[str(file.relative_to(out))] = digest(file)
     report = out / ('checkpoint-' + stage + '.json')
     write(report, dict(phase=stage, snapshot_utc=datetime.now(timezone.utc).isoformat(), original_root=str(out),
-         parent_center_artifact='15589554169', reference_artifact='15490943896', target=target,
+         parent_center_artifact=parent_artifact, reference_artifact='15490943896', target=target,
          included=paths, small_receipts=sources))
     tar = out / ('checkpoint-' + stage + '.tgz')
     subprocess.run(['tar','-I','gzip -1','-cf',str(tar),'-C',str(out),*paths,report.name], check=True)
@@ -72,6 +72,50 @@ def verify_files(center, work, target, expected_target=TARGET):
     assert digest(prior / 'result.json') == CENTER_QUAD
     assert digest(anchor) == rev['field_sha256'] == read(prior/'result.json')['field'] == CENTER_FIELD
     return base, anchor, prior
+
+
+def physical_stage(phase, work, out, source, target, anchor, prior, prior_quad, row, field, geometry, workers, factors):
+    standard = TOPIC_SCRIPTS / 'resume_980f70e5'
+    center = source
+    base = work / 'reference/replay/field-021.npz'
+    assert digest(base) == REF and digest(prior/'result.json') == prior_quad
+    ring, native, quad = out/'annulus', out/'native', out/'quad'
+    shoulder = out/'shoulder/dirichlet-001'
+    single, bound, columns = out/'shoulder-only', out/'shoulder-bound', out/'columns'
+    ledger = out/'commands.jsonl'
+    if phase == 'native':
+        templates = [path.parent for path in (center/'template').rglob('design.json')
+                     if digest(path) == '8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d']
+        assert len(templates) == 1
+        run(ledger, 'all 1152 original stages and a fresh final F/J at the new field', standard/'new_affine_native.py',
+            '--ring', ring, '--target', target, '--base-field', base, '--anchor-field', anchor,
+            '--port', work/'reference/port32/linear-port.json', '--prior', prior, '--quad-prior-sha256', prior_quad,
+            '--template', templates[0], '--factory', center/'factory/bundle/topics/visible-flexible-closed-surface',
+            '--chord', center/'source-work/chord-source', '--out', native, '--workers', workers, '--span', 12, '--root-only')
+        rec = read(native/'original-root.json'); assert rec['field'] == digest(field) and rec['metric'] == row['metric']
+        for suffix,key in [('input','input'), ('output','output'), ('output.parallel.json','FJ_receipt')]:
+            assert digest(native/'final-wire'/('004.'+suffix)) == rec[key]
+    elif phase == 'quad':
+        run(ledger, 'binary128 all-node tangent, physical cut and original exterior', standard/'quad_affine_native.py',
+            '--ring', ring, '--target', target, '--native', native, '--out', quad)
+        gate = read(native/'quad-reentry.json')['reentry']
+        assert gate['accepted'] and read(quad/'result.json')['reentry'] == gate
+    elif phase == 'single':
+        run(ledger, '32 original one-sided shoulder variational columns', standard/'shoulder_only_dn.py', 'solve',
+            '--field', field, '--geometry', geometry, '--shoulder', shoulder,
+            '--source', center/'native-shoulder/bundle/topics/visible-flexible-closed-surface',
+            '--workspace', factors, '--out', single)
+    elif phase == 'bind':
+        run(ledger, 'bind the actual shoulder to its verified exterior', standard/'shoulder_only_dn.py', 'bind',
+            '--field', field, '--geometry', geometry, '--shoulder', shoulder,
+            '--one-sided', single/'shoulder-only.npz', '--native', quad, '--out', bound)
+    elif phase == 'columns':
+        run(ledger, '13 macro and all 32 physical height directions at the actual new center', standard/'new_physical_columns.py',
+            '--field', field, '--geometry', geometry, '--history', ring/'history.json',
+            '--native', quad, '--shoulder', shoulder, '--shoulder-dn', bound/'shoulder-dn.npz', '--out', columns)
+        result = read(columns/'receipt.json')
+        assert result['field'] == digest(field) and result['shape'] == [98,45] and result['cases'] == 45
+        assert result['true_cut'] == read(quad/'result.json')['cut'] and result['actual_outer'] == read(quad/'result.json')['outer']
 
 
 def main():
@@ -132,39 +176,7 @@ def main():
     if args.earned_null is not None:
         assert digest(field) == authenticated['field'] and digest(geometry) == authenticated['geometry']
         assert row['metric'] == authenticated['metric'] and row['target_sha256'] == token
-    if args.phase == 'native':
-        templates = [path.parent for path in (center/'template').rglob('design.json')
-                     if digest(path) == '8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d']
-        assert len(templates) == 1
-        run(ledger, 'all 1152 original stages and a fresh final F/J at the new field', standard/'new_affine_native.py',
-            '--ring', ring, '--target', target, '--base-field', base, '--anchor-field', anchor,
-            '--port', work/'reference/port32/linear-port.json', '--prior', prior, '--quad-prior-sha256', CENTER_QUAD,
-            '--template', templates[0], '--factory', center/'factory/bundle/topics/visible-flexible-closed-surface',
-            '--chord', center/'source-work/chord-source', '--out', native, '--workers', args.workers, '--span', 12, '--root-only')
-        rec = read(native/'original-root.json'); assert rec['field'] == digest(field) and rec['metric'] == row['metric']
-        for suffix,key in [('input','input'), ('output','output'), ('output.parallel.json','FJ_receipt')]:
-            assert digest(native/'final-wire'/('004.'+suffix)) == rec[key]
-    elif args.phase == 'quad':
-        run(ledger, 'binary128 all-node tangent, physical cut and original exterior', standard/'quad_affine_native.py',
-            '--ring', ring, '--target', target, '--native', native, '--out', quad)
-        gate = read(native/'quad-reentry.json')['reentry']
-        assert gate['accepted'] and read(quad/'result.json')['reentry'] == gate
-    elif args.phase == 'single':
-        run(ledger, '32 original one-sided shoulder variational columns', standard/'shoulder_only_dn.py', 'solve',
-            '--field', field, '--geometry', geometry, '--shoulder', shoulder,
-            '--source', center/'native-shoulder/bundle/topics/visible-flexible-closed-surface',
-            '--workspace', work/'e86e-one-sided-factors', '--out', single)
-    elif args.phase == 'bind':
-        run(ledger, 'bind the actual shoulder to its verified exterior', standard/'shoulder_only_dn.py', 'bind',
-            '--field', field, '--geometry', geometry, '--shoulder', shoulder,
-            '--one-sided', single/'shoulder-only.npz', '--native', quad, '--out', bound)
-    elif args.phase == 'columns':
-        run(ledger, '13 macro and all 32 physical height directions at the actual new center', standard/'new_physical_columns.py',
-            '--field', field, '--geometry', geometry, '--history', ring/'history.json',
-            '--native', quad, '--shoulder', shoulder, '--shoulder-dn', bound/'shoulder-dn.npz', '--out', columns)
-        result = read(columns/'receipt.json')
-        assert result['field'] == digest(field) and result['shape'] == [98,45] and result['cases'] == 45
-        assert result['true_cut'] == read(quad/'result.json')['cut'] and result['actual_outer'] == read(quad/'result.json')['outer']
+    physical_stage(args.phase, work, out, center, target, anchor, prior, CENTER_QUAD, row, field, geometry, args.workers, work/'e86e-one-sided-factors')
     progress = dict(phase=args.phase, field=digest(field), geometry=digest(geometry), metric=row['metric'],
                     target=token, prior_quad=CENTER_QUAD, utc=datetime.now(timezone.utc).isoformat())
     with (out/'stages.jsonl').open('a') as handle:
@@ -187,11 +199,11 @@ def refresh_rules():
         handle.write(json.dumps(record)+'\n')
 
 
-def watched_stage():
+def watched_stage(driver=None):
     import signal
     refresh_rules()
     args = [word for word in sys.argv[1:] if word != '--watch-rules']
-    proc = subprocess.Popen([sys.executable,'-u',str(Path(__file__).resolve()),*args], start_new_session=True)
+    proc = subprocess.Popen([sys.executable,'-u',str(Path(__file__).resolve() if driver is None else Path(driver).resolve()),*args], start_new_session=True)
     try:
         while True:
             try:

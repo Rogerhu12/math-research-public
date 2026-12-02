@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "verified_nonlinear_deep": true,
+  "saved_root": "34854ea8576ff10fbf65bcaef1467fa3c6337f118d92d1797c9c383cc410e813",
+  "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+  "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+  "scale": 0.9341000000000003,
+  "root_blocks": {
+    "shooting": 5.94058827047676e-11,
+    "cut": 0.0,
+    "far": 6.625730971489348e-45
+  },
+  "min_A": 0.9964786195761742,
+  "min_D": 1.0,
+  "J_shape": [
+    98,
+    32
+  ],
+  "bound_native_J": "7e07ce9736764cf6b7b09d54bef9df44657ca25c7abbb52147bbf305c7c2db97",
+  "verified_source": "1a5486e2f202f3b543412e73a6106aeba1b0ae44967af61884c3a0ac70767437",
+  "source_input": "7d82050559aa894c9cc3b170d04733871cc8dd9b9b1d758ed5cf6cda02bf0c5b",
+  "boundary_sha256": "eedc1cfd1b6dc5d3febf74d7429b5e2943e5edbd89ed2bf63598f7897869d858",
+  "full_trajectory_audit": "independent separate return",
+  "scope": "Actual complete nonlinear all-node root and its fresh full physical cut Jacobian, reproduced on the original physical kernel. All-sample interior trajectory metrics are recorded separately."
+}

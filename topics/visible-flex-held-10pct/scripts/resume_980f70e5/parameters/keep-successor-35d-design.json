@@ -1,0 +1,183 @@
+{
+  "actual_center": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "source_45": "6f845e4792ed9db073cfe7336edde6da06b2f2e99c2e1f45a5fd77815d933938",
+  "source_columns": "2f7c045b28bb116cfa881bef167a45f3212e91aa28d8af71e2154c742f380760",
+  "source_all_nodes": "9cf93040289d7f58383c3c43df731f7ed977eb3ccc7786a8891ec000d5209f04",
+  "source_deep": "08f153c5b7e00c37b6e4328e669d4887dfb737d461db4d71bc7c3bdb656c311f",
+  "source_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+  "measured_physical": "ea52de6eccd403cd3c628399cff34d4dce188af76f7593df0f67c8f8ec6f6380",
+  "previous": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "actual_G": 0.29918456943984495,
+  "center_shape": {
+    "minS": 0.046467405090593494,
+    "minD": 0.9936781046825127,
+    "maxK": 3.282695691308749,
+    "angles": 528,
+    "radial_fractions": [
+      0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+  },
+  "base_spectrum": [
+    0.00300893387982699,
+    0.21616158274294178
+  ],
+  "target_sha256": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+  "chosen": {
+    "iteration": 0,
+    "fraction": 0.5,
+    "affine_spectra": [
+      0.8230305046437142,
+      0.44525064690986144
+    ],
+    "corrected_spectra": [
+      0.9281206638147041,
+      0.8173171433280393
+    ],
+    "slope": {
+      "slope_circle": 0.7887623486758054,
+      "mixed_circle": 0.7877227559949588
+    },
+    "source_independent_upper": 8.928795674102e-08,
+    "independent": {
+      "affine_trace_independent": 2.6788565438364085e-06,
+      "linear_trace_independent": 6.889362918412721e-08,
+      "independent_original_budget": 8.928795674102e-08,
+      "origin_independent_sample": 4.878309667481272e-08
+    },
+    "G": 0.2990922947199224,
+    "full_original_affine": 0.007634733132722008,
+    "corrected_residual": 0.0010337734377060077,
+    "lambda_": 0.1342145544911485,
+    "quadratic_residual_l2": 0.010073625549276866,
+    "corrected_high1024": [
+      0.9281206638147134,
+      0.8173171433280393
+    ],
+    "affine_shape": {
+      "minS": 0.09987249398134274,
+      "minD": 0.9936618963019739,
+      "maxK": 3.26886513025319,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    },
+    "corrected_shape": {
+      "minS": 0.06532711196258822,
+      "minD": 0.993661945988644,
+      "maxK": 3.2779917115900026,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    },
+    "normalized_control": 0.027500000000000194
+  },
+  "history": [
+    {
+      "iteration": 0,
+      "fraction": 1.0,
+      "affine_spectra": [
+        1.0821815423618513,
+        0.6857625578824759
+      ],
+      "corrected_spectra": [
+        0.8942056151790452,
+        0.756340169598546
+      ],
+      "slope": {
+        "slope_circle": 0.5775246973516022,
+        "mixed_circle": 0.5775246973516031
+      },
+      "source_independent_upper": 8.928795674102e-08,
+      "independent": {
+        "affine_trace_independent": 1.0523768619931083e-05,
+        "linear_trace_independent": 8.902009287079708e-08,
+        "independent_original_budget": 8.928795674102e-08,
+        "origin_independent_sample": 4.878309667481272e-08
+      },
+      "G": 0.2990000199999998,
+      "full_original_affine": 0.030538932527701363,
+      "corrected_residual": 0.0045899934156736506,
+      "lambda_": 0.30360190964642036,
+      "quadratic_residual_l2": 0.04212709426624689
+    },
+    {
+      "iteration": 0,
+      "fraction": 0.5,
+      "affine_spectra": [
+        0.8230305046437142,
+        0.44525064690986144
+      ],
+      "corrected_spectra": [
+        0.9281206638147041,
+        0.8173171433280393
+      ],
+      "slope": {
+        "slope_circle": 0.7887623486758054,
+        "mixed_circle": 0.7877227559949588
+      },
+      "source_independent_upper": 8.928795674102e-08,
+      "independent": {
+        "affine_trace_independent": 2.6788565438364085e-06,
+        "linear_trace_independent": 6.889362918412721e-08,
+        "independent_original_budget": 8.928795674102e-08,
+        "origin_independent_sample": 4.878309667481272e-08
+      },
+      "G": 0.2990922947199224,
+      "full_original_affine": 0.007634733132722008,
+      "corrected_residual": 0.0010337734377060077,
+      "lambda_": 0.1342145544911485,
+      "quadratic_residual_l2": 0.010073625549276866,
+      "corrected_high1024": [
+        0.9281206638147134,
+        0.8173171433280393
+      ],
+      "affine_shape": {
+        "minS": 0.09987249398134274,
+        "minD": 0.9936618963019739,
+        "maxK": 3.26886513025319,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "corrected_shape": {
+        "minS": 0.06532711196258822,
+        "minD": 0.993661945988644,
+        "maxK": 3.2779917115900026,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "normalized_control": 0.027500000000000194
+    }
+  ],
+  "scope": "Linear physical seam and independent budget, and directly reassembled original affine plus historical correction spectra; new nonlinear root and target shoulder remain required."
+}

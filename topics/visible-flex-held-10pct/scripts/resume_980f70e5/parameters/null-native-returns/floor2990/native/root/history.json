@@ -1,0 +1,41 @@
+[
+  {
+    "blocks": {
+      "shooting": 1.806202247821142e-07,
+      "cut": 0.0,
+      "far": 3.312865485744674e-45
+    },
+    "norm": 1.806202247821142e-07,
+    "A": 0.9964786195680955,
+    "D": 1.0,
+    "input_fingerprint": "4415948bcec4d51c51bdb996e4254f34c893dd460ee50f149de90aa2d07d5bb9",
+    "output_sha256": "8b04b7278804f98f45a861d2b5a223427e130170648537e1186c03a355602348"
+  },
+  {
+    "blocks": {
+      "shooting": 5.94058827047676e-11,
+      "cut": 0.0,
+      "far": 6.625730971489348e-45
+    },
+    "norm": 5.94058827047676e-11,
+    "A": 0.9964786195761742,
+    "D": 1.0,
+    "input_fingerprint": "a4b4ef672513f664270dc8ea1c1789d86908078b3719733e6e96692d1a91b104",
+    "output_sha256": "2d767b530590d6f8fa05b9375a98114264dac686df162063e4a0d3bc862efd27"
+  },
+  {
+    "blocks": {
+      "shooting": 5.94058827047676e-11,
+      "cut": 0.0,
+      "far": 6.625730971489348e-45
+    },
+    "norm": 5.94058827047676e-11,
+    "A": 0.9964786195761742,
+    "D": 1.0,
+    "input_fingerprint": "dd08b3b2bab5bada4d3e392a6297d631f498c1b4b59a5083e876df1180e321ad",
+    "output_sha256": "f7b9c570f4af883e97e3153b8cfa9a8919cbb2af259cf790014cb5aabf046036",
+    "fresh_jacobian": true,
+    "accepted_node_state": "1c371404bf811deb4e72a78c088529adbb0c2a4c6e8f5a73beaf1c84a69ac54b",
+    "native_recovery_source": "48bac699c1b74ebf1381f0fc95bfed5bca1dd1e9dfa045179e8214f6290f6459"
+  }
+]

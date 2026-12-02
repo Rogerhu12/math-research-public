@@ -1,0 +1,16 @@
+{
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "input": "8312de1d3fcb75ff2dca5868b52739f5e522d02ef60f7109ed4e5c6191899e1e",
+  "output": "e8515c44b372adcce614f4032295ff3840556832b3bf1cb13db7078bf05d3080",
+  "root": "6ef75c0ceece19a581e49bc884dd44f4abb6015067ce46274b33d8dad034cc82",
+  "tangents": "2ea290bcbaca8d75103e9269f4f16b2ac8e6c442f55873bd283b34d6384c5631",
+  "FJ_receipt": "1bf9796c31e3ef31d2fd5e25e70d14ca2644b97f7e55aa0a936c19448d4d0cde",
+  "original_blocks": {
+    "shooting": 3.9499542913732976e-10,
+    "cut": 0.0,
+    "far": 2.4441077258874275e-25
+  },
+  "physical_endpoint_status": "Pending separate high precision full tangent and physical evaluation"
+}
