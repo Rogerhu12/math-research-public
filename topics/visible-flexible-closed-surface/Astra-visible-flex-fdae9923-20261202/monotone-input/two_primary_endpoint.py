@@ -56,14 +56,14 @@ def cutoff(y,w,side):
     p2=-60*q*(1-q)*(1-2*q)/(w*w)
     return p,p1,p2
 
-def angular_combinations(table,modes):
+def angular_combinations(table,modes,axis=0):
     desc=[(0,j,0) for j in range(3)]+[(3*m,j,p) for m in range(1,modes+1) for j in range(3) for p in (0,1)]
     def rot(v):return [-v[1],v[0],F(0)]
     out=[]
     for cc in table:
         x=[[F(0)]*3 for _ in range(3)]
         for v,(m,j,p) in zip(cc,desc):
-            v=F(float(v));x[0][j]+=(not p)*v
+            v=F(float(v))*(-1)**(axis*(m//3));x[0][j]+=(not p)*v
             x[1][j]+=p*m*v;x[2][j]-=(not p)*m*m*v
         j0,j1,jj=rot(x[0]),rot(x[1]),rot(rot(x[0]))
         out.append(x[0]+[a+b for a,b in zip(x[1],j0)]+[a+2*b+c for a,b,c in zip(x[2],j1,jj)])
@@ -85,46 +85,53 @@ def main():
     ph=meridian(a.radial)
     radii=[dyad(F(17,100)),ph[0][-1]]
     for t in (0,1):
-        sg=1-2*t;terms=[]
-        for ci,R in zip((0,-1),radii):
-            A=[F(float(a)) for a in sp.c[ci,[0,3]]];B=[F(float(a)) for a in sp.c[ci,[1,4]]]
-            pos=cuff_disk(R,A,sg,a.cuff)
-            # Derivative discrepancy is purely azimuthal on the material reflection axis.
-            du=dyad(-sg*sum(aa+m*bb for aa,bb,m in zip(A,B,(3,12))))
-            # True R*(1+f') uses R*lambda_m=(m-1/m)A exactly.
-            duu=dyad(sg*sum((m*m+1)*aa+2*m*bb-(m*m-1)*aa for aa,bb,m in zip(A,B,(3,12))))
-            terms.append((pos,du,duu))
-        found=[];failed=[]
-        for start,end in zip(knots,knots[1:]):
-            margins=[]
-            for q in (F(1,2),F(1,4),F(3,4),F(1,8),F(7,8)):
-                y=start+(end-start)*q;i=min(a.radial-1,int(y*a.radial))
-                rr,zz,dr,dz,drr,dzz=[v[i,0] for v in ph]
-                c=[p0.eval(y,j) for j in range(3)]
-                def radial(k):return sg*(c[k][0]+c[k][3])
-                def height(k):return sg*(c[k][2]+c[k][5])
-                def theta(k):return sg*(c[k][0]+3*c[k][1]+c[k][3]+12*c[k][4])
-                zero=I(0.)
-                xy=[dr+dyad(radial(1)),zero,dz+dyad(height(1))]
-                xu=[zero,rr+dyad(theta(0)),zero]
-                xyy=[drr+dyad(radial(2)),zero,dzz+dyad(height(2))]
-                xyu=[zero,dr+dyad(theta(1)),zero]
-                xuu=[-rr-dyad(sg*sum((m*m+1)*c[0][j]+2*m*c[0][j+1] for m,j in ((3,0),(12,3)))),zero,
-                      dyad(-sg*(9*c[0][2]+144*c[0][5]))]
-                for side,(width,(pos,du,duu)) in enumerate(zip((F(7,20),F(3,10)),terms)):
-                    h,h1,h2=map(dyad,cutoff(y,width,side))
-                    xy[0]=xy[0]+h1*pos;xu[1]=xu[1]+h*du;xyy[0]=xyy[0]+h2*pos
-                    xyu[1]=xyu[1]+h1*du;xuu[0]=xuu[0]+h*duu
-                if t:
-                    jets=[pc.eval(y,j) for j in (0,1,2)]
-                    for target,d,j in ((xy,1,0),(xu,0,3),(xyy,2,0),(xyu,1,3),(xuu,0,6)):
-                        for k in range(3):target[k]=target[k]+dyad(jets[d][j+k])
-                cr=cross(xy,xu);det=dot(cr,xyy)*dot(cr,xuu)-dot(cr,xyu).sq()
-                margin=max(float(det.a.min()),-float(det.b.max()))
-                if margin>0:margins.append(margin);break
-            if not margins:failed.append((float(start),float(end)))
-            else:found.append(max(margins))
-        print('physical endpoint nondevelopability',t,rawhash,sha,'analytic cells',len(knots)-1,
-              'nonzero witnesses',len(found),'minimum signed separation',min(found),'unresolved',failed,flush=True)
-        assert not failed
+        pending=list(zip(knots,knots[1:]));all_found=[]
+        for axis in (0,1):
+            sg=1-2*t;terms=[]
+            signs=(sg*(-1)**axis,sg)
+            pc=ExactSpline(kk,angular_combinations(c1,modes,axis))
+            for ci,R in zip((0,-1),radii):
+                A=[F(float(a)) for a in sp.c[ci,[0,3]]];B=[F(float(a)) for a in sp.c[ci,[1,4]]]
+                pos=cuff_disk(R,[A[0]*(-1)**axis,A[1]],sg,a.cuff)
+                # Derivative discrepancy is purely azimuthal on the material reflection axis.
+                du=dyad(-sum(ss*(aa+m*bb) for ss,aa,bb,m in zip(signs,A,B,(3,12))))
+                # True R*(1+f') uses R*lambda_m=(m-1/m)A exactly.
+                duu=dyad(sum(ss*(2*aa+2*m*bb) for ss,aa,bb,m in zip(signs,A,B,(3,12))))
+                terms.append((pos,du,duu))
+            found=[];failed=[]
+            for start,end in pending:
+                margins=[]
+                for q in (F(1,2),F(1,4),F(3,4),F(1,8),F(7,8)):
+                    y=start+(end-start)*q;i=min(a.radial-1,int(y*a.radial))
+                    rr,zz,dr,dz,drr,dzz=[v[i,0] for v in ph]
+                    c=[p0.eval(y,j) for j in range(3)]
+                    def radial(k):return signs[0]*c[k][0]+signs[1]*c[k][3]
+                    def height(k):return signs[0]*c[k][2]+signs[1]*c[k][5]
+                    def theta(k):return signs[0]*(c[k][0]+3*c[k][1])+signs[1]*(c[k][3]+12*c[k][4])
+                    zero=I(0.)
+                    xy=[dr+dyad(radial(1)),zero,dz+dyad(height(1))]
+                    xu=[zero,rr+dyad(theta(0)),zero]
+                    xyy=[drr+dyad(radial(2)),zero,dzz+dyad(height(2))]
+                    xyu=[zero,dr+dyad(theta(1)),zero]
+                    xuu=[-rr-dyad(sum(ss*((m*m+1)*c[0][j]+2*m*c[0][j+1]) for ss,m,j in zip(signs,(3,12),(0,3)))),zero,
+                          dyad(-signs[0]*9*c[0][2]-signs[1]*144*c[0][5])]
+                    for side,(width,(pos,du,duu)) in enumerate(zip((F(7,20),F(3,10)),terms)):
+                        h,h1,h2=map(dyad,cutoff(y,width,side))
+                        xy[0]=xy[0]+h1*pos;xu[1]=xu[1]+h*du;xyy[0]=xyy[0]+h2*pos
+                        xyu[1]=xyu[1]+h1*du;xuu[0]=xuu[0]+h*duu
+                    if t:
+                        jets=[pc.eval(y,j) for j in (0,1,2)]
+                        for target,d,j in ((xy,1,0),(xu,0,3),(xyy,2,0),(xyu,1,3),(xuu,0,6)):
+                            for k in range(3):target[k]=target[k]+dyad(jets[d][j+k])
+                    cr=cross(xy,xu);det=dot(cr,xyy)*dot(cr,xuu)-dot(cr,xyu).sq()
+                    margin=max(float(det.a.min()),-float(det.b.max()))
+                    if margin>0:margins.append(margin);break
+                if not margins:failed.append((start,end))
+                else:found.append(max(margins))
+            all_found+=found
+            print('physical endpoint nondevelopability',t,axis,rawhash,sha,'analytic cells',len(knots)-1,
+                  'cumulative nonzero witnesses',len(all_found),'minimum signed separation',min(all_found),'unresolved',[(float(a),float(b)) for a,b in failed],flush=True)
+            pending=failed
+            if not pending:break
+        assert not pending
 if __name__=='__main__':main()
