@@ -404,11 +404,28 @@ def complete_read(ref,seed,opt):
     absolute=0.
     normal_projection=0.
     step_difference=0.
+    joint=bool(opt.get("common_connection",False))
+    if joint:
+        gamma=np.empty((n,p,2,2,2))
+        singular=np.empty((n,p,3))
+        ranks=np.empty((n,p),dtype=int)
+        remaining=np.empty((n,p))
+        l2=np.empty((n,p,2))
     for lo in range(0,n,tile):
         s=slice(lo,min(lo+tile,n))
         ch=Chart(ref.B[s],ref.dB[:,s],ref.frames[:,s])
         m,dm=M[:,s],dM[:,:,s]
-        D,C=all_time_polynomials(ch,m,dm)
+        if joint:
+            D,C,DP=all_time_polynomials(ch,m,dm,common_connection=True)
+            fitted=common_connection_projection(ch,D,C,DP,float(opt.get("connection_relative_cutoff",2.e-12)))
+            gamma[s]=fitted["Gamma_difference"]
+            singular[s]=fitted["singular"]
+            ranks[s]=fitted["rank"]
+            _,remaining[s]=envelope(D,fitted["numerator"],depth)
+            l2[s,:,0]=fitted["original_squared_L2"]
+            l2[s,:,1]=fitted["remaining_squared_L2"]
+        else:
+            D,C=all_time_polynomials(ch,m,dm)
         floor[s],upper[s]=envelope(D,C,depth)
         for t in (.23,.57,1.):
             b=bval(m,t)
@@ -431,7 +448,7 @@ def complete_read(ref,seed,opt):
                 step_difference=float(np.max(abs((plus-minus)/(2*ep)-tangent)))
     live=np.isfinite(upper)
     best=lambda mask:float(np.max(upper[mask])) if np.all(live[mask]) else None
-    return dict(nodal_continuous_time_round_Codazzi=best(np.ones(n,dtype=bool)),
+    reading=dict(nodal_continuous_time_round_Codazzi=best(np.ones(n,dtype=bool)),
         core=best(abs(ref.x)<2.),ring=best((abs(ref.x)>=2.)&(abs(ref.x)<=5.8)),tips=best(abs(ref.x)>5.8),
         denominator_Bernstein_floor=float(np.min(floor)),time_bisections=depth,
         numerator_time_degree=6*(len(M)-1),time_fit_error=seed["temporal_fit_max"].tolist(),
@@ -440,6 +457,17 @@ def complete_read(ref,seed,opt):
         actual_determinant_error_three_times=determinant,shape_derivative_Gauss_tangency=normal_projection,
         analytic_Jac_vs_centered_difference=step_difference,minimum_reference_shape_norm=float(np.sqrt(np.min(pair(ref.B,ref.B)))),
         scope="full time, archived finite space, floating arithmetic")
+    if joint:
+        ix=np.linalg.norm(singular,axis=-1)>0.
+        svratio=np.divide(singular[...,1],singular[...,0],out=np.zeros_like(floor),where=ix)
+        rd=dict(rank_histogram=np.bincount(ranks.ravel(),minlength=3).tolist(),
+                singular_second_to_first_quantiles=np.quantile(svratio,[0.,.1,.5,.9,1.]).tolist(),
+                third_structural_null_roundoff=float(np.max(singular[...,2])),
+                equal_node_original_and_remaining_numerator_L2=np.sqrt(np.mean(l2,axis=(0,1))).tolist(),
+                fitted_nodal_all_time_Codazzi=float(np.max(remaining)) if np.all(np.isfinite(remaining)) else None,
+                actual_metricity=common_metricity_read(ref,gamma,float(opt.get("metricity_safe_h",.08))))
+        reading["shared_torsion_free_projection"]=rd
+    return reading
 
 def common_connection_projection(chart,D,numerator,DP,cutoff=2.e-12):
     """Best unconstrained common torsion-free correction at each material point.
@@ -493,3 +521,62 @@ def common_connection_projection(chart,D,numerator,DP,cutoff=2.e-12):
     return dict(numerator=residual,Gamma_difference=G,singular=sv,rank=np.sum(good,axis=-1),
                 original_squared_L2=np.sum(gauss(numerator)**2,axis=(-2,-1)),
                 remaining_squared_L2=np.sum(gauss(residual)**2,axis=(-2,-1)),denominator=D)
+
+def normalized_to_frame(der,cols):
+    a,b,h=cols[0,...,0],cols[1,...,0],cols[1,...,1]
+    rank=der[0].ndim-a.ndim
+    shape=a.shape+(1,)*rank
+    one=der[0]/a.reshape(shape)
+    two=(der[1]-b.reshape(shape)*one)/h.reshape(shape)
+    return one,two
+
+
+def common_metricity_read(ref,G,cut=.08):
+    """Test the differential metrizability identities for one fitted field.
+
+    This does not assert existence of a common metric. The rank-selected
+    field may fail to extend smoothly. The most direct checks avoid
+    division by the fixed Gaussian determinant h anywhere.
+    """
+    h=det2(ref.B)
+    eps=np.array([[0.,1.],[-1.,0.]])
+    Q=ref.Q
+    ambient=np.einsum("...ak,...kij,...bi,...cj->...abc",Q,G,Q,Q,optimize=True)
+    deltas=[]
+    co=np.cosh(ref.x)[:,None,None,None,None]
+    for d in (hp.dx(ambient,ref.x),hp.dq(ambient)):
+        deltas.append(np.einsum("...ak,...abc,...bi,...cj->...kij",Q,d*co,Q,Q,optimize=True))
+    d1,d2=normalized_to_frame(np.stack(deltas),ref.frames)
+    g1,g2=G[..., :,0,:],G[..., :,1,:]
+    R=times(h,eps)+d1[..., :,1,:]-d2[..., :,0,:]+g1@g2-g2@g1
+    P=-R@eps
+    grad=normalized_to_frame(ambient_gradient(P,Q,ref.x),ref.frames)
+    J=times(tr(ref.B),I2)-ref.B
+    dh=normalized_to_frame(pair(J,ref.dB),ref.frames)
+    cov=[dg+a@P+P@adj(a) for dg,a in zip(grad,(g1,g2),strict=True)]
+    metricity=np.stack([times(h,dg)-times(dv,P) for dg,dv in zip(cov,dh,strict=True)])
+    mn=lambda v:np.sqrt(np.sum(v*v,axis=(-2,-1)))
+    quant=lambda v:np.quantile(v,[0.,.1,.5,.9,.99,1.]).tolist()
+    bulk=abs(h)>cut
+    symm=P-adj(P)
+    doc=dict(nondivision_metricity_spatial_norm_quantiles=quant(np.sqrt(np.sum(mn(metricity)**2,axis=0))),
+             torsion_free_correction_norm_quantiles=quant(np.sqrt(np.sum(G**2,axis=(-3,-2,-1)))),
+             antisymmetric_forced_numerator_quantiles=quant(mn(symm)),curvature_trace_quantiles=quant(abs(tr(R))),
+             minimum_abs_h_for_quotient=float(cut),safe_fraction=float(np.mean(bulk)))
+    if np.any(bulk):
+        V=P[bulk]/h[bulk,None,None]
+        lam=np.linalg.eigvalsh((V+adj(V))/2)
+        doc.update(positive_symmetric_part_fraction=float(np.mean(np.min(lam,axis=1)>0.)),
+                   forced_inverse_symmetric_eigenvalue_min_quantiles=quant(lam[:,0]),
+                   forced_inverse_symmetric_eigenvalue_max_quantiles=quant(lam[:,1]),
+                   quotient_antisymmetry_max=float(np.max(mn(V-adj(V)))))
+    crossings=(h[:-1]*h[1:]<=0.)&(h[:-1]!=h[1:])
+    ix,ip=np.nonzero(crossings)
+    if len(ix):
+        # R vanishes at an actual parabolic point. Interpolate the ambient
+        # representation to avoid subtracting inconsistent tangent frames.
+        raw=Q@R@adj(Q)
+        f=h[ix,ip]/(h[ix,ip]-h[ix+1,ip])
+        near=raw[ix,ip]*(1-f[:,None,None])+raw[ix+1,ip]*f[:,None,None]
+        doc.update(meridian_crossing_count=len(ix),interpolated_parabolic_curvature_norm_quantiles=quant(mn(near)))
+    return doc
