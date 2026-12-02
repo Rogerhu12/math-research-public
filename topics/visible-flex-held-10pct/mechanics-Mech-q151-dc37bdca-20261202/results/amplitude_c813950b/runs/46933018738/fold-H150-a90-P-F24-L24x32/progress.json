@@ -1,0 +1,16 @@
+{
+  "run_id": "46933018738",
+  "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "case": "H150",
+  "level": "P-F24-L24x32",
+  "mode": "fold",
+  "label": "fold-H150-a90-P-F24-L24x32",
+  "at_utc": "2026-12-02T18:29:36.905191+00:00",
+  "elapsed_s": 180.920012214,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "{\"stage\": \"from_full_seed\", \"fraction\": 1.0, \"force\": 0.016642551627520118, \"residual\": 4.0788005238502315e-06}"
+  ],
+  "status": "progress only; not acceptance"
+}
