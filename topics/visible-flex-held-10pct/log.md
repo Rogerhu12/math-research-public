@@ -214,3 +214,8 @@ M40/M48父run46868944660两job已通过输入认证并实际进入全原F/J；e8
 ## 2026-12-02 12:05 UTC — two original null returns and their actual spectra
 
 登记[两新真场/肩和实际漏谱](notes/2026-12-02-980f70e5-null-original-returns.md)。root读两完整作业，亲验两肩ZIP/TAR与各16原小回执、field/geometry；两目标均完整fraction1，真实坡约.00041549且G保相应门，但同3905圈1024角漏谱RMS真增1.295/1.236、顶8径Hess增1.951/1.722，不继承线性预测验收。已审恢复与同圈谱源、全部阶段/归档约束，新增必要题外paid-null-native双job消费已有两真实环/肩，重求自身1152原根/FJ、高精图、真实物理和完整45；原根/FJ先单独保存。新源显式拒绝重复原ring/shoulder阶段。
+
+
+## 2026-12-02 12:13 UTC — actual higher angular roots and strict chart recovery
+
+登记[高角原根、真实新尾与物理恢复](notes/2026-12-02-980f70e5-paid-angular-roots.md)。M40/M48的1152原FJ与所有输入已独立读回；chart失败只有node0高度7.01e−46/2.68e−51归一漂移，保存原根后仅投影该线性cut节点、逐原行复验不变的shoot/far和正域。根完整审原流token/字节、静态模板重建、原/quad节点绑定及后继高环，新增本题必要恢复Actions仅接已付FJ，不重新Newton。原M40零提升全1152残差、M48真实模板匹配及三个原阶完整新尾表一并保留，不把共享分量小冒全角收敛。私库12:09真实pull468260ec76、根规则空差且QUEUE认领保留；下一双pull≤13:00 UTC。

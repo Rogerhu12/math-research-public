@@ -9,13 +9,14 @@ name: Held10 high angular annulus at the full fixed native cut
         description: Fixed native run attempt
         default: '1'
   workflow_run:
-    workflows: ['Held10 fixed a253 native port at original angular orders 40 and 48']
+    workflows: ['Held10 fixed a253 native port at original angular orders 40 and 48','Held10 recover paid high angular charts and physical cuts']
     types: [completed]
 permissions:
   contents: read
   actions: read
 jobs:
   annulus:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 340
     strategy:
@@ -28,7 +29,7 @@ jobs:
           graph: 15512648390
     env:
       TOPIC: topics/visible-flex-held-10pct
-      RULES_READ: 28777b9e6ecc415f856d93215556b485e9e5ca5e
+      RULES_READ: 1b32573eff51dd8da69648b830c131c783d31fcb
       MODES: ${{ matrix.order }}
       PARENT_RUN: ${{ github.event.workflow_run.id || inputs.native_run }}
       PARENT_ATTEMPT: ${{ github.event.workflow_run.run_attempt || inputs.native_attempt }}

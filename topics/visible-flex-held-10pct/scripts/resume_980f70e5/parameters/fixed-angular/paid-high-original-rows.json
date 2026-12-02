@@ -1,0 +1,147 @@
+{
+  "original_RK": 16,
+  "nodes": 1153,
+  "lower_root": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "geometry": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "common_scale_sha256": "6cae13d555d5c31f01d3d12e5965f1d36045ab9d9a895aa2ed0b524204f7fc14",
+  "common_q32_sha256": "eb59faf1e5d166c8934e959ae60dbfcb958ec88c895714d5e5993a4ca8293253",
+  "lower_metadata": "71b6cbb481aa673a26681ede0aadaf666d17286cf2f22d4985cf36b601313128",
+  "parser": "9177a8499517695deebf00907c64bdc08adc5e5fd2229c8987a2a7ac8ef6bb42",
+  "source_helpers": "858640363d14aca3d0dfebbf803dc1cc85a4ba7e7d91a10784acfef15a897da6",
+  "accepted": [
+    {
+      "m": 40,
+      "root": "be208fe79927cc629b28c2449f6662c635fb6fd5f8e03b4fa74e3ec68f4640b3",
+      "F": "287eda719a5d7a2a9dd1988956ad9948dd714ca92fe2f20687d873492561a2ff",
+      "input": "ca5abd4920720e862be74e7060ba06597714e975a06a05f21d48cbaafa388f1d",
+      "template": "5e8971cbd7907c17cb8e3a00d3fe0b7fa61875f84f1614edfa5845ecbc748103",
+      "raw_scaled_blocks": {
+        "shooting": 3.20499114603951e-11,
+        "cut": 7.006492321624085e-46,
+        "far": 3.317887980953395e-45
+      },
+      "canonical_scaled_blocks": {
+        "shooting": 3.20499114603951e-11,
+        "cut": 0.0,
+        "far": 3.317887980953395e-45
+      },
+      "guards": [
+        0.9964839542007945,
+        1.0
+      ],
+      "max_absolute_projection": 1.1677046969890595e-85,
+      "nonidentical_words": 5
+    },
+    {
+      "m": 48,
+      "root": "bee657e38ac55f3065a5de4c06d2975ed5623e1c9c424105f079f8fee522c927",
+      "F": "b55fa26803c42368b793fb93ff4821b02bc0d43b359b7e2aaca16395ca4f1935",
+      "input": "8a2e79c6d8dc6389eebcb7afbe74078d69b0a68e1ab21ab23e641305c1d8babd",
+      "template": "fecae941b075da43fa6965b3f5f2cf3325d4e44074313008f522d0668743d070",
+      "raw_scaled_blocks": {
+        "shooting": 3.20499114603951e-11,
+        "cut": 2.6727647100921956e-51,
+        "far": 3.317887980953395e-45
+      },
+      "canonical_scaled_blocks": {
+        "shooting": 3.20499114603951e-11,
+        "cut": 0.0,
+        "far": 3.317887980953395e-45
+      },
+      "guards": [
+        0.9964839542007945,
+        1.0
+      ],
+      "max_absolute_projection": 4.4544399146616346e-91,
+      "nonidentical_words": 12
+    }
+  ],
+  "norm": "Original h_i state scale; only cut heights replaced by the prescribed values after every original stage input was verified.",
+  "canonical_comparison": [
+    {
+      "orders": [
+        32,
+        40
+      ],
+      "peaks": {
+        "shared_Q": {
+          "value": 1.0945739680970982e-14,
+          "node": 661,
+          "mode": 2
+        },
+        "shared_pi": {
+          "value": 3.956518121605162e-09,
+          "node": 86,
+          "mode": 2
+        },
+        "new_Q": {
+          "value": 5.620051223087261e-16,
+          "node": 86,
+          "mode": 78
+        },
+        "new_pi": {
+          "value": 9.912951680235919e-09,
+          "node": 90,
+          "mode": 78
+        }
+      }
+    },
+    {
+      "orders": [
+        40,
+        48
+      ],
+      "peaks": {
+        "shared_Q": {
+          "value": 2.8172818040163017e-20,
+          "node": 86,
+          "mode": 80
+        },
+        "shared_pi": {
+          "value": 4.209755590652385e-13,
+          "node": 90,
+          "mode": 80
+        },
+        "new_Q": {
+          "value": 1.7072449572365006e-16,
+          "node": 86,
+          "mode": 88
+        },
+        "new_pi": {
+          "value": 3.034936985312663e-09,
+          "node": 91,
+          "mode": 88
+        }
+      }
+    },
+    {
+      "orders": [
+        32,
+        48
+      ],
+      "peaks": {
+        "shared_Q": {
+          "value": 1.0945739680970982e-14,
+          "node": 661,
+          "mode": 2
+        },
+        "shared_pi": {
+          "value": 3.956518121605162e-09,
+          "node": 86,
+          "mode": 2
+        },
+        "new_Q": {
+          "value": 5.620204673448534e-16,
+          "node": 86,
+          "mode": 78
+        },
+        "new_pi": {
+          "value": 9.913222343166136e-09,
+          "node": 90,
+          "mode": 78
+        }
+      }
+    }
+  ]
+}

@@ -49,6 +49,19 @@ def stream_original_rows(m,inp,wire,parser,st,rho,q,scales,g,y,hist):
 def verified_original_rows(stage,complete,reg,chart,m):
     original=stage/'original-solve';root=original/'original-root';native=original/'native'
     wire=original/'wire/final/004.output';inp=wire.with_suffix('.input');packet_file=wire.with_suffix('.output.parallel.json')
+    archived=root; recovery=None
+    if 'node0_projection' in complete:
+        recovery=read(stage/'recovery-binding.json')
+        assert digest(stage/'recovery-binding.json')==complete['node0_projection']
+        assert recovery['original_fixed_input']==digest(original/'fixed-input.json')==digest(stage/'fixed-input.json')
+        assert recovery['reconstructed_fixed_input']==digest(stage/'reconstructed-fixed-input.json')
+        archived_root=read(archived/'return.json')
+        assert archived_root['root']==recovery['original_root']==complete['paid_unprojected_original_root']==digest(archived/'verified-state.npz')
+        assert digest(archived/'history.json')==recovery['original_history'] and digest(archived/'return.json')==recovery['original_receipt']
+        assert archived_root['stored_full_tangents']==digest(archived/'node-tangents.npz')==recovery['original_QR_tangents']
+        root=stage/'original-root'
+        assert digest(root/'verified-state.npz')==recovery['canonical_root'] and digest(root/'history.json')==recovery['canonical_history']
+        assert digest(root/'return.json')==recovery['canonical_receipt']
     rr=read(root/'return.json');hist=read(root/'history.json')[-1];packet=read(packet_file)
     assert rr['verified'] and rr['modes']==m and rr['stages']==1152 and rr['rows']==(2*m)*1153
     assert rr['root']==complete['new_original_root']==digest(root/'verified-state.npz')==chart['source_root']
@@ -66,7 +79,17 @@ def verified_original_rows(stage,complete,reg,chart,m):
     parser=importlib.util.module_from_spec(spec);spec.loader.exec_module(parser)
     gfile=native/'graph.json';assert chart['native_graph']==reg['graph']==digest(gfile)
     native_input=read(native/'initial-export.json')
-    assert native_input==reg['first'] and native_input['original_static']['native-fields/static-metadata.json.gz']==chart['reference_stage_metadata']
+    assert native_input==reg['first']
+    if recovery is None:
+        assert native_input['original_static']['native-fields/static-metadata.json.gz']==chart['reference_stage_metadata']
+    else:
+        assert (recovery['original_FJ'],recovery['original_input'],recovery['packet'])==(digest(wire),digest(inp),digest(packet_file))
+        rebuilt=read(stage/'reconstructed-fixed-input.json');old_static=native_input['original_static'];new_static=rebuilt['first']['original_static']
+        assert {k:v for k,v in reg.items() if k!='first'}=={k:v for k,v in rebuilt.items() if k!='first'}
+        assert old_static['native-fields/static-metadata.json.gz']==recovery['original_metadata']
+        assert new_static['native-fields/static-metadata.json.gz']==recovery['reconstructed_metadata']==chart['reference_stage_metadata']
+        assert old_static['native-fields/static-template.bin']==new_static['native-fields/static-template.bin']==recovery['original_static_template']==recovery['reconstructed_static_template']
+        assert native_input['authenticated_original_first_input']==rebuilt['first']['authenticated_original_first_input']==recovery['original_first']==recovery['reconstructed_first']
     material=stage/'reference-native';small=material/'native-fields/static-metadata.json.gz';lo_input=read(material/'initial-export.json')
     assert digest(small)==lo_input['original_static']['native-fields/static-metadata.json.gz'] and lo_input['field']==reg['fixed_reference_field']
     low_meta=json.loads(gzip.decompress(small.read_bytes()));assert low_meta['scope']['M']==32 and low_meta['scope']['stageCount']==1152
@@ -86,6 +109,15 @@ def verified_original_rows(stage,complete,reg,chart,m):
         y=orig['states'];assert y.shape==(1153,2*m) and binary64_words(y)==binary64_words(zr['states'])
     with np.load(stage/'chart/node-tangents.npz') as T:
         assert T['state_tangent'].shape==(1153,2*m,m) and T['input_fingerprint'].item()==hist['input_fingerprint']
+    if recovery is not None:
+        with np.load(archived/'verified-state.npz') as paid,np.load(root/'verified-state.npz') as canonical:
+            before=paid['states']
+            for k in ('graph','physical_computational_H','linear_backward_error'):assert paid[k].tobytes()==canonical[k].tobytes()
+        assert binary64_words(before[1:])==binary64_words(y[1:]) and binary64_words(before[0,m:])==binary64_words(y[0,m:])
+        assert binary64_words(y[0,:m])==binary64_words(q)
+        archived_blocks,old_A,old_D=stream_original_rows(m,inp,wire,parser,st,rho,q,scales,g,before,read(archived/'history.json')[-1])
+        assert archived_blocks==recovery['archived_blocks'] and hist['blocks']==recovery['canonical_blocks']
+        assert [old_A,old_D]==recovery['guards'] and hist['blocks']['cut']==0
     blocks,A,D=stream_original_rows(m,inp,wire,parser,st,rho,q,scales,g,y,hist)
     return dict(source_input=digest(inp),source_output=digest(wire),source_packet=digest(packet_file),
                 checked_original_nodes=1153,checked_original_stage_jacobians=1152,original_blocks=blocks,actual_state_guard=[A,D])

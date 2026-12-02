@@ -1,0 +1,55 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "modes": 40,
+  "depth": 8,
+  "original_stages": 1152,
+  "registered_native_first_input": "99766d437476975bcd23b2b3459c8ba18e24756f605589b14a80a7310accc055",
+  "fixed_input": "1f3d2cd3cb7d698b2f0ecf01586ba672906ef632bd2a2567ec35f96b28296e5d",
+  "original_probe_input": "7e1a255fc45f55a7bd31fd1d81bc276e1a8e9d8ac8d3aa9fcb3d4cb9913ed8f8",
+  "input_fingerprint": "405f746b1a53406be5edad57f60153f25519f7c4ab4afdee559e9064d5266d47",
+  "original_probe_output": "8601e488376be614b895440f10e298ef24b3b126a20ba4e37a237da60077adac",
+  "original_parallel_receipt": "3ac7f021923ca87e79fb7ac8f023e281a43b3be405ed0146b86d689a6a41ce88",
+  "added_height": {
+    "absolute": 9.58169116339239e-19,
+    "signed_hex": "0x1.1acd36261796ap-60",
+    "stage": 79,
+    "mode": 68
+  },
+  "added_momentum": {
+    "absolute": 2.403832980670326e-10,
+    "signed_hex": "-0x1.084de21b096b1p-32",
+    "stage": 19,
+    "mode": 66
+  },
+  "retained_height": {
+    "absolute": 2.8377843617332175e-15,
+    "signed_hex": "-0x1.98f7c382cbba8p-49",
+    "stage": 661,
+    "mode": 2
+  },
+  "retained_momentum_starting_at_stage_one": {
+    "absolute": 7.953180799719897e-11,
+    "signed_hex": "0x1.5dc8daef5ffc5p-34",
+    "stage": 87,
+    "mode": 2
+  },
+  "guard_A": 0.9964839542007945,
+  "guard_D": 1.0,
+  "cut": 0.0,
+  "far": 3.317887980953395e-45,
+  "lower_full_root": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "lower_state_zero_sha": "67a8f1d7d3f11406e462dca186cb48b772dd2b23dd53a1badb676c6f1f0068c7",
+  "lifted_node_zero_sha": "525b9274c34c7151560f2b5c1d050f3b0f768fb3e3a04aa36335ce313a61857a",
+  "stage_zero_retained_height": 3.2024488277718183e-27,
+  "stage_zero_added_height": 5.346304819168572e-23,
+  "stage_zero_retained_momentum": 7.647129464682144e-18,
+  "stage_zero_added_momentum": 1.1857919679615975e-14,
+  "retained_momentum": {
+    "absolute": 7.953180799719897e-11,
+    "signed_hex": "0x1.5dc8daef5ffc5p-34",
+    "stage": 87,
+    "mode": 2
+  },
+  "shooting": 2.403832980670326e-10
+}
