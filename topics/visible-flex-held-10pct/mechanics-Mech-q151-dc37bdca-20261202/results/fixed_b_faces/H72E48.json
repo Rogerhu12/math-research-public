@@ -1,0 +1,139 @@
+{
+  "case": "H72E48",
+  "sphericalHarmonicEvaluation": "batched, original ordering",
+  "run": 46743339795,
+  "source": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+  "artifact": 15542720801,
+  "archiveSHA256": "bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+  "archiveMember": "q151-output/reference-held-edge/C1-K72.npz",
+  "memberSHA256": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e",
+  "archivedG4SHA256": "070aa62b278ce201a38df9a5a4b9022c5e492376914464a4b535467810d42509",
+  "physicalScale": 1.0,
+  "physicalThicknessMm": 0.6,
+  "angles": 256,
+  "gaussOrder": 4,
+  "globalK": 72,
+  "localElements": 48,
+  "actualG4Nmm": 3.273196711256208,
+  "faces": {
+    "global": {
+      "exterior": {
+        "minStrain": {
+          "value": -0.0034742820076997145,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9086252866877458,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.0007675710605466288,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.5059327878854563,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 4.7730933062503595,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9084337300339327,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0034742820076997145
+      },
+      "interior": {
+        "minStrain": {
+          "value": -0.0014575750212783398,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.5184857797669937,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.0030686686264068423,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 4.212971688260202,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0030686686264068423
+      }
+    },
+    "collar": {
+      "exterior": {
+        "minStrain": {
+          "value": -0.0034742820076997145,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9086252866877458,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.0003873302245841683,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 0.0
+        },
+        "vmMPa": {
+          "value": 4.7730933062503595,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9084337300339327,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0034742820076997145
+      },
+      "interior": {
+        "minStrain": {
+          "value": -0.0003873301846504089,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 0.0
+        },
+        "maxStrain": {
+          "value": 0.0030686686264068423,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 4.212971688260202,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0030686686264068423
+      }
+    }
+  },
+  "samePassAggregateAbsoluteError": {
+    "UNmm": 6.004086117172847e-13,
+    "UmNmm": 5.59996493620929e-13,
+    "UbNmm": 4.04121180963557e-14,
+    "minAreaRatio": 3.3306690738754696e-16,
+    "minStrain": 8.933825901280557e-17,
+    "maxStrain": 8.673617379884035e-19,
+    "vmMPa": 6.927791673660977e-14
+  },
+  "samePassAggregateRelativeError": {
+    "UNmm": 1.8343187552787384e-13,
+    "UmNmm": 3.4641729844672516e-13,
+    "UbNmm": 2.4393739882703653e-14,
+    "minAreaRatio": 3.332631303052263e-16,
+    "minStrain": 2.571416448486799e-14,
+    "maxStrain": 2.826508312186228e-16,
+    "vmMPa": 1.45142598921939e-14
+  },
+  "archivedAggregateReproduced": true
+}

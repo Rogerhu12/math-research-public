@@ -1,0 +1,85 @@
+{
+  "run": 46841947055,
+  "source": "b3632405151d664672715b1a8c2a52b1c2796cc3",
+  "job": 143324514365,
+  "loggedUTC": "2026-12-02T09:51:52.6920531Z",
+  "K": 160,
+  "predecessorK": 144,
+  "stationaryOutcome": "No K160 equilibrium was obtained in this run",
+  "audit": {
+    "seed": 15137,
+    "centeredAnchor": 0.0002,
+    "tolerance": 0.00002,
+    "actionNorm": 1.6840871062257994,
+    "coefficientDirectionNorm": 0.5550092867121927,
+    "acceptedStepTriple": null,
+    "steps": [
+      {
+        "h": 0.0128,
+        "centeredRelative": 0.000010233535583903386
+      },
+      {
+        "h": 0.0064,
+        "centeredRelative": 0.000015099214842593284,
+        "centeredChangeRelative": 0.00001918432895496131,
+        "richardsonRelative": 0.000020800143227395558
+      },
+      {
+        "h": 0.0032,
+        "centeredRelative": 0.000031817319471243016,
+        "centeredChangeRelative": 0.00003731616787314019,
+        "richardsonRelative": 0.00004350495309269632,
+        "richardsonChangeRelative": 0.0000525304657623979
+      },
+      {
+        "h": 0.0016,
+        "centeredRelative": 0.00005690341572838,
+        "centeredChangeRelative": 0.00007126545098254889,
+        "richardsonRelative": 0.000078975395056281,
+        "richardsonChangeRelative": 0.0001026503901716982
+      },
+      {
+        "h": 0.0008,
+        "centeredRelative": 0.0001442804516547381,
+        "centeredChangeRelative": 0.00017952856101007935,
+        "richardsonRelative": 0.00020248736736044442,
+        "richardsonChangeRelative": 0.00025474302480848256
+      },
+      {
+        "h": 0.0004,
+        "centeredRelative": 0.000307493982650593,
+        "centeredChangeRelative": 0.0003923760655914849,
+        "richardsonRelative": 0.0004330788937111939,
+        "richardsonChangeRelative": 0.0005659784510670928
+      },
+      {
+        "h": 0.0002,
+        "centeredRelative": 0.0005333326422700182,
+        "centeredChangeRelative": 0.0006583557251608088,
+        "richardsonRelative": 0.0007351036119742057,
+        "richardsonChangeRelative": 0.0009494409359393539
+      },
+      {
+        "h": 0.0001,
+        "centeredRelative": 0.00128305859682449,
+        "centeredChangeRelative": 0.0015851746730388256,
+        "richardsonRelative": 0.0017935890836490564,
+        "richardsonChangeRelative": 0.002229660805061678
+      },
+      {
+        "h": 0.00005,
+        "centeredRelative": 0.002153254088781565,
+        "centeredChangeRelative": 0.0025836947030578065,
+        "richardsonRelative": 0.0029325990224076076,
+        "richardsonChangeRelative": 0.003721347364298027
+      },
+      {
+        "h": 0.000025,
+        "centeredRelative": 0.003873658835740272,
+        "centeredChangeRelative": 0.004636662988541261,
+        "richardsonRelative": 0.005293054762539451,
+        "richardsonChangeRelative": 0.0065014303324265115
+      }
+    ]
+  }
+}

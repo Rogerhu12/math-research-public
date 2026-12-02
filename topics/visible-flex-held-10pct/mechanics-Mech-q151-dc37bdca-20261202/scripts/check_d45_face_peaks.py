@@ -11,7 +11,11 @@ SETTINGS = ('widthD','bodyDivisions','collarDivisions','azimuths',
 
 
 def read_level(path):
-    records, source = read_peak(path)
+    return parse_level(*read_peak(path))
+
+
+def parse_level(records, source):
+    path = source['path']
     if not isinstance(records,list) or len(records) != 1 or records[0]['deg'] != 45:
         raise ValueError(f'Expected one 45-degree result in {path}')
     peak = records[0]
@@ -22,8 +26,12 @@ def read_level(path):
 
 
 def compare(coarse, fine):
-    old_k, old, old_source = read_level(coarse)
-    new_k, new, new_source = read_level(fine)
+    return compare_levels(read_level(coarse), read_level(fine))
+
+
+def compare_levels(coarse, fine):
+    old_k, old, old_source = coarse
+    new_k, new, new_source = fine
     if new_k <= old_k:
         raise ValueError('Expected increasing K')
     for setting in SETTINGS:

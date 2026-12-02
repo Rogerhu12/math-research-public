@@ -1,0 +1,105 @@
+{
+  "scope": "Physical exterior and interior original-span G4 postprocessing, 0.10D-0.15D collar and whole shell; same archived equilibrium coefficients.",
+  "comparison": {
+    "H72E48-to-H104E48": {
+      "finerReceiptsSHA256": "3f5e89ba2ac98156eb85fb2cf149ce42968e43e0bc1d5401a7643a9dfe204ca9",
+      "coarserReceiptsSHA256": "b9cf045f1c72af9183fd9ca4dd4962114f88e52c7626bb01a61cb00e59f6723c",
+      "relativeToFiner": {
+        "global/exterior/minStrain": 0.01782228095457948,
+        "global/exterior/maxStrain": 0.0026264687841651637,
+        "global/exterior/vmMPa": 0.01562405384320593,
+        "global/exterior/maxAbsStrain": 0.01782228095457948,
+        "global/interior/minStrain": 0.002186639029780308,
+        "global/interior/maxStrain": 0.004133348303039685,
+        "global/interior/vmMPa": 0.003976284453657276,
+        "global/interior/maxAbsStrain": 0.004133348303039685,
+        "collar/exterior/minStrain": 0.01782228095457948,
+        "collar/exterior/maxStrain": 1.3995837449162234e-16,
+        "collar/exterior/vmMPa": 0.01562405384320593,
+        "collar/exterior/maxAbsStrain": 0.01782228095457948,
+        "collar/interior/minStrain": 1.3995838892133707e-16,
+        "collar/interior/maxStrain": 0.004133348303039685,
+        "collar/interior/vmMPa": 0.003976284453657276,
+        "collar/interior/maxAbsStrain": 0.004133348303039685
+      },
+      "maximumForFaceAbsoluteStrainAndVM": 0.01782228095457948,
+      "requestedPerFaceWithinTwoPercent": true,
+      "allSignedAndVMWithinTwoPercent": true
+    },
+    "H104E48-to-H104E96": {
+      "finerReceiptsSHA256": "c878b36aac5ce6d137b09c80db2531c893d5b7c9ae46b85e054fff73985082f7",
+      "coarserReceiptsSHA256": "3f5e89ba2ac98156eb85fb2cf149ce42968e43e0bc1d5401a7643a9dfe204ca9",
+      "relativeToFiner": {
+        "global/exterior/minStrain": 0.00014182204125898464,
+        "global/exterior/maxStrain": 0.0022270599202604746,
+        "global/exterior/vmMPa": 0.000396591067167058,
+        "global/exterior/maxAbsStrain": 0.00014182204125898464,
+        "global/interior/minStrain": 0.0005227412901601264,
+        "global/interior/maxStrain": 0.0001349869741591128,
+        "global/interior/vmMPa": 0.00012985541167026942,
+        "global/interior/maxAbsStrain": 0.0001349869741591128,
+        "collar/exterior/minStrain": 0.00014182204125898464,
+        "collar/exterior/maxStrain": 0.0,
+        "collar/exterior/vmMPa": 0.000396591067167058,
+        "collar/exterior/maxAbsStrain": 0.00014182204125898464,
+        "collar/interior/minStrain": 2.7991677784267404e-16,
+        "collar/interior/maxStrain": 0.0001349869741591128,
+        "collar/interior/vmMPa": 0.00012985541167026942,
+        "collar/interior/maxAbsStrain": 0.0001349869741591128
+      },
+      "maximumForFaceAbsoluteStrainAndVM": 0.000396591067167058,
+      "requestedPerFaceWithinTwoPercent": true,
+      "allSignedAndVMWithinTwoPercent": true
+    },
+    "DK72-to-DK104": {
+      "finerReceiptsSHA256": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
+      "coarserReceiptsSHA256": "78b09b50b7b3bbfa0f55b278c1e9c21b0e4710267b904929c67b0cac016bd007",
+      "relativeToFiner": {
+        "global/exterior/minStrain": 0.018291667479375363,
+        "global/exterior/maxStrain": 0.003721863253313772,
+        "global/exterior/vmMPa": 0.01622233994438963,
+        "global/exterior/maxAbsStrain": 0.018291667479375363,
+        "global/interior/minStrain": 0.000636197411107709,
+        "global/interior/maxStrain": 0.0035509164702515195,
+        "global/interior/vmMPa": 0.0034170620993684295,
+        "global/interior/maxAbsStrain": 0.0035509164702515195,
+        "collar/exterior/minStrain": 0.018291667479375363,
+        "collar/exterior/maxStrain": 2.314352092356565e-16,
+        "collar/exterior/vmMPa": 0.01622233994438963,
+        "collar/exterior/maxAbsStrain": 0.018291667479375363,
+        "collar/interior/minStrain": 0.0,
+        "collar/interior/maxStrain": 0.0035509164702515195,
+        "collar/interior/vmMPa": 0.0034170620993684295,
+        "collar/interior/maxAbsStrain": 0.0035509164702515195
+      },
+      "maximumForFaceAbsoluteStrainAndVM": 0.018291667479375363,
+      "requestedPerFaceWithinTwoPercent": true,
+      "allSignedAndVMWithinTwoPercent": true
+    },
+    "DK104-to-DE96": {
+      "finerReceiptsSHA256": "7080dfb88bba82ee1eed56d62e88f130ca73a99c1be17c6f5ce54b5edaf63b56",
+      "coarserReceiptsSHA256": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
+      "relativeToFiner": {
+        "global/exterior/minStrain": 0.0004199336147688869,
+        "global/exterior/maxStrain": 0.0008552831878421795,
+        "global/exterior/vmMPa": 0.0001247293594752247,
+        "global/exterior/maxAbsStrain": 0.0004199336147688869,
+        "global/interior/minStrain": 0.0008941370144828465,
+        "global/interior/maxStrain": 0.00036439797285464653,
+        "global/interior/vmMPa": 0.0003506494975751868,
+        "global/interior/maxAbsStrain": 0.00036439797285464653,
+        "collar/exterior/minStrain": 0.0004199336147688869,
+        "collar/exterior/maxStrain": 1.1571760461782822e-16,
+        "collar/exterior/vmMPa": 0.0001247293594752247,
+        "collar/exterior/maxAbsStrain": 0.0004199336147688869,
+        "collar/interior/minStrain": 0.0,
+        "collar/interior/maxStrain": 0.00036439797285464653,
+        "collar/interior/vmMPa": 0.0003506494975751868,
+        "collar/interior/maxAbsStrain": 0.00036439797285464653
+      },
+      "maximumForFaceAbsoluteStrainAndVM": 0.0004199336147688869,
+      "requestedPerFaceWithinTwoPercent": true,
+      "allSignedAndVMWithinTwoPercent": true
+    }
+  }
+}

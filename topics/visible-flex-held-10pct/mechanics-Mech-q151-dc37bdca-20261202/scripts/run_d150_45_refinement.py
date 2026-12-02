@@ -22,7 +22,8 @@ RUN=46743470377
 AID=15544035672
 SHA='2d2c072df4b193e79564c964f0e9110fc2b7cf92591978da831b67149f50eaff'
 FIELD='5103589f1fcfd9b637a7e5e9a77b9bab3a971a5657413b4eaa645dc10d6fbb75'
-LEVELS=[(96,20,96,224),(112,22,112,256),(128,24,128,288),(144,26,144,320),(160,28,160,352)]
+LEVELS=[(96,20,96,224),(112,22,112,256),(128,24,128,288),(144,26,144,320),(160,28,160,352),
+        (176,30,176,384),(192,32,192,416)]
 
 
 def metrics(peak,row):
@@ -86,11 +87,11 @@ def extension_source(cache,request,local_directory):
     return state,memo
 
 
-def main():
+def main(argv=None):
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--cache',type=Path,required=True)
     p.add_argument('--out',type=Path,required=True);p.add_argument('--K',type=int,choices=[v[0] for v in LEVELS[1:]],required=True)
     p.add_argument('--previous-run',type=Path);p.add_argument('--previous-directory',type=Path)
-    a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
+    a=p.parse_args(argv);a.out.mkdir(parents=True,exist_ok=True)
     summary=a.out/'D150-45-adjacent.json'
     if summary.exists():
         memo=json.loads(summary.read_text())

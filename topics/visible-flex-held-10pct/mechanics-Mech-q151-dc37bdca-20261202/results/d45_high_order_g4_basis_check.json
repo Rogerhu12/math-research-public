@@ -1,0 +1,85 @@
+{
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "polarRad": [
+    0.73,
+    1.1,
+    1.5,
+    1.7,
+    2.0
+  ],
+  "azimuthalGrid": "2*pi*j/128, j=0,...,127",
+  "maskValueSlopeSecond": [
+    1,
+    0,
+    0
+  ],
+  "dPolarDq": 1,
+  "d2PolarDq2": 0,
+  "blockCheck": "Original held_peak allocation and 3-ring slice, all six jets, deterministic coefficients equally spaced from -0.02 to 0.02.",
+  "results": [
+    {
+      "K": 160,
+      "M": 28,
+      "radialMatrixShapes": [
+        [
+          5,
+          57,
+          160
+        ],
+        [
+          5,
+          57,
+          160
+        ],
+        [
+          5,
+          57,
+          160
+        ]
+      ],
+      "maxAbsDifferences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allRadialMatricesFinite": true,
+      "maxAbsDifferenceWindowedBlockJets": 0.0,
+      "scalarSeconds": 19.458787849000146,
+      "batchedSeconds": 1.5161835459998656,
+      "identical": true
+    },
+    {
+      "K": 192,
+      "M": 32,
+      "radialMatrixShapes": [
+        [
+          5,
+          65,
+          192
+        ],
+        [
+          5,
+          65,
+          192
+        ],
+        [
+          5,
+          65,
+          192
+        ]
+      ],
+      "maxAbsDifferences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "allRadialMatricesFinite": true,
+      "maxAbsDifferenceWindowedBlockJets": 0.0,
+      "scalarSeconds": 28.358194181999806,
+      "batchedSeconds": 1.1786269879999054,
+      "identical": true
+    }
+  ],
+  "scope": "Five-ring basis only; no equilibrium or full-field readback was computed."
+}

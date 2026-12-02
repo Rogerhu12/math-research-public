@@ -60,7 +60,7 @@ def audit_held_hessian(shell, x, ind, A, H):
     records = []
     accepted = None
     last_fd = last_richardson = None
-    for factor in (64., 32., 16., 8., 4., 2., 1., .5, .25, .125):
+    for factor in (512., 256., 128., 64., 32., 16., 8., 4., 2., 1., .5, .25, .125):
         h = anchor * factor
         plus, minus = x.copy(), x.copy()
         plus[ind] += h * direction

@@ -1,0 +1,56 @@
+{
+  "size": "D150",
+  "phaseDeg": 45,
+  "K": 144,
+  "nextK": 160,
+  "run": 46841947055,
+  "source_sha": "b3632405151d664672715b1a8c2a52b1c2796cc3",
+  "run_receipt_sha256": "6a32eb33f0d897ff5cfbf6289071cecb4881904deba5c808f64792863acd77eb",
+  "artifact": 15590678570,
+  "sha256": "3583f9159b9f0086d779728e8dc4d0b3d7a5874d680b000fd8e6eb37b4b08043",
+  "state": "D150-normalized-heldPathPositive-extra-s144-u320-k144-m26-w0.05-centralEven-fullLobe-forward-45.npz",
+  "state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+  "summary_sha256": "03dc01102753029c796be48307e612b15ff9da1b2f0504e7b0fbe81bfcb90e7c",
+  "g4_sha256": {
+    "D150-K128-G4.json": "ba90634911a44c5b1d4175de75c092002a0d7f946da7d4b7fc0bf965268b9e41",
+    "D150-K144-G4.json": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4"
+  },
+  "published_g4": {
+    "D150-K128-G4.json": {
+      "run": 46753526125,
+      "source_sha": "86b58e4a55bc21ca3c923f31b6640744e9f0cc37",
+      "run_receipt_sha256": "e8c30c09076e11dd9ee93d4d52ba988562609b6d8a28e4c2373d41f2a1c60c11"
+    }
+  },
+  "hessianSeed": 15137,
+  "hessianTolerance": 2e-05,
+  "hessian_step_factors": [
+    512,
+    256,
+    128,
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "levels": [
+    [
+      160,
+      28,
+      160,
+      352
+    ]
+  ],
+  "criteria": {
+    "projectedGradient": 2e-05,
+    "energyAndTorque": 0.01,
+    "signedStrainsAndVonMises": 0.02,
+    "perFaceGlobalAndCollar": 0.02
+  }
+}

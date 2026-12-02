@@ -1,0 +1,139 @@
+{
+  "case": "DE96",
+  "sphericalHarmonicEvaluation": "batched, original ordering",
+  "run": 46840612420,
+  "source": "d29c4138b627dcdf7db86bee272453c529511d94",
+  "artifact": 15589760480,
+  "archiveSHA256": "cf5466da048e5f430953702e2b83327bb44bbbf82d3ca2e0e8a66332ab9936b5",
+  "archiveMember": "E96/C1-K104.npz",
+  "memberSHA256": "e2344519b82d5f2bab3a5cec93698a88d89fa1832ed27f70a11ae515b2f07ac1",
+  "archivedG4SHA256": "31b25b3ef8667f34b4a10678071369c550922f9727adc249b20e589bb1a9b0cc",
+  "physicalScale": 0.8268001397201997,
+  "physicalThicknessMm": 0.6,
+  "angles": 256,
+  "gaussOrder": 4,
+  "globalK": 104,
+  "localElements": 96,
+  "actualG4Nmm": 2.736605521574515,
+  "faces": {
+    "global": {
+      "exterior": {
+        "minStrain": {
+          "value": -0.0042213509513655085,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.9106213390687201,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.0008662077592580722,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.5025173607191984,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 5.786852960644177,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.9105659032295452,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0042213509513655085
+      },
+      "interior": {
+        "minStrain": {
+          "value": -0.0015858992615398586,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.5052949432433305,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.0037191109825629627,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 5.105568108851845,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0037191109825629627
+      }
+    },
+    "collar": {
+      "exterior": {
+        "minStrain": {
+          "value": -0.0042213509513655085,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.9106213390687201,
+          "materialAngleDeg": 90.0
+        },
+        "maxStrain": {
+          "value": 0.00046846898363745815,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 0.0
+        },
+        "vmMPa": {
+          "value": 5.786852960644177,
+          "chart": "shoulder",
+          "side": -1,
+          "q": 1.9105659032295452,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0042213509513655085
+      },
+      "interior": {
+        "minStrain": {
+          "value": -0.00046846894370340274,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 0.0
+        },
+        "maxStrain": {
+          "value": 0.0037191109825629627,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "vmMPa": {
+          "value": 5.105568108851845,
+          "chart": "shoulder",
+          "side": 1,
+          "q": 1.9135555458144013,
+          "materialAngleDeg": 90.0
+        },
+        "maxAbsStrain": 0.0037191109825629627
+      }
+    }
+  },
+  "samePassAggregateAbsoluteError": {
+    "UNmm": 0.0,
+    "UmNmm": 0.0,
+    "UbNmm": 0.0,
+    "minAreaRatio": 0.0,
+    "minStrain": 0.0,
+    "maxStrain": 0.0,
+    "vmMPa": 0.0
+  },
+  "samePassAggregateRelativeError": {
+    "UNmm": 0.0,
+    "UmNmm": 0.0,
+    "UbNmm": 0.0,
+    "minAreaRatio": 0.0,
+    "minStrain": 0.0,
+    "maxStrain": 0.0,
+    "vmMPa": 0.0
+  },
+  "archivedAggregateReproduced": true
+}

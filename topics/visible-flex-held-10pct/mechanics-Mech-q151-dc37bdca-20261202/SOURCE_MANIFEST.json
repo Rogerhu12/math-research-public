@@ -191,17 +191,18 @@
       "run": 46840612420,
       "source_commit": "d29c4138b627dcdf7db86bee272453c529511d94",
       "scope": "Independent D150 natural B fixed-patch equilibrium with fixed-local global refinement and fixed-global local refinement",
-      "completion_and_convergence": "Completed with globalAccepted=true and radialAccepted=true under the original 31-observable test. At fixed E48, K72-to-K104 maximum difference1.82916675%; at fixed K104/M16/local M12, E48-to-E96 U difference0.00351505% and maximum signed-peak/VM/trace difference0.04199336%. E96 whitened gradient9.55003812e-7 satisfies original2e-6. K136 and E192 skipped. Additional each-physical-face area peak summaries are being reconstructed read-only from the saved states; no equilibrium is rerun.",
+      "completion_and_convergence": "Completed with globalAccepted=true and radialAccepted=true under the original 31-observable test. At fixed E48, K72-to-K104 maximum difference1.82916675%; at fixed K104/M16/local M12, E48-to-E96 U difference0.00351505% and maximum signed-peak/VM/trace difference0.04199336%. E96 whitened gradient9.55003812e-7 satisfies original2e-6. K136 and E192 skipped. Independent physical-face global/collar maxabs-strain and VM comparisons also pass, with maxima1.82916675% and0.04199336%. All subdominant signed values pass as well. Six-state readback reproduces original fields to3.465e-13 relative; no equilibrium was rerun.",
       "artifact_id": 15589760480,
       "artifact_zip_sha256": "cf5466da048e5f430953702e2b83327bb44bbbf82d3ca2e0e8a66332ab9936b5",
       "state_sha256": "e2344519b82d5f2bab3a5cec93698a88d89fa1832ed27f70a11ae515b2f07ac1",
-      "independent_archive_check": "results/d150_reference_e96_archive.json"
+      "independent_archive_check": "results/d150_reference_e96_archive.json",
+      "independent_physical_face_check": "results/fixed_b_faces/comparison.json"
     },
     {
       "run": 46841947055,
       "source_commit": "b3632405151d664672715b1a8c2a52b1c2796cc3",
       "scope": "D150 45-degree continuation from the actual K128 with three additional larger diagnostic steps; analytic Hessian and all numerical acceptance thresholds preserved",
-      "completion_and_convergence": "K144 checkpoint completed and stationary (projected residual2.28950485e-6); the original fixed-step error remains3.59699013e-5, while the first accepted Richardson triple [.0128,.0064,.0032] passes the unchanged2e-5. K128-to-K144 U/torque differences0.0880912%/0.0701542%, but signed global peaks/VM5.50503%/4.13401%/3.06397% and each-physical-face area maxabs/VM up to5.12231%, so K144 is not accepted. K160 continues from the actual K144 field.",
+      "completion_and_convergence": "K144 checkpoint completed and stationary (projected residual2.28950485e-6); the original fixed-step error remains3.59699013e-5, while the first accepted Richardson triple [.0128,.0064,.0032] passes the unchanged2e-5. K128-to-K144 U/torque differences0.0880912%/0.0701542%, but signed global peaks/VM5.50503%/4.13401%/3.06397% and each-physical-face area maxabs/VM up to5.12231%, so K144 is not accepted. K160 later failed the unchanged multistep derivative preflight before any stationary K160 field. Its starting field is retained solely as an initial state. A new one-level continuation will restart only K160 from the actual K144 equilibrium; all prior mechanics acceptance thresholds remain unchanged.",
       "checkpoints": [
         {
           "K": 144,
@@ -211,7 +212,11 @@
           "receipt": "results/runs/46841947055/held-d150-45-K144-checkpoint/run.json",
           "accepted": false
         }
-      ]
+      ],
+      "complete_failed_run_artifact_id": 15590678570,
+      "complete_failed_run_artifact_sha256": "3583f9159b9f0086d779728e8dc4d0b3d7a5874d680b000fd8e6eb37b4b08043",
+      "K160_failed_hessian_audit": "results/d45_k160_fd_failure_46841947055.json",
+      "K160_failed_hessian_audit_sha256": "f6232c0e123ff33b9862d7395031a8a336a09f155a100725bbab54c61d1be541"
     }
   ],
   "rule_reads": {
@@ -296,20 +301,48 @@
     }
   },
   "fixed_B_face_readback_checkpoint": {
-    "scope": "Optional default-disabled array callback in the original G4 postprocessor; separate read-only physical-face maxima from archived equilibria. A batched SciPy spherical-harmonic lookup preserves the original Basis assembly and has an original scalar-mode switch. Numerical optimization is unchanged. Six-state replay is in progress.",
+    "scope": "Completed read-only physical-face area extrema for all six accepted H150/D150 B states. All four requested global/radial pairs pass2%; all subdominant signed diagnostics also pass. All original G4 envelopes/energies reproduced with maximum relative difference3.465e-13. No equilibrium was recomputed.",
     "filesSHA256": {
       "scripts/clamped_revolution_audit.py": "d541da8556f2fd82ef69dadd2a6917153d9d938dc4bd5665cf0d13c5695b81e8",
       "scripts/fixed_b_face_readback.py": "b6ae0fa78db46044df2cf741215b614afa6a96223c2c0bf53a8dd43d310cf18f",
-      "notes/FIXED_B_FACE_READBACK.md": "ed7cbc28b7168befc621ef53ef17fa79fb7214a1d62aad73603d076d1ed345ca",
+      "notes/FIXED_B_FACE_READBACK.md": "ed8fca0f450713fed575465446c0994d40ea2ec9bfbeb7bdd7d49ab629ab6118",
       "results/fixed_b_harmonic_lookup_check.json": "a85e0d42fa5e736d8d7e01e24ee8896e82f7b432d066ce2b5bd16a802966c74b",
-      "results/fixed_b_faces/DK72.json": "78b09b50b7b3bbfa0f55b278c1e9c21b0e4710267b904929c67b0cac016bd007"
+      "results/fixed_b_faces/DK72.json": "78b09b50b7b3bbfa0f55b278c1e9c21b0e4710267b904929c67b0cac016bd007",
+      "results/fixed_b_faces/H72E48.json": "b9cf045f1c72af9183fd9ca4dd4962114f88e52c7626bb01a61cb00e59f6723c",
+      "results/fixed_b_faces/DK104.json": "bc9ed949421eca9cd800a0667202755a4c34a00249260f56145f82532bb94c46",
+      "results/fixed_b_faces/H104E48.json": "3f5e89ba2ac98156eb85fb2cf149ce42968e43e0bc1d5401a7643a9dfe204ca9",
+      "results/fixed_b_faces/comparison.json": "802413089eb61944630899f9081ad0f6956ec5fce79ffba1945b4734392c0534",
+      "results/fixed_b_faces/H104E96.json": "c878b36aac5ce6d137b09c80db2531c893d5b7c9ae46b85e054fff73985082f7",
+      "results/fixed_b_faces/DE96.json": "7080dfb88bba82ee1eed56d62e88f130ca73a99c1be17c6f5ce54b5edaf63b56"
     }
   },
   "D150_45_physical_face_audit": {
     "scope": "Read-only independent physical-face area-peak comparison from actual fixed original-span G4 receipts. Both maxabs/VM and signed extrema retained; no optimization.",
     "filesSHA256": {
-      "scripts/check_d45_face_peaks.py": "f08229c590a68e81479f28b3602af9be7529843b62829146a07ca0cfa89c19ac",
+      "scripts/check_d45_face_peaks.py": "00f9bec440026e74dbcfc61d57c84662e55b5bf4a82b054a64b9af3ea5623dae",
       "results/D150_45_K128_K144_face_peaks.json": "20a337b4d6c7c86c06da4339d41aae172a984be515d480ac74bb7b4397f6a0a2"
+    }
+  },
+  "D150_45_next_request": {
+    "parameters": "parameters/run_request_d45_next.json",
+    "requested_from_K": 144,
+    "requested_K": 160,
+    "source_actual_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+    "scope": "A single adjacent stationary refinement from the actual K144 field, with 3 larger FD steps added and all old steps/thresholds retained. Exact official source and archived members are bound independently of the unaccepted K160 starting field.",
+    "source_and_sampling_sha256": {
+      "parameters/run_request_d45_next.json": "af3afaa04552acfc5fff6c2c0a4ba0158c76797c53011bee11b98af29837abf6",
+      "scripts/check_d45_k144_sampling.py": "3671867ee63573f426c976d75336b97a30757bd6488ab75f9e5f896e0a92669c",
+      "results/d45_k144_sampling.json": "4bdbcc70d59fb196a6c0ff359ab057850c0da88e1a546606af555f0b14959cfa",
+      "notes/d45_k144_sampling.md": "95b9672bd9ebb0eb3475aa7fd9c25ae208728f4c9b608f991717b6a7f1b5a27b",
+      "scripts/continue_d45_faces.py": "3485d5172c6639421f26ff791f57253fd8b8e691d53fb261abc3f6ed25507275"
+    },
+    "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged."
+  },
+  "D150_45_g4_basis_check": {
+    "scope": "Read-only G4 basis construction, without changing the optimizer Basis. At K160/M28 and K192/M32 the five-ring basis matrices and original sliced-block six jets are exactly equal under the checked SciPy1.17.0 implementation. Original held_peak already constructs at most120 radial rings per block.",
+    "filesSHA256": {
+      "scripts/check_d45_g4_basis.py": "7a4310ab8c90ebe0c0e01f6e98da2b41ba50c9e5cf0161e91411f718982e3c84",
+      "results/d45_high_order_g4_basis_check.json": "90c455e95b98740dbf30ccb0065b6aeafd92c36a81e5afc79a476f3e6d6dd1ee"
     }
   }
 }

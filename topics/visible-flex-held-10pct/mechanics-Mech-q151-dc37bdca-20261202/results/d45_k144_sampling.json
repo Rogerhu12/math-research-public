@@ -1,0 +1,89 @@
+{
+  "sourceRuns": [
+    46753526125,
+    46841947055
+  ],
+  "tensorSHA256": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+  "indexBase": 0,
+  "membershipAbsoluteTolerance": 1e-13,
+  "commonWeightedRadialNodes": 3428,
+  "commonG4Azimuths": 256,
+  "levels": [
+    {
+      "K": 128,
+      "peakSHA256": "ba90634911a44c5b1d4175de75c092002a0d7f946da7d4b7fc0bf965268b9e41",
+      "stateReportSHA256": "edce5028c07a47330e6f175363f9e61988ecb061f0da9efc93bb3af1d9d04c48",
+      "nativeEnergyNmm": 86.70184516630728,
+      "G4EnergyNmm": 86.70239271998352,
+      "nativeVsG4RelativeToG4": 6.315323707503822e-06,
+      "nativeClosestEquatorialMaterialQ": 0.0010394219845259326,
+      "reportedPeakNodes": {
+        "faceMin": {
+          "materialQ": 0.031738242052694925,
+          "uDeg": 172.96875,
+          "side": 1,
+          "face": "exterior",
+          "membership": {
+            "sourceKnots": 21
+          }
+        },
+        "faceMax": {
+          "materialQ": 0.031738242052694925,
+          "uDeg": 350.15625,
+          "side": -1,
+          "face": "interior",
+          "membership": {
+            "sourceKnots": 21
+          }
+        },
+        "faceVmMax": {
+          "materialQ": 0.031738242052694925,
+          "uDeg": 355.78125,
+          "side": 1,
+          "face": "exterior",
+          "membership": {
+            "sourceKnots": 21
+          }
+        }
+      }
+    },
+    {
+      "K": 144,
+      "peakSHA256": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4",
+      "stateReportSHA256": "45390f6b6ee2e29bdba4da97a4112c7727a9e99ebfccc45330e2b312e332ec02",
+      "nativeEnergyNmm": 86.62392342027836,
+      "G4EnergyNmm": 86.62608276434723,
+      "nativeVsG4RelativeToG4": 2.4927181282640002e-05,
+      "nativeClosestEquatorialMaterialQ": 0.0009239306529119405,
+      "reportedPeakNodes": {
+        "faceMin": {
+          "materialQ": 0.031738242052694925,
+          "uDeg": 172.96875,
+          "side": -1,
+          "face": "exterior",
+          "membership": {
+            "sourceKnots": 21
+          }
+        },
+        "faceMax": {
+          "materialQ": 0.014260705464666432,
+          "uDeg": 348.75,
+          "side": -1,
+          "face": "interior",
+          "membership": {
+            "G4": 31
+          }
+        },
+        "faceVmMax": {
+          "materialQ": 0.017565260952574945,
+          "uDeg": 175.78125,
+          "side": 1,
+          "face": "exterior",
+          "membership": {
+            "sourceKnots": 10
+          }
+        }
+      }
+    }
+  ]
+}
