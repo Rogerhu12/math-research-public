@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R212](results/R212-one-fixed-marked-metric-and-exact-exterior-error-transport.md)：一次固定标记目标g*（8cbc474e…），在原真实平cuff直接准确实现四图；证明全时marked g*误差等于原未标记g误差，消除永久标记的正误差底而保留全部外部真实精化任务。
+
 - [R211](results/R211-real-fixed-metric-improvement-of-the-entire-cap.md)：真实共同端口整圈Gram≤8.09582e−12，新2c46全帽≤1.0887412831e−7，严格低于旧3fc5一个真实点≥1.2581035052e−7；两侧共二jet，整个新肩及后续精化继续。
 
 - [R210](results/R210-the-exact-keep-spatial-collar-reaches-the-first-macro-window.md)：已证明R208同一keep真实空间端口延伸到r=57/200，完整嵌入精确等距环宽>.01−2e−17；原等价形变量的全角Galerkin整序列收敛、原未投影Codazzi残差趋零，其余全帽与肩继续。
