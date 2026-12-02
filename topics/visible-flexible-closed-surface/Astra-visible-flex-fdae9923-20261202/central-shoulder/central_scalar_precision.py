@@ -42,7 +42,7 @@ def main():
         cf=coefficients(y,args.source,args.source,width=width,original=True)
         base=merid(y,width)
         # Sharpen the primitive at its rational center before extending over the belt.
-        rr,zz=integral(y,4096)
+        rr,zz=integral(y,16384)
         for k,v in enumerate((rr,zz)):
             dev=dyad(width)*I(-absmax(base[1][k]),absmax(base[1][k]))
             base[0]=tuple(pack([v])[0]+dev if j==k else b for j,b in enumerate(base[0]))
@@ -83,7 +83,7 @@ def main():
         ey=mean(2*dot(P,Py)*uu+norm2(P)*uuy)
         K=-(ryy-ey*ry/(2*e))/(e*rho)
         return K,rho,ry/e.sqrt()
-    mid=F(".5000615498329183");w=F(1,10**9)
+    mid=F(".5000615498329183");w=F(1,8*10**9)
     left=calc(mid-w)[0];right=calc(mid+w)[0]
     print("endpoint target curvature",vals(left),vals(right),flush=True)
     assert float(left.b)<0<float(right.a)
