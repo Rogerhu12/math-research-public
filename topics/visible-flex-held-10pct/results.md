@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R231](results/R231-a-signed-Fourier-multiplier-for-the-original-normalized-keep-angle.md)：通过实际舍入前像盒恢复原c434输入，构造179个非负偶模signed C₃，使原材料角乘子在.075 Wiener带的完整差<2.68925560e−20；供原双残差精化，未借raw100解或扩张径向范围。
+
+- [R230](results/R230-a-variable-anisotropic-core-below-the-fixed-inner-disk-tolerance.md)：真λ∈[.8,.95]全范围保一个g*及全部真实微观结构，完整cuff至.018误差<9.244e−12，深/宏主曲率<3.218/.867、投影单射；四个有理参数盒已实际验证，给剩余联解一个已付的宽内端自由度。
+
 - [R229](results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md)：同一原宏度量上四个准确有理非旋转Cartesian层，在固定r₀至.018全环连续三次严格实降至3.306553e−16；接回全部真深窗/真cuff与四标记后完整内盘≤5.003e−12。源与所有常数公开，.018外端需真实接外帽。
 
 - [R228](results/R228-unclamped-thirteen-cell-core-on-the-original-fixed-polar-domain.md)：同g*真实非轴核跨全部13旧过渡窗及6接合窗，完整真cuff至第19节点≤7.885057e−11，严格小于旧同域真点≥1.978530e−10；全帽锥仍由R225外域控制，两原源码待宿主恢复补推。
