@@ -1,0 +1,72 @@
+{
+  "production_parameters": "amplitude_batch_c813950b.json",
+  "corrector_parameters": "amplitude_critical_c813950b.json",
+  "external_receipt_template": "results/runs/46923338874/extension-1-fold-a{alpha}-K12/output/fold.json",
+  "levels": [
+    "P-F24-L48x64-S16"
+  ],
+  "size": "H150",
+  "seeds": [
+    {
+      "alpha_deg": 30,
+      "h_bracket_mm": [
+        0.055,
+        0.19
+      ],
+      "C_fraction_bracket": [
+        0.63,
+        0.96
+      ]
+    },
+    {
+      "alpha_deg": 45,
+      "h_bracket_mm": [
+        0.032,
+        0.135
+      ],
+      "C_fraction_bracket": [
+        0.66,
+        0.97
+      ]
+    },
+    {
+      "alpha_deg": 60,
+      "h_bracket_mm": [
+        0.025,
+        0.115
+      ],
+      "C_fraction_bracket": [
+        0.66,
+        0.97
+      ]
+    },
+    {
+      "alpha_deg": 90,
+      "h_bracket_mm": [
+        0.022,
+        0.11
+      ],
+      "C_fraction_bracket": [
+        0.66,
+        0.97
+      ]
+    }
+  ],
+  "natural_A_at_0_deg": "For every positive thickness, the natural full-amplitude embedding at 0 degrees has zero membrane and bending energy. A non-increasing energy path through such a state would preserve both natural forms everywhere, giving only a rigid congruence in the connected body with its six rigid gauges fixed. No finite collapse thickness exists on that state.",
+  "extra_levels": [
+    {
+      "name": "P-F24-L48x64-S16",
+      "order": 3,
+      "n_meridian": 48,
+      "n_angular": 64,
+      "quad": 4,
+      "source_stride": 16,
+      "family_order": 24,
+      "frame": "polar_caps",
+      "gauge_n_angle": 1024,
+      "control_n_angle": 1024
+    }
+  ],
+  "require_native_reference_metric": true,
+  "purpose": "Candidate third trial space. Compact stride 16 supplies Newton directions; the physical rule and both stationarity metrics must pass on every field before comparing folds."
+}
