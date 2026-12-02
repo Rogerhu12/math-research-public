@@ -318,3 +318,5 @@
 - [真Fermi外域的完整闭合条件与真实肩首横向内在jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)：完整自由circle作用等价于整fan的同到达/同phase/同单位法速与同叶K。给全phase Gram误差界但保留C²跨缝条件；真rim的κc'''S/((1+i²)g_N)须纵向常数，只须两个严格不相容点即可排当前静态作用。未宣称实际fan或完整共同度量。
 
 - [实际原生整网的度数一法向投影证书](notes/2026-12-02-actual-whole-normal-degree-one-of-the-native-mesh.md)：46988275672全部7,324组/44,456面通过，真实足点梯度严格正、整数绕数+1，独立补齐原生网的空间嵌入和对analytic parent的全局同胚。summary cdea18d0，art15662804570；真graft接后reach和全g相移仍另验。
+
+- [实际signed3的全初管与自身弱终腰窗](notes/2026-12-02-actual-signed-material-tube-and-its-own-weak-window.md)：112bit/32→64→128完整有向盖；h47/400真实曲率严格失厚，h1/200真初管通过、D≤2.00520884。自身χ2.57486的弱窗pK/5>.41426而上界<.11825，指定旧终oval仍不可能；固定外部尚未排所有局部修复。summary b3dd1220/art15666205016，不能当有限幅闭族。
