@@ -28,5 +28,18 @@
     "signedStrainsAndVonMises": 0.02
   },
   "continuation_session": "Mech-q151-7a71d21b-20261202",
-  "hessian_action_check": "Original seeded direction and centered anchor preserved; seven halved steps with two consecutive Richardson comparisons and their mutual difference at unchanged 2e-5 tolerance. Diagnostic is evaluated before the material tangent; stationarity and observables retain all original thresholds."
+  "hessian_action_check": "Original seeded direction and centered anchor preserved; ten halved steps from 0.0128 to 0.000025, with two consecutive Richardson comparisons and their mutual difference at unchanged 2e-5 tolerance. Added the three larger steps after run46838663799 showed errors increasing at smaller steps. This is a verification-range change only; original analytic Hessian, stationarity, energy and peak tolerances remain unchanged.",
+  "hessian_step_factors": [
+    64,
+    32,
+    16,
+    8,
+    4,
+    2,
+    1,
+    0.5,
+    0.25,
+    0.125
+  ],
+  "previous_continuation_failure_run": 46838663799
 }

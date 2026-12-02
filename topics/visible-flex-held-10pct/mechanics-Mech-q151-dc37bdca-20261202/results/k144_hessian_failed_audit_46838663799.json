@@ -1,0 +1,75 @@
+{
+  "run": 46838663799,
+  "job": 143313342709,
+  "source_commit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+  "conclusion": "Failed before any completed Newton pass or stationary K144 state; original consecutive Richardson criterion was not met.",
+  "audit": {
+    "run": 46838663799,
+    "job": 143313342709,
+    "source": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+    "status": "failed before stationary K144",
+    "audits": [
+      {
+        "seed": 15137,
+        "centeredAnchor": 0.0002,
+        "tolerance": 2e-05,
+        "actionNorm": 1.6654707770577024,
+        "coefficientDirectionNorm": 0.5982380497867447,
+        "acceptedStepTriple": null,
+        "steps": [
+          {
+            "h": 0.0016,
+            "centeredRelative": 4.638293437034453e-06
+          },
+          {
+            "h": 0.0008,
+            "centeredRelative": 9.620484531932047e-06,
+            "centeredChangeRelative": 1.026519475495134e-05,
+            "richardsonRelative": 1.2769757097463851e-05
+          },
+          {
+            "h": 0.0004,
+            "centeredRelative": 2.233462110415691e-05,
+            "centeredChangeRelative": 2.660999732395757e-05,
+            "richardsonRelative": 3.0805357147441416e-05,
+            "richardsonChangeRelative": 3.679830486351494e-05
+          },
+          {
+            "h": 0.0002,
+            "centeredRelative": 3.5969901280776235e-05,
+            "centeredChangeRelative": 3.826449408561558e-05,
+            "richardsonRelative": 4.7006129279652335e-05,
+            "richardsonChangeRelative": 5.362187388408165e-05
+          },
+          {
+            "h": 0.0001,
+            "centeredRelative": 6.906139377379707e-05,
+            "centeredChangeRelative": 7.6464742761514e-05,
+            "richardsonRelative": 9.233973471651413e-05,
+            "richardsonChangeRelative": 0.00010760565559844762
+          },
+          {
+            "h": 5e-05,
+            "centeredRelative": 0.00014819832985974948,
+            "centeredChangeRelative": 0.0001540016668083147,
+            "richardsonRelative": 0.00019553646004650003,
+            "richardsonChangeRelative": 0.00020928907925856567
+          },
+          {
+            "h": 2.5e-05,
+            "centeredRelative": 0.0003507045519173574,
+            "centeredChangeRelative": 0.0003988355385294575,
+            "richardsonRelative": 0.00047683156880523006,
+            "richardsonChangeRelative": 0.0005577745645142884
+          }
+        ]
+      }
+    ]
+  },
+  "artifact": {
+    "id": 15583846435,
+    "zip_sha256": "2f289752edbd62948719d9aa9cde8692ddc63897665613a74fdf2537c291f9fe",
+    "starting_state_sha256": "c19ec6c6569ef802446bb6d4fc239844da5515c56f888fec6a7b42053d4d09ed"
+  },
+  "interpretation": "The error increases as the step decreases over the sampled range, consistent with cancellation or roundoff. This pattern motivates extending to larger steps; it does not by itself establish agreement or prove the cause. No numerical acceptance threshold is changed."
+}

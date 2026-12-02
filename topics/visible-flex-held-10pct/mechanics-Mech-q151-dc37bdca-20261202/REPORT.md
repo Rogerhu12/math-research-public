@@ -45,7 +45,7 @@ D150/H150 的长度比 $c=0.8268001397202$。壁厚在两种尺度下都为 $0.6
 
 取等效各向同性 PA12：$E=1300$ MPa、$\nu=0.38$；敏感性取 $E=1100$–$1900$ MPa。这不是本壳的实测参数。
 
-Slager、Earp、Ibrahim（2024，*Polymers* 16, 2241，§2、表 1–5）对同批 Fuse 1 SLS PA12 的 **0.8 mm** ASTM D638 Type V 薄试条报告：六种方向的模量 $1.101$–$1.547$ GPa，**0.2% 偏移屈服** $16.4$–$26.2$ MPa，抗拉强度 $20.5$–$38.1$ MPa，断裂应变 $2.7$–$7.8\%$；六方向平均模量 $1.258$ GPa、平均 $\nu=0.383$。它们是相邻厚度的参照，不能当作当前 $0.6$ mm 曲壳的许用值。断裂伸长不是可重复工作应变，0.2% 偏移也不是“到 0.2% 就屈服”。[一手试验](https://doi.org/10.3390/polym16162241) · [材料参数与完整方向表](notes/MODEL_AND_MATERIALS.md)
+Slager、Earp、Ibrahim（2024，*Influence of Build Orientation and Part Thickness on Tensile Properties of Polyamide 12 Parts Manufactured by Selective Laser Sintering*，*Polymers* 16, 2241，§2、表 1–5）对同批 Fuse 1 SLS PA12 的 **0.8 mm** ASTM D638 Type V 薄试条报告：六种方向的模量 $1.101$–$1.547$ GPa，**0.2% 偏移屈服** $16.4$–$26.2$ MPa，抗拉强度 $20.5$–$38.1$ MPa，断裂应变 $2.7$–$7.8\%$；六方向平均模量 $1.258$ GPa、平均 $\nu=0.383$。它们是相邻厚度的参照，不能当作当前 $0.6$ mm 曲壳的许用值。断裂伸长不是可重复工作应变，0.2% 偏移也不是“到 0.2% 就屈服”。[一手试验](https://doi.org/10.3390/polym16162241) · [材料参数与完整方向表](notes/MODEL_AND_MATERIALS.md)
 
 ### 2.2 保留自然度量与自然曲率
 

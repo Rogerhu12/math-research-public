@@ -172,13 +172,21 @@
       "run": 46838663799,
       "source_commit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
       "scope": "D150 45-degree K144/K160 continuation using preserved original analytic Hessian and multistep finite-difference verification",
-      "completion_and_convergence": "Running at registration. Read the final numerical residual and adjacent-observable receipts; no convergence is asserted here."
+      "completion_and_convergence": "Failed before any completed Newton pass or stationary K144 state. All seven finite-difference steps are retained in results/k144_hessian_failed_audit_46838663799.json. Smaller steps increase disagreement; the consecutive Richardson window at unchanged 2e-5 was not found. Saved K144 starting field is not an equilibrium. Three larger diagnostic steps will be tried; no numerical acceptance criterion is relaxed.",
+      "artifact_id": 15583846435,
+      "artifact_zip_sha256": "2f289752edbd62948719d9aa9cde8692ddc63897665613a74fdf2537c291f9fe"
     },
     {
       "run": 46838663806,
       "source_commit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
       "scope": "D150 90-degree E96-to-E192 and conditional E384 radial-only continuation; separate actual dual-repository rule pulls",
       "completion_and_convergence": "Running at registration. Read the final numerical residual and adjacent-observable receipts; no convergence is asserted here."
+    },
+    {
+      "run": 46840612420,
+      "source_commit": "d29c4138b627dcdf7db86bee272453c529511d94",
+      "scope": "Independent D150 natural B fixed-patch equilibrium with fixed-local global refinement and fixed-global local refinement",
+      "completion_and_convergence": "Running at registration; globalAccepted and radialAccepted plus physical G4 observables must both pass the original criteria. No D150 equilibrium is inferred from the H150 starting field."
     }
   ],
   "rule_reads": {
