@@ -1,11 +1,12 @@
 # 结论索引
 
 - [R474：R436弯壁整圈的真实修复与全嵌入族](results/R474-repaired-R436-curved-circles-and-embedded-family.md)（已证明）：保准确旋转平肩，真实5bf100两弯壁圈全角全时II负定；有理控制证明新完整C²嵌入族、自己D和5%材料、端态非全等。六网G约2731ppm；新reach与完整1ppm未付。
+- [R9002：新双柱腰完整实体的全时法管、材料/图像变化及固定g分支](results/R9002-closed-two-waist-torus-geometry-and-elliptic-branch.md)（已证明）：真实170系数闭族含四静态标记，全部连续域/时间reach≥.344、D≤3.423、δmat>.21336885及δE>0；862072叶、面积完整、0未决。固定g独网误差约.01514，且其一条正K纬圈严格II异号，排当前C²邻域准确实现；转非圆外腰新输入。
 
 - [R473：短材料路径或长世界弦的全reach判据](results/R473-short-material-paths-or-long-chords-give-reach.md)（已证明）：|κ|≤K、rK≤1，所有材料对均满足面内路径长≤π/K或空间弦≥2r，即有嵌入和reach≥r。证明不依赖星形投影，实际场仍须全对全时覆盖。
 
 - [R472：两个定向端叶足以证明整个法管](results/R472-two-end-leaves-certify-the-full-normal-tube.md)（已证明）：紧闭浸入无焦点、两端叶各自嵌入且继承法向都向外时，正局部度数与边界差给全开管单射及reach下界；无须预设中间叶或端叶套叠。
-- [R474：准确闭柔性可有任意接近1/2的全时reach/直径](results/R474-exact-closed-flex-with-near-half-reach-ratio.md)（以Hu解析环带定理为输入的已证推论）：先缩放线性参考再解非径向环带，嵌入带平面小圆盘的近球凸体；完整固定g、δE>0、全时reach/D>1/2−η。未给5%材料幅度或有效数值输入，不能作为本题完成；同时给1/2的普适上界。
+- [R9001：准确闭柔性可有任意接近1/2的全时reach/直径](results/R9001-exact-closed-flex-with-near-half-reach-ratio.md)（以Hu解析环带定理为输入的已证推论）：先缩放线性参考再解非径向环带，嵌入带平面小圆盘的近球凸体；完整固定g、δE>0、全时reach/D>1/2−η。未给5%材料幅度或有效数值输入，不能作为本题完成；同时给1/2的普适上界。
 
 - [R471：两正曲率整圈的局部实现障碍与真实修复](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)（已证明）：同53d在e743两圈出现严格II反号，排其C²邻域精确实现；真实轴向a925于两完整圈全角全时恢复正定。误差升至约5018ppm，完整几何与1ppm未付，不外推全题不可能。
 

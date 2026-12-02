@@ -1,4 +1,4 @@
-# R474. A genuine fixed-metric closed flex with all-time reach/diameter arbitrarily close to one half
+# R9001. A genuine fixed-metric closed flex with all-time reach/diameter arbitrarily close to one half
 
 **Theorem, contingent only on the cited annular existence theorem.** For every $0<\eta<1/2$ there is a connected closed $C^2$ embedded sphere with a $C^2$-continuous exact isometric family, with $\delta_E>0$ and
 $$
