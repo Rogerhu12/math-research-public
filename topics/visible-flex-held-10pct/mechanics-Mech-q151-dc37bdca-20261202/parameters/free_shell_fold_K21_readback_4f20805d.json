@@ -1,0 +1,30 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "status": "prepared only; no independent result is claimed",
+  "purpose": "Use the unique exact final K21 fold checkpoint, the original seed-thickness whitening and the original material constraints. Hold x fixed on two independent integration levels.",
+  "source_fold_sha256": "668f51f88ff7c061280ef79e34daba53fbbdaecf8ff79a36f58cbe9ac78afa32",
+  "source_npz_member": "states/84a3fa9443b49c7cb64c/5d2bbedf514c98ddd692e01c.npz",
+  "source_npz_sha256": "b3d21aecfd51eda58f9830636b05393ba3bb9c0118219aa9947aec8319a5321e",
+  "source_raw_x_sha256": "185d41a850ba51d5b82e2cd83047e56eb8444d87c9ff4076f7330c4205d89477",
+  "jobs": [
+    {
+      "name": "audit-frozen-fold-a90-K21",
+      "script": "amplitude_fold_archive_readback_4f20805d.py",
+      "args": [
+        "--source",
+        "46931697963",
+        "fold-a90-K21",
+        "15653395019",
+        "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--audit-grids",
+        "96,256;192,512",
+        "--out",
+        "{out}/fold_K21_frozen.json"
+      ]
+    }
+  ]
+}
