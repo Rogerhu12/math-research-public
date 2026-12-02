@@ -2,6 +2,14 @@
 
 ## 新增结论
 
+- [R245](results/R245-fine-grid-cap-relinearization-and-two-shared-spatial-updates.md)：b0d6自身细网真Jac得到两条双方同词曲线，87e帽576双坡RMS1.30654e−7、肩33端量4.47070e−5；自己全部32新列已付，右N和Gram仍有退项，未闭。
+
+- [R244](results/R244-two-normal-components-of-the-common-spatial-rim-and-fine-polar-refinement.md)：共同三维曲线Z/平面法向20/32自由度，双方全部xyz逐字，帽三网与细极核、肩完整端及空间框真回代；多项端差下降，N全尾仍退，未闭。
+
+- [R243](results/R243-exact-embedded-joint-16-annulus-with-zero-Euclidean-periods.md)：joint16自身313全径格严格原下解及完整旋转异号，唯一零周期正K精确C²等距嵌入环；π对称消两平移及全局星形，两Neumann接缝仍欠。
+
+- [R242](results/R242-two-shared-material-rims-and-the-original-cap-shoulder-boundaries.md)：全部空间词相同的0/8/16曲线帽/肩原方程回代及真正双端，极核全域界另付；有限原行和端下降不冒完整闭族收敛。
+
 - [R241](results/R241-original-codazzi-residuals-to-the-entire-cartesian-joint.md)：原全角Codazzi残差及真实初端误差，经无指数损失的正交运输控制整肩Cartesian Gram；一个刚体放置控制六空间jet，三阶角残差给九材料jet。完整连续残差尚须实际付，不用投影/采样替代。
 
 - [R240](results/R240-an-exact-positive-Darboux-annulus-with-two-physical-angular-traces.md)：同R236两真实非恒角迹、一个内端相对高度下，原正K整环有严格凸精确Darboux解；实际有限正则跨窗与旋转的正能量单调已证。零旋转及两端共同空间斜率仍欠，区间含零不是零点证明。
