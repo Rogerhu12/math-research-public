@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R472：两个定向端叶足以证明整个法管](results/R472-two-end-leaves-certify-the-full-normal-tube.md)（已证明）：紧闭浸入无焦点、两端叶各自嵌入且继承法向都向外时，正局部度数与边界差给全开管单射及reach下界；无须预设中间叶或端叶套叠。
+
 - [R471：两正曲率整圈的局部实现障碍与真实修复](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)（已证明）：同53d在e743两圈出现严格II反号，排其C²邻域精确实现；真实轴向a925于两完整圈全角全时恢复正定。误差升至约5018ppm，完整几何与1ppm未付，不外推全题不可能。
 
 - [R470：偏心双圆领的准确闭合与全时 reach 转移](results/R470-eccentric-cuff-exact-closure-and-reach.md)（已证明的条件构造）：旋转内禀环带接各自轴转帽，实材料弦给正下界；小异型标记给δE>0，显式微分同胚界支付全时reach。所需偏心等距环带及静态厚度仍未构造，首次数值输入因曲率尖峰失败。
