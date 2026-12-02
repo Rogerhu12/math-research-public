@@ -1,0 +1,215 @@
+{
+  "identity": "Full-time shared and Levi-Civita connections on the first actual frozen affine material",
+  "source_script": "scripts/r935_reconstruct_the_received_affine_chart_shared_connection_and_metric.py",
+  "source_git_blob": "7022133c50d72155f5708d731e6bf95d77140937",
+  "source_commit": "3ae87978f9e641393694deb47a2a9ef2adee3d01",
+  "static": {
+    "run": 46736333906,
+    "job": 142961103274,
+    "head": "45d6e0f62120b3f1c20c37bb383cc519c7781bf0",
+    "artifact": 15537688429,
+    "bytes": 199890,
+    "sha256": "7e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78",
+    "fee": 1591161247252
+  },
+  "search": {
+    "coordinates": 9,
+    "isothermal_Hopf": {
+      "grids": [
+        [
+          768,
+          72,
+          12,
+          321,
+          72
+        ],
+        [
+          1152,
+          96,
+          13,
+          481,
+          88
+        ]
+      ],
+      "loads": [
+        0.05,
+        0.1
+      ],
+      "radial_indices": [
+        0,
+        1,
+        -1,
+        -2
+      ],
+      "iterations": 3,
+      "position_degree": 36,
+      "time_nodes": [
+        0.2,
+        0.4,
+        0.6,
+        0.8,
+        1
+      ],
+      "holdout_times": [
+        0.33,
+        0.67,
+        1
+      ]
+    },
+    "affine_full_connection": {
+      "levels": [
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1.5
+        ]
+      ],
+      "iterations": 2,
+      "lsmr": 45,
+      "position_degree": 38,
+      "position_times": [
+        0.5,
+        1
+      ]
+    },
+    "affine_Codazzi": {
+      "received_affine_level": [
+        4,
+        1,
+        1
+      ],
+      "time_degrees": [
+        3
+      ],
+      "elliptic_degrees": [
+        4,
+        8
+      ],
+      "elliptic_latitude_stride": 3,
+      "elliptic_lsmr": 100,
+      "position_times": [
+        0.5,
+        1
+      ],
+      "position_degree": 38,
+      "time_subdivisions": 3,
+      "latitude_tile": 4,
+      "connection_relative_cutoff": 2e-12
+    }
+  },
+  "source_sha256": {
+    "scripts/r935_four_even_height_spectral_coordinates_near_the_double_octic.py": "53e89e5bd41e39aab2057a0037d56cbc43bcdad5cdfd73a2bcdff6ef3811910e",
+    "scripts/r935_recompute_the_quartic_and_two_secondary_works_on_four_mode_meridians.py": "27726b7901067039c7a81e1f8c985f5d2936c8e02a6c83587b628d5b97142f58"
+  },
+  "dependency_blobs": {
+    "scripts/r935_longdouble_refined_meridian_and_rotation_fields.py": "8b5ead92c3edab53fd4142060e1b11da7c43c55c",
+    "scripts/r935_matched_quadratic_pole_and_physical_rotation_derivatives.py": "f1bb7b5ffa5a2685993e369b0f094b47c7c509da",
+    "scripts/r935_seventh_work_from_the_global_rotation_action.py": "6546db230672980a3cd336aedd24125ef0f29529",
+    "scripts/r935_weak_fifth_work_without_cofactor_second_derivatives.py": "febc955e4ee05a278723640897b5d6b0e3c17d8e",
+    "scripts/r935_cubic_rational_rotation_closure_on_the_thick_octic.py": "60ba61212231563054ff743fb6d3a330c6d04b6c",
+    "scripts/r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere.py": "198724243b70491eb0c9170eaa9e92264e566726",
+    "scripts/r935_continue_the_received_full_cayley_fields_to_larger_fixed_loads.py": "aa063de8e61e74c5b4adc592c70c3d6438ac9122",
+    "scripts/r935_one_material_for_the_full_rational_rotation_polynomial.py": "6fce7e3bb912d4805c4b74e85ec53bb25ffab41a",
+    "scripts/r935_nonaxisymmetric_common_reference_for_the_received_rational_rotation.py": "4b35bee2682c9e2bee78c95050f7842f79b508b8",
+    "scripts/r935_drive_the_full_polynomial_by_registered_material_motion_and_tangent_balls.py": "666ba185e08a4d90dc9c5fda9dced912c22e4ccf",
+    "scripts/r935_the_isolated_13_26_39_52_fourth_order_cap_transfer.py": "b90175a7a6b7a4712819f97aafe05bddd70b001f",
+    "scripts/r935_overlap_tracked_primary_modes_and_the_released_fifth_ring.py": "f138a03720c8a299f267801f38c7400fbf1b2383",
+    "scripts/r935_continuous_sturm_phase_and_the_released_ring_width.py": "a1a03ac4390a379409eba032b0c42bd37a1ea622",
+    "scripts/r935_two_ended_polar_work_on_the_continuously_tracked_ring.py": "9d0f1b45d9032b80249d80d791bce9737c2a97a2",
+    "scripts/r935_unit_Gauss_rotation_and_scalar_closure_across_the_actual_octic_sheets.py": "05fa5a37eaf972a58cfb4dd469d9dde6258e9eaa",
+    "scripts/r935_unit_Gauss_scalar_family_on_the_frozen_continuous_fifth_ring.py": "7fb4133b89f08c3836fc7d1a47a255ac89a11589",
+    "scripts/r935_solve_both_polar_Hopf_moments_in_the_actual_ring_isothermal_chart.py": "d0af9aee4877b597a014644a98a0e38112368a45",
+    "scripts/r935_optimize_the_archived_full_connection_on_one_common_affine_material.py": "1f8d6158ff8da66f37fd76c838adf59811d13cb7",
+    "scripts/r935_global_rational_Gauss_chart_and_full_time_Codazzi_operator.py": "a7e590387d4d44f198a67a15577cc240d7c4e8f4",
+    "scripts/r935_positive_common_metric_recovery_by_one_global_elliptic_operator.py": "ffdad7dd42f4be26a18994f5a55dfd6e5b1431a5",
+    "scripts/r935_true_levi_civita_curvature_on_each_recovered_inverse_metric.py": "80064a560c19ccdb0285bb83d19777f37bd3e687",
+    "scripts/r935_directed_whole_atlas_Levi_Civita_and_regular_polar_meridian.py": "a7e82711fe4df6e1d8efe05d8fb4ef46ca451c3b",
+    "scripts/r935_freeze_and_restore_the_single_global_material_chart.py": "1667d64ee3780bbbe566a5abb1a018ea0d1833b6"
+  },
+  "artifacts": {
+    "static": {
+      "run": 46736333906,
+      "job": 142961103274,
+      "head": "45d6e0f62120b3f1c20c37bb383cc519c7781bf0",
+      "artifact": 15537688429,
+      "bytes": 199890,
+      "sha256": "7e4c40500ad2e77038cda38aa2c75a5340d6fcee0eeb1f0dfa114a5f2126fa78",
+      "fee": 1591161247252,
+      "summary_sha256": "f12964cb4d84c59d8138fc59ea56c2f0204f78470da98ad612d6c062ba92c344"
+    },
+    "ring": {
+      "run": 46873311863,
+      "job": 143432908062,
+      "artifact": 15600545699,
+      "bytes": 65419,
+      "sha256": "eca5f79400f3a1d6d7737df2e88502213691c3c2bf3ad9411ef8eab662f42662",
+      "summary_sha256": "43a2982232af902189923ba75fd9dd78aa68b21219f93302840d1e26a856c370",
+      "prior_exclusive_ns": 689840701662
+    },
+    "previous": {
+      "run": 46900414182,
+      "job": 143528132126,
+      "artifact": 15612304264,
+      "bytes": 7731,
+      "sha256": "e062c1aca473fdfe3109323e77e07368e90e27091930e8e4e7ce19bbbbcc2e78",
+      "summary_sha256": "91daea427fe6eac8be26c8911ff34cd5846ad6e0c08a156fab202aed97c4a8f5"
+    },
+    "hopf": {
+      "run": 46928488379,
+      "job": 143630109670,
+      "artifact": 15633940311,
+      "bytes": 23258192,
+      "sha256": "b043800f096a4ad456614d1d10a74053e371be7bb39e505e9189c012954af06e",
+      "summary_sha256": "f8cdb0caed74a73fc775a6f8166663dfe576585da10ca9a14914f0f64104918e"
+    },
+    "affine": {
+      "run": 46964156251,
+      "job": 143760222585,
+      "head": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+      "artifact": 15659256664,
+      "bytes": 19480845,
+      "sha256": "fea62228f74dc185e8b5ea4eac4959dc7c7e1ddda0d4210643deddf9deac3550",
+      "summary_sha256": "33665969d1ad1da05c3f67242f8814a0bce983358b70b482458050f52a3da2b0",
+      "prior_entry_ns": 14002578975,
+      "contained_science_ns": 12869737807
+    }
+  },
+  "argv": [
+    "--config",
+    "{CONFIG}",
+    "--static",
+    "received/static.json",
+    "--ring",
+    "received/ring.json",
+    "--previous",
+    "received/previous.json",
+    "--hopf",
+    "received/hopf.json",
+    "--affine",
+    "received/affine.json",
+    "--fields",
+    "received/affine-states/affine-omega-state-1.npz",
+    "--out",
+    "result"
+  ],
+  "scope": "Consume the physically frozen ratio-one field [4,1,1] from the three nonempty affine levels. Keep all historical parent time and costs separate. Read the global chart seed and both connection curvatures for each recovered candidate; J=4 and J=8 are separate candidate metrics. Polar extension, continuum Gram, macroscopic motion and all-time reach remain to be verified.",
+  "original_identity": "R935 two genuine static octic meridians and two independently movable physical ends",
+  "kind": "actual_affine_Codazzi",
+  "saved_states": {
+    "affine": {
+      "name": "affine-omega-state-1.npz",
+      "sha256": "5579a531e05e4949f7216bd0d2249b800e783e79f1fbdbe60201e433310936ae",
+      "bytes": 6541761
+    }
+  }
+}
