@@ -685,7 +685,6 @@ function run(args) {
     const supportSHA = digest(JSON.stringify(Object.entries(spec.support_delta_hex).sort((a,b)=>Number(a[0])-Number(b[0])))+'\n');
     const mode=opt.equator||'fixed';
     if(!['fixed','free'].includes(mode)) throw Error('Unknown equator boundary condition.');
-    if(mode==='free' && opt.jacobian) throw Error('The support-controlled Jacobian requires the fixed equator boundary conditions.');
     const equatorBuilder=mode==='free'?require('./free_equator_geometry.cjs').freeGeometry:null;
     const binding = {inputs:params.inputs,raw:rawSHA,support:supportSHA,cut:params.cut_hex,chart:params.chart_falloff_hex};
     if(equatorBuilder) binding.equator=mode;
@@ -715,8 +714,8 @@ function run(args) {
     }
     if(opt.jacobian) {
         if(!opt.seed || !prior.final) throw Error('A Jacobian requires a completed checkpoint for this exact material curve.');
-        const response=require('./raw_joint_schur.cjs').endpointResponse;
-        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)));
+        const response=mode==='free' ? require('./free_raw_joint_schur.cjs').endpointResponse : require('./raw_joint_schur.cjs').endpointResponse;
+        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)),equatorBuilder);
         write(opt.jacobian,{binding,...actual});
         return;
     }
