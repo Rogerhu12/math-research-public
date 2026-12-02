@@ -213,7 +213,9 @@ def main():
         p.add_argument("--"+key,type=Path,required=True)
     p.add_argument("--order",type=int,default=8);p.add_argument("--radial",type=int,default=120)
     p.add_argument("--sample",type=int,default=2048);p.add_argument("--rounds",type=int,default=8)
-    p.add_argument("--seed",type=Path);p.add_argument("--cut",type=float,default=1.5949426040405668)
+    p.add_argument("--seed",type=Path)
+    p.add_argument("--starting-controls",type=Path,help="Apply signed physical controls before resolving the mixed rows")
+    p.add_argument("--cut",type=float,default=1.5949426040405668)
     p.add_argument("--gap-floor",type=float,help="Lower bound on the real equatorial half-chord functional during shape fitting")
     p.add_argument("--project-interior",action="store_true",help="Resolve the original pinned interior for each actual endpoint trial")
     a=p.parse_args();K=a.order
@@ -247,6 +249,14 @@ def main():
             for mode,v in zip(z["labels"].tolist(),z["controls"]):
                 if mode in tags:
                     coeff[tags.index(mode)]=v
+    if a.starting_controls:
+        control=json.loads(a.starting_controls.read_bytes())
+        if control["inputs"]!=inputs or float.fromhex(control["cut_hex"])!=a.cut:
+            raise ValueError("These physical controls belong to different original inputs")
+        if any(key not in tags for key in control["controls"]):
+            raise ValueError("The requested order cannot represent the supplied physical controls")
+        for key,value in control["controls"].items():
+            coeff[tags.index(key)]=float.fromhex(value)
     if a.gap_floor is not None and ports.equator(coeff[:nc])[2]<a.gap_floor-2e-13:
         raise ValueError("Seed is below the requested geometric witness floor")
     hist=[];stages=[]
@@ -267,7 +277,7 @@ def main():
     with tmp.open("wb") as dst:np.savez_compressed(dst,grid=grid,y=y,labels=tags,controls=coeff)
     tmp.replace(arr)
     report=dict(inputs=inputs,source=sha(Path(__file__)),mixed_source=sha(Path(__file__).with_name("mixed_codazzi_shoulder.py")),
-                seed=sha(a.seed) if a.seed else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
+                seed=sha(a.seed) if a.seed else None,starting_controls=sha(a.starting_controls) if a.starting_controls else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
                 gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
                 scope="Finite Fourier and radial collocation of the full original Gauss--Codazzi shoulder. New signed edges need their own cap, Cartesian seam and shape proof.")
     a.out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
