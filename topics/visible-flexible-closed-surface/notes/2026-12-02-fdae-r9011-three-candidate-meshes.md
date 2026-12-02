@@ -19,3 +19,16 @@ OPENBLAS_NUM_THREADS=1 python "$S/forced_field_mesh.py" "$S" "$W" "$W/window-fix
 ```
 
 大数组、STL及可再生收据不进入Git；保留小生产源、参数和标量身份。
+
+
+## 真积分点位更正（2026-12-02 11:30 UTC）
+
+旧GL64位置原函数与所用解析切线不一致；连续法管本来使用真积分。保持相同2533系数、相位、网格拓扑和标记定义，采用每1/32片GL32重新生成并读回三帧，附件已替换。每帧仍7632顶点/15264三角、13位ASCII、边配对/χ=0/正体积，读回点差≤4.999e−14；两端材料 .06910648498247207，标记弦3.4217362277e−9。下表取代上文旧点位文件身份，历史旧哈希仅保留溯源：
+
+| 相位 | 字节 | 新SHA-256 |
+|---|---:|---|
+| 0 | 3681582 | a3dcf9645a4358abb649d93ab2fd0a6858a10a765aa02ba2fb639a96c7f21fa0 |
+| π/6 | 3683353 | 4ab65aa0609c1e698e73da8bbad65ea1249a8916005ea0a0a03f0ffbb104ffe4 |
+| π/3 | 3684239 | 9a211a9a044349d9b34895cd48fcd470f7358a25c19c2899c327372acc1b33e0 |
+
+新manifest SHA91fadfe87806872ec6c4e098fa623e5e48fc9c85b5ec2396fed031e837c26ca1；入口forced_field_mesh_true.py，依赖meridian_piecewise_evaluator.py，两源的完整SHA见同期积分纠偏稿。它们调用原生成器；其历史误差字段已显式更名为historical_GL64_fixed_metric_sample_error，不能当作新求积误差。只保存源码/身份进仓库，STL不入Git。
