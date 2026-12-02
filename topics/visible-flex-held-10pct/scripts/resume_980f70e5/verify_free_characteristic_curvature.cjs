@@ -12,6 +12,7 @@ function main(argv){
  for(const [axis,words] of Object.entries(joint.words)){const modes=axis==='z_even_cos_hex'?raw.even:raw.odd;for(const [m,w] of Object.entries(words)){const i=modes.indexOf(Number(m));if(i<0)throw Error('Missing original mode');raw[axis][i]=w}}
  const signature=[raw.R_hex,raw.W_hex,raw.z_mean_hex,raw.odd,raw.even,raw.x_odd_cos_hex,raw.y_odd_sin_hex,raw.z_even_cos_hex];
  if(sha(JSON.stringify(signature)+'\n')!==joint.canonical_sha256)throw Error('Actual material curve differs');
+ if(checkpoint.field.tableau || checkpoint.field.bubble || checkpoint.field.bubbles || checkpoint.field.dense || (checkpoint.field.method && checkpoint.field.method!=='hermite-simpson')) throw Error('This verifier requires the original cubic Hermite-Simpson field.');
  const {rows,...result}=audit(checkpoint.field,eq,raw,fixed,256,3,ctx=>bounds(eq,equator,fixed,ctx,{angles:Number(opt.angles||320),radial:Number(opt['radial-samples']||72)}),freeGeometry);
  console.log(JSON.stringify({source:sha(fs.readFileSync(__filename)),enclosure_source:sha(fs.readFileSync(require.resolve('./free_characteristic_curvature.cjs'))),inputs,rows_sha256:sha(JSON.stringify(rows)+'\n'),...result},null,2))
 }
