@@ -37,7 +37,7 @@ jobs:
           source=$(jq -r .source_commit "$work/request.json")
           [[ "$source" =~ ^[0-9a-f]{40}$ ]]
           git fetch --no-tags --depth=1 --filter=blob:none origin "$source"
-          git archive "$source" "$TASK/scripts" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/frozen"
+          git archive "$source" "$TASK/scripts" "$TASK/parameters" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/frozen"
           echo "WORK=$work" >> "$GITHUB_ENV"
           echo "FROZEN=$work/frozen/$TASK" >> "$GITHUB_ENV"
           echo "LABEL=software-check-$GITHUB_RUN_ID" >> "$GITHUB_ENV"
