@@ -19,7 +19,7 @@
 ## 真带→闭载体：现在有实际输入
 
 **ce8/46969789619真接入首过**：[完整实返](results/the-first-entropic-graft-is-a-closed-C2-carrier-of-the-macroscopic-genuine-ribbon.md)。修正权旧tet不凸，实际新6985tet验证；5856 mixed cells给解析闭torus、初reach≥.22390554614。仅总肩.03严格接入全部真P(|u|≤.015)，闭C²嵌入；新全D≤9651569049619/4398046511104，真带条件材比≥.30007409006。肩.06未证。接入后reach和共g没有通过，不能借初reach。summary8adf3430/art15659068449，真实regular-state4807f06b，外9780543271ns。
-**d961首肩46981658996/job143824109632已返，root接着官核**：4fd9config/13e54workflow，只实际.03、ns72/nu9/9rays/bias0，保态供145881；run46981658996/job143824109632 queued，未返前无结论。不重local/finite/entropy。145881是全s/u有向PSD；d961短法段/远normal-ray门分别独立，样本不授全reach。若.03预算失败，用真实4807接[整条ruling](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)c456扩宽，不重13/25/49。
+[d961首真肩实返](notes/2026-12-02-returned-physical-shoulder-of-the-first-proved-graft.md)46981658996/job143824109632：.03 κsample15.873、ss-FD2.2865未稳、十个共χ''失败、远法射门false；summary66bf6184/state0f1745/art15661262080，外4425403965ns。5e926/a6c21/b395首2真点/6全cover盒，独立真实Dlower×曲率lower可排actual比；已修发表前paths域错误。c456/117289/75cac首.06全横ruling，192新判定/完整frontier，用真实4807，不重13/25/49。
 **792/46964155928真|lk|=2**：[实返](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)，同伦全正分离。任何含这条真P的定向torus中心圈本质/nonseparating，双rim前提解除；summary700c10c6/art15659880269，外179886475ns。
 d201真O3位移下界.6585164101675685及phase2351055684150053/2251799813685248已严证，仅注册到同一真材料与实际初D才能使用。[五点/两真螺旋动态δE](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)已root/exact核：任意C²端面的共同Hess振荡率使五点可全O3识别。20fab/258/100首次真实plateau/标签检查run46982317842 queued；已有共g运动与严格全时余量才可接小标，不冒完成。
 
