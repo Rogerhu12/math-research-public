@@ -201,7 +201,7 @@ def run_main():
                              weighted_body_betti=level_data['betti'],skin_new_centers=moved[len(st.p):],
                              maximum_normal_reprojection=np.max(np.linalg.norm(y-(p+h*vel),axis=1)))
                         cp.save('matched_true_skin_finite_time_metric',dict(level=level,state=rec))
-                        if o.save_material_state and mode=='coupled' and h==times[-1]:
+                        if o.save_material_state and mode=='coupled':
                             where=Path(o.save_material_state);where.mkdir(parents=True,exist_ok=True)
                             np.savez_compressed(where/f'matched_level_{level}.npz',initial_points=p,advected_points=y,
                                   triangles=mesh.f,actual_centers=moved,squared_radii=q2,h=h)
