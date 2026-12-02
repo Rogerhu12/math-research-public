@@ -113,3 +113,7 @@
 
 
 - **2026-12-02 / 全曲面法速与完整共同g一阶条件已证明**：[marked平图中的两个全局模量、复导数逆、全迹及真实二阶张量](results/global-normal-speed-equation-in-marked-flat-coordinates.md)无有限中心限制；真实非刚体弦规范与有限材料下界独立。实际有限族仍需求解。
+
+
+- **2026-12-02 / 全有限皮有理证书定理已证明**：[整数正tet度、局部star确切交集、正则凸图及所有混合胞功](results/exact-regular-complex-verification-for-the-finite-half-shrink-skin.md)给binary64精确dyadic输入的reach²、直径有向界和独立GF2拓扑；实际12心证书作业在后，连续ribbon/真材料流/C2另需解决。
+- **2026-12-02 / 厚真双帽首模与完整二阶的有向比较定理已证明**：[Prüfer方向夹持、无漏整圈、全部β区间k4非共振及全初法管](results/R938-validated-Pruefer-comparison-for-the-two-turn-cap-and-its-quadratic-jet.md)明确计算通过时得到的连续首模/二jet；不推出严格cubic或有限族。[已完成真三jet入口和有限帽失败](notes/2026-12-02-actual-audited-caps-and-ring-interface.md)另保实际反例式诊断。
