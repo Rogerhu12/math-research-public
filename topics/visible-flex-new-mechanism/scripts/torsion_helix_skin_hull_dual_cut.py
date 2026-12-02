@@ -81,8 +81,19 @@ def defects(P,N,goal,count,per_face):
     for i,(key,a,b) in enumerate(zip(P.keys,P.A,P.B)):
         if len(key)!=1 or key[0]<N:continue
         q=P.q2[key[0]];g=(1.-t)*q/t**2
+        # A strict interior power point suffices for full dimension. A bounded LP
+        # with an inconclusive margin is deliberately not classified as exposed.
+        jj=key[0];others=np.arange(len(P.centers))!=jj
+        dif=P.centers[others]-P.centers[jj]
+        factor=2*np.linalg.norm(dif,axis=1);extent=max(np.ptp(P.centers,axis=0))*3.
+        rr=np.sum(dif*dif,axis=1)+P.w[jj]-P.w[others]
+        ds=linprog([0,0,0,-1],A_ub=np.column_stack((2*dif,np.maximum(factor,1.e-14))),
+                   b_ub=rr,bounds=[(-extent,extent)]*3+[(None,extent)],method='highs')
+        slack=float(np.min((rr-2*dif@ds.x[:3])/np.maximum(factor,1.e-14))) if ds.success else None
+        full=slack is not None and slack>1.e-8
         exposed.append(dict(id=key[0],radius=np.sqrt(q),A=a,B=b if np.isfinite(b) else None,
-                            required_power=g,strictly_exposed=bool(a+3.e-10<g<b-3.e-10)))
+                            required_power=g,full_dimensional_witness=full,interior_power_halfspace_distance=slack,
+                            strictly_exposed=bool(full and a+3.e-10<g<b-3.e-10)))
     order=list(bad[np.argsort(lo[bad])]);pool=[];chosen=[];near=[]
     for j in order:
         key=P.keys[j];y=P.centers[list(key)].mean(axis=0)
