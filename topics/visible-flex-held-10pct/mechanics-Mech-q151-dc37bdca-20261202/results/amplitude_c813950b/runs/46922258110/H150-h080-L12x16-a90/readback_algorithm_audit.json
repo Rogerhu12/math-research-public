@@ -1,0 +1,28 @@
+{
+  "B_registered_rms": {
+    "identity": 1.279761806530483e-16,
+    "rigid": 0.0,
+    "scaled_rotated": 0.10000000000000189,
+    "reflection": 1.1547005383792515
+  },
+  "orientation_KKT": {
+    "interior": {
+      "dual": 0.6212889826803626,
+      "cone_dual": 0.6212889826803626,
+      "gauge_only_dual": 0.8231646250902671,
+      "kkt_pass": false
+    },
+    "positive_boundary": {
+      "dual": 0.0,
+      "cone_dual": 0.0,
+      "gauge_only_dual": 0.5950630218724736,
+      "kkt_pass": true
+    },
+    "negative_boundary": {
+      "dual": 0.0,
+      "cone_dual": 0.25,
+      "gauge_only_dual": 0.5950630218724736,
+      "kkt_pass": false
+    }
+  }
+}

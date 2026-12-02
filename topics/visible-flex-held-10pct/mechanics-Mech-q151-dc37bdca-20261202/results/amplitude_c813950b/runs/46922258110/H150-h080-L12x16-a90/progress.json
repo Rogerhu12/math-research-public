@@ -1,0 +1,31 @@
+{
+  "run_id": "46922258110",
+  "source_commit": "d2f636f3167f32017671343f4e08d6e1c60cee25",
+  "case": "H150-h080",
+  "level": "L12x16",
+  "mode": "fixed",
+  "label": "H150-h080-L12x16-a90",
+  "at_utc": "2026-12-02T16:09:39.850337+00:00",
+  "elapsed_s": 180.73246718000001,
+  "process_returncode": null,
+  "output_lines": 17,
+  "last_output": [
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.3983179469134824, \"residual\": 2.1256770362862177e-10, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.8, \"direction\": \"from_A\", \"U_J\": 0.32411369969654735, \"residual\": 9.73250324079773e-06, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.6, \"direction\": \"from_A\", \"U_J\": 0.2598735063446634, \"residual\": 9.80742280810719e-07, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.4, \"direction\": \"from_A\", \"U_J\": 0.20340797185069537, \"residual\": 6.696138592948239e-08, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.2, \"direction\": \"from_A\", \"U_J\": 0.1539853556864977, \"residual\": 5.327572996823992e-09, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.0, \"direction\": \"from_A\", \"U_J\": 0.11125386006972425, \"residual\": 4.053891714747766e-10, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.0, \"direction\": \"from_B\", \"U_J\": 0.1112538600697289, \"residual\": 2.9419517873835828e-06, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.2, \"direction\": \"from_B\", \"U_J\": 0.15398535568649768, \"residual\": 3.844761756462419e-10, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.4, \"direction\": \"from_B\", \"U_J\": 0.20340797185069542, \"residual\": 3.0830944975561757e-09, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.6, \"direction\": \"from_B\", \"U_J\": 0.2598735063446627, \"residual\": 3.376739506850929e-08, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 0.8, \"direction\": \"from_B\", \"U_J\": 0.3241136996964715, \"residual\": 3.403923123768046e-07, \"converged\": true}",
+    "{\"case\": \"H150-h080\", \"level\": \"L12x16\", \"alpha\": 90.0, \"fraction\": 1.0, \"direction\": \"from_B\", \"U_J\": 0.3983179469134863, \"residual\": 1.977468323782397e-06, \"converged\": true}",
+    "{\"event\": \"native_readback\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 4276, \"states\": 12, \"elapsed_s\": 6.405057191848755}",
+    "{\"event\": \"native_readback\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 480, \"total\": 4276, \"states\": 12, \"elapsed_s\": 8.905452966690063}",
+    "{\"event\": \"native_readback\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 960, \"total\": 4276, \"states\": 12, \"elapsed_s\": 11.299113273620605}",
+    "{\"event\": \"native_readback\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1440, \"total\": 4276, \"states\": 12, \"elapsed_s\": 15.115631103515625}"
+  ],
+  "status": "progress only; not acceptance"
+}
