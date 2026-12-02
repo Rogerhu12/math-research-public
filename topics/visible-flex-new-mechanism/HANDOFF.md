@@ -10,7 +10,7 @@
 旧native46968707737/job143776908755的21:58:52公pull返回1：净空阶段394640d重放已发表7664a0d时日log冲突，双README仍原blob，push=false；不能当成功。新native仅当阶段最终树=共同祖先树，才在临时clone切至已fetch主线再实际pull；远端阶段与主线历史均保。19:23、20:23、21:40旧失败/延期全部归档保留。无附着终端时云真同步继续；API根8小文本发表不是pull，不force。
 
 [本页22:04前完整状态](notes/2026-12-02-state-before-the-first-true-carrier-and-nonempty-affine-fields.md)保存全部旧哈希、结论、运行、费用、未解量词及更早archive链；[完整open归档](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)仍全有效。最新已main：ruling8894fdd、global LC3ae8797、exact-deck479de3b、真linkd31f753、Greenccc7147；ports逐文件fbf9e8e→5f9a0f1及双父394640d保历史，冗余PR2已关。
-只源/config/run/hash/必要小态入Git；科学全公开Actions，内部费用含于外层不相加。H<10KB/open<30KB/md<100KB/topic<200MB；完整证明results，缺口open。未重旧材料/旧科学计算。
+只源/config/run/hash/必要小态入Git；科学全公开Actions，内部费用含于外层不相加。H<10KB/open<30KB/md<100KB/topic<200MB；后续日log接log-2026-12-02-late.md；完整证明results，缺口open。未重旧材料/旧科学计算。
 
 ## 必须共同满足
 
@@ -19,7 +19,7 @@
 ## 真带→闭载体：现在有实际输入
 
 **ce8/46969789619真接入首过**：[完整实返](results/the-first-entropic-graft-is-a-closed-C2-carrier-of-the-macroscopic-genuine-ribbon.md)。修正权旧tet不凸，实际新6985tet验证；5856 mixed cells给解析闭torus、初reach≥.22390554614。仅总肩.03严格接入全部真P(|u|≤.015)，闭C²嵌入；新全D≤9651569049619/4398046511104，真带条件材比≥.30007409006。肩.06未证。接入后reach和共g没有通过，不能借初reach。summary8adf3430/art15659068449，真实regular-state4807f06b，外9780543271ns。
-**d961首肩输入已配**：4fd9config/13e54workflow，只实际.03、ns72/nu9/9rays/bias0，保态供145881；run46981658996/job143824109632 queued，未返前无结论。不重local/finite/entropy。145881是全s/u有向PSD；d961短法段/远normal-ray门分别独立，样本不授全reach。若.03预算失败，用真实4807接[整条ruling](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)c456扩宽，不重13/25/49。
+**d961首肩46981658996/job143824109632已返，root接着官核**：4fd9config/13e54workflow，只实际.03、ns72/nu9/9rays/bias0，保态供145881；run46981658996/job143824109632 queued，未返前无结论。不重local/finite/entropy。145881是全s/u有向PSD；d961短法段/远normal-ray门分别独立，样本不授全reach。若.03预算失败，用真实4807接[整条ruling](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)c456扩宽，不重13/25/49。
 **792/46964155928真|lk|=2**：[实返](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)，同伦全正分离。任何含这条真P的定向torus中心圈本质/nonseparating，双rim前提解除；summary700c10c6/art15659880269，外179886475ns。
 d201真O3位移下界.6585164101675685及phase2351055684150053/2251799813685248已严证，仅注册到同一真材料与实际初D才能使用。[五点/两真螺旋动态δE](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)已root/exact核：任意C²端面的共同Hess振荡率使五点可全O3识别。20fab/258/100首次真实plateau/标签检查run46982317842 queued；已有共g运动与严格全时余量才可接小标，不冒完成。
 
