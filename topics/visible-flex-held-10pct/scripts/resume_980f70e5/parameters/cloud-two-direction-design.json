@@ -1,0 +1,77 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "cut": "d6ac4aa797c6ff302c020f5e74966c0a67627a155a0ffef89c250a6a95cfa4ec",
+  "predictor": "68d8e075f6783c14f25f4576a8a7296471593a8e63bc74d82a86c53d4b0e5d56",
+  "prior": "bce4e536628f2ff41c58597ec440ff1f3730e57ab071a7ae18ff3cb602604f1a",
+  "center_columns": "82c836bbc7a16181131179f5647e8bf21c1458540dc18f37fc01d27fbd96348c",
+  "source_full_design": "854ed54bb0e53632d610d96414bba17d86aee4ac9ba211110b9040d6eb676c81",
+  "center_spectra": [
+    0.0023239204121829676,
+    0.11079726230661623
+  ],
+  "trials": [
+    {
+      "amplitude": 1.0,
+      "old_direction_weight": 0.001,
+      "slope_circle": 0.5347384733727302,
+      "mixed_circle": 0.5999625162878067,
+      "predicted_G": 0.2991845659036203,
+      "collar_ratio_lower": 0.8632524338868567,
+      "affine_trace_independent": 1.8361787220017552e-05,
+      "linear_trace_independent": 5.302660996977279e-08,
+      "independent_original_budget": 5.310087388866062e-08,
+      "origin_independent_sample": 4.5789867613025004e-08,
+      "direct_original_affine_ratio": [
+        0.999986729484024,
+        0.9999521242249191
+      ],
+      "affine_state_shape": {
+        "minS": 0.09838176665213566,
+        "minD": 0.9936724649434444,
+        "maxK": 3.2711917956219723,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      }
+    }
+  ],
+  "target_sha256": "e86e2435853a6cb30a33766f7b0f58eb4c4d70cc4c79c72ad147e91daec23da5",
+  "chosen": {
+    "amplitude": 1.0,
+    "old_direction_weight": 0.001,
+    "slope_circle": 0.5347384733727302,
+    "mixed_circle": 0.5999625162878067,
+    "predicted_G": 0.2991845659036203,
+    "collar_ratio_lower": 0.8632524338868567,
+    "affine_trace_independent": 1.8361787220017552e-05,
+    "linear_trace_independent": 5.302660996977279e-08,
+    "independent_original_budget": 5.310087388866062e-08,
+    "origin_independent_sample": 4.5789867613025004e-08,
+    "direct_original_affine_ratio": [
+      0.999986729484024,
+      0.9999521242249191
+    ],
+    "affine_state_shape": {
+      "minS": 0.09838176665213566,
+      "minD": 0.9936724649434444,
+      "maxK": 3.2711917956219723,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    }
+  },
+  "scope": "Two-direction affine state from two contractions of all 45 physical columns of one center. Raw original spectra and positive domain/curvature sampled on the displaced tangent field, linear physical rim/witness guards. Nonlinear recorrection and physical shoulder remain distinct."
+}

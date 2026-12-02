@@ -215,6 +215,15 @@ def main():
         source['nonlinear_integration_refinement']=bind_refinement(args,source,M,depth)
     elif any((args.step_reference_work,args.step_reference_root,args.step_reference_boundary)):
         raise ValueError('A step refinement requires a genuinely larger original RK grid')
+    emit_registered_factory(args,cfg,graph_file,source,port,validate_field)
+
+
+def emit_registered_factory(args,cfg,graph_file,source,port,validate_field):
+    """Build the original physical factory at its already validated port and emit its genuine first input."""
+    work=args.work.resolve();events=work/'events';events.mkdir(parents=True,exist_ok=True)
+    depth=cfg['depth'];stage_count=144*depth;M=len(source['normalized_U'])
+    h,w=source['h'],source['physical_w'];U=np.asarray(source['normalized_U']);target=np.asarray(source['computational_H'])
+    field_sha=source['annulus_sha256'];saved=dict(metric=source['annulus_geometry'],scale=source['annulus_scale'])
     native.dump(work/'binding.json',source)
     packed=json.loads(gzip.decompress(graph_file.read_bytes()));graph=work/'graph.json'
     native.dump(graph,{k:[np.frombuffer(base64.b64decode(row),dtype='<f8').tolist() for row in packed[k]] for k in ['graphs','gains']})
@@ -275,7 +284,7 @@ physical.parameters={...physical.parameters,constructor:'q151_original_deep_DN_u
                             if ev.get('event')=='batch_start' and ev.get('call')==1 and ev.get('withJac'):
                                 record=ev;break
                     if record is not None:break
-                    if proc.poll() is not None:raise RuntimeError('Original factory exited before saving the authenticated F/J input')
+                    if proc.poll() is not None:raise RuntimeError(f'Original factory exited {proc.returncode} before saving the authenticated F/J input: {proc.stdout.read()[-2000:]}')
                     time.sleep(.10)
                 actual=folder/'0001-jac-input.bin'
                 assert Path(record['input']['path']).resolve()==actual and digest(actual)==record['input']['sha256']

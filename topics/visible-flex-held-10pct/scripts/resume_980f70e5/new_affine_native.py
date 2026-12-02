@@ -22,7 +22,7 @@ def source_files(directory):
             if p.is_file() and "__pycache__" not in p.parts and p.suffix != ".pyc"}
 
 
-def original_predictor(native, prior, output, ledger, workers, span):
+def original_predictor(native, prior, output, ledger, workers, span, quad=None):
     """Different native build: warm state only, compute every Newton matrix using the current executable."""
     root = output / "root"
     trial = output / "trials"
@@ -32,12 +32,17 @@ def original_predictor(native, prior, output, ledger, workers, span):
     assert batch.n == 1152 and batch.m == 32
     first = first_binding(native, batch)
     saved = prior / "root"
-    before = read(prior / "portable-native/binding.json")
+    prior_native = prior / ("native" if quad is not None else "portable-native")
+    before = read(prior_native / "binding.json")
     now = read(native / "binding.json")
     for key in ("h", "physical_ri", "physical_w", "actual_graph", "angular_modes", "template", "graph"):
         assert before[key] == now[key], key
-    assert read(native / "ready.json")["cut"] == read(prior / "portable-native/ready.json")["cut"]
-    original = read(saved / "warm-return.json")
+    assert read(native / "ready.json")["cut"] == read(prior_native / "ready.json")["cut"]
+    if quad is None:
+        record = read(saved / "warm-return.json")
+        prior_input, prior_state, prior_tangent = record["final_input"], record["saved_root"], record["all_node_tangents"]
+    else:
+        prior_input, prior_state, prior_tangent = quad["input"], quad["root"], quad["tangents"]
     with np.load(saved / "verified-state.npz") as z, np.load(saved / "node-tangents.npz") as tz:
         old = z["states"]
         tangent = tz["state_tangent"]
@@ -46,12 +51,12 @@ def original_predictor(native, prior, output, ledger, workers, span):
         assert tz["computational_radius"].item() == batch.zero and np.isfinite(tangent).all()
         assert np.array_equal(tangent[0,32:], z["graph"]) and float(z["linear_backward_error"]) < 1e-11
         old_wire, token = wire_signature(batch, old)
-        assert old_wire == original["final_input"] and token == tz["input_fingerprint"].item()
+        assert old_wire == prior_input and token == tz["input_fingerprint"].item()
         old_q = np.asarray(before["computational_H"]) / batch.zero**4
         states = old + np.einsum("nki,i->nk", tangent, batch.q - old_q)
         states[0,:32] = batch.q
-    write(root / "predictor.json", dict(verified_prior_state=original["saved_root"],
-          prior_tangent=original["all_node_tangents"], archived_input_reconstructed=old_wire,
+    write(root / "predictor.json", dict(verified_prior_state=prior_state,
+          prior_tangent=prior_tangent, archived_input_reconstructed=old_wire,
           current_initial_factory_input=first, new_binding=digest(native / "binding.json"),
           original_J_source="recomputed at current field with this executable when a correction is required"))
     history = []
@@ -89,6 +94,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     for key in ("ring", "target", "base-field", "anchor-field", "port", "prior", "template", "factory", "chord", "out"):
         p.add_argument("--" + key, type=Path, required=True)
+    p.add_argument("--quad-prior-sha256", help="Digest of the actual archived binary128 prior result.json; all original F/J evaluations at the new field are fresh")
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--span", type=int, default=12)
     p.add_argument("--root-only", action="store_true", help="Stop after the complete original root and final F/J; a separate high precision driver evaluates the physical endpoint.")
@@ -101,23 +107,30 @@ def main():
     lock = (out / ".lock").open("a")
     fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     ledger = out / "commands.jsonl"
-    previous = read(prior / "science-manifest.json")
-    required = ("root/verified-state.npz", "root/node-tangents.npz", "root/history.json", "root/warm-return.json",
-                "final-wire/004.input", "final-wire/004.output", "final-wire/004.output.parallel.json",
-                "independent-cut/boundary.npz", "independent-cut/return.json", "portable-native/binding.json",
-                "portable-native/runtime.json", "portable-native/ready.json", "portable-native/native/native-manifest.json")
-    for name in required:
-        assert digest(prior / name) == previous[name], name
     anchor = prior / "independent-cut/boundary.npz"
-    bdir = prior / "portable-native"
-    prev_state = read(prior / "root/warm-return.json")
-    receipt = read(prior / "final-wire/004.output.parallel.json")
-    assert prev_state["verified"] and prev_state["saved_root"] == previous["root/verified-state.npz"]
-    assert prev_state["all_node_tangents"] == previous["root/node-tangents.npz"]
-    assert prev_state["original_complete_FJ"] == previous["final-wire/004.output"] == receipt["complete_output"]["sha256"]
-    assert prev_state["final_input"] == previous["final-wire/004.input"] == receipt["original_input"]["sha256"]
-    assert receipt["with_jacobian"] and receipt["all_original_stage_payloads_verified"] and receipt["success"]
-    assert prev_state["field"] == row["anchor_field_sha256"] == digest(a.anchor_field)
+    quad = None
+    if a.quad_prior_sha256:
+        from quad_native_prior import verify_quad_prior
+        quad, previous = verify_quad_prior(prior, a.quad_prior_sha256)
+        bdir = prior / "native"
+        assert quad["field"] == row["anchor_field_sha256"] == digest(a.anchor_field)
+    else:
+        previous = read(prior / "science-manifest.json")
+        required = ("root/verified-state.npz", "root/node-tangents.npz", "root/history.json", "root/warm-return.json",
+                    "final-wire/004.input", "final-wire/004.output", "final-wire/004.output.parallel.json",
+                    "independent-cut/boundary.npz", "independent-cut/return.json", "portable-native/binding.json",
+                    "portable-native/runtime.json", "portable-native/ready.json", "portable-native/native/native-manifest.json")
+        for name in required:
+            assert digest(prior / name) == previous[name], name
+        bdir = prior / "portable-native"
+        prev_state = read(prior / "root/warm-return.json")
+        receipt = read(prior / "final-wire/004.output.parallel.json")
+        assert prev_state["verified"] and prev_state["saved_root"] == previous["root/verified-state.npz"]
+        assert prev_state["all_node_tangents"] == previous["root/node-tangents.npz"]
+        assert prev_state["original_complete_FJ"] == previous["final-wire/004.output"] == receipt["complete_output"]["sha256"]
+        assert prev_state["final_input"] == previous["final-wire/004.input"] == receipt["original_input"]["sha256"]
+        assert receipt["with_jacobian"] and receipt["all_original_stage_payloads_verified"] and receipt["success"]
+        assert prev_state["field"] == row["anchor_field_sha256"] == digest(a.anchor_field)
     assert digest(anchor) == row["native_boundary_sha256"]
     assert digest(a.base_field) == row["base_field_sha256"] and digest(a.port) == row["port_sha256"]
     sources = dict(driver=digest(Path(__file__)), files={p.name:digest(p) for p in [
@@ -126,9 +139,11 @@ def main():
         TAIL / "q151_resume_batch.py", TAIL / "q151_binary_jets.py", TAIL / "q151_bound_cut.py",
         TAIL / "q151_outer_implicit_dn.py"]}, factory=source_files(a.factory), chord=source_files(a.chord),
         template=source_files(a.template))
+    if quad is not None:
+        sources["files"]["quad_native_prior.py"] = digest(HERE / "quad_native_prior.py")
     request = dict(field=digest(field), geometry=digest(geometry), history=digest(a.ring / "history.json"),
                    metric=row["metric"], target=digest(a.target), base=digest(a.base_field), port=digest(a.port),
-                   anchor_field=digest(a.anchor_field), prior={k:previous[k] for k in required}, sources=sources)
+                   anchor_field=digest(a.anchor_field), prior=previous if quad is not None else {k:previous[k] for k in required}, sources=sources)
     desc = out / "inputs.json"
     if desc.exists():
         assert read(desc) == request, "The destination belongs to different scientific inputs"
@@ -150,7 +165,7 @@ def main():
     assert read(native / "initial-export.json")["binding"] == digest(native / "binding.json")
     root = out / "root"
     final = out / "final-wire"
-    same_binary = digest(native / "batch") == receipt["native_cli"]["sha256"]
+    same_binary = quad is None and digest(native / "batch") == receipt["native_cli"]["sha256"]
     if not (root / "verified-state.npz").exists():
         if same_binary:
             displaced(root)
@@ -161,7 +176,9 @@ def main():
                 "--prior-output", prior / "final-wire/004.output", "--prior-boundary", anchor,
                 "--out", root, "--wire", work, "--workers", a.workers, "--span", a.span)
         else:
-            original_predictor(native, prior, out, ledger, a.workers, a.span)
+            displaced(root)
+            displaced(out / "trials")
+            original_predictor(native, prior, out, ledger, a.workers, a.span, quad=quad)
     if same_binary:
         for name in ("004.input", "004.output", "004.output.parallel.json"):
             copy_file(out / "warm-wire/final" / name, final / name)
