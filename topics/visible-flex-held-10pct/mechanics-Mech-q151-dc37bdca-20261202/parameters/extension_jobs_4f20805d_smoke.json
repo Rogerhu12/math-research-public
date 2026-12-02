@@ -1,0 +1,42 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Validate reconstructed all-path checkpoint CLI and new independent reader during executor outage. This pilot is a software/field audit, not an accepted engineering mesh.",
+  "jobs": [
+    {
+      "name": "free-paths-checkpoint-reader-smoke",
+      "script": "free_paths_run_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--budget-minutes",
+        "30",
+        "--readback-nr",
+        "8",
+        "--readback-nt",
+        "48",
+        "--smoke",
+        "--",
+        "--case",
+        "H150:.1",
+        "--grid",
+        "4,24,3,3",
+        "--kind",
+        "all",
+        "--angles",
+        "90",
+        "--intervals",
+        "2",
+        "--step-deg",
+        "90",
+        "--histories",
+        "forward",
+        "--stability",
+        "endpoints"
+      ]
+    }
+  ]
+}
