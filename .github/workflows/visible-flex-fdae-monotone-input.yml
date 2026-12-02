@@ -1,0 +1,55 @@
+name: Recompute monotone inner closed shell fdae
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-flex-fdae-monotone-input.yml'
+      - 'topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_closed.py'
+permissions:
+  contents: read
+jobs:
+  closed-shell:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '2'
+      PIP_NO_CACHE_DIR: '1'
+    steps:
+      - name: Pull the public research tree and compare rules
+        shell: bash
+        run: |
+          set -euo pipefail
+          dest="$RUNNER_TEMP/monotone-research"
+          git clone --depth 1 --filter=blob:none --no-checkout --single-branch --branch main https://github.com/Rogerhu12/math-research-public.git "$dest"
+          cd "$dest"
+          site=topics/visible-flexible-closed-surface
+          git sparse-checkout set --no-cone '/README.md' "/$site/README.md" "/$site/Astra-visible-flex-fdae9923-20261202/monotone-input/"
+          git checkout main
+          git pull --ff-only origin main
+          git rev-parse HEAD
+          for item in '7995ed481ede27c17bd5bc67b80604612403a328 README.md' "0fcd0958b4c11d310601a8add083087d6c038b90 $site/README.md"; do
+            read -r expected rulefile <<< "$item"
+            actual=$(git rev-parse "HEAD:$rulefile")
+            echo "$rulefile $actual"
+            if test "$actual" != "$expected"; then
+              git diff "$expected" "$actual"
+              exit 2
+            fi
+          done
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12.16'
+      - name: Install pinned numerical tools
+        run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Audit Cartesian shell with common angular reference
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_closed.py"
+          sha256sum "$input"
+          python -m py_compile "$input"
+          python "$input" --ny 384 --nu 72 --refnu 72
+          python "$input" --ny 768 --nu 144 --refnu 768
