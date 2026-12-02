@@ -6,6 +6,7 @@ import math
 import os
 from pathlib import Path
 import re
+import shutil
 import sys
 
 
@@ -17,12 +18,14 @@ def sha(path):
 def files(root):
     items=sorted((root/"out").glob("*.json"))+sorted((root/"states").glob("*.npy"))
     items += sorted((root/"quadrature").glob("*"))
+    if (root/"phase_migration.json").is_file():
+        items.append(root/"phase_migration.json")
     return {str(p.relative_to(root)):sha(p) for p in items if p.is_file()}
 
 
 def settings():
     options=json.loads(os.environ.get("CYCLE_OPTIONS") or "{}")
-    allowed={"windows","min_step","refine_jump_fraction","peak_search","parameters","strict_zero_alias"}
+    allowed={"windows","min_step","refine_jump_fraction","peak_search","parameters","strict_zero_alias","phase_tangent"}
     if not isinstance(options,dict) or not set(options)<=allowed:
         raise ValueError("Unknown cycle request option")
     case,level=os.environ["CYCLE_CASE"],os.environ["CYCLE_LEVEL"]
@@ -48,6 +51,11 @@ def settings():
                 peak_search=peak,refine_jump_fraction=jump,parameters=par)
     if strict:
         result["strict_zero_alias"]=True
+    mode=options.get("phase_tangent")
+    if mode is not None:
+        if mode not in ("refresh","secant"):
+            raise ValueError("phase_tangent must be refresh or secant")
+        result["phase_tangent"]=mode
     return result
 
 
@@ -56,21 +64,59 @@ def prepare(root):
     for name in ("out","states"):
         (root/name).mkdir(parents=True,exist_ok=True)
     previous=None
+    transition=None
+    reqfile=os.environ.get("Q151_LAUNCH_PARAMETER_PATH")
+    req=json.loads(Path(reqfile).read_text()) if reqfile else {}
+    transition_file=req.get("phase_migration_path")
+    transition_hash=req.get("phase_migration_sha256")
+    if transition_file or transition_hash:
+        if not (parent and requested and cfg.get("phase_tangent") and transition_file and transition_hash):
+            raise ValueError("A source migration requires an explicitly pinned parent, new source and predictor")
+        task=Path(os.environ["TASK"]).resolve()
+        manifest=(task/transition_file).resolve()
+        if (not manifest.is_relative_to(task/"parameters") and not manifest.is_relative_to(task/"results")) or manifest.suffix!=".json":
+            raise ValueError("Invalid phase migration manifest location")
+        if sha(manifest)!=transition_hash:
+            raise ValueError("Requested phase migration manifest differs")
+        transition=json.loads(manifest.read_text())
     if parent:
         if not parent.isdigit():
             raise ValueError("Invalid previous run ID")
         previous=json.loads((root/"segment.json").read_text())
-        if (str(previous["run_id"])!=parent or previous["settings"]!=cfg or
+        expected_cfg={k:v for k,v in cfg.items() if k!="phase_tangent"} if transition else cfg
+        if (str(previous["run_id"])!=parent or previous["settings"]!=expected_cfg or
                 files(root)!=previous["files_sha256"] or not previous.get("fingerprint")):
             raise ValueError("Prior artifact identity, settings, or file hashes differ")
-        if requested and requested!=previous["numerical_source"]:
+        if transition:
+            if (transition["kind"]!="explicit_native_phase_predictor_continuation" or transition["parent_run_id"]!=parent
+                    or transition["parent_segment_sha256"]!=sha(root/"segment.json")
+                    or transition["old_fingerprint"]!=previous["fingerprint"]
+                    or transition["old_source"]!=previous["numerical_source"] or transition["new_source"]!=requested
+                    or transition["prior_accepted"]!=previous["accepted_entries"]
+                    or transition["prior_last_entry_sha256"]!=previous["last_entry_sha256"]
+                    or transition["phase_predictor"]["cross_segment"]!=cfg["phase_tangent"]):
+                raise ValueError("Reviewed source migration does not match the sealed parent")
+            archive=root.parent/"phase-parent"
+            if archive.exists():
+                raise ValueError("A migrated segment needs a separate, empty worker directory")
+            root.rename(archive)
+            (root/"out").mkdir(parents=True);(root/"states").mkdir()
+            if (archive/"quadrature").is_dir():
+                shutil.copytree(archive/"quadrature",root/"quadrature")
+            if reqfile:
+                shutil.copyfile(reqfile,root/"launch_request.json")
+            shutil.copyfile(manifest,root/"phase_migration.json")
+        elif requested and requested!=previous["numerical_source"]:
             raise ValueError("Continuation requested a different numerical revision")
-    source=previous["numerical_source"] if previous else requested or os.environ["GITHUB_SHA"]
+    source=requested if transition else (previous["numerical_source"] if previous else requested or os.environ["GITHUB_SHA"])
     if not re.fullmatch(r"[a-f0-9]{40}",source):
         raise ValueError("Use a full numerical source commit")
     job=dict(settings=cfg,numerical_source=source,parent_run_id=parent or None,
              parent_fingerprint=previous["fingerprint"] if previous else None,
              prior_accepted=previous["accepted_entries"] if previous else 0)
+    if transition:
+        job.update(phase_migration_sha256=transition_hash,
+                   destination_fingerprint=transition["new_fingerprint"],parent_segment_sha256=transition["parent_segment_sha256"])
     (root.parent/"segment_request.json").write_text(json.dumps(job,indent=2)+"\n")
     if os.environ.get("GITHUB_ENV"):
         with open(os.environ["GITHUB_ENV"],"a") as dest:
@@ -91,8 +137,13 @@ def command(root,frozen,cache):
         result+=["--refine-jump-fraction",str(cfg["refine_jump_fraction"])]
     for w in cfg["windows"]:
         result+=["--window",*map(str,w)]
-    if info.get("parent_fingerprint"):
-        result+=["--expect-fingerprint",info["parent_fingerprint"]]
+    if cfg.get("phase_tangent"):
+        result+=["--phase-tangent",cfg["phase_tangent"]]
+    if info.get("phase_migration_sha256"):
+        result+=["--phase-parent-bundle",str(root.parent/"phase-parent"),"--phase-migration-manifest",str(root/"phase_migration.json")]
+    expected=info.get("destination_fingerprint") or info.get("parent_fingerprint")
+    if expected:
+        result+=["--expect-fingerprint",expected]
     return result
 
 
@@ -102,8 +153,14 @@ def finish(root):
     if len(journals)!=1:
         raise ValueError("Expected one resumable native trajectory")
     data=json.loads(journals[0].read_text())
-    if info.get("parent_fingerprint") and info["parent_fingerprint"]!=data["fingerprint"]:
+    expected=info.get("destination_fingerprint") or info.get("parent_fingerprint")
+    if expected and expected!=data["fingerprint"]:
         raise ValueError("Continuation created a different trajectory")
+    if info.get("phase_migration_sha256"):
+        transition=json.loads((root/"phase_migration.json").read_text())
+        lineage=data.get("numerical_source_transitions",[])
+        if not lineage or lineage[-1]!=transition or sha(root/"phase_migration.json")!=info["phase_migration_sha256"]:
+            raise ValueError("Saved source transition or lineage differs")
     count=len(data["steps"]);prev=None
     for row in data["steps"]:
         rec=row["record"]
@@ -150,7 +207,9 @@ if __name__=="__main__":
                  "--parameters",str(a.frozen/"parameters"/cfg["parameters"]),
                  "--witness-dir",str(a.root/"quadrature")]
         if os.environ.get("RESUME_ID"):
-            journal,=(a.root/"out").glob("*_checkpoint.json")
+            info=json.loads((a.root.parent/"segment_request.json").read_text())
+            prior=a.root.parent/"phase-parent" if info.get("phase_migration_sha256") else a.root
+            journal,=(prior/"out").glob("*_checkpoint.json")
             adapter.extend(("--expected-receipt",str(journal)))
         donor=os.environ.get("Q151_GRID_DONOR")
         if donor:
