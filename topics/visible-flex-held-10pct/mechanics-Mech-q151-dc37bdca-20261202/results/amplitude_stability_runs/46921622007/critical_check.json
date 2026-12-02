@@ -1,0 +1,10 @@
+{
+  "scope": "manufactured analytic fold only",
+  "status": "passed",
+  "C_mm": 0.7,
+  "h_mm": 0.5,
+  "dk_dC": 2.00000000000015,
+  "dforce_dh": 0.999999999999959,
+  "min_saddle_barrier_J": 3.373096170846277e-07,
+  "test_angle_deg": 60.0
+}
