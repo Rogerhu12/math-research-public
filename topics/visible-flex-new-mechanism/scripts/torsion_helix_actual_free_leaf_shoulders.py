@@ -308,7 +308,7 @@ def main():
             trials=[dict(damping=r["damping"],checkpoint=r["identity"],**compact(r["metrics"])) for r in ans["trials"]],
             protected_control=ans["protected_phase_control"]["all_station_requested_phase_pl_upper"],
             training=[{k:r[k] for k in ("side","nfev","status","initial_train_norm","fitted_train_norm",
-                      "initial_all_stations_norm","fitted_all_stations_norm")} for r in ans["rounds"]]),flush=True)
+                      "initial_all_stations_norm","fitted_all_stations_norm")} for r in ans["rounds"]])),flush=True)
     except Exception as exc:
         ans["status"]="partial";ans["error"]=repr(exc);save();raise
 
