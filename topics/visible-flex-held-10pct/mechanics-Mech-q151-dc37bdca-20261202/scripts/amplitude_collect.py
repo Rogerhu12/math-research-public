@@ -48,8 +48,10 @@ def emit_csv(folder, name, rows):
     return path
 
 
-def load_runs(files, selected_frame=None):
+def load_runs(files, selected_frame=None, selected_cycle=None):
     frames = set()
+    cycle_protocols = set()
+    serial_trajectories = {}
     rows, receipts = [], {}
     identities = set()
     sources = json.loads((ROOT/"SOURCE_MANIFEST.json").read_text())["inputs"]
@@ -84,6 +86,30 @@ def load_runs(files, selected_frame=None):
         if len(frames)>1:
             raise ValueError("Multiple body frames in the requested files; select --frame to keep control definitions consistent")
         family_order = int(doc.get("family_order",mesh.get("family_order",config.get("family_order",0))))
+        serial = bool(doc.get("native_polish_before_next_angle",False))
+        after = bool(doc.get("native_polish_applied_after_compact_continuation",False))
+        if serial and (after or doc.get("branch") not in ("forward","reverse")):
+            raise ValueError(f"Conflicting continuation methods in {p}")
+        protocol = None
+        if doc.get("branch") in ("forward","reverse"):
+            protocol = "native_predecessor" if serial else "compact_predecessor"
+            if selected_cycle is not None and protocol!=selected_cycle:
+                continue
+            cycle_protocols.add(protocol)
+            if len(cycle_protocols)>1:
+                raise ValueError("Multiple cycle predecessor methods; select --cycle-continuation")
+        targets_complete = None
+        if serial:
+            trajectory = doc.get("trajectory_fingerprint")
+            if not trajectory:
+                raise ValueError(f"Serial receipt lacks trajectory fingerprint in {p}")
+            case_key = (doc["size"],doc["h_mm"],frame,family_order,doc["level"],doc["angle_step_deg"])
+            if serial_trajectories.setdefault(case_key,trajectory)!=trajectory:
+                raise ValueError("Different serial trajectories within one case/level/step; collect each trajectory separately")
+            nominal = doc.get("nominal_target_angles_deg")
+            if nominal is not None:
+                got = {round(r["alpha_deg"],9) for r in doc["records"] if r.get("accepted_step") is True}
+                targets_complete = {round(a,9) for a in nominal}<=got
         src = {k:doc[k] for k in SOURCE}
         actual_sha = {Path(k).name:v for k,v in src["input_sha256"].items()}
         if any(actual_sha.get(k) != v for k,v in expected_sha.items()) or len(expected_sha) != 3:
@@ -106,14 +132,26 @@ def load_runs(files, selected_frame=None):
                 archive_sha = digest(archive)
                 archive_hashes = manifest["hashes"]
         receipts[rid] = dict(src, file=p.name, sha256=raw_sha, run_manifest_sha256=archive_sha, mesh=doc.get("mesh"),
-                             support=original_scope, frame=frame, family_order=family_order, status=doc.get("status"))
+                             support=original_scope, frame=frame, family_order=family_order, status=doc.get("status"),
+                             cycle_continuation=protocol)
+        for extra in ("predecessor_receipts","compact_seed_source_commit","compact_seed_script_sha256",
+                      "native_execution_source","native_part_sources","anchor","trajectory_fingerprint",
+                      "requested_direction","nominal_target_angles_deg","minimum_refined_step_deg"):
+            if extra in doc:
+                receipts[rid][extra] = doc[extra]
+        last_native_sha = None
         for rec in doc["records"]:
             r = {k:doc[k] for k in ("size", "h_mm", "branch", "level", "level_order")}
             r.update(rec)
             if ("frame" in r and r["frame"]!=frame) or ("family_order" in r and int(r["family_order"])!=family_order):
                 raise ValueError(f"Per-state body frame or basis differs from run metadata in {p}")
-            r.update(receipt_id=rid, run_id=doc["run_id"], frame=frame, family_order=family_order,
+            r.update(receipt_id=rid, run_id=doc["run_id"], frame=frame, family_order=family_order, cycle_continuation=protocol,
                      direction=doc.get("continuation_direction", ""), angle_step_deg=doc.get("angle_step_deg"))
+            if serial:
+                r.update(trajectory_fingerprint=trajectory, requested_cycle_direction=doc.get("requested_direction"),
+                         all_nominal_targets_present=targets_complete, cycle_status=doc.get("status"))
+                step_detail = r.get("step_selection",{})
+                r["actual_step_deg"] = (0. if r.get("turnaround_alias") else step_detail.get("advanced_angle_deg"))
             if r["branch"] not in BRANCHES:
                 raise ValueError(f"Unknown branch in {rid}")
             identity = (point(r), r["direction"], r["level_order"])
@@ -123,6 +161,18 @@ def load_runs(files, selected_frame=None):
             native = r.pop("native_readback", None) or {}
             state = r.get("state", {})
             state_sha = state.get("sha256")
+            if serial:
+                parent = r.get("parent_native_state_sha256")
+                if "parent_native_state_sha256" not in r or not isinstance(r.get("accepted_step"),bool):
+                    raise ValueError(f"Missing serial predecessor or accepted-step field at {identity}")
+                if parent is not None and (not isinstance(parent,str) or len(parent)!=64):
+                    raise ValueError(f"Invalid serial predecessor SHA at {identity}")
+                if last_native_sha is not None and parent!=last_native_sha:
+                    raise ValueError(f"Serial native predecessor chain is broken at {identity}")
+                if r.get("turnaround_alias") and (r["branch"]!="reverse" or parent!=state_sha):
+                    raise ValueError(f"Reused turnaround does not match its native parent at {identity}")
+                if r["accepted_step"]:
+                    last_native_sha = state_sha
             if "state_sha256" in native and native["state_sha256"]!=state_sha:
                 raise ValueError(f"Readback and solved field SHA differ at {identity}")
             if state and archive_hashes:
@@ -130,7 +180,7 @@ def load_runs(files, selected_frame=None):
                 if archive_state is not None and archive_state!=state_sha:
                     raise ValueError(f"Cloud archive state SHA differs at {identity}")
             polish = r.pop("native_polish", None)
-            r["native_polish_applied"] = bool(doc.get("native_polish_applied_after_compact_continuation",False))
+            r["native_polish_applied"] = serial or after
             if r["native_polish_applied"]!=bool(polish):
                 raise ValueError(f"Inconsistent correction flags at {identity}")
             if polish:
@@ -208,6 +258,25 @@ def load_runs(files, selected_frame=None):
             rows.append(r)
     if not rows:
         raise ValueError("No relaxed solver records in the selected frame and input receipts")
+    serial_rows = [r for r in rows if r.get("cycle_continuation")=="native_predecessor"]
+    def cycle_key(r):
+        return (r["size"],r["h_mm"],r["frame"],r["family_order"],r["level"],r["angle_step_deg"])
+    turns = {cycle_key(r):r for r in serial_rows if r["branch"]=="forward" and
+             abs(r["alpha_deg"]-180.)<=1e-9 and r.get("accepted_step") is True}
+    for r in serial_rows:
+        if r["branch"]!="reverse" or abs(r["alpha_deg"]-180.)>1e-9:
+            continue
+        # A stand-alone, externally anchored local reverse segment can begin
+        # at 180. Its recorded anchor is not a forward-to-reverse turnaround.
+        if (r.get("requested_cycle_direction")=="reverse" and not r.get("turnaround_alias") and
+                receipts[r["receipt_id"]].get("anchor",{}).get("state_sha256")==r["state_sha256"]):
+            continue
+        forward = turns.get(cycle_key(r))
+        if (r.get("turnaround_alias") is not True or forward is None or
+                forward["state_sha256"]!=r["state_sha256"] or
+                forward["state_sha256"]!=r.get("parent_native_state_sha256")):
+            raise ValueError("Serial reverse turnaround must reuse the matched accepted forward 180-degree field")
+        r["turnaround_forward_receipt_id"] = forward["receipt_id"]
     return rows, receipts
 
 
@@ -229,7 +298,7 @@ def stationary(r):
 
 
 def native_stationary(r):
-    if not proper_frame(r):
+    if not proper_frame(r) or (r.get("cycle_continuation")=="native_predecessor" and r.get("accepted_step") is not True):
         return False
     if r["branch"]=="fixed":
         return r.get("native_projected_gradient_dual_norm",math.inf)<=2e-5
@@ -266,6 +335,8 @@ def compare(rows, ref):
             i = available.index(order)
             prev = group.get(available[i-1]) if i else None
             r["spatial_check"] = "no_adjacent_point"
+            if r["branch"]!="fixed":
+                r["cycle_primary_spatial_check"] = "no_adjacent_point"
             if prev is None or order != available[i-1]+1:
                 continue
             g = {k:r[k] for k in ("receipt_id", "branch", "direction", "level", "alpha_deg",
@@ -353,6 +424,14 @@ def compare(rows, ref):
                 status = "incomplete_or_near_zero"
             else:
                 status = "observables_pass"
+            if r["branch"]!="fixed":
+                primary = [g[k+"_gate"] for k in ("C_mm","U_J","torque_Nmm")]
+                primary_status = ("not_stationary" if not (g["both_stationary"] and g["both_native_stationary"]) else
+                                  "stability_unresolved" if not g["both_stable"] else
+                                  "above_tolerance" if "fail" in primary else
+                                  "observables_pass" if same_readback_grid and all(v=="pass" for v in primary) else
+                                  "incomplete_or_near_zero")
+                r["cycle_primary_spatial_check"] = g["cycle_primary_spatial_check"] = primary_status
             r["spatial_check"] = g["spatial_check"] = status
             gates.append(g)
     return gates
@@ -421,6 +500,10 @@ def curve_summary(rows, ref):
         full = abs(first["fraction"]-1.)<1e-9 and abs(last["fraction"])<1e-9
         out = dict(size=size,h_mm=h,alpha_deg=alpha,level=first["level"],level_order=order,
                    direction=direction,frame=first["frame"],family_order=first["family_order"],
+                   large_lobe_escape_barrier_J=None,large_lobe_escape_over_prescribed_bending_barrier=None,
+                   escape_barrier_reason=("The sampled envelope can switch continuations and has no verified adjacent saddle."
+                                          if direction=="sampled_envelope" else
+                                          "This path receipt has no verified connected large-lobe minimum and adjacent escape saddle."),
                    points=len(ordered),endpoints_present=full,
                    all_reported_solves_stationary=all(stationary(r) for r in ordered),
                    native_stationary_points=sum(native_stationary(r) for r in ordered),
@@ -476,7 +559,7 @@ def curve_summary(rows, ref):
                        sampled_peak_Ub_J=peak["Ub_J"],full_lobe_Um_J=first["Um_J"],full_lobe_Ub_J=first["Ub_J"],
                        zero_amplitude_U_J=last["U_J"],minimum_sampled_increment_J=min(increments),
                        maximum_sampled_increment_J=max(increments),prescribed_bending_barrier_J=unit,
-                       sampled_barrier_ratio=dU/unit)
+                       sampled_full_amplitude_reference_climb_over_prescribed_bending_barrier=dU/unit)
         curves.append(out)
     return curves
 
@@ -491,26 +574,40 @@ def cycle_summary(rows):
     for (s,h,o,step), group in sorted(groups.items()):
         f,b = group["forward"],group["reverse"]
         aa = sorted(f.keys() & b.keys())
-        complete = bool(aa and f.keys()==b.keys() and aa[0]==0 and aa[-1]==180 and
-                        all(abs((v-u)-step)<=1e-9 for u,v in zip(aa,aa[1:])))
+        serial = any(r.get("cycle_continuation")=="native_predecessor" for r in (*f.values(),*b.values()))
+        if serial:
+            all_states = [*f.values(),*b.values()]
+            complete = bool(f and b and set((0.,180.))<=set(aa) and
+                            all(r.get("requested_cycle_direction")=="cycle" and
+                                r.get("all_nominal_targets_present") is True and
+                                r.get("cycle_status")=="complete_native_predecessor_sequence" for r in all_states))
+        else:
+            complete = bool(aa and f.keys()==b.keys() and aa[0]==0 and aa[-1]==180 and
+                            all(abs((v-u)-step)<=1e-9 for u,v in zip(aa,aa[1:])))
         out = dict(size=s,h_mm=h,level_order=o,angle_step_deg=step,common_angles=len(aa),
                    complete_loop=complete,forward_points=len(f),reverse_points=len(b))
         representative = next(iter(f.values()),None) or next(iter(b.values()))
-        out.update(frame=representative["frame"],family_order=representative["family_order"])
+        out.update(frame=representative["frame"],family_order=representative["family_order"],
+                   cycle_continuation=representative.get("cycle_continuation"))
         if aa:
-            both = [x for a in aa for x in (f[a],b[a])]
+            both = [*f.values(),*b.values()]
             out.update(stability_scope="imposed azimuthal ray including C>=0; both Fourier components are not released",
                        receipt_ids=sorted({x["receipt_id"] for x in both}),
                        all_reported_solves_stationary=all(stationary(x) for x in both),
                        native_stationary_points=sum(native_stationary(x) for x in both),
                        all_stable=all(stable(x) for x in both),
-                       all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both))
+                       all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both),
+                       all_primary_spatial_checks_pass=all(x.get("cycle_primary_spatial_check")=="observables_pass" for x in both),
+                       forward_angles_deg=sorted(f),reverse_angles_deg=sorted(b,reverse=True))
             for key in ("C_mm","U_J","torque_Nmm"):
                 out["max_abs_forward_reverse_diff_"+key] = max(abs(f[a][key]-b[a][key]) for a in aa)
             if complete:
-                diff = {a:f[a]["torque_Nmm"]-b[a]["torque_Nmm"] for a in aa}
-                out["sampled_loop_work_J"] = sum(.5*(diff[u]+diff[v])*math.radians(v-u)/1000
-                                                  for u,v in zip(aa,aa[1:]))
+                work = 0.
+                for sign,branch in ((1.,f),(-1.,b)):
+                    grid = sorted(branch)
+                    work += sign*sum(.5*(branch[u]["torque_Nmm"]+branch[v]["torque_Nmm"])*
+                                     math.radians(v-u)/1000 for u,v in zip(grid,grid[1:]))
+                out["sampled_loop_work_J"] = work
         cycles.append(out)
     return cycles
 
@@ -520,10 +617,12 @@ def main():
     p.add_argument("--runs",type=Path,nargs="+",required=True)
     p.add_argument("--out",type=Path,required=True)
     p.add_argument("--frame",help="Only collect this physical body frame, e.g. polar_caps or area_eckart")
+    p.add_argument("--cycle-continuation",choices=("compact_predecessor","native_predecessor"),
+                   help="Select one method if both serial-native and compact-predecessor cycles are present")
     a = p.parse_args()
     reference = ROOT/"results/engineering_summary.json"
     ref = json.loads(reference.read_text())["fine"]["models"]["q151"]["bending_max_J"]
-    rows, receipts = load_runs(a.runs,a.frame)
+    rows, receipts = load_runs(a.runs,a.frame,a.cycle_continuation)
     gates = compare(rows, ref)
     select_candidates(rows)
     curves,cycles = curve_summary(rows,ref),cycle_summary(rows)
@@ -547,7 +646,9 @@ def main():
                           "2_critical_h":"Requires free-amplitude stability change and a refined thickness bracket; no extrapolation from fixed-shape factors.",
                           "3_return_sweep":{"H150_thicknesses_with_complete_loop":sorted({c["h_mm"] for c in cycles if c["size"]=="H150" and c["complete_loop"]}),
                           "limitation":"A loop-work estimate also requires angular refinement before physical interpretation."},
-                          "4_sampled_barrier_ratio":"Peak sampled climb above relaxed full-lobe endpoint divided by the prescribed-family bending barrier at the same thickness.",
+                          "4_thickness_ratios":{"sampled_full_amplitude_reference_climb":"Maximum sampled E minus E at the relaxed full-amplitude endpoint, divided by the prescribed-family bending barrier at the same thickness.",
+                          "largest_sampled_uphill_from_prior_low":"Largest E(later)-E(earlier) in decreasing C order; the two states need not be neighboring stationary extrema.",
+                          "large_lobe_escape_barrier":{"value_J":None,"ratio":None,"reason":"Path samples supply no verified pair consisting of a connected large-lobe minimum and its adjacent escape saddle at the same thickness and orientation."}},
                           "5_support":"Report sections 3 and 4.1 distinguish prescribed hand-held drive and hard-clamped patches."},
                 scope="Both seed continuations remain in the tables. Their lower sampled stable envelope does not certify a global minimum, a continuous branch, a continuum energy barrier, a critical h, or hysteresis.")
     (a.out/"amplitude_summary.json").write_text(json.dumps(data,indent=2,allow_nan=False)+"\n")
