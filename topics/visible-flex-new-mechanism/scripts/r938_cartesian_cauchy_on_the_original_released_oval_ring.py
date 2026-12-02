@@ -319,7 +319,7 @@ def main():
         from pathlib import Path
         Path(args.output).write_text(json.dumps(out,indent=2,allow_nan=False)+'\n',encoding='utf-8')
     print(json.dumps(dict(circle_all_levels=out['circle_all_levels'],
-                          numeric_sha256=out['numeric_sha256']),flush=True))
+                          numeric_sha256=out['numeric_sha256'])),flush=True)
 
 
 if __name__=='__main__':
