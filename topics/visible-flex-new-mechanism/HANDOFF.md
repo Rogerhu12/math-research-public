@@ -21,13 +21,11 @@
 
 ### R935：从有限jet走向真实固定g闭合
 
-H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md)和[精确北半球/赤道闭合迹](results/R935-exact-northern-hemisphere-and-the-nonlinear-equatorial-closing-trace.md)已证明，但真半球只给T=O(t7)，未得T≡0或非零闭根。[高角谱隙](results/R935-high-angular-spectral-gaps-preserving-finitely-many-meridian-conditions.md)保3/13双核并给同一解析g最终全高角隙；保第五功需另验秩，变形态逆仍开。
-
-[全局Cayley作用](results/R935-the-global-Cayley-rotation-action-and-the-eighth-degree-reading-of-seventh-work.md)把同g闭合写为一阶二次旋转方程；真六jet的O7=16[t8]S，实际只需W1..4。参考逆损2+epsilon，不能直接Neumann得到近态逆。[四核Schur定理](results/R935-the-four-kernel-quartic-Schur-limit-for-balanced-seventh-work.md)现已全文刊出：有限权4补解给epsilon²O7极限16pi sqrt(sigma²−q²)chi；计算只需有限角≤58，构造六/八jet仍需88/118及更高闭合。相反x分支不能用IVT。
+H120已有真厚闭六jet、精确北半球和T=O(t7)，仍未T≡0；原全文、参考态高角谱隙及近态逆缺口见[压缩前HANDOFF](notes/2026-12-02-state-before-common-curvature-and-whole-period-bvp.md)。全局Cayley方程及O7=16[t8]S已证，参考逆损2+epsilon，不自动给全阶闭合。四核Schur与重复quartic只刻画有限首项。
 
 固定原九系数/x/q的LD、极场及四核Schur全部实际结果保留于[上一HANDOFF](notes/2026-12-02-state-before-thick-rational-and-short-corridor-readings.md)及其中逐项note。PoleGreen46865196976细三/四阶位置Gram约4e−10/1.14e−8，但K4全域约6.9、O5/O7非零。g4完整quartic46866158645无重复因子且初κ6.067已不厚，不沿此薄输入仅追chi。
 
-新[有限旋转jet的精确有理闭合](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)已全文证明：真实2d-jet若有C¹共同d次标量分母递推，则度≤2d的闭合多项式恒零，给同g精确小闭flex；实际H120混合初场的d1类被极点三次项排除。d3真实检验接严格厚H106原盒的有理中点，三混合支各解四场后算预测5/6阶矢量闭合，半数拟合14规范参数、半数留出、全部加密冻结。中点不是已声明精确谱根。H120显式环输入正在修13本征态的中心overlap跟踪，不能沿旧固定index冒称三谱已解。
+新[有限旋转jet的精确有理闭合](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)已全文证明：真实2d-jet若有C¹共同d次标量分母递推，则度≤2d的闭合多项式恒零，给同g精确小闭flex；实际H120混合初场的d1类被极点三次项排除。d3真实46870681027三混合支已返：四阶位置Gram细约4.3e−8/4.3e−8/6.68e−8，O5约−65.33/−66.39/+25.45；固定14规范后的留出5/6矢量残差仍.75/.75、.72/.72、.216/.292，非闭合。原H106有理中点非精确谱根声明。全部费用/hash在[新返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)。H120改实际中心overlap选13态，ray2先跑eps1/32、1/16及同Sturm5态，形状拟合与冻结g重读分开；连续Cauchy谱复核随后接已存宽度，不重复扫描。
 
 ### R938：真实双端帽及新的大极盘
 
@@ -37,7 +35,7 @@ H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a
 
 新g的46854104179部分环同r=.16最高wholeGram≤1.182e−7仍未全帽。旧真双端46859047929、修旋转帽46865196209的原后态/费用保留于[上一HANDOFF](notes/2026-12-02-state-before-thick-rational-and-short-corridor-readings.md)，桥s1Gram.6616/κ33.518未合。
 
-[短环宽弯初g](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)证明D<2.081/reach.235，配[厚螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)。真实46868420180/143415850524已返：肩导数误差7.36e−7→4.42e−9→1.01e−9；初外CauchyGram却6.6e−12→1.2e−8→1.73e−5放大，不能据早停排存在。170固定桥终Gram.7587、κ39.58、法弦样本.02992，未合。外main18098736442ns，完整hash/小170state在[三组新返回](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。直接读真NPZ锥场作弱Codazzi、共同K区间及短环约束，不重射；改用2D边值/共K设计，不把正K病态Cauchy当排除。
+[短环宽弯初g](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)证明D<2.081/reach.235，配[厚螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)。真实46868420180/143415850524已返：肩导数误差7.36e−7→4.42e−9→1.01e−9；初外CauchyGram却6.6e−12→1.2e−8→1.73e−5放大，不能据早停排存在。170固定桥终Gram.7587、κ39.58、法弦样本.02992，未合。外main18098736442ns，完整hash/小170state在[三组新返回](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。保存场46870681144已返，终时必要弱肩slack约−.032、可许K上界.5748，严格排除仍需误差界。新[四参共同曲率初参考](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)已证明全box初reach.235/D<2.31、前.02真|K|<.535、双端2jet和两矩恒保；直接接原cone/170场求完整2D BVP，4几何/170物理控首网后冻结。位置12/24/48积分、错位点实际导数另验，优化中逐次保存真实NPZ。
 
 ### 常挠率闭载体：真实闭合、厚度与像变化
 
@@ -46,7 +44,7 @@ H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a
 
 旧两全torus46854104895自交、受约束跑道46859930427仍薄且g不合；原76后态、失败范围及全部费用/hash保留于[上一HANDOFF](notes/2026-12-02-state-before-thick-rational-and-short-corridor-readings.md)。
 
-[四标记机制](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)已推广任恒κ走廊：若宏厚闭S1载体存在，4个唯一C²标记沿共同螺旋刚移给同g'且δE>0。真长轨46864241994无双门带。接BM厚core的46868420228/143415851612给84试83粗闭8fine双门带；仅3个负向闭载体必要D窗非空。选原rank4 side0/w.56/policy0、z=[1.490995815196249,.1700072314112605,−.02022427681613084,0,−.10232417638943103]；材.62663369、相移.88792417、D窗[1.84669655,2.08877897]，闭period~3e−12。完整选态/权重保存computations/bm-helical-three-closed-carrier-seeds-20261202.json，继续真实全横截面，不复扫84次。外main8676209106ns。
+[四标记机制](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)已推广任恒κ走廊：若宏厚闭S1载体存在，4个唯一C²标记沿共同螺旋刚移给同g'且δE>0。真长轨46864241994无双门带。接BM厚core的46868420228/143415851612给84试83粗闭8fine双门带；仅3个负向闭载体必要D窗非空。选原rank4 side0/w.56/policy0、z=[1.490995815196249,.1700072314112605,−.02022427681613084,0,−.10232417638943103]；材.62663369、相移.88792417、D窗[1.84669655,2.08877897]，闭period~3e−12。完整选态/权重保存computations/bm-helical-three-closed-carrier-seeds-20261202.json，继续真实全横截面，不复扫84次。新滚心全torus BVP含42几何、r=.155至.286、真实Dmax2.08878与radius目标.208878，三阶段/全周Gram/Hodge独立检查；不能沿旧.032厚度地板。外main8676209106ns。
 
 [全局调和流判据](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)给同叶lambda恒定的全时同g。修复后46868420330/143415852720真实33/65/97全相位误差1.97185→1.96755→1.96698；真材/填充D估计.30349，但初reach/D样本.01187。8shape候选0接受，76系数不变。analyticcontrol4.72e−5→2.83e−6→5.44e−7，仍有坐标插值误差。外main含checkpointIO7528211161ns，先前失败2061942944ns不删除。三组新返回与全部hash见[实际note](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。
 
