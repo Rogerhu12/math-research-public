@@ -69,7 +69,7 @@
     "scripts/r935_overlap_tracked_primary_modes_and_the_released_fifth_ring.py": "f138a03720c8a299f267801f38c7400fbf1b2383",
     "scripts/r935_continuous_sturm_phase_and_the_released_ring_width.py": "a1a03ac4390a379409eba032b0c42bd37a1ea622",
     "scripts/r935_two_ended_polar_work_on_the_continuously_tracked_ring.py": "9d0f1b45d9032b80249d80d791bce9737c2a97a2",
-    "scripts/r935_unit_Gauss_rotation_and_scalar_closure_across_the_actual_octic_sheets.py": "e14402d5e252ac3926dea9ad14fe957f1e586272"
+    "scripts/r935_unit_Gauss_rotation_and_scalar_closure_across_the_actual_octic_sheets.py": "05fa5a37eaf972a58cfb4dd469d9dde6258e9eaa"
   },
   "artifacts": {
     "static": {
@@ -113,5 +113,11 @@
   ],
   "scope": "One frozen actual fifth-ring geometry, q and physical ray; no new meridian or eigenvalue search. Directly reconstruct stored Sturm modes, all true quadratic fields and the physical cubic fifth response. Build a unit-frame scalar equation with 184 harmonic/latitude controls and true polar transition panels. Preserve one set of finite family coefficients across space refinement and evaluate true Hodge XYZ, full Gram, material O3 and actual diameter bounds at independent physical times. No grid size, sampled ball or orthogonality status alone certifies a family.",
   "original_identity": "R935 two genuine static octic meridians and two independently movable physical ends",
-  "kind": "ring_gauss"
+  "kind": "ring_gauss",
+  "interface_repair": {
+    "prior_run": 46912402977,
+    "prior_summary_sha256": "8cabf15adfd6a3ee666fc9b0491176c61f124fdf1cc6be32bbdcaca58510eac6",
+    "issue": "The inherited chart allocated Q and omega with nlat+1 although the real cap subclass returned a multi-panel latitude grid; both allocations now use len(self.l). No prior scalar coefficients exist.",
+    "fixed_core_commit": "f19c485d902eef82e8400778413250ceab9d09c9"
+  }
 }

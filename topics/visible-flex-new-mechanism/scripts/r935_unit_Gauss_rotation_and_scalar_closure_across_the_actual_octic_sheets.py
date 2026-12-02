@@ -150,13 +150,13 @@ class Chart:
         self.l,self.D,self.I,self.inv=self.latitude_operators(nlat)
         self.z=np.sin(self.l)
         self.p=2*np.pi*np.arange(na)/na
-        self.Q=np.broadcast_to(self.p[None,:],(nlat+1,na))
+        self.Q=np.broadcast_to(self.p[None,:],(len(self.l),na))
         self.la=self.l[:,None]
         self.p0,self.pl=geom.geo(self.Q,self.la)
         self.p0[[0,-1]]=np.array([[-1.],[1.]])
         cp,sp,_=geom.horizontal(self.p)
         self.phi=np.arctan2(sp,cp)
-        self.omega=np.zeros((nlat+1,na,3))
+        self.omega=np.zeros((len(self.l),na,3))
         self.omega[1:-1]=Basis(self.z[1:-1],self.phi,degree,"axial").apply(seed)[0]
         self.frame=geom.triad(self.Q,np.clip(self.p0,-1,1))
         self.normal=self.frame[2]
