@@ -4,7 +4,7 @@
   "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
   "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-  "executor_status": "Local exec probe 2026-12-02 21:47:03 UTC failed. Public cloud jobs continue actual pull/rebase and rule checks. Same-time public/private root README API reads were unchanged; not local pulls.",
+  "executor_status": "Local /bin/sh pwd probe at 2026-12-02 22:16 UTC returned no usable execution environment. Cloud jobs and authorized bounded UTF-8 GitHub publication continue; API read is not an actual local pull.",
   "private_clone": "blob:none retry using tree:0; read only, no edits",
   "accepted_new_results": [],
   "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
@@ -578,7 +578,7 @@
     "run_id": 46957811584,
     "request_commit": "b1cf6d80613434f8743a3b88668afb883094f7e2",
     "source_commit": "b102dd4a6b5508985ad07a9351ff90d408b049c3",
-    "status": "Compact-field material peak located; native saved-field replay rejected the original-grid identity before reading its location. Compact and native scalars are distinct.",
+    "status": "Compact scan and actual original native-field location both complete; their distinct coefficient fields and peaks are retained.",
     "scope": "Read the actual fine compact/native fields without a new equilibrium.",
     "compact_receipt": "results/amplitude_c813950b/runs/46957811584/peak-H150h060-L24-a30-f0/compact_location.json",
     "compact_receipt_git_blob": "592d732cd73393dc1d327a9ad33b448221638384",
@@ -603,8 +603,37 @@
       "request_commit": "53d9a8d95c085a650d1d3daadf569856ad502030",
       "source": "220e8c69470b3ee845c0893ea5b5f89b83fae7e7",
       "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
-      "status": "in_progress; actual job143793250535 observed after 22:01 UTC",
-      "scope": "Actual 88ef75de native coefficients only; already completed compact scan is reused."
+      "status": "completed/success, run updated 2026-12-02T22:08:13Z",
+      "scope": "Actual 88ef75de native coefficients only; already completed compact scan is reused.",
+      "native_receipt": "results/amplitude_c813950b/runs/46973166624/peak-H150h060-L24-a30-f0/native_location.json",
+      "native_receipt_git_blob": "2f4bee3c3bc6254dc67698da416f84f8c42b51f2",
+      "grid_receipt": "results/amplitude_c813950b/runs/46973166624/peak-H150h060-L24-a30-f0/grid_identity.json",
+      "grid_receipt_git_blob": "7e0fda345d9173512102dbec4ec0c4491923c6ae",
+      "state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+      "coefficients": 2254,
+      "new_equilibrium_solves": 0,
+      "native_replay_difference_percentage_points": 0,
+      "location": {
+        "chart": "shoulder",
+        "material_q": 0.2416660235989376,
+        "normalized_meridian_abs": 0.10927439763439513,
+        "u_deg": 270,
+        "principal_pct": [
+          -0.030684961508789705,
+          0.0655984127088935
+        ],
+        "opposite_angle_u_deg": 90,
+        "opposite_angle_peak_pct": 0.06559841270888736,
+        "scope": "South and north material charts of the mid-surface tie at the archived peak; these are not the inner and outer shell faces."
+      },
+      "integration_only_peak_pct": 0.0655904206883674,
+      "grid_evidence": {
+        "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "peak_rule_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+        "all_nine_axes_match_original": true,
+        "host_axes_already_match_original": true,
+        "note": "This worker already generated the original axes; original parameter witness still applied and verified. The separately observed 0fc/f9cf cross-worker difference is not attributed to this host."
+      }
     }
   },
   "original_path_postprocessing": {
@@ -632,7 +661,7 @@
     },
     "independent_summary_comparison": "50 summary items agree between actual V8 and actual Python calculation within 1e-10."
   },
-  "latest_report_update": "b02cdf8bbf2ef80787fc1f5ad45eece013868ec8",
+  "latest_report_update": "595684cba47a6fba1880ae963e4cd69419dc055c",
   "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
   "root_rule_observation_time_scope": "Clock timestamp of the batched API observations.",
   "original_cap_rule_portability": {
@@ -673,7 +702,7 @@
   "report_detail_archive": {
     "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
     "commit": "4a9c633bfd58867add4dde6bbf69a459f9977fce",
-    "scope": "Prior own section 11.7 values preserved, relative links adjusted; main REPORT 96495 bytes."
+    "scope": "Prior own section 11.7 values preserved, relative links adjusted. Main REPORT with two actual new figures was 98,746 UTF-8 bytes at commit 595684cba47a6fba1880ae963e4cd69419dc055c."
   },
   "frozen_curve_snapshot": {
     "helper_commit": "c2390470e71a41758c31d90cd29c28f8aa007e29",
@@ -682,11 +711,47 @@
     "plot_source": "89a4b944f890942d66738a4abcf43741c8813217",
     "request_sha256": "4d432e084c1142ae0eb664ee280b59f00c3218f3294d3a984eb9795bb691f516",
     "host_run": 46933018738,
-    "status": "one-time read-only helper activated; actual output not yet observed",
-    "scope": "104 fixed-C states and 8 native-history prefix points from immutable small receipts; two PNGs and scalar CSVs, no field arrays or physical solves."
+    "status": "completed and published; no physical solve, not visually inspected yet",
+    "scope": "104 fixed-C states and 8 native-history prefix points from immutable small receipts; two PNGs and scalar CSVs, no field arrays or physical solves.",
+    "publication_commit": "d78e9f9cf7a23b3180fb5353e67c09315b9cbce8",
+    "manifest": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_manifest.json",
+    "manifest_git_blob": "c22169f1f23d6e8a58fc3f7411cd43a116e41da0",
+    "at_utc": "2026-12-02T22:04:38.074775+00:00",
+    "elapsed_s": 1.8629327610015025,
+    "published_files": {
+      "curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png": {
+        "bytes": 199600,
+        "sha256": "754027fa09d6a6426d2486a629b0cb606745bb292d5684cb0973571710183ad4"
+      },
+      "curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv": {
+        "bytes": 24057,
+        "sha256": "397f0ec0f30a2f9d6238f545afef0ee3bb4d7214183857a660f9d12f38996a14"
+      },
+      "curve_snapshot_2150_c813950b_figure_sources.json": {
+        "bytes": 21764,
+        "sha256": "bf80f51a0b1bb47d0c27996ad6c30cab96f33f1d253536762b3010b98b5e8919"
+      },
+      "curve_snapshot_2150_c813950b_fixed_profile_points.csv": {
+        "bytes": 55468,
+        "sha256": "9acd6cefe1f857be5aa19bb04331d233885009c98f8039c83fc3addd0d756e2e"
+      },
+      "curve_snapshot_2150_c813950b_native_orientation_response.png": {
+        "bytes": 91771,
+        "sha256": "1319fa8123a7796e5132ad196e76096d45d914f936d85a3452deb76d374dfa0b"
+      },
+      "curve_snapshot_2150_c813950b_serial_angle_points.csv": {
+        "bytes": 8377,
+        "sha256": "ffba667cd20d44b291c5444059b1cc48ab0bc713e8f27ac660444bc93cdf1e2a"
+      }
+    },
+    "fixed_rows": 104,
+    "serial_rows": 8,
+    "field_arrays_read": 0,
+    "new_equilibrium_solves": 0,
+    "exit_code": 0
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-02T22:03:28Z",
+  "updated_utc": "2026-12-02T22:19:00Z",
   "parent_manifest": "SOURCE_MANIFEST.json"
 }
