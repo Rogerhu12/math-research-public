@@ -135,7 +135,8 @@ def supports(p,f,core,cnt,rmax,original,rball):
         i=int(np.argmax(remain));rad=float(allowed[i])
         if remain[i]<.07 or rad<.085:break
         ids.append((i,rad));remain=np.minimum(remain,np.linalg.norm(p-p[i],axis=1));remain[i]=0.
-    if len(ids)<3:raise ArithmeticError('Too few protected physical normal fields outside the true core')
+    if not ids:
+        return np.empty((len(p),0,3)),[],dict(min_hull_bound=0.,bary=np.empty((0,4)),vertices=np.empty((0,3),dtype=int))
     V=[]
     for i,rad in ids:
         t=np.sum((p-p[i])**2,axis=1)/rad**2
@@ -178,6 +179,13 @@ def main():
         current=Dirichlet(p,f,rb,rt);pcoord,cg=conjugate(current,uv,df,src,L);baseline_D=diameter(p)
         initial=dict(H_inherited_max_error=float(abs(saved-current.H).max()),weak_residual=current.weak,
             capacity=current.cap,actual_PL_vertex_diameter=baseline_D,material_certified_D_ceiling=Dlimit,conjugate=cg)
+        initial_state=folder/'initial_pinned_harmonic_state.npz'
+        beta0,r0,w0,_=current.profile(o.profile_order)
+        np.savez_compressed(initial_state,H=current.H,disk_conjugate=pcoord,density_profile=beta0,
+            source_annulus_sha256=sha(o.annulus),source_disk_sha256=sha(o.disk))
+        initial.update(archive_sha256=sha(initial_state),density_RMS=float(np.linalg.norm(w0*r0)),
+            density_Linf=float(abs(r0).max()),minimum_face_speed2=float(current.speed2.min()))
+        (folder/'initial_pinned_harmonic.json').write_text(json.dumps(initial,allow_nan=False)+'\n')
         print('PINNED_HARMONIC_INITIAL '+json.dumps(initial,allow_nan=False),flush=True)
         if sha(o.finite_archive)!=raw['source_hashes']['finite'] or sha(o.support_return)!=raw['source_hashes']['support']:
             raise ArithmeticError('Corrected finite power state address mismatch')
@@ -199,6 +207,8 @@ def main():
         # first and second operator norm at most 2/r and 8/r² respectively.
         coeff=np.zeros(len(sel));hist=[]
         for stage in range(o.steps):
+            if len(sel)<3:
+                hist.append(dict(stage=stage,status='insufficient protected inner-hull supports',count=len(sel)));break
             if R0<=target or Dold>=Dlimit:
                 hist.append(dict(stage=stage,status='initial_corrected_finite_geometry_guard',floating_new_R0=R0,subset_D_upper=Dold));break
             beta,res,w,F=current.profile(o.profile_order);J=current.derivative(V,beta)
