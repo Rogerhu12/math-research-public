@@ -1,0 +1,94 @@
+{
+  "identity": "Register the genuine outer shoulder knots on the proved degree-one material atlas",
+  "kind": "first-normal-registered-shoulder-rims",
+  "source_script": "scripts/torsion_helix_register_actual_shoulder_rims.py",
+  "source_git_blob": "3b6f8f9b87805542d91bcd03867b21b98f2f5f23",
+  "dependency_blobs": {},
+  "artifacts": {
+    "native": {
+      "run": 46933999156,
+      "job": 143650468312,
+      "artifact": 15636177616,
+      "bytes": 2783537,
+      "sha256": "6b63d479f422ffe0b79b7d98fa0c05ed21c4dfb5f84247ea9282330b6af7cbe0",
+      "summary_sha256": "c68a6bcd985b7607ea8318d72a4ac08beeadae111267c864340d70ddc3c56134"
+    },
+    "degree": {
+      "run": 46988275672,
+      "job": 143847903130,
+      "artifact": 15662804570,
+      "bytes": 3482,
+      "sha256": "aa9853258623dfca42ec2b249ac62ded2413f5f94e00760ba069b7615452b956",
+      "summary_sha256": "cdea18d05fc83f36fc88a6fac2ff43c45a0b46ec37e90a2fa4bc75e653da187a"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "shoulder": {
+      "run": 46981658996,
+      "job": 143824109632,
+      "artifact": 15661262080,
+      "bytes": 477861,
+      "sha256": "47aa6ff36ad9c361507fdcc9de60257261231133dc54f54d7ce9b4d1bad9fbba",
+      "summary_sha256": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b"
+    }
+  },
+  "saved_states": {
+    "native": [
+      {
+        "name": "corrected_native_skin.npz",
+        "sha256": "63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805"
+      },
+      {
+        "name": "corrected_cut_annulus.npz",
+        "sha256": "477dc7ae7f61af30b1194a4b79d2cd9e1f4a40f433792700e1c185b772c4b5b8"
+      },
+      {
+        "name": "corrected_native_material_disk.npz",
+        "sha256": "bcfd6eb2690080233314a1025b3fa24396bfd309ca65c1c342826143706ebe5f"
+      }
+    ],
+    "shoulder": {
+      "name": "shoulder_geometry_00.npz",
+      "sha256": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+    }
+  },
+  "input_sha256": {
+    "native": "63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805",
+    "annulus": "477dc7ae7f61af30b1194a4b79d2cd9e1f4a40f433792700e1c185b772c4b5b8",
+    "disk": "bcfd6eb2690080233314a1025b3fa24396bfd309ca65c1c342826143706ebe5f",
+    "degree": "cdea18d05fc83f36fc88a6fac2ff43c45a0b46ec37e90a2fa4bc75e653da187a",
+    "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "shoulder_return": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b",
+    "native_return": "c68a6bcd985b7607ea8318d72a4ac08beeadae111267c864340d70ddc3c56134",
+    "shoulder": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+  },
+  "argv": [
+    "--native",
+    "received/native-states/corrected_native_skin.npz",
+    "--annulus",
+    "received/native-states/corrected_cut_annulus.npz",
+    "--disk",
+    "received/native-states/corrected_native_material_disk.npz",
+    "--degree",
+    "received/degree.json",
+    "--native-return",
+    "received/native.json",
+    "--graft",
+    "received/graft.json",
+    "--shoulder-return",
+    "received/shoulder.json",
+    "--shoulder",
+    "received/shoulder-states/shoulder_geometry_00.npz",
+    "--ray-cap",
+    "1/16",
+    "--output",
+    "result"
+  ],
+  "scope": "Verify the whole degree-one normal chart parent; find all exact ray hits for 144 frozen outer physical shoulder knots, assign original face plus exact subdivision barycentric labels, and check the two lifted polylines on the square torus. This records physical sample addresses for a subsequent genuine exterior solve. An enclosure of the continuous analytic boundary is independent."
+}
