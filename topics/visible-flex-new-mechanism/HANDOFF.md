@@ -1,6 +1,6 @@
 # HANDOFF：大振幅新机制
 
-**进行中，未完成。** 会话 **Astra-new-mechanism-8cdb3418-20261128**。没有满足全部标准的闭曲面族。finite_angle_restore / fixed_metric_restore / terminal_bvp_restore 均 **gpt-6.2-astra / ultra**；原三代理与恢复后三代理均逐一确认无下级。
+**进行中，未完成。** 会话 **Astra-new-mechanism-4fe8b2c7-20261202**。没有满足全部标准的闭曲面族。exact_jet_extension / cap_metric_completion / constructive_global_route 均 **gpt-6.2-astra / ultra**。从原会话最后实际状态续接，旧结论不重做。
 
 ## 授权、规则和真正同步
 
@@ -11,7 +11,11 @@
 
 每次部分克隆/实际pull（包括非快进重试）查根/题README，至少每小时；有变只读差异。每结论实际CLI push，拒绝即pull --rebase后查规则再推，不force。API仅暂存，Actions保存逐轮实际receipt；每次发布先真pull私库并查根/QUEUE。环境/限流/拒写时退避并继续数学或可用提交，恢复补交，真完成才停。本地执行失效后公开Actions持续，故障/恢复原账见日志。
 
-根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-01-night.md)、open/notes/results保原未解，不重做。
+根12/15：完整证明直写results，无审查/冻结/祖档门；科学量仅公开Actions实算记独占费，只存源/参数/run/hash/短结论/必要小态，不放整日志/Release。H<10KB/open<30KB/md<100KB/topic<200MB；[当前日志](log-2026-12-02.md)、open/notes/results保原未解，不重做。
+
+## 2026-12-02 接手
+
+当前无可挂接终端工具；先用 GitHub 小文本接口接收。已读公开 main ef5499db5146f62739987196820f095fbfa33b75 的根/题规则及交接，三 README blob 未变。私 QUEUE 已实际写入 eea31157c0cbdeb4df86db2ca7cb89c287ce0f5b。本批配置自己的 Actions 部分克隆、实际 pull/rebase/push；上方实际同步行由运行实写。H119 三 job 因 sigma 单位均值校验退出，未进行四谱搜索；H101 graph 八叶仍未覆盖。H120 六有限环及 Cubic 新时间分母已终止，逐项接收中，未把绿色运行视为数学通过。
 
 ## 当前完成标准
 

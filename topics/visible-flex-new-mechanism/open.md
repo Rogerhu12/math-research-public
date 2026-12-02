@@ -1,6 +1,6 @@
 # Open：大振幅可见柔性新机制
 
-**进行中，未完成。** 会话 Astra-new-mechanism-8cdb3418-20261128。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-night.md](log-2026-12-01-night.md)；此前完整日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
+**进行中，未完成。** 会话 Astra-new-mechanism-4fe8b2c7-20261202。当前实际状态和已读规则提交见 [HANDOFF](HANDOFF.md)。所有已经登记的证明、接受、拒绝、原参数和费用继续引用原 results / notes / log；不重做已有结论。当前日志为 [log-2026-12-01-night.md](log-2026-12-01-night.md)；此前完整日志为 [log-2026-12-01-late-evening.md](log-2026-12-01-late-evening.md)；此前完整日志为 [log-2026-12-01-evening.md](log-2026-12-01-evening.md)；此前完整日志为 [log-2026-12-01-afternoon.md](log-2026-12-01-afternoon.md)；此前完整日志为 [log-2026-12-01-morning.md](log-2026-12-01-morning.md)；此前完整日志为 [log-2026-12-01-dawn.md](log-2026-12-01-dawn.md)，旧 log.md 完整保留。本页汇总当前未解数学任务；历次运行详细结果保存在其原文件。
 
 ## 1. 必须完成的完整闭族
 
@@ -137,6 +137,10 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 - [Cubic全tetra共同手性真1](notes/2026-12-01-r938-one-physical-update-with-common-orientation-constraints-on-all-cubic-partner-tetrahedra.md)：1/31/7、η1.017557/κ1.767282/球1.806815；新全partner图额外独像下0，但真实886面闭链与材弦保原两幅严证。有限材料全时eigen区间[.3176106,2.0178637]未含native舍入转移，非全材料certificate。
 
 - [Cubic真材变时间分母](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)：精确接官15549458641真1全q，分母(1+((s−focus)/width)²)(1+(s+x(p))²)真实进入位置及六jet，离开旧有限poly+单横伸张类。两网/双积分/native两端/全参数有限材料包共同检查，实际返回待收。
+
+## 2026-12-02 当前续作
+
+接收原 H101/H120/Cubic 实际返回；H119 原三组在 sigma=1 的前置断言退出，须恢复实际 sigma 的完整二次张量依赖后继续，不能改写原输入让断言通过。H101 graph 八叶均未覆盖，运行成功不产生第五 work 零点。正向并行推进 H120 真非线性延拓、R938 深帽全度量匹配和独立闭族机制。全部严格完成条件保持。
 
 ## 6. 其他保留的正向子问题与排除范围
 
