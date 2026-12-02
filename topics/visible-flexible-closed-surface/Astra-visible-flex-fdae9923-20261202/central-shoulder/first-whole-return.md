@@ -20,3 +20,9 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python audit_original.py --angles 144 -
 ```
 
 The JavaScript source SHA-256 is `5164f35685a0ef68aab5a8512f30711d439c28a6bd745c76779322024a87e876`. The original-metric consumer SHA-256 is `90124145cb2e157d7aa54cabcaee101b6d0944b07ee0239d3c54fc7c1db2c7b1`. The one-line raw audit JSON plus its final newline in the V8 replay has SHA-256 `5d1b414d322bc880fa21ebc367ea3bd7053bfad6b311e317e9d7cb9ebf2a3a60`. All three fits regenerate their control coefficients from zero or the indicated coarser fit.
+
+## Independent original-metric replay
+
+GitHub Actions run 46901266199, attempt 2, job 143532498742, completed the 144-angle, 180-step and 768-angle reference audit. The original outer radius was 0.5026462190937415. On the inner full shoulder the largest relative Gram spectral error was 0.3388821092025114 and the largest sampled absolute principal curvature was 11.16314295822097. The outer values were 0.06642884320446552 and 7.661208991771094. The exact-field original control used by the audit had Gram peaks 0.0003786267763 and 0.0116897641801 on the same two grids.
+
+For compact splices of the raw shot into the original registered field, the inner Gram error ranged from 0.01920790841 to 0.03236484226, and the outer error ranged from 0.01229012261 to 0.06922355686 over widths 0.08, 0.14, 0.22 and both tested angular alignments. These computations use the original fixed target in every row. No trial improved its outer reference peak.
