@@ -6,10 +6,10 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 20:40:33 UTC / fa63e46c5381a043ae15ac297e4d4d1206e1c26b**。
 私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE本会话2026-12-02进行中。
-native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。下一actual pull≤21:40 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
+native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。21:40 UTC小时期限因原native和替代ARM均queued再度延迟，继续重试，不冒写新pull。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
 
 19:23旧rebase失败、20:23排队延期与随后恢复全部保留。无可挂终端，公开Actions做真partial clone/pull --rebase/push；native只自动合并逐字核过的两pull字段，实质冲突具体合并，不force。
-仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。21:36:55整条ruling已main8894fdd9b0557713f961fd1075e701420c6e5172（父eae25b8/cebd1dc），规矩未变；21:38为小时同步启用单独arm分支runner，科学计算0，尚无新actual pull。
+仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。21:36:55整条ruling已main8894fdd9b0557713f961fd1075e701420c6e5172（父eae25b8/cebd1dc），规矩未变；21:38为小时同步启用单独arm分支runner，科学计算0，ARM实排46976613988/job143805777243，尚无新actual pull。
 
 [本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
 
@@ -43,7 +43,7 @@ cb681/355首次exact deck **46972623238/job143791239756 queued**：只接已返�
 
 1f8d首affine原仅身份失败levels=[]；84fca只修静态双子午线original_identity，hash/fee/根门全保。真正首次完整affine **46964156251/job143760222585 queued**。旧完整Hopf细.05/.1的连接曲率/Gram已平台，不重同源拟合或缩load冒精化。
 全局Gauss双chart/共Γ消元/退化零coercive逆g恢复/非metricity时真实XYZ已有完整证明。a7e590/ffdad7/2f34a6保既算D/C0num/DPb、G与各误差；a0e1六物理有限差保近域成本。456e/80064a真LC：G逆型、g=G⁻¹，二jet精算全Gauss/Codazzi，时间分子≤6d，q=15π(M/m)f给相对真实Y0三Gram≤4q/(1−q)²。J4/J8仅设计候选，后续G/材/时间固定；实际新Y0的D/材/全reach另核。
-新全球pole/冻结图proof6124932、corea7e827、provider1667d64已cap/作者核、root在读。真实有限t=−46初始化的极延拓、同C² not-a-knot和值样条导数、全2chart×time均需单一冻结定义；M/dM节点不冒函数。snapshot从既有base U一次保存，不另解PDE。真非空affine输入后才配runner/global检查，未作科学运行。
+新[全球LC／真实极延拓](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)6124932及corea7e827/provider1667d64已root逐字复核，纯源未运行。有限t=−46初值的真极延拓、共同C² not-a-knot和值quintic导数、两chart×time用一个冻结定义；M/dM节点不冒函数。702213 runner只从actual_source的既有base U/同ref/seed一次存snapshot并反链每J，不另解PDE；保存失败保partial，其余既算场照存。真正非空affine后才配，需python-flint。两极预算否决只排所选充分预算，不能排几何族；加密须固定G与整个provider。
 
 ## 继续与分工
 
