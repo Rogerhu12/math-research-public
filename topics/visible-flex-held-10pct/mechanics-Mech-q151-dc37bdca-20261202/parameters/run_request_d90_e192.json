@@ -1,0 +1,14 @@
+{
+  "run": 46760602972,
+  "source_sha": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
+  "artifact": 15551987997,
+  "sha256": "9e1da9aae0bac9fe537de466b73ad0548f43fdecccc97411cb41999026298673",
+  "state_sha256": "60b14fbfcc4035a2e383f5d1a6af94a5ece4a7c876ab05f90407474b5f192e5b",
+  "previous_elements": 96,
+  "size": "D150",
+  "phase_deg": 90,
+  "global_K": 96,
+  "global_M": 20,
+  "local_M": 10,
+  "scope": "Continue the stationary D150/90 C1 edge field in the nested radial mesh E192. Use E384 only if E96 to E192 has not reached the original energy, stationarity, surface, collar and free-side trace criteria."
+}

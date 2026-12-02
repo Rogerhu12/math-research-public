@@ -110,13 +110,20 @@ def main():
     p.add_argument('--cache',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--request',type=Path,required=True);p.add_argument('--elements',type=int,choices=(12,24,48,96),required=True)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True)
-    req=json.loads(a.request.read_text());k,m,nr,nt=GLOBAL;ne=a.elements;local_m=8 if ne==12 else 10
+    req=json.loads(a.request.read_text());ne=a.elements;local_m=8 if ne==12 else 10
     if req['size'] not in ('H150','D150'):raise ValueError('Unknown size')
     if ne>=48:
         restore_prior_edge(a.cache,a.out,req)
         previous=json.loads((a.out/'C1-controlled-comparison.json').read_text())
         if ne==96 and previous.get('edgeTraceAccepted'):return
     src,baseline,oldpeak=recover(a.cache,a.out,req)
+    previous_state=src if ne==12 else a.out/f'C1-E{ne//2}.npz'
+    solve_level(a,req,ne,local_m,previous_state,observation(oldpeak,baseline))
+
+
+def solve_level(a,req,ne,local_m,previous_state,baseline_metrics):
+    """Joint solve and original G4 acceptance from a concrete predecessor field."""
+    k,m,nr,nt=GLOBAL
     geom=Q151Geometry.from_cache(a.cache)
     c=1. if req['size']=='H150' else geom.height/D
     level=(*GLOBAL,ne)
@@ -130,7 +137,7 @@ def main():
     shell.conditioner=lambda *args,**kwargs:(ind,P,val)
     control=HeldPath(shell,phase_symmetry=True,fix_amplitude=True)
     edges=edge_knots(ne)
-    x=transfer(src if ne==12 else a.out/f'C1-E{ne//2}.npz',shell,k,edges)
+    x=transfer(previous_state,shell,k,edges)
     initial,grad=shell.value(x)
     oldpart=ind>=2
     oldpart[oldpart]=(np.mod((ind[oldpart]-2)//3,shell.basis.shape[1])>=k)
@@ -159,7 +166,7 @@ def main():
         np.savez_compressed(xpath,x=physical_x,coeff=c*coeff,globalK=k,edgeKnotsD=edges,auditEdgeKnotsD=edge_knots(max(ne,24)))
         peak=check(physical,xpath,.05,256,96,256,knots=True,order=4)
     write_json(a.out/f'C1-E{ne}-peak.json',peak)
-    vals=observation(peak,final);baseline_metrics=observation(oldpeak,baseline)
+    vals=observation(peak,final)
     summary=a.out/'C1-controlled-comparison.json'
     prior=json.loads(summary.read_text()) if summary.exists() else dict(size=req['size'],phaseDeg=90,
            source=req,C2Global=baseline_metrics,unchangedFixedPatchRadiusD=.1,

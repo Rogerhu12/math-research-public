@@ -118,9 +118,19 @@ def main():
     coeff=x[2:].reshape(s.basis.shape);nh,nk=oc.shape[:2];coeff[:nh,:nk]=oc
     before=initial_check(s,control,x,c);history=[];deg=45
     state=a.out/f'D150-normalized-{tag(lev)}-forward-45.npz'
+    np.savez_compressed(a.out/f'D150-start-K{k}.npz',x=x,coeff=x[2:].reshape(s.basis.shape),scale=c)
+    write_json(a.out/f'D150-start-K{k}.json',dict(K=k,predecessorK=prior_k,
+               predecessorSHA256=hashlib.sha256(source.read_bytes()).hexdigest(),
+               initialCheck=before,note='Transferred initial field, not a stationary or accepted new solution.'))
     for mode in ('Newton','quasi-Newton','Newton'):
-        if mode=='Newton':x,z=polish(control,x,np.pi/4)
-        else:x,z=control.step(x,np.pi/4,600,False)
+        try:
+            if mode=='Newton':x,z=polish(control,x,np.pi/4)
+            else:x,z=control.step(x,np.pi/4,600,False)
+        except Exception as exc:
+            write_json(a.out/f'D150-interruption-K{k}.json',dict(K=k,mode=mode,
+                       error=type(exc).__name__,detail=str(exc),completedPasses=history,
+                       note='No acceptance is inferred from the saved starting field; inspect the structured Hessian audit in the job log.'))
+            raise
         reached=z['projectedGradientInf']<=2.e-5
         history.append(dict(mode=mode,energyNmm=z['U'],residual=z['projectedGradientInf'],newton=z.get('newton')))
         row=mapped_record(s,x,z,c)

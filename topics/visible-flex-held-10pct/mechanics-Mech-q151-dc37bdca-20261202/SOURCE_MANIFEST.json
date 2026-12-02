@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-7,
+  "metric_relative_bound_source_R153": 5.590867e-07,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -161,6 +161,12 @@
       "source_commit": "1daeb711917cda6e68314ee64b75ae41b029d2b8",
       "scope": "D150 45-degree continuation from actual K128 to K144/M26 and conditional K160/M28",
       "completion_and_convergence": "Failed before saving a K144 equilibrium. Newton/Krylov preflight centered Hessian-action check gave 4.4453784575e-5 and raised ArithmeticError; artifact list is empty. K128 remains the last actual completed state and was not peak-converged. Continuation session diagnoses the check without relaxing original stationarity/observable thresholds."
+    },
+    {
+      "run": 46769679879,
+      "source_commit": "879aa4c0308d80f53e46d5354b041e3da4c39203",
+      "scope": "Actual K128 local and archive replay contracts for the K144 continuation",
+      "completion_and_convergence": "Passed the input contracts only, stopping at scale_factor before geometry evaluation or solve. Does not establish a K144 equilibrium. See results/local_replay_d45_extension_validation.json."
     }
   ],
   "rule_reads": {
@@ -170,16 +176,16 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "4c1a27bb700244fcd4aa2661b8988d5165d05ff4",
-    "last_actual_pull_private_main": "43655879f9ae375cd1a9a2233038c9c26d71186f",
+    "last_actual_pull_public_main": "9b8d2b1be4f99f5b5721769b20518eaf9964d06d",
+    "last_actual_pull_private_main": "6c00924c01f6a3f14e4721ec6584086db9e3e2b0",
     "last_actual_pull_context": "Both independent partial sparse checkouts completed actual pull --ff-only; both worktrees clean; root and topic README blobs checked immediately and unchanged.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-01T22:54:05Z",
-    "last_terminal_retry_UTC": "2026-12-01T22:54:05Z",
-    "last_terminal_retry_outcome": "Both actual pulls succeeded.",
+    "last_actual_pull_verified_UTC": "2026-12-02T08:07:40.184388+00:00",
+    "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
+    "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
     "continuation_private_partial_clone_head": "cd21182b451289615a653055c50027dbc13e3037",
-    "continuation_private_pull": "Retry pending: first pull lacked process authentication, authenticated retry was SIGKILL/exit137, then execution server unavailable. Do not count clone or cloud read as a completed pull.",
+    "continuation_private_pull": "Completed after recreating the missing scratch directory and partial clone; only process-scoped command-line authentication was used.",
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying."
   },
@@ -214,7 +220,8 @@
       "started_UTC": "2026-12-02T07:35:46Z",
       "public_initial_read_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
       "rule_blobs_unchanged": true,
-      "user_scope": "Engineering continuation only; preserve research README, QUEUE, HANDOFF and all accepted results."
+      "user_scope": "Engineering continuation only; preserve research README, QUEUE, HANDOFF and all accepted results.",
+      "report_first_commit": "acece81a0c58dc9c34b12c1e7cc3b5e3c1cd783d"
     }
   ]
 }

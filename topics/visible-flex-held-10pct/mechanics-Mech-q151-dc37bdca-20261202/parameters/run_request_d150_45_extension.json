@@ -23,8 +23,10 @@
     ]
   ],
   "criteria": {
-    "projectedGradient": 0.00002,
+    "projectedGradient": 2e-05,
     "energyAndTorque": 0.01,
     "signedStrainsAndVonMises": 0.02
-  }
+  },
+  "continuation_session": "Mech-q151-7a71d21b-20261202",
+  "hessian_action_check": "Original seeded direction and centered anchor preserved; seven halved steps with two consecutive Richardson comparisons and their mutual difference at unchanged 2e-5 tolerance. Diagnostic is evaluated before the material tangent; stationarity and observables retain all original thresholds."
 }

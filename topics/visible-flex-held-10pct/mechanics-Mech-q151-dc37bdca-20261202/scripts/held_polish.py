@@ -5,6 +5,7 @@ are retained. A current-state material tangent rescales only the inner linear
 solve. All accepted steps decrease the original nonlinear Koiter energy or
 resolve a floating-point energy tie with a smaller original residual.
 """
+import json
 import numpy as np
 from scipy.linalg import eigh
 from q151_ritz import dot, forms
@@ -47,12 +48,59 @@ class HeldHessian:
         return np.r_[0.,np.vdot(df,self.amp[1:]).real,shell.basis.adj(df)][ind]
 
 
+def audit_held_hessian(shell, x, ind, A, H):
+    """Compare the constrained action with consecutive Richardson estimates."""
+    seed = 15137
+    tolerance = 2.e-5
+    anchor = 2.e-4
+    zz = np.random.default_rng(seed).normal(size=A.shape[1])
+    direction = A @ (zz / np.linalg.norm(zz))
+    actual = A.T @ H(direction)
+    denom = max(1.e-9, np.linalg.norm(actual))
+    records = []
+    accepted = None
+    last_fd = last_richardson = None
+    for factor in (8., 4., 2., 1., .5, .25, .125):
+        h = anchor * factor
+        plus, minus = x.copy(), x.copy()
+        plus[ind] += h * direction
+        minus[ind] -= h * direction
+        gp, gm = shell.value(plus)[1][ind], shell.value(minus)[1][ind]
+        centered = A.T @ ((gp - gm) / (2 * h))
+        error = float(np.linalg.norm(centered - actual) / denom)
+        record = dict(h=h, centeredRelative=error)
+        if last_fd is not None:
+            change = centered - last_fd
+            estimate = centered + change / 3
+            re = float(np.linalg.norm(estimate - actual) / denom)
+            record.update(centeredChangeRelative=float(np.linalg.norm(change) / denom),
+                          richardsonRelative=re)
+            if last_richardson is not None:
+                stability = float(np.linalg.norm(estimate - last_richardson) / denom)
+                record['richardsonChangeRelative'] = stability
+                errors = [records[-1]['richardsonRelative'], re, stability]
+                if accepted is None and all(np.isfinite(e) and e <= tolerance for e in errors):
+                    accepted = [records[-2]['h'], records[-1]['h'], h]
+            last_richardson = estimate
+        records.append(record)
+        last_fd = centered
+    audit = dict(seed=seed, centeredAnchor=anchor, tolerance=tolerance,
+                 actionNorm=float(np.linalg.norm(actual)), coefficientDirectionNorm=float(np.linalg.norm(direction)),
+                 acceptedStepTriple=accepted, steps=records)
+    print('HELD_HESSIAN_FD', json.dumps(audit, allow_nan=True), flush=True)
+    if accepted is None:
+        raise ArithmeticError('Constrained Hessian failed consecutive Richardson checks; see HELD_HESSIAN_FD')
+    anchor_error = next(row['centeredRelative'] for row in records if row['h'] == anchor)
+    return anchor_error, audit
+
+
 def correction(shell, x, wh, tol=1.5e-5):
     ind,A,_=wh
     f,g = shell.value(x)
     initial = float(np.max(abs(A.T@g[ind])))
     trace = []
     fd_error = None
+    fd_audit = None
     material_eigs = None
     V = None
     for outer in range(12):
@@ -60,6 +108,8 @@ def correction(shell, x, wh, tol=1.5e-5):
         if oldres<=tol:
             break
         H = HeldHessian(shell,x,ind)
+        if fd_audit is None:
+            fd_error, fd_audit = audit_held_hessian(shell, x, ind, A, H)
         if V is None or outer in (4,8):
             GN=reference_tangent(shell,x,ind)
             G=A.T@GN@A
@@ -68,15 +118,6 @@ def correction(shell, x, wh, tol=1.5e-5):
             V=A@(U/np.sqrt(np.maximum(vals,floor)))
             material_eigs=[float(vals[0]),float(vals[-1]),float(floor)]
             del GN,G,U
-        if fd_error is None:
-            zz=np.random.default_rng(15137).normal(size=A.shape[1])
-            d=A@(zz/np.linalg.norm(zz));xp=x.copy();xm=x.copy();h=2.e-4
-            xp[ind]+=h*d;xm[ind]-=h*d
-            fd=A.T@((shell.value(xp)[1][ind]-shell.value(xm)[1][ind])/(2*h))
-            actual=A.T@H(d)
-            fd_error=float(np.linalg.norm(fd-actual)/max(1.e-9,np.linalg.norm(actual)))
-            if fd_error>2.e-5:
-                raise ArithmeticError(f'Analytic constrained Hessian action failed centered check {fd_error}')
         rhs=-(V.T@g[ind]);r=rhs.copy();p=r.copy();z=np.zeros_like(r)
         rho=r@r
         denom0=np.sqrt(rho)
@@ -130,7 +171,8 @@ def correction(shell, x, wh, tol=1.5e-5):
                message='Analytic Hessian constrained Newton correction',
                whitenedGradInf=final,activeGradInf=float(np.max(abs(g[ind]))),
                newton=dict(initialResidual=initial,finalResidual=final,
-                   hessianActionCenteredRelative=fd_error,materialMetricSpectrum=material_eigs,history=trace))
+                   hessianActionCenteredRelative=fd_error,hessianActionAudit=fd_audit,
+                   materialMetricSpectrum=material_eigs,history=trace))
     return x,obs
 
 

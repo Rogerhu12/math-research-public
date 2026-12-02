@@ -17,9 +17,9 @@ jobs:
       matrix:
         task: [held-d150-45]
     env:
-      OPENBLAS_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '4'
       OMP_NUM_THREADS: '1'
-      MKL_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '4'
       TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
       HELD10_GH_TOKEN: ${{ github.token }}
     steps:
