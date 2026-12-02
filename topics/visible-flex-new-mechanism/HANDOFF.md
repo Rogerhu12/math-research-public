@@ -62,3 +62,6 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 2026-12-02 18:46:08 UTC：native46939491627/job143671326844已实际private pull18:37:36/1c28b28ffbef28bf24a5e3d35d5ea8165ae5a505；public18:37:38在首b22e045 rebase冲突退出，检查HEAD71035639a739185d69354a1c7cd743c2953a3e4c双README仍旧blob。未成功推，不替换最近成功18:25记录。新版native只自动合并已逐字核定为两个自动pull字段的冲突；两侧实质文字改变则输出三个版本供root具体合并，绝不盲选ours/theirs。旧失败收据art15639808028/1084B ZIPdee218aa78dbbeea1fc599d0d2dd0d1f30dedf207044f9891b0f11cec3e95034；继续实际rebase与push。
 
 首b22e045冲突已由root直接比对base2135与upstream71035639的HANDOFF：去掉两个自动pull字段后全文相同。新版native的受限合并恰覆盖本次实际冲突，不需覆盖任何新研究文字；待真实rebase收据。
+
+
+19:15 UTC：7074f60全定理+3d6a34e标准库112bit向外取整源已根全文核过；首次run-inverse-normal-tube仅检actual2336原腰及2336/2326新h=.005固定初g。帽上首/三/五不变，全径/全跨帽法管仍各自真实验证；通过也仅初态及条件终腰比，不是运动。未重2436。

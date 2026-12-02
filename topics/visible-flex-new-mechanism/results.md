@@ -207,3 +207,8 @@
 ## 2026-12-02：解析全皮与精确真正 Frenet 带的闭面接入
 
 [完整证明](results/an-entropic-analytic-skin-with-an-exact-genuine-ribbon-replacement.md)给出统一熵正则的全空间解析函数、Hessian算子范数≤2、改正有限权重的整层区间精确梯度最小值，以及全零面的reach下界。真正横柱内用显式截止项保持处处正的法向导数，把保护内带精确接入C²闭环面，并用凸包给出全接入过程的直径上界。假设均可由已锁定有限档和待返local-return检验；没有把肩部reach或共同Killing度量当成定理后果。最终源 [torsion_helix_entropic_true_ribbon_graft.py](scripts/torsion_helix_entropic_true_ribbon_graft.py)（agent blob ce8a7fe7eeef15b3dbe0a1af3d6a3b8298a15248）已双审，尚未科学运行。
+
+
+## 2026-12-02：逆材料的全初面法管与独立缩腰变量
+
+[完整证明](results/R938-a-dyadic-certificate-for-the-full-normal-tube-of-signed-inverse-materials.md)用两列真实ODE的Wronskian精确给出物理高度，证明112bit有向多项式传播、全子午线直径和两主曲率检验的正确性，并给出包括对侧帽的带符号法管单射证明。缩短平面腰改变固定初g的D，而不改变同一帽的首/三/五阶兼容性；两独立包络的交点只提议新D阈值。最终源3d6a34e与首次配置run-inverse-normal-tube-20261202只接actual2436返回中2336、2326的已存参数，未重扫。未运行前没有数值pass；即使pass，有限同g宏族和全时reach仍必须独立完成。

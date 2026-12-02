@@ -96,3 +96,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 解析全皮/精确真带接入后的实际义务
 
 完整 [entropy/graft证明](results/an-entropic-analytic-skin-with-an-exact-genuine-ribbon-replacement.md)与 ce8a7fe7 最终源已经核完：先核真正corrected weighted triangulation，若旧tet失败才生成并整数验证一个新候选；再算同一权重0≤S≤7τ的精确梯度极小值及全零面的reach。待首次真柱local-return实际返回后才绑定其hash配置，不能造空文件或借旧局部图。接入的闭C²面在内带精确等于P，整径和原O3标记扰动的宽度扣除受控；**接入后全reach、共同g全时残差、独立整像变化仍开**，需要真肩曲率及远法向接触证，不能将接入前entropy reach转借。
+
+
+### 2026-12-02 缩腰和逆材料全初态严证的实际门
+
+[全法管正确性证明](results/R938-a-dyadic-certificate-for-the-full-normal-tube-of-signed-inverse-materials.md)已经完整核过。run-inverse-normal-tube-20261202首次只接04dc0889实际summary：原2336、h=.005的2336/2326。3d6a34e源必须真的逐区间返回passed，不能把oldD/minY采样提议算成证。缩腰只对镜面对称平面腰的帽兼容性无影响；非平面扭转宽度转移不在该命题内。未来signed仅接真实冻结控，改初g后各自重验几何，保留所有失败边界与费用；尚无有限时间族、全时厚度或全O3宏终点。
