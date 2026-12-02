@@ -53,9 +53,14 @@ jobs:
           echo "public_pull=$head root_rules=$root_rules topic_rules=$topic_rules utc=$(date -u +%FT%TZ)"
           test "$root_rules" = 7995ed481ede27c17bd5bc67b80604612403a328
           test "$topic_rules" = 0fcd0958b4c11d310601a8add083087d6c038b90
-          for ref in "$old" "$lib" "$GITHUB_SHA"; do
+          base=4ceb0a5d2070bc7b3352780d797f506f4acaae02
+          for ref in "$old" "$lib" "$base" "$GITHUB_SHA"; do
             git -C "$repo" fetch --filter=blob:none --depth=1 --no-tags origin "$ref"
           done
+          torus="$top/Astra-visible-flex-fdae9923-20261202/resonant-torus"
+          git -C "$repo" checkout --detach "$base"
+          git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
+          cp -a "$repo/$torus" "$work/torus"
           for file in domain.py march.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
@@ -99,6 +104,7 @@ jobs:
                     ("Haswell-no512","Haswell",avx512,{"avx2","fma"}),
                     ("Sandy-no-avx2","Sandybridge",avx512+["AVX2","FMA3"],{"avx"}),
                     ("Prescott-baseline","Prescott",list(features-baseline),set())]
+          profiles += [("native-glibc-no-fma","",[],set()),("native-glibc-no-avx2","",[],set()),("Haswell-glibc-no-avx2","Haswell",[],{"avx2","fma"})]
           for label,kernel,off,need in profiles:
               if not need<=flags:
                   print(json.dumps(dict(profile=label,skipped="host lacks required instructions")),flush=True)
@@ -107,6 +113,14 @@ jobs:
               if kernel:env["OPENBLAS_CORETYPE"]=kernel
               disabled=sorted((set(off)&features)-baseline)
               if disabled:env["NPY_DISABLE_CPU_FEATURES"]=",".join(disabled)
+              if "glibc-no" in label:
+                  env["GLIBC_TUNABLES"]="glibc.cpu.hwcaps="+("-FMA" if label.endswith("no-fma") else "-AVX2,-FMA,-AVX")
+              code="import finite_twojet as f,hashlib; print(hashlib.sha256(f.splines(256).c.astype('<f8').tobytes()).hexdigest())"
+              tiny=subprocess.run([sys.executable,"-c",code],cwd=work/"torus",env=env,capture_output=True,text=True)
+              digest=tiny.stdout.strip().splitlines()[-1] if tiny.returncode==0 else None
+              print(json.dumps(dict(profile=label,torus_sha=digest,torus_bf907=digest=="bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411",torus_error=tiny.stderr[-250:] if tiny.returncode else None)),flush=True)
+              if not avx512 and "glibc" not in label and label not in ("native","Haswell"):
+                  continue  # Other AVX2-profile three-step outcomes were published by run 46896537751.
               here=work/("runtime-"+label);here.mkdir()
               stage=[("3f95_short_waist_outer_rotating_solve.py","--spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out a".split()),
                      ("3f95_short_waist_outer_rotating_solve.py","--spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm a/field.npz --out b".split()),
