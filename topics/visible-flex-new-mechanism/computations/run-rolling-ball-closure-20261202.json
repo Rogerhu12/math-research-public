@@ -1,0 +1,15 @@
+{
+  "identity": "Necessary complete-carrier rolling-ball conditions on two actual returned ribbons",
+  "source_commit": "025b0524c037434f39becf552701a2defc804c08",
+  "source_git_blob": "c97c204baaa6661c6de15919bfc8b6c2b10efa1a",
+  "dependency_sha256": "bab24397b4c3a4b752733aa987a7b6f4ccac26224c14ee9d016a2d1e3cbdabee",
+  "argv": [
+    "--quadrature",
+    "8192",
+    "--longitudinal",
+    "512",
+    "--layers",
+    "5"
+  ],
+  "scope": "Exact pair inequalities, floating evaluated actual prescribed points and normals. Both orientations checked; witness ratio is not a bound for optimal material displacement."
+}

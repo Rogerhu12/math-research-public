@@ -4,6 +4,11 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（已证明；精确分支仍开）**：[全局Cayley旋转作用与七阶功的八次读数](results/R935-the-global-Cayley-rotation-action-and-the-eighth-degree-reading-of-seventh-work.md)。固定g闭合等价于一阶二次旋转方程；参考逆损2+ε，不能自动近态求逆。真六jet的O7由W1..4的作用t⁸项严格给出，驻式免W4二阶导；下一全阶障碍可实际计算。
+
+- **2026-12-02 / R938（已证明，真实输入与双端数据）**：[厚初闭球、精确可动极盘及真实到达边界](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)。新初D<2.29、reach≥.235，整个真实fan无焦，标签/到达时刻/斜入射完全确定；极盘同g非全等，双端匹配可推出C²拼接。全非圆帽及全时厚仍待解。
+
+
 - **2026-12-02 / 实际数算，未完成**：[新物理初g的同域环带与两个真全环面](notes/2026-12-02-actual-anisotropic-ring-and-first-full-torus-returns.md)。新g15例同r=.16全达，最高级端点Gram≤1.182e−7；仍缺闭帽。真torus两号虽周期闭合却近退化、自交，完整误差不合；接真实系数继续。
 
 - **2026-12-02 / R935（已证明，有明确秩条件）**：[保持有限条件的全高角谱隙](results/R935-high-angular-spectral-gaps-preserving-finitely-many-meridian-conditions.md)。可选单个任意邻近解析g，保3/13双核且两奇偶最终全部谱隙≥log(2+m)^−2；第五功作为第三条件需另验秩。仅参考态，不替代近态逆或全阶赤道闭合。
