@@ -27,7 +27,7 @@ root已官读native46982326058/job143826774841：两次pull返回0，22:43:11真
 ## 单静态近stadium新方向
 
 [真实厚腰载体/五标与单时完整方程](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md)bff60已root核：真实smoothed curvature非截尾，minκ=1e−4两圆弧长>2，实体D<3.05、reach≥.34、quarter-label位移>1.0009。小五标给真实δE和全时几何余量；ring相对Gram>.0135，明确未过共g。
-新独立p=cosθ、三段v=θ′与真单位球尾已固定定义，K从O(t^6)起、含负区、|K|<2.44、所有腰弦1-Lip必要条件过。只求一个非轴闭嵌入且g有圆周作用，再移相/标记；不要求从旋转参考走一条有限幅支。exact/cap完整消去所有Codazzi与真实polar正则后只解全Gauss。170f初源正在修真实位置法向诊断，未run，不能以规定二型的N冒实际非flat XYZ法向；不截掉真实常κplateau。
+新独立p=cosθ、三段v=θ′与真单位球尾已固定定义，K从O(t^6)起、含负区、|K|<2.44、所有腰弦1-Lip必要条件过。只求一个非轴闭嵌入且g有圆周作用，再移相/标记；不要求从旋转参考走一条有限幅支。exact/cap完整消去所有Codazzi与真实polar正则后只解全Gauss。[首有限角空间硬障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)d2cd根独核：真实双常κ而m,n有限三角多项式时任何正K都不能精确Gauss；k≤32、规定|II|≤4则球缝uniform Gauss误差>.23。旧c890和首cfg/wf未发表未run。567d新全nonFourier三型/π逆列正独审，真正移开该限制；真XYZ法向已修，不借规定二型。
 
 ## R938其它真实输入
 
