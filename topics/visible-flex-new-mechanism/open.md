@@ -24,7 +24,7 @@
 
 共同Gauss有理chart、全时共Γ列条件、退化零coercive恢复和真实GL3位场已有完整证明，不能把有限Galerkin能量当精确metricity。a7e590/ffdad7/2f34a6应从实际A保同次G/Γ/P/D/C0num/DPb，a0e1六真实有限改变量保近域成本。[真LC定理](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)精确令metricity零，但必须算该g自己的Gaussian curvature和全部Codazzi。J4/J8恢复只是候选设计，后续选一个G后固定；每层换G不是同g收敛。
 
-原M,dM节点及独立插值w_x/w_phi不定义一张全局函数。新pole/whole-atlas方案正在根核：真正有限初值环、共享C² not-a-knot、原value quintic、明示core/collar、ζ=n与M=0的极邻域需一次冻结。全空间×全时间、polar与接缝未覆盖时flag必须false。即使f/m/M预算通过，真实Y0的D、全部嵌入/reach、δmat及δE仍独立核。
+原M,dM节点及独立插值w_x/w_phi不定义一张全局函数。[全局冻结／全图LC证明](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)及a7e827/1667d64已root核，纯算子未跑。702213只增原runner同base U/ref/seed的snapshot，不另PDE；实际非空输入后才配置python-flint依赖及下一次科学运行。真正有限初值环、共享C² not-a-knot、原value quintic、明示core/collar、ζ=n与M=0的极邻域一次冻结，包括G与载荷。先两极真三jet可否决所选充分预算，不能排几何存在；通过两点仍需全空间×全时间和全部接缝。保存失败或cover未完成flag保持false。即使f/m/M预算通过，真实Y0的D、全部嵌入/reach、δmat及δE仍独立核。
 
 ## D. 真带与闭torus的实际缺口
 
