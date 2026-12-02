@@ -85,3 +85,5 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [真实第五极障碍在首/三阶相容锥口支上是有限次数多项式条件；I5=N5/(d^4 H4^3 H6)、逐口deg≤26，c6残数仿射，球尾规则多项式递推无近极数值积分。完整高频/均值仍另核。](results/R938-a-polynomial-fifth-polar-obstruction-on-the-first-and-cubic-conical-port-locus.md) 第五规范锥口规约已根审：H2=N3=0时I5=N5/(d^4 H4^3 H6)，逐锥长deg N5≤26；H8/H10不在该必要标量分母。真候选仍核所有高频/均值/厚度，分母翻号不是第五零。
 
 [R935新affine实际首发停在certified double-meridian archive身份校验，完整solve未进入。先修明确来源配置，不能绕过核签或把wrapper success当解；纯有理图/共同g接口继续等actual场。](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)
+
+[新的actual inverse档保留2436输入和两个真实数值cubic crossing，不重扫。后继用保持首场的signed局域函数控，改善真实三/五阶与几何；采样κD和条件终腰比不等于全reach或有限位移。](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)

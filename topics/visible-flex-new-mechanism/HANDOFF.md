@@ -54,3 +54,5 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 本批顺序暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface仍接native；不得冒称源已main。branch级concurrency保持同branch串行，所有真push仍NFF立pull/retry。cap接新inverse/三口/全三形；exact优先修实际affine输入并交叉审entropy；constructive接真图/精确领/graft/Killing；root接edge严格方向、审稿、官返和提交。每结论立推，直到全部README完成，旧R520/H118/H116/H101/Cubic/R940仍按open归档继续。
 
 [R935首发输入失败的完整收据](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)已记源、精确调用链、两层费用和官方artifact，未产生任何新A或状态。
+
+[逆函数2436行、独立加密及两个新三阶零的完整短记录](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)给下一轮精确浮参数及全官档地址。
