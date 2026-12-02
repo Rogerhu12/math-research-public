@@ -12,7 +12,8 @@ COLUMNS = ("branch", "alpha_deg", "C_mm", "U_J", "Um_J", "Ub_J", "torque_Nmm", "
            "active_zero", "critical_positive", "critical_negative", "critical_near_zero",
            "full_inertia_checked", "stable_computed_tangent", "native_stationarity_pass", "frame_proper",
            "rigid_orbit_rank", "accepted_step", "turnaround_alias", "state_sha256_i", "parent_state_sha256_i",
-           "readback_polish_state_hash_match", "source_commit_i", "entry_written_by_run_id", "state_source_run_id",
+           "readback_polish_state_hash_match", "state_source_commit_i", "entry_written_by_run_id", "state_source_run_id",
+           "entry_source_commit_i", "readback_source_commit_i", "readback_source_run_id", "readback_kind",
            "integration_sha256_i", "hessian_integration_sha256_i", "peak_grid_sha256_i", "configured_peak_sha256_i",
            "peak_search_performed")
 
@@ -97,6 +98,7 @@ def summarize(out, case, level, run_id, label, mode):
 
     values = []
     previous_state = previous_entry = previous_leg = None
+    prior_readback = (None, None)
     state_origins = {}
     integration_axes, searched_peak_axes, configured_peak_axes = {}, {}, {}
     for step in steps:
@@ -136,14 +138,40 @@ def summarize(out, case, level, run_id, label, mode):
         if match is False:
             raise ValueError("Serial state, readback and tangent refer to different coefficient hashes")
         written = r.get("entry_written_by_run_id")
-        source = r.get("native_state_source_commit")
-        origin = written
-        if r.get("predictor_kind") == "external_already_verified_native_equilibrium":
-            origin = (doc.get("anchor") or {}).get("source_run")
+        entry_source = recipe.get("numerical_source_commit")
+        source, origin = r.get("native_state_source_commit"), written
+        rb_source, rb_run = source, written
+        kind = r.get("predictor_kind")
         if r.get("turnaround_alias"):
             source, origin = state_origins.get(state, (None, None))
+            rb_source, rb_run = prior_readback
+            readback_kind = "unchanged_at_turnaround"
+        elif kind == "same_native_strict_zero_state":
+            cert = (r.get("step_selection") or {}).get("strict_zero_alias") or {}
+            if (not state or state != parent or cert.get("state_sha256") != state or
+                    rb.get("strict_zero_control_recomputed") is not True or rb.get("active_zero") is not True):
+                raise ValueError("Strict zero-amplitude alias does not identify its predecessor coefficients")
+            source, origin = state_origins.get(state, (None, None))
+            rb_source, rb_run = entry_source, written
+            readback_kind = "strict_zero_angle_reactions_recomputed_on_predecessor_coefficients"
+        elif kind == "external_already_verified_native_equilibrium":
+            # The runner overwrites the anchor row's writer ID on import. The donor
+            # receipt's first_run_id is not necessarily the field's actual producer.
+            anchor = doc.get("anchor") or {}
+            if not state or anchor.get("state_sha256") != state or parent != state:
+                raise ValueError("External anchor and accepted coefficients differ")
+            source, origin = r.get("coefficient_source_commit"), r.get("coefficient_source_run_id")
+            if r.get("external_anchor_peak_readback") is True:
+                rb_source, rb_run = entry_source, written
+                readback_kind = "external_anchor_with_new_native_peak_readback"
+            else:
+                rb_source, rb_run = None, None
+                readback_kind = "upstream_external_anchor_receipt"
+        else:
+            readback_kind = "fresh_native_state_readback"
         if state:
             state_origins[state] = (source, origin)
+        prior_readback = (rb_source, rb_run)
         values.append((leg, r.get("alpha_deg"), rb.get("control_C_mm"), rb.get("U_J"), rb.get("Um_J"),
                        rb.get("Ub_J"), rb.get("torque_Nmm"), rb.get("radial_force_N"),
                        rb.get("orientation_dual_residual"), rb.get("orientation_kkt_dual_residual"),
@@ -151,7 +179,8 @@ def summarize(out, case, level, run_id, label, mode):
                        inertia.get("negative"), inertia.get("near_zero"), inertia.get("full_inertia_checked"),
                        audit.get("stable_computed_tangent"), audit.get("native_stationarity_pass"),
                        r.get("frame_proper"), r.get("rigid_orbit_rank"), r["accepted_step"], r.get("turnaround_alias"),
-                       state, parent, match, source, written, origin, rb.get("native_quadrature_identity"),
+                       state, parent, match, source, written, origin, entry_source, rb_source, rb_run, readback_kind,
+                       rb.get("native_quadrature_identity"),
                        audit.get("hessian_quadrature_identity"), rb.get("native_peak_grid_identity"),
                        plan.get("peak_rule_sha256"), rb.get("native_peak_search_performed")))
         previous_state, previous_leg = state, leg
@@ -165,11 +194,12 @@ def summarize(out, case, level, run_id, label, mode):
                 frame=(doc.get("mesh") or {}).get("frame"), family_order=(doc.get("mesh") or {}).get("family_order"),
                 angle_step_deg=doc.get("angle_step_deg"), minimum_refined_step_deg=doc.get("minimum_refined_step_deg"),
                 requested_direction=doc.get("requested_direction"), source_status=journal["status"],
+                trajectory_anchor=doc.get("anchor"),
                 accepted_steps=len(values), final_journal_entry_sha256=previous_entry,
                 integration_axis_sha256_by_identity=integration_axes, searched_peak_axis_sha256_by_identity=searched_peak_axes,
                 configured_peak_axis_sha256_by_identity=configured_peak_axes,
                 protocol="native_predecessor", field_arrays_read=False,
-                interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Configured peak identity describes the planned grid; peak_grid is populated only for observed searches. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
+                interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Configured peak identity describes the planned grid; peak_grid is populated only for observed searches. Coefficient producers are inherited across strict-zero and turnaround aliases. External anchor receipt provenance is retained when its coefficient producer is unavailable. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
     result = compact(head, values)
     target = out / "serial_native_accepted_small.json"
     raw = encode(result)
