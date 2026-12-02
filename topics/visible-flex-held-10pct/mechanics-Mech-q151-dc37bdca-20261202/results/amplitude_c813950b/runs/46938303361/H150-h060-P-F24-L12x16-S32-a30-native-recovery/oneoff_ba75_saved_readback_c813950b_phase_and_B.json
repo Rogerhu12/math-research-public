@@ -1,0 +1,130 @@
+{
+  "reader_result_sha256": "02be4904c4ac118f69da1e2a132a1479c7a7cb76eb20ff3fc17dd6b414fb4428",
+  "source_commit": "ba75cd5651227ff8dc56f1089092c85d5b457148",
+  "host_run_id": "46938303361",
+  "source_state_directory": "q151-recover/first/states",
+  "result": {
+    "source_commit": "ba75cd5651227ff8dc56f1089092c85d5b457148",
+    "run_id": "46938303361",
+    "source_receipt": "first_native.json",
+    "source_receipt_sha256": "f45c3828621e1a494199c69b900b91010a219b87ec0439fb12e062bf8c843065",
+    "source_run": "46938303361",
+    "production_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
+    "production_script_sha256": {
+      "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+      "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+      "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+      "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "scripts/amplitude_native_polish.py": "6c89eb9c418a73b9b4b521cdf35527ccc2fa3a65d8938a58a1edb64e12783a2b",
+      "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+      "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "scripts/resume_amplitude_native_c813950b.py": "e55d5f1b4f4f904baddadb1bf4012a3c592178eb6d82aacbae120b5ecdc1e506"
+    },
+    "parameter_sha256": {
+      "amplitude_local_c813950b.json": "fe2bf9ea0e1807b54da981f39a65f6ad9329cbd25c3d010f930ed80b42c162e9"
+    },
+    "input_sha256": {
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "reader_script_sha256": {
+      "amplitude_phase_distance_c813950b.py": "1b00dc6798555966a4aa1821739843ffebbe4e66e9ac535750bf34d911f4d243",
+      "amplitude_saved_field_c813950b.py": "59263a497bd043a45cee1f98744324dd28d34619eda5c072ed4c373c00261d36",
+      "amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6"
+    },
+    "mesh": {
+      "name": "P-F24-L12x16-S32",
+      "order": 1,
+      "n_meridian": 12,
+      "n_angular": 16,
+      "quad": 4,
+      "source_stride": 32,
+      "family_order": 24,
+      "frame": "polar_caps",
+      "gauge_n_angle": 1024,
+      "control_n_angle": 1024
+    },
+    "size": "H150",
+    "h_mm": 0.6,
+    "branch": "fixed",
+    "direction": "from_A",
+    "native_quadrature": {
+      "rule": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512,
+        "radial_order": 4,
+        "peak_angular_rule": "uniform"
+      },
+      "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "positive_axis_sha256": {
+        "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+        "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+        "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+        "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+        "cap_q": "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+        "cap_wq": "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88"
+      },
+      "peak_rule_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+      "peak_axis_sha256": {
+        "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+        "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+        "cap_q": "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+      },
+      "positive_angles": 256,
+      "peak_angles": 512,
+      "radial_points": {
+        "shoulder": 3500,
+        "cap": 332
+      },
+      "cap_lower_radius_model": 1e-09,
+      "hash_encoding": "contiguous little-endian float64 axes"
+    },
+    "nominal_size_mm": 150.0,
+    "nominal_size_axis": "height",
+    "reference": "Analytic full q151 phase at the recorded alpha (original markers); exact revolution B evaluated separately.",
+    "measure": "Natural A area; proper rigid Kabsch fit only, with the same material coordinates on both references.",
+    "records": [
+      {
+        "F_alpha_registered_rms_mm": 3.6788466453417423,
+        "F_alpha_rms_roundoff_scale_mm": 2.714779336284764e-05,
+        "F_alpha_unregistered_rms_mm": 3.6788466464555643,
+        "F_alpha_alignment_rotation_det": 1.0,
+        "F_alpha_registration_area_A_mm2": 85842.52356074257,
+        "B_registered_rms_mm": 0.006888115940100788,
+        "B_rms_roundoff_scale_mm": 5.083037321263391e-08,
+        "B_unregistered_rms_mm": 0.006888115940100468,
+        "B_alignment_rotation_det": 1.0000000000000004,
+        "B_registration_area_A_mm2": 85842.52356074257,
+        "B_registered_rms_over_nominal_size": 4.592077293400525e-05,
+        "F_alpha_registered_rms_over_nominal_size": 0.02452564430227828,
+        "alpha_deg": 30.0,
+        "index": 0,
+        "state": {
+          "file": "H150-h060_P-F24-L12x16-S32_a30_from_A_f0.00000000.npy",
+          "sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
+          "coefficients": 574
+        },
+        "C_mm": -8.894561866467357e-16,
+        "fraction": 0.0,
+        "phase_comparison_uses_recorded_control": true,
+        "native_readback_available": true,
+        "source_solve_converged": true,
+        "archived_B_rms_mm": 0.006888115940097961,
+        "B_replay_minus_archived_mm": 2.8275992658421956e-15
+      }
+    ]
+  }
+}

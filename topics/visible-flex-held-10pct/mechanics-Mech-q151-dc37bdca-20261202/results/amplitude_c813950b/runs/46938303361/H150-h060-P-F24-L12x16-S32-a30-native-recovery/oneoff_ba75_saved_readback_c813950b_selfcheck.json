@@ -1,0 +1,60 @@
+{
+  "reader_result_sha256": "e7d4de71f1f7d4e3388e1fa32d6082f87485ad20a9ee3013a598c04bd1c23396",
+  "source_commit": "ba75cd5651227ff8dc56f1089092c85d5b457148",
+  "host_run_id": "46938303361",
+  "source_state_directory": "q151-recover/first/states",
+  "result": {
+    "analytic_Koiter": {
+      "max_relative_error": 1.9909928287658775e-15,
+      "thicknesses": [
+        0.1,
+        0.2,
+        0.4,
+        0.6,
+        0.8
+      ]
+    },
+    "analytic_registered_distances": [
+      {
+        "alpha_deg": 0.0,
+        "F_rms_mm": 2.30139619535669e-18,
+        "B_rms_mm": 0.10770329614269002
+      },
+      {
+        "alpha_deg": 30.0,
+        "F_rms_mm": 2.5670041524099083e-16,
+        "B_rms_mm": 0.10770329614269007
+      }
+    ],
+    "exact_saved_jets": [
+      {
+        "size": "H150",
+        "unknowns": 98,
+        "chart_blocks": 4,
+        "exact_CSR_maps": 24,
+        "basis": "polar-cubic-v1/4x8/cyl-even-through-4-v1/polar-caps-v1",
+        "controls": "polar_caps/cap32/ring32"
+      },
+      {
+        "size": "D150",
+        "unknowns": 98,
+        "chart_blocks": 4,
+        "exact_CSR_maps": 24,
+        "basis": "polar-cubic-v1/4x8/cyl-even-through-4-v1/polar-caps-v1",
+        "controls": "polar_caps/cap32/ring32"
+      }
+    ],
+    "equilibria_solved": 0,
+    "scripts_sha256": {
+      "check_amplitude_saved_field_c813950b.py": "43fbe99778a6eaa91807f4e10966b2773d61c5b4882c235ed4c3069fdcace32d",
+      "amplitude_fixed_field_thickness_c813950b.py": "0b75a188e46eea88dd5843bf57b03b1bfb65e828d4fa31a0205d1efe588fc0f7",
+      "amplitude_saved_field_c813950b.py": "59263a497bd043a45cee1f98744324dd28d34619eda5c072ed4c373c00261d36",
+      "amplitude_phase_distance_c813950b.py": "1b00dc6798555966a4aa1821739843ffebbe4e66e9ac535750bf34d911f4d243",
+      "amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+    }
+  }
+}
