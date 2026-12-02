@@ -1,27 +1,21 @@
 {
   "size": "D150",
   "phaseDeg": 45,
-  "K": 144,
-  "nextK": 160,
-  "run": 46841947055,
-  "source_sha": "b3632405151d664672715b1a8c2a52b1c2796cc3",
-  "run_receipt_sha256": "6a32eb33f0d897ff5cfbf6289071cecb4881904deba5c808f64792863acd77eb",
-  "artifact": 15590678570,
-  "sha256": "3583f9159b9f0086d779728e8dc4d0b3d7a5874d680b000fd8e6eb37b4b08043",
-  "state": "D150-normalized-heldPathPositive-extra-s144-u320-k144-m26-w0.05-centralEven-fullLobe-forward-45.npz",
-  "state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
-  "summary_sha256": "03dc01102753029c796be48307e612b15ff9da1b2f0504e7b0fbe81bfcb90e7c",
+  "K": 160,
+  "nextK": 176,
+  "run": 46858032899,
+  "source_sha": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
+  "run_receipt_sha256": "8b28832a136ae61575f9bc376bf4ff96e36356e505eef888610ad5c1eb5021d2",
+  "artifact": 15596080977,
+  "sha256": "c6614b68cbb8ec1e850162e670ab40e6cd16a67c106e3ca0a17ec740641ca3a8",
+  "state": "D150-normalized-heldPathPositive-extra-s160-u352-k160-m28-w0.05-centralEven-fullLobe-forward-45.npz",
+  "state_sha256": "6d5680d98670d98a10c4a97faa30cfd99447a11b40147f55719c6c3bbc0c6973",
+  "summary_sha256": "8094e30c5fb630ca777bc5b76818a6a93d5d61e787d200eefd9b076f456afcd0",
   "g4_sha256": {
-    "D150-K128-G4.json": "ba90634911a44c5b1d4175de75c092002a0d7f946da7d4b7fc0bf965268b9e41",
-    "D150-K144-G4.json": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4"
+    "D150-K144-G4.json": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4",
+    "D150-K160-G4.json": "eef07956313b2866605689270fd202e99dd3427072b0286d72a43bed6df1d0e1"
   },
-  "published_g4": {
-    "D150-K128-G4.json": {
-      "run": 46753526125,
-      "source_sha": "86b58e4a55bc21ca3c923f31b6640744e9f0cc37",
-      "run_receipt_sha256": "e8c30c09076e11dd9ee93d4d52ba988562609b6d8a28e4c2373d41f2a1c60c11"
-    }
-  },
+  "published_g4": {},
   "hessianSeed": 15137,
   "hessianTolerance": 2e-05,
   "hessian_step_factors": [
@@ -41,10 +35,10 @@
   ],
   "levels": [
     [
-      160,
-      28,
-      160,
-      352
+      176,
+      30,
+      176,
+      384
     ]
   ],
   "criteria": {
