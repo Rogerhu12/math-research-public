@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "status": "completed",
+  "run_id": "46933018738",
+  "host_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "host_label": "fold-H150-a30-P-F24-L12x16",
+  "plot_source": "89a4b944f890942d66738a4abcf43741c8813217",
+  "request_source": "1203df5073a97d14798582108d86a3bd2e8ea201",
+  "request_sha256": "4d432e084c1142ae0eb664ee280b59f00c3218f3294d3a984eb9795bb691f516",
+  "launcher_sha256": "dbc36b5f54a956048bda123d470df1943b170204ce4929a41cc4f198c8cef723",
+  "field_arrays_read": 0,
+  "new_equilibrium_solves": 0,
+  "exit_code": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "published_files": {
+    "curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png": {
+      "bytes": 199600,
+      "sha256": "754027fa09d6a6426d2486a629b0cb606745bb292d5684cb0973571710183ad4"
+    },
+    "curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv": {
+      "bytes": 24057,
+      "sha256": "397f0ec0f30a2f9d6238f545afef0ee3bb4d7214183857a660f9d12f38996a14"
+    },
+    "curve_snapshot_2150_c813950b_figure_sources.json": {
+      "bytes": 21764,
+      "sha256": "bf80f51a0b1bb47d0c27996ad6c30cab96f33f1d253536762b3010b98b5e8919"
+    },
+    "curve_snapshot_2150_c813950b_fixed_profile_points.csv": {
+      "bytes": 55468,
+      "sha256": "9acd6cefe1f857be5aa19bb04331d233885009c98f8039c83fc3addd0d756e2e"
+    },
+    "curve_snapshot_2150_c813950b_native_orientation_response.png": {
+      "bytes": 91771,
+      "sha256": "1319fa8123a7796e5132ad196e76096d45d914f936d85a3452deb76d374dfa0b"
+    },
+    "curve_snapshot_2150_c813950b_serial_angle_points.csv": {
+      "bytes": 8377,
+      "sha256": "ffba667cd20d44b291c5444059b1cc48ab0bc713e8f27ac660444bc93cdf1e2a"
+    }
+  },
+  "fixed_rows": 104,
+  "serial_rows": 8,
+  "elapsed_s": 1.8629327610015025,
+  "at_utc": "2026-12-02T22:04:38.074775+00:00"
+}

@@ -3,7 +3,7 @@
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a30-P-F24-L12x16",
   "stage": "progress",
-  "at_utc": "2026-12-02T22:01:17.241725+00:00",
+  "at_utc": "2026-12-02T22:04:38.089941+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
@@ -13,13 +13,20 @@
     "continuation_selfcheck_84454_c813950b.json": "48b4e81a8f69808a7e2b089a2d39e996840484e154aba79902847507900b0554",
     "continuation_selfcheck_e3fc921c_controller_c813950b.json": "cde234f0f9043d7ce62ac4240a006b08bd4de0b476b8a13770f0f340a4d01816",
     "continuation_selfcheck_f9284049_c813950b.json": "43becd4f8440b9dd76fc040c821a8dd1509412bacf8c763a2ff7042ac59aa1d1",
-    "progress.json": "ac52a3d4942a672c596893d612de62eb2b20a382cc64339175a0924b2b7fea8c",
+    "curve_snapshot_2150_c813950b_figure_sources.json": "bf80f51a0b1bb47d0c27996ad6c30cab96f33f1d253536762b3010b98b5e8919",
+    "curve_snapshot_2150_c813950b_fixed_profile_points.csv": "9acd6cefe1f857be5aa19bb04331d233885009c98f8039c83fc3addd0d756e2e",
+    "curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv": "397f0ec0f30a2f9d6238f545afef0ee3bb4d7214183857a660f9d12f38996a14",
+    "curve_snapshot_2150_c813950b_manifest.json": "c46605991f759263843fd56de60f4dc2806a994b0b8dd8c8c72fde7ccf997a3b",
+    "curve_snapshot_2150_c813950b_serial_angle_points.csv": "ffba667cd20d44b291c5444059b1cc48ab0bc713e8f27ac660444bc93cdf1e2a",
+    "progress.json": "bb5b5e56ec3b60e6c14c8ce4bdaf092067c9f7e75b6d55329214e788318d7df2",
     "sections.json": "ab2768588f566f41da51e0cbd877b49488e988971f7c6583d8e0872f1b271bb1",
     "seed_from_A.json": "c4db98694d4767c6a2343c95533dfb85bd4740864114da8f5e3e9872b653cb82",
     "software_selfcheck_acc8_c813950b.json": "9364d4d418ab224cbda231b654f9903ebec2187ac09be8ce9601ff62204badea",
     "states/seed_0.npy": "b85b56336d67bc56fe247d153461ad62cfcd94410e13127020d9202608dd82f1",
     "states/seed_1.npy": "45710a17ff2e5323fc7eea6b95e45945d2392f1c34066c674e9ba7ea398bce98",
-    "states/seed_2.npy": "f6f43596ff3b71c31a8bf7e1b9cc6b0ffaaed9cfec762e8c74c919fde565333b"
+    "states/seed_2.npy": "f6f43596ff3b71c31a8bf7e1b9cc6b0ffaaed9cfec762e8c74c919fde565333b",
+    "curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png": "754027fa09d6a6426d2486a629b0cb606745bb292d5684cb0973571710183ad4",
+    "curve_snapshot_2150_c813950b_native_orientation_response.png": "1319fa8123a7796e5132ad196e76096d45d914f936d85a3452deb76d374dfa0b"
   },
   "copied_small_files": [
     "continuation_selfcheck_093b3bdc_c813950b.json",
@@ -28,14 +35,27 @@
     "continuation_selfcheck_84454_c813950b.json",
     "continuation_selfcheck_e3fc921c_controller_c813950b.json",
     "continuation_selfcheck_f9284049_c813950b.json",
+    "curve_snapshot_2150_c813950b_figure_sources.json",
+    "curve_snapshot_2150_c813950b_fixed_profile_points.csv",
+    "curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv",
+    "curve_snapshot_2150_c813950b_manifest.json",
+    "curve_snapshot_2150_c813950b_serial_angle_points.csv",
     "progress.json",
     "sections.json",
     "seed_from_A.json",
-    "software_selfcheck_acc8_c813950b.json"
+    "software_selfcheck_acc8_c813950b.json",
+    "curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png",
+    "curve_snapshot_2150_c813950b_native_orientation_response.png"
   ],
   "coefficient_log_backup": {
     "status": "verified_incremental_backup_completed",
     "new_unique_fields": 0,
     "tested_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a"
+  },
+  "curve_snapshot_publication": {
+    "status": "verified_packet_staged_for_git",
+    "png_count": 2,
+    "plot_source": "89a4b944f890942d66738a4abcf43741c8813217",
+    "manifest_sha256": "c46605991f759263843fd56de60f4dc2806a994b0b8dd8c8c72fde7ccf997a3b"
   }
 }
