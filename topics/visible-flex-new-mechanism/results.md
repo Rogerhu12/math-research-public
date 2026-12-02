@@ -200,3 +200,5 @@
 - **2026-12-02 / 实际共同仿射入口在archive身份门退出，levels=[]，尚无新A/联络/XYZ；保留身份门修真正来源错误。** [完整实际记录及费用](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)。
 
 - **2026-12-02 / 2436新函数材料实返：唯一采样厚且条件宏>.3的2336仍有正三阶1536.66279；两个新三阶零的宏比/厚度组合均未过。** [完整实际记录及费用](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)。
+
+- **2026-12-02 / 实际8盒edge/aux诊断：16分支及两个局部极值floating active，最小所见目标gap+.00459305585；不是薄反例，也非全域reach证。** [完整实际记录及费用](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)。

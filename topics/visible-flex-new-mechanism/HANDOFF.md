@@ -56,3 +56,5 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 [R935首发输入失败的完整收据](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)已记源、精确调用链、两层费用和官方artifact，未产生任何新A或状态。
 
 [逆函数2436行、独立加密及两个新三阶零的完整短记录](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)给下一轮精确浮参数及全官档地址。
+
+[连续frontier的8盒实际edge/aux接触读数](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)已保目标、两极值/原标签、源/费用和scope；全域reach仍开。

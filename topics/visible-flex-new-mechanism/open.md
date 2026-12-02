@@ -87,3 +87,5 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [R935新affine实际首发停在certified double-meridian archive身份校验，完整solve未进入。先修明确来源配置，不能绕过核签或把wrapper success当解；纯有理图/共同g接口继续等actual场。](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)
 
 [新的actual inverse档保留2436输入和两个真实数值cubic crossing，不重扫。后继用保持首场的signed局域函数控，改善真实三/五阶与几何；采样κD和条件终腰比不等于全reach或有限位移。](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)
+
+[新actual edge/aux指出上边与aux9有真实浮点共同活跃接触，但目标gap仍正。下一严格步骤需真实连续活跃集合及有向局域界，不可把样条诊断当exact证明或盲重全cover。](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)
