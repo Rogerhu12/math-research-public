@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/visible-flex-fdae-monotone-input.yml'
-      - 'topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_closed.py'
+      - 'topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_*.py'
 permissions:
   contents: read
 jobs:
@@ -53,3 +53,11 @@ jobs:
           python -m py_compile "$input"
           python "$input" --ny 384 --nu 72 --refnu 72
           python "$input" --ny 768 --nu 144 --refnu 768
+      - name: Integrate the same nonlinear inner Cauchy problem on two grids
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_collar.py"
+          sha256sum "$input"
+          python "$input" --angular 256 --steps 4096 --end 0.484375
+          python "$input" --angular 512 --steps 8192 --end 0.484375
