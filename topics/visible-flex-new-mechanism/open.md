@@ -142,40 +142,16 @@ B0法相位、B1八场、H91/H92八次真返、H94首源及初次全时间Gram�
 
 - [Cubic真材变时间分母](scripts/r938_real_material_time_poles_on_the_entire_previous_cubic_sphere.py)：精确接官15549458641真1全q，分母(1+((s−focus)/width)²)(1+(s+x(p))²)真实进入位置及六jet，离开旧有限poly+单横伸张类。两网/双积分/native两端/全参数有限材料包共同检查，实际返回待收。
 
+此前全文已逐字保留于[本次open归档](notes/2026-12-02-open-before-thick-rational-and-short-corridor-readings.md)；归档不关闭任何任务。以下按真实最新输入推进。
+
 ## 2026-12-02 当前续作
 
-[最新真实返回](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)接原末态，不复跑已登记扫描。R935的LD实际场把线性残差降至~1e−15，但固定O5/O7仍非零，三阶极尾未补；正在修真实polar尾，并沿同一主振幅分支保持四谱条件求Schur七阶条件。有限阶功/jet不能替代完整赤道函数闭合、全阶解或宏幅。
+[三组真实返回](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)均未完成，全部原费用/失败范围保留。R935改接真正厚H106有理中点，测试[有限jet共同分母的精确闭合判据](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)，14规范参数首次拟合后冻结，真实5/6闭合不能由点测或标量功代替。H120实际环谱须跟踪中心13态而非原固定index；原6次失败仍保留，尚无新谱根。
 
-R938已有新完整初球D<2.29、reach≥.235和真实极盘边界；双端试验存真实X/V/A，但原参考s0自身也数值失配，不能把射击早停当存在排除。继续真旋转材料、长锥解析转移、实际远缝弦压缩和全帽共同g；两端没有空间重叠前不称闭合。
+R938短宽初g及螺旋盘本身厚，固定170桥终Gram.7587/κ39.58未合。正K Cauchy连初态也随加密放大，不当非存在证。读原3个NPZ锥场作弱Codazzi和短环位移必要检验，转向真正共K二维边值与边界兼容；全g、闭合、全时reach和宏幅都仍需验证。
 
-常挠率core带内材/厚余量真实，Codazzi迫使横向torus闭合。首两全torus自交；受约束跑道的实际76后态虽网格无交，g=.9464、κ31.29仍不合，需更厚全轮廓或新core。真实像变化还需完整机制；S1纯滑移本身δE=0。R520精确厚小flex仍未达.3D。H101/H120/Cubic及所有旧问题保原条件与费用继续有效。
+BM新84次已经完成，8带双门并非闭载体。按负滚球窗选择rank4作完整横截面，其必要D窗[1.84670,2.08878]、实际材料下读.62663；rank7/1作另两个明确初输入，必要小后态/实际权重已经保存，不复扫。四标记只在真宏厚闭载体完成后保证独立δE。旧76系数全Hodge误差约1.967且初reach/D约.01187，无新shape接受。
 
-## 6. 其他保留的正向子问题与排除范围
+## 其余未闭条件和执行义务
 
-R933/R934原零参考硬缝已排；其两正面积原函数、能量/DN工具可用明确新g。R931原run46326124132自然结束0接受、全J未成，原462态按记录接。R929276、R906185、R930146/R932150各保实际状态；不虚构旧已结束运行的下一项。
-
-R897共同锥环、R903四补片二阶迹、R907两材料Volterra扇区、R908四非零缝补偿均仅覆盖各自范围，未得完整宏观闭壳。R901165/R913175的失败保留后可换明确新输入；R902新右转g与静体不含未解左桥/硬盘。R873六双向前沿及 [更早open](open-through-r933-proof-and-four-receivers-20261129.md)的未解子问题沿其科学定义继续。
-
-R805/R811/R827/R850/R852/R856在可用真实坐标、材料与峰值下接续。R850265的科学正常return0但native上传失败，唯一4MB admin中的35文件不等于完整官档；缺失部分须明说，再生另计新费。R829按官方实际返回判断。自然job失败不推导数学不可能。
-
-R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R928末翼正曲率法向矛盾及R914勘误/R917/R920/R924/R900等直接引用原结果。R917有指定.12阈值的1e−6定量排除，其余定性正间隙不冒此数值。R911完整边界证明已刊；R909剩余部分按原范围补齐，已登记的可展性应用不重证。任何局部或限定类排除均未完成本题。
-
-[两色法球与整像距离](results/R935-directed-image-distance-from-the-two-signed-rolling-ball-center-sets.md)在同一实际候选、同一源点提供近/远/内/外伙伴行，直径取各真初相；全半转双序和星心法管保各自全部前提。
-
-## 7. 执行与来源
-
-全部必要新科学量在公开Actions计算并如实记费；仓库保源码、参数、run/hash、短结论和必要小状态，完整日志/证书包不入库，不上传Release。五次早期Actions外JS算术的来源披露仍有效，正式90/676是独立正式结果。原已付量不重算作为前置，缺失费用不补零。
-
-每条结论实际终端push；非快进立刻pull --rebase再push至成功。至少每小时实际部分克隆/pull；每次pull的全部重试轮检查根/题README，变化只读差异立即执行，已读提交记HANDOFF。私QUEUE保持本会话进行中。H<10KB/open<30KB/md<100KB/topic<200MB。三个子代理均gpt-6.2-astra/ultra且无下级。达到全部标准前持续完成真实数学工作。
-
-
-### 2026-12-02：调和闭流和全首项四次条件
-
-真闭torus的[单调和形式全时误差](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)已证明，实际目标转为同一闭叶上lambda恒定并同时达到物理厚/材。已存76系数/r不变真加密；改变候选初g必须作为另一形状步骤，不混作同g收敛。长直轨真136周期未有材厚同时过门，接原BM厚核心作短恒κ平台。
-
-[同支实际继续](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)后仍无Schur异号；[重复四次因子](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)只刻画有限模型全部领先兼容。实际g4后态六二阶场/全部15系数与固定加密正在读取，固定非零detuning的次领先项、全阶range、全闭g和宏厚仍开。
-
-
-### 2026-12-02：宽弯新g与执行恢复
-
-[新返回](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)：原帽真实初参考已复原，变形κ/Gram仍失败；换Rf.85/L.105/B.001初g配真螺旋极盘，170共享控制待全帽实返。极场Gram已改善而K4/O5/O7仍开。g4完整quartic无重复因子且初厚失败。Hodge半开区间错误修复，不把失败回执当数值结论；BM恒κ短相移仍须真实全闭载体。
+R520虽有任意接近.5厚比的精确小flex，宏材.3D仍未得。H101/H120/Cubic、R940B/C及所有旧R938输入继续按[本次归档](notes/2026-12-02-open-before-thick-rational-and-short-corridor-readings.md)、其中原notes/results和更早open里的精确条件推进；不得把局部/子类排除当原题完成，不重做已登记结论。末尾原执行条款逐字保留在归档：实际每次pull查双README、至少每小时同步、NFF pull --rebase再推至成功、每结论push、私QUEUE本会话进行中、公开Actions数算如实计费、源码/参数/run/hash/必要小状态之外不存大包/日志。HANDOFF<10KB、open<30KB、md<100KB/topic<200MB。达到全部完成标准前不断接续。

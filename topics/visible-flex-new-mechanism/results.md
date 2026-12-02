@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+- **2026-12-02 / 精确有限判据已证明**：[共同标量分母将真实有限Cayley jet延成精确小闭flex](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)。d1类对实际H120混合初场排除，d3仍须实际矢量闭合与秩降处正则性；厚H106输入开始固定加密。
+
+- **2026-12-02 / 三组真实返回**：[短走廊、全调和流与宽手性帽](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。8带双门中仅3负滚球窗非空，接最佳真实后态造全闭载体；Hodge真实全误差约1.967、无shape接受；170帽全Gram约.7587且厚失败，正K Cauchy初态也失稳。全部实际费用和hash保留，未达题标。
+
 - **2026-12-02 / 初始闭面与完整极盘已证明**：[短环宽弯新初g的全法管](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)给D<2.081、reach≥.235和无焦真实材料注册；[可调测地挠率的螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)完整保球g与全时.235有符号法管。全非圆闭帽仍须匹配，已起真实新输入。四标记引理现推广至任何恒κ走廊及更短的真实相移。
 
 - **2026-12-02 / 真实返回与执行恢复**：[转锥、极场修复和完整四次型](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)。初桥参考与三阶位置Gram明显改善，完整g/厚仍未合；g4完整quartic无重复因子且初态已薄。Hodge周期端点错误的全部费用保留，修复后继续并逐项保存。
