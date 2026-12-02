@@ -85,9 +85,32 @@ jobs:
           common=(--receipt "$WORK/$(jq -r .receipt "$WORK/request.json")" --states "$WORK/states"
                   --cache "$WORK/cache" --index "$(jq -r .index "$WORK/request.json")")
           reader="$FROZEN/scripts/amplitude_peak_location_c813950b.py"
-          python "$reader" "${common[@]}" --state compact --grid compact \
-            --expected-compact-peak-pct "$(jq -r .compact_peak_pct "$WORK/request.json")" --out "$WORK/out/compact_location.json"
-          python "$reader" "${common[@]}" --state current --grid native --out "$WORK/out/native_location.json"
+          if ! jq -e '.rerun_native_only==true' "$WORK/request.json" >/dev/null; then
+            python "$reader" "${common[@]}" --state compact --grid compact \
+              --expected-compact-peak-pct "$(jq -r .compact_peak_pct "$WORK/request.json")" --out "$WORK/out/compact_location.json"
+          fi
+          qargs=(--cache "$WORK/cache" --receipt "$WORK/$(jq -r .receipt "$WORK/request.json")" --index "$(jq -r .index "$WORK/request.json")")
+          source_witness=$(jq -r '.cap_witness_path // empty' "$WORK/request.json")
+          if [ -n "$source_witness" ]; then
+            source_sha=$(jq -er .cap_witness_sha256 "$WORK/request.json")
+            printf '%s  %s\n' "$source_sha" "$TASK/$source_witness" | sha256sum --check
+            qargs+=(--source-witness "$TASK/$source_witness")
+          fi
+          for variant in native noavx512 noavx2; do
+            out="$WORK/out/cap_axes_$variant.json"
+            case "$variant" in
+              native) disabled="" ;;
+              noavx512) disabled="AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR" ;;
+              noavx2) disabled="AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL,AVX512_SPR,AVX2,FMA3" ;;
+            esac
+            if NPY_DISABLE_CPU_FEATURES="$disabled" python "$FROZEN/scripts/amplitude_restore_cap_axes_c813950b.py" "${qargs[@]}" --out "$out"; then
+              cp "$out" "$WORK/out/exact_cap_axes.json"
+              break
+            fi
+          done
+          test -f "$WORK/out/exact_cap_axes.json"
+          python "$reader" "${common[@]}" --state current --grid native \
+            --cap-witness "$WORK/out/exact_cap_axes.json" --out "$WORK/out/native_location.json"
           cp "$WORK/request.json" "$WORK/out/peak_request.json"
       - name: Publish scalar and location receipts
         if: always() && env.WORK != ''
