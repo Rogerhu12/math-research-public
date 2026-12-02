@@ -52,3 +52,5 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 46933736779真partial clone/private pull/public pull→NFF立即重拉后成功。收据art15639480564/1118B ZIPc05d8298d5c2027f692c0e0c89297194167f61457a605e44eee41579c6c060ea。此前API列表一度仍报queued；已按实际job日志更正，不能把列表旧状态当未执行。两README blob均原值，未变不重读；QUEUE仍本会话进行中，下次actual pull不晚于19:25 UTC。
 
 本批顺序暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface仍接native；不得冒称源已main。branch级concurrency保持同branch串行，所有真push仍NFF立pull/retry。cap接新inverse/三口/全三形；exact优先修实际affine输入并交叉审entropy；constructive接真图/精确领/graft/Killing；root接edge严格方向、审稿、官返和提交。每结论立推，直到全部README完成，旧R520/H118/H116/H101/Cubic/R940仍按open归档继续。
+
+[R935首发输入失败的完整收据](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)已记源、精确调用链、两层费用和官方artifact，未产生任何新A或状态。

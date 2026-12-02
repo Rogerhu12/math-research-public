@@ -196,3 +196,5 @@
 - **2026-12-02 / 真实保护领与pinned共形滑动的定量闭缝已证明；显式图修正经det与边界度数判据给全闭嵌入滑动，逐叶q/e控制完整Gram。仍需光滑真载体及实际小缺陷。** [完整证明](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md)，09881f8b经root独立审查，未运行新科学。
 
 - **2026-12-02 / 真实第五极障碍在首/三阶相容锥口支上是有限次数多项式条件；I5=N5/(d^4 H4^3 H6)、逐口deg≤26，c6残数仿射，球尾规则多项式递推无近极数值积分。完整高频/均值仍另核。** [完整证明](results/R938-a-polynomial-fifth-polar-obstruction-on-the-first-and-cubic-conical-port-locus.md)，39d10711经root独立审查，未运行新科学。
+
+- **2026-12-02 / 实际共同仿射入口在archive身份门退出，levels=[]，尚无新A/联络/XYZ；保留身份门修真正来源错误。** [完整实际记录及费用](notes/2026-12-02-R935-actual-affine-entry-stopped-at-the-source-identity-check.md)。
