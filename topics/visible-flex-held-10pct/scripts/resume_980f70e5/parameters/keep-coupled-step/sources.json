@@ -1,0 +1,43 @@
+{
+  "sources": {
+    "axisymmetric_cap_bend.py": "f947774f55be279e8fcd2166cd23b09bb29e224e9209f951a52ecac9efa3d6fd",
+    "extended_band_data.py": "d63c7089febcd5894aeddc14a108f6d3b2ef9b551912d9c1885c6ea694eb9fea",
+    "physical_center_jet.py": "45e94f041b5cebf1701bad36588976589ca65ff8ee6a5e17736aa99237ede3a6",
+    "physical_cap_bend.py": "2ede0890427760f1575806a2ac101a7690a713eb19678cf47a41d49ab8b04cc8",
+    "shoulder_cartesian_bend.py": "f2f8b2cc87b95dcbda9182301fa7daf9b6bc5a09eae343fabf500b1cf39225ba",
+    "bind_shoulder_core.py": "4e327e1a322c9c27e76d57df5ace4afd430740c6b6e8ef61d2e6fc34eeb051df",
+    "coupled_shoulder_modes.py": "23fef6e751ac9a43b7b284c820e045c348d1290535eff1a632b51e4011b05b88",
+    "sparse_band_metric.py": "ea2529e4df277f037c6d0ec48de01b6b2aeb43271422b275ce494a71b8b41c68",
+    "freeze_closed_metric_step.py": "410125ce873e7b12a5f5da1ad26387ce31c4fffbd897b6fdc73e1c41d392442a",
+    "readback_closed_step.py": "e1d0deb35c80fb01fb16c8995fe54432a135ced0993e7ba997f408634f48d113",
+    "replay_coupled_step.py": "2ca4a61f88153ff41a19000db3ad3b5ca3dba3fcca47f58812aa311059d2980c"
+  },
+  "controls": "6e427d0128aea64465172abb3e45e8ed4ff4506270c88f13e41d59b9bb1bc5ba",
+  "computed": {
+    "closed-metric-trial.json": "007e83d631f0bb9ade54b48577345307ffe5f6dbe4b0bb71993861529766cc82",
+    "independent-step-32.json": "3ce5168a87554cd9f9389613362236aec9c41f46e9a6aa04a4317c0e54dce35d",
+    "interior-return.json": "339427bda77708404f5929d26f96c0a957ad7ef89e1f68f7d2399a2c0b6f338b"
+  },
+  "artifact_inputs": [
+    {
+      "id": 15604015282,
+      "run": 46877970582,
+      "sha256": "9d823e866fc458dfc7e21b1e15a520b5cee46f8f69e254960238430727eba53f",
+      "tar_sha256": "9a59d90af079339e3f7f89daa93a8bab5b41d7039e6ef708f8a6eac0ce7435b4"
+    },
+    {
+      "id": 15623825128,
+      "run": 46911732949,
+      "sha256": "1028472d530c71a46d64ef6f9a83bd8e20001ed46b835df1cb0bfcb961fa0684"
+    }
+  ],
+  "inputs": {
+    "R199_sample": "5eae541055dcb557beb11fcd020280ceb1ae72423441de23d9840667451269eb",
+    "full_shoulder": "806c5e3b5f7f5fdf3f5f2d01bea7a5820cf5b891c4417d278b3423f2ce5d70e0",
+    "cap_variations": "ad58d07ed5f82896350be8bb44a075982421466047c58c07db4c0e154281de41",
+    "shoulder_variations": "1cae76e11ec5991e604f2a6b48148f7de55f3e0dd473f5e35c579feceadad86a",
+    "core": "bec0f132b7ac4ac3b4fa5420f626328ae359ab327752409e31b11326cd3ebb45",
+    "shoulder_modes": "6dec936a52c54a1832a4b055fc16d38c5c82b8b42f167677c4de7ca92f98e9ed"
+  },
+  "optimizer": "Optional exact experiment replay: --radial 12 --modes 3 --free-spans 240 --vertical --amplitude 50 --newton 3 --rounds 14. The primary replay reads the frozen hex coefficients."
+}

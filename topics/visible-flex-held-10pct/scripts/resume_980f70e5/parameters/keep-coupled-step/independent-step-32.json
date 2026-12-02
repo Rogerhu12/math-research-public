@@ -1,0 +1,71 @@
+{
+  "source": "e1d0deb35c80fb01fb16c8995fe54432a135ced0993e7ba997f408634f48d113",
+  "trial": "fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "params": "09952ffec6563662bddb42b9e91fef507ee8848e4b53d318ad5d1f849c98bae7",
+  "fixed": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b",
+  "angle_quadrant": 32,
+  "angle_offset": 0.5,
+  "shoulder_radial": 1411,
+  "cap_radial": 705,
+  "gauss_order": 8,
+  "radial_sub": 2,
+  "cap_outer_grid_start": 1.0000000000000003e-05,
+  "shoulder": {
+    "metric": [
+      2.47201128958335e-07,
+      1.6346421467442438,
+      0.760854470791278
+    ],
+    "curvature": [
+      3.033689264562033,
+      0.2856927982040933,
+      1.5462526341887264
+    ],
+    "support": [
+      0.45861207894635503,
+      0.3174364424489926,
+      1.5462526341887264
+    ],
+    "radius": [
+      1.489851000389402,
+      1.0630475967974546,
+      0.02454369260617026
+    ],
+    "area": [
+      0.29500000263875514,
+      1.9162102857354486,
+      0.02454369260617026
+    ]
+  },
+  "cap": {
+    "metric": [
+      1.2593304177576265e-07,
+      0.295,
+      1.2517283229146832
+    ],
+    "curvature": [
+      0.49242230418970423,
+      0.00014177208593448844,
+      1.5462526341887264
+    ],
+    "support": [
+      1.231248346524044,
+      1.0000000000000003e-05,
+      1.5462526341887264
+    ],
+    "radius": [
+      1.2564088653584775,
+      0.295,
+      0.02454369260617026
+    ],
+    "area": [
+      1.0000000000082614e-05,
+      1.0000000000000003e-05,
+      0.02454369260617026
+    ]
+  },
+  "scope": "Independent floating read of the fixed combined functions with physical reference Gram, curvature, support and radii. The baseline cap is integrated above 1e-5 with identity start, and its angle second derivative uses a centered difference of analytic first derivatives. These figures are not outward interval bounds."
+}

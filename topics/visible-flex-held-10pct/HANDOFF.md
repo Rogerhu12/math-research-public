@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **3627a4977da572fca5f5a946801c828e7d43a479**（16:22 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。16:20续pull公开成功；私库传输超时正退避重试。下一双pull目标不晚 **2026-12-02 17:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **cd2eb5b0c586a7ab42c3a5cb6ea9cb793d3a7126**（16:22 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。16:20续pull公开成功；私库传输超时正退避重试。下一双pull目标不晚 **2026-12-02 17:10 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
-根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/d950e95fb5eb8740cf868c2e5f8063121776cc69/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
+根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/9eb8b50c8c0841e73c5a777eb39d126f722bd734/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：2ccfc1065172477b4ac9ebe9ff8c0c070480aff5、77e2e7b8de3fae208f31f69b50cdc7c8dd13d2be、97ec15695fdf954f1ebbe9d4b458e20e437312ca、11a1f9ef76e48ee8c6fab1809c1d14389686716e、52393dc0543d31f2c9ac7b9bee66035d037f4b56、a3d5e5b63379c0e5d05bcdec4b4534cff58bcb26、4cbc79389671d7052300fcec2b9fcfb32e5bbca1、5d2f056c77c1d3389dd75db43480b9db250d286d、3627a4977da572fca5f5a946801c828e7d43a479。
+本次续接重推规则读头（双README空差）：3627a4977da572fca5f5a946801c828e7d43a479、cd2eb5b0c586a7ab42c3a5cb6ea9cb793d3a7126。
 
 ## 1. 原固定g径向精化
 
@@ -40,9 +40,9 @@
 
 keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c，g c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159。R191肩/R193全帽已严付；R199闭C²嵌入、R200固定四盘给全E(3)非同余、reach/D>.1007181862、δmat/D>.1002354995，但原带真点metric>1.8022e−5确定失败。固定标记正误差不能代收敛，另g_mark须明确新目标。9cc8bd53已补真实flow恒1/Φ相位源证与逐时固定材料/空间四盘公式。
 
-原keep全列及46911732949/15623825128全肩内部方向已复验。6帽+4肩真方向、五次自由量给有限候选fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2；训练2.472010346e−7，独立32半格×1411肩/705帽采样2.472011290e−7/1.259330418e−7。重置后确定性再生SHA同；hex控制6e427d01…、11源清单546089a8…在held10-runs-recovered/scripts/resume_980f70e5/parameters/keep-coupled-step。root已审主要几何/读回源；history全11源与端二jet/不变极盘独立通过，待推源控制。
+原keep全列及46911732949/15623825128全肩内部方向已复验。6帽+4肩真方向、五次自由量给有限候选fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2；训练2.472010346e−7，独立32半格×1411肩/705帽采样2.472011290e−7/1.259330418e−7。重置后确定性再生SHA同；hex控制6e427d01…、11源清单546089a8…在held10-runs-recovered/scripts/resume_980f70e5/parameters/keep-coupled-step。root全11源审并在空目录独立重建最终数组/两JSON字同；[源码与固定控制](notes/2026-12-02-980f70e5-coupled-finite-field.md)已推。
 
-代理侧连续证：赤道34+后431肩跨度全圆≤3.363668592e−7；完整帽1024角×1408径盒及不变微盘≤6.059456204e−7。最后240接合跨度仍欠（拟R205，root未回读不算整面过门）。仅验证盒加细不是形状精化。实际赤道G=194523508268561975042715104714863/649037107316853453566312041152512；帽修正全二jet在r≤9.0062e−5准确零，固定平极盘保留，新全局K/reach/四峰仍验。真同g精化正在消线性核心下限并传播γ(c+dc)全二jet；history独立攻真帽外圈有向六jet/积分误差。
+代理侧连续证：赤道34+后431肩跨度全圆≤3.363668592e−7；完整帽1024角×1408径盒及不变微盘≤6.059456204e−7。最后240接合跨度仍欠（拟R205，root未回读不算整面过门）。仅验证盒加细不是形状精化。实际赤道G=194523508268561975042715104714863/649037107316853453566312041152512；帽修正全二jet在r≤9.0062e−5准确零，固定平极盘保留，新全局K/reach/四峰仍验。新真γ(c+dc)肩c434b384…/单一极图3fc5c41a…已根独立重建与全705肩/352帽连续证字同，粗界3.02027e−7/1.99684e−7。代理全族界与严格两场下降进一步收至1.9982032e−7，正根审R205；半径1e−5平盘有正误差，必须继续收盘和实际径角精化。history真六jet已返并接五时刻网/时间误差。
 
 ## 资源和协作
 

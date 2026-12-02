@@ -1,0 +1,38 @@
+{
+  "source": "a4364fc87af23db57dcc7af608b77a46f5c3dad49d25fe27630db736ae1b800c",
+  "row_sources": {
+    "boundary_qr.py": "7b653d8f4f9ee2fdb875138793499b7240c4575a9951ba555aaeca925d72737f",
+    "shoulder_only_dn.py": "6f11e9d6bf021172860b33b6ac7f7f0d5af262f8fd79c4d44484338aff8a55da",
+    "shoulder_dirichlet.py": "20d7a4da409a72165e69dc354bc2a3d569fcc004eb4edf803a4aea2340d7d108",
+    "audit.py": "619dc9bde8345715915c9c27bdcfd95d5575119842defbf10944ac639a6da664"
+  },
+  "restored": "50b4d559fb21989c695ea9132f14874d2b5dc12039db35687e96f6ebf1002682",
+  "original_keep_artifact": "15604015282",
+  "original_return": "025d7b11fd7def166f73a16bac21f2f5f338ad7959e14f4999b8f55b3c3d7da4",
+  "bound_return": "bf8daee43d44c6a9eee17d347dc5ca7a8b2276cf60b1d6342dc05057948a1c35",
+  "original_bound_packet": "d05973dabe47221d3db893df0f46e475c42adf2aacbe4adc2c3e9346b3f37118",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "raw_state": "f1f3036b45aa4f2aeee39ffd056cb0274d05db2cb7725c4bdeb9c7a52d5bee16",
+  "physical_polynomial": "ea52de6eccd403cd3c628399cff34d4dce188af76f7593df0f67c8f8ec6f6380",
+  "original_rows": 68417,
+  "coordinate_shape": [
+    705,
+    97,
+    32
+  ],
+  "source_QR_signature": "527234d9881ee32a77f224aefeeeea086046b7d4b6adbbfe8b4530aaed5c99b0",
+  "new_QR_signature": "527234d9881ee32a77f224aefeeeea086046b7d4b6adbbfe8b4530aaed5c99b0",
+  "identical_original_matrix_bytes": true,
+  "base_rms": 1.9984472787521845e-08,
+  "base_boundary_max": 1.2212453270876722e-15,
+  "max_original_tangent_residual": 6.732392421326949e-13,
+  "max_original_tangent_backward": 8.25550300554974e-18,
+  "relative_endpoint_and_control_vs_paid": [
+    0.0,
+    0.0
+  ],
+  "imposed_H_derivative_identity_error": 0.0,
+  "directions": "97c3fe7fb0a0004c5b0712c57baad19d77e96a4c11420bf77a22878cdc873bb6",
+  "scope": "All native raw shoulder node and parameter variations for the actual prescribed physical H at this fixed metric. Recovered by one balanced original-row QR. Cartesian tensor and joint seam corrections require their own checked conversion."
+}

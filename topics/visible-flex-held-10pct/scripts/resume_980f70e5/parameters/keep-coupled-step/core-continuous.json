@@ -1,0 +1,37 @@
+{
+  "source": "3eeaf4e2fc6e3e1f210f49cc7fbb89e5542b424d99fa0e66c544b7b84e0a93b2",
+  "candidate": "fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "fixed_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "original_core": "31e0244973b4152de63255ddc44a3bd36169c7eef02776ada44a1a1d90365656",
+  "physical_transfer": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+  "variation": {
+    "full_circle_norms": [
+      [
+        5.446391279725713e-15,
+        3.706685703818266e-20,
+        1.1148437321592862e-13
+      ],
+      [
+        3.757133527800648e-13,
+        3.0751156699750135e-20,
+        4.980373061561885e-12
+      ]
+    ],
+    "brackets": 512,
+    "inverse_margin_lower": 0.014942922095019382,
+    "complex_rho_lower": 0.46983044165798254,
+    "strip_upper": 0.002831178850347063,
+    "alias_upper": 2.501842925409558e-21
+  },
+  "material": [
+    0,
+    0.04
+  ],
+  "spans": 34,
+  "raw_upper": 3.2112833460642806e-07,
+  "lift_first_derivative_upper": 7.951666643734242e-12,
+  "all_angle_physical_Gram_upper": 3.2114486426653357e-07,
+  "worst": 33,
+  "within_threshold": true
+}

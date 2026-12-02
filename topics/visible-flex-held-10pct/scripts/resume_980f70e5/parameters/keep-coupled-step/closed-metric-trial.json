@@ -1,0 +1,20 @@
+{
+  "source": "410125ce873e7b12a5f5da1ad26387ce31c4fffbd897b6fdc73e1c41d392442a",
+  "arrays": "fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2",
+  "original_domain": "5da38cd56ae404556df181a952ea1aea5254be43827dd15b96f244b1115f589e",
+  "original_registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "source_incumbent": "8240970e19f261a4d93c386ab42962ba97a1faeede08d7c156b6dcf49595a84f",
+  "original_shoulder": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "source_cap_bend": "ad58d07ed5f82896350be8bb44a075982421466047c58c07db4c0e154281de41",
+  "source_shoulder_bend": "6dec936a52c54a1832a4b055fc16d38c5c82b8b42f167677c4de7ca92f98e9ed",
+  "source_physical_shoulder": "1cae76e11ec5991e604f2a6b48148f7de55f3e0dd473f5e35c579feceadad86a",
+  "source_core": "bec0f132b7ac4ac3b4fa5420f626328ae359ab327752409e31b11326cd3ebb45",
+  "same_fixed_profile": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b",
+  "same_global_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "base_field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "base_cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "training_max_before_binary_combination": 2.4720103460040563e-07,
+  "corrected_axis_gap_numerical": 0.2997109195693452,
+  "cut_spans": 240,
+  "scope": "R199 baseline plus the given finite exact binary coefficient functions, with one shared outer two-jet Hermite lift and fixed global vertical cap correction. The rounded combined coefficients define the candidate. Training data alone do not certify its continuum metric, geometry or fixed-g refinement."
+}
