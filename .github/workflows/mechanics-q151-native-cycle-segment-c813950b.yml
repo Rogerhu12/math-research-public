@@ -18,7 +18,7 @@ on:
         default: '7.5'
         type: string
       options:
-        description: 'Optional JSON with windows, min_step, refine_jump_fraction, peak_search, strict_zero_alias or parameters'
+        description: 'Optional JSON with windows, min_step, refine_jump_fraction, peak_search, strict_zero_alias, phase_tangent or parameters'
         required: false
         default: '{}'
         type: string
@@ -168,7 +168,10 @@ jobs:
           enabled=opts.get("strict_zero_alias",False)
           if not isinstance(enabled,bool):
               raise ValueError("strict_zero_alias must be boolean")
-          if enabled:
+          phase=opts.get("phase_tangent")
+          if phase is not None and phase not in ("refresh","secant"):
+              raise ValueError("Unknown frozen phase predictor mode")
+          if enabled or phase:
               req_path=env.get("Q151_LAUNCH_PARAMETER_PATH")
               cfg=json.loads(Path(req_path).read_text()) if req_path else {}
               relative=cfg.get("software_check_receipt") or env.get("MANUAL_CYCLE_QA")
@@ -182,15 +185,20 @@ jobs:
               if check.get("status")!="passed" or check.get("test_source_commit")!=env["CYCLE_SOURCE"]:
                   raise ValueError("Strict cycle QA has not passed on the frozen numerical source")
               scripts=Path(env["FROZEN"])/"scripts"
-              required={"native_cycle":"check_amplitude_native_cycle_c813950b.py",
-                        "strict_zero_driver":"check_amplitude_zero_alias_driver_c813950b.py"}
+              required={"native_cycle":"check_amplitude_native_cycle_c813950b.py"}
+              checked_files=["amplitude_native_cycle_c813950b.py","amplitude_cycle_segment_c813950b.py"]
+              if enabled:
+                  required["strict_zero_driver"]="check_amplitude_zero_alias_driver_c813950b.py"
+                  checked_files.append("amplitude_strict_zero_alias_c813950b.py")
+              if phase:
+                  required["phase_predictor"]="check_amplitude_phase_predictor_c813950b.py"
+                  checked_files.extend(("amplitude_phase_predictor_c813950b.py","amplitude_phase_migration_c813950b.py"))
               for key,entry in required.items():
                   row,=[r for r in check["checks"] if r["name"]==key]
                   if (row["passed"] is not True or row["exit_code"]!=0 or row["entrypoint"]!=entry or
                           row["entrypoint_sha256"]!=hashlib.sha256((scripts/entry).read_bytes()).hexdigest()):
                       raise ValueError("Missing passing frozen cycle software test: "+key)
-              for file in ("amplitude_native_cycle_c813950b.py","amplitude_strict_zero_alias_c813950b.py",
-                           "amplitude_cycle_segment_c813950b.py"):
+              for file in checked_files:
                   if check["script_sha256"].get(file)!=hashlib.sha256((scripts/file).read_bytes()).hexdigest():
                       raise ValueError("Strict cycle solver source differs from tested software: "+file)
           PYCODE
@@ -218,6 +226,7 @@ jobs:
           path: |
             ${{ runner.temp }}/q151-segment/bundle/segment.json
             ${{ runner.temp }}/q151-segment/bundle/launch_request.json
+            ${{ runner.temp }}/q151-segment/bundle/phase_migration.json
             ${{ runner.temp }}/q151-segment/bundle/out/*.json
             ${{ runner.temp }}/q151-segment/bundle/states/*.npy
             ${{ runner.temp }}/q151-segment/bundle/quadrature/*
