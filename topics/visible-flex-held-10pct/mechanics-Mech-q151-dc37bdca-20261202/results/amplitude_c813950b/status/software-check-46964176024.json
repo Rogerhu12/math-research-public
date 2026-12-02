@@ -1,0 +1,19 @@
+{
+  "run_id": "46964176024",
+  "source_commit": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+  "label": "software-check-46964176024",
+  "stage": "finish",
+  "at_utc": "2026-12-02T20:38:19.121800+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {
+    "native_reference_details.json": "9db7d4e32c70812ebf613a22e896b237f2a1ef1ef5b8abb9cceec6d3936fa76f",
+    "positive_fold_scale_details.json": "4f514584a4fee966a8dfb4fc361965a5d1ac6ac280f2b884701abdeef7c9b30c",
+    "selfcheck.json": "5eb1509834081e72be47135e2bc1b19603f49c447d0f5bb7753b5ede656c9dd1"
+  },
+  "copied_small_files": [
+    "native_reference_details.json",
+    "positive_fold_scale_details.json",
+    "selfcheck.json"
+  ]
+}

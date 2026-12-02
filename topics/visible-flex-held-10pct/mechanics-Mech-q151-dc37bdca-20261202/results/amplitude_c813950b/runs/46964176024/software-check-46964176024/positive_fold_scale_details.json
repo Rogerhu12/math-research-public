@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "manufactured functions only",
+  "finite_fold_C_mm": 0.73,
+  "finite_fold_h_mm": 0.5,
+  "finite_root_interval_mm": [
+    0.48,
+    0.54
+  ],
+  "zero_only_rejected": "no resolved negative-to-positive force-valley sign change on thickening",
+  "below_resolution_rejected": "need one resolved negative-to-positive Schur curvature bracket",
+  "disconnected_well_rejected": "thin-end well lacks the connection to full amplitude",
+  "scaled_jacobian_max_absolute_error": 1.397149063109282e-11
+}
