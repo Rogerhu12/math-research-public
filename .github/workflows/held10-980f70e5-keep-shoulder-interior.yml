@@ -1,0 +1,77 @@
+name: Held10 keep original full shoulder interior variations
+'on':
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-keep-shoulder-interior.yml]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-980f70e5-keep-shoulder-interior
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 320
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 6e3e0da8c7e541023f6d009c74324d61009777ad
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        sparse-checkout: topics/visible-flex-held-10pct
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Read current instructions and download the earned keep checkpoint
+      timeout-minutes: 14
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        mkdir -p "$RUNNER_TEMP/keep-interior-return"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/keep-interior-return/rules-read-heads.txt"
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15604015282/zip" -o "$RUNNER_TEMP/keep.zip"
+    - name: Authenticate original shoulder and recover its three signed model manifests
+      timeout-minutes: 23
+      run: |
+        python -u "$TOPIC/scripts/resume_980f70e5/keep_shoulder_interior.py" --stage restore --work "$RUNNER_TEMP/interior-work" --archive "$RUNNER_TEMP/keep.zip" --out "$RUNNER_TEMP/keep-interior-return" --watch-rules
+        python -u "$TOPIC/scripts/resume_a1252693/twofold/restore_sources.py" --repo . --out "$RUNNER_TEMP/shoulder-source"
+    - name: Reconstruct all interior directions and audit all original equations
+      timeout-minutes: 265
+      run: |
+        python -u "$TOPIC/scripts/resume_980f70e5/keep_shoulder_interior.py" --stage recover --work "$RUNNER_TEMP/interior-work" --source "$RUNNER_TEMP/shoulder-source/bundle/topics/visible-flexible-closed-surface" --out "$RUNNER_TEMP/keep-interior-return" --watch-rules
+    - uses: actions/upload-artifact@v4
+      if: ${{ always() }}
+      with:
+        name: held10-keep-shoulder-interior-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/keep-interior-return
+        if-no-files-found: error
+        compression-level: 0
+        retention-days: 90
+    - name: Retain the actual original row factors if the full interior recovery is interrupted
+      uses: actions/upload-artifact@v4
+      if: ${{ failure() }}
+      with:
+        name: held10-keep-shoulder-interior-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |
+          ${{ runner.temp }}/interior-work/stream-qr
+          ${{ runner.temp }}/interior-work/keep
+          ${{ runner.temp }}/keep-interior-return
+        if-no-files-found: warn
+        compression-level: 1
+        retention-days: 90

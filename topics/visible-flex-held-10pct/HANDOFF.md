@@ -4,11 +4,11 @@
 
 ## 规则、授权及已读提交
 
-公开读头 **6e3e0da8c7e541023f6d009c74324d61009777ad**。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8，所有实际pull后差空。私库本轮14:44 UTC真实pull **e7ef415467d03beb8c2017173f0698b6fade4839**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，原认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 15:30 UTC**。
+公开读头 **9d1396353f3e56afd1d5746b86f7c4361aa35044**。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8，所有实际pull后差空。私库本轮14:44 UTC真实pull **e7ef415467d03beb8c2017173f0698b6fade4839**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，原认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 15:30 UTC**。
 
 已读根/题/母题/H/open/log/notes；新规只读差异即遵守。普通非force main推；非快进立即pull --rebase、查双README、重推到成功。PAT仅CLI环境，不入文件或提交。三代理Astra/ultra。H<10KB，通常MD<100KB，大科学数组保Actions。所有既往输入全SHA、已读提交、失败、权限和资源链保留于[本次压缩前H](https://github.com/Rogerhu12/math-research-public/blob/4cadd60d54861a86c7d5b60fd4a6f231b038c91a/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重算已登记结论。
 
-本次续接重推规则读头（双README空差）：c0346a5b36f42d445f7bdbcd9a592f45bc06feea、2d23f439610f529f69de3b37360174878307847a、114e296f8047c4ac17811105f4c015f597fc42cc、5e5204caad58a9e4d949f493897229a758629d1b、7d2cc16d6f7ffc33184befce57978b1ddabd7e23、7d4308faccd98c6f7d95db2e9a6cd61400e7a79e、1db89b5686cad1c3b027da6e645783f3c12139e1、206190c9d6befe498d299379a8f05ad71d70c33b、65d826c95a1bf905e9048421c68b07edaf32a563、6e3e0da8c7e541023f6d009c74324d61009777ad。
+本次续接重推规则读头（双README空差）：c0346a5b36f42d445f7bdbcd9a592f45bc06feea、2d23f439610f529f69de3b37360174878307847a、114e296f8047c4ac17811105f4c015f597fc42cc、5e5204caad58a9e4d949f493897229a758629d1b、7d2cc16d6f7ffc33184befce57978b1ddabd7e23、7d4308faccd98c6f7d95db2e9a6cd61400e7a79e、1db89b5686cad1c3b027da6e645783f3c12139e1、206190c9d6befe498d299379a8f05ad71d70c33b、65d826c95a1bf905e9048421c68b07edaf32a563、6e3e0da8c7e541023f6d009c74324d61009777ad、9d1396353f3e56afd1d5746b86f7c4361aa35044。
 
 ## 当前四条真实链
 
@@ -34,7 +34,7 @@ keep field7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c / g c
 
 35d原46886233454到.5/.75/.875/.90625，.928125未存失败向量。三真肩46891761200全返，工件15608933725/15609506219/15610515937完整核。R196整圈真实独立项keep∈[4.87865648,4.87910678]e−8；half/.75/29为7.48568787e−8/1.08585680e−7/1.48309912e−7，均增。R197在保真H/整肩/33原末行下，64坡模解释同候选相对仿射预测轴差>95.45%；是完整末行反事实，不是全BVP新解。root全部有理证与另一代理均核。
 
-half/.75自己的深/quad/肩DN/45 46895569237全success，columns15612126769/15612191642，history全ZIP/TAR及359正规成员/87小证已核；大阵/dev/shm/held10-46895569237。其上新64模/完整谱目标62e54b7018f1c53640836f01443b5d85d541e96671fd6c0b178ef6cbdd65cb1f，实际原环已收敛5.400665894e−14、实谱/half=.9327204/.8357031。真实同H肩已解762网并完成全4096及有理R196式证；root正独立核实际新I/坡，G略低局部设计floor须照录。目标/源及Actions自身重现和新native/45链已部署；root独立45原输入认证与新实际R196全圈逐字同4c28ad0a…。真实I∈[4.13506616,4.13540868]e−8，G=.298999928447低于设计floor7.16e−8。源/目标入仓，数组由Actions实际重现归档，不另记重复结论。[新native](notes/2026-12-02-980f70e5-gram-target-native-return.md)。
+half/.75自己的深/quad/肩DN/45 46895569237全success，columns15612126769/15612191642，history全ZIP/TAR及359正规成员/87小证已核；大阵/dev/shm/held10-46895569237。其上新64模/完整谱目标62e54b7018f1c53640836f01443b5d85d541e96671fd6c0b178ef6cbdd65cb1f，实际原环已收敛5.400665894e−14、实谱/half=.9327204/.8357031。真实同H肩已解762网并完成全4096及有理R196式证；root正独立核实际新I/坡，G略低局部设计floor须照录。目标/源及Actions自身重现和新native/45链cafe329e9e已推；root独立45原输入认证与新实际R196全圈逐字同4c28ad0a…。真实I∈[4.13506616,4.13540868]e−8，G=.298999928447低于设计floor7.16e−8。源/目标入仓，数组由Actions实际重现归档，不另记重复结论。[新native](notes/2026-12-02-980f70e5-gram-target-native-return.md)。
 
 ### 4. 实际闭族几何已付，原g误差仍明确失败
 
@@ -44,8 +44,8 @@ R191同场肩541440盒metric<5.179016876e−9、K<3.307508301；R193同场完整
 
 **R200** 完整30720盒带K<2.5、原整面K≤3.326396671；四真固定平盘标记（3上1下）全E(3)唯一识别，δE严格正且≤8.122e−76，整族reach/D>.1007181862、δmat/D>.1002354995。根全曲率/标记/见证逐字同572e150d…/bdeb7156…/dad2d500…，第二代理审四峰。**同一带一个真实点原g误差∈[1.8022087,2.2353885]e−5，确定不达1e−6。** 标记原g正误差1.081e−74也不随加密消失，另冻g_mark是不同目标，不能代原收敛。[R200](results/R200-keep-closed-family-curvature-reach-and-fixed-markers.md)。
 
-runs已延至650肩跨联合拟合，仍约3.8e−6；近回转真帽试向到2.507e−6仍失败。现用keep自己的32H真实全节点切向和实际Cartan积分导数扩展真正跨缝自由量，保持原g，不重复旧两轴或全带几何证。
+runs已延至650肩跨联合拟合，仍约3.8e−6；近回转真帽试向到2.507e−6仍失败。现用keep自己的32H真实全节点帽切向和实际Cartan积分导数扩展跨缝自由量；原肩旧输出只存端点，已部署一次同68,417原行QR的完整705×97×32内部回读，固定g且不重求非线性肩。[内部方向](notes/2026-12-02-980f70e5-keep-interior-variations.md)。
 
 ## 资源和接续
 
-公共/私库held10-public/held10-private；云小源held10-work/cloud-center-basic，完整按bb697359…工件恢复。盘满只迁自己的不可变数据，逐SHA后原路径软链。held10-work的readonly-offload.json、runtime-offload-1403.json和private-pack-cache-1404.json/public-pack-cache-1430.json记全部迁移。双库只读pack缓存在/dev/shm，宿主重置断链则重克隆对应库；未推源先保留。源/必要小证入仓，大状态原Actions。手动dispatch无权限，用授权正常push；API限流时Git/连接器继续。geometry接真实高阶和径向新网；history接新目标真肩/深/45；runs接真实跨缝三Gram。只有同一族全部完成门真正满足才改QUEUE完成。
+公共/私库held10-public/held10-private；云小源held10-work/cloud-center-basic，完整按bb697359…工件恢复。盘满只迁自己的不可变数据，逐SHA后原路径软链。held10-work的readonly-offload.json、runtime-offload-1403.json和private-pack-cache-1404.json/public-pack-cache-1430.json/git-pack-cache-1505.json记全部迁移。双库只读pack缓存在/dev/shm，宿主重置断链则重克隆对应库；未推源先保留。源/必要小证入仓，大状态原Actions。手动dispatch无权限，用授权正常push；API限流时Git/连接器继续。geometry接真实高阶和径向新网；history接新目标真肩/深/45；runs接真实跨缝三Gram。只有同一族全部完成门真正满足才改QUEUE完成。
