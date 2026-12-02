@@ -106,3 +106,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 19:18:53 UTC 接入后全reach的新充分门
 
 [全远法向接触定理](results/excluding-every-distant-graft-contact-by-two-values-on-modified-normal-rays.md)已全文核过：实际graft一旦给出全肩|II|≤1/ρ、g*=inf∇Sτ·ν与|Sτ(M)|≤E，且能选a满足a(g*−a)>2E、2ρ(g*−2ρ)>2E及覆盖整短法段的a<2m/L，即证整个闭面reach≥ρ。必须用真γ整法圆盘、q+J0a<zi和全ambient Hess证明短段，不以面上Hess替代；必须真有向全肩界，不以采样诊断替代。对应新shoulder源待actual local/graft态才配置，禁止旧百万frontier盲重复。
+
+
+2026-12-02 19:19:54 UTC：R935后续同Γ入口须保留a0e1da的六项有限改变量，分别量真实旧二形到切平面及Cayley重取的支出；提升时间Bernstein次数不能代替实际距离、分母与近域验证。源已根审，暂无actual affine状态，不配置空输入。

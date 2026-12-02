@@ -315,12 +315,13 @@ def bernstein_seed(ref,wx,wp,degree):
         raise ValueError("archived angular fields disagree with the actual transformed material")
     coeff,lost=time_coefficients(degree)
     fields=[ref.from_angular(a,b) for a,b in zip(wx,wp,strict=True)]
-    L=np.tensordot(coeff,np.stack([a for a,_,_ in fields]),axes=(1,0))
+    archived_delta=np.stack([a for a,_,_ in fields])
+    L=np.tensordot(coeff,archived_delta,axes=(1,0))
     dL=np.stack([np.tensordot(coeff,np.stack([d[i] for _,d,_ in fields]),axes=(1,0)) for i in range(2)])
     C=Chart(ref.B,ref.dB,ref.frames)
     converted=[C.horizontal(a,dL[:,j]) for j,a in enumerate(L)]
     return dict(M=np.stack([m for m,_ in converted]),dM=np.stack([d for _,d in converted],axis=1),
-                basis=coeff,temporal_fit_max=lost,original_torsion=[a for _,_,a in fields])
+                basis=coeff,archived_delta=archived_delta,temporal_fit_max=lost,original_torsion=[a for _,_,a in fields])
 
 
 def actual_source(old,cfg,ring,secant,hopf,affine,path):
@@ -404,6 +405,14 @@ def complete_read(ref,seed,opt):
     absolute=0.
     normal_projection=0.
     step_difference=0.
+    # Separate time interpolation, removal of the original cofactor-normal
+    # component, and nonlinear Cayley retraction. The archived second form
+    # need not itself satisfy Gauss, so only the last stage is always
+    # quadratic in the tangent input near zero.
+    seed_times=(.23,.5,.57,1.)
+    seed_names=("archived_delta_Frobenius","time_fit_change","removed_cofactor_normal",
+                "Cayley_minus_tangent","Cayley_minus_archived","archived_abs_Gauss_defect")
+    seed_errors=np.empty((len(seed_times),n,p,len(seed_names)))
     joint=bool(opt.get("common_connection",False))
     if joint:
         gamma=np.empty((n,p,2,2,2))
@@ -427,10 +436,20 @@ def complete_read(ref,seed,opt):
         else:
             D,C=all_time_polynomials(ch,m,dm)
         floor[s],upper[s]=envelope(D,C,depth)
-        for t in (.23,.57,1.):
+        for it,t in enumerate(seed_times):
             b=bval(m,t)
             db=np.stack([bval(v,t) for v in dm])
             state=ch.at(b,db)
+            archived=seed["archived_delta"][:,s]
+            old=np.tensordot(hp.time_functions(t),archived,axes=(0,0))
+            polynomial=np.tensordot(bval(seed["basis"],t),archived,axes=(0,0))
+            removed=times(pair(ch.J,polynomial)/ch.q,ch.J)
+            tangent_field=polynomial-removed
+            errors=(old,polynomial-old,removed,state["delta"]-tangent_field,state["delta"]-old)
+            seed_errors[it,s,...,:5]=np.stack([np.sqrt(pair(v,v)) for v in errors],axis=-1)
+            seed_errors[it,s,...,5]=abs(det2(ch.B+old)-det2(ch.B))
+            if t==.5:
+                continue
             rec=bval(C,t)/bval(D,t)[...,None]**3
             difference=max(difference,float(np.max(np.linalg.norm(rec-state["C"],axis=-1))))
             determinant=max(determinant,float(np.max(abs(state["determinant_defect"]))))
@@ -457,6 +476,27 @@ def complete_read(ref,seed,opt):
         actual_determinant_error_three_times=determinant,shape_derivative_Gauss_tangency=normal_projection,
         analytic_Jac_vs_centered_difference=step_difference,minimum_reference_shape_norm=float(np.sqrt(np.min(pair(ref.B,ref.B)))),
         scope="full time, archived finite space, floating arithmetic")
+    # The transformed material area density in (x,phi) is |T cross V|.
+    # x and phi are uniform in the archived cylinder. The trapezoid
+    # endpoint factors belong only to its two actual outer latitude rows.
+    a,_,h=ref.tangent
+    area=(a*h).copy()
+    area[[0,-1]]*=.5
+    bands={"whole":np.ones(n,dtype=bool),"core":abs(ref.x)<2.,
+           "ring":(abs(ref.x)>=2.)&(abs(ref.x)<=5.8),"tips":abs(ref.x)>5.8}
+    comparison=[]
+    for it,t in enumerate(seed_times):
+        row={"time":t}
+        for name,mask in bands.items():
+            if not np.any(mask):
+                continue
+            w=area[mask]
+            values=seed_errors[it,mask]
+            row[name]={"max":np.max(values,axis=(0,1)).tolist(),
+                       "physical_area_rms":np.sqrt(np.sum(w[...,None]*values**2,axis=(0,1))/np.sum(w)).tolist()}
+        comparison.append(row)
+    reading["archived_vs_Cayley_second_form"]={"components":list(seed_names),"rows":comparison,
+        "area_measure":"trapezoid on the actual archived cylinder for the fixed A-transformed metric"}
     if joint:
         ix=np.linalg.norm(singular,axis=-1)>0.
         svratio=np.divide(singular[...,1],singular[...,0],out=np.zeros_like(floor),where=ix)
