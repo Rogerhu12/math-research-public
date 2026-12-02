@@ -7,8 +7,12 @@ from pathlib import Path
 
 import numpy as np
 
-ARCHIVE = "275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"
-METRIC = "53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d"
+REFERENCES = {
+    "53d": ("53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d",
+            "275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"),
+    "e72": ("e72fdcf59f8ea586e27b8cbed8cbf57cc0aea26836d5ce28712d2248724f1dd6",
+            "1bcb5c105dd2bca8376c30afb22f0f194cb9bd9685f2298555cfe05f7fd7a554"),
+}
 
 
 def sha(path):
@@ -183,17 +187,19 @@ def main():
     p.add_argument("--offset",type=float,default=.3917); p.add_argument("--shape-stop",type=float,default=45.)
     p.add_argument("--A",type=float,nargs="+",default=[.15,-.16])
     p.add_argument("--s6",type=float,default=0.); p.add_argument("--c6",type=float,default=0.)
+    p.add_argument("--target", choices=REFERENCES, default="53d")
     a = p.parse_args()
+    metric, archive = REFERENCES[a.target]
     if (a.angular%6 or a.angular<3*a.degree or a.degree<3 or a.held<=a.angular
             or not 0<a.extent<=1 or a.steps<2 or a.save<1):
         raise ValueError("invalid physical or audit mesh")
     family = importlib.import_module("3f95_short_waist_complete_metric_jets").Waist(reference=a.reference)
-    if family.metric_id!=METRIC or sha(a.reference)!=ARCHIVE:
+    if family.metric_id!=metric or sha(a.reference)!=archive:
         raise ValueError("wrong frozen reference")
     a.out.mkdir(parents=True,exist_ok=True)
     u = 2*np.pi*np.arange(a.angular)/a.angular
     full = np.linspace(0,a.extent,2*a.steps+1)
-    info = dict(metric=METRIC,source=sha(Path(__file__)),rows=[],parameters={
+    info = dict(target=a.target,metric=metric,reference_archive=archive,source=sha(Path(__file__)),rows=[],parameters={
         k:str(v) if isinstance(v,Path) else v for k,v in vars(a).items()})
     seams = {}
     def checkpoint():
