@@ -26,7 +26,7 @@ R434/R435完整包已恢复到 `vf-recovery/`；冷生产器逐字重生53d/9a7f
 
 ## 3. 结构线转真实自由初面
 
-[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)给修改后R435的三同型标记共形等面积族：reach/D>.100267、材料比>.053108、δE>0。但三个非Lipschitz内禀高斯曲率点在Möbius+谐坐标平移中移标，准确等距须连续固定有限集，故非零平移不可能全时Λ=1。此排除无1ppm定量底，不限制真实物理纠正。停止仅调该轨道；子代理从707d/step-6.npz做全部非零角Gram模的真实位置发现，径向平均g在发现期自由，合适后仅冻结一次。旧scalar-shoot无接受终行，不报结果。R467已推ca1ca5544b8ae1ec663ff7e652e116be622bf50d。
+[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)给修改后R435的三同型标记共形等面积族：reach/D>.100267、材料比>.053108、δE>0。但三个非Lipschitz内禀高斯曲率点在Möbius+谐坐标平移中移标，准确等距须连续固定有限集，故非零平移不可能全时Λ=1。此排除无1ppm定量底，不限制真实物理纠正。停止仅调该轨道；子代理从707d/step-6.npz做全部非零角Gram模的真实位置发现，径向平均g在发现期自由，合适后仅冻结一次。旧scalar-shoot无接受终行，不报结果。R467已推ca1ca5544b8ae1ec663ff7e652e116be622bf50d。R520仅供原定性精确环带/闭球面存在，不能供本题指定R435接缝、5%材料或10%管的修正；其适用边界已补原稿。
 
 ## 4. 其它继承前沿
 
@@ -55,10 +55,12 @@ c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但92
 - 06:33:34 UTC `bc2ada1da81b4b1f854efbbfd2066e724b9f64cd`；根/题README无变。
 - 06:33:45 UTC `2bfb20206ba8e00c987a2a0ce80042cef70fc694`；根/题README无变。
 
-R466已正常推 `b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660`。
+- 06:46:48 UTC `40cfd4a96f487fc4417f9233310415ef88dc4482`；根/题README无变。
 
-最新私库真pull `90fc57b7dcc7b9ad6002a0793580a563830054f7`（06:12:54读到成功终行），相对dac3ac417aa12dfa3985059d3cbc068fbb91dce3及初读e3d9963cf516b47fd24759bc34401bd2f866a720根README无变。QUEUE已在0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话，仍正确；API写不算pull。继续至少每小时真实双pull并将新HEAD记本页。
+R466已正常推b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660；固定53d八步已推3be704cbe5ad8ec60c89f1f54d0f44ea0294fb5c。
 
-公开checkout `visible-flex-public`，当前私库 `visible-flex-private-small`，均位于 `/workspace/scratch/2f97531a329c/`。原私库因索引OOM/ENOSPC移 `/tmp/visible-flex-private-first-2f975`，`visible-flex-private`是其符号链接；旧ce3031870a/0335733038未主动删除；06:40实际发现宿主重启后/tmp原clone消失、alternates断链。原科学成果均已推，QUEUE远端正确；当前小私clone正修复缺失对象并重试实际pull。两次短暂宿主断联后恢复；CONNECT403退避后重试正常。主卷曾18MB，搬自有旧clone后恢复约1GB，不删他人文件。
+最新私库06:46:58实际pull `91d7f33a18f53807b11d231c882d5c28327b660c`；根README与此前90fc57b7dcc7b9ad6002a0793580a563830054f7的实读文本相同，QUEUE正确。早先90fc、dac3ac417aa12dfa3985059d3cbc068fbb91dce3及初读e3d9963cf516b47fd24759bc34401bd2f866a720也均无根规则变更。QUEUE已在0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话，仍正确；API写不算pull。继续至少每小时真实双pull并将新HEAD记本页。
+
+公开checkout `visible-flex-public`，当前私库 `visible-flex-private-small`，均位于 `/workspace/scratch/2f97531a329c/`。原私库因索引OOM/ENOSPC移 `/tmp/visible-flex-private-first-2f975`，`visible-flex-private`是其符号链接；旧ce3031870a/0335733038未主动删除；06:40实际发现宿主重启后/tmp原clone消失、alternates断链。原科学成果均已推，QUEUE远端正确；失效小clone搬存/tmp/vf-private-small-recovery-2f975，新仅根文件的sparse-index检出在/tmp/vf-private-current-2f975并由visible-flex-private-small符号链接访问，真实pull已恢复。两次短暂宿主断联后恢复；CONNECT403退避后重试正常。主卷曾18MB，搬自有旧clone后恢复约1GB，不删他人文件。
 
 工作断点 `vf-work-fixed` / `vf-work-closure` / `vf-work-structure`，只提交代码、参数、小标量与hash，不提交可重算数组/整证/网格到Git、Release或Actions缓存。题<200MB、每md<100KB、H<10KB。根统一维护H/open/log/results与git；子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；一次只跑一项重计算，断点原子保存。
