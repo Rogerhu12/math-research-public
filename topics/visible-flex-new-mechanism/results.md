@@ -6,7 +6,7 @@
 
 - **2026-12-02 / R935（实际计算，未通过）**：[两条粗第五功零点的固定输入精化](notes/2026-12-02-r935-two-coarse-fifth-roots-rejected-by-fixed-input-refinement.md)。run46844926257两粗根加密后完整第五功约.748/.779，二阶Gram亦欠；接实际后态修正ODE导数。并行启动常挠率闭轨道的真实材料弧长与环带正常球扫描，横向闭合仍开。
 
-- **2026-12-02 / R938（已证明）**：[保持原面积的方向相关外翻帽与全局正常管](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)。真实改帽型，三段完整路径从原F0出发，原dA/双幅和全时reach≥.235均保；终轴高<.888，反向横行程≥.265。J/全极距和完整g仍开。
+- **2026-12-02 / R938（已证明）**：[保持原面积的方向相关外翻帽与全局正常管](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)。真实改帽型，三段完整路径从原F0出发，原dA/双幅和全时reach≥.235均保；终轴高<.888，反向横行程≥.265。新补充真路径<1.461而原J>1.60，此轴极标记不能配原极距；全g仍开。
 
 - **2026-12-02 / R935（实际谱返回）**：[互易误差降至求解精度及真实第五功图](notes/2026-12-02-r935-spectral-quartic-returns-and-the-real-two-secondary-fifth-graph.md)。父三根复现~1e−13；三四谱后态互易~1e−11、后两次轮廓不变。新增全部真实奇通道的边框逆和两个次谱之间的连续第五功目标，尚待新返回。
 

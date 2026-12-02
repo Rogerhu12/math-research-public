@@ -25,7 +25,7 @@
 
 - [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。常挠率闭轨道脚本 torsion_binormal_closed_orbit_scan.py 已提交，8192三参输入及真实弧长/有宽正常球样本首run46848651102已计算但输出np.int64序列化失败，独占费未输出、未知；修整数输出与finally计时后立即续跑，未把失败当无解。非零Codazzi通量排除直接球极封口，继续横向周期闭合。
 
-- [R938 真正方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)已证：从原F0出发的整条闭面路径，严格原dA、belt metric、原双幅、全时reach≥.235；终轴高<.888、真实反向横向行程≥.265，保长轴端。原J/完整极距及全g仍未匹配；继续补真实测地线场。
+- [R938 真正方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)已证：从原F0出发的整条闭面路径，严格原dA、belt metric、原双幅、全时reach≥.235；终轴高<.888、真实反向横向行程≥.265，保长轴端。新补充证明实际轴极到短轴缝点有长<1.461的真路径，原J>1.60，故此标记仍明确失败；未把最短路缺陷换成高度指标。继续Cartesian测地线位置演化与完整g。
 
 ## 继承的其他真实末态
 
