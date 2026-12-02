@@ -1,0 +1,74 @@
+{
+  "scope": "Original terminal artifacts, including their final small tables and every declared state; no recomputation.",
+  "cases": [
+    {
+      "status": "recovered_all_declared_original_fields",
+      "label": "fold-H150-a30-P-F24-L12x16",
+      "run": "46933018738",
+      "job_id": 143646939362,
+      "snapshot_commit": "dd6ff6abdd284e8ba961b35896293cdca5dbb798",
+      "original_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+      "parameters_sha256": "96bd28aa567563010c788af657a6b545ea88e08a49ad1ee63bea804926a04dab",
+      "seed_sha256": "c4db98694d4767c6a2343c95533dfb85bd4740864114da8f5e3e9872b653cb82",
+      "sections_sha256": "d5c6c5636392f1752119f27e3d65d9a802e4fb5fb7f514ef966cbe5484afa897",
+      "fields_verified": 16,
+      "entry": {
+        "C_mm": 7.104208291306706,
+        "h_mm": 0.12605746495497536,
+        "state_sha256": "b8b7b7cb5f1303c84895fe02b590a5fea356926b16ee11935ea36559e36b7ffa"
+      },
+      "input_kind": "historical_artifact_zip",
+      "input_sha256": "e2db9d42b3f2e84256adbeea2c354cfdc296bba1f315ef849cd78e6285e48f99",
+      "decoder_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+      "recovery_source_sha256": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2",
+      "terminal_artifact_id": 15667116553,
+      "zip_section_table_is_exact_final_snapshot": true
+    },
+    {
+      "status": "recovered_all_declared_original_fields",
+      "label": "fold-H150-a45-P-F24-L12x16",
+      "run": "46933018738",
+      "job_id": 143646939262,
+      "snapshot_commit": "dd6ff6abdd284e8ba961b35896293cdca5dbb798",
+      "original_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+      "parameters_sha256": "96bd28aa567563010c788af657a6b545ea88e08a49ad1ee63bea804926a04dab",
+      "seed_sha256": "59fb2d62d9f8e3ba18b2a964edf43d3615cf7f59fd58c25ca02d618b27d5bcc6",
+      "sections_sha256": "0129a4b235d9b8aa88a0ef73b34caeda2a38e09619d543f06fe797083b762cd4",
+      "fields_verified": 17,
+      "entry": {
+        "C_mm": 7.479856782866088,
+        "h_mm": 0.08445976655293562,
+        "state_sha256": "73c8a282317386ed4b6fd473484295199bae4f791e3ff807d040c50440f923c4"
+      },
+      "input_kind": "historical_artifact_zip",
+      "input_sha256": "29e90262a1327ed1980f63d464f365798e0c55b22da5686fe2c27004a7fe08a5",
+      "decoder_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+      "recovery_source_sha256": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2",
+      "terminal_artifact_id": 15667257027,
+      "zip_section_table_is_exact_final_snapshot": true
+    },
+    {
+      "status": "recovered_all_declared_original_fields",
+      "label": "fold-H150-a30-P-F24-L24x32",
+      "run": "46933018738",
+      "job_id": 143646939400,
+      "snapshot_commit": "dd6ff6abdd284e8ba961b35896293cdca5dbb798",
+      "original_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+      "parameters_sha256": "96bd28aa567563010c788af657a6b545ea88e08a49ad1ee63bea804926a04dab",
+      "seed_sha256": "3d158ccea588aca6ec8b00c1d527881c857623c852ceff1f7f30adc6163d3922",
+      "sections_sha256": "e00a71a37a55ccfdf9521286b2e905206a236368294b0d6a0e83f7f411216d4f",
+      "fields_verified": 27,
+      "entry": {
+        "C_mm": 5.837199504681014,
+        "h_mm": 0.062269290669140547,
+        "state_sha256": "312de2fcc9e7b5545902b133db8be8c772948698661e7e9e784fbf71b0f1be91"
+      },
+      "input_kind": "historical_artifact_zip",
+      "input_sha256": "219ba41d8c4b8fb4155eecd87c742a82ad3a0932284be890d594ab0eec999f1d",
+      "decoder_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+      "recovery_source_sha256": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2",
+      "terminal_artifact_id": 15666631814,
+      "zip_section_table_is_exact_final_snapshot": true
+    }
+  ]
+}
