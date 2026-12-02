@@ -103,7 +103,7 @@ def energy_figures(rows,out):
         fig,axes = plt.subplots(len(thickness),len(ANGLES),figsize=(15.6,2.4*len(thickness)+1.65),
                                 squeeze=False,sharex=True,sharey="row")
         header(fig,f"{size}  ·  Elastic energy along the amplitude sweep",
-               "Each panel holds orientation fixed. Lines join sampled candidates with lowest energy among stable solutions where available.",
+               "Each panel holds orientation fixed. Lines join the lowest sampled solutions stable at fixed amplitude and orientation, where available.",
                [handle(COLORS[k],v) for k,v in ENERGY.items()]+states())
         for i,h in enumerate(thickness):
             for j,a in enumerate(ANGLES):
