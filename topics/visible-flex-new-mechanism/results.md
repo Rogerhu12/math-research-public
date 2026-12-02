@@ -96,3 +96,6 @@
 
 
 - **2026-12-02 / 闭torus完整g刻画与变分已证明**：[固定标记双调和图及真实材料导数](results/marked-harmonic-full-metrics-and-their-material-derivative.md)给两共形参数加完整λ平移的精确判据、真实Poisson形导与有限PL/全Gram的独立职责。实际闭皮共g仍待求。[实际macro失败及执行修复](notes/2026-12-02-actual-macro-drive-and-full-skin-build-recovery.md)保全部科学费用与必要后态。
+
+
+- **2026-12-02 / 条件式完整二阶、三阶已证明**：[真实首模的二阶闭合及三阶共振](results/R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md)给均值自动兼容、真实腰c4、整个球极Hopf系数及不可用三阶腰k2消去的Wronskian积分；不代有限族。[真实四返回](notes/2026-12-02-actual-flat-pole-opposite-work-and-full-material.md)明确首模改善、连续第五功真两侧及两条完整材料失败，后继继续。
