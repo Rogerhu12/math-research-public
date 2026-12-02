@@ -17,7 +17,7 @@
     }
   },
   "method": "The committed producer JSON and both compressed readback documents match their official SHA-256 manifests. Each selected fixed field is matched to its checkpoint NPZ and x.npy digests using the producer and reader manifests. UTF-32LE SHA-256 digests for parent.npy and record.npy are recomputed from the expected parent and the original Python JSON state record. Each amplitude branch and direction has its own seed; the free-cycle parent chain continues through the turn. Neither the source equilibrium nor any accepted archived equilibrium was recomputed.",
-  "assessment": "The two readback grids pass all global shell energy and signed strain peak tests. Some local equator extrema exceed the 2% regional criterion. Most projected residuals on the finer independent integration exceed the native 2e-5 stationarity threshold. The producer states passed its native convergence test. These receipts alone do not establish converged branch equilibria.",
+  "assessment": "The two readback grids pass all global shell energy and signed strain peak tests. Some local equator extrema exceed the 2% regional criterion. Most projected residuals on the finer independent integration exceed the native 2e-5 stationarity threshold. The producer states passed its native convergence test. These receipts alone do not establish converged branch equilibria. Re-evaluating the same coefficients on the native-density independent implementation passes the projected residual criterion for all 324 fields.",
   "paths": [
     {
       "kind": "amplitude",
@@ -41,7 +41,8 @@
         "global_2pct": 250,
         "regional_2pct": 226,
         "fine_projected_gradient": 2,
-        "native_stationary": 250
+        "native_stationary": 250,
+        "coarse_projected_gradient": 250
       },
       "record_parent_errors": [],
       "global_metric_failures": {},
@@ -106,7 +107,8 @@
         "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
         "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
         "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
-      }
+      },
+      "maximum_coarse_projected_gradient": 7.837157811021726e-7
     },
     {
       "kind": "cycle",
@@ -130,7 +132,8 @@
         "global_2pct": 74,
         "regional_2pct": 66,
         "fine_projected_gradient": 4,
-        "native_stationary": 74
+        "native_stationary": 74,
+        "coarse_projected_gradient": 74
       },
       "record_parent_errors": [],
       "global_metric_failures": {},
@@ -197,7 +200,8 @@
         "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
         "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
         "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
-      }
+      },
+      "maximum_coarse_projected_gradient": 6.125213649619253e-7
     }
   ]
 }
