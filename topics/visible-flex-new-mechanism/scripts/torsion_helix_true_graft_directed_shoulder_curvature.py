@@ -350,9 +350,38 @@ class Decision:
             if s0==s1 and v0==v1:
                 M=[[aq(self.kcap*nhi)*metric[i][j]+sign*upper[i][j] for j in range(2)] for i in range(2)]
                 w=negative_ray(M)
-                if w:bad.append(dict(sign=sign,quadratic_upper=str(w[0]),tangent_direction=w[1]))
+                if w:
+                    vec=[aq(Q(t)) for t in w[1]]
+                    denup=nhi*hi(bilinear(vec,metric,vec))
+                    if denup<=0:raise ArithmeticError('Nonpositive upper for the physical directional metric')
+                    normal_curvature_lower=self.kcap-w[0]/denup
+                    bad.append(dict(sign=sign,quadratic_upper=str(w[0]),tangent_direction=w[1],
+                         normal_curvature_abs_lower=str(normal_curvature_lower),
+                         actual_reach_below_one_tenth_diameter=bool(normal_curvature_lower*self.Dlower>10)))
         return dict(kind='point_violation' if bad else ('pass' if min(lowbounds)>=0 else 'undecided'),
                     lower=[str(x) for x in lowbounds],upper_violations=bad,height=[str(zl),str(zr)])
+
+def protected_diameter_lower(path,row):
+    # Use the labels of a previously located physical pair. All witnesses below
+    # are re-evaluated on the actually protected true ribbon, without extrapolation.
+    ids=row['diameter_sources']['true_extreme_node_pair']
+    with np.load(path,allow_pickle=False) as z:
+        ns=int(z['ns']);nu=int(z['nu']);scale=int(z['grid_denominator'])
+        c=z['centers_grid'].reshape(ns,nu,3); n=z['normals_grid'].reshape(ns,nu,3)
+        w=Q(*map(int,z['halfwidth_fraction'])); inner=Q(row['protected_true_width'])
+        r=dy(z['support_radius']); d=int(z['error_denominator'])
+        err=(int(z['center_node_error_numerator'])+r*int(z['normal_node_error_numerator']))/d
+        if min(ns,nu,scale,w,inner,r,d)<=0 or err<0 or len(ids)!=2 or any(not 0<=i<2*ns for i in ids):
+            raise ArithmeticError('Invalid source addresses for a protected material chord')
+        pts=[]
+        for i in ids:
+            j=int(i)%ns
+            u=(1 if i<ns else -1)*min(inner,w)
+            left=(1-u/w)/2;right=1-left
+            pts.append([(left*(int(c[j,0,k])+r*int(n[j,0,k]))+
+                         right*(int(c[j,-1,k])+r*int(n[j,-1,k])))/scale for k in range(3)])
+    return max(Q(0),lo(aq(sum((x-y)**2 for x,y in zip(*pts))).sqrt())-2*err)
+
 
 def geometry(paths, selected, precision, head):
     ctx.prec=precision
@@ -446,6 +475,11 @@ def validate_cover(n, rows):
 
 
 def validate_state(D,probes,state):
+    graft_read=json.loads(Path(paths['graft-return']).read_text())
+    physical_row=next(q for q in graft_read['exact_true_ribbon_replacement']
+                      if Q(q['shoulder_width'])==D.w and Q(q['protected_true_width'])==D.inner
+                      and q['genuine_C2_closed_torus_exactly_contains_marked_ribbon'])
+    D.Dlower=protected_diameter_lower(paths['cloud'],physical_row)
     n=8*D.f.n
     for rec in state['passed']:
         if not isinstance(rec,list) or len(rec)!=3 or not isinstance(rec[2],list) or len(rec[2])!=2 or min(map(Q,rec[2]))<0:
@@ -537,8 +571,11 @@ def main():
                     all_grafted_reach_sufficient_conditions_passed=bool(central_ok and old_ok and shoulders and far),
                     stored_passed_leaves=len(state['passed']),unresolved_leaves=len(state['pending']),total_box_visits=state['visits'],
                     point_checks=state['point_rows'],point_violation=state['violation'],gibbs_queries_this_run=D.soft.count,
+                    actual_diameter_lower_from_protected_ribbon=str(D.Dlower),
+                    actual_reach_below_one_tenth_diameter_proved=any(v['actual_reach_below_one_tenth_diameter']
+                        for p in state['point_rows'] for v in p['decision'].get('upper_violations',[])),
                     full_hessian_fallbacks_this_run=D.soft.fallback,science_ns=time.perf_counter_ns()-start,
-                    scope='A pointwise negative is for the addressed conservative rho=D_upper/10. It does not independently exclude reach >= actual D/10. A finite frontier does not certify all curvatures.')
+                    scope='The requested point test uses rho=D_upper/10. The separate actual-ratio exclusion also requires its directed normal-curvature lower times an independently evaluated genuine protected chord to exceed ten. A finite frontier does not certify all curvatures.')
         atomic_write(result_path,json.dumps(result,sort_keys=True,allow_nan=False,separators=(',',':'))+'\n')
         return result
     save()
