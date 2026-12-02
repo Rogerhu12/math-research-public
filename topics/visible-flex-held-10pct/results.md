@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R213](results/R213-further-spatial-improvement-on-the-original-material-profile.md)：实际814节点闭族全时metric≤1.2485522543e−7、reach/D≥.1005719705、δmat/D≥.1002660711；936节点新肩整域≤8.6025166177e−8，两个严格新旧点/全域比较都通过。
+
 - [R212](results/R212-one-fixed-marked-metric-and-exact-exterior-error-transport.md)：一次固定标记目标g*（8cbc474e…），在原真实平cuff直接准确实现四图；证明全时marked g*误差等于原未标记g误差，消除永久标记的正误差底而保留全部外部真实精化任务。
 
 - [R211](results/R211-real-fixed-metric-improvement-of-the-entire-cap.md)：真实共同端口整圈Gram≤8.09582e−12，新2c46全帽≤1.0887412831e−7，严格低于旧3fc5一个真实点≥1.2581035052e−7；两侧共二jet，整个新肩及后续精化继续。

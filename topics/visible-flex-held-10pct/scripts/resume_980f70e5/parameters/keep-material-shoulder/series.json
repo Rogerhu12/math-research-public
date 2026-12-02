@@ -1,0 +1,44 @@
+{
+  "original_R211_shoulder": "f0c62bd83baa3c9c2025e11565d9375d58546e4cb20202e8c46cbf28b68736bb",
+  "stages": [
+    {
+      "control": "clamped-local.json",
+      "control_file": "6e3a4e7b348b725eeab2457cbdfb66f9d3aed769055d8881a62d52399b1360e7",
+      "shape": "0e22bc41681b4d18652dbe22649d2364845ebefa39df9613f5e03fa0861adc5c",
+      "program": "apply_local_tensor_spline.py",
+      "input_argument": "--tensor",
+      "control_argument": "--controls",
+      "options": []
+    },
+    {
+      "control": "geometric-28.json",
+      "control_file": "9a1a4005aa23f3ecd961001eb615a333c146de87a2b6a2481e6eb3341db61237",
+      "shape": "d68fe2b931e242e5dc863c8180b857b8379fd4d63017d05595dbdff24b3e519e",
+      "program": "install_geometric_step.py",
+      "input_argument": "--shoulder",
+      "control_argument": "--correction",
+      "options": []
+    },
+    {
+      "control": "geometric-36.json",
+      "control_file": "edf4b39bb26a0c4567b83cc9b62c1fe85dc513acf260ab94775f55c69d499cc6",
+      "shape": "cc17544ab3bc1ad6f987d2f42c29778b735cb6df321f45bb0cdf0ef776111978",
+      "program": "install_nested_geometric_step.py",
+      "input_argument": "--shoulder",
+      "control_argument": "--correction",
+      "options": []
+    },
+    {
+      "control": "geometric-58.json",
+      "control_file": "244c7109a06ec6d5c311e480a47d0663ef7ded0b38c38e3b245b2944a5372b73",
+      "shape": "9590ff2e34ffafb3c58633e657af6ddee30ccbce72d4f4a65b35caf8b7f4c99e",
+      "program": "install_nested_geometric_step.py",
+      "input_argument": "--shoulder",
+      "control_argument": "--correction",
+      "options": [
+        "--near-edge",
+        ".1"
+      ]
+    }
+  ]
+}
