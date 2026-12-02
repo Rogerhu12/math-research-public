@@ -1,0 +1,60 @@
+{
+  "globalK": 104,
+  "M": 16,
+  "edgeElements": 96,
+  "localAngularOrder": 12,
+  "initial": {
+    "U": 2.736691285267813,
+    "Um": 1.2233965675292853,
+    "Ub": 1.5132947177385276,
+    "gradInf": 21.58327173769922,
+    "phaseDeg": 0.0,
+    "lobeScale": 0.0007080805649448685,
+    "equatorR2": 0.010369828808987572,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.271064314143162,
+    "minAreaRatio": 0.9993803485530967,
+    "faceStrainMin": -0.0035876755444201797,
+    "faceStrainMax": 0.002836614315323085,
+    "midStrainMin": -0.0006163335698913368,
+    "midStrainMax": 0.0005662531824361331
+  },
+  "final": {
+    "U": 2.736586590761694,
+    "Um": 1.2233005409801159,
+    "Ub": 1.5132860497815783,
+    "gradInf": 21.582659740196338,
+    "phaseDeg": 0.0,
+    "lobeScale": 0.000696349394362139,
+    "equatorR2": 0.010371279303371799,
+    "equatorR2AngleDeg": -0.0,
+    "maxDispMm": 9.27106243030953,
+    "minAreaRatio": 0.9993775921845064,
+    "faceStrainMin": -0.003589013474381985,
+    "faceStrainMax": 0.0028193132700159097,
+    "midStrainMin": -0.0006189478490304915,
+    "midStrainMax": 0.0005662484764469534,
+    "iterations": 1844,
+    "converged": true,
+    "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+    "whitenedGradInf": 9.550038123779466e-07,
+    "activeGradInf": 6.815396555106667e-05
+  },
+  "history": [
+    {
+      "U": 2.736586590761694,
+      "iterations": 1844,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "whitenedGradInf": 9.550038123779466e-07,
+      "activeGradInf": 6.815396555106667e-05
+    }
+  ],
+  "initialLocalGradInf": 0.5028431228666285,
+  "dofs": 3087,
+  "radialGlobalSpans": 124,
+  "angular": 176,
+  "solved": true,
+  "coordinates": "H150-normalized coefficients; U, Um and Ub are physical D150 N mm. Raw face strains and distance diagnostics in initial/final use H150 coordinates.",
+  "c": 0.8268001397201997,
+  "physicalEquatorR2mm": 0.008574975177105018
+}

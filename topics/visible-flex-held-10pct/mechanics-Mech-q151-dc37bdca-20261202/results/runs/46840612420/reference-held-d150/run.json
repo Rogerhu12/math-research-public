@@ -2,8 +2,13 @@
   "run_id": "46840612420",
   "job": "reference-held-d150",
   "source_sha": "d29c4138b627dcdf7db86bee272453c529511d94",
-  "lastStage": "K136",
+  "lastStage": "E96",
   "hashes": {
+    "E96/C1-K104.npz": "e2344519b82d5f2bab3a5cec93698a88d89fa1832ed27f70a11ae515b2f07ac1",
+    "E96/physical-G4.json": "31b25b3ef8667f34b4a10678071369c550922f9727adc249b20e589bb1a9b0cc",
+    "E96/predecessor.json": "3f9a16eb9fca81d2a9eae863ca156ebdd16827d87397f437c17e58033e66da9c",
+    "E96/solve-C1-K104.json": "98d8e9a9bf3462c9a28f64dba8af270a9a3f83d924bfdaa83df6608e64a18447",
+    "E96/stage.json": "2cad2ddfece6b6b99859c93e869e008b9c56aa8042b51fce5550c196efe88344",
     "K104/C1-K104.npz": "721b7be7d651cc5d8bd72fa6ad4844c51e05e38f03087c573c9836ae88a62b00",
     "K104/physical-G4.json": "43b39594e215b760a98adb03d05e72ae102471f702a281ed844cfb8de9ee2dbf",
     "K104/predecessor.json": "9d204020d90a0f9300be2e57b10c2fd019ea43751e63c67a0e6f78cac6f11e63",
@@ -14,7 +19,7 @@
     "K72/predecessor.json": "feedfd5e4cc182c45420f808f097d62fc5b9dff8170ed6155cf975166d52fd3b",
     "K72/solve-C1-K72.json": "be5de991fc7857397211a4d56e61843e0620e4df28e7dc0daea0643ddf5529c3",
     "K72/stage.json": "feb8dbba3931ce7ec447312b4be2ee7a8257265fe589c5f85bc81893d140dfa9",
-    "d150-B-convergence.json": "43ef744e254d81b982cad58d2bcf1822533af52dcd08535b585271add20dddf6"
+    "d150-B-convergence.json": "c65a21d4786addced9e4e7191d3b5fcb1836258b5d55be3dace2410438074ca4"
   },
   "note": "Each physical G4 comparison and whitened residual has its own acceptance flag."
 }
