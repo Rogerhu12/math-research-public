@@ -1,0 +1,128 @@
+{
+  "session": "Mech-q151-c813950b-20261202",
+  "purpose": "Passive manifest for force-root and energy-rise refinement on the two completed H150 0.6 mm 30 degree paths.",
+  "active_dispatch": false,
+  "size": "H150",
+  "h_mm": 0.6,
+  "alpha_deg": 30,
+  "source_run": 46932471762,
+  "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "source_native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "solver": {
+    "script": "scripts/amplitude_extrema_c813950b.py",
+    "subcommand": "solve",
+    "native": true,
+    "scope": "candidates",
+    "subdivisions": [
+      1,
+      2
+    ],
+    "parameters": "parameters/amplitude_critical_c813950b.json",
+    "source_direction": "from_A",
+    "independent_direction": "from_B",
+    "scope_limit": "One resolved sign-change interval in each saved history. This stage refines that local minimum, both endpoints and inward uphill energy; it cannot certify absence of narrower pairs outside the interval."
+  },
+  "inputs": [
+    {
+      "level": "P-F24-L12x16",
+      "artifact": {
+        "id": 15644268669,
+        "name": "q151-amplitude-c813950b-H150-h060-P-F24-L12x16-a30-46932471762",
+        "bytes": 232862,
+        "digest": "sha256:43bdc66ee3e4e854e7556d81e6700e6300b01374ed90d7cc5090fe93ec28dc09"
+      },
+      "receipts": [
+        {
+          "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_A.json",
+          "sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd",
+          "direction": "from_A",
+          "source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+          "case_id": "H150-h060",
+          "level": "P-F24-L12x16",
+          "brackets_C_mm_force_N": [
+            [
+              3.590971054328581,
+              4.488713817910729,
+              -0.7940153731840036,
+              0.20810965857047306
+            ]
+          ]
+        },
+        {
+          "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_B.json",
+          "sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847",
+          "direction": "from_B",
+          "source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+          "case_id": "H150-h060",
+          "level": "P-F24-L12x16",
+          "brackets_C_mm_force_N": [
+            [
+              3.5909710543285795,
+              4.488713817910729,
+              -0.7940153731844162,
+              0.20810965857071215
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "level": "P-F24-L24x32",
+      "artifact": {
+        "id": 15647780086,
+        "name": "q151-amplitude-c813950b-H150-h060-P-F24-L24x32-a30-46932471762",
+        "bytes": 660380,
+        "digest": "sha256:5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285"
+      },
+      "receipts": [
+        {
+          "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+          "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+          "direction": "from_A",
+          "source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+          "case_id": "H150-h060",
+          "level": "P-F24-L24x32",
+          "brackets_C_mm_force_N": [
+            [
+              3.5909710543285813,
+              4.488713817910726,
+              -0.871272327581437,
+              0.14830448801492999
+            ]
+          ]
+        },
+        {
+          "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+          "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334",
+          "direction": "from_B",
+          "source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+          "case_id": "H150-h060",
+          "level": "P-F24-L24x32",
+          "brackets_C_mm_force_N": [
+            [
+              3.5909710543285813,
+              4.488713817910727,
+              -0.8712723275750767,
+              0.1483044880342508
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "comparison": {
+    "required_relative_change": 0.02,
+    "fields": [
+      "extremum_count_and_order",
+      "C_mm",
+      "U_J",
+      "k_N_per_mm",
+      "barrier_over_start_J",
+      "largest_uphill_J",
+      "uphill_from_C_mm",
+      "uphill_to_C_mm"
+    ],
+    "retain_output_on_failure": true
+  },
+  "state_policy": "Verify the artifact digest, each small source receipt SHA and the stored coefficient SHA at every imported fraction before use; retain independently polished root state hashes."
+}
