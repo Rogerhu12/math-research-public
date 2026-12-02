@@ -1,0 +1,121 @@
+{
+  "source": "7efc082502cb1cc89b84a0bb583188ef4518aab0d6c18a5e3f1d46ab702b1270",
+  "reduced_source": "5d8eeddcc0fbdceb02a2f4283132039bc0c8ac4ce62cc6fe2e58f24f1e91139a",
+  "replay": "348c75c9aad2e16df6c4c9be5e89511615ccb9d171afcf051375f3858eb8338b",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "levels": {
+    "40": {
+      "seed": {
+        "tau": 0.0,
+        "total_original_rows": 158274,
+        "reduced_rows": 79137,
+        "physical_cut": "78ae14537da9ec60a1f13b394f25bcd20510a96ab5b94a7481be29e7355c733d",
+        "full_analytic_matrix": "bb3d77206f737bd11ae30a5b78d3f760aec3f7278dfa9d6561f11dbd47a55034",
+        "original_assembled_normalized_slope": "8bab132f524f3d9782fc27059ccb583f6f68f448883de67e822ea0a0463626d0",
+        "full_source_base": "69c59f3b93aa2e7530e1774dd1e2caa74c2eaa91d2be82ce23cd12174782571e",
+        "domain": 0.9936173010235672,
+        "offset_reduced_rows": 1.2713109617764615e-15,
+        "all_original_graph_rows": 3.3545321927265677e-15,
+        "nodal_original_residual": 3.354569034355849e-15,
+        "new_radial_derivative_minus_saved": 5.773159728050814e-15,
+        "reduced_vs_original_retained_rows": 0.0,
+        "trial_direction": [
+          "95289afaf1977db27310bfb7f417e8f3492278a9d67e1713e416f9a717c91938",
+          0.137
+        ],
+        "original_node_differential_reinsertion": [
+          2.8408992613351878e-14,
+          4.647896613012301e-16
+        ],
+        "radial_derivative_max": 30.000833703716758,
+        "radial_derivative_centered_difference_max": 1.14166764930701e-08,
+        "midpoint_endpoint_derivative_max": 18719.145592786732,
+        "midpoint_endpoint_centered_difference_max": 2.1127198124304414e-07
+      },
+      "partial": {
+        "tau": 0.32327447143554694,
+        "total_original_rows": 158274,
+        "reduced_rows": 79137,
+        "physical_cut": "78ae14537da9ec60a1f13b394f25bcd20510a96ab5b94a7481be29e7355c733d",
+        "full_analytic_matrix": "bb3d77206f737bd11ae30a5b78d3f760aec3f7278dfa9d6561f11dbd47a55034",
+        "original_assembled_normalized_slope": "8bab132f524f3d9782fc27059ccb583f6f68f448883de67e822ea0a0463626d0",
+        "full_source_base": "69c59f3b93aa2e7530e1774dd1e2caa74c2eaa91d2be82ce23cd12174782571e",
+        "domain": 0.9936173010233754,
+        "offset_reduced_rows": 2.9469439209277466e-11,
+        "all_original_graph_rows": 2.9469439209277466e-11,
+        "nodal_original_residual": 5.508157320521038e-15,
+        "new_radial_derivative_minus_saved": 8.231537673708544e-11,
+        "reduced_vs_original_retained_rows": 0.0,
+        "trial_direction": [
+          "95289afaf1977db27310bfb7f417e8f3492278a9d67e1713e416f9a717c91938",
+          0.137
+        ],
+        "original_node_differential_reinsertion": [
+          1.4223571532254133e-14,
+          2.327057849060323e-16
+        ],
+        "radial_derivative_max": 30.001055265806485,
+        "radial_derivative_centered_difference_max": 1.4442584628238109e-08,
+        "midpoint_endpoint_derivative_max": 18719.145592786732,
+        "midpoint_endpoint_centered_difference_max": 2.1126834326423705e-07
+      }
+    },
+    "48": {
+      "seed": {
+        "tau": 0.0,
+        "total_original_rows": 189538,
+        "reduced_rows": 94769,
+        "physical_cut": "c38b302192d21842ef5a7783d3b4672c7eaa4c78fbcd88ae842e6cc677647525",
+        "full_analytic_matrix": "22390154127353261c9000610d38acad10651c73e30c1309ad1ec503b0bfb13b",
+        "original_assembled_normalized_slope": "badd4cd02b877d69ce67865e29efac596004c381fe38aaa5d64da1c3d4f91c97",
+        "full_source_base": "55570909fdd5517c50f2c5e7673788535202fb709553eb6e8f11e0fbb001a950",
+        "domain": 0.9936173010235672,
+        "offset_reduced_rows": 1.2725517062255114e-15,
+        "all_original_graph_rows": 3.356484279104996e-15,
+        "nodal_original_residual": 3.356303757831826e-15,
+        "new_radial_derivative_minus_saved": 5.773159728050814e-15,
+        "reduced_vs_original_retained_rows": 0.0,
+        "trial_direction": [
+          "1fc7be3acbdacf8be1f44993156653ce723b6157129d684dcbd8e6190ad61f6a",
+          0.137
+        ],
+        "original_node_differential_reinsertion": [
+          1.5980856197780624e-14,
+          2.845213748816688e-16
+        ],
+        "radial_derivative_max": 27.770204381504538,
+        "radial_derivative_centered_difference_max": 1.8213476948858442e-08,
+        "midpoint_endpoint_derivative_max": 3431.9686267317047,
+        "midpoint_endpoint_centered_difference_max": 4.892706328973873e-07
+      },
+      "partial": {
+        "tau": 0.02480370556640625,
+        "total_original_rows": 189538,
+        "reduced_rows": 94769,
+        "physical_cut": "c38b302192d21842ef5a7783d3b4672c7eaa4c78fbcd88ae842e6cc677647525",
+        "full_analytic_matrix": "22390154127353261c9000610d38acad10651c73e30c1309ad1ec503b0bfb13b",
+        "original_assembled_normalized_slope": "badd4cd02b877d69ce67865e29efac596004c381fe38aaa5d64da1c3d4f91c97",
+        "full_source_base": "55570909fdd5517c50f2c5e7673788535202fb709553eb6e8f11e0fbb001a950",
+        "domain": 0.9936173010235525,
+        "offset_reduced_rows": 1.3479919299546372e-11,
+        "all_original_graph_rows": 1.3479919299546372e-11,
+        "nodal_original_residual": 3.956417365034363e-15,
+        "new_radial_derivative_minus_saved": 8.184357358498318e-11,
+        "reduced_vs_original_retained_rows": 0.0,
+        "trial_direction": [
+          "1fc7be3acbdacf8be1f44993156653ce723b6157129d684dcbd8e6190ad61f6a",
+          0.137
+        ],
+        "original_node_differential_reinsertion": [
+          2.0574432088751968e-14,
+          3.6630478370254906e-16
+        ],
+        "radial_derivative_max": 27.77021042087153,
+        "radial_derivative_centered_difference_max": 1.7576137878450027e-08,
+        "midpoint_endpoint_derivative_max": 3431.9686267317047,
+        "midpoint_endpoint_centered_difference_max": 4.892692686553346e-07
+      }
+    }
+  }
+}
