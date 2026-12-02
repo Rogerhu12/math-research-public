@@ -99,10 +99,17 @@ class Basis:
         m=-1.+ps
         # The homogeneous derivative Lref'=a' Nref holds whenever rad>0.
         integrand=pss/a**2+ap*(corr+pu/a)
+        valid_reference=bool(np.min(rad)>.04)
+        if not valid_reference:
+            # On a clipped trial Lref' need not equal a' Nref. Integrate
+            # the full first Codazzi equation instead of borrowing that identity.
+            integrand=integrand+ap*nref
         integral=cumulative_simpson(integrand,dx=self.z[1]*self.b,axis=1,initial=0.)
         integral[:,exact]=0.
         k=self.core.frame(t)[4]
-        l=lref+(k-lref[0])[:,None]+integral
+        l=k[:,None]+integral
+        if valid_reference:
+            l=l+(lref-lref[0])
         return a,ap,app,rad,l,m,n
 
     def develop(self,angles,x,full=False):
@@ -202,6 +209,13 @@ class Basis:
         su=np.max(np.linalg.norm(st-a[::2][None,:,None]*fr[:,:,:,0],axis=2))
         fdv=np.gradient(p,self.b*np.pi/self.n,axis=1,edge_order=2)
         crosscheck=float(np.max(np.linalg.norm(fdv-fr[:,:,:,1],axis=2)))
+        # Independent differences of the actual reconstructed tensors verify
+        # both linear equations, including trial profiles outside the regular
+        # homogeneous reference chart. The seam of L is tested separately.
+        ds=lambda w:np.fft.ifft(1j*freq[:,None]*np.fft.fft(w,axis=0),axis=0).real/self.core.d
+        du=lambda w:np.gradient(w,self.b*self.z[1],axis=1,edge_order=2)
+        cd1=du(l[:ns])-ds(m[:ns])/a**2-ap*n[:ns]
+        cd2=du(m[:ns])-a*ds(n[:ns])
         gc=np.stack((geom.dot(st,st),geom.dot(st,fr[:,:,:,1]),
                      geom.dot(fr[:,:,:,1],fr[:,:,:,1])),axis=-1)
         target=np.stack((a[::2]**2,np.zeros_like(a[::2]),np.ones_like(a[::2])),axis=-1)
@@ -213,6 +227,9 @@ class Basis:
                  transported_longitudinal_derivative_error=su,independent_meridian_velocity_error=crosscheck,actual_Gram_error=geom.relative_eigen_error(target,gc),
                  positive_gauss_mass=d['positive_mass'],required_mass=4*np.pi,
                  min_warp=float(a.min()),min_background_radicand=float(rad.min()),
+                 analytic_homogeneous_chart=bool(rad.min()>.04),
+                 first_Codazzi_difference_Linf=np.max(abs(cd1)),second_Codazzi_difference_Linf=np.max(abs(cd2)),
+                 first_Codazzi_difference_RMS=np.sqrt(np.mean(cd1*cd1)),second_Codazzi_difference_RMS=np.sqrt(np.mean(cd2*cd2)),
                  max_abs_principal_from_II=float(np.max(d['curvature'])),frame_orthogonality=float(sr),
                  exact_collar_flux=-1.,homogeneous_C=self.C,background_sign=self.sign)
         if physics:
