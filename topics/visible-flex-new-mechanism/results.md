@@ -182,3 +182,5 @@
 ## 2026-12-02：实际闭载体正PL图及有限双帽独立验算
 
 [实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得0剩余接触闭torus、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
+
+- **2026-12-02 / 真连续局部skin图充分条件已证明**：[强凹对偶、全真柱转移与局部tube注入](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)。完整证明52d53经root复核；首次源94871289已修梯度常数2sqrt(2gap)，尚无实际pass。有限skin不因此等于原P，全reach与同g另需完成。

@@ -59,3 +59,7 @@ native NPZ63fb66a6…、annulus477dc7ae…、diskbcfd6eb2…都存官档。初Di
 ## 继续分工与执行
 
 cap_metric_completion接真双帽/逆函数回报与代数三口；exact_jet_extension接真affine/完整连接及共同g真实位场；constructive_global_route接native正图、真实调和/全材注册/精确保护带；root接edge/aux、独立审查和native提交。每真结论立推，NFF实际pull --rebase直到成功，不force。至少每小时真pull；最后17:37，下次不晚于18:37 UTC。失败退避仍推导，直到README全部通过。R520/H118/H116/H101/Cubic/R940及全部旧open归档不关闭、不重做。
+
+## 真柱局部图：已证，首次有向数值待返
+
+[全局强凹对偶到真Frenet柱的完整证明](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)给同节点primal/dual gap→完整梯度误差、全参数Taylor、唯一局部graph及整tube注入。root发现首次代码遗漏sqrt2，未运行即修为94871289；证明52d53本来正确。首次true-local-skin-graph只读已核true_generators/exact_finite/core/support官档，三个宽3/200、3/100、3/50，4096纵点及有向整数/有理连续覆盖；不重Frenet、网或射线。通过也仅给C1,1局部图，不借成全reach或真保护带。

@@ -65,3 +65,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 [完整实返地址/费用/状态](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156第一次得到0接触闭torus及45790面全正有理UV图，但23叶λ比22.87–83.86。马上从三份NPZ接真实pinned harmonic和whole PL phase，不重网/射线；其core rim误差.00133仍需改成真正保护带及C²。
 
 46933999522有限双帽同幅.0005的最大真实Gram随9/13/17下降到.000221435，仍未过；history=[]表示共同设计没有成功，17首场offgrid .425101。fixed17 NPZ已存，下一步扣真正首场、保全l/m/n/Gauss并跨l零，不能以正l坐标失效声称排除或以配点残差冒完整PDE。
+
+[真Frenet有限柱图定理](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)完整给出连续转移和局部注入；94871289首次有向程序按同节点强凹gap算全部梯度，原13db遗漏sqrt2已在运行前更正。实际graph尚待返回；之后必须真正换成精确P领并验证全reach/Killing，不能把近图当相等。
