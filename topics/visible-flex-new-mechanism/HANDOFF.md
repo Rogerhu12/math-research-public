@@ -53,12 +53,8 @@ d0af/46928488379完整两极Hopf：细.05/.1全Ω .0344968/.163225、切Codazzi 
 
 [本次全部真实返回/费用/hash](notes/2026-12-02-actual-certified-fourth-jet-and-global-finite-inputs.md)。R520/H118/H116/H101/Cubic/R940等旧open沿本页归档链完整保留。每真正返回或完整证明立即push并更新；直到所有完成标准，不以阶段或无输入停下。
 
+## 队列中的具体接续
 
-## 17:18 UTC：原生同步排队期间的两个新具体入口
+native46931747958/job143642015963仍等待runner；同暂存分支只顺序追加，每次main同步将真pull并立查双README。17:18新增341c1b14 actual edge/aux探针，只看实际8未决盒，不重全cover/射线；fadd44ca逆函数初g首次2048行/少量自适应，独立DOP853只精化新材料。17:23[真Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已证明，SL2图恒保Gauss，d阶时间输入的两Codazzi分子≤6d，≤7矩可消；余下方程未解。后继27c015纯解析接口须等新affine实际态，不冒跑。
 
-native46931747958/job143642015963仍等待runner；保持同一暂存分支顺序追加，未声明已推main，不停研究。341c1b14只消费46929729184实际8个未决盒，从同真实cloud恢复相同位置函数并检查全生成元minpower；参数化上边/aux等power且纵向驻点的两条真实局部线，数值验证其是否可能活跃，不重全cover或射线，不把近似线当reach反例。fadd44ca首次函数式逆材料计算，首Robin由公式严格固定，2048个新w材料+有限自适应，真球闭合/物理D曲率/三阶配对，保存全部后态；只对新有希望材料独立DOP853精化。其宏腰量明确条件式，尚无有限族。两个新workflow只运行本课题计算，源/config/hash齐备。
-
-
-## 17:23 UTC：逐点精确Gauss的新全时图已证明
-
-[双真Gauss图与有理全时Codazzi分子](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已根全文推导核：在真实混合球B非零下，J⊥两自由场的平方根图或SL2有理图逐点保持det B=K，跨K=0及脐点无除K；d阶时间多项式输入的剩余Codazzi分子最高6d，可系数全时闭合。实际环parallel正常曲率给全域|B|正下；6个Cartesian对称场乘全scalar覆盖全部自由束。对piecewise C1_t(C2_x)闭同g路径，Stokes给总均曲率不变，另≤6 conformal散度矩；真非脐稠密使≤7标量隐函数Gram可逆。这不假设混合Codazzi逆可解，不声称有有限全族。后继只从新affine实际场继续，不重旧Hopf；隐式时间矩校正非多项式时不套6d截断。
+17:32本批de284febe真Cartesian皮cut正图，原失败半转NPZ仅地址校验；先保存新native并排非邻接触，未过立即block，过后再切annulus/disk及正权坐标，全UV面符号/总面积有理查。源/config保留，新射线0；真正C2与保护真领和共同g仍须。新[单切环带调和标量定理](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)把完整Killing化为真实λ沿H叶恒定并保证精确领；近似另查双rim。新[有节点透明层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)保所有偶齐次Robin却改变非线性强迫并给厚度成本，待新函数输入实际后接，不重旧材料扫描。前H与完整open逐字归档在本次notes，旧义务全保。

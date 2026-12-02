@@ -157,3 +157,6 @@
 
 
 - **2026-12-02 / 全时间精确Gauss规约已证明**：[两全局曲率图、SL2有理形式及最高6d的真实Codazzi分子](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)。跨抛物线/脐点无除K，实际混合球|B|有正下；六Cartesian响应覆盖完整两自由束；≤7全局矩可由标量隐函数消掉。仍须真正解剩余两空间方程及全部有限几何门。
+
+
+- **2026-12-02 / 两条新完整构造已证明**：[有节点负层的偶齐次透明与真实非线性传递](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)，有实际闭母线并列出厚度成本；[固定真实核心的环带单标量全Killing等价](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)，双rim标记及保护开领精确匹配。尚无同时满足全部宏幅/全时几何的有限族。

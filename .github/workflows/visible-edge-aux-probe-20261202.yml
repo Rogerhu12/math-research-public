@@ -105,7 +105,7 @@ jobs:
               if (result/'summary.json').exists():
                   data=(result/'summary.json').read_bytes();doc=json.loads(data)
                   receipt.update(summary_sha256=hashlib.sha256(data).hexdigest(),summary_bytes=len(data),
-                     reported_internal_ns=doc.get('exclusive_science_ns',doc.get('elapsed_ns')))
+                     reported_internal_ns=doc.get('science_ns',doc.get('exclusive_science_ns',doc.get('elapsed_ns'))))
                   if cfg.get('kind')=='joint_cap':
                       print('JOINT_CAP_STATUS '+json.dumps({k:v for k,v in doc.items() if k not in ('actual_seed_measurements','joint_candidates')},allow_nan=False),flush=True)
                       for row in doc.get('actual_seed_measurements',[]):
