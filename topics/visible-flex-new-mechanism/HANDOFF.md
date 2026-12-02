@@ -58,3 +58,5 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 [逆函数2436行、独立加密及两个新三阶零的完整短记录](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)给下一轮精确浮参数及全官档地址。
 
 [连续frontier的8盒实际edge/aux接触读数](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)已保目标、两极值/原标签、源/费用和scope；全域reach仍开。
+
+2026-12-02 18:46:08 UTC：native46939491627/job143671326844已实际private pull18:37:36/1c28b28ffbef28bf24a5e3d35d5ea8165ae5a505；public18:37:38在首b22e045 rebase冲突退出，检查HEAD71035639a739185d69354a1c7cd743c2953a3e4c双README仍旧blob。未成功推，不替换最近成功18:25记录。新版native只自动合并已逐字核定为两个自动pull字段的冲突；两侧实质文字改变则输出三个版本供root具体合并，绝不盲选ours/theirs。旧失败收据art15639808028/1084B ZIPdee218aa78dbbeea1fc599d0d2dd0d1f30dedf207044f9891b0f11cec3e95034；继续实际rebase与push。
