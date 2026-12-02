@@ -81,3 +81,37 @@ The material metric itself is one Codazzi field. An actually known immersion con
  C_F=\operatorname{Hess}_g F(K)+G(K)g,\qquad G'(s)=sF'(s).
 \]
 The alternating covariant derivative of the Hessian of $f$ on a surface is $-K(df_i g_{jk}-df_j g_{ik})$ in the positive-sphere curvature convention. Thus $dG=K\,dF$ cancels it. Use sufficiently regular $F,g$ that the displayed tensor is Lipschitz (for example smooth data); a localized formula must likewise have matching tensor traces across its support boundary and the asserted regularity. The formula does not differentiate the $K$ of an arbitrary $C^2$ spline through its knots. Global elliptic recovery of Codazzi fields from allowed traces gives further inputs, as in the [single mean-curvature field construction](R940B11-one-mean-curvature-field-on-the-fixed-material-sphere-and-recovery-of-the-full-position.md). The [sharp fixed-metric Gauss calibration](R935-the-sharp-global-Gauss-curvature-budget-on-one-fixed-sphere.md) supplies an exact Gauss seed for a complementary approach; it does not supply a Codazzi basis or a real algebraic arc by itself.
+
+## Complete rational time dependence and the first possible three-field loop
+
+In a space of dimension at most two, $\mathcal Z$ has at most four points. Choose $p_0$ with $K_0=K(p_0)>0$ by Gauss–Bonnet. For $r=2$ let $Q_p(z)=\det(g^{-1}b(z))(p)$. Every solution direction $[z]\in\mathbb{RP}^1$ annihilates the homogeneous binary quadratics $K_0 Q_p-K(p)Q_{p_0}$. If one is nonzero, it has at most two real projective roots; on each direction $Q_{p_0}=K_0$ fixes at most two vectors. If all vanish identically, $\mathcal Z$ is exactly that one positive level set. The determinant on the symmetric $2\times2$ matrices has signature $(1,2)$, as seen in trace and traceless coordinates. Its pullback $Q_{p_0}$ has at most one positive direction. Its nonempty positive level in two dimensions is a hyperbola or two parallel lines and would be unbounded, contradicting compactness. The cases $r=0,1$ follow at once from $K_0>0$. Thus a continuous nonconstant arc needs at least three independent Codazzi fields on this sphere.
+
+Suppose now the coordinates of $b(t)$ in a finite Codazzi basis are rational functions of a *scalar* real parameter $t$, with scalar numerator coefficients and a common scalar denominator. They need satisfy the full Gauss identities initially only on an open interval on which the denominator is nonzero. Clearing the denominator extends all those identities to every real point away from its zeros. Compactness of $\mathcal Z$ bounds all coordinates there. Each genuine real pole is consequently impossible, and the real point at infinity is removable in the coordinate $1/t$ as well. After canceling common factors, the curve extends real-analytically over $\mathbb{RP}^1$. The normalized global development returns to exactly the same position and frame on completing this parameter loop. This says nothing about the embedding or reach on the extension beyond an originally tested interval. A spatially varying denominator need not give coefficients in a fixed finite-dimensional spatial space, so this argument cannot simply be applied to such a chart.
+
+For a nonconstant curve the reduced common denominator has degree at least two. Its lowest possible degree is a real quadratic without real roots. Since every numerator then has degree at most two, after an affine real reparameterization $u=(t-a)/b$, $b>0$, the functions have denominator $1+u^2$. With $u=\tan(\theta/2)$ the entire second form is precisely
+\[
+ b(\theta)=C_0+C_1\cos\theta+C_2\sin\theta
+\]
+for fixed real Codazzi fields in $V$. Conversely this display is rational of the indicated type. Write $D(A,B)$ for the polarized determinant of $g^{-1}A,g^{-1}B$. Expanding all five Fourier coefficients of the full Gauss identity gives the necessary and sufficient global spatial equations
+\[
+ \begin{gathered}
+ D(C_0,C_1)=D(C_0,C_2)=D(C_1,C_2)=0,\qquad
+ \det(g^{-1}C_1)=\det(g^{-1}C_2),\\
+ \det(g^{-1}C_0)+\det(g^{-1}C_1)=K .
+ \end{gathered}
+\]
+Any independent triple satisfying them yields a genuine full parameter loop of closed fixed-metric immersions by the preceding construction. They are testable in the same finite evaluation space. In particular the common oscillatory determinant is nonpositive pointwise: a positive determinant direction in the Lorentz-signature matrix space has a negative definite orthogonal plane and cannot have an orthogonal direction of the same positive norm. The existence of one physical infinitesimal bending alone gives only its orthogonality to the initial form, far short of the five displayed equations. Higher-denominator curves or nonrational arcs are also allowed by the finite quadratic model.
+
+## Exact spatial columns on an actual rotational material
+
+On an arclength rotational material $g=dt^2+p(t)^2du^2$, use here $t$ for *spatial meridional distance*. In its circumferential and meridional orthonormal frame take a symmetric second-form tensor with entries $l=L(t)\cos(ku),\ m=M(t)\sin(ku),\ n=N(t)\cos(ku)$ for integer $k\ge1$. Its two homogeneous Codazzi equations are
+\[
+ (pL)'=kM+p'N,\qquad (p^2M)'=-kpN .
+\]
+These equations, which do not involve Gauss, give globally admissible spatial controls on the [actual thick slow-entrance reference](R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md), without shooting or differentiating the knots. Choose a compact subinterval of one genuinely smooth piece away from its poles where $w_k=k^2/p^2+(p'/p)'$ is nonzero. For any smooth $A$ supported in that subinterval put
+\[
+ F=A'/w_k,\qquad M=kF/p^2,\quad N=-F'/p,\quad
+ L=\big[A-(p'/p)F\big]/p .
+\]
+Both Codazzi equations follow by differentiation, using $A'=w_k F$. The fields extend by zero across both ends with all traces and give independent global Codazzi columns from disjoint supports; a constant longitude shift gives the other angular phase. If $w_k$ vanishes identically on a smooth open piece, one may there use $A=0$ and any compactly supported $F$. On a genuine negative-curvature rotational bend with $|p'|\le1$, $w_k=(k^2-(p')^2)/p^2-K>0$ for $k\ge2$. The true full first bending of the rotational cap supplies a distinct noncompactly supported Codazzi column by linearizing the fixed-metric equations, to be used with the reference second form and the actual pole and waist constraints. These constructions supply exact inputs for the quadratic model. A localized control by itself does not establish an arc, satisfy a prescribed first velocity, or change a fixed far trace.
+
