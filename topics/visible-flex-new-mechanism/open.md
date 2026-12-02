@@ -14,7 +14,7 @@
 
 当前4a3e5b3首次全annulus+非线性正则Hopf盘，消费刚测的新真实材料；共同参数在0/.006/.018设计完后冻结，以同幅值0至.4做径向9/13/17、角3/4/5空间精化。必须读完整真正三Gram、极/接缝C²、全空间方程和位姿；有限常模monodromy只解一个冗余缝条件，不保证存在。每个collocation态先保存，0586a58材料伴随只从实际NPZ继续，不重复原拟合。
 
-[逆函数材料](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)自动构真正闭初g和精确首模；fadd44首次新w行与三阶/真几何检查已准备，不再反复搜首Robin。条件式宏腰量不证明有限路径。[有节点负层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)给新的偶齐次透明而非线性不透明方向，并明确Dκ成本；完整三/五阶兼容仍须实际解决。新真flat-port的有理材料方向尚在推导，不能凭表达式假定根。
+[逆函数材料](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)自动构真正闭初g和精确首模；fadd44首次新w行与三阶/真几何检查已准备，不再反复搜首Robin。条件式宏腰量不证明有限路径。[有节点负层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)给新的偶齐次透明而非线性不透明方向，并明确Dκ成本；完整三/五阶兼容仍须实际解决。[规范锥长多项式条件](results/R938-polynomial-first-and-cubic-traces-on-canonical-conical-lengths.md)已完整证明：一般Hj多仿射、I3清分母后每长≤10；首模驻点口≤6。真实球尾与均值闭式包含在内。须保物理正性并分别处理H4=0/消元分母0，优先消费actual长cone/逆函数新材料；多项式化不假定存在三阶或第五零。
 
 旧105长帽、异帽负宽、首52配对、旧222/908、短螺旋盘＋正K短环全圈排除、独立极钟、球盘、负K参考、Cubic类有限排除及其全部义务沿完整前open保留；不重新做已登记结论。
 

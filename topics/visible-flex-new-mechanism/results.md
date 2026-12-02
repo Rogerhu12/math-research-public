@@ -164,3 +164,7 @@
 ## 2026-12-02：真实Hermite核上的解析相对框限制
 
 [完整证明](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)：只需一个非恒物理弧长多项式曲率单元，周期实解析的相对框系数若使原生纵向Gram与纵向材料坐标无关，法/切偏移必须为零，不能给闭torus。辅助多项式解析延拓不延拓真实分段曲率；重参数化与世界坐标形变仍开放。
+
+## 2026-12-02：规范锥长的有限多项式兼容
+
+[完整证明](results/R938-polynomial-first-and-cubic-traces-on-canonical-conical-lengths.md)：每个齐次Robin迹对各零势锥长多仿射，完整真三阶迹为N/(χ⁴H4)，N每长≤10；所有切口首模驻点时首共振自动保留、次数≤6。真二阶均值和整个规范球尾都有闭式。一般支必须另施H2=0及几何正性；不把分母穿零或浮点插值当根证书。

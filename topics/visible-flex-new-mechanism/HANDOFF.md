@@ -15,48 +15,38 @@
 
 闭连通M；全时C2嵌入与C2连续；同g/参数/[0,1]三相对Gram全域≤1e−6且空间/频率/时间真加密到solver/机器容差。D=diamF0，真材扣全O3+平移δmat≥.3D，独立整像δE>0；全时reach≥.1D；可重建若干<5MB网格及严格存在缺口。随后.5D/最大值。有限jet、初态、开带、样本均不替代完整族。
 
-## R938：严格四阶完成，有限真形继续
+## 当前已证与真正缺口
 
-[同一个厚闭初面完整四阶已证明](results/R938-a-certified-nonrigid-fourth-order-spatial-jet-on-one-thick-closed-material.md)：6af29575/46928487508真4D CAPD盒同时p/R2/R4/R32，中心b=.40529881404883278358,v=.08156020991478177234,T=.74120113249613396172,c4/64=.576963552476839635；半径[2e−10,8e−11,3e−10,1e−7]，最大Krawczyk比<.000645。整盒4/6/8非共振，reach≥.235,D<2.181073，完整全空间V1…V4；不能借邻近浮第五或宏腰幅当严格有限路径。summary ce5ca3da…，art15633961271/5462 ZIP3ffe0d84…；外329186198995/内328998107217ns。
+[完整前页](notes/2026-12-02-state-before-polynomial-conical-ports.md)逐字保存已读输入、费用、失败和归档链；[17:37主批实返](notes/2026-12-02-actual-certified-fourth-jet-and-global-finite-inputs.md)给四项全部run/hash，勿重跑。
 
-原908扫描/3原cubic/旧222/异帽负宽及原2f959真1/2/3空间入口不重跑。07580/46923343894真空间富集失败：s=.5 Gram.1448，s=1 Gram1.28527/κ72.4/材.3249，独立XYZ证实真失败；dense1ba12f14…与controls25829fe7…留art15628807481。原I5三网约4.02063725e11及旧两valley同正不重做。
+- R938：6af29575/46928487508在同一真实厚闭初面上严格构造非刚体V1…V4；4D CAPD根最大Krawczyk比<.000645，整盒4/6/8非共振，初reach≥.235/D<2.181073，完整证明在results。有限路径、宏幅和第五兼容均未由此推出。89c09e1/46929729200新d28/36和18条全尺度路径无第五变号；d28入口失败不排路径。d44长cone x.35新I5≈1.78945e11，κD/10≈.96305，更长会薄。不重复这些方向、旧908/222或07580真实空间富集失败。
+- R935：d0af/46928488379全Hopf细.05/.1全Ω .0344968/.163225，三Gram.00079123/.00317772和材比.00738/.01453粗细平台，四套实际场存art15633940311。旧secant/W2/W3及两极规范结果均已登记。现在要解完整两Codazzi，Gauss有理图已逐点精确消掉第三分量；节点全时包络不是全空间证书。
+- 真常挠率带：真实200段Hermite闭根、全窄带、全原连续点对滚动兼容已证。削权后的连续aux全域reach仍开；finite有理初厚/Betti不得转借。d2017304/46925676845真phase2351055684150053/2251799813685248给全O3材料lower=.6585164101675685、/Dupper=.3000252241147526严格通过；Dupper=2413285256921/1099511627776。只有找到合格闭同g载体才能组合，不改变材料身份。
+- dual f67bc64/cd7f0c6/46929729184续真实前沿，8m访问仍5449716未决，例集中aux49161与上边348xx；不是薄反例。frontier69e0fb86…/art15631878171；不盲扩budget。652ff28条件torus需真连续gradient。
+- f36433e/46929729014首次物理半转种子失败：粗/细4758/8874穿插，fine局半径6.68e−5、phaseGram1.49e5，所有实际步拒绝。NPZ7cb4dbc8…/art15632992562只复用定位，禁止重射线或在自交初态盲加模。必须从新的Cartesian零面进入。
 
-89c09e1/46929729200已实返：d28/36新I5约1.0837e12/1.4505e12，18新全尺度路径无变号；d28各入口失败不可称路径排除。d44长cone x.35新I5≈1.78945e11且κD/10≈.96305；更长cone会薄。summary0c8d3140…/267886B，art15634456821/54519 ZIP1324bc95…；外158812122402/内157926188639ns。前46928487406仅转录ZIP哈希错、科学0，已修d44d206。
+## 五个首次科学输入已排队
 
-本批4a3e5b3（78f29仅选择过滤修复）首次真实annulus全非线性+正则Hopf盘BVP，消费上述新g，不重07580；3材料参数跨0/.006/.018同设计后固定，径向9/13/17和角3/4/5同幅加密至.4，全部collocation态先保存，再独立XYZ/三Gram/极和接缝。后0586a58真物理伴随只能从返回NPZ接。有限常模monodromy cd69957、真锥局域横截e14447已刊。新增逆材料函数5110f9：任意w构真闭面+精确首模，R75旧坐标不重登记，未称统一宏幅。
+17:37:08主批真正push b117d05867c078c0425bb8084622275f492dfbcb，以下run已触发但本页写入时尚无真正科学返回。科学费只按真实单次外/内计，重叠不相加。
 
-## 真实连续皮面：材过门，整体厚与共同g载体仍开
+| 路线 | 首次run / job | 已复核源 / 后续 |
+|---|---|---|
+| 完整仿射连接 | 46933999313 / 143650468706 | 1f8d6158；消费真实细.1 NPZ。五共同g控制先设计后固定；前两层同幅，第三1.5倍不是精化。保存全连接态后独立XYZ/三Gram/全O3/新D。 |
+| 真有限双帽 | 46933999522 / 143650469720 | 4a3e5b3c；只消费global-fifth新材料。真annulus+正则Hopf盘，三共参跨幅设计后固定，9/13/17同幅精化；全部collocation先保存。0586a58伴随仅接实返NPZ。 |
+| 逆首模材料 | 46933999476 / 143650469067 | fadd44ca；新w函数自动首Robin，首次2048行/少量自适应，独立DOP只精化新材料。不重复原shape/新18方向。 |
+| 真edge/aux诊断 | 46933999513 / 143650469577 | 341c1b14；只看actual8未决盒/真实三维powers与边驻点，不重全cover。负充分条件差不是reach反例。 |
+| Cartesian cut载体 | 46933999156 / 143650468312 | de284feb；真852削权中心网先保存，非邻接触浮筛后17轴有理分离，未过即block。过后annulus/disk/正权UV有理符号。--resume-native防重提取。 |
 
-finite12心601d59/46915610070全有理R∈[.224279867937642,.224279867937643]、D∈[2.194512477457522,2.194512477457525]、Betti[1,1,0,0]过；不能转借真连续。5a91c02/46918772533真实200段Hermite闭根/全窄带已证，不重Newton/tet，spec SHA2e45ef2c…保小文本；true_generators SHA2d41d7d9… art15629370732。
+native46933736779是前一分支自动追加事件的同步排队，不是新科学。当前后继暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface顺序追加新证明，每结论即时推暂存并由native真pull/push main。
 
-support46921962104证Dupper=2413285256921/1099511627776，Dlower2.19485582648。allpair46921962065全原连续点对严格过，远未决0；前两aux平方半径削到331303815295/4398046511104与205487401947/4398046511104，末544183962262603/9007199254740992。旧权全域反例登记不重。
+## 新完整证明与下一实际接续
 
-d2017304/46925676845真phase2351055684150053/2251799813685248，全O3材lower.6585164101675685，/Dupper=.3000252241147526严格；margin/4标号内缩、平台余长>0。summaryf889fb53…art15631019114/2036，外1087130174/内323076936；完整有理推论已刊。
+- [两全局Gauss图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)：SL2有理图恒保Gauss，跨抛物/脐点，d阶真时间的Codazzi分子≤6d；有限全局矩可消但余PDE未解。9a1e0b5纯接口完整root复核，含Frechet/Bernstein及共同torsionfree差联络投影，等新affine官档；必要投影不等于可度量或全域闭嵌入。
+- [真实单切调和标量](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)和既有半转倍接/沿叶两标量给完整Killing条件；近似须另查真实双rim及保护领，PL近core不是C²保护带。nativecut通过后才接harmonic形状程序；只改真实世界坐标。
+- [解析相对框限制](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)：非恒Hermite单元使周期实解析相对框的native等长圆强迫法/切偏移0，不能闭torus。世界坐标与真重参数未排。
+- [逆函数初材](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)与[有节点透明层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)已证明：偶齐次Robin可保留而非线性强迫改变，厚度成本明确，未证全三/五兼容。
+- 2026-12-02 17:42:49 UTC：[规范锥长多项式](results/R938-polynomial-first-and-cubic-traces-on-canonical-conical-lengths.md)完整root复核。Hj每长多仿射；真I3=N/(χ⁴H4)，一般N每长≤10、所有切口首模驻点时≤6；包括真均值及整个正则球尾闭积分。只在χ²>0/H2=0/H4≠0物理支判根，分母零支单检；不得用假pole跳号当零。后续优先已有长cone实物，在逆首模实际回报后选有限新方向。
 
-652ff28/46925676911全4D生成族距离≤5045389441833/281474976710656=.01792482408，tube过；torus仍须连续gradient；summaryc8ec9c21…art15630643114，外488758900/内48237650。
+## 持续工作
 
-dual初409842→0e1bf/46925676727实际2161392前沿。f67bc64/cd7f0c6/46929729184续其真盒，负法片严格排除+两边stationarity，49152panels/8m访问/max169候选/仍5449716盒。负片剪4521538、边剪1869436；不是薄反例。frontier69e0fb86…，summaryd93db473…，art15631878171/30193805 ZIP2ee3384d…；外29301223226含编译/内22129733116。主要实际例是aux49161与上边348xx，先看真实几何，不盲加budget。新材身份true。
-
-f36433e/f2ee910/46929729014首次真半转载体：QP射线gap1.78e−15/Q缝3e−15，但粗/细4758/8874三角穿插，fine局半径6.68e−5、phaseGram1.49e5，QP无实际可接受步，不能承认闭embedding。NPZ7cb4dbc8…/summarycd3e79ee…，art15632992562/267355 ZIP907dd60f…；外15298624615/内4666273756。复用态，改真实全局环带参数化，禁止重射线或在自交初态盲加模。完整半转2jet倍接定理已刊；新5393607弧长p全g两标量h/hkg及全相位界已刊，不救自交。既有四唯一正则标记螺旋桥给δE>0只在合格闭Killing载体之后用，不重证明。
-
-## R935：完整连接与共同初形
-
-固定secant46900414182/par[-.0019236607349620027,.00011719974992014564,.3265591607643393],q=.07254110883415084,λ5=1.2004817518338899e−8；fineO5+.0238不能当零。7fb/05fa/46918773442原W2/W3 art15625503522复用。
-c56a0ac/46925676922稳定经度仍Gram.00040554/材.01119平台，固定γ[0,0,6553599.999999999]四coeff保小态，外66922474806/内66167551366，不能原样再拟合。
-
-d0af/46928488379完整两极Hopf：细.05/.1全Ω .0344968/.163225、切Codazzi .02095/.04191，Gram.00079123/.00317772、材比.0073848/.0145272粗细平台。外18566561144/内17129802438；summaryf8cdb0ca…，art15633940311/23258192 ZIPb043800f…；细.1fields2feaf056266a3b2b2384503f9dd92d7a7631206ba5f7576a35e2741fee303d08，四套场全留，勿重Hopf。
-
-本批1f8d6158完整连接新求解，复用细.1场，以五共同仿射K和6对称Cartesian响应新增g控制；首层设计后固定A，同load两层后另1.5倍探针不是收敛。真实XYZ/新D/全O3另算，所有曲率含三分量。两极六矩8ce3/双极SO3规范32b已证：真实全域f<1/4⇒||dQ−QΩ||≤15f，三Gram≤2a+a²,a=15π(M/m)f；有限空间网全t包络不等于全空间界。
-实际a=.4与原静态矩形真星形support>.20已严格证；单时间谐波II/common二次分子刚性只限该类，不排一般多频或smooth开放零集。新代数Gauss图及全时间低矩方向在推导，尚无实解。
-
-## 接续
-
-[本次全部真实返回/费用/hash](notes/2026-12-02-actual-certified-fourth-jet-and-global-finite-inputs.md)。R520/H118/H116/H101/Cubic/R940等旧open沿本页归档链完整保留。每真正返回或完整证明立即push并更新；直到所有完成标准，不以阶段或无输入停下。
-
-## 队列中的具体接续
-
-17:37主批已实推；首次affine46933999313、finite-polar46933999522、inverse46933999476、edge-aux46933999513、native-cut46933999156已触发，等真实回报，不当已运行通过。17:18新增341c1b14 actual edge/aux探针，只看实际8未决盒，不重全cover/射线；fadd44ca逆函数初g首次2048行/少量自适应，独立DOP853只精化新材料。17:23[真Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已证明，SL2图恒保Gauss，d阶时间输入的两Codazzi分子≤6d，≤7矩可消；余下方程未解。后继9a1e0b5纯解析接口已复核：Gauss有理图/完整Frechet/Bernstein包络/共同torsionfree差联络投影，须等新affine实际态；连接投影不证可度量或闭族。
-
-17:32本批de284febe真Cartesian皮cut正图，原失败半转NPZ仅地址校验；先保存新native并排非邻接触，未过立即block，过后再切annulus/disk及正权坐标，全UV面符号/总面积有理查。源/config保留，新射线0；真正C2与保护真领和共同g仍须。新[单切环带调和标量定理](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)把完整Killing化为真实λ沿H叶恒定并保证精确领；近似另查双rim。新[有节点透明层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)保所有偶齐次Robin却改变非线性强迫并给厚度成本，待新函数输入实际后接，不重旧材料扫描。前H与完整open逐字归档在本次notes，旧义务全保。
-
-17:43 [解析相对框限制](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)完整证明：一个非恒Hermite片即迫使native等长圆的解析周期法向/切向系数为零，故该类不能闭torus；不排世界坐标或真实重参数。后续使用已准备的真实cut图。
+cap_metric_completion接真实双帽/逆函数回报及锥口代数方向；exact_jet_extension接真实affine态及完整共同Γ/正定g条件；constructive_global_route接实际nativecut/真调和形状；root接8edge/aux诊断、独立复核和native提交。每真结论立推，NFF实际pull --rebase循环，不force。HANDOFF随实返更新；直到README全部过，不以阶段、无现成输入、时长或环境失败收尾。R520/H118/H116/H101/Cubic/R940等未解决义务沿完整open归档继续，不能因为归档关闭。
