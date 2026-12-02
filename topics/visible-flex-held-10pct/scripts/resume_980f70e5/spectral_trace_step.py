@@ -225,7 +225,7 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
     history = []
     def separate(point):
         step, t = point[:q], point[q]
-        cap = options.spectral_cap if options.spectral_cap is not None else t
+        cap = options.spectral_cap-getattr(options,'spectral_linear_margin',0.) if options.spectral_cap is not None else t
         om = off + doff@step
         rr = rad + drad@step
         rms = np.linalg.norm(om,axis=1)/np.sqrt(2)
@@ -353,6 +353,9 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
                 selected_full_physical_step_linear=metrics,rim_constrained_iterations=rim_path,original_spectrum_on_affine_state=probes,
                 accepted_predictor_fraction=keep['fraction'] if keep else None,cutting_plane_iterations=history,
                 scope='Local physical tangent design. Spectra from the displaced tangent field use original equations; the shoulder jets are linear predictions. A changed physical input needs nonlinear annulus, physical shoulder and native deep return.')
+    if getattr(options,'spectral_linear_margin',0.):
+        report['spectral_linear_margin']=options.spectral_linear_margin
+        report['direct_spectral_cap']=options.spectral_cap
     return report, step*(keep['fraction'] if keep else 0.)
 
 

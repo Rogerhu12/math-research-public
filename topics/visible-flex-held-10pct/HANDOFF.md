@@ -47,3 +47,7 @@
 ## 文件和资源
 
 源码 `held10-public/topics/visible-flex-held-10pct`；私库`held10-private`。大数组`held10-cache`、`held10-work`，新Actions直下`/tmp/held10-actions`，云帽当前`/tmp/held10-cap-cloud`。强目标、先前小回执及新证书在`scripts/resume_980f70e5/parameters`；大检查器输入可由源和原工件再生。09:00整机重置已恢复所有已推内容，未推小源从实读输出重建；后续分段Actions保存。磁盘被其它工作占满时只清理本题可再下载的ZIP/已消费大数组，继续云端计算。手动dispatch因令牌无该Actions写能力403，已用仓库授权的正常push触发，不改权限。
+
+## 2026-12-02 10:33 UTC 严内余量计算
+
+双README原blob通过Git对象API核到8dc7242bc81482faf6f2b998807a6943be9b0714，均未变。RK256/512 run46858565945，两job143381453247/143381453494已进入真原方程/FJ。新strict-direction workflow在同一已返a253/45列中心分别保G与G≥.2990，以谱线性内余量1e−5求方向，原实际谱验收门保持1。共享盘Git恢复中，先通过同一main的非force原子Git对象提交启动独立计算；R187本地a21e1ce25c受保护待合回。

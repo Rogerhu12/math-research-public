@@ -1,0 +1,116 @@
+name: Held10 original full 45 physical direction with strict spectral interior
+'on':
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-980f70e5-strict-direction.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-strict-physical-direction-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  direction:
+    name: Full original direction with G guard ${{ matrix.tag }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - tag: keep
+          floor: ''
+        - tag: floor2990
+          floor: '.2990'
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 55763bb3bcf03b22740fe4b83e9094bd0f11e6f7
+      G_FLOOR: ${{ matrix.floor }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15589554169'
+        run-id: '46851682230'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/input
+    - name: Restore the complete actual center and read current rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        python - <<'PY'
+        import hashlib,json,os,subprocess
+        from pathlib import Path
+        root=Path(os.environ['RUNNER_TEMP']);source=root/'input';center=root/'center';center.mkdir()
+        old=Path(json.loads((source/'checkpoint-report.json').read_text())['original_root'])
+        subprocess.run(['tar','-xzf',str(source/'center-checkpoint.tgz'),'-C',str(center)],check=True)
+        repo=Path(os.environ['GITHUB_WORKSPACE'])
+        for p in center.rglob('*'):
+            if not p.is_symlink():continue
+            target=p.readlink()
+            if not target.is_absolute():continue
+            if target.is_relative_to(old):new=center/target.relative_to(old)
+            elif '/math-research-public/' in str(target):new=repo/str(target).split('/math-research-public/',1)[1]
+            else:continue
+            p.unlink();p.symlink_to(new)
+        def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+        assert sha(center/'strong-columns/receipt.json')=='39f2f386da2114c5b3afe292df998ab501798ecd799f97461619e1060c23e799'
+        assert sha(center/'strong-quad-native/result.json')=='e3d7a77cde9884ec5ee3844ffb007a7c9805bb40898f5373fe10d6d47c8cd44b'
+        PY
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+    - name: Solve the full physical constrained direction and replay every original spectral guard
+      timeout-minutes: 55
+      run: |
+        python -u - <<'PY'
+        import hashlib,json,os,subprocess,sys
+        from pathlib import Path
+        root=Path(os.environ['RUNNER_TEMP']);center=root/'center';out=root/'direction';out.mkdir()
+        ring=center/'spectral-strong-return';row=json.loads((ring/'final.json').read_text())
+        scripts=Path(os.environ['TOPIC'])/'scripts/resume_980f70e5'
+        args=[sys.executable,'-u',scripts/'fresh_spectral_step.py','--field',ring/row['field'],'--geometry',ring/row['geometry'],
+          '--columns',center/'strong-columns','--native',center/'strong-quad-native',
+          '--shoulder',center/'spectral-strong-shoulder/shoulder/dirichlet-001',
+          '--shoulder-dn',center/'strong-shoulder-bound/shoulder-dn.npz','--out',out,
+          '--metric-windows','--darboux-rim','--spectral-cap','1','--spectral-linear-margin','1e-5',
+          '--trust','.35','--advance','.75','--goal-floor','.6']
+        if os.environ['G_FLOOR']:args+=['--g-floor',os.environ['G_FLOOR']]
+        provenance=dict(commit=os.environ['GITHUB_SHA'],field=row['field_sha256'],metric=row['metric'],
+          source={name:hashlib.sha256((scripts/name).read_bytes()).hexdigest() for name in ('fresh_spectral_step.py','spectral_trace_step.py')},
+          command=list(map(str,args)))
+        (out/'source-identity.json').write_text(json.dumps(provenance,indent=2)+'\n')
+        subprocess.run(list(map(str,args)),check=True)
+        PY
+    - name: Recheck current rules
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-strict-direction-${{ matrix.tag }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |
+          ${{ runner.temp }}/direction
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 90
+        if-no-files-found: warn

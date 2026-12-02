@@ -65,6 +65,7 @@ def main():
     parser.add_argument('--metric-windows',action='store_true')
     parser.add_argument('--darboux-rim',action='store_true')
     parser.add_argument('--spectral-cap',type=float)
+    parser.add_argument('--spectral-linear-margin',type=float,default=0.,help='Reserve this ratio strictly inside both linear spectrum limits before validating the affine field against the specified cap.')
     parser.add_argument('--trust',type=float,default=.25)
     parser.add_argument('--s-floor',type=float)
     parser.add_argument('--g-floor',type=float,help='Lower support-gap guard in design units; omit to require no loss at the center.')
@@ -76,6 +77,8 @@ def main():
         parser.error('Invalid normalized trust or predicted reduction')
     if opts.spectral_cap is not None and not 0<opts.spectral_cap<=1:
         parser.error('The spectral cap must be in (0,1]')
+    if opts.spectral_linear_margin and (opts.spectral_cap is None or not 0<opts.spectral_linear_margin<opts.spectral_cap):
+        parser.error('A positive interior margin requires a larger specified spectral cap')
     if opts.s_floor is not None and not np.isfinite(opts.s_floor):
         parser.error('The S guard must be finite')
     if (opts.out/'target.json').exists() or (opts.out/'design.json').exists():
