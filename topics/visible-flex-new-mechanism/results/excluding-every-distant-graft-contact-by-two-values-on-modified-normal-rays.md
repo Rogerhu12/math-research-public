@@ -41,7 +41,12 @@ The following gives one way to verify the required three-dimensional neighborhoo
  |S_\tau(P)|\le E,\quad |\nabla S_\tau(P)-2r n|\le g_0,
 \quad |Z|\le q,\quad |\nabla G|\ge m \text{ at each modified zero}.
 \]
-Here \(Z\) is its height in \(X(s,u,z)=\gamma+uB+zN\), and \(|\nabla G|\ge m\) follows, for instance, from the positive vertical derivative at that zero. Let \(|\kappa|\le K,\ |\kappa'|\le K_1\). Suppose the entire normal disk bundle of the genuine core of radius \(b_\gamma>\sqrt{w^2+q^2}+a\) is embedded and nonsingular. Such a bound follows from the near tangent estimate and the nonlocal true-centerline distance test of the local graph theorem applied to full normal disks. Every point of distance less than \(b_\gamma\) from the core belongs to this bundle by compactness and first variation at a nearest curve point. In particular the whole segment of length \(a\) from any modified point lies in its coordinates.
+Here \(Z\) is its height in \(X(s,u,z)=\gamma+uB+zN\), and \(|\nabla G|\ge m\) follows, for instance, from the positive vertical derivative at that zero. Let \(|\kappa|\le K,\ |\kappa'|\le K_1\). Suppose the entire normal disk bundle of the genuine core of radius \(b_\gamma>\sqrt{w^2+q^2}+a\) is embedded and nonsingular. Such a bound follows from the near tangent estimate and the nonlocal true-centerline distance test of the local graph theorem applied to full normal disks. Every point of distance less than \(b_\gamma\) from the core belongs to this bundle by compactness and first variation at a nearest curve point. In particular the whole segment of length \(a\) from any modified point lies in its coordinates. For a separate direct verification of the radius used in the calculation, let \(A\) be the small-arclength cutoff and \(D_f\) the lower chord bound on all pairs with arclength separation at least \(A\). For \(0<h\le A\),
+\[
+ |\gamma(s+h)-\gamma(s)|^2=\int_0^h\!\int_0^h T(s+t)\cdot T(s+v)\,dt\,dv
+ \ \ge h^2-K^2h^4/12.
+\]
+Use \(T(s+t)\cdot T(s+v)\ge1-K^2(t-v)^2/2\). Projecting the single integral onto the normal plane at \(s\) gives a norm bound \(Kh^2/2\). The curve's tangent-chord quotient is therefore at least \((1-K^2 A^2/12)/K\) for near pairs and \(D_f/2\) for far pairs. Thus the code's conservative open core-tube radius \(\min\{(1-K^2 A^2/6)/K,D_f/2,1/K\}\) is valid whenever positive.
 
 Put \(b=\sqrt{w^2+q^2}+a\), \(J_0=(1-\sqrt{1+K^2}\,b)^{-1}\), requiring a positive denominator. The derivative of \(X\) has columns
 \[
@@ -72,4 +77,8 @@ as first and second parameter derivative bounds. Differentiating the Cartesian c
 \]
 for the Hessian of the full defining function \(G=S_\tau-\Psi\) throughout each indicated normal segment. Thus the earlier short-ray condition follows if \(a<2m/L\). The unaltered analytic portions of these segments have the smaller Hessian bound 2. For the usual quintic profile \(\chi=1-10t^3+15t^4-6t^5\) on a shoulder of width \(d_w=w-w_i\), the constants \(C_1=15/(8d_w),\ C_2=6/d_w^2\) suffice. If using a different profile one must supply its own derivative bounds.
 
-The two endpoint inequalities on \(g_*\) still require a directed bound on the actual new normals over both shoulders. Principal curvature control is a separate hypothesis. These tests concern the entire grafted torus; the existing reach bound of the unmodified entropy skin by itself does not certify them.
+One fully directed fallback bound on \(g_*\) uses only the same constants and does not require a sample of the new normal. At a modified source put \(A_0=\nabla S_\tau(x)\), \(B_0=\nabla\Psi(x)\), so \(\nu=(A_0-B_0)/|A_0-B_0|\). The global Hessian bound on \(S_\tau\) and the height bound give \(|A_0|\ge v=2r-g_0-2q\). At this source \(|u|\le w,\ |z|\le q\), so the derivative computation above sharpens to \(\sigma_{\min}(DX)\ge j=1-\sqrt{(1+K^2)q^2+w^2}\). If \(j>0\), the coordinate gradient bound gives \(|B_0|\le B=p_1/j\). Provided \(v>B\), the scalar product of \(A_0\) with \(A_0-B_0\) is positive and its component perpendicular to \(\nu\) has norm at most \(B\), since that perpendicular component equals the one of \(B_0\). Therefore
+\[
+       g(x)=A_0\cdot\nu \ge \sqrt{v^2-B^2}.
+\]
+The script rounds this square root down. If the inequality is too weak, a sharper directed bound on the actual new normals over both shoulders is still needed. Principal curvature control is a separate hypothesis. These tests concern the entire grafted torus; the existing reach bound of the unmodified entropy skin by itself does not certify them.
