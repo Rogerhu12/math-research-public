@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（实际谱返回）**：[互易误差降至求解精度及真实第五功图](notes/2026-12-02-r935-spectral-quartic-returns-and-the-real-two-secondary-fifth-graph.md)。父三根复现~1e−13；三四谱后态互易~1e−11、后两次轮廓不变。新增全部真实奇通道的边框逆和两个次谱之间的连续第五功目标，尚待新返回。
+
 - **2026-12-02 / R935（已证明）**：[精确北半球与非线性赤道闭合迹](results/R935-exact-northern-hemisphere-and-the-nonlinear-equatorial-closing-trace.md)。真极帽＋完整纬圈传播产生精确同g半球，保六阶jet；闭合精确等价于单个完整周期函数T=0。只知O(t⁷)，未给非零闭根或宏幅。
 
 - **2026-12-02 / R520（已证明）**：[任意接近二分之一厚度比的精确闭面柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)。先缩放参考数据再求 Hu 非线性分支；固定不对称凸包排除全部整像配准，全时正常管统一。δE与δmat严格正但尚小，.3D与可计算系数未得。

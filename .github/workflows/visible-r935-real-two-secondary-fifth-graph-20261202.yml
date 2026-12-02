@@ -1,0 +1,77 @@
+name: R935 actual fifth-work graph between two real secondary poles 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-real-two-secondary-fifth-graph-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-real-two-secondary-fifth-graph-20261202.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [0, 1]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      GROUP: ${{ matrix.group }}
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-real-two-secondary-fifth-graph-20261202.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-real-two-secondary-fifth-graph-20261202.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore the official double-root and all three actual signed brackets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git rev-parse HEAD
+          sha256sum "$PROJECT/scripts/r935_actual_horizontal_mean_in_the_four_mode_work.py" "$PROJECT/scripts/r935_spectral_half_line_and_consistent_polar_work.py" "$PROJECT/scripts/r935_two_secondary_pole_balanced_fifth_work.py" "$PROJECT/scripts/r935_a_real_four_mode_graph_between_opposite_fifth_work_poles.py"
+          jq -r '.source_sha256 | to_entries[] | "\(.value)  \(.key)"' "$PROJECT/$CFG" | (cd "$PROJECT" && sha256sum -c -)
+          id=$(jq -er '.static.artifact' "$PROJECT/$CFG")
+          hash=$(jq -er '.static.sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er '.static.bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o static.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  static.zip" | sha256sum -c -
+          test "$(wc -c <static.zip)" -eq "$bytes"
+          unzip -p static.zip summary.json > static.json
+          test -s static.json
+          id=$(jq -er '.received.artifact' "$PROJECT/$CFG")
+          hash=$(jq -er '.received.sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er '.received.bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o received.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  received.zip" | sha256sum -c -
+          test "$(wc -c <received.zip)" -eq "$bytes"
+          unzip -p received.zip summary.json > received.json
+          test -s received.json
+      - name: Compute the physical fifth work on a named actual four-spectral slice
+        run: |
+          python "$PROJECT/scripts/r935_a_real_four_mode_graph_between_opposite_fifth_work_poles.py" --config "$PROJECT/$CFG" --static static.json --received received.json --out result --group "$GROUP"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: two-secondary-fifth-graph-${{ matrix.group }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
