@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-07,
+  "metric_relative_bound_source_R153": 5.590867e-7,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -367,6 +367,17 @@
       "user_scope": "Engineering continuation only; preserve research README, QUEUE, HANDOFF and all accepted results.",
       "report_first_commit": "acece81a0c58dc9c34b12c1e7cc3b5e3c1cd783d",
       "final_status": "All six control cases accepted under their frozen required gates; final report covers all six engineering questions, retains failed/interrupted history and finite-space limits, and archives25 task workflows."
+    },
+    {
+      "session": "Mech-q151-c813950b-20261202",
+      "output_directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+      "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
+      "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
+      "executor_status": "shared disk filled during rebase; terminal disconnected; continuing with small text GitHub interface and Actions",
+      "private_clone": "blob:none retry using tree:0; read only, no edits",
+      "accepted_new_results": [],
+      "status": "in progress; all pilot values require convergence checks"
     }
   ],
   "D150_reference_coordinate_audit": {
