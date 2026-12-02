@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "manufactured genuine float64 NPY arrays; no shell equilibrium implied",
+  "unique_numeric_arrays": 2,
+  "declared_matching_names": 3,
+  "restored_byte_for_byte": true,
+  "duplicate_content_sent_once": true,
+  "incomplete_log_reported": true,
+  "invalid_paths_and_symlinks_refused": true,
+  "hardlinked_file_refused": true,
+  "wrong_sha_refused": true,
+  "wrong_shape_dtype_or_nonfinite_refused": true,
+  "local_and_unrelated_run_disabled": true
+}

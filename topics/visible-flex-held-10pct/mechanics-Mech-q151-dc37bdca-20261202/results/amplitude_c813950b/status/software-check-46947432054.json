@@ -1,0 +1,17 @@
+{
+  "run_id": "46947432054",
+  "source_commit": "c75f31e0b932ba1574c1c5ebfe0a60bf3f1add86",
+  "label": "software-check-46947432054",
+  "stage": "finish",
+  "at_utc": "2026-12-02T20:56:35.054239+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {
+    "fold_log_checkpoint_details.json": "d56c8d9f92af5c1d42c05198adf15bb16226982b84b0c2e8af537f8d13628cd7",
+    "selfcheck.json": "51a8f8170e62f468b06813ab137dfed3a225e122e368d13e7b30233805a9017d"
+  },
+  "copied_small_files": [
+    "fold_log_checkpoint_details.json",
+    "selfcheck.json"
+  ]
+}
