@@ -159,27 +159,36 @@ def main():
             for bias in o.biases:
                 if abs(bias)>5:raise ValueError('Use a certified 0..1 quintic shoulder profile')
                 A=Graft(fr,S,inner,w,bias);Y=A.shape(s,u);where=int(np.argmax(Y['kmax']))
+                score=float(Y['kmax'][where]);ident=len(report['rows'])
+                actual=dst/('shoulder_geometry_%02d.npz'%ident)
+                np.savez_compressed(actual,**Y)
+                item=dict(width=w,protected_width=inner,profile_bias=bias,ns=o.ns,nu_per_side=o.nu,
+                    sampled_max_principal_abs=score,sampled_local_radius_over_directed_D=float(1/(D*score)),desired_rho=rho,
+                    peak_label=[float(s[where]),float(u[where])],height_abs=float(abs(Y['z']).max()),
+                    minimum_area=float(Y['area'].min()),zero_rms=float(np.linalg.norm(Y['fullzero'])/np.sqrt(len(s))),
+                    state_sha256=sha(actual),state_filename=actual.name,full_site_solve_residual_max=S.maxres,
+                    full_site_primal_dual_gap_max=S.maxgap,all_site_restarts=S.allsite_retries)
+                report['rows'].append(item);save()
+                print('GRAFT_SHOULDER_GEOMETRY_SAVED '+json.dumps(item,allow_nan=False),flush=True)
+                if best is None or score<best:best=score;state=actual
                 # A violated normal ray on the whole old analytic skin is only a candidate;
                 # an intersection might lie in the region replaced by the graft.
                 ray_ids=np.unique(np.r_[where,np.argsort(Y['kmax'])[-4:],np.linspace(0,len(s)-1,7,dtype=int)])
                 probes=[]
-                for sign in (-1,1):
-                    for t in np.linspace(.12*rho,2*rho,o.normal_ray_samples):
-                        X=Y['x'][ray_ids]+sign*t*Y['normal'][ray_ids]
-                        val,_,_,_=S(X,X+.12*Y['normal'][ray_ids]);v=sign*val
-                        probes.append([sign,float(t),float(v.min()),float(v.max())])
+                try:
+                    for sign in (-1,1):
+                        for t in np.linspace(.12*rho,2*rho,o.normal_ray_samples):
+                            X=Y['x'][ray_ids]+sign*t*Y['normal'][ray_ids]
+                            val,_,_,_=S(X,X+.12*Y['normal'][ray_ids]);v=sign*val
+                            probes.append([sign,float(t),float(v.min()),float(v.max())])
+                except (ArithmeticError,np.linalg.LinAlgError) as exc:item['optional_ray_solver_block']=str(exc)
+                item['old_entropy_normal_ray_probes']=probes;save()
                 ids=np.unique(np.r_[where,np.linspace(0,len(s)-1,4,dtype=int)])
-                checks=fd_checks(A,s[ids],u[ids],{k:v[ids] for k,v in Y.items()})
-                score=float(Y['kmax'][where]);item=dict(width=w,protected_width=inner,profile_bias=bias,ns=o.ns,nu_per_side=o.nu,
-                    sampled_max_principal_abs=score,sampled_local_radius_over_directed_D=float(1/(D*score)),desired_rho=rho,
-                    peak_label=[float(s[where]),float(u[where])],height_abs=float(abs(Y['z']).max()),
-                    minimum_area=float(Y['area'].min()),zero_rms=float(np.linalg.norm(Y['fullzero'])/np.sqrt(len(s))),
-                    same_surface_fd=checks,old_entropy_normal_ray_probes=probes,full_site_solve_residual_max=S.maxres,
-                    full_site_primal_dual_gap_max=S.maxgap,all_site_restarts=S.allsite_retries)
-                report['rows'].append(item);save();print('GRAFT_SHOULDER_ACTUAL_CHECKPOINT '+json.dumps(item,allow_nan=False),flush=True)
-                if best is None or score<best:best=score;state=Y
-        if state is not None:
-            archive=dst/'graft_shoulder_actual.npz';np.savez_compressed(archive,**state);report['best_state_sha256']=sha(archive)
+                try:item['same_surface_fd']=fd_checks(A,s[ids],u[ids],{k:v[ids] for k,v in Y.items()})
+                except (ArithmeticError,np.linalg.LinAlgError) as exc:item['optional_fd_solver_block']=str(exc)
+                item.update(full_site_solve_residual_max=S.maxres,full_site_primal_dual_gap_max=S.maxgap,all_site_restarts=S.allsite_retries)
+                save();print('GRAFT_SHOULDER_ACTUAL_CHECKPOINT '+json.dumps(item,allow_nan=False),flush=True)
+        if state is not None:report.update(best_state_sha256=sha(state),best_state_filename=state.name)
         report['scope']='Actual samples of the addressed Gibbs surface and the protected profile. The spline frame approximates the genuine input, and numerical samples do not bound global reach. Unchanged-skin normal-ray signs do not authorize a claim about a replaced piece.'
         save();print('GRAFT_SHOULDER_ACTUAL_RETURN '+json.dumps(report,allow_nan=False,sort_keys=True),flush=True)
     finally:print('GRAFT_SHOULDER_ACTUAL_SCIENCE_NS',time.perf_counter_ns()-start,flush=True)
