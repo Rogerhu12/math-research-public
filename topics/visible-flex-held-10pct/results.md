@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R210](results/R210-the-exact-keep-spatial-collar-reaches-the-first-macro-window.md)：已证明R208同一keep真实空间端口延伸到r=57/200，完整嵌入精确等距环宽>.01−2e−17；原等价形变量的全角Galerkin整序列收敛、原未投影Codazzi残差趋零，其余全帽与肩继续。
+
 - [R209](results/R209-original-metric-rotational-polar-core.md)：已证明原g的精确旋转极核及同一固定13跨的共二jet修正，消掉原正半径平盘的1.65e−11误差；全帽/全时有限几何门保留，完整空间收敛仍待。
 
 - [R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)：已证明同一keep原g上从真实完整空间共边定义的Gauss–Codazzi精确周期嵌入领，宽>2.88085656e−7、完整Euclidean二jet无缝；其余帽/肩全径继续。
