@@ -149,4 +149,4 @@ The first uses the cap, certificate, field, geometry, seed and core above, with 
 0da35c0c4ff6a8911d79a99277a342298099edbad502102e0e2829754170fd4e
 and
 aafd4526e7a26e32fc399b0414fdb3ce46037dd031e9dafdbea6eca191203218,
-respectively. Generated reports and arrays are not stored in git. Source synchronization is outstanding at the time of this interface publication; it is not represented as completed.
+respectively. Generated reports and arrays are not stored in git. Both original verifier sources are available at the paths above with the stated SHA-256 digests.
