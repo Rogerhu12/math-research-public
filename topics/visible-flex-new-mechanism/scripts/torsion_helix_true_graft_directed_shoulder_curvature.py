@@ -206,7 +206,8 @@ class Frame:
         self.rem=[K1+K*d, K2+2*K1*d+K*(K1+1+K*K),
                   K2+3*K*K1+(1+K*K)*d, K1+1+K*K]
         with np.load(paths['cloud'],allow_pickle=False) as z:
-            if str(z['core_summary_sha256'])!=sha(paths['core-return']) or str(z['core_spec_sha256'])!=sha(paths['hermite-spec']):
+            if (str(z['core_summary_sha256'])!=sha(paths['core-return']) or str(z['core_spec_sha256'])!=sha(paths['hermite-spec'])
+                    or str(z['finite_input_sha256'])!=sha(paths['finite-archive']) or dy(z['quarter_length'])!=self.h):
                 raise ArithmeticError('True frame archive ancestry mismatch')
             self.ns=int(z['ns']);nu=int(z['nu']);self.U=int(z['grid_denominator'])
             self.w=Q(*map(int,z['halfwidth_fraction']));self.r=dy(z['support_radius'])
@@ -444,6 +445,37 @@ def validate_cover(n, rows):
             raise ArithmeticError('Saved boxes do not form a disjoint complete cover')
 
 
+def validate_state(D,probes,state):
+    n=8*D.f.n
+    for rec in state['passed']:
+        if not isinstance(rec,list) or len(rec)!=3 or not isinstance(rec[2],list) or len(rec[2])!=2 or min(map(Q,rec[2]))<0:
+            raise ArithmeticError('Stored passed leaf lacks two nonnegative rational matrix bounds')
+    validate_cover(n,state['pending']+[v[:2] for v in state['passed']])
+    if state['visits']!=len(state['pending'])-n+2*len(state['passed']):
+        raise ArithmeticError('Visit count is inconsistent with the covered binary forest')
+    rows=state['point_rows']
+    if len(rows)>len(probes):
+        raise ArithmeticError('Too many recorded actual point decisions')
+    violations=[]
+    for idx,row in enumerate(rows):
+        s,u=probes[idx]
+        if row['quarter_units']!=s or row['u']!=u or Q(row['physical_s'])!=Q(s)*D.f.h:
+            raise ArithmeticError('Recorded point differs from its fixed true label')
+        val=row['decision'];kind=val['kind'];hits=val.get('upper_violations',[])
+        if kind not in ('pass','undecided','point_violation') or bool(hits)!=(kind=='point_violation'):
+            raise ArithmeticError('Incoherent point decision/violation flag')
+        if kind=='pass' and (len(val['lower'])!=2 or min(map(Q,val['lower']))<0):
+            raise ArithmeticError('A stored passed point has no two nonnegative bounds')
+        if kind=='point_violation':
+            for h in hits:
+                vec=list(map(Q,h['tangent_direction']))
+                if h['sign'] not in (-1,1) or Q(h['quadratic_upper'])>=0 or len(vec)!=2 or not any(vec):
+                    raise ArithmeticError('Invalid pointwise negative quadratic witness')
+            violations.append(row)
+    if len(violations)>1 or (violations and violations[0]!=rows[-1]) or state['violation']!=(violations[0] if violations else None):
+        raise ArithmeticError('Resumed global violation does not match its actual point record')
+
+
 def atomic_write(path, text):
     tmp=path.with_suffix('.new')
     tmp.write_text(text)
@@ -491,7 +523,7 @@ def main():
         first=set(order)
         order.extend(i for i in range(n) if i not in first)
         state=dict(signature=signature,pending=[[i,''] for i in order],passed=[],point_rows=[],visits=0,violation=None)
-    validate_cover(n,state['pending']+[v[:2] for v in state['passed']])
+    validate_state(D,probes,state)
     def save():
         atomic_write(frontier_path,json.dumps(state,allow_nan=False,separators=(',',':'))+'\n')
         shoulders=not state['pending'] and state['violation'] is None
@@ -529,7 +561,7 @@ def main():
         else:
             state['pending'].extend([[idxroot,path+'0'],[idxroot,path+'1']])
         save();print('TRUE_SHOULDER_DIRECTED_BOX '+json.dumps(dict(root=idxroot,path=path,value=val)),flush=True)
-    validate_cover(n,state['pending']+[v[:2] for v in state['passed']])
+    validate_state(D,probes,state)
     ret=save();print('TRUE_SHOULDER_DIRECTED_RETURN '+json.dumps(ret,sort_keys=True),flush=True)
 
 
