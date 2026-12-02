@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R206](results/R206-an-exact-periodic-analytic-annulus-at-the-returned-physical-rim.md)：已证明实际M48物理端口经唯一约3.00357e−11均坡校正后，原全角Darboux存在准确周期嵌入等距小环，宽>1.7285e−6、完整非均高度/坡保持；全帽/闭族继续。
+
 - [R205](results/R205-single-chart-family-on-one-fixed-physical-metric.md)：已证明同一原g上真实闭C²整族全时metric≤1.998203182086621e−7、reach/D≥.1005731182、δmat/D≥.1002672153及δE>0，并有一次严格实际双场降差；固定g空间精化到容差仍待。
 
 - [R202](results/R202-half-gram-joint-physical-return.md)：已证明同一真实云场相对half的四全圈接缝和五谱同降，并付实际肩G/Dsh>.1；其自身原深/全45已返回，尚非闭族收敛。
