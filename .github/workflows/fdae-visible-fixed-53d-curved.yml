@@ -10,12 +10,13 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/rim_march.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/matching.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-cpu-mixed-dispatch
+  group: fdae-visible-physical-waist-seam
   cancel-in-progress: false
 
 jobs:
@@ -63,7 +64,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py rim_march.py; do
+          for file in domain.py march.py bvp.py rim_march.py matching.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -107,15 +108,7 @@ jobs:
                     ("Sandy-no-avx2","Sandybridge",avx512+["AVX2","FMA3"],{"avx"}),
                     ("Prescott-baseline","Prescott",list(features-baseline),set())]
           profiles += [("native-glibc-no-fma","",[],set()),("native-glibc-no-avx2","",[],set()),("Haswell-glibc-no-avx2","Haswell",[],{"avx2","fma"})]
-          need512={"avx512f","avx512bw"}
-          spr=[k for k in avx512 if k in ("AVX512_SPR","AVX512FP16")]
-          icl=[k for k in avx512 if k in ("AVX512_SPR","AVX512FP16","AVX512_ICL","AVX512BITALG","AVX512VBMI2","AVX512VNNI","AVX512VPOPCNTDQ")]
-          skx=[k for k in avx512 if k not in ("AVX512F","AVX512CD","AVX512_SKX","AVX512BW","AVX512DQ","AVX512VL")]
-          profiles=[("native","",[],set()),("SkylakeX-no512","SkylakeX",avx512,need512),
-                    ("SkylakeX-no-SPR","SkylakeX",spr,need512),("Haswell-no-SPR","Haswell",spr,need512),
-                    ("SkylakeX-no-ICL","SkylakeX",icl,need512),("Haswell-no-ICL","Haswell",icl,need512),
-                    ("SkylakeX-SKX","SkylakeX",skx,need512),("Haswell-SKX","Haswell",skx,need512),
-                    ("Sandybridge-no-SPR","Sandybridge",spr,need512),("SkylakeX-no512-noFMA","SkylakeX",avx512+["FMA3"],need512)]
+          profiles=[row for row in profiles if row[0] in ("native","Haswell-no512","SkylakeX")]
           for label,kernel,off,need in profiles:
               if not need<=flags:
                   print(json.dumps(dict(profile=label,skipped="host lacks required instructions")),flush=True)
@@ -130,7 +123,8 @@ jobs:
               tiny=subprocess.run([sys.executable,"-c",code],cwd=work/"torus",env=env,capture_output=True,text=True)
               digest=tiny.stdout.strip().splitlines()[-1] if tiny.returncode==0 else None
               print(json.dumps(dict(profile=label,torus_sha=digest,torus_bf907=digest=="bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411",torus_error=tiny.stderr[-250:] if tiny.returncode else None)),flush=True)
-              # Each listed tensor is computed from the same historical three-step source.
+              if not avx512 and "glibc" not in label and label not in ("native","Haswell-no512"):
+                  continue  # Other AVX2-profile three-step outcomes were published by run 46896537751.
               here=work/("runtime-"+label);here.mkdir()
               stage=[("3f95_short_waist_outer_rotating_solve.py","--spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out a".split()),
                      ("3f95_short_waist_outer_rotating_solve.py","--spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm a/field.npz --out b".split()),
@@ -153,37 +147,43 @@ jobs:
                   print(json.dumps(dict(profile=label,disabled=disabled,metric=ident[0],archive=ident[1],historical_target=match)),flush=True)
                   if match and not (accepted/(match+".npz")).exists():shutil.copyfile(path,accepted/(match+".npz"))
               shutil.rmtree(here)
-              if (accepted/"53d.npz").exists():break
+              if all((accepted/(v+".npz")).exists() for v in wanted.values()):break
           recovered=sorted(p.stem for p in accepted.glob("*.npz"))
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
-          print("CPU lattice ended; physical 53d consumers run only on exact dual identity",flush=True)
+          if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: True signed spatial jets across two curved-flat seams at 36 harmonics
+      - name: 4 harmonic central-cap matching and independent full-ring seam test
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
           export PYTHONPATH="$SCI_LIB"
           status=0
-          for target in 53d; do
+          for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary1=two-sided-rim"
-            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$SCI_WORK/boundary1-$target" --target "$target" --degree 36 --angular 288 --held 503 --offset .3641 --flat .8 --curved .06 --flat-steps 960 --curved-steps 480 --tilts .015 .025 --ninth .0001 || status=1
+            rim="$SCI_WORK/boundary1-$target-rim"
+            out="$SCI_WORK/boundary1-$target-match"
+            echo "target=$target boundary1=actual-seams"
+            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 36 --angular 432 --held 719 --offset .3347 --flat .2 --curved .04 --flat-steps 400 --curved-steps 480 --tilts .025 || { status=1; continue; }
+            python -u "$SCI_WORK/consumers/matching.py" "$input" "$rim" "$out" --target "$target" --modes 4 --nodes 65 --maxnodes 801 --metric 1536 --extent .96 --hol 72 --angular 432 --radial 192 --held 719 --offset .3347 --A .02 --mu 0 .001 .005 .025 .1 .25 .5 .75 1 || status=1
           done
           exit "$status"
-      - name: True signed spatial jets across two curved-flat seams at 66 harmonics
+      - name: 6 harmonic central-cap matching and independent full-ring seam test
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
           export PYTHONPATH="$SCI_LIB"
           status=0
-          for target in 53d; do
+          for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary2=two-sided-rim"
-            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$SCI_WORK/boundary2-$target" --target "$target" --degree 66 --angular 576 --held 947 --offset .7169 --flat .8 --curved .06 --flat-steps 1920 --curved-steps 960 --tilts .015 .025 --ninth .0001 || status=1
+            rim="$SCI_WORK/boundary2-$target-rim"
+            out="$SCI_WORK/boundary2-$target-match"
+            echo "target=$target boundary2=actual-seams"
+            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 66 --angular 648 --held 967 --offset .6473 --flat .2 --curved .04 --flat-steps 400 --curved-steps 480 --tilts .025 || { status=1; continue; }
+            python -u "$SCI_WORK/consumers/matching.py" "$input" "$rim" "$out" --target "$target" --modes 6 --nodes 81 --maxnodes 1009 --metric 1536 --extent .96 --hol 108 --angular 648 --radial 256 --held 967 --offset .6473 --A .02 --mu 0 .001 .005 .025 .1 .25 .5 .75 1 || status=1
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
