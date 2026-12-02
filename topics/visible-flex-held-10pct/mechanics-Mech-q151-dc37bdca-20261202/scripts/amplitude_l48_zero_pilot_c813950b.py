@@ -290,6 +290,7 @@ def run(a):
                controls=controls(m,last),frame=proper,rays=rays,q_hessian_N_per_mm=k.tolist(),
                change_from_archived_L24=observed_changes(src["native_readback"],g4,keys),
                initial_to_stationary_delta_U_J=g4["U_J"]-tr["constraint_corrected"]["energy_J"]["U_J"])
+    final["total_energy_change_within_1pct"]=final["change_from_archived_L24"]["U_J"]["relative"]<=.01
     if not final["inertia"].get("full_inertia_checked") or final["inertia"]["negative"] or final["inertia"]["near_zero"]:
         raise ArithmeticError("final same-state original tangent is not fully certified")
     stage("L48_single_point_original_span_stationary",G4=final,checkpoints=checkpoints,
@@ -300,15 +301,18 @@ def run(a):
         stage("completed_G4_optional_rule_pending",optional_quadrature_status="not evaluated within single-job allocation")
         return True
     rule6=dict(rule,angular_order=6)
-    g6=readback_many(m,[last],a.cache,order=6,n_angle=384,controls=[ctrl],tolerance=tol,
-                     quadrature_config=rule6,peak_search=False)[0]
+    g6rows,g6grads=readback_many(m,[last],a.cache,order=6,n_angle=384,controls=[ctrl],tolerance=tol,
+                     quadrature_config=rule6,peak_search=False,return_gradients=True)
+    g6=g6rows[0]
     energy_fields=ENERGY+("dU_dqx_N",)
     changes=observed_changes(g4,g6,energy_fields)
-    final6=dict(raw=g6,state_sha256=hs,changes=changes,
+    g6metric=ref.dual(g6grads[0])
+    final6=dict(raw=g6,state_sha256=hs,changes=changes,total_energy_change_within_1pct=changes["U_J"]["relative"]<=.01,
+                native_G4_reference_on_G6_gradient=g6metric,native_G4_reference_dual_pass=g6metric["dual"]<=tol,
                 observations_within_2pct=all(v["relative"] is not None and v["relative"]<=.02 for v in changes.values()),
                 transverse_force_absolute_change_N=abs(g6["dU_dqy_N"]-g4["dU_dqy_N"]),
                 compact_reference_dual_pass=bool(g6["projected_gradient_dual_norm"]<=tol),
-                scope="positive G6 on the same physical G4 coefficients; no new equilibrium or peak-grid claim")
+                scope="positive G6 on unchanged G4 coefficients, measured in existing reference metrics; independent G6 Hessian and G6 equilibrium not computed")
     stage("completed_G4_and_same_state_G6",G6=final6)
     remaining=p["primary_soft_minutes"]*60-(time.monotonic()-start)
     if remaining<60*q["minimum_peak_remaining_minutes"]:
