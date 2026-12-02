@@ -59,7 +59,13 @@ class Band:
             rec = stats['fingers'][i]
             rec['active_area_mm2'] += float(measure.sum())
             rec['active_nodes'] += int(active.sum())
-            rec['peak_overlap_mm'] = max(rec['peak_overlap_mm'], float(delta.max()))
+            if delta.max() > rec['peak_overlap_mm']:
+                r,u = np.unravel_index(np.argmax(np.where(active,overlap,-1.)),overlap.shape)
+                grid = field.grid
+                rec['peak_overlap_mm'] = float(delta.max())
+                rec['peak_material'] = dict(chart='shoulder' if grid.dq[r]<0 else 'cap',
+                                            side=int(grid.side[r]),q=float(grid.q[r]),u=float(grid.u[u]))
+                rec['current_skin_body_mm'] = surf[r,u].tolist()
             rec['pressure_normal_force_N'] += float(measure@density)
         grad = np.zeros(field.size)
         if grad_lab.any():
