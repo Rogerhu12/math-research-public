@@ -300,19 +300,15 @@ def nonlinear(spec,x,target,opt,shape_free):
         rec["linear"]=[int(ls[1]),int(ls[2]),float(ls[3]),float(ls[4]),float(ls[6])]
         limit=float(opt.get("shape_box",.12))
         alpha=1.
-        if shape_free:
-            for a,da in zip(x[spec.cs],dx[spec.cs],strict=True):
-                if da:
-                    alpha=min(alpha,max(0.,(np.copysign(limit,da)-a)/da))
         accepted=0.
         for factor in (1.,.5,.25,.125,.0625,.03125,.015625):
             h=alpha*factor
             if h<=1.e-8:
                 break
             trial=enforce(x+h*dx)
+            if shape_free:
+                trial[spec.cs]=np.clip(trial[spec.cs],-limit,limit)
             rr,ss=spec.residual(trial)
-            if np.min(1-sum(abs(a[3]) for a in ss[0]))<.15:
-                continue
             if np.linalg.norm(rr*spec.weight)<score:
                 x=trial
                 accepted=h
@@ -325,6 +321,8 @@ def nonlinear(spec,x,target,opt,shape_free):
 
 def rotation_delta(N,D,V):
     den=D*D+dots(N,N)
+    if np.min(den)<=1.e-24:
+        raise ArithmeticError("the time sample reaches a singular quaternion representation")
     a=np.cross(N,V)
     return 2*(D[:,:,None]*a+np.cross(N,a))/den[:,:,None]
 
