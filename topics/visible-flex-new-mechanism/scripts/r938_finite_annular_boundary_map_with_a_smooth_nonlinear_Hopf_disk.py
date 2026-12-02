@@ -267,7 +267,29 @@ class Shape:
             ga=(l*n-m*m)/det;cur=(abs(tr)+np.sqrt(np.maximum(0.,tr*tr-4*ga)))/2
             stats.append(dict(step=h,true_Gram=[float(np.max(abs(g0-1))),float(np.max(abs(g1))),float(np.max(abs(g2-1)))],
                actual_curvature=float(cur.max()),true_T_frame_error=float(np.max(abs(T-frame))),minimum_area=float(nar.min())))
-        polar=value(end)[2][0];Qflip=np.array([1.,1.,-1.]);base=p[:,None,None]*np.stack([np.cos(u),np.sin(u),0*u],axis=-1);base[:,:,2]+=zz[:,None]
+        pole_value=value(end)[2];polar=pole_value[0]
+        px=-pole_value[2]*np.cos(u)[:,None]-pole_value[1]*np.sin(u)[:,None]
+        py=-pole_value[2]*np.sin(u)[:,None]+pole_value[1]*np.cos(u)[:,None]
+        pole_frames=[float(np.max(np.linalg.norm(v-v.mean(axis=0),axis=1))) for v in (px,py,pole_value[3])]
+        def forbidden(v,allowed):
+            f=np.fft.fft(v,axis=0)/len(u);freq=np.rint(abs(np.fft.fftfreq(len(u),1/len(u)))).astype(int)
+            return float(np.max(abs(f[~np.isin(freq,allowed)])))
+        polar_jets=[];interfaces=[]
+        for h in (.00012,.00004,.000014):
+            p1,p2,p3=[value(end-i*h)[2][0] for i in (1,2,3)]
+            dt=(3*polar-4*p1+p2)/(2*h);dd=(2*polar-5*p1+4*p2-p3)/h**2
+            polar_jets.append(dict(step=h,forbidden_position_velocity_acceleration=[forbidden(polar,[0]),
+                 forbidden(dt,[1]),forbidden(dd,[0,2])],
+                 velocity_against_propagated_T=float(np.max(abs(dt-pole_value[2])))))
+            jumps=[]
+            for ix,t in enumerate(ends[:-1]):
+                X0=value(t)[2][0];Z=[value(t+k*h)[2][0] for k in (-3,-2,-1,1,2,3)]
+                left=(3*X0-4*Z[2]+Z[1])/(2*h);right=(-3*X0+4*Z[3]-Z[4])/(2*h)
+                left2=(2*X0-5*Z[2]+4*Z[1]-Z[0])/h**2
+                right2=(2*X0-5*Z[3]+4*Z[4]-Z[5])/h**2
+                jumps.append([float(np.max(abs(left-right))),float(np.max(abs(left2-right2)))])
+            interfaces.append(dict(step=h,all_one_sided_Xt_Xtt_jumps=jumps,polar_seam_Xt_Xtt=jumps[-1]))
+        Qflip=np.array([1.,1.,-1.]);base=p[:,None,None]*np.stack([np.cos(u),np.sin(u),0*u],axis=-1);base[:,:,2]+=zz[:,None]
         P=np.vstack([base.reshape(-1,3),(base*Qflip).reshape(-1,3)]);Y=np.vstack([X.reshape(-1,3),(X*Qflip).reshape(-1,3)])
         P-=P.mean(axis=0);Y-=Y.mean(axis=0);E,sv,Vh=np.linalg.svd(P.T@Y/len(P))
         mat=float(np.sqrt(np.mean(np.sum((P@(E@Vh)-Y)**2,axis=1))))
@@ -285,7 +307,8 @@ class Shape:
             dif=max(dif,float(np.max(abs(dd-dist))));diam=max(diam,float(np.max(dd)))
             dn=2*abs(np.einsum('ijk,ik->ij',dx,NN[j:j+64]));mask=(ss>1e-13)&(dn>1e-13)
             if np.any(mask):best=min(best,float(np.min(ss[mask]/dn[mask])))
-        return dict(refinement=stats,fixed_label_full_O3_rms=mat,marked_chord_half_lower=dif/2,
+        return dict(refinement=stats,pole_frame_spreads_Xx_Xy_normal=pole_frames,independent_pole_jets=polar_jets,
+                    independent_seam_jets=interfaces,fixed_label_full_O3_rms=mat,marked_chord_half_lower=dif/2,
                     sample_diameter=diam,sampled_normal_chord=best,pole_spread=float(np.max(np.linalg.norm(polar-polar.mean(axis=0),axis=1))),
             waist_coefficients=hat.tolist(),waist_minimum_curvature=float(np.min(1+hat@cm[1:])),waist_diameter=float(np.max(np.linalg.norm(waist[:,None]-waist[None],axis=-1))))
 
@@ -318,10 +341,31 @@ def main():
     ap.add_argument('--output',default='r938_full_finite_shape_boundary_map.json')
     ap.add_argument('--state-dir',default='r938_full_shape_collocation_states')
     ap.add_argument('--outer-iterations',type=int,default=3)
+    ap.add_argument('--audit-state');ap.add_argument('--audit-state-sha256')
     args=ap.parse_args(); start=time.perf_counter_ns();raw=Path(args.global_summary).read_bytes()
     if hashlib.sha256(raw).hexdigest()!=args.expected_global_sha:raise ValueError('global fifth receipt differs')
     prev=json.loads(raw)
     if prev.get('actual_inputs')!=[branches.RESUME,branches.FIFTH]:raise ValueError('wrong measured lower ancestors')
+    if bool(args.audit_state)!=bool(args.audit_state_sha256):raise ValueError('provide both archived shape file and its digest')
+    if args.audit_state:
+        # Recover the complete spatial audit from fixed collocation coefficients.
+        # The physical radial frame is integrated, with zero boundary/Newton solves.
+        path=Path(args.audit_state)
+        if hashlib.sha256(path.read_bytes()).hexdigest()!=args.audit_state_sha256:raise ValueError('wrong saved full shape coefficients')
+        with np.load(path,allow_pickle=False) as ar:
+            row=ar['row'].copy();v=float(ar['beta']);c=float(ar['cone']);b=float(ar['recovery'])
+            K,D,S=map(int,(ar['K'],ar['degree'],ar['disk_terms']))
+            amps=ar['amplitudes'].copy();states=ar['solutions'].copy();widths=ar['widths'].copy();nodes=ar['annular_x'].copy()
+        receipt=dict(original_input=args.expected_global_sha,archive=args.audit_state_sha256,shape_solves=0,
+                     source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),cases=[])
+        for a,z in zip(amps,states):
+            m=Shape(row,v,c,b,K,D,S,float(a))
+            if not np.array_equal(nodes,m.pieces[0]['x']) or np.max(abs(widths-[x['width'] for x in m.pieces]))>5e-14:
+                raise ValueError('archived shape collocation material differs')
+            diagnosis=m.residual(z,True);diagnosis.update(a=float(a),offgrid=m.offgrid(z))
+            if diagnosis['retained_residual']<2e-7:diagnosis['actual_cartesian']=m.cartesian(z,nu=16+8*K)
+            receipt['cases'].append(diagnosis);receipt['elapsed_ns']=time.perf_counter_ns()-start;flat.save(args.output,receipt)
+        return
     cand=[v['state'] for v in prev['new_candidates']]
     other=[v for v in prev['baseline'].values() if 'geometry' in v]
     other+=[t['state'] for p in prev['paths'] for t in p['steps'] if 'state' in t]
@@ -399,14 +443,15 @@ def main():
             try:
                 model=Shape(q,float(mu[1]),cone,float(mu[2]),K,degree,S,a)
                 seed=old.get(a,prior);z,d=model.solve(seed)
-                d.update(offgrid=model.offgrid(z))
+                complete[a]=(model,z);prior=(model,z)
+                level['states'].append(d);level['state']=record_arrays('fixed_'+str(degree),complete);save()
+                d.update(offgrid=model.offgrid(z));save()
                 if d['converged']:
                     direct=model.cartesian(z,nu=16+8*K);d['actual_cartesian']=direct
                     d['material_rms_over_Dupper']=direct['fixed_label_full_O3_rms']/geo['D_upper']
                     d['material_best_sample_lower_over_Dupper']=max(direct['fixed_label_full_O3_rms'],direct['marked_chord_half_lower'])/geo['D_upper']
                     d['image_sample_diameter_lower']=max(0.,direct['sample_diameter']-geo['D_upper'])/2
-                complete[a]=(model,z);prior=(model,z)
-                level['states'].append(d);level['state']=record_arrays('fixed_'+str(degree),complete);save()
+                save()
                 print(json.dumps(dict(K=K,a=a,converged=d['converged'],unmatched=d['omitted_frequency_two_flux'],
                     Gram=d.get('actual_cartesian',{}).get('refinement',[{}])[-1].get('true_Gram'))),flush=True)
                 if not d['converged']: break
