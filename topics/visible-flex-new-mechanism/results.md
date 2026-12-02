@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / 实际数算，未完成**：[新物理初g的同域环带与两个真全环面](notes/2026-12-02-actual-anisotropic-ring-and-first-full-torus-returns.md)。新g15例同r=.16全达，最高级端点Gram≤1.182e−7；仍缺闭帽。真torus两号虽周期闭合却近退化、自交，完整误差不合；接真实系数继续。
+
 - **2026-12-02 / R935（已证明，有明确秩条件）**：[保持有限条件的全高角谱隙](results/R935-high-angular-spectral-gaps-preserving-finitely-many-meridian-conditions.md)。可选单个任意邻近解析g，保3/13双核且两奇偶最终全部谱隙≥log(2+m)^−2；第五功作为第三条件需另验秩。仅参考态，不替代近态逆或全阶赤道闭合。
 
 - **2026-12-02 / 实际数算，均未完成**：[ODE第五功、原g测地环、闭轨道联合余量](notes/2026-12-02-three-actual-returns-and-their-next-fixed-inputs.md)。ODE位置Gram真加密改善，O5仍欠；四非圆原环未走完；新带内材/厚.310718/.104343，需真闭torus。每次费用、精确输入及失败范围均保留。

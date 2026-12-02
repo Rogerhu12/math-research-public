@@ -96,5 +96,23 @@
   "weak_source": {
     "commit": "42883c94b550e8dcff4c764a24561abf4faa9767",
     "git_blob": "febc955e4ee05a278723640897b5d6b0e3c17d8e"
+  },
+  "search": {
+    "coordinates": 9
+  },
+  "failed_initialization": {
+    "run": 46854415324,
+    "checkout": "bdc32e0313a5ee9fd704fa227e5ec3b27ec82524",
+    "reason": "Grid construction requires search.coordinates; no fifth field was evaluated",
+    "jobs": [
+      {
+        "job": 143367124463,
+        "exclusive_science_ns": 1399191
+      },
+      {
+        "job": 143367124786,
+        "exclusive_science_ns": 1126918
+      }
+    ]
   }
 }
