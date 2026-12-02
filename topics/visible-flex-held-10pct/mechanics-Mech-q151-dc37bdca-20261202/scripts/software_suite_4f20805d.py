@@ -1,4 +1,4 @@
-"""Reproduce eight read-only software checks from pinned small source files and numerical receipts.
+"""Reproduce nine read-only software checks from pinned small source files and numerical receipts.
 
 python scripts/software_suite_4f20805d.py --list-inputs
 python scripts/software_suite_4f20805d.py --out /tmp/q151-software-suite
@@ -20,14 +20,14 @@ import time
 BASE=Path(__file__).resolve().parent.parent
 SUITE='parameters/software_suite_4f20805d.json'
 CLOSED='parameters/software_receipt_checks_4f20805d.json'
-PIN='16a77085704ac5aa2fc7e2a958157ea696be5811582aeb4cee7dd0e4e7627ded'
+PIN='378947e325e9c99f990acc56c472a242d0fe5ece27ddd1058d9b56c7066a5f1d'
 CLOSED_PIN='59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe'
 UPSTREAM = {
     '../results/R152-q151-material-chord-and-whole-phase-geometry.md',
     '../results/R154-q151-whole-material-and-image-distance.md',
 }
-LABELS=('closed','zero','h020','competitors')
-LIMITS=(29,13,28,20)
+LABELS=('closed','zero','h020','competitors','feasible')
+LIMITS=(29,13,28,20,11)
 CAP=115.
 STEM='free_shell_H010_H060_competitors_4f20805d'
 RUNNER=("import runpy,sys; p=sys.argv.pop(1); sys.path.insert(0,p); "
@@ -134,7 +134,7 @@ def check_competitors(gen,base):
 def execute(key,paths,base,entries,tmp,out,remaining):
     start=time.monotonic()
     public_args={'closed':['--base','{base}','--out','{out}'],'zero':['--check'],
-                 'h020':['--base','{base}'],'competitors':['--out','{temp}']}[key]
+                 'h020':['--base','{base}'],'competitors':['--out','{temp}'],'feasible':[]}[key]
     rec=dict(script=paths[0],argv=public_args,status='not_started',process_exit=None,
              source_sha256={},input_sha256={})
     try:
@@ -185,6 +185,17 @@ def execute(key,paths,base,entries,tmp,out,remaining):
                     rec['status']='failed_or_skipped_inner_checks'
             if key=='competitors':
                 rec['numerical_comparison']=check_competitors(generated,root)
+            if key=='feasible':
+                raw=(tmp/key/'console').read_bytes()
+                if len(raw)>32_768:
+                    raise ValueError('Unexpected manufactured output size')
+                smoke=json.loads(raw)
+                if not (smoke['primary_energy_test_passed'] and smoke['lower_reference_rejected']
+                        and smoke['t_intervals']==[4,8] and smoke['failed_pointwise_spatial_derivative_samples']==1
+                        and math.isclose(smoke['spatial_derivative_point_max_relative'],1.,abs_tol=1e-13)
+                        and smoke['maximum_normalized_integrated_derivative_defect']<=1e-14):
+                    raise ValueError('Manufactured F90 energy and derivative checks disagree')
+                rec['manufactured_F90_checks']=smoke
     except Exception as error:
         rec['status']='failed_validation_or_input'
         rec['error_type']=type(error).__name__
