@@ -1,0 +1,195 @@
+{
+  "axes": "b9b7694412cc50a4b35ed0f4fd207065d76d5e1808519a74e6a55464249d9283",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "physical": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+  "source": "2585181b47c43ce64a997d9ee1bd12a27fca8bb34550f612f36c01189c6a657d",
+  "physical_metric_tolerance": "1/1000000",
+  "radial_coordinate_speed_upper": 1.0000000000000004,
+  "axis_results": [
+    {
+      "angle": "0",
+      "excluded_anchors": 0,
+      "widest_excluded_anchor": null,
+      "first_unexcluded_anchor": 1,
+      "samples": [
+        {
+          "count": 1,
+          "anchor_index": 704,
+          "width": 0.0015968419047795999,
+          "width_exact": "7191536607335/4503599627370496",
+          "squared_chord_lower": 2.5447959563689103e-06,
+          "squared_length_upper": 2.5499066187642118e-06,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.00019265386597432574,
+            2.6527691876070835e-05
+          ]
+        },
+        {
+          "count": 32,
+          "anchor_index": 673,
+          "width": 0.12392990220374943,
+          "width_exact": "139532665346217/1125899906842624",
+          "squared_chord_lower": 0.015358224026049607,
+          "squared_length_upper": 0.01535863601885157,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.012924824624012817,
+            3.187608450747807e-05
+          ]
+        },
+        {
+          "count": 96,
+          "anchor_index": 609,
+          "width": 0.29302048952704557,
+          "width_exact": "1319646967445923/4503599627370496",
+          "squared_chord_lower": 0.08586006947530722,
+          "squared_length_upper": 0.08586109314367679,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.030517696371227313,
+            3.354343516280048e-05
+          ]
+        },
+        {
+          "count": 128,
+          "anchor_index": 577,
+          "width": 0.3519040347657913,
+          "width_exact": "99052179990087/281474976710656",
+          "squared_chord_lower": 0.12383530133466321,
+          "squared_length_upper": 0.12383657352089304,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.036707476379721674,
+            3.4657414654409445e-05
+          ]
+        },
+        {
+          "count": 160,
+          "anchor_index": 545,
+          "width": 0.38468919512329597,
+          "width_exact": "433121528952683/1125899906842624",
+          "squared_chord_lower": 0.14798322252632934,
+          "squared_length_upper": 0.14798592483038625,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.0407873309545273,
+            6.62535153350653e-05
+          ]
+        },
+        {
+          "count": 196,
+          "anchor_index": 509,
+          "width": 0.4446049414310113,
+          "width_exact": "250290331069473/562949953421312",
+          "squared_chord_lower": 0.1976153454597546,
+          "squared_length_upper": 0.19767375161842712,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.05350027541745539,
+            0.001091698280368383
+          ]
+        }
+      ]
+    },
+    {
+      "angle": "pi/2",
+      "excluded_anchors": 142,
+      "widest_excluded_anchor": {
+        "count": 142,
+        "anchor_index": 563,
+        "width": 0.3657516481588012,
+        "width_exact": "823599493179061/2251799813685248",
+        "squared_chord_lower": 0.1337744939168007,
+        "squared_length_upper": 0.13377440190514775,
+        "chord_excess_lower": 1.2578424683149807e-07,
+        "possible_extra_vertical_translation": [
+          -0.05833168938950799,
+          -1.5773870767713836e-06
+        ]
+      },
+      "first_unexcluded_anchor": 143,
+      "samples": [
+        {
+          "count": 1,
+          "anchor_index": 704,
+          "width": 0.0015968419047795999,
+          "width_exact": "7191536607335/4503599627370496",
+          "squared_chord_lower": 2.555306893351436e-06,
+          "squared_length_upper": 2.5499066187642118e-06,
+          "chord_excess_lower": 1.69002819786138e-06,
+          "possible_extra_vertical_translation": [
+            -0.0002287857107113136,
+            -2.3604072869915007e-05
+          ]
+        },
+        {
+          "count": 32,
+          "anchor_index": 673,
+          "width": 0.12392990220374943,
+          "width_exact": "139532665346217/1125899906842624",
+          "squared_chord_lower": 0.015359039749592504,
+          "squared_length_upper": 0.01535863601885157,
+          "chord_excess_lower": 1.6288558238272311e-06,
+          "possible_extra_vertical_translation": [
+            -0.019567180304249907,
+            -2.0633056713302122e-05
+          ]
+        },
+        {
+          "count": 96,
+          "anchor_index": 609,
+          "width": 0.29302048952704557,
+          "width_exact": "1319646967445923/4503599627370496",
+          "squared_chord_lower": 0.08586199817577522,
+          "squared_length_upper": 0.08586109314367679,
+          "chord_excess_lower": 1.5443105403862895e-06,
+          "possible_extra_vertical_translation": [
+            -0.04629397560977695,
+            -1.954967328988456e-05
+          ]
+        },
+        {
+          "count": 128,
+          "anchor_index": 577,
+          "width": 0.3519040347657913,
+          "width_exact": "99052179990087/281474976710656",
+          "squared_chord_lower": 0.12383750031380157,
+          "squared_length_upper": 0.12383657352089304,
+          "chord_excess_lower": 1.3168230818347802e-06,
+          "possible_extra_vertical_translation": [
+            -0.05576265441241031,
+            -1.6620315483989105e-05
+          ]
+        },
+        {
+          "count": 160,
+          "anchor_index": 545,
+          "width": 0.38468919512329597,
+          "width_exact": "433121528952683/1125899906842624",
+          "squared_chord_lower": 0.1479810327649505,
+          "squared_length_upper": 0.14798592483038625,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.06242307407499067,
+            7.836950531805802e-05
+          ]
+        },
+        {
+          "count": 196,
+          "anchor_index": 509,
+          "width": 0.4446049414310113,
+          "width_exact": "250290331069473/562949953421312",
+          "squared_chord_lower": 0.19752375361095273,
+          "squared_length_upper": 0.19767375161842712,
+          "chord_excess_lower": 0.0,
+          "possible_extra_vertical_translation": [
+            -0.08270480471192905,
+            0.0018136553008835084
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "At each excluded anchor the Euclidean endpoint distance exceeds the maximum target-metric material arc length. Every repair in the common mean-height placement that preserves that shoulder point and the cap endpoint must therefore fail. Extra vertical translations are screened separately; passing a chord test is only necessary."
+}

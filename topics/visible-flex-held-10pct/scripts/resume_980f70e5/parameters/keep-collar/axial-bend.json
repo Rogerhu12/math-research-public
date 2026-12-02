@@ -1,0 +1,89 @@
+{
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "source": "2979ae1f232db698df274ff4902c37d6618c13d730c7f4c581e8acff3142c9bb",
+  "axes": "b9b7694412cc50a4b35ed0f4fd207065d76d5e1808519a74e6a55464249d9283",
+  "physical": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+  "shoulder_summary": "844fe26d571a1e506a44b643273ea3bfcbd114f8e0cc11b0e88e7331fe84f7fe",
+  "physical_jets": "7f9b2a4dee488f66096f14b5e39224973a527e95f40023dc78c50ac0e441c9cb",
+  "shoulder_spans": 240,
+  "boxes_per_span": 128,
+  "start": "196917475520565/140737488355328",
+  "width": "1164242356071799/2251799813685248",
+  "meridians": [
+    {
+      "axis": "0",
+      "parameters": [
+        0.0012683651291229372,
+        0.011495508447271686
+      ],
+      "radii": [
+        2.5e-05,
+        0.0001
+      ],
+      "interval_Newton_image_from_center_upper": [
+        1.7784360002972719e-06,
+        4.745388303050776e-05
+      ],
+      "scaled_contraction_row_norm_upper": [
+        0.0006812852467788269,
+        0.005161569649500658
+      ],
+      "half_angle_tangent_upper": 0.00019543148732008658,
+      "half_angle_tangent_s_upper": 0.0027437172906644427,
+      "relative_speed_adjustment_upper": 2.0871165935788463e-11,
+      "axis_metric_error_upper": 5.220759207869515e-09,
+      "meridian_curvature_upper": 3.3129957354119792,
+      "outward_meridian_support_lower": 0.4560777757614903,
+      "meridian_displacement_upper": 0.00020208690542457218,
+      "end_position_enclosure": [
+        [
+          1.602415509763618e-06,
+          1.6024155110568727e-06
+        ],
+        [
+          8.673405827946969e-19,
+          8.673405827946971e-19
+        ]
+      ]
+    },
+    {
+      "axis": "pi/2",
+      "parameters": [
+        -0.0031128001707922018,
+        -0.01028947452389113
+      ],
+      "radii": [
+        2.5e-05,
+        0.0001
+      ],
+      "interval_Newton_image_from_center_upper": [
+        2.2457270516795935e-06,
+        5.6616778229719316e-05
+      ],
+      "scaled_contraction_row_norm_upper": [
+        0.0006827696366285433,
+        0.004801857557096506
+      ],
+      "half_angle_tangent_upper": 0.00020797762970104403,
+      "half_angle_tangent_s_upper": 0.003271680672655832,
+      "relative_speed_adjustment_upper": 7.252312304312374e-12,
+      "axis_metric_error_upper": 5.193521500465116e-09,
+      "meridian_curvature_upper": 3.314051662133585,
+      "outward_meridian_support_lower": 0.45602741809523645,
+      "meridian_displacement_upper": 0.00021506029887052107,
+      "end_position_enclosure": [
+        [
+          -1.6961257868115235e-06,
+          -1.696125779672916e-06
+        ],
+        [
+          -8.673969727305259e-19,
+          -8.673969727305255e-19
+        ]
+      ]
+    }
+  ],
+  "scope": "Two independent planar material curves have the original inner endpoint two-jet and the complete cap outer endpoint two-jet, with certified physical radial speeds and curvatures. The intervening angular field and its area metric, mixed second derivative and global embedding are separate."
+}

@@ -1,0 +1,18 @@
+{
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "shoulder_geometry": "4486c9086ff7ac5a12f3aa9b613741436ede855d16cbaab681ea3394833ddbef",
+  "shoulder_diameter": "a06962853944da5efbb50cb2ba9d0b6f6fc02abbb5a6929f4754dbad3d322233",
+  "source": "9e95ed90c3b20b2888c8ca5fcb76b183048f31c1b0e47b3c3aed53e0c1438df1",
+  "shoulder_rim_mean_exact": "5489250988521803/4503599627370496",
+  "aligned_cap_pole_height": [
+    1.1948607213558307,
+    1.242856412805492
+  ],
+  "aligned_cap_support_lower": 1.1430006094601495,
+  "aligned_origin_radius_upper": 1.4898712158964922,
+  "aligned_union_diameter_upper": 2.9797424317929844,
+  "analytic_core_axis_gap_over_union_diameter_lower": 0.10040618485934646,
+  "scope": "The actual two material pieces before a seam repair, in their common rigid registration. The curve gap, derivatives, embedding of a repaired collar and its reach require separate checks."
+}
