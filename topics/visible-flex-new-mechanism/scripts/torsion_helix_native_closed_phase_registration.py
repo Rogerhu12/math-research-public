@@ -3,6 +3,7 @@ import argparse
 from fractions import Fraction as Q
 from hashlib import sha256
 import json
+import math
 from pathlib import Path
 import time
 import numpy as np
@@ -78,6 +79,42 @@ class Physical:
                 w=(w0,w1,w2);P=[Q(sum(vv*self.p[h][g] for h,vv in zip(ids,w)),n*self.S) for g in range(3)]
                 return i,P,min(w)>0
         raise ArithmeticError('An exact marked point lacks a containing triangle')
+    def exact_diameter(self):
+        pts=self.p
+        class Node:
+            def __init__(self,ids):
+                self.lo=[min(pts[i][k] for i in ids) for k in range(3)]
+                self.hi=[max(pts[i][k] for i in ids) for k in range(3)]
+                sizes=[self.hi[k]-self.lo[k] for k in range(3)]
+                self.width=max(sizes);self.child=[];self.ids=ids
+                if len(ids)>24:
+                    k=sizes.index(self.width);ids.sort(key=lambda i:pts[i][k]);n=len(ids)//2
+                    self.child=[Node(ids[:n]),Node(ids[n:])];self.ids=[]
+        def distance(i,j):return sum((a-b)**2 for a,b in zip(pts[i],pts[j]))
+        i=0;best=0;pair=[0,0]
+        for _ in range(4):
+            j=max(range(len(pts)),key=lambda k:distance(i,k));v=distance(i,j)
+            if v>best:best=v;pair=[i,j]
+            i=j
+        root=Node(list(range(len(pts))));todo=[(root,root)];visits=tests=0
+        while todo:
+            a,b=todo.pop();visits+=1
+            up=sum(max(abs(a.lo[k]-b.hi[k]),abs(a.hi[k]-b.lo[k]))**2 for k in range(3))
+            if up<=best:continue
+            if a is b and a.child:
+                u,v=a.child;todo.extend(((u,u),(v,v),(u,v)))
+            elif a.child and (not b.child or a.width>=b.width):
+                todo.extend((t,b) for t in a.child)
+            elif b.child:
+                todo.extend((a,t) for t in b.child)
+            else:
+                for i in a.ids:
+                    for j in b.ids:
+                        if a is b and j<=i:continue
+                        tests+=1;v=distance(i,j)
+                        if v>best:best=v;pair=[i,j]
+        d=math.isqrt(best);up=Q(d+int(d*d!=best),self.S)
+        return up,dict(vertices=pair,exact_squared=str(Q(best,self.S**2)),upper=str(up),node_pairs=visits,leaf_pairs=tests)
     def bound(self):
         # The worldwide factor (N/S)^2 cancels between all metrics.
         rows=[]
@@ -175,8 +212,8 @@ def main():
         with np.load(o.cloud,allow_pickle=False) as d:L=4*dy(d['quarter_length'])
         H=Q(mr['best']['negative']['phase'])/L
         with np.load(o.disk,allow_pickle=False) as d:P=Physical(d,o.bins)
-        ceiling=P.bound()-1
-        result.update(native_return_sha256=digest(o.native_return),disk_sha256=digest(o.disk),actual_closed_edge_pairing=True,
+        ceiling=P.bound()-1;Dcap,Dstat=P.exact_diameter()
+        result.update(native_return_sha256=digest(o.native_return),disk_sha256=digest(o.disk),actual_closed_edge_pairing=True,exact_whole_PL_diameter=Dstat,
             allphase_a_e_tensor_upper=str(ceiling),numeric_allphase_upper=float(ceiling),longitudinal_period=str(L))
         def save():
             result['science_ns']=time.perf_counter_ns()-start
@@ -184,7 +221,9 @@ def main():
         save()
         print('NATIVE_PL_PHASE_BASELINE '+json.dumps(result,allow_nan=False),flush=True)
         for h in dict.fromkeys([H]+[Q(q) for q in o.other_phases]):
-            row=whole(P,h,o.samples,o.weight_updates);result['phases'].append(row);save()
+            row=whole(P,h,o.samples,o.weight_updates);ratio=Q(row['whole_PL_material_lower'])/Dcap
+            row.update(whole_PL_material_ratio_lower=str(ratio),numeric_material_ratio_lower=float(ratio),actual_PL_witness_over_three_tenths=ratio>Q(3,10))
+            result['phases'].append(row);save()
             print('NATIVE_PL_PHASE_CHECKPOINT '+json.dumps(row,allow_nan=False),flush=True)
         result['scope']='Exact dyadic PL material labels and a.e. endpoint metric lower witnesses of this actual native square action. The image is unchanged, the input is polyhedral, and only open faces have an affine metric. Separate true-ribbon, smoothness and shape requirements remain.'
         save();print('NATIVE_PL_PHASE_RETURN '+json.dumps(result,sort_keys=True,allow_nan=False),flush=True)
