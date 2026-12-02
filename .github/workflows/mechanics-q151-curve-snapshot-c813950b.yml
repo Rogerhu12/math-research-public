@@ -1,0 +1,157 @@
+name: q151 measured shell curve snapshot c813950b
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/launch_amplitude_curve_snapshot_20261202T2150Z_c813950b.json
+permissions:
+  contents: write
+concurrency:
+  group: q151-curve-snapshot-2150-c813950b
+  cancel-in-progress: false
+jobs:
+  measured-curves:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      BASE: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      REQUEST: parameters/amplitude_curve_snapshot_20261202T2150Z_c813950b.json
+      LAUNCH: parameters/launch_amplitude_curve_snapshot_20261202T2150Z_c813950b.json
+      FROZEN_SOURCE: 89a4b944f890942d66738a4abcf43741c8813217
+      REQUEST_SHA256: 4d432e084c1142ae0eb664ee280b59f00c3218f3294d3a984eb9795bb691f516
+      PYTHONDONTWRITEBYTECODE: '1'
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_curve_snapshot_20261202T2150Z_c813950b.json
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/launch_amplitude_curve_snapshot_20261202T2150Z_c813950b.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check launch and extract only frozen postprocessor inputs
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-curve-snapshot"
+          mkdir -p "$work/frozen" "$work/out"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os
+          base = Path(os.environ["BASE"])
+          request = (base / os.environ["REQUEST"]).read_bytes()
+          launch = json.loads((base / os.environ["LAUNCH"]).read_bytes())
+          if (set(launch) != {"source_ref", "request_sha256"} or
+                  launch["request_sha256"] != hashlib.sha256(request).hexdigest() or
+                  launch["request_sha256"] != os.environ["REQUEST_SHA256"] or
+                  launch["source_ref"] != os.environ["FROZEN_SOURCE"] or
+                  json.loads(request)["source_ref"] != launch["source_ref"]):
+              raise ValueError("Unmatched pinned postprocessing request")
+          PY
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+          python - <<'PY'
+          from pathlib import Path
+          import json, os, subprocess
+          base = Path(os.environ["BASE"])
+          req = json.loads((base / os.environ["REQUEST"]).read_text())
+          work = Path(os.environ["RUNNER_TEMP"]) / "q151-curve-snapshot"
+          allow = ["scripts", "requirements.txt", "SOURCE_MANIFEST.json", "results/engineering_summary.json"]
+          if req["data_ref"] != req["source_ref"]:
+              raise ValueError("This frozen snapshot requires one code and data tree")
+          allow.extend(v["path"] for v in req["fixed_receipts"] + req["serial_receipts"])
+          if len(allow) != 14 or any(Path(p).is_absolute() or ".." in Path(p).parts for p in allow):
+              raise ValueError("Invalid frozen path list")
+          archive = work / "postprocess-source.tar"
+          with archive.open("wb") as target:
+              subprocess.run(["git", "archive", req["source_ref"], "--", *[str(base / p) for p in allow]],
+                             stdout=target, check=True)
+          subprocess.run(["tar", "xf", str(archive), "-C", str(work / "frozen")], check=True)
+          PY
+      - name: Plot native shell profiles and orientation samples
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-curve-snapshot"
+          frozen="$work/frozen/$BASE"
+          python -m pip install -r "$frozen/requirements.txt"
+          python "$frozen/scripts/amplitude_curve_snapshot_c813950b.py" \
+            --request "$GITHUB_WORKSPACE/$BASE/$REQUEST" --out "$work/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: H150-fixed-profiles-and-native-orientation-samples
+          path: ${{ runner.temp }}/q151-curve-snapshot/out/
+          if-no-files-found: error
+      - name: Publish only the fixed result directory
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import os, shutil, subprocess
+          work = Path(os.environ["RUNNER_TEMP"]) / "q151-curve-snapshot"
+          files = sorted((work / "out").iterdir())
+          dest = os.environ["BASE"] + "/results/amplitude_c813950b/curve_snapshot_20261202T2150Z"
+          if not any(p.name == "figure_sources.json" for p in files):
+              raise ValueError("Missing final postprocessing manifest")
+          if any(not p.is_file() or p.suffix not in (".json", ".csv", ".gz", ".png") or
+                 p.stat().st_size > 5_000_000 for p in files):
+              raise ValueError("Invalid postprocessing output")
+          env = dict(os.environ, GIT_EDITOR="true", GIT_SEQUENCE_EDITOR="true")
+          def git(*args, **kwargs):
+              return subprocess.run(["git", *args], env=env, check=True, **kwargs)
+          def val(*args):
+              return git(*args, capture_output=True, text=True).stdout.strip()
+          def files_at(commit):
+              entries = {}
+              for line in val("ls-tree", "-r", commit, "--", dest).splitlines():
+                  meta, name = line.split("\t", 1)
+                  entries[name] = meta.split()[2]
+              return entries
+          def readme_at(commit):
+              new = val("rev-parse", commit + ":README.md")
+              reviewed = "7995ed481ede27c17bd5bc67b80604612403a328"
+              if new != reviewed:
+                  print("Root README changed, reviewed=" + reviewed + " new=" + new, flush=True)
+                  git("diff", "--no-ext-diff", reviewed, new)
+                  raise RuntimeError("Review the README difference before publication; results retained as artifact")
+              print("Checked root README at " + commit + ": " + new, flush=True)
+          git("config", "user.name", "github-actions[bot]")
+          git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+          git("switch", "-C", "q151-curve-snapshot-publication", os.environ["GITHUB_SHA"])
+          readme_at("HEAD")
+          blobs = {dest + "/" + p.name: val("hash-object", str(p)) for p in files}
+          existing = files_at("HEAD")
+          if existing:
+              if existing != blobs:
+                  raise ValueError("The fixed output directory already has different contents")
+              print("Identical postprocessing files already published")
+              raise SystemExit(0)
+          target = Path(dest)
+          target.mkdir(parents=True, exist_ok=True)
+          for p in files:
+              shutil.copyfile(p, target / p.name)
+          git("add", "--sparse", "--force", "--", dest)
+          if set(val("diff", "--cached", "--name-only").splitlines()) != set(blobs):
+              raise ValueError("Staged paths differ from the postprocessor output list")
+          git("commit", "-m", "Publish measured fixed-amplitude profiles and native orientation response")
+          for attempt in range(12):
+              if files_at("HEAD") != blobs:
+                  raise ValueError("Fixed output directory changed after rebase")
+              push = subprocess.run(["git", "push", "origin", "HEAD:refs/heads/main"], env=env)
+              if push.returncode == 0:
+                  print("Published " + val("rev-parse", "HEAD"))
+                  break
+              before = val("rev-parse", "HEAD:README.md")
+              pull = subprocess.run(["git", "pull", "--rebase", "origin", "main"], env=env)
+              readme_at("HEAD")
+              if pull.returncode:
+                  readme_at("FETCH_HEAD")
+                  conflicts = val("diff", "--name-only", "--diff-filter=U").splitlines()
+                  print("Rebase stopped; conflicting paths: " + repr(conflicts), flush=True)
+                  raise RuntimeError("Rebase did not complete; no conflicting files altered; artifact retained")
+              if before != val("rev-parse", "HEAD:README.md"):
+                  raise RuntimeError("Unexpected root README identity after rebase")
+          else:
+              raise RuntimeError("Could not fast-forward main; results retained as workflow artifact")
+          PY
