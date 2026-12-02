@@ -172,3 +172,5 @@
 ## 2026-12-02：共同联络的完整消元与跨抛物线度量恢复
 
 [完整证明](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)给出时间Codazzi的全部六分量消元、真实区间多项式投影下界、全局正度量的holonomy等价以及无曲率除法充分判据。正则零或实解析数据可由Q对称、h∇Q−dh⊗Q=0和一点正定恢复全域正g；S²上的完整Gauss–Codazzi继而构造全局浸入。数值低秩截断、全时嵌入、reach及宏幅分别保留缺口。
+
+同稿已补全一般平滑零集的全局线性椭圆恢复及强制性证明：DΓ*DΓ+h²无核且coercive，唯一G的能量为零与一点正定恰判指定Γ的正共同度量及Gauss。并给真实Galerkin收敛和反对称/正性距离的独立下界，保留Codazzi与几何验收。

@@ -41,7 +41,7 @@ native46933736779是前一分支自动追加事件的同步排队，不是新科
 
 ## 新完整证明与下一实际接续
 
-- [两全局Gauss图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)：SL2有理图恒保Gauss，跨抛物/脐点，d阶真时间的Codazzi分子≤6d；有限全局矩可消但余PDE未解。9a1e0b5纯接口完整root复核，含Frechet/Bernstein及共同torsionfree差联络投影，等新affine官档；必要投影不等于可度量或全域闭嵌入。
+- [两全局Gauss图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)：SL2有理图恒保Gauss，跨抛物/脐点，d阶真时间的Codazzi分子≤6d；有限全局矩可消但余PDE未解。9386710纯接口完整root复核，含Frechet/Bernstein及共同torsionfree差联络投影，等新affine官档；必要投影不等于可度量或全域闭嵌入。
 - [真实单切调和标量](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)和既有半转倍接/沿叶两标量给完整Killing条件；近似须另查真实双rim及保护领，PL近core不是C²保护带。nativecut通过后才接harmonic形状程序；只改真实世界坐标。
 - [解析相对框限制](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)：非恒Hermite单元使周期实解析相对框的native等长圆强迫法/切偏移0，不能闭torus。世界坐标与真重参数未排。
 - [逆函数初材](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)与[有节点透明层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)已证明：偶齐次Robin可保留而非线性强迫改变，厚度成本明确，未证全三/五兼容。
@@ -52,3 +52,5 @@ native46933736779是前一分支自动追加事件的同步排队，不是新科
 cap_metric_completion接真实双帽/逆函数回报及锥口代数方向；exact_jet_extension接真实affine态及完整共同Γ/正定g条件；constructive_global_route接实际nativecut/真调和形状；root接8edge/aux诊断、独立复核和native提交。每真结论立推，NFF实际pull --rebase循环，不force。HANDOFF随实返更新；直到README全部过，不以阶段、无现成输入、时长或环境失败收尾。R520/H118/H116/H101/Cubic/R940等未解决义务沿完整open归档继续，不能因为归档关闭。
 
 2026-12-02 17:44:30 UTC：[完整共同联络及度量恢复](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)已证明/root独立核对。所有时间Codazzi先消为两行共同Γ投影，rank变处须光滑；Gauss迫Q=hg⁻¹。Q对称、h∇ΓQ−dh⊗Q=0及一点正定，在h正则零或实解析非恒零两类可严格跨抛物线恢复全域正g；一般光滑退化零保holonomy检验。S²平坦ambient重建全局浸入，但嵌入/宏幅/厚度均另证。
+ 
+2026-12-02 17:52:11 UTC：同一共同Γ证明现补全任意平滑曲率零集的正向恢复：(DΓ*DΓ+h²)G=h symQ强椭圆/coercive/唯一；最小能量0且一点正定等价真全域正g。9386710纯接口新增全格无除h/真R/抛物线诊断，已root核对，仍等首次官档。
