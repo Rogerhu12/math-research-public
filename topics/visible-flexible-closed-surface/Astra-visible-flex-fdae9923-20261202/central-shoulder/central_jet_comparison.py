@@ -38,7 +38,8 @@ def main():
     R=dyad(F(".358080077628"))+I(-3e-10,3e-10)
     p=dyad(F("1.0000284840576"))+I(-4e-11,4e-11)
     def mag(v):
-        return float(norm2(v).sqrt().b.max())
+        squared=norm2(v)
+        return float(I(np.maximum(0.,squared.a),squared.b).sqrt().b.max())
     def sub(a,b):
         return plus(a,scale(b,-1))
     def reps(full):
