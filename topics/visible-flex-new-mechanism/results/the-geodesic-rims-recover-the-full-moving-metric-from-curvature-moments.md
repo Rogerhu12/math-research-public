@@ -19,7 +19,7 @@ To prove the identity in the stated regularity, take the tangent frame \(e_1=X_p
 \[
   -(L^{-2}\partial_{\xi\xi}+T^{-2}\partial_{hh})f=2K\Lambda.
 \]
-The normalized even Fourier transform, \(dA=\Lambda(L^2/C)\,d\xi\,dh\) on the undoubled rectangle, proves the identity. The mean curvature measure vanishes here by the same equation (the two geodesic boundaries have Euler characteristic zero as an annulus).
+The normalized even Fourier transform, \(dA=\Lambda(L^2/C)\,d\xi\,dh\) on the undoubled rectangle, proves the identity. The mean curvature measure vanishes here by the same equation (equivalently, both boundary geodesic curvatures vanish and the annulus has Euler characteristic zero).
 
 ## A uniform upper from finitely many physical integrals
 
