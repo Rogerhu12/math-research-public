@@ -67,3 +67,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 46933999522有限双帽同幅.0005的最大真实Gram随9/13/17下降到.000221435，仍未过；history=[]表示共同设计没有成功，17首场offgrid .425101。fixed17 NPZ已存，下一步扣真正首场、保全l/m/n/Gauss并跨l零，不能以正l坐标失效声称排除或以配点残差冒完整PDE。
 
 [真Frenet有限柱图定理](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)完整给出连续转移和局部注入；94871289首次有向程序按同节点强凹gap算全部梯度，原13db遗漏sqrt2已在运行前更正。实际graph尚待返回；之后必须真正换成精确P领并验证全reach/Killing，不能把近图当相等。
+
+[两个独立腰模式的完整混合二阶jet](results/R938-two-independent-thick-waist-modes-and-their-full-mixed-quadratic-spatial-jet.md)已在同一真实reach>.15D闭初面构造。曲率2与挠率4独立，真rectifying belt的全labelled平度量、双帽均值与全部二次空间系数都已闭合；该新g不承接旧宏材比。后续真正三阶还有H10等共振，有限宏族和高阶兼容仍开。
