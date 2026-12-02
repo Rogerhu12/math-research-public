@@ -1,0 +1,66 @@
+name: q151 c813950b software checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_selfcheck_c813950b.json
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+            topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze the requested software revision
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-selfcheck"
+          mkdir -p "$work/frozen" "$work/out" "$work/states" "$work/cache"
+          cp "$TASK/parameters/amplitude_selfcheck_c813950b.json" "$work/request.json"
+          cp "$TASK/scripts/run_software_selfchecks_c813950b.py" "$work/runner.py"
+          source=$(jq -r .source_commit "$work/request.json")
+          [[ "$source" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$source"
+          git archive "$source" "$TASK/scripts" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/frozen"
+          echo "WORK=$work" >> "$GITHUB_ENV"
+          echo "FROZEN=$work/frozen/$TASK" >> "$GITHUB_ENV"
+          echo "LABEL=software-check-$GITHUB_RUN_ID" >> "$GITHUB_ENV"
+      - name: Install frozen numerical dependencies
+        run: python -m pip install -r "$FROZEN/requirements.txt"
+      - name: Restore geometry only when a saved-field check requires it
+        run: |
+          if jq -e '.checks | index("saved_field") != null' "$WORK/request.json" > /dev/null; then
+            python "$FROZEN/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
+          fi
+      - name: Run the bounded software checks
+        run: |
+          python -m compileall -q "$FROZEN/scripts" "$WORK/runner.py"
+          python "$WORK/runner.py" --frozen "$FROZEN" --request "$WORK/request.json" --out "$WORK/out" --cache "$WORK/cache"
+      - name: Publish small check receipts
+        if: always() && env.WORK != ''
+        run: |
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case software --level none --mode check \
+            --label "$LABEL" --out "$WORK/out" --states "$WORK/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-c813950b-software-check-${{ github.run_id }}
+          path: ${{ runner.temp }}/q151-selfcheck/out
+          retention-days: 14
+          if-no-files-found: warn
