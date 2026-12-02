@@ -141,10 +141,18 @@ def main():
             cut=Sbound/m if m>0 else None
             # A ball about the contact neighborhood inherits the full gradient direction bound.
             curvature=2/(2*R.r-dg-2*cut) if graph and 2*R.r>dg+2*cut else None
+            dzdu=dzds=None
+            if graph:
+                dev=dg+2*cut;atroot=2*R.r/spd-dev
+                if atroot>0:
+                    dzdu=dev/atroot
+                    dzds=(dev*spd+cut*(2*R.r*w*R.K+dev*upper_sqrt(1+R.K**2)))/atroot
             row=dict(width=str(w),columns=num+1,zcap=str(z),primal_upper=physical(U),dual_lower=physical(low),
                 actual_max_gap=physical(gap),worst_s_index_u=[[cache[a][3][0],str(a)],[cache[b][3][1],str(b)],[cache[c][3][2],str(c)]],
                 all_label_abs_S=physical(Sbound),all_label_grad_deviation=physical(dg),uniform_vertical_increase=physical(m),
-                root_abs_bound=physical(cut) if cut is not None else None,root_second_form_norm_ae_upper=physical(curvature) if curvature is not None else None,
+                sufficient_bracket_halfwidth=physical(cut) if cut is not None else None,root_abs_bound=physical(cut) if graph else None,
+                root_abs_first_s_upper=physical(dzds) if dzds is not None else None,root_abs_first_u_upper=physical(dzdu) if dzdu is not None else None,
+                root_second_form_norm_ae_upper=physical(curvature) if curvature is not None else None,
                 nonlocal_curve_center_distance_lower=physical(nonlocald),nonlocal_grid_witness=pair,local_tube_margin=physical(local),
                 actual_local_tube_injective=tube,all_true_columns_single_corrected_finite_skin_graph=graph)
             result['rows'].append(row);save();print('TRUE_LOCAL_SKIN_GRAPH_CHECKPOINT '+json.dumps(row,allow_nan=False),flush=True)
