@@ -1,0 +1,139 @@
+{
+  "steps": 256,
+  "prior_steps": 128,
+  "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+  "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+  "actual_original": {
+    "verified": true,
+    "nonlinear_steps": 256,
+    "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+    "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+    "root": "24bc73d4d8a20844384baeee3e4fa1d6a5dc30599f714c882b98d8f34f805ddf",
+    "all_node_tangents": "88536183a370fea483612dfc78af1cab675bf60e8b2b0af02a2668eded24e0e0",
+    "fine_original_blocks": {
+      "shooting": 4.2319838758343274e-11,
+      "cut": 0.0,
+      "far": 4.1998150856845236e-15
+    },
+    "final_input": "503ebca22dffde2cc83a68e6c1b11408be0149311bba2f78bd8ab244a43c01e1",
+    "final_output": "9c0a2b816b6940c4a5887d767a93adbcbb7da5e1af94c476ad9e5d6f52d41a82",
+    "final_stage_receipt": "e7c763619a09680ce5c310885a142f04d51fa5c1b524b0535e614236c98bed56"
+  },
+  "chart": "c1b9e32f0b242e816ec68f91a98af96b8a41f63f5ab8d864e0493b925a02993e",
+  "chart_receipt": "4f076cd842d27b92552342559667344e2fd342365eeca7ab35be11fd76f402f1",
+  "tangents": "985e2641a9de998f13e1eedf53a272fcdc24276875465a297100f6e0012f8d00",
+  "graph": "87a2e980fd191256ae1eaa618638d839ed83ad4afca154a2af60828cd507ed50",
+  "material": "bb04a4fe063fb16301abf8d1f5e286e3673d1c6b745ae64832f9f3fe228df2c8",
+  "original_jets": "52006e7d346c98828ad8fe3eb1cff020748fee035a93de843ca4b4fadf6465fb",
+  "complete_trajectory_audit": "1594ab95cef25d6053d334f871e086b04271a09a78c6eafe786b087be4671644",
+  "independent_cut": "7a378739ded58f559f2f81a00c0540763bf1c3a6ac22a3115beb66ff8bf5fde6",
+  "physical": "16560ba7f4c4c0c1cb04e2ba5aa1b75891512f7bf5897d4c511a1f3b2a4bfe25",
+  "prior_physical": "af1858a23e569e5bd6c68c2da5b5de778d4675d34c47639fb42ef3fef43a3cc9",
+  "prior_minus_new": {
+    "normalized_slope": {
+      "index": [
+        32,
+        31
+      ],
+      "signed": 5.733030894883307e-07,
+      "maximum": 5.733030894883307e-07
+    },
+    "nonconstant_second": {
+      "index": [
+        30,
+        31
+      ],
+      "signed": 2.752757374260492e-10,
+      "maximum": 2.752757374260492e-10
+    },
+    "mean_second": {
+      "index": [
+        0,
+        31
+      ],
+      "signed": -2.516696606806967e-17,
+      "maximum": 2.516696606806967e-17
+    },
+    "identity_rows": {
+      "index": [
+        0,
+        0
+      ],
+      "signed": 0.0,
+      "maximum": 0.0
+    },
+    "all_native_rows": {
+      "index": [
+        31,
+        31
+      ],
+      "signed": 1.9434003033502734e-06,
+      "maximum": 1.9434003033502734e-06
+    }
+  },
+  "serialization_difference": {
+    "normalized_slope": {
+      "index": [
+        32,
+        31
+      ],
+      "signed": -3.589573083218056e-13,
+      "maximum": 3.589573083218056e-13
+    },
+    "nonconstant_second": {
+      "index": [
+        30,
+        30
+      ],
+      "signed": 2.017307310445288e-11,
+      "maximum": 2.017307310445288e-11
+    },
+    "mean_second": {
+      "index": [
+        0,
+        28
+      ],
+      "signed": -2.410225911246163e-20,
+      "maximum": 2.410225911246163e-20
+    },
+    "identity_rows": {
+      "index": [
+        0,
+        0
+      ],
+      "signed": 0.0,
+      "maximum": 0.0
+    },
+    "all_native_rows": {
+      "index": [
+        62,
+        30
+      ],
+      "signed": 2.017307310445288e-11,
+      "maximum": 2.017307310445288e-11
+    }
+  },
+  "analytic_checks": {
+    "original_substituted_Ldot_equation": 1.279656536879554e-15,
+    "all_first_root_tangent_rows": 2.03548070362872e-19,
+    "all_mixed_root_tangent_rows": 1.9060534152310396e-19,
+    "direct_slope_chain_verification": 1.0,
+    "base_second_reconstruction": 1.2072141283871797e-56,
+    "saved_root_relative_residual": 5.916004536831394e-20
+  },
+  "serialized_analytic_checks": {
+    "original_substituted_Ldot_equation": 1.279656536879554e-15,
+    "all_first_root_tangent_rows": 2.03548070362872e-19,
+    "all_mixed_root_tangent_rows": 1.8302951169971172e-19,
+    "direct_slope_chain_verification": 1.0,
+    "base_second_reconstruction": 1.2072141283871797e-56,
+    "saved_root_relative_residual": 5.916004536831394e-20
+  },
+  "original_cut_sources": {
+    "reviewed_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+    "original_native_port": "0902a1fed2d7d5e5b5fd9116c53152c6b184e147e441e353447955f9e6af440a",
+    "compiled_driver": "a337a87ae87359a82aba92f869adc3a7a1ff3cd490de2fba01c184d87a724f6d",
+    "manifest": "f9a0c0dab118d47916ebbe4792f32752e5f210633648f721ade11b90e6066a33",
+    "native_graph": "7e626403467be4e04ca12a839b6a8d20a012e89e03e938ec3340313ae3903103"
+  }
+}

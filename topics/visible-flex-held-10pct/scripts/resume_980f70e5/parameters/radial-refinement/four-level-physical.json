@@ -1,0 +1,810 @@
+{
+  "levels": {
+    "16": {
+      "source": {
+        "original_root": "a4652023adfc1770731a698beff13fb2f6cf56d3dfba5019c7187289d6eb76c6",
+        "new_root": "defdbfda817b848fcc57b9427adff0f6913e1219dba9603c8a03e5585457d1df",
+        "native_graph_chart": "6f7a81f7758b8583d35aba54e441bd4794dc10db055b8d337566af8fade2a4a4",
+        "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+        "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+        "RK": 16,
+        "original_jets": "c81c2dac8e79d3954905e80028008b342e23049cc25c15c13231784c4ac6484d",
+        "original_material": "3a57d54649604c91936aba472b641418a9cc2b14caab83935d21626c1bcdda68",
+        "source": {
+          "reviewed_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+          "original_native_port": "9d44cb10c18184f0e2fc7ce19d43945473fadfabb7e37e263680fbc2cf888f50",
+          "compiled_driver": "e639b6f3e06e350a2a3a951e66c3689882a4c5f0c04d1eced1b8ac9bdcb2a144",
+          "manifest": "48b2ee29c410c6e0e628055f8a3a1ff893930f24e32826b947681a6363a3a712",
+          "native_graph": "7e626403467be4e04ca12a839b6a8d20a012e89e03e938ec3340313ae3903103"
+        },
+        "archived_minus_assembled": {
+          "normalized_slope": {
+            "index": [
+              16,
+              16
+            ],
+            "signed": -0.00025176816242379195,
+            "maximum": 0.00025176816242379195
+          },
+          "nonconstant_second": {
+            "index": [
+              14,
+              16
+            ],
+            "signed": -6.037622591178666e-08,
+            "maximum": 6.037622591178666e-08
+          },
+          "mean_second": {
+            "index": [
+              0,
+              30
+            ],
+            "signed": 8.10677660062843e-17,
+            "maximum": 8.10677660062843e-17
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              15,
+              16
+            ],
+            "signed": -0.0008534513980467525,
+            "maximum": 0.0008534513980467525
+          }
+        },
+        "serialized_minus_decimal": {
+          "normalized_slope": {
+            "index": [
+              30,
+              29
+            ],
+            "signed": 3.165112616443366e-13,
+            "maximum": 3.165112616443366e-13
+          },
+          "nonconstant_second": {
+            "index": [
+              28,
+              28
+            ],
+            "signed": -1.008653655222644e-11,
+            "maximum": 1.008653655222644e-11
+          },
+          "mean_second": {
+            "index": [
+              0,
+              31
+            ],
+            "signed": -1.209377144683231e-19,
+            "maximum": 1.209377144683231e-19
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              60,
+              28
+            ],
+            "signed": -1.008653655222644e-11,
+            "maximum": 1.008653655222644e-11
+          }
+        }
+      },
+      "physical_file": "44f85e74a5fce4b534ff9136c85b27410f1d880d46d05249f26b169d3de709c9",
+      "chart_return": "ad1c6a592f25378358f166bd573c41aaea53c4173201e2c7728f1e5880f5ef79"
+    },
+    "32": {
+      "source": {
+        "original_root": "fce7e0e5efdd0938e5885f1498704d30ff69c1a7d3244aad6abb3472e09f20d3",
+        "new_root": "96115072944a2f5f13483335e9e04e6920583c41d08520a0800b4739be77b063",
+        "native_graph_chart": "b3ea2224c14e08df0cbed34ddaad3c0174fa0af18861f9abcc03b585f03e1e33",
+        "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+        "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+        "RK": 32,
+        "original_jets": "2c7a02f9917f7281d84b319e01f40bcefc09df6dff874efc25ce01088b42c0fe",
+        "original_material": "c3fb602fb77ea7e64171d1c2917359d05c9f53a29aad4e44879c2a57d4e035b1",
+        "source": {
+          "reviewed_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+          "original_native_port": "9d44cb10c18184f0e2fc7ce19d43945473fadfabb7e37e263680fbc2cf888f50",
+          "compiled_driver": "e639b6f3e06e350a2a3a951e66c3689882a4c5f0c04d1eced1b8ac9bdcb2a144",
+          "manifest": "48b2ee29c410c6e0e628055f8a3a1ff893930f24e32826b947681a6363a3a712",
+          "native_graph": "7e626403467be4e04ca12a839b6a8d20a012e89e03e938ec3340313ae3903103"
+        },
+        "archived_minus_assembled": {
+          "normalized_slope": {
+            "index": [
+              18,
+              17
+            ],
+            "signed": -0.000773454999567242,
+            "maximum": 0.000773454999567242
+          },
+          "nonconstant_second": {
+            "index": [
+              16,
+              17
+            ],
+            "signed": -2.093152263458569e-07,
+            "maximum": 2.093152263458569e-07
+          },
+          "mean_second": {
+            "index": [
+              0,
+              30
+            ],
+            "signed": 1.2838388027255878e-15,
+            "maximum": 1.2838388027255878e-15
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              17,
+              17
+            ],
+            "signed": -0.0026218813544652275,
+            "maximum": 0.0026218813544652275
+          }
+        },
+        "serialized_minus_decimal": {
+          "normalized_slope": {
+            "index": [
+              31,
+              30
+            ],
+            "signed": -4.399847153280234e-13,
+            "maximum": 4.399847153280234e-13
+          },
+          "nonconstant_second": {
+            "index": [
+              29,
+              29
+            ],
+            "signed": 1.3448715402968587e-11,
+            "maximum": 1.3448715402968587e-11
+          },
+          "mean_second": {
+            "index": [
+              0,
+              31
+            ],
+            "signed": -8.844603658122673e-20,
+            "maximum": 8.844603658122673e-20
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              61,
+              29
+            ],
+            "signed": 1.3448715402968587e-11,
+            "maximum": 1.3448715402968587e-11
+          }
+        }
+      },
+      "physical_file": "15138f59e8d155650757bf72d7edcd345b009c22aa1130ef24b5fd27445019d2",
+      "chart_return": "a865c0ccf470164314c0f89c724701942a6c7f84352111467636f2ae40cdff27"
+    },
+    "64": {
+      "source": {
+        "original_root": "e7efa2e6d4582509bfc4100f86134fee2df3aca34b89f627da9c5cbe22e40040",
+        "new_root": "c94fe6f54c0507b3d4a81a059d452ac594508b8b7390a1c81424458f20a28601",
+        "native_graph_chart": "cbdfe2e86f7ec182db711d0efd52b4502e2a4ac78c03ac5f4dab118ab1a8f685",
+        "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+        "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+        "RK": 64,
+        "original_jets": "fee4917e469161b378395bd49b01693bbbe0dba14b6a68e5623347020b73bdee",
+        "original_material": "22544651e5e1a288362df476871266fa985e74f4326af91df5f54e315ebd1788",
+        "source": {
+          "reviewed_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+          "original_native_port": "9d44cb10c18184f0e2fc7ce19d43945473fadfabb7e37e263680fbc2cf888f50",
+          "compiled_driver": "e639b6f3e06e350a2a3a951e66c3689882a4c5f0c04d1eced1b8ac9bdcb2a144",
+          "manifest": "48b2ee29c410c6e0e628055f8a3a1ff893930f24e32826b947681a6363a3a712",
+          "native_graph": "7e626403467be4e04ca12a839b6a8d20a012e89e03e938ec3340313ae3903103"
+        },
+        "archived_minus_assembled": {
+          "normalized_slope": {
+            "index": [
+              16,
+              15
+            ],
+            "signed": 0.00037933590473069294,
+            "maximum": 0.00037933590473069294
+          },
+          "nonconstant_second": {
+            "index": [
+              17,
+              18
+            ],
+            "signed": -1.003170992158223e-07,
+            "maximum": 1.003170992158223e-07
+          },
+          "mean_second": {
+            "index": [
+              0,
+              30
+            ],
+            "signed": -1.0690378200414435e-14,
+            "maximum": 1.0690378200414435e-14
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              15,
+              15
+            ],
+            "signed": 0.0012858844228159083,
+            "maximum": 0.0012858844228159083
+          }
+        },
+        "serialized_minus_decimal": {
+          "normalized_slope": {
+            "index": [
+              30,
+              29
+            ],
+            "signed": -2.624711559207071e-13,
+            "maximum": 2.624711559207071e-13
+          },
+          "nonconstant_second": {
+            "index": [
+              28,
+              28
+            ],
+            "signed": 1.569016797013002e-11,
+            "maximum": 1.569016797013002e-11
+          },
+          "mean_second": {
+            "index": [
+              0,
+              30
+            ],
+            "signed": 6.165412323023417e-20,
+            "maximum": 6.165412323023417e-20
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              60,
+              28
+            ],
+            "signed": 1.569016797013002e-11,
+            "maximum": 1.569016797013002e-11
+          }
+        }
+      },
+      "physical_file": "5ccd2ca3d9d438382a4c1e0010faf0ee78194aedd745d4a08b3bb8a8fd7f8a71",
+      "chart_return": "b8f866c1e4e4fe734b2feb12250ecc6fe050b250f19348fcc539e786888cbf82"
+    },
+    "128": {
+      "source": {
+        "original_root": "912786257bd6ef3227aff021a0355b5baaede80f220dffde3207d20454ced1ee",
+        "new_root": "da795b370509acbd2aae1809f6bf69745f89c466d0d09232871466cb000969ad",
+        "native_graph_chart": "0e8aa1cbbff1ec65aeb00afee4fd7d452d4ba018ecb40afbfbdaa5b668597432",
+        "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+        "field": "f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975",
+        "RK": 128,
+        "original_jets": "9f61afdcd6e0d7e37811cd4c060c046657d069dccdb5d78fe22976864e934111",
+        "original_material": "d408911a508e73c7abdb33a5482cf9fd444fa02d5ad4366e34a751d7c3367ebf",
+        "source": {
+          "reviewed_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+          "original_native_port": "9d44cb10c18184f0e2fc7ce19d43945473fadfabb7e37e263680fbc2cf888f50",
+          "compiled_driver": "e639b6f3e06e350a2a3a951e66c3689882a4c5f0c04d1eced1b8ac9bdcb2a144",
+          "manifest": "48b2ee29c410c6e0e628055f8a3a1ff893930f24e32826b947681a6363a3a712",
+          "native_graph": "7e626403467be4e04ca12a839b6a8d20a012e89e03e938ec3340313ae3903103"
+        },
+        "archived_minus_assembled": {
+          "normalized_slope": {
+            "index": [
+              19,
+              18
+            ],
+            "signed": -0.0003206441955426721,
+            "maximum": 0.0003206441955426721
+          },
+          "nonconstant_second": {
+            "index": [
+              19,
+              18
+            ],
+            "signed": 9.141413253755983e-08,
+            "maximum": 9.141413253755983e-08
+          },
+          "mean_second": {
+            "index": [
+              0,
+              30
+            ],
+            "signed": 2.1023123032365287e-15,
+            "maximum": 2.1023123032365287e-15
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              18,
+              18
+            ],
+            "signed": -0.0010869294764158377,
+            "maximum": 0.0010869294764158377
+          }
+        },
+        "serialized_minus_decimal": {
+          "normalized_slope": {
+            "index": [
+              31,
+              30
+            ],
+            "signed": -3.110744994927472e-13,
+            "maximum": 3.110744994927472e-13
+          },
+          "nonconstant_second": {
+            "index": [
+              31,
+              31
+            ],
+            "signed": 1.3448715402968587e-11,
+            "maximum": 1.3448715402968587e-11
+          },
+          "mean_second": {
+            "index": [
+              0,
+              29
+            ],
+            "signed": 4.4258309220242475e-20,
+            "maximum": 4.4258309220242475e-20
+          },
+          "identity_rows": {
+            "index": [
+              0,
+              0
+            ],
+            "signed": 0.0,
+            "maximum": 0.0
+          },
+          "all_native_rows": {
+            "index": [
+              63,
+              31
+            ],
+            "signed": 1.3448715402968587e-11,
+            "maximum": 1.3448715402968587e-11
+          }
+        }
+      },
+      "physical_file": "af1858a23e569e5bd6c68c2da5b5de778d4675d34c47639fb42ef3fef43a3cc9",
+      "chart_return": "84649a4a45f539053111062cb737ad6d83885c2293a5412f23a3f822f89e115d"
+    }
+  },
+  "pairs": {
+    "16-32": {
+      "archived": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 0.0023382959168279003,
+          "maximum": 0.0023382959168279003
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 1.1228835658499004e-06,
+          "maximum": 1.1228835658499004e-06
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -5.726782316308205e-14,
+          "maximum": 5.726782316308205e-14
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 0.007926426836704747,
+          "maximum": 0.007926426836704747
+        }
+      },
+      "assembled": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 0.002338295956673537,
+          "maximum": 0.002338295956673537
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 1.122883584978371e-06,
+          "maximum": 1.122883584978371e-06
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -5.726845000178455e-14,
+          "maximum": 5.726845000178455e-14
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 0.007926426971774703,
+          "maximum": 0.007926426971774703
+        }
+      },
+      "serialized": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 0.002338295956309667,
+          "maximum": 0.002338295956309667
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 1.1228835848084223e-06,
+          "maximum": 1.1228835848084223e-06
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -5.726848249346244e-14,
+          "maximum": 5.726848249346244e-14
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 0.007926426970541245,
+          "maximum": 0.007926426970541245
+        }
+      }
+    },
+    "32-64": {
+      "archived": {
+        "normalized_slope": {
+          "index": [
+            18,
+            17
+          ],
+          "signed": -0.001102724502529749,
+          "maximum": 0.001102724502529749
+        },
+        "nonconstant_second": {
+          "index": [
+            16,
+            17
+          ],
+          "signed": -3.013761944904101e-07,
+          "maximum": 3.013761944904101e-07
+        },
+        "mean_second": {
+          "index": [
+            0,
+            30
+          ],
+          "signed": 1.1968823512977996e-14,
+          "maximum": 1.1968823512977996e-14
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            17,
+            17
+          ],
+          "signed": -0.003738049161117793,
+          "maximum": 0.003738049161117793
+        }
+      },
+      "assembled": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 0.0001466749122425348,
+          "maximum": 0.0001466749122425348
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 7.043455482231989e-08,
+          "maximum": 7.043455482231989e-08
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -3.665568225837083e-15,
+          "maximum": 3.665568225837083e-15
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 0.0004972030923475756,
+          "maximum": 0.0004972030923475756
+        }
+      },
+      "serialized": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 0.00014667491249445997,
+          "maximum": 0.00014667491249445997
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 7.043455493456192e-08,
+          "maximum": 7.043455493456192e-08
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -3.665678171486049e-15,
+          "maximum": 3.665678171486049e-15
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 0.0004972030932015592,
+          "maximum": 0.0004972030932015592
+        }
+      }
+    },
+    "64-128": {
+      "archived": {
+        "normalized_slope": {
+          "index": [
+            18,
+            17
+          ],
+          "signed": 0.0004486674884265627,
+          "maximum": 0.0004486674884265627
+        },
+        "nonconstant_second": {
+          "index": [
+            16,
+            17
+          ],
+          "signed": 1.2334534788981278e-07,
+          "maximum": 1.2334534788981278e-07
+        },
+        "mean_second": {
+          "index": [
+            0,
+            30
+          ],
+          "signed": -1.279378350406582e-14,
+          "maximum": 1.279378350406582e-14
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            17,
+            17
+          ],
+          "signed": 0.001520906740429026,
+          "maximum": 0.001520906740429026
+        }
+      },
+      "assembled": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 9.174988010961504e-06,
+          "maximum": 9.174988010961504e-06
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 4.40594375198354e-09,
+          "maximum": 4.40594375198354e-09
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -2.5898096564117347e-16,
+          "maximum": 2.5898096564117347e-16
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 3.110165427444578e-05,
+          "maximum": 3.110165427444578e-05
+        }
+      },
+      "serialized": {
+        "normalized_slope": {
+          "index": [
+            32,
+            31
+          ],
+          "signed": 9.174987860697258e-06,
+          "maximum": 9.174987860697258e-06
+        },
+        "nonconstant_second": {
+          "index": [
+            30,
+            31
+          ],
+          "signed": 4.405943689967176e-09,
+          "maximum": 4.405943689967176e-09
+        },
+        "mean_second": {
+          "index": [
+            0,
+            31
+          ],
+          "signed": -2.5898100268900983e-16,
+          "maximum": 2.5898100268900983e-16
+        },
+        "identity_rows": {
+          "index": [
+            0,
+            0
+          ],
+          "signed": 0.0,
+          "maximum": 0.0
+        },
+        "all_native_rows": {
+          "index": [
+            31,
+            31
+          ],
+          "signed": 3.1101653765075454e-05,
+          "maximum": 3.1101653765075454e-05
+        }
+      }
+    }
+  }
+}
