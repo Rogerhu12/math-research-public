@@ -26,7 +26,7 @@
 
 1f8d6158首次完整连接求解从实际细.1 NPZ进入五共同仿射初面变量和全扭率零Cartesian响应，首层设计后A/g固定；前两层同load，第三层1.5倍仅增幅探针。独立全S²物理XYZ、新D、真材料点另算。必须有真实返回才决定后继。
 
-[全局Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)逐点消Gauss且跨K=0/脐点，剩两Codazzi；有理输入d阶的真实全时分子≤6d，原分母依空间变化；≤7全局均值/共形矩有局部可逆校正。27c015是待接真实新A的纯接口，不假定残差已过。无混合Codazzi有界逆或全有限分支存在结论。两极Hodge/连接曲率充分界只用于真实全域、全时数据，节点包络不替代连续界。
+[全局Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)逐点消Gauss且跨K=0/脐点，剩两Codazzi；有理输入d阶的真实全时分子≤6d，原分母依空间变化；≤7全局均值/共形矩有局部可逆校正。9a1e0b5是待接真实新A的纯接口，并附完整共同torsionfree联络的时间投影诊断，不假定残差已过。无混合Codazzi有界逆或全有限分支存在结论。两极Hodge/连接曲率充分界只用于真实全域、全时数据，节点包络不替代连续界。
 
 实际冻结环严格星形support>.20及单时间谐波/特定共同二次分母刚性已证明；不排多频、空间变分母、一般平滑族。
 
@@ -50,4 +50,6 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 
 ## F. 执行与保存
 
-每次真实pull含NFF立查根/topic README，至少每小时一次，变只读diff立从新规；NFF立即pull --rebase重推直到成功，不force。QUEUE本会话进行中。每条真结论立推，不积攒；当前native runner暂排队，已在同一分支顺序保存所有可执行源、配置、完整证明和接续，继续推导而不冒称已main。科学全在公开Actions，外内费重叠不相加；只留源/参数/run/hash/必要小态，不复制可重算全档。环境失效退避恢复同时继续，直到A全部过，不停阶段报告。
+每次真实pull含NFF立查根/topic README，至少每小时一次，变只读diff立从新规；NFF立即pull --rebase重推直到成功，不force。QUEUE本会话进行中。每条真结论立推，不积攒；17:37 native46931747958已真pull并push主批，五项首次科学输入已触发；逐项按真实回报接续。科学全在公开Actions，外内费重叠不相加；只留源/参数/run/hash/必要小态，不复制可重算全档。环境失效退避恢复同时继续，直到A全部过，不停阶段报告。
+
+解析周期相对Frenet框的native等长圆类已被[严格排除](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)。此类限制不排世界Cartesian紧支撑形状场或真实材料重参数；不得再以同一解析框仅增频率企图越过它。

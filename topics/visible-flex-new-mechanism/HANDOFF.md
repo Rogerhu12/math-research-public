@@ -5,7 +5,7 @@
 ## 规矩与同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 17:37:05 UTC / a9134433284311b6d28922e4d3adcc43891016fd**。
-私库最近实际终端 pull 为 **2026-12-02 17:37:02 UTC / ed253ed96d2549fcd6cfac838fb098e0a873ef0b**；QUEUE本会话进行中。native46929220982于16:54:19真push b2987ded01281231d4e36e43e9c4403891fbd545。
+私库最近实际终端 pull 为 **2026-12-02 17:37:02 UTC / ed253ed96d2549fcd6cfac838fb098e0a873ef0b**；QUEUE本会话进行中。native46931747958于17:37:08真push b117d05867c078c0425bb8084622275f492dfbcb。
 
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读未变。每pull含NFF立查双README差异，变即从新规；至少每小时实际pull。无可挂终端，公开Actions真部分clone/pull --rebase/push，connector只小文本暂存；单pending publisher/NFF立拉重推到成功/no force。失败退避仍推导，不因工具或时长收尾。
 
@@ -55,6 +55,8 @@ d0af/46928488379完整两极Hopf：细.05/.1全Ω .0344968/.163225、切Codazzi 
 
 ## 队列中的具体接续
 
-native46931747958/job143642015963仍等待runner；同暂存分支只顺序追加，每次main同步将真pull并立查双README。17:18新增341c1b14 actual edge/aux探针，只看实际8未决盒，不重全cover/射线；fadd44ca逆函数初g首次2048行/少量自适应，独立DOP853只精化新材料。17:23[真Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已证明，SL2图恒保Gauss，d阶时间输入的两Codazzi分子≤6d，≤7矩可消；余下方程未解。后继27c015纯解析接口须等新affine实际态，不冒跑。
+17:37主批已实推；首次affine46933999313、finite-polar46933999522、inverse46933999476、edge-aux46933999513、native-cut46933999156已触发，等真实回报，不当已运行通过。17:18新增341c1b14 actual edge/aux探针，只看实际8未决盒，不重全cover/射线；fadd44ca逆函数初g首次2048行/少量自适应，独立DOP853只精化新材料。17:23[真Gauss双图](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)已证明，SL2图恒保Gauss，d阶时间输入的两Codazzi分子≤6d，≤7矩可消；余下方程未解。后继9a1e0b5纯解析接口已复核：Gauss有理图/完整Frechet/Bernstein包络/共同torsionfree差联络投影，须等新affine实际态；连接投影不证可度量或闭族。
 
 17:32本批de284febe真Cartesian皮cut正图，原失败半转NPZ仅地址校验；先保存新native并排非邻接触，未过立即block，过后再切annulus/disk及正权坐标，全UV面符号/总面积有理查。源/config保留，新射线0；真正C2与保护真领和共同g仍须。新[单切环带调和标量定理](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)把完整Killing化为真实λ沿H叶恒定并保证精确领；近似另查双rim。新[有节点透明层](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)保所有偶齐次Robin却改变非线性强迫并给厚度成本，待新函数输入实际后接，不重旧材料扫描。前H与完整open逐字归档在本次notes，旧义务全保。
+
+17:43 [解析相对框限制](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)完整证明：一个非恒Hermite片即迫使native等长圆的解析周期法向/切向系数为零，故该类不能闭torus；不排世界坐标或真实重参数。后续使用已准备的真实cut图。

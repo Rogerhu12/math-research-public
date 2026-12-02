@@ -160,3 +160,7 @@
 
 
 - **2026-12-02 / 两条新完整构造已证明**：[有节点负层的偶齐次透明与真实非线性传递](results/R938-a-nodal-waist-mode-with-transparent-linear-and-forced-quadratic-transfer.md)，有实际闭母线并列出厚度成本；[固定真实核心的环带单标量全Killing等价](results/a-pinned-harmonic-annulus-scalar-for-the-true-marked-killing-flow.md)，双rim标记及保护开领精确匹配。尚无同时满足全部宏幅/全时几何的有限族。
+
+## 2026-12-02：真实Hermite核上的解析相对框限制
+
+[完整证明](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)：只需一个非恒物理弧长多项式曲率单元，周期实解析的相对框系数若使原生纵向Gram与纵向材料坐标无关，法/切偏移必须为零，不能给闭torus。辅助多项式解析延拓不延拓真实分段曲率；重参数化与世界坐标形变仍开放。
