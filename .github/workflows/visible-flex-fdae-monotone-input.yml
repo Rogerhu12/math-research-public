@@ -85,3 +85,11 @@ jobs:
           sha256sum "$input"
           python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --spans 64 --modes 8 --iters 8 --cap 7.36 --output "$RUNNER_TEMP/monotone-refined.npz"
           sha256sum "$RUNNER_TEMP/monotone-refined.npz"
+      - name: Audit true metric curvature and both signed principal branches
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_metric_jets.py"
+          sha256sum "$input"
+          python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --meridian 601 --angular 97
+          python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --meridian 907 --angular 127
