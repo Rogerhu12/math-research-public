@@ -1,6 +1,6 @@
 # 交接：改变被排Cauchy数据，继续完整固定度量求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`55d98e0edee35bef785d83a81123720ee14415f5`，2026-12-02T10:06:02.845978+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`819351f2f35ce9375323bf207e9d198161eaf516`，2026-12-02T10:06:38.852305+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。原接手与旧证在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮08:45前的精确旧字段/记录完整保存在[换卷前快照](notes/2026-12-02-2f975-handoff-before-second-mount-and-r475.md)。下列是当前断点，不重报旧结论。
 
@@ -28,7 +28,7 @@
 
 固定b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db，R464两翼各留13/65片，余片六图闭返。567→2340→7905等真实接受链及各自材料/δE见[R465-width](results/R465-minimum-width-separation-of-closed-returns.md)与换卷快照。982、a5b6及fde各自具体曲率反例不删除，见[非末时反例](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。
 
-fde→[五步fb822](notes/2026-12-02-2f975-closure-exchange-curvature-repair.md)修该点全部|κ|≤2.710076343，自己D≤3.684447468、材料比≥.05314369947、δE≥.07136925844；新网G .22390518/K2.72340023仅有限。再4+5流式步4fde尾记正恢复；第8新独网K2.71829305仍需自己的连续管，不能拿采样直径下界放宽K。
+fde→[五步fb822](notes/2026-12-02-2f975-closure-exchange-curvature-repair.md)修该点全部|κ|≤2.710076343，自己D≤3.684447468、材料比≥.05314369947、δE≥.07136925844；新网G .22390518/K2.72340023仅有限。[再4+5流式步4fde](notes/2026-12-02-2f975-closure-streamed-contacts-and-chord-probes.md)自己的D≤3.684582707357、材料比≥.053141748878、δE≥.070382228033已付；第8网K2.71829305与短弦路径仍仅有限观察，连续管未付。
 
 [R472](results/R472-two-end-leaves-certify-the-full-normal-tube.md)：无焦点且两端偏移叶各自嵌入、继承法向向外，边界度数给整开管单射；不需中间叶或先证套叠。[R473](results/R473-short-material-paths-or-long-chords-give-reach.md)：|κ|≤K、rK≤1，每对点有面内路径长≤π/K或真弦≥2r，即有嵌入与reach≥r。两者的实际全时/全对覆盖仍须支付。
 
