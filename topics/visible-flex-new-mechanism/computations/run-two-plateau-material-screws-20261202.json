@@ -1,0 +1,57 @@
+{
+  "identity": "First addressed true Hermite plateau motion and five marked labels check",
+  "source_script": "scripts/torsion_helix_certified_distinct_plateau_screws.py",
+  "source_git_blob": "20fab00d77ccfc8d5494c5148308e68b9ba6eb5b",
+  "artifacts": {
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "core": {
+      "run": 46918772533,
+      "job": 143594043439,
+      "artifact": 15626755746,
+      "bytes": 10073,
+      "sha256": "df180ac28abec2fac47bba5635792c28bd044fecb28fdeb531430b74a656c30d",
+      "summary_sha256": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad"
+    },
+    "material": {
+      "run": 46925676845,
+      "job": 143619636072,
+      "artifact": 15631019114,
+      "bytes": 2036,
+      "sha256": "89a7f48747f46fef587ad07ec82f89162978e03cb1ca7319c032dac324bf2789",
+      "summary_sha256": "f889fb5365303c0ac4ab2c41ffde93ebabf4c39cd3ab6384dd8fe976ab78a06d"
+    }
+  },
+  "saved_states": {
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "core": {
+      "name": "true_hermite.npz",
+      "sha256": "2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8"
+    }
+  },
+  "argv": [
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--spec",
+    "received/core-states/true_hermite.npz",
+    "--core",
+    "received/core.json",
+    "--support",
+    "received/support.json",
+    "--material",
+    "received/material.json",
+    "--output",
+    "result"
+  ],
+  "kind": "directed_two_plateau_material_screws",
+  "scope": "Restore the original curve and witness, prove the two complete swept constant-curvature regions, compare their real screw motions, and bound one true affine tetrahedron and one point separating the endpoint motions. No rerun of the Frenet integration, original material optimization, or skin construction."
+}
