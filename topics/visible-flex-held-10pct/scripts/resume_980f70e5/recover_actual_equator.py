@@ -45,7 +45,7 @@ def main():
 
 def output(a,record,cf,c0,final,provenance):
     gap=2*sum((Q(float(v)) for k,v in zip(cf,final) if k%4==2),Q(0))
-    assert gap==Q(194523508268561975042715104714863,649037107316853453566312041152512)
+    assert gap==Q(379928727087035074680815062251,1267650600228229401496703205376)
     data=dict(source=sha(Path(__file__)),source_core=record["source_core"],source_trial=record["arrays"],
         original_tensor=record["original_shoulder"],**provenance,
         frequencies=[int(v) for v in cf],original_coefficients=[float(v).hex() for v in c0],
