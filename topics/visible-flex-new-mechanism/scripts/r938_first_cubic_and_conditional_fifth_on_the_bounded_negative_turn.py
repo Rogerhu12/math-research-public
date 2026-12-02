@@ -169,6 +169,15 @@ def audit(material,tol):
                 exact_initial_tube_lower=.25,proved_initial_D_upper=2.38)
 
 
+def checkpoint(file,**arrays):
+    temp=file.with_name('.'+file.name+'.tmp')
+    with temp.open('wb') as stream:
+        np.savez_compressed(stream,**arrays)
+    temp.replace(file)
+    data=file.read_bytes()
+    return dict(name=file.name,bytes=len(data),sha256=hashlib.sha256(data).hexdigest())
+
+
 def jsonable(v):
     if isinstance(v,np.ndarray): return v.tolist()
     if isinstance(v,np.generic): return v.item()
@@ -194,7 +203,17 @@ def main():
     save()
     try:
         fine=Backbone(5e-13)
+        base_blocks=fine.base+[fine.full]
+        nodes=np.linspace(0.,1.,129)
+        out['backbone_checkpoint']=checkpoint(states/'new_lens_untrimmed_backbone.npz',
+            physical_p_z_beta_a_b_x=np.stack([v['state'](nodes) for v in base_blocks]),
+            arclengths=[v['length'] for v in base_blocks],local_coordinates=nodes,
+            max_negative_turn_arclength=LIMIT,eps=EPS,waist=WAIST)
+        save()
         neg,event=fine.first_stop()
+        out['bracket_before_root']=dict(negative_bracket=neg,event=event,
+            endpoint_values=[fine.final_robin(0.),fine.final_robin(neg)])
+        save()
         root=brentq(fine.final_robin,0.,neg,xtol=5e-15,rtol=1e-14)
         out['single_first_root']=dict(fixed_length=root,fixed_hex=float(root).hex(),negative_bracket=neg,
             endpoint_values=[fine.final_robin(0.),fine.final_robin(neg)],fixed_endpoint=fine.final_robin(root),
@@ -214,10 +233,9 @@ def main():
                 grid=np.linspace(0.,1.,129)
                 coords=np.stack([b['state'](grid) for b in core])
                 file=states/('new_slow_lens_'+str(nu)+'.npz')
-                np.savez_compressed(file,physical_p_z_beta_a_b_x=coords,local_coordinates=grid,
+                entry['geometry_checkpoint']=checkpoint(file,physical_p_z_beta_a_b_x=coords,local_coordinates=grid,
                     arclengths=[b['length'] for b in core],radius=mat.R,cut_length=root,
                     true_sphere_coordinate=check['disk_angle'],waist=WAIST,eps=EPS)
-                entry['geometry_checkpoint']=dict(name=file.name,sha256=hashlib.sha256(file.read_bytes()).hexdigest())
                 save()
                 low=ports.direct(mat,[0.],tol)
                 entry['physical_lower']=low
@@ -228,6 +246,12 @@ def main():
                     D=low['Dsample']-check['physical_sampled_D'],
                     max_curvature=low['curvsample']-check['physical_sampled_max_curvature'],
                     cubic_integral_difference=low['I3']-low['I3_annulus']-low['I3_disk'])
+                h2_scale=1+2*abs(low['A2'])
+                cubic_scale=1+abs(low['I3_annulus'])+abs(low['I3_disk'])
+                entry['physical_first_screen']=bool(max(abs(low['H2']),abs(check['canonical_first_Robin']))<2e-8
+                                                     and abs(low['H2'])/h2_scale<1e-8
+                                                     and max(check['Y_V_a_b_Z_max_errors'])<1e-6)
+                entry['cubic_residual_screen']=bool(abs(low['I3'])<1e-6 and abs(low['I3'])/cubic_scale<1e-8)
                 save()
                 if min(abs(low['H'+str(k)]) for k in (4,6,8,10))<=1e-8:
                     entry['upper_status']='held: another homogeneous polar column approaches zero'
@@ -236,12 +260,17 @@ def main():
                 top=signed.all_upper(mat,low,tol,nu)
                 entry['actual_upper']=top
                 rr=top['true_third']['Robin']['2']
-                entry['cubic_residual_screen']=bool(abs(low['I3'])<1e-6*(1+abs(low['I3_annulus'])+abs(low['I3_disk'])))
-                entry['upper_status']='conditional fifth diagnostic'
+                entry['joint_lower_floating_screen']=bool(entry['physical_first_screen']
+                    and entry['cubic_residual_screen'] and abs(rr)<1e-6)
+                entry['upper_status']=('fifth reading after passing both floating lower screens'
+                    if entry['joint_lower_floating_screen'] else 'conditional fifth; lower branch unresolved')
                 entry['Wronskian_I3_plus_a1_Robin2']=low['I3']+low['A2']*rr
                 save()
         finally:
             ports.WAIST=old
+        out['joint_lower_screens_on_all_three_levels']=bool(
+            len(out['refinements'])==3 and all(r.get('joint_lower_floating_screen') for r in out['refinements']))
+        out['proved_fifth_jet']=False
         out['status']=('completed fixed-material cubic and conditional fifth measurements' if all('actual_upper' in r for r in out['refinements']) else 'completed lower measurements with held upper modes')
         save()
     except Exception as ex:
