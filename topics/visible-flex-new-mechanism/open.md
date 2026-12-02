@@ -74,3 +74,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 真实 signed3 局部修正的范围
 
 [实返及首局部响应](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)：e957真实2336虽条件材比.32273356，但采样κD/10=1.09652156，I3=1155.1582/I5条件104906.461。a74首局部伴随将辨别完整SL2核内高阶响应与步长；同一实际χ2.57486的有向几何另核。不能再用旧zero-controls厚度与χ窗。
+
+
+## 三二型有限解的真实全域缺口
+
+[完整27组实返](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)已使旧‘full3待返’结束。K8小幅只给.00011409D下界；.0005真实Gram .0002569且第五通量残留，.0015真曲率707.6。所有幅值的非刚性图像直径见证为0，仅说明该单侧见证未成功。真实全域/全时同g/厚度/宏观仍开，不重复该原固定材料的同27点。

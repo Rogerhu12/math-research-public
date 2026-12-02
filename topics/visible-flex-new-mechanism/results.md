@@ -295,3 +295,5 @@
 - [R938 真球过渡后的首Robin严格横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)：完整状态变化后导数<−2.9，保首模/初始厚度的多维新材料族；不预设高阶秩。
 
 - [三份signed材料实际complete及真实局部响应入口](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)：保旧7步与三网不重算；目前无兼顾宏观/厚度的材料，五阶均条件。
+
+- [R938 同一冻结材料三二型27组与第五共振通量实返](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)：采样小Gram不伴宏观；独立未拟合通量支持原第五障碍，未得有限柔性族。
