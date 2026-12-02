@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)：已证明同一真实M48外Cauchy数据在57/200≤r≤R整个正则环上原未除S的全部角Galerkin序列收敛，给统一正域/曲率及显式指数角尾；未替代内边界条件和全闭族。
+
 - [R206](results/R206-an-exact-periodic-analytic-annulus-at-the-returned-physical-rim.md)：已证明实际M48物理端口经唯一约3.00357e−11均坡校正后，原全角Darboux存在准确周期嵌入等距小环，宽>1.7285e−6、完整非均高度/坡保持；全帽/闭族继续。
 
 - [R205](results/R205-single-chart-family-on-one-fixed-physical-metric.md)：已证明同一原g上真实闭C²整族全时metric≤1.998203182086621e−7、reach/D≥.1005731182、δmat/D≥.1002672153及δE>0，并有一次严格实际双场降差；固定g空间精化到容差仍待。

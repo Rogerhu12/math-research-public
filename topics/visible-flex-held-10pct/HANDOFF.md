@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **224182633a1cde4aaba303e453d9ed1349e824ab**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
+公开读头 **fa0a95e4e175de96e00964c071820d20b799863f**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
 
-根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/0b7d690daa9233994c4f11ce499051d0cd3a3370/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
+根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/daf2c3cd5505e302abd7cf073ae4d4cc7170381e/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：7105a59fd166443efe3efbd9b123031211351b1a、c8155afe5a3aa38a58060e047364924b521c3b69、b2c13dd1ab65b66f294d6d9dcfdeead3873ceda5、46a747906ad069a1e075f6ef587d6ed1eb23f938、ed13175091b205583bd4498f9acd7e0f829523ae、5211fedeeb20f33334879c037dd109b927c867da、2805f0413cf15912b8f2b596dd36b78913d98fa4、3c0bbac2387b36bac813bce1d0b3b92118332633、4c8e27f2d52e7d46a20c1171b02635c4779d652e、2af5361416740ee7acb19f86a5d00c5627fd0968、58580a47d624f6f44e7b13bdf4155951a80cbd60、6345bfd261072bf4e99c9f0d2f909eb367b359da、b4b7aed8e191b6edb9432dc47037c5b0b8d86ba4、64ad488026400941dbba14aa7879fae47e982e71、224182633a1cde4aaba303e453d9ed1349e824ab。
+本次续接重推规则读头（双README空差）：224182633a1cde4aaba303e453d9ed1349e824ab、fa0a95e4e175de96e00964c071820d20b799863f。
 
 ## 1. keep同g完整闭族：当前主要路线
 
@@ -35,7 +35,7 @@
 各自真新1152/FJ/quad/全环重装46917810107全部success；M40 physical15627267114、M48 physical15628616012。全环原残差不变、内p缝约3.927e−15。M48真肩46917810110/art15626850497；M40 CPU恢复46920736100/art15628750109，均543节点，坡约.000760019、二阶约.001308598，未闭合。[完整中心](notes/2026-12-02-980f70e5-high-radial-complete-physical-centers.md)已推。正域L1→9012 runs **46926134389/46926134488**仍推进，保全部原节点/原方程/边界，τ=1时真验S/D。新M48自身48H全环+全肩列run **46927406557** 已success，geometry正读回并用新列。
 
 **[R206](results/R206-an-exact-periodic-analytic-annulus-at-the-returned-physical-rim.md)已登记**：实际M48外端只改均坡δ∈(3.00356750488,3.00357055664)e−11，原全角Darboux给精确周期嵌入等距小环，CK显式宽>1.7285e−6、二jet差<8.745e−11；root全文/源已读，独立有理证字同894bddeb…。
-**R207已成待推**：同一准确外Cauchy数据的原未除S角Galerkin全序列，在固定57/200≤r≤R整个环严格收敛，宽>.00999999999999998、|κ|<.54、全序列误差≤3.375e12 exp[−.01(M+1)]；root全文/源已读。该环不代完整内BVP/闭面。proof/源在held10-geometry-recovered/results及angle-arc/radial-successor。
+**[R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)已登记**：同一准确外Cauchy数据的原未除S角Galerkin全序列，在固定57/200≤r≤R整个环严格收敛，宽>.00999999999999998、|κ|<.54、全序列误差≤3.375e12 exp[−.01(M+1)]；root全文/源已读。该环不代完整内BVP/闭面。proof/源在held10-geometry-recovered/results及angle-arc/radial-successor。
 
 ## 4. R202自己的45与0f49
 
@@ -47,4 +47,4 @@
 
 ## 恢复与协作
 
-15:32、16:45 UTC两次宿主重置，后一次16:54恢复；/tmp与/dev/shm已清空，workspace持久。public真实克隆held10-public；private软链/tmp/held10-private-live-1656，真pull已成功。源和小参数在held10-{runs,history,geometry}-recovered。history用单一恢复器取15604015282/15623825128最小共同成员，五时刻网和时间界接新单图；避免重复344MB下载。根先推已成完整证明，再继续真g精化。原H-only作者元数据事故已在旧log透明记录，发布器现守自己未推commit/标题/作者与set-e。只有全部完成标准满足才改QUEUE。
+15:32、16:45 UTC两次宿主重置，后一次16:54恢复；/tmp与/dev/shm已清空，workspace持久。public真实克隆held10-public；private软链/tmp/held10-private-live-1656，真pull已成功。源和小参数在held10-{runs,history,geometry}-recovered。history用单一恢复器取15604015282/15623825128最小共同成员，五时刻网和时间界接新单图；避免重复344MB下载。根先推已成完整证明，再继续真g精化。原H-only作者元数据事故及发布守卫在旧log。只有全部完成标准满足才改QUEUE。
