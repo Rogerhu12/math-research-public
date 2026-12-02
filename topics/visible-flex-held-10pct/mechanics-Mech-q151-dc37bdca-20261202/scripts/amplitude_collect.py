@@ -97,7 +97,12 @@ def load_runs(files):
             for k in r["native_fields"]:
                 r.setdefault("solver_"+k, r[k])
                 r[k] = native[k]
-            for k in ("projected_gradient_dual_norm","orientation_dual_residual","dU_dqx_N","dU_dqy_N","status","source_script_sha256","native_gauss_order","n_angle"):
+            for k in ("projected_gradient_dual_norm","orientation_dual_residual","orientation_kkt_dual_residual",
+                      "orientation_kkt_pass","complementarity_pass","ray_feasible","radial_force_N",
+                      "radial_force_tolerance_N","radial_compliance_mm_per_N","active_zero",
+                      "B_registered_rms_mm","B_rms_roundoff_scale_mm","B_unregistered_rms_mm",
+                      "B_alignment_rotation_det","B_registration_area_A_mm2","dU_dqx_N","dU_dqy_N",
+                      "status","source_script_sha256","native_gauss_order","n_angle"):
                 if k in native:
                     r["native_"+k] = native[k]
             if "dU_dqx_N" in native and "dU_dqy_N" in native:
@@ -179,6 +184,23 @@ def compare(rows, ref):
             g["both_stationary"] = all(stationary(v) for v in (r,prev))
             native_norm = "native_projected_gradient_dual_norm" if key[2]=="fixed" else "native_orientation_dual_residual"
             g["both_native_stationary"] = all(v.get(native_norm,math.inf)<=2e-5 for v in (r,prev))
+            if key[2]!="fixed":
+                g["both_native_stationary"] = g["both_native_stationary"] and all(
+                    v.get("native_orientation_kkt_pass") is True for v in (r,prev))
+            if key[2]=="fixed" and abs(r["fraction"])<1e-9:
+                a = prev.get("native_B_registered_rms_mm")
+                b = r.get("native_B_registered_rms_mm")
+                g["B_registered_rms_gate"] = "unavailable"
+                if a is not None and b is not None:
+                    uncertainty = max(v.get("native_B_rms_roundoff_scale_mm",0.) for v in (r,prev))
+                    g["B_registered_rms_abs_diff_mm"] = abs(b-a)
+                    if abs(b) <= max(uncertainty,64*sys.float_info.epsilon*r["C0_mm"]):
+                        g["B_registered_rms_gate"] = "near_zero"
+                    else:
+                        rel = abs(b-a)/abs(b)
+                        g["B_registered_rms_relative_diff"] = rel
+                        g["B_registered_rms_gate"] = "pass" if rel<=.02 else "fail"
+                r["B_registered_rms_gate"] = g["B_registered_rms_gate"]
             g["both_stable"] = all(stable(v) for v in (r,prev))
             g["both_native_readback"] = all(set(FIELDS)<=set(v["native_fields"]) for v in (r,prev))
             if not g["both_stationary"]:
@@ -238,7 +260,10 @@ def curve_summary(rows, ref):
             dU = peak["U_J"] - first["U_J"]
             unit = ref*(h/.6)**3
             increments = [b["U_J"]-a["U_J"] for a,b in zip(ordered,ordered[1:])]
-            out.update(sampled_climb_above_full_lobe_J=dU,sampled_peak_fraction=peak["fraction"],
+            out.update(zero_amplitude_B_registered_rms_mm=last.get("native_B_registered_rms_mm"),
+                       zero_amplitude_B_rms_roundoff_scale_mm=last.get("native_B_rms_roundoff_scale_mm"),
+                       zero_amplitude_B_distance_gate=last.get("B_registered_rms_gate","unavailable"),
+                       sampled_climb_above_full_lobe_J=dU,sampled_peak_fraction=peak["fraction"],
                        sampled_peak_C_mm=peak["C_mm"],sampled_peak_Um_J=peak["Um_J"],
                        sampled_peak_Ub_J=peak["Ub_J"],full_lobe_Um_J=first["Um_J"],full_lobe_Ub_J=first["Ub_J"],
                        zero_amplitude_U_J=last["U_J"],minimum_sampled_increment_J=min(increments),
