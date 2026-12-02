@@ -296,10 +296,10 @@
     }
   },
   "fixed_B_face_readback_checkpoint": {
-    "scope": "Optional default-disabled array callback in the original G4 postprocessor; separate read-only reconstruction of each physical-face area maximum from actual archived equilibria. Numerical optimization and original default postprocessing are unchanged. Six-state replay is in progress.",
+    "scope": "Optional default-disabled array callback in the original G4 postprocessor; separate read-only physical-face maxima from archived equilibria. A batched SciPy spherical-harmonic lookup preserves the original Basis assembly and has an original scalar-mode switch. Numerical optimization is unchanged. Six-state replay is in progress.",
     "filesSHA256": {
       "scripts/clamped_revolution_audit.py": "d541da8556f2fd82ef69dadd2a6917153d9d938dc4bd5665cf0d13c5695b81e8",
-      "scripts/fixed_b_face_readback.py": "477ac578bd433253f1ea179b61047653c2349ab5fa1dd387504fa81b68aecbef"
+      "scripts/fixed_b_face_readback.py": "b6ae0fa78db46044df2cf741215b614afa6a96223c2c0bf53a8dd43d310cf18f"
     }
   },
   "D150_45_physical_face_audit": {

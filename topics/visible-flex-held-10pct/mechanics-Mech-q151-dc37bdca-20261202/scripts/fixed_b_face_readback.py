@@ -5,10 +5,13 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from zipfile import ZipFile
+from unittest.mock import patch
 
 import numpy as np
 
-from clamped_revolution_audit import audit
+from scipy.special import sph_harm_y_all
+import clamped_revolution_audit as g4
+import q151_ritz as ritz
 from crosscheck_reference_clamps_edge import EDGE
 from q151_ritz import D
 from refine_reference_clamps import HERE, save
@@ -21,6 +24,18 @@ H_CASES = {
     'H104E48': (46749608839, 'reference-held-edge-check',104,48,'','fixed-local-global104-G4.json'),
     'H104E96': (46761461471, 'reference-held-radial',104,96,'E96/','fixed-local-global104-G4.json'),
 }
+
+
+def batched_basis(grid, mask, k, m):
+    # All positive orders needed by the original Basis are cached per block.
+    # Both scipy calls use the same normalized spherical-harmonic derivatives.
+    table = sph_harm_y_all(k+m-1, m, grid.polar, 0., diff_n=2)
+    def lookup(n, order, angles, azimuth, diff_n):
+        if angles is not grid.polar or azimuth != 0. or diff_n != 2:
+            raise ValueError('Unexpected spherical-harmonic request')
+        return tuple(component[n,order] for component in table)
+    with patch.object(ritz,'sph_harm_y',lookup):
+        return ritz.Basis(grid,mask,k,m)
 
 
 def collect(output, chart, side, face, q, u, mn, mx, vm):
@@ -70,6 +85,7 @@ def comparisons(root, out):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--scalar-harmonics', action='store_true', help='Use the original per-degree SciPy calls')
     p.add_argument('--case', choices=[*H_CASES, 'DK72','DK104','DK136','DE96','DE192'])
     p.add_argument('--cache', type=Path)
     p.add_argument('--artifact', type=int)
@@ -119,7 +135,9 @@ def main():
             physical=Path(tmp)/'physical.npz'
             physical_state(state,physical,scale)
             state=physical
-        current=audit(geom,state,nt=256,order=4,face_callback=callback)
+        constructor = ritz.Basis if a.scalar_harmonics else batched_basis
+        with patch.object(g4,'Basis',constructor):
+            current=g4.audit(geom,state,nt=256,order=4,face_callback=callback)
     for reg,rows in faces.items():
         for hits in rows.values():
             hits['maxAbsStrain']=max(abs(hits[t]['value']) for t in ('minStrain','maxStrain'))
@@ -133,7 +151,8 @@ def main():
         differences[key]=abs(reduced-old['hotspots'][key]['value'])
         relative[key]=differences[key]/abs(old['hotspots'][key]['value'])
     passed=all(v<1e-7 for v in relative.values())
-    result=dict(case=a.case,run=run,source=receipt['source_sha'],artifact=a.artifact,
+    method='scalar' if a.scalar_harmonics else 'batched, original ordering'
+    result=dict(case=a.case, sphericalHarmonicEvaluation=method, run=run,source=receipt['source_sha'],artifact=a.artifact,
                 archiveSHA256=a.archive_sha256,archiveMember=member,memberSHA256=digest,
                 archivedG4SHA256=receipt['hashes'][prefix+fieldname],physicalScale=scale,
                 physicalThicknessMm=.6,angles=256,gaussOrder=4,globalK=k,localElements=ne,
