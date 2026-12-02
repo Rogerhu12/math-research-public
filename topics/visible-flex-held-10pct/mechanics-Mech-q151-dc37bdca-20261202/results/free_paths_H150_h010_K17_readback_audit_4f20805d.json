@@ -1,0 +1,278 @@
+{
+  "schema": "q151-free-path-fixed-state-audit-1",
+  "source": {
+    "run_id": "46931697963",
+    "case": "free-all-H150-h010-K17",
+    "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "attempt": "1",
+    "receipt": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json",
+    "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+    "archive": {
+      "id": 15660233200,
+      "name": "q151-extension-46931697963-1-free-all-H150-h010-K17",
+      "bytes": 2491643,
+      "advertised_digest": "sha256:671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437",
+      "expires_at": "2026-12-07T22:16:15Z",
+      "verification": "GitHub metadata. The full archive was not downloaded for this follow-up audit."
+    }
+  },
+  "method": "The committed producer JSON and both compressed readback documents match their official SHA-256 manifests. Each selected fixed field is matched to its checkpoint NPZ and x.npy digests using the producer and reader manifests. UTF-32LE SHA-256 digests for parent.npy and record.npy are recomputed from the expected parent and the original Python JSON state record. Each amplitude branch and direction has its own seed; the free-cycle parent chain continues through the turn. Neither the source equilibrium nor any accepted archived equilibrium was recomputed.",
+  "paths": [
+    {
+      "kind": "amplitude",
+      "source_output": "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json",
+      "source_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+      "readback_output": "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+      "readback_sha256": "bf49c1f8d0e526f6e5d062abdc916da8bc985899d459a4c3be253b2fd59cdf62",
+      "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63",
+      "checkpoint_source_match": true,
+      "readback_source_match": true,
+      "states": 250,
+      "reader_complete": true,
+      "reader_plan": 250,
+      "counts": {
+        "npz": 250,
+        "x": 250,
+        "parent_link": 250,
+        "parent_payload": 250,
+        "record_payload": 250,
+        "identities": 250,
+        "global_2pct": 216,
+        "regional_2pct": 172,
+        "fine_projected_gradient": 14,
+        "native_stationary": 250,
+        "coarse_projected_gradient": 250,
+        "all_three_field_checks": 2
+      },
+      "record_parent_errors": [],
+      "global_metric_failures": {
+        "interior_min": 28,
+        "middle_max": 2,
+        "middle_min": 4
+      },
+      "regional_metric_failures": {
+        "equator/middle_min": 66,
+        "equator/middle_max": 18
+      },
+      "worst_fine_projected_gradient": {
+        "value": 0.00010379979685114177,
+        "branch": "from-revolution",
+        "index": 24,
+        "degree": 90,
+        "native": 4.3451034879798895e-8,
+        "target_mm": 8.977422205948898
+      },
+      "native_to_fine_energy_maxima": {
+        "shell_J": {
+          "relative": 0.0014523136695500068,
+          "absolute_J": 0.0000011345900847924096,
+          "ordinal": 249,
+          "degree": 90,
+          "branch": "from-revolution"
+        },
+        "membrane_J": {
+          "relative": 0.00004090446654330244,
+          "absolute_J": 1.8025884740032312e-10,
+          "ordinal": 232,
+          "degree": 90,
+          "branch": "from-revolution"
+        },
+        "bending_J": {
+          "relative": 0.0016775305678113307,
+          "absolute_J": 3.589003614585379e-9,
+          "ordinal": 47,
+          "degree": 0,
+          "branch": "from-revolution"
+        }
+      },
+      "stationarity_gate": 0.00002,
+      "readback_grids": {
+        "1": {
+          "area_mm2": 85842.52359730873,
+          "charts": {
+            "cap": {
+              "gauss_stations": 28,
+              "min_positive_quadrature_q": 0.002926056291411035,
+              "panels": 7,
+              "sum_radial_weights": 0.295
+            },
+            "shoulder": {
+              "gauss_stations": 192,
+              "min_positive_quadrature_q": 0.0027717919587358208,
+              "panels": 48,
+              "sum_radial_weights": 1.9162102857354484
+            }
+          },
+          "gauss_order": 4,
+          "hotspot_rounds": 1,
+          "nr": 48,
+          "nt": 128
+        },
+        "2": {
+          "area_mm2": 85842.52354576223,
+          "charts": {
+            "cap": {
+              "gauss_stations": 60,
+              "min_positive_quadrature_q": 0.0013654929359918162,
+              "panels": 15,
+              "sum_radial_weights": 0.29500000000000004
+            },
+            "shoulder": {
+              "gauss_stations": 384,
+              "min_positive_quadrature_q": 0.0013858959793679104,
+              "panels": 96,
+              "sum_radial_weights": 1.9162102857354482
+            }
+          },
+          "gauss_order": 4,
+          "hotspot_rounds": 1,
+          "nr": 96,
+          "nt": 256
+        }
+      },
+      "reader_source_sha256": {
+        "contact_readback_4f20805d.py": "9771ed1506e45c5f731bb152a5b293baf389689e0eebe931f00b1fdd3f0a4821",
+        "free_paths_readback_4f20805d.py": "41188d0c80fb5eb4ed8380bd35eeb896a2ac85578a6e82a5118c2e6a09e22583",
+        "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+        "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+      },
+      "geometry_source_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "maximum_coarse_projected_gradient": 1.6501626168934407e-7,
+      "native_to_fine_energy_scale_floor_J": 0.000001
+    },
+    {
+      "kind": "cycle",
+      "source_output": "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json",
+      "source_sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+      "readback_output": "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.json.gz",
+      "readback_sha256": "44fbffb20588f07c2702f0a8387c88c7aae1d799b3dabab1d3b7966b6e2876ce",
+      "checkpoint_signature": "48da4d0f07caae3203945601b5bccdabf9df552cc1a8daaed4941d5273f4597b",
+      "checkpoint_source_match": true,
+      "readback_source_match": true,
+      "states": 74,
+      "reader_complete": true,
+      "reader_plan": 74,
+      "counts": {
+        "npz": 74,
+        "x": 74,
+        "parent_link": 74,
+        "parent_payload": 74,
+        "record_payload": 74,
+        "identities": 74,
+        "global_2pct": 70,
+        "regional_2pct": 54,
+        "fine_projected_gradient": 4,
+        "native_stationary": 74,
+        "coarse_projected_gradient": 74,
+        "all_three_field_checks": 4
+      },
+      "record_parent_errors": [],
+      "global_metric_failures": {
+        "interior_min": 4
+      },
+      "regional_metric_failures": {
+        "equator/middle_max": 16,
+        "equator/exterior_min": 4,
+        "equator/middle_min": 4
+      },
+      "worst_fine_projected_gradient": {
+        "value": 0.00014101125180576298,
+        "branch": "forward",
+        "index": 1,
+        "degree": 5,
+        "native": 6.574882494394044e-8,
+        "target_mm": null
+      },
+      "native_to_fine_energy_maxima": {
+        "membrane_J": {
+          "relative": 0.00003663013721488118,
+          "absolute_J": 2.9038268361050723e-10,
+          "ordinal": 30,
+          "degree": 150,
+          "branch": "forward"
+        },
+        "bending_J": {
+          "relative": 0.0015061920540135555,
+          "absolute_J": 3.066583626988982e-8,
+          "ordinal": 72,
+          "degree": 5,
+          "branch": "return"
+        },
+        "shell_J": {
+          "relative": 0.0014146889416598175,
+          "absolute_J": 3.090817604714264e-7,
+          "ordinal": 10,
+          "degree": 50,
+          "branch": "forward"
+        }
+      },
+      "stationarity_gate": 0.00002,
+      "readback_grids": {
+        "1": {
+          "area_mm2": 85842.52359730873,
+          "charts": {
+            "cap": {
+              "gauss_stations": 28,
+              "min_positive_quadrature_q": 0.002926056291411035,
+              "panels": 7,
+              "sum_radial_weights": 0.295
+            },
+            "shoulder": {
+              "gauss_stations": 192,
+              "min_positive_quadrature_q": 0.0027717919587358208,
+              "panels": 48,
+              "sum_radial_weights": 1.9162102857354484
+            }
+          },
+          "gauss_order": 4,
+          "hotspot_rounds": 1,
+          "nr": 48,
+          "nt": 128
+        },
+        "2": {
+          "area_mm2": 85842.52354576223,
+          "charts": {
+            "cap": {
+              "gauss_stations": 60,
+              "min_positive_quadrature_q": 0.0013654929359918162,
+              "panels": 15,
+              "sum_radial_weights": 0.29500000000000004
+            },
+            "shoulder": {
+              "gauss_stations": 384,
+              "min_positive_quadrature_q": 0.0013858959793679104,
+              "panels": 96,
+              "sum_radial_weights": 1.9162102857354482
+            }
+          },
+          "gauss_order": 4,
+          "hotspot_rounds": 1,
+          "nr": 96,
+          "nt": 256
+        }
+      },
+      "reader_source_sha256": {
+        "contact_readback_4f20805d.py": "9771ed1506e45c5f731bb152a5b293baf389689e0eebe931f00b1fdd3f0a4821",
+        "free_paths_readback_4f20805d.py": "41188d0c80fb5eb4ed8380bd35eeb896a2ac85578a6e82a5118c2e6a09e22583",
+        "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+        "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+      },
+      "geometry_source_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "maximum_coarse_projected_gradient": 7.692520013581446e-8,
+      "native_to_fine_energy_scale_floor_J": 0.000001
+    }
+  ],
+  "assessment": "The fixed-coefficient figures report independent integration on the original and doubled grids. A state that passes native stationarity may fail the same projected gradient tolerance on the finer integration. Source and coefficient identity checks apply separately from numerical convergence."
+}
