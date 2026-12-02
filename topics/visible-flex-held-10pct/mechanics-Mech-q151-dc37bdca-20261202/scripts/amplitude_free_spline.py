@@ -6,6 +6,7 @@ two hemispheres. Each additional exact shape has its own coefficient.
 """
 from functools import cached_property
 from pathlib import Path
+from hashlib import sha256
 import os
 import tempfile
 
@@ -38,11 +39,32 @@ def _arc(q):
     return integrate(cap_speed, 0., q, epsabs=1e-14)[0]
 
 
-def _meridians(n, order, geometry, split_source, radial_refine, source_stride):
+def _meridian_breaks(n, nodes):
+    return np.linspace(-1., 1., n+1) if nodes is None else nodes
+
+
+def _validated_meridian_nodes(n, nodes):
+    if nodes is None:
+        return None
+    a = np.array(nodes, dtype='<f8', copy=True)
+    if (a.shape!=(n+1,) or not np.all(np.isfinite(a)) or a[0]!=-1. or a[-1]!=1.
+            or np.any(np.diff(a)<=0.)):
+        raise ValueError('meridian_nodes must contain n_meridian+1 strictly increasing finite points from -1 to 1')
+    if np.array_equal(a, _meridian_breaks(n, None)):
+        return None
+    a.flags.writeable = False
+    return a
+
+
+def _nodes_sha256(nodes):
+    return sha256(np.asarray(nodes, dtype='<f8').tobytes()).hexdigest()
+
+
+def _meridians(n, order, geometry, split_source, radial_refine, source_stride, meridian_nodes=None):
     """Split at spline knots, chart seams and optionally all source spans."""
     samples = []
     for side in (1, -1):
-        knots = np.linspace(-1., 1., n+1)
+        knots = _meridian_breaks(n, meridian_nodes)
         distances = HALF*(1.-knots*side)
         for chart in ('shoulder', 'cap'):
             if chart=='shoulder':
@@ -122,18 +144,20 @@ def _sample(geom, side, chart, q, u, family_order=0):
 
 
 def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0, family_order=0,
-               control_n_angle=None):
+               control_n_angle=None, meridian_nodes=None):
     refinement = '' if (radial_refine, source_stride)==(1, 0) else f'_r{radial_refine}_s{source_stride}'
     if family_order:
         refinement += f'_phase{family_order}'
     if control_n_angle is not None:
         refinement += f'_control{control_n_angle}'
+    if meridian_nodes is not None:
+        refinement += '_t'+_nodes_sha256(meridian_nodes)
     cp = Path(cache)/f'amplitude_geometry_v3_{n}_{m}_{order}_{int(split_source)}{refinement}.npz'
     if cp.exists():
         with np.load(cp, allow_pickle=False) as f:
             return dict(f)
     geom = Q151Geometry.from_cache(cache)
-    rows = _meridians(n, order, geom, split_source, radial_refine, source_stride)
+    rows = _meridians(n, order, geom, split_source, radial_refine, source_stride, meridian_nodes)
     u, wu = _gauss(np.linspace(0., 2*np.pi, m+1), order)
     jets, enrich = zip(*[_sample(geom, side, chart, q, u, family_order) for side, chart, q, *_ in rows])
     # The material equator q=0 is identical across meshes; never clamp it pointwise.
@@ -170,11 +194,11 @@ def _periodic(u, count):
                               shape=(len(t), count)) for j, v in enumerate(values)]
 
 
-def _basis(t, tq, tqq, u, n, m, positions_only=False):
+def _basis(t, tq, tqq, u, n, m, positions_only=False, meridian_nodes=None):
     # Pole position is angle independent. The first polar derivative has the
     # two analytical first harmonics for a smooth Cartesian gradient. All
     # remaining angular components begin at O(r^2) and have finite bending energy.
-    knots = np.r_[[-1.]*3, np.linspace(-1., 1., n+1), [1.]*3]
+    knots = np.r_[[-1.]*3, _meridian_breaks(n, meridian_nodes), [1.]*3]
     spl = BSpline(knots, np.eye(n+3), 3)
     r = [spl(t), spl(t, 1)*tq[:, None],
          spl(t, 2)*tq[:, None]**2+spl(t, 1)*tqq[:, None]]
@@ -212,9 +236,11 @@ def _dot(a, b):
 class FreeShell:
     """One common shell space for all material azimuths at a size and thickness."""
 
+    meridian_nodes = None
+
     def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False,
                  radial_refine=1, source_stride=0, family_order=0, frame='area_eckart',
-                 gauge_n_angle=None, control_n_angle=None):
+                 gauge_n_angle=None, control_n_angle=None, meridian_nodes=None):
         if size not in ('H150', 'D150') or h_mm<=0 or n_meridian<4 or n_angular<6 or quad<3:
             raise ValueError('size, thickness, span counts or quadrature outside supported range')
         if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
@@ -226,6 +252,7 @@ class FreeShell:
         for nobs in (gauge_n_angle,control_n_angle):
             if nobs is not None and (nobs!=int(nobs) or nobs<5):
                 raise ValueError('Angular material-moment sampling must resolve the second harmonic')
+        self.meridian_nodes = _validated_meridian_nodes(n_meridian, meridian_nodes)
         self.gauge_n_angle = max(256,8*n_angular) if gauge_n_angle is None else int(gauge_n_angle)
         self.control_n_angle = max(256,16*n_angular) if control_n_angle is None else int(control_n_angle)
         self.frame = frame
@@ -233,6 +260,8 @@ class FreeShell:
         self.n_extra = self.family_order+4 if self.family_order else N_EXTRA
         family_name = (f'cyl-even-through-{self.family_order}-v1' if self.family_order else 'sampled-phase-v3')
         self.basis_signature = f'polar-cubic-v1/{n_meridian}x{n_angular}/{family_name}'
+        if self.meridian_nodes is not None:
+            self.basis_signature += '/t-sha256-'+_nodes_sha256(self.meridian_nodes)
         if self.frame=='polar_caps':
             self.basis_signature += '/polar-caps-v1'
         gauge_sampling = f'cap{self.gauge_n_angle}' if self.frame=='polar_caps' else 'native-area'
@@ -247,7 +276,7 @@ class FreeShell:
         self.quad, self.split_source = quad, split_source
         d = _geom_data(cache, n_meridian, n_angular, quad, split_source,
                        self.radial_refine, self.source_stride, self.family_order,
-                       None if control_n_angle is None else self.control_n_angle)
+                       None if control_n_angle is None else self.control_n_angle, self.meridian_nodes)
         scale = 150/(float(d['height']) if size=='H150' else D)
         jets, enrich = d.pop('jets'), d.pop('enrich')
         jets *= scale
@@ -255,7 +284,7 @@ class FreeShell:
         self.integration_u = d['u']
         self.integration_rows = (d['q'],d['side'],d['cap'])
         self.length = scale
-        b = _basis(d['t'], d['tq'], d['tqq'], d['u'], n_meridian, n_angular)
+        b = _basis(d['t'], d['tq'], d['tqq'], d['u'], n_meridian, n_angular, meridian_nodes=self.meridian_nodes)
         mats = _design(b, jets, enrich, scale)
         del b, enrich
         self.x0 = jets[:, :, 0].reshape(-1, 3)
@@ -302,7 +331,7 @@ class FreeShell:
         self.position_basis = mats[0]
         eq, eqe = d['eq']*scale, d['eqe']*scale
         au = d['au']
-        br = _basis(np.array([0.]), np.array([1.]), np.array([0.]), au, n_meridian, n_angular, True)
+        br = _basis(np.array([0.]), np.array([1.]), np.array([0.]), au, n_meridian, n_angular, True, self.meridian_nodes)
         ring = _design(br, eq, eqe, scale)[0]
         er = np.c_[np.cos(au), np.sin(au), np.zeros_like(au)]
         harmonics = np.array([np.cos(2*au), np.sin(2*au)])*2/len(au)
@@ -344,7 +373,7 @@ class FreeShell:
                 natural *= self.length
                 extra *= self.length
                 t,tq,tqq = _coordinates('cap',side,rr)
-                scalar = _basis(t,tq,tqq,u,self.n_meridian,self.n_angular,True)
+                scalar = _basis(t,tq,tqq,u,self.n_meridian,self.n_angular,True,self.meridian_nodes)
                 pos = _design(scalar,natural,extra,self.length)[0]
                 weights = (test[:,None]*radial_weights[None,lo:lo+len(rr),None,None]/nu).reshape(10,-1)
                 mean0 += weights@natural[:,:,0].reshape(-1)
@@ -382,7 +411,8 @@ class FreeShell:
         natural, extras = _sample(self.geometry, side, chart, q, u, self.family_order)
         natural, extras = self.length*natural, self.length*extras
         t, tq, tqq = _coordinates(chart, side, q)
-        scalar = _basis(t, tq, tqq, u, self.n_meridian, self.n_angular)
+        scalar = _basis(t, tq, tqq, u, self.n_meridian, self.n_angular,
+                        meridian_nodes=getattr(self, 'meridian_nodes', None))
         return natural, _design(scalar, natural, extras, self.length)
 
     def evaluate_grid(self, x, chart, side, q, u):
@@ -412,14 +442,20 @@ class FreeShell:
         extra = np.zeros(self.n_extra)
         extra[:len(src)-3] = src[:-3]
         extra[-3:] = src[-3:]
-        if (self.n_meridian, self.n_angular)==(old_model.n_meridian, old_model.n_angular):
+        old_nodes = getattr(old_model, 'meridian_nodes', None)
+        if ((self.n_meridian, self.n_angular)==(old_model.n_meridian, old_model.n_angular)
+                and np.array_equal(self.meridian_nodes, old_nodes)):
             return ratio*np.r_[old_x[:-old_model.n_extra],extra]
         n = max(self.n_meridian, old_model.n_meridian)
         m = max(self.n_angular, old_model.n_angular)
         t = np.linspace(-1., 1., 2*n+5)
+        if self.meridian_nodes is not None or old_nodes is not None:
+            edges = np.union1d(_meridian_breaks(self.n_meridian, self.meridian_nodes),
+                               _meridian_breaks(old_model.n_meridian, old_nodes))
+            t = np.unique(np.r_[t, edges, .5*(edges[:-1]+edges[1:])])
         u = 2*np.pi*(.125+np.arange(2*m))/(2*m)
         source, dest = [_basis(t, np.ones_like(t), np.zeros_like(t), u,
-                               mod.n_meridian, mod.n_angular, True)[0][::3, ::3]
+                               mod.n_meridian, mod.n_angular, True, getattr(mod, 'meridian_nodes', None))[0][::3, ::3]
                         for mod in (old_model, self)]
         values = source@old_x[:-old_model.n_extra].reshape(-1, 3)
         coeff = np.column_stack([lsqr(dest, v, atol=1e-12, btol=1e-12)[0] for v in values.T])
@@ -701,4 +737,7 @@ class FreeShell:
             out[label+'_vm_MPa'] = float(vm.max())
         out['face_peak_pct'] = max(out['inner_peak_pct'], out['outer_peak_pct'])
         out['face_vm_MPa'] = max(out['inner_vm_MPa'], out['outer_vm_MPa'])
+        if self.meridian_nodes is not None:
+            out['meridian_nodes'] = self.meridian_nodes.tolist()
+            out['meridian_nodes_sha256'] = _nodes_sha256(self.meridian_nodes)
         return out
