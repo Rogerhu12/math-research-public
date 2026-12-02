@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-software-20261202-01",
+  "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+  "checks": [
+    "fold_log_checkpoint",
+    "native_cycle"
+  ],
+  "scope": "Software-only verification of reconstructed small source files during local executor outage. No physical result is accepted by this run.",
+  "expected_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
+}
