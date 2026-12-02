@@ -10,9 +10,10 @@ import gzip
 import hashlib
 import json
 from pathlib import Path
+from types import ModuleType
 
 import numpy as np
-from free_shell_4f20805d import FreeShell
+import free_shell_4f20805d as current_shell
 from phase_enrichment_4f20805d import phase_angles, sampler_audit
 from q151_ritz import NU, L, R, forms
 
@@ -23,6 +24,31 @@ FACES = ('middle','exterior','interior')
 def sha(path):
     with path.open('rb') as stream:
         return hashlib.file_digest(stream,'sha256').hexdigest()
+
+
+DEFAULT_SHELL_SHA = sha(Path(current_shell.__file__))
+
+
+def model_class(cycle, scriptdir, frozen=None):
+    """Load the recorded numerical source version when a frozen module is given."""
+    shell_name = 'free_shell_4f20805d.py'
+    recorded = cycle.get('model_source_sha256',{})
+    hashes = {name:sha(scriptdir/name) for name in ('q151_ritz.py','q151_geometry.py','ritz_tangent.py')}
+    hashes[shell_name] = DEFAULT_SHELL_SHA
+    cls = current_shell.FreeShell
+    if frozen is not None:
+        source = Path(frozen).read_bytes()
+        actual = hashlib.sha256(source).hexdigest()
+        if actual != recorded.get(shell_name):
+            raise ValueError('Frozen FreeShell differs from the coefficient producer')
+        module = ModuleType('q151_frozen_free_shell_'+actual[:16])
+        module.__file__ = str(frozen)
+        exec(compile(source,str(frozen),'exec'),module.__dict__)
+        cls,hashes[shell_name] = module.FreeShell,actual
+    for name,value in hashes.items():
+        if (frozen is not None or name in recorded) and recorded.get(name)!=value:
+            raise ValueError('Native coefficient basis source mismatch: '+name)
+    return cls,hashes
 
 
 def trace_csv(data, path):
@@ -100,10 +126,16 @@ def quadrature(extent,n,order,knots=None):
 
 class Sample:
     """Natural metric and physical-face sign on one material chart block."""
-    def __init__(self,shell,chart,side,q,u):
+    def __init__(self,shell,chart,side,q,u,compressed=False):
         self.chart,self.side,self.q,self.u = chart,side,q,u
-        self.field = shell.sample(chart,q,u,side)
-        self.a,self.b,_,self.jac = forms(self.field.grid.y0)
+        if compressed:
+            from stored_field_4f20805d import StoredChart
+            self.field = StoredChart(shell,chart,q,u,side)
+            natural = self.field.reference
+        else:
+            self.field = shell.sample(chart,q,u,side)
+            natural = self.field.grid.y0
+        self.a,self.b,_,self.jac = forms(natural)
         a,c,b = self.a
         # A^{-1}=T T^t. T^t e T is symmetric and has the physical principal strains.
         self.t11 = np.sqrt(b)/self.jac
@@ -144,8 +176,12 @@ class Sample:
                         q=float(self.q[i]),u_rad=float(self.u[j]%(2*np.pi)),sample=label)
 
 
-def audit_level(shell,states,nr,nt,order,source_knots,polish,multiplier):
+def audit_level(shell,states,nr,nt,order,source_knots,polish,multiplier,stored_fields=None):
     result = [dict(membrane_J=0.,bending_J=0.,extrema={},regional_strains={}) for _ in states]
+    compressed = stored_fields is not None
+    values = stored_fields if compressed else [s[3] for s in states]
+    if len(values)!=len(states):
+        raise ValueError('Number of stored coefficients differs from the requested states')
     geom = shell._geom
     u = np.arange(nt)*2*np.pi/nt
     info = dict(nr=nr,nt=nt,gauss_order=order,area_mm2=0.,charts={},hotspot_rounds=polish)
@@ -164,16 +200,17 @@ def audit_level(shell,states,nr,nt,order,source_knots,polish,multiplier):
         for side in (1,-1):
             for start in range(0,len(q),8):
                 sl = slice(start,start+8)
-                sample = Sample(shell,chart,side,q[sl],u)
+                sample = Sample(shell,chart,side,q[sl],u,compressed)
                 area = sample.jac*w[sl,None]*(2*np.pi/nt)
                 info['area_mm2'] += float(np.sum(area))
-                for j,(_,_,_,x,_) in enumerate(states):
+                for j,x in enumerate(values):
                     sample.evaluate(shell,x,result[j],'quadrature',area)
             for label,band in boundary:
-                sample = Sample(shell,chart,side,band,u)
-                for j,(_,_,_,x,_) in enumerate(states):
+                sample = Sample(shell,chart,side,band,u,compressed)
+                for j,x in enumerate(values):
                     sample.evaluate(shell,x,result[j],label)
-    for j,(_,_,row,x,_) in enumerate(states):
+    for j,(_,_,row,_,_) in enumerate(states):
+        x = values[j]
         # Recheck both sides near a contact footprint that approaches the equator.
         for number,finger in enumerate(row.get('fingers',[])):
             hit = finger.get('peak_material')
@@ -189,7 +226,7 @@ def audit_level(shell,states,nr,nt,order,source_knots,polish,multiplier):
             sides = (1,-1) if chart=='shoulder' and hit['q']<span_q else (hit['side'],)
             for side in sides:
                 region = ('plus','minus')[number]+' contact neighborhood'
-                Sample(shell,chart,side,qq,uu).evaluate(shell,x,result[j],region)
+                Sample(shell,chart,side,qq,uu,compressed).evaluate(shell,x,result[j],region)
         for step in range(polish):
             hits = {(h['chart'],h['side'],h['q'],h['u_rad']) for h in result[j]['extrema'].values()}
             for chart,side,q0,u0 in sorted(hits):
@@ -199,7 +236,7 @@ def audit_level(shell,states,nr,nt,order,source_knots,polish,multiplier):
                 if chart=='cap':
                     qq = qq[qq>0]
                 uu = u0+np.linspace(-2*np.pi/nt,2*np.pi/nt,9)/(4**step)
-                Sample(shell,chart,side,qq,uu).evaluate(shell,x,result[j],'hotspot zoom '+str(step+1))
+                Sample(shell,chart,side,qq,uu,compressed).evaluate(shell,x,result[j],'hotspot zoom '+str(step+1))
         result[j]['shell_J'] = result[j]['membrane_J']+result[j]['bending_J']
     return info,result
 
@@ -239,6 +276,8 @@ def main():
     p.add_argument('--states',type=Path)
     p.add_argument('--cache',type=Path)
     p.add_argument('--grid-dir',type=Path)
+    p.add_argument('--frozen-free-shell',type=Path,help='original source module, verified against the saved cycle')
+    p.add_argument('--compressed-fields',action='store_true',help='compare each fixed field to the original sampler before using the faster chart evaluator')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--summary-only',action='store_true')
     p.add_argument('--readback-csv',type=Path,help='compact fine-level energies, extrema and coordinates per state')
@@ -261,14 +300,11 @@ def main():
     states,missing = inputs(archive,cycle,args.indices,args.release_indices)
     par = cycle['parameters']
     scriptdir = Path(__file__).resolve().parent
-    source_files = [Path(__file__).name,'free_shell_4f20805d.py','q151_ritz.py','q151_geometry.py']
-    sources = {name:sha(scriptdir/name) for name in source_files}
-    for name in source_files[1:]:
-        original = cycle.get('model_source_sha256',{}).get(name)
-        if original is not None and original!=sources[name]:
-            raise ValueError('Native coefficient basis source mismatch: '+name)
+    shell_class,sources = model_class(cycle,scriptdir,args.frozen_free_shell)
+    for name in (Path(__file__).name,'phase_enrichment_4f20805d.py'):
+        sources[name] = sha(scriptdir/name)
     family_step=float(par.get('family_step_deg',15.))
-    shell = FreeShell(args.cache,par['nr'],par['nt'],par['K'],par['M'],par['h'],
+    shell = shell_class(args.cache,par['nr'],par['nt'],par['K'],par['M'],par['h'],
                       angles=phase_angles(family_step),grid_dir=args.grid_dir)
     phase_map=sampler_audit(shell)
     if 'raw_angles_deg' in cycle and list(shell.angles)!=cycle['raw_angles_deg']:
@@ -277,22 +313,28 @@ def main():
     shell.sample('shoulder',np.array([0.]),np.array([0.]),1)
     if shell.size!=cycle['n_shell_dofs']:
         raise ValueError('Native coefficient count disagrees with cycle')
+    stored,checks = None,None
+    if args.compressed_fields:
+        from stored_field_4f20805d import prepare_fields
+        sources['stored_field_4f20805d.py'] = sha(scriptdir/'stored_field_4f20805d.py')
+        stored,checks = prepare_fields(shell,[s[3] for s in states])
     levels = []
     for mul in (1,2):
-        levels.append(audit_level(shell,states,mul*args.nr,mul*args.nt,args.order,args.source_knots,args.hotspot_rounds,mul))
+        levels.append(audit_level(shell,states,mul*args.nr,mul*args.nt,args.order,args.source_knots,args.hotspot_rounds,mul,stored))
     records = []
     for j,(kind,index,row,x,d) in enumerate(states):
         a,b = levels[0][1][j],levels[1][1][j]
         metrics = compare(a,b)
         regional = regions(a,b)
         records.append(dict(group=kind,index=index,release=row.get('release'),from_index=row.get('from_index'),
+              fixed_field_transfer=checks[j] if checks is not None else None,
               theta_deg=row['theta_deg'],coefficient_raw_sha256=hashlib.sha256(x.tobytes()).hexdigest(),
               finger_travel_mm=d.tolist(),native_membrane_J=row['membrane_J'],native_bending_J=row['bending_J'],
               coarse=a,fine=b,comparison=metrics,regional_comparison=regional,
               passes_global_discrete_2pct=all(t['passes'] for t in metrics.values()),
               passes_discrete_2pct=all(t['passes'] for t in metrics.values()) and
                    all(t['passes'] for block in regional.values() for t in block.values())))
-    payload = dict(independent_phase_basis=phase_map,raw_angles_deg=list(shell.angles),cycle_sha256=sha(cycle_path),state_archive_sha256=sha(archive),scripts_sha256=sources,
+    payload = dict(compressed_fields_requested=args.compressed_fields,independent_phase_basis=phase_map,raw_angles_deg=list(shell.angles),cycle_sha256=sha(cycle_path),state_archive_sha256=sha(archive),scripts_sha256=sources,
         geometry_inputs_sha256={key:sha(args.cache/key) for key in
             ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')},
         native_grid={k:par[k] for k in ('nr','nt','K','M','h')},source_knots=args.source_knots,
