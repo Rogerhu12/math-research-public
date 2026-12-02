@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R225](results/R225-strict-whole-disk-refinement-at-the-same-analytic-cone.md)：同一个准确解析端口及整肩锥保持不变，实际c88帽使整个极点至r_c盘误差≤1.436257e−8，严格小于前层真实点≥1.529452e−8；全新几何和同域严格下降均付，内肩继续。
+
 - [R224](results/R224-exact-common-analytic-cap-and-entire-outgoing-cone.md)：固定g*全帽经精确Wiener端提升，与同raw整常坡肩锥形成共二jet嵌入盘；全域误差≤1.771659e−8、K≤3.200001、support≥1.221216。完整帽生成与连续界附于证明，r=.619内肩仍待。
 
 - [R223](results/R223-the-exact-normalized-keep-rim-is-holomorphic-on-the-full-eleven-hundredths-strip.md)：R208同一原空间共边在整个复角条带|Im ψ|≤.11上真正P/H/D实部严格为正，原有号b/v/c单值全纯且付完整范数；扩大边界解析域，R221径向范围另计。
