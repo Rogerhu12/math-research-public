@@ -15,7 +15,7 @@
 
 [真实局域I3/I5伴随](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)连同[逆肩SL2叶定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)允许固定整个外部/真实D/reach；但需实际5权/5紧支矩阵、严格局部右逆与把非零残差带到共同零的定量范围。广10控旧atlas的浮SL2 rank3、核双迹满秩不代替这一点，纯flat肩已排；即使共同低阶零也须全部高频/均值、有限宏幅及全几何。
 
-[三规范口实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)：固定块代数持出不能代替物理块误差；唯一提议本身合法，独立修根域外失败，未给新I5，不能排三口类。后继只读现有4ed3系数作非负锥物理校正，原巨大正第五不变就不当新方向，不能重表/49切片/18路径。
+[三规范口实返](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)：固定块代数持出不能代替物理块误差；唯一提议本身合法，独立修根域外失败，未给新I5，不能排三口类。[4d1b/270c精确直口及物理边角校正](results/R938-an-exact-straight-port-transfer-and-a-physical-corner-corrector.md)已根核、未运行：只读4ed3系数和原dbaf回执，以两容差真固定曲块、完整闭式直口状态及材料导数选一根非负轴，至多五半径，再真实独立读；浮Bernstein门仅诊断。近源根修复没有新I5意义，不能重表/49切片/18路径。
 同g固定17首场继续8d6541完整l/m/n（run46964155532），只诊断已测第五障碍和独立全方程；原9/13/17最大Gram.000221435仍未过，不能重正l坐标拟合或以局部/配点残差冒完成。冻结新g后才作真正同幅全精化。
 
 ## C. R935：实际非空场→固定g→全时全空间
