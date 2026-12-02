@@ -173,6 +173,41 @@ class Chart:
     def resid(self,g,scale):
         a=g.reshape(self.ns,self.nv,3);return ((a-a.mean(axis=0))*scale).ravel()
 
+def physical_positions(core,base,s,v,x,ms,mv):
+    # Independent evaluation of the actual world positions used for the
+    # directional Gram audit. No Frenet spatial-derivative identity is used.
+    q=base.eval(s,v)[0,0].reshape(len(s),len(v),3).copy()
+    mask=cutoff(v,core.r,core.w)[0]*(1-np.cos(v))**2/4
+    modes=[(0,j) for j in range(1,mv+1)]+[(i,j) for i in range(1,ms+1) for j in range(-mv,mv+1)]
+    offset=0
+    for k,parity in enumerate((1,0,1)):
+        seq=modes if parity else [(0,0)]+modes
+        a,b=np.array(seq).T;z=x[offset:offset+len(seq)]/np.sqrt(1+a*a+b*b);offset+=len(seq)
+        phi=s[:,None,None]*(TAU*a/core.L)+v[None,:,None]*b-parity*np.pi/2
+        q[:,:,k]+=np.einsum('ijk,k->ij',np.cos(phi),z)*mask
+    p,F=core.frames(s)
+    return (p[:,None,:]+np.einsum('sij,svj->svi',F,q)).reshape(-1,3)
+
+
+def physical_gram_audit(core,base,x,model,main,shifted,ms,mv):
+    v=model.v;s=model.s
+    def pos(ss,vv):return physical_positions(core,base,ss,vv,x,ms,mv)
+    centers=[float(abs(pos(ss,v)-bb['y']).max()) for ss,bb in ((s,main),(s+core.phase,shifted))]
+    reads=[]
+    for factor in (8,16):
+        hs=core.L/(model.ns*factor);hv=TAU/(model.nv*factor);g=[];matches=[]
+        for ss,bb in ((s,main),(s+core.phase,shifted)):
+            ds=(pos(ss+hs,v)-pos(ss-hs,v))/(2*hs)
+            dv=(pos(ss,v+hv)-pos(ss,v-hv))/(2*hv)
+            gg=np.stack((dot(ds,ds),dot(ds,dv),dot(dv,dv)),axis=1)
+            matches.append(dict(absolute_entry_maximum=abs(gg-bb['g']).max(axis=0).tolist(),
+                        full_relative_analytic_vs_world_FD=relative_eigen_error(bb['g'],gg)))
+            g.append(gg)
+        reads.append(dict(physical_s_step=hs,physical_v_step=hv,at_initial_and_translated_labels=matches,
+                          full_actual_world_FD_phase_Gram=relative_eigen_error(g[0],g[1])))
+    return dict(same_position_evaluation_max_coordinate_difference=centers,two_step_Gram=reads)
+
+
 def symmat(t):
     a=np.empty((len(t),2,2),dtype=t.dtype);a[:,0,0]=t[:,0];a[:,0,1]=a[:,1,0]=t[:,1];a[:,1,1]=t[:,2];return a
 
@@ -343,6 +378,7 @@ def main():
         shifted=Chart(core,base,o.fine_ns,o.fine_nv,o.s_order,o.v_order,shift=core.phase)
         bs=shifted.components(x)
         rf['actual_material_phase_Gram_error']=relative_eigen_error(bf['g'],bs['g'])
+        rf['independent_physical_positions_Gram_audit']=physical_gram_audit(core,base,x,fine,bf,bs,o.s_order,o.v_order)
         # Independent joint reversal check and full second terminal curve curvature.
         yn=bf['y'].reshape(o.fine_ns,o.fine_nv,3);rev=yn[(-np.arange(o.fine_ns))%o.fine_ns][:,(-np.arange(o.fine_nv))%o.fine_nv]
         rf['proper_halfturn_position_error']=float(np.linalg.norm(rev-yn*np.array([-1.,1.,-1.]),axis=2).max())
