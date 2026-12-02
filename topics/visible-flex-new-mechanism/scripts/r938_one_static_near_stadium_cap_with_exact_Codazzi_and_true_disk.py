@@ -58,7 +58,7 @@ def profile(t):
     return p,dp,K,hoop,K/hoop
 
 
-def waist(phi,order=40):
+def waist(phi,order=40,width=EPS):
     # The source is a genuine C-infinity periodic convolution in material arclength.
     # Split every convolution at its two exact plateau ends. An entire constant
     # kernel window receives that exact plateau value even in floating arithmetic.
@@ -70,12 +70,12 @@ def waist(phi,order=40):
         cut=[-1.,1.]
         for n in range(int(np.floor(u/PI))-2,int(np.ceil(u/PI))+3):
             for k in (-DARC,DARC):
-                v=(u-n*PI-k)/EPS
+                v=(u-n*PI-k)/width
                 if -1<v<1:cut.append(v)
         collect=np.zeros(4)
         plat=[]
         for l,h in zip(sorted(cut)[:-1],sorted(cut)[1:]):
-            y=(l+h)/2+(h-l)/2*nodes;xx=u-EPS*y
+            y=(l+h)/2+(h-l)/2*nodes;xx=u-width*y
             n=np.floor(xx/PI+.5);s=xx-n*PI
             aa=np.abs(s);inside=aa<DARC;plat.extend(inside.tolist())
             f=np.where(inside,1/R,0.)
@@ -111,6 +111,12 @@ def radial_grid(n,shift):
 
 
 def radial_control(t,j):
+    if j in (-1,-2):
+        l,h=(.02,.06) if j==-1 else (1.32,1.38)
+        x=np.clip((np.asarray(t)-l)/(h-l),0.,1.)
+        value=140*x**3*(1-x)**3/(h-l)
+        deriv=420*x**2*(1-x)**2*(1-2*x)/(h-l)**2
+        return value,deriv
     x=np.asarray(t)/SEAM
     poly=leg.Legendre.basis(j)
     z=poly(2*x-1);zd=poly.deriv()(2*x-1)
@@ -191,17 +197,138 @@ def lift(t,w):
     return s,K
 
 
+def fast_waist(xx,order,width=EPS):
+    x=np.asarray(xx,float);n=np.floor(x/PI+.5);s=x-n*PI
+    nodes,weights=rule(order);sw=weights*np.exp(-1/(1-nodes*nodes))
+    cm=(sw@np.cos(width*nodes))/sum(sw)
+    inside=abs(s)<DARC;near=abs(abs(s)-DARC)<=1.001*width
+    kd=np.where(inside,1/R,0.)
+    be=np.where(inside,1/R-1-np.cos(DARC)*np.cos(s)*cm/R,-1+np.sin(DARC)*np.sin(abs(s))*cm/R)
+    bp=np.where(inside,np.cos(DARC)*np.sin(s)*cm/R,np.sin(DARC)*np.cos(s)*np.sign(s)*cm/R)
+    angle=n*PI+np.clip(s,-DARC,DARC)/R
+    out=(1-KSMALL)*np.stack([kd,be,bp,angle],axis=-1)
+    out[...,0]+=KSMALL;out[...,3]+=KSMALL*x
+    if np.any(near):out[near]=waist(x[near],order,width)
+    return out
+
+
+def feature_values(phi,order):
+    # Three genuinely nontrigonometric source profiles. Narrow plateau transitions
+    # propagate into n, m and l and never become a finite Fourier boundary trace.
+    v=fast_waist(phi,order);w=fast_waist(phi,order,.08)
+    s=phi-PI*np.floor(phi/PI+.5)
+    xg,wg=rule(order);norm=wg@np.exp(-1/(1-xg**2))
+    def kernel(t):
+        y=t/EPS
+        k=np.zeros_like(y);kd=np.zeros_like(y)
+        win=abs(y)<1;z=y[win];den=1-z*z
+        k[win]=np.exp(-1/den)/(EPS*norm)
+        kd[win]=-2*z/den**2*k[win]/EPS
+        return k,kd
+    aa,ap=kernel(s+DARC);bb,bp=kernel(s-DARC)
+    kp=(1-KSMALL)/R*(aa-bb);kpp=(1-KSMALL)/R*(ap-bp)
+    k=v[:,0];inv=KSMALL/k
+    return np.stack([np.stack([v[:,1],v[:,2],k-1-v[:,1]],axis=-1),
+        np.stack([v[:,1]-w[:,1],v[:,2]-w[:,2],k-w[:,0]-v[:,1]+w[:,1]],axis=-1),
+        np.stack([inv,-inv*kp/k,inv*(2*(kp/k)**2-kpp/k)],axis=-1)],axis=0)
+
+
+def all_features(phi,order):
+    s=phi-PI*np.floor(phi/PI+.5);x=abs(s)
+    keys=np.unique(np.r_[0.,PI/2,x,DARC-EPS,DARC+EPS,DARC-.08,DARC+.08])
+    nodes,weights=rule(order);half=np.diff(keys)/2
+    args=((keys[:-1]+keys[1:])[:,None]/2+half[:,None]*nodes).ravel()
+    value=feature_values(args,order)[:,:,0]
+    integrals=[]
+    for trig in (np.cos,np.sin):
+        pieces=(value*trig(args)[None,:]).reshape(3,len(half),len(nodes))@weights*half[None,:]
+        integrals.append(np.c_[np.zeros(3),np.cumsum(pieces,axis=1)])
+    k=np.searchsorted(keys,x);I=integrals[0][:,k];J=integrals[1][:,k]-integrals[1][:,-1,None]
+    # Even pi-periodic h: D h=(1+partial_u^2)^-1 h has these two primitives.
+    H=np.sin(x)*I-np.cos(x)*J
+    Hp=np.sign(s)*(np.cos(x)*I+np.sin(x)*J)
+    return np.concatenate([feature_values(phi,order),H[:,:,None],Hp[:,:,None]],axis=2)
+
+
+def radial_integrals(t,j,order):
+    J=np.zeros_like(t);I=np.zeros_like(t);nodes,weights=rule(order)
+    cut=np.unique(np.r_[SPLITS,.02,.06,1.32,1.38]) if j<0 else SPLITS
+    for l,h in zip(cut[:-1],cut[1:]):
+        end=np.clip(t,l,h);pts=(l+end[:,None])/2+(end[:,None]-l)*nodes/2
+        p,dp,_,_,_=profile(pts);f,df=radial_control(pts,j)
+        J+=(end-l)/2*((f/p**2)@weights);I+=(end-l)/2*((dp*df/p)@weights)
+    f,df=radial_control(t,j)
+    return J,I,f,df
+
+
+def shoulder_cut(t):
+    r=np.tan((END-t)/2);y=(r/RS)**2
+    z=np.clip((y-.18)/.57,0,1)
+    eta=smooth(z);ey=30*z**2*(1-z)**2/.57;eyy=60*z*(1-z)*(1-2*z)/.57**2
+    rt=-(1+r*r)/2;rtt=r*(1+r*r)/2
+    yt=2*r*rt/RS**2;ytt=2*(rt**2+r*rtt)/RS**2
+    return eta,ey*yt,eyy*yt**2+ey*ytt
+
+
+def cutoff_extension(t,traces):
+    a,b,c=traces;s=t-SEAM
+    # Preserve exact spherical radial solutions, including the true p(t).
+    phi=a*np.cos(s)+b*np.sin(s)+(c+a)*s*s/2
+    dphi=-a*np.sin(s)+b*np.cos(s)+(c+a)*s
+    ddphi=-a*np.cos(s)-b*np.sin(s)+(c+a)
+    v,vt,vtt=shoulder_cut(t)
+    return v*phi,vt*phi+v*dphi,vtt*phi+2*vt*dphi+v*ddphi
+
+
+def extra_column(t,feature,j,order):
+    # If L=-(J h''+I h)/p, M=-f h'/p^2, N=-f' h/p, all
+    # incoming disk traces are matched before the free regular disk is added.
+    # The disk potential is U(t) h(u)+V(t) D h(u).  D h and its
+    # derivative come from the complete periodic Green integral.
+    p,dp,_,_,_=profile(t);outer=t<=SEAM
+    rs=np.zeros((5,len(t),3));ang=np.zeros((5,len(feature),3))
+    h,hp,hpp,H,Hp=feature.T
+    for r,vec in enumerate((h,hp,hpp,H,Hp)):ang[r,:,:]=vec[:,None]
+    js,ii,f,ft=radial_integrals(t[outer],j,order)
+    rs[0,outer,0]=-ii/p[outer];rs[2,outer,0]=-js/p[outer]
+    rs[1,outer,1]=-f/p[outer]**2;rs[0,outer,2]=-ft/p[outer]
+    pp,dd,_,_,_=profile(np.array([SEAM]));ps=pp[0];hs=dd[0]
+    js,ii,f,ft=(q[0] for q in radial_integrals(np.array([SEAM]),j,order))
+    h0=-ps*js;d0=ps*(js-ii)+hs*f
+    htr=(h0,hs*h0/ps-f/ps,-ft/ps-h0)
+    dtr=(d0,hs*d0/ps,-d0)
+    # All five scalar lifts vanish identically near the pole. Independently
+    # variable y^(k/2)(y-1)^3 P_k(y) disk tensors still reach the genuine pole.
+    ids=np.flatnonzero((~outer)&(p>0)&(np.tan((END-t)/2)**2/RS**2>.18))
+    u,ut,utt=cutoff_extension(t[ids],htr);v,vt,vtt=cutoff_extension(t[ids],dtr)
+    pi=p[ids];di=dp[ids]
+    rs[0,ids,0]=u+di*ut/pi+v/pi**2
+    rs[2,ids,0]=u/pi**2
+    rs[3,ids,0]=v+di*vt/pi-v/pi**2
+    rs[1,ids,1]=(ut-di*u/pi)/pi
+    rs[4,ids,1]=(vt-di*v/pi)/pi
+    rs[0,ids,2]=utt+u;rs[3,ids,2]=vtt+v
+    return rs,ang
+
+
 def identities(level):
     kk,nr,ns=map(int,level)
-    return [(k,kind,j) for k in range(0,kk+1,2) for kind,num in (('a',nr),('s',ns)) for j in range(num)]
+    ids=[(k,kind,j) for k in range(0,kk+1,2) for kind,num in (('a',nr),('s',ns)) for j in range(num)]
+    return ids+[(family,'g',j) for family in range(3) for j in range(nr)]+[(0,'g',-1),(0,'g',-2)]
 
 
 class Model:
     def __init__(self,t,u,ids,order):
         self.t=np.array(t);self.u=np.array(u);self.ids=ids
-        self.base,self.K=lift(self.t,waist(self.u,order))
-        self.rows=[];self.phase=[];outer=self.t<=SEAM
-        for k,kind,j in ids:
+        self.base,self.K=lift(self.t,fast_waist(self.u,order))
+        feat=all_features(self.u,order)
+        self.rows=[];self.phase=[];self.start=[];self.owner=[];outer=self.t<=SEAM
+        for q,(k,kind,j) in enumerate(ids):
+            self.start.append(len(self.owner))
+            if kind=='g':
+                rr,aa=extra_column(self.t,feat[k],j,order)
+                self.rows.extend(rr);self.phase.extend(aa);self.owner.extend([q]*len(rr))
+                continue
             a=np.zeros((len(t),3))
             if kind=='a':
                 a[outer]=annulus(self.t[outer],k,j,order)
@@ -211,17 +338,18 @@ class Model:
                 a[~outer]=disk_column(self.t[~outer],k,None,j)
             self.rows.append(a)
             self.phase.append(np.stack([np.cos(k*self.u),np.sin(k*self.u),np.cos(k*self.u)],axis=1))
+            self.owner.append(q)
         self.rows=np.array(self.rows);self.phase=np.array(self.phase)
 
     def field(self,c):
-        return self.base+np.einsum('j,jta,jua->tua',c,self.rows,self.phase,optimize=True)
+        return self.base+np.einsum('j,jta,jua->tua',c[self.owner],self.rows,self.phase,optimize=True)
 
     def gram_jac(self,c):
         b=self.field(c);l,m,n=b.transpose(2,0,1)
         return l*n-m*m-self.K[:,None],b,np.stack((n,-2*m,l),axis=-1)
 
     def dense_jac(self,cof):
-        return np.einsum('tua,jta,jua->tuj',cof,self.rows,self.phase,optimize=True)
+        return np.add.reduceat(np.einsum('tua,jta,jua->tuj',cof,self.rows,self.phase,optimize=True),self.start,axis=2)
 
 
 def solve(M,x,steps,budget):
@@ -386,6 +514,12 @@ def main():
         path.replace(o.out/'summary.json');excluded+=time.perf_counter_ns()-a
     coeff={}
     try:
+        a=np.array([radial_integrals(np.array([SEAM]),j,56)[:2] for j in (-1,-2)],float)[:,:,0].T
+        v=np.linalg.solve(a,np.ones(2))
+        doc['actual_nonfourier_seam_transfer']=dict(J_I_matrix=a.tolist(),coefficients_for_both_one=v.tolist(),
+                  zero_J_I_residual=float(np.max(abs(a@v-1))),
+                  description='The two compact beta variations can cancel the original nonspectral lift on the full true disk. This is not an all-shoulder solution.')
+        save()
         for i,ac in enumerate(cfg['levels']):
             ids=identities(ac['basis']);c=np.array([coeff.get(j,0.) for j in ids])
             row=dict(basis=ac['basis'],unknowns=len(ids),status='started');doc['levels'].append(row);save()
