@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R473：短材料路径或长世界弦的全reach判据](results/R473-short-material-paths-or-long-chords-give-reach.md)（已证明）：|κ|≤K、rK≤1，所有材料对均满足面内路径长≤π/K或空间弦≥2r，即有嵌入和reach≥r。证明不依赖星形投影，实际场仍须全对全时覆盖。
+
 - [R472：两个定向端叶足以证明整个法管](results/R472-two-end-leaves-certify-the-full-normal-tube.md)（已证明）：紧闭浸入无焦点、两端叶各自嵌入且继承法向都向外时，正局部度数与边界差给全开管单射及reach下界；无须预设中间叶或端叶套叠。
 
 - [R471：两正曲率整圈的局部实现障碍与真实修复](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)（已证明）：同53d在e743两圈出现严格II反号，排其C²邻域精确实现；真实轴向a925于两完整圈全角全时恢复正定。误差升至约5018ppm，完整几何与1ppm未付，不外推全题不可能。

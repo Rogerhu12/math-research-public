@@ -1,6 +1,6 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`b3632405151d664672715b1a8c2a52b1c2796cc3`，2026-12-02T08:31:31.730486+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`11885da777738977172353f9afdbc390c5ef4218`，2026-12-02T08:31:50.009053+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
@@ -30,7 +30,7 @@ cb3d后同层7步到a5b6201b，[七步实录](notes/2026-12-02-2f975-closure-a5b
 
 **a5b6、fde各自严格排10%reach。** 图5 v=221/256、u=835·2π/1024、t=(1−cos(11π/16))/2、方向(32,6)，各自初弦及该点Kn给inf_t reach/D≤.099528597066/.099814639695。[五步与同身份有向排除](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。真实后继须修这个时空点/邻域并保全部旧债；停止给已失败场算整管。原分叶中心/竖剪切负支撑只排相应投影证。
 
-[R472](results/R472-two-end-leaves-certify-the-full-normal-tube.md)加强R466：全区间无焦点，只须两端偏移叶各自嵌入且继承法向都向外，正Jac与边界度数即给整开管单射；不预设中间叶嵌入或两端套叠。候选自身全时K、两端嵌入/取向和D仍须实证。
+[R472](results/R472-two-end-leaves-certify-the-full-normal-tube.md)加强R466：全区间无焦点，只须两端偏移叶各自嵌入且继承法向都向外，正Jac与边界度数即给整开管单射；不预设中间叶嵌入或两端套叠。候选自身全时K、两端嵌入/取向和D仍须实证。 [R473](results/R473-short-material-paths-or-long-chords-give-reach.md)另证：|κ|≤K、rK≤1且每对材料点有长≤π/K的面内路径或弦≥2r，即推出嵌入及reach≥r；完整对/时间覆盖仍须实际支付。
 
 ## 3. 自由初面与结构结果
 
