@@ -171,7 +171,7 @@ def full_leaf_spread(lam,val):
                 events.extend(((v,1,k),(w,-1,k)))
     events.sort()
     active=np.zeros(len(lam),int)
-    small=[];large=[];pos=0;worst=-1.;witness=None
+    small=[];large=[];pos=0;worst=-1.;witness=None;resolved=-1.
     while pos<len(events):
         q=events[pos][0]
         while pos<len(events) and events[pos][0]==q:
@@ -183,9 +183,12 @@ def full_leaf_spread(lam,val):
         if pos==len(events) or not small or not large:
             continue
         ratio=-large[0][0]/max(small[0][0],1.e-30)-1.
+        if events[pos][0]-q>1.e-9:
+            resolved=max(resolved,ratio)
         if ratio>worst:
             worst=ratio;witness=[q,events[pos][0],int(small[0][1]),int(large[0][1])]
-    return dict(all_leaf_lambda_ratio_minus_one=worst,critical_level_interval_and_faces=witness)
+    return dict(all_leaf_lambda_ratio_minus_one=worst,spread_on_phase_intervals_wider_than_1e_9=resolved,
+                critical_level_interval_and_faces=witness)
 
 
 def contour(mesh,b,lam,val,edge,phi,level,m):
