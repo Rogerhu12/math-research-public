@@ -1,6 +1,6 @@
 # 交接：改变被排Cauchy数据，继续完整固定度量求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`373a6375f8b275e06a9ae54632f217ece585632f`，2026-12-02T10:05:09.296657+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`b2821c3ef92ba719641a43ce556135cd10feb438`，2026-12-02T10:05:30.876585+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。原接手与旧证在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮08:45前的精确旧字段/记录完整保存在[换卷前快照](notes/2026-12-02-2f975-handoff-before-second-mount-and-r475.md)。下列是当前断点，不重报旧结论。
 
@@ -38,7 +38,7 @@ fde→[五步fb822](notes/2026-12-02-2f975-closure-exchange-curvature-repair.md)
 
 [赤道真实修复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)使独环Gauss不合3.25831e−7但整网升1017ppm；[切向二阶jet精确式](notes/2026-12-02-2f975-structure-exact-equator-gauss-compatibility.md)严格使一整赤道Kphys=其角均g之Kg，非完整等距。
 
-b708完整嵌入/端态非全等及两完整flat肩W>0新证已完成，未推源正恢复。已曝光离网曲率峰约2.7249883，不能用七网2.699值当全界；已纳联合Gauss/Gram/II后继。新g无准确旋转肩，R475不自动适用；若另换准确旋转肩，须先查其后全弯壁Cauchy延拓，不能只移动断点。双线性插值的更紧D任务在换卷前未产结果，不算已付。
+b708[自己的全时嵌入与δE>0](notes/2026-12-02-2f975-structure-b708-embedded-distinct-images.md)已付，5253120整盒及投影度数1；两完整flat肩W>0稿待提交。已曝光离网曲率峰约2.7249883，不能用七网2.699值当全界；已纳联合Gauss/Gram/II后继。新g无准确旋转肩，R475不自动适用；若另换准确旋转肩，须先查其后全弯壁Cauchy延拓，不能只移动断点。双线性插值的更紧D任务在换卷前未产结果，不算已付。
 
 [R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)排特定三标记Möbius轨道；[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)排标准T族周期剖面。R520仅定性，均不替本题定量完整解。其它R453–R464/c493/23408/short的全部旧债按open及快照保留，不重算。
 
