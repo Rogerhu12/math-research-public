@@ -1,0 +1,673 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "lower_chart": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "lower_original_FJ": "0c08a76a0f85e058c2c595c6d6a15c83fbca427eab1b65b8168731b34e96ce8a",
+  "padded_reference_projection_sha256": "ec4f7c98d5e91f1b992a6696ca0eb57c79b247d75a9ef614025d33a5cf5c5045",
+  "source": "c42bc5f740b9d3807019ef6ec222a38bdf832e94de67a199493edea905a2f42e",
+  "analytic_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+  "fixed_columns": 32,
+  "source_levels": {
+    "40": {
+      "high_chart": "4c1e876f155df1bb2955dc5b6733e801495b0e9dc5bd874c334fad7e7a308ba0",
+      "source_FJ": "287eda719a5d7a2a9dd1988956ad9948dd714ca92fe2f20687d873492561a2ff",
+      "real_first_cell": "143358b3959cf90024831774454509f1a51627b4c0ad77b7cd74468012b81cfe",
+      "actual_tangent": "bb3d77206f737bd11ae30a5b78d3f760aec3f7278dfa9d6561f11dbd47a55034"
+    },
+    "48": {
+      "high_chart": "13d6b2a451f8a41ea4760a05ef4d8be0024a78ce3162dd9fc759456a1196c163",
+      "source_FJ": "b55fa26803c42368b793fb93ff4821b02bc0d43b359b7e2aaca16395ca4f1935",
+      "real_first_cell": "9aae4fad0ae65b36e98bb2ae71a12888b5fc2a7ee32da771ae683ff32a8daf37",
+      "actual_tangent": "22390154127353261c9000610d38acad10651c73e30c1309ad1ec503b0bfb13b"
+    }
+  },
+  "checks": {
+    "40": {
+      "fresh_actual_reproduces_all_rows": true,
+      "mixed_uses_all_actual_state_rows": true
+    },
+    "48": {
+      "fresh_actual_reproduces_all_rows": true,
+      "mixed_uses_all_actual_state_rows": true
+    }
+  },
+  "pairs": [
+    {
+      "orders": [
+        32,
+        40
+      ],
+      "operators": {
+        "slope": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 4.051542434879707e-11,
+                "state": 0.0,
+                "graph": -6.583117384550974e-10,
+                "total": -6.177963141063003e-10
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 4.051542434879707e-11
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 8.15533909528281e-20
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.583117384550974e-10
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.177963141063003e-10
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 4.051542434879707e-11,
+                "state": 0.0,
+                "graph": -6.583117384550974e-10,
+                "total": -6.177963141063003e-10
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 4.051542434879707e-11
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 8.15533909528281e-20
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.583117384550974e-10
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.177963141063003e-10
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 66,
+                "input": 64,
+                "pure": 0.0009179210695987128,
+                "state": 1.3309005183733194e-19,
+                "graph": -0.0016010889755488846,
+                "total": -0.0006831679059501717
+              },
+              "maxima": {
+                "pure": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.0009179210695987128
+                },
+                "state": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 1.3309005183733194e-19
+                },
+                "graph": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": -0.0016010889755488846
+                },
+                "total": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": -0.0006831679059501717
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 5.293955920339377e-23
+        },
+        "second": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 1.0202280345277277e-08,
+                "state": 0.0,
+                "graph": -1.642884645714095e-08,
+                "total": -6.2265661118636724e-09
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 1.0202280345277277e-08
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 2.907021310141495e-16
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -1.642884645714095e-08
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.2265661118636724e-09
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 1.0202280345277277e-08,
+                "state": 0.0,
+                "graph": -1.642884645714095e-08,
+                "total": -6.2265661118636724e-09
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 1.0202280345277277e-08
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 2.907021310141495e-16
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -1.642884645714095e-08
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.2265661118636724e-09
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 66,
+                "input": 64,
+                "pure": 0.009324288499449745,
+                "state": 3.8406930224057015e-16,
+                "graph": 2.1694028274092322e-14,
+                "total": 0.009324288499471823
+              },
+              "maxima": {
+                "pure": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.009324288499449745
+                },
+                "state": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 3.8406930224057015e-16
+                },
+                "graph": {
+                  "output": 68,
+                  "input": 64,
+                  "signed": 1.6428442879069495e-08
+                },
+                "total": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.009324288499471823
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 8.077935669463161e-28
+        }
+      }
+    },
+    {
+      "orders": [
+        40,
+        48
+      ],
+      "operators": {
+        "slope": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 62,
+                "input": 64,
+                "pure": 0.0,
+                "state": 0.0,
+                "graph": 6.187281865139085e-17,
+                "total": 6.187281865139085e-17
+              },
+              "maxima": {
+                "pure": {
+                  "output": 20,
+                  "input": 60,
+                  "signed": 1.5257916673673292e-35
+                },
+                "state": {
+                  "output": 32,
+                  "input": 64,
+                  "signed": 3.76158192263132e-37
+                },
+                "graph": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 6.187281865139085e-17
+                },
+                "total": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 6.187281865139085e-17
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 62,
+                "input": 64,
+                "pure": 0.0,
+                "state": 0.0,
+                "graph": 6.187281865139085e-17,
+                "total": 6.187281865139085e-17
+              },
+              "maxima": {
+                "pure": {
+                  "output": 80,
+                  "input": 18,
+                  "signed": -7.228095604487623e-24
+                },
+                "state": {
+                  "output": 80,
+                  "input": 60,
+                  "signed": -1.966537602683002e-28
+                },
+                "graph": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 6.187281865139085e-17
+                },
+                "total": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 6.187281865139085e-17
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 96,
+                "input": 32,
+                "pure": -7.713537980659814e-16,
+                "state": 1.5935314269559692e-22,
+                "graph": 2.524383288314195e-15,
+                "total": 1.7530296496013567e-15
+              },
+              "maxima": {
+                "pure": {
+                  "output": 96,
+                  "input": 32,
+                  "signed": -7.713537980659814e-16
+                },
+                "state": {
+                  "output": 92,
+                  "input": 58,
+                  "signed": 5.933414708527792e-21
+                },
+                "graph": {
+                  "output": 96,
+                  "input": 32,
+                  "signed": 2.524383288314195e-15
+                },
+                "total": {
+                  "output": 96,
+                  "input": 32,
+                  "signed": 1.7530296496013567e-15
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 9.62964972193618e-35
+        },
+        "second": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 62,
+                "input": 64,
+                "pure": 0.0,
+                "state": 0.0,
+                "graph": 1.1096131609031334e-19,
+                "total": 1.1096131609031334e-19
+              },
+              "maxima": {
+                "pure": {
+                  "output": 58,
+                  "input": 62,
+                  "signed": 3.780224688993356e-21
+                },
+                "state": {
+                  "output": 56,
+                  "input": 58,
+                  "signed": -1.122318655111948e-20
+                },
+                "graph": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 1.1096131609031334e-19
+                },
+                "total": {
+                  "output": 62,
+                  "input": 64,
+                  "signed": 1.1096131609031334e-19
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 66,
+                "input": 64,
+                "pure": 0.0,
+                "state": 0.0,
+                "graph": 1.7787691892340307e-19,
+                "total": 1.7787691892340307e-19
+              },
+              "maxima": {
+                "pure": {
+                  "output": 58,
+                  "input": 62,
+                  "signed": 3.780224688993356e-21
+                },
+                "state": {
+                  "output": 56,
+                  "input": 58,
+                  "signed": -1.122318655111948e-20
+                },
+                "graph": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 1.7787691892340307e-19
+                },
+                "total": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 1.7787691892340307e-19
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 96,
+                "input": 32,
+                "pure": -1.3616355789454445e-14,
+                "state": -2.22729230070869e-18,
+                "graph": 4.452559158823551e-23,
+                "total": -1.3618583037229562e-14
+              },
+              "maxima": {
+                "pure": {
+                  "output": 96,
+                  "input": 32,
+                  "signed": -1.3616355789454445e-14
+                },
+                "state": {
+                  "output": 86,
+                  "input": 64,
+                  "signed": 6.339695841226789e-17
+                },
+                "graph": {
+                  "output": 94,
+                  "input": 32,
+                  "signed": 3.762950283297131e-20
+                },
+                "total": {
+                  "output": 96,
+                  "input": 32,
+                  "signed": -1.3618583037229562e-14
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 1.504632769052528e-36
+        }
+      }
+    },
+    {
+      "orders": [
+        32,
+        48
+      ],
+      "operators": {
+        "slope": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 4.051542434879707e-11,
+                "state": 0.0,
+                "graph": -6.583117384550974e-10,
+                "total": -6.177963141063003e-10
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 4.051542434879707e-11
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 8.15533909528281e-20
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.583117384550974e-10
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.177963141063003e-10
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 4.051542434879707e-11,
+                "state": 0.0,
+                "graph": -6.583117384550974e-10,
+                "total": -6.177963141063003e-10
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 4.051542434879707e-11
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 8.15533909528281e-20
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.583117384550974e-10
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.177963141063003e-10
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 66,
+                "input": 64,
+                "pure": 0.0009179210695987128,
+                "state": 1.3309005183733194e-19,
+                "graph": -0.0016010889755488846,
+                "total": -0.0006831679059501718
+              },
+              "maxima": {
+                "pure": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.0009179210695987128
+                },
+                "state": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 1.3309005183733194e-19
+                },
+                "graph": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": -0.0016010889755488846
+                },
+                "total": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": -0.0006831679059501718
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 5.293955920339377e-23
+        },
+        "second": {
+          "regions": {
+            "old32": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 1.0202280345277277e-08,
+                "state": 0.0,
+                "graph": -1.642884645714095e-08,
+                "total": -6.2265661118636724e-09
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 1.0202280345277277e-08
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 2.907021310141495e-16
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -1.642884645714095e-08
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.2265661118636724e-09
+                }
+              }
+            },
+            "all_shared": {
+              "components_at_total_peak": {
+                "output": 64,
+                "input": 64,
+                "pure": 1.0202280345277277e-08,
+                "state": 0.0,
+                "graph": -1.642884645714095e-08,
+                "total": -6.2265661118636724e-09
+              },
+              "maxima": {
+                "pure": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": 1.0202280345277277e-08
+                },
+                "state": {
+                  "output": 58,
+                  "input": 60,
+                  "signed": 2.907021310141495e-16
+                },
+                "graph": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -1.642884645714095e-08
+                },
+                "total": {
+                  "output": 64,
+                  "input": 64,
+                  "signed": -6.2265661118636724e-09
+                }
+              }
+            },
+            "new_output": {
+              "components_at_total_peak": {
+                "output": 66,
+                "input": 64,
+                "pure": 0.009324288499449745,
+                "state": 3.8406930224057015e-16,
+                "graph": 2.1694206151011246e-14,
+                "total": 0.009324288499471825
+              },
+              "maxima": {
+                "pure": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.009324288499449745
+                },
+                "state": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 3.8406930224057015e-16
+                },
+                "graph": {
+                  "output": 68,
+                  "input": 64,
+                  "signed": 1.642844287908355e-08
+                },
+                "total": {
+                  "output": 66,
+                  "input": 64,
+                  "signed": 0.009324288499471825
+                }
+              }
+            }
+          },
+          "stored_dyadic_sum_exact": true,
+          "max_rounded_addition_residual": 1.504632769052528e-36
+        }
+      }
+    }
+  ],
+  "scope": "Finite original RK16, depth eight. Start from the reference 32-mode physical first cell and chart. Change angular projection, then the full nonlinear cut state, then its full graph. Compare the resulting three cumulative increments on the same 32 input columns."
+}

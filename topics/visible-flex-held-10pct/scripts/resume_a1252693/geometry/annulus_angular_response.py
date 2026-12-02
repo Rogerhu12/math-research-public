@@ -54,6 +54,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('field','geometry','port','out'):p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--verified-unit-iterate',type=Path,help='Import a separately reached unit residual-homotopy root after independently replaying all original rows and fixed physical input')
+    p.add_argument('--verified-partial-arc',type=Path,help='Previously attained positive partial residual-homotopy state for this exact high affine native center.')
+    p.add_argument('--partial-attempts',type=Path)
+    p.add_argument('--arc-steps',type=int,default=90);p.add_argument('--arc-attempts',type=int,default=128)
+    p.add_argument('--arc-length',type=float,default=.003)
     p.add_argument('--modes',type=int,required=True);p.add_argument('--angles',type=int,default=400)
     p.add_argument('--physical-depth',type=int,default=8,help='Native far truncation depth at this one fixed physical metric')
     p.add_argument('--original-design',type=Path,help='Hash-bound original native design.json; required to compare a longer stable graph with its physical far and step policy')
@@ -169,6 +173,14 @@ def main():
         y,v=np.split(u['state'],2,axis=1)
         rz,dd=assemble(md,t,u['state'],1.);assert dd>0 and float(np.max(abs(rz)))<a.tol
     x=np.c_[y,v];base,domain=assemble(md,t,x,1.);assert np.isfinite(base).all() and domain>0
+    if a.verified_partial_arc:
+        assert a.fixed_angular_completion and a.partial_attempts and not a.verified_unit_iterate
+        from fixed_native_angular_fold import solve
+        x=solve(md,t,x,base,a.verified_partial_arc,a.partial_attempts,a.out/'arc',a.tol,
+                dict(field=src,metric=key,native_cut=digest(a.boundary),complete_native=digest(a.fixed_angular_completion),
+                     partial_angle=m,original_angle_samples=a.angles,port=digest(a.port),prescribed_H_hex=[float(v).hex() for v in H]),
+                a.arc_steps,a.arc_attempts,a.arc_length)
+        base,domain=assemble(md,t,x,1.);assert domain>0 and float(np.max(abs(base)))<a.tol
     # R_tau(X)=F(X)-(1-tau)F(X0), with unchanged g and prescribed current trace.
     # Only tau=1 is counted as an accepted unmodified physical annulus.
     st=0.;inc=a.step;prev=None;attempts=[];successes=[];logs=[];goal=1. if max(abs(base))<a.tol else inc

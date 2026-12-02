@@ -1,0 +1,145 @@
+{
+  "orders": [
+    40,
+    48
+  ],
+  "fixed_actual_input_directions": 40,
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "verified_source": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+  "source": "f3830b210639def66b351c1c700ca2d961d4825c9b7f9e2933179d18186d5691",
+  "projector": "fa6301bc2398a143e95594148cf867e1f5c68b5dca0262a736a2c6bb59b3a10f",
+  "source_levels": {
+    "40": {
+      "root": "4c1e876f155df1bb2955dc5b6733e801495b0e9dc5bd874c334fad7e7a308ba0",
+      "original_FJ": "287eda719a5d7a2a9dd1988956ad9948dd714ca92fe2f20687d873492561a2ff",
+      "source_graph_decimal": "b7f79d7aa92be6ed08b1cf58185229bc4165b0cafd807e8193d1dcc4c29bda39",
+      "complete_cut_matrix": "bb3d77206f737bd11ae30a5b78d3f760aec3f7278dfa9d6561f11dbd47a55034",
+      "paid_first_cell": "143358b3959cf90024831774454509f1a51627b4c0ad77b7cd74468012b81cfe",
+      "padded40_first_cell": "143358b3959cf90024831774454509f1a51627b4c0ad77b7cd74468012b81cfe",
+      "input_sha": "25ce86a6017231f0201b457bb91da17bc93a9cc2eb889ccba79fd88fb75f844b",
+      "first_cell_sources": {
+        "driver": "9b225cc9392654b6c0fb2b4eeb83ae4aaab48b24b359214607c41297e79de7dc",
+        "port": "1cda0b4d5b2dade01971acdfa37f2a36bf7eb1bfc91486d13826c92c46475330",
+        "core": "78c556f33cf7a002732e5ea79b558f5f6f4382bf81f39e075e29b86dfcae2034",
+        "exporter": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+        "stage_subdivision": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+        "split_engine": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+        "runtime": "a483c396107960cdbb0a0139ce225979f9d66fa080657b2ca2eb26d6f3c0cc3c",
+        "native_manifest": "5341f46ec7eb6a400374c72dd2b85c45e50a51cb1e2aadb1e0a9fdca3b68bded",
+        "owned_sources_checked": 46,
+        "external_original_factory_sources": {
+          "threefold_micro_scale.mjs": "91106e3a98609b13894118e9f6c93b431ed2a5295e6f934d868d428f1bd00ba8",
+          "held10-605683e0-cone-new-tail-weights.mjs": "8417c29361818a621582748d4c37fbad4bed568c09f33ad93707ef7ab4348679"
+        },
+        "physical_jets": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8",
+        "captured_original_cut_body_sha256": "6301efca20621b0704b1a70c564bc2fd0a4ffea89640816251d9b5fe188c5208"
+      },
+      "finite_positive_guards": [
+        0.9999999117240748,
+        1
+      ]
+    },
+    "48": {
+      "root": "13d6b2a451f8a41ea4760a05ef4d8be0024a78ce3162dd9fc759456a1196c163",
+      "original_FJ": "b55fa26803c42368b793fb93ff4821b02bc0d43b359b7e2aaca16395ca4f1935",
+      "source_graph_decimal": "6ea3c6406b45998322b35b0824a889e4230631095056527d0158af2df4f56841",
+      "complete_cut_matrix": "22390154127353261c9000610d38acad10651c73e30c1309ad1ec503b0bfb13b",
+      "paid_first_cell": "9aae4fad0ae65b36e98bb2ae71a12888b5fc2a7ee32da771ae683ff32a8daf37",
+      "padded40_first_cell": "6c65930a8eaa93ccaaa145fd893da3fc602aee738ea914ebc0daee811a064a1e",
+      "input_sha": "b2724afb2311df39cb9222291ea007b00d58837aba142c4422575229f0fb45c1",
+      "first_cell_sources": {
+        "driver": "2bf961a65197941a6339345e8f0bd8e0ee072c2cb2a2801200f48593a4ec29c6",
+        "port": "b512da8b18d11e1ac526d2a7f57535c62f908865f9c0274268cbe44dd088112c",
+        "core": "78c556f33cf7a002732e5ea79b558f5f6f4382bf81f39e075e29b86dfcae2034",
+        "exporter": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+        "stage_subdivision": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+        "split_engine": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+        "runtime": "a3d3280040609db1332d0e0f7c5954214916964d14c0e2ecb81788afc359161a",
+        "native_manifest": "97e4d9e4171e771f1652d055626303438ddaed7a725ecc8b3246c92bc53f1dcd",
+        "owned_sources_checked": 46,
+        "external_original_factory_sources": {
+          "threefold_micro_scale.mjs": "91106e3a98609b13894118e9f6c93b431ed2a5295e6f934d868d428f1bd00ba8",
+          "held10-605683e0-cone-new-tail-weights.mjs": "8417c29361818a621582748d4c37fbad4bed568c09f33ad93707ef7ab4348679"
+        },
+        "physical_jets": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8",
+        "captured_original_cut_body_sha256": "6301efca20621b0704b1a70c564bc2fd0a4ffea89640816251d9b5fe188c5208"
+      },
+      "finite_positive_guards": [
+        0.9999999117240748,
+        1
+      ]
+    }
+  },
+  "peak_decomposition": {
+    "slope": {
+      "all_shared": {
+        "output": 80,
+        "input": 80,
+        "pure": 6.765210613934869e-11,
+        "state": 0.0,
+        "graph": -1.426798124093409e-10,
+        "total": -7.502770626999222e-11
+      },
+      "new_out_on_all40": {
+        "output": 82,
+        "input": 80,
+        "pure": 0.0015327433575895435,
+        "state": 0.0,
+        "graph": -0.0017568536650407968,
+        "total": -0.00022411030745125333
+      },
+      "new_out_on_first32": {
+        "output": 96,
+        "input": 32,
+        "pure": -7.713536387128387e-16,
+        "state": 0.0,
+        "graph": 2.524383288314195e-15,
+        "total": 1.7530296496013567e-15
+      },
+      "old32_block": {
+        "output": 62,
+        "input": 64,
+        "pure": 0.0,
+        "state": 0.0,
+        "graph": 6.187281865139085e-17,
+        "total": 6.187281865139085e-17
+      }
+    },
+    "second": {
+      "all_shared": {
+        "output": 80,
+        "input": 80,
+        "pure": 2.2075186771695548e-08,
+        "state": 0.0,
+        "graph": -2.2396604140575274e-08,
+        "total": -3.2141736887972674e-10
+      },
+      "new_out_on_all40": {
+        "output": 82,
+        "input": 80,
+        "pure": -0.010326897224639652,
+        "state": 0.0,
+        "graph": 6.907048853222256e-15,
+        "total": -0.010326897224632745
+      },
+      "new_out_on_first32": {
+        "output": 96,
+        "input": 32,
+        "pure": -1.3618583089532463e-14,
+        "state": -6.660763480645667e-24,
+        "graph": 5.896366565497026e-23,
+        "total": -1.3618583037229562e-14
+      },
+      "old32_block": {
+        "output": 62,
+        "input": 64,
+        "pure": 0.0,
+        "state": 0.0,
+        "graph": 1.1096131609031334e-19,
+        "total": 1.1096131609031334e-19
+      }
+    }
+  },
+  "scope": "Absolute entry maxima by output and input bands of the physical difference on the complete M40 input basis. Exact dyadic differences of the represented endpoints are reported at each peak."
+}

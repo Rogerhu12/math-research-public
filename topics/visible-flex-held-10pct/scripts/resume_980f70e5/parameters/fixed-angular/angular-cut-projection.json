@@ -1,0 +1,185 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "source_state": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "source_original_FJ": "0c08a76a0f85e058c2c595c6d6a15c83fbca427eab1b65b8168731b34e96ce8a",
+  "source_cut": "d6ac4aa797c6ff302c020f5e74966c0a67627a155a0ffef89c250a6a95cfa4ec",
+  "source_graph": "d1a8a9b0799f67ded639a2218aa20d49656c8b9cf0220f3f7a98b09e0b6679f4",
+  "first_cell_evidence": {
+    "32": {
+      "driver": "d3bdfbb7da00d8ba6c48e366c63aacb29d48c41e4f94aa9c388ad54e280674e6",
+      "port": "6d66c994fd5697553af89e83ea95ba15979095ef7b5a826da663f80e005086a7",
+      "core": "78c556f33cf7a002732e5ea79b558f5f6f4382bf81f39e075e29b86dfcae2034",
+      "exporter": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+      "stage_subdivision": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+      "split_engine": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+      "runtime": "de36a90ccb04f2c0ea4114237eaecc048e19ad658a355ed913e05643e52eba3a",
+      "native_manifest": "e410bd1986290bc7a1a9faf3d54cfc44078b34503bbacad6b10b7855fb0b81eb",
+      "owned_sources_checked": 46,
+      "external_original_factory_sources": {
+        "threefold_micro_scale.mjs": "91106e3a98609b13894118e9f6c93b431ed2a5295e6f934d868d428f1bd00ba8",
+        "held10-605683e0-cone-new-tail-weights.mjs": "8417c29361818a621582748d4c37fbad4bed568c09f33ad93707ef7ab4348679"
+      },
+      "physical_jets": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8",
+      "captured_original_cut_body_sha256": "6301efca20621b0704b1a70c564bc2fd0a4ffea89640816251d9b5fe188c5208",
+      "material": "08734d5e50bfb966dcdea79d9629b3d284387277325b43a326d1bab53f29b343",
+      "physical_model_provider_field": "bf01969f3d48f38790c932d3fe017a8a210a77e30c3b8f300d9af1d1ab7646af",
+      "evaluated_physical_state_field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+      "identity32_replayed_exactly": true,
+      "analytic_check": {
+        "original_substituted_Ldot_equation": 6.478324725603807e-16,
+        "all_first_root_tangent_rows": 1.7439667985124418e-19,
+        "all_mixed_root_tangent_rows": 2.281809177520267e-19,
+        "direct_slope_chain_verification": 1.0,
+        "base_second_reconstruction": 3.080477431056379e-57,
+        "saved_root_relative_residual": 2.1202736067496026e-16
+      },
+      "reported_original_directions": 32,
+      "positive_guards": [
+        0.9999999117240748,
+        1
+      ],
+      "original_engine_root_scaled_residual": 2.1202736067496026e-16
+    },
+    "40": {
+      "driver": "9b225cc9392654b6c0fb2b4eeb83ae4aaab48b24b359214607c41297e79de7dc",
+      "port": "1cda0b4d5b2dade01971acdfa37f2a36bf7eb1bfc91486d13826c92c46475330",
+      "core": "78c556f33cf7a002732e5ea79b558f5f6f4382bf81f39e075e29b86dfcae2034",
+      "exporter": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+      "stage_subdivision": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+      "split_engine": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+      "runtime": "a483c396107960cdbb0a0139ce225979f9d66fa080657b2ca2eb26d6f3c0cc3c",
+      "native_manifest": "5341f46ec7eb6a400374c72dd2b85c45e50a51cb1e2aadb1e0a9fdca3b68bded",
+      "owned_sources_checked": 46,
+      "external_original_factory_sources": {
+        "threefold_micro_scale.mjs": "91106e3a98609b13894118e9f6c93b431ed2a5295e6f934d868d428f1bd00ba8",
+        "held10-605683e0-cone-new-tail-weights.mjs": "8417c29361818a621582748d4c37fbad4bed568c09f33ad93707ef7ab4348679"
+      },
+      "physical_jets": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8",
+      "captured_original_cut_body_sha256": "6301efca20621b0704b1a70c564bc2fd0a4ffea89640816251d9b5fe188c5208",
+      "material": "ba32831c99a29899c51435447b49f62c8d2024e9833f0068e49680ec9db0eb99",
+      "physical_model_provider_field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+      "evaluated_physical_state_field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+      "identity32_replayed_exactly": false,
+      "analytic_check": {
+        "original_substituted_Ldot_equation": 6.478324725603807e-16,
+        "all_first_root_tangent_rows": 2.0244844890294374e-19,
+        "all_mixed_root_tangent_rows": 2.1294328983237461e-19,
+        "direct_slope_chain_verification": 1.0,
+        "base_second_reconstruction": 3.080477431056379e-57,
+        "saved_root_relative_residual": 2.1202736067496026e-16
+      },
+      "reported_original_directions": 32,
+      "positive_guards": [
+        0.9999999117240748,
+        1
+      ],
+      "original_engine_root_scaled_residual": 2.1202736067496026e-16
+    },
+    "48": {
+      "driver": "2bf961a65197941a6339345e8f0bd8e0ee072c2cb2a2801200f48593a4ec29c6",
+      "port": "b512da8b18d11e1ac526d2a7f57535c62f908865f9c0274268cbe44dd088112c",
+      "core": "78c556f33cf7a002732e5ea79b558f5f6f4382bf81f39e075e29b86dfcae2034",
+      "exporter": "1e7760ce9b76c8ab3583295d6c988836f250ef5794563ccf27d019f2900413e8",
+      "stage_subdivision": "e44317579d483147aa7fe73b086aba059695aa0f675b831c178902a2c0cb62e6",
+      "split_engine": "e93b9e946e8b9b5916bfefc8bc64b44094eb5c62a6eff1eab73f2381d6c2d55a",
+      "runtime": "a3d3280040609db1332d0e0f7c5954214916964d14c0e2ecb81788afc359161a",
+      "native_manifest": "97e4d9e4171e771f1652d055626303438ddaed7a725ecc8b3246c92bc53f1dcd",
+      "owned_sources_checked": 46,
+      "external_original_factory_sources": {
+        "threefold_micro_scale.mjs": "91106e3a98609b13894118e9f6c93b431ed2a5295e6f934d868d428f1bd00ba8",
+        "held10-605683e0-cone-new-tail-weights.mjs": "8417c29361818a621582748d4c37fbad4bed568c09f33ad93707ef7ab4348679"
+      },
+      "physical_jets": "2b96df25211c5d6ebfc7faf689ea7035704bf0bf7c1ea3aa50b1c137fbe39ea8",
+      "captured_original_cut_body_sha256": "6301efca20621b0704b1a70c564bc2fd0a4ffea89640816251d9b5fe188c5208",
+      "material": "ba5e2608d7d10b7031311a942c402f82dd42363954fbc11ee57ff518d4a39d55",
+      "physical_model_provider_field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+      "evaluated_physical_state_field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+      "identity32_replayed_exactly": false,
+      "analytic_check": {
+        "original_substituted_Ldot_equation": 6.478324725603807e-16,
+        "all_first_root_tangent_rows": 2.024484489029428e-19,
+        "all_mixed_root_tangent_rows": 2.4211731481533374e-19,
+        "direct_slope_chain_verification": 1.0,
+        "base_second_reconstruction": 3.080477431056379e-57,
+        "saved_root_relative_residual": 2.1202736067496026e-16
+      },
+      "reported_original_directions": 32,
+      "positive_guards": [
+        0.9999999117240748,
+        1
+      ],
+      "original_engine_root_scaled_residual": 2.1202736067496026e-16
+    }
+  },
+  "angular_projection_at_same_padded_cut": {
+    "32-40": {
+      "normalized_slope": {
+        "shared_all_represented_outputs": 5.865773234332054e-32,
+        "shared_original_33_outputs": 5.865773234332054e-32,
+        "new_outputs": 1.3435888474081382e-24
+      },
+      "physical_second": {
+        "shared_all_represented_outputs": 2.389758644585294e-29,
+        "shared_original_33_outputs": 2.389758644585294e-29,
+        "new_outputs": 1.3647973122095785e-23
+      },
+      "normalized_slope_derivative": {
+        "shared_all_represented_outputs": 4.051542434879707e-11,
+        "shared_original_33_outputs": 4.051542434879707e-11,
+        "new_outputs": 0.0009179210695987128
+      },
+      "physical_second_derivative": {
+        "shared_all_represented_outputs": 1.0202280345277277e-08,
+        "shared_original_33_outputs": 1.0202280345277277e-08,
+        "new_outputs": 0.009324288499449745
+      }
+    },
+    "40-48": {
+      "normalized_slope": {
+        "shared_all_represented_outputs": 3.262233170132616e-36,
+        "shared_original_33_outputs": 0.0,
+        "new_outputs": 1.7619787734304386e-28
+      },
+      "physical_second": {
+        "shared_all_represented_outputs": 2.255576497353799e-34,
+        "shared_original_33_outputs": 0.0,
+        "new_outputs": 5.3828639431055425e-27
+      },
+      "normalized_slope_derivative": {
+        "shared_all_represented_outputs": 7.228095604487623e-24,
+        "shared_original_33_outputs": 1.5257916673673292e-35,
+        "new_outputs": 7.713537980659814e-16
+      },
+      "physical_second_derivative": {
+        "shared_all_represented_outputs": 3.780224688993356e-21,
+        "shared_original_33_outputs": 3.780224688993356e-21,
+        "new_outputs": 1.3616355789454445e-14
+      }
+    },
+    "32-48": {
+      "normalized_slope": {
+        "shared_all_represented_outputs": 5.865773234332054e-32,
+        "shared_original_33_outputs": 5.865773234332054e-32,
+        "new_outputs": 1.3435888474081382e-24
+      },
+      "physical_second": {
+        "shared_all_represented_outputs": 2.389758644585294e-29,
+        "shared_original_33_outputs": 2.389758644585294e-29,
+        "new_outputs": 1.3647973122095785e-23
+      },
+      "normalized_slope_derivative": {
+        "shared_all_represented_outputs": 4.051542434879707e-11,
+        "shared_original_33_outputs": 4.051542434879707e-11,
+        "new_outputs": 0.0009179210695987128
+      },
+      "physical_second_derivative": {
+        "shared_all_represented_outputs": 1.0202280345277277e-08,
+        "shared_original_33_outputs": 1.0202280345277277e-08,
+        "new_outputs": 0.009324288499449745
+      }
+    }
+  },
+  "emitted": "bb52832d724b62ec82f81f91a34184004c18d22af7ea28637b2b9d330808188e",
+  "scope": "Only the 32 actual cut directions are compared. Each higher-order angular root here is at the padded cut state, before any change in the full nonlinear deep root."
+}

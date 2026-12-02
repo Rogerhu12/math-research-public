@@ -1,0 +1,77 @@
+{
+  "source": "0e9462df0c8669aa009044970ee6b2cd771137516533f08b5102b19c89e3f56a",
+  "projection_sha": "ec4f7c98d5e91f1b992a6696ca0eb57c79b247d75a9ef614025d33a5cf5c5045",
+  "directions": 32,
+  "checks": {
+    "32": {
+      "worst_absolute": {
+        "output": 64,
+        "input": 64,
+        "projected": -936.1276008285705,
+        "ode": -936.1276008285741,
+        "absolute": 3.626702959995996e-12,
+        "work_relative": 1.986553605838494e-16
+      },
+      "worst_work_relative": {
+        "output": 30,
+        "input": 64,
+        "projected": -1.7475184387948392e-18,
+        "ode": 5.47800333728663e-19,
+        "absolute": 2.295318772523502e-18,
+        "work_relative": 0.9999999999999607
+      }
+    },
+    "40": {
+      "worst_absolute": {
+        "output": 64,
+        "input": 64,
+        "projected": -936.12760082853,
+        "ode": -936.1276008285336,
+        "absolute": 3.5718348201182802e-12,
+        "work_relative": 1.9564991728391465e-16
+      },
+      "worst_work_relative": {
+        "output": 72,
+        "input": 48,
+        "projected": 1.5682403792364488e-19,
+        "ode": -1.6637671569146115e-19,
+        "absolute": 3.23200753615106e-19,
+        "work_relative": 1.0
+      },
+      "mode66_from_64": {
+        "output": 66,
+        "input": 64,
+        "projected": 0.0009179210695987128,
+        "ode": 0.000917921069598712,
+        "absolute": 7.006058161487995e-19,
+        "work_relative": 3.072752976251205e-16
+      }
+    },
+    "48": {
+      "worst_absolute": {
+        "output": 64,
+        "input": 64,
+        "projected": -936.12760082853,
+        "ode": -936.1276008285336,
+        "absolute": 3.5718348201182802e-12,
+        "work_relative": 1.9564991728391465e-16
+      },
+      "worst_work_relative": {
+        "output": 72,
+        "input": 48,
+        "projected": 1.5682403792364488e-19,
+        "ode": -1.6637671569146115e-19,
+        "absolute": 3.23200753615106e-19,
+        "work_relative": 1.0
+      },
+      "mode66_from_64": {
+        "output": 66,
+        "input": 64,
+        "projected": 0.0009179210695987128,
+        "ode": 0.000917921069598712,
+        "absolute": 7.006058161487995e-19,
+        "work_relative": 3.072752976251205e-16
+      }
+    }
+  }
+}

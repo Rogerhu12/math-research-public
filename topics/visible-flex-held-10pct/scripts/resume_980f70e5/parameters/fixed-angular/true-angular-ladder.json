@@ -1,0 +1,143 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "roots": [
+    "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+    "4c1e876f155df1bb2955dc5b6733e801495b0e9dc5bd874c334fad7e7a308ba0",
+    "13d6b2a451f8a41ea4760a05ef4d8be0024a78ce3162dd9fc759456a1196c163"
+  ],
+  "original_FJ": [
+    "0c08a76a0f85e058c2c595c6d6a15c83fbca427eab1b65b8168731b34e96ce8a",
+    "287eda719a5d7a2a9dd1988956ad9948dd714ca92fe2f20687d873492561a2ff",
+    "b55fa26803c42368b793fb93ff4821b02bc0d43b359b7e2aaca16395ca4f1935"
+  ],
+  "scale": "The original s_i normalizes states, s_0/s_i normalizes T. New-input responses indicate magnitudes. All roots are depth 8 and original RK16.",
+  "comparison": [
+    {
+      "orders": [
+        32,
+        40
+      ],
+      "scaled_states": {
+        "shared_Q": 1.0945739680970982e-14,
+        "shared_pi": 3.956518121605162e-09,
+        "new_Q": 5.620051223087261e-16,
+        "new_pi": 9.912951680235919e-09
+      },
+      "scaled_all_node_tangents": {
+        "shared_Q": 2.2391593485955143e-12,
+        "shared_pi": 0.005574809137703473,
+        "new_Q_on_shared_inputs": 3.310378988908988e-06,
+        "new_pi_on_shared_inputs": 8255.433883066857,
+        "all_Q_on_new_inputs": 95.73011034478313,
+        "all_pi_on_new_inputs": 215524353949.81998
+      },
+      "normalized_slope": {
+        "shared": 1.3285364912188827e-26,
+        "new": 1.0000219193602626e-24
+      },
+      "physical_second": {
+        "shared": 5.530137512838125e-23,
+        "new": 1.3647957809773333e-23
+      },
+      "analytic": {
+        "normalized_slope_wrt_U": {
+          "shared": 6.177963141063003e-10,
+          "restricted_to_32_inputs_and_outputs": 6.177963141063003e-10,
+          "new_outputs_on_shared_inputs": 0.0006831679059501717,
+          "all_outputs_on_new_inputs": 23437.243782708094
+        },
+        "physical_second_wrt_U": {
+          "shared": 6.2265661118636724e-09,
+          "restricted_to_32_inputs_and_outputs": 6.2265661118636724e-09,
+          "new_outputs_on_shared_inputs": 0.009324288499471823,
+          "all_outputs_on_new_inputs": 0.2550704253248754
+        }
+      }
+    },
+    {
+      "orders": [
+        40,
+        48
+      ],
+      "scaled_states": {
+        "shared_Q": 2.8172818040163017e-20,
+        "shared_pi": 4.209755590652385e-13,
+        "new_Q": 1.7072449572365006e-16,
+        "new_pi": 3.034936985312663e-09
+      },
+      "scaled_all_node_tangents": {
+        "shared_Q": 2.351074578845523e-13,
+        "shared_pi": 0.0008156866030268724,
+        "new_Q_on_shared_inputs": 4.236541823262664e-07,
+        "new_pi_on_shared_inputs": 1417.1441483389426,
+        "all_Q_on_new_inputs": 2.3959415284707712,
+        "all_pi_on_new_inputs": 7270717525.494411
+      },
+      "normalized_slope": {
+        "shared": 8.242448046449643e-33,
+        "new": 2.519176199782677e-28
+      },
+      "physical_second": {
+        "shared": 3.217670980635121e-31,
+        "new": 5.4501909616193906e-27
+      },
+      "analytic": {
+        "normalized_slope_wrt_U": {
+          "shared": 7.502770626999222e-11,
+          "restricted_to_32_inputs_and_outputs": 6.187281865139085e-17,
+          "new_outputs_on_shared_inputs": 0.00022411030745125333,
+          "all_outputs_on_new_inputs": 707.4664582483227
+        },
+        "physical_second_wrt_U": {
+          "shared": 3.2141736887972674e-10,
+          "restricted_to_32_inputs_and_outputs": 1.1096131609031334e-19,
+          "new_outputs_on_shared_inputs": 0.010326897224632745,
+          "all_outputs_on_new_inputs": 0.0090062168331143
+        }
+      }
+    },
+    {
+      "orders": [
+        32,
+        48
+      ],
+      "scaled_states": {
+        "shared_Q": 1.0945739680970982e-14,
+        "shared_pi": 3.956518121605162e-09,
+        "new_Q": 5.620204673448534e-16,
+        "new_pi": 9.913222343166136e-09
+      },
+      "scaled_all_node_tangents": {
+        "shared_Q": 2.2391593485955143e-12,
+        "shared_pi": 0.005574809137703473,
+        "new_Q_on_shared_inputs": 3.310378988908988e-06,
+        "new_pi_on_shared_inputs": 8255.433883066857,
+        "all_Q_on_new_inputs": 95.73011034478313,
+        "all_pi_on_new_inputs": 215524353949.81998
+      },
+      "normalized_slope": {
+        "shared": 1.3285364837333347e-26,
+        "new": 1.0000219205030326e-24
+      },
+      "physical_second": {
+        "shared": 5.530137512838125e-23,
+        "new": 1.364795774768706e-23
+      },
+      "analytic": {
+        "normalized_slope_wrt_U": {
+          "shared": 6.177963141063003e-10,
+          "restricted_to_32_inputs_and_outputs": 6.177963141063003e-10,
+          "new_outputs_on_shared_inputs": 0.0006831679059501718,
+          "all_outputs_on_new_inputs": 23437.243782708094
+        },
+        "physical_second_wrt_U": {
+          "shared": 6.2265661118636724e-09,
+          "restricted_to_32_inputs_and_outputs": 6.2265661118636724e-09,
+          "new_outputs_on_shared_inputs": 0.009324288499471825,
+          "all_outputs_on_new_inputs": 0.2550704253248754
+        }
+      }
+    }
+  ]
+}
