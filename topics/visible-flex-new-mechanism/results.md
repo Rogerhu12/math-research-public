@@ -309,3 +309,5 @@
 - [固定球面有限 Codazzi 空间的全 Gauss 紧性与精确二次系统](results/R935-compactness-and-the-exact-finite-quadrics-of-a-fixed-Codazzi-space.md)：覆盖全局 Lipschitz 张量和零曲率区域；以完整零性叶、真闭曲面发展及内径弦长矛盾证明紧性。排非恒定时间多项式，保留完整有理/非代数时间依赖；维数≤2最多四解，一对共轭极点必须满足五个完整空间恒等式。真正函数空间评估的单射性须另证；未提供当前材料上的非恒定弧或几何门。
 
 - [保留完整真外域和二重腰模，同时去掉其余所有整数共振](results/R938-removing-every-other-integer-planar-waist-resonance-on-a-thick-closed-material.md)：实际新正入口的解析首项给全部有限谱平方独立性，三项SL2几何约束与更高Robin导数独立，Baire方向和有限解析IFT给一条真实几何转移叶。任意近处存在仅保留k=2共振的厚输入，D<2.38、reach≥1/4保持；未给明确参数、统一逆界或非线性有限运动。
+
+- [一个冻结度量的 Gauss 校准、真实弱 Codazzi 矩与材料位置约束](results/R935-fixed-metric-Gauss-calibration-and-a-finite-right-inverse-for-weak-Codazzi-moments.md)，[有向全 cube 测量与真实路径源](scripts/r935_calibrated_fixed_metric_weak_shear_moments_and_marked_loads.py)：先改二型而保持g，六全局幂零剪切给Gauss切平面的真实有限修正；弱公式无须对K求导，完整有限根检验保留非零余核，位置负载用实际变分和统一误差余量。连续极限若全矩消失则可发展C²闭浸入；源本身尚无实际新G输入/无限逆/幅度与几何证。provider确由材料n取值，六cube面无半球误译。
