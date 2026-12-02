@@ -179,9 +179,9 @@
 
 [完整证明](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)导出全Dirichlet方程、真实有限元Jacobian及混合曲率的主符号；全域ambient变形给reach显式下界，紧支撑C³场有2/r与8/r²控制。旧有限皮面的凸包见证保直径，实际polygonal rim与真实core分开防动。该定理要求合格连续参考，未以PL数据替代闭C²载体。
 
-## 2026-12-02：实际闭载体正PL图及有限双帽独立验算
+## 2026-12-02：实际闭抽象材料正PL图及有限双帽独立验算
 
-[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得0剩余接触闭torus、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
+[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得闭抽象torus、浮点筛后0剩余接触候选（严格空间单射尚缺，见[范围更正](notes/2026-12-02-native-contact-scope-correction.md)）、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
 
 - **2026-12-02 / 真连续局部skin图充分条件已证明**：[强凹对偶、全真柱转移与局部tube注入](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)。完整证明52d53经root复核；首次源94871289已修梯度常数2sqrt(2gap)，尚无实际pass。有限skin不因此等于原P，全reach与同g另需完成。
 
@@ -303,3 +303,5 @@
 - [两条真Frenet领的精确消元及整个保护子带坐标尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)：容量在正trace归一化后消去，保全H/p变分及两rim常数，待真实外域输入。
 
 - [全部正面投影加一个有理绕数给真解析torus的全局材料图](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)：允许旧PL自交作输入，只有所有实际门通过才推出唯一法图；首次完整原网有向检查已配。
+
+- [原native三个方移相的全O3宏观标签与大相对tensor Gram缺陷](results/the-three-actual-native-square-phases-have-macroscopic-labels-and-large-metric-defects.md)：精确整个D与正面积见证；[原浮接触范围更正](notes/2026-12-02-native-contact-scope-correction.md)保留历史、撤除未经证的空间单射用法。
