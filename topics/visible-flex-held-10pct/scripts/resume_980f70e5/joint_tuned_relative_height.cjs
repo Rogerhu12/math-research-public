@@ -52,7 +52,7 @@ function verify(w,raw,geo,choice){
  if(-negative.area[1]<=positive.area[1]+4e-13)throw Error("Interior contact ordering");
  return {ids:id,relative_mean:mean,jet_sha256:hash(words(j.flat(2))),continuous_row_sha256:hash(words(rows.flat())),maximum_EF:Math.max(...rows.map(r=>r[1])),minimum_J:Jmin,turn,positive,negative,smoothed_area_tolerance:1e-13,physical_outer_minus_port_cosines:j.at(-1)[1].map((z,k)=>({frequency:2*k,central:z-w.outer.radial[k],uncertainty:(k?4/3.14159:1)*positive.final[1]+1e-20})),physical_slope_ranges:[cbb.slopeRange(j[0][1],w.inner[1],g),cbb.slopeRange(j[626][1],w.outer.radial,g)]};
 }
-module.exports={cases,generate,verify};
+module.exports={cases,generate,verify,bisectTrial};
 if(require.main===module){
  const [action,choice,base,geometry,input,out]=process.argv.slice(2),c=cases[choice];
  const read=(p,id)=>{const b=fs.readFileSync(p);if(id&&hash(b)!==id)throw Error("Physical input "+p);return JSON.parse(b);};
