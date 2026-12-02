@@ -1,0 +1,86 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Original H150 h=0.6 mm K17 M5 family15 actual checkpoint identity and native radial quadrature correction. The two production diagnostics retain the original trial-space cutoffs and angular source samples. The first small job also changes K and M to test zero padding. The phase-only selections are independent snapshots. No loading history or fold is inferred from these corrections.",
+  "source_script_commit": "256cb83f81261934e50a876faf23d20fc406c46d",
+  "status": "prepared; execution receipts required",
+  "jobs": [
+    {
+      "name": "validate-grid-transfer-nested-smoke",
+      "script": "amplitude_grid_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--source",
+        "46929352562",
+        "free-paths-checkpoint-reader-smoke",
+        "15634206294",
+        "4a71cb4fe4b395e1fb30674246eb8fd176af0e40fec4917519cbbc1fe5626010",
+        "--kind",
+        "amplitude",
+        "--indices",
+        "1",
+        "--to-grid",
+        "8,24,5,4",
+        "--family-step-deg",
+        "15",
+        "--correct",
+        "--audit-grid",
+        "16,48"
+      ]
+    },
+    {
+      "name": "H060-K17-r96-fixed-frozen-corrections",
+      "script": "amplitude_grid_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kind",
+        "amplitude",
+        "--indices",
+        "25,50,62,74,100,112,124",
+        "--to-grid",
+        "96,128,17,5",
+        "--family-step-deg",
+        "15",
+        "--correct",
+        "--audit-grid",
+        "192,256",
+        "--maxiter",
+        "1000"
+      ]
+    },
+    {
+      "name": "H060-K17-r96-phase-frozen-corrections",
+      "script": "amplitude_grid_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kind",
+        "cycle",
+        "--indices",
+        "4,6,8,9",
+        "--to-grid",
+        "96,128,17,5",
+        "--family-step-deg",
+        "15",
+        "--correct",
+        "--audit-grid",
+        "192,256",
+        "--maxiter",
+        "1000"
+      ]
+    }
+  ]
+}
