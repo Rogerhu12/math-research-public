@@ -10,6 +10,7 @@ three Gram coefficients. Each endpoint and accepted bridge receives independent
 geometry checks. The numerical data are finite samples.
 """
 import argparse
+import hashlib
 import json
 import os
 import time
@@ -32,8 +33,47 @@ RETURN_SHA='df03912cc3bea243b30da66bd1004772c72aa9893a9e4030260ad331d4309126'
 dot=geom.dot
 
 
+def json_safe(value):
+    if isinstance(value,(bool,np.bool_)):
+        return bool(value)
+    if isinstance(value,np.ndarray):
+        return json_safe(value.tolist())
+    if isinstance(value,dict):
+        return {str(k):json_safe(v) for k,v in value.items()}
+    if isinstance(value,(list,tuple)):
+        return [json_safe(v) for v in value]
+    if isinstance(value,np.integer):
+        return int(value)
+    if isinstance(value,(float,np.floating)):
+        return float(value) if np.isfinite(value) else None
+    return value
+
+
+class ScientificCheckpoint(hod.Checkpoint):
+    def save(self,kind,value):
+        return super().save(kind,json_safe(value))
+
+
+def read_resume(path,row):
+    with open(path,'rb') as f:
+        raw=f.read()
+    records=[json.loads(line) for line in raw.splitlines() if line.strip()]
+    core=[v['value'] for v in records if v['kind']=='recovered_BM_core'][-1]
+    if core['summary_sha256']!=RETURN_SHA or core['row']!=row:
+        raise ValueError('Checkpoint does not contain the requested archived BM core')
+    selected=[v['value'] for v in records if v['kind']=='selected_start'][-1]
+    stages={int(v['value']['stage']):v['value'] for v in records if v['kind']=='whole_BVP_stage'}
+    if sorted(stages)!=list(range(len(stages))):
+        raise ValueError('Incomplete chronology of saved BVP stages')
+    proposed={int(v['value']['stage']):v['value'] for v in records if v['kind']=='whole_BVP_optimizer'}
+    return dict(checkpoint_sha256=hashlib.sha256(raw).hexdigest(),records=len(records),
+                preflight_count=sum(v['kind']=='seed_preflight' for v in records),
+                full_seed_count=sum(v['kind']=='seed_full_geometry' for v in records),
+                core=core,selected=selected,stages=[stages[i] for i in range(len(stages))],proposals=proposed)
+
+
 class Core:
-    def __init__(self,row):
+    def __init__(self,row,stored_period=None):
         self.row=row
         orbit=geom.Orbit(geom.BASE,-1,8192)
         ref,_,_=hel.cosine_reference(orbit,128)
@@ -43,7 +83,7 @@ class Core:
         self.d=self.length/TAU
         nodes=2048
         p,t,n,b,er=hel.full_samples(profile,z,nodes,substeps=4)
-        self.period=hel.independent_closed_integration(profile,z)
+        self.period=(hel.independent_closed_integration(profile,z) if stored_period is None else stored_period)
         if max(er,*self.period.values())>5.e-7:
             raise ArithmeticError('Recovered source failed its true full period')
         th=geom.grid(nodes)
@@ -296,28 +336,49 @@ def actual_hodge(surf,x,n,flat,opt):
                 physical_material=hod.material(y,pinv,obj,surf.core,flat,hopt,res['padded_D']))
 
 
-def solve(surf,x,opt,check):
-    state=survey(surf,x,opt.check_s,opt.check_v,opt.contact)
+def solve(surf,x,opt,check,resume=None):
+    state=(survey(surf,x,opt.check_s,opt.check_v,opt.contact) if resume is None else resume['selected']['state'])
     check.save('selected_start',dict(state=state,radius=surf.r,depth=surf.depth,
-                   transition=surf.transition,goal=surf.goal))
-    log=[]
+                   transition=surf.transition,goal=surf.goal,reused=resume is not None))
+    log=[] if resume is None else list(resume['stages'])
+    for old in log:
+        x=np.asarray(old['coefficients'],dtype=float)
+        chosen=old['selected']
+        if chosen is not None:
+            state=next(q['data'] for q in old['trials'] if q['alpha']==chosen)
+        check.save('whole_BVP_stage',old)
+    if x.shape!=(len(surf.desc),):
+        raise ValueError('Recovered BVP and current basis sizes disagree')
     for stage,weight in enumerate(opt.metric_weights):
-        problem=BVP(surf,x,opt,weight)
-        rng=np.random.default_rng(57031+stage)
-        v=rng.normal(size=len(x));v/=np.linalg.norm(v)
-        h=3.e-5
-        a=(problem.residual(x+h*v)-problem.residual(x-h*v))/(2*h)
-        b=(problem.residual(x+.5*h*v)-problem.residual(x-.5*h*v))/h
-        derivative_error=float(np.linalg.norm(a-b)/max(np.linalg.norm(b),1.e-15))
-        result=least_squares(problem.residual,x,method='trf',tr_solver='lsmr',
-            bounds=(-.28*np.ones(len(x)),.28*np.ones(len(x))),max_nfev=opt.evals,
-            ftol=4.e-5,xtol=4.e-5,gtol=4.e-5,x_scale=.035,
-            tr_options=dict(regularize=True,maxiter=25))
+        if stage<len(log):
+            continue
+        saved=None if resume is None else resume['proposals'].get(stage)
+        if saved is not None:
+            if saved['metric_weight']!=weight or not np.array_equal(np.asarray(saved['base_coefficients']),x):
+                raise ValueError('Saved optimizer proposal does not use the current stage input')
+            proposal=saved
+        else:
+            problem=BVP(surf,x,opt,weight)
+            rng=np.random.default_rng(57031+stage)
+            v=rng.normal(size=len(x));v/=np.linalg.norm(v)
+            h=3.e-5
+            a=(problem.residual(x+h*v)-problem.residual(x-h*v))/(2*h)
+            b=(problem.residual(x+.5*h*v)-problem.residual(x-.5*h*v))/h
+            derivative_error=float(np.linalg.norm(a-b)/max(np.linalg.norm(b),1.e-15))
+            result=least_squares(problem.residual,x,method='trf',tr_solver='lsmr',
+                bounds=(-.28*np.ones(len(x)),.28*np.ones(len(x))),max_nfev=opt.evals,
+                ftol=4.e-5,xtol=4.e-5,gtol=4.e-5,x_scale=.035,
+                tr_options=dict(regularize=True,maxiter=25))
+            proposal=dict(stage=stage,metric_weight=weight,base_coefficients=x.copy(),suggested_coefficients=result.x,
+                          derivative_error=derivative_error,nfev=result.nfev,optimality=result.optimality,
+                          cost_start=.5*float(np.sum(problem.residual(x)**2)),cost_end=result.cost)
+        check.save('whole_BVP_optimizer',proposal)
+        candidate=np.asarray(proposal['suggested_coefficients'])
         before=physical_score(state,surf.goal,surf.core.row['win']['upper'])
         previous_hits=state['mesh']['nonadjacent_triangle_contacts']
         alternatives=[]
         for alpha in (1.,.7,.4,.2):
-            trial=x+alpha*(result.x-x)
+            trial=x+alpha*(candidate-x)
             new=survey(surf,trial,opt.check_s,opt.check_v,opt.contact)
             score=physical_score(new,surf.goal,surf.core.row['win']['upper'])
             nh=new['mesh']['nonadjacent_triangle_contacts']
@@ -338,10 +399,10 @@ def solve(surf,x,opt,check):
             alternatives.append((improved,nh,score,alpha,trial,new,bridge))
         choices=[t for t in alternatives if t[0]]
         pick=(sorted(choices,key=lambda q:(q[1],-q[2]))[0] if choices else None)
-        report=dict(stage=stage,metric_weight=weight,nfev=result.nfev,old_score=before,
-                direction_derivative_error=derivative_error,cost_start=.5*float(np.sum(problem.residual(x)**2)),
-                cost_end=result.cost,optimality=result.optimality,
-                trials=[dict(alpha=q[3],accepted_by_guards=q[0],score=q[2],data=q[5],bridge=q[6])
+        report=dict(stage=stage,metric_weight=weight,nfev=proposal['nfev'],old_score=before,
+                direction_derivative_error=proposal['derivative_error'],cost_start=proposal['cost_start'],
+                cost_end=proposal['cost_end'],optimality=proposal['optimality'],
+                trials=[dict(alpha=q[3],accepted_by_guards=bool(q[0]),score=q[2],data=q[5],bridge=q[6])
                         for q in alternatives],selected=None if pick is None else pick[3])
         if pick is not None:
             x,state=pick[4],pick[5]
@@ -374,6 +435,7 @@ def main():
     ap.add_argument('--metric-weights',type=float,nargs='+',default=[.025,.09,.23])
     ap.add_argument('--hodge-grid',type=int,default=49)
     ap.add_argument('--hodge-flat',type=int,default=64)
+    ap.add_argument('--resume-checkpoint',help='Read a previous scientific JSONL; completed seed screens are reused')
     ap.add_argument('--checkpoint-file',default=os.environ.get('TORUS_BVP_CHECKPOINT_FILE','rolling_center_bvp_checkpoints.jsonl'))
     opt=ap.parse_args()
     if (min(opt.radii)<=.03 or min(opt.depths)<=0 or min(opt.transitions)<=.2 or
@@ -382,32 +444,48 @@ def main():
         opt.hodge_grid%2!=1 or opt.hodge_flat%4 or opt.seed_contact_finalists<1):
         ap.error('Invalid periodic resolution, geometry or iteration parameters')
     start=time.perf_counter_ns()
-    cp=hod.Checkpoint(opt.checkpoint_file)
+    row=next(v for v in RECORDS if v['index']==opt.core)
+    if opt.resume_checkpoint and os.path.abspath(opt.resume_checkpoint)==os.path.abspath(opt.checkpoint_file):
+        opt.checkpoint_file=opt.checkpoint_file+'.resumed.jsonl'
+    resume=read_resume(opt.resume_checkpoint,row) if opt.resume_checkpoint else None
+    cp=ScientificCheckpoint(opt.checkpoint_file)
     try:
-        row=next(v for v in RECORDS if v['index']==opt.core)
-        core=Core(row)
+        cp.save('JSON_scalar_control',dict(boolean=np.bool_(True),nested=np.array([False,True],dtype=np.bool_)))
+        core=Core(row,None if resume is None else resume['core']['genuine_full_period'])
         cp.save('recovered_BM_core',dict(row=row,genuine_full_period=core.period,
                   official_run=46868420228,official_job=143415851612,summary_sha256=RETURN_SHA))
         desc=descriptor(opt.long_order,opt.cross_order)
         null=np.zeros(len(desc))
-        screened=[]
-        for radius in opt.radii:
-            for depth in opt.depths:
-                for window in opt.transitions:
-                    surface=Surface(core,radius,depth,window,desc,.015)
-                    data=survey(surface,None,opt.bridge_s,opt.bridge_v,0)
-                    screened.append((surface,data))
-                    cp.save('seed_preflight',dict(radius=radius,depth=depth,transition=window,geometry=data))
-        screened.sort(key=lambda q:quickkey(q[1],q[0]),reverse=True)
-        inspected=[]
-        for surface,_ in screened[:opt.seed_contact_finalists]:
-            data=survey(surface,None,opt.check_s,opt.check_v,opt.contact)
-            inspected.append((surface,data))
-            cp.save('seed_full_geometry',dict(radius=surface.r,depth=surface.depth,
-                    transition=surface.transition,data=data))
-        inspected.sort(key=lambda q:quickkey(q[1],q[0]),reverse=True)
-        surface,first=inspected[0]
-        x,stages=solve(surface,null,opt,cp)
+        if resume is None:
+            screened=[]
+            for radius in opt.radii:
+                for depth in opt.depths:
+                    for window in opt.transitions:
+                        surface=Surface(core,radius,depth,window,desc,.015)
+                        data=survey(surface,None,opt.bridge_s,opt.bridge_v,0)
+                        screened.append((surface,data))
+                        cp.save('seed_preflight',dict(radius=radius,depth=depth,transition=window,geometry=data))
+            screened.sort(key=lambda q:quickkey(q[1],q[0]),reverse=True)
+            inspected=[]
+            for surface,_ in screened[:opt.seed_contact_finalists]:
+                data=survey(surface,None,opt.check_s,opt.check_v,opt.contact)
+                inspected.append((surface,data))
+                cp.save('seed_full_geometry',dict(radius=surface.r,depth=surface.depth,
+                        transition=surface.transition,data=data))
+            inspected.sort(key=lambda q:quickkey(q[1],q[0]),reverse=True)
+            surface,first=inspected[0]
+        else:
+            sel=resume['selected']
+            surface=Surface(core,sel['radius'],sel['depth'],sel['transition'],desc,.015)
+            first=sel['state']
+            if (abs(sel['goal']-surface.goal)>1.e-12 or first['nodes'][0]!=opt.check_s or
+                    first['mesh']['triangle_count']!=2*opt.contact**2):
+                raise ValueError('Resume geometry grid, radius goal or mesh size changed')
+            cp.save('reused_scientific_checkpoint',dict(sha256=resume['checkpoint_sha256'],
+                    previous_records=resume['records'],reused_preflights=resume['preflight_count'],
+                    reused_full_seeds=resume['full_seed_count'],reused_completed_stages=len(resume['stages']),
+                    stored_optimizer_stages=sorted(resume['proposals'])))
+        x,stages=solve(surface,null,opt,cp,resume)
         final=survey(surface,x,opt.fine_s,opt.fine_v,max(36,opt.contact),close=True)
         cp.save('fine_whole_torus_geometry',final)
         hodge=actual_hodge(surface,x,opt.hodge_grid,opt.hodge_flat,opt)
@@ -424,7 +502,7 @@ def main():
                                   cost_end=t['cost_end']) for t in stages],final=final,canonical_hodge=hodge,
             open_collar_position_discrepancy=collar,elapsed_ns=time.perf_counter_ns()-start,
             limits='Closed periodic position map. Sampled geometry, shape invariance and fixed-core motion are distinct checks. No exact closed Killing carrier is asserted.')
-        print(json.dumps(geom.convert(result),sort_keys=True,allow_nan=False),flush=True)
+        print(json.dumps(json_safe(result),sort_keys=True,allow_nan=False),flush=True)
     finally:
         cp.close()
         print('ROLLING_CENTER_BVP_EXECUTION_NS',time.perf_counter_ns()-start,flush=True)
