@@ -46,3 +46,5 @@ coupled膜350步stop7/率Linf133.5→264.0；fine锚速度误差.843。切向h.0
 
 最新原生46896577752于13:54:52双README核未变并13:54:54推32871468e4cae91e228785914df417815421e741，私13:54:51 QUEUE本会话。单pending publisher；本批下一继续原生同步，全部原生/科学hash在log与note。
 R520/H118/H116/H101/Cubic/R940等按[open](open.md)原链继续，不因归档消失。子问题完接后继；无完整达标族之前不停在报告或建议。
+
+[精确核重建与三次Hodge定量界](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)已全核：全球rank5核线+rank2、正常curl和积因子curl同时0才给精确共同参考；近核误差经真S归一全时curl给全Gram界，不把此次失败核当存在。新e6ba43d已补1200位精确dyadic轴下界及朝下展示，24f2a83内点与2f8368d联合极模源均核完发布。三个新workflow只读旧档接新方程，科学尚待真实返回。
