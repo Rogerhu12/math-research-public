@@ -287,3 +287,5 @@
 - [R935 首次非空仿射场及首共同G/真实LC接续](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：run46964156251的三层真实父，选同load细5579a531，b89/500首发；原误差/宏幅未过，不以新候选g冒固定g收敛。
 
 - [R935 首次真实三组非空 affine 场及共同 G/真 LC 续算](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：实返46964156251；细场 Gram .002567419、材料比 .01164173，未达；只读取实际5579a531后续。
+
+- [R938 三份旧严格厚材料排除指定终端椭圆](results/R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md)：完整弱Codazzi窗首肩>.25与<.099矛盾，保初态厚度，改输入继续。

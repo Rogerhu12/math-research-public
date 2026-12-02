@@ -54,3 +54,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 实际非空 affine 场后的固定 G 门
 
 [三真实场与续算](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：同载荷细场最大 Gram .002567419、材比 .01164173；不能说加密通过。仅实际 state-1/5579a531 接首次共同 Γ/G/真 LC 的 b89/500。J4/J8 各为候选 g，固定一个后才同 g 精化；新 Y0、全域曲率/Gram、极闭合、宏载荷和全时 reach 分别未解。
+
+
+## 原三严格初态的指定终端腰已排
+
+[R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md](results/R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md)：原零signed 2336（h=47/400与1/200）和2326（h=1/200），指定R938终椭圆及直夹持腰不可能保持reach≥D/10接帽。仅此目标排除；更换终腰或实g继续。混号过滤需新材料实际q/χ逐项满足，不能借给signed_3。
