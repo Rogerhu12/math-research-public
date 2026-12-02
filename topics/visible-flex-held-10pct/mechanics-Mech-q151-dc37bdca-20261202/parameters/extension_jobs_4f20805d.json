@@ -1,181 +1,30 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "First validate and sample the strictly yaw-controlled hand model, including possible rigid slip-off; correct actual H060 amplitude/phase states on denser native quadrature; restore fixed-field material readbacks and render explicitly provisional real data. No old accepted mechanics case is re-solved.",
+  "purpose": "Two fixed-field diagnostics driven by actual failed gates: isolate meridional versus angular integration changes with the original trial map, gauge and material ring, and independently verify h/h^3 constitutive weights on the same archived midsurfaces. No equilibrium is solved.",
   "source_parameters": [
-    "parameters/contact_yaw_relax_smoke_4f20805d.json",
-    "parameters/free_shell_H150_h060_quadrature_correct_4f20805d.json"
+    "parameters/free_fixed_thickness_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "yaw-formula-python-check",
-      "script": "contact_yaw_formula_check_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}/verify.json"
-      ]
-    },
-    {
-      "name": "natural-horizontal-escape-four-thicknesses",
-      "script": "contact_natural_escape_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--out",
-        "{out}/natural-horizontal-escape.json",
-        "--height-mm",
-        "150",
-        "--thicknesses",
-        ".2,.4,.6,.8",
-        "--nr",
-        "32",
-        "--nt",
-        "128",
-        "--factors",
-        "1,2"
-      ]
-    },
-    {
-      "name": "yaw-relax-h060-compliant-sync-L2-90-smoke",
-      "script": "contact_archive_audit_4f20805d.py",
-      "args": [
-        "--mode",
-        "yaw-relax",
-        "--source-run",
-        "46926975423",
-        "--source-case",
-        "contact-h060-compliant-sync-L2",
-        "--source-commit",
-        "8107bf2058b0a19ba98825ade2fe11a7da122696",
-        "--source-receipt-sha",
-        "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0",
-        "--artifact-id",
-        "15642571593",
-        "--zip-sha",
-        "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--budget-minutes",
-        "300",
-        "--worker-sha",
-        "2f1a7ed49f43b674a30ad4116e4c4ece4560b46f0a6149ba631306bfe19a5807",
-        "--relax-mode",
-        "held-probes",
-        "--probe-direction",
-        "increasing",
-        "--angles",
-        "90",
-        "--release-hands",
-        "none",
-        "--gradient-check",
-        "--no-stability",
-        "--gtol",
-        "2e-5",
-        "--maxiter",
-        "300",
-        "--restarts",
-        "0"
-      ]
-    },
-    {
-      "name": "validate-grid-transfer-nested-smoke",
-      "script": "amplitude_grid_correct_4f20805d.py",
+      "name": "audit-free-H060-K17-quadrature-axes",
+      "script": "amplitude_quadrature_axes_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}",
-        "--source",
-        "46929352562",
-        "free-paths-checkpoint-reader-smoke",
-        "15634206294",
-        "4a71cb4fe4b395e1fb30674246eb8fd176af0e40fec4917519cbbc1fe5626010",
-        "--kind",
-        "amplitude",
-        "--indices",
-        "1",
-        "--to-grid",
-        "8,24,5,4",
-        "--family-step-deg",
-        "15",
-        "--correct",
-        "--audit-grid",
-        "16,48"
+        "{out}"
       ]
     },
     {
-      "name": "H060-K17-r96-fixed-frozen-corrections",
-      "script": "amplitude_grid_correct_4f20805d.py",
+      "name": "fixed-thickness-H150-K17-a30-a90-half",
+      "script": "free_fixed_thickness_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
-        "--out",
-        "{out}",
-        "--kind",
-        "amplitude",
-        "--indices",
-        "50,100,112,124,200,212,224",
-        "--to-grid",
-        "96,128,17,5",
-        "--family-step-deg",
-        "15",
-        "--correct",
-        "--audit-grid",
-        "192,256",
-        "--maxiter",
-        "1000"
-      ]
-    },
-    {
-      "name": "H060-K17-r96-phase-frozen-corrections",
-      "script": "amplitude_grid_correct_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--kind",
-        "cycle",
-        "--indices",
-        "4,6,8,9",
-        "--to-grid",
-        "96,128,17,5",
-        "--family-step-deg",
-        "15",
-        "--correct",
-        "--audit-grid",
-        "192,256",
-        "--maxiter",
-        "1000"
-      ]
-    },
-    {
-      "name": "material-release-L1-recovery",
-      "script": "contact_material_archive_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--budget-minutes",
-        "300"
-      ]
-    },
-    {
-      "name": "render-H060-K17-provisional-free-paths",
-      "script": "amplitude_H060_K17_render_4f20805d.py",
-      "args": [
         "--out",
         "{out}"
       ]
