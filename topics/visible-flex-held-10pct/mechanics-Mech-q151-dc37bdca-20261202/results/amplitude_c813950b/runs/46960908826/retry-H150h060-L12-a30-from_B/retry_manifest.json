@@ -1,0 +1,712 @@
+{
+  "parent_receipt": "H150-h060_P-F24-L12x16_a30_from_B.json",
+  "parent_receipt_sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847",
+  "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "parent_recorded_source_sha256": {
+    "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+    "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+    "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+    "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+    "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+    "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+  },
+  "active_source": "84454bd3208850ce73edf7686bcb82398c504cc6",
+  "active_sha256": {
+    "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+    "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+    "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+    "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+    "scripts/retry_amplitude_native_c813950b.py": "c6916f63e04da85e29c1914e9ae340a0483f4de3bcbd86352a54bbcca00a1b26",
+    "parameters/amplitude_native_retry_sources_c813950b.json": "32d96411210d55508f2f336c686dd0022b326733d39920efc943fe0fead80bd1"
+  },
+  "source_comparison": {
+    "scripts/amplitude_free_spline.py": {
+      "old": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+      "new": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89"
+    },
+    "scripts/amplitude_native_polish.py": {
+      "old": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+      "new": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911"
+    },
+    "scripts/amplitude_stability.py": {
+      "old": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+      "new": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561"
+    },
+    "scripts/amplitude_orientation.py": {
+      "old": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+      "new": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2"
+    },
+    "scripts/amplitude_readback.py": {
+      "old": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "new": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956"
+    },
+    "scripts/amplitude_native_tangent.py": {
+      "old": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+      "new": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c"
+    },
+    "scripts/amplitude_native_quadrature.py": {
+      "old": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "new": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+    },
+    "scripts/run_amplitude.py": {
+      "old": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+      "new": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506"
+    },
+    "scripts/q151_geometry.py": {
+      "old": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "new": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+    },
+    "scripts/koiter.py": {
+      "old": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "new": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+    },
+    "scripts/q151_ritz.py": {
+      "old": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "new": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+    },
+    "scripts/phase_mechanics.py": {
+      "old": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+      "new": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418"
+    }
+  },
+  "input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "parameter_sha256": {
+    "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+  },
+  "effective_parameters": {
+    "purpose": "Full requested thickness matrix, polar collective body frame and shared F24 trial enrichment; native original-span correction and true tangent inertia; every result awaits adjacent spatial/integration/path-step gates",
+    "cases": [
+      {
+        "id": "H150-h010",
+        "size": "H150",
+        "h_mm": 0.1
+      },
+      {
+        "id": "H150-h020",
+        "size": "H150",
+        "h_mm": 0.2
+      },
+      {
+        "id": "H150-h040",
+        "size": "H150",
+        "h_mm": 0.4
+      },
+      {
+        "id": "H150-h060",
+        "size": "H150",
+        "h_mm": 0.6
+      },
+      {
+        "id": "H150-h080",
+        "size": "H150",
+        "h_mm": 0.8
+      },
+      {
+        "id": "D150-h060",
+        "size": "D150",
+        "h_mm": 0.6
+      }
+    ],
+    "levels": [
+      {
+        "name": "P-F24-L12x16",
+        "order": 1,
+        "n_meridian": 12,
+        "n_angular": 16,
+        "quad": 4,
+        "source_stride": 8,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      },
+      {
+        "name": "P-F24-L24x32",
+        "order": 2,
+        "n_meridian": 24,
+        "n_angular": 32,
+        "quad": 4,
+        "source_stride": 4,
+        "family_order": 24,
+        "frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024
+      }
+    ],
+    "alpha_deg": [
+      30.0
+    ],
+    "fractions": [
+      1,
+      0.95,
+      0.9,
+      0.85,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.2,
+      0.1,
+      0
+    ],
+    "angle_step_deg": 15,
+    "stationarity_tolerance": 2e-05,
+    "maxiter": 90,
+    "max_negative_escapes": 4,
+    "check_stability": true,
+    "native_readback": true,
+    "readback_gauss": 4,
+    "readback_n_angle": 256,
+    "relative_gate": 0.02,
+    "energy_torque_relative_gate": 0.01,
+    "automatic_acceptance": false,
+    "jobs": [
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "H150-h060-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "H150-h060-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h010-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "H150-h010-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h010",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "H150-h010-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h020-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "H150-h020-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h020",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "H150-h020-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h040-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "H150-h040-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h040",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "H150-h040-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h060-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "H150-h080-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "H150-h080-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "H150-h080",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "H150-h080-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L12x16-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L24x32-a0",
+        "alpha": "0"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L12x16-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L24x32-a30",
+        "alpha": "30"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L12x16-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L24x32-a45",
+        "alpha": "45"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L12x16-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L24x32-a60",
+        "alpha": "60"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L12x16-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "fixed",
+        "label": "D150-h060-P-F24-L24x32-a90",
+        "alpha": "90"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L12x16",
+        "mode": "cycle",
+        "label": "D150-h060-P-F24-L12x16-cycle15",
+        "angle_step": "15"
+      },
+      {
+        "case": "D150-h060",
+        "level": "P-F24-L24x32",
+        "mode": "cycle",
+        "label": "D150-h060-P-F24-L24x32-cycle15",
+        "angle_step": "15"
+      }
+    ],
+    "native_polish": true,
+    "native_polish_max_steps": 12,
+    "use_tangent_predictor": true,
+    "native_quadrature": {
+      "angular_rule": "cell_gauss",
+      "angular_cells": 64,
+      "angular_order": 4,
+      "radial_common_n": 48,
+      "peak_n_angle": 512
+    },
+    "native_newton_after": 2
+  },
+  "branch": "fixed",
+  "mesh": {
+    "name": "P-F24-L12x16",
+    "order": 1,
+    "n_meridian": 12,
+    "n_angular": 16,
+    "quad": 4,
+    "source_stride": 8,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  }
+}
