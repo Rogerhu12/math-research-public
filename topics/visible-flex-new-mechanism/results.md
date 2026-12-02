@@ -102,3 +102,6 @@
 
 
 - **2026-12-02 / 全函数重建与误差界已证明**：[旋转多项式核及其积因子恢复共同材料](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)给全球rank5线与rank2的精确充要条件、Hodge三步构造和全时间物理Gram界；此前实际近核没有满足零条件。归一curl、两侧内点、真实极模三阶相容三条新输入继续实际计算。
+
+
+- **2026-12-02 / 全覆盖与法投影充分定理已证明**：[真实符号四面体皮的覆盖与单叶法图](results/signed-tetrahedral-skin-global-coverage-and-normal-projection.md)给同号漏片的法纤维覆盖、严格Hausdorff和棱顶局部交数控制；浮数网尚须有向认证。[新三实际返回](notes/2026-12-02-actual-interior-normalized-curl-and-cubic-cap.md)保真实内点、归一curl及三阶封口失败，明确更换输入继续。

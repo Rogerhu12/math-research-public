@@ -48,3 +48,5 @@ coupled膜350步stop7/率Linf133.5→264.0；fine锚速度误差.843。切向h.0
 R520/H118/H116/H101/Cubic/R940等按[open](open.md)原链继续，不因归档消失。子问题完接后继；无完整达标族之前不停在报告或建议。
 
 [精确核重建与三次Hodge定量界](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)已全核：全球rank5核线+rank2、正常curl和积因子curl同时0才给精确共同参考；近核误差经真S归一全时curl给全Gram界，不把此次失败核当存在。新e6ba43d已补1200位精确dyadic轴下界及朝下展示，24f2a83内点与2f8368d联合极模源均核完发布。三个新workflow只读旧档接新方程，科学尚待真实返回。
+
+最新[三返回](notes/2026-12-02-actual-interior-normalized-curl-and-cubic-cap.md)：secant46900414182内58901662357ns，冻结新g三网O5−.0727/−.00290/+.01710，fine mode12缺陷1e−5；锁新par/q/ray修场，不盲secant。normalized46900414568内125267815132ns，原真curl30.33→.5312仍Gram.14146/材比.09085，六轴无共同零，改单位Gauss。joint46900414380外8122701056ns，222新C32全正[143304,847928]，idx3第三极spread30316；不运行保持旧首模的finite fallback，改小球盘/双负K真实初g。源/ZIP/summary及必要态均保。新[四面体覆盖/单叶法图](results/signed-tetrahedral-skin-global-coverage-and-normal-projection.md)已全核，新52/72真实共享边根及合法中心速度/完整g任务发布；不重复旧膜。

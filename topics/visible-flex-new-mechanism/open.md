@@ -107,3 +107,8 @@ Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853
 
 
 [公共核及积分因子定理](results/R935-recover-the-common-material-from-the-rotation-pencil-and-its-integrating-factor.md)是精确零条件与定量充分界；实际近核未满足。已发布新真实S归一全闭合、真两侧内点、首模+C32及真实空间jet三个公开入口，接旧真实archive且每新g冻结后才精化。严格连续根/全有限族/嵌入/全时厚度继续。
+
+
+## 2026-12-02：新内点精度与真正更换初帽
+
+[三实际返回](notes/2026-12-02-actual-interior-normalized-curl-and-cubic-cap.md)：同新g 768 O5恰小但1024变+.01710，不冒根，先锁g/q/ray修mode12实际场；归一宏态改善curl仍Gram.14146/材比.09085，改单位Gauss多sheet全解。新222个封口输入C32全部正，idx3真实第三极不闭，停止保持该光滑初分支的fallback，改小极盘及两段负K新g。新[完整四面体覆盖判据](results/signed-tetrahedral-skin-global-coverage-and-normal-projection.md)及52/72真根网/合法速度/全g续算，不能以有限PL通过代全时平滑族。
