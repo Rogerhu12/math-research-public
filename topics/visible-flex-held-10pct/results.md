@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R218](results/R218-the-exact-spatial-rim-extends-over-the-whole-outer-shoulder-cone.md)：R208同一真实空间共边精确延伸过整个原常坡肩，半径至.6190173221336065；全域等距、嵌入、完整二jet，角Jac>.39649、曲率≤.771615。内端必须重新匹配剩余肩，未借旧有限肩。
+
 - [R217](results/R217-finite-common-rim-spatial-annulus-below-one-e-minus-eleven.md)：R211同一有限共边的实际角175/176→387/388精化严格降差，r∈[.2561334347,.295]全带≤7.44879e−12，真径分裂后≤7.05511e−12；完整内帽仍待。
 
 - [R216](results/R216-local-angular-taylor-refinement-inside-the-positive-keep-band.md)：原keep正K侧用随真实角中心移动的全部局部Taylor序列严格延拓至r=.2652，整准确嵌入环宽>.0298−2e−17；全阶Cauchy和原未投影重构已证明，更深全域继续。
