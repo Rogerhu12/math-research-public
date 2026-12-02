@@ -1,0 +1,270 @@
+{
+  "scope": "Hessian auditor controls only; no K144 equilibrium or refinement claim",
+  "source": "b3632405151d664672715b1a8c2a52b1c2796cc3",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "blasThreads": 1,
+  "ompThreads": 1,
+  "script": "scripts/check_held_hessian_audit.py",
+  "models": [
+    {
+      "name": "quartic-analytic",
+      "expected": "pass",
+      "audit": {
+        "seed": 15137,
+        "centeredAnchor": 0.0002,
+        "tolerance": 2e-05,
+        "actionNorm": 1.0,
+        "coefficientDirectionNorm": 1.0,
+        "acceptedStepTriple": [
+          0.0128,
+          0.0064,
+          0.0032
+        ],
+        "steps": [
+          {
+            "h": 0.0128,
+            "centeredRelative": 0.16383999999999999
+          },
+          {
+            "h": 0.0064,
+            "centeredRelative": 0.040959999999999885,
+            "centeredChangeRelative": 0.1228800000000001,
+            "richardsonRelative": 1.1102230246251565e-16
+          },
+          {
+            "h": 0.0032,
+            "centeredRelative": 0.010240000000000027,
+            "centeredChangeRelative": 0.03071999999999986,
+            "richardsonRelative": 0.0,
+            "richardsonChangeRelative": 1.1102230246251565e-16
+          },
+          {
+            "h": 0.0016,
+            "centeredRelative": 0.0025600000000001177,
+            "centeredChangeRelative": 0.007679999999999909,
+            "richardsonRelative": 2.220446049250313e-16,
+            "richardsonChangeRelative": 2.220446049250313e-16
+          },
+          {
+            "h": 0.0008,
+            "centeredRelative": 0.0006399999999999739,
+            "centeredChangeRelative": 0.0019200000000001438,
+            "richardsonRelative": 1.1102230246251565e-16,
+            "richardsonChangeRelative": 3.3306690738754696e-16
+          },
+          {
+            "h": 0.0004,
+            "centeredRelative": 0.00015999999999993797,
+            "centeredChangeRelative": 0.00048000000000003595,
+            "richardsonRelative": 1.1102230246251565e-16,
+            "richardsonChangeRelative": 0.0
+          },
+          {
+            "h": 0.0002,
+            "centeredRelative": 4.0000000000040004e-05,
+            "centeredChangeRelative": 0.00011999999999989797,
+            "richardsonRelative": 0.0,
+            "richardsonChangeRelative": 1.1102230246251565e-16
+          },
+          {
+            "h": 0.0001,
+            "centeredRelative": 1.0000000000065512e-05,
+            "centeredChangeRelative": 2.999999999997449e-05,
+            "richardsonRelative": 0.0,
+            "richardsonChangeRelative": 0.0
+          },
+          {
+            "h": 5e-05,
+            "centeredRelative": 2.5000000001274003e-06,
+            "centeredChangeRelative": 7.499999999938112e-06,
+            "richardsonRelative": 2.220446049250313e-16,
+            "richardsonChangeRelative": 2.220446049250313e-16
+          },
+          {
+            "h": 2.5e-05,
+            "centeredRelative": 6.249999999763389e-07,
+            "centeredChangeRelative": 1.8750000001510614e-06,
+            "richardsonRelative": 1.1102230246251565e-16,
+            "richardsonChangeRelative": 3.3306690738754696e-16
+          }
+        ]
+      }
+    },
+    {
+      "name": "quartic-biased-by-factor-1.001",
+      "expected": "reject",
+      "arithmeticErrorCaught": true,
+      "audit": {
+        "seed": 15137,
+        "centeredAnchor": 0.0002,
+        "tolerance": 2e-05,
+        "actionNorm": 1.001,
+        "coefficientDirectionNorm": 1.0,
+        "acceptedStepTriple": null,
+        "steps": [
+          {
+            "h": 0.0128,
+            "centeredRelative": 0.1626773226773228
+          },
+          {
+            "h": 0.0064,
+            "centeredRelative": 0.03992007992007992,
+            "centeredChangeRelative": 0.12275724275724287,
+            "richardsonRelative": 0.000999000999001
+          },
+          {
+            "h": 0.0032,
+            "centeredRelative": 0.009230769230769369,
+            "centeredChangeRelative": 0.03068931068931055,
+            "richardsonRelative": 0.000999000999000889,
+            "richardsonChangeRelative": 1.1091139107144423e-16
+          },
+          {
+            "h": 0.0016,
+            "centeredRelative": 0.0015584415584417863,
+            "centeredChangeRelative": 0.007672327672327582,
+            "richardsonRelative": 0.0009990009990006672,
+            "richardsonChangeRelative": 2.2182278214288845e-16
+          },
+          {
+            "h": 0.0008,
+            "centeredRelative": 0.0003596403596402757,
+            "centeredChangeRelative": 0.001918081918082062,
+            "richardsonRelative": 0.000999000999001,
+            "richardsonChangeRelative": 3.3273417321433265e-16
+          },
+          {
+            "h": 0.0004,
+            "centeredRelative": 0.0008391608391607912,
+            "centeredChangeRelative": 0.0004795204795205155,
+            "richardsonRelative": 0.000999000999001,
+            "richardsonChangeRelative": 0.0
+          },
+          {
+            "h": 0.0002,
+            "centeredRelative": 0.0009590409590408092,
+            "centeredChangeRelative": 0.00011988011988001797,
+            "richardsonRelative": 0.000999000999000889,
+            "richardsonChangeRelative": 1.1091139107144423e-16
+          },
+          {
+            "h": 0.0001,
+            "centeredRelative": 0.0009890109890108136,
+            "centeredChangeRelative": 2.997002997000449e-05,
+            "richardsonRelative": 0.000999000999000889,
+            "richardsonChangeRelative": 0.0
+          },
+          {
+            "h": 5e-05,
+            "centeredRelative": 0.0009965034965032592,
+            "centeredChangeRelative": 7.492507492445667e-06,
+            "richardsonRelative": 0.0009990009990006672,
+            "richardsonChangeRelative": 2.2182278214288845e-16
+          },
+          {
+            "h": 2.5e-05,
+            "centeredRelative": 0.000998376623376537,
+            "centeredChangeRelative": 1.873126873277784e-06,
+            "richardsonRelative": 0.000999000999001,
+            "richardsonChangeRelative": 3.3273417321433265e-16
+          }
+        ]
+      }
+    },
+    {
+      "name": "q151-D150-full-lobe-feasible-initial-state",
+      "K": 8,
+      "M": 4,
+      "nr": 10,
+      "nt": 24,
+      "angleDeg": 45,
+      "dimension": 51,
+      "minJacobian": 37.9588833274542,
+      "mixedWorkRelative": 3.3102821224078072e-15,
+      "audit": {
+        "seed": 15137,
+        "centeredAnchor": 0.0002,
+        "tolerance": 2e-05,
+        "actionNorm": 1.1998609315378128,
+        "coefficientDirectionNorm": 0.03443396705536593,
+        "acceptedStepTriple": [
+          0.0128,
+          0.0064,
+          0.0032
+        ],
+        "steps": [
+          {
+            "h": 0.0128,
+            "centeredRelative": 1.2911392665785985e-08
+          },
+          {
+            "h": 0.0064,
+            "centeredRelative": 3.224311484132451e-09,
+            "centeredChangeRelative": 9.687130264976496e-09,
+            "richardsonRelative": 2.1092214021058745e-11
+          },
+          {
+            "h": 0.0032,
+            "centeredRelative": 8.060899335207984e-10,
+            "centeredChangeRelative": 2.4188787448439916e-09,
+            "richardsonRelative": 3.758790516888949e-11,
+            "richardsonChangeRelative": 4.9636855994078146e-11
+          },
+          {
+            "h": 0.0016,
+            "centeredRelative": 2.150673048402453e-10,
+            "centeredChangeRelative": 6.013213719266979e-10,
+            "richardsonRelative": 7.60511260343663e-11,
+            "richardsonChangeRelative": 9.704362266757997e-11
+          },
+          {
+            "h": 0.0008,
+            "centeredRelative": 9.771221424567894e-11,
+            "centeredChangeRelative": 1.991032815933514e-10,
+            "richardsonRelative": 1.2219235910945504e-10,
+            "richardsonChangeRelative": 1.5982048315895612e-10
+          },
+          {
+            "h": 0.0004,
+            "centeredRelative": 1.9421714421561694e-10,
+            "centeredChangeRelative": 2.1584264047394425e-10,
+            "richardsonRelative": 2.6041691109790897e-10,
+            "richardsonChangeRelative": 3.0151851483492893e-10
+          },
+          {
+            "h": 0.0002,
+            "centeredRelative": 3.8323934931163204e-10,
+            "centeredChangeRelative": 4.3684530419398065e-10,
+            "richardsonRelative": 5.177561835503705e-10,
+            "richardsonChangeRelative": 6.162540816178357e-10
+          },
+          {
+            "h": 0.0001,
+            "centeredRelative": 1.3656809467866853e-09,
+            "centeredChangeRelative": 1.3107718863086519e-09,
+            "richardsonRelative": 1.789254585982061e-09,
+            "richardsonChangeRelative": 1.7596125234501006e-09
+          },
+          {
+            "h": 5e-05,
+            "centeredRelative": 1.6363304796577385e-09,
+            "centeredChangeRelative": 2.220151272646185e-09,
+            "richardsonRelative": 2.266959853174976e-09,
+            "richardsonChangeRelative": 3.2727476404255875e-09
+          },
+          {
+            "h": 2.5e-05,
+            "centeredRelative": 3.936274911968018e-09,
+            "centeredChangeRelative": 4.728432563400991e-09,
+            "richardsonRelative": 5.450083459687499e-09,
+            "richardsonChangeRelative": 6.591270986992782e-09
+          }
+        ]
+      }
+    }
+  ],
+  "control_script_sha256": "912b1239c31f183dc1ab01c39238c1cf53967f6d294ab9d384a7c89f15ee2cd8",
+  "source_scope": "The source commit identifies the imported numerical kernel. The accompanying new control script is identified independently by its SHA-256."
+}

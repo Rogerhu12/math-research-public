@@ -187,6 +187,12 @@
       "source_commit": "d29c4138b627dcdf7db86bee272453c529511d94",
       "scope": "Independent D150 natural B fixed-patch equilibrium with fixed-local global refinement and fixed-global local refinement",
       "completion_and_convergence": "Running at registration; globalAccepted and radialAccepted plus physical G4 observables must both pass the original criteria. No D150 equilibrium is inferred from the H150 starting field."
+    },
+    {
+      "run": 46841947055,
+      "source_commit": "b3632405151d664672715b1a8c2a52b1c2796cc3",
+      "scope": "D150 45-degree continuation from the actual K128 with three additional larger diagnostic steps; analytic Hessian and all numerical acceptance thresholds preserved",
+      "completion_and_convergence": "Running at registration. A stable diagnostic window only allows the Newton solve to proceed; K144/K160 stationary fields and adjacent peaks must be accepted separately."
     }
   ],
   "rule_reads": {
