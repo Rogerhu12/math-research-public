@@ -100,7 +100,7 @@ def main():
                 l=int(ncorners[:,j].min())-nr;u=int(ncorners[:,j].max())+nr
                 vals=[t*x for t in (L0,L1) for x in (l,u)]
                 den=S*St
-                anslo.append(lo[j]-(-((-max(vals)*K)//den)))
+                anslo.append(lo[j]+((-max(vals)*K)//den))
                 anshi.append(hi[j]-(min(vals)*K//den))
             return anslo,anshi
         def derivative_box(corner_diffs,step,err):
@@ -116,8 +116,11 @@ def main():
                 nlo,nhi=point_box(grid[i,j],S,ec,K)
                 sites.append((blo,bhi,nlo,nhi,lower(original_weight),upper(original_weight)))
                 if filtered:
-                    ar=negative_sheet(blo,bhi,normals[[i,i,k,k],[j,v,j,v]])
-                    roles.append((1,ar[0],ar[1],zeros,zeros,zeros,zeros))
+                    nc=normals[[i,i,k,k],[j,v,j,v]]
+                    ar=negative_sheet(blo,bhi,nc)
+                    nsl=[(int(vv)-nr)*KD//S for vv in nc.min(axis=0)]
+                    nsh=[-((-(int(vv)+nr)*KD)//S) for vv in nc.max(axis=0)]
+                    roles.append((1,ar[0],ar[1],nsl,nsh,zeros,zeros))
             if filtered:
                 dv=2*w/(nu-1);Csu=1+r*(Css+w)
                 for j,neighbor,sgn,role in ((0,1,1,2),(nu-1,nu-2,-1,3)):
