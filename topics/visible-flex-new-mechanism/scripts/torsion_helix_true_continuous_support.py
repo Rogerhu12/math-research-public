@@ -168,6 +168,9 @@ def main():
         if max(pair)<len(c):source_Dlo=d0-2*ec+2*r
         mat=min(Q(v['exact_dyadic_lower']) for v in ret['ribbon_material'].values())
         cert=bool(exact(mat)>3*Dhi/10)
+        qden=1<<44
+        def down(v):return str(Q(int((v.lower()*qden).lower().floor().fmpz()),qden))
+        def up(v):return str(Q(int((v.upper()*qden).upper().ceil().fmpz()),qden))
         cp.save('true_continuous_center_hull_diameter_and_material_threshold',dict(
              node_pair=pair,node_diameter_squared_integer=str(ds2),grid_bits=o.grid_bits,coordinate_rad=ball(ec),
              normal_rad=ball(en),original_aux_roundoff_rad=ball(ez),continuous_D_upper=ball(Dhi),
@@ -191,11 +194,11 @@ def main():
             old=exact(Q.from_float(float(sizes[j])))
             lo=gridcap-nodeerr-gc;hi=gridcap+nodeerr
             row=dict(site=n0+j,minimum_grid_label=[index//o.nu,index%o.nu],current_q2=ball(old),
-                 true_admissible_q2_lower=ball(lo),true_admissible_q2_upper=ball(hi),
+                 certified_q2_floor=down(lo),certified_q2_ceiling=up(hi),true_admissible_q2_lower=ball(lo),true_admissible_q2_upper=ball(hi),
                  uniform_jet_slack_lower=ball(lo-old),one_label_slack_upper=ball(hi-old),
                  compatible=bool(lo>=old),incompatible=bool(hi<old))
             cp.save('directed_every_label_cap_for_one_actual_auxiliary_site',row);allcaps.append(row)
-        result=dict(ns=o.ns,nu=o.nu,D_upper=ball(Dhi),
+        result=dict(ns=o.ns,nu=o.nu,D_upper=ball(Dhi),exact_D_upper=up(Dhi),
               D_lower_from_true_marks=ball(source_Dlo) if source_Dlo is not None else None,
               material_witness=str(mat),material_margin=ball(exact(mat)-3*Dhi/10),
               material_ratio_certified_on_any_carrier_with_this_D_bound=cert,
