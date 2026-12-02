@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / R938（已证明）**：[保持原面积的方向相关外翻帽与全局正常管](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)。真实改帽型，三段完整路径从原F0出发，原dA/双幅和全时reach≥.235均保；终轴高<.888，反向横行程≥.265。J/全极距和完整g仍开。
+
 - **2026-12-02 / R935（实际谱返回）**：[互易误差降至求解精度及真实第五功图](notes/2026-12-02-r935-spectral-quartic-returns-and-the-real-two-secondary-fifth-graph.md)。父三根复现~1e−13；三四谱后态互易~1e−11、后两次轮廓不变。新增全部真实奇通道的边框逆和两个次谱之间的连续第五功目标，尚待新返回。
 
 - **2026-12-02 / R935（已证明）**：[精确北半球与非线性赤道闭合迹](results/R935-exact-northern-hemisphere-and-the-nonlinear-equatorial-closing-trace.md)。真极帽＋完整纬圈传播产生精确同g半球，保六阶jet；闭合精确等价于单个完整周期函数T=0。只知O(t⁷)，未给非零闭根或宏幅。
