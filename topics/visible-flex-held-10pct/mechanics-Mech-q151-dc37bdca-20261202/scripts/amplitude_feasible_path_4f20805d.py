@@ -367,6 +367,8 @@ def verdict(levels,reference):
     anchors=[metric(np.array(fo),np.array(reference),1e-12) for fo in start]
     roundoff=128*np.finfo(float).eps*max(reference,abs(max(raw)))
     sampled_star=all(min(lev['min_sampled_outward_radial_projection_mm_per_segment'])>0 for lev in levels)
+    raw_pass=bool(asp and at and sampled_star and all(q['passes'] for q in anchors) and max(raw)<=reference+roundoff)
+    own_pass=bool(all(u<=f+roundoff for u,f in zip(raw,start)))
     return dict(sampled_strictly_positive_radial_projection_on_both_levels=sampled_star,
                 spatial=spatial,temporal=temporal,maximum_normalized_integrated_derivative_defect=max(identity),
                 raw_upper_excess_over_accepted_F90_J=[float(v-reference) for v in raw],
@@ -374,8 +376,9 @@ def verdict(levels,reference):
                 prescribed_start_comparison=anchors,roundoff_allowance_J=roundoff,
                 adjacent_spatial_2pct=asp,adjacent_t_2pct=at,
                 raw_upper_at_or_below_reference_on_both_levels=bool(max(raw)<=reference+roundoff),
-                feasible_path_reference_test_passed=bool(asp and at and sampled_star and all(q['passes'] for q in anchors)
-                    and max(raw)<=reference+roundoff),
+                feasible_path_reference_test_passed=raw_pass,
+                no_rise_above_own_F90_on_both_finite_levels=own_pass,
+                zero_rise_supported_on_both_finite_levels=raw_pass and own_pass,
                 scope='Absolute time-derivative bound applies to each finite positive-weight quadrature sum. '
                       'Two spatial levels give numerical convergence evidence. The spatial sampling does not '
                       'certify continuum embedding, self-contact exclusion, or existence of a stationary branch.')
