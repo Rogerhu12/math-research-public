@@ -125,7 +125,8 @@ def exact_axes(g,x,cells=16):
         tmin=min(ts,key=lambda t:sum(np.polynomial.polynomial.polyval(t,k)**2 for k in c))
         result[name]=dict(component_power_midpoints=c.tolist(),identically_zero_vector_part=zeroN,
             certified_common_zero_intervals=zeros,unresolved_zero_intervals=uncertain,
-            certified_S_lower_at_this_axis=float(Q(minlow,dy.S)),
+            certified_S_lower_dyadic_numerator=str(minlow),certified_S_lower_dyadic_bits=1200,
+            certified_S_lower_at_this_axis=(max(0.,float(np.nextafter(float(Q(minlow,dy.S)),-np.inf))) if minlow else 0.),
             minimum_stationary_time=tmin,stationary_S_float=sum(np.polynomial.polynomial.polyval(tmin,k)**2 for k in c))
     return result
 
