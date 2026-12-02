@@ -43,9 +43,25 @@ def barriers(extrema):
             pair=[low,v]
         if v["U_J"]<low["U_J"]:
             low=v
-    return dict(highest_U_J=peak["U_J"],highest_C_mm=peak["C_mm"],
+    out=dict(highest_U_J=peak["U_J"],highest_C_mm=peak["C_mm"],
                 barrier_over_start_J=max(0.,peak["U_J"]-full["U_J"]),
                 largest_uphill_J=rise,uphill_from_C_mm=pair[0]["C_mm"],uphill_to_C_mm=pair[1]["C_mm"])
+    if all("kind" in v and "Um_J" in v and "Ub_J" in v for v in ordered):
+        # Only adjacent interior extrema bound a local radial escape barrier.
+        # An imposed C=0 endpoint may lie uphill without being its saddle.
+        adjacent=[]
+        for minimum,saddle in zip(ordered,ordered[1:]):
+            if minimum["kind"]!="minimum" or saddle["kind"]!="maximum":
+                continue
+            d={k:saddle[k]-minimum[k] for k in ("U_J","Um_J","Ub_J")}
+            adjacent.append(dict(minimum_C_mm=minimum["C_mm"],saddle_C_mm=saddle["C_mm"],
+                minimum_state_sha256=minimum["state"]["sha256"],saddle_state_sha256=saddle["state"]["sha256"],
+                delta_U_J=d["U_J"],delta_Um_J=d["Um_J"],delta_Ub_J=d["Ub_J"],
+                split_closure_error_J=abs(d["U_J"]-d["Um_J"]-d["Ub_J"]),
+                subtraction_scale_J=16*np.finfo(float).eps*(abs(saddle["U_J"])+abs(minimum["U_J"])),
+                scope="adjacent stationary points on this explored smooth section in decreasing C"))
+        out["adjacent_radial_escape_pairs"]=adjacent
+    return out
 
 
 def rel(a,b,zero):
@@ -67,7 +83,21 @@ def stage_diff(a,b,gate):
     if max(a["barriers"]["largest_uphill_J"],b["barriers"]["largest_uphill_J"])>1e-10:
         for k in ("uphill_from_C_mm","uphill_to_C_mm"):
             errors[k]=rel(a["barriers"][k],b["barriers"][k],1e-8)
-    return dict(pass_gate=max(errors.values(),default=0.)<=gate,relative_changes=errors,relative_gate=gate)
+    out=dict(pass_gate=max(errors.values(),default=0.)<=gate,relative_changes=errors,relative_gate=gate)
+    pairs_a=a["barriers"].get("adjacent_radial_escape_pairs")
+    pairs_b=b["barriers"].get("adjacent_radial_escape_pairs")
+    if pairs_a is not None and pairs_b is not None:
+        checks=[]
+        for u,v in zip(pairs_a,pairs_b):
+            limit=max(u["subtraction_scale_J"],v["subtraction_scale_J"])
+            change={k:(abs(u[k]-v[k])/abs(v[k]) if abs(v[k])>limit else None)
+                    for k in ("delta_U_J","delta_Um_J","delta_Ub_J")}
+            checks.append(dict(relative_changes=change,
+                min_max_split_pass=all(z is not None and z<=gate for z in change.values())
+                    and v["delta_U_J"]>limit and max(u["split_closure_error_J"],v["split_closure_error_J"])<=limit))
+        out["adjacent_pair_split_comparison"]=dict(counts=[len(pairs_a),len(pairs_b)],pairs=checks,
+                pass_gate=bool(checks) and len(pairs_a)==len(pairs_b) and all(x["min_max_split_pass"] for x in checks))
+    return out
 
 
 def solve(args,cfg):
@@ -114,7 +144,8 @@ def solve(args,cfg):
         x,r=at(c)
         return dict(C_mm=float(c),U_J=r["U_J"],force_N=r["force_N"],kind=label,
                     k_N_per_mm=r["k_N_per_mm"],section_inertia=r["section_inertia"],
-                    projected_residual=r["projected_residual"])
+                    projected_residual=r["projected_residual"],
+                    **{k:r[k] for k in ("Um_J","Ub_J") if k in r})
     stages=[]
     try:
         ends=[event(0.,"zero_amplitude"),event(c0,"full_amplitude")]
