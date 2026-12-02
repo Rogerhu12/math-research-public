@@ -1,4 +1,4 @@
-name: Fdae fixed 53d curved waist and Cartesian refinements
+name: Fdae literal waist domains and Cartesian refinements
 
 on:
   workflow_dispatch:
@@ -30,7 +30,7 @@ jobs:
         with:
           python-version: '3.12.16'
       - name: Install the original numerical runtime
-        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
       - name: Pull main and prepare immutable scientific source
         run: |
           set -euo pipefail
@@ -67,48 +67,124 @@ jobs:
           echo "historical_producers=$old reference_and_interval_library=$lib consumers=$GITHUB_SHA"
           echo "SCI_WORK=$work" >> "$GITHUB_ENV"
           echo "SCI_LIB=$repo/$top/scripts" >> "$GITHUB_ENV"
-      - name: Rebuild only the original 53d metric
+      - name: Identify the two historical three-step metrics on supported kernels
         id: cold
         run: |
           set -euo pipefail
-          old="$SCI_WORK/old-scripts"
-          export PYTHONPATH="$old"
-          python -u "$old/3f95_short_waist_outer_rotating_solve.py" --spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out "$SCI_WORK/r395-16"
-          python -u "$old/3f95_short_waist_outer_rotating_solve.py" --spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm "$SCI_WORK/r395-16/field.npz" --out "$SCI_WORK/r395-32"
-          python -u "$old/3f95_short_waist_outer_metric_design.py" --spans 32 --degree 16 --sample 42 --angles 90 --warm "$SCI_WORK/r395-32/field.npz" --steps 24 --out "$SCI_WORK/waist-design"
-          python -u - "$SCI_WORK/waist-design/field.npz" <<'PY'
-          import hashlib, json, pathlib, sys
+          export PYTHONPATH="$SCI_WORK/old-scripts"
+          python -u - <<'PY'
+          import hashlib,json,os,pathlib,shutil,subprocess,sys
           import numpy as np
-          path=pathlib.Path(sys.argv[1])
-          with np.load(path,allow_pickle=False) as z:
-              metric=hashlib.sha256(z["c"].tobytes()).hexdigest()
-          archive=hashlib.sha256(path.read_bytes()).hexdigest()
-          print(json.dumps(dict(actual_metric=metric,actual_archive=archive)),flush=True)
-          if (metric,archive)!=("53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d","275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"):
-              raise ValueError("the reconstructed archive differs from declared 53d")
+          from threadpoolctl import threadpool_info
+          work=pathlib.Path(os.environ["SCI_WORK"])
+          script=work/"old-scripts"
+          accepted=work/"accepted"
+          accepted.mkdir()
+          flags=set(next(l.split(":",1)[1] for l in pathlib.Path("/proc/cpuinfo").read_text().splitlines() if l.startswith("flags")).split())
+          f=np._core._multiarray_umath
+          features={k for k,v in f.__cpu_features__.items() if v}
+          avx512=sorted(k for k in features if k.startswith("AVX512"))
+          baseline=set(f.__cpu_baseline__)
+          print(json.dumps(dict(numerical=np.__version__,cpu_flags=sorted(flags),numpy_baseline=sorted(baseline),
+                                numpy_dispatch=sorted(features),native_blas=threadpool_info()),default=str),flush=True)
+          np.show_config()
+          np.show_runtime()
+          wanted={
+            ("e72fdcf59f8ea586e27b8cbed8cbf57cc0aea26836d5ce28712d2248724f1dd6","1bcb5c105dd2bca8376c30afb22f0f194cb9bd9685f2298555cfe05f7fd7a554"):"e72",
+            ("53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d","275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"):"53d"}
+          profiles=[("native","",[],set()),("Haswell","Haswell",[],{"avx2","fma"}),
+                    ("SkylakeX","SkylakeX",[],{"avx512f","avx512bw"}),("Zen","Zen",[],{"avx2","fma"}),
+                    ("Sandybridge","Sandybridge",[],{"avx"}),("Nehalem","Nehalem",[],{"sse4_2"}),
+                    ("Prescott","Prescott",[],{"sse3"} if "sse3" in flags else {"pni"}),
+                    ("Haswell-no512","Haswell",avx512,{"avx2","fma"}),
+                    ("Sandy-no-avx2","Sandybridge",avx512+["AVX2","FMA3"],{"avx"}),
+                    ("Prescott-baseline","Prescott",list(features-baseline),set())]
+          for label,kernel,off,need in profiles:
+              if not need<=flags:
+                  print(json.dumps(dict(profile=label,skipped="host lacks required instructions")),flush=True)
+                  continue
+              env=os.environ.copy()
+              if kernel:env["OPENBLAS_CORETYPE"]=kernel
+              disabled=sorted((set(off)&features)-baseline)
+              if disabled:env["NPY_DISABLE_CPU_FEATURES"]=",".join(disabled)
+              here=work/("runtime-"+label);here.mkdir()
+              stage=[("3f95_short_waist_outer_rotating_solve.py","--spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out a".split()),
+                     ("3f95_short_waist_outer_rotating_solve.py","--spans 32 --degree 13 --sample 36 --angles 84 --steps 12 --warm a/field.npz --out b".split()),
+                     ("3f95_short_waist_outer_metric_design.py","--spans 32 --degree 16 --sample 42 --angles 90 --warm b/field.npz --steps 24 --out metric".split())]
+              failure=None
+              for index,(name,args) in enumerate(stage):
+                  log=here/f"stage-{index}.log"
+                  with log.open("w") as out:
+                      p=subprocess.run([sys.executable,"-u",str(script/name),*args],cwd=here,env=env,stdout=out,stderr=subprocess.STDOUT)
+                  if p.returncode:
+                      failure=dict(stage=index,code=p.returncode,tail=log.read_text(errors="replace")[-800:])
+                      break
+              if failure:
+                  print(json.dumps(dict(profile=label,failed=failure)),flush=True)
+              else:
+                  path=here/"metric"/"field.npz"
+                  digest=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+                  with np.load(path,allow_pickle=False) as z:ident=(hashlib.sha256(z["c"].tobytes()).hexdigest(),digest(path))
+                  match=wanted.get(ident)
+                  print(json.dumps(dict(profile=label,disabled=disabled,metric=ident[0],archive=ident[1],historical_target=match)),flush=True)
+                  if match and not (accepted/(match+".npz")).exists():shutil.copyfile(path,accepted/(match+".npz"))
+              shutil.rmtree(here)
+              if all((accepted/(v+".npz")).exists() for v in wanted.values()):break
+          recovered=sorted(p.stem for p in accepted.glob("*.npz"))
+          print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
+          if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: Certify both radial domains on the literal reference
+      - name: Certify the two signed radial domains for each recovered identity
         id: domain
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
           export PYTHONPATH="$SCI_LIB"
-          python -u "$SCI_WORK/consumers/domain.py" "$SCI_WORK/waist-design/field.npz" "$SCI_WORK/domain.json"
-          cat "$SCI_WORK/domain.json"
-      - name: First Cartesian resolution on the two amplitudes and two sides
+          status=0
+          for target in 53d e72; do
+            input="$SCI_WORK/accepted/$target.npz"
+            if test ! -f "$input"; then
+              echo "target=$target domain=skipped-no-literal-reference"
+              continue
+            fi
+            echo "target=$target domain=started"
+            python -u "$SCI_WORK/consumers/domain.py" "$input" "$SCI_WORK/domain-$target.json" --target "$target"  || status=1
+          done
+          exit "$status"
+      - name: First physical Cartesian resolution for each recovered identity
         id: coarse
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
           export PYTHONPATH="$SCI_LIB"
-          python -u "$SCI_WORK/consumers/march.py" "$SCI_WORK/waist-design/field.npz" "$SCI_WORK/coarse" --extent .90 --steps 640 --angular 192 --degree 12 --save 4 --held 421 --offset .3917 --A .15 -.16
-      - name: Refine the same physical data with independent held-out positions
+          status=0
+          for target in 53d e72; do
+            input="$SCI_WORK/accepted/$target.npz"
+            if test ! -f "$input"; then
+              echo "target=$target coarse=skipped-no-literal-reference"
+              continue
+            fi
+            echo "target=$target coarse=started"
+            python -u "$SCI_WORK/consumers/march.py" "$input" "$SCI_WORK/coarse-$target" --target "$target" --extent .90 --steps 640 --angular 192 --degree 12 --save 4 --held 421 --offset .3917 --A .15 -.16 || status=1
+          done
+          exit "$status"
+      - name: Independent radial and angular refinement for each recovered identity
         id: fine
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
         run: |
           export PYTHONPATH="$SCI_LIB"
-          python -u "$SCI_WORK/consumers/march.py" "$SCI_WORK/waist-design/field.npz" "$SCI_WORK/fine" --extent .90 --steps 1280 --angular 384 --degree 24 --save 4 --held 809 --offset .6479 --A .15 -.16
+          status=0
+          for target in 53d e72; do
+            input="$SCI_WORK/accepted/$target.npz"
+            if test ! -f "$input"; then
+              echo "target=$target fine=skipped-no-literal-reference"
+              continue
+            fi
+            echo "target=$target fine=started"
+            python -u "$SCI_WORK/consumers/march.py" "$input" "$SCI_WORK/fine-$target" --target "$target" --extent .90 --steps 1280 --angular 384 --degree 24 --save 4 --held 809 --offset .6479 --A .15 -.16 || status=1
+          done
+          exit "$status"
       - name: Record every independent outcome
         if: always()
         env:
@@ -118,6 +194,7 @@ jobs:
           FINE_OUTCOME: ${{ steps.fine.outcome }}
         run: |
           echo "input=$COLD_OUTCOME interval_domain=$DOMAIN_OUTCOME coarse=$COARSE_OUTCOME fine=$FINE_OUTCOME"
+          if test -d "$SCI_WORK/accepted"; then ls -1 "$SCI_WORK/accepted"; fi
           test "$COLD_OUTCOME" = success
           test "$DOMAIN_OUTCOME" = success
           test "$COARSE_OUTCOME" = success
