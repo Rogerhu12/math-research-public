@@ -55,6 +55,33 @@ FAMILY_SCOPE = "The two published cycles use matched physical inputs and native 
 Q2_SCOPE = "Each quadrature starts from the original L1 outward 90-degree loaded state, re-equilibrates the held state, then frees the polar hand. Both solutions translate away from the waist spheres and carry zero force on both pads. The computed six neutral modes represent the detached rigid pose."
 
 
+FAMILY_CASES = [
+    (FAMILY_FILE, ORIGINAL, FAMILY, FAMILY_ARCHIVE),
+    ('contact_family5_h060_fixed_free_4f20805d',
+     {
+         "run_id": "46921753317",
+         "case": "contact-h060-fixed-free-L1",
+         "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+         "receipt_sha256": "9f5c8c7fc4d5b66e2488a811bee6af444a0b982e6422b38ac636c2dc4dbf18e4",
+         "artifact": {
+             "id": 15627858159,
+             "advertised_zip_sha256": "70348308a9b5c5d74a4d16bb073f3ae476a55475383fb7ad1c674cdda885b625",
+             "bytes": 204809
+         }
+     },
+     {
+         "run_id": "46935118573",
+         "case": "contact-h060-fixed-free-family5-probe",
+         "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+         "receipt_sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712"
+     },
+     {
+         "artifact_id": 15659181387,
+         "advertised_zip_sha256": "f4bbafdb395d17e6565e891ad4706d0692bcbcce15481eee643c4d4350744490"
+     })
+]
+
+
 def run_path(base, spec):
     return base/'results'/'runs'/spec['run_id']/('extension-1-'+spec['case'])/'run.json'
 
@@ -67,10 +94,10 @@ def released(row):
             'pad_force_N':[r['outward_center_force_N'] for r in row['fingers']]}
 
 
-def family_tables(base, coarse, original):
-    fine, _, m = source(base,FAMILY)
-    run = checked(run_path(base,FAMILY),FAMILY['receipt_sha256'])
-    prior = checked(run_path(base,ORIGINAL),ORIGINAL['receipt_sha256'])
+def family_tables(base, coarse, original, original_spec, family_spec, family_archive):
+    fine, _, m = source(base,family_spec)
+    run = checked(run_path(base,family_spec),family_spec['receipt_sha256'])
+    prior = checked(run_path(base,original_spec),original_spec['receipt_sha256'])
     if run['source_fields_sha256'] != prior['source_fields_sha256']:
         raise ValueError('Geometric field inputs changed')
     if any('readback' in k for r in [run,prior] for k in r['outputs']):
@@ -105,8 +132,8 @@ def family_tables(base, coarse, original):
                 for r in coarse['releases'] for i,hand in [key(r)]]
     hashes = [g['model_source_sha256'] for g in (coarse,fine)]
     revisions = {k:[h.get(k) for h in hashes] for k in set(hashes[0])|set(hashes[1]) if hashes[0].get(k)!=hashes[1].get(k)}
-    parent5 = {**FAMILY,'run_receipt':m['receipt'],'cycle_sha256':m['cycle_sha256'],
-               'states_npz_sha256':m['states_npz_sha256'],'inputs_sha256':run['source_fields_sha256'],**FAMILY_ARCHIVE}
+    parent5 = {**family_spec,'run_receipt':m['receipt'],'cycle_sha256':m['cycle_sha256'],
+               'states_npz_sha256':m['states_npz_sha256'],'inputs_sha256':run['source_fields_sha256'],**family_archive}
     doc = dict(schema='q151-common-phase-enrichment-v1',source_family15=original,source_family5=parent5,
                native_grid=[p[k] for k in ('nr','nt','K','M')],contact_grid=[p['contact_radial'],p['contact_angular']],
                angular_step_deg=p['step'],raw_family_steps_deg=[old.get('family_step_deg',15),p['family_step_deg']],
@@ -120,7 +147,7 @@ def family_tables(base, coarse, original):
                releases=releases,accepted_full_hand_cycle=False)
     rows = []
     for i,(u,v) in enumerate(zip(a,b)):
-        row = dict(run5=FAMILY['run_id'],case5=FAMILY['case'],cycle15_sha256=original['cycle_sha256'],
+        row = dict(run5=family_spec['run_id'],case5=family_spec['case'],cycle15_sha256=original['cycle_sha256'],
                    cycle5_sha256=m['cycle_sha256'],index=i,sweep=u['direction'],theta_deg=u['theta_deg'])
         for k in ('membrane_J','bending_J','total_potential_J','drive_torque_Nm','projected_C_mm','projected_S_mm',
                   'projected_amplitude_ratio','surface_abs','fitted_alpha_mod180_deg','plus_center_force_N','minus_center_force_N'):
@@ -205,10 +232,14 @@ def main():
     parser.add_argument('--out',type=Path,required=True)
     parser.add_argument('--verify-directory',type=Path)
     p=parser.parse_args()
-    coarse,_,original = source(p.base,ORIGINAL)
     p.out.mkdir(parents=True,exist_ok=True)
-    for name,make in [(FAMILY_FILE,family_tables),(Q2_FILE,stagger_tables)]:
-        doc,rows = make(p.base,coarse,original)
+    tables = []
+    for name,prior,current,archive in FAMILY_CASES:
+        coarse,_,original = source(p.base,prior)
+        tables.append((name,*family_tables(p.base,coarse,original,prior,current,archive)))
+        if prior == ORIGINAL:
+            tables.append((Q2_FILE,*stagger_tables(p.base,coarse,original)))
+    for name,doc,rows in tables:
         path=p.out/(name+'.csv')
         emit_csv(path,rows)
         doc['csv'] = dict(file=path.name,rows=len(rows),sha256=digest(path))
