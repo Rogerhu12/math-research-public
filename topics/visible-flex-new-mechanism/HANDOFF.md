@@ -4,8 +4,8 @@
 
 ## 授权、规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 11:56:58 UTC / f48f0416deabcc0293e8c5327208563ee78b7d9d**。
-私库最近实际终端 pull 为 **2026-12-02 11:56:58 UTC / 1ff7783c3b30fe1310cb575388f6af7fd81eafeb**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 12:08:58 UTC / 635b54fabd9ed36cd5d2478553682288dbe3f4ad**。
+私库最近实际终端 pull 为 **2026-12-02 12:08:54 UTC / 0245c2cf4816c0f50cb4cc25518f5cce569b06b3**；QUEUE保持本会话进行中。
 
 已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。每条结论推一次；数学工作不因执行故障中止。两次云上下文重置均已远程恢复。
 
