@@ -16,7 +16,10 @@ function calculate(raw,geo,control,modes,options={}){
    const v=edge(change(raw,[[m,physicalUnit]],hex));
    variations.push({label:family+"-"+m,inner_height:[0],inner_radial:[0],outer_height:v.height.map((z,j)=>z-right.height[j]),outer_radial:v.radial.map((z,j)=>z-right.radial[j])});
  }
- const actual=dirichlet(raw,geo,center,right,{nr,nt,maxOuter,variations});
+ const solveOptions={nr,nt,maxOuter,variations};
+ if(options.observeVariation)solveOptions.observeVariation=options.observeVariation;
+ if(options.collectBoundaryData)options.collectBoundaryData(variations,right);
+ const actual=dirichlet(raw,geo,center,right,solveOptions);
  function columns(items){
   const rows=[],res=[];
   for(const name of ["inner","outer"])for(let j=0;j<nt/2;j++){

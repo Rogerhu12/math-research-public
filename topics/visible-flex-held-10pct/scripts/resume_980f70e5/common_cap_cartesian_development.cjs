@@ -68,4 +68,4 @@ if(require.main===module){
  if(id!==c.complete_cartesian_words_sha256||![288,576].includes(+n)||![256,512].includes(+t)||![2048,4096,8192].includes(+q))throw Error("Unidentified curve or grid");
  const data=calculate(curve,read(g),c,+n,+t,+q);Object.assign(data,{canonical_curve:id,source:sha(__filename),component_source:sha(require.resolve("./common_cap_cartesian_cauchy.cjs")),controls:sha(p)});f.writeFileSync(o,JSON.stringify(data)+"\n");
 }
-module.exports={evaluateDevelopment,polynomialTrace,fourierTrace,radialData,calculate};
+module.exports={evaluateDevelopment,polynomialTrace,fourierTrace,radialData,capTerms,calculate};
