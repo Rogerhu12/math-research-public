@@ -424,6 +424,7 @@ def geometry(paths, selected, precision, head):
         raise ArithmeticError('Corrected weight bytes differ from the addressed cap rule')
     frame=Frame(paths,core);tau=Q(Old['tau']);S=Gibbs(sites,q,tau,head)
     D=Decision(frame,S,row,dy(ss['profile_bias']))
+    D.Dlower=protected_diameter_lower(paths['cloud'],row)
     with np.load(paths['shoulder-seed'],allow_pickle=False) as z:
         s=z['s'];u=z['u'];k=z['kmax']
     ids=np.argsort(-k,kind='stable')
@@ -475,11 +476,6 @@ def validate_cover(n, rows):
 
 
 def validate_state(D,probes,state):
-    graft_read=json.loads(Path(paths['graft-return']).read_text())
-    physical_row=next(q for q in graft_read['exact_true_ribbon_replacement']
-                      if Q(q['shoulder_width'])==D.w and Q(q['protected_true_width'])==D.inner
-                      and q['genuine_C2_closed_torus_exactly_contains_marked_ribbon'])
-    D.Dlower=protected_diameter_lower(paths['cloud'],physical_row)
     n=8*D.f.n
     for rec in state['passed']:
         if not isinstance(rec,list) or len(rec)!=3 or not isinstance(rec[2],list) or len(rec[2])!=2 or min(map(Q,rec[2]))<0:
