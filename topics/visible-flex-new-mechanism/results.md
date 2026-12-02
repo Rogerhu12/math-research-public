@@ -326,3 +326,5 @@
 - [新有界负转角帽首次真实三阶与条件五阶](notes/2026-12-02-actual-bounded-negative-turn-first-cubic-and-conditional-fifth.md)：46984655394冻结唯一物理主弧后三容差/40–64角点，一阶真极误差一致；I3≈519809.61445、实际三阶Robin≈−44879.47357稳定未闭。全物理后态和真球盘均保存；I5≈2.4765e9仅条件值，未把数值0当有向精确根。已有D<2.38/reach≥.25初态解析证仍独立。
 
 - [两固定真实缝对所有插值肩的共同厚度限制](results/the-two-fixed-real-seams-constrain-every-interpolating-shoulder.md)：任意保点和切面的肩受两个方向Federer商约束，同s商有闭式；严格10U<Dlower可排全部这类插值而非某cutoff。7d38/605aba/d931首真实读取只提名全部有序pair和Kjet极值，独立Dlower已用真cloud有理两端插值；未把浮点法向当严格几何。
+
+- [保留完整近stadium腰和两真极盘的一次静态Gauss问题](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md)，[首完整非Fourier实际源](scripts/r938_one_static_near_stadium_cap_with_exact_Codazzi_and_true_disk.py)：所有Codazzi由真实积分/全π逆构造，κ、β、窄宽β差和α/κ不截断；两紧支transfer列可完全撤销整球盘的原强制角层，肩上Gauss仍待解。397982/cd13/6ec9首次真实拟合与冻结后独立XYZ/曲率/法弦检查已发；旧c890受限空间未运行，新G的D/reach不借比较壳。
