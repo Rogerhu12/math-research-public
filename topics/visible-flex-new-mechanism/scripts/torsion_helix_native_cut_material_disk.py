@@ -266,9 +266,28 @@ def exact_uv(uv,f):
          minimum_absolute_double_area_fraction=str(Q(small,1<<(2*power))))
 
 
+def separated_dyadic_triangles(first,second):
+    # Confirm a separating axis for every red-flagged floating SAT pair.
+    # Every stored world coordinate is interpreted as its exact binary value.
+    flat=[float(x).as_integer_ratio() for x in np.vstack((first,second)).ravel()]
+    den=max(b.bit_length()-1 for _,b in flat)
+    raw=[a<<(den-(b.bit_length()-1)) for a,b in flat]
+    pp=[tuple(raw[i:i+3]) for i in range(0,18,3)];p=pp[:3];q=pp[3:]
+    def sub(a,b):return tuple(x-y for x,y in zip(a,b))
+    def cross(a,b):return (a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0])
+    def scalar(a,b):return sum(x*y for x,y in zip(a,b))
+    A=[sub(p[(i+1)%3],p[i]) for i in range(3)];B=[sub(q[(i+1)%3],q[i]) for i in range(3)]
+    n=cross(A[0],A[1]);m=cross(B[0],B[1])
+    axes=[n,m]+[cross(a,b) for a in A for b in B]+[cross(n,a) for a in A]+[cross(m,b) for b in B]
+    for v in axes:
+        x=[scalar(v,a) for a in p];y=[scalar(v,a) for a in q]
+        if max(x)<min(y) or max(y)<min(x):return True
+    return False
+
+
 def contacts(p,f):
     t=p[f];c=t.mean(axis=1);r=np.linalg.norm(t-c[:,None],axis=2).max(axis=1);tree=cKDTree(c)
-    ar=np.roll(t,-1,axis=1)-t;norm=np.cross(ar[:,0],ar[:,1]);count=0;examples=[];tested=0
+    ar=np.roll(t,-1,axis=1)-t;norm=np.cross(ar[:,0],ar[:,1]);count=0;exact_clear=0;examples=[];tested=0
     for start in range(0,len(f),80):
         count0=min(80,len(f)-start);near=tree.query_ball_point(c[start:start+count0],r[start:start+count0]+r.max()+1.e-12)
         pairs=[(start+i,j) for i,a in enumerate(near) for j in a if j>start+i]
@@ -288,8 +307,11 @@ def contacts(p,f):
             keep&=test(np.cross(norm[i],ar[i,u]))&test(np.cross(norm[j],ar[j,u]))
             for v in range(3):keep&=test(np.cross(ar[i,u],ar[j,v]))
         count+=int(keep.sum())
-        examples+=np.column_stack((i[keep],j[keep])).tolist()[:max(0,6-len(examples))]
-    return dict(disjoint_index_triangle_contact_candidates=count,after_box_pairs=tested,examples=examples)
+        for a,b in zip(i[keep],j[keep]):
+            if separated_dyadic_triangles(t[a],t[b]):exact_clear+=1
+            elif len(examples)<6:examples.append([int(a),int(b)])
+    return dict(floating_disjoint_index_candidates=count,proven_separated_dyadic_candidates=exact_clear,
+                disjoint_index_triangle_contact_candidates=count-exact_clear,after_box_pairs=tested,examples=examples)
 
 
 def main():
@@ -326,7 +348,10 @@ def main():
         au,_,_=audit(p,f);au['connected_vertex_links']=links_ok(p,f)
         if au['components']!=1 or au['euler']!=0 or au['boundary_loops'] or not au['connected_vertex_links']:
             raise ArithmeticError('The corrected finite native complex is not a connected closed torus')
-        save('native_cartesian_torus',dict(archive_sha256=sha(path),topology=au,native=stat,physical_intersections=contacts(p,f)))
+        physical=contacts(p,f)
+        save('native_cartesian_torus',dict(archive_sha256=sha(path),topology=au,native=stat,physical_intersections=physical))
+        if physical['disjoint_index_triangle_contact_candidates']:
+            raise ArithmeticError('Physical native skin has disjoint-index triangle candidates after exact dyadic axis checks; no cut or material chart was attempted')
         status='annulus_contour';pp,ff,b0,b1,lab,cut,src_edges,src_fraction=cut_core(p,f,marks)
         audit_a,edges,_=audit(pp,ff);audit_a['connected_vertex_links']=links_ok(pp,ff)
         if audit_a['components']!=1 or audit_a['euler']!=0 or audit_a['boundary_loops']!=2 or not audit_a['connected_vertex_links']:
