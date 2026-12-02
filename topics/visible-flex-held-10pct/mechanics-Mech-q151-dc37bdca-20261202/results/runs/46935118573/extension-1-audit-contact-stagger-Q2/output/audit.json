@@ -1,0 +1,65 @@
+{
+  "mode": "stagger-compliant",
+  "driver_sha256": "7d8417120fb18bdf23f49587e645bb5e7946513c571d94cc59f4c873324c985e",
+  "status": "completed",
+  "steps": [
+    {
+      "script": "contact_stagger_4f20805d.py",
+      "sha256": "6c30af244a00e81d8195c3cb21a9609968d95485b415db804eabcaf8bc8d5cbd",
+      "argv": [
+        "--cycle",
+        "/tmp/q151-audit-sm00lfmo/original/cycle.json",
+        "--states",
+        "/tmp/q151-audit-sm00lfmo/original/states.npz",
+        "--angles",
+        "90",
+        "--contact-radial",
+        "48",
+        "--contact-angular",
+        "1536",
+        "--cache",
+        "/home/runner/work/_temp/q151-cache",
+        "--grid-dir",
+        "/home/runner/work/_temp/q151-grid",
+        "--out",
+        "/home/runner/work/_temp/q151-output/release-stagger-Q2.json"
+      ],
+      "status": "completed",
+      "returncode": 0
+    }
+  ],
+  "original_run": "46921753317",
+  "original_case": "contact-h060-compliant-free-L1",
+  "original_source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+  "original_receipt_file": "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+  "original_receipt_sha256": "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef",
+  "artifact_id": 15629495708,
+  "archive_sha256": "16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+  "original_output_sha256": {
+    "cycle.json": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+    "states.npz": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f"
+  },
+  "checks": {
+    "scope": "same saved loaded state, doubled contact quadrature with two grid phases",
+    "numerical_pair": [
+      {
+        "source_index": 9,
+        "theta_deg": 90.0,
+        "offset_half_minus_zero": {
+          "total_potential_J": 3.6146349135935297e-14,
+          "surface_abs": 2.9270900362656214e-09,
+          "projected_amplitude_ratio": 7.491312237206671e-09,
+          "fitted_family_rms_mm": 1.6578249706617545e-07
+        },
+        "transverse_classes": [
+          "resolved_positive",
+          "resolved_positive"
+        ],
+        "max_pad_force_difference_N": 0.0,
+        "both_relaxed_stationary": true
+      }
+    ],
+    "source_states_sha256": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+    "outcome_acceptance": "Inspect stationary endpoints and separate adjacent shell-space checks."
+  }
+}
