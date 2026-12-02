@@ -82,5 +82,5 @@ function signedComparisons(w,raw,geo,rows,negativeStart,positiveStart=".00000005
  if(-b.area[1]<Math.max(f.area[1],g.area[1])+4*tol)throw Error("Slopes do not enclose both relative means");
  return {turns,forward:values,smoothed_area_tolerance:tol};
 }
-module.exports={verify,estimate,signedComparisons};
+module.exports={verify,estimate,signedComparisons,general};
 if(require.main===module){const fs=require("node:fs"),[w,r,g,c,o]=process.argv.slice(2),read=x=>JSON.parse(fs.readFileSync(x));const result=verify(read(w),fs.readFileSync(r),fs.readFileSync(g),read(c));fs.writeFileSync(o,JSON.stringify(result)+"\n");}

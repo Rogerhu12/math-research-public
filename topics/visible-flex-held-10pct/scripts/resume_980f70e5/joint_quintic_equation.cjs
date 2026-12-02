@@ -98,7 +98,7 @@ function verify(w,raw,geo){
  return {canonical:w.canonical,control:w.control,factor,orders:m,jet:hash(words(j.flat(2))),continuous_rows:hash(words(rows.flat())),maximum_EF:Math.max(...rows.map(v=>v[1])),minimum_B:Math.min(...rows.map(v=>v[2])),
   peak_cells:[...rows].sort((a,b)=>b[1]-a[1]).slice(0,4),collocation:w.collocation};
 }
-module.exports={refine,verify};
+module.exports={refine,verify,collocationTrial};
 if(require.main===module){
  const [action,base,geometry,W,out,ms,its,ang]=process.argv.slice(2),read=(p,id)=>{const b=fs.readFileSync(p);if(id&&hash(b)!==id)throw Error("Input SHA "+p);return JSON.parse(b);};
  const w=read(W),raw=read(base,common.ids.raw),geo=read(geometry,common.ids.geo);
