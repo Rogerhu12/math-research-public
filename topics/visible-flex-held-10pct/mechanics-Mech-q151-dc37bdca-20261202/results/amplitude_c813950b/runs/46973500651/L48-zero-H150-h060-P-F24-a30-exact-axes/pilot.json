@@ -79,8 +79,8 @@
   },
   "scope": "single conditioned zero-harmonic field, continued from the archived from-A shape",
   "domain_note": "positive cap radius starts at 1e-9 model units; no exact azimuth symmetry imposed",
-  "stage": "L48_single_point_original_span_stationary",
-  "elapsed_s": 1720.540901267,
+  "stage": "completed_G4_and_same_state_G6",
+  "elapsed_s": 1926.988709342,
   "peak_RSS_bytes": 3445440512,
   "offload": {
     "csr_sha256": "08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e",
@@ -374,5 +374,125 @@
       }
     }
   ],
-  "spatial_scope": "physical observations at one zero-amplitude field; polar trial spaces not exactly nested"
+  "spatial_scope": "physical observations at one zero-amplitude field; polar trial spaces not exactly nested",
+  "G6": {
+    "raw": {
+      "U_J": 0.04436617331444046,
+      "Um_J": 0.0016038853449903852,
+      "Ub_J": 0.042762287969450134,
+      "min_area_ratio": 0.9991816277732423,
+      "mid_min_pct": -0.07515521129601892,
+      "mid_max_pct": 0.08492385671236861,
+      "mid_peak_pct": 0.08492385671236861,
+      "mid_vm_MPa": 1.0948175795729103,
+      "outer_min_pct": -0.492336410467306,
+      "outer_max_pct": 0.4705889699396573,
+      "outer_peak_pct": 0.492336410467306,
+      "outer_vm_MPa": 10.15257863357332,
+      "inner_min_pct": -0.48638234906763744,
+      "inner_max_pct": 0.45469373943772445,
+      "inner_peak_pct": 0.48638234906763744,
+      "inner_vm_MPa": 8.61284680682991,
+      "B_registered_rms_mm": 0.03322658157153545,
+      "B_rms_roundoff_scale_mm": 1.8995891489119022e-07,
+      "B_unregistered_rms_mm": 0.03322658157154218,
+      "B_alignment_rotation_det": 0.9999999999999994,
+      "B_registration_area_A_mm2": 85842.52356074254,
+      "gauge_only_dual_residual": 7.2093114174199044,
+      "gauge_only_stationary_at_tolerance": false,
+      "gauge_only_stationarity_tolerance": 2e-06,
+      "control_kind": "fixed",
+      "control_alpha_deg": 30.0,
+      "control_C_mm": -9.357095236791937e-16,
+      "control_S_mm": 1.5109280534296558e-15,
+      "radial_force_N": -4.423502326725033,
+      "torque_Nmm": -1.4338308912346743e-14,
+      "face_peak_pct": 0.492336410467306,
+      "face_vm_MPa": 10.15257863357332,
+      "projected_gradient_dual_norm": 1.919890616673391e-06,
+      "dU_dqx_N": -8.84700465345009,
+      "dU_dqy_N": 1.4974254665825888e-14,
+      "native_gauss_order": 6,
+      "n_angle": 384,
+      "native_quadrature_identity": "30a7e235ce38f199c8142ccf8e1b7ed14712554d7434a3a3a8696524dbbc112b",
+      "native_peak_grid_identity": null,
+      "native_peak_search_performed": false,
+      "native_quadrature": {
+        "rule": {
+          "angular_rule": "cell_gauss",
+          "angular_cells": 64,
+          "angular_order": 6,
+          "radial_common_n": 48,
+          "peak_n_angle": 512,
+          "radial_order": 6,
+          "peak_angular_rule": "uniform"
+        },
+        "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "integration_sha256": "30a7e235ce38f199c8142ccf8e1b7ed14712554d7434a3a3a8696524dbbc112b",
+        "positive_axis_sha256": {
+          "u": "3c5656758ed632c633b8be3ed2f16b2950871d103ac1fe923a32721295704719",
+          "wu": "724d8a1076f5221bef108c541970579f5580dacd4a359a7c385aac83a5104a00",
+          "shoulder_q": "28502cb97864742de23034b5526e8778ae71d435f553fe2fe5ab3111aaef0e01",
+          "shoulder_wq": "ed2d308772d5c4a485edcac4c710f9d7e3411586231c4f065816617079a2f8c1",
+          "cap_q": "a3c03ec6afce7ac062f4555a2cca80b905c2fce5b871eb25d3a06f18c4914e86",
+          "cap_wq": "3294a985d254d283c002547cff2b74ffb4d377287149a6d362739e2e1f7b8e08"
+        },
+        "peak_rule_sha256": "81e103951a723010784bb66de0819784e2a768d4c447965109ebf8b7ff2ca958",
+        "peak_axis_sha256": {
+          "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+          "shoulder_q": "3fa80c160c33eb87ddd3ad3e26431575d0d9489db16e72b6df21ccf652bc76d4",
+          "cap_q": "a49b29a55fa827f71b0435022951e2c2f83ac7040aa16960c5df5baec6086c7e"
+        },
+        "positive_angles": 384,
+        "peak_angles": 512,
+        "radial_points": {
+          "cap": 498,
+          "shoulder": 5250
+        },
+        "cap_lower_radius_model": 1e-09,
+        "hash_encoding": "contiguous little-endian float64 axes"
+      },
+      "max_strain_scope": "positive quadrature points only; no separate extrema search",
+      "status": "completed_independent_readback",
+      "source_script_sha256": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956"
+    },
+    "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+    "changes": {
+      "U_J": {
+        "coarse": 0.044366173347393324,
+        "fine": 0.04436617331444046,
+        "absolute": 3.295286266080666e-11,
+        "relative": 7.427474627405164e-10
+      },
+      "Um_J": {
+        "coarse": 0.0016038853725708097,
+        "fine": 0.0016038853449903852,
+        "absolute": 2.7580424489387356e-11,
+        "relative": 1.7196007542267736e-08
+      },
+      "Ub_J": {
+        "coarse": 0.04276228797482249,
+        "fine": 0.042762287969450134,
+        "absolute": 5.372355338373325e-12,
+        "relative": 1.256330190332986e-10
+      },
+      "dU_dqx_N": {
+        "coarse": -8.847004676563987,
+        "fine": -8.84700465345009,
+        "absolute": 2.311389657450036e-08,
+        "relative": 2.6126239874290753e-09
+      }
+    },
+    "total_energy_change_within_1pct": true,
+    "native_G4_reference_on_G6_gradient": {
+      "dual": 1.9202761888653196e-06,
+      "KKT_relative_residual": 1.609433758325159e-12,
+      "natural_Hessian_sha256": "a8330b1849059d44bf0eb880a3dbe8fa790e632f1900f4ee5c8d212ad2210dae"
+    },
+    "native_G4_reference_dual_pass": true,
+    "observations_within_2pct": true,
+    "transverse_force_absolute_change_N": 1.4744160963701926e-14,
+    "compact_reference_dual_pass": true,
+    "scope": "positive G6 on unchanged G4 coefficients, measured in existing reference metrics; independent G6 Hessian and G6 equilibrium not computed"
+  }
 }

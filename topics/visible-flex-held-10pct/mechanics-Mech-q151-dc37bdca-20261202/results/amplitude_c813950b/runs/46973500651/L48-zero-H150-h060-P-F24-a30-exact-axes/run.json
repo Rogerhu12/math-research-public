@@ -3,15 +3,15 @@
   "source_commit": "f8d0125f9186440ea489885b6d94067229c2ff08",
   "label": "L48-zero-H150-h060-P-F24-a30-exact-axes",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:01:50.770402+00:00",
+  "at_utc": "2026-12-02T23:04:57.355585+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "correction.json": "08b89ec4bb42103cc3fa03347cf41f01d3917d098bd63e52b3b80c62eda57771",
     "derived_G6_software_check.json": "a58e9f5dfec601f189ca53716a33f1597d65bac92882b742a322f17b80208c25",
     "exact_axis_continuation.json": "963d3975f9a3d793424228da1fc0e58692a4d0c7cc802156ae4dd7182c0d81b5",
-    "pilot.json": "dc0d0f8acc0ebc3a5a410bec6926af6abc0da77a6b07818a4294e1784f502942",
-    "progress.json": "dc6898fbf742d613c776cbefa5fe892b2f580ca65b0bb0724d102abd25f131f5",
+    "pilot.json": "e7c5aa9259845f3efdca2f7c76b95c9d76d5c4bf2cab56b42cf82088899b716c",
+    "progress.json": "af2af57c0d8a20d207eb3cecf6a84e76c6568263027098f1af59517a0be4aa2e",
     "transfer.json": "eec54edfd85fb289d9962e71ba8b1fe0c4067d1277c1e3e1234057b05fa18c59"
   },
   "copied_small_files": [
