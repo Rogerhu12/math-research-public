@@ -1,0 +1,294 @@
+"""Collect fixed-amplitude and orientation-controlled free-shell receipts.
+
+Keep both continuations. The lowest sampled stable candidate at a target is
+an envelope of sampled solutions, not a proof of a global minimum or a
+continuous mechanical trajectory. All CSV values have units in their names.
+"""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+import math
+import shutil
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+FIELDS = ("U_J", "Um_J", "Ub_J", "mid_peak_pct", "face_peak_pct", "face_vm_MPa",
+          "outer_peak_pct", "inner_peak_pct", "outer_vm_MPa", "inner_vm_MPa")
+SOURCE = ("run_id", "source_commit", "script_sha256", "parameter_sha256", "input_sha256")
+BRANCHES = ("fixed", "forward", "reverse")
+
+
+def digest(path):
+    with Path(path).open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+def emit_csv(folder, name, rows):
+    if not rows:
+        return None
+    path = folder / (name + ".csv")
+    keys = list(dict.fromkeys(k for row in rows for k in row))
+    with path.open("w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=keys)
+        writer.writeheader()
+        for r in rows:
+            writer.writerow({k:json.dumps(v, separators=(",", ":"), sort_keys=True)
+                             if isinstance(v, (dict, list)) else v for k,v in r.items()})
+    if path.stat().st_size > 1_000_000:
+        compressed = path.with_suffix(".csv.gz")
+        with path.open("rb") as src, compressed.open("wb") as dst:
+            with gzip.GzipFile(fileobj=dst, mode="wb", mtime=0, filename="") as gz:
+                shutil.copyfileobj(src, gz)
+        path.unlink()
+        return compressed
+    return path
+
+
+def load_runs(files):
+    rows, receipts = [], {}
+    identities = set()
+    sources = json.loads((ROOT/"SOURCE_MANIFEST.json").read_text())["inputs"]
+    expected_sha = {Path(k).name: v["sha256"] for k,v in sources.items()
+                    if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
+    for p in sorted(files):
+        doc = json.loads(p.read_text())
+        src = {k:doc[k] for k in SOURCE}
+        actual_sha = {Path(k).name:v for k,v in src["input_sha256"].items()}
+        if any(actual_sha.get(k) != v for k,v in expected_sha.items()) or len(expected_sha) != 3:
+            raise ValueError(f"Geometry source mismatch in {p}")
+        original_scope = doc.get("support", "")
+        if "six" not in original_scope.lower() or "no pointwise" not in original_scope.lower():
+            raise ValueError(f"Unrecognized support in {p}: {original_scope!r}")
+        rid = f"{doc['run_id']}/{p.name}"
+        if rid in receipts:
+            raise ValueError(f"Duplicate receipt {rid}")
+        receipts[rid] = dict(src, file=p.name, sha256=digest(p), mesh=doc.get("mesh"),
+                             support=original_scope, status=doc.get("status"))
+        for rec in doc["records"]:
+            r = {k:doc[k] for k in ("size", "h_mm", "branch", "level", "level_order")}
+            r.update(rec)
+            r.update(receipt_id=rid, run_id=doc["run_id"],
+                     direction=doc.get("continuation_direction", ""), angle_step_deg=doc.get("angle_step_deg"))
+            if r["branch"] not in BRANCHES:
+                raise ValueError(f"Unknown branch in {rid}")
+            identity = (point(r), r["direction"], r["level_order"])
+            if identity in identities:
+                raise ValueError(f"Duplicate physical point {identity}; select the intended receipts")
+            identities.add(identity)
+            native = r.pop("native_readback", None) or {}
+            r["native_fields"] = [k for k in FIELDS if k in native]
+            for k in r["native_fields"]:
+                r.setdefault("solver_"+k, r[k])
+                r[k] = native[k]
+            for k in ("C_mm", "U_J", "Um_J", "Ub_J", "alpha_deg"):
+                if not math.isfinite(r[k]):
+                    raise ValueError(f"Nonfinite physical observation {k} at {identity}")
+            if "state" in r:
+                state = r.pop("state")
+                r.update(state_file=state["file"], state_sha256=state["sha256"])
+            rows.append(r)
+    if not rows:
+        raise ValueError("No relaxed solver records in the input receipts")
+    return rows, receipts
+
+
+def point(r):
+    fraction = round(r["fraction"], 10) if r["branch"]=="fixed" else None
+    return (r["size"], r["h_mm"], r["branch"], r["angle_step_deg"], round(r["alpha_deg"], 10), fraction)
+
+
+def stationary(r):
+    key = "projected_gradient_dual_norm" if r["branch"]=="fixed" else "orientation_dual_residual"
+    return (r.get("converged") is True and r.get(key, math.inf) <= 2e-5
+            and r.get("gauge_covariance_min_eig_mm2", -math.inf) > 0.)
+
+
+def stable(r):
+    field = "stable_fixed_C" if r["branch"]=="fixed" else "orientation_stable"
+    return stationary(r) and r.get(field) is True
+
+
+def floor_value(k, r, ref):
+    # Numerical floor flags an unresolved relative difference; never grants acceptance.
+    energy = ref * (r["h_mm"]/.6)**3
+    amp = abs(r["C0_mm"])
+    scale = {"U_J":energy, "Ub_J":energy, "Um_J":energy, "C_mm":amp,
+             "torque_Nmm":1000*energy, "dU_dC_N":1000*energy/amp}.get(k, 1.)
+    return 64 * sys.float_info.epsilon * scale
+
+
+def compare(rows, ref):
+    grouped, levels = defaultdict(dict), defaultdict(set)
+    for r in rows:
+        key = point(r) + (r["direction"],)
+        grouped[key][r["level_order"]] = r
+        levels[key[:4] + (r["direction"],)].add(r["level_order"])
+    gates = []
+    for key, group in grouped.items():
+        available = sorted(levels[key[:4] + (key[-1],)])
+        for order, r in group.items():
+            i = available.index(order)
+            prev = group.get(available[i-1]) if i else None
+            r["spatial_check"] = "no_adjacent_point"
+            if prev is None or order != available[i-1]+1:
+                continue
+            g = {k:r[k] for k in ("receipt_id", "branch", "direction", "level", "alpha_deg",
+                                  "fraction", "size", "h_mm", "angle_step_deg")}
+            g.update(previous_receipt_id=prev["receipt_id"], previous_level=prev["level"])
+            metrics = FIELDS + ("torque_Nmm", "dU_dC_N" if key[2]=="fixed" else "C_mm")
+            statuses = []
+            for m in metrics:
+                a,b = prev.get(m),r.get(m)
+                status = "missing"
+                if a is not None and b is not None and math.isfinite(a) and math.isfinite(b):
+                    g[m+"_abs_diff"] = abs(b-a)
+                    if abs(b) <= floor_value(m, r, ref):
+                        status = "near_zero"
+                    else:
+                        diff = abs(b-a)/abs(b)
+                        g[m+"_relative_diff"] = diff
+                        status = "pass" if diff <= (.01 if m in ("U_J","torque_Nmm") else .02) else "fail"
+                g[m+"_gate"] = status
+                statuses.append(status)
+            g["both_stationary"] = all(stationary(v) for v in (r,prev))
+            g["both_stable"] = all(stable(v) for v in (r,prev))
+            g["both_native_readback"] = all(set(FIELDS)<=set(v["native_fields"]) for v in (r,prev))
+            if not g["both_stationary"]:
+                status = "not_stationary"
+            elif not g["both_stable"]:
+                status = "stability_unresolved"
+            elif "fail" in statuses:
+                status = "above_tolerance"
+            elif not g["both_native_readback"] or any(s!="pass" for s in statuses):
+                status = "incomplete_or_near_zero"
+            else:
+                status = "observables_pass"
+            r["spatial_check"] = g["spatial_check"] = status
+            gates.append(g)
+    return gates
+
+
+def select_candidates(rows):
+    groups = defaultdict(list)
+    for r in rows:
+        r["selected_for_plot"] = r["branch"] != "fixed"
+        if r["branch"]=="fixed":
+            groups[(point(r),r["level_order"])].append(r)
+    for group in groups.values():
+        eligible = [r for r in group if stable(r)]
+        stationary_only = [r for r in group if stationary(r)]
+        selected = min(eligible or stationary_only or group, key=lambda r:r["U_J"])
+        selected["selected_for_plot"] = True
+        selected["selection"] = ("lowest_observed_stable" if eligible else
+                                 "stationary_only" if stationary_only else "unresolved_seed")
+        selected["candidate_count"] = len(group)
+
+
+def curve_summary(rows, ref):
+    groups = defaultdict(list)
+    for r in rows:
+        if r["branch"]=="fixed":
+            k = (r["size"],r["h_mm"],r["alpha_deg"],r["level_order"])
+            groups[k+(r["direction"],)].append(r)
+            if r["selected_for_plot"]:
+                groups[k+("sampled_envelope",)].append(r)
+    curves = []
+    for (size,h,alpha,order,direction), group in sorted(groups.items()):
+        ordered = sorted(group, key=lambda r:-r["fraction"])
+        first,last = ordered[0],ordered[-1]
+        peak = max(ordered, key=lambda r:r["U_J"])
+        full = abs(first["fraction"]-1.)<1e-9 and abs(last["fraction"])<1e-9
+        out = dict(size=size,h_mm=h,alpha_deg=alpha,level=first["level"],level_order=order,
+                   direction=direction,points=len(ordered),endpoints_present=full,
+                   all_stationary=all(stationary(r) for r in ordered),
+                   all_stable=all(stable(r) for r in ordered),
+                   all_spatial_checks_pass=all(r["spatial_check"]=="observables_pass" for r in ordered),
+                   sampled_max_membrane_pct=max(r["mid_peak_pct"] for r in ordered),
+                   sampled_max_surface_pct=max(r["face_peak_pct"] for r in ordered),
+                   receipt_ids=sorted({r["receipt_id"] for r in ordered}))
+        if full:
+            dU = peak["U_J"] - first["U_J"]
+            unit = ref*(h/.6)**3
+            increments = [b["U_J"]-a["U_J"] for a,b in zip(ordered,ordered[1:])]
+            out.update(sampled_climb_above_full_lobe_J=dU,sampled_peak_fraction=peak["fraction"],
+                       sampled_peak_C_mm=peak["C_mm"],sampled_peak_Um_J=peak["Um_J"],
+                       sampled_peak_Ub_J=peak["Ub_J"],full_lobe_Um_J=first["Um_J"],full_lobe_Ub_J=first["Ub_J"],
+                       zero_amplitude_U_J=last["U_J"],minimum_sampled_increment_J=min(increments),
+                       maximum_sampled_increment_J=max(increments),prescribed_bending_barrier_J=unit,
+                       sampled_barrier_ratio=dU/unit)
+        curves.append(out)
+    return curves
+
+
+def cycle_summary(rows):
+    groups = defaultdict(lambda:defaultdict(dict))
+    for r in rows:
+        if r["branch"]!="fixed":
+            k = (r["size"],r["h_mm"],r["level_order"],r["angle_step_deg"])
+            groups[k][r["branch"]][r["alpha_deg"]] = r
+    cycles = []
+    for (s,h,o,step), group in sorted(groups.items()):
+        f,b = group["forward"],group["reverse"]
+        aa = sorted(f.keys() & b.keys())
+        complete = bool(aa and f.keys()==b.keys() and aa[0]==0 and aa[-1]==180 and
+                        all(abs((v-u)-step)<=1e-9 for u,v in zip(aa,aa[1:])))
+        out = dict(size=s,h_mm=h,level_order=o,angle_step_deg=step,common_angles=len(aa),
+                   complete_loop=complete,forward_points=len(f),reverse_points=len(b))
+        if aa:
+            both = [x for a in aa for x in (f[a],b[a])]
+            out.update(receipt_ids=sorted({x["receipt_id"] for x in both}),
+                       all_stationary=all(stationary(x) for x in both),
+                       all_stable=all(stable(x) for x in both),
+                       all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both))
+            for key in ("C_mm","U_J","torque_Nmm"):
+                out["max_abs_forward_reverse_diff_"+key] = max(abs(f[a][key]-b[a][key]) for a in aa)
+            if complete:
+                diff = {a:f[a]["torque_Nmm"]-b[a]["torque_Nmm"] for a in aa}
+                out["sampled_loop_work_J"] = sum(.5*(diff[u]+diff[v])*math.radians(v-u)/1000
+                                                  for u,v in zip(aa,aa[1:]))
+        cycles.append(out)
+    return cycles
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--runs",type=Path,nargs="+",required=True)
+    p.add_argument("--out",type=Path,required=True)
+    a = p.parse_args()
+    reference = ROOT/"results/engineering_summary.json"
+    ref = json.loads(reference.read_text())["fine"]["models"]["q151"]["bending_max_J"]
+    rows, receipts = load_runs(a.runs)
+    gates = compare(rows, ref)
+    select_candidates(rows)
+    curves,cycles = curve_summary(rows,ref),cycle_summary(rows)
+    groups = {"amplitude_records":rows, "amplitude_adjacent":gates, "amplitude_curves":curves,
+              "amplitude_cycles":cycles}
+    a.out.mkdir(parents=True, exist_ok=True)
+    outputs = [emit_csv(a.out,name,values) for name,values in groups.items()]
+    sizes = [("H150",h) for h in (.1,.2,.4,.6,.8)]+[("D150",.6)]
+    wanted = {(s,h,alpha) for s,h in sizes for alpha in (0,30,45,60,90)}
+    envelopes = [c for c in curves if c["direction"]=="sampled_envelope" and c["endpoints_present"]]
+    done = {(c["size"],c["h_mm"],c["alpha_deg"]) for c in envelopes}
+    data = dict(run_sources=receipts,records=len(rows),collector_sha256=digest(__file__),
+                outputs_sha256={v.name:digest(v) for v in outputs if v},
+                reference_file="results/engineering_summary.json",reference_sha256=digest(reference),
+                prescribed_bending_barrier_H150_h06_J=ref,
+                gates={"U_and_torque":.01,"other_observables":.02,"dual_residual_sqrt_Nmm":2e-5,
+                       "near_zero":"64 machine eps times physical scale; unresolved, no automatic pass"},
+                evidence={"1_fixed_paths":{"required_size_h_angle":len(wanted),"endpoints_sampled":len(wanted & done),
+                          "missing":sorted(wanted-done),"near_zero_classification_requires":"directional derivatives and constrained inertia"},
+                          "2_critical_h":"Requires free-amplitude stability change and a refined thickness bracket; no extrapolation from fixed-shape factors.",
+                          "3_return_sweep":{"H150_thicknesses_with_complete_loop":sorted({c["h_mm"] for c in cycles if c["size"]=="H150" and c["complete_loop"]}),
+                          "limitation":"A loop-work estimate also requires angular refinement before physical interpretation."},
+                          "4_sampled_barrier_ratio":"Peak sampled climb above relaxed full-lobe endpoint divided by the prescribed-family bending barrier at the same thickness.",
+                          "5_support":"Report sections 3 and 4.1 distinguish prescribed hand-held drive and hard-clamped patches."},
+                scope="Both seed continuations remain in the tables. Their lower sampled stable envelope does not certify a global minimum, a continuous branch, a continuum energy barrier, a critical h, or hysteresis.")
+    (a.out/"amplitude_summary.json").write_text(json.dumps(data,indent=2,allow_nan=False)+"\n")
+
+
+if __name__=="__main__":
+    main()
