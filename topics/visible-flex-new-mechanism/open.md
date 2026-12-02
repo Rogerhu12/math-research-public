@@ -56,3 +56,13 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 [两端整圈矩](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)是精确线性消元/条件式重建；[弱腰窗](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)同时严格排除旧三参直柱ring替换，独立极钟和相位。旧4721ed不启动，改真正缓曲率尾部并先全窗核。实际slow phase并无半弦排除，但不能当存在证。
 
 连续两端极场46881291903无frozen行，只读存档错误/已存参数再修，不能当新O5；全K大载荷直接接38阶完整系数，不重小负载。实际费用/范围见[新note](notes/2026-12-02-actual-unlocked-seam-and-slow-pole-phase.md)。
+
+## 2026-12-02：同g兼容平台、全skin薄颈与新真输入
+
+[实际返回](notes/2026-12-02-actual-larger-cayley-and-complete-skin.md)记录全费用/hash：62/.036三Gram约1.825e−9并有稳定第五作用投影，.24误差.01558及曲率半径.0364；不再同g盲增阶。联合一个共同X及全部时间三次四元数六个闭合系数，第一层设计后固定g做22/30/40加密；全球Hodge定理已证明，但真实全时间误差/宏幅/厚度还待。
+
+完整有限skin rank4细网reach/D=.0835485而材下读/D=.3027541，rank6未同时满足；直接接rank4真最差胞，以旧凸包内可行D2中心修复，全部原有限jet和D不变，每次重核全胞/拓扑。[内中心及全法速度](results/R938-admissible-interior-skin-centers-and-the-full-surface-normal-velocity.md)已证；连续带、相对C²光滑化和真实同g流仍须完成，不把有限中心几何过关当完成。
+
+新[105长帽参考](results/R938-a-thick-longer-reference-passing-every-positive-waist-window.md)已证初reach≥.235/D<2.35及整类正腰窗口必要条件通过。最终h=.135、q=A(21r⁵−35r⁶+15r⁷)，此前280只是未运行提案。新全Gauss/整圈位姿实际求解用真实slow .125，不固定传播帧冒XYZ导数；独立径导、全三Gram/曲率/缝及三网十时均保留。Poisson钟和自由极区为并行真实新输入，首模不当全族。
+
+只读档401已定位并用curl恢复，科学0；原35.88s两端场只读取错误再修，不重跑。所有未完成量词仍按前文。
