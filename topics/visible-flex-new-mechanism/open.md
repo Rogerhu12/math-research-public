@@ -94,3 +94,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 真两领消元后仍缺实际外域
 
 [完整DtN与全尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)可免反复离散真内领。必须在实际闭面构造真±w接口和实际s标签；容量/两常数/完整bulk平移度量都还要满足。有限迹的有向尾不控制未知外域几何和椭圆离散误差。
+
+
+## 整网到真解析载体的度数门
+
+[全域投影与绕数定理](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)第一次实际输入b6e92/1e54/2bb5已发。每面定量法管与整数degree1都过才给旧PL空间嵌入和真Σ参数图；未决frontier保全。真实两接口可从Qτ法线逆映，不借近core旧cut；外域物理度量、全g和接后reach继续独立核。
