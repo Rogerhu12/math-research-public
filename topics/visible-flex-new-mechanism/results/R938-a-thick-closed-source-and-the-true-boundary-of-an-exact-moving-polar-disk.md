@@ -100,3 +100,48 @@ $$
 \delta_E\ge(.24+c)-D/2>.24+1.188-1.145=.283.
 $$
 Thus these conditional bounds are $\delta_{\rm mat}/D>.3136$ and $\delta_E/D>.12358$ for the **new** initial diameter, while a maintained normal tube $.235$ would exceed $.1D<.229$. They do not assert that the required whole cap matching or its all-time normal tube has been constructed.
+
+
+## A larger exact polar input range, down to eta=.36
+
+The preceding disk formula and normal-tube argument extend to the fixed interval $.36\le\eta\le1$, without changing the source metric, the material disk, or its true boundary labels. This is a new choice of input for the unsolved matching problem; it is not a claim that the larger disk motions already match the outer waist.
+
+Set $W(v)=\sqrt{1-\eta^2\sin^2v}$. On $|v|\le d=.55$, $W\ge\cos d>0$. The same direct differentiation gives $Y_\eta^*e=dv^2+\cos^2v\,d\varphi^2$ and full rank throughout the nonsingular longitude chart. The true disk has $|\varphi|\le d$; hence its spatial azimuth has total span
+$$
+2d/\eta\le1.1/.36<\pi .
+$$
+Height is strictly increasing in $v$, and the positive revolution radius with this single-valued azimuth gives an embedding. All derivatives depend smoothly on the fixed parameter interval.
+
+The two principal curvature magnitudes obey
+$$
+\frac{W}{\eta\cos v}\le\frac1{.36\cos(.55)}<3.27,\qquad
+.36\cos(.55)\le\frac{\eta\cos v}{W}\le1 .
+$$
+Thus both are positive, the lower bound is greater than $.30$, and no focal point occurs at signed distance $|a|<R=.235$.
+
+For global injectivity of the actual signed normal map, its meridian radius and height are
+$$
+P(v,a)=\eta\cos v+aW(v),\qquad
+Z(v,a)=\int_0^v W(x)\,dx+a\eta\sin v .
+$$
+They satisfy
+$$
+P>.36\cos(.55)-.235>.071,\qquad
+Z_v=W+a\eta\cos v
+ =W\left(1+a\frac{\eta\cos v}{W}\right)>0.
+$$
+At a fixed attainable height,
+$$
+\left.\frac{\partial P}{\partial a}\right|_Z
+ =W-\frac{P_v\,\eta\sin v}{Z_v}
+ =W+\frac{\eta^2\sin^2v}{W}=\frac1W>0.
+$$
+First extend over the full strip $|v|\le d$ with the same longitude interval. At height $Z_0$, the admissible signed offsets are the interval cut out by
+$|Z_0|\le \int_0^dW(x)\,dx+a\eta\sin d$, intersected with $(-R,R)$.
+Consequently two offsets attaining the same height can be compared through all intermediate offsets, and strict increase of $P$ makes them unequal unless the offsets are identical.
+At a common offset, strict increase of $Z$ then fixes $v$; the azimuth interval of width less than $\pi$ fixes $\varphi$.
+The signed normal map is globally injective and nonsingular on this strip, and remains so after restriction to the true material disk.
+
+The boundary normal second form still has magnitude at least $.30\sin^2d>0$ on its angular tangent; hence the position/velocity matching implication for the two-jets is unchanged. The center has curvature pair $(\eta,1/\eta)$, so any $\eta\ne1$ gives a patch not congruent to the initial unit-sphere patch.
+
+This is an injective signed normal tube of an isolated patch with boundary. It is not a nearest-point reach statement for an unconstructed closed complement. The uniform closed reach, full three-component metric matching, and all-time connection to the prescribed macroscopic waist remain to be proved or computed.
