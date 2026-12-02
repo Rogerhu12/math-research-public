@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "scope": "native_cap_rule_parameters",
+  "near_pole_edges": [
+    1e-9,
+    1.7782794100389228e-9,
+    3.1622776601683795e-9,
+    5.623413251903491e-9,
+    1e-8,
+    1.7782794100389228e-8,
+    3.162277660168379e-8,
+    5.6234132519034905e-8,
+    1e-7,
+    1.7782794100389227e-7,
+    3.162277660168379e-7,
+    5.62341325190349e-7,
+    0.000001,
+    0.000001778279410038923,
+    0.000003162277660168379,
+    0.000005623413251903491,
+    0.00001
+  ],
+  "common_cap_roots": [
+    0.09212808391097084,
+    0.18416910793828156,
+    0.27614071117078504
+  ],
+  "archived_metadata": {
+    "rule": {
+      "angular_rule": "cell_gauss",
+      "angular_cells": 64,
+      "angular_order": 4,
+      "radial_common_n": 48,
+      "peak_n_angle": 512,
+      "radial_order": 4,
+      "peak_angular_rule": "uniform"
+    },
+    "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+    "positive_axis_sha256": {
+      "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+      "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+      "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+      "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+      "cap_q": "d5749e944e28b01342f93a943fa869bbbf079f4a2e5573a9b6e46de45a7ac5cb",
+      "cap_wq": "0851228ba198998bca2709b1259089c06e4861cf487c1d67ae888fbd5b6aea71"
+    },
+    "peak_rule_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+    "peak_axis_sha256": {
+      "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+      "cap_q": "f1e97f62bd2b382939d438be51fc6f8dc9b22313e3540c14bc4bdecf71e4fb17"
+    },
+    "positive_angles": 256,
+    "peak_angles": 512,
+    "radial_points": {
+      "shoulder": 3500,
+      "cap": 332
+    },
+    "cap_lower_radius_model": 1e-9,
+    "hash_encoding": "contiguous little-endian float64 axes"
+  },
+  "provenance": "Reconstruction verified against the other worker's actual three stored cap arrays and all nine axis hashes. The complete signed grids remain checksummed independently.",
+  "reference_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "reference_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "changed_pole_index_zero_based": 13,
+  "changed_pole_ulps": 1,
+  "original_value": 0.0000017782794100389227,
+  "target_value": 0.000001778279410038923,
+  "source_cap_axis_count": [
+    332,
+    332,
+    486
+  ],
+  "source_cap_axis_sha256": [
+    "d5749e944e28b01342f93a943fa869bbbf079f4a2e5573a9b6e46de45a7ac5cb",
+    "0851228ba198998bca2709b1259089c06e4861cf487c1d67ae888fbd5b6aea71",
+    "f1e97f62bd2b382939d438be51fc6f8dc9b22313e3540c14bc4bdecf71e4fb17"
+  ],
+  "reference_cap_axis_sha256": [
+    "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+    "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88",
+    "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+  ],
+  "full_axis_hashes_pass": true,
+  "decimal_roundtrip_pass": true,
+  "new_equilibrium_solves": 0,
+  "source_fields_read": 0,
+  "reference_parameter_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "worker_receipt_sha256": "204181c8c1a5305ea8c8274a9bb6393094b096c05e0d604a7b8dfa5b9e526101"
+}
