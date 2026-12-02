@@ -1,6 +1,6 @@
 'use strict';
 // R241. All derivatives in the six transport equations hold physical azimuth fixed.
-function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub}) {
+function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub, meanShift=0}) {
     const rays = u.length;
     const states = new Float64Array(6*rays);
     const initial = chartBasis(0,u);
@@ -11,7 +11,7 @@ function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub}) {
             M+=sin[k]*y[0][k];
             N+=cos[k+1]*y[0][K+k+1];
         }
-        states[6*j]=-1/rho[j]-N;
+        states[6*j]=-1/rho[j]-(N+meanShift);
         states[6*j+1]=M;
     }
     function coefficients(i,t,out) {
@@ -29,6 +29,7 @@ function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub}) {
                 Ml+=sin[k]*dz[k]; Nl+=cos[k+1]*dz[K+k+1];
             }
             Mu/=J; Nu/=J; Ml-=vel*Mu; Nl-=vel*Nu;
+            N+=meanShift;
             const L=(M*M-r*rpp)/N;
             const f=Ml-(2*M*Mu-L*Nu)/N+rp*M/r, k=Nl-Mu-r*rp*L-rp*N/r;
             out[4*a]=L; out[4*a+1]=M/r; out[4*a+2]=f; out[4*a+3]=k/r;
