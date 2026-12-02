@@ -44,15 +44,17 @@ jobs:
           source=root/'scripts/torsion_binormal_closed_orbit_scan.py'
           data=source.read_bytes()
           blob=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob==cfg['source_git_blob'],(blob,cfg['source_git_blob'])
           sys.path.insert(0,str(root/'scripts'))
           import torsion_binormal_closed_orbit_scan as scan
           sys.argv=[str(source)]+cfg['argv']
           output=io.StringIO()
           start=time.perf_counter_ns()
-          with contextlib.redirect_stdout(output):
-              scan.main()
-          cost=time.perf_counter_ns()-start
+          try:
+              with contextlib.redirect_stdout(output):
+                  scan.main()
+          finally:
+              cost=time.perf_counter_ns()-start
+              print('TORSION_ACTUAL_SCIENCE_NS '+str(cost),flush=True)
           result=json.loads(output.getvalue())
           result.update(exclusive_science_ns=cost,source_sha256=hashlib.sha256(data).hexdigest(),
                         source_git_blob=blob,source_commit=os.environ['GITHUB_SHA'],

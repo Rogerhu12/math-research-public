@@ -1,5 +1,4 @@
 {
-  "source_git_blob": "5235109050a3679fad28770d138114adbad9bc9a",
   "source_branch_commit": "0997a34d6d635bf27946b0e04d9b0bf6942c776d",
   "argv": [
     "--power",
@@ -7,5 +6,7 @@
     "--jobs",
     "4"
   ],
-  "scope": "Actual analytic closed constant-torsion orbit scan. Normal ball values are finite samples; transverse closure and an all-time closed fixed-metric surface are not supplied."
+  "scope": "Actual analytic closed constant-torsion orbit scan. Normal ball values are finite samples; transverse closure and an all-time closed fixed-metric surface are not supplied.",
+  "predecessor_source_git_blob": "5235109050a3679fad28770d138114adbad9bc9a",
+  "output_fix": "Convert the count of numpy boolean comparisons to a native int; retain all science. First run 46848651102 failed only while serializing after science; its exclusive cost was not emitted and is unknown."
 }

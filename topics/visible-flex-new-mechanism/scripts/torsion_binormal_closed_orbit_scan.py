@@ -225,7 +225,7 @@ def main():
     checksum = hashlib.sha256(json.dumps(refined, sort_keys=True, separators=(',', ':')).encode()).hexdigest()
     print(json.dumps(dict(parameters=vars(opts), requested_points=len(tuples), branches=len(params),
                           coarse_returned=len(rows), actual_refined=len(refined),
-                          simultaneous_floating=sum(r['score'] >= 1 for r in refined),
+                          simultaneous_floating=int(sum(r['score'] >= 1 for r in refined)),
                           refined_sha256=checksum, reference=refrows, best=refined[:opts.top]),
                      allow_nan=False, sort_keys=True))
 

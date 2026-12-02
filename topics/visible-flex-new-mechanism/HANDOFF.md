@@ -23,7 +23,7 @@
 - H101 run46770703324：graph 八叶均未覆盖，不能从两端第五 work 异号推出中间零点。新 even 10..28 与 odd15/17/19/21/23 共15普通逆实返 proved=True，原各自官方包保留。H120 run46770714322 六有限环谱残差仍约 .63–.70，没有同侧第五 work 括区；不重新运行同样失败输入。
 - Cubic run46771388285/job143085511175 已自然返回：官15553381800/23703B/SHA25618e1616ddeb32d32efe65687ecf358ae0cf8242cb49741ed1bf7e3dcd8563d04，新315556119034ns。真1/54，新 qe9d96f57…，η1.017497843、κ工作1.765903900/球1.806102733；两端原严格幅扣新扰动仍保，全 g/全厚仍未成。接这个真实后态，不重跑原1步。
 
-- [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。常挠率闭轨道脚本 torsion_binormal_closed_orbit_scan.py 已提交，8192三参输入及真实弧长/有宽正常球样本公开运行；待返。非零Codazzi通量排除直接球极封口，继续横向周期闭合。
+- [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。常挠率闭轨道脚本 torsion_binormal_closed_orbit_scan.py 已提交，8192三参输入及真实弧长/有宽正常球样本首run46848651102已计算但输出np.int64序列化失败，独占费未输出、未知；修整数输出与finally计时后立即续跑，未把失败当无解。非零Codazzi通量排除直接球极封口，继续横向周期闭合。
 
 - [R938 真正方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)已证：从原F0出发的整条闭面路径，严格原dA、belt metric、原双幅、全时reach≥.235；终轴高<.888、真实反向横向行程≥.265，保长轴端。原J/完整极距及全g仍未匹配；继续补真实测地线场。
 
