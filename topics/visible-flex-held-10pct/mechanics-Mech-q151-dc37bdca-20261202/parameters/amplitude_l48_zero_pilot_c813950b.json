@@ -1,0 +1,48 @@
+{
+  "session": "Mech-q151-c813950b-20261202",
+  "purpose": "One field at C=0 on H150 0.6 mm; approximate nonnested transfer followed by independent L48 native equilibration.",
+  "size": "H150",
+  "h_mm": 0.6,
+  "alpha_deg": 30,
+  "tolerance": 0.000002,
+  "source": {
+    "run": "46932471762",
+    "commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+    "level": "P-F24-L24x32",
+    "direction": "from_A",
+    "receipt": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+    "receipt_sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+    "artifact_id": 15647780086,
+    "artifact_zip_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+    "state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+    "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+  },
+  "destination": {
+    "name": "P-F24-L48x64-S16",
+    "n_meridian": 48,
+    "n_angular": 64,
+    "quad": 4,
+    "source_stride": 16,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "control_n_angle": 1024,
+    "gauge_n_angle": 1024,
+    "coefficients": 9070
+  },
+  "quadrature": {
+    "angular_rule": "cell_gauss",
+    "angular_cells": 64,
+    "angular_order": 4,
+    "radial_common_n": 48,
+    "peak_n_angle": 512
+  },
+  "primary_soft_minutes": 290,
+  "max_chunks": 4,
+  "steps_per_chunk": 4,
+  "optional_check": {
+    "enabled": true,
+    "minimum_remaining_minutes": 75,
+    "minimum_peak_remaining_minutes": 45
+  },
+  "scope": "The single native field can inform physical-observation changes at zero amplitude. A conditional equilibrium is not a full path, fold, or certification of a nested spatial sequence."
+}
