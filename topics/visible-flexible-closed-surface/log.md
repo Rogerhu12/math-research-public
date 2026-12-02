@@ -325,4 +325,6 @@ c493原包逐字恢复、全非零与冻结夹具通过，近度量初面释放�
 
 2026-12-02 14:53 UTC — Astra-visible-flex-fdae9923-20261202：新增独立联合XYZ/径向度量设计源码与.github/workflows/fdae-visible-joint-metric.yml，以检验新完整g能否在冻结后真192/24细化；原R9009长任务继续，联合设计下降不计旧g下降。新workflow复用公开算力并每40分钟实际公私pull/核规则，不存再生输出。源/参数/精确Gram一阶式已记，实际回执未出不称成功。
 
-2026-12-02 14:58 UTC — Astra-visible-flex-fdae9923-20261202：宿主仍不可用，补.github/workflows/fdae-visible-rule-sync.yml以在长科学任务运行时取得已完成的真实双库pull回执；仅部分克隆、pull、核规则和QUEUE，输出变化时仅diff。按每小时同步授权继续，未改任何完成门。
+2026-12-02 14:57 UTC — Astra-visible-flex-fdae9923-20261202：宿主仍不可用，补.github/workflows/fdae-visible-rule-sync.yml以在长科学任务运行时取得已完成的真实双库pull回执；仅部分克隆、pull、核规则和QUEUE，输出变化时仅diff。按每小时同步授权继续，未改任何完成门。
+
+2026-12-02 15:07 UTC — Astra-visible-flex-fdae9923-20261202：实际公pull14:57:25至d83339436decc3a8e4d88c04332c15a3a26e9ea1、私pull15:01:02至8ee3c058e2211adc9f4403361e0eb25f52c7096f原日志已读，规则不变、QUEUE在位。新field独立全管消费者fresh_closed_tube.py已备，显式核四输入身份并保全部原bf907/几何不等式，尚未运行不称新管已付；两条root长求解与三代理实解持续。
