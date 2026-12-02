@@ -2,13 +2,19 @@
 
 ## 新增结论
 
+- [R226](results/R226-two-signed-angular-refinements-extend-the-exact-keep-collar-to-1007-over-4000.md)：原c434准确空间领用448/768两个真实signed Fourier参考、全部原C₃乘子/连续双残差，分别严格推进至.25350/.25175；768全域νz>.79347248。原连续方程解由局部Taylor与特征构造，参考之间全域差另给，不混有限场与准确解。
+
+- [R233](results/R233-actual-equator-entire-first-accelerating-turn.md)：原c434非线性赤道整个真实首加速弧的精确未投影等距C²嵌入、全角Galerkin收敛；|ℓ|≤.03174364424489925、K<3.185197、正支撑>.667595。其余肩与帽的闭合仍另付。
+
+- [R232](results/R232-changed-rim-exact-inward-collar-through-0280.md)：改后9ce5自身精确全角空间领由.295推进至.280，与同raw R224解析外锥准确共二jet；末解析带>.00355053、K<.491，覆盖旧帽峰。剩余.018→.280内帽和r_c内肩须真实匹配。
+
 - [R231](results/R231-a-signed-Fourier-multiplier-for-the-original-normalized-keep-angle.md)：通过实际舍入前像盒恢复原c434输入，构造179个非负偶模signed C₃，使原材料角乘子在.075 Wiener带的完整差<2.68925560e−20；供原双残差精化，未借raw100解或扩张径向范围。
 
 - [R230](results/R230-a-variable-anisotropic-core-below-the-fixed-inner-disk-tolerance.md)：真λ∈[.8,.95]全范围保一个g*及全部真实微观结构，完整cuff至.018误差<9.244e−12，深/宏主曲率<3.218/.867、投影单射；四个有理参数盒已实际验证，给剩余联解一个已付的宽内端自由度。
 
 - [R229](results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md)：同一原宏度量上四个准确有理非旋转Cartesian层，在固定r₀至.018全环连续三次严格实降至3.306553e−16；接回全部真深窗/真cuff与四标记后完整内盘≤5.003e−12。源与所有常数公开，.018外端需真实接外帽。
 
-- [R228](results/R228-unclamped-thirteen-cell-core-on-the-original-fixed-polar-domain.md)：同g*真实非轴核跨全部13旧过渡窗及6接合窗，完整真cuff至第19节点≤7.885057e−11，严格小于旧同域真点≥1.978530e−10；全帽锥仍由R225外域控制，两原源码待宿主恢复补推。
+- [R228](results/R228-unclamped-thirteen-cell-core-on-the-original-fixed-polar-domain.md)：同g*真实非轴核跨全部13旧过渡窗及6接合窗，完整真cuff至第19节点≤7.885057e−11，严格小于旧同域真点≥1.978530e−10；全帽锥仍由R225外域控制，两原源码已按原SHA于10130be1补推。
 
 - [R227](results/R227-a-fixed-rotational-open-core-cannot-extend-the-normalized-keep-collar.md)：证明C²正K区域的空间唯一延拓，原真实有号系数排除R221实际分支与R209额外旋转开核共存；该约束并非固定g*或真平cuff的要求，已转向释放后的全域联解。
 
