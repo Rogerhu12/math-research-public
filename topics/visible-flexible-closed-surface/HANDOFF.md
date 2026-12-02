@@ -1,10 +1,10 @@
 # 交接：两条新固定完整度量继续实际求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`a24d03d02ccf8b69d8252bd9ba31f71d5cbdf913`，2026-12-02T11:37:27.560586+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`2d395be01607180a9c147d0ec634bfd9610cef4d`，2026-12-02T11:37:44.764692+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。旧状态和每个明确数值/范围完整保存在[本次压缩前快照](notes/2026-12-02-2f975-handoff-before-new-rim-adoption.md)、其中的两次继承快照、各结果与open；不重报已有结论。
 
-<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。3a5348自身两条v=1/40完整纬圈及全时间II负定，各精确质量1；真实三变量新定位Gram409.906221ppm、曲率2.708581441，均带回继步，不把旧留点峰2.6932冒作全界。
+<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。e6e2自身世界三扇映射后的静内壁、四标记与两准确肩在r=.36976的各法管不等式全付；显式算自身DΦ/D²Φ及实际二阶喷流，未借旧静域曲率。活动曲壁全管另付。
 
 ## 并行接续 fdae9923
 

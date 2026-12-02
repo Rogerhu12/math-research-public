@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**sector-static-shoulders：** e6e2自身世界三扇映射后的静内壁、四标记与两准确肩在r=.36976的各法管不等式全付；显式算自身DΦ/D²Φ及实际二阶喷流，未借旧静域曲率。活动曲壁全管另付。 [详证](notes/2026-12-02-2f975-closure-three-sector-static-and-shoulders.md)
+
 **3a-circles-peaks：** 3a5348自身两条v=1/40完整纬圈及全时间II负定，各精确质量1；真实三变量新定位Gram409.906221ppm、曲率2.708581441，均带回继步，不把旧留点峰2.6932冒作全界。 [详证](notes/2026-12-02-2f975-fixed-3a5348-two-complete-circles-and-shifted-peaks.md)
 
 **3a-own-geometry：** 3a5348自身全时闭嵌入、材料比>.05007218107与δE>0已付；旧b878失败点自身K<2.62803201、弦积<9.62539922，解除该点排除。另一真实点Gram>409.604051ppm，仍明确未过1ppm。 [详证](notes/2026-12-02-2f975-fixed-3a5348-own-geometry-and-old-contact.md)
