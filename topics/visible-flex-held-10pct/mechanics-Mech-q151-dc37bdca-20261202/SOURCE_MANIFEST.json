@@ -419,9 +419,10 @@
       "detailed_session_manifest": {
         "path": "results/amplitude_c813950b/SOURCE_MANIFEST_c813950b.json",
         "initial_commit": "59cd2237758a1abe656c65e2764c5c4532b4550e",
-        "git_blob": "1e7137b06301c1acbab739d23771a06344fa23a2",
-        "updated_utc": "2026-12-02T22:03:28Z",
-        "contents": "Complete session control, every run/source, actual numerical gates, failed attempts, software receipts, source transfers and artifact hashes."
+        "git_blob": "7a8343a99000d75fb4a07f8382ff658ba9119015",
+        "updated_utc": "2026-12-02T22:15:21Z",
+        "contents": "Complete session control, every run/source, actual numerical gates, failed attempts, software receipts, source transfers and artifact hashes.",
+        "latest_commit": "b58c61c74b422b3ccbdb7d24450de44a8063241a"
       },
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_latest_actual_pull": "d77ca93a80529a21db8cb850d4a5e5e1d9deb883",
@@ -434,7 +435,7 @@
         "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
         "actual_local_pull": false
       },
-      "executor_status": "Local exec probe 2026-12-02 21:47:03 UTC failed. Public cloud jobs continue actual pull/rebase and rule checks. Same-time public/private root README API reads were unchanged; not local pulls.",
+      "executor_status": "Local /bin/sh pwd probe after 2026-12-02 22:12:57 UTC returned no usable execution environment. Cloud jobs and authorized bounded UTF-8 GitHub publication continue; API read is not an actual local pull.",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -477,14 +478,20 @@
         "compact_run": 46957811584,
         "failed_native_replay": 46967981171,
         "repaired_native_run": 46973166624,
-        "status": "repair in progress; existing compact success reused"
+        "status": "Original native field readback complete/success at 46973166624; all nine axes match, scalar reproduced exactly. No new equilibrium.",
+        "native_receipt_sha256": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24"
       },
-      "latest_report_update": "b02cdf8bbf2ef80787fc1f5ad45eece013868ec8",
+      "latest_report_update": "595684cba47a6fba1880ae963e4cd69419dc055c",
       "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
       "report_detail_archive": {
         "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
         "commit": "4a9c633bfd58867add4dde6bbf69a459f9977fce",
-        "scope": "Prior own section 11.7 values preserved, relative links adjusted; main REPORT 96495 bytes."
+        "scope": "Prior own section 11.7 values preserved, relative links adjusted. Main REPORT with two actual new figures was 98,746 UTF-8 bytes at commit 595684cba47a6fba1880ae963e4cd69419dc055c."
+      },
+      "curve_figures": {
+        "publication_commit": "d78e9f9cf7a23b3180fb5353e67c09315b9cbce8",
+        "manifest": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_manifest.json",
+        "status": "Two actual PNGs, three CSVs and provenance published; spatial and full-cycle gates remain unresolved."
       }
     },
     {
