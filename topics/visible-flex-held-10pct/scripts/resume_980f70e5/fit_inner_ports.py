@@ -52,7 +52,9 @@ def main():
     p.add_argument("--modes",type=int,default=12)
     p.add_argument("--rounds",type=int,default=24)
     p.add_argument("--ridge",type=float,default=5e-11)
-    p.add_argument("--tied",action="store_true")
+    selection=p.add_mutually_exclusive_group()
+    selection.add_argument("--tied",action="store_true")
+    selection.add_argument("--core-modes",nargs="+",help="Independent even support modes (space- or comma-separated), or all stored modes")
     a=p.parse_args()
     rec=json.loads(a.grid.with_suffix(".json").read_bytes())
     assert rec["arrays"]==sha(a.grid) and rec["tensor"]==sha(a.shoulder)
@@ -68,7 +70,7 @@ def main():
     with np.load(a.shoulder) as raw:
         original=raw["knots"].copy()
         assert a.end in original
-        ports=InnerPorts(raw,a.end,th,k,a.tied)
+        ports=InnerPorts(raw,a.end,th,k,a.tied,core_modes=a.core_modes)
         pairs=[(c,2*i+(c!=2)) for c in (0,1,2) for i in range(a.modes+1)]
         comp,freq=np.array(pairs).T
         assert all(j in raw["odd"] for j in freq[comp!=2])
@@ -110,12 +112,11 @@ def main():
         gb[-1]=1-mu*(minus+plus).sum()
         HH[-1,-1]=W[0].sum()+W[1].sum()
         band=np.zeros((6*m,nv))
-        jp=[]
+        JP=np.empty((n,nr,3,pcount))
         for i in range(pcount):
             vs,ts=ports.first_jet(z,i);ss=(vs-ga[:,:,None]*ts)/h[:,:,None];tt=ts/r[:,:,None]
             dot=lambda x,y:np.einsum("trc,trc->tr",x,y)
-            jp.append(np.stack((2*dot(vx,ss),dot(vx,tt)+dot(tx,ss),2*dot(tx,tt)),-1))
-        JP=np.stack(jp,-1)
+            JP[...,i]=np.stack((2*dot(vx,ss),dot(vx,tt)+dot(tx,ss),2*dot(tx,tt)),-1)
         for j in range(nr):
             active=np.flatnonzero((B[j]!=0)|(D[j]!=0))
             ix=(active[:,None]*m+np.arange(m)).ravel()
@@ -165,12 +166,12 @@ def main():
         out=a.out.with_suffix(".npz")
         with out.with_suffix(".partial").open("wb") as f:
             np.savez_compressed(f,coeff=bq,knots=knots,components=comp,frequencies=freq,
-                ports=bz,port_labels=ports.labels,tied=np.array(a.tied),end=a.end,
+                ports=bz,port_labels=ports.labels,core_modes=ports.core_modes,tied=np.array(a.tied),end=a.end,
                 shoulder=rec["tensor"],grid=rec["arrays"],best=best)
         out.with_suffix(".partial").replace(out)
     a.out.write_text(json.dumps(dict(source=sha(Path(__file__)),port_source=sha(Path(__file__).with_name("inner_port_basis.py")),
         shape=rec["tensor"],grid=rec["arrays"],initial=float(initial.max()),best=best,
-        control=sha(out),radial_samples=nr,quarters=len(th),ports=ports.labels,history=records),indent=2)+"\n")
+        control=sha(out),radial_samples=nr,quarters=len(th),ports=ports.labels,core_modes=ports.core_modes,history=records),indent=2)+"\n")
 
 if __name__=="__main__":
     main()
