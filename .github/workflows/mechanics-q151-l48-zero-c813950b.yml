@@ -1,0 +1,82 @@
+name: q151 nonnested L48 zero-amplitude pilot c813950b
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_l48_zero_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  LABEL: L48-zero-H150-h060-P-F24-a30
+jobs:
+  one-field:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the single launch and freeze its source
+        run: |
+          set -euo pipefail
+          request="$TASK_DIR/parameters/amplitude_l48_zero_launch_c813950b.json"
+          freeze="$(python - "$request" <<'PY'
+          import json,re,sys
+          d=json.load(open(sys.argv[1]))
+          assert d["case"]=="H150-h060-a30-C0-L48" and d["artifact_id"]==15647780086
+          assert re.fullmatch("[0-9a-f]{40}",d["source_commit"])
+          print(d["source_commit"])
+          PY
+          )"
+          git fetch --filter=blob:none --depth=1 --no-tags origin "$freeze"
+          mkdir -p "$RUNNER_TEMP/frozen" "$RUNNER_TEMP/output" "$RUNNER_TEMP/states" "$RUNNER_TEMP/work"
+          receipt="$TASK_DIR/results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json"
+          git archive "$freeze" "$TASK_DIR/scripts" "$TASK_DIR/parameters/amplitude_l48_zero_pilot_c813950b.json" "$TASK_DIR/requirements.txt" "$receipt" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
+          echo "FROZEN=$RUNNER_TEMP/frozen/$TASK_DIR" >> "$GITHUB_ENV"
+          echo "NUMERIC_SHA=$freeze" >> "$GITHUB_ENV"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150-h060 --level P-F24-L48x64-S16 --mode transfer --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Check the displacement basis and recover the archived original geometry
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/check_l48_transfer_c813950b.py" --out "$RUNNER_TEMP/output/transfer_software_check.json"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+      - name: Download the pinned L24 coefficient artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15647780086/zip" > "$RUNNER_TEMP/source.zip"
+      - name: Audit the transferred field and solve the independent L48 equilibrium
+        run: |
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
+            --case H150-h060 --level P-F24-L48x64-S16 --mode transfer --label "$LABEL" \
+            --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/amplitude_l48_zero_pilot_c813950b.py" \
+            --artifact "$RUNNER_TEMP/source.zip" --cache "$RUNNER_TEMP/cache" --work "$RUNNER_TEMP/work" \
+            --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Publish small measurements
+        if: always()
+        run: python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150-h060 --level P-F24-L48x64-S16 --mode transfer --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-L48-zero-c813950b-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/output
+            ${{ runner.temp }}/states
+          retention-days: 5
