@@ -117,3 +117,8 @@
 
 - **2026-12-02 / 全有限皮有理证书定理已证明**：[整数正tet度、局部star确切交集、正则凸图及所有混合胞功](results/exact-regular-complex-verification-for-the-finite-half-shrink-skin.md)给binary64精确dyadic输入的reach²、直径有向界和独立GF2拓扑；实际12心证书作业在后，连续ribbon/真材料流/C2另需解决。
 - **2026-12-02 / 厚真双帽首模与完整二阶的有向比较定理已证明**：[Prüfer方向夹持、无漏整圈、全部β区间k4非共振及全初法管](results/R938-validated-Pruefer-comparison-for-the-two-turn-cap-and-its-quadratic-jet.md)明确计算通过时得到的连续首模/二jet；不推出严格cubic或有限族。[已完成真三jet入口和有限帽失败](notes/2026-12-02-actual-audited-caps-and-ring-interface.md)另保实际反例式诊断。
+
+
+- **2026-12-02 / 两项严格初态实际证书已通过**：[完整finite皮proof后的具体有理reach/直径/拓扑](results/exact-regular-complex-verification-for-the-finite-half-shrink-skin.md)与[真实双负首模/二jet/初tube具体参数](results/R938-validated-Pruefer-comparison-for-the-two-turn-cap-and-its-quadratic-jet.md)均已直接入证明。[官方实际记录](notes/2026-12-02-actual-directed-initial-certificates.md)明确不同材料和有限/全族边界。
+- **2026-12-02 / 真连续闭Frenet的验证定理已证明**：[共享Hermite曲率、复圆Taylor、Krawczyk闭合、全O3与整窄带嵌入](results/validated-Frenet-quarter-closure-and-O3-ribbon-witness.md)，新spec的实际运行继续，原浮样本不作精闭合。
+- **2026-12-02 / Gauss全标量的真实主符号已证明**：[有限构型的固定材料椭圆/双曲分区和抛物圈Jordan](results/R935-the-fixed-material-principal-symbol-of-the-crossing-sheet-Gauss-scalar.md)，无K除法、保平行约束；未承诺全局逆或宏非零解。

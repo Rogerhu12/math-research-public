@@ -7,6 +7,7 @@ the actual 13-mode index. The surface derivatives retain the released ring.
 import argparse
 import hashlib
 import json
+import traceback
 from fractions import Fraction as Q
 from math import isqrt
 from pathlib import Path
@@ -175,7 +176,7 @@ class RingGeometry(Geometry):
         rho,rx=sh.rho[:,None],sh.rhox[:,None]
         sc=np.sqrt(self.P)
         def cart(a,b,c):
-            return np.stack((a*cp-b*sp,a*sp+b*cp,c+0*cp),axis=-1)
+            return np.stack(np.broadcast_arrays(a*cp-b*sp,a*sp+b*cp,c+0*cp),axis=-1)
         X=cart(rx,0.,u*u)/sc
         Y=cart(0.,rho,0.)/sc
         nx=np.sqrt(dots(X,X))
@@ -264,6 +265,41 @@ class QuadraticSeed:
         self.max_x=float(dx[-1])
         self.spl=[CubicSpline(np.r_[-dx[::-1],dx],np.concatenate((r[::-1]*np.array([-1.,-1.,1.]),r),axis=0),axis=0) for r in rates]
         self.na=na
+
+    def save(self,path,identity):
+        # Store the actual piecewise-polynomial fields, including every
+        # Fourier sample and both hemispheres, before chart optimization.
+        # A later replay can restore these coefficients without any BVP.
+        metadata=dict(identity=identity,report=self.report,na=self.na,max_x=self.max_x)
+        arrays=dict(metadata=np.asarray(json.dumps(_json_numbers(metadata),sort_keys=True,allow_nan=False)))
+        for i,sp in enumerate(self.spl):
+            arrays["knots_"+str(i)]=sp.x
+            arrays["coeff_"+str(i)]=sp.c
+        temp=path.with_suffix(".tmp")
+        with temp.open("wb") as f:
+            np.savez_compressed(f,**arrays)
+        temp.replace(path)
+
+    @classmethod
+    def restore(cls,path,identity):
+        from scipy.interpolate import PPoly
+        self=cls.__new__(cls)
+        with np.load(path,allow_pickle=False) as archive:
+            meta=json.loads(str(archive["metadata"].item()))
+            if meta["identity"]!=identity:
+                raise ValueError("prepared BVP splines belong to a different material, source, grid or cubic choice")
+            self.na=int(meta["na"])
+            self.max_x=float(meta["max_x"])
+            self.report=meta["report"]
+            self.spl=[]
+            for i in range(1+int(identity["cubic_seed"])):
+                knots=np.asarray(archive["knots_"+str(i)],dtype=float)
+                co=np.asarray(archive["coeff_"+str(i)],dtype=float)
+                if (len(knots)!=2*identity["quadratic_grid"][0] or co.shape!=(4,len(knots)-1,self.na,3)
+                        or np.min(np.diff(knots))<=0 or not np.isfinite(co).all()):
+                    raise ValueError("prepared BVP spline has incompatible dimensions or invalid coefficients")
+                self.spl.append(PPoly(co,knots,axis=0))
+        return self
 
     def read(self,x,phi,order=2):
         if max(abs(x))>self.max_x:
@@ -430,7 +466,7 @@ def new_band(geom):
     return max(spans,key=lambda p:p[1]-p[0])
 
 
-def main(old,cfg,ring,rootdoc,out):
+def main(old,cfg,ring,rootdoc,out,prepared=None):
     begin=monotonic_ns()
     excluded=0
     o=dict(cfg["search"].get("ring_gauss_scalar",{}))
@@ -466,8 +502,37 @@ def main(old,cfg,ring,rootdoc,out):
         norm=float(np.mean(geom.velocity(np.array([0.]),p,modes)[0,:,2]*np.sin(3*p)))
         if abs(norm)<1.e-8:
             raise ArithmeticError("actual released first mode has vanishing physical pin")
-        quad=QuadraticSeed(old,cfg,ring,geom,prof,modes,ids,o) if o.get("quadratic_seed",True) else None
+        # Exercise positive/negative multi-latitude and unequal angular axes.
+        # This inexpensive check runs before the forced second/cubic fields.
+        probe_lat=np.array([-.42,.13,.64])
+        probe_phi=np.array([.11,.34,.52,.83,.95])
+        probe=geom.velocity(probe_lat,probe_phi,modes)
+        if probe.shape!=(3,5,3) or not np.isfinite(probe).all():
+            raise ValueError("multi-latitude physical first rotation has incompatible geometry")
+        doc["first_rotation_shape_probe"]=list(probe.shape)
+        quad=None
+        if o.get("quadratic_seed",True):
+            identity=dict(frozen_shape=root["shape"],affine=root["frozen_affine_material"],
+                          columns=geom.cols,material_sturm_indices=ids,eps=geom.eps,sharpness=geom.N,
+                          static_sha256=hashlib.sha256(json.dumps(old,sort_keys=True,separators=(",",":")).encode()).hexdigest(),
+                          quadratic_grid=list(o.get("quadratic_grid",[768,12,112])),cubic_seed=bool(o.get("cubic_seed",True)))
+            if prepared is None:
+                quad=QuadraticSeed(old,cfg,ring,geom,prof,modes,ids,o)
+                now=monotonic_ns()
+                out.mkdir(parents=True,exist_ok=True)
+                checkpoint=out/"gauss-quadratic-cubic-fields.npz"
+                quad.save(checkpoint,identity)
+                checksum=hashlib.sha256(checkpoint.read_bytes()).hexdigest()
+                doc["prepared_bvp"]=dict(file=checkpoint.name,sha256=checksum,bytes=checkpoint.stat().st_size,restored=False)
+                excluded+=monotonic_ns()-now
+            else:
+                now=monotonic_ns()
+                quad=QuadraticSeed.restore(prepared,identity)
+                doc["prepared_bvp"]=dict(file=prepared.name,sha256=hashlib.sha256(prepared.read_bytes()).hexdigest(),
+                                         bytes=prepared.stat().st_size,restored=True)
+                excluded+=monotonic_ns()-now
         doc["quadratic_seed"]=quad.report if quad else None
+        save()
         doc["fixed_modes"]={str(j):m.record for j,m in modes.items()}
         doc["first_rotation_normalization"]=norm
         doc["diameter_upper"]=geom.diam
@@ -514,14 +579,14 @@ def main(old,cfg,ring,rootdoc,out):
                     saved[load]=x.copy()
                     emit("family",dict(grid=[n,na],load=load,solver=rec["solver"],endpoint=rec["holdout"][-1]))
                 except (ArithmeticError,ValueError,np.linalg.LinAlgError) as exc:
-                    rec["error"]=repr(exc)
-                    emit("load_incomplete",dict(grid=[n,na],load=load,error=repr(exc)))
+                    rec.update(error=repr(exc),traceback=traceback.format_exc())
+                    emit("load_incomplete",dict(grid=[n,na],load=load,error=repr(exc),traceback=rec["traceback"]))
                 save()
         doc["cap_inverse_max_log_defect"]=geom.inverse_defect
         doc["status"]="unit normal chart at the received continuous work candidate with a fixed material"
-    except (ArithmeticError,ValueError,RuntimeError,np.linalg.LinAlgError) as exc:
-        doc.update(status="ring Gauss chart reading incomplete",error=repr(exc))
-        emit("failure",dict(error=repr(exc)))
+    except Exception as exc:
+        doc.update(status="ring Gauss chart reading incomplete",error=repr(exc),traceback=traceback.format_exc())
+        emit("failure",dict(error=repr(exc),traceback=doc["traceback"]))
     raw=save()
     emit("receipt",dict(exclusive_science_ns=doc["exclusive_science_ns"],summary_bytes=len(raw),
                         summary_sha256=hashlib.sha256(raw).hexdigest()))
@@ -531,5 +596,6 @@ if __name__=="__main__":
     p=argparse.ArgumentParser()
     for k in ("static","config","ring","previous","out"):
         p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--prepared",type=Path,help="exact BVP spline archive previously generated on the identical fixed input")
     a=p.parse_args()
-    main(*(json.loads(getattr(a,k).read_text()) for k in ("static","config","ring","previous")),a.out)
+    main(*(json.loads(getattr(a,k).read_text()) for k in ("static","config","ring","previous")),a.out,a.prepared)

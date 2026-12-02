@@ -1,8 +1,8 @@
 {
   "identity": "Unit Gauss scalar on the actual frozen continuous fifth ring with all quadratic harmonics and cubic frame",
   "source_script": "scripts/r935_unit_Gauss_scalar_family_on_the_frozen_continuous_fifth_ring.py",
-  "source_git_blob": "4c259ad46a923eb13813f70eaa9cbd8a1d264201",
-  "source_commit": "5a4f58e7ff6a164266fe89125bf49cdee918498b",
+  "source_git_blob": "7fb4133b89f08c3836fc7d1a47a255ac89a11589",
+  "source_commit": "8f445c416142c986fcb6e5ed5e810fb6519d5f91",
   "static": {
     "run": 46736333906,
     "job": 142961103274,
@@ -119,5 +119,11 @@
     "prior_summary_sha256": "8cabf15adfd6a3ee666fc9b0491176c61f124fdf1cc6be32bbdcaca58510eac6",
     "issue": "The inherited chart allocated Q and omega with nlat+1 although the real cap subclass returned a multi-panel latitude grid; both allocations now use len(self.l). No prior scalar coefficients exist.",
     "fixed_core_commit": "f19c485d902eef82e8400778413250ceab9d09c9"
+  },
+  "second_interface_repair": {
+    "prior_run": 46915610285,
+    "prior_summary_sha256": "ae003fc87d2297a5c44484cdb28ad15a64c009142d9b76643cf2d77df0be4d03",
+    "issue": "Cartesian angular conversion now broadcasts all components; a 3-by-5 first-field test runs before expensive forced fields. Actual W2/W3 PPoly coefficients are checkpointed immediately with material identity and SHA, and exceptions retain a traceback.",
+    "preparation_checkpoint": "gauss-quadratic-cubic-fields.npz"
   }
 }
