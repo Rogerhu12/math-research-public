@@ -18,6 +18,65 @@ PHYSICS = {"scripts/"+n for n in ("amplitude_free_spline.py","amplitude_orientat
            "q151_geometry.py","koiter.py","q151_ritz.py","phase_mechanics.py")}
 
 
+REFERENCE_093 = "093b3bdce9144e775fbf868f15e6754bb9cdf166"
+REFERENCE_QA_DIR = "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16"
+REFERENCE_QA = {
+    "native_phase_and_default": ("continuation_selfcheck_093b3bdc_c813950b.json",
+        "f534bb993bdf61b5fc3a28c1c19e903784a55707ac75fbcc6f34e1c94ddf59f7"),
+    "strict_zero_driver": ("continuation_selfcheck_093b3bdc_strict_c813950b.json",
+        "be1e16d9f249fd31e625d6e58dde495df0b711e88e787b7a0ee8a59383c81f03")}
+# Common physical and algorithm bytes from both independently published 093b QA receipts.
+REFERENCE_KERNEL_SHA256 = {
+    "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+    "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+    "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+    "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+    "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+    "scripts/amplitude_native_cycle_c813950b.py": "0488b278247e85338410697a6748c5bdcd5b43df49a2337b37af330a4ffea579",
+    "scripts/amplitude_phase_predictor_c813950b.py": "a26b9b72dc8a56bd0e267d70c0c76afb3092c60e20a409844e8aca9228ea6638",
+    "scripts/amplitude_strict_zero_alias_c813950b.py": "5dccc1367f31f6a8af26ff2594021320717104eebbecabd6aa9ea97a0f1962b1",
+}
+STRICT_UPGRADE = {"strict_zero_alias": {"before":False, "after":True}}
+
+
+def upgrade_evidence(frozen):
+    actual={name:sha(file_at(frozen,name)) for name in REFERENCE_KERNEL_SHA256}
+    if actual!=REFERENCE_KERNEL_SHA256:
+        raise ValueError("The strict-zero source transition differs from the previously tested 093b kernels")
+    return dict(tested_kernel_source=REFERENCE_093,
+        prior_software_checks={key:dict(path=REFERENCE_QA_DIR+"/"+name,sha256=digest)
+                               for key,(name,digest) in REFERENCE_QA.items()},
+        identical_kernel_sha256=actual, actual_migration_helper_sha256=sha(frozen/ADDED[1]))
+
+
+def verify_reference_qa(frozen,task):
+    """Require both real old-source QA documents and all 15 unchanged kernels."""
+    evidence=upgrade_evidence(frozen)
+    for key,(name,digest) in REFERENCE_QA.items():
+        path=file_at(task,REFERENCE_QA_DIR+"/"+name)
+        if sha(path)!=digest:
+            raise ValueError("Original 093b software receipt changed")
+        doc=read(path)
+        if doc.get("status")!="passed" or doc.get("test_source_commit")!=REFERENCE_093:
+            raise ValueError("Original algorithm QA was not accepted on 093b")
+        entries=(["check_amplitude_zero_alias_driver_c813950b.py"] if key=="strict_zero_driver" else
+                 ["check_amplitude_phase_predictor_c813950b.py","check_amplitude_native_cycle_c813950b.py"])
+        for entry in entries:
+            row,=[r for r in doc["checks"] if r["entrypoint"]==entry]
+            if row["exit_code"]!=0 or row.get("passed") is not True or row["entrypoint_sha256"]!=sha(frozen/"scripts"/entry):
+                raise ValueError("Failed or changed original test entrypoint: "+entry)
+        if any(doc["script_sha256"].get(Path(k).name)!=h for k,h in evidence["identical_kernel_sha256"].items()):
+            raise ValueError("Previously tested algorithm bytes differ from active solver")
+    return evidence
+
+
 def read(path):
     return json.loads(path.read_text())
 
@@ -45,7 +104,7 @@ def file_at(root, relative):
     return path
 
 
-def manifest(parent, frozen, new_source, cross, parent_run, parent_digest, old_key):
+def manifest(parent, frozen, new_source, cross, parent_run, parent_digest, old_key, *, enable_strict_zero=False):
     if not re.fullmatch(r"[a-f0-9]{40}",new_source):
         raise ValueError("Pin a full destination numerical commit")
     segment_path=parent/"segment.json"
@@ -90,10 +149,22 @@ def manifest(parent, frozen, new_source, cross, parent_run, parent_digest, old_k
     old_code=old_recipe["script_sha256"]
     if not PHYSICS<=set(old_code):
         raise ValueError("Parent recipe did not identify all shell, tangent and integration sources")
-    new_code={name:sha(file_at(frozen,name)) for name in sorted(set(old_code)|set(ADDED))}
+    additions=set(ADDED)
+    allowed=set(MAY_CHANGE)
+    if not isinstance(enable_strict_zero,bool):
+        raise ValueError("The strict-zero transition flag must be boolean")
+    if enable_strict_zero:
+        if (old_source!="acc8b37ef68a63144b8880ae27609d954f0f36a9" or old_recipe.get("strict_zero_alias",False) is not False
+                or "scripts/amplitude_strict_zero_alias_c813950b.py" in old_code or new_source==REFERENCE_093):
+            raise ValueError("Only an explicitly requested old-acc8 false-to-true strict-zero handoff is admitted")
+        proof=upgrade_evidence(frozen)
+        additions.add("scripts/amplitude_strict_zero_alias_c813950b.py")
+        allowed.add("scripts/amplitude_strict_zero_alias_c813950b.py")
+        new_recipe["strict_zero_alias"]=True
+    new_code={name:sha(file_at(frozen,name)) for name in sorted(set(old_code)|additions)}
     changed={name:dict(before=old_code.get(name),after=new_code[name]) for name in new_code
              if old_code.get(name)!=new_code[name]}
-    if set(changed)-MAY_CHANGE or "phase_predictor" in old_recipe or old_recipe.get("compact_predictor"):
+    if set(changed)-allowed or "phase_predictor" in old_recipe or old_recipe.get("compact_predictor"):
         raise ValueError("Physical numerical kernels or prior predictor selection changed")
     new_recipe.update(script_sha256=new_code,numerical_source_commit=new_source,phase_predictor=descriptor(cross))
     result=dict(schema=1,kind="explicit_native_phase_predictor_continuation",
@@ -102,13 +173,18 @@ def manifest(parent, frozen, new_source, cross, parent_run, parent_digest, old_k
                 prior_last_entry_sha256=prev_entry,prior_last_state_sha256=prev_state,
                 old_source=old_source,new_source=new_source,old_fingerprint=old_key,new_fingerprint=fingerprint(new_recipe),
                 changed_script_sha256=changed,original_grid=identity(original_grid),phase_predictor=descriptor(cross))
+    if enable_strict_zero:
+        result.update(schema=2,algorithmic_changes=copy.deepcopy(STRICT_UPGRADE),reference_qa=proof)
     return result,journal
 
 
 def import_prefix(parent,request_path,frozen,new_source,cross,recipe,key,grid,states):
     requested=read(request_path)
+    upgrade=requested.get("schema")==2
+    if upgrade and requested.get("algorithmic_changes")!=STRICT_UPGRADE:
+        raise ValueError("Unapproved change to the archived solver algorithm")
     current,journal=manifest(parent,frozen,new_source,cross,requested["parent_run_id"],
-                             requested["parent_segment_sha256"],requested["old_fingerprint"])
+                             requested["parent_segment_sha256"],requested["old_fingerprint"],enable_strict_zero=upgrade)
     if current!=requested or current["new_fingerprint"]!=key or fingerprint(recipe)!=key:
         raise ValueError("Authorized transition differs from the actual new trajectory recipe")
     if identity(grid)!=current["original_grid"]:
@@ -144,9 +220,13 @@ def main():
     p.add_argument("--old-fingerprint",required=True)
     p.add_argument("--cross-segment",choices=("refresh","secant"),required=True)
     p.add_argument("--out",required=True,type=Path)
+    p.add_argument("--enable-strict-zero-alias",action="store_true")
+    p.add_argument("--qa-project",type=Path,help="Project checkout containing the two original 093b QA receipts")
     a=p.parse_args()
+    if a.enable_strict_zero_alias:
+        verify_reference_qa(a.frozen,a.qa_project or a.frozen)
     result,_=manifest(a.parent,a.frozen,a.new_source,a.cross_segment,a.parent_run,
-                      a.parent_segment_sha256,a.old_fingerprint)
+                      a.parent_segment_sha256,a.old_fingerprint,enable_strict_zero=a.enable_strict_zero_alias)
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
 
