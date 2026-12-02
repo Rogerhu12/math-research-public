@@ -1,0 +1,64 @@
+{
+  "purpose": "Pilot quadrature and continuation; no automatic acceptance",
+  "cases": [
+    {
+      "id": "H150-h060",
+      "size": "H150",
+      "h_mm": 0.6
+    }
+  ],
+  "levels": [
+    {
+      "name": "L12x16",
+      "order": 1,
+      "n_meridian": 12,
+      "n_angular": 16,
+      "quad": 4
+    },
+    {
+      "name": "L24x32",
+      "order": 2,
+      "n_meridian": 24,
+      "n_angular": 32,
+      "quad": 4
+    }
+  ],
+  "alpha_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "fractions": [
+    1,
+    0.8,
+    0.6,
+    0.4,
+    0.2,
+    0
+  ],
+  "angle_step_deg": 15,
+  "stationarity_tolerance": 0.00002,
+  "maxiter": 90,
+  "max_negative_escapes": 4,
+  "check_stability": true,
+  "native_readback": true,
+  "readback_gauss": 4,
+  "readback_n_angle": 128,
+  "relative_gate": 0.02,
+  "energy_torque_relative_gate": 0.01,
+  "automatic_acceptance": false,
+  "jobs": [
+    {
+      "case": "H150-h060",
+      "level": "L12x16",
+      "mode": "all"
+    },
+    {
+      "case": "H150-h060",
+      "level": "L24x32",
+      "mode": "all"
+    }
+  ]
+}
