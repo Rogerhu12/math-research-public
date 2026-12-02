@@ -200,7 +200,7 @@ function bandSolve(cells,K,bcs,rhss){
     return rhs
 }
 // Only the N rows listed in the theorem are imposed; both M traces and the final N mean are evaluated.
-function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null,equatorBuilder=null){
+function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null,equatorBuilder=null,linearSolver=bandSolve){
     let end=1.5949426040405668,pr=makeProfile(meta),grid=[...new Set([...Array.from({
         length:n+1
     },(_,j)=>j*end/n),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
@@ -345,7 +345,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
     }
     if(derivative) {
         if(!prior || K!==prior.K || grid.length!==prior.grid.length || grid.some((x,i)=>x!==prior.grid[i])) throw Error('The exact derivative requires the original field grid.');
-        return derivative({K,grid,y:prior.y,co,eq,raw,radius:pp.at(-1)[0],read,endpoints,ports,bandSolve,hex});
+        return derivative({K,grid,y:prior.y,co,eq,raw,radius:pp.at(-1)[0],read,endpoints,ports,bandSolve:linearSolver,hex});
     }
     // Track the mixed BVP from its rotational solution. Each Newton update acts on the original rows.
     const history = [];
@@ -357,7 +357,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
             const residual = peak(before.F);
             history.push([alpha, it, residual]);
             if (residual < 1e-12) break;
-            const step = bandSolve(before.cells,K,meanRow,before.F.map(x=>[-x]));
+            const step = linearSolver(before.cells,K,meanRow,before.F.map(x=>[-x]));
             let accepted = false;
             for (let fraction=1; fraction>=1/65536; fraction/=2) {
                 const trial = y.map((row,j)=>row.map((v,k)=>v+fraction*step[j*d+k][0]));
@@ -634,7 +634,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator','--linear-solver'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -683,6 +683,9 @@ function run(args) {
     }[name];
     if (rawSHA !== expectedSHA) throw Error('The reconstructed material space curve has different words.');
     const supportSHA = digest(JSON.stringify(Object.entries(spec.support_delta_hex).sort((a,b)=>Number(a[0])-Number(b[0])))+'\n');
+    const solverKind=opt['linear-solver']||'band';
+    if(!['band','structured'].includes(solverKind)) throw Error('Unknown original linear system solver.');
+    const linearSolver=solverKind==='structured'?require('./structured_shoulder_linear.cjs').structuredSolve:bandSolve;
     const mode=opt.equator||'fixed';
     if(!['fixed','free'].includes(mode)) throw Error('Unknown equator boundary condition.');
     const equatorBuilder=mode==='free'?require('./free_equator_geometry.cjs').freeGeometry:null;
@@ -715,12 +718,12 @@ function run(args) {
     if(opt.jacobian) {
         if(!opt.seed || !prior.final) throw Error('A Jacobian requires a completed checkpoint for this exact material curve.');
         const response=mode==='free' ? require('./free_raw_joint_schur.cjs').endpointResponse : require('./raw_joint_schur.cjs').endpointResponse;
-        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)),equatorBuilder);
+        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)),equatorBuilder,linearSolver);
         write(opt.jacobian,{binding,...actual});
         return;
     }
     const checkpoint = opt.checkpoint ? field=>write(opt.checkpoint,{binding,field}) : null;
-    const field = originalFull(support, raw, fixed, order, radial, changes,prior,checkpoint,null,equatorBuilder);
+    const field = originalFull(support, raw, fixed, order, radial, changes,prior,checkpoint,null,equatorBuilder,linearSolver);
     if (checkpoint) checkpoint({...field,alpha:1});
     const frame = audit(field,support,raw,fixed,rays,sub,null,equatorBuilder);
     const out = {binding, input_sha256: params.inputs, case:name, order, radial, actual_nodes: field.grid.length,
