@@ -21,7 +21,7 @@ def files(root):
 
 def settings():
     options=json.loads(os.environ.get("CYCLE_OPTIONS") or "{}")
-    allowed={"windows","min_step","refine_jump_fraction","peak_search","parameters"}
+    allowed={"windows","min_step","refine_jump_fraction","peak_search","parameters","strict_zero_alias"}
     if not isinstance(options,dict) or not set(options)<=allowed:
         raise ValueError("Unknown cycle request option")
     case,level=os.environ["CYCLE_CASE"],os.environ["CYCLE_LEVEL"]
@@ -40,8 +40,14 @@ def settings():
     peak=options.get("peak_search",False);jump=options.get("refine_jump_fraction")
     if not isinstance(peak,bool) or (jump is not None and (not math.isfinite(jump) or jump<=0)):
         raise ValueError("Invalid peak or jump setting")
-    return dict(case=case,level=level,step=step,windows=windows,min_step=low,
+    strict=options.get("strict_zero_alias",False)
+    if not isinstance(strict,bool):
+        raise ValueError("strict_zero_alias must be boolean")
+    result=dict(case=case,level=level,step=step,windows=windows,min_step=low,
                 peak_search=peak,refine_jump_fraction=jump,parameters=par)
+    if strict:
+        result["strict_zero_alias"]=True
+    return result
 
 
 def prepare(root):
@@ -76,6 +82,8 @@ def command(root,frozen,cache):
         "--parameters",str(frozen/"parameters"/cfg["parameters"]),"--case",cfg["case"],"--level",cfg["level"],
         "--out",str(root/"out"),"--states",str(root/"states"),"--step",str(cfg["step"]),
         "--min-step",str(cfg["min_step"]),"--max-new-steps","10","--max-seconds","15000"]
+    if cfg.get("strict_zero_alias"):
+        result.append("--strict-zero-alias")
     if cfg["peak_search"]:
         result.append("--peak-search")
     if cfg["refine_jump_fraction"] is not None:
