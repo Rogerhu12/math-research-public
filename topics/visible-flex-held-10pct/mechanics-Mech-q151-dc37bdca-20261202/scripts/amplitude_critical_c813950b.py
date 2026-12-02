@@ -339,6 +339,7 @@ class Corrector:
                         tolerance=self.cfg["stationarity_tolerance"])
         rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
                  initializer=initializer,projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
+        rec.update({k:r[k] for k in ("Um_J","Ub_J") if k in r})
         self.records.append(rec)
         def proper(rec):
             if "frame_proper" in rec:
@@ -355,7 +356,7 @@ class Corrector:
                     stability=True,return_tangents=True,final_peak_search=False,native_newton_after=2,
                     **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
-            rec.update(U_J=nat["U_J"],force_N=nat["radial_force_N"],
+            rec.update(U_J=nat["U_J"],Um_J=nat["Um_J"],Ub_J=nat["Ub_J"],force_N=nat["radial_force_N"],
                        projected_residual=nat["projected_gradient_dual_norm"],
                        native_stationarity_pass=audit["native_stationarity_pass"],
                        native_newton_directions=audit.get("native_newton_directions",0),
