@@ -1,0 +1,84 @@
+{
+  "shoulder_diameter_upper": 2.9797601427463976,
+  "radial_span": 458,
+  "span_ends": [
+    1.0620370952795866,
+    1.0711316089404015
+  ],
+  "rim_xy_upper": 0.29509750858127753,
+  "rim_abs_z_upper": 1.2212730809052454,
+  "max_radial_interpolation_error": 4.5319834489895795e-05,
+  "max_angular_interpolation_error": 2.714223247406289e-06,
+  "center_lift_vector_upper": 9.615369541804536e-05,
+  "analytic_core_axis_gap_exact": "47378429845575035464236675539/158456325028528675187087900672",
+  "analytic_core_axis_gap_lower": 0.29899992844744416,
+  "angular_quadrant_subintervals": 768,
+  "center_quadrant_boxes": 64,
+  "center_proof": {
+    "core_rho_lower": 0.5215514465015093,
+    "validated_inverse_brackets": 192,
+    "center_delta_abs_bounds": [
+      [
+        2.284918051829107e-15,
+        7.873834388987986e-15,
+        1.4545175942196404e-11
+      ],
+      [
+        5.702967888407823e-14,
+        3.1164144566165226e-13,
+        6.279103584064288e-10
+      ]
+    ],
+    "whole_box_delta_second_abs_bounds": [
+      0.08187194133365538,
+      2.347294289411933e-11,
+      4.473946149828336e-08
+    ],
+    "arithmetic": "70-digit interval elementary functions; inverse brackets independently sign-verified; second-order interval Taylor remainders."
+  },
+  "source_raw_sha256": "c235afeb815ab644ffabe15824256dad25479fae6d8bb4726d9ed28fbcde5141",
+  "source_physical_sha256": "ea50b7de69bfcb86ab4b462d31ced4323cace3f4ba76ce69b61464bde309f175",
+  "source_metric": "51c64e1796432882cc9ad5594dbba948915263a9642b88c4ea5b43b46bbaad8b",
+  "source_H_sha256": "60006dfb3f0d8dbaa2eef93f6b00186c26782838d1fc53455ba0e0b81f2f631a",
+  "tensor_sha256": "dae38ea6732ae552996b45bc185eb963e27489acfb32362bc8c2733d84cdf74a",
+  "quadrature_angles": 1024,
+  "quadrature_order": 8,
+  "splits": 1,
+  "frequencies": 175,
+  "knots": 763,
+  "raw_outer_height_offsets": [
+    -0.0024063583970345245,
+    7.463295963168193e-06,
+    -1.1021368529740422e-06,
+    1.788788209783996e-07,
+    -3.006658969501007e-08,
+    5.084510562553075e-09,
+    -1.3753105946657332e-09,
+    4.0081879417403987e-10,
+    -1.498968079059904e-10,
+    -3.3507009917638565e-11,
+    5.014942242327543e-12,
+    -5.968749308764874e-11,
+    3.750841082537689e-11,
+    -3.793802915339588e-11,
+    2.0475414312615214e-11,
+    -4.8047434664804176e-11,
+    3.3634843452018334e-11,
+    -2.0597783229159653e-11,
+    2.7515870309688782e-12,
+    -1.6945148948884233e-11,
+    1.0300797360190551e-12,
+    -2.3769657486976573e-14,
+    -2.3934516149469603e-13,
+    6.146327533606183e-13,
+    -3.4111205778694714e-13,
+    -4.022180849408432e-13,
+    -3.6321283036307954e-14,
+    -1.2064878480785555e-13,
+    -8.865892167435836e-14,
+    1.8852011034435975e-14,
+    3.809542900555835e-14,
+    -7.08575746980544e-15
+  ],
+  "scope": "Strict bound for this finite shared Cartesian two-jet shoulder, including its exact support lift and its defined shared mean-height spline. The Gauss-computed mean knots define this finite field. The bound does not identify them with an exact antiderivative of the original unprojected Frenet equations."
+}
