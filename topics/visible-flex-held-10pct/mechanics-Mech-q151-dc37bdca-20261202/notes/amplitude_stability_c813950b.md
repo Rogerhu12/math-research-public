@@ -98,6 +98,21 @@ H150 的 L24×32/F24、$\alpha=30^\circ$、$C=0$ 从满幅侧得到的两条原�
 
 [0.1 mm 原生回执](../results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_A.json) · [0.6 mm 原生回执](../results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json)
 
+### 同一稳定截面上的厚度包络核对
+
+固定两个物理谐波分量与体架。令 $t=h^2$、$W=U/h=M(x)+tD(x)$，$M=U_m/h$、$D=U_b/h^3$。若一条光滑驻点支在约束切空间内的 Hessian $H_t=(M+tD)''$ 正定，切空间坐标满足 $H_t x_t=-D_x$。故
+\[
+ \frac{dW}{dt}=D,\qquad
+ \frac{d^2W}{dt^2}=-D_x^T H_t^{-1}D_x\leq0,\qquad
+ \frac{dM}{dt}=-t\,\frac{dD}{dt}\geq0,\qquad
+ h\frac{dU}{dh}=U_m+3U_b.
+\]
+这里各导数都沿着重新松弛的同一截面支。固定整套系数时 $M,D$ 各自恒定。对 $h_1<h_2$，上述支须满足 $M_2\ge M_1$、$D_2\le D_1$，且 $D_2\le (W_2-W_1)/(t_2-t_1)\le D_1$。若能独立证明每个厚度均取全局最小，$W$ 作为一族 $t$ 的仿射函数的下包络也具凹性；局部分支的数值扫掠须另核连接。
+
+H150、$\alpha=30^\circ$、L24×32/F24 从满幅侧求得的 13 个共同指定幅值，在 $h_1=0.1$、$h_2=0.6$ mm 两端均满足这三项端点不等式。例如 $C=0$ 时，$M$ 由 $1.77015\times10^{-6}$ 增到 $1.55171\times10^{-3}$ J/mm；$D_1=0.218122$、割线斜率 $0.213277$、$D_2=0.209106$ J/mm³。分别由两端分能计算 $hU'/U=(U_m+3U_b)/U$，得 2.99838 和 2.95961。端点趋势是厚度数据的必要一致性检查，支路身份与高瓣释放势垒还要由中间厚度、稳定性和极值延拓确定。
+
+[0.1 mm 的 13 个实测幅点](../results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_A.json) · [0.6 mm 的 13 个实测幅点](../results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json)
+
 ## 规定相位族的恒定瓣幅与自由壳的中幅形状
 
 在生产用极帽体架内，$u$ 是赤道材料角，$e_r(u)=(\cos u,\sin u,0)$，仪器测量径向投影 $\rho(u)=e_r(u)\cdot X(0,u)$。记材料角均值为 $\langle g\rangle=(2\pi)^{-1}\int_0^{2\pi}g(u)\,du$，则 $q=q_x+iq_y=2\langle\rho(u)e^{2iu}\rangle$，瓣幅为 $C=|q|$。规定族的赤道满足 $F_\alpha(0,u)=R_\alpha X(0,u-\alpha)$。由 $R_\alpha^Te_r(u)=e_r(u-\alpha)$ 得 $\rho_\alpha(u)=\rho_0(u-\alpha)$，故 $q(F_\alpha)=e^{2i\alpha}q(F_0)$，连续传感器对所有相位均读出同一个 $C_0>0$。回转场 $B$ 的材料赤道是圆，$\rho_B$ 为常数且 $q(B)=0$；它在该规定族之外。双谐波为零还容许其他赤道谐波和其他壳体形状。有限归档 q151 场对共同目标度量的来源相对误差小于 $5.590867\times10^{-7}$。上述相位移位与保幅关系独立于这项度量近似。[原报告几何](../REPORT.md) · [原相位与回转场实现](../scripts/q151_geometry.py) · [材料环传感器](../scripts/amplitude_free_spline.py)
