@@ -1,4 +1,4 @@
-"""Run two bounded exact-axis and fold-sensitivity software gates in one owned live host.
+"""Run two bounded phase-predictor and default-continuation software gates in one owned live host.
 The immutable shell process and its numerical parameters remain untouched.
 Children receive no GitHub credentials; only small software receipts are saved.
 """
@@ -8,13 +8,13 @@ from pathlib import Path
 REPO="Rogerhu12/math-research-public"
 RUN="46933018738"
 HOST_SOURCE="a5632ad25713a7e468e27670ed8d2e791af59671"
-SOURCE="220e8c69470b3ee845c0893ea5b5f89b83fae7e7"
+SOURCE="093b3bdce9144e775fbf868f15e6754bb9cdf166"
 LABEL="fold-H150-a30-P-F24-L12x16"
 TASK="topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
-OUTNAME="continuation_selfcheck_220e8c69_c813950b.json"
+OUTNAME="continuation_selfcheck_093b3bdc_c813950b.json"
 CHECKS=(
-    ("exact_axes_bridge","check_amplitude_exact_axes_bridge_c813950b.py",(),True),
-    ("fold_coordinate_sensitivity","amplitude_fold_coordinate_residual_c813950b.py",("--self-test",),True),
+    ("native_phase_predictor","check_amplitude_phase_predictor_c813950b.py",(),True),
+    ("native_cycle_default_regression","check_amplitude_native_cycle_c813950b.py",(),False),
 )
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -28,10 +28,10 @@ def maybe_run(out,states,label):
     root=Path(env.get("RUNNER_TEMP",""))
     if not root.is_absolute() or out!=root/"output" or states!=root/"states":
         return
-    marker=root/"q151-continuation-checks-220e8c69-c813950b.json"
+    marker=root/"q151-continuation-checks-093b3bdc-c813950b.json"
     if marker.exists():
         return
-    lock=root/"q151-continuation-checks-220e8c69-c813950b.lock"
+    lock=root/"q151-continuation-checks-093b3bdc-c813950b.lock"
     try:
         lock.mkdir()
     except FileExistsError:
@@ -52,7 +52,7 @@ def maybe_run(out,states,label):
         packed=subprocess.run(["git","archive",SOURCE,TASK+"/scripts",TASK+"/parameters",
             TASK+"/requirements.txt","topics/visible-flex-held-10pct/scripts"],
             check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=120).stdout
-        with tempfile.TemporaryDirectory(prefix="q151-qa-220e8c69-",dir=root) as td:
+        with tempfile.TemporaryDirectory(prefix="q151-qa-093b3bdc-",dir=root) as td:
             work=Path(td)
             with tarfile.open(fileobj=io.BytesIO(packed),mode="r:") as arc:
                 arc.extractall(work,filter="data")
