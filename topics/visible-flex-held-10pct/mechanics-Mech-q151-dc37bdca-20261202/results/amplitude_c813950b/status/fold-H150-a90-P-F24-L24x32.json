@@ -3,11 +3,11 @@
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a90-P-F24-L24x32",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:14:49.834280+00:00",
+  "at_utc": "2026-12-02T23:17:53.963412+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "progress.json": "bb03e1d70121dd8751fbf6cb7d6d90a63d74cbbb6283f2abdcae64346db23b54",
+    "progress.json": "b8b03d6082b3f9eaf1917aea85254ee07b83a8a98c58884d4ba62f0492083650",
     "sections.json": "3a83a619dc6aa864c6f4da72f6ae78ccbb9453fe29aeea732ff6f791c705bc74",
     "seed_from_A.json": "58fc9ca05cb67359dc0d222a1fb2e704c932d7937b85d7f983cdd634d7e4d159",
     "states/seed_0.npy": "e8f34ffe779da32e300d5b1ad140b126c885b41e6ef23e190c0e33e301fe7795",
@@ -21,7 +21,7 @@
   ],
   "coefficient_log_backup": {
     "status": "verified_incremental_backup_completed",
-    "new_unique_fields": 1,
+    "new_unique_fields": 0,
     "tested_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a"
   }
 }
