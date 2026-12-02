@@ -31,6 +31,19 @@ def main():
             # Optional software verification must never interrupt frozen mechanics.
             print(json.dumps(dict(event='software_check_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    if (a.stage in ('progress','finish') and run=='46933018738'
+            and label=='fold-H150-a30-P-F24-L12x16'):
+        try:
+            helper=Path(__file__).with_name('amplitude_oneoff_continuation_checks_c813950b.py')
+            raw=helper.read_bytes()
+            blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\\0'+raw).hexdigest()
+            if blob!='4eeaadf887f0590277ab1fe1cbafb1cca51a3c80':
+                raise ValueError('continuation check hook differs from the reviewed Git blob')
+            from amplitude_oneoff_continuation_checks_c813950b import maybe_run as continuation_checks
+            continuation_checks(a.out,a.states,label)
+        except Exception as err:
+            print(json.dumps(dict(event='continuation_software_check_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     backup=None
     if (a.stage in ('progress','finish') and a.mode=='fold' and run=='46933018738'
             and source=='a5632ad25713a7e468e27670ed8d2e791af59671'
