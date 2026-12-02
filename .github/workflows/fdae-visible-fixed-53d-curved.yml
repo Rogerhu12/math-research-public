@@ -9,13 +9,13 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/domain.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/shoulder.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/material_bounds.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-fixed-nonplanar-shoulder
+  group: fdae-visible-fixed-material-cert
   cancel-in-progress: false
 
 jobs:
@@ -63,7 +63,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py shoulder.py; do
+          for file in domain.py march.py bvp.py material_bounds.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -151,7 +151,7 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: 4 harmonic shoulder continuation to the two outer positional seams
+      - name: 11 harmonic physical boundary fields, full-image diameter and material intervals
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -161,11 +161,36 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary1=nonplanar-shoulder"
-            python -u "$SCI_WORK/consumers/shoulder.py" "$input" "$SCI_WORK/boundary1-$target" --target "$target" --modes 4 --nodes 49 --maxnodes 577 --metric 1024 --hol 72 --angular 432 --radial 160 --held 683 --offset .3437 --tol 4e-5 --regularize .003 --widths .9 .96 .985 1 --amplitudes 0 .02 -.02 || status=1
+            for condition in fixed material; do
+              pars=()
+              if test "$condition" = fixed; then
+                amps=(.02 .06 .10 .12 .135 .15 -.02 -.06 -.10 -.12 -.135 -.145 -.155 -.16)
+                price=(.12 .15 -.12 -.16)
+                ids=(5 13 3 9)
+              else
+                pars=(--rms)
+                amps=(.02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17)
+                price=(.12 .15 .17 -.12 -.16 -.17)
+                ids=(7 15 5 14 3 11)
+              fi
+              out="$SCI_WORK/boundary1-$condition-$target"
+              echo "target=$target boundary1=$condition"
+              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 11 --nodes 113 --maxnodes 1489 --metric 2048 --hol 228 --angular 1368 --radial 424 --held 2017 --offset .3779 --tol 4e-6 "${pars[@]}" --price "${price[@]}" --amplitudes "${amps[@]}" || status=1
+              for ((k=0;k<${#ids[@]};k+=2)); do
+                l=${ids[k]}
+                r=${ids[k+1]}
+                if test -f "$out/case-$l-chart-0.npz" && test -f "$out/case-$r-chart-0.npz"; then
+                  echo "directed_material_case=$condition/$l/$r"
+                  python -u "$SCI_WORK/consumers/material_bounds.py" "$out/case-$l-chart-5.npz" "$out/case-$l-chart-0.npz" "$out/case-$r-chart-5.npz" "$out/case-$r-chart-0.npz" --cut 28 --out "$out/material-$l-$r.json" || status=1
+                else
+                  echo "incomplete_material_case=$condition/$l/$r"
+                fi
+              done
+              rm -f "$out"/case-*-chart-*.npz
+            done
           done
           exit "$status"
-      - name: 6 harmonic shoulder continuation to the two outer positional seams
+      - name: 13 harmonic physical boundary fields, full-image diameter and material intervals
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -175,8 +200,33 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary2=nonplanar-shoulder"
-            python -u "$SCI_WORK/consumers/shoulder.py" "$input" "$SCI_WORK/boundary2-$target" --target "$target" --modes 6 --nodes 73 --maxnodes 801 --metric 1536 --hol 108 --angular 648 --radial 240 --held 937 --offset .6485 --tol 1.5e-5 --regularize .003 --widths .9 .96 .985 1 --amplitudes 0 .02 -.02 || status=1
+            for condition in fixed material; do
+              pars=()
+              if test "$condition" = fixed; then
+                amps=(.02 .06 .10 .12 .135 .15 -.02 -.06 -.10 -.12 -.135 -.145 -.155 -.16)
+                price=(.12 .15 -.12 -.16)
+                ids=(5 13 3 9)
+              else
+                pars=(--rms)
+                amps=(.02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17)
+                price=(.12 .15 .17 -.12 -.16 -.17)
+                ids=(7 15 5 14 3 11)
+              fi
+              out="$SCI_WORK/boundary2-$condition-$target"
+              echo "target=$target boundary2=$condition"
+              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 13 --nodes 129 --maxnodes 1681 --metric 2560 --hol 252 --angular 1512 --radial 464 --held 2243 --offset .6271 --tol 3e-6 "${pars[@]}" --price "${price[@]}" --amplitudes "${amps[@]}" || status=1
+              for ((k=0;k<${#ids[@]};k+=2)); do
+                l=${ids[k]}
+                r=${ids[k+1]}
+                if test -f "$out/case-$l-chart-0.npz" && test -f "$out/case-$r-chart-0.npz"; then
+                  echo "directed_material_case=$condition/$l/$r"
+                  python -u "$SCI_WORK/consumers/material_bounds.py" "$out/case-$l-chart-5.npz" "$out/case-$l-chart-0.npz" "$out/case-$r-chart-5.npz" "$out/case-$r-chart-0.npz" --cut 28 --out "$out/material-$l-$r.json" || status=1
+                else
+                  echo "incomplete_material_case=$condition/$l/$r"
+                fi
+              done
+              rm -f "$out"/case-*-chart-*.npz
+            done
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
