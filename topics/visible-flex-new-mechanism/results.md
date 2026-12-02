@@ -301,3 +301,5 @@
 - [首个已证闭C² graft的真实肩部读数与有向后继](notes/2026-12-02-returned-physical-shoulder-of-the-first-proved-graft.md)：采样κ15.8732、FD未稳、远法射门未过；真实输入0f1745送严格点门，另接真实4807的更宽整横向界。
 
 - [两条真Frenet领的精确消元及整个保护子带坐标尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)：容量在正trace归一化后消去，保全H/p变分及两rim常数，待真实外域输入。
+
+- [全部正面投影加一个有理绕数给真解析torus的全局材料图](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)：允许旧PL自交作输入，只有所有实际门通过才推出唯一法图；首次完整原网有向检查已配。
