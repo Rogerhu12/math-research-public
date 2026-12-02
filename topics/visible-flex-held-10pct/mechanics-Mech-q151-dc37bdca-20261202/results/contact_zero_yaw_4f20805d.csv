@@ -1,0 +1,17 @@
+thickness_mm,waist,lower_end,strict_continuous_roundtrip_exists,tube_margin_lower_mm,far_clearance_lower_mm,membrane_J,bending_J,contact_J,finger_J,total_potential_J,drive_torque_Nm,upper_drive_torque_Nm,lower_drive_torque_Nm,exterior_max_abs_strain,interior_max_abs_strain,plus_pad_resultant_N,minus_pad_resultant_N,max_pad_pressure_N_per_mm2,max_penetration_mm,max_waist_indentation_mm,max_pad_contact_area_mm2,body_material_C_over_C0,body_fitted_alpha_deg,lobe_collapse,jump,waist_release,polar_release,release_pose_unique
+0.2,fixed,free,true,8.632516,9.186077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.2,fixed,sync,true,8.632516,9.186077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.2,compliant,free,true,8.632516,9.186077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.2,compliant,sync,true,8.632516,9.186077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.4,fixed,free,true,8.532516,9.086077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.4,fixed,sync,true,8.532516,9.086077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.4,compliant,free,true,8.532516,9.086077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.4,compliant,sync,true,8.532516,9.086077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.6,fixed,free,true,8.432516,8.986077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.6,fixed,sync,true,8.432516,8.986077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.6,compliant,free,true,8.432516,8.986077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.6,compliant,sync,true,8.432516,8.986077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.8,fixed,free,true,8.332516,8.886077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.8,fixed,sync,true,8.332516,8.886077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.8,compliant,free,true,8.332516,8.886077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
+0.8,compliant,sync,true,8.332516,8.886077,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,false,false,natural_A_at_current_pose_can_remain,natural_A_at_current_pose_can_remain,false
