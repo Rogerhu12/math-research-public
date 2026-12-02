@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9016：7bc真实六点跨支、两新全时障碍及自身几何](results/R9016-six-crossings-new-obstructions-and-own-temporal-geometry.md)（已证明）：原六处全t实际K翻正；v=.815两新点同g正Kg/实K负仍严格排各时片C²邻域。自身全时嵌入/D<3.695310241/5%材料/δE>0；九时十一网1607.78ppm、κ2.94035，只是有限数值且未过reach门。
+
 - [R9015：同一完整g强制外三阶迹及新尾修自己的全管](results/R9015-compatible-outer-third-jet-and-own-repaired-tube.md)（已证明）：完整水平/竖/相位三阶迹，正宽n:.88/.966/.015新场独立4096×384法管、D<1.25880/reach>.12642689/材料>.05489/δE>0。外端全角局部正K已证；501网外16错圈修复只限该网，变号根邻仍有窄错支，全Gram/收敛继续。
 
 - [R9014：五个真实投影角函数的全角界与各实场连续直径](results/R9014-projected-angular-fields-and-certified-diameters.md)（已证明）：固定投影85488全角向量范数均<2；65767/7fcf/dd1c/487f各自D及5%材料门，b6bed和f132更锐D≤3.704/3.703、材料>.057604/.057620。12网焦门恢复是真XYZ，仍非全域曲率/法管或1ppm证。
