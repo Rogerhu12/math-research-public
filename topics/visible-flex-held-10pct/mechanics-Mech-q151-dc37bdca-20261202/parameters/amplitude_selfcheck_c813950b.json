@@ -1,11 +1,13 @@
 {
   "schema": 1,
-  "request_id": "c813950b-software-20261202-01",
-  "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+  "request_id": "c813950b-software-20261202-02",
+  "source_commit": "84454bd3208850ce73edf7686bcb82398c504cc6",
   "checks": [
-    "fold_log_checkpoint",
-    "native_cycle"
+    "native_retry",
+    "strict_zero_alias",
+    "native_reference",
+    "positive_fold_scale"
   ],
-  "scope": "Software-only verification of reconstructed small source files during local executor outage. No physical result is accepted by this run.",
+  "scope": "Necessary software gates for recovering failed native states, reusing an actual zero-ray predecessor, common native reference norms, and excluding a zero-thickness false fold. No physical solve or acceptance.",
   "expected_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
