@@ -222,3 +222,8 @@
 ## 2026-12-02 19:31:22 UTC：固定真实外部、直径与reach的逆肩自由度
 
 [完整定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)给三条实际逆输入的严格闭合参考存在证；2336用Riccati比较给正球尾，不依赖旧采样。非平直首肩的三条物理SL2导数权分别从t²、t³、常数起，故可用三紧支补偿量作Banach隐函数定理，在无限维核上精确保完整传递矩阵和真正首trace。Wronskian恢复真实高度，整个两帽外部原位不变；局部严格曲率/半径余量令全初D与真reach也**恰相同**。纯flat领的Riccati积分因子给反向限制：非零首保持控无法复原退出斜率。I3/I5的秩、符号、共同零和有限运动均另开。
+
+
+## 2026-12-02 19:35:27 UTC：变化闭面之间的共同度量和两实点闭缝
+
+[新增完整定理](results/two-physical-rim-points-close-the-moving-harmonic-registration-on-the-genuine-ribbon.md)在已登记R886/R894的全annulus标量判据上补出严格两点化：两张含相同真带的torus，其core均nonseparating；capacity和整个平移Λ相等后，每条rim仅一个实物点即可固定全部弧长相移，由单位法测地线唯一性得到整真领并闭缝。另给实际target密度模ω下近似修正的C¹/全Gram定量界。初参考Λ可以有大变化，目标是变化形状追踪整个Λ图样；并未证明已有这样的形状族或essential core，后者另验。

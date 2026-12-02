@@ -47,6 +47,8 @@ de284f/46933999156原生Cartesian PL环面22228点44456面无非邻接触；667�
 
 最终8c19a59全reach定理及d961eae纯肩诊断源已根全文审：Federrer商最小若低于曲率阈值必真double-normal；旧analytic S在全新M上|S|≤E，沿改片±法线用t(g*−t)>2E的两端界排[a,2ρ]全远对；短0<t<a用覆盖整段的ambient G Hess和m排。真γ法圆盘+DX逆/Hess显式常数保证不碰竖截止导数。附g*≥√(v²−B²)的有向fallback及γ全法圆盘证明；源全法线门与样本曲率分列。仍需实际肩的统一曲率；保守g*失败时需更锐有向界，不能拿sample代替。相对平滑/真领闭缝旧定理仍按各自假设使用。
 
+dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparating，匹配两张变化闭面的capacity和整个平移Λ后，每rim一个实点就固定完整圆周及真法测地领；初Λ无需Killing。有限误差仍用实际target模ω和修正DA重算全Gram，指定非零u材标宽另验。真core essential前提不能由‘含带’自动借；新的真边link证首次入口在准备。
+
 ## 分工与继续
 
 cap接最终signed/三口/全三形；exact交叉审signed、接实际affine及共同Γ；constructive接local→entropy→真肩/全reach→共同g；root读新官返、核稿/合并/同步/推送。每一真实新结论立记收费/输入/限制并推；旧R520/H118/H116/H101/Cubic/R940等按open和归档持续，全部完成前无收尾。

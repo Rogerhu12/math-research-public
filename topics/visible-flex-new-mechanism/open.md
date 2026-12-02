@@ -120,3 +120,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 19:31:22 UTC 固定外部几何的真实材料自由度之后
 
 [逆肩完整定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)已根核SL2变分/三权秩/IFT，exact独核2336正尾比较及初D/reach恰保持。signed首返中的末端Y,V,U导数与其核上两归一trace奇异值正可检当前10方向是否近该真余维3叶；这是新增诊断，不等于已证明I3/I5共同可控，也不等于有限弯曲存在。若需运用补偿，必须实际重定support在非平直首肩、求真实SL2等式，并冻结新材料后重新检全部兼容式；纯平直领已被严格一边性排除。
+
+
+### 2026-12-02 19:35:27 UTC 动态Λ共同g与真core拓扑的门
+
+[dabcef17两点真领定理](results/two-physical-rim-points-close-the-moving-harmonic-registration-on-the-genuine-ribbon.md)已核；新shape求解可以匹配变化面的整个Λ平移及capacity，再以两rim各一实点定真实位移，无须先把初面的纵向λ压成常数。前提包括两torus上真core均nonseparating、所有谐和图正则；仅含一条真带不够。有限残差必须用修后DA/Λ及指定材标宽给全Gram，双点本身不保证闭合。真边非零空间link是对任何含该带torus的充分essential检验；未实际返回前没有拓扑pass。
