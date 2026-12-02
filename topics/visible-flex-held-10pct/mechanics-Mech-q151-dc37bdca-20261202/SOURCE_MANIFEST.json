@@ -217,6 +217,15 @@
       "complete_failed_run_artifact_sha256": "3583f9159b9f0086d779728e8dc4d0b3d7a5874d680b000fd8e6eb37b4b08043",
       "K160_failed_hessian_audit": "results/d45_k160_fd_failure_46841947055.json",
       "K160_failed_hessian_audit_sha256": "f6232c0e123ff33b9862d7395031a8a336a09f155a100725bbab54c61d1be541"
+    },
+    {
+      "run": 46858032899,
+      "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
+      "scope": "Single adjacent D150 45-degree K160/M28 refinement from the actual stationary K144 field of run46841947055; original and all required physical-face gates retained.",
+      "completion_and_convergence": "Observed in progress: original field recovery succeeded and the single-level numerical step started. No K160 stationarity or convergence is asserted before actual output.",
+      "job_id": 143379592872,
+      "previous_run": 46841947055,
+      "previous_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9"
     }
   ],
   "rule_reads": {
@@ -336,7 +345,9 @@
       "notes/d45_k144_sampling.md": "95b9672bd9ebb0eb3475aa7fd9c25ae208728f4c9b608f991717b6a7f1b5a27b",
       "scripts/continue_d45_faces.py": "3485d5172c6639421f26ff791f57253fd8b8e691d53fb261abc3f6ed25507275"
     },
-    "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged."
+    "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged.",
+    "run": 46858032899,
+    "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f"
   },
   "D150_45_g4_basis_check": {
     "scope": "Read-only G4 basis construction, without changing the optimizer Basis. At K160/M28 and K192/M32 the five-ring basis matrices and original sliced-block six jets are exactly equal under the checked SciPy1.17.0 implementation. Original held_peak already constructs at most120 radial rings per block.",
