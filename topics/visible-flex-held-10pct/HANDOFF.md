@@ -4,11 +4,11 @@
 
 ## 规则、实际pull与恢复
 
-根blob **7995ed481ede27c17bd5bc67b80604612403a328**；题blob **97184886944bc839ebc52d95162523125f9608c8**。20:07 UTC宿主恢复；重新部分克隆并真实pull，先至0f3f9d20dc9c2359b5389357571563dedc1fc9ec，再于20:20至公开读头 **dc02a4cfa5af89bb7a2d07a86360f9d2261bc16b**，两次双README均空差。private于20:14实际pull至 **e498affce9f3fd7f652c8bc03690f5a9d831970e**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**不变，QUEUE仍本会话进行中。下一双pull不晚于21:05 UTC。
+根blob **7995ed481ede27c17bd5bc67b80604612403a328**；题blob **97184886944bc839ebc52d95162523125f9608c8**。20:48 UTC宿主再次重置/tmp与/dev/shm，workspace仍在。重新部分克隆后，公开20:50:40实际pull至公开读头 **cbcb41372f517f51ed1662e93ba3fdb226187d51**，private 20:55:03实际pull至 **71b84841a60b2791d6741955d24d0cec10f7cbb2**；两规及私库根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，QUEUE仍本会话进行中。下一双pull≤21:40 UTC。
 
-19:18–20:07宿主失效间持续重试及接口工作；接口核规不冒pull。此前每次实际/接口头与失败恢复保在[前H](https://github.com/Rogerhu12/math-research-public/blob/97fe0a30ea6a06dad0115fd6940f9f3c10be9a10/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链。根/题/母题/授权/H/open/log/notes已读。普通非force main推；非快进立即pull --rebase、读双README差、重推；完整证明即推，无额外审查门。H<10KB、普通MD<100KB、题<200MB；生成数组/证/网格不入git或Release，保存原源、必要小控制、run/SHA。
+全部此前实际/接口头、非快进空差和失败恢复保在[前H](https://github.com/Rogerhu12/math-research-public/blob/9ca9d03510e61cfd301571cb593a59fc9dd46a74/topics/visible-flex-held-10pct/HANDOFF.md)及历史链。根/题/母题/授权/H/open/log/notes已读；普通非force推，非快进立即实际pull --rebase、核双README差、重推到成功。完整证明即推，不设额外审查门。H<10KB、普通MD<100KB、题<200MB；生成数组/回执/网格不入git或Release，只保原源/必要小控制/run/SHA。
 
-public软链/tmp/held10-public-live-2010；private软链/tmp/held10-private-live-2010；旧public保/tmp/held10-public-rescue-2010。20:12盘满时只迁移自己的旧checkout，已释放。workspace三recovered目录仍在，生成件走/dev/shm。两原付费ZIP 15604015282/15623825128已再次下载并全部原SHA恢复到/dev/shm/held10-shared-paid/mesh，没重求原根；portable math在/tmp/held10-portable，C5991ba05/.so8265bcc5均原字。禁NumPy AVX512，BLAS不强制Haswell。
+public软链/tmp/held10-public-live-2048，private软链/tmp/held10-private-live-2048。原field7e6/geometry80c及39ad端全SHA恢复并持久保存 **held10-work/paid-minimal/**；后续无需再下载345MB原ZIP。R222肩24c亦同SHA恢复并留此目录。387严格端和证从成功Actions存 **held10-work/recovery-2048/inner-cone/**；新源/H另留小副本。portable /tmp/held10-portable C5991ba05/.so8265bcc5原字，禁NumPy AVX512、BLAS不强制Haswell；子进程显式-m held10_portable_main。只按冻结小控制恢复旧数组，不重付已登记全证。
 
 ## 当前完整闭族和固定目标
 
@@ -18,7 +18,6 @@ public软链/tmp/held10-public-live-2010；private软链/tmp/held10-private-live
 
 **R224/R225**：changed raw **9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7**。全帽严格Wiener端提升后与同raw整个常坡解析锥共二jet；R224全盘≤1.7716582e−8，R225实际c88全盘≤**1.4362569530197869e−8**。r_c=.6190173221336065内肩需新接合。c88全帽证93fb2e80在history-recovered/r225/generated/cert.json，实际worst=[347,1,0]，不是前1c4旧峰。R217同有限端外帽带≤7.055104e−12仅限其带。
 
-20:25仅重放原冻结小控制，replay_arc_cap --build-only在全部原SHA守卫后退出，f0c62/2c46准确恢复到/dev/shm/held10-r222-restore/r211/level。未重做旧全证。R213→24c及R214→R220→1c4→c88已全SHA恢复。R222最后子进程须显式-m held10_portable_main才保原幂算路；未放宽原SHA。解析锥新实装7e46ae74保原固定g/raw和接面（不冒旧8846原字），正跑新增Cartesian自由端。
 
 ## 已成内核、改后领和赤道入口
 
@@ -31,13 +30,15 @@ public软链/tmp/held10-public-live-2010；private软链/tmp/held10-private-live
 
 ## 正在实际推进的整肩、整帽
 
-内肩解析锥baseline8846ef42，turn s=1.5915310688212694，接面节点s_m=1.5949426040405668。旧frame fit07225独立峰1.2493155e−5失败。新e62fe20d/277aa243直接Cartesian Fourier×径样条，训练包括全部新断点，释放保g*左support m4/8和右共Z，每步真Γ/三Gram。新增原场尚待恢复后实际运行，不能提前宣称下降。
+**R234（da740305）已推**：255/256有限内端476b3ca3与24跨领[.280,.295]自身全原g≤1.556614e−12；自身外端32291fde严格Wiener提升后准确接同9ce5 R224锥，完整领≤**1.821925e−12**、K≤.361134、support≥1.1449098。合证37f4c95f；内圈可逐字接帽，不借R232未知解析内迹。history新476b3/真.018内核联合e293整帽连续≤4.012377e−9、K≤3.217178；新λ/高项完整深核亦实付，R235完整重放和正文发布中，继续至约1e−11。
 
-175/176有限锥有约9.87e−10真实角尾平台，改387/388左Hermite提升、右直接解析锥。46957370332/15469506仅raw与固定常数的小任务已queued；project_inner_cone_port、wiener_inner_cone_port、lift_inner_cone_port已公开。未输入真实肩时lift只条件有效。源码install_changed_cone.py原940e已补推004959f8。
+真肩turn s=1.5915310688212694，接面s_m=1.5949426040405668。原24c上新锥实装7e46（不冒旧8846逐字），130径/12角+support4/8/共同Z的23轮训练9.777e−6→4.436e−7，真装516e偏格74角/5904径峰**4.8895602e−7**，未达门。旧frame07225已失败。全部32原support控制14117df9保mean h=1及原g，材料弦最终重新支付；32导用独立闭式核至位置1.52e−14/角导8.03e−13。
 
-history九源dc79cccb入口joint_cap_replay.py绑定c88/93fb/7e6e/80c2/39ad/9ce5/a36f；先真峰有号谱，再联Cartesian径角控制、λ/高次内端/共同高度。R232自身.280端已数值六层加密，255/256有限物理三行全圈有理Gram≤1.628e−14；它到精确领的空间接合仍要单独支付，不能以数值接近作准确相等。
+387/388严格内端已成功，run **46957370332** / artifact **15650911201** / ZIP **d527a9a080a6009bdd43f5233f07b507a6b4348ff57be6391843a1d7eafe4016**。根本地与云的证 **576990d5e130d2c82c342d867db4d1c4e51e2cc57364ae9f600f4911bc2b0126**、端 **71a76ffe58b0bd5bad7c15e8f31b0d7af63fde11770ebf9d88cb9a6d55685943**逐字同；s行0/1/2的C0差≤2.907e−15/8.628e−14/1.069e−11，角一/二导亦付。全部175近似的真实高模下界≥1.35177e−11/9.77736e−10/6.59548e−8；不能停在旧约9.87e−10锥平台。R237由runs立即整理完整端口定理。
 
-geometry正K双Dirichlet原方程保全部窗、固定Z0=1.2312483464936272，用C³径septic重建C²周期Cartesian空间。四实细网整圈Gram真峰由1.964e−6降至2.184e−8；内/外坡未同时匹配。λ/相对Z/四高Taylor项真非线性已使内坡降至4.444e−7，外坡仍1.054e−5，继续外rim自由度；新增内端参数另付自己的严格≤5.217e−12内核证。不同raw分支不得互借。
+新install_inner_cone_port真正增加有限角空间并安装该端，保原中心和终端；保存右段仅辅助，最终以解析锥替换并付准确Hermite完成。重置前262d412f来自516e，现直接从已付24c恢复7e46后加宽，不重做m12试算。160径/28角/all32首次在首轮前内存退出137，无新数值结果；现改逐径点组装33个原Gram端列，与旧全阵小格逐字同（max差0），已保存新源，继续实际联解。新成功控制每轮另存workspace小副本。
+
+geometry仍以自己的新raw5b22和C³原高度/周期Cartesian双端BVP付全域；内/外坡约8.97e−8/1.429e−7、真Gram样值8.903e−9，未借c434/9ce5证。runs另在原正K二形双端BVP保留未夹的M/另一端N均值，真实新raw-Schur下降但右未入模仍9.15e−5；各自完整新帽/肩条件另付。
 
 ## 原c434领（区别于9ce5）
 
@@ -45,14 +46,10 @@ geometry正K双Dirichlet原方程保全部窗、固定Z0=1.2312483464936272，�
 
 **R226（9e1cd635）已推完整proof+六源**：双448/768完整signed残差真实完成；完整180段×30角带，448共证至.25350，768至**1007/4000=.25175**；末strip>.000147726、Re b>.36224、νz>.79347。回执bfb8b3e2/f655588e，真实共域双试场差7d477ec2；后续继续更深空间端或保原方程的双端DtN匹配，不冒完整帽。
 
-## 其他原云计算、网格与下一恢复
+## 其他云任务及接续
 
-原f519/g7dbe的16→1024七档已付；512→1024物理坡差2.123438617e−9、非均二阶8.965810269e−12，见seven-original-rk-physical。2048原根/全部1152FJ已付，缺组46932603740成功，physical143674930497已running step8（不再queued），不重付原根/组。
+原f519/g7dbe七档16→1024已付，512→1024物理坡差2.123438617e−9/非均二阶8.965810269e−12。2048根/全部1152FJ已付，恢复46932603740的physical143674930497正付全图/物理，不重求成功根。五PLY本地均<5MB并全边/时间16/32/64已付；云46950173926按run直查真实返回，勿重复触发。a253两正L1→9012 run46926134389/46926134488仍step9；M48新48H/肩已付、46934020091环仍step8；0f49完整46925750695全345成员同SHA，两轴缝仍约1.1e−6，只用各自新45。
 
-mesh同SHA portable全链f183/7f9/fe26/c434/3fc5及五PLY（最大2364495B）、全边/时间16/32/64本地全返，源环境SHA见canonical-mesh-replay。云 **46950173926**/69cceec6，pair143708868188仍queued；专用commit查询曾误空，直接查run，勿触发重复。
+workspace=/workspace/scratch/4d0141167f63。三个held10-*-recovered保原源/必要输入，原c434/3fc5在runs/results/keep-coupled-step。root全肩/云/顺序出版，history全帽，runs肩PDE，geometry原有号领/BVP。故障继续数学与可用接口；所有完成条件真正满足才改QUEUE并收尾。
 
-a253固定g25b77868两正L1→9012原run46926134389/46926134488仍step9；M48新48H全列已付，46934020091肩143650544044/art15640435753成功，环143650544243仍step8，双方真返后才付自己新native。0f49原46925750695/final15632086260全部345成员SHA同第三候选，两轴缝仍~1.1e−6，只用自身45。
-
-持久目录held10-{runs,history,geometry}-recovered；原c434/3fc5在runs/results/keep-coupled-step，field/geometry在/dev/shm/held10-shared-paid/mesh/paid/annulus。临时件若失去按原SHA恢复一次。root协调原场肩/云/顺序出版，runs肩原方程，history帽，geometry原有号领/DtN。故障继续推导和可用接口，完成门全真满足才改QUEUE收尾。
-
-本次续接重推规则读头（双README空差）：66692298fa45000d77866c543955117a90ceeb95、f32656aaeb403688abf0bbe3a3224b7fc4db1360、ad6dea217d24ffa86e59517e32a6ee63c99818a0、5792afbf8039ab737497206e63686fcfebe97577、4722ac5d946d2cc342129a7823ec53083d14c9ca、8bbd02e56b41c25244eeb397fd5af7c44aa5a5b2、5f4a77c6d311b620aecf655024c43e81a77ae35d、e2f223857df8b0e59763c85f5c008e670f995daa、5a15c32004d6ae6e61485fda80c61644276c6c82、3ea61423f0a916bf9219c2dd693338b70bc4cdc5、029ee917923fd3f75663c458a41fcaa33bf27cb1、8a16f7d6198c2afd8ee112b665e4006df526ab5e、df5eeef6bbbf924ca03b6b6fca5c3b1a18647b05、13d70736aef12bfa1aae2115a5f9f840d95c021a、d6f5a25fcf5d59057a4071470ba8ac3e5633fd98、dc02a4cfa5af89bb7a2d07a86360f9d2261bc16b。
+本次续接重推规则读头（双README空差）：2f61c9c2e2c9f83ac80c5c794823285eec051e6f、337de1c7c5dd5c1823988978e41c0dddc43ed2f2、cbcb41372f517f51ed1662e93ba3fdb226187d51。

@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R234](results/R234-resolved-changed-rim-collar-with-exact-outer-cone.md)：9ce5自身255/256有限内端476b3和24跨整领，直接全域有理Gram及自身Wiener外接至同R224解析锥，完整领≤1.821925e−12、K≤.361134、support≥1.1449098；内圈可逐字接帽，不借R232解析内迹。
+
 - [R226](results/R226-two-signed-angular-refinements-extend-the-exact-keep-collar-to-1007-over-4000.md)：原c434准确空间领用448/768两个真实signed Fourier参考、全部原C₃乘子/连续双残差，分别严格推进至.25350/.25175；768全域νz>.79347248。原连续方程解由局部Taylor与特征构造，参考之间全域差另给，不混有限场与准确解。
 
 - [R233](results/R233-actual-equator-entire-first-accelerating-turn.md)：原c434非线性赤道整个真实首加速弧的精确未投影等距C²嵌入、全角Galerkin收敛；|ℓ|≤.03174364424489925、K<3.185197、正支撑>.667595。其余肩与帽的闭合仍另付。

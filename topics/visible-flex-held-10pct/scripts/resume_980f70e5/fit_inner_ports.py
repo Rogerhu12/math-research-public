@@ -43,6 +43,29 @@ def eig(a):
     return np.stack([half+gap,half-gap])
 
 
+def port_columns(ports,z):
+    """Cache angular data without the angle/radius/port tensor."""
+    values=[]
+    for i in range(len(z)):
+        position,tangent,p,dz=ports.changes(z,i)
+        projected=np.column_stack([ports.a0[c]@p[c] for c in (0,1)])
+        derivative=np.column_stack([ports.a1[c]@p[c] for c in (0,1)])
+        values.append((projected,position-projected,derivative,tangent-derivative,dz))
+    return tuple(np.stack([v[k] for v in values],axis=-1) for k in range(5))
+
+
+def port_gram_columns(cache,ports,j,vx,tx,h,r,ga):
+    P,R,DP,DR,dz=cache
+    ds=np.zeros((len(P),3,len(dz)));dt=np.zeros_like(ds)
+    ds[:,:2]=P*ports.B[1][j]+R*ports.H[1][j]
+    ds[:,2]=-ports.B[1][j]*dz
+    dt[:,:2]=DP*ports.B[0][j]+DR*ports.H[0][j]
+    ss=(ds-ga[:,None,None]*dt)/h[:,None,None]
+    tt=dt/r[:,None,None]
+    dot=lambda a,b:np.einsum('na,nap->np',a,b)
+    return np.stack((2*dot(vx,ss),dot(vx,tt)+dot(tx,ss),2*dot(tx,tt)),axis=1)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ("grid","shoulder","out"):
@@ -112,12 +135,9 @@ def main():
         gb[-1]=1-mu*(minus+plus).sum()
         HH[-1,-1]=W[0].sum()+W[1].sum()
         band=np.zeros((6*m,nv))
-        JP=np.empty((n,nr,3,pcount))
-        for i in range(pcount):
-            vs,ts=ports.first_jet(z,i);ss=(vs-ga[:,:,None]*ts)/h[:,:,None];tt=ts/r[:,:,None]
-            dot=lambda x,y:np.einsum("trc,trc->tr",x,y)
-            JP[...,i]=np.stack((2*dot(vx,ss),dot(vx,tt)+dot(tx,ss),2*dot(tx,tt)),-1)
+        port_cache=port_columns(ports,z)
         for j in range(nr):
+            JP=port_gram_columns(port_cache,ports,j,vx[:,j],tx[:,j],h[:,j],r[:,j],ga[:,j])
             active=np.flatnonzero((B[j]!=0)|(D[j]!=0))
             ix=(active[:,None]*m+np.arange(m)).ravel()
             ds=(A[:,None,:]*D[j,active][None,:,None]
@@ -128,7 +148,7 @@ def main():
             local=np.zeros((len(ix),len(ix)))
             for b in (0,1,2):
                 row=np.einsum("ni,nij->nj",unit[b][:,j],JR)
-                pr=np.einsum("ni,nij->nj",unit[b][:,j],JP[:,j])
+                pr=np.einsum("ni,nij->nj",unit[b][:,j],JP)
                 w=W[b][:,j,None]
                 pw=w*pr
                 local+=row.T@(w*row)
