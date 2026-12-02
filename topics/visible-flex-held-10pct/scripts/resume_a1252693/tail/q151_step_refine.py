@@ -62,7 +62,7 @@ def bind_refinement(args,source,modes,depth):
     n=cfg['steps'];next_steps=args.nonlinear_steps
     # The two higher grids can start independently at the same authenticated RK128 root.
     # load_prior still checks strict nesting and all shared original coefficient words.
-    assert (n,next_steps) in ((16,32),(32,64),(64,128),(128,256),(128,512),(256,512))
+    assert (n,next_steps) in ((16,32),(32,64),(64,128),(128,256),(128,512),(256,512),(256,1024))
     assert cfg['linearSteps']==2048 and cfg['quadrature']==512 and cfg['spacing']==2
     assert rec['verified'] and (rec.get('verified_nonlinear_deep') or 'audit' in rec)
     assert rec['field']==source['annulus_sha256'] and rec['metric']==source['annulus_geometry']
@@ -136,15 +136,27 @@ def load_prior(batch,oldroot,oldwork,output):
              all_shared_geometry_coefficients_sha256=digest_common.hexdigest())
 
 
-def authentic_jacobian(b,Y,path,workers,span):
-    path.mkdir(parents=True,exist_ok=True);inp=path/'004.input';out=path/'004.output'
+def residual_word_receipt(ev):
+    result={}
+    for k in ('r','cut','end'):
+        a=np.ascontiguousarray(ev[k],dtype='<f8')
+        result[k]=dict(shape=list(a.shape),sha256=hashlib.sha256(a.tobytes()).hexdigest())
+    return result
+
+
+def final_input(b,Y,path):
+    path.mkdir(parents=True,exist_ok=True);inp=path/'004.input'
     buf=bytearray(b.raw);struct.pack_into('<i',buf,40,1)
     for j,off in enumerate(b.off):
         buf[off:off+16*b.m]=np.asarray(Y[j+1],'<f8').tobytes()
     h=hashlib.sha256(buf[:44]);h.update(memoryview(buf)[108:]);token=h.hexdigest();buf[44:108]=token.encode()
     if inp.exists():assert file_sha(inp)==hashlib.sha256(buf).hexdigest()
     else:inp.write_bytes(buf)
-    del buf
+    return inp,token
+
+
+def authentic_jacobian(b,Y,path,workers,span):
+    inp,token=final_input(b,Y,path);out=path/'004.output'
     note=out.with_suffix('.output.parallel.json')
     if not note.exists():
         subprocess.run([sys.executable,Path(__file__).with_name('q151_resume_batch.py'),'--work',b.work,
@@ -161,6 +173,7 @@ def main():
     ag=argparse.ArgumentParser(description=__doc__)
     for key in ('work','prior-work','prior-root','prior-boundary','prior-output','out','wire'):
         ag.add_argument('--'+key,type=Path,required=True)
+    ag.add_argument('--defer-final-input',action='store_true',help='Freeze the accepted state and complete original F/J input for independently computed stage shards.')
     ag.add_argument('--resume-state',type=Path)
     ag.add_argument('--coarsest-root',type=Path,help='Compare the two immediately coarser authenticated roots in this exact fine-grid residual')
     ag.add_argument('--workers',type=int,default=4);ag.add_argument('--span',type=int,default=18)
@@ -204,6 +217,13 @@ def main():
         save_json(state.with_suffix('.json'),dict(state=file_sha(state),binding=file_sha(w/'binding.json'),raw=row))
         hist.append(row);save_json(out/'history.json',hist);print('FINE ORIGINAL BLOCKS',row,flush=True)
         if ev['norm']<1e-9:
+            if a.defer_final_input:
+                inp,token=final_input(b,Y,wire/'final')
+                save_json(out/'accepted-final-input.json',dict(field=bound['annulus_sha256'],metric=bound['annulus_geometry'],
+                          steps=cfg['steps'],binding=file_sha(w/'binding.json'),state=state.name,state_sha256=file_sha(state),
+                          raw_state_only=row,raw_residual_words=residual_word_receipt(ev),original_input=file_sha(inp),original_token=token,rows=b.n*2*b.m+2*b.m,
+                          original_cli=file_sha(w/'batch'),parent_parallel_source=file_sha(w/'native-source-template/parallel_native_batch.py')))
+                return
             final=wire/'final';fresh=authentic_jacobian(b,Y,final,a.workers,a.span)
             assert fresh['blocks']==ev['blocks'] and min(fresh['A'],fresh['D'])>0
             fr=public_row(fresh);fr.update(fresh_jacobian=True,accepted_node_state=file_sha(state))
@@ -220,7 +240,9 @@ def main():
                 assert use['blocks']==ev['blocks'] and min(use['A'],use['D'])>0
             dx,bw=solve_graph(b,J,ev)
             for j in range(12):
-                trial=Y+(2.**(-j))*dx;v=b.run(trial,False)
+                trial=Y+(2.**(-j))*dx
+                if a.defer_final_input:trial[0,:b.m]=b.q
+                v=b.run(trial,False)
                 if min(v['A'],v['D'])>0 and v['norm']<ev['norm']:
                     row.update(step=2.**(-j),backward_error=bw);Y,ev=trial,v;break
             else:
