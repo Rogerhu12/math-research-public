@@ -1,7 +1,7 @@
 {
   "identity": "R938 single static near-stadium on the new slow positive and negative shoulder with a full regular spherical disk",
   "source_script": "scripts/r938_one_static_near_stadium_cap_with_exact_Codazzi_and_true_disk.py",
-  "source_git_blob": "170f5b9bb0497f1b09e3f5caa4ca2640d3c53c9b",
+  "source_git_blob": "c890dc1d67f61a873674e5cd8c2df2f973c6792a",
   "material_definition_git_blob": "bff60d3953aed3df6a0a327163b0da9e5b0b22fd",
   "curvature_budget": 3,
   "levels": [
