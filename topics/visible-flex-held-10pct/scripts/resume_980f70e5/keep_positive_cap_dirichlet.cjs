@@ -85,8 +85,8 @@ function dirichlet(raw,geo,inner,outer,options={}){
    };
  }
  function add(x,a,y){for(let i=nt;i<nt*nr;i++)x[i]+=a*y[i];}
- function gmres(rhs,co){
-   const prec=prepare(co),d=new Float64Array(size),r=Float64Array.from(rhs),base=Math.sqrt(dot(rhs,rhs));let rel=1;
+ function gmres(rhs,co,existing=null){
+   const prec=existing||prepare(co),d=new Float64Array(size),r=Float64Array.from(rhs),base=Math.sqrt(dot(rhs,rhs));let rel=1;
    for(let cycle=0;cycle<9&&rel>1e-8;cycle++){
      const beta=Math.sqrt(dot(r,r)),max=22,H=Array.from({length:max+1},()=>new Float64Array(max)),Q=[r.map(x=>x/beta)],P=[],G=new Float64Array(max+1),c=[],s=[];
      let m=0;G[0]=beta;
@@ -116,15 +116,35 @@ function dirichlet(raw,geo,inner,outer,options={}){
    }if(!accepted)break;
  }
  let J=evaluate(z);
- function port(j,ref){
-   let A=J.jets.der.subarray(j*nt,(j+1)*nt),res=[],max=0;
+ function port(j,ref,derivative=J.jets.der){
+   let A=derivative.subarray(j*nt,(j+1)*nt),res=[],max=0;
    for(let i=0;i<nt;i++){let ex=ref.reduce((s,v,m)=>s+v*Math.cos(2*m*i*pi/nt),0);res[i]=A[i]-ex;max=Math.max(max,Math.abs(res[i]));}
    let signed=Array.from({length:nt/2},(_,m)=>res.reduce((s,v,i)=>s+v*Math.cos(2*m*pi*i/nt),0)*(m?2:1)/nt);
    let nyquist=res.reduce((value,x,i)=>value+((i&1)?-x:x),0)/nt;
    let sine_leak=0;for(let j=1;j<nt;j++)sine_leak=Math.max(sine_leak,Math.abs(res[j]-res[nt-j])/2);
    return {maximum:max,signed,nyquist,sine_symmetry_roundoff:sine_leak};
  }
- return {nr,nt,maxOuter,inner_offset:offset,original_residual:maxabs(J.F),minimum_concavity:J.definite,minimum_vertical:J.vertical,
+ const extra={};
+ if(options.field){
+   extra.material={radial:Array.from(r),theta:Array.from({length:nt},(_,k)=>pi*k/nt),relative_height:Array.from(z),base};
+ }
+ if(options.variations){
+   const prec=prepare(J.coeff),solvePort=rhs=>{
+     const set=new Float64Array(size),lo=rhs.inner_height,hi=rhs.outer_height;
+     for(let j=0;j<=nr;j++)for(let k=0;k<nt;k++){
+       let p=(r[j]-a)/(b-a),t=0;
+       const n=Math.max(lo.length,hi.length);
+       for(let m=0;m<n;m++)t+=((1-p)*(lo[m]||0)+p*(hi[m]||0))*Math.cos(2*m*pi*k/nt);
+       set[j*nt+k]=t;
+     }
+     let defect=linear(set,J.coeff),correction=gmres(defect.map(v=>-v),J.coeff,prec);
+     add(set,1,correction.d);let d=jets(set).der,raw=linear(set,J.coeff);
+     return {label:rhs.label,relative_linear_residual:correction.rel,max_linear_residual:maxabs(raw),
+       inner:port(0,rhs.inner_radial,d),outer:port(nr,rhs.outer_radial,d)};
+   };
+   extra.variations=options.variations.map(solvePort);
+ }
+ return {...extra,nr,nt,maxOuter,inner_offset:offset,original_residual:maxabs(J.F),minimum_concavity:J.definite,minimum_vertical:J.vertical,
          inner:port(0,inner[1]),outer:port(nr,outer.radial.slice(0,Math.floor(maxOuter/2)+1)),history:hist};
 }
 if(typeof module!=="undefined")module.exports={dirichlet};

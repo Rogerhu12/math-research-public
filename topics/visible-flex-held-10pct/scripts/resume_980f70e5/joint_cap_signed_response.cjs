@@ -34,12 +34,12 @@ function physics(A,coefficients){
  return A.res.map((v,i)=>v+A.rows[i].reduce((z,x,j)=>z+x*coefficients[j],0));
 }
 
-function derivativePacket(raw,geo){
+function derivativePacket(raw,geo,allPlanar=false){
  const {solve,hex}=require("./raw100_inward_height.cjs");
  const {dirichlet}=require("./keep_positive_cap_dirichlet.cjs");
  const {inner}=require("./keep_extended_taylor_port.cjs");
  const {changedRaw,changedPlanar}=require("./joint_cap_raw_dirichlet.cjs");
- const zModes=Array.from({length:16},(_,i)=>2*i+2),pModes=[20,22,24,26],scale=[2e-5,5e-5,5e-5,5e-5,5e-5,1e-8];
+ const zModes=Array.from({length:16},(_,i)=>2*i+2),pModes=allPlanar?zModes:[20,22,24,26],scale=[2e-5,5e-5,5e-5,5e-5,5e-5,1e-8];
  const options={nr:144,nt:128,maxOuter:100},core=inner();
  const edge=curve=>solve(curve,geo,{nodes:1024,modes:112,step:.00013,stop:.2566,orders:128}).records.at(-1);
  const originalEdge=edge(raw),base=dirichlet(raw,geo,core,originalEdge,options),material=[],polar=[];
@@ -63,6 +63,6 @@ function derivativePacket(raw,geo){
 if(require.main===module){
  const fs=require("node:fs"),crypto=require("node:crypto"),[initial,geometry,out]=process.argv.slice(2),read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex");
  if(sha(initial)!=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"||sha(geometry)!=="acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5")throw Error("Wrong raw curve or fixed metric input");
- const d=derivativePacket(read(initial),read(geometry));d.source=sha(__filename);d.inputs=[sha(initial),sha(geometry)];fs.writeFileSync(out,JSON.stringify(d)+"\n");
+ const d=derivativePacket(read(initial),read(geometry),process.argv.includes("--all-planar"));d.source=sha(__filename);d.inputs=[sha(initial),sha(geometry)];fs.writeFileSync(out,JSON.stringify(d)+"\n");
 }
 module.exports={derivativePacket};
