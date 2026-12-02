@@ -133,10 +133,12 @@ def protected_chart(period, width, outer_height, s, y, angle_constant, normalize
         z += fac*sn*real
         ps += fac*q*cs*real
         py += fac*q*sn*imag
-    r = (-unit*(a-bound)).exp()
-    den = 1-(-2*unit*(modes+1)*a).exp()
-    e0 = (4*a/den * r**(modes+1)/(1-r)).upper()
-    e1 = (4*a*unit/den * r**(modes+1)*((modes+1)-modes*r)/(1-r)**2).upper()
+    gap = positive(unit*(a-bound), "strict protected-strip margin")
+    r = (-gap).exp()
+    one_minus_r = positive(-(-gap).expm1(), "geometric tail denominator")
+    den = positive(-(-2*unit*(modes+1)*a).expm1(), "hyperbolic tail denominator")
+    e0 = (4*a/den * r**(modes+1)/one_minus_r).upper()
+    e1 = (4*a*unit/den * r**(modes+1)*(1+modes*one_minus_r)/one_minus_r**2).upper()
     f0,f1 = symmetric_error(e0),symmetric_error(e1)
     return dict(p=p+f0,Z=z+f0,p_s=ps+f1,p_y=py+f1,Z_s=-py+f1,Z_y=ps+f1,
                 coordinate_tail_upper=e0,individual_derivative_tail_upper=e1)
