@@ -100,7 +100,10 @@ jobs:
           source=request["source_ref"]
           assert re.fullmatch("[0-9a-f]{40}",source)
           checked=json.loads((task/request["software_check_receipt"]).read_text())
-          assert checked["status"]=="passed" and checked["test_source_commit"]==source
+          qa_source=checked.get("test_source_commit")
+          source_is_reviewed_epoch=(request.get("strict_epoch_qa_receipt") and
+              qa_source=="093b3bdce9144e775fbf868f15e6754bb9cdf166" and request.get("resume_run_id"))
+          assert checked["status"]=="passed" and (qa_source==source or source_is_reviewed_epoch)
           assert any(x["entrypoint"]=="check_amplitude_native_cycle_c813950b.py" and x["passed"] and x["exit_code"]==0 for x in checked["checks"])
           assert re.fullmatch("[A-Za-z0-9_.-]+",request["case_id"])
           assert re.fullmatch("[A-Za-z0-9_.-]+",request["level"])
@@ -182,7 +185,35 @@ jobs:
               if not path.is_relative_to(task/"results"):
                   raise ValueError("Invalid QA receipt location")
               check=json.loads(path.read_text())
-              if check.get("status")!="passed" or check.get("test_source_commit")!=env["CYCLE_SOURCE"]:
+              tested=env["CYCLE_SOURCE"];boundary_check=None
+              if cfg.get("strict_epoch_qa_receipt"):
+                  import sys
+                  frozen=Path(env["FROZEN"]).resolve()
+                  sys.path.insert(0,str(frozen/"scripts"))
+                  from amplitude_phase_migration_c813950b import REFERENCE_093, REFERENCE_QA_DIR, REFERENCE_QA, STRICT_UPGRADE, verify_reference_qa
+                  if not (enabled and phase and env.get("RESUME_ID") and tested!=REFERENCE_093):
+                      raise ValueError("Reference-source QA applies only to an explicit new strict epoch")
+                  if (relative!=REFERENCE_QA_DIR+"/"+REFERENCE_QA["native_phase_and_default"][0] or
+                          cfg.get("strict_zero_qa_receipt")!=REFERENCE_QA_DIR+"/"+REFERENCE_QA["strict_zero_driver"][0]):
+                      raise ValueError("Explicit original strict and phase software receipts are required")
+                  proof=verify_reference_qa(frozen,task)
+                  transition=json.loads((Path(env["BUNDLE"])/"phase_migration.json").read_text())
+                  if (transition.get("schema")!=2 or transition.get("algorithmic_changes")!=STRICT_UPGRADE or
+                          transition.get("new_source")!=tested or transition.get("reference_qa")!=proof):
+                      raise ValueError("The sealed strict epoch is not the requested source transition")
+                  boundary_path=(task/cfg["strict_epoch_qa_receipt"]).resolve()
+                  if (not boundary_path.is_relative_to(task/"results") or
+                          hashlib.sha256(boundary_path.read_bytes()).hexdigest()!=cfg.get("strict_epoch_qa_sha256")):
+                      raise ValueError("Invalid new migration QA receipt identity")
+                  boundary_check=json.loads(boundary_path.read_text())
+                  entry="check_amplitude_strict_epoch_c813950b.py"
+                  test,=[q for q in boundary_check["checks"] if q["entrypoint"]==entry]
+                  if (boundary_check.get("test_source_commit")!=tested or boundary_check.get("status")!="passed" or
+                          test["passed"] is not True or test["exit_code"]!=0 or
+                          test["entrypoint_sha256"]!=hashlib.sha256((frozen/"scripts"/entry).read_bytes()).hexdigest()):
+                      raise ValueError("New migration boundary has not passed on its actual frozen source")
+                  tested=REFERENCE_093
+              if check.get("status")!="passed" or check.get("test_source_commit")!=tested:
                   raise ValueError("Strict cycle QA has not passed on the frozen numerical source")
               strict_check=check
               strict_relative=cfg.get("strict_zero_qa_receipt")
@@ -191,7 +222,7 @@ jobs:
                   if not strict_path.is_relative_to(task/"results"):
                       raise ValueError("Invalid supplemental strict-zero QA receipt location")
                   strict_check=json.loads(strict_path.read_text())
-                  if strict_check.get("status")!="passed" or strict_check.get("test_source_commit")!=env["CYCLE_SOURCE"]:
+                  if strict_check.get("status")!="passed" or strict_check.get("test_source_commit")!=tested:
                       raise ValueError("Supplemental strict-zero QA has not passed on the same numerical source")
               scripts=Path(env["FROZEN"])/"scripts"
               required={"native_cycle":"check_amplitude_native_cycle_c813950b.py"}
@@ -210,10 +241,12 @@ jobs:
                       raise ValueError("Missing passing frozen cycle software test: "+key)
               for file in checked_files:
                   source_check=strict_check if file=="amplitude_strict_zero_alias_c813950b.py" else check
+                  if boundary_check and file in ("amplitude_phase_migration_c813950b.py","amplitude_cycle_segment_c813950b.py"):
+                      source_check=boundary_check
                   if source_check["script_sha256"].get(file)!=hashlib.sha256((scripts/file).read_bytes()).hexdigest():
                       raise ValueError("Strict cycle solver source differs from tested software: "+file)
           PYCODE
-          python "$FROZEN/scripts/check_amplitude_native_cycle_c813950b.py"
+          env -u Q151_LAUNCH_PARAMETER_PATH python "$FROZEN/scripts/check_amplitude_native_cycle_c813950b.py"
           python "$FROZEN/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
       - name: Advance only from native equilibria
         run: |
