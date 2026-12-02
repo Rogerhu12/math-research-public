@@ -109,6 +109,7 @@ def catalog(paths,cfg):
                               weak_boundary_requires_radial_second_variation=abs(f(low))<=cfg["force_tolerance_N"])
             profiles.append(dict(receipt=str(path),receipt_sha256=digest(path),source_commit=d.get("source_commit"),
                 run_id=d.get("run_id"),size=d["size"],h_mm=float(d["h_mm"]),alpha_deg=angle,
+                native_quadrature=d.get("parameters",{}).get("native_quadrature"),
                 mesh=list(mesh_key(d["mesh"])),frame=d["mesh"].get("frame",d.get("frame","area_eckart")),level=d["level"],level_order=d.get("level_order"),direction=d.get("continuation_direction"),
                 roots=roots,sampled_zero_force_C_mm=zeros,negative_conditional_samples=negative,
                 boundary=boundary,samples=samples))
@@ -168,6 +169,10 @@ class Corrector:
         from amplitude_free_spline import FreeShell
         from run_amplitude import provenance
         self.args,self.cfg,self.profile=args,cfg,profile
+        source_params=json.loads(Path(profile["receipt"]).read_text()).get("parameters",{})
+        self.quad_config=source_params.get("native_quadrature")
+        self.rb=dict(order=source_params.get("readback_gauss",cfg["independent_readback"]["order"]),
+                     n_angle=source_params.get("readback_n_angle",cfg["independent_readback"]["n_angle"]))
         self.h0,self.h1=args.h_bracket
         self.c0,self.c1=args.C_bracket
         n,m,g,stride,radial,family=args.mesh
@@ -181,7 +186,8 @@ class Corrector:
         self.initial_ch=(candidate.get("seed_C_mm"),candidate.get("seed_h_mm")) if candidate else (None,None)
         self.prov=provenance(args.parameters,args.cache)
         self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
-        self.prov.update(seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
+        self.prov.update(native_quadrature=self.quad_config,readback=self.rb,
+                         seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
                          seed_source=profile["source_commit"],seed_run=profile["run_id"])
         self.cache={}
         self.records=[]
@@ -220,7 +226,8 @@ class Corrector:
                 xs,records,audits=polish_many(self.base,[x],[ctrl],cache=args.cache,
                     order=old.get("readback_gauss",4),n_angle=old.get("readback_n_angle",256),
                     tolerance=old.get("stationarity_tolerance",2e-5),
-                    max_steps=old.get("native_polish_max_steps",8),stability=True)
+                    max_steps=old.get("native_polish_max_steps",8),stability=True,
+                    **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
                 nr,au=records[0],audits[0]
                 if (not au.get("native_stationarity_pass") or not au.get("stable_computed_tangent")
                     or abs(nr["U_J"]-seed["U_J"])>max(1e-8,2e-5*abs(seed["U_J"]))
@@ -285,11 +292,12 @@ class Corrector:
             raise BranchFailure("conditional solve failed on candidate branch")
         if getattr(self.args,"native",False):
             from amplitude_native_polish import polish_many
-            rb=self.cfg["independent_readback"]
+            rb=self.rb
             ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
             xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
                     n_angle=rb["n_angle"],tolerance=self.cfg["stationarity_tolerance"],max_steps=8,
-                    stability=True,return_tangents=True)
+                    stability=True,return_tangents=True,
+                    **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
             rec.update(U_J=nat["U_J"],force_N=nat["radial_force_N"],
                        projected_residual=nat["projected_gradient_dual_norm"],
@@ -411,8 +419,10 @@ class Corrector:
         result["larger_C_root_is_minimum"]=bool(high_min)
         result["pair_disappears_as_h_increases"]=bool(side<0)
         m=self.model(float(h))
-        rb=cfg["independent_readback"]
-        native=readback_many(m,[x],cache=self.args.cache,order=rb["order"],n_angle=rb["n_angle"])[0]
+        rb=getattr(self,"rb",cfg["independent_readback"])
+        qcfg=getattr(self,"quad_config",None)
+        native=readback_many(m,[x],cache=self.args.cache,order=rb["order"],n_angle=rb["n_angle"],
+                             **({"quadrature_config":qcfg} if qcfg is not None else {}))[0]
         theta=np.deg2rad(2*self.args.alpha)
         Fn=float(native["dU_dqx_N"]*np.cos(theta)+native["dU_dqy_N"]*np.sin(theta))
         result["native"]=dict(force_N=Fn,projected_residual=native["projected_gradient_dual_norm"],
@@ -489,13 +499,16 @@ def refine(args,cfg):
         result=dict(status="continuation_unresolved",reason=str(exc))
     if corrector is not None:
         base.update(provenance=corrector.prov,conditioned_evaluations=corrector.records)
-    return dict(base,candidate_window=window,level=profile["level"],level_order=profile["level_order"],**result)
+    return dict(base,candidate_window=window,level=profile["level"],level_order=profile["level_order"],
+                native_quadrature=profile.get("native_quadrature"),**result)
 
 
 def compare(a,b,cfg):
     out=dict(coarse_status=a["status"],fine_status=b["status"],pass_gate=False)
     if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
         return dict(out,reason="body-frame and azimuth observable mismatch")
+    if a.get("native_quadrature")!=b.get("native_quadrature"):
+        return dict(out,reason="physical output integration rules differ")
     identity=("size","alpha_deg","direction","larger_C_root_is_minimum","pair_disappears_as_h_increases")
     if a["status"]!="mesh_local_radial_fold" or b["status"]!="mesh_local_radial_fold":
         return dict(out,reason="both levels need independently verified local folds")
