@@ -8,7 +8,7 @@
 
 固定53d的R435完整包已恢复，256径、角85→91、23644真实未知六步至707d7b49；四独网实际峰降至44.95857315ppm。新的全域误差证正在分胞，不能把有限网报成≤1ppm或全部时间加密完成；继续同一完整g实际非线性下降，已有R434/R435结论不重跑。[六步记录](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md) 随后同层54列8步实际接受至03cc8e40，第4/5网降至38.65689141/38.62772607ppm；[八步记录](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)。五网均入后继，自己的全域/管未付。 后继已真加密到512径/97角/50274系数并保五网加入第六，六步e7439399的六网峰最高38.1329488ppm；[真实嵌套精化](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。自己的连续全域及正K分支仍待，继续解决实际38ppm平台。同层联合峰两步到1c6f6f97、最高37.74696614ppm，全部六网保留且单网反弹显列；[两步](notes/2026-12-02-2f975-root-two-joint-peak-steps.md)。这不支付正K分支或全域。
 
-[R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)已排e743的C²近邻精确实现，真实a925修复两条正K圈的整角整时II正定；5018ppm有限Gram为明确的恢复代价。继续同53d完整XYZ下降，不能回到已排符号邻域只压采样误差。
+[R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)已排e743的C²近邻精确实现，真实a925修复两条正K圈的整角整时II正定；5018ppm有限Gram为明确的恢复代价。继续同53d完整XYZ下降，不能回到已排符号邻域只压采样误差。 实际476变量五步0a81到3953.271099ppm，两整圈严格正定保留；[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)。
 
 固定b11c保留R464两翼各13/65片（v≥.928），其余放入真实闭返：567→2340→7905未知已真求解。R465已经给前三场各自正δE及≥5%材料比；第三982bb3d1由真实点严格排10%reach，不能继续用旧场做更密管证。12步实际改形cb3dc7ae修掉该点，自己D≤3.698274472122、材料比≥.052945007308、δE≥.075975419036；234000点独网G=.234988100519/K2.753691201仍仅数值证据。下一付自身连续全时嵌入/管，并真实降低整个闭面的固定Gram。[热点与修复](notes/2026-12-02-2f975-closure-repair-curvature-contact.md) 后继a5b6再7步，继而真实加角/时间到11718未知、五网五步fde44，独网G=.232750462002/K2.735148837。但两场各自初弦及同一非末时点严格给inf_t reach/D≤.099528597066/.099814639695，均排10%；[五步与有向排除](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。下一真修该时空点及全部旧物理债，停止对失败场作全管证；之后依[R466](results/R466-separate-parallel-embeddings-give-a-normal-tube.md)继续逐叶。
 
