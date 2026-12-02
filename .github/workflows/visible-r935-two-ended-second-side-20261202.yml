@@ -1,0 +1,146 @@
+name: R935 second continuous detuning side with actual physical panel fields 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r935-two-ended-second-side-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-r935-two-ended-second-side-20261202.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  solve:
+    strategy:
+      fail-fast: false
+      matrix:
+        eps: [0.0625]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    env:
+      EPS: ${{ matrix.eps }}
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-r935-two-ended-second-side-20261202.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-r935-two-ended-second-side-20261202.json
+            /topics/visible-flex-new-mechanism/computations/r935-two-ended-actual-partial-state-20261202.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Receive the original thick reference and verify source identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git rev-parse HEAD
+          id=$(jq -er '.static.artifact' "$PROJECT/$CFG")
+          hash=$(jq -er '.static.sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er '.static.bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o static.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  static.zip" | sha256sum -c -
+          test "$(wc -c <static.zip)" -eq "$bytes"
+          unzip -p static.zip summary.json > static.json
+          test -s static.json
+          id=$(jq -er --arg eps "$EPS" '.received_rings[$eps].artifact' "$PROJECT/$CFG")
+          hash=$(jq -er --arg eps "$EPS" '.received_rings[$eps].sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er --arg eps "$EPS" '.received_rings[$eps].bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o ring.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  ring.zip" | sha256sum -c -
+          test "$(wc -c <ring.zip)" -eq "$bytes"
+          unzip -p ring.zip summary.json > ring.json
+          test -s ring.json
+          id=$(jq -er --arg eps "$EPS" '.received_continuous[$eps].artifact' "$PROJECT/$CFG")
+          hash=$(jq -er --arg eps "$EPS" '.received_continuous[$eps].sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er --arg eps "$EPS" '.received_continuous[$eps].bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o continuous.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  continuous.zip" | sha256sum -c -
+          test "$(wc -c <continuous.zip)" -eq "$bytes"
+          unzip -p continuous.zip summary.json > continuous.json
+          hash=$(jq -er --arg eps "$EPS" '.received_continuous[$eps].summary_sha256' "$PROJECT/$CFG")
+          echo "$hash  continuous.json" | sha256sum -c -
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_text())
+          def blob(raw):
+              return hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()
+          source=root/'scripts/r935_two_ended_polar_work_on_the_continuously_tracked_ring.py'
+          assert blob(source.read_bytes())==cfg['source_git_blob']
+          print('SOURCE_SHA256',hashlib.sha256(source.read_bytes()).hexdigest(),source.name)
+          for path,wanted in cfg['dependency_blobs'].items():
+              assert blob((root/path).read_bytes())==wanted,path
+          for path,wanted in cfg['source_sha256'].items():
+              assert hashlib.sha256((root/path).read_bytes()).hexdigest()==wanted,path
+          raw_ring=Path('ring.json').read_bytes()
+          prior=cfg['received_rings'][os.environ['EPS']]
+          assert hashlib.sha256(raw_ring).hexdigest()==prior['summary_sha256']
+          ring=json.loads(raw_ring)
+          for row in ring['levels']:
+              small=dict(grid=row['grid'],status=row.get('status'),selected=row.get('selected'),
+                center_columns=ring.get('center_columns'),same_side=row.get('same_side_actual_intervals'),
+                measurements=[])
+              for q in row.get('detuned',[])+row.get('same_side_root_refinements',[]):
+                  m=q.get('measurement',{})
+                  if 'work' in m:
+                      w=m['work']
+                      small['measurements'].append(dict(parameters=m['actual_parameters'],indices=m['indices'],
+                         lambda5=w['lambda5'],O5=w['restored_full'],product=w['pole_subtracted_product'],
+                         q=w['q'],canonical_ratio=m['ray']['spectral_equatorial_ratio']))
+              print('R935_ACTUAL_RING_SOURCE '+json.dumps(small,separators=(',',':')),flush=True)
+          for path in sorted((root/'scripts').glob('r935_continuous*.py')):
+              print('SOURCE_SHA256',hashlib.sha256(path.read_bytes()).hexdigest(),path.name)
+          PY
+      - name: Read previous actual panel diagnostics without repeating its solve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          id=$(jq -er '.received_panel.artifact' "$PROJECT/$CFG")
+          hash=$(jq -er '.received_panel.sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er '.received_panel.bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o panel.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  panel.zip" | sha256sum -c -
+          test "$(wc -c <panel.zip)" -eq "$bytes"
+          unzip -p panel.zip summary.json > previous-panel.json
+          hash=$(jq -er '.received_panel.summary_sha256' "$PROJECT/$CFG")
+          echo "$hash  previous-panel.json" | sha256sum -c -
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          prior=json.loads(Path('previous-panel.json').read_text())
+          for target in prior['targets']:
+              for row in target['readings']:
+                  b=row['boundary_problems_by_mode']
+                  values={}
+                  for k in ('source_relative_offnode_defect','full_terms_relative_offnode_defect','successive_solution_relative_max','successive_derivative_relative_max'):
+                      values[k]=max((y['meshes'][-1].get(k,0),y['mode'],y['border']) for y in b)
+                  values['original_DCT_relative_defect']=max((y['original_DCT_relative_defect'],y['mode'],y['border']) for y in b)
+                  record=dict(grid=row['grid'],physical_grams=row['physical_grams'],worst=values,projection5=row['work']['projections']['5'],ray=row['ray_reread'])
+                  print('R935_PREVIOUS_PANEL_READING '+json.dumps(record,separators=(',',':')),flush=True)
+          print('R935_PREVIOUS_PANEL_SCIENTIFIC_EVALUATIONS 0',flush=True)
+          PY
+      - name: Solve the new continuous detuning side on three fixed-input physical grids
+        run: |
+          python "$PROJECT/scripts/r935_two_ended_polar_work_on_the_continuously_tracked_ring.py" --config "$PROJECT/$CFG" --static static.json --ring ring.json --continuous continuous.json --prior "$PROJECT/computations/r935-two-ended-actual-partial-state-20261202.json" --out result
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: two-ended-second-side-${{ matrix.eps }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7

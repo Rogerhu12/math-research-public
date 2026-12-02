@@ -92,3 +92,10 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 [实际新返回](notes/2026-12-02-actual-radius-panel-and-exact-shape-returns.md)：18个真权半径候选best reach/D=.09842005仍薄，直接接完整8心后态启动全CGAL皮面Hodge/真材料膜/有限步三Gram，不能把finite图当连续C²族。双端分片已恢复真实场，但固定g三网O5趋−662.69而非0、ODE缺陷仍3.14e−5，不嫁接旧DCT零点。74变量虽恒保指定Gauss/形界，真实Gram153697/XYZ .9315仍未合；肩导数独立加密确下降，真后态全保，接新物理角速/真正全盘解。
 
 [全时Hodge充分证书](results/R935-spherical-Hodge-derivatives-and-a-whole-time-material-and-reach-test.md)已证C¹误差、真材料幅传递和近远对的全reach；仍须实际统一时空界与足够宏幅/厚余量。任何局部或短态都未关闭A的完成量词。
+
+
+## 2026-12-02：真实归一curl、任意Cartesian参考和固定标记图
+
+[宏幅实返及闭皮修复](notes/2026-12-02-actual-macro-drive-and-full-skin-build-recovery.md)：58真材比.11426但Gram6.508，不能用小分子替代2C/(S·area)。先读实际S全时及反射轴点，再改归一化全方程；另固定原非轴50R，锚定核/正积因子/全三分量反射X20/32和真实闭合同时读。闭皮CGAL第一次编译失败科学0，改公开类型立即继续。[固定标记双调和图](results/marked-harmonic-full-metrics-and-their-material-derivative.md)给全g等价及Jac，不以有限cochain冒平滑全族。
+
+Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853/全XYZ规则极验证，线性根不代有限族。两端只算新2侧，旧.5所有物理诊断只读；须真分支异号及误差控制后才可夹连续根。

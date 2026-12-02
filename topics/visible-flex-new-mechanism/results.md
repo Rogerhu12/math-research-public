@@ -93,3 +93,6 @@
 
 
 - **2026-12-02 / 全时证书转移定理已证明**：[球面Hodge导数、真材料幅和全reach检验](results/R935-spherical-Hodge-derivatives-and-a-whole-time-material-and-reach-test.md)以圆Killing场给真正C¹误差，独立位置与完整O3下读、近点固有测地线及远点时空net导出全时厚嵌入充分条件；实际宏幅族仍待满足。[新三实际返回](notes/2026-12-02-actual-radius-panel-and-exact-shape-returns.md)保全部费用/失败/必要后态。
+
+
+- **2026-12-02 / 闭torus完整g刻画与变分已证明**：[固定标记双调和图及真实材料导数](results/marked-harmonic-full-metrics-and-their-material-derivative.md)给两共形参数加完整λ平移的精确判据、真实Poisson形导与有限PL/全Gram的独立职责。实际闭皮共g仍待求。[实际macro失败及执行修复](notes/2026-12-02-actual-macro-drive-and-full-skin-build-recovery.md)保全部科学费用与必要后态。

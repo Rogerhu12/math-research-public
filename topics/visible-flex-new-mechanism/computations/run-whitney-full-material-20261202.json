@@ -17,7 +17,7 @@
     "scripts/torsion_helix_whitney_constrained_center_repair.py": "d6daf24e7762258184f54b93e60e3eac29643c69",
     "scripts/torsion_helix_whitney_weighted_lifts.py": "c3dc84099ef671fd04e2c26bbe304b1c114e4f35",
     "scripts/torsion_helix_skin_actual_state.py": "5a6755c408d9156d1eb6f874c39a5d13a39e3fee",
-    "scripts/torsion_helix_skin_mesh.cpp": "b3314a06089a210bb082fb3b637ec0ccf730193d",
+    "scripts/torsion_helix_skin_mesh.cpp": "107451b5470ae876b551a3dc56e423f288953141",
     "scripts/torsion_helix_skin_mesh_hodge.py": "9153157e5f41e8d9690f2cdf893e7ed72d9ddd28",
     "scripts/torsion_helix_skin_membrane.py": "708cedd4493b48e198cc381b07a89184b35232a1"
   },
@@ -86,5 +86,7 @@
     "sha256": "b20758361112089b3c2f0fec63e074c61b2c4de0198e8fba1b0f22721edf24d7",
     "summary_sha256": "934a9a56ba810a655c438b710834de1b41c6d3bb3ada5b3a837cb28a55d7a0ee",
     "input": "computations/whitney-radius-actual-state-20261202.json"
-  }
+  },
+  "native_helper_source_commit": "f05cb3afde9d855a38b731de96942df7ee7e0541",
+  "native_helper_repair": "CGAL5.6 nested aliases in derived class are private; use the public triangulated_mixed_complex return type and its public Point/Cell_handle aliases. Previous run46894584267 ended during compilation; scientific evaluations zero."
 }
