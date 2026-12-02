@@ -322,3 +322,5 @@
 - [实际signed3的全初管与自身弱终腰窗](notes/2026-12-02-actual-signed-material-tube-and-its-own-weak-window.md)：112bit/32→64→128完整有向盖；h47/400真实曲率严格失厚，h1/200真初管通过、D≤2.00520884。自身χ2.57486的弱窗pK/5>.41426而上界<.11825，指定旧终oval仍不可能；固定外部尚未排所有局部修复。summary b3dd1220/art15666205016，不能当有限幅闭族。
 
 - [真实静态腰的有限角试空间严格障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)：κ只进入l、而m/n为有限三角多项式时，两个不同真常κ区间经解析唯一性使正K Gauss不可能；k≤32及规定谱预算4下uniform Gauss误差>.23。c890未运行，已改用三型全部含真nonFourier角函数和全π周期球盘逆；仅排该表示，未排单态机制或材料。
+
+- [新有界负转角帽首次真实三阶与条件五阶](notes/2026-12-02-actual-bounded-negative-turn-first-cubic-and-conditional-fifth.md)：46984655394冻结唯一物理主弧后三容差/40–64角点，一阶真极误差一致；I3≈519809.61445、实际三阶Robin≈−44879.47357稳定未闭。全物理后态和真球盘均保存；I5≈2.4765e9仅条件值，未把数值0当有向精确根。已有D<2.38/reach≥.25初态解析证仍独立。
