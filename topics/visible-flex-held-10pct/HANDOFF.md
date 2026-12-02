@@ -4,12 +4,12 @@
 
 ## 授权、规则和读头
 
-- 双仓已真实部分clone/sparse/pull；公开读头 **75c433040f61a2bf64b307b6c907d45036334c6a**，根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**。每次双README差异均空。
+- 双仓已真实部分clone/sparse/pull；公开读头 **490d8d2e50efd6e05475b1dc22019ec1ddebf5de**，根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**。每次双README差异均空。
 - 私库2026-12-02 09:45 UTC实际pull读头 **de2681528dafb6d38278a55a9521cf8e81e15e48**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，认领提交96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。
 - 已读根/题全部规则及母题、H/open/log/相关notes；只普通main写，非快进立即pull --rebase并核双规则后重推；令牌只CLI环境；子代理明确gpt-6.2-astra/ultra；大可再生数组只工件。下一双pull不晚 **2026-12-02 10:35 UTC**。
 - 全部前序原输入、授权、中断和本轮逐次读头保存在[本轮此前H](https://github.com/Rogerhu12/math-research-public/blob/e4abc4d155d9d37e8d47c9b036ff113daa95f4ba/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链接；压缩不撤销。四档Actions自身三次规则读头均为64ed2187e8dd3e14c962e6358caddaf70cfa982c，差异为空。
 
-本次续接重推规则读头（双README空差）：75c433040f61a2bf64b307b6c907d45036334c6a。
+本次续接重推规则读头（双README空差）：490d8d2e50efd6e05475b1dc22019ec1ddebf5de。
 
 ## 已付旧链，不重做
 
@@ -40,7 +40,7 @@
 ## 正在执行和继续次序
 
 1. **强场持久流水线** run46851682230/job143357719001，源7a288c588，`.github/workflows/held10-980f70e5-strong-center.yml`：真实原环/肩单侧→全部1152原FJ→quad全T/完整物理端口→新45列，阶段tar保留符号链接。已全部success；seed art15589213651、native art15590545715、quad art15590826585、完整45列art15589554169均实返。最后完整tar已提取/逐身份核，45列完整形状98×45。`new_affine_native --root-only`避免重付旧64物理对照，不减少最终原FJ。
-2. **四原根端口任务** run46851682325/job143357718661 已success，art15589078743已读全部四档，summary SHA a79aeb8b0636d1676f3e6a5cb4b6a1ba13ab2180111b08000e470246e2bc42ba；没有重新求旧根。真正RK256/512原根/完整FJ与高精端口工作流已完成审核，待紧接正常push启动。
+2. **四原根端口任务** run46851682325/job143357718661 已success，art15589078743已读全部四档，summary SHA a79aeb8b0636d1676f3e6a5cb4b6a1ba13ab2180111b08000e470246e2bc42ba；没有重新求旧根。真正RK256/512原根/完整FJ与高精端口已审核，新增fine-native-rk workflow由本次正常push触发；回执未返不能先报新根。
 3. 云端新45列已到位，由`fresh_spectral_step.py`严格核新场/g/root/cut/outer/肩/全部节点。比较G保持与Gmin=.2990，保全33坡/混导、独立Darboux余量、漏谱与S/K守卫。若全33行大步受阻，用真实小矩阵诊断0/2/4/6/8主坡及保留高模包络，不重复旧方向。接受目标后真解原环/肩、新U真深与连续全几何。
 4. 同一g的真正径向/角频/深度/时间精化、共同Cartesian二jet、闭C²嵌入、全E(3)材料与像差、全时reach全部过门后才完成并改QUEUE。当前不是完成。
 

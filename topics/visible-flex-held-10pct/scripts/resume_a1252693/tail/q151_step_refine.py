@@ -59,7 +59,10 @@ def bind_refinement(args,source,modes,depth):
     diagnostic=compare_registered(unchanged,source)
     if depth!=cfg['depth'] or modes!=cfg['modes']:raise ValueError(f"Old/current native depth/order mismatch {cfg['depth'],cfg['modes']} != {depth,modes}")
     print('ORIGINAL BINDING REASSEMBLY',diagnostic,flush=True)
-    n=cfg['steps'];assert args.nonlinear_steps==2*n and n in (16,32,64)
+    n=cfg['steps'];next_steps=args.nonlinear_steps
+    # The two higher grids can start independently at the same authenticated RK128 root.
+    # load_prior still checks strict nesting and all shared original coefficient words.
+    assert (n,next_steps) in ((16,32),(32,64),(64,128),(128,256),(128,512),(256,512))
     assert cfg['linearSteps']==2048 and cfg['quadrature']==512 and cfg['spacing']==2
     assert rec['verified'] and (rec.get('verified_nonlinear_deep') or 'audit' in rec)
     assert rec['field']==source['annulus_sha256'] and rec['metric']==source['annulus_geometry']
