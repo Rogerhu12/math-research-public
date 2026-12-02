@@ -3,7 +3,7 @@
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a30-P-F24-L12x16",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:04:51.778892+00:00",
+  "at_utc": "2026-12-02T23:07:55.423971+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
@@ -21,7 +21,7 @@
     "curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv": "397f0ec0f30a2f9d6238f545afef0ee3bb4d7214183857a660f9d12f38996a14",
     "curve_snapshot_2150_c813950b_manifest.json": "c46605991f759263843fd56de60f4dc2806a994b0b8dd8c8c72fde7ccf997a3b",
     "curve_snapshot_2150_c813950b_serial_angle_points.csv": "ffba667cd20d44b291c5444059b1cc48ab0bc713e8f27ac660444bc93cdf1e2a",
-    "progress.json": "8482cb4ad1c68ef1c284dd874842a544590be5da3fa2d82fe3587471ade2181b",
+    "progress.json": "8e7fc5558e669a0755b5c4cea5628b82a4f7bb23ed5b1044830bfa7a19f65718",
     "sections.json": "8c5ecd5befd380fc2bbcfe21f734e80af2d5f564eae69b20e9b2c790c7e04c7d",
     "seed_from_A.json": "c4db98694d4767c6a2343c95533dfb85bd4740864114da8f5e3e9872b653cb82",
     "software_selfcheck_acc8_c813950b.json": "9364d4d418ab224cbda231b654f9903ebec2187ac09be8ce9601ff62204badea",
