@@ -617,3 +617,14 @@ python scripts/amplitude_folds_4f20805d.py \
 `scripts/contact_yaw_endpoints_4f20805d.py` 是后续严格轴角输出的只读终态检查：使用实际保存的刚体矩阵Q、平移、材料场和父状态，分别报告回到自然A的配准误差、倾角、两种轴角、精确赤道谐波与其近零相位不确定性，以及双球接触的力矩平衡恒等式。该脚本后于第八批源码提交，不能把其存在算成第八批已执行它。旧 `contact_geometry_4f20805d.py` 的实验室接触斑读取假定Q=Rzθ、平移为零；倾斜或横移的严格轴角场必须先按实际Q和位移转换球心、法向、剖面及手指合力，再用对应读回。详见 `notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md`。
 
 截至2026-12-03 04:25（Asia/Taipei），上述两批仍在排队，没有把请求参数、初值或预计输出登记成数值结果。
+
+
+#### 已返回小表与实际检查点的续算入口
+
+`scripts/contact_observed_tables_4f20805d.py --out "$Q151_OUT/observed" --verify-directory results` 只读取四条官方L1/L2循环和两份独立读回，核验原回执及成员SHA，再复现相邻级比较、同级另一端自由/同步对照，以及18个松手态的实际旋转、平移、接触状态与应变。可用 `--mode levels`、`ends`、`releases` 单独运行。新Python入口提交 `1b2cc15add4bff1ac24ee5cb9229a42d4f3672a6`；现有表由对原始字节的独立V8处理得到，不能把该入口存在写成已经执行通过。原表继续保存每一数值的原生产运行和完整SHA。
+
+严格轴角单点实际返回后，用 `scripts/contact_yaw_checkpoint_stability_4f20805d.py` 读它的 `yaw-cycle.json`、`yaw-states.npz` 及带完整SHA的父 `run.json`，并传入原L2生产 `cycle.json`。入口先逐项回放真实材料场、Q、上片位置、指位移和能量；已经驻点的状态直接进入全耦合谱，未驻定者才从该终点继续下降。分辨到负模时保留正、负两次实际松弛和所选终点。新输出为 `yaw-stability.json/npz`，不能覆盖原父目录，也不能将这些独立探针伪装成从自然态起步的循环。
+
+`scripts/amplitude_source_section_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --ordinal 200 --order 4 --nt 256 --max-steps 1 --hvp-count 0 --out "$Q151_OUT/original-section"` 是备用的原源跨度单截面修正。它保持原K17场、材料环、整体登记和变换矩阵，使用原源积分的真实能量与梯度验收下降；原紧凑积分Hessian仅决定试探方向。一次步长或少数HVP试探不构成平衡/全空间稳定性验收。冻结的最小参数为 `parameters/free_shell_H060_source_section_4f20805d.json`，当前只备好入口，先等已提交的四格积分诊断及96级修正结果决定是否执行。
+
+高阶折叠若到时限，原作业的求解step上限为310分钟、整job上限350分钟，随后始终执行数组工件与小回执保存；这与接触/联合路径入口自带的300分钟预算不同。`scripts/amplitude_fold_resume_4f20805d.py` 先核实际部分工件的ZIP、每个成员、原始数组载荷、截面键及原缓存签名，只有明确加 `--resume-solve` 才用原 `fa0a95e4e175de96e00964c071820d20b799863f` 源码和完整原argv续算。工件号及两个SHA必须取实际回执，不能预填；成功的原fold拒绝被这一路径重复求解。K21的实际签名是 `84a3fa9443b49c7cb64c`，K25的原设置签名复算为 `e16c6686387666b29c45`；后者只是恢复目录身份，不是已经返回的K25物理结果。
