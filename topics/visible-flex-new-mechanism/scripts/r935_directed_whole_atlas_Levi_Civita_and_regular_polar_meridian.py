@@ -245,7 +245,7 @@ def atlas_cell(X, ambient_G, ambient_generator, rd, material_m, material_M):
     def first_det(scale,sign):
         B=[[sign*(g[i][j]-rd[i][j]*scale) for j in range(2)] for i in range(2)]
         return [B[0][0].v,det(B).v]
-    return dict(curvature_squared=f2,cayley_D=D.v,low_speed_minors=first_det(m0*m0,1),
+    return dict(curvature_squared=f2,gauss_squared=normal_sq/round_area2,cayley_D=D.v,low_speed_minors=first_det(m0*m0,1),
                 high_speed_minors=first_det(M0*M0,-1),gauss_numerator=R1212.v-det(II).v,
                 codazzi=[u.v for u in cod])
 
@@ -477,3 +477,30 @@ def test_atlas(provider,m,M,f_limit,budget,max_depth):
     return dict(passed_boxes=passed,visits=visits,held=held,pending=pending,
                 all_boxes_passed=not held and not pending,
                 passed_curvature_squared_upper=worst,positive_speed_window=(m,M))
+
+def both_poles(static_a,b,d,columns,parameters,eps,P,A,width,N,J,coeff,m,M,f_limit):
+    """Exact all-time polar test for the declared native-argument, zero-generator caps.
+
+    N>=2 makes the horizontal coordinate difference vs using e^-width
+    O(|local ordinate|^5) at the pole. Thus the reference THREE-jet is
+    genuinely identical here, without a cap integral or coordinate fit.
+    """
+    if N<2 or int(N)!=N or not a(width)>0 or not a(f_limit)>0:
+        raise ValueError('the exact pole simplification requires N>=2 and positive budgets')
+    class PolarThreeJet:
+        def multiplier(self,s):
+            return Jet.scalar((-a(width)).exp())
+    out=[]
+    for sg in (-1,1):
+        u,v=Jet.variable(arb(0),0),Jet.variable(arb(0),1)
+        n=stereographic(u,v,sg)
+        X=actual_reference(n,static_a,b,d,columns,parameters,eps,P,A,PolarThreeJet())
+        G=recovered_ambient(n,J,coeff)
+        M0=[[Jet.scalar(0) for _ in range(3)] for _ in range(3)]
+        rd=[[Jet.scalar(4*int(i==j)) for j in range(2)] for i in range(2)]
+        rec=atlas_cell(X,G,M0,rd,m,M)
+        proof=bool(rec['gauss_squared']>a(f_limit)**2 or rec['curvature_squared']>a(f_limit)**2)
+        speed_rejected=any(q<0 for q in rec['low_speed_minors']+rec['high_speed_minors'])
+        out.append(dict(sign=sg,curvature_budget_exceeded=proof,
+                        requested_speed_window_violated=bool(speed_rejected),**rec))
+    return out
