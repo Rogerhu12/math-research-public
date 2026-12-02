@@ -324,3 +324,5 @@
 - [真实静态腰的有限角试空间严格障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)：κ只进入l、而m/n为有限三角多项式时，两个不同真常κ区间经解析唯一性使正K Gauss不可能；k≤32及规定谱预算4下uniform Gauss误差>.23。c890未运行，已改用三型全部含真nonFourier角函数和全π周期球盘逆；仅排该表示，未排单态机制或材料。
 
 - [新有界负转角帽首次真实三阶与条件五阶](notes/2026-12-02-actual-bounded-negative-turn-first-cubic-and-conditional-fifth.md)：46984655394冻结唯一物理主弧后三容差/40–64角点，一阶真极误差一致；I3≈519809.61445、实际三阶Robin≈−44879.47357稳定未闭。全物理后态和真球盘均保存；I5≈2.4765e9仅条件值，未把数值0当有向精确根。已有D<2.38/reach≥.25初态解析证仍独立。
+
+- [两固定真实缝对所有插值肩的共同厚度限制](results/the-two-fixed-real-seams-constrain-every-interpolating-shoulder.md)：任意保点和切面的肩受两个方向Federer商约束，同s商有闭式；严格10U<Dlower可排全部这类插值而非某cutoff。7d38/605aba/d931首真实读取只提名全部有序pair和Kjet极值，独立Dlower已用真cloud有理两端插值；未把浮点法向当严格几何。
