@@ -4,7 +4,9 @@
 
 ## 能量和可测控制
 
-在参考面积质心和正确的 Eckart 刚体截面上取赤道材料点投影 $p=X\cdot e_r(u)$。令 $q=(2\langle p\cos 2u\rangle,2\langle p\sin 2u\rangle)$，$e=(\cos 2\alpha,\sin 2\alpha)$，$s=(-\sin 2\alpha,\cos 2\alpha)$。给定瓣幅为 $q=Ce$；仅控方位为 $s\cdot q=0,\ C=e\cdot q\ge0$。释放幅值后没有人为加上 $C\le C_0$ 的边界。$C=0$ 是各射线共有的同一组双等式；此处赤道二谐波的方位不可观测，其他谐波、子午位置和曲率仍可变，自然 A 的零幅截面极小不能直接用回转自然壳 B 代替。
+在固定的材料体架中取赤道材料点投影 $p=X\cdot e_r(u)$。令 $q=(2\langle p\cos 2u\rangle,2\langle p\sin 2u\rangle)$，$e=(\cos 2\alpha,\sin 2\alpha)$，$s=(-\sin 2\alpha,\cos 2\alpha)$。给定瓣幅为 $q=Ce$；仅控方位为 $s\cdot q=0,\ C=e\cdot q\ge0$。释放幅值后没有人为加上 $C\le C_0$ 的边界。$C=0$ 是各射线共有的同一组双等式；此处赤道二谐波的方位不可观测，其他谐波、子午位置和曲率仍可变，自然 A 的零幅截面极小不能直接用回转自然壳 B 代替。
+
+最终生产采用 `polar_caps`。上、下材料帽各自按 $r\,dr\,du$ 全角加权，去掉两个均值中心的整体平移、中心连线的两个倾角，以及共同的切向平均转角；六个标量规范仅选择刚体代表，两极间距和两帽上的材料点仍可动。实际记录检查中心连线的 $z$ 分量、平均径向分量为正，以及刚体轨道上六个规范满秩。旧的全壳面积 Eckart 记录可作计算诊断，同一坐标场在不同体架上读得的 $q$ 不一定相同，不跨体架作相邻验收。
 
 以下用固定同一试形基，写 $q=q_0+Ax,\ Gx=0$。在固定 $q$ 截面上，设 $x(q)$ 是可延续的局部极小，$V(q)=U(x(q))$，以 $\nabla U=G^T\eta+A^Tg$ 定义反力。虚功给 $dV/dC=g\cdot e$（N），$\partial_\alpha V=2C\,g\cdot s$（N·mm/rad），壳回复力矩取负。固定截面的幅值乘子通常非零。只有 $g\cdot e=0$ 且截面以内与放幅方向均稳定，满幅点才是仅控方位的内部局部极小。从 $C_0$ 减小 $C$ 的初始降能与降到零的完整路径是两个不同条件。
 
@@ -59,3 +61,5 @@ $$
 `amplitude_critical_c813950b.py catalog` 读取双向截面回执，分别列出力的符号、固定截面负模、零幅端互补条件及相邻厚度上内部极大与极小消失的候选。`refine` 的 `--C-bracket` 使用物理 mm，`--mesh` 给子午跨度、角跨度、积分阶、原跨度抽样步长和可选径向细分。在已有两个厚度支持的窗内，以存场哈希或原顺序重放的状态开始，解 $F=\partial_C V=0$ 和 $K=\partial_C F=0$。每个截面都查驻点及稳定性；横向失稳单列。普通折叠另查 $\partial_h F\ne0$、$\partial_C K\ne0$，在一侧找两个实根并核对径向曲率异号、正能垒，在另一侧查区间内的力，随后用原跨度独立读回。`compare` 比较相邻编号上同一事件的 $h,C$ 以及两种导数。该局部事件与满幅释放支的连接、跳后能否到零幅，还须核对完整延拓。
 
 [临界工具](../scripts/amplitude_critical_c813950b.py) · [参数](../parameters/amplitude_critical_c813950b.json) · [解析折叠回归](../scripts/check_radial_event_c813950b.py)
+
+外部 K12 Ritz 的 `q151-local-radial-fold-v1` 回执可经 `--external-candidate` 提供有限初值。这套模型以轴对称回转参考面积和位置模板在全壳作六行配准，在两条近赤道 Gauss 纬圈读双谐波；这些回执不作为生产极帽规范的结果或验收。工具保存原回执 SHA-256、源码与运行号，并在自己的几何、材料环、体架和网格上重新求解与检验。`--frame polar_caps` 显式选生产体架，旧回执归 `area_eckart`；含 Fourier 富集的数值网格写成 `n,m,quad,source_stride,radial_refine,family_order`。
