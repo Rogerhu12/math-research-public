@@ -105,3 +105,8 @@
 
 
 - **2026-12-02 / 全覆盖与法投影充分定理已证明**：[真实符号四面体皮的覆盖与单叶法图](results/signed-tetrahedral-skin-global-coverage-and-normal-projection.md)给同号漏片的法纤维覆盖、严格Hausdorff和棱顶局部交数控制；浮数网尚须有向认证。[新三实际返回](notes/2026-12-02-actual-interior-normalized-curl-and-cubic-cap.md)保真实内点、归一curl及三阶封口失败，明确更换输入继续。
+
+
+- **2026-12-02 / 新全局闭合约化已证明**：[跨Gauss片的单位旋转与一个标量方程](results/R935-one-scalar-unit-rotation-closure-on-crossing-Gauss-sheets-of-the-octic.md)包括两极光滑、正K带补通量、穿越K=0、首模保持与显式真Jac；是精确约化，实际有限解仍open。
+- **2026-12-02 / 非平面共同材料带及异帽三jet条件已证明**：[精确腰带、两帽flux与物理宽a*](results/R938-an-exact-nonplanar-material-belt-and-cubic-matching-of-two-different-caps.md)给平坦度量、真实不同帽接口和三阶和条件；不把形式兼容当有限存在。
+- **2026-12-02 / 完整原凸包上的凸优化及曝光条件已证明**：[五变量dual功切割](results/whole-hull-dual-power-cuts-for-a-weighted-skin.md)涵盖真jet/原凸包、目标界及需full-dimensional cell的球片曝光；实际浮LP必须另作有向验证。
