@@ -1,0 +1,115 @@
+name: q151 formal alpha30 saved native retries c813950b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_native_retry_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        direction: [from_A, from_B]
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      DIRECTION: ${{ matrix.direction }}
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+            topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Require passed software QA and pin the archived state selection
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-native-retry"
+          mkdir -p "$work/frozen" "$work/cache"
+          launch="$GITHUB_WORKSPACE/$TASK/parameters/amplitude_native_retry_launch_c813950b.json"
+          request="$GITHUB_WORKSPACE/$TASK/parameters/amplitude_native_retry_H150h060_L12_a30_c813950b.json"
+          driver="$GITHUB_WORKSPACE/$TASK/scripts/package_amplitude_native_retry_c813950b.py"
+          python "$driver" gate --work "$work" --launch "$launch" --direction "$DIRECTION"
+          source_ref=$(jq -er .source_ref "$request")
+          parent_ref=$(jq -er .parent_source "$request")
+          receipt=$(jq -er --arg side "$DIRECTION" '.lanes[]|select(.direction==$side)|.receipt' "$request")
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$source_ref" "$parent_ref"
+          git archive "$source_ref" "$TASK/scripts" "$TASK/parameters" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/frozen"
+          par=$(jq -er .parent_parameter_file "$request")
+          git show "$parent_ref:$TASK/parameters/$par" > "$work/$par"
+          {
+            echo "WORK=$work"
+            echo "FROZEN=$work/frozen/$TASK"
+            echo "ACTIVE_SOURCE=$source_ref"
+            echo "ORIG_PARAM=$work/$par"
+            echo "RECEIPT=$receipt"
+            echo "LAUNCH=$launch"
+            echo "REQUEST=$request"
+            echo "DRIVER=$driver"
+          } >> "$GITHUB_ENV"
+      - name: Validate original artifact identity, download and extract selected fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          artifact=$(jq -er .artifact_id "$REQUEST")
+          route="repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact"
+          gh api "$route" > "$WORK/remote_artifact.json"
+          jq -e --slurpfile r "$REQUEST" '.id==$r[0].artifact_id and .name==$r[0].artifact_name and .expired==false and .workflow_run.id==$r[0].parent_run_id and .digest==("sha256:"+$r[0].artifact_zip_sha256)' "$WORK/remote_artifact.json" >/dev/null
+          gh api "$route/zip" > "$WORK/parent.zip"
+          python "$DRIVER" unpack --work "$WORK" --launch "$LAUNCH" --direction "$DIRECTION"
+      - name: Install frozen numerical dependencies and restore all original geometry members
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
+      - name: Correct six previously failed native states and verify the unchanged seven
+        id: correction
+        run: |
+          set -euo pipefail
+          python -m compileall -q "$FROZEN/scripts" "$DRIVER"
+          timeout --signal=TERM --kill-after=20s 275m python "$FROZEN/scripts/retry_amplitude_native_c813950b.py" \
+            --receipt "$WORK/original/$RECEIPT" --states "$WORK/original/states" \
+            --parameters "$ORIG_PARAM" --source-checkout "$GITHUB_WORKSPACE" --active-source "$ACTIVE_SOURCE" \
+            --cache "$WORK/cache" --out "$WORK/retry" --native-newton-after 2 --max-steps 12 --max-parts 6
+      - name: Seal complete or partial native results and their state provenance
+        if: always() && env.WORK != '' && steps.correction.outcome != 'skipped'
+        run: |
+          python "$DRIVER" seal --work "$WORK" --launch "$LAUNCH" --direction "$DIRECTION"
+      - name: Publish independent small receipts
+        if: always() && env.WORK != ''
+        run: |
+          if test -d "$WORK/bundle/out"; then
+            python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case H150-h060 \
+              --level P-F24-L12x16 --mode fixed --label "retry-H150h060-L12-a30-$DIRECTION" \
+              --out "$WORK/bundle/out" --states "$WORK/bundle/states"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always() && env.WORK != ''
+        with:
+          name: q151-c813950b-native-retry-H150h060-L12-a30-${{ matrix.direction }}-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/q151-native-retry/bundle
+            ${{ runner.temp }}/q151-native-retry/retry/manifest.json
+            ${{ runner.temp }}/q151-native-retry/retry/progress.json
+            ${{ runner.temp }}/q151-native-retry/retry/part-*/*.json
+            ${{ runner.temp }}/q151-native-retry/retry/part-*/states/*.npy
+            ${{ runner.temp }}/q151-native-retry/remote_artifact.json
+          retention-days: 14
+          if-no-files-found: warn
