@@ -22,7 +22,7 @@
 
 ## C. R935：实际非空场→固定g→全时全空间
 
-修正身份后的真正affine首run46964156251仍待非空；原失败levels=[]不算科学求解，不配置空Γ/LC输入。旧同g宏load平台保持原结论，不以缩load或单升时间degree冒精化。
+[真正affine首run46964156251已返回三非空场](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：同load细[4,1,1]的曲率.137878657/Grammax.002567419/材比.01164173仍未过。原失败levels=[]不算科学求解。首次b89/500仅消费真实5579a531选中场，以702213同snapshot保存新共Γ/G/真LC；J4/J8不同g候选，选定后才固定精化。原参考XYZ不冒恢复G后的Y0。旧同g宏load平台保持原结论，不以缩load或单升时间degree冒精化。
 
 共同Gauss有理chart、全时共Γ列条件、退化零coercive恢复和真实GL3位场已有完整证明，不能把有限Galerkin能量当精确metricity。a7e590/ffdad7/2f34a6应从实际A保同次G/Γ/P/D/C0num/DPb，a0e1六真实有限改变量保近域成本。[真LC定理](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)精确令metricity零，但必须算该g自己的Gaussian curvature和全部Codazzi。J4/J8恢复只是候选设计，后续选一个G后固定；每层换G不是同g收敛。
 
