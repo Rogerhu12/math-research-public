@@ -11,6 +11,7 @@ import numpy as np
 
 
 HASH = {
+    'degree': 'cdea18d05fc83f36fc88a6fac2ff43c45a0b46ec37e90a2fa4bc75e653da187a',
     'native': '63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805',
     'annulus': '477dc7ae7f61af30b1194a4b79d2cd9e1f4a40f433792700e1c185b772c4b5b8',
     'disk': 'bcfd6eb2690080233314a1025b3fa24396bfd309ca65c1c342826143706ebe5f',
@@ -198,7 +199,7 @@ def topology(curves):
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for k in HASH:ap.add_argument('--'+k.replace('_','-'),dest=k,required=True)
-    ap.add_argument('--output',required=True);ap.add_argument('--ray-cap',default='1/80')
+    ap.add_argument('--output',required=True);ap.add_argument('--ray-cap',default='1/16')
     o=ap.parse_args();beg=time.perf_counter_ns();cap=Q(o.ray_cap)
     if not 0<cap<Q(1,4):raise ValueError('Unsupported two-sided line interval')
     if any(sha(getattr(o,k))!=v for k,v in HASH.items()):raise ValueError('Frozen parents differ')
@@ -209,6 +210,12 @@ def main():
     if not any(q['genuine_C2_closed_torus_exactly_contains_marked_ribbon'] and
             float(Q(q['shoulder_width']))==rec['width'] for q in gr['exact_true_ribbon_replacement']):
         raise ValueError('Missing accepted graft width')
+    degree=json.loads(Path(o.degree).read_text())
+    par=degree['signature']['input']
+    if (not degree['certified_complete_degree_one_normal_graph'] or degree['covered_faces']!=degree['total_faces'] or
+            par['native']!=HASH['native'] or par['graft']!=HASH['graft'] or par['native_return']!=HASH['native_return'] or
+            Q(degree['maximum_certified_fiber_radius'])>=cap):
+        raise ValueError('The whole normal chart or a sufficient frozen ray window is missing')
     atlas=Pullback(o);errors=[];curves=[];records=[]
     for sign in (-1,1):
         pts=[]
