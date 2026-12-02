@@ -179,6 +179,9 @@ class FreeShell:
         if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
             raise ValueError('radial_refine and source_stride require positive and nonnegative integer values respectively')
         self.radial_refine, self.source_stride = int(radial_refine), int(source_stride)
+        self.use_tangent_predictor = False
+        self._last_hessian = None
+        self._fixed_minimum = None
         self.cache = Path(cache)
         self.size, self.h_mm = size, float(h_mm)
         self.n_meridian, self.n_angular = n_meridian, n_angular
@@ -347,6 +350,10 @@ class FreeShell:
         Assemble in small batches to bound temporary sparse multiplication
         storage as the shell space and quadrature are refined.
         """
+        if self.use_tangent_predictor and self._last_hessian is not None:
+            old_x, mat = self._last_hessian
+            if np.array_equal(old_x, x):
+                return mat
         jets = self._jets(x)
         result = sparse.csc_matrix((self.n, self.n))
         for lo in range(0, len(jets), 2048):
@@ -364,7 +371,19 @@ class FreeShell:
             block = sparse.bsr_matrix((hp, idx, np.arange(len(y)+1)), shape=(15*len(y),)*2)
             J = self.J[15*lo:15*hi]
             result = result+J.T@(block@J)
-        return ((result+result.T)*.5).tocsc()
+        result = ((result+result.T)*.5).tocsc()
+        if self.use_tangent_predictor:
+            self._last_hessian = (np.asarray(x).copy(), result)
+        return result
+
+    def remember_fixed_minimum(self, x):
+        """Retain a stationarity- and stability-checked fixed-C endpoint.
+
+        The continuation driver calls this only after its exact tangent test.
+        Cache a Jacobian by the entire coefficient vector, never by C or alpha.
+        """
+        if self.use_tangent_predictor:
+            self._fixed_minimum = (np.asarray(x).copy(), self.hessian(x))
 
     @cached_property
     def reference_hessian(self):
@@ -397,16 +416,64 @@ class FreeShell:
                 continue
         return self._reference_solve.solve(rhs)[:-8]
 
+    def _predict(self, initial, target, baseline, tolerance, maxiter):
+        """One tangent predictor and at most three energy-decreasing chord corrections."""
+        if not self.use_tangent_predictor or initial is None or self._fixed_minimum is None:
+            return baseline, False, 0
+        anchor, H = self._fixed_minimum
+        if not np.array_equal(anchor, initial):
+            return baseline, False, 0
+        change = target-self.constraints@anchor
+        if np.max(np.abs(change))<=1e-12:
+            return baseline, False, 0
+        try:
+            factor = self._bordered(H)
+            x = anchor+factor.solve(np.r_[np.zeros(self.n), change])[:self.n]
+        except RuntimeError:
+            return baseline, False, 0
+        x += self._orth_correct@(target-self.constraints@x)
+        f, g = self.value(x)
+        if not np.isfinite(f) or f>self.value(baseline)[0]:
+            return baseline, False, 0
+        residual, _ = self._residual(g)
+        count = 0
+        for _ in range(min(3, maxiter)):
+            if residual<=tolerance:
+                break
+            direction = factor.solve(np.r_[-g, np.zeros(8)])[:self.n]
+            slope = g@direction
+            if not np.isfinite(slope) or slope>=0:
+                break
+            # A full or halved correction is enough to decide whether this
+            # old tangent is useful. Fall back to the current exact Hessian.
+            for j in range(2):
+                step = .5**j
+                trial = x+step*direction
+                trial += self._orth_correct@(target-self.constraints@trial)
+                ft, gt = self.value(trial)
+                if not np.isfinite(ft) or ft>f+1e-4*step*slope:
+                    continue
+                rt, _ = self._residual(gt)
+                if rt<=tolerance or rt<.8*residual:
+                    x, f, g, residual = trial, ft, gt, rt
+                    count += 1
+                    break
+            else:
+                break
+        return x, True, count
+
     def solve(self, alpha_deg, fraction, initial=None, maxiter=90, tolerance=2e-5):
         """Minimize at two prescribed harmonic components, from an available seed."""
         x = self.seed(alpha_deg, fraction) if initial is None else np.asarray(initial).copy()
         target = self.target(alpha_deg, fraction)
         x += self._orth_correct@(target-self.constraints@x)
+        x, predicted, chords = self._predict(initial, target, x, tolerance, maxiter)
+        exact_limit = maxiter-chords
         final_reason = 'iteration limit'
-        for it in range(maxiter+1):
+        for it in range(exact_limit+1):
             f, g = self.value(x)
             residual, _ = self._residual(g)
-            if residual<=tolerance or it==maxiter:
+            if residual<=tolerance or it==exact_limit:
                 if residual<=tolerance:
                     final_reason = 'reference-dual residual'
                 break
@@ -424,7 +491,8 @@ class FreeShell:
                 final_reason = 'line search'
                 break
         rec = self.record(x, alpha_deg, fraction)
-        rec.update(iterations=it, converged=bool(rec['projected_gradient_dual_norm']<=tolerance),
+        rec.update(iterations=it+chords, exact_newton_iterations=it, tangent_predictor_used=predicted,
+                   chord_corrections=chords, converged=bool(rec['projected_gradient_dual_norm']<=tolerance),
                    termination=final_reason)
         return x, rec
 
