@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "repository": "Rogerhu12/math-research-public",
+  "source_run": 46933018738,
+  "numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "snapshot_commit": "09858fe74f8e663d63d8a52127dfb92639f045c5",
+  "backup_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+  "canonical_G4_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "canonical_G4_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "cases": [
+    {
+      "label": "fold-H150-a30-P-F24-L12x16",
+      "alpha_deg": 30,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939362,
+      "status_sha256": "364d6883a0fd78c408f0e126b491f8c0543aabf1fef63c03381b9052c9e84705",
+      "seed_sha256": "c4db98694d4767c6a2343c95533dfb85bd4740864114da8f5e3e9872b653cb82",
+      "sections_sha256": "ab2768588f566f41da51e0cbd877b49488e988971f7c6583d8e0872f1b271bb1",
+      "expected_seeds": 3,
+      "expected_sections": 10,
+      "entry": {
+        "C_mm": 7.140450211576194,
+        "h_mm": 0.12424282010297497,
+        "state_sha256": "3b295100fd4181efd39aea248df95b39c648419b01a2a6aeb217a31502310f2f"
+      }
+    },
+    {
+      "label": "fold-H150-a45-P-F24-L12x16",
+      "alpha_deg": 45,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939262,
+      "status_sha256": "d33a5deee7c7d0ca16a733c8d9eca3ae30f2eaa99c8b6291db4afd8a74c0ea3e",
+      "seed_sha256": "59fb2d62d9f8e3ba18b2a964edf43d3615cf7f59fd58c25ca02d618b27d5bcc6",
+      "sections_sha256": "6df37159eccfc8d5c5a7a81a2cf2545f9f9aab75b4ba397e84427fe5a4d47c1e",
+      "expected_seeds": 3,
+      "expected_sections": 11,
+      "entry": {
+        "C_mm": 7.479856782866088,
+        "h_mm": 0.08445976655293562,
+        "state_sha256": "73c8a282317386ed4b6fd473484295199bae4f791e3ff807d040c50440f923c4"
+      }
+    },
+    {
+      "label": "fold-H150-a60-P-F24-L12x16",
+      "alpha_deg": 60,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939421,
+      "status_sha256": "d931b97300d7647d53da7cf9c93d80f4ac2323e97f07083e20878b34295fd80d",
+      "seed_sha256": "991d25b84805350b77323b702143b1d3f84823b49ff1af8c70a747e89c629407",
+      "sections_sha256": "3437b00f51025a88f3bd02a4719cdad1796ef6d08d1029353d3ac27b547fda3c",
+      "expected_seeds": 3,
+      "expected_sections": 8,
+      "entry": {
+        "C_mm": 7.563637296779303,
+        "h_mm": 0.07062519510371851,
+        "state_sha256": "3895bdbddf7e6441bdccd7c66be026762d77a67a446cf6dd87baad254faf4e07"
+      }
+    },
+    {
+      "label": "fold-H150-a90-P-F24-L12x16",
+      "alpha_deg": 90,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939444,
+      "status_sha256": "31a02fc5a7b4cd9a1f171f05a3d43b1cfc20aea4628a955edfc3fb8b0fd80ed4",
+      "seed_sha256": "acf4d914680c539121c5b1f4353daf42f4b1a1617f1f039e890f28238c01933c",
+      "sections_sha256": "e871b87c0b4b91083de39b2c514bb18ed75a591775ad80496913c2bb93d0b84b",
+      "expected_seeds": 3,
+      "expected_sections": 10,
+      "entry": {
+        "C_mm": 7.60420121793977,
+        "h_mm": 0.06312704589731195,
+        "state_sha256": "478dc300571b86993d3c0f72033010bc897787c6664c754edca1c662135f1827"
+      }
+    },
+    {
+      "label": "fold-H150-a30-P-F24-L24x32",
+      "alpha_deg": 30,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939400,
+      "status_sha256": "f75035d612d3fd3883c7e928744ac5992b6dd9077423312127efd9dc1d59a794",
+      "seed_sha256": "3d158ccea588aca6ec8b00c1d527881c857623c852ceff1f7f30adc6163d3922",
+      "sections_sha256": "8f72e20823335d169d1a679bfa2afa57e5f8d863451805ded8f5a9859d1d6524",
+      "expected_seeds": 3,
+      "expected_sections": 19,
+      "entry": {
+        "C_mm": 6.037446896191261,
+        "h_mm": 0.06968886025054226,
+        "state_sha256": "d3c093c216a08377e1c7bff44d329bf90bcc3cda4b26e06fa6ad5e33438fa171"
+      }
+    },
+    {
+      "label": "fold-H150-a45-P-F24-L24x32",
+      "alpha_deg": 45,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939448,
+      "status_sha256": "380cb06ef0f3645b9f065ba67e4ab8db4b2cc05a90807d63d443198617f22565",
+      "seed_sha256": "0f6ef9989187aeb4d2760f92024cae0137ce9de371fe308fd1ea39a77d6be63b",
+      "sections_sha256": "c720ac9cdfd283d0623a65dfb0318f26b255c9a283e5e74ed2c7c1bf90a8e519",
+      "expected_seeds": 3,
+      "expected_sections": 27,
+      "entry": {
+        "C_mm": 7.20130006953005,
+        "h_mm": 0.03436839817150437,
+        "state_sha256": "e96d8fc75df63b67d2fbe8d8bb90f464c0da05db8467f3e27e25ab0ac66e93f9"
+      }
+    },
+    {
+      "label": "fold-H150-a60-P-F24-L24x32",
+      "alpha_deg": 60,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939411,
+      "status_sha256": "ad9aee91fdd943ecbf4343f252ba294cfe35d6ab0856f268daa8f04fa3524d6c",
+      "seed_sha256": "b901c676c306a9b9cca082a0e66917cb519b9f24405d659bafa7797d7c132b88",
+      "sections_sha256": "dc9af88ea6537272c3ae433ec49a42945166da198a09561d7fe6b1ee9c9c83e8",
+      "expected_seeds": 3,
+      "expected_sections": 31,
+      "entry": {
+        "C_mm": 7.456286385241088,
+        "h_mm": 0.025744128048056935,
+        "state_sha256": "a63cf1c436a5253c887ff9dcdd04540db9f60c7464cee83d95670758a6b78d70"
+      }
+    },
+    {
+      "label": "fold-H150-a90-P-F24-L24x32",
+      "alpha_deg": 90,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939487,
+      "status_sha256": "b0124ae76456b18a83114743be4be92e3eee815caced6b98200550bf56f149a9",
+      "seed_sha256": "58fc9ca05cb67359dc0d222a1fb2e704c932d7937b85d7f983cdd634d7e4d159",
+      "sections_sha256": "26fddb0072991b1d8f73aae5b4f7a7064c8cfc7b6ff852ddc12f4e1108c715df",
+      "expected_seeds": 3,
+      "expected_sections": 15,
+      "entry": {
+        "C_mm": 7.160489257214153,
+        "h_mm": 0.03740584157384644,
+        "state_sha256": "c024c8a4257ddd68c05f8cbd333565e0032ad83f1626ce580529cfc2f2dc41c7"
+      }
+    }
+  ],
+  "scope": "Fallback snapshots of positive original-span conditional states at positive thickness. An explicit latest completed snapshot can supersede this selection. Coefficients must be verified from the historical job artifact or its screened job-local log before use; no fold or spatial acceptance."
+}
