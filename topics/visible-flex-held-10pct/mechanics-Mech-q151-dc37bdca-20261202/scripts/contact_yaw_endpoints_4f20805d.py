@@ -9,8 +9,8 @@ from scipy.spatial.transform import Rotation
 
 from contact_cycle_4f20805d import Isometry
 from contact_readback_4f20805d import model_class
-from contact_waist_4f20805d import Contact
-from contact_yaw_pose_audit_4f20805d import digest
+from contact_waist_4f20805d import Contact, SIGNS
+from contact_yaw_pose_audit_4f20805d import HeldPose, digest
 from contact_yaw_relax_4f20805d import Equilibrium, Frames, correlation
 from phase_enrichment_4f20805d import phase_angles
 from q151_ritz import D
@@ -130,10 +130,109 @@ def json_scalar(value):
     raise TypeError(f'unexpected result type {type(value).__name__}')
 
 
+def sphere_wrench(cp,x,d,Q,shift,upper,penalty,saved_F,saved_M):
+    """Check moments about the two-center line, independently recovering each pad force."""
+    centers=cp.rest_centers.copy()
+    centers[:,1]+=SIGNS*d
+    axis=centers[1]-centers[0]
+    separation=float(np.linalg.norm(axis))
+    if separation<=1.e-12:
+        raise ValueError('coincident pad centers have no line axis')
+    axis/=separation
+    forces=[]
+    moments=[]
+    sphere_defects=[]
+    for c in centers:
+        # A central normal force on a sphere has zero moment about its center.
+        # Per-pad energies/shape gradients are discarded; this is a fixed-field readback.
+        stats=dict(h_mm=cp.shell.h,
+            fingers=[dict(active_area_mm2=0.,active_nodes=0,peak_overlap_mm=0.,pressure_normal_force_N=0.)])
+        F=np.zeros(3)
+        M=np.zeros(3)
+        for band in cp.bands:
+            _,_,_,m,f=band.contribution(x,Q,shift,c[None,:],cp.radius,penalty,stats)
+            F+=f
+            M+=m
+        forces.append(F)
+        moments.append(M)
+        sphere_defects.append(float(np.linalg.norm(M+np.cross(shift-c,F))))
+    F=np.asarray(saved_F)
+    M=np.asarray(saved_M)
+    computed_F=np.sum(forces,axis=0)
+    computed_M=np.sum(moments,axis=0)+np.cross(shift-upper,computed_F)
+    numerator=float(axis@(M+np.cross(upper-centers[0],F)))
+    scale=float(cp.radius*sum(np.linalg.norm(v) for v in forces))
+    return dict(status='checked',axis_unit=axis.tolist(),centers_mm=centers.tolist(),upper_centroid_mm=upper.tolist(),
+                saved_force_gradient_N=F.tolist(),saved_moment_about_upper_Nmm=M.tolist(),
+                per_pad_force_gradient_N=[v.tolist() for v in forces],per_pad_radius_mm=[cp.radius,cp.radius],
+                per_sphere_center_moment_residual_Nmm=sphere_defects,
+                duplicate_force_error_N=float(np.linalg.norm(computed_F-F)),
+                duplicate_upper_moment_error_Nmm=float(np.linalg.norm(computed_M-M)),
+                signed_center_line_moment_Nmm=numerator,absolute_center_line_moment_Nmm=abs(numerator),
+                sum_pad_radius_times_force_norm_Nmm=scale,near_zero_scale_floor_Nmm=1.e-12,
+                normalized_center_line_moment=None if scale<=1.e-12 else abs(numerator)/scale)
+
+
+def wrench_summary(records):
+    rows=[r['sphere_wrench'] for r in records if r.get('sphere_wrench',{}).get('status')=='checked']
+    relative=[r['normalized_center_line_moment'] for r in rows if r['normalized_center_line_moment'] is not None]
+    return dict(checked_states=len(rows),states_above_normalization_floor=len(relative),
+                max_absolute_center_line_moment_Nmm=max((r['absolute_center_line_moment_Nmm'] for r in rows),default=None),
+                max_normalized_center_line_moment=max(relative,default=None),
+                max_duplicate_force_error_N=max((r['duplicate_force_error_N'] for r in rows),default=None),
+                max_duplicate_upper_moment_error_Nmm=max((r['duplicate_upper_moment_error_Nmm'] for r in rows),default=None))
+
+
+def held_wrenches(a):
+    audit=json.loads(a.held_pose_audit.read_text())
+    prod=json.loads(a.producer_cycle.read_text())
+    if digest(a.producer_cycle)!=audit['cycle_sha256'] or digest(a.producer_states)!=audit['states_sha256']:
+        raise ValueError('held-pose audit refers to different original JSON/NPZ')
+    here=Path(__file__).resolve().parent
+    for name in ('contact_waist_4f20805d.py','contact_yaw_pose_audit_4f20805d.py'):
+        if digest(here/name)!=audit['replay_source_sha256'][name]:
+            raise ValueError('held-pose evaluator differs from saved audit: '+name)
+    Shell,model=model_class(prod,here,a.frozen_free_shell)
+    if model!=audit['native_shell_sha256']:
+        raise ValueError('held-pose native shell mismatch')
+    par=prod['parameters']
+    sh=Shell(a.cache,par['nr'],par['nt'],par['K'],par['M'],par['h'],
+             angles=phase_angles(par.get('family_step_deg',15.)),grid_dir=a.grid_dir)
+    cp=Contact(sh,audit['contact_radial_panels'],audit['contact_angular_nodes'],par['radius'])
+    if not np.allclose(cp.rest_centers,prod['rest_centers_mm'],rtol=0,atol=1.e-10):
+        raise ValueError('held-pose reference centers mismatch')
+    records=[]
+    with np.load(a.producer_states,allow_pickle=False) as z:
+        X,d=z['x'],z['d']
+        for row in audit['states']:
+            i=row['index']
+            theta=np.deg2rad(row['theta_deg'])
+            original=prod['states'][i]
+            if abs(np.rad2deg(theta)-original['theta_deg'])>1.e-9 or row['direction']!=original['direction']:
+                raise ValueError('held-pose audit index or sweep label differs')
+            trial=HeldPose(sh,cp,par,X[i],d[i],theta,audit['lever_mm'])
+            alpha,Q,shift,_,_,_=trial.map(np.zeros(5))
+            upper=Q@trial.center+shift
+            identity=sphere_wrench(cp,X[i]+alpha*trial.v,d[i],Q,shift,upper,par['penalty'],
+                                   row['force_N'],row['moment_at_upper_centroid_Nmm'])
+            records.append(dict(index=i,theta_deg=row['theta_deg'],direction=row['direction'],sphere_wrench=identity))
+    out=dict(scope='two-center line moment check from saved five-pose audit and original coefficient archive',
+             identity='a dot [M_top + (c_top - c1) cross F] = 0 for central sphere contact forces',
+             alignment_scope='force/moment reference check only; a prescribed yaw need not allow this rigid rotation',
+             native_model_sha256=model,script_sha256=digest(Path(__file__)),
+             inputs_sha256={str(f):digest(f) for f in (a.held_pose_audit,a.producer_cycle,a.producer_states)},
+             summary=wrench_summary(records),records=records)
+    a.out.parent.mkdir(parents=True,exist_ok=True)
+    a.out.write_text(json.dumps(out,indent=2,allow_nan=False,default=json_scalar)+'\n')
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--yaw-cycle',type=Path,required=True)
-    p.add_argument('--yaw-states',type=Path,required=True)
+    source=p.add_mutually_exclusive_group(required=True)
+    source.add_argument('--yaw-cycle',type=Path)
+    source.add_argument('--held-pose-audit',type=Path,help='only recover both pad force vectors and line-moment identity')
+    p.add_argument('--yaw-states',type=Path)
+    p.add_argument('--producer-states',type=Path,help='required for a held-pose five-direction audit')
     p.add_argument('--producer-cycle',type=Path,required=True)
     p.add_argument('--cache',required=True)
     p.add_argument('--grid-dir')
@@ -142,6 +241,13 @@ def main():
     p.add_argument('--nt',type=int,default=128)
     p.add_argument('--harmonic-floor-mm',type=float,default=1.e-8)
     a=p.parse_args()
+    if a.held_pose_audit is not None:
+        if a.producer_states is None:
+            p.error('--held-pose-audit requires --producer-states')
+        held_wrenches(a)
+        return
+    if a.yaw_states is None:
+        p.error('--yaw-cycle requires --yaw-states')
     if a.nt<8 or a.nt%4 or a.harmonic_floor_mm<=0:
         p.error('positive near-zero floor and quadrantal angular grid required')
     meta=json.loads(a.yaw_cycle.read_text())
@@ -176,9 +282,11 @@ def main():
     # Replay the exact production unpacking and energies at release time. These
     # calls evaluate the seed only; they never perform optimization or continuation.
     replay_ok=all(source.get(key)==val for key,val in original['solver_sources_sha256'].items())
+    wrench_ok=source['contact_waist_4f20805d.py']==original['solver_sources_sha256']['contact_waist_4f20805d.py']
+    if wrench_ok:
+        cp=Contact(sh,par['contact_radial'],par['contact_angular'],par['radius'])
     if released and replay_ok:
         frames=Frames(sh,par['end']=='sync')
-        cp=Contact(sh,par['contact_radial'],par['contact_angular'],par['radius'])
         opt=SimpleNamespace(lever_mm=original['settings']['lever_mm'])
         iso=Isometry(sh)
     w=sh.weights/sh.area
@@ -237,6 +345,13 @@ def main():
                 material_phase=material,total_potential_J=row['total_potential_J'],
                 membrane_J=row['membrane_J'],bending_J=row['bending_J'],surface_abs=row['surface_abs'],
                 drive_torque_Nm=row['drive_torque_Nm'])
+        if hand=='waist':
+            rec['sphere_wrench']=dict(status='waist_pads_removed')
+        elif not wrench_ok:
+            rec['sphere_wrench']=dict(status='original_contact_kernel_source_mismatch')
+        else:
+            rec['sphere_wrench']=sphere_wrench(cp,x,st['d'],Q,shift,upper,par['penalty'],
+                                               row['lab_force_gradient_N'],row['lab_moment_upper_Nmm'])
         if hand is not None:
             j=loaded[step]
             saved=meta['records'][j]
@@ -296,6 +411,7 @@ def main():
              reconstruction_angular_nodes=[a.nt,2*a.nt],harmonic_floor_mm=a.harmonic_floor_mm,
              source_sha256=source,native_model_sha256=model,
              inputs_sha256={str(f):digest(f) for f in (a.yaw_cycle,a.yaw_states,a.producer_cycle)},
+             two_center_wrench_summary=wrench_summary(records),center_line_identity_scope='force/moment reference check, not a fixed-yaw neutral-mode assertion',
              records=records,matched_drive_pairs=pairs,drive_work_by_direction=totals)
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.out.write_text(json.dumps(out,indent=2,allow_nan=False,default=json_scalar)+'\n')
