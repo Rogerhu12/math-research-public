@@ -1,0 +1,104 @@
+name: q151 material membrane peak replay c813950b
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_peak_replay_c813950b.json
+permissions:
+  contents: write
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+            topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze the reader and verify archived receipt and NPY bytes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-peak"
+          mkdir -p "$work"/{frozen,states,out,cache}
+          cp "$TASK/parameters/amplitude_peak_replay_c813950b.json" "$work/request.json"
+          src=$(jq -er .source_ref "$work/request.json")
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$src"
+          git archive "$src" "$TASK/scripts" "$TASK/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$work/frozen"
+          artifact=$(jq -er .artifact_id "$work/request.json")
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact" > "$work/meta.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip" > "$work/parent.zip"
+          python - "$work" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path,PurePosixPath
+          from zipfile import ZipFile
+          root=Path(sys.argv[1])
+          req=json.loads((root/"request.json").read_text())
+          meta=json.loads((root/"meta.json").read_text())
+          assert meta["id"]==req["artifact_id"] and meta["workflow_run"]["id"]==req["run_id"]
+          assert meta["name"]==req["artifact_name"] and not meta["expired"]
+          assert meta["digest"]=="sha256:"+req["artifact_zip_sha256"]
+          assert hashlib.sha256((root/"parent.zip").read_bytes()).hexdigest()==req["artifact_zip_sha256"]
+          with ZipFile(root/"parent.zip") as z:
+              def copy(name,expected,folder):
+                  assert Path(name).name==name
+                  info,=[v for v in z.infolist() if not v.is_dir() and PurePosixPath(v.filename).name==name]
+                  data=z.read(info)
+                  assert hashlib.sha256(data).hexdigest()==expected
+                  (folder/name).write_bytes(data)
+              copy(req["receipt"],req["receipt_sha256"],root)
+              doc=json.loads((root/req["receipt"]).read_text())
+              assert doc["source_commit"]==req["parent_source"] and doc["case_id"]==req["case_id"] and doc["level"]==req["level"]
+              assert doc["continuation_direction"]==req["direction"] and int(doc["run_id"])==req["run_id"]
+              row=doc["records"][req["index"]]
+              assert row["alpha_deg"]==req["alpha_deg"] and row["fraction"]==req["fraction"] and row["converged"]
+              assert row["state"]==req["native_state"] and row["solver_state_before_native_polish"]==req["compact_state"]
+              assert row["native_readback"]["mid_peak_pct"]==req["native_peak_pct"]
+              for e in (row["state"],row["solver_state_before_native_polish"]):copy(e["file"],e["sha256"],root/"states")
+          PY
+          echo "WORK=$work" >> "$GITHUB_ENV"
+          echo "FROZEN=$work/frozen/$TASK" >> "$GITHUB_ENV"
+      - name: Restore verified original geometry
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$WORK/cache" --archived-basis
+      - name: Reproduce and locate both archived scalar peaks
+        run: |
+          set -euo pipefail
+          common=(--receipt "$WORK/$(jq -r .receipt "$WORK/request.json")" --states "$WORK/states"
+                  --cache "$WORK/cache" --index "$(jq -r .index "$WORK/request.json")")
+          reader="$FROZEN/scripts/amplitude_peak_location_c813950b.py"
+          python "$reader" "${common[@]}" --state compact --grid compact \
+            --expected-compact-peak-pct "$(jq -r .compact_peak_pct "$WORK/request.json")" --out "$WORK/out/compact_location.json"
+          python "$reader" "${common[@]}" --state current --grid native --out "$WORK/out/native_location.json"
+          cp "$WORK/request.json" "$WORK/out/peak_request.json"
+      - name: Publish scalar and location receipts
+        if: always() && env.WORK != ''
+        run: |
+          python "$TASK/scripts/amplitude_ci_receipt.py" --stage finish --case H150-h060 \
+            --level P-F24-L24x32 --mode replay --label peak-H150h060-L24-a30-f0 \
+            --out "$WORK/out" --states "$WORK/states"
+      - uses: actions/upload-artifact@v4
+        if: always() && env.WORK != ''
+        with:
+          name: q151-c813950b-membrane-location-${{ github.run_id }}
+          path: ${{ runner.temp }}/q151-peak/out
+          retention-days: 14
+          if-no-files-found: warn
