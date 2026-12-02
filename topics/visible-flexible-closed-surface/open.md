@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**b708-gauss：** [b708纯Rayleigh四步f456到14.461543ppm却使Gauss冲突变坏；独立同时Gauss支两步1975到15.417370ppm并降四个几何量，加52通道一实步e08c至15.4009142ppm。各场均值g随场变，所有未读中止步骤不计入，非固定收敛。](notes/2026-12-02-2f975-structure-signed-rayleigh-and-gauss-joint.md)
+
 **b708-flat：** [b708自身角均度量两完整flat肩W>0已向外全证，端点精确提出w⁴且商正，构成C²匹配平rim的整肩准确旋转局部输入。原b708并非该旋转肩；不把局部输入提升为全闭等距解。](notes/2026-12-02-2f975-structure-b708-full-flat-shoulders.md)
 
 **b708-embed：** [b708全5253120盒给正投影支撑>.4117961364，唯一内等纬原像定度数1，故自己的全时嵌入；水平支撑差>.0342550加四静标严格δE>0。离网曲率峰与完整reach债仍保留。](notes/2026-12-02-2f975-structure-b708-embedded-distinct-images.md)
