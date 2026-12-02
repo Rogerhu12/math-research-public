@@ -433,3 +433,6 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 
 
 - [R180：保持原水平发展的两张真实重构深盘](results/R180-redistributed-cartesian-deep-disks.md)：R179两层各自完整C²嵌入、同一原g metric<2.063e−73、绝对主曲率<3.01551；全Cartesian Hessian层差<2.431e−15，原配对首跨及端口二jet保留。全外肩闭缝及无限精化未代付。
+
+
+- [R181：四个真实RK根的同一重构与Hessian真实范数下降](results/R181-four-reconstructed-core-levels.md)：RK16/32/64/128的原圈、物理盘、144跨规则与水平规约相同；同一有理物理点见证对比全域上界，证三对实际Cartesian Hessian范数相邻下降>5.95、>4.52，四有限盘各自metric<2.063e−73、K<3.01551。未证所有后续档或完整切图收敛。
