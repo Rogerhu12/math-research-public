@@ -1,8 +1,8 @@
-# 交接：固定完整度量与真实闭合继续，未完成
+# 交接：改变被排Cauchy数据，继续完整固定度量求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`b1492653869de8b98f7bf74b2cb7abdacbf13bab`，2026-12-02T08:45:03.627484+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`ada0d3d0c5e097c39c492de3ca1687ff59f0858e`，2026-12-02T09:07:03.637075+00:00；两README相对上次已读提交无变。
 
-会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
+会话 **Astra-visible-flex-2f97531a-20261202**。原接手与旧证在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮08:45前的精确旧字段/记录完整保存在[换卷前快照](notes/2026-12-02-2f975-handoff-before-second-mount-and-r475.md)。下列是当前断点，不重报旧结论。
 
 ## 并行接续 fdae9923
 
@@ -10,50 +10,44 @@
 
 ## 完成标准
 
-闭连通C²嵌入，族在C²连续；同材料全E(3)最佳对齐δmat≥.05D、δE>0、每时reach≥.1D；同一不可变完整g全空间全时间相对Gram≤1ppm，固定几何及参数下真实径/角/时加密趋机器/求解容差；多帧实物网格和严格存在性差距。基础门尚未过；随后继续.2D材料、.05D图像及严格精确存在。局部环带、有限网、逐点曲率修复都不冒完整解。
+闭连通C²嵌入族且C²时间连续；全E(3)材料δmat≥.05D、δE>0、全时reach≥.1D；单一不可变完整g全域全时Gram≤1ppm并真实径/角/时间加密非线性趋机器/求解容差；少量真网格<5MB及严格存在缺口。基础尚未完成；之后继续.2D材料、.05D图像及严格精确存在。有限网、换g、缩缺陷或局部环带均不替代。
 
-## 1. 固定53d的当前实场
+## 1. 固定53d与必须改变的肩部数据
 
-不可变g `53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d` / 档275cc811；R434/R435完整包在vf-recovery，当前链已按字节冷重生，不重做旧证。
+目标53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d/档275cc811。211→707d六步→03cc八步→真实512径/97角e743六步见[原六步](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)、[八步](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)、[加密](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。联合峰再两步1c6f6f97到37.74696614ppm，[记录](notes/2026-12-02-2f975-root-two-joint-peak-steps.md)显列单网回弹。707d旧整域仍805行未付，不能叫49.1ppm全证；别的g约25ppm完整证不混入。
 
-原211→707d六步、→03cc八步与256→512径/91→97角的六步e743分别见[六步](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)、[八步](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)、[真实精化](notes/2026-12-02-2f975-fixed-r435-six-enriched-steps.md)。50274真系数的e743六网最高38.1329488ppm。同层[联合峰两步](notes/2026-12-02-2f975-root-two-joint-peak-steps.md)到1c6f6f97、37.74696614ppm，个别网回弹显列；不冒新增加密。
+[R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)排e743两正K圈II反号的C²近邻。真实a925恢复圈后5018ppm，[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)0a81到3953ppm，再[三步](notes/2026-12-02-2f975-fixed-three-signed-curvature-steps.md)37120到3549ppm；每次两整圈全角全时正定重新付，整Gram和自身管未付。
 
-[R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)严格证e743两条固定正K整圈II反号，排其C²邻域精确53d实现，不声称C⁰误差底。真实轴向a925恢复两整圈全角全时正定，六网误差升到5018.112503ppm。476真XYZ[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)到0a81cd15、3953.271099ppm，两整圈重新有向付清，原赤道材料界>.1960089291保持。再1036真XYZ及真实有号主曲率约束[三步](notes/2026-12-02-2f975-fixed-three-signed-curvature-steps.md)至37120c53、3549.007843ppm；两整圈仍严格正定，下一迭代未接受。继续同g，并转R436已相容肩的真实弯壁输入。
+[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)保R436准确旋转平肩，真实5bf100修两弯壁整圈负定，自己全时C²嵌入、D<3.694493756、材料比>.05013407636、δE>0已证；六网G2731ppm仍有限。其后同g六步/七步的尾记与自身.36945法管新证在本次换卷前完成，源码/稿正恢复并逐条提交；未核复的源和未推数值不冒已交付。
 
-当前新输入[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)：原R436同53d的两准确旋转肩逐点保持，26真实轴向控修两弯壁整圈为全角全时负定，实场5bf100已证全时C²嵌入、自己D<3.694493756、材料比>.05013407636、δE>0；六网G .002731333仅有限观察。父.370管只用于新嵌入稳定性，不转新reach；新场全管/完整Gram及固定g下降继续。
+**[R475](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)现在严格排固定准确旋转肩的精确C²延拓。** 实际53d两flat带cap→v1全K<0、G′>0，W首正末负，既有C² Cauchy唯一性迫旋转且在内部简单零曲率发散。这不是只排一个数值方向；必须改真实肩Cauchy数据或换完整g。旧有限误差/几何仍有效，无C⁰误差下界或全题不可能声称。
 
-所有这些新场自己的完整Gram/法管仍未付。707d仅2056首层行，49.1ppm门仍805行待精化，不冒整证；796a/04b6等约25ppm完整证属别的固定g，不能串成53d收敛。
+固定线已转三片真实可展rim形变：同一时间无关世界Φ改变两平面rim，允许旧cap全域XYZ；原静态图与标记改取新真实静止像的诱导g，活动图仍取原53d，组成一个明确的新完整g。新世界Φ只D3等变，须真实时间求解与认证；最终native/reference/source身份待恢复读回后登记。此为新输入，非53d加密。
 
-## 2. b11c的实际完整闭返
+## 2. b11c真实闭返与法管方法
 
-固定 `b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db`；保R464两翼各13/65片，余片进入六图闭补域。20f82/c9a/982三层各自可见界在[R465-width](results/R465-minimum-width-separation-of-closed-returns.md)，不借祖管。982由实点排10%reach；12真步cb3d修掉该点，但新网仍G .2349881/K2.75369，见[修复实录](notes/2026-12-02-2f975-closure-repair-curvature-contact.md)。
+固定b11c4e1a0ca9513c389399c3e9faf554dd618ed09c8dbaa8ca9eb32c718d78db，R464两翼各留13/65片，余片六图闭返。567→2340→7905等真实接受链及各自材料/δE见[R465-width](results/R465-minimum-width-separation-of-closed-returns.md)与换卷快照。982、a5b6及fde各自具体曲率反例不删除，见[非末时反例](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。
 
-cb3d后同层7步到a5b6201b，[七步实录](notes/2026-12-02-2f975-closure-a5b6-three-grid-steps.md)。再真实角8→10、时间4→5，7905→11718未知，五网五步到 `fde44f54eb0d365923e48ec8222f146d347b1caf6f51f2a5c0363f71b4adbff4`；新35/79/19独网365864点G .232750462002/K2.735148837。自己D≤3.698336888081、材料比≥.052944113768、δE比≥.019867091831。
+fde→[五步fb822](notes/2026-12-02-2f975-closure-exchange-curvature-repair.md)修该点全部|κ|≤2.710076343，自己D≤3.684447468、材料比≥.05314369947、δE≥.07136925844；新网G .22390518/K2.72340023仅有限。再4+5流式步4fde尾记正恢复；第8新独网K2.71829305仍需自己的连续管，不能拿采样直径下界放宽K。
 
-**a5b6、fde各自严格排10%reach。** 图5 v=221/256、u=835·2π/1024、t=(1−cos(11π/16))/2、方向(32,6)，各自初弦及该点Kn给inf_t reach/D≤.099528597066/.099814639695。[五步与同身份有向排除](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。真实后继[五步fb822](notes/2026-12-02-2f975-closure-exchange-curvature-repair.md)把该点全部|κ|降至≤2.710076343，自己D≤3.684447468、材料比≥.05314369947、δE≥.07136925844；新39/83/21网G .22390518/K2.72340023仍仅有限观察。该旧反例修掉，不冒全管。原分叶中心/竖剪切负支撑只排相应投影证。
+[R472](results/R472-two-end-leaves-certify-the-full-normal-tube.md)：无焦点且两端偏移叶各自嵌入、继承法向向外，边界度数给整开管单射；不需中间叶或先证套叠。[R473](results/R473-short-material-paths-or-long-chords-give-reach.md)：|κ|≤K、rK≤1，每对点有面内路径长≤π/K或真弦≥2r，即有嵌入与reach≥r。两者的实际全时/全对覆盖仍须支付。
 
-[R472](results/R472-two-end-leaves-certify-the-full-normal-tube.md)加强R466：全区间无焦点，只须两端偏移叶各自嵌入且继承法向都向外，正Jac与边界度数即给整开管单射；不预设中间叶嵌入或两端套叠。候选自身全时K、两端嵌入/取向和D仍须实证。 [R473](results/R473-short-material-paths-or-long-chords-give-reach.md)另证：|κ|≤K、rK≤1且每对材料点有长≤π/K的面内路径或弦≥2r，即推出嵌入及reach≥r；完整对/时间覆盖仍须实际支付。
+## 3. 自由初面
 
-## 3. 自由初面与结构结果
+保原四标记的707d自由角均值发现经两步、24模四步、44/68模十步至ebf3d860，见[四步](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)、[十步](notes/2026-12-02-2f975-structure-ten-further-free-angular-steps.md)。真实径512/角107的[七网三步b708](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)联合峰15.479781ppm，自己[整D<3.689847121](notes/2026-12-02-2f975-structure-b708-whole-diameter.md)与材料比>.05310已付；g仍随场变化，未计固定问题收敛。
 
-[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)的三标记共形族自己几何/材料过门，但内禀曲率奇点排除纯Möbius平移全时精确等距；停止只调该轨道。R520只供定性精确闭族，不供本题指定接缝、5%材料或10%管修正。
+[赤道真实修复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)使独环Gauss不合3.25831e−7但整网升1017ppm；[切向二阶jet精确式](notes/2026-12-02-2f975-structure-exact-equator-gauss-compatibility.md)严格使一整赤道Kphys=其角均g之Kg，非完整等距。
 
-707d的真实位置发现保原四静止标记及全材料/时间，径均值g在发现期自由。两步bd8dccb8→0da45f4c，自身均值独网69.02577→34.73376ppm，采样K2.699462、材料>.1959653644；相对旧53d误差.448916，绝不计固定g收敛。[两步实录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。标记r≤1.013、活动r≥1.02，有正领间距。后续24模6168真变量四步至d4e5d718，原三网全留并加第四，峰20.570683/23.627091/23.691528/23.616262ppm；K采样2.6991368、材料>.1959454751，见[四步曲率接触](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)。再增44/68通道，6+4真实接受至ebf3d860、四网最高15.47068ppm；[十步](notes/2026-12-02-2f975-structure-ten-further-free-angular-steps.md)。再径256→512、角91→107，七网保留三步至b708efd7、联合峰16.363418→15.479781ppm，见[七网加密](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)。b708自己[完整初D≤3.689847121](notes/2026-12-02-2f975-structure-b708-whole-diameter.md)、材料比>.05310已付，法管未付。均属自由g发现，选好输入后才冻结一次。
+b708完整嵌入/端态非全等及两完整flat肩W>0新证已完成，未推源正恢复。已曝光离网曲率峰约2.7249883，不能用七网2.699值当全界；已纳联合Gauss/Gram/II后继。新g无准确旋转肩，R475不自动适用；若另换准确旋转肩，须先查其后全弯壁Cauchy延拓，不能只移动断点。双线性插值的更紧D任务在换卷前未产结果，不算已付。
 
-赤道原Gauss兼容与角均值g仍有差别；[真实二阶jet恢复](notes/2026-12-02-2f975-structure-gauss-and-physical-equator-repair.md)把b045赤道独网不合降至3.25831e−7，但整面第4网升至1017.018ppm，明确不是Gram改善。 [精确整圈修正](notes/2026-12-02-2f975-structure-exact-equator-gauss-compatibility.md)用实际非退化切向二阶jet，使该整赤道Kphys等于自身角均g的Kg；位置/一阶jet及材料界不动，仅一个完整圈条件。
+[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)排特定三标记Möbius轨道；[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)排标准T族周期剖面。R520仅定性，均不替本题定量完整解。其它R453–R464/c493/23408/short的全部旧债按open及快照保留，不重算。
 
-[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)只排标准T形变的正则周期剖面：非零参数无C¹闭高度，任意周期高度修补对初g的完整Gram至少min(1,|t|/C²)；不限制当前XYZ。
+## 4. 同步与执行恢复
 
-## 4. 其它继承前沿
+完整初读规则cc4668df00bee3a0d875c4898d0f56d31ccb477f；历次成功实际pull逐条SHA见[规则表](notes/2026-12-02-2f975-actual-rule-pulls.md)。09:00:48新公开partial实际pull a54dc8...，根/题blob7995ed48/0fcd0958与此前相同。API读取不算pull。
 
-c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但923ppm失败；原五网/2373射线不删。固定23408的536256未知01ac第五115.4958ppm，798720两试步拒绝，全域U不曾严降。short的R453–R460及9b4b已有几何/误差与曲率排除按旧H，不重复；9b4b只有节点0整U.0229，余节点/全时仍欠。R464只是准确有边域，完整闭补仍必做。
+私库09:02:22实际pull `df50272571a7eb760a0f8e620f2735f72550e07a`，根blob ed9da425未变；QUEUE仍是本会话进行中并保fdae会话，不需重复写。新路径vf-private-root-treeless。08:37至08:57旧私库pull经历EOF/invalid index-pack及换卷失效，没有冒记成功；新partial已恢复真实同步。继续至少每小时双pull、每次核README差异、非FF立即rebase再推。
 
-## 5. 同步、恢复、规则
+07:42与08:57两次后端换卷均使原工作根及/tmp消失；09:00起在原路径重新partial/sparse检出，R435/R436原包重取于vf-recovery。已完成数学回执/哈希不重报为新发现；未推源码由各自代理按原文恢复，重要新场冷链只用于恢复实际数据。旧session全部失效，不能当运行。
 
-根/题README完整初读cc4668df00bee3a0d875c4898d0f56d31ccb477f。历次真pull/核差异的完整SHA在[逐条规则记录](notes/2026-12-02-2f975-actual-rule-pulls.md)，最新读点在页首；全部已查差异空。挂载恢复新clone实际pull到a6bd3a21656bcc9377da616dccbd5a6546b65811，07:44:23 UTC核根/题blob分别7995ed48/0fcd0958，与原实读逐字相同。
-
-私库新挂载已真pull，最新07:50:37 UTC到 `aef6f4b93b7b54e5284d2b1019a0504a6308a0fe`，根README blob仍ed9da425。QUEUE在 `05eb1b3a7d167c863246aa8f59c4dd6135562708` 登记本会话并保留新并行会话Astra-visible-flex-fdae9923-20261202的记录。早前46be3854/91d7等记录见[挂载前快照](notes/2026-12-02-2f975-handoff-before-mount-recovery.md)。API读写不算pull。继续至少每小时真实双pull，每次核规则差异，非FF立即rebase再推。
-
-07:42后端换挂载，旧工作根与/tmp不可见；已在同一路径重建partial/sparse双库，私库vf-private-current-persistent。R434/R435原zip重取，707d/03cc/e743、free15/free24及闭合fde按原SHA冷重生；bulk/offphase未推源码也按原SHA恢复。当前实档在下列工作目录，旧空flat-sign与旧session不算证据/运行；逐步恢复细节已入原稿。
-
-工作目录vf-work-fixed/vf-work-closure/vf-work-structure/vf-work-root。只推代码、参数、小标量与hash，不推可重算数组/整证/网格到Git、Release、Actions artifacts/cache。题<200MB、单md<100KB、H<10KB；保用户指定render目录。子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；根独占共享H/open/log/results与git。低内存、单BLAS线程，原子保存断点。
+工作目录vf-work-fixed/vf-work-closure/vf-work-structure/vf-work-root。根独占H/open/log/results/git；三代理gpt-6.2-astra/ultra、各自前缀。只推源码/参数/小标量hash，不推可重算数组、整区间森林、网格到Git/Release/Actions；不新增Actions作业。题<200MB、每md<100KB、H<10KB，保render。单BLAS线程、低内存、接受场原子保存。
