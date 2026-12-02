@@ -245,3 +245,6 @@
 
 
 - **2026-12-02 / 全肩曲率的完整有向判据已证明**：[真entropy接入的两维区间曲率检验](results/a-two-dimensional-interval-curvature-test-for-the-true-entropy-graft.md)给出不含root二阶导的精确2×2 PSD式、强凸dual余界、全归一Gibbs尾协方差、真frame/根盒和全覆盖通过/点反例/未决三种结论。它接已有全normal-ray定理，但尚无实际全肩计算通过，不把接入前reach转借。
+
+
+- **2026-12-02 / 同一候选材料的真实联络修正已证明**：[恢复逆度量自身的LC与全时三Gram预算](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)完整给出精确K(E)、曲率/Codazzi变换、含parabolic点的真实SO3曲率范数及q=15π(M/m)f的物理误差界。它去掉试探联络metricity门而保持G，仍需真实二阶G/全域f/固定候选后的加密与自身几何，没有新数值pass。

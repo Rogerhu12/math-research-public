@@ -142,3 +142,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 20:05:02 UTC：[整肩有向曲率定理](results/a-two-dimensional-interval-curvature-test-for-the-true-entropy-graft.md)已根全文核。未来实际graft行应以真Frenet盒和参数interval-Newton包根，完整归一Gibbs两点协方差的Loewner界圈两张真实2×2曲率矩。仅全cover两sign PSD且中央/未改区域各自过界才给全曲率；远法向碰撞另验。点wise有向负二次型才算反例，盒下界负只是未决，可保frontier续做，样本κ不能顶替。
+
+
+2026-12-02 20:06:17 UTC：[同一恢复逆度量的真实LC与全时Gram预算](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)已根全文核。先识别G为逆型，精确换到LC(g=G⁻¹)后可令metricity误差零，但必须实际计算其Gaussian curvature和全部Codazzi，不能从小旧E推曲率。全时间有理分子仍≤6d；SO3真实全域f与M/m给完整三Gram预算。不同恢复级的G不是同g精化，须选择后冻结；Y0实际几何独立核。

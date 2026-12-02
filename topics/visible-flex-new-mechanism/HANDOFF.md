@@ -5,13 +5,13 @@
 ## 规矩与实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 18:25:25 UTC / ddd70b6f38c32834c197333b221fd04ec36c6288**。
-私库最近实际终端 pull 为 **2026-12-02 19:23:50 UTC / a2242718c0273f9dccc9ecbd19b53dca5c43a1bb**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916；此前NFF于18:25:25立即pull/recheck/retry成功。
+私库最近实际终端 pull 为 **2026-12-02 19:23:50 UTC / a2242718c0273f9dccc9ecbd19b53dca5c43a1bb**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916f0d3dc7a03d05bdc0544b053d6d1eb9e。
 
-根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均已全文读、未变不重读。每次pull含NFF立查双README，变即只读差异照新规；至少每小时actual pull。最近19:23:29真public pull后立查双README未变（HEAD8e780fff），重放失败不能冒成功；下次实际pull不晚20:23 UTC。18:37:36 private实际pull1c28b28f；18:37:38 public在首b22e045重放冲突退出，HEAD71035639双README仍未变。失败不能冒最近成功。
+最近实际public pull为19:23:52 UTC / ef25b2b02faf14f670e6a740c4c2fe7536b340f6；旧内联3316/job143680354606重放首b22冲突失败，双README立查未变，不能冒最近成功。旧a1fc/job143673436474在19:23:29同样失败，art15644361561/1083B ZIP4804f2c0…。下一actual pull不晚20:23 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均全文读；每pull含NFF立查，变只读diff立从新规。
 
-无可挂终端；Actions执行真partial clone/pull --rebase/push，connector仅暂存源/文/config。native28fb受限合并仅处理已逐字核定的两自动pull字段；实质双改则输出三个版本供root具体合并，不盲选ours/theirs。旧a1fc/job143673436474已19:23:29实际重放首b22冲突退出；收据art15644361561/1083B ZIP4804f2c0…。旧3316/job143680354606亦19:23:52实际pull后首b22冲突退出、双README仍未变，均是缺修复的内联版本；d065204已改verified-rebase版本串行组，使正确版本不被旧组挡住。仍同branch串行/no force/NFF立即重拉重推。所有研究暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface等待真main，不能写成已main。
+无可挂终端，Actions真partial clone/pull --rebase/push；connector只暂存源/证明/config。native28fb只自动合并逐字核定的两pull字段，实质双改输出三个版本供具体合并；d065版本串行组已含修复。46950413777/job143709721771及46949844679/job143713052073于20:03:14仍queued。所有新研究在astra-4fe8b2c7-analytic-frame-lock-and-rational-interface待真main；不可写成已main。非快进立即真pull/recheck/retry/no force。
 
-根12/15完整证明放results，缺口放open。所有科学实际Actions、外内重叠fee不相加；只源/config/run/hash/短note/必要小态入git，不存可重算全档。H<10KB/open<30KB/md<100KB/topic<200MB。[本页前状态逐字归档](notes/2026-12-02-state-before-global-graft-contact-test.md)保所有旧参数、hash、费用、失败、同步收据及更早归档链；不关闭旧义务，不重做已登记结论。
+完整证明直接results，缺口open；科学全部Actions，外内重叠fee不相加。只源/config/run/hash/短note/必要小态入git，不存可重算全档。H<10KB/open<30KB/md<100KB/topic<200MB。[本页前状态逐字归档](notes/2026-12-02-state-before-levi-civita-and-transfer-adjoints.md)保全部旧hash、费用、失败、同步读头及更早归档链；旧义务持续，不重复已登记计算。
 
 ## 完成标准
 
@@ -54,6 +54,8 @@ dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparatin
 e336fa42面积矩/site正伴随完整稿已根/exact双审：真实cut两场自由点/周期lift/phase与capacity/物理2UE/site链式均保；共享XYZ合力而两rim势场仍独立。PL密度另带双图非共形e±(d0+dt)，不冒光滑Λ。暂无新大扫描/科研入口。
 
 f5e3a4d整肩有向曲率完整稿已根核：真implicit切平面两张2×2 PSD恰等价|κ|≤1/ρ，不需二阶root导；dual残差圈真最优a和S，完整归一Gibbs的head/tail协方差给Loewner Hess界，逐s/u盒带frame/根/舍入误差核。中央真带及未改entropy面分别覆盖，远normal-ray另门。只有证明、无新science/pass；实际local/graft态仍待。
+
+456e0195真LC补充已根全文核：G是逆度量，g=G⁻¹固定；精确K(E)换同材LC并给全Gauss/Codazzi、零K也有效的真skew曲率范数；SO3/Hodge q=15π(M/m)f给对真实Y0三Gram≤4q/(1−q)²。时分子仍≤6d；LC需真实G二阶导，不以小E推Gauss。J4/J8仅设计候选，后续固定G，实际新Y0的D/全reach/材另核。纯实现正在补，无新science。
 
 ## 分工与继续
 
