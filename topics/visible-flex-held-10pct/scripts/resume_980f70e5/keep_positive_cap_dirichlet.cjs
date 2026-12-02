@@ -33,23 +33,40 @@ function dirichlet(raw,geo,inner,outer,options={}){
      for(let k=0;k<nt;k++)z[j*nt+k]+=terms[m][k]*phi;
    }
  }
- function jets(u){
+ if(options.radialCorrection&&(!Array.isArray(options.radialCorrection)||options.radialCorrection.length!==2||!options.radialCorrection.every(x=>x.length===size&&x.every(Number.isFinite))))throw Error("Invalid fixed transmission correction");
+ if(options.seed){if(options.seed.length!==z.length)throw Error("old field size");for(let i=nt;i<nt*nr;i++)z[i]=options.seed[i];}
+ function fourierDerivatives(row,first,second){
+  const ar=Float64Array.from(row),ai=new Float64Array(nt);lat.fft(ar,ai,false);
+  const br=second?new Float64Array(nt):null,bi=second?new Float64Array(nt):null;
+  for(let j=0;j<nt;j++){
+    const wave=2*(j<=nt/2?j:j-nt),k=j===nt/2?0:wave,x=ar[j],y=ai[j];
+    if(second){br[j]=-wave*wave*x;bi[j]=-wave*wave*y;}
+    ar[j]=-k*y;ai[j]=k*x;
+  }
+  lat.fft(ar,ai,true);first.set(ar);
+  if(second){lat.fft(br,bi,true);second.set(br);}
+ }
+ function jets(u,physical=false){
    const rr=new Float64Array(size),der=new Float64Array(size),th=new Float64Array(size),tt=new Float64Array(size),mix=new Float64Array(size),o=nt-1;
    for(let j=0;j<=nr;j++){let [st,s,t]=row[j],p0=j*nt;
      for(let k=0;k<nt;k++){
        let id=p0+k,zr=0,zrr=0;for(let h=0;h<5;h++){let val=u[(st+h)*nt+k];zr+=s[h]*val;zrr+=t[h]*val;}
+       if(physical&&options.radialCorrection){zr+=options.radialCorrection[0][id];zrr+=options.radialCorrection[1][id];}
        der[id]=zr;rr[id]=zrr;
+       if(!options.angularSpectral){
        let v1=u[p0+((k+1)&o)],v2=u[p0+((k+2)&o)],m1=u[p0+((k-1)&o)],m2=u[p0+((k-2)&o)];
        th[id]=(m2-v2+8*(v1-m1))/(12*ht);tt[id]=(-v2-m2+16*(v1+m1)-30*u[id])/(12*ht*ht);
+       }
      }
-     for(let k=0;k<nt;k++)mix[p0+k]=(der[p0+((k-2)&o)]-der[p0+((k+2)&o)]+8*(der[p0+((k+1)&o)]-der[p0+((k-1)&o)]))/(12*ht);
+     if(options.angularSpectral){fourierDerivatives(u.subarray(p0,p0+nt),th.subarray(p0,p0+nt),tt.subarray(p0,p0+nt));fourierDerivatives(der.subarray(p0,p0+nt),mix.subarray(p0,p0+nt));}
+     else for(let k=0;k<nt;k++)mix[p0+k]=(der[p0+((k-2)&o)]-der[p0+((k+2)&o)]+8*(der[p0+((k+1)&o)]-der[p0+((k-1)&o)]))/(12*ht);
    }
    return {der,rr,th,tt,mix};
  }
  const interior=u=>u.subarray(nt,nr*nt),dot=(x,y)=>{let t=0;for(let i=nt;i<nr*nt;i++)t+=x[i]*y[i];return t;};
  const maxabs=u=>{let z=0;for(let i=nt;i<nr*nt;i++)z=Math.max(z,Math.abs(u[i]));return z;};
  function evaluate(z){
-   const J=jets(z),F=new Float64Array(size),coeff=Array.from({length:5},()=>new Float64Array(size));
+   const J=jets(z,true),F=new Float64Array(size),coeff=Array.from({length:5},()=>new Float64Array(size));
    let definite=Infinity,vertical=1;
    for(let j=1;j<nr;j++){
      const [E,q,d]=metric[j],v=r[j];
@@ -71,7 +88,7 @@ function dirichlet(raw,geo,inner,outer,options={}){
    const av=co.map(u=>r.map((_,i)=>u.subarray(i*nt,(i+1)*nt).reduce((p,q)=>p+q,0)/nt));
    const L=new Float64Array(size),D=new Float64Array(size),U=new Float64Array(size);
    for(let m=0;m<nt;m++){
-     let s=Math.sin(pi*m/nt),wt=-(4*s*s/ht**2)*(1+s*s/3);
+     let s=Math.sin(pi*m/nt),wt=options.angularSpectral?-((2*Math.min(m,nt-m))**2):-(4*s*s/ht**2)*(1+s*s/3);
      for(let j=1;j<nr;j++){
        let i=j*nt+m,lo,hi,dia;
        if(options.radii){

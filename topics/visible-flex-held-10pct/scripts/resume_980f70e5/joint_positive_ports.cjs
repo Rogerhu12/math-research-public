@@ -73,11 +73,11 @@ function general(rows,rat,y0,deltaWord){
  }const out=a=>[Number(a.l)/Number(SCALE),Number(a.h)/Number(SCALE)];
  return {initial:y0,slopes:steps,final:out(y),area:out(area),minimum_corrected_EF:out(minF),minimum_tangent:out(minB)};
 }
-function signedComparisons(w,raw,geo,rows,negativeStart){
+function signedComparisons(w,raw,geo,rows,negativeStart,positiveStart=".00000005"){
  const {endTurns}=require("./joint_positive_annulus_guard.cjs");
- const turns=endTurns(w.jets,w.radial,raw,geo,hex,[[0,"0"],[0,"-.00000005"]]);
+ const turns=endTurns(w.jets,w.radial,raw,geo,hex,[[0,"0"],[0,"-"+positiveStart]]);
  if(BigInt(turns[0].scaled_lower)<=0n||BigInt(turns[1].scaled_upper)>=0n)throw Error("Both original inner signs required");
- const values=["0",".00000005",negativeStart].map(y=>general(rows,w.radial,y,".0000000001"));
+ const values=["0",positiveStart,negativeStart].map(y=>general(rows,w.radial,y,".0000000001"));
  const [f,g,b]=values,tol=1e-12;
  if(-b.area[1]<Math.max(f.area[1],g.area[1])+4*tol)throw Error("Slopes do not enclose both relative means");
  return {turns,forward:values,smoothed_area_tolerance:tol};
