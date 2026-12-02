@@ -68,36 +68,44 @@ class Rings:
         for side in (-1,1):
             r=sorted((v for v in rows if v['side']==side),key=lambda w:Q(w['s']))
             self.rows[side]=r;loops.append(lift([tuple(map(Q,v['uv'])) for v in r]))
-        bounds=[(min(p[1] for p in loop),max(p[1] for p in loop)) for loop in loops]
-        def free(t):
-            return all(not list(deck(t,t,lo,hi)) for lo,hi in bounds)
-        candidates=[Q(1,2)]+[Q(j,257) for j in range(257)]
-        self.base=next((v for v in candidates if free(v)),None)
-        if self.base is None:raise ArithmeticError('No certified horizontal reference circle avoids both polygons')
         for side,L in zip((-1,1),loops):
-            base_shift=ceil(self.base-min(p[1] for p in L))
             for k,(a,b) in enumerate(zip(L,L[1:])):
                 for ix in deck(0,1,a[0],b[0]):
                     x0=a[0]+ix;x1=b[0]+ix
-                    A=(x0,a[1]+base_shift-self.base);B=(x1,b[1]+base_shift-self.base)
-                    if min(A[1],B[1])<=0 or max(A[1],B[1])>=1:raise ValueError('Reference circle met')
+                    A=(x0,a[1]);B=(x1,b[1])
                     for i in bins(x0,x1,n):self.columns[i].append((A,B))
                     for iy in deck(0,1,a[1],b[1]):
                         pa,pb=shift(a,ix,iy),shift(b,ix,iy);idx=len(self.pieces)
                         self.pieces.append((side,k,pa,pb))
                         for i in bins(x0,x1,n):
                             for j in bins(pa[1],pb[1],n):self.tiles[i,j].append(idx)
-    def even(self,p):
-        x=p[0]%1;y=(p[1]-self.base)%1
-        count=0
+        self.ref=None
+        for j in range(1,258):
+            proposed=(Q((129+7*j)%257,257),Q((128+11*j)%257,257))
+            try:
+                self.ref=self.parity(proposed);self.base=proposed;break
+            except ArithmeticError:continue
+        if self.ref is None:raise ValueError('All proposed reference points lie on registered seams')
+
+    def parity(self,p):
+        # Periodized signed vertical intersection count. Each positive-x loop
+        # has algebraic crossing count one, so their difference is periodic.
+        # The signs can be omitted modulo two. Floors retain the actual decks,
+        # including lines passing through the cuts of the old unit square.
+        x=p[0]%1;y=p[1]%1;count=0
         for a,b in self.columns[min(self.n-1,floor(x*self.n))]:
             if a[0]==b[0]:
-                if a[0]==x and min(a[1],b[1])<=y<=max(a[1],b[1]):raise ArithmeticError('Classifying point lies on a rim segment')
+                if a[0]==x and list(deck(y,y,a[1],b[1])):
+                    raise ArithmeticError('Classifying point lies on a vertical rim segment')
             elif min(a[0],b[0])<=x<max(a[0],b[0]):
                 hit=a[1]+(x-a[0])*(b[1]-a[1])/(b[0]-a[0])
-                if y==hit:raise ArithmeticError('Classifying point lies on a rim segment')
-                count+=int(hit<y)
-        return count%2==0
+                if (y-hit).denominator==1:raise ArithmeticError('Classifying point lies on a rim segment')
+                count+=floor(y-hit)
+        return count%2
+
+    def even(self,p):
+        return self.parity(p)==self.ref
+
     def candidates(self,tri):
         x,y=zip(*tri)
         return {k for i in bins(min(x),max(x),self.n) for j in bins(min(y),max(y),self.n) for k in self.tiles[i,j]}
@@ -163,20 +171,24 @@ def main():
         uv=[tuple(Q.from_float(float(y)) for y in a) for a in z['uv']];fs=z['faces']
     det0=det(sub(uv[fs[0][1]],uv[fs[0][0]]),sub(uv[fs[0][2]],uv[fs[0][0]]))
     perm=(0,1,2) if det0>0 else (0,2,1)
-    allrows=[];traces=[];signs={-1,1};durations=defaultdict(lambda:Q(0))
+    allrows=[];traces=[];signs={-1,1};durations=defaultdict(list)
     for i,F in enumerate(fs):
         tri=[uv[int(F[j])] for j in perm];area,fixed,cut,trace=measure(R,tri,i)
         signs={sign for sign in signs if 0<=fixed+sign*cut<=area}
         if not signs:raise ArithmeticError('Green orientation inconsistent with disjoint torus polygons')
         allrows.append((area,fixed,cut))
         for row in trace:
-            durations[row[1],row[2]]+=Q(row[4])-Q(row[3])
+            durations[row[1],row[2]].append((Q(row[3]),Q(row[4])))
             for k in (5,6):
                 row[k]=[row[k][perm[j]] for j in range(3)]
         traces.extend(trace)
     if len(signs)!=1:raise ArithmeticError('Boundary sign was not uniquely decided')
-    if set(durations)!={(s,k) for s,r in R.rows.items() for k in range(len(r))} or any(x!=1 for x in durations.values()):
-        raise ArithmeticError('Some physical trace parameter intervals were not fully covered once')
+    if set(durations)!={(s,k) for s,r in R.rows.items() for k in range(len(r))}:
+        raise ArithmeticError('An entire true registered edge has no trace')
+    for pieces in durations.values():
+        pieces.sort()
+        if pieces[0][0]!=0 or pieces[-1][1]!=1 or any(a[1]!=b[0] for a,b in zip(pieces,pieces[1:])):
+            raise ArithmeticError('Trace intervals contain a gap or overlap')
     sign=signs.pop();total=sum(r[0] for r in allrows)
     if total!=2:raise ArithmeticError('Prior chart does not cover the exact unit square')
     ref=[];sparse=[];area0=Q(0)
@@ -186,10 +198,10 @@ def main():
         elif B:sparse.append([i,str(B/A)])
     out=Path(o.output);out.mkdir(parents=True,exist_ok=True)
     state=out/'exact_two_registered_domains.json'
-    state.write_text(json.dumps(dict(inputs=HASH,reference_y=str(R.base),full_faces=ref,
+    state.write_text(json.dumps(dict(inputs=HASH,reference_point=list(map(str,R.base)),full_faces=ref,
         cut_face_fractions=sparse,trace_segments=traces,total_native_faces=len(fs)),
         separators=(',',':'))+'\n')
-    result=dict(inputs=HASH,reference_y=str(R.base),green_orientation=sign,faces=len(fs),
+    result=dict(inputs=HASH,reference_point=list(map(str,R.base)),green_orientation=sign,faces=len(fs),
         full_reference_faces=len(ref),full_other_faces=len(fs)-len(ref)-len(sparse),
         cut_faces=len(sparse),trace_subsegments=len(traces),all_registered_segments=len(durations),
         exact_trace_parameters_sum_to_one=True,chart_reference_component_area=float(area0),
