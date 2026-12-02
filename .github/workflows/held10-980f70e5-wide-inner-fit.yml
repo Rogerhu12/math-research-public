@@ -1,4 +1,4 @@
-name: Held10 same shared spatial curve through genuine shoulder refinements
+name: Held10 free equator and fixed 988d shared curve through order 64
 'on':
   push:
     branches:
@@ -16,10 +16,10 @@ permissions:
   actions: read
 concurrency:
   group: held10-shared-curve-refinement-980f70e5
-  cancel-in-progress: false
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: a5425766bcf013707404ba70bf39808b21f54c3e
+  RULES_READ: a09f72151ef775a4ecc9ffaff149d7209c6765d4
 jobs:
   shoulder:
     runs-on: ubuntu-24.04
@@ -61,14 +61,14 @@ jobs:
         git -C "$RUNNER_TEMP/shared-rules" rev-parse HEAD > "$P/rules-start-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.txt"
         git rev-parse HEAD > "$P/numerical-source-head.txt"
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
-        sha256sum "$S/shared_raw_shoulder.cjs" "$S/cloud_shared_shoulder.py" "$S/parameters/keep-shared-shoulder/joint-32-base-trust.json" > "$P/inputs.sha256"
-    - name: Original order 24, radial 300, physical Cartesian readback
-      timeout-minutes: 90
+        sha256sum "$S/shared_raw_shoulder.cjs" "$S/cloud_shared_shoulder.py" "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" > "$P/inputs.sha256"
+    - name: Original orders 16 and 24, free equator and physical Cartesian readback
+      timeout-minutes: 80
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/shared-shoulder"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-24.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-32-base-trust.json" --out "$P" --through 24
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-24.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 24
     - uses: actions/upload-artifact@v4
       if: always()
       with:
@@ -77,12 +77,12 @@ jobs:
         retention-days: 90
         if-no-files-found: warn
     - name: Original order 32, radial 440, physical Cartesian readback
-      timeout-minutes: 100
+      timeout-minutes: 70
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/shared-shoulder"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-32.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-32-base-trust.json" --out "$P" --through 32
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-32.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 32
     - uses: actions/upload-artifact@v4
       if: always()
       with:
@@ -91,16 +91,30 @@ jobs:
         retention-days: 90
         if-no-files-found: warn
     - name: Original order 48, radial 660, physical Cartesian readback
-      timeout-minutes: 140
+      timeout-minutes: 90
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/shared-shoulder"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-48.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-32-base-trust.json" --out "$P" --through 48
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-48.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 48
     - uses: actions/upload-artifact@v4
       if: always()
       with:
         name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-48
+        path: ${{ runner.temp }}/shared-shoulder
+        retention-days: 90
+        if-no-files-found: warn
+    - name: Original order 64, radial 900, physical Cartesian readback
+      timeout-minutes: 90
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/shared-shoulder"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-64.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 64
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-64
         path: ${{ runner.temp }}/shared-shoulder
         retention-days: 90
         if-no-files-found: warn

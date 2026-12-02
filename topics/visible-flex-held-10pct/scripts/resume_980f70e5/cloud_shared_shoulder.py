@@ -32,7 +32,9 @@ def main():
     p.add_argument("--scripts", type=Path, required=True)
     p.add_argument("--joint", type=Path, required=True)
     p.add_argument("--out", type=Path, required=True)
-    p.add_argument("--through", type=int, choices=(24, 32, 48), required=True)
+    p.add_argument("--through", type=int, choices=(16, 24, 32, 48, 64), required=True)
+    p.add_argument("--equator", choices=("fixed", "free"), default="fixed")
+    p.add_argument("--linear-solver", choices=("band", "structured"), default="band")
     a = p.parse_args()
     s = a.scripts.resolve()
     out = a.out.resolve()
@@ -40,6 +42,7 @@ def main():
     joint = a.joint.resolve()
     sources = {name: sha(s / name) for name in (
         "shared_raw_shoulder.cjs", "cloud_shared_shoulder.py",
+        "free_equator_geometry.cjs", "structured_shoulder_linear.cjs",
         "parameters/keep-shared-shoulder/joint-cap-shoulder-support.json")}
     inputs = dict(support=s / "parameters/keep-shared-shoulder/equator-support.json",
                   raw=s / "parameters/keep-shared-cap/raw-100.json",
@@ -50,7 +53,8 @@ def main():
         if sha(path) != parameters["inputs"][key]:
             raise ValueError("Original input mismatch: " + key)
     identity = dict(joint_file=sha(joint), curve=parameters["canonical_sha256"],
-                    inputs={k: sha(v) for k, v in inputs.items()}, sources=sources)
+                    inputs={k: sha(v) for k, v in inputs.items()}, sources=sources,
+                    equator=a.equator, linear_solver=a.linear_solver)
     manifest = out / "manifest.json"
     if manifest.exists():
         record = read(manifest)
@@ -64,9 +68,12 @@ def main():
     common = ["node", "--max-old-space-size=6144", str(s / "shared_raw_shoulder.cjs")]
     for key, path in inputs.items():
         common.extend(["--" + key, str(path)])
-    common.extend(["--joint", str(joint)])
+    common.extend(["--joint", str(joint), "--equator", a.equator,
+                   "--linear-solver", a.linear_solver])
     previous = None
-    for order, radial, rays, sub in ((24, 300, 1024, 3), (32, 440, 1024, 3), (48, 660, 2048, 4)):
+    for order, radial, rays, sub in ((16, 200, 512, 3), (24, 300, 1024, 3),
+                                       (32, 440, 1024, 3), (48, 660, 2048, 4),
+                                       (64, 900, 2048, 4)):
         if order > a.through:
             break
         name = f"order-{order}"
@@ -95,7 +102,8 @@ def main():
         result = read(check)
         binding = read(field)["binding"]
         if (binding != result["binding"] or binding["raw"] != identity["curve"]
-                or result["order"] != order or result["radial"] != radial):
+                or result["order"] != order or result["radial"] != radial
+                or binding.get("equator", "fixed") != a.equator):
             raise ValueError("Returned field identity differs")
         if not result["endpoint"]["f"] < 1e-10:
             raise ValueError("The original finite interior equations are incomplete")

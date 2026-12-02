@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R255](results/R255-two-material-axis-constraints-on-the-same-original-cap-and-shoulder.md)：988d同词帽/肩真回代，双轴约1e−11、帽双坡RMS2.73352e−8、肩49行1.30400e−5；全N高尾和若干空间二jet仍反升，完整共同接缝未付。
+
+- [R254](results/R254-exact-cbb-shared-rim-and-quantified-true-slope-gap.md)：cbb自己的精确零旋转、零平移嵌入正K全环及真实双坡；外坡sup严格介于9.93e−8和1.700e−7，固定双高度精化不能消掉这条实体缝。
+
 - [R253](results/R253-continuous-transmission-residual-and-true-boundary-slopes.md)：同b0d6原两端和313/626网，跨窗原跳跃及谱角重求的全连续F降至1.225123e−6；真内/外Neumann差界4.338e−7/2.109e−6，外主缝仍由物理边界决定。
 
 - [R252](results/R252-cartesian-development-of-both-cap-ends-on-one-material-axis-system.md)：cbb同一内核、同一材料镜面和两整径线的真实Cartesian端读回；完整六jet及外两轴有号位置缺口已量出，实际单侧二导与端方程消元分开，仍未闭。
