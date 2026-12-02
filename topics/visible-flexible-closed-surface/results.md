@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9031：双变形整柱与同一完整二维度量的四个精确邻领](results/R9031-two-moving-cylinders-exact-common-cauchy-collars.md)（已证明）：三、十二谐实际闭壳全域正定，两座整柱对全相位保持原度量，均有共同正宽全角精确领；外腰最大曲率严格改变。33558 控制同度量有限后继全时材料比例 >.05277，中间肩的等距和整时法管待证。
+
 - [R9030：原冻结g精确中央环带嵌入同一厚闭体](results/R9030-original-metric-central-annulus-in-a-thick-closed-body.md)（已证明）：真实中央闭圈的全角有向jet与近远管预算、名义舍入均付；全时reach>.1258275、D<1.25795、材料≥.06910、δE>0，可作正宽精确g环带。原外域Gram仍约.01169，未满足全域等距/收敛门。
 
 - [R9016：7bc真实六点跨支、两新全时障碍及自身几何](results/R9016-six-crossings-new-obstructions-and-own-temporal-geometry.md)（已证明）：原六处全t实际K翻正；v=.815两新点同g正Kg/实K负仍严格排各时片C²邻域。自身全时嵌入/D<3.695310241/5%材料/δE>0；九时十一网1607.78ppm、κ2.94035，只是有限数值且未过reach门。
