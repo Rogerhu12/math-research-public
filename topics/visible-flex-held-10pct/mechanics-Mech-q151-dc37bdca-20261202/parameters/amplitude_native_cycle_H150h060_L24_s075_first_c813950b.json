@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-native-cycle-H150-h060-L24-s075-first",
+  "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+  "case_id": "H150-h060",
+  "level": "P-F24-L24x32",
+  "step_deg": 7.5,
+  "options": {
+    "min_step": 0.46875,
+    "peak_search": false
+  },
+  "resume_run_id": "",
+  "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json",
+  "scope": "Sequential native equilibria; 10 accepted steps or 250 minutes per segment; no physical acceptance before refinement gates."
+}

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "request_id": "c813950b-native-cycle-H150-h060-L12-s075-first",
+  "request_id": "c813950b-native-cycle-H150-h060-L24-s075-first",
   "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
   "case_id": "H150-h060",
-  "level": "P-F24-L12x16",
+  "level": "P-F24-L24x32",
   "step_deg": 7.5,
   "options": {
     "min_step": 0.46875,
