@@ -113,6 +113,34 @@ def width(i,j):
                 summed_cubic_width_derivative=-2*(i['J']-j['J'])*(i['waist4']-j['waist4'])/den**2)
 
 
+
+def third(label,pr,q,v,tol,a4,f4,a32=0.,f32=0.,a36=0.,f36=0.,keep=False):
+    P=q[None]; vv=np.array([v]); y=np.r_[1.,init(vv,a4,f4).ravel(),a32,f32,a36,f36]
+    path=[]; stamp=0.
+    for wi,ang in intervals(label,pr,P,vv):
+        w=wi[0]
+        if w==0: continue
+        def field(t,y):
+            b,n=ang(t); b=b[0]; n=n[0]; p=y[0]; z=y[1:16]; sy=np.sin(b); pd=-np.cos(b)
+            first=jet.shape(p,pd,sy,n,z[:10])
+            _,E2,_,l,m,nn,l0,n0,l4,m4,n4,*_=first
+            E6=(-m*m4-l*n4/2-nn*l4/2)*p/sy
+            a,f,c,j=y[16:]; extra=[sy*f/p**2+sy*pd*E2,4*p*(n*a/sy**2-E2),
+                                    sy*j/p**2+sy*pd*E6,36*p*(n*c/sy**2-E6)]
+            return w*np.r_[pd,rhs(p,b,n,z),extra]
+        sol=solve_ivp(field,(0.,1.),y,method='DOP853',rtol=tol,atol=tol*.01,max_step=1/9,dense_output=keep)
+        if not sol.success: raise ValueError(sol.message)
+        if keep: path.append((stamp,w,ang,sol.sol))
+        stamp+=w; y=sol.y[:,-1]
+    d=q[0] if label=='two' else flat.D
+    a,b=y[1],y[3]; R=np.tan(d/2)
+    c0=(a*b/8-a**3/32)/R**6; c1=-a**3/(48*R**6)
+    coeff=np.polynomial.polynomial.polymul(np.polynomial.polynomial.polymul([1,1],[3,1]),[c0,c1])
+    robin=8*R**4*sum(ck*R**(2*i)/(6+2*i) for i,ck in enumerate(coeff))
+    A,F,C,J=y[16:]; res=dict(R32_true=float(F+2*A-robin),R36_true=float(J+6*C),A36=float(C),
+                               A32=float(A),F32=float(F),regular_disk_Robin=float(robin))
+    return (res,path,y,d) if keep else res
+
 def geom(label,pr,q,v):
     if label=='two':
         g=new.geometry(q[None],np.array([v]),4096)
@@ -216,6 +244,14 @@ def main():
                 true_integrals=[ii['input_integral'],jj['input_integral']],
                 true_cubic_sum=ii['input_integral']+jj['input_integral'],
                 centre_flux3_error=ii['input_integral']-w['flux3'])
+            p6=third(labels[i],pr,rows[i],vi,8e-12,c+h*f,f)
+            m6=third(labels[j],pr,rows[j],vj,8e-12,c-h*f,-f)
+            mat=np.array([[ai['R6a'],h*ai['R6a']+ai['R6f']],[aj['R6a'],-h*aj['R6a']-aj['R6f']]])
+            c6,f6=np.linalg.solve(mat,-np.array([p6['R36_true'],m6['R36_true']]))
+            f3=w['flux3']
+            rec['matched_third_fields']=dict(waist6=float(c6),flux6=float(f6),waist2=0.,flux2=f3,
+                plus=third(labels[i],pr,rows[i],vi,6e-12,c+h*f,f,h*f3,f3,c6+h*f6,f6),
+                minus=third(labels[j],pr,rows[j],vj,6e-12,c-h*f,-f,-h*f3,-f3,c6-h*f6,-f6))
             rec['status']='independent real cap transfers and direct matched-forcing check'
         except (ValueError,ZeroDivisionError) as exc: rec['status']=str(exc)
         out['elapsed_ns']=time.perf_counter_ns()-start; flat.save(args.output,out)
