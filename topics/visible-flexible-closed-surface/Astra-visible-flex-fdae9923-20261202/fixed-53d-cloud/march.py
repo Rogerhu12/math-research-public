@@ -83,12 +83,13 @@ def angular(values, count, order, shift):
     return count*np.fft.irfft(coeff*phase[:,None], n=count, axis=0)
 
 
-def audit(family, chart, pp, data, count, offset):
+def audit(family, chart, pp, data, count, offset, prefixes):
     cuts = (.071, .293, .513, .732, .922)
     qs = np.array([l + (r-l)*t for l, r in zip(pp, pp[1:]) for t in cuts])
     metric = iter(reference_table(family, chart, qs))
     gram = kappa = gauss = 0.
     site = None
+    prefix = {}
     for i, (l, r) in enumerate(zip(pp, pp[1:])):
         span = r-l
         x, v, b = data[i]
@@ -122,7 +123,10 @@ def audit(family, chart, pp, data, count, offset):
             shape = (abs(twice_mean)+np.sqrt(np.maximum(twice_mean**2-4*Kx,0)))/2
             kappa = max(kappa,float(shape.max()))
             gauss = max(gauss,float(np.max(abs(Kx-K))))
-    return dict(gram=gram,shape=kappa,gauss=gauss,worst_site=site,
+        for end in prefixes:
+            if abs(r-end)<1e-12:
+                prefix[str(end)] = dict(gram=gram,shape=kappa,gauss=gauss,held_radii=(i+1)*len(cuts))
+    return dict(gram=gram,shape=kappa,gauss=gauss,worst_site=site,common_prefix=prefix,
                 held_angles=count,held_radii=len(qs),angular_offset=offset)
 
 
@@ -187,6 +191,7 @@ def main():
     p.add_argument("--offset",type=float,default=.3917); p.add_argument("--shape-stop",type=float,default=45.)
     p.add_argument("--A",type=float,nargs="+",default=[.15,-.16])
     p.add_argument("--s6",type=float,default=0.); p.add_argument("--c6",type=float,default=0.)
+    p.add_argument("--prefix", type=float, nargs="*", default=[.18,.36,.54,.72])
     p.add_argument("--target", choices=REFERENCES, default="53d")
     a = p.parse_args()
     metric, archive = REFERENCES[a.target]
@@ -214,7 +219,7 @@ def main():
             tmp = dest.with_suffix(".tmp.npz")
             np.savez_compressed(tmp,p=pp,cartesian_jets=data)
             tmp.replace(dest)
-            result = audit(family,chart,pp,data,a.held,a.offset)
+            result = audit(family,chart,pp,data,a.held,a.offset,a.prefix)
             row = dict(chart=chart,A=A,extent=float(pp[-1]),stop=stop,physical_archive=sha(dest),**result)
             info["rows"].append(row)
             print(json.dumps(row,allow_nan=False),flush=True)
