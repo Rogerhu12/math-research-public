@@ -1,0 +1,274 @@
+{
+  "stage": "K104",
+  "globalK": 104,
+  "localElements": 48,
+  "globalM": 16,
+  "localM": 12,
+  "globalRadialSpans": 124,
+  "nativeAngularSamples": 176,
+  "source": {
+    "identity": "independently optimized normalized D150 predecessor",
+    "stage": "K72",
+    "memberSHA256": "c128c0cf869d405bbf64ef83d84a72480e4f1b02df789b467e20395e366cbc54"
+  },
+  "c": 0.8268001397201997,
+  "physicalDmm": 150.0,
+  "physicalHmm": 124.02002095802996,
+  "physicalThicknessMm": 0.6,
+  "normalizedState": "C1-K104.npz",
+  "stateSHA256": "721b7be7d651cc5d8bd72fa6ad4844c51e05e38f03087c573c9836ae88a62b00",
+  "physicalG4SHA256": "43b39594e215b760a98adb03d05e72ae102471f702a281ed844cfb8de9ee2dbf",
+  "physicalEquatorR2mm": 0.008573775908145478,
+  "whitenedGradInf": 3.2269128592432374e-07,
+  "observations": {
+    "metrics": {
+      "U": 2.7367017147336794,
+      "strainMin": -0.0042195782642012935,
+      "strainMax": 0.00372046621906583,
+      "vmMPa": 5.786131170181019,
+      "collar/minStrain": -0.0042195782642012935,
+      "collar/maxStrain": 0.00372046621906583,
+      "collar/vmMPa": 5.786131170181019,
+      "1/exterior/freeTrace/minStrain": -0.003720466230782447,
+      "1/exterior/freeTrace/maxStrain": 0.0004684689827487735,
+      "1/exterior/freeTrace/vmMPa": 5.107358372033987,
+      "1/exterior/fixedTrace/minStrain": -0.00041839050779827027,
+      "1/exterior/fixedTrace/maxStrain": 0.0004684689837228081,
+      "1/exterior/fixedTrace/vmMPa": 0.6223200693838153,
+      "1/interior/freeTrace/minStrain": -0.000468468942812819,
+      "1/interior/freeTrace/maxStrain": 0.003720466088971487,
+      "1/interior/freeTrace/vmMPa": 5.1073582035578875,
+      "1/interior/fixedTrace/minStrain": -0.0004684689437866003,
+      "1/interior/fixedTrace/maxStrain": 0.00041839054875650317,
+      "1/interior/fixedTrace/vmMPa": 0.622320063899854,
+      "-1/exterior/freeTrace/minStrain": -0.003720466230782447,
+      "-1/exterior/freeTrace/maxStrain": 0.0004684689827487735,
+      "-1/exterior/freeTrace/vmMPa": 5.107358372033987,
+      "-1/exterior/fixedTrace/minStrain": -0.00041839050779827027,
+      "-1/exterior/fixedTrace/maxStrain": 0.0004684689837228081,
+      "-1/exterior/fixedTrace/vmMPa": 0.6223200693838153,
+      "-1/interior/freeTrace/minStrain": -0.000468468942812819,
+      "-1/interior/freeTrace/maxStrain": 0.003720466088971487,
+      "-1/interior/freeTrace/vmMPa": 5.1073582035578875,
+      "-1/interior/fixedTrace/minStrain": -0.0004684689437866003,
+      "-1/interior/fixedTrace/maxStrain": 0.00041839054875650317,
+      "-1/interior/fixedTrace/vmMPa": 0.622320063899854
+    },
+    "globalHotspots": {
+      "minStrain": {
+        "value": -0.0042195782642012935,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": -1,
+        "q": 1.9103578525868319,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.16095957382467646
+      },
+      "maxStrain": {
+        "value": 0.00372046621906583,
+        "face": "interior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9135555458144013,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.0
+      },
+      "vmMPa": {
+        "value": 5.786131170181019,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9102962084995576,
+        "materialAngleDeg": 90.0,
+        "freeSideDistanceFromClampedEdgeMm": 0.16406249999999928
+      }
+    },
+    "collarHotspots": {
+      "minStrain": {
+        "value": -0.0042195782642012935,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": -1,
+        "q": 1.9103578525868319,
+        "materialAngleDeg": 90.0
+      },
+      "maxStrain": {
+        "value": 0.00372046621906583,
+        "face": "interior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9135555458144013,
+        "materialAngleDeg": 90.0
+      },
+      "vmMPa": {
+        "value": 5.786131170181019,
+        "face": "exterior",
+        "chart": "shoulder",
+        "side": 1,
+        "q": 1.9102962084995576,
+        "materialAngleDeg": 90.0
+      }
+    },
+    "oneSidedByFaceAndHemisphere": {
+      "1/exterior/freeTrace": {
+        "minStrain": -0.003720466230782447,
+        "maxStrain": 0.0004684689827487735,
+        "vmMPa": 5.107358372033987,
+        "q": 1.9135555455164048
+      },
+      "1/exterior/fixedTrace": {
+        "minStrain": -0.00041839050779827027,
+        "maxStrain": 0.0004684689837228081,
+        "vmMPa": 0.6223200693838153,
+        "q": 1.9135555461123979
+      },
+      "1/interior/freeTrace": {
+        "minStrain": -0.000468468942812819,
+        "maxStrain": 0.003720466088971487,
+        "vmMPa": 5.1073582035578875,
+        "q": 1.9135555455164048
+      },
+      "1/interior/fixedTrace": {
+        "minStrain": -0.0004684689437866003,
+        "maxStrain": 0.00041839054875650317,
+        "vmMPa": 0.622320063899854,
+        "q": 1.9135555461123979
+      },
+      "-1/exterior/freeTrace": {
+        "minStrain": -0.003720466230782447,
+        "maxStrain": 0.0004684689827487735,
+        "vmMPa": 5.107358372033987,
+        "q": 1.9135555455164048
+      },
+      "-1/exterior/fixedTrace": {
+        "minStrain": -0.00041839050779827027,
+        "maxStrain": 0.0004684689837228081,
+        "vmMPa": 0.6223200693838153,
+        "q": 1.9135555461123979
+      },
+      "-1/interior/freeTrace": {
+        "minStrain": -0.000468468942812819,
+        "maxStrain": 0.003720466088971487,
+        "vmMPa": 5.1073582035578875,
+        "q": 1.9135555455164048
+      },
+      "-1/interior/fixedTrace": {
+        "minStrain": -0.0004684689437866003,
+        "maxStrain": 0.00041839054875650317,
+        "vmMPa": 0.622320063899854,
+        "q": 1.9135555461123979
+      }
+    },
+    "oneSidedEnvelope": {
+      "freeTrace": {
+        "minStrain": -0.003720466230782447,
+        "maxStrain": 0.003720466088971487,
+        "vmMPa": 5.107358372033987
+      },
+      "fixedTrace": {
+        "minStrain": -0.0004684689437866003,
+        "maxStrain": 0.0004684689837228081,
+        "vmMPa": 0.6223200693838153
+      }
+    },
+    "globalHotspotsAllInCollar": true,
+    "U_mNmm": 1.2234070056981545,
+    "U_bNmm": 1.513294709035525,
+    "minAreaRatio": 0.9993657520186143
+  },
+  "energyDecomposition": {
+    "normalizedH150UmNmm": 1.7895476811088944,
+    "normalizedH150UbNmm": 1.513294713358814,
+    "D150nativeUmNmm": 1.223332058661619,
+    "D150nativeUbNmm": 1.513294713358814,
+    "D150physicalG4UmNmm": 1.2234070056981545,
+    "D150physicalG4UbNmm": 1.513294709035525,
+    "nativeTransformRelativeError": 1.815080405625585e-16,
+    "nativeToG4Relative": {
+      "Um": 6.12609182279242e-05,
+      "Ub": 2.8568717066305764e-09,
+      "U": 2.7384319176340784e-05
+    }
+  },
+  "fullSphereResidual": {
+    "UNmm": 2.7366267719661366,
+    "allCoefficientGradInf": 2.9085207843997598e-05,
+    "activeCoefficientGradInf": 2.9085207843997598e-05,
+    "omittedCoefficientGradInf": 2.1338418078527938e-05,
+    "mirrorOddGradInf": 4.313905966826078e-08,
+    "phaseTorqueNmmPerRad": -7.594148655686541e-17,
+    "completeCoefficientCount": 19406
+  },
+  "comparison": {
+    "previous": "K72",
+    "relativeToFiner": {
+      "U": 0.00017751184507184246,
+      "strainMin": 0.018291667479404555,
+      "strainMax": 0.003550916470251636,
+      "vmMPa": 0.016222339944374435,
+      "collar/minStrain": 0.018291667479404555,
+      "collar/maxStrain": 0.003550916470251636,
+      "collar/vmMPa": 0.016222339944374435,
+      "1/exterior/freeTrace/minStrain": 0.003550902331400311,
+      "1/exterior/freeTrace/maxStrain": 3.049922623655948e-11,
+      "1/exterior/freeTrace/vmMPa": 0.003417048509760233,
+      "1/exterior/fixedTrace/minStrain": 6.056018073718591e-13,
+      "1/exterior/fixedTrace/maxStrain": 5.417898247219635e-13,
+      "1/exterior/fixedTrace/vmMPa": 5.419811628686233e-13,
+      "1/interior/freeTrace/minStrain": 2.9147647096832357e-11,
+      "1/interior/freeTrace/maxStrain": 0.003550928248797755,
+      "1/interior/freeTrace/vmMPa": 0.0034170734280582985,
+      "1/interior/fixedTrace/minStrain": 5.39128365776042e-13,
+      "1/interior/fixedTrace/maxStrain": 6.050834753026441e-13,
+      "1/interior/fixedTrace/vmMPa": 5.389483566341087e-13,
+      "-1/exterior/freeTrace/minStrain": 0.003550902331400311,
+      "-1/exterior/freeTrace/maxStrain": 3.049922623655948e-11,
+      "-1/exterior/freeTrace/vmMPa": 0.003417048509760233,
+      "-1/exterior/fixedTrace/minStrain": 6.056018073718591e-13,
+      "-1/exterior/fixedTrace/maxStrain": 5.417898247219635e-13,
+      "-1/exterior/fixedTrace/vmMPa": 5.419811628686233e-13,
+      "-1/interior/freeTrace/minStrain": 2.9147647096832357e-11,
+      "-1/interior/freeTrace/maxStrain": 0.003550928248797755,
+      "-1/interior/freeTrace/vmMPa": 0.0034170734280582985,
+      "-1/interior/fixedTrace/minStrain": 5.39128365776042e-13,
+      "-1/interior/fixedTrace/maxStrain": 6.050834753026441e-13,
+      "-1/interior/fixedTrace/vmMPa": 5.389483566341087e-13
+    },
+    "thresholds": {
+      "U": 0.01,
+      "strainMin": 0.02,
+      "strainMax": 0.02,
+      "vmMPa": 0.02,
+      "collar/minStrain": 0.02,
+      "collar/maxStrain": 0.02,
+      "collar/vmMPa": 0.02,
+      "1/exterior/freeTrace/minStrain": 0.02,
+      "1/exterior/freeTrace/maxStrain": 0.02,
+      "1/exterior/freeTrace/vmMPa": 0.02,
+      "1/exterior/fixedTrace/minStrain": 0.02,
+      "1/exterior/fixedTrace/maxStrain": 0.02,
+      "1/exterior/fixedTrace/vmMPa": 0.02,
+      "1/interior/freeTrace/minStrain": 0.02,
+      "1/interior/freeTrace/maxStrain": 0.02,
+      "1/interior/freeTrace/vmMPa": 0.02,
+      "1/interior/fixedTrace/minStrain": 0.02,
+      "1/interior/fixedTrace/maxStrain": 0.02,
+      "1/interior/fixedTrace/vmMPa": 0.02,
+      "-1/exterior/freeTrace/minStrain": 0.02,
+      "-1/exterior/freeTrace/maxStrain": 0.02,
+      "-1/exterior/freeTrace/vmMPa": 0.02,
+      "-1/exterior/fixedTrace/minStrain": 0.02,
+      "-1/exterior/fixedTrace/maxStrain": 0.02,
+      "-1/exterior/fixedTrace/vmMPa": 0.02,
+      "-1/interior/freeTrace/minStrain": 0.02,
+      "-1/interior/freeTrace/maxStrain": 0.02,
+      "-1/interior/freeTrace/vmMPa": 0.02,
+      "-1/interior/fixedTrace/minStrain": 0.02,
+      "-1/interior/fixedTrace/maxStrain": 0.02,
+      "-1/interior/fixedTrace/vmMPa": 0.02
+    },
+    "failedMetrics": [],
+    "bothStationary": true,
+    "accepted": true
+  }
+}
