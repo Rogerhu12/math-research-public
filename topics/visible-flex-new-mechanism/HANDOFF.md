@@ -35,7 +35,7 @@ f596a80新完整定理已根/exact分段审：三actual逆初面严格存在，�
 
 d0af/46928488379旧完整Hopf细.05/.1全Ω=.0344968/.163225、Gram=.00079123/.00317772、材=.0073848/.0145272已平台。1f8d/46933999313仅输入检查失败，levels=[]无新A。84fca6只修配置original_identity为真正静态双子午线名称，所有hash/fee/严格门和源不变，之后才首次完整连接求解。
 
-共同Gauss有理chart、全时共Γ投影、允许抛物零集的coercive正g恢复、非metric GL3真实位置和统一Gram界均已有完整证明。a0e1da纯算子增量已根审，分列原b/时间插值/cofactor投影/Cayley有限差异的物理面积RMS和max；4835bfa椭圆接口须真实affine存态，不跑空输入。不能靠升时间degree冒近域可达。全时e/f、嵌入/reach及宏幅仍开。
+共同Gauss有理chart、全时共Γ投影、允许抛物零集的coercive正g恢复、非metric GL3真实位置和统一Gram界均已有完整证明。d0e328/ffdad7纯算子状态回调及42fc293最小真实runner已根审；含a0e1的六项物理差、一次Γ/P读取、G/DΓG/hG−P逐层态和原A基准独立XYZ。须真实非空affine存态才配置，不跑空输入；候选G的几何不借原A。不能靠升时间degree冒近域可达。全时e/f、嵌入/reach及宏幅仍开。
 
 ## 真带、解析载体与全reach
 
