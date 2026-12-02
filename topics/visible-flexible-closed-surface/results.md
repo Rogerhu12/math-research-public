@@ -1,6 +1,8 @@
 # 结论索引
 
 - [R477：非平面双rim、新完整固定g与真实时空闭族](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)（已证明）：三扇真实可展rim放开旧Cauchy数据，g89388固定；六步f545全时嵌入、D<3.698798164、材料比>.05007573375及δE>0。十网440ppm仍有限，新reach/全Gram未付。
+- [R9013：真实三Bernstein时间控制的全时几何](results/R9013-genuine-bernstein-time-field-with-continuous-geometry.md)（已证明的有限轨迹几何）：cbc实际115425位置坐标，全时闭C²嵌入/D<3.694629263/材料比>.05013223761/δE>0/四圈/非镜像由完整时间控制壳认证；九时十一网首步1337.28ppm只是数值；额外六点全t固定Kg正/实K负也已证，需改物理分支，自己的管未付。
+
 - [R9012：真46c另外六纬的固定g曲率矛盾](results/R9012-six-signed-curvature-obstructions-for-the-refined-field.md)（已证明）：准确53cc材料坐标/有向完整两jet给六处旧53d Kg>0而实K<0，四处新全SPD平均也反号；只排该实体C²邻域，不给C⁰ Gram正底、不排其他位置。四已证圈不替全正K域，后继真实修复。
 
 - [R9011：四步实际固定g位置自己的完整法管](results/R9011-fourth-fixed-metric-iterate-own-normal-tube.md)（已证明）：253356d7新全XYZ/真内窗/两极化全120度重算，4096×384两端叶零未决；全时reach>.12642689、D<1.25880、reach/D>.10043、材料比>.05489及δE>0。三个候选STL已交，Gram仍3247ppm。
