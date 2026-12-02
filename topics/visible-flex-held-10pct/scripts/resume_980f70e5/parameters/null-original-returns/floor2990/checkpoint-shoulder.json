@@ -1,0 +1,40 @@
+{
+  "case": "floor2990",
+  "phase": "shoulder",
+  "target": "b9206324873f7c15cae4774ba8e3911e709832b9d55484cbe227d6cb63322b4b",
+  "design": "488d6ea4987cedaf98c4ead42e9ebed66dc80f604f6093ecee46682d456f26e0",
+  "parent": "e86e2435853a6cb30a33766f7b0f58eb4c4d70cc4c79c72ad147e91daec23da5",
+  "parent_center_artifact": "15589554169",
+  "reference_artifact": "15490943896",
+  "original_root": "/home/runner/work/_temp/null-return",
+  "created_utc": "2026-12-02T11:45:14.896895+00:00",
+  "included": [
+    "annulus",
+    "quartic.jsonl",
+    "commands.jsonl",
+    "stages.jsonl",
+    "rules-read-heads.txt",
+    "shoulder",
+    "measured.json",
+    "verified.json",
+    "null-return-commands.jsonl"
+  ],
+  "small_receipts": {
+    "annulus/attempts.json": "939a82501cc9db1fd7c6d8cf367fc3e03c8867e8bf57bfbfc001afc7aca2b73c",
+    "annulus/history.json": "984e0e3859f209dbad5d84b894f44076eb8426401527b3da53bd479e7fb7f699",
+    "annulus/geometry-001.json": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+    "annulus/linear-row-rechecks.json": "8b4910bd7b12f620fd07d9a1ddbeb54f7ddb4a67d788939f4f4cdc21dc707be8",
+    "annulus/final.json": "280e368aaaace3c30c27a29d656c54f33a3b2b5d31f1adeec28be459874097f7",
+    "annulus/geometry-000.json": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+    "quartic.jsonl": "0ca3a9dc840cf3290bfbe7a8023ccd442fa8c57132b39a4ae0671ff0aeb6b359",
+    "commands.jsonl": "905349a06f3485dd26dacacb74c54f6bd7f14e147a02f7ad321447dbf1d0784f",
+    "stages.jsonl": "a858317caf1f42f061ff8e5541b56169008e2aa71226faf6740c19798b0face5",
+    "rules-read-heads.txt": "a067a596da9a8bdd6c095a3a3dd7f7b6f60d00db6d8d6550402769850c8b931c",
+    "shoulder/design-height.json": "9564db975a67afe5735c2d18403e5b1ea372765e636f7c5d7a5f3420aae86b60",
+    "shoulder/regular-port-48.json": "3b6df0e3333cb2b710b12f07a84f47fd2901e5a70bce86bb265d6976142127ad",
+    "shoulder/dirichlet-001/summary.json": "636f78f5f8c051082d0e4e56936d53e03deb03e670ec0c3f25e3da030b703ad9",
+    "measured.json": "3d5d08575b10972268d0e4ba9b877ec804c72fb2a99dc3ca897b468ec8fd1a03",
+    "verified.json": "c4293a827f91cc8e2a74dd9471d5543a4d0559815967d3b1e2804091cb2d9711",
+    "null-return-commands.jsonl": "c33dc7442e1cc793949411c2c37fd6e9cfbfc71a99eadfe88866e2a90a63ae02"
+  }
+}

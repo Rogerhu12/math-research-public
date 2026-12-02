@@ -1,0 +1,60 @@
+{
+  "case": "floor2990",
+  "target": "b9206324873f7c15cae4774ba8e3911e709832b9d55484cbe227d6cb63322b4b",
+  "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+  "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+  "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+  "accepted_field": "field-001.npz",
+  "source_run": 46873892344,
+  "source_ring_artifact": "15600475652",
+  "source_shoulder_artifact": "15599842890",
+  "expected_original_shoulder_tar": "15680bfdc4bc62224aa8cab882a0d91e9f742939d9068a0de34e1b569015b3e8",
+  "verified_original_shoulder_tar": null,
+  "separate_ring_archive": null,
+  "source_checkpoint": "747cbdba81f86c7116f4c21eebb374d737d8728eb31066141974b3ea38c0ef24",
+  "recomputed_original": {
+    "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+    "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+    "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+    "source_cut": "d6ac4aa797c6ff302c020f5e74966c0a67627a155a0ffef89c250a6a95cfa4ec",
+    "source_anchor": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+    "normalized_U_difference": 2.0934478141272503e-10,
+    "actual_original_rows": 1.50259003555318e-11,
+    "actual_domain": 0.9936808978270579,
+    "sampled_shape": {
+      "minS": 0.058299903419824384,
+      "minD": 0.9936808814187003,
+      "maxK": 3.279517189830278,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    },
+    "changed_U_is_fresh_native": false,
+    "scope": "Actual returned annulus at the original affine native boundary; its new nonlinear deep root is a separate obligation."
+  },
+  "actual_shoulder": {
+    "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+    "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+    "annular_metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+    "state": "f0d6316c02613d4fcb78d032aa1e698d9bd7e1e8144d32b0ef8f0376828d2e16",
+    "physical": "871fcae370605ce6fc261dc251fb52c7359aca30b0ea7433e4675662c3003dac",
+    "shoulder_summary": "636f78f5f8c051082d0e4e56936d53e03deb03e670ec0c3f25e3da030b703ad9",
+    "physical_H_sha256": "3792dd5f35da1d0e0ef4b7c4b11717ada5117c5c5087a8c6ec3b8a7bbca45254",
+    "shoulder_boundary": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+    "peak": 0.5571009564979819,
+    "turn_caps": [
+      1.95,
+      1.8
+    ],
+    "meridian_length": 1.9162102857354486
+  },
+  "measured": "3d5d08575b10972268d0e4ba9b877ec804c72fb2a99dc3ca897b468ec8fd1a03",
+  "actual_spectra": "6eff522846d7448411ee1d3450bad221d17ee82b8258691ad2a2272f07220b85",
+  "verified_references": 16
+}

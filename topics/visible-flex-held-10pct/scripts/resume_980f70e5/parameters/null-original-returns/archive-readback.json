@@ -1,0 +1,41 @@
+{
+  "actual_archive_download_and_readback": {
+    "keep": {
+      "run": 46873892344,
+      "artifact": 15597824242,
+      "original_zip_sha256": "63c464460b6b48f57b03ceb2668adc3003b83afc01d4a0a85675f7cdcc166ea8",
+      "original_tar_sha256": "1772aa8babfacbb01eee7e1789eaa278b2c13e859fb3242147cd9ba2de9c8c43",
+      "all_small_hashes_checked": 16,
+      "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+      "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+      "saved_records": {
+        "shoulder-summary.json": "d70422281d1bddd3ba176b76402beba76d1f41ea823a706c5585f1a66ba8ff49",
+        "annulus-final.json": "acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5",
+        "measured.json": "d9d73d04aac320a8b5e54aa5571f786f2136c1f93cce877f10e006b31efaa73c",
+        "checkpoint-shoulder.json": "f9fddfff06f5e4c07901b2d186e5f44db3bf7f33dde22acb40f78c6788c6f513",
+        "actual-spectra.json": "e0bba9adc6d28040e8d3b247b4079263276bd6b5b31f6e6814940edb662a41a9",
+        "earned-null-pair.json": "e37c08d19db5d5d98eb2dec9fa2de90e9c2d0b9f339ebcc299fdccc98729c91f"
+      }
+    },
+    "floor2990": {
+      "run": 46873892344,
+      "artifact": 15599842890,
+      "original_zip_sha256": "b1979315ed9942475cb151461b6898d794759cbc61b2981471a8205f80c64577",
+      "original_tar_sha256": "15680bfdc4bc62224aa8cab882a0d91e9f742939d9068a0de34e1b569015b3e8",
+      "all_small_hashes_checked": 16,
+      "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+      "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+      "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+      "saved_records": {
+        "shoulder-summary.json": "636f78f5f8c051082d0e4e56936d53e03deb03e670ec0c3f25e3da030b703ad9",
+        "annulus-final.json": "280e368aaaace3c30c27a29d656c54f33a3b2b5d31f1adeec28be459874097f7",
+        "measured.json": "3d5d08575b10972268d0e4ba9b877ec804c72fb2a99dc3ca897b468ec8fd1a03",
+        "checkpoint-shoulder.json": "747cbdba81f86c7116f4c21eebb374d737d8728eb31066141974b3ea38c0ef24",
+        "actual-spectra.json": "6eff522846d7448411ee1d3450bad221d17ee82b8258691ad2a2272f07220b85",
+        "earned-null-pair.json": "7b49296be8c9f4a402da49b7d35413701d4bd5fd99e9c65a807c83cb9f14fbd4"
+      }
+    }
+  },
+  "scope": "Original ZIP and inner TAR digests verified before extraction; all original small records and both accepted fields checked. Separate ring archives are checked by the cloud continuation."
+}

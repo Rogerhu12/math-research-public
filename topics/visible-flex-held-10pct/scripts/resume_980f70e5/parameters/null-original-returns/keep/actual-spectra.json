@@ -1,0 +1,62 @@
+{
+  "origin": {
+    "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+    "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+    "radial_circles": 3905,
+    "angles": {
+      "264": {
+        "offband_rms": 0.0023239204121829676,
+        "top8_radial": 0.11079726230661623,
+        "weighted_physical_peak": 0.011727316191990208,
+        "low_weighted_rms": 0.0006983466315539529,
+        "raw_unprojected_determinant_peak": 0.07027806728788322
+      },
+      "1024": {
+        "offband_rms": 0.002323920412182985,
+        "top8_radial": 0.11079726230661623,
+        "weighted_physical_peak": 0.011727316191990208,
+        "low_weighted_rms": 0.0006983466315539455,
+        "raw_unprojected_determinant_peak": 0.07664832648907927
+      }
+    }
+  },
+  "actual": {
+    "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+    "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+    "radial_circles": 3905,
+    "angles": {
+      "264": {
+        "offband_rms": 0.00300893387982699,
+        "top8_radial": 0.21616158274294178,
+        "weighted_physical_peak": 0.01588548054510568,
+        "low_weighted_rms": 0.0011034829933894562,
+        "raw_unprojected_determinant_peak": 0.1740624311101512
+      },
+      "1024": {
+        "offband_rms": 0.003008933879826997,
+        "top8_radial": 0.21616158274294178,
+        "weighted_physical_peak": 0.01588548054510568,
+        "low_weighted_rms": 0.0011034829933894705,
+        "raw_unprojected_determinant_peak": 0.18829538971167292
+      }
+    }
+  },
+  "ratios": {
+    "264": {
+      "offband_rms": 1.2947663199018753,
+      "top8_radial": 1.9509650170303328,
+      "weighted_physical_peak": 1.3545708399979453,
+      "low_weighted_rms": 1.5801364874260202,
+      "raw_unprojected_determinant_peak": 2.4767674728038753
+    },
+    "1024": {
+      "offband_rms": 1.2947663199018686,
+      "top8_radial": 1.9509650170303328,
+      "weighted_physical_peak": 1.3545708399979453,
+      "low_weighted_rms": 1.5801364874260573,
+      "raw_unprojected_determinant_peak": 2.456614492927004
+    }
+  },
+  "source": "232fb6f274e577ba27343974dd015af0aed582e94464279bc08baaac61e91166",
+  "scope": "The actual accepted field is evaluated independently of the previous affine prediction at all 3905 fixed radial samples."
+}

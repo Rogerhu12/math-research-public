@@ -209,3 +209,8 @@ M40/M48父run46868944660两job已通过输入认证并实际进入全原F/J；e8
 ## 2026-12-02 12:02 UTC — original RK256 complete physical return
 
 实际读取run46858565945/job143381453247的完整第五档原根/FJ/quad/物理返回，ZIP与10个物理依赖SHA逐项一致。原shoot4.231983876e−11，128→256坡差5.733030895e−7；与既有四档原回执共同登记[五档完整表](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。四档旧原根不重求，近四阶下降只是本固定f519/g7dbe输入的数值事实；完整物理/角/深/时间收敛未宣称。512继续真算，后续仍接实际细化。
+
+
+## 2026-12-02 12:05 UTC — two original null returns and their actual spectra
+
+登记[两新真场/肩和实际漏谱](notes/2026-12-02-980f70e5-null-original-returns.md)。root读两完整作业，亲验两肩ZIP/TAR与各16原小回执、field/geometry；两目标均完整fraction1，真实坡约.00041549且G保相应门，但同3905圈1024角漏谱RMS真增1.295/1.236、顶8径Hess增1.951/1.722，不继承线性预测验收。已审恢复与同圈谱源、全部阶段/归档约束，新增必要题外paid-null-native双job消费已有两真实环/肩，重求自身1152原根/FJ、高精图、真实物理和完整45；原根/FJ先单独保存。新源显式拒绝重复原ring/shoulder阶段。

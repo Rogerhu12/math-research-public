@@ -1,0 +1,238 @@
+name: Held10 complete native returns and all 45 directions from the two paid physical shoulders
+'on':
+  workflow_dispatch: {}
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-980f70e5-paid-null-native.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-paid-null-deep-fields
+  cancel-in-progress: false
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 08586d122751a6df6c338c093e660b4cd1bf31f1
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      NULL_CASE: ${{ matrix.tag }}
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15589554169'
+        run-id: '46851682230'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/input
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/reference
+    - name: Fetch the already accepted ring data
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ matrix.ring }}
+        run-id: '46873892344'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-ring
+    - name: Fetch the already accepted shoulder data
+      uses: actions/download-artifact@v4
+      with:
+        artifact-ids: ${{ matrix.shoulder }}
+        run-id: '46873892344'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-shoulder
+    - name: Restore both existing physical states, verify both archives and reread the full spectrum
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        python - <<'PY'
+        import hashlib,json,os,subprocess
+        from pathlib import Path
+        root=Path(os.environ['RUNNER_TEMP']);source=root/'input';center=root/'center';center.mkdir()
+        old=Path(json.loads((source/'checkpoint-report.json').read_text())['original_root'])
+        subprocess.run(['tar','-xzf',str(source/'center-checkpoint.tgz'),'-C',str(center)],check=True)
+        repo=Path(os.environ['GITHUB_WORKSPACE'])
+        for p in center.rglob('*'):
+            if not p.is_symlink():continue
+            target=p.readlink()
+            if not target.is_absolute():continue
+            if target.is_relative_to(old):new=center/target.relative_to(old)
+            elif '/math-research-public/' in str(target):new=repo/str(target).split('/math-research-public/',1)[1]
+            else:continue
+            p.unlink();p.symlink_to(new)
+        def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+        assert sha(center/'strong-columns/receipt.json')=='39f2f386da2114c5b3afe292df998ab501798ecd799f97461619e1060c23e799'
+        assert sha(center/'strong-quad-native/result.json')=='e3d7a77cde9884ec5ee3844ffb007a7c9805bb40898f5373fe10d6d47c8cd44b'
+        PY
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+
+
+        mkdir -p "$RUNNER_TEMP/null-native"
+        python -u "$TOPIC/scripts/resume_980f70e5/restore_null_pair.py" --case "$NULL_CASE" --center "$RUNNER_TEMP/center" --out "$RUNNER_TEMP/null-native" --ring-download "$RUNNER_TEMP/paid-ring" --shoulder-download "$RUNNER_TEMP/paid-shoulder"
+      id: setup
+    - uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.setup.outcome == 'success' }}
+      with:
+        name: held10-paid-null-spectrum-${{ matrix.tag }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/earned-null-pair.json
+          ${{ runner.temp }}/null-native/actual-spectra.json
+        retention-days: 90
+        if-no-files-found: error
+    - name: Solve all 1152 original stages and save the complete fresh final F/J
+      id: native
+      if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+      timeout-minutes: 85
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        native --watch-rules
+    - name: Pack the earned native state with its original links
+      id: pack_native
+      if: ${{ always() && (steps.native.outcome == 'success' || steps.native.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        archive --checkpoint native
+    - name: Publish the native checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_native.outcome == 'success' }}
+      with:
+        name: held10-paid-null-${{ matrix.tag }}-native-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/checkpoint-native.tgz
+          ${{ runner.temp }}/null-native/checkpoint-native.json
+          ${{ runner.temp }}/null-native/rules-read-heads.txt
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Compute the binary128 all-node tangent and physically reenter its true cut
+      id: quad
+      if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+      timeout-minutes: 65
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        quad --watch-rules
+    - name: Pack the earned quad state with its original links
+      id: pack_quad
+      if: ${{ always() && (steps.quad.outcome == 'success' || steps.quad.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        archive --checkpoint quad
+    - name: Publish the quad checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_quad.outcome == 'success' }}
+      with:
+        name: held10-paid-null-${{ matrix.tag }}-quad-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/checkpoint-quad.tgz
+          ${{ runner.temp }}/null-native/checkpoint-quad.json
+          ${{ runner.temp }}/null-native/rules-read-heads.txt
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Solve every original one-sided shoulder direction
+      id: single
+      if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+      timeout-minutes: 45
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        single --watch-rules
+    - name: Pack the earned single state with its original links
+      id: pack_single
+      if: ${{ always() && (steps.single.outcome == 'success' || steps.single.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        archive --checkpoint single
+    - name: Publish the single checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_single.outcome == 'success' }}
+      with:
+        name: held10-paid-null-${{ matrix.tag }}-single-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/checkpoint-single.tgz
+          ${{ runner.temp }}/null-native/checkpoint-single.json
+          ${{ runner.temp }}/null-native/rules-read-heads.txt
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Bind the verified one-sided shoulder to the actual high precision exterior
+      id: bind
+      if: ${{ !cancelled() && steps.quad.outcome == 'success' && steps.single.outcome == 'success' }}
+      timeout-minutes: 15
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        bind --watch-rules
+    - name: Pack the earned bind state with its original links
+      id: pack_bind
+      if: ${{ always() && (steps.bind.outcome == 'success' || steps.bind.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        archive --checkpoint bind
+    - name: Publish the bind checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_bind.outcome == 'success' }}
+      with:
+        name: held10-paid-null-${{ matrix.tag }}-bind-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/checkpoint-bind.tgz
+          ${{ runner.temp }}/null-native/checkpoint-bind.json
+          ${{ runner.temp }}/null-native/rules-read-heads.txt
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Evaluate all 45 physical directions at the accepted new center
+      id: columns
+      if: ${{ !cancelled() && steps.bind.outcome == 'success' }}
+      timeout-minutes: 50
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        columns --watch-rules
+    - name: Pack the earned columns state with its original links
+      id: pack_columns
+      if: ${{ always() && (steps.columns.outcome == 'success' || steps.columns.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/fresh_return_pipeline.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/null-native" --earned-null "$NULL_CASE" --phase
+        archive --checkpoint columns
+    - name: Publish the columns checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_columns.outcome == 'success' }}
+      with:
+        name: held10-paid-null-${{ matrix.tag }}-columns-${{ github.run_id }}-${{ github.run_attempt }}
+        path: |-
+          ${{ runner.temp }}/null-native/checkpoint-columns.tgz
+          ${{ runner.temp }}/null-native/checkpoint-columns.json
+          ${{ runner.temp }}/null-native/rules-read-heads.txt
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    name: True native and physical columns for ${{ matrix.tag }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+        - tag: keep
+          ring: '15598802538'
+          shoulder: '15597824242'
+        - tag: floor2990
+          ring: '15600475652'
+          shoulder: '15599842890'

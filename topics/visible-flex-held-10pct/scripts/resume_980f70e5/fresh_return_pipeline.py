@@ -42,8 +42,11 @@ def stage_paths(stage):
     return core + shoulder + native + quad + ('shoulder-only', 'shoulder-bound', 'columns')
 
 
-def checkpoint(out, stage):
-    paths = [name for name in stage_paths(stage) if (out/name).exists()]
+def checkpoint(out, stage, *, target=TARGET, earned_case=None):
+    names = stage_paths(stage)
+    if earned_case is not None:
+        names += ('earned-null-pair.json', 'actual-spectra.json', 'verified.json', 'null-return-commands.jsonl')
+    paths = [name for name in names if (out/name).exists()]
     sources = {}
     for name in paths:
         path = out / name
@@ -52,19 +55,19 @@ def checkpoint(out, stage):
                 sources[str(file.relative_to(out))] = digest(file)
     report = out / ('checkpoint-' + stage + '.json')
     write(report, dict(phase=stage, snapshot_utc=datetime.now(timezone.utc).isoformat(), original_root=str(out),
-         parent_center_artifact='15589554169', reference_artifact='15490943896', target=TARGET,
+         parent_center_artifact='15589554169', reference_artifact='15490943896', target=target,
          included=paths, small_receipts=sources))
     tar = out / ('checkpoint-' + stage + '.tgz')
     subprocess.run(['tar','-I','gzip -1','-cf',str(tar),'-C',str(out),*paths,report.name], check=True)
     print('EARNED_STAGE_ARCHIVE', stage, digest(tar), flush=True)
 
 
-def verify_files(center, work, target):
+def verify_files(center, work, target, expected_target=TARGET):
     prior = center / 'strong-quad-native'
     rev = read(center / 'spectral-strong-return/final.json')
     anchor = center / 'spectral-strong-return' / rev['field']
     base = work / 'reference/replay/field-021.npz'
-    assert digest(target) == TARGET and digest(base) == REF
+    assert digest(target) == expected_target and digest(base) == REF
     assert digest(center / 'strong-columns/receipt.json') == CENTER_COLUMNS
     assert digest(prior / 'result.json') == CENTER_QUAD
     assert digest(anchor) == rev['field_sha256'] == read(prior/'result.json')['field'] == CENTER_FIELD
@@ -78,18 +81,31 @@ def main():
     parser.add_argument('--phase', choices=(*STAGES, 'check', 'archive'), required=True)
     parser.add_argument('--checkpoint', choices=STAGES)
     parser.add_argument('--workers', type=int, default=3)
+    parser.add_argument('--earned-null', choices=('keep','floor2990'),
+        help='Continue a fully archived, authenticated annulus and shoulder at this signed nullspace target')
     args = parser.parse_args()
     work, out = args.work.resolve(), args.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
+    standard = TOPIC_SCRIPTS / 'resume_980f70e5'
+    token = TARGET
+    target = standard / 'parameters/cloud-two-direction-target.json'
+    if args.earned_null is not None:
+        from null_target_return import CASES
+        token = CASES[args.earned_null]['target']
+        target = standard / 'parameters' / ('cloud-null-'+args.earned_null+'-target.json')
+        authenticated = read(out/'earned-null-pair.json')
+        assert authenticated['target'] == token and authenticated['case'] == args.earned_null
+        assert authenticated['actual_spectra'] == digest(out/'actual-spectra.json')
+        assert authenticated['measured'] == digest(out/'measured.json')
+        if args.phase in ('check','ring','shoulder'):
+            parser.error('The authenticated pair already contains the complete original annulus and shoulder')
     if args.phase == 'archive':
         if not args.checkpoint:
             parser.error('A checkpoint phase is required for archiving')
-        checkpoint(out, args.checkpoint)
+        checkpoint(out, args.checkpoint, target=token, earned_case=args.earned_null)
         return
-    standard = TOPIC_SCRIPTS / 'resume_980f70e5'
-    target = standard / 'parameters/cloud-two-direction-target.json'
     center = work / 'center'
-    base, anchor, prior = verify_files(center, work, target)
+    base, anchor, prior = verify_files(center, work, target, token)
     ring, native, quad = out/'annulus', out/'native', out/'quad'
     shoulder = out/'shoulder/dirichlet-001'
     single, bound, columns = out/'shoulder-only', out/'shoulder-bound', out/'columns'
@@ -113,6 +129,9 @@ def main():
             '--line-search', 'two')
     row, field, geometry = current_field(ring, target)
     assert row['anchor_field_sha256'] == CENTER_FIELD and row['native_boundary_sha256'] == read(prior/'result.json')['cut']
+    if args.earned_null is not None:
+        assert digest(field) == authenticated['field'] and digest(geometry) == authenticated['geometry']
+        assert row['metric'] == authenticated['metric'] and row['target_sha256'] == token
     if args.phase == 'native':
         templates = [path.parent for path in (center/'template').rglob('design.json')
                      if digest(path) == '8269f46bb405ec999c17a462a305c7f2ad5e3d3a842bf96e0ac31499b061172d']
@@ -147,7 +166,7 @@ def main():
         assert result['field'] == digest(field) and result['shape'] == [98,45] and result['cases'] == 45
         assert result['true_cut'] == read(quad/'result.json')['cut'] and result['actual_outer'] == read(quad/'result.json')['outer']
     progress = dict(phase=args.phase, field=digest(field), geometry=digest(geometry), metric=row['metric'],
-                    target=TARGET, prior_quad=CENTER_QUAD, utc=datetime.now(timezone.utc).isoformat())
+                    target=token, prior_quad=CENTER_QUAD, utc=datetime.now(timezone.utc).isoformat())
     with (out/'stages.jsonl').open('a') as handle:
         handle.write(json.dumps(progress)+'\n')
     print('ORIGINAL_FRESH_STAGE',json.dumps(progress),flush=True)
@@ -163,7 +182,7 @@ def refresh_rules():
     head = subprocess.check_output([*command, 'rev-parse', 'HEAD'], text=True).strip()
     values = {name:digest(path/name) for name in files}
     record = dict(head=head, utc=datetime.now(timezone.utc).isoformat(), read=values)
-    out = Path(os.environ['RUNNER_TEMP'])/'e86e/rules-read-heads.txt'
+    out = Path(sys.argv[sys.argv.index('--out')+1]).resolve()/'rules-read-heads.txt'
     with out.open('a') as handle:
         handle.write(json.dumps(record)+'\n')
 
