@@ -121,10 +121,13 @@ def _sample(geom, side, chart, q, u, family_order=0):
     return natural, extras
 
 
-def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0, family_order=0):
+def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0, family_order=0,
+               control_n_angle=None):
     refinement = '' if (radial_refine, source_stride)==(1, 0) else f'_r{radial_refine}_s{source_stride}'
     if family_order:
         refinement += f'_phase{family_order}'
+    if control_n_angle is not None:
+        refinement += f'_control{control_n_angle}'
     cp = Path(cache)/f'amplitude_geometry_v3_{n}_{m}_{order}_{int(split_source)}{refinement}.npz'
     if cp.exists():
         with np.load(cp, allow_pickle=False) as f:
@@ -134,7 +137,8 @@ def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=
     u, wu = _gauss(np.linspace(0., 2*np.pi, m+1), order)
     jets, enrich = zip(*[_sample(geom, side, chart, q, u, family_order) for side, chart, q, *_ in rows])
     # The material equator q=0 is identical across meshes; never clamp it pointwise.
-    au = np.arange(max(256, 16*m))*2*np.pi/max(256, 16*m)
+    nu_control = max(256,16*m) if control_n_angle is None else control_n_angle
+    au = np.arange(nu_control)*2*np.pi/nu_control
     eq, eqe = _sample(geom, 1, 'shoulder', np.array([0.]), au, family_order)
     out = dict(jets=np.concatenate(jets), enrich=np.concatenate(enrich),
                eq=eq, eqe=eqe, au=au, u=u, wu=wu, height=geom.height)
@@ -209,7 +213,8 @@ class FreeShell:
     """One common shell space for all material azimuths at a size and thickness."""
 
     def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False,
-                 radial_refine=1, source_stride=0, family_order=0, frame='area_eckart'):
+                 radial_refine=1, source_stride=0, family_order=0, frame='area_eckart',
+                 gauge_n_angle=None, control_n_angle=None):
         if size not in ('H150', 'D150') or h_mm<=0 or n_meridian<4 or n_angular<6 or quad<3:
             raise ValueError('size, thickness, span counts or quadrature outside supported range')
         if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
@@ -218,6 +223,11 @@ class FreeShell:
             raise ValueError('family_order is zero (legacy) or an even positive phase cutoff')
         if frame not in ('area_eckart','polar_caps'):
             raise ValueError('frame must be area_eckart or polar_caps')
+        for nobs in (gauge_n_angle,control_n_angle):
+            if nobs is not None and (nobs!=int(nobs) or nobs<5):
+                raise ValueError('Angular material-moment sampling must resolve the second harmonic')
+        self.gauge_n_angle = max(256,8*n_angular) if gauge_n_angle is None else int(gauge_n_angle)
+        self.control_n_angle = max(256,16*n_angular) if control_n_angle is None else int(control_n_angle)
         self.frame = frame
         self.family_order = int(family_order)
         self.n_extra = self.family_order+4 if self.family_order else N_EXTRA
@@ -225,6 +235,8 @@ class FreeShell:
         self.basis_signature = f'polar-cubic-v1/{n_meridian}x{n_angular}/{family_name}'
         if self.frame=='polar_caps':
             self.basis_signature += '/polar-caps-v1'
+        gauge_sampling = f'cap{self.gauge_n_angle}' if self.frame=='polar_caps' else 'native-area'
+        self.control_signature = f'{self.frame}/{gauge_sampling}/ring{self.control_n_angle}'
         self.radial_refine, self.source_stride = int(radial_refine), int(source_stride)
         self.use_tangent_predictor = False
         self._last_hessian = None
@@ -234,7 +246,8 @@ class FreeShell:
         self.n_meridian, self.n_angular = n_meridian, n_angular
         self.quad, self.split_source = quad, split_source
         d = _geom_data(cache, n_meridian, n_angular, quad, split_source,
-                       self.radial_refine, self.source_stride, self.family_order)
+                       self.radial_refine, self.source_stride, self.family_order,
+                       None if control_n_angle is None else self.control_n_angle)
         scale = 150/(float(d['height']) if size=='H150' else D)
         jets, enrich = d.pop('jets'), d.pop('enrich')
         jets *= scale
@@ -309,7 +322,7 @@ class FreeShell:
         Ten affine readings supply the six gauges and their rigid-orbit
         derivative. Only the six rows of G enter the equilibrium equations.
         """
-        nu = max(256,8*self.n_angular)
+        nu = self.gauge_n_angle
         u = 2*np.pi*np.arange(nu)/nu
         q,w = _gauss(np.linspace(0.,R,13),6)
         radial_weights = 2*q*w/(R*R)
@@ -653,6 +666,8 @@ class FreeShell:
         out = dict(size=self.size, h_mm=self.h_mm, n_meridian=self.n_meridian,
                    n_angular=self.n_angular, quad=self.quad, split_source=self.split_source,
                    family_order=self.family_order,n_extra=self.n_extra,basis_signature=self.basis_signature,frame=self.frame,
+                   control_signature=self.control_signature,control_n_angle=self.control_n_angle,
+                   gauge_n_angle=(self.gauge_n_angle if self.frame=='polar_caps' else None),
                    radial_refine=self.radial_refine, source_stride=self.source_stride,
                    unknowns=self.n, quadrature_points=self.n_points, alpha_deg=float(alpha_deg),
                    fraction=float(fraction), C_mm=c, S_mm=float(angular@obs), C0_mm=self.C0,
