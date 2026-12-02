@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 import hashlib,json,os,platform,subprocess,time
 from pathlib import Path
 import numpy as np
-from amplitude_shell import FreeShell
+from amplitude_free_spline import FreeShell
 
 def sha(path):
     with Path(path).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
@@ -17,10 +17,10 @@ def write(path,data):
 
 def provenance(parameters,cache):
     root=Path(__file__).resolve().parent
-    names=['run_amplitude.py','amplitude_shell.py','amplitude_orientation.py',
+    names=['run_amplitude.py','amplitude_free_spline.py','amplitude_orientation.py',
            'amplitude_stability.py','amplitude_readback.py','q151_geometry.py','koiter.py']
     return dict(run_id=os.environ.get('GITHUB_RUN_ID','local-c813950b-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')),
-        source_commit=subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip(),
+        source_commit=os.environ.get('GITHUB_SHA') or subprocess.check_output(['git','-C',str(root),'rev-parse','HEAD'],text=True).strip(),
         script_sha256={'scripts/'+n:sha(root/n) for n in names if (root/n).is_file()},
         parameter_sha256={parameters.name:sha(parameters)},
         input_sha256={p:sha(cache/p) for p in ['15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz']},
