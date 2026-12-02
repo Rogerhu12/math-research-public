@@ -1,4 +1,4 @@
-"""Run the remaining bounded strict-zero software gate in one owned live host.
+"""Run the bounded segment-controller migration software gate in one owned live host.
 The immutable shell process and its numerical parameters remain untouched.
 Children receive no GitHub credentials; only small software receipts are saved.
 """
@@ -8,12 +8,12 @@ from pathlib import Path
 REPO="Rogerhu12/math-research-public"
 RUN="46933018738"
 HOST_SOURCE="a5632ad25713a7e468e27670ed8d2e791af59671"
-SOURCE="093b3bdce9144e775fbf868f15e6754bb9cdf166"
+SOURCE="e3fc921c83d9d4b54a05c501b57d109689851988"
 LABEL="fold-H150-a30-P-F24-L12x16"
 TASK="topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
-OUTNAME="continuation_selfcheck_093b3bdc_strict_c813950b.json"
+OUTNAME="continuation_selfcheck_e3fc921c_controller_c813950b.json"
 CHECKS=(
-    ("strict_zero_driver","check_amplitude_zero_alias_driver_c813950b.py",(),False),
+    ("phase_segment_controller","check_amplitude_phase_segment_c813950b.py",(),True),
 )
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -27,10 +27,10 @@ def maybe_run(out,states,label):
     root=Path(env.get("RUNNER_TEMP",""))
     if not root.is_absolute() or out!=root/"output" or states!=root/"states":
         return
-    marker=root/"q151-continuation-checks-093b3bdc-strict-c813950b.json"
+    marker=root/"q151-continuation-checks-e3fc921c-controller-c813950b.json"
     if marker.exists():
         return
-    lock=root/"q151-continuation-checks-093b3bdc-strict-c813950b.lock"
+    lock=root/"q151-continuation-checks-e3fc921c-controller-c813950b.lock"
     try:
         lock.mkdir()
     except FileExistsError:
@@ -51,7 +51,7 @@ def maybe_run(out,states,label):
         packed=subprocess.run(["git","archive",SOURCE,TASK+"/scripts",TASK+"/parameters",
             TASK+"/requirements.txt","topics/visible-flex-held-10pct/scripts"],
             check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=120).stdout
-        with tempfile.TemporaryDirectory(prefix="q151-qa-093b3bdc-strict-",dir=root) as td:
+        with tempfile.TemporaryDirectory(prefix="q151-qa-e3fc921c-controller-",dir=root) as td:
             work=Path(td)
             with tarfile.open(fileobj=io.BytesIO(packed),mode="r:") as arc:
                 arc.extractall(work,filter="data")
