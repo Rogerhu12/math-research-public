@@ -430,3 +430,6 @@ R86 后续实际入口：[当前CLI修复与真实完整构造器](notes/2026-11
 
 
 - [R179：保持完整端口二jet的高度欠量重分配](results/R179-height-defect-redistribution.md)：任意网格的明确极小化恒等式；原RK64/128全盘连续Hessian层差<2.431e−15，对照旧真实范数>7.11e−13。固定1152段/32模/端口未变，不冒完整切图或无限层收敛。
+
+
+- [R180：保持原水平发展的两张真实重构深盘](results/R180-redistributed-cartesian-deep-disks.md)：R179两层各自完整C²嵌入、同一原g metric<2.063e−73、绝对主曲率<3.01551；全Cartesian Hessian层差<2.431e−15，原配对首跨及端口二jet保留。全外肩闭缝及无限精化未代付。
