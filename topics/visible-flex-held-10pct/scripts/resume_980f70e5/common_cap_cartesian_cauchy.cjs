@@ -94,6 +94,14 @@ function solve(raw,geo,options={}){
     let clean=lat.packed(fx,vx,0,M);out.set(clean[0]);out.set(clean[1],N);return out;
   };
   const tmp=new Float64Array(6*N),records=[];
+  if(options.sample) {
+    if(!Array.isArray(options.knots)||options.knots.length<2||options.knots[0]!==R||options.knots.at(-1)!==stop||options.knots.some((x,j)=>!Number.isFinite(x)||(j>0&&x>=options.knots[j-1])))throw Error("Sampling requires decreasing physical radii from R to stop.");
+    if(axis===2){for(let j=0;j<N;j++)y[2*N+j]=(R/mu)*(rr[0][axis][j]-Z0);}
+  }
+  const readAt=r=>{
+    if(!options.sample)return snapshot(r);
+    return options.sample({r,N,axis,y,theta,qangle,speed,mu,lat,physical:radial(r,R,W,co)});
+  };
   function trip(z,dr){for(let i=0;i<y.length;i++)tmp[i]=y[i]+dr*z[i];return tmp;}
   function snapshot(r){
     const [E,q,v]=radial(r,R,W,co),se=Math.sqrt(E),h=y.subarray(2*N,3*N),sr=y.subarray(3*N,4*N),tt=y.subarray(4*N,5*N),nu=y.subarray(5*N,6*N),parity=axis===2?0:1;
@@ -103,14 +111,15 @@ function solve(raw,geo,options={}){
     return {r,ks,data,axis,point:[h[0],h[N/4]],mu};
 
   }
-  let breaks=[R,.285,.280,.27,.265,.26,.257,stop].filter(r=>r>=stop);
+  let breaks=options.sample?options.knots.slice():[R,.285,.280,.27,.265,.26,.257,stop].filter(r=>r>=stop);
+  if(options.sample)records.push(readAt(R));
   if(breaks.at(-1)!==stop)breaks.push(stop);
   for(let k=0;k+1<breaks.length;k++){
     let a=breaks[k],b=breaks[k+1],n=Math.ceil((a-b)/step),d=(b-a)/n;
     for(let j=0;j<n;j++){let t=a+j*d,z1=rhs(t,y),z2=rhs(t+d/2,trip(z1,d/2)),z3=rhs(t+d/2,trip(z2,d/2)),z4=rhs(t+d,trip(z3,d));
       for(let i=0;i<y.length;i++)y[i]+=d*(z1[i]+2*z2[i]+2*z3[i]+z4[i])/6;
     }
-    if(b<=.280)records.push(snapshot(b));
+    if(options.sample||b<=.280)records.push(readAt(b));
   }
   return {nodes:N,modes:M,max_radial_step:step,stop,mu,records};
 }
