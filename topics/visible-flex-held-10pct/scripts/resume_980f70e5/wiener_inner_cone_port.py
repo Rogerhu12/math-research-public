@@ -196,11 +196,25 @@ def main():
         out.append([W.signed(sum(r[k] for r in row)) for k in range(3)])
         partial.write_text(json.dumps(dict(stage='measured physical jets',completed=out,**rec),indent=2)+'\n')
         print('radial jet',len(out)-1,out[-1],flush=True)
+    coarse=[];witness=[]
+    for b,cv in enumerate(co):
+        diffs=[];largest=(Q(0),0,0)
+        for ax,(fr,vals) in enumerate(zip((oo,oo,ee),np.split(cv,[len(oo),2*len(oo)]))):
+            for k,x in zip(fr,vals):
+                if k<=(176 if ax==2 else 175):continue
+                value=abs(Q(float(x)));diffs.append((int(k),value))
+                if value>largest[0]:largest=(value,int(k),ax)
+        coarse.append([W.signed(Q(out[b][j])+sum(k**j*v for k,v in diffs)) for j in range(3)])
+        # Every 175/176-mode candidate has zero coefficient at this mode, and
+        # the complex Fourier coefficient of any scalar function is at most its sup norm.
+        bound0=max(Q(0),largest[0]/2-Q(out[b][0]))
+        witness.append(dict(component=largest[2],mode=largest[1],unavoidable_uniform_error_lower=
+            max(0.0,math.nextafter(float(bound0),-math.inf))))
     path=args.port or args.out.with_suffix(".npz")
     rec.update(source=sha(Path(__file__)),algebra_source=sha(Path(W.__file__)),raw=sha(args.raw),fixed=sha(args.fixed),
         physical=sha(args.physical),arrays=sha(path),material_end=args.s,limit=W.N,frequency=int(ee[-1]),
         finite_model="Shared Cartesian s^0,s^1,s^2 material jets on the true analytic interior cone cut.",
-        boundary_L1_by_radial_and_angular_order=out)
+        boundary_L1_by_radial_and_angular_order=out,truncated_175_upper=coarse,all_175_projection_lower=witness)
     args.out.write_text(json.dumps(rec,indent=2,allow_nan=False)+"\n");print(out,flush=True)
 
 if __name__=="__main__":
