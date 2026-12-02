@@ -2,6 +2,16 @@
 
 ## 新增结论
 
+- [R250](results/R250-complete-signed-body-residuals-in-the-original-angular-chart.md)：固定ξ图保全部对流，六个原Cartesian有号残差乘Jr²N²变成明确有限角多项式；原正交误差输运与精确Gram谱保持，无需内部逆映射。精确有理核对已付，实际全径角残差包围仍待。
+
+- [R249](results/R249-two-exact-inward-collars-and-one-material-frequency-cutoff.md)：3108及新cbb各自真实完整Cauchy领严格到.280；cbb明确另定义|k|>128归零的共同三维候选，自身576角精化重算，不能冒原3108固定输入收敛。
+
+- [R248](results/R248-a-fixed-common-rim-under-cauchy-and-interface-refinement.md)：3108同一空间词的Cauchy角径/初值精度对照及人工界面重求；174/186来自实际高尾，界面移动得到两不同场，完整重叠差已读，不混作同一闭场。
+
+- [R247](results/R247-free-equator-from-the-original-normal-curvature-trace.md)：由左M≡0、完整物理均值N=−1及自身N<0重建准确闭凸赤道；两实际K16/K24输入的严格材料弦界与dyadic均值修正已付，自己的完整肩几何及接缝仍待。
+
+- [R246](results/R246-exact-shared-rim-annulus-and-extended-positive-metric.md)：b0d6自己313/626严格嵌套原环，旋转异号给同一准确嵌入；全残差降至1.147212e−5，真内/外Neumann界2.035e−6/2.369e−6；原g正K严格延至.265，仍须空间接缝。
+
 - [R245](results/R245-fine-grid-cap-relinearization-and-two-shared-spatial-updates.md)：b0d6自身细网真Jac得到两条双方同词曲线，87e帽576双坡RMS1.30654e−7、肩33端量4.47070e−5；自己全部32新列已付，右N和Gram仍有退项，未闭。
 
 - [R244](results/R244-two-normal-components-of-the-common-spatial-rim-and-fine-polar-refinement.md)：共同三维曲线Z/平面法向20/32自由度，双方全部xyz逐字，帽三网与细极核、肩完整端及空间框真回代；多项端差下降，N全尾仍退，未闭。
@@ -21,9 +31,9 @@
 
 - [R237](results/R237-certified-material-jet-of-the-inner-analytic-cone.md)：真实内肩387/388二jet、九项全圈差、旧175空间三个不可消下界及准确左Hermite完成；完成增量以匹配有限端和自身基误差为条件，不冒整肩。
 
-- [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，原源待宿主恢复同步。
+- [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，五个原源码已由c43b39fe按原SHA同步。
 
-- [R235](results/R235-the-variable-polar-core-and-resolved-full-cap.md)：真实e293全帽保g*及同9ce5解析外锥，真cuff→R严格降至4.012377e−9、全部新几何和共二jet已付；必要原源/小控制待恢复原字同步，完整肩仍待。
+- [R235](results/R235-the-variable-polar-core-and-resolved-full-cap.md)：真实e293全帽保g*及同9ce5解析外锥，真cuff→R严格降至4.012377e−9、全部新几何和共二jet已付；九个原源码及唯一58KB控制e293已由de566841按原SHA同步，完整肩仍待。
 
 
 - [R234](results/R234-resolved-changed-rim-collar-with-exact-outer-cone.md)：9ce5自身255/256有限内端476b3和24跨整领，直接全域有理Gram及自身Wiener外接至同R224解析锥，完整领≤1.821925e−12、K≤.361134、support≥1.1449098；内圈可逐字接帽，不借R232解析内迹。
