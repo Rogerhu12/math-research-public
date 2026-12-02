@@ -209,17 +209,22 @@ class FreeShell:
     """One common shell space for all material azimuths at a size and thickness."""
 
     def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False,
-                 radial_refine=1, source_stride=0, family_order=0):
+                 radial_refine=1, source_stride=0, family_order=0, frame='area_eckart'):
         if size not in ('H150', 'D150') or h_mm<=0 or n_meridian<4 or n_angular<6 or quad<3:
             raise ValueError('size, thickness, span counts or quadrature outside supported range')
         if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
             raise ValueError('radial_refine and source_stride require positive and nonnegative integer values respectively')
         if family_order!=int(family_order) or family_order<0 or family_order%2:
             raise ValueError('family_order is zero (legacy) or an even positive phase cutoff')
+        if frame not in ('area_eckart','polar_caps'):
+            raise ValueError('frame must be area_eckart or polar_caps')
+        self.frame = frame
         self.family_order = int(family_order)
         self.n_extra = self.family_order+4 if self.family_order else N_EXTRA
         family_name = (f'cyl-even-through-{self.family_order}-v1' if self.family_order else 'sampled-phase-v3')
         self.basis_signature = f'polar-cubic-v1/{n_meridian}x{n_angular}/{family_name}'
+        if self.frame=='polar_caps':
+            self.basis_signature += '/polar-caps-v1'
         self.radial_refine, self.source_stride = int(radial_refine), int(source_stride)
         self.use_tangent_predictor = False
         self._last_hessian = None
@@ -268,13 +273,16 @@ class FreeShell:
         self.K[:, 2, 2] = 2*((1-NU)*ai*ci+(1+NU)*bi*bi)
         self.cm = E*self.h_mm/(2*(1-NU**2))
         self.cb = E*self.h_mm**3/(24*(1-NU**2))
-        weight = self.w/self.w.sum()
-        centered = self.x0-weight@self.x0
-        rigid = np.tile(np.eye(3), (self.n_points, 1, 1))
-        rotations = np.cross(np.eye(3)[None, :, :], centered[:, None, :])/scale
-        tests = np.concatenate((rigid, rotations), axis=1)*weight[:, None, None]
-        self.G = tests.transpose(1, 0, 2).reshape(6, -1)@mats[0]
-        self.gauge_centered = centered
+        if self.frame=='polar_caps':
+            self._build_polar_frame()
+        else:
+            weight = self.w/self.w.sum()
+            centered = self.x0-weight@self.x0
+            rigid = np.tile(np.eye(3), (self.n_points, 1, 1))
+            rotations = np.cross(np.eye(3)[None, :, :], centered[:, None, :])/scale
+            tests = np.concatenate((rigid, rotations), axis=1)*weight[:, None, None]
+            self.G = tests.transpose(1, 0, 2).reshape(6, -1)@mats[0]
+            self.gauge_centered = centered
         self.position_basis = mats[0]
         eq, eqe = d['eq']*scale, d['eqe']*scale
         au = d['au']
@@ -293,6 +301,59 @@ class FreeShell:
     @cached_property
     def geometry(self):
         return Q151Geometry.from_cache(self.cache)
+
+    def _build_polar_frame(self):
+        """Two cap means and the cap-averaged first circumferential moment.
+
+        Use fixed chart measure 2 r dr du/(2 pi R^2) independently per cap.
+        Ten affine readings supply the six gauges and their rigid-orbit
+        derivative. Only the six rows of G enter the equilibrium equations.
+        """
+        nu = max(256,8*self.n_angular)
+        u = 2*np.pi*np.arange(nu)/nu
+        q,w = _gauss(np.linspace(0.,R,13),6)
+        radial_weights = 2*q*w/(R*R)
+        mean0 = np.zeros(10)
+        means = np.zeros((10,self.n))
+        for side, offset in ((1,0),(-1,3)):
+            test = np.zeros((10,nu,3))
+            test[offset:offset+3] = np.eye(3)[:,None,:]
+            # The four remaining moments average the two cap readings.
+            test[6,:,0],test[6,:,1] = -.5*np.sin(u),.5*np.cos(u)
+            test[7,:,2],test[8,:,2] = -.5*np.cos(u),-.5*np.sin(u)
+            test[9,:,0],test[9,:,1] = .5*np.cos(u),.5*np.sin(u)
+            for lo in range(0,len(q),8):
+                rr = q[lo:lo+8]
+                natural,extra = _sample(self.geometry,side,'cap',rr,u,self.family_order)
+                natural *= self.length
+                extra *= self.length
+                t,tq,tqq = _coordinates('cap',side,rr)
+                scalar = _basis(t,tq,tqq,u,self.n_meridian,self.n_angular,True)
+                pos = _design(scalar,natural,extra,self.length)[0]
+                weights = (test[:,None]*radial_weights[None,lo:lo+len(rr),None,None]/nu).reshape(10,-1)
+                mean0 += weights@natural[:,:,0].reshape(-1)
+                means += weights@pos
+        self._cap_means0,self._cap_means = mean0,means
+        self.G = np.vstack((.5*(means[:3]+means[3:6]),means[:2]-means[3:5],means[6]))
+
+    def polar_frame_record(self, x):
+        """Proper branch and actual SE(3)-orbit derivative at this field."""
+        obs = self._cap_means0+self._cap_means@x
+        midpoint = .5*(obs[:3]+obs[3:6])
+        chord = obs[:3]-obs[3:6]
+        # Column j of the rotational derivative is e_j cross the point.
+        orbit = np.zeros((6,6))
+        orbit[:3,:3] = np.eye(3)
+        orbit[:3,3:] = np.cross(np.eye(3),midpoint).T/self.length
+        orbit[3:5,3:] = np.cross(np.eye(3),chord).T[:2]/self.length
+        orbit[5,3:] = obs[7:10]/self.length
+        sv = np.linalg.svd(orbit,compute_uv=False)
+        rank = int(np.linalg.matrix_rank(orbit))
+        return dict(polar_cap_midpoint_mm=midpoint.tolist(),polar_chord_z_mm=float(chord[2]),
+                    polar_chord_xy_mm=chord[:2].tolist(),polar_circumferential_mean_mm=float(obs[6]),
+                    polar_radial_mean_mm=float(obs[9]),rigid_orbit_rank=rank,
+                    rigid_orbit_singular_values=sv.tolist(),
+                    frame_proper=bool(chord[2]>0 and obs[9]>0 and rank==6))
 
     def evaluation_design(self, chart, side, q, u):
         """Physical natural jets [q,u,jet,xyz] and six sparse displacement maps.
@@ -324,6 +385,8 @@ class FreeShell:
         old_x = np.asarray(old_x)
         if len(old_x)!=old_model.n:
             raise ValueError('Saved state and source basis have different dimensions')
+        if self.frame!=old_model.frame:
+            raise ValueError('Frame mismatch; re-register the physical field explicitly')
         ratio = self.length/old_model.length
         src = old_x[-old_model.n_extra:]
         if bool(self.family_order)!=bool(old_model.family_order):
@@ -570,7 +633,7 @@ class FreeShell:
                 break
         rec = self.record(x, alpha_deg, fraction)
         rec.update(iterations=it+chords, exact_newton_iterations=it, tangent_predictor_used=predicted,
-                   chord_corrections=chords, converged=bool(rec['projected_gradient_dual_norm']<=tolerance),
+                   chord_corrections=chords, converged=bool(rec['projected_gradient_dual_norm']<=tolerance and rec['frame_proper']),
                    termination=final_reason)
         return x, rec
 
@@ -589,7 +652,7 @@ class FreeShell:
             return np.stack((.5*tr-hdiff, .5*tr+hdiff), axis=1)
         out = dict(size=self.size, h_mm=self.h_mm, n_meridian=self.n_meridian,
                    n_angular=self.n_angular, quad=self.quad, split_source=self.split_source,
-                   family_order=self.family_order,n_extra=self.n_extra,basis_signature=self.basis_signature,
+                   family_order=self.family_order,n_extra=self.n_extra,basis_signature=self.basis_signature,frame=self.frame,
                    radial_refine=self.radial_refine, source_stride=self.source_stride,
                    unknowns=self.n, quadrature_points=self.n_points, alpha_deg=float(alpha_deg),
                    fraction=float(fraction), C_mm=c, S_mm=float(angular@obs), C0_mm=self.C0,
@@ -602,10 +665,13 @@ class FreeShell:
                    projected_gradient_dual_norm=float(residual),
                    constraint_inf=float(np.max(np.abs(self.constraints@x-self.target(alpha_deg, fraction)))),
                    min_area_ratio=float(np.min(jac*np.sqrt(self.invdet))))
-        # Positive covariance selects the local proper Kabsch branch.
-        deformed = self.x0+(self.position_basis@x).reshape(-1, 3)
-        cov = (self.gauge_centered*(self.w/self.w.sum())[:, None]).T@deformed
-        out['gauge_covariance_min_eig_mm2'] = float(np.linalg.eigvalsh((cov+cov.T)/2)[0])
+        if self.frame=='polar_caps':
+            out.update(self.polar_frame_record(x))
+        else:
+            deformed = self.x0+(self.position_basis@x).reshape(-1, 3)
+            cov = (self.gauge_centered*(self.w/self.w.sum())[:, None]).T@deformed
+            out['gauge_covariance_min_eig_mm2'] = float(np.linalg.eigvalsh((cov+cov.T)/2)[0])
+            out['frame_proper'] = out['gauge_covariance_min_eig_mm2']>0
         for label, field in [('mid', strain), ('outer', strain-.5*self.h_mm*self.orient[:, None]*bend),
                              ('inner', strain+.5*self.h_mm*self.orient[:, None]*bend)]:
             ep = principal(field)
