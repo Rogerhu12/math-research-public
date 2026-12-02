@@ -59,3 +59,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 原三严格初态的指定终端腰已排
 
 [R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md](results/R938-the-three-strict-inverse-inputs-exclude-the-original-planar-terminal-oval.md)：原零signed 2336（h=47/400与1/200）和2326（h=1/200），指定R938终椭圆及直夹持腰不可能保持reach≥D/10接帽。仅此目标排除；更换终腰或实g继续。混号过滤需新材料实际q/χ逐项满足，不能借给signed_3。
+
+
+## 新物理厚帽的完整非线性量词
+
+[R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md](results/R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md) 给真正不同的初g、reach≥1/4、D<2.38及全极正则k2首模。原腰条件材比>.718175/2.38>.3，但可达性未证。首次4f192/9a229/f511直接量该新材料I3与条件I5；选一个实g后不得沿flex改g。后续真实全cap方程/高频界/有限支/全时几何继续。
