@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "at_utc": "2026-12-02T23:23:40.490997+00:00",
+  "scope": "sealed native-cycle publication contracts; synthetic scalar/byte fixtures",
+  "checks": {
+    "schema1_preserves_seal_and_complete_scalar_rows": true,
+    "schema2_transition_preserves_seal_and_complete_scalar_rows": true,
+    "schema2_inherited_transition_preserves_seal_and_complete_scalar_rows": true,
+    "changed_sealed_state_rejected": true,
+    "extra_unsealed_member_rejected": true,
+    "resigned_epoch_inconsistent_with_journal_rejected": true,
+    "grid_identity_inconsistent_with_certificate_rejected": true
+  },
+  "publisher_sha256": "5fbd3603629f76c971c27738e94f17582eb42030a6a9b41cac95762d8810039a",
+  "check_sha256": "2892baa1dcac08f363a31a848947e487c18be5d04d173f9af7bdd66100319060",
+  "python": "3.12.16",
+  "shell_models_constructed": 0,
+  "coefficient_arrays_parsed": 0,
+  "new_physical_solves": 0
+}
