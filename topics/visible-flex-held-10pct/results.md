@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R219](results/R219-a-signed-Fourier-reference-certifies-the-keep-collar-to-radius-261-over-1000.md)：原keep完整有号Fourier轨迹的连续双残差与有限误差稳定性给准确等距嵌入环至r=261/1000，全角Galerkin序列收敛；末角带>.00027675、全域法向νz>.7989476，深内域继续。
+
 - [R218](results/R218-the-exact-spatial-rim-extends-over-the-whole-outer-shoulder-cone.md)：R208同一真实空间共边精确延伸过整个原常坡肩，半径至.6190173221336065；全域等距、嵌入、完整二jet，角Jac>.39649、曲率≤.771615。内端必须重新匹配剩余肩，未借旧有限肩。
 
 - [R217](results/R217-finite-common-rim-spatial-annulus-below-one-e-minus-eleven.md)：R211同一有限共边的实际角175/176→387/388精化严格降差，r∈[.2561334347,.295]全带≤7.44879e−12，真径分裂后≤7.05511e−12；完整内帽仍待。
