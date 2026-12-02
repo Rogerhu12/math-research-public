@@ -9,13 +9,6 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from amplitude_grid_correct_4f20805d import DEFAULT_SOURCE,archive_source,save,sha
-from amplitude_native_quadrature import NativeQuadrature
-from amplitude_paths_4f20805d import PathSolver,provenance
-from contact_readback_4f20805d import Sample,quadrature
-from free_paths_readback_4f20805d import choose_root,verified_rows
-from free_shell_4f20805d import FreeShell
-from q151_geometry import Q151Geometry
 from q151_ritz import L,R,NU,dot,forms
 
 
@@ -187,6 +180,10 @@ def reduced(values,L,n):
 
 
 def level(shell,geom,xs,level,ts,out):
+    from amplitude_grid_correct_4f20805d import sha
+    from amplitude_native_quadrature import NativeQuadrature
+    from contact_readback_4f20805d import Sample,quadrature
+
     nr,nt,order=level
     rule=NativeQuadrature(geom,order,nt) if order else None
     u=2*np.pi*np.arange(nt)/nt
@@ -240,6 +237,12 @@ def level(shell,geom,xs,level,ts,out):
 
 
 def source_fields(a,tmp):
+    from amplitude_grid_correct_4f20805d import DEFAULT_SOURCE,archive_source,sha
+    from amplitude_paths_4f20805d import PathSolver,provenance
+    from free_paths_readback_4f20805d import choose_root,verified_rows
+    from free_shell_4f20805d import FreeShell
+    from q151_geometry import Q151Geometry
+
     req=SimpleNamespace(base=a.base,archive=a.archive,source=DEFAULT_SOURCE,kind='amplitude')
     path,receipt_path,official=archive_source(req,tmp)
     doc=json.loads(path.read_bytes())
@@ -454,6 +457,8 @@ def self_test():
 
 
 def main():
+    from amplitude_grid_correct_4f20805d import save
+
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',type=Path,required=True)
     p.add_argument('--grid-dir',type=Path)
