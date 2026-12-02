@@ -1,0 +1,16 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Restore actual read-only partial clones and main pulls for both repositories during executor outage. API README inspections remain separately recorded and are not claimed as git pull.",
+  "jobs": [
+    {
+      "name": "rules-refresh",
+      "script": "rules_pull_4f20805d.py",
+      "args": [
+        "--work",
+        "{grid}/rules-checkout",
+        "--out",
+        "{out}/rules.json"
+      ]
+    }
+  ]
+}
