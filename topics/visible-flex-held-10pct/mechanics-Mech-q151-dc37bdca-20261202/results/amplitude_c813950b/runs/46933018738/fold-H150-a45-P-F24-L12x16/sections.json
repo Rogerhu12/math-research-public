@@ -240,6 +240,30 @@
         "sha256": "6f314fb1d3c70e8a6e068f607c39f0424658d4544f96e36cd2764e13e60f21c4",
         "coefficients": 574
       }
+    },
+    {
+      "C_mm": 7.482727153634725,
+      "h_mm": 0.08432891740601568,
+      "force_N": -7.904478111791362e-05,
+      "U_J": 0.0002487774332130714,
+      "projected_residual": 1.8133186446524715e-06,
+      "constraint_inf": 4.336808689942018e-19,
+      "native_stationarity_pass": true,
+      "energy_and_tangent": "original_span",
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 3.6047992721991724e-05,
+      "rms_step_mm": 1.0992854422151611e-06,
+      "state": {
+        "file": "section_009.npy",
+        "sha256": "fbef529117d4f799242098c1fbf8c404399e196ac9572bd48a024b36e2002061",
+        "coefficients": 574
+      }
     }
   ]
 }
