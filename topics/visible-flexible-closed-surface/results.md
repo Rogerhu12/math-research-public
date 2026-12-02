@@ -63,3 +63,5 @@
 - [R9021：d990整赤道精确Gauss闭族及一ppm长度障碍](results/R9021-exact-equatorial-gauss-and-one-ppm-length-obstruction.md)（已证明）：显式w=1/512法向二jet使全角全时K=Kg并有自身嵌入/5%/δE；同一曲线L/Lg<.999997145810，严格排除任何绕度±1重标及保其曲线像的后继满足1ppm。新曲线更新继续，未宣称一般无解。
 
 - [R9022：八步ea21实际子场自己的完整全相位法管](results/R9022-eight-step-child-own-complete-normal-tube.md)（已证明）：从零独立八档逐字节重放；自身8192×768全管、reach>.12592746、D<1.256518、材料>.05499D、δE>0。独立Gram2827ppm；同g96径/12角7步八网2672ppm另如实存note，不借母管。
+
+- [R9023：五条真正变号纬圈的精确K/K_y修正与厚度保持](results/R9023-five-true-parabolic-circles-with-reach.md)（已证明）：原固定g五个严格唯一根、全角非特征和秩一曲率界；ea21闭C²实体保一jet精确匹配K及径导数，充分小截断仍reach>.1258275、D<1.257、材料>5%及δE>0。未指定有效截断宽或全域Gram下降。
