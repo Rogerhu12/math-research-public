@@ -22,8 +22,13 @@
   "other_held_pose_results": "Separate physical controls; their convergence status is unchanged by this comparison.",
   "parameter_source": "contact_zero_yaw_4f20805d.json",
   "parameter_sha256": "c11f2d31f8864deba8c30960f8b2a638badb8c0f199fc4f9b76231416573d2b9",
-  "reproducer_sha256": "eb8c23b9e39f7349af0d86c4408b2c171fe005d52e59af8eb98a55962d11a4d5",
+  "reproducer_sha256": "2d4d51f58208f2be462ea2eae84310b580bbf49d8a1b1861622984971132047c",
   "geometry_source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "checked_geometry_git_blobs": {
+    "../results/R152-q151-material-chord-and-whole-phase-geometry.md": "77a21aa35d9f153ee98ca8052876cf09c84ee764",
+    "../results/R154-q151-whole-material-and-image-distance.md": "b6df5a268feba9ccbc91ce2fd224b22fb72b54ee",
+    "scripts/q151_geometry.py": "45e6e938b9340a1ef8e659d4aa36ccf36161195c"
+  },
   "proof_commit": "bba1b9b6d4dfa63a81ef94d595ca11afcafc65fd",
   "proof_note": "notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md",
   "cases": [
