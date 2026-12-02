@@ -210,6 +210,7 @@ class Corrector:
                          seed_source=profile["source_commit"],seed_run=profile["run_id"])
         self.cache={}
         self.responses={}
+        self.native_metric=None
         self.jacobians={}
         self.latest_tangent=None
         self.records=[]
@@ -302,8 +303,12 @@ class Corrector:
         if resume is not None:
             found=resume(float(c),float(h),getattr(self,"section_stage","radial_corrector"),m)
             if found is not None:
-                if not found[1].get("revalidate_native",False) and found[1]["projected_residual"]>tol:
-                    raise BranchFailure("cached native section exceeds the thickness-scaled inner tolerance")
+                if not found[1].get("revalidate_native",False) and href:
+                    ref=found[1].get("native_reference_audit",{})
+                    if (found[1].get("native_tolerance")!=tol or found[1]["projected_residual"]>tol
+                            or not 0<=ref.get("dual",float("inf"))<=tol
+                            or ref.get("state_sha256")!=found[1].get("native_tangent_state_sha256")):
+                        raise BranchFailure("cached field lacks both same-state thickness-scaled dual checks")
                 if found[1].get("revalidate_native",False):
                     restored=found
                 else:
@@ -359,10 +364,15 @@ class Corrector:
         if getattr(self.args,"native",False):
             from amplitude_native_polish import polish_many
             rb=self.rb
+            if href and self.native_metric is None:
+                from amplitude_native_reference_c813950b import NativeFixedMetric
+                self.native_metric=NativeFixedMetric(self.base,rb["order"],rb["n_angle"],self.quad_config)
+                self.prov["native_fixed_reference"]=self.native_metric.receipt
             ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
             xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
                     n_angle=rb["n_angle"],tolerance=tol,max_steps=8,
                     stability=True,return_tangents=True,final_peak_search=False,native_newton_after=2,
+                    fixed_native_metric=self.native_metric,
                     **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
             rec.update(U_J=nat["U_J"],Um_J=nat["Um_J"],Ub_J=nat["Ub_J"],force_N=nat["radial_force_N"],
@@ -371,6 +381,10 @@ class Corrector:
                        native_newton_directions=audit.get("native_newton_directions",0),
                        energy_and_tangent="original_span",final_peak_search=False,
                        native_quadrature_identity=nat.get("native_quadrature_identity"))
+            if self.native_metric is not None:
+                rec["native_reference_audit"]=nat["native_reference_audit"]
+                if max(rec["projected_residual"],rec["native_reference_audit"]["dual"])>tol:
+                    raise BranchFailure("one of the two original-gradient dual checks exceeds the section tolerance")
             shape=m.record(x,self.args.alpha,c/m.C0)
             if nat["min_area_ratio"]<=0 or not proper(shape):
                 raise BranchFailure("invalid area or body frame after native correction")

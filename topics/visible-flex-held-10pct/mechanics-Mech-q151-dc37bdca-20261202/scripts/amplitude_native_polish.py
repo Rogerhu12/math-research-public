@@ -13,7 +13,7 @@ from amplitude_stability import stable_tangent
 
 def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False,
-                quadrature_config=None,final_peak_search=True,native_newton_after=None):
+                quadrature_config=None,final_peak_search=True,native_newton_after=None,fixed_native_metric=None):
     shapes=[np.asarray(x).copy() for x in states]
     controls=[dict(c) for c in controls]
     histories=[[] for _ in shapes]
@@ -32,11 +32,19 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
         return rays[key],e
 
     def read(xs,cs,peak_search=False):
-        return readback_many(model,xs,cache=cache,order=order,n_angle=n_angle,
+        recs,grads=readback_many(model,xs,cache=cache,order=order,n_angle=n_angle,
             controls=cs,tolerance=tolerance,return_gradients=True,
             quadrature_config=quadrature_config,peak_search=peak_search)
+        if fixed_native_metric is not None:
+            for x,control,rec,g in zip(xs,cs,recs,grads,strict=True):
+                if control["kind"]!="fixed":
+                    raise ValueError("the two-harmonic natural metric requires a fixed section")
+                rec["native_reference_audit"]=fixed_native_metric.audit(model,x,g,rec)
+        return recs,grads
 
     def residual(rec,control):
+        if fixed_native_metric is not None:
+            return max(rec["projected_gradient_dual_norm"],rec["native_reference_audit"]["dual"])
         return (rec['projected_gradient_dual_norm'] if control['kind']=='fixed'
                 else rec['orientation_kkt_dual_residual'])
 
