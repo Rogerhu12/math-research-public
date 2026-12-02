@@ -24,8 +24,8 @@
 ## 全域共g及精确外域
 
 [双真领精确DtN与全Fourier尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)b75d37/0c345已root+exact核：两实际外接口、整H/p变分、容量消去的全尾、真实phase与bulkphase常数分别保留；有限迹PSD尾不冒连续PDE误差。实际外接口仍要构造。
-[真normal投影/整数绕数degree1](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)c0c570已root+exact独核；b6e92+1e54/2bb5首实际5输入已main，整网/完整frontier，未返不冒图。旧native浮筛contact0不是严空间嵌入，正修订原record；通过新degree门才能补旧PL嵌入。
-原PL d151/run46964155638三phase材比>.31145/.30884/.33457，但正面积tensor Gram下界239/295/155，完全同像且非C²/共g，待root发表完整实返。cb681/run46972623238 exact pinned deck全45790面/全部边/双rim/area1过，只PL柱同胚；c423 density1.144944/3.158844未好，不重22bump/旧势。dabcef全Λ/capacity与e336伴随保留，世界Cartesian自由方向继续，已排解析Frenet锁类不重拟合。
+[真normal投影/整数绕数degree1](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)c0c570已root+exact独核；b6e92+1e54/2bb5首实际5输入已main，整网/完整frontier，未返不冒图。[旧native接触范围更正](notes/2026-12-02-native-contact-scope-correction.md)已main：float0/dyadic0不是严空间嵌入；degree首run46988275672全部门过才可补。
+[原PL三phase实返](results/the-three-actual-native-square-phases-have-macroscopic-labels-and-large-metric-defects.md)d151/run46964155638：材比>.31145/.30883/.33456，正面积tensor Gram下界239/294/155，完全同像且非C²/共g，所有有理证不依空间单射。cb681/run46972623238 exact pinned deck全45790面/全部边/双rim/area1过，只PL柱同胚；c423 density1.144944/3.158844未好，不重22bump/旧势。dabcef全Λ/capacity与e336伴随保留，世界Cartesian自由方向继续，已排解析Frenet锁类不重拟合。
 
 ## R938实际输入与单态路线
 
