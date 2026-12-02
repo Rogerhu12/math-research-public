@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "repository": "Rogerhu12/math-research-public",
+  "source_run": 46933018738,
+  "numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "snapshot_commit": "dd6ff6abdd284e8ba961b35896293cdca5dbb798",
+  "backup_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+  "canonical_G4_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "canonical_G4_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "cases": [
+    {
+      "label": "fold-H150-a30-P-F24-L12x16",
+      "alpha_deg": 30,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939362,
+      "status_sha256": "03708126afe307861071fc0cffdb8f7111e456168ebde7a232a3635cce9094ab",
+      "seed_sha256": "c4db98694d4767c6a2343c95533dfb85bd4740864114da8f5e3e9872b653cb82",
+      "sections_sha256": "d5c6c5636392f1752119f27e3d65d9a802e4fb5fb7f514ef966cbe5484afa897",
+      "expected_seeds": 3,
+      "expected_sections": 13,
+      "entry": {
+        "C_mm": 7.104208291306706,
+        "h_mm": 0.12605746495497536,
+        "state_sha256": "b8b7b7cb5f1303c84895fe02b590a5fea356926b16ee11935ea36559e36b7ffa"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15667116553,
+        "sha256": "e2db9d42b3f2e84256adbeea2c354cfdc296bba1f315ef849cd78e6285e48f99"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.5,
+          7.8
+        ],
+        "h_mm": [
+          0.102,
+          0.145
+        ],
+        "href_mm": 0.12605746495497536,
+        "reason": "The native center moved from h=.11383 to .12606. The two neighboring amplitudes at .12606 have opposite Schur sign.",
+        "original_C_fraction_window": [
+          0.63,
+          0.96
+        ],
+        "original_h_mm": [
+          0.055,
+          0.19
+        ],
+        "parent_section_index": 10,
+        "parent_force_N": -5.655818154770056e-06,
+        "parent_K_N_per_mm": 1.8438588888756927e-05
+      }
+    },
+    {
+      "label": "fold-H150-a45-P-F24-L12x16",
+      "alpha_deg": 45,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939262,
+      "status_sha256": "a8f75d409a6512ace4d232ab295569488aa9ded008e854c07f618a9f41c6f855",
+      "seed_sha256": "59fb2d62d9f8e3ba18b2a964edf43d3615cf7f59fd58c25ca02d618b27d5bcc6",
+      "sections_sha256": "0129a4b235d9b8aa88a0ef73b34caeda2a38e09619d543f06fe797083b762cd4",
+      "expected_seeds": 3,
+      "expected_sections": 14,
+      "entry": {
+        "C_mm": 7.479856782866088,
+        "h_mm": 0.08445976655293562,
+        "state_sha256": "73c8a282317386ed4b6fd473484295199bae4f791e3ff807d040c50440f923c4"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15667257027,
+        "sha256": "29e90262a1327ed1980f63d464f365798e0c55b22da5686fe2c27004a7fe08a5"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.8,
+          8.1
+        ],
+        "h_mm": [
+          0.06,
+          0.106
+        ],
+        "href_mm": 0.08445976655293562,
+        "reason": "At C=7.482727153634725 mm the measured force changes sign across h=.0843289/.0847409. The updated .0844598 center retains two positive-thickness sides.",
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.032,
+          0.135
+        ],
+        "parent_section_index": 10,
+        "parent_force_N": 1.8902716329758798e-07,
+        "parent_K_N_per_mm": 2.4268169724294145e-07
+      }
+    },
+    {
+      "label": "fold-H150-a30-P-F24-L24x32",
+      "alpha_deg": 30,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939400,
+      "status_sha256": "1a0dd3a5e7c97a5de6186d73bd7e8b3a85599dace16bb527f09bf8e256b146fd",
+      "seed_sha256": "3d158ccea588aca6ec8b00c1d527881c857623c852ceff1f7f30adc6163d3922",
+      "sections_sha256": "e00a71a37a55ccfdf9521286b2e905206a236368294b0d6a0e83f7f411216d4f",
+      "expected_seeds": 3,
+      "expected_sections": 24,
+      "entry": {
+        "C_mm": 5.837199504681014,
+        "h_mm": 0.062269290669140547,
+        "state_sha256": "312de2fcc9e7b5545902b133db8be8c772948698661e7e9e784fbf71b0f1be91"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15666631814,
+        "sha256": "219ba41d8c4b8fb4155eecd87c742a82ad3a0932284be890d594ab0eec999f1d"
+      },
+      "recovery_window": {
+        "C_mm": [
+          4.8,
+          8.6
+        ],
+        "h_mm": [
+          0.012,
+          0.08
+        ],
+        "href_mm": 0.062269290669140547,
+        "reason": "The .0696889 and .0622693 centers have positive F and K and C moves downward; extend below the old .055 boundary while retaining a finite positive lower endpoint. Larger-C connection remains to be tested.",
+        "original_C_fraction_window": [
+          0.63,
+          0.96
+        ],
+        "original_h_mm": [
+          0.055,
+          0.19
+        ],
+        "parent_section_index": 20,
+        "parent_force_N": 0.001735735141207863,
+        "parent_K_N_per_mm": 0.0006835657860373291
+      }
+    }
+  ],
+  "scope": "Terminal original jobs only, with final published native sections and finite positive local recovery windows. The windows guide continuation and do not certify occurrence or absence of a fold."
+}

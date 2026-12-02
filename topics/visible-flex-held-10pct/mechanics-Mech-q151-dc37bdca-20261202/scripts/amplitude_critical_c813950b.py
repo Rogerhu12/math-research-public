@@ -201,6 +201,9 @@ class Corrector:
         if getattr(args,"native_jacobian",False):
             module=Path(__file__).with_name("amplitude_fold_jacobian_c813950b.py")
             self.prov["script_sha256"]["scripts/"+module.name]=digest(module)
+        if getattr(args,"positive_scale_h_mm",None):
+            mod=Path(__file__).with_name("amplitude_fold_scale_c813950b.py")
+            self.prov["script_sha256"]["scripts/"+mod.name]=digest(mod)
         self.prov.update(control_signature=getattr(self.base,"control_signature",None),
                          native_quadrature=self.quad_config,readback=self.rb,
                          seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
@@ -290,11 +293,17 @@ class Corrector:
         if key in self.cache:
             return self.cache[key]
         m=self.model(float(h))
+        href=getattr(self.args,"positive_scale_h_mm",None)
+        # A reference bending force scales as h^3 and its dual norm as h^(3/2).
+        # Tighten the absolute native gate below the observed parent thickness.
+        tol=self.cfg["stationarity_tolerance"]*(min(1.,(h/href)**1.5) if href else 1.)
         resume=getattr(self.args,"resume_section",None)
         restored=None
         if resume is not None:
             found=resume(float(c),float(h),getattr(self,"section_stage","radial_corrector"),m)
             if found is not None:
+                if not found[1].get("revalidate_native",False) and found[1]["projected_residual"]>tol:
+                    raise BranchFailure("cached native section exceeds the thickness-scaled inner tolerance")
                 if found[1].get("revalidate_native",False):
                     restored=found
                 else:
@@ -352,13 +361,13 @@ class Corrector:
             rb=self.rb
             ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
             xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
-                    n_angle=rb["n_angle"],tolerance=self.cfg["stationarity_tolerance"],max_steps=8,
+                    n_angle=rb["n_angle"],tolerance=tol,max_steps=8,
                     stability=True,return_tangents=True,final_peak_search=False,native_newton_after=2,
                     **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
             rec.update(U_J=nat["U_J"],Um_J=nat["Um_J"],Ub_J=nat["Ub_J"],force_N=nat["radial_force_N"],
                        projected_residual=nat["projected_gradient_dual_norm"],
-                       native_stationarity_pass=audit["native_stationarity_pass"],
+                       native_stationarity_pass=audit["native_stationarity_pass"],native_tolerance=tol,
                        native_newton_directions=audit.get("native_newton_directions",0),
                        energy_and_tangent="original_span",final_peak_search=False,
                        native_quadrature_identity=nat.get("native_quadrature_identity"))
@@ -500,14 +509,24 @@ class Corrector:
             if getattr(self.args,"pinned_restart",False) and np.array_equal(z,z0):
                 return self.initial_ch
             return self.c0+dc*z[0],self.h0+dh*z[1]
+        href=getattr(self.args,"positive_scale_h_mm",None)
+        from amplitude_fold_scale_c813950b import normalized_system
         def scaled(z):
-            _,r=self.section(*coords(z))
+            c,h=coords(z)
+            _,r=self.section(c,h)
+            if href:
+                return normalized_system(r["force_N"],r["k_N_per_mm"],h,href,dc)
             return np.array([r["force_N"],dc*r["k_N_per_mm"]])
         delta=cfg["fd_fraction_of_window"]
         def jac(z):
             if getattr(self.args,"native_jacobian",False):
                 jj,audit=self.native_jacobian(*coords(z),dc,dh)
                 if audit["derivative_step_pass"]:
+                    if href:
+                        c,h=coords(z)
+                        _,r=self.section(c,h)
+                        _,physical=normalized_system(r["force_N"],r["k_N_per_mm"],h,href,dc,jj)
+                        return physical*np.array([dc,dh])
                     return np.array([1.,dc])[:,None]*jj*np.array([dc,dh])
                 audit["fallback"]="outer Jacobian recomputed from independently relaxed section differences"
             columns=[]
@@ -530,7 +549,11 @@ class Corrector:
         x,r=self.section(c,h)
         result=dict(corrector_evaluations=int(fit.nfev),C_mm=float(c),h_mm=float(h),
                     force_N=r["force_N"],k_N_per_mm=r["k_N_per_mm"],section_inertia=r["section_inertia"])
-        if (abs(r["force_N"])>cfg["force_tolerance_N"] or abs(r["k_N_per_mm"])>cfg["curvature_tolerance_N_per_mm"]
+        force_factor=min(1.,h/href) if href else 1.
+        if href:
+            result.update(positive_scale_h_mm=href,optimization_residual_N=scaled(fit.x).tolist(),
+                          inner_tolerance=r["native_tolerance"])
+        if (abs(r["force_N"])>force_factor*cfg["force_tolerance_N"] or abs(r["k_N_per_mm"])>force_factor*cfg["curvature_tolerance_N_per_mm"]
             or min(*fit.x,*(1.-fit.x))<=2*delta or c<=0):
             result["status"]="no_verified_interior_radial_fold"
             return result
@@ -679,6 +702,15 @@ def refine(args,cfg):
               requested_C_bracket_mm=args.C_bracket,requested_h_bracket_mm=args.h_bracket,
               parameters_sha256=digest(args.parameters),corrector_sha256=digest(Path(__file__)))
     ext=getattr(args,"external_candidate",None)
+    parent=getattr(args,"recovery_parent",None)
+    if parent is not None:
+        c,h=args.restart_ch
+        if len(eligible)!=1 or not cl<c<ch or not lo<h<hi or not getattr(args,"pinned_restart",False):
+            raise ValueError("positive recovery window requires the actual pinned parent field in its interior")
+        profile=eligible[0]
+        windows=[dict(kind="saved_native_parent",parent_state_sha256=parent["state_sha256"],seed_C_mm=c,
+                      seed_h_mm=h,C_interval_mm=[cl,ch],h_interval_mm=[lo,hi],receipt=profile["receipt"],
+                      frame=chosen,scope="local search from the archived original-span conditional equilibrium")]
     if not windows and ext is not None and eligible:
         other=json.loads(ext.read_text())
         if (other.get("schema")!="q151-local-radial-fold-v1" or not other.get("bracket_verified")
