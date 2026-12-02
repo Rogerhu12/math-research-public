@@ -50,6 +50,18 @@ def main():
             backup=dict(status='not_completed',error_type=type(err).__name__)
             print(json.dumps(dict(event='historical_fold_backup_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    if (a.stage in ('progress','finish') and run=='46938303361' and a.mode=='fixed'
+            and label=='H150-h060-P-F24-L12x16-S32-a30-native-recovery'):
+        try:
+            helper=Path(__file__).with_name('amplitude_oneoff_saved_readback_c813950b.py')
+            verified='15da4d505143218bf60f4cd05266cb23065458b464b7eb57ab17fedfd9fb7477'
+            if digest(helper)!=verified:
+                raise ValueError('saved-field reader hook differs from reviewed source')
+            from amplitude_oneoff_saved_readback_c813950b import maybe_saved_readback
+            maybe_saved_readback(a)
+        except Exception as err:
+            print(json.dumps(dict(event='optional_saved_readback_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
