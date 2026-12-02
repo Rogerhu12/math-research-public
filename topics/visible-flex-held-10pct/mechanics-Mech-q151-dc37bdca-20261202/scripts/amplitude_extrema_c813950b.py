@@ -90,7 +90,7 @@ def solve(args,cfg):
               run_id=src["run_id"],mesh=src["mesh"],level=src["level"],level_order=src["level_order"],
               h_mm=h,size=src["size"],direction=src["direction"],alpha_deg=src["alpha_deg"],
               scope=args.scope,native=args.native,frame=src.get("frame","area_eckart"),subdivisions=args.subdivisions,
-              source_force_brackets_mm=source_br,examined_intervals=[(pts[i],pts[i+1]) for i in selected])
+              native_quadrature=src.get("native_quadrature"),source_force_brackets_mm=source_br,examined_intervals=[(pts[i],pts[i+1]) for i in selected])
     if not selected:
         sample_extrema=[dict(C_mm=c,U_J=r["U_J"]) for c,r in zip(pts,samples)]
         return dict(base,status="no_interior_sign_change_on_supplied_samples",mesh_accepted=False,
@@ -167,6 +167,8 @@ def compare(a,b,cfg):
         return dict(pass_gate=False,reason="both curves need original-span stationary states, curvature, and amplitude-step checks")
     if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
         return dict(pass_gate=False,reason="different body frames and azimuth observables")
+    if a.get("native_quadrature")!=b.get("native_quadrature"):
+        return dict(pass_gate=False,reason="different original-span integration rules")
     if any(a[k]!=b[k] for k in ("size","h_mm","alpha_deg","direction","scope")):
         return dict(pass_gate=False,reason="different physical branch or search scope")
     ac,bc=a["mesh"],b["mesh"]
