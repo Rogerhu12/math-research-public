@@ -126,3 +126,11 @@ jobs:
           sha256sum "$input"
           python "$input" --angular 128 --cut 28 --rate 4096 --metric-rows 2048
           python "$input" --angular 192 --cut 48 --rate 8192 --metric-rows 4096
+      - name: Assemble the two real continuations as complete Cartesian surfaces
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_splice.py"
+          sha256sum "$input"
+          python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 0 --metric-rows 2048
+          python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 1 --metric-rows 2048
