@@ -30,7 +30,7 @@
 
 ## D. 真带与闭torus的实际缺口
 
-d201真带材比.3000252241147526已证，但不是新闭面D/全reach。[局部真单图实返](notes/2026-12-02-actual-true-local-skin-graphs-and-first-entropy-input.md)只有宽.015/.03通过，.06根半宽超.02未证。ce8首次entropy run46969789619只消费实际local：新corrected regular complex、整层、精确P保护带闭C²接入及新D/材分别返回，接入前reach不能转借接入后。
+d201真带材比.3000252241147526已证，但不是新闭面D/全reach。[局部真单图实返](notes/2026-12-02-actual-true-local-skin-graphs-and-first-entropy-input.md)只有宽.015/.03通过，.06根半宽超.02未证。[ce8首次entropy46969789619已真实通过.03接入](results/the-first-entropic-graft-is-a-closed-C2-carrier-of-the-macroscopic-genuine-ribbon.md)：新权6985tet全核，解析初闭torus reach≥.2239055；精确含真P(|u|≤.015)的闭C²嵌入载体已得，新D≤2.194512728606014、条件真材比≥.30007409006。真实regular-state4807f06b可用；.06未证。d961/4fd9/13e首次只算实际.03两肩根/二形与法段，供145881全有向覆盖及各远接触门；旧解析reach不能借接入后。共g/全时几何仍全部未得。
 
 [整条真ruling规约](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)由正确regular face覆盖全u精确二次S/仿射梯度，再对真s作有向转移；最终c456严格锁7父、权/tet原字节、算术源与完整frontier。只在实际graft regular-state返回且需要时首发，不重13/25/49旧列。无缝全覆盖及独立管注入后才给整宽bracket。
 
