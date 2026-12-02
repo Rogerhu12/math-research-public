@@ -168,6 +168,8 @@ def compare(a,b,cfg):
     if any(a[k]!=b[k] for k in ("size","h_mm","alpha_deg","direction","scope")):
         return dict(pass_gate=False,reason="different physical branch or search scope")
     ac,bc=a["mesh"],b["mesh"]
+    if len(ac)>5 and len(bc)>5 and ac[5]!=bc[5] and (not ac[5] or bc[5]<ac[5]):
+        return dict(pass_gate=False,reason="incompatible enrichment family refinement")
     if (a.get("level_order") is None or b["level_order"]!=a["level_order"]+1 or ac==bc
         or any(bc[i]<ac[i] for i in (0,1,2,4)) or (ac[3]>0 and not 0<bc[3]<=ac[3])):
         return dict(pass_gate=False,reason="ordered adjacent mesh levels required")
