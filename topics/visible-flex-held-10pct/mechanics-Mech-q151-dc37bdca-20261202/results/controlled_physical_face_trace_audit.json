@@ -1,0 +1,452 @@
+{
+  "scope": "Read-only physical-face trace checks; no accepted state is recomputed.",
+  "cases": [
+    {
+      "size": "H150",
+      "phaseDeg": 90,
+      "sourceRun": 46755455380,
+      "sourceCommit": "d7335e2d2ed0ed74104caf63e550994734321553",
+      "summarySHA256": "af43228362d47fff76cb9f906161645f6ba6dbb38821b577919f3e535a8e11a1",
+      "runReceiptSHA256": "2cc8a335641a60302f1d84b550812f3bb7f621aa4c9e36696c51c15e6b5467b2",
+      "previousElements": 48,
+      "elements": 96,
+      "originalEnvelopeAndGlobalAccepted": true,
+      "maxNonzeroRelative": 0.018343034006416143,
+      "failedTraceEntries": [],
+      "fixedSideMaxVonMisesMPa": 0.0,
+      "bothStationary": true,
+      "eachPhysicalFaceTraceAccepted": true,
+      "combinedAccepted": true,
+      "tolerance": {
+        "nonzeroRelative": 0.02,
+        "absoluteZeroInRecordedUnits": 1e-08,
+        "fixedSideVonMisesMPa": 1e-08,
+        "projectedGradient": 2e-05
+      },
+      "entries": {
+        "-1/exterior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/free/strainMin": {
+          "coarse": -0.0020156579414276742,
+          "fine": -0.001979350645913155,
+          "absoluteChange": 3.6307295514519285e-05,
+          "relativeToFiner": 0.01834303365575191,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "-1/exterior/free/strainMax": {
+          "coarse": 0.002619233948829546,
+          "fine": 0.0025733928391228973,
+          "absoluteChange": 4.584110970664874e-05,
+          "relativeToFiner": 0.01781349081637804,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "-1/exterior/free/vmMaxMPa": {
+          "coarse": 3.4794228149442366,
+          "fine": 3.4185269171009183,
+          "absoluteChange": 0.06089589784331828,
+          "relativeToFiner": 0.017813490816378022,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "-1/interior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/free/strainMin": {
+          "coarse": -0.0026192336931542735,
+          "fine": -0.002573392576185692,
+          "absoluteChange": 4.5841116968581546e-05,
+          "relativeToFiner": 0.01781349545840678,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "-1/interior/free/strainMax": {
+          "coarse": 0.002015657857352849,
+          "fine": 0.001979350562671153,
+          "absoluteChange": 3.630729468169589e-05,
+          "relativeToFiner": 0.018343034006416143,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "-1/interior/free/vmMaxMPa": {
+          "coarse": 3.479422475302038,
+          "fine": 3.418526567811878,
+          "absoluteChange": 0.06089590749016027,
+          "relativeToFiner": 0.017813495458406915,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/exterior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/free/strainMin": {
+          "coarse": -0.0020156579414276742,
+          "fine": -0.001979350645913155,
+          "absoluteChange": 3.6307295514519285e-05,
+          "relativeToFiner": 0.01834303365575191,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/exterior/free/strainMax": {
+          "coarse": 0.002619233948829546,
+          "fine": 0.0025733928391228973,
+          "absoluteChange": 4.584110970664874e-05,
+          "relativeToFiner": 0.01781349081637804,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/exterior/free/vmMaxMPa": {
+          "coarse": 3.4794228149442366,
+          "fine": 3.4185269171009183,
+          "absoluteChange": 0.06089589784331828,
+          "relativeToFiner": 0.017813490816378022,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/interior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/free/strainMin": {
+          "coarse": -0.0026192336931542735,
+          "fine": -0.002573392576185692,
+          "absoluteChange": 4.5841116968581546e-05,
+          "relativeToFiner": 0.01781349545840678,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/interior/free/strainMax": {
+          "coarse": 0.002015657857352849,
+          "fine": 0.001979350562671153,
+          "absoluteChange": 3.630729468169589e-05,
+          "relativeToFiner": 0.018343034006416143,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        },
+        "1/interior/free/vmMaxMPa": {
+          "coarse": 3.479422475302038,
+          "fine": 3.418526567811878,
+          "absoluteChange": 0.06089590749016027,
+          "relativeToFiner": 0.017813495458406915,
+          "zeroTraceMaxAbs": null,
+          "accepted": true
+        }
+      }
+    },
+    {
+      "size": "D150",
+      "phaseDeg": 90,
+      "sourceRun": 46760602972,
+      "sourceCommit": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
+      "summarySHA256": "2c714ae415b8d53ab82ddf06da0843dd66fb24fdd299a3f3917a9ea01e815729",
+      "runReceiptSHA256": "bdb7f36ddba17c504c290fc4590a28c04489850d1702c7b7b435d9408d89ac1b",
+      "previousElements": 48,
+      "elements": 96,
+      "originalEnvelopeAndGlobalAccepted": false,
+      "maxNonzeroRelative": 0.025736836888701074,
+      "failedTraceEntries": [
+        "-1/exterior/free/strainMin",
+        "-1/exterior/free/strainMax",
+        "-1/exterior/free/vmMaxMPa",
+        "-1/interior/free/strainMin",
+        "-1/interior/free/strainMax",
+        "-1/interior/free/vmMaxMPa",
+        "1/exterior/free/strainMin",
+        "1/exterior/free/strainMax",
+        "1/exterior/free/vmMaxMPa",
+        "1/interior/free/strainMin",
+        "1/interior/free/strainMax",
+        "1/interior/free/vmMaxMPa"
+      ],
+      "fixedSideMaxVonMisesMPa": 0.0,
+      "bothStationary": true,
+      "eachPhysicalFaceTraceAccepted": false,
+      "combinedAccepted": false,
+      "tolerance": {
+        "nonzeroRelative": 0.02,
+        "absoluteZeroInRecordedUnits": 1e-08,
+        "fixedSideVonMisesMPa": 1e-08,
+        "projectedGradient": 2e-05
+      },
+      "entries": {
+        "-1/exterior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/exterior/free/strainMin": {
+          "coarse": -0.0023890525057382807,
+          "fine": -0.0023291086214675093,
+          "absoluteChange": 5.9943884270771425e-05,
+          "relativeToFiner": 0.025736834992694493,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "-1/exterior/free/strainMax": {
+          "coarse": 0.002777461332283379,
+          "fine": 0.0027164864435732655,
+          "absoluteChange": 6.097488871011341e-05,
+          "relativeToFiner": 0.02244623338885765,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "-1/exterior/free/vmMaxMPa": {
+          "coarse": 3.6896140306560725,
+          "fine": 3.608614233363639,
+          "absoluteChange": 0.08099979729243367,
+          "relativeToFiner": 0.0224462333888576,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "-1/interior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "-1/interior/free/strainMin": {
+          "coarse": -0.0027774610812504553,
+          "fine": -0.002716486174612688,
+          "absoluteChange": 6.097490663776713e-05,
+          "relativeToFiner": 0.02244624221084461,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "-1/interior/free/strainMax": {
+          "coarse": 0.0023890524195267753,
+          "fine": 0.00232910853311394,
+          "absoluteChange": 5.9943886412835296e-05,
+          "relativeToFiner": 0.025736836888701074,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "-1/interior/free/vmMaxMPa": {
+          "coarse": 3.6896136971808287,
+          "fine": 3.6086138760730773,
+          "absoluteChange": 0.08099982110775139,
+          "relativeToFiner": 0.022446242210844694,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/exterior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/exterior/free/strainMin": {
+          "coarse": -0.0023890525057382807,
+          "fine": -0.0023291086214675093,
+          "absoluteChange": 5.9943884270771425e-05,
+          "relativeToFiner": 0.025736834992694493,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/exterior/free/strainMax": {
+          "coarse": 0.002777461332283379,
+          "fine": 0.0027164864435732655,
+          "absoluteChange": 6.097488871011341e-05,
+          "relativeToFiner": 0.02244623338885765,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/exterior/free/vmMaxMPa": {
+          "coarse": 3.6896140306560725,
+          "fine": 3.608614233363639,
+          "absoluteChange": 0.08099979729243367,
+          "relativeToFiner": 0.0224462333888576,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/interior/fixed/strainMin": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/fixed/strainMax": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/fixed/vmMaxMPa": {
+          "coarse": 0.0,
+          "fine": 0.0,
+          "absoluteChange": 0.0,
+          "relativeToFiner": null,
+          "zeroTraceMaxAbs": 0.0,
+          "accepted": true
+        },
+        "1/interior/free/strainMin": {
+          "coarse": -0.0027774610812504553,
+          "fine": -0.002716486174612688,
+          "absoluteChange": 6.097490663776713e-05,
+          "relativeToFiner": 0.02244624221084461,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/interior/free/strainMax": {
+          "coarse": 0.0023890524195267753,
+          "fine": 0.00232910853311394,
+          "absoluteChange": 5.9943886412835296e-05,
+          "relativeToFiner": 0.025736836888701074,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        },
+        "1/interior/free/vmMaxMPa": {
+          "coarse": 3.6896136971808287,
+          "fine": 3.6086138760730773,
+          "absoluteChange": 0.08099982110775139,
+          "relativeToFiner": 0.022446242210844694,
+          "zeroTraceMaxAbs": null,
+          "accepted": false
+        }
+      }
+    }
+  ]
+}

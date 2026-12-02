@@ -8,7 +8,7 @@ import sys
 from zipfile import ZipFile
 
 from local_replay import Inputs
-from run_controlled_edge import HERE, observation, solve_level, trace_summary, write_json
+from run_controlled_edge import HERE, full_trace_accepted, observation, solve_level, trace_summary, write_json
 
 SUMMARY = 'C1-controlled-comparison.json'
 
@@ -72,7 +72,7 @@ def main():
     state = inputs.state(src/names[0], 96, 20, 90, elements=old)
     solve, peak, summary = [inputs.json(src/name) for name in names[1:]]
     row = summary['levels'][-1]
-    accepted = summary['edgeTraceAccepted']
+    accepted = full_trace_accepted(summary)
     if (summary['size'], summary['phaseDeg'], row['elements'], row['activeLocalM'],
             solve['size'], solve['globalK'], solve['M'], solve['localElements'],
             solve['activeLocalAzimuthalOrder']) != ('D150', 90, old, 10, 'D150', 96, 20, old, 10):

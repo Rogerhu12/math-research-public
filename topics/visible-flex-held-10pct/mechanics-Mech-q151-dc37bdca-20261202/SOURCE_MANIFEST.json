@@ -142,13 +142,13 @@
       "run": 46755455380,
       "source_commit": "d7335e2d2ed0ed74104caf63e550994734321553",
       "scope": "H150 90-degree C1 trace targeted local-element refinement at fixed global K96 and local angular order 10",
-      "completion_and_convergence": "Completed and accepted. E48-to-E96 native-G4 energy changes 0.007384%, global signed-strain/VM changes <=0.2893%, collar and all nonzero free-side trace changes <=1.7814%. E96 projected residual 2.53e-9; both fixed-side traces are zero. Final H150 90-degree global signed peaks -1.012200%/+1.036303%, VM 18.425892 MPa; no further H refinement is required by the original criteria."
+      "completion_and_convergence": "Completed and accepted. E48-to-E96 native-G4 energy changes 0.007384%, global signed-strain/VM changes <=0.2893%, collar and trace-envelope changes <=1.7814%. Independent read-only audit of every nonzero face/hemisphere trace gives maximum 1.8343034%, still within the unchanged 2% target; no H150 solve repeated. E96 projected residual 2.53e-9; fixed-side traces zero. Final H150 global signed peaks -1.012200%/+1.036303%, VM18.425892 MPa. See controlled_physical_face_trace_audit.json."
     },
     {
       "run": 46760602972,
       "source_commit": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
       "scope": "D150 90-degree C1 local trace refinement at fixed global K96 and local angular order 10, from actual E24 state to E48 and conditional E96",
-      "completion_and_convergence": "Completed through E96; edgeTraceAccepted=false. E96 projected residual 1.65477e-8; E48-to-E96 global observables pass, but collar compression/free-side nonzero traces change 2.24463%, exceeding the unchanged 2% criterion. Continue actual saved E96 to E192 at unchanged global/angular orders."
+      "completion_and_convergence": "Completed through E96; edgeTraceAccepted=false. E96 projected residual1.65477e-8; E48-to-E96 global observables pass, but collar/trace-envelope changes reach2.24463%. Independent per-face check gives2.5736837% for the smaller free-side extrema, also beyond unchanged2%. Continue actual E96 to E192 at unchanged global/angular orders; require both original envelope and independent full-face acceptance."
     },
     {
       "run": 46761461471,

@@ -83,6 +83,36 @@ def trace_summary(traces):
                 freeVm=max(v['vmMaxMPa'] for v in free),fixedVm=max(v['vmMaxMPa'] for v in fixed))
 
 
+def face_trace_comparison(coarser, finer):
+    """Compare all signed surface traces at both clamp rims in their native units."""
+    free_relative = {}
+    zero_absolute = {}
+    for hemisphere in ('1', '-1'):
+        for face in ('exterior', 'interior'):
+            for side in ('free', 'fixed'):
+                key = f'{hemisphere}/{face}/{side}'
+                for metric in ('strainMin', 'strainMax', 'vmMaxMPa'):
+                    old = coarser['oneSidedClampTraces'][key][metric]
+                    new = finer['oneSidedClampTraces'][key][metric]
+                    name = f'{key}/{metric}'
+                    if not (np.isfinite(old) and np.isfinite(new)):
+                        raise ValueError(f'Nonfinite clamp trace at {name}')
+                    if side == 'fixed' or new == 0.:
+                        zero_absolute[name] = max(abs(old), abs(new))
+                    else:
+                        free_relative[name] = abs(new-old)/abs(new)
+    accepted = (all(v <= .02 for v in free_relative.values())
+                and all(v < 1.e-8 for v in zero_absolute.values()))
+    return dict(nonzeroFreeRelativeToFiner=free_relative, zeroTraceMaxAbs=zero_absolute,
+                relativeTolerance=.02, absoluteZeroTolerance=1.e-8, accepted=accepted)
+
+
+def full_trace_accepted(summary):
+    """Legacy summaries store only the free trace envelope in edgeTraceAccepted."""
+    return (summary['edgeTraceAccepted']
+            and face_trace_comparison(*summary['levels'][-2:])['accepted'])
+
+
 def active(b,k,local_m):
     ids=[1]
     for h,m in enumerate(b.m):
@@ -115,7 +145,7 @@ def main():
     if ne>=48:
         restore_prior_edge(a.cache,a.out,req)
         previous=json.loads((a.out/'C1-controlled-comparison.json').read_text())
-        if ne==96 and previous.get('edgeTraceAccepted'):return
+        if ne==96 and previous.get('edgeTraceAccepted') and full_trace_accepted(previous):return
     src,baseline,oldpeak=recover(a.cache,a.out,req)
     previous_state=src if ne==12 else a.out/f'C1-E{ne//2}.npz'
     solve_level(a,req,ne,local_m,previous_state,observation(oldpeak,baseline))
@@ -186,9 +216,12 @@ def solve_level(a,req,ne,local_m,previous_state,baseline_metrics):
                             {key:coarser['clampTrace'][key] for key in ('freeMin','freeMax','freeVm')})
         finer['traceAdjacentRelativeToFiner']=trace_delta
         crit={key:(.01 if key=='G4UNmm' else .02) for key in vals if key!='amplitudeReactionN'}
-        prior['edgeTraceAccepted']=bool(finer['projectedGradientInf']<=2.e-5 and
+        prior['edgeEnvelopeAccepted']=bool(finer['projectedGradientInf']<=2.e-5 and
             coarser['projectedGradientInf']<=2.e-5 and all(finer['adjacentRelativeToFiner'][key]<=t for key,t in crit.items())
             and all(v<=.02 for v in trace_delta.values()) and finer['clampTrace']['fixedVm']<1.e-8)
+        detail=face_trace_comparison(coarser,finer)
+        finer['allFaceTraceComparison']=detail
+        prior['edgeTraceAccepted']=prior['edgeEnvelopeAccepted'] and detail['accepted']
     write_json(summary,prior)
     print('CONTROLLED C1',req['size'],ne,json.dumps(prior['levels'][-1]),flush=True)
 
