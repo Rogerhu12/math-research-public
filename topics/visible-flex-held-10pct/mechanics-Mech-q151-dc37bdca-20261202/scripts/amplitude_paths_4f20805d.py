@@ -21,10 +21,29 @@ from scipy.optimize import minimize
 from free_shell_4f20805d import FreeShell
 
 
+def provenance(cache, names):
+    """Snapshot the actual source files before a local or Actions solve."""
+    scripts=Path(__file__).resolve().parent
+    def digest(file):
+        with Path(file).open('rb') as stream:
+            return hashlib.file_digest(stream,'sha256').hexdigest()
+    try:
+        revision=subprocess.check_output(['git','-C',str(scripts),'rev-parse','HEAD'],
+                                         stderr=subprocess.DEVNULL,text=True).strip()
+    except (subprocess.CalledProcessError,FileNotFoundError):
+        revision=None
+    shared=('free_shell_4f20805d.py','q151_ritz.py','q151_geometry.py','ritz_tangent.py')
+    return dict(source_revision=revision,run_id=os.environ.get('GITHUB_RUN_ID','local-4f20805d'),
+                script_sha256={name:digest(scripts/name) for name in dict.fromkeys((*names,*shared))},
+                input_sha256={name:digest(Path(cache)/name) for name in
+                              ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')})
+
+
 class PathSolver:
     def __init__(self, shell, options):
         self.s, self.options = shell, options
         self.W = shell.whitener(shell.gauge)
+        self.whitened_natural_min = shell.last_whitened_min
         self.frame_projection = self.W @ np.linalg.pinv(self.W)
 
     def solve(self, seed, degree, target=None, spectrum=False, depth=0):
@@ -133,6 +152,9 @@ class PathSolver:
         tangential = float(lag[-1])
         dc_dalpha, ds_dalpha = 2*S,-2*C
         tau = (lag[0]*dc_dalpha if len(lag)==2 else 0.)+tangential*ds_dalpha
+        projected=D.T@g
+        if active:
+            projected[0]=min(projected[0],0.)
         obs = s.strains(x)
         obs.update(degree=float(degree),C_mm=float(C),S_mm=float(S),
                    target_mm=float(target) if target is not None else None,
@@ -141,6 +163,7 @@ class PathSolver:
                    boundary_active=bool(active),boundary_radial_force_N=boundary_force,
                    strict_complementarity=bool(strict_boundary) if active else None,
                    radial_stiffness_N_per_mm=radial_stiffness,projected_gradient=residual,
+                   projected_gradient_2=float(np.linalg.norm(projected)),
                    constraint_residual_mm=float(max(abs(S),abs(C-target) if target is not None else max(0,-C))),
                    frame_residual=float(np.max(np.abs(s.gauge@x))),
                    hessian_min=eigmin,hessian_max=eigmax,negative_modes=negative,
@@ -172,6 +195,7 @@ def main():
     args=arguments()
     params_path=Path(__file__).resolve().parents[1]/'parameters/amplitude_4f20805d.json'
     params=json.loads(params_path.read_text())
+    source=provenance(args.cache,(Path(__file__).name,))
     nr,nt,K,M=(map(int,args.grid.split(',')) if args.grid else params['levels'][args.level])
     size,h=args.case.split(':')
     if size not in ('H150','D150') or float(h)<=0 or args.intervals<2 or not 0<args.step_deg<=180:
@@ -194,23 +218,8 @@ def main():
                  intervals=args.intervals,step_deg=args.step_deg,raw_angles_deg=list(shell.angles),
                  family_frame_residuals={f'{a:g}':float(np.max(abs(shell.gauge@shell.phase_seed(a)))) for a in shell.angles},
                  exact_natural_zero_J=0.,reference='natural q151 A',states=[])
-    scripts=Path(__file__).resolve().parent
-    def digest(file):
-        with Path(file).open('rb') as f:
-            return hashlib.file_digest(f,'sha256').hexdigest()
-    try:
-        revision=subprocess.check_output(['git','-C',str(scripts),'rev-parse','HEAD'],
-                                         stderr=subprocess.DEVNULL,text=True).strip()
-    except (subprocess.CalledProcessError,FileNotFoundError):
-        revision=None
-    summary['provenance']=dict(source_revision=revision,
-        run_id=os.environ.get('GITHUB_RUN_ID','local-4f20805d'),
-        script_sha256={name:digest(scripts/name) for name in
-                       ('amplitude_paths_4f20805d.py','free_shell_4f20805d.py','q151_ritz.py',
-                        'q151_geometry.py','ritz_tangent.py')},
-        input_sha256={name:digest(Path(args.cache)/name) for name in
-                      ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')},
-        parameter_sha256=digest(params_path),python=sys.version.split()[0],numpy=np.__version__,
+    summary['provenance']=dict(**source,parameter_sha256=hashlib.sha256(params_path.read_bytes()).hexdigest(),
+        python=sys.version.split()[0],numpy=np.__version__,
         settings={k:v for k,v in vars(args).items() if k not in ('out','cache','grid_dir')})
     def record(x,obs,branch,index):
         obs.update(branch=branch,index=int(index))

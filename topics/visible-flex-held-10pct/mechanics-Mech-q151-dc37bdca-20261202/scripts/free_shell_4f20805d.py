@@ -292,4 +292,6 @@ class FreeShell(Field):
              null_space(np.asarray(gauge)/np.linalg.norm(gauge,axis=1)[:,None]))
         ht = q.T@H@q
         value,vec = eigh((ht+ht.T)/2)
-        return (q@vec)/np.sqrt(np.maximum(value,max(1e-10,value[-1]*1e-13)))
+        clipped=np.maximum(value,max(1e-10,value[-1]*1e-13))
+        self.last_whitened_min=float(np.min(value/clipped))
+        return (q@vec)/np.sqrt(clipped)

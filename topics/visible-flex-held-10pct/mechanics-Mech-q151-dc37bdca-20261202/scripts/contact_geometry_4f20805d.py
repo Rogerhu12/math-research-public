@@ -1,0 +1,185 @@
+"""Net and local waist indentation on stored equilibria; no equilibrium re-solve."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+from free_shell_4f20805d import FreeShell
+from contact_waist_4f20805d import rotate_z,skin
+from koiter import forms,surface_fields
+from q151_ritz import L
+
+
+def profile(sh,x,row,centers,radius,finger,n,lines):
+    mat=finger.get('peak_material')
+    if mat is None:
+        return dict(status='no_active_contact')
+    if mat['chart']!='shoulder':
+        return dict(status='peak_outside_shoulder',material=mat)
+    a=np.sqrt(finger['active_area_mm2']/np.pi)
+    q0,u0,v0=mat['q'],mat['u'],mat['side']*mat['q']
+    alpha=np.deg2rad(row['fitted_alpha_mod180_deg'])
+    probe=sh.sample('shoulder',[q0],[u0],mat['side'])
+    geom=sh._geom
+    sf=sh.scale*150/geom.height
+    ref0=np.asarray(geom.jets('shoulder',[q0],[u0],alpha=alpha,side=mat['side']))*sf
+    p,b=mat['side']*ref0[1,0,0],ref0[2,0,0]
+    length=np.linalg.norm(p)
+    e1=p/length
+    shear=b@e1
+    trans=np.linalg.norm(b-shear*e1)
+    du=6*a/trans
+    dv=(6*a+abs(shear)*du)/length
+    signed_q=v0+np.linspace(-dv,dv,2*n+1)
+    u=u0+np.linspace(-du,du,2*n+1)
+    if abs(signed_q).max()>L:
+        return dict(status='probe_crosses_shoulder_cap_seam',material=mat)
+    actual=probe.jets(x)
+    base,n0,_,_=skin(ref0,-mat['side'],sh.h)
+    now=skin(actual,-mat['side'],sh.h)[0]
+    center=float((base[0,0]-now[0,0])@(-mat['side']*n0[0,0]))
+    ref_center=base[0,0]
+    normal_center=-mat['side']*n0[0,0]
+    theta=np.deg2rad(row['theta_deg'])
+    fields=[]
+    for side,mask in ((1,signed_q>=0),(-1,signed_q<0)):
+        if not mask.any():
+            continue
+        v=signed_q[mask]
+        q=abs(v)
+        f=sh.sample('shoulder',q,u,side)
+        jets=f.jets(x)
+        ref=np.asarray(geom.jets('shoulder',q,u,alpha=alpha,side=side))*sf
+        base,nf,_,_=skin(ref,-side,sh.h)
+        now=skin(jets,-side,sh.h)[0]
+        signed=np.sum((base-now)*(-side*nf),axis=-1)
+        lab=rotate_z(now,theta)
+        clear=np.ones(signed.shape,dtype=bool)
+        for c in centers:
+            clear &= np.linalg.norm(lab-c,axis=-1)>=radius
+        reflab=rotate_z(base,theta)
+        for j,k,kind,arc in ([(j,n,'q',length*(v[j]-v0)) for j in range(len(q))]+
+                            [(j,k,'u',np.linalg.norm(b)*(u[k]-u0))
+                             for j in np.flatnonzero(abs(v-v0)<1e-12) for k in range(len(u))]):
+            lines.append((kind,float(arc),int(side),float(q[j]),float(u[k]),
+                          *lab[j,k],*reflab[j,k],float((now[j,k]-ref_center)@normal_center),
+                          float((base[j,k]-ref_center)@normal_center),float(signed[j,k]),not clear[j,k]))
+        X=(length*(v-v0)[:,None]+shear*(u-u0)[None,:])/a
+        Y=np.broadcast_to(trans*(u-u0)[None,:]/a,X.shape)
+        rr=np.hypot(X,Y)
+        A0,B0,_,_=forms(f.grid.y0,orientation=-side)
+        A,B,_,_=forms(jets,orientation=-side)
+        ep,_=surface_fields(A,B,A0,B0,h=sh.h)
+        fields.append(np.column_stack((X.ravel(),Y.ravel(),rr.ravel(),signed.ravel(),
+                                       clear.ravel(),ep.reshape(-1,4))))
+    v=np.vstack(fields)
+    X,Y,r,y,clear=v[:,:5].T
+    near=r<=2
+    strain=v[near,5:].reshape(-1,2,2)
+    out=dict(status='ok',material=mat,equivalent_contact_radius_mm=float(a),
+             signed_inward_vs_fitted_family_mm=center,patch_and_collar_surface_abs=float(abs(strain).max()),
+             patch_and_collar_exterior_abs=float(abs(strain[:,0]).max()),
+             patch_and_collar_interior_abs=float(abs(strain[:,1]).max()),annuli=[])
+    for low,high in ((2.,4.),(3.,6.)):
+        keep=(low<=r)&(r<=high)&(clear>0)
+        xx,yy=X[keep],Y[keep]
+        D=np.column_stack((np.ones_like(xx),xx,yy,xx**2,xx*yy,yy**2))
+        c,_,rank,_=np.linalg.lstsq(D,y[keep],rcond=None)
+        if rank<6:
+            out['annuli'].append(dict(inner=low,outer=high,status='insufficient_uncontacted_annulus'))
+            continue
+        out['annuli'].append(dict(inner=low,outer=high,status='ok',uncontacted_nodes=int(keep.sum()),
+                                 predicted_center_inward_mm=float(c[0]),excess_local_inward_mm=float(center-c[0]),
+                                 fit_rms_mm=float(np.sqrt(np.mean((D@c-y[keep])**2)))))
+    return out
+
+
+def section_files(directory,sh,x,row,centers,radius,lines):
+    import matplotlib
+    matplotlib.use('Agg')
+    import matplotlib.pyplot as plt
+    from matplotlib.patches import Circle
+    theta=np.deg2rad(row['theta_deg'])
+    alpha=np.deg2rad(row['fitted_alpha_mod180_deg'])
+    u=np.linspace(0.,2*np.pi,257)
+    ring=sh.sample('shoulder',[0.],u,1)
+    geom=sh._geom
+    ref=np.asarray(geom.jets('shoulder',[0.],u,alpha=alpha,side=1))*sh.scale*150/geom.height
+    curxy=rotate_z(skin(ring.jets(x),-1,sh.h)[0][0],theta)
+    fitxy=rotate_z(skin(ref,-1,sh.h)[0][0],theta)
+    prefix=directory/f"state-{row['index']:03d}"
+    header=('finger','section','signed_distance_mm','side','q','u_rad','actual_x_mm','actual_y_mm',
+            'actual_z_mm','fit_x_mm','fit_y_mm','fit_z_mm','actual_normal_height_mm',
+            'fit_normal_height_mm','signed_inward_mm','active')
+    with prefix.with_suffix('.csv').open('w',newline='') as f:
+        writer=csv.writer(f);writer.writerow(header)
+        for k,ang in enumerate(u):
+            writer.writerow(['','equator','',1,0,f'{ang:.8g}',*[f'{t:.8g}' for t in (*curxy[k],*fitxy[k])],'','','',''])
+        for i,series in enumerate(lines):
+            for record in series:
+                writer.writerow([i+1,*[(f'{z:.8g}' if isinstance(z,(float,np.floating)) else int(z) if isinstance(z,np.bool_) else z) for z in record]])
+    fig,axs=plt.subplots(1,3,figsize=(12,3.8),layout='constrained')
+    a=axs[0]
+    a.plot(*curxy[:,:2].T,color='#155c83',label='Equilibrium')
+    a.plot(*fitxy[:,:2].T,'--',color='#a34b22',label='Fitted family')
+    for c in centers:a.add_patch(Circle(c[:2],radius,fill=False,color='.45',lw=.9))
+    a.set(xlabel='Laboratory x (mm)',ylabel='Laboratory y (mm)',aspect='equal',title='Exterior equator')
+    a.autoscale_view();a.legend(fontsize=8)
+    for j,(kind,title) in enumerate((('q','Meridian through pressure peak'),('u','Latitude through pressure peak'))):
+        ax=axs[j+1]
+        for i,series in enumerate(lines):
+            selected=sorted([p for p in series if p[0]==kind],key=lambda p:p[1])
+            if not selected:continue
+            dist=[p[1] for p in selected]
+            style='-' if i==0 else ':'
+            ax.plot(dist,[p[11] for p in selected],style,color='#155c83',label=f'Equilibrium, pad {i+1}')
+            ax.plot(dist,[p[12] for p in selected],style,color='#a34b22',label=f'Family, pad {i+1}')
+            if i==0:
+                ax.scatter([p[1] for p in selected if p[14]],[p[11] for p in selected if p[14]],s=7,color='#155c83')
+        ax.set(title=title,xlabel='Tangent-plane distance (mm)',ylabel='Normal height (mm)')
+        ax.legend(fontsize=7);ax.grid(alpha=.2)
+    fig.suptitle(f"Drive {row['theta_deg']:g} deg, {row['direction']} sweep")
+    fig.savefig(prefix.with_suffix('.png'),dpi=145)
+    plt.close(fig)
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--cache',required=True);p.add_argument('--cycle',type=Path,required=True)
+    p.add_argument('--states',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--grid-dir');p.add_argument('--sections',type=Path)
+    p.add_argument('--n',type=int,default=24);p.add_argument('--indices')
+    args=p.parse_args()
+    data=json.loads(args.cycle.read_text());c=data['parameters']
+    sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],grid_dir=args.grid_dir)
+    rows=data['states']
+    if args.indices:ids=list(map(int,args.indices.split(',')))
+    else:
+        ids={int(np.argmax([r['total_potential_J'] for r in rows])),
+             int(np.argmax([abs(r['drive_torque_Nm']) for r in rows])),
+             int(np.argmax([r['surface_abs'] for r in rows])),
+             int(np.argmin([r['projected_amplitude_ratio'] for r in rows]))}
+        for degrees in (45.,90.):
+            ids.update(np.flatnonzero(np.isclose([r['theta_deg'] for r in rows],degrees)).tolist())
+        ids=sorted(ids)
+    out=[]
+    if args.sections:args.sections.mkdir(exist_ok=True,parents=True)
+    with np.load(args.states,allow_pickle=False) as states:
+        for i in ids:
+            row=rows[i]
+            if not np.isclose(states['theta_deg'][i],row['theta_deg']):raise ValueError('coefficient and JSON phases differ')
+            centers=np.array(data['rest_centers_mm'])
+            centers[:,1]+=np.array([1.,-1.])*states['d'][i]
+            lines=[[],[]]
+            out.append(dict(index=i,theta_deg=row['theta_deg'],direction=row['direction'],
+                            fingers=[profile(sh,states['x'][i],row,centers,c['radius'],f,args.n,lines[j])
+                                     for j,f in enumerate(row['fingers'])]))
+            if args.sections:section_files(args.sections,sh,states['x'][i],row,centers,c['radius'],lines)
+    provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states,Path(__file__))}
+    args.out.parent.mkdir(parents=True,exist_ok=True)
+    args.out.write_text(json.dumps(dict(parameters=c,input_and_script_sha256=provenance,
+                                       samples_per_axis=2*args.n+1,states=out),indent=2,allow_nan=False)+'\n')
+
+
+if __name__=='__main__':main()

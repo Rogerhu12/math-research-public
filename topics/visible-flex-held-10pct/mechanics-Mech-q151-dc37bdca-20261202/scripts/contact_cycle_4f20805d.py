@@ -279,12 +279,17 @@ class Experiment:
                         return np.zeros_like(v)
                     t = args.hessian_step/norm
                     return (potential(zref+t*v)[1]-potential(zref-t*v)[1])/(2*t)
-                H = LinearOperator((len(best),len(best)),matvec=hv,dtype=float)
+                # ARPACK can project its initial residual into range(H),
+                # losing an exact rigid kernel. An algebraic spectral shift
+                # retains that subspace; it is not added to physical energy.
+                spectral_shift = 2.37
+                H = LinearOperator((len(best),len(best)),
+                                   matvec=lambda v:hv(v)+spectral_shift*v,dtype=float)
                 try:
                     eig,ve = eigsh(H,k=1,which='SA',v0=rng.standard_normal(len(best)),
-                                   tol=2.e-4,maxiter=300)
+                                   tol=1.e-8,maxiter=500)
                     v = ve[:,0]
-                    lam = float(eig[0])
+                    lam = float(eig[0]-spectral_shift)
                 except ArpackNoConvergence:
                     stability = dict(converged=False)
                     break
@@ -294,7 +299,11 @@ class Experiment:
                 tol = max(2.e-4,5*abs(lam-half),5*residual)
                 stability = dict(converged=True,least_ritz_curvature=lam,half_step_rayleigh=half,
                                  eigen_residual=residual,negative_resolved=lam < -tol,
-                                 tolerance=tol,branch_restart_count=attempt)
+                                 tolerance=tol,branch_restart_count=attempt,
+                                 spectral_shift=spectral_shift,neutral_or_unresolved=abs(lam)<=tol)
+                if free_pose:
+                    pose = np.eye(len(best))[-6:]
+                    stability['pure_pose_rayleigh'] = [float(v@hv(v)) for v in pose]
                 if lam >= -tol or attempt==2:
                     break
                 options = []

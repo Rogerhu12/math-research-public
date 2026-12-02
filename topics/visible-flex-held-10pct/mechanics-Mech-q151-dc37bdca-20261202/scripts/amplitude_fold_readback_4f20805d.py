@@ -3,13 +3,13 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
-import subprocess
 from types import SimpleNamespace
 
 import numpy as np
-from amplitude_paths_4f20805d import PathSolver
+from scipy.linalg import null_space
+from amplitude_paths_4f20805d import PathSolver, provenance
 from free_shell_4f20805d import NU, FreeShell
-from q151_ritz import HALF, D, L, R, forms, partitions
+from q151_ritz import HALF, D, L, R, Ritz, dot, forms, partitions
 
 
 def gauss_spans(edges,order):
@@ -24,6 +24,7 @@ def readback(shell,x,nr,nt,native_order):
     u=np.arange(nt)*2*np.pi/nt
     energies=np.zeros(2)
     peaks=np.zeros(3)
+    gradient=np.zeros(shell.size)
     for side in (1,-1):
         for chart,end in (('shoulder',L),('cap',R)):
             if native_order and chart=='shoulder':
@@ -41,7 +42,8 @@ def readback(shell,x,nr,nt,native_order):
                 sl=slice(i,i+16)
                 sampler=shell.sample(chart,q[sl],u,side)
                 a0,b0,_,j=forms(sampler.grid.y0)
-                a,b,_,_=forms(sampler.jets(x))
+                y=sampler.jets(x)
+                a,b,normal,current_jac=forms(y)
                 inv=1/j**2
                 ai=(a0[2]*inv,-a0[1]*inv,a0[0]*inv)
                 e=(np.asarray(a)-a0)/2
@@ -50,9 +52,18 @@ def readback(shell,x,nr,nt,native_order):
                 def invariants(v):
                     a,b,c=v
                     return ai[0]*a+2*ai[1]*b+ai[2]*c,inv*(a*c-b*b)
-                for idx,tensor,stiffness in ((0,e,shell.Cm),(1,k,shell.Cb)):
-                    tr,det=invariants(tensor)
-                    energies[idx]+=np.sum(area*stiffness*(tr**2-2*(1-NU)*det))/1000
+                natural=SimpleNamespace(ai=ai,detai=inv,weights=area)
+                wm,S=Ritz.invariant(natural,e,shell.Cm)
+                wb,B=Ritz.invariant(natural,k,shell.Cb)
+                energies+=np.array([wm.sum(),wb.sum()])/1000
+                sv,bv=([v[...,None] for v in pack] for pack in (S,B))
+                p0,pu,rr,ru,uu=y[1:]
+                gn=bv[0]*rr+2*bv[1]*ru+bv[2]*uu
+                gc=(gn-dot(gn,normal)[...,None]*normal)/np.maximum(current_jac,1e-18)[...,None]
+                force=np.stack((sv[0]*p0+sv[1]*pu+np.cross(pu,gc),
+                                sv[1]*p0+sv[2]*pu+np.cross(gc,p0),
+                                bv[0]*normal,2*bv[1]*normal,bv[2]*normal))
+                gradient+=sampler.basis.adj(force)
                 outsign=side*(-1 if chart=='shoulder' else 1)
                 for idx,tensor in enumerate((e,e-outsign*shell.h*k/2,e+outsign*shell.h*k/2)):
                     tr,det=invariants(tensor)
@@ -64,7 +75,7 @@ def readback(shell,x,nr,nt,native_order):
     for field in (exact.grid.y0,exact.jets(x)):
         xy=np.einsum('uc,uc->u',field[0,0],radial)
         eq.append([float(2*np.mean(xy*trig(2*u))) for trig in (np.cos,np.sin)])
-    return dict(nr=nr,nt=nt,native_shoulder_gauss=native_order,
+    return gradient,dict(nr=nr,nt=nt,native_shoulder_gauss=native_order,
                 membrane_J=energies[0],bending_J=energies[1],total_J=sum(energies),
                 mid_abs=peaks[0],exterior_abs=peaks[1],interior_abs=peaks[2],
                 surface_abs=max(peaks[1:]),exact_equator_natural_mm=eq[0],exact_equator_deformed_mm=eq[1])
@@ -83,6 +94,7 @@ def main():
     p.add_argument('--fold',type=Path)
     p.add_argument('--out',type=Path,required=True)
     args=p.parse_args()
+    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py'))
     fold=json.loads(args.fold.read_text()) if args.fold else None
     if fold:
         grid=fold['grid']
@@ -98,25 +110,25 @@ def main():
     if fold and abs(r['total_J']/fold['fold']['state']['total_J']-1)>1e-7:
         raise ValueError('regenerated fixed section is a different branch from the fold')
     audit=[]
+    _,controls=s.projected_equator(np.deg2rad(angle))
+    A=controls@path.W
+    tangent=path.W@null_space(A)
     for mesh in args.audit_grids.split(';'):
         nr,nt=map(int,mesh.split(','))
-        obs=readback(s,x,nr,nt,args.native_order)
+        gradient,obs=readback(s,x,nr,nt,args.native_order)
+        projected=tangent.T@gradient
+        reactions=np.linalg.solve(A@A.T,A@(path.W.T@gradient))
+        obs['frozen_projected_gradient_inf']=float(abs(projected).max())
+        obs['frozen_projected_gradient_2']=float(np.linalg.norm(projected))
+        obs['frozen_radial_reaction_N']=float(reactions[0])
         pair=np.array(obs['exact_equator_deformed_mm'])
         ray=np.array([np.cos(np.deg2rad(2*angle)),np.sin(np.deg2rad(2*angle))])
         obs['exact_equator_C_mm']=float(pair@ray)
         obs['exact_equator_S_mm']=float(-ray[1]*pair[0]+ray[0]*pair[1])
         audit.append(obs)
-    scripts=Path(__file__).resolve().parent
-    def sha(p):
-        return hashlib.sha256(Path(p).read_bytes()).hexdigest()
     out=dict(schema='q151-free-frozen-field-v1',grid=list(grid),h_mm=h,angle_deg=angle,
              target_fraction=fraction,C0_mm=s.natural_C,solver=r,independent=audit,
-             source_revision=subprocess.check_output(['git','-C',str(scripts),'rev-parse','HEAD'],text=True).strip(),
-             fold_input_sha256=sha(args.fold) if fold else None,
-             scripts_sha256={n:sha(scripts/n) for n in
-                             ('amplitude_fold_readback_4f20805d.py','free_shell_4f20805d.py','amplitude_paths_4f20805d.py')},
-             input_sha256={n:sha(args.cache/n) for n in
-                           ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')})
+             **source,fold_input_sha256=hashlib.sha256(args.fold.read_bytes()).hexdigest() if fold else None)
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
 

@@ -5,17 +5,14 @@ reaction and its slope both vanish. A root is a local candidate. Confirmation
 needs section inertia, opposite sides of the event and adjacent discretizations.
 """
 import argparse
-import hashlib
 import json
-import os
-import subprocess
 from pathlib import Path
 from types import SimpleNamespace
 
 import numpy as np
 from scipy.optimize import brentq, least_squares, minimize_scalar
 
-from amplitude_paths_4f20805d import PathSolver
+from amplitude_paths_4f20805d import PathSolver, provenance
 from free_shell_4f20805d import E, NU, FreeShell
 
 
@@ -36,6 +33,7 @@ def main():
     args=p.parse_args()
     if args.angle%180==0:
         raise ValueError('natural A is a zero-energy global minimum for all h>0 at this angle')
+    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py'))
     grid=tuple(map(int,args.grid.split(',')))
     lower_c,upper_c=map(float,args.c_bounds.split(','))
     lower_h,upper_h=map(float,args.h_bounds.split(','))
@@ -56,9 +54,15 @@ def main():
             near=min(history,key=lambda k:abs(np.log(k[0]/h))+.8*abs(k[1]-c))
             initial=history[near][0]
         x,rec=path.solve(initial,args.angle,s.natural_C*c,tangent)
-        if not rec['stationary'] or rec['constraint_residual_mm']>1e-8:
+        ratio=h/args.seed_h
+        reference_bound=path.whitened_natural_min*min(ratio,ratio**3)
+        rec['actual_reference_dual_upper']=(rec['projected_gradient_2']/np.sqrt(reference_bound)
+                                            if reference_bound>0 else None)
+        if not rec['stationary'] or rec['constraint_residual_mm']>1e-8 or rec['registration_min_eigen_mm2']<=0:
             raise RuntimeError(f'fixed-section stationarity failure h={h:g} c={c:g}')
         history[key]=(x,rec)
+        if len(history)%24==0:
+            print(f'fold alpha={args.angle:g} grid={grid} samples={len(history)} h={h:.8g} C/C0={c:.8g}',flush=True)
         return rec
 
     def reaction(h,c):
@@ -99,7 +103,7 @@ def main():
             args.out.write_text(json.dumps(dict(schema='q151-local-radial-fold-v1',
                 angle_deg=args.angle,grid=list(grid),bracket_verified=False,
                 status='no resolved local fold',attempts=attempts,
-                samples=len(history),tested_h_bounds=[lower_h,upper_h],
+                samples=len(history),**source,tested_h_bounds=[lower_h,upper_h],
                 tested_c_bounds=[lower_c,upper_c]),indent=2,allow_nan=False)+'\n')
             return
         ans=best[1]
@@ -163,21 +167,12 @@ def main():
               and ordered[0]['state']['radial_stiffness_N_per_mm']<0
               and ordered[1]['state']['radial_stiffness_N_per_mm']>0 and
               stable['min_reaction_N']<0<missing['min_reaction_N'] and not missing['stationary_roots'])
-    scripts=Path(__file__).resolve().parent
-    def sha(file):
-        return hashlib.sha256(Path(file).read_bytes()).hexdigest()
     receipt=dict(schema='q151-local-radial-fold-v1',grid=list(grid),angle_deg=args.angle,
                  scale_case='H150',C0_mm=s.natural_C,centered_difference_roots=roots,
                  analytic_corrections=corrections,fold=exact,side_checks=bracket,root_search_attempts=attempts,
                  relative_step_change_h=abs(roots[-1]['h_mm']/roots[0]['h_mm']-1),
                  bracket_verified=bool(expected),local_section_samples=len(history),
-                 source_revision=subprocess.check_output(['git','-C',str(scripts),'rev-parse','HEAD'],text=True).strip(),
-                 run_id=os.environ.get('GITHUB_RUN_ID','local-4f20805d'),
-                 script_sha256={n:sha(scripts/n) for n in
-                                ('amplitude_folds_4f20805d.py','amplitude_paths_4f20805d.py',
-                                 'free_shell_4f20805d.py','q151_ritz.py','ritz_tangent.py')},
-                 input_sha256={n:sha(args.cache/n) for n in
-                               ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')},
+                 **source,
                  parameters={k:v for k,v in vars(args).items() if k not in ('cache','grid_dir','out')},
                  scope='Local branch and finite-dimensional inertia; mesh acceptance requires adjacent independent runs.')
     args.out.parent.mkdir(parents=True,exist_ok=True)
