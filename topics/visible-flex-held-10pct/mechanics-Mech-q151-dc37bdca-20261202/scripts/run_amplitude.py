@@ -57,16 +57,23 @@ def fixed(model,case,level,cfg,out,states,prov,cache):
                 label=stem+f'_f{fraction:.8f}'
                 statepath=states/(label+'.npy')
                 previous=completed.get(round(fraction,12))
-                if previous and previous.get('converged') and statepath.is_file() and sha(statepath)==previous['state']['sha256']:
+                if previous and previous.get('converged') and previous.get('stable_fixed_C') and statepath.is_file() and sha(statepath)==previous['state']['sha256']:
                     x=np.load(statepath);record=previous
                 else:
                     begin=time.time()
                     x,record=model.solve(alpha,fraction,initial=x,maxiter=cfg.get('maxiter',90),
                         tolerance=cfg.get('stationarity_tolerance',2e-5))
+                    # Preserve the solved field before a potentially inconclusive spectral audit.
+                    record.update(state=save(states,label,x),stable_fixed_C=False,
+                        convergence_status='solver_stationarity_only_pending_stability',mesh_converged=False)
+                    provisional=dict(receipt,records=receipt['records']+[dict(record)])
+                    write(path,provisional)
                     if cfg.get('check_stability',True):
                         x,extra=check_fixed_minimum(model,x,alpha,fraction,
                             tolerance=cfg.get('stationarity_tolerance',2e-5),max_escapes=cfg.get('max_negative_escapes',4))
                         record.update(extra)
+                    if record.get('converged') and record.get('stable_fixed_C'):
+                        model.remember_fixed_minimum(x)
                     record.update(state=save(states,label,x),elapsed_s=time.time()-begin,
                         continuation_direction=direction,solver_U_J=record['U_J'],
                         solver_Um_J=record['Um_J'],solver_Ub_J=record['Ub_J'],
@@ -88,7 +95,18 @@ def fixed(model,case,level,cfg,out,states,prov,cache):
             controls=controls,tolerance=cfg.get('stationarity_tolerance',2e-5))
         for path,indices in paths:
             receipt=json.loads(path.read_text())
-            for rec,i in zip(receipt['records'],indices):rec['native_readback']=native[i]
+            for rec,i in zip(receipt['records'],indices):
+                rec['native_readback']=native[i]
+                if abs(rec['C_mm'])<=1e-9*model.C0:
+                    if native[i]['gauge_only_stationary_at_tolerance']:
+                        from amplitude_stability import stable_tangent
+                        full=stable_tangent(model.hessian(shapes[i]),model.G,model.reference_hessian)
+                        rec['gauge_only_tangent_inertia']=full
+                        rec['gauge_only_classification']=('saddle_in_this_discretization' if full['negative']
+                            else 'unresolved_null_tangent' if full['near_zero']
+                            else 'local_minimum_in_this_discretization')
+                    else:
+                        rec['gauge_only_classification']='not_a_stationary_point_when_both_harmonic_components_are_free'
             receipt['status']='complete_with_native_readback'
             write(path,receipt)
 
@@ -126,7 +144,18 @@ def cycle(model,case,level,cfg,out,states,prov,cache):
             controls=controls,tolerance=cfg.get('stationarity_tolerance',2e-5))
         for path,indices in paths:
             receipt=json.loads(path.read_text())
-            for rec,i in zip(receipt['records'],indices):rec['native_readback']=native[i]
+            for rec,i in zip(receipt['records'],indices):
+                rec['native_readback']=native[i]
+                if abs(rec['C_mm'])<=1e-9*model.C0:
+                    if native[i]['gauge_only_stationary_at_tolerance']:
+                        from amplitude_stability import stable_tangent
+                        full=stable_tangent(model.hessian(shapes[i]),model.G,model.reference_hessian)
+                        rec['gauge_only_tangent_inertia']=full
+                        rec['gauge_only_classification']=('saddle_in_this_discretization' if full['negative']
+                            else 'unresolved_null_tangent' if full['near_zero']
+                            else 'local_minimum_in_this_discretization')
+                    else:
+                        rec['gauge_only_classification']='not_a_stationary_point_when_both_harmonic_components_are_free'
             receipt['status']='complete_with_native_readback';write(path,receipt)
 
 def main():
@@ -145,6 +174,7 @@ def main():
         model=FreeShell(a.cache,case['size'],case['h_mm'],level['n_meridian'],level['n_angular'],
             quad=level['quad'],split_source=level.get('split_source',False),
             radial_refine=level.get('radial_refine',1),source_stride=level.get('source_stride',0))
+        model.use_tangent_predictor=bool(cfg.get('use_tangent_predictor',False))
         print(json.dumps(dict(event='model',case=case['id'],level=level['name'],unknowns=model.n,
             quadrature_points=model.n_points,elapsed_s=time.time()-begin)),flush=True)
         audit=model.quadrature_audit()
