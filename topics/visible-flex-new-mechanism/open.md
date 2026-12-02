@@ -81,3 +81,5 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [正reach闭面的相对Ck平滑及sharp liminf reach已证明；真内带逐点不变、normal单图同胚、D收敛。未替代原皮厚度/真领或全Killing。](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md) 相对平滑定理已完整证明：正reach的C1,1闭面可在真Ck内紧带逐点保持而Ck化，D连续且liminf reach≥原R。原skin reach假设及精确真带必须先有，同g不会由普通平滑自动保住。
 
 [真实保护领与pinned共形滑动的定量闭缝已证明；显式图修正经det与边界度数判据给全闭嵌入滑动，逐叶q/e控制完整Gram。仍需光滑真载体及实际小缺陷。](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md) 真领闭缝修复已有完整条件公式：两端同一P(s,sinh y)物理germ、中段剪切、两肩显式chart；全det>0给真正闭滑动，Gram上界e^q(1+e)^2−1。它不改善中段原23叶大波动，不给δE。
+
+[真实第五极障碍在首/三阶相容锥口支上是有限次数多项式条件；I5=N5/(d^4 H4^3 H6)、逐口deg≤26，c6残数仿射，球尾规则多项式递推无近极数值积分。完整高频/均值仍另核。](results/R938-a-polynomial-fifth-polar-obstruction-on-the-first-and-cubic-conical-port-locus.md) 第五规范锥口规约已根审：H2=N3=0时I5=N5/(d^4 H4^3 H6)，逐锥长deg N5≤26；H8/H10不在该必要标量分母。真候选仍核所有高频/均值/厚度，分母翻号不是第五零。

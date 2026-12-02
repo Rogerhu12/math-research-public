@@ -60,3 +60,5 @@ cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整�
 [相对平滑定理已完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)：正reach的C1,1闭面可在真Ck内紧带逐点保持而Ck化，D连续且liminf reach≥原R。原skin reach假设及精确真带必须先有，同g不会由普通平滑自动保住。
 
 [真领闭缝修复已有完整条件公式](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md)：两端同一P(s,sinh y)物理germ、中段剪切、两肩显式chart；全det>0给真正闭滑动，Gram上界e^q(1+e)^2−1。它不改善中段原23叶大波动，不给δE。
+
+[第五规范锥口规约已根审](results/R938-a-polynomial-fifth-polar-obstruction-on-the-first-and-cubic-conical-port-locus.md)：H2=N3=0时I5=N5/(d^4 H4^3 H6)，逐锥长deg N5≤26；H8/H10不在该必要标量分母。真候选仍核所有高频/均值/厚度，分母翻号不是第五零。
