@@ -1,0 +1,22 @@
+{
+  "schema": "q151-local-software-test-v1",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Linux",
+  "base_checkout_commit": "35d255ef41e045bebf48fd1744910cd1f1743e28",
+  "first_status": "8/9; Q2 absolute source keys did not match bare basenames",
+  "corrected_status": "9/9; source basenames checked for uniqueness",
+  "tested_patch_sha256": "170cbf0b6ba84c71fd1945928cb952767a0717782c212edba3ee8e368f15a197",
+  "receipt_files_sha256": {
+    "receipts": {
+      "software_suite_4f20805d.json": "cb25f0ab1d89c89111661412c1d0603d94e1e5d3476848e31f37e3db4c5b6c25",
+      "software_receipt_checks_4f20805d.json": "c6c5a17cb70365dc8415eddd38e95f56f3b98c2490dfd514add9e492fa8f141e"
+    },
+    "receipts-corrected": {
+      "software_suite_4f20805d.json": "b3d9b60b8c6ff85241e7d8e80ce5d3f0966db6d60c1ab446b136eb494b477ff1",
+      "software_receipt_checks_4f20805d.json": "9b384793fb0aa276025b7bdcb3c6e28ef318ad3b0585d1c8dc9d1e3cbc285e81"
+    }
+  },
+  "precision": "Closed postprocessors compare signed source bytes, recomputed native scalar tables and independent field summaries; this suite does not reoptimize or read checkpoint arrays."
+}

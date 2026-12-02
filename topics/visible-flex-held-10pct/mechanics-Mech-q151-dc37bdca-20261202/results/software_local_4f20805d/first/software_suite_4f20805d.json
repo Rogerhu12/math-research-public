@@ -1,0 +1,252 @@
+{
+  "schema": "q151-matched-software-suite-receipt-v1",
+  "helper_sha256": "a3e8c08db0137786fd036a85e1edb6b1ded2d7652b11aacbfeb480516e7bb0bc",
+  "manifest_sha256": "378947e325e9c99f990acc56c472a242d0fe5ece27ddd1058d9b56c7066a5f1d",
+  "closed_manifest_sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
+  "wall_time_limit_seconds": 115.0,
+  "workflow": {
+    "GITHUB_RUN_ID": null,
+    "GITHUB_RUN_ATTEMPT": null,
+    "GITHUB_SHA": null,
+    "GITHUB_JOB": null
+  },
+  "status": "failed_or_incomplete",
+  "checks": {
+    "closed": {
+      "script": "scripts/software_receipt_checks_4f20805d.py",
+      "argv": [
+        "--base",
+        "{base}",
+        "--out",
+        "{out}"
+      ],
+      "status": "failed_or_skipped_inner_checks",
+      "process_exit": 0,
+      "source_sha256": {
+        "scripts/software_receipt_checks_4f20805d.py": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063",
+        "scripts/contact_observed_tables_4f20805d.py": "74f45f44002748c4f120fef4e39a3eb1449600b5d3912efb299c790bdb552961",
+        "scripts/contact_compare_4f20805d.py": "61c293394cdba1322a64f9f8790a76c4f26048842651547ac197cdb7e60ee4fa",
+        "scripts/contact_partial_outward_4f20805d.py": "4ca35340a0d74484354f8af9ba7236a4a025fa183b87965c7d3338494a227c22",
+        "scripts/contact_phase_controls_summary_4f20805d.py": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1",
+        "scripts/free_paths_verify_observed_4f20805d.py": "e7f25ee14219e7feeba1aef61cd5998d933b557ece50f468e3a3bd9600fb0dc1"
+      },
+      "input_sha256": {
+        "parameters/software_receipt_checks_4f20805d.json": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
+        "results/contact_L2_observed_4f20805d.json": "262f6da9c51b34758968f2f60462cd599dc7270c0ca0dda9197ec79cf746c6f4",
+        "results/contact_L2_end_control_4f20805d.json": "a5acdd59e55d4fedb53c449936ca55b30956e0abdd8b27c33921d4a3d56527cd",
+        "results/contact_L2_release_poses_4f20805d.json": "9253e8eafcfffadf97eea349f28456c9e44aed2b84722fdfad3eba90de2f0247",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json": "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/output/cycle.json": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json": "720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/readback.json.gz": "fbad7ca4a54a1b7bea1c8a41354851f3f6975fe3570c334923b1484b95ff69e5",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/run.json": "633502168187c28cc7f66b7403758048979c68991f76c0974fecbf07aa7c05a0",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/output/cycle.json": "5b624847294862bcc7bcf5c86e805841e0cc47e972ca68a712b524e74ede4b6f",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/run.json": "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json": "8e4f39f19510bbd98b079d1d86c7ef9ed6c92ee132a40b1f481bf065cf9ecce5",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/readback.json.gz": "f1f13b98ea1e170c2152aa3179c99112dba305402dd5cf351298d1188ed7ac50",
+        "results/contact_fixed_partial_outward_4f20805d.json": "a5f31b14d47f08770a36bdbb1cf370fc8e56a99ebc5c52c1eebcba0e7a4bec4c",
+        "parameters/contact_resume_parents_4f20805d.json": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json": "9f5c8c7fc4d5b66e2488a811bee6af444a0b982e6422b38ac636c2dc4dbf18e4",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/output/cycle.json": "96d2adf1d63e023427541624af258f99ebdf29a474c596fab26c983fa8d41a2e",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/run.json": "f4f8fdaa0074d8532e61c23ed660de7b2f7a52161394ca3e0f12186975fb1071",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/cycle.json": "5eecc8a5da5ffab3b180123c59850e2a0ec767ae4d831774a4f5ad6c33c5ebe5",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/contact_run.json": "2912eb18520d5ce8bacfd168891053f5eff6a7abc6d6bb0ff87b62afcfa78612",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/run.json": "a0f20d8cf465a764a9b4d9b3d01f876b1972694cc5524f65ab94f3a5211dc2f4",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/output/cycle.json": "2eee0eabaa34fabfaf83c8b2f33b3b1e158e1cd9a43c9a66f8384b1b90194b9e",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/cycle.json": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/contact_run.json": "3a09e3eecf3ad45afd7ae4f3de1ca48977f19bcf7dd293cf4b931df6f68616cc",
+        "results/contact_family5_h060_compliant_free_4f20805d.csv": "ee112e8f4b262a5575de62d92377c1fb813426e486d61b769bf1a4b98d7139ac",
+        "results/contact_family5_h060_compliant_free_4f20805d.json": "6deac9ccb8db4f1ed08ceaeb463981c0288cfca10aafa8a0be9e5f89f1bbc8af",
+        "results/contact_family5_h060_fixed_free_4f20805d.csv": "8656fbc85dd1196b88c6ad2d50c3b01d89bf1b59f98b92d81b7cd4a4a3f20bcd",
+        "results/contact_family5_h060_fixed_free_4f20805d.json": "bd207cdcda5512dcbc48e0280dee1b7abc10a65d3bbf914d8fe257b8d64436d1",
+        "results/contact_stagger_Q2_4f20805d.csv": "3221977606394759b0c79eb0e617f4389febdb4e70b70fce081b77ae6ac5da58",
+        "results/contact_stagger_Q2_4f20805d.json": "7234d17a2a427ddecbef8eff9aa9ab15640a75141a3fca286f7cd24758be9c4e",
+        "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/run.json": "91b7eab07fe2badd344c72eaa39096962bdccadd8e26fd94d73f40e502f23842",
+        "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/output/cycle.json": "b0914a1488513a0c610576bf8e7800d2d04397a491edadc35684ebc16e0a1cf3",
+        "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712",
+        "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/output/cycle.json": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/run.json": "5fbf0fa75d4ed3406995b547b06b6b3eb02c4459a063bb13418eca2fb3ca3fbc",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/audit.json": "050dd6ee5fdf9304b7017079eb4c89311d3300a607b1499f764a76648f9afca2",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/release-stagger-Q2.json": "a3fd7b3a4c1168c7a795411609a91b3c62a6f34fb33a41ad5801ad17c66bc87e",
+        "results/free_paths_H150_h060_K17_readback_audit_4f20805d.json": "b7075deafd517bb1b1a985131241f93733aa1b94c06525a367d1044cb3dab7f3",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": "f97e2a1d5c7896ecf0355f973fef72d519e473e4c86e473d1fc73eae2fef204d",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.json.gz": "f679cc123c977158105810c9dd0bb48a9d7bd873cadd92c55fc6b0499a06ab6b",
+        "results/free_paths_H150_h010_K17_readback_audit_4f20805d.json": "42417dbb0e106c2d980b66f3bb87c962dd518d4f5808735ded025609e1bea9d0",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": "bf49c1f8d0e526f6e5d062abdc916da8bc985899d459a4c3be253b2fd59cdf62",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.json.gz": "44fbffb20588f07c2702f0a8387c88c7aae1d799b3dabab1d3b7966b6e2876ce"
+      },
+      "all_inputs_verified": true,
+      "output_tail": "",
+      "inner_checks": {
+        "levels": "passed",
+        "partial": "passed",
+        "family": "failed",
+        "free_h060": "passed",
+        "free_h010": "passed"
+      },
+      "closed_receipt_sha256": "c6c5a17cb70365dc8415eddd38e95f56f3b98c2490dfd514add9e492fa8f141e",
+      "elapsed_seconds": 4.1185
+    },
+    "zero": {
+      "script": "scripts/contact_zero_yaw_4f20805d.py",
+      "argv": [
+        "--check"
+      ],
+      "status": "passed",
+      "process_exit": 0,
+      "source_sha256": {
+        "scripts/contact_zero_yaw_4f20805d.py": "2d4d51f58208f2be462ea2eae84310b580bbf49d8a1b1861622984971132047c",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+      },
+      "input_sha256": {
+        "parameters/contact_zero_yaw_4f20805d.json": "c11f2d31f8864deba8c30960f8b2a638badb8c0f199fc4f9b76231416573d2b9",
+        "results/contact_zero_yaw_4f20805d.json": "10a517eda48ee7d5fd8b1f5c806bbd9feb5b51e5471af5ff1c1c67c99f582be5",
+        "results/contact_zero_yaw_4f20805d.csv": "4312892e4e90381b020fb05294004e6d3ad7faaed852ab05ff7ab1fe4e37be69",
+        "../results/R152-q151-material-chord-and-whole-phase-geometry.md": "a4bb65bea91a776e633d7ea023102adef09a930e45722a58fd3ee98ea681fc41",
+        "../results/R154-q151-whole-material-and-image-distance.md": "e2d17fe9e6670e9a1ba585650dfcc9eeb756c9cd5487e6b2257d9da3851906c2"
+      },
+      "all_inputs_verified": true,
+      "output_tail": "16 analytical cases, far clearance >= 8.886077 mm\n",
+      "elapsed_seconds": 0.0658
+    },
+    "h020": {
+      "script": "scripts/contact_family_release_coverage_4f20805d.py",
+      "argv": [
+        "--base",
+        "{base}"
+      ],
+      "status": "passed",
+      "process_exit": 0,
+      "source_sha256": {
+        "scripts/contact_family_release_coverage_4f20805d.py": "08d7afd97e03b9c3995b59b5351ee69b6fa5e97f5bdbb0151f66963ee7b5261a",
+        "scripts/contact_phase_controls_summary_4f20805d.py": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1",
+        "scripts/contact_observed_tables_4f20805d.py": "74f45f44002748c4f120fef4e39a3eb1449600b5d3912efb299c790bdb552961",
+        "scripts/contact_compare_4f20805d.py": "61c293394cdba1322a64f9f8790a76c4f26048842651547ac197cdb7e60ee4fa"
+      },
+      "input_sha256": {
+        "results/contact_family5_h020_fixed_free_4f20805d.json": "7e815c5468829fcbf5367bb3ac3d7458f50be02e4a95112ddcf8683b1784f71e",
+        "results/contact_family5_h020_fixed_free_4f20805d.csv": "e5eda92b2ca8afb5a4509e7e347a5923de7864b8328c5a9cdf5c1fa4702eb84e",
+        "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/run.json": "cdad826647eaf8a327cb778aeb11cce4c21e55c7d791eedafa33cb476cfa5e8a",
+        "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/output/cycle.json": "8a15c151e2a03c8571ee1e039784bea63ba1aaef639e909e7c0e6ae3e2c1b658",
+        "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/run.json": "f5bdbdaf632febf80572f8f758ea593f3022df4693bf041f273db0312cb3d895",
+        "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/output/cycle.json": "77e856149a6fbc1de2b54a46ff5d80491cb89a9eb9acc448b6889e1859107ef5"
+      },
+      "all_inputs_verified": true,
+      "output_tail": "Matched 73 loaded phases, 4 common and 10 union release records\n",
+      "elapsed_seconds": 0.4701
+    },
+    "competitors": {
+      "script": "scripts/amplitude_thickness_competitors_4f20805d.py",
+      "argv": [
+        "--out",
+        "{temp}"
+      ],
+      "status": "passed",
+      "process_exit": 0,
+      "source_sha256": {
+        "scripts/amplitude_thickness_competitors_4f20805d.py": "a4b178b64cf2ed5fa0fd4e35b215d988a0a820e29493d966e30c142dd11ef952"
+      },
+      "input_sha256": {
+        "results/free_shell_H010_H060_competitors_4f20805d.csv": "d8b34fe6fa75da8884fe904c7b3bdeda6555e68ab55663917f0e6a46418cfab9",
+        "results/free_shell_H010_H060_competitors_4f20805d.json": "7ecd19820f2e2c7315df60a3698e9976cc1a4366dc91d0f8c4386ae04267ddaa",
+        "results/runs/46709564962/phase-fine/phase_q151_n512_g4.csv": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "dcb93ce38c8a12f2344a558c0a5c970dd9e2f1a956f74faa88238d6b48993843",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.csv": "c05d8771ae9391fe5aaf559b38fb4ce14c8ef297dbfbd1427c7088cde6b7adf3",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "65bd6f70cfea5e212fe2a515e60dc73690ce47e20d34d6d49c728d9e2662139b",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv": "36e5c82fe365e69257214485f4753743648b887b39294939e4452a59b11f4142",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+      },
+      "all_inputs_verified": true,
+      "output_tail": "",
+      "numerical_comparison": {
+        "rows": {
+          "amplitude": 250,
+          "cycle": 74
+        },
+        "compared_columns": 23,
+        "max_abs_difference_by_column": {
+          "ordinal": 0.0,
+          "degree": 0.0,
+          "target_mm": 0.0,
+          "C_fraction_h010": 0.0,
+          "C_fraction_h060": 0.0,
+          "native_h010_own_J": 0.0,
+          "native_h060_own_J": 0.0,
+          "native_h010_gain_J": 0.0,
+          "native_h060_gain_J": 0.0,
+          "native_M010_minus_M060_J_per_mm": 0.0,
+          "native_B010_minus_B060_J_per_mm3": 0.0,
+          "fine_h010_own_J": 0.0,
+          "fine_h060_own_J": 0.0,
+          "fine_h010_gain_J": 0.0,
+          "fine_h060_gain_J": 0.0,
+          "fine_M010_minus_M060_J_per_mm": 0.0,
+          "fine_B010_minus_B060_J_per_mm3": 0.0,
+          "F_h010_J": 0.0,
+          "F_h060_J": 0.0,
+          "h010_fine_over_F": 0.0,
+          "h060_fine_over_F": 0.0
+        },
+        "zero_violation_threshold_J": 1e-14,
+        "both_strict_gains": {
+          "amplitude": 248,
+          "cycle": 70
+        },
+        "generated_csv_sha256": "d8b34fe6fa75da8884fe904c7b3bdeda6555e68ab55663917f0e6a46418cfab9",
+        "published_csv_sha256": "d8b34fe6fa75da8884fe904c7b3bdeda6555e68ab55663917f0e6a46418cfab9",
+        "generated_summary_sha256": "3036ef649009928ea3abd42407d8dbafd634e3f37fdcede3c92a90badf4b3e76"
+      },
+      "elapsed_seconds": 0.183
+    },
+    "feasible": {
+      "script": "scripts/amplitude_feasible_smoke_4f20805d.py",
+      "argv": [],
+      "status": "passed",
+      "process_exit": 0,
+      "source_sha256": {
+        "scripts/amplitude_feasible_smoke_4f20805d.py": "0a878c3d8237238e5a4523157bdf445aeb337edb4d95caf8e97b40d77db8443f",
+        "scripts/amplitude_feasible_path_4f20805d.py": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+        "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+      },
+      "input_sha256": {},
+      "all_inputs_verified": true,
+      "output_tail": "{\n  \"manufactured_chart\": {\n    \"manufactured_energy_max_error_J\": 1.0842021724855044e-19,\n    \"manufactured_derivative_max_error_J\": 2.859062812887725e-14,\n    \"sampled_second_derivative_max_J\": 0.0006564417655320724,\n    \"integrated_second_derivative_bound_J\": 0.001331092739840337,\n    \"analytic_polynomial_minimum_area_squared\": 0.09\n  },\n  \"t_intervals\": [\n    4,\n    8\n  ],\n  \"total_energy_start_J\": 1.0,\n  \"total_energy_end_J\": 0.8,\n  \"failed_pointwise_spatial_derivative_samples\": 1,\n  \"spatial_derivative_point_max_relative\": 1.0,\n  \"spatial_derivative_error_over_curve_peak\": 0.00024993751562117124,\n  \"maximum_normalized_integrated_derivative_defect\": 2.7755575615628914e-16,\n  \"primary_energy_test_passed\": true,\n  \"lower_reference_rejected\": true\n}\n",
+      "manufactured_F90_checks": {
+        "manufactured_chart": {
+          "manufactured_energy_max_error_J": 1.0842021724855044e-19,
+          "manufactured_derivative_max_error_J": 2.859062812887725e-14,
+          "sampled_second_derivative_max_J": 0.0006564417655320724,
+          "integrated_second_derivative_bound_J": 0.001331092739840337,
+          "analytic_polynomial_minimum_area_squared": 0.09
+        },
+        "t_intervals": [
+          4,
+          8
+        ],
+        "total_energy_start_J": 1.0,
+        "total_energy_end_J": 0.8,
+        "failed_pointwise_spatial_derivative_samples": 1,
+        "spatial_derivative_point_max_relative": 1.0,
+        "spatial_derivative_error_over_curve_peak": 0.00024993751562117124,
+        "maximum_normalized_integrated_derivative_defect": 2.7755575615628914e-16,
+        "primary_energy_test_passed": true,
+        "lower_reference_rejected": true
+      },
+      "elapsed_seconds": 0.8232
+    }
+  },
+  "elapsed_seconds": 5.6655
+}

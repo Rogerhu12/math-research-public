@@ -1,0 +1,58 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_run": 46921753317,
+  "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+  "artifact_id": 15629495708,
+  "artifact_zip_sha256": "16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+  "release_indices": [
+    1,
+    3
+  ],
+  "model_source_sha256": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+  "readback_script_sha256": "e5388e9bf6a25514c627c68944a896e2c71a10b1373af5b91bcc7934b7a56d91",
+  "fixed_field_transfer_gate": 1e-10,
+  "relative_gate": 0.02,
+  "complete_hand_cycle_accepted": false,
+  "readback_recovery": "Actual original coefficient vectors; no equilibrium re-solve. Integration accumulators checkpoint every sixteen blocks or fifteen seconds; source/parameter signatures prevent incompatible continuation.",
+  "uniform_readback_sha256": "fce616d827e3c4def325557c9ab71d914b07c2728f023066fa5ad7a1b2e5d6a4",
+  "uniform_restored_max_curvature_difference": 2.2128687771072464e-12,
+  "runs": [
+    {
+      "output": "results/material_phase_recovered_4f20805d/independent_nr16_nr32.json",
+      "argv": [
+        "--nr",
+        "16",
+        "--nt",
+        "128",
+        "--contact-radial",
+        "12",
+        "--contact-angular",
+        "384",
+        "--levels",
+        "2",
+        "--halfwidths-deg",
+        "2,1,.5,.25",
+        "--compressed-fields"
+      ]
+    },
+    {
+      "output": "results/material_phase_recovered_4f20805d/full_source_G4_u128.json",
+      "argv": [
+        "--nr",
+        "8",
+        "--nt",
+        "128",
+        "--contact-radial",
+        "8",
+        "--contact-angular",
+        "384",
+        "--levels",
+        "1",
+        "--halfwidths-deg",
+        ".5,.25",
+        "--source-knots",
+        "--compressed-fields"
+      ]
+    }
+  ]
+}

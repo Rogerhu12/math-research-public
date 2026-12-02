@@ -1,0 +1,35 @@
+{
+  "events": [
+    {
+      "repository": "private rules only",
+      "before": "66305bc4f17550ae079a8463856d6ac94511fbd8",
+      "attempt_utc": "2026-12-02T19:06:49.688779+00:00",
+      "returncode": 1,
+      "diagnostic": "error: RPC failed; curl 28 Operation too slow. Less than 100 bytes/sec transferred the last 20 seconds\nfatal: protocol error: bad pack header"
+    },
+    {
+      "repository": "private rules only",
+      "before": "66305bc4f17550ae079a8463856d6ac94511fbd8",
+      "attempt_utc": "2026-12-02T19:11:01.712177+00:00",
+      "returncode": -9,
+      "diagnostic": ""
+    },
+    {
+      "repository": "public",
+      "at_utc": "2026-12-02T23:24:16.197448Z",
+      "action": "actual partial-clone git pull --rebase",
+      "head": "b9e4a9d2ce3670368d27ba13641673bdb66fd133",
+      "root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
+      "rules_changed": false
+    },
+    {
+      "repository": "private rules only",
+      "at_utc": "2026-12-02T23:29:25.618924Z",
+      "action": "actual git pull --rebase after partial-clone metadata restoration and shallow-ancestor recovery",
+      "head": "0e363e5073cd690ed2ba655e879949929588104e",
+      "root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "rules_changed": false
+    }
+  ]
+}
