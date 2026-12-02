@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "scope": "software-only gates; immutable host shell process unchanged; no physical acceptance",
+  "run_id": "46933018738",
+  "source_commit": "c55f7b6601697af207caa1c78950cfcf4a9e82bc",
+  "test_source_commit": "c55f7b6601697af207caa1c78950cfcf4a9e82bc",
+  "host_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "launcher_sha256": "a8f9477bbc30c2a38cb4ffe26d241e62fca73e85fcef1a1008a251e6702865ed",
+  "at_utc": "2026-12-02T22:30:13.874100+00:00",
+  "checks": [
+    {
+      "name": "native_checkpoint_recovery",
+      "entrypoint": "check_historical_fold_recovery_c813950b.py",
+      "entrypoint_sha256": "f272f860635e2d62d76ed6f1432641feb330a79cae5ea9d8f2515d0913f6e687",
+      "exit_code": 0,
+      "passed": true,
+      "elapsed_s": 0.048256,
+      "stdout_sha256": "53851a33afdb4618ea93d4b5bbca709f5c8241d10966c9abab11a3a8503ecdb8",
+      "details": {
+        "status": "passed",
+        "fixture": "three actual branch seeds and ten actual native coarse-30 sections",
+        "source_run": "46933018738",
+        "source_job": 143646939362,
+        "snapshot_commit": "09858fe74f8e663d63d8a52127dfb92639f045c5",
+        "tested_paths": [
+          "historical_artifact_zip",
+          "single_job_log"
+        ],
+        "byte_identical_fields_per_path": 13,
+        "state_name_and_digest_list_sha256": "de0db4b069f9c0d6d48ce4552d143aa91b7661ca9e33b34ffe8104d3a96122be",
+        "selected_entry": {
+          "C_mm": 7.140450211576194,
+          "h_mm": 0.12424282010297497,
+          "state_sha256": "3b295100fd4181efd39aea248df95b39c648419b01a2a6aeb217a31502310f2f"
+        },
+        "receipt_sha256": "ab2768588f566f41da51e0cbd877b49488e988971f7c6583d8e0872f1b271bb1",
+        "backup_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+        "recovery_helper_sha256": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2",
+        "test_sha256": "f272f860635e2d62d76ed6f1432641feb330a79cae5ea9d8f2515d0913f6e687",
+        "real_job_logs_read": 0,
+        "equilibrium_solves": 0
+      },
+      "details_sha256": "0fcfe2c15d4b38701b6b6b64fd7b6c7559d5767d9dc96dbdad83ea04e5d3e987"
+    }
+  ],
+  "historical_receipt_source": "09858fe74f8e663d63d8a52127dfb92639f045c5",
+  "script_sha256": {
+    "amplitude_fold_log_checkpoint_c813950b.py": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+    "check_historical_fold_recovery_c813950b.py": "f272f860635e2d62d76ed6f1432641feb330a79cae5ea9d8f2515d0913f6e687",
+    "restore_historical_fold_sections_c813950b.py": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2"
+  },
+  "requirements_sha256": "434cb5b16661d587c9fb648e4b23b145b50ea657de367218783de0dfa9cb8cd2",
+  "parameter_sha256": {
+    "amplitude_fold_recovery_snapshot_c813950b.json": "5302aef01e8553007b53b3c9cb084647f49d7f30667dff0379c2f1c9a06f63a0"
+  }
+}
