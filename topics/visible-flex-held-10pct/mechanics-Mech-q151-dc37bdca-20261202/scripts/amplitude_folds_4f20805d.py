@@ -5,6 +5,10 @@ reaction and its slope both vanish. A root is a local candidate. Confirmation
 needs section inertia, opposite sides of the event and adjacent discretizations.
 """
 import argparse
+import hashlib
+import os
+import tempfile
+import zipfile
 import json
 from pathlib import Path
 from types import SimpleNamespace
@@ -30,6 +34,7 @@ def main():
     p.add_argument('--bracket-fraction',type=float,default=.01)
     p.add_argument('--maxiter',type=int,default=550)
     p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--checkpoint-dir',type=Path,help='resume verified numerical sections from this scratch directory')
     args=p.parse_args()
     if args.angle%180==0:
         raise ValueError('natural A is a zero-energy global minimum for all h>0 at this angle')
@@ -39,7 +44,30 @@ def main():
     lower_h,upper_h=map(float,args.h_bounds.split(','))
     s=FreeShell(args.cache,*grid,args.seed_h,grid_dir=args.grid_dir)
     path=PathSolver(s,SimpleNamespace(maxiter=args.maxiter,stationarity=2e-5))
+    settings={k:v for k,v in vars(args).items() if k not in ('cache','grid_dir','out','checkpoint_dir')}
     history={}
+    store=None
+    if args.checkpoint_dir:
+        identity=json.dumps([settings,source['script_sha256'],source['input_sha256']],sort_keys=True)
+        store=args.checkpoint_dir/hashlib.sha256(identity.encode()).hexdigest()[:20]
+        store.mkdir(parents=True,exist_ok=True)
+        saved_states=[]
+        for file in sorted(store.glob('*.npz')):
+            try:
+                with np.load(file,allow_pickle=False) as z:
+                    key=tuple(json.loads(str(z['key'])))
+                    rec=json.loads(str(z['record']))
+                    vec=z['x']
+                    serial=int(z['order']) if 'order' in z else 0
+                if vec.shape==(s.size,) and rec['stationary'] and np.all(np.isfinite(vec)):
+                    saved_states.append((serial,key,vec,rec))
+            except (OSError,ValueError,EOFError,KeyError,zipfile.BadZipFile):
+                continue
+        for _,key,vec,rec in sorted(saved_states,key=lambda row:(row[0],row[1])):
+            history[key]=(vec,rec)
+    restored=len(history)
+    if restored:
+        print(f'restored {restored} fixed sections on {grid}',flush=True)
     def state(h,c,tangent=False):
         key=(round(h,12),round(c,12),bool(tangent))
         if key in history:
@@ -61,6 +89,16 @@ def main():
         if not rec['stationary'] or rec['constraint_residual_mm']>1e-8 or rec['registration_min_eigen_mm2']<=0:
             raise RuntimeError(f'fixed-section stationarity failure h={h:g} c={c:g}')
         history[key]=(x,rec)
+        if store:
+            ident=hashlib.sha256(json.dumps(key).encode()).hexdigest()[:24]
+            with tempfile.NamedTemporaryFile(dir=store,suffix='.tmp',delete=False) as f:
+                name=f.name
+                try:
+                    np.savez_compressed(f,x=x,key=json.dumps(key),order=len(history),record=json.dumps(rec,allow_nan=False))
+                except BaseException:
+                    Path(name).unlink(missing_ok=True)
+                    raise
+            os.replace(name,store/(ident+'.npz'))
         if len(history)%24==0:
             print(f'fold alpha={args.angle:g} grid={grid} samples={len(history)} h={h:.8g} C/C0={c:.8g}',flush=True)
         return rec
@@ -122,7 +160,11 @@ def main():
         rec=state(h,c,True)
         corrections.append(dict(h_mm=float(h),C_over_C0=float(c),state=rec))
         radial=rec['radial_stiffness_N_per_mm']
-        if radial is None or abs(rec['amplitude_reaction_N'])<3e-6 and abs(radial)<3e-6:
+        if radial is None:
+            break
+        margin=.5*abs(reaction(h*(1+args.bracket_fraction),c)-reaction(h*(1-args.bracket_fraction),c))
+        force_tolerance=min(3e-6,max(1e-12,.01*margin))
+        if abs(rec['amplitude_reaction_N'])<force_tolerance and abs(radial)<3e-6:
             break
         dh,dc=.001*h,args.delta_c/2
         def numerical_k(hh):
@@ -163,7 +205,9 @@ def main():
     folded=exact['state']
     root_verified=(folded['hessian_min']>1e-7 and abs(folded['amplitude_reaction_N'])<2e-5 and
                    abs(folded['radial_stiffness_N_per_mm'])<2e-5)
-    expected=(root_verified and len(ordered)==2 and all(r['state']['hessian_min']>1e-7 for r in ordered)
+    force_margin=min(abs(stable['min_reaction_N']),abs(missing['min_reaction_N']))
+    relative_root_force=abs(folded['amplitude_reaction_N'])/max(1e-30,force_margin)
+    expected=(root_verified and relative_root_force<.1 and len(ordered)==2 and all(r['state']['hessian_min']>1e-7 for r in ordered)
               and ordered[0]['state']['radial_stiffness_N_per_mm']<0
               and ordered[1]['state']['radial_stiffness_N_per_mm']>0 and
               stable['min_reaction_N']<0<missing['min_reaction_N'] and not missing['stationary_roots'])
@@ -171,9 +215,10 @@ def main():
                  scale_case='H150',C0_mm=s.natural_C,centered_difference_roots=roots,
                  analytic_corrections=corrections,fold=exact,side_checks=bracket,root_search_attempts=attempts,
                  relative_step_change_h=abs(roots[-1]['h_mm']/roots[0]['h_mm']-1),
-                 bracket_verified=bool(expected),local_section_samples=len(history),
+                 bracket_verified=bool(expected),root_force_to_nearest_side_margin=relative_root_force,
+                 local_section_samples=len(history),
                  **source,
-                 parameters={k:v for k,v in vars(args).items() if k not in ('cache','grid_dir','out')},
+                 parameters=settings,restored_sections=restored,
                  scope='Local branch and finite-dimensional inertia; mesh acceptance requires adjacent independent runs.')
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(receipt,indent=2,allow_nan=False)+'\n')
