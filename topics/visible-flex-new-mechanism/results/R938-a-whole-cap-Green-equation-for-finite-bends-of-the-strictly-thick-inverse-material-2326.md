@@ -83,6 +83,49 @@ Conversely, suppose these equations hold for each even mode and the inverse Four
 
 Equations (3) and (6) have no small denominator. Formula (4) explicitly displays every nonresonant denominator. Mixed-sign \(Q\) does not give an estimate uniform in \(k\) here; growth of the fundamental columns and small \(|\Omega_k|\) must both be treated in estimates for a function-space inverse. Nonresonance at \(4,6,8,10\) only resolves those particular modes. Alternatively one can retain all inlet amplitudes in (3), but that algebraic change does not control the high-mode propagation. Existence of a family of numerical mode truncations neither establishes a convergent spatial field for (7) nor verifies the continuum polar condition.
 
+## A uniform finite-amplitude budget for the physical polar moment on 2326
+
+Assume now that the hypothetical finite cap lies on a continuous isometric path from this reference, with continuous second forms and with reach at least \(D/10\) at the state being considered. Since two opposite points of the initial waist circle have chord 2, \(D\ge2\). Every principal curvature then has absolute value at most \(10/D\le5\) by the normal-curvature bound for reach. On the intrinsic sphere their product is \(\chi^2\). Along the path their signs stay positive there, since both start positive and their product never vanishes. If a meridian reaches the same positive sheet by another argument, the estimate needs only the bounds at that one state.
+
+Write \(Z=W/p^2=R(n+l-2/R)\) on the sphere. If its two principal curvatures are \(\lambda,\chi^2/\lambda\), then
+\[
+  0\le Z\le Z_{\max}={ (5-\chi)^2 \over 5\chi}.
+\]
+Indeed \(\chi^2/5\le\lambda\le5\), and the convex function \(\lambda+\chi^2/\lambda\) has the same maximum at the two endpoints. For each nonzero \(k\) the **pair** of real Fourier coefficients obeys
+\[
+ \big|(Z_{\cos k},Z_{\sin k})\big|\le 2 Z_{\max}/\pi .
+\]
+To prove it, choose the phase maximizing the projection on one cosine. Bound the integral of the nonnegative \(Z\) against the positive part of that cosine, whose integral over the period is 2. This controls both resonant outputs simultaneously, without postulating symmetry of the cap.
+
+For any fixed interior cut \(\rho_0\le\rho_e\), let \(a_0=a(x(\rho_0))\), \(v=\rho_0^2\). On its inner disk \(C=\cos\theta/R\), \(a=a_0(\rho/\rho_0)^2\), so \(P_2(a)=(2+\cos\theta)a\). The entire inner disk's contribution \({\bf M}_{\rm pole}\) to the two moments in (6) is exactly
+\[
+ {4R a_0\over v}\int_0^{\rho_0}
+   {\rho^3(3+\rho^2)\over(1+\rho^2)^3}
+      (Z_{\cos2},Z_{\sin2})\,d\rho .
+\]
+Its norm is at most
+\[
+ {4R a_0\over\pi v}
+ \left[\log(1+v)-{v\over(1+v)^2}\right] Z_{\max}
+ \ \le\ {2R a_0\over\pi}(3+v)v Z_{\max}.                     \tag{8}
+\]
+The first expression follows by setting \(z=\rho^2\) and integrating \(z(3+z)/(2(1+z)^3)\). The second follows by bounding the integrand weight by \((3+v)\rho^3\). Independently, since \(Z\ge0\) also gives \(|(Z_{\cos2},Z_{\sin2})|\le2 Z_0\), a cut with \(\cos\theta_0>0\) obeys the data-dependent inequality
+\[
+ |{\bf M}_{\rm pole}|\le 2Ra_0(1+2/\cos\theta_0)\, A_0(x(\rho_0)).
+\]
+Indeed \(A_0(x(\rho_0))=\int_{x(\rho_0)}^\infty C W_0\,dx\ge0\); in the tail the ratio \(P_2(a)/C\) is bounded by \(Ra_0(1+2/\cos\theta_0)\).
+
+The [112-bit geometric return](https://github.com/Rogerhu12/math-research-public/actions/runs/46964156527/job/143760223072) encloses the unmodified 2326 value of \(\chi\) below by \(15201386269654038161605370573679948/2^{112}>29/10\). Therefore \(R<10/29\) and \(Z_{\max}<61/200\). Also \(a_0\le a_e<1\). To verify the last strict inequality from the archived eight dyadics write \(a,b,c\) for the three ramp heights and \(i,j,k,h,P\) for the four ramp widths and the first plateau, in their original order. Every quintic step has mean its endpoint average. Thus the exact integral of \(w_{\rm ref}\) over its core is
+\[
+ ia/2+Pa+j(a+b)/2+k(b+c)/2+h(c+1)/2 .
+\]
+The entries satisfy \(a>-4,\ b>.820,\ c>.952,\ i<.090,\ P<.0021,\ j<.500,\ k>.365,\ h>.710\), with the first two ramp sums negative. The integral exceeds \(-.180-.0084-.795+.365(1.772)/2+.710(1.952)/2>0\). After that junction \(w_{\rm ref}=1\). Choose the genuine material cut \(\rho_0=\min(\rho_e,1/4)\). Using \(v\le1/16\) and \(\pi>3\), (8) bounds the entire omitted polar moment by
+\[
+       {2(10/29)(49/16)(1/16)(61/200)\over3}
+          < {7\over500}=0.014 .
+\]
+Any smaller fixed cut gives the corresponding stronger bound (8). A candidate with core quadrupole moment norm already beyond this envelope cannot have a real pole completion of the stipulated thickness on the fixed 2326 material. No core moment has been measured here. Passing the envelope still leaves the two exact conditions (6), the full nonlinear equation, polar regularity and the other geometric tests.
+
 ## What the fifth projection says about a finite path
 
 In a smooth time expansion about the undeformed circle, (6) expanded with (7) gives the usual forced resonant moment at each order. Splitting (2) at the physical sphere interface gives the annular and exact disk flux with the same boundary Wronskian; constant normalizations depend on the first-mode amplitude and the \(x=\chi s\) change. The [cubic calculation](R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md) and [fourth-to-fifth calculation](R938-the-mean-polar-mode-at-every-order-and-the-fourth-to-fifth-waist-jet.md) give the registered normalizations in their charts. A nonzero cubic on the chosen simple branch already prevents a regular third jet with that first mode and the specified freedoms. Higher order refers to the same branch's lower-order equations. The independent floating inverse measurement on row 2326 returned cube_unit \(4864.873360624981\). Axial translation of the caps to shorten the planar cylinder leaves that cap calculation unchanged. This reading is neither an interval sign proof nor an exclusion of all continuous motions.
