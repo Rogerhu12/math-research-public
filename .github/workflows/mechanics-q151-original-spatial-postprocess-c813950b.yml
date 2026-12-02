@@ -1,0 +1,131 @@
+name: q151 original alpha30 spatial tables c813950b
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/launch_original_spatial_report_c813950b.json
+permissions:
+  contents: write
+concurrency:
+  group: q151-original-spatial-postprocess-c813950b
+  cancel-in-progress: false
+jobs:
+  original-receipts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      BASE: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      REQUEST: parameters/amplitude_original_spatial_report_c813950b.json
+      LAUNCH: parameters/launch_original_spatial_report_c813950b.json
+      FROZEN_SOURCE: 5eb18645a01b5e05cf1d930c699dfa04e29d75d8
+      REQUEST_SHA256: c4ee5a70be82b5e72204eaa3f605adc0fffd3c78534faebbfca7924ace43c640
+      PYTHONDONTWRITEBYTECODE: '1'
+      MPLBACKEND: Agg
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_original_spatial_report_c813950b.json
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/launch_original_spatial_report_c813950b.json
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check launch and extract only frozen postprocessor inputs
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-original-spatial"
+          mkdir -p "$work/frozen" "$work/out"
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib, json, os
+          base = Path(os.environ["BASE"])
+          request = (base / os.environ["REQUEST"]).read_bytes()
+          launch = json.loads((base / os.environ["LAUNCH"]).read_bytes())
+          if (set(launch) != {"source_ref", "request_sha256"} or
+                  launch["request_sha256"] != hashlib.sha256(request).hexdigest() or
+                  launch["request_sha256"] != os.environ["REQUEST_SHA256"] or
+                  launch["source_ref"] != os.environ["FROZEN_SOURCE"] or
+                  json.loads(request)["source_ref"] != launch["source_ref"]):
+              raise ValueError("Unmatched pinned postprocessing request")
+          PY
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+          python - <<'PY'
+          from pathlib import Path
+          import json, os, subprocess
+          base = Path(os.environ["BASE"])
+          req = json.loads((base / os.environ["REQUEST"]).read_text())
+          work = Path(os.environ["RUNNER_TEMP"]) / "q151-original-spatial"
+          allow = ["scripts", "requirements.txt", "SOURCE_MANIFEST.json", "results/engineering_summary.json"]
+          allow.extend(v["path"] for v in req["receipts"])
+          if len(allow) != 8 or any(Path(p).is_absolute() or ".." in Path(p).parts for p in allow):
+              raise ValueError("Invalid frozen path list")
+          archive = work / "postprocess-source.tar"
+          with archive.open("wb") as target:
+              subprocess.run(["git", "archive", req["source_ref"], "--", *[str(base / p) for p in allow]],
+                             stdout=target, check=True)
+          subprocess.run(["tar", "xf", str(archive), "-C", str(work / "frozen")], check=True)
+          PY
+      - name: Run mixed-origin fixture, collector and Matplotlib
+        run: |
+          set -euo pipefail
+          work="$RUNNER_TEMP/q151-original-spatial"
+          frozen="$work/frozen/$BASE"
+          python -m pip install -r "$frozen/requirements.txt"
+          python "$frozen/scripts/amplitude_original_spatial_report_c813950b.py" \
+            --request "$GITHUB_WORKSPACE/$BASE/$REQUEST" --out "$work/out"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: H150-h060-alpha30-original-spatial-tables-and-figure
+          path: ${{ runner.temp }}/q151-original-spatial/out/
+          if-no-files-found: error
+      - name: Publish only the fixed result directory
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import os, subprocess, time
+          work = Path(os.environ["RUNNER_TEMP"]) / "q151-original-spatial"
+          files = sorted((work / "out").iterdir())
+          dest = os.environ["BASE"] + "/results/amplitude_c813950b/official_h060_a30_python"
+          if not any(p.name == "postprocess.json" for p in files):
+              raise ValueError("Missing final postprocessing manifest")
+          if any(not p.is_file() or p.suffix not in (".json", ".csv", ".gz", ".png") or
+                 p.stat().st_size > 5_000_000 for p in files):
+              raise ValueError("Invalid postprocessing output")
+          env = dict(os.environ, GIT_INDEX_FILE=str(work / "publish.index"))
+          def git(*args, **kwargs):
+              return subprocess.run(["git", *args], env=env, check=True, **kwargs)
+          def val(*args):
+              return git(*args, capture_output=True, text=True).stdout.strip()
+          git("config", "user.name", "github-actions[bot]")
+          git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+          blobs = {dest + "/" + p.name: val("hash-object", "-w", str(p)) for p in files}
+          for i in range(12):
+              git("fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", "refs/heads/main")
+              parent = val("rev-parse", "FETCH_HEAD")
+              existing = {}
+              for line in val("ls-tree", "-r", parent, "--", dest).splitlines():
+                  meta, name = line.split("\t", 1)
+                  existing[name] = meta.split()[2]
+              if existing:
+                  if existing == blobs:
+                      print("Identical postprocessing files already published")
+                      break
+                  raise ValueError("The fixed output directory already has different contents")
+              git("read-tree", parent)
+              for name, blob in blobs.items():
+                  git("update-index", "--add", "--cacheinfo", "100644," + blob + "," + name)
+              tree = val("write-tree")
+              commit = val("commit-tree", tree, "-p", parent, "-m",
+                           "Publish original H150 0.6 mm alpha30 spatial tables and energy figure")
+              push = subprocess.run(["git", "push", "origin", commit + ":refs/heads/main"], env=env)
+              if push.returncode == 0:
+                  print("Published " + commit)
+                  break
+              time.sleep(min(2 + i, 7))
+          else:
+              raise RuntimeError("Could not fast-forward main; results retained as workflow artifact")
+          PY
