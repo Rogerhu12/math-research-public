@@ -77,6 +77,14 @@ def run(a):
                                "current":"823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89"}
         if changed.get(core)==audited_memory_update:
             permitted.add(core)
+        # The only change in this exact revision of the batch driver is its
+        # finalize() routine. Fold continuation imports provenance() and
+        # save(), whose definitions and dependencies are byte-identical.
+        driver="scripts/run_amplitude.py"
+        audited_unrelated_finalize={"prior":"f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+                                    "current":"179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506"}
+        if changed.get(driver)==audited_unrelated_finalize:
+            permitted.add(driver)
         if set(changed)-permitted or set(prior["script_sha256"])-set(prov["script_sha256"]):
             raise ValueError("resume material, geometry, quadrature or trial-space source differs")
         if any(float(r["alpha_deg"])!=a.alpha for r in prior["records"]):
