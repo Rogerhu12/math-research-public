@@ -8,12 +8,12 @@
       "summary_sha256": "2443b1cab48fe3524830ef8f5b97e1d474874fd620cdc52376f5078f67b6179d",
       "select": "whole"
     },
-    "cayley38": {
-      "id": 15602535889,
-      "bytes": 82698,
-      "sha256": "c6a776db0b753993af107e3673426b1849ab8e510b5b5954181094dc8224ed54",
-      "summary_sha256": "ff5a93bedf3e7d1fc5d03bbb7c369035dca440b12c1c6fea53f8a842c262bf5c",
-      "select": "last_two_highest"
+    "cayley62": {
+      "id": 15603934680,
+      "bytes": 371342,
+      "sha256": "b8e6931f7c0e9946a11ce4369ae06074fa0bae34c3d034afd4310e12e4ecf97e",
+      "summary_sha256": "0b933cbf3224dac8bf637363958b32feb3c5cf39836fb41bcca2335d1645f416",
+      "select": "all_highest_individual"
     }
   }
 }

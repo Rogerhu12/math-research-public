@@ -9,44 +9,42 @@
 
 已读根README blob7995ed481ede27c17bd5bc67b80604612403a328、题README 54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际pull（含NFF）比较双README，有变只读差异立刻遵守，至少每小时真实同步。无可挂接本地终端，GitHub小文本暂存后由公开Actions部分克隆、pull --rebase和推main，失败立即重拉再推，绝不force。每结论推一次，数学工作不因执行失效停止。09:09/11:04云状态重置均已恢复。
 
-根12/15要求完整证明直接results，未证缺口写明，不设审查冻结前置。科学计算只用公开Actions，如实计独占时间；git仅源/参数/run/hash、短结论与必要小状态，不放整日志/可重算包/Release。HANDOFF<10KB、open<30KB、md<100KB/topic<200MB。[当前日志](log-2026-12-02.md)。[接手全部前态](notes/2026-12-02-inherited-state-before-new-work.md)、[本轮前HANDOFF](notes/2026-12-02-state-before-global-skin-and-waist-window.md)及其归档链逐字保留，所有旧成功/失败/费用继续有效，不重做。
+根12/15要求完整证明直接results，缺口写open，不设审查冻结前置。科学计算只用公开Actions，如实计独占时间；git仅源/参数/run/hash、短结论与必要小状态，不放整日志/可重算包/Release。HANDOFF<10KB、open<30KB、md<100KB/topic<200MB。[当前日志](log-2026-12-02.md)。[接手前态](notes/2026-12-02-inherited-state-before-new-work.md)、[本轮前HANDOFF](notes/2026-12-02-state-before-common-material-and-constrained-skin.md)及归档链逐字保留，全部旧结论/费用/失败继续有效，不重做。
 
-## 不变的完成标准
+## 不变完成标准
 
-闭连通材料M，全时C²嵌入并C²连续。同一g/参数/[0,1]，全部三个相对Gram全域≤1e−6；真空间/频率/时间加密趋求解或机器容差。D=diam F0。真实标签扣完整O3+平移后δmat≥.3D，独立整像δE>0，全时reach≥.1D。数份<5MB可重建网格、明确严格存在缺口。达到后继续.5D与三个最大比例。旧H/δhold不可改名；有限样本、局部片、有限jet均不算完成。
+闭连通材料M，全时C²嵌入且C²连续。同g/参数/[0,1]，三个相对Gram全域≤1e−6；真空间/频率/时间加密趋求解或机器容差。D=diamF0。真实标签扣完整O3+平移后δmat≥.3D，独立整像δE>0，全时reach≥.1D。数份<5MB可重建网格及严格存在缺口。达到后继续.5D和三个最大比例。小负载、局部带、有限jet、端点/采样均不够。
 
-## 1. R935：严格八阶已完成，完整非线性和连续实际场仍继续
+## R935：完整八阶后接真正共同参考及全时间方程
 
-[八阶完整厚解析球](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-eight.md)已全核：最多两5帽和真52非零配对/二维度论消O5/O7，≤118有限非共振、解析化、全部八阶场、初厚与短时独像都证。仅metric=g+O(t9)，不是精确区间或宏幅。52纯整数622156305ns已计，不重复；无限帽到椭圆尖端及统一负载半径仍开。H120六jet/北半球T=O(t7)、H106有限Padé5/6非零等旧论证完整沿归档。
+[严格八阶](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-eight.md)全核：真52非零配对、二维度论消O5/O7、≤118有限非共振、解析化、八阶场/初厚/短时独像，仅metric=g+O(t9)。52有向整数622156305ns已计，不重复。全阶/统一负载仍开。
 
-released旧DCT同侧异号不当连续根，冻结g谱漂.003407/.002049；连续46876253179旧g第五偏−.00040256/+.00044735，细新宽.325604999628/.326559160875及全部旧费用/hash已保。新真实连续场46881291903/job143460738305执行35880328546ns，仅receipt无frozen行；summary3999/2443b1cab48fe3524830ef8f5b97e1d474874fd620cdc52376f5078f67b6179d，art15603550388。只读导出其error/已存参数，不重做35.88s；未来catch直接emit状态。不把工作流success当新O5。
+released DCT同侧异号不是连续根，旧g谱漂.003407/.002049；连续46876253179旧g第五±4e−4，源/费用完整沿归档。真连续两端场46881291903/job143460738305已35880328546ns，summary3999/2443b1cab48fe3524830ef8f5b97e1d474874fd620cdc52376f5078f67b6179d/art15603550388；无frozen行。只读46883671065/job143469054632遇重定向401、科学0，现curl修复读其错误和参数；不重做35.88s，不把workflow success当O5。
 
-整球完整K(w)=0的46878222501/job143449978704同原H106有理中点g，.012三Gram峰随20/28/38阶6.45e−7→1.29e−8→9.79e−11；.036为3.06e−6→5.57e−8→7.67e−9。38/.036 curl4.77e−8、赤道1.18e−9、材RMS.00714737；法球样本.2825只是上见证，未给宏幅、全时reach或精确族。独占17801105088ns，summary195978/ff5a93bedf3e7d1fc5d03bbb7c369035dca440b12c1c6fea53f8a842c262bf5c，art15602535889含完整系数。
+旧完整K 20/28/38固定.012改善6.45e−7→1.29e−8→9.79e−11，.036到7.67e−9。新46883669744/job143469050015接真38态到48/62：.036 Gram1.81595e−9/1.82505e−9，mode3/load⁵为−.521992133/−.521992151，数值兼容平台。62/.24 Gram.0155793、curl.0438906、材下读.144985、κ半径样本.0364133，宏幅/厚失败，非整个分支严格排除。新增220154047311ns，summary849157/0b933cbf3224dac8bf637363958b32feb3c5cf39836fb41bcca2335d1645f416，art15603934680含全系数。必要62各载态只读导出，不重扫。
 
-新大载荷源直接恢复38阶实态，固定g用48/62阶重读.036并推进.06/.10/.16/.24，细增.08/.13/.20。主作用投影、独立三Gram/赤道/主曲率、fullO3 minimax分报，不复.006/.012/.024。并行推进共同参考X与真实全时间N/D分子全部系数；仅有理闭合条件成立不当求得实际族。
+后继6fce7e3源联合九个共同X参数及三次时间四元数全部六个闭合系数，第一层设计后固定g加密22/30/40，物理初导固定.24。完整Jac/adj核对；参数分母非零、真全时Gram/材/厚另验。[Hodge全球误差定理](results/R935-a-global-Hodge-Gram-bound-on-the-unchanged-square-root-octic.md)全核，π/2 Green L1及原sqrt-octic误差，不混换g。真实62/.036全域证书源已交待审，短解不代宏题。
 
-## 2. R938：负K真帽、独立极钟及新腰端障碍
+## R938：新长帽及真正完整双端方程
 
-旧终螺旋盘/短环/整个正K四参源由[整圈Codazzi](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)严格排除，不能加次数追。新[有限负K参考](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)保初reach.235、D<2.304、双2jet/双矩；实际46878224031的3形/58旧/32新冻结三网Gram约1.18、fineκ8.054未合。真实(h,g,c)=[.15,.0400004563,−.4984867047]和全部场已存；新增16928706107ns，内16918836372重叠，summary a9368f8464bc80a76e2161ea10cc08482601989e643d1bed6ca6e575d2f5505f/art15599814281。
+旧指定螺旋极盘/短环/四参正K已由整圈Codazzi排除。旧3形/58旧/32新负K实际Gram~1.18、κ8.054，后态和16928706107ns保留。慢极钟46881291886只读原NPZ，stop.125、+1/phase2.7857091108003242，真半弦必要差−.0344701，非存在证；3249966342ns含内3247512487不重复。
 
-真锥σ1 J1.7125需降.6794，σ.125 J1.017435低于旧短环上界。边界Kcrit不能冻穿整层作排除。只读独立钟46881291886/job143460738678：腰t走完，极min(t,stop)；3真NPZ全相位/两角向/6组fullO3双向半弦没有给排除。fine stop.125最佳+1/phase2.7857091108003242，最大必要差−.0344701173，phase修正下−.0419186342，速度误差2.87e−13；负差非存在证。新增3249966342ns，内3247512487重叠，summary31028/3c609b8aa996e21f53770a43df02acfe42282612ff2e6cd4055d0f33fca26ccb，art15602412535。
+[双整圈N矩](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)精确匹配L/M、Gauss加完整SO3/XYZ才给同g。[弱腰窗](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)排旧三参直柱ring，独立极钟/相位；未排旧各向异性环。旧4721ed未启动科学0，280提案亦未跑，最终改明确105尾源。
 
-[两整圈Fourier矩](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)已经完整证：N为单标量，逐k两矩匹配L/M、k0兼容、k1负层和高k无奇；Gauss加同一全圈SO3/XYZ对齐才给实际同g/2jet接缝，不除L。
+[新长参考完整证明](results/R938-a-thick-longer-reference-passing-every-positive-waist-window.md)：h=.135、g=.04、平.002、q=A(21r⁵−35r⁶+15r⁷)，双矩精确，初reach.235/D<2.35，全部正腰必要窗通过；条件式宏材>.3056/独像>.1076，仍须全时厚同g帽。源bfd847a以实际slow .125为端场，256格纯有理D证书、N两个真矩、36全时控求Gauss/同一SO3/XYZ，冻结65/97/129及10时；独立XYZ径导/曲率、单侧接缝、s0未校准对照不能省。实际回执待得。
 
-新[弱正K腰窗口](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)严格排整个旧三参源的直柱ring替代：弱C²两势把平领传播成广义圆柱，腰端.04处真实.60窗给>.0722与<.0647矛盾，独立极钟/相位。没有扩大到旧各向异性环。旧4721ed标量BVP未启动，科学费0。新物理源将腰侧q′换280r⁴(1−r)³，保精确两矩，需先全径/多窗真筛；独立位置径向一二导和全三Gram必须测，不能仅用传播帧替真实位置。新源初厚及实际结果尚待，不预写成功。
+Poisson腰钟新证明/源已交待审：终腰不变，全时正κ，首导仅k2；新可调真初面寻找真正球极Robin，不预设旧helical极。仅首模不能代非线性全族，后续从真实失败接自由极区/全Gauss。
 
-## 3. 常挠率闭载体：真实材料窗与完整skin几何
+## 真带闭载体：完整皮面实际失败接可行内中心
 
-原84核心、旧whole73与Hodge76失败、旧标量12起始全部保存，不重扫。新minimax46878223207材料4/7/1/6下读.65838505/.77304996/.65218464/.76098415；负向证书D窗4[1.84669655,2.19461684]，6[2.41214353,2.53661382]。上界只是当前带/证书，非未知整面δmat必要上界。rank0/5另纯几何排所测方向。新增31122811209ns（内31121942628重叠），实际权/控制已在小态。
+旧84核、73/76控、标量12起始及解锁36控均不重跑。unlocked46881292468真细网Gram1.36–1.38/Gauss约6/整缝未闭，151862007467ns及两36控保留。真minimax46878223207的4/7/1/6下读.658385/.773050/.652185/.760984；D窗4[1.84670,2.19462]，6[2.41214,2.53661]是现有证书交几何窗，不冒未知整面幅上界。
 
-[全频任意斜周期提升](results/R938-an-exact-arbitrary-skew-parity-lifting-for-the-helical-Codazzi-seam.md)严格解除有限势锁扭，但新实际46881292468/job143460741732仍失败：恢复(.43,+)真29控，3固定扭后释放36控；192×128固定.035的Gauss6.02616/peak26.0854、pos.684593/frame1.00821、Gram1.37811/κ12.0387，释放.0394183亦Gram1.36371/κ12.5138。II缝.114789/.118155、远缝奇尾.057/.059。不再同36控盲迭。新增151862007467ns（内151861077440重叠），summary24862/65a3e773271c06a2f096bb65c34f6e606488a341639b4b802323c8a118c41ce8，art15601988455；两36控已存。
+[完整skin定理](results/R938-a-closed-Whitney-skin-through-an-oriented-ribbon-with-global-diameter-and-reach.md)全核，C=p−rn、D=diamC+2r、混合胞全活动Var及半收缩全reach等式、拓扑、连续带严格余量下C²相对光滑化。有限点不当连续带。
 
-[完整Whitney skin证明](results/R938-a-closed-Whitney-skin-through-an-oriented-ribbon-with-global-diameter-and-reach.md)已全核及核原文。C为整带p−rn，紧闭实体D=diamC+2r，凸prox全局reach；有限混合胞从同一Delaunay的alpha/Cech得全活动方差，半收缩给真正全reach等式、其余参数下界。Betti/阈值gap检拓扑；连续带精确插值后可保真子领C²光滑化。有限点不替连续开带。公开源固定gudhi3.11.0，6→4、粗8r/6收缩，实际2r到72×5、120×7，解析分离球/两球颈控制；真实结果待回，费用未预写。
+真46883671089/job143469055132外2747124505ns，内2746421176/2743636354包含。summary66631/627f0f6028555eabff3ad2ea81098b5640bf7488e62198997a0b88896e17c5ec，art15604363079。rank4 r.27375503111160604/t.5/120×7：D2.17465260190、reach公式.18168897333/比.0835485、当前材下读比.3027541、有限jets全插、Betti[1,1,0,0]，仍薄；rank6细比.08954/材.27476亦不合。浮点值未有向认证，不冒连续带。
 
-若薄颈可在convC内添满足全部带jet不等式的内心，不增D，重查全reach/拓扑；连续带尾界与真正全g材料流仍缺。全Hodge流判据及四标记定理均保，后者需先有宏厚闭载体才能授δE>0。
+[可行中心/法速度定理](results/R938-admissible-interior-skin-centers-and-the-full-surface-normal-velocity.md)全核。新d6daf24源直接用rank4已存最差边[37,785]、Var.08386187，目标约.0553；convC内添全D2轨道，保全部原有限jets和D，每候选重核全胞/拓扑。全5阶段×3提议不复旧r扫描。加权连续抬升证明/源已交下一审。真连续带误差/相对光滑化/一个共同g宏流仍缺；四标记δE只在载体和全流存在后可用。
 
-## 其余未闭任务与执行
+## 执行与后继
 
-[最新实际返回](notes/2026-12-02-actual-unlocked-seam-and-slow-pole-phase.md)、[必要续态](computations/unlocked-and-slow-pole-actual-states-20261202.json)。所有旧费用/run/hash在[前全文](notes/2026-12-02-state-before-global-skin-and-waist-window.md)与其归档链。R520可任意接近.5厚比的精确小flex仍无.3D；H118/H116/H101/Cubic/R940及全部旧R938继续[open](open.md)的原量词。
-
-原生publisher同一时刻仅一个pending，最新46881199596真NFF后rebase成功，已实际更新双README读取与私QUEUE。新实际返回后立即记失败/费用并接后态，源catch需直接报错误。子问题完成接下一项，只有真正达到全部完成标准才收尾。
+[最新真实返回及全部hash](notes/2026-12-02-actual-larger-cayley-and-complete-skin.md)、[必要后态](computations/larger-cayley-and-skin-actual-states-20261202.json)。上一完整记录见本页归档，R520/H118/H116/H101/Cubic/R940及全部旧R938依[open](open.md)继续，归档不关闭。原生publisher一次仅一个pending；最新46883061226真实NFF后rebase成功。新增结果立即推，费用层次如实登记。子问题完继续下一项，只在真正达全部题标后收尾。

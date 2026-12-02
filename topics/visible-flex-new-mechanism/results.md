@@ -72,3 +72,9 @@
 - **2026-12-02 / R938（已证明）**：[两端整圈II精确Fourier矩与Gauss重建](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)，以及[弱正K腰窗口反证](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)。后者排旧三参直柱ring类，前者条件式仍有效，后继需改曲率源。
 
 - **2026-12-02 / 实际返回（未完成）**：[解锁真斜周期、慢极钟与两端极场记录](notes/2026-12-02-actual-unlocked-seam-and-slow-pole-phase.md)。斜周期36控Gauss/全缝仍不合，半弦必要筛未排除，极场未产生物理frozen行而续读实档错误，所有真费用和小态已留。
+
+- **2026-12-02 / R935（已证明）**：[原sqrt-octic上全球Hodge重建及Gram上界](results/R935-a-global-Hodge-Gram-bound-on-the-unchanged-square-root-octic.md)。Green梯度L1常数π/2、真完整时间分子、球面Bernstein网及精确多项式包络共同控制原g，不把小误差冒精确存在。
+
+- **2026-12-02 / R938（已证明）**：[全正腰窗通过的厚长参考](results/R938-a-thick-longer-reference-passing-every-positive-waist-window.md)。初reach≥.235、D<2.35，真实beta(5,3)尾避开整类已证腰窗必要障碍；全Gauss/全时帽仍开。[可行内中心与完整皮面法速度](results/R938-admissible-interior-skin-centers-and-the-full-surface-normal-velocity.md)给保原带jets/全D的添心域、实体表示与真实法速度，仍须厚度拓扑及同g流。
+
+- **2026-12-02 / 实际完整几何与全方程（未通过）**：[62阶较大载荷及全Whitney skin](notes/2026-12-02-actual-larger-cayley-and-complete-skin.md)。固定g小载误差平台、宏载薄且失配；rank4完整细皮面reach/D=.08355，接已存最差胞而不重扫。独占/内部重叠费用、全部hash和必要状态均保。

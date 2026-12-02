@@ -31,20 +31,15 @@ jobs:
         run: |
           set -eu
           python - <<'PY'
-          import hashlib,io,json,os,time,urllib.request,zipfile
+          import hashlib,io,json,os,subprocess,zipfile
           from pathlib import Path
           cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
           for key,rec in cfg['artifacts'].items():
               url=os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(rec['id'])+'/zip'
-              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-              for attempt in range(7):
-                  try:
-                      with urllib.request.urlopen(req,timeout=40) as response:
-                          raw=response.read()
-                      break
-                  except Exception:
-                      if attempt==6:raise
-                      time.sleep(min(30,2**attempt))
+              subprocess.run(['curl','-fLsS','--retry','6','--retry-all-errors',
+                  '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],
+                  '-o','received.zip',url],check=True)
+              raw=Path('received.zip').read_bytes()
               assert len(raw)==rec['bytes'] and hashlib.sha256(raw).hexdigest()==rec['sha256']
               with zipfile.ZipFile(io.BytesIO(raw)) as archive:
                   content=archive.read('summary.json')
@@ -55,6 +50,12 @@ jobs:
                   value=dict(identity=doc['identity'],metric=doc['metric'],group=doc['group'],degree=level['degree'],
                      loads=[dict(load=x['load'],coefficients=x['coefficients'],independent_cayley=x['independent_cayley'])
                             for x in level['loads'][-2:]])
+              elif rec['select']=='all_highest_individual':
+                  level=max(doc['levels'],key=lambda x:x['degree'])
+                  print('RECOVERED_ACTUAL_IDENTITY '+json.dumps(dict(key=key,source=rec,identity=doc['identity'],metric=doc['metric'],group=doc['group'],degree=level['degree']),separators=(',',':')),flush=True)
+                  for item in level['loads']:
+                      print('RECOVERED_ACTUAL_LOAD '+json.dumps(dict(key=key,degree=level['degree'],load=item['load'],coefficients=item['coefficients']),separators=(',',':')),flush=True)
+                  continue
               elif rec['select']=='whole':
                   value=doc
               else:raise ValueError('unknown selector')
