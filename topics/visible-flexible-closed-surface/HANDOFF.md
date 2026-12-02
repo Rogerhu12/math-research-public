@@ -1,10 +1,10 @@
 # 交接：两条新固定完整度量继续实际求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`7a0f0de0a7f349e16f67b78983fa2d715468437e`，2026-12-02T11:38:22.564903+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`ea972f4007f605e8d8bfbad312c444f11f0670be`，2026-12-02T11:38:38.752645+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。旧状态和每个明确数值/范围完整保存在[本次压缩前快照](notes/2026-12-02-2f975-handoff-before-new-rim-adoption.md)、其中的两次继承快照、各结果与open；不重报已有结论。
 
-<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。8f19自身两整活动肩全147456闭盒在r=.370通过；12960实际五时六槽分量核对零容差包含。外壁独立有向|κ|×自身初弦>10.011500855严格排其整场reach/D≥.1，已停止其整管搜索，肩证保留。
+<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。a291真全初始曲面D≤3.667381331350452，46080有向节点/双线性余项及6→12→24方向覆盖清零，静域/混合弦全含。自身位移转移给e6e2 D<3.670203636932、3a D<3.671718762218，科学半径可取.36703/.36718；各自全管另付。
 
 ## 并行接续 fdae9923
 
@@ -19,13 +19,13 @@
 
 [R477](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)已正式采用：两三扇可展变形Φ把旧平rim变成非平面；静止内壁/四标记改取实际诱导g，活动图取旧53d，成为固定新完整g `89388d37bd663644a222282a698f848093db547cdf58abd48bba89fe4a33f178`。实际种子e6e2与六步f545全部闭C²/全时嵌入、自己的D/5%材料/δE已付；十网629→440ppm，自己的管和全Gram未付。完整源和参数见[三扇/六步](notes/2026-12-02-2f975-fixed-three-developable-rims-and-time-controls.md)。这不是53d加密。
 
-后继已真实放开C3双角相并增到五时间列(1,cos3h,sin3h,cos6h,sin6h)，各自全时两整圈和整体嵌入/材料的稿正逐一审推。14→16网揭新峰，不把旧小峰当全界。b878另有真实离网K×自身初弦>10的有向排除正审；16650径角时标量新场3a5348实际恢复离网曲率并降联合Gram，自己的全域/管继续。每个新场不借祖先管。
+C3双角相和五时间列的真细化已逐项采用，见[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。b878/8f19均被自身真有理点严格排10%reach。16650径角时新场3a5348自己的嵌入/材料/δE、两整时圈和旧点修复已付；真新Gram峰409.906221ppm、K峰2.708581441仍保留。新严格D<3.671718762218可取r=.36718，e6e2可取r=.36703，各自完整管与全Gram继续。
 
 几何线e6e2自己的静内壁/四标记及两准确肩已付；外域真两角全时认证持续。五时8f19自己的整活动肩已付，但外壁真有理点的自身K×初弦>10.0115严格排10%reach；停止该场整管，保留局部证。所有部分证/零未决范围会分别记录，不能拼成另一场的整管。
 
 ## 2. 自由发现后冻结的非镜像g
 
-b708系数 `b708efd7661925878f0e3076fa8c3e4c7656057493e80a72a4c139095fc567c0` 的[真加密七网三步](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)、[全D<3.689847121](notes/2026-12-02-2f975-structure-b708-whole-diameter.md)、[全时嵌入/δE](notes/2026-12-02-2f975-structure-b708-embedded-distinct-images.md)和[两整flat肩可选旋转输入](notes/2026-12-02-2f975-structure-b708-full-flat-shoulders.md)均已付。旧均值随场变，15.48ppm不是固定问题收敛。离网K约2.7249883仍保留。更紧直径成对全覆盖正在做，未产证前不拿样本D放宽K。
+b708系数 `b708efd7661925878f0e3076fa8c3e4c7656057493e80a72a4c139095fc567c0` 的[真加密七网三步](notes/2026-12-02-2f975-structure-nested-seven-grid-steps.md)、[全D<3.689847121](notes/2026-12-02-2f975-structure-b708-whole-diameter.md)、[全时嵌入/δE](notes/2026-12-02-2f975-structure-b708-embedded-distinct-images.md)和[两整flat肩可选旋转输入](notes/2026-12-02-2f975-structure-b708-full-flat-shoulders.md)均已付。旧均值随场变，15.48ppm不是固定问题收敛。离网K约2.7249883仍保留。该b708自身更紧直径任务遇137未产证；a291/C3族的新D不能挪作b708的D。
 
 [纯Rayleigh及联合Gauss链](notes/2026-12-02-2f975-structure-signed-rayleigh-and-gauss-joint.md)显示仅压Gram会恶化曲率兼容；九网焦点/两肩真实修复、固定相位新输入等稿正审推。固定相位φ幅1/100rad、带(21/25,97/100)一次选定，完整EGF+四静标新g `bfdb9cd720cca0923828a0deb21f73390e3da22cf54074e0458391ab5ba7d906`，种子规范6de672。绝不丢F或随候选重算g。已接受三固定步33104；另全域材料微分同胚保持整个图像，把采样Gram约17406→4130ppm。新g全带负K与实际正K地点分别有向证明；全曲率债未消，继续真实法向/全带共解。两新非圆CK肩是另一局部输入，不包装作固定g全解。
 
