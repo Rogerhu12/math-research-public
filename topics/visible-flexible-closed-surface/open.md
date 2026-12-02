@@ -8,7 +8,7 @@
 
 **R476 对称限制：** [镜像环带引理](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)排有固定边到边经弧的负K环带内本质闭渐近线。固定与自由两线已加入真实C3双相通道及有限非镜像种子；不声称这对全部柔性机制必要，也不删混合Gram项。
 
-**fdae共振闭输入：** [R9004](results/R9004-thick-resonant-closed-torus-reference.md)已给静态D<1.251/reach≥.127，完整二端非圆自由Jacobi m3射击数值匹配。m6非零模已数值相容，真q=.00045闭字段材料比>.0519，Gram .01613/新配准均值 .01169且δE=0；自己的管待。[R9006](results/R9006-turning-ring-second-variation-obstruction.md)排以m3作固定g路径初速度，不能调q(t)规避图像门。
+**fdae共振闭输入：** [R9004](results/R9004-thick-resonant-closed-torus-reference.md)已给静态D<1.251/reach≥.127，完整二端非圆自由Jacobi m3射击数值匹配。m6非零模已数值相容，真q=.00045闭字段材料比>.0519，Gram .01613/新配准均值 .01169且δE=0；[R9008](results/R9008-finite-resonant-torus-own-normal-tube.md)已付该有限场自己的.1265全管及D<1.262；原δE=0正改近圆内腰真圆弧标记。[R9006](results/R9006-turning-ring-second-variation-obstruction.md)排以m3作固定g路径初速度，不能调q(t)规避图像门。
 
 **R475 新输入分界：** [实际53d固定旋转肩的C²精确延拓已排](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)。两全负K strip的W首正末负，既有唯一性迫曲率爆发；保肩的旧有限误差/几何有效，却不能作为最终C²精确收敛类。固定线正在释放真实rim/cap数据并定义新的完整g；自由b708不具该准确肩，不能外推此排除。
 

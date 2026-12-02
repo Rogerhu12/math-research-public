@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9008：有限三/六阶闭环面自己的10%完整法管](results/R9008-finite-resonant-torus-own-normal-tube.md)（已证明）：实际bf907、q=9/20000全有向两端叶/外向及度数证明reach≥.1265、D<1.262、材料比>.05475；无祖管借用。其未标记δE=0，整Gram仍远高1ppm。
+
 - [R9007：实际释放整肩并保四整圈正确分支](results/R9007-released-shoulders-and-four-definite-circles.md)（已证明的有限场几何）：真实1683两原肩的每条内部纬圈全时非平面、四圈II严格定号；自身闭C²嵌入、D<3.69455530、材料比>.05013324、δE>0。十网1604ppm仅数值；新管及固定g收敛另待。
 
 - [R476：镜像负曲率环带无本质闭渐近线](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)（已证明）：连续Lorentz二次型、反向保型镜像且固定经弧连接两边界时，定向null线的同号交点与环带零交积矛盾。只排此曲线机制，非全局刚性；全文独审订正应用范围。
