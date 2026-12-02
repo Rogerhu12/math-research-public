@@ -35,6 +35,8 @@ def main():
     parser.add_argument("--phase", choices=("all", "annulus", "core"), default="all")
     parser.add_argument("--curvature-sub", type=int, default=3)
     parser.add_argument("--quarter", type=int, default=1024)
+    parser.add_argument("--pole-height", type=Q,
+                        help="Place the polar origin this exact height above a chosen Cartesian origin and enclose its own rim")
     a = parser.parse_args()
     out = a.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -148,6 +150,26 @@ def main():
                 absolute_height_change_from_first_shared_knot_to_rim_upper=upper(height),
                 frame=deep["frame_gauge"], field_scope="One finite reconstructed C2 polar disk with its own exact metric target and frame; the physical outer shoulder seam is open.")
     write(out/"cap.json",result)
+    if a.pole_height is not None:
+        from cap_meridian_budget import calculate
+        from geodesic_cap_budget import budget
+        t=a.pole_height
+        assert t>=Z, "The specified Cartesian origin must lie below the full cap"
+        H=t+Z
+        sup=t*ns-support_loss
+        assert sup>=0, "R184 requires a nonnegative rim support lower bound in this placement"
+        # |P x n| <= |P_xy| + |P_z| |n_xy|. All five quantities are for this very cap.
+        rim=dict(cap=digest(out/"cap.json"),pole_height=str(t),horizontal_radius_upper=upper(rho),
+                 absolute_z_upper=upper(H),vertical_tangent_upper=upper(tilt),
+                 support_lower=nextafter(float(sup),-inf),tangential_position_upper=upper(rho+H*tilt))
+        write(out/"placed-rim.json",rim)
+        meridian=calculate(field,geometry,cert,str(eps))
+        write(out/"placed-meridian.json",meridian)
+        geodesic=budget(rim,meridian["induced_length_upper_if_metric_bound"],upper(K))
+        write(out/"placed-cap.json",dict(cap=digest(out/"cap.json"),rim=digest(out/"placed-rim.json"),
+              meridian=digest(out/"placed-meridian.json"),pole_height=str(t),
+              direct_radius_upper=upper(sqrt_upper(rho*rho+H*H)),direct_support_lower=nextafter(float(sup),-inf),
+              geodesic=geodesic,scope="Placement of this finite polar cap at the chosen Cartesian origin."))
     print("NEW_COMPLETE_AFFINE_CAP",result,flush=True)
 
 
