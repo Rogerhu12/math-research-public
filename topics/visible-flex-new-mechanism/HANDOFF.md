@@ -4,8 +4,8 @@
 
 ## 授权、规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 08:20:45 UTC / 9c382dffca116d168186161ac0d0491592aaedd0**。
-私库最近实际终端 pull 为 **2026-12-02 08:20:44 UTC / c867ed25bdb0b465bb1417c823625af4f84204d2**；QUEUE保持本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 08:17:22 UTC / 5fad4c6dcecee0ca51a9abfa8cb6081668a0bded**。
+私库最近实际终端 pull 为 **2026-12-02 08:17:20 UTC / 759ba4e6d27d849ec4b96bc6374822fe0cfc2544**；QUEUE保持本会话进行中。
 
 已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。初次实跑 46835208379 已推 0e166b3336c108c39e0fec7c651b9270903e37d6。每条结论推一次；数学工作不因执行故障中止。
 
@@ -18,7 +18,7 @@
 ## 2026-12-02 已证与正在实际推进
 
 - [R938 完整极距障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)：旧释放凸深帽的任何保 belt 配准（含两帽交换）双 Lipschitz 失真 >27/25，任共同 g 两端 operator 误差 >52/677。原 area/inradius/两幅/厚结论保留；必须改变实际帽型或初 g。[全时双标量定理](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)已证明：唯一正光滑 L(s),t(s) 同时保 dA 与真实顶点内径；仍受完整极距障碍，继续真实非凸帽。
-- [R935 实际 sigma 修复](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)：四次势在 P0=diag(sigma,sigma,1) 与 D=diag(1,-1,0) 上分别重算，物理根须 q²<sigma²；全部二阶/三阶/曲率随真实 P 更新。H119 原 46763930007 三组只在 sigma=1 错误断言退出，无已接受谱候选。新 workflow visible-r935-four-mode-actual-mean-20261202.yml 接原官方 static，不重算旧量；运行返回尚待读取。
+- [R935 实际 sigma 修复](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)：四次势在 P0=diag(sigma,sigma,1) 与 D=diag(1,-1,0) 上分别重算，物理根须 q²<sigma²；全部二阶/三阶/曲率随真实 P 更新。H119 原 46763930007 三组只在 sigma=1 错误断言退出，无已接受谱候选。[实际返回](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)：run46837619263，sigma=21/25；三四谱组合通过各层谱拟合，但互易缺陷 .003–.013 未合格。新谱径向 workflow 从三实际系数接续，保费用，不重试六个旧失败。H120 的1+|q|曲率因子确是实际 sigma+|q| 的安全上界。
 - H120：已登记的 [厚闭六阶 jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 不是精确时间段。继续由真北帽 Darboux Dirichlet 问题与非线性纬圈传播建立精确 g，赤道完整闭合仍需解。不能把 O(t⁷) 当全闭等距。
 - H101 run46770703324：graph 八叶均未覆盖，不能从两端第五 work 异号推出中间零点。新 even 10..28 与 odd15/17/19/21/23 共15普通逆实返 proved=True，原各自官方包保留。H120 run46770714322 六有限环谱残差仍约 .63–.70，没有同侧第五 work 括区；不重新运行同样失败输入。
 - Cubic run46771388285/job143085511175 已自然返回：官15553381800/23703B/SHA25618e1616ddeb32d32efe65687ecf358ae0cf8242cb49741ed1bf7e3dcd8563d04，新315556119034ns。真1/54，新 qe9d96f57…，η1.017497843、κ工作1.765903900/球1.806102733；两端原严格幅扣新扰动仍保，全 g/全厚仍未成。接这个真实后态，不重跑原1步。

@@ -4,4 +4,6 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（实际浮点返回，兼容仍未证）**：[三条四谱状态及其互易误差](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)。真实 sigma=21/25；谱根精确到离散容差，四次互易仍欠。新谱半线方法从三条真实后态继续。
+
 - **2026-12-02 / R938（已证明）**：[全时等面积与真实顶点内径](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)。证明真实内径等于短轴截线加环长，严格导数不等式给出唯一正光滑 L(s),t(s)；原两幅/reach保留，完整 g 仍未匹配。
