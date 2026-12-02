@@ -4,11 +4,11 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **8081f63e262712f4364dfcbafa6082cffbc8d098**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
 根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/0e42aec83a53e8725ff58334886a4294aff73c18/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b、8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938。
+本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b、8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938、8081f63e262712f4364dfcbafa6082cffbc8d098。
 
 ## 1. 原固定g径向精化
 
