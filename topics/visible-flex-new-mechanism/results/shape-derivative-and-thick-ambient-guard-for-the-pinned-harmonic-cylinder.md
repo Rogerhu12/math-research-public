@@ -33,7 +33,7 @@ To verify the last sign, for \(S=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatr
 
 ## Physical finite-element formula
 
-On each oriented nondegenerate affine face with edges \(E=(x_1-x_0,x_2-x_0)\) as columns, let \(g_f=E^TE,\ a_f=|E_1\times E_2|/2\). Set \(D=((-1,-1),(1,0),(0,1))^T\) in the sense that its three rows are the three displayed pairs. The local stiffness is \(a_f Dg_f^{-1}D^T\). For a fixed ambient displacement column \(U\),
+On each oriented nondegenerate affine face with edges \(E=(x_1-x_0,x_2-x_0)\) as columns, let \(g_f=E^TE,\ a_f=|E_1\times E_2|/2\). Let \(D\) be the \(3\times2\) matrix whose rows are \((-1,-1),(1,0),(0,1)\). The local stiffness is \(a_f Dg_f^{-1}D^T\). For a fixed ambient displacement column \(U\),
 \[
  k_f=E^T\dot E+\dot E^TE,\quad
  \dot K_f=a_fD\{\tfrac12\operatorname{tr}(g_f^{-1}k_f)g_f^{-1}-g_f^{-1}k_fg_f^{-1}\}D^T.
@@ -66,7 +66,13 @@ Writing \(t=|x-x_j|^2/r_j^2\), the gradient norm is \(8\sqrt t(1-t)^3/r_j\). Its
 
 ## Keeping the reference diameter for every intermediate time
 
-Write \(K_o\) for the old compact half-shrink skin solid. Reducing some site weights at fixed centers can only increase the power-envelope defining function, so the new solid \(K\) satisfies \(K\subset K_o\). If the old original generators have centers \(c_i\) and squared weights \(\ge q_0^2>0\), choosing a singleton in the envelope shows \(B(c_i,q_0)\subset K_o\). Hence
+Write \(K_o\) for the old compact half-shrink skin solid. For probabilities \(\lambda_i\) and \(\bar c=\sum\lambda_i c_i\), its defining function is
+\[
+ S(x)=\min_{\lambda\in\Delta}\left\{|x-\bar c|^2+
+    \tfrac12\sum_i\lambda_i|c_i-\bar c|^2-\sum_i\lambda_i q_i^2\right\},
+ \qquad K_o=\{S\le0\}.
+\]
+The weights used as regular-triangulation powers are \(2q_i^2\). Reducing some \(q_i^2\) with fixed centers increases every objective and gives the new solid \(K\subset K_o\). The singleton \(\lambda=e_i\) yields exactly \(|x-c_i|^2-q_i^2\). Thus if the old original squared weights are \(\ge q_0^2>0\), every \(\overline B(c_i,q_0)\subset K_o\). Hence
 \[
       \operatorname{conv}\{c_i\}+\overline B(0,q_0)\subset\operatorname{conv}K_o .
 \]
@@ -74,6 +80,6 @@ For each field choose an explicit \(y_j\in\operatorname{conv}\{c_i\}\). Suppose
 \[
        \max_j \bigl\{|x_j-y_j|+r_j\bigr\}+\sum_i |z_i|< q_0 .
 \]
-For a moved point of \(K\), choose any contributing support \(j\). Its entire displacement segment has distance \(<q_0\) from \(y_j\); every unchanged point lies in \(K_o\). Thus \(\Phi_t(K)\subset\operatorname{conv}K_o\) and all diameters are bounded by the old one. A full-dimensional compact solid and its boundary have the same diameter, since a pair achieving positive diameter must lie on the boundary. Taking a convex hull preserves diameter. The numerical implementation constructs \(y_j\) from the original-center centroid and three original sites using stored nonnegative barycentric coefficients. Support locations that could touch the marked core are excluded by an independent distance guard.
+For a moved point of \(K\), choose any contributing support \(j\). Its entire displacement segment has distance \(<q_0\) from \(y_j\); every unchanged point lies in \(K_o\). Thus \(\Phi_t(K)\subset\operatorname{conv}K_o\) and all diameters are bounded by the old one. A full-dimensional compact solid and its boundary have the same diameter, since a pair achieving positive diameter must lie on the boundary. Taking a convex hull preserves diameter. The numerical implementation constructs \(y_j\) from the original-center centroid and three original sites using stored nonnegative barycentric coefficients. The implementation measures the distance from every field center to the sampled genuine core and to the actual polygonal rim separately. For the latter it subtracts half the maximum rim edge length from the distance to the nearest rim vertex. Subtracting the support radius leaves an additional .005 neighborhood of the whole physical rim fixed. These two curves can differ.
 
 In the present data the old exact frozen finite diameter upper endpoint is \(2.194512477457525\). The new reference after the legal continuous-label weight caps is a different finite skin. Its reach in the proposed calculation is recomputed in floating point. Applying a rigorous numerical reach conclusion to the modified reference needs an oriented bound for that reference and for the support inequalities. A finite mesh cut can differ from the true ribbon, so the certified true-ribbon registration does not automatically transfer through these finite shape updates.
