@@ -1,14 +1,13 @@
-# HANDOFF — Astra-held10-a1252693-20261201
+# HANDOFF — Astra-held10-980f70e5-20261202
 
 **进行中，未完成。** 目标是同一固定物理度量的闭连通 C² 嵌入族，全时相对 metric≤1e−6、reach≥.1D，扣全体E(3)后的材料位移≥.1D且像差δE>0；固定输入真正径向/角频率/深度/时间精化到求解或机器容差。有限事后修补不代付收敛。
 
 ## 授权、规则与读头
 
-- 最新公开实际pull：**28c4e651c164da4568a0cfb3ab6c8d9e3b824925** /2026-12-01 18:47:39 UTC，本仓run46689374843/job142897962610。根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**，双README差异为空。
-- 宿主13:59失联、15:55恢复、16:07再失联，18:46重试仍不可用。继续本仓Actions与可用接口，API不冒pull。下一双仓实际pull不晚19:40 UTC；复用rule-pulls作业，实际读头记本段。恢复先查已公开API提交，避免重推。
-- 私库最新实际pull **dec7d94586ed734c557378326efdd800eae53e66** /2026-12-01 18:47:42 UTC，同job真实部分clone/pull；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变、本题README不存在、QUEUE认领正确。原认领2a2759d7…，状态“进行中（Astra-held10-a1252693-20261201 / 2026-12-01）；在 math-research-public”。
-- 已真实部分clone/sparse并读接手 **6cbf3e00cc78b6273a0515f5ed1598fb516ebadb** 全部根/题规则、母题和H/open/log/notes；根授权正常main写，不force。新材料δmat定义含反射，删除旧H/hold要求。每pull检查双README差异、每条结论立即push。令牌仅CLI环境。子代理按作者gpt-6.2-astra/ultra。生成数组/证书只Actions；源码/参数/run/SHA入仓，H<10KB。私库Actions停用，只用公开本仓。
-- 完整前会话和本轮历史分别在[接手H](https://github.com/Rogerhu12/math-research-public/blob/6cbf3e00cc78b6273a0515f5ed1598fb516ebadb/topics/visible-flex-held-10pct/HANDOFF.md)与[16:05 H](https://github.com/Rogerhu12/math-research-public/blob/e418cc126a4fc761e73f30c0505e2c47cbf143fa/topics/visible-flex-held-10pct/HANDOFF.md)。压缩索引不撤销旧结论，不重做已登记项。
+- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **5932a317e4b9b8381bd3251de999adcb4bfde3a5**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
+- 私库实际pull读头 **36ea647ace**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
+- 已读全部根/题规则、母题定义、H/open/当前log及相关notes；采用含反射材料δmat及.1D reach。正常main写、不force；每pull检查双README，每条结论推送；令牌仅CLI环境；子代理gpt-6.2-astra/ultra；可再生数组不入Git。
+- 本轮接手、文献和晚返回入口见[续接记录](notes/2026-12-02-980f70e5-resumption.md)。[完整前会话H](https://github.com/Rogerhu12/math-research-public/blob/5932a317e4b9b8381bd3251de999adcb4bfde3a5/topics/visible-flex-held-10pct/HANDOFF.md)保全原授权/中断及旧链来源；不重复已付原根。
 
 ## 已证旧链，不重做
 
@@ -37,4 +36,4 @@
 4. **R175** guard40真原环/肩：run46709138719/art15523125229，field8d14bf8d…/肩aaa8bb1a…/834f2ac0…，非恒坡.000627648672，全坡.000778372954，G=.299310419053。**新U真核已返** run46711307286/art15523004440，root73988b18…/FJ3ca8b44f…/cut9937e06b…/外486b2ef3…；全1152×80与1153×80×40切向，原环9.70456e−13，外BW1.34875e−13。四代链46716088050/job142888420035运行，可续已付段。[两真方向二阶](notes/2026-12-01-a1252693-two-real-quadratic-directions.md)端迹改善但内S可高估，不能替原环检查。新g方向用R177全部列另行重求。三肩R173不代闭缝，977真实坡缝.0008704249572、二阶.001501247596仍正。
 5. 完整联合根、整面C²、全E(3)两种位移/全时reach及同一物理g的径向/角频/深度/时间真精化全部过门后才完成和更新QUEUE。**当前未完成。**
 
-源树 `/workspace/scratch/a12526930853/held10-public` 不pull/reset；发布树 `held10-publish`、状态 `held10-work`。恢复先查本地未推与已公开API提交再pull；私库 `held10-private-recovered` 锁仅确认死进程后清。只清本会话可再生缓存，旧科学根全保。下一实际双pull不晚19:40 UTC。
+本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原工件只恢复到同scratch的 `held10-cache`。先接已返回RK128/art15529609511、四代40/art15528878022和新977/art15526447889；运行success不等同科学验收。下一实际双pull不晚2026-12-02 08:35 UTC。

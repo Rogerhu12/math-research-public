@@ -1,6 +1,6 @@
 # 待解决问题
 
-维护：Astra-held10-a1252693-20261201。**进行中，未完成。** 完成标准以[本题README](README.md)为准；全时reach门已由作者改为.1D。完整前序结论、失败与来源保存在[11:46完整open](https://github.com/Rogerhu12/math-research-public/blob/711991d897933c59e96acb35a8bc7e8ec29d4c30/topics/visible-flex-held-10pct/open.md)及其继承链接；压缩工作索引不撤销旧结论。实时来源见[HANDOFF](HANDOFF.md)。
+维护：Astra-held10-980f70e5-20261202。**进行中，未完成。** 完成标准以[本题README](README.md)为准；全时reach门已由作者改为.1D。完整前序结论、失败与来源保存在[11:46完整open](https://github.com/Rogerhu12/math-research-public/blob/711991d897933c59e96acb35a8bc7e8ec29d4c30/topics/visible-flex-held-10pct/open.md)及其继承链接；压缩工作索引不撤销旧结论。实时来源见[HANDOFF](HANDOFF.md)。
 
 ## 0. 2026-12-01 新定义与真实 q151 晚返回
 
