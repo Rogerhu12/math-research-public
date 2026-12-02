@@ -3,15 +3,16 @@
   "source_commit": "8d48aaee0d4291748ee6c0671d20a0b9e08660ff",
   "label": "serial-H150-h080-P-F24-L24x32-46962860347",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:10:12.025121+00:00",
+  "at_utc": "2026-12-02T23:14:37.156897+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_checkpoint.json": "6d55754e09af2623ca1a22be9e6e60a3ddd465d895a5c4d7b8dacb38a5f53c29",
-    "H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_forward.json": "0565deeb2ce815fda1ac68b4a4b8d4ce0263872f55d5595c4394ae88f3134b44",
-    "progress.json": "ad4c64f38c261a5ac2d1ddea1d5ea2366b2f94d22e0bbea034e990f2af31b416",
-    "serial_native_accepted_small.json": "47ab232055912c03e297cbe0ae4b4e95f3c5e8a9323e38d9ffda50969207c1d2",
-    "states/H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_0000_forward_a0.0000000000.npy": "cb6be8aebfcba3132a7023c47de64de46b54e0f5e255be909552cc6dd7f6954e"
+    "H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_checkpoint.json": "409a8fa87f6d838ab1f8aa8731c3c9348e475ea61f0d36cac64d251f4a64f30f",
+    "H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_forward.json": "5037f641c97a4cc14de73624d3082a1712f9da654611f53ae0130cfc091a33fc",
+    "progress.json": "75ae65254481d970df283083fd13ac720f2621c508d00c7e64d361a8ce5e862c",
+    "serial_native_accepted_small.json": "d1b264425c9ab839fb0e0cdbd8e2d9f6e31a9c42494c71ae4bea4a46cb8b9721",
+    "states/H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_0000_forward_a0.0000000000.npy": "cb6be8aebfcba3132a7023c47de64de46b54e0f5e255be909552cc6dd7f6954e",
+    "states/H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_0001_forward_a7.5000000000.npy": "f89f3f6e501886ddc5ace6fdbf6edc88e0c38efed8b4677aa1707cfc6c025475"
   },
   "copied_small_files": [
     "H150-h080_P-F24-L24x32_serial_s7.5_0fc773f9a16d_checkpoint.json",
