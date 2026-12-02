@@ -3,17 +3,18 @@
   "source_commit": "524e4ec8f45398a4448c9172e5c078ec886ac16b",
   "label": "serial-H150-h080-P-F24-L12x16-46962853848",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:31:10.323382+00:00",
+  "at_utc": "2026-12-02T23:34:55.434093+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_checkpoint.json": "aa0d59fbd5173146a9430cf69f1f72e05e204cd54907c8181086bf52f8d5895e",
-    "H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_forward.json": "f3a9f89dde626f5d74ca49f61dc5f1637eabd6676bd7082a7968bcd1154f147a",
-    "progress.json": "9a7aefb71891a26f402b81b06da9bf0c9f4928c767813dbb233ba7f8c608fd12",
-    "serial_native_accepted_small.json": "faa236ea491433c8ba6678b820a2d7bd38bd3e205617d9c51046bb33a2c537bd",
+    "H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_checkpoint.json": "ab0435afeeec977c70d931d487406b1ff1bf8ccf366c189257f51b94052eb348",
+    "H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_forward.json": "fec9f0ddad3f892cf9926c7e6845ef38ceb6bf7d6c02eea7f50789e967c71e51",
+    "progress.json": "d3649c0489a15a29a2c7b254934641ef31f687b6f36c9d456bfb1af053d436e2",
+    "serial_native_accepted_small.json": "10f5f80cce195248dea0a53c62e8d9ccd2573d51695dbb13312fb13bbde1ffc1",
     "states/H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_0000_forward_a0.0000000000.npy": "7fa6bfb3dd32da09877f318d3ff2cb60bdfbd379d3bd45484101a984990b67f8",
     "states/H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_0001_forward_a7.5000000000.npy": "353cc91a116659139cca08cdbdcb621d87bd2e3dd63fdf4d5440f2408f004564",
-    "states/H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_0002_forward_a15.0000000000.npy": "2b173c03e0a9fe48ddf5d483c01fd3f7bc18ecbeb3accc7d1c50b696ca39cc01"
+    "states/H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_0002_forward_a15.0000000000.npy": "2b173c03e0a9fe48ddf5d483c01fd3f7bc18ecbeb3accc7d1c50b696ca39cc01",
+    "states/H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_0003_forward_a22.5000000000.npy": "13ff9c5788fc4143d67a42ab9f3cf5ae916a30c79bb97d8816a49a5f21e09025"
   },
   "copied_small_files": [
     "H150-h080_P-F24-L12x16_serial_s7.5_be6aca2730b9_checkpoint.json",
