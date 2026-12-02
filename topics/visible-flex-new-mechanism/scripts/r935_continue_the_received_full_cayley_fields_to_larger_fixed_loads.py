@@ -318,6 +318,7 @@ def main(old,cfg,previous,out,group):
     except (ArithmeticError,ValueError,OverflowError,np.linalg.LinAlgError) as e:
         report["status"]="larger-load reading incomplete"
         report["error"]=repr(e)
+        emit("failure",dict(status=report["status"],error=report["error"],completed_loads=[len(v["loads"]) for v in report["levels"]]))
     raw=save()
     emit("receipt",dict(exclusive_science_ns=report["exclusive_science_ns"],summary_bytes=len(raw),
                        summary_sha256=hashlib.sha256(raw).hexdigest()))
