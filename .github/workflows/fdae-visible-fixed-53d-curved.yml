@@ -9,19 +9,21 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/domain.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/material_bounds.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/rim_march.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/matching.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/conservative_match.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-warm-physical-refinement
+  group: fdae-visible-conserved-seam
   cancel-in-progress: false
 
 jobs:
   physical:
     runs-on: ubuntu-latest
-    timeout-minutes: 125
+    timeout-minutes: 110
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -63,7 +65,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py material_bounds.py; do
+          for file in domain.py march.py bvp.py rim_march.py matching.py conservative_match.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -151,7 +153,7 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: Actual 13-to-17-to-21 state prolongation and fourth-order sectors (fixed)
+      - name: 4-harmonic conservative full-ring trace continuation
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -161,40 +163,17 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            condition=fixed
-            pars=()
-            if test "$condition" = fixed; then
-              amps=(.02 .06 .10 .12 .135 .15 -.02 -.06 -.10 -.12 -.135 -.145 -.155 -.16)
-              ends=(.15 -.16)
-            else
-              pars=(--rms)
-              amps=(.02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17)
-              ends=(.17 -.17)
-            fi
-            prev="$SCI_WORK/13-$condition-$target"
-            echo "target=$target boundary1=13-restore-$condition"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$prev" --target "$target" --modes 13 --nodes 129 --maxnodes 1681 --metric 2560 --hol 252 --angular 1512 --radial 464 --held 2243 --offset .6271 --tol 3e-6 "${pars[@]}" --save-states --price "${ends[@]}" --amplitudes "${amps[@]}" || { status=1; continue; }
-            rm -f "$prev"/case-*-chart-*.npz
-            for modes in 17 21; do
-              if test "$modes" = 17; then
-                n=145; metric=4096; ang=1584; radial=576; held=2399; tol=3e-7; offset=.4187
-              else
-                n=177; metric=5120; ang=1800; radial=704; held=2801; tol=1e-7; offset=.7261
-              fi
-              out="$SCI_WORK/$modes-$condition-$target"
-              echo "target=$target boundary1=warm-$modes-$condition"
-              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes "$modes" --nodes "$n" --maxnodes 1009 --metric "$metric" --hol 192 --angular "$ang" --radial "$radial" --held "$held" --offset "$offset" --tol "$tol" --center-order 4 --warm-dir "$prev" --save-states "${pars[@]}" --price "${ends[@]}" --amplitudes "${ends[@]}" || status=1
-              if test -f "$out/case-0-chart-0.npz" && test -f "$out/case-1-chart-0.npz"; then
-                python -u "$SCI_WORK/consumers/material_bounds.py" "$out/case-0-chart-5.npz" "$out/case-0-chart-0.npz" "$out/case-1-chart-5.npz" "$out/case-1-chart-0.npz" --cut 64 --out "$out/full-material.json" || status=1
-              else
-                echo "incomplete_material_pair=$modes/$condition"
-              fi
-              rm -f "$out"/case-*-chart-*.npz
-              if test -f "$out/state-0.npz" && test -f "$out/state-1.npz"; then prev="$out"; fi
+            for tilt in .015 .025; do
+              rim="$SCI_WORK/boundary1-$target-$tilt-rim"
+              out="$SCI_WORK/boundary1-$target-$tilt-match"
+              echo "target=$target boundary1=conserved-$tilt"
+              python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 42 --angular 432 --held 719 --offset .3317 --flat .2 --curved .05 --flat-steps 400 --curved-steps 600 --tilts "$tilt" || { status=1; continue; }
+              python -u "$SCI_WORK/consumers/conservative_match.py" "$input" "$rim" "$out" --target "$target" --modes 4 --nodes 61 --maxnodes 1009 --metric 1536 --extent .95 --hol 96 --angular 432 --radial 190 --held 719 --offset .3317 --floor .00012 --center-order 4 --A 0 --mu 0 .001 .005 .01 .025 .05 .075 .1 .2 .35 .5 .7 1 || status=1
+              rm -f "$rim"/rim-*-case-*-chart-*.npz "$out"/case-*-chart-*.npz
             done
           done
           exit "$status"
-      - name: Actual 13-to-17-to-21 state prolongation and fourth-order sectors (material)
+      - name: 6-harmonic conservative full-ring trace continuation
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -204,36 +183,13 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            condition=material
-            pars=()
-            if test "$condition" = fixed; then
-              amps=(.02 .06 .10 .12 .135 .15 -.02 -.06 -.10 -.12 -.135 -.145 -.155 -.16)
-              ends=(.15 -.16)
-            else
-              pars=(--rms)
-              amps=(.02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17)
-              ends=(.17 -.17)
-            fi
-            prev="$SCI_WORK/13-$condition-$target"
-            echo "target=$target boundary2=13-restore-$condition"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$prev" --target "$target" --modes 13 --nodes 129 --maxnodes 1681 --metric 2560 --hol 252 --angular 1512 --radial 464 --held 2243 --offset .6271 --tol 3e-6 "${pars[@]}" --save-states --price "${ends[@]}" --amplitudes "${amps[@]}" || { status=1; continue; }
-            rm -f "$prev"/case-*-chart-*.npz
-            for modes in 17 21; do
-              if test "$modes" = 17; then
-                n=145; metric=4096; ang=1584; radial=576; held=2399; tol=3e-7; offset=.4187
-              else
-                n=177; metric=5120; ang=1800; radial=704; held=2801; tol=1e-7; offset=.7261
-              fi
-              out="$SCI_WORK/$modes-$condition-$target"
-              echo "target=$target boundary2=warm-$modes-$condition"
-              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes "$modes" --nodes "$n" --maxnodes 1009 --metric "$metric" --hol 192 --angular "$ang" --radial "$radial" --held "$held" --offset "$offset" --tol "$tol" --center-order 4 --warm-dir "$prev" --save-states "${pars[@]}" --price "${ends[@]}" --amplitudes "${ends[@]}" || status=1
-              if test -f "$out/case-0-chart-0.npz" && test -f "$out/case-1-chart-0.npz"; then
-                python -u "$SCI_WORK/consumers/material_bounds.py" "$out/case-0-chart-5.npz" "$out/case-0-chart-0.npz" "$out/case-1-chart-5.npz" "$out/case-1-chart-0.npz" --cut 64 --out "$out/full-material.json" || status=1
-              else
-                echo "incomplete_material_pair=$modes/$condition"
-              fi
-              rm -f "$out"/case-*-chart-*.npz
-              if test -f "$out/state-0.npz" && test -f "$out/state-1.npz"; then prev="$out"; fi
+            for tilt in .015 .025; do
+              rim="$SCI_WORK/boundary2-$target-$tilt-rim"
+              out="$SCI_WORK/boundary2-$target-$tilt-match"
+              echo "target=$target boundary2=conserved-$tilt"
+              python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 66 --angular 648 --held 967 --offset .6513 --flat .2 --curved .05 --flat-steps 400 --curved-steps 600 --tilts "$tilt" || { status=1; continue; }
+              python -u "$SCI_WORK/consumers/conservative_match.py" "$input" "$rim" "$out" --target "$target" --modes 6 --nodes 81 --maxnodes 1009 --metric 1536 --extent .95 --hol 96 --angular 648 --radial 285 --held 967 --offset .6513 --floor .00012 --center-order 4 --A 0 --mu 0 .001 .005 .01 .025 .05 .075 .1 .2 .35 .5 .7 1 || status=1
+              rm -f "$rim"/rim-*-case-*-chart-*.npz "$out"/case-*-chart-*.npz
             done
           done
           exit "$status"
