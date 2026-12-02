@@ -154,7 +154,12 @@ function ports(eq,raw,K,r,count=1024){
 function bandSolve(cells,K,bcs,rhss){
     let d=2*K+1,n=(cells.length+1)*d,B=2*d,m=3*B+1,t=rhss[0].length,A=new Float64Array(n*m),rhs=rhss.map(v=>Float64Array.from(v));
     let ix=(i,j)=>i*m+j-i+B;
-    for(let i=0;i<=K;i++)A[ix(i,K+i)]=1;
+    if(bcs) {
+        for(let j=0;j<K;j++) A[ix(j,j)]=1;
+        for(let j=0;j<=K;j++) A[ix(K,K+j)]=bcs[j];
+    } else {
+        for(let j=0;j<=K;j++) A[ix(j,K+j)]=1;
+    }
     for(let i=0;i<K;i++)A[ix(n-K+i,n-K+i)]=1;
     for(let j=0;j<cells.length;j++){
         let [a,b]=cells[j];
@@ -195,7 +200,7 @@ function bandSolve(cells,K,bcs,rhss){
     return rhs
 }
 // Only the N rows listed in the theorem are imposed; both M traces and the final N mean are evaluated.
-function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null){
+function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null,equatorBuilder=null){
     let end=1.5949426040405668,pr=makeProfile(meta),grid=[...new Set([...Array.from({
         length:n+1
     },(_,j)=>j*end/n),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
@@ -252,6 +257,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
             f,A,neg
         }
     }
+    const meanRow=equatorBuilder?[1,...Array.from({length:K},(_,j)=>(1-(2*j+2)**2)*(support[j]||0)/2)]:null;
     function chartLeft(c){
         let count=1024,n=new Float64Array(K+1),all=support.map((v,i)=>v+(c[i]||0));
         let gap=all.reduce((s,v,i)=>s+(freq[i]%4===2?2*v:0),0);
@@ -306,7 +312,12 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
     let norm=(a)=>a.reduce((s,v)=>s+v*v,0),peak=a=>Math.max(...a.map(Math.abs));
     function read(y,edge,alpha,jac){
         let F=[],H=[],cells=[],node=y.map((v,i)=>fun(v,pp[i],jac)),neg=1e9;
-        for(let k=0;k<=K;k++)F.push(y[0][K+k]-(alpha*edge.B[k]-(k===0?1-alpha:0)));
+        if(meanRow) {
+            for(let k=0;k<K;k++) F.push(y[0][k]);
+            F.push(1+meanRow.reduce((v,w,j)=>v+w*y[0][K+j],0));
+        } else {
+            for(let k=0;k<=K;k++) F.push(y[0][K+k]-(alpha*edge.B[k]-(k===0?1-alpha:0)));
+        }
         for(let j=0;j<nx-1;j++){
             let h=grid[j+1]-grid[j],a=node[j],b=node[j+1],mid=y[j].map((v,i)=>(v+y[j+1][i])/2+h*(a.f[i]-b.f[i])/8),m=fun(mid,pm[j],jac);
             neg=Math.min(neg,a.neg,b.neg,m.neg);
@@ -346,7 +357,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
             const residual = peak(before.F);
             history.push([alpha, it, residual]);
             if (residual < 1e-12) break;
-            const step = bandSolve(before.cells, K, null, before.F.map(x => [-x]));
+            const step = bandSolve(before.cells,K,meanRow,before.F.map(x=>[-x]));
             let accepted = false;
             for (let fraction=1; fraction>=1/65536; fraction/=2) {
                 const trial = y.map((row,j)=>row.map((v,k)=>v+fraction*step[j*d+k][0]));
@@ -370,12 +381,12 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
     return {
         K,grid,y,c:co.slice(0,K),z:co.slice(K),history,final:{
             f:peak(final.F),left:final.H.slice(0,K),right:final.H.slice(K,2*K),
-            mean:final.H.at(-1),neg:final.neg,gap:target.l.gap,coneJ:target.r.Jmin
+            mean:final.H.at(-1),neg:final.neg,gap:equatorBuilder?equatorBuilder(eq,y[0],[],hex).G:target.l.gap,coneJ:target.r.Jmin
         }
     };
 }
 // Develop the full Cartesian frame at fixed physical azimuth, then differentiate the developed map on an independent grid.
-function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
+function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=null){
     let K=sol.K,g=sol.grid,y=sol.y,d=2*K+1,pr=makeProfile(meta),p=ports(eq,raw,K,pr.at(g.at(-1))[0],nang),ll=p.left(sol.c),rr=p.right(sol.z),u=rr.values.map(r=>r[0]),jac=rr.values.map(r=>r[3]);
     let c=eq.core_coefficients_hex.map((v,i)=>hex(v)+(sol.c[i]||0)),freq=eq.core_frequencies;
     let v=Array.from({
@@ -411,6 +422,15 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
             states[12*j+3+z]=+(z===2);
             states[12*j+6+z]=initT[j][z];
             states[12*j+9+z]=initN[j][z]
+        }
+    }
+    const free=equatorBuilder?equatorBuilder(eq,y[0],u,hex):null;
+    const meanShift=free?free.mean_shift:0;
+    if(free) {
+        gamma=free.gamma;initT=free.T;initN=free.normal;rho=free.rho;
+        ll.values=u.map((v,i)=>[v,0,free.N[i]]);
+        for(let i=0;i<nang;i++)for(let k=0;k<3;k++){
+            states[i*12+6+k]=initT[i][k];states[i*12+9+k]=initN[i][k];
         }
     }
     let nproj=12*K+32,pa=Array.from({
@@ -479,14 +499,14 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
         return f
     }
     let fy=g.map((t,i)=>fun(y[i],t)),maxF=0,maxH=0,minN=1e9,gram=0,compat=0,Kpeak=0,sup=1e9,rad=0,area=1e9;
-    if (bodyReader) return bodyReader({K,g,y,u,rho,chartBasis,pr,fy,sub});
+    if (bodyReader) return bodyReader({K,g,y,u,rho,chartBasis,pr,fy,sub,meanShift});
     let end=[...ll.values,...rr.values].length;
     let trace=[ll,rr].map((arr,j)=>{
         let out=[0,0],b=chartBasis(j?g.at(-1):0,arr.values.map(v=>v[0])),zx=j?y.at(-1):y[0];
         for(let [i,q] of arr.values.entries()){
             let [m,n]=mv(b[i],zx);
             out[0]=Math.max(out[0],Math.abs(q[1]-m));
-            out[1]=Math.max(out[1],Math.abs(q[2]-n))
+            out[1]=Math.max(out[1],Math.abs(q[2]-(n+meanShift)))
         }
         return out
     });
@@ -566,6 +586,7 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
                         Nu-=(2*k+2)*S[k]*co[K+k+1]
                     }
                 }
+                N+=meanShift;
                 let L=(M*M-r*rpp)/N;
                 box[0][j]=L;
                 box[1][j]=M/r;
@@ -604,7 +625,7 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
     let target=rr.values.map(z=>z.slice(4)),dz=final.reduce((s,v,j)=>s+v[0][2]-target[j][0][2],0)/nang,ej=Array(6).fill(0);
     for(let j=0;j<nang;j++)for(let a=0;a<6;a++)ej[a]=Math.max(ej[a],Math.hypot(...final[j][a].map((x,k)=>x-target[j][a][k]-(a===0&&k===2?dz:0))));
     return {
-        K,nang,full_rows:[maxF,maxH],minimum_minus_N:minN,full_edge:trace,gram,compat,curvature:Kpeak,area,support:sup,radius:rad,height:dz,translated_six:ej
+        ...(free?{actual_equator:{x0:free.x0,y0:free.y0,G:free.G,exact_mean_shift:free.exact_mean_shift}}:{}),K,nang,full_rows:[maxF,maxH],minimum_minus_N:minN,full_edge:trace,gram,compat,curvature:Kpeak,area,support:sup,radius:rad,height:dz,translated_six:ej
     }
 }
 
@@ -613,7 +634,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -662,7 +683,12 @@ function run(args) {
     }[name];
     if (rawSHA !== expectedSHA) throw Error('The reconstructed material space curve has different words.');
     const supportSHA = digest(JSON.stringify(Object.entries(spec.support_delta_hex).sort((a,b)=>Number(a[0])-Number(b[0])))+'\n');
+    const mode=opt.equator||'fixed';
+    if(!['fixed','free'].includes(mode)) throw Error('Unknown equator boundary condition.');
+    if(mode==='free' && opt.jacobian) throw Error('The support-controlled Jacobian requires the fixed equator boundary conditions.');
+    const equatorBuilder=mode==='free'?require('./free_equator_geometry.cjs').freeGeometry:null;
     const binding = {inputs:params.inputs,raw:rawSHA,support:supportSHA,cut:params.cut_hex,chart:params.chart_falloff_hex};
+    if(equatorBuilder) binding.equator=mode;
     const write = (to,data) => {
         fs.writeFileSync(to+'.partial',JSON.stringify(data)+'\n');
         fs.renameSync(to+'.partial',to);
@@ -695,9 +721,9 @@ function run(args) {
         return;
     }
     const checkpoint = opt.checkpoint ? field=>write(opt.checkpoint,{binding,field}) : null;
-    const field = originalFull(support, raw, fixed, order, radial, changes, prior, checkpoint);
+    const field = originalFull(support, raw, fixed, order, radial, changes,prior,checkpoint,null,equatorBuilder);
     if (checkpoint) checkpoint({...field,alpha:1});
-    const frame = audit(field,support,raw,fixed,rays,sub);
+    const frame = audit(field,support,raw,fixed,rays,sub,null,equatorBuilder);
     const out = {binding, input_sha256: params.inputs, case:name, order, radial, actual_nodes: field.grid.length,
         retained_angle_count:12*order+32, frame_rays:rays, minimum_RK4_substeps:sub, history:field.history,
         endpoint:field.final, endpoint_l2:Math.hypot(...field.final.left,...field.final.right,field.final.mean), frame};
