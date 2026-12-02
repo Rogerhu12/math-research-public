@@ -45,6 +45,47 @@ def receipts(path):
         (path/f"h{h}_from_A.json").write_text(json.dumps(doc))
 
 
+def curve_regression(tmp,cfg,fake):
+    import sys
+    import amplitude_extrema_c813950b as ex
+    class Curve:
+        def __init__(self,*args):
+            self.prov={"scope":"manufactured cubic section"}
+            self.records=[]
+        def section(self,c,h):
+            return np.array([c]),dict(force_N=(c-.2)*(c-.6),k_N_per_mm=2*c-.8,
+                   U_J=(c**3/3-.4*c**2+.12*c+.1)/1000,
+                   section_inertia={"negative":0,"near_zero":0},projected_residual=0.,
+                   q_reaction_N=[-2.,0.],q_hessian_N_per_mm=[[3.,0.],[0.,4.]])
+    curve=Curve()
+    rec=[]
+    for c in np.linspace(1.,0.,5):
+        r=curve.section(c,.5)[1]
+        rec.append(dict(C_mm=c,fraction=c,alpha_deg=60.,dU_dC_N=r["force_N"],U_J=r["U_J"],
+                   converged=True,stable_fixed_C=True,projected_gradient_dual_norm=0.,section_inertia=r["section_inertia"]))
+    receipt=tmp/"curve_from_A.json"
+    receipt.write_text(json.dumps(dict(branch="fixed",h_mm=.5,size="H150",level="L0",level_order=0,
+            continuation_direction="from_A",mesh=dict(n_meridian=4,n_angular=8,quad=3,frame="polar_caps",
+            family_order=24),parameters=dict(native_quadrature={"angular_rule":"cell_gauss"}),records=rec)))
+    args=SimpleNamespace(receipt=receipt,cache=tmp,states=tmp,out=tmp/"e.json",native=True,
+            scope="full",subdivisions=[1,2],parameters=critical.DEFAULT,angles=[0.,30.,45.,60.,90.])
+    with patch.dict(sys.modules,fake),patch.object(ex,"Corrector",Curve):
+        r=ex.solve(args,cfg);b=ex.boundary(args,cfg)
+    assert r["native_and_step_pass"] and r["mesh"][-1]==24 and r["frame"]=="polar_caps"
+    roots=r["stages"][-1]["roots"];bar=r["stages"][-1]["barriers"]
+    assert [a["kind"] for a in roots]==["maximum","minimum"]
+    assert max(abs(a["C_mm"]-c) for a,c in zip(roots,(.2,.6)))<1e-7
+    assert bar["barrier_over_start_J"]==0. and abs(bar["largest_uphill_J"]-1.066666666667e-5)<1e-12
+    assert np.allclose([v["radial_force_N"] for v in b["rays"]],[-2.,-1.,0.,1.,2.])
+    assert b["rays"][2]["classification"]=="weak_to_tolerance_positive_radial_curvature"
+    same=dict(b,mesh=[8,16,4,2,1,24],level_order=1)
+    assert ex.compare(b,same,cfg)["pass_gate"]
+    assert not ex.compare(b,dict(same,frame="area_eckart"),cfg)["pass_gate"]
+    assert not ex.compare(b,dict(same,native_quadrature={"angular_rule":"uniform"}),cfg)["pass_gate"]
+    return dict(roots=[a["C_mm"] for a in roots],largest_uphill_J=bar["largest_uphill_J"],
+                boundary_radial_forces_N=[v["radial_force_N"] for v in b["rays"]])
+
+
 def run(out):
     import sys
     cfg=json.loads(critical.DEFAULT.read_text())
@@ -84,7 +125,8 @@ def run(out):
         assert critical.refine(inputs,cfg)["status"]=="natural_A_has_no_finite_collapse_thickness"
         result=dict(scope="manufactured analytic fold only",status="passed",C_mm=r["C_mm"],h_mm=r["h_mm"],
                     dk_dC=r["dk_dC_N_per_mm2"],dforce_dh=r["dforce_dh_N_per_mm"],
-                    min_saddle_barrier_J=r["local_barrier_J"],test_angle_deg=60.)
+                    min_saddle_barrier_J=r["local_barrier_J"],test_angle_deg=60.,
+                    fixed_curve_and_boundary=curve_regression(p,cfg,fake))
         critical.dump(out,result)
 
 

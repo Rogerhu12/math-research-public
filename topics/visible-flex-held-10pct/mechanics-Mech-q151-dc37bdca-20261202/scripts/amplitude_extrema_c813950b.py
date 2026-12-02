@@ -162,7 +162,76 @@ def solve(args,cfg):
                     completed_stages=stages,last_evaluations=model.records[-8:])
 
 
+
+def boundary(args,cfg):
+    """One q=(0,0) section supplies the boundary test on every azimuth ray."""
+    from run_amplitude import save
+    src=catalog([args.receipt],cfg)["profiles"]
+    if len(src)!=1:
+        raise ValueError("supply one fixed-amplitude source receipt")
+    src=src[0]
+    if not any(abs(r["fraction"])<1e-10 and r["stable_stationary"] for r in src["samples"]):
+        return dict(status="no_stable_conditioned_zero_seed",receipt=str(args.receipt))
+    h,frame=src["h_mm"],src.get("frame","area_eckart")
+    args0=SimpleNamespace(cache=args.cache,states=args.states,alpha=src["alpha_deg"],size=src["size"],
+        mesh=tuple(src["mesh"]),C_bracket=(0.,1e-6),h_bracket=(h,h),parameters=args.parameters,
+        direction=src["direction"],out=args.out,native=args.native,frame=frame)
+    model=Corrector(args0,cfg,None,src)
+    base=dict(kind="common_zero_boundary",receipt=str(args.receipt),receipt_sha256=src["receipt_sha256"],
+        size=src["size"],h_mm=h,mesh=src["mesh"],level=src["level"],level_order=src["level_order"],
+        frame=frame,native_quadrature=src.get("native_quadrature"),native=args.native,provenance=model.prov,
+        direction=src["direction"],scope="shared_zero_boundary")
+    try:
+        x,r=model.section(0.,h)
+    except (BranchFailure,ArithmeticError,RuntimeError,np.linalg.LinAlgError) as exc:
+        return dict(base,status="common_zero_section_unresolved",reason=str(exc),last_evaluations=model.records[-3:])
+    g=np.array(r["q_reaction_N"]);K=np.array(r["q_hessian_N_per_mm"])
+    rows=[]
+    for a in args.angles:
+        e=np.array([np.cos(np.deg2rad(2*a)),np.sin(np.deg2rad(2*a))])
+        f,k=float(g@e),float(e@K@e)
+        if f>cfg["force_tolerance_N"]:
+            label="strict_boundary_local_minimum"
+        elif f < -cfg["force_tolerance_N"]:
+            label="increasing_amplitude_is_descent"
+        elif abs(k)<=cfg["curvature_tolerance_N_per_mm"]:
+            label="weak_boundary_higher_order_unresolved"
+        elif k>0:
+            label="weak_to_tolerance_positive_radial_curvature"
+        else:
+            label="weak_to_tolerance_negative_radial_curvature"
+        rows.append(dict(alpha_deg=float(a),radial_force_N=f,radial_curvature_N_per_mm=k,
+                         torque_Nmm=0.,classification=label))
+    return dict(base,status="mesh_level_native_boundary" if args.native else "exploratory_boundary",
+                U_J=r["U_J"],projected_residual=r["projected_residual"],section_inertia=r["section_inertia"],
+                q_reaction_N=g.tolist(),q_hessian_N_per_mm=K.tolist(),rays=rows,
+                state=save(args.states,args.out.stem+"_zero",x),
+                qualification="one zero-harmonic shape; a different section minimum may coexist")
+
+
+def boundary_compare(a,b,cfg):
+    if a.get("status")!="mesh_level_native_boundary" or b.get("status")!="mesh_level_native_boundary":
+        return dict(pass_gate=False,reason="both zero-amplitude states require native stationarity and positive conditional tangents")
+    for key in ("size","h_mm","frame","native_quadrature","direction"):
+        if a.get(key)!=b.get(key):
+            return dict(pass_gate=False,reason="incompatible boundary controls, seed direction or integration rules")
+    ac,bc=a["mesh"],b["mesh"]
+    if (a["level_order"] is None or b["level_order"]!=a["level_order"]+1 or ac==bc or
+            any(bc[i]<ac[i] for i in (0,1,2,4)) or (ac[3]>0 and not 0<bc[3]<=ac[3]) or
+            (len(ac)>5 and len(bc)>5 and ac[5]!=bc[5] and (not ac[5] or bc[5]<ac[5]))):
+        return dict(pass_gate=False,reason="ordered adjacent mesh and enrichment levels required")
+    if [(v["alpha_deg"],v["classification"]) for v in a["rays"]]!=[(v["alpha_deg"],v["classification"]) for v in b["rays"]]:
+        return dict(pass_gate=False,reason="ray identity or complementarity classification changed")
+    errors={"U_J":rel(a["U_J"],b["U_J"],1e-10)}
+    for p,q in zip(a["rays"],b["rays"]):
+        for key,z in (("radial_force_N",cfg["force_tolerance_N"]),("radial_curvature_N_per_mm",cfg["curvature_tolerance_N_per_mm"])):
+            errors[str(p["alpha_deg"])+"_"+key]=rel(p[key],q[key],z)
+    return dict(pass_gate=max(errors.values())<=cfg["level_relative_gate"],relative_changes=errors,
+                relative_gate=cfg["level_relative_gate"],scope="shared zero-amplitude boundary only")
+
 def compare(a,b,cfg):
+    if a.get("kind")=="common_zero_boundary" or b.get("kind")=="common_zero_boundary":
+        return boundary_compare(a,b,cfg)
     if not a.get("native_and_step_pass") or not b.get("native_and_step_pass"):
         return dict(pass_gate=False,reason="both curves need original-span stationary states, curvature, and amplitude-step checks")
     if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
@@ -185,16 +254,19 @@ def compare(a,b,cfg):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     sub=p.add_subparsers(dest="command",required=True)
-    for mode in ("solve","compare"):
+    for mode in ("solve","boundary","compare"):
         q=sub.add_parser(mode)
         q.add_argument("--parameters",type=Path,default=DEFAULT)
         q.add_argument("--out",type=Path,required=True)
-        if mode=="solve":
+        if mode in ("solve","boundary"):
             for name in ("receipt","cache","states"):
                 q.add_argument("--"+name,type=Path,required=True)
             q.add_argument("--native",action="store_true")
-            q.add_argument("--scope",choices=("candidates","full"),default="candidates")
-            q.add_argument("--subdivisions",default="1,2")
+            if mode=="solve":
+                q.add_argument("--scope",choices=("candidates","full"),default="candidates")
+                q.add_argument("--subdivisions",default="1,2")
+            else:
+                q.add_argument("--angles",type=float,nargs="+",default=[0.,30.,45.,60.,90.])
         else:
             q.add_argument("--coarse",type=Path,required=True)
             q.add_argument("--fine",type=Path,required=True)
@@ -205,6 +277,8 @@ def main():
         if len(a.subdivisions)<2 or any(v<1 for v in a.subdivisions) or any(b!=2*x for x,b in zip(a.subdivisions,a.subdivisions[1:])):
             raise ValueError("supply a positive sequence of at least two successive bisection depths")
         r=solve(a,cfg)
+    elif a.command=="boundary":
+        r=boundary(a,cfg)
     else:
         r=compare(json.loads(a.coarse.read_text()),json.loads(a.fine.read_text()),cfg)
     dump(a.out,r)
