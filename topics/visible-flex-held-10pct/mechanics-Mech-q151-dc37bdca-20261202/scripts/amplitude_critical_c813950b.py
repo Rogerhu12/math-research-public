@@ -1,0 +1,444 @@
+"""Inspect continued fixed-C records and correct a candidate local radial fold.
+
+catalog --receipts DIR --out catalog.json
+refine --receipts DIR --cache CACHE --states STATES --alpha 60 --size H150
+       --mesh 24,32,4,4 --h-bracket LO HI --C-bracket LO_MM HI_MM --out event.json
+compare --coarse event1.json --fine event2.json --out comparison.json
+
+The mesh tuple is meridian spans, angular spans, Gauss order, original-knot
+stride, optionally radial subdivision. Candidate checks never infer a
+continuum global minimum or monotone release all the way to C=0.
+"""
+import argparse
+import copy
+import hashlib
+import json
+import os
+from collections import defaultdict
+from functools import lru_cache
+from pathlib import Path
+
+import numpy as np
+from scipy.optimize import brentq, least_squares
+
+ROOT = Path(__file__).resolve().parents[1]
+DEFAULT = ROOT/"parameters"/"amplitude_critical_c813950b.json"
+
+
+def digest(path):
+    with Path(path).open("rb") as f:
+        return hashlib.file_digest(f,"sha256").hexdigest()
+
+
+def dump(path, value):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(value,indent=2,allow_nan=False)+"\n")
+    tmp.replace(path)
+
+
+def mesh_key(mesh):
+    return (int(mesh["n_meridian"]),int(mesh["n_angular"]),int(mesh["quad"]),
+            1 if mesh.get("split_source") else int(mesh.get("source_stride",0)),
+            int(mesh.get("radial_refine",1)))
+
+
+def sign(v,tol):
+    return 1 if v>tol else -1 if v < -tol else 0
+
+
+def catalog(paths,cfg):
+    profiles,seen = [],set()
+    for parent in paths:
+        files = (sorted(set(parent.rglob("*_from_A.json")) | set(parent.rglob("*_from_B.json")))
+                 if parent.is_dir() else [parent])
+        for path in files:
+            if path.resolve() in seen:
+                continue
+            seen.add(path.resolve())
+            d = json.loads(path.read_text())
+            if not isinstance(d,dict) or d.get("branch")!="fixed" or not d.get("records"):
+                continue
+            angle = float(d["records"][0]["alpha_deg"])
+            e = np.array([np.cos(np.deg2rad(2*angle)),np.sin(np.deg2rad(2*angle))])
+            samples = []
+            for r in sorted(d["records"],key=lambda p:p["fraction"]):
+                native = r.get("native_readback",{})
+                src = native.get("status")=="completed_independent_readback"
+                force = float(np.dot(e,[native["dU_dqx_N"],native["dU_dqy_N"]])) if src else None
+                valid = bool(r.get("converged") and r.get("stable_fixed_C") and
+                             r.get("projected_gradient_dual_norm",float("inf"))<=
+                             d.get("parameters",{}).get("stationarity_tolerance",2e-5))
+                samples.append(dict(C_mm=r["C_mm"],fraction=r["fraction"],solver_force_N=r["dU_dC_N"],
+                    native_force_N=force,stable_stationary=valid,state=r.get("state"),
+                    conditional_inertia=r.get("section_inertia"),U_J=r["U_J"]))
+            f = lambda v:v["solver_force_N"]
+            roots,zeros,negative = [],[],[]
+            for rec in samples:
+                if rec["stable_stationary"] and sign(f(rec),cfg["force_tolerance_N"])==0:
+                    zeros.append(rec["C_mm"])
+                inertia = rec.get("conditional_inertia") or {}
+                if (inertia.get("negative") or 0)>0:
+                    negative.append(dict(C_mm=rec["C_mm"],inertia=inertia))
+            for a,b in zip(samples,samples[1:]):
+                if not a["stable_stationary"] or not b["stable_stationary"]:
+                    continue
+                sa,sb = [sign(f(v),cfg["force_tolerance_N"]) for v in (a,b)]
+                if sa*sb < 0:
+                    roots.append(dict(C_interval_mm=[a["C_mm"],b["C_mm"]],
+                          type="radial_minimum" if sa<0 else "radial_maximum",
+                          native_sign_agreement=(None if any(v["native_force_N"] is None for v in (a,b))
+                              else all(sign(f(v),cfg["force_tolerance_N"])==
+                                       sign(v["native_force_N"],cfg["force_tolerance_N"]) for v in (a,b)))))
+            for a,b,c in zip(samples,samples[1:],samples[2:]):
+                if not all(v["stable_stationary"] for v in (a,b,c)):
+                    continue
+                sa,sb,sc=[sign(f(v),cfg["force_tolerance_N"]) for v in (a,b,c)]
+                if sb==0 and sa*sc<0:
+                    roots.append(dict(C_interval_mm=[a["C_mm"],c["C_mm"]],
+                                      type="radial_minimum" if sa<0 else "radial_maximum",
+                                      sampled_zero_at_mm=b["C_mm"],native_sign_agreement=None))
+            roots.sort(key=lambda r:np.mean(r["C_interval_mm"]))
+            low=samples[0]
+            boundary=None
+            if abs(low["fraction"])<1e-8:
+                boundary=dict(solver_force_N=f(low),native_force_N=low["native_force_N"],
+                              first_order=sign(f(low),cfg["force_tolerance_N"]),
+                              weak_boundary_requires_radial_second_variation=abs(f(low))<=cfg["force_tolerance_N"])
+            profiles.append(dict(receipt=str(path),receipt_sha256=digest(path),source_commit=d.get("source_commit"),
+                run_id=d.get("run_id"),size=d["size"],h_mm=float(d["h_mm"]),alpha_deg=angle,
+                mesh=list(mesh_key(d["mesh"])),level=d["level"],direction=d.get("continuation_direction"),
+                roots=roots,sampled_zero_force_C_mm=zeros,negative_conditional_samples=negative,
+                boundary=boundary,samples=samples))
+    groups=defaultdict(list)
+    for p in profiles:
+        groups[(p["size"],p["alpha_deg"],tuple(p["mesh"]),p["direction"])].append(p)
+    candidates=[]
+    for key,ps in groups.items():
+        # Replicates at the same h are separate receipts, not a thickness bracket.
+        ps.sort(key=lambda p:p["h_mm"])
+        for i,a in enumerate(ps):
+            heavier=[p for p in ps[i+1:] if p["h_mm"]>a["h_mm"]]
+            if not heavier:
+                continue
+            for b in (p for p in heavier if p["h_mm"]==heavier[0]["h_mm"]):
+                for src,other in ((a,b),(b,a)):
+                    roots=src["roots"]
+                    for left,right in zip(roots,roots[1:]):
+                        if left["type"]==right["type"]:
+                            continue
+                        # Only pairs sharing an interior amplitude interval are
+                        # candidates for disappearance into a local fold.
+                        bounds=[left["C_interval_mm"][0],right["C_interval_mm"][1]]
+                        present=lambda p:[r for r in p["roots"] if
+                            r["C_interval_mm"][0]<bounds[1] and r["C_interval_mm"][1]>bounds[0]]
+                        coverage=[r for r in other["samples"] if r["stable_stationary"]]
+                        if len(present(other))>=2 or not coverage:
+                            continue
+                        if min(v["C_mm"] for v in coverage)>bounds[0]+1e-6 or max(v["C_mm"] for v in coverage)<bounds[1]-1e-6:
+                            continue
+                        candidates.append(dict(size=key[0],alpha_deg=key[1],mesh=list(key[2]),direction=key[3],
+                            h_interval_mm=[a["h_mm"],b["h_mm"]],C_interval_mm=bounds,
+                            pair_at_h_mm=src["h_mm"],upper_root=right["type"],receipt=src["receipt"],
+                            other_receipt=other["receipt"],kind="sampled_pair_count_change_only"))
+    return dict(profiles=profiles,possible_radial_fold_windows=candidates,
+                natural_A_at_0_and_180="global zero energy at C0 for all h>0; no finite collapse thickness on that state",
+                qualification="missing sign changes on sampled C intervals do not exclude unsampled roots, touching roots, transverse events or disconnected branches")
+
+
+def parse_mesh(s):
+    key=tuple(int(x) for x in s.split(","))
+    if len(key)==4:
+        key=key+(1,)
+    if len(key)!=5:
+        raise argparse.ArgumentTypeError("mesh is n,m,quad,source_stride[,radial_refine]")
+    return key
+
+
+class BranchFailure(Exception):
+    pass
+
+
+class Corrector:
+    def __init__(self,args,cfg,candidate,profile):
+        from amplitude_free_spline import FreeShell
+        from run_amplitude import provenance
+        self.args,self.cfg,self.profile=args,cfg,profile
+        self.h0,self.h1=args.h_bracket
+        self.c0,self.c1=args.C_bracket
+        n,m,g,stride,radial=args.mesh
+        hseed=profile["h_mm"]
+        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,radial_refine=radial)
+        self.prov=provenance(args.parameters,args.cache)
+        self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
+        self.prov.update(seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
+                         seed_source=profile["source_commit"],seed_run=profile["run_id"])
+        self.cache={}
+        self.records=[]
+        seed=min((v for v in profile["samples"] if v["stable_stationary"]),
+                 key=lambda v:abs(v["C_mm"]-.5*(self.c0+self.c1)))
+        if not seed.get("state"):
+            raise BranchFailure("missing source state identity")
+        sf = args.states/seed["state"]["file"]
+        if sf.is_file() and digest(sf)==seed["state"]["sha256"]:
+            self.seed=np.load(sf,allow_pickle=False)
+            mode="exact_source_state"
+        else:
+            # Replay the actual sweep up to that fraction using its own solver
+            # settings. Save and identify the resulting state independently.
+            from amplitude_orientation import check_fixed_minimum
+            from run_amplitude import save
+            doc=json.loads(Path(profile["receipt"]).read_text())
+            old=doc["parameters"]
+            x=None
+            for r in doc["records"]:
+                x,rr=self.base.solve(args.alpha,r["fraction"],initial=x,
+                          maxiter=old.get("maxiter",90),tolerance=old.get("stationarity_tolerance",2e-5))
+                if old.get("check_stability",True):
+                    x,rr=check_fixed_minimum(self.base,x,args.alpha,r["fraction"],
+                          tolerance=old.get("stationarity_tolerance",2e-5),max_escapes=old.get("max_negative_escapes",4))
+                if not rr.get("converged") or not rr.get("stable_fixed_C",True):
+                    raise BranchFailure("replayed seed path failed")
+                if abs(r["fraction"]-seed["fraction"])<=1e-12:
+                    break
+            if (abs(rr["U_J"]-seed["U_J"])>max(1e-8,2e-5*abs(seed["U_J"])) or
+                abs(rr["dU_dC_N"]-seed["solver_force_N"])>max(.002,2e-4*abs(seed["solver_force_N"]))):
+                raise BranchFailure("source seed energy or reaction differs on replay")
+            self.seed=x
+            self.prov["replayed_seed"]=save(args.states,"critical_replay_"+args.out.stem,x)
+            mode="verified_numerical_replay"
+        self.prov.update(seed_mode=mode,source_state=seed["state"],seed_C_mm=seed["C_mm"],seed_h_mm=hseed)
+        self.origin=(seed["C_mm"],hseed)
+
+    @lru_cache(maxsize=2)
+    def model(self,h):
+        # The discrete trial space, geometry, body frame and control rows are
+        # thickness independent. Only material weights and their tangents differ.
+        m=copy.copy(self.base)
+        ratio=h/self.base.h_mm
+        m.h_mm=h
+        m.cm=self.base.cm*ratio
+        m.cb=self.base.cb*ratio**3
+        for name in ("reference_hessian","_reference_solve"):
+            m.__dict__.pop(name,None)
+        return m
+
+    def section(self,c,h):
+        from amplitude_stability import section_diagnostics,stable_tangent,lowest_mode
+        key=(float(c),float(h))
+        if key in self.cache:
+            return self.cache[key]
+        m=self.model(float(h))
+        points=list(self.cache)+[self.origin]
+        near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/(self.h1-self.h0))**2)
+        seed=self.cache[near][0] if near in self.cache else self.seed
+        x,r=m.solve(self.args.alpha,c/m.C0,initial=seed,maxiter=self.cfg["max_fixed_iterations"],
+                    tolerance=self.cfg["stationarity_tolerance"])
+        rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
+                 projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
+        self.records.append(rec)
+        if not r["converged"] or r["min_area_ratio"]<=0 or r["gauge_covariance_min_eig_mm2"]<=0:
+            raise BranchFailure("conditional solve failed on candidate branch")
+        H=m.hessian(x)
+        try:
+            diag=section_diagnostics(H,m.G,m.A,self.args.alpha,m.reference_hessian,spectrum=False)
+            inertia=diag["section_inertia"]
+        except (ArithmeticError,RuntimeError,ValueError):
+            inertia=stable_tangent(H,m.constraints,m.reference_hessian)
+            rec["section_inertia"]=inertia
+            raise BranchFailure("singular or unresolved fixed-C section; possible transverse event")
+        rec["section_inertia"]=inertia
+        if inertia["negative"] or inertia["near_zero"]:
+            v,_=lowest_mode(H,m.constraints,m.reference_hessian,need_vector=False)
+            rec["smallest_conditional_mode"]=v
+            raise BranchFailure("conditional tangent lost positivity; classify transverse event independently")
+        rec["k_N_per_mm"]=float(diag["d2U_dC2_N_per_mm"])
+        # Optional strength of a branch jump, in physical mm, for the evidence.
+        if self.cache:
+            disp=(m.position_basis@(x-seed)).reshape(-1,3)
+            rec["rms_step_mm"]=float(np.sqrt(np.average(np.sum(disp*disp,axis=1),weights=m.w)))
+        self.cache[key]=x,rec
+        return x,rec
+
+    def fold(self):
+        from amplitude_readback import readback_many
+        from run_amplitude import save
+        cfg=self.cfg
+        dc,dh=self.c1-self.c0,self.h1-self.h0
+        def coords(z):
+            return self.c0+dc*z[0],self.h0+dh*z[1]
+        def scaled(z):
+            _,r=self.section(*coords(z))
+            return np.array([r["force_N"],dc*r["k_N_per_mm"]])
+        delta=cfg["fd_fraction_of_window"]
+        def jac(z):
+            columns=[]
+            for i in range(2):
+                zp,zm=z.copy(),z.copy()
+                zp[i]=min(1.,z[i]+delta)
+                zm[i]=max(0.,z[i]-delta)
+                columns.append((scaled(zp)-scaled(zm))/(zp[i]-zm[i]))
+            return np.stack(columns,axis=1)
+        fit=least_squares(scaled,[.5,.5],bounds=([0.,0.],[1.,1.]),jac=jac,
+                          max_nfev=cfg["max_corrector_evaluations"],ftol=1e-11,xtol=1e-10,gtol=1e-10)
+        c,h=coords(fit.x)
+        x,r=self.section(c,h)
+        result=dict(corrector_evaluations=int(fit.nfev),C_mm=float(c),h_mm=float(h),
+                    force_N=r["force_N"],k_N_per_mm=r["k_N_per_mm"],section_inertia=r["section_inertia"])
+        if (abs(r["force_N"])>cfg["force_tolerance_N"] or abs(r["k_N_per_mm"])>cfg["curvature_tolerance_N_per_mm"]
+            or min(*fit.x,*(1.-fit.x))<=2*delta or c<=0):
+            result["status"]="no_verified_interior_radial_fold"
+            return result
+        def derivatives(step):
+            _,cm=self.section(c-step*dc,h)
+            _,cp=self.section(c+step*dc,h)
+            _,hm=self.section(c,h-step*dh)
+            _,hp=self.section(c,h+step*dh)
+            return np.array([(cp["k_N_per_mm"]-cm["k_N_per_mm"])/(2*step*dc),
+                             (hp["force_N"]-hm["force_N"])/(2*step*dh)])
+        d1,d2=derivatives(delta),derivatives(delta/2)
+        dif=np.abs(d2-d1)/np.maximum(np.abs(d2),1e-30)
+        Kc,Fh=d2
+        result.update(dk_dC_N_per_mm2=float(Kc),dforce_dh_N_per_mm=float(Fh),
+                      derivative_step_relative_change=dif.tolist(),
+                      state=save(self.args.states,"critical_"+self.args.out.stem,x))
+        if np.any(dif>cfg["derivative_relative_gate"]) or min(abs(Kc)*dc**2,abs(Fh)*dh)<=cfg["force_tolerance_N"]:
+            result["status"]="degenerate_or_unresolved_force_root"
+            return result
+        # Local normal form predicts real roots on just one side. Check their
+        # actual forces and curvatures, not only the sign of this prediction.
+        side=-np.sign(Fh/Kc)
+        step=min(.05*dh,.3*(h-self.h0),.3*(self.h1-h),
+                 .5*abs(Kc/Fh)*(.35*min(c-self.c0,self.c1-c))**2)
+        if step<=0:
+            result["status"]="missing_two_sided_thickness_room"
+            return result
+        hp=h+side*step
+        hm=h-side*step
+        reach=1.75*np.sqrt(2*abs(Fh/Kc)*step)
+        cm,cp=c-reach,c+reach
+        def forces(test_h):
+            return [self.section(t,test_h)[1]["force_N"] for t in (cm,c,cp)]
+        fp,fm=forces(hp),forces(hm)
+        result.update(double_root_side_probe_h_mm=float(hp),opposite_probe_h_mm=float(hm),
+                      probe_C_mm=[float(cm),float(c),float(cp)],pair_side_forces_N=fp,
+                      opposite_side_forces_N=fm)
+        if not (fp[0]*fp[1]<0 and fp[1]*fp[2]<0 and fm[0]*fm[1]>0 and fm[1]*fm[2]>0):
+            result["status"]="fold_equations_met_but_two_sided_root_pattern_unresolved"
+            return result
+        pair=[]
+        for a,b in ((cm,c),(c,cp)):
+            root=brentq(lambda t:self.section(t,hp)[1]["force_N"],a,b,xtol=1e-7)
+            v,obs=self.section(root,hp)
+            pair.append(dict(C_mm=float(root),U_J=obs["U_J"],force_N=obs["force_N"],
+                             k_N_per_mm=obs["k_N_per_mm"],section_inertia=obs["section_inertia"],
+                             state=save(self.args.states,"critical_"+self.args.out.stem+"_pair"+str(len(pair)),v)))
+        result["verified_pair"]=pair
+        if pair[0]["k_N_per_mm"]*pair[1]["k_N_per_mm"]>=0:
+            result["status"]="two_roots_without_opposite_radial_stability"
+            return result
+        high_min=pair[1]["k_N_per_mm"]>0
+        minimum,saddle=(pair[1],pair[0]) if high_min else (pair[0],pair[1])
+        result["local_barrier_J"]=saddle["U_J"]-minimum["U_J"]
+        result["larger_C_root_is_minimum"]=bool(high_min)
+        result["pair_disappears_as_h_increases"]=bool(side<0)
+        m=self.model(float(h))
+        rb=cfg["independent_readback"]
+        native=readback_many(m,[x],cache=self.args.cache,order=rb["order"],n_angle=rb["n_angle"])[0]
+        theta=np.deg2rad(2*self.args.alpha)
+        Fn=float(native["dU_dqx_N"]*np.cos(theta)+native["dU_dqy_N"]*np.sin(theta))
+        result["native"]=dict(force_N=Fn,projected_residual=native["projected_gradient_dual_norm"],
+                              U_J=native["U_J"],order=rb["order"],n_angle=rb["n_angle"])
+        native_ok=(abs(Fn)<=cfg["force_tolerance_N"] and
+                   native["projected_gradient_dual_norm"]<=cfg["stationarity_tolerance"])
+        result["status"]=("mesh_local_radial_fold" if native_ok and result["local_barrier_J"]>0 else
+                          "solver_fold_native_stationarity_or_barrier_unresolved")
+        result["scope"]="local pair only; arrival at C=0 and connection to the released full-amplitude state require separate continued paths"
+        return result
+
+
+def refine(args,cfg):
+    cat=catalog(args.receipts,cfg)
+    if abs(np.remainder(args.alpha+90.,180.)-90.)<1e-10:
+        return dict(status="natural_A_has_no_finite_collapse_thickness",alpha_deg=args.alpha,size=args.size)
+    lo,hi=args.h_bracket
+    cl,ch=args.C_bracket
+    if not 0<lo<hi or not 0<=cl<ch:
+        raise ValueError("require positive ordered thicknesses and ordered nonnegative physical amplitudes in mm")
+    windows=[w for w in cat["possible_radial_fold_windows"] if
+             abs(w["alpha_deg"]-args.alpha)<1e-10 and w["size"]==args.size and
+             tuple(w["mesh"])==args.mesh and w["direction"]==args.direction and
+             w["h_interval_mm"][0]<=lo and w["h_interval_mm"][1]>=hi and
+             w["C_interval_mm"][0]<ch and w["C_interval_mm"][1]>cl]
+    base=dict(alpha_deg=args.alpha,size=args.size,mesh=list(args.mesh),direction=args.direction,
+              requested_C_bracket_mm=args.C_bracket,requested_h_bracket_mm=args.h_bracket,
+              parameters_sha256=digest(args.parameters),corrector_sha256=digest(Path(__file__)))
+    if not windows:
+        return dict(base,status="no_sampled_pair_count_change_in_supplied_receipts",
+                    claim="no numerical critical thickness inferred")
+    window=min(windows,key=lambda w:abs(np.mean(w["C_interval_mm"])-.5*(cl+ch)))
+    profile=next(p for p in cat["profiles"] if p["receipt"]==window["receipt"])
+    corrector=None
+    try:
+        corrector=Corrector(args,cfg,window,profile)
+        result=corrector.fold()
+    except (BranchFailure,ArithmeticError,RuntimeError,np.linalg.LinAlgError) as exc:
+        result=dict(status="continuation_unresolved",reason=str(exc))
+    if corrector is not None:
+        base.update(provenance=corrector.prov,conditioned_evaluations=corrector.records)
+    return dict(base,candidate_window=window,**result)
+
+
+def compare(a,b,cfg):
+    out=dict(coarse_status=a["status"],fine_status=b["status"],pass_gate=False)
+    identity=("size","alpha_deg","direction","larger_C_root_is_minimum","pair_disappears_as_h_increases")
+    if a["status"]!="mesh_local_radial_fold" or b["status"]!="mesh_local_radial_fold":
+        return dict(out,reason="both levels need independently verified local folds")
+    if any(a[k]!=b[k] for k in identity) or a["mesh"]==b["mesh"]:
+        return dict(out,reason="event identity or distinct mesh condition failed")
+    ac,bc=a["mesh"],b["mesh"]
+    if not (bc[0]>=ac[0] and bc[1]>=ac[1] and bc[2]>=ac[2] and bc[4]>=ac[4] and
+            (ac[3]==0 or 0<bc[3]<=ac[3])):
+        return dict(out,reason="fine space or integration rule is not an ordered refinement")
+    # Barriers are sampled at level-dependent nearby thicknesses. Comparing
+    # those barrier heights as if their controls agreed would be invalid.
+    keys=("C_mm","h_mm","dk_dC_N_per_mm2","dforce_dh_N_per_mm")
+    delta={k:abs(a[k]-b[k])/max(abs(b[k]),1e-30) for k in keys}
+    return dict(out,relative_changes=delta,pass_gate=all(v<=cfg["level_relative_gate"] for v in delta.values()),
+                relative_gate=cfg["level_relative_gate"],scope="paired local fold only, numerical adjacent refinement")
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    sub=p.add_subparsers(dest="command",required=True)
+    for op in ("catalog","refine","compare"):
+        q=sub.add_parser(op)
+        q.add_argument("--out",type=Path,required=True)
+        q.add_argument("--parameters",type=Path,default=DEFAULT)
+        if op in ("catalog","refine"):
+            q.add_argument("--receipts",nargs="+",type=Path,required=True)
+        if op=="refine":
+            q.add_argument("--cache",type=Path,required=True)
+            q.add_argument("--states",type=Path,required=True)
+            q.add_argument("--alpha",type=float,required=True)
+            q.add_argument("--size",choices=("H150","D150"),required=True)
+            q.add_argument("--mesh",type=parse_mesh,required=True)
+            q.add_argument("--h-bracket",type=float,nargs=2,required=True)
+            q.add_argument("--C-bracket",type=float,nargs=2,required=True)
+            q.add_argument("--direction",choices=("from_A","from_B"),default="from_A")
+        if op=="compare":
+            q.add_argument("--coarse",type=Path,required=True)
+            q.add_argument("--fine",type=Path,required=True)
+    args=p.parse_args()
+    cfg=json.loads(args.parameters.read_text())
+    if args.command=="catalog":
+        result=catalog(args.receipts,cfg)
+    elif args.command=="refine":
+        result=refine(args,cfg)
+    else:
+        result=compare(json.loads(args.coarse.read_text()),json.loads(args.fine.read_text()),cfg)
+    dump(args.out,result)
+
+
+if __name__=="__main__":
+    main()
