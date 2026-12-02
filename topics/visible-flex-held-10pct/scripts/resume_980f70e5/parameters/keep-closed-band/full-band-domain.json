@@ -1,0 +1,33 @@
+{
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "seed": "9d29e357604b84e5653582652bcc70ef1880cade87c5bbb0098ca6703804a01e",
+  "spans": 240,
+  "model": "even cosines for the two meridian controls and even sines for the azimuthal control",
+  "parameters_sha256": "09952ffec6563662bddb42b9e91fef507ee8848e4b53d318ad5d1f849c98bae7",
+  "registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "position": "3bebb9fcef3fed0b95e4ab689c85d1a43eb4dedebec252b3f51abd548bb0fbdc",
+  "physical": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+  "summary": "844fe26d571a1e506a44b643273ea3bfcbd114f8e0cc11b0e88e7331fe84f7fe",
+  "source": "627a9bf6e2ee3ae6a0ea874cac2a71211020007c54adfe1a3ec0f1bca3a89104",
+  "material_width": "1164242356071799/2251799813685248",
+  "coefficient_l1_upper": [
+    0.0032709394908478438,
+    0.012309783800340908,
+    7.248830966977925e-05
+  ],
+  "shoulder_speed_bounds": [
+    0.9999999974104912,
+    1.4617096025309528
+  ],
+  "terminal_rotation_denominator_lower": 1.9999996398043878,
+  "terminal_half_angle_upper": 0.0004243793949057556,
+  "terminal_half_angle_derivative_upper": 0.0004086841064518983,
+  "relative_speed_factor_change_upper": 0.0004853069678599318,
+  "full_half_angle_upper": 0.0014340089582947132,
+  "actual_position_padding_upper": 0.002537016289629881,
+  "entire_corrected_radial_speed_lower": 0.9903142014222437,
+  "scope": "For all material angles and all radial coordinates of the concrete C2 band with the exact cap endpoint and exact quintic position correction. Positive radial speed alone does not give area, the transverse metric, curvature or global embedding."
+}
