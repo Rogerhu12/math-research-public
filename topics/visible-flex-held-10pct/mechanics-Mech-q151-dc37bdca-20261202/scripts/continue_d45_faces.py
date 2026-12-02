@@ -74,25 +74,7 @@ def assess_latest(memo, out):
     return memo
 
 
-def main():
-    p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--cache', type=Path, required=True)
-    p.add_argument('--out', type=Path, required=True)
-    p.add_argument('--previous-run', type=Path, required=True)
-    p.add_argument('--previous-directory', type=Path)
-    p.add_argument('--scalar-g4', action='store_true', help='Use the original scalar harmonic calls only for G4 readback')
-    p.add_argument('--K', type=int, choices=(160, 176, 192))
-    a = p.parse_args()
-    a.out.mkdir(parents=True, exist_ok=True)
-    spec = json.loads(a.previous_run.read_text())
-    if a.K is None:
-        a.K = spec['nextK']
-    if a.K not in (160,176,192):
-        raise ValueError('Expected requested K160, K176 or K192')
-    if a.K != spec['K'] + 16:
-        raise ValueError('This job only accepts the immediately following degree')
-    if a.previous_directory and a.previous_directory.resolve() == a.out.resolve():
-        raise ValueError('Use a separate output directory to preserve the original seed')
+def official_predecessor(a,spec):
     receipt_path = solver.HERE.parent / 'results' / 'runs' / str(spec['run']) / 'held-d150-45' / 'run.json'
     receipt_data = receipt_path.read_bytes()
     receipt = json.loads(receipt_data)
@@ -112,10 +94,47 @@ def main():
         raise ValueError('Original continuation state digest mismatch')
     if a.previous_directory and digest((a.previous_directory/'D150-45-adjacent.json').read_bytes()) != spec['summary_sha256']:
         raise ValueError('Original continuation summary digest mismatch')
+    restore_face_reports(a.cache, a.previous_directory, spec, a.out)
+    return spec, state, seed
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--cache', type=Path, required=True)
+    p.add_argument('--out', type=Path, required=True)
+    p.add_argument('--previous-run', type=Path, required=True)
+    source = p.add_mutually_exclusive_group()
+    source.add_argument('--previous-directory', type=Path, help='Exact original artifact unpacked locally')
+    source.add_argument('--regenerated-directory', type=Path, help='Independently recomputed predecessor results')
+    p.add_argument('--regenerated-coarse-g4', type=Path, help='Previous local G4 if it lives in another directory')
+    p.add_argument('--scalar-g4', action='store_true', help='Use the original scalar harmonic calls only for G4 readback')
+    p.add_argument('--K', type=int, choices=(160, 176, 192))
+    a = p.parse_args()
+    a.out.mkdir(parents=True, exist_ok=True)
+    spec = json.loads(a.previous_run.read_text())
+    if a.K is None:
+        a.K = spec['nextK']
+    if a.K not in (160,176,192):
+        raise ValueError('Expected requested K160, K176 or K192')
+    if a.K != spec['K'] + 16:
+        raise ValueError('This job only accepts the immediately following degree')
+    if a.regenerated_coarse_g4 and not a.regenerated_directory:
+        p.error('--regenerated-coarse-g4 requires --regenerated-directory')
+    directory = a.regenerated_directory or a.previous_directory
+    if directory and directory.resolve() == a.out.resolve():
+        raise ValueError('Use a separate output directory to preserve the original seed')
+    if a.regenerated_directory:
+        from d45_regenerated_seed import staged_local_predecessor
+        a.previous_directory = a.regenerated_directory
+        expected_scale = solver.scale_factor(a.cache)[1]
+        spec, state, seed = staged_local_predecessor(a.previous_directory,a.regenerated_coarse_g4,a.out,spec,expected_scale)
+    else:
+        if (a.out/'D150-local-predecessor.json').exists():
+            raise ValueError('Output belongs to a local recomputation')
+        spec, state, seed = official_predecessor(a,spec)
     cached_seed = a.out / spec['state']
     if cached_seed.exists() and digest(cached_seed.read_bytes()) != spec['state_sha256']:
         raise ValueError('An output-directory state conflicts with the authenticated predecessor')
-    restore_face_reports(a.cache, a.previous_directory, spec, a.out)
     summary = a.out / 'D150-45-adjacent.json'
     memo = json.loads(summary.read_text()) if summary.exists() else seed
     reference = next((row for row in memo['levels'] if row['K'] == spec['K']),None)

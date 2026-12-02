@@ -1,0 +1,31 @@
+{
+  "sameNumericalArraysDifferentNPZ": {
+    "acceptedAsLocal": true,
+    "arraysChanged": false,
+    "originalStateSHA256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+    "currentStateSHA256": "a9eb4478d66c9886f8a296f1ff9b0c02cb64752cce667368c605c3b16c94feef",
+    "officialOptimizationRepeated": false,
+    "expectedD150Scale": 0.8268001397201997,
+    "actualStateScale": 0.8268001397201997,
+    "actualInputSHA256": {
+      "D150-45-adjacent.json": "03dc01102753029c796be48307e612b15ff9da1b2f0504e7b0fbe81bfcb90e7c",
+      "D150-K128-G4.json": "ba90634911a44c5b1d4175de75c092002a0d7f946da7d4b7fc0bf965268b9e41",
+      "D150-K144-G4.json": "dbf2adad366f1eea1768ec1c95d032ea583cc5463393d21b09c040d43adfcbe4",
+      "D150-heldPathPositive-extra-s144-u320-k144-m26-w0.05-centralEven-fullLobe.json": "45390f6b6ee2e29bdba4da97a4112c7727a9e99ebfccc45330e2b312e332ec02",
+      "D150-normalized-heldPathPositive-extra-s144-u320-k144-m26-w0.05-centralEven-fullLobe-forward-45.npz": "a9eb4478d66c9886f8a296f1ff9b0c02cb64752cce667368c605c3b16c94feef"
+    }
+  },
+  "mismatchedStoredResidual": {
+    "accepted": false,
+    "exception": "Local optimizer and history must agree on stationary 45-degree state"
+  },
+  "allLocalScaleFieldsChangedToH150": {
+    "NPZScale": 1.0,
+    "coarseG4Scale": 1.0,
+    "fineG4Scale": 1.0,
+    "expectedD150Scale": 0.8268001397201997,
+    "accepted": false,
+    "exception": "Local G4 scale differs from the original geometry D150 scale"
+  },
+  "scope": "Tests intake of a local recomputation; original arrays were repacked, no new equilibrium was computed."
+}

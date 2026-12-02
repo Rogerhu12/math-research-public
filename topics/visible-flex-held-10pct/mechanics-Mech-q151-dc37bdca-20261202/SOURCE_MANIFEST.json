@@ -226,6 +226,19 @@
       "job_id": 143379592872,
       "previous_run": 46841947055,
       "previous_state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9"
+    },
+    {
+      "run": 46862625861,
+      "source_commit": "fe54366590d6ae5d3182cd88c6806f6489e4a23b",
+      "scope": "Read-only original-span G4 for the actual H15045 K80/K96 stationary states; no optimization.",
+      "completion_and_convergence": "Both readbacks succeeded, all original ZIP/member hashes checked. Native energy/torque and stationarity pass; global maxabs-strain differences2.218085%/2.214895% and collar maxabs/VM up to4.606243%/4.534170% fail2%. Original90-degree G4 acceptance is not assigned to45 degrees.",
+      "comparison": "results/h150_45_replay/comparison.json"
+    },
+    {
+      "run": 46863831316,
+      "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
+      "scope": "Independent H15045 K112 and only necessary adjacent refinements from the actual K96 stationary field.",
+      "completion_and_convergence": "Observed in progress, starting K112. No new stationary field or accepted face convergence asserted before actual output."
     }
   ],
   "rule_reads": {
@@ -249,8 +262,10 @@
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T09:44:52.660739+00:00",
     "last_actual_pull_public_UTC": "2026-12-02T09:44:29.456637+00:00",
-    "last_public_actual_pull_UTC": "2026-12-02T10:14:33.300417Z",
-    "last_public_actual_pull_origin_head": "087dad1513bc9bd0c7d96ae98b4df334cf1009a9"
+    "last_public_actual_pull_UTC": "2026-12-02T10:43:27.029909Z",
+    "last_public_actual_pull_origin_head": "f61b92e8a221005c5b957805ad4d8932638e7c56",
+    "last_private_actual_pull_UTC": "2026-12-02T10:41:54.627818Z",
+    "last_private_actual_pull_head": "221da15645279793a19c7830085f7c340cd64650"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
@@ -349,7 +364,8 @@
     },
     "g4_readback": "Default batched harmonic lookup only in held_peak.Basis, using its original120-ring construction and12-ring application; --scalar-g4 restores the original postprocessing. Optimizer basis and material mechanics unchanged.",
     "run": 46858032899,
-    "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f"
+    "source_commit": "e8a2b769e654c9435c3f959e85e24c57a65cb26f",
+    "hash_scope": "source_and_sampling_sha256 describes the exact source_commit of the running official K160 job; later local-input-only revisions are listed in D150_45_local_regeneration."
   },
   "D150_45_g4_basis_check": {
     "scope": "Read-only G4 basis construction, without changing the optimizer Basis. At K160/M28 and K192/M32 the five-ring basis matrices and original sliced-block six jets are exactly equal under the checked SciPy1.17.0 implementation. Original held_peak already constructs at most120 radial rings per block.",
@@ -357,5 +373,23 @@
       "scripts/check_d45_g4_basis.py": "7a4310ab8c90ebe0c0e01f6e98da2b41ba50c9e5cf0161e91411f718982e3c84",
       "results/d45_high_order_g4_basis_check.json": "90c455e95b98740dbf30ccb0065b6aeafd92c36a81e5afc79a476f3e6d6dd1ee"
     }
+  },
+  "D150_45_local_regeneration": {
+    "scope": "Separate local floating-point provenance; original official input hashes remain strict. Validation repacks actual arrays without optimizing, rejects inconsistent residuals and same-wrong H150 scale.",
+    "filesSHA256": {
+      "scripts/continue_d45_faces.py": "5af2252dedbeb617b879abaa6dc856d6eb38236568d776ff5726f2bd5449b8e3",
+      "scripts/d45_regenerated_seed.py": "2c6abbd14de75a0ce94633256493d04431f32bebed7d5f3d53fc23c34622c95d",
+      "scripts/check_regenerated_d45_input.py": "9c8357a4416497177f4bfc81f1cd5beb3d63c4713689dad65faff3b46e51e8d9",
+      "notes/D45_LOCAL_REGENERATION.md": "6bd4bf592b7ae5de07be544d0e79ac45f32d0cf0c0037a63caddbdab58b58206",
+      "results/d45_regenerated_input_validation.json": "5c146509ec873ced26c4588cd95e49f1caac462214008e37d62118e1698389c1",
+      "parameters/d45_continuations/K144_to_K160.json": "af3afaa04552acfc5fff6c2c0a4ba0158c76797c53011bee11b98af29837abf6"
+    }
+  },
+  "H150_45_readback_scope_correction": {
+    "originalRun": 46743470285,
+    "readbackRun": 46862625861,
+    "comparisonSHA256": "f3a5b8e25b8ad588fd9e112666890db3edea1fccb0776cc7bae3f74450447063",
+    "localInterruption": "results/h150_45_local_readback_interruption.json",
+    "note": "The original H150 crosscheck surface columns refer only to90 degrees. Preserve its bytes, correct the interpretive scope, and refine only unresolved45-degree quantities."
   }
 }
