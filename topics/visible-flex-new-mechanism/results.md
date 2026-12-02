@@ -279,3 +279,5 @@
 - [真Frenet带的边界连接数为2，中心圈在任何含它的定向环面上本质](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)：46964155928实际全图与整同伦证明，解除真双rim拓扑前提，未替代共g或全时几何。
 
 - [R938 全帽有限Green、所有奇偶模与真实极盘的全幅共振公差](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)：3c859已根/exact核，零signed2326的指定内极盘合矩<.014；完整有限解和全k逆界仍开。
+
+- [首次熵接入产生精确包含宏观真带的闭C²嵌入环面](results/the-first-entropic-graft-is-a-closed-C2-carrier-of-the-macroscopic-genuine-ribbon.md)：46969789619真实.03接入过、新整面D和条件材比>.3；接入后reach/共g仍开，首肩d961已配置。

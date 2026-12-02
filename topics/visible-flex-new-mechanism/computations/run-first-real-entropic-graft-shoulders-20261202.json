@@ -1,0 +1,80 @@
+{
+  "identity": "First true-shoulder geometry and normal rays on the certified physically grafted closed torus",
+  "source_script": "scripts/torsion_helix_entropic_graft_shoulders.py",
+  "source_git_blob": "d961eae38ec6045721aa1213b37a42277bb904ea",
+  "dependency_blobs": {
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752"
+  },
+  "artifacts": {
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "local": {
+      "run": 46964156517,
+      "job": 143760226452,
+      "artifact": 15650830881,
+      "bytes": 7399,
+      "sha256": "02f1da19855ae596178f5e541a0a76b06f152f5eac6ebc2cf7053203739b8956",
+      "summary_sha256": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff"
+    }
+  },
+  "saved_states": {
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    }
+  },
+  "argv": [
+    "--graft-return",
+    "received/graft.json",
+    "--regular-state",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--finite-archive",
+    "received/skin-states/exact_finite.npz",
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--local-return",
+    "received/local.json",
+    "--ns",
+    "72",
+    "--nu",
+    "9",
+    "--normal-ray-samples",
+    "9",
+    "--biases",
+    "0",
+    "--output",
+    "result"
+  ],
+  "kind": "actual_entropic_graft_shoulder_geometry",
+  "scope": "The addressed parent proves only the .03 shoulder with central protection .015. Evaluate its actual two-sided Gibbs roots, differential forms, complete closed-surface diameter scale, pointwise curvature seeds and normal-ray conditions at zero profile bias. Retain the returned physical state for the independent directed curvature entry. No repeat of smoothing, parent reach or finite triangulation. The spline-frame and point curvature outputs are samples, while whole-ray flags retain their explicit hypotheses."
+}
