@@ -91,7 +91,21 @@ struct Solver{
     bool eligible(const Site& p,const B& a){
         if(!normal_filter||!p.kind)return true;
         if(!overlaps(p.dual,a)){normal_prunes++;return false;}
-        if(p.kind==1)return true;
+        if(p.kind==1){
+            // The ds slot stores the full directed unit-normal box for interiors.
+            for(int j=0;j<3;j++){
+                int k=(j+1)%3;
+                auto product=[&](int i,int l){
+                    I x=a.lo[i]-p.cap.hi[i],y=a.hi[i]-p.cap.lo[i];
+                    std::array<I,4> t{{x*p.ds.lo[l],x*p.ds.hi[l],y*p.ds.lo[l],y*p.ds.hi[l]}};
+                    return std::array<I,2>{{*std::min_element(t.begin(),t.end()),*std::max_element(t.begin(),t.end())}};
+                };
+                auto u=product(j,k),v=product(k,j);
+                if(u[0]>v[1]||v[0]>u[1]){normal_prunes++;return false;}
+            }
+            if(dotbox(a,p.cap,p.ds)[0]>0){normal_prunes++;return false;}
+            return true;
+        }
         const auto f=dotbox(a,p.cap,p.ds);
         if(f[0]>0||f[1]<0){stationary_prunes++;return false;}
         const auto g=dotbox(a,p.cap,p.du);
