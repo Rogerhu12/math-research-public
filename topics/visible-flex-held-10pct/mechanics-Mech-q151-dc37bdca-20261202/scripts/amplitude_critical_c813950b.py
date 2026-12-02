@@ -369,6 +369,9 @@ class Corrector:
             H=tangents[0]
             if H is None:
                 raise BranchFailure("native tangent unavailable after correction")
+            if self.quad_config is not None and (not rec["native_quadrature_identity"] or
+                    audit.get("hessian_quadrature_identity")!=rec["native_quadrature_identity"]):
+                raise BranchFailure("native Hessian and gradient have different quadrature identity")
         else:
             H=m.hessian(x)
             rec["energy_and_tangent"]="solver_quadrature"
@@ -384,8 +387,13 @@ class Corrector:
             v,_=lowest_mode(H,m.constraints,m.reference_hessian,need_vector=False)
             rec["smallest_conditional_mode"]=v
             raise BranchFailure("conditional tangent lost positivity; classify transverse event independently")
+        if not inertia.get("full_inertia_checked") or inertia.get("positive")!=m.n-m.constraints.shape[0]:
+            raise BranchFailure("complete conditional tangent inertia unresolved at the selected section")
         rec["k_N_per_mm"]=float(diag["d2U_dC2_N_per_mm"])
         if native:
+            from amplitude_native_reference_c813950b import sparse_sha,state_sha
+            rec.update(native_tangent_state_sha256=state_sha(x),native_tangent_sha256=sparse_sha(H),
+                       native_tangent_quadrature_identity=audit.get("hessian_quadrature_identity"))
             self.responses[key]=(x.copy(),diag["dX_dC"])
             if getattr(self.args,"native_jacobian",False):
                 self.latest_tangent=(key,x.copy(),H)
