@@ -93,3 +93,11 @@ jobs:
           sha256sum "$input"
           python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --meridian 601 --angular 97
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --meridian 907 --angular 127
+      - name: Propagate the two actual cuffs on that same full metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_shots.py"
+          sha256sum "$input"
+          python "$input" --angular 128 --cut 28 --rate 4096 --metric-rows 2048
+          python "$input" --angular 192 --cut 48 --rate 8192 --metric-rows 4096
