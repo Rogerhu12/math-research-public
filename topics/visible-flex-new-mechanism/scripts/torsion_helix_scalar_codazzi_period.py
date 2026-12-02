@@ -23,7 +23,7 @@ from scipy.optimize import least_squares
 import torsion_helix_rolling_center_whole_bvp as roll
 import torsion_full_torus_periodic_fit as geom
 from torsion_long_rail_scalar_closure_scan import Q0, smoothstep
-from torsion_hodge_material_flow import Checkpoint, periodic
+from torsion_hodge_material_flow import periodic
 
 TAU=2*np.pi
 
@@ -296,7 +296,7 @@ def main():
             max(abs(u) for u in opts.initial_twists)>.495 or any(abs(s)!=1 for s in opts.background_signs)):
         ap.error('Invalid torus mesh, angular bandwidth, or admissible twist')
     start=time.perf_counter_ns()
-    cp=Checkpoint(opts.checkpoint_file)
+    cp=roll.ScientificCheckpoint(opts.checkpoint_file)
     try:
         row=next(q for q in roll.RECORDS if q['index']==opts.core)
         core=roll.Core(row)
@@ -367,7 +367,7 @@ def main():
               flux=-1.,transport_control=controls,coarse_attempts=len(progress),coarse_progress=progress,final=final,
               science_ns=time.perf_counter_ns()-start,
               limits='Direct scalar Gauss, Euclidean seam, transported tangent and signed curvature are measured separately. Two half-clouds need seam and immersion before they constitute any closed embedded surface.')
-        print(json.dumps(geom.convert(result),allow_nan=False,sort_keys=True),flush=True)
+        print(json.dumps(roll.json_safe(result),allow_nan=False,sort_keys=True),flush=True)
     finally:
         cp.close()
         print('CODAZZI_HALF_PERIOD_EXECUTION_NS',time.perf_counter_ns()-start,flush=True)
