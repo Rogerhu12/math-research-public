@@ -127,7 +127,7 @@ def main():
             for v in labels:
                 if v not in cache:cache[v]=R.line(v)
             a=max(labels,key=lambda v:cache[v][0]);b=min(labels,key=lambda v:cache[v][1]);c=max(labels,key=lambda v:cache[v][2])
-            U=cache[a][0];low=cache[b][1];gap=cache[c][2];G=2*upper_sqrt(gap)
+            U=cache[a][0];low=cache[b][1];gap=cache[c][2];G=2*upper_sqrt(2*gap)
             hs=R.L/(2*R.ns);hu=w/num;spd=upper_sqrt(1+w*w);ell=spd*hs+hu
             # Pss = k N - u (k T + B) up to sign, so |Pss| <= K*sqrt(1+u²)+|u|.
             # P_s and P_u are orthogonal to n, including at all true cloud nodes.
