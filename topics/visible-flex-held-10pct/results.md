@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)：已证明同一keep原g上从真实完整空间共边定义的Gauss–Codazzi精确周期嵌入领，宽>2.88085656e−7、完整Euclidean二jet无缝；其余帽/肩全径继续。
+
 - [R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)：已证明同一真实M48外Cauchy数据在57/200≤r≤R整个正则环上原未除S的全部角Galerkin序列收敛，给统一正域/曲率及显式指数角尾；未替代内边界条件和全闭族。
 
 - [R206](results/R206-an-exact-periodic-analytic-annulus-at-the-returned-physical-rim.md)：已证明实际M48物理端口经唯一约3.00357e−11均坡校正后，原全角Darboux存在准确周期嵌入等距小环，宽>1.7285e−6、完整非均高度/坡保持；全帽/闭族继续。

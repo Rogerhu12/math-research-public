@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **a1247d6d37ab75977c29b474f92d7d8568541fc3**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
+公开读头 **1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
 
-根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/daf2c3cd5505e302abd7cf073ae4d4cc7170381e/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
+根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/d32a1e988ce35d10fcb922bae099dacd0f824fd0/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：224182633a1cde4aaba303e453d9ed1349e824ab、fa0a95e4e175de96e00964c071820d20b799863f、dd670fab43ae540d38a6ab700c108bdb835ac27b、a1247d6d37ab75977c29b474f92d7d8568541fc3。
+本次续接重推规则读头（双README空差）：a1247d6d37ab75977c29b474f92d7d8568541fc3、1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad。
 
 ## 1. keep同g完整闭族：当前主要路线
 
@@ -20,13 +20,13 @@
 
 新全域全时marked metric≤**1.998203182086621e−7**，旧fe26真点≥**2.1155653845308574e−7**，严格实际下降≥1.1736220244423635e−8。新全肩support≥.4563141/radius≤1.4945609021/|κ|≤3.288020684；帽|κ|<3.2。D≤2.9891218041566283，reach/D≥.10057311823400959，δmat/D≥.10026721532477255，0<δE≤8.121086425781251e−76，四固定标记原峰曲率仍严格高于全无标记面。[五时刻同材料网及时间源](notes/2026-12-02-980f70e5-labelled-single-chart-meshes.md)已推，单个≤2364487字节；16/32/64真实中点误差近4倍下降，赤道另有严格全角全时C²时间界。工作流正启动分档恢复/存完整双场和网格。
 
-当前1e−5平极盘对原g仍有正误差；下一实际32径/更高角求解、缩盘和双方共享端口继续。固定原g与全部物理参数不变，不能将盒加细或缩正修补当收敛。新共同边曲线已真实归一周长：缩放约.9999999806142943，E μ²κ²−1全圈严格>.00199405565、负B分支不零；准确共边的Gram/一阶兼容已有公式。完整Gauss–Codazzi两侧Cauchy（R208在做）及全径延伸仍待。runs牵头真形状精化，geometry接共同端口。
+当前1e−5平极盘对原g仍有正误差；下一实际32径/更高角求解、缩盘和双方共享端口继续。固定原g与全部物理参数不变，不能将盒加细或缩正修补当收敛。新共同边曲线已真实归一周长：缩放约.9999999806142943，E μ²κ²−1全圈严格>.00199405565、负B分支不零；准确共边的Gram/一阶兼容已有公式。[R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)已证实际keep共边完整空间二jet的精确周期嵌入领，宽>2.88085656e−7；真全径延伸仍待。runs牵头真形状精化，geometry接共同端口。
 
 ## 2. 原固定g深层精化
 
-旧fieldf51939c9…、g7dbece97…的16–256五档原根/全FJ/quad/物理已推；128→256坡差5.733030895e−7。512 run46858565945已全部返回：native15614809677、physical15622250119，root完整46+21成员/全原行/自身物理矩阵已核；真正256→512坡差3.631643633039694e−8，缩15.786325626倍。原行7.941631637e−11、quad scaled1.89655e−23。源held10-work/verify_radial_physical_return.py（e16c4ddb…）及六档说明待推；物理2efd15384d77a3e5e5a2db1ac8e993ee42f0db6d250d49a6335c7e8eeeed9fb7。大输入在Actions，不重解旧根。
+旧fieldf51939c9…、g7dbece97…的16–256五档已推。512原根/1152 FJ/quad/物理完整返，root全验证，256→512坡差3.631643633039694e−8。1024 run46882221033也全部成功：完整art15632830389 ZIP a3362c41806d59b142d2ba9c62679615f5c5c4c787658ea3af7bd7aab43b1737；root从原成员重建两个真正物理矩阵，512→1024坡差**2.1234386171631315e−9**（再缩约17.1倍），非均二阶8.96581026864573e−12，恒等行零。原完整来源见前H；七档说明及verify_radial_physical_return.py待推，结果held10-work/rk512-1024-verified.json。
 
-1024 run46882221033全部成功，完整物理art15632830389已返回；2048 run46905368935原根已成功，七个144分组继续；第三组下载后缺输入清单失败，[独立恢复第三组](notes/2026-12-02-980f70e5-rk2048-original-part3-recovery.md)已推入口，仅原冻结输入/new index3，完成后取旧七组继续全部物理返回；CLI重跑job因PAT权限403，未借旧根冒新。1024接受工件15610790461的16成员已核，不用旧矩阵冒新FJ。
+2048 run46905368935原根已成功，七个144阶段原FJ继续。第三组下载后缺清单，在任何原FJ前失败；CLI重跑403。[只恢复缺组的入口](notes/2026-12-02-980f70e5-rk2048-original-part3-recovery.md)已推d32a1e98，从原冻结输入15633630774做index3，再与旧七组及原static15634070507合并，原根不重算。
 
 ## 3. a253高角/径正规支与严格角收敛
 
@@ -35,7 +35,7 @@
 各自真新1152/FJ/quad/全环重装46917810107全部success；M40 physical15627267114、M48 physical15628616012。全环原残差不变、内p缝约3.927e−15。M48真肩46917810110/art15626850497；M40 CPU恢复46920736100/art15628750109，均543节点，坡约.000760019、二阶约.001308598，未闭合。[完整中心](notes/2026-12-02-980f70e5-high-radial-complete-physical-centers.md)已推。正域L1→9012 runs **46926134389/46926134488**仍推进，保全部原节点/原方程/边界，τ=1时真验S/D。新M48自身48H全环+全肩列run **46927406557** 已success，geometry正读回并用新列。
 
 **[R206](results/R206-an-exact-periodic-analytic-annulus-at-the-returned-physical-rim.md)已登记**：实际M48外端只改均坡δ∈(3.00356750488,3.00357055664)e−11，原全角Darboux给精确周期嵌入等距小环，CK显式宽>1.7285e−6、二jet差<8.745e−11；root全文/源已读，独立有理证字同894bddeb…。
-**[R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)已登记**：同一准确外Cauchy数据的原未除S角Galerkin全序列，在固定57/200≤r≤R整个环严格收敛，宽>.00999999999999998、|κ|<.54、全序列误差≤3.375e12 exp[−.01(M+1)]；root全文/源已读。该环不代完整内BVP/闭面。proof/源在held10-geometry-recovered/results及angle-arc/radial-successor。
+**[R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)已登记**：同一准确外Cauchy数据的原未除S角Galerkin全序列，在固定57/200≤r≤R整个环严格收敛，宽>.00999999999999998、|κ|<.54、全序列误差≤3.375e12 exp[−.01(M+1)]；root全文/源已读。该环不代完整内BVP/闭面。源和完整证明已入库。
 
 ## 4. R202自己的45与0f49
 
