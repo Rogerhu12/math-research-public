@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**c3-five-time：** 同g真实五时间列5610控制、保留14网，两步439.474920→370.755068→363.433453ppm；8f19自己的两整圈、全时嵌入/材料/δE有效。随后有向真曲率×自身初弦>10.0115排其整场10%reach，此排除不撤销局部圈证。 [详证](notes/2026-12-02-2f975-fixed-five-time-fibers-and-two-whole-circles.md)
+
 **c3-two-phases：** 同一完整g89388放开双角相、2244真实变量；12保留网440.271280→439.474920ppm。11f919自身两条曲壁v=1/40完整周角和全时间II严格负定，各精确质量1；未证全Gram或新管。 [详证](notes/2026-12-02-2f975-fixed-c3-quadratures-and-two-whole-time-circles.md)
 
 **R477 新固定完整输入：** [实际三扇非平面rim与六步时空场](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)已付闭C²、自己的全时嵌入/D/材料/δE；新g89388不再变化。后继C3双相/五真时间列及离网曲率恢复持续，自己的完整管/Gram仍待。
