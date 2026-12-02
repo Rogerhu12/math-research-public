@@ -9,6 +9,8 @@
 
 最近实际public pull为19:23:52 UTC / ef25b2b02faf14f670e6a740c4c2fe7536b340f6；旧内联3316/job143680354606重放首b22冲突失败，双README立查未变，不能冒最近成功。旧a1fc/job143673436474在19:23:29同样失败，art15644361561/1083B ZIP4804f2c0…。下一actual pull不晚20:23 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均全文读；每pull含NFF立查，变只读diff立从新规。
 
+20:20:20 UTC接口只读核main 66692298fa45000d77866c543955117a90ceeb95，根/题两README blob仍同上；20:20:01私QUEUE仍本会话进行中。此检查不是实际pull，19:23实际记录和20:23期限未改。
+
 无可挂终端，Actions真partial clone/pull --rebase/push；connector只暂存源/证明/config。native28fb只自动合并逐字核定的两pull字段，实质双改输出三个版本供具体合并；d065版本串行组已含修复。46950413777/job143709721771及46949844679/job143713052073于20:03:14仍queued。所有新研究在astra-4fe8b2c7-analytic-frame-lock-and-rational-interface待真main；不可写成已main。非快进立即真pull/recheck/retry/no force。
 
 完整证明直接results，缺口open；科学全部Actions，外内重叠fee不相加。只源/config/run/hash/短note/必要小态入git，不存可重算全档。H<10KB/open<30KB/md<100KB/topic<200MB。[本页前状态逐字归档](notes/2026-12-02-state-before-levi-civita-and-transfer-adjoints.md)保全部旧hash、费用、失败、同步读头及更早归档链；旧义务持续，不重复已登记计算。
