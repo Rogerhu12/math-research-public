@@ -1,1 +1,73 @@
-{"status": "native_correction_in_progress", "iteration": 3, "histories": [[{"iteration": 0, "step": 1.0, "before_J": 0.046097984150344946, "after_J": 0.04437021885160125, "before_dual": 2.195346497299436, "after_dual": 0.16136247765278153, "direction_tangent": "compact", "status": "accepted_original_span_descent"}, {"iteration": 1, "step": 1.0, "before_J": 0.04437021885160125, "after_J": 0.044366173386245294, "before_dual": 0.16136247765278153, "after_dual": 0.0002111427230504867, "direction_tangent": "compact", "status": "accepted_original_span_descent"}, {"iteration": 2, "step": 1.0, "before_J": 0.044366173386245294, "after_J": 0.044366173347393324, "before_dual": 0.0002111427230504867, "after_dual": 3.1771495657629987e-07, "direction_tangent": "compact", "status": "accepted_original_span_descent"}]], "elapsed_s": 495.19598412513733}
+{
+  "status": "native_correction_finished",
+  "audits": [
+    {
+      "initial_native_energy_J": 0.046097984150344946,
+      "final_native_energy_J": 0.044366173347393324,
+      "initial_native_dual": 2.195346497299436,
+      "final_native_dual": 3.1771495657629987e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.046097984150344946,
+          "after_J": 0.04437021885160125,
+          "before_dual": 2.195346497299436,
+          "after_dual": 0.16136247765278153,
+          "direction_tangent": "compact",
+          "status": "accepted_original_span_descent"
+        },
+        {
+          "iteration": 1,
+          "step": 1.0,
+          "before_J": 0.04437021885160125,
+          "after_J": 0.044366173386245294,
+          "before_dual": 0.16136247765278153,
+          "after_dual": 0.0002111427230504867,
+          "direction_tangent": "compact",
+          "status": "accepted_original_span_descent"
+        },
+        {
+          "iteration": 2,
+          "step": 1.0,
+          "before_J": 0.044366173386245294,
+          "after_J": 0.044366173347393324,
+          "before_dual": 0.0002111427230504867,
+          "after_dual": 3.1771495657629987e-07,
+          "direction_tangent": "compact",
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 30,
+        "fraction": 0.0
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "native_newton_directions": 0,
+      "final_peak_search": false,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 9062,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    }
+  ],
+  "elapsed_s": 840.0773577690125
+}
