@@ -1,0 +1,16 @@
+{
+  "session": "Mech-q151-c813950b-20261202",
+  "purpose": "Candidate-driven free natural-A radial fold and boundary diagnostics",
+  "stationarity_tolerance": 0.000002,
+  "force_tolerance_N": 0.0001,
+  "curvature_tolerance_N_per_mm": 0.0001,
+  "level_relative_gate": 0.02,
+  "fd_fraction_of_window": 0.002,
+  "derivative_relative_gate": 0.02,
+  "independent_readback": {
+    "order": 4,
+    "n_angle": 128
+  },
+  "max_fixed_iterations": 90,
+  "max_corrector_evaluations": 36
+}
