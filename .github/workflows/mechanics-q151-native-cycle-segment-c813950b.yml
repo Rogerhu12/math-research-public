@@ -30,6 +30,10 @@ on:
         description: Optional full numerical commit; continuing segments inherit their parent commit
         required: false
         type: string
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_native_cycle_launch_c813950b.json
 permissions:
   contents: write
   actions: read
@@ -62,12 +66,38 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Read the explicit continuation request on a push
+        if: github.event_name == 'push'
+        run: |
+          python - <<'PYCODE'
+          import json,os,re
+          from pathlib import Path
+          task=Path(os.environ["TASK"])
+          request=json.loads((task/"parameters/amplitude_native_cycle_launch_c813950b.json").read_text())
+          source=request["source_ref"]
+          assert re.fullmatch("[0-9a-f]{40}",source)
+          checked=json.loads((task/request["software_check_receipt"]).read_text())
+          assert checked["status"]=="passed" and checked["test_source_commit"]==source
+          assert any(x["name"]=="native_cycle" and x["passed"] for x in checked["checks"])
+          assert re.fullmatch("[A-Za-z0-9_.-]+",request["case_id"])
+          assert re.fullmatch("[A-Za-z0-9_.-]+",request["level"])
+          assert 0<float(request["step_deg"])<=30
+          resume=str(request.get("resume_run_id",""))
+          assert not resume or resume.isdigit()
+          values=dict(CYCLE_CASE=request["case_id"],CYCLE_LEVEL=request["level"],
+              CYCLE_STEP=str(request["step_deg"]),CYCLE_OPTIONS=json.dumps(request.get("options",{}),separators=(",",":")),
+              RESUME_ID=resume,SOURCE_REF=source)
+          with open(os.environ["GITHUB_ENV"],"a") as stream:
+              for key,value in values.items():
+                  assert "\n" not in value and "\r" not in value
+                  stream.write(key+"="+value+"\n")
+          PYCODE
       - uses: actions/download-artifact@v4
-        if: inputs.resume_run_id != ''
+        if: env.RESUME_ID != ''
         with:
           github-token: ${{ github.token }}
-          run-id: ${{ inputs.resume_run_id }}
-          name: q151-c813950b-native-cycle-${{ inputs.resume_run_id }}
+          run-id: ${{ env.RESUME_ID }}
+          name: q151-c813950b-native-cycle-${{ env.RESUME_ID }}
           path: ${{ runner.temp }}/q151-segment/bundle
       - name: Verify archived states and pin numerical source
         run: |
