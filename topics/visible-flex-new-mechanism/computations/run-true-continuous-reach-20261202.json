@@ -1,10 +1,10 @@
 {
-  "identity": "Resume the actual unresolved continuous dual frontier with exact BVH and fine addressed panels",
+  "identity": "Resume actual continuous dual frontier with true active stationary boundaries and negative normal interior sheet",
   "source_script": "scripts/torsion_helix_true_continuous_reach.py",
-  "source_git_blob": "0e1bf9079e1c3bfc89bdac64ec480cdeff79047b",
-  "source_commit": "4a7c4c165eb335a9df657b3e1b9bf8266db498f2",
+  "source_git_blob": "f67bc64a317a25251b513c3d9525ba3b1eb746cd",
+  "source_commit": "b29de92184650642b7e26a092b36ff1509a7b02e",
   "dependency_blobs": {
-    "scripts/torsion_helix_continuous_power_boxes.cpp": "2bfe26e9a9dc58a279a2e2175237c341b56c119e"
+    "scripts/torsion_helix_continuous_power_boxes.cpp": "cd7f0c6453db98976d40cf433c5d9c1469f0a73b"
   },
   "artifacts": {
     "support": {
@@ -16,12 +16,28 @@
       "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
     },
     "prior": {
-      "run": 46923343340,
-      "job": 143610992571,
-      "artifact": 15630455917,
-      "bytes": 2243870,
-      "sha256": "14fdf1f7b5093ea4e86fd5f9997ab1b2a344b7168a1e9c0415f5002e949122ce",
-      "summary_sha256": "17dddb66f1566a7174358fa0969f1c5af321d9200c47b9b64cf2e1762b382d50"
+      "run": 46925676727,
+      "job": 143619635573,
+      "artifact": 15629223971,
+      "bytes": 11748715,
+      "sha256": "3446af5157ed3c3c8158f0a86e3e872a3ce95d957634dcc20fd1d486d55b88e0",
+      "summary_sha256": "da54233d85248dd6a51b5f0c4ccf832964ebe5364e2f6d196450a6fc044da024"
+    },
+    "pair": {
+      "run": 46921962065,
+      "job": 143605768905,
+      "artifact": 15628196663,
+      "bytes": 2739,
+      "sha256": "9bc335d17c8d1cc6af8b2948a4de6523263912e01231ba08f03adbd59abd1ea7",
+      "summary_sha256": "4004ff3aa83a9417195367f5d0dba89ea19e9d373ed0702fefc7f2ef05e22619"
+    },
+    "material": {
+      "run": 46925676845,
+      "job": 143619636072,
+      "artifact": 15631019114,
+      "bytes": 2036,
+      "sha256": "89a7f48747f46fef587ad07ec82f89162978e03cb1ca7319c032dac324bf2789",
+      "summary_sha256": "f889fb5365303c0ac4ab2c41ffde93ebabf4c39cd3ab6384dd8fe976ab78a06d"
     }
   },
   "saved_states": {
@@ -31,7 +47,7 @@
     },
     "prior": {
       "name": "frontier.txt",
-      "sha256": "6278b067951e85bb6a5dac3f5cdb6de9d6035f3360869878d55bd84cb21a8c0b"
+      "sha256": "a6b0a9f71c2a83d0042465d62c9f9647032254f59d04a469bd5bce5d2314f6d6"
     }
   },
   "argv": [
@@ -58,15 +74,19 @@
     "--bits",
     "22",
     "--coalesce-depth",
-    "24",
+    "-1",
     "--depth",
-    "23",
+    "16",
     "--budget",
-    "5000000",
+    "8000000",
     "--fit-rounds",
-    "13"
+    "13",
+    "--pair-return",
+    "received/pair.json",
+    "--material-return",
+    "received/material.json"
   ],
   "compile_cpp": "scripts/torsion_helix_continuous_power_boxes.cpp",
   "kind": "continuous_reach",
-  "scope": "Restore exactly the same continuous geometry, target, original root provenance and all 409842 unresolved boxes. Coalesce only to covering local ancestors of these unresolved boxes; never restart the entire domain. Refine continuum panels to stride1/1. A static exact distance-power BVH retains every possible active generator and a genuine-site uniform upper bound; all final exclusions remain the existing exact integer inequalities. Every new unresolved box is saved. No nonempty frontier is a proof of small reach."
+  "scope": "Directly resume all 2161392 actually unresolved boxes, with the identical geometry/target. Do not coalesce or revisit the full root. Constant-weight original interior active generators must lie on the negative normal sheet; separate genuine boundary segments retain their exact tangency and one-sided derivative signs. Every actual site remains available as a power upper witness. The full original rolling proof and all capped auxiliary support inequalities are addressed prerequisites. All exclusions use exact integer arithmetic."
 }
