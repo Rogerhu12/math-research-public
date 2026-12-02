@@ -9,7 +9,7 @@
 root已官读native46982326058/job143826774841：两次pull返回0，22:43:11真push fb5c5078715a4d22649249195ca2d507355f0198，科学0。art15664002645/765B ZIP sha256 4e6e255040ae3fdfe89033d866a7b5f2604af591508a5bee2e9519d25eb57c0b。下一actual≤23:43:09 UTC；ARM95d06d/run46987557376仍保留，不重复调度。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull包括失败/NFF立查；变只读diff立从新规并记commit。API根8小UTF8发表不算pull；不force。旧冲突/延期完整保留，不改写为成功。
 
-[本次完整旧H](notes/2026-12-02-state-before-the-single-static-stadium-and-fermi-equations.md)保存全部较早哈希、成本和archive链；[完整open历史](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)量词仍有效。逐条log在log-2026-12-02-late.md，两个旧log冻结完整保留。科学只公开Actions；源/config/哈希/必要态入Git，内时包含于外时不相加。H<10KB/open<30KB/md<100KB/topic<200MB。root每新结果官读/独核；并行ultra同级独立复核。
+[本次完整旧H](notes/2026-12-02-state-before-the-first-complete-nonfourier-static-input.md)保存全部较早哈希、成本和archive链；[完整open历史](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)量词仍有效。逐条log在log-2026-12-02-late.md，两个旧log冻结完整保留。科学只公开Actions；源/config/哈希/必要态入Git，内时包含于外时不相加。H<10KB/open<30KB/md<100KB/topic<200MB。root每新结果官读/独核；并行ultra同级独立复核。
 
 ## 所有完成标准必须同一族同时核
 
@@ -27,7 +27,8 @@ root已官读native46982326058/job143826774841：两次pull返回0，22:43:11真
 ## 单静态近stadium新方向
 
 [真实厚腰载体/五标与单时完整方程](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md)bff60已root核：真实smoothed curvature非截尾，minκ=1e−4两圆弧长>2，实体D<3.05、reach≥.34、quarter-label位移>1.0009。小五标给真实δE和全时几何余量；ring相对Gram>.0135，明确未过共g。
-新独立p=cosθ、三段v=θ′与真单位球尾已固定定义，K从O(t^6)起、含负区、|K|<2.44、所有腰弦1-Lip必要条件过。只求一个非轴闭嵌入且g有圆周作用，再移相/标记；不要求从旋转参考走一条有限幅支。exact/cap完整消去所有Codazzi与真实polar正则后只解全Gauss。[首有限角空间硬障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)d2cd根独核：真实双常κ而m,n有限三角多项式时任何正K都不能精确Gauss；k≤32、规定|II|≤4则球缝uniform Gauss误差>.23。旧c890和首cfg/wf未发表未run。567d新全nonFourier三型/π逆列正独审，真正移开该限制；真XYZ法向已修，不借规定二型。
+[全真腰/球盘的单静态Gauss](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md)30483与397982/cd13/6ec9首实际输入已root+cap核并提交：同一p=cosθ、真球尾、全部Codazzi/非截断κ/两极三迹保留；β、β窄宽差、α/κ全进入l,m,n，π周期逆无角截断。两紧支列确能消整球缝原κ源，肩上Gauss仍待解。两拟合层后冻结全部系数再独立空间/quad/XYZ精化；物理法向/曲率来自真实位置导数，尚无全Gauss/闭合/厚度结果。
+[d2cd试空间障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)已严证旧m,n有限三角类在正K不能精确、k≤32/B≤4时e>.23；旧c890未run。新负K入口整圈非线性局部存在稿正由exact/cap复核，远帽闭合另做；不用未证的退化椭圆唯一性排材料。
 
 ## R938其它真实输入
 
