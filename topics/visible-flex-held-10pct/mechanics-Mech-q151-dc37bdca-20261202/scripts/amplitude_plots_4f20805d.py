@@ -51,6 +51,8 @@ def save_plot(fig,out,key,records,approved,manifest,detail,top=.88):
         locator='/'.join(parts[parts.index(marker)+1:]) if marker in parts else path.name
         src=data.get('provenance',{})
         inputs.append(dict(file=locator,sha256=h,acceptance=decision,
+                           raw_angles_deg=data.get('raw_angles_deg'),
+                           phase_snapshot_spacing_deg=data.get('family_step_deg'),
                            run_id=data.get('run_id',src.get('run_id')),
                            source_revision=data.get('source_revision',src.get('source_revision'))))
     identity=hashlib.sha256(json.dumps(inputs,sort_keys=True).encode()).hexdigest()
@@ -85,6 +87,20 @@ def select_case(files,grid):
             raise ValueError('multiple receipts for the same case: select one with --grid')
         out[k]=item
     return dict(sorted(out.items(),key=lambda x:(x[0][0]!='H150',x[0][1])))
+
+
+def pair_metadata(amps,cycles,allow_mixed):
+    pairs=[]
+    for case in sorted(set(amps)&set(cycles)):
+        a=amps[case][1];c=cycles[case][1]
+        if 'raw_angles_deg' not in a or 'raw_angles_deg' not in c:
+            raise ValueError('missing material phase snapshots in requested path pairing')
+        equal=a['raw_angles_deg']==c['raw_angles_deg']
+        if not equal and not allow_mixed:
+            raise ValueError('amplitude and cycle have different raw_angles_deg; draw as explicitly separate diagnostic series or select a common trial space')
+        pairs.append(dict(size=case[0],h_mm=case[1],same_phase_snapshot_space=equal,
+                          amplitude_raw_angles_deg=a['raw_angles_deg'],cycle_raw_angles_deg=c['raw_angles_deg']))
+    return pairs
 
 
 def amplitude_groups(r):
@@ -251,6 +267,7 @@ def main():
     for name in ('amplitude','cycle','fold','profile'):
         p.add_argument('--'+name,nargs='*',type=Path,default=[])
     p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--allow-mixed-path-families',action='store_true',help='draw separate diagnostic panels from different amplitude and cycle snapshot spaces and record both maps')
     p.add_argument('--grid',help='select one nr,nt,K,M for amplitude/phase files')
     p.add_argument('--acceptance',type=Path,help='JSON mapping accepted source SHA-256 to a decision file and its SHA-256')
     args=p.parse_args()
@@ -267,6 +284,7 @@ def main():
     figmap={}
     amps=select_case(load_files(args.amplitude),grid)
     cycles=select_case(load_files(args.cycle),grid)
+    pairs=pair_metadata(amps,cycles,args.allow_mixed_path_families)
     folds=load_files(args.fold)
     profiles=load_files(args.profile)
     if amps: amplitude_plots(amps,out,approved,figmap)
@@ -276,7 +294,7 @@ def main():
     if not figmap:
         raise ValueError('no matching numerical inputs')
     result=dict(schema='q151-free-figure-sources-v1',script_sha256=digest(Path(__file__)),
-                acceptance_evidence=approved,figures=figmap)
+                acceptance_evidence=approved,paired_path_sources=pairs,figures=figmap)
     (out/'figure_sources_4f20805d.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
 
 

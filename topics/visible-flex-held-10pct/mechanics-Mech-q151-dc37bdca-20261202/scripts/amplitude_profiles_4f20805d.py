@@ -175,6 +175,12 @@ def cycle(rows):
                 max_projected_gradient=max(x['projected_gradient'] for x in rows))
 
 
+def verify_same_path_model(a,c):
+    for field in ('size','h_mm','scale','nr','nt','K','M','raw_angles_deg'):
+        if field not in a or field not in c or a[field]!=c[field]:
+            raise ValueError(f'inconsistent or unrecorded case/discretization: {field}')
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--amplitude',type=Path,required=True)
@@ -184,9 +190,9 @@ def main():
     p.add_argument('--extrema',type=Path,help='optional resolved reaction roots from amplitude_extrema_4f20805d.py')
     args=p.parse_args()
     a,c,ref=[json.loads(v.read_text()) for v in (args.amplitude,args.cycle,args.phase_reference)]
-    for field in ('size','h_mm','nr','nt','K','M'):
-        if a[field]!=c[field]:
-            raise ValueError(f'inconsistent case or discretization: {field}')
+    if a['kind']!='amplitude' or c['kind']!='cycle':
+        raise ValueError('a fixed-amplitude receipt and an orientation-cycle receipt are required')
+    verify_same_path_model(a,c)
     den=ref['models']['q151']['bending_max_J']*(a['h_mm']/.6)**3
     groups=defaultdict(list)
     for r in a['states']:
@@ -223,6 +229,7 @@ def main():
         envelopes.append(dict(degree=degree,samples=trace))
     result=dict(schema='q151-measured-profile-summary-v1',size=a['size'],h_mm=a['h_mm'],
                 mesh=[a[k] for k in ('nr','nt','K','M')],C0_mm=a['C0_mm'],
+                raw_angles_deg=list(a['raw_angles_deg']),
                 intervals=a['intervals'],angle_step_deg=c['step_deg'],
                 phase_bending_barrier_J=den,profiles=profiles,phase_cycle=cycle(c['states']),
                 lowest_observed_sections=envelopes,common_origin_reaction_audit=origin_audit(groups),

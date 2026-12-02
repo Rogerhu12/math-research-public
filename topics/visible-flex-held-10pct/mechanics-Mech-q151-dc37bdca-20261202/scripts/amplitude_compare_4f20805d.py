@@ -77,6 +77,8 @@ def main():
     changed_active=[k for k in common if kind=='cycle' and maps[0][k]['boundary_active']!=maps[1][k]['boundary_active']]
     digest=lambda path:hashlib.sha256(path.read_bytes()).hexdigest()
     result=dict(schema='q151-point-matched-solver-comparison-v1',kind=kind,size=hi['size'],h_mm=hi['h_mm'],
+                coarse_raw_angles_deg=list(lo['raw_angles_deg']),fine_raw_angles_deg=list(hi['raw_angles_deg']),
+                same_phase_snapshot_space=lo['raw_angles_deg']==hi['raw_angles_deg'],
                 coarse_grid=[lo[k] for k in ('nr','nt','K','M')],fine_grid=[hi[k] for k in ('nr','nt','K','M')],
                 coarse_count=len(maps[0]),fine_count=len(maps[1]),shared_count=len(common),
                 coarse_only_count=len(set(maps[0])-set(maps[1])),fine_only_count=len(set(maps[1])-set(maps[0])),
@@ -85,7 +87,7 @@ def main():
                 matched_solver_field_gates_pass=bool(not any(stationary.values()) and not any(saddle.values())
                     and not changed_active and all(results[m]['passed'] for m in main_fields)),
                 source_sha256={'coarse':digest(args.coarse),'fine':digest(args.fine),'reader':digest(Path(__file__))},
-                scope='Matched solver-grid observations only. Native field sampling, branch identification and path-step checks are separate.')
+                scope='Explicit comparison of matched observed states. If snapshot lists differ, these numbers also measure the change in phase trial space. Native field sampling, branch identity and step checks are separate.')
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
 
