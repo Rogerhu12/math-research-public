@@ -273,3 +273,5 @@
 - [R935 同一全局材料图、真实有限初始化的极延拓及全两图 LC 曲率](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)：6124932证明与a7e827/1667d64纯源已根核；702213最小snapshot回调保同base U/ref/seed，尚待真正非空输入，未作科学运行。
 
 - [实际 pinned 环带的精确周期度数一图](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)：run46972623238完整45,790面及双rim/边/面积全过，末66b14280；只坐标同胚，未测phase或解决density。
+
+- [R938 完整直口状态的精确传输及真实非负边角校正](results/R938-an-exact-straight-port-transfer-and-a-physical-corner-corrector.md)：4d1b/270c已根核，唯一近源物理校正接口，未运行且不产生新I5搜索结论。
