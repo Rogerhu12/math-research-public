@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "scope": "Read-only location of the maximum absolute mid-surface principal strain on the archived compact and corrected native fields. No equilibrium solve.",
+  "source_ref": "b102dd4a6b5508985ad07a9351ff90d408b049c3",
+  "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "run_id": 46932471762,
+  "artifact_id": 15647780086,
+  "artifact_name": "q151-amplitude-c813950b-H150-h060-P-F24-L24x32-a30-46932471762",
+  "artifact_zip_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+  "receipt": "H150-h060_P-F24-L24x32_a30_from_A.json",
+  "receipt_sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+  "case_id": "H150-h060",
+  "level": "P-F24-L24x32",
+  "direction": "from_A",
+  "index": 12,
+  "alpha_deg": 30,
+  "fraction": 0,
+  "compact_state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000_solver.npy",
+    "sha256": "311b124936d6c069a824d1e5dc2a8dd3557b2e1102c050593ef85faef41e78a3",
+    "coefficients": 2254
+  },
+  "native_state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000.npy",
+    "sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+    "coefficients": 2254
+  },
+  "compact_peak_pct": 0.06556005285386754,
+  "native_peak_pct": 0.0655984127088935
+}
