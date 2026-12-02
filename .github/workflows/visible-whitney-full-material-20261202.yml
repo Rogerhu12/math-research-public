@@ -1,0 +1,98 @@
+name: Visible full weighted-skin material equation and true normal response 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-whitney-full-material-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-whitney-full-material-20261202.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scalar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-whitney-full-material-20261202.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/torsion*.py
+            /topics/visible-flex-new-mechanism/scripts/torsion_helix_skin_mesh.cpp
+            /topics/visible-flex-new-mechanism/computations/run-whitney-full-material-20261202.json
+            /topics/visible-flex-new-mechanism/computations/whitney-rank4-actual-critical-row-20261202.json
+            /topics/visible-flex-new-mechanism/computations/whitney-equal-repair-actual-state-20261202.json
+            /topics/visible-flex-new-mechanism/computations/whitney-weighted-actual-state-20261202.json
+            /topics/visible-flex-new-mechanism/computations/whitney-radius-actual-state-20261202.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 gudhi==3.11.0
+      - name: Build the exact mixed-cell query helper
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libcgal-dev=5.6-1build3
+          clang++ --version
+          dpkg-query -W libcgal-dev
+          clang++ -std=c++17 -O1 -DNDEBUG "$PROJECT/scripts/torsion_helix_skin_mesh.cpp" -o /tmp/visible-skin-mesh -lmpfr -lgmp
+      - name: Measure complete material flow and coupled physical metric
+        run: |
+          python - <<'PY'
+          import contextlib,hashlib,io,json,os,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_text())
+          source=root/'scripts/torsion_helix_skin_full_material_equation.py';raw=source.read_bytes()
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert blob(raw)==cfg['source_git_blob']
+          for dep,expected in cfg['dependency_sha256'].items():
+              assert hashlib.sha256((root/dep).read_bytes()).hexdigest()==expected,dep
+          for dep,expected in cfg['dependency_blobs'].items():
+              assert blob((root/dep).read_bytes())==expected,dep
+              print('SOURCE_SHA256',hashlib.sha256((root/dep).read_bytes()).hexdigest(),dep,flush=True)
+          sys.path.insert(0,str(root/'scripts'))
+          import torsion_helix_skin_full_material_equation as actual
+          result=Path('result');result.mkdir(exist_ok=True)
+          sys.argv=[str(source)]+cfg['argv'];output=io.StringIO()
+          started=time.perf_counter_ns()
+          try:
+              with contextlib.redirect_stdout(output):
+                  actual.run_main()
+          finally:
+              cost=time.perf_counter_ns()-started
+              receipt=dict(actual_main_and_checkpoint_output_ns=cost,source_commit=os.environ['GITHUB_SHA'],
+                source_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
+                timing_scope='Actual closed mesh, analytic controls, full Hodge and membrane equations, true matched finite positions and complete geometry; setup and compiler excluded')
+              lines=output.getvalue().splitlines()
+              durations=[int(x.split()[-1]) for x in lines if x.startswith('WHOLE_SKIN_MATERIAL_EXECUTION_NS ')]
+              if durations:receipt['reported_execution_ns']=durations[-1]
+              content=next((x+'\n' for x in lines if x.startswith('{')), '').encode()
+              if content:
+                  (result/'summary.json').write_bytes(content)
+                  receipt.update(summary_sha256=hashlib.sha256(content).hexdigest(),summary_bytes=len(content))
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('WHOLE_SKIN_RECEIPT '+json.dumps(receipt),flush=True)
+              for line in lines:
+                  if line.startswith('HODGE_CHECKPOINT '):
+                      print('WHOLE_SKIN_CHECKPOINT '+line.split(' ',1)[1],flush=True)
+              if content:print('WHOLE_SKIN_RETURN '+content.decode(),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-skin-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
