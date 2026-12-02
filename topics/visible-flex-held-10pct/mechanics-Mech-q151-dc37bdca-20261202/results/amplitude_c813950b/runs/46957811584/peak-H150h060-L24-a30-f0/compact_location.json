@@ -1,0 +1,357 @@
+{
+  "source_sha256": {
+    "amplitude_peak_location_c813950b.py": "d21214dbe8510b5d9b1b260c6f3f948f81002ad64ff9d4745b3726cba1bc13d5",
+    "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+    "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+  },
+  "parent_receipt": "H150-h060_P-F24-L24x32_a30_from_A.json",
+  "parent_receipt_sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+  "parent_source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "parent_run_id": "46932471762",
+  "state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000_solver.npy",
+    "sha256": "311b124936d6c069a824d1e5dc2a8dd3557b2e1102c050593ef85faef41e78a3",
+    "coefficients": 2254
+  },
+  "case": "H150-h060",
+  "mesh": {
+    "name": "P-F24-L24x32",
+    "order": 2,
+    "n_meridian": 24,
+    "n_angular": 32,
+    "quad": 4,
+    "source_stride": 4,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "alpha_deg": 30.0,
+  "fraction": 0.0,
+  "input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "physical_quantity": "absolute extreme of both mid-surface principal strains, percent",
+  "source_coordinate": "shoulder q=generator coordinate; cap q=radius, in unscaled geometry units",
+  "equilibrium_solves": 0,
+  "grids": {
+    "compact": {
+      "maximum": {
+        "grid": "compact",
+        "chart": "shoulder",
+        "side": 1,
+        "meridian_cell": 13,
+        "angle_cell": 23,
+        "q_index": 98,
+        "u_index": 95,
+        "q": 0.24169786962583903,
+        "u_rad": 4.698756069655111,
+        "u_deg": 269.21889175271656,
+        "normalized_meridian": 0.10928879748818872,
+        "principal_pct": [
+          -0.030694900285852846,
+          0.06556005285386753
+        ],
+        "abs_peak_pct": 0.06556005285386753,
+        "signed_peak_pct": 0.06556005285386753
+      },
+      "per_pass": {
+        "compact": {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 23,
+          "q_index": 98,
+          "u_index": 95,
+          "q": 0.24169786962583903,
+          "u_rad": 4.698756069655111,
+          "u_deg": 269.21889175271656,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.030694900285852846,
+            0.06556005285386753
+          ],
+          "abs_peak_pct": 0.06556005285386753,
+          "signed_peak_pct": 0.06556005285386753
+        }
+      },
+      "top_cells": [
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 23,
+          "q_index": 98,
+          "u_index": 95,
+          "q": 0.24169786962583903,
+          "u_rad": 4.698756069655111,
+          "u_deg": 269.21889175271656,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.030694900285852846,
+            0.06556005285386753
+          ],
+          "abs_peak_pct": 0.06556005285386753,
+          "signed_peak_pct": 0.06556005285386753
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 23,
+          "q_index": 98,
+          "u_index": 95,
+          "q": 0.24169786962583903,
+          "u_rad": 4.698756069655111,
+          "u_deg": 269.21889175271656,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.030694900285841684,
+            0.06556005285386751
+          ],
+          "abs_peak_pct": 0.06556005285386751,
+          "signed_peak_pct": 0.06556005285386751
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 7,
+          "q_index": 98,
+          "u_index": 31,
+          "q": 0.24169786962583903,
+          "u_rad": 1.557163416065318,
+          "u_deg": 89.21889175271653,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.030694900285841684,
+            0.06556005285386138
+          ],
+          "abs_peak_pct": 0.06556005285386138,
+          "signed_peak_pct": 0.06556005285386138
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 7,
+          "q_index": 98,
+          "u_index": 31,
+          "q": 0.24169786962583903,
+          "u_rad": 1.557163416065318,
+          "u_deg": 89.21889175271653,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.030694900285841677,
+            0.06556005285385524
+          ],
+          "abs_peak_pct": 0.06556005285385524,
+          "signed_peak_pct": 0.06556005285385524
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 8,
+          "q_index": 98,
+          "u_index": 32,
+          "q": 0.24169786962583903,
+          "u_rad": 1.584429237524475,
+          "u_deg": 90.78110824728347,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.030694899793781042,
+            0.06556005285019056
+          ],
+          "abs_peak_pct": 0.06556005285019056,
+          "signed_peak_pct": 0.06556005285019056
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 8,
+          "q_index": 98,
+          "u_index": 32,
+          "q": 0.24169786962583903,
+          "u_rad": 1.584429237524475,
+          "u_deg": 90.78110824728347,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.03069489979378103,
+            0.06556005285019056
+          ],
+          "abs_peak_pct": 0.06556005285019056,
+          "signed_peak_pct": 0.06556005285019056
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 24,
+          "q_index": 98,
+          "u_index": 96,
+          "q": 0.24169786962583903,
+          "u_rad": 4.726021891114268,
+          "u_deg": 270.78110824728344,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.03069489979379776,
+            0.06556005285019056
+          ],
+          "abs_peak_pct": 0.06556005285019056,
+          "signed_peak_pct": 0.06556005285019056
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 24,
+          "q_index": 98,
+          "u_index": 96,
+          "q": 0.24169786962583903,
+          "u_rad": 4.726021891114268,
+          "u_deg": 270.78110824728344,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.030694899793797758,
+            0.06556005285019055
+          ],
+          "abs_peak_pct": 0.06556005285019055,
+          "signed_peak_pct": 0.06556005285019055
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 6,
+          "q_index": 98,
+          "u_index": 27,
+          "q": 0.24169786962583903,
+          "u_rad": 1.3608138752159562,
+          "u_deg": 77.96889175271654,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.027423418155556576,
+            0.059602995374270634
+          ],
+          "abs_peak_pct": 0.059602995374270634,
+          "signed_peak_pct": 0.059602995374270634
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 6,
+          "q_index": 98,
+          "u_index": 27,
+          "q": 0.24169786962583903,
+          "u_rad": 1.3608138752159562,
+          "u_deg": 77.96889175271654,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.027423418155556576,
+            0.059602995374270634
+          ],
+          "abs_peak_pct": 0.059602995374270634,
+          "signed_peak_pct": 0.059602995374270634
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": -1,
+          "meridian_cell": 10,
+          "angle_cell": 22,
+          "q_index": 98,
+          "u_index": 91,
+          "q": 0.24169786962583903,
+          "u_rad": 4.502406528805748,
+          "u_deg": 257.9688917527165,
+          "normalized_meridian": -0.10928879748818872,
+          "principal_pct": [
+            -0.02742341815554002,
+            0.05960299537426468
+          ],
+          "abs_peak_pct": 0.05960299537426468,
+          "signed_peak_pct": 0.05960299537426468
+        },
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "meridian_cell": 13,
+          "angle_cell": 22,
+          "q_index": 98,
+          "u_index": 91,
+          "q": 0.24169786962583903,
+          "u_rad": 4.502406528805748,
+          "u_deg": 257.9688917527165,
+          "normalized_meridian": 0.10928879748818872,
+          "principal_pct": [
+            -0.02742341815555122,
+            0.05960299537425245
+          ],
+          "abs_peak_pct": 0.05960299537425245,
+          "signed_peak_pct": 0.05960299537425245
+        }
+      ],
+      "winning_sample_neighbors": [
+        {
+          "grid": "compact",
+          "chart": "shoulder",
+          "side": 1,
+          "q": [
+            0.23735470180802318,
+            0.24169786962583903,
+            0.2450266799092538
+          ],
+          "u_deg": [
+            266.2873933701648,
+            269.21889175271656,
+            270.78110824728344
+          ],
+          "abs_peak_pct": [
+            [
+              0.06457950690181853,
+              0.06519326422239376,
+              0.0651932642327846
+            ],
+            [
+              0.06493080143794662,
+              0.06556005285386753,
+              0.06556005285019055
+            ],
+            [
+              0.06462760415379626,
+              0.06526345905549354,
+              0.06526345904233882
+            ]
+          ]
+        }
+      ],
+      "cell_indices": "zero based, normalized t in [-1,1] and material u in [0,2pi)"
+    }
+  },
+  "compact_replay_check": {
+    "expected_pct": 0.06556005285386754,
+    "observed_pct": 0.06556005285386753,
+    "difference_percentage_points": -1.3877787807814457e-17,
+    "pass_at_1e_minus_8_pct": true
+  }
+}
