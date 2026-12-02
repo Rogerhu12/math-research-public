@@ -94,7 +94,8 @@ def main():
     change=dyad(F(2)*F(37,100)*59*2*w*w)
     p=p+I(-change.b,change.b)
     print("narrow original root",str(mid-w),str(mid+w),"rho",vals(r),"rho_s",vals(p),flush=True)
-    assert float(r.b-r.a)<1e-8 and float(p.b-p.a)<1e-9
+    assert F(float(r.a))>F(".358080077628")-F("3e-10") and F(float(r.b))<F(".358080077628")+F("3e-10")
+    assert F(float(p.a))>F("1.0000284840576")-F("4e-11") and F(float(p.b))<F("1.0000284840576")+F("4e-11")
 
 
 if __name__=="__main__":
