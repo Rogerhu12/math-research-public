@@ -1,0 +1,130 @@
+"""Verify and package complete-step native cycle segments across Actions workers."""
+import argparse
+import hashlib
+import json
+import math
+import os
+from pathlib import Path
+import re
+import sys
+
+
+def sha(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream,"sha256").hexdigest()
+
+
+def files(root):
+    items=sorted((root/"out").glob("*.json"))+sorted((root/"states").glob("*.npy"))
+    return {str(p.relative_to(root)):sha(p) for p in items if p.is_file()}
+
+
+def settings():
+    options=json.loads(os.environ.get("CYCLE_OPTIONS") or "{}")
+    allowed={"windows","min_step","refine_jump_fraction","peak_search","parameters"}
+    if not isinstance(options,dict) or not set(options)<=allowed:
+        raise ValueError("Unknown cycle request option")
+    case,level=os.environ["CYCLE_CASE"],os.environ["CYCLE_LEVEL"]
+    if not all(re.fullmatch(r"[A-Za-z0-9._-]+",s) for s in (case,level)):
+        raise ValueError("Invalid case or mesh ID")
+    step=float(os.environ["CYCLE_STEP"]);low=float(options.get("min_step",.46875))
+    windows=options.get("windows",[])
+    if not math.isfinite(step) or not (0<low<=step<=180):
+        raise ValueError("Invalid angular increments")
+    if not isinstance(windows,list) or any(not isinstance(w,list) or len(w)!=3 or
+            not (0<=float(w[0])<float(w[1])<=180 and 0<float(w[2])<=step) for w in windows):
+        raise ValueError("Invalid angular refinement windows")
+    par=options.get("parameters","amplitude_batch_c813950b.json")
+    if not re.fullmatch(r"[A-Za-z0-9_-]+\.json",par):
+        raise ValueError("Invalid parameter basename")
+    peak=options.get("peak_search",False);jump=options.get("refine_jump_fraction")
+    if not isinstance(peak,bool) or (jump is not None and (not math.isfinite(jump) or jump<=0)):
+        raise ValueError("Invalid peak or jump setting")
+    return dict(case=case,level=level,step=step,windows=windows,min_step=low,
+                peak_search=peak,refine_jump_fraction=jump,parameters=par)
+
+
+def prepare(root):
+    cfg=settings();parent=os.environ.get("RESUME_ID","").strip();requested=os.environ.get("SOURCE_REF","").strip()
+    for name in ("out","states"):
+        (root/name).mkdir(parents=True,exist_ok=True)
+    previous=None
+    if parent:
+        if not parent.isdigit():
+            raise ValueError("Invalid previous run ID")
+        previous=json.loads((root/"segment.json").read_text())
+        if (str(previous["run_id"])!=parent or previous["settings"]!=cfg or
+                files(root)!=previous["files_sha256"] or not previous.get("fingerprint")):
+            raise ValueError("Prior artifact identity, settings, or file hashes differ")
+        if requested and requested!=previous["numerical_source"]:
+            raise ValueError("Continuation requested a different numerical revision")
+    source=previous["numerical_source"] if previous else requested or os.environ["GITHUB_SHA"]
+    if not re.fullmatch(r"[a-f0-9]{40}",source):
+        raise ValueError("Use a full numerical source commit")
+    job=dict(settings=cfg,numerical_source=source,parent_run_id=parent or None,
+             parent_fingerprint=previous["fingerprint"] if previous else None,
+             prior_accepted=previous["accepted_entries"] if previous else 0)
+    (root.parent/"segment_request.json").write_text(json.dumps(job,indent=2)+"\n")
+    if os.environ.get("GITHUB_ENV"):
+        with open(os.environ["GITHUB_ENV"],"a") as dest:
+            dest.write("CYCLE_SOURCE="+source+"\n")
+
+
+def command(root,frozen,cache):
+    info=json.loads((root.parent/"segment_request.json").read_text());cfg=info["settings"]
+    result=[str(frozen/"scripts"/"amplitude_native_cycle_c813950b.py"),"--cache",str(cache),
+        "--parameters",str(frozen/"parameters"/cfg["parameters"]),"--case",cfg["case"],"--level",cfg["level"],
+        "--out",str(root/"out"),"--states",str(root/"states"),"--step",str(cfg["step"]),
+        "--min-step",str(cfg["min_step"]),"--max-new-steps","10","--max-seconds","15000"]
+    if cfg["peak_search"]:
+        result.append("--peak-search")
+    if cfg["refine_jump_fraction"] is not None:
+        result+=["--refine-jump-fraction",str(cfg["refine_jump_fraction"])]
+    for w in cfg["windows"]:
+        result+=["--window",*map(str,w)]
+    if info.get("parent_fingerprint"):
+        result+=["--expect-fingerprint",info["parent_fingerprint"]]
+    return result
+
+
+def finish(root):
+    info=json.loads((root.parent/"segment_request.json").read_text())
+    journals=list((root/"out").glob("*_checkpoint.json"))
+    if len(journals)!=1:
+        raise ValueError("Expected one resumable native trajectory")
+    data=json.loads(journals[0].read_text())
+    if info.get("parent_fingerprint") and info["parent_fingerprint"]!=data["fingerprint"]:
+        raise ValueError("Continuation created a different trajectory")
+    count=len(data["steps"]);prev=None
+    for row in data["steps"]:
+        rec=row["record"]
+        payload={k:row[k] for k in ("branch","record","parent_entry_sha256")}
+        raw=json.dumps(payload,sort_keys=True,separators=(",",":"),allow_nan=False).encode()
+        checksum=hashlib.sha256(raw).hexdigest()
+        if prev!=row["parent_entry_sha256"] or checksum!=row["entry_sha256"]:
+            raise ValueError("Broken accepted-step metadata chain")
+        for entry in (rec["state"],rec["solver_state_before_native_polish"]):
+            if sha(root/"states"/entry["file"])!=entry["sha256"]:
+                raise ValueError("Accepted coefficient file differs")
+        prev=checksum
+    if not info["prior_accepted"]<=count<=info["prior_accepted"]+10:
+        raise ValueError("Segment entry count mismatch")
+    result=dict(schema=1,run_id=os.environ["GITHUB_RUN_ID"],workflow_commit=os.environ["GITHUB_SHA"],
+                fingerprint=data["fingerprint"],status=data["status"],accepted_entries=count,
+                accepted_this_segment=count-info["prior_accepted"],last_entry_sha256=prev,files_sha256=files(root),**info)
+    temp=root/"segment.tmp";temp.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+    temp.replace(root/"segment.json")
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("action",choices=("prepare","run","finish"));p.add_argument("--root",type=Path,required=True)
+    p.add_argument("--frozen",type=Path);p.add_argument("--cache",type=Path)
+    a=p.parse_args()
+    if a.action=="prepare":
+        prepare(a.root)
+    elif a.action=="finish":
+        finish(a.root)
+    else:
+        src=json.loads((a.root.parent/"segment_request.json").read_text())["numerical_source"]
+        os.execve(sys.executable,[sys.executable,*command(a.root,a.frozen,a.cache)],dict(os.environ,GITHUB_SHA=src))
