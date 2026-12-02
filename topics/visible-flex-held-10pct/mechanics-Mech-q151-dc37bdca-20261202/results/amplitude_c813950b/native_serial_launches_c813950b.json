@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "observed_utc": "2026-12-02T20:28:51Z",
+  "purpose": "Twelve individually frozen first segments for six physical cases and two polar spline spaces. Request and run existence are distinct from completed physical results.",
+  "step_deg": 7.5,
+  "min_step_deg": 0.46875,
+  "maximum_new_accepted_steps": 10,
+  "step_boundary_budget_seconds": 15000,
+  "protocol": "Native equilibrium predecessor; no reset at the 180 degree turn; complete paths and spatial/angle gates are pending.",
+  "rows": [
+    {
+      "request_id": "c813950b-native-cycle-H150-h060-L12-s075-first",
+      "case_id": "H150-h060",
+      "level": "P-F24-L12x16",
+      "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+      "launch_commit": "b5ab982d9558f1fef90572a835f8dc1360963cc0",
+      "run_id": 46948623547,
+      "observed_status": "in_progress"
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h060-L24-s075-first",
+      "case_id": "H150-h060",
+      "level": "P-F24-L24x32",
+      "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+      "launch_commit": "35d09a8d730818043f149199180749458065579e",
+      "run_id": 46949320372,
+      "observed_status": "queued"
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h010-L12-s075-strict-first",
+      "case_id": "H150-h010",
+      "level": "P-F24-L12x16",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "153eb76a9717cdf0bf3d66592793ef4999da0f44",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962832362,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h010-L24-s075-strict-first",
+      "case_id": "H150-h010",
+      "level": "P-F24-L24x32",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "7a808f6ee05c112e054afef4b816675f2542c39c",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962837848,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h020-L12-s075-strict-first",
+      "case_id": "H150-h020",
+      "level": "P-F24-L12x16",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "b0ad64277482452ed95421db1f2d5d9bb28163da",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962842766,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h020-L24-s075-strict-first",
+      "case_id": "H150-h020",
+      "level": "P-F24-L24x32",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "8cd403cb93e90a33e373dee4123678e6165e552a",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962845495,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h040-L12-s075-strict-first",
+      "case_id": "H150-h040",
+      "level": "P-F24-L12x16",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "c39c60cd3c32c7b40fa3fef3d7b00242b4fe5972",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962850721,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h040-L24-s075-strict-first",
+      "case_id": "H150-h040",
+      "level": "P-F24-L24x32",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "46b07527fd790fa9cf7ec4b0b4fa399b9127e985",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962852901,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h080-L12-s075-strict-first",
+      "case_id": "H150-h080",
+      "level": "P-F24-L12x16",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "524e4ec8f45398a4448c9172e5c078ec886ac16b",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962853848,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h080-L24-s075-strict-first",
+      "case_id": "H150-h080",
+      "level": "P-F24-L24x32",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "8d48aaee0d4291748ee6c0671d20a0b9e08660ff",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962860347,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-D150-h060-L12-s075-strict-first",
+      "case_id": "D150-h060",
+      "level": "P-F24-L12x16",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "3187739a1aedd4c0b277ca218dfdab673f79b34a",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962871390,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    },
+    {
+      "request_id": "c813950b-native-cycle-D150-h060-L24-s075-strict-first",
+      "case_id": "D150-h060",
+      "level": "P-F24-L24x32",
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "launch_commit": "5112da6e06658f824e25cdbd27ea31e5ea512a7f",
+      "status": "push request saved; run identification pending",
+      "run_id": 46962873926,
+      "observed_status": "queued",
+      "workflow_id": 438698596
+    }
+  ],
+  "software_receipts": [
+    {
+      "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+      "host_run_id": 46933018738,
+      "path": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json",
+      "sha256": "9364d4d418ab224cbda231b654f9903ebec2187ac09be8ce9601ff62204badea"
+    },
+    {
+      "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+      "host_run_id": 46933018738,
+      "path": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_f9284049_c813950b.json",
+      "sha256": "43becd4f8440b9dd76fc040c821a8dd1509412bacf8c763a2ff7042ac59aa1d1",
+      "checks": [
+        "native_cycle",
+        "strict_zero_driver"
+      ],
+      "scope": "Manufactured software tests only; the immutable host shell solve remains at its original source."
+    }
+  ]
+}
