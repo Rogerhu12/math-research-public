@@ -192,3 +192,5 @@
 - **2026-12-02 / 两独立实际计算的第五与有限缝失配吻合**：[同g同幅的物理归一化和三档原值](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)。2aΦ关系为代数恒等；两官档在.0005的fine第五预测相对差.000206是浮点诊断，不是rigorous exclusion或有限余项界。无新计算费用。
 
 - **2026-12-02 / 正reach闭面的相对Ck平滑及sharp liminf reach已证明；真内带逐点不变、normal单图同胚、D收敛。未替代原皮厚度/真领或全Killing。** [完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)，5c1222cc经root独立审查，未运行新科学。
+
+- **2026-12-02 / 真实保护领与pinned共形滑动的定量闭缝已证明；显式图修正经det与边界度数判据给全闭嵌入滑动，逐叶q/e控制完整Gram。仍需光滑真载体及实际小缺陷。** [完整证明](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md)，09881f8b经root独立审查，未运行新科学。

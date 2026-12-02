@@ -58,3 +58,5 @@ cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整�
 8d6541最终full三形源已root/exact交叉审通过，首次three-form-finite-cap核签fixed17官档及frozen_common；先独立DOP真首场与Cartesian变分，再分段Chebyshev全l/m/n+Gauss，不除l。只检0至.0015小幅、同幅三档、全角两缝/真实XYZ与第五a⁴项，不把变chart当消掉旧g障碍；先存所有实际态供新材料复用。
 
 [相对平滑定理已完整证明](results/relative-smoothing-preserves-the-sharp-liminf-of-reach-on-a-true-ribbon.md)：正reach的C1,1闭面可在真Ck内紧带逐点保持而Ck化，D连续且liminf reach≥原R。原skin reach假设及精确真带必须先有，同g不会由普通平滑自动保住。
+
+[真领闭缝修复已有完整条件公式](results/a-quantified-true-collar-repair-of-the-pinned-conformal-slide.md)：两端同一P(s,sinh y)物理germ、中段剪切、两肩显式chart；全det>0给真正闭滑动，Gram上界e^q(1+e)^2−1。它不改善中段原23叶大波动，不给δE。
