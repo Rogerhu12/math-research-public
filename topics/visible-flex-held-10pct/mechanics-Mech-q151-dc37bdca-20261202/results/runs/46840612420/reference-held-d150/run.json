@@ -2,7 +2,7 @@
   "run_id": "46840612420",
   "job": "reference-held-d150",
   "source_sha": "d29c4138b627dcdf7db86bee272453c529511d94",
-  "lastStage": "K104",
+  "lastStage": "K136",
   "hashes": {
     "K104/C1-K104.npz": "721b7be7d651cc5d8bd72fa6ad4844c51e05e38f03087c573c9836ae88a62b00",
     "K104/physical-G4.json": "43b39594e215b760a98adb03d05e72ae102471f702a281ed844cfb8de9ee2dbf",
@@ -14,7 +14,7 @@
     "K72/predecessor.json": "feedfd5e4cc182c45420f808f097d62fc5b9dff8170ed6155cf975166d52fd3b",
     "K72/solve-C1-K72.json": "be5de991fc7857397211a4d56e61843e0620e4df28e7dc0daea0643ddf5529c3",
     "K72/stage.json": "feb8dbba3931ce7ec447312b4be2ee7a8257265fe589c5f85bc81893d140dfa9",
-    "d150-B-convergence.json": "4f73aa76151f3571eac2e5f3fdd81c78eddb504db74276280cde83d00318f77b"
+    "d150-B-convergence.json": "43ef744e254d81b982cad58d2bcf1822533af52dcd08535b585271add20dddf6"
   },
   "note": "Each physical G4 comparison and whitened residual has its own acceptance flag."
 }
