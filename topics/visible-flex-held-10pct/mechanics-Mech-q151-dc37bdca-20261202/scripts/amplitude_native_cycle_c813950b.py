@@ -277,6 +277,10 @@ def checkpoint_identity(model,args,case,mesh,cfg,plan,anchor):
         path=script.parent/name
         if path.is_file():
             p["script_sha256"]["scripts/"+name]=sha(path)
+    enabled=bool(getattr(args,"strict_zero_alias",False))
+    if enabled:
+        alias_path=script.with_name("amplitude_strict_zero_alias_c813950b.py")
+        p["script_sha256"]["scripts/"+alias_path.name]=sha(alias_path)
     recipe=dict(size=case["size"],h_mm=case["h_mm"],mesh=mesh,numerical_source_commit=p["source_commit"],
         input_sha256=p["input_sha256"],parameter_sha256=p["parameter_sha256"],script_sha256=p["script_sha256"],
         basis_signature=model.basis_signature,control_signature=model.control_signature,
@@ -284,6 +288,8 @@ def checkpoint_identity(model,args,case,mesh,cfg,plan,anchor):
         stationarity_tolerance=cfg.get("stationarity_tolerance",2e-5),readback_gauss=cfg.get("readback_gauss",4),
         step=args.step,min_step=args.min_step,max_jump_fraction=args.refine_jump_fraction,energy_tie_J=args.energy_tie_J,
         compact_predictor=args.compact_predictor,native_newton_after=args.native_newton_after,peak_search=args.peak_search)
+    if enabled:
+        recipe["strict_zero_alias"]=True
     code=hashlib.sha256(json.dumps(recipe,sort_keys=True,separators=(",",":")).encode()).hexdigest()
     return p,recipe,code
 
@@ -377,6 +383,10 @@ def run(args):
         **{k:mesh[k] for k in ("quad","split_source","source_stride","radial_refine","family_order","frame","gauge_n_angle","control_n_angle") if k in mesh})
     engine=NativeCycle(model,args.cache,cfg,compact_predictor=args.compact_predictor,native_newton_after=args.native_newton_after,
                        energy_tie_J=args.energy_tie_J,peak_search=args.peak_search)
+    strict_steps=None
+    if getattr(args,"strict_zero_alias",False):
+        from amplitude_strict_zero_alias_c813950b import StrictZeroSteps
+        strict_steps=StrictZeroSteps(engine)
     ext=None;anchor=dict(kind="natural_A")
     if args.start_receipt:
         hashes=provenance(args.parameters,args.cache)["input_sha256"]
@@ -400,6 +410,8 @@ def run(args):
         parameters=cfg,angle_step_deg=args.step,minimum_refined_step_deg=args.min_step,continuation_scheme="native_predecessor",
         anchor=anchor,requested_direction=args.direction,requested_start_deg=start,requested_end_deg=plan[-1][1],
         requested_windows_deg=args.window,full_peak_search_requested=args.peak_search)
+    if strict_steps is not None:
+        base["strict_zero_alias_enabled"]=True
     if path.exists():
         journal=json.loads(path.read_text())
         if journal["fingerprint"]!=key or journal["recipe"]!=json.loads(json.dumps(recipe)):
@@ -461,7 +473,10 @@ def run(args):
             previous_fail=any(v["parent_sha256"]==parent and v["branch"]==branch and v["alpha_deg"]==alpha
                               and v["outcome"]=="subdivide" for v in journal["events"])
             if not previous_fail:
-                winner,pool,stage=engine.step(x0,alpha)
+                if strict_steps is None:
+                    winner,pool,stage=engine.step(x0,alpha)
+                else:
+                    winner,pool,stage=strict_steps.advance(prior["record"] if prior else None,x0,alpha)
                 candidates=candidate_records(pool,engine,args.states,name,winner)
                 if winner is not None:
                     old_c=float(axes(alpha0)[0]@(model.q0+model.A@x0))
@@ -504,6 +519,7 @@ def main():
     p.add_argument("--end-angle",type=float)
     p.add_argument("--refine-jump-fraction",type=float)
     p.add_argument("--compact-predictor",action="store_true");p.add_argument("--peak-search",action="store_true")
+    p.add_argument("--strict-zero-alias",action="store_true",help="Reuse certified native boundary predecessors over a strictly complementary angle interval")
     p.add_argument("--native-newton-after",type=int,default=2)
     p.add_argument("--energy-tie-J",dest="energy_tie_J",type=float,default=1.e-12)
     p.add_argument("--start-receipt",type=Path);p.add_argument("--start-states",type=Path)
