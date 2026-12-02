@@ -148,3 +148,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 20:14:30 UTC：[固定完整物理transfer叶上的真实三/五阶局域伴随](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)已全文双核。新纯9d14e2c只接实际6be完成行/核签NPZ，复用真三个腰系数，必要重建一条15态密解并对账全部末场后跑五伴随。五权/五紧支矩阵只浮诊断，实际rank2、严格局部右逆及从非零残差到共同零仍另证。全部高频/均值与有限宏族仍开；未取得signed真返之前不配置执行。
+
+
+2026-12-02 20:15:25 UTC：真实LC纯源80064a、保态a7e590和runner2f34a6已根/cap全文交叉核。前者在同一实际G上用谐波二阶/物理Gauss–Weingarten积律给LC曲率，独立空间差分仅核验；两种联络的同节点整时间Bernstein读数与e/f另存。polar/global flags明确false，J4/J8仍候选设计。a7相对d0e只有两个保留既算D/C0num/DPb的块，无新旧场求解。等非空affine实际输入再锁config。

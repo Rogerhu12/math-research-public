@@ -414,6 +414,11 @@ def complete_read(ref,seed,opt,state_out=None):
                 "Cayley_minus_tangent","Cayley_minus_archived","archived_abs_Gauss_defect")
     seed_errors=np.empty((len(seed_times),n,p,len(seed_names)))
     joint=bool(opt.get("common_connection",False))
+    retain=joint and state_out is not None and opt.get("retain_time_polynomials",False)
+    if retain:
+        degree=len(M)-1
+        for key,shape in (("D",(2*degree+1,n,p)),("C0num",(6*degree+1,n,p,2)),("DPb",(6*degree+1,n,p,2,2))):
+            state_out[key]=np.empty(shape)
     if joint:
         gamma=np.empty((n,p,2,2,2))
         singular=np.empty((n,p,3))
@@ -426,6 +431,10 @@ def complete_read(ref,seed,opt,state_out=None):
         m,dm=M[:,s],dM[:,:,s]
         if joint:
             D,C,DP=all_time_polynomials(ch,m,dm,common_connection=True)
+            if retain:
+                state_out["D"][:,s]=D
+                state_out["C0num"][:,s]=C
+                state_out["DPb"][:,s]=DP
             fitted=common_connection_projection(ch,D,C,DP,float(opt.get("connection_relative_cutoff",2.e-12)))
             gamma[s]=fitted["Gamma_difference"]
             singular[s]=fitted["singular"]
