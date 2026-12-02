@@ -160,3 +160,7 @@ R520虽有任意接近.5厚比的精确小flex，宏材.3D仍未得。H101/H120/
 ## 2026-12-02：新的共同曲率、真实整环面与主谱跟踪
 
 [最新实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)：原厚三主支的有限Padé5/6余差稳定非零；旧宽帽cone的弱肩slack约−.032，初末数据不混。新[四参初参考全文](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)给完整初法管和缓曲率入口，实际双端BVP冻结4+170参数并独立查位置；尚非同g闭形变。新best4完整滚心环面从真5控起，所有几何门按.1D与.3D设定，不迁旧薄目标。真实小eps环先跑ray2，保持实际中心overlap和5th Sturm编号；未来换主支接其已存谱图，不复扫。上述每一项若未过门，接真实后态或改变明确输入继续。
+
+## 2026-12-02：整圈障碍后的真实换输入
+
+[严格整圈Codazzi](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)排除了指定终螺旋盘/短腰与所有四参正K慢入口；不能再仅加优化次数继续这类。保留已证初厚/两矩，改真正负K或改变环/极盘；同锥新q=p′先上升再下降的有符号输入在构造。实际共K固定三网Gram~1.1878而非趋零。另[标量Gauss与斜周期](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)已完整消去Codazzi，须求真正完整位置/标架缝与全g；直接12起始条件启动。原whole-BVP只在第1stage JSON失败，49真实checkpoint复用、仅未存部分续算。三认证窗不是真δmat的必要上界，旧注释已改。费用/hash/范围见[本批note](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)。

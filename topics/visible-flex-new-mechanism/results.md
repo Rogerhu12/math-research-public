@@ -4,11 +4,13 @@
 
 ## 新增结论
 
-- **2026-12-02 / 全参数初参考已证明**：[四参数共同曲率的缓入口闭参考](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)：全box闭C²初面reach≥.235、D<2.31，完整前.02的|K|<.535，两个真2jet和两曲率矩自动同时保持；全时同g补帽仍待实际边值解。[厚Padé与旧肩实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)保留三组非零预测及独立锥场必要约束，不把浮点失配当全题排除。
+- **2026-12-02 / 完整必要障碍与构造准则已证明**：[短环螺旋极盘的整圈Codazzi排除](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)严格排原短宽和整个四参正K类，并给真负曲率所需预算；[常挠率载体的标量Gauss和斜Euclidean周期](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)给完整固定g闭浸入准则，实际解仍开。[真实共K返回与BVP恢复](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)保留新费用与全部失败范围。
+
+- **2026-12-02 / 全参数初参考已证明**：[四参数共同曲率的缓入口闭参考](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)：全box闭C²初面reach≥.235、D<2.31，完整前.02的|K|<.535，两个真2jet和两曲率矩自动同时保持；其指定终极盘/短环的全时厚同g补帽已由下一个整圈结果排除；此处初参考结论保留。[厚Padé与旧肩实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)保留三组非零预测及独立锥场必要约束，不把浮点失配当全题排除。
 
 - **2026-12-02 / 精确有限判据已证明**：[共同标量分母将真实有限Cayley jet延成精确小闭flex](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)。d1类对实际H120混合初场排除，d3仍须实际矢量闭合与秩降处正则性；厚H106输入开始固定加密。
 
-- **2026-12-02 / 三组真实返回**：[短走廊、全调和流与宽手性帽](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。8带双门中仅3负滚球窗非空，接最佳真实后态造全闭载体；Hodge真实全误差约1.967、无shape接受；170帽全Gram约.7587且厚失败，正K Cauchy初态也失稳。全部实际费用和hash保留，未达题标。
+- **2026-12-02 / 三组真实返回**：[短走廊、全调和流与宽手性帽](notes/2026-12-02-short-corridors-harmonic-flow-and-wide-helical-cap-returns.md)。8带双门中仅3负向滚球条件与当前材料证书窗交集非空，接最佳真实后态造全闭载体；Hodge真实全误差约1.967、无shape接受；170帽全Gram约.7587且厚失败，正K Cauchy初态也失稳。全部实际费用和hash保留，未达题标。
 
 - **2026-12-02 / 初始闭面与完整极盘已证明**：[短环宽弯新初g的全法管](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)给D<2.081、reach≥.235和无焦真实材料注册；[可调测地挠率的螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)完整保球g与全时.235有符号法管。全非圆闭帽仍须匹配，已起真实新输入。四标记引理现推广至任何恒κ走廊及更短的真实相移。
 
