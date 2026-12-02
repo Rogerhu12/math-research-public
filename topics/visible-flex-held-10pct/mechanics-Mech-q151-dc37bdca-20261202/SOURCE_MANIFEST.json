@@ -241,7 +241,19 @@
       "run": 46863831316,
       "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
       "scope": "Independent H15045 K112 and only necessary adjacent refinements from the actual K96 stationary field.",
-      "completion_and_convergence": "K112 and K128 stationary but their face comparisons fail2%; K128 residual1.3518154e-7 and K112-to-K128 global compression/tension/VM differences4.068747%/2.893306%/2.425706%. K144 has started conditionally from the actual K128 state. No final H15045 acceptance asserted."
+      "completion_and_convergence": "K112,K128,K144 have actual stationary saved fields, but adjacent surface gates fail. K144 residual2.7324076186e-6; K128-to-K144 G4 U/torque changes0.0916203%/0.0808881%, global compression/tension/VM5.9394921%/2.4940770%/3.3902853%, and maximum eight-face required change5.4428096%. K160 proceeds conditionally from the actual K144 field. No final H15045 acceptance asserted.",
+      "actual_checkpoint_artifacts": [
+        {
+          "K": 144,
+          "artifact_id": 15596089787,
+          "zip_sha256": "076476f19b034e415999070f89a6c921f5ea87a529e834ce7ca30b87705d73b7",
+          "state_sha256": "34ef066b4728265bb7e92d2890e49f92c020091c285dd8bf55ed79ed232cafe7",
+          "G4_sha256": "53956032174bbcc800d671b46e1e18591db155ff51dc32a7e87224f627343fc4",
+          "gate_receipt": "results/H150_45_K144_gate_receipt.json",
+          "gate_receipt_sha256": "9d39e38c731acca48bc75c4aa19091f1354b27c6e19d7729e263b2ba5ec90712",
+          "receipt_commit": "4dac2a7e58f568ee212e80dc6077026b1bcc5776"
+        }
+      ]
     },
     {
       "run": 46866644043,
@@ -259,11 +271,11 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "4358909d76ca1c92ff984f3c72c72e9414743cc8",
+    "last_actual_pull_public_main": "954669832024e3f1e1e456e5777eda7c7987e499",
     "last_actual_pull_private_main": "b4a8042c4225d973f7c0773c28230ca01c783fbf",
-    "last_actual_pull_context": "Public pull/rebase completed before the11:20UTC push of4358909d; private pull --ff-only completed11:23:22UTC in the replacement tree:0 sparse rules checkout. Public root/topic and private root README blobs remain unchanged. The obsolete task-created dense private clone was removed after disk exhaustion; no private files were edited or pushed.",
+    "last_actual_pull_context": "Public actual pull/rebase completed11:31:36UTC to95466983; root/topic README unchanged. Private actual pull --ff-only completed11:23:22UTC tob4a8042c; root README unchanged. No private edits or pushes.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-02T11:23:22.612165+00:00",
+    "last_actual_pull_verified_UTC": "2026-12-02T11:31:36.701190+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
     "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
@@ -272,9 +284,9 @@
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T11:23:22.612165+00:00",
-    "last_actual_pull_public_UTC": "2026-12-02T11:20:12Z",
-    "last_public_actual_pull_UTC": "2026-12-02T11:20:12Z",
-    "last_public_actual_pull_origin_head": "cae34ef708a973cdfe3985ce11b6a15a81e20119",
+    "last_actual_pull_public_UTC": "2026-12-02T11:31:36.701190+00:00",
+    "last_public_actual_pull_UTC": "2026-12-02T11:31:36.701190+00:00",
+    "last_public_actual_pull_origin_head": "954669832024e3f1e1e456e5777eda7c7987e499",
     "last_private_actual_pull_UTC": "2026-12-02T11:23:22.612165+00:00",
     "last_private_actual_pull_head": "b4a8042c4225d973f7c0773c28230ca01c783fbf"
   },
