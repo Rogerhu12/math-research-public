@@ -1,6 +1,7 @@
 # 结论索引
 
 - [R476：镜像负曲率环带无本质闭渐近线](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)（已证明）：连续Lorentz二次型、反向保型镜像且固定经弧连接两边界时，定向null线的同号交点与环带零交积矛盾。只排此曲线机制，非全局刚性；全文独审订正应用范围。
+- [R9006：简单水平圈的二阶固定度量障碍](results/R9006-turning-ring-second-variation-obstruction.md)（已证明）：任意二阶场W的角均值留下正的高模平方和，迫二阶可微同g路径的一阶m≥2全部为零；有限谐波两极化及跨圈唯一性完整。只C²连续时间和高阶起步不在排除内。
 
 - [R9005：常速非圆柱腰的任意有限Cauchy迹](results/R9005-finite-cylindrical-cauchy-jets.md)（已证明）：E/F/G逐阶三角递推只除正角曲率，给有限阶唯一物理系数；两端五阶真实闭壳及自由六阶夹持已实现。无无限级数/闭面精确解声称，完整域残差另记。
 
