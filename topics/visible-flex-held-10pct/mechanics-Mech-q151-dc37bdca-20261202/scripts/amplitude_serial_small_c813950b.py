@@ -13,7 +13,8 @@ COLUMNS = ("branch", "alpha_deg", "C_mm", "U_J", "Um_J", "Ub_J", "torque_Nmm", "
            "full_inertia_checked", "stable_computed_tangent", "native_stationarity_pass", "frame_proper",
            "rigid_orbit_rank", "accepted_step", "turnaround_alias", "state_sha256_i", "parent_state_sha256_i",
            "readback_polish_state_hash_match", "source_commit_i", "entry_written_by_run_id", "state_source_run_id",
-           "integration_sha256_i", "hessian_integration_sha256_i", "peak_grid_sha256_i", "peak_search_performed")
+           "integration_sha256_i", "hessian_integration_sha256_i", "peak_grid_sha256_i", "configured_peak_sha256_i",
+           "peak_search_performed")
 
 
 def encode(value):
@@ -97,7 +98,7 @@ def summarize(out, case, level, run_id, label, mode):
     values = []
     previous_state = previous_entry = previous_leg = None
     state_origins = {}
-    integration_axes, searched_peak_axes = {}, {}
+    integration_axes, searched_peak_axes, configured_peak_axes = {}, {}, {}
     for step in steps:
         leg, r = step["branch"], step["record"]
         doc = docs[leg]
@@ -112,6 +113,7 @@ def summarize(out, case, level, run_id, label, mode):
         inertia = audit.get("critical_tangent_inertia") or {}
         plan = rb.get("native_quadrature") or {}
         axes_used = [(rb.get("native_quadrature_identity"), plan.get("positive_axis_sha256"), integration_axes)]
+        axes_used.append((plan.get("peak_rule_sha256"), plan.get("peak_axis_sha256"), configured_peak_axes))
         if rb.get("native_peak_search_performed") is True:
             axes_used.append((rb.get("native_peak_grid_identity"), plan.get("peak_axis_sha256"), searched_peak_axes))
         for grid, axes, registry in axes_used:
@@ -151,7 +153,7 @@ def summarize(out, case, level, run_id, label, mode):
                        r.get("frame_proper"), r.get("rigid_orbit_rank"), r["accepted_step"], r.get("turnaround_alias"),
                        state, parent, match, source, written, origin, rb.get("native_quadrature_identity"),
                        audit.get("hessian_quadrature_identity"), rb.get("native_peak_grid_identity"),
-                       rb.get("native_peak_search_performed")))
+                       plan.get("peak_rule_sha256"), rb.get("native_peak_search_performed")))
         previous_state, previous_leg = state, leg
     doc = next(iter(docs.values()))
     head = dict(schema="q151.serial-native-scalar-table.v1", host_run_id=str(run_id),
@@ -165,8 +167,9 @@ def summarize(out, case, level, run_id, label, mode):
                 requested_direction=doc.get("requested_direction"), source_status=journal["status"],
                 accepted_steps=len(values), final_journal_entry_sha256=previous_entry,
                 integration_axis_sha256_by_identity=integration_axes, searched_peak_axis_sha256_by_identity=searched_peak_axes,
+                configured_peak_axis_sha256_by_identity=configured_peak_axes,
                 protocol="native_predecessor", field_arrays_read=False,
-                interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
+                interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Configured peak identity describes the planned grid; peak_grid is populated only for observed searches. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
     result = compact(head, values)
     target = out / "serial_native_accepted_small.json"
     raw = encode(result)
