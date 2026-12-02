@@ -212,6 +212,10 @@ class NativeCycle:
         stage=dict(projected_rms_mm=self.distances(initial-prior)[0],
                    predictor_kind="previous_native_reference_metric_projection",
                    negative_mode_event=None)
+        predictor=getattr(self,"phase_predictor",None)
+        if predictor is not None:
+            initial,decision=predictor.propose(self,prior,alpha,initial,ctrl,ray,target)
+            stage.update(phase_prediction=decision,predictor_kind=decision["selected"])
         if self.compact is not None:
             initial,diagnostic=self.compact.solve(alpha,initial=initial,stability=False,tolerance=self.tol)
             ctrl=dict(ctrl,active_zero=diagnostic["active_zero"])
@@ -290,6 +294,12 @@ def checkpoint_identity(model,args,case,mesh,cfg,plan,anchor):
         compact_predictor=args.compact_predictor,native_newton_after=args.native_newton_after,peak_search=args.peak_search)
     if enabled:
         recipe["strict_zero_alias"]=True
+    mode=getattr(args,"phase_tangent",None)
+    if mode:
+        from amplitude_phase_migration_c813950b import ADDED, descriptor
+        for relative in ADDED:
+            p["script_sha256"][relative]=sha(script.parent/Path(relative).name)
+        recipe["phase_predictor"]=descriptor(mode)
     code=hashlib.sha256(json.dumps(recipe,sort_keys=True,separators=(",",":")).encode()).hexdigest()
     return p,recipe,code
 
@@ -383,6 +393,14 @@ def run(args):
         **{k:mesh[k] for k in ("quad","split_source","source_stride","radial_refine","family_order","frame","gauge_n_angle","control_n_angle") if k in mesh})
     engine=NativeCycle(model,args.cache,cfg,compact_predictor=args.compact_predictor,native_newton_after=args.native_newton_after,
                        energy_tie_J=args.energy_tie_J,peak_search=args.peak_search)
+    phase_mode=getattr(args,"phase_tangent",None)
+    transition=getattr(args,"phase_migration_manifest",None)
+    parent_bundle=getattr(args,"phase_parent_bundle",None)
+    if bool(transition)!=bool(parent_bundle) or (transition and not phase_mode) or (phase_mode and args.compact_predictor):
+        raise ValueError("Phase migration requires its parent bundle and exclusive phase predictor")
+    if phase_mode:
+        from amplitude_phase_predictor_c813950b import PhasePredictor
+        engine.phase_predictor=PhasePredictor(phase_mode)
     strict_steps=None
     if getattr(args,"strict_zero_alias",False):
         from amplitude_strict_zero_alias_c813950b import StrictZeroSteps
@@ -412,8 +430,19 @@ def run(args):
         requested_windows_deg=args.window,full_peak_search_requested=args.peak_search)
     if strict_steps is not None:
         base["strict_zero_alias_enabled"]=True
+    if transition and not path.exists():
+        from amplitude_phase_migration_c813950b import import_prefix
+        if list(args.out.glob("*_checkpoint.json")):
+            raise ValueError("Import a prior verified segment into a separate trajectory output directory")
+        journal=import_prefix(parent_bundle,transition,Path(__file__).resolve().parent.parent,
+                              prov["source_commit"],phase_mode,recipe,key,engine.grid_id,args.states)
+        write(path,journal)
     if path.exists():
         journal=json.loads(path.read_text())
+        if transition:
+            source_changes=journal.get("numerical_source_transitions",[])
+            if not source_changes or source_changes[-1]!=json.loads(transition.read_text()):
+                raise ValueError("Existing trajectory has a different source transition")
         if journal["fingerprint"]!=key or journal["recipe"]!=json.loads(json.dumps(recipe)):
             raise ValueError("Checkpoint recipe changed")
         previous=None;previous_entry=None
@@ -432,6 +461,8 @@ def run(args):
     else:
         journal=dict(schema=1,fingerprint=key,recipe=recipe,first_run_id=prov["run_id"],cursor=0,
                      status="native_continuation_running",steps=[],events=[])
+    if journal.get("numerical_source_transitions"):
+        base["numerical_source_transitions"]=journal["numerical_source_transitions"]
     def commit():
         write(path,journal)
         for branch in ("forward","reverse"):
@@ -467,6 +498,9 @@ def run(args):
                      predictor_kind="same_native_turnaround_state",accepted_step=True,entry_written_by_run_id=prov["run_id"])
             journal["steps"].append(stamp_step(branch,row,prior["entry_sha256"]))
             journal["cursor"]+=1;added+=1;commit();continue
+        if phase_mode:
+            older=journal["steps"][-2] if len(journal["steps"])>1 else None
+            engine.phase_predictor.bind_parent(prior,older,args.states,model.n,load_state)
         alpha=target
         while True:
             name=tag+f"_{len(journal['steps']):04d}_{branch}_a{alpha:.10f}"
@@ -490,6 +524,8 @@ def run(args):
                 if winner is not None and not (event and can_split):
                     r=make_record(model,winner,stage,args.states,name,parent,alpha)
                     r.update(entry_written_by_run_id=prov["run_id"],native_state_source_commit=prov["source_commit"])
+                    if phase_mode:
+                        engine.phase_predictor.remember(r,winner["x"],winner.get("H"))
                     journal["steps"].append(stamp_step(branch,r,prior["entry_sha256"] if prior else None))
                     if abs(alpha-target)<1e-10:
                         journal["cursor"]+=1
@@ -519,6 +555,9 @@ def main():
     p.add_argument("--end-angle",type=float)
     p.add_argument("--refine-jump-fraction",type=float)
     p.add_argument("--compact-predictor",action="store_true");p.add_argument("--peak-search",action="store_true")
+    p.add_argument("--phase-tangent",choices=("refresh","secant"),help="Predict from the previous native ray tangent; choose the cross-segment policy")
+    p.add_argument("--phase-parent-bundle",type=Path)
+    p.add_argument("--phase-migration-manifest",type=Path)
     p.add_argument("--strict-zero-alias",action="store_true",help="Reuse certified native boundary predecessors over a strictly complementary angle interval")
     p.add_argument("--native-newton-after",type=int,default=2)
     p.add_argument("--energy-tie-J",dest="energy_tie_J",type=float,default=1.e-12)
