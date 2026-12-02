@@ -43,7 +43,14 @@ def comparable_native_events(a,b,cfg):
     if (len(x)<6 or len(y)<6 or min(x[:2])<1 or y[0]<x[0] or y[1]<x[1]
             or y[0]%x[0] or y[1]%x[1] or not y[5]==x[5]==24
             or not a.get("frame")==b.get("frame")=="polar_caps"):
-        return False,"the cubic trial spaces and F24 enrichment are not an exact nested refinement"
+        return False,"positive aligned resolution counters with common F24 enrichment and polar frame are required"
+    if x[:2]!=y[:2]:
+        # The polar first-harmonic radial basis changes support under refinement.
+        # The interior periodic cubic angular basis cannot exactly reproduce
+        # those trig fields after knot insertion. These level counters alone
+        # do not establish equality of the three-dimensional fields. A separate
+        # observational comparison needs actual six-jet transfer evidence.
+        return False,"polar cubic spaces at different levels are not proven nested; independently audit field transfer and compare physical observations"
     if a.get("provenance",{}).get("input_sha256")!=b.get("provenance",{}).get("input_sha256"):
         return False,"original geometry input digests differ"
     for event in (a,b):
