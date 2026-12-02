@@ -108,10 +108,16 @@ def run(a):
             if (old["mesh"]!=level or old["alpha_deg"]!=a.alpha or old["native_quadrature"]!=production["native_quadrature"]
                   or old["control_signature"]!=model.control_signature or old["seed_sha256"]!=digest(a.resume/"output"/"seed_from_A.json")):
                 raise ValueError("resume section bundle does not match its physical seed")
+            from amplitude_native_quadrature import NativeQuadrature
+            current_grid=NativeQuadrature(model.geometry,production["readback_gauss"],production["readback_n_angle"],
+                                          production["native_quadrature"]).metadata()["integration_sha256"]
             for r in old["sections"]:
                 recover(r["state"])
                 item=dict(r)
-                item["requires_current_native_recheck"]=bool(changed or r.get("requires_current_native_recheck"))
+                item["requires_current_native_recheck"]=bool(changed or r.get("requires_current_native_recheck") or
+                    r.get("native_quadrature_identity")!=current_grid or r.get("native_tangent_quadrature_identity")!=current_grid or
+                    r.get("native_tangent_state_sha256")!=r["state"]["sha256"] or not r.get("native_tangent_sha256") or
+                    not r["section_inertia"].get("full_inertia_checked"))
                 completed.append(item)
         doc["resumed_from"]=dict(run=prior["run_id"],source=prior["source_commit"],
                      seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),verified_section_count=len(completed),
