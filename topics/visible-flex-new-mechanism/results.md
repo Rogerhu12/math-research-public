@@ -271,3 +271,5 @@
 - **2026-12-02 / 已证明，纯可续算子尚未科学运行**：[正确regular复形上的完整真横向区间](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)精确求二次S/仿射梯度并有向推至真s，最终c456锁真实新权/全父和完整frontier；实际宽肩graph/reach仍须真正返回。
 
 - [R935 同一全局材料图、真实有限初始化的极延拓及全两图 LC 曲率](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)：6124932证明与a7e827/1667d64纯源已根核；702213最小snapshot回调保同base U/ref/seed，尚待真正非空输入，未作科学运行。
+
+- [实际 pinned 环带的精确周期度数一图](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)：run46972623238完整45,790面及双rim/边/面积全过，末66b14280；只坐标同胚，未测phase或解决density。

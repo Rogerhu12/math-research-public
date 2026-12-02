@@ -36,7 +36,7 @@ ce8首次entropy **46969789619/job143780865492 queued**：tau1e−8/保护.015/�
 [整条真ruling精确规约](results/exact-transverse-ruling-intervals-in-the-corrected-regular-skin.md)已根/exact核：真实corrected regular face给全u精确二次S/仿射梯度，有向真s转移；最终c456源锁7父/权-tet raw hash/arithmetic源，有限frontier可续、已过片不重。须actual entropy态且实际需要才配，不空跑。
 145881真肩有向PSD纯源已main，f5e3完整证明；d961全ambient短法段/远normal-ray纯源已核。均等actual graft：先实际肩输出，再全cover曲率与远接触。负盒下界仅未决，点负二次型才证所选预算不合；真γ全法盘和各自短段/远接触门不可丢。
 de284f/46933999156原生PL闭torus/正UV图已返，art15636177616含63fb66a6/477dc7ae/bcfd6eb2，近core rim误差.00133，23叶λ比22.87–83.86。c423/46964156125仅22控一小步，RMS1.144944/L∞3.158844/rim散布.897079；末1d419030/art15654722973，非同g/严reach，不重22bump。
-cb681/355首次exact deck **46972623238/job143791239756 queued**：只接已返末势/原disk，修冗余副本精确整数L；完整degree1证明已main，45790面/边过渡/两rim/面积须实际全过。不能改善原density。
+cb681/46972623238 **真exact deck全过**：[实返度数一证明](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)。70副本修正，45790正面/边过渡/双rim winding1/精确area1全过；summaryc7b3e7f1、末NPZ66b14280、art15657642533，外516993698ns。给PL柱同胚，未算phase、不改善density，不重势/22bump。
 792真framing **46964155928/job143760220827 queued**；非零lk才解除真core nonseparating前提，lk0不判。d151 native phase **46964155638/job143760219989 queued**。dabcef两rim动态Λ/capacity定全真领，87ca曲率矩热尾需独立全Λ界，e336 site伴随保真cut/共享XYZ/两rim独立势。解析Frenet锁类已排，世界Cartesian方向仍开。
 
 ## R935：固定G与全域LC
