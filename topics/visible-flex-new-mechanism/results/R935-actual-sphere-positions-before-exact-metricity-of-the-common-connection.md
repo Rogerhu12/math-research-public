@@ -1,6 +1,6 @@
 # Actual sphere positions from a small common connection defect before metricity
 
-Let $M$ be the material sphere, with a smooth positive contravariant symmetric tensor $G$, a smooth time-independent torsion-free connection $\nabla$ on $TM$, and a time-continuous, spatially smooth family of covariant symmetric two-tensors $b_t$. Put $g=G^{-1}$. The following construction produces positions with a uniform error against this single metric using first derivatives of $G$. It applies, in particular, to a trial inverse metric from the common-connection elliptic recovery. Give $TM\oplus\mathbb R$ the inner product $g+ds^2$. The following real linear connection may have nonzero metric derivative:
+Let $\Sigma$ be the material sphere, with a smooth positive contravariant symmetric tensor $G$, a smooth time-independent torsion-free connection $\nabla$ on $T\Sigma$, and a time-continuous, spatially smooth family of covariant symmetric two-tensors $b_t$. Put $g=G^{-1}$. The following construction produces positions with a uniform error against this single metric using first derivatives of $G$. It applies, in particular, to a trial inverse metric from the common-connection elliptic recovery. Give $T\Sigma\oplus\mathbb R$ the inner product $g+ds^2$. The following real linear connection may have nonzero metric derivative:
 $$
 \mathbb D^t_U(v,a)=(\nabla_Uv-aG\,b_t(U,\cdot),\,U(a)+b_t(U,v)).
 $$
