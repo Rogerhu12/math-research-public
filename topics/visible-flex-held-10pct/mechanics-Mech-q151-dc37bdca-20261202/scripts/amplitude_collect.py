@@ -48,6 +48,49 @@ def emit_csv(folder, name, rows):
     return path
 
 
+def mixed_native_source(doc, rec):
+    """Bind a retry state to the original or newly corrected numerical run."""
+    origin = rec.get("native_retry_origin")
+    if doc.get("per_row_native_sources") is not True:
+        if origin is not None:
+            raise ValueError("Per-row retry origin lacks a mixed-source receipt declaration")
+        return {}
+    if not isinstance(origin, dict):
+        raise ValueError("Mixed-source receipt lacks a per-row native origin")
+    state = rec["state"]["sha256"]
+    parent = origin.get("parent_state_sha256")
+    if (not isinstance(parent, str) or len(parent) != 64 or
+            any(c not in "0123456789abcdef" for c in parent)):
+        raise ValueError("Invalid original state SHA in a retry row")
+    parent_run_id = doc.get("parent_original_run_id")
+    parent_commit = doc.get("parent_original_source")
+    if not parent_run_id or not parent_commit or not doc.get("parent_receipt_sha256"):
+        raise ValueError("Incomplete original receipt provenance")
+    role = origin.get("role")
+    if role == "reused_original_with_verified_npy_no_new_solve":
+        if parent != state or rec.get("converged") is not True:
+            raise ValueError("Reused native state differs from its accepted parent")
+        source, run_id = parent_commit, parent_run_id
+        scripts = doc["parent_original_sha256"]
+        receipt_sha256 = doc["parent_receipt_sha256"]
+    elif role == "corrected_from_original_failed_native_checkpoint":
+        if rec["solver_state_before_native_polish"]["sha256"] != parent:
+            raise ValueError("Native retry predictor differs from its failed parent")
+        receipt_sha256 = origin.get("part_receipt_sha256")
+        if (not isinstance(receipt_sha256, str) or len(receipt_sha256) != 64 or
+                any(c not in "0123456789abcdef" for c in receipt_sha256)):
+            raise ValueError("Invalid corrected-state part receipt SHA")
+        source, run_id, scripts = doc["source_commit"], doc["run_id"], doc["script_sha256"]
+    else:
+        raise ValueError("Unrecognized mixed-source native row role")
+    if origin.get("source_commit") != source or not scripts:
+        raise ValueError("Native numerical source differs from its declared role")
+    return dict(native_state_source_role=role, native_state_source_commit=source,
+                native_state_source_run_id=str(run_id), native_state_source_script_sha256=scripts,
+                native_state_source_receipt_sha256=receipt_sha256,
+                native_state_parent_sha256=parent)
+
+
 def load_runs(files, selected_frame=None, selected_cycle=None):
     frames = set()
     cycle_protocols = set()
@@ -136,13 +179,16 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
                              cycle_continuation=protocol)
         for extra in ("predecessor_receipts","compact_seed_source_commit","compact_seed_script_sha256",
                       "native_execution_source","native_part_sources","anchor","trajectory_fingerprint",
-                      "requested_direction","nominal_target_angles_deg","minimum_refined_step_deg"):
+                      "requested_direction","nominal_target_angles_deg","minimum_refined_step_deg",
+                      "per_row_native_sources","parent_original_run_id","parent_original_source","parent_original_sha256",
+                      "parent_receipt_sha256","request_sha256","retry_manifest_sha256","new_execution_scope"):
             if extra in doc:
                 receipts[rid][extra] = doc[extra]
         last_native_sha = None
         for rec in doc["records"]:
             r = {k:doc[k] for k in ("size", "h_mm", "branch", "level", "level_order")}
             r.update(rec)
+            r.update(mixed_native_source(doc, rec))
             if ("frame" in r and r["frame"]!=frame) or ("family_order" in r and int(r["family_order"])!=family_order):
                 raise ValueError(f"Per-state body frame or basis differs from run metadata in {p}")
             r.update(receipt_id=rid, run_id=doc["run_id"], frame=frame, family_order=family_order, cycle_continuation=protocol,
