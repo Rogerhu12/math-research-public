@@ -1,0 +1,74 @@
+name: Fdae actual public and private rule pulls
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/fdae-visible-rule-sync.yml]
+permissions:
+  contents: read
+jobs:
+  actual_pulls:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      VF_RULE_TOKEN: ${{ secrets.MR_TOKEN }}
+    steps:
+      - name: Real partial clones and git pull with exact rule comparisons
+        run: |
+          python - <<'PY'
+          import base64, datetime, json, os, pathlib, subprocess, time
+          token=os.environ.pop("VF_RULE_TOKEN","")
+          root=pathlib.Path(os.environ["RUNNER_TEMP"])/"fdae-rule-sync"
+          root.mkdir(exist_ok=True)
+          def git(folder, args, secret=""):
+              prefix=["git"]
+              if secret:
+                  header="Authorization: Basic "+base64.b64encode(("x-access-token:"+secret).encode()).decode()
+                  prefix+=["-c","http.extraHeader="+header]
+              if folder is not None:prefix+=["-C",str(folder)]
+              for attempt in range(6):
+                  result=subprocess.run(prefix+args,capture_output=True,text=True)
+                  if not result.returncode:return result.stdout.strip()
+                  if attempt<5:time.sleep(min(20,2**attempt))
+              raise RuntimeError("Git operation failed; no command or credentials printed")
+          cases=[
+             ("public","math-research-public","07487cec161bfbeec21d39b9026a0f76223eb3a0",
+              {"README.md":"7995ed481ede27c17bd5bc67b80604612403a328",
+               "topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"},""),
+             ("private","math-research","8939d52bc4653966b2843cf19777bb0a500f6d74",
+              {"README.md":"ed9da425aff9f33396e31bb43abfdf086c20f3f7"},token)]
+          failed=False
+          for label,name,old,expected,secret in cases:
+              if label=="private" and not secret:
+                  print(json.dumps(dict(repository=label,actual_pull=False,reason="secret unavailable")),flush=True)
+                  failed=True
+                  continue
+              folder=root/label
+              try:
+                  git(None,["clone","--filter=blob:none","--sparse","--no-checkout","--single-branch","--depth=1",
+                            "https://github.com/Rogerhu12/"+name+".git",str(folder)],secret)
+                  paths=["/"+p for p in expected]
+                  if label=="private":paths.append("/QUEUE.md")
+                  git(folder,["sparse-checkout","init","--no-cone"],secret)
+                  git(folder,["sparse-checkout","set",*paths],secret)
+                  git(folder,["checkout","main"],secret)
+                  before=git(folder,["rev-parse","HEAD"],secret)
+                  git(folder,["pull","--rebase","origin","main"],secret)
+                  head=git(folder,["rev-parse","HEAD"],secret)
+                  blobs={p:git(folder,["rev-parse","HEAD:"+p],secret) for p in expected}
+                  entry=dict(repository=label,actual_pull=True,previous=before,head=head,
+                             utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
+                             rule_blobs=blobs,rules_unchanged=blobs==expected)
+                  if label=="private":
+                      entry["own_queue_active"]="并行进行中（Astra-visible-flex-fdae9923-20261202 / 2026-12-02）" in (folder/"QUEUE.md").read_text()
+                      if not entry["own_queue_active"]:failed=True
+                  print(json.dumps(entry),flush=True)
+                  if blobs!=expected:
+                      git(folder,["fetch","--filter=blob:none","--depth=1","origin",old],secret)
+                      print(git(folder,["diff",old,head,"--",*expected],secret),flush=True)
+                      failed=True
+              except Exception as error:
+                  print(json.dumps(dict(repository=label,actual_pull=False,reason=type(error).__name__)),flush=True)
+                  failed=True
+          if failed:raise SystemExit(1)
+          PY
