@@ -56,6 +56,11 @@ def cone_trace(raw, radius, changes, count):
         coeff[2*len(odd)+1+int(index[0])] += change
     xi = np.arange(count)*(2*np.pi/count)
     p,q,j,f = [evaluate(coeff,odd,even,xi,k) for k in range(1,5)]
+    return cone_jet_trace(raw, radius, xi, p, q, j, f)
+
+
+def cone_jet_trace(raw, radius, xi, p, q, j, f):
+    count=len(xi)
     R = float.fromhex(raw["R_hex"])
     E = 1+float.fromhex(raw["W_hex"])**2
     S = np.sqrt(E)
