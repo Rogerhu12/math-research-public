@@ -5,13 +5,11 @@
   "level": "P-F24-L12x16-S32",
   "mode": "fixed",
   "label": "H150-h060-P-F24-L12x16-S32-a30-native-recovery",
-  "at_utc": "2026-12-02T23:04:28.296024+00:00",
-  "elapsed_s": 14316.152363938,
-  "process_returncode": null,
-  "output_lines": 2691,
+  "at_utc": "2026-12-02T23:05:49.750320+00:00",
+  "elapsed_s": 14397.606659592,
+  "process_returncode": 0,
+  "output_lines": 2693,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 4376, \"states\": 1, \"elapsed_s\": 207.59208011627197}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3040, \"total\": 4376, \"states\": 1, \"elapsed_s\": 210.83900928497314}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 4376, \"states\": 1, \"elapsed_s\": 214.1292462348938}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3360, \"total\": 4376, \"states\": 1, \"elapsed_s\": 217.42554354667664}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3520, \"total\": 4376, \"states\": 1, \"elapsed_s\": 220.73094964027405}",
@@ -25,7 +23,9 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 486, \"states\": 1, \"elapsed_s\": 239.8580048084259}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 160, \"total\": 486, \"states\": 1, \"elapsed_s\": 241.86806082725525}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 486, \"states\": 1, \"elapsed_s\": 243.94533896446228}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 486, \"states\": 1, \"elapsed_s\": 246.00830006599426}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 486, \"states\": 1, \"elapsed_s\": 246.00830006599426}",
+    "{\"event\": \"native_part_complete\", \"completed\": 13, \"total\": 13, \"part\": \"/home/runner/work/_temp/q151-recover/parts/H150-h060_P-F24-L12x16-S32_a30_from_B/part-e292af0f780884908ea9\"}",
+    "Published H150-h060_P-F24-L12x16-S32_a30_from_B.json"
   ],
   "status": "progress only; not acceptance"
 }
