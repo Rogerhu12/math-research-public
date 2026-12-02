@@ -1,0 +1,393 @@
+{
+  "schema": "q151-fixed-F90-path-compact-4f20805d-v1",
+  "source_document_sha256": "8b54ed5c682345e0ce69958634836b221b84222c9744acec9fae6cd5bee2d65b",
+  "compressed_source_file": "F90_fixed_path_4f20805d.json.gz",
+  "compressed_source_sha256": "da99ebafb8beff10ff3329497eb579ac095f23d8e61bf787613ca58f46b92323",
+  "segment_csv": "F90_fixed_path_4f20805d_segments.csv",
+  "segment_csv_sha256": "263a97da63473f93fc37bee49e58720757bcf14a5cd0c67893274f4d253716c1",
+  "small_source_script_sha256": "59072466ee7614d01f60cfd67166828e6f5f7812f3633811a3747c595c378e0f",
+  "archive": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "parent_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "parent_receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "parent_path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+  "parent_checkpoint_signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384",
+  "reference": {
+    "file": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "F90_total_J": 0.16874512124234298
+  },
+  "execution": {
+    "argv": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+      "-u",
+      "scripts/amplitude_feasible_path_4f20805d.py",
+      "--archive",
+      "/tmp/q151-suite-remote-4f20805d-MLcUpT/15645460880.zip",
+      "--cache",
+      "/workspace/scratch/438838bad3b7/q151-cache",
+      "--grid-dir",
+      "/tmp/q151-suite-remote-4f20805d-MLcUpT/f90-modelgrid",
+      "--out",
+      "/tmp/q151-suite-remote-4f20805d-MLcUpT/f90",
+      "--levels",
+      "48,128,0;96,256,0",
+      "--t-intervals",
+      "16"
+    ],
+    "reader_commit": "35d255ef41e045bebf48fd1744910cd1f1743e28",
+    "started_utc": "2026-12-02T23:35:14.628348+00:00",
+    "threads": 1,
+    "source_sha256": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+    "parameter_sha256": "6056d5f2cdaa13433165b714fc506d6b5adc76d3f43d3caa110b69f689aa8a9d",
+    "exit_code": 0,
+    "elapsed_seconds": 264.7856,
+    "peak_rss_KiB": 433976
+  },
+  "reader": {
+    "source_revision": "35d255ef41e045bebf48fd1744910cd1f1743e28",
+    "run_id": "local-4f20805d",
+    "script_sha256": {
+      "amplitude_feasible_path_4f20805d.py": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+      "amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+      "amplitude_grid_correct_4f20805d.py": "e3b1c9d03d631b62d14bb7f5161a319c677f366294d146441b8a7393e77951d9",
+      "free_paths_readback_4f20805d.py": "1bd6fe39232a4b0110658494a594d26a87f86b57629722df09be3f8f8e486736",
+      "contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+      "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "input_sha256": {
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    }
+  },
+  "selected_inputs": 25,
+  "identity": {
+    "F90_material_ring_CS_mm": [
+      8.977422205948907,
+      -1.0547118733938987e-15
+    ],
+    "F90_frame_residual": [
+      3.6343010040107784e-16,
+      6.663174805785938e-16,
+      -2.7401515843676616e-19,
+      1.776200561821482e-16,
+      3.6107320475556315e-17,
+      3.504553857035292e-14
+    ],
+    "F90_registration_min_eigen_mm2": 1852.4516298004396,
+    "maximum_fixed_C_residual_mm": 5.329070518200751e-15,
+    "maximum_fixed_S_residual_mm": 6.978648589739913e-17,
+    "maximum_native_projected_gradient": 7.803135186947758e-07
+  },
+  "levels": [
+    {
+      "grid": [
+        48,
+        128,
+        0
+      ],
+      "source_F90_J": 0.16874512124234298,
+      "true_F90_on_grid_J": 0.16855775040606463,
+      "full_C_relaxed_J": 0.1667264389705468,
+      "zero_C_endpoint_J": 0.0466474096754434,
+      "first_segment_upper_J": 0.16855775040606463,
+      "remaining_24_upper_J": 0.1667264389705468,
+      "remaining_upper_minus_full_relaxed_J": 0.0,
+      "remaining_segments_with_nonpositive_full_derivative_upper": 24,
+      "t8_certified_nonincreasing": 199,
+      "t8_intervals": 200,
+      "t16_certified_nonincreasing": 399,
+      "t16_intervals": 400,
+      "whole_upper_J": 0.16855775040606463,
+      "whole_upper_minus_accepted_F90_J": -0.0001873708362783444,
+      "max_sampled_trough_to_later_peak_J": 0.0,
+      "minimum_area_ratio": 0.9993444861154491,
+      "minimum_radial_projection_mm": 27.76859653658186,
+      "previous_25_endpoint_replay": null
+    },
+    {
+      "grid": [
+        96,
+        256,
+        0
+      ],
+      "source_F90_J": 0.16874512124234298,
+      "true_F90_on_grid_J": 0.16880323992707608,
+      "full_C_relaxed_J": 0.1669572603545236,
+      "zero_C_endpoint_J": 0.046710887035492005,
+      "first_segment_upper_J": 0.16880323992707608,
+      "remaining_24_upper_J": 0.1669572603545236,
+      "remaining_upper_minus_full_relaxed_J": 0.0,
+      "remaining_segments_with_nonpositive_full_derivative_upper": 24,
+      "t8_certified_nonincreasing": 199,
+      "t8_intervals": 200,
+      "t16_certified_nonincreasing": 399,
+      "t16_intervals": 400,
+      "whole_upper_J": 0.16880323992707608,
+      "whole_upper_minus_accepted_F90_J": 5.8118684733099446e-05,
+      "max_sampled_trough_to_later_peak_J": 2.7755575615628914e-17,
+      "minimum_area_ratio": 0.9993439182768517,
+      "minimum_radial_projection_mm": 27.76691523034762,
+      "previous_25_endpoint_replay": {
+        "max_absolute_J": 1.3877787807814457e-16,
+        "max_relative": 1.4681728953099696e-14
+      }
+    }
+  ],
+  "comparison": {
+    "sampled_strictly_positive_radial_projection_on_both_levels": true,
+    "spatial": {
+      "membrane_J": {
+        "max_absolute": 5.842989497600003e-08,
+        "max_relative": 0.34994134381147896,
+        "floor": 1e-12,
+        "failed_count": 1,
+        "passes": false
+      },
+      "bending_J": {
+        "max_absolute": 0.00024548952066150154,
+        "max_relative": 0.0014542938913261597,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      },
+      "d_membrane_dt_J": {
+        "max_absolute": 1.2047324443034343e-07,
+        "max_relative": 1.0022259089183603,
+        "floor": 1e-12,
+        "failed_count": 1,
+        "passes": false
+      },
+      "d_bending_dt_J": {
+        "max_absolute": 1.4824627880074843e-05,
+        "max_relative": 0.004298429275687803,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      },
+      "total_J": {
+        "max_absolute": 0.00024548952101144383,
+        "max_relative": 0.0014542938933962207,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      },
+      "d_total_dt_J": {
+        "max_absolute": 1.482104512379439e-05,
+        "max_relative": 0.9999858562224685,
+        "floor": 1e-12,
+        "failed_count": 4,
+        "passes": false
+      },
+      "min_area_ratio_per_segment": {
+        "max_absolute": 1.5112767676184191e-06,
+        "max_relative": 1.5122226244608956e-06,
+        "floor": 1e-10,
+        "failed_count": 0,
+        "passes": true
+      },
+      "max_upper_per_segment_J": {
+        "max_absolute": 0.00024548952101144383,
+        "max_relative": 0.0014542938933962207,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      }
+    },
+    "temporal": [
+      {
+        "max_upper_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        },
+        "dE_dt_min_sample_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        },
+        "dE_dt_max_sample_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        }
+      },
+      {
+        "max_upper_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        },
+        "dE_dt_min_sample_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        },
+        "dE_dt_max_sample_J": {
+          "max_absolute": 0.0,
+          "max_relative": 0.0,
+          "floor": 1e-12,
+          "failed_count": 0,
+          "passes": true
+        }
+      }
+    ],
+    "maximum_normalized_integrated_derivative_defect": 3.892038279442915e-14,
+    "raw_upper_excess_over_accepted_F90_J": [
+      -0.0001873708362783444,
+      5.8118684733099446e-05
+    ],
+    "upper_rise_relative_to_same_grid_F90_J": [
+      0.0,
+      0.0
+    ],
+    "prescribed_start_comparison": [
+      {
+        "max_absolute": 0.0001873708362783444,
+        "max_relative": 0.001110377798770562,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      },
+      {
+        "max_absolute": 5.8118684733099446e-05,
+        "max_relative": 0.0003442983959206413,
+        "floor": 1e-12,
+        "failed_count": 0,
+        "passes": true
+      }
+    ],
+    "roundoff_allowance_J": 4.7976766361181284e-15,
+    "adjacent_all_quantities_pointwise_spatial_2pct": false,
+    "adjacent_all_quantities_pointwise_t_2pct": true,
+    "energy_and_continuous_t_envelope_spatial_2pct": false,
+    "energy_and_continuous_t_envelope_temporal_2pct": true,
+    "spatial_derivative_curve_peak_metrics": {
+      "d_membrane_dt_J": {
+        "absolute_peak_scale_J": 0.0033344842063249246,
+        "max_absolute_difference_J": 1.2047324443034343e-07,
+        "max_relative_to_curve_peak": 3.6129499189657905e-05,
+        "passes": true
+      },
+      "d_bending_dt_J": {
+        "absolute_peak_scale_J": 0.00700865764277572,
+        "max_absolute_difference_J": 1.4824627880074843e-05,
+        "max_relative_to_curve_peak": 0.0021151879055407354,
+        "passes": true
+      },
+      "d_total_dt_J": {
+        "absolute_peak_scale_J": 0.007135089801288517,
+        "max_absolute_difference_J": 1.482104512379439e-05,
+        "max_relative_to_curve_peak": 0.0020772051279744053,
+        "passes": true
+      }
+    },
+    "temporal_derivative_extrema_curve_peak_metrics": [
+      {
+        "absolute_peak_scale_J": 0.007123916363995489,
+        "max_absolute_difference_J": 0.0,
+        "max_relative_to_curve_peak": 0.0,
+        "passes": true
+      },
+      {
+        "absolute_peak_scale_J": 0.007135089801288517,
+        "max_absolute_difference_J": 0.0,
+        "max_relative_to_curve_peak": 0.0,
+        "passes": true
+      }
+    ],
+    "derivative_curves_peak_normalized_2pct": true,
+    "primary_scope": "Energy components, total, continuous-t energy ceiling, sampled regularity, integrated derivative consistency and F90 reference. Point-relative derivative convergence is reported separately.",
+    "raw_upper_at_or_below_reference_on_both_levels": false,
+    "feasible_path_reference_test_passed": false,
+    "reference_test_and_derivative_curve_peak_checks_pass": false,
+    "no_rise_above_own_F90_on_both_finite_levels": true,
+    "zero_rise_supported_on_both_finite_levels": false,
+    "scope": "Absolute time-derivative bound applies to each finite positive-weight quadrature sum. Two spatial levels give numerical convergence evidence. The spatial sampling does not certify continuum embedding, self-contact exclusion, or existence of a stationary branch."
+  },
+  "pointwise_spatial_failures": {
+    "membrane_J": [
+      {
+        "segment": 0,
+        "t": 0.0,
+        "coarse": 2.6907942815970907e-16,
+        "fine": 3.5021042323963866e-13,
+        "absolute_difference": 3.4994134381147894e-13,
+        "normalization": 1e-12,
+        "relative_difference": 0.34994134381147896
+      }
+    ],
+    "d_membrane_dt_J": [
+      {
+        "segment": 0,
+        "t": 0.0,
+        "coarse": -7.95717720533671e-12,
+        "fine": 3.574799103279616e-09,
+        "absolute_difference": 3.5827562804849525e-09,
+        "normalization": 3.574799103279616e-09,
+        "relative_difference": 1.0022259089183603
+      }
+    ],
+    "d_total_dt_J": [
+      {
+        "segment": 0,
+        "t": 0.8125,
+        "coarse": -0.000687153908201009,
+        "fine": -0.0007017265343676441,
+        "absolute_difference": 1.4572626166635058e-05,
+        "normalization": 0.0007017265343676441,
+        "relative_difference": 0.020766816491793457
+      },
+      {
+        "segment": 0,
+        "t": 0.875,
+        "coarse": -0.00045817337102033694,
+        "fine": -0.00047272691559325326,
+        "absolute_difference": 1.4553544572916324e-05,
+        "normalization": 0.00047272691559325326,
+        "relative_difference": 0.030786367547217426
+      },
+      {
+        "segment": 0,
+        "t": 0.9375,
+        "coarse": -0.00022912545098087217,
+        "fine": -0.00024365991821329687,
+        "absolute_difference": 1.45344672324247e-05,
+        "normalization": 0.00024365991821329687,
+        "relative_difference": 0.05965062837992668
+      },
+      {
+        "segment": 0,
+        "t": 1.0,
+        "coarse": -2.053054102592322e-10,
+        "fine": -1.451559951380979e-05,
+        "absolute_difference": 1.4515394208399531e-05,
+        "normalization": 1.451559951380979e-05,
+        "relative_difference": 0.9999858562224685
+      }
+    ]
+  },
+  "area_blocks_verified": 186,
+  "scope": "One continuous piecewise-affine field path at fixed h=.6 mm and two finite spatial quadratures. Segment zero connects two full-amplitude fields. Segments 1 through 24 decrease the prescribed amplitude. The archived states are reused without minimization. The area arrays are reproducible from the parent inputs; only their digests are included in the compressed result."
+}
