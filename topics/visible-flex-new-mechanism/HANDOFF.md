@@ -7,9 +7,9 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 18:25:25 UTC / ddd70b6f38c32834c197333b221fd04ec36c6288**。
 私库最近实际终端 pull 为 **2026-12-02 19:23:50 UTC / a2242718c0273f9dccc9ecbd19b53dca5c43a1bb**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916f0d3dc7a03d05bdc0544b053d6d1eb9e。
 
-最近实际public pull为19:23:52 UTC / ef25b2b02faf14f670e6a740c4c2fe7536b340f6；旧内联3316/job143680354606重放首b22冲突失败，双README立查未变，不能冒最近成功。旧a1fc/job143673436474在19:23:29同样失败，art15644361561/1083B ZIP4804f2c0…。下一actual pull不晚20:23 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均全文读；每pull含NFF立查，变只读diff立从新规。
+最近实际public pull为19:23:52 UTC / ef25b2b02faf14f670e6a740c4c2fe7536b340f6；旧内联3316/job143680354606重放首b22冲突失败，双README立查未变，不能冒最近成功。旧a1fc/job143673436474在19:23:29同样失败，art15644361561/1083B ZIP4804f2c0…。原定下一actual pull为20:23 UTC；20:23:31两修复job仍queued/started_at=null，本轮已因runner排队延期，恢复即补实际同步，不得记作达标。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均全文读；每pull含NFF立查，变只读diff立从新规。
 
-20:20:20 UTC接口只读核main 66692298fa45000d77866c543955117a90ceeb95，根/题两README blob仍同上；20:20:01私QUEUE仍本会话进行中。此检查不是实际pull，19:23实际记录和20:23期限未改。
+20:20:20 UTC接口只读核main 66692298fa45000d77866c543955117a90ceeb95，根/题两README blob仍同上；20:20:01私QUEUE仍本会话进行中。此检查不是实际pull，19:23实际记录未改；20:23延期见上。
 
 无可挂终端，Actions真partial clone/pull --rebase/push；connector只暂存源/证明/config。native28fb只自动合并逐字核定的两pull字段，实质双改输出三个版本供具体合并；d065版本串行组已含修复。46950413777/job143709721771及46949844679/job143713052073于20:03:14仍queued。所有新研究在astra-4fe8b2c7-analytic-frame-lock-and-rational-interface待真main；不可写成已main。非快进立即真pull/recheck/retry/no force。
 
