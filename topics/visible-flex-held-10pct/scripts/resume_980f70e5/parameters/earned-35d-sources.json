@@ -1,0 +1,44 @@
+{
+  "run": "46891761200",
+  "cases": {
+    "half": {
+      "case": "half",
+      "artifact": "15608933725",
+      "job": "143497454295",
+      "zip": "98d18dfbe847742fb9d8372697dc792620396eafd389874d09f42761c29af8e7",
+      "checkpoint": "be2b7852aa4199ba99a59400c2a4906233c779e2b5fbe4a28dd43dc6ded9ea4b",
+      "inner": "224bc19b04d2f83635ddef56fff921c5e6d66907d4def714a58e3f3d5550ecbb",
+      "rim": "4ef5685df9470fb0c6177239402b7a3b5ad7244e4a29b8f9b34f5af7ca6f6709",
+      "measured": "3e75fa72f7fcef2728fab8a7ccc1baa9f22c8bbf115ee2d5c5a515677d3fbe03",
+      "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+      "physical": "a3a241590e2d80035d880155b52064319ca727b2c4c7d34351cd0f02ff0beaf0",
+      "members": 28
+    },
+    "three-quarters": {
+      "case": "three-quarters",
+      "artifact": "15609506219",
+      "job": "143497453733",
+      "zip": "97f0eb5e3f283a8ecd291c312dbdc816e30d075f1ba4a2dec4360fba9c8b1abd",
+      "checkpoint": "1c76dba61f6fb1409f9afbc8929a64bf65151342704d25e261b20bd7ccc2752a",
+      "inner": "f8044cfad422cbc1af7bede84d11a6e5b662f6423a6a1d16c145c0a5f0a3c4de",
+      "rim": "b6f9566bba9761631aed6fcc45d6500daa7d32e3f64aabf72c954b403008202e",
+      "measured": "708f00bf66273b3e0e0379444dd46d7699f9ba342ebda81465f67e322f0b2403",
+      "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+      "physical": "4c280eb564262bddb41df29671896f18adc7a906171fbdb206a34e7b3411d238",
+      "members": 28
+    },
+    "29-of-32": {
+      "case": "29-of-32",
+      "artifact": "15610515937",
+      "job": "143497454290",
+      "zip": "35dd33837c5f5d2db20d2a93239f8d7b1ab91b7ba81a0619afdf9a192223e20c",
+      "checkpoint": "d5d420d20b10b5092dcf709c1f09ea317ec5d3ba03f1f5bbd3e17eb44f5ade5a",
+      "inner": "93582a4d64ee66677ae15c5385573cbedb223b59f551d9a267ccaec37c795a98",
+      "rim": "e933e9c82179bba646239c5a8df5814c0fd761e2f68e2ba44d246521ad71611c",
+      "measured": "1d401a7a62829bac6c5e7113bd8a374e87f746cdd4bb211ef328f91d6f98cc13",
+      "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+      "physical": "5ddbc422f7615e8032e372520001b278f46accbae9d21ff0badfab84d2b5f6da",
+      "members": 28
+    }
+  }
+}

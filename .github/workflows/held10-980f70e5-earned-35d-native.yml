@@ -1,0 +1,226 @@
+name: Held10 true native and physical directions at the two measured 35d fractions
+'on':
+  workflow_dispatch: {}
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-980f70e5-earned-35d-native.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-earned-35d-native
+  cancel-in-progress: false
+jobs:
+  native:
+    strategy:
+      fail-fast: false
+      matrix:
+        case:
+        - half
+        - three-quarters
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      P: topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters
+      CASE: ${{ matrix.case }}
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: f2f55208570a6059a8d689f0405767c5c7f3b6e3
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - name: Read both current research instructions
+      run: 'mkdir -p "$RUNNER_TEMP/earned-deep"
+
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/earned-deep/rules-read-heads.txt"
+
+        '
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/reference
+    - name: Download both signed physical inputs and the actual measured shoulder
+      timeout-minutes: 12
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: 'python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15589554169/zip"
+        -o "$RUNNER_TEMP/center-paid.zip"
+
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15604015282/zip"
+        -o "$RUNNER_TEMP/keep-paid.zip"
+
+        SHOULDER_ART=$(python -c ''import json,os;from pathlib import Path; print(json.loads((Path(os.environ["P"])/"earned-35d-sources.json").read_bytes())["cases"][os.environ["CASE"]]["artifact"])'')
+
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$SHOULDER_ART/zip"
+        -o "$RUNNER_TEMP/shoulder-paid.zip"
+
+        '
+    - name: Authenticate all three original archives and recheck the selected fraction in the original equations
+      id: setup
+      timeout-minutes: 20
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase restore --watch-rules
+    - name: Solve all 1152 original stages and save the complete fresh final F/J
+      id: native
+      if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+      timeout-minutes: 85
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase native --watch-rules
+    - name: Pack the earned native state with its original links
+      id: pack_native
+      if: ${{ always() && (steps.native.outcome == 'success' || steps.native.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase archive --checkpoint native
+    - name: Publish the native checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_native.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-native-${{ matrix.case }}-native-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/earned-deep/checkpoint-native.tgz
+
+          ${{ runner.temp }}/earned-deep/checkpoint-native.json
+
+          ${{ runner.temp }}/earned-deep/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Compute the binary128 all-node tangent and physically reenter its true cut
+      id: quad
+      if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+      timeout-minutes: 65
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase quad --watch-rules
+    - name: Pack the earned quad state with its original links
+      id: pack_quad
+      if: ${{ always() && (steps.quad.outcome == 'success' || steps.quad.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase archive --checkpoint quad
+    - name: Publish the quad checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_quad.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-native-${{ matrix.case }}-quad-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/earned-deep/checkpoint-quad.tgz
+
+          ${{ runner.temp }}/earned-deep/checkpoint-quad.json
+
+          ${{ runner.temp }}/earned-deep/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Solve every original one-sided shoulder direction
+      id: single
+      if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+      timeout-minutes: 45
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase single --watch-rules
+    - name: Pack the earned single state with its original links
+      id: pack_single
+      if: ${{ always() && (steps.single.outcome == 'success' || steps.single.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase archive --checkpoint single
+    - name: Publish the single checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_single.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-native-${{ matrix.case }}-single-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/earned-deep/checkpoint-single.tgz
+
+          ${{ runner.temp }}/earned-deep/checkpoint-single.json
+
+          ${{ runner.temp }}/earned-deep/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Bind the verified one-sided shoulder to the actual high precision exterior
+      id: bind
+      if: ${{ !cancelled() && steps.quad.outcome == 'success' && steps.single.outcome == 'success' }}
+      timeout-minutes: 15
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase bind --watch-rules
+    - name: Pack the earned bind state with its original links
+      id: pack_bind
+      if: ${{ always() && (steps.bind.outcome == 'success' || steps.bind.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase archive --checkpoint bind
+    - name: Publish the bind checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_bind.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-native-${{ matrix.case }}-bind-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/earned-deep/checkpoint-bind.tgz
+
+          ${{ runner.temp }}/earned-deep/checkpoint-bind.json
+
+          ${{ runner.temp }}/earned-deep/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Evaluate all 45 physical directions at the accepted new center
+      id: columns
+      if: ${{ !cancelled() && steps.bind.outcome == 'success' }}
+      timeout-minutes: 50
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase columns --watch-rules
+    - name: Pack the earned columns state with its original links
+      id: pack_columns
+      if: ${{ always() && (steps.columns.outcome == 'success' || steps.columns.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_deep.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-deep" --case "$CASE" --selector "$P/keep-35d-earned-cases.json"
+        --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --sources "$P/earned-35d-sources.json"
+        --phase archive --checkpoint columns
+    - name: Publish the columns checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_columns.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-native-${{ matrix.case }}-columns-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/earned-deep/checkpoint-columns.tgz
+
+          ${{ runner.temp }}/earned-deep/checkpoint-columns.json
+
+          ${{ runner.temp }}/earned-deep/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    name: Fresh original 1152-stage F/J and 45 columns for ${{ matrix.case }}

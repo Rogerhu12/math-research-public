@@ -17,10 +17,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for key in ("ring", "target", "native", "out"):
         parser.add_argument("--" + key, type=Path, required=True)
+    parser.add_argument('--earned-selector',type=Path)
+    parser.add_argument('--earned-case')
     args = parser.parse_args()
     stage = args.native.resolve()
     view = args.out.resolve()
-    row, field, geometry = current_field(args.ring, args.target)
+    if bool(args.earned_selector)!=bool(args.earned_case):
+        parser.error('A fractional source requires both its signed selector and its case')
+    if args.earned_selector:
+        from earned_shoulder import select
+        row,field,geometry=select(args.ring,args.target,args.earned_selector,args.earned_case)
+    else:
+        row, field, geometry = current_field(args.ring, args.target)
     native, coarse, quad = stage / "native", stage / "root", stage / "root-quad"
     wire = stage / "final-wire/004.output"
     tail, ledger = OLD / "tail", stage / "quad-commands.jsonl"

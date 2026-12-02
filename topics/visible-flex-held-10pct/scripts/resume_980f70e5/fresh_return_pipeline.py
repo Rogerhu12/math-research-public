@@ -74,9 +74,11 @@ def verify_files(center, work, target, expected_target=TARGET):
     return base, anchor, prior
 
 
-def physical_stage(phase, work, out, source, target, anchor, prior, prior_quad, row, field, geometry, workers, factors):
+def physical_stage(phase, work, out, source, target, anchor, prior, prior_quad, row, field, geometry, workers, factors, *, earned_selector=None, earned_case=None):
     standard = TOPIC_SCRIPTS / 'resume_980f70e5'
     center = source
+    if bool(earned_selector)!=bool(earned_case):raise ValueError('The fractional root requires its signed selector and case')
+    selection=['--earned-selector',earned_selector,'--earned-case',earned_case] if earned_selector else []
     base = work / 'reference/replay/field-021.npz'
     assert digest(base) == REF and digest(prior/'result.json') == prior_quad
     ring, native, quad = out/'annulus', out/'native', out/'quad'
@@ -91,13 +93,13 @@ def physical_stage(phase, work, out, source, target, anchor, prior, prior_quad, 
             '--ring', ring, '--target', target, '--base-field', base, '--anchor-field', anchor,
             '--port', work/'reference/port32/linear-port.json', '--prior', prior, '--quad-prior-sha256', prior_quad,
             '--template', templates[0], '--factory', center/'factory/bundle/topics/visible-flexible-closed-surface',
-            '--chord', center/'source-work/chord-source', '--out', native, '--workers', workers, '--span', 12, '--root-only')
+            '--chord', center/'source-work/chord-source', '--out', native, '--workers', workers, '--span', 12, '--root-only', *selection)
         rec = read(native/'original-root.json'); assert rec['field'] == digest(field) and rec['metric'] == row['metric']
         for suffix,key in [('input','input'), ('output','output'), ('output.parallel.json','FJ_receipt')]:
             assert digest(native/'final-wire'/('004.'+suffix)) == rec[key]
     elif phase == 'quad':
         run(ledger, 'binary128 all-node tangent, physical cut and original exterior', standard/'quad_affine_native.py',
-            '--ring', ring, '--target', target, '--native', native, '--out', quad)
+            '--ring', ring, '--target', target, '--native', native, '--out', quad, *selection)
         gate = read(native/'quad-reentry.json')['reentry']
         assert gate['accepted'] and read(quad/'result.json')['reentry'] == gate
     elif phase == 'single':

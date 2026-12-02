@@ -98,9 +98,17 @@ def main():
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--span", type=int, default=12)
     p.add_argument("--root-only", action="store_true", help="Stop after the complete original root and final F/J; a separate high precision driver evaluates the physical endpoint.")
+    p.add_argument('--earned-selector',type=Path)
+    p.add_argument('--earned-case')
     a = p.parse_args()
     assert 1 <= a.workers <= 32 and 1 <= a.span <= 1152
-    row, field, geometry = current_field(a.ring, a.target)
+    if bool(a.earned_selector)!=bool(a.earned_case):
+        p.error('A fractional source requires both its signed selector and its case')
+    if a.earned_selector:
+        from earned_shoulder import select
+        row,field,geometry=select(a.ring,a.target,a.earned_selector,a.earned_case)
+    else:
+        row, field, geometry = current_field(a.ring, a.target)
     prior = a.prior.resolve()
     out = a.out.resolve()
     out.mkdir(parents=True, exist_ok=True)
