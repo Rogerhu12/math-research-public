@@ -1,0 +1,36 @@
+{
+  "schema": "q151.original-receipt-spatial-postprocess.v1",
+  "source_ref": "5eb18645a01b5e05cf1d930c699dfa04e29d75d8",
+  "physics_source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "physics_run_id": "46932471762",
+  "scope": "H150 h=0.6 mm, alpha=30 deg. Fixed amplitude, A/B seeds, 12x16 and 24x32. Original numerical receipts only.",
+  "receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "git_blob": "0e9fb85af5e8a66a726e003196efe101e938cf80",
+      "sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_B.json",
+      "git_blob": "681d14ec89f441c269d225e249046e665679b4f3",
+      "sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+      "git_blob": "fe4d6de40806c772ecdbf323243c9bc23d40ddfe",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+      "git_blob": "b745049700decd9066544ed7dc42bc90429cc4b1",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334"
+    }
+  ],
+  "output_subdirectory": "results/amplitude_c813950b/official_h060_a30_python",
+  "expected": {
+    "numerical_states": 52,
+    "spatial_pairs": 26,
+    "qualified_pairs": 14,
+    "passed_all_spatial_checks": 0
+  }
+}
