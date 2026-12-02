@@ -12,8 +12,24 @@ def cutoff(s, width):
     return value, first, second
 
 
+def core_modes_for(data, selections):
+    """Choose physical support frequencies in the specified order from the stored equator."""
+    available = [int(k) for k in data["core_frequencies"]]
+    if selections is None:
+        return [4, 8]
+    if list(selections) == ["all"]:
+        return available
+    pieces = [value for item in selections for value in str(item).split(",")]
+    modes = [int(item) for item in pieces]
+    if not modes or len(set(modes)) != len(modes):
+        raise ValueError("Specify at least one distinct support frequency")
+    if any(k <= 0 or k % 2 or k not in available for k in modes):
+        raise ValueError("Each selected frequency must be a positive even mode of the stored equator")
+    return modes
+
+
 class InnerPorts:
-    def __init__(self, data, end, theta, radial, tied=False, quarter=768):
+    def __init__(self, data, end, theta, radial, tied=False, quarter=768, core_modes=None):
         self.end = end
         self.radial = np.array(radial)
         self.theta = np.array(theta)
@@ -22,9 +38,12 @@ class InnerPorts:
         self.odd = data["odd"]
         self.warp = float(data["chart_E0"])
         self.width = float(data["lift_width"])
-        self.labels = ["c4", "c8"] + (["c2_minus_c6"] if tied else []) + ["cone_z"]
+        self.core_modes = core_modes_for(data, core_modes)
+        if tied and self.core_modes != [4, 8]:
+            raise ValueError("The tied 2/6 family uses the original independent 4/8 modes")
+        self.labels = [f"c{k}" for k in self.core_modes] + (["c2_minus_c6"] if tied else []) + ["cone_z"]
         self.basis = np.zeros((len(self.labels), len(self.freq)))
-        for j, combination in enumerate([[(4,1)],[(8,1)]] + ([[(2,1),(6,-1)]] if tied else [])):
+        for j, combination in enumerate([[(k, 1)] for k in self.core_modes] + ([[(2,1),(6,-1)]] if tied else [])):
             for h, sign in combination:
                 where = np.flatnonzero(self.freq == h)
                 if len(where) != 1:
