@@ -1,0 +1,59 @@
+{
+  "schema": "q151-two-thickness-feasible-competitors-4f20805d-v1",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "run": "46931697963",
+  "source_sha256": {
+    "h010": {
+      "run_receipt": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+      "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "dcb93ce38c8a12f2344a558c0a5c970dd9e2f1a956f74faa88238d6b48993843",
+      "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+      "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.csv": "c05d8771ae9391fe5aaf559b38fb4ce14c8ef297dbfbd1427c7088cde6b7adf3",
+      "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78"
+    },
+    "h060": {
+      "run_receipt": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+      "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "65bd6f70cfea5e212fe2a515e60dc73690ce47e20d34d6d49c728d9e2662139b",
+      "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+      "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv": "36e5c82fe365e69257214485f4753743648b887b39294939e4452a59b11f4142",
+      "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+    },
+    "prescribed_phase": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9"
+  },
+  "tolerance_J": 1e-14,
+  "pairs": {
+    "amplitude": {
+      "count": 250,
+      "native": {
+        "violations": 0,
+        "both_strict_gains": 248,
+        "smallest_h010_gain_J": -5.607408550809988e-26,
+        "smallest_h060_gain_J": -4.3727820561101864e-32
+      },
+      "fine": {
+        "violations": 0,
+        "both_strict_gains": 248,
+        "smallest_h010_gain_J": -5.606212182210386e-26,
+        "smallest_h060_gain_J": -4.0916868037789224e-32
+      }
+    },
+    "cycle": {
+      "count": 74,
+      "native": {
+        "violations": 0,
+        "both_strict_gains": 70,
+        "smallest_h010_gain_J": -1.2358880813643493e-19,
+        "smallest_h060_gain_J": -4.3727820561101864e-32
+      },
+      "fine": {
+        "violations": 0,
+        "both_strict_gains": 70,
+        "smallest_h010_gain_J": -1.2359072982454784e-19,
+        "smallest_h060_gain_J": -4.0916868037789224e-32
+      }
+    }
+  },
+  "case_csv": "free_shell_H010_H060_competitors_4f20805d.csv",
+  "reader_sha256": "a4b178b64cf2ed5fa0fd4e35b215d988a0a820e29493d966e30c142dd11ef952",
+  "earlier_native_and_independent_stationarity_see": "free_shell_H150_h010_K17_summary_4f20805d.json and free_shell_H150_h060_K17_summary_4f20805d.json",
+  "scope": "Signed two-field comparison for each matching control, native and independent quadrature. A prescribed F_alpha is a competitor for a phase-only ray, not a fixed-C slice. The prescribed energy and independent field re-evaluations have different quadratures."
+}
