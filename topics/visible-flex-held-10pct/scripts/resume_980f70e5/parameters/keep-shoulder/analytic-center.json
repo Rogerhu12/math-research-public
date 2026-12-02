@@ -1,0 +1,22 @@
+{
+  "quarter_boxes": 512,
+  "validated_inverse_brackets": 512,
+  "complex_strip_width": "45/1000",
+  "inverse_circle_radius": "1/5",
+  "inverse_rouche_margin_lower": 0.014942922095019382,
+  "complex_function_upper": 8.63691061602226,
+  "real_interpolation_norm_upper": 9.509175672278136,
+  "fourier_aliasing_upper": 7.632224901454436e-18,
+  "full_circle_norms": [
+    [
+      3.326990904566147e-14,
+      7.480178269888543e-14,
+      1.7233377665356507e-10
+    ],
+    [
+      1.2427974918256106e-12,
+      3.2621863333519943e-12,
+      8.257974376275605e-09
+    ]
+  ]
+}

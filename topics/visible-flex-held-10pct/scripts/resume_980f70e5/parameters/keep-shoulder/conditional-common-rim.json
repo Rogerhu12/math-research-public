@@ -1,0 +1,15 @@
+{
+  "cap_intrinsic_rim_distance_upper": "0.29533607037114",
+  "cap_principal_curvature_bound": "3.35",
+  "angle_upper": 0.9893758357433191,
+  "relative_height_upper": 0.15385753293607926,
+  "monotone_up_to_height_bound": true,
+  "radius_upper": 1.4800523512249903,
+  "support_lower": 0.3485930120914397,
+  "reach_support_threshold_upper": 0.2985074626865672,
+  "support_test": true,
+  "hypotheses": "Cap own rim or same-position/same-normal registered rim, curvature and shortest induced-metric distance bounds on the entire cap.",
+  "rim_sha256": "a6838061c6672c7d176a2a111917dc93552273103a60c7092b9000010c21075a",
+  "meridian_sha256": "70fb77f499bd0d8411948b624795e1441c5af11754df28240029e1668ba8d7de",
+  "type": "conditional cap budget"
+}

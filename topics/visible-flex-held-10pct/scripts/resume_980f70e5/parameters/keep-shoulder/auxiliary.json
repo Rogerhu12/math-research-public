@@ -1,0 +1,81 @@
+{
+  "scope": "Continuous Fourier/Hermite metric against a fixed auxiliary radial quintic.\n\nThis first algebraic certificate explicitly separates the auxiliary radius\nfrom the original analytic two-turn metric. A physical-profile transfer\nbound must be supplied separately before claiming the original target g.\n",
+  "physical_metric_transfer_paid": false,
+  "auxiliary_full_metric_upper": 5.178386982893943e-09,
+  "exact_upper": [
+    "129852618604304675033636920916171087665261843191540210150463586574508216178161591470943102723676459373472379702810097712497110616526380209960699073745277270380371053594904977103893050624866764147598917",
+    "25075881550230628129417851988770194338271368202366551760723285500516899620456561890726663255429710565777560040593148267821704681328000366549868062240608384051305620192863576887669463475065995675099170078720000"
+  ],
+  "center": {
+    "quarter_boxes": 512,
+    "validated_inverse_brackets": 512,
+    "complex_strip_width": "45/1000",
+    "inverse_circle_radius": "1/5",
+    "inverse_rouche_margin_lower": 0.014942922095019382,
+    "complex_function_upper": 8.63691061602226,
+    "real_interpolation_norm_upper": 9.509175672278136,
+    "fourier_aliasing_upper": 7.632224901454436e-18,
+    "full_circle_norms": [
+      [
+        3.326990904566147e-14,
+        7.480178269888543e-14,
+        1.7233377665356507e-10
+      ],
+      [
+        1.2427974918256106e-12,
+        3.2621863333519943e-12,
+        8.257974376275605e-09
+      ]
+    ]
+  },
+  "center_differential_upper": 7.0076618779720506e-12,
+  "raw_upper": 5.164371659518086e-09,
+  "threshold": 8e-07,
+  "auxiliary_below_threshold": true,
+  "failed_leaves": 0,
+  "leaves": 706,
+  "worst": {
+    "span": 0,
+    "radial": [
+      0.0,
+      0.0025449667857423927
+    ],
+    "raw": 5.164371659518086e-09,
+    "center": 7.007661651714131e-12
+  },
+  "first_failures": [],
+  "exact_inverse_chart_degree": 96,
+  "weighted_spans": [],
+  "sources": {
+    "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+    "partitions": "b033578239f8957b54353876c23797121ada80576450de16bec85176c31149d4",
+    "original_radial": "0c7746d6fca03aba00d5042ab7c475e10b5d0029562fa316f5fb0ec733c69aec",
+    "original_center": "933d79a158d5676b57746fe75bf3fbba603e2b60e33cc3824d5217dd295cff88"
+  },
+  "center_binding": "80d8567a11875d3af550df38776eed8a5e840a16d2d14129ee4c6b9c589b9d87",
+  "partitions": {
+    "spans-0000-0032.json": "8a3a192421237015f4ab90611c09780ea01f13e40e3f76fab463f7c8be497bcf",
+    "spans-0032-0034.json": "179f16a1c7dfd86fd0d0eed4484b5b6e3ec5fa1f960b7d7e4de9e4bc660d49b2",
+    "spans-0034-0066.json": "ebc96dc99df009781e77e104dabfa67615f205b106aadebcce695fb783633014",
+    "spans-0066-0098.json": "996fedcd19f0a7e0949b35420a5a148703dec049abcd38663e5e5a76f6d748af",
+    "spans-0098-0130.json": "7d77214cb8f1ca04db25bdfb892323ced8ede4c92e85e27ef59ac33bd287cfbd",
+    "spans-0130-0162.json": "d7c19738976d76b24933b7ea6270664a1801332ad0d5ebd041684dde00424036",
+    "spans-0162-0194.json": "cbb897434bdcc10776d2660f044c5a9fae81e0f48c0a558fe51d409227b82e99",
+    "spans-0194-0226.json": "2856c85a0d91f18ea59b608060e80bd6000b89b81ca834b2ebd60dcda67adb05",
+    "spans-0226-0258.json": "5d8425bc127b42d9888ae29ee947adb1504c72d041d68d5f5f77d1cb5673c187",
+    "spans-0258-0290.json": "d27966c4d951612d697829462c0ab4bf7bb936597498e93bc416fd632634672c",
+    "spans-0290-0322.json": "6c9ad11b8a366fbb234ae7d8c6519fd3f0884dacdc9a903b2493a78e35141775",
+    "spans-0322-0354.json": "5f0864f3ee5a501f9c43ecca629d14835218695cff75d37e64058423773cc50d",
+    "spans-0354-0386.json": "63f6ae3a1c99332164a7115d436399843221fac7ec0b0e858da654db0497ed3d",
+    "spans-0386-0418.json": "bf088923b908e344bdf76d494a3c6415e9380fecad7adab2869e9e02d82e01d4",
+    "spans-0418-0450.json": "087785da656f21fff803242bb0b4b650d1418354049dbcac843328bd45091e3c",
+    "spans-0450-0482.json": "1dc899896a681d9753305d464f8bdb2bdbccfc738ab7380aa32d3daa040d45a6",
+    "spans-0482-0514.json": "6b2988909965e338e49677766e5276b000729454690bd231d29f1363d71d3dce",
+    "spans-0514-0546.json": "5058563f76797fc7720caaacc8f074a1fca607f1ebbefe784d3a38df98e93d3c",
+    "spans-0546-0578.json": "782ba19a41eff0e0721fd1e32a897428900e045a3beb0fe15e827d4af1e7b68e",
+    "spans-0578-0610.json": "1c6750ba6a8418adab758d7f24c91b3130c19be627d23534fee8480b377e6643",
+    "spans-0610-0642.json": "1f69b4557a56b45e594820298930988846b5cea902acf368b8204434d028ad34",
+    "spans-0642-0674.json": "a9a4aad40d6caa4390807e1bc026231419cb1d924b6feec1f0be19442b9a562e",
+    "spans-0674-0705.json": "3d85b7f4c3f8a2799f1b113f52cb7e322937d468afa53ee5e746edca96494922"
+  }
+}

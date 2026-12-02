@@ -1,0 +1,47 @@
+{
+  "physical_metric_transfer_paid": true,
+  "full_physical_metric_upper": 5.179016875781317e-09,
+  "physical_radius_vs_auxiliary_upper": 9.290920040643103e-14,
+  "auxiliary_metric_upper": 5.178386982893943e-09,
+  "metric_transfer_norm_upper": 1.0000000000006302,
+  "diagonal_metric_difference_upper": 6.29892884111496e-13,
+  "profile": {
+    "physical_end_interval": [
+      1.9162102857354486,
+      1.916210285735449
+    ],
+    "stored_domain_end": 1.9162102857354486,
+    "coordinate_scale_interval": [
+      0.9999999999999999,
+      1.0000000000000002
+    ],
+    "coordinate_end_derivative_correction": [
+      -5.571582096088463e-17,
+      -5.571582096088461e-17
+    ],
+    "coordinate_derivative_interval": [
+      0.9999999999999999,
+      1.0000000000000002
+    ],
+    "exact_terminal_atlas_rs": -0.9979613885149055,
+    "exact_terminal_atlas_rss": 0,
+    "minimum_physical_radius": 0.295,
+    "fixed_coordinate": "h(s)=lambda*s+L*(rs/vcut-lambda)*(-4t^3+7t^4-3t^5), t=s/L",
+    "parameters_from_frozen_meridian_only": true
+  },
+  "worst": {
+    "span": 704,
+    "s": [
+      1.9162102857353556,
+      1.9162102857354486
+    ],
+    "depth": 34,
+    "upper": 9.290920040643103e-14
+  },
+  "leaves": 944,
+  "tiny_break_boxes": 7,
+  "method": "80-digit outward analytic integration; exact auxiliary Hermite controls; C6 Hermite remainder on each true turn piece; Lipschitz boxes across C2 breakpoints.",
+  "fixed_target_independent_of_auxiliary_mesh": true,
+  "passes_1e_6": true,
+  "seconds": 46.60884698799964
+}
