@@ -6,7 +6,7 @@
 
 根blob **7995ed481ede27c17bd5bc67b80604612403a328**，题blob **97184886944bc839ebc52d95162523125f9608c8**，私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。20:48 UTC宿主重置/tmp及/dev/shm，workspace仍在。重做部分克隆后公开20:50:40实际pull至2f61c9c2；随后发表前实际pull至公开读头 **cbcb41372f517f51ed1662e93ba3fdb226187d51**。私库20:55:03实际pull至 **71b84841a60b2791d6741955d24d0cec10f7cbb2**，QUEUE保持本会话进行中。两README及私根均未变。
 
-**21:06宿主再次不可用**。21:14、21:18实际exec/pull重试仍无环境；当前API普通CAS不冒本地pull，下一真实双pull最迟21:40，失败即继续退避/数学/API。当前接口读头 **4d5f295bcc0d8336b73982774abda2fdd6433df0** 双README同blob。全部旧实际pull/非快进读头/恢复链保在[前H](https://github.com/Rogerhu12/math-research-public/blob/3312d81c3a9503b8cfaaa64f040f6fffabfbf169/topics/visible-flex-held-10pct/HANDOFF.md)。
+**21:06宿主再次不可用**。21:14、21:18实际exec/pull重试仍无环境；当前API普通CAS不冒本地pull，下一真实双pull最迟21:40，失败即继续退避/数学/API。当前接口读头 **8f1dc5364d3d87b18a45d0892a4c87742beb938f** 双README同blob。全部旧实际pull/非快进读头/恢复链保在[前H](https://github.com/Rogerhu12/math-research-public/blob/3312d81c3a9503b8cfaaa64f040f6fffabfbf169/topics/visible-flex-held-10pct/HANDOFF.md)。
 
 根/题/授权/母题/H/log/open/notes已读。非快进立即实际pull --rebase、核双README差再推；每项完整结论即推。H<10KB、普通MD<100KB、题<200MB。生成数组/证/网格不入git或Release，只必要原源/小控制/run/SHA。token只CLI/env。
 
@@ -26,7 +26,7 @@ workspace=/workspace/scratch/4d0141167f63；public软链/tmp/held10-public-live-
 
 **R235（f0bb3e89）完整proof已推并已读**：真实 **e29315392699f6804d4b3ce81cae99bb8deea34852d4dd106758eacc39b40d0b** 整帽接此领/锥，真cuff→R全域≤**4.012376720227154e−9**，K≤3.2171771655863033、support≥1.1449098277087861、radius≤1.2565142566953083、νz≥.9854789270252278。自身λ≈.8383683734、P2/P3和321中跨/336真块/384角全部实付。整谱9b4a55a1、内核a4ab8247；9原源+两小控制仍在history workspace，故障后待原字同步，proof如实注明。继续整帽至约1e−11。
 
-**R237（dabddd83）完整proof已推并已读**：真实切口s_m=1.5949426040405668的严格387/388端。成功run **46957370332**，artifact **15650911201**，ZIP **d527a9a080a6009bdd43f5233f07b507a6b4348ff57be6391843a1d7eafe4016**；端 **71a76ffe58b0bd5bad7c15e8f31b0d7af63fde11770ebf9d88cb9a6d55685943**、证 **576990d5e130d2c82c342d867db4d1c4e51e2cc57364ae9f600f4911bc2b0126** 本地/云逐字同。径jet0/1/2的C0差≤2.907e−15/8.628e−14/1.069e−11，角一/二导全付；任何旧175端有1.35177e−11/9.77736e−10/6.59548e−8正下界。左Hermite准确完成条件增量≤1.02386e−11（宽.02、global半径下界），需局部r锐化及自身整肩基误差，不冒完整肩。
+**R237（dabddd83）完整proof已推并已读**：真实切口s_m=1.5949426040405668的严格387/388端。成功run **46957370332**，artifact **15650911201**，ZIP **d527a9a080a6009bdd43f5233f07b507a6b4348ff57be6391843a1d7eafe4016**；端 **71a76ffe58b0bd5bad7c15e8f31b0d7af63fde11770ebf9d88cb9a6d55685943**、证 **576990d5e130d2c82c342d867db4d1c4e51e2cc57364ae9f600f4911bc2b0126** 本地/云逐字同。径jet0/1/2的C0差≤2.907e−15/8.628e−14/1.069e−11，角一/二导全付；任何旧175端有1.35177e−11/9.77736e−10/6.59548e−8正下界。左Hermite准确完成原粗条件增量1.02386e−11已在7e6451ab按真实局部r>.6156127收紧至 **5.24337e−12**（宽.02），仍需自身整肩基误差，不冒完整肩。
 
 **根实际全32联解**：turn s=1.5915310688212694；24c→新锥7e46→宽端 **2f12b5b694ac260a063d689c18f2c73ad18c323aebf4fee11d4582b796d3541e**。不冒旧8846逐字。旧m12/130径23轮训练4.43623e−7，安装后独立74角/5904径峰4.88956e−7失败，不重跑。现直接160径/m28/all32原偶支撑；mean h=1保g，最终材料弦和几何重付。原中心32导由独立闭式核，位置/角导差≤1.516e−14/8.030e−13。
 
@@ -38,7 +38,11 @@ R229完整内盘≤5.003e−12，R230 λ∈[.8,.95]全域≤9.244e−12；R228�
 
 **R236（c6939e2b）完整proof已推并已读**：newraw5b2249d6的392×256实际C³高度a32758ca闭角发展，整[.018,.2566]C²嵌入环、原g谱<**1.636960e−7**、角Gram准确0、投影极角>.9867241、径Jac/r>.9986387。证b0063a4c，自身.11域1d06f64e。两端共同Cartesian二jet仍欠。5原源待宿主恢复按字同步；775仅数值，不计整证。
 
-history推进R235内核12/13阶P4/P5完整方盒和真整帽拟合，预留R239；geometry原connection径均值消圈定理预留R238，继续392/775实际场。runs已公开全肩原Gauss–Codazzi双端Schur源faf35110、必要新workflow73b7e426，真实run **46972816390** queued；直接c434原32hex/raw100/原物理两JSON生成，K6/12/24/32，96/180/300/440径，保全部原行/两端M和右N均值，尚无整肩返回。旧K12真Schur虽降，未入高模仍9.15e−5，不借旧帽。
+**R239（4429ac19）** 已读/登记：R235实际λ/P2/P3下12/13阶原有理Cartesian递推，P4/P5各±.00024整个二维方盒的真完整内盘macro<9.490315e−12、deep<5.215002e−12，六组原Gram全精确抵消，源higher_axis_uniform_polar_disk.cjs。不是整帽；history继续实际解中帽。
+
+**R238（6cfef0ef；98305493追加）** 已读/登记：R236实际392场唯一真实径均值u、|u′|<2.471e−5，使原角connection逐圈转角和两平移准确闭，原曲率密度均值准确0；原13窗11930有理径格均付。新每圈仍简单星形（极角det>.98669），但其完整径Gram/全环嵌入/两端Cartesian jet须重新支付。geometry继续真实392/775场。runs已公开全肩原Gauss–Codazzi双端Schur源faf35110、必要新workflow73b7e426，真实run **46972816390** queued；直接c434原32hex/raw100/原物理两JSON生成，K6/12/24/32，96/180/300/440径，保全部原行/两端M和右N均值，尚无整肩返回。旧K12真Schur虽降，未入高模仍9.15e−5，不借旧帽。
+
+本次新增必要云 **.github/workflows/held10-980f70e5-wide-inner-fit.yml**：从原paid输入和R211→213→222冻结控制恢复7e46/2f12，所有原数组SHA强守卫；不重求旧根、不重证R224。严格端只消费成功15650911201。宽输入单独留工件，all32/m28用Fortran原地解，逐轮控制保留，真安装后197角/偏径原g独立读回；尚未返回数值。原地算源cloud_inner_shoulder.py、半小时实际pull/规则差监控held10_rule_command.py随本次提交。
 
 ## 正在运行与接续
 

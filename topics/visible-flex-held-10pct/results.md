@@ -2,6 +2,11 @@
 
 ## 新增结论
 
+- [R239](results/R239-two-regular-polar-parameters-on-a-complete-fixed-disk.md)：固定R235真实低阶参数，12/13阶有理场的P4/P5各±.00024整个二维盒，完整原cuff→.018宏/深误差<9.490315e−12/5.215002e−12；真实独立高阶端可联解，整帽另付。
+
+- [R238](results/R238-an-exact-radial-mean-closes-the-original-angular-connection.md)：R236真实392场唯一径均值解原角connection全圈转角，π对称同时消两平移；完整原度量11930径盒与非零导数已付，新每圈星形，非恒原残差及两端共同空间jet仍待。
+
+
 - [R237](results/R237-certified-material-jet-of-the-inner-analytic-cone.md)：真实内肩387/388二jet、九项全圈差、旧175空间三个不可消下界及准确左Hermite完成；完成增量以匹配有限端和自身基误差为条件，不冒整肩。
 
 - [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，原源待宿主恢复同步。

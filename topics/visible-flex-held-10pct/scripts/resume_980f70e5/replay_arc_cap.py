@@ -7,10 +7,13 @@ from arc_port_jet import sha
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for k in ('old-shoulder','old-cap','field','geometry','deep','out'):p.add_argument('--'+k,type=Path,required=True)
+    for k in ('old-shoulder','old-cap','field','geometry','out'):p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--deep',type=Path,help='Required for certification; unused by --build-only')
     p.add_argument('--scripts',type=Path,default=Path(__file__).resolve().parents[1])
     p.add_argument('--build-only',action='store_true',help='Restore the frozen fields and enforce their original SHA-256 identities, without repeating the registered certificates.')
-    a=p.parse_args();here=Path(__file__).resolve().parent;scripts=a.scripts.resolve()
+    a=p.parse_args()
+    if not a.build_only and a.deep is None:p.error('--deep is required unless --build-only')
+    here=Path(__file__).resolve().parent;scripts=a.scripts.resolve()
     out=a.out.resolve();out.mkdir(exist_ok=True,parents=True)
     par=here/'parameters/keep-arc-port';frozen=json.loads((par/'controls.json').read_bytes())
     assert sha(a.old_shoulder)==frozen['old_shoulder'] and sha(a.old_cap)==frozen['old_cap'] and sha(a.field)==frozen['field']
