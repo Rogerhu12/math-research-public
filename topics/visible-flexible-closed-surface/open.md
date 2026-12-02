@@ -10,7 +10,7 @@
 
 固定b11c保留R464两翼各13/65片（v≥.928），其余放入真实闭返：567→2340→7905未知已真求解。R465已经给前三场各自正δE及≥5%材料比；第三982bb3d1由真实点严格排10%reach，不能继续用旧场做更密管证。12步实际改形cb3dc7ae修掉该点，自己D≤3.698274472122、材料比≥.052945007308、δE≥.075975419036；234000点独网G=.234988100519/K2.753691201仍仅数值证据。下一付自身连续全时嵌入/管，并真实降低整个闭面的固定Gram。[热点与修复](notes/2026-12-02-2f975-closure-repair-curvature-contact.md) 后继a5b6再7步，继而真实加角/时间到11718未知、五网五步fde44，独网G=.232750462002/K2.735148837。但两场各自初弦及同一非末时点严格给inf_t reach/D≤.099528597066/.099814639695，均排10%；[五步与有向排除](notes/2026-12-02-2f975-closure-bulk-and-offphase-contact.md)。下一真修该时空点及全部旧物理债，停止对失败场作全管证；之后依[R466](results/R466-separate-parallel-embeddings-give-a-normal-tube.md)继续逐叶。
 
-[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)已证三标记共形族自身几何及纯Möbius平移的内禀奇点排除；这条特定轨道不可能全时精确等距，停止只调Möbius参数。结构线转707d真位置的全部非零角Gram模发现，再选定一次完整g。已真3855自由度两步至0da45f4c，自身均值第三网69.02577→34.73376ppm、采样K2.699462；完整原四标记因正支撑间距静止保留，[两步记录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。相对旧53d误差.448916，绝不计该固定问题下降。等面积/同Teichmüller类仍不替代等距，b趋零仍不替代固定问题加密。
+[R467](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)已证三标记共形族自身几何及纯Möbius平移的内禀奇点排除；这条特定轨道不可能全时精确等距，停止只调Möbius参数。结构线转707d真位置的全部非零角Gram模发现，再选定一次完整g。已真3855自由度两步至0da45f4c，自身均值第三网69.02577→34.73376ppm、采样K2.699462；完整原四标记因正支撑间距静止保留，[两步记录](notes/2026-12-02-2f975-structure-707d-two-free-angular-steps.md)。相对旧53d误差.448916，绝不计该固定问题下降。 后续原3网不变、加第四独网，24模6168真实变量四步到d4e5d718，四网最高23.691528ppm、K2.6991368，[四步曲率接触](notes/2026-12-02-2f975-structure-four-curvature-contact-steps.md)。参考仍随场变；大径均E漂移须按真实弧长比较，不替固定g。等面积/同Teichmüller类仍不替代等距，b趋零仍不替代固定问题加密。
 
 输入筛选新增[R468](results/R468-periodic-profile-obstruction-for-T-deformations.md)：T曲面的标准分离形变不能以正则周期剖面直接闭合；非零参数或产生非实高度或破坏C¹周期性，任意周期高度修补还付明确完整Gram下界。已有真实XYZ候选不在此限制内。
 
