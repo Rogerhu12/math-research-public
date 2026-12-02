@@ -293,3 +293,5 @@
 - [R938 真正厚的新缓入口/有界负弯参考面和完整首模](results/R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md)：D<2.38、reach≥1/4、旧正角窗全过；首次真实三阶/条件五阶入口独立于旧材料。
 
 - [R938 真球过渡后的首Robin严格横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)：完整状态变化后导数<−2.9，保首模/初始厚度的多维新材料族；不预设高阶秩。
+
+- [三份signed材料实际complete及真实局部响应入口](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)：保旧7步与三网不重算；目前无兼顾宏观/厚度的材料，五阶均条件。
