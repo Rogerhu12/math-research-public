@@ -70,3 +70,11 @@ jobs:
           input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_tube.py"
           sha256sum "$input"
           python "$input" --radial 4096 --angular 256 --block 8
+      - name: Fit all three complete Gram coefficients on one fixed metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_fixed.py"
+          sha256sum "$input"
+          python "$input" --spans 32 --modes 6 --iters 6 --refnu 768 --output "$RUNNER_TEMP/monotone-fitted.npz"
+          sha256sum "$RUNNER_TEMP/monotone-fitted.npz"
