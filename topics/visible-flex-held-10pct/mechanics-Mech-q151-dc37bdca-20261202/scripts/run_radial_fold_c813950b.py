@@ -153,9 +153,15 @@ def run(a):
         r=matches[0]
         if not (r["native_stationarity_pass"] and r["projected_residual"]<=cfg["stationarity_tolerance"]
                 and r["section_inertia"]["negative"]==r["section_inertia"]["near_zero"]==0
-                and r["energy_and_tangent"]=="original_span"
-                and (r.get("requires_current_native_recheck") or r.get("native_quadrature_identity"))):
+                and r["energy_and_tangent"]=="original_span"):
             raise ValueError("resume record lacks a stable, stationary native section")
+        if (not r.get("requires_current_native_recheck") and
+                (not r["section_inertia"].get("full_inertia_checked") or
+                 r["section_inertia"].get("positive")!=m.n-m.constraints.shape[0] or
+                 r.get("native_tangent_state_sha256")!=r["state"]["sha256"] or
+                 not r.get("native_tangent_sha256") or not r.get("native_quadrature_identity") or
+                 r.get("native_tangent_quadrature_identity")!=r["native_quadrature_identity"])):
+            raise ValueError("reusing a native section requires a same-state full tangent on its positive grid")
         info=r["state"]
         path=a.states/info["file"]
         if digest(path)!=info["sha256"]:
