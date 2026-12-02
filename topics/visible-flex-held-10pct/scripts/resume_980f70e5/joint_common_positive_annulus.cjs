@@ -6,7 +6,7 @@ const {dirichlet}=require("./keep_positive_cap_dirichlet.cjs");
 const {inner}=require("./keep_extended_taylor_port.cjs");
 const {produce,hash,words}=require("./joint_positive_height.cjs");
 const {q,Q,fl,metricRange,SCALE,measure,closure,endTurns}=require("./joint_positive_annulus_guard.cjs");
-const {estimate}=require("./joint_positive_ports.cjs");
+const {estimate,signedComparisons}=require("./joint_positive_ports.cjs");
 const ids={
  raw:"9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
  geo:"acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5",
@@ -63,7 +63,8 @@ function verify(w,raw,geo,factor){
  const turn=endTurns(j,rat,raw,geo,hex,[[0,"0"],[L,"-.0000002"]]);
  if(BigInt(turn[0].scaled_lower)<=0n||BigInt(turn[1].scaled_upper)>=0n||barrier.all_gradient_upper>=.083)throw Error("Uncertified continuous period bracket");
  const ports=estimate(w,raw,geo,rows);
- return {identities:ids,field_hash:hash(words(w.field)),jet_hash:hash(words(j.flat(2))),cell_hash:hash(words(rows.flat())),physical:w.physical,barrier,rotation:turn,ports,curvature:metricDomain(raw,geo)};
+ const inner_comparison=factor===2?signedComparisons(w,raw,geo,rows,"-.000002"):null;
+ return {identities:ids,field_hash:hash(words(w.field)),jet_hash:hash(words(j.flat(2))),cell_hash:hash(words(rows.flat())),physical:w.physical,barrier,rotation:turn,ports,inner_comparison,curvature:metricDomain(raw,geo)};
 }
 module.exports={ids,metricDomain,nested,generate,verify};
 if(require.main===module){

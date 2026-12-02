@@ -44,6 +44,38 @@ $$
 $$
 The outward sums of absolute coefficient differences from the neighboring ports are $<3.11418\,10^{-8}$ and $<2.05956\,10^{-6}$. Addition proves the uniform physical slope claims. The true nonconstant Neumann traces and the neighboring fields still need to match for a closed surface.
 
+## An actual nested radial refinement and both signs on the inner circle
+
+Bisect **each** of the preceding 313 cells, retaining all old nodes, all angular modes, the 256 angular nodes, both physical ports, the original windows and the free relative height. Solve the original equations on the resulting 626 cells. The maximum nodal residual is $1.155569\,10^{-12}$, taken here only as a numerical root diagnostic. The new height words have SHA-256 fa64e4e82500ccac1393e1c6894f4b73e4730e3921e946149fb16dd4a6c81939, quintic jet words 2ba2409589f31bbb01218788f60a7499b9658131472fabf8c34df6a3629a13a4 and grid 20daf73493bde16eec2c99af3d8ccfd6c23cfb7be8b4d719a967d054e293c928. The true continuous cell rows have SHA-256 3f0d16007a5df143d05f182ea483f2a5f49c4dd9b3a469cd05ed8b2d0cd058ef. Their full signed polynomial bounds give
+$ \sup|EF|<1.147212\,10^{-5},\qquad B_n>.1530470,\qquad .08238999<J_n<.542412. $
+Thus the continuum residual bound decreases by a factor greater than four at this actual radial refinement. The implicit zero-period annulus is the same exact one, by the uniqueness in the relative height and the Dirichlet uniqueness of R240. The following sharper comparison now holds on **every** angle:
+$
+ -1.799\,10^{-8}<m_*<2.992\,10^{-8},\qquad
+ \|v_r(a)-s_{\rm core}\|_\infty<2.035\,10^{-6},\quad
+ \|v_r(b)-s_{\rm rim}\|_\infty<2.369\,10^{-6}.
+$
+Use the common convex sign for $v$ and the two physical comparison ports. Its reference inner shift is measured against the fine trial's height.
+
+To prove this, take three forward profiles with $\phi(b)=0$, $y=\phi'$, increasing $y$ and initial slopes $0,5\,10^{-8},-2\,10^{-6}$. On each cell let $l$ be the left radius, $\bar F\ge |EF|$, $0<B_0\le B_n$ and $0\le J_n\le J_1$. With $\delta=10^{-10}$ choose a constant $d=y'>0$ satisfying
+$
+ d\left(B_0-\max(|y(l)|,|y(h)|)/l\right)
+ \ \ge\ \bar F+\delta+J_1\max(0,-y(l))/l .
+$
+The sign correction $E(F_{U+\phi}-F_U)=(y/r)J_n+d(B_n+y/r)$ is then positive with margin $\bar F+\delta$. For its negative, the supremum is at most $-\bar F-\delta$, since $E(F_{U-\phi}-F_U)=-(y/r)J_n-d(B_n-y/r)$. Each signed tangential Hessian stays positive. The verifier evaluates this integer-rounded recurrence on every full original cell. It gives the following enclosing data; the displayed table uses numerical central values with the bounds rounded outward below.
+$
+\begin{array}{r|rr}
+ y(a)&A=\int_a^b y\,dr&y(b)\\\hline
+ 0 &1.7980231191\,10^{-8}&2.6778211077\,10^{-7}\\
+ 5\,10^{-8}&2.9910294145\,10^{-8}&3.1778264564\,10^{-7}\\
+ -2\,10^{-6}&-3.5023556124\,10^{-8}&1.6982252107\,10^{-7}
+\end{array}
+$
+As in R243, mollify each join with endpoint slopes unchanged and area error below $10^{-12}$. Denote the profiles in order by $\phi_0,\phi_1,\phi_2$ and the resulting areas by $A_0,A_1,A_2$. Their small relative heights $-A_0,A_1$ lie in the previously certified existence interval: for the fine field its upper endpoint is $6.56391\ldots\,10^{-7}$ and its length exceeds $|y_N(a)|(b-a)>7.45\,10^{-6}$.
+
+For the solution with relative height $-A_0$, compare with $U+\phi_0$ from below. On the inner circle its exact slope is at least $U_r(a)$, whose signed rotation defect lies between $2.13365\,10^{-10}$ and $2.13368\,10^{-10}$. For the solution with height $A_1$, compare with $U-\phi_1$ from above. Its inner slope is at most $U_r(a)-5\,10^{-8}$, whose signed defect lies between $-1.57250\,10^{-10}$ and $-1.57247\,10^{-10}$. Both estimates are full continuous angular integrals on the fine trial. They use the positive tangential branch, where the integrand increases with the slope. Strict monotonicity of the rotation of the exact solutions puts $-A_0<m_*<A_1$.
+
+Comparing those same two functions at the outer circle bounds $v_r(b)-U_r(b)$ between $-3.17783\,10^{-7}$ and $2.67783\,10^{-7}$. For the inner boundary translate $U+\phi_2$ and $U-\phi_2$ by constants so each has exactly the chosen inner height. Since $-A_2>\max(A_0,A_1)$, the translated functions bound the true solution from below and above on the outer boundary. The two one-sided inner derivatives give $|v_r(a)-U_r(a)|\le2\,10^{-6}$. Finally the continuous sums of absolute cosine slope differences between the fine trial and the prescribed ports are below $3.43799\,10^{-8}$ and $2.050305\,10^{-6}$, proving the two displayed bounds. These finite bounds still permit physical slope differences.
+
 ## Reproduction
 
-Run `joint_common_positive_annulus.cjs` in `scripts/resume_980f70e5`. In order the four inputs are `parameters/keep-shared-cap/raw-100.json`, `parameters/null-original-returns/keep/annulus-final.json`, `parameters/keep-joint-polar-edge/joint-32-fine-polar.json` and `parameters/keep-shared-shoulder/joint-32-base-trust.json`. Supply `metric` followed by the four inputs, `1` and an output path for the exact metric range. Supply `generate` followed by the same four inputs, `1` and a witness path, then `verify` followed by the same inputs, factor, witness and receipt paths for the annulus. Large generated fields stay outside the repository. The 194 defining port words and numerical trial were produced in the hosted V8 evaluator. Implementations with different elementary-function rounding may produce different transport hashes. A saved transport record can also be passed to the generator after an unused receipt-path argument; the defining 194-word check still applies. Signed continuous inequalities are recomputed from the supplied trial.
+Run `joint_common_positive_annulus.cjs` in `scripts/resume_980f70e5`. In order the four inputs are `parameters/keep-shared-cap/raw-100.json`, `parameters/null-original-returns/keep/annulus-final.json`, `parameters/keep-joint-polar-edge/joint-32-fine-polar.json` and `parameters/keep-shared-shoulder/joint-32-base-trust.json`. Supply `metric` followed by the four inputs, `1` and an output path for the exact metric range. Supply `generate` followed by the same four inputs, `1` and a witness path, then `verify` followed by the same inputs, factor, witness and receipt paths for the annulus. Large generated fields stay outside the repository. The 194 defining port words and numerical trial were produced in the hosted V8 evaluator. Implementations with different elementary-function rounding may produce different transport hashes. A saved transport record can also be passed to the generator after an unused receipt-path argument; the defining 194-word check still applies. Signed continuous inequalities are recomputed from the supplied trial. Use factor 2 in the generate and verify steps for the nested 626-cell calculation and its three inner comparisons.

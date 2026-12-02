@@ -56,5 +56,31 @@ function verify(w,rawB,geoB,cert){
  if(hash(words(w.jets.flat(2)))!=="04fd544ed92b1c2016991e381716fa369d67da5c5d00f62f12bf43f17bd8037b"||hash(words(w.inner.flat()))!=="63f19210a99f32b68c1790e4b840c56762c04d81629e058a6f6f5e3edb19b843"||hash(words([...w.outer.height,...w.outer.radial]))!=="9a056191c89e1046e28203eb60cd13b39966a81eaf213bac671a799761959178"||hash(JSON.stringify(w.radial)+"\n")!=="0d923d08dc744d784075b2c2d9978706c7b838bdafcf2480104b6a554cffa7e0"||hash(words(cert.continuous_cells.flat()))!=="c9353e73b3a54f01a1f6acda2e91d469db76e78e6580e0de330b42d9b17c59fd")throw Error("R243 signed barrier data");
  return estimate(w,raw,geo,cert.continuous_cells);
 }
-module.exports={verify,estimate};
+function general(rows,rat,y0,deltaWord){
+ let y=dec(y0),area=q(0),minF=q(1),minB=q(1),strict=dec(deltaWord);const fac=10n**15n,steps=[];
+ for(let i=0;i<rows.length;i++){
+  const [,f,b,j]=rows[i],F=fl(f),B=fl(b),J=fl(j),l=q(...rat[i]),h=q(...rat[i+1]),width=h.sub(l),neg=q(0).sub(y).div(l);
+  const adverse=neg.h>0n?J.mul(Q.box(0n,neg.h)):q(0);let d=q(0),u=0n,ok=false,bc,m;
+  for(let k=0;k<100;k++){
+   const end=y.add(d.mul(width)),ay=y.abs(),ae=end.abs();bc=B.sub(Q.box(0n,ay.h>ae.h?ay.h:ae.h).div(l));
+   if(bc.l<=0n)throw Error("Lost elliptic coefficient "+i);
+   m=d.mul(bc).sub(F).sub(adverse);
+   if(m.l>=strict.h){ok=true;break;}
+   const n=hi(F.add(strict).add(adverse).div(bc).h*fac,SCALE);u=n+(n+999n)/1000n+1n;d=q(u,fac);
+  }
+  if(!ok)throw Error('Cant bound cell '+i);const ny=y.add(d.mul(width));area=area.add(y.add(ny).mul(width).div(q(2)));y=ny;
+  if(m.l<minF.l)minF=m;if(bc.l<minB.l)minB=bc;steps.push(u.toString());
+ }const out=a=>[Number(a.l)/Number(SCALE),Number(a.h)/Number(SCALE)];
+ return {initial:y0,slopes:steps,final:out(y),area:out(area),minimum_corrected_EF:out(minF),minimum_tangent:out(minB)};
+}
+function signedComparisons(w,raw,geo,rows,negativeStart){
+ const {endTurns}=require("./joint_positive_annulus_guard.cjs");
+ const turns=endTurns(w.jets,w.radial,raw,geo,hex,[[0,"0"],[0,"-.00000005"]]);
+ if(BigInt(turns[0].scaled_lower)<=0n||BigInt(turns[1].scaled_upper)>=0n)throw Error("Both original inner signs required");
+ const values=["0",".00000005",negativeStart].map(y=>general(rows,w.radial,y,".0000000001"));
+ const [f,g,b]=values,tol=1e-12;
+ if(-b.area[1]<Math.max(f.area[1],g.area[1])+4*tol)throw Error("Slopes do not enclose both relative means");
+ return {turns,forward:values,smoothed_area_tolerance:tol};
+}
+module.exports={verify,estimate,signedComparisons};
 if(require.main===module){const fs=require("node:fs"),[w,r,g,c,o]=process.argv.slice(2),read=x=>JSON.parse(fs.readFileSync(x));const result=verify(read(w),fs.readFileSync(r),fs.readFileSync(g),read(c));fs.writeFileSync(o,JSON.stringify(result)+"\n");}
