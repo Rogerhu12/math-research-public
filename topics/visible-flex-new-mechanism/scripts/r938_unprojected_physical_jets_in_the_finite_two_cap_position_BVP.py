@@ -226,6 +226,76 @@ def finite_differences(basis,trace,c):
     return stats
 
 
+
+def aligned_rms(P,X,weights):
+    w=weights/np.sum(weights); P=P-np.sum(w[:,None]*P,axis=0); X=X-np.sum(w[:,None]*X,axis=0)
+    C=(P*w[:,None]).T@X; U,sigma,Vt=np.linalg.svd(C)
+    # O(3) includes reflections, so there is no determinant correction.
+    diag=np.maximum(0.,np.sum(w*(core.dot(P,P)+core.dot(X,X)))-2*sum(sigma))
+    qr=U@Vt; resid=P@qr-X
+    stable=float(np.sqrt(np.sum(w*core.dot(resid,resid))))
+    # The rank-one triangle bound for the off-diagonal covariance is independent
+    # of the numerical singular vectors and is sharp in the D2-registered axes.
+    signs=np.where(np.diag(C)>=0,1.,-1.)
+    ds=P*signs-X; off=C-np.diag(np.diag(C))
+    lower2=np.sum(w*core.dot(ds,ds))-2*np.sum(abs(off))
+    round_margin=64*np.finfo(float).eps*len(w)*(1+max(np.max(abs(P)),np.max(abs(X)))**2)
+    return dict(singular_values=sigma.tolist(),orthogonal_determinant=float(np.linalg.det(qr)),
+        rms_svd_trace=float(np.sqrt(diag)),rms_from_aligned_residual=stable,
+        diagonal_triangle_lower=float(np.sqrt(max(0.,lower2-round_margin))))
+
+
+def measured(grids,belt,s,x,chords,Dmax):
+    n,m=[g.basis.total for g in grids]; cs=[x[:n],x[n:n+m]]
+    data,stats=belt.data(s,x[-4:],chords); ans=dict(belt=stats,caps=[])
+    actual=[]; original=[]; weights=[]; ids=[]; Psel=[]; Xsel=[]; cloud=[]; normals=[]
+    for name,sgn,g,tr,coeff in zip(('upper','lower'),(1,-1),grids,data,cs):
+        vals=g.values(core.baseline(g,tr),coeff); X,U,T,H,J,L=vals
+        a,b,c,N,ar,l,k,nn=core.fields(vals); det=np.maximum(a*c-b*b,1e-20)
+        trace=(c*l-2*b*k+a*nn)/det; K=(l*nn-k*k)/det
+        cur=(abs(trace)+np.sqrt(np.maximum(0.,trace**2-4*K)))/2; it=int(np.argmax(cur))
+        gr=np.stack((abs(a-1),abs(b),abs(c-1)))
+        ans['caps'].append(dict(Gram=list(map(float,gr.max(axis=1))),max_metric=float(gr.max()),
+            actual_principal_abs_max=float(cur[it]),curvature_location=[float(g.t[it//len(g.u)]),float(g.u[it%len(g.u)])],
+            signed_area_min=float(ar.min()),min_upper_height=float(X[:,2].min()),max_surface_height=float(X[:,2].max())))
+        Q=np.array([1.,1.,sgn]); shape=g.ref[0].shape
+        A=X.reshape(shape)*Q; P=g.ref[0]*Q; actual.append(A.reshape(-1,3)); original.append(P.reshape(-1,3))
+        delta=np.r_[np.diff(g.t)[:1]/2,(g.t[2:]-g.t[:-2])/2,np.diff(g.t)[-1:]/2]
+        weights.extend(np.repeat(g.src.values(g.t)[0]*delta,len(g.u)))
+        ti=np.unique(np.linspace(0,len(g.t)-1,min(len(g.t),19),dtype=int))
+        ui=np.unique(np.linspace(0,len(g.u)-1,min(len(g.u),24),dtype=int))
+        Psel.append(P[ti][:,ui].reshape(-1,3)); Xsel.append(A[ti][:,ui].reshape(-1,3))
+        ids.extend([[name,float(g.t[i]),float(g.u[j])] for i in ti for j in ui])
+        if chords:
+            ri=np.unique(np.linspace(0,len(g.t)-1,min(len(g.t),32),dtype=int))
+            ai=np.unique(np.linspace(0,len(g.u)-1,min(len(g.u),44),dtype=int))
+            cloud.append(A[ri][:,ai].reshape(-1,3)); normals.append((N.reshape(shape)[ri][:,ai]*Q).reshape(-1,3))
+    ans['max_Gram']=max(q['max_metric'] for q in ans['caps'])
+    ans['actual_principal_abs_max']=max(stats['max_belt_principal'],*(q['actual_principal_abs_max'] for q in ans['caps']))
+    P=np.vstack(original); A=np.vstack(actual); w=np.asarray(weights)
+    rms=[aligned_rms(P,A,np.ones(len(P))),aligned_rms(P,A,w)]
+    P=np.vstack(Psel); A=np.vstack(Xsel); change=0.; diam=0.; cp=[0,0]; dp=[0,0]
+    for off in range(0,len(P),96):
+        Pdist=core.norm(P[off:off+96,None]-P[None]); Adist=core.norm(A[off:off+96,None]-A[None])
+        spread=abs(Adist-Pdist); i,j=np.unravel_index(np.argmax(spread),spread.shape)
+        if spread[i,j]>change: change=float(spread[i,j]); cp=[off+i,j]
+        i,j=np.unravel_index(np.argmax(Adist),Adist.shape)
+        if Adist[i,j]>diam: diam=float(Adist[i,j]); dp=[off+i,j]
+    mat=max(change/2,*(v['rms_svd_trace'] for v in rms))
+    ans['marked_amplitude']=dict(fixed_cap_labels=len(actual[0])+len(actual[1]),exact_formula='min squared RMS=sum centered variances minus twice sum of all three singular values',
+       uniform_and_reference_area_weights=rms,largest_selected_chord_change=change,chord_labels=[ids[i] for i in cp],
+       selected_chord_half_lower=change/2,combined_lower=mat,combined_lower_over_Dupper=mat/Dmax,
+       selected_image_diameter=diam,diameter_labels=[ids[i] for i in dp],
+       image_Hausdorff_lower_from_diameter=max(0.,diam-Dmax)/2,image_Hausdorff_lower_over_Dupper=max(0.,diam-Dmax)/(2*Dmax))
+    if chords:
+        cloud.append(belt.last_cloud[0]); normals.append(belt.last_cloud[1]); A=np.vstack(cloud); N=np.vstack(normals); best=np.inf
+        for i in range(0,len(A),96):
+            d=A[None]-A[i:i+96,None]; ss=np.einsum('ijk,ijk->ij',d,d); dn=2*abs(np.einsum('ijk,ik->ij',d,N[i:i+96]))
+            ok=(ss>1e-12)&(dn>1e-12)
+            if np.any(ok): best=min(best,float(np.min(ss[ok]/dn[ok])))
+        ans['sampled_whole_surface_normal_chord']=best
+    return ans
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--finite-summary',required=True); ap.add_argument('--finite-state',required=True)
@@ -337,7 +407,7 @@ def main():
     for n0,nr in ((48,49),(72,73),(96,97)):
         check=grids(n0,nr,True); rec=dict(angle=n0,radial=len(check[0].t),rows=[])
         for s in ts:
-            rec['rows'].append(dict(s=float(s),**core.physical_checks(check,belt,float(s),clock(s),s in (0.,.125,.5,1.))))
+            rec['rows'].append(dict(s=float(s),**measured(check,belt,float(s),clock(s),s in (0.,.125,.5,1.),Dmax)))
         out['fixed_evaluation'].append(rec); out['elapsed_ns']=time.perf_counter_ns()-start; flat.save(args.output,out)
     for s in (0.,.00015,.0008,.003,.0125,.125,.5,1.):
         x=clock(s); trace,_=belt.data(s,x[-4:])
