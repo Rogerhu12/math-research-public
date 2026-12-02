@@ -1,0 +1,66 @@
+{
+  "source": {
+    "identity": "archived H150 warm start",
+    "run": 46743339795,
+    "sourceCommit": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
+    "job": "reference-held-edge",
+    "artifact": 15542720801,
+    "archiveSHA256": "bf869c707a63488b13d879b8ab689dcf2a9a23c8d631bbfaf1d132f58124cc32",
+    "member": "C1-K72.npz",
+    "memberSHA256": "a007bf9218543783b22a7c50eb44cf06e344efd2de4d5176500ce92e6a4db06e"
+  },
+  "requestSHA256": "dd972a995c018c2debae7d31034fa970912c0c155f0b7d6f887c89c68ef414a1",
+  "ratioD150toH150": 0.8268001397201997,
+  "q": [
+    0.08,
+    0.5,
+    1.2
+  ],
+  "materialAngleRad": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "hemisphere": 1,
+  "pointCount": 9,
+  "normalizedGeometryHeightMm": 150.0,
+  "physicalGeometryHeightMm": 124.02002095802996,
+  "thicknessMm": 0.6,
+  "inverseScalingErrors": {
+    "firstForm": {
+      "maxInverseScaledAbsoluteError": 9.094947017729282e-13,
+      "maximumAbsoluteReferenceValue": 5075.470863509907,
+      "maxDifferenceDividedByMaxReference": 1.7919415286407013e-16
+    },
+    "secondForm": {
+      "maxInverseScaledAbsoluteError": 2.842170943040401e-14,
+      "maximumAbsoluteReferenceValue": 118.71732064666733,
+      "maxDifferenceDividedByMaxReference": 2.3940659438393306e-16
+    },
+    "areaJacobian": {
+      "maxInverseScaledAbsoluteError": 9.094947017729282e-13,
+      "maximumAbsoluteReferenceValue": 4337.281846383471,
+      "maxDifferenceDividedByMaxReference": 2.0969232205448825e-16
+    },
+    "membraneEnergyDensity": {
+      "maxInverseScaledAbsoluteError": 2.5555981018482044e-21,
+      "maximumAbsoluteReferenceValue": 1.3129205445697646e-16,
+      "maxDifferenceDividedByMaxReference": 1.9464986761142176e-05
+    },
+    "bendingEnergyDensity": {
+      "maxInverseScaledAbsoluteError": 7.105427357601002e-15,
+      "maximumAbsoluteReferenceValue": 24.568778916528313,
+      "maxDifferenceDividedByMaxReference": 2.892055556257589e-16
+    }
+  },
+  "coefficientIdentity": {
+    "phaseAndLobeCoordinatesUnaffected": true,
+    "allCartesianCoefficientsScaled": true,
+    "globalOrderAndLocalKnotsUnaffected": true
+  },
+  "auxiliaryOnePercentDilation": {
+    "maxMembraneDensity": 551.1282609079132,
+    "maxRelativeResidual": 1.4130192436696515e-14
+  },
+  "scope": "Upper shoulder natural B versus q151 at phase zero, pointwise densities per material coordinate area. This check verifies size and state transformations; no equilibrium was recomputed."
+}
