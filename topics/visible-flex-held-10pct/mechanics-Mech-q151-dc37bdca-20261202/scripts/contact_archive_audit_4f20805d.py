@@ -104,9 +104,78 @@ def recover(a,tmp,receipt):
     return doc,states,cycle,nrel,prior,frozen
 
 
+def relax(a,doc,states,cycle,frozen,audit,actual,deadline):
+    import csv
+    import numpy as np
+    worker=HERE/'contact_yaw_relax_4f20805d.py'
+    require(a.worker_sha and sha(worker)==a.worker_sha,'Strict-yaw worker source differs from the request')
+    command=[sys.executable,worker,'--cycle',cycle,'--states',states,'--cache',a.cache,'--grid-dir',a.grid_dir,
+             '--frozen-free-shell',frozen,'--out',a.out,'--mode',a.relax_mode,'--angles',a.angles,
+             '--probe-direction',a.probe_direction,'--release-hands',a.release_hands,
+             '--gtol',a.gtol,'--maxiter',a.maxiter,'--restarts',a.restarts,
+             '--gradient-check' if a.gradient_check else '--no-gradient-check',
+             '--stability' if a.stability else '--no-stability']
+    for flag,value in (('--contact-radial',a.contact_radial),('--contact-angular',a.contact_angular)):
+        if value is not None:
+            command.extend([flag,value])
+    audit.update(stage='strict yaw relaxation',yaw_worker_sha256=a.worker_sha,
+        worker_args=[str(x) for x in command[command.index('--mode'):]])
+    write_json(actual,audit)
+    run(command,deadline)
+    result=a.out/'yaw-cycle.json'
+    archive=a.out/'yaw-states.npz'
+    meta=json.loads(result.read_bytes())
+    identity=meta['identity']
+    require(identity['cycle_sha256']==sha(cycle) and identity['states_sha256']==sha(states) and
+            identity['solver_sources_sha256'][worker.name]==a.worker_sha,'Relaxation source identity differs')
+    rows=meta['records']
+    require(meta.get('requested_trajectory_complete') and rows,'Strict-yaw worker returned an incomplete trajectory')
+    table=[]
+    checks=[]
+    with np.load(archive,allow_pickle=False) as out,np.load(states,allow_pickle=False) as src:
+        require(json.loads(out['metadata'].item())==meta,'Relaxed archive metadata differs from JSON')
+        for key,tail in [('x',(doc['n_shell_dofs'],)),('d',(2,)),('Q',(3,3)),('upper',(3,)),('tilt',(2,))]:
+            values=out[key]
+            require(values.shape==(len(rows),*tail) and np.isfinite(values).all(),'Invalid relaxed coordinate array '+key)
+        SX,SD=src['x'],src['d']
+        for n,r in enumerate(rows):
+            i=r['original_probe_index']
+            line=dict(record=n,step=r['task']['step'],hand=r['task']['hand'],theta_deg=r['theta_deg'],probe_index=i)
+            if i is not None:
+                held=doc['states'][i]
+                require(held['direction']==a.probe_direction and abs(held['theta_deg']-r['theta_deg'])<1.e-8,
+                        'Original held state does not match the requested sweep')
+            else:
+                held={}
+            line.update(held_potential_J=held.get('total_potential_J'),
+                held_x_sha256=digest(SX[i].tobytes()) if i is not None else None,
+                held_d_sha256=digest(SD[i].tobytes()) if i is not None else None)
+            for key in ('membrane_J','bending_J','contact_J','finger_J','total_potential_J','drive_torque_Nm',
+                        'upper_drive_torque_Nm','lower_drive_torque_Nm','surface_abs','grad_inf_scaled','stationary',
+                        'upper_mean_yaw_error_rad','lower_mean_yaw_error_rad','iterations','gradient_check_passed'):
+                line[key]=r[key]
+            table.append(line)
+            checks.append(dict(record=n,original_probe_index=i,theta_deg=r['theta_deg'],checks=r['gradient_checks'],
+                               passed=r['gradient_check_passed']))
+    trace=a.out/'yaw-trace.csv'
+    tmp=trace.with_suffix('.csv.tmp')
+    with tmp.open('w',newline='') as stream:
+        writer=csv.DictWriter(stream,fieldnames=list(table[0]))
+        writer.writeheader()
+        writer.writerows(table)
+    tmp.replace(trace)
+    grad=a.out/'yaw-gradient-checks.json'
+    write_json(grad,dict(worker_sha256=a.worker_sha,result_sha256=sha(result),records=checks))
+    audit.update(status='completed',stage='done',requested_trajectory_complete=True,records=len(rows),
+        yaw_cycle_sha256=sha(result),yaw_states_sha256=sha(archive),yaw_npy_raw_sha256=npy_hashes(archive.read_bytes()),
+        yaw_trace_sha256=sha(trace),gradient_checks_sha256=sha(grad),gradient_checks_passed=meta['all_gradient_checks_passed'],
+        all_native_stationary=meta['all_stationary'],stability_requested=a.stability,
+        all_checked_without_resolved_negative=meta['all_checked_without_resolved_negative'],physical_convergence_assessed=False)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--mode',choices=('readback','yaw'),required=True)
+    p.add_argument('--mode',choices=('readback','yaw','yaw-relax'),required=True)
     p.add_argument('--source-run',required=True)
     p.add_argument('--source-case',required=True)
     p.add_argument('--source-attempt',default='1')
@@ -129,6 +198,16 @@ def main():
     p.add_argument('--contact-angular',type=int,help='optional yaw-audit contact grid override')
     p.add_argument('--indices',help='optional loaded source indices; default all')
     p.add_argument('--release-indices',help='optional release indices; default all')
+    p.add_argument('--worker-sha',help='required immutable worker SHA-256 for strict yaw relaxation')
+    p.add_argument('--relax-mode',choices=('held-probes','continuation'),default='held-probes')
+    p.add_argument('--angles',default='90')
+    p.add_argument('--probe-direction',choices=('increasing','decreasing'),default='increasing')
+    p.add_argument('--release-hands',default='none')
+    p.add_argument('--gtol',type=float,default=2.e-5)
+    p.add_argument('--maxiter',type=int,default=300)
+    p.add_argument('--restarts',type=int,default=0)
+    p.add_argument('--gradient-check',action=argparse.BooleanOptionalAction,default=True)
+    p.add_argument('--stability',action=argparse.BooleanOptionalAction,default=True)
     a=p.parse_args()
     require(min(a.nr,a.nt,a.order,a.batch_size,a.budget_minutes)>0 and a.hotspot_rounds>=0,'Invalid readback settings')
     from contact_readback_4f20805d import selected
@@ -137,6 +216,8 @@ def main():
         source_run=a.source_run,source_case=a.source_case,
         control_scope='Upper grip fixes mean centroid and fitted orientation including tilt. The synchronous lower grip also constrains yaw. The saved cycle retains these original controls. A yaw audit removes the additional tested pose constraints only for the reported virtual variations.',
         readback_only=True,numerical_sources={p.name:sha(p) for p in (Path(__file__),READER,HELPER,HERE/'contact_run_4f20805d.py')})
+    if a.mode=='yaw-relax':
+        audit.update(readback_only=False,control_scope='Strict projected material yaw with upper translation and tilt free. The archived stronger grip supplies the initial field for held probes.')
     actual=a.out/'archive_audit.json'
     write_json(actual,audit)
     deadline=time.monotonic()+60*a.budget_minutes
@@ -144,6 +225,9 @@ def main():
         with tempfile.TemporaryDirectory(prefix='q151-refine-saved-contact-') as d:
             tmp=Path(d)
             doc,states,cycle,nrel,prior,frozen=recover(a,tmp,audit)
+            if a.mode=='yaw-relax':
+                relax(a,doc,states,cycle,frozen,audit,actual,deadline)
+                return
             if a.mode=='yaw':
                 worker=HERE/'contact_yaw_pose_audit_4f20805d.py'
                 result=a.out/'yaw.json'
