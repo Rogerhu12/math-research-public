@@ -1,4 +1,4 @@
-"""Run four bounded continuation software gates in one owned live host.
+"""Run two bounded native-cycle software gates in one owned live host.
 The immutable shell process and its numerical parameters remain untouched.
 Children receive no GitHub credentials; only small software receipts are saved.
 """
@@ -8,17 +8,14 @@ from pathlib import Path
 REPO="Rogerhu12/math-research-public"
 RUN="46933018738"
 HOST_SOURCE="a5632ad25713a7e468e27670ed8d2e791af59671"
-SOURCE="84454bd3208850ce73edf7686bcb82398c504cc6"
+SOURCE="f92840498a5bd4726cc983abe683612c1039e204"
 LABEL="fold-H150-a30-P-F24-L12x16"
 TASK="topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202"
-OUTNAME="continuation_selfcheck_84454_c813950b.json"
+OUTNAME="continuation_selfcheck_f9284049_c813950b.json"
 CHECKS=(
-    ("native_retry","check_amplitude_retry_c813950b.py",False),
-    ("strict_zero_alias","check_amplitude_strict_zero_alias_c813950b.py",False),
-    ("native_reference","check_native_reference_c813950b.py",True),
-    ("positive_fold_scale","check_fold_scale_c813950b.py",True),
+    ("native_cycle","check_amplitude_native_cycle_c813950b.py",False),
+    ("strict_zero_driver","check_amplitude_zero_alias_driver_c813950b.py",False),
 )
-
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
@@ -31,17 +28,17 @@ def maybe_run(out,states,label):
     root=Path(env.get("RUNNER_TEMP",""))
     if not root.is_absolute() or out!=root/"output" or states!=root/"states":
         return
-    marker=root/"q151-continuation-checks-84454-c813950b.json"
+    marker=root/"q151-continuation-checks-f9284049-c813950b.json"
     if marker.exists():
         return
-    lock=root/"q151-continuation-checks-84454-c813950b.lock"
+    lock=root/"q151-continuation-checks-f9284049-c813950b.lock"
     try:
         lock.mkdir()
     except FileExistsError:
         return
     rec=dict(schema=1,status="not_completed",
         scope="software-only gates; immutable host shell process unchanged; no physical acceptance",
-        run_id=RUN,source_commit=SOURCE,host_numerical_source=HOST_SOURCE,
+        run_id=RUN,source_commit=SOURCE,test_source_commit=SOURCE,host_numerical_source=HOST_SOURCE,
         launcher_sha256=sha(Path(__file__)),
         at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),checks=[])
     stage="source"
@@ -55,7 +52,7 @@ def maybe_run(out,states,label):
         packed=subprocess.run(["git","archive",SOURCE,TASK+"/scripts",TASK+"/parameters",
             TASK+"/requirements.txt","topics/visible-flex-held-10pct/scripts"],
             check=True,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=120).stdout
-        with tempfile.TemporaryDirectory(prefix="q151-qa-84454-",dir=root) as td:
+        with tempfile.TemporaryDirectory(prefix="q151-qa-f9284049-",dir=root) as td:
             work=Path(td)
             with tarfile.open(fileobj=io.BytesIO(packed),mode="r:") as arc:
                 arc.extractall(work,filter="data")
