@@ -37,7 +37,7 @@ def main():
             helper=Path(__file__).with_name('amplitude_oneoff_continuation_checks_c813950b.py')
             raw=helper.read_bytes()
             blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
-            if blob!='3650d0138ecfe79b78d9f1cff7b4e988459a371b':
+            if blob!='dc178216218a9f4c8aa6ef5a0315876a58362353':
                 raise ValueError('continuation check hook differs from the reviewed Git blob')
             from amplitude_oneoff_continuation_checks_c813950b import maybe_run as continuation_checks
             continuation_checks(a.out,a.states,label)
