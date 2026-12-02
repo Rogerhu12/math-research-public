@@ -9,7 +9,7 @@
 native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。下一actual pull≤21:40 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
 
 19:23旧rebase失败、20:23排队延期与随后恢复全部保留。无可挂终端，公开Actions做真partial clone/pull --rebase/push；native只自动合并逐字核过的两pull字段，实质冲突具体合并，不force。
-仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。
+仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。21:36:55整条ruling已main8894fdd9b0557713f961fd1075e701420c6e5172（父eae25b8/cebd1dc），规矩未变；21:38为小时同步启用单独arm分支runner，科学计算0，尚无新actual pull。
 
 [本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
 
