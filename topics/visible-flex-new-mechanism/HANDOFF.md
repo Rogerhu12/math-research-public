@@ -33,7 +33,7 @@
 [新缓肩负弯厚帽](results/R938-a-thick-slow-entrance-and-bounded-negative-turn-with-an-exact-regular-waist-mode.md)D<2.38、reach≥1/4、完整k2首模；[真实出口横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)H′<−2.9。首次新材料4f192/9a229/f511 run46984655394/job143834939722，冻结根后三容差I3/条件I5，待返，不重旧输入。
 [signed三案complete](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)54df/run46970630436保原7步/三网；summary779241/art15659933808。唯一条件材比.32273的signed3/e957采样κD/10=1.09652、χ2.57486、I3=1155.158/I5条件104906.461。a74/a14/d023局部伴随run46985399009；4dbe/d40/e1b7自身112bit整管/固定外部/弱窗run46986817138。不可借旧χ或旧reach。
 [全三二型27组](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)8d6541/run46964155532：代数全过，K8最低非零材比.00011409；.0005真实Gram .0002569且第五通量残留，.0015κ707.6，不是全域解。summary8f1598/art15659947791。
-[全帽Green](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)全部k≥1、两实k2全幅矩、均值、真极正则已main；奇腰0不删奇bulk，原2326真内极盘合矩<.014；全k有界逆/非线性支仍开。新入口去其它整数共振3b8d稿待核，不冒统一小除数。旧ff0c端口首提议域外、0新I5；4d1b/270c纯物理校正已main未run，不重表。
+[全帽Green](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)全部k≥1、两实k2全幅矩、均值、真极正则已main；奇腰0不删奇bulk，原2326真内极盘合矩<.014；全k有界逆/非线性支仍开。[新入口消去其它整数共振](results/R938-removing-every-other-integer-planar-waist-resonance-on-a-thick-closed-material.md)3b8d已root全文核：真SL2外域和k2首模全保留，定性同时去所有k≥3整数零点；没有明确参数/统一小除数，完整Green界续。旧ff0c端口首提议域外、0新I5；4d1b/270c纯物理校正已main未run，不重表。
 新增正在完整推导：只求一个非轴闭嵌入且g有圆周作用，再移相+刚性小标；不用从旋转参考走全幅支。旧终oval若作实际F0腰本身失厚；cap改真正厚的近stadium圆弧腰，exact做完整静态Codazzi消元/正则极。现尚无通过单态整帽Gauss的输入，几何种子不冒共g。
 
 ## R935真实场→同一G
