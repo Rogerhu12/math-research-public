@@ -1,5 +1,5 @@
 """Publish small engineering receipts; physical arrays remain Actions artifacts."""
-import argparse,datetime,hashlib,json,os,re,shutil,subprocess,time
+import argparse,datetime,hashlib,json,os,re,shutil,subprocess,tempfile,time
 from pathlib import Path
 
 def command(*a,check=True,env=None):
@@ -9,6 +9,88 @@ def command(*a,check=True,env=None):
 def digest(path):
     with path.open('rb') as f:
         return hashlib.file_digest(f,'sha256').hexdigest()
+
+def stage_sealed_cycle(out,states,dest,case,level,run,source,label):
+    """Read a sealed bundle without changing any member; publish separate derived tables."""
+    root=out.resolve().parent
+    if out.resolve()!=root/'out' or states.resolve()!=root/'states':
+        raise ValueError('Unexpected native segment bundle layout')
+    sealed=root/'segment.json'
+    if not sealed.is_file() or sealed.stat().st_size>=99000:
+        raise ValueError('Missing or oversized sealed native segment manifest')
+    raw=sealed.read_bytes();segment=json.loads(raw)
+    cfg=segment.get('settings') or {}
+    if (segment.get('schema')!=1 or str(segment.get('run_id'))!=run or
+            segment.get('workflow_commit')!=source or cfg.get('case')!=case or cfg.get('level')!=level or
+            not re.fullmatch(r'[a-f0-9]{40}',segment.get('numerical_source','')) or
+            not re.fullmatch(r'[a-f0-9]{64}',segment.get('fingerprint',''))):
+        raise ValueError('Sealed native segment identity differs from this worker')
+    declared=segment.get('files_sha256') or {}
+    actual=sorted(out.glob('*.json'))+sorted(states.glob('*.npy'))
+    relative={str(path.resolve().relative_to(root)):path for path in actual if path.is_file()}
+    if set(relative)!=set(declared):
+        raise ValueError('Sealed native segment file set changed')
+    def verify():
+        observed=sorted(out.glob('*.json'))+sorted(states.glob('*.npy'))
+        if {str(path.resolve().relative_to(root)) for path in observed if path.is_file()}!=set(declared):
+            raise ValueError('Sealed native segment file set changed during publication')
+        if sealed.read_bytes()!=raw:
+            raise ValueError('Sealed native segment manifest changed during publication')
+        for name,path in relative.items():
+            parts=Path(name).parts
+            if (len(parts)!=2 or parts[0] not in ('out','states') or
+                    path.is_symlink() or digest(path)!=declared[name]):
+                raise ValueError('Sealed native segment member differs: '+name)
+    verify()
+    journals=list(out.glob(f'{case}_{level}_serial_s*_checkpoint.json'))
+    if len(journals)!=1:
+        raise ValueError('Expected one sealed native trajectory')
+    journal=json.loads(journals[0].read_bytes())
+    entries=journal.get('steps') or []
+    if (journal.get('fingerprint')!=segment['fingerprint'] or
+            (journal.get('recipe') or {}).get('numerical_source_commit')!=segment['numerical_source'] or
+            len(entries)!=segment.get('accepted_entries') or not entries or
+            entries[-1].get('entry_sha256')!=segment.get('last_entry_sha256')):
+        raise ValueError('Sealed trajectory and segment manifest differ')
+    prefix=journals[0].name.removesuffix('_checkpoint.json')
+    source_json=[journals[0]]
+    for leg in {entry['branch'] for entry in entries}:
+        if leg not in ('forward','reverse'):
+            raise ValueError('Unexpected sealed trajectory direction')
+        source_json.append(out/(prefix+'_'+leg+'.json'))
+    reader=Path(__file__).with_name('amplitude_serial_small_epochs_c813950b.py')
+    if digest(reader)!='2d5e1ad16e7cd4cf2a86514bf06ea4d7ec2e3d9788f696e66883ddde59c61cda':
+        raise ValueError('Sealed native table reader differs from verified source')
+    from amplitude_serial_small_epochs_c813950b import summarize
+    derived={}
+    with tempfile.TemporaryDirectory(prefix='q151-sealed-scalar-view-') as temporary:
+        staging=Path(temporary)
+        for path in source_json:
+            key='out/'+path.name
+            if key not in declared or digest(path)!=declared[key]:
+                raise ValueError('Native scalar input was not sealed')
+            shutil.copyfile(path,staging/path.name)
+        count=summarize(staging,case,level,run,label,'cycle')
+        if count!=segment['accepted_entries'] or not (staging/'serial_native_accepted_small.json').is_file():
+            raise ValueError('Derived table omits accepted sealed steps')
+        outputs=list(staging.glob('serial_native_*_small.json'))
+        for path in outputs:
+            if path.stat().st_size>=99000:
+                raise ValueError('Derived native scalar table exceeds the small-file bound')
+            derived['post_seal/'+path.name]=digest(path)
+        verify()
+        (dest/'post_seal').mkdir(parents=True,exist_ok=True)
+        for path in outputs:
+            shutil.copyfile(path,dest/'post_seal'/path.name)
+    (dest/'segment.json').write_bytes(raw)
+    seal_hash=hashlib.sha256(raw).hexdigest()
+    metadata=dict(status='sealed_bundle_verified_and_read_only',segment_sha256=seal_hash,
+                numerical_source=segment['numerical_source'],fingerprint=segment['fingerprint'],
+                accepted_entries=segment['accepted_entries'],sealed_members_verified=len(declared),
+                scalar_reader_sha256=digest(reader),derived_files_sha256=derived,
+                source_files_sha256={'out/'+path.name:declared['out/'+path.name] for path in source_json},
+                note='Original sealed out tables remain unchanged; final derived views are in post_seal.')
+    return metadata,{'segment.json':seal_hash,**derived}
 
 def main():
     p=argparse.ArgumentParser()
@@ -89,7 +171,7 @@ def main():
         except Exception as err:
             print(json.dumps(dict(event='optional_cap_rule_witness_not_completed',
                                   error_type=type(err).__name__)),flush=True)
-    if (a.stage in ('progress','finish') and a.mode=='cycle'
+    if (a.stage=='progress' and a.mode=='cycle'
             and label==f'serial-{a.case}-{a.level}-{run}'):
         try:
             helper=Path(__file__).with_name('amplitude_serial_small_epochs_c813950b.py')
@@ -182,6 +264,16 @@ def main():
                 plot_publication=dict(status='not_completed',error_type=type(err).__name__)
                 print(json.dumps(dict(event='curve_snapshot_publication_not_completed',
                                       error_type=type(err).__name__)),flush=True)
+    serial_segment_publication=None
+    if a.stage=='finish' and a.mode=='cycle' and label==f'serial-{a.case}-{a.level}-{run}':
+        try:
+            serial_segment_publication,additional=stage_sealed_cycle(
+                a.out,a.states,dest,a.case,a.level,run,source,label)
+            hashes.update(additional);copied.extend(additional)
+        except Exception as err:
+            serial_segment_publication=dict(status='not_completed',error_type=type(err).__name__)
+            print(json.dumps(dict(event='sealed_native_segment_publication_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     before=command('git','rev-parse','HEAD:README.md').stdout.strip()
     rec=dict(run_id=run,source_commit=source,label=label,stage=a.stage,
              at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
@@ -192,6 +284,8 @@ def main():
         rec['coefficient_log_backup']=backup
     if plot_publication is not None:
         rec['curve_snapshot_publication']=plot_publication
+    if serial_segment_publication is not None:
+        rec['serial_sealed_segment']=serial_segment_publication
     (dest/'run.json').write_text(json.dumps(rec,indent=2)+'\n')
     status=task/'results'/'amplitude_c813950b'/'status'/(label+'.json')
     status.parent.mkdir(parents=True,exist_ok=True)
@@ -211,7 +305,7 @@ def main():
             conflicts=command('git','diff','--name-only','--diff-filter=U').stdout.splitlines()
             # The current-run receipt can supersede its own earlier heartbeat.
             owned={str(status.relative_to(Path.cwd()))}
-            owned.update(str(f.relative_to(Path.cwd())) for f in dest.glob('*') if f.is_file())
+            owned.update(str(f.relative_to(Path.cwd())) for f in dest.rglob('*') if f.is_file())
             if conflicts and set(conflicts)<=owned:
                 command('git','checkout','--theirs','--',*conflicts)
                 command('git','add','--',*conflicts)
