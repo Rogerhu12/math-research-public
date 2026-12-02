@@ -55,6 +55,7 @@ jobs:
       run: |
         ROOT="$RUNNER_TEMP/marked"
         mkdir -p "$ROOT"
+        cp "$RUNNER_TEMP/held10-runtime.json" "$ROOT/runtime.json"
         git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
         git worktree add --detach --no-checkout "$RUNNER_TEMP/marked-rules" HEAD
         git -C "$RUNNER_TEMP/marked-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
@@ -99,9 +100,7 @@ jobs:
       if: ${{ !inputs.prior_trial_run }}
       with:
         name: held10-marked-trial-${{ github.run_id }}
-        path: |-
-          ${{ runner.temp }}/marked/ready-trial
-          ${{ runner.temp }}/held10-runtime.json
+        path: ${{ runner.temp }}/marked/ready-trial
         if-no-files-found: error
         overwrite: true
         compression-level: 0
@@ -116,9 +115,7 @@ jobs:
       uses: actions/upload-artifact@v4
       with:
         name: held10-marked-pair-${{ github.run_id }}
-        path: |-
-          ${{ runner.temp }}/marked/ready-pair
-          ${{ runner.temp }}/held10-runtime.json
+        path: ${{ runner.temp }}/marked/ready-pair
         if-no-files-found: error
         overwrite: true
         compression-level: 0
@@ -136,7 +133,7 @@ jobs:
           ${{ runner.temp }}/marked/structural
           ${{ runner.temp }}/marked/fitted.npz
           ${{ runner.temp }}/marked/nonlinear-shoulder.*
-          ${{ runner.temp }}/held10-runtime.json
+          ${{ runner.temp }}/marked/runtime.json
         if-no-files-found: warn
         compression-level: 1
         retention-days: 90
@@ -194,15 +191,14 @@ jobs:
         python -u "$P/equator_time_enclosure.py" --shoulder "$RUNNER_TEMP/pair/refined-shoulder-16.npz" --out "$OUT/equator-time.json"
         cp "$P/parameters/keep-single-chart/mesh-format.md" "$OUT/README.md"
         python -u "$P/verify_single_chart_mesh.py" --out "$OUT"
+        cp "$RUNNER_TEMP/held10-runtime.json" "$OUT/runtime.json"
         git -C "$RUNNER_TEMP/export-rules" rev-parse HEAD > "$OUT/rules-read-head.txt"
     - name: Publish five small ASCII PLYs and their signed material readback
       uses: actions/upload-artifact@v4
       if: ${{ always() }}
       with:
         name: held10-labelled-meshes-${{ github.run_id }}-${{ github.run_attempt }}
-        path: |-
-          ${{ runner.temp }}/visible-meshes/
-          ${{ runner.temp }}/held10-runtime.json
+        path: ${{ runner.temp }}/visible-meshes/
         if-no-files-found: error
         compression-level: 7
         retention-days: 90
