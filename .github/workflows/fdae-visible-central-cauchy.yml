@@ -59,16 +59,32 @@ jobs:
           for name in names:
               raw=subprocess.check_output(["git","-C",str(repo),"show",event+":"+owner+"/"+name]);(work/name).write_bytes(raw);hashes[name]=hashlib.sha256(raw).hexdigest()
           print(json.dumps(dict(source_commit=source,consumer_commit=event,source_hashes=hashes,retained_arrays="none")),flush=True)
-          for name in names:subprocess.run([sys.executable,"-u",str(work/name)],cwd=work,check=True)
+          # Consume exactly the original spline controls on heterogeneous runner CPUs.
+          target="bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411"
+          probe="from finite_twojet import splines; import hashlib; print(hashlib.sha256(splines(256).c.astype('<f8').tobytes()).hexdigest())"
+          settings=[(None,None),("Haswell",None),("SkylakeX",None),("Zen",None),
+                    ("Haswell","AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL")]
+          for core,disable in settings:
+              candidate=dict(os.environ)
+              if core:candidate["OPENBLAS_CORETYPE"]=core
+              if disable:candidate["NPY_DISABLE_CPU_FEATURES"]=disable
+              test=subprocess.run([sys.executable,"-c",probe],cwd=work,env=candidate,text=True,capture_output=True)
+              value=test.stdout.strip().splitlines()[-1] if test.stdout.strip() else ""
+              print(json.dumps(dict(probe_core=core,disabled_features=disable,actual=value,process_code=test.returncode)),flush=True)
+              if test.returncode==0 and value==target:
+                  env=candidate
+                  break
+          else:
+              raise RuntimeError("This CPU runtime did not reproduce the original 256-span input")
+          for name in names:subprocess.run([sys.executable,"-u",str(work/name)],cwd=work,env=env,check=True)
           (work/"central-shoulder").mkdir(exist_ok=True)
           import shutil
           (work/"resonant-torus").mkdir(exist_ok=True)
           for name in files:shutil.copy2(work/name,work/"resonant-torus"/name)
-          for name in ("fermi_shoot.js","audit_original.py"):
+          for name in ("audit_original.py","matched_center.py"):
               raw=subprocess.check_output(["git","-C",str(repo),"show",event+":"+owner+"/central-shoulder/"+name])
               (work/"central-shoulder"/name).write_bytes(raw)
               print(json.dumps(dict(shoulder_source=name,sha256=hashlib.sha256(raw).hexdigest())),flush=True)
-          print(subprocess.check_output(["node","--version"],text=True).strip(),flush=True)
-          subprocess.run([sys.executable,"-u",str(work/"central-shoulder"/"audit_original.py"),"--source",str(work/"resonant-torus"),"--angles","144","--steps","180","--reference-order","768"],cwd=work,check=True)
+          subprocess.run([sys.executable,"-u",str(work/"central-shoulder"/"matched_center.py"),"--source",str(work/"resonant-torus"),"--angles","192","--radial","513","--reference-order","768","--width",".04","--delta",".00001"],cwd=work,env=env,check=True)
           print(json.dumps(dict(central_checks_completed=True,topic_complete=False)),flush=True)
           PY
