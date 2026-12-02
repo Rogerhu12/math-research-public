@@ -65,7 +65,7 @@ if(require.main===module){
  const f=require("node:fs"),path=require("node:path"),cr=require("node:crypto"),sha=p=>cr.createHash("sha256").update(f.readFileSync(p)).digest("hex"),read=p=>JSON.parse(f.readFileSync(p)),[r,g,p,o,n="576",t="512",q="4096"]=process.argv.slice(2),c=read(p),sf=path.resolve(path.dirname(p),c.shared_definition.file);
  if(sha(r)!==c.base_raw||sha(r)!=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"||sha(g)!=="acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5"||sha(sf)!==c.shared_definition.sha256)throw Error("Wrong physical inputs");
  const {install,canonical}=require("./joint_cap_extended_dirichlet.cjs"),curve=install(read(r),c,read(sf)),id=cr.createHash("sha256").update(JSON.stringify(canonical(curve))+"\n").digest("hex");
- if(id!==c.complete_cartesian_words_sha256||![288,576].includes(+n)||![256,512].includes(+t)||![2048,4096,8192].includes(+q))throw Error("Unidentified curve or grid");
+ if(id!==c.complete_cartesian_words_sha256||![288,576,1152].includes(+n)||![256,512].includes(+t)||![2048,4096,8192].includes(+q))throw Error("Unidentified curve or grid");
  const data=calculate(curve,read(g),c,+n,+t,+q);Object.assign(data,{canonical_curve:id,source:sha(__filename),component_source:sha(require.resolve("./common_cap_cartesian_cauchy.cjs")),controls:sha(p)});f.writeFileSync(o,JSON.stringify(data)+"\n");
 }
 module.exports={evaluateDevelopment,polynomialTrace,fourierTrace,radialData,capTerms,calculate};
