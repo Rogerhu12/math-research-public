@@ -550,3 +550,16 @@ python scripts/amplitude_folds_4f20805d.py \
 #### 原存场转入较丰富的相位空间
 
 `scripts/amplitude_phase_transfer_4f20805d.py` 读取原路径JSON、原父链NPZ及可选官方run.json；同积分/同球谐阶数下通过逐个原始增广场的系数递推转入5°空间。先不松弛，验证原网格与独立材料点的六组jet、能量、刚体规范及谐波，再读新允许方向的余力。`--relax-sections`只修正实际指定的固定瓣幅截面，并记录校正前后的真实能量和完整横向谱。方位循环仍从自然A连续追踪。[完整命令及四份真实回执](notes/AMPLITUDE_PHASE_RESOLUTION_4f20805d.md#把已存平衡场转入较丰富的相位基)。
+
+### 11.6 保存场的独立复核与严格轴角控制
+
+新增脚本均保留实际生产场与源码身份。下载的 NPZ 只留在临时目录及保留期内的 Actions 工件；本目录只保存小回执和数组哈希。原生驻点、固定场积分收敛、试形空间收敛分别判断。
+
+- `scripts/contact_archive_audit_4f20805d.py` 的 `readback` 模式从官方 `run.json`、整个 ZIP 与各 NPY 原始载荷逐项校验后，对原 L2 系数分批读场；没有重新求解壳。冻结命令在 `parameters/contact_observed_archive_jobs_4f20805d.json`。该轮使用48×256与96×512、G4、两轮局部峰值细化，每12态保存一次小回执。
+- 同一入口的 `yaw` 模式调用 `contact_yaw_pose_audit_4f20805d.py`，检查原加载态在放开上片平均平移和倾斜之后的实际反力与可行虚变形。三平移解析接触 Hessian 和两个步长的五方向差分均保存；五方向中没找到负曲率，不等同于全形变–位姿耦合空间稳定。
+- `scripts/contact_yaw_relax_4f20805d.py` 才会在严格仅给轴角的条件下实际重新松弛，含三项平移和两项倾斜。单点程序检查采用 `parameters/contact_yaw_relax_smoke_4f20805d.json`；它关闭全谱，仅用于先核真实场上的梯度和接口。完整物理判断必须启用耦合稳定性并完成连续加载、卸载与加密。制造场检验入口为 `scripts/contact_yaw_formula_check_4f20805d.py`；已有V8制造例回执明确与待执行的Python程序核验分开。
+- `scripts/amplitude_grid_correct_4f20805d.py` 从实际保存的H150/0.6 mm K17状态精确转入较密积分空间，再对选定状态重新松弛。冻结参数与已经逐态核对的序号见 `parameters/free_shell_H150_h060_quadrature_correct_4f20805d.json`。固定幅度组的序号为50、100、112、124、200、212、224；方位组为4、6、8、9。两段幅度历史是按方位成组保存，不能按单段25态误算序号。转场必须先核同一材料点的六组jet和控制量，不能靠任意系数投影消除登记误差。
+- `scripts/amplitude_fold_archive_readback_4f20805d.py` 对已签名的K17M7实际折叠场作独立积分，不重新求折叠点。`--audit-grids '96,256;192,512'` 重建两均匀级；`--native-order 4` 另按原始源分段积分。有限输出观察保存在 `results/free_shell_fold_K17M7_readback_observed_4f20805d.json`，其中第二级只有已读到的8位有效数字stdout，未冒称完整原始JSON已归档。
+- `scripts/contact_material_archive_4f20805d.py --cache "$CACHE" --grid-dir "$GRID" --out "$OUT"` 从已签名的L1真实释放场重建两均匀积分级和原源分段积分，并调用 `contact_material_phase_summary_4f20805d.py` 生成汇总JSON/CSV。对原观察、实际父状态、原模块、几何输入和新脚本分别记录哈希。该过程是材料滑移方向的给定场积分，不求新的释放终态。
+
+第六与第七批分别冻结在 `parameters/extension_jobs_4f20805d_sixth_rules.json`、`parameters/extension_jobs_4f20805d_seventh.json`；已观察到运行46952928086和46953509948，仍需按各自实际输出判断是否完成。源码存在、请求已提交、作业排队以及程序退出成功，均不能替代2%或驻点验收。原平均位置及倾角受控的L1/L2数值保留，严格轴角模型另记来源和结果，见 `notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md`。
