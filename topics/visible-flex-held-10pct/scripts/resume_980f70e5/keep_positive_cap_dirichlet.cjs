@@ -7,18 +7,21 @@ function weights(count,pos,der){
    w.push(co[der]*(der===2?2:1));
  }return w;
 }
+function nonuniform(nodes,x,d){const h=nodes[nodes.length-1]-nodes[0];return nodes.map((xi,i)=>{let a=[1];for(let j=0;j<nodes.length;j++)if(j!==i){const b=Array(a.length+1).fill(0);for(let k=0;k<a.length;k++){b[k]+=a[k]*(x-nodes[j])/(xi-nodes[j]);b[k+1]+=a[k]*h/(xi-nodes[j]);}a=b;}return a[d]*(d===2?2:1)/h**d;});}
 function dirichlet(raw,geo,inner,outer,options={}){
  const {nr=96,nt=64,maxOuter=64,offset=0}=options,{radial,hex,lattice}=require("./raw100_inward_height.cjs");
  const lat=lattice(nt),R=hex(raw.R_hex),W=hex(raw.W_hex),co=geo.coefficients_hex.map(hex);
- const pi=Math.PI,a=.018,b=outer.r,hr=(b-a)/nr,ht=pi/nt,r=Array.from({length:nr+1},(_,j)=>a+hr*j);
+ const pi=Math.PI,a=.018,b=outer.r,hr=(b-a)/nr,ht=pi/nt,r=options.radii||Array.from({length:nr+1},(_,j)=>a+hr*j);
+ if(options.radii&&(r.length!==nr+1||r[0]!==a||r[nr]!==b||!r.every((v,i)=>Number.isFinite(v)&&(!i||r[i-1]<v))))throw Error("Invalid physical radial grid");
  const metric=r.map(x=>radial(x,R,W,co)),size=(nr+1)*nt,z=new Float64Array(size),pw=new Float64Array(nr+1),row=[];
  const fs=k=>Array.from({length:nt},(_,j)=>Math.cos(k*pi*j/nt));
  const terms=Array.from({length:Math.floor(maxOuter/2)+1},(_,m)=>fs(2*m));
  const wloc=x=>Math.sqrt(radial(x,R,W,co)[0]-1);
  for(let j=0;j<=nr;j++){
    const st=Math.max(0,Math.min(nr-4,j-2)),p=j-st;
-   row.push([st,weights(5,p,1).map(x=>x/hr),weights(5,p,2).map(x=>x/(hr*hr))]);
-   if(j)pw[j]=pw[j-1]-hr*(wloc(r[j-1])+4*wloc((r[j]+r[j-1])/2)+wloc(r[j]))/6;
+   if(options.radii){const nodes=r.slice(st,st+5);row.push([st,nonuniform(nodes,r[j],1),nonuniform(nodes,r[j],2)]);}
+   else row.push([st,weights(5,p,1).map(x=>x/hr),weights(5,p,2).map(x=>x/(hr*hr))]);
+   if(j)pw[j]=pw[j-1]-(options.radii?r[j]-r[j-1]:hr)*(wloc(r[j-1])+4*wloc((r[j]+r[j-1])/2)+wloc(r[j]))/6;
  }
  const inMean=inner[0][0]+offset,base=inMean;
  for(let j=0;j<=nr;j++){
@@ -70,7 +73,13 @@ function dirichlet(raw,geo,inner,outer,options={}){
    for(let m=0;m<nt;m++){
      let s=Math.sin(pi*m/nt),wt=-(4*s*s/ht**2)*(1+s*s/3);
      for(let j=1;j<nr;j++){
-       let i=j*nt+m,lo=av[0][j]/hr**2-av[3][j]/(2*hr),hi=av[0][j]/hr**2+av[3][j]/(2*hr),dia=-2*av[0][j]/hr**2+av[1][j]*wt;
+       let i=j*nt+m,lo,hi,dia;
+       if(options.radii){
+         const left=r[j]-r[j-1],right=r[j+1]-r[j],total=left+right;
+         lo=(2*av[0][j]-right*av[3][j])/(left*total);hi=(2*av[0][j]+left*av[3][j])/(right*total);dia=-lo-hi+av[1][j]*wt;
+       }else{
+         lo=av[0][j]/hr**2-av[3][j]/(2*hr);hi=av[0][j]/hr**2+av[3][j]/(2*hr);dia=-2*av[0][j]/hr**2+av[1][j]*wt;
+       }
        if(j>1){L[i]=lo/D[i-nt];dia-=L[i]*U[i-nt];}
        D[i]=dia;U[i]=hi;
      }
