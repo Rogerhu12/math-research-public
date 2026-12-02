@@ -465,7 +465,7 @@ def complete_read(ref,seed,opt):
                 third_structural_null_roundoff=float(np.max(singular[...,2])),
                 equal_node_original_and_remaining_numerator_L2=np.sqrt(np.mean(l2,axis=(0,1))).tolist(),
                 fitted_nodal_all_time_Codazzi=float(np.max(remaining)) if np.all(np.isfinite(remaining)) else None,
-                actual_metricity=common_metricity_read(ref,gamma,float(opt.get("metricity_safe_h",.08))))
+                actual_metricity=common_metricity_read(ref,gamma,float(opt.get("metricity_safe_h",.08)),opt))
         reading["shared_torsion_free_projection"]=rd
     return reading
 
@@ -531,7 +531,7 @@ def normalized_to_frame(der,cols):
     return one,two
 
 
-def common_metricity_read(ref,G,cut=.08):
+def common_metricity_read(ref,G,cut=.08,opt=None):
     """Test the differential metrizability identities for one fitted field.
 
     This does not assert existence of a common metric. The rank-selected
@@ -579,4 +579,9 @@ def common_metricity_read(ref,G,cut=.08):
         f=h[ix,ip]/(h[ix,ip]-h[ix+1,ip])
         near=raw[ix,ip]*(1-f[:,None,None])+raw[ix+1,ip]*f[:,None,None]
         doc.update(meridian_crossing_count=len(ix),interpolated_parabolic_curvature_norm_quantiles=quant(mn(near)))
+    if opt and opt.get("recover_elliptic",False):
+        from r935_positive_common_metric_recovery_by_one_global_elliptic_operator import solve_common_elliptic
+        levels,coeff=solve_common_elliptic(ref,G,P,opt)
+        doc["elliptic_inverse_metric"]=levels
+        doc["elliptic_G_coefficients"]=[v.tolist() for v in coeff]
     return doc

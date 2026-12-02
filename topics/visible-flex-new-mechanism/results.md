@@ -178,3 +178,7 @@
 ## 2026-12-02：真实调和密度的形导数与全时ambient厚度界
 
 [完整证明](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)导出全Dirichlet方程、真实有限元Jacobian及混合曲率的主符号；全域ambient变形给reach显式下界，紧支撑C³场有2/r与8/r²控制。旧有限皮面的凸包见证保直径，实际polygonal rim与真实core分开防动。该定理要求合格连续参考，未以PL数据替代闭C²载体。
+
+## 2026-12-02：实际闭载体正PL图及有限双帽独立验算
+
+[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得0剩余接触闭torus、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。

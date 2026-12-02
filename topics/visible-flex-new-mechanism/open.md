@@ -59,3 +59,9 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 上述共同Γ稿现含任意平滑退化零的全局coercive椭圆恢复，唯一最小能量解为G。精确零能且一点正定才给共同度量；有限Galerkin残差仅作上界，不能把小数直接冒充存在证书。此步骤仍以全时间Codazzi和光滑Γ为前提。
 
 真实nativecut过门后接c423504的全环带Dirichlet密度形变。[完整导数和ambient厚度界](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)已证明；它以新真实参考reach为前提，polygon chart不能承接旧finite有理reach。真core与近似cut rim分别保护，真实全C²领、λ恒叶及同g仍待达到。
+
+## 最新实际返回与接续（2026-12-02 18:08:04 UTC）
+
+[完整实返地址/费用/状态](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156第一次得到0接触闭torus及45790面全正有理UV图，但23叶λ比22.87–83.86。马上从三份NPZ接真实pinned harmonic和whole PL phase，不重网/射线；其core rim误差.00133仍需改成真正保护带及C²。
+
+46933999522有限双帽同幅.0005的最大真实Gram随9/13/17下降到.000221435，仍未过；history=[]表示共同设计没有成功，17首场offgrid .425101。fixed17 NPZ已存，下一步扣真正首场、保全l/m/n/Gauss并跨l零，不能以正l坐标失效声称排除或以配点残差冒完整PDE。
