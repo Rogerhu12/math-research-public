@@ -213,6 +213,7 @@ def run(old,received,cfg,out,ray,parameter):
         doc["selected"]=dict(parameter=selected["parameter"],role=selected.get("role","scan"),
             coefficients=selected["coefficients"],x=rec["x"],q=rec["q"],
             previous_chi=rec["chi"],previous_eps2_O7=rec["predicted_eps2_O7"])
+        emit("selected",doc["selected"])
         modes,indices=received["modes"],received["indices"]
         for n,L,angles in cfg["search"].get("quartic_grids",[received["grid"]]):
             grid=LongDoubleRefinedGrid(old,cfg,n,L)
