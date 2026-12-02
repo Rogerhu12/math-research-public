@@ -4,6 +4,7 @@ The dyadic Hermite knot data describe a NEW exact curvature input. The public
 legacy spline is used to choose data, not as an exact Frenet solution.
 """
 import argparse
+from hashlib import sha256
 from bisect import bisect_right
 from fractions import Fraction as Q
 from itertools import combinations
@@ -292,7 +293,8 @@ def main():
         dest=Path(o.save_spec);dest.parent.mkdir(parents=True,exist_ok=True)
         np.savez_compressed(dest,values=data.values,slopes=data.slopes,
                             quarter_length=float(data.h),knots_denominator=data.N)
-        cp.save('new_exact_shared_Hermite_data',dict(intervals=data.N,quarter_length=str(data.h),
+        spec_hash=sha256(dest.read_bytes()).hexdigest()
+        cp.save('new_exact_shared_Hermite_data',dict(intervals=data.N,quarter_length=str(data.h),NPZ_sha256=spec_hash,
               plateau=str(data.plateau),regularity='C1 curvature with even endpoint continuation and constant open corridor'))
         ids,box,root=enclosed_root(integ,cp)
         hphase=Q.from_float(1.0294772969279262)/data.h;w=Q(3,200)
@@ -348,7 +350,7 @@ def main():
             jets.append(dict(site=j,normalized_quarter_label=str(s),u=str(u),finite_sample_slack=old,
                   nearest_old_sample=orig,true_contact_slack=ball(slack),continuous_violation_certified=bool(slack<0)))
         if jets:cp.save('actual_retained_finite_site_against_true_continuous_label',dict(jets=jets))
-        report=dict(root=root,corrector_columns=ids,quarter_length=str(data.h),ribbon_material=bounds,
+        report=dict(root=root,corrector_columns=ids,quarter_length=str(data.h),spec_NPZ_sha256=spec_hash,ribbon_material=bounds,
                     true_band_embedding=embed,old_jet_tests=jets,Taylor_local_tail=str(tail),
                     science_ns=time.perf_counter_ns()-start)
         print(json.dumps(json_safe(report),sort_keys=True,allow_nan=False),flush=True)
