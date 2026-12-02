@@ -56,6 +56,8 @@ def load_runs(files):
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
         doc = json.loads(p.read_text())
+        if "records" not in doc and "readback" in p.name and "states" in doc and doc.get("status") in ("complete","incomplete"):
+            continue
         src = {k:doc[k] for k in SOURCE}
         actual_sha = {Path(k).name:v for k,v in src["input_sha256"].items()}
         if any(actual_sha.get(k) != v for k,v in expected_sha.items()) or len(expected_sha) != 3:
@@ -84,6 +86,15 @@ def load_runs(files):
             for k in r["native_fields"]:
                 r.setdefault("solver_"+k, r[k])
                 r[k] = native[k]
+            for k in ("projected_gradient_dual_norm","orientation_dual_residual","dU_dqx_N","dU_dqy_N","status","source_script_sha256","native_gauss_order","n_angle"):
+                if k in native:
+                    r["native_"+k] = native[k]
+            if "dU_dqx_N" in native and "dU_dqy_N" in native:
+                angle = math.radians(2*r["alpha_deg"])
+                dx,dy = native["dU_dqx_N"],native["dU_dqy_N"]
+                r["solver_dU_dC_N"],r["solver_torque_Nmm"] = r["dU_dC_N"],r["torque_Nmm"]
+                r["dU_dC_N"] = math.cos(angle)*dx + math.sin(angle)*dy
+                r["torque_Nmm"] = 2*r["C_mm"]*(-math.sin(angle)*dx + math.cos(angle)*dy)
             for k in ("C_mm", "U_J", "Um_J", "Ub_J", "alpha_deg"):
                 if not math.isfinite(r[k]):
                     raise ValueError(f"Nonfinite physical observation {k} at {identity}")
@@ -155,6 +166,8 @@ def compare(rows, ref):
                 g[m+"_gate"] = status
                 statuses.append(status)
             g["both_stationary"] = all(stationary(v) for v in (r,prev))
+            native_norm = "native_projected_gradient_dual_norm" if key[2]=="fixed" else "native_orientation_dual_residual"
+            g["both_native_stationary"] = all(v.get(native_norm,math.inf)<=2e-5 for v in (r,prev))
             g["both_stable"] = all(stable(v) for v in (r,prev))
             g["both_native_readback"] = all(set(FIELDS)<=set(v["native_fields"]) for v in (r,prev))
             if not g["both_stationary"]:
@@ -163,7 +176,7 @@ def compare(rows, ref):
                 status = "stability_unresolved"
             elif "fail" in statuses:
                 status = "above_tolerance"
-            elif not g["both_native_readback"] or any(s!="pass" for s in statuses):
+            elif not g["both_native_readback"] or not g["both_native_stationary"] or any(s!="pass" for s in statuses):
                 status = "incomplete_or_near_zero"
             else:
                 status = "observables_pass"
