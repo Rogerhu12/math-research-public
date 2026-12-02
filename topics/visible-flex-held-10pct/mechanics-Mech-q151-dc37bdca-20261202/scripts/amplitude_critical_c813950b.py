@@ -107,7 +107,7 @@ def catalog(paths,cfg):
                               weak_boundary_requires_radial_second_variation=abs(f(low))<=cfg["force_tolerance_N"])
             profiles.append(dict(receipt=str(path),receipt_sha256=digest(path),source_commit=d.get("source_commit"),
                 run_id=d.get("run_id"),size=d["size"],h_mm=float(d["h_mm"]),alpha_deg=angle,
-                mesh=list(mesh_key(d["mesh"])),level=d["level"],direction=d.get("continuation_direction"),
+                mesh=list(mesh_key(d["mesh"])),level=d["level"],level_order=d.get("level_order"),direction=d.get("continuation_direction"),
                 roots=roots,sampled_zero_force_C_mm=zeros,negative_conditional_samples=negative,
                 boundary=boundary,samples=samples))
     groups=defaultdict(list)
@@ -386,7 +386,7 @@ def refine(args,cfg):
         result=dict(status="continuation_unresolved",reason=str(exc))
     if corrector is not None:
         base.update(provenance=corrector.prov,conditioned_evaluations=corrector.records)
-    return dict(base,candidate_window=window,**result)
+    return dict(base,candidate_window=window,level=profile["level"],level_order=profile["level_order"],**result)
 
 
 def compare(a,b,cfg):
@@ -396,6 +396,8 @@ def compare(a,b,cfg):
         return dict(out,reason="both levels need independently verified local folds")
     if any(a[k]!=b[k] for k in identity) or a["mesh"]==b["mesh"]:
         return dict(out,reason="event identity or distinct mesh condition failed")
+    if a.get("level_order") is None or b.get("level_order")!=a["level_order"]+1:
+        return dict(out,reason="adjacent numbered space levels unverified")
     ac,bc=a["mesh"],b["mesh"]
     if not (bc[0]>=ac[0] and bc[1]>=ac[1] and bc[2]>=ac[2] and bc[4]>=ac[4] and
             (ac[3]==0 or 0<bc[3]<=ac[3])):
