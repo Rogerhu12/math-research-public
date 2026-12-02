@@ -16,7 +16,7 @@ using W=__int128_t;
 using V=std::array<I,3>;
 using D=std::array<long double,3>;
 struct B { V lo,hi; };
-struct Site { B cap,node; I wlo,whi; };
+struct Site { B cap,node; I wlo,whi; int kind=0; B dual{},ds{},du{}; };
 struct Point { V x; I w; };
 I dmin(const B& a,const B& b){
     I v=0;
@@ -74,17 +74,39 @@ Fit fit(const std::vector<Point>& pool){
 }
 struct Entry {B box;std::vector<int> cand;V start;int depth;};
 struct Test {int kind;std::vector<int> cand;V b;};
+bool overlaps(const B& a,const B& b){
+    for(int j=0;j<3;j++)if(a.lo[j]>b.hi[j]||a.hi[j]<b.lo[j])return false;
+    return true;
+}
+std::array<I,2> dotbox(const B& a,const B& c,const B& v){
+    I lo=0,hi=0;for(int j=0;j<3;j++){
+        I x=a.lo[j]-c.hi[j],y=a.hi[j]-c.lo[j];
+        std::array<I,4> vals{{x*v.lo[j],x*v.hi[j],y*v.lo[j],y*v.hi[j]}};
+        lo+=*std::min_element(vals.begin(),vals.end());hi+=*std::max_element(vals.begin(),vals.end());
+    }return {lo,hi};
+}
 struct Solver{
-    std::vector<Site>s;I T;int rounds;
-    struct Node {B hull;I w;int begin,end,first=-1,second=-1;};
+    std::vector<Site>s;I T;int rounds;bool normal_filter=false;
+    I normal_prunes=0,stationary_prunes=0;
+    bool eligible(const Site& p,const B& a){
+        if(!normal_filter||!p.kind)return true;
+        if(!overlaps(p.dual,a)){normal_prunes++;return false;}
+        if(p.kind==1)return true;
+        const auto f=dotbox(a,p.cap,p.ds);
+        if(f[0]>0||f[1]<0){stationary_prunes++;return false;}
+        const auto g=dotbox(a,p.cap,p.du);
+        if((p.kind==2&&g[0]>0)||(p.kind==3&&g[1]<0)){stationary_prunes++;return false;}
+        return true;
+    }
+    struct Node {B hull,dual;I w;int begin,end,first=-1,second=-1;};
     std::vector<int> ids;
     std::vector<Node> tree;
     int hot=0;
     int build(int begin,int end){
-        const Site& first=s[ids[begin]];Node v{first.cap,first.whi,begin,end};
+        const Site& first=s[ids[begin]];Node v{first.cap,first.dual,first.whi,begin,end};
         for(int i=begin+1;i<end;i++){
             const Site& p=s[ids[i]];v.w=std::max(v.w,p.whi);
-            for(int a=0;a<3;a++){v.hull.lo[a]=std::min(v.hull.lo[a],p.cap.lo[a]);v.hull.hi[a]=std::max(v.hull.hi[a],p.cap.hi[a]);}
+            for(int a=0;a<3;a++){v.hull.lo[a]=std::min(v.hull.lo[a],p.cap.lo[a]);v.hull.hi[a]=std::max(v.hull.hi[a],p.cap.hi[a]);v.dual.lo[a]=std::min(v.dual.lo[a],p.dual.lo[a]);v.dual.hi[a]=std::max(v.dual.hi[a],p.dual.hi[a]);}
         }
         int index=int(tree.size());tree.push_back(v);
         if(end-begin>12){
@@ -107,10 +129,10 @@ struct Solver{
             upper_site(x,a,hi);upper_site(y,a,hi);
         }
     }
-    void candidates(int k,const B& a,I t,std::vector<int>& out)const{
-        const Node& v=tree[k];if(lb(k,a)>t)return;
+    void candidates(int k,const B& a,I t,std::vector<int>& out){
+        const Node& v=tree[k];if(lb(k,a)>t||(normal_filter&&!overlaps(v.dual,a)))return;
         if(v.first<0){
-            for(int i=v.begin;i<v.end;i++){int id=ids[i];if(dmin(a,s[id].cap)-s[id].whi<=t)out.push_back(id);}
+            for(int i=v.begin;i<v.end;i++){int id=ids[i];if(dmin(a,s[id].cap)-s[id].whi<=t&&eligible(s[id],a))out.push_back(id);}
         }else{candidates(v.first,a,t,out);candidates(v.second,a,t,out);}
     }
     std::vector<int> seed(const B& a){
@@ -133,7 +155,7 @@ struct Solver{
         // At a possible violation theta lies in [max(0,lo),min(T,hi)].
         I t=std::min(T,hi),low=std::max<I>(0,lo),maxw=0;
         std::vector<int> cand;B hull{};bool first=true;
-        for(size_t i=0;i<lows.size();i++)if(lows[i]<=t){
+        for(size_t i=0;i<lows.size();i++)if(lows[i]<=t&&eligible(s[e.cand[i]],e.box)){
             int id=e.cand[i];cand.push_back(id);const auto& p=s[id];maxw=std::max(maxw,p.whi);
             if(first){hull=p.cap;first=false;}
             else for(int j=0;j<3;j++){hull.lo[j]=std::min(hull.lo[j],p.cap.lo[j]);hull.hi[j]=std::max(hull.hi[j],p.cap.hi[j]);}
@@ -169,13 +191,14 @@ struct Solver{
 };
 int main(int argc,char**argv){
     try{
-        if(argc!=7&&argc!=8)throw std::runtime_error("args sites frontier_in|- frontier_out visit_budget max_depth fit_rounds");
+        if(argc<7||argc>9)throw std::runtime_error("args sites frontier_in|- frontier_out visit_budget max_depth fit_rounds");
         std::ifstream in(argv[1]);std::ofstream unresolved(argv[3]);if(!in||!unresolved)throw std::runtime_error("Missing input/output");
-        I budget=std::stoll(argv[4]);int maxdepth=std::stoi(argv[5]);Solver sol;sol.rounds=std::stoi(argv[6]);
+        I budget=std::stoll(argv[4]);int maxdepth=std::stoi(argv[5]);Solver sol;sol.rounds=std::stoi(argv[6]);sol.normal_filter=(argc==9&&std::stoi(argv[8])==1);
         if(budget<1||maxdepth<1||sol.rounds<2)throw std::runtime_error("Invalid positive solver bounds");
         int n;in>>n>>sol.T;if(n<1||n>5000000||sol.T<0||sol.T>=(I(1)<<58))throw std::runtime_error("Unsupported input scale/count");
         B domain;getbox(in,domain);sol.s.resize(n);
         for(auto& p:sol.s){getbox(in,p.cap);getbox(in,p.node);in>>p.wlo>>p.whi;
+            if(sol.normal_filter){in>>p.kind;getbox(in,p.dual);getbox(in,p.ds);getbox(in,p.du);if(p.kind<0||p.kind>3)throw std::runtime_error("Unknown generator role");}else p.dual=domain;
             if(p.wlo<0||p.whi<p.wlo||p.whi>=(I(1)<<58))throw std::runtime_error("Invalid site weight");
             for(int j=0;j<3;j++)if(p.node.lo[j]<p.cap.lo[j]||p.node.hi[j]>p.cap.hi[j])throw std::runtime_error("Node sample lacks panel coverage");
         }
@@ -187,7 +210,7 @@ int main(int argc,char**argv){
                 for(int j=0;j<3;j++)if(b.lo[j]<domain.lo[j]||b.hi[j]>domain.hi[j])throw std::runtime_error("Frontier leaves root");
                 roots.push_back(b);}
         }
-        int merge_depth=argc==8?std::stoi(argv[7]):-1;
+        int merge_depth=argc>=8?std::stoi(argv[7]):-1;
         if(merge_depth>=0&&std::string(argv[2])!="-"){
             // Use only ancestors of the actual unresolved boxes. When the
             // source box crosses a cut, keep that original box exactly.
@@ -220,7 +243,12 @@ int main(int argc,char**argv){
                 Test q=sol.decide(e);bins[q.kind]++;
                 if(!q.kind){
                     int axis=0;for(int j=1;j<3;j++)if(e.box.hi[j]-e.box.lo[j]>e.box.hi[axis]-e.box.lo[axis])axis=j;
-                    if(e.depth>=maxdepth||e.box.hi[axis]-e.box.lo[axis]<2){save(e.box);continue;}
+                    if(e.depth>=maxdepth||e.box.hi[axis]-e.box.lo[axis]<2){
+                        if(left<8){std::cerr<<"DUAL_UNRESOLVED_ACTIVE_EXAMPLE ";putbox(std::cerr,e.box);std::cerr<<"candidates "<<q.cand.size();
+                            for(size_t i=0;i<std::min<size_t>(16,q.cand.size());i++)std::cerr<<" "<<q.cand[i]<<":"<<sol.s[q.cand[i]].kind;
+                            std::cerr<<'\n';}
+                        save(e.box);continue;
+                    }
                     B l=e.box,r=e.box;I mid=(e.box.hi[axis]+e.box.lo[axis])/2;
                     l.hi[axis]=mid;r.lo[axis]=mid;
                     stack.push_back({r,q.cand,q.b,e.depth+1});stack.push_back({l,std::move(q.cand),q.b,e.depth+1});
@@ -230,7 +258,7 @@ int main(int argc,char**argv){
         }
         unresolved.flush();if(!unresolved)throw std::runtime_error("Incomplete frontier write");
         std::cout<<visits<<' '<<left<<' '<<maxcand<<' '<<deepest;
-        for(I k:bins)std::cout<<' '<<k;std::cout<<'\n';
+        for(I k:bins)std::cout<<' '<<k;std::cout<<' '<<sol.normal_prunes<<' '<<sol.stationary_prunes<<'\n';
         return 0;
     }catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 2;}
 }
