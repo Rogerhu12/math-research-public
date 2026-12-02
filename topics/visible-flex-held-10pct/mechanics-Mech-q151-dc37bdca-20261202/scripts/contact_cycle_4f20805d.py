@@ -7,8 +7,8 @@ import numpy as np
 from scipy.optimize import minimize, minimize_scalar
 from scipy.spatial.transform import Rotation
 
-from amplitude_shell import FreeShell
-from contact_waist import Contact, skin
+from free_shell_4f20805d import FreeShell
+from contact_waist_4f20805d import Contact, skin
 from q151_ritz import D, components
 
 
