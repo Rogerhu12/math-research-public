@@ -674,11 +674,14 @@
       "strict_yaw_checkpoint_stability_commit": "208bfa4d49cf05cd4d1e99489d8abddb0d95ba6c",
       "force_convention": "Keep opening-direction force, actual laboratory resultant vector and its norm, and integral of scalar normal pressure separate; equal opposing normal directions are not assumed.",
       "zero_preload_note": "notes/HAND_ZERO_PRELOAD_ONSET_4f20805d.md",
-      "zero_preload_note_commit": "5fe4e1ae259f548bbcb384d2118ffa1237456fde",
-      "zero_energy_rigid_comparison_commit": "98d70c1b36ae74f191c222d185e2897108d0a2b2",
-      "zero_energy_rigid_comparison_scope": "Conditional admissible escape-and-rotation path if the complete initial skin is clear along the same translation ray at both pads. Does not select a local loading branch or represent play while still pinched at the waist."
+      "zero_preload_note_commit": "dab19dd83b5433bb54e143a2908982d2e20e5c95",
+      "zero_energy_rigid_comparison_commit": "213531dc2e80610aacd4a0f37594c2187ce973db",
+      "zero_energy_rigid_comparison_scope": "The exact inherited equator permits local natural-A rigid motion Q=Rz(theta), t=L theta e_x with finite sufficiently large |L|, opening both zero-preload frictionless contacts. It satisfies strict yaw and either lower-end control, for fixed or compliant finger spacing. This local zero-energy comparison does not select a full quasi-static grip history or prove an entire translation ray clear.",
+      "strict_yaw_note_commit": "213531dc2e80610aacd4a0f37594c2187ce973db",
+      "inherited_H150_normal_tube_radius_lower_mm": 18.73251607837,
+      "inherited_geometry_scope": "Reuse R152/R154 complete marked-surface normal-tube bound and exact strictly convex equator. No new reach calculation."
     },
-    "working_report_commit": "a84bd26ef9b93ce394716a609c5e1888ebe0a741",
+    "working_report_commit": "0d981bb62d946b0f9ef415e4087ec286fe349328",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
     "provisional_plots": [
       "figures/q151_contact_loads_L1_4f20805d.png",
@@ -811,7 +814,8 @@
       "accepted": false,
       "scope": "Native fold bracket passed. Spatial and independent-quadrature acceptance remain unresolved.",
       "prepared_readback_parameters": "parameters/free_shell_fold_K21_readback_4f20805d.json",
-      "readback_activated": false
+      "readback_activated": true,
+      "readback_run_id": 46978155586
     },
     "prepared_recovery_tools": {
       "fold_resume": {
@@ -825,6 +829,12 @@
         "parameters": "parameters/free_shell_H060_source_section_4f20805d.json",
         "activated": false,
         "scope": "Selected actual saved fields, same trial map and controls, original positive material quadrature; proposed corrector has not yet executed."
+      },
+      "fold_newton": {
+        "script": "scripts/amplitude_fold_newton_4f20805d.py",
+        "commit": "31436b6aee6ded0389877eb5fade28266c60724d",
+        "activated": false,
+        "scope": "Prepared nested actual-equilibrium 2D Newton continuation, contingent on read-only Schur derivative check and actual parent checkpoint. No new fold values."
       }
     },
     "observed_L2_fixed_prefixes": {
@@ -865,6 +875,73 @@
       "release_stagger_sha256": "a3fd7b3a4c1168c7a795411609a91b3c62a6f34fb33a41ad5801ad17c66bc87e",
       "audit_sha256": "050dd6ee5fdf9304b7017079eb4c89311d3300a607b1499f764a76648f9afca2",
       "scope": "Two separate loaded re-equilibrations seeded by the same actual original L1 90-degree field, followed by polar release. Both final natural shapes translate off both pads. This is not fixed-field reintegration and does not establish the strict-yaw loaded branch."
+    },
+    "observed_family5_H060_fixed_free": {
+      "run_id": 46935118573,
+      "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+      "summary": "results/contact_family5_h060_fixed_free_4f20805d.json",
+      "csv": "results/contact_family5_h060_fixed_free_4f20805d.csv",
+      "artifact_id": 15659181387,
+      "advertised_archive_sha256": "f4bbafdb395d17e6565e891ad4706d0692bcbcce15481eee643c4d4350744490",
+      "receipt_sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712",
+      "cycle_sha256": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f",
+      "states_sha256": "f8fe4370882187353e4b5449c07c306c80bbb7647cac3ea689e7f578f48f3e32",
+      "loaded_states": 73,
+      "releases": 6,
+      "loaded_spectra_attempted": 7,
+      "independent_readbacks": 0,
+      "accepted": false,
+      "scope": "Mean upper position/tilt held. Same L1 physical and contact settings with 5-degree phase enrichment; updated spectral algorithm. Peak-normalized torque-curve change 28.465 percent. No adjacent acceptance."
+    },
+    "observed_phase_controls_reproducer": {
+      "script": "scripts/contact_phase_controls_summary_4f20805d.py",
+      "commit": "12ddc12b715b340173c90c7d4546be263ed608e6",
+      "scope": "Hash-check and reproduce both H060 family5 comparisons and Q2 contact-offset release tables. Actual V8 summaries exist; new Python entry has not executed."
+    },
+    "observed_K17_H010_full_paths": {
+      "run_id": 46931697963,
+      "job_id": 143649483006,
+      "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "summary": "results/free_shell_H150_h010_K17_summary_4f20805d.json",
+      "csv": "results/free_shell_H150_h010_K17_states_4f20805d.csv",
+      "identity_and_gates": "results/free_paths_H150_h010_K17_readback_audit_4f20805d.json",
+      "artifact_id": 15660233200,
+      "advertised_archive_sha256": "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437",
+      "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+      "amplitude_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+      "cycle_sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+      "fixed_amplitude_states": 250,
+      "phase_cycle_states": 74,
+      "native_quadrature_stationary": 324,
+      "fine_quadrature_stationary": {
+        "fixed": 14,
+        "cycle": 4
+      },
+      "all_fine_gates": {
+        "fixed": 2,
+        "cycle": 4
+      },
+      "accepted": false,
+      "scope": "Completed original K17/M5/15-degree enrichment paths; no physical jump, continuum hysteresis, stable free zero-amplitude shell, converged activation barrier or critical thickness inferred."
+    },
+    "free_path_identity_reproducer": {
+      "script": "scripts/free_paths_verify_observed_4f20805d.py",
+      "commit": "af65c504c7541408309c1e1cfae93c22e3f40623",
+      "scope": "Both H010 and H060 small readback audits, using original published members/hashes; no field solve or new quadrature. Python execution pending."
+    },
+    "readonly_software_check_set": {
+      "script": "scripts/software_receipt_checks_4f20805d.py",
+      "script_commit": "9a15284debf6aa8a50c83722fed8b2e8cc9ac43e",
+      "script_sha256": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063",
+      "parameters": "parameters/software_receipt_checks_4f20805d.json",
+      "parameters_sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
+      "status": "Prepared and statically reviewed; no Python execution receipt. Not attached to another session's active publisher.",
+      "scope": "Five bounded, isolated, hash-pinned small-output checks only; no geometry arrays, new equilibrium or integration."
+    },
+    "meridional_resolution_note": {
+      "path": "notes/AMPLITUDE_MERIDIONAL_RESOLUTION_4f20805d.md",
+      "commit": "422dc6ec9b10ea6f3402a8001ccdc431281ce6ee",
+      "scope": "Reuse actual lower-order diagnostics; no new candidate accepted and no extrapolation to h_c=0."
     }
   }
 }
