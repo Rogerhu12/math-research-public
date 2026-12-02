@@ -18,7 +18,7 @@ A test with controlled curvature dispersion also gives an all-phase error. Suppo
  |j(s+h,v)-j(s,v)|\le M\eta\,B(v),\qquad
  B(v)=\frac{\cosh(\sqrt{k_*}v)-1}{k_*},\quad B(v)=v^2/2\quad(k_*=0).
 \]
-Thus the relative metric operator error under every phase is at most \(2d+d^2\), \(d=M\eta B(V)/m\). This estimate does not absorb nonconstant arrival time, incorrect rim velocity, a cut locus, or a missing exterior. The full time family of pure shifts has the same image. For a genuine image change use the previously proved localized rigid moving patches with strict reach and material margins on the actual state.
+Thus the relative metric operator error under every phase is at most \(2d+d^2\), \(d=M\eta B(V)/m\). This estimate does not absorb nonconstant arrival time, incorrect rim velocity, a cut locus, or a missing exterior. Using the approximate chart as a candidate family also requires that the physical maps after every shift are globally $C^2$ across their joins and continuous in the $C^2$ topology in the phase parameter. The listed first-derivative hypotheses alone give the Gram estimate. The full time family of pure shifts has the same image. For a genuine image change use the previously proved localized rigid moving patches with strict reach and material margins on the actual state.
 
 ## Exact first jet at the boundary of the physical shoulder
 
