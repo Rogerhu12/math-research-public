@@ -1,0 +1,40 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Read existing H150 h0.6 alpha90 fixed-C states as a continuous feasible Cartesian path, and diagnose Schur derivatives at the actual K21 fold center. No new equilibrium solve; no solved old reference is recomputed.",
+  "source_parameters": [
+    "parameters/free_shell_H060_F90_feasible_path_4f20805d.json",
+    "parameters/free_shell_K21_fold_sensitivity_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "read-F90-feasible-H060-K17",
+      "script": "amplitude_feasible_path_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--levels",
+        "48,128,0;96,256,0",
+        "--t-intervals",
+        "16",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "audit-K21-fold-Schur-sensitivity",
+      "script": "amplitude_fold_sensitivity_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--fd-fraction",
+        ".001",
+        "--out",
+        "{out}/fold_schur_sensitivity.json"
+      ]
+    }
+  ]
+}
