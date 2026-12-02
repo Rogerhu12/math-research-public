@@ -64,6 +64,7 @@ def main():
     p.add_argument('--basis-scale',type=float,help='Proportional physical rim from the original q151 three-source Cartesian coefficients')
     p.add_argument('--boundary',type=Path,help='Optional actual same-metric native anchor. If lower order, only its block is used.')
     p.add_argument('--native-anchor-field',type=Path)
+    p.add_argument('--fixed-angular-completion',type=Path,help='Bind the full high-order nonlinear cut solved at explicitly zero-extended U32 and its original analytic physical Jacobian')
     p.add_argument('--step',type=float,default=.25);p.add_argument('--min-step',type=float,default=1/65536)
     p.add_argument('--tol',type=float,default=3e-9);p.add_argument('--iterations',type=int,default=13)
     p.add_argument('--max-attempts',type=int,default=120);p.add_argument('--sub',type=int,default=1)
@@ -124,7 +125,8 @@ def main():
             assert target['fixed_peak_hex']==rim_source['fixed_peak_hex'] and target['fixed_turn_caps_hex']==rim_source['fixed_turn_caps_hex']
     assert np.isfinite(H).all();fl.RO=Q(1,100000)
     grid=fl.numerical([(Q(l),Q(u),list(map(Q,v))) for l,u,v in cells])
-    anchor=None;near='true zero-height Robin derivative'
+    anchor=None;angular_binding=None;near='true zero-height Robin derivative'
+    if a.fixed_angular_completion:assert a.boundary and a.rim_shoulder and a.native_anchor_field and a.native_anchor_field.resolve()==a.field.resolve()
     if a.boundary:
         rec=read(a.boundary.with_name('return.json'));bb=np.load(a.boundary)
         af=a.native_anchor_field or a.field;az=np.load(af);ar=accepted(af)
@@ -135,9 +137,15 @@ def main():
             ak=az['geometry'].item()
             assert ak==BASE or ('coefficients' in az and metric_key(specification(cells,az['coefficients']))==ak)
             assert az['x'][0]==0 and az['x'][-1]==grid[1]
-        a0=len(bb['U']);assert a0<=m and bb['J'].shape==(a0+1,a0) and np.array_equal(bb['U'],az['y'][:a0,0])
-        anchor=[bb[k].copy() for k in ('U','P','J')]
-        near='full affine response at named nonlinear anchor' if a0==m else 'lower-order nonlinear anchor block plus original zero-height high-mode diagonal'
+        if a.fixed_angular_completion:
+            from fixed_native_angular_anchor import fixed_angular_anchor
+            anchor,angular_binding=fixed_angular_anchor(a.fixed_angular_completion,a.boundary,af,H,port,key)
+            assert len(anchor[0])==m
+            near='full original high-order affine response at fixed zero-extended U32, analytic physical Jacobian'
+        else:
+            a0=len(bb['U']);assert a0<=m and bb['J'].shape==(a0+1,a0) and np.array_equal(bb['U'],az['y'][:a0,0])
+            anchor=[bb[k].copy() for k in ('U','P','J')]
+            near='full affine response at named nonlinear anchor' if a0==m else 'lower-order nonlinear anchor block plus original zero-height high-mode diagonal'
     def make(n):
         md=Annulus(grid,H.copy(),D,n)
         if np.any(c):install_background(md,c)
@@ -210,6 +218,9 @@ def main():
                 source_field_sha256=src,added_macro_maximum_step=a.macro_spacing,added_macro_start=a.macro_start,physical_depth=a.physical_depth,stage_count=port['stages'],physical_graph_sha256=port['graph_sha256'],original_annular_metric=BASE,target_sha256=trace_sha,rim=rim_source,represented_frequencies=list(range(2,2*m+1,2)),modes=m,angles=a.angles,radial_nodes=len(t),R=R,W=W,scale=float(f['scale']),fraction=1.,original_node_mid_boundary_residual=float(max(abs(res))),
                 target_height_hex=list(map(float.hex,map(float,H))),coefficients_hex=list(map(float.hex,map(float,c))),native_model=near,native_boundary_sha256=digest(a.boundary) if a.boundary else None,
                 anchor_field_sha256=digest(a.native_anchor_field or a.field) if a.boundary else None,nonlinear_deep_at_this_field=False,homotopy_points=successes,checks=checks,minS=float(np.min(S)),sampled_local_principal=float(np.max(K)))
+    if angular_binding:
+        status['fixed_native_angular_anchor']=angular_binding
+        status['actual_new_native_U_distance']=float(np.max(abs(y[0,:m]-anchor[0])))
     write(a.out/'history.json',[status]);write(a.out/'final.json',status)
     if not a.full_dn:return
     slopes=[];seconds=[];inner=[];diag=[]
