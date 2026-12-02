@@ -1,0 +1,63 @@
+name: Visible read-only recovery of already computed scientific states 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-read-science-state-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/read-science-state-20261202.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/read-science-state-20261202.json
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/read-science-state-20261202.json
+      - name: Read and verify the stored summaries without running their scientific sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          python - <<'PY'
+          import hashlib,io,json,os,time,urllib.request,zipfile
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_text())
+          for key,rec in cfg['artifacts'].items():
+              url=os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(rec['id'])+'/zip'
+              req=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN']})
+              for attempt in range(7):
+                  try:
+                      with urllib.request.urlopen(req,timeout=40) as response:
+                          raw=response.read()
+                      break
+                  except Exception:
+                      if attempt==6:raise
+                      time.sleep(min(30,2**attempt))
+              assert len(raw)==rec['bytes'] and hashlib.sha256(raw).hexdigest()==rec['sha256']
+              with zipfile.ZipFile(io.BytesIO(raw)) as archive:
+                  content=archive.read('summary.json')
+              assert hashlib.sha256(content).hexdigest()==rec['summary_sha256']
+              doc=json.loads(content)
+              if rec['select']=='last_two_highest':
+                  level=max(doc['levels'],key=lambda x:x['degree'])
+                  value=dict(identity=doc['identity'],metric=doc['metric'],group=doc['group'],degree=level['degree'],
+                     loads=[dict(load=x['load'],coefficients=x['coefficients'],independent_cayley=x['independent_cayley'])
+                            for x in level['loads'][-2:]])
+              elif rec['select']=='whole':
+                  value=doc
+              else:raise ValueError('unknown selector')
+              print('RECOVERED_ACTUAL_STATE '+json.dumps(dict(key=key,source=rec,value=value),separators=(',',':')),flush=True)
+          print('READ_ONLY_RECEIPT '+json.dumps(dict(scientific_evaluations=0,run=os.environ['GITHUB_RUN_ID'],source_commit=os.environ['GITHUB_SHA'])),flush=True)
+          PY

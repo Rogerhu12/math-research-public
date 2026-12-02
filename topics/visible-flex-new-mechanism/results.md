@@ -65,3 +65,10 @@
 - **2026-12-02 / R938（已证明）**：[任意斜周期的精确全频Codazzi提升](results/R938-an-exact-arbitrary-skew-parity-lifting-for-the-helical-Codazzi-seam.md)。识别旧有限势锁扭结构，构造保双端全jet的无限频提升；Gauss及真实整缝仍须求解。
 
 - **2026-12-02 / 三路实际返回（未完成）**：[完整K、有限负K帽和真实带minimax](notes/2026-12-02-actual-full-cayley-signed-cap-and-band-minimax.md)。同载整球度量明显改善，负K全帽仍约1.18；rank6材料证书打开新D窗。完整费用/范围与必要后态已存，不以小幅/采样/开带冒完成。
+
+
+- **2026-12-02 / R938（已证明）**：[完整Whitney闭皮的全直径/全reach](results/R938-a-closed-Whitney-skin-through-an-oriented-ribbon-with-global-diameter-and-reach.md)。凸prox、准确带jet插值、有限混合胞方差、半收缩reach等式、拓扑和严格余量下保真子领光滑化均完整；仍欠具体连续带/共同g运动。
+
+- **2026-12-02 / R938（已证明）**：[两端整圈II精确Fourier矩与Gauss重建](results/R938-exact-Fourier-matching-of-both-cap-shape-traces-and-scalar-Gauss-reconstruction.md)，以及[弱正K腰窗口反证](results/R938-a-weak-positive-curvature-window-at-the-true-straight-oval.md)。后者排旧三参直柱ring类，前者条件式仍有效，后继需改曲率源。
+
+- **2026-12-02 / 实际返回（未完成）**：[解锁真斜周期、慢极钟与两端极场记录](notes/2026-12-02-actual-unlocked-seam-and-slow-pole-phase.md)。斜周期36控Gauss/全缝仍不合，半弦必要筛未排除，极场未产生物理frozen行而续读实档错误，所有真费用和小态已留。
