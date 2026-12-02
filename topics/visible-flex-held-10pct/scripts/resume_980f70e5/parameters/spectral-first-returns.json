@@ -1,0 +1,92 @@
+{
+  "session": "Astra-held10-980f70e5-20261202",
+  "method": "spectral_trace_step.py and quartic_macro_solve.py",
+  "inputs": {
+    "reference_artifact": 15490943896,
+    "baseline_artifact": 15518016044,
+    "all_45_columns_artifact": 15523687780,
+    "native_anchor_artifact": 15522331264,
+    "shoulder_artifact": 15513542776
+  },
+  "cases": [
+    {
+      "case": "fixed",
+      "target_sha256": "5cf9f21903ea7a2764c47602be8e32fb8423d568fe0d4bf85d0beaf9f21f8a29",
+      "field": "dc36041665835734eb9ea59a419d13514e3af13cac45ce7199c4043d411307dd",
+      "metric": "7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c",
+      "geometry": "c915f8a843b67377461ac500c1b3b0681316d45d02a9f346afd794b31bbc10b1",
+      "iterations": [
+        8.340156412498092e-08,
+        7.597109363263184e-13
+      ],
+      "sampled_spectrum": {
+        "raw": 0.012872153508728086,
+        "S": 0.08429508576167499,
+        "root_mean_square_high": 0.002508823032336426,
+        "high8_radial_hessian": 0.13650511273753038
+      },
+      "raw_shoulder": "8ed3fc8bb46089f60afc6d78d9470a68ff9181e7ca8ac625b106984015f48472",
+      "physical_shoulder": "a575227d85dcee1581c7dc0c2df8eadc572c2c0c33738da8118c35074548d48e",
+      "G": 0.29918567263249035,
+      "slope_gap": 0.0008665166778635609,
+      "second_gap": 0.0014911381369413744,
+      "shape_samples": {
+        "minS": 0.08560248728045522,
+        "minD": 0.9937657490817712,
+        "maxK": 3.2731743732499146,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "normalized_inner_U_change": 1.2826995223100744e-12,
+      "native_at_new_U": false
+    },
+    {
+      "case": "joint",
+      "target_sha256": "d5790ec9501ca4e1500dc5c59bf04f7ba64038e5736164ab28ae46dbabf2b0c6",
+      "field": "78bab0383a4aeb112930b01d79e75588f65e80b3db75610098c792d15cc097df",
+      "metric": "d84aff8f78d568bc2b3d00e75ad2f978d0d77b4eada6162377b0ee47a55a1009",
+      "geometry": "ad2cd6fc7157be1444cfe3ae2cfbd30397f310c7cc1e561f1f6c7ef95d30c2a7",
+      "iterations": [
+        0.0011040648200822372,
+        4.4559875083273894e-05,
+        1.1477537682760914e-07,
+        3.495162796011637e-13
+      ],
+      "sampled_spectrum": {
+        "raw": 0.01205095254259786,
+        "S": 0.0944530550276082,
+        "root_mean_square_high": 0.0023643691838654652,
+        "high8_radial_hessian": 0.11793002823787896
+      },
+      "raw_shoulder": "154edfcb0491b4635ffd28ae1e7ccb1df72443594b224687d8c1f61a33fa83ca",
+      "physical_shoulder": "a3a122564532de524478b22426d2ff5c30dee55b12d45e367af7c741b9b108ca",
+      "G": 0.29918456589610315,
+      "slope_gap": 0.0008035201575137837,
+      "second_gap": 0.001385077284497444,
+      "shape_samples": {
+        "minS": 0.09472480574993436,
+        "minD": 0.9937194463653208,
+        "maxK": 3.2716002369305914,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "normalized_inner_U_change": 7.000390625834881e-11,
+      "native_at_new_U": false
+    }
+  ],
+  "scope": "Numerical finite annulus and actual shoulder pairs. The 1152-stage nonlinear tail at each changed U and continuous full-surface certification are still required."
+}

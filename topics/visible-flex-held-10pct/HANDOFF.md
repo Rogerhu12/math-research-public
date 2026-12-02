@@ -4,7 +4,7 @@
 
 ## 授权、规则与读头
 
-- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **0e166b333**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
+- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **98e105d52**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
 - 私库实际pull读头 **36ea647ace**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
 - 已读全部根/题规则、母题定义、H/open/当前log及相关notes；采用含反射材料δmat及.1D reach。正常main写、不force；每pull检查双README，每条结论推送；令牌仅CLI环境；子代理gpt-6.2-astra/ultra；可再生数组不入Git。
 - 本轮接手、文献和晚返回入口见[续接记录](notes/2026-12-02-980f70e5-resumption.md)。[完整前会话H](https://github.com/Rogerhu12/math-research-public/blob/5932a317e4b9b8381bd3251de999adcb4bfde3a5/topics/visible-flex-held-10pct/HANDOFF.md)保全原授权/中断及旧链来源；不重复已付原根。
@@ -36,6 +36,6 @@
 4. **R175** guard40真原环/肩：run46709138719/art15523125229，field8d14bf8d…/肩aaa8bb1a…/834f2ac0…，非恒坡.000627648672，全坡.000778372954，G=.299310419053。**新U真核已返** run46711307286/art15523004440，root73988b18…/FJ3ca8b44f…/cut9937e06b…/外486b2ef3…；全1152×80与1153×80×40切向，原环9.70456e−13，外BW1.34875e−13。四代链46716088050/job142888420035/art15528878022已全部返；末ff439eea…全坡.00075259278、G=.2993557265，末新深/外J也全付。[两真方向二阶](notes/2026-12-01-a1252693-two-real-quadratic-directions.md)端迹改善但内S可高估，不能替原环检查。新g方向用R177全部列另行重求。三肩R173不代闭缝，977真实坡缝.0008704249572、二阶.001501247596仍正。
 5. 完整联合根、整面C²、全E(3)两种位移/全时reach及同一物理g的径向/角频/深度/时间真精化全部过门后才完成和更新QUEUE。**当前未完成。**
 
-上述晚返回和范围修正详见[晚返回实读](notes/2026-12-02-980f70e5-late-returns.md)。新同点未投影谱+两端jet+全样本形算子方向已真通过两个原环，真实肩与完整新U随后分别回代，未冒闭合。
+上述晚返回和范围修正详见[晚返回实读](notes/2026-12-02-980f70e5-late-returns.md)。[新谱约束方向](notes/2026-12-02-980f70e5-spectral-trace-descent.md)的两原环与两真实肩已返：固定g的dc360416…坡缝.000866517、highRMS .00250882；新g d84aff8f…/场78bab038…坡缝.000803520、highRMS .00236437、顶8径Hess .117930。均真到目标1；两新U尚待完整1152核，继续更强45维方向。
 
 本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原工件只恢复到同scratch的 `held10-cache`。先接已返回RK128/art15529609511、四代40/art15528878022和新977/art15526447889；运行success不等同科学验收。下一实际双pull不晚2026-12-02 08:35 UTC。
