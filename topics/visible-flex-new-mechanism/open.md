@@ -169,3 +169,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 21:04 UTC Signed真实partial及精确续算
 
 [46964155454首案实返/JSON失败](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)已官读：七步全部接纳和三冻结网已存，fine I3−4.45561e−5/I5+.01106218、macro.119615，没有共同零。SL2核内双迹浮点满秩不授局域严格右逆。只丢两项最后独立读数；54df恢复完整已算前缀，首次后两案，修bool与逐项原子保存，不重2436/七步/三网。9d14仍待真正complete行，法管新零控证不移给改后g。
+
+
+### 2026-12-02 21:08 UTC 三件逆材料初态的全法管已严格通过
+
+[全初态证明与实际有向回执](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)：46964156527原2336及h=.005的2336/2326全部passed，无失败单元；D_*B_*=9.999严格给各自reach>.1D，原条件终腰位移门也过。此处signed控制全部零；每个改后材料和所有后时刻仍须重新真证。初态厚度这一门不再只用采样κD，但实际闭帽三/五阶、有限全时共同g和真实可达宏终腰继续开，不重这三原证书。

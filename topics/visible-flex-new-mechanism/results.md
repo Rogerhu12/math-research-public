@@ -260,3 +260,6 @@
 
 
 - **2026-12-02 / 真实数值partial与精确恢复**：[signed首案七步、三冻结网及末次JSON失败](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)。run46964155454的实际summary81269B/597072a1与7,892,909,575ns原账保留；尚无complete根，54df只补未保存末读并首次后两案。
+
+
+- **2026-12-02 / 已证明，严格全初态管**：[三件逆函数输入各自reach>.1D](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)。run46964156527通过全部真实分片/圆尾/柱/法向注入，三个D_*B_*=9.999；只有原2336和两缩腰零控初态及条件终腰界，未构有限宏族。
