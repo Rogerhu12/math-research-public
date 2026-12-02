@@ -150,3 +150,11 @@ jobs:
           sha256sum "$input"
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 1 --metric-rows 2048 --spans 64 --modes 8 --iters 12 --cap 7.32 --inner .14 .39 --outer .735 .88 --output "$RUNNER_TEMP/monotone-complete-bridge.npz"
           sha256sum "$RUNNER_TEMP/monotone-complete-bridge.npz"
+      - name: Refine the fixed complete bridge to 128 radial spans and 30th harmonic
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/monotone_bridge_fine.py"
+          sha256sum "$input"
+          python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --bridge "$RUNNER_TEMP/monotone-complete-bridge.npz" --modes 10 --metric-rows 2048 --iters 18 --cap 7.32 --output "$RUNNER_TEMP/monotone-fine-bridge.npz"
+          sha256sum "$RUNNER_TEMP/monotone-fine-bridge.npz"
