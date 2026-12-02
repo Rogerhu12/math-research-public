@@ -1,0 +1,52 @@
+{
+  "schema": "q151-h060-F90-feasible-read-only-4f20805d-v1",
+  "status": "Prepared only. No original-state minimization, new continuation, runtime test or feasible-path verdict is asserted.",
+  "reader_source": "c97111e047a9df1313c94ad3a851f96bb4e25311",
+  "source": {
+    "run": "46931697963",
+    "case": "free-all-H150-h060-K17",
+    "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "artifact_id": 15645460880,
+    "archive_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+    "amplitude_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+    "saved_ordinals": [
+      200,
+      224
+    ],
+    "vertices": "Exact original F90 and all 25 archived alpha=90 from-full states in original order, including the full-C relaxation and zero-C endpoint."
+  },
+  "primary_reference": {
+    "field": "Natural q151 reference, H150 h=0.6 mm prescribed F90 total energy",
+    "file": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "git_blob": "ae895df2c88ed9887ab33d11ef279704cfa2880f",
+    "total_J": 0.16874512124234298,
+    "bending_J": 0.168745121242193
+  },
+  "checks": [
+    "Replay signature, coefficient ancestry, source rotation, six native rigid gauges, original W-projected stationary endpoint records and both original material-ring controls.",
+    "Check the analytic directional derivative and the integrated curvature upper bound on a manufactured chart; replay all 25 physical endpoint energy pairs against the archived independent 96x256 reader.",
+    "Use original geometry F90 jets for the first vertex; record six independent-grid differences to the saved phase snapshot.",
+    "Compute E, dE/dt, maximum sampled rise from the original F90, local trough-to-later-peak drawup and a time-continuous upper bound for each finite quadrature. Check 8 and 16 subintervals on every segment and both spatial levels.",
+    "Save each sampled material node's minimum squared raw Jacobian along every segment as binary diagnostic arrays in the Actions artifact; compact numerical receipts reference each file hash.",
+    "Require adjacent finite quadrature energies, directional derivatives, regularity, temporal refinements and source F90 reference to pass the declared 2 percent tests. Check strict sampled radial projection; continuous spatial self-intersection is not certified."
+  ],
+  "optional_source_span_levels": "--levels 48,256,4;96,512,6 (positive weights from all original shoulder and cap radial spans; nr is ignored on source-span levels). Run only after the compact pilot is assessed.",
+  "jobs": [
+    {
+      "name": "read-F90-feasible-H060-K17",
+      "script": "amplitude_feasible_path_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--levels",
+        "48,128,0;96,256,0",
+        "--t-intervals",
+        "16",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
