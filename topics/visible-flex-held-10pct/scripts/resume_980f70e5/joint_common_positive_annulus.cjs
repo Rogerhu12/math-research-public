@@ -41,16 +41,16 @@ function metricDomain(raw,geo){
  }
  return {count,scale:SCALE.toString(),blocks};
 }
-function generate(raw,geo,c,signed,factor,edge){
+function generate(raw,geo,c,signed,factor,edge,identity=ids){
  const changed=install(raw,c,signed),id=hash(JSON.stringify(canonical(changed))+"\n");
- if(id!==ids.canonical||id!==c.complete_cartesian_words_sha256)throw Error("Physical curve");
+ if(id!==identity.canonical||id!==c.complete_cartesian_words_sha256)throw Error("Physical curve");
  const port=inner(c.polar_delta_hex.map(hex)),right=edge||solve(changed,geo,{nodes:1024,modes:224,step:.000035,stop:.2566,orders:192}).records.at(-1);
- if(hash(words(port.flat()))!==ids.inner||hash(words([...right.height,...right.radial]))!==ids.outer)throw Error("Different defining physical edge words");
+ if(hash(words(port.flat()))!==identity.inner||hash(words([...right.height,...right.radial]))!==identity.outer)throw Error("Different defining physical edge words");
  const rat=nested(factor),r=rat.map(([a,b])=>a/b);
  const physical=dirichlet(changed,geo,port,right,{radii:r,nr:r.length-1,nt:256,maxOuter:192,field:true});
  const T=physical.material,field=T.relative_height,jets=produce({nt:256,r,field,base:T.base},port,right,lattice,96);
  delete physical.material;
- return {canonical:id,control:ids.ctrl,raw:ids.raw,geometry:ids.geo,radial:rat,field,jets,inner:port,outer:right,physical,base:T.base};
+ return {canonical:id,control:identity.ctrl,raw:identity.raw,geometry:identity.geo,radial:rat,field,jets,inner:port,outer:right,physical,base:T.base};
 }
 function verify(w,raw,geo,factor){
  const j=w.jets,rat=w.radial,L=rat.length-1;

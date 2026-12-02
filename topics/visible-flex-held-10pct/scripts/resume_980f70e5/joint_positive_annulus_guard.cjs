@@ -157,5 +157,5 @@ function verify(w,rawB,geoB){
  if(BigInt(rotation[0].scaled_lower)<=0n||BigInt(rotation[1].scaled_upper)>=0n)throw Error('no signed period bracket');
  return {control:w.control,raw:w.raw,original_geometry:w.geometry,arrays:id,cell_count:field.length,continuous_cells:field,barrier:cone,rotation};
 }
-module.exports={verify,measure,closure,endTurns,metricRange,derivativeRows,Q,q,fl,dec,hi,SCALE};
+module.exports={verify,measure,closure,endTurns,metricRange,derivativeRows,trig,Q,q,fl,dec,hi,SCALE};
 if(require.main===module){const fs=require('node:fs'),[w,r,g,o]=process.argv.slice(2),z=verify(JSON.parse(fs.readFileSync(w)),fs.readFileSync(r),fs.readFileSync(g));fs.writeFileSync(o,JSON.stringify(z)+'\n');}
