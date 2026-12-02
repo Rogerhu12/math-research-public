@@ -73,6 +73,19 @@ Finally re-evaluate the complete original signed polynomial on every closed mate
 
 To reproduce, run `node joint_quintic_equation.cjs refine RAW GEOMETRY TRANSMISSION_WITNESS OUTPUT 96 10 256` and `node joint_quintic_equation.cjs verify RAW GEOMETRY OUTPUT RECEIPT`. Here 96 is the highest cosine index in the doubled material angle. The routine explicitly includes the original physical frequency 192.
 
+### Actual angular refinement on the identical fixed boundary problem
+
+At both radial grids extend the 97 coefficients to 129 by zero as an **initial guess**. Keep all the original physical endpoint words through frequency 192, and prescribe zero height coefficients above 192 at both endpoints. This leaves the Dirichlet functions exactly fixed. Re-solve every nonboundary unknown, including the newly admitted cosine coefficients for physical frequencies $194,\ldots,256$, on a genuine 512-point angular half-period grid. Use the preceding 97-coefficient quintic solution at each respective radial mesh. The 25-iteration budget terminates at an actual failed-decrease test after seven accepted or attempted corrections; it is not used as an error estimate.
+
+The residual numerator now has doubled-angle degree at most 256. The directed continuation uses 2,048 angular norming points and the same 129 radial points; replacing the degree and norming count in the Bernstein factor again leaves it below 1.5. Substitution of the new exact defining words gives the following complete certificate.
+
+| Radial cells | Angular collocation nodes | Positive physical frequencies through | Continuous $\sup|EF|$ upper | Continuous $B_n$ lower |
+|---:|---:|---:|---:|---:|
+| 313 | 512 | 256 | $1.911834\,10^{-8}$ | $.1525830$ |
+| 626 | 512 | 256 | $1.199682\,10^{-9}$ | $.1530470$ |
+
+The 313-cell jet and complete row hashes are 5e977e0ebeb4e8d73b59e86b665472b1c5e76809b0b744e9e41e6ea8dae4799d and 38d36eee9e88a0fe4ef18b756238d0f522d3dddc8e8df87add5b4afc36eed7d1. The 626-cell hashes are 0cee7e739c1250eec554b99c1917fae6d61974f59dd14c64788bc9bf8e9d2e55 and 9e272c401b1e9141e419e1f4cf898bcff49af91b0460ae6163fa7330c82d4ca7. Thus the whole-domain bound decreases by a factor greater than 15.9 on a true radial bisection at this angular resolution. At 626 cells the true angular re-solve decreases the bound by a factor greater than 11.2 relative to the 97-coefficient trial. Both statements concern the common b0d6 rim and identical fixed metric and traces. They quantify refinement at these actual levels without implying infinite refinement or matching the separate physical Neumann ports. To regenerate a row, apply `refine RAW GEOMETRY PREVIOUS_96_WITNESS OUTPUT 128 25 512` with `joint_quintic_equation.cjs` and run its original-polynomial `verify` command.
+
 ## Reproduction
 
 Use R246's four unchanged input paths and its factor 1 or 2. Generate the baseline witness as in R246. Run `node joint_original_transmission.cjs RAW GEOMETRY CONTROL SIGNED_WORDS BASE_WITNESS NEW_WITNESS`; the two corrected native solves run in sequence. Then run `node joint_common_positive_annulus.cjs verify RAW GEOMETRY CONTROL SIGNED_WORDS FACTOR NEW_WITNESS RECEIPT`. The table uses the original R246 hosted V8 scientific words. All full fields and receipts are generated outside the repository.
