@@ -219,3 +219,8 @@ M40/M48父run46868944660两job已通过输入认证并实际进入全原F/J；e8
 ## 2026-12-02 12:13 UTC — actual higher angular roots and strict chart recovery
 
 登记[高角原根、真实新尾与物理恢复](notes/2026-12-02-980f70e5-paid-angular-roots.md)。M40/M48的1152原FJ与所有输入已独立读回；chart失败只有node0高度7.01e−46/2.68e−51归一漂移，保存原根后仅投影该线性cut节点、逐原行复验不变的shoot/far和正域。根完整审原流token/字节、静态模板重建、原/quad节点绑定及后继高环，新增本题必要恢复Actions仅接已付FJ，不重新Newton。原M40零提升全1152残差、M48真实模板匹配及三个原阶完整新尾表一并保留，不把共享分量小冒全角收敛。私库12:09真实pull468260ec76、根规则空差且QUEUE认领保留；下一双pull≤13:00 UTC。
+
+
+## 2026-12-02 12:18 UTC — full physical half-chord rows and exact joint linear costs
+
+登记[R190](results/R190-cartesian-axis-and-slope-control-costs.md)及[两轴原变分/新场回代](notes/2026-12-02-980f70e5-material-chord-variation.md)。根逐式核原977×65×45变分转物理五次/三次、完整97×32肩端、所有背景显式导数、复步独立积分和新两原场368原子外向半弦；最内微段用必要metric值包络，未冒完整深前缀导数。两场真实半弦幅约48.64%，仍不能刚体配准闭合。R190分别2/7/35有限行的盒成本.039108/.497741/1.005215；根从原列包与精确二进制数直接重解有理原始/对偶，中心值区间四角也全验，原证书逐字一致。三个可行最优仿射G均增，但不等于任意邻近几何可行。

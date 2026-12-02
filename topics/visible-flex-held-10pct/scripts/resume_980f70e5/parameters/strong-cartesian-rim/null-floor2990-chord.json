@@ -1,0 +1,42 @@
+{
+  "field": "6bec01dfa15ffd2f1a8a431538f79c678c2f4e4481ae1e0caed366b01f5276de",
+  "geometry": "9199479c8eefaf804fbab16912037150f1e20ccd0a36394d8f094d20928585fc",
+  "metric": "df9b287962528fcf62cea1abab770abb2e58962fdce76a2bc7992b66513a701b",
+  "physical_height_jets": "090af1dcf388d92ffe170dc6539a90d2ccdfe969cb7452116636da2414154cbf",
+  "physical_shoulder": "871fcae370605ce6fc261dc251fb52c7359aca30b0ea7433e4675662c3003dac",
+  "state": "f0d6316c02613d4fcb78d032aa1e698d9bd7e1e8144d32b0ef8f0376828d2e16",
+  "shoulder_summary": "636f78f5f8c051082d0e4e56936d53e03deb03e670ec0c3f25e3da030b703ad9",
+  "shared_shoulder_profile": "0171c3321ab2f836b4e719f5db898fe2a441ba6364b7f325e2949bb88f90de1b",
+  "profile_source_tensor": "112e276af632280ebe885c3b3375450f33bb0ce54984f3a6d8383477ab3c03c2",
+  "source": "cf7835cf9bf11b29af4d0b214350ece0ec14df3c5dd7045090d41e3714602044",
+  "center_rows": "2be87dda1c30daf635c73694e27611a2d1d4263d0ff6b8413de8b649ce39baa9",
+  "axes": [
+    {
+      "angle": "0",
+      "signed_half_chord": [
+        1.6025506723488125e-06,
+        1.6025506733826228e-06
+      ],
+      "center_linear_prediction": 1.563982934669244e-06,
+      "shoulder_radial_coordinate": "1496325280228714560146459553047/5070602400912917605986812821504",
+      "micro_curve_allowance": 1.5281731279682654e-16,
+      "inner_metric_gate_allowance": 3.888585164730823e-34,
+      "regular_max_abs_z": 0.0013862044040006756,
+      "regular_atoms": 368
+    },
+    {
+      "angle": "pi/2",
+      "signed_half_chord": [
+        -1.696138752443824e-06,
+        -1.6961387454756719e-06
+      ],
+      "center_linear_prediction": -1.6587667155219703e-06,
+      "shoulder_radial_coordinate": "1495061378376098888248860484241/5070602400912917605986812821504",
+      "micro_curve_allowance": 1.82148099187508e-16,
+      "inner_metric_gate_allowance": 3.888585164730823e-34,
+      "regular_max_abs_z": 0.0021720402375873457,
+      "regular_atoms": 368
+    }
+  ],
+  "scope": "Genuine finite annular field and same-height shoulder. The fixed inner template has |w|<1. For any qualifying completion on [0,r1] its unknown signed horizontal displacement differs from r1 by at most 2.5r1. Values use this explicit necessary envelope; a returned candidate native core and cap certificate are separate."
+}
