@@ -64,6 +64,11 @@ jobs:
            paths=git(public,'diff','--name-only',fork,'HEAD').splitlines()
            if any(not(p.startswith(TOPIC+'/') or p.startswith('.github/workflows/visible-')) for p in paths):raise ValueError('Staged changes exceed this publication task')
            git(public,'sparse-checkout','set','--no-cone','/README.md','/'+TOPIC+'/README.md','/'+TOPIC+'/HANDOFF.md',*('/'+p for p in paths))
+           if not paths:
+            # The staged final tree equals its common ancestor: all research is already upstream.
+            # Keep the remote staging history; only synchronize this disposable clone from fetched main.
+            report['content_identical_staging_base']=fork
+            git(public,'switch','--detach','FETCH_HEAD')
            git(base,'clone','--filter=blob:none','--depth=1','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
            git(private,'sparse-checkout','set','--no-cone','/README.md','/QUEUE.md')
            private_pull=run(private,'pull','--rebase','--no-autostash','origin','main',check=False)

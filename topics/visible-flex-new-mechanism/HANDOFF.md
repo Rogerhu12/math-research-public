@@ -5,10 +5,10 @@
 ## 规矩、真实同步与保存
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 21:59:21 UTC / e59b7c60eae7a9d6e71a5361358cb92918569140**。
-私库最近实际终端 pull 为 **2026-12-02 21:59:11 UTC / 86c465a451de40690ef03edf45f72bc9fcc0757d**；QUEUE本会话2026-12-02进行中。
+私库最近实际终端 pull 为 **2026-12-02 21:58:50 UTC / b01072aad552ede6efff5551f39a2740aecfe322**；QUEUE本会话2026-12-02进行中。
 ARM native46976613988/job143805777243：21:54:16公pull，21:54:17 NFF立即21:54:18重pull/check，21:54:20真pushde03e17d87b463f6ed243883e2e7b9e4aaf972c1。两公README/私根均未变，QUEUE本会话；下一actual≤22:54:18 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull立查，变只读diff立从新规。
 
-19:23旧rebase失败、20:23/21:40排队延期与恢复记录保留。无可挂终端，公开Actions作真partial clone/pull --rebase/push，NFF立即循环；仅两pull字段可自动合并，不force。根8允许的小文本API发表不是actual pull。21:36 ruling8894fdd、21:41 global-LC3ae8797、21:44 exact-deck479de3b已main；ports在3次API/3次PR2竞争后用逐文件乐观提交fbf9e8e→5f9a0f1成功，21:53核maina52ff1f、stage双父394640d保历史，PR2冗余已关。原native46968707737/job143776908755现in_progress。
+19:23旧rebase失败、20:23/21:40排队延期与恢复记录保留。无可挂终端，公开Actions作真partial clone/pull --rebase/push，NFF立即循环；仅两pull字段可自动合并，不force。根8允许的小文本API发表不是actual pull。21:36 ruling8894fdd、21:41 global-LC3ae8797、21:44 exact-deck479de3b已main；ports在3次API/3次PR2竞争后用逐文件乐观提交fbf9e8e→5f9a0f1成功，21:53核maina52ff1f、stage双父394640d保历史，PR2冗余已关。旧native46968707737于21:58:52公pull返回1（已检查双README），重放已发表7664a0d时log冲突；不算成功。21:58:50私pull成功b01072aa。新native仅在阶段最终树=共同祖先树时转到已fetch主线再真pull，保留远端阶段历史，避免净空历史重放。
 
 [本页21:57前完整状态](notes/2026-12-02-state-before-the-actual-framing-and-finite-cap-equation.md)保存此前全部发表/同步记录；[本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
 
@@ -18,9 +18,9 @@ ARM native46976613988/job143805777243：21:54:16公pull，21:54:17 NFF立即21:5
 
 ## R938：真实初态过门，有限兼容仍开
 
-6af29575/46928487508真完整四jet：CAPD比<.000645、4/6/8非共振，初reach≥.235/D<2.181073；不是有限族。9886f3双首模/混合二阶的新g仍欠H10等高阶。
-fadd44/46933999476的2436逆函数材料已算，summary04dc0889、NPZca7ff9a0/art15639030976，不重扫。原2336 I3+1536.66279、条件macro.30330615；两个数值cubic零的macro仅.11845/.17828，后一厚度采样失败。
+严格四jet6af29575与新双首模仍只是有限阶，后者H10等仍开。fadd44/46933999476的2436逆材料(summary04dc0889/NPZca7ff9a0)及旧cubic/macro限制见前完整状态，绝不重扫。
 **3d6/46964156527三严格初态**：[全法管证明](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)。原2336(h47/400)、缩2336/缩2326(h1/200)各自D_*B_*=9.999、真reach>.1D；summary5e74be0b/art15653947187，外518807282ns。条件终腰幅门过，未证明能以闭族达到。均零signed控，不能借给改后材料。
+[全帽有限Green／极矩界](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)3c859已root/exact核：保W真实第三二形，未除l的Gauss二次式＋全部k≥1 Codazzi Green/两实k2全幅矩；奇腰为零不删奇bulk，连续弱平坦重构C²。零signed2326在目标reach下真内极盘二矩合量<.014；全k有界补逆、有限解/极正则仍未得。旧指定终腰新排除正复核，不冒正向可达。
 **6be/46964155454真实partial**：[首案[1010,1864]七接受步+三冻结网](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)，fine I3−4.45561e−5/I5+.01106218、macro.119615未过。summary597072a1/NPZb0fc4a65，外7892909575ns。最后两独立场因numpy.bool_保存失败，complete0、后两案未开；54df/e312/f0b67恢复仅补未保存末读并首次后两案，**run46970630436/job143783942974 queued**。不重七步/三网。真complete行后才配9d14局域伴随。
 
 f596逆肩定理精确保整个外部/真实初D/reach/首trace，但需非平直首肩；真实3SL2权核上I3/I5 rank2和定量共同零另验。b141/9d14纯局域伴随已main：必要一趟15态dense对账后五伴随，非零残差不能冒根。已测广10控的SL2 rank3与核中双迹浮满秩只诊断。

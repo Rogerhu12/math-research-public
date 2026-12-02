@@ -277,3 +277,5 @@
 - [R938 完整直口状态的精确传输及真实非负边角校正](results/R938-an-exact-straight-port-transfer-and-a-physical-corner-corrector.md)：4d1b/270c已根核，唯一近源物理校正接口，未运行且不产生新I5搜索结论。
 
 - [真Frenet带的边界连接数为2，中心圈在任何含它的定向环面上本质](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)：46964155928实际全图与整同伦证明，解除真双rim拓扑前提，未替代共g或全时几何。
+
+- [R938 全帽有限Green、所有奇偶模与真实极盘的全幅共振公差](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)：3c859已根/exact核，零signed2326的指定内极盘合矩<.014；完整有限解和全k逆界仍开。
