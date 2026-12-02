@@ -54,3 +54,5 @@ cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整�
 [两份官档的第五/有限极缝对照](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)已根核sameg、samea及原始数：真关系2aΦ对应物理Robin，R5=−73595323473.21118在a=.0005预测Φ−Φ0=−.00229985385854，17阶实际−.00230032762551，差相对.000206。是浮点材料障碍证据，非严格排除。新full三形入口据此只核新算子/缺口，改变chart不会自动消第五。
 
 2026-12-02 18:28:08 UTC：旧46933736779科学0的重复publisher仍无runner，其会话级concurrency阻住另一暂存分支。将native同步的concurrency限定到实际staged branch；同branch继续串行，跨branch各自真pull --rebase及NFF立重试，避免旧冗余队列锁住每小时pull。此为同步恢复，不改科学/README校验/QUEUE校验/授权/无force；下一真实收据再更新pull记录，当前仍17:37。
+
+8d6541最终full三形源已root/exact交叉审通过，首次three-form-finite-cap核签fixed17官档及frozen_common；先独立DOP真首场与Cartesian变分，再分段Chebyshev全l/m/n+Gauss，不除l。只检0至.0015小幅、同幅三档、全角两缝/真实XYZ与第五a⁴项，不把变chart当消掉旧g障碍；先存所有实际态供新材料复用。
