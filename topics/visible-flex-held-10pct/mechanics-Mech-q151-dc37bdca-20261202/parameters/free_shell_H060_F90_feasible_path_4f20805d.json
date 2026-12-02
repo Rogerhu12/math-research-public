@@ -1,7 +1,7 @@
 {
   "schema": "q151-h060-F90-feasible-read-only-4f20805d-v1",
   "status": "Prepared only. No original-state minimization, new continuation, runtime test or feasible-path verdict is asserted.",
-  "reader_source": "c97111e047a9df1313c94ad3a851f96bb4e25311",
+  "reader_source": "48d309497b6fb1f2cfe0b834d61aa72e8a0e79b3",
   "source": {
     "run": "46931697963",
     "case": "free-all-H150-h060-K17",
@@ -28,7 +28,8 @@
     "Use original geometry F90 jets for the first vertex; record six independent-grid differences to the saved phase snapshot.",
     "Compute E, dE/dt, maximum sampled rise from the original F90, local trough-to-later-peak drawup and a time-continuous upper bound for each finite quadrature. Check 8 and 16 subintervals on every segment and both spatial levels.",
     "Save each sampled material node's minimum squared raw Jacobian along every segment as binary diagnostic arrays in the Actions artifact; compact numerical receipts reference each file hash.",
-    "Require adjacent finite quadrature energies, directional derivatives, regularity, temporal refinements and source F90 reference to pass the declared 2 percent tests. Check strict sampled radial projection; continuous spatial self-intersection is not certified."
+    "Require adjacent finite quadrature energies, directional derivatives, regularity, temporal refinements and source F90 reference to pass the declared 2 percent tests. Check strict sampled radial projection; continuous spatial self-intersection is not certified.",
+    "Keep the raw reference ceiling as the main comparison. A numerical zero-rise interpretation additionally requires the time-continuous bound to stay below each quadrature's own F90 start within its floating-point allowance, so a small downward reference bias cannot hide an actual rise."
   ],
   "optional_source_span_levels": "--levels 48,256,4;96,512,6 (positive weights from all original shoulder and cap radial spans; nr is ignored on source-span levels). Run only after the compact pilot is assessed.",
   "jobs": [
