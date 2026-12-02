@@ -23,6 +23,8 @@ import r938_finite_annular_boundary_map_with_a_smooth_nonlinear_Hopf_disk as arc
 PI=np.pi
 ACTUAL='ca400d9a96923b8241063427eeddc7e2538413533d6607fde4aab27ccb9056e3'
 STATE='35aae8c13737c41d05497f862566a46afa0fe5fa99ec4b69d3c9d2320b513a3f'
+GLOBAL_FIFTH_INPUT='0c8d31402089d39816ee2c2e789b2c9fbdfd89f926758b2884c1504009d76f31'
+MEASURED_R5=-73595323473.21118
 
 
 def scalar(q):return float(np.asarray(q).reshape(-1)[0])
@@ -434,7 +436,9 @@ def main():
     dest=Path(args.state_dir);dest.mkdir(exist_ok=True,parents=True)
     out=dict(source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
              input_summary=ACTUAL,same_material=g,geometry=prior['frozen_geometry'],reference=ref.audit,
-             material_updates=0,previous_macro_fits=0,levels=[])
+             material_updates=0,previous_macro_fits=0,levels=[],
+             scope='independent finite operator and measured fifth-obstruction diagnostic on the frozen input',
+             measured_fifth_input=GLOBAL_FIFTH_INPUT,measured_order_five_Robin=MEASURED_R5)
     def save():
         out['elapsed_ns']=time.perf_counter_ns()-t0;archived.flat.save(args.output,out)
     save()
@@ -461,11 +465,12 @@ def main():
                         old_first_field_error_by_original_interval=by)
         old[float(a)]=(m,z.copy());reads.append(item)
     out['restored']=dict(state=STATE,cases=reads);save()
-    amps=(0.,.0005,.00075,.001,.00125,.0015,.002,.003,.004,.006,.009,.012,.018,.025,.04,.065,.1,.18,.28,.4)
+    if prior['actual_global_input']!=GLOBAL_FIFTH_INPUT:raise ValueError('different fifth normalization receipt')
+    amps=(0.,.000125,.00025,.000375,.0005,.00075,.001,.00125,.0015)
     previous={}
     for K,deg,parts,S in ((4,6,2,5),(6,7,3,6),(8,8,4,7)):
         level=dict(K=K,degree=deg,parts_per_original=parts,disk_terms=S,states=[]);out['levels'].append(level)
-        complete={};last=None;save()
+        complete={};last=None;zero_flux=None;save()
         for a in amps:
             model=Model(ref,K,deg,parts,S,a);inits=[]
             if a==0:inits=[('independent physical linear source',model.exact_zero())]
@@ -484,6 +489,12 @@ def main():
             ranked=sorted([(float(max(abs(model.residual(v)))),nm,v) for nm,v in inits],key=lambda v:v[0])
             seederr,seed,z=ranked[0];z,rep=model.solve_full(z)
             rep.update(amplitude=a,seed=seed,seed_error=seederr,all_seed_errors=[[nm,el] for el,nm,_ in ranked])
+            phi=rep['omitted_frequency_two_flux']
+            if a==0:zero_flux=phi
+            f5=MEASURED_R5*a**4/2
+            rep['fifth_comparison']=dict(raw=phi,same_level_zero=zero_flux,subtracted=phi-zero_flux,
+                expected_quartic_term=f5,difference=phi-zero_flux-f5,
+                relative_to_quartic=(phi-zero_flux-f5)/f5 if f5 else None)
             level['states'].append(rep);complete[a]=(model,z)
             fn=dest/('actual_three_shapes_K'+str(K)+'.npz')
             np.savez_compressed(fn,solutions=np.stack([v[1] for v in complete.values()]),
