@@ -122,3 +122,9 @@
 - **2026-12-02 / 两项严格初态实际证书已通过**：[完整finite皮proof后的具体有理reach/直径/拓扑](results/exact-regular-complex-verification-for-the-finite-half-shrink-skin.md)与[真实双负首模/二jet/初tube具体参数](results/R938-validated-Pruefer-comparison-for-the-two-turn-cap-and-its-quadratic-jet.md)均已直接入证明。[官方实际记录](notes/2026-12-02-actual-directed-initial-certificates.md)明确不同材料和有限/全族边界。
 - **2026-12-02 / 真连续闭Frenet的验证定理已证明**：[共享Hermite曲率、复圆Taylor、Krawczyk闭合、全O3与整窄带嵌入](results/validated-Frenet-quarter-closure-and-O3-ribbon-witness.md)，新spec的实际运行继续，原浮样本不作精闭合。
 - **2026-12-02 / Gauss全标量的真实主符号已证明**：[有限构型的固定材料椭圆/双曲分区和抛物圈Jordan](results/R935-the-fixed-material-principal-symbol-of-the-crossing-sheet-Gauss-scalar.md)，无K除法、保平行约束；未承诺全局逆或宏非零解。
+
+
+- **2026-12-02 / 真连续Frenet实际严格通过**：[闭合Krawczyk、完整O3和整带嵌入的具体实返推论](results/validated-Frenet-quarter-closure-and-O3-ribbon-witness.md)。旧840–843辅助权在连续标签严格违例，不能转移finite证；[实际三路回执](notes/2026-12-02-actual-true-frenet-and-field-restoration.md)保全部费用及后态。
+- **2026-12-02 / 连续几何验证定理已证明**：[整带D与全部辅助cap有向界](results/directed-continuous-ribbon-support-diameter-and-all-auxiliary-jets.md)，以及[全原始点对jet的局部法管加四维胞穷尽](results/whole-continuous-ribbon-rolling-jets-by-a-local-normal-extension.md)。新实际作业复用同一真根，不以有限采样替代结论；全连续reach和闭面共同g仍待。
+- **2026-12-02 / 全阶均值兼容与四到五阶jet已证明**：[真实闭腰单值性消常模式、全球盘第四形和第五Wronskian障碍](results/R938-the-mean-polar-mode-at-every-order-and-the-fourth-to-fifth-waist-jet.md)。是明确非共振与cubic零假设下的形式jet，不宣称旧浮根严格或有限存在。
+- **2026-12-02 / 闭球II的时间表示限制已证明**：[完整null叶、解析空间系数有限时间多项式刚性及严格星形单谐波刚性](results/R935-complete-null-geodesics-and-the-time-dependence-of-the-closed-sphere-second-form.md)。smooth开零集及一般时间族不被排除；实际ring星形未认证。
