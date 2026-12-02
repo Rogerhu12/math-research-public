@@ -4,7 +4,7 @@
   "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
   "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-  "executor_status": "Local /bin/sh pwd probe at 2026-12-02 22:16 UTC returned no usable execution environment. Cloud jobs and authorized bounded UTF-8 GitHub publication continue; API read is not an actual local pull.",
+  "executor_status": "Local /bin/sh pwd probe after 2026-12-02 22:12:57 UTC returned no usable execution environment. Cloud jobs and authorized bounded UTF-8 GitHub publication continue; API read is not an actual local pull.",
   "private_clone": "blob:none retry using tree:0; read only, no edits",
   "accepted_new_results": [],
   "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
@@ -633,7 +633,12 @@
         "all_nine_axes_match_original": true,
         "host_axes_already_match_original": true,
         "note": "This worker already generated the original axes; original parameter witness still applied and verified. The separately observed 0fc/f9cf cross-worker difference is not attributed to this host."
-      }
+      },
+      "native_receipt_sha256": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24",
+      "grid_receipt_sha256": "f5f27784ed6957ca392f244d11527f2597b00431aad70bb50c63b8b1cb12acc1",
+      "request_sha256": "36d484e7fddf03f24744646f40376c5455cd75efb855d5c07e61d2543e4854ac",
+      "readback_note": "notes/FREE_SPLINE_C813950B.md",
+      "readback_note_commit": "364a56d44679d2e3d406e5540dd170ea617874f3"
     }
   },
   "original_path_postprocessing": {
@@ -752,6 +757,6 @@
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-02T22:19:00Z",
+  "updated_utc": "2026-12-02T22:15:21Z",
   "parent_manifest": "SOURCE_MANIFEST.json"
 }
