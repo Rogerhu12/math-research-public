@@ -1,14 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Two fixed-field diagnostics driven by actual failed gates: isolate meridional versus angular integration changes with the original trial map, gauge and material ring, and independently verify h/h^3 constitutive weights on the same archived midsurfaces. No equilibrium is solved.",
-  "source_parameters": [
-    "parameters/free_fixed_thickness_4f20805d.json"
-  ],
+  "purpose": "Continue only missing portions of two original L2 fixed-gap cycles from their verified archived checkpoints, and independently read the completed K21 fold field. This request does not change the original producer model or accept provisional results.",
+  "original_contact_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "original_contact_parent_manifest": "parameters/contact_resume_parents_4f20805d.json",
+  "contact_resume_adapter_commit": "d8b8e19184211003a8082413bf1436c8fdc5e513",
+  "original_fold_source": "fa0a95e4e175de96e00964c071820d20b799863f",
   "jobs": [
     {
-      "name": "audit-free-H060-K17-quadrature-axes",
-      "script": "amplitude_quadrature_axes_4f20805d.py",
+      "name": "resume-contact-h060-fixed-free-L2",
+      "script": "contact_resume_4f20805d.py",
       "args": [
+        "--case",
+        "contact-h060-fixed-free-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -18,15 +21,36 @@
       ]
     },
     {
-      "name": "fixed-thickness-H150-K17-a30-a90-half",
-      "script": "free_fixed_thickness_4f20805d.py",
+      "name": "resume-contact-h060-fixed-sync-L2",
+      "script": "contact_resume_4f20805d.py",
       "args": [
+        "--case",
+        "contact-h060-fixed-sync-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}"
+      ]
+    },
+    {
+      "name": "audit-frozen-fold-a90-K21",
+      "script": "amplitude_fold_archive_readback_4f20805d.py",
+      "args": [
+        "--source",
+        "46931697963",
+        "fold-a90-K21",
+        "15653395019",
+        "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--audit-grids",
+        "96,256;192,512",
+        "--out",
+        "{out}/fold_K21_frozen.json"
       ]
     }
   ]
