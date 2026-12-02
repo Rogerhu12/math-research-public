@@ -23,6 +23,14 @@ def main():
     label=a.label or a.case+'-'+a.level+'-'+a.mode
     if not re.fullmatch(r'[A-Za-z0-9_.-]+',label):
         raise ValueError('unsafe receipt label')
+    if a.stage=='progress' and run=='46933018738' and label=='fold-H150-a30-P-F24-L12x16':
+        try:
+            from amplitude_oneoff_selfcheck_c813950b import maybe_run
+            maybe_run(a.out,a.states,label)
+        except Exception as err:
+            # Optional software verification must never interrupt frozen mechanics.
+            print(json.dumps(dict(event='software_check_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
