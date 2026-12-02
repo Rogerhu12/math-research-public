@@ -138,3 +138,7 @@ fc7a7674c7f1021b8501e85984fcb3f5b0bc5d2f
 - 公开pull 13:00:54 UTC：`5e90ace3fe2e6ff164d9255310aea6ff631b7f1d`；两README差异空。
 
 13:03 UTC执行器/终端明确unavailable，保留本地写入，继续推导并按根规矩8/17回退小文本接口。公开API核至cae73054d2cbab7d21641cad2010e8f03ea6893c，两README blob与最后真实pull一致；私API核至6e45fade01f49d56552f1b4c569efe6906cd0ff5，根README不变且QUEUE本人进行中仍在。API检查不冒称git pull；环境恢复先核本地R9025 commit状态再真实pull。正准备公开Actions复算已发表源。
+
+13:17 UTC公开API核读ab6c8ee980f8acca80778dc4d4c0d3d663909e24，两README blob不变；不记真实pull。cloud_replay.py/本仓库workflow启动原链全部哈希核，再同g保八网继续。实际run待回执。
+
+本次API重试核读0d9ea0f9e38859f1b5b3ee53b7ffda80fe9e4ff7；两README不变，未冒称本地pull。
