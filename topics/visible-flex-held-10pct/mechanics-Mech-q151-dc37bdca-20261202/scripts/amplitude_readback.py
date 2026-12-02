@@ -175,7 +175,7 @@ def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance, 
     return values
 
 
-def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,controls=None,tolerance=2e-5):
+def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,controls=None,tolerance=2e-5,return_gradients=False):
     start=time.time();geo=Q151Geometry.from_cache(Path(cache))
     u=np.arange(n_angle)*2*np.pi/n_angle
     records=[dict(U_J=0.,Um_J=0.,Ub_J=0.,min_area_ratio=float('inf')) for _ in states]
@@ -242,4 +242,4 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,control
     if checkpoint:
         Path(checkpoint).write_text(json.dumps(dict(status='complete',states=len(states),
             native_gauss_order=order,n_angle=n_angle,elapsed_s=time.time()-start))+'\n')
-    return records
+    return (records,gradients) if return_gradients else records
