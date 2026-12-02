@@ -67,7 +67,8 @@ def main():
         file = code / (name + '.py')
         if not file.exists():
             file = published / file.name
-        subprocess.run([sys.executable, file, *map(str, arguments)], check=True, env=env)
+        runner = ['-m', 'held10_portable_main'] if env.get('HELD10_CANONICAL_MATH') == '1' else []
+        subprocess.run([sys.executable, *runner, file, *map(str, arguments)], check=True, env=env)
 
     def binary(name):
         return work / (name + '.npz')

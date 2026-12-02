@@ -61,7 +61,8 @@ def restore(work,keep,interior):
     check(temp,KEEP_TAR)
     names=["annulus/field-001.npz","annulus/geometry-001.json","annulus/history.json","columns/receipt.json",
            "columns/all-node-tangents.npz","shoulder/regular-port-48.json","shoulder/dirichlet-001/state.npz",
-           "shoulder/dirichlet-001/physical.npz","shoulder/dirichlet-001/summary.json","shoulder-bound/shoulder-dn.npz"]
+           "shoulder/dirichlet-001/physical.npz","shoulder/dirichlet-001/summary.json","shoulder-bound/shoulder-dn.npz",
+           "shoulder-bound/shoulder-dn.json"]
     with tarfile.open(temp) as archive:
         members={str(PurePosixPath(m.name)):m for m in archive if str(PurePosixPath(m.name)) in names}
         for name in names:
@@ -82,7 +83,8 @@ def restore(work,keep,interior):
 
 
 def command(script,*options):
-    subprocess.run([sys.executable,"-u",str(script),*map(str,options)],check=True)
+    runner=["-m","held10_portable_main"] if os.environ.get("HELD10_CANONICAL_MATH")=="1" else []
+    subprocess.run([sys.executable,"-u",*runner,str(script),*map(str,options)],check=True)
 
 
 def prepare_trial(a):
