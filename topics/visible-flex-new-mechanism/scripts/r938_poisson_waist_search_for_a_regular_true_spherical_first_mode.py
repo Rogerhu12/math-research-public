@@ -210,11 +210,16 @@ def main():
     out=dict(source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
              small_domain='positive beta-angle turn, optional high-slope cone, angle saddle, original fixed real pole',
              initial_D_lower=2.,curvature_limit=B,source_pc=pc,inner_transfer=inner.tolist(),groups=[],refined=[])
-    angles=np.linspace(.11,.546,21)
+    requested_angles=np.linspace(.11,.546,21); rejected=0
     memory=[]; brackets=[]; near=[]
     for h in (.125,.16,.20,.25,.31):
         for shelf in (0.,.035,.07,.11,.15):
             for deg in (3.,4.,5.,6.,7.,8.):
+                angles=requested_angles[make_lengths(pc,requested_angles,h,shelf,deg)>0]
+                rejected+=len(requested_angles)-len(angles)
+                if not len(angles):
+                    out['groups'].append(dict(h=h,shelf=shelf,degree=deg,physical_angles=0))
+                    continue
                 A,F,st,_=outer_matrices(pc,angles,h,shelf,deg,64)
                 yy=inner@np.stack((A,F)); defect=yy[1]+2*yy[0]
                 norm=np.hypot(yy[0],yy[1]/2); relative=defect/np.maximum(norm,1e-14)
@@ -236,7 +241,7 @@ def main():
                               st['reference_radius_upper_sampled'][j],st['weak_sufficient_margin'][j])))
                                for j,(ang,d,r) in enumerate(zip(angles,defect,relative))])
     archive=dest/'all_source_mode_scan.npz'; np.savez_compressed(archive,rows=np.array(memory),inner=inner)
-    out.update(sample_count=len(memory),bracket_count=len(brackets),
+    out.update(sample_count=len(memory),nonpositive_tail_rejected=rejected,parameter_choices=len(memory)+rejected,bracket_count=len(brackets),
                independent_bend_count=len(out['groups']),closest_thick_samples=sorted(near)[:8],
                state_file=dict(name=archive.name,sha256=hashlib.sha256(archive.read_bytes()).hexdigest()))
     save(args.output,out)
