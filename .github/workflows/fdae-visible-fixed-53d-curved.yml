@@ -9,22 +9,20 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/domain.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/rim_march.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/matching.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/conservative_match.py
-      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/joined.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/material_bounds.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/curvature_witness.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-entire-four-chart-belt
+  group: fdae-visible-macroscopic-curvature
   cancel-in-progress: false
 
 jobs:
   physical:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 125
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -66,7 +64,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py rim_march.py matching.py conservative_match.py joined.py; do
+          for file in domain.py march.py bvp.py material_bounds.py curvature_witness.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -154,7 +152,7 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: 3-harmonic material domain with all five interfaces and both flat pieces
+      - name: Regenerate warm strong-material states at fixed e72 or recovered 53d identity
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -163,15 +161,19 @@ jobs:
           status=0
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
-            if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            rim="$SCI_WORK/boundary1-$target-rim"
-            out="$SCI_WORK/boundary1-$target-joined"
-            echo "target=$target boundary1=six-sewn-legs"
-            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 42 --angular 360 --held 563 --offset .3317 --flat .1 --curved .05 --flat-steps 320 --curved-steps 600 --tilts .025 || { status=1; continue; }
-            python -u "$SCI_WORK/consumers/joined.py" "$input" "$rim" "$out" --target "$target" --modes 3 --nodes 41 --maxnodes 601 --metric 640 --join .95 --flat .1 --hol 72 --angular 360 --radial 152 --edge-cells 48 --held 563 --offset .3317 --floor .000001 --mu 0 .025 .05 .1 .2 .35 .5 .7 .85 1 || status=1
+            if test ! -f "$input"; then echo "target=$target seed=skipped-no-literal-reference"; continue; fi
+            out="$SCI_WORK/seed-$target"
+            echo "target=$target seed=old-load"
+            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 13 --nodes 129 --maxnodes 1681 --metric 2560 --hol 252 --angular 1512 --radial 464 --held 2243 --offset .6271 --tol 3e-6 --save-states --rms --price .17 -.17 --amplitudes .02 .06 .10 .12 .135 .15 .16 .17 -.02 -.06 -.10 -.12 -.135 -.15 -.16 -.17 || status=1
+            for case in 7 15; do
+              if test -f "$out/case-$case-chart-0.npz"; then
+                python -u "$SCI_WORK/consumers/curvature_witness.py" "$out/case-$case-chart-5.npz" "$out/case-$case-chart-0.npz" --out "$out/curvature-$case.json" || status=1
+              fi
+            done
+            rm -f "$out"/case-*-chart-*.npz
           done
           exit "$status"
-      - name: 5-harmonic material domain with all five interfaces and both flat pieces
+      - name: Vary the second harmonic on the real strong-material fields and reprice every accepted endpoint
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -180,12 +182,28 @@ jobs:
           status=0
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
-            if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            rim="$SCI_WORK/boundary2-$target-rim"
-            out="$SCI_WORK/boundary2-$target-joined"
-            echo "target=$target boundary2=six-sewn-legs"
-            python -u "$SCI_WORK/consumers/rim_march.py" "$input" "$rim" --target "$target" --degree 66 --angular 576 --held 887 --offset .6513 --flat .1 --curved .05 --flat-steps 320 --curved-steps 600 --tilts .025 || { status=1; continue; }
-            python -u "$SCI_WORK/consumers/joined.py" "$input" "$rim" "$out" --target "$target" --modes 5 --nodes 61 --maxnodes 601 --metric 640 --join .95 --flat .1 --hol 72 --angular 576 --radial 228 --edge-cells 72 --held 887 --offset .6513 --floor .000001 --mu 0 .025 .05 .1 .2 .35 .5 .7 .85 1 || status=1
+            if test ! -f "$input"; then echo "target=$target test=skipped-no-literal-reference"; continue; fi
+            seed="$SCI_WORK/seed-$target"
+            for k in cosplus cosminus sinplus sinminus; do
+              case "$k" in
+                cosplus) cos=.012; sin=0;;
+                cosminus) cos=-.012; sin=0;;
+                sinplus) cos=0; sin=.012;;
+                sinminus) cos=0; sin=-.012;;
+              esac
+              out="$SCI_WORK/$target-$k"
+              echo "target=$target test=$k"
+              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$out" --target "$target" --modes 13 --nodes 113 --maxnodes 873 --metric 2560 --hol 160 --angular 1512 --radial 464 --held 2243 --offset .5107 --tol 2e-6 --center-order 4 --rms --warm-dir "$seed" --cos6 "$cos" --sin6 "$sin" --price .17 -.17 --amplitudes .17 -.17 || status=1
+              for case in 0 1; do
+                if test -f "$out/case-$case-chart-0.npz"; then
+                  python -u "$SCI_WORK/consumers/curvature_witness.py" "$out/case-$case-chart-5.npz" "$out/case-$case-chart-0.npz" --out "$out/curvature-$case.json" || status=1
+                fi
+              done
+              if test -f "$out/case-0-chart-0.npz" && test -f "$out/case-1-chart-0.npz"; then
+                python -u "$SCI_WORK/consumers/material_bounds.py" "$out/case-0-chart-5.npz" "$out/case-0-chart-0.npz" "$out/case-1-chart-5.npz" "$out/case-1-chart-0.npz" --cut 64 --out "$out/material.json" || status=1
+              fi
+              rm -f "$out"/case-*-chart-*.npz
+            done
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
