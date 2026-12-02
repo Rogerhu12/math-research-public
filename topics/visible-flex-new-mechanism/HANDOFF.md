@@ -51,6 +51,8 @@ dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparatin
 
 87ca86e新曲率矩完整定理已根审（术语改total Gaussian curvature）：真测地rim给logΛ的Neumann反射，物理K矩精确给非零logΛ模；全热核尾由reach、真实Λ上界B、A/C显式控制，面积定零模。B是独立有向输入，有限矩/PL角缺陷不冒全g；尚无新科学运行。
 
+e336fa42面积矩/site正伴随完整稿已根/exact双审：真实cut两场自由点/周期lift/phase与capacity/物理2UE/site链式均保；共享XYZ合力而两rim势场仍独立。PL密度另带双图非共形e±(d0+dt)，不冒光滑Λ。暂无新大扫描/科研入口。
+
 ## 分工与继续
 
 cap接最终signed/三口/全三形；exact交叉审signed、接实际affine及共同Γ；constructive接local→entropy→真肩/全reach→共同g；root读新官返、核稿/合并/同步/推送。每一真实新结论立记收费/输入/限制并推；旧R520/H118/H116/H101/Cubic/R940等按open和归档持续，全部完成前无收尾。

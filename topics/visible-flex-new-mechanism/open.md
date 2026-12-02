@@ -136,3 +136,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 19:46:20 UTC 全频率共同度量证的独立输入
 
 [曲率矩/热核定理](results/the-geodesic-rims-recover-the-full-moving-metric-from-curvature-moments.md)已全文核。未来真graft若要用它证whole logΛ差，需实际全Λ上界（真H梯度下界）、完整有向K矩及其积分误差、A/C区间、相位和显式全高模热尾；不能从未来metric match反借B，也不能用PL角缺陷代真正K。曲率上界/面积只给尾，没有有限矩就无小误差。修后闭图还需实际DA与目标密度模ω，保持指定真带材标宽。
+
+
+2026-12-02 19:50:04 UTC：[e336fa42面积矩/site伴随](results/the-moving-area-coefficients-and-site-adjoint-on-the-physical-cut.md)已双审。实际实现须同一真实cut/节点/物理mark、复协向量共轭相位、固定连续circle lift、共享XYZ力合并而rim势场自由度不合并，并做真正重求状态的两侧差分和两级dot检。有限矩匹配仍需控制PL非共形张量/全高模/几何误差或换真光滑曲率矩证；无需为了读JT重跑22bump。

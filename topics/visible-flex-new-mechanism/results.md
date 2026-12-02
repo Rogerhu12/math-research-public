@@ -237,3 +237,8 @@
 ## 2026-12-02 19:46:20 UTC：从曲率矩控制全部移动度量
 
 [完整证明](results/the-geodesic-rims-recover-the-full-moving-metric-from-curvature-moments.md)利用真核心测地边界，把C²共形浸入的弱Gauss方程作Neumann反射到平torus。每个非零logΛ系数恰由完整物理Gaussian曲率矩给出，含正确capacity、频率与相位归一化；热半群正缩性和显式8m模式壳尾给全未测频率的sup上界，物理面积及capacity固定常数模。真Λ上界B是独立有向前提，reach不能替代。两个capacity不同时分别做热核并保留高度Gram因子；配双rim闭缝条件才进入共同g。这是完整可验证充分框架，非已求得闭族或已测全g。
+
+
+## 2026-12-02 19:50:04 UTC：移动面积矩到真实站点形控的正伴随
+
+[完整推导](results/the-moving-area-coefficients-and-site-adjoint-on-the-physical-cut.md)从已保存的物理annulus/cut关系写出H Dirichlet和p有周期lift的全自由角场方程，保留CA/L²尺度、旋转相位及两rim点条件。两个椭圆伴随精确给物理点梯度，再由熵envelope与真正隐函数根传播到全部站点；真保护带上的影响逐站精确抵消。论文同时给出有限三角形quadrature误差及两张PL图非共形剪切的双边Gram因子，区分有限图与连续光滑度量。纯推导，无未测共同g或新大计算。
