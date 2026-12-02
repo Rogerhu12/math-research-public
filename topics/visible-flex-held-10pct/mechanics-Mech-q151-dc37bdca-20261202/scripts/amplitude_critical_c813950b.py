@@ -497,6 +497,8 @@ class Corrector:
         cfg=self.cfg
         dc,dh=self.c1-self.c0,self.h1-self.h0
         def coords(z):
+            if getattr(self.args,"pinned_restart",False) and np.array_equal(z,z0):
+                return self.initial_ch
             return self.c0+dc*z[0],self.h0+dh*z[1]
         def scaled(z):
             _,r=self.section(*coords(z))
@@ -516,7 +518,12 @@ class Corrector:
                 columns.append((scaled(zp)-scaled(zm))/(zp[i]-zm[i]))
             return np.stack(columns,axis=1)
         init=getattr(self,"initial_ch",(None,None))
-        z0=[.5,.5] if None in init else np.clip([(init[0]-self.c0)/dc,(init[1]-self.h0)/dh],.01,.99)
+        z0=[.5,.5] if None in init else np.asarray([(init[0]-self.c0)/dc,(init[1]-self.h0)/dh])
+        if getattr(self.args,"pinned_restart",False):
+            if None in init or min(*z0,*(1.-z0))<=1e-8:
+                raise BranchFailure("the archived restart section must be interior to its positive search window")
+        else:
+            z0=np.clip(z0,.01,.99)
         fit=least_squares(scaled,z0,bounds=([0.,0.],[1.,1.]),jac=jac,
                           max_nfev=cfg["max_corrector_evaluations"],ftol=1e-11,xtol=1e-10,gtol=1e-10)
         c,h=coords(fit.x)
