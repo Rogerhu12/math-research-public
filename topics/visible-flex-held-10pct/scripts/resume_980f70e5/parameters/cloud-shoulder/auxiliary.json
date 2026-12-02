@@ -1,0 +1,50 @@
+{
+  "scope": "Continuous Fourier/Hermite metric against a fixed auxiliary radial quintic.\n\nThis first algebraic certificate explicitly separates the auxiliary radius\nfrom the original analytic two-turn metric. A physical-profile transfer\nbound must be supplied separately before claiming the original target g.\n",
+  "physical_metric_transfer_paid": false,
+  "auxiliary_full_metric_upper": 5.181132096619061e-09,
+  "exact_upper": [
+    "1522517047862315987605145113379307150026642829672241138570918360838120884154540750089695742719814327606095565990916997956988507772812929416643372487428799595796262299391354037678218101217043990045591",
+    "293857986916765173391615452993400714901617596121483028445976001959182417427225334656953085024566920692705781725700956263535601734312504295506266354382129500601237736635120041652376525098429636817568399360000"
+  ],
+  "center": {
+    "quarter_boxes": 512,
+    "validated_inverse_brackets": 512,
+    "complex_strip_width": "45/1000",
+    "inverse_circle_radius": "1/5",
+    "inverse_rouche_margin_lower": 0.014940433636409674,
+    "complex_function_upper": 8.636910644996934,
+    "real_interpolation_norm_upper": 9.509175672278136,
+    "fourier_aliasing_upper": 7.632224927058642e-18,
+    "full_circle_norms": [
+      [
+        3.901183067416977e-14,
+        7.48018014621468e-14,
+        1.723334268409916e-10
+      ],
+      [
+        1.7105209380273957e-12,
+        3.2621800477608457e-12,
+        8.25795404136224e-09
+      ]
+    ]
+  },
+  "center_differential_upper": 8.131878319801706e-12,
+  "raw_upper": 5.164868340456134e-09,
+  "threshold": 8e-07,
+  "auxiliary_below_threshold": true,
+  "failed_leaves": 0,
+  "leaves": 780,
+  "worst": {
+    "span": 0,
+    "radial": [
+      0.0,
+      0.0025449667857423927
+    ],
+    "raw": 5.164868340456134e-09,
+    "center": 8.131878039430422e-12
+  },
+  "first_failures": [],
+  "exact_inverse_chart_degree": 96,
+  "weighted_spans": [],
+  "seconds": 1297.5197146529995
+}

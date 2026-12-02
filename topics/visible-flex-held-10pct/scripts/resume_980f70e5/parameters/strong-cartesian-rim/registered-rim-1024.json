@@ -1,0 +1,56 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "physical_height_jets": "cf09002cff29ad151bb902d305077c464485da18be9d69a42915cb992b0d0509",
+  "cap": "de58f69571f7980c8c900b374c439457152a200ee29389c00d5f008ef3e31cfb",
+  "registered": "902cecabfb014a73c53003d0381851c06bf2b210a3b24c69a388af9d3e32c88c",
+  "shoulder": "f154c3304d3311314ea320446e51ce9969bcec99f59abdfc79243f925a01c446",
+  "tensor": "112e276af632280ebe885c3b3375450f33bb0ce54984f3a6d8383477ab3c03c2",
+  "source": "5024dd9c6e734db65652b6de3b3bd202a75b7c60bbb53b8cfd2f8ea970bc90f3",
+  "quadrant_boxes": 1024,
+  "cartan_rim_errors": {
+    "chi": 2.7197900180485716e-06,
+    "V": 1.2969411503627909e-09,
+    "V_theta": 5.243850985693007e-05
+  },
+  "actual_minus_shoulder_phase_derivative_upper": 6.32030841984932e-05,
+  "maximum_aligned_phase_angle": 9.927917250110172e-05,
+  "full_cartesian_sup_upper": {
+    "r": 0.0007764994985184394,
+    "theta": 3.216029897686247e-05,
+    "rr": 0.0013148980353526098,
+    "rtheta": 0.0012719403168316445,
+    "thetatheta": 9.424096249515707e-05,
+    "X": 5.051727950148125e-05
+  },
+  "full_unit_normal_sup_upper": 0.0007712320451750113,
+  "vertical_difference_sup_lower_upper": {
+    "r": [
+      0.0007600126875512901,
+      0.0007600178427120579
+    ],
+    "theta": [
+      5.85117607647358e-23,
+      1.7362494259155758e-18
+    ],
+    "rr": [
+      0.0013060125217713304,
+      0.0013110896657371066
+    ],
+    "rtheta": [
+      0.001251516850137203,
+      0.0012552936191726788
+    ],
+    "thetatheta": [
+      1.2415597188450734e-21,
+      3.503788870581855e-18
+    ],
+    "X": [
+      2.200992387793825e-23,
+      8.692539292706324e-19
+    ]
+  },
+  "convention": "Use the actual finite shoulder in increasing material radius; embed the cap with height -f, center both horizontal half-turn axes, align one horizontal radial direction, and translate the rim mean vertically.",
+  "scope": "A finite full-circle upper bound and physical vertical lower bounds for these two actual Cartesian traces. Positive gaps remain."
+}
