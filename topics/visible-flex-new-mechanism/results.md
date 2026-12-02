@@ -137,3 +137,10 @@
 - **2026-12-02 / 完整连续皮面拓扑转移已证明**：[4D提升生成族、全定义函数平方根稳定性、双向法纤维与同伦逆](results/four-dimensional-generator-topology-transfer-for-the-full-continuous-skin.md)。新实际距离检验不重旧tet，拓扑须成功全连续gradient前提。
 - **2026-12-02 / 改相位的真全O3材料证书已证明**：[同一真实相位的两行列式支、有理4×4 Schur检验、全点误差及内缩余量](results/all-orthogonal-rephased-registration-from-the-validated-ribbon-cloud.md)。实际新witness由同真云计算，未假定浮优化成功。
 - **2026-12-02 / 真富集与连续dual实返**：[宏帽仍失败、原结点3ULP原因查清及409842未决盒](notes/2026-12-02-actual-enriched-cap-failure-and-dual-frontier.md)，所有原态/费用保留；接新输入及局部frontier。
+
+
+## 2026-12-02 新真实材料严格余量及完整全域工具
+
+[实际返回、状态及费用](notes/2026-12-02-actual-strict-material-topology-and-ring-recovery.md)：真带扣完整O3及平移的材比下界.3000252241147526，[严格实际推论](results/all-orthogonal-rephased-registration-from-the-validated-ribbon-cloud.md)完整刊；[全4D拓扑转移仍有条件](results/four-dimensional-generator-topology-transfer-for-the-full-continuous-skin.md)，连续dual未决2161392。真实恢复ring坐标后固定载荷残差仍平台，不满足闭族标准。
+
+完整新证明：[等温及两极六个Hopf条件](results/R935-isothermal-coordinates-and-both-polar-Hopf-conditions-on-the-frozen-affine-ring.md)、[全曲率到真实全球Gram的双极规范](results/R935-two-polar-rotation-gauges-and-a-whole-sphere-Gram-bound-from-the-curvature-defect.md)、[第二可逆测地圈倍接](results/closing-a-killing-torus-at-a-second-reversible-geodesic.md)。各条件明确，未替代具体闭载体、全时reach与独立整像幅。
