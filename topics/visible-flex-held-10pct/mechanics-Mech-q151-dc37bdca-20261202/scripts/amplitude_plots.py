@@ -94,7 +94,7 @@ def save(fig,path):
     return path
 
 
-def energy_figures(rows,out):
+def energy_figures(rows,out,frame_label):
     paths = []
     candidates = (r for r in rows if r["branch"]=="fixed" and r["selected_for_plot"]=="True")
     cases = finest(candidates,("size","h_mm","alpha_deg"))
@@ -102,7 +102,7 @@ def energy_figures(rows,out):
         thickness = sorted({k[1] for k in cases if k[0]==size})
         fig,axes = plt.subplots(len(thickness),len(ANGLES),figsize=(15.6,2.4*len(thickness)+1.65),
                                 squeeze=False,sharex=True,sharey="row")
-        header(fig,f"{size}  ·  Elastic energy along the amplitude sweep",
+        header(fig,f"{size}  ·  Energy along the amplitude sweep  ·  {frame_label}",
                "Each panel holds orientation fixed. Lines join the lowest sampled solutions stable at fixed amplitude and orientation, where available.",
                [handle(COLORS[k],v) for k,v in ENERGY.items()]+states())
         for i,h in enumerate(thickness):
@@ -127,13 +127,13 @@ def energy_figures(rows,out):
     return paths
 
 
-def cycle_figures(rows,out):
+def cycle_figures(rows,out,frame_label):
     paths = []
     cases = finest((r for r in rows if r["branch"] in ("forward","reverse")),("size","h_mm","branch"))
     for size in sorted({k[0] for k in cases}):
         thickness = sorted({k[1] for k in cases if k[0]==size})
         fig,axes = plt.subplots(len(thickness),3,figsize=(12.3,2.25*len(thickness)+1.65),squeeze=False,sharex=True)
-        header(fig,f"{size}  ·  Orientation-controlled loading and return",
+        header(fig,f"{size}  ·  Orientation loading and return  ·  {frame_label}",
                "Each point records a free-amplitude solve at the imposed orientation. Opposite markers distinguish the two traversals.",
                [handle(COLORS["forward"],"Forward"),handle(COLORS["reverse"],"Return",marker="x")]+states())
         metrics = (("C_mm","Lobe amplitude (mm)"),("U_J","Elastic energy (J)"),("torque_Nmm","Driving torque (N mm)"))
@@ -156,7 +156,7 @@ def cycle_figures(rows,out):
     return paths
 
 
-def barrier_figure(rows,out):
+def barrier_figure(rows,out,frame_label):
     """Ordered H150 comparison using the same sampled-climb definition as the table."""
     ref_path = Path(__file__).resolve().parents[1]/"results/engineering_summary.json"
     ref = json.loads(ref_path.read_text())["fine"]["models"]["q151"]["bending_max_J"]
@@ -175,7 +175,7 @@ def barrier_figure(rows,out):
     if max((len(v) for v in by_angle.values()),default=0)<2:
         return [],None
     fig,axes = plt.subplots(2,5,figsize=(15.3,6.6),squeeze=False,sharex=True,sharey="row")
-    header(fig,"H150  ·  Sampled energy climb versus wall thickness",
+    header(fig,f"H150  ·  Sampled energy climb versus wall thickness  ·  {frame_label}",
            "Reference is the prescribed-family bending barrier at the same thickness. The sampled climb starts at the relaxed full-lobe endpoint.",
            states())
     for j,a in enumerate(ANGLES):
@@ -206,14 +206,19 @@ def main():
     p.add_argument("--out",type=Path,required=True)
     args = p.parse_args()
     data = records(args.records)
+    frames = {r.get("frame") for r in data}
+    if len(frames)!=1 or not all(frames):
+        raise ValueError("Plot a single explicitly recorded frame from the current collector")
+    frame = frames.pop()
+    frame_label = {"area_eckart":"full-area frame", "polar_caps":"polar-cap frame"}.get(frame,frame)
     args.out.mkdir(parents=True,exist_ok=True)
     with plt.rc_context(STYLE):
-        paths = energy_figures(data,args.out)+cycle_figures(data,args.out)
-        extra,reference_sha = barrier_figure(data,args.out)
+        paths = energy_figures(data,args.out,frame_label)+cycle_figures(data,args.out,frame_label)
+        extra,reference_sha = barrier_figure(data,args.out,frame_label)
         paths.extend(extra)
     if not paths:
         raise ValueError("No recorded free-shell solutions to plot")
-    receipt = dict(source_sha256=digest(__file__),records_sha256=digest(args.records),
+    receipt = dict(source_sha256=digest(__file__),records_sha256=digest(args.records),frame=frame,
                    matplotlib_version=matplotlib.__version__,barrier_reference_sha256=reference_sha,files={p.name:digest(p) for p in paths},
                    scope="Solid segments require both endpoints to pass every spatial observable and stability check. Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence.")
     (args.out/"amplitude_plots.json").write_text(json.dumps(receipt,indent=2)+"\n")
