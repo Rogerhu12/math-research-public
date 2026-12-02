@@ -59,8 +59,13 @@ class PathSolver:
         x = x0+D@ans.x
         C,S = offset+rows@x
         active = target is None and C<=1.e-7
-        test = D[:,1:] if active else D
         energy,g = s.energy_gradient(x)
+        # A zero-amplitude boundary with zero radial reaction has a half-space
+        # critical cone. The quadratic form is even, so its sign must be
+        # tested on the whole S=0 tangent, including the amplitude direction.
+        boundary_force = float(g@D[:,0]/norm) if active else None
+        strict_boundary = active and boundary_force > 1.e-7
+        test = D[:,1:] if strict_boundary else D
         def infgrad(force):
             grad = D.T@force
             if active:
@@ -69,6 +74,7 @@ class PathSolver:
         residual = infgrad(g)
         need_tangent = spectrum or residual>self.options.stationarity
         eigmin, eigmax, negative, eigenvector = None,None,None,None
+        radial_stiffness = None
         polished = 0
         if need_tangent:
             # Newton correction and inertia are both calculated on the full
@@ -97,6 +103,13 @@ class PathSolver:
                         break
                 else:
                     break
+        if target is not None and need_tangent and eigmin > 1.e-7:
+            # Differentiate the fixed-section minimum with respect to C. Its
+            # second derivative is the Schur complement of the section Hessian.
+            radial = W @ np.linalg.pinv(A)[:,0]
+            hr = action(radial)
+            coupling = vec.T @ (test.T @ hr)
+            radial_stiffness = float(radial@hr-np.sum(coupling**2/val))
         # A symmetric initial shape can remain on a fully stationary saddle.
         # Test both signs of an unstable mode and relax off the symmetry set.
         if negative and depth<2:
@@ -125,7 +138,9 @@ class PathSolver:
                    target_mm=float(target) if target is not None else None,
                    C_over_C0=float(C/s.natural_C),amplitude_reaction_N=slope,
                    angular_reaction_Nmm=float(tau),torque_Nm=float(tau/1000),
-                   boundary_active=bool(active),projected_gradient=residual,
+                   boundary_active=bool(active),boundary_radial_force_N=boundary_force,
+                   strict_complementarity=bool(strict_boundary) if active else None,
+                   radial_stiffness_N_per_mm=radial_stiffness,projected_gradient=residual,
                    constraint_residual_mm=float(max(abs(S),abs(C-target) if target is not None else max(0,-C))),
                    frame_residual=float(np.max(np.abs(s.gauge@x))),
                    hessian_min=eigmin,hessian_max=eigmax,negative_modes=negative,
