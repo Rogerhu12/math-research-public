@@ -416,13 +416,13 @@
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-      "executor_status": "Local execution environment unavailable again since about 2026-12-02T18:40Z. Existing cloud mechanics continue. Only bounded UTF-8 source/receipts are preserved through the repository API; API reads are not recorded as actual git pulls.",
+      "executor_status": "Local executor recovered about 18:58 UTC, then became unavailable again about 19:18 UTC. Public/private actual pulls and two CLI pushes completed in the recovered interval. Existing cloud mechanics continue; bounded text API preservation is used only during the outage.",
       "private_clone": "blob:none retry using tree:0; read only, no edits",
       "accepted_new_results": [],
       "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
-      "private_latest_actual_pull": "c510bc7155febdfd26444dd60b40debb0fa311fa",
-      "public_latest_actual_pull": "91f4482557f16f5231f36a99f37d5a2c35250880",
-      "root_readme_checked_utc": "2026-12-02T18:55:00Z",
+      "private_latest_actual_pull": "199e5cb57b0efd930e2d160f17522f927e17b40e",
+      "public_latest_actual_pull": "d77ca93a80529a21db8cb850d4a5e5e1d9deb883",
+      "root_readme_checked_utc": "2026-12-02T19:40:00Z",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -441,14 +441,21 @@
         "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
         "parameters": "parameters/amplitude_batch_c813950b.json",
         "physical_jobs": 72,
-        "status": "Four physical jobs observed in progress at 18:55 UTC; remaining jobs retain their original frozen source. Native gradient, true tangent, integration and spatial gates are tracked separately."
+        "status": "Five physical jobs observed in progress by 19:40 UTC; other jobs remain queued under their frozen source. All 26 H150/.6/30 L24 corrected states pass the gradient tolerance in the interim correction history; final saved-field inertia/peak and spatial gates remain pending. L12 retains 12 states needing residual continuation."
       },
       "radial_folds": {
         "run_id": 46933018738,
         "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
         "parameters": "parameters/amplitude_fold_launch_c813950b.json",
         "physical_jobs": 8,
-        "status": "All eight physical jobs in progress. Native stationary fixed-C sections exist at seed candidates; no converged fold accepted."
+        "status": "All eight physical jobs remain in progress. No finite positive-thickness fold has passed the full gates. A small residual caused only by h approaching zero is not accepted as a finite fold.",
+        "incremental_array_preservation": {
+          "activation_commit": "a98378eaa560dcd1a0a4c208e9ffdafbc96fe215",
+          "script": "scripts/amplitude_fold_log_checkpoint_c813950b.py",
+          "helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+          "status": "All eight original jobs verified incremental saved-field backups in their own job logs. Arrays are not committed; download/decode only through a local CLI.",
+          "scope": "No change to any frozen numerical process."
+        }
       },
       "method_audits": {
         "polar_frame_run": 46930026060,
@@ -464,7 +471,36 @@
         "parameters": "parameters/amplitude_recovery_a30_c813950b.json",
         "compact_source_commit": "6137217ba6607fa91a25406581e4f40afe3fd86a",
         "native_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
-        "status": "In progress; reconstruct 26 unaccepted compact candidates, then preserve and verify native states."
+        "status": "First native zero-amplitude state and G4/G6 audit completed; remaining saved states continue. First state has finite-space stationarity and positive fixed-q critical tangent, but no spatial convergence acceptance.",
+        "first_native": {
+          "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-first-native/first_native.json",
+          "receipt_sha256": "f45c3828621e1a494199c69b900b91010a219b87ec0439fb12e062bf8c843065",
+          "state_sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
+          "artifact_id": 15641571684,
+          "artifact_zip_sha256": "94bc5977bba5550239c5770aeafa557579119b04c93492a4f1bbcd1200e78c2a",
+          "artifact_download_and_member_hash_check": "completed locally during the recovered executor interval",
+          "U_J": 0.047045313122165186,
+          "Um_J": 0.00014104948256641356,
+          "Ub_J": 0.04690426363959876,
+          "native_projected_dual": 0.000009205822730641834,
+          "critical_inertia": {
+            "positive": 566,
+            "negative": 0,
+            "near_zero": 0
+          },
+          "spatially_converged": false,
+          "radial_force_at_30_N": -4.640000980051793,
+          "uncontrolled_stationary": false
+        },
+        "first_native_integration": {
+          "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-G4G6/first_G4_G6.json",
+          "same_state_sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
+          "total_energy_relative_difference": 1.6027108429563865e-10,
+          "membrane_energy_relative_difference": 2.7291029261690793e-9,
+          "bending_energy_relative_difference": 1.5254548213759593e-10,
+          "radial_force_relative_difference": 1.7972937350047105e-10,
+          "scope": "Same-field positive integration refinement passes; this is not spatial or independent peak-search convergence."
+        }
       },
       "thickness_scaling_reference": {
         "script": "scripts/amplitude_scaling_c813950b.py",
@@ -483,7 +519,65 @@
           "fold_log_checkpoint",
           "native_cycle"
         ],
-        "status": "awaiting actual small check receipt; no physical acceptance implied"
+        "status": "Both actual cloud checks passed with exit code zero at the bounded existing host; source acc8 is eligible for native-cycle launches.",
+        "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json"
+      },
+      "private_latest_actual_pull_utc": "2026-12-02T19:00:39Z",
+      "public_latest_actual_pull_utc": "2026-12-02T19:00:18Z",
+      "public_subsequent_actual_pull_checks": [
+        {
+          "utc": "2026-12-02T19:04:40Z",
+          "root_readme_changed": false,
+          "subsequent_successful_push": "b5ab982d9558f1fef90572a835f8dc1360963cc0"
+        },
+        {
+          "utc": "2026-12-02T19:10:19Z",
+          "root_readme_changed": false
+        },
+        {
+          "utc": "2026-12-02T19:10:43Z",
+          "root_readme_changed": false,
+          "reason": "Immediate pull/rebase after a remote ref-lock/non-fast-forward race",
+          "subsequent_successful_push": "35d09a8d730818043f149199180749458065579e"
+        }
+      ],
+      "saved_field_readback": {
+        "source_commit": "ba75cd5651227ff8dc56f1089092c85d5b457148",
+        "host_run": 46938303361,
+        "activation_commit": "bea6b98d5a42f3ed36691a774bc6331c456155db",
+        "helper_sha256": "15da4d505143218bf60f4cd05266cb23065458b464b7eb57ab17fedfd9fb7477",
+        "base": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/",
+        "receipt_prefix": "oneoff_ba75_saved_readback_c813950b_",
+        "status": "selfcheck, five fixed-field thickness evaluations and material-label proper registration all completed with exit zero; independent wrapper hashes match the status receipt.",
+        "Um_over_h_J_per_mm": 0.0002350824709440243,
+        "Ub_over_h3_J_per_mm3": 0.21714936870184617,
+        "F30_registered_RMS_mm": 3.67884664534,
+        "B_registered_RMS_mm": 0.0068881159401,
+        "scope": "One actual saved native field; no new equilibrium. Five h values are constitutive re-evaluations, not five relaxed branches."
+      },
+      "native_serial_cycles": {
+        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "protocol": "Each accepted predecessor is native stationary and stable for the orientation ray, with exact saved-state parent hashes and a shared 180-degree turning state.",
+        "runs": [
+          {
+            "run_id": 46948623547,
+            "level": "P-F24-L12x16",
+            "launch_commit": "b5ab982d9558f1fef90572a835f8dc1360963cc0",
+            "case": "H150-h060",
+            "step_deg": 7.5,
+            "status_at_1942_utc": "in_progress; frozen sources and trajectory software checks passed"
+          },
+          {
+            "run_id": 46949320372,
+            "level": "P-F24-L24x32",
+            "launch_commit": "35d09a8d730818043f149199180749458065579e",
+            "case": "H150-h060",
+            "step_deg": 7.5,
+            "status_at_1942_utc": "queued"
+          }
+        ],
+        "dated_fallback_removed_commit": "40dd47173311d947c2d3da38f8a55fced8cd8ddb",
+        "physical_acceptance": "pending"
       }
     },
     {
