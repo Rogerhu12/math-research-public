@@ -62,7 +62,7 @@ class TruePorts:
         right,rt,info=self.cone(coeff[nc:])
         # Row order is N_left including mean, followed by nonconstant N_right.
         fixed=np.r_[n,right[K+1:]]*alpha
-        fixed[0]=n[0]
+        fixed[0]=alpha*n[0]-(1-alpha)
         free=np.r_[np.zeros(K),right[:K],right[K]]*alpha
         return fixed,free,(lt,rt),dict(**info,equator_half_chord_gap=gap)
 
@@ -197,9 +197,15 @@ def offgrid(rows,y,trace_pair):
         yy=(1-t)**2*(1+2*t)*y[:,:-1]+t*(1-t)**2*h*F[:,:-1]+t*t*(3-2*t)*y[:,1:]+t*t*(t-1)*h*F[:,1:]
         yp=(6*t*(t-1)/h)*y[:,:-1]+(1-4*t+3*t*t)*F[:,:-1]-(6*t*(t-1)/h)*y[:,1:]+(3*t*t-2*t)*F[:,1:]
         m=S@yy[:K];n=modes@yy[K:];mu=(C*f)@yy[:K];nu=(-S*f)@yy[K+1:]
+        if hasattr(rows.angular,"chart"):
+            J,vel=rows.angular.chart.geometry(g[:-1]+h*t,ang)
+            mu=mu/J;nu=nu/J
+        else:
+            vel=0.
         ell=(m*m-r*pp)/n
         lu=(2*m*mu-ell*nu)/n
-        peak=np.maximum(peak,[np.max(abs(S@yp[:K]-lu+p*m/r)),np.max(abs(modes@yp[K:]-mu-r*p*ell-p*n/r))])
+        peak=np.maximum(peak,[np.max(abs(S@yp[:K]-vel*mu-lu+p*m/r)),
+                              np.max(abs(modes@yp[K:]-vel*nu-mu-r*p*ell-p*n/r))])
     ends=[]
     for col,(u,_,m,n) in zip((0,-1),trace_pair):
         pc=u[:,None]*f
@@ -216,6 +222,7 @@ def main():
     p.add_argument("--seed",type=Path)
     p.add_argument("--starting-controls",type=Path,help="Apply signed physical controls before resolving the mixed rows")
     p.add_argument("--cut",type=float,default=1.5949426040405668)
+    p.add_argument("--support-chart",type=float,help="Restore physical azimuth over this arclength from the frozen original support normal angle")
     p.add_argument("--gap-floor",type=float,help="Lower bound on the real equatorial half-chord functional during shape fitting")
     p.add_argument("--project-interior",action="store_true",help="Resolve the original pinned interior for each actual endpoint trial")
     a=p.parse_args();K=a.order
@@ -232,11 +239,19 @@ def main():
         raise ValueError("Original meridian disagreement")
     ports=TruePorts(support,raw,r[-1],K,a.sample)
     rows=OriginalRows(grid,K,profile,ports);nc=len(ports.left_modes)
+    if a.support_chart is not None:
+        from fixed_support_angular_chart import SupportChart,SupportAngularRows
+        if not 0<a.support_chart<end:raise ValueError("The cone endpoint must retain its physical azimuth")
+        chart=SupportChart(support,a.support_chart)
+        chart.bind_ports(ports)
+        rows.angular=SupportAngularRows(K,max(8*K+16,96),profile,chart)
     tags=[f"c{ports.m[i]}" for i in ports.left_modes]+[f"z{j}" for j in ports.rf]
     coeff=np.zeros(len(tags));y=np.zeros((2*K+1,len(grid)));y[K]=-r*np.sqrt(1-p*p)
     inputs=dict(support=sha(a.support),raw=sha(a.raw),fixed=sha(a.fixed),physical=sha(a.physical))
     if a.seed:
         rec=json.loads(a.seed.with_suffix(".json").read_bytes())
+        if rec.get("support_chart")!=a.support_chart:
+            raise ValueError("Use the same fixed angular chart when interpolating a prior field")
         if any(rec["inputs"][k]!=v for k,v in inputs.items()) or rec["arrays"]!=sha(a.seed):
             raise ValueError("Seed does not bind this original problem")
         with np.load(a.seed) as z:
@@ -278,7 +293,7 @@ def main():
     tmp.replace(arr)
     report=dict(inputs=inputs,source=sha(Path(__file__)),mixed_source=sha(Path(__file__).with_name("mixed_codazzi_shoulder.py")),
                 seed=sha(a.seed) if a.seed else None,starting_controls=sha(a.starting_controls) if a.starting_controls else None,arrays=sha(arr),order=K,radial=a.radial,sample=a.sample,
-                gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
+                support_chart=a.support_chart,gap_floor=a.gap_floor,project_interior=a.project_interior,controls=dict(zip(tags,[float(x).hex() for x in coeff])),history=hist,stages=stages,
                 scope="Finite Fourier and radial collocation of the full original Gauss--Codazzi shoulder. New signed edges need their own cap, Cartesian seam and shape proof.")
     a.out.write_text(json.dumps(report,indent=2,allow_nan=False)+"\n")
     if not stages:
