@@ -1,13 +1,13 @@
 {
-  "run_id": "46938303361",
-  "source_commit": "ebf6a7ad69d49e404cdea196db470dff6f229060",
+  "run_id": "46964175775",
+  "source_commit": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
   "label": "H150-h060-P-F24-L12x16-S32-a30-native-recovery-first",
   "stage": "finish",
-  "at_utc": "2026-12-02T18:58:43.501403+00:00",
+  "at_utc": "2026-12-02T22:10:23.003805+00:00",
   "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "first_native.json": "f45c3828621e1a494199c69b900b91010a219b87ec0439fb12e062bf8c843065",
+    "first_native.json": "19b48c02e5ac77b9f38d72cf38fe0ad4c1e62ae63335e545b709077ca83e53ec",
     "states/H150-h060_P-F24-L12x16-S32_a30_from_A_f0.00000000.npy": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4"
   },
   "copied_small_files": [
