@@ -31,8 +31,38 @@ RECEIPT = "46859930427 / 143386214733 / summary SHA256 f2ceefdaa3532f4bf77902e88
 TAU = 2*np.pi
 
 
+def periodic(x):
+    # A tiny negative roundoff can have a remainder exactly equal to TAU.
+    # The periodic KD tree requires a genuinely half-open box on every call.
+    y = np.remainder(x, TAU)
+    return np.where(y >= TAU, 0., y)
+
+
 def wrap(x):
-    return (x+np.pi) % TAU-np.pi
+    return periodic(x+np.pi)-np.pi
+
+
+class Checkpoint:
+    def __init__(self, path):
+        self.path = path
+        self.start = time.perf_counter_ns()
+        parent = os.path.dirname(os.path.abspath(path))
+        os.makedirs(parent, exist_ok=True)
+        self.file = open(path, 'w', encoding='utf-8')
+        self.index = 0
+
+    def save(self, kind, value):
+        record = dict(index=self.index, kind=kind, elapsed_ns=time.perf_counter_ns()-self.start,
+                      value=base.convert(value))
+        line = json.dumps(record, allow_nan=False, sort_keys=True, separators=(',', ':'))
+        self.file.write(line+'\n')
+        self.file.flush()
+        os.fsync(self.file.fileno())
+        print('HODGE_CHECKPOINT '+line, flush=True)
+        self.index += 1
+
+    def close(self):
+        self.file.close()
 
 
 def coeffs(a):
@@ -114,7 +144,7 @@ class Harmonic:
         self.cf = [coeffs(y) for y in (self.xpot, self.pot, self.dx1, self.dx2, self.dy1, self.dy2)]
         t0, v0 = np.meshgrid(base.grid(n), base.grid(n), indexing='ij')
         self.original = np.stack((t0.ravel(), v0.ravel()))
-        flat = (self.original+np.stack((self.xpot.ravel(), self.pot.ravel()))) % TAU
+        flat = periodic(self.original+np.stack((self.xpot.ravel(), self.pot.ravel())))
         self.tree = cKDTree(flat.T, boxsize=TAU)
 
     def grad(self, x):
@@ -125,11 +155,11 @@ class Harmonic:
         return np.fft.ifft2(1j*self.k1*np.fft.fft2(a)+1j*self.k2*np.fft.fft2(b)).real
 
     def forward(self, p):
-        return (p+np.stack((at(self.cf[0], p), at(self.cf[1], p)))) % TAU
+        return periodic(p+np.stack((at(self.cf[0], p), at(self.cf[1], p))))
 
     def inverse(self, target):
         shape = target.shape[1:]
-        target = target.reshape(2, -1) % TAU
+        target = periodic(target.reshape(2, -1))
         _, idx = self.tree.query(target.T)
         q = self.original[:, idx].copy()
         for _ in range(14):
@@ -145,7 +175,7 @@ class Harmonic:
             dq = np.stack(((d*err[0]-b*err[1])/den, (a*err[1]-c*err[0])/den))
             # Trust the nearest physical lookup when a coarse inverse is poorly resolved.
             scale = np.maximum(1., np.max(np.abs(dq), axis=0)/(4*TAU/self.n))
-            q = (q-dq/scale) % TAU
+            q = periodic(q-dq/scale)
         norm = float(np.max(np.abs(wrap(self.forward(q)-target))))
         return q.reshape((2, *shape)), norm
 
@@ -302,11 +332,12 @@ def directions(x, stage, count, rng):
     return np.array(cleaned)
 
 
-def optimize(orb,r,x,opt):
+def optimize(orb,r,x,opt,checkpoint):
     history=[]
     rng=np.random.default_rng(opt.seed)
     start_check, coarse_mesh=monitor(orb,x,r,opt,False)
     start_fine, fine_mesh=monitor(orb,x,r,opt,True)
+    checkpoint.save('initial_geometry', dict(radius=r, coarse=start_check, fine=start_fine))
     if start_check['mesh_contacts'] or start_fine['mesh_contacts']:
         return r,x,[dict(status='initial_contact',coarse=start_check,fine=start_fine)]
     def guard_ok(rec,floor):
@@ -317,10 +348,12 @@ def optimize(orb,r,x,opt):
         base_reach=start_fine['sampled_reach']
         required=base_reach*(1+opt.reach_gain)
         check0=short_hodge(orb,x,r,opt.verify_grid,opt.verify_flat,opt)
+        checkpoint.save('shape_stage_start', dict(stage=stage, radius=r, coefficients=x,
+                        old_verified_reach=base_reach, hard_reach_floor=required, harmonic=check0))
         n,m=opt.search_grid,opt.search_flat
         v0=opt.halfwidth/r
         ex=v0*np.array([.75,1.,1.4,1.75,2.,2.5])
-        vs=np.unique(np.round(np.mod(np.r_[base.grid(n),ex,-ex,np.pi+ex,np.pi-ex],TAU),12))
+        vs=np.unique(periodic(np.round(periodic(np.r_[base.grid(n),ex,-ex,np.pi+ex,np.pi-ex]),12)))
         def trial(v):
             rr=r+.025*v[0]
             xx=x+.03*v[1:]
@@ -374,12 +407,15 @@ def optimize(orb,r,x,opt):
                   and hv['leaf_log_lambda_spread']<check0['leaf_log_lambda_spread']-opt.metric_gain)
             tested.append(dict(key=key,radius=rr,coarse=coarse,fine=high,
                                verification=hv,admitted=good))
+            checkpoint.save('shape_candidate_harmonic', dict(stage=stage, data=tested[-1]))
             if good:
                 admitted=(rr,xx,coarse,cm,high,fm,hv)
                 break
         history.append(dict(stage=stage,old_verified_reach=base_reach,hard_reach_floor=required,
                  old_harmonic=check0,tested=tested,estimated_candidates=len(candidates),
                  accepted=admitted is not None))
+        rr, xx = (r,x) if admitted is None else admitted[:2]
+        checkpoint.save('shape_stage_complete', dict(record=history[-1], radius=rr, coefficients=xx))
         if admitted is None:
             break
         r,x,start_check,coarse_mesh,start_fine,fine_mesh,_=admitted
@@ -408,6 +444,7 @@ def main():
     ap.add_argument('--inverse-tolerance',type=float,default=.002)
     ap.add_argument('--halfwidth',type=float,default=.015)
     ap.add_argument('--seed',type=int,default=22611)
+    ap.add_argument('--checkpoint-file',default=os.environ.get('HODGE_CHECKPOINT_FILE','hodge_checkpoints.jsonl'))
     opts=ap.parse_args()
     ns=list(opts.grids)+[opts.verify_grid,opts.search_grid]
     if (any(n<15 or n%2==0 for n in ns) or
@@ -416,21 +453,44 @@ def main():
         or opts.shape_stages<0 or min(opts.material_leaves,opts.material_phases)<2):
         ap.error("Use odd PDE grids, periodic phase grids divisible by four, and the archived .015 collar")
     start=time.perf_counter_ns()
-    orb=base.Orbit(base.BASE,-1,4096)
-    ctrl=[analytic_control(n,opts.flat_nodes,opts) for n in opts.grids]
-    if max(t['beta_component_error'] for t in ctrl)>.001:
-        raise ArithmeticError("Analytic benchmark harmonic one-form mismatch")
-    archived=[short_hodge(orb,COEFFICIENTS,RADIUS,n,opts.flat_nodes,opts,True) for n in opts.grids]
-    r,x,stages=optimize(orb,RADIUS,COEFFICIENTS.copy(),opts)
-    after=[short_hodge(orb,x,r,n,opts.flat_nodes,opts,True) for n in opts.grids] if (
-        r!=RADIUS or not np.array_equal(x,COEFFICIENTS)) else archived
-    final_geometry,_=monitor(orb,x,r,opts,True)
-    result=dict(options=vars(opts),archived_receipt=RECEIPT,control=ctrl,
-                baseline_radius=RADIUS,baseline=archived,shape_history=stages,
-                final_radius=r,final_coefficients=x,final=after,final_geometry=final_geometry,
-                science_ns=time.perf_counter_ns()-start,
-                status="Finite physical torus Hodge diagnostics; no certificate of an exact Killing field, reach, or shape flex.")
-    print(json.dumps(base.convert(result),allow_nan=False,sort_keys=True))
+    checkpoint=Checkpoint(opts.checkpoint_file)
+    try:
+        # Include the edge case that caused the preceding public run to fail.
+        edge=periodic(np.array([0., -np.nextafter(0.,1.), TAU, -TAU, np.nextafter(TAU,0.)]))
+        if np.any(edge<0.) or np.any(edge>=TAU):
+            raise ArithmeticError('Half-open periodic normalization failed')
+        checkpoint.save('periodic_regression', dict(wrapped=edge, reference=RECEIPT))
+        orb=base.Orbit(base.BASE,-1,4096)
+        ctrl=[]
+        for n in opts.grids:
+            row=analytic_control(n,opts.flat_nodes,opts)
+            checkpoint.save('control',row)
+            ctrl.append(row)
+        if max(t['beta_component_error'] for t in ctrl)>.001:
+            raise ArithmeticError("Analytic benchmark harmonic one-form mismatch")
+        archived=[]
+        for n in opts.grids:
+            row=short_hodge(orb,COEFFICIENTS,RADIUS,n,opts.flat_nodes,opts,True)
+            checkpoint.save('baseline',row)
+            archived.append(row)
+        r,x,stages=optimize(orb,RADIUS,COEFFICIENTS.copy(),opts,checkpoint)
+        changed=(r!=RADIUS or not np.array_equal(x,COEFFICIENTS))
+        after=[]
+        for i,n in enumerate(opts.grids):
+            row=(short_hodge(orb,x,r,n,opts.flat_nodes,opts,True) if changed else archived[i])
+            checkpoint.save('final_grid',dict(shape_changed=changed,grid=row))
+            after.append(row)
+        final_geometry,_=monitor(orb,x,r,opts,True)
+        checkpoint.save('final_geometry',dict(radius=r,coefficients=x,geometry=final_geometry))
+        result=dict(options=vars(opts),archived_receipt=RECEIPT,control=ctrl,
+                    baseline_radius=RADIUS,baseline=archived,shape_history=stages,
+                    final_radius=r,final_coefficients=x,final=after,final_geometry=final_geometry,
+                    science_ns=time.perf_counter_ns()-start,
+                    status="Finite physical torus Hodge diagnostics; no certificate of an exact Killing field, reach, or shape flex.")
+        print(json.dumps(base.convert(result),allow_nan=False,sort_keys=True),flush=True)
+    finally:
+        checkpoint.close()
+        print('HODGE_EXECUTION_NS',time.perf_counter_ns()-start,flush=True)
 
 
 if __name__=='__main__':
