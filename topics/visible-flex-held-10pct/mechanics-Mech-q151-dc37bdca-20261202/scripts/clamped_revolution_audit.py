@@ -15,7 +15,7 @@ def _quadrature(breaks, audit, order):
     return q, weights
 
 
-def audit(geom, state, nt=256, order=4):
+def audit(geom, state, nt=256, order=4, face_callback=None):
     with np.load(state) as saved:
         x = saved['x']
         K = int(saved['globalK']) if 'globalK' in saved else saved['coeff'].shape[1]
@@ -92,6 +92,8 @@ def audit(geom, state, nt=256, order=4):
                     s1 = E*(l+NU*r)/(1-NU**2)
                     s2 = E*(r+NU*l)/(1-NU**2)
                     vm = np.sqrt(np.maximum(0.,s1*s1+s2*s2-s1*s2))
+                    if face_callback is not None:
+                        face_callback(chart, side, face, q, u, l, r, vm)
                     if edges is not None and chart=='shoulder':
                         for key,delta in [('freeTrace',-1e-10*D),('fixedTrace',1e-10*D)]:
                             ids=np.flatnonzero(np.abs(q-(hi+delta))<1e-13)

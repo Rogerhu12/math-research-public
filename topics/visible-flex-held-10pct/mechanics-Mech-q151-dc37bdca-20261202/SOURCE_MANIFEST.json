@@ -191,7 +191,11 @@
       "run": 46840612420,
       "source_commit": "d29c4138b627dcdf7db86bee272453c529511d94",
       "scope": "Independent D150 natural B fixed-patch equilibrium with fixed-local global refinement and fixed-global local refinement",
-      "completion_and_convergence": "Running at registration; globalAccepted and radialAccepted plus physical G4 observables must both pass the original criteria. No D150 equilibrium is inferred from the H150 starting field."
+      "completion_and_convergence": "Completed with globalAccepted=true and radialAccepted=true under the original 31-observable test. At fixed E48, K72-to-K104 maximum difference1.82916675%; at fixed K104/M16/local M12, E48-to-E96 U difference0.00351505% and maximum signed-peak/VM/trace difference0.04199336%. E96 whitened gradient9.55003812e-7 satisfies original2e-6. K136 and E192 skipped. Additional each-physical-face area peak summaries are being reconstructed read-only from the saved states; no equilibrium is rerun.",
+      "artifact_id": 15589760480,
+      "artifact_zip_sha256": "cf5466da048e5f430953702e2b83327bb44bbbf82d3ca2e0e8a66332ab9936b5",
+      "state_sha256": "e2344519b82d5f2bab3a5cec93698a88d89fa1832ed27f70a11ae515b2f07ac1",
+      "independent_archive_check": "results/d150_reference_e96_archive.json"
     },
     {
       "run": 46841947055,
@@ -207,11 +211,11 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "5928848428e6c8e36a3f4c6a794d6de60e1595c1",
+    "last_actual_pull_public_main": "d22dc3178c588a234b17bd8cd186ed6ba70d632a",
     "last_actual_pull_private_main": "4c1b51ed7bce76a44e3ab05b03580cbeed926235",
-    "last_actual_pull_context": "After the host replacement both partial checkouts completed actual pulls. Public root/topic and private root README blobs were immediately verified unchanged. Private authenticated lazy-fetch checkout and pull completed at09:13:41 UTC. No private edits or pushes.",
+    "last_actual_pull_context": "Public actual pull completed at09:30:02 UTC; private actual pull completed at09:13:41 UTC after host recovery. Each immediately verified the corresponding root README blob, plus the public topic README; all unchanged. No private edits or pushes.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-02T08:07:40.184388+00:00",
+    "last_actual_pull_verified_UTC": "2026-12-02T09:30:02.065271+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
     "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
@@ -219,7 +223,8 @@
     "continuation_private_pull": "Completed after recreating the missing scratch directory and partial clone; only process-scoped command-line authentication was used.",
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
-    "last_actual_pull_private_UTC": "2026-12-02T09:13:41.196727+00:00"
+    "last_actual_pull_private_UTC": "2026-12-02T09:13:41.196727+00:00",
+    "last_actual_pull_public_UTC": "2026-12-02T09:30:02.065271+00:00"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
@@ -278,6 +283,13 @@
       "scripts/check_controlled_face_peaks.py": "55084d5aad14d6c826788bd08bca65222b1932dc355fcfc279be914d140f0cde",
       "results/controlled_h150_e96_faces.json": "67a905943bd561205bf0d0ccbb9a0b0d59925ffa014c207e3a762df61d863831",
       "results/controlled_d150_e192_faces.json": "93d94158f6d49810c82af04eacd7a27463712556843fcef1e39fd42042aedb29"
+    }
+  },
+  "fixed_B_face_readback_checkpoint": {
+    "scope": "Optional default-disabled array callback in the original G4 postprocessor; separate read-only reconstruction of each physical-face area maximum from actual archived equilibria. Numerical optimization and original default postprocessing are unchanged. Six-state replay is in progress.",
+    "filesSHA256": {
+      "scripts/clamped_revolution_audit.py": "d541da8556f2fd82ef69dadd2a6917153d9d938dc4bd5665cf0d13c5695b81e8",
+      "scripts/fixed_b_face_readback.py": "477ac578bd433253f1ea179b61047653c2349ab5fa1dd387504fa81b68aecbef"
     }
   }
 }
