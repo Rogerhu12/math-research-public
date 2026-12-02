@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**c3-directed-contact：** b878真实有理点|κ|>2.732168919与自身初弦积>10.006807873严格排10%reach，Gram下界410.6458ppm。新16650径角时控制3a5348保16网及152真离网点，实际联合峰410.785836→409.743790ppm；仅修这些接触，不冒称全管。 [详证](notes/2026-12-02-2f975-fixed-directed-reach-failure-and-actual-contact-repair.md)
+
 **c3-five-time：** 同g真实五时间列5610控制、保留14网，两步439.474920→370.755068→363.433453ppm；8f19自己的两整圈、全时嵌入/材料/δE有效。随后有向真曲率×自身初弦>10.0115排其整场10%reach，此排除不撤销局部圈证。 [详证](notes/2026-12-02-2f975-fixed-five-time-fibers-and-two-whole-circles.md)
 
 **c3-two-phases：** 同一完整g89388放开双角相、2244真实变量；12保留网440.271280→439.474920ppm。11f919自身两条曲壁v=1/40完整周角和全时间II严格负定，各精确质量1；未证全Gram或新管。 [详证](notes/2026-12-02-2f975-fixed-c3-quadratures-and-two-whole-time-circles.md)
