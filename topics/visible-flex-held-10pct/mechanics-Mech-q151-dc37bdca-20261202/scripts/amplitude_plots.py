@@ -53,10 +53,10 @@ def finest(rows, keys):
     return result
 
 
-def trace(ax, rows, xkey, ykey, color, marker="o"):
+def trace(ax, rows, xkey, ykey, color, marker="o", status_key="spatial_check"):
     x = [r[xkey] for r in rows]
     y = [r[ykey] for r in rows]
-    passed = [r["spatial_check"]=="observables_pass" for r in rows]
+    passed = [r.get(status_key)=="observables_pass" for r in rows]
     for i in range(1,len(rows)):
         ax.plot(x[i-1:i+1], y[i-1:i+1], color=color, linewidth=1.35,
                 linestyle="-" if passed[i-1] and passed[i] else (0,(3,2)))
@@ -72,8 +72,8 @@ def handle(color,label,marker="o",ls="-",filled=True):
                   markerfacecolor=color if filled else "white",markeredgewidth=.8,label=label)
 
 
-def states():
-    return [handle("#50616a","Adjacent checks pass"),
+def states(label="Adjacent checks pass"):
+    return [handle("#50616a",label),
             handle("#50616a","Unresolved / single level",ls="--",filled=False)]
 
 
@@ -135,7 +135,7 @@ def cycle_figures(rows,out,frame_label):
         fig,axes = plt.subplots(len(thickness),3,figsize=(12.3,2.25*len(thickness)+1.65),squeeze=False,sharex=True)
         header(fig,f"{size}  ·  Orientation loading and return  ·  {frame_label}",
                "Each point records a free-amplitude solve at the imposed orientation. Opposite markers distinguish the two traversals.",
-               [handle(COLORS["forward"],"Forward"),handle(COLORS["reverse"],"Return",marker="x")]+states())
+               [handle(COLORS["forward"],"Forward"),handle(COLORS["reverse"],"Return",marker="x")]+states("C, energy, torque spatial checks pass"))
         metrics = (("C_mm","Lobe amplitude (mm)"),("U_J","Elastic energy (J)"),("torque_Nmm","Driving torque (N mm)"))
         for i,h in enumerate(thickness):
             for j,(key,title) in enumerate(metrics):
@@ -151,12 +151,12 @@ def cycle_figures(rows,out,frame_label):
                 ax.yaxis.set_major_locator(MaxNLocator(4,min_n_ticks=3))
                 for branch,m in (("forward","o"),("reverse","x")):
                     group = sorted(cases.get((size,h,branch),[]),key=lambda r:r["alpha_deg"],reverse=branch=="reverse")
-                    trace(ax,group,"alpha_deg",key,COLORS[branch],m)
+                    trace(ax,group,"alpha_deg",key,COLORS[branch],m,"cycle_primary_spatial_check")
         paths.append(save(fig,out/f"amplitude_cycle_{size}.png"))
     return paths
 
 
-def barrier_figure(rows,out,frame_label):
+def full_amplitude_reference_climb_figure(rows,out,frame_label):
     """Ordered H150 comparison using the same sampled-climb definition as the table."""
     ref_path = Path(__file__).resolve().parents[1]/"results/engineering_summary.json"
     ref = json.loads(ref_path.read_text())["fine"]["models"]["q151"]["bending_max_J"]
@@ -175,12 +175,12 @@ def barrier_figure(rows,out,frame_label):
     if max((len(v) for v in by_angle.values()),default=0)<2:
         return [],None
     fig,axes = plt.subplots(2,5,figsize=(15.3,6.6),squeeze=False,sharex=True,sharey="row")
-    header(fig,f"H150  ·  Sampled energy climb versus wall thickness  ·  {frame_label}",
-           "Reference is the prescribed-family bending barrier at the same thickness. The sampled climb starts at the relaxed full-lobe endpoint.",
+    header(fig,f"H150  ·  Sampled climb above the full-amplitude endpoint  ·  {frame_label}",
+           "The climb is the largest sampled energy minus the relaxed energy at full amplitude. The ratio uses the prescribed-family bending barrier at each thickness.",
            states())
     for j,a in enumerate(ANGLES):
         group = sorted(by_angle.get(a,[]),key=lambda r:r["h"])
-        for i,(k,title) in enumerate((("climb","Energy climb (J)"),("ratio","Climb / bending barrier"))):
+        for i,(k,title) in enumerate((("climb","Climb above full amplitude (J)"),("ratio","Endpoint climb / bending barrier"))):
             ax = axes[i,j]
             ax.yaxis.set_major_locator(MaxNLocator(4,min_n_ticks=3))
             if i==0:
@@ -197,7 +197,7 @@ def barrier_figure(rows,out,frame_label):
                 ax.text(.5,.5,"No complete curves",ha="center",transform=ax.transAxes,color="#66767b")
         for ax in axes[:,j]:
             ax.set_ylim(bottom=0)
-    return [save(fig,out/"amplitude_barrier_ratio_H150.png")],digest(ref_path)
+    return [save(fig,out/"amplitude_full_amplitude_reference_climb_H150.png")],digest(ref_path)
 
 
 def main():
@@ -214,13 +214,13 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     with plt.rc_context(STYLE):
         paths = energy_figures(data,args.out,frame_label)+cycle_figures(data,args.out,frame_label)
-        extra,reference_sha = barrier_figure(data,args.out,frame_label)
+        extra,reference_sha = full_amplitude_reference_climb_figure(data,args.out,frame_label)
         paths.extend(extra)
     if not paths:
         raise ValueError("No recorded free-shell solutions to plot")
     receipt = dict(source_sha256=digest(__file__),records_sha256=digest(args.records),frame=frame,
-                   matplotlib_version=matplotlib.__version__,barrier_reference_sha256=reference_sha,files={p.name:digest(p) for p in paths},
-                   scope="Solid segments require both endpoints to pass every spatial observable and stability check. Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence.")
+                   matplotlib_version=matplotlib.__version__,prescribed_bending_reference_sha256=reference_sha,files={p.name:digest(p) for p in paths},
+                   scope="Solid segments require both endpoints to pass the relevant spatial observables and stability checks (C, energy and torque for cycles; all listed observables for fixed paths). Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence.")
     (args.out/"amplitude_plots.json").write_text(json.dumps(receipt,indent=2)+"\n")
 
 
