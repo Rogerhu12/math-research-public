@@ -101,7 +101,7 @@ class Problem:
             res[i+n:i+2*n,i+n:i+2*n] = -project((F.D@b)/hs+2*fs*L/hs)*sp/f
         return res
 
-    def center(self,ys,nodes,sector):
+    def center(self,ys,nodes,sector,with_radius=False):
         n = self.n
         f,fs,_,_,h0 = self.central
         length = 2*np.pi/(3 if sector else 1)
@@ -123,19 +123,27 @@ class Problem:
             P,C = P+f*du*(C@delta),C@rot
         if sector:
             ax = np.array([C[2,1]-C[1,2],C[0,2]-C[2,0],C[1,0]-C[0,1]])/2
-            return np.array([(np.trace(C)-1)/2+.5,P@ax/f])
+            invariants=[(np.trace(C)-1)/2+.5,P@ax/f]
+            if with_radius:invariants.append(np.linalg.norm(P)/np.sqrt(3))
+            return np.array(invariants)
         return np.stack(rows),np.linalg.norm(P),np.max(abs(C-eye))
 
-    def bc(self,at0,at1):
+    def bc(self,at0,at1,load=None):
         n,F = self.n,self.four
         left,right = np.split(at0,2)
-        rows = [left-right,self.center(right,self.a.hol,True)]
+        if self.a.rms:
+            closure=self.center(right,self.a.hol,True,True)
+            closure[2]-=self.central[0]*(1+3*self.amp/8)
+        else:
+            closure=self.center(right,self.a.hol,True)
+        scale=self.amp if load is None else load[0]
+        rows = [left-right,closure]
         for side,ys in enumerate(np.split(at1,2)):
             f,fs,K,sp,h0 = self.values(side,self.a.extent)
             b,y = np.split(ys,2)
             Z = (F.P@np.expm1(2*(F.S@y)))*(f*h0)**2/2
             tr = (f*f*b+(2*side-1)*self.a.eta*Z)[1:]
-            rows.append(tr-self.amp*self.trace[side])
+            rows.append(tr-scale*self.trace[side])
         return np.concatenate(rows)
 
     def positions(self,sol,amp,index,info):
@@ -174,8 +182,9 @@ class Problem:
             tmp = dest.with_suffix(".tmp.npz")
             np.savez_compressed(tmp,p=radius,cartesian_jets=arr)
             tmp.replace(dest)
+            sampled_sphere = float(np.max(np.linalg.norm(arr[:,0]-labels.mean(0),axis=2)))
             result = march.audit(self.family,chart,radius,arr,a.held,a.offset,[a.extent])
-            row = dict(chart=chart,A=amp,extent=a.extent,central_label_RMS=rms,center_position_gap=gap,
+            row = dict(chart=chart,A=amp,extent=a.extent,central_label_RMS=rms,sampled_sphere_radius=sampled_sphere,center_position_gap=gap,
                        center_frame_gap=framegap,independent_sector=self.center(center,2*a.hol,True).tolist(),
                        bvp_nodes=len(sol.x),bvp_defect=float(np.max(sol.rms_residuals)),
                        archive=march.sha(dest),**result)
@@ -191,6 +200,7 @@ def main():
     parser.add_argument("--metric",type=int,default=512);parser.add_argument("--nodes",type=int,default=65)
     parser.add_argument("--hol",type=int,default=48);parser.add_argument("--angular",type=int,default=288)
     parser.add_argument("--radial",type=int,default=160);parser.add_argument("--held",type=int,default=499)
+    parser.add_argument("--rms",action="store_true",help="Fix the actual central label radius and solve for the two-end load scalar")
     parser.add_argument("--eta",type=float,default=1.);parser.add_argument("--offset",type=float,default=.3167)
     parser.add_argument("--tol",type=float,default=3e-5);parser.add_argument("--maxnodes",type=int,default=513)
     parser.add_argument("--amplitudes",type=float,nargs="+",default=[.002,.01,.04,.08,.15,-.002,-.01,-.04,-.08,-.16])
@@ -203,7 +213,7 @@ def main():
     grid=np.linspace(0,a.extent,a.nodes)
     zero=np.zeros((4*problem.n,len(grid)))
     info=dict(metric=metric,archive=archive,source=march.sha(Path(__file__)),
-              target=a.target,positions=[],trials=[],linear_incoming=[q.tolist() for q in problem.trace])
+              target=a.target,prescribed_label_rms=a.rms,positions=[],trials=[],linear_incoming=[q.tolist() for q in problem.trace])
     print(json.dumps(dict(linear_incoming=info["linear_incoming"],modes=a.modes)),flush=True)
     def save():
         dest=a.out/"receipt.tmp"
@@ -213,16 +223,23 @@ def main():
         sign=float(np.sign(amp));problem.amp=amp
         prev=accepted.get(sign)
         state=zero if prev is None else prev.sol(grid)
+        if a.rms:
+            params=[amp] if prev is None else prev.p.copy()
+            def field(p,y,param):return problem.rhs(p,y)
+            def jac(p,y,param):return problem.jac(p,y),np.zeros((len(y),1,len(p)))
+        else:
+            params=None;field=problem.rhs;jac=problem.jac
         try:
             with np.errstate(over="raise",invalid="raise",divide="raise"):
-                sol=solve_bvp(problem.rhs,problem.bc,grid,state,fun_jac=problem.jac,
+                sol=solve_bvp(field,problem.bc,grid,state,p=params,fun_jac=jac,
                               tol=a.tol,bc_tol=min(a.tol,2e-9),max_nodes=a.maxnodes)
         except (ArithmeticError,ValueError) as exc:
             trial=dict(A=amp,status="failed-nonlinear-iterate",message=str(exc))
             info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
             continue
         trial=dict(A=amp,status=sol.status,message=sol.message,nodes=len(sol.x),
-                   boundary=float(np.max(abs(problem.bc(sol.y[:,0],sol.y[:,-1])))))
+                   load=amp if sol.p is None else float(sol.p[0]),
+                   boundary=float(np.max(abs(problem.bc(sol.y[:,0],sol.y[:,-1],sol.p)))))
         info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
         if not sol.success:continue
         accepted[sign]=sol
