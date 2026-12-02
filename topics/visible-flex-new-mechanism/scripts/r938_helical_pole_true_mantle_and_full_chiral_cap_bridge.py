@@ -27,6 +27,8 @@ import time
 
 import numpy as np
 from numpy.polynomial.legendre import leggauss
+from numpy.polynomial import chebyshev as cheb
+from scipy.fft import dct
 
 import r938_true_rotational_mantle_rulings_and_full_material_bridge as base
 
@@ -42,6 +44,93 @@ def geometry(choice):
         base.RF=base.two.RF=.85
         base.old.LENGTH=base.two.an.L=.105
         base.old.BULGE=base.two.an.B=.001
+
+
+
+class IntegratedProfile(base.Profile):
+    """Integrate the represented speed locally, preserving first and second jets
+    without differencing absolute positions across 2e-5-wide shoulders."""
+    speed_rule=leggauss(96)
+    angle_rule=leggauss(128)
+
+    @staticmethod
+    def ramp(x,rule):
+        x=np.atleast_1d(np.asarray(x,dtype=float))
+        q,w=rule; norm=np.sum(w*np.exp(-1/(1-q*q)))
+        xx=np.clip(x,-1,1)[:,None]
+        pt=-1+(xx+1)*(q+1)/2
+        mass=(xx+1)*w/2*np.exp(-1/np.maximum(1e-300,1-pt*pt))/norm
+        return np.sum(mass*(xx-pt),axis=1),np.sum(mass,axis=1)
+
+    def local_angle(self,i,xx,rule):
+        xx=np.atleast_1d(np.asarray(xx))
+        half=(self.edges[i+1]-self.edges[i])/2
+        one=np.ones_like(xx); zero=np.zeros_like(xx)
+        if i==0: return self.edges[1]/2,half*xx,one
+        if i==2: return base.DS,zero,zero
+        if i==4: return (base.DS+np.pi/2)/2,half*xx/base.RF,one/base.RF
+        h,dh=self.ramp(xx,rule)
+        if i==1: return base.DS,base.EPS*(xx-h),one-dh
+        if i==3: return base.DS,base.EPS*h/base.RF,dh/base.RF
+        return np.pi/2,base.EPS*(xx-h)/base.RF,(one-dh)/base.RF
+
+    def build(self,S):
+        self.S=S
+        self.switch=np.array([base.DS,base.DS+S,base.DS+S+base.RF*(np.pi/2-base.DS)])
+        self.inner=base.DS+base.EPS; self.outer=self.switch[1]-base.EPS
+        self.far=self.switch[2]+base.EPS
+        self.edges=np.r_[0.,np.sort(np.concatenate((self.switch-base.EPS,self.switch+base.EPS)))]
+        nodes=np.cos((np.arange(self.degree)+.5)*np.pi/self.degree)
+        self.pieces=[]; at=np.zeros(2)
+        for i,(lo,hi) in enumerate(zip(self.edges,self.edges[1:])):
+            h=(hi-lo)/2
+            center,delta,_=self.local_angle(i,nodes,self.speed_rule)
+            # Evaluate the tiny velocity variation directly before adding its
+            # constant term. This controls the conditioning of the represented
+            # second derivative even when hi-lo=2e-5.
+            dcos=-2*np.sin(center+delta/2)*np.sin(delta/2)
+            dsin=2*np.cos(center+delta/2)*np.sin(delta/2)
+            co=dct(np.column_stack((dcos,dsin)),type=2,axis=0)/self.degree
+            co[0]*=.5; co[0]+=[np.cos(center),np.sin(center)]
+            anti=cheb.chebint(co,axis=0)
+            orig=cheb.chebval(-1.,anti); inc=h*(cheb.chebval(1.,anti)-orig)
+            self.pieces.append((at.copy(),anti,orig,co,cheb.chebder(co,axis=0)/h))
+            at+=inc
+        self.pole=base.old.H+base.old.D_STRAIGHT+base.old.LENGTH+at[1]
+        return at
+
+    def __init__(self,size):
+        self.degree=40 if size<=384 else (56 if size<=500 else 72)
+        target=(1-base.RF)*(1-np.sin(base.DS))/np.cos(base.DS)
+        trial=self.build(target)
+        self.build(target+(1-trial[0])/np.cos(base.DS))
+
+    def angle(self,v):
+        i=np.searchsorted(self.edges[1:-1],v,side='right')
+        lo,hi=self.edges[i:i+2]
+        x=np.clip((2*(v-lo)/(hi-lo))-1,-1,1)
+        center,delta,db=self.local_angle(i,np.array([x]),self.angle_rule)
+        return float(center+delta[0]),float(db[0])
+
+    def evaluate(self,v,component,d):
+        arr=np.asarray(v); flat=np.atleast_1d(arr).ravel()
+        ids=np.searchsorted(self.edges[1:-1],flat,side='right')
+        out=np.empty_like(flat,dtype=float)
+        for i in np.unique(ids):
+            mask=ids==i; lo,hi=self.edges[i:i+2]; h=(hi-lo)/2
+            x=np.clip((flat[mask]-lo)/h-1,-1,1)
+            pos,anti,anchor,vel,acc=self.pieces[i]
+            if d==0: result=pos[component]+h*(cheb.chebval(x,anti[:,component])-anchor[component])
+            elif d==1: result=cheb.chebval(x,vel[:,component])
+            elif d==2: result=cheb.chebval(x,acc[:,component])
+            else: raise ValueError('position derivatives supported through order two')
+            out[mask]=result
+        return float(out[0]) if arr.ndim==0 else out.reshape(arr.shape)
+
+    def p(self,v,d=0): return self.evaluate(v,0,d)
+
+    def z(self,v,d=0):
+        return (self.pole if d==0 else 0.)-self.evaluate(v,1,d)
 
 
 def helical(r,u,s,phase,pole,quad=Q45):
@@ -181,9 +270,10 @@ def main():
     t0=time.perf_counter_ns(); fitted=None
     for n,m,steps,nt in args.levels:
         tic=time.perf_counter_ns(); u=np.arange(n)*2*np.pi/n
-        profile=base.Profile(max(384,2*steps)); phi,re=base.ring_labels(u)
+        profile=IntegratedProfile(max(384,2*steps)); phi,re=base.ring_labels(u)
         info=dict(n=n,modes=m,bend_steps=steps,radial_nodes=nt,source_profile=base.profile_checks(profile),
-                  straight_length=profile.S,trace=[],bridge=[])
+                  straight_length=profile.S,source_speed_degree=profile.degree,
+                  independent_equator_radius_error=float(abs(profile.p(profile.far)-1)),trace=[],bridge=[])
         poses={}; saved=dict(u=u,theta_ring=phi,r_ring=re); recorded={}
         for s in TIMES:
             rec=dict(s=s,polar_boundary=check_pole(base.D,u,s,profile),
