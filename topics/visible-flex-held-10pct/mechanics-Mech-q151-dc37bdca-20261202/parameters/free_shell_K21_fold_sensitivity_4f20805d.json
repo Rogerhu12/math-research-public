@@ -1,0 +1,29 @@
+{
+  "schema": "q151-original-K21-fold-Schur-audit-4f20805d-v1",
+  "status": "Prepared; physical derivative and any new fold remain unverified.",
+  "reader_source": "c8669529fdd6f5bd3d38b9c0428e6bb08419d90c",
+  "source_run": 46931697963,
+  "source_case": "fold-a90-K21",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "artifact_id": 15653395019,
+  "archive_sha256": "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+  "fold_sha256": "668f51f88ff7c061280ef79e34daba53fbbdaecf8ff79a36f58cbe9ac78afa32",
+  "raw_x_sha256": "185d41a850ba51d5b82e2cd83047e56eb8444d87c9ff4076f7330c4205d89477",
+  "test": "Keep the original W at .0264 mm and the exact final K21 field. Reconstruct the true saved +/-1% stationary brackets, center U/r/k and transverse eigenvalues. Check mixed third-derivative symmetry and explicit versus combined thickness action on steps f h and f C0, f=.001,.0005. The resulting update is a prediction until independently equilibrated and bracketed.",
+  "jobs": [
+    {
+      "name": "audit-K21-fold-Schur-sensitivity",
+      "script": "amplitude_fold_sensitivity_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--fd-fraction",
+        ".001",
+        "--out",
+        "{out}/fold_schur_sensitivity.json"
+      ]
+    }
+  ]
+}
