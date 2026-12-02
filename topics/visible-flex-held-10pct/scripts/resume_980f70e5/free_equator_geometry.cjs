@@ -1,7 +1,20 @@
 'use strict';
 function freeGeometry(eq,left,labels,hex,panels=256) {
     const c=eq.core_coefficients_hex.map(hex),J=[1,...c.map((a,i)=>(1-(2*i+2)**2)*a)],K=(left.length-1)/2,n=left.slice(K);
-    const stored=n[0];n[0]=-1-n.slice(1).reduce((s,v,j)=>s+.5*v*(J[j+1]||0),0);
+    const Q=1n<<256n;
+    function integer(x) {
+        if(x===0) return 0n;
+        const view=new DataView(new ArrayBuffer(8));view.setFloat64(0,Math.abs(x));
+        const bits=view.getBigUint64(0),e=Number(bits>>52n)-1023,shift=256+e-52;
+        const mant=(1n<<52n)+(bits&((1n<<52n)-1n));
+        if(shift<0) throw Error('Input below fixed-point precision.');
+        return (x<0?-1n:1n)*(mant<<BigInt(shift));
+    }
+    const den=2n*Q*Q;
+    const exact=-den-2n*Q*integer(n[0])-n.slice(1).reduce((s,v,j)=>
+        s+integer(v)*BigInt(1-(2*j+2)**2)*integer(c[j]||0),0n);
+    const shift=Number(exact)/Number(den);
+    n[0]+=shift;
     const b=Array(n.length+J.length-1).fill(0);
     for(let i=0;i<n.length;i++)for(let j=0;j<J.length;j++){const w=n[i]*J[j]/2;b[i+j]+=w;b[Math.abs(i-j)]+=w;}
     function data(t) {
@@ -33,6 +46,6 @@ function freeGeometry(eq,left,labels,hex,panels=256) {
         gamma.push([(Math.cos(xi)<0?-1:1)*(x0-cum[k][0]-v[0]),(Math.sin(xi)<0?-1:1)*(cum[k][1]+v[1]),0]);
         T.push([-Math.sin(z.phi),Math.cos(z.phi),0]);normal.push([Math.cos(z.phi),Math.sin(z.phi),0]);rho.push(-1/z.N);N.push(z.N);
     }
-    return {gamma,T,normal,rho,N,x0,y0,G:x0-y0,numeric_constant_shift:n[0]-stored};
+    return {gamma,T,normal,rho,N,x0,y0,G:x0-y0,mean_shift:shift,exact_mean_shift:[exact.toString(),den.toString()]};
 }
 module.exports={freeGeometry};
