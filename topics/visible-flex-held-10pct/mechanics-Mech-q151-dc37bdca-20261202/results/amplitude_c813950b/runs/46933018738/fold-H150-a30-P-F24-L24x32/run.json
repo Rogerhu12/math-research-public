@@ -2,9 +2,9 @@
   "run_id": "46933018738",
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a30-P-F24-L24x32",
-  "stage": "progress",
-  "at_utc": "2026-12-02T23:26:10.882050+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-02T23:27:26.532380+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "progress.json": "6d72f013115566cae63a97641da2b8295ab61539f739224a69ee068effe01478",
