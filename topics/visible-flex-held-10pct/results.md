@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R216](results/R216-local-angular-taylor-refinement-inside-the-positive-keep-band.md)：原keep正K侧用随真实角中心移动的全部局部Taylor序列严格延拓至r=.2652，整准确嵌入环宽>.0298−2e−17；全阶Cauchy和原未投影重构已证明，更深全域继续。
+
 - [R215](results/R215-the-keep-spatial-collar-crosses-the-next-curvature-type-change.md)：同一keep真实空间等距领经真实负K特征及其后型变延伸到r≈.2659326086，严格宽>.02906739138、全程嵌入；复角带与型变两侧完整原方程均付，更深全帽继续。
 
 - [R214](results/R214-two-strict-clamped-cap-refinements-on-the-keep-metric.md)：同一真实共边及原g/R209内核，帽全域连续误差依次≤1.0887413e−7、6.0712472e−8、3.8296585e−8；每个新上界严格小于前层真实点下界，末层全帽K≤3.2。
