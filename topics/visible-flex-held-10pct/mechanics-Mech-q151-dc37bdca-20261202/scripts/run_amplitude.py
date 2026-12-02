@@ -38,6 +38,7 @@ def fixed(model,case,level,cfg,out,states,prov,cache):
     from amplitude_orientation import check_fixed_minimum
     fractions=sorted(set(map(float,cfg['fractions'])),reverse=True)
     shapes=[]
+    controls=[]
     paths=[]
     for alpha in cfg['alpha_deg']:
         for direction,values in [('from_A',fractions),('from_B',fractions[::-1])]:
@@ -72,6 +73,7 @@ def fixed(model,case,level,cfg,out,states,prov,cache):
                         mesh_converged=False,convergence_status='awaiting_native_and_adjacent_mesh')
                 receipt['records'].append(record)
                 indices.append(len(shapes));shapes.append(x.copy())
+                controls.append(dict(kind='fixed',alpha_deg=float(alpha)))
                 write(path,receipt)
                 print(json.dumps(dict(case=case['id'],level=level['name'],alpha=alpha,fraction=fraction,
                     direction=direction,U_J=record['U_J'],residual=record.get('projected_gradient_dual_norm'),
@@ -82,7 +84,8 @@ def fixed(model,case,level,cfg,out,states,prov,cache):
     if cfg.get('native_readback',True):
         from amplitude_readback import readback_many
         native=readback_many(model,shapes,cache=cache,order=cfg.get('readback_gauss',4),
-            n_angle=cfg.get('readback_n_angle',256),checkpoint=out/(case['id']+'_'+level['name']+'_readback_checkpoint.json'))
+            n_angle=cfg.get('readback_n_angle',256),checkpoint=out/(case['id']+'_'+level['name']+'_readback_checkpoint.json'),
+            controls=controls,tolerance=cfg.get('stationarity_tolerance',2e-5))
         for path,indices in paths:
             receipt=json.loads(path.read_text())
             for rec,i in zip(receipt['records'],indices):rec['native_readback']=native[i]
@@ -95,7 +98,7 @@ def cycle(model,case,level,cfg,out,states,prov,cache):
     step=float(cfg['angle_step_deg'])
     angles=np.arange(0,180+step/2,step)
     x=None
-    shapes=[];paths=[]
+    shapes=[];paths=[];controls=[]
     for branch,values in [('forward',angles),('reverse',angles[::-1])]:
         stem=f'{case["id"]}_{level["name"]}_{branch}'
         path=out/(stem+'.json')
@@ -111,6 +114,7 @@ def cycle(model,case,level,cfg,out,states,prov,cache):
                 solver_U_J=rec['U_J'],solver_Um_J=rec['Um_J'],solver_Ub_J=rec['Ub_J'],
                 mesh_converged=False,convergence_status='awaiting_native_mesh_and_angle_step')
             receipt['records'].append(rec);indices.append(len(shapes));shapes.append(x.copy())
+            controls.append(dict(kind='orientation',alpha_deg=float(alpha),active_zero=bool(rec['active_zero'])))
             write(path,receipt)
             print(json.dumps(dict(case=case['id'],level=level['name'],branch=branch,alpha=float(alpha),
                 C_mm=rec['C_mm'],U_J=rec['U_J'],converged=rec.get('converged'))),flush=True)
@@ -118,7 +122,8 @@ def cycle(model,case,level,cfg,out,states,prov,cache):
     if cfg.get('native_readback',True):
         from amplitude_readback import readback_many
         native=readback_many(model,shapes,cache=cache,order=cfg.get('readback_gauss',4),
-            n_angle=cfg.get('readback_n_angle',256),checkpoint=out/(case['id']+'_'+level['name']+'_cycle_readback.json'))
+            n_angle=cfg.get('readback_n_angle',256),checkpoint=out/(case['id']+'_'+level['name']+'_cycle_readback.json'),
+            controls=controls,tolerance=cfg.get('stationarity_tolerance',2e-5))
         for path,indices in paths:
             receipt=json.loads(path.read_text())
             for rec,i in zip(receipt['records'],indices):rec['native_readback']=native[i]
@@ -128,8 +133,11 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for name in ['cache','parameters','out','states']:p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--case',required=True);p.add_argument('--mode',choices=['fixed','cycle','all'],default='all')
-    p.add_argument('--level');a=p.parse_args()
+    p.add_argument('--level');p.add_argument('--alpha',type=float)
+    p.add_argument('--angle-step',type=float);a=p.parse_args()
     cfg=json.loads(a.parameters.read_text());case=next(c for c in cfg['cases'] if c['id']==a.case)
+    if a.alpha is not None:cfg['alpha_deg']=[a.alpha]
+    if a.angle_step is not None:cfg['angle_step_deg']=a.angle_step
     prov=provenance(a.parameters,a.cache)
     for level in cfg['levels']:
         if a.level and a.level!=level['name']:continue
