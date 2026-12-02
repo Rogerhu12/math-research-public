@@ -93,6 +93,9 @@ jobs:
           target="$TASK_DIR/results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json"
           git archive "$NUMERIC_SHA" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" "$target" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
           frozen="$RUNNER_TEMP/frozen/$TASK_DIR"
+          # The immutable launch revision owns the case manifest. The numerical
+          # source owns mechanics and the two original production parameter files.
+          git show "$GITHUB_SHA:$TASK_DIR/parameters/$MANIFEST" > "$frozen/parameters/$MANIFEST"
           echo "$MANIFEST_SHA  $frozen/parameters/$MANIFEST" | sha256sum --check
           python - "$frozen/parameters/$MANIFEST" "$GITHUB_ENV" "$RUNNER_TEMP/prior-job.json" <<'PY'
           import json,os,re,sys
