@@ -361,7 +361,10 @@ def kernel_read(C):
     for col in np.unique(np.linspace(0,len(C.p)-1,min(13,len(C.p)),dtype=int)):
         q=C.p[col]
         vals=C.p0[:,col]
-        for h in np.linspace(-.94,.94,39):
+        turns=vals[1:-1][np.diff(vals)[:-1]*np.diff(vals)[1:]<0]
+        cuts=np.unique(np.r_[-1.,turns,1.])
+        heights=np.unique(np.r_[np.linspace(-.94,.94,39),(cuts[:-1]+cuts[1:])/2])
+        for h in heights:
             indices=np.flatnonzero((vals[:-1]-h)*(vals[1:]-h)<0)
             if len(indices)<2:
                 continue
