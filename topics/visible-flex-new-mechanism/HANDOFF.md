@@ -49,6 +49,8 @@ de284f/46933999156原生Cartesian PL环面22228点44456面无非邻接触；667�
 
 dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparating，匹配两张变化闭面的capacity和整个平移Λ后，每rim一个实点就固定完整圆周及真法测地领；初Λ无需Killing。有限误差仍用实际target模ω和修正DA重算全Gram，指定非零u材标宽另验。真core essential前提不能由‘含带’自动借；95d4d60完整真边link证明+7923881源已根审锁首次run-true-ribbon-link：既有cloud的1024边点、全有向无交同伦、严格regular整数投影；不重Frenet/抽网。若lk=0仅未判，仍不借essential。
 
+87ca86e新曲率矩完整定理已根审（术语改total Gaussian curvature）：真测地rim给logΛ的Neumann反射，物理K矩精确给非零logΛ模；全热核尾由reach、真实Λ上界B、A/C显式控制，面积定零模。B是独立有向输入，有限矩/PL角缺陷不冒全g；尚无新科学运行。
+
 ## 分工与继续
 
 cap接最终signed/三口/全三形；exact交叉审signed、接实际affine及共同Γ；constructive接local→entropy→真肩/全reach→共同g；root读新官返、核稿/合并/同步/推送。每一真实新结论立记收费/输入/限制并推；旧R520/H118/H116/H101/Cubic/R940等按open和归档持续，全部完成前无收尾。

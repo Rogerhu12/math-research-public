@@ -232,3 +232,8 @@
 ## 2026-12-02 19:36:35 UTC：真正框带的空间link及essential充分检验
 
 [完整证明](results/a-directed-framing-link-test-for-the-essential-genuine-ribbon.md)用原有有向云恢复两条真带边的整数折线，给出全近/中/远标签分离以及逐段插值尾，从而严格保持两分量Gauss映射degree。整数有理投影拒全部退化后计算异分量有符号交叉总和的一半。若实际link非零，则任何包含该同一真带的闭torus上，核心均essential且切开为annulus；零值不作否定结论。源79238813与首次配置仅接已有cloud2d41/core58e4，未有未测数值。
+
+
+## 2026-12-02 19:46:20 UTC：从曲率矩控制全部移动度量
+
+[完整证明](results/the-geodesic-rims-recover-the-full-moving-metric-from-curvature-moments.md)利用真核心测地边界，把C²共形浸入的弱Gauss方程作Neumann反射到平torus。每个非零logΛ系数恰由完整物理Gaussian曲率矩给出，含正确capacity、频率与相位归一化；热半群正缩性和显式8m模式壳尾给全未测频率的sup上界，物理面积及capacity固定常数模。真Λ上界B是独立有向前提，reach不能替代。两个capacity不同时分别做热核并保留高度Gram因子；配双rim闭缝条件才进入共同g。这是完整可验证充分框架，非已求得闭族或已测全g。

@@ -131,3 +131,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 19:40:38 UTC：R935真实后继现在有42fc293最小runner，d0e328/ffdad7可回传原已算Γ/P和每层实际G状态，无须因读取而重算。仍待修正身份后的非空affine官返；配置要锁定真实level/NPZ。全时Γ的节点投影和椭圆有限能量都不是正metricity存在证；需要实际空间延拓、统一界及候选G自己的真实初态几何。
+
+
+### 2026-12-02 19:46:20 UTC 全频率共同度量证的独立输入
+
+[曲率矩/热核定理](results/the-geodesic-rims-recover-the-full-moving-metric-from-curvature-moments.md)已全文核。未来真graft若要用它证whole logΛ差，需实际全Λ上界（真H梯度下界）、完整有向K矩及其积分误差、A/C区间、相位和显式全高模热尾；不能从未来metric match反借B，也不能用PL角缺陷代真正K。曲率上界/面积只给尾，没有有限矩就无小误差。修后闭图还需实际DA与目标密度模ω，保持指定真带材标宽。
