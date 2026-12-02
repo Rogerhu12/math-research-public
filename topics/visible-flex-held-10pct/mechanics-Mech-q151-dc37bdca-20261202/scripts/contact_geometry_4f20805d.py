@@ -11,13 +11,112 @@ from koiter import forms,surface_fields
 from q151_ritz import L
 
 
-def profile(sh,x,row,centers,radius,finger,n,lines):
+def clipped_patch(points, gap):
+    """Integrate positive linear gap on reference triangles, using both diagonals."""
+    if gap.shape != points.shape[:2] or points.shape[-1] != 3:
+        raise ValueError('gap and natural positions must share a tensor grid')
+    vertices = (points[:-1,:-1], points[1:,:-1], points[:-1,1:], points[1:,1:])
+    heights = (gap[:-1,:-1], gap[1:,:-1], gap[:-1,1:], gap[1:,1:])
+    splits = (((0,1,3),(0,3,2)), ((0,1,2),(1,3,2)))
+    areas, integrals = [], []
+    for triangles in splits:
+        area = integral = 0.
+        for indices in triangles:
+            p,q,r = (vertices[i] for i in indices)
+            weight = .5*np.linalg.norm(np.cross(q-p,r-p),axis=-1)
+            lo,mid,hi = np.sort(np.stack([heights[i] for i in indices]),axis=0)
+            fraction = np.zeros_like(weight)
+            positive_mean = np.zeros_like(weight)
+            full = (lo>=0) & (hi>0)
+            fraction[full] = 1.
+            positive_mean[full] = (lo[full]+mid[full]+hi[full])/3
+            one = (mid<=0) & (hi>0) & ~full
+            fraction[one] = hi[one]**2/((hi[one]-lo[one])*(hi[one]-mid[one]))
+            positive_mean[one] = fraction[one]*hi[one]/3
+            two = (lo<0) & (mid>0)
+            negative = lo[two]**2/((mid[two]-lo[two])*(hi[two]-lo[two]))
+            fraction[two] = 1-negative
+            positive_mean[two] = (lo[two]+mid[two]+hi[two]-negative*lo[two])/3
+            area += float(np.sum(weight*fraction))
+            integral += float(np.sum(weight*positive_mean))
+        areas.append(area)
+        integrals.append(integral)
+    return dict(clipped_reference_area_mm2=float(np.mean(areas)),
+                area_diagonal_spread_mm2=abs(areas[0]-areas[1]),
+                positive_gap_integral_mm3=float(np.mean(integrals)),
+                integral_diagonal_spread_mm3=abs(integrals[0]-integrals[1]),
+                positive_gap_on_window_boundary=bool(np.max(np.r_[gap[0],gap[-1],gap[:,0],gap[:,-1]])>0))
+
+
+def local_gap_peak(sh,x,theta,center,radius,v,u,gap):
+    """Refine the best sampled waist site on the continuous exterior field."""
+    from scipy.optimize import minimize
+    i,j = np.unravel_index(np.argmax(gap),gap.shape)
+    origin = np.array([v[i],u[j]])
+    step = np.array([v[1]-v[0],u[1]-u[0]])
+    lower = np.maximum((np.array([v[0],u[0]])-origin)/step,-2.)
+    upper = np.minimum((np.array([v[-1],u[-1]])-origin)/step,2.)
+    def distance(s):
+        vv,uu = origin+step*s
+        side = 1 if vv>=0 else -1
+        y = sh.sample('shoulder',[abs(vv)],[uu],side).jets(x)[:,0,0,:]
+        X,p,q,pp,pq,qq = y
+        cross = np.cross(p,q)
+        jac = np.linalg.norm(cross)
+        n = cross/jac
+        dn = np.stack((np.cross(pp,q)+np.cross(p,pq),np.cross(pq,q)+np.cross(p,qq)))
+        dn = (dn-(dn@n)[:,None]*n)/jac
+        offset = -side*sh.h/2
+        surface = rotate_z(X+offset*n,theta)
+        tangents = np.stack((side*(p+offset*dn[0]),q+offset*dn[1]))
+        delta = surface-center
+        dist = np.linalg.norm(delta)
+        grad = (rotate_z(tangents,theta)@delta)*step/max(dist,1e-16)
+        return float(dist),grad
+    opt = minimize(distance,np.zeros(2),jac=True,method='L-BFGS-B',
+                   bounds=list(zip(lower,upper)),
+                   options={'ftol':2e-15,'gtol':1e-10,'maxiter':25,'maxls':30})
+    trial = radius-opt.fun
+    value = max(float(gap[i,j]),float(trial))
+    vv,uu = (origin+step*opt.x) if trial>=gap[i,j] else origin
+    return dict(sampled_peak_gap_mm=float(gap[i,j]),refined_peak_gap_mm=value,
+                refined_peak_overlap_mm=max(0.,value),
+                refined_peak_material=dict(side=1 if vv>=0 else -1,q=float(abs(vv)),u=float(uu%(2*np.pi))),
+                peak_optimizer_success=bool(opt.success),peak_optimizer_message=str(opt.message),
+                peak_hits_search_edge=bool(np.any(np.isclose(opt.x,lower,atol=1e-5)) or
+                                           np.any(np.isclose(opt.x,upper,atol=1e-5))))
+
+
+def nearest_waist(sh,x,theta,center,radius):
+    """Find a material search seed when the solver reported no positive node."""
+    u = np.arange(max(96,sh.grid.nt))*2*np.pi/max(96,sh.grid.nt)
+    q = np.linspace(0.,min(.4,L),9)
+    best = None
+    for side in (1,-1):
+        f = sh.sample('shoulder',q,u,side)
+        lab = rotate_z(skin(f.jets(x),-side,sh.h)[0],theta)
+        gap = radius-np.linalg.norm(lab-center,axis=-1)
+        i,j = np.unravel_index(np.argmax(gap),gap.shape)
+        if best is None or gap[i,j]>best[0]:
+            best = (float(gap[i,j]),dict(chart='shoulder',side=side,q=float(q[i]),u=float(u[j])))
+    return best
+
+
+def profile(sh,x,row,centers,radius,finger,n,lines,penalty=None,pad_index=None):
+    theta=np.deg2rad(row['theta_deg'])
     mat=finger.get('peak_material')
+    had_active_nodes=mat is not None
     if mat is None:
-        return dict(status='no_active_contact')
+        if pad_index is None:
+            return dict(status='no_active_solver_node_without_pad_index')
+        seed_gap,mat=nearest_waist(sh,x,theta,centers[pad_index],radius)
+        # A finite window can detect a missed sub-cell patch at contact onset.
+        scale=max(1.,np.sqrt(2*radius*max(0.,seed_gap)))
+    else:
+        scale=np.sqrt(finger['active_area_mm2']/np.pi)
     if mat['chart']!='shoulder':
         return dict(status='peak_outside_shoulder',material=mat)
-    a=np.sqrt(finger['active_area_mm2']/np.pi)
+    a=scale
     q0,u0,v0=mat['q'],mat['u'],mat['side']*mat['q']
     alpha=np.deg2rad(row['fitted_alpha_mod180_deg'])
     probe=sh.sample('shoulder',[q0],[u0],mat['side'])
@@ -41,7 +140,10 @@ def profile(sh,x,row,centers,radius,finger,n,lines):
     center=float((base[0,0]-now[0,0])@(-mat['side']*n0[0,0]))
     ref_center=base[0,0]
     normal_center=-mat['side']*n0[0,0]
-    theta=np.deg2rad(row['theta_deg'])
+    if pad_index is None:
+        pad_index=int(np.argmin(np.linalg.norm(centers-rotate_z(now[0,0],theta),axis=-1)))
+    natural_points=np.empty((len(signed_q),len(u),3))
+    pad_gap=np.empty(natural_points.shape[:2])
     fields=[]
     for side,mask in ((1,signed_q>=0),(-1,signed_q<0)):
         if not mask.any():
@@ -55,6 +157,8 @@ def profile(sh,x,row,centers,radius,finger,n,lines):
         now=skin(jets,-side,sh.h)[0]
         signed=np.sum((base-now)*(-side*nf),axis=-1)
         lab=rotate_z(now,theta)
+        natural_points[mask]=f.grid.y0[0]
+        pad_gap[mask]=radius-np.linalg.norm(lab-centers[pad_index],axis=-1)
         clear=np.ones(signed.shape,dtype=bool)
         for c in centers:
             clear &= np.linalg.norm(lab-c,axis=-1)>=radius
@@ -77,10 +181,20 @@ def profile(sh,x,row,centers,radius,finger,n,lines):
     X,Y,r,y,clear=v[:,:5].T
     near=r<=2
     strain=v[near,5:].reshape(-1,2,2)
-    out=dict(status='ok',material=mat,equivalent_contact_radius_mm=float(a),
+    out=dict(status='ok',material=mat,equivalent_contact_radius_mm=float(np.sqrt(finger['active_area_mm2']/np.pi)),
+             readback_length_scale_mm=float(a),seed_from_solver_contact=had_active_nodes,
              signed_inward_vs_fitted_family_mm=center,patch_and_collar_surface_abs=float(abs(strain).max()),
              patch_and_collar_exterior_abs=float(abs(strain[:,0]).max()),
              patch_and_collar_interior_abs=float(abs(strain[:,1]).max()),annuli=[])
+    boundary=clipped_patch(natural_points,pad_gap)
+    boundary.update(local_gap_peak(sh,x,theta,centers[pad_index],radius,signed_q,u,pad_gap))
+    boundary['solver_node_area_mm2']=finger['active_area_mm2']
+    boundary['solver_node_peak_overlap_mm']=finger['peak_overlap_mm']
+    if penalty is not None:
+        boundary['implied_pressure_normal_force_N']=penalty*boundary['positive_gap_integral_mm3']
+        boundary['solver_pressure_normal_force_N']=finger['pressure_normal_force_N']
+        boundary['normal_force_difference_N']=boundary['implied_pressure_normal_force_N']-finger['pressure_normal_force_N']
+    out['local_contact_geometry']=boundary
     for low,high in ((2.,4.),(3.,6.)):
         keep=(low<=r)&(r<=high)&(clear>0)
         xx,yy=X[keep],Y[keep]
@@ -149,12 +263,18 @@ def main():
     p.add_argument('--cache',required=True);p.add_argument('--cycle',type=Path,required=True)
     p.add_argument('--states',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
     p.add_argument('--grid-dir');p.add_argument('--sections',type=Path)
-    p.add_argument('--n',type=int,default=24);p.add_argument('--indices')
+    p.add_argument('--n',type=int,default=24)
+    selection=p.add_mutually_exclusive_group()
+    selection.add_argument('--indices')
+    selection.add_argument('--all-states',action='store_true')
     args=p.parse_args()
+    if args.n<3:
+        p.error('--n must be at least 3')
     data=json.loads(args.cycle.read_text());c=data['parameters']
     sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],grid_dir=args.grid_dir)
     rows=data['states']
-    if args.indices:ids=list(map(int,args.indices.split(',')))
+    if args.all_states:ids=range(len(rows))
+    elif args.indices:ids=list(map(int,args.indices.split(',')))
     else:
         ids={int(np.argmax([r['total_potential_J'] for r in rows])),
              int(np.argmax([abs(r['drive_torque_Nm']) for r in rows])),
@@ -173,13 +293,15 @@ def main():
             centers[:,1]+=np.array([1.,-1.])*states['d'][i]
             lines=[[],[]]
             out.append(dict(index=i,theta_deg=row['theta_deg'],direction=row['direction'],
-                            fingers=[profile(sh,states['x'][i],row,centers,c['radius'],f,args.n,lines[j])
+                            fingers=[profile(sh,states['x'][i],row,centers,c['radius'],f,args.n,lines[j],c['penalty'],j)
                                      for j,f in enumerate(row['fingers'])]))
             if args.sections:section_files(args.sections,sh,states['x'][i],row,centers,c['radius'],lines)
     provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states,Path(__file__))}
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(dict(parameters=c,input_and_script_sha256=provenance,
-                                       samples_per_axis=2*args.n+1,states=out),indent=2,allow_nan=False)+'\n')
+                                       samples_per_axis=2*args.n+1,
+                                       contact_readback='local exterior gap clipped on both natural-surface triangle diagonals; direct two-coordinate continuous peak refinement',
+                                       states=out),indent=2,allow_nan=False)+'\n')
 
 
 if __name__=='__main__':main()
