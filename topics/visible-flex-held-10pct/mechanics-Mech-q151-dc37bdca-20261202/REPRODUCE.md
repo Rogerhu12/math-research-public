@@ -674,3 +674,28 @@ python scripts/contact_resume_4f20805d.py \
 加 `--verify-only` 只恢复实际父包并回放末态，不作新优化。入口 `d8b8e19184211003a8082413bf1436c8fdc5e513` 按原目录恢复8107bf的8份工程Python和14份必要上游模块，保持原物理参数、源码、角度顺序和既有稳定性标记。旧生产程序本身支持从保存历史长度接续；新入口不使用只读的 `--replay-from` 代替续算。原来的路径参数在历史metadata中保留，执行所用临时目录可迁移。完成后逐位核对全部旧位移/指位移前缀，并要求145个加载态加全部实际释放态的独立读回逐项匹配。此前未收敛的谱不会因续算结束自动变为稳定。
 
 同批的K21只读参数来自 `parameters/free_shell_fold_K21_readback_4f20805d.json`：恢复原774截面中的唯一实际中心场，在96×256和192×512重新积分，并核验原始系数、约束及预条件身份。它不再次求解已完成的K21折叠。第八批材料滑移回执返回后，应再用当前 `contact_material_phase_summary_4f20805d.py` 做一次小汇总，以应用 `d7da6fde` 新增的直接原几何SHA检查；只重做汇总，不重复原物理积分。
+
+#### 第十一批：既有场的连续路径上界与折叠导数
+
+冻结请求 `parameters/extension_jobs_4f20805d_eleventh.json`（归档提交 `1871d38048694c4926ccb7a168b2df7f7c5ff3df`）对应活动源码 `bbace8f92bd9bd7523cf9f1bff3203117b667051`、运行46979793964。两项均读取实际已保存场，不重求已有平衡；尚须等真实回执才判断检查通过。
+
+`amplitude_feasible_path_4f20805d.py` 按 `parameters/free_shell_H060_F90_feasible_path_4f20805d.json` 核验H150/0.6 mm K17的90°原始from-full路径，连接真几何F90与松弛满幅端点，再连接24个实际相邻系数段。每段按二次法向多项式及面积四次多项式寻找连续参数上的面积最小值，并以能量二阶导上界和细分端点建立有限正权积分下的连续参数能量上界。48×128→96×256积分、8→16段内细分、原参考F90能量、积分导数恒等式分别保存。能量门与导数门分列；接近零的导数保留绝对差和曲线峰值归一差，不删掉相对失败。若报告“未分辨到正抬升”，还必须每一级的全路径上界均不超过该级自身起点的数值容差，不能仅因低于外部参考能量便宣称零能垒。该检查不证明连续空间嵌入性、全局最小能路径或新平衡。
+
+`amplitude_fold_sensitivity_4f20805d.py` 按 `parameters/free_shell_K21_fold_sensitivity_4f20805d.json` 恢复实际K21中心及原固定幅截面，先回放能量、反力、切线和谱，再比较消元切线导数的解析Schur表达与两个差分步长。固定场的h/h³本构导数、两种幅值抬升向量和混合导数置换分别核对。它只检查新Newton加速所需导数，不把预测点当成新折叠。后续 `amplitude_fold_newton_4f20805d.py` 尚未激活；必须使用真实已签名父场、通过传场检查，在新空间实际重新平衡并完成厚度两侧括区。
+
+#### 返回小表的独立软件核验
+
+两厚度K17的原始路径、系数与父链身份，以及独立积分驻点门，可分别复核：
+
+```bash
+python scripts/free_paths_verify_observed_4f20805d.py \
+  results/free_paths_H150_h060_K17_readback_audit_4f20805d.json
+python scripts/free_paths_verify_observed_4f20805d.py \
+  results/free_paths_H150_h010_K17_readback_audit_4f20805d.json
+python scripts/contact_phase_controls_summary_4f20805d.py \
+  --out "$Q151_OUT/phase-controls" --verify-directory results
+```
+
+前两项核官方小回执、压缩独立读场及原始成员摘要，不重新下载大工件或积分壳；后一项再现两条H150/0.6 mm手持5°相位试形对照与Q2接触半格释放表。H010的原始结果在运行46931697963、工件15660233200，完整SHA见 `SOURCE_MANIFEST.json` 和相应汇总。新Python入口尚无实际执行回执，不与已完成的原生产/独立读场混称。
+
+`software_receipt_checks_4f20805d.py --out "$Q151_OUT/software"` 把上述及原L1/L2、固定指距前缀后处理组成五项闭集软件核验。参数清单 `parameters/software_receipt_checks_4f20805d.json` 按SHA冻结55个小源文件/输入；各项复制到独立临时目录，单线程、低优先级，整个入口限23秒并逐项保存退出码。没有网络、物理求解或新场积分，源输入缺失/内存不足/超时与真实失败分别记录。它只为实际执行后提供可核软件证据，当前为已备入口；未挂入其他会话的活动发布器。
