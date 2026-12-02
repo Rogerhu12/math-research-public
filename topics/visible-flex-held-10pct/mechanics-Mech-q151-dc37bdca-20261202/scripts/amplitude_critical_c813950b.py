@@ -107,12 +107,12 @@ def catalog(paths,cfg):
                               weak_boundary_requires_radial_second_variation=abs(f(low))<=cfg["force_tolerance_N"])
             profiles.append(dict(receipt=str(path),receipt_sha256=digest(path),source_commit=d.get("source_commit"),
                 run_id=d.get("run_id"),size=d["size"],h_mm=float(d["h_mm"]),alpha_deg=angle,
-                mesh=list(mesh_key(d["mesh"])),level=d["level"],level_order=d.get("level_order"),direction=d.get("continuation_direction"),
+                mesh=list(mesh_key(d["mesh"])),frame=d["mesh"].get("frame",d.get("frame","area_eckart")),level=d["level"],level_order=d.get("level_order"),direction=d.get("continuation_direction"),
                 roots=roots,sampled_zero_force_C_mm=zeros,negative_conditional_samples=negative,
                 boundary=boundary,samples=samples))
     groups=defaultdict(list)
     for p in profiles:
-        groups[(p["size"],p["alpha_deg"],tuple(p["mesh"]),p["direction"])].append(p)
+        groups[(p["size"],p["alpha_deg"],tuple(p["mesh"]),p["direction"],p["frame"])].append(p)
     candidates=[]
     for key,ps in groups.items():
         # Replicates at the same h are separate receipts, not a thickness bracket.
@@ -137,7 +137,7 @@ def catalog(paths,cfg):
                             continue
                         if min(v["C_mm"] for v in coverage)>bounds[0]+1e-6 or max(v["C_mm"] for v in coverage)<bounds[1]-1e-6:
                             continue
-                        candidates.append(dict(size=key[0],alpha_deg=key[1],mesh=list(key[2]),direction=key[3],
+                        candidates.append(dict(size=key[0],alpha_deg=key[1],mesh=list(key[2]),direction=key[3],frame=key[4],
                             h_interval_mm=[a["h_mm"],b["h_mm"]],C_interval_mm=bounds,
                             pair_at_h_mm=src["h_mm"],upper_root=right["type"],receipt=src["receipt"],
                             other_receipt=other["receipt"],kind="sampled_pair_count_change_only"))
@@ -170,7 +170,13 @@ class Corrector:
         self.c0,self.c1=args.C_bracket
         n,m,g,stride,radial,family=args.mesh
         hseed=profile["h_mm"]
-        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,radial_refine=radial,family_order=family)
+        self.frame=profile.get("frame","area_eckart")
+        frame_options={} if self.frame=="area_eckart" else {"frame":self.frame}
+        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,
+                            radial_refine=radial,family_order=family,**frame_options)
+        if getattr(self.base,"frame","area_eckart")!=self.frame:
+            raise BranchFailure("constructed body frame differs from the recorded seed")
+        self.initial_ch=(candidate.get("seed_C_mm"),candidate.get("seed_h_mm")) if candidate else (None,None)
         self.prov=provenance(args.parameters,args.cache)
         self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
         self.prov.update(seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
@@ -248,7 +254,11 @@ class Corrector:
         rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
                  projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
         self.records.append(rec)
-        if not r["converged"] or r["min_area_ratio"]<=0 or r["gauge_covariance_min_eig_mm2"]<=0:
+        def proper(rec):
+            if "frame_proper" in rec:
+                return bool(rec["frame_proper"])
+            return self.frame=="area_eckart" and rec.get("gauge_covariance_min_eig_mm2",0)>0
+        if not r["converged"] or r["min_area_ratio"]<=0 or not proper(r):
             raise BranchFailure("conditional solve failed on candidate branch")
         if getattr(self.args,"native",False):
             from amplitude_native_polish import polish_many
@@ -263,7 +273,7 @@ class Corrector:
                        native_stationarity_pass=audit["native_stationarity_pass"],
                        energy_and_tangent="original_span")
             shape=m.record(x,self.args.alpha,c/m.C0)
-            if nat["min_area_ratio"]<=0 or shape["gauge_covariance_min_eig_mm2"]<=0:
+            if nat["min_area_ratio"]<=0 or not proper(shape):
                 raise BranchFailure("invalid area or body frame after native correction")
             if not audit["native_stationarity_pass"]:
                 raise BranchFailure("independent original-span fixed-C stationarity unresolved")
@@ -312,7 +322,9 @@ class Corrector:
                 zm[i]=max(0.,z[i]-delta)
                 columns.append((scaled(zp)-scaled(zm))/(zp[i]-zm[i]))
             return np.stack(columns,axis=1)
-        fit=least_squares(scaled,[.5,.5],bounds=([0.,0.],[1.,1.]),jac=jac,
+        init=getattr(self,"initial_ch",(None,None))
+        z0=[.5,.5] if None in init else np.clip([(init[0]-self.c0)/dc,(init[1]-self.h0)/dh],.01,.99)
+        fit=least_squares(scaled,z0,bounds=([0.,0.],[1.,1.]),jac=jac,
                           max_nfev=cfg["max_corrector_evaluations"],ftol=1e-11,xtol=1e-10,gtol=1e-10)
         c,h=coords(fit.x)
         x,r=self.section(c,h)
@@ -411,14 +423,36 @@ def refine(args,cfg):
         raise ValueError("require positive ordered thicknesses and ordered nonnegative physical amplitudes in mm")
     if len(args.mesh)==5:
         args.mesh=tuple(args.mesh)+(0,)
-    windows=[w for w in cat["possible_radial_fold_windows"] if
+    eligible=[p for p in cat["profiles"] if abs(p["alpha_deg"]-args.alpha)<1e-10 and p["size"]==args.size and
+              tuple(p["mesh"])==args.mesh and p["direction"]==args.direction]
+    frames=sorted({p["frame"] for p in eligible})
+    chosen=getattr(args,"frame",None) or ("polar_caps" if "polar_caps" in frames else "area_eckart")
+    eligible=[p for p in eligible if p["frame"]==chosen]
+    windows=[w for w in cat["possible_radial_fold_windows"] if w["frame"]==chosen and
              abs(w["alpha_deg"]-args.alpha)<1e-10 and w["size"]==args.size and
              tuple(w["mesh"])==args.mesh and w["direction"]==args.direction and
              w["h_interval_mm"][0]<=lo and w["h_interval_mm"][1]>=hi and
              w["C_interval_mm"][0]<ch and w["C_interval_mm"][1]>cl]
-    base=dict(alpha_deg=args.alpha,size=args.size,mesh=list(args.mesh),direction=args.direction,
+    base=dict(alpha_deg=args.alpha,size=args.size,mesh=list(args.mesh),direction=args.direction,frame=chosen,
               requested_C_bracket_mm=args.C_bracket,requested_h_bracket_mm=args.h_bracket,
               parameters_sha256=digest(args.parameters),corrector_sha256=digest(Path(__file__)))
+    ext=getattr(args,"external_candidate",None)
+    if not windows and ext is not None and eligible:
+        other=json.loads(ext.read_text())
+        if (other.get("schema")!="q151-local-radial-fold-v1" or not other.get("bracket_verified")
+                or not other.get("source_revision") or not other.get("script_sha256") or not other.get("input_sha256")
+                or other.get("scale_case")!=args.size or abs(other.get("angle_deg",-1)-args.alpha)>1e-10):
+            return dict(base,status="external_seed_identity_or_physical_controls_do_not_match")
+        eh=float(other["fold"]["h_mm"])
+        profile=min(eligible,key=lambda p:abs(p["h_mm"]-eh))
+        ec=float(other["fold"]["C_over_C0"])*max(r["C_mm"] for r in profile["samples"])
+        if lo<=eh<=hi and cl<=ec<=ch:
+            windows.append(dict(kind="external_Ritz_seed_only",source=other["source_revision"],
+                run_id=other.get("run_id"),external_file=str(ext),external_sha256=digest(ext),
+                external_frame="whole-shell revolution-area template",external_sensor="two near-equator Gauss rings",
+                seed_h_mm=eh,seed_C_mm=ec,external_C_over_C0=other["fold"]["C_over_C0"],
+                C_interval_mm=[cl,ch],h_interval_mm=[lo,hi],receipt=profile["receipt"],
+                frame=chosen,scope="numeric initial guess only; solve and accept on own frame, equator, and mesh"))
     if not windows:
         return dict(base,status="no_sampled_pair_count_change_in_supplied_receipts",
                     claim="no numerical critical thickness inferred")
@@ -437,6 +471,8 @@ def refine(args,cfg):
 
 def compare(a,b,cfg):
     out=dict(coarse_status=a["status"],fine_status=b["status"],pass_gate=False)
+    if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
+        return dict(out,reason="body-frame and azimuth observable mismatch")
     identity=("size","alpha_deg","direction","larger_C_root_is_minimum","pair_disappears_as_h_increases")
     if a["status"]!="mesh_local_radial_fold" or b["status"]!="mesh_local_radial_fold":
         return dict(out,reason="both levels need independently verified local folds")
@@ -468,6 +504,8 @@ def main():
         if op in ("catalog","refine"):
             q.add_argument("--receipts",nargs="+",type=Path,required=True)
         if op=="refine":
+            q.add_argument("--frame",choices=("polar_caps","area_eckart"),help="match the recorded body frame")
+            q.add_argument("--external-candidate",type=Path,help="verified alternate Ritz fold.json, initialization only")
             q.add_argument("--native",action="store_true",
                 help="use original-span corrected sections and consistent original-span Hessian; needed for mesh-level evidence")
             q.add_argument("--cache",type=Path,required=True)
