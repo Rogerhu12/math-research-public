@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+- **2026-12-02 / 实际四核输入，未得同支零点**：[五个方向的七阶Schur读数](notes/2026-12-02-five-four-kernel-same-ray-seventh-schur-directions.md)。每组保持四谱，35次读数均无同一x分支异号；从两个真实端点继续。对应[有限权Schur定理](results/R935-the-four-kernel-quartic-Schur-limit-for-balanced-seventh-work.md)只计算有效八次作用，不省略高阶range或全阶闭合。
+
+- **2026-12-02 / 条件构造已证明**：[长直轨上的四个随动物理标记](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)。在真正宏厚闭载体前提下，局部同一螺旋刚移给固定g'的全时C²族，保材/厚并严格δE>0；完整载体仍待构造。真极盘参数已[严格扩到eta≥.36](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)，全帽尚未匹配。
+
 - **2026-12-02 / 真实返回，均未完成**：[扩展精度固定场、双端帽和受几何约束环面](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)。LD降低底层误差后O5/O7仍非零；帽的零形变参考也有数值误差，未得到重叠；环面网格无交但g/厚未合。全部实际计时、失败范围、状态和hash保留。
 
 - **2026-12-02 / 实际计算与精确必要式**：[弱第五功、七阶作用读数及闭载体双侧滚球](notes/2026-12-02-weak-fifth-seventh-action-and-closed-carrier-balls.md)。两固定近jet七阶量约3.31e8/−1.73e9稳定非零，低阶精度仍欠；全闭载体内球D下界与内外球半径上界排除两core正向的浮点候选，负向有余量。新g部分带完整诊断只读收回。

@@ -159,7 +159,7 @@ def _read_observation(doc, default_eps=None):
                 restored_fifth=obj.get("restored_full_work"))
 
 
-def run(old, received, cfg, out, group, observed):
+def run(old, received, cfg, out, group, observed, continuation=None):
     started, excluded = monotonic_ns(), 0
     modes,indices = received["modes"],received["indices"]
     if modes[:2] != [3,13] or len(modes) != 4:
@@ -191,30 +191,50 @@ def run(old, received, cfg, out, group, observed):
     try:
         grid=LongDoubleRefinedGrid(old,cfg,count,length)
         c0=np.asarray(received["source_coefficients"],dtype=LD)
-        grid.set(c0)
-        _,A=grid.equations(modes,indices)
-        _,sing,Vh=np.linalg.svd(A,full_matrices=True)
-        if sing[-1] <= 1.e-12*sing[0]:
-            raise ArithmeticError("the four spectral coordinates lose rank at the source")
-        normal=Vh[:4].T
-        center,fit=_fit(grid,modes,indices,c0,normal,opts)
-        if not fit["converged"]:
-            doc["center_fit"]=fit
-            raise ArithmeticError("the four-kernel center did not reach its declared spectral tolerance")
-        _,A=grid.equations(modes,indices)
-        _,sing,Vh=np.linalg.svd(A,full_matrices=True)
-        normal=Vh[:4].T
-        tangent=Vh[4:].copy()
-        for row in tangent:
-            if row[np.argmax(abs(row))]<0:
-                row *= -1
-        if not 0<=group<len(tangent):
-            raise ValueError("group is the zero-based index in the four-spectrum tangent space")
-        direction=tangent[group]
-        doc.update(source_coefficients=received["source_coefficients"],center_fit=fit,
-                   center_coefficients=_decimal_list(center),normal_chart=normal.tolist(),
-                   direction=direction.tolist(),tangent_null_error=float(np.max(np.abs(A@direction))),
-                   center_spectral_singular_values=sing.tolist())
+        if continuation is None:
+            grid.set(c0)
+            _,A=grid.equations(modes,indices)
+            _,sing,Vh=np.linalg.svd(A,full_matrices=True)
+            if sing[-1] <= 1.e-12*sing[0]:
+                raise ArithmeticError("the four spectral coordinates lose rank at the source")
+            normal=Vh[:4].T
+            center,fit=_fit(grid,modes,indices,c0,normal,opts)
+            if not fit["converged"]:
+                doc["center_fit"]=fit
+                raise ArithmeticError("the four-kernel center did not reach its declared spectral tolerance")
+            _,A=grid.equations(modes,indices)
+            _,sing,Vh=np.linalg.svd(A,full_matrices=True)
+            normal=Vh[:4].T
+            tangent=Vh[4:].copy()
+            for column in tangent:
+                if column[np.argmax(abs(column))]<0:
+                    column *= -1
+            if not 0<=group<len(tangent):
+                raise ValueError("group is the zero-based index in the four-spectrum tangent space")
+            direction=tangent[group]
+            doc.update(source_coefficients=received["source_coefficients"],center_fit=fit,
+                       center_coefficients=_decimal_list(center),normal_chart=normal.tolist(),
+                       direction=direction.tolist(),tangent_null_error=float(np.max(np.abs(A@direction))),
+                       center_spectral_singular_values=sing.tolist())
+        else:
+            prior,digest=continuation
+            if (prior["group"]!=group or prior["grid"]!=[count,length,angles] or
+                    prior["modes"]!=modes or prior["indices"]!=indices or
+                    prior["source_coefficients"]!=received["source_coefficients"]):
+                raise ValueError("the continuation archive belongs to a different grid, group or profile")
+            center=np.asarray(prior["center_coefficients"],dtype=LD)
+            normal=np.asarray(prior["normal_chart"],dtype=float)
+            direction=np.asarray(prior["direction"],dtype=float)
+            tangent=np.eye(len(center))-normal@normal.T
+            if (normal.shape!=(len(center),4) or direction.shape!=center.shape or
+                    np.max(np.abs(normal.T@direction))>1.e-10 or
+                    np.linalg.norm(normal.T@normal-np.eye(4))>1.e-10):
+                raise ValueError("the archived normal/tangent chart is inconsistent")
+            for key in ("source_coefficients","center_fit","center_coefficients",
+                        "normal_chart","direction","tangent_null_error","center_spectral_singular_values"):
+                doc[key]=prior[key]
+            doc["continued_from"]=dict(identity=prior["identity"],summary_sha256=digest,
+                source_exclusive_science_ns=prior["exclusive_science_ns"])
         sigma=Fraction(old["sigma"])
         extra=modes[2:]
         def read(parameter, guess, anchors):
@@ -234,7 +254,10 @@ def run(old, received, cfg, out, group, observed):
             row["rotation_identity_error"]=data["quadratic_rotation_identity_relative_error"]
             row["rays"]={}
             for name,sign in (("negative",-1),("positive",1)):
-                anchor=anchors[name]
+                anchor=anchors.get(name,{})
+                if "x" not in anchor or "q" not in anchor:
+                    row["rays"][name]=dict(status="no received anchor for this ray")
+                    continue
                 matches=[r for r in data["roots"] if sign*r["x"]>0.]
                 if not matches:
                     row["rays"][name]=dict(status="the tracked real ray was not resolved")
@@ -244,9 +267,16 @@ def run(old, received, cfg, out, group, observed):
                             (float(np.sqrt(ray["s"]))-anchor["q"])**2)**.5
                 order=sorted(matches,key=distance)
                 ray=order[0]
-                rec=work.schur(ray,extra)
+                try:
+                    rec=work.schur(ray,extra)
+                except (ArithmeticError,ValueError,OverflowError,np.linalg.LinAlgError) as err:
+                    row["rays"][name]=dict(status="quartic Schur reading failed",error=repr(err))
+                    continue
                 rec.update(anchor_distance=float(distance(ray)),same_sign_candidates=len(order),
-                           distance_to_next=(None if len(order)<2 else float(distance(order[1]))))
+                           distance_to_next=(None if len(order)<2 else float(distance(order[1]))),
+                           nearest_ray_separation=(None if len(order)<2 else min(
+                               float(np.hypot(r["x"]-rec["x"],np.sqrt(r["s"])-rec["q"]))
+                               for r in order[1:])))
                 row["rays"][name]=rec
                 if parameter==0 and name in observed:
                     obs=observed[name]
@@ -263,34 +293,132 @@ def run(old, received, cfg, out, group, observed):
                          "relative_reciprocity","balanced_s")} for name,r in row.get("rays",{}).items()}
             emit("row",dict(parameter=row["parameter"],status=row["status"],rays=summary))
             save()
-        anchors={name:dict(x=obs["x"],q=.042) for name,obs in observed.items()}
-        anchors.setdefault("negative",dict(x=-.12,q=.042))
-        anchors.setdefault("positive",dict(x=.12,q=.042))
-        center_row,center=read(0.,center,anchors)
-        append(center_row)
-        radii=sorted({abs(float(r)) for r in opts.get("schur_radii",[.015,.04,.08]) if r})
-        for polarity in (-1,1):
-            prev_row,prev_c=center_row,center
-            for radius in radii:
-                tau=polarity*radius
-                if not all("chi" in prev_row.get("rays",{}).get(key,{})
-                           for key in ("negative","positive")):
+        targets=opts.get("schur_tracked_rays",["negative","positive"])
+        if isinstance(targets,dict):
+            targets=targets.get(str(group),["negative","positive"])
+        if not targets or any(name not in ("negative","positive") for name in targets):
+            raise ValueError("at least one named primary ray must be tracked")
+        polarities=opts.get("schur_polarities",[-1,1])
+        if any(p not in (-1,1) for p in polarities):
+            raise ValueError("scan polarities must be -1 or 1")
+        doc.update(tracked_rays=targets,starting_endpoints={},rejected_trials=[],stopped_directions=[])
+        if continuation is None:
+            anchors={name:dict(x=obs["x"],q=.042) for name,obs in observed.items()}
+            anchors.setdefault("negative",dict(x=-.12,q=.042))
+            anchors.setdefault("positive",dict(x=.12,q=.042))
+            center_row,center=read(0.,center,anchors)
+            append(center_row)
+            starts={p:center_row for p in polarities}
+        else:
+            prior,_=continuation
+            starts={}
+            source_rows=list(prior.get("rows",[]))
+            source_rows.extend(prior.get("starting_endpoints",{}).values())
+            for p in polarities:
+                eligible=[row for row in source_rows if p*row["parameter"]>0 and
+                          row.get("role")!="bracket_refinement" and
+                          row.get("spectral_fit",{}).get("converged") and
+                          all("chi" in row.get("rays",{}).get(key,{}) for key in targets)]
+                if not eligible:
+                    raise ValueError("no completed source endpoint for requested polarity "+str(p))
+                starts[p]=max(eligible,key=lambda row:p*row["parameter"])
+        doc["starting_endpoints"]={str(p):row for p,row in starts.items()}
+        save()
+
+        def read_trial(tau,cguess,anchor_row):
+            try:
+                return read(tau,cguess,anchor_row.get("rays",{}))
+            except (ArithmeticError,ValueError,OverflowError,np.linalg.LinAlgError) as err:
+                return dict(parameter=tau,status="trial failed",error=repr(err)),None
+
+        def continuity(left,row):
+            if not row.get("spectral_fit",{}).get("converged"):
+                return "four spectral equations unresolved"
+            for name in targets:
+                a=left.get("rays",{}).get(name,{})
+                b=row.get("rays",{}).get(name,{})
+                if "chi" not in a or "chi" not in b:
+                    return "tracked mixed ray missing: "+name
+                if a["H_kk"]*b["H_kk"]<=0:
+                    return "transverse quartic Hessian changed sign: "+name
+                if b["anchor_distance"]>float(opts.get("schur_max_ray_motion",.045)):
+                    return "mixed ray moved beyond the local step: "+name
+                separation=b["nearest_ray_separation"]
+                if separation is not None and b["anchor_distance"]>.45*separation:
+                    return "alternative mixed ray too close at this step: "+name
+            return None
+
+        def refine(a,b,name):
+            bracket=dict(ray=name,endpoints=[a["parameter"],b["parameter"]],
+                chi=[a["rays"][name]["chi"],b["rays"][name]["chi"]],
+                H_kk=[a["rays"][name]["H_kk"],b["rays"][name]["H_kk"]],
+                scope="numerical same-ray sign bracket")
+            doc["numerical_brackets"].append(bracket)
+            for _ in range(int(opts.get("schur_bracket_iterations",5))):
+                tau=(a["parameter"]+b["parameter"])/2
+                guess=(np.asarray(a["coefficients"],dtype=LD)+np.asarray(b["coefficients"],dtype=LD))/2
+                mid,_=read_trial(tau,guess,a)
+                reason=continuity(a,mid)
+                if reason or "chi" not in mid.get("rays",{}).get(name,{}):
+                    bracket["refinement_stop"]=reason or "bracket ray was not resolved"
                     break
-                guess=prev_c+LD(tau-prev_row["parameter"])*direction
-                row,c=read(tau,guess,prev_row["rays"])
-                append(row)
-                for key in ("negative","positive"):
-                    a=prev_row["rays"][key]
-                    b=row.get("rays",{}).get(key,{})
-                    if "chi" in b and a["chi"]*b["chi"]<0:
-                        doc["numerical_brackets"].append(dict(ray=key,
-                            endpoints=[prev_row["parameter"],tau],
-                            chi=[a["chi"],b["chi"]],H_kk=[a["H_kk"],b["H_kk"]],
-                            s0=[a["balanced_s"],b["balanced_s"]],
-                            anchor_distance=b["anchor_distance"],
-                            scope="same tracked ray, endpoint diagnostic only"))
-                prev_row,prev_c=row,c
-        doc["status"]="four-spectrum numerical scan finished; no exact fifth/seventh double root asserted"
+                mid["role"]="bracket_refinement"
+                append(mid)
+                if a["rays"][name]["chi"]*mid["rays"][name]["chi"]<=0:
+                    b=mid
+                else:
+                    a=mid
+            bracket["refined_endpoints"]=[a["parameter"],b["parameter"]]
+            bracket["refined_chi"]=[a["rays"][name]["chi"],b["rays"][name]["chi"]]
+            bracket["best"] = min((a,b),key=lambda r:abs(r["rays"][name]["chi"]))["parameter"]
+            save()
+
+        default_radii=[.015,.04,.08] if continuation is None else [.2,.4,.8,1.2]
+        radii=sorted({abs(float(r)) for r in opts.get("schur_radii",default_radii) if r})
+        max_step=float(opts.get("schur_max_step",.20))
+        min_step=float(opts.get("schur_min_step",.003))
+        if not 0<min_step<=max_step:
+            raise ValueError("invalid adaptive step lengths")
+        for polarity in polarities:
+            prev=starts[polarity]
+            prev_c=np.asarray(prev["coefficients"],dtype=LD)
+            stopped=False
+            for radius in radii:
+                target=polarity*radius
+                while polarity*(target-prev["parameter"])>1.e-13:
+                    requested=polarity*min(max_step,abs(target-prev["parameter"]))
+                    step=requested
+                    while True:
+                        tau=prev["parameter"]+step
+                        row,c=read_trial(tau,prev_c+LD(step)*direction,prev)
+                        reason=continuity(prev,row)
+                        if reason is None:
+                            row["step_from"]=prev["parameter"]
+                            append(row)
+                            for name in targets:
+                                if prev["rays"][name]["chi"]*row["rays"][name]["chi"]<0:
+                                    refine(prev,row,name)
+                            prev,prev_c=row,c
+                            break
+                        doc["rejected_trials"].append(dict(parameter=tau,from_parameter=prev["parameter"],
+                            reason=reason,status=row["status"],error=row.get("error"),
+                            spectral_fit=row.get("spectral_fit"),
+                            rays={name:{k:v for k,v in rr.items() if k in
+                                ("x","q","chi","H_kk","anchor_distance","nearest_ray_separation")}
+                                for name,rr in row.get("rays",{}).items()}))
+                        save()
+                        if abs(step)/2<min_step:
+                            doc["stopped_directions"].append(dict(polarity=polarity,
+                                last_accepted=prev["parameter"],requested=target,reason=reason))
+                            stopped=True
+                            break
+                        step/=2
+                    if stopped:
+                        break
+                if stopped:
+                    break
+        doc["status"]=("four-spectrum numerical scan reached a local continuation limit"
+                       if doc["stopped_directions"] else "four-spectrum numerical scan finished")
     except (ValueError,ArithmeticError,OverflowError,np.linalg.LinAlgError) as err:
         doc["status"]="four-spectrum numerical scan incomplete"
         doc["error"]=repr(err)
@@ -308,6 +436,7 @@ if __name__=="__main__":
         parser.add_argument("--"+key,type=Path,required=True)
     for key in ("negative","positive"):
         parser.add_argument("--"+key+"-action",type=Path)
+    parser.add_argument("--continuation",type=Path)
     parser.add_argument("--group",type=int,required=True)
     args=parser.parse_args()
     cfg=json.loads(args.config.read_text())
@@ -317,4 +446,8 @@ if __name__=="__main__":
         if path:
             observed[key]=_read_observation(json.loads(path.read_text()),
                                             source.get("selected",{}).get("epsilon"))
-    run(json.loads(args.static.read_text()),source,cfg,args.out,args.group,observed)
+    continuation=None
+    if args.continuation:
+        raw=args.continuation.read_bytes()
+        continuation=json.loads(raw),hashlib.sha256(raw).hexdigest()
+    run(json.loads(args.static.read_text()),source,cfg,args.out,args.group,observed,continuation)
