@@ -1,0 +1,5 @@
+# Independent review of the mirror-annulus argument
+
+I read the complete 5477-byte draft with SHA-256 a2becfdbb8ef9bc5f816f94c65c0d9dc0751962d4f3972bb331756ab7474a13f. For a continuous indefinite symmetric form q, the oriented area form labels its two null lines by opposite real eigenvalues of J. An orientation-reversing involution whose pullback preserves q up to a positive factor exchanges those lines. An oriented simple essential null circle trivializes its line along a generator, and hence on the annulus. The two oriented transverse lines assign the same sign to every intersection of the circle with its reflected circle. A fixed arc joining the two boundary components forces such an intersection, while the algebraic intersection pairing of closed curves in the annulus is zero. These steps require no uniqueness theorem for integral curves of a continuous line field.
+
+The geometric application must verify the fixed boundary-to-boundary arc. Invariance of the annulus under reflection by itself can exchange its two boundary circles and fix a core circle. Subject to that correction, the theorem excludes precisely the stated simple essential null circles.
