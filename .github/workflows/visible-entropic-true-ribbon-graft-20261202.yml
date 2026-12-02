@@ -99,12 +99,12 @@ jobs:
           try:
               runpy.run_path(str(source),run_name='__main__')
           finally:
+              if (result/'return.json').exists():
+                  (result/'summary.json').write_bytes((result/'return.json').read_bytes())
               cost=time.perf_counter_ns()-started
               receipt=dict(actual_entry_imports_and_output_ns=cost,source_commit=os.environ['GITHUB_SHA'],
                 source_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
-                timing_scope='Actual new scientific entry and its imports/report output; dependency install and artifact retrieval excluded; contained script timing is not additive')
-              if (result/'return.json').exists():
-                  (result/'summary.json').write_bytes((result/'return.json').read_bytes())
+                timing_scope='Actual new scientific entry, imports, report output and final summary copy; dependency install and artifact retrieval excluded; contained script timing is not additive')
               if (result/'summary.json').exists():
                   data=(result/'summary.json').read_bytes();doc=json.loads(data)
                   receipt.update(summary_sha256=hashlib.sha256(data).hexdigest(),summary_bytes=len(data),
