@@ -11,6 +11,8 @@ import hashlib
 import os
 import sys
 import subprocess
+import tempfile
+import zipfile
 from pathlib import Path
 import time
 
@@ -44,24 +46,38 @@ class PathSolver:
         self.s, self.options = shell, options
         self.W = shell.whitener(shell.gauge)
         self.whitened_natural_min = shell.last_whitened_min
-        self.frame_projection = self.W @ np.linalg.pinv(self.W)
+        normalized=shell.gauge/np.linalg.norm(shell.gauge,axis=1)[:,None]
+        self.frame_projection=np.eye(shell.size)-normalized.T@np.linalg.solve(normalized@normalized.T,normalized)
+        self._last_control=None
+
+    def control(self,degree,fixed):
+        # One cached chart bounds memory over a full phase cycle. For a
+        # fixed orientation the affine constraint Jacobian and every
+        # perturbation direction are exactly unchanged across C and h.
+        key=(degree,fixed)
+        if self._last_control is None or self._last_control[0]!=key:
+            offset,rows=self.s.projected_equator(np.deg2rad(degree))
+            indices=[0,1] if fixed else [1]
+            J=rows[indices]
+            A=J@self.W
+            correction=self.W@np.linalg.pinv(A)
+            D=self.W@null_space(A)
+            norm=None
+            if not fixed:
+                r=rows[0]@D
+                norm=np.linalg.norm(r)
+                D=D@np.column_stack((r/norm,null_space(r[None,:])))
+            self._last_control=key,(offset,rows,indices,J,A,correction,D,norm)
+        return self._last_control[1]
 
     def solve(self, seed, degree, target=None, spectrum=False, depth=0):
-        s, W = self.s, self.W
-        alpha = np.deg2rad(degree)
-        offset, rows = s.projected_equator(alpha)
-        controlled = [1] if target is None else [0,1]
-        rhs = np.array([0.] if target is None else [target,0.]) - offset[controlled]
-        J = rows[controlled]
-        A = J @ W
-        seed = self.frame_projection @ seed
-        x0 = seed + W @ np.linalg.pinv(A) @ (rhs-J@seed)
-        D = W @ null_space(A)
-        bounds = None
+        s,W=self.s,self.W
+        offset,rows,controlled,J,A,correction,D,norm=self.control(degree,target is not None)
+        rhs=np.array([0.] if target is None else [target,0.])-offset[controlled]
+        seed=self.frame_projection@seed
+        x0=seed+correction@(rhs-J@seed)
+        bounds=None
         if target is None:
-            r = rows[0] @ D
-            norm = np.linalg.norm(r)
-            D = D @ np.column_stack((r/norm, null_space(r[None,:])))
             amplitude = float(offset[0]+rows[0]@x0)
             if amplitude < 0:
                 x0 -= D[:,0]*(amplitude/norm)
@@ -125,7 +141,7 @@ class PathSolver:
         if target is not None and need_tangent and eigmin > 1.e-7:
             # Differentiate the fixed-section minimum with respect to C. Its
             # second derivative is the Schur complement of the section Hessian.
-            radial = W @ np.linalg.pinv(A)[:,0]
+            radial = correction[:,0]
             hr = action(radial)
             coupling = vec.T @ (test.T @ hr)
             radial_stiffness = float(radial@hr-np.sum(coupling**2/val))
@@ -175,12 +191,13 @@ class PathSolver:
 def arguments():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',required=True)
+    p.add_argument('--checkpoint-dir',type=Path,help='persistent scratch directory for resumable equilibrium states')
     p.add_argument('--grid-dir')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--case',default='H150:.6')
     p.add_argument('--level',default='pilot',choices=('pilot','coarse','medium','fine'))
     p.add_argument('--grid',help='override nr,nt,K,M')
-    p.add_argument('--kind',choices=('amplitude','cycle'),required=True)
+    p.add_argument('--kind',choices=('amplitude','cycle','all'),required=True)
     p.add_argument('--angles',default='0,30,45,60,90')
     p.add_argument('--intervals',type=int,default=12)
     p.add_argument('--step-deg',type=float,default=10)
@@ -196,6 +213,7 @@ def main():
     params_path=Path(__file__).resolve().parents[1]/'parameters/amplitude_4f20805d.json'
     params=json.loads(params_path.read_text())
     source=provenance(args.cache,(Path(__file__).name,))
+    source['parameter_sha256']=hashlib.sha256(params_path.read_bytes()).hexdigest()
     nr,nt,K,M=(map(int,args.grid.split(',')) if args.grid else params['levels'][args.level])
     size,h=args.case.split(':')
     if size not in ('H150','D150') or float(h)<=0 or args.intervals<2 or not 0<args.step_deg<=180:
@@ -204,59 +222,107 @@ def main():
     scale=1. if size=='H150' else params['D150_over_H150']
     shell=FreeShell(args.cache,nr,nt,K,M,float(h),scale=scale,grid_dir=args.grid_dir)
     solver=PathSolver(shell,args)
+    cases=('amplitude','cycle') if args.kind=='all' else (args.kind,)
+    for kind in cases:
+        run_kind(args,kind,shell,solver,source,start)
+
+
+def run_kind(args,kind,shell,solver,source,start):
+    nr,nt,K,M=shell.grid.nr,shell.grid.nt,shell.K,shell.M
+    size,h=args.case.split(':')
+    scale=shell.scale
     args.out.mkdir(parents=True,exist_ok=True)
-    tag=f'4f20805d-{args.kind}-{size}-h{float(h):g}-s{nr}u{nt}k{K}m{M}'
+    tag=f'4f20805d-{kind}-{size}-h{float(h):g}-s{nr}u{nt}k{K}m{M}'
     angles=list(map(float,args.angles.split(',')))
-    if args.kind=='amplitude':
+    if kind=='amplitude':
         tag+='-a'+'_'.join(f'{a:g}' for a in angles)+f'-n{args.intervals}'
     else:
         tag+=f'-step{args.step_deg:g}'
     dest=args.out/(tag+'.json')
     summary=dict(schema='q151-free-path-4f20805d-v1',size=size,h_mm=float(h),scale=scale,
                  nr=nr,nt=nt,K=K,M=M,n_coeff=shell.size,frame_rank=6,
-                 C0_mm=shell.natural_C,kind=args.kind,stationarity_gate=args.stationarity,
+                 C0_mm=shell.natural_C,kind=kind,stationarity_gate=args.stationarity,
                  intervals=args.intervals,step_deg=args.step_deg,raw_angles_deg=list(shell.angles),
                  family_frame_residuals={f'{a:g}':float(np.max(abs(shell.gauge@shell.phase_seed(a)))) for a in shell.angles},
                  exact_natural_zero_J=0.,reference='natural q151 A',states=[])
-    summary['provenance']=dict(**source,parameter_sha256=hashlib.sha256(params_path.read_bytes()).hexdigest(),
-        python=sys.version.split()[0],numpy=np.__version__,
-        settings={k:v for k,v in vars(args).items() if k not in ('out','cache','grid_dir')})
-    def record(x,obs,branch,index):
-        obs.update(branch=branch,index=int(index))
-        summary['states'].append(obs)
+    settings={k:v for k,v in vars(args).items() if k not in ('out','cache','grid_dir','checkpoint_dir')}
+    settings['kind']=kind
+    summary['provenance']=dict(**source,python=sys.version.split()[0],numpy=np.__version__,settings=settings)
+    identity=json.dumps([source['input_sha256'],source['script_sha256'],source['parameter_sha256'],
+                         settings,np.__version__],sort_keys=True)
+    signature=hashlib.sha256(identity.encode()).hexdigest()
+    summary['checkpoint_signature']=signature
+    cp=(args.checkpoint_dir or args.out)/(tag+'-checkpoints')/signature[:16]
+    cp.mkdir(parents=True,exist_ok=True)
+    if dest.exists():
+        old=json.loads(dest.read_text())
+        if old.get('checkpoint_signature')!=signature:
+            dest=args.out/(tag+'-'+signature[:12]+'.json')
+    summary['status']='in_progress'
+    summary['restored_states']=0
+    def write_summary():
         summary['runtime_s']=time.monotonic()-start
-        data=json.dumps(summary,separators=(',',':'),allow_nan=False)+'\n'
-        tmp=dest.with_suffix('.json.tmp');tmp.write_text(data);tmp.replace(dest)
-        cp=args.out/(tag+'-checkpoints')
-        cp.mkdir(exist_ok=True)
-        np.savez_compressed(cp/f'{branch}-{obs["degree"]:g}-{index}.npz',x=x)
-        print(f'{tag} {branch} alpha {obs["degree"]:g} C {obs["C_mm"]:.6f} U {obs["total_J"]:.8g} residual {obs["projected_gradient"]:.3g}',flush=True)
+        tmp=dest.with_suffix('.json.tmp')
+        tmp.write_text(json.dumps(summary,separators=(',',':'),allow_nan=False)+'\n')
+        tmp.replace(dest)
+    def point(seed,a,target,test,branch,index,parent,prior_C=None):
+        statefile=cp/f'{branch}-{a:g}-{index}.npz'
+        cached=False
+        if statefile.exists():
+            try:
+                with np.load(statefile,allow_pickle=False) as z:
+                    obs=json.loads(str(z['record']))
+                    x=z['x']
+                    cached=(str(z['parent'])==parent and x.shape==(shell.size,) and
+                            np.all(np.isfinite(x)) and obs['stationary'] and not obs['negative_modes'])
+            except (OSError,ValueError,EOFError,KeyError,zipfile.BadZipFile):
+                cached=False
+        if cached:
+            summary['restored_states']+=1
+        else:
+            x,obs=solver.solve(seed,a,target,test)
+            if (target is None and args.stability=='endpoints' and not test and prior_C is not None
+                    and abs(obs['C_mm']-prior_C)>.12*shell.natural_C):
+                x,obs=solver.solve(seed,a,None,True)
+            obs.update(branch=branch,index=int(index))
+            with tempfile.NamedTemporaryFile(dir=cp,suffix='.tmp',delete=False) as f:
+                name=f.name
+                try:
+                    np.savez_compressed(f,x=x,parent=parent,record=json.dumps(obs,allow_nan=False))
+                except BaseException:
+                    Path(name).unlink(missing_ok=True)
+                    raise
+            os.replace(name,statefile)
+        summary['states'].append(obs)
+        if not cached:
+            write_summary()
+            print(f'{tag} {branch} alpha {a:g} C {obs["C_mm"]:.6f} U {obs["total_J"]:.8g} residual {obs["projected_gradient"]:.3g}',flush=True)
+        return x,obs,hashlib.sha256(x.tobytes()).hexdigest()
 
-    if args.kind=='amplitude':
+    if kind=='amplitude':
         for a in angles:
             targets=shell.natural_C*np.linspace(1.,0.,args.intervals+1)
             histories=[('from-full',targets,shell.phase_seed(a))]
             if args.histories=='both':
                 histories.append(('from-revolution',targets[::-1],shell.enrichment_seed('revolution_minus_natural')))
             for name,path,x in histories:
+                parent=f'initial-{name}-{a:g}'
                 for i,target in enumerate(path):
                     test=args.stability=='all' or (args.stability=='endpoints' and i in (0,len(path)-1))
-                    x,obs=solver.solve(x,a,float(target),test)
-                    record(x,obs,name,i)
+                    x,obs,parent=point(x,a,float(target),test,name,i,parent)
     else:
         count=int(np.ceil(180./args.step_deg))
         degs=np.linspace(0.,180.,count+1)
         x=np.zeros(shell.size)
+        parent='natural-A'
         for name,path in [('forward',degs),('return',degs[::-1])]:
             prior=None
             for i,a in enumerate(path):
                 test=args.stability=='all' or (args.stability=='endpoints' and abs(a%90.)<1e-10)
-                old=x.copy()
-                x,obs=solver.solve(x,a,None,test)
-                if args.stability=='endpoints' and not test and prior is not None and abs(obs['C_mm']-prior)>.12*shell.natural_C:
-                    x,obs=solver.solve(old,a,None,True)
-                record(x,obs,name,i)
+                x,obs,parent=point(x,a,None,test,name,i,parent,prior)
                 prior=obs['C_mm']
+    summary['status']='complete_solver_grid'
+    write_summary()
     with dest.with_suffix('.csv').open('w',newline='') as f:
         writer=csv.DictWriter(f,fieldnames=list(summary['states'][0]))
         writer.writeheader();writer.writerows(summary['states'])
