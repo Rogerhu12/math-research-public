@@ -48,3 +48,5 @@ R935全时Gauss有理双图、共同torsionfree Γ消元及任意平滑零集的
 cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整共同联络/真实位场并交叉核帽盖；constructive接真正保护带与完整Killing/全材；root独立审查、实际回报和native提交。每结论立推，NFF立pull --rebase再推，直到README全部满足再收尾。
 
 [非metric共同联络到真实全S²位场](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)8962b536完整证明根审通过：先用GL3两极发展再全局Hodge积分，真实Gram由metricity一阶缺陷与完整曲率统一控制；C³系数随t连续保证实际Y在C²连续。并未给出实际小残差/嵌入/reach，下一步接真实新affine全域场。
+
+新规范锥口ff0c11b2源已根全文审，首次canonical-conical-ports配置只消费actual global46929729200/summary0c8d3140；两个新口+可缩第三口，11³系数/13holdouts/49切片并独立DOP，最多9个新第五态，退化分母单记。H4B与所需正挠率4腰宽同积分读，旧宏腰式仅条件。未重旧18条路径。
