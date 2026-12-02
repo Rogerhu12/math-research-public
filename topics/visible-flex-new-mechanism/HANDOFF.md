@@ -25,6 +25,8 @@
 
 - [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。继续常挠率非圆 S1 载体的正则闭合与真实帽型。
 
+- [R938 真正方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)已证：从原F0出发的整条闭面路径，严格原dA、belt metric、原双幅、全时reach≥.235；终轴高<.888、真实反向横向行程≥.265，保长轴端。原J/完整极距及全g仍未匹配；继续补真实测地线场。
+
 ## 继承的其他真实末态
 
 H118 [18路54级同载精化](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md)：ray2/.003 同 g/时域误差 6.67e−7→1.33e−7→2.29e−8，但严格材约 .00136D；六宏载材>.3D而 g/厚失败。不得用缩载代替固定载加密。H116 三 exact+三 binary 初厚≥.102D，未推广至宏载。
