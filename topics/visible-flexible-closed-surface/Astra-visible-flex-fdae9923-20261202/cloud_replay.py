@@ -95,7 +95,8 @@ def main(args):
                     continue
                 if "grids" in item:
                     item["peaks"] = {key: max(q[key] for q in item["grids"])
-                         for key in ("gram", "gauss", "curvature", "branch")}
+                         for key in ("gram", "gauss", "curvature", "branch")
+                         if item["grids"] and all(key in q for q in item["grids"])}
                     del item["grids"]
                 if "initial" in item and isinstance(item["initial"], list) and all(isinstance(q, dict) for q in item["initial"]):
                     item["initial_peaks"] = {key: max(q[key] for q in item["initial"])

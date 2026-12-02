@@ -1,21 +1,24 @@
 # Astra-visible-flex-fdae9923-20261202 — 持续接续
 
-未完成，继续。全部根/题规矩与旧接续材料已读。完成门：闭连通C²、时间空间C²连续；同一全g全域全时≤1ppm并实际径角时加密趋求解容差；全E(3)材料≥.05D、δE>0、全时reach≥.1D、多时真实<5MB网格；然后更强幅度/严格存在。每结论推；NFF立即pull--rebase循环；至少每小时真实pull、每pull比两README，只读变化并记全SHA。保留2f975。再生阵列/日志/网格不入Git或Release；H<10KB、topic<200MB。
+未完成，继续。根/题全部规矩及旧接续已读。门：闭连通C²、时空C²连续；同一全g全域全时≤1ppm且真径角时加密趋容差；全E(3)材料≥.05D、δE>0、全时reach≥.1D、多时真网<5MB；再强幅度/严证。每结论推，NFF立刻pull--rebase循环；每小时真pull并比两README、只读变化记SHA。保留2f975。再生数组/日志/网格不入Git/Release/artifact/cache。H<10KB/topic<200MB。
 
-## 当前工作
+## 当前
 
-- 原R9009全g：R9018 faf0五带零始可重放，自身8192×768全管。R9022 ea21八档contacts48字节一致、自身管，reach>.12592746/D<1.256518/材料>.05499D；独立Gram.00282739。R9023五个真Kg根各唯一，保一jet精确K及K_y、曲率凸界+C1小另外付reach，已推e62584cd5；未排其外额外根。
-- 同g真96径/12角6975嵌套，六旧网加两新网，7步135919八网Gram.0026720941/Gauss3.66390；geometry独立1401×384为.0026719899/κ7.596824/678正纬0错，自身管在跑。第8及续03此前反复137；v6分开两次LP后已实际验收新9e57。v3已发布；v4同网mmap约164MB；v5在第二LP137；v6把两个LP和八网验收再拆，从135919续contacts45/active800/trust4e−6，日志window-parabolic03b-linear/secondary/acceptance：α=.5，新coeff 9e57cd1c670af4f7228de0c7c688f9f91e9993a4f15977fd4b12a9e16bc64047，档fc443c7c5f5552b05892020fb409788ce1959709ee346dc9d7fe7468eca04a66；八网Gram.002670587922/Gauss3.625553，正支0错。自身管未付。旧01239是修支、Gram升.00356691，v1六步重放已归R9022。GL64真积分纠偏已付，不算下降。
-- 固定53d/53cc：R9019 a575全t reach/D<.09595918排除；d97e实际修κ2.675/1641ppm。R9020整赤道迹核/38f全圈全t Gauss及自身嵌入；R9021 d990整圈精确Gauss和1ppm长度障碍已推。9b94通过整体λ、弧长、横剪三Gram整圈全t精确，材料>.050065，但静片约6ppm；稿待存。真kg相容Cauchy双侧宽.12几何加密.455→.000191ppm，.192实际跨根最细.000097ppm；有边且局部像刚转。recover_current正在正K带边值配点，不再盲推。
-- 新全g0：R9017 2533完整g唯一高迹/固定有限时间次数阻碍；704c相位和d520初速实际扩展、CK两图应用已推fc7a7674c，无严格延拓管。d743三阶真实闭C²自身管.1265、D<1.260941/材料>.05756D/δE>0，g0自己固定，有限峰.006699；R9024七源已推4ceb0a5d2070bc7b3352780d797f506f4acaae02。79aa四参数新母线自身管.127、D<1.264978/材料>.05883D、g0峰.007486，R9025七源/结果已写本地，commit回执未返，不称已推；固定6阶g*真3→10阶整网4465→371ppm，内窗肩主峰，正修均值与XYZ。换g不记原g收敛。
-- geometry中央真根常曲率Cauchy圈a∈[1/40,1/32]，已复用R38/R459/R463，32→48→64实谱在.515处4.65e−7→6.87e−9，有边稿待存。现做真实闭Hermite肩+自身管。R9014旧双袖线已存，不重跑。
+- 原R9009固定全g：R9018 faf0零始重放、自身全管；R9022 ea21八步逐字节重放、自身全管，reach>.12592746/D<1.256518/材料>.05499D，独立Gram.00282739。R9023五真Kg根各唯一，保一jet精确K/K_y、曲率凸界+C1小另付reach，不排其他根。R9003–R9024均已推。
+- 同g真96径/12角6975维，保六旧网加两新网；七步135919八网Gram.0026720941，独立.0026719899/κ7.596824/正支0错，自身管未完。v6分两LP后第八真实9e57，α=.5，八网Gram.002670587922/Gauss3.625553/κ7.586071/支0错，完整SHA见eighth-position note，自身管未付。v3已发布；v4 mmap/v5/v6及split-LP源码仍本地。137未落盘方向不计场；GL64真积分纠偏不算下降。
+- 固定53d/53cc：R9019 a575全t reach/D<.09595918排除；R9020/21整圈迹核、38f/d990精确Gauss及1ppm长度障碍已推。9b94 λ+弧长横剪整圈三Gram精确、材料>.050065，但静片约6ppm、管未付，稿本地。真kg相容Cauchy宽.12加密.455→.000191ppm，.192跨根最细.000097ppm，仅有边。双正K带真实BVP各自闭初圈约.009，未闭返。新A=.15−.31t种子待全径实际射击。R75/77已有线性散射，不能重复。
+- 新完整g：R9017有限时间次数阻碍、704c/d520真非多项式相位及两图CK已存，无严证延拓管。R9024 d743自身管.1265、D<1.260941/材料>.05756D，新g0峰.006699。R9025 79aa自身管.127、D<1.264978/材料>.05883D、新g0峰.007486；七源/结果本地commit未回执，不称已推。固定6阶g*真3→10阶4465→371ppm；新单调内半输入去基准正K肩，闭壳实采Gram.0122待Linux独立算，不借旧g/管。
+- 中央真根常κCauchy圈实际32/48/64谱局部4.65e−7→6.87e−9，闭Hermite肩劣化。新m6变κ闭圈依赖原g严格rho_s窄区间；独立central_speed/integer消费者待实跑。实际X_ss=a n肩保持E/F，正做端口控制。CK用R38/459/463，平坦内入口已有R50，不重复。
 
-## 环境、交付和同步
+## 环境、交付、同步
 
-公开math-research-public部分克隆，私math-research-sync-v3。三2533 STL已真积分替换交付，各<5MB，见三网note，不是C²证明。失效/137/ENOSPC均已继续；只计原子验收档、只清本人可再生缓存。公私Git对象/pack已全校验回普通磁盘，无这些软链。私QUEUE本人并行进行中提交546515a203f37769b6757b9a7b2ad935741dcd76，最新真pull12:23:46 UTC至438b5d4831d5bd33392cd0392b86776693b1a17c，下次最迟13:23；两README差异空、状态仍在。公开R9022推872163c6，规则读f83dad2d，两README差异空。旧57252a6c/655e35de/19819b45、11:23及R9020首ENOSPC只fetch/read不计成功pull。
+三2533真积分STL已替换交付，各<5MB，非C²证。公私部分克隆位于math-research-public及math-research-sync-v3；只清本人再生缓存。13:03 UTC宿主失联，13:36仍无执行器；按根8/17小文本接口+公开Actions继续。恢复先核R9025本地commit，真pull合并API后存v6及未刊稿。
+私QUEUE本人并行进行中已登记并保留2f975。实际私pull 13:24:59至b6488f、13:28:53至aac88e，根不变且状态在；实际公pull13:25:01至a70735、13:28:54至05542f，两README不变。最新读规则blob：公根7995ed481ede27c17bd5bc67b80604612403a328，题0fcd0958b4c11d310601a8add083087d6c038b90，私根ed9da425aff9f33396e31bb43abfdf086c20f3f7。下次公私真pull目标14:20前。
+Actions46890687640/46891871082在日志PosixPath/缺gauss字段处失败；第二轮原四步子程序已运行但亲本未哈希验收。修汇总后再算，哈希失败不得继承证书。新中央CI从4ceb源直接算原g，无2533/faf0/ea21依赖。13:40 API核1da627，两README不变；API不冒称pull。旧57252/655e35/19819、11:23及R9020首ENOSPC只fetch/read。
 
-## 已读/同步完整提交身份
+## 已读、同步及登记的完整身份
 
+4ceb0a5d2070bc7b3352780d797f506f4acaae02
 546515a203f37769b6757b9a7b2ad935741dcd76
 438b5d4831d5bd33392cd0392b86776693b1a17c
 6537408dfa8454af804f3d91f109f83416f20feb
@@ -126,19 +129,18 @@ f83dad2d728c24c41d18ca0adde97c3c13bb430f
 872163c6a69500131e85b5d39efbfcfc3dee303f
 fc7a7674c7f1021b8501e85984fcb3f5b0bc5d2f
 0372a77ddf3848245da0da61eb2da76b5d06d8eb
-
-- 公开pull 12:56:52 UTC：`d121a811e93f7c4ddafd7bf4d6002b15553375f4`；两README差异空。
-
-- 公开pull 13:00:13 UTC：`ba2d7b11c19e711c323d10d8dfc52eda358b6309`；两README差异空。
-
-- 公开pull 13:00:27 UTC：`ded461fcdf1f0a640e679eb5fa2e9d87d108cc30`；两README差异空。
-
-- 公开pull 13:00:40 UTC：`09a670c4102b620deda6832a1651577588af623e`；两README差异空。
-
-- 公开pull 13:00:54 UTC：`5e90ace3fe2e6ff164d9255310aea6ff631b7f1d`；两README差异空。
-
-13:03 UTC执行器/终端明确unavailable，保留本地写入，继续推导并按根规矩8/17回退小文本接口。公开API核至cae73054d2cbab7d21641cad2010e8f03ea6893c，两README blob与最后真实pull一致；私API核至6e45fade01f49d56552f1b4c569efe6906cd0ff5，根README不变且QUEUE本人进行中仍在。API检查不冒称git pull；环境恢复先核本地R9025 commit状态再真实pull。正准备公开Actions复算已发表源。
-
-13:17 UTC公开API核读ab6c8ee980f8acca80778dc4d4c0d3d663909e24，两README blob不变；不记真实pull。cloud_replay.py/本仓库workflow启动原链全部哈希核，再同g保八网继续。实际run待回执。
-
-本次API重试核读0d9ea0f9e38859f1b5b3ee53b7ffda80fe9e4ff7；两README不变，未冒称本地pull。
+d121a811e93f7c4ddafd7bf4d6002b15553375f4
+ba2d7b11c19e711c323d10d8dfc52eda358b6309
+ded461fcdf1f0a640e679eb5fa2e9d87d108cc30
+09a670c4102b620deda6832a1651577588af623e
+5e90ace3fe2e6ff164d9255310aea6ff631b7f1d
+cae73054d2cbab7d21641cad2010e8f03ea6893c
+6e45fade01f49d56552f1b4c569efe6906cd0ff5
+ab6c8ee980f8acca80778dc4d4c0d3d663909e24
+0d9ea0f9e38859f1b5b3ee53b7ffda80fe9e4ff7
+e62584cd5a0c789116b53c0bea790de84b6cdf9a
+b6488f6d579166c68dda53225bb437d47020ae16
+a70735e1b3ddfb5c5a15dce5d750bf6f68e7c860
+aac88edde065969021626aa588d3b51184a762bd
+05542ffa29c0120ceb8627ffac306208981eb1cc
+1da6275ab1386d9085998773b3f816ea215fcafd

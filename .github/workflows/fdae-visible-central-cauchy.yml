@@ -1,0 +1,62 @@
+name: Fdae original metric central Cauchy checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/fdae-visible-central-cauchy.yml
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/central_speed_consumer.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/central_m6_consumer.py
+permissions:
+  contents: read
+concurrency:
+  group: fdae-visible-central-cauchy
+  cancel-in-progress: false
+jobs:
+  original_metric_intervals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: '3.12.16'
+      - name: Install numerical runtime
+        run: python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Pull rules and calculate from immutable source
+        env:
+          OPENBLAS_NUM_THREADS: '1'
+          OMP_NUM_THREADS: '1'
+          MKL_NUM_THREADS: '1'
+        run: |
+          checkout="$RUNNER_TEMP/fdae-central-checkout"
+          git clone --filter=blob:none --no-checkout --single-branch --depth=1 https://github.com/Rogerhu12/math-research-public.git "$checkout"
+          git -C "$checkout" sparse-checkout init --no-cone
+          git -C "$checkout" sparse-checkout set /README.md /topics/visible-flexible-closed-surface/README.md
+          git -C "$checkout" checkout main
+          python -u - "$checkout" "$GITHUB_SHA" <<'PY'
+          import datetime,hashlib,json,os,pathlib,subprocess,sys
+          repo=pathlib.Path(sys.argv[1]);event=sys.argv[2]
+          def git(*a):
+              return subprocess.check_output(["git","-C",str(repo),*map(str,a)],text=True).strip()
+          source="4ceb0a5d2070bc7b3352780d797f506f4acaae02"
+          owner="topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202"
+          expected={"README.md":"7995ed481ede27c17bd5bc67b80604612403a328","topics/visible-flexible-closed-surface/README.md":"0fcd0958b4c11d310601a8add083087d6c038b90"}
+          old=git("rev-parse","HEAD");git("pull","--rebase","origin","main")
+          head=git("rev-parse","HEAD");rules={p:git("rev-parse","HEAD:"+p) for p in expected}
+          print(json.dumps(dict(actual_public_pull=head,utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),rules_unchanged=rules==expected,rule_blobs=rules)),flush=True)
+          if rules!=expected:
+              print(git("diff",old,head,"--",*expected),flush=True)
+              raise RuntimeError("README changed; review before further computation")
+          for commit in (source,event):git("fetch","--filter=blob:none","--depth=1","origin",commit)
+          work=pathlib.Path(os.environ["RUNNER_TEMP"])/"fdae-central-source";work.mkdir()
+          files=[n for n in git("ls-tree","--name-only",source+":"+owner+"/resonant-torus").splitlines() if n.endswith(".py")]
+          for name in files:
+              raw=subprocess.check_output(["git","-C",str(repo),"show",source+":"+owner+"/resonant-torus/"+name]);(work/name).write_bytes(raw)
+          hashes={}
+          names=("central_m6_consumer.py","central_speed_consumer.py")
+          for name in names:
+              raw=subprocess.check_output(["git","-C",str(repo),"show",event+":"+owner+"/"+name]);(work/name).write_bytes(raw);hashes[name]=hashlib.sha256(raw).hexdigest()
+          print(json.dumps(dict(source_commit=source,consumer_commit=event,source_hashes=hashes,retained_arrays="none")),flush=True)
+          for name in names:subprocess.run([sys.executable,"-u",str(work/name)],cwd=work,check=True)
+          print(json.dumps(dict(central_checks_completed=True,topic_complete=False)),flush=True)
+          PY
