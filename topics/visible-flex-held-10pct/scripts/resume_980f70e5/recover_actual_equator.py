@@ -10,10 +10,17 @@ from single_chart_mesh_inputs import check,read
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for name in ("source","paid","interior","controls","trial","out"):
-        p.add_argument("--"+name,type=Path,required=True)
+    for name in ("source","paid","interior","controls","trial","out","checkpoint"):
+        p.add_argument("--"+name,type=Path,required=name in ("trial","out"))
     a=p.parse_args()
-    record=read(a.trial);inc=read(a.controls)
+    record=read(a.trial)
+    if a.checkpoint:
+        check(a.checkpoint,record["arrays"])
+        with np.load(a.checkpoint) as z:
+            cf=z["core_frequencies"];c0=z["core0"];final=c0+z["core_direction"]
+        output(a,record,cf,c0,final,dict(checkpoint=sha(a.checkpoint)))
+        return
+    inc=read(a.controls)
     shoulder=a.paid/"shoulder/dirichlet-001"
     summary=read(shoulder/"summary.json")
     install_recorded(a.paid/"shoulder/regular-port-48.json",summary["port_file_sha256"])
@@ -32,11 +39,15 @@ def main():
     check(core,record["source_core"])
     beta=np.array([float.fromhex(v) for v in inc["amplitudes"][-len(ids):]])
     final=c0+dc@beta
+    provenance=dict(state=sha(shoulder/"state.npz"),physical=sha(shoulder/"physical.npz"),interior=sha(src),controls=sha(a.controls))
+    output(a,record,cf,c0,final,provenance)
+
+
+def output(a,record,cf,c0,final,provenance):
     gap=2*sum((Q(float(v)) for k,v in zip(cf,final) if k%4==2),Q(0))
     assert gap==Q(194523508268561975042715104714863,649037107316853453566312041152512)
-    data=dict(source=sha(Path(__file__)),source_core=sha(core),source_trial=record["arrays"],
-        original_tensor=record["original_shoulder"],state=sha(shoulder/"state.npz"),
-        physical=sha(shoulder/"physical.npz"),interior=sha(src),controls=sha(a.controls),
+    data=dict(source=sha(Path(__file__)),source_core=record["source_core"],source_trial=record["arrays"],
+        original_tensor=record["original_shoulder"],**provenance,
         frequencies=[int(v) for v in cf],original_coefficients=[float(v).hex() for v in c0],
         frozen_coefficients=[float(v).hex() for v in final],realized_axis_gap=str(gap))
     a.out.write_text(json.dumps(data,indent=2)+"\n")
