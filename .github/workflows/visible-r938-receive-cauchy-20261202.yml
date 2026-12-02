@@ -1,0 +1,52 @@
+name: Visible R938 receive completed Cauchy summary without recomputation 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-receive-cauchy-20261202.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Read only the selected scalar diagnostics from the existing artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,io,json,os,urllib.request,zipfile
+          url='https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15589197291/zip'
+          request=urllib.request.Request(url,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                                                   'Accept':'application/vnd.github+json'})
+          with urllib.request.urlopen(request,timeout=120) as response:
+              raw=response.read()
+          assert len(raw)==29012
+          assert hashlib.sha256(raw).hexdigest()=='476feccf8b618aed663ad930dacf890f34b73847313ba6ad498a0e79a7b91529'
+          archive=zipfile.ZipFile(io.BytesIO(raw))
+          body=archive.read('summary.json')
+          assert len(body)==204622
+          assert hashlib.sha256(body).hexdigest()=='fca916d157f69da23c02b55e1e67c2f31aa70ddc868c4c6b5792e182e6628ae5'
+          doc=json.loads(body)
+          print('CAUCHY_ORIGINAL_RECEIPT '+archive.read('receipt.json').decode(),flush=True)
+          print('CAUCHY_NUMERIC_DIGEST '+json.dumps({'numeric_sha256':doc['numeric_sha256'],
+                 'circle_all_levels':doc['circle_all_levels'],'new_scientific_evaluations':0}),flush=True)
+          for run in doc['runs']:
+              thresholds=run['first_curvature_threshold_samples']
+              selected=[]
+              for key,point in thresholds.items():
+                  before=[a for a in run['anchors'] if a['z']<=point[0]]
+                  after=[a for a in run['anchors'] if a['z']>=point[0]]
+                  selected.append({'threshold':key,'first_point':point,
+                    'previous_anchor':before[-1] if before else None,
+                    'next_anchor':after[0] if after else None})
+              print('CAUCHY_PHYSICAL_RETURN '+json.dumps({
+                 'shape':run['oval_time'],'angles':run['angles'],'radial_steps':run['radial_steps'],
+                 'finished_ring':run['finished_ring'],'extrema':run['extrema'],
+                 'thresholds':selected,'secants':run['secants'],
+                 'common_anchors':run.get('previous_level_common_anchors',[])[:10],
+                 'terminal':run['terminal'],'stop':run['stop']},separators=(',',':')),flush=True)
+          PY
