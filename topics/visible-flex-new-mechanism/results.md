@@ -154,3 +154,6 @@
 
 
 - **2026-12-02 / 已证明同材完整四阶**：[严格四未知根到全部四阶空间jet](results/R938-a-certified-nonrigid-fourth-order-spatial-jet-on-one-thick-closed-material.md)，初reach≥.235/D<2.181073；仍非有限闭flex。[函数式逆构造](results/R938-a-functional-inverse-construction-of-closed-inputs-with-an-exact-waist-mode.md)给真正闭初g和精确首模；[沿叶弧长两标量](results/two-leafwise-geometric-scalars-characterize-the-complete-marked-killing-flow.md)给全材料Killing等价及全相位误差。三条均完整证明。[第五/dual/实际半转真实返回与新全方程](notes/2026-12-02-actual-certified-fourth-jet-and-global-finite-inputs.md)均按实际限定，不冒完成。
+
+
+- **2026-12-02 / 全时间精确Gauss规约已证明**：[两全局曲率图、SL2有理形式及最高6d的真实Codazzi分子](results/R935-two-global-Gauss-charts-and-a-rational-all-time-Codazzi-numerator-on-the-mixed-sphere.md)。跨抛物线/脐点无除K，实际混合球|B|有正下；六Cartesian响应覆盖完整两自由束；≤7全局矩可由标量隐函数消掉。仍须真正解剩余两空间方程及全部有限几何门。
