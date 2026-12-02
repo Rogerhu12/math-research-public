@@ -416,13 +416,13 @@
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-      "executor_status": "Terminal restored; fresh partial checkout and local retry outside the full shared workspace. No original geometry hashes or mechanics gates changed.",
+      "executor_status": "Terminal available; local compact fields preserved, heavy native corrections resumed in Actions after repeated local signal-9 interruptions.",
       "private_clone": "blob:none retry using tree:0; read only, no edits",
       "accepted_new_results": [],
       "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
-      "private_latest_actual_pull": "db4e19755b8436303d10a2dc831518ec0b55a1cf",
-      "public_latest_actual_pull": "a5632ad25713a7e468e27670ed8d2e791af59671",
-      "root_readme_checked_utc": "2026-12-02T17:22:00Z",
+      "private_latest_actual_pull": "c510bc7155febdfd26444dd60b40debb0fa311fa",
+      "public_latest_actual_pull": "91f4482557f16f5231f36a99f37d5a2c35250880",
+      "root_readme_checked_utc": "2026-12-02T18:29:27.790969+00:00",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -441,20 +441,35 @@
         "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
         "parameters": "parameters/amplitude_batch_c813950b.json",
         "physical_jobs": 72,
-        "status": "queued; numerical success and all acceptance gates remain separate"
+        "status": "first two H150/.6/a30 spatial jobs started; all numerical and convergence gates remain separate"
       },
       "radial_folds": {
         "run_id": 46933018738,
         "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
         "parameters": "parameters/amplitude_fold_launch_c813950b.json",
         "physical_jobs": 8,
-        "status": "queued; prior Ritz results supply numerical initial values only"
+        "status": "five physical jobs started; first stable native sections exist, but no converged fold accepted"
       },
       "method_audits": {
         "polar_frame_run": 46930026060,
         "legacy_native_tangent_run": 46928089129,
         "dilation_derivative_run": 46918400625,
-        "scope": "Algorithm and control definitions verified; legacy area_eckart fields are not mixed with final polar_caps physics for convergence."
+        "scope": "Algorithm and control definitions verified; legacy area_eckart fields are not mixed with final polar_caps physics for convergence.",
+        "streamed_fold_jacobian": "results/amplitude_stability_c813950b/fold_jacobian_checks.json",
+        "fine_space_resource_estimate": "results/amplitude_stability_c813950b/f48_block_cost.json"
+      },
+      "native_recovery": {
+        "run_id": 46938303361,
+        "source_commit": "ebf6a7ad69d49e404cdea196db470dff6f229060",
+        "parameters": "parameters/amplitude_recovery_a30_c813950b.json",
+        "compact_source_commit": "6137217ba6607fa91a25406581e4f40afe3fd86a",
+        "native_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
+        "status": "queued; reconstruct 26 unaccepted compact candidates, then native checks with per-state preservation"
+      },
+      "thickness_scaling_reference": {
+        "script": "scripts/amplitude_scaling_c813950b.py",
+        "results": "results/thickness_scaling_reference_c813950b.json",
+        "scope": "algebraic reuse of accepted 46709564962 phase data and a conditional global-energy RMS comparison; no new equilibrium accepted"
       }
     },
     {

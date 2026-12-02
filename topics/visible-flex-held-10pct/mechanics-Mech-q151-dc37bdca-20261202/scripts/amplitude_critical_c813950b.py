@@ -12,6 +12,7 @@ continuum global minimum or monotone release all the way to C=0.
 import argparse
 import copy
 import hashlib
+import io
 import json
 import os
 from collections import defaultdict
@@ -197,12 +198,17 @@ class Corrector:
             self.initial_ch=args.restart_ch
         self.prov=provenance(args.parameters,args.cache)
         self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
+        if getattr(args,"native_jacobian",False):
+            module=Path(__file__).with_name("amplitude_fold_jacobian_c813950b.py")
+            self.prov["script_sha256"]["scripts/"+module.name]=digest(module)
         self.prov.update(control_signature=getattr(self.base,"control_signature",None),
                          native_quadrature=self.quad_config,readback=self.rb,
                          seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
                          seed_source=profile["source_commit"],seed_run=profile["run_id"])
         self.cache={}
         self.responses={}
+        self.jacobians={}
+        self.latest_tangent=None
         self.records=[]
         seed=min((v for v in profile["samples"] if v["stable_stationary"]),
                  key=lambda v:abs(v["C_mm"]-.5*(self.c0+self.c1)))
@@ -318,8 +324,8 @@ class Corrector:
             else:
                 x=seed.copy()
                 response=self.responses.get(near)
-                if projected and response is not None:
-                    x+=response*(c-near[0])
+                if projected and response is not None and np.array_equal(response[0],seed):
+                    x+=response[1]*(c-near[0])
                     initializer="native_fixed_C_sensitivity"
                 else:
                     initializer="projected_native_neighbour" if projected else "exact_anchor"
@@ -380,7 +386,9 @@ class Corrector:
             raise BranchFailure("conditional tangent lost positivity; classify transverse event independently")
         rec["k_N_per_mm"]=float(diag["d2U_dC2_N_per_mm"])
         if native:
-            self.responses[key]=diag["dX_dC"]
+            self.responses[key]=(x.copy(),diag["dX_dC"])
+            if getattr(self.args,"native_jacobian",False):
+                self.latest_tangent=(key,x.copy(),H)
         if restored is not None:
             rec["archived_native_recheck"]=dict(archive_state=restored[1]["archive_state"],
                     delta_U_J=rec["U_J"]-restored[1]["U_J"],delta_force_N=rec["force_N"]-restored[1]["force_N"],
@@ -399,6 +407,49 @@ class Corrector:
         if callback is not None:
             callback(x,rec,self.prov)
         return x,rec
+
+    def native_jacobian(self,c,h,dc,dh):
+        from amplitude_fold_jacobian_c813950b import reduced_jacobian
+        from amplitude_native_tangent import native_hessian_many
+        from amplitude_stability import section_diagnostics
+        key=(float(c),float(h))
+        x,r=self.section(c,h)
+        serialized=io.BytesIO()
+        np.save(serialized,x,allow_pickle=False)
+        state_sha=hashlib.sha256(serialized.getbuffer()).hexdigest()
+        cached=self.jacobians.get(key)
+        if cached is not None and cached[1].get("state_npy_sha256")==state_sha:
+            return cached
+        m=self.model(float(h))
+        if (self.latest_tangent is not None and self.latest_tangent[0]==key
+                and np.array_equal(self.latest_tangent[1],x)):
+            H=self.latest_tangent[2]
+        else:
+            H=native_hessian_many(m,[x],cache=self.args.cache,order=self.rb["order"],
+                                n_angle=self.rb["n_angle"],quadrature_config=self.quad_config)[0]
+            self.latest_tangent=(key,x.copy(),H)
+        stored_response=self.responses.get(key)
+        if stored_response is None or not np.array_equal(stored_response[0],x):
+            diag=section_diagnostics(H,m.G,m.A,self.args.alpha,m.reference_hessian,spectrum=False,return_response=True)
+            v=diag["dX_dC"]
+            if abs(diag["d2U_dC2_N_per_mm"]-r["k_N_per_mm"])>self.cfg["curvature_tolerance_N_per_mm"]:
+                raise ArithmeticError("archived curvature differs from the restored original-span Hessian")
+            self.responses[key]=(x.copy(),v)
+        else:
+            v=stored_response[1]
+        step=dc*self.cfg["fd_fraction_of_window"]
+        values,audit=reduced_jacobian(m,x,v,H,r["k_N_per_mm"],step,self.rb["order"],self.rb["n_angle"],self.quad_config)
+        a,b=values
+        d=np.array([dc,dh])
+        highest=np.maximum(np.abs(b[1])*d,self.cfg["curvature_tolerance_N_per_mm"])
+        ratio=np.abs(a[1]-b[1])*d/highest
+        audit.update(C_mm=c,h_mm=h,state_npy_sha256=state_sha,
+                     control_signature=m.control_signature,relative_half_step_change=ratio.tolist(),
+                     derivative_step_pass=bool(np.all(ratio<=self.cfg["derivative_relative_gate"])))
+        if r.get("native_quadrature_identity") and r["native_quadrature_identity"]!=audit["native_quadrature_identity"]:
+            raise ArithmeticError("fold Jacobian and constrained equilibrium use different original-span quadratures")
+        self.jacobians[key]=b,audit
+        return b,audit
 
     def verify_full_connection(self,h,c_min):
         """Independently descend in C from the prescribed full field on the pair side."""
@@ -443,6 +494,11 @@ class Corrector:
             return np.array([r["force_N"],dc*r["k_N_per_mm"]])
         delta=cfg["fd_fraction_of_window"]
         def jac(z):
+            if getattr(self.args,"native_jacobian",False):
+                jj,audit=self.native_jacobian(*coords(z),dc,dh)
+                if audit["derivative_step_pass"]:
+                    return np.array([1.,dc])[:,None]*jj*np.array([dc,dh])
+                audit["fallback"]="outer Jacobian recomputed from independently relaxed section differences"
             columns=[]
             for i in range(2):
                 zp,zm=z.copy(),z.copy()
@@ -475,6 +531,20 @@ class Corrector:
         result.update(dk_dC_N_per_mm2=float(Kc),dforce_dh_N_per_mm=float(Fh),
                       derivative_step_relative_change=dif.tolist(),
                       state=save(self.args.states,"critical_"+self.args.out.stem,x))
+        if getattr(self.args,"native_jacobian",False):
+            j,audit=self.native_jacobian(c,h,dc,dh)
+            # These are independent re-equilibrated differences in C and h.
+            shifts=[self.section(c,h+si*.5*delta*dh)[1]["k_N_per_mm"] for si in (-1,1)]
+            kh=(shifts[1]-shifts[0])/(delta*dh)
+            calculated=np.array([j[1,0],j[0,1],j[1,1]])
+            observed=np.array([Kc,Fh,kh])
+            dscale=np.array([dc**2,dh,dc*dh])
+            ratio=abs(calculated-observed)*dscale/np.maximum(abs(observed)*dscale,cfg["force_tolerance_N"])
+            result["native_directional_jacobian_check"]=dict(audit,independent=[float(v) for v in observed],
+                           relative_differences=ratio.tolist(),source="actual original-span re-equilibrated sections")
+            if (not audit["derivative_step_pass"] or max(ratio)>cfg["derivative_relative_gate"]):
+                result["status"]="candidate_directional_jacobian_or_equilibrated_difference_unresolved"
+                return result
         if np.any(dif>cfg["derivative_relative_gate"]) or min(abs(Kc)*dc**2,abs(Fh)*dh)<=cfg["force_tolerance_N"]:
             result["status"]="degenerate_or_unresolved_force_root"
             return result
@@ -568,6 +638,8 @@ class Corrector:
 
 
 def refine(args,cfg):
+    if getattr(args,"native_jacobian",False) and not getattr(args,"native",False):
+        raise ValueError("native-jacobian requires original-span corrected sections")
     cat=catalog(args.receipts,cfg)
     if abs(np.remainder(args.alpha+90.,180.)-90.)<1e-10:
         return dict(status="natural_A_has_no_finite_collapse_thickness",alpha_deg=args.alpha,size=args.size)
@@ -620,6 +692,8 @@ def refine(args,cfg):
         result=dict(status="continuation_unresolved",reason=str(exc))
     if corrector is not None:
         base.update(provenance=corrector.prov,conditioned_evaluations=corrector.records)
+        if getattr(args,"native_jacobian",False):
+            base["outer_jacobians"]=[audit for _,audit in corrector.jacobians.values()]
     return dict(base,candidate_window=window,level=profile["level"],level_order=profile["level_order"],
                 native_quadrature=profile.get("native_quadrature"),**result)
 
@@ -665,6 +739,7 @@ def main():
         if op=="refine":
             q.add_argument("--frame",choices=("polar_caps","area_eckart"),help="match the recorded body frame")
             q.add_argument("--external-candidate",type=Path,help="verified alternate Ritz fold.json, initialization only")
+            q.add_argument("--native-jacobian",action="store_true",help="compute the outer Jacobian from the exact tangent and one original-span directional pass")
             q.add_argument("--native",action="store_true",
                 help="use original-span corrected sections and consistent original-span Hessian; needed for mesh-level evidence")
             q.add_argument("--cache",type=Path,required=True)

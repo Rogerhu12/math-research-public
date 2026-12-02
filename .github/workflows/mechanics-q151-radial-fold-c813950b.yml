@@ -78,7 +78,7 @@ jobs:
             --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
             --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
             python "$FROZEN/scripts/run_radial_fold_c813950b.py" --alpha "$ANGLE" --level "$LEVEL" \
-            --cache "$RUNNER_TEMP/cache" --states "$RUNNER_TEMP/states" --out "$RUNNER_TEMP/output" --minutes 285 --resume "$RUNNER_TEMP/resume"
+            --cache "$RUNNER_TEMP/cache" --states "$RUNNER_TEMP/states" --out "$RUNNER_TEMP/output" --minutes 285 --resume "$RUNNER_TEMP/resume" --native-jacobian
       - name: Publish small receipts and hashes
         if: always()
         run: python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"

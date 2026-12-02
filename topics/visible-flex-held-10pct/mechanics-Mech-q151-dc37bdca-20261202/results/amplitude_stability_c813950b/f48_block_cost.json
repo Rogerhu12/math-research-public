@@ -1,0 +1,266 @@
+{
+  "scope": "local wall-clock samples only; no full L48 solve or full L48 assembly",
+  "openblas_threads": "1",
+  "script_sha256": {
+    "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "check_f48_cost_c813950b.py": "dd9acb12781bc54d11ac544037488fbdd5b843cc0cabf2a1545ae92b9c46726e"
+  },
+  "inputs": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "rules": {
+    "rule": {
+      "angular_rule": "cell_gauss",
+      "angular_cells": 64,
+      "angular_order": 4,
+      "radial_common_n": 48,
+      "peak_n_angle": 512,
+      "radial_order": 4,
+      "peak_angular_rule": "uniform"
+    },
+    "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+    "positive_axis_sha256": {
+      "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+      "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+      "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+      "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+      "cap_q": "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+      "cap_wq": "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88"
+    },
+    "peak_rule_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+    "peak_axis_sha256": {
+      "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+      "cap_q": "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+    },
+    "positive_angles": 256,
+    "peak_angles": 512,
+    "radial_points": {
+      "shoulder": 3500,
+      "cap": 332
+    },
+    "cap_lower_radius_model": 1e-09,
+    "hash_encoding": "contiguous little-endian float64 axes"
+  },
+  "peak_RSS_MiB": 153.67578125,
+  "structural": {
+    "n": 48,
+    "m": 64,
+    "scalar_local_adjacency_nnz": 144338,
+    "vector_H_upper_nnz": 1806178,
+    "CSC_MiB": 20.704669952392578,
+    "scalar_surrogate_LU_nnz": 860008,
+    "block_vector_factor_estimate_MiB": 88.57809448242188
+  },
+  "configs": [
+    {
+      "n": 12,
+      "m": 16,
+      "source_stride": 8,
+      "n_points": 58880,
+      "n_unknowns": 574,
+      "dense_natural_and_enrich_GiB": 0.2053070068359375,
+      "initial_concat_existing_and_new_GiB": 0.410614013671875,
+      "native_sample_blocks": [
+        {
+          "chart": "shoulder",
+          "design_s": 0.16700425700400956,
+          "hkernel_s": 0.6812442609952996,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 27664
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.2467969719946268,
+          "hkernel_s": 0.5227137420006329,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7512.01953125,
+          "partial_H_nnz": 21097
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.24808009900152683,
+          "hkernel_s": 0.5156152550043771,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7512.01953125,
+          "partial_H_nnz": 21097
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.15974863399605965,
+          "hkernel_s": 0.5072412720037391,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6750.01953125,
+          "partial_H_nnz": 12505
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.16230730499955826,
+          "hkernel_s": 0.4586167919987929,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6792.01953125,
+          "partial_H_nnz": 12505
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.1704105620010523,
+          "hkernel_s": 0.4053548059964669,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6792.01953125,
+          "partial_H_nnz": 12505
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "m": 32,
+      "source_stride": 4,
+      "n_points": 233472,
+      "n_unknowns": 2254,
+      "dense_natural_and_enrich_GiB": 0.8140869140625,
+      "initial_concat_existing_and_new_GiB": 1.628173828125,
+      "native_sample_blocks": [
+        {
+          "chart": "shoulder",
+          "design_s": 0.16726789699896472,
+          "hkernel_s": 0.5532301470011589,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 54544
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.22848416199849453,
+          "hkernel_s": 0.4990641609983868,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 54544
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.12234123000234831,
+          "hkernel_s": 0.24150529599864967,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 54544
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.06874569700448774,
+          "hkernel_s": 0.20300385299924528,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6750.01953125,
+          "partial_H_nnz": 23641
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.07543420200090623,
+          "hkernel_s": 0.21108365600230172,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6792.01953125,
+          "partial_H_nnz": 23641
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.08883905399852665,
+          "hkernel_s": 0.6079582520033,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7512.01953125,
+          "partial_H_nnz": 40825
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "m": 64,
+      "source_stride": 2,
+      "n_points": 927744,
+      "n_unknowns": 9070,
+      "dense_natural_and_enrich_GiB": 3.23492431640625,
+      "initial_concat_existing_and_new_GiB": 6.4698486328125,
+      "native_sample_blocks": [
+        {
+          "chart": "shoulder",
+          "design_s": 0.09824415000184672,
+          "hkernel_s": 0.27908854599809274,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 108304
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.1107655279993196,
+          "hkernel_s": 0.2419106540037319,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 108304
+        },
+        {
+          "chart": "shoulder",
+          "design_s": 0.12270999899919843,
+          "hkernel_s": 0.25087810400145827,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 108304
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.07588099699933082,
+          "hkernel_s": 0.22053044300264446,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 6750.01953125,
+          "partial_H_nnz": 45913
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.15530846099863993,
+          "hkernel_s": 0.331970186001854,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7512.01953125,
+          "partial_H_nnz": 80281
+        },
+        {
+          "chart": "cap",
+          "design_s": 0.07663135299662827,
+          "hkernel_s": 0.2840048710058909,
+          "nodes": 1024,
+          "design_bytes_per_positive_node": 7800.01953125,
+          "partial_H_nnz": 108304
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "m": 64,
+      "source_stride": 4,
+      "n_points": 491520,
+      "n_unknowns": 9070,
+      "dense_natural_and_enrich_GiB": 1.7138671875,
+      "initial_concat_existing_and_new_GiB": 3.427734375
+    },
+    {
+      "n": 48,
+      "m": 64,
+      "source_stride": 8,
+      "n_points": 272384,
+      "n_unknowns": 9070,
+      "dense_natural_and_enrich_GiB": 0.94976806640625,
+      "initial_concat_existing_and_new_GiB": 1.8995361328125
+    },
+    {
+      "n": 48,
+      "m": 64,
+      "source_stride": 16,
+      "n_points": 163840,
+      "n_unknowns": 9070,
+      "dense_natural_and_enrich_GiB": 0.5712890625,
+      "initial_concat_existing_and_new_GiB": 1.142578125
+    }
+  ]
+}

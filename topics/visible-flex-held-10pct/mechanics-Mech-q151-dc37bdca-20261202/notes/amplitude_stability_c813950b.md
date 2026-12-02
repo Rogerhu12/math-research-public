@@ -63,3 +63,19 @@ $$
 [临界工具](../scripts/amplitude_critical_c813950b.py) · [参数](../parameters/amplitude_critical_c813950b.json) · [解析折叠回归](../scripts/check_radial_event_c813950b.py)
 
 外部 K12 Ritz 的 `q151-local-radial-fold-v1` 回执可经 `--external-candidate` 提供有限初值。这套模型以轴对称回转参考面积和位置模板在全壳作六行配准，在两条近赤道 Gauss 纬圈读双谐波；这些回执不作为生产极帽规范的结果或验收。工具保存原回执 SHA-256、源码与运行号，并在自己的几何、材料环、体架和网格上重新求解与检验。`--frame polar_caps` 显式选生产体架，旧回执归 `area_eckart`；含 Fourier 富集的数值网格写成 `n,m,quad,source_stride,radial_refine,family_order`。
+
+## 折叠点的方向导数
+
+在固定方位的正定截面上令 $v=\partial_C x$，由前述带边方程求得。在固定 $C$ 下的 $x_h=\partial_h x$ 满足 $Bx_h=0$ 和 $Hx_h+B^T\lambda_h=-g_h$。$g_h$ 是保持材料场不动时梯度对物理厚度的导数。由 $U=hM+h^3D$，可在原积分核只将膜、弯曲权重分别替换为 $c_m/h,3c_b/h$。计算 $F=e\cdot g_q$、$K=v^THv$ 的 Jacobian 时，$Hv$ 属于约束行空间，而 $\partial_Cv$ 和 $\partial_hv$ 都在零控制的切空间内，故
+
+$$
+F_C=K,\quad F_h=v^Tg_h,\qquad
+K_C=v^Tt,\quad K_h=v^TH_hv+x_h^Tt,\qquad
+t=\nabla_x^3 U[\cdot,v,v].
+$$
+
+命令行选项 `--native-jacobian` 用现有真 Hessian 的带边解与一次附加原跨度积分组装上述四项。对每个材料块，在 $x\pm\varepsilon v+i\delta v$ 求势能梯度，将虚部除以 $\delta$ 作居中差，得到向量 $t$。同一遍积分重复 $\varepsilon/2$ 并记录变化。因三阶导对称，$x_h$ 在流式积分结束后求解即可。同一点 $x+i\delta v$ 用厚度导数权重计算 $g_h$ 和 $v^TH_hv$。中间差分使用材料系数上的切向预测；最终验收另用真正重新松弛的截面检查 $K_C,F_h,K_h$，并核对双根所在侧的极小、鞍点和能量差。
+
+制造势能的已知折叠 $(C,h)=(0.7,0.5)$ 由上述联立导数复得；在 H150 原肩部 30 个材料积分点，用独立组装的完整 Hessian 差分核对局部三阶方向向量，相对差约 $8.6\times 10^{-12}$。对应小回执见 [方向导数核查](../results/amplitude_stability_c813950b/fold_jacobian_checks.json)。该块测不含整壳临界厚度。
+
+48×64 共 9070 个系数。各子午向和角向三次样条的局部支撑限制了真 Hessian 的稀疏结构。含 28 个全域富集后，结构上界为 1,806,178 个非零项；双精度、32 位索引的 CSC 约 20.7 MiB。标准正权物理积分仍为 1,961,984 个点。紧凑网格若用原肩部跨距步幅 2，一次构建含 927,744 个点的体导数设计矩阵，需要数 GiB；该矩阵可逐块计算或用较稀的预条件积分。相邻空间验收仍需在同一原跨度规则上检查能量、余力、原 Hessian 和局部事件。[真实材料分块计时与结构计数](../results/amplitude_stability_c813950b/f48_block_cost.json)

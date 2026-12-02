@@ -48,7 +48,7 @@ def run(a):
                     source_stride=level["source_stride"],radial_refine=level.get("radial_refine",1),**args)
     model.use_tangent_predictor=production.get("use_tangent_predictor",False)
     prov=provenance(production_path,a.cache)
-    for filename in (Path(__file__).name,"amplitude_critical_c813950b.py"):
+    for filename in (Path(__file__).name,"amplitude_critical_c813950b.py","amplitude_fold_jacobian_c813950b.py"):
         prov["script_sha256"]["scripts/"+filename]=digest(Path(__file__).with_name(filename))
     prov["parameter_sha256"][a.request.name]=digest(a.request)
     prov["parameter_sha256"][cfg_path.name]=digest(cfg_path)
@@ -69,7 +69,7 @@ def run(a):
         changed={k:{"prior":prior["script_sha256"].get(k),"current":v} for k,v in prov["script_sha256"].items()
                  if prior["script_sha256"].get(k)!=v}
         permitted={"scripts/"+s for s in ("amplitude_native_polish.py","amplitude_stability.py",
-                   "amplitude_critical_c813950b.py",Path(__file__).name)}
+                   "amplitude_critical_c813950b.py","amplitude_fold_jacobian_c813950b.py",Path(__file__).name)}
         # This exact audited change releases temporaries sooner in FreeShell.__init__.
         # Keep the rule directional and still re-evaluate every resulting native field.
         core="scripts/amplitude_free_spline.py"
@@ -171,7 +171,7 @@ def run(a):
     param=SimpleNamespace(receipts=[seedfile],parameters=cfg_path,out=a.out/"event.json",cache=a.cache,
                  states=a.states,alpha=a.alpha,size=case,mesh=mesh_key(level),direction="from_A",
                  h_bracket=[lo,hi],C_bracket=[model.C0*flo,model.C0*fhi],external_candidate=ext,
-                 frame=level["frame"],native=True,prepared_seed_model=model,section_finished=save_probe,resume_section=lookup,verify_full_connection=True)
+                 frame=level["frame"],native=True,native_jacobian=getattr(a,"native_jacobian",False),prepared_seed_model=model,section_finished=save_probe,resume_section=lookup,verify_full_connection=True)
     windows=[]
     for attempt in range(3):
         result=refine(param,cfg)
@@ -207,6 +207,7 @@ if __name__=="__main__":
     parser.add_argument("--states",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--resume",type=Path,help="previous Actions artifact directory containing output/ and states/")
+    parser.add_argument("--native-jacobian",action="store_true",help="use streaming native third variations in the outer fold corrector")
     parser.add_argument("--minutes",type=float,default=0.,help="preserve a restartable stage after this wall time")
     parser.add_argument("--alpha",type=int,choices=(30,45,60,90),required=True)
     parser.add_argument("--level",required=True)

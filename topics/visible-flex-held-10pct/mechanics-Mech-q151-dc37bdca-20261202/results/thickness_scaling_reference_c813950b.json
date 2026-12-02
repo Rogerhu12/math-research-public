@@ -1,0 +1,121 @@
+{
+  "schema": "q151-algebraic-scaling-c813950b-v1",
+  "material": {
+    "E_MPa": 1300.0,
+    "nu": 0.38,
+    "reference_h_mm": 0.6
+  },
+  "source_run": "46709564962",
+  "source_sha256": {
+    "results/engineering_summary.json": "bd5123389889c722ca37694724ac67b42d1f0e711e832304791ebdaadc06b71f",
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "parameters/amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257",
+    "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+  },
+  "status": "Algebraic postprocessing of accepted phase data; no new equilibrium acceptance",
+  "formulas": {
+    "fixed_field_membrane": "Um(h2)=Um(h1)*(h2/h1)",
+    "fixed_field_bending": "Ub(h2)=Ub(h1)*(h2/h1)^3",
+    "homothety": "U_(cL,h)[cX]=c^3*U_(L,h/c)[X]",
+    "critical_h_if_matching_continuous_branches": "hc(cL,alpha)=c*hc(L,alpha)",
+    "rms_comparison_bound": "sqrt(<tr(e^2)>_A) <= sqrt(2*(1+nu)*U_iso/(E*h*A))",
+    "relaxed_branch_envelope_derivative": "dU*/dh=(Um+3*Ub)/h on a smooth stationary branch with h-independent affine controls"
+  },
+  "qualifications": [
+    "The RMS comparison assumes the full F_alpha is admissible and the state is a global minimum, or its energy is separately verified below that comparison energy.",
+    "The displayed ceiling uses the maximum over prescribed phase and is conservative; it is not a maximum local membrane or face strain.",
+    "Spatially truncated trial spaces may not contain the full analytic F_alpha. Check their family representation before using the energy bound as a discrete solver gate.",
+    "Fixed-field reweighting is an identity of the specified Koiter model, not an independent numerical re-integration or a power-law fit of relaxed states.",
+    "A positive barrier coefficient that stays bounded away from zero has not been established by these algebraic identities.",
+    "D150 at .6 mm corresponds to H150 at .6/c mm, not to the relaxed H150 state at .6 mm.",
+    "Tiny finite-source membrane residuals are retained; the exact-isometry O(h) statement concerns zero reference membrane energy."
+  ],
+  "records": [
+    {
+      "case": "H150-h010",
+      "size": "H150",
+      "h_mm": 0.1,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 85842.52356074266,
+      "equivalent_H150_thickness_mm": 0.1,
+      "prescribed_bending_barrier_J": 0.0007812274131583012,
+      "reused_finite_source_membrane_ceiling_J": 2.499891657996384e-14,
+      "global_phase_minimum_energy_ceiling_J": 0.0007812274131833001,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.04395622257776903,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775713098652e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.6035691856444205e-11
+    },
+    {
+      "case": "H150-h020",
+      "size": "H150",
+      "h_mm": 0.2,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 85842.52356074266,
+      "equivalent_H150_thickness_mm": 0.2,
+      "prescribed_bending_barrier_J": 0.00624981930526641,
+      "reused_finite_source_membrane_ceiling_J": 4.999783315992768e-14,
+      "global_phase_minimum_energy_ceiling_J": 0.006249819305316408,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.08791244515448314,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775713098652e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.6035691856444205e-11
+    },
+    {
+      "case": "H150-h040",
+      "size": "H150",
+      "h_mm": 0.4,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 85842.52356074266,
+      "equivalent_H150_thickness_mm": 0.4,
+      "prescribed_bending_barrier_J": 0.04999855444213128,
+      "reused_finite_source_membrane_ceiling_J": 9.999566631985536e-14,
+      "global_phase_minimum_energy_ceiling_J": 0.04999855444223127,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.17582489030843879,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775713098652e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.6035691856444205e-11
+    },
+    {
+      "case": "H150-h060",
+      "size": "H150",
+      "h_mm": 0.6,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 85842.52356074266,
+      "equivalent_H150_thickness_mm": 0.6,
+      "prescribed_bending_barrier_J": 0.168745121242193,
+      "reused_finite_source_membrane_ceiling_J": 1.4999349947978301e-13,
+      "global_phase_minimum_energy_ceiling_J": 0.168745121242343,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.26373733546251166,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775635997605e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.6035691856444205e-11
+    },
+    {
+      "case": "H150-h080",
+      "size": "H150",
+      "h_mm": 0.8,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 85842.52356074266,
+      "equivalent_H150_thickness_mm": 0.8,
+      "prescribed_bending_barrier_J": 0.3999884355370502,
+      "reused_finite_source_membrane_ceiling_J": 1.999913326397107e-13,
+      "global_phase_minimum_energy_ceiling_J": 0.3999884355372502,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.35164978061661384,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775713098652e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.6035691856444205e-11
+    },
+    {
+      "case": "D150-h060",
+      "size": "D150",
+      "h_mm": 0.6,
+      "D150_over_H150_length_ratio": 0.8268001397201997,
+      "reference_area_mm2": 58681.817856454036,
+      "equivalent_H150_thickness_mm": 0.7256892823010989,
+      "prescribed_bending_barrier_J": 0.168745121242193,
+      "reused_finite_source_membrane_ceiling_J": 1.0253532691051996e-13,
+      "global_phase_minimum_energy_ceiling_J": 0.16874512124229554,
+      "conditional_area_rms_membrane_frobenius_ceiling_pct": 0.31898559614627886,
+      "accepted_phase_barrier_adjacent_relative_difference": 8.654775635997605e-09,
+      "accepted_phase_area_adjacent_relative_difference": 4.603562093782304e-11
+    }
+  ],
+  "postprocessing_script_sha256": "23d2fa0533a592d9d8f01b883dabb6ee20f670444ab0697cce62abfd7a9bc1a0",
+  "input_checkout_commit": "ebf6a7ad69d49e404cdea196db470dff6f229060"
+}

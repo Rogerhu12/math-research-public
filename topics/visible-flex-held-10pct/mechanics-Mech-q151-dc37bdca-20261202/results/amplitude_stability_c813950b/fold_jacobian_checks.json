@@ -1,0 +1,39 @@
+{
+  "manufactured": {
+    "C_mm": 0.7000000000005476,
+    "h_mm": 0.4999999999985356,
+    "residual": [
+      -7.321685757677443e-13,
+      5.473450768163505e-13
+    ],
+    "analytic_jacobian": [
+      [
+        5.473450768163505e-13,
+        0.49999999999560685
+      ],
+      [
+        1.0000000003415797,
+        -1.8334944673625841e-10
+      ]
+    ]
+  },
+  "material_block": {
+    "scope": "30 actual shoulder quadrature nodes of H150; a prescribed smooth coefficient perturbation",
+    "model_h_mm": 0.11383253079065316,
+    "nodes": 30,
+    "actual_C0_state_used": false,
+    "quadrature": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+    "v_H_h_v": 0.23664167946348716,
+    "v_T_vv": -9.594168932162728e-05,
+    "errors": {
+      "g_h_relative": 1.550976557803287e-11,
+      "v_H_h_v_relative": 3.2222934295405272e-12,
+      "third_vector_relative": 8.63526221341551e-12,
+      "third_two_steps_relative": 2.5567490762169538e-12
+    }
+  },
+  "sources": {
+    "check_fold_jacobian_c813950b.py": "fc328d3963fd6d9e48411a96e6f151d7c1956c898af7e361e5ff97956e98461e",
+    "amplitude_fold_jacobian_c813950b.py": "6140016682b52a45535b2f5ce8502a2effd92bfc59bc53cc98474671502ae91e"
+  }
+}
