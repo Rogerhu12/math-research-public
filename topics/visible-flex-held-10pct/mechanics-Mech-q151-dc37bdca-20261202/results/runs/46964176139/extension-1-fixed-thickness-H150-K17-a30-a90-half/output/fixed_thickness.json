@@ -1,0 +1,295 @@
+{
+  "schema": "q151-fixed-midsurface-thickness-audit-1",
+  "source": {
+    "run": "46931697963",
+    "case": "free-all-H150-h060-K17",
+    "commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "archive_id": 15645460880,
+    "archive_zip_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+    "receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+    "native_path": "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
+    "path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+    "independent_readback": "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+    "readback_sha256": "f97e2a1d5c7896ecf0355f973fef72d519e473e4c86e473d1fc73eae2fef204d",
+    "checkpoint_signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384",
+    "geometry_sha256": {
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "producer_sources_sha256": {
+      "amplitude_paths_4f20805d.py": "3ab419cf85328fa552002e8fb0aeb0ccbb15071d04de297b036dbd0548875eef",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "evaluation_sources_sha256": {
+      "free_fixed_thickness_4f20805d.py": "3f6d94a7ad6d72dc9bc53d9529959a0963a3c5d02622b3a2e946658a852e2d8d",
+      "amplitude_grid_correct_4f20805d.py": "e3b1c9d03d631b62d14bb7f5161a319c677f366294d146441b8a7393e77951d9",
+      "free_paths_readback_4f20805d.py": "1bd6fe39232a4b0110658494a594d26a87f86b57629722df09be3f8f8e486736",
+      "contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    }
+  },
+  "source_h_mm": 0.6,
+  "size": "H150",
+  "scale": 1.0,
+  "source_grid": [
+    48,
+    128,
+    17,
+    5
+  ],
+  "independent_grid": {
+    "nr": 96,
+    "nt": 256,
+    "order": 4,
+    "charts": [
+      {
+        "chart": "shoulder",
+        "radial_panels": 96,
+        "stations": 384,
+        "azimuths": 256,
+        "sides": [
+          1,
+          -1
+        ]
+      },
+      {
+        "chart": "cap",
+        "radial_panels": 15,
+        "stations": 60,
+        "azimuths": 256,
+        "sides": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "weight": "reference surface area in square millimetres",
+    "area_mm2": 85842.52354576223,
+    "node_weight_sha256": "4f8803d8a2c8a9ed97a7c76af4fc1410e2dceeb3e1191a70cf7d5945e80f60a7",
+    "reference_six_jets_sha256": "48315733d78e0cc1eeade1456d71e58d2eca4721b8603836b94a90c69e6892c6",
+    "moduli": {
+      "E_MPa": 1300.0,
+      "nu": 0.38,
+      "membrane_N_per_mm": [
+        75.97007947639084,
+        151.94015895278167,
+        303.88031790556334,
+        455.820476858345,
+        607.7606358111267
+      ],
+      "bending_N_mm": [
+        0.06330839956365904,
+        0.5064671965092723,
+        4.051737572074178,
+        13.674614305750348,
+        32.41390057659343
+      ]
+    }
+  },
+  "shell_only": true,
+  "reoptimized": false,
+  "ratio_relative_tolerance": 2e-12,
+  "states": [
+    {
+      "ordinal": 62,
+      "branch": "from-full",
+      "source_index": 12,
+      "material_angle_deg": 30.0,
+      "C_mm": 4.488711102974449,
+      "S_mm": 0.0,
+      "target_mm": 4.488711102974449,
+      "C_over_C0": 0.5,
+      "parent": "f2f9508de562bb50b19a319ea57bc1c7d324f65d4bdb6febf5a1f81460b002a5",
+      "coefficient_sha256": "71acb3aed8929d7329a0a1d91148f4fa0aff822ea5726d10c7ed291f174fd735",
+      "checkpoint_sha256": "c07de47d995f8a11d33d1442a9386c0dc017b58ac0624004ff0ea694c7b50421",
+      "six_jets_sha256": {
+        "Y": "cb7eb0ea1ed93aa0d5ecff5145806d86b9c677f6b27a539fa9a4ab7ca0a6daa7",
+        "Yq": "1c2b9207a103b477f79d6d0ec96e00647b5addbadb3c751fd68012e1a4b08165",
+        "Yu": "09cb5b8cdab25cff8de914f0c25d3f309e548e7503fa4aadc2492e996b20b267",
+        "Yqq": "0aaf646510d9ac5045200fdb1ec66121a9c84bfe985da233be8f214e76755619",
+        "Yqu": "7de6f916fff2aca04f41073064cbbfdfde1daa575c40325d26a936c12c343789",
+        "Yuu": "5cebe3c1a68977f6e9440e9db748ff35049de8394feccaa76b6170708f9113fb"
+      },
+      "source_native_J": [
+        0.0004306223404582149,
+        0.0359174756582213
+      ],
+      "source_independent_J": [
+        0.0004306107962638849,
+        0.035965133474064534
+      ],
+      "independent_baseline_difference_J": [
+        0.0,
+        6.938893903907228e-18
+      ],
+      "source_independent_gate": true,
+      "thicknesses": [
+        {
+          "h_mm": 0.1,
+          "membrane_J": 7.176846604398079e-05,
+          "bending_J": 0.0001665052475651136,
+          "membrane_ratio": 0.1666666666666666,
+          "bending_ratio": 0.004629629629629629,
+          "expected_membrane_ratio": 0.16666666666666669,
+          "expected_bending_ratio": 0.004629629629629631,
+          "membrane_relative_error": -4.440892098500626e-16,
+          "bending_relative_error": -3.3306690738754696e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.2,
+          "membrane_J": 0.00014353693208796157,
+          "bending_J": 0.0013320419805209088,
+          "membrane_ratio": 0.3333333333333332,
+          "bending_ratio": 0.037037037037037035,
+          "expected_membrane_ratio": 0.33333333333333337,
+          "expected_bending_ratio": 0.03703703703703705,
+          "membrane_relative_error": -4.440892098500626e-16,
+          "bending_relative_error": -3.3306690738754696e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.4,
+          "membrane_J": 0.00028707386417592314,
+          "bending_J": 0.01065633584416727,
+          "membrane_ratio": 0.6666666666666664,
+          "bending_ratio": 0.2962962962962963,
+          "expected_membrane_ratio": 0.6666666666666667,
+          "expected_bending_ratio": 0.2962962962962964,
+          "membrane_relative_error": -4.440892098500626e-16,
+          "bending_relative_error": -3.3306690738754696e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.6,
+          "membrane_J": 0.0004306107962638849,
+          "bending_J": 0.03596513347406454,
+          "membrane_ratio": 1.0,
+          "bending_ratio": 1.0,
+          "expected_membrane_ratio": 1.0,
+          "expected_bending_ratio": 1.0,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": 0.0,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.8,
+          "membrane_J": 0.0005741477283518463,
+          "bending_J": 0.08525068675333816,
+          "membrane_ratio": 1.3333333333333328,
+          "bending_ratio": 2.3703703703703702,
+          "expected_membrane_ratio": 1.3333333333333335,
+          "expected_bending_ratio": 2.370370370370371,
+          "membrane_relative_error": -4.440892098500626e-16,
+          "bending_relative_error": -3.3306690738754696e-16,
+          "ratio_gate": true
+        }
+      ]
+    },
+    {
+      "ordinal": 212,
+      "branch": "from-full",
+      "source_index": 12,
+      "material_angle_deg": 90.0,
+      "C_mm": 4.488711102974452,
+      "S_mm": 8.312277273210492e-19,
+      "target_mm": 4.488711102974449,
+      "C_over_C0": 0.5000000000000004,
+      "parent": "bd308a5c8844a04bffd0122a65bddf5ca5290f53149ef0fa8db00891b233d0f3",
+      "coefficient_sha256": "f491bac3147c6b6d220f2a7996d38cae564a6b603a20bfbfacde17f38ad15674",
+      "checkpoint_sha256": "20c46db4123d7c0d2984083025aeb6d87b55e8b4c6c46b6c895fe80930bc1a4b",
+      "six_jets_sha256": {
+        "Y": "ebb581b999513c943f00cc48de3301d87d522ff59309e196a4e557695e398639",
+        "Yq": "8d3ebebe294b821d0342b797d405b5205cf45b535f310ad6f11ae578b369f163",
+        "Yu": "63f128fc0ad08d1b416267cce836f3c8936a47d739261513324161caabef4771",
+        "Yqq": "788bc7722e11cee648c39f17618068b27d98680f0b61bfc8bcc2a17bf49af85d",
+        "Yqu": "137307e7d0cf7b6e1f07b8cdc67a186ea18b179211012cd531af7007e4ef5fff",
+        "Yuu": "841af7a774aa33f5afa0c4b34a922bae248058de0ece63228eb69ec64152a7d8"
+      },
+      "source_native_J": [
+        0.0008681644368606424,
+        0.09526874902374288
+      ],
+      "source_independent_J": [
+        0.0008681296113649432,
+        0.095396692055854
+      ],
+      "independent_baseline_difference_J": [
+        0.0,
+        0.0
+      ],
+      "source_independent_gate": true,
+      "thicknesses": [
+        {
+          "h_mm": 0.1,
+          "membrane_J": 0.00014468826856082388,
+          "bending_J": 0.0004416513521104352,
+          "membrane_ratio": 0.16666666666666669,
+          "bending_ratio": 0.00462962962962963,
+          "expected_membrane_ratio": 0.16666666666666669,
+          "expected_bending_ratio": 0.004629629629629631,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": -2.220446049250313e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.2,
+          "membrane_J": 0.00028937653712164777,
+          "bending_J": 0.0035332108168834816,
+          "membrane_ratio": 0.33333333333333337,
+          "bending_ratio": 0.03703703703703704,
+          "expected_membrane_ratio": 0.33333333333333337,
+          "expected_bending_ratio": 0.03703703703703705,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": -2.220446049250313e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.4,
+          "membrane_J": 0.0005787530742432955,
+          "bending_J": 0.028265686535067853,
+          "membrane_ratio": 0.6666666666666667,
+          "bending_ratio": 0.29629629629629634,
+          "expected_membrane_ratio": 0.6666666666666667,
+          "expected_bending_ratio": 0.2962962962962964,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": -2.220446049250313e-16,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.6,
+          "membrane_J": 0.0008681296113649432,
+          "bending_J": 0.095396692055854,
+          "membrane_ratio": 1.0,
+          "bending_ratio": 1.0,
+          "expected_membrane_ratio": 1.0,
+          "expected_bending_ratio": 1.0,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": 0.0,
+          "ratio_gate": true
+        },
+        {
+          "h_mm": 0.8,
+          "membrane_J": 0.001157506148486591,
+          "bending_J": 0.22612549228054282,
+          "membrane_ratio": 1.3333333333333335,
+          "bending_ratio": 2.3703703703703707,
+          "expected_membrane_ratio": 1.3333333333333335,
+          "expected_bending_ratio": 2.370370370370371,
+          "membrane_relative_error": 0.0,
+          "bending_relative_error": -2.220446049250313e-16,
+          "ratio_gate": true
+        }
+      ]
+    }
+  ],
+  "interpretation": "The same six midsurface derivatives and fixed material coordinates are used at every thickness. Re-equilibration can change these tensors, so this calculation establishes a scaling law only for each saved field.",
+  "passed": true
+}
