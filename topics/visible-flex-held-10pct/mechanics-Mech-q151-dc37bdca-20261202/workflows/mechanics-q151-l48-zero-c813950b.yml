@@ -66,7 +66,7 @@ jobs:
             --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
             --case H150-h060 --level P-F24-L48x64-S16 --mode transfer --label "$LABEL" \
             --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
-            env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/amplitude_l48_zero_pilot_c813950b.py" \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/amplitude_l48_zero_pilot_c813950b.py" \
             --artifact "$RUNNER_TEMP/source.zip" --cache "$RUNNER_TEMP/cache" --work "$RUNNER_TEMP/work" \
             --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
       - name: Publish small measurements
