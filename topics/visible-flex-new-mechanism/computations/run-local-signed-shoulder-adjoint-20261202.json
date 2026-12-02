@@ -1,0 +1,61 @@
+{
+  "identity": "Localized full-transfer and two-trace responses on the completed signed 2336",
+  "source_script": "scripts/r938_two_refinements_of_the_true_local_shoulder_response_on_the_returned_signed_material.py",
+  "source_git_blob": "a74af80cf7632aa985e65a2e0c2314db4b8e431c",
+  "source_commit": "e85f8aa4d6ba48aa1e8e1bdc565ec08f51af1b3e",
+  "dependency_blobs": {
+    "scripts/r938_true_rotational_mantle_rulings_and_full_material_bridge.py": "9dc7e01c84f244cc4a3977c97dbf20eb2b3169ac",
+    "scripts/r938_true_two_sided_polar_cap_positions_and_geodesic_jets.py": "aa6033834770cd0f14709eb415748a109a2a3af8",
+    "scripts/r938_cauchy_from_an_actual_anisotropic_initial_metric.py": "a3b2e33bbd2994306f8f66e562f1003041932270",
+    "scripts/r938_cartesian_cauchy_on_the_original_released_oval_ring.py": "21de108233fea1a3dea0916d071041096fef95ed",
+    "scripts/r938_helical_pole_true_mantle_and_full_chiral_cap_bridge.py": "d73d655607c6bbea9bd1b32e0d38ecdea8977f34",
+    "scripts/r938_poisson_waist_search_for_a_regular_true_spherical_first_mode.py": "e55fbf7d387bf7ae6cd2ceef286b0063644cb601",
+    "scripts/r938_continue_actual_pole_roots_with_flat_angular_rates.py": "ae9fdf6ff58b617eb0274c5b742294d182187fe2",
+    "scripts/r938_joint_regular_pole_and_cubic_resonance_with_spatial_jets.py": "2f8368daebcfb1e68f0e10701741e0c6dd34c63f",
+    "scripts/r938_two_separated_negative_turns_and_a_new_small_polar_disk.py": "3c0876615cef0f554d90f439b9df59e8d8357899",
+    "scripts/r938_unequal_cap_flux_columns_and_analytic_belt_width.py": "b74cdfd91c7750bbaea2fdddffb09d19c09adfc6",
+    "scripts/r938_free_Hopf_polar_disk_and_full_waist_to_pole_boundary_fit.py": "3224aeaeaef129cb933d3ea19d9adee053080967",
+    "scripts/r938_scalar_gauss_cap_with_both_exact_shape_moments.py": "bfd847a72a0260505b9282e964698b73b1aa02ff",
+    "scripts/r938_signed_curvature_cone_budget_and_full_cap_fit.py": "5986d181de907ea6910002fa2adc43e2349e0716",
+    "scripts/r938_joint_common_curvature_and_thickness_cap_boundary_fit.py": "009067550a43988cb5a62dab820cc769e11515bc",
+    "scripts/r938_nonlinear_two_cap_XYZ_with_the_true_developable_middle_belt.py": "2f959938582909ce980bf1bb60972fc8897aed14",
+    "scripts/r938_fourth_complete_polar_shape_and_new_fifth_waist_obstruction.py": "702d62f26a15a76874d4f6a85bf0b82d3a19e545",
+    "scripts/r938_global_fifth_continuation_between_three_actual_cubic_materials.py": "89c09e1e232147e60c0535b85fe4aa792111e259",
+    "scripts/r938_algebraic_canonical_cones_on_an_actual_cubic_material.py": "ff0c11b25cb72e0fced1e32f7aede136d6a40917",
+    "scripts/r938_signed_first_preserving_fifth_on_three_returned_inverse_materials.py": "6be4314280485874075dbd774575a49847bc7aa9",
+    "scripts/r938_local_cubic_fifth_adjoint_on_a_frozen_inverse_shoulder.py": "9d14e2c2185269707b2165f28404b7cf423971bb"
+  },
+  "artifacts": {
+    "signed": {
+      "run": 46970630436,
+      "job": 143783942974,
+      "artifact": 15659933808,
+      "bytes": 65294,
+      "sha256": "3ea725e1ebef5ba03e5085a0554ba6bb5d747ddb56ca06d943869322eb626add",
+      "summary_sha256": "7792413fdebdd140ae59700037e09c299c74bd59092854aececf48df11754d13"
+    }
+  },
+  "saved_states": {
+    "signed": {
+      "name": "signed_3.npz",
+      "sha256": "e957ae63ca10a249e990077b90d84eeaba0c933954ef5b7fab484a153a78373f"
+    }
+  },
+  "branch_name": "2336",
+  "rtols": [
+    8e-12,
+    2e-12
+  ],
+  "argv": [
+    "--config",
+    "{CONFIG}",
+    "--summary",
+    "received/signed.json",
+    "--state-dir",
+    "received/signed-states",
+    "--output",
+    "result/summary.json"
+  ],
+  "kind": "actual_signed_local_shoulder_response",
+  "scope": "One returned fixed signed material. It has conditional marked waist ratio .32273356 but measured initial curvature-diameter product divided by ten 1.09652156. This operation measures local responses and candidate correction scales; it does not treat the starting metric as passing the target tube. The second floating adjoint reuses the five exact physical bump supports from the first. No new material trajectories are integrated, no whole-surface reach or finite flex is inferred, and numerical rank is not an interval proof."
+}

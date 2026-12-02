@@ -69,3 +69,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 真入口改形的剩余高阶秩
 
 [完整出口横截](results/R938-the-bounded-physical-turn-is-transverse-after-the-true-sphere-transition.md)给全帽首Robin的一个真实非零导数，足以在任意有限个小物理入口改形上选duration。它不解决I3/I5，后续用真实新帽而非旧逆材料评响应与全阶Green。
+
+
+## 真实 signed3 局部修正的范围
+
+[实返及首局部响应](notes/2026-12-02-completed-signed-materials-and-the-first-true-local-response.md)：e957真实2336虽条件材比.32273356，但采样κD/10=1.09652156，I3=1155.1582/I5条件104906.461。a74首局部伴随将辨别完整SL2核内高阶响应与步长；同一实际χ2.57486的有向几何另核。不能再用旧zero-controls厚度与χ窗。
