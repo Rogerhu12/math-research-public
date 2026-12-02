@@ -56,7 +56,7 @@ function calculate(curve,geo,c,nr,nt,fineTheta=4096){
  const opts={nodes:1024,modes:224,step:.000035,stop:b,orders:224},ed=solve(curve,geo,opts).records.at(-1),faces=[0,1,2].map(axis=>XYZ(curve,geo,{...opts,axis}).records.at(-1));
  const v=dirichlet(curve,geo,A,ed,{nr,nt,field:true,maxOuter:192}),s=radialData(v.material,geo,curve);delete v.material;
  const ax=polynomialTrace(terms,a,0)[0][0],ay=polynomialTrace(terms,a,Math.PI/2)[0][1],out={};
- for(const [side,r,target,edge,x,y]of [["inner",a,t=>polynomialTrace(terms,a,t),A,ax,ay],["outer",b,t=>fourierTrace(faces,t),[ed.height,ed.radial],ax+b-a+s.axis[0],ay+b-a+s.axis[1]]]){
+ for(const [side,r,target,edge,x,y]of [["inner",a,t=>polynomialTrace(terms,a,t),A,ax,ay],["outer",b,t=>fourierTrace(faces,t),[ed.height.slice(0,97),ed.radial.slice(0,97)],ax+b-a+s.axis[0],ay+b-a+s.axis[1]]]){
   const [E,,d]=radial(r,R,W,co);out[side]=evaluateDevelopment(r,E,d,target,x,y,edge,v[side],s.second[side],lattice,fineTheta);
  }
  return {original_residual:v.original_residual,axis_length_extra:s.axis,nr,nt,fineTheta,results:out};
