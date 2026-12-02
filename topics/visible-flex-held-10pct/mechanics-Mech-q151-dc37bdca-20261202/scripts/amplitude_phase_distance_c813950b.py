@@ -13,8 +13,7 @@ import subprocess
 
 import numpy as np
 
-from amplitude_free_spline import FreeShell
-from amplitude_native_quadrature import NativeQuadrature
+from amplitude_saved_field_c813950b import SavedField
 from amplitude_readback import _Registration
 from run_amplitude import sha, write
 
@@ -71,15 +70,9 @@ def main():
     parser.add_argument("--index", nargs="+", type=int, help="Zero-based indices; default all recorded states")
     args = parser.parse_args()
     doc = json.loads(args.receipt.read_text())
-    mesh, cfg = doc["mesh"], doc["parameters"]
-    if mesh["frame"] != "polar_caps" or doc["size"] not in ("H150","D150"):
-        raise ValueError("Use a polar-caps H150/D150 receipt")
-    if any(sha(args.cache/k) != v for k,v in doc["input_sha256"].items()):
-        raise ValueError("Geometry input hash changed")
-    model = FreeShell(args.cache, doc["size"], doc["h_mm"], mesh["n_meridian"], mesh["n_angular"],
-                      **{k:mesh[k] for k in ("quad","split_source","radial_refine","source_stride","family_order",
-                                            "frame","gauge_n_angle","control_n_angle") if k in mesh})
-    plan = NativeQuadrature(model.geometry, cfg["readback_gauss"], cfg["readback_n_angle"], cfg["native_quadrature"])
+    mesh = doc["mesh"]
+    model = SavedField.from_receipt(args.cache,doc)
+    plan = model.quadrature(doc)
     grid = plan.metadata()["integration_sha256"]
     indices = args.index if args.index is not None else list(range(len(doc["records"])))
     if len(indices) != len(set(indices)) or any(i<0 or i>=len(doc["records"]) for i in indices):
@@ -88,18 +81,8 @@ def main():
     for i in indices:
         r = doc["records"][i]
         state = r["state"]
-        path = args.states/state["file"]
-        if sha(path) != state["sha256"] or r["basis_signature"] != model.basis_signature or r["control_signature"] != model.control_signature:
-            raise ValueError(f"Field bytes, basis or material controls differ at record {i}")
-        x = np.load(path, allow_pickle=False)
-        if x.shape != (model.n,) or state["coefficients"] != model.n or not np.isfinite(x).all():
-            raise ValueError(f"Wrong coefficient array at record {i}")
+        x = model.coefficients(r,args.states,grid)
         native = r.get("native_readback") or {}
-        polish = r.get("native_polish") or {}
-        if native and (native.get("native_quadrature_identity") != grid or native.get("state_sha256") != state["sha256"]):
-            raise ValueError(f"Archived native grid or state differs at record {i}")
-        if polish and (polish.get("state_sha256") != state["sha256"] or not native):
-            raise ValueError(f"Native correction and readback provenance differ at record {i}")
         states.append(x)
         angles.append(float(r["alpha_deg"]))
         ids.append(dict(index=i, state=state, C_mm=r["C_mm"], fraction=r["fraction"],
@@ -113,8 +96,8 @@ def main():
     script = Path(__file__).resolve()
     source = os.environ.get("GITHUB_SHA") or subprocess.check_output(
         ["git","-C",str(script.parent),"rev-parse","HEAD"],text=True).strip()
-    names = [script.name, "amplitude_readback.py","amplitude_native_quadrature.py","amplitude_free_spline.py",
-             "q151_geometry.py","run_amplitude.py"]
+    names = [script.name, "amplitude_saved_field_c813950b.py","amplitude_readback.py","amplitude_native_quadrature.py","amplitude_free_spline.py",
+             "q151_geometry.py","q151_ritz.py","run_amplitude.py"]
     write(args.out,dict(source_commit=source, run_id=os.environ.get("GITHUB_RUN_ID","local"),
         source_receipt=args.receipt.name, source_receipt_sha256=sha(args.receipt), source_run=doc["run_id"],
         production_source_commit=doc["source_commit"], production_script_sha256=doc["script_sha256"],
