@@ -1,6 +1,9 @@
 name: Held10 four native chart roots and complete physical endpoint matrices
 'on':
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-980f70e5-four-chart-physical.yml']
 permissions:
   contents: read
   actions: read

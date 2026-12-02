@@ -91,6 +91,7 @@ def main():
         p.add_argument("--" + key, type=Path, required=True)
     p.add_argument("--workers", type=int, default=3)
     p.add_argument("--span", type=int, default=12)
+    p.add_argument("--root-only", action="store_true", help="Stop after the complete original root and final F/J; a separate high precision driver evaluates the physical endpoint.")
     a = p.parse_args()
     assert 1 <= a.workers <= 32 and 1 <= a.span <= 1152
     row, field, geometry = current_field(a.ring, a.target)
@@ -171,6 +172,13 @@ def main():
     assert full["complete_output"]["sha256"] == digest(final / "004.output") == last["output_sha256"]
     assert full["original_input"]["sha256"] == digest(final / "004.input")
     assert last["fresh_jacobian"] and max(last["blocks"].values()) < 1e-9 and min(last["A"],last["D"]) > 0
+    if a.root_only:
+        write(out / "original-root.json", dict(field=request["field"], metric=row["metric"],
+              geometry=request["geometry"], input=digest(final / "004.input"), output=digest(final / "004.output"),
+              root=digest(root / "verified-state.npz"), tangents=digest(root / "node-tangents.npz"),
+              FJ_receipt=digest(final / "004.output.parallel.json"), original_blocks=last["blocks"],
+              physical_endpoint_status="Pending separate high precision full tangent and physical evaluation"))
+        return
     jets = out / "jets"
     cut = out / "independent-cut"
     if not (jets / "return.json").is_file():
