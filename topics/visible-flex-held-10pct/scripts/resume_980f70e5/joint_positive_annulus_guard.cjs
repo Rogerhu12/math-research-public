@@ -23,15 +23,16 @@ function repr(p){const c=Number(p.l+p.h)/(2*Number(SCALE));const x=fl(c);let err
 function trig(N){const angle={};let c=zero;for(let n=4;n<N;n*=2)c=one.add(c).div(q(2)).sqrt();const s=one.sub(c.mul(c)).sqrt(),C=[],B=[];let u=one,v=zero;for(let j=0;j<N;j++){const uc=Number(u.l+u.h)/(2*Number(SCALE)),vs=Number(v.l+v.h)/(2*Number(SCALE));if(u.sub(fl(uc)).abs().h>dec('.000000000000001').h||v.sub(fl(vs)).abs().h>dec('.000000000000001').h)throw Error('trig');C.push(uc);B.push(vs);let t=u.mul(c).sub(v.mul(s));v=u.mul(s).add(v.mul(c));u=t;}return {C,B};}
 const PIUP=355/113;
 const wins=[[50,250],[100,280],[100,280],[18,100],[150,285],[200,285],[30,160],[65,220],[45,120],[120,200],[200,250],[30,70],[240,285]];
-function exactMetric(r,R,W,co,mid){
+function metricRange(r,R,W,co,mid){
  const wbase=q(15,8).mul(W).div(R),u=r.div(R).pow(2),w0=wbase.mul(r).mul(one.sub(q(2,3).mul(u)).add(q(1,5).mul(u.pow(2)))),wp0=wbase.mul(one.sub(u).pow(2));
  let w=w0,wp=wp0;for(let k=0;k<wins.length;k++){const [j,d]=wins[k];
   if(!(mid>j/1000&&mid<d/1000))continue;const a=q(j,1000),width=q(d-j,1000),t=r.sub(a).div(width),k1=t.mul(one.sub(t)),b=q(64).mul(k1.pow(3)),bd=q(192).mul(k1.pow(2)).mul(one.sub(q(2).mul(t))).div(width);
   if(k===1){w=w.sub(co[k].mul(w0).mul(b));wp=wp.sub(co[k].mul(wp0.mul(b).add(w0.mul(bd))));}
   else{w=w.add(co[k].mul(b));wp=wp.add(co[k].mul(bd));}
  }
- const E=one.add(w.pow(2)),p=r.mul(w).mul(wp);return [repr(r),repr(E),repr(p)];
+ const E=one.add(w.pow(2)),p=r.mul(w).mul(wp);return [r,E,p];
 }
+function exactMetric(r,R,W,co,mid){return metricRange(r,R,W,co,mid).map(repr);}
 function derivativeRows(left,right,h){
  const M=left[0].length-1,fields=Array.from({length:5},()=>Array.from({length:6},()=>new Float64Array(M+1)));const sgn=q(-1),h2=h.pow(2);
  for(let j=0;j<=M;j++){
@@ -155,5 +156,5 @@ function verify(w,rawB,geoB){
  if(BigInt(rotation[0].scaled_lower)<=0n||BigInt(rotation[1].scaled_upper)>=0n)throw Error('no signed period bracket');
  return {control:w.control,raw:w.raw,original_geometry:w.geometry,arrays:id,cell_count:field.length,continuous_cells:field,barrier:cone,rotation};
 }
-module.exports={verify};
+module.exports={verify,measure,closure,endTurns,metricRange,derivativeRows,Q,q,fl,dec,hi,SCALE};
 if(require.main===module){const fs=require('node:fs'),[w,r,g,o]=process.argv.slice(2),z=verify(JSON.parse(fs.readFileSync(w)),fs.readFileSync(r),fs.readFileSync(g));fs.writeFileSync(o,JSON.stringify(z)+'\n');}

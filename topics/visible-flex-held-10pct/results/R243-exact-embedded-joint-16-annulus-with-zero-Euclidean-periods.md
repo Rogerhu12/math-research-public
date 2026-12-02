@@ -70,6 +70,38 @@ $$ \Omega=\frac{\sqrt D}{\sqrt E(1-\tau^2)}
   +\frac{s(s+E\tau')}{E^{3/2}(1-\tau^2)\sqrt D}$$
 gives $\langle|\Omega-1|\rangle<.015$ using $1<E<1.005$, $D>1-\eta$. In detail the first factor's departure from one is at most $\max(1-\sqrt{(1-\eta)/1.005},1/(1-\eta)-1)$ and the absolute mean of the second is at most $\eta/(1-\eta)^{3/2}$. The even $\pi$-periodic derivative $\Omega-1$ has zero mean; its primitive from zero vanishes also at $\pi/2$ and is bounded in magnitude by $\pi\langle|\Omega-1|\rangle/4$. Choose the polar phase at each radius accordingly. The horizontal angular tangent $Y_\theta/r$ differs from the matching unit circular tangent by less than $.0154$, including $1-\sqrt{1-\eta}$. Integrating over a half-circle and using the same $c$ shows $|(Y-c)/r-e_r|<.0242$. Thus $\det(Y-c,Y_\theta)/r^2>.959$ and each circle is star-shaped of winding one. The horizontal radial Jacobian has the positive orientation and magnitude $r\sqrt{ED}$. At fixed projected polar angle the projected radius therefore increases strictly with $r$. This proves global embedding.
 
+## Bounds on both actual normal derivatives
+
+Write $v$ for the exact zero-period solution in the convex height convention. Its boundary heights are $U(b,\theta)$ and $U(a,\theta)+m_*$. The scalar $m_*$ and the entire Neumann traces obey
+$
+ -1.639\,10^{-7}<m_*<2.487\,10^{-6},\qquad
+ |v_r(a,\theta)-U_r(a,\theta)|<1.37760\,10^{-4},
+$
+$
+ -1.3088\,10^{-5}<v_r(b,\theta)-U_r(b,\theta)<2.0863\,10^{-6}.
+$
+Restoring the physical sign, the supremum distances from the prescribed polar-core and transported-rim slopes are respectively less than $1.380\,10^{-4}$ and $1.776\,10^{-5}$.
+
+Here is the comparison on the full material annulus. Write the earlier backward correction as $\phi_N$, with $\phi_N(b)=0$, $y_N=\phi_N'<0$, $d_N=y_N'>0$. On every cell the full signed calculation also gives $J_n>.07735773$. To see the additional lower bound, take the constant radial and angular coefficient of $U_{rr}$, and subtract the sum of absolute values of every other coefficient in the local unit radial coordinate. Subtract the interval upper bound of $|p|\sum|H_{ij}|/l^2$ on the same original polynomial branch, where $l$ is the left radius. This encloses $J_n=U_{rr}-pH/r^2$ over all angles and radii. The resulting minimum lower endpoint is $.0773577339744\ldots$. The calculation encloses each converted dyadic coefficient with $10^{-15}$ relative plus $10^{-44}$ absolute radius. The directed coefficient conversion test in the original verifier implies that enclosure.
+
+Construct two forward corrections $\phi_j(b)=0$, with initial slopes $y_0(a)=0$, $y_1(a)=.000011$ and nonnegative increasing slopes. On each cell $[l,h]$ take the first accepted positive $d=y_j'$ from the recurrence in the source. For $F_{\max}$ and $B_{\min}$ from the original continuous certificate it enforces
+$
+ d\big(B_{\min}-(y_j(l)+d(h-l))/l\big)-F_{\max}\ \ge 10^{-7}.
+$
+Since $J_n>0$, both $U+\phi_j$ and $U-\phi_j$ have strictly positive tangential Hessian. The first has $EF>0$ and the second $EF<0$, by the exact signed radial correction formula. The endpoint slopes and quantities $A_j=-\phi_j(a)=\int_a^b y_j\,dr$ are
+$
+\begin{array}{c|cc}
+j &y_j(b)&A_j\\ \hline
+0&2.0861781928\,10^{-6}&1.6380427831\,10^{-7}\\
+1&1.3087188938\,10^{-5}&2.7885387863\,10^{-6}.
+\end{array}
+$
+These are rounded outward when used in the bounds above. Constant-curvature pieces can be smoothed at the finitely many interior joins, keeping the endpoint slopes unchanged and the areas within $10^{-11}$. Indeed join in disjoint small neighborhoods using convex interpolation of the two neighboring $d$ values; the residual and corrected tangential Hessian at the join are affine in $d$ with strict common margins. Local symmetric mollification of the continuous piecewise linear $y$ leaves it unchanged outside those neighborhoods. The same observation applies to the backward barriers.
+
+The relative height $-A_0$ lies in the original existence interval. In fact its upper endpoint is $\phi_N(a)<2.487\,10^{-6}$, and the interval length is at least $|y_N(a)|(b-a)>3.28\,10^{-5}$, since $w$ increases. At $m=-A_0$ compare with $U+\phi_0$. The solution has inner slope at least $U_r(a,\theta)$, so its true angular rotation is positive by the signed inner computation. The original backward comparison gives negative rotation at $m=\phi_N(a)$. Strict monotonicity places $m_*$ between these heights.
+
+For the inner slope additionally use $U-\phi_N$ as a strict supersolution. Its signed increment equals minus the subsolution increment plus $2d_Ny_N/r<0$. Translate $U\pm\phi_N$ by constants to touch the exact inner height. Their outer heights have the required order because $-\phi_N(a)<m_*<\phi_N(a)$. The inner one-sided derivative inequalities therefore enclose $v_r$ between $U_r+y_N(a)$ and $U_r-y_N(a)$. For the outer slope compare with $U+\phi_0$ from below and $U-\phi_1$ from above, with their unaltered common outer height. Their inner heights enclose $m_*$ by the two area bounds. These comparisons only use the supersolution inequality at a contact where the Hessian dominates the positive solution Hessian. Taking outer one-sided derivatives proves the two signed bounds. Finally, the sums of absolute differences of the actual dyadic cosine slope coefficients between $U$ and the neighboring physical ports are less than $2.081171\,10^{-7}$ and $4.670406\,10^{-6}$ in the common sign convention. Adding them gives the stated physical bounds.
+
 ## Reproduction
 
 In `scripts/resume_980f70e5/`, run the following commands with Node. The large witness and receipt are generated outside the repository.
@@ -77,6 +109,7 @@ In `scripts/resume_980f70e5/`, run the following commands with Node. The large w
 ```sh
 node joint_positive_height.cjs parameters/keep-shared-cap/raw-100.json parameters/null-original-returns/keep/annulus-final.json parameters/keep-joint-polar-edge/joint-16.json WITNESS.json
 node joint_positive_annulus_guard.cjs WITNESS.json parameters/keep-shared-cap/raw-100.json parameters/null-original-returns/keep/annulus-final.json CERTIFICATE.json
+node joint_positive_ports.cjs WITNESS.json parameters/keep-shared-cap/raw-100.json parameters/null-original-returns/keep/annulus-final.json CERTIFICATE.json PORTS.json
 ```
 
-The first command generates the new nonlinear field and finite defining words. The second checks their SHA-256 identities, all 313 radial cells, both true boundary rotations, all barrier slopes and the common gradient bound. The theorem concerns these joint-16 physical boundary heights and its one free relative vertical translation. It supplies no uncomputed physical Neumann agreement or whole-family reach estimate.
+The first command generates the new nonlinear field and finite defining words. The second checks their SHA-256 identities, all 313 radial cells, both true boundary rotations, all barrier slopes and the common gradient bound. The theorem concerns these joint-16 physical boundary heights and its one free relative vertical translation. The last command checks the two Neumann comparisons, the actual 21-word polar port, and the complete original cell certificate. Its physical bounds permit a nonzero slope gap. The full closed family and its reach require additional work. The reported defining hashes were reproduced in the hosted V8 evaluation. Node.js v24.22.3 on the recovered x86 host generated different last bits in the transported edge. The strict word checks distinguish those outputs.
