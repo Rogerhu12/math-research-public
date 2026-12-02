@@ -180,7 +180,7 @@ def evaluate(m,C,n=28,nu=32):
     r5,aa,i5=run(5);I3=-aa*r3[2];I5=-aa*r5[2]
     return dict(I3=I3,I5=I5,ann3=i3,ann5=i5,R2=R[1],R4=R4,R6=R6,R8=R8,R10=R10,
                 c4=c[2],c6=c[4],c44=c[6],c48=c[7],c56=-r5[6]/R6,c510=-r5[10]/R10,
-                chi=chi,A2=aa,geometry_ok=ok,diam=diam,curv=kap,thick=diam*kap/10,macro=.718175/diam)
+                chi=chi,A2=aa,end_Y=y,end_V=v,end_U=y*height,geometry_ok=ok,diam=diam,curv=kap,thick=diam*kap/10,macro=.718175/diam)
 
 
 def all_upper(mat,lower,tol,nu=40):
@@ -276,6 +276,21 @@ def main():
                 score[~good]=np.inf;win=np.argmin(score)
                 rec=dict(n=n,controls=c.tolist(),current=scalars(z,0),sensitivity=G.tolist(),singular_values=sv.tolist(),
                          full_step=dc.tolist(),trial_scores=[float(z) if np.isfinite(z) else None for z in score])
+                # det[[Y,U],[V,U']]=1. These three entries fix the complete
+                # unit-frequency transfer wherever Y>0. The diagnostic uses
+                # the already evaluated atlas and is independent of the step.
+                rows=np.stack([(z[key][1:1+len(c)]-z[key][1+len(c):])/(2*stepwidth)
+                               for key in ('end_Y','end_V','end_U')])
+                transfer=rows/np.maximum(np.linalg.norm(rows,axis=1,keepdims=True),1e-20)
+                _,ts,right=np.linalg.svd(transfer,full_matrices=True)
+                rank=int(np.sum(ts>1e-10*max(1.,ts[0])))
+                free=right[rank:].T
+                tangent=G[:2]@free
+                rec['fixed_exterior_response']=dict(
+                    rows_Y_V_U=rows.tolist(),unit_row_singular_values=ts.tolist(),estimated_rank=rank,
+                    normalized_traces_singular_values_in_kernel=np.linalg.svd(tangent,compute_uv=False).tolist(),
+                    full_normalized_trace_rows_in_kernel_coordinates=tangent.tolist(),
+                    full_kernel_basis=free.tolist())
                 note['steps'].append(rec)
                 if score[win]<np.linalg.norm(f)*(1-1e-7):
                     c=test[win];rec.update(accepted_scale=float(rates[win]),actual=scalars(trial,win));trust=min(.4,trust*1.25)
