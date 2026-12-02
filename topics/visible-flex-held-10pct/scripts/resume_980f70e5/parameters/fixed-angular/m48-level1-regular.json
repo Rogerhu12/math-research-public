@@ -1,0 +1,47 @@
+{
+  "source": "82cfd7217d6800ca4b66b98d34b11fb1b57f27c6784a6287eb05c53a398fa2e8",
+  "R194_verifier": "ee0c61c0f64c4ecaaf05b0c1421ccbf5b1adb77dd05934d388175e184cf051dc",
+  "field": "9e5971a6b251d4dbbd2b2bbc7fee7189005fe1f375ee7a58294d0bf296a18722",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "original_unit": "55f3e334b22d0bb387e1aa3e49d1b1c6870e180e7603da7a734196f1f3dd9774",
+  "order": 48,
+  "level": "level1",
+  "radial_cells": 4692,
+  "all_S_lower": {
+    "numerator": "5169044501961",
+    "denominator": "70368744177664",
+    "display": 0.07345654043378147
+  },
+  "all_S_upper": {
+    "numerator": "60528534945711",
+    "denominator": "35184372088832",
+    "display": 1.7203244324750528
+  },
+  "all_D_lower": {
+    "numerator": "835108512716522855859950651605884325983146512785557374322464643257418543",
+    "denominator": "11042794154864902059895609379643240723921774355472618488260038758078873600",
+    "display": 0.07562474687157107
+  },
+  "half_field_check": {
+    "all_radial_bernstein_times_metric_endpoints": 37536,
+    "all_S_lower": {
+      "numerator": "75537788679625",
+      "denominator": "140737488355328",
+      "display": 0.5367282702168907
+    },
+    "all_S_upper": {
+      "numerator": "95712907034543",
+      "denominator": "70368744177664",
+      "display": 1.3601622162375264
+    },
+    "all_D_lower": {
+      "numerator": "2017542275969733780936747874444257786023162804644523414680449402916192419",
+      "denominator": "8834235323891921647916487503714592579137419484378094790608031006463098880",
+      "display": 0.22837769223934434
+    },
+    "weakest_lower_cell": 3320,
+    "largest_upper_cell": 3306,
+    "cell_intervals_sha256": "88d092c70fe83d36c24a5374a55275a919608666c288de9a312e5b6cfec089a8"
+  }
+}

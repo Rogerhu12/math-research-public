@@ -1,0 +1,89 @@
+{
+  "source": "53c2673055fdd26d5554764805a93f25cf366a895380fb0ab1f6fccb0ca809e2",
+  "field": "6a8fc71e79a9c309ada1e0cc0658bbff98704b1762c96fcaa7e108a3e81a8e08",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "original_unit": "8d2ae802dd385adcca63c07391c6aa3067eccb24c11d00757d20a15fdf333363",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "radial_cell": 6534,
+  "original_left": "971507018695341/17592186044416",
+  "original_right": "7772278382455375/140737488355328",
+  "interpolation_fraction": "5/8",
+  "exact_log_radius": "62177560360965059/1125899906842624",
+  "original_quintic": [
+    "22070524619831604317/400000000000000000",
+    "5529641713497203903/100000000000000000"
+  ],
+  "theta_bracket": [
+    "287/50000",
+    "23/4000"
+  ],
+  "physical_A": {
+    "lower_numerator": "-151249101593",
+    "upper_numerator": "-151249101592",
+    "denominator": "1000000000000",
+    "display": -0.1512491015922352
+  },
+  "S_at_left": {
+    "lower": {
+      "lower_numerator": "-7259522",
+      "upper_numerator": "-7259521",
+      "denominator": "1000000000000",
+      "display": -7.259521461050872e-06
+    },
+    "upper": {
+      "lower_numerator": "-7259214",
+      "upper_numerator": "-7259213",
+      "denominator": "1000000000000",
+      "display": -7.259213391803298e-06
+    }
+  },
+  "S_at_right": {
+    "lower": {
+      "lower_numerator": "43329136",
+      "upper_numerator": "43329137",
+      "denominator": "1000000000000",
+      "display": 4.3329136413412634e-05
+    },
+    "upper": {
+      "lower_numerator": "43329444",
+      "upper_numerator": "43329445",
+      "denominator": "1000000000000",
+      "display": 4.332944445120337e-05
+    }
+  },
+  "physical_D_over_bracket": {
+    "lower": {
+      "lower_numerator": "999999999848",
+      "upper_numerator": "999999999849",
+      "denominator": "1000000000000",
+      "display": 0.9999999998481479
+    },
+    "upper": {
+      "lower_numerator": "1000000000000",
+      "upper_numerator": "1000000000000",
+      "denominator": "1000000000000",
+      "display": 1.0
+    }
+  },
+  "physical_B_over_bracket": {
+    "lower": {
+      "lower_numerator": "28487823797",
+      "upper_numerator": "28487823798",
+      "denominator": "1000000000000",
+      "display": 0.02848782379725359
+    },
+    "upper": {
+      "lower_numerator": "28831170530",
+      "upper_numerator": "28831170531",
+      "denominator": "1000000000000",
+      "display": 0.02883117053002712
+    }
+  },
+  "positive_lower_bound_for_N_at_every_zero": {
+    "lower_numerator": "150417865174",
+    "upper_numerator": "150417865175",
+    "denominator": "1000000000000",
+    "display": 0.15041786517461667
+  },
+  "implication": "Continuous S vanishes inside this rational angle bracket; for every such zero, the original undivided source N exceeds 14/100."
+}

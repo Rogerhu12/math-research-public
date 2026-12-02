@@ -4,17 +4,17 @@
 
 ## 规则、授权和已读提交
 
-公开读头 **8081f63e262712f4364dfcbafa6082cffbc8d098**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
+公开读头 **2ccfc1065172477b4ac9ebe9ff8c0c070480aff5**（15:36 UTC重建副本后真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8未变。私库15:43 UTC重建后真实pull已到 **eb0f1209f83fa4c2687a657df751b8fc0684c166**，根README相对f640dd9ebd2035c02a3bd3306e62289f783398b5差空，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7未变；QUEUE仍为本会话2026-12-02“进行中”。下一双pull目标不晚 **2026-12-02 16:20 UTC**；宿主失效时仍用GitHub连接器核规则和推进，恢复后立即补真实pull。
 
-根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/0e42aec83a53e8725ff58334886a4294aff73c18/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
+根/题/母题/H/open/log/notes及授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。H<10KB，通常MD<100KB；科学大数组只存Actions。旧全输入、全读头、未成路线和故障记录保于[压缩前H](https://github.com/Rogerhu12/math-research-public/blob/ff53d8a1f51efdc9ceb5fbb760983988b8d6cb6b/topics/visible-flex-held-10pct/HANDOFF.md)及其逐级历史链，禁止重做已登记结论。
 
-本次续接重推规则读头（双README空差）：681f8731e266801e095f33ee0940f083cb4e9390、29334dcc22b22e237e8609d6000138ab97cc307e、0a7b56bfcc8d6f9c46576874295182636ccfe47b、8cbf6bb907aa4e9b1a96a0f4c9e45d6e05ab3938、8081f63e262712f4364dfcbafa6082cffbc8d098。
+本次续接重推规则读头（双README空差）：8081f63e262712f4364dfcbafa6082cffbc8d098、2ccfc1065172477b4ac9ebe9ff8c0c070480aff5。
 
 ## 1. 原固定g径向精化
 
 旧固定场f51939c9c9f83bab8a58f7c5a8d73b9f006daf5ffb86827d19f1b0105cb42975，g7dbece97bee21ef7c3c7ea5c340752e391896712bd0edc115d6dd1c910ca077c。16–256五档原根/全FJ/quad/物理已登记，128→256物理坡差5.733030895e−7，[五档](notes/2026-12-02-980f70e5-five-original-rk-physical.md)。
 
-**512已完整返回**，run46858565945/job143381453494；物理工件15622250119 ZIP0e214d98f29707e4a94f20ecf189a4cdcef42b6f5f2d83e37d48fc3a6bd76d49，native15614809677 ZIP71b3de797bfc505277991ba7c81b55ad6f1e4fbd61504db44a935c5aee9c2269。root全ZIP验SHA，原native21成员逐一流式CRC/SHA；实际input437646136B=a9f5c317f1aeb1c124cdd419784a04eb47b6fd1d43ab7c6b0c137c030f1b1835，output39619672B=615fc0f34726cb19df1aa06bd8bc8791568e764c6f8ce1d4a7b252d4b56248f9。全部1152新FJ，原行7.941631636958906e−11。quad原节点不改，scaled残差1.89655e−23；完整physical2efd15384d77a3e5e5a2db1ac8e993ee42f0db6d250d49a6335c7e8eeeed9fb7。尚须实际数组核256→512及写六档证，不能把128→512差冒相邻差。数据/dev/shm/held10-rk512-readback，原工件可重取。
+**512已完整返回**，run46858565945/job143381453494；物理工件15622250119、native15614809677，完整ZIP/46物理与21native成员逐SHA/CRC已核（全SHA在压缩前H）。全部1152新FJ，原行7.941631636958906e−11，quad节点不改、scaled残差1.89655e−23。root重恢复物理并重新求解析矩阵，数值完全同；实际256→512坡差3.631643633039694e−8，上一层差缩15.786325626倍，正在写六档证。physical2efd15384d77a3e5e5a2db1ac8e993ee42f0db6d250d49a6335c7e8eeeed9fb7；/tmp/held10-rk512-recovered。
 
 1024 run46882221033原接受态76a6a7ba…/73792行7.941631637e−11；root亲验接受工件15610790461全16成员。15:33 API见四个288阶段原FJ分片均success，随后完整合并/quad/物理继续。2048 run46905368935仍解原行；只用真1024作初猜，256全J作预处理，最后八个144阶段原FJ独立付。[2048](notes/2026-12-02-980f70e5-rk2048-original-continuation.md)。
 
@@ -27,7 +27,7 @@ run46909068630四真新网由9016185882c8c91b8cc1f1d8fa2713cbadd42ae7发起，46
 - M48工件15622161326，field9e5971a6b251d4dbbd2b2bbc7fee7189005fe1f375ee7a58294d0bf296a18722；910442原行逐字同f96ea0a49918aee1e5d6e5b82ea43ad0f0effe22a8234eb3f248780998f1ac07，最大1.996636606445541e−10，Dmin .9936173010230176，新U差2.7065378374576e−8。
 各6次真更新，内端仍是各阶先前native的仿射条件，必须重新付新U的实际原native。9012 M48 API已success，工件15625055532 ZIP86e36d3e9805d4da9412acf67f127bf4c66de4ec7596cb32b4bbdf8ef8ddbf77；其实际field尚未独立提取。9012 M40仍在算。
 
-两4693真根的原all-row replay、真实同H高肩、新1152原native/quad/物理/新内口联合验收源已根审并部署，[入口与源签名](notes/2026-12-02-980f70e5-high-radial-unit-successors.md)。native恢复误含旧strong根断言已纠正并读差；root两阶生产source()全实核。9012 M48新场6a8fc71e79a9c309ada1e0cc0658bbff98704b1762c96fcaa7e108a3e81a8e08的原1748328行4.64054609e−10，但采样S有负值，geometry正在证穿零和无除法原式不相容（R204预留）；先不排该L2的昂贵native。
+两4693真根的原all-row replay、真实同H高肩、新1152原native/quad/物理/新内口联合验收源已根审并部署，[入口与源签名](notes/2026-12-02-980f70e5-high-radial-unit-successors.md)。native恢复误含旧strong根断言已纠正并读差；root两阶生产source()全实核。**R204**：9012 M48实际6a8fc71e…在cell6534的5/8、真实角(.00574,.00575)必有S=0，此零上原N>.150417865174；该已存有限场不相容，不排其新native。两4693根全4692跨/全角分别S>.0452391805/.0734565404，D>.0756247468。root三准确证独立逐字同d10955b5…/dd14ab34…/886256cf…。[完整R204](results/R204-a-characteristic-of-the-returned-high-annulus.md)。两个L1新native46917810107在原FJ；肩46917810110的M48真success/art15626850497，M40在求肩前因强制SkylakeX而SIGILL，仅去强制CPU重试该40。原输入/F门不改，实际三个CPU分派最大值同、仅41行末字异≤5.761e−18。
 
 ## 3. 新62e候选自己的完整返回
 
@@ -45,4 +45,4 @@ keep全部原肩内部方向46911732949/15623825128已返回，原68417矩阵逐
 
 ## 资源与不中断接续
 
-15:32 UTC宿主重置，已用连接器推ffbcaf3fbb10efa810932c689e2ab2b372d280e8保全记录；现已恢复，临时内存全清，云原计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；runs已从原输入确定性再生训练候选，完整2.4MB SHA仍fe2622bd…，小hex控制6e427d01…已写持久路径待审推；未回读的偏格/连续证不认通过。私库恢复副本在/tmp/held10-private-live-1541，根路径软链；旧公开副本逐SHA移至/tmp/held10-public-before-reset-1536。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
+15:32 UTC宿主重置，连接器ffbcaf3f…已保全部记录；现已恢复，临时内存全清，云计算继续。未回读结果不认通过，恢复后补拉取并优先推已审小源/小系数。只迁自己不可变数据并逐SHA后软链；held10-work中readonly-offload.json、runtime-offload-1403.json、runtime-offload-1532.json、private-pack-cache-1404.json、public-pack-cache-1430.json、git-pack-cache-1505.json、git-pack-cache-1529.json记全部。/tmp或/dev/shm消失则以远端和真实工件恢复；runs已从原输入确定性再生训练候选，完整2.4MB SHA仍fe2622bd…，小hex控制6e427d01…已写持久路径待审推；未回读的偏格/连续证不认通过。私库恢复副本在/tmp/held10-private-live-1541，根路径软链；旧公开副本逐SHA移至/tmp/held10-public-before-reset-1536。geometry继续真高阶/新内口；history继续新自己45与全圈设计；runs继续全闭面同g修正及精化。只有同一族全部完成才改QUEUE完成。
