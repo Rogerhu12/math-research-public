@@ -89,3 +89,5 @@ ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档
 [新的actual inverse档保留2436输入和两个真实数值cubic crossing，不重扫。后继用保持首场的signed局域函数控，改善真实三/五阶与几何；采样κD和条件终腰比不等于全reach或有限位移。](notes/2026-12-02-R938-actual-function-generated-first-modes-and-the-two-cubic-crossings.md)
 
 [新actual edge/aux指出上边与aux9有真实浮点共同活跃接触，但目标gap仍正。下一严格步骤需真实连续活跃集合及有向局域界，不可把样条诊断当exact证明或盲重全cover。](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)
+
+R935 affine身份失败已root/exact双核定位为一个配置字符串：同一static artifact/hash/fee无误，original_identity误填Hopf结果名称。已恢复旧已通过的静态双子午线身份，所有身份/费/严格根门保留、source1f8d6158未改；下一run才是第一次完整affine求解，不能称重算旧结果。

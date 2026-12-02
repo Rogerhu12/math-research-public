@@ -33,7 +33,7 @@ ff0c11首次canonical三口只接actual global0c8d3140长cone，不重旧18/908�
 
 ### R935
 
-原d0af/46928488379完整Hopf细.05/.1全Ω=.0344968/.163225、Gram=.00079123/.00317772，材=.0073848/.0145272已平台。1f8d6158/46933999313首发**输入检查退出**：levels=[]，certified double-meridian archive differs；没有新A或位场。outer613451316/inner31511217ns，summary3b746002…，art15639351786。exact代理按真实来源核查修复，不可绕过identity门；此后才是首次完整连接求解。
+原d0af/46928488379完整Hopf细.05/.1全Ω=.0344968/.163225、Gram=.00079123/.00317772，材=.0073848/.0145272已平台。1f8d6158/46933999313首发**输入检查退出**：levels=[]，certified double-meridian archive differs；没有新A或位场。outer613451316/inner31511217ns，summary3b746002…，art15639351786。root/exact已核唯一配置错误：original_identity误指Hopf结果而非同一静态双子午线档；现恢复正确静态名，所有SHA/fee/严格根检查及科学source不变。之后才是首次完整连接求解。
 
 Gauss双有理图、全时间共Γ投影、任意平滑抛物零集的coercive共同正g恢复、非metric GL3两极发展到真实Y及统一Gram界均已完整证明。c590ac1+4835bfa纯接口须等真正affine存态，不跑空输入；还要量原b到retraction的有限O(Δb²)改变量，不能只提高时间degree冒可达近域。全时空间e/f、嵌入/reach和宏幅仍开。
 
@@ -60,3 +60,5 @@ de284feb/46933999156真实Cartesian torus Euler0、无非邻接触，native22228
 [连续frontier的8盒实际edge/aux接触读数](notes/2026-12-02-actual-edge-auxiliary-contact-pairs-from-the-continuous-frontier.md)已保目标、两极值/原标签、源/费用和scope；全域reach仍开。
 
 2026-12-02 18:46:08 UTC：native46939491627/job143671326844已实际private pull18:37:36/1c28b28ffbef28bf24a5e3d35d5ea8165ae5a505；public18:37:38在首b22e045 rebase冲突退出，检查HEAD71035639a739185d69354a1c7cd743c2953a3e4c双README仍旧blob。未成功推，不替换最近成功18:25记录。新版native只自动合并已逐字核定为两个自动pull字段的冲突；两侧实质文字改变则输出三个版本供root具体合并，绝不盲选ours/theirs。旧失败收据art15639808028/1084B ZIPdee218aa78dbbeea1fc599d0d2dd0d1f30dedf207044f9891b0f11cec3e95034；继续实际rebase与push。
+
+首b22e045冲突已由root直接比对base2135与upstream71035639的HANDOFF：去掉两个自动pull字段后全文相同。新版native的受限合并恰覆盖本次实际冲突，不需覆盖任何新研究文字；待真实rebase收据。
