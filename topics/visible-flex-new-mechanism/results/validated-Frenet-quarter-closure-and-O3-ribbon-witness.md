@@ -46,3 +46,12 @@ The ball and matrix operations use Python-FLINT 0.8.0 and Arb. The release and i
 https://pypi.org/project/python-flint/0.8.0/
 
 https://github.com/flintlib/python-flint/tree/0.8.0
+
+
+## Actual directed return on 2026-12-02
+
+The public run [46918772533, job 143594043439](https://github.com/Rogerhu12/math-research-public/actions/runs/46918772533/job/143594043439) returned the required strict inequalities. The exact quarter length is $6954530356246491/4503599627370496$. The 200-piece shared Hermite specification has SHA256 2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8. With correction columns 0 and 1, the directed Krawczyk image lies strictly in the radius-$2\cdot10^{-12}$ box centered at the exact binary64 values $(-1.4456315594080484\cdot10^{-8},-1.0624811958192807\cdot10^{-7})$. The derivative contraction bound is less than $2.787313\cdot10^{-10}$. All hypotheses of the preceding closure construction therefore hold for a genuine root in that box.
+
+At phase $2318176785415497/2251799813685248$, the complete two-branch $O(3)$ argument yields material displacement at least $2827742269/4294967296$; the other branch has the larger lower bound $6037823071/8589934592$. The whole ribbon $|u|\le3/200$ is embedded: the directed local projection margin exceeds $.9578579$, and all distant labels satisfy squared centerline separation greater than $.0132660$, above the enclosing-grid threshold $.0024308$. This establishes a true closed centerline and embedded open-width periodic material ribbon. It does not close its transverse boundary or assert a common-metric motion of a closed carrier.
+
+For the four auxiliary sites numbered 840 through 843 in the separately certified finite skin, directed evaluation at actual ribbon labels gives strictly negative contact slacks, with upper bounds below $-2.3792\cdot10^{-5}$. Thus the unchanged finite completion does not satisfy the continuous contact hypothesis. This is a strict counterexample to that particular transfer; it does not invalidate the finite skin certificate or rule out a completion with revised weights. The exact labels, intervals and accepted root are preserved in [the compact actual state](../computations/true-frenet-and-field-returns-20261202.json). The receipt and exact scope of subsequent all-label tests are in [the actual-return note](../notes/2026-12-02-actual-true-frenet-and-field-restoration.md).
