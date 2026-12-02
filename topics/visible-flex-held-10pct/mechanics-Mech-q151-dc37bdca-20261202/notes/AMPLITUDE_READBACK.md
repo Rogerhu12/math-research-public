@@ -49,3 +49,18 @@ $$
 上式采用行向量坐标。$dA_A$ 是自然 A 中面的物理面积元。B 取原尺度下的精确旋转参考补模。脚本累积 B 和 $X-B$ 的加权均值、二阶矩及交叉矩，用行列式为 $+1$ 的 Kabsch 转动消除刚体运动，保留材料对应。原肩节点和额外帽部搜索点的面积权重为零。输出包括配准 RMS、未配准 RMS、转动行列式、积分参考面积及近零消减的舍入尺度。[确定性检查](../scripts/check_amplitude_readback.py)
 
 $C=0$ 只约束两个材料环矩，其他谐波和纬度的形变仍可能存在。$d_B$ 衡量整个壳在物质对应下与 B 的接近程度。较小的平均距离不能独立推出处处相同、曲率相同、应力消失或状态稳定；本次弯曲能始终使用自然 A 的曲率。早期运行缺少后来加入的回读字段时，相应表格留空并说明证据待补。
+
+
+## H150、0.6 mm、30° 的一个零幅值保存场
+
+运行 `46938303361` 从满幅向零延拓，在 `P-F24-L12x16-S32` 的末态得到 $C=-8.9\times10^{-16}$ mm。该角指定释放射线。冻结系数 SHA-256 为 `25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4`。以下判断只针对这一离散空间。[原态及谱](../results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-first/first_native.json)
+
+| 允许变化 | 原跨度 G4 读数 | 该场的判断 |
+|---|---:|---|
+| 固定两个谐波分量与六个刚体规范 | 对偶余力 $9.206\times10^{-6}\sqrt{\mathrm{N\,mm}}$；容许切线 566 正、0 零、0 负 | 通过 $2\times10^{-5}$ 驻点门，固定幅值截面为离散局部极小 |
+| 固定 $30^\circ$，释放 $C\ge0$ | $\partial U/\partial C=-4.64000$ N | 从零沿正幅值方向有一阶下降 |
+| 只留六个刚体规范 | 对偶余力 $6.55244\sqrt{\mathrm{N\,mm}}$ | 同时放开两个谐波分量时，该场未通过驻点门 |
+
+同场 G4→G6 的径向力相对差为 $1.80\times10^{-10}$，两级固定截面余力均低于驻点阈值。配准的自然 A 面积为 $85842.52356$ mm²，到旋转参照 B 的 RMS 为 **0.00688812 mm**，到名义 $30^\circ$ 完整规定族 $F_{30^\circ}$ 的 RMS 为 **3.67885 mm**。空间相邻级和独立峰值搜索加密仍待核对。两套积分共用峰值搜索网格。[同场 G4/G6](../results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-G4G6/first_G4_G6.json) · [两种配准的原读回](../results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_ba75_saved_readback_c813950b_phase_and_B.json)
+
+保持以上几何和位移系数，在 0.1、0.2、0.4、0.6、0.8 mm 各自调用 Koiter 本构后积分，得 $U_m/h=0.0002350824709440243$ J/mm、$U_b/h^3=0.21714936870184617$ J/mm³。相对 0.6 mm 的最大归一差分别为 $1.15\times10^{-16}$ 和 0。CSV 中 `source_h_mm` 标记产生这一个场的壁厚，`evaluation_h_mm` 标记重读本构用的壁厚。各厚度重新松弛后的能量须另查对应平衡支。[五厚度 CSV](../results/amplitude_c813950b/fixed_geometry_h060_alpha30_zero_amplitude_thickness.csv) · [独立原读回](../results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_ba75_saved_readback_c813950b_five_thicknesses.json) · [读器自检](../results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_ba75_saved_readback_c813950b_selfcheck.json)
