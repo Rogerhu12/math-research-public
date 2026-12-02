@@ -9,12 +9,13 @@ on:
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/domain.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/march.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/bvp.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/fixed-53d-cloud/shoulder.py
 
 permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-fixed-boundary-material
+  group: fdae-visible-fixed-nonplanar-shoulder
   cancel-in-progress: false
 
 jobs:
@@ -62,7 +63,7 @@ jobs:
           git -C "$repo" checkout --detach "$base"
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$torus/"
           cp -a "$repo/$torus" "$work/torus"
-          for file in domain.py march.py bvp.py; do
+          for file in domain.py march.py bvp.py shoulder.py; do
             git -C "$repo" show "$GITHUB_SHA:$owner/$file" > "$work/consumers/$file"
           done
           git -C "$repo" checkout --detach "$old"
@@ -150,7 +151,7 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: 7 harmonic levels with free-load material condition and fixed-load comparison
+      - name: 4 harmonic shoulder continuation to the two outer positional seams
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -160,15 +161,11 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            for condition in material fixed; do
-              extra=()
-              if test "$condition" = material; then extra=(--rms); fi
-              echo "target=$target boundary1=$condition"
-              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary1-$condition-$target" --target "$target" --modes 7 --nodes 81 --maxnodes 1057 --metric 1536 --hol 180 --angular 1080 --radial 320 --held 1543 --offset .4193 --tol 6e-6 "${extra[@]}" --amplitudes .02 .06 .10 .12 .15 -.02 -.06 -.10 -.12 -.16 || status=1
-            done
+            echo "target=$target boundary1=nonplanar-shoulder"
+            python -u "$SCI_WORK/consumers/shoulder.py" "$input" "$SCI_WORK/boundary1-$target" --target "$target" --modes 4 --nodes 49 --maxnodes 577 --metric 1024 --hol 72 --angular 432 --radial 160 --held 683 --offset .3437 --tol 4e-5 --regularize .003 --widths .9 .96 .985 1 --amplitudes 0 .02 -.02 || status=1
           done
           exit "$status"
-      - name: 9 harmonic levels with free-load material condition and fixed-load comparison
+      - name: 6 harmonic shoulder continuation to the two outer positional seams
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -178,12 +175,8 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            for condition in material fixed; do
-              extra=()
-              if test "$condition" = material; then extra=(--rms); fi
-              echo "target=$target boundary2=$condition"
-              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary2-$condition-$target" --target "$target" --modes 9 --nodes 97 --maxnodes 1249 --metric 2048 --hol 216 --angular 1296 --radial 384 --held 1873 --offset .6143 --tol 3e-6 "${extra[@]}" --amplitudes .02 .06 .10 .12 .15 -.02 -.06 -.10 -.12 -.16 || status=1
-            done
+            echo "target=$target boundary2=nonplanar-shoulder"
+            python -u "$SCI_WORK/consumers/shoulder.py" "$input" "$SCI_WORK/boundary2-$target" --target "$target" --modes 6 --nodes 73 --maxnodes 801 --metric 1536 --hol 108 --angular 648 --radial 240 --held 937 --offset .6485 --tol 1.5e-5 --regularize .003 --widths .9 .96 .985 1 --amplitudes 0 .02 -.02 || status=1
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
