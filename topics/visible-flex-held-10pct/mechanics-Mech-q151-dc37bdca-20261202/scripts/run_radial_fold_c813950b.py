@@ -62,10 +62,11 @@ def run(a):
              scope="Compact equilibria followed from full amplitude; initialization for independent original-span correction.")
     completed=[]
     restart=None
-    if a.resume and not (a.resume/"output"/"seed_from_A.json").is_file():
-        raise ValueError("resume was requested but its source seed receipt is missing")
-    if getattr(a,"restart_section_sha256",None) and not a.resume:
-        raise ValueError("a pinned native section requires a recovered artifact")
+    pinned=getattr(a,"restart_section_sha256",None)
+    if pinned and (not a.resume or not (a.resume/"output"/"seed_from_A.json").is_file()):
+        raise ValueError("a pinned native section requires its recovered source seed receipt")
+    if a.resume and a.resume.exists() and not (a.resume/"output"/"seed_from_A.json").is_file():
+        raise ValueError("the existing recovery directory lacks its source seed receipt")
     if a.resume and (a.resume/"output"/"seed_from_A.json").is_file():
         prior=json.loads((a.resume/"output"/"seed_from_A.json").read_text())
         identities=("input_sha256","parameter_sha256","mesh","level","size","h_mm","external_initial_values")
