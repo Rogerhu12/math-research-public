@@ -1,0 +1,47 @@
+{
+  "identity": "Read the genuine shoulder endpoints for the first transverse Killing jet",
+  "kind": "first-physical-rim-killing-jet",
+  "source_script": "scripts/torsion_helix_actual_rim_killing_jet.py",
+  "source_git_blob": "6c9efd36438cff40273a54dd15beadbd824c8a1e",
+  "dependency_blobs": {},
+  "artifacts": {
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "shoulder": {
+      "run": 46981658996,
+      "job": 143824109632,
+      "artifact": 15661262080,
+      "bytes": 477861,
+      "sha256": "47aa6ff36ad9c361507fdcc9de60257261231133dc54f54d7ce9b4d1bad9fbba",
+      "summary_sha256": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b"
+    }
+  },
+  "saved_states": {
+    "shoulder": {
+      "name": "shoulder_geometry_00.npz",
+      "sha256": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+    }
+  },
+  "input_sha256": {
+    "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "shoulder_return": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b",
+    "shoulder": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+  },
+  "argv": [
+    "--graft",
+    "received/graft.json",
+    "--shoulder-return",
+    "received/shoulder.json",
+    "--shoulder",
+    "received/shoulder-states/shoulder_geometry_00.npz",
+    "--output",
+    "result"
+  ],
+  "scope": "Report the two sampled transverse curvature derivative ranges of the addressed actual graft and their individual witnesses. Stored positions, curvature and entropy queries remain floating. No new Gibbs solve or missing global fan is imputed."
+}
