@@ -1,0 +1,13 @@
+{
+  "run_id": "46862625861",
+  "job": "H15045-K80",
+  "source_sha": "fe54366590d6ae5d3182cd88c6806f6489e4a23b",
+  "outcomeBeforePublishing": "success",
+  "hashes": {
+    "H150-K80-G4.json": "ff0427b01af1007058680731724f308059b331422dcf219e8c86516ca87d2633",
+    "H150-K80-source.json": "24ac56dbe67573e0103c9e923b7057ab0bdf9664cc6bbf9be780b5c48a5fb60f"
+  },
+  "completeReadback": true,
+  "originalRun": 46743470285,
+  "note": "Read-only physical G4 at one K. Compare both levels before assessing convergence."
+}
