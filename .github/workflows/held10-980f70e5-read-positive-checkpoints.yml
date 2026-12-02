@@ -1,6 +1,9 @@
 name: held10 positive radial checkpoint readback
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-read-positive-checkpoints.yml]
 permissions:
   actions: read
   contents: read
@@ -18,7 +21,7 @@ jobs:
           git pull --ff-only origin main
           cat README.md topics/visible-flex-held-10pct/README.md >/dev/null
           git rev-parse HEAD
-      - name: Read each completed parameter and the last attempted unforced step
+      - name: Read each completed parameter and the last attempted continuation step
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
