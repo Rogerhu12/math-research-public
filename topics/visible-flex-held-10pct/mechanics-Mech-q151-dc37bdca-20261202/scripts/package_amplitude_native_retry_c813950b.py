@@ -49,10 +49,18 @@ def check_launch(launch):
     if (sha(qa)!=cfg["qa_receipt_sha256"] or review.get("status")!="passed" or
             str(review.get("run_id"))!=qid or review.get("source_commit")!=req["source_ref"]):
         raise ValueError("Require the successful, hash-matching QA receipt on the frozen numerical source")
-    t,=[a for a in review["checks"] if a["name"]=="native_retry"]
-    if not (t["passed"] and t["exit_code"]==0 and
-            t["entrypoint_sha256"]==review["script_sha256"]["check_amplitude_retry_c813950b.py"]):
-        raise ValueError("Native retry software did not pass")
+    expected={"native_retry":"check_amplitude_retry_c813950b.py",
+              "strict_zero_alias":"check_amplitude_strict_zero_alias_c813950b.py",
+              "native_reference":"check_native_reference_c813950b.py",
+              "positive_fold_scale":"check_fold_scale_c813950b.py"}
+    checks=review["checks"]
+    if len(checks)!=len(expected) or {item["name"] for item in checks}!=set(expected):
+        raise ValueError("The frozen four-test QA suite is incomplete")
+    for item in checks:
+        filename=expected[item["name"]]
+        if (not item["passed"] or item["exit_code"]!=0 or item["entrypoint"]!=filename or
+                item["entrypoint_sha256"]!=review["script_sha256"][filename]):
+            raise ValueError("One of the four frozen software gates did not pass")
     return req
 
 
