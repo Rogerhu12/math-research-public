@@ -1090,9 +1090,13 @@
       "contact_readback_pose_scope": "Legacy contact_geometry assumes laboratory rotation Rz(theta) with zero translation; tilted/translated strict-yaw fields require actual Q and shift for contact footprints, normals and lab forces.",
       "strict_yaw_checkpoint_stability_script": "scripts/contact_yaw_checkpoint_stability_4f20805d.py",
       "strict_yaw_checkpoint_stability_commit": "208bfa4d49cf05cd4d1e99489d8abddb0d95ba6c",
-      "force_convention": "Keep opening-direction force, actual laboratory resultant vector and its norm, and integral of scalar normal pressure separate; equal opposing normal directions are not assumed."
+      "force_convention": "Keep opening-direction force, actual laboratory resultant vector and its norm, and integral of scalar normal pressure separate; equal opposing normal directions are not assumed.",
+      "zero_preload_note": "notes/HAND_ZERO_PRELOAD_ONSET_4f20805d.md",
+      "zero_preload_note_commit": "5fe4e1ae259f548bbcb384d2118ffa1237456fde",
+      "zero_energy_rigid_comparison_commit": "98d70c1b36ae74f191c222d185e2897108d0a2b2",
+      "zero_energy_rigid_comparison_scope": "Conditional admissible escape-and-rotation path if the complete initial skin is clear along the same translation ray at both pads. Does not select a local loading branch or represent play while still pinched at the waist."
     },
-    "working_report_commit": "4cbe9524f9b313f6e652115595c2cbda84a25e07",
+    "working_report_commit": "a84bd26ef9b93ce394716a609c5e1888ebe0a741",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
     "provisional_plots": [
       "figures/q151_contact_loads_L1_4f20805d.png",
@@ -1108,7 +1112,7 @@
     "independent_extra_transfer_relative_gate": 1e-7,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
-    "next_request": "parameters/extension_jobs_4f20805d_ninth.json",
+    "next_request": "parameters/extension_jobs_4f20805d_eleventh.json",
     "phase_transfer_audit": "results/phase_transfer_4f20805d/",
     "observed_L2_hand_comparison": "results/contact_L2_observed_4f20805d.json",
     "observed_K17_full_paths": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
@@ -1158,16 +1162,32 @@
         "scope": "Fixed-field 2-by-2 meridional/angular integration diagnosis and five-thickness constitutive reweighting; no equilibrium solve.",
         "parameter_archive_commit": "92c8288b871929289dfa548880109ce42dca375c",
         "run_status": "Plan queued when checked 2026-12-02T21:25Z; no completed numerical or pull output yet."
+      },
+      {
+        "parameters": "parameters/extension_jobs_4f20805d_tenth.json",
+        "source_commit": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+        "parameter_archive_commit": "dc34910e9422632014180239bddc613ca41d575f",
+        "run_id": 46978155586,
+        "scope": "Continue missing original L2 fixed-gap histories from verified physical checkpoints; independently integrate the completed K21 center. No original completed fold is re-solved.",
+        "run_status": "Plan queued when checked 2026-12-02T21:57Z."
+      },
+      {
+        "parameters": "parameters/extension_jobs_4f20805d_eleventh.json",
+        "source_commit": "bbace8f92bd9bd7523cf9f1bff3203117b667051",
+        "parameter_archive_commit": "1871d38048694c4926ccb7a168b2df7f7c5ff3df",
+        "run_id": 46979793964,
+        "scope": "Existing F90/K17 fields: continuous-parameter feasible-path energy bound. Existing K21 center: Schur derivative consistency. No equilibrium solve.",
+        "run_status": "Queued when checked 2026-12-02T21:57Z."
       }
     ],
     "rule_api_check_during_executor_outage": {
-      "utc": "2026-12-02T21:24:00Z",
+      "utc": "2026-12-02T21:57:07Z",
       "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "public_topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
       "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
       "rules_changed": false,
       "actual_git_pull": false,
-      "executor_retry": "No usable execution environment at 21:33 UTC; actual two-repository pull recovery remains queued."
+      "executor_retry": "No usable execution environment at 21:57 UTC; actual two-repository pull recovery remains queued."
     },
     "phase_origin_control_note": {
       "path": "notes/AMPLITUDE_ZERO_PHASE_4f20805d.md",
@@ -1224,6 +1244,45 @@
         "activated": false,
         "scope": "Selected actual saved fields, same trial map and controls, original positive material quadrature; proposed corrector has not yet executed."
       }
+    },
+    "observed_L2_fixed_prefixes": {
+      "summary": "results/contact_fixed_partial_outward_4f20805d.json",
+      "csv": "results/contact_fixed_partial_outward_4f20805d.csv",
+      "reproducer": "scripts/contact_partial_outward_4f20805d.py",
+      "parent_parameters": "parameters/contact_resume_parents_4f20805d.json",
+      "resume_script": "scripts/contact_resume_4f20805d.py",
+      "resume_commit": "d8b8e19184211003a8082413bf1436c8fdc5e513",
+      "scope": "The original 300-minute budget ended with 129/145 free-end and 87/145 synchronous-end loaded states. Both outward sweeps are complete; releases and independent readbacks are absent. All saved fields are retained, including inconclusive original spectra.",
+      "accepted": false
+    },
+    "observed_family5_H060_compliant_free": {
+      "run_id": 46935118573,
+      "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+      "summary": "results/contact_family5_h060_compliant_free_4f20805d.json",
+      "csv": "results/contact_family5_h060_compliant_free_4f20805d.csv",
+      "artifact_id": 15657208426,
+      "advertised_archive_sha256": "1f10d30a331763e4b285cab6ccd7f7e4907529e87fc1ed6868e0c60ac9d90e0e",
+      "receipt_sha256": "91b7eab07fe2badd344c72eaa39096962bdccadd8e26fd94d73f40e502f23842",
+      "cycle_sha256": "b0914a1488513a0c610576bf8e7800d2d04397a491edadc35684ebc16e0a1cf3",
+      "states_sha256": "9c55b035b6c5455fe3ddc30775a264fee4be5695c80f708657ffa1f4be6eaf83",
+      "loaded_states": 73,
+      "releases": 6,
+      "loaded_spectra_attempted": 7,
+      "independent_readbacks": 0,
+      "accepted": false,
+      "scope": "Same L1 physical/contact/loading settings with a 5-degree phase trial set and updated spectral solver. Several observable comparisons with the 15-degree set exceed 2 percent."
+    },
+    "observed_contact_release_Q2": {
+      "run_id": 46935118573,
+      "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+      "summary": "results/contact_stagger_Q2_4f20805d.json",
+      "csv": "results/contact_stagger_Q2_4f20805d.csv",
+      "artifact_id": 15657709593,
+      "advertised_archive_sha256": "3ca7862407f875c873412f841b90ea27a48aa36b72f57ba032a16e236d0a0af0",
+      "receipt_sha256": "5fbf0fa75d4ed3406995b547b06b6b3eb02c4459a063bb13418eca2fb3ca3fbc",
+      "release_stagger_sha256": "a3fd7b3a4c1168c7a795411609a91b3c62a6f34fb33a41ad5801ad17c66bc87e",
+      "audit_sha256": "050dd6ee5fdf9304b7017079eb4c89311d3300a607b1499f764a76648f9afca2",
+      "scope": "Two separate loaded re-equilibrations seeded by the same actual original L1 90-degree field, followed by polar release. Both final natural shapes translate off both pads. This is not fixed-field reintegration and does not establish the strict-yaw loaded branch."
     }
   }
 }
