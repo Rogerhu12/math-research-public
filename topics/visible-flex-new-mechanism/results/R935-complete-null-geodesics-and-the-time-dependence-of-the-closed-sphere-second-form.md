@@ -60,3 +60,15 @@ On an axially profiled, horizontally stretched sphere one can test the support s
  U-t(1-t)U'=b+(1-b)t^2+2t^2(1-t)\{a+d(3t-2)\}.
 \]
 For release by a nonincreasing positive cap density $\gamma$ with running average $M(t)=2\int_{-\infty}^te^{-2(t-y)}\gamma(y)\,dy$, the added term in $1-z\,\partial_x\log V$ is $z^2(M/\gamma-1)\ge0$. Other spatial profile changes must also enter the support test on the actual material used.
+
+For the actual frozen continuous fifth-work ring, the archived static coefficient is $a=3602879701896397/9007199254740992\in(.400,.401)$ and the certified static rectangle has $b>.346$, $b<1$, $0<d<.361$. The former was read verbatim in [the restored material job](https://github.com/Rogerhu12/math-research-public/actions/runs/46925676922/job/143619636414), the latter in [the original simultaneous mode certificate](https://github.com/Rogerhu12/math-research-public/actions/runs/46736333906/job/142961103274). Consequently
+\[
+ U-t(1-t)U'\ge .346-.322(8/27)>.25,\qquad
+ U\le 1+(.401+.361)/4<1.191 .
+\]
+Here $\max 2t^2(1-t)=8/27$. The two nonzero central profile coefficients of [the frozen secant](https://github.com/Rogerhu12/math-research-public/actions/runs/46900414182/job/143528132126) have total absolute value below $.0021$. Each logarithmic basis function $(1-t)T_i(2t-1)/(1+i)^2$ satisfies
+\[
+ \left|z\partial_x\frac{(1-t)T_i(2t-1)}{(1+i)^2}\right|
+ \le \frac{2t(1-t)(1+2i^2)}{(1+i)^2}\le1
+\]
+by $|T_i|\le1$, $|T_i'|\le i^2$ on $[-1,1]$. The positive cap density in the archived ring is nonincreasing: its logarithmic derivative is $2[\operatorname{logistic}(2Nt)-\operatorname{logistic}(2N(t+\mathrm{width}))]\le0$ in its own log-radius variable, since the recorded width is positive. Thus on the actual profile $1-z\,\partial_x\log V>.25/1.191-.0021>.20$. Its two-cap reference is strictly star-shaped. The single-harmonic and common positive quadratic-denominator conclusions of this section therefore apply to that material with this initial pose, independently of the finite scalar residuals returned by its Gauss solver.
