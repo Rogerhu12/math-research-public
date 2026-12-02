@@ -305,3 +305,5 @@
 - [全部正面投影加一个有理绕数给真解析torus的全局材料图](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)：允许旧PL自交作输入，只有所有实际门通过才推出唯一法图；首次完整原网有向检查已配。
 
 - [原native三个方移相的全O3宏观标签与大相对tensor Gram缺陷](results/the-three-actual-native-square-phases-have-macroscopic-labels-and-large-metric-defects.md)：精确整个D与正面积见证；[原浮接触范围更正](notes/2026-12-02-native-contact-scope-correction.md)保留历史、撤除未经证的空间单射用法。
+
+- [固定球面有限 Codazzi 空间的全 Gauss 紧性与精确二次系统](results/R935-compactness-and-the-exact-finite-quadrics-of-a-fixed-Codazzi-space.md)：覆盖全局 Lipschitz 张量和零曲率区域；以完整零性叶、真闭曲面发展及内径弦长矛盾证明紧性。排非恒定时间多项式，保留完整有理/非代数时间依赖；维数≤2最多四解，一对共轭极点必须满足五个完整空间恒等式。真正函数空间评估的单射性须另证；未提供当前材料上的非恒定弧或几何门。
