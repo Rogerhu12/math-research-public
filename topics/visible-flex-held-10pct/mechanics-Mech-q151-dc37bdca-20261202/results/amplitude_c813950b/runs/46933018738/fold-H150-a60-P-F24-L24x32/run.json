@@ -3,11 +3,12 @@
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a60-P-F24-L24x32",
   "stage": "progress",
-  "at_utc": "2026-12-02T18:07:47.906166+00:00",
+  "at_utc": "2026-12-02T18:10:51.049366+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "progress.json": "361cdec5d3e534a31c9a854b4e2a2bf2152232daa9f686c1058f2e6b59bb67c2",
+    "progress.json": "cad60864c408fa2e4e0f4bc3ccf3715bddea4544daec4b20d95cad8978dc8a76",
+    "sections.json": "7bf8ac0f17c6500d59ec75cbe6c009288515792dfb15120ae38668b889b1d77d",
     "seed_from_A.json": "b901c676c306a9b9cca082a0e66917cb519b9f24405d659bafa7797d7c132b88",
     "states/seed_0.npy": "087a7f4bbebb8645996ad5bb559b7a2fe577be000a1c4a9d3d86d6afdc954609",
     "states/seed_1.npy": "fe0a1d013ef5538a57e01ae39063429c076ce2ec8018b6949b2307ad1d83e414",
@@ -15,6 +16,7 @@
   },
   "copied_small_files": [
     "progress.json",
+    "sections.json",
     "seed_from_A.json"
   ]
 }
