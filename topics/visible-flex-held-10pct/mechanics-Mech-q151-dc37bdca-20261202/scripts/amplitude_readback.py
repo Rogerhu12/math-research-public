@@ -7,7 +7,7 @@ import json,time
 from pathlib import Path
 import numpy as np
 from q151_geometry import Q151Geometry
-from phase_mechanics import quadrature
+from amplitude_native_quadrature import NativeQuadrature
 from koiter import forms,contraction,vector,eig_generalized,surface_fields
 
 def _sha(path):
@@ -30,24 +30,28 @@ def _metrics(natural,current,weights,h):
         x=np.empty((len(v),2,2))
         x[:,0,0]=v[:,0];x[:,1,1]=v[:,1];x[:,0,1]=x[:,1,0]=v[:,2]
         return x
-    a0m=matrix(a0);k=contraction(a0m,.38)
-    strain=(aa-a0)/2;bend=bb-b0;w=weights*jac0
-    cm=1300*h/(2*(1-.38**2));cb=1300*h**3/(24*(1-.38**2))
-    sm=cm*w[:,None]*np.einsum('nij,nj->ni',k,strain)
-    sb=cb*w[:,None]*np.einsum('nij,nj->ni',k,bend)
-    um=float(np.sum(sm*strain));ub=float(np.sum(sb*bend))
-    sm*=2;sb*=2
-    gn=sb[:,:1]*r+sb[:,1:2]*t+sb[:,2:]*s
-    gc=(gn-dot(gn,normal)[:,None]*normal)/jac[:,None]
-    fy=np.stack([sm[:,:1]*p+.5*sm[:,2:]*u+np.cross(u,gc),
-                 sm[:,1:2]*u+.5*sm[:,2:]*p+np.cross(gc,p),
-                 sb[:,:1]*normal,sb[:,2:]*normal,sb[:,1:2]*normal],axis=1)
+    a0m=matrix(a0)
+    strain=(aa-a0)/2;bend=bb-b0
+    energies={};fy=None
+    if weights is not None:
+        k=contraction(a0m,.38);w=weights*jac0
+        cm=1300*h/(2*(1-.38**2));cb=1300*h**3/(24*(1-.38**2))
+        sm=cm*w[:,None]*np.einsum('nij,nj->ni',k,strain)
+        sb=cb*w[:,None]*np.einsum('nij,nj->ni',k,bend)
+        um=float(np.sum(sm*strain));ub=float(np.sum(sb*bend))
+        sm*=2;sb*=2
+        gn=sb[:,:1]*r+sb[:,1:2]*t+sb[:,2:]*s
+        gc=(gn-dot(gn,normal)[:,None]*normal)/jac[:,None]
+        fy=np.stack([sm[:,:1]*p+.5*sm[:,2:]*u+np.cross(u,gc),
+                     sm[:,1:2]*u+.5*sm[:,2:]*p+np.cross(gc,p),
+                     sb[:,:1]*normal,sb[:,2:]*normal,sb[:,1:2]*normal],axis=1)
+        energies=dict(U_J=(um+ub)/1000,Um_J=um/1000,Ub_J=ub/1000)
     orient=np.where(dot(natural[:,0],n0)>=0,1.,-1.)
     eps=eig_generalized(matrix(strain),a0m)
     fields=[('mid',eps)]
     for label,sign in [('outer',-1.),('inner',1.)]:
         fields.append((label,eig_generalized(matrix(strain+sign*.5*h*orient[:,None]*bend),a0m)))
-    record=dict(U_J=(um+ub)/1000,Um_J=um/1000,Ub_J=ub/1000,min_area_ratio=float(np.min(jac/jac0)))
+    record=dict(energies,min_area_ratio=float(np.min(jac/jac0)))
     for label,ep in fields:
         stress=1300/(1-.38**2)*(ep+.38*ep[:,::-1])
         vm=np.sqrt(stress[:,0]**2-stress[:,0]*stress[:,1]+stress[:,1]**2)
@@ -187,9 +191,11 @@ def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance, 
     return values
 
 
-def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,controls=None,tolerance=2e-5,return_gradients=False):
+def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,controls=None,tolerance=2e-5,return_gradients=False,
+                  quadrature_config=None,peak_search=True):
     start=time.time();geo=Q151Geometry.from_cache(Path(cache))
-    u=np.arange(n_angle)*2*np.pi/n_angle
+    plan=NativeQuadrature(geo,order,n_angle,quadrature_config)
+    grid_meta=plan.metadata()
     records=[dict(U_J=0.,Um_J=0.,Ub_J=0.,min_area_ratio=float('inf')) for _ in states]
     gradients=[np.zeros(model.n) for _ in states]
     controls = [None]*len(states) if controls is None else list(controls)
@@ -199,40 +205,54 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,control
         raise ValueError('stationarity tolerance must be positive')
     reference_b = model.seed(0.,0.)
     registration = [_Registration() for _ in states]
+    def merge(dest, fields):
+        for key,val in fields.items():
+            if key in ('U_J','Um_J','Ub_J'):
+                dest[key]+=val
+            elif key=='min_area_ratio' or key.endswith('_min_pct'):
+                dest[key]=min(dest.get(key,float('inf')),val)
+            else:
+                dest[key]=max(dest.get(key,-float('inf')),val)
+
     for side in (1,-1):
         for chart in ('shoulder','cap'):
-            qs,ws=quadrature(geo,chart,order)
-            # Source knots plus spline-cell knots are part of the peak search.
-            if chart=='shoulder':
-                extra=geo.data['knots']
-            else:
-                extra=np.r_[np.geomspace(1e-9,1e-5,17),np.linspace(1e-5,geo.R,97)]
-            qs=np.r_[qs,extra];ws=np.r_[ws,np.zeros(len(extra))]
-            for begin in range(0,len(qs),24):
-                q,w=qs[begin:begin+24],ws[begin:begin+24]
-                natural,mats=model.evaluation_design(chart,side,q,u)
-                natural=natural.reshape(-1,6,3)
-                weights=np.repeat(w,n_angle)*2*np.pi/n_angle
-                # Original shoulder knots and extra polar probes have zero
-                # integration weight. Use the natural A physical area for both
-                # the elastic integral and the material registration to B.
-                area_a = weights*np.linalg.norm(np.cross(natural[:,1],natural[:,2]),axis=1)
-                bpos = natural[:,0]+(mats[0]@reference_b).reshape(-1,3)
-                for index,x in enumerate(states):
-                    current=natural+np.stack([(mat@x).reshape(-1,3) for mat in mats],axis=1)
-                    registration[index].update(bpos,current[:,0]-bpos,area_a)
-                    r,fy=_metrics(natural,current,weights,model.h_mm)
-                    dest=records[index]
-                    for key,val in r.items():
-                        if key in ('U_J','Um_J','Ub_J'):dest[key]+=val
-                        elif key=='min_area_ratio' or key.endswith('_min_pct'):dest[key]=min(dest.get(key,float('inf')),val)
-                        else:dest[key]=max(dest.get(key,-float('inf')),val)
-                    for j in range(5):gradients[index]+=mats[j+1].T@fy[:,j].ravel()
-                if begin%480==0:
-                    print(json.dumps(dict(event='native_readback',side=side,chart=chart,completed=begin,
-                          total=len(qs),states=len(states),elapsed_s=time.time()-start)),flush=True)
+            qs,ws,u,wu=plan.integration(chart,side)
+            legacy=quadrature_config is None
+            if legacy and peak_search:
+                # Reproduce legacy mixed positive/zero rows and chunk order.
+                expanded,_=plan.peak_search(chart,side)
+                ws=np.r_[ws,np.zeros(len(expanded)-len(qs))]
+                qs=expanded
+            passes=[('integration',qs,ws,u)]
+            if peak_search and not legacy:
+                qpeak,upeak=plan.peak_search(chart,side)
+                passes.append(('extrema',qpeak,None,upeak))
+            for kind,samples,radial_weights,angles in passes:
+                batch=24 if legacy else max(1,min(24,4096//len(angles)))
+                for begin in range(0,len(samples),batch):
+                    q=samples[begin:begin+batch]
+                    natural,mats=model.evaluation_design(chart,side,q,angles)
+                    natural=natural.reshape(-1,6,3)
+                    weights=None
+                    if kind=='integration':
+                        w=radial_weights[begin:begin+batch]
+                        weights=(np.repeat(w,len(angles))*2*np.pi/len(angles)
+                                 if legacy else np.multiply.outer(w,wu).ravel())
+                        area_a=weights*np.linalg.norm(np.cross(natural[:,1],natural[:,2]),axis=1)
+                        bpos=natural[:,0]+(mats[0]@reference_b).reshape(-1,3)
+                    for index,x in enumerate(states):
+                        current=natural+np.stack([(mat@x).reshape(-1,3) for mat in mats],axis=1)
+                        fields,fy=_metrics(natural,current,weights,model.h_mm)
+                        merge(records[index],fields)
+                        if kind=='integration':
+                            registration[index].update(bpos,current[:,0]-bpos,area_a)
+                            for k in range(5):
+                                gradients[index]+=mats[k+1].T@fy[:,k].ravel()
+                    if begin%(20*batch)==0:
+                        print(json.dumps(dict(event='native_readback',pass_kind=kind,side=side,chart=chart,
+                                              completed=begin,total=len(samples),states=len(states),
+                                              elapsed_s=time.time()-start)),flush=True)
             if checkpoint:
-                # A progress receipt, not a completed integration certificate.
                 Path(checkpoint).write_text(json.dumps(dict(status='incomplete',completed_side=side,
                     completed_chart=chart,states=len(states),elapsed_s=time.time()-start))+'\n')
     spaces = _ReferenceSpaces(model)
@@ -247,11 +267,16 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,control
             face_vm_MPa=max(r['outer_vm_MPa'],r['inner_vm_MPa']),
             projected_gradient_dual_norm=float(residual),
             dU_dqx_N=float(multipliers[-2]),dU_dqy_N=float(multipliers[-1]),
-            native_gauss_order=order,n_angle=n_angle,
-            max_strain_scope='source quadrature plus original shoulder knots and cap sampling',
+            native_gauss_order=order,n_angle=len(plan.u),
+            native_quadrature_identity=grid_meta['integration_sha256'],
+            native_peak_grid_identity=grid_meta['peak_rule_sha256'] if peak_search else None,
+            native_peak_search_performed=bool(peak_search),native_quadrature=grid_meta,
+            max_strain_scope=('integration points and independent extrema grid' if peak_search
+                              else 'positive quadrature points only; no separate extrema search'),
             status='completed_independent_readback',
             source_script_sha256=_sha(__file__))
     if checkpoint:
         Path(checkpoint).write_text(json.dumps(dict(status='complete',states=len(states),
-            native_gauss_order=order,n_angle=n_angle,elapsed_s=time.time()-start))+'\n')
+            native_gauss_order=order,n_angle=len(plan.u),native_quadrature_identity=grid_meta['integration_sha256'],
+            native_peak_search_performed=bool(peak_search),elapsed_s=time.time()-start))+'\n')
     return (records,gradients) if return_gradients else records
