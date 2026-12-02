@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R241](results/R241-original-codazzi-residuals-to-the-entire-cartesian-joint.md)：原全角Codazzi残差及真实初端误差，经无指数损失的正交运输控制整肩Cartesian Gram；一个刚体放置控制六空间jet，三阶角残差给九材料jet。完整连续残差尚须实际付，不用投影/采样替代。
+
+- [R240](results/R240-an-exact-positive-Darboux-annulus-with-two-physical-angular-traces.md)：同R236两真实非恒角迹、一个内端相对高度下，原正K整环有严格凸精确Darboux解；实际有限正则跨窗与旋转的正能量单调已证。零旋转及两端共同空间斜率仍欠，区间含零不是零点证明。
+
 - [R239](results/R239-two-regular-polar-parameters-on-a-complete-fixed-disk.md)：固定R235真实低阶参数，12/13阶有理场的P4/P5各±.00024整个二维盒，完整原cuff→.018宏/深误差<9.490315e−12/5.215002e−12；真实独立高阶端可联解，整帽另付。
 
 - [R238](results/R238-an-exact-radial-mean-closes-the-original-angular-connection.md)：R236真实392场唯一径均值解原角connection全圈转角，π对称同时消两平移；完整原度量11930径盒与非零导数已付，新每圈星形，非恒原残差及两端共同空间jet仍待。

@@ -1,4 +1,4 @@
-name: Held10 true analytic interior cone port in the fixed material chart
+name: Held10 refined analytic inner cone port at 511 and 512 modes
 'on':
   push:
     branches: [main]
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 280
     env:
-      RULES_READ: 3b571fc6ae72eb72c4ee254e7469a40d89457b42
+      RULES_READ: eaac0ae171fed11c100f7ceecbfa810b90ee536e
       TOPIC: topics/visible-flex-held-10pct
       OMP_NUM_THREADS: '1'
       OPENBLAS_NUM_THREADS: '1'
@@ -25,7 +25,7 @@ jobs:
         sparse-checkout: topics/visible-flex-held-10pct/scripts
     - uses: actions/setup-python@v5
       with:
-        python-version: '3.12'
+        python-version: '3.12.16'
     - name: Read the research rules and bind the existing physical inputs
       run: |
         set -euo pipefail
@@ -48,27 +48,15 @@ jobs:
       run: |
         cd "$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/inner-cone"
-        python -u project_inner_cone_port.py --raw parameters/keep-shared-cap/raw-100.json --fixed parameters/keep-shoulder/fixed-target.json --physical parameters/keep-shoulder/physical.json --order 387 --grid 8192 --out "$P/sample-387.json"
+        python -u project_inner_cone_port.py --raw parameters/keep-shared-cap/raw-100.json --fixed parameters/keep-shoulder/fixed-target.json --physical parameters/keep-shoulder/physical.json --order 511 --grid 8192 --out "$P/sample-511.json"
     - name: Enclose the implicit full material angle and its complete two-jet
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/inner-cone"
         cd "$S"
-        python -u wiener_inner_cone_port.py --raw parameters/keep-shared-cap/raw-100.json --fixed parameters/keep-shoulder/fixed-target.json --physical parameters/keep-shoulder/physical.json --derive 387 --limit 1024 --out "$P/cert-387.json" &
-        TASK_PID=$!
-        LAST_REFRESH=$SECONDS
-        while kill -0 "$TASK_PID" 2>/dev/null; do
-          sleep 20
-          if (( SECONDS - LAST_REFRESH >= 1200 )); then
-            git -C "$RUNNER_TEMP/inner-cone-rules" pull --rebase origin main
-            git -C "$RUNNER_TEMP/inner-cone-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-            git -C "$RUNNER_TEMP/inner-cone-rules" rev-parse HEAD >> "$P/rules-heads.txt"
-            LAST_REFRESH=$SECONDS
-          fi
-        done
-        wait "$TASK_PID"
-        sha256sum "$P"/{sample-387,cert-387}.{json,npz} > "$P/outputs.sha256"
+        python -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/inner-cone-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-refresh.json" -- python -u wiener_inner_cone_port.py --raw parameters/keep-shared-cap/raw-100.json --fixed parameters/keep-shoulder/fixed-target.json --physical parameters/keep-shoulder/physical.json --derive 511 --limit 1280 --out "$P/cert-511.json"
+        sha256sum "$P"/{sample-511,cert-511}.{json,npz} > "$P/outputs.sha256"
     - uses: actions/upload-artifact@v4
       if: always()
       with:
