@@ -88,10 +88,10 @@ def original_trace(field, geometry, cut, anchor, receipt):
     return trace, record
 
 
-def shoulder_return(args, old, receipt, cut, seed_summary):
+def shoulder_return(args, old, receipt, cut, seed_summary, *, accepted=None):
     import shoulder_dirichlet
     from shoulder_rim import read_rim, measure
-    _, field, geometry = current_field(args.out / 'annulus', args.target)
+    _, field, geometry = current_field(args.out / 'annulus', args.target) if accepted is None else accepted
     trace, record = original_trace(field, geometry, cut, old.field, receipt)
     def verified(f, g, h):
         assert (f, g, h) == (field, geometry, field.parent / 'history.json')

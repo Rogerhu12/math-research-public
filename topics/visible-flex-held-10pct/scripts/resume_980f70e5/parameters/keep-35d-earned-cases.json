@@ -1,0 +1,45 @@
+{
+  "run": "46886233454",
+  "artifact": "15607371966",
+  "zip": "b56c920093a6d6e11a731eac1099dbdd59cb7082d94a6405452a942899b75196",
+  "inner": "a12185bc353952dac68267a4987e1b13b0b0cfbfbc1bb45b37b70be3e15eaf42",
+  "report": "24795aa75fae332420b47d1d7e858308bfd557861695c693fe6b2848e41efd79",
+  "history": "52b86ff42151872b752a48201d175911fa24777d909d958bd3e9c5f934cb3bcd",
+  "target": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+  "source_parent": "15604015282",
+  "cases": {
+    "half": {
+      "field": "field-001.npz",
+      "field_sha256": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+      "geometry": "geometry-001.json",
+      "geometry_file_sha256": "e1f2ba20bab7005ff0aa7ff6f75811d4fb0cbc73ef5ed6a87fd83f1952d7d711",
+      "metric": "42f6cd6db8f829fe780e5d5335627f271231d330ceb01ad855aea43dad635dad",
+      "fraction": 0.5,
+      "target_sha256": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+      "anchor_field_sha256": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "native_boundary_sha256": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a"
+    },
+    "three-quarters": {
+      "field": "field-002.npz",
+      "field_sha256": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+      "geometry": "geometry-002.json",
+      "geometry_file_sha256": "2472fd2a5d6f802c0a978c19e32b077d340095fafadceca5aed869b6f606a3c2",
+      "metric": "3619b0d36be77026785b502c07025c154ef9022a96566613bb6c4ce322e31d9a",
+      "fraction": 0.75,
+      "target_sha256": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+      "anchor_field_sha256": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "native_boundary_sha256": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a"
+    },
+    "29-of-32": {
+      "field": "field-004.npz",
+      "field_sha256": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+      "geometry": "geometry-004.json",
+      "geometry_file_sha256": "eee903afe8b5bba8e796401478e48860fce0aa5e04d7f6f73163ef8a50f093d7",
+      "metric": "7c8da86c4853f184670e6748a64ca4b12d345a015c6dea4f5cf4ae02ede846c6",
+      "fraction": 0.90625,
+      "target_sha256": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+      "anchor_field_sha256": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "native_boundary_sha256": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a"
+    }
+  }
+}

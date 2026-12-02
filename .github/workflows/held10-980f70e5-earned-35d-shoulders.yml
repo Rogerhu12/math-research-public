@@ -1,0 +1,84 @@
+name: Held10 physical shoulders on three earned fractions of the 35d target
+'on':
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-earned-35d-shoulders.yml]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-earned-35d-shoulders
+  cancel-in-progress: false
+jobs:
+  shoulder:
+    strategy:
+      fail-fast: false
+      matrix:
+        case: [half, three-quarters, 29-of-32]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    env:
+      P: topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters
+      CASE: ${{ matrix.case }}
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: a3543d61c796250b7833ca423f733aff4c697032
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - name: Read both current research instructions
+      run: |
+        mkdir -p "$RUNNER_TEMP/earned-shoulder"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/earned-shoulder/rules-read-heads.txt"
+    - name: Download the two physical sources and the signed partial return
+      timeout-minutes: 12
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15589554169/zip" -o "$RUNNER_TEMP/center-paid.zip"
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15604015282/zip" -o "$RUNNER_TEMP/keep-paid.zip"
+        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15607371966/zip" -o "$RUNNER_TEMP/earned-ring.zip"
+    - name: Restore paid shapes and select the genuine fractional annulus
+      id: restore
+      timeout-minutes: 20
+      run: |
+        python -u "$TOPIC/scripts/resume_980f70e5/earned_shoulder.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-shoulder" --case "$CASE" --selector "$P/keep-35d-earned-cases.json" --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --phase restore --watch-rules
+    - name: Solve the fixed shoulder and measure its own full physical rim and spectra
+      id: shoulder
+      if: ${{ !cancelled() && steps.restore.outcome == 'success' }}
+      timeout-minutes: 80
+      run: |
+        python -u "$TOPIC/scripts/resume_980f70e5/earned_shoulder.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-shoulder" --case "$CASE" --selector "$P/keep-35d-earned-cases.json" --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --phase shoulder --watch-rules
+    - name: Preserve the original return and every completed shoulder
+      id: pack
+      if: ${{ always() }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/earned_shoulder.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/earned-shoulder" --case "$CASE" --selector "$P/keep-35d-earned-cases.json" --lineage "$P/keep-successor-35d-lineage.json" --target "$P/keep-successor-35d-target.json" --design "$P/keep-successor-35d-design.json" --phase archive
+    - uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack.outcome == 'success' }}
+      with:
+        name: held10-earned-35d-${{ matrix.case }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/earned-export
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: error

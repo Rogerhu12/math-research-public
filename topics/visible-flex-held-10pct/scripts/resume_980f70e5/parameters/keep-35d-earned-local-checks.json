@@ -1,0 +1,119 @@
+{
+  "half": {
+    "case": "half",
+    "fraction": 0.5,
+    "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+    "geometry": "e1f2ba20bab7005ff0aa7ff6f75811d4fb0cbc73ef5ed6a87fd83f1952d7d711",
+    "metric": "42f6cd6db8f829fe780e5d5335627f271231d330ceb01ad855aea43dad635dad",
+    "selector": "d7506771078130b171c74f507fedbbd617f46f88fffd582f10a12564e95a2c36",
+    "parent_target": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+    "parent_archive": "a12185bc353952dac68267a4987e1b13b0b0cfbfbc1bb45b37b70be3e15eaf42",
+    "original": {
+      "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+      "geometry": "e1f2ba20bab7005ff0aa7ff6f75811d4fb0cbc73ef5ed6a87fd83f1952d7d711",
+      "metric": "42f6cd6db8f829fe780e5d5335627f271231d330ceb01ad855aea43dad635dad",
+      "source_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "source_anchor": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "normalized_U_difference": 1.4745269959477246e-11,
+      "actual_original_rows": 1.5183525583887304e-12,
+      "actual_domain": 0.9936703753360442,
+      "sampled_shape": {
+        "minS": 0.05577044856829122,
+        "minD": 0.9936702771143915,
+        "maxK": 3.2801795625076817,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "changed_U_is_fresh_native": false,
+      "scope": "Actual returned annulus at the original affine native boundary; its new nonlinear deep root is a separate obligation."
+    },
+    "original_history": "52b86ff42151872b752a48201d175911fa24777d909d958bd3e9c5f934cb3bcd",
+    "true_parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+    "true_parent_field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c"
+  },
+  "three-quarters": {
+    "case": "three-quarters",
+    "fraction": 0.75,
+    "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+    "geometry": "2472fd2a5d6f802c0a978c19e32b077d340095fafadceca5aed869b6f606a3c2",
+    "metric": "3619b0d36be77026785b502c07025c154ef9022a96566613bb6c4ce322e31d9a",
+    "selector": "d7506771078130b171c74f507fedbbd617f46f88fffd582f10a12564e95a2c36",
+    "parent_target": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+    "parent_archive": "a12185bc353952dac68267a4987e1b13b0b0cfbfbc1bb45b37b70be3e15eaf42",
+    "original": {
+      "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+      "geometry": "2472fd2a5d6f802c0a978c19e32b077d340095fafadceca5aed869b6f606a3c2",
+      "metric": "3619b0d36be77026785b502c07025c154ef9022a96566613bb6c4ce322e31d9a",
+      "source_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "source_anchor": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "normalized_U_difference": 4.782767164393212e-12,
+      "actual_original_rows": 4.704527898975546e-11,
+      "actual_domain": 0.9936662883457431,
+      "sampled_shape": {
+        "minS": 0.05005560436431944,
+        "minD": 0.9936662883457431,
+        "maxK": 3.2817124249430263,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "changed_U_is_fresh_native": false,
+      "scope": "Actual returned annulus at the original affine native boundary; its new nonlinear deep root is a separate obligation."
+    },
+    "original_history": "52b86ff42151872b752a48201d175911fa24777d909d958bd3e9c5f934cb3bcd",
+    "true_parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+    "true_parent_field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c"
+  },
+  "29-of-32": {
+    "case": "29-of-32",
+    "fraction": 0.90625,
+    "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+    "geometry": "eee903afe8b5bba8e796401478e48860fce0aa5e04d7f6f73163ef8a50f093d7",
+    "metric": "7c8da86c4853f184670e6748a64ca4b12d345a015c6dea4f5cf4ae02ede846c6",
+    "selector": "d7506771078130b171c74f507fedbbd617f46f88fffd582f10a12564e95a2c36",
+    "parent_target": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+    "parent_archive": "a12185bc353952dac68267a4987e1b13b0b0cfbfbc1bb45b37b70be3e15eaf42",
+    "original": {
+      "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+      "geometry": "eee903afe8b5bba8e796401478e48860fce0aa5e04d7f6f73163ef8a50f093d7",
+      "metric": "7c8da86c4853f184670e6748a64ca4b12d345a015c6dea4f5cf4ae02ede846c6",
+      "source_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "source_anchor": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+      "normalized_U_difference": 6.992990250659792e-12,
+      "actual_original_rows": 1.0647902477988923e-09,
+      "actual_domain": 0.9936637547882108,
+      "sampled_shape": {
+        "minS": 0.0381241057225446,
+        "minD": 0.9936637547882108,
+        "maxK": 3.285020837725151,
+        "angles": 528,
+        "radial_fractions": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1.0
+        ],
+        "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+      },
+      "changed_U_is_fresh_native": false,
+      "scope": "Actual returned annulus at the original affine native boundary; its new nonlinear deep root is a separate obligation."
+    },
+    "original_history": "52b86ff42151872b752a48201d175911fa24777d909d958bd3e9c5f934cb3bcd",
+    "true_parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+    "true_parent_field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c"
+  }
+}
