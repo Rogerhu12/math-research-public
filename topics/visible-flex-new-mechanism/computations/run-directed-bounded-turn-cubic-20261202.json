@@ -1,8 +1,8 @@
 {
   "identity": "A compensated cubic sensitivity on the authenticated bounded turn and one directed new material",
   "source_script": "scripts/r938_directed_cubic_material_response_on_the_received_bounded_turn.py",
-  "source_git_blob": "1fb56eafbed6631a47c7512c6d312cb462884ba0",
-  "source_commit": "5842183c5e648815aa95c2a4437a48b5df0f8f65",
+  "source_git_blob": "6e26bb17e8739eaec6977d8b3c812fa22fa74a88",
+  "source_commit": "a90b638a66f7b22143bc307fee4762d5c8d3a4df",
   "dependency_blobs": {
     "scripts/r938_true_rotational_mantle_rulings_and_full_material_bridge.py": "9dc7e01c84f244cc4a3977c97dbf20eb2b3169ac",
     "scripts/r938_true_two_sided_polar_cap_positions_and_geodesic_jets.py": "aa6033834770cd0f14709eb415748a109a2a3af8",
