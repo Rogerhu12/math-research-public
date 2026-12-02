@@ -29,7 +29,7 @@
     },
     "sha256": "b3d21aecfd51eda58f9830636b05393ba3bb9c0118219aa9947aec8319a5321e"
   },
-  "checkpoint_verification": "Signed run receipt gives component array payload and NPZ hashes. Key SHA selects the unique archived tangent vector. Separate download, decompression and frozen-field integration remain pending.",
+  "checkpoint_verification": "Signed run receipt gives component array payload and NPZ hashes. Key SHA selects the unique archived tangent vector. Separate download, decompression and frozen-field integration remain pending. Workflow array_hash excludes the NPY header; x is a one-dimensional float coefficient vector.",
   "fold": {
     "h_mm": 0.021023570334142545,
     "C_over_C0": 0.9104564823643285,
@@ -117,7 +117,10 @@
       "h_relative_change": -0.15487885016625547,
       "C_relative_change": 0.03067461156939144,
       "matched_quadrature": true,
-      "matched_angular_trial_order": false
+      "matched_angular_trial_order": false,
+      "other_h_mm": 0.02487639829896386,
+      "other_C_over_C0": 0.8833597647059446,
+      "relative_denominator": "other level"
     },
     {
       "other_source": "results/free_shell_fold_a90_k17_4f20805d.json",
@@ -129,7 +132,12 @@
         5
       ],
       "matched_quadrature": false,
-      "matched_angular_trial_order": true
+      "matched_angular_trial_order": true,
+      "other_h_mm": 0.027439949057816923,
+      "other_C_over_C0": 0.8947322110133626,
+      "h_relative_change": -0.2338334779760285,
+      "C_relative_change": 0.017574276590709426,
+      "relative_denominator": "other level"
     }
   ],
   "fixed_field_rescaled_to_h06": {
@@ -149,5 +157,6 @@
     135,
     150,
     165
-  ]
+  ],
+  "checkpoint_raw_coefficients_sha256": "185d41a850ba51d5b82e2cd83047e56eb8444d87c9ff4076f7330c4205d89477"
 }
