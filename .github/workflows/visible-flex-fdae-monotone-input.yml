@@ -49,6 +49,14 @@ jobs:
           python-version: '3.12.16'
       - name: Install pinned numerical tools
         run: python -m pip install --disable-pip-version-check numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Measure the independent two-primary whole moving shell on its fixed own metric
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_cuffs.py"
+          sha256sum "$input"
+          python "$input" --ny 257 --nu 144
+          python "$input" --ny 513 --nu 191
       - name: Select a numerical CPU dispatch that reproduces the frozen physical controls
         shell: bash
         run: |
