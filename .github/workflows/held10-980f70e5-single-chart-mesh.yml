@@ -1,0 +1,175 @@
+name: Held10 fixed marked family material meshes and temporal refinement
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-single-chart-mesh.yml]
+  workflow_dispatch:
+    inputs:
+      prior_trial_run:
+        description: Optional successful structural checkpoint run ID
+        type: string
+        required: false
+      prior_pair_run:
+        description: Optional successful exact paired-field checkpoint run ID
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-material-mesh-980f70e5-${{ github.run_id }}
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: a3d5e5b63379c0e5d05bcdec4b4534cff58bcb26
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  pair:
+    if: ${{ !inputs.prior_pair_run }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Read both current research rules and prepare numerical dependencies
+        run: |
+          ROOT="$RUNNER_TEMP/marked"
+          mkdir -p "$ROOT"
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/marked-rules" HEAD
+          git -C "$RUNNER_TEMP/marked-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/marked-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/marked-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/marked-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/marked-rules" rev-parse HEAD > "$ROOT/rules-head.txt"
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts"
+          echo "PYTHONPATH=$S/resume_980f70e5:$S:$S/resume_a1252693/geometry:$S/resume_a1252693/twofold:$S/resume_a1252693/tail:$S/resume_605683e0/regular_prefix:$S/resume_closed" >> "$GITHUB_ENV"
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+      - name: Restore an existing complete structural checkpoint
+        uses: actions/download-artifact@v4
+        if: ${{ inputs.prior_trial_run }}
+        with:
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.prior_trial_run }}
+          github-token: ${{ github.token }}
+          name: held10-marked-trial-${{ inputs.prior_trial_run }}
+          path: ${{ runner.temp }}/marked/ready-trial
+      - name: Restore the paid original angular root and interior material derivatives
+        if: ${{ !inputs.prior_trial_run }}
+        timeout-minutes: 30
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ROOT="$RUNNER_TEMP/marked"
+          S="$TOPIC/scripts"
+          for id in 15604015282 15623825128; do
+            curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$ROOT/$id.zip"
+          done
+          python -u "$S/resume_980f70e5/single_chart_mesh_inputs.py" restore --work "$ROOT" --keep "$ROOT/15604015282.zip" --interior "$ROOT/15623825128.zip"
+          python -u "$S/resume_a1252693/twofold/restore_sources.py" --repo . --out "$ROOT/shoulder-source"
+      - name: Reproduce the finite structural field from its paid inputs and controls
+        if: ${{ !inputs.prior_trial_run }}
+        timeout-minutes: 125
+        run: |
+          ROOT="$RUNNER_TEMP/marked"
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts"
+          python -u "$S/resume_980f70e5/single_chart_mesh_inputs.py" trial --work "$ROOT" --source "$ROOT/shoulder-source" --scripts "$S"
+      - name: Retain the verified structural checkpoint
+        uses: actions/upload-artifact@v4
+        if: ${{ !inputs.prior_trial_run }}
+        with:
+          name: held10-marked-trial-${{ github.run_id }}
+          path: ${{ runner.temp }}/marked/ready-trial
+          if-no-files-found: error
+          overwrite: true
+          compression-level: 0
+          retention-days: 90
+      - name: Reconstruct the identical two finite Cartesian fields for the mesh
+        timeout-minutes: 45
+        run: |
+          ROOT="$RUNNER_TEMP/marked"
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts"
+          python -u "$S/resume_980f70e5/single_chart_mesh_inputs.py" pair --work "$ROOT" --scripts "$S"
+      - name: Retain the two original authenticated fields
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-marked-pair-${{ github.run_id }}
+          path: ${{ runner.temp }}/marked/ready-pair
+          if-no-files-found: error
+          overwrite: true
+          compression-level: 0
+          retention-days: 90
+      - name: Retain partial constructors and their byte identities on a failed reconstruction
+        uses: actions/upload-artifact@v4
+        if: ${{ failure() }}
+        with:
+          name: held10-marked-partial-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/marked/restored.json
+            ${{ runner.temp }}/marked/rules-head.txt
+            ${{ runner.temp }}/marked/ready-trial
+            ${{ runner.temp }}/marked/ready-pair
+            ${{ runner.temp }}/marked/structural
+            ${{ runner.temp }}/marked/fitted.npz
+            ${{ runner.temp }}/marked/nonlinear-shoulder.*
+          if-no-files-found: warn
+          compression-level: 1
+          retention-days: 90
+  export:
+    needs: pair
+    if: ${{ always() && (needs.pair.result == 'success' || inputs.prior_pair_run) }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          repository: ${{ github.repository }}
+          run-id: ${{ inputs.prior_pair_run || github.run_id }}
+          github-token: ${{ github.token }}
+          name: held10-marked-pair-${{ inputs.prior_pair_run || github.run_id }}
+          path: ${{ runner.temp }}/pair
+      - name: Read the current instructions and export the labelled family and midpoint tests
+        run: |
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts"
+          P="$S/resume_980f70e5"
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/export-rules" HEAD
+          git -C "$RUNNER_TEMP/export-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/export-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/export-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/export-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+          export PYTHONPATH="$P:$S:$S/resume_a1252693/geometry:$S/resume_a1252693/twofold"
+          OUT="$RUNNER_TEMP/visible-meshes"
+          python -u "$P/single_chart_mesh.py" --shoulder "$RUNNER_TEMP/pair/refined-shoulder-16.npz" --cap "$RUNNER_TEMP/pair/refined-cap-16.npz" --phase "$P/parameters/keep-closed-band/material-phase.json" --marked "$P/parameters/keep-single-chart/mesh-definition.json" --out "$OUT"
+          python -u "$P/equator_time_enclosure.py" --shoulder "$RUNNER_TEMP/pair/refined-shoulder-16.npz" --out "$OUT/equator-time.json"
+          cp "$P/parameters/keep-single-chart/mesh-format.md" "$OUT/README.md"
+          python -u "$P/verify_single_chart_mesh.py" --out "$OUT"
+          git -C "$RUNNER_TEMP/export-rules" rev-parse HEAD > "$OUT/rules-read-head.txt"
+      - name: Publish five small ASCII PLYs and their signed material readback
+        uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: held10-labelled-meshes-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/visible-meshes/
+          if-no-files-found: error
+          compression-level: 7
+          retention-days: 90
