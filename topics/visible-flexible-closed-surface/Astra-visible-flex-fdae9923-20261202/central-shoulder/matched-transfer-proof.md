@@ -1,6 +1,6 @@
 # A complete thick R9009 body with an exact fixed-metric central annulus
 
-Use the complete original body of R9009 and its original fixed registered tensor $e(y)\,dy^2+\rho(y)^2d\theta^2$. Subject to the interval comparison and curvature predicates below, this construction attaches a positive-width smooth embedded exact isometric annulus of that tensor through its actual central parabolic latitude to a complete connected $C^2$ body. Both original cylindrical collars survive, including the two distinct image marks. For sufficiently small surgery widths the phase family has material displacement at least .06910, different endpoint images and reach greater than .1258275. Its marked diameter is less than 1.25795. The unchanged exterior retains the original fixed-metric error; the theorem gives no global one-ppm estimate.
+Use the complete original body of R9009 and its original fixed registered tensor $e(y)\,dy^2+\rho(y)^2d\theta^2$. This construction attaches a positive-width smooth embedded exact isometric annulus of that tensor through its actual central parabolic latitude to a complete connected $C^2$ body. Both original cylindrical collars survive, including the two distinct image marks. For sufficiently small surgery widths the phase family has material displacement at least .06910, different endpoint images and reach greater than .1258275. Its marked diameter is less than 1.25795. The unchanged exterior retains the original fixed-metric error; the theorem gives no global one-ppm estimate.
 
 ## True central scalars and period
 
@@ -63,4 +63,26 @@ The exact rational expression is positive at .15 and increasing thereafter. For 
 
 The directed original diameter bound is $D_X<1.2579$. The new unmarked diameter is less than $1.2579+2d_*$. The same two rigidly transported R9009 marks contribute at most $2\,10^{-9}$ to diameter. Their existing transfer bound gives $\operatorname{reach}\ge r_*(1-3\,10^{-6})^2/(1+3\,10^{-6}+.0045r_*)>.1258275>.1D$. The old outer centered triples remain physically unchanged, hence retain their displacement lower bound .06910. The two inner distinguished Hölder exponents and their different marked chord lengths retain strict image change. The original separation of marker supports from the shells survives the uniform positional perturbation. Compact angular translation gives the required spatial $C^2$ time continuity.
 
-The all-angle jet, old-belt curvature, and rational budget are separate executable predicates in `central_jet_comparison.py`, `original_shoulder_interval.py` and `matched_transfer_budget.py`. This draft remains conditional until all three runs succeed on the same frozen input.
+## Reproducibility and complete receipt
+
+The immutable R9009 source commit is `4ceb0a5d2070bc7b3352780d797f506f4acaae02`. The 256-span coefficient SHA-256 is `bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411`. All predicates completed together on GitHub Actions run `46907971407`, attempt 3, job `143559108086`, at event `88d4126074c2f4cb4eacd401aae82f1f6b46e5fe`. The public pull at 14:59:29.927688 UTC reached `77b7b115e9928a55086d1174ee67f9fdd5f687c2` with both rule blobs unchanged.
+
+The original refined radius enclosure was [0.35808007749306703, 0.35808007776271705] and the derivative enclosure [1.0000284840528473, 1.0000284840624056]. The fine nominal period traces were the integers `-2988174403767423` and `2953215736203611` over the common denominator `1208925819614629174706176`.
+
+The directed norms for the zero-order jet, its first two angular derivatives, the first radial jet difference, and its first two angular derivatives were below 0.000007118526, 0.000023263028, 0.000323599, 0.0003070620, 0.0007080640 and 3.4 inclusive on the last upper bound. The old registered first-vector lower bounds were 1.0734173 and 0.31392417. The angle cosine was below 0.00425833. The three old Cartesian Hessian upper bounds were 7.984104, 1.153200 and 0.404740. The two positive-definiteness margins for curvature 6.2 were 1.489954 and 1.117177. The rational budget bounded the limiting perturbed belt curvature by 7.098635 and the near intrinsic distance by 0.177386. The far-chord margin at .15 exceeded 0.00002412012. The marked lower reach was 0.12582757950 and the marked upper diameter 1.257940002. The sharper original diameter audit itself gave 1.257334813518752.
+
+At a specific finite quadratic-surgery scale of 0.00001, the separate sampled physical audit measured maximum supported Gram discrepancy 0.000103896044, whole-shell discrepancy 0.011690711472, largest sampled absolute principal curvature 6.6750890 and sampled twice-norm 1.25658132. The existential final analytic-core insertion does not identify this finite scale as a certified one.
+
+All sources below reside in this directory. The original three scalar and integer consumers and the complete command lines are pinned by the event workflow. Checked-in sources suffice to regenerate the checks; their outputs and arrays are unnecessary.
+
+| Source | SHA-256 |
+|---|---|
+| audit_original.py | `90124145cb2e157d7aa54cabcaee101b6d0944b07ee0239d3c54fc7c1db2c7b1` |
+| matched_center.py | `6d8484f18d3fc644312c1616ddc126d3bc014994e0070b31d13a5d3a93e49eaa` |
+| matched_trace_interval.py | `15b2b672b3bb7dc0a65eb80372801a0534fcad3cb77b4bd4c9bf57e9c6a7e2e2` |
+| original_diameter_interval.py | `26c5d89a2e9e555ee7131ecc62ac04a208ea6a39178c22988d60e034133452cc` |
+| central_scalar_precision.py | `97d9a9e9b14863e3fa7a21a1616f720537a494cc7617fc8ed176f9e859dacf07` |
+| matched_frame_interval.py | `73cc90fe4badc2710be771900e929c65ddfafd5f46561a675ae30dbb1ea52e6b` |
+| central_jet_comparison.py | `3e231cb8bd5777385f45f862ea13974ba83b01e6cd9c68b03beeddc438844a10` |
+| original_shoulder_interval.py | `cb4060713d54f9de3467139e2746d1672cb1bf2ec36316ade8c75cd025468edb` |
+| matched_transfer_budget.py | `7f80aff9ca8245f99746641ad84d024103265627e3476f0700bc053f5a35e1bd` |
