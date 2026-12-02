@@ -166,6 +166,7 @@ function dirichlet(raw,geo,inner,outer,options={}){
      let defect=linear(set,J.coeff),correction=gmres(defect.map(v=>-v),J.coeff,prec);
      add(set,1,correction.d);let d=jets(set).der,raw=linear(set,J.coeff);
      return {label:rhs.label,relative_linear_residual:correction.rel,max_linear_residual:maxabs(raw),
+       ...(options.observeVariation ? {observation:options.observeVariation({base:J.jets.der,radial:d,radii:r,nr,nt,metric,label:rhs.label})} : {}),
        inner:port(0,rhs.inner_radial,d),outer:port(nr,rhs.outer_radial,d)};
    };
    extra.variations=options.variations.map(solvePort);
