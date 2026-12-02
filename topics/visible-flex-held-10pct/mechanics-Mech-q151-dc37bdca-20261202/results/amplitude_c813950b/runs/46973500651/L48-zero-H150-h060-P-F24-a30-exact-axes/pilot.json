@@ -79,13 +79,14 @@
   },
   "scope": "single conditioned zero-harmonic field, continued from the archived from-A shape",
   "domain_note": "positive cap radius starts at 1e-9 model units; no exact azimuth symmetry imposed",
-  "stage": "constructed_destination",
-  "elapsed_s": 62.09427485799998,
+  "stage": "six_jet_transfer_audited",
+  "elapsed_s": 188.260050059,
   "peak_RSS_bytes": 3445440512,
   "offload": {
     "csr_sha256": "08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e",
     "csr_nbytes": 1275248644,
     "compressed_bytes": 523016718,
     "stored_as": "compact-J-08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e.npz"
-  }
+  },
+  "transfer_receipt_sha256": "eec54edfd85fb289d9962e71ba8b1fe0c4067d1277c1e3e1234057b05fa18c59"
 }
