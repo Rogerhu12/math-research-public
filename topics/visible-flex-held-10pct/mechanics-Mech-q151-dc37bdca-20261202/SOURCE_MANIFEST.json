@@ -241,7 +241,7 @@
       "run": 46863831316,
       "source_commit": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
       "scope": "Independent H15045 K112 and only necessary adjacent refinements from the actual K96 stationary field.",
-      "completion_and_convergence": "K112,K128,K144 have actual stationary saved fields, but adjacent surface gates fail. K144 residual2.7324076186e-6; K128-to-K144 G4 U/torque changes0.0916203%/0.0808881%, global compression/tension/VM5.9394921%/2.4940770%/3.3902853%, and maximum eight-face required change5.4428096%. K160 proceeds conditionally from the actual K144 field. No final H15045 acceptance asserted.",
+      "completion_and_convergence": "K160 has an actual stationary field (projected residual1.3206097608e-5). K144-to-K160 G4 U/torque changes0.0169554%/0.00266056% and all original global surface gates pass(max0.946269%); two interior-collar physical-face gates still fail2%(maxabs strain2.686192%,VM2.692058%). Only necessary K176 proceeds from actualK160. H15045 is not yet accepted.",
       "actual_checkpoint_artifacts": [
         {
           "K": 144,
@@ -252,6 +252,16 @@
           "gate_receipt": "results/H150_45_K144_gate_receipt.json",
           "gate_receipt_sha256": "9d39e38c731acca48bc75c4aa19091f1354b27c6e19d7729e263b2ba5ec90712",
           "receipt_commit": "4dac2a7e58f568ee212e80dc6077026b1bcc5776"
+        },
+        {
+          "K": 160,
+          "artifact_id": 15600607536,
+          "zip_sha256": "11d402e79d87723fe3b182a0e9abb77f42720cbf5410c5833125d2ea069eec88",
+          "state_sha256": "184fdb3322cf57b386da22679251c55e9e41b1564308e50e78f7e298b6622442",
+          "G4_sha256": "077f6ae3fb43ba177ad2884287814ea2a2a96b504b996d11760029a6d9384c18",
+          "gate_receipt": "results/H150_45_K160_gate_receipt.json",
+          "gate_receipt_sha256": "ceaa38b3612a1901c44503cfaa46223a2989069c5ae7392be6d6e04b0851105e",
+          "receipt_commit": "5e646ef12a02f8b3a8647d5b398e4ecad4b05bf7"
         }
       ]
     },
@@ -277,11 +287,11 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "5ee0102f44911b2a88613035362fefaf6dd3d74c",
+    "last_actual_pull_public_main": "ebfe80b68e93040cef2ccb3426400581f4e29da0",
     "last_actual_pull_private_main": "b4a8042c4225d973f7c0773c28230ca01c783fbf",
-    "last_actual_pull_context": "Public actual pull/rebase completed11:44:23UTC to5ee0102f; root/topic README unchanged. Private actual pull --ff-only completed11:23:22UTC tob4a8042c; root README unchanged. No private edits or pushes.",
+    "last_actual_pull_context": "Public actual pull/rebase completed11:53:22UTC toebfe80b6; root/topic README unchanged. Private actual pull --ff-only completed11:23:22UTC tob4a8042c; root README unchanged. No private edits or pushes.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-    "last_actual_pull_verified_UTC": "2026-12-02T11:44:23.830162+00:00",
+    "last_actual_pull_verified_UTC": "2026-12-02T11:53:22.040784+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
     "last_terminal_retry_outcome": "Explicit existing workdir restored terminal access; original cwd was missing. New independent partial clones and actual pull --ff-only succeeded in both repositories; rule blobs remain unchanged.",
     "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
@@ -290,9 +300,9 @@
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T11:23:22.612165+00:00",
-    "last_actual_pull_public_UTC": "2026-12-02T11:44:23.830162+00:00",
-    "last_public_actual_pull_UTC": "2026-12-02T11:44:23.830162+00:00",
-    "last_public_actual_pull_origin_head": "5ee0102f44911b2a88613035362fefaf6dd3d74c",
+    "last_actual_pull_public_UTC": "2026-12-02T11:53:22.040784+00:00",
+    "last_public_actual_pull_UTC": "2026-12-02T11:53:22.040784+00:00",
+    "last_public_actual_pull_origin_head": "ebfe80b68e93040cef2ccb3426400581f4e29da0",
     "last_private_actual_pull_UTC": "2026-12-02T11:23:22.612165+00:00",
     "last_private_actual_pull_head": "b4a8042c4225d973f7c0773c28230ca01c783fbf"
   },
