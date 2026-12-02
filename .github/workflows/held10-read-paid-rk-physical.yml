@@ -1,0 +1,48 @@
+name: Read four paid native physical matrices
+on:
+  push:
+    paths:
+      - .github/workflows/held10-read-paid-rk-physical.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/paid_rk_physical_ranges.py
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/paid_rk_physical_ranges.py
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/native_graph_physical.py
+      - name: Check the current rules and signed input contract
+        shell: bash
+        run: |
+          git fetch --depth=1 --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse FETCH_HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse FETCH_HEAD:$TOPIC/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          test "$(git rev-parse FETCH_HEAD:$TOPIC/scripts/resume_980f70e5/native_graph_physical.py)" = d659bc357c6b40e3cdd51ef78863a73999d021b8
+          git rev-parse FETCH_HEAD > "$RUNNER_TEMP/paid-physical-rules.txt"
+          python -c 'import numpy, requests' || python -m pip install numpy requests
+      - name: Compare all original rows from bounded archive ranges
+        shell: bash
+        run: |
+          python "$TOPIC/scripts/resume_980f70e5/paid_rk_physical_ranges.py" --out "$RUNNER_TEMP/paid-physical-ranges.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-paid-rk-physical-ranges-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/paid-physical-ranges.json
+            ${{ runner.temp }}/paid-physical-rules.txt
+          retention-days: 60
