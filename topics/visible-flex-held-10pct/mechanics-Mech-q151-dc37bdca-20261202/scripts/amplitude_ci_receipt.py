@@ -31,6 +31,25 @@ def main():
             # Optional software verification must never interrupt frozen mechanics.
             print(json.dumps(dict(event='software_check_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    backup=None
+    if (a.stage in ('progress','finish') and a.mode=='fold' and run=='46933018738'
+            and source=='a5632ad25713a7e468e27670ed8d2e791af59671'
+            and os.environ.get('GITHUB_ACTIONS')=='true' and os.environ.get('GITHUB_JOB')=='fold'
+            and os.environ.get('GITHUB_REPOSITORY')=='Rogerhu12/math-research-public'
+            and re.fullmatch(r'fold-H150-a(?:30|45|60|90)-P-F24-L(?:12x16|24x32)',label)):
+        try:
+            helper=Path(__file__).with_name('amplitude_fold_log_checkpoint_c813950b.py')
+            verified='2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a'
+            if digest(helper)!=verified:
+                raise ValueError('the executed backup implementation differs from the verified one')
+            from amplitude_fold_log_checkpoint_c813950b import publish
+            count=publish(a.out,a.states,label)
+            backup=dict(status='verified_incremental_backup_completed',new_unique_fields=count,
+                        tested_helper_sha256=verified)
+        except Exception as err:
+            backup=dict(status='not_completed',error_type=type(err).__name__)
+            print(json.dumps(dict(event='historical_fold_backup_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
@@ -63,6 +82,8 @@ def main():
              status='running' if a.stage!='finish' else
                     'read each numerical receipt; no automatic acceptance',
              root_readme_blob=before,hashes=hashes,copied_small_files=copied)
+    if backup is not None:
+        rec['coefficient_log_backup']=backup
     (dest/'run.json').write_text(json.dumps(rec,indent=2)+'\n')
     status=task/'results'/'amplitude_c813950b'/'status'/(label+'.json')
     status.parent.mkdir(parents=True,exist_ok=True)
