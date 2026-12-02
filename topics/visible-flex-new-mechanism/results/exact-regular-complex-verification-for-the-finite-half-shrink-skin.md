@@ -35,3 +35,20 @@ Over those cells the minimum of the left endpoint is $\theta$. The half-shrink r
 Every skin body point is in $\operatorname{conv}\{c_i\}+B_{q_{\max}}$ by the variational skin formula, so the diameter is at most $\max|c_i-c_j|+2q_{\max}$. If the maximizing pair consists of maximal-weight sites, the opposite supporting ball points attain this upper bound: each belongs to the body by taking its pure weight and lies on a supporting plane of the containing convex set. The program checks all center pairs by integer squared distances and tests the weights at the farthest pair. A diameter upper bound suffices for the reach ratio.
 
 The exact zero-threshold alpha subcomplex consists of the simplices with $A_\sigma\le0$. Once that threshold is fixed by rational signs, the boundary matrices over $\mathbb F_2$ are reduced independently as integer bitsets. The regular skin-body/weighted-alpha homotopy theorem identifies its Betti numbers with those of the body. For a nonempty regular compact body in three-space, Betti numbers $(1,1,0)$ imply that the boundary is a connected torus: the body is connected, the absence of second homology implies the exterior is connected by Alexander duality, and connectedness on both sides gives one boundary component. The oriented boundary then has Euler characteristic twice that of the body, hence zero. The finite verification supplies its own reach and topology. Connecting this body to a continuous marked ribbon, an exact material flow, or strictly smooth embeddings is a further mathematical problem.
+
+
+## Actual exact finite input and certified output
+
+The verified input is the official twelve-center-orbit state, with 852 ordered sites. [Public job 143582609112](https://github.com/Rogerhu12/math-research-public/actions/runs/46915610070/job/143582609112) checked the complete integer triangulation and rational powers. The exact data NPZ has SHA256 b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f. The arrays have hashes centers bef063fdfcd2a5757084981143a46c1aab34c9202e93f56fca692d17cfb113e9; squared radii ee8016d1e2878d2c7f6bcebd121687e8e0c8276a49c65b50692f59d16f22d886; tetrahedra 3ad4ecede8fa162b2e800b59823e3c5ca6d1b9c921772e5e08109008bec573f2. Their common dyadic lift used exponent 94.
+
+There are 852 vertices, 8200 edges, 14326 triangles and 6977 tetrahedra. The certified critical mixed cells are [34,851] and [34,35,851]. The exact squared reach is
+
+$$
+R^2=\frac{52808349337354440767121324499271168547424500746277644478560192676456440359306155094310901443}{1049837325138977174654739611025340475421261628148474617400858242607106405381420118253693304832}.
+$$
+
+Integer square roots give $R\in[.224279867937642,.224279867937643]$ and the attained-diameter formula gives $D\in[2.194512477457522,2.194512477457525]$. In particular
+
+$$R-D/10\ \ge\ 9657240383779/2000000000000000\ >0.$$
+
+The exact zero-alpha counts are [848,5764,8706,3790] and the independent F2 boundary ranks are [0,847,4916,3790,0]. Consequently the compact skin body has Betti numbers [1,1,0,0] and the boundary is one torus. These statements concern this precise finite dyadic skin; they make no extra claim about continuous ribbon contact, a C2 smoothing or an isometric material family. Full output provenance and nonoverlapping cost are in the [actual certificate record](../notes/2026-12-02-actual-directed-initial-certificates.md).
