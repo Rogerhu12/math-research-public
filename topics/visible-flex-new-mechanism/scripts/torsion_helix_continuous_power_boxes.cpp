@@ -8,6 +8,7 @@
 #include <iostream>
 #include <limits>
 #include <numeric>
+#include <set>
 #include <stdexcept>
 #include <vector>
 using I=std::int64_t;
@@ -75,6 +76,51 @@ struct Entry {B box;std::vector<int> cand;V start;int depth;};
 struct Test {int kind;std::vector<int> cand;V b;};
 struct Solver{
     std::vector<Site>s;I T;int rounds;
+    struct Node {B hull;I w;int begin,end,first=-1,second=-1;};
+    std::vector<int> ids;
+    std::vector<Node> tree;
+    int hot=0;
+    int build(int begin,int end){
+        const Site& first=s[ids[begin]];Node v{first.cap,first.whi,begin,end};
+        for(int i=begin+1;i<end;i++){
+            const Site& p=s[ids[i]];v.w=std::max(v.w,p.whi);
+            for(int a=0;a<3;a++){v.hull.lo[a]=std::min(v.hull.lo[a],p.cap.lo[a]);v.hull.hi[a]=std::max(v.hull.hi[a],p.cap.hi[a]);}
+        }
+        int index=int(tree.size());tree.push_back(v);
+        if(end-begin>12){
+            int axis=0;for(int j=1;j<3;j++)if(v.hull.hi[j]-v.hull.lo[j]>v.hull.hi[axis]-v.hull.lo[axis])axis=j;
+            int m=(begin+end)/2;
+            std::nth_element(ids.begin()+begin,ids.begin()+m,ids.begin()+end,[&](int a,int b){
+                return s[a].cap.lo[axis]+s[a].cap.hi[axis]<s[b].cap.lo[axis]+s[b].cap.hi[axis];});
+            int a=build(begin,m),b=build(m,end);tree[index].first=a;tree[index].second=b;
+        }
+        return index;
+    }
+    I lb(int k,const B& a)const{return dmin(a,tree[k].hull)-tree[k].w;}
+    void upper_site(int k,const B& a,I& hi){
+        const Node& v=tree[k];if(hi<0||lb(k,a)>=hi)return;
+        if(v.first<0){
+            for(int i=v.begin;i<v.end;i++){int id=ids[i];I t=dmax(a,s[id].node)-s[id].wlo;
+                if(t<hi){hi=t;hot=id;}}
+        }else{
+            int x=v.first,y=v.second;if(lb(y,a)<lb(x,a))std::swap(x,y);
+            upper_site(x,a,hi);upper_site(y,a,hi);
+        }
+    }
+    void candidates(int k,const B& a,I t,std::vector<int>& out)const{
+        const Node& v=tree[k];if(lb(k,a)>t)return;
+        if(v.first<0){
+            for(int i=v.begin;i<v.end;i++){int id=ids[i];if(dmin(a,s[id].cap)-s[id].whi<=t)out.push_back(id);}
+        }else{candidates(v.first,a,t,out);candidates(v.second,a,t,out);}
+    }
+    std::vector<int> seed(const B& a){
+        I hi=dmax(a,s[hot].node)-s[hot].wlo;upper_site(0,a,hi);
+        // Keeping hot also records a genuine-site upper bound. Under the
+        // target hypothesis all active generators occur in the BVH subset.
+        std::vector<int> out;if(hi>=0)candidates(0,a,std::min(hi,T),out);
+        if(std::find(out.begin(),out.end(),hot)==out.end())out.push_back(hot);
+        return out;
+    }
     Test decide(const Entry&e){
         I lo=std::numeric_limits<I>::max(),hi=std::numeric_limits<I>::max();
         std::vector<I> lows;lows.reserve(e.cand.size());
@@ -123,7 +169,7 @@ struct Solver{
 };
 int main(int argc,char**argv){
     try{
-        if(argc!=7)throw std::runtime_error("args sites frontier_in|- frontier_out visit_budget max_depth fit_rounds");
+        if(argc!=7&&argc!=8)throw std::runtime_error("args sites frontier_in|- frontier_out visit_budget max_depth fit_rounds");
         std::ifstream in(argv[1]);std::ofstream unresolved(argv[3]);if(!in||!unresolved)throw std::runtime_error("Missing input/output");
         I budget=std::stoll(argv[4]);int maxdepth=std::stoi(argv[5]);Solver sol;sol.rounds=std::stoi(argv[6]);
         if(budget<1||maxdepth<1||sol.rounds<2)throw std::runtime_error("Invalid positive solver bounds");
@@ -141,12 +187,32 @@ int main(int argc,char**argv){
                 for(int j=0;j<3;j++)if(b.lo[j]<domain.lo[j]||b.hi[j]>domain.hi[j])throw std::runtime_error("Frontier leaves root");
                 roots.push_back(b);}
         }
-        std::vector<int> all(n);std::iota(all.begin(),all.end(),0);
+        int merge_depth=argc==8?std::stoi(argv[7]):-1;
+        if(merge_depth>=0&&std::string(argv[2])!="-"){
+            // Use only ancestors of the actual unresolved boxes. When the
+            // source box crosses a cut, keep that original box exactly.
+            std::set<std::array<I,6>> keys;
+            for(const B& oldbox:roots){
+                B a=domain;
+                for(int d=0;d<merge_depth;d++){
+                    if(a.lo==oldbox.lo&&a.hi==oldbox.hi)break;
+                    int ax=0;for(int j=1;j<3;j++)if(a.hi[j]-a.lo[j]>a.hi[ax]-a.lo[ax])ax=j;
+                    I m=(a.hi[ax]+a.lo[ax])/2;
+                    if(oldbox.hi[ax]<=m)a.hi[ax]=m;
+                    else if(oldbox.lo[ax]>=m)a.lo[ax]=m;
+                    else{a=oldbox;break;}
+                }
+                keys.insert({a.lo[0],a.lo[1],a.lo[2],a.hi[0],a.hi[1],a.hi[2]});
+            }
+            std::cerr<<"DUAL_FRONTIER_ANCESTORS "<<roots.size()<<" -> "<<keys.size()<<'\n';roots.clear();
+            for(const auto& k:keys)roots.push_back(B{{k[0],k[1],k[2]},{k[3],k[4],k[5]}});
+        }
+        sol.ids.resize(n);std::iota(sol.ids.begin(),sol.ids.end(),0);sol.tree.reserve(2*n);sol.build(0,n);
         std::array<I,7> bins{};I visits=0,left=0,maxcand=0;int deepest=0;
         auto save=[&](const B& b){putbox(unresolved,b);unresolved<<'\n';left++;};
         for(const B& root:roots){
             if(visits>=budget){save(root);continue;}
-            std::vector<Entry> stack;stack.push_back({root,all,midpoint(root),0});
+            std::vector<Entry> stack;stack.push_back({root,sol.seed(root),midpoint(root),0});
             while(!stack.empty()){
                 Entry e=std::move(stack.back());stack.pop_back();
                 if(visits>=budget){save(e.box);continue;}
