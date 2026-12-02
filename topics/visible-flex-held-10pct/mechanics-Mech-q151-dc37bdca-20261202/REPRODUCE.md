@@ -683,6 +683,19 @@ python scripts/contact_resume_4f20805d.py \
 
 `amplitude_fold_sensitivity_4f20805d.py` 按 `parameters/free_shell_K21_fold_sensitivity_4f20805d.json` 恢复实际K21中心及原固定幅截面，先回放能量、反力、切线和谱，再比较消元切线导数的解析Schur表达与两个差分步长。固定场的h/h³本构导数、两种幅值抬升向量和混合导数置换分别核对。它只检查新Newton加速所需导数，不把预测点当成新折叠。后续 `amplitude_fold_newton_4f20805d.py` 尚未激活；必须使用真实已签名父场、通过传场检查，在新空间实际重新平衡并完成厚度两侧括区。
 
+
+第十一批冻结后，静态复核发现原 `verdict` 将两层字典迭代成键、再按字典读取的确定性错误。当前修复为 `138eeaf032edf2a3df0d4a00c82d9fbaf544917d`，不会反写冻结的 `bbace8` 运行。原程序在每一空间级积分结束后已保存 `feasible_path.json`；若实际回执显示两级完整而仅末尾判定失败，可用 `amplitude_feasible_finalize_4f20805d.py`（`a640caa7d054609104391a91a8dc6d7a5d7219c2`）核官方run、JSON及原面积分块元数据SHA，只补做分级比较：
+
+```bash
+python scripts/amplitude_feasible_finalize_4f20805d.py \
+  --run 46979793964 \
+  --receipt-sha256 "$Q151_RECEIPT_SHA" \
+  --document-sha256 "$Q151_PATH_SHA" \
+  --out "$Q151_OUT/feasible_finalized.json"
+```
+
+两个摘要必须从该实际完成回执读取，不能预填。若大JSON只留工件，另给实际 `--artifact-id` 和 `--archive-sha256`。finalizer拒绝缺级/缺段/父场身份不符，输出另文件并同时记录原积分源码与新判定源码，不重新积分或优化，也不把原失败状态改写为成功。当前尚无该批实际积分结果。
+
 #### 返回小表的独立软件核验
 
 两厚度K17的原始路径、系数与父链身份，以及独立积分驻点门，可分别复核：

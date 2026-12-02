@@ -1,0 +1,74 @@
+name: q151 small reproducer checks 4f20805d
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/software_checks_request_4f20805d.json
+permissions:
+  contents: read
+env:
+  TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/
+            /topics/visible-flex-held-10pct/results/R152-q151-material-chord-and-whole-phase-geometry.md
+            /topics/visible-flex-held-10pct/results/R154-q151-whole-material-and-image-distance.md
+            /topics/visible-flex-held-10pct/scripts/smallcut_c2_representative.py
+            /topics/visible-flex-held-10pct/scripts/smallcut_center_lift.py
+            /topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/full_branch.py
+            /topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/physical_worker.py
+            /topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/metric_384.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_cut.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_dn.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_certify.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_darboux.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_closed_mesh.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_cap.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_certificate.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/resume.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the frozen numerical libraries
+        run: |
+          python -m venv "$RUNNER_TEMP/q151-software-venv"
+          "$RUNNER_TEMP/q151-software-venv/bin/python" -m pip install -r "$TASK/requirements.txt"
+          echo "$RUNNER_TEMP/q151-software-venv/bin" >> "$GITHUB_PATH"
+      - name: Run isolated small-output and manufactured checks
+        id: checks
+        timeout-minutes: 4
+        run: python "$TASK/scripts/software_suite_4f20805d.py" --out "$RUNNER_TEMP/q151-software-output"
+      - name: Preserve the actual software receipts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-software-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/q151-software-output/**/*.json
+            ${{ runner.temp }}/q151-software-output/**/*.csv
+            ${{ runner.temp }}/q151-software-output/**/*.txt
+          retention-days: 5
+          if-no-files-found: warn
+      - name: Publish only the small software receipts
+        if: always()
+        env:
+          SOFTWARE_STATUS: ${{ steps.checks.outcome }}
+        run: python "$TASK/scripts/software_publish_4f20805d.py" --out "$RUNNER_TEMP/q151-software-output"

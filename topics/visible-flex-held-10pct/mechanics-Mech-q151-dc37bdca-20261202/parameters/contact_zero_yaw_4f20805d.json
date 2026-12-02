@@ -1,0 +1,40 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "geometry": "R152-R154 complete marked q151/M20 natural A",
+  "geometry_source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "geometry_sources": {
+    "../results/R152-q151-material-chord-and-whole-phase-geometry.md": "77a21aa35d9f153ee98ca8052876cf09c84ee764",
+    "../results/R154-q151-whole-material-and-image-distance.md": "b6df5a268feba9ccbc91ce2fd224b22fb72b54ee",
+    "scripts/q151_geometry.py": "45e6e938b9340a1ef8e659d4aa36ccf36161195c"
+  },
+  "accepted_geometry_npz_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "proof_commit": "bba1b9b6d4dfa63a81ef94d595ca11afcafc65fd",
+  "proof_note": "notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md",
+  "height_mm": 150,
+  "original_height": "2.463835928967381",
+  "reach_lower_model_numerator": 4,
+  "reach_lower_model_denominator": 13,
+  "twice_max_midpoint_radius_upper_model": "2.980056285129109",
+  "pad_radius_mm": 10,
+  "far_x_translation_mm": 110,
+  "thicknesses_mm": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "waist_cases": [
+    "fixed",
+    "compliant"
+  ],
+  "lower_end_cases": [
+    "free",
+    "sync"
+  ],
+  "finger_spring_N_per_mm": 1,
+  "initial_preload_N": 0
+}

@@ -12,13 +12,13 @@ def read(p):return json.loads(p.read_bytes())
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('cap','inner','out'):p.add_argument('--'+k,type=Path,required=True)
-    p.add_argument('--widths',default='.10,.05,.012');p.add_argument('--height-offset',help='Optional additional free vertical translation as exact rational',default='0')
+    p.add_argument('--snap-gap',type=float,default=0.);p.add_argument('--widths',default='.10,.05,.012');p.add_argument('--height-offset',help='Optional additional free vertical translation as exact rational',default='0')
     a=p.parse_args();meta=read(a.cap.with_suffix('.json'));inner=read(a.inner);assert meta['arrays']==sha(a.cap) and meta['fixed_metric']==inner['physical_metric']
     with np.load(a.cap) as z:data={k:z[k] for k in z.files}
     old=data['knots'];J=data['jets'];o=data['odd'];e=data['even'];b=float(Q(inner['radius']));assert Q(b)==Q(inner['radius']) and old[0]<b<old[-1]
     rep=SharedJetQuintic(old,J);widths=[float(x) for x in a.widths.split(',')];assert len(widths)==3 and min(widths)>0 and max(widths)<old[-1]-b
     ends=[old[np.argmin(abs(old-(b+w)))] for w in widths];assert all(b<v<old[-1] for v in ends)
-    kr=np.r_[b,old[old>b]];ref=np.stack([np.concatenate([rep(kr[i:i+50],q) for i in range(0,len(kr),50)],axis=1) for q in range(3)])
+    kr=np.r_[b,old[old>b+a.snap_gap]];ref=np.stack([np.concatenate([rep(kr[i:i+50],q) for i in range(0,len(kr),50)],axis=1) for q in range(3)])
     idx=np.searchsorted(old,kr[1:]);ref[:,:,1:]=J[:,:,idx]
     # Set the angle mean of the new inner rim to the actual prior mean; the exact constant translates the full analytic inner disk.
     ks=[o,o,np.r_[0,e]];rows=[]

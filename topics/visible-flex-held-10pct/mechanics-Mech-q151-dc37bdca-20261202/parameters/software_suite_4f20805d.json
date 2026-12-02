@@ -1,0 +1,198 @@
+{
+  "schema": "q151-software-suite-v1",
+  "closed_manifest_sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
+  "checks": {
+    "closed": [
+      "scripts/software_receipt_checks_4f20805d.py",
+      "parameters/software_receipt_checks_4f20805d.json"
+    ],
+    "zero": [
+      "scripts/contact_zero_yaw_4f20805d.py",
+      "parameters/contact_zero_yaw_4f20805d.json",
+      "results/contact_zero_yaw_4f20805d.json",
+      "results/contact_zero_yaw_4f20805d.csv",
+      "../results/R152-q151-material-chord-and-whole-phase-geometry.md",
+      "../results/R154-q151-whole-material-and-image-distance.md",
+      "scripts/q151_geometry.py"
+    ],
+    "h020": [
+      "scripts/contact_family_release_coverage_4f20805d.py",
+      "scripts/contact_phase_controls_summary_4f20805d.py",
+      "scripts/contact_observed_tables_4f20805d.py",
+      "scripts/contact_compare_4f20805d.py",
+      "results/contact_family5_h020_fixed_free_4f20805d.json",
+      "results/contact_family5_h020_fixed_free_4f20805d.csv",
+      "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/run.json",
+      "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/output/cycle.json",
+      "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/run.json",
+      "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/output/cycle.json"
+    ],
+    "competitors": [
+      "scripts/amplitude_thickness_competitors_4f20805d.py",
+      "results/free_shell_H010_H060_competitors_4f20805d.csv",
+      "results/free_shell_H010_H060_competitors_4f20805d.json",
+      "results/runs/46709564962/phase-fine/phase_q151_n512_g4.csv",
+      "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json",
+      "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.csv",
+      "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json",
+      "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.csv",
+      "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json",
+      "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json",
+      "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv",
+      "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
+      "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv",
+      "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json"
+    ],
+    "feasible": [
+      "scripts/amplitude_feasible_smoke_4f20805d.py",
+      "scripts/amplitude_feasible_path_4f20805d.py",
+      "scripts/q151_ritz.py"
+    ]
+  },
+  "signed_members": {
+    "parameters/contact_zero_yaw_4f20805d.json": {
+      "bytes": 1454,
+      "sha256": "c11f2d31f8864deba8c30960f8b2a638badb8c0f199fc4f9b76231416573d2b9"
+    },
+    "parameters/software_receipt_checks_4f20805d.json": {
+      "bytes": 17072,
+      "sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe"
+    },
+    "results/contact_family5_h020_fixed_free_4f20805d.csv": {
+      "bytes": 47279,
+      "sha256": "e5eda92b2ca8afb5a4509e7e347a5923de7864b8328c5a9cdf5c1fa4702eb84e"
+    },
+    "results/contact_family5_h020_fixed_free_4f20805d.json": {
+      "bytes": 41976,
+      "sha256": "7e815c5468829fcbf5367bb3ac3d7458f50be02e4a95112ddcf8683b1784f71e"
+    },
+    "results/contact_zero_yaw_4f20805d.csv": {
+      "bytes": 3214,
+      "sha256": "4312892e4e90381b020fb05294004e6d3ad7faaed852ab05ff7ab1fe4e37be69"
+    },
+    "results/contact_zero_yaw_4f20805d.json": {
+      "bytes": 17853,
+      "sha256": "10a517eda48ee7d5fd8b1f5c806bbd9feb5b51e5471af5ff1c1c67c99f582be5"
+    },
+    "results/free_shell_H010_H060_competitors_4f20805d.csv": {
+      "bytes": 94209,
+      "sha256": "d8b34fe6fa75da8884fe904c7b3bdeda6555e68ab55663917f0e6a46418cfab9"
+    },
+    "results/free_shell_H010_H060_competitors_4f20805d.json": {
+      "bytes": 3091,
+      "sha256": "7ecd19820f2e2c7315df60a3698e9976cc1a4366dc91d0f8c4386ae04267ddaa"
+    },
+    "results/runs/46709564962/phase-fine/phase_q151_n512_g4.csv": {
+      "bytes": 416758,
+      "sha256": "bc98b1a588a998f18849288eb805edc723bf4865e59b60c564ee5f4f4daa7bd9"
+    },
+    "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/output/cycle.json": {
+      "bytes": 270248,
+      "sha256": "8a15c151e2a03c8571ee1e039784bea63ba1aaef639e909e7c0e6ae3e2c1b658"
+    },
+    "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/run.json": {
+      "bytes": 3003,
+      "sha256": "cdad826647eaf8a327cb778aeb11cce4c21e55c7d791eedafa33cb476cfa5e8a"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": {
+      "bytes": 179301,
+      "sha256": "dcb93ce38c8a12f2344a558c0a5c970dd9e2f1a956f74faa88238d6b48993843"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": {
+      "bytes": 325130,
+      "sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.csv": {
+      "bytes": 52068,
+      "sha256": "c05d8771ae9391fe5aaf559b38fb4ce14c8ef297dbfbd1427c7088cde6b7adf3"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": {
+      "bytes": 96876,
+      "sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json": {
+      "bytes": 178653,
+      "sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": {
+      "bytes": 176386,
+      "sha256": "65bd6f70cfea5e212fe2a515e60dc73690ce47e20d34d6d49c728d9e2662139b"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": {
+      "bytes": 322439,
+      "sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv": {
+      "bytes": 51350,
+      "sha256": "36e5c82fe365e69257214485f4753743648b887b39294939e4452a59b11f4142"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": {
+      "bytes": 95464,
+      "sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json": {
+      "bytes": 178653,
+      "sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963"
+    },
+    "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/output/cycle.json": {
+      "bytes": 273319,
+      "sha256": "77e856149a6fbc1de2b54a46ff5d80491cb89a9eb9acc448b6889e1859107ef5"
+    },
+    "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/run.json": {
+      "bytes": 3063,
+      "sha256": "f5bdbdaf632febf80572f8f758ea593f3022df4693bf041f273db0312cb3d895"
+    },
+    "scripts/amplitude_thickness_competitors_4f20805d.py": {
+      "bytes": 6438,
+      "sha256": "a4b178b64cf2ed5fa0fd4e35b215d988a0a820e29493d966e30c142dd11ef952"
+    },
+    "scripts/contact_compare_4f20805d.py": {
+      "bytes": 9489,
+      "sha256": "61c293394cdba1322a64f9f8790a76c4f26048842651547ac197cdb7e60ee4fa"
+    },
+    "scripts/contact_family_release_coverage_4f20805d.py": {
+      "bytes": 5534,
+      "sha256": "08d7afd97e03b9c3995b59b5351ee69b6fa5e97f5bdbb0151f66963ee7b5261a"
+    },
+    "scripts/contact_observed_tables_4f20805d.py": {
+      "bytes": 25786,
+      "sha256": "74f45f44002748c4f120fef4e39a3eb1449600b5d3912efb299c790bdb552961"
+    },
+    "scripts/contact_phase_controls_summary_4f20805d.py": {
+      "bytes": 14443,
+      "sha256": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1"
+    },
+    "scripts/contact_zero_yaw_4f20805d.py": {
+      "bytes": 6752,
+      "sha256": "2d4d51f58208f2be462ea2eae84310b580bbf49d8a1b1861622984971132047c"
+    },
+    "scripts/software_receipt_checks_4f20805d.py": {
+      "bytes": 8792,
+      "sha256": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063"
+    },
+    "../results/R152-q151-material-chord-and-whole-phase-geometry.md": {
+      "bytes": 9541,
+      "sha256": "a4bb65bea91a776e633d7ea023102adef09a930e45722a58fd3ee98ea681fc41"
+    },
+    "../results/R154-q151-whole-material-and-image-distance.md": {
+      "bytes": 5905,
+      "sha256": "e2d17fe9e6670e9a1ba585650dfcc9eeb756c9cd5487e6b2257d9da3851906c2"
+    },
+    "scripts/q151_geometry.py": {
+      "bytes": 15510,
+      "sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+    },
+    "scripts/amplitude_feasible_smoke_4f20805d.py": {
+      "bytes": 3292,
+      "sha256": "0a878c3d8237238e5a4523157bdf445aeb337edb4d95caf8e97b40d77db8443f"
+    },
+    "scripts/amplitude_feasible_path_4f20805d.py": {
+      "bytes": 27366,
+      "sha256": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7"
+    },
+    "scripts/q151_ritz.py": {
+      "bytes": 13957,
+      "sha256": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+    }
+  }
+}

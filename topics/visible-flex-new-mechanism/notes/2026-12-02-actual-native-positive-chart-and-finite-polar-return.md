@@ -2,6 +2,8 @@
 
 本页只记录两次真正执行，完整闭C²宏族仍未完成。根双README未变，最新实际同步见HANDOFF。
 
+**后续范围更正（2026-12-02）：** 本页的“候选剩余0”是浮点筛选后的候选计数。原run的有理后验没有待验对，不能据此宣称已严格证明原PL空间嵌入。[完整独立复核、保留结论与历史简写解释](2026-12-02-native-contact-scope-correction.md)。
+
 ## 1. 第一次正确Cartesian闭载体材料图
 
 公开run46933999156/job143650468312，输入提交b117d05867c078c0425bb8084622275f492dfbcb，源git blob de284febe05c6a6231c3619bdb8e3200818ed4e7 / SHA256 4727a2702b67601a16617af4aab992b37778eee20c8e2aeb78a0423600375853。summary9188字节 SHA c68a6bcd985b7607ea8318d72a4ac08beeadae111267c864340d70ddc3c56134。artifact15636177616，2783537字节，ZIP SHA6b63d479f422ffe0b79b7d98fa0c05ed21c4dfb5f84247ea9282330b6af7cbe0。

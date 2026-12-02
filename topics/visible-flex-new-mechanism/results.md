@@ -179,9 +179,9 @@
 
 [完整证明](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)导出全Dirichlet方程、真实有限元Jacobian及混合曲率的主符号；全域ambient变形给reach显式下界，紧支撑C³场有2/r与8/r²控制。旧有限皮面的凸包见证保直径，实际polygonal rim与真实core分开防动。该定理要求合格连续参考，未以PL数据替代闭C²载体。
 
-## 2026-12-02：实际闭载体正PL图及有限双帽独立验算
+## 2026-12-02：实际闭抽象材料正PL图及有限双帽独立验算
 
-[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得0剩余接触闭torus、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
+[实际记录](notes/2026-12-02-actual-native-positive-chart-and-finite-polar-return.md)：46933999156得闭抽象torus、浮点筛后0剩余接触候选（严格空间单射尚缺，见[范围更正](notes/2026-12-02-native-contact-scope-correction.md)）、cut annulus/disk及45790正UV/精确总面积1，已保存三份状态；它是可继续的PL种子，真实完整Killing仍有22.87–83.86叶差。46933999522固定幅度空间加密仍在2.21e−4真实Gram，未满足本题；配点与独立物理误差已明确区分，正l图失败保留为表示限制。
 
 - **2026-12-02 / 真连续局部skin图充分条件已证明**：[强凹对偶、全真柱转移与局部tube注入](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)。完整证明52d53经root复核；首次源94871289已修梯度常数2sqrt(2gap)，尚无实际pass。有限skin不因此等于原P，全reach与同g另需完成。
 
@@ -299,3 +299,47 @@
 - [R938 同一冻结材料三二型27组与第五共振通量实返](results/R938-actual-three-form-cap-recovery-and-the-fifth-resonant-flux-on-one-frozen-material.md)：采样小Gram不伴宏观；独立未拟合通量支持原第五障碍，未得有限柔性族。
 
 - [首个已证闭C² graft的真实肩部读数与有向后继](notes/2026-12-02-returned-physical-shoulder-of-the-first-proved-graft.md)：采样κ15.8732、FD未稳、远法射门未过；真实输入0f1745送严格点门，另接真实4807的更宽整横向界。
+
+- [两条真Frenet领的精确消元及整个保护子带坐标尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)：容量在正trace归一化后消去，保全H/p变分及两rim常数，待真实外域输入。
+
+- [全部正面投影加一个有理绕数给真解析torus的全局材料图](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)：允许旧PL自交作输入，只有所有实际门通过才推出唯一法图；首次完整原网有向检查已配。
+
+- [原native三个方移相的全O3宏观标签与大相对tensor Gram缺陷](results/the-three-actual-native-square-phases-have-macroscopic-labels-and-large-metric-defects.md)：精确整个D与正面积见证；[原浮接触范围更正](notes/2026-12-02-native-contact-scope-correction.md)保留历史、撤除未经证的空间单射用法。
+
+- [固定球面有限 Codazzi 空间的全 Gauss 紧性与精确二次系统](results/R935-compactness-and-the-exact-finite-quadrics-of-a-fixed-Codazzi-space.md)：覆盖全局 Lipschitz 张量和零曲率区域；以完整零性叶、真闭曲面发展及内径弦长矛盾证明紧性。排非恒定时间多项式，保留完整有理/非代数时间依赖；维数≤2最多四解，一对共轭极点必须满足五个完整空间恒等式。真正函数空间评估的单射性须另证；未提供当前材料上的非恒定弧或几何门。
+
+- [保留完整真外域和二重腰模，同时去掉其余所有整数共振](results/R938-removing-every-other-integer-planar-waist-resonance-on-a-thick-closed-material.md)：实际新正入口的解析首项给全部有限谱平方独立性，三项SL2几何约束与更高Robin导数独立，Baire方向和有限解析IFT给一条真实几何转移叶。任意近处存在仅保留k=2共振的厚输入，D<2.38、reach≥1/4保持；未给明确参数、统一逆界或非线性有限运动。
+
+- [一个冻结度量的 Gauss 校准、真实弱 Codazzi 矩与材料位置约束](results/R935-fixed-metric-Gauss-calibration-and-a-finite-right-inverse-for-weak-Codazzi-moments.md)，[有向全 cube 测量与真实路径源](scripts/r935_calibrated_fixed_metric_weak_shear_moments_and_marked_loads.py)：先改二型而保持g，六全局幂零剪切给Gauss切平面的真实有限修正；弱公式无须对K求导，完整有限根检验保留非零余核，位置负载用实际变分和统一误差余量。连续极限若全矩消失则可发展C²闭浸入；源本身尚无实际新G输入/无限逆/幅度与几何证。provider确由材料n取值，六cube面无半球误译。
+
+- [固定球面全 Gauss 曲率的精确最小预算](results/R935-the-sharp-global-Gauss-curvature-budget-on-one-fixed-sphere.md)：连续二型的最小曲率峰正好为√||K||∞；任一严格更大预算都能全局构造正平均曲率且处处非零的精确Gauss种子，给出包括秩一处的代数右逆。负K区特征测试产生O(N⁻²)的H¹归一弱Gram商，说明有限矩正性不能升级为同范数无限逆。未断言该最小值可由浸入达到，也未给reach。
+
+- [一个真正厚的近stadium载体、全时五标及完整单静态帽问题](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md)：真实闭载体D<3.05、reach≥.34、quarter材料弦证>1.0009；ring相对Gram>.0135明确不达共g。真实常κ圆弧允许刚性标记；另给新p的完整静态Gauss/Codazzi/极正则输入。旧终oval若作F0也自身失厚。
+- [真Fermi外域的完整闭合条件与真实肩首横向内在jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)：完整自由circle作用等价于整fan的同到达/同phase/同单位法速与同叶K。给全phase Gram误差界但保留C²跨缝条件；真rim的κc'''S/((1+i²)g_N)须纵向常数，只须两个严格不相容点即可排当前静态作用。未宣称实际fan或完整共同度量。
+
+- [实际原生整网的度数一法向投影证书](notes/2026-12-02-actual-whole-normal-degree-one-of-the-native-mesh.md)：46988275672全部7,324组/44,456面通过，真实足点梯度严格正、整数绕数+1，独立补齐原生网的空间嵌入和对analytic parent的全局同胚。summary cdea18d0，art15662804570；真graft接后reach和全g相移仍另验。
+
+- [实际signed3的全初管与自身弱终腰窗](notes/2026-12-02-actual-signed-material-tube-and-its-own-weak-window.md)：112bit/32→64→128完整有向盖；h47/400真实曲率严格失厚，h1/200真初管通过、D≤2.00520884。自身χ2.57486的弱窗pK/5>.41426而上界<.11825，指定旧终oval仍不可能；固定外部尚未排所有局部修复。summary b3dd1220/art15666205016，不能当有限幅闭族。
+
+- [真实静态腰的有限角试空间严格障碍](results/R938-a-sharp-angular-trial-space-obstruction-on-the-real-static-stadium-cap.md)：κ只进入l、而m/n为有限三角多项式时，两个不同真常κ区间经解析唯一性使正K Gauss不可能；k≤32及规定谱预算4下uniform Gauss误差>.23。c890未运行，已改用三型全部含真nonFourier角函数和全π周期球盘逆；仅排该表示，未排单态机制或材料。
+
+- [新有界负转角帽首次真实三阶与条件五阶](notes/2026-12-02-actual-bounded-negative-turn-first-cubic-and-conditional-fifth.md)：46984655394冻结唯一物理主弧后三容差/40–64角点，一阶真极误差一致；I3≈519809.61445、实际三阶Robin≈−44879.47357稳定未闭。全物理后态和真球盘均保存；I5≈2.4765e9仅条件值，未把数值0当有向精确根。已有D<2.38/reach≥.25初态解析证仍独立。
+
+- [两固定真实缝对所有插值肩的共同厚度限制](results/the-two-fixed-real-seams-constrain-every-interpolating-shoulder.md)：任意保点和切面的肩受两个方向Federer商约束，同s商有闭式；严格10U<Dlower可排全部这类插值而非某cutoff。7d38/605aba/d931首真实读取只提名全部有序pair和Kjet极值，独立Dlower已用真cloud有理两端插值；未把浮点法向当严格几何。
+
+- [保留完整近stadium腰和两真极盘的一次静态Gauss问题](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md)，[首完整非Fourier实际源](scripts/r938_one_static_near_stadium_cap_with_exact_Codazzi_and_true_disk.py)：所有Codazzi由真实积分/全π逆构造，κ、β、窄宽β差和α/κ不截断；两紧支transfer列可完全撤销整球盘的原强制角层，肩上Gauss仍待解。397982/cd13/6ec9首次真实拟合与冻结后独立XYZ/曲率/法弦检查已发；旧c890受限空间未运行，新G的D/reach不借比较壳。
+
+- [真正厚新材料上的全部非共振整数 Green 多项式界](results/R938-a-thick-physical-lens-with-polynomial-Green-bounds-for-every-nonresonant-integer.md)：增加一个真实负段长度、同时调整真锥长保留k2；几乎处处参数满足|F_k|≥c k⁻ᴾN_k(P>4)。完整负井能量与两正块有序传播消去指数放大，实际半线核只多项式损失、真球尾指数衰减。新D<2.38/reach≥1/4.1；无显式认证参数、非线性解或共振矩闭合。
+
+
+## 2026-12-02：整腰负入口、温和真腰厚比较、宽真接入和球盘全边界
+
+[真.06接入](results/the-verified-inner-ruling-already-proves-the-six-centimeter-entropy-graft.md)从已严格inner整列转运得到E<.003584、m>.397、2E<mZ，配原.06整管与独立D证，新闭C²torus已成立；无新科学执行，未声称接后reach或全共g。[全非线性负入口](results/R938-an-exact-negative-entrance-for-the-full-marked-near-stadium-waist.md)通过奇异耗散双曲系统H4估计在整实际腰上给每固定T、充分小c的精确等距肩、完整monodromy和两真刚性扇区。[新温和腰及有效双肩](results/R938-a-thick-closed-comparison-with-two-exact-negative-shoulders-and-waist-curvature-at-least-point-three.md)改用minκ=.30/width=.04，Riemann变量有效延拓锁c=1e−10、双.10肩；真实闭比较全时D<2.77、reach>.28、全O3材料位移>.848与五标δE>0，仅腰/肩/标记共g，远cap仍待匹配。
+[真normal atlas定量化](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)在已通过全44456面的物理图上给双向intrinsic Lipschitz和全连续outer-rim误差球，非UV参数图的虚假一致常数。[完整球盘与环面积收支](results/R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md)以CNS真Dirichlet盘消掉全部极内未知，把边缝化为一个完整非线性Neumann函数；Codazzi整环精确恒等要求混剪工作支付非圆腰严格面积缺额，旧真腰仅k2已>1。未把辅助support图当实际等距位置、未宣称annular Gauss已解。全部已root全文核，cap/exact独审；CNS原文Theorem1.1由root重新打开确认。
+
+
+## 2026-12-02：实际返回的几何与共同度量门
+
+[.03 quintic严格失败](notes/2026-12-02-strict-failure-of-the-first-physical-quintic-shoulder.md)用真实D下而非D上排除题定厚度；[五真标记](notes/2026-12-02-five-real-marks-on-the-two-returned-rigid-screws.md)完成两真实螺旋区的独立定位/仿射分离但仍需整共g载体；[实际rim注册与提名](notes/2026-12-02-actual-registered-rims-and-first-fixed-seam-witnesses.md)分别记全144dyadic注册和原固定缝浮点候选，不混用量词。
+[共同G两案非正定](notes/2026-12-02-the-two-actual-shared-metrics-are-not-positive.md)LC真实拒绝；[局部signed双输出响应](notes/2026-12-02-actual-local-signed-response-and-the-unusable-full-linear-step.md)只有浮点局部可动性，联合线性整步log幅9432，零新物理材料，须改稳定小步。各原始NPZ、summary/ZIP哈希和实测内外成本已登记。
+[全宽区间真实闭载体](results/a-continuum-of-wider-closed-tori-with-the-exact-ribbon-and-full-diameter-control.md)从原同一有向数据严格推出每w∈[.06,.11]新闭C²torus，原D≤2.194512728606014与保护材潜在比>.30007409全保；同号分解给新充分门E<mZ，tube与全diameter三情形另证，没有借接前reach。

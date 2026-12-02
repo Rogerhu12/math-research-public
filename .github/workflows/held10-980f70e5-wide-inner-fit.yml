@@ -1,4 +1,4 @@
-name: Held10 actual wide shoulder and all original equator controls
+name: Held10 free equator and fixed 988d shared curve through order 64
 'on':
   push:
     branches:
@@ -7,225 +7,114 @@ name: Held10 actual wide shoulder and all original equator controls
     - .github/workflows/held10-980f70e5-wide-inner-fit.yml
   workflow_dispatch:
     inputs:
-      prior_trial_run:
-        description: Optional successful structural checkpoint run ID
-        type: string
-        required: false
-      prior_wide_run:
-        description: Optional successful wide-input checkpoint run ID
+      prior_run:
+        description: Optional same-input partial run to resume
         type: string
         required: false
 permissions:
   contents: read
   actions: read
 concurrency:
-  # The previous run is still queued; this same group supersedes only that
-  # session-owned preparation, before it spends a numerical solve.
-  group: held10-wide-inner-980f70e5-46974512368
+  group: held10-shared-curve-refinement-980f70e5
   cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: 078b84e002fd90624f995c81a8620e238afd98f1
-  OPENBLAS_NUM_THREADS: '1'
-  OMP_NUM_THREADS: '1'
-  MKL_NUM_THREADS: '1'
+  RULES_READ: a09f72151ef775a4ecc9ffaff149d7209c6765d4
 jobs:
-  prepare:
-    if: ${{ !inputs.prior_wide_run }}
+  shoulder:
     runs-on: ubuntu-24.04
-    timeout-minutes: 300
+    timeout-minutes: 355
     steps:
-    - uses: actions/setup-python@v5
-      with:
-        python-version: 3.12.16
     - uses: actions/checkout@v4
       with:
         fetch-depth: 1
         filter: blob:none
-        sparse-checkout: topics/visible-flex-held-10pct
+        sparse-checkout: topics/visible-flex-held-10pct/scripts
         persist-credentials: false
-    - name: Read both current research rules and prepare numerical dependencies
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Bind the immutable shared curve and read current rules
+      env:
+        RESTORE_RUN: ${{ inputs.prior_run }}
+        GH_TOKEN: ${{ github.token }}
       run: |
-        ROOT="$RUNNER_TEMP/marked"
-        mkdir -p "$ROOT"
+        set -euo pipefail
+        P="$RUNNER_TEMP/shared-shoulder"
+        mkdir -p "$P"
         git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
-        git worktree add --detach --no-checkout "$RUNNER_TEMP/marked-rules" HEAD
-        git -C "$RUNNER_TEMP/marked-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-        git -C "$RUNNER_TEMP/marked-rules" checkout --detach HEAD
-        git -C "$RUNNER_TEMP/marked-rules" pull --rebase origin main
-        git -C "$RUNNER_TEMP/marked-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-        git -C "$RUNNER_TEMP/marked-rules" rev-parse HEAD > "$ROOT/rules-head.txt"
-        S="$GITHUB_WORKSPACE/$TOPIC/scripts"
-        echo "PYTHONPATH=$S/resume_980f70e5:$S:$S/resume_a1252693/geometry:$S/resume_a1252693/twofold:$S/resume_a1252693/tail:$S/resume_605683e0/regular_prefix:$S/resume_closed" >> "$GITHUB_ENV"
-        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
-        python - <<'PYRUNTIME'
-        import json,os,platform,sys
-        from pathlib import Path
-        import numpy as np
-        import scipy.linalg
-        from threadpoolctl import threadpool_info
-        r={'python':platform.python_version(),'numpy':np.__version__,'libc':platform.libc_ver(),'platform':platform.platform(),'blas':threadpool_info(),'numpy_cpu':np._core._multiarray_umath.__cpu_features__}
-        print(json.dumps(r))
-        Path(os.environ['RUNNER_TEMP'],'held10-runtime.json').write_text(json.dumps(r,indent=2)+'\n')
-        PYRUNTIME
-        python "$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5/held10_portable_math.py" --userbase "$RUNNER_TEMP/held10-portable"
-        cp "$RUNNER_TEMP/held10-runtime.json" "$ROOT/runtime.json"
-        cp "$RUNNER_TEMP/held10-portable/manifest.json" "$ROOT/canonical-math.json"
-        echo "PYTHONUSERBASE=$RUNNER_TEMP/held10-portable" >> "$GITHUB_ENV"
-        echo "PYTHONPYCACHEPREFIX=$RUNNER_TEMP/held10-portable/pycache" >> "$GITHUB_ENV"
-        echo "HELD10_CANONICAL_MATH=1" >> "$GITHUB_ENV"
-        echo "NPY_DISABLE_CPU_FEATURES=AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL" >> "$GITHUB_ENV"
-    - name: Restore an existing complete structural checkpoint
-      uses: actions/download-artifact@v4
-      if: ${{ inputs.prior_trial_run }}
-      with:
-        repository: ${{ github.repository }}
-        run-id: ${{ inputs.prior_trial_run }}
-        github-token: ${{ github.token }}
-        name: held10-marked-trial-${{ inputs.prior_trial_run }}
-        path: ${{ runner.temp }}/marked/ready-trial
-    - name: Restore the paid original angular root and interior material derivatives
-      if: ${{ !inputs.prior_trial_run }}
-      timeout-minutes: 30
-      env:
-        GH_TOKEN: ${{ github.token }}
-      run: |
-        ROOT="$RUNNER_TEMP/marked"
-        S="$TOPIC/scripts"
-        for id in 15604015282 15623825128; do
-          curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$ROOT/$id.zip"
-        done
-        python -u -m held10_portable_main "$S/resume_980f70e5/single_chart_mesh_inputs.py" restore --work "$ROOT" --keep "$ROOT/15604015282.zip" --interior "$ROOT/15623825128.zip"
-        python -u "$S/resume_a1252693/twofold/restore_sources.py" --repo . --out "$ROOT/shoulder-source"
-    - name: Reproduce the finite structural field from its paid inputs and controls
-      if: ${{ !inputs.prior_trial_run }}
-      timeout-minutes: 125
-      run: |
-        ROOT="$RUNNER_TEMP/marked"
-        S="$GITHUB_WORKSPACE/$TOPIC/scripts"
-        python -u "$S/resume_980f70e5/held10_rule_command.py" --repo "$RUNNER_TEMP/marked-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$ROOT/trial-rules.json" -- python -u -m held10_portable_main "$S/resume_980f70e5/single_chart_mesh_inputs.py" trial --work "$ROOT" --source "$ROOT/shoulder-source" --scripts "$S"
-    - name: Retain the verified structural checkpoint
-      uses: actions/upload-artifact@v4
-      if: ${{ !inputs.prior_trial_run }}
-      with:
-        name: held10-marked-trial-${{ github.run_id }}
-        path: ${{ runner.temp }}/marked/ready-trial
-        if-no-files-found: error
-        overwrite: true
-        compression-level: 0
-        retention-days: 90
-    - name: Reconstruct the identical two finite Cartesian fields for the mesh
-      timeout-minutes: 45
-      run: |
-        ROOT="$RUNNER_TEMP/marked"
-        S="$GITHUB_WORKSPACE/$TOPIC/scripts"
-        python -u "$S/resume_980f70e5/held10_rule_command.py" --repo "$RUNNER_TEMP/marked-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$ROOT/pair-rules.json" -- python -u -m held10_portable_main "$S/resume_980f70e5/single_chart_mesh_inputs.py" pair --work "$ROOT" --scripts "$S"
-    - name: Retain the two original authenticated fields
-      uses: actions/upload-artifact@v4
-      with:
-        name: held10-marked-pair-${{ github.run_id }}
-        path: ${{ runner.temp }}/marked/ready-pair
-        if-no-files-found: error
-        overwrite: true
-        compression-level: 0
-        retention-days: 90
-    - name: Restore the successful strict inner port
-      env:
-        GH_TOKEN: ${{ github.token }}
-      run: |
-        ROOT="$RUNNER_TEMP/marked"
-        curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15650911201/zip" -o "$ROOT/inner-port.zip"
-    - name: Install the actual wide shoulder from frozen controls
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/shared-rules" HEAD
+        git -C "$RUNNER_TEMP/shared-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/shared-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/shared-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/shared-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        node --version
+        python3 --version
+        PRIOR="${RESTORE_RUN:-}"
+        if [[ -z "$PRIOR" && "$GITHUB_RUN_ATTEMPT" -gt 1 ]]; then PRIOR="$GITHUB_RUN_ID"; fi
+        if [[ -n "$PRIOR" ]]; then
+          ART=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR/artifacts" --jq '.artifacts | map(select(.expired==false and (.name | startswith("held10-shared-shoulder-")))) | sort_by(.id) | last | .id // empty')
+          test -n "$ART"
+          curl --fail --silent --show-error --location --retry 5 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART/zip" -o "$RUNNER_TEMP/shared-prior.zip"
+          unzip -oq "$RUNNER_TEMP/shared-prior.zip" -d "$P"
+        fi
+        git -C "$RUNNER_TEMP/shared-rules" rev-parse HEAD > "$P/rules-start-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.txt"
+        git rev-parse HEAD > "$P/numerical-source-head.txt"
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        sha256sum "$S/shared_raw_shoulder.cjs" "$S/cloud_shared_shoulder.py" "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" > "$P/inputs.sha256"
+    - name: Original orders 16 and 24, free equator and physical Cartesian readback
       timeout-minutes: 80
       run: |
-        ROOT="$RUNNER_TEMP/marked"
-        P="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
-        python -u "$P/held10_rule_command.py" --repo "$RUNNER_TEMP/marked-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$ROOT/prepare-rules.json" -- python -u -m held10_portable_main "$P/cloud_inner_shoulder.py" prepare --work "$ROOT" --port-zip "$ROOT/inner-port.zip"
-    - name: Save the authenticated wide input
-      uses: actions/upload-artifact@v4
-      if: ${{ always() }}
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/shared-shoulder"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-24.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 24
+    - uses: actions/upload-artifact@v4
+      if: always()
       with:
-        name: held10-wide-input-${{ github.run_id }}
-        path: |
-          ${{ runner.temp }}/marked/wide-inner
+        name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-24
+        path: ${{ runner.temp }}/shared-shoulder
+        retention-days: 90
         if-no-files-found: warn
-        compression-level: 1
-        retention-days: 90
-    - name: Keep completed reconstruction stages after a failure
-      uses: actions/upload-artifact@v4
-      if: ${{ failure() }}
+    - name: Original order 32, radial 440, physical Cartesian readback
+      timeout-minutes: 70
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/shared-shoulder"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-32.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 32
+    - uses: actions/upload-artifact@v4
+      if: always()
       with:
-        name: held10-wide-prepare-partial-${{ github.run_id }}-${{ github.run_attempt }}
-        path: |
-          ${{ runner.temp }}/marked/ready-trial
-          ${{ runner.temp }}/marked/ready-pair
-          ${{ runner.temp }}/marked/arc
-          ${{ runner.temp }}/marked/material
-          ${{ runner.temp }}/marked/shared
-          ${{ runner.temp }}/marked/rules-head.txt
-          ${{ runner.temp }}/marked/runtime.json
-          ${{ runner.temp }}/marked/canonical-math.json
-          ${{ runner.temp }}/marked/trial-rules.json
-          ${{ runner.temp }}/marked/prepare-rules.json
-          ${{ runner.temp }}/marked/pair-rules.json
+        name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-32
+        path: ${{ runner.temp }}/shared-shoulder
+        retention-days: 90
         if-no-files-found: warn
-        compression-level: 1
-        retention-days: 90
-  fit:
-    needs: prepare
-    if: ${{ always() && (needs.prepare.result == 'success' || inputs.prior_wide_run) }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 330
-    steps:
-    - uses: actions/setup-python@v5
-      with:
-        python-version: 3.12.16
-    - uses: actions/checkout@v4
-      with:
-        fetch-depth: 1
-        filter: blob:none
-        sparse-checkout: topics/visible-flex-held-10pct
-        persist-credentials: false
-    - uses: actions/download-artifact@v4
-      with:
-        repository: ${{ github.repository }}
-        run-id: ${{ inputs.prior_wide_run || github.run_id }}
-        github-token: ${{ github.token }}
-        name: held10-wide-input-${{ inputs.prior_wide_run || github.run_id }}
-        path: ${{ runner.temp }}/marked/wide-inner
-    - name: Prepare exact arithmetic path and read current instructions
+    - name: Original order 48, radial 660, physical Cartesian readback
+      timeout-minutes: 90
       run: |
-        ROOT="$RUNNER_TEMP/marked"
-        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
-        git worktree add --detach --no-checkout "$RUNNER_TEMP/fit-rules" HEAD
-        git -C "$RUNNER_TEMP/fit-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
-        git -C "$RUNNER_TEMP/fit-rules" checkout --detach HEAD
-        git -C "$RUNNER_TEMP/fit-rules" pull --rebase origin main
-        git -C "$RUNNER_TEMP/fit-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
-        git -C "$RUNNER_TEMP/fit-rules" rev-parse HEAD > "$ROOT/rules-head.txt"
-        S="$GITHUB_WORKSPACE/$TOPIC/scripts"
-        echo "PYTHONPATH=$S/resume_980f70e5:$S:$S/resume_a1252693/geometry:$S/resume_a1252693/twofold:$S/resume_a1252693/tail:$S/resume_605683e0/regular_prefix:$S/resume_closed" >> "$GITHUB_ENV"
-        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
-        python "$S/resume_980f70e5/held10_portable_math.py" --userbase "$RUNNER_TEMP/held10-portable"
-        echo "PYTHONUSERBASE=$RUNNER_TEMP/held10-portable" >> "$GITHUB_ENV"
-        echo "PYTHONPYCACHEPREFIX=$RUNNER_TEMP/held10-portable/pycache" >> "$GITHUB_ENV"
-        echo "HELD10_CANONICAL_MATH=1" >> "$GITHUB_ENV"
-        echo "NPY_DISABLE_CPU_FEATURES=AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL" >> "$GITHUB_ENV"
-    - name: Fit the actual 387/388 shoulder with every original support mode
-      timeout-minutes: 270
-      run: |
-        ROOT="$RUNNER_TEMP/marked"
-        P="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
-        python -u -m held10_portable_main "$P/held10_rule_command.py" --repo "$RUNNER_TEMP/fit-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$ROOT/fit-rules.json" -- python -u -m held10_portable_main "$P/cloud_inner_shoulder.py" fit --work "$ROOT" --label all32-m28 --modes 28 --radial 160 --quarter 96 --rounds 36
-    - name: Retain all actual controls and independent samples
-      uses: actions/upload-artifact@v4
-      if: ${{ always() }}
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/shared-shoulder"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-48.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 48
+    - uses: actions/upload-artifact@v4
+      if: always()
       with:
-        name: held10-wide-fit-${{ github.run_id }}-${{ github.run_attempt }}
-        path: |
-          ${{ runner.temp }}/marked/wide-inner
-          ${{ runner.temp }}/marked/fit-rules.json
-          ${{ runner.temp }}/marked/rules-head.txt
-        if-no-files-found: error
-        compression-level: 1
+        name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-48
+        path: ${{ runner.temp }}/shared-shoulder
         retention-days: 90
+        if-no-files-found: warn
+    - name: Original order 64, radial 900, physical Cartesian readback
+      timeout-minutes: 90
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/shared-shoulder"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/shared-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-64.json" -- python3 -u "$S/cloud_shared_shoulder.py" --scripts "$S" --joint "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" --out "$P" --equator free --linear-solver structured --through 64
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-shared-shoulder-${{ github.run_id }}-${{ github.run_attempt }}-64
+        path: ${{ runner.temp }}/shared-shoulder
+        retention-days: 90
+        if-no-files-found: warn

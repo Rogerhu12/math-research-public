@@ -27,9 +27,9 @@ def main():
     b=float(Q(inner['radius']));ends=np.array([float.fromhex(h) for h in meta['initialization_ends_hex']]);target=words(new_doc['port'],oo,ee);target[0][2*len(oo)]+=shift
     old=data['knots'];J=data['jets'];kn=np.unique(np.r_[old,sp]);lo,hi=sp[0],sp[-1];assert old[0]<=lo<hi<=old[-1] and np.all(np.diff(old)>0)
     S=BSpline(sp,np.eye(len(sp)-6),5,extrapolate=False);assert co.shape==(len(sp)-12,J.shape[1])
-    Q=SharedJetQuintic(old,J);at=np.searchsorted(kn,old);new=np.empty((3,J.shape[1],len(kn)));end=[]
+    rep=SharedJetQuintic(old,J);at=np.searchsorted(kn,old);new=np.empty((3,J.shape[1],len(kn)));end=[]
     for d in range(3):
-        prior=np.concatenate([Q(kn[j:j+48],d) for j in range(0,len(kn),48)],axis=1);prior[:,at]=J[d]
+        prior=np.concatenate([rep(kn[j:j+48],d) for j in range(0,len(kn),48)],axis=1);prior[:,at]=J[d]
         B=S(kn,d)[:,3:-3];B[(kn<lo)|(kn>hi)]=0.
         # All correction splines have zero value, first and second derivatives at both fit endpoints.
         assert np.all(B[(kn==lo)|(kn==hi)]==0)

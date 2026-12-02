@@ -1,5 +1,5 @@
 {
-  "stage": "verified_single_case_inputs",
+  "stage": "matched_original_rule_single_equilibrium",
   "previous_run": 46961473814,
   "previous_failure_sha256": "e399f9062d4843efc01ab4cd207791dce54061a4874df82b98fd0041ccf2aa6a",
   "original_math_source": "b12c86175c1abcac29da3103269ece02bc61310f",
@@ -14,5 +14,13 @@
   "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
   "bridge_sha256": "16685aafe3adf56c6a46539968172a1d1dd5d8c83d4cd5723120f4a7aac96d6d",
   "derived_G6_helper_sha256": "e28355073032d7486ea51546813a494586ac66be4b2c7242fcd72417e082c421",
-  "retry_driver_sha256": "bed426514976419f76698d44e46f27406065b3739017e239673a68f31e8e3349"
+  "retry_driver_sha256": "bed426514976419f76698d44e46f27406065b3739017e239673a68f31e8e3349",
+  "physical_exit_code": 0,
+  "original_physical_stage": "completed_G4_G6_and_angular_peak_check",
+  "state": {
+    "file": "destination_native_00.npy",
+    "sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+    "coefficients": 9070
+  },
+  "classification": "One independently relaxed L48 zero-amplitude point. Spatial observations require comparison."
 }

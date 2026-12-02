@@ -39,14 +39,14 @@ def main():
     for name in ('cap','grid','out'):p.add_argument('--'+name,type=Path,required=True)
     p.add_argument('--radial',type=int,default=55);p.add_argument('--modes',type=int,default=22)
     p.add_argument('--asub',type=int,default=1);p.add_argument('--rsub',type=int,default=6)
-    p.add_argument('--inner',type=Path,required=True);p.add_argument('--left',type=float);p.add_argument('--fft',type=int,default=768);p.add_argument('--iterations',type=int,default=110)
+    p.add_argument('--right',type=float);p.add_argument('--inner',type=Path,required=True);p.add_argument('--left',type=float);p.add_argument('--fft',type=int,default=768);p.add_argument('--iterations',type=int,default=110)
     p.add_argument('--powers',default='4,8,16,32,64')
     a=p.parse_args();meta=json.loads(a.grid.with_suffix('.json').read_bytes());assert sha(a.grid)==meta['arrays'] and sha(a.cap)==meta['cap']
     capmeta=json.loads(a.cap.with_suffix('.json').read_bytes());inner=json.loads(a.inner.read_bytes());assert sha(a.inner)==capmeta['inner_port']
-    with np.load(a.cap) as z:k=z['knots'];R=k[-1];left=k[0] if a.left is None else a.left;old=z['jets'];odd=z['odd'];even=z['even'];assert left==k[0]<R
+    with np.load(a.cap) as z:k=z['knots'];R=k[-1] if a.right is None else a.right;assert R in k;left=k[0] if a.left is None else a.left;old=z['jets'];odd=z['odd'];even=z['even'];assert left==k[0]<R
     with np.load(a.grid) as g:
         gr=g['knots'];th=g['theta'][:len(g['theta'])//4+1:a.asub];tix=np.arange(len(th))*a.asub
-        rr=np.unique(np.r_[np.flatnonzero(gr>=left)[::a.rsub],np.flatnonzero(gr>R-.012),len(gr)-1]);r=gr[rr]
+        rr=np.unique(np.r_[np.flatnonzero((gr>=left)&(gr<=R))[::a.rsub],np.flatnonzero((gr>R-.012)&(gr<=R)),np.flatnonzero(gr==R)]);r=gr[rr]
         G=g['target_Gram'][tix][:,rr];E=np.sqrt(G[:,:,0]);Azz=np.sqrt(G[:,:,2])
         x=g['source_s'][tix][:,rr]/E[...,None];y=g['source_theta'][tix][:,rr]/Azz[...,None]
     edges=np.array([.04,.03,.022,.016,.011,.008,.005,.003,.002,.001,.0005,.00025])

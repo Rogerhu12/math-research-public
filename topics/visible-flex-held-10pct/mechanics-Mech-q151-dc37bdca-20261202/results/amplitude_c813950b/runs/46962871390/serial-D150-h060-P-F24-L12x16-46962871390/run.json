@@ -1,0 +1,23 @@
+{
+  "run_id": "46962871390",
+  "source_commit": "3187739a1aedd4c0b277ca218dfdab673f79b34a",
+  "label": "serial-D150-h060-P-F24-L12x16-46962871390",
+  "stage": "progress",
+  "at_utc": "2026-12-02T23:41:31.754284+00:00",
+  "status": "running",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {
+    "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_checkpoint.json": "8a8558331e639df63036dfbf3a6467c4d730a8c7e58bb649f0452d94667a0c07",
+    "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_forward.json": "e87e0136c720454fd276884903f9eed362145b8c8e406adab2f9273d0096fe21",
+    "progress.json": "7959df9a95ce0e19ff0e14f9dfa366d11d1a4f6de9b86c14c04b83e6405d2263",
+    "serial_native_accepted_small.json": "ecf0b404fde9f90d27770cf222ab1c7044df583d129d344b59502f10def6a03d",
+    "states/D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_0000_forward_a0.0000000000.npy": "c28575cca3cc152fefd3ca4f5f4bce2ad5d100fd3ca39a4fefa42e92c6921090",
+    "states/D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_0001_forward_a7.5000000000.npy": "ceb838ac95c4a8816fea16fb892491bb9840156519e46bfff21eb6ace21455ac"
+  },
+  "copied_small_files": [
+    "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_checkpoint.json",
+    "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_forward.json",
+    "progress.json",
+    "serial_native_accepted_small.json"
+  ]
+}

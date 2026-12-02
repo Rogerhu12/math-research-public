@@ -1,0 +1,84 @@
+{
+  "attempt": "1",
+  "case": "contact-h020-fixed-free-family5-probe",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--h",
+      "0.2",
+      "--gap",
+      "fixed",
+      "--end",
+      "free",
+      "--nr",
+      "8",
+      "--nt",
+      "64",
+      "--K",
+      "6",
+      "--M",
+      "4",
+      "--contact-radial",
+      "24",
+      "--contact-angular",
+      "768",
+      "--penalty",
+      "8",
+      "--step",
+      "10",
+      "--gtol",
+      "2e-5",
+      "--maxiter",
+      "1500",
+      "--restarts",
+      "3",
+      "--stability",
+      "90,180,270,360",
+      "--family-step-deg",
+      "5"
+    ],
+    "name": "contact-h020-fixed-free-family5-probe",
+    "script": "contact_cycle_4f20805d.py"
+  },
+  "outputs": {
+    "cycle.json": {
+      "bytes": 273319,
+      "sha256": "77e856149a6fbc1de2b54a46ff5d80491cb89a9eb9acc448b6889e1859107ef5"
+    },
+    "states.npz": {
+      "bytes": 190319,
+      "npy_raw_payload_sha256": {
+        "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+        "d.npy": "4717e5fb82c0ee85a7c97d022f410990a62efa2492070e42385cfeab67afd619",
+        "metadata.npy": "6c059c6d7670b3b0a80bec275e3c57ae015f70f82a48d369701808b22dbecaf7",
+        "release_d.npy": "38723a2e5e8a17aa7950dc008209944e898f69a7bd10a23c839d341e935fd5ca",
+        "release_from_index.npy": "10d359b69274e0e04adb8e29d99428c5b6289bfcb99718f123252234ff5f831f",
+        "release_hand.npy": "f009323cd6e3dadaea063de6086addb9e741ca228f9812ba12581a2c03dcc195",
+        "release_rotvec_rad.npy": "a7b40927f717850793cedbc0eb2faf1fffa314202892c5170554bbe1157c08a0",
+        "release_shift_mm.npy": "324ed8ecd739c37dc1dd608e89f473e29d23adec4b31888f83b0379caf33be04",
+        "release_x.npy": "18ebe3e5692556a0a2c10ef27e88b2f3d6336007e53721352c1c8309d285e3eb",
+        "theta_deg.npy": "f3f714b8c035c16fa97517bfc248d0420e9118bb24c1fca7500965be814510eb",
+        "x.npy": "2372e55784a67c261f6ea78f0ff8484ba9cd5d3cc849d44c0b5b443bedcde508"
+      },
+      "sha256": "d05dd87c7232414688314f3c539d0fa094904d8f525379977b2f9e90a17189b1"
+    }
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "f00716f6c80c7079965af1b26ee7e3e234c4d5439b943f58ed59f3f0e4952dec",
+  "run_id": "46935118573",
+  "script_sha256": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "d0d27b4c2c5449a3249f6989d2590540999ca405"
+}

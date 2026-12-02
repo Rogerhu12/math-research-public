@@ -38,4 +38,4 @@ function generate(rawBytes,geoBytes,ctlBytes) {
  return {raw:hash(rawBytes),geometry:hash(geoBytes),control:hash(ctlBytes),arrays,radial:rat,base:T.base,jets,field,inner:port,outer:right,physical};
 }
 if(require.main===module){const [raw,geom,ctl,out]=process.argv.slice(2);const doc=generate(fs.readFileSync(raw),fs.readFileSync(geom),fs.readFileSync(ctl));fs.writeFileSync(out,JSON.stringify(doc)+'\n');}
-module.exports={generate,grid,words,hash};
+module.exports={generate,grid,words,hash,produce};

@@ -20,26 +20,35 @@ def stage_sealed_cycle(out,states,dest,case,level,run,source,label):
         raise ValueError('Missing or oversized sealed native segment manifest')
     raw=sealed.read_bytes();segment=json.loads(raw)
     cfg=segment.get('settings') or {}
-    if (segment.get('schema')!=1 or str(segment.get('run_id'))!=run or
+    schema=segment.get('schema')
+    if (schema not in (1,2) or str(segment.get('run_id'))!=run or
             segment.get('workflow_commit')!=source or cfg.get('case')!=case or cfg.get('level')!=level or
             not re.fullmatch(r'[a-f0-9]{40}',segment.get('numerical_source','')) or
             not re.fullmatch(r'[a-f0-9]{64}',segment.get('fingerprint',''))):
         raise ValueError('Sealed native segment identity differs from this worker')
     declared=segment.get('files_sha256') or {}
-    actual=sorted(out.glob('*.json'))+sorted(states.glob('*.npy'))
-    relative={str(path.resolve().relative_to(root)):path for path in actual if path.is_file()}
+    def members():
+        items=sorted(out.glob('*.json'))+sorted(states.glob('*.npy'))
+        if schema==2:
+            items+=sorted((root/'quadrature').glob('*'))
+            if (root/'phase_migration.json').is_file():
+                items.append(root/'phase_migration.json')
+        return [path for path in items if path.is_file()]
+    relative={str(path.resolve().relative_to(root)):path for path in members()}
     if set(relative)!=set(declared):
         raise ValueError('Sealed native segment file set changed')
     def verify():
-        observed=sorted(out.glob('*.json'))+sorted(states.glob('*.npy'))
-        if {str(path.resolve().relative_to(root)) for path in observed if path.is_file()}!=set(declared):
+        if {str(path.resolve().relative_to(root)) for path in members()}!=set(declared):
             raise ValueError('Sealed native segment file set changed during publication')
         if sealed.read_bytes()!=raw:
             raise ValueError('Sealed native segment manifest changed during publication')
         for name,path in relative.items():
             parts=Path(name).parts
-            if (len(parts)!=2 or parts[0] not in ('out','states') or
-                    path.is_symlink() or digest(path)!=declared[name]):
+            ordinary=len(parts)==2 and parts[0] in ('out','states')
+            witness=schema==2 and len(parts)==2 and parts[0]=='quadrature'
+            migration=schema==2 and parts==('phase_migration.json',)
+            if (not (ordinary or witness or migration) or path.is_symlink() or
+                    not re.fullmatch(r'[a-f0-9]{64}',declared[name]) or digest(path)!=declared[name]):
                 raise ValueError('Sealed native segment member differs: '+name)
     verify()
     journals=list(out.glob(f'{case}_{level}_serial_s*_checkpoint.json'))
@@ -52,6 +61,32 @@ def stage_sealed_cycle(out,states,dest,case,level,run,source,label):
             len(entries)!=segment.get('accepted_entries') or not entries or
             entries[-1].get('entry_sha256')!=segment.get('last_entry_sha256')):
         raise ValueError('Sealed trajectory and segment manifest differ')
+    if schema==2:
+        from amplitude_exact_axes_bridge_c813950b import CERTIFICATE, ARCHIVE
+        certificate_name='quadrature/'+CERTIFICATE
+        archive_name='quadrature/'+ARCHIVE
+        if certificate_name not in declared or archive_name not in declared:
+            raise ValueError('Sealed native quadrature witness is incomplete')
+        certificate=json.loads((root/certificate_name).read_bytes())
+        metadata=certificate.get('native_quadrature') or {}
+        witness=dict(npz_sha256=declared[archive_name],
+                     integration_sha256=metadata.get('integration_sha256'),
+                     peak_rule_sha256=metadata.get('peak_rule_sha256'))
+        if (certificate.get('npz_sha256')!=declared[archive_name] or
+                witness!=segment.get('grid_witness') or
+                any(not isinstance(value,str) or not re.fullmatch(r'[a-f0-9]{64}',value)
+                    for value in witness.values())):
+            raise ValueError('Sealed quadrature witness and segment identity differ')
+        migration_hash=segment.get('phase_migration_sha256')
+        has_migration='phase_migration.json' in declared
+        transitions=journal.get('numerical_source_transitions') or []
+        if (bool(transitions)!=has_migration or
+                (migration_hash and (not has_migration or migration_hash!=declared['phase_migration.json']))):
+            raise ValueError('Sealed phase migration membership differs')
+        if has_migration:
+            # Later segments inherit the epoch witness without repeating the source change.
+            if json.loads((root/'phase_migration.json').read_bytes())!=transitions[-1]:
+                raise ValueError('Sealed phase migration and trajectory lineage differ')
     prefix=journals[0].name.removesuffix('_checkpoint.json')
     source_json=[journals[0]]
     for leg in {entry['branch'] for entry in entries}:
@@ -84,7 +119,7 @@ def stage_sealed_cycle(out,states,dest,case,level,run,source,label):
             shutil.copyfile(path,dest/'post_seal'/path.name)
     (dest/'segment.json').write_bytes(raw)
     seal_hash=hashlib.sha256(raw).hexdigest()
-    metadata=dict(status='sealed_bundle_verified_and_read_only',segment_sha256=seal_hash,
+    metadata=dict(status='sealed_bundle_verified_and_read_only',segment_schema=schema,segment_sha256=seal_hash,
                 numerical_source=segment['numerical_source'],fingerprint=segment['fingerprint'],
                 accepted_entries=segment['accepted_entries'],sealed_members_verified=len(declared),
                 scalar_reader_sha256=digest(reader),derived_files_sha256=derived,

@@ -2,6 +2,34 @@
 
 ## 新增结论
 
+- [R255](results/R255-two-material-axis-constraints-on-the-same-original-cap-and-shoulder.md)：988d同词帽/肩真回代，双轴约1e−11、帽双坡RMS2.73352e−8、肩49行1.30400e−5；全N高尾和若干空间二jet仍反升，完整共同接缝未付。
+
+- [R254](results/R254-exact-cbb-shared-rim-and-quantified-true-slope-gap.md)：cbb自己的精确零旋转、零平移嵌入正K全环及真实双坡；外坡sup严格介于9.93e−8和1.700e−7，固定双高度精化不能消掉这条实体缝。
+
+- [R253](results/R253-continuous-transmission-residual-and-true-boundary-slopes.md)：同b0d6原两端和313/626网，跨窗原跳跃及谱角重求的全连续F降至1.225123e−6；真内/外Neumann差界4.338e−7/2.109e−6，外主缝仍由物理边界决定。
+
+- [R252](results/R252-cartesian-development-of-both-cap-ends-on-one-material-axis-system.md)：cbb同一内核、同一材料镜面和两整径线的真实Cartesian端读回；完整六jet及外两轴有号位置缺口已量出，实际单侧二导与端方程消元分开，仍未闭。
+
+- [R251](results/R251-entire-first-turn-for-two-reconstructed-equators.md)：R247两条实际新赤道分别在整个原首加速弧有精确全圆C²等距嵌入和全序列收敛；同K24形的实际角4→32与径64→128重求，末角差约5e−13，仅该首弧。
+
+- [R250](results/R250-complete-signed-body-residuals-in-the-original-angular-chart.md)：固定ξ图保全部对流，六个原Cartesian有号残差乘Jr²N²变成明确有限角多项式；原正交误差输运与精确Gram谱保持，无需内部逆映射。精确有理核对已付，实际全径角残差包围仍待。
+
+- [R249](results/R249-two-exact-inward-collars-and-one-material-frequency-cutoff.md)：3108及新cbb各自真实完整Cauchy领严格到.280；cbb明确另定义|k|>128归零的共同三维候选，自身576角精化重算，不能冒原3108固定输入收敛。
+
+- [R248](results/R248-a-fixed-common-rim-under-cauchy-and-interface-refinement.md)：3108同一空间词的Cauchy角径/初值精度对照及人工界面重求；174/186来自实际高尾，界面移动得到两不同场，完整重叠差已读，不混作同一闭场。
+
+- [R247](results/R247-free-equator-from-the-original-normal-curvature-trace.md)：由左M≡0、完整物理均值N=−1及自身N<0重建准确闭凸赤道；两实际K16/K24输入的严格材料弦界与dyadic均值修正已付，自己的完整肩几何及接缝仍待。
+
+- [R246](results/R246-exact-shared-rim-annulus-and-extended-positive-metric.md)：b0d6自己313/626严格嵌套原环，旋转异号给同一准确嵌入；全残差降至1.147212e−5，真内/外Neumann界2.035e−6/2.369e−6；原g正K严格延至.265，仍须空间接缝。
+
+- [R245](results/R245-fine-grid-cap-relinearization-and-two-shared-spatial-updates.md)：b0d6自身细网真Jac得到两条双方同词曲线，87e帽576双坡RMS1.30654e−7、肩33端量4.47070e−5；自己全部32新列已付，右N和Gram仍有退项，未闭。
+
+- [R244](results/R244-two-normal-components-of-the-common-spatial-rim-and-fine-polar-refinement.md)：共同三维曲线Z/平面法向20/32自由度，双方全部xyz逐字，帽三网与细极核、肩完整端及空间框真回代；多项端差下降，N全尾仍退，未闭。
+
+- [R243](results/R243-exact-embedded-joint-16-annulus-with-zero-Euclidean-periods.md)：joint16自身313全径格严格原下解及完整旋转异号，唯一零周期正K精确C²等距嵌入环；π对称消两平移及全局星形，两Neumann接缝仍欠。
+
+- [R242](results/R242-two-shared-material-rims-and-the-original-cap-shoulder-boundaries.md)：全部空间词相同的0/8/16曲线帽/肩原方程回代及真正双端，极核全域界另付；有限原行和端下降不冒完整闭族收敛。
+
 - [R241](results/R241-original-codazzi-residuals-to-the-entire-cartesian-joint.md)：原全角Codazzi残差及真实初端误差，经无指数损失的正交运输控制整肩Cartesian Gram；一个刚体放置控制六空间jet，三阶角残差给九材料jet。完整连续残差尚须实际付，不用投影/采样替代。
 
 - [R240](results/R240-an-exact-positive-Darboux-annulus-with-two-physical-angular-traces.md)：同R236两真实非恒角迹、一个内端相对高度下，原正K整环有严格凸精确Darboux解；实际有限正则跨窗与旋转的正能量单调已证。零旋转及两端共同空间斜率仍欠，区间含零不是零点证明。
@@ -13,9 +41,9 @@
 
 - [R237](results/R237-certified-material-jet-of-the-inner-analytic-cone.md)：真实内肩387/388二jet、九项全圈差、旧175空间三个不可消下界及准确左Hermite完成；完成增量以匹配有限端和自身基误差为条件，不冒整肩。
 
-- [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，原源待宿主恢复同步。
+- [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，五个原源码已由c43b39fe按原SHA同步。
 
-- [R235](results/R235-the-variable-polar-core-and-resolved-full-cap.md)：真实e293全帽保g*及同9ce5解析外锥，真cuff→R严格降至4.012377e−9、全部新几何和共二jet已付；必要原源/小控制待恢复原字同步，完整肩仍待。
+- [R235](results/R235-the-variable-polar-core-and-resolved-full-cap.md)：真实e293全帽保g*及同9ce5解析外锥，真cuff→R严格降至4.012377e−9、全部新几何和共二jet已付；九个原源码及唯一58KB控制e293已由de566841按原SHA同步，完整肩仍待。
 
 
 - [R234](results/R234-resolved-changed-rim-collar-with-exact-outer-cone.md)：9ce5自身255/256有限内端476b3和24跨整领，直接全域有理Gram及自身Wiener外接至同R224解析锥，完整领≤1.821925e−12、K≤.361134、support≥1.1449098；内圈可逐字接帽，不借R232解析内迹。

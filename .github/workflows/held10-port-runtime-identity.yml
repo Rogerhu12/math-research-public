@@ -1,0 +1,49 @@
+name: Match the scalar port runtime
+on:
+  push:
+    paths:
+      - .github/workflows/held10-port-runtime-identity.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/port_runtime_identity.cjs
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/port_runtime_driver.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  identify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/port_runtime_driver.py
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-joint-polar-edge/joint-16.json
+      - name: Pull and check current research rules
+        shell: bash
+        run: |
+          git fetch --depth=1 --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse FETCH_HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse FETCH_HEAD:$TOPIC/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse FETCH_HEAD > "$RUNNER_TEMP/port-rules.txt"
+      - name: Check elementary functions and exact initial Frenet words
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          python "$d/port_runtime_driver.py" --probe "$d/port_runtime_identity.cjs" --out "$RUNNER_TEMP/port-runtime.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-port-runtime-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/port-runtime.json
+            ${{ runner.temp }}/port-rules.txt
+          retention-days: 60

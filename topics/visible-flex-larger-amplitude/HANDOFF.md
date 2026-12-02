@@ -18,13 +18,13 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 
 - **Run159。** 19:08完整producer十二设计真完；唯一refine46722581554/PID2985自19:08:13，原g已freeze，F3未完、161 INACTIVE。05原raw15525289806保。[producer](notes/run159-free-caps-46596944893.json)。
 
-<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 41df8a8e2f435c2143b0a468b9f99396d335487f
+<!--run159-free-caps-->159 [original full budget](notes/run159-free-caps-46596944893.json) actual dual-README pull 030e429a867fac7e47c41de700806acead34a993
 
 - **Run161。** 原264列23496系数/三精度/32256×98与全部源参/父保，等159真F3，INACTIVE。[协议](../../.github/administrative/visible-larger-run161/run161-administration.md)。
 
 - **Run160。** 真unit10/46735761010/PID3834自20:20:04续原预算；父unit9 raw15535311828/ledger3260416B保。C1累计2560评/256split、1595负/709未决，完整证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。
 
-<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 359487ddcac1b0a46aa35c47982b8eac59757493
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 2d717837ca9e45e024c73bec6ab91bc07ff25fd6
 
 - **Run162完整失败。** 原3×33+65+17/五整mesh全付；科学3330 rc0、dense约.56176/floor=false。原raw15472967036/父15465355615保，不重跑。[结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。
 
@@ -40,7 +40,7 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 
 - **Run163。** 原00失联/无raw、十一真父保。A2=96ce38ca…/B=3cc7e5d7…；唯一恢复46722271888，20:23实际科学6430/D2 96/128，本次恢复D1已付；首bootstrap46721360622成功、CLI全原log待metadata整读。main首启INACTIVE。[协议](../../.github/administrative/visible-larger-run163/run163-lost-runner-recovery-administration.md)。
 
-<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 27a7ee2a27a9c41091f6057f635dfd692bb10984
+<!--run163-periodic-torus-->163 [original full budget](notes/run163-periodic-torus-46643287633.json) actual dual-README pull 0a7d4939c142bb6cf8b332f15b2f6f8a15f07e51
 
 ## 实际发布与容量
 
@@ -55,7 +55,7 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 - **160 unit2。** 全25203B reader log已读：科学3861 rc0、上传HTTP404、真ledger1232896B及256新/总768盒分记，未完。完整原件receipt见下。
 <!--run160-unit2-original-report-read--> Run160 unit2原run 46631625352的异常/ledger身份/worker状态三原小件已从真实恢复wrapper 46653663547的全核ZIP逐字送公开job log；[实际读取receipt](notes/run160-unit2-original-reports-46631625352/original-retrieval-receipt.json)仅存身份，未重跑科学/派发。
 
-<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull dc8cabef2e1cb1ed2cbb2fea0b0cf600b9f67088
+<!--run164-rank-one-torus-->164 [original full budget](notes/run164-rank-one-torus-46688370893.json) actual dual-README pull 41160e5a757bff2ee328e1d2b618be56ad4267f5
 
 - **R1288–90。** 1288只在原时间正则/截圈曲率半周期对称下迫全刚并有均曲率能量恒等式；无对称/C²仅连续未排。1289只排均厚嵌套薄donor宏动，宽肩仍开。1290付十波负K单支123L/10内离开，不付折返/glancing全逆。[全证索引](results/INDEX-after-R874.md)。
 
@@ -65,7 +65,7 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 
 - **R1291–96。** 原完整证明与限定见[索引](results/INDEX-after-R874.md)：1291一次初截圈修正，6jet/三world矩、reach≥.317、初g差<1.87e−5；比较场终Gram>1.8非共同g。1292同G rule双负肩真q SE3/小相位整法管；1293十波包络内整闭同g、reach>.30/δE>0，但位移<2.2e−6。1294正窗有限缩标对<2.015、±.317整法管/双正肩；1295固定内标条带[-π/4,1]真q/±.30；1296固定整正肩越外标、真q/±.316、距²≤2.8²−8τ。1292/94/95/96完整横返及宏幅皆未付，1295/96仍小τ。
 
-<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull a2815797084486123b4652e21b5ddebc04a58e27
+<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull c2539c272baec714827e79fd035a42f855b7220a
 
 - **最新发布。** 220–225实际main/全件核齐；223 RET116直接净29530B，224 RET99/128合69368B；225真46732652907七普通提交，84/94/142直接合95180B，末R1300 a579e927…20:14:12。各批不重计；220–225全job log待metadata整读。
 

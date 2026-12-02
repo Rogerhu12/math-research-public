@@ -1,0 +1,78 @@
+{
+  "identity": "Certify the released material triangulation as one normal sheet over the true analytic entropy torus",
+  "kind": "first-physical-entropy-normal-degree",
+  "source_script": "scripts/torsion_helix_entropy_native_normal_degree.py",
+  "source_git_blob": "b6e92d6b20cde62951e7ddc303bc41a2fe7bffdb",
+  "dependency_blobs": {
+    "scripts/torsion_helix_true_regular_ruling_frontier.py": "c456d277ce6ed888854cb27d4f2217e920fe6a65",
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752"
+  },
+  "artifacts": {
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "native": {
+      "run": 46933999156,
+      "job": 143650468312,
+      "artifact": 15636177616,
+      "bytes": 2783537,
+      "sha256": "6b63d479f422ffe0b79b7d98fa0c05ed21c4dfb5f84247ea9282330b6af7cbe0",
+      "summary_sha256": "c68a6bcd985b7607ea8318d72a4ac08beeadae111267c864340d70ddc3c56134"
+    }
+  },
+  "saved_states": {
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    },
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "native": {
+      "name": "corrected_native_skin.npz",
+      "sha256": "63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805"
+    }
+  },
+  "input_sha256": {
+    "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "regular": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce",
+    "finite": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f",
+    "native_return": "c68a6bcd985b7607ea8318d72a4ac08beeadae111267c864340d70ddc3c56134",
+    "native": "63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805"
+  },
+  "argv": [
+    "--graft",
+    "received/graft.json",
+    "--regular",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--finite",
+    "received/skin-states/exact_finite.npz",
+    "--native-return",
+    "received/native.json",
+    "--native",
+    "received/native-states/corrected_native_skin.npz",
+    "--output",
+    "result",
+    "--group-size",
+    "1/25",
+    "--budget",
+    "20000",
+    "--wall-seconds",
+    "240"
+  ],
+  "scope": "Restore the one corrected regular complex and the original physical indexed torus. Check connectivity and abstract manifold links, exact dyadic winding and the true entropy projection using certified mixed cells. Bound new work at 240 seconds (plus the current group); retain the exact frontier for any unresolved face. A full true shoulder atlas and an isometric through-family require subsequent physical exterior calculations."
+}
