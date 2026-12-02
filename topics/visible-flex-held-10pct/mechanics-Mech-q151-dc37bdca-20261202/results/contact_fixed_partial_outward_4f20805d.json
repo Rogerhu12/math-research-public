@@ -1,0 +1,470 @@
+{
+  "schema": "q151-saved-fixed-L2-outward-only-v1",
+  "source_parent_manifest": "parameters/contact_resume_parents_4f20805d.json",
+  "scope": "Native saved outward sweeps at h=0.6 mm and fixed waist sphere centers. Partial return data remain in the original checkpoints. No releases or fixed-state independent readback had been computed by these parents.",
+  "cases": [
+    {
+      "case": "contact-h060-fixed-free-L2",
+      "sources": {
+        "L1": {
+          "run_id": "46921753317",
+          "case": "contact-h060-fixed-free-L1",
+          "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+          "receipt": "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json",
+          "receipt_sha256": "9f5c8c7fc4d5b66e2488a811bee6af444a0b982e6422b38ac636c2dc4dbf18e4",
+          "cycle_sha256": "96d2adf1d63e023427541624af258f99ebdf29a474c596fab26c983fa8d41a2e",
+          "states_npz_sha256": "d39e35163de9744c1875040f7b202646a9e06dae1287328b7c11481a4b3e103a",
+          "readback_gzip_sha256": null,
+          "checks_observed": [
+            "official receipt",
+            "committed cycle JSON verified against its receipt"
+          ],
+          "artifact": {
+            "id": 15627858159,
+            "advertised_zip_sha256": "70348308a9b5c5d74a4d16bb073f3ae476a55475383fb7ad1c674cdda885b625",
+            "bytes": 204809
+          }
+        },
+        "L2": {
+          "run_id": "46926975423",
+          "case": "contact-h060-fixed-free-L2",
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "receipt": "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/run.json",
+          "receipt_sha256": "f4f8fdaa0074d8532e61c23ed660de7b2f7a52161394ca3e0f12186975fb1071",
+          "cycle_sha256": "5eecc8a5da5ffab3b180123c59850e2a0ec767ae4d831774a4f5ad6c33c5ebe5",
+          "states_npz_sha256": "84f9cc6a516eaefc6d3a1d742764dad1056d2aeeab65fbcd11d9156af9256cab",
+          "readback_gzip_sha256": null,
+          "checks_observed": [
+            "official receipt",
+            "committed cycle JSON verified against its receipt"
+          ],
+          "artifact": {
+            "id": 15657932637,
+            "advertised_zip_sha256": "d49b93fc55e39790692b8b640450b828daab0b7a892616af3b3cf384d23add27",
+            "bytes": 869603
+          }
+        }
+      },
+      "native_L2_outward_samples": 73,
+      "L1_outward_common_samples": 37,
+      "native_L2_outward_inconclusive_spectrum_indices": [
+        15,
+        21,
+        51,
+        57
+      ],
+      "metrics": {
+        "membrane_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.007539113707861899,
+          "L2_max_angle_deg": 119.99999999999999,
+          "L1_min": 0,
+          "L1_max": 0.009929062054442502,
+          "L1_L2_common_max_abs": 0.007046125606736844,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.7096466482032145
+        },
+        "bending_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.16707529401213259,
+          "L2_max_angle_deg": 270,
+          "L1_min": 0,
+          "L1_max": 0.15555593123192415,
+          "L1_L2_common_max_abs": 0.011519368314432649,
+          "common_worst_angle_deg": 270,
+          "common_peak_normalized": 0.06894716769791315
+        },
+        "shell_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.1680612925343708,
+          "L2_max_angle_deg": 270,
+          "L1_min": 0,
+          "L1_max": 0.15595191869355424,
+          "L1_L2_common_max_abs": 0.012109376909069991,
+          "common_worst_angle_deg": 270,
+          "common_peak_normalized": 0.07205333677053245
+        },
+        "total_potential_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.16834905085204996,
+          "L2_max_angle_deg": 90,
+          "L1_min": 0,
+          "L1_max": 0.1569519784436116,
+          "L1_L2_common_max_abs": 0.011397072408547065,
+          "common_worst_angle_deg": 90,
+          "common_peak_normalized": 0.06769905948898484
+        },
+        "drive_torque_Nm": {
+          "L2_min": -0.28240278948666087,
+          "L2_min_angle_deg": 119.99999999999999,
+          "L2_max": 0.28240319299086925,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": -0.20101660626971882,
+          "L1_max": 0.20101644172369929,
+          "L1_L2_common_max_abs": 0.14760169582985783,
+          "common_worst_angle_deg": 239.99999999999997,
+          "common_peak_normalized": 0.5226629850273333
+        },
+        "upper_drive_torque_Nm": {
+          "L2_min": -0.28240278948666087,
+          "L2_min_angle_deg": 119.99999999999999,
+          "L2_max": 0.28240319299086925,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": -0.20101660626971882,
+          "L1_max": 0.20101644172369929,
+          "L1_L2_common_max_abs": 0.14760169582985783,
+          "common_worst_angle_deg": 239.99999999999997,
+          "common_peak_normalized": 0.5226629850273333
+        },
+        "lower_drive_torque_Nm": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0,
+          "L2_max_angle_deg": 0,
+          "L1_min": 0,
+          "L1_max": 0,
+          "L1_L2_common_max_abs": 0,
+          "common_worst_angle_deg": 0,
+          "common_peak_normalized": 0
+        },
+        "projected_C_mm": {
+          "L2_min": -8.895307835819025,
+          "L2_min_angle_deg": 270,
+          "L2_max": 11.31938511838606,
+          "L2_max_angle_deg": 210.00000000000003,
+          "L1_min": -8.782868975133422,
+          "L1_max": 9.860627784424032,
+          "L1_L2_common_max_abs": 4.541880889937189,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.4012480220820315
+        },
+        "projected_S_mm": {
+          "L2_min": -11.055477370238401,
+          "L2_min_angle_deg": 250.00000000000003,
+          "L2_max": 11.055478025244726,
+          "L2_max_angle_deg": 290,
+          "L1_min": -9.811228248934974,
+          "L1_max": 9.811228554383375,
+          "L1_L2_common_max_abs": 2.750014817216675,
+          "common_worst_angle_deg": 280,
+          "common_peak_normalized": 0.24874680325329487
+        },
+        "projected_amplitude_ratio": {
+          "L2_min": 0.990868803296733,
+          "L2_min_angle_deg": 90,
+          "L2_max": 1.336761932457253,
+          "L2_max_angle_deg": 135,
+          "L1_min": 0.9784558128948319,
+          "L1_max": 1.177771638207058,
+          "L1_L2_common_max_abs": 0.23463541276945543,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.1755252054029887
+        },
+        "radius_R2_ratio": {
+          "L2_min": 0.9908376963517341,
+          "L2_min_angle_deg": 90,
+          "L2_max": 1.3362577410173826,
+          "L2_max_angle_deg": 135,
+          "L1_min": 0.978461007438376,
+          "L1_max": 1.1775254429517166,
+          "L1_L2_common_max_abs": 0.23425935382607666,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.1753100069210595
+        },
+        "max_surface_abs": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.00979112739872532,
+          "L2_max_angle_deg": 119.99999999999999,
+          "L1_min": 0,
+          "L1_max": 0.009594168000668288,
+          "L1_L2_common_max_abs": 0.0021608163068257327,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.2206912665753939
+        },
+        "plus_center_force_N": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 10.619686276385123,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": 0,
+          "L1_max": 10.930017748650089,
+          "L1_L2_common_max_abs": 5.165169256286244,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.4725673256042213
+        },
+        "minus_center_force_N": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 10.619681977084403,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": 0,
+          "L1_max": 10.930014369950802,
+          "L1_L2_common_max_abs": 5.165172674619599,
+          "common_worst_angle_deg": 320,
+          "common_peak_normalized": 0.4725677844321854
+        },
+        "plus_penetration_mm": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.051240447039088366,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": 0,
+          "L1_max": 0.20748204849771135,
+          "L1_L2_common_max_abs": 0.16582254950960085,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.799213959522045
+        },
+        "minus_penetration_mm": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.05124043723994198,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": 0,
+          "L1_max": 0.20748202058729426,
+          "L1_L2_common_max_abs": 0.16582253628847354,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.7992140033102615
+        }
+      }
+    },
+    {
+      "case": "contact-h060-fixed-sync-L2",
+      "sources": {
+        "L1": {
+          "run_id": "46921753317",
+          "case": "contact-h060-fixed-sync-L1",
+          "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+          "receipt": "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/run.json",
+          "receipt_sha256": "a0f20d8cf465a764a9b4d9b3d01f876b1972694cc5524f65ab94f3a5211dc2f4",
+          "cycle_sha256": "2eee0eabaa34fabfaf83c8b2f33b3b1e158e1cd9a43c9a66f8384b1b90194b9e",
+          "states_npz_sha256": "8c8694d7d5b031d14dfa625d680b09eb7177feb77fc125040bf9267896645415",
+          "readback_gzip_sha256": null,
+          "checks_observed": [
+            "official receipt",
+            "committed cycle JSON verified against its receipt"
+          ],
+          "artifact": {
+            "id": 15628726531,
+            "advertised_zip_sha256": "f9493b5f8620060e648bbe40050710542d7d1bced823ebda88d7e31121ecbcb0",
+            "bytes": 211349
+          }
+        },
+        "L2": {
+          "run_id": "46926975423",
+          "case": "contact-h060-fixed-sync-L2",
+          "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+          "receipt": "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json",
+          "receipt_sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23",
+          "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+          "states_npz_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+          "readback_gzip_sha256": null,
+          "checks_observed": [
+            "official receipt",
+            "committed cycle JSON verified against its receipt"
+          ],
+          "artifact": {
+            "id": 15656258014,
+            "advertised_zip_sha256": "e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+            "bytes": 592956
+          }
+        }
+      },
+      "native_L2_outward_samples": 73,
+      "L1_outward_common_samples": 37,
+      "native_L2_outward_inconclusive_spectrum_indices": [
+        15,
+        21,
+        51,
+        57
+      ],
+      "metrics": {
+        "membrane_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.007531566293359841,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": 0,
+          "L1_max": 0.009929348970971407,
+          "L1_L2_common_max_abs": 0.007047993036997408,
+          "common_worst_angle_deg": 220,
+          "common_peak_normalized": 0.7098142141647269
+        },
+        "bending_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.16707530087595795,
+          "L2_max_angle_deg": 90,
+          "L1_min": 0,
+          "L1_max": 0.15555593245396995,
+          "L1_L2_common_max_abs": 0.011519368421988002,
+          "common_worst_angle_deg": 90,
+          "common_peak_normalized": 0.06894716550916373
+        },
+        "shell_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.1680612928500756,
+          "L2_max_angle_deg": 90,
+          "L1_min": 0,
+          "L1_max": 0.1559519177603915,
+          "L1_L2_common_max_abs": 0.012109375089684099,
+          "common_worst_angle_deg": 90,
+          "common_peak_normalized": 0.07205332580945126
+        },
+        "total_potential_J": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.16834905085314283,
+          "L2_max_angle_deg": 270,
+          "L1_min": 0,
+          "L1_max": 0.1569519784435202,
+          "L1_L2_common_max_abs": 0.011397072409622622,
+          "common_worst_angle_deg": 270,
+          "common_peak_normalized": 0.06769905949493421
+        },
+        "drive_torque_Nm": {
+          "L2_min": -0.28254900811219796,
+          "L2_min_angle_deg": 300,
+          "L2_max": 0.28254885007792835,
+          "L2_max_angle_deg": 59.99999999999999,
+          "L1_min": -0.20112318037078397,
+          "L1_max": 0.20112306051386558,
+          "L1_L2_common_max_abs": 0.14773888333495902,
+          "common_worst_angle_deg": 300,
+          "common_peak_normalized": 0.5228787894958494
+        },
+        "upper_drive_torque_Nm": {
+          "L2_min": -0.14639137475015873,
+          "L2_min_angle_deg": 119.99999999999999,
+          "L2_max": 0.14638955008463206,
+          "L2_max_angle_deg": 59.99999999999999,
+          "L1_min": -0.12372905211104039,
+          "L1_max": 0.12373008974202951,
+          "L1_L2_common_max_abs": 0.04611826659223246,
+          "common_worst_angle_deg": 230,
+          "common_peak_normalized": 0.31503404261993556
+        },
+        "lower_drive_torque_Nm": {
+          "L2_min": -0.13615860531403423,
+          "L2_min_angle_deg": 300,
+          "L2_max": 0.1361603233353464,
+          "L2_max_angle_deg": 239.99999999999997,
+          "L1_min": -0.09649410222663843,
+          "L1_max": 0.09649088320627895,
+          "L1_L2_common_max_abs": 0.11676521773370804,
+          "common_worst_angle_deg": 239.99999999999997,
+          "common_peak_normalized": 0.8575568482319879
+        },
+        "projected_C_mm": {
+          "L2_min": -8.895307896204102,
+          "L2_min_angle_deg": 90,
+          "L2_max": 11.31761761587905,
+          "L2_max_angle_deg": 29.999999999999996,
+          "L1_min": -8.782868998324417,
+          "L1_max": 9.860667054169296,
+          "L1_L2_common_max_abs": 4.542432811880787,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.401359452673819
+        },
+        "projected_S_mm": {
+          "L2_min": -11.056338002499905,
+          "L2_min_angle_deg": 250.00000000000003,
+          "L2_max": 11.056338016170805,
+          "L2_max_angle_deg": 290,
+          "L1_min": -9.811287050079878,
+          "L1_max": 9.811287106950648,
+          "L1_L2_common_max_abs": 2.7508205501198457,
+          "common_worst_angle_deg": 280,
+          "common_peak_normalized": 0.24880033028083476
+        },
+        "projected_amplitude_ratio": {
+          "L2_min": 0.9908688036121515,
+          "L2_min_angle_deg": 270,
+          "L2_max": 1.3369128812115407,
+          "L2_max_angle_deg": 135,
+          "L1_min": 0.9784558391335365,
+          "L1_max": 1.1777986538573122,
+          "L1_L2_common_max_abs": 0.23477834024292377,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.17561229571680267
+        },
+        "radius_R2_ratio": {
+          "L2_min": 0.9908376968341368,
+          "L2_min_angle_deg": 270,
+          "L2_max": 1.3364083754791243,
+          "L2_max_angle_deg": 135,
+          "L1_min": 0.9784610340054335,
+          "L1_max": 1.1775523419925105,
+          "L1_L2_common_max_abs": 0.23440196149787895,
+          "common_worst_angle_deg": 119.99999999999999,
+          "common_peak_normalized": 0.17539695634864755
+        },
+        "max_surface_abs": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.00979528476644733,
+          "L2_max_angle_deg": 300,
+          "L1_min": 0,
+          "L1_max": 0.009594824264186329,
+          "L1_L2_common_max_abs": 0.0021643849064510627,
+          "common_worst_angle_deg": 300,
+          "common_peak_normalized": 0.22096191770400847
+        },
+        "plus_center_force_N": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 10.626937446430235,
+          "L2_max_angle_deg": 300,
+          "L1_min": 0,
+          "L1_max": 10.92998391008189,
+          "L1_L2_common_max_abs": 5.166636476205961,
+          "common_worst_angle_deg": 320,
+          "common_peak_normalized": 0.47270302671170644
+        },
+        "minus_center_force_N": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 10.626933974149981,
+          "L2_max_angle_deg": 119.99999999999999,
+          "L1_min": 0,
+          "L1_max": 10.929979995165002,
+          "L1_L2_common_max_abs": 5.166641490899738,
+          "common_worst_angle_deg": 220,
+          "common_peak_normalized": 0.472703654826931
+        },
+        "plus_penetration_mm": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.051257211169193795,
+          "L2_max_angle_deg": 300,
+          "L1_min": 0,
+          "L1_max": 0.2074416654473854,
+          "L1_L2_common_max_abs": 0.16586288617145684,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.7995639921890503
+        },
+        "minus_penetration_mm": {
+          "L2_min": 0,
+          "L2_min_angle_deg": 0,
+          "L2_max": 0.051257195989666826,
+          "L2_max_angle_deg": 119.99999999999999,
+          "L1_min": 0,
+          "L1_max": 0.20744162450681003,
+          "L1_L2_common_max_abs": 0.16586289363492313,
+          "common_worst_angle_deg": 140,
+          "common_peak_normalized": 0.7995641859692343
+        }
+      }
+    }
+  ],
+  "curve_csv": {
+    "file": "contact_fixed_partial_outward_4f20805d.csv",
+    "bytes": 70386,
+    "sha256": "484aa266f15afedc99e94d4053f2f0bc3d04802129037b872321868ecdb3cd8f"
+  }
+}
