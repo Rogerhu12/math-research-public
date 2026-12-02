@@ -203,6 +203,7 @@ def main():
     parser.add_argument("--rms",action="store_true",help="Fix the actual central label radius and solve for the two-end load scalar")
     parser.add_argument("--eta",type=float,default=1.);parser.add_argument("--offset",type=float,default=.3167)
     parser.add_argument("--tol",type=float,default=3e-5);parser.add_argument("--maxnodes",type=int,default=513)
+    parser.add_argument("--price",type=float,nargs="+",help="Store physical fields only for the selected accepted amplitudes")
     parser.add_argument("--amplitudes",type=float,nargs="+",default=[.002,.01,.04,.08,.15,-.002,-.01,-.04,-.08,-.16])
     a=parser.parse_args()
     family=importlib.import_module("3f95_short_waist_complete_metric_jets").Waist(reference=a.reference)
@@ -243,7 +244,8 @@ def main():
         info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
         if not sol.success:continue
         accepted[sign]=sol
-        problem.positions(sol,amp,i,info);save()
+        if a.price is None or amp in a.price:
+            problem.positions(sol,amp,i,info);save()
     if not info["positions"]:raise RuntimeError("no physical BVP continuation converged")
 
 
