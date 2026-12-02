@@ -1,0 +1,21 @@
+{
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "rim": "ba6c35c427e7460618c4a5b90fa2fffac54614ddf2189b60f3832237a6418fc1",
+  "meridian": "96f07684935e1efb4fa3d29921d69b62a90bcc30d41e3b73c152260fbf682947",
+  "pole_height": "6/5",
+  "direct_radius_upper": 1.2591898457239403,
+  "direct_support_lower": 1.148122925970749,
+  "geodesic": {
+    "cap_intrinsic_rim_distance_upper": 0.29530654089295655,
+    "cap_principal_curvature_bound": 3.326396670822303,
+    "angle_upper": 0.9823066944983809,
+    "relative_height_upper": 0.1536045372731304,
+    "monotone_up_to_height_bound": true,
+    "radius_upper": 1.4825331332211729,
+    "support_lower": 0.17504721971526446,
+    "reach_support_threshold_upper": 0.30062560150193834,
+    "support_test": false,
+    "hypotheses": "Cap own rim or same-position/same-normal registered rim, curvature and shortest induced-metric distance bounds on the entire cap."
+  },
+  "scope": "Placement of this finite polar cap at the chosen Cartesian origin."
+}

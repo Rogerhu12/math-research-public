@@ -1,0 +1,12 @@
+{
+  "artifact": 15605992383,
+  "run": 46886233458,
+  "source_commit": "d121a811e93f7c4ddafd7bf4d6002b15553375f4",
+  "zip_bytes": 2077043,
+  "zip": "704ffe113aee6d036cd661508faede8b090d74dd36779b1ead532286a62be671",
+  "inner_tar": "a748edd5519d91f6c4e4e9215f26a6bdc84a1a38a62d320b8393b817a085e592",
+  "all_original_json_members": 46,
+  "checkpoint": "970d3812b19b3f42c3b9321f9b50da988f6ca431d430c03a6f3ff91674bc521a",
+  "root_position": "3bebb9fcef3fed0b95e4ab689c85d1a43eb4dedebec252b3f51abd548bb0fbdc",
+  "root_atlas_exact_rational_inclusion": true
+}

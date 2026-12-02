@@ -1,0 +1,35 @@
+{
+  "registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "source": "aec8043ada40133b669f18ce9eadaf83d1e2a2d643b770c77528221b7f3a6208",
+  "atlas": {
+    "physical_sha": "83686ff61f197e6f0eb7e41e383d18197f0573e98b4227aed56036d105951870",
+    "fixed_target_sha": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b",
+    "rs_hex": "-0x1.fef4cb8caf3dep-1",
+    "rs_exact": "-4494418537445871/4503599627370496",
+    "rss": "0",
+    "s_r_exact": "-4503599627370496/4494418537445871",
+    "s_r_squared_exact": "20282409603651670423947251286016/20199797989737082144220254948641",
+    "v1_sr_hex": [
+      "-0x1.0085e017bbaaep+0",
+      "-0x1.0085e017bbaabp+0"
+    ],
+    "v1_squared_hex": [
+      "0x1.010c063214281p+0",
+      "0x1.010c063214283p+0"
+    ],
+    "both_contained": true
+  },
+  "normalized_first_jet_difference_upper": 0.0004290149543299618,
+  "endpoint_metric_max_upper": 7.963179850700164e-09,
+  "interpolated_metric_error_upper": 5.397663761038496e-08,
+  "normalized_second_jet_difference_upper": 0.0039297159643260455,
+  "normalized_shoulder_second_Frobenius_upper": 5.873918407743939,
+  "normal_difference_from_each_endpoint_upper": 0.0006067187832486261,
+  "principal_curvature_upper": 3.333892794089384,
+  "support_lower": 1.2307776678076672,
+  "origin_radius_upper": 1.2564813515668651,
+  "extra_first_derivative_margin_lower": 4.730115565590546e-07,
+  "scope": "All positions, first and second jets obtained by a constant convex combination of the two real seam traces at each angle. A collar with varying weight or actual interior and a global embedding require separate estimates."
+}

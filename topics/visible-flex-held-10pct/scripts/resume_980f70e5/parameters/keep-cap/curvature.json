@@ -1,0 +1,35 @@
+{
+  "field_sha256": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry_sha256": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "cartan_sha256": "9006fbe79bd160c5c8aebdd9dc5116fd7ccac9795e91ec7b8fd1a9274e2266ae",
+  "physical_radius_height_jets_sha256": "7f9b2a4dee488f66096f14b5e39224973a527e95f40023dc78c50ac0e441c9cb",
+  "nodes": 977,
+  "modes": 32,
+  "sub": 3,
+  "quarter": 1024,
+  "micro_and_regular_hessian": [
+    3.3257825467091036,
+    0.5770931938693414
+  ],
+  "micro_and_regular_formal_shape": [
+    3.3257825508180114,
+    0.5838956696999391
+  ],
+  "max_abs_wprime": [
+    2.9851357787012383,
+    0.406467938907445
+  ],
+  "max_abs_w_over_r": [
+    2.4442201054556882,
+    0.43316797978064825
+  ],
+  "fr_correction_over_r": 0.1387968486073099,
+  "ftheta_over_r2": 0.12623023922188947,
+  "chi_over_r": 9.250734876941439e-06,
+  "dtheta_chi_over_r": 0.0011958766333260617,
+  "V_over_r2": 4.635023189690817e-06,
+  "dtheta_V_over_r2": 0.0006045277632320825,
+  "frame_shape_error": 0.0006415886372471688,
+  "continuous_actual_absolute_principal": 3.3264241659441725,
+  "scope": "R160 circular horizontal initial frame on the finite positive-radius annulus; both initial values and angular derivatives included. Full surface reach additionally needs collars, remaining pieces and global normal chords."
+}

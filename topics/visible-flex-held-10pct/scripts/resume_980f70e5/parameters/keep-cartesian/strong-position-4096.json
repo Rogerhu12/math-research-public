@@ -1,0 +1,35 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "cap": "de58f69571f7980c8c900b374c439457152a200ee29389c00d5f008ef3e31cfb",
+  "tensor": "112e276af632280ebe885c3b3375450f33bb0ce54984f3a6d8383477ab3c03c2",
+  "registration": "0a959fd5357804a38266027c88573793ed80553dc994325dc79c1f3d61c93071",
+  "axes": "8b33f15e5be0e90f11de8a9c0149a136f75b9ae4ed0917feb76cc2158e18acee",
+  "source": "7fca90bc7d67dbb6fea418b8afca1a0abef98995021bd83e9cf7679591dbda7e",
+  "quadrant_boxes": 4096,
+  "physical_axis_offsets": [
+    [
+      3.4868915149767086e-06,
+      3.486891516241008e-06
+    ],
+    [
+      -3.4625039855391045e-06,
+      -3.4625039787614387e-06
+    ]
+  ],
+  "relative_frame_angle_upper": 2.2307391968576793e-05,
+  "cartesian_position_sup_upper": 3.4915248482884595e-06,
+  "worst_quadrant_box": 80,
+  "bounding_fixed_coordinates_at_worst": [
+    [
+      3.4719958607227205e-06,
+      3.491524783351785e-06
+    ],
+    [
+      -6.733914280441114e-10,
+      4.5870058951229014e-10
+    ]
+  ],
+  "rigid_motion_independent_C0_lower": 3.4868915149767086e-06,
+  "scope": "Fixed Cartesian material registration for these actual cap and shoulder traces. The two antipodal material chord length differences give placement-independent lower bounds."
+}

@@ -1,0 +1,41 @@
+{
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "curvature_sub": 3,
+  "quarter": 1024,
+  "root": "08f153c5b7e00c37b6e4328e669d4887dfb737d461db4d71bc7c3bdb656c311f",
+  "cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+  "quad_return": "4989e5079ca846f2fea24753fcbfd5e7627382ba8bdf31714a644cfb7ba78047",
+  "input": "8312de1d3fcb75ff2dca5868b52739f5e522d02ef60f7109ed4e5c6191899e1e",
+  "output": "e8515c44b372adcce614f4032295ff3840556832b3bf1cb13db7078bf05d3080",
+  "template_certificate": "e98632f7e8f5936ec09019210cb866ce930d1caa240328ab786b565cb33fe4dd",
+  "cartan": "9006fbe79bd160c5c8aebdd9dc5116fd7ccac9795e91ec7b8fd1a9274e2266ae",
+  "curvature": "448a1d806e3eda2ad8c922638a33b9040c9eabe0e6f716aab513cea91c91b397",
+  "deep": "e6f243400a8fbd3e432ee25dd1a01ad9dc0aa55d7ca9feb3d1c75e1c0aeaacdb",
+  "splice": "ed63d181b8a527aa8e0f5215c3642624eb02e16cd72ac6599545dd4be3e3e6ea",
+  "registered": "fbc67f84f7f1441cdc44b559b20d3a554af3b64677c5a5ab3c78132a9af4c423",
+  "metric_upper": 7.963179850700162e-09,
+  "K_upper": 3.326396670822303,
+  "positive_fixed_cuff": [
+    "83330009783213868095007963940160322221202328125974453175490931208503455239599/3783721298156370688539099573665047932356087074171004058644956349008139883911428169134234625444593623520268779520",
+    "16666001956642773619001592788032064444240465625194890635098186361796681111133/756744259631274137707819914733009586471217414834200811728991269801627976782285633826846925088918724704053755904"
+  ],
+  "left_vertical_twojet": true,
+  "right_vertical_twojet": true,
+  "physical_radial_jet": true,
+  "polar_horizontal_radius_upper": 0.29561519114425544,
+  "polar_absolute_height_upper": 0.02399784572483034,
+  "polar_containing_radius_upper": 0.2965876562412661,
+  "horizontal_unit_normal_upper": 0.08117933933990201,
+  "upward_unit_normal_lower": 0.9966995108177473,
+  "support_affine_origin_below_pole": {
+    "minimum_vertical_offset": 0.02399784572483034,
+    "offset_coefficient_lower": 0.9966995108177473,
+    "subtracted_constant_upper": 0.047916487010547675
+  },
+  "radial_length_from_first_shared_knot_to_rim_upper": 0.29561519114425544,
+  "absolute_height_change_from_first_shared_knot_to_rim_upper": 0.02399784572483034,
+  "frame": "X+iY=e^{i theta}(r+C), radial direction=e^{i(theta+phi)}, C=phi=0 on the fixed disk. No constant plane translation.",
+  "field_scope": "One finite reconstructed C2 polar disk with its own exact metric target and frame; the physical outer shoulder seam is open."
+}

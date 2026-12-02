@@ -1,0 +1,15 @@
+{
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "root": "08f153c5b7e00c37b6e4328e669d4887dfb737d461db4d71bc7c3bdb656c311f",
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "gates": {
+    "metric": true,
+    "curvature": true,
+    "support": true,
+    "two_jet": true
+  },
+  "metric": 7.963179850700162e-09,
+  "curvature": 3.326396670822303,
+  "support": 1.148122925970749,
+  "scope": "Complete finite keep polar disk in its own placement. The measured outer shoulder seam remains a separate condition."
+}
