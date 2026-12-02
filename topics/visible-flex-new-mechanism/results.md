@@ -285,3 +285,5 @@
 - [两个真螺旋上的五标点能分离动态注册端面的整像](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)：c163ce已根/exact核，任意C²背景亦可；20fab首实际标签检查已配置，不能替代全时共g载体。
 
 - [R935 首次非空仿射场及首共同G/真实LC接续](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：run46964156251的三层真实父，选同load细5579a531，b89/500首发；原误差/宏幅未过，不以新候选g冒固定g收敛。
+
+- [R935 首次真实三组非空 affine 场及共同 G/真 LC 续算](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)：实返46964156251；细场 Gram .002567419、材料比 .01164173，未达；只读取实际5579a531后续。
