@@ -65,7 +65,7 @@ void write_point(Skin& skin,Point p,const std::map<Key,int>& input,std::ofstream
   }
   out<<p.x()<<' '<<p.y()<<' '<<p.z()<<' '<<n.x()<<' '<<n.y()<<' '<<n.z();
   for(auto k:ids)out<<' '<<k;
-  out<<'\n';
+  out<<' '<<std::sqrt(raw.squared_length())<<'\n';
 }
 
 int main(int argc,char** argv) {
