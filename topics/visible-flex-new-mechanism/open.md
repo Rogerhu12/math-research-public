@@ -99,3 +99,8 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 [宏幅实返及闭皮修复](notes/2026-12-02-actual-macro-drive-and-full-skin-build-recovery.md)：58真材比.11426但Gram6.508，不能用小分子替代2C/(S·area)。先读实际S全时及反射轴点，再改归一化全方程；另固定原非轴50R，锚定核/正积因子/全三分量反射X20/32和真实闭合同时读。闭皮CGAL第一次编译失败科学0，改公开类型立即继续。[固定标记双调和图](results/marked-harmonic-full-metrics-and-their-material-derivative.md)给全g等价及Jac，不以有限cochain冒平滑全族。
 
 Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853/全XYZ规则极验证，线性根不代有限族。两端只算新2侧，旧.5所有物理诊断只读；须真分支异号及误差控制后才可夹连续根。
+
+
+## 2026-12-02：真首模改善、两侧O5与完整材料失配
+
+[实际四返回](notes/2026-12-02-actual-flat-pole-opposite-work-and-full-material.md)及[必要小态](computations/flat-pole-and-physical-work-actual-states-20261202.json)保全部费用/hash。新平顶index3通过局部κ及整正腰窗浮数充分量、固定beta首模精化，仍须全reach/连续根/宏帽；[真实二阶与三阶共振](results/R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md)给完整条件式二/三jet，继续联合C32=0和全非线性。两新连续谱侧O5趋−662.690/+331.346，需真正新内点及误差控制，未宣称严格零根。kernelCartesian仍Gram.02876；宏态接真实S/物理curl。闭皮大材料位移虽>.3D，Gram约6且法向翻片/耦合违反jet，接全g图与合法速度，不能将其认定完成。
