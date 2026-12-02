@@ -1,0 +1,31 @@
+{
+  "run_id": "46922258110",
+  "source_commit": "d2f636f3167f32017671343f4e08d6e1c60cee25",
+  "case": "H150-h080",
+  "level": "L24x32",
+  "mode": "fixed",
+  "label": "H150-h080-L24x32-a90",
+  "at_utc": "2026-12-02T16:08:30.554796+00:00",
+  "elapsed_s": 119.239105879,
+  "process_returncode": 1,
+  "output_lines": 44,
+  "last_output": [
+    "                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/q151-frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/run_amplitude.py\", line 67, in fixed",
+    "    x,extra=check_fixed_minimum(model,x,alpha,fraction,",
+    "            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/q151-frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_orientation.py\", line 82, in check_fixed_minimum",
+    "    inertia = stable_tangent(H,system.rows,model.reference_hessian)",
+    "              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/q151-frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_stability.py\", line 143, in stable_tangent",
+    "    spec = constrained_spectrum(H,B,W)",
+    "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/q151-frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_stability.py\", line 128, in constrained_spectrum",
+    "    v,_,method = _projected_modes(H,B,W,n_modes)",
+    "                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+    "  File \"/home/runner/work/_temp/q151-frozen/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_stability.py\", line 120, in _projected_modes",
+    "    raise ArithmeticError(\"projected eigenprobe residual exceeds tolerance\")",
+    "ArithmeticError: projected eigenprobe residual exceeds tolerance"
+  ],
+  "status": "progress only; not acceptance"
+}
