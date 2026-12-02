@@ -1,0 +1,244 @@
+name: Held10 signed Gram target, original endpoint, measured shoulder and fresh native directions
+'on':
+  workflow_dispatch: {}
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-980f70e5-half-gram-return.yml
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-980f70e5-half-gram-target
+  cancel-in-progress: false
+jobs:
+  original:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      P: topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 65d826c95a1bf905e9048421c68b07edaf32a563
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - name: Read both current research instructions
+      run: 'mkdir -p "$RUNNER_TEMP/gram-return"
+
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/gram-return/rules-read-heads.txt"
+
+        '
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15490943896'
+        run-id: '46653501996'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/reference
+    - name: Restore the measured half-center 45-column archive and original source archive
+      timeout-minutes: 12
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: "python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0\nfor pair in 15589554169:center-paid 15612126769:half-paid;\
+        \ do\n  artifact=${pair%%:*}\n  name=${pair#*:}\n  curl --fail --silent --show-error --location --retry 4 --retry-all-errors -H \"Authorization:\
+        \ Bearer $GH_TOKEN\" -H \"Accept: application/vnd.github+json\" \"$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$artifact/zip\"\
+        \ -o \"$RUNNER_TEMP/$name.zip\"\ndone\n"
+    - name: Authenticate both complete signed archives and the selected physical half center
+      id: setup
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase restore --watch-rules
+    - name: Reproduce the signed target with authentic complete physical Newton rows and save every trial
+      id: ring
+      if: ${{ !cancelled() && steps.setup.outcome == 'success' }}
+      timeout-minutes: 145
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase ring --watch-rules
+    - name: Pack the earned ring state with its original links
+      id: pack_ring
+      if: ${{ always() && (steps.ring.outcome == 'success' || steps.ring.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint ring
+    - name: Publish the ring checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_ring.outcome == 'success' }}
+      with:
+        name: held10-half-gram-ring-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-ring.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-ring.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Solve the original shoulder with this exact annulus height and metric
+      id: shoulder
+      if: ${{ !cancelled() && steps.ring.outcome == 'success' }}
+      timeout-minutes: 40
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase shoulder --watch-rules
+    - name: Pack the earned shoulder state with its original links
+      id: pack_shoulder
+      if: ${{ always() && (steps.shoulder.outcome == 'success' || steps.shoulder.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint shoulder
+    - name: Publish the shoulder checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_shoulder.outcome == 'success' }}
+      with:
+        name: held10-half-gram-shoulder-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-shoulder.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-shoulder.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Solve all 1152 original stages and save the complete fresh final F/J
+      id: native
+      if: ${{ !cancelled() && steps.ring.outcome == 'success' }}
+      timeout-minutes: 85
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase native --watch-rules
+    - name: Pack the earned native state with its original links
+      id: pack_native
+      if: ${{ always() && (steps.native.outcome == 'success' || steps.native.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint native
+    - name: Publish the native checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_native.outcome == 'success' }}
+      with:
+        name: held10-half-gram-native-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-native.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-native.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Compute the binary128 all-node tangent and physically reenter its true cut
+      id: quad
+      if: ${{ !cancelled() && steps.native.outcome == 'success' }}
+      timeout-minutes: 65
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase quad --watch-rules
+    - name: Pack the earned quad state with its original links
+      id: pack_quad
+      if: ${{ always() && (steps.quad.outcome == 'success' || steps.quad.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint quad
+    - name: Publish the quad checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_quad.outcome == 'success' }}
+      with:
+        name: held10-half-gram-quad-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-quad.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-quad.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Solve every original one-sided shoulder direction
+      id: single
+      if: ${{ !cancelled() && steps.shoulder.outcome == 'success' }}
+      timeout-minutes: 45
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase single --watch-rules
+    - name: Pack the earned single state with its original links
+      id: pack_single
+      if: ${{ always() && (steps.single.outcome == 'success' || steps.single.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint single
+    - name: Publish the single checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_single.outcome == 'success' }}
+      with:
+        name: held10-half-gram-single-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-single.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-single.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Bind the verified one-sided shoulder to the actual high precision exterior
+      id: bind
+      if: ${{ !cancelled() && steps.quad.outcome == 'success' && steps.single.outcome == 'success' }}
+      timeout-minutes: 15
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase bind --watch-rules
+    - name: Pack the earned bind state with its original links
+      id: pack_bind
+      if: ${{ always() && (steps.bind.outcome == 'success' || steps.bind.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint bind
+    - name: Publish the bind checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_bind.outcome == 'success' }}
+      with:
+        name: held10-half-gram-bind-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-bind.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-bind.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
+    - name: Evaluate all 45 physical directions at the accepted new center
+      id: columns
+      if: ${{ !cancelled() && steps.bind.outcome == 'success' }}
+      timeout-minutes: 50
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase columns --watch-rules
+    - name: Pack the earned columns state with its original links
+      id: pack_columns
+      if: ${{ always() && (steps.columns.outcome == 'success' || steps.columns.outcome == 'failure') }}
+      run: python -u "$TOPIC/scripts/resume_980f70e5/gram_return.py" --work "$RUNNER_TEMP" --out "$RUNNER_TEMP/gram-return" --target "$P/half-gram-target.json"
+        --design "$P/half-gram-design.json" --phase archive --checkpoint columns
+    - name: Publish the columns checkpoint
+      uses: actions/upload-artifact@v4
+      if: ${{ always() && steps.pack_columns.outcome == 'success' }}
+      with:
+        name: held10-half-gram-columns-${{ github.run_id }}-${{ github.run_attempt }}
+        path: '${{ runner.temp }}/gram-return/checkpoint-columns.tgz
+
+          ${{ runner.temp }}/gram-return/checkpoint-columns.json
+
+          ${{ runner.temp }}/gram-return/rules-read-heads.txt'
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
