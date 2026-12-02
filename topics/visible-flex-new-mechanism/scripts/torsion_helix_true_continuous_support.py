@@ -1,5 +1,6 @@
 """Directed continuum diameter and all auxiliary contact caps on a verified closed Frenet ribbon."""
 import argparse
+import base64
 from fractions import Fraction as Q
 from hashlib import sha256
 import json
@@ -115,6 +116,13 @@ def main():
         ctx.prec=o.precision
         if min(o.ns,o.nu)<3 or not 12<=o.grid_bits<=28:raise ValueError('Invalid exact-integer node grid')
         ret=json.loads(Path(o.certified_core_return).read_text())
+        original_spec=Path(o.hermite_spec).read_bytes()
+        spec_hash=sha256(original_spec).hexdigest()
+        if spec_hash!=ret['spec_NPZ_sha256']:raise ArithmeticError('Unaddressed source specification')
+        # Persist exactly the original compressed NPZ bytes, including every
+        # dyadic field and its shape, without regenerating any scientific input.
+        print('TRUE_HERMITE_EXACT_STATE '+json.dumps(dict(format='numpy-npz-base64',sha256=spec_hash,
+            byte_count=len(original_spec),data=base64.b64encode(original_spec).decode('ascii')),separators=(',',':')),flush=True)
         data,ids,box=restore(o.hermite_spec,ret);it=Integrator(data,o.order)
         query={fold(Q(4*i,o.ns))[1] for i in range(o.ns)}
         M,_,mapping,_=it.run(box,ids,False,query)
