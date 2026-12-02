@@ -1,0 +1,156 @@
+{
+  "schema": "q151-contact-stagger-Q2-release-comparison-v1",
+  "source": {
+    "run_id": "46935118573",
+    "case": "audit-contact-stagger-Q2",
+    "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+    "run_receipt_sha256": "5fbf0fa75d4ed3406995b547b06b6b3eb02c4459a063bb13418eca2fb3ca3fbc",
+    "run_receipt": "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/run.json",
+    "reported_field_file": "release-stagger-Q2.json",
+    "reported_field_sha256": "a3fd7b3a4c1168c7a795411609a91b3c62a6f34fb33a41ad5801ad17c66bc87e",
+    "audit_file": "audit.json",
+    "audit_sha256": "050dd6ee5fdf9304b7017079eb4c89311d3300a607b1499f764a76648f9afca2",
+    "artifact_id": 15657709593,
+    "advertised_zip_sha256": "3ca7862407f875c873412f841b90ea27a48aa36b72f57ba032a16e236d0a0af0"
+  },
+  "original_loaded_source": {
+    "run_id": "46921753317",
+    "case": "contact-h060-compliant-free-L1",
+    "source_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+    "receipt": "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+    "receipt_sha256": "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef",
+    "cycle_sha256": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+    "states_npz_sha256": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+    "readback_gzip_sha256": null,
+    "checks_observed": [
+      "official receipt",
+      "committed cycle JSON verified against its receipt"
+    ],
+    "artifact": {
+      "id": 15629495708,
+      "advertised_zip_sha256": "16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+      "bytes": 215818
+    }
+  },
+  "original_script_sha256": {
+    "contact_cycle_4f20805d.py": "fd1646aba5ce7c7aa4b736ce9171fa0ca51654d2a3ff63ab5ef40c745f89399a",
+    "contact_waist_4f20805d.py": "b839afeed873082cdaa15e2e2e89016f7bedb557950b219feb8d0f3ea6cacdec",
+    "free_shell_4f20805d.py": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "executed_material_and_contact_sources_sha256": {
+    "cycle.json": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+    "states.npz": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+    "contact_stagger_4f20805d.py": "6c30af244a00e81d8195c3cb21a9609968d95485b415db804eabcaf8bc8d5cbd",
+    "contact_cycle_4f20805d.py": "066ad2493370edae801cdb2233e1483107f9e6d6802229425628f94c2f1c9a7e",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+  },
+  "contact_nr": 48,
+  "contact_nt": 1536,
+  "scope": "Each quadrature starts from the original L1 outward 90-degree loaded state, re-equilibrates the held state, then frees the polar hand. Both solutions translate away from the waist spheres and carry zero force on both pads. The computed six neutral modes represent the detached rigid pose.",
+  "cases": [
+    {
+      "offset_cells": 0,
+      "source_index": 9,
+      "theta_deg": 90,
+      "held_potential_J": 0.11230910159087461,
+      "held_max_surface_strain": 0.0067973890489466905,
+      "release_potential_J": 8.88870761952906e-15,
+      "release_contact_J": 0,
+      "release_finger_J": 1.4223288439331636e-16,
+      "release_max_surface_strain": 1.6155378636845676e-9,
+      "release_amplitude_ratio": 0.9999999605171174,
+      "release_fitted_family_rms_mm": 4.33723003167227e-7,
+      "release_translation_mm": [
+        -183.25819048983672,
+        -9.937942637007184,
+        17.467804924952695
+      ],
+      "release_translation_norm_mm": 184.35685854982975,
+      "release_increment_rotvec_rad": [
+        -0.021748349415879876,
+        0.11837748300127142,
+        -0.15754499879311676
+      ],
+      "release_pad_force_N": [
+        0,
+        0
+      ],
+      "release_pad_area_mm2": [
+        0,
+        0
+      ],
+      "expected_neutral_modes": 6,
+      "least_transverse_curvature": 0.9999995218955655,
+      "transverse_residual": 1.9357614426280153e-14,
+      "transverse_tolerance": 0.0002,
+      "transverse_class": "resolved_positive",
+      "stationary": true
+    },
+    {
+      "offset_cells": 0.5,
+      "source_index": 9,
+      "theta_deg": 90,
+      "held_potential_J": 0.11230913417361363,
+      "held_max_surface_strain": 0.006797313975496603,
+      "release_potential_J": 4.5035056755464356e-14,
+      "release_contact_J": 0,
+      "release_finger_J": 5.877097062280584e-18,
+      "release_max_surface_strain": 4.542627899950189e-9,
+      "release_amplitude_ratio": 0.9999999680084296,
+      "release_fitted_family_rms_mm": 5.995055002334025e-7,
+      "release_translation_mm": [
+        -187.01371538108756,
+        0.26147856567176914,
+        0.5598024363335483
+      ],
+      "release_translation_norm_mm": 187.01473602485572,
+      "release_increment_rotvec_rad": [
+        0.000003175890175548167,
+        0.12016201621657538,
+        -0.00034639593034816065
+      ],
+      "release_pad_force_N": [
+        0,
+        0
+      ],
+      "release_pad_area_mm2": [
+        0,
+        0
+      ],
+      "expected_neutral_modes": 6,
+      "least_transverse_curvature": 0.9999991537461429,
+      "transverse_residual": 2.626538132281657e-14,
+      "transverse_tolerance": 0.0002,
+      "transverse_class": "resolved_positive",
+      "stationary": true
+    }
+  ],
+  "paired": [
+    {
+      "source_index": 9,
+      "theta_deg": 90,
+      "offset_half_minus_zero": {
+        "total_potential_J": 3.6146349135935297e-14,
+        "surface_abs": 2.9270900362656214e-9,
+        "projected_amplitude_ratio": 7.491312237206671e-9,
+        "fitted_family_rms_mm": 1.6578249706617545e-7
+      },
+      "transverse_classes": [
+        "resolved_positive",
+        "resolved_positive"
+      ],
+      "max_pad_force_difference_N": 0,
+      "both_relaxed_stationary": true
+    }
+  ],
+  "accepted_full_hand_cycle": false,
+  "csv": {
+    "file": "contact_stagger_Q2_4f20805d.csv",
+    "rows": 2,
+    "sha256": "3221977606394759b0c79eb0e617f4389febdb4e70b70fce081b77ae6ac5da58"
+  }
+}
