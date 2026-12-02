@@ -1,0 +1,159 @@
+{
+  "identity": "First directed curvature requests at the returned physical shoulder peak and on a complete initial frontier",
+  "source_script": "scripts/torsion_helix_true_graft_directed_shoulder_curvature.py",
+  "source_git_blob": "5e9268d04d85eaba3a64d3be90f32b3a1f4c4457",
+  "dependency_blobs": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
+    "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
+    "scripts/torsion_full_torus_periodic_fit.py": "ed895b5293a8f6656d1730a497e3718d5a38a685",
+    "scripts/torsion_guarded_racetrack_torus.py": "299acbb23e1d04b8bd19907b22209572aa857c45",
+    "scripts/torsion_helix_certified_closed_frenet_ribbon.py": "5a91c02210e09cc19ccdb6b12eab5cbdef540684",
+    "scripts/torsion_helix_rolling_center_whole_bvp.py": "68e5ae99f0d8f50ecc9483f07ee15b7181a15ee2",
+    "scripts/torsion_helix_skin_active_orbit_bundle.py": "b9d017cc243c9007806a81fcbfc74a16d27af259",
+    "scripts/torsion_helix_skin_actual_state.py": "5a6755c408d9156d1eb6f874c39a5d13a39e3fee",
+    "scripts/torsion_helix_skin_exact_finite_certificate.py": "601d59ae38c127af74b42856d61521f16330983e",
+    "scripts/torsion_helix_skin_hull_dual_cut.py": "23ed8e7be166f1af48273fdd4ff4effb17f62a9f",
+    "scripts/torsion_helix_true_band_minimax.py": "c1fb76cbad599eec44c326f839d4cd22bfa38b72",
+    "scripts/torsion_helix_true_continuous_support.py": "1287d49be8256ab5d5d58a24f4762f3fb0bc18d6",
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752",
+    "scripts/torsion_helix_whitney_constrained_center_repair.py": "d6daf24e7762258184f54b93e60e3eac29643c69",
+    "scripts/torsion_helix_whitney_global_skin.py": "deac58021217e49e67550fd69959184dbc1a7049",
+    "scripts/torsion_helix_whitney_weighted_lifts.py": "c3dc84099ef671fd04e2c26bbe304b1c114e4f35",
+    "scripts/torsion_hodge_material_flow.py": "57d58c460e5bef05e8957bcd69c88c3d61dcace7",
+    "scripts/torsion_long_rail_scalar_closure_scan.py": "ca435e6c44f0d6992424eb0f8fc99ff850f04eed",
+    "scripts/torsion_helix_entropic_graft_shoulders.py": "d961eae38ec6045721aa1213b37a42277bb904ea"
+  },
+  "artifacts": {
+    "local": {
+      "run": 46964156517,
+      "job": 143760226452,
+      "artifact": 15650830881,
+      "bytes": 7399,
+      "sha256": "02f1da19855ae596178f5e541a0a76b06f152f5eac6ebc2cf7053203739b8956",
+      "summary_sha256": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "shoulder": {
+      "run": 46981658996,
+      "job": 143824109632,
+      "artifact": 15661262080,
+      "bytes": 477861,
+      "sha256": "47aa6ff36ad9c361507fdcc9de60257261231133dc54f54d7ce9b4d1bad9fbba",
+      "summary_sha256": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "core": {
+      "run": 46918772533,
+      "job": 143594043439,
+      "artifact": 15626755746,
+      "bytes": 10073,
+      "sha256": "df180ac28abec2fac47bba5635792c28bd044fecb28fdeb531430b74a656c30d",
+      "summary_sha256": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad"
+    },
+    "material": {
+      "run": 46925676845,
+      "job": 143619636072,
+      "artifact": 15631019114,
+      "bytes": 2036,
+      "sha256": "89a7f48747f46fef587ad07ec82f89162978e03cb1ca7319c032dac324bf2789",
+      "summary_sha256": "f889fb5365303c0ac4ab2c41ffde93ebabf4c39cd3ab6384dd8fe976ab78a06d"
+    }
+  },
+  "saved_states": {
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "shoulder": {
+      "name": "shoulder_geometry_00.npz",
+      "sha256": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    },
+    "core": {
+      "name": "true_hermite.npz",
+      "sha256": "2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8"
+    }
+  },
+  "input_sha256": {
+    "local-return": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff",
+    "graft-return": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "regular-state": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce",
+    "shoulder-return": "66bf6184d83ce8cfe1d0201f6ed497f76e518e759ae72a587dda923e1d43dd4b",
+    "shoulder-seed": "0f1745c67501d25016609307555d9942a12c00d83ecbc5fb23523a38770a903d",
+    "cloud": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732",
+    "finite-archive": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f",
+    "core-return": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad",
+    "hermite-spec": "2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8",
+    "support-return": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f",
+    "material-return": "f889fb5365303c0ac4ab2c41ffde93ebabf4c39cd3ab6384dd8fe976ab78a06d"
+  },
+  "argv": [
+    "--local-return",
+    "received/local.json",
+    "--graft-return",
+    "received/graft.json",
+    "--regular-state",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--shoulder-return",
+    "received/shoulder.json",
+    "--shoulder-seed",
+    "received/shoulder-states/shoulder_geometry_00.npz",
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--finite-archive",
+    "received/skin-states/exact_finite.npz",
+    "--core-return",
+    "received/core.json",
+    "--hermite-spec",
+    "received/core-states/true_hermite.npz",
+    "--support-return",
+    "received/support.json",
+    "--material-return",
+    "received/material.json",
+    "--addresses",
+    "received/addresses.json",
+    "--points",
+    "2",
+    "--budget",
+    "6",
+    "--max-depth",
+    "14",
+    "--head-limit",
+    "12",
+    "--precision",
+    "176",
+    "--output",
+    "result"
+  ],
+  "kind": "first-directed-actual-graft-curvature",
+  "scope": "Restore the accepted physical peak NPZ and all other eleven-input identities. Prove or leave unresolved the point/box curvature test on the real C2 graft, keep the canonical complete frontier, and retain the independent normal-ray and original-parent flags. This radius is one tenth of the certified whole diameter upper. A negative point records a rigorous lower bound for the actual absolute physical normal curvature and tests it against a fresh exact two-label lower for this graft's own diameter, with no second Gibbs query."
+}
