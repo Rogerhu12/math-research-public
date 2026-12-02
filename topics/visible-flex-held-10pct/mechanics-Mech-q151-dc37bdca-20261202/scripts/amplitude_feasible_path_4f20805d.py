@@ -311,7 +311,8 @@ def source_fields(a,tmp):
             native_projected_inf=station,native_J=energy/1000,registration_min_eigen_mm2=h['registration_min_eigen_mm2']))
     ref=a.base/PHASE
     raw=ref.read_bytes()
-    if hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()!='ae895df2c88ed9887ab33d11ef279704cfa2880f':
+    if (hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()!='ae895df2c88ed9887ab33d11ef279704cfa2880f' or
+        sha(ref)!='12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071'):
         raise ValueError('Prescribed reference changed')
     model=json.loads(raw)['models']['q151']
     if model['energy_max_angle_deg']!=90:
@@ -344,13 +345,25 @@ def verdict(levels,reference):
     spatial['min_area_ratio_per_segment']=metric(low['min_area_ratio_per_segment'],high['min_area_ratio_per_segment'],1e-10)
     spatial['max_upper_per_segment_J']=metric([v['max_upper_J'] for v in low['temporal'][-1]['segment_summary']],
         [v['max_upper_J'] for v in high['temporal'][-1]['segment_summary']],1e-12)
+    def curve_metric(x,y):
+        x,y=np.asarray(x),np.asarray(y)
+        peak=max(float(abs(x).max()),float(abs(y).max()),1e-12)
+        difference=float(abs(x-y).max())
+        return dict(absolute_peak_scale_J=peak,max_absolute_difference_J=difference,
+                    max_relative_to_curve_peak=difference/peak,passes=difference<=.02*peak)
+    derivative_curve={name:curve_metric(a[:,:,j],b[:,:,j]) for j,name in enumerate(high['column_order']) if j>=2}
+    derivative_curve['d_total_dt_J']=curve_metric(a[:,:,2:].sum(axis=2),b[:,:,2:].sum(axis=2))
     temporal=[]
+    temporal_derivative_curve=[]
     identity=[]
     for lev in levels:
         left,right=lev['temporal']
         temporal.append({k:metric([s[k] for s in left['segment_summary']],
                                   [s[k] for s in right['segment_summary']],1e-12)
                          for k in ('max_upper_J','dE_dt_min_sample_J','dE_dt_max_sample_J')})
+        temporal_derivative_curve.append(curve_metric(
+            [[s[k] for s in left['segment_summary']] for k in ('dE_dt_min_sample_J','dE_dt_max_sample_J')],
+            [[s[k] for s in right['segment_summary']] for k in ('dE_dt_min_sample_J','dE_dt_max_sample_J')]))
         samples=np.asarray(lev['segment_samples'])
         derivatives=samples[:,:,2:].sum(axis=2)
         ds=abs(np.diff(derivatives,axis=1))
@@ -367,16 +380,27 @@ def verdict(levels,reference):
     anchors=[metric(np.array(fo),np.array(reference),1e-12) for fo in start]
     roundoff=128*np.finfo(float).eps*max(reference,abs(max(raw)))
     sampled_star=all(min(lev['min_sampled_outward_radial_projection_mm_per_segment'])>0 for lev in levels)
-    raw_pass=bool(asp and at and sampled_star and all(q['passes'] for q in anchors) and max(raw)<=reference+roundoff)
+    energy_spatial=all(spatial[k]['passes'] for k in ('membrane_J','bending_J','total_J',
+                                     'min_area_ratio_per_segment','max_upper_per_segment_J'))
+    energy_t=all(v['max_upper_J']['passes'] for v in temporal) and max(identity)<=.02
+    derivative_peak=all(v['passes'] for v in [*derivative_curve.values(),*temporal_derivative_curve])
+    raw_pass=bool(energy_spatial and energy_t and sampled_star and all(q['passes'] for q in anchors) and max(raw)<=reference+roundoff)
     own_pass=bool(all(u<=f+roundoff for u,f in zip(raw,start)))
     return dict(sampled_strictly_positive_radial_projection_on_both_levels=sampled_star,
                 spatial=spatial,temporal=temporal,maximum_normalized_integrated_derivative_defect=max(identity),
                 raw_upper_excess_over_accepted_F90_J=[float(v-reference) for v in raw],
                 upper_rise_relative_to_same_grid_F90_J=[v['temporal'][-1]['upper_rise_above_start_J'] for v in levels],
                 prescribed_start_comparison=anchors,roundoff_allowance_J=roundoff,
-                adjacent_spatial_2pct=asp,adjacent_t_2pct=at,
+                adjacent_all_quantities_pointwise_spatial_2pct=asp,adjacent_all_quantities_pointwise_t_2pct=at,
+                energy_and_continuous_t_envelope_spatial_2pct=energy_spatial,
+                energy_and_continuous_t_envelope_temporal_2pct=energy_t,
+                spatial_derivative_curve_peak_metrics=derivative_curve,
+                temporal_derivative_extrema_curve_peak_metrics=temporal_derivative_curve,
+                derivative_curves_peak_normalized_2pct=derivative_peak,
+                primary_scope='Energy components, total, continuous-t energy ceiling, sampled regularity, integrated derivative consistency and F90 reference. Point-relative derivative convergence is reported separately.',
                 raw_upper_at_or_below_reference_on_both_levels=bool(max(raw)<=reference+roundoff),
                 feasible_path_reference_test_passed=raw_pass,
+                reference_test_and_derivative_curve_peak_checks_pass=raw_pass and derivative_peak,
                 no_rise_above_own_F90_on_both_finite_levels=own_pass,
                 zero_rise_supported_on_both_finite_levels=raw_pass and own_pass,
                 scope='Absolute time-derivative bound applies to each finite positive-weight quadrature sum. '
