@@ -200,8 +200,9 @@ def main():
     for k in HASH:ap.add_argument("--"+k.replace("_","-"),dest=k,required=True)
     ap.add_argument("--output",required=True);ap.add_argument("--budget",type=int,default=96)
     ap.add_argument("--group-size",default="1/25");ap.add_argument("--resume");ap.add_argument("--resume-sha")
+    ap.add_argument("--wall-seconds",type=int,default=240)
     o=ap.parse_args();beg=time.perf_counter_ns()
-    if not 0<=o.budget<=100000 or bool(o.resume)!=bool(o.resume_sha):
+    if not 0<=o.budget<=100000 or not 1<=o.wall_seconds<=1200 or bool(o.resume)!=bool(o.resume_sha):
         raise ValueError("invalid certificate/resume budget")
     for k,d in HASH.items():
         if sha(getattr(o,k))!=d:raise ValueError("mismatched input: "+k)
@@ -284,6 +285,7 @@ def main():
         return result
     validate();save()
     for j in range(o.budget):
+        if time.perf_counter_ns()-beg>=o.wall_seconds*10**9:break
         k=state["next_group"];rc=state["rescue_cursor"]
         if k<len(groups):
             anchor,ids=groups[k]
