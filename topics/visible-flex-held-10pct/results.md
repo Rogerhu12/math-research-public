@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R217](results/R217-finite-common-rim-spatial-annulus-below-one-e-minus-eleven.md)：R211同一有限共边的实际角175/176→387/388精化严格降差，r∈[.2561334347,.295]全带≤7.44879e−12，真径分裂后≤7.05511e−12；完整内帽仍待。
+
 - [R216](results/R216-local-angular-taylor-refinement-inside-the-positive-keep-band.md)：原keep正K侧用随真实角中心移动的全部局部Taylor序列严格延拓至r=.2652，整准确嵌入环宽>.0298−2e−17；全阶Cauchy和原未投影重构已证明，更深全域继续。
 
 - [R215](results/R215-the-keep-spatial-collar-crosses-the-next-curvature-type-change.md)：同一keep真实空间等距领经真实负K特征及其后型变延伸到r≈.2659326086，严格宽>.02906739138、全程嵌入；复角带与型变两侧完整原方程均付，更深全帽继续。
