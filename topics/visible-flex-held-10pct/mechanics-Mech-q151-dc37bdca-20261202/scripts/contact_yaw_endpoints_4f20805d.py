@@ -142,6 +142,7 @@ def sphere_wrench(cp,x,d,Q,shift,upper,penalty,saved_F,saved_M):
     forces=[]
     moments=[]
     sphere_defects=[]
+    pressure=[]
     for c in centers:
         # A central normal force on a sphere has zero moment about its center.
         # Per-pad energies/shape gradients are discarded; this is a fixed-field readback.
@@ -154,6 +155,7 @@ def sphere_wrench(cp,x,d,Q,shift,upper,penalty,saved_F,saved_M):
             F+=f
             M+=m
         forces.append(F)
+        pressure.append(float(stats['fingers'][0]['pressure_normal_force_N']))
         moments.append(M)
         sphere_defects.append(float(np.linalg.norm(M+np.cross(shift-c,F))))
     F=np.asarray(saved_F)
@@ -164,7 +166,11 @@ def sphere_wrench(cp,x,d,Q,shift,upper,penalty,saved_F,saved_M):
     scale=float(cp.radius*sum(np.linalg.norm(v) for v in forces))
     return dict(status='checked',axis_unit=axis.tolist(),centers_mm=centers.tolist(),upper_centroid_mm=upper.tolist(),
                 saved_force_gradient_N=F.tolist(),saved_moment_about_upper_Nmm=M.tolist(),
-                per_pad_force_gradient_N=[v.tolist() for v in forces],per_pad_radius_mm=[cp.radius,cp.radius],
+                per_pad_force_gradient_N=[v.tolist() for v in forces],
+                per_pad_force_on_shell_N=[(-v).tolist() for v in forces],
+                per_pad_force_resultant_magnitude_N=[float(np.linalg.norm(v)) for v in forces],
+                per_pad_outward_lab_y_center_force_N=[float(s*v[1]) for s,v in zip(SIGNS,forces)],
+                per_pad_pressure_integral_N=pressure,per_pad_radius_mm=[cp.radius,cp.radius],
                 per_sphere_center_moment_residual_Nmm=sphere_defects,
                 duplicate_force_error_N=float(np.linalg.norm(computed_F-F)),
                 duplicate_upper_moment_error_Nmm=float(np.linalg.norm(computed_M-M)),
