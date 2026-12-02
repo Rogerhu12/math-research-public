@@ -18,7 +18,7 @@ from scipy.integrate import solve_ivp
 from scipy.special import expit
 
 from r935_unit_Gauss_rotation_and_scalar_closure_across_the_actual_octic_sheets import (
-    Geometry,Chart,check_chart,kernel_read,spherical_positions,solve,
+    Geometry,Chart,check_chart,kernel_read,spherical_positions,solve,chebgrid,dq,periodic,
 )
 from r935_two_ended_polar_work_on_the_continuously_tracked_ring import ContinuousMode
 from r935_continuous_sturm_phase_and_the_released_ring_width import Profile
@@ -30,7 +30,7 @@ from r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere impo
 class FixedPhase(ContinuousMode):
     def __init__(self,profile,j,index,record,tol):
         self.j,self.k,self.lam=j,index,float(record["eigenvalue"])
-        self.mid=.85
+        self.mid=.85 if j in (3,13) else profile.xr-.13
         self.parts=[]
         nu=np.sqrt(j*j-self.lam)
         def rhs(x,u):
@@ -217,7 +217,7 @@ class QuadraticSeed:
         g.ring(geom.par,geom.cols,geom.eps,geom.N)
         g.install(profile,modes,dict(panel_degree=14,panel_strides=[2,1]))
         # No cubic or fifth projection is solved in this construction.
-        work=RingWork(g,na,[3,13],[ids[0],ids[1]],Q(old["sigma"]))
+        work=RingWork(g,na,[3,13,5],ids,Q(old["sigma"]))
         P=np.asarray(geom.P,dtype=LD)
         V=work.first[3]+LD(geom.x)*work.first[13]
         W=work.second(work.strain(V,V,P,True))
@@ -240,17 +240,35 @@ class QuadraticSeed:
         target=[u-.5*np.cross(omega,np.cross(omega,v)) for u,v in zip(second,(X,Y),strict=True)]
         rate=axial(*target)
         remainder=[y-np.cross(rate,v) for y,v in zip(target,(X,Y),strict=True)]
-        self.report=dict(grid=[n,L,na],quadratic_source_boundary_problems=len(g.bvp_log),
+        second_count=len(g.bvp_log)
+        rates=[rate]
+        cubic=None
+        if opt.get("cubic_seed",True):
+            U,units,rr=work.response(work.strain(V,W,P))
+            factor=LD(rr["5"]["rhs_projection"])/LD(rr["5"]["eigenvalue"])
+            actual=U+factor*units[5]
+            term=[]
+            for dQ,bq in zip(actual,(X,Y),strict=True):
+                v=np.asarray(dQ*np.sqrt(P),dtype=float)
+                mix=.5*(np.cross(omega,np.cross(rate,bq))+np.cross(rate,np.cross(omega,bq)))
+                cube=np.cross(omega,np.cross(omega,np.cross(omega,bq)))/6
+                term.append(v-mix-cube)
+            third=axial(*term)
+            rates.append(third)
+            cubic=dict(actual_fifth_pole_factor=float(factor),projections=rr,
+                maximum_frame_error=[float(np.max(np.sqrt(dots(y-np.cross(third,bq),y-np.cross(third,bq)))/np.sqrt(dots(bq,bq))))
+                                     for y,bq in zip(term,(X,Y),strict=True)])
+        self.report=dict(grid=[n,L,na],quadratic_source_boundary_problems=second_count,cubic=cubic,
             maximum_frame_error=[float(np.max(np.sqrt(dots(a,a))/np.sqrt(dots(b,b)))) for a,b in zip(remainder,(X,Y),strict=True)])
         dx=np.asarray(g.x,dtype=float)
         self.max_x=float(dx[-1])
-        self.spl=CubicSpline(np.r_[-dx[::-1],dx],np.concatenate((rate[::-1]*np.array([-1.,-1.,1.]),rate),axis=0),axis=0)
+        self.spl=[CubicSpline(np.r_[-dx[::-1],dx],np.concatenate((r[::-1]*np.array([-1.,-1.,1.]),r),axis=0),axis=0) for r in rates]
         self.na=na
 
-    def read(self,x,phi):
+    def read(self,x,phi,order=2):
         if max(abs(x))>self.max_x:
             raise ArithmeticError("quadratic meridian field ends before the requested interior chart nodes")
-        fields=self.spl(x)
+        fields=self.spl[order-2](x)
         coeff=np.fft.rfft(fields,axis=1)/self.na
         coeff[:,1:]*=2
         if self.na%2==0:
@@ -266,11 +284,126 @@ class RingChart(Chart):
         super().__init__(geom,np.zeros(small.size),2,n,na,controls,opt)
         self.omega[1:-1]=geom.velocity(self.l[1:-1],self.phi,modes)/norm
         self.omega2=np.zeros_like(self.omega)
+        self.omega3=np.zeros_like(self.omega)
         if quadratic is not None:
-            self.omega2[1:-1]=quadratic.read(np.arcsinh(np.tan(self.l[1:-1])),self.phi)/norm**2
+            xx=np.arcsinh(np.tan(self.l[1:-1]))
+            self.omega2[1:-1]=quadratic.read(xx,self.phi,2)/norm**2
+            if len(quadratic.spl)>1:
+                self.omega3[1:-1]=quadratic.read(xx,self.phi,3)/norm**3
+        self.whole=[]
+        u=np.cos(self.l)
+        r=u*u/(u*u+geom.eps**2)
+        nc=int(opt.get("central_radial_modes",4))
+        for order,k,m in controls:
+            taper=(u/np.sqrt(u*u+(geom.eps/3)**2))**m
+            w=2*self.z*self.z-1 if k<nc else 2*r-1
+            degree=k if k<nc else k-nc
+            radial=np.polynomial.chebyshev.chebval(w,[0.]*degree+[1.])
+            if k>=nc:
+                radial=radial*(1-r)
+            self.whole.append(taper[:,None]*radial[:,None]*np.sin(m*self.phi)[None,:]/(1+degree+m)**.5)
+        self.time_orders=np.array([a[0] for a in controls])
+        coeff=np.fft.rfft(np.stack(self.whole,axis=-1),axis=1)/len(self.p)
+        coeff[:,1:]*=2
+        if len(self.p)%2==0:
+            coeff[:,-1]*=.5
+        self.mode_fft=coeff
+
+    def latitude_operators(self,n):
+        # Resolve both true normal-curvature transitions in the actual cap
+        # coordinate. Distinct panels share values. The endpoint row of a
+        # derivative is the average of its adjacent one-sided polynomial
+        # derivatives. Integration is continuous from the southern pole.
+        g=self.g
+        ts=np.array([-g.width-.68,-g.width-3/g.N,-g.width,-g.width+3/g.N,-3/g.N,0.,3/g.N,.68])
+        u=g.eps*np.exp(ts)*np.sqrt(g.average(ts)[0])
+        ring=np.sort(np.arccos(u))
+        edges=np.unique(np.r_[-np.pi/2,-ring[::-1],0.,ring,np.pi/2])
+        self.elements=[]
+        blocks=[]
+        start=0
+        for a,b in zip(edges,edges[1:]):
+            k=max(25,n//3) if b-a>.4 else max(7,n//12)
+            x,D,I,inv=chebgrid(k)
+            y=(a+b)/2+(b-a)*x/np.pi
+            y[0],y[-1]=a,b
+            ix=np.arange(start,start+k+1)
+            self.elements.append((a,b,ix,inv))
+            blocks.append((ix,y,D*np.pi/(b-a),I*(b-a)/np.pi))
+            start+=k
+        m=start+1
+        lat=np.zeros(m)
+        D,I=np.zeros((m,m)),np.zeros((m,m))
+        copies=np.zeros(m)
+        cumulative=np.zeros(m)
+        for ix,y,der,integ in blocks:
+            lat[ix]=y
+            D[np.ix_(ix,ix)]+=der
+            copies[ix]+=1
+            over=np.broadcast_to(cumulative,(len(ix),m)).copy()
+            over[:,ix]+=integ
+            I[ix]=over
+            cumulative=over[-1].copy()
+        return lat,D/copies[:,None],I,None
+
+    def latitude_interpolation(self,lat):
+        lat=np.asarray(lat)
+        M=np.zeros((len(lat),len(self.l)))
+        for a,b,ix,inv in self.elements:
+            pick=(lat>=a-2.e-14)&(lat<=b+2.e-14)
+            if np.any(pick):
+                loc=(2*lat[pick]-a-b)/(b-a)
+                M[np.ix_(np.flatnonzero(pick),ix)]=np.polynomial.chebyshev.chebvander(loc,len(ix)-1)@inv
+        return M
+
+    def local_scalar(self,q,P,al,cq,cl,pq,pl):
+        lat=self.la[1:-1]
+        base=self.g.geo(q,lat)[0]
+        e,h,_=self.g.triad(q,base)
+        a,b=self.g.tangents(q,lat)
+        T=a*cq[:,:,None]
+        V=b+a*cl[:,:,None]
+        C,S=np.cos(al),np.sin(al)
+        u=np.sqrt(1-P*P)
+        A,B=-pq/u,-pl/u
+        Q=(A*C+u*S)[:,:,None]*e+(-A*S+u*C)[:,:,None]*h
+        L=(B*C)[:,:,None]*e-(B*S)[:,:,None]*h
+        cr=np.cross(T,V)
+        return (dots(Q,V)-dots(L,T))/np.sqrt(dots(cr,cr))
+
+    def block(self,x,t,load,jac=False):
+        F,aux,rec=self.area_chart(x,t,load)
+        if not jac:
+            return self.scalar(*F),rec,F
+        chi,P,alpha=F
+        off=chi-self.Q
+        args=[w[1:-1] for w in (chi,P,alpha,1+dq(off),self.D@off,dq(P),self.D@P)]
+        partials=[]
+        for j in range(7):
+            q=list(args)
+            q[j]=q[j]+1.e-19j
+            partials.append(self.local_scalar(*q).imag/1.e-19)
+        raw,rate=aux
+        angles=np.exp(1j*raw[:,:,None]*np.arange(self.mode_fft.shape[1])[None,None,:])
+        dc0=-(angles@self.mode_fft).real*(t**self.time_orders)[None,None,:]/periodic(rate,raw)[:,:,None]
+        den=self.g.geo(chi,self.la)[1]
+        source=self.g.geo(raw,self.la)[1][:,:,None]*dc0
+        J=np.einsum("i,ijk->jk",self.I[-1],source,optimize=True)
+        J-=np.mean(J,axis=0)
+        dc=dc0.copy()
+        dc[self.band]=(source-self.bump[:,:,None]*J[None,:,:])[self.band]/den[self.band,:,None]
+        def radial(matrix,field):
+            return (matrix@field.reshape(len(self.l),-1)).reshape(field.shape)
+        h=radial(self.I,den[:,:,None]*dc)
+        dp=dq(h)
+        da=self.g.geo(chi,self.la)[0][:,:,None]*dc-h
+        mat=np.zeros_like(dc[1:-1])
+        for a,b in zip(partials,(dc,dp,da,dq(dc),radial(self.D,dc),dq(dp),radial(self.D,dp)),strict=True):
+            mat+=a[:,:,None]*b[1:-1]
+        return self.local_scalar(*args),rec,mat.reshape(-1,len(self.controls))
 
     def seed_angle(self,load):
-        v=load*self.omega+load*load*self.omega2
+        v=load*self.omega+load*load*self.omega2+load**3*self.omega3
         n=np.sqrt(dots(v,v))
         step=np.cross(v,self.normal)
         target=(self.normal+np.sinc(n/np.pi)[:,:,None]*step
@@ -328,7 +461,7 @@ def main(old,cfg,ring,rootdoc,out):
         geom=RingGeometry(old,cfg,ring,root)
         h,far,rtol=root["shape"]["quality"]
         prof=Profile(old,geom.cols,geom.eps,geom.N,geom.par,far,h)
-        modes={j:FixedPhase(prof,j,k,root["shape"]["modes"][str(j)],rtol) for j,k in zip((3,13),ids[:2],strict=True)}
+        modes={j:FixedPhase(prof,j,k,root["shape"]["modes"][str(j)],rtol) for j,k in zip((3,13,5),ids,strict=True)}
         p=2*np.pi*np.arange(192)/192
         norm=float(np.mean(geom.velocity(np.array([0.]),p,modes)[0,:,2]*np.sin(3*p)))
         if abs(norm)<1.e-8:
@@ -342,12 +475,12 @@ def main(old,cfg,ring,rootdoc,out):
             o["positive_band"]=new_band(geom)
         doc["positive_band"]=o["positive_band"]
         controls=[(int(k),int(l),int(m)) for k,ls,ms in o.get("correction_modes",[
-                         [2,[0,1],[2,4,6,8,10,12]],[3,[0,1],[1,3,5,7]]]) for l in ls for m in ms]
+                         [2,list(range(8)),[2,4,6,8,10,12,14,16,18,24,26,28]],[3,[0,1,4,5],list(range(1,44,2))]]) for l in ls for m in ms]
         doc["controls"]=controls
         saved={}
         for n,na in o.get("grids",[[84,88],[112,112]]):
             C=RingChart(geom,modes,quad,norm,n,na,controls,o)
-            row=dict(grid=[n,na],first_velocity=kernel_read(C),loads=[])
+            row=dict(grid=[n,na],actual_latitude_nodes=len(C.l),first_velocity=kernel_read(C),loads=[])
             doc["levels"].append(row)
             emit("kernel",dict(grid=[n,na],modes=doc["fixed_modes"],first=row["first_velocity"],
                               quadratic=doc["quadratic_seed"],fixed_diameter_upper=geom.diam))
@@ -367,6 +500,12 @@ def main(old,cfg,ring,rootdoc,out):
                     for t in o.get("holdout_times",[.167,.5,.833,1.]):
                         F,_,state=C.area_chart(x,t,load)
                         sc=check_chart(C,F)
+                        rr=C.scalar(*F)
+                        modes_amp=np.sqrt(np.mean(abs(np.fft.rfft(rr,axis=1)/len(C.p))**2,axis=0))
+                        hit=np.unravel_index(np.argmax(abs(rr)),rr.shape)
+                        sc["residual_lon_modes"]=[[int(i),float(modes_amp[i])] for i in np.argsort(modes_amp)[-12:][::-1]]
+                        sc["worst_material_latitude_and_normal_longitude"]=[float(C.l[1:-1][hit[0]]),float(C.p[hit[1]])]
+                        sc["compact_max"]=float(np.max(abs(rr[abs(C.l[1:-1])<1.30])))
                         phys=spherical_positions(C,F,geom,geom.P,int(o.get("position_degree",50)))
                         reg=phys["registered_material"]
                         reg.pop("lower_over_D_upper_2p2",None)
