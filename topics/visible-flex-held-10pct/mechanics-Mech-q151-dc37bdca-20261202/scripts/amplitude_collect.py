@@ -56,6 +56,8 @@ def load_runs(files):
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
         doc = json.loads(p.read_text())
+        if p.name=="run.json" and doc.get("stage") in ("start","finish") and "hashes" in doc:
+            continue
         if "records" not in doc and "readback" in p.name and "states" in doc and doc.get("status") in ("complete","incomplete"):
             continue
         src = {k:doc[k] for k in SOURCE}
@@ -68,7 +70,16 @@ def load_runs(files):
         rid = f"{doc['run_id']}/{p.name}"
         if rid in receipts:
             raise ValueError(f"Duplicate receipt {rid}")
-        receipts[rid] = dict(src, file=p.name, sha256=digest(p), mesh=doc.get("mesh"),
+        raw_sha = digest(p)
+        archive = p.parent/"run.json"
+        archive_sha = None
+        if archive.is_file() and archive != p:
+            manifest = json.loads(archive.read_text())
+            if manifest.get("stage")=="finish" and manifest.get("run_id")==src["run_id"]:
+                if manifest["hashes"].get(p.name) != raw_sha:
+                    raise ValueError(f"Cloud archive hash mismatch in {p}")
+                archive_sha = digest(archive)
+        receipts[rid] = dict(src, file=p.name, sha256=raw_sha, run_manifest_sha256=archive_sha, mesh=doc.get("mesh"),
                              support=original_scope, status=doc.get("status"))
         for rec in doc["records"]:
             r = {k:doc[k] for k in ("size", "h_mm", "branch", "level", "level_order")}
