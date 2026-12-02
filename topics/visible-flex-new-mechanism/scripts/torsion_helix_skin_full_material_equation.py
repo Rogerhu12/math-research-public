@@ -49,10 +49,11 @@ class Native:
             nv,nf=map(int,f.readline().split())
             data=np.loadtxt(f,max_rows=nv,ndmin=2)
             faces=np.loadtxt(f,dtype=int,ndmin=2) if nf else np.empty((0,3),int)
-        if len(data)!=nv or len(faces)!=nf or data.shape[1]!=10 or not np.isfinite(data).all():
+        if len(data)!=nv or len(faces)!=nf or data.shape[1]!=11 or not np.isfinite(data).all():
             raise ArithmeticError('Incomplete native skin geometry')
         inp.unlink(missing_ok=True);out.unlink(missing_ok=True);queries.unlink(missing_ok=True)
-        return data[:,:3],data[:,3:6],data[:,6:].astype(int),faces
+        self.last_gradient_norm=data[:,10].copy()
+        return data[:,:3],data[:,3:6],data[:,6:10].astype(int),faces
 
 
 class RoundCore:
@@ -79,6 +80,15 @@ def round_control():
     core=RoundCore(R,a)
     b,l,val,edge,phi,stat=mh.harmonic(mesh,core,2*(R+a),80)
     stat.update(mh.full_leaf_spread(l,val))
+    strain,gu,gv=mem.strain_matrix(mesh)
+    rotation=np.cross(np.array([0.,0.,1.]),mesh.p)
+    infinitesimal=np.max(abs(strain@rotation.ravel()))
+    ang=.117
+    rot=np.array([[np.cos(ang),-np.sin(ang),0.],[np.sin(ang),np.cos(ang),0.],[0.,0.,1.]])
+    rigid=mem.finite_metric(mesh,mesh.p@rot.T,(gu,gv))
+    if infinitesimal>2.e-9 or rigid['complete_material_Gram_Linf']>2.e-9:
+        raise ArithmeticError('The analytic rigid-motion strain oracle failed')
+    stat.update(rigid_rotation_strain=infinitesimal,rigid_rotation_finite_gram=rigid['complete_material_Gram_Linf'])
     trace=mh.material_trace(mesh,core,2*(R+a),b,l,val,edge,phi,16,80,.7)
     if stat['core_cycle'].get('period')!=0 or stat['harmonic_relative_residual']>1.e-7:
         raise ArithmeticError('Round torus core period or Hodge linear system failed')
@@ -137,6 +147,7 @@ def run_main():
             for level in o.subdivisions:
                 p,n,sup,f=native.run('mesh',c,q2,t,level=level)
                 mesh=mh.Triangles(p,f,n)
+                mesh.skin_gap=native.last_gradient_norm/(2*(1.-t))
                 cp.save('actual_native_closed_skin_triangulation',dict(level=level,geometry=mesh.stats()))
                 if mesh.euler!=0:raise ArithmeticError('Triangulated genus differs from independent weighted-alpha result')
                 one=dict(subdivision=level,geometry=mesh.stats())
@@ -173,8 +184,17 @@ def run_main():
                             cp.save('physical_step_geometry_constraint',dict(level=level,mode=mode,h=h,legal=legal))
                             continue
                         moved=c.copy();moved[len(st.p):]+=h*aux
-                        y,yn,_,_=native.run('project',moved,q2,t,points=p+h*vel)
+                        normal_speed=np.sum(vel*n,axis=1)
+                        fd=np.unique(np.r_[np.argsort(abs(normal_speed))[-32:],
+                                           np.linspace(0,len(p)-1,20,dtype=int)])
+                        query=np.vstack((p+h*vel,p[fd]))
+                        projected,_,_,_=native.run('project',moved,q2,t,points=query)
+                        y=projected[:len(p)]
+                        measured=np.sum((projected[len(p):]-p[fd])*n[fd],axis=1)/h
                         test=mem.finite_metric(mesh,y,gradtuple)
+                        test.update(normal_speed_fd_max_error=np.max(abs(measured-normal_speed[fd])),
+                              normal_speed_fd_rms_error=np.sqrt(np.mean((measured-normal_speed[fd])**2)),
+                              normal_speed_fd_max_predicted=np.max(abs(normal_speed[fd])))
                         level_data=initial if not np.any(aux) else Powers(moved,q2,t).level()
                         rec=dict(mode=mode,step=h,legality=legal,metric=test,
                              whole_skin_reach=level_data['reach'],range_D=D,whole_skin_reach_over_D=level_data['reach']/D,
