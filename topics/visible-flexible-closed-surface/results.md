@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9009：双内圆弧标记的完整厚有限族](results/R9009-marked-inner-windows-with-complete-thick-geometry.md)（已证明）：新C3内腰真圆弧、四缝C²及自己的重算法管；全时reach>.1264、D<1.26201、材料比>.05475，两不同指数标记的弦长严格变化给全E(3) δE>0。完整固定g等距及真实收敛仍欠。
+
 - [R9008：有限三/六阶闭环面自己的10%完整法管](results/R9008-finite-resonant-torus-own-normal-tube.md)（已证明）：实际bf907、q=9/20000全有向两端叶/外向及度数证明reach≥.1265、D<1.262、材料比>.05475；无祖管借用。其未标记δE=0，整Gram仍远高1ppm。
 
 - [R9007：实际释放整肩并保四整圈正确分支](results/R9007-released-shoulders-and-four-definite-circles.md)（已证明的有限场几何）：真实1683两原肩的每条内部纬圈全时非平面、四圈II严格定号；自身闭C²嵌入、D<3.69455530、材料比>.05013324、δE>0。十网1604ppm仅数值；新管及固定g收敛另待。
