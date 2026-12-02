@@ -1,0 +1,109 @@
+{
+  "purpose": "Thin/thick alpha90 pilot with immutable source, interval receipts, native KKT and B registration; automatic acceptance disabled",
+  "cases": [
+    {
+      "id": "H150-h010",
+      "size": "H150",
+      "h_mm": 0.1
+    },
+    {
+      "id": "H150-h020",
+      "size": "H150",
+      "h_mm": 0.2
+    },
+    {
+      "id": "H150-h040",
+      "size": "H150",
+      "h_mm": 0.4
+    },
+    {
+      "id": "H150-h060",
+      "size": "H150",
+      "h_mm": 0.6
+    },
+    {
+      "id": "H150-h080",
+      "size": "H150",
+      "h_mm": 0.8
+    },
+    {
+      "id": "D150-h060",
+      "size": "D150",
+      "h_mm": 0.6
+    }
+  ],
+  "levels": [
+    {
+      "name": "L12x16",
+      "order": 1,
+      "n_meridian": 12,
+      "n_angular": 16,
+      "quad": 4,
+      "source_stride": 8
+    },
+    {
+      "name": "L24x32",
+      "order": 2,
+      "n_meridian": 24,
+      "n_angular": 32,
+      "quad": 4,
+      "source_stride": 4
+    }
+  ],
+  "alpha_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "fractions": [
+    1,
+    0.8,
+    0.6,
+    0.4,
+    0.2,
+    0
+  ],
+  "angle_step_deg": 15,
+  "stationarity_tolerance": 0.00002,
+  "maxiter": 90,
+  "max_negative_escapes": 4,
+  "check_stability": true,
+  "native_readback": true,
+  "readback_gauss": 4,
+  "readback_n_angle": 128,
+  "relative_gate": 0.02,
+  "energy_torque_relative_gate": 0.01,
+  "automatic_acceptance": false,
+  "jobs": [
+    {
+      "case": "H150-h010",
+      "level": "L12x16",
+      "mode": "fixed",
+      "alpha": "90",
+      "label": "H150-h010-L12x16-a90"
+    },
+    {
+      "case": "H150-h010",
+      "level": "L24x32",
+      "mode": "fixed",
+      "alpha": "90",
+      "label": "H150-h010-L24x32-a90"
+    },
+    {
+      "case": "H150-h080",
+      "level": "L12x16",
+      "mode": "fixed",
+      "alpha": "90",
+      "label": "H150-h080-L12x16-a90"
+    },
+    {
+      "case": "H150-h080",
+      "level": "L24x32",
+      "mode": "fixed",
+      "alpha": "90",
+      "label": "H150-h080-L24x32-a90"
+    }
+  ]
+}
