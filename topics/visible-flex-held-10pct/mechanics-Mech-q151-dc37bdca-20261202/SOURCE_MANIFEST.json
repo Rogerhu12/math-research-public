@@ -148,19 +148,19 @@
       "run": 46760602972,
       "source_commit": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9",
       "scope": "D150 90-degree C1 local trace refinement at fixed global K96 and local angular order 10, from actual E24 state to E48 and conditional E96",
-      "completion_and_convergence": "E48 completed with residual 8.41e-9 and stable global observables; E24-to-E48 local traces still change 10.31%, above original 2% target. Conditional E96 running. E48 source archive 15549162786 / aede6193ecaed0798bb2000c36a8ddfcf722ab402d405b573c87d531d317739a."
+      "completion_and_convergence": "Completed through E96; edgeTraceAccepted=false. E96 projected residual 1.65477e-8; E48-to-E96 global observables pass, but collar compression/free-side nonzero traces change 2.24463%, exceeding the unchanged 2% criterion. Continue actual saved E96 to E192 at unchanged global/angular orders."
     },
     {
       "run": 46761461471,
       "source_commit": "1b2a1c26c298a7ad840a24aba3f58d55197b139b",
       "scope": "Natural B independent local radial refinement from actual K104/E48 at fixed global K104/M16 and local angular order 12, E96 then conditional E192",
-      "completion_and_convergence": "Cloud E96 numerical step running with original thresholds. Independent local backup was terminated by SIGKILL/exit 137 without an equilibrium state; cause is not determined. The interruption is recorded in results/reference_radial_local_interruption.json and does not count as numerical evidence."
+      "completion_and_convergence": "Completed and accepted at fixed global K104/M16 and local M12, E48-to-E96. Native G4 energy change 0.00388389%; signed surface/collar/trace and VM changes <=0.0396591%. E96 whitened gradient 1.38058e-6 satisfies original 2e-6. E192 correctly skipped. Previous local SIGKILL remains non-evidence."
     },
     {
       "run": 46767031361,
       "source_commit": "1daeb711917cda6e68314ee64b75ae41b029d2b8",
       "scope": "D150 45-degree continuation from actual K128 to K144/M26 and conditional K160/M28",
-      "completion_and_convergence": "In progress with unchanged residual and 1%/2% observables targets. Source artifact 15550296794, archive SHA-256 a09d3ce6bd69e7baf018d7ac14bddcee2bdce7fb97da684a7fcbf07daa682512, K128 NPZ SHA-256 2542cba678d50524724e23b411845d3b196e715b77531a14d65b4bd9022fb884. Explicit --previous-directory also supports locally regenerated predecessors."
+      "completion_and_convergence": "Failed before saving a K144 equilibrium. Newton/Krylov preflight centered Hessian-action check gave 4.4453784575e-5 and raised ArithmeticError; artifact list is empty. K128 remains the last actual completed state and was not peak-converged. Continuation session diagnoses the check without relaxing original stationarity/observable thresholds."
     }
   ],
   "rule_reads": {
@@ -176,7 +176,12 @@
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "last_actual_pull_verified_UTC": "2026-12-01T22:54:05Z",
     "last_terminal_retry_UTC": "2026-12-01T22:54:05Z",
-    "last_terminal_retry_outcome": "Both actual pulls succeeded."
+    "last_terminal_retry_outcome": "Both actual pulls succeeded.",
+    "continuation_public_actual_pull_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
+    "continuation_private_partial_clone_head": "cd21182b451289615a653055c50027dbc13e3037",
+    "continuation_private_pull": "Retry pending: first pull lacked process authentication, authenticated retry was SIGKILL/exit137, then execution server unavailable. Do not count clone or cloud read as a completed pull.",
+    "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
+    "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying."
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
@@ -200,6 +205,16 @@
       "validation": "results/local_replay_validation.json",
       "validation_commit": "d990cabe33dfb4deed2c9d5cac53695be8955b18",
       "scope": "Local predecessor identity checks and restoration contracts for seven original numerical entrypoints. Six actual archives and nine check-only input combinations verified. No high-order solve was rerun as part of this adapter test."
+    }
+  ],
+  "continuation_sessions": [
+    {
+      "session": "Mech-q151-7a71d21b-20261202",
+      "output_directory": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
+      "started_UTC": "2026-12-02T07:35:46Z",
+      "public_initial_read_head": "cd33b76181cc1fc5139e1c86ad7a82cad1f21aa7",
+      "rule_blobs_unchanged": true,
+      "user_scope": "Engineering continuation only; preserve research README, QUEUE, HANDOFF and all accepted results."
     }
   ]
 }
