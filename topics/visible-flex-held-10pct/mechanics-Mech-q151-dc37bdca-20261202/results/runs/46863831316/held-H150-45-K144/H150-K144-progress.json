@@ -1,0 +1,10 @@
+{
+  "predecessorK": 128,
+  "predecessorStateSHA256": "5b79bc4b4c59f2bca0221f07f52b4966fbb9e85286bc7317828bd896468fde93",
+  "predecessorG4SHA256": "aa6a89df44a9b510922e12e8de076e5f14c7658f5b58b6471b97d8e008806723",
+  "precedingComparisonSHA256": "9ccb67cf69e7f5bf9346b6d7096090b63ae168ac31c266a103e15882c82e19b2",
+  "predecessorIdentity": "Actions H150 refinement",
+  "status": "completed",
+  "stationary": true,
+  "accepted": false
+}

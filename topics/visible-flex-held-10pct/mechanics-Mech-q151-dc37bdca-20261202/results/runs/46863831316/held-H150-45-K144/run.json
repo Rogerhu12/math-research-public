@@ -1,0 +1,15 @@
+{
+  "run_id": "46863831316",
+  "source_sha": "62b03441ce716d8fbb8486aaa92bdbbf9cdba5a7",
+  "job": "held-H150-45-K144",
+  "hashes": {
+    "H150-K128-G4.json": "aa6a89df44a9b510922e12e8de076e5f14c7658f5b58b6471b97d8e008806723",
+    "H150-K128-source.json": "c5ac4d84201fa1c3a584f4e8eb515e5506d046929ed2086f4ea22d5f3a564d8a",
+    "H150-K144-G4.json": "53956032174bbcc800d671b46e1e18591db155ff51dc32a7e87224f627343fc4",
+    "H150-K144-progress.json": "a1bf0f2666072acd592f32f3f413c00ebaaadeaa15e7d6be0ebbe5459bbe3e83",
+    "H150-K144-solve.json": "4b87d86c374a5ef10cae15a8acdcb4f69d0f37611b36504215206b1131aa5397",
+    "H150-K144-source.json": "1663886389f59540325d0a4d751d7c928ec9e1de6b2c69c201bedc244aea5730",
+    "comparison.json": "35aefd42a0e32a0d42ce4fed357e39bf001cf0279a1d75569ef58361b587bbc9",
+    "heldPathPositive-extra-s144-u320-k144-m26-w0.05-centralEven-fullLobe-forward-45.npz": "34ef066b4728265bb7e92d2890e49f92c020091c285dd8bf55ed79ed232cafe7"
+  }
+}
