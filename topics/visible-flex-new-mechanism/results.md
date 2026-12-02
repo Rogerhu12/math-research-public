@@ -217,3 +217,8 @@
 ## 2026-12-02 19:18:53 UTC：通过解析函数排除接入后的所有远法向接触
 
 [完整定理](results/excluding-every-distant-graft-contact-by-two-values-on-modified-normal-rays.md)用旧解析层函数的全空间梯度Lipschitz界和全新闭面上的函数值带宽，证明两个端点不等式即可排除每条改片法线的整个长段。结合覆盖完整短法段的ambient Hess界及全肩曲率，Federrer商的极小/double-normal论证给出整闭面reach。文件逐项给出真实Frenet坐标的逆导数、参数Hess、截止导数与短段区域覆盖常数。该严格条件结论免去新的全远对大扫；仍要实际有向验证肩曲率和新法向梯度。无科学运行或未测数值。
+
+
+## 2026-12-02 19:31:22 UTC：固定真实外部、直径与reach的逆肩自由度
+
+[完整定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)给三条实际逆输入的严格闭合参考存在证；2336用Riccati比较给正球尾，不依赖旧采样。非平直首肩的三条物理SL2导数权分别从t²、t³、常数起，故可用三紧支补偿量作Banach隐函数定理，在无限维核上精确保完整传递矩阵和真正首trace。Wronskian恢复真实高度，整个两帽外部原位不变；局部严格曲率/半径余量令全初D与真reach也**恰相同**。纯flat领的Riccati积分因子给反向限制：非零首保持控无法复原退出斜率。I3/I5的秩、符号、共同零和有限运动均另开。

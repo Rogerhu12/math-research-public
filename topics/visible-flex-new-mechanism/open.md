@@ -115,3 +115,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 19:26:35 UTC：d961eae肩部纯源已核，whole_rays可用exact local常数独立证明全normal-ray排除，但不能以该flag或sample κ冒整体reach。完整证明已补实际g* fallback与trueγ整法盘。首次入口须绑定真正local-return、graft-return和其regular-state哈希；仍待这些官返。
+
+
+### 2026-12-02 19:31:22 UTC 固定外部几何的真实材料自由度之后
+
+[逆肩完整定理](results/R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)已根核SL2变分/三权秩/IFT，exact独核2336正尾比较及初D/reach恰保持。signed首返中的末端Y,V,U导数与其核上两归一trace奇异值正可检当前10方向是否近该真余维3叶；这是新增诊断，不等于已证明I3/I5共同可控，也不等于有限弯曲存在。若需运用补偿，必须实际重定support在非平直首肩、求真实SL2等式，并冻结新材料后重新检全部兼容式；纯平直领已被严格一边性排除。
