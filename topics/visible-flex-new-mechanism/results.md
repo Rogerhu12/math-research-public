@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+- **2026-12-02 / 全局判据已证明，实际载体仍开**：[一个调和形式的完整环面周期流](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)。全时同g等价于同一闭叶上正标量恒定，误差精确为叶内最大/最小比减一；原实际完整torus启动固定输入加密及物理几何约束改型。
+
+- **2026-12-02 / 有条件代数刻画已证明**：[重复平面四次因子与全部领先极点](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)。有限四次模型的临界曲线等价于重复直线/二次因子，也可用十二阶接触检验；不推出固定g完整分支。[实际同支续算与长轨返回](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)保留两组新费用与真实后态，均未达到原题。
+
 - **2026-12-02 / 实际四核输入，未得同支零点**：[五个方向的七阶Schur读数](notes/2026-12-02-five-four-kernel-same-ray-seventh-schur-directions.md)。每组保持四谱，35次读数均无同一x分支异号；从两个真实端点继续。对应[有限权Schur定理](results/R935-the-four-kernel-quartic-Schur-limit-for-balanced-seventh-work.md)只计算有效八次作用，不省略高阶range或全阶闭合。
 
 - **2026-12-02 / 条件构造已证明**：[长直轨上的四个随动物理标记](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)。在真正宏厚闭载体前提下，局部同一螺旋刚移给固定g'的全时C²族，保材/厚并严格δE>0；完整载体仍待构造。真极盘参数已[严格扩到eta≥.36](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)，全帽尚未匹配。
