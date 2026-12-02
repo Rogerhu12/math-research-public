@@ -7,7 +7,7 @@ iterative eigenprobe is available where certified-sign sparse pivots fail.
 import numpy as np
 import scipy.linalg as la
 import scipy.sparse as sp
-from scipy.sparse.linalg import LinearOperator, lobpcg, splu
+from scipy.sparse.linalg import ArpackNoConvergence, LinearOperator, eigs, lobpcg, splu
 
 
 def _symmetric(H):
@@ -107,7 +107,19 @@ def _border_schur_signs(K,B):
 def projected_inertia(H,B):
     H = _symmetric(H)
     B,_ = _rows(B,H.shape[0])
-    K,_ = _equilibrate(_border(H,B))
+    K = _border(H,B)
+    K.eliminate_zeros()
+    # A shifted eigenvector may be a structural zero column. Its sign is
+    # known exactly and must be retained before symmetric equilibration.
+    keep=np.diff(K.indptr)[:H.shape[0]]!=0
+    if not np.all(keep):
+        if int(keep.sum())==len(B):
+            return dict(negative=0,near_zero=int(sum(~keep)),positive=0,
+                        method="explicit_uncoupled_zeros",full_inertia_checked=True)
+        info=projected_inertia(H[keep][:,keep],B[:,keep])
+        info["near_zero"]+=int(sum(~keep))
+        return info
+    K,_ = _equilibrate(K)
     signs = None
     method = "symmetric_pivoted_ldl"
     if K.shape[0] > 280:
@@ -132,6 +144,67 @@ def projected_inertia(H,B):
                 method=method,full_inertia_checked=True)
 
 
+
+def _left_shift_modes(H,B,W,k,project,dual):
+    """Select a shift below the bottom of the constrained generalized spectrum."""
+    def count(mu):
+        info=projected_inertia(H-mu*W,B)
+        return info["negative"],info["near_zero"]
+    low,high=-1.,1.
+    for _ in range(40):
+        ng,nz=count(low)
+        if ng==0 and nz==0:
+            break
+        low*=2
+    else:
+        raise ArithmeticError("unable to bound constrained spectrum below")
+    for _ in range(40):
+        ng,_=count(high)
+        if ng>=1:
+            break
+        high*=2
+    else:
+        raise ArithmeticError("unable to locate lower spectral edge")
+    for _ in range(12):
+        mid=(low+high)/2
+        ng,nz=count(mid)
+        if ng==0 and nz==0:
+            low=mid
+        else:
+            high=mid
+    sigma=low-max(.125*(high-low),1e-9*max(1.,abs(low)))
+    K,d=_equilibrate(_border(H-sigma*W,B))
+    f=splu(K)
+    def mv(x):
+        r=project(W@x)
+        rhs=np.r_[r,np.zeros(len(B))]
+        return project((d*f.solve(d*rhs))[:len(x)])
+    n=H.shape[0]
+    inv,V=eigs(LinearOperator((n,n),matvec=mv,dtype=float),k=k,which="LM",tol=1e-10,
+               maxiter=300,v0=np.random.default_rng(20261202).normal(size=n))
+    if np.max(abs(np.imag(inv)))>1e-8*max(1.,np.max(abs(inv))):
+        raise ArithmeticError("nonreal shift-invert eigenvalue")
+    predicted=sigma+1/np.real(inv)
+    idx=np.argsort(predicted)
+    lam=np.zeros(k)
+    X=np.real(V[:,idx])
+    for i in range(k):
+        v=project(X[:,i])
+        wn=float(v@(W@v))
+        if wn<=0:
+            raise ArithmeticError("nonpositive projected spectral metric")
+        v/=np.sqrt(wn)
+        lam[i]=float(v@(H@v))
+        r=project(H@v-lam[i]*(W@v))
+        eps=float(np.sqrt(max(0.,r@dual(r).ravel())))
+        if eps>2e-4*max(1.,abs(lam[i])) or abs(lam[i]-predicted[idx[i]])>2e-5*max(1.,abs(lam[i])):
+            raise ArithmeticError("shift-invert Rayleigh/dual-residual check failed")
+        X[:,i]=v
+    if lam[0]<low-1e-7*max(1.,abs(low)) or lam[0]>high+1e-7*max(1.,abs(high)):
+        raise ArithmeticError("inertia and shift-invert disagree at spectral edge")
+    return lam,X,"bordered_inertia_shift_invert"
+
+
 def _projected_modes(H,B,W,k):
     n = H.shape[0]
     Q = la.orth(B.T)
@@ -147,6 +220,12 @@ def _projected_modes(H,B,W,k):
         x = np.asarray(x).reshape(n,-1)
         rhs = np.vstack((proj(x),np.zeros((len(B),x.shape[1]))))
         return proj((d[:,None]*f.solve(d[:,None]*rhs))[:n])
+    try:
+        return _left_shift_modes(H,B,W,k,proj,ri)
+    except (ArithmeticError,RuntimeError,ArpackNoConvergence):
+        # If a shifted inertia or inverse iteration is unresolved, the
+        # independent reference-dual residual gate still applies below.
+        pass
     def op(fn):
         return LinearOperator((n,n),dtype=float,matvec=lambda x:fn(x.reshape(n,1)).ravel(),matmat=fn)
     # Complete the metric on the excluded normal space by identity; Q remains
