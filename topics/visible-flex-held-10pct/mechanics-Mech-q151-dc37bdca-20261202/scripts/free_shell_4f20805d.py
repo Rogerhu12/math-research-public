@@ -102,6 +102,8 @@ class FreeShell(Field):
         # same zero cross moment against Y_rev by change of angular variable.
         _,_,_,rev_jac = forms(g.yr)
         rev_w = rev_jac*g.w[:,None]*(2*np.pi/g.nt)
+        self.registration_weights = rev_w/rev_w.sum()
+        self.registration_template = g.yr[0]-(self.registration_weights[...,None]*g.yr[0]).sum(axis=(0,1))
         self.gauge = self.pose_rows(rev_w, g.yr[0])
         self.rings = np.argsort(abs(g.d-HALF))[:2]
         if set(g.side[self.rings]) != {-1,1}:
@@ -219,7 +221,11 @@ class FreeShell(Field):
         offset = (self.h/2*outward_sign)[:,None]
         outer,inner = extrema(e-offset*k),extrema(e+offset*k)
         diff = y[0]-g.yr[0]
+        covariance = np.einsum('ruc,rud,ru->cd',self.registration_template,y[0],
+                               self.registration_weights)
+        registration_values = np.linalg.eigvalsh((covariance+covariance.T)/2)
         return dict(membrane_J=float(wm/1000),bending_J=float(wb/1000),total_J=float((wm+wb)/1000),
+                    registration_min_eigen_mm2=float(registration_values[0]),
                     mid_min=middle[0],mid_max=middle[1],mid_abs=max(map(abs,middle)),
                     surface_abs=max(map(abs,outer+inner)),exterior_min=outer[0],exterior_max=outer[1],
                     interior_min=inner[0],interior_max=inner[1],

@@ -144,9 +144,14 @@ class Contact:
         w = (np.diff(edges)[:,None]*weights/2).ravel()
         u = np.arange(angular_nodes)*2*np.pi/angular_nodes
         for side in (1,-1):
-            f = shell.sample('shoulder', q, u, side)
-            _, _, jac, _ = skin(f.grid.y0, -side, shell.h)
-            self.bands.append(Band(f, -side, jac*w[:,None]*(2*np.pi/angular_nodes)))
+            # Fixed angular tiles bound construction memory without changing
+            # any node or its quadrature weight. Only the sum order changes.
+            tile = 256 if len(q)*len(u)>150_000 else len(u)
+            for first in range(0,len(u),tile):
+                f = shell.sample('shoulder',q,u[first:first+tile],side)
+                jac = np.linalg.norm(np.cross(f.grid.y0[1],f.grid.y0[2]),axis=-1)
+                self.bands.append(Band(f,-side,jac*w[:,None]*(2*np.pi/angular_nodes)))
+                del f,jac
         eq = shell.sample('shoulder', [0.], [np.pi/2,3*np.pi/2], 1)
         p, _, _, _ = skin(eq.grid.y0,-1,shell.h)
         self.rest_centers = p[0].copy()
