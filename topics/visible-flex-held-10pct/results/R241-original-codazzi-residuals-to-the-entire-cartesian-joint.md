@@ -108,4 +108,24 @@ $
 $
 At a cell boundary one propagates the bound with the true signed terminal $\|P(b)\|$, while the intermediate values give the uniform bound needed in the $D$ integral. The same method applies after angular differentiation: for $E^{(j)}$ subtract $\partial_u^jP$ and bound the lower commutators already given in the recurrence. It is sufficient to enclose the actual quadratures and both endpoint fields; a small projected collocation residual on its own does not bound these signed expressions.
 
+## A signed six-component validation of the actual Gram tensor
+
+At fixed physical $u$ put $p=M/r$, $e=(a,b,c)=(E_{32},-E_{31},E_{21})$ and $v=(P,Q,S)=R^\top D$. The exact differential equations are
+$$
+\begin{aligned}
+a'&=Lc-k/r,&b'&=pc+f,&c'&=-La-pb,\\
+P'&=LS,&Q'&=pS+c,&S'&=-LP-pQ-b.
+\end{aligned}
+$$
+The initial data are $a(0)=-1/\rho-N(0)$, $b(0)=M(0)$ and $c(0)=P(0)=Q(0)=S(0)=0$. The axial vector of $\Omega$ is $(p,-L,0)$. The commutator becomes the cross product of $e$ with that vector, and differentiating $R^\top D$ gives $-\Omega v+Ee_1$. These identities prove all six signs.
+
+For $w=Q/r+(P^2+Q^2+S^2)/(2r^2)$, the two eigenvalues of the true relative Gram difference are $w\pm\sqrt{w^2+(P/r)^2}$. In fact its entries in the orthonormal material directions are $0,P/r,P/r,2w$. A normal component $S$ enters only quadratically.
+
+Inserting any differentiable pair of approximate triples in the six equations, let $\epsilon_e,\epsilon_v$ bound the Euclidean norms of their residuals against the exact original coefficients. With uniform initial errors $A_0,B_0$, the errors of the two triples are bounded by
+$$
+ A(t)=A_0+\int_0^t\epsilon_e(s)\,ds,\qquad
+ B(t)=B_0+\int_0^t(\epsilon_v(s)+A(s))\,ds .
+$$
+Each homogeneous diagonal evolution is skew. The coupling $e\mapsto(0,c,-b)$ has operator norm one, proving these two bounds by variation of constants. The enclosure of the approximate $v$, enlarged by $B$, can be substituted in the exact eigenvalue formulas. This gives a direct full-circle posterior validation method for the original Cartesian radial development, with its true equatorial data and angular chart, when the trial residuals have been bounded over their entire cells.
+
 This lemma applies to continuous original data or to residuals bounded over full cells and the entire angular circle. The finite projected solver residual, a list of samples of $f,k$, and a right-hand finite port each leave terms in the estimates to be bounded. A closed embedded family with its geometry and a full refinement sequence requires those additional inputs.
