@@ -1,0 +1,98 @@
+{
+  "target": "b9206324873f7c15cae4774ba8e3911e709832b9d55484cbe227d6cb63322b4b",
+  "design": "488d6ea4987cedaf98c4ead42e9ebed66dc80f604f6093ecee46682d456f26e0",
+  "parent_target": "e86e2435853a6cb30a33766f7b0f58eb4c4d70cc4c79c72ad147e91daec23da5",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "source": "bcf1e9549b10aff4b23abcfbb9847289e65c3fac24c8e94c0db9bb4e0408702b",
+  "exact_33_slope_change": {
+    "max_coefficient": 4.624626176427838e-19,
+    "full_slope_circle": 5.495802326130253e-19,
+    "full_mixed_circle": 1.0494246473404023e-18
+  },
+  "physical_G_linear": 0.29918318738266025,
+  "exact_linear_G_gain": "-2063062801465052194939901532828100875544416487/1496577676626844588240573268701473812127674924007424",
+  "collar_lower": 0.8585803301532621,
+  "rim": {
+    "affine_trace_independent": 1.8229484994157903e-05,
+    "linear_trace_independent": 5.309556380127176e-08,
+    "independent_original_budget": 5.310087388866062e-08,
+    "origin_independent_sample": 4.5789867613025004e-08
+  },
+  "linear_rim_ratios": {
+    "slope_circle": 0.5347384733727291,
+    "mixed_circle": 0.5999625162878058
+  },
+  "original_center": {
+    "original_max": 7.692244820994784e-10,
+    "original_l2": 5.4952889748200556e-09,
+    "original_D": 0.9936173010235672,
+    "largest_flat_row": 69908,
+    "spectra_264_and_1024": [
+      [
+        0.0023239204121829676,
+        0.11079726230661623
+      ],
+      [
+        0.002323920412182985,
+        0.11079726230661623
+      ]
+    ],
+    "shape": {
+      "minS": 0.09837898091292219,
+      "minD": 0.9936172621354142,
+      "maxK": 3.271192044189508,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    }
+  },
+  "affine_state": {
+    "original_max": 0.0016905566899613116,
+    "original_l2": 0.031279451924037895,
+    "original_D": 0.9936805276631884,
+    "largest_flat_row": 92788,
+    "spectra_264_and_1024": [
+      [
+        0.002323894849056402,
+        0.11079286538022717
+      ],
+      [
+        0.0023238948490564176,
+        0.11079286538022717
+      ]
+    ],
+    "shape": {
+      "minS": 0.0983812900238929,
+      "minD": 0.9936805204457554,
+      "maxK": 3.27119183815081,
+      "angles": 528,
+      "radial_fractions": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "scope": "Actual field samples; continuous geometry needs its own same-field proof."
+    }
+  },
+  "spectral_ratios_264_and_1024": [
+    [
+      0.9999889999991258,
+      0.9999603155682955
+    ],
+    [
+      0.999988999999125,
+      0.9999603155682955
+    ]
+  ],
+  "original_projected_ratio": 0.21435937210614026,
+  "scope": "Direct contraction of the emitted binary input into all 977 original nodal states and velocities; corrected nonlinear root and shoulder require their own computations."
+}

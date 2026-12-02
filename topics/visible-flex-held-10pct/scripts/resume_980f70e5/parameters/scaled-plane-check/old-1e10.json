@@ -1,0 +1,14 @@
+{
+  "newton_preconditioning": 10000000000.0,
+  "purpose": "Synthetic two-direction perturbation of the real cloud center; all original nonlinear rows and domain replayed. No new nonlinear root or new tangent solve claimed.",
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "cut": "d6ac4aa797c6ff302c020f5e74966c0a67627a155a0ffef89c250a6a95cfa4ec",
+  "true_center_original_norm": 7.692244820994784e-10,
+  "old_original_norm": 0.0006573498002094535,
+  "one_original_norm": 0.00013523387032452887,
+  "two_original_norm": 0.00013523387032452887,
+  "selected": null,
+  "ratio_squared": 1.0,
+  "actual_proposals": 0
+}

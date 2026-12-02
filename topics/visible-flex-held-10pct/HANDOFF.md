@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **dad0dab121750183924bf11afaa277f517bece08**。根blob **7995ed481ede27c17bd5bc67b80604612403a328**，题blob **97184886944bc839ebc52d95162523125f9608c8**，所有实际pull后的双README差均空。私库10:58 UTC真实pull **8357eafdef2c77d7d41de8f18412fe49508b8e0b**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变。QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 11:50 UTC**。
+公开读头 **475bf1b67c75cca4e6ca59cd51abbde7e1a7c4b0**。根blob **7995ed481ede27c17bd5bc67b80604612403a328**，题blob **97184886944bc839ebc52d95162523125f9608c8**，所有实际pull后的双README差均空。私库11:33 UTC真实pull **ab9f6bf0b4e31c3ba26e5146e926c257a6ce1a07**，根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变。QUEUE仍`进行中（Astra-held10-980f70e5-20261202 / 2026-12-02）；在 math-research-public`，认领96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5。下一双pull不晚 **2026-12-02 12:20 UTC**。
 
 已读根/题/母题及H/open/log/notes全部规则；新规只读差异即遵守。普通非force main写；非快进立刻pull --rebase核规则再推。令牌只CLI环境。三子代理均gpt-6.2-astra/ultra。大数组只工件，H<10KB、一般MD<100KB。[前一完整H](https://github.com/Rogerhu12/math-research-public/blob/1bf5e8b0ce97eb2fbd56e82840e59c98d3f5fa53/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链保留所有此前读头、输入、失败和授权，压缩不撤销。
 
-本次续接重推规则读头（双README空差）：dad0dab121750183924bf11afaa277f517bece08。
+本次续接重推规则读头（双README空差）：475bf1b67c75cca4e6ca59cd51abbde7e1a7c4b0。
 
 ## 已付旧链，不重做
 
@@ -38,12 +38,13 @@ R184为实际帽自身边界、K和诱导距离的位置/支撑引理。真正�
 
 1. **真实RK256/512** run46858565945，job143381453247/143381453494，源55763bb3bcf03b22740fe4b83e9094bd0f11e6f7。两档固定原128输入，均通过prepare并在真原行/FJ求解。旧四档高精物理已success：run46851682325、art15589078743；相邻坡max .002338295956674、.000146674912243、9.174988010962e−6，近四阶数值下降，未到容差。
 2. **严格全45方向** run46862513737源100029431272eee949360f9f054c397d8e3f16a8两档success。保持G的art15593956987目标f5f32f7d…；Gmin=.2990的art15594532123目标822392f3…；实际读回都接受完整fraction1、谱内余量1e−5。原仿射PDE非线性余项仍需校正，不冒真解。
-3. **真回代新方向e86e2435853a6cb30a33766f7b0f58eb4c4d70cc4c79c72ad147e91daec23da5**：完整45方向加.001旧→strong割线，原谱比.9999867295/.9999521242，预测坡/混合比.534738/.599963，物理目标/小回执已冻结。原一维真Newton全幅残差.00788655→.00308564停滞，转.5初点后SIGKILL；只有fraction0接受，正分段没有丢失。原一维数值已入log/note；其`/tmp/held10-fresh-two-return`在11:10重置后丢失，只有未接受尝试，没有丢弃正分段。真实run46868944818/job143417669068已在原环阶段，源547a29701c；独立二维quartic整链`held10-980f70e5-e86e-return.yml`：ring→同H肩→新真1152/FJ→quad→新45，每阶段单独归档，只有原全fraction1接受才向下游。二维在原算子扰动测试回到7.696e−10，不将测试当实际目标实返。
+3. **e86e新目标**原一维全幅原残差.00788655→.00308564停滞，.5刚开始后−9，仅fraction0接受；11:10重置失去/tmp未接受尝试，数值已入note。二维全链run46868944818/job143417669068已真实在原环阶段，源547a29701c；旧two路径保持。新`two-scaled`对两轴分窗定标及同尺度极化，保旧一维候选、每点原assemble复验；同一完整原算子的制造验证1/1e10/1e12均回<7.696e−10，非新目标根。
 4. **角向真正增加状态** geometry已付M40工厂原输入并跑初始1152原F；M48先验图已恢复。新固定端口40/48双job run46868944660、jobs143417668567/143417668987均真实进入原F/J；固定原U32/H32而新模输入为零，完整增加每个原节点及F/J的未知量，非零高阶初残差必须至少一次真Newton且产生非零新状态；明确高阶环场尚未解。图工件15511730626(m40)、15512648390(m40/42/48)。其complete后继`held10-980f70e5-native-angular-ring.yml`已登记：逐读全部原F/J、原/quad节点和真实完整解析J，再解同g高阶环及全部高阶H列；新U仍另付高阶深反馈。
-5. R188新云有限坡矩阵5行/33行精确盒最优已证.05943676628467/.96159662878307，原/对偶有理gap0且G增加；已推894a9f0cde；完整有理原/对偶证书已登记[R188](results/R188-cloud-rim-control-optima.md)。此只诊断同点线性控制尺度，不替代全谱/形状和原解。
+5. R188完整有限5/33坡盒最优.05943676628467/.96159662878307已推894a9f0cde，有理原/对偶gap0；仅同点诊断。
+6. **两份真正非共线后继目标**：在33坡行的12维零空间压低原Darboux预测缺陷，keep目标40cb7457425512d435829f8e822e2bada07c0ccd9a74256e14f4702326a39d19、floor目标b9206324873f7c15cae4774ba8e3911e709832b9d55484cbe227d6cb63322b4b；精确坡改动<1e−18，原残量.001891942778/.001690556690，谱264/1024比<.99999，原独立rim严预算通过。keep精确仿射dG>1.99999999e−9。双job`held10-980f70e5-null-rim-return.yml`明确用two-scaled重求完整原环与各自同H肩，预测不作真解。
 
 ## 后续与资源
 
-所有新候选必须重新付自身原环/肩、新U真深、全连续几何。共同Cartesian二jet、完整闭嵌入、全时材料与像差、reach，以及同一g真正径/角/深/时间精化全过才改QUEUE完成。runs正继续真实Cartesian整圈配准；history在完整坡零空间中检查径向715/716的真实二次预测缺陷；geometry继续真角阶。
+所有新候选必须重新付自身原环/肩、新U真深、全连续几何。共同Cartesian二jet、完整闭嵌入、全时材料与像差、reach，以及同一g真正径/角/深/时间精化全过才改QUEUE完成。runs正继续真实Cartesian整圈配准；history接新两目标原回代并等待真实两轴半弦的45列；geometry继续真角阶。
 
 共享宿主11:10再次重置/tmp，已从既有工件恢复，不重求旧根。API限额期间正常Git与GitHub插件继续；手动dispatch无写权限，使用授权普通push触发。大型可再生数组留工件/临时区，小源及原回执入仓。公共/私库为`held10-public`/`held10-private`。本次压缩前完整H：[b256e5fb62](https://github.com/Rogerhu12/math-research-public/blob/b256e5fb6215c17ee3658152eb28af59d786de83/topics/visible-flex-held-10pct/HANDOFF.md)。

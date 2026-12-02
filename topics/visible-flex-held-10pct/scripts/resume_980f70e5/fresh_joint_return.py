@@ -138,7 +138,7 @@ def main():
     for key in ('center', 'work', 'target', 'out'):
         parser.add_argument('--'+key, type=Path, required=True)
     parser.add_argument('--phase', choices=('check', 'ring', 'shoulder'), required=True)
-    parser.add_argument('--line-search', choices=('one', 'two'), default='one',
+    parser.add_argument('--line-search', choices=('one', 'two', 'two-scaled'), default='one',
                         help='Use the original quartic line or its validated two-direction extension')
     args = parser.parse_args()
     for key in ('center', 'work', 'target', 'out'):
@@ -151,7 +151,8 @@ def main():
         base = args.work / 'reference/replay/field-021.npz'
         assert digest(base) == REF
         run(args.out / 'commands.jsonl', 'return the fresh physical direction to every original annular row',
-            HERE / ('plane_quartic_step.py' if args.line_search == 'two' else 'quartic_macro_solve.py'),
+            HERE / {'one':'quartic_macro_solve.py','two':'plane_quartic_step.py',
+                    'two-scaled':'scaled_plane_quartic_step.py'}[args.line_search],
             '--field', base,
             '--geometry', args.work / 'reference/replay/geometry-021.json',
             '--port', args.work / 'reference/port32/linear-port.json', '--restart', old.field,
