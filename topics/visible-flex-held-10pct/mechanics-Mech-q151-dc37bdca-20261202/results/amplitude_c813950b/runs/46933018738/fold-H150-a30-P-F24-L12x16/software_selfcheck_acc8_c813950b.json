@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "scope": "software-only manufactured tests; frozen shell calculation unchanged",
+  "host_run_id": "46933018738",
+  "host_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "test_source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+  "hook_sha256": "e30640d6a2c8f038f28e33bc9e515372f6c62f57f70588b8775f3eb815656762",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "fold_log_checkpoint",
+      "entrypoint_sha256": "f8d774adfef81e0264c994f47b401658526214d50a9bb1855568f28db7bfab08",
+      "exit_code": 0,
+      "stdout_sha256": "82dee20d239124f6494e0d4b1895ae47cef993ba168f7a4a28e2b161fe203ad7",
+      "passed": true,
+      "details": {
+        "status": "passed",
+        "scope": "manufactured genuine float64 NPY arrays; no shell equilibrium implied",
+        "unique_numeric_arrays": 2,
+        "declared_matching_names": 3,
+        "restored_byte_for_byte": true,
+        "duplicate_content_sent_once": true,
+        "incomplete_log_reported": true,
+        "invalid_paths_and_symlinks_refused": true,
+        "hardlinked_file_refused": true,
+        "wrong_sha_refused": true,
+        "wrong_shape_dtype_or_nonfinite_refused": true,
+        "local_and_unrelated_run_disabled": true
+      }
+    },
+    {
+      "name": "native_cycle",
+      "entrypoint_sha256": "c9977a5f0a810ae081e35a47e7fb88cd5bec1c7e848f0357466f9b9dc2b82e08",
+      "exit_code": 0,
+      "stdout_sha256": "a23ef2470d2a25d60d7bc5208ffebe5358a925f1f10963bfecab6475f8e63cfb",
+      "passed": true
+    }
+  ],
+  "script_sha256": {
+    "check_fold_log_checkpoint_c813950b.py": "f8d774adfef81e0264c994f47b401658526214d50a9bb1855568f28db7bfab08",
+    "amplitude_fold_log_checkpoint_c813950b.py": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+    "check_amplitude_native_cycle_c813950b.py": "c9977a5f0a810ae081e35a47e7fb88cd5bec1c7e848f0357466f9b9dc2b82e08",
+    "amplitude_native_cycle_c813950b.py": "18f1a042959b25f2580e09572e596c0fe42eee95d21d9cb515317df48a25a90b",
+    "amplitude_cycle_segment_c813950b.py": "d95d4c20940560080532559800cf1e93314bfd3a2e7c89bfd7093f531868ba93",
+    "amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+    "amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+    "amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+    "amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+    "run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6"
+  }
+}
