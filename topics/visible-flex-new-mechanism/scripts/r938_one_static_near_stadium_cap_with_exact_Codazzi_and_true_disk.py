@@ -97,7 +97,9 @@ def angles(n,shift):
     h=2*PI/n
     grid=list(np.arange(n)*h+h*shift)
     for c in (DARC,PI-DARC,PI+DARC,2*PI-DARC):
-        grid.extend(c+EPS*np.array([-2.,-.75,0.,.75,2.]))
+        shoulders=[.75,.84,.90,.95,.98,.996] if shift<.5 else [.73,.80,.85,.88,.925,.94,.965,.975,.99,.998,.9995]
+        offsets=np.r_[-2.,-np.array(shoulders),0.,shoulders,2.]
+        grid.extend(c+EPS*offsets)
     return np.unique(np.mod(grid,2*PI))
 
 
@@ -388,10 +390,12 @@ def positions(ids,c,nlat,nphi,quad):
     if nphi%4:raise ValueError('a marked quarter-turn must be exactly indexed')
     marked=nphi
     regular=np.arange(marked)*2*PI/marked
-    extras=[c+a*EPS for c in (DARC,PI-DARC,PI+DARC,2*PI-DARC) for a in (-2.,-.75,0.,.75,2.)]
+    outer_edge=[.75,.80,.85,.90,.925,.95,.975,.99,.998]
+    extras=[c+a*EPS for c in (DARC,PI-DARC,PI+DARC,2*PI-DARC)
+            for a in np.r_[-2.,-np.array(outer_edge),0.,outer_edge,2.]]
     base=np.r_[regular,extras]
     nphi=len(base)
-    du=np.r_[np.full(marked,1.e-4),np.full(len(extras),1.e-6)]
+    du=np.r_[np.full(marked,1.e-4),np.full(len(extras),1.e-7)]
     phi=np.r_[base,base+du,base-du,base+2*du,base-2*du]
     xg,wg=rule(12)
     def integral(a,b):
