@@ -119,3 +119,6 @@ Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853
 [单位旋转标量定理](results/R935-one-scalar-unit-rotation-closure-on-crossing-Gauss-sheets-of-the-octic.md)、[精确非平面腰带及异帽三jet](results/R938-an-exact-nonplanar-material-belt-and-cubic-matching-of-two-different-caps.md)、[原凸包内全域power切割](results/whole-hull-dual-power-cuts-for-a-weighted-skin.md)均全文核后直接results。分别仍缺实际有限标量解/全帽非线性/光滑全g流。新6a8固定真实secant源查物理strong、IBP和unit互易；mode12是完整场诊断，角频选择禁止它进入cubic5，撤回此前将其视作O5漂移原因的暗示。新db8f双负K及小球盘换初g，真实根出来接异帽完整flux配对，不重旧222。
 
 [真实52/72标记网](notes/2026-12-02-actual-marked-cartesian-skins-and-full-metric.md)全外向/覆盖余量浮数通过且实际合法有限NPZ保存，但完整overlay误差.568/.436、锚速误差约.66、厚度比仍.0984。读真初NPZ与固定cochain做平滑全曲面法变，不能仅限8心，也不能以PL梯度跳跃宣布光滑不可能。全凸包23ed同时优化真几何，所有新胞及拓扑重新实算。
+
+
+[全法速真实等价](results/global-normal-speed-equation-in-marked-flat-coordinates.md)已证两个模量均值、全迹方程和完整二阶张量；[实际凸包/双负回执](notes/2026-12-02-actual-whole-hull-repair-and-double-negative-checkpoint.md)给新的12心R/D=.09961462仍未.1，及908个新粗首根中的负C32候选。必须续真正冻结源的独立精化；DOP853接口错误已定位，旧908不重扫。单位Gauss新固定g全标量入口同时推进，不能以面积式独自当等距。

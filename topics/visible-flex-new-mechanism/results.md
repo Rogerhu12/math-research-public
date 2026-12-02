@@ -110,3 +110,6 @@
 - **2026-12-02 / 新全局闭合约化已证明**：[跨Gauss片的单位旋转与一个标量方程](results/R935-one-scalar-unit-rotation-closure-on-crossing-Gauss-sheets-of-the-octic.md)包括两极光滑、正K带补通量、穿越K=0、首模保持与显式真Jac；是精确约化，实际有限解仍open。
 - **2026-12-02 / 非平面共同材料带及异帽三jet条件已证明**：[精确腰带、两帽flux与物理宽a*](results/R938-an-exact-nonplanar-material-belt-and-cubic-matching-of-two-different-caps.md)给平坦度量、真实不同帽接口和三阶和条件；不把形式兼容当有限存在。
 - **2026-12-02 / 完整原凸包上的凸优化及曝光条件已证明**：[五变量dual功切割](results/whole-hull-dual-power-cuts-for-a-weighted-skin.md)涵盖真jet/原凸包、目标界及需full-dimensional cell的球片曝光；实际浮LP必须另作有向验证。
+
+
+- **2026-12-02 / 全曲面法速与完整共同g一阶条件已证明**：[marked平图中的两个全局模量、复导数逆、全迹及真实二阶张量](results/global-normal-speed-equation-in-marked-flat-coordinates.md)无有限中心限制；真实非刚体弦规范与有限材料下界独立。实际有限族仍需求解。
