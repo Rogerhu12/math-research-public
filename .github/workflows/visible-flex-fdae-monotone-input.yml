@@ -72,6 +72,14 @@ jobs:
           input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_bounds.py"
           sha256sum "$input"
           python "$input" --radial 4096 --start "$RUNNER_TEMP/two-primary-actual.npz"
+      - name: Propagate exact Cauchy equations from both moving waists on the complete two-dimensional tensor
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_cauchy.py"
+          sha256sum "$input"
+          python "$input" --angles 96 --cut 45 --rate 2048 --phases .125 .5 1
+          python "$input" --angles 144 --cut 69 --rate 4096 --phases .125 .5 1
       - name: Refine the same space-time positions at fixed full initial tensor
         shell: bash
         run: |
