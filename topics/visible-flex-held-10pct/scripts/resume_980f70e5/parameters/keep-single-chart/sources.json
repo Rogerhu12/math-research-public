@@ -1,0 +1,31 @@
+{
+  "sources": {
+    "refine_coupled_shoulder.py": "489c36661570996bb9019d5637c2c193cf3e0a43b2e86fd5731bf966a7978ba9",
+    "sample_refined_tensor.py": "b90f4d3616ab30483c449ae7249a4818641ce2c2480f1a47e66b6c045ae81780",
+    "apply_tensor_spline.py": "2d950fe4639380c23c6ca556a1025ef7537854e164a973d29515448f55ec79a9",
+    "refine_coupled_cap.py": "243284ce4763e723131d1a51fa41b62bb3ed50cc695e8bf2b5cbecdea9f759d7",
+    "refined_shoulder_certificate.py": "db593b92caa712a8fa8b493da1c52606aaefa5368937d7e3ec33fe50946c3439",
+    "refined_cap_certificate.py": "c3bd746c2d07359353c6bb14dd9ade19b128abad191167f8ed9f02a5c9384479",
+    "refined_cap_geometry.py": "e2f5b3a2dad1a59640100fa2cebfcbbbc56dc34642ba74f1fc1e3bb0f105fde4",
+    "pad_refined_support.py": "4e586aef7edc3632dbe61536aba800b0ca973c15477ca4077ffa634ac3c6799d",
+    "replay_single_chart.py": "de94a3f7e7eac1bc18bfb6267103fc716a6f533da0fe0e129de19832caa438e2"
+  },
+  "receipts": {
+    "metric-controls-16.json": "70a27c29f61c4f24be220e287003cbc281f8dd155a3b8ad0f48c94a9c6e3fe88",
+    "refined-cap-16.json": "bc896a1e0dc965fcea141e74e9bcf8fd70d083ede68a6a381ce9feaff7b1e5d9",
+    "refined-cap-geometry.json": "4ebcefffe5d53aab37703042868fe4f1b4dae6768d35b58e9cd7761691544207",
+    "refined-cap-proof.json": "2f05243393acd52e8c7603005ab3f0af9cf38aaab250be21a46ec84c5a7c0a1f",
+    "refined-shoulder-16.json": "02c072ee63f998d12be8df065708913dd34ff8460c97069b67272e3fc079dfa4",
+    "refined-shoulder-center.json": "2f9b57d9eccefc2ee40ee06b8bc0f1dfd0ad7c3d1ffa4a0a4f2adc4985591e71",
+    "refined-shoulder-proof.json": "dadb3876db6b32cd2ae02ec80275508f8cf3734c4e4db79de39cbb08f5a5c518"
+  },
+  "dependencies": [
+    "replay_coupled_step",
+    "sparse_band_metric",
+    "coupled_prefix_metric",
+    "coupled_cap_metric",
+    "partition_shoulder_metric"
+  ],
+  "structural_field": "fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2",
+  "audited_replay_source_before_output_reconstruction": "9165dadaaab4c89886ffddacb521bcd2be67d6e88bd0e43611667b1c3438b14c"
+}

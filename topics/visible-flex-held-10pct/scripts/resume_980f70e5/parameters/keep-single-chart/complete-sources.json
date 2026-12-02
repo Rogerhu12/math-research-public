@@ -1,0 +1,15 @@
+{
+  "initial_manifest": "6b3a609276876f9cc02e34cc0cab6eb0a54b9f24024917409d1839aef17c4936",
+  "sources": {
+    "single_chart_family.py": "a212f5020a9d8430a021d2a2f1dfefc6b9a327599d48fb94636553369da8962a",
+    "refined_spectral_bound.py": "c632b8d1a11415406b9ee224bb98a8b04b02d716b11766aaeadb49d86510d484",
+    "actual_fixed_metric_drop.py": "ed6b556d717bebe86f77957adfb6a0409534dfdefa6a968722382666774f0e4e"
+  },
+  "receipts": {
+    "padded-same-16.json": "4d6fefc92cdc9c818598122fbbcc3d8a7b4f95b4ad27d8d7bb6cf94b899dca51",
+    "refined-shoulder-geometry.json": "133127a98f35a127b1a1440453777104d0790293f56ba9779c1c957faaf0d6c6",
+    "finite-marked-16.json": "d89a7fbfd69044e4e0e5b5d2f7243f79ddf3c979cd272f3ceb45b753569c8463",
+    "refined-sharp-16.json": "c559c92adb1d5c8d5212413ae647b5b4e8bec723cfd1c15471def10eeae01e69",
+    "actual-metric-drop.json": "0477d924313573ff3f01cb068d86951a8b57950b36b192d804b75dd7d45795df"
+  }
+}

@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **c8155afe5a3aa38a58060e047364924b521c3b69**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
+公开读头 **b2c13dd1ab65b66f294d6d9dcfdeead3873ceda5**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
 
 根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/0b7d690daa9233994c4f11ce499051d0cd3a3370/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：7105a59fd166443efe3efbd9b123031211351b1a、c8155afe5a3aa38a58060e047364924b521c3b69。
+本次续接重推规则读头（双README空差）：7105a59fd166443efe3efbd9b123031211351b1a、c8155afe5a3aa38a58060e047364924b521c3b69、b2c13dd1ab65b66f294d6d9dcfdeead3873ceda5。
 
 ## 1. keep同g完整闭族：当前主要路线
 
@@ -16,7 +16,7 @@
 
 第一实际有限场fe2622bd01ed7e75a6eb051aaa1a71ad8a4765c4bf3a4486a557c7a95d20f1f2（6帽+4肩方向及自由五次）源11+3已推0b7d690d。训练2.472010346e−7，独立32半格肩2.472011290e−7/帽1.259330418e−7。hex控制6e427d0128aea64465172abb3e45e8ed4ff4506270c88f13e41d59b9bb1bc5ba，源清单546089a8…；root空目录再生数组及两JSON全同。旧fe26的最后240拼接跨仍欠，不能将其部分证充全域。
 
-**新单图真实非线性核心γ(c+δc)**：肩 **c434b3847df3e85efb1a36351c296c80722e58f62e8da78f21e72754f36dce83**、帽 **3fc5c41a5bb9053d5ccf4bb1ca44fcfd9b2568bbbc97904824042d966a7d614c**。705肩跨度+352帽跨度、175/176角模，精确共二jet。root16:37已在空目录重建两数组及512真核心/全部连续metric证字同；无需再设重复验收门。完整12新源及参数在held10-runs-recovered/scripts/resume_980f70e5，R205全文正在形成后直接推。sources11f7a55a…、complete-sources6df84082…；所有完整SHA在这两清单。
+**新单图真实非线性核心γ(c+δc)**：肩 **c434b3847df3e85efb1a36351c296c80722e58f62e8da78f21e72754f36dce83**、帽 **3fc5c41a5bb9053d5ccf4bb1ca44fcfd9b2568bbbc97904824042d966a7d614c**。705肩跨度+352帽跨度、175/176角模，精确共二jet。root16:37已在空目录重建两数组及512真核心/全部连续metric证字同；无需再设重复验收门。[R205](results/R205-single-chart-family-on-one-fixed-physical-metric.md)完整证明及12新源/必要hex参数已登记；输出仅生成，源及输出SHA在parameters/keep-single-chart两清单。入口已改为直接重算中心和全部回执，数学11源不变。
 
 新全域全时marked metric≤**1.998203182086621e−7**，旧fe26真点≥**2.1155653845308574e−7**，严格实际下降≥1.1736220244423635e−8。新全肩support≥.4563141/radius≤1.4945609021/|κ|≤3.288020684；帽|κ|<3.2。D≤2.9891218041566283，reach/D≥.10057311823400959，δmat/D≥.10026721532477255，0<δE≤8.121086425781251e−76，四固定标记原峰曲率仍严格高于全无标记面。已有5个t网（单个≤2364487字节）及16/32/64真时间误差近4倍下降，history待推生成源/工作流。
 
