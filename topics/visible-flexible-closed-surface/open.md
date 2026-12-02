@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**sector-partial-exterior：** e6e2真实世界角与时间相位的独立区间读取已核六槽；第一层外域仅支付7.8471875/8，剩余489/3200进入真正联合细分。部分支付范围与未决森林严格分开，后继低内存断点继续，不称完整管。 [详证](notes/2026-12-02-2f975-closure-three-sector-exterior-cover.md)
+
 **sector-static-shoulders：** e6e2自身世界三扇映射后的静内壁、四标记与两准确肩在r=.36976的各法管不等式全付；显式算自身DΦ/D²Φ及实际二阶喷流，未借旧静域曲率。活动曲壁全管另付。 [详证](notes/2026-12-02-2f975-closure-three-sector-static-and-shoulders.md)
 
 **3a-circles-peaks：** 3a5348自身两条v=1/40完整纬圈及全时间II负定，各精确质量1；真实三变量新定位Gram409.906221ppm、曲率2.708581441，均带回继步，不把旧留点峰2.6932冒作全界。 [详证](notes/2026-12-02-2f975-fixed-3a5348-two-complete-circles-and-shifted-peaks.md)
