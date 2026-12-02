@@ -92,7 +92,7 @@ def enclosure(v,u,metric,depth):
         a=b=c=0
         for i in range(max(0,j-5),min(j,5)+1):
             k=j-i
-            scale=domain.S.D.rat(Q(comb(5,i)*comb(5,k),comb(10,j)))
+            scale=mb.S.D.rat(Q(comb(5,i)*comb(5,k),comb(10,j)))
             a=a+scale*dot(v[i],v[k]);b=b+scale*dot(v[i],u[k]);c=c+scale*dot(u[i],u[k])
         coefficients.append((a/E-1,b/(E*G).sqrt(),c/G-1))
     work=[list(zip(*coefficients))]
@@ -141,7 +141,7 @@ def main():
             ids,w=weights(j,a.n)
             pair=[]
             for arr in (V,U):
-                pair.append(tuple(sum(domain.S.D.rat(h[k])*arr[i] for i,h in zip(ids,w)) for k in (0,1)))
+                pair.append(tuple(sum(mb.S.D.rat(h[k])*arr[i] for i,h in zip(ids,w)) for k in (0,1)))
             der.append(pair)
         peak=0.;per=[]
         for j in range(a.n-1):
