@@ -1,0 +1,40 @@
+{
+  "schema": "q151-selected-original-span-correction-4f20805d-v1",
+  "status": "Prepared pilot. No solve, derivative test, or equilibrium acceptance is recorded in this parameter file.",
+  "source": "d32affc5921834ff6803f93d77b9369996c952db",
+  "parent": {
+    "run": "46931697963",
+    "case": "free-all-H150-h060-K17",
+    "document_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+    "artifact": 15645460880,
+    "archive_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  },
+  "trial_space": "Original 48 x 128, K17 M5, 15-degree fixed phase snapshots; original six pose rows, two harmonic controls and natural-state whitening.",
+  "selection": "Original ordinal 200 is the 90 degree full-amplitude section of the from_full history. Optional separate comparison ordinal 50 is the 30 degree full-amplitude section.",
+  "energy_rule": "NativeQuadrature original signed material axes, 4-point Gauss per original radial element and 256 uniform angular points. Both sides and both charts are integrated with positive weights. Hotspot extrema on extra zero-weight nodes require their own readback.",
+  "validation": "Every accepted step stays in the original fixed-C affine section and must decrease the original-span energy. A central directional derivative on two increments checks the initial analytic projected gradient. Gradient threshold is copied from the original signed path. Compact Hessian only chooses directions. Positive Rayleigh values in a partial original-span Hessian subspace do not prove positive definiteness.",
+  "jobs": [
+    {
+      "name": "pilot-source-section-H060-K17-a90-full",
+      "script": "amplitude_source_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--ordinal",
+        "200",
+        "--order",
+        "4",
+        "--nt",
+        "256",
+        "--max-steps",
+        "1",
+        "--hvp-count",
+        "0",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
