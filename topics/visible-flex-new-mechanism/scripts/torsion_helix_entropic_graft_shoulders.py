@@ -11,6 +11,7 @@ import time
 import numpy as np
 from scipy.interpolate import CubicSpline
 from scipy.special import logsumexp
+from torsion_helix_true_local_skin_graph import upper_sqrt,lower_sqrt
 
 def sha(p):return sha256(Path(p).read_bytes()).hexdigest()
 def dt(x,y):return np.einsum('ni,ni->n',x,y)
@@ -119,7 +120,8 @@ class Graft:
         return dict(x=x,normal=oriented,z=z,Xs=Xs,Xu=Xu,Xss=yss,Xsu=ysu,Xuu=yuu,
             E=E,F=F,G=G,IIss=l,IIsu=m,IIuu=n,kmax=abs(H)+disc,area=area,fullzero=np.abs(f),s=s,u=u,
             cutoff_value=c,cutoff_du=du,cutoff_duu=dd,normal_IIuu_per_cutoff_second=dt(oriented,N)*h0/den,
-            entropy_at_true_point=h0,entropy_vertical_at_root=den)
+            entropy_at_true_point=h0,entropy_vertical_at_root=den,entropy_on_grafted_zero=h,
+            entropy_gradient_dot_graft_normal=dt(g,oriented))
 
 def acceleration_intervals(Y,kcap):
     E,F,G=Y['E'],Y['F'],Y['G'];l,m,n=Y['IIss'],Y['IIsu'],Y['IIuu']
@@ -144,6 +146,49 @@ def acceleration_intervals(Y,kcap):
             sampled_second_only_feasible=bool(not fixed and not locked and lo<=hi)))
     return rows
 
+def whole_rays(row,local,cloud,tau,bias,sampled_g):
+    # The exact fallback bounds need no floating Gibbs solve. Sampling is reported separately.
+    w=Q(row['shoulder_width']);inner=Q(row['protected_true_width']);z=Q(row['outer_column_depth'])
+    zi=Q(row['vertical_cutoff_plateau']['exact']);E=Q(row['analytic_height_rhs']['exact'])
+    m=Q(row['uniform_fiber_increase']['exact']);D=Q(row['whole_grafted_torus_D_upper']['exact']);rho=D/10
+    loc=next(v for v in local['rows'] if Q(v['width'])==w)
+    g0=Q(loc['all_label_grad_deviation']['exact'])+2*upper_sqrt(14*tau);q=E/m
+    K=Q(local['K_upper']);r=Q(local['radius']);d=upper_sqrt(1+w*w);gw=w-inner;bf=abs(Q.from_float(float(bias)))
+    C1=(Q(15,8)+3*bf/16)/gw;C2=(6+2*bf)/gw**2
+    # In the addressed true cloud the stored numerator bounds the constructed sum
+    # K*sqrt(1+w0²)+w0+r*(K'+K²+1+w0*K), hence in particular r*K'.
+    with np.load(cloud,allow_pickle=False) as Z:K1=Q(int(Z['center_ss_numerator']),int(Z['error_denominator']))/r
+    aa=Q(1,4);bgamma=min((1-K*K*aa**2/6)/K,Q(loc['nonlocal_curve_center_distance_lower']['exact'])/2,1/K)
+    gd=upper_sqrt(1+K*K);A=K*d+w;P2=(A+upper_sqrt(A*A+4))/2
+    p1=g0*d+C1*E;p2=2*d*d+(2*r+g0)*P2+2*C1*g0*d+C2*E
+    base=upper_sqrt(w*w+q*q);vmin=2*r-g0-2*q
+    # For the normal at the source itself use its actual root coordinate box.
+    jden=1-upper_sqrt((1+K*K)*q*q+w*w);gstar=Q(0)
+    if jden>0 and vmin>p1/jden:gstar=lower_sqrt(vmin*vmin-(p1/jden)**2)
+    last=2*rho*(gstar-2*rho)-2*E
+    winner=None;near_only=None
+    for k in range(1,501):
+        a=Q(k,10000)
+        if a>=2*rho:break
+        b=base+a
+        if b>=bgamma or gd*b>=1:continue
+        J=1/(1-gd*b)
+        if q+J*a>=zi:continue
+        B=K+b*gd+b*(K1+K*K+1);X2=(B+upper_sqrt(B*B+4*(K*K+2)))/2
+        L=2+J*J*(p2+J*p1*X2)
+        if a*L>=2*m:continue
+        first=a*(gstar-a)-2*E
+        new=dict(a=str(a),actual_tube_radius=str(b),ambient_near_Hessian_upper=str(L),
+            near_margin=str(2*m-a*L),first_far_margin=str(first),second_far_margin=str(last),
+            required_gstar_at_both_ends=str(max(a+2*E/a,2*rho+E/rho)))
+        if near_only is None or Q(new['required_gstar_at_both_ends'])<Q(near_only['required_gstar_at_both_ends']):near_only=new
+        if first>0 and last>0:winner=new;break
+    return dict(strict_all_normal_rays_excluded_by_global_constants=winner is not None,strict_row=winner,
+        best_directed_short_segment=near_only,directed_global_gradient_alignment_lower=str(gstar),
+        sampled_gradient_alignment_min=sampled_g,global_height_abs_upper=str(E),core_normal_tube_radius_lower_open=str(bgamma),
+        archived_curvature_derivative_upper=str(K1),scope='An actual global reach certificate additionally needs the principal curvature bound over all modified points.')
+
+
 def fd_checks(A,s,u,base):
     out=[]
     for h,k in [(1.e-4,4.e-5),(5.e-5,2.e-5)]:
@@ -158,7 +203,7 @@ def fd_checks(A,s,u,base):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for k in ('graft-return','regular-state','finite-archive','cloud','output'):ap.add_argument('--'+k,required=True)
+    for k in ('graft-return','regular-state','finite-archive','cloud','local-return','output'):ap.add_argument('--'+k,required=True)
     ap.add_argument('--ns',type=int,default=72);ap.add_argument('--nu',type=int,default=9)
     ap.add_argument('--biases',type=float,nargs='+',default=[0.]);ap.add_argument('--normal-ray-samples',type=int,default=9)
     o=ap.parse_args();dst=Path(o.output);dst.mkdir(parents=True,exist_ok=True);start=time.perf_counter_ns()
@@ -170,7 +215,8 @@ def main():
         gr=json.loads(Path(o.graft_return).read_text());geo=gr['new_weight_regular_geometry'];G=gr['whole_entropic_analytic_skin']
         if sha(o.regular_state)!=geo['state_sha256'] or gr['input_addresses']['finite_archive']!=sha(o.finite_archive) or gr['input_addresses']['cloud']!=sha(o.cloud):
             raise ArithmeticError('The complete accepted graft inputs are required')
-        report['source_graft_sha256']=sha(o.graft_return)
+        if sha(o.local_return)!=gr['input_addresses']['local']:raise ArithmeticError('A matching directed local geometry report is required')
+        local=json.loads(Path(o.local_return).read_text());report['source_graft_sha256']=sha(o.graft_return)
         if not G['entropic_analytic_closed_torus_proved']:raise ArithmeticError('No proved closed analytic parent')
         with np.load(o.regular_state,allow_pickle=False) as z:q=z['squared_radii']
         with np.load(o.finite_archive,allow_pickle=False) as z:c=z['centers']
@@ -178,7 +224,7 @@ def main():
         for row in gr['exact_true_ribbon_replacement']:
             if not row['genuine_C2_closed_torus_exactly_contains_marked_ribbon']:continue
             inner=float(Q(row['protected_true_width']));w=float(Q(row['shoulder_width']))
-            tangents=(np.arange(o.nu)+.5)/o.nu;us=np.r_[-(inner+(w-inner)*tangents),inner+(w-inner)*tangents]
+            tangents=(np.arange(o.nu)+.5)/o.nu;us=np.unique(np.r_[-w,-(inner+(w-inner)*tangents),np.linspace(-inner,inner,7),inner+(w-inner)*tangents,w])
             ss=(np.arange(o.ns)+.271)*fr.L/o.ns;su=np.meshgrid(ss,us,indexing='ij');s,u=[a.ravel() for a in su]
             D=float(Q(row['whole_grafted_torus_D_upper']['exact']));rho=.1*D
             for bias in o.biases:
@@ -190,7 +236,7 @@ def main():
                 item=dict(width=w,protected_width=inner,profile_bias=bias,ns=o.ns,nu_per_side=o.nu,
                     sampled_max_principal_abs=score,sampled_local_radius_over_directed_D=float(1/(D*score)),desired_rho=rho,
                     peak_label=[float(s[where]),float(u[where])],height_abs=float(abs(Y['z']).max()),
-                    minimum_area=float(Y['area'].min()),zero_rms=float(np.linalg.norm(Y['fullzero'])/np.sqrt(len(s))),
+                    minimum_area=float(Y['area'].min()),normal_ray_bound=whole_rays(row,local,o.cloud,Q(G['tau']),bias,float(Y['entropy_gradient_dot_graft_normal'].min())),zero_rms=float(np.linalg.norm(Y['fullzero'])/np.sqrt(len(s))),
                     state_sha256=sha(actual),state_filename=actual.name,curvature_acceleration_at_fixed_value_and_slope=acceleration_intervals(Y,1/rho),
                     full_site_solve_residual_max=S.maxres,
                     full_site_primal_dual_gap_max=S.maxgap,all_site_restarts=S.allsite_retries)
