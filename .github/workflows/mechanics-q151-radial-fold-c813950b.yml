@@ -1,10 +1,24 @@
 name: q151 native polar free-shell folds c813950b
 on:
   workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: "Previous run carrying the verified coefficient artifact, empty for a new branch"
+        required: false
+        type: string
+      angles:
+        description: "JSON list of azimuths to solve"
+        required: false
+        default: "[30,45,60,90]"
+        type: string
+      levels:
+        description: "JSON list of adjacent trial space names"
+        required: false
+        default: '["P-F24-L12x16","P-F24-L24x32"]'
+        type: string
   push:
     branches: [main]
     paths:
-      - .github/workflows/mechanics-q151-radial-fold-c813950b.yml
       - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_fold_launch_c813950b.json
 permissions:
   contents: write
@@ -22,8 +36,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        alpha: [30,45,60,90]
-        level: [P-F24-L12x16,P-F24-L24x32]
+        alpha: ${{ fromJSON(inputs.angles || '[30,45,60,90]') }}
+        level: ${{ fromJSON(inputs.levels || '["P-F24-L12x16","P-F24-L24x32"]') }}
     env:
       HELD10_GH_TOKEN: ${{ github.token }}
       ANGLE: ${{ matrix.alpha }}
@@ -50,13 +64,21 @@ jobs:
         run: |
           python -m pip install -r "$FROZEN/requirements.txt"
           python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+      - name: Retrieve exact saved coefficients for this case and level
+        if: inputs.resume_run_id != ''
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.resume_run_id }}
+          name: q151-fold-c813950b-a${{ matrix.alpha }}-${{ matrix.level }}-${{ inputs.resume_run_id }}
+          path: ${{ runner.temp }}/resume
       - name: Continue full-amplitude branch and locate loss of the radial minimum
         run: |
           python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
             --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
             --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
             python "$FROZEN/scripts/run_radial_fold_c813950b.py" --alpha "$ANGLE" --level "$LEVEL" \
-            --cache "$RUNNER_TEMP/cache" --states "$RUNNER_TEMP/states" --out "$RUNNER_TEMP/output"
+            --cache "$RUNNER_TEMP/cache" --states "$RUNNER_TEMP/states" --out "$RUNNER_TEMP/output" --minutes 285 --resume "$RUNNER_TEMP/resume"
       - name: Publish small receipts and hashes
         if: always()
         run: python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level "$LEVEL" --mode fold --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
@@ -75,9 +97,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        alpha: [30,45,60,90]
+        alpha: ${{ fromJSON(inputs.angles || '[30,45,60,90]') }}
     env:
       ANGLE: ${{ matrix.alpha }}
+      PRIOR_RUN: ${{ inputs.resume_run_id }}
       LABEL: fold-H150-a${{ matrix.alpha }}-compare
     steps:
       - uses: actions/checkout@v4
@@ -99,8 +122,15 @@ jobs:
           git archive "$GITHUB_SHA" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" | tar -x -C "$RUNNER_TEMP/frozen"
           frozen="$RUNNER_TEMP/frozen/$TASK_DIR"
           python -m pip install -r "$frozen/requirements.txt"
-          if test -s "$base-P-F24-L12x16/event.json" && test -s "$base-P-F24-L24x32/event.json"; then
-            python "$frozen/scripts/amplitude_critical_c813950b.py" compare --coarse "$base-P-F24-L12x16/event.json" --fine "$base-P-F24-L24x32/event.json" --out "$RUNNER_TEMP/output/comparison.json"
+          c="$base-P-F24-L12x16/event.json"
+          f="$base-P-F24-L24x32/event.json"
+          if test -n "$PRIOR_RUN"; then
+            prev="$task/results/amplitude_c813950b/runs/$PRIOR_RUN/fold-H150-a$ANGLE"
+            test -f "$c" || c="$prev-P-F24-L12x16/event.json"
+            test -f "$f" || f="$prev-P-F24-L24x32/event.json"
+          fi
+          if test -s "$c" && test -s "$f"; then
+            python "$frozen/scripts/amplitude_critical_c813950b.py" compare --coarse "$c" --fine "$f" --out "$RUNNER_TEMP/output/comparison.json"
           else
             echo '{"pass_gate":false,"reason":"one or both physical event files absent; inspect respective failure and progress receipts"}' > "$RUNNER_TEMP/output/comparison.json"
           fi

@@ -283,6 +283,13 @@ class Corrector:
         if key in self.cache:
             return self.cache[key]
         m=self.model(float(h))
+        resume=getattr(self.args,"resume_section",None)
+        if resume is not None:
+            found=resume(float(c),float(h),getattr(self,"section_stage","radial_corrector"),m)
+            if found is not None:
+                self.cache[key]=found
+                self.records.append(found[1])
+                return found
         points=list(self.cache)+list(self.anchors)
         near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/max(1e-10,self.h1-self.h0))**2)
         seed=self.cache[near][0] if near in self.cache else self.anchors[near]
@@ -310,13 +317,14 @@ class Corrector:
             ctrl=dict(kind="fixed",alpha_deg=self.args.alpha,fraction=c/m.C0)
             xs,natives,audits,tangents=polish_many(m,[x],[ctrl],cache=self.args.cache,order=rb["order"],
                     n_angle=rb["n_angle"],tolerance=self.cfg["stationarity_tolerance"],max_steps=8,
-                    stability=True,return_tangents=True,
+                    stability=True,return_tangents=True,final_peak_search=False,
                     **({"quadrature_config":self.quad_config} if self.quad_config is not None else {}))
             x,nat,audit=xs[0],natives[0],audits[0]
             rec.update(U_J=nat["U_J"],force_N=nat["radial_force_N"],
                        projected_residual=nat["projected_gradient_dual_norm"],
                        native_stationarity_pass=audit["native_stationarity_pass"],
-                       energy_and_tangent="original_span")
+                       energy_and_tangent="original_span",final_peak_search=False,
+                       native_quadrature_identity=nat.get("native_quadrature_identity"))
             shape=m.record(x,self.args.alpha,c/m.C0)
             if nat["min_area_ratio"]<=0 or not proper(shape):
                 raise BranchFailure("invalid area or body frame after native correction")
@@ -346,6 +354,7 @@ class Corrector:
             rec["q_reaction_N"]=[float(force_source["dU_dqx_N"]),float(force_source["dU_dqy_N"])]
             rec["q_hessian_N_per_mm"]=diag["d2U_dq2_N_per_mm"]
         # Optional strength of a branch jump, in physical mm, for the evidence.
+        rec["continuation_stage"]=getattr(self,"section_stage","radial_corrector")
         if self.cache:
             disp=(m.position_basis@(x-seed)).reshape(-1,3)
             rec["rms_step_mm"]=float(np.sqrt(np.average(np.sum(disp*disp,axis=1),weights=m.w)))
@@ -367,6 +376,7 @@ class Corrector:
             return dict(passed=False,reason="could not establish independent full-amplitude equilibrium")
         previous,anchors=self.cache,self.anchors
         self.cache={}
+        self.section_stage="independent_full_amplitude_connection"
         self.anchors={(m.C0,h):x}
         checks=[]
         try:
@@ -382,6 +392,7 @@ class Corrector:
                     scope="same field recovered from full amplitude; inward slope sign checked at sampled sections")
         finally:
             self.cache,self.anchors=previous,anchors
+            self.section_stage="radial_corrector"
 
     def fold(self):
         from amplitude_readback import readback_many
@@ -470,8 +481,25 @@ class Corrector:
         m=self.model(float(h))
         rb=getattr(self,"rb",cfg["independent_readback"])
         qcfg=getattr(self,"quad_config",None)
-        native=readback_many(m,[x],cache=self.args.cache,order=rb["order"],n_angle=rb["n_angle"],
-                             **({"quadrature_config":qcfg} if qcfg is not None else {}))[0]
+        kwargs=dict(cache=self.args.cache,order=rb["order"],n_angle=rb["n_angle"],
+                    **({"quadrature_config":qcfg} if qcfg is not None else {}))
+        native=readback_many(m,[x],**kwargs)[0]
+        if getattr(self.args,"verify_full_connection",False):
+            pair_states=[self.cache[(float(q["C_mm"]),float(hp))][0] for q in pair]
+            pair_native=readback_many(self.model(float(hp)),pair_states,
+                    controls=[dict(kind="fixed",alpha_deg=self.args.alpha,fraction=q["C_mm"]/m.C0) for q in pair],**kwargs)
+            def peak_receipt(n):
+                names=("U_J","Um_J","Ub_J","min_area_ratio","mid_peak_pct","face_peak_pct",
+                       "native_quadrature_identity","native_peak_grid_identity","native_peak_search_performed",
+                       "projected_gradient_dual_norm","dU_dqx_N","dU_dqy_N")
+                return {k:n[k] for k in names}
+            result["fold_final_readback"]=peak_receipt(native)
+            for q,n in zip(pair,pair_native):
+                q["final_readback"]=peak_receipt(n)
+                if (not n["native_peak_search_performed"] or abs(n["radial_force_N"])>cfg["force_tolerance_N"]
+                       or n["projected_gradient_dual_norm"]>cfg["stationarity_tolerance"]):
+                    result["status"]="opposite_stability_root_failed_independent_readback"
+                    return result
         theta=np.deg2rad(2*self.args.alpha)
         Fn=float(native["dU_dqx_N"]*np.cos(theta)+native["dU_dqy_N"]*np.sin(theta))
         result["native"]=dict(force_N=Fn,projected_residual=native["projected_gradient_dual_norm"],

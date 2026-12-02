@@ -2,6 +2,10 @@
 import argparse
 import json
 import os
+import shutil
+import time
+
+import numpy as np
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -11,7 +15,11 @@ from amplitude_orientation import check_fixed_minimum
 from run_amplitude import provenance, save
 
 
+class ChunkComplete(Exception):
+    """Soft time budget reached after a verified field was saved."""
+
 def run(a):
+    started=time.monotonic()
     launch=json.loads(a.request.read_text())
     production_path=ROOT/"parameters"/launch["production_parameters"]
     production=json.loads(production_path.read_text())
@@ -40,7 +48,8 @@ def run(a):
                     source_stride=level["source_stride"],radial_refine=level.get("radial_refine",1),**args)
     model.use_tangent_predictor=production.get("use_tangent_predictor",False)
     prov=provenance(production_path,a.cache)
-    prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
+    for filename in (Path(__file__).name,"amplitude_critical_c813950b.py"):
+        prov["script_sha256"]["scripts/"+filename]=digest(Path(__file__).with_name(filename))
     prov["parameter_sha256"][a.request.name]=digest(a.request)
     prov["parameter_sha256"][cfg_path.name]=digest(cfg_path)
     seedfile=a.out/"seed_from_A.json"
@@ -51,14 +60,50 @@ def run(a):
              continuation_direction="from_A",size=case,h_mm=h,parameters=details,records=[],
              external_initial_values=dict(file=str(ext.relative_to(ROOT)),sha256=digest(ext),source=other["source_revision"]),
              scope="Compact equilibria followed from full amplitude; initialization for independent original-span correction.")
+    completed=[]
+    if a.resume and (a.resume/"output"/"seed_from_A.json").is_file():
+        prior=json.loads((a.resume/"output"/"seed_from_A.json").read_text())
+        identities=("input_sha256","script_sha256","parameter_sha256","mesh","level","size","h_mm","external_initial_values")
+        if any(prior[k]!=doc[k] for k in identities):
+            raise ValueError("resume source, parameters, input geometry or observation rule differs")
+        if any(float(r["alpha_deg"])!=a.alpha for r in prior["records"]):
+            raise ValueError("resume azimuth differs")
+        a.states.mkdir(parents=True,exist_ok=True)
+        def recover(info):
+            p=a.resume/"states"/info["file"]
+            if not p.is_file() or digest(p)!=info["sha256"]:
+                raise ValueError("resume field checksum failed: "+info["file"])
+            path=a.states/info["file"]
+            shutil.copyfile(p,path)
+            return np.load(path,allow_pickle=False)
+        prior_records=prior["records"]
+        for r in prior_records:
+            recover(r["state"])
+        sect=a.resume/"output"/"sections.json"
+        if sect.is_file():
+            old=json.loads(sect.read_text())
+            if (old["mesh"]!=level or old["alpha_deg"]!=a.alpha or old["native_quadrature"]!=production["native_quadrature"]
+                  or old["control_signature"]!=model.control_signature or old["seed_sha256"]!=digest(a.resume/"output"/"seed_from_A.json")):
+                raise ValueError("resume section bundle does not match its physical seed")
+            for r in old["sections"]:
+                recover(r["state"])
+                completed.append(r)
+        doc["resumed_from"]=dict(run=prior["run_id"],source=prior["source_commit"],
+                     seed_sha256=digest(a.resume/"output"/"seed_from_A.json"),verified_section_count=len(completed))
+    else:
+        prior_records=[]
     x=None
     for j,f in enumerate((1.,.5*(1.+fraction),fraction)):
-        x,rec=model.solve(a.alpha,f,initial=x,maxiter=production["maxiter"],
-                          tolerance=production["stationarity_tolerance"])
-        if rec.get("converged"):
-            x,rec=check_fixed_minimum(model,x,a.alpha,f,tolerance=production["stationarity_tolerance"],
-                                      max_escapes=production["max_negative_escapes"])
-        rec["state"]=save(a.states,"seed_%d"%j,x)
+        if j<len(prior_records) and abs(prior_records[j]["fraction"]-f)<1e-12 and prior_records[j].get("stable_fixed_C"):
+            rec=dict(prior_records[j])
+            x=np.load(a.states/rec["state"]["file"],allow_pickle=False)
+        else:
+            x,rec=model.solve(a.alpha,f,initial=x,maxiter=production["maxiter"],
+                              tolerance=production["stationarity_tolerance"])
+            if rec.get("converged"):
+                x,rec=check_fixed_minimum(model,x,a.alpha,f,tolerance=production["stationarity_tolerance"],
+                                          max_escapes=production["max_negative_escapes"])
+            rec["state"]=save(a.states,"seed_%d"%j,x)
         doc["records"].append(rec)
         dump(seedfile,doc)
         print(json.dumps(dict(stage="from_full_seed",fraction=f,force=rec["dU_dC_N"],
@@ -66,21 +111,44 @@ def run(a):
         if not rec.get("converged") or not rec.get("stable_fixed_C") or not rec.get("frame_proper"):
             raise RuntimeError("selected full-amplitude branch lost compact equilibrium or section stability at seed")
         model.remember_fixed_minimum(x)
-    completed=[]
-    def save_probe(v,rec,p):
-        n=len(completed)
-        item=dict(rec,state=save(a.states,"section_%03d"%n,v))
-        completed.append(item)
+    def write_sections():
         dump(a.out/"sections.json",dict(source=prov["source_commit"],run=prov["run_id"],
              alpha_deg=a.alpha,size=case,mesh=level,seed_sha256=digest(seedfile),
              control_signature=model.control_signature,native_quadrature=production["native_quadrature"],
              scope="Intermediate native fixed-C equilibria and their native Schur curvatures",sections=completed))
+    if completed:
+        write_sections()
+    def lookup(c,h,stage,m):
+        matches=[r for r in completed if r.get("continuation_stage")==stage and r.get("attempt",0)==attempt
+                 and abs(r["C_mm"]-c)<=2e-13*m.C0 and abs(r["h_mm"]-h)<=2e-14*max(1,h)]
+        if not matches:
+            return None
+        r=matches[0]
+        if not (r["native_stationarity_pass"] and r["projected_residual"]<=cfg["stationarity_tolerance"]
+                and r["section_inertia"]["negative"]==r["section_inertia"]["near_zero"]==0
+                and r["energy_and_tangent"]=="original_span" and r.get("native_quadrature_identity")):
+            raise ValueError("resume record lacks a stable, stationary native section")
+        info=r["state"]
+        path=a.states/info["file"]
+        if digest(path)!=info["sha256"]:
+            raise ValueError("resume section checksum changed")
+        v=np.load(path,allow_pickle=False)
+        if v.shape!=(m.n,) or np.max(np.abs(m.constraints@v-m.target(a.alpha,c/m.C0)))>1e-8:
+            raise ValueError("resume field has a different gauge or amplitude")
+        return v,{k:val for k,val in r.items() if k not in ("state","attempt")}
+    def save_probe(v,rec,p):
+        n=len(completed)
+        item=dict(rec,attempt=attempt,state=save(a.states,"section_%03d"%n,v))
+        completed.append(item)
+        write_sections()
         print(json.dumps(dict(stage="native_section",index=n,h=rec["h_mm"],C=rec["C_mm"],
                               force=rec["force_N"],K=rec["k_N_per_mm"])),flush=True)
+        if a.minutes and time.monotonic()-started>=60*a.minutes:
+            raise ChunkComplete("native section and coefficient checksum preserved before runner time limit")
     param=SimpleNamespace(receipts=[seedfile],parameters=cfg_path,out=a.out/"event.json",cache=a.cache,
                  states=a.states,alpha=a.alpha,size=case,mesh=mesh_key(level),direction="from_A",
                  h_bracket=[lo,hi],C_bracket=[model.C0*flo,model.C0*fhi],external_candidate=ext,
-                 frame=level["frame"],native=True,prepared_seed_model=model,section_finished=save_probe,verify_full_connection=True)
+                 frame=level["frame"],native=True,prepared_seed_model=model,section_finished=save_probe,resume_section=lookup,verify_full_connection=True)
     windows=[]
     for attempt in range(3):
         result=refine(param,cfg)
@@ -115,12 +183,18 @@ if __name__=="__main__":
     parser.add_argument("--cache",type=Path,required=True)
     parser.add_argument("--states",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
+    parser.add_argument("--resume",type=Path,help="previous Actions artifact directory containing output/ and states/")
+    parser.add_argument("--minutes",type=float,default=0.,help="preserve a restartable stage after this wall time")
     parser.add_argument("--alpha",type=int,choices=(30,45,60,90),required=True)
     parser.add_argument("--level",required=True)
     args=parser.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
     try:
         success=run(args)
+    except ChunkComplete as exc:
+        dump(args.out/"paused.json",dict(stage="restart_required",reason=str(exc),
+             source=os.getenv("GITHUB_SHA"),run=os.getenv("GITHUB_RUN_ID")))
+        raise SystemExit(0)
     except Exception as exc:
         dump(args.out/"failure.json",dict(stage="physical_fold",reason=repr(exc),
              source=os.getenv("GITHUB_SHA"),run=os.getenv("GITHUB_RUN_ID")))

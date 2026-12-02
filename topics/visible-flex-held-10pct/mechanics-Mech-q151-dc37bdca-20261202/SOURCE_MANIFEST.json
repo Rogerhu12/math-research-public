@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-7,
+  "metric_relative_bound_source_R153": 5.590867e-07,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -374,10 +374,46 @@
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-      "executor_status": "shared disk filled during rebase; terminal disconnected; continuing with small text GitHub interface and Actions",
+      "executor_status": "Terminal restored; fresh partial checkout and local retry outside the full shared workspace. No original geometry hashes or mechanics gates changed.",
       "private_clone": "blob:none retry using tree:0; read only, no edits",
       "accepted_new_results": [],
-      "status": "in progress; all pilot values require convergence checks"
+      "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
+      "private_latest_actual_pull": "db4e19755b8436303d10a2dc831518ec0b55a1cf",
+      "public_latest_actual_pull": "a5632ad25713a7e468e27670ed8d2e791af59671",
+      "root_readme_checked_utc": "2026-12-02T17:22:00Z",
+      "final_control": {
+        "body_frame": "polar_caps",
+        "gauge_n_angle": 1024,
+        "control_n_angle": 1024,
+        "family_order": 24,
+        "native_positive_rule": {
+          "angular_rule": "cell_gauss",
+          "angular_cells": 64,
+          "angular_order": 4,
+          "radial_common_n": 48
+        },
+        "native_peak_n_angle": 512
+      },
+      "production_batch": {
+        "run_id": 46932471762,
+        "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+        "parameters": "parameters/amplitude_batch_c813950b.json",
+        "physical_jobs": 72,
+        "status": "queued; numerical success and all acceptance gates remain separate"
+      },
+      "radial_folds": {
+        "run_id": 46933018738,
+        "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
+        "parameters": "parameters/amplitude_fold_launch_c813950b.json",
+        "physical_jobs": 8,
+        "status": "queued; prior Ritz results supply numerical initial values only"
+      },
+      "method_audits": {
+        "polar_frame_run": 46930026060,
+        "legacy_native_tangent_run": 46928089129,
+        "dilation_derivative_run": 46918400625,
+        "scope": "Algorithm and control definitions verified; legacy area_eckart fields are not mixed with final polar_caps physics for convergence."
+      }
     }
   ],
   "D150_reference_coordinate_audit": {

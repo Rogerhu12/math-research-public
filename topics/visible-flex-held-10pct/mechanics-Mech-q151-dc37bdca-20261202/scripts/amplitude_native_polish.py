@@ -13,7 +13,7 @@ from amplitude_stability import stable_tangent
 
 def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 tolerance=2e-5,max_steps=8,checkpoint=None,stability=True,return_tangents=False,
-                quadrature_config=None):
+                quadrature_config=None,final_peak_search=True):
     shapes=[np.asarray(x).copy() for x in states]
     controls=[dict(c) for c in controls]
     histories=[[] for _ in shapes]
@@ -132,7 +132,10 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
                 iteration=iteration+1,histories=histories,elapsed_s=time.time()-started))+'\n')
     # Search strain extrema only for the final states, using the identical
     # positive-weight quadrature for the energy and residual audit.
-    records,gradients=read(shapes,controls,peak_search=True)
+    if final_peak_search:
+        records,gradients=read(shapes,controls,peak_search=True)
+    # Each accepted coefficient/control pair already owns its exact original-span
+    # record and gradient in records/gradients, including rejected-trial handling.
     audits=[]
     native_hessians={}
     stable_indices=[i for i,(r,c) in enumerate(zip(records,controls)) if gate(r,c)]
@@ -147,7 +150,7 @@ def polish_many(model,states,controls,*,cache,order=4,n_angle=256,
             initial_native_dual=initial_residual[i],final_native_dual=residual(r,ctrl),
             native_stationarity_pass=bool(passed),history=histories[i],
             controls=ctrl,hessian_quadrature_role='compact tangent for directions; original spans for final inertia',
-            original_span_energy_acceptance=True,spatially_converged=False)
+            original_span_energy_acceptance=True,final_peak_search=bool(final_peak_search),spatially_converged=False)
         if passed and stability:
             if ctrl['kind']=='fixed':
                 system=full
