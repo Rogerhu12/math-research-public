@@ -371,7 +371,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
     };
 }
 // Develop the full Cartesian frame at fixed physical azimuth, then differentiate the developed map on an independent grid.
-function audit(sol,eq,raw,meta,nang=512,sub=5){
+function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null){
     let K=sol.K,g=sol.grid,y=sol.y,d=2*K+1,pr=makeProfile(meta),p=ports(eq,raw,K,pr.at(g.at(-1))[0],nang),ll=p.left(sol.c),rr=p.right(sol.z),u=rr.values.map(r=>r[0]),jac=rr.values.map(r=>r[3]);
     let c=eq.core_coefficients_hex.map((v,i)=>hex(v)+(sol.c[i]||0)),freq=eq.core_frequencies;
     let v=Array.from({
@@ -475,6 +475,7 @@ function audit(sol,eq,raw,meta,nang=512,sub=5){
         return f
     }
     let fy=g.map((t,i)=>fun(y[i],t)),maxF=0,maxH=0,minN=1e9,gram=0,compat=0,Kpeak=0,sup=1e9,rad=0,area=1e9;
+    if (bodyReader) return bodyReader({K,g,y,u,rho,chartBasis,pr,fy,sub});
     let end=[...ll.values,...rr.values].length;
     let trace=[ll,rr].map((arr,j)=>{
         let out=[0,0],b=chartBasis(j?g.at(-1):0,arr.values.map(v=>v[0])),zx=j?y.at(-1):y[0];
