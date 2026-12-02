@@ -1,0 +1,14 @@
+{
+  "case": "H150-h060-a30-C0-L48-exact-axes",
+  "artifact_id": 15647780086,
+  "previous_run": 46961473814,
+  "source_commit": "0ab4425a2fcc0d7e9489e94eb380d4f6b076b1a1",
+  "donor_path": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+  "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "bridge_sha256": "16685aafe3adf56c6a46539968172a1d1dd5d8c83d4cd5723120f4a7aac96d6d",
+  "preflight": {
+    "software_source": "220e8c69470b3ee845c0893ea5b5f89b83fae7e7",
+    "receipt_blob": "f23ac9212f303e8d2caf5bdeb513574af140ad9d",
+    "derived_G6_helper_sha256": "e28355073032d7486ea51546813a494586ac66be4b2c7242fcd72417e082c421"
+  }
+}
