@@ -374,7 +374,7 @@ def verdict(levels,reference):
             scale=max(abs(y).max(),abs(s['E_end_J']-s['E_start_J']),1e-12)
             identity.append(float(s['derivative_integral_defect_J']/scale))
     asp=all(r['passes'] for r in spatial.values())
-    at=all(r['passes'] for v in temporal for r in v) and max(identity)<=.02
+    at=all(r['passes'] for v in temporal for r in v.values()) and max(identity)<=.02
     raw=[v['temporal'][-1]['upper_max_on_quadrature_J'] for v in levels]
     start=[v['temporal'][-1]['starting_F90_J'] for v in levels]
     anchors=[metric(np.array(fo),np.array(reference),1e-12) for fo in start]
