@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "scope": "manufactured sparse metric and event schema only",
+  "maximum_dual_relative_error": 0.0,
+  "refused_invalid_cases": 5
+}
