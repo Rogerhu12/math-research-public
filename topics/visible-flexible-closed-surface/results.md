@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9004：具10%完整法管的双柱腰共振参考](results/R9004-thick-resonant-closed-torus-reference.md)（静态几何已证明）：真闭连通C²环面D<1.251、reach≥.127；全部偏移互不交证明和10000有向格完成。m3 Jacobi两端近零仅数值，有限幅度、固定g解及图像变化另待。
+
 - [R475：实际53d旋转肩数据迫使有限距离曲率发散](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)（已证明的指定类排除）：全负K带的W首正末负，C² Cauchy唯一性迫旋转在简单零发散；准确保肩类无精确C²延拓。一般肩数据和别的完整g仍开放，无C⁰误差底。
 - [R9003：闭环面非圆外腰上的两个准确圆弧及运动标记](results/R9003-two-circular-arcs-in-a-noncircular-closed-waist.md)（已证明的完整输入与条件几何）：释放整圆外腰，仍四缝C²；局部圆心不同的两标记刚体运动给δE>0，保内腰材料下界。有限b自己的法管及全闭等距方程另付；已有三阶兼容/Gauss真实66→204发现程序，不计固定g收敛。
 
