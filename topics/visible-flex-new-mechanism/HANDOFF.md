@@ -23,6 +23,8 @@
 - H101 run46770703324：graph 八叶均未覆盖，不能从两端第五 work 异号推出中间零点。新 even 10..28 与 odd15/17/19/21/23 共15普通逆实返 proved=True，原各自官方包保留。H120 run46770714322 六有限环谱残差仍约 .63–.70，没有同侧第五 work 括区；不重新运行同样失败输入。
 - Cubic run46771388285/job143085511175 已自然返回：官15553381800/23703B/SHA25618e1616ddeb32d32efe65687ecf358ae0cf8242cb49741ed1bf7e3dcd8563d04，新315556119034ns。真1/54，新 qe9d96f57…，η1.017497843、κ工作1.765903900/球1.806102733；两端原严格幅扣新扰动仍保，全 g/全厚仍未成。接这个真实后态，不重跑原1步。
 
+- [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。继续常挠率非圆 S1 载体的正则闭合与真实帽型。
+
 ## 继承的其他真实末态
 
 H118 [18路54级同载精化](notes/2026-12-01-r935-actual-fixed-load-material-time-and-frequency-refinements-on-eighteen-octic-paths.md)：ray2/.003 同 g/时域误差 6.67e−7→1.33e−7→2.29e−8，但严格材约 .00136D；六宏载材>.3D而 g/厚失败。不得用缩载代替固定载加密。H116 三 exact+三 binary 初厚≥.102D，未推广至宏载。
