@@ -23,7 +23,8 @@ OUTNAME="software_selfcheck_acc8_c813950b.json"
 FILES=("check_fold_log_checkpoint_c813950b.py","amplitude_fold_log_checkpoint_c813950b.py",
        "check_amplitude_native_cycle_c813950b.py","amplitude_native_cycle_c813950b.py",
        "amplitude_cycle_segment_c813950b.py","amplitude_free_spline.py",
-       "amplitude_native_hessian.py","amplitude_native_polish.py","amplitude_native_readback.py")
+       "amplitude_native_tangent.py","amplitude_native_polish.py","amplitude_readback.py",
+       "amplitude_native_quadrature.py","amplitude_orientation.py","amplitude_stability.py","run_amplitude.py")
 
 def digest(p):
     return hashlib.sha256(p.read_bytes()).hexdigest()
@@ -88,10 +89,6 @@ def maybe_run(out,states,label):
                     row["details"]=value
                 elif key=="native_cycle" and proc.returncode==0:
                     row["passed"]=any(s.startswith("PASS native parent chain,") for s in proc.stdout.splitlines())
-                if proc.returncode:
-                    # The tests contain no secrets or physical arrays. Keep only a
-                    # bounded error tail; encoded test blocks are captured internally.
-                    row["failure_tail"]=proc.stdout[-2500:]
                 record["checks"].append(row)
             record["status"]="passed" if all(r["passed"] for r in record["checks"]) else "failed"
     except Exception as err:
