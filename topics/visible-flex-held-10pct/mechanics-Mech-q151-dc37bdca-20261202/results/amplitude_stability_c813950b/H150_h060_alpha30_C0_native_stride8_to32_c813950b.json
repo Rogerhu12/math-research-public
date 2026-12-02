@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "analysis": "Native readback at fixed material amplitude zero on the same polar F24 12x16 space, common grid and strain search. Two independent solves used different compact direction quadratures. This comparison supplies no new spatial or path-step acceptance.",
+  "case": "H150-h060",
+  "alpha_deg": 30,
+  "fraction": 0,
+  "initial_branch": "from_A",
+  "solve_count_for_this_comparison": 0,
+  "sources": {
+    "stride8": {
+      "run_id": "46932471762",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "source_script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "receipt": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "receipt_sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd",
+      "receipt_blob": "0e9fb85af5e8a66a726e003196efe101e938cf80",
+      "state": {
+        "file": "H150-h060_P-F24-L12x16_a30_from_A_f0.00000000.npy",
+        "sha256": "572d556b193191e03a5c28fd568c0038c24d308a15f1ff6a496b6b1513cd4ccb",
+        "coefficients": 574
+      },
+      "predictor": {
+        "file": "H150-h060_P-F24-L12x16_a30_from_A_f0.00000000_solver.npy",
+        "sha256": "951d7d0ce9d3256af634bda9f107111fdf63058fdf7d89af5d915380756ec7e9",
+        "coefficients": 574
+      },
+      "frame": "polar_caps",
+      "basis": "polar-cubic-v1/12x16/cyl-even-through-24-v1/polar-caps-v1",
+      "control": "polar_caps/cap1024/ring1024",
+      "native_grid": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "native_peak_grid": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+      "dual": 0.000009210164488184036,
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "proper": true,
+      "positive_jac_min": 0.9998740430576533,
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "stationary": true,
+      "stable": true
+    },
+    "stride32": {
+      "run_id": "46938303361",
+      "source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
+      "source_script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "6c89eb9c418a73b9b4b521cdf35527ccc2fa3a65d8938a58a1edb64e12783a2b",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+        "scripts/resume_amplitude_native_c813950b.py": "e55d5f1b4f4f904baddadb1bf4012a3c592178eb6d82aacbae120b5ecdc1e506"
+      },
+      "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-first/first_native.json",
+      "receipt_sha256": "f45c3828621e1a494199c69b900b91010a219b87ec0439fb12e062bf8c843065",
+      "receipt_blob": "8546e07fbfe2ea88601e97d852ab8f76d7020661",
+      "state": {
+        "file": "H150-h060_P-F24-L12x16-S32_a30_from_A_f0.00000000.npy",
+        "sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
+        "coefficients": 574
+      },
+      "predictor": {
+        "file": "H150-h060_P-F24-L12x16-S32_a30_from_A_f0.00000000_solver.npy",
+        "sha256": "f8ce1552aea18c7f9e5502c7d9e468de3b31c10deb70eb688dc089875bba5595",
+        "coefficients": 574
+      },
+      "frame": "polar_caps",
+      "basis": "polar-cubic-v1/12x16/cyl-even-through-24-v1/polar-caps-v1",
+      "control": "polar_caps/cap1024/ring1024",
+      "native_grid": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "native_peak_grid": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+      "dual": 0.000009205822730641834,
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "proper": true,
+      "positive_jac_min": 0.9998740430575347,
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "stationary": true,
+      "stable": true
+    }
+  },
+  "metadata_same": {
+    "basis": true,
+    "control": true,
+    "native_grid": true,
+    "peak_grid": true
+  },
+  "measurements": {
+    "U_J": {
+      "stride8": 0.047045313122165255,
+      "stride32": 0.047045313122165186,
+      "stride8_minus_stride32": 6.938893903907228e-17
+    },
+    "Um_J": {
+      "stride8": 0.00014104948256722243,
+      "stride32": 0.00014104948256641356,
+      "stride8_minus_stride32": 8.088690307828106e-16
+    },
+    "Ub_J": {
+      "stride8": 0.046904263639597994,
+      "stride32": 0.04690426363959876,
+      "stride8_minus_stride32": -7.632783294297951e-16
+    },
+    "mid_peak_pct": {
+      "stride8": 0.015336692746634073,
+      "stride32": 0.01533669307165983,
+      "stride8_minus_stride32": -3.2502575630921626e-10
+    },
+    "inner_peak_pct": {
+      "stride8": 0.5414286868781563,
+      "stride32": 0.5414286868811772,
+      "stride8_minus_stride32": -3.020916850005051e-12
+    },
+    "outer_peak_pct": {
+      "stride8": 0.5372505569745133,
+      "stride32": 0.5372505569677434,
+      "stride8_minus_stride32": 6.7699179595592796e-12
+    },
+    "inner_vm_MPa": {
+      "stride8": 9.279985027000201,
+      "stride32": 9.27998502863525,
+      "stride8_minus_stride32": -1.6350494291828e-9
+    },
+    "outer_vm_MPa": {
+      "stride8": 9.40563489782485,
+      "stride32": 9.405634893392277,
+      "stride8_minus_stride32": 4.432573419421715e-9
+    },
+    "face_peak_pct": {
+      "stride8": 0.5414286868781563,
+      "stride32": 0.5414286868811772,
+      "stride8_minus_stride32": -3.020916850005051e-12
+    },
+    "face_vm_MPa": {
+      "stride8": 9.40563489782485,
+      "stride32": 9.405634893392277,
+      "stride8_minus_stride32": 4.432573419421715e-9
+    },
+    "dU_dqx_N": {
+      "stride8": -9.280001958958627,
+      "stride32": -9.28000196010589,
+      "stride8_minus_stride32": 1.1472636174403306e-9
+    },
+    "dU_dqy_N": {
+      "stride8": 1.1383572547214072e-12,
+      "stride32": 1.3316249987676685e-12,
+      "stride8_minus_stride32": -1.9326774404626127e-13
+    },
+    "radial_force_N": {
+      "stride8": -4.640000979478328,
+      "stride32": -4.640000980051793,
+      "stride8_minus_stride32": 5.734648311772617e-10
+    },
+    "torque_Nmm": {
+      "stride8": -2.877699564754212e-17,
+      "stride32": -1.4296616102901124e-14,
+      "stride8_minus_stride32": 1.4267839107253582e-14
+    },
+    "B_registered_rms_mm": {
+      "stride8": 0.006888115940109886,
+      "stride32": 0.006888115940097961,
+      "stride8_minus_stride32": 1.192535653560256e-14
+    },
+    "B_rms_roundoff_scale_mm": {
+      "stride8": 2.5441702196875985e-8,
+      "stride32": 2.5441702196850554e-8,
+      "stride8_minus_stride32": 2.5430840752330283e-20
+    },
+    "projected_gradient_dual_norm": {
+      "stride8": 0.000009210164488184036,
+      "stride32": 0.000009205822730641834,
+      "stride8_minus_stride32": 4.341757542201743e-9
+    },
+    "gauge_only_dual_residual": {
+      "stride8": 6.546759399651754,
+      "stride32": 6.552437802110546,
+      "stride8_minus_stride32": -0.005678402458792142
+    }
+  }
+}
