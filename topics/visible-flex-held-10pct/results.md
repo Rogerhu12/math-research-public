@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R214](results/R214-two-strict-clamped-cap-refinements-on-the-keep-metric.md)：同一真实共边及原g/R209内核，帽全域连续误差依次≤1.0887413e−7、6.0712472e−8、3.8296585e−8；每个新上界严格小于前层真实点下界，末层全帽K≤3.2。
+
 - [R213](results/R213-further-spatial-improvement-on-the-original-material-profile.md)：实际814节点闭族全时metric≤1.2485522543e−7、reach/D≥.1005719705、δmat/D≥.1002660711；936节点新肩整域≤8.6025166177e−8，两个严格新旧点/全域比较都通过。
 
 - [R212](results/R212-one-fixed-marked-metric-and-exact-exterior-error-transport.md)：一次固定标记目标g*（8cbc474e…），在原真实平cuff直接准确实现四图；证明全时marked g*误差等于原未标记g误差，消除永久标记的正误差底而保留全部外部真实精化任务。
