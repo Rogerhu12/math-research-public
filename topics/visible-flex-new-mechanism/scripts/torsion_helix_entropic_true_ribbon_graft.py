@@ -72,6 +72,7 @@ def main():
     for k in ('cloud','finite-archive','core-return','support-return','local-return','material-return','output'):
         ap.add_argument('--'+k,required=True)
     ap.add_argument('--tau',default='1/100000000');ap.add_argument('--protected-width',default='3/200');ap.add_argument('--max-shoulder-width',default='3/50')
+    ap.add_argument('--bits',type=int,choices=[24],default=24,help='The addressed first local certificate uses a 24-bit grid')
     ap.add_argument('--expected-local-sha');o=ap.parse_args();folder=Path(o.output);folder.mkdir(parents=True,exist_ok=True)
     start=time.perf_counter_ns();ret=dict(stages=[])
     def save(stage,item):
@@ -80,6 +81,9 @@ def main():
         print('ENTROPIC_TRUE_GRAFT_CHECKPOINT '+json.dumps(dict(stage=stage,value=item),allow_nan=False),flush=True)
     try:
         local=json.loads(Path(o.local_return).read_text());rr=json.loads(Path(o.material_return).read_text());R=Input(o)
+        if R.S!=1<<24 or R.U%R.S or int(local.get('coordinate_grid_denominator',R.S))!=R.S:
+            raise ArithmeticError('The local graph and the analytic graft use different coordinate grids')
+        ret['coordinate_grid_denominator']=R.S;ret['true_cloud_grid_denominator']=R.U
         if o.expected_local_sha and sha(o.local_return)!=o.expected_local_sha:raise ArithmeticError('Incorrect addressed local graph return')
         if local['source']!={k:sha(getattr(o,k)) for k in ('cloud','finite_archive','core_return','support_return')}:raise ArithmeticError('The local report uses other finite or true inputs')
         if rr['cloud_sha256']!=sha(o.cloud) or rr['support_return_sha256']!=sha(o.support_return):raise ArithmeticError('The material bound belongs to different true labels')
