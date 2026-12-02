@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R222](results/R222-one-changed-common-rim-and-a-complete-marked-closed-family.md)：24c肩+1c4帽共用真实39ad二jet，整闭族同g*全时误差≤7.9766441e−8、reach/D≥.10060324、δmat/D≥.10029725、δE>0；完整1320跨/844800几何盒及舍入提升均付，严格小于R213旧闭面一点。
+
 - [R225](results/R225-strict-whole-disk-refinement-at-the-same-analytic-cone.md)：同一个准确解析端口及整肩锥保持不变，实际c88帽使整个极点至r_c盘误差≤1.436257e−8，严格小于前层真实点≥1.529452e−8；全新几何和同域严格下降均付，内肩继续。
 
 - [R224](results/R224-exact-common-analytic-cap-and-entire-outgoing-cone.md)：固定g*全帽经精确Wiener端提升，与同raw整常坡肩锥形成共二jet嵌入盘；全域误差≤1.771659e−8、K≤3.200001、support≥1.221216。完整帽生成与连续界附于证明，r=.619内肩仍待。

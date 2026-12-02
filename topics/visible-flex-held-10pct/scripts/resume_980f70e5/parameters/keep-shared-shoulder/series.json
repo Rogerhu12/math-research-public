@@ -1,0 +1,51 @@
+{
+  "original_R213": "9590ff2e34ffafb3c58633e657af6ddee30ccbce72d4f4a65b35caf8b7f4c99e",
+  "prior_stages": [
+    {
+      "control": "radial-54.json",
+      "control_file": "f30bce945245afa40efe71aee18625a33db3302db3bf87bed07dd551a40fdf1d",
+      "starting": "9590ff2e34ffafb3c58633e657af6ddee30ccbce72d4f4a65b35caf8b7f4c99e",
+      "output": "3a765528e2e7bd16b304da54129708913f0a6ac7fde400376fc842702af01022"
+    },
+    {
+      "control": "radial-68.json",
+      "control_file": "ee6b3bf09ab285dbcce28f6b41023865240a620eadab11ad2034ec9fe97255ce",
+      "starting": "3a765528e2e7bd16b304da54129708913f0a6ac7fde400376fc842702af01022",
+      "output": "57fcb5c917f1cc8aac17d0a513fa4fa5405101674589865e496f7c2f18f1529c"
+    },
+    {
+      "control": "radial-74.json",
+      "control_file": "586d97b82b5c291054841b791536234da890e626acd0b9a20b083e3f382324f8",
+      "starting": "57fcb5c917f1cc8aac17d0a513fa4fa5405101674589865e496f7c2f18f1529c",
+      "output": "2e7b5c55b47416086fb9dbfce5de7488ead616e55d3f372106c1d30a10572170"
+    },
+    {
+      "control": "radial-62.json",
+      "control_file": "fa4fdd0be98f5bb86b1d5a0c511dac3805be73a1a6300566ec482e2da73fdcce",
+      "starting": "2e7b5c55b47416086fb9dbfce5de7488ead616e55d3f372106c1d30a10572170",
+      "output": "087c45627509066c2850cf91eb2a3f81c9da678af12bf6806dfc73cac793cca8"
+    },
+    {
+      "control": "radial-120.json",
+      "control_file": "10ac5678aac211606b2197fa8ddcef7854d1356d76a623df7300a628b9083230",
+      "starting": "087c45627509066c2850cf91eb2a3f81c9da678af12bf6806dfc73cac793cca8",
+      "output": "fc1b943ce6f4ab36ff88a935cfeeaa54c6e842c3c4afef48a0dad772f135f4f2"
+    }
+  ],
+  "physical_source": "8653df55c241b30f7bab14d0441816e6e0b60a20d4eb296ec9ea8e80c5a1b77b",
+  "finite_port": "39ad94f66a536f81de0d9385b7947690ac304260001d917863f9ac7a6e4bf03c",
+  "new_raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+  "common_port_widths_hex": [
+    "0x1.ec63af646735cp-2",
+    "0x1.4753037ffa000p-8",
+    "0x1.4753037ffa000p-8"
+  ],
+  "installed": "e8ef23dff1fade3c2cb32e1227e022108802e7d53a3eacfcf172188c97e8b7cb",
+  "common_control": {
+    "control": "common-interior.json",
+    "control_file": "ed56a6914c2ac80e930b9b32e88a81fc1825cd00fb78a5900a1a0b068cf304fb",
+    "starting": "e8ef23dff1fade3c2cb32e1227e022108802e7d53a3eacfcf172188c97e8b7cb",
+    "output": "24c449f552599d0839d35b536735a55d1f9a5429d421f592a974fc95a9f161f0"
+  },
+  "initial_widths": "12cef0ca5412b42ce98b633105d58f8c542ca7add5feda27902c55560623217d"
+}
