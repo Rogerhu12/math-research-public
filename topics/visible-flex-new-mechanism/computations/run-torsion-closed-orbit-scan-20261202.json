@@ -1,0 +1,11 @@
+{
+  "source_git_blob": "5235109050a3679fad28770d138114adbad9bc9a",
+  "source_branch_commit": "0997a34d6d635bf27946b0e04d9b0bf6942c776d",
+  "argv": [
+    "--power",
+    "13",
+    "--jobs",
+    "4"
+  ],
+  "scope": "Actual analytic closed constant-torsion orbit scan. Normal ball values are finite samples; transverse closure and an all-time closed fixed-metric surface are not supplied."
+}

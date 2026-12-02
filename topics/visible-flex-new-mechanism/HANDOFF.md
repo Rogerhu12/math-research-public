@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 08:51:39 UTC / d1af1cd5b5369a95d68fc99b96c68b5f1872b014**。
 私库最近实际终端 pull 为 **2026-12-02 08:51:38 UTC / c4702c822f502aeb69633ff88aa1d5d42b97b1cf**；QUEUE保持本会话进行中。
 
-已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。初次实跑 46835208379 已推 0e166b3336c108c39e0fec7c651b9270903e37d6。每条结论推一次；数学工作不因执行故障中止。
+已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。初次实跑 46835208379 已推 0e166b3336c108c39e0fec7c651b9270903e37d6。每条结论推一次；数学工作不因执行故障中止。09:09 UTC云执行状态重置后已从远程主支恢复；已推结论及实际Actions未丢失。
 
 遵守根12/15：完整证明直接 results；未证写明缺口，不设审查/冻结前置。科学计算只用公开 Actions，如实记录各次独占时间；只存源/参数/run/hash、短结论与必要小状态，不放整日志/可重算包/Release。HANDOFF<10KB、open<30KB、md<100KB。当前日志 [log-2026-12-02.md](log-2026-12-02.md)。[接手时全部分支与旧参数/费用入口](notes/2026-12-02-inherited-state-before-new-work.md)按原文保留，所有旧结论与失败范围继续有效，不重做。
 
@@ -18,12 +18,12 @@
 ## 2026-12-02 已证与正在实际推进
 
 - [R938 完整极距障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)：旧释放凸深帽的任何保 belt 配准（含两帽交换）双 Lipschitz 失真 >27/25，任共同 g 两端 operator 误差 >52/677。原 area/inradius/两幅/厚结论保留；必须改变实际帽型或初 g。[全时双标量定理](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)已证明：唯一正光滑 L(s),t(s) 同时保 dA 与真实顶点内径；仍受完整极距障碍，继续真实非凸帽。
-- [R935 实际 sigma 修复](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)：四次势在 P0=diag(sigma,sigma,1) 与 D=diag(1,-1,0) 上分别重算，物理根须 q²<sigma²；全部二阶/三阶/曲率随真实 P 更新。H119 原 46763930007 三组只在 sigma=1 错误断言退出，无已接受谱候选。[实际返回](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)：run46837619263，sigma=21/25；三四谱组合通过各层谱拟合，但互易缺陷 .003–.013 未合格。[谱径向实返](notes/2026-12-02-r935-spectral-quartic-returns-and-the-real-two-secondary-fifth-graph.md) run46840645769 已使父三根互易~1e−13、三新输入~1e−11，后两级九系数均完全不变。新第五work图从实返[3,13,21,29]两大根继续，保原包/费用，目标H跨两个次谱极点；待实际返回。H120 的1+|q|曲率因子确是实际 sigma+|q| 的安全上界。
+- [R935 实际 sigma 修复](results/R935-actual-horizontal-mean-in-the-four-mode-work.md)：四次势在 P0=diag(sigma,sigma,1) 与 D=diag(1,-1,0) 上分别重算，物理根须 q²<sigma²；全部二阶/三阶/曲率随真实 P 更新。H119 原 46763930007 三组只在 sigma=1 错误断言退出，无已接受谱候选。[实际返回](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)：run46837619263，sigma=21/25；三四谱组合通过各层谱拟合，但互易缺陷 .003–.013 未合格。[谱径向实返](notes/2026-12-02-r935-spectral-quartic-returns-and-the-real-two-secondary-fifth-graph.md) run46840645769 已使父三根互易~1e−13、三新输入~1e−11，后两级九系数均完全不变。[第五功实返](notes/2026-12-02-r935-two-coarse-fifth-roots-rejected-by-fixed-input-refinement.md) run46844926257 两粗根在固定输入加密后完整第五功约.748/.779，二阶Gram亦未达要求，均未接受。下一步以实际ODE重建导数并接续本次后态，不重跑粗寻根。H120 的1+|q|曲率因子确是实际 sigma+|q| 的安全上界。
 - H120：已登记的 [厚闭六阶 jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-six.md) 不是精确时间段。[精确北半球与赤道迹定理](results/R935-exact-northern-hemisphere-and-the-nonlinear-equatorial-closing-trace.md)已证明：真极帽Dirichlet解经有限复角宽度传播到赤道，精确同g且匹配六jet；反射闭合当且仅当整条垂直迹 T=0。现仅 T=O(t⁷)，仍需真正闭合根；不把小半球当闭族。
 - H101 run46770703324：graph 八叶均未覆盖，不能从两端第五 work 异号推出中间零点。新 even 10..28 与 odd15/17/19/21/23 共15普通逆实返 proved=True，原各自官方包保留。H120 run46770714322 六有限环谱残差仍约 .63–.70，没有同侧第五 work 括区；不重新运行同样失败输入。
 - Cubic run46771388285/job143085511175 已自然返回：官15553381800/23703B/SHA25618e1616ddeb32d32efe65687ecf358ae0cf8242cb49741ed1bf7e3dcd8563d04，新315556119034ns。真1/54，新 qe9d96f57…，η1.017497843、κ工作1.765903900/球1.806102733；两端原严格幅扣新扰动仍保，全 g/全厚仍未成。接这个真实后态，不重跑原1步。
 
-- [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。继续常挠率非圆 S1 载体的正则闭合与真实帽型。
+- [R520 任意接近最优的精确厚闭柔性](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)：对每个 c<1/2，先合法缩放 Hu 的参考输入再解非线性、植入无对称凸包的平面面，得到精确固定 g、全时reach>cD、δE/δmat皆正的闭球面族。仅小幅，未达.3D；不是宏幅完成证书。常挠率闭轨道脚本 torsion_binormal_closed_orbit_scan.py 已提交，8192三参输入及真实弧长/有宽正常球样本公开运行；待返。非零Codazzi通量排除直接球极封口，继续横向周期闭合。
 
 - [R938 真正方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)已证：从原F0出发的整条闭面路径，严格原dA、belt metric、原双幅、全时reach≥.235；终轴高<.888、真实反向横向行程≥.265，保长轴端。原J/完整极距及全g仍未匹配；继续补真实测地线场。
 

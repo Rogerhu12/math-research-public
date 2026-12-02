@@ -1,0 +1,73 @@
+name: Visible constant torsion closed orbit physical scan 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-torsion-closed-orbit-scan-20261202.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-torsion-closed-orbit-scan-20261202.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+      PROJECT: topics/visible-flex-new-mechanism
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/torsion_binormal_closed_orbit_scan.py
+            /topics/visible-flex-new-mechanism/computations/run-torsion-closed-orbit-scan-20261202.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Actual closed orbit and true finite-width normal ball samples
+        run: |
+          python - <<'PY'
+          import contextlib,hashlib,io,json,os,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT'])
+          cfg=json.loads((root/'computations/run-torsion-closed-orbit-scan-20261202.json').read_text())
+          source=root/'scripts/torsion_binormal_closed_orbit_scan.py'
+          data=source.read_bytes()
+          blob=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          assert blob==cfg['source_git_blob'],(blob,cfg['source_git_blob'])
+          sys.path.insert(0,str(root/'scripts'))
+          import torsion_binormal_closed_orbit_scan as scan
+          sys.argv=[str(source)]+cfg['argv']
+          output=io.StringIO()
+          start=time.perf_counter_ns()
+          with contextlib.redirect_stdout(output):
+              scan.main()
+          cost=time.perf_counter_ns()-start
+          result=json.loads(output.getvalue())
+          result.update(exclusive_science_ns=cost,source_sha256=hashlib.sha256(data).hexdigest(),
+                        source_git_blob=blob,source_commit=os.environ['GITHUB_SHA'],
+                        run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'])
+          raw=(json.dumps(result,sort_keys=True,separators=(',',':'))+'\n').encode()
+          Path('result').mkdir(exist_ok=True)
+          Path('result/summary.json').write_bytes(raw)
+          print('TORSION_SCAN_SUMMARY '+raw.decode(),flush=True)
+          print('TORSION_SCAN_RECEIPT '+json.dumps({'exclusive_science_ns':cost,'summary_bytes':len(raw),
+                 'summary_sha256':hashlib.sha256(raw).hexdigest()}),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: torsion-orbit-scan-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
