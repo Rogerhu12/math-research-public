@@ -1,8 +1,8 @@
 {
   "identity": "One twofold root and conditional cubic/fifth diagnostics on the new physical slow entrance with a bounded negative turn",
   "source_script": "scripts/r938_first_cubic_and_conditional_fifth_on_the_bounded_negative_turn.py",
-  "source_git_blob": "c0565550978ed120bb345bc1b660cd5f0344a8e2",
-  "source_commit": "7d7565b524db46136af30f727b6ceb7e5dd16581",
+  "source_git_blob": "4f192e4916b89b8bc2384bcfa9c303d749d14ce3",
+  "source_commit": "b454d745bb2b6f00d16b672799fb6fc2c75b74f3",
   "dependency_blobs": {
     "scripts/r938_true_rotational_mantle_rulings_and_full_material_bridge.py": "9dc7e01c84f244cc4a3977c97dbf20eb2b3169ac",
     "scripts/r938_true_two_sided_polar_cap_positions_and_geodesic_jets.py": "aa6033834770cd0f14709eb415748a109a2a3af8",

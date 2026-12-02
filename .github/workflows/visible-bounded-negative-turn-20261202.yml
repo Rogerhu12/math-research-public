@@ -105,12 +105,12 @@ jobs:
                   data=(result/'summary.json').read_bytes();doc=json.loads(data)
                   receipt.update(summary_sha256=hashlib.sha256(data).hexdigest(),summary_bytes=len(data),
                      reported_internal_ns=doc.get('exclusive_science_ns',doc.get('elapsed_ns')))
-                  brief={k:doc.get(k) for k in ('status','stop','single_first_root','fixed_source','eps','waist','new_finite_flex_proved')}
+                  brief={k:doc.get(k) for k in ('status','stop','backbone_checkpoint','bracket_before_root','single_first_root','fixed_source','eps','waist','new_finite_flex_proved','joint_lower_screens_on_all_three_levels','proved_fifth_jet')}
                   brief['refinements']=[]
                   for row in doc.get('refinements',[]):
                       lower=row.get('physical_lower',{})
                       upper=row.get('actual_upper',{})
-                      item={k:row.get(k) for k in ('tol','angular_points','physical_audit','independent_comparison','cubic_residual_screen','upper_status','Wronskian_I3_plus_a1_Robin2','geometry_checkpoint')}
+                      item={k:row.get(k) for k in ('tol','angular_points','physical_audit','independent_comparison','physical_first_screen','cubic_residual_screen','joint_lower_floating_screen','upper_status','Wronskian_I3_plus_a1_Robin2','geometry_checkpoint')}
                       item['lower']={k:lower.get(k) for k in ('H2','H4','H6','H8','H10','I3','I3_annulus','I3_disk','sphere_integral_difference','R4','waist4','A2','chi','regular_disk_angle','Dsample','curvsample','kappa_D_over_10','old_oval_marked_lower_if_reached')}
                       item['upper']={k:upper.get(k) for k in ('I5','R5','waist','fifth_nonresonant_waist')}
                       for title in ('true_third','true_fourth_particular','true_fifth'):
