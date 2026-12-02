@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R469：固定度量的完整残余应力 Hessian 与准确四次线搜索](results/R469-fixed-metric-residual-stress-hessian.md)（已证明的恒等式）：含 GN 省略的有号应力项；真实位置沿任一方向的能量准确四次。首个实际五维试算有一接受场，九网联合峰49.15505→49.04519ppm，未出现负特征值，非全域证，未胜既有38ppm线。
+
 - [R468：T形变的周期剖面障碍与完整误差下界](results/R468-periodic-profile-obstruction-for-T-deformations.md)：标准固定剖面规范在非零参数没有C¹周期高度；任意周期高度修补对初始g误差≥min(1,|t|/C²)，任意共同g也有明确正下界。只限该输入类。
 
 - [R464：两翼实际位置的全时间度量严格精化](results/R464-two-joined-bearing-controlled-bounded-annuli.md)（已证明，仅有边）：同一原b11c，两侧[.64,1]、65真径片、全角全时、准确C²赤道接缝；粗场真L>1.91880483ppm，细场全U<.014443184ppm，实际角/时间未知均增加。标准run46745799320四侧层终录及精确有限系数身份均核；完整六图闭返、自己法管和全题收敛继续。
