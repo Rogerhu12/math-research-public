@@ -6,6 +6,10 @@ CHECKS = {
     "fold_log_checkpoint": ("check_fold_log_checkpoint_c813950b.py", False),
     "native_cycle": ("check_amplitude_native_cycle_c813950b.py", False),
     "saved_field": ("check_amplitude_saved_field_c813950b.py", True),
+    "native_retry": ("check_amplitude_retry_c813950b.py", False),
+    "strict_zero_alias": ("check_amplitude_strict_zero_alias_c813950b.py", False),
+    "native_reference": ("check_native_reference_c813950b.py", False),
+    "positive_fold_scale": ("check_fold_scale_c813950b.py", False),
 }
 
 def sha(path):
@@ -40,7 +44,7 @@ def main():
                 if a.cache is None:
                     raise ValueError("saved-field check needs verified input cache")
                 command+=["--cache",str(a.cache),"--out",str(a.out/(name+"_details.json"))]
-            elif name=="fold_log_checkpoint":
+            elif name in ("fold_log_checkpoint", "native_reference", "positive_fold_scale"):
                 command+=["--out",str(a.out/(name+"_details.json"))]
             started=datetime.datetime.now(datetime.timezone.utc)
             process=subprocess.run(command,text=True,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,
