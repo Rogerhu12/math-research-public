@@ -1,0 +1,23 @@
+{
+  "identity": "R938 actual anisotropic initial closed surface, physical Fermi metric and same-input Cartesian continuations",
+  "source_git_blob": "a3b2e33bbd2994306f8f66e562f1003041932270",
+  "source_commit": "54fd35529e5b246c1ab9c950282f0d18db23c8b8",
+  "dependencies": {
+    "scripts/r938_cartesian_cauchy_on_the_original_released_oval_ring.py": "21de108233fea1a3dea0916d071041096fef95ed"
+  },
+  "argv": [
+    "--shapes",
+    "0",
+    ".02",
+    ".25",
+    ".5",
+    "1",
+    "--levels",
+    "256:384",
+    "384:768",
+    "512:1536",
+    "--end",
+    ".16"
+  ],
+  "scope": "A genuinely new complete initial geometry defines the shared metric. Target surfaces are only partial rings. Same parameters, material labels and r-domain at every refinement; no closed-cap or all-time certificate."
+}
