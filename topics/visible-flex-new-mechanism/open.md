@@ -164,3 +164,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 20:57 UTC 三规范锥口首返的精确失败范围
 
 [46964156358实际代数和物理修根](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)已记录。固定块持出小不等于真块误差小；独立细化N3指标5.916e−5，源I3是±59172大项相消。唯一提议第三总长度正，独立root域外失败，没有新高阶值；不排整三口类。后续只消费保存系数做非负物理锥的真实首/三阶校正，不重表/18路径，近原点修根不冒新I5路径。主线仍actual signed和真正SL2叶双输出。
+
+
+### 2026-12-02 21:04 UTC Signed真实partial及精确续算
+
+[46964155454首案实返/JSON失败](notes/2026-12-02-actual-signed-prefix-and-the-exact-resume-after-json-failure.md)已官读：七步全部接纳和三冻结网已存，fine I3−4.45561e−5/I5+.01106218、macro.119615，没有共同零。SL2核内双迹浮点满秩不授局域严格右逆。只丢两项最后独立读数；54df恢复完整已算前缀，首次后两案，修bool与逐项原子保存，不重2436/七步/三网。9d14仍待真正complete行，法管新零控证不移给改后g。
