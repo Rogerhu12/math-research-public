@@ -1,0 +1,19 @@
+{
+  "run_id": "46973166624",
+  "source_commit": "53d9a8d95c085a650d1d3daadf569856ad502030",
+  "label": "peak-H150h060-L24-a30-f0",
+  "stage": "finish",
+  "at_utc": "2026-12-02T22:06:29.436618+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {
+    "grid_identity.json": "f5f27784ed6957ca392f244d11527f2597b00431aad70bb50c63b8b1cb12acc1",
+    "native_location.json": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24",
+    "peak_request.json": "36d484e7fddf03f24744646f40376c5455cd75efb855d5c07e61d2543e4854ac"
+  },
+  "copied_small_files": [
+    "grid_identity.json",
+    "native_location.json",
+    "peak_request.json"
+  ]
+}

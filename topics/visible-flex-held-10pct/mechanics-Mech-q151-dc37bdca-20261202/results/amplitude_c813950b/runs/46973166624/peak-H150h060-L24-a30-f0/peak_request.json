@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "scope": "Read only native field 88ef75de on its original cap-parameter grid. Independently verify the complete original nine-axis identity before locating the membrane strain maximum. Preserve the accepted compact replay and earlier grid rejection.",
+  "source_ref": "220e8c69470b3ee845c0893ea5b5f89b83fae7e7",
+  "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "run_id": 46932471762,
+  "artifact_id": 15647780086,
+  "artifact_name": "q151-amplitude-c813950b-H150-h060-P-F24-L24x32-a30-46932471762",
+  "artifact_zip_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+  "receipt": "H150-h060_P-F24-L24x32_a30_from_A.json",
+  "receipt_sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+  "case_id": "H150-h060",
+  "level": "P-F24-L24x32",
+  "direction": "from_A",
+  "index": 12,
+  "alpha_deg": 30,
+  "fraction": 0,
+  "compact_state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000_solver.npy",
+    "sha256": "311b124936d6c069a824d1e5dc2a8dd3557b2e1102c050593ef85faef41e78a3",
+    "coefficients": 2254
+  },
+  "native_state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000.npy",
+    "sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+    "coefficients": 2254
+  },
+  "compact_peak_pct": 0.06556005285386754,
+  "native_peak_pct": 0.0655984127088935,
+  "rerun_native_only": true,
+  "previous_peak_run_id": 46957811584,
+  "preserved_compact_source": "results/amplitude_c813950b/runs/46957811584/peak-H150h060-L24-a30-f0/compact_location.json",
+  "cap_witness_path": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+  "cap_witness_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "software_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_220e8c69_c813950b.json",
+  "previous_native_grid_failure_run_id": 46967981171
+}
