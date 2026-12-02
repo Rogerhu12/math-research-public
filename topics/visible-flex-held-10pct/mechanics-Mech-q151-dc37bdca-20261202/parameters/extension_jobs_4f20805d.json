@@ -1,56 +1,39 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only missing portions of two original L2 fixed-gap cycles from their verified archived checkpoints, and independently read the completed K21 fold field. This request does not change the original producer model or accept provisional results.",
-  "original_contact_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
-  "original_contact_parent_manifest": "parameters/contact_resume_parents_4f20805d.json",
-  "contact_resume_adapter_commit": "d8b8e19184211003a8082413bf1436c8fdc5e513",
-  "original_fold_source": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "purpose": "Read existing H150 h0.6 alpha90 fixed-C states as a continuous feasible Cartesian path, and diagnose Schur derivatives at the actual K21 fold center. No new equilibrium solve; no solved old reference is recomputed.",
+  "source_parameters": [
+    "parameters/free_shell_H060_F90_feasible_path_4f20805d.json",
+    "parameters/free_shell_K21_fold_sensitivity_4f20805d.json"
+  ],
   "jobs": [
     {
-      "name": "resume-contact-h060-fixed-free-L2",
-      "script": "contact_resume_4f20805d.py",
+      "name": "read-F90-feasible-H060-K17",
+      "script": "amplitude_feasible_path_4f20805d.py",
       "args": [
-        "--case",
-        "contact-h060-fixed-free-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
+        "--levels",
+        "48,128,0;96,256,0",
+        "--t-intervals",
+        "16",
         "--out",
         "{out}"
       ]
     },
     {
-      "name": "resume-contact-h060-fixed-sync-L2",
-      "script": "contact_resume_4f20805d.py",
+      "name": "audit-K21-fold-Schur-sensitivity",
+      "script": "amplitude_fold_sensitivity_4f20805d.py",
       "args": [
-        "--case",
-        "contact-h060-fixed-sync-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
+        "--fd-fraction",
+        ".001",
         "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "audit-frozen-fold-a90-K21",
-      "script": "amplitude_fold_archive_readback_4f20805d.py",
-      "args": [
-        "--source",
-        "46931697963",
-        "fold-a90-K21",
-        "15653395019",
-        "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--audit-grids",
-        "96,256;192,512",
-        "--out",
-        "{out}/fold_K21_frozen.json"
+        "{out}/fold_schur_sensitivity.json"
       ]
     }
   ]
