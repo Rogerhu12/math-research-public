@@ -1,5 +1,6 @@
 """Outer material-coordinate fit of a fixed R9009 body, preserving both genuine cuffs."""
 import argparse
+from hashlib import sha256
 from fractions import Fraction
 from pathlib import Path
 import sys
@@ -139,6 +140,7 @@ def diffeomorphism_bound(coeff,descriptors):
           for (center,m,t),a in zip(descriptors,coeff)]
     width=f(float(.055))
     breaks=sorted({x+sign*width for x,_,_,_ in rows for sign in (-1,1)})
+    assert breaks[0]>f(55,100) and breaks[-1]<=1
     worst=f(0)
     for x,z in zip(breaks,breaks[1:]):
         s=(x+z)/2
@@ -189,7 +191,8 @@ def main():
         norm_bound=diffeomorphism_bound(coeff,desc)
         # The frozen metric and pullback tensors are evaluated directly from the
         # original controls and their angular integrals at the new coordinates.
-        print("literal full exterior",i,fine.evaluate(coeff,literal=True),
+        fingerprint=sha256(coeff.astype("<f8").tobytes()).hexdigest()
+        print("literal full exterior",i,fine.evaluate(coeff,literal=True),"coefficient_sha",fingerprint,
               "squared diffeomorphism derivative upper",norm_bound,flush=True)
 
 
