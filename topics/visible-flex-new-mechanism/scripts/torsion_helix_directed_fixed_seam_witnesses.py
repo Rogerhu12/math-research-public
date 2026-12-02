@@ -53,9 +53,18 @@ class Witness:
         low=max(Q(0),d.lo(dot.abs_lower()));U=None
         if low>0:
             U=d.hi(length)**2*d.hi(d.norm(n))/(2*low)
+        world=U;column=None
+        u,v=Q(a['u']),Q(b['u'])
+        if a['s']==b['s'] and abs(u)==self.g.inner and abs(v)==self.g.w and u*v>0:
+            zl,zr=map(Q,b['z'])
+            if zl>0 or zr<0:
+                colfac=d.hi(d.aq(1+u*u).sqrt())
+                column=max(colfac*((v-u)**2+h*h)/(2*abs(h)) for h in (zl,zr))
+                U=column if U is None else min(U,column)
         return dict(source=a['id'],target=b['id'],source_label=[a['s'],a['u']],target_label=[b['s'],b['u']],
                     chord_length=interval(length),abs_normal_numerator_lower=str(low),
-                    normal_length=interval(d.norm(n)),reach_upper=None if U is None else str(U),
+                    normal_length=interval(d.norm(n)),world_reach_upper=None if world is None else str(world),
+                    exact_column_upper=None if column is None else str(column),reach_upper=None if U is None else str(U),
                     excludes_all_interpolations_with_these_two_fixed_seams=bool(U is not None and 10*U<self.g.Dlower))
 
 
@@ -79,7 +88,7 @@ def main():
     def save():
         R['science_ns']=time.perf_counter_ns()-beg
         R['unique_physical_points']=len(test.points);R['new_addressed_Gibbs_queries']=geom.soft.count
-        R['point enclosures']=[v[2] for _,v in sorted(test.points.items())]
+        R['point_enclosures']=[v[2] for _,v in sorted(test.points.items())]
         (out/'return.json').write_text(json.dumps(R,sort_keys=True,separators=(',',':'))+'\n')
     save()
     nominees=jet['fixed_rim_federer']
