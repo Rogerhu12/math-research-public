@@ -106,6 +106,13 @@ jobs:
           sha256sum "$input"
           python "$input" --start "$RUNNER_TEMP/two-primary-actual.npz" --spans 48 --modes 8 --time 12 --steps 10 --lsmr 140 --output "$RUNNER_TEMP/two-primary-fine.npz"
           sha256sum "$RUNNER_TEMP/two-primary-fine.npz"
+      - name: Certify intrinsic identification of both actual endpoint cylinder images
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_endpoint.py"
+          sha256sum "$input"
+          python "$input" --start "$RUNNER_TEMP/two-primary-fine.npz" --radial 8192 --cuff 2048
       - name: Tune six actual constant-speed inner waist modes against the full-g0 central data
         shell: bash
         run: |
