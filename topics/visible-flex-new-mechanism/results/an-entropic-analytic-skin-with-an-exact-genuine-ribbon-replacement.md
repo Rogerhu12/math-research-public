@@ -27,7 +27,7 @@ For the original minimizer \(y_0\), the objective minimized over the center hull
              |\nabla S_\tau-\nabla S|\le2\sqrt{2\delta}.
 \]
 
-Use the old regular triangulation of the **corrected** finite weights \(w_i=2q_i^2\). On a Delaunay simplex let \(A,B\) be the smallest and largest actual power on its dual face, and let \(L,U\) be the corresponding minimum and maximum affine circumcenter power on its closed simplex as in the verified half-shrink mixed-cell formula. Specifically \(L=-\max_{i\in\sigma}w_i\); \(U\) is the negative weighted enclosing power in the representation used by the certificate, with the sign convention fixed by the following feasible interval. On level zero the realized common dual power ranges in
+Use the old regular triangulation of the **corrected** finite weights \(w_i=2q_i^2\). On a Delaunay simplex let \(A,B\) be the smallest and largest actual power on its dual face, and let \(L,U\) be the corresponding minimum and maximum affine circumcenter power on its closed simplex as in the verified half-shrink mixed-cell formula. Specifically, on the simplex write its barycentric point as \(y=\sum\lambda_i c_i\) and define \(V(y)=\sum\lambda_i(|c_i|^2-w_i)-|y|^2\). Then \(L=-\max_{i\in\sigma}w_i\) and \(U=\max_{y\in\sigma}V(y)\). The maxima on faces occur at their affine power centers if those centers lie in the faces, or on smaller faces otherwise. On level zero the realized common dual power ranges in
 \[
                 [A,B]\cap[-U,-L],
 \]
