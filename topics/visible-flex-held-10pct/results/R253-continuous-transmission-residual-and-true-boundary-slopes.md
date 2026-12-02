@@ -58,6 +58,21 @@ $
 $
 The outer bound now comes mainly from the specified physical trace pair. Full spatial joining requires the remaining Neumann agreement.
 
+## Direct original-equation collocation of the entire quintic jet
+
+On the same radii, same two fixed Dirichlet traces and the same 97 cosine coefficients, one can improve the **full** signed residual further:
+$
+  \sup |EF_U|<1.912594\,10^{-8}\quad(313\text{ cells}),\qquad
+  \sup |EF_U|<1.352276\,10^{-8}\quad(626\text{ cells}).
+$
+The input to this refinement is each corresponding transmission witness above. Retain the endpoint heights exactly and allow every other height and both radial derivatives at every node to vary. On each cell the original quintic gives the angular field and its radial jets at both knots and at the two Gauss points $(1\pm1/\sqrt3)/2$. At the $N+1$ knots and $2N$ interior points form the original $EF=N/r^4$, using full Fourier differentiation on the 256 angular nodes in each half-period. Together with the two fixed boundary heights these give $3N+3$ radial rows per Fourier mode for $3N+3$ nodal values and derivatives.
+
+For a finite correction, average the three even linearized coefficients multiplying $\delta U_{rr},\delta U_r,\delta U_{\theta\theta}$ over the angle and use the resulting modewise radial block tridiagonal operator. Its three-point block row only connects neighboring quintic endpoint jets. The mixed and first angular coefficient means vanish by parity. Apply the computed correction to the complete original angular residual with step halving, retaining a positive tangential coefficient. In each accepted iterate the actual boundary values stay fixed. For reproduction request ten iteration slots; the source stops earlier if the full original sampled norm ceases to decrease. The method selects finite scientific words. The certificate does not assume invertibility of the infinite boundary operator or exactness of this preconditioner.
+
+Finally re-evaluate the complete original signed polynomial on every closed material cell by the same directed procedure as above, including all nonlinear product frequencies. The 313-cell jet and cell-row hashes are e8ca44e3bda86b5c32923d29757786d531a155c2d4eea498e956fe776b6a0d5b and 55b6fa811689162a3b6c4f1abea9dc6026e0f644a2453de32fd0ef9287dd2b85. Their upper maximum is $1.9125934695074526\,10^{-8}$ and the tangential lower bound exceeds $.15258303$. At 626 cells the corresponding hashes are f7424636861a40e7ea52b4f9e842caf2b4159b7f4215a62756f347aa922b4944 and 5c1eec6ca26eb58520568bb42a4d806078e2708664588bf3efe2cb94745a6b0d, with upper maximum $1.3522757738192769\,10^{-8}$ and tangential lower bound $.15304702$. This proves the two continuous bounds.
+
+To reproduce, run `node joint_quintic_equation.cjs refine RAW GEOMETRY TRANSMISSION_WITNESS OUTPUT 96 10 256` and `node joint_quintic_equation.cjs verify RAW GEOMETRY OUTPUT RECEIPT`. Here 96 is the highest cosine index in the doubled material angle. The routine explicitly includes the original physical frequency 192.
+
 ## Reproduction
 
 Use R246's four unchanged input paths and its factor 1 or 2. Generate the baseline witness as in R246. Run `node joint_original_transmission.cjs RAW GEOMETRY CONTROL SIGNED_WORDS BASE_WITNESS NEW_WITNESS`; the two corrected native solves run in sequence. Then run `node joint_common_positive_annulus.cjs verify RAW GEOMETRY CONTROL SIGNED_WORDS FACTOR NEW_WITNESS RECEIPT`. The table uses the original R246 hosted V8 scientific words. All full fields and receipts are generated outside the repository.

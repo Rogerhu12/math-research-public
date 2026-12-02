@@ -66,7 +66,8 @@ function measure(jets,rat,raw,geo,hex,select,N=1024,J=128){
  const tab=trig(N),rTab=trig(2*J);const R=fl(hex(raw.R_hex)),W=fl(hex(raw.W_hex)),gco=geo.coefficients_hex.map(x=>fl(hex(x))),out=[];
  // N is rows in one material pi-period. In the doubled-angle variable the
  // three signed polynomials have angular degree at most 192 and radial degree at most 40.
- if(N<1024||J<128||1/((1-.5*(192*PIUP/N)**2)*(1-.5*(40*PIUP/(2*J))**2-4e-15*40**2))>=1.5)throw Error('norming grid');
+ const angularDegree=2*(jets[0][0].length-1);
+ if(!Number.isInteger(Math.log2(N))||N<1024||J<128||1/((1-.5*(angularDegree*PIUP/N)**2)*(1-.5*(40*PIUP/(2*J))**2-4e-15*40**2))>=1.5)throw Error('norming grid');
  for(let i of select){const [l0,l1]=rat[i],[h0,h1]=rat[i+1],l=q(l0,l1),h=q(h0,h1),dr=h.sub(l),lf=l0/l1,hf=h0/h1;
   if(wins.flat().some(t=>lf<t/1000-1e-14&&t/1000<hf-1e-14))throw Error('unresolved support');
   const cols=turnRows(derivativeRows(jets[i],jets[i+1],dr),N,tab);
@@ -92,7 +93,7 @@ function measure(jets,rat,raw,geo,hex,select,N=1024,J=128){
  }
  return out;
 }function endTurns(jets,rat,raw,geo,hex,values) {
- const n=8,N=4096,M=jets[0][0].length-1; if(N<=(4*n+2)*M)throw Error("angular polynomial alias");
+ const n=8,M=jets[0][0].length-1,N=Math.max(4096,2**Math.ceil(Math.log2((4*n+2)*M+1))); if(N<=(4*n+2)*M)throw Error("angular polynomial alias");
  const tab=trig(N),errTrig=dec(".000000000000001"),C=tab.C.map(v=>fl(v).add(Q.box(-errTrig.h,errTrig.h))),S=tab.B.map(v=>fl(v).add(Q.box(-errTrig.h,errTrig.h)));
  const R=fl(hex(raw.R_hex)),W=fl(hex(raw.W_hex)),co=geo.coefficients_hex.map(h=>fl(hex(h)));
  const output=[];
