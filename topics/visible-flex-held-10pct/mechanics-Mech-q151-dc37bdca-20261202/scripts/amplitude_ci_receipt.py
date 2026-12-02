@@ -102,6 +102,19 @@ def main():
         except Exception as err:
             print(json.dumps(dict(event='serial_native_scalar_summary_not_completed',
                                   error_type=type(err).__name__)),flush=True)
+    if (a.stage in ('progress','finish') and run=='46933018738'
+            and source=='a5632ad25713a7e468e27670ed8d2e791af59671' and a.mode=='fold'
+            and label=='fold-H150-a30-P-F24-L12x16'):
+        try:
+            helper=Path(__file__).with_name('amplitude_oneoff_curve_snapshot_c813950b.py')
+            if digest(helper)!='dbc36b5f54a956048bda123d470df1943b170204ce4929a41cc4f198c8cef723':
+                raise ValueError('frozen curve packet helper differs from reviewed source')
+            from amplitude_oneoff_curve_snapshot_c813950b import maybe_run as curve_snapshot
+            curve_snapshot(a)
+        except Exception as err:
+            print(json.dumps(dict(event='optional_curve_snapshot_not_completed',
+                                  error_type=type(err).__name__)),flush=True)
+    plot_publication=None
     dest=task/'results'/'amplitude_c813950b'/'runs'/run/label
     dest.mkdir(parents=True,exist_ok=True)
     hashes={};expected_states={};copied=[]
@@ -128,6 +141,47 @@ def main():
                 if actual!=expected:
                     raise ValueError('state hash mismatch: '+name)
                 hashes['states/'+name]=actual
+    if (a.stage!='start' and run=='46933018738'
+            and source=='a5632ad25713a7e468e27670ed8d2e791af59671'
+            and label=='fold-H150-a30-P-F24-L12x16'):
+        packet=a.out/'curve_snapshot_2150_c813950b_manifest.json'
+        if packet.is_file():
+            try:
+                meta=json.loads(packet.read_bytes())
+                pngs={'curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png',
+                      'curve_snapshot_2150_c813950b_native_orientation_response.png'}
+                names=pngs|{
+                    'curve_snapshot_2150_c813950b_fixed_profile_points.csv',
+                    'curve_snapshot_2150_c813950b_fixed_spatial_comparisons.csv',
+                    'curve_snapshot_2150_c813950b_serial_angle_points.csv',
+                    'curve_snapshot_2150_c813950b_figure_sources.json'}
+                if meta.get('status')!='completed':
+                    plot_publication=dict(status='not_completed',local_status=meta.get('status'))
+                else:
+                    if (meta.get('run_id')!=run or meta.get('host_source')!=source or
+                            meta.get('host_label')!=label or meta.get('plot_source')!='89a4b944f890942d66738a4abcf43741c8813217' or
+                            meta.get('request_sha256')!='4d432e084c1142ae0eb664ee280b59f00c3218f3294d3a984eb9795bb691f516' or
+                            meta.get('launcher_sha256')!='dbc36b5f54a956048bda123d470df1943b170204ce4929a41cc4f198c8cef723' or
+                            meta.get('field_arrays_read')!=0 or meta.get('new_equilibrium_solves')!=0 or
+                            set(meta.get('published_files',{}))!=names):
+                        raise ValueError('curve packet provenance differs')
+                    for name in sorted(names):
+                        path=a.out/name;expected=meta['published_files'][name]
+                        if (not path.is_file() or path.stat().st_size!=expected['bytes'] or
+                                path.stat().st_size>=5_000_000 or digest(path)!=expected['sha256']):
+                            raise ValueError('curve packet output differs')
+                        if name in pngs:
+                            with path.open('rb') as f:
+                                if f.read(8)!=bytes.fromhex('89504e470d0a1a0a'):
+                                    raise ValueError('invalid PNG signature')
+                            shutil.copyfile(path,dest/name)
+                            hashes[name]=expected['sha256'];copied.append(name)
+                    plot_publication=dict(status='verified_packet_staged_for_git',png_count=2,
+                        plot_source=meta['plot_source'],manifest_sha256=digest(packet))
+            except Exception as err:
+                plot_publication=dict(status='not_completed',error_type=type(err).__name__)
+                print(json.dumps(dict(event='curve_snapshot_publication_not_completed',
+                                      error_type=type(err).__name__)),flush=True)
     before=command('git','rev-parse','HEAD:README.md').stdout.strip()
     rec=dict(run_id=run,source_commit=source,label=label,stage=a.stage,
              at_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),
@@ -136,6 +190,8 @@ def main():
              root_readme_blob=before,hashes=hashes,copied_small_files=copied)
     if backup is not None:
         rec['coefficient_log_backup']=backup
+    if plot_publication is not None:
+        rec['curve_snapshot_publication']=plot_publication
     (dest/'run.json').write_text(json.dumps(rec,indent=2)+'\n')
     status=task/'results'/'amplitude_c813950b'/'status'/(label+'.json')
     status.parent.mkdir(parents=True,exist_ok=True)
