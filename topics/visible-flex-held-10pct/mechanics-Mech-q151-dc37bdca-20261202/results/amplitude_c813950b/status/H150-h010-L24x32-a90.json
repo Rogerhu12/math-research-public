@@ -2,10 +2,18 @@
   "run_id": "46922258110",
   "source_commit": "d2f636f3167f32017671343f4e08d6e1c60cee25",
   "label": "H150-h010-L24x32-a90",
-  "stage": "start",
-  "at_utc": "2026-12-02T16:06:23.803730+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-02T16:08:44.698771+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "H150-h010_L24x32_quadrature.json": "199b1bd56bb61550974e5419b9a609516579dd19218af2af0aa2ecc3d08dc520",
+    "progress.json": "38b19c52497b353ec9c8177b5f40a33f91e968dd5e7a634ef3e98b493ca1a395",
+    "readback_algorithm_audit.json": "df6c468204cf43eed238286a9e0de390289cddcf145041499b558d5c12239335"
+  },
+  "copied_small_files": [
+    "H150-h010_L24x32_quadrature.json",
+    "progress.json",
+    "readback_algorithm_audit.json"
+  ]
 }
