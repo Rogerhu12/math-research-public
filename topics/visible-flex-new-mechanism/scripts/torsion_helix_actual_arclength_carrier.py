@@ -23,7 +23,7 @@ def fields(chart,x):
 
 
 def leafres(chart,out,scale):
-    a=np.stack((out['h'],out['kg']),axis=1).reshape(chart.ns,chart.nv,2)
+    a=np.stack((out['h'],out['h']*out['kg']),axis=1).reshape(chart.ns,chart.nv,2)
     return ((a-a.mean(axis=0))*scale).ravel()
 
 
@@ -43,7 +43,7 @@ def leafjac(chart,out,scale):
     dW=dv-(b/e)[:,None,None]*ds-dq[:,:,None]*s[:,None,:]
     dh=dc(dW,W)/h[:,None]
     dk=(dc(dss,W)+dc(dW,ss)-kg[:,None]*(h[:,None]*de+e[:,None]*dh))/(e*h)[:,None]
-    j=np.stack((dh,dk),axis=1).reshape(chart.ns,chart.nv,2,R)
+    j=np.stack((dh,h[:,None]*dk+kg[:,None]*dh),axis=1).reshape(chart.ns,chart.nv,2,R)
     return ((j-j.mean(axis=0))*scale[None,:,:,None]).reshape(-1,R)
 
 
@@ -52,11 +52,11 @@ def material_chart(core,base,x,ns,nv,ms,mv):
     labels=np.arange(ns)*L/ns;grid=np.r_[labels,L]
     m,vm,q,h,kg=(f[k].reshape(ns,nv) for k in ('m','mv','q','h','kg'))
     g0=np.empty((ns,nv,3));g1=g0.copy();ge=g0.copy();max_inverse=0.;max_slide=0.;min_m=float(m.min())
-    hvar=float(np.max(np.ptp(h,axis=0)));kvar=float(np.max(np.ptp(kg,axis=0)))
+    hvar=float(np.max(np.ptp(h,axis=0)));kvar=float(np.max(np.ptp(kg,axis=0)));ell=[]
     for j in range(nv):
         vals=np.stack((m[:,j],vm[:,j],q[:,j],h[:,j]),axis=1)
         sp=CubicSpline(grid,np.vstack((vals,vals[0])),axis=0,bc_type='periodic');I=sp.antiderivative()
-        a,ap=I(L)[:2]/L;pkn=I(grid)[:,0]/a
+        a,ap=I(L)[:2]/L;ell.append(float(a*L));pkn=I(grid)[:,0]/a
         if np.min(np.diff(pkn))<=0:raise ArithmeticError('Sampled leaf arclength inverse lost monotonicity')
         max_slide=max(max_slide,float(abs(pkn-grid).max()))
         for target,arr in ((labels,g0),((labels+core.phase)%L,g1),(labels,ge)):
@@ -72,7 +72,13 @@ def material_chart(core,base,x,ns,nv,ms,mv):
             cross=local[:,2]-a*pv
             arr[:,j,0]=a*a;arr[:,j,1]=a*cross;arr[:,j,2]=local[:,3]**2+cross**2
     mean=np.broadcast_to(g0.mean(axis=0),g0.shape)
+    osc_h=np.ptp(h,axis=0);osc_hk=np.ptp(h*kg,axis=0);ell=np.asarray(ell)
+    d=np.sqrt(osc_h**2+(ell*osc_hk/4)**2)/np.min(h,axis=0)
+    fraction=(core.phase/L)%1;dm=np.sqrt(osc_h**2+(ell*fraction*(1-fraction)*osc_hk)**2)/np.min(h,axis=0)
     return dict(ns=ns,nv=nv,normalized_probability_grid=True,min_longitudinal_speed=min_m,
+        sampled_full_phase_scalar_Gram_envelope=float(np.max(2*d+d*d)),
+        sampled_chosen_phase_scalar_Gram_envelope=float(np.max(2*dm+dm*dm)),
+        largest_leaf_h_times_curvature_oscillation=float(osc_hk.max()),
         max_leaf_h_oscillation=hvar,max_leaf_geodesic_curvature_oscillation=kvar,
         arclength_chart_material_phase_Gram=relative_eigen_error(g0.reshape(-1,3),g1.reshape(-1,3)),
         arclength_chart_all_angular_mean_Gram=relative_eigen_error(mean.reshape(-1,3),g0.reshape(-1,3)),
@@ -101,7 +107,8 @@ def main():
         before=material_chart(core,base,x,o.report_ns[0],o.report_nv,ms,mv)
         print('PHYSICAL_LEAF_BASELINE '+json.dumps(before),flush=True);history=[];save(x,history)
         init=fields(model,x);mean_h=init['h'].reshape(o.ns,o.nv).mean(axis=0)
-        scale=np.stack((1/np.maximum(.25*core.r,mean_h),np.full(o.nv,core.rho)),axis=1)
+        lengths=core.L*init['m'].reshape(o.ns,o.nv).mean(axis=0)
+        scale=np.stack((1/np.maximum(.25*core.r,mean_h),lengths/(4*np.maximum(.25*core.r,mean_h))),axis=1)
         gscale=scales(model,x)
         for stage in range(o.stages):
             b=model.components(x);guard=Guards(model,b);out=fields(model,x)
