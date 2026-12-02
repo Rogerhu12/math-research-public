@@ -52,7 +52,7 @@
       "run": 46720253136,
       "source_commit": "56b95c3bd1989349f3b7f86a690c35db1058c21a",
       "scope": "strict prescribed clamp paths and K64/80/96 convergence",
-      "completion_and_convergence": "Both jobs completed. Strict prescribed clamp paths pass their two-grid checks. Held K80/K96 observable differences meet 1%/2% targets, but projected stationarity residuals exceed 2e-5; further polishing required and registered separately."
+      "completion_and_convergence": "Both jobs completed. Strict prescribed clamp paths pass their two-grid checks. Held K80/K96 U and phase-torque comparisons meet 1%, and the reported 90-degree signed-surface/VM comparisons meet 2%; this historical surface check does not cover45 degrees. Projected stationarity residuals exceed2e-5, so these held states were not accepted as equilibria; later polishing and actual45-degree surface readback are registered separately."
     },
     {
       "run": 46724617539,
@@ -100,7 +100,7 @@
       "run": 46743470285,
       "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
       "scope": "H150 constrained Newton/Krylov stationarity polish in K80 and K96",
-      "completion_and_convergence": "Completed. Both K80/K96 and both 45/90-degree states satisfy original 2e-5 projected-stationarity tolerance. Adjacent energy and phase-torque targets pass1%. Scope correction: the old crosscheck signed-strain/VM comparison and the stored held_K80/K96_G4 files cover90 degrees only. They do not establish45-degree surface convergence; actual45-degree saved fields are being independently read on the original-span G4 grid. The90-degree separate C1 clamp-edge enrichment remains accepted."
+      "completion_and_convergence": "Completed. Both K80/K96 and both45/90-degree states satisfy the original2e-5 projected-stationarity tolerance. Adjacent energy and phase-torque targets pass1%. Scope correction: the old signed-strain/VM crosscheck and stored held_K80/K96_G4 files cover90 degrees only. Actual45-degree saved fields were read independently on original-span G4 byrun46862625861 and did not pass the physical-face peak gate; necessary higher refinements continue inrun46863831316. The90-degree separate C1 clamp-edge enrichment remains accepted."
     },
     {
       "run": 46743470377,
@@ -112,7 +112,7 @@
       "run": 46743339795,
       "source_commit": "35377c8540204154a0bdb94b700d4e588fbd2f5c",
       "scope": "natural B fixed-patch release with C1 collar enrichment and global/local refinements",
-      "completion_and_convergence": "Completed and accepted at joint K56/local24 to K72/local48. Native G4 energy difference 0.01797%; signed strain and VM differences <=0.433%; both whitened residuals <7.3e-8. Positive 1775-dimensional symmetric Hessian. Fixed-local global refinement and independent low asymmetric modes registered separately."
+      "completion_and_convergence": "Completed and accepted at joint K56/local24 to K72/local48. Native G4 energy difference 0.01797%; signed strain and VM differences <=0.433%; both whitened residuals <7.3e-8. The saved K72/E48 field has a positive1775-dimensional symmetric Hessian block (minimum normalized eigenvalue0.0036688023037938842); this is not a spectrum of the later K104/E96 field. Fixed-local global refinement and independent low asymmetric modes registered separately."
     },
     {
       "run": 46746909125,
@@ -123,8 +123,8 @@
     {
       "run": 46749608839,
       "source_commit": "5e63944290fda2e288e71b1b99f8578f07c76acc",
-      "scope": "natural B C1 accepted state, fixed local elements and angular orders with independent global K104 refinement and low asymmetric variations",
-      "completion_and_convergence": "Completed and accepted. Fixed-local K72-to-K104 native-G4 energy changes 0.0198992%, signed surface-strain/VM changes <=1.78223%; both projected residuals meet target and all nonzero one-sided clamp traces pass. Independent 184-dimensional low asymmetric tangent has positive minimum normalized eigenvalue +0.0283319; this is a finite subspace check, not an unrestricted stability proof. This establishes the fixed-local E48 global-refinement comparison; a subsequent independent local radial refinement is registered because new controlled-edge evidence identified a concrete representation risk."
+      "scope": "natural B C1 fixed-local K72-to-K104/E48 equilibrium/observable refinement; low-asymmetric tangent checked on the inherited actual K72/E48 field",
+      "completion_and_convergence": "Completed and accepted. Fixed-local K72-to-K104 native-G4 energy changes 0.0198992%, signed surface-strain/VM changes <=1.78223%; both projected residuals meet target and all nonzero one-sided clamp traces pass. An independent184-dimensional low-asymmetric tangent on the inherited K72/E48 field has positive minimum normalized eigenvalue+0.02833192917042434; this finite-space check was performed before the K104/E48 solve. The K104/E48 and later K104/E96 checks certify numerical stationarity and observed adjacent quantities, not their full Hessian spectra. This establishes the fixed-local E48 global-refinement comparison; a subsequent independent local radial refinement is registered because new controlled-edge evidence identified a concrete representation risk."
     },
     {
       "run": 46753183206,
@@ -430,5 +430,19 @@
     "independentlySearchedPhases": 901,
     "nonzeroPhaseHotspotRecords": 7196,
     "note": "Existing CSV covers the full circle using the documented exact reflection/half-turn mappings; at0/180/360 degrees hotspot coordinates are blank because the complete shell is at zero energy. No surface search repeated."
+  },
+  "B_fixed_finite_stability_scope": {
+    "scale": "H150",
+    "actual_background": "K72/E48",
+    "symmetric_dimension": 1775,
+    "symmetric_minimum_normalized_eigenvalue": 0.0036688023037938842,
+    "additional_asymmetric_dimension": 184,
+    "asymmetric_minimum_normalized_eigenvalue": 0.02833192917042434,
+    "source_file_sha256": {
+      "results/runs/46743339795/reference-held-edge/C1-adjacent.json": "3fe36153a29858974d23e856758de9def4561604fb54dc0e06352868cbe76cc5",
+      "results/runs/46749608839/reference-held-edge-check/low-asymmetric-tangent.json": "ad70d0164262a016e58ec6249dd0d34cd909901f3e1818fa6dd80b400a7ce3e6",
+      "results/runs/46749608839/reference-held-edge-check/fixed-local-global-crosscheck.json": "afac530cb51fe652c3c8fb537d1f26182a8d89e8d79be1929d936a4ef1f5a1f2"
+    },
+    "scope": "No independent final K104/E96 or D150 full Hessian spectrum was computed; accepted final-field stationarity and peak convergence are reported separately."
   }
 }
