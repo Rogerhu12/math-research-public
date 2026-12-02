@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+- **2026-12-02 / R935（已证明，有明确秩条件）**：[保持有限条件的全高角谱隙](results/R935-high-angular-spectral-gaps-preserving-finitely-many-meridian-conditions.md)。可选单个任意邻近解析g，保3/13双核且两奇偶最终全部谱隙≥log(2+m)^−2；第五功作为第三条件需另验秩。仅参考态，不替代近态逆或全阶赤道闭合。
+
+- **2026-12-02 / 实际数算，均未完成**：[ODE第五功、原g测地环、闭轨道联合余量](notes/2026-12-02-three-actual-returns-and-their-next-fixed-inputs.md)。ODE位置Gram真加密改善，O5仍欠；四非圆原环未走完；新带内材/厚.310718/.104343，需真闭torus。每次费用、精确输入及失败范围均保留。
+
 - **2026-12-02 / R935（已证明）**：[常挠率环带的Codazzi通量与横向闭合](results/R935-Codazzi-flux-and-transverse-closing-of-constant-torsion-binormal-ribbons.md)。C²弱Codazzi给J=-τL，球极/分离轨道/整轴旋领均不能封，需真正torus返回；[实际三参轨道](notes/2026-12-02-a-returned-constant-torsion-orbit-and-three-physical-continuations.md)已有一条同时浮点材>.3D与正常半径>.1D，仍带边、未完成。
 
 - **2026-12-02 / R935（实际计算，未通过）**：[两条粗第五功零点的固定输入精化](notes/2026-12-02-r935-two-coarse-fifth-roots-rejected-by-fixed-input-refinement.md)。run46844926257两粗根加密后完整第五功约.748/.779，二阶Gram亦欠；接实际后态修正ODE导数。并行启动常挠率闭轨道的真实材料弧长与环带正常球扫描，横向闭合仍开。
