@@ -63,3 +63,18 @@ Here \(L,M,N,A_1,F_1\) denote that cap's unit first mode, and the primes point f
 Indeed the cubic Wronskian starts at \(W_\epsilon(0)=\epsilon f_3\) for the actual third frequency-two centreline mixed coefficient and obeys \(W_\epsilon'=-\)the displayed integrand. Its smooth pole value must vanish. These equations are simultaneously soluble exactly when their sum vanishes, with \(f_3=I_+\). The full annular frequency-two solution then matches a smooth disk by the spherical particular/regular homogeneous decomposition. If the two-by-two determinant at frequency six is nonzero, its two waist coefficients also fit both degree-three frequency-six targets, after subtracting each disk's smooth particular. No other frequency is forced for this start. Integration of the spatial connection therefore gives a global third time jet. This proof does not assert a continuum zero for any tested pair, convergence of the series, or finite cap closure.
 
 Each \(I_\epsilon\) is affine in that cap's two matched degree-two entrance numbers. It must be evaluated at the pair solution: the two numbers obtained by separately forcing zero mixed curvature for symmetric copies of each cap need not have their signs or sum. For identical caps with invertible matching at four this construction gives \(f_4=0\) and reduces exactly to the single-cap cubic obstruction. For different caps it provides a new coupled scalar, and the underlying nonplanar belt has already been realized as a finite isometry.
+
+
+## Solving directly for the physical width
+
+Suppose additionally \(\alpha_{i,4}\ne0\) for each individual cap. Its own mirror-symmetric quadratic solution uses \(c_i=-b_{i,4}/\alpha_{i,4}\), and let \(z_i=\beta_{i,4}/\alpha_{i,4}\). Relative to that symmetric solution, a regular homogeneous change of unit incoming flux has inlet \((-z_i,1)\). Write \(J_i\) for the change of the integral \(I_i\) under this addition to the fourth harmonic, with the zero and first fields kept fixed. Let \(I_i^0\) be the original mirror-symmetric integral for that cap. Linearity of the fourth-harmonic transfer and affinity of the integral give
+\[
+ f_4=\frac{c_+-c_-}{2a+z_++z_-},\qquad
+ I_++I_-=I_+^0+I_-^0+\frac{(J_+-J_-)(c_+-c_-)}{2a+z_++z_-}.
+\]
+Indeed the first cap requires \(a_4+(a+z_+)f_4=c_+\) and the other \(a_4-(a+z_-)f_4=c_-\). When \(I_+^0+I_-^0\ne0\), a possible nondegenerate physical half-width is therefore determined explicitly:
+\[
+ a_*=-\frac{z_++z_-}{2}
+       -\frac{(J_+-J_-)(c_+-c_-)}{2(I_+^0+I_-^0)} .
+\]
+It must be positive and give nonzero matching determinants at four and six. If the original sum is zero, the unmultiplied equations above distinguish impossible, already compatible and singular cases. Selecting a different \(a\) changes the full initial metric by adding or removing a true isometric cylindrical belt before the experiment. Each chosen pair has one fixed width at all times. For initial geometric bounds previously based at width \(a_0\), raise each cap's ball-radius bound by at most \(\max(0,a-a_0)\): every upper cap point undergoes precisely this signed axial translation, with its altitude remaining nonnegative. The lower cap is treated in reflected coordinates. All initially disjoint signed parallels remain disjoint across the straight middle band by monotonicity at fixed height. Finite motion still requires consistency of all higher orders and the actual nonlinear cap boundary solve.
