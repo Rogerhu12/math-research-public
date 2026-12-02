@@ -89,7 +89,7 @@ def solve(args,cfg):
     base=dict(receipt=str(args.receipt),receipt_sha256=src["receipt_sha256"],source=src["source_commit"],
               run_id=src["run_id"],mesh=src["mesh"],level=src["level"],level_order=src["level_order"],
               h_mm=h,size=src["size"],direction=src["direction"],alpha_deg=src["alpha_deg"],
-              scope=args.scope,native=args.native,subdivisions=args.subdivisions,
+              scope=args.scope,native=args.native,frame=src.get("frame","area_eckart"),subdivisions=args.subdivisions,
               source_force_brackets_mm=source_br,examined_intervals=[(pts[i],pts[i+1]) for i in selected])
     if not selected:
         sample_extrema=[dict(C_mm=c,U_J=r["U_J"]) for c,r in zip(pts,samples)]
@@ -100,7 +100,7 @@ def solve(args,cfg):
         return dict(base,status="source_has_unresolved_conditional_states",mesh_accepted=False)
     inner=SimpleNamespace(cache=args.cache,states=args.states,alpha=src["alpha_deg"],size=src["size"],
         mesh=tuple(src["mesh"]),C_bracket=(0.,c0),h_bracket=(h,h),parameters=args.parameters,
-        direction=src["direction"],out=args.out,native=args.native)
+        direction=src["direction"],out=args.out,native=args.native,frame=src.get("frame","area_eckart"))
     from run_amplitude import save
     model=Corrector(inner,cfg,None,src)
     base["provenance"]=model.prov
@@ -165,6 +165,8 @@ def solve(args,cfg):
 def compare(a,b,cfg):
     if not a.get("native_and_step_pass") or not b.get("native_and_step_pass"):
         return dict(pass_gate=False,reason="both curves need original-span stationary states, curvature, and amplitude-step checks")
+    if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
+        return dict(pass_gate=False,reason="different body frames and azimuth observables")
     if any(a[k]!=b[k] for k in ("size","h_mm","alpha_deg","direction","scope")):
         return dict(pass_gate=False,reason="different physical branch or search scope")
     ac,bc=a["mesh"],b["mesh"]
