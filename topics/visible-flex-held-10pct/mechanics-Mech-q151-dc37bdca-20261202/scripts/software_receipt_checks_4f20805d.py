@@ -112,7 +112,7 @@ def check_one(base, spec, hashes, deadline):
                 args.append(str(tmp/spec['data'][0]))
             else:
                 args+=['--out',str(tmp/'generated'),'--verify-directory',str(tmp/'results')]
-            env={'PATH':os.defpath,'LANG':'C.UTF-8','LC_ALL':'C.UTF-8','HOME':str(tmp),'TMPDIR':str(tmp),
+            env={'PATH':os.defpath,'LANG':'C.UTF-8','LC_ALL':'C.UTF-8','TMPDIR':str(tmp),
                  **dict.fromkeys(('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','NUMEXPR_NUM_THREADS',
                                   'BLIS_NUM_THREADS','VECLIB_MAXIMUM_THREADS'),'1')}
             cap = min(deadline-time.monotonic()-.25,9.)
