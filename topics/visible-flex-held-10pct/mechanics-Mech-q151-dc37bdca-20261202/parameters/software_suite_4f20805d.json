@@ -10,7 +10,10 @@
       "scripts/contact_zero_yaw_4f20805d.py",
       "parameters/contact_zero_yaw_4f20805d.json",
       "results/contact_zero_yaw_4f20805d.json",
-      "results/contact_zero_yaw_4f20805d.csv"
+      "results/contact_zero_yaw_4f20805d.csv",
+      "../results/R152-q151-material-chord-and-whole-phase-geometry.md",
+      "../results/R154-q151-whole-material-and-image-distance.md",
+      "scripts/q151_geometry.py"
     ],
     "h020": [
       "scripts/contact_family_release_coverage_4f20805d.py",
@@ -63,8 +66,8 @@
       "sha256": "4312892e4e90381b020fb05294004e6d3ad7faaed852ab05ff7ab1fe4e37be69"
     },
     "results/contact_zero_yaw_4f20805d.json": {
-      "bytes": 17515,
-      "sha256": "fdc65ba70f55590580a45aad05b650fae897a8eb536d47a0f1a733f00bd0f875"
+      "bytes": 17853,
+      "sha256": "10a517eda48ee7d5fd8b1f5c806bbd9feb5b51e5471af5ff1c1c67c99f582be5"
     },
     "results/free_shell_H010_H060_competitors_4f20805d.csv": {
       "bytes": 94209,
@@ -155,12 +158,24 @@
       "sha256": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1"
     },
     "scripts/contact_zero_yaw_4f20805d.py": {
-      "bytes": 5730,
-      "sha256": "eb8c23b9e39f7349af0d86c4408b2c171fe005d52e59af8eb98a55962d11a4d5"
+      "bytes": 6752,
+      "sha256": "2d4d51f58208f2be462ea2eae84310b580bbf49d8a1b1861622984971132047c"
     },
     "scripts/software_receipt_checks_4f20805d.py": {
       "bytes": 8792,
       "sha256": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063"
+    },
+    "../results/R152-q151-material-chord-and-whole-phase-geometry.md": {
+      "bytes": 9541,
+      "sha256": "a4bb65bea91a776e633d7ea023102adef09a930e45722a58fd3ee98ea681fc41"
+    },
+    "../results/R154-q151-whole-material-and-image-distance.md": {
+      "bytes": 5905,
+      "sha256": "e2d17fe9e6670e9a1ba585650dfcc9eeb756c9cd5487e6b2257d9da3851906c2"
+    },
+    "scripts/q151_geometry.py": {
+      "bytes": 15510,
+      "sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
     }
   }
 }
