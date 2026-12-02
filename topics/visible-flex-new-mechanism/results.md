@@ -251,3 +251,9 @@
 
 
 - **2026-12-02 / 固定外部几何的三五阶响应已给完整精确算子**：[局域三/五阶伴随与五权秩判据](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)从真实球尾和三个非共振腰消元推出15动态/五反向行及无需径向有限差分的二Jet Lie括号；五权独立当且仅当SL2叶上两响应独立。纯scripts/r938_local_cubic_fifth_adjoint_on_a_frozen_inverse_shoulder.py已根/exact审，等实际signed后态；尚无实际满秩或共同零，完整有限族不由低阶响应自动推出。
+
+
+- **2026-12-02 / 真实连续局部单图实际有向证书**：[宽.015/.03通过、.06未证](notes/2026-12-02-actual-true-local-skin-graphs-and-first-entropy-input.md)，run46964156517的全部三行/费用/hash保留。仅局部C1,1图；第一次entropy精确领接入消费此真返回，整reach和共同g仍开。
+
+
+- **2026-12-02 / 真实数值证据与失败范围**：[三规范锥口代数持出通过，独立物理修根尚无新第五候选](notes/2026-12-02-actual-canonical-ports-and-the-physical-root-correction-gap.md)。run46964156358全部输入/输出hash和19,265,620,768ns原账保留；源大第五与负所需腰宽未消，不能排整个三口类。
