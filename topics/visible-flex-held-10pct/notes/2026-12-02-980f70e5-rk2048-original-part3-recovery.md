@@ -1,0 +1,9 @@
+# 仅恢复RK2048缺失的第三原F/J分组
+
+2026-12-02，Astra-held10-980f70e5-20261202。原run46905368935的accepted/job143545958049已经成功，完整新RK2048非线性原行和最终原F/J输入已保存；七个144阶段分组持续。第3组job143631997527在下载后找不到rk2048-input.sha256，于任何原F/J计算之前失败，仅上传195字节规则日志，不能当实际分组。
+
+CLI尝试GitHub重新运行该失败job得到HTTP403 Resource not accessible by personal access token。改用已授权的普通源码推送和新Actions入口继续本题计算，不重复原根或已算七组。`.github/workflows/held10-980f70e5-rk2048-part3-recovery.yml`独立读取原冻结输入15633630774（ZIP cc2174ad5f003ba1974a97d9f368b463c153405ab8e1254f987fd51c4af56203），核完整ZIP摘要及各成员CRC，重新运行原native_fine_rk_shards.py的pieces=8,index=3。原算子、1152原阶段和物理参数不改。
+
+完成后从原run取得其余七个真实分组，从新run取得这一组；逐档核完整SHA后交原finish阶段核全部1152真行及F/J。使用原static model15634070507（ZIP6308a46b8646dae47856bc7890870c7b0baa6707fc60aef85821cee6b5b91f98），继续原quad图、全部1153×64×32切向和完整物理cut。失败会保住已完成分组；后续run可继续恢复，不把规则日志或静态旧矩阵冒新导数。
+
+下载程序只在GitHub API请求带Actions token；临时储存签名重定向不转发授权头。源/参数/工作流入库，所有可重算数组留Actions工件。

@@ -1,0 +1,178 @@
+permissions:
+  contents: read
+  actions: read
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 224182633a1cde4aaba303e453d9ed1349e824ab
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+name: Held10 RK2048 restore only the failed original partition and finish its physical return
+'on':
+  push:
+    branches:
+    - main
+    paths:
+    - .github/workflows/held10-980f70e5-rk2048-part3-recovery.yml
+  workflow_dispatch: {}
+concurrency:
+  group: held10-rk2048-recovery-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  missing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - name: Read the current repository and topic rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        cat > "$RUNNER_TEMP/checked-rk2048.py" <<'PYCODE'
+        import os,sys
+        from pathlib import Path
+        sys.path.insert(0,str(Path(os.environ['TOPIC']).resolve()/'scripts/resume_a1252693/tail'))
+        from q151_feedback_collar_stages import command
+        command(Path(os.environ['RUNNER_TEMP']),[sys.executable,*sys.argv[1:]])
+        PYCODE
+    - name: Restore the exact accepted original input with complete ZIP and digest checks
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python "$TOPIC/scripts/resume_980f70e5/restore_checked_action_artifact.py" --artifact 15633630774 --sha cc2174ad5f003ba1974a97d9f368b463c153405ab8e1254f987fd51c4af56203 --out "$RUNNER_TEMP/transition-input"
+    - name: Restore the accepted RK2048 state and its original F/J input
+      run: |
+        cd "$RUNNER_TEMP/transition-input"
+        sha256sum -c rk2048-input.sha256
+        tar -xzf rk2048-input.tgz -C "$RUNNER_TEMP"
+    - uses: actions/download-artifact@v4
+      id: prior
+      if: github.run_attempt > 1
+      continue-on-error: true
+      with:
+        name: rk2048-fj-part-3-${{ github.run_id }}
+        path: ${{ runner.temp }}/previous-part
+    - name: Restore completed original groups from the preceding attempt
+      if: steps.prior.outcome == 'success'
+      run: |
+        if test -d "$RUNNER_TEMP/previous-part/rk2048-shards/part-3"; then
+          mkdir -p "$RUNNER_TEMP/rk2048-shards"
+          cp -a "$RUNNER_TEMP/previous-part/rk2048-shards/part-3" "$RUNNER_TEMP/rk2048-shards/"
+        fi
+    - name: Evaluate the assigned 144 genuine F/J records
+      run: python "$RUNNER_TEMP/checked-rk2048.py" -u "$TOPIC/scripts/resume_980f70e5/native_fine_rk_shards.py" --root "$RUNNER_TEMP" --phase part --steps 2048 --pieces 8 --index "3"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        overwrite: true
+        name: rk2048-fj-part-3-${{ github.run_id }}
+        path: |
+          ${{ runner.temp }}/rk2048-shards/part-3
+          ${{ runner.temp }}/rules-read-heads.txt
+        retention-days: 60
+        if-no-files-found: warn
+  physical:
+    needs: missing
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        filter: blob:none
+        fetch-depth: 1
+        persist-credentials: false
+        sparse-checkout: topics/visible-flex-held-10pct
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: 24.22.3
+    - name: Read the current repository and topic rules
+      run: |
+        python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0 threadpoolctl==3.6.0
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/rules" HEAD
+        git -C "$RUNNER_TEMP/rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD > "$RUNNER_TEMP/rules-read-heads.txt"
+        cat > "$RUNNER_TEMP/checked-rk2048.py" <<'PYCODE'
+        import os,sys
+        from pathlib import Path
+        sys.path.insert(0,str(Path(os.environ['TOPIC']).resolve()/'scripts/resume_a1252693/tail'))
+        from q151_feedback_collar_stages import command
+        command(Path(os.environ['RUNNER_TEMP']),[sys.executable,*sys.argv[1:]])
+        PYCODE
+    - name: Restore the same accepted original input
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python "$TOPIC/scripts/resume_980f70e5/restore_checked_action_artifact.py" --artifact 15633630774 --sha cc2174ad5f003ba1974a97d9f368b463c153405ab8e1254f987fd51c4af56203 --out "$RUNNER_TEMP/transition-input"
+    - name: Restore the accepted RK2048 state and its original F/J input
+      run: |
+        cd "$RUNNER_TEMP/transition-input"
+        sha256sum -c rk2048-input.sha256
+        tar -xzf rk2048-input.tgz -C "$RUNNER_TEMP"
+    - uses: actions/download-artifact@v4
+      with:
+        artifact-ids: '15598999782'
+        run-id: '46858565945'
+        github-token: ${{ github.token }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid256phys
+    - name: Restore the original static physical model
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python "$TOPIC/scripts/resume_980f70e5/restore_checked_action_artifact.py" --artifact 15634070507 --sha 6308a46b8646dae47856bc7890870c7b0baa6707fc60aef85821cee6b5b91f98 --out "$RUNNER_TEMP/transition-model"
+    - name: Recover the seven existing partitions and the one new original partition
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: python "$TOPIC/scripts/resume_980f70e5/restore_rk2048_paid_parts.py" --root "$RUNNER_TEMP" --recovery-run "${{ github.run_id }}"
+    - name: Restore the complete original static model
+      run: |
+        cd "$RUNNER_TEMP/transition-model"
+        sha256sum -c rk2048-model.sha256
+        tar -xzf rk2048-model.tgz -C "$RUNNER_TEMP"
+    - name: Assemble the 1152 original rows and verify the full nonlinear root and original graph
+      run: python "$RUNNER_TEMP/checked-rk2048.py" -u "$TOPIC/scripts/resume_980f70e5/native_fine_rk_shards.py" --root "$RUNNER_TEMP" --phase finish --steps 2048 --pieces 8
+    - name: Recover all 1153 by 64 by 32 original tangent entries in binary128
+      run: python -u "$TOPIC/scripts/resume_980f70e5/native_fine_refinement.py" --root "$RUNNER_TEMP" --steps 2048 --phase chart
+    - name: Evaluate the full physical cut and all original trajectory audits
+      run: python -u "$TOPIC/scripts/resume_980f70e5/native_fine_refinement.py" --root "$RUNNER_TEMP" --steps 2048 --phase physical
+    - name: Read both rules before archiving the resulting scientific return
+      if: always()
+      run: |
+        git -C "$RUNNER_TEMP/rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/rules" rev-parse HEAD >> "$RUNNER_TEMP/rules-read-heads.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        overwrite: true
+        name: held10-original-rk2048-full-${{ github.run_id }}
+        path: |-
+          ${{ runner.temp }}/fine-science/steps-2048
+          ${{ runner.temp }}/rules-read-heads.txt
+
+          ${{ runner.temp }}/rk2048-restored-partitions.json
+        if-no-files-found: warn
+        compression-level: 1
+        retention-days: 60

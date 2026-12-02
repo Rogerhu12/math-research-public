@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **dd670fab43ae540d38a6ab700c108bdb835ac27b**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
+公开读头 **a1247d6d37ab75977c29b474f92d7d8568541fc3**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
 
 根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/daf2c3cd5505e302abd7cf073ae4d4cc7170381e/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：224182633a1cde4aaba303e453d9ed1349e824ab、fa0a95e4e175de96e00964c071820d20b799863f、dd670fab43ae540d38a6ab700c108bdb835ac27b。
+本次续接重推规则读头（双README空差）：224182633a1cde4aaba303e453d9ed1349e824ab、fa0a95e4e175de96e00964c071820d20b799863f、dd670fab43ae540d38a6ab700c108bdb835ac27b、a1247d6d37ab75977c29b474f92d7d8568541fc3。
 
 ## 1. keep同g完整闭族：当前主要路线
 
@@ -26,7 +26,7 @@
 
 旧fieldf51939c9…、g7dbece97…的16–256五档原根/全FJ/quad/物理已推；128→256坡差5.733030895e−7。512 run46858565945已全部返回：native15614809677、physical15622250119，root完整46+21成员/全原行/自身物理矩阵已核；真正256→512坡差3.631643633039694e−8，缩15.786325626倍。原行7.941631637e−11、quad scaled1.89655e−23。源held10-work/verify_radial_physical_return.py（e16c4ddb…）及六档说明待推；物理2efd15384d77a3e5e5a2db1ac8e993ee42f0db6d250d49a6335c7e8eeeed9fb7。大输入在Actions，不重解旧根。
 
-1024 run46882221033全部成功，完整物理art15632830389已返回；2048 run46905368935原根已成功，七个144分组继续；第三组下载后缺输入清单失败，root正恢复该组。1024接受工件15610790461的16成员已核，不用旧矩阵冒新FJ。
+1024 run46882221033全部成功，完整物理art15632830389已返回；2048 run46905368935原根已成功，七个144分组继续；第三组下载后缺输入清单失败，[独立恢复第三组](notes/2026-12-02-980f70e5-rk2048-original-part3-recovery.md)已推入口，仅原冻结输入/new index3，完成后取旧七组继续全部物理返回；CLI重跑job因PAT权限403，未借旧根冒新。1024接受工件15610790461的16成员已核，不用旧矩阵冒新FJ。
 
 ## 3. a253高角/径正规支与严格角收敛
 
