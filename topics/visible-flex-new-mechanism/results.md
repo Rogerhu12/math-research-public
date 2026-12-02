@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / 真有符号初参考已证明**：[有限负曲率层的完整厚闭初面](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)保同锥/短环、初reach.235和D<2.304，两个真实闭合矩恒保，坏区预算>.066；尚须实际J′与全g闭合。[小eps真实同侧第五异号](notes/2026-12-02-actual-released-ring-same-side-returns.md)首次按实际中心态跟踪得到，冻结g仍不收敛，连续谱复核接真实档。
+
 - **2026-12-02 / 完整必要障碍与构造准则已证明**：[短环螺旋极盘的整圈Codazzi排除](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)严格排原短宽和整个四参正K类，并给真负曲率所需预算；[常挠率载体的标量Gauss和斜Euclidean周期](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)给完整固定g闭浸入准则，实际解仍开。[真实共K返回与BVP恢复](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)保留新费用与全部失败范围。
 
 - **2026-12-02 / 全参数初参考已证明**：[四参数共同曲率的缓入口闭参考](results/R938-a-four-parameter-closed-reference-with-slow-common-curvature-onset.md)：全box闭C²初面reach≥.235、D<2.31，完整前.02的|K|<.535，两个真2jet和两曲率矩自动同时保持；其指定终极盘/短环的全时厚同g补帽已由下一个整圈结果排除；此处初参考结论保留。[厚Padé与旧肩实际返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)保留三组非零预测及独立锥场必要约束，不把浮点失配当全题排除。

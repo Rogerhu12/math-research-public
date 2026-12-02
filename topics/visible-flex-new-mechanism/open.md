@@ -164,3 +164,5 @@ R520虽有任意接近.5厚比的精确小flex，宏材.3D仍未得。H101/H120/
 ## 2026-12-02：整圈障碍后的真实换输入
 
 [严格整圈Codazzi](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)排除了指定终螺旋盘/短腰与所有四参正K慢入口；不能再仅加优化次数继续这类。保留已证初厚/两矩，改真正负K或改变环/极盘；同锥新q=p′先上升再下降的有符号输入在构造。实际共K固定三网Gram~1.1878而非趋零。另[标量Gauss与斜周期](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)已完整消去Codazzi，须求真正完整位置/标架缝与全g；直接12起始条件启动。原whole-BVP只在第1stage JSON失败，49真实checkpoint复用、仅未存部分续算。三认证窗不是真δmat的必要上界，旧注释已改。费用/hash/范围见[本批note](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)。
+
+[真有限负曲率初层](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)已经完整构出并证明全初厚/双矩；实际J′及全g补帽继续。小eps的[真实离散同侧异号](notes/2026-12-02-actual-released-ring-same-side-returns.md)现已得到，但固定g的谱偏移远超目标λ，接连续Prüfer重读，明确拟合与验证之别；全部非线性K(w)球谐全域方向并行，不停在八jet。

@@ -8,6 +8,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   fit:
     runs-on: ubuntu-24.04
@@ -36,7 +37,21 @@ jobs:
       - name: Install numerical dependencies
         run: >-
           python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
-      - name: Build the entire periodic transverse surface and solve its physical BVP
+      - name: Receive the actual saved scientific checkpoints
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          id=$(jq -er '.resume.artifact' "$PROJECT/$CFG")
+          hash=$(jq -er '.resume.sha256' "$PROJECT/$CFG")
+          bytes=$(jq -er '.resume.bytes' "$PROJECT/$CFG")
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o previous.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          echo "$hash  previous.zip" | sha256sum -c -
+          test "$(wc -c <previous.zip)" -eq "$bytes"
+          mkdir -p received
+          unzip -q previous.zip -d received
+          test -s received/checkpoints.jsonl
+      - name: Resume the unsaved BVP stage and complete the physical diagnostics
         run: |
           python - <<'PY'
           import contextlib,hashlib,io,json,os,sys,time

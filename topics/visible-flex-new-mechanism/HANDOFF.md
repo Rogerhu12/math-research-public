@@ -21,11 +21,11 @@
 
 ### R935：从有限jet走向真实固定g闭合
 
-H120已有真厚闭六jet、精确北半球和T=O(t7)，仍未T≡0；原全文、参考态高角谱隙及近态逆缺口见[压缩前HANDOFF](notes/2026-12-02-state-before-common-curvature-and-whole-period-bvp.md)。全局Cayley方程及O7=16[t8]S已证，参考逆损2+epsilon，不自动给全阶闭合。四核Schur与重复quartic只刻画有限首项。
+H120真厚六jet/精确北半球T=O(t7)仍非T≡0；高谱隙、参考逆损2+epsilon、四核有限Schur/重复quartic及费用沿归档保留，不能当全阶闭合。
 
-固定原九系数/x/q的LD、极场及四核Schur全部实际结果保留于[上一HANDOFF](notes/2026-12-02-state-before-thick-rational-and-short-corridor-readings.md)及其中逐项note。PoleGreen46865196976细三/四阶位置Gram约4e−10/1.14e−8，但K4全域约6.9、O5/O7非零。g4完整quartic46866158645无重复因子且初κ6.067已不厚，不沿此薄输入仅追chi。
+PoleGreen46865196976细3/4阶Gram约4e−10/1.14e−8而K4~6.9、O5/O7非零。g4 quartic46866158645无重复因子、初κ6.067已薄，不仅追chi。
 
-新[有限旋转jet的精确有理闭合](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)已全文证明：真实2d-jet若有C¹共同d次标量分母递推，则度≤2d的闭合多项式恒零，给同g精确小闭flex；实际H120混合初场的d1类被极点三次项排除。d3真实46870681027三混合支已返：四阶位置Gram细约4.3e−8/4.3e−8/6.68e−8，O5约−65.33/−66.39/+25.45；固定14规范后的留出5/6矢量残差仍.75/.75、.72/.72、.216/.292，非闭合。原H106有理中点非精确谱根声明。全部费用/hash在[新返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)。H120改实际中心overlap选13态，ray2先跑eps1/32、1/16及同Sturm5态，形状拟合与冻结g重读分开；连续Prüfer谱复核接已存宽度，不重复扫描。52次模13→26→39→52首配对启用纯整数有向区间；八jet仍非全阶闭合，正向另做固定g完整赤道函数。
+新[有限旋转jet的精确有理闭合](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)已全文证明：真实2d-jet若有C¹共同d次标量分母递推，则度≤2d的闭合多项式恒零，给同g精确小闭flex；实际H120混合初场的d1类被极点三次项排除。d3真实46870681027三混合支已返：四阶位置Gram细约4.3e−8/4.3e−8/6.68e−8，O5约−65.33/−66.39/+25.45；固定14规范后的留出5/6矢量残差仍.75/.75、.72/.72、.216/.292，非闭合。原H106有理中点非精确谱根声明。全部费用/hash在[新返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)。实际46873311863两eps均3网找到同侧离散异号、center ids0/2及5index1；fine目标λ1.88e−10/1.20e−8但冻结上层g的λ漂移.003407/.002049，不能认连续根。新增659626100553/689840701662ns，hash/实际选态见[返回](notes/2026-12-02-actual-released-ring-same-side-returns.md)；连续Prüfer接真summary，不重复宽扫。52次模13→26→39→52首配对启用纯整数有向区间；八jet仍非全阶闭合，正向另做固定g完整赤道函数。
 
 ### R938：真实双端帽及新的大极盘
 
@@ -37,7 +37,7 @@ H120已有真厚闭六jet、精确北半球和T=O(t7)，仍未T≡0；原全文�
 
 新[整圈Codazzi排除](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)已严格证明：真实终螺旋极盘迫使J=A²+p′²在转弯入口>1.0428，真短环允许出口<1.0331；K>0,p′≥0时J不可降，故原短宽及整个四参慢入口g均不可厚闭合。证明不依赖Cauchy数值或补面旋转对称。新输入须真负K/p′负或改环/极盘；bad区积分预算>.00009。四参初reach.235、D<2.31、真2jet/矩结论仍正确，不重复该被排除类。
 
-实际共K46873311665/143432906097冻结4+170控后三网最终Gram1.18784/1.18726/1.18786；fine κ7.48189、法弦样本.197264，未同g也不厚。初面独立积分/导数/矩正确。新外main6164007698ns、内6152610339ns重叠。全hash/checkpoint来源在[实际返回](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)。接真有负K的同锥新turn，不改名沿用旧g。
+实际共K46873311665/143432906097冻结4+170控后三网最终Gram1.18784/1.18726/1.18786；fine κ7.48189、法弦样本.197264，未同g也不厚。初面独立积分/导数/矩正确。新外main6164007698ns、内6152610339ns重叠。全hash/checkpoint来源在[实际返回](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)。[真负K初参考](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)全proof已核：同锥/短环，.12–.15物理负层，质量.04–.055、bad预算>.066，初reach.235、D<2.304，真实J′须另检K<−M/G。
 
 ### 常挠率闭载体：真实闭合、厚度与像变化
 

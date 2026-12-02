@@ -1,7 +1,7 @@
 {
-  "identity": "Whole closed transverse BVP on the actual short-helical BM core with a nonempty necessary carrier window",
-  "source_commit": "573744f64170babc2ce3628a6ccb0bfb280caa3e",
-  "source_git_blob": "a4676eba9052163bd60b5169a112f5e3c5f68548",
+  "identity": "Resume the actual whole-torus BVP after reusing 49 saved scientific checkpoints",
+  "source_commit": "9cde5959c1ee672e12aea48fd83bd123fb1b1946",
+  "source_git_blob": "68e5ae99f0d8f50ecc9483f07ee15b7181a15ee2",
   "dependency_sha256": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "bab24397b4c3a4b752733aa987a7b6f4ccac26224c14ee9d016a2d1e3cbdabee",
     "scripts/torsion_full_torus_periodic_fit.py": "712ba42ed55f3400c50ec0249b603282bfa8c5d8cde1b7ce6852a449999d04b6",
@@ -31,7 +31,19 @@
     ".28",
     ".286",
     "--checkpoint-file",
-    "result/checkpoints.jsonl"
+    "result/checkpoints.jsonl",
+    "--resume-checkpoint",
+    "received/checkpoints.jsonl"
   ],
-  "scope": "Fixed actual 5 core controls, not a repeat of the 84-point curve scan. Construct a complete periodic transverse surface; 42 geometric seeds, independent geometry gates, three physical BVP stages and actual full-period Gram/Hodge checks. The metric invariance, closed embedding and continuum reach are not inferred from a band or from objective reduction."
+  "scope": "Reuse all 42 geometric preflights, five full surveys, the selected state and the saved independent core period. Rebuild required working interpolation. Only the unsaved first optimizer stage and later work are new. Raw optimizer coefficients flush before trial geometry; NumPy booleans normalize at checkpoint boundaries. The diameter ceiling uses the existing material certificate, not a necessary upper bound on actual displacement.",
+  "resume": {
+    "run": 46873311822,
+    "job": 143432907101,
+    "artifact": 15599576510,
+    "bytes": 7245,
+    "sha256": "1ef0a6d55ba26fd1603fb138519923d87a43f7b6e1351618cbfb8991b6864f52",
+    "checkpoint_path": "received/checkpoints.jsonl",
+    "saved_rows": 49,
+    "previous_actual_main_ns": 4270490530
+  }
 }
