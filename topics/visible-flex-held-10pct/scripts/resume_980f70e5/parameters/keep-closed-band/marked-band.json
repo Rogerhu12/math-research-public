@@ -1,0 +1,64 @@
+{
+  "source": "3ab030da94f8eec87a11dd021a49e59d744c34f4a1daf9aac6d150e8cd069822",
+  "curvature": "572e150d173669d6c928e84a4206ec36c303b84d9bde11e7b038cb110741dae4",
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "deep": "e6f243400a8fbd3e432ee25dd1a01ad9dc0aa55d7ca9feb3d1c75e1c0aeaacdb",
+  "area": "73c85502289ad89c212145773a22ccfcd8a61bedf64cf5bc49874154aa409295",
+  "domain": "5da38cd56ae404556df181a952ea1aea5254be43827dd15b96f244b1115f589e",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "shoulder": "844fe26d571a1e506a44b643273ea3bfcbd114f8e0cc11b0e88e7331fe84f7fe",
+  "placement": "e17e93dfe9e8db36deb749e7663957f40154b9054ef388e07ae2a3d0b360ee63",
+  "actual_fixed_disk_radius_lower": "83330009783213868095007963940160322221202328125974453175490931208503455239599/3783721298156370688539099573665047932356087074171004058644956349008139883911428169134234625444593623520268779520",
+  "installation_radius": "1/1000000000000000000000000000000000000",
+  "marker_radius_squared": [
+    "1/1024000000000000000000000000000000000000000000000000000000000000000000000000",
+    "3326397/3406231552000000000000000000000000000000000000000000000000000000000000000000000000",
+    "3326397/3406232576000000000000000000000000000000000000000000000000000000000000000000000000",
+    "1108799/1135411200000000000000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "marker_principal_at_peaks": [
+    "3326397/1000000",
+    "1663199/500000",
+    "3326399/1000000",
+    "2079/625"
+  ],
+  "centers_relative_to_actual_axes": [
+    [
+      "upper",
+      "1/4000000000000000000000000000000000000",
+      "0"
+    ],
+    [
+      "upper",
+      "0",
+      "1/4000000000000000000000000000000000000"
+    ],
+    [
+      "upper",
+      "-1/4000000000000000000000000000000000000",
+      "0"
+    ],
+    [
+      "lower",
+      "0",
+      "0"
+    ]
+  ],
+  "peak_height_exact": "3326397/8192000000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "slope_bound": "2079/20000000000000000000000000000000000000000",
+  "old_flat_metric_relative_error_upper": 1.0805602500000002e-74,
+  "first_reference_g_on_disks": "The original polar Euclidean g: local relative error |db|^2. Off the four disks the original reference g is unchanged.",
+  "optional_fixed_marker_reference": "I+db tensor db in each fixed material disk and the existing g elsewhere. Exact metric on the four fixed disks at every phase. This is a different fully specified fixed target.",
+  "whole_support_lower": 0.45686219816219076,
+  "whole_K_upper": 3.3264000000000005,
+  "whole_diameter_upper": 2.9848164643722455,
+  "whole_reach_lower": 0.3006253006253006,
+  "whole_reach_over_diameter_lower": 0.10071818626493904,
+  "actual_equator_support_x": "23348110205535556758956796665989/20282409603651670423947251286016",
+  "actual_equator_support_y": "17279926221064455458777788654949/20282409603651670423947251286016",
+  "actual_material_gap_over_diameter_lower": 0.10023549957292541,
+  "unmarked_to_marked_Hausdorff_upper": 4.0605432128906255e-76,
+  "noncongruent_endpoint_Hausdorff_upper": 8.121086425781251e-76,
+  "noncongruent_endpoint_Hausdorff_strictly_positive": true,
+  "scope": "Whole, explicit marked C2 closed embedded phase family. No proof of global 1e-6 relative metric or of fixed-reference convergence."
+}

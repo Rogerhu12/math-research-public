@@ -1,0 +1,71 @@
+{
+  "source": "c1fe59c0937f49132bc01fc9d1735c5e41f3b6a8edaaa73db9fb619ee68a77ba",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "cap": "23f2abbb25b1bd1202ae4f5b70cdee88554373a23896608e1c6d3770da45680b",
+  "curvature_input": "448a1d806e3eda2ad8c922638a33b9040c9eabe0e6f716aab513cea91c91b397",
+  "registered_cap": "fbc67f84f7f1441cdc44b559b20d3a554af3b64677c5a5ab3c78132a9af4c423",
+  "parameters": "09952ffec6563662bddb42b9e91fef507ee8848e4b53d318ad5d1f849c98bae7",
+  "domain": "5da38cd56ae404556df181a952ea1aea5254be43827dd15b96f244b1115f589e",
+  "area_certificate": "73c85502289ad89c212145773a22ccfcd8a61bedf64cf5bc49874154aa409295",
+  "positions": "3bebb9fcef3fed0b95e4ab689c85d1a43eb4dedebec252b3f51abd548bb0fbdc",
+  "registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "quarter_boxes": 128,
+  "radial_spans": 240,
+  "all_boxes": 30720,
+  "rejected_boxes": 0,
+  "curvature_limit": "5/2",
+  "endpoint_frame_chi_theta_upper": 0.00035278360683118823,
+  "position_correction_angle_jet_norm_upper": [
+    9.964505346004225e-05,
+    0.0002523782962078986,
+    0.0013650844891046087
+  ],
+  "position_correction_component_abs_upper": [
+    [
+      2.75098421203775e-05,
+      1.4647951874118893e-05,
+      9.479153042011173e-05
+    ],
+    [
+      0.00010016188058522181,
+      0.00012203432939615496,
+      0.0002209316508258656
+    ],
+    [
+      0.0005553602486256635,
+      0.0006560145881492778,
+      0.0011057480783062807
+    ]
+  ],
+  "area_lower": 0.28749994551917757,
+  "second_form_intervals": [
+    [
+      -2.038923807235922,
+      0.026256533476286262
+    ],
+    [
+      -0.041591751487283474,
+      0.09466335665202055
+    ],
+    [
+      -0.48629480815216575,
+      -0.010781548314725945
+    ]
+  ],
+  "both_psd_diagonal_lower": 0.1868588624338332,
+  "both_psd_determinant_lower": 0.2755371558819927,
+  "certified": true,
+  "scope": "Every radial and material angle of the frozen R199 band, including Cartesian position correction. Reflection supplies the other quadrants.",
+  "whole_surface": {
+    "shoulder": "844fe26d571a1e506a44b643273ea3bfcbd114f8e0cc11b0e88e7331fe84f7fe",
+    "placement": "e17e93dfe9e8db36deb749e7663957f40154b9054ef388e07ae2a3d0b360ee63",
+    "full_K_upper": 3.3263966708223034,
+    "support_lower": 0.4568621981621909,
+    "reach_lower": 0.3006256015019383,
+    "diameter_upper": 2.984816464372245,
+    "reach_over_diameter_lower": 0.10071828706733053,
+    "marked_gap_over_diameter_lower": 0.10023549957292545
+  }
+}

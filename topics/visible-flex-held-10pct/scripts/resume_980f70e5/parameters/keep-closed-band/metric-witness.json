@@ -1,0 +1,32 @@
+{
+  "source": "9baa7daac95b13fb64e592f4ffb66b8454b84257bcaaf544a7631d7dbdd8363e",
+  "band_curvature": "572e150d173669d6c928e84a4206ec36c303b84d9bde11e7b038cb110741dae4",
+  "registration": "feac97147b549ec1a412f6a0d45ecabbbb1c75ac2042e0371ff2aad5eda508c4",
+  "shoulder": "844fe26d571a1e506a44b643273ea3bfcbd114f8e0cc11b0e88e7331fe84f7fe",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+  "tensor": "f1839a492d63abee6cb2ddb15f28a398f4325ca5716a9dcebf10f9fdf447f170",
+  "parameters": "09952ffec6563662bddb42b9e91fef507ee8848e4b53d318ad5d1f849c98bae7",
+  "radial_index": 146,
+  "material_s_exact": "3667234198702755/2251799813685248",
+  "angle": "0",
+  "radial_bisections": 3,
+  "subcells": 1920,
+  "actual_angular_speed_interval": [
+    0.4018905689546414,
+    0.40189143731091503
+  ],
+  "true_relative_angular_metric_error_interval": [
+    1.8022087234115244e-05,
+    2.2353884860271126e-05
+  ],
+  "integral_derivative_interval": [
+    -7.79793072101403e-07,
+    7.745281383556987e-07
+  ],
+  "endpoint_angular_gap_interval": [
+    -9.396573273664889e-10,
+    9.396531126098576e-10
+  ],
+  "scope": "One actual original-g row on the unchanged R199 collar, shared by every R200 marker version at the initial time. It is a lower witness for the supremum, not a bound on any new optimized collar."
+}
