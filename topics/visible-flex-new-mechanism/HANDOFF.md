@@ -19,43 +19,48 @@
 
 ## 当前三条实际工作线
 
-### R935：从有限jet走向真实固定g闭合
+本轮前的逐字完整状态、所有旧值/费用/证明入口保留在[全方程前HANDOFF](notes/2026-12-02-state-before-finite-saddle-and-full-equation.md)，其归档链与[open](open.md)全部继续有效，不关闭任何未达量词。
 
-H120真厚六jet/精确北半球T=O(t7)仍非T≡0；高谱隙、参考逆损2+epsilon、四核有限Schur/重复quartic及费用沿归档保留，不能当全阶闭合。
+### R935：真实固定g的全非线性闭合
 
-PoleGreen46865196976细3/4阶Gram约4e−10/1.14e−8而K4~6.9、O5/O7非零。g4 quartic46866158645无重复因子、初κ6.067已薄，不仅追chi。
+H120真厚六jet和精确北半球T=O(t7)仍非T≡0。全Cayley方程、O7作用、参考逆损2+epsilon、高角谱隙、四核Schur及重复quartic全文见归档。参考逆和有限jet不替代近态逆、全阶闭合或宏幅。g4 quartic46866158645无重复因子且初κ6.067已薄；PoleGreen46865196976三/四阶位置Gram虽~4e−10/1.14e−8而K4~6.9、O5/O7非零。
 
-新[有限旋转jet的精确有理闭合](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)已全文证明：真实2d-jet若有C¹共同d次标量分母递推，则度≤2d的闭合多项式恒零，给同g精确小闭flex；实际H120混合初场的d1类被极点三次项排除。d3真实46870681027三混合支已返：四阶位置Gram细约4.3e−8/4.3e−8/6.68e−8，O5约−65.33/−66.39/+25.45；固定14规范后的留出5/6矢量残差仍.75/.75、.72/.72、.216/.292，非闭合。原H106有理中点非精确谱根声明。全部费用/hash在[新返回](notes/2026-12-02-thick-rational-and-saved-shoulder-readings.md)。实际46873311863两eps均3网找到同侧离散异号、center ids0/2及5index1；fine目标λ1.88e−10/1.20e−8但冻结上层g的λ漂移.003407/.002049，不能认连续根。新增659626100553/689840701662ns，hash/实际选态见[返回](notes/2026-12-02-actual-released-ring-same-side-returns.md)；连续Prüfer接真summary，不重复宽扫。52次模13→26→39→52首配对启用纯整数有向区间；八jet仍非全阶闭合，正向另做固定g完整赤道函数。
+[有限有理闭合判据](results/R935-rational-closure-from-a-finite-Cayley-jet-and-the-H120-degree-one-pole-obstruction.md)严格成立，H120混合初场d1类排除。厚H106 Padé46870681027三支留出5/6余差稳定非零，全部费用/hash在原note，不复算。
 
-### R938：真实双端帽及新的大极盘
+[实际小极环](notes/2026-12-02-actual-released-ring-same-side-returns.md)46873311863用center ids0/2、5index1，三网均有同侧离散异号。fine目标λ~1.88e−10/1.20e−8；冻结前网g的λ偏移.003407/.002049。两新增659626100553/689840701662ns，原summary/选态均保存。不能把每网重拟当同g收敛。
 
-原释放凸帽的[完整极距障碍](results/R938-released-cap-pole-distance-profile-obstruction.md)严格给任belt保配准双Lipschitz>27/25、共同g端operator误差>52/677；只排该原类。[全时dA与顶点内径](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)已解但不保完整g。[方向相关外翻帽](results/R938-an-area-preserving-anisotropic-flare-with-a-global-normal-tube.md)真改帽，保原dA、belt、双幅及全时reach.235；终轴高<.888/反向行程>.265，但实际短轴极距<1.461而原J>1.60，不能冒同g。
+连续46876253179已接真档：旧DCT物理g的第五偏移−.00040256/+.00044735；细新三谱宽.32560499962801814/.3265591608748684，固定primary下斜率−109.2342530/−108.6114634。前连续网到最细primary仍漂~9.7e−9，第五~1.7e−12。新增30502397899/21469787296ns。原g根无认证；新谱参数只是另标连续拟合，未推算新O5。
 
-[完整新初球/真实极边界](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)：同.35环加新深帽，初D<2.29、reach≥.235、真实fan无焦、完整边界r_hit(u)/theta_hit(u)/斜V明确。精确球极盘Y_eta的同g嵌入与.235有符号法管现已扩至eta∈[.36,1]，κ<3.27；这不是未建补帽的全局reach。若全帽真匹配原宏腰，条件材>.3136D/像>.12358D，仍待实际构造。
+52首配对46876253732/143443088167以144/220bit纯整数有向区间严格>0，outgoing≈206341469.4310098；certificate622156305ns、outer622597086ns重叠。完整八jet桥接证明继续；无穷极环累积到椭圆尖端与统一负载半径都不能直接过关。
 
-原新g部分环46854104179走同r=.16、fine Gram≤1.182e−7仍未全帽；旧90桥和全部失败/费用沿上述归档链继续。短环宽弯初g证明D<2.081/reach.235；螺旋极盘保完整球g和全时.235管，但170帽46868420180最终Gram.7587、κ39.58、正常弦.02992。初Cauchy也随加密失稳，不能据此排存在。保存锥场46870681144弱slack约−.032、K容限.5748仅有限诊断。
+新全域球谐直接求同一原H106 rational midpoint g 的完整K(w)=0，group2、非零物理赤道sin3 load .012/.036、degrees20/28/38、最细真载荷subdiv2。四旧极场仅初猜，所有允许系数全调、独立Jac/adjoint、全域Hodge位置三Gram、赤道全函数、材RMS和有序正常球。小负载和有限jet均不算完成，若残差平台须改明确输入/全g构造。
 
-新[整圈Codazzi排除](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)已严格证明：真实终螺旋极盘迫使J=A²+p′²在转弯入口>1.0428，真短环允许出口<1.0331；K>0,p′≥0时J不可降，故原短宽及整个四参慢入口g均不可厚闭合。证明不依赖Cauchy数值或补面旋转对称。新输入须真负K/p′负或改环/极盘；bad区积分预算>.00009。四参初reach.235、D<2.31、真2jet/矩结论仍正确，不重复该被排除类。
+### R938：真实闭帽与有符号曲率输入
 
-实际共K46873311665/143432906097冻结4+170控后三网最终Gram1.18784/1.18726/1.18786；fine κ7.48189、法弦样本.197264，未同g也不厚。初面独立积分/导数/矩正确。新外main6164007698ns、内6152610339ns重叠。全hash/checkpoint来源在[实际返回](notes/2026-12-02-common-curvature-return-and-whole-bvp-recovery.md)。[真负K初参考](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)全proof已核：同锥/短环，.12–.15物理负层，质量.04–.055、bad预算>.066，初reach.235、D<2.304，真实J′须另检K<−M/G。
+早期原释放帽极距障碍、仅原dA的外翻帽、深初g/真实fan/球极盘eta≥.36、各种部分环和原90/170桥全部保留在归档，各自量词不得混用。原短宽初g D<2.081、reach.235；螺旋球极盘κ1+1.5s/τ1.2s保完整球g及全时.235管，仍只是局部盘。
 
-### 常挠率闭载体：真实闭合、厚度与像变化
+[整圈Codazzi严格排除](results/R938-the-whole-circle-Codazzi-obstruction-for-the-helical-pole-and-short-ring.md)：指定终螺旋盘迫使J=A²+p′²入口>1.0428，真短环出口<1.0331；K>0,p′≥0时J不减，故原短宽及整个四参慢入口类不能有厚同g完成。独立于Cauchy失稳及补面旋转对称。bad区必要预算>.00009，初参考定理仍正确。
 
-[Codazzi通量](results/R935-Codazzi-flux-and-transverse-closing-of-constant-torsion-binormal-ribbons.md)在C²层给J=−tau L，排球极、分离轨道和整轴旋领；必须横向真torus。原真实core c=.6808165942691267,p=−.7732071967795492,q=.13803098843432962、带半宽.015，材料弦.8492095376、带内两比值.310718/.104343；仅带边。
-[双侧滚球](notes/2026-12-02-weak-fifth-seventh-action-and-closed-carrier-balls.md)给正向D≥4.4829却≤2.8521，浮点排该号；负向D≥2.6901仍有余量。
+实际四参共K46873311665新增main6164007698ns（内6152610339重叠），冻结4+170后三网终Gram~1.1878、fineκ7.48189/法弦样本.197264，初矩/独立位置正确。其初面厚不等于可动厚；不再加次数追被排除类。
 
-旧两全torus自交，受约束旧76控仍g不合且薄；完整原值/费用在归档。[四标记机制](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)在宏厚闭S1载体存在前提给δE>0，尚不能替代载体。
+[真有限负曲率闭参考](results/R938-a-thick-closed-reference-with-a-finite-negative-curvature-layer.md)已完整证明：同锥与短环，.12–.15物理负层、质量.04–.055，bad积分>.066，初reach.235、2≤D<2.304，双端2jet与两矩恒保。负K不自动使J下降，实际须K<−M/G。新脚本先读三真实cone NPZ的10时G/M/Kcrit和厚度可给K区间并保存，再在3形状、58原物理方向与32新局部场做完整BVP；旧170只作初猜，所有控制随后冻结三网。
 
-BM46868420228/143415851612的84试83粗闭8fine双门已保存，不重复。3个负向区间是滚球必要条件与现有材料下界足够认证条件的交集，绝非真实δmat上界。best4 z=[1.490995815196249,.1700072314112605,−.02022427681613084,0,−.10232417638943103]、材.62663369、相移.88792417、认证窗[1.84669655,2.08877897]，period~3e−12；小5控/权重已保存。全BVP46873311822/143432907101在首次stage JSON因np.bool失败，新增4270490530ns，49条真实checkpoint含42seed/5full/selected全在artifact15599576510；stage0系数未保存。新resume明确复用49条及旧period，只重算未存stage0，逐优化先保存系数。
+### 常挠率闭载体：完整周期和真实材料量
 
-新[标量Gauss与真实斜周期准则](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)全文已核：g=du²+a²ds²，μ=−1+ψ_s,η=η0+b+ψ_u/a消去两Codazzi，独立Gauss、II接缝、真实位置/标架接缝含自由h，不能拿半云当闭面。用12个同真core起始输入实际求解，精确binormal控制和全独立诊断先验。
+[Codazzi通量](results/R935-Codazzi-flux-and-transverse-closing-of-constant-torsion-binormal-ribbons.md)在C²层排球极、分离轨道和整轴旋领，需真torus。[四标记](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)若宏厚闭载体存在即可加δE>0，前提尚缺。旧长轨1024试/36refined无双门带，不复扫。
 
-[全局调和流](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)给同叶λ恒定的全时同g。46868420330外main7528211161ns的原76控33/65/97全相位误差1.97185→1.96755→1.96698；真材/padD估计.30349，初reach/D样本.01187、8shape0接受。analyticcontrol4.72e−5→2.83e−6→5.44e−7。旧失败2061942944ns保留。继续真实全横截面，不沿旧薄目标。
+BM46868420228的84试83粗闭8fine双门已存；3窗是滚球必要条件与当前材料充分证书的交集，不是真δmat必要上界。best4真5控/权重在computations/bm-helical-three-closed-carrier-seeds-20261202.json；材.62663369、相移.88792417、当前证书D窗[1.84669655,2.08877897]、独立period~3e−12。rank0/5确因纯几何D下界>10Rceil被排该方向；其他不能只凭证书窗排全载体。新4/7/1/6真双边minimax逐保向/反向配准和全相位包络，不重复84根。带上界不限制未知闭面额外材料。
 
-## 其他真实后态与接续入口
+whole-BVP46873311822因np.bool序列化失败，新增4270490530ns，49条实际checkpoint保存42seed/5full/selected。修复46876253288实际全复用，仅重算未存阶段；新增9021069193ns，73控stage0接.2后两步拒，fineκ20.41975、reach/D样本.02652，原位全相Gram37.5864，独立Hodge全相4.46946。不合。原始实际73控与物理seed已存，不能误用原带相移认证其不同全流。
 
-R520精确闭flex已保厚但幅小；H118/H116/H101/H120、Cubic、R940B/C和各旧R938输入的全部证明、参数、费用和未闭量词保留在[本轮前完整HANDOFF](notes/2026-12-02-state-before-harmonic-recovery-and-helical-inputs.md)、[接手原文](notes/2026-12-02-inherited-state-before-new-work.md)及[open](open.md)。归档不关闭任何义务，不重跑旧结论。
+[标量Gauss/真斜周期](results/R938-a-scalar-Gauss-equation-and-the-skew-Euclidean-period-of-the-helical-carrier.md)全文已核；势消两Codazzi但Gauss/II缝/真实位置框缝须全解。46876253732/143443088582实际12起始新增18150141105ns；fine3组GaussRMS6.82–9.05、位置缝.462–.790、框缝1.21–1.37、Gram1.19–2.01。保存3组真系数，接(.43,+)，不重跑12次。正在解除旧有限角势人为锁斜周期的结构限制，基点闭合必须配完整平连接与独立全缝诊断。
 
-## 执行中的恢复事项
+[全局调和流判据](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)已证。旧76控46868420330全相位1.97185→1.96755→1.96698，8候选0接受，初reach/D样本.01187；新增7528211161ns、旧失败2061942944ns分别保留。所有原点云/薄面不能当真全g载体。
 
-原生发布队列只保留一个待执行项：46861814668在开始任何job前被后来的待发项替换取消，未产生科学计算；其续算已由46863648346实际发布并得到上述新返回，未改旧数据。后续每次等前一原生发布完成再提交，防队列替换。所有数算仍在公开Actions；终端/网络失败时继续数学并恢复重试，不把阶段记录当收尾。
+## 新返回、其他任务与执行恢复
+
+本批源/费用/hash/范围见[完整真实返回](notes/2026-12-02-actual-whole-period-scalar-phase-and-isolated-pairing.md)。73控、3组标量态及连续谱参数均有必要小state；原可重算全日志/包不入git。
+
+R520精确闭flex已保任意小于.5厚比，但幅小；H118/H116/H101/Cubic/R940和旧R938全部未完量词沿[完整前态](notes/2026-12-02-state-before-finite-saddle-and-full-equation.md)及[open](open.md)继续。子问题做完接下一项，不以阶段结果收尾。
+
+原生发布一次仅留一个待执行项，等其实际成功后再提交；此前46861814668未起job即被替换的取消记录仍保留，无科学费用。每次实际pull核双README；非快进立即pull --rebase再推，至少每小时实际同步，不force。所有计算只在公开Actions，恢复后读实际后态不重算已保存结论。
