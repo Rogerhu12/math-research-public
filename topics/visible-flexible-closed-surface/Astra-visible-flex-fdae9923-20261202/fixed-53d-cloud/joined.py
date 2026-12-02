@@ -135,6 +135,14 @@ class Joined:
             per.append(v-2e-10);low=min(low,per[-1])
         return low,per
 
+    def radial_form(self,sol,leg,t,S):
+        f,sp,fs,K,spp=self.metric[leg](t)
+        n=self.n
+        B,Z=np.split(sol.sol(t)[2*n*leg:2*n*(leg+1)],2)
+        bs=(S@B)/f**2
+        h=np.sqrt(1-fs*fs+2*(S@Z))/f
+        return (K+bs**2)/h,bs
+
     def positions(self,sol,k):
         a=self.a;central=np.split(sol.sol(0),6)[3]
         start,period,posrot=self.center(central,a.angular,False)
@@ -145,9 +153,9 @@ class Joined:
             ww=np.linspace(0,1,cells+1);qq=l+(r-l)*ww
             Y=start.copy() if part==0 else endframe
             def geom(t):
-                f,sp,fs,K,spp=mt(t);B,Z=np.split(sol.sol(t)[2*n*leg:2*n*(leg+1)],2)
-                bs=(self.Srim@B)/f**2;h=np.sqrt(1-fs*fs+2*(self.Srim@Z))/f
-                return (K+bs**2)/h,bs,sigma*sp*(r-l)
+                f,sp,fs,K,spp=mt(t)
+                L,bs=self.radial_form(sol,leg,t,self.Srim)
+                return L,bs,sigma*sp*(r-l)
             def field(t,v):
                 L,B,st=geom(t);e,T,N=v[:,3:6],v[:,6:9],v[:,9:12]
                 return st*np.column_stack((e,L[:,None]*N,B[:,None]*N,-L[:,None]*e-B[:,None]*T))
