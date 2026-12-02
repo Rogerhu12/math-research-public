@@ -4,14 +4,13 @@
 
 ## 规矩、真实同步与保存
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 20:40:33 UTC / fa63e46c5381a043ae15ac297e4d4d1206e1c26b**。
-私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE本会话2026-12-02进行中。
-native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。21:40 UTC小时期限因原native和替代ARM均queued再度延迟，继续重试，不冒写新pull。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 21:54:18 UTC / e0b37e407a7b2fcbce57860ae0f8f787aa0a1010**。
+私库最近实际终端 pull 为 **2026-12-02 21:54:15 UTC / 2f81c95fd9126aae4e0f2440423a42a92b468314**；QUEUE本会话2026-12-02进行中。
+ARM native46976613988/job143805777243：21:54:16公pull，21:54:17 NFF立即21:54:18重pull/check，21:54:20真pushde03e17d87b463f6ed243883e2e7b9e4aaf972c1。两公README/私根均未变，QUEUE本会话；下一actual≤22:54:18 UTC。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull立查，变只读diff立从新规。
 
-19:23旧rebase失败、20:23排队延期与随后恢复全部保留。无可挂终端，公开Actions做真partial clone/pull --rebase/push；native只自动合并逐字核过的两pull字段，实质冲突具体合并，不force。
-仅集成可用时按根8发表小文本，API不是actual pull。20:30双父09e、21:01 b47de3（local/三口/entropy）、21:05 68d555（signed恢复）、21:07 b62472（三严格初态）已main。pinned批6次API遇main竞争，PR1服务端merge于21:17确认 **0aafb3d81b89e4c99f272cbd2c8ce8a42262ddd6**，父888dd3e5/acc5c2dc；两README未变，历史完整保。新暂存astra-4fe8b2c7-true-graft-and-actual-ports已非force快进此merge；native46968707737/job143776908755仍queued，latest pending46972715054，终端时间不能借API改写。21:36:55整条ruling已main8894fdd9b0557713f961fd1075e701420c6e5172（父eae25b8/cebd1dc），规矩未变；21:38为小时同步启用单独arm分支runner，科学计算0，ARM实排46976613988/job143805777243，尚无新actual pull。
+19:23旧rebase失败、20:23/21:40排队延期与恢复记录保留。无可挂终端，公开Actions作真partial clone/pull --rebase/push，NFF立即循环；仅两pull字段可自动合并，不force。根8允许的小文本API发表不是actual pull。21:36 ruling8894fdd、21:41 global-LC3ae8797、21:44 exact-deck479de3b已main；ports在3次API/3次PR2竞争后用逐文件乐观提交fbf9e8e→5f9a0f1成功，21:53核maina52ff1f、stage双父394640d保历史，PR2冗余已关。原native46968707737/job143776908755现in_progress。
 
-[本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
+[本页21:57前完整状态](notes/2026-12-02-state-before-the-actual-framing-and-finite-cap-equation.md)保存此前全部发表/同步记录；[本页前9313B状态](notes/2026-12-02-state-before-whole-ruling-and-global-atlas.md)、[此前完整open](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)保存所有旧哈希、费用、源/运行、已证与未证范围及更早归档链。20:47工具store重置后按Git/官log恢复，原三代理接续，无科学重跑。只源/config/run/hash/必要小态入git，科学全Actions；内外费包含不相加。H<10KB/open<30KB/md<100KB/topic<200MB。完整证明直接results，缺口open。
 
 ## 完成标准
 
@@ -37,7 +36,7 @@ ce8首次entropy **46969789619/job143780865492 queued**：tau1e−8/保护.015/�
 145881真肩有向PSD纯源已main，f5e3完整证明；d961全ambient短法段/远normal-ray纯源已核。均等actual graft：先实际肩输出，再全cover曲率与远接触。负盒下界仅未决，点负二次型才证所选预算不合；真γ全法盘和各自短段/远接触门不可丢。
 de284f/46933999156原生PL闭torus/正UV图已返，art15636177616含63fb66a6/477dc7ae/bcfd6eb2，近core rim误差.00133，23叶λ比22.87–83.86。c423/46964156125仅22控一小步，RMS1.144944/L∞3.158844/rim散布.897079；末1d419030/art15654722973，非同g/严reach，不重22bump。
 cb681/46972623238 **真exact deck全过**：[实返度数一证明](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)。70副本修正，45790正面/边过渡/双rim winding1/精确area1全过；summaryc7b3e7f1、末NPZ66b14280、art15657642533，外516993698ns。给PL柱同胚，未算phase、不改善density，不重势/22bump。
-792真framing **46964155928/job143760220827 queued**；非零lk才解除真core nonseparating前提，lk0不判。d151 native phase **46964155638/job143760219989 queued**。dabcef两rim动态Λ/capacity定全真领，87ca曲率矩热尾需独立全Λ界，e336 site伴随保真cut/共享XYZ/两rim独立势。解析Frenet锁类已排，世界Cartesian方向仍开。
+[792真framing46964155928已严格|lk|=2](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)：整同伦正分离，真P在任何定向torus中心圈本质/nonseparating，双rim前提解除；summary700c10c6/art15659880269，外179886475ns。d151 native phase46964155638也实返，root正归档全Gram巨大失败，不能转借给新pinned图。dabcef两rim动态Λ/capacity定全真领，87ca曲率矩热尾需独立全Λ界，e336 site伴随保真cut/共享XYZ/两rim独立势。解析Frenet锁类已排，世界Cartesian方向仍开。
 
 ## R935：固定G与全域LC
 

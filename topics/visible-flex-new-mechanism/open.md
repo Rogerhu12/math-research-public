@@ -36,7 +36,7 @@ f5e3/145881的整肩两张2×2 PSD和8c19/d961的远normal-ray排除必须从实
 
 [原生pinned首返](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)一小步仍RMS1.144944/L∞3.158844、rim散布.897079；原有限PL接触检查不授C²或严格全reach。[首exact deck实返46972623238](results/the-returned-pinned-harmonic-annulus-has-an-exact-degree-one-periodic-chart.md)已全过：只读末态1d419030和原cut，恢复70冗余副本；45790正面、全部共享边、两rim严格winding1和精确area1给PL柱同胚，summaryc7b3e7f1/末NPZ66b14280。未算phase，未消密度误差。原22bump/势/抽网/全deck不重算，下一物理诊断必须接此明确图和同一原材料。
 
-792真framing run46964155928非零lk才解除真实core nonseparating，lk0不判。d151 native phase run46964155638亦待真返。后继dabcef两rim法可匹配整个动态Λ平移与capacity，再各rim一实点锁真领；非separating不可省。87ca曲率矩/全热尾需真实独立Λ上界及有限矩，不反借将来metric match。e336伴随保原cut/周期lift/共轭相位、共享XYZ合力与两rim自由势；有限PL矩匹配另控非共形量及真C²误差。解析周期Frenet-frame锁类已排，不排世界Cartesian紧支场。
+[792真framing run46964155928严格|lk|=2](results/the-genuine-framed-ribbon-has-linking-number-two-and-an-essential-core.md)已解除含同一真P的定向torus中心圈本质/nonseparating前提，不再备用补集找圈。未接真P的旧有限skin不能借用。d151 native phase run46964155638已实际返回巨大Gram失败，单独登记后继续真实共g设计，非同pinned图。后继dabcef两rim法可匹配整个动态Λ平移与capacity，再各rim一实点锁真领；非separating不可省。87ca曲率矩/全热尾需真实独立Λ上界及有限矩，不反借将来metric match。e336伴随保原cut/周期lift/共轭相位、共享XYZ合力与两rim自由势；有限PL矩匹配另控非共形量及真C²误差。解析周期Frenet-frame锁类已排，不排世界Cartesian紧支场。
 
 ## E. 全部旧任务继续
 
