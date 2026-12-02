@@ -30,11 +30,11 @@ def straight(z,L,d):
         ih+b*g*(w0*L+w1*L**2/2),height+L/(y*(y+v*L))])
 
 
-def net(z,d):
+def net(z):
     y,v,a,b,h,g,P,G,ip,ih,_=z
     H=4*(h+g);F=4*(P+G)
     disk=original.disk_cleared(y,v,a,H,H*P-F*h)
-    return (ip*H-F*ih+disk)/(d*d*H)
+    return ip*H-F*ih+disk
 
 
 class Chart:
@@ -61,10 +61,14 @@ class Chart:
             else:y[:,0]+=K[:,None]*L[kind]*y[:,1]
         return y
 
-    def lengths(self,xy):
+    def first_coefficients(self,xy):
         # Evaluation of the affine matrix coefficient uses no trial geometry.
         def H(z):return 2*np.sum(self.hom([xy[0],xy[1],z])[1,:,0])
         A=H(0.);B=H(1.)-A
+        return A,B
+
+    def lengths(self,xy):
+        A,B=self.first_coefficients(xy)
         if abs(B)<1e-11*max(1.,abs(A)):raise ValueError('third-port chart has a small denominator')
         return np.array([xy[0],xy[1],-A/B])
 
@@ -107,11 +111,27 @@ class Chart:
             iv=solve_ivp(rhs,(0.,1.),z.ravel(),method='DOP853',rtol=self.tol,atol=.003*self.tol,max_step=.08)
             if not iv.success:raise ValueError(iv.message)
             z=iv.y[:,-1].reshape(11,cols)
-        I=float(net(z[:,0],d))
-        grads=[float(net(z[:,0]+1j*step*z[:,k+1],d+1j*step*ds[k]).imag/step) for k in range(cols-1)]
-        return dict(I3=I,physical_lengths=L.tolist(),H2=float(2*np.sum(H[1,:,0])),H4=float(H4),
-                    d=float(d),gradient=grads,far_length_gradient=Ls[2].tolist() if slope else None,
-                    restored_homogeneous_error=float(max(abs(z[0,0]-y),abs(z[1,0]-v))))
+        N=float(net(z[:,0]));I=N/(d*d*H4)
+        grads=[float(net(z[:,0]+1j*step*z[:,k+1]).imag/step) for k in range(cols-1)]
+        return dict(I3=float(I),N3=N,physical_lengths=L.tolist(),H2=float(2*np.sum(H[1,:,0])),H4=float(H4),
+                    d=float(d),cleared_gradient=grads,far_length_gradient=Ls[2].tolist() if slope else None,
+                    restored_homogeneous_error=float(max(abs(z[0,0]-y),abs(z[1,0]-v),abs(4*(z[4,0]+z[5,0])-H4))))
+
+    def segment_is_regular(self,left,right,direction):
+        # For this single axis A,B are affine. Multiplication by B clears the
+        # denominator in H4 and Y_e±V_e; each resulting numerator has degree
+        # at most two. Same-sign Bernstein coefficients suffice throughout.
+        vals=[]
+        for t in (left,(left+right)/2,right):
+            xy=t*direction;_,B=self.first_coefficients(xy)
+            L=self.lengths(xy)
+            if not self.admissible(L):return False
+            h=self.hom(L);Y,V=h[0,:,0];H4=4*np.sum(h[2,:,0])
+            vals.append([B,B*H4,B*(Y+V),B*(Y-V)])
+        first,mid,last=np.array(vals)
+        bern=np.stack([first,2*mid-(first+last)/2,last])
+        oriented=bern*np.sign(first)
+        return bool(np.all(oriented>2e-12*np.maximum(1.,np.max(abs(bern),axis=0))))
 
 
 def one_returned_branch(summary,tensor,max_factor=32):
@@ -138,16 +158,16 @@ def one_returned_branch(summary,tensor,max_factor=32):
     xy=np.zeros(2);coarse=Chart(mat,5e-12);fine=Chart(mat,2e-13)
     centers=[c.measure(xy,True) for c in (coarse,fine)]
     result['corner']=centers
-    f=centers[-1]['I3'];der=np.array(centers[-1]['gradient'])
+    f=centers[-1]['N3'];der=np.array(centers[-1]['cleared_gradient'])
     # Use the lower/upper coordinate corresponding to the strongest physical
     # first-order descent. This corrects one branch, not both axes or a grid.
     gain=-np.sign(f)*der
-    if f==0 or np.sign(centers[0]['I3'])!=np.sign(f):
+    if f==0 or np.sign(centers[0]['N3'])!=np.sign(f):
         result['status']='corner is zero or its two physical sign readings differ';return result
     k=int(np.argmax(gain))
     if gain[k]<=0:
         result['status']='no first-order descent in the two nonnegative lengths';return result
-    if -np.sign(f)*centers[0]['gradient'][k]<=0:
+    if -np.sign(f)*centers[0]['cleared_gradient'][k]<=0:
         result['status']='corner directional signs differ upon refinement';return result
     direction=np.eye(2)[k];estimate=abs(f/der[k])
     result.update(chosen_axis=k,linear_step=float(estimate))
@@ -162,15 +182,17 @@ def one_returned_branch(summary,tensor,max_factor=32):
         if not fine.admissible(L):
             result['candidates'].append(dict(radius=float(rr),lengths=L.tolist(),physical=False));continue
         q=fine.measure(rr*direction);result['candidates'].append(dict(radius=float(rr),physical=True,trace=q))
-        if np.sign(q['I3'])!=np.sign(f):
+        if np.sign(q['N3'])!=np.sign(f):
             confirm=coarse.measure(rr*direction)
-            result['candidates'][-1]['coarser_I3']=confirm['I3']
-            if np.sign(confirm['I3'])==np.sign(q['I3']):right=float(rr);break
-        elif np.sign(coarse.measure(rr*direction)['I3'])==np.sign(f):left=float(rr)
+            result['candidates'][-1]['coarser_N3']=confirm['N3']
+            if (np.sign(confirm['N3'])==np.sign(q['N3']) and
+                    all(chart.segment_is_regular(left,float(rr),direction) for chart in (coarse,fine))):
+                right=float(rr);break
+        elif np.sign(coarse.measure(rr*direction)['N3'])==np.sign(f):left=float(rr)
     if right is None:
         result['status']='no refinement-consistent physical bracket on the selected ray';return result
     def locate(chart):
-        def residual(t):return chart.measure(t*direction)['I3']
+        def residual(t):return chart.measure(t*direction)['N3']
         return brentq(residual,left,right,xtol=3e-14,rtol=2e-13)
     roots=[locate(c) for c in (coarse,fine)]
     chosen=fine.measure(roots[-1]*direction,True)
