@@ -81,7 +81,7 @@ jobs:
           import shutil
           (work/"resonant-torus").mkdir(exist_ok=True)
           for name in files:shutil.copy2(work/name,work/"resonant-torus"/name)
-          for name in ("audit_original.py","matched_center.py","matched_trace_interval.py","original_diameter_interval.py","central_scalar_precision.py","matched_frame_interval.py","central_jet_comparison.py"):
+          for name in ("audit_original.py","matched_center.py","matched_trace_interval.py","original_diameter_interval.py","central_scalar_precision.py","matched_frame_interval.py","central_jet_comparison.py","original_shoulder_interval.py","matched_transfer_budget.py"):
               raw=subprocess.check_output(["git","-C",str(repo),"show",event+":"+owner+"/central-shoulder/"+name])
               (work/"central-shoulder"/name).write_bytes(raw)
               print(json.dumps(dict(shoulder_source=name,sha256=hashlib.sha256(raw).hexdigest())),flush=True)
@@ -90,5 +90,9 @@ jobs:
           subprocess.run([sys.executable,"-u",str(work/"central-shoulder"/"original_diameter_interval.py"),"--source",str(work/"resonant-torus")],cwd=work,env=env,check=True)
           subprocess.run([sys.executable,"-u",str(work/"central-shoulder"/"central_scalar_precision.py"),"--source",str(work/"resonant-torus")],cwd=work,env=env,check=True)
           subprocess.run([sys.executable,"-u",str(work/"central-shoulder"/"central_jet_comparison.py"),"--source",str(work/"resonant-torus")],cwd=work,env=env,check=True)
+          for name in ("original_shoulder_interval.py","matched_transfer_budget.py"):
+              command=[sys.executable,"-u",str(work/"central-shoulder"/name)]
+              if name=="original_shoulder_interval.py":command.extend(["--source",str(work/"resonant-torus")])
+              subprocess.run(command,cwd=work,env=env,check=True)
           print(json.dumps(dict(central_checks_completed=True,topic_complete=False)),flush=True)
           PY
