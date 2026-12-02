@@ -27,9 +27,9 @@ support46921962104真D下2.19485582648、上2413285256921/1099511627776；allpai
 
 652ff28/46925676911全4D生成族距离≤5045389441833/281474976710656=.01792482408；tube test在rho=Dupper/10,t=rho/2过。**拓扑仍条件式**，必须新连续全gradient过。外488758900ns内48237650；summaryc8ec9c21…，art15630643114。
 
-连续dual初46923343340外10099574666ns/内846682608，1mvisits2048panels，409842frontier，仅未决。0e1bf/2bfe新46925676727从其真实前沿+BVH细panels40960，5mvisits/depth23/coalesce24，**2161392未决**，不是薄反例。外24440346486ns含编译、内14366567894；summaryda54233d…，art15629223971/11748715 ZIP3446af51…；frontier a6b0a9f71c2a83d0042465d62c9f9647032254f59d04a469bd5bce5d2314f6d6。constructive加真active驻点及正法片排除，仅续该前沿，不再合粗父或全根。旧source_material_diameter_compatible=false仅引用旧phase。
+连续dual初46923343340外10099574666ns/内846682608，1mvisits2048panels，409842frontier，仅未决。0e1bf/2bfe新46925676727从其真实前沿+BVH细panels40960，5mvisits/depth23/coalesce24，**2161392未决**，不是薄反例。外24440346486ns含编译、内14366567894；summaryda54233d…，art15629223971/11748715 ZIP3446af51…；frontier a6b0a9f71c2a83d0042465d62c9f9647032254f59d04a469bd5bce5d2314f6d6。f67bc64/cd7f0c6正法片严格排除及两真边驻点已根审全证明，本批仅续该前沿8m访问/depth16、不合粗父或全根。旧source_material_diameter_compatible=false仅引用旧phase。
 
-[第二可逆测地圈倍接](results/closing-a-killing-torus-at-a-second-reversible-geodesic.md)已根审全证：实际半域共g=a(v)^2ds²+dv²，末a'=0/曲线properQ反向/κ≠0，经Gauss给二jet，skew闭C2,1。9a97bfa新实际半域拟合源/4595005射线QP待根审首跑；不是旧失败Fourierg。新的载体D/reach必须独立实证，旧皮面不转借。
+[第二可逆测地圈倍接](results/closing-a-killing-torus-at-a-second-reversible-geodesic.md)已根审全证：实际半域共g=a(v)^2ds²+dv²，末a'=0/曲线properQ反向/κ≠0，经Gauss给二jet，skew闭C2,1。f36433e新实际半域位置源/f2ee910射线QP已根审，本批首跑，含真实y两步独立Gram；不是旧失败Fourierg。新的载体D/reach必须独立实证，旧皮面不转借。
 
 纯全Killing滑动δE=0；达到strict材/厚后引用既有R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md四唯一正则性标记：同一平台screw全时局部搬运，得到新固定g且非零轴进给排紧集端像全等。禁止重复该桥或把纯shift称形变。旧52/72/350膜和四旧平滑g全部失败沿归档，不重搜。
 
@@ -40,16 +40,16 @@ support46921962104真D下2.19485582648、上2413285256921/1099511627776；allpai
 07580/46923343894原knots恢复4时两帽6导数全0；96网s=.00015 Gram2.285e−7但材.0003002，s=.5 Gram.1448，s=1 Gram1.28527/κ72.4058/法弦.01559/材.324935。独立XYZ末[.87418,.75512,1.25423]确认真有限失败。不能再归咎投影或重整拟合。外109807028377ns内108193049965，art15628807481；dense1ba12f14…17段、controls25829fe7…可恢复。
 
 严格Prüfer原峰.405298814029528有真首根/全k4非共振/reach≥.235/全2jet。6af29575新4未知CAPD源根完整审，官方pin37057e5899bccaa6cd5701057b7e6ea5e232ef8b及MPFR/CMake已核，本批首次实跑112bit：p(d),R2,R4,R32同时真盒，然后整盒4/6/8。不冒已成功。
-702d62/46921962054细I5≈4.02063725e11，两旧valley同正不重。89c09e1新3支全尺度第五源根审本批首跑：复用d.44真I5，首次另两支，再新cone/curvature/link方向。完整mean/4→5理论沿既有proof。
-37d3新真annulus形BVP+正则非线性Hopf球盘待其实际新g返回，禁止重07580；有限常模monodromy proof cd69957及真局域材料横截e14447待根审。
+702d62/46921962054细I5≈4.02063725e11，两旧valley同正不重。89c09e1首46928487406在ZIP转录SHA校验停、无科学费；官方d44d206已核，只修配置接首跑：复用d.44真I5，首次另两支，再新cone/curvature/link方向。完整mean/4→5理论沿既有proof。
+37d3新真annulus形BVP+正则非线性Hopf球盘待其实际新g返回，禁止重07580；有限常模monodromy proof cd69957及真局域材料横截e14447已根审全文刊。
 
 ## R935：稳定坐标有实际残差平台，转完整两极Hopf
 
 冻结secant46900414182/art15612304264仍par[-.0019236607349620027,.00011719974992014564,.3265591607643393]、q=.07254110883415084、λ5=1.2004817518338899e−8；真实fineO5+.0238不能盲调。
 7fb/05fa/46918773442原W2/W3 NPZ art15625503522必须复用。c56a0ac/46925676922已实恢复而非接口失败：static a=3602879701896397/9007199254740992，Dupper2.0647341961053898，γ=[0,0,6553599.999999999]两网固定，细longitude min.698571。真first curl3.82e−11，但.025 endpoint3Gram[3.4876e−5,2.4374e−5,3.1484e−5]/材比.005724；.05 [.000330216,.000351904,.000405539]/材.011185。scalar.1424/central.02767平台，禁止同源再拟合。外66922474806ns内66167551366，summary5805ce91…；art15630604940/24711 ZIP25400260…。4组实际coeff保小态。
 
-两极等温/六极Hopf完整proof8ce3与双极SO3规范32b根全文通过已刊：full curvature f<1/4 ⇒||dQ−QΩ||≤15f、真实Hodge三Gram≤2a+a²,a=15π(M/m)f；需含Codazzi，全空间/全时f不可用节点替。d0af9aee新源本批首跑真同g、两时间谐波、两网、全部曲率、9系数/97点全时网包络，真实两半球位置无限奇偶假设、独立O3/法弦/体矩，所有fields留artifact。空间全域另证。平台则换共同η，不随t换g。
-解析有限时间多项式II/严格星形单谐波刚性已刊；实际a现已读可查真星形。一般多频、smooth开零集未排；原八jet和单态高精度不代全族。
+两极等温/六极Hopf完整proof8ce3与双极SO3规范32b根全文通过已刊：full curvature f<1/4 ⇒||dQ−QΩ||≤15f、真实Hodge三Gram≤2a+a²,a=15π(M/m)f；需含Codazzi，全空间/全时f不可用节点替。d0af9aee/46928488379已真返回：细.05全Ω .0344968/Gram .00079123/材比.0073848；.10全Ω .163225/Gram .00317772/材.0145272，粗细平台，禁止原样重拟合或缩load冒收敛。切Codazzi .02095/.04191不可漏；均仅有限空间网，全时9系数/97点包络。外18566561144ns内17129802438；summaryf8cdb0ca…，art15633940311/23258192 ZIPb043800f…；4套真实fields/coeff保留，细.05 affc4731…/.1 2feaf056…。从其新完整连接或共同η接，不随t换g。详[新实际](notes/2026-12-02-actual-full-hopf-and-next-physical-inputs.md)。
+解析有限时间多项式II/严格星形单谐波刚性已刊；实际原a/矩形/两c已核，严格support因子>.20真星形。一般多频、smooth开零集未排；原八jet和单态高精度不代全族。
 
 ## 旧open不关闭
 

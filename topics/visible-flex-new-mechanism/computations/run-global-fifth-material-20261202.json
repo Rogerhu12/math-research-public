@@ -27,7 +27,7 @@
       "job": 143551354196,
       "artifact": 15615924100,
       "bytes": 140724,
-      "sha256": "4894ddb9ec096e7166b7ed1f7d44e206e485949d4b21427fed0a59d36d083149",
+      "sha256": "4894ddb9ec096e7166b7ed1f7d44d206e485949d4b21427fed0a59d36d083149",
       "summary_sha256": "f20a8571d5fb75471fa9ac2d119ba283a2f1c629bca95a58623d5f508e0b92a0"
     },
     "fifth": {
@@ -48,5 +48,11 @@
     "result/summary.json"
   ],
   "kind": "global_fifth",
-  "scope": "Reuse existing d=.44 fifth and both old nearby valley probes without rerunning them; first measure the two other saved cubic branches, then new cone/recovery curves and connecting materials, restoring each material's true first/cubic equations. A new finite Hopf boundary fit may only consume these actual returns."
+  "scope": "Reuse existing d=.44 fifth and both old nearby valley probes without rerunning them; first measure the two other saved cubic branches, then new cone/recovery curves and connecting materials, restoring each material's true first/cubic equations. A new finite Hopf boundary fit may only consume these actual returns.",
+  "restore_failure": {
+    "run": 46928487406,
+    "job": 143630102005,
+    "scientific_entry_called": false,
+    "reason": "The transcribed archive digest had d44e206 instead of the exact official d44d206. The actual archived file and all scientific inputs are unchanged; correction is to the verified configuration only."
+  }
 }
