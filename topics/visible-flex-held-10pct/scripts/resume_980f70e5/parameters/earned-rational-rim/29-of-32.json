@@ -1,0 +1,31 @@
+{
+  "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+  "geometry": "eee903afe8b5bba8e796401478e48860fce0aa5e04d7f6f73163ef8a50f093d7",
+  "metric": "7c8da86c4853f184670e6748a64ca4b12d345a015c6dea4f5cf4ae02ede846c6",
+  "shoulder_raw": "1f7014e0be39d80d700c520e6f96d2dd1903aa9691ea97a19849a54107c1dcae",
+  "shoulder_physical": "5ddbc422f7615e8032e372520001b278f46accbae9d21ff0badfab84d2b5f6da",
+  "shoulder_summary": "fbe3d8e9b754224f65d6c00e8dbb0b40cca0e30466c54c61aad5f50951cf427e",
+  "paired_receipt": "e933e9c82179bba646239c5a8df5814c0fd761e2f68e2ba44d246521ad71611c",
+  "side": "actual",
+  "source": "b7991c4cc4ac960773b4e17c05c4d367b7f82847bf2fdb65dd9741ba5f80650e",
+  "dependency_sources": {
+    "rim_darboux_split": "47de046fb7f320d1e8664d7743f39823e2f9f8ddbb46661625f904b1309a04a5",
+    "verify_35d_rim": "eb4600da7daa2b6e56d7901fa177afdaf491adac871006dd885978a9df536e83"
+  },
+  "ratio": {
+    "lower": "254873183758511922960084874059973450479765091262332914514762610541629999939079717/1718517531169983391600880290154617633288366534526324173615225069603805129975095730634752",
+    "upper": "254873183758511922960084874059973450479765091262332914514762610541629999939079717/1718517531169983391600880290154617633288366534526324173615225069603805129975095730634752",
+    "outward": [
+      1.4830991196522258e-07,
+      1.483099119652226e-07
+    ],
+    "witness_cos2theta": "-1",
+    "subdivisions": 22,
+    "covered_intervals": 23,
+    "rational_leaf_digest": "8f74f95770a389b5146477965f65d23bdb698cf12d3bd10bceaf0a2b47070eec"
+  },
+  "frozen_parent_budget": "3373203633901661/37778931862957161709568",
+  "strict_below_budget": false,
+  "strict_above_budget": true,
+  "scope": "Exact full nonlinear polynomial ratio on the actual stored finite cap/shoulder physical traces. Fixed-g refinement and common Cartesian closure remain separate."
+}

@@ -1,0 +1,262 @@
+{
+  "original_run": 46886233454,
+  "original_artifact": 15607371966,
+  "original_zip": "b56c920093a6d6e11a731eac1099dbdd59cb7082d94a6405452a942899b75196",
+  "original_history": "52b86ff42151872b752a48201d175911fa24777d909d958bd3e9c5f934cb3bcd",
+  "target": "35d1147190d3887f914d01c8073b62fec1969feff6888705b2f93585becaf0a4",
+  "shoulder_run": "46891761200",
+  "signed_sources": "cce5740027ea41bf4c3452dabc9303d81d236c9a98a8bfeeb73e75fe2657d0d3",
+  "parent": {
+    "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+    "physical": "ea52de6eccd403cd3c628399cff34d4dce188af76f7593df0f67c8f8ec6f6380",
+    "G": 0.29918456943984495,
+    "full_circle": {
+      "slope": {
+        "power": 1,
+        "lower": "65836725463227397603465433/158456325028528675187087900672",
+        "upper": "658433091357737203432257795433/1584563250285286751870879006720000",
+        "subdivisions": 1,
+        "enclosure": [
+          0.0004154881507656704,
+          0.000415529699580747
+        ]
+      },
+      "mixed": {
+        "power": 2,
+        "lower": "77553460489220513335657310140139295284597368460399278015353846408042491747573547459879/130370302485407109521180524058200202307293977194619920040712988758680403184853549195737432064",
+        "upper": "775612158352694353869908758711533092141258281972453179431553817926832959967483048146249879/1303703024854071095211805240582002023072939771946199200407129887586804031848535491957374320640000",
+        "subdivisions": 5,
+        "enclosure": [
+          0.0007712785510303429,
+          0.0007713171139938445
+        ]
+      },
+      "second": {
+        "power": 1,
+        "lower": "490865366214160805549977/618970019642690137449562112",
+        "upper": "4909144527507822216305319977/6189700196426901374495621120000",
+        "subdivisions": 3,
+        "enclosure": [
+          0.0007930357701290933,
+          0.0007931150737061063
+        ]
+      }
+    },
+    "actual_independent": [
+      4.878656481611075e-08,
+      4.879106770321068e-08
+    ],
+    "verified_ratio_receipt": "a329b2783e97fe406f9f8c437dd7f1413240e428ef1f8f9447730ff471470d49"
+  },
+  "earned": [
+    {
+      "fraction": 0.5,
+      "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+      "local_spectrum": "cb2cedf9f94fd99c8f61fb1177cc3a5a6d3989e2dee5632493b7ed8d0544e932",
+      "spectrum1024": {
+        "offband_rms": 0.002903787474794977,
+        "top8_radial": 0.19611545800584654,
+        "weighted_physical_peak": 0.015276155837818576,
+        "low_weighted_rms": 0.001025163694431061,
+        "raw_unprojected_determinant_peak": 0.1618025414190341
+      },
+      "ratios": {
+        "offband_rms": 0.9650552623515724,
+        "top8_radial": 0.9072632403837735,
+        "weighted_physical_peak": 0.9616426644723167,
+        "low_weighted_rms": 0.9290253683766859,
+        "raw_unprojected_determinant_peak": 0.8593016624931393
+      },
+      "case": "half",
+      "source": {
+        "case": "half",
+        "artifact": "15608933725",
+        "job": "143497454295",
+        "zip": "98d18dfbe847742fb9d8372697dc792620396eafd389874d09f42761c29af8e7",
+        "checkpoint": "be2b7852aa4199ba99a59400c2a4906233c779e2b5fbe4a28dd43dc6ded9ea4b",
+        "inner": "224bc19b04d2f83635ddef56fff921c5e6d66907d4def714a58e3f3d5550ecbb",
+        "rim": "4ef5685df9470fb0c6177239402b7a3b5ad7244e4a29b8f9b34f5af7ca6f6709",
+        "measured": "3e75fa72f7fcef2728fab8a7ccc1baa9f22c8bbf115ee2d5c5a515677d3fbe03",
+        "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+        "physical": "a3a241590e2d80035d880155b52064319ca727b2c4c7d34351cd0f02ff0beaf0",
+        "members": 28
+      },
+      "measured_sha": "3e75fa72f7fcef2728fab8a7ccc1baa9f22c8bbf115ee2d5c5a515677d3fbe03",
+      "actual_spectrum_sha": "1810b9b0012f07b24d33615840f02f30a86c652409222f8986520ea79a1be847",
+      "rim_sha": "4ef5685df9470fb0c6177239402b7a3b5ad7244e4a29b8f9b34f5af7ca6f6709",
+      "metric": "42f6cd6db8f829fe780e5d5335627f271231d330ceb01ad855aea43dad635dad",
+      "G": 0.29913842124777934,
+      "original_rows": 1.5183525448286677e-12,
+      "parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "returned_U_shift": 1.4745269959477246e-11,
+      "raw": "0efcac7ebf3982844bb80635d9663bcafd506a5c7a99b47a40bc58bc4d55c530",
+      "physical": "a3a241590e2d80035d880155b52064319ca727b2c4c7d34351cd0f02ff0beaf0",
+      "whole_circle": {
+        "slope": [
+          0.00037215984282672497,
+          0.00037219705881100766
+        ],
+        "mixed": [
+          0.0006903366182108502,
+          0.0006903711341788832
+        ],
+        "second": [
+          0.000711094674470672,
+          0.0007111657839381192
+        ]
+      },
+      "actual_independent": [
+        7.485687868728301e-08,
+        7.485687868728302e-08
+      ],
+      "independent_witness": "-1",
+      "ratio_receipt": "f074896acc12c2060a3fa8f60b423424471d24881c7c96e35bdc7fc74b5a8c04"
+    },
+    {
+      "fraction": 0.75,
+      "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+      "local_spectrum": "f92a4e96fa65d65d922d0c76da89261c24d41caad0ab66092064327319945ea2",
+      "spectrum1024": {
+        "offband_rms": 0.0029710894150827036,
+        "top8_radial": 0.20830404165335456,
+        "weighted_physical_peak": 0.01566523987944056,
+        "low_weighted_rms": 0.00107331929067418,
+        "raw_unprojected_determinant_peak": 0.1775960877250673
+      },
+      "ratios": {
+        "offband_rms": 0.9874226333127436,
+        "top8_radial": 0.9636496874704541,
+        "weighted_physical_peak": 0.9861357253222676,
+        "low_weighted_rms": 0.9726650044486509,
+        "raw_unprojected_determinant_peak": 0.9431780990337102
+      },
+      "case": "three-quarters",
+      "source": {
+        "case": "three-quarters",
+        "artifact": "15609506219",
+        "job": "143497453733",
+        "zip": "97f0eb5e3f283a8ecd291c312dbdc816e30d075f1ba4a2dec4360fba9c8b1abd",
+        "checkpoint": "1c76dba61f6fb1409f9afbc8929a64bf65151342704d25e261b20bd7ccc2752a",
+        "inner": "f8044cfad422cbc1af7bede84d11a6e5b662f6423a6a1d16c145c0a5f0a3c4de",
+        "rim": "b6f9566bba9761631aed6fcc45d6500daa7d32e3f64aabf72c954b403008202e",
+        "measured": "708f00bf66273b3e0e0379444dd46d7699f9ba342ebda81465f67e322f0b2403",
+        "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+        "physical": "4c280eb564262bddb41df29671896f18adc7a906171fbdb206a34e7b3411d238",
+        "members": 28
+      },
+      "measured_sha": "708f00bf66273b3e0e0379444dd46d7699f9ba342ebda81465f67e322f0b2403",
+      "actual_spectrum_sha": "ab1d3334aac00d5f747abe4677218f2759adc6f93c90329e683c02e96008280b",
+      "rim_sha": "b6f9566bba9761631aed6fcc45d6500daa7d32e3f64aabf72c954b403008202e",
+      "metric": "3619b0d36be77026785b502c07025c154ef9022a96566613bb6c4ce322e31d9a",
+      "G": 0.2991153401905932,
+      "original_rows": 4.704527898975546e-11,
+      "parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "returned_U_shift": 4.782767164393212e-12,
+      "raw": "dd1d3a6b9472f782e0edc32b7032bfd04c600f1c2d739ad7171b51fe94715548",
+      "physical": "4c280eb564262bddb41df29671896f18adc7a906171fbdb206a34e7b3411d238",
+      "whole_circle": {
+        "slope": [
+          0.00035091011885586613,
+          0.0003509452098677518
+        ],
+        "mixed": [
+          0.000650776161732781,
+          0.0006508086997274381
+        ],
+        "second": [
+          0.0006703296347062454,
+          0.0006703966676697161
+        ]
+      },
+      "actual_independent": [
+        1.0858568011881827e-07,
+        1.0858568011881828e-07
+      ],
+      "independent_witness": "-1",
+      "ratio_receipt": "f7bcaa481d36ac628360fa70ab1c223144a82b6600ce79631850bd7b3551328d"
+    },
+    {
+      "fraction": 0.875,
+      "field": "2d2094e662bd0a9ada43674b28defee6b1f02f2250f4d3a91f22d708974708e4",
+      "local_spectrum": "6912b436f0219e47e10e808dd67ee21ecc52b7c1a435081919912741c2a10472",
+      "spectrum1024": {
+        "offband_rms": 0.0030501585532020314,
+        "top8_radial": 0.22594762789185746,
+        "weighted_physical_peak": 0.01612650374756051,
+        "low_weighted_rms": 0.0011401980995003628,
+        "raw_unprojected_determinant_peak": 0.20218749147472337
+      },
+      "ratios": {
+        "offband_rms": 1.013700757484709,
+        "top8_radial": 1.0452718981085236,
+        "weighted_physical_peak": 1.0151725471426856,
+        "low_weighted_rms": 1.0332720180835029,
+        "raw_unprojected_determinant_peak": 1.0737782363355932
+      }
+    },
+    {
+      "fraction": 0.90625,
+      "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+      "local_spectrum": "b7f66cce1dd344f8a0d610c048606e02312696c24d6d271190ff9c47d83aa260",
+      "spectrum1024": {
+        "offband_rms": 0.003082920922090399,
+        "top8_radial": 0.23506464523934106,
+        "weighted_physical_peak": 0.01631876125026077,
+        "low_weighted_rms": 0.0011737010506904831,
+        "raw_unprojected_determinant_peak": 0.2156879448149502
+      },
+      "ratios": {
+        "offband_rms": 1.0245891220007985,
+        "top8_radial": 1.087448760582396,
+        "weighted_physical_peak": 1.0272752658583304,
+        "low_weighted_rms": 1.063633112355751,
+        "raw_unprojected_determinant_peak": 1.1454765044710977
+      },
+      "case": "29-of-32",
+      "source": {
+        "case": "29-of-32",
+        "artifact": "15610515937",
+        "job": "143497454290",
+        "zip": "35dd33837c5f5d2db20d2a93239f8d7b1ab91b7ba81a0619afdf9a192223e20c",
+        "checkpoint": "d5d420d20b10b5092dcf709c1f09ea317ec5d3ba03f1f5bbd3e17eb44f5ade5a",
+        "inner": "93582a4d64ee66677ae15c5385573cbedb223b59f551d9a267ccaec37c795a98",
+        "rim": "e933e9c82179bba646239c5a8df5814c0fd761e2f68e2ba44d246521ad71611c",
+        "measured": "1d401a7a62829bac6c5e7113bd8a374e87f746cdd4bb211ef328f91d6f98cc13",
+        "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+        "physical": "5ddbc422f7615e8032e372520001b278f46accbae9d21ff0badfab84d2b5f6da",
+        "members": 28
+      },
+      "measured_sha": "1d401a7a62829bac6c5e7113bd8a374e87f746cdd4bb211ef328f91d6f98cc13",
+      "actual_spectrum_sha": "7cbca5a05a21f7ec07cfead4490f326daf2ffe215f2058c7dc9cfec904939e38",
+      "rim_sha": "e933e9c82179bba646239c5a8df5814c0fd761e2f68e2ba44d246521ad71611c",
+      "metric": "7c8da86c4853f184670e6748a64ca4b12d345a015c6dea4f5cf4ae02ede846c6",
+      "G": 0.29910091201542666,
+      "original_rows": 1.0647902477988923e-09,
+      "parent_cut": "243fb857f1691c21e4b012947d9b8be79e89bdec512e05abd0a8098e3bf5582a",
+      "returned_U_shift": 6.992990250659792e-12,
+      "raw": "1f7014e0be39d80d700c520e6f96d2dd1903aa9691ea97a19849a54107c1dcae",
+      "physical": "5ddbc422f7615e8032e372520001b278f46accbae9d21ff0badfab84d2b5f6da",
+      "whole_circle": {
+        "slope": [
+          0.0003377689731495536,
+          0.00033780275004686864
+        ],
+        "mixed": [
+          0.0006263643385468045,
+          0.0006263956559808156
+        ],
+        "second": [
+          0.0006449141849279145,
+          0.0006449786763464074
+        ]
+      },
+      "actual_independent": [
+        1.4830991196522258e-07,
+        1.483099119652226e-07
+      ],
+      "independent_witness": "-1",
+      "ratio_receipt": "ebce3c415273d3435bbe0f3168d90fcde9aac5f659ec7b18e75661fdfe489827"
+    }
+  ],
+  "scope": "Four spectra on 3905 radii and 1024 angles, with three signed nonlinear shoulders. Full-circle Bernstein certificates apply to their stored physical rim traces. The original annulus used its signed parent cut."
+}
