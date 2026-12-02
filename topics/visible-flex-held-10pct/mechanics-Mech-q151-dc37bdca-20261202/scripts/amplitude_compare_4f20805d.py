@@ -38,6 +38,13 @@ def main():
              'interior_min':(.02,1e-8),'interior_max':(.02,1e-8)}
     if kind=='cycle':
         metrics.update(C_mm=(.02,1e-7),torque_Nm=(.01,1e-8))
+    for table in maps:
+        for row in table.values():
+            row['exterior_abs']=max(abs(row['exterior_min']),abs(row['exterior_max']))
+            row['interior_abs']=max(abs(row['interior_min']),abs(row['interior_max']))
+            row['face_min']=min(row['exterior_min'],row['interior_min'])
+            row['face_max']=max(row['exterior_max'],row['interior_max'])
+    metrics.update({m:(.02,1e-8) for m in ('exterior_abs','interior_abs','face_min','face_max')})
     results={}
     for metric,(tol,zero) in metrics.items():
         worst=None;max_abs=0.;failures=0;zeros=0;undefined=0
@@ -61,7 +68,8 @@ def main():
         results[metric]=dict(tolerance=tol,both_zero_absolute_band=zero,zero_count=zeros,
                              undefined_relative_count=undefined,failed_count=failures,
                              max_absolute=max_abs,worst=worst,passed=failures==0)
-    main_fields=['total_J','membrane_J','bending_J','mid_abs','surface_abs']
+    main_fields=['total_J','membrane_J','bending_J','mid_abs','surface_abs',
+                 'exterior_abs','interior_abs','face_min','face_max']
     if kind=='cycle':
         main_fields+=['C_mm','torque_Nm']
     stationary={name:sum(not table[k]['stationary'] for k in common) for name,table in zip(('coarse','fine'),maps)}
