@@ -195,7 +195,7 @@ function bandSolve(cells,K,bcs,rhss){
     return rhs
 }
 // Only the N rows listed in the theorem are imposed; both M traces and the final N mean are evaluated.
-function originalFull(eq,raw,meta,K,n,fixedC,prior=null){
+function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
     let end=1.5949426040405668,pr=makeProfile(meta),grid=[...new Set([...Array.from({
         length:n+1
     },(_,j)=>j*end/n),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
@@ -335,7 +335,8 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null){
     // Track the mixed BVP from its rotational solution. Each Newton update acts on the original rows.
     const history = [];
     const target = endpoints(co);
-    for (const alpha of (prior ? [1] : [.2,.4,.6,.8,1])) {
+    const startAlpha = prior ? (prior.alpha ?? 1) : .2;
+    for (const alpha of [.2,.4,.6,.8,1].filter(a => a>=startAlpha)) {
         for (let it = 0; it < 16; it++) {
             const before = read(y,target,alpha,true);
             const residual = peak(before.F);
@@ -348,6 +349,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null){
                 try {
                     if (norm(read(trial,target,alpha,false).F) < norm(before.F)) {
                         y=trial;
+                        if (onStep) onStep({K,grid,y,c:co.slice(0,K),z:co.slice(K),alpha,iteration:it+1});
                         accepted=true;
                         break;
                     }
@@ -606,7 +608,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -624,31 +626,63 @@ function run(args) {
         fixed.frozen_peak!==params.physical.frozen_peak || JSON.stringify(fixed.turn_caps)!==JSON.stringify(params.physical.turn_caps)) {
         throw Error('Physical meridian does not match this control packet.');
     }
-    const name = opt.case || 'all-sixteen';
-    const spec = params.cases[name];
+    if (opt.joint && opt.case) throw Error('Select one physical control definition.');
+    const joint = opt.joint ? JSON.parse(fs.readFileSync(opt.joint,'utf8')) : null;
+    if (joint && Object.keys(params.inputs).some(k=>joint.inputs[k]!==params.inputs[k])) throw Error('Joint controls refer to different original fields.');
+    const name = joint ? joint.canonical_sha256 : (opt.case || 'all-sixteen');
+    const spec = joint || params.cases[name];
     if (!spec) throw Error('Unknown control case '+name);
     const order = Number(opt.order || params.order), radial = Number(opt.radial || params.radial);
     const rays = Number(opt.rays || 1024), sub = Number(opt.sub || 3);
     if (![order,radial,rays,sub].every(v => Number.isInteger(v) && v>0) || (rays & (rays-1)) || rays<4*order+2) {
         throw Error('Invalid radial, Fourier or FFT order.');
     }
-    for (const [mode,word] of Object.entries(spec.raw_z_word_hex)) {
-        const index = raw.even.indexOf(Number(mode));
-        if (index<0) throw Error('Absent raw even Fourier mode.');
-        raw.z_even_cos_hex[index] = word;
+    const overrides = joint ? joint.words : {z_even_cos_hex:spec.raw_z_word_hex};
+    for (const [component,words] of Object.entries(overrides)) {
+        if (!['x_odd_cos_hex','y_odd_sin_hex','z_even_cos_hex'].includes(component)) throw Error('Invalid raw component.');
+        const modes = component==='z_even_cos_hex' ? raw.even : raw.odd;
+        for (const [mode,word] of Object.entries(words)) {
+            const index = modes.indexOf(Number(mode));
+            if (index<0 || typeof word!=='string' || !Number.isFinite(hex(word))) throw Error('Invalid raw Fourier word.');
+            raw[component][index] = word;
+        }
     }
+    const digest = data => crypto.createHash('sha256').update(data).digest('hex');
+    const signature = [raw.R_hex,raw.W_hex,raw.z_mean_hex,raw.odd,raw.even,raw.x_odd_cos_hex,raw.y_odd_sin_hex,raw.z_even_cos_hex];
+    const rawSHA = digest(JSON.stringify(signature)+'\n');
+    const expectedSHA = joint ? joint.canonical_sha256 : {
+        baseline:'5e8605ca98c8913e03f97d4210c4e2b8194c2069b257dedd4ac0f5bb10c21ca1',
+        'high-eight':'7759871c2a9a05e8a5667a5e2e9f2f8311887e8eaad5bf9941d2e35998ccaea2',
+        'all-sixteen':'b3e481961179db4f98d6bf51bc426f7dd31a1e9ae2eca37caeaab29afbcc44bc'
+    }[name];
+    if (rawSHA !== expectedSHA) throw Error('The reconstructed material space curve has different words.');
+    const supportSHA = digest(JSON.stringify(Object.entries(spec.support_delta_hex).sort((a,b)=>Number(a[0])-Number(b[0])))+'\n');
+    const binding = {inputs:params.inputs,raw:rawSHA,support:supportSHA,cut:params.cut_hex,chart:params.chart_falloff_hex};
+    const write = (to,data) => {
+        fs.writeFileSync(to+'.partial',JSON.stringify(data)+'\n');
+        fs.renameSync(to+'.partial',to);
+    };
     const changes = Array(order).fill(0);
     for (const [mode,word] of Object.entries(spec.support_delta_hex)) {
         const index = support.core_frequencies.indexOf(Number(mode));
         if (index<0 || index>=order) throw Error('The chosen order cannot represent this equatorial support.');
         changes[index] = hex(word);
     }
-    const field = originalFull(support, raw, fixed, order, radial, changes);
+    let prior = null;
+    if (opt.seed) {
+        const seed = JSON.parse(fs.readFileSync(opt.seed,'utf8'));
+        if (JSON.stringify(seed.binding)!==JSON.stringify(binding)) throw Error('Checkpoint original field or shape mismatch.');
+        prior = seed.field;
+        if (![.2,.4,.6,.8,1].includes(prior.alpha ?? 1) || prior.z.some(z=>z!==0)) throw Error('Invalid continuation checkpoint.');
+    }
+    const checkpoint = opt.checkpoint ? field=>write(opt.checkpoint,{binding,field}) : null;
+    const field = originalFull(support, raw, fixed, order, radial, changes, prior, checkpoint);
+    if (checkpoint) checkpoint({...field,alpha:1});
     const frame = audit(field,support,raw,fixed,rays,sub);
-    const out = {input_sha256: params.inputs, case:name, order, radial, actual_nodes: field.grid.length,
+    const out = {binding, input_sha256: params.inputs, case:name, order, radial, actual_nodes: field.grid.length,
         retained_angle_count:12*order+32, frame_rays:rays, minimum_RK4_substeps:sub, history:field.history,
         endpoint:field.final, endpoint_l2:Math.hypot(...field.final.left,...field.final.right,field.final.mean), frame};
-    if (opt.field) fs.writeFileSync(opt.field,JSON.stringify(field)+'\n');
+    if (opt.field) write(opt.field,{binding,field});
     if (opt.out) fs.writeFileSync(opt.out,JSON.stringify(out,null,2)+'\n');
     else process.stdout.write(JSON.stringify(out,null,2)+'\n');
 }
