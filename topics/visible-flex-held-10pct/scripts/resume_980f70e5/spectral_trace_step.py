@@ -189,15 +189,26 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
     C.add(-I, 0., u=-1.)
     traces = []
     cosine = np.cos(np.linspace(0, np.pi/2, 1025)[:,None] * (2*k))
-    for j in (0,1):
-        sl = slice(j*m, (j+1)*m)
-        for label, base, derivative in (
-            ('coefficients', b[sl], J[sl]),
-            ('circle', b[2*m+j] + cosine@b[sl], J[2*m+j] + cosine@J[sl])):
-            norm = np.max(abs(base))
-            traces.append((('slope','second')[j]+'_'+label,base,derivative*scale,norm))
-            C.add(derivative*scale, -base, t=-norm)
-            C.add(-derivative*scale, base, t=-norm)
+    rim=None
+    if options.darboux_rim:
+        from rim_trace_objective import RimObjective
+        rim=RimObjective(packet,vary_metric)
+        for label,base,derivative in rim.groups:
+            norm=np.max(abs(base))
+            traces.append((label,base,derivative*scale,norm))
+            C.add(derivative*scale,-base,t=-norm)
+            C.add(-derivative*scale,base,t=-norm)
+        rim.add_budget(C,scale)
+    else:
+        for j in (0,1):
+            sl = slice(j*m, (j+1)*m)
+            for label, base, derivative in (
+                ('coefficients', b[sl], J[sl]),
+                ('circle', b[2*m+j] + cosine@b[sl], J[2*m+j] + cosine@J[sl])):
+                norm = np.max(abs(base))
+                traces.append((('slope','second')[j]+'_'+label,base,derivative*scale,norm))
+                C.add(derivative*scale, -base, t=-norm)
+                C.add(-derivative*scale, base, t=-norm)
     # Keep the material-axis displacement witness to first order.
     dG = np.r_[np.zeros(q-m),packet['support_gap_height_jacobian']]*scale
     C.add(-dG, 0.)
@@ -256,6 +267,43 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
     best, _ = solve(q, 1.)
     selected_t = max(options.goal_floor, 1.+options.advance*(best.x[q]-1.))
     chosen, metrics = solve(q+1, selected_t)
+    rim_path=[]
+    if rim is not None and options.rim_acceptance=='affine' and rim.probe(scale*chosen.x[:q])['affine_trace_independent']>rim.budget:
+        center=np.zeros(q)
+        current_ratio=1.
+        for iteration in range(32):
+            local=Constraints(q)
+            rim.linearized_budget_at(local,scale,center)
+            radius=.15
+            local.add(np.eye(q),center+radius)
+            local.add(-np.eye(q),radius-center)
+            fixed_ids={id(arr) for arr in local.rows}
+            C.rows.extend(local.rows); C.rhs.extend(local.rhs)
+            try:
+                trial,_=solve(q,1.)
+            finally:
+                persistent=[(r,b) for r,b in zip(C.rows,C.rhs) if id(r) not in fixed_ids]
+                C.rows=[entry[0] for entry in persistent]
+                C.rhs=[entry[1] for entry in persistent]
+            accepted=False
+            for cut in range(16):
+                fraction=2.**(-cut)
+                point=center+fraction*(trial.x[:q]-center)
+                guard=rim.probe(point*scale)
+                value=max(float(np.max(abs(base+D@point))/den) for _,base,D,den in traces)
+                if value<current_ratio-1e-8 and guard['affine_trace_independent']<=rim.budget:
+                    center,current_ratio=point,value
+                    rim_path.append(dict(iteration=iteration,alpha=fraction,ratio=value,
+                                         independent=guard['affine_trace_independent']))
+                    accepted=True
+                    break
+            if not accepted or current_ratio<.8:
+                break
+        if np.any(center):
+            chosen.x[:q]=center
+            chosen.x[q]=current_ratio
+            chosen.x[-1]=np.max(abs(center))
+            metrics,_=separate(chosen.x)
     alpha = chosen.x[:q]
     step = scale*alpha
     def direct(test):
@@ -273,19 +321,30 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
                 rms=max(rms,float(np.max(original['root_mean_square_high'])))
                 radial=max(radial,float(np.max(original['high8_radial_hessian'])))
         scores={name:float(np.max(abs(B+test*G@alpha))/den) for name,B,G,den in traces}
+        if rim is not None:
+            scores.update(rim.probe(test*step))
         return dict(fraction=test, direct_affine_state_offband_rms_ratio=rms/rms0,
                     direct_affine_state_radial_ratio=radial/radial0, **scores)
     probes=[direct(2.**(-j)) for j in range(6)]
-    keep=next((r for r in probes if max(r[k] for k,_,_,_ in traces)<1-1e-5 and max(r[k] for k in ('direct_affine_state_offband_rms_ratio','direct_affine_state_radial_ratio'))<= (options.spectral_cap if options.spectral_cap is not None else 1-1e-5)+1e-10),None)
+    def accepts(probe):
+        seam=max(probe[name] for name,_,_,_ in traces)
+        spectral=max(probe[k] for k in ('direct_affine_state_offband_rms_ratio','direct_affine_state_radial_ratio'))
+        cap=options.spectral_cap if options.spectral_cap is not None else 1-1e-5
+        independent_ok=(rim is None or options.rim_acceptance=='corrected'
+                        or probe['affine_trace_independent']<=rim.budget*(1+5e-8))
+        return seam<1-1e-5 and spectral<=cap+1e-10 and independent_ok
+    keep=next((probe for probe in probes if accepts(probe)),None)
     report=dict(field=FIELD,metric=METRIC,origin_true_cut=CUT,columns=PACK,tangents=TANGENTS,shape=ALL,
-                fixed_window_coefficients=not vary_metric,spectral_cap=options.spectral_cap,
+                fixed_window_coefficients=not vary_metric,spectral_cap=options.spectral_cap,darboux_rim=options.darboux_rim,
+                rim_acceptance=options.rim_acceptance if rim is not None else None,
+                corrected_rim_independent_budget_verified=False,
                 minimum_sampled_S_guard=float(s_floor),height_basis=32,radial_samples=len(off),angles=ANGLE_COUNT,
                 offband_physical_frequencies=[2*(m+1),4*m],signed_top8_radial_frequencies=[2*(m-7),2*m],
                 initial=dict(offband_rms_max=rms0,top8_radial_max=radial0,sampled_min_S=float(base[:,0].min()),
                              sampled_max_K=float(base[:,1].max()),G=receipt['actual_G']),
                 tangent_symmetric_original_replay_max=check,optimum_ratio=float(best.x[q]),trust=options.trust,
                 selected_trust_radius=float(chosen.x[-1]),selected_predicted_ratio=float(chosen.x[q]),
-                selected_full_physical_step_linear=metrics,original_spectrum_on_affine_state=probes,
+                selected_full_physical_step_linear=metrics,rim_constrained_iterations=rim_path,original_spectrum_on_affine_state=probes,
                 accepted_predictor_fraction=keep['fraction'] if keep else None,cutting_plane_iterations=history,
                 scope='Local physical tangent design. Spectra from the displaced tangent field use original equations; the shoulder jets are linear predictions. A changed physical input needs nonlinear annulus, physical shoulder and native deep return.')
     return report, step*(keep['fraction'] if keep else 0.)
@@ -301,6 +360,9 @@ def main():
     parser.add_argument('--advance',type=float,default=.5,help='Fraction of the predicted optimal reduction used for the minimum-trust secondary LP.')
     parser.add_argument('--goal-floor',type=float,default=.9,help='Smallest secondary minimax ratio. Smaller values allow larger physical steps.')
     parser.add_argument('--s-floor',type=float,help='Optional numerical characteristic guard; default is 85 percent of the minimum in the source node/midpoint samples.')
+    parser.add_argument('--darboux-rim', action='store_true',help='Minimize the full rim slope and its mixed derivative while guarding the independent R14 residual.')
+    parser.add_argument('--rim-acceptance',choices=('corrected','affine'),default='corrected',
+                        help='Corrected defers the independent rim error test to actual nonlinear roots. Affine additionally limits the pre-corrector predictor.')
     args=parser.parse_args()
     if not 0<args.advance<=1 or not 0<=args.goal_floor<1:
         parser.error('--advance must be in (0,1] and --goal-floor in [0,1)')

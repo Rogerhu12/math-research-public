@@ -44,3 +44,10 @@ python "$S/resume_980f70e5/spectral_trace_step.py" \
 ## 当前范围
 
 本次首次在这个977真实基点上同时获得接缝下降、遗漏谱下降、顶模二阶下降，而且物理外高度确有改变。有限采样尚不是连续全域证书；两侧仍有约 $8\times10^{-4}$ 的坡缝。正在继续更强的复合方向及新内端原核，随后在选定g上付完整闭合和真正各向精化。本结果不抵销任何旧失败、固定平带缺陷或角收敛缺口。
+
+
+## 更强的真实联合目标与Darboux选向
+
+在同一R177原点取 `--metric-windows --trust 1 --advance .85 --goal-floor .5`，目标[参数](../scripts/resume_980f70e5/parameters/spectral-strong.json) SHA `8322a3a148c324dd7cf975f701eff923ef824296774cf79f849a184a56cb5e42`。原方程全目标1真实返回，场 `bf01969f3d48f38790c932d3fe017a8a210a77e30c3b8f300d9af1d1ab7646af`、固定新g `25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931`，原行最大残差7.6922636366e−10。真实同高肩 `13e942a2b2d52f8419f5af3d46c26f2c39a2b2fe2afe676dd3af9ccedce95b0e`、物理五次 `6fa26b375aa109b23647ddc56baaddf6b8b76900abc0d54cf8e4974cabca2a52`，完整坡缝 .000760017803097、二阶缝 .00130855715007，G=.299184565903。1024角/五分点的未投影最大值 .011727316192、超谱RMS .00232392041218、顶8径Hessian .110797262307；528角形样本K≤3.271193、S≥.0983789。小回执见[参数目录](../scripts/resume_980f70e5/parameters/spectral-strong-return.json)。新U偏离原真端1.028014e−10，新的全1152原段/FJ正在独立支付，当前不据仿射端闭合宣称真内核。
+
+[四真实接口的精确拆分](2026-12-02-980f70e5-rim-darboux-split.md)将二阶缝分为坡缝/角导传播和独立Darboux余量。新增 `--darboux-rim` 选择完整坡迹与角导，明确保留后者的非线性验收；`--rim-acceptance corrected` 给出的仿射二次余量只是预估，必须等原环和原肩后重核。当前新目标[参数](../scripts/resume_980f70e5/parameters/slope-mixed-corrected.json) SHA `b154f60370f144d41fd2613b000b42c691a11ecf77730e704b41066237ce3aee`，实际原回代已启动；预测 .08755509/.20 不能登记为真实缝。它的完整仿射I约1.0991e−4，已保留，未伪报原1.76682e−8预算通过。
