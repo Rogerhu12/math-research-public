@@ -195,7 +195,7 @@ function bandSolve(cells,K,bcs,rhss){
     return rhs
 }
 // Only the N rows listed in the theorem are imposed; both M traces and the final N mean are evaluated.
-function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
+function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null){
     let end=1.5949426040405668,pr=makeProfile(meta),grid=[...new Set([...Array.from({
         length:n+1
     },(_,j)=>j*end/n),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
@@ -221,6 +221,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
     }
     function fun(y,profile,jac){
         let [r,rp,rpp,t]=profile,[eta,ep]=warp(t),lam=rp/r,rs=r*rp, f=new Float64Array(d),A=jac?new Float64Array(d*d):null,neg=1e9;
+        const dans=new Float64Array(d),dnas=new Float64Array(d);
         for(let a=0;a<ng;a++){
             let sa=S[a],ca=C[a],m=0,n=y[K],mt=0,nt=0;
             for(let j=0;j<K;j++){
@@ -233,7 +234,6 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
             if(n>=-1e-5)throw Error('N branch');
             neg=Math.min(neg,-n);
             let inv=1/(1+eta*warp1[a]),vel=ep*warp0[a],L=(m*m-r*rpp)/n,Lt=(2*m*mt-L*nt)/n,fm=(Lt+vel*mt)*inv-lam*m,fn=(mt+vel*nt)*inv+rs*L+lam*n;
-            let dans=new Float64Array(d),dnas=new Float64Array(d);
             if(jac)for(let j=0;j<d;j++){
                 let dm=j<K?sa[j]:0,dn=j<K?0:ca[j-K],dmt=j<K?(2*j+2)*ca[j+1]:0,dnt=j>K?-2*(j-K)*sa[j-K-1]:0,dl=(2*m*dm-L*dn)/n,dt=(2*dm*mt+2*m*dmt-dl*nt-L*dnt-Lt*dn)/n;
                 dans[j]=(dt+vel*dmt)*inv-lam*dm;
@@ -331,6 +331,10 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null){
         return {
             F,H,cells,neg
         }
+    }
+    if(derivative) {
+        if(!prior || K!==prior.K || grid.length!==prior.grid.length || grid.some((x,i)=>x!==prior.grid[i])) throw Error('The exact derivative requires the original field grid.');
+        return derivative({K,grid,y:prior.y,co,eq,raw,radius:pp.at(-1)[0],read,endpoints,ports,bandSolve,hex});
     }
     // Track the mixed BVP from its rotational solution. Each Newton update acts on the original rows.
     const history = [];
@@ -609,7 +613,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -675,6 +679,20 @@ function run(args) {
         if (JSON.stringify(seed.binding)!==JSON.stringify(binding)) throw Error('Checkpoint original field or shape mismatch.');
         prior = seed.field;
         if (![.2,.4,.6,.8,1].includes(prior.alpha ?? 1) || prior.z.some(z=>z!==0)) throw Error('Invalid continuation checkpoint.');
+    }
+    if(opt['warm-field']) {
+        if(opt.seed || opt.jacobian) throw Error('A cross-shape warm start is only valid for a new nonlinear solve.');
+        const warm=JSON.parse(fs.readFileSync(opt['warm-field'],'utf8')),a=warm.binding;
+        if(!a || JSON.stringify(a.inputs)!==JSON.stringify(binding.inputs) || a.cut!==binding.cut || a.chart!==binding.chart ||
+           !warm.field.final || warm.field.final.f>2e-10 || warm.field.z.some(v=>v!==0)) throw Error('Warm field requires accepted original rows on the same metric and chart.');
+        prior={...warm.field,alpha:1};
+    }
+    if(opt.jacobian) {
+        if(!opt.seed || !prior.final) throw Error('A Jacobian requires a completed checkpoint for this exact material curve.');
+        const response=require('./raw_joint_schur.cjs').endpointResponse;
+        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)));
+        write(opt.jacobian,{binding,...actual});
+        return;
     }
     const checkpoint = opt.checkpoint ? field=>write(opt.checkpoint,{binding,field}) : null;
     const field = originalFull(support, raw, fixed, order, radial, changes, prior, checkpoint);
