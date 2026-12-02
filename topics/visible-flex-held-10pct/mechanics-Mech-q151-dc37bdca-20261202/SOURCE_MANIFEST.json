@@ -1086,10 +1086,13 @@
       "strict_yaw_audit_script": "scripts/contact_yaw_pose_audit_4f20805d.py",
       "strict_yaw_relax_script": "scripts/contact_yaw_relax_4f20805d.py",
       "strict_yaw_endpoint_script": "scripts/contact_yaw_endpoints_4f20805d.py",
-      "strict_yaw_endpoint_commit": "cd25c64d32b08b0d6991c411add31af7cb870a86",
-      "contact_readback_pose_scope": "Legacy contact_geometry assumes laboratory rotation Rz(theta) with zero translation; tilted/translated strict-yaw fields require actual Q and shift for contact footprints, normals and lab forces."
+      "strict_yaw_endpoint_commit": "8f4592893773e39b28d3f80870760ca6a3826200",
+      "contact_readback_pose_scope": "Legacy contact_geometry assumes laboratory rotation Rz(theta) with zero translation; tilted/translated strict-yaw fields require actual Q and shift for contact footprints, normals and lab forces.",
+      "strict_yaw_checkpoint_stability_script": "scripts/contact_yaw_checkpoint_stability_4f20805d.py",
+      "strict_yaw_checkpoint_stability_commit": "208bfa4d49cf05cd4d1e99489d8abddb0d95ba6c",
+      "force_convention": "Keep opening-direction force, actual laboratory resultant vector and its norm, and integral of scalar normal pressure separate; equal opposing normal directions are not assumed."
     },
-    "working_report_commit": "8f3c63e34e02806e5da19fc9cb645831f2a3b1ba",
+    "working_report_commit": "4cbe9524f9b313f6e652115595c2cbda84a25e07",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
     "provisional_plots": [
       "figures/q151_contact_loads_L1_4f20805d.png",
@@ -1117,20 +1120,23 @@
       "note": "notes/MATERIAL_SLIDING_RELEASE_4f20805d.md",
       "archive_recovery": "scripts/contact_material_archive_4f20805d.py",
       "summary": "scripts/contact_material_phase_summary_4f20805d.py",
-      "complete_original_readback_archival_status": "Local recovery was interrupted again; signed-archive reproduction is prepared. Do not infer missing full JSON hashes from observed values."
+      "complete_original_readback_archival_status": "Local recovery was interrupted again; signed-archive reproduction is prepared. Do not infer missing full JSON hashes from observed values.",
+      "summary_geometry_gate_commit": "d7da6fde83c37266dae2519cb85c05ce55edbf65",
+      "summary_geometry_gate_scope": "After run 8 returns, re-run only the current small summary against the produced records to apply the direct original geometry-hash gate; do not repeat physical integrations."
     },
     "additional_requests": [
       {
         "parameters": "parameters/extension_jobs_4f20805d_sixth_rules.json",
         "source_commit": "962901340a7da212ebacab5407f33eb48e245873",
         "run_id": 46952928086,
-        "scope": "Actual read-only partial-clone/pull recovery; no completed pull receipt yet."
+        "scope": "Actual read-only partial-clone/pull recovery; no completed pull receipt yet.",
+        "run_status": "Plan queued when checked 2026-12-02T21:25Z; no completed numerical or pull output yet."
       },
       {
         "parameters": "parameters/extension_jobs_4f20805d_seventh.json",
         "source_commit": "ec322244797d24ce08ba07fecd62ff6b347c6af8",
         "scope": "Actual saved L2 strain refinement and yaw-only virtual-pose checks.",
-        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet.",
+        "run_status": "Plan queued when checked 2026-12-02T21:25Z; no completed numerical or pull output yet.",
         "run_id": 46953509948
       },
       {
@@ -1143,7 +1149,7 @@
         "source_commit": "9128d0484613d67251596bd28d8040bcc888f9ef",
         "run_id": 46957360340,
         "scope": "Strict-yaw software/pilot checks; four-thickness natural rigid escape geometry; selected original-field integration corrections; signed material-release recovery; provisional plots.",
-        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet."
+        "run_status": "Plan queued when checked 2026-12-02T21:25Z; no completed numerical or pull output yet."
       },
       {
         "parameters": "parameters/extension_jobs_4f20805d_ninth.json",
@@ -1151,22 +1157,73 @@
         "run_id": 46960928130,
         "scope": "Fixed-field 2-by-2 meridional/angular integration diagnosis and five-thickness constitutive reweighting; no equilibrium solve.",
         "parameter_archive_commit": "92c8288b871929289dfa548880109ce42dca375c",
-        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet."
+        "run_status": "Plan queued when checked 2026-12-02T21:25Z; no completed numerical or pull output yet."
       }
     ],
     "rule_api_check_during_executor_outage": {
-      "utc": "2026-12-02T20:25:00Z",
+      "utc": "2026-12-02T21:24:00Z",
       "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "public_topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
       "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
       "rules_changed": false,
       "actual_git_pull": false,
-      "executor_retry": "No usable execution environment at 20:25 UTC."
+      "executor_retry": "No usable execution environment at 21:33 UTC; actual two-repository pull recovery remains queued."
     },
     "phase_origin_control_note": {
       "path": "notes/AMPLITUDE_ZERO_PHASE_4f20805d.md",
       "commit": "90cc8ee7321795911427d1caa864655385a4e4c1",
       "scope": "Exact control/KKT/torque definitions with explicitly provisional native K17 numerical examples."
+    },
+    "observed_L2_end_control": "results/contact_L2_end_control_4f20805d.json",
+    "observed_L2_release_poses": "results/contact_L2_release_poses_4f20805d.json",
+    "observed_L2_tables_reproducer": {
+      "script": "scripts/contact_observed_tables_4f20805d.py",
+      "commit": "1b2cc15add4bff1ac24ee5cb9229a42d4f3672a6",
+      "status": "Published small tables use actual returned records and V8 comparisons. The new Python reproducer has not yet executed."
+    },
+    "observed_L2_free": {
+      "run_id": 46926975423,
+      "job_id": 143624525560,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "artifact_id": 15651655783,
+      "advertised_archive_sha256": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+      "receipt_sha256": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b",
+      "cycle_sha256": "720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5",
+      "states_sha256": "cf09195b5e913709dfee8d38c71d8b397844e8e4f5acbaa6034a6a64af11ab3d",
+      "loaded_states": 145,
+      "release_states": 8,
+      "accepted": false,
+      "scope": "Mean position and tilt of upper patch held; not the strict yaw-only loading problem. Original-space stationarity is not adjacent-level acceptance.",
+      "release_scope": "Some zero-energy natural-shape endpoints also translate away from both waist pads; static optimizer positions are not dynamic escape distances."
+    },
+    "observed_K21_fold": {
+      "summary": "results/free_shell_fold_K21_native_4f20805d.json",
+      "run_id": 46931697963,
+      "job_id": 143649483022,
+      "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "artifact_id": 15653395019,
+      "advertised_archive_sha256": "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+      "receipt_sha256": "828165ec1a87c07e7a5fdce17203723fd6c254d7bcabedae3eb0c1c56ca58558",
+      "fold_sha256": "668f51f88ff7c061280ef79e34daba53fbbdaecf8ff79a36f58cbe9ac78afa32",
+      "candidate_h_mm": 0.021023570334142545,
+      "accepted": false,
+      "scope": "Native fold bracket passed. Spatial and independent-quadrature acceptance remain unresolved.",
+      "prepared_readback_parameters": "parameters/free_shell_fold_K21_readback_4f20805d.json",
+      "readback_activated": false
+    },
+    "prepared_recovery_tools": {
+      "fold_resume": {
+        "script": "scripts/amplitude_fold_resume_4f20805d.py",
+        "commit": "54a317d9cef2bc794f034d27827a7c08e881df85",
+        "scope": "Resume only incomplete original fa0a95e4 fold checkpoints after archive/member/state/source identity checks; no completed fold is recomputed."
+      },
+      "source_section": {
+        "script": "scripts/amplitude_source_section_4f20805d.py",
+        "commit": "d32affc5921834ff6803f93d77b9369996c952db",
+        "parameters": "parameters/free_shell_H060_source_section_4f20805d.json",
+        "activated": false,
+        "scope": "Selected actual saved fields, same trial map and controls, original positive material quadrature; proposed corrector has not yet executed."
+      }
     }
   }
 }
