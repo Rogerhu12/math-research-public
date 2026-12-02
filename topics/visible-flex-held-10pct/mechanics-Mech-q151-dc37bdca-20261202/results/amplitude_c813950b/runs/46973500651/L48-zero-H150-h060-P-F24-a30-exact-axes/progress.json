@@ -5,12 +5,11 @@
   "level": "P-F24-L48x64-S16",
   "mode": "transfer",
   "label": "L48-zero-H150-h060-P-F24-a30-exact-axes",
-  "at_utc": "2026-12-02T23:04:57.309251+00:00",
-  "elapsed_s": 2005.2862459550001,
-  "process_returncode": null,
-  "output_lines": 263,
+  "at_utc": "2026-12-02T23:07:27.936420+00:00",
+  "elapsed_s": 2155.913384146,
+  "process_returncode": 0,
+  "output_lines": 264,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3000, \"total\": 5250, \"states\": 1, \"elapsed_s\": 150.85169863700867}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 5250, \"states\": 1, \"elapsed_s\": 154.8930115699768}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3400, \"total\": 5250, \"states\": 1, \"elapsed_s\": 158.94631242752075}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3600, \"total\": 5250, \"states\": 1, \"elapsed_s\": 163.02016353607178}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 498, \"states\": 1, \"elapsed_s\": 196.42900228500366}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 200, \"total\": 498, \"states\": 1, \"elapsed_s\": 198.89347958564758}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 400, \"total\": 498, \"states\": 1, \"elapsed_s\": 201.54667592048645}",
-    "{\"stage\": \"completed_G4_and_same_state_G6\", \"elapsed_s\": 1926.988709342, \"peak_RSS_bytes\": 3445440512}"
+    "{\"stage\": \"completed_G4_and_same_state_G6\", \"elapsed_s\": 1926.988709342, \"peak_RSS_bytes\": 3445440512}",
+    "{\"stage\": \"completed_G4_G6_and_angular_peak_check\", \"elapsed_s\": 2151.5389326789996, \"peak_RSS_bytes\": 3445440512}"
   ],
   "status": "progress only; not acceptance"
 }

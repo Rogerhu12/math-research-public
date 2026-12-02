@@ -79,8 +79,8 @@
   },
   "scope": "single conditioned zero-harmonic field, continued from the archived from-A shape",
   "domain_note": "positive cap radius starts at 1e-9 model units; no exact azimuth symmetry imposed",
-  "stage": "completed_G4_and_same_state_G6",
-  "elapsed_s": 1926.988709342,
+  "stage": "completed_G4_G6_and_angular_peak_check",
+  "elapsed_s": 2151.5389326789996,
   "peak_RSS_bytes": 3445440512,
   "offload": {
     "csr_sha256": "08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e",
@@ -494,5 +494,38 @@
     "transverse_force_absolute_change_N": 1.4744160963701926e-14,
     "compact_reference_dual_pass": true,
     "scope": "positive G6 on unchanged G4 coefficients, measured in existing reference metrics; independent G6 Hessian and G6 equilibrium not computed"
+  },
+  "angular_peak_check": {
+    "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+    "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+    "native_peak_grid_identity": "5383a0fc946ae9b75e311b3988b2718218708d23d79e111f92ee7bcbd73375a9",
+    "changes": {
+      "mid_peak_pct": {
+        "coarse": 0.0849285234143405,
+        "fine": 0.0849285234143405,
+        "absolute": 0.0,
+        "relative": 0.0
+      },
+      "inner_peak_pct": {
+        "coarse": 0.48638764997702266,
+        "fine": 0.48638764997702266,
+        "absolute": 0.0,
+        "relative": 0.0
+      },
+      "outer_peak_pct": {
+        "coarse": 0.4924994869728478,
+        "fine": 0.4924994869728478,
+        "absolute": 0.0,
+        "relative": 0.0
+      },
+      "face_peak_pct": {
+        "coarse": 0.4924994869728478,
+        "fine": 0.4924994869728478,
+        "absolute": 0.0,
+        "relative": 0.0
+      }
+    },
+    "observations_within_2pct": true,
+    "scope": "same positive G4 integration and radial peak nodes; union of the original 512 and additional odd azimuths"
   }
 }

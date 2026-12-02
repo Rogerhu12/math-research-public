@@ -1,0 +1,11 @@
+{
+  "method": "G6 on original 20-parameter cap intervals after exact original G4 replay",
+  "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "archived_G4_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "archived_G4_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "cap_edges_sha256": "754b1f96bf0e76340caca0206d771fc61dfbf480bbd08c43cb0fa0bdd48289d5",
+  "cap_subintervals": 83,
+  "derived_G6_integration_sha256": "30a7e235ce38f199c8142ccf8e1b7ed14712554d7434a3a3a8696524dbbc112b",
+  "derived_G6_peak_sha256": "81e103951a723010784bb66de0819784e2a768d4c447965109ebf8b7ff2ca958",
+  "scope": "derived higher-order rule on verified physical intervals"
+}
