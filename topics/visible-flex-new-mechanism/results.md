@@ -58,3 +58,10 @@
 - **2026-12-02 / R935（实际浮点返回，兼容仍未证）**：[三条四谱状态及其互易误差](notes/2026-12-02-r935-three-actual-four-mode-returns-and-their-unresolved-quartic-error.md)。真实 sigma=21/25；谱根精确到离散容差，四次互易仍欠。新谱半线方法从三条真实后态继续。
 
 - **2026-12-02 / R938（已证明）**：[全时等面积与真实顶点内径](results/R938-exact-area-and-apex-inradius-throughout-the-released-cap-family.md)。证明真实内径等于短轴截线加环长，严格导数不等式给出唯一正光滑 L(s),t(s)；原两幅/reach保留，完整 g 仍未匹配。
+
+
+- **2026-12-02 / R935（已证明）**：[严格厚解析球的完整八阶固定g jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a-complete-isometric-jet-through-degree-eight.md)。真实52非零配对、两参数度论同时消O5/O7，完整八阶场/解析化/严格初厚/短时独像全部证明；仍只有O(t9)，全区间与宏幅未解。
+
+- **2026-12-02 / R938（已证明）**：[任意斜周期的精确全频Codazzi提升](results/R938-an-exact-arbitrary-skew-parity-lifting-for-the-helical-Codazzi-seam.md)。识别旧有限势锁扭结构，构造保双端全jet的无限频提升；Gauss及真实整缝仍须求解。
+
+- **2026-12-02 / 三路实际返回（未完成）**：[完整K、有限负K帽和真实带minimax](notes/2026-12-02-actual-full-cayley-signed-cap-and-band-minimax.md)。同载整球度量明显改善，负K全帽仍约1.18；rank6材料证书打开新D窗。完整费用/范围与必要后态已存，不以小幅/采样/开带冒完成。
