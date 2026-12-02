@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**8f19-shoulders-exclusion：** 8f19自身两整活动肩全147456闭盒在r=.370通过；12960实际五时六槽分量核对零容差包含。外壁独立有向|κ|×自身初弦>10.011500855严格排其整场reach/D≥.1，已停止其整管搜索，肩证保留。 [详证](notes/2026-12-02-2f975-closure-five-time-moving-shoulders.md)
+
 **sector-partial-exterior：** e6e2真实世界角与时间相位的独立区间读取已核六槽；第一层外域仅支付7.8471875/8，剩余489/3200进入真正联合细分。部分支付范围与未决森林严格分开，后继低内存断点继续，不称完整管。 [详证](notes/2026-12-02-2f975-closure-three-sector-exterior-cover.md)
 
 **sector-static-shoulders：** e6e2自身世界三扇映射后的静内壁、四标记与两准确肩在r=.36976的各法管不等式全付；显式算自身DΦ/D²Φ及实际二阶喷流，未借旧静域曲率。活动曲壁全管另付。 [详证](notes/2026-12-02-2f975-closure-three-sector-static-and-shoulders.md)
