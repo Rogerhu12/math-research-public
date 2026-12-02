@@ -64,12 +64,15 @@ def kkt_cases():
         close(obs["control_C_mm"],amp)
         close(obs["radial_compliance_mm_per_N"],4.)
         close(obs["radial_force_tolerance_N"],1e-5)
+        close(obs["gauge_only_dual_residual"],np.sqrt((2*radial)**2+(2*.27)**2+tail**2))
+        assert not obs["gauge_only_stationary_at_tolerance"]
         close(obs["orientation_dual_residual"],dual)
         close(obs["orientation_kkt_dual_residual"],projected_cone_dual)
         assert obs["orientation_kkt_pass"] == (label=="positive_boundary")
         assert obs["complementarity_pass"] == (label!="negative_boundary")
         result[label] = {"dual":obs["orientation_dual_residual"],
                          "cone_dual":obs["orientation_kkt_dual_residual"],
+                         "gauge_only_dual":obs["gauge_only_dual_residual"],
                          "kkt_pass":obs["orientation_kkt_pass"]}
     return result
 
