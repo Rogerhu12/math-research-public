@@ -94,6 +94,17 @@ def main():
         row = dict(chart=0 if upper else 5, paid_W=str(paid), paid_K=str(elliptic),
                    E_lower=Emin, G_lower=Gmin, W_lower=Wmin, K_outer_lower=Kmin,
                    visited=visited, deepest=deepest)
+        seam = [(hi, hi)]
+        ph = C.parts(root, seam, upper, False, False)
+        raw = T.jets(ref.params(seam, ph, upper, False), table)
+        V, U, A, M, H = J.jets(ph, raw, cn, sn)
+        E, G = R.even_mean(S.norm2(V)), R.even_mean(S.norm2(U))
+        Ev, Gv = 2*R.even_mean(S.dot(V,A)), 2*R.even_mean(S.dot(U,M))
+        Gvv = 2*R.even_mean(S.norm2(M)-S.dot(A,H))
+        K = (Ev*Gv/E+Gv.square()/G-2*Gvv)/(4*E*G)
+        fs = -Gv/(2*(E*G).sqrt())  # outward p=1-v
+        box = lambda value: [float(np.min(value.l)), float(np.max(value.h))]
+        row["equator"] = dict(f=box(G.sqrt()),fs_outward=box(fs),K=box(K))
         report.append(row)
         print(json.dumps(row), flush=True)
     result = dict(target=args.target, metric=ref.sha, reference_archive=sha(args.reference), source=sha(Path(__file__)),
