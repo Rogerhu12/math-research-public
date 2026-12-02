@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
+公开读头 **a5632ad25713a7e468e27670ed8d2e791af59671**（16:57 UTC真实pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库16:59 UTC狭窄部分重建并真实pull至 **cde1326b0fb9cc5d5401d035ef35904e707dd8e6**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟17:50 UTC。16:47故障时还通过连接器读公开9506271f47214918b2176812ceeea2038652a7aa/私8a47738b64351aa054a1c294efe4267a1f2349ae规则，SHA相同；不把API读取算作pull。
 
 根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB，一般MD<100KB；可重算证、数组、网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、完整来源与读头保于[前H](https://github.com/Rogerhu12/math-research-public/blob/d32a1e988ce35d10fcb922bae099dacd0f824fd0/topics/visible-flex-held-10pct/HANDOFF.md)及其历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：a1247d6d37ab75977c29b474f92d7d8568541fc3、1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad。
+本次续接重推规则读头（双README空差）：a1247d6d37ab75977c29b474f92d7d8568541fc3、1bfbc49b3e3dbd8466a3ba2b8a2079b0bd17aaad、a5632ad25713a7e468e27670ed8d2e791af59671。
 
 ## 1. keep同g完整闭族：当前主要路线
 
@@ -20,7 +20,7 @@
 
 新全域全时marked metric≤**1.998203182086621e−7**，旧fe26真点≥**2.1155653845308574e−7**，严格实际下降≥1.1736220244423635e−8。新全肩support≥.4563141/radius≤1.4945609021/|κ|≤3.288020684；帽|κ|<3.2。D≤2.9891218041566283，reach/D≥.10057311823400959，δmat/D≥.10026721532477255，0<δE≤8.121086425781251e−76，四固定标记原峰曲率仍严格高于全无标记面。[五时刻同材料网及时间源](notes/2026-12-02-980f70e5-labelled-single-chart-meshes.md)已推，单个≤2364487字节；16/32/64真实中点误差近4倍下降，赤道另有严格全角全时C²时间界。工作流正启动分档恢复/存完整双场和网格。
 
-当前1e−5平极盘对原g仍有正误差；下一实际32径/更高角求解、缩盘和双方共享端口继续。固定原g与全部物理参数不变，不能将盒加细或缩正修补当收敛。新共同边曲线已真实归一周长：缩放约.9999999806142943，E μ²κ²−1全圈严格>.00199405565、负B分支不零；准确共边的Gram/一阶兼容已有公式。[R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)已证实际keep共边完整空间二jet的精确周期嵌入领，宽>2.88085656e−7；真全径延伸仍待。runs牵头真形状精化，geometry接共同端口。
+[R209](results/R209-original-metric-rotational-polar-core.md)已证用原g精确旋转内核替换同一1e−5平盘，固定13跨准确共二jet，局部metric≤4.822e−9、K≤1.680，原全局门保持；旧平盘正误差消失。下一实际径角空间和共享端口继续。固定原g与全部物理参数不变，不能将盒加细或缩正修补当收敛。新共同边曲线已真实归一周长：缩放约.9999999806142943，E μ²κ²−1全圈严格>.00199405565、负B分支不零；准确共边的Gram/一阶兼容已有公式。[R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)已证实际keep共边完整空间二jet的精确周期嵌入领，宽>2.88085656e−7；真全径延伸仍待。runs牵头真形状精化，geometry接共同端口。
 
 ## 2. 原固定g深层精化
 
@@ -39,11 +39,9 @@
 
 ## 4. R202自己的45与0f49
 
-[R202](results/R202-half-gram-joint-physical-return.md)真实云场5cd6c5d7…/g51c64e17…/rawc235afeb…/physicalea50b7de…，不借本地4ec150b7异末字。四全圈接缝、五真实谱相对half同降。root连续763圈D证字同，Dsh≤2.9797601427463976，G/Dsh>.100343623，G=.2989999284474确低于旧.299floor。自身完整1152/FJ/quad/cut/肩/45在46909966567/art15622029919全成功；所有SHA见R202和前H，347成员/84证已核。
+R202 canonical 5cd6c5d7…/g51c64e17…全四圈接缝/五谱相对half同降、真肩G/Dsh>.1003436；完整原1152/FJ/quad/cut/45在46909966567/art15622029919全返，347成员/84证已核。R203准确峰I=4.135069607932752e−8在θ=0及最高60/62/64坡模作用已证。全部输入/完整SHA及未选案例见两结果和前H，不重做。
 
-[R203](results/R203-gram-return-axis-and-three-leading-slope-modes.md)本次登记：准确I=4.135069607932752…e−8在θ=0，另一轴−2.80301508e−8；最高64模解释≥95.0936%，60/62/64恢复峰比在[1.0013371085,1.0014216083]。root全七反事实有理复算成功，不把反事实称新BVP。
-
-0f49后继自己的原1152/FJ/quad/98×45全返回 **46925750695**，finalart **15632086260**、ZIP **39d64cb028e841b83e8cd9420e7fdd959f81e18a75e97c2f395f8ed8422d6028**。field9682a92b…/gdc107b77…/raw8f13311f…/physicald4b67ce5…与已登记第三真实候选五SHA逐项相同，故该物理谱/两轴/有理I证可原样复用。G=.29900022115077896，I∈[1.8222135444932837,1.8222135444932840]e−8；两轴位置缝仍正~1.1e−6。新原shoot3.952376979e−10，cut0，新98×45包4b79a60b…/allnode9b466bcd…；后继必须用新自身列。
+0f49自己的1152/FJ/quad/98×45在46925750695全返，final15632086260 ZIP39d64cb028e841b83e8cd9420e7fdd959f81e18a75e97c2f395f8ed8422d6028。field9682a92b…/gdc107b77…/raw8f13311f…/physicald4b67ce5…与已登记第三实际候选五SHA同，物理I/五谱/两轴证可复用；G=.29900022115077896，I≈1.822213544493284e−8，两轴位置缝仍正~1.1e−6。原shoot3.95238e−10、cut0；新的98×45包4b79a60b…/allnode9b466bcd…供下一中心，不能借父列。实际小件/新45在/dev/shm/held10-cloud-0f49-46925750695。
 
 ## 恢复与协作
 

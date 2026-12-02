@@ -1,0 +1,30 @@
+{
+  "family": "R205 exact rotational replacement inside the previous first cap knot, with a vertical canonical Hermite correction on the next 13 original spans",
+  "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "parent_cap": "3fc5c41a5bb9053d5ccf4bb1ca44fcfd9b2568bbbc97904824042d966a7d614c",
+  "ordered_changes": {
+    "original_rotational_window": "2951479051793529/295147905179352825856",
+    "outer_knot": 13,
+    "outer_r": "3322715594460657/36893488147419103232",
+    "upper_cap_dz_dr": "-w(r)",
+    "outer_correction": "-L*w(r0)*H1 -L^2*w_prime(r0)*H2"
+  },
+  "original_inputs": {
+    "cap": "3fc5c41a5bb9053d5ccf4bb1ca44fcfd9b2568bbbc97904824042d966a7d614c",
+    "cap_metric": "2f05243393acd52e8c7603005ab3f0af9cf38aaab250be21a46ec84c5a7c0a1f",
+    "cap_geometry": "4ebcefffe5d53aab37703042868fe4f1b4dae6768d35b58e9cd7761691544207",
+    "deep": "e6f243400a8fbd3e432ee25dd1a01ad9dc0aa55d7ca9feb3d1c75e1c0aeaacdb",
+    "field": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+    "geometry": "80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30",
+    "marked": "8cb6b2105fb2b81411f6eec74b5f0550a0c0ef5652578ea3d6c4e168fbc1cfb1"
+  },
+  "source": {
+    "rotational_core.py": "765f2b88c710220829fb74728705241f5dfdfb8ff107b789f0a87b3e3be2420b",
+    "rotational_core_values.py": "784fdb1e9414477bd0bbb8759ed1d20740e9207cbb269a1195300f61b1f31f6b"
+  },
+  "expected_outputs": {
+    "core13.json": "7d1dd456a63bd918ed1763e7aed423d03490d95ca7607dedb6c6b3330d88e9cb",
+    "primitive13.json": "d676a1da8601fcdbac52888f7f59e3734b54163c286c62b60ba0dff1276f8d14"
+  }
+}

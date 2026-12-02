@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R209](results/R209-original-metric-rotational-polar-core.md)：已证明原g的精确旋转极核及同一固定13跨的共二jet修正，消掉原正半径平盘的1.65e−11误差；全帽/全时有限几何门保留，完整空间收敛仍待。
+
 - [R208](results/R208-an-exact-embedded-isometric-collar-on-the-keep-common-spatial-rim.md)：已证明同一keep原g上从真实完整空间共边定义的Gauss–Codazzi精确周期嵌入领，宽>2.88085656e−7、完整Euclidean二jet无缝；其余帽/肩全径继续。
 
 - [R207](results/R207-original-angular-galerkin-convergence-to-the-first-macro-window.md)：已证明同一真实M48外Cauchy数据在57/200≤r≤R整个正则环上原未除S的全部角Galerkin序列收敛，给统一正域/曲率及显式指数角尾；未替代内边界条件和全闭族。
