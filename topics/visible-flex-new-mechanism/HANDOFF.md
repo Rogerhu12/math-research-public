@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 17:37:05 UTC / a9134433284311b6d28922e4d3adcc43891016fd**。
 私库最近实际终端 pull 为 **2026-12-02 17:37:02 UTC / ed253ed96d2549fcd6cfac838fb098e0a873ef0b**；QUEUE本会话进行中。native46931747958于17:37:08真push b117d05867c078c0425bb8084622275f492dfbcb。
 
-根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读未变。每pull含NFF立查双README差异，变即从新规；至少每小时实际pull。无可挂终端，公开Actions真部分clone/pull --rebase/push，connector只小文本暂存；单pending publisher/NFF立拉重推到成功/no force。失败退避仍推导，不因工具或时长收尾。
+根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读未变。每pull含NFF立查双README差异，变即从新规；至少每小时实际pull。无可挂终端，公开Actions真部分clone/pull --rebase/push，connector只小文本暂存；同分支串行publisher/NFF立拉重推到成功/no force。失败退避仍推导，不因工具或时长收尾。
 
 根12/15完整证明直接results；未证缺口open。科学在公开Actions，外内重叠费不相加。git只源/config/run/hash/短note/必要小态，无可重算全输出；H<10KB/open<30KB/md<100KB/topic<200MB。前页逐字[16:54归档](notes/2026-12-02-state-before-certified-fourth-jet.md)，其16:27→16:12→15:46→15:15→14:48等链保所有旧输入、费用、失败结论，不删不复跑。
 
@@ -52,3 +52,5 @@ cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整�
 新规范锥口ff0c11b2源已根全文审，首次canonical-conical-ports配置只消费actual global46929729200/summary0c8d3140；两个新口+可缩第三口，11³系数/13holdouts/49切片并独立DOP，最多9个新第五态，退化分母单记。H4B与所需正挠率4腰宽同积分读，旧宏腰式仅条件。未重旧18条路径。
 
 [两份官档的第五/有限极缝对照](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)已根核sameg、samea及原始数：真关系2aΦ对应物理Robin，R5=−73595323473.21118在a=.0005预测Φ−Φ0=−.00229985385854，17阶实际−.00230032762551，差相对.000206。是浮点材料障碍证据，非严格排除。新full三形入口据此只核新算子/缺口，改变chart不会自动消第五。
+
+2026-12-02 18:28:08 UTC：旧46933736779科学0的重复publisher仍无runner，其会话级concurrency阻住另一暂存分支。将native同步的concurrency限定到实际staged branch；同branch继续串行，跨branch各自真pull --rebase及NFF立重试，避免旧冗余队列锁住每小时pull。此为同步恢复，不改科学/README校验/QUEUE校验/授权/无force；下一真实收据再更新pull记录，当前仍17:37。
