@@ -37,7 +37,7 @@ def main():
             helper=Path(__file__).with_name('amplitude_oneoff_continuation_checks_c813950b.py')
             raw=helper.read_bytes()
             blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+bytes([0])+raw).hexdigest()
-            if blob!='dc178216218a9f4c8aa6ef5a0315876a58362353':
+            if blob!='14a1e3effc5b1c628626f63bfc23e3048c4061fe':
                 raise ValueError('continuation check hook differs from the reviewed Git blob')
             from amplitude_oneoff_continuation_checks_c813950b import maybe_run as continuation_checks
             continuation_checks(a.out,a.states,label)
@@ -92,10 +92,10 @@ def main():
     if (a.stage in ('progress','finish') and a.mode=='cycle'
             and label==f'serial-{a.case}-{a.level}-{run}'):
         try:
-            helper=Path(__file__).with_name('amplitude_serial_small_c813950b.py')
-            if digest(helper)!='17e4a51e825e1978900ae8b50dbfd4c10d0ec00d48d4cfd42394ba73d3d13297':
+            helper=Path(__file__).with_name('amplitude_serial_small_epochs_c813950b.py')
+            if digest(helper)!='2d5e1ad16e7cd4cf2a86514bf06ea4d7ec2e3d9788f696e66883ddde59c61cda':
                 raise ValueError('serial scalar summary differs from reviewed source')
-            from amplitude_serial_small_c813950b import summarize as serial_summary
+            from amplitude_serial_small_epochs_c813950b import summarize as serial_summary
             count=serial_summary(a.out,a.case,a.level,run,label,a.mode)
             print(json.dumps(dict(event='serial_native_scalar_summary',
                                   accepted_steps=count)),flush=True)
