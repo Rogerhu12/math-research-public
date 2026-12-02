@@ -65,3 +65,5 @@
 - [R9022：八步ea21实际子场自己的完整全相位法管](results/R9022-eight-step-child-own-complete-normal-tube.md)（已证明）：从零独立八档逐字节重放；自身8192×768全管、reach>.12592746、D<1.256518、材料>.05499D、δE>0。独立Gram2827ppm；同g96径/12角7步八网2672ppm另如实存note，不借母管。
 
 - [R9023：五条真正变号纬圈的精确K/K_y修正与厚度保持](results/R9023-five-true-parabolic-circles-with-reach.md)（已证明）：原固定g五个严格唯一根、全角非特征和秩一曲率界；ea21闭C²实体保一jet精确匹配K及径导数，充分小截断仍reach>.1258275、D<1.257、材料>5%及δE>0。未指定有效截断宽或全域Gram下降。
+
+- [R9024：三阶d743真实闭壳的自身全管和材料位移](results/R9024-cubic-resonant-closed-field-own-normal-tube.md)（已证明）：两独立均值支付共振三谐端量，实际256片实体精确C²闭合，自己的2048×192全管给D<1.260941、reach>.12642689、材料>.05756D及δE>0。新完整g0固定后有限相位Gram峰.006699；没有完整等距或收敛结论。
