@@ -45,7 +45,7 @@
         "--kind",
         "amplitude",
         "--indices",
-        "25,50,62,74,100,112,124",
+        "50,100,112,124,200,212,224",
         "--to-grid",
         "96,128,17,5",
         "--family-step-deg",
@@ -81,6 +81,72 @@
         "--maxiter",
         "1000"
       ]
+    }
+  ],
+  "fixed_case_selections": [
+    {
+      "ordinal": 50,
+      "branch": "from-full",
+      "angle": 30,
+      "C_fraction": 1
+    },
+    {
+      "ordinal": 100,
+      "branch": "from-full",
+      "angle": 45,
+      "C_fraction": 1
+    },
+    {
+      "ordinal": 112,
+      "branch": "from-full",
+      "angle": 45,
+      "C_fraction": 0.4999999999999999
+    },
+    {
+      "ordinal": 124,
+      "branch": "from-full",
+      "angle": 45,
+      "C_fraction": -3.790161633276407e-18
+    },
+    {
+      "ordinal": 200,
+      "branch": "from-full",
+      "angle": 90,
+      "C_fraction": 1.0000000000000004
+    },
+    {
+      "ordinal": 212,
+      "branch": "from-full",
+      "angle": 90,
+      "C_fraction": 0.5000000000000004
+    },
+    {
+      "ordinal": 224,
+      "branch": "from-full",
+      "angle": 90,
+      "C_fraction": 0
+    }
+  ],
+  "phase_case_selections": [
+    {
+      "ordinal": 4,
+      "branch": "forward",
+      "angle": 20
+    },
+    {
+      "ordinal": 6,
+      "branch": "forward",
+      "angle": 30
+    },
+    {
+      "ordinal": 8,
+      "branch": "forward",
+      "angle": 40
+    },
+    {
+      "ordinal": 9,
+      "branch": "forward",
+      "angle": 45
     }
   ]
 }
