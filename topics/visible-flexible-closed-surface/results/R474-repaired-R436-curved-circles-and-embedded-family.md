@@ -1,6 +1,6 @@
 # R474. The two curved elliptic circles of R436 can be repaired while retaining the exact flat shoulders and a closed embedded family
 
-At the original fixed 53d metric, there is an explicit all-phase $C^2$ embedded torus family retaining both exact rotational flat shoulders of the second R436 field. Its two curved material latitudes at outward parameter $v=1/40$ have strictly definite oriented second form at every angle and phase. Its diameter is below 3.694493756, its all-Euclidean material displacement exceeds .050134076 times that diameter, and its endpoint images have positive separation modulo Euclidean motions. This is the new physical field 5bf100. Its own reach lower bound of $.1D$ and the one-part-per-million full Gram condition remain open.
+At the original fixed 53d metric, there is an explicit all-phase $C^2$ embedded torus family retaining both exact rotational flat shoulders of the second R436 field. Its two curved material latitudes at outward parameter $v=1/40$ have strictly definite oriented second form at every angle and phase. Its diameter is below 3.694493756, its all-Euclidean material displacement exceeds .050134076 times that diameter, and its endpoint images have positive separation modulo Euclidean motions. This is the new physical field 5bf100. Its own reach is now proved to be at least .36945, with reach over its own initial diameter greater than .10000016901412; the one-part-per-million full Gram condition remains open.
 
 ## The physical repair
 
@@ -35,4 +35,8 @@ The parent diameter bound plus twice the uniform displacement gives $D_Y<3.69449
 
 ## Reproduction and residual
 
-Use [the commands and hashes](../notes/2026-12-02-2f975-fixed-r436-curved-repair-reproduction.md). The new overlay has coefficients d00826c7 and archive cae68c85. Its six-grid peak relative Gram error is .002731333001, and sampled absolute curvature is below 2.639853. These observations concern the repair step and provide no full-domain 1 ppm or new normal-tube certificate.
+Use [the commands and hashes](../notes/2026-12-02-2f975-fixed-r436-curved-repair-reproduction.md). The new overlay has coefficients d00826c7 and archive cae68c85. Its six-grid peak relative Gram error is .002731333001, and sampled absolute curvature is below 2.639853. These observations concern the repair step and provide no full-domain 1 ppm certificate.
+
+## Subsequent complete normal-tube certificate
+
+The [directed localized certificate](../notes/2026-12-02-2f975-closure-r474-normal-tube.md) now pays every altered closed spline support for this same 5bf100 field. Outside the union of supports the complete physical two-jets are identical to R436; inside, both signs of the principal-curvature matrix, normal support, cylindrical radius, ordering and toroidal degree inequalities are recomputed. The final 12,288-angle tiled level leaves zero cells; the exact unchanged and newly paid masses sum to eight. It proves reach at least .36945 throughout time and the ratio stated above. This uses the repaired field itself, and does not transfer its tube to its later nonlinear descendants. The later R475 exclusion of an exact C² continuation with the unchanged rotational Cauchy data is compatible with this finite-error geometric certificate.

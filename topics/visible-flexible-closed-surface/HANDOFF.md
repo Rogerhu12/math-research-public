@@ -1,6 +1,6 @@
 # 交接：改变被排Cauchy数据，继续完整固定度量求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`ada0d3d0c5e097c39c492de3ca1687ff59f0858e`，2026-12-02T09:07:03.637075+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`64ed2187e8dd3e14c962e6358caddaf70cfa982c`，2026-12-02T09:33:36.726917+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。原接手与旧证在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮08:45前的精确旧字段/记录完整保存在[换卷前快照](notes/2026-12-02-2f975-handoff-before-second-mount-and-r475.md)。下列是当前断点，不重报旧结论。
 
@@ -18,7 +18,7 @@
 
 [R471](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)排e743两正K圈II反号的C²近邻。真实a925恢复圈后5018ppm，[五步](notes/2026-12-02-2f975-fixed-five-guarded-gram-steps.md)0a81到3953ppm，再[三步](notes/2026-12-02-2f975-fixed-three-signed-curvature-steps.md)37120到3549ppm；每次两整圈全角全时正定重新付，整Gram和自身管未付。
 
-[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)保R436准确旋转平肩，真实5bf100修两弯壁整圈负定，自己全时C²嵌入、D<3.694493756、材料比>.05013407636、δE>0已证；六网G2731ppm仍有限。其后同g六步/七步的尾记与自身.36945法管新证在本次换卷前完成，源码/稿正恢复并逐条提交；未核复的源和未推数值不冒已交付。
+[R474](results/R474-repaired-R436-curved-circles-and-embedded-family.md)保R436准确旋转平肩，真实5bf100修两弯壁整圈负定，自己全时C²嵌入、D<3.694493756、材料比>.05013407636、δE>0已证；六网G2731ppm仍有限。[同一5bf100自己的.36945全时法管](notes/2026-12-02-2f975-closure-r474-normal-tube.md)已逐支持和全角认证，0未决且质量精确8，reach/D>.10000016901412；不转给后继。其后同g六步/七步尾记已恢复待逐条提交。
 
 **[R475](results/R475-fixed-53d-rotational-cauchy-data-force-curvature-blowup.md)现在严格排固定准确旋转肩的精确C²延拓。** 实际53d两flat带cap→v1全K<0、G′>0，W首正末负，既有C² Cauchy唯一性迫旋转且在内部简单零曲率发散。这不是只排一个数值方向；必须改真实肩Cauchy数据或换完整g。旧有限误差/几何仍有效，无C⁰误差下界或全题不可能声称。
 
@@ -48,6 +48,6 @@ b708完整嵌入/端态非全等及两完整flat肩W>0新证已完成，未推�
 
 私库09:02:22实际pull `df50272571a7eb760a0f8e620f2735f72550e07a`，根blob ed9da425未变；QUEUE仍是本会话进行中并保fdae会话，不需重复写。新路径vf-private-root-treeless。08:37至08:57旧私库pull经历EOF/invalid index-pack及换卷失效，没有冒记成功；新partial已恢复真实同步。继续至少每小时双pull、每次核README差异、非FF立即rebase再推。
 
-07:42与08:57两次后端换卷均使原工作根及/tmp消失；09:00起在原路径重新partial/sparse检出，R435/R436原包重取于vf-recovery。已完成数学回执/哈希不重报为新发现；未推源码由各自代理按原文恢复，重要新场冷链只用于恢复实际数据。旧session全部失效，不能当运行。
+07:42与08:57两次后端换卷均使原工作根及/tmp消失；09:00起在原路径重新partial/sparse检出，R435/R436原包重取于vf-recovery。已完成数学回执/哈希不重报为新发现；未推源码由各自代理按原文恢复，重要新场冷链只用于恢复实际数据。旧session全部失效，不能当运行。昂贵冷生707d/a291/b708及真实e169/f545/a111已存独立恢复检查点（20261202包SHA480d4fbd），不进Git；仍逐场保留各自度量/有限误差状态。
 
 工作目录vf-work-fixed/vf-work-closure/vf-work-structure/vf-work-root。根独占H/open/log/results/git；三代理gpt-6.2-astra/ultra、各自前缀。只推源码/参数/小标量hash，不推可重算数组、整区间森林、网格到Git/Release/Actions；不新增Actions作业。题<200MB、每md<100KB、H<10KB，保render。单BLAS线程、低内存、接受场原子保存。
