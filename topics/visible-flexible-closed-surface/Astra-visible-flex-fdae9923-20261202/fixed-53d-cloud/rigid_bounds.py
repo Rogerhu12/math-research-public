@@ -123,10 +123,11 @@ def main():
     lo=interval_rms(X,Y,w);Qi,rotation=exact_orth(Q)
     out=[union_error(x,y,Qi,I(t)) for x,y in zip(a.first,a.last)]
     diameter=[diameter_low(z) for z in pair]
-    d=max(q[0] for q in diameter)
+    # Either temporal orientation may select F0. This lower bound applies to both.
+    d=min(q[0] for q in diameter)
     upper=max(q["full_chart_alignment_error_upper"] for q in out)
     result=dict(source=mb.digest(Path(__file__)),lower=lo,upper=upper,
-                upper_ratio=float((I(upper)/I(d)).h),diameter_witness=diameter,
+                endpoint_upper_ratio=float((I(upper)/I(d)).h),shared_endpoint_diameter_lower=d,diameter_witness=diameter,
                 support_indices=np.flatnonzero(w).tolist(),support_weights=w[w>0].tolist(),
                 rotation=rotation,translation=t.tolist(),end_chart_bounds=out,
                 sampled_F=float(F),sampled_worst=float(np.max(err)**.5))
