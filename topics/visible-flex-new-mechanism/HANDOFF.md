@@ -22,9 +22,9 @@
 实际62大载46883669744独占220154047311ns：.036三Gram1.82505e−9、第五投影−.52199215平台；.24 Gram.0155793/κ样半径.0364133，宏/厚失败。完整8载系数有官档，必要.036/.24已存。现在[全域Hodge定理](results/R935-a-global-Hodge-Gram-bound-on-the-unchanged-square-root-octic.md)与[单态证书推论](results/R935-a-certified-global-Gram-bound-for-the-received-degree62-state.md)给原g真正全S² Gram<5.344e−8。实际46890132191/job143491666851，43661420311ns，summary4008/69cbc08bde332c7278b1dbcf931f938c8076ba58cd1a1249944a388286906c39/art15609370538。532512真点+184次Bernstein+平方根/算术包络，真浸入。不是全时/宏幅/reach/精确等距证明。
 
 共同X三次时间六系数46887508702独占83347011723ns，40Gram.037406、材/Dupper.044669，真2509coeff已只读科学0导出。非轴46890131765/job143491666334接后态独占161932478346ns，40设计/50冻结终Gram.03294→.02947，材.11221057/Dupper=.03776191，κ半径样本.08739；18×6不真rank5，最小核切面面积5.398e−8，全球分母保守−4.713不推实际零。summary179405/00971c917b441d69dacbccb455fab56266fc79e0c5b0d47e4f19b7b6f1b6f209/art15606574520。
-新666ba185源直接读该真50态，释放首导pin，以完整O3配准位移下读/真实初D保守上界推进.08/.15/.22/.30；保全六时间系数、三时真法球及独立位置Gram，50/58同g加密。实际导数/adjoint自检。样本不冒全reach。
+直接macro46893258015独占260163836732ns，50→58真实材比升.11426475却终Gram6.508、κ样半径.05908，全六分子~.008–.015；summary244769/2b6b61b494ae33c958c596f5945d579ba59ce467671ad1acfd7c4e4322af4b20/art15610957224。接实际58诊断真正S=D²+N²（D负本身不判零），改归一curl/真实面积及轴点S界；原失败保留。并行6c3b19源固定原非轴50的R，锚定核+正积因子+三分量反射Cartesian X20/32，不限法向图，仍需全闭合。
 
-连续极场46881291903旧35880328546ns在mode4 BVP节点耗尽，真实首目标(.5)的par/q/x和3999B已保，不重原拟合。新9d0f1b已真跑46893257756，82879202630ns，384/576/768实际O5−664.519/−662.830/−662.690，BVP缺陷.002628/.0001173/.00003145；场恢复但非第五根，真par/q/x不重拟；原released同侧DCT异号不是连续根，不混谱/物理g。该路线仍须完整非线性闭合。
+连续极场46881291903旧35880328546ns在mode4 BVP节点耗尽，真实首目标(.5)的par/q/x和3999B已保，不重原拟合。新9d0f1b已真跑46893257756，82879202630ns，384/576/768实际O5−664.519/−662.830/−662.690，BVP缺陷.002628/.0001173/.00003145；场恢复但非第五根，真par/q/x不重拟；原released同侧DCT异号不是连续根，不混谱/物理g。该路线下一仅算新2detuning侧，读旧.5物理Gram/最差ODE缺陷科学0，不重已算场；仍须完整非线性闭合。
 
 ## R938：自由球极仍未闭合，真实更换方程和初g
 
@@ -48,8 +48,10 @@
 
 ## 执行及下一真任务
 
-[本批全部hash/费用/范围](notes/2026-12-02-global-certificate-free-polar-and-general-material-returns.md)，[必要实际后态](computations/global-cap-common-actual-states-20261202.json)。最新原生46893181186于13:36:04真实双README核未变，推1da6275ab1386d9085998773b3f816ea215fcafd；私13:36:03QUEUE进行中。本批继续原生同步/逐结论推送，一个pending publisher。前三YAML在job前解析失败科学0，folded修复后均真跑，不把空失败记科学。
+[本批全部hash/费用/范围](notes/2026-12-02-global-certificate-free-polar-and-general-material-returns.md)，[必要实际后态](computations/global-cap-common-actual-states-20261202.json)。最新原生46894506528于13:43:32真实双README核未变，推73b02ce2414b958c5251ac46edc66f1dbd7b1b8c；私13:43:30QUEUE进行中。本批继续原生同步/逐结论推送，一个pending publisher。前三YAML在job前解析失败科学0，folded修复后均真跑，不把空失败记科学。
 
 R520/H118/H116/H101/Cubic/R940等沿[open](open.md)及旧链继续，归档不关闭。全题未完成，子问题完接下一项，不以此页/阶段结果收尾。
 
 [本轮实际半径/双端/74帽](notes/2026-12-02-actual-radius-panel-and-exact-shape-returns.md)保全部hash/费用。新[Hodge C¹与全时宏厚检验](results/R935-spherical-Hodge-derivatives-and-a-whole-time-material-and-reach-test.md)已全核，给真实位置/法向/近远对/全时reach充分证书；单态旧值未满足它。
+
+闭皮46894584267在CGAL private别名编译错误，科学0；107451b改公开返回类型接口，数学源不变立即再跑。[固定标记双调和全g定理](results/marked-harmonic-full-metrics-and-their-material-derivative.md)已证；新平顶角速ae9fdf源接实际五根作200新延拓，DOP853真极/同根检查，不重3150。[本轮回执](notes/2026-12-02-actual-macro-drive-and-full-skin-build-recovery.md)。

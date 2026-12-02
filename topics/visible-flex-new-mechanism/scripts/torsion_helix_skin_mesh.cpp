@@ -15,6 +15,8 @@
 #include <map>
 #include <stdexcept>
 #include <string>
+#include <type_traits>
+#include <utility>
 #include <vector>
 
 using Kernel=CGAL::Exact_predicates_inexact_constructions_kernel;
@@ -23,15 +25,16 @@ using Skin=CGAL::Skin_surface_3<Traits>;
 using Poly=CGAL::Polyhedron_3<Kernel,CGAL::Skin_surface_polyhedral_items_3<Skin>>;
 using Key=std::array<double,3>;
 using Point=Skin::Bare_point;
+using MixedComplex=std::remove_reference_t<decltype(std::declval<Skin&>().triangulated_mixed_complex())>;
 
 Key coordinates(const Point& p) { return {p.x(),p.y(),p.z()}; }
 
 void write_point(Skin& skin,Point p,const std::map<Key,int>& input,std::ofstream& out,
-                 Skin::TMC_Cell_handle& start) {
+                 MixedComplex::Cell_handle& start) {
   auto& tmc=skin.triangulated_mixed_complex();
   auto ch=start;
   for (int j=0;j<12;++j) {
-    auto exact=Skin::TMC_Point(p.x(),p.y(),p.z());
+    auto exact=MixedComplex::Point(p.x(),p.y(),p.z());
     ch=tmc.locate(exact,ch);
     if (tmc.is_infinite(ch)) throw std::runtime_error("query outside the bounded mixed complex");
     auto quad=ch->info().second;
@@ -83,7 +86,7 @@ int main(int argc,char** argv) {
     }
     Skin skin(w.begin(),w.end(),t,false);
     std::ofstream out(argv[5]);out<<std::setprecision(17);
-    Skin::TMC_Cell_handle ch;
+    MixedComplex::Cell_handle ch;
     if(std::string(argv[1])=="mesh") {
       Poly mesh;CGAL::mesh_skin_surface_3(skin,mesh);
       int level=std::stoi(argv[3]);
