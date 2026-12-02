@@ -4,8 +4,8 @@
 
 ## 授权、规则与读头
 
-- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **809490e46**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
-- 私库实际pull读头 **36ea647ace**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
+- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **d1291189c**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
+- 私库实际pull读头 **18d4c065f17b436b128224b6410e6b6008020f21**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
 - 已读全部根/题规则、母题定义、H/open/当前log及相关notes；采用含反射材料δmat及.1D reach。正常main写、不force；每pull检查双README，每条结论推送；令牌仅CLI环境；子代理gpt-6.2-astra/ultra；可再生数组不入Git。
 - 本轮接手、文献和晚返回入口见[续接记录](notes/2026-12-02-980f70e5-resumption.md)。[完整前会话H](https://github.com/Rogerhu12/math-research-public/blob/5932a317e4b9b8381bd3251de999adcb4bfde3a5/topics/visible-flex-held-10pct/HANDOFF.md)保全原授权/中断及旧链来源；不重复已付原根。
 
@@ -34,6 +34,6 @@
 
 **R179** 原RK64/128同一表示保持端口全部二jet、全内节点坡/径二阶；144跨高度欠量按跨宽平方重分配。新全盘高度Hessian层差<2.431e−15，旧真实范数>7.11e−13；只是有限表示重构，原切图不变。[证明](results/R179-height-defect-redistribution.md)绑定全量SHA。**R180**保持各层原水平发展后，两新深盘同g metric<2.063e−73、K<3.01551、全Cartesian Hessian层差<2.431e−15；端口共二jet和水平投影嵌入保持。**R181**同一表示扩到RK16/32/64/128，三对完整Cartesian Hessian真实范数用有理内点下界对下一层上界，证相邻下降>5.95、>4.52；四层metric/K同过，不冒任意档收敛。
 
-上述晚返回和范围修正详见[晚返回实读](notes/2026-12-02-980f70e5-late-returns.md)。[新谱约束方向](notes/2026-12-02-980f70e5-spectral-trace-descent.md)的两原环与两真实肩已返：固定g的dc360416…坡缝.000866517、highRMS .00250882；新g d84aff8f…/场78bab038…坡缝.000803520、highRMS .00236437、顶8径Hess .117930。均真到目标1；两新U未冒真深。更强新场bf01969f…/g25b77868…真实坡缝.000760018、二阶.00130856、highRMS.00232392、顶8径Hess.110797，完整新1152核已启动；原二jet接口的[精确拆分](notes/2026-12-02-980f70e5-rim-darboux-split.md)给独立余量/真二阶缝<.000158。以坡迹和混导为目标的新方向b154f603…正在原回代，实际闭缝尚未返回。
+上述晚返回和范围修正详见[晚返回实读](notes/2026-12-02-980f70e5-late-returns.md)。[新谱约束方向](notes/2026-12-02-980f70e5-spectral-trace-descent.md)的两原环与两真实肩已返：固定g的dc360416…坡缝.000866517、highRMS .00250882；新g d84aff8f…/场78bab038…坡缝.000803520、highRMS .00236437、顶8径Hess .117930。均真到目标1；两新U未冒真深。更强新场bf01969f…/g25b77868…真实坡缝.000760018、二阶.00130856、highRMS.00232392、顶8径Hess.110797，完整新1152核原预测4.3621e−8未过，实际Newton已到5.9496e−11，最终F/J重算中；原二jet接口的[精确拆分](notes/2026-12-02-980f70e5-rim-darboux-split.md)给独立余量/真二阶缝<.000158。以坡迹和混导为目标的新方向b154f603…正在原回代，实际闭缝尚未返回。强肩全部75595×32原行已付，单侧包970cdcf6…、BW1.318e−17，[记录](notes/2026-12-02-980f70e5-strong-one-sided-shoulder.md)。等高精同场cut/outer后绑定并重算全45列；不借旧中心列。
 
-本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原工件只恢复到同scratch的 `held10-cache`。已实读RK128、四代40与新977晚返回，后继从新原场继续；运行success不等同科学验收。本轮逐次重推pull读bcdaf7f52、868504ccb、0fa27a35c、b002ae07f、809490e46，双README均无差。下一实际双pull不晚2026-12-02 08:35 UTC。
+本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原工件只恢复到同scratch的 `held10-cache`。已实读RK128、四代40与新977晚返回，后继从新原场继续；运行success不等同科学验收。本轮逐次重推pull读bcdaf7f52、868504ccb、0fa27a35c、b002ae07f、809490e46，双README均无差。2026-12-02 08:26–08:35实际双pull：公开d1291189c、私库先抓1b8ad4f324后于18d4c065f1完成快进，双README均未变。私库一次merge进程被signal9终止后清本次遗留空锁、改稀疏索引即重试成功，QUEUE状态未丢。下一双pull不晚2026-12-02 09:20 UTC。

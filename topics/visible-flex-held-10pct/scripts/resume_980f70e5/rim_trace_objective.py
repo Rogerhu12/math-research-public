@@ -3,7 +3,7 @@ import numpy as np
 
 
 class RimObjective:
-    def __init__(self, packet, vary_metric, count=2049):
+    def __init__(self, packet, vary_metric, count=2049, *, independent_budget=None):
         self.m = m = len(packet['physical_H'])
         self.n = n = m + (13 if vary_metric else 0)
         theta = np.linspace(0, np.pi/2, count)
@@ -46,7 +46,14 @@ class RimObjective:
             derivative=L@(d1['dp']-d0['dp'])
             self.groups.append((name,val,derivative))
         self.baseline=float(np.max(abs(self.error)/d1['c']))
-        self.budget=1.76682e-8  # outward whole-circle R177 bound from rim_darboux_split.py
+        if independent_budget is None:
+            from radial977_joint_design import FIELD
+            if packet['field'].item()!=FIELD:
+                raise ValueError('A new physical center requires its own independent rim budget')
+            independent_budget=1.76682e-8  # outward bound for R177 only
+        if not np.isfinite(independent_budget) or independent_budget<=0:
+            raise ValueError('Invalid independent rim budget')
+        self.budget=float(independent_budget)
 
     def add_budget(self, constraints, scale):
         # Signed affine constraints on e1-e0, preserving the varying denominator.

@@ -158,7 +158,7 @@ def worst(values, tolerance):
     return ids[np.argsort(-values[ids], kind='stable')[:20]]
 
 
-def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, options):
+def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, options, *, independent_rim_budget=None):
     m = len(H)
     b = packet['actual_shoulder_values'] - packet['value']
     J = packet['actual_shoulder_jacobian'] - packet['Jphysical']
@@ -192,7 +192,7 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
     rim=None
     if options.darboux_rim:
         from rim_trace_objective import RimObjective
-        rim=RimObjective(packet,vary_metric)
+        rim=RimObjective(packet,vary_metric,independent_budget=independent_rim_budget)
         for label,base,derivative in rim.groups:
             norm=np.max(abs(base))
             traces.append((label,base,derivative*scale,norm))
@@ -334,7 +334,9 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
                         or probe['affine_trace_independent']<=rim.budget*(1+5e-8))
         return seam<1-1e-5 and spectral<=cap+1e-10 and independent_ok
     keep=next((probe for probe in probes if accepts(probe)),None)
-    report=dict(field=FIELD,metric=METRIC,origin_true_cut=CUT,columns=PACK,tangents=TANGENTS,shape=ALL,
+    report=dict(field=receipt['field'],metric=receipt['metric'],origin_true_cut=receipt['true_cut'],
+                columns=receipt['guard_and_column_packet'],tangents=receipt['nodal_tangent_file'],
+                shape=receipt['archived_sampled_shape'],
                 fixed_window_coefficients=not vary_metric,spectral_cap=options.spectral_cap,darboux_rim=options.darboux_rim,
                 rim_acceptance=options.rim_acceptance if rim is not None else None,
                 corrected_rim_independent_budget_verified=False,
