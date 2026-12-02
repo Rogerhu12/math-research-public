@@ -93,7 +93,13 @@ def main():
     grid=np.r_[0.,np.concatenate([np.linspace(g[j],g[j+1],n+1)[1:] for j,n in enumerate(counts)])]
     stops=set(np.cumsum(counts))
     profile=Meridian(fixed,g[-1])
-    model=AngularRows(K,max(96,8*K+16),profile)
+    chart=None
+    if rep.get("support_chart") is None:
+        model=AngularRows(K,max(96,8*K+16),profile)
+    else:
+        from fixed_support_angular_chart import SupportChart,SupportAngularRows
+        chart=SupportChart(eq,rep["support_chart"])
+        model=SupportAngularRows(K,max(96,8*K+16),profile,chart)
     spline=CubicHermiteSpline(g,yf.T,model.rhs(g,yf).T)
     samples=np.empty(2*len(grid)-1);samples[::2]=grid;samples[1::2]=(grid[:-1]+grid[1:])/2
     rr,rp,rpp=profile.evaluate(samples)
@@ -116,7 +122,13 @@ def main():
     sin=np.sin(u[:,None]*model.f)
     cos=np.column_stack([np.ones(len(u)),np.cos(u[:,None]*model.f)])
     def original(i):
-        M=sin@coeff[i,:K];N=cos@coeff[i,K:]
+        if chart is not None and samples[i]<chart.width:
+            xi=chart.inverse(samples[i],u)
+            pc=xi[:,None]*model.f
+            M=np.sin(pc)@coeff[i,:K]
+            N=coeff[i,K]+np.cos(pc)@coeff[i,K+1:]
+        else:
+            M=sin@coeff[i,:K];N=cos@coeff[i,K:]
         if np.max(N)>=0:
             raise ValueError("The actual Gauss denominator changed sign inside the finite field")
         return (M*M-rr[i]*rpp[i])/N,M/rr[i]
@@ -148,7 +160,7 @@ def main():
     free=[float(magnitude(v@rigid+(trans if i==0 else 0.)-q).max()) for i,(v,q) in enumerate(zip(jets,target))]
     fixed=[float(magnitude(v-q-(vertical if i==0 else 0.)).max()) for i,(v,q) in enumerate(zip(jets,target))]
     out=dict(source=sha(Path(__file__)),field=sha(a.field),inputs=sources,controls=rep["controls"],angles=a.angles,
-        offset=a.offset,step=a.step,radial_steps=len(grid)-1,sampled_rows=len(records),right_radius=float(rr[-1]),
+        support_chart=rep.get("support_chart"),offset=a.offset,step=a.step,radial_steps=len(grid)-1,sampled_rows=len(records),right_radius=float(rr[-1]),
         maximum_Gram=max(q["true_Gram"] for q in records),maximum_curvature=max(q["curvature"] for q in records),
         minimum_support=min(q["support"] for q in records),minimum_area=min(q["min_area"] for q in records),
         maximum_radius=max(q["ambient_radius"] for q in records),maximum_compatibility=max(q["angular_compatibility"] for q in records),
