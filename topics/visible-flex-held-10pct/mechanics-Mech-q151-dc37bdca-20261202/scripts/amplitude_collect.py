@@ -48,7 +48,8 @@ def emit_csv(folder, name, rows):
     return path
 
 
-def load_runs(files):
+def load_runs(files, selected_frame=None):
+    frames = set()
     rows, receipts = [], {}
     identities = set()
     sources = json.loads((ROOT/"SOURCE_MANIFEST.json").read_text())["inputs"]
@@ -56,6 +57,8 @@ def load_runs(files):
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
         doc = json.loads(p.read_text())
+        if p.name.endswith("_native_polish.json") and doc.get("status") in ("native_correction_in_progress","native_correction_finished") and "records" not in doc:
+            continue
         if p.name=="progress.json" and "last_output" in doc and "process_returncode" in doc:
             continue
         if p.name.endswith("_quadrature.json") and "quadrature_audit" in doc and "records" not in doc:
@@ -66,6 +69,21 @@ def load_runs(files):
             continue
         if "records" not in doc and "readback" in p.name and "states" in doc and doc.get("status") in ("complete","incomplete"):
             continue
+        mesh = doc.get("mesh", {})
+        config = doc.get("parameters", {})
+        # These two pilot runs predate explicit frame metadata. Their source
+        # commits use the full-area Eckart frame; never infer later frames.
+        frame = doc.get("frame",mesh.get("frame",config.get("frame")))
+        if frame is None:
+            if str(doc.get("run_id")) not in ("46917640095","46922258110"):
+                raise ValueError(f"Missing physical body frame in {p}")
+            frame = "area_eckart"
+        if selected_frame is not None and frame!=selected_frame:
+            continue
+        frames.add(frame)
+        if len(frames)>1:
+            raise ValueError("Multiple body frames in the requested files; select --frame to keep control definitions consistent")
+        family_order = int(doc.get("family_order",mesh.get("family_order",config.get("family_order",0))))
         src = {k:doc[k] for k in SOURCE}
         actual_sha = {Path(k).name:v for k,v in src["input_sha256"].items()}
         if any(actual_sha.get(k) != v for k,v in expected_sha.items()) or len(expected_sha) != 3:
@@ -79,18 +97,22 @@ def load_runs(files):
         raw_sha = digest(p)
         archive = p.parent/"run.json"
         archive_sha = None
+        archive_hashes = {}
         if archive.is_file() and archive != p:
             manifest = json.loads(archive.read_text())
             if manifest.get("stage") in ("finish","progress") and manifest.get("run_id")==src["run_id"]:
                 if manifest["hashes"].get(p.name) != raw_sha:
                     raise ValueError(f"Cloud archive hash mismatch in {p}")
                 archive_sha = digest(archive)
+                archive_hashes = manifest["hashes"]
         receipts[rid] = dict(src, file=p.name, sha256=raw_sha, run_manifest_sha256=archive_sha, mesh=doc.get("mesh"),
-                             support=original_scope, status=doc.get("status"))
+                             support=original_scope, frame=frame, family_order=family_order, status=doc.get("status"))
         for rec in doc["records"]:
             r = {k:doc[k] for k in ("size", "h_mm", "branch", "level", "level_order")}
             r.update(rec)
-            r.update(receipt_id=rid, run_id=doc["run_id"],
+            if ("frame" in r and r["frame"]!=frame) or ("family_order" in r and int(r["family_order"])!=family_order):
+                raise ValueError(f"Per-state body frame or basis differs from run metadata in {p}")
+            r.update(receipt_id=rid, run_id=doc["run_id"], frame=frame, family_order=family_order,
                      direction=doc.get("continuation_direction", ""), angle_step_deg=doc.get("angle_step_deg"))
             if r["branch"] not in BRANCHES:
                 raise ValueError(f"Unknown branch in {rid}")
@@ -99,9 +121,43 @@ def load_runs(files):
                 raise ValueError(f"Duplicate physical point {identity}; select the intended receipts")
             identities.add(identity)
             native = r.pop("native_readback", None) or {}
+            state = r.get("state", {})
+            state_sha = state.get("sha256")
+            if "state_sha256" in native and native["state_sha256"]!=state_sha:
+                raise ValueError(f"Readback and solved field SHA differ at {identity}")
+            if state and archive_hashes:
+                archive_state = archive_hashes.get("states/"+state["file"])
+                if archive_state is not None and archive_state!=state_sha:
+                    raise ValueError(f"Cloud archive state SHA differs at {identity}")
+            polish = r.pop("native_polish", None)
+            r["native_polish_applied"] = bool(doc.get("native_polish_applied_after_compact_continuation",False))
+            if r["native_polish_applied"]!=bool(polish):
+                raise ValueError(f"Inconsistent correction flags at {identity}")
+            if polish:
+                backup = r.get("solver_state_before_native_polish",{})
+                backup_sha = backup.get("sha256","")
+                if (len(state_sha or "")!=64 or native.get("state_sha256")!=state_sha
+                    or polish.get("state_sha256")!=state_sha or len(backup_sha)!=64):
+                    raise ValueError(f"Invalid corrected-state hash chain at {identity}")
+                control = polish["controls"]
+                kind = "fixed" if r["branch"]=="fixed" else "orientation"
+                if control.get("kind")!=kind or abs(control["alpha_deg"]-r["alpha_deg"])>1e-9:
+                    raise ValueError(f"Native correction control differs at {identity}")
+                if "states/"+backup.get("file","") in archive_hashes and archive_hashes["states/"+backup["file"]]!=backup_sha:
+                    raise ValueError(f"Source field hash differs from cloud archive at {identity}")
+                tang = polish.get("critical_tangent_inertia") or {}
+                matched_grid = (polish.get("hessian_native_gauss_order")==native.get("native_gauss_order")
+                                and polish.get("hessian_native_n_angle")==native.get("n_angle"))
+                r.update(native_polish_state_sha256=state_sha, solver_seed_sha256=backup_sha,
+                         native_polish_stationarity_pass=polish["native_stationarity_pass"],
+                         native_hessian_stable=bool(polish.get("stable_computed_tangent") is True and matched_grid
+                                                   and tang.get("negative")==0 and tang.get("near_zero")==0),
+                         native_hessian_negative=tang.get("negative"),native_hessian_near_zero=tang.get("near_zero"),
+                         native_polish_iterations=len(polish.get("history",[])))
             r["native_fields"] = [k for k in FIELDS if k in native]
             for k in r["native_fields"]:
-                r.setdefault("solver_"+k, r[k])
+                if not polish:
+                    r.setdefault("solver_"+k,r[k])
                 r[k] = native[k]
             for k in ("projected_gradient_dual_norm","orientation_dual_residual","orientation_kkt_dual_residual",
                       "orientation_kkt_pass","complementarity_pass","ray_feasible","radial_force_N",
@@ -115,7 +171,8 @@ def load_runs(files):
             if "dU_dqx_N" in native and "dU_dqy_N" in native:
                 angle = math.radians(2*r["alpha_deg"])
                 dx,dy = native["dU_dqx_N"],native["dU_dqy_N"]
-                r["solver_dU_dC_N"],r["solver_torque_Nmm"] = r["dU_dC_N"],r["torque_Nmm"]
+                r.setdefault("solver_dU_dC_N",r["dU_dC_N"])
+                r.setdefault("solver_torque_Nmm",r["torque_Nmm"])
                 r["dU_dC_N"] = math.cos(angle)*dx + math.sin(angle)*dy
                 r["torque_Nmm"] = 2*r["C_mm"]*(-math.sin(angle)*dx + math.cos(angle)*dy)
             if "torque_Nmm" in native:
@@ -140,7 +197,7 @@ def load_runs(files):
                 r.update(state_file=state["file"], state_sha256=state["sha256"])
             rows.append(r)
     if not rows:
-        raise ValueError("No relaxed solver records in the input receipts")
+        raise ValueError("No relaxed solver records in the selected frame and input receipts")
     return rows, receipts
 
 
@@ -163,6 +220,8 @@ def native_stationary(r):
 
 
 def stable(r):
+    if r.get("native_polish_applied"):
+        return native_stationary(r) and r["native_polish_stationarity_pass"] is True and r["native_hessian_stable"]
     field = "stable_fixed_C" if r["branch"]=="fixed" else "orientation_stable"
     return stationary(r) and r.get(field) is True
 
@@ -193,7 +252,8 @@ def compare(rows, ref):
                 continue
             g = {k:r[k] for k in ("receipt_id", "branch", "direction", "level", "alpha_deg",
                                   "fraction", "size", "h_mm", "angle_step_deg")}
-            g.update(previous_receipt_id=prev["receipt_id"], previous_level=prev["level"])
+            g.update(frame=r["frame"],family_order=r["family_order"],previous_family_order=prev["family_order"],
+                     previous_receipt_id=prev["receipt_id"], previous_level=prev["level"])
             metrics = FIELDS + ("torque_Nmm", "dU_dC_N" if key[2]=="fixed" else "C_mm")
             statuses = []
             same_readback_grid = all(prev.get("native_"+k) is not None and
@@ -205,8 +265,8 @@ def compare(rows, ref):
                 if m!="C_mm":
                     # Keep compact-grid differences separate. The formal gate
                     # requires observations on a shared original-span grid.
-                    coarse_solver = prev.get("solver_"+m,a)
-                    fine_solver = r.get("solver_"+m,b)
+                    coarse_solver = prev.get("solver_"+m,None if prev["native_polish_applied"] else a)
+                    fine_solver = r.get("solver_"+m,None if r["native_polish_applied"] else b)
                     if coarse_solver is not None and fine_solver is not None:
                         if abs(fine_solver)>floor_value(m,r,ref):
                             g[m+"_solver_grid_relative_diag"] = abs(fine_solver-coarse_solver)/abs(fine_solver)
@@ -283,6 +343,9 @@ def gate_summary(gates):
                 result[key].update(total=0,passed=0,above_tolerance=0,near_zero=0,
                                    unavailable=0,both_native_stationary=0,matched_stable=0)
             summary = result[key]
+            summary["frame"] = g["frame"]
+            summary["fine_family_order"] = g["family_order"]
+            summary["coarse_family_order"] = g["previous_family_order"]
             summary["total"] += 1
             bucket = {"pass":"passed","fail":"above_tolerance","near_zero":"near_zero"}.get(g[k+"_gate"],"unavailable")
             summary[bucket] += 1
@@ -328,8 +391,9 @@ def curve_summary(rows, ref):
         peak = max(ordered, key=lambda r:r["U_J"])
         full = abs(first["fraction"]-1.)<1e-9 and abs(last["fraction"])<1e-9
         out = dict(size=size,h_mm=h,alpha_deg=alpha,level=first["level"],level_order=order,
-                   direction=direction,points=len(ordered),endpoints_present=full,
-                   all_solver_grid_stationary=all(stationary(r) for r in ordered),
+                   direction=direction,frame=first["frame"],family_order=first["family_order"],
+                   points=len(ordered),endpoints_present=full,
+                   all_reported_solves_stationary=all(stationary(r) for r in ordered),
                    native_stationary_points=sum(native_stationary(r) for r in ordered),
                    all_stable=all(stable(r) for r in ordered),
                    all_spatial_checks_pass=all(r["spatial_check"]=="observables_pass" for r in ordered),
@@ -362,6 +426,9 @@ def curve_summary(rows, ref):
                           "native_gauge_only_residual_unavailable")
             out.update(stability_scope="fixed (qx,qy) section; a free-amplitude classification is separate",
                        zero_amplitude_gauge_only_stationarity=full_scope,
+                       zero_amplitude_gauge_only_classification=last.get("gauge_only_classification",full_scope),
+                       zero_amplitude_gauge_only_negative=(last.get("gauge_only_tangent_inertia") or {}).get("negative"),
+                       zero_amplitude_gauge_only_near_zero=(last.get("gauge_only_tangent_inertia") or {}).get("near_zero"),
                        zero_amplitude_gauge_only_native_dual=last.get("native_gauge_only_dual_residual"),
                        zero_amplitude_native_dU_dqx_N=last.get("native_dU_dqx_N"),
                        zero_amplitude_native_dU_dqy_N=last.get("native_dU_dqy_N"),
@@ -399,11 +466,13 @@ def cycle_summary(rows):
                         all(abs((v-u)-step)<=1e-9 for u,v in zip(aa,aa[1:])))
         out = dict(size=s,h_mm=h,level_order=o,angle_step_deg=step,common_angles=len(aa),
                    complete_loop=complete,forward_points=len(f),reverse_points=len(b))
+        representative = next(iter(f.values()),None) or next(iter(b.values()))
+        out.update(frame=representative["frame"],family_order=representative["family_order"])
         if aa:
             both = [x for a in aa for x in (f[a],b[a])]
             out.update(stability_scope="imposed azimuthal ray including C>=0; both Fourier components are not released",
                        receipt_ids=sorted({x["receipt_id"] for x in both}),
-                       all_solver_grid_stationary=all(stationary(x) for x in both),
+                       all_reported_solves_stationary=all(stationary(x) for x in both),
                        native_stationary_points=sum(native_stationary(x) for x in both),
                        all_stable=all(stable(x) for x in both),
                        all_spatial_checks_pass=all(x["spatial_check"]=="observables_pass" for x in both))
@@ -421,10 +490,11 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--runs",type=Path,nargs="+",required=True)
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--frame",help="Only collect this physical body frame, e.g. polar_caps or area_eckart")
     a = p.parse_args()
     reference = ROOT/"results/engineering_summary.json"
     ref = json.loads(reference.read_text())["fine"]["models"]["q151"]["bending_max_J"]
-    rows, receipts = load_runs(a.runs)
+    rows, receipts = load_runs(a.runs,a.frame)
     gates = compare(rows, ref)
     select_candidates(rows)
     curves,cycles = curve_summary(rows,ref),cycle_summary(rows)
@@ -436,7 +506,7 @@ def main():
     wanted = {(s,h,alpha) for s,h in sizes for alpha in (0,30,45,60,90)}
     envelopes = [c for c in curves if c["direction"]=="sampled_envelope" and c["endpoints_present"]]
     done = {(c["size"],c["h_mm"],c["alpha_deg"]) for c in envelopes}
-    data = dict(run_sources=receipts,records=len(rows),collector_sha256=digest(__file__),
+    data = dict(run_sources=receipts,records=len(rows),frame=rows[0]["frame"],collector_sha256=digest(__file__),
                 outputs_sha256={v.name:digest(v) for v in outputs if v},
                 reference_file="results/engineering_summary.json",reference_sha256=digest(reference),
                 thickness_derivative_scope="(Um+3Ub)/h is the partial derivative at the reported shape. The fixed-C envelope derivative candidate requires native stationarity at this point and a common smooth stable branch with unchanged physical C and alpha across h. Differences spanning branch changes or jumps are not validation.",
