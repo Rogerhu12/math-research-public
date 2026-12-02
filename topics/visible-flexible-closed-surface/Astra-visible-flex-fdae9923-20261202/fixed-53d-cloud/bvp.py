@@ -160,7 +160,11 @@ class Problem:
             b,y = np.split(ys,2)
             Z = (F.P@np.expm1(2*(F.S@y)))*(f*h0)**2/2
             tr = (f*f*b+(2*side-1)*self.a.eta*Z)[1:]
-            rows.append(tr-scale*self.trace[side])
+            residual=tr-scale*self.trace[side]
+            if self.a.modes>=2:
+                residual[1]-=(2*side-1)*getattr(self.a,"cos6",0.)
+                residual[self.a.modes+1]-=(2*side-1)*getattr(self.a,"sin6",0.)
+            rows.append(residual)
         return np.concatenate(rows)
 
     def positions(self,sol,amp,index,info):
@@ -219,6 +223,8 @@ def main():
     parser.add_argument("--rms",action="store_true",help="Fix the actual central label radius and solve for the two-end load scalar")
     parser.add_argument("--eta",type=float,default=1.);parser.add_argument("--offset",type=float,default=.3167)
     parser.add_argument("--tol",type=float,default=3e-5);parser.add_argument("--maxnodes",type=int,default=513)
+    parser.add_argument("--cos6",type=float,default=0.,help="Second threefold harmonic cosine in the antisymmetric external mixed load")
+    parser.add_argument("--sin6",type=float,default=0.,help="Second threefold harmonic sine in the antisymmetric external mixed load")
     parser.add_argument("--center-order",type=int,choices=(2,4),default=2)
     parser.add_argument("--save-states",action="store_true")
     parser.add_argument("--warm-dir",type=Path)
@@ -295,7 +301,7 @@ def main():
             dest=a.out/f"state-{i}.npz"
             tmp=dest.with_suffix(".tmp.npz")
             np.savez_compressed(tmp,metric=metric,extent=a.extent,eta=a.eta,rms=a.rms,modes=a.modes,
-                                A=amp,x=sol.x,y=sol.y,dy=sol.yp,par=np.array([]) if sol.p is None else sol.p)
+                                A=amp,cos6=a.cos6,sin6=a.sin6,x=sol.x,y=sol.y,dy=sol.yp,par=np.array([]) if sol.p is None else sol.p)
             tmp.replace(dest)
             print(json.dumps(dict(A=amp,state=march.sha(dest),modes=a.modes)),flush=True)
         if a.price is None or amp in a.price:
