@@ -83,7 +83,7 @@ def main():
     write(receipt,record)
     command('git','config','user.name','q151 engineering software')
     command('git','config','user.email','q151-mechanics@users.noreply.github.com')
-    owned=str(dest.relative_to(repo))
+    owned=str(dest)
     command('git','add','--',owned)
     if command('git','diff','--cached','--quiet',check=False).returncode:
         print(command('git','commit','-m',f'q151 isolated software receipts {run}/{attempt}').stdout,flush=True)

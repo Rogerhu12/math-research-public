@@ -20,8 +20,8 @@ import time
 BASE=Path(__file__).resolve().parent.parent
 SUITE='parameters/software_suite_4f20805d.json'
 CLOSED='parameters/software_receipt_checks_4f20805d.json'
-PIN='378947e325e9c99f990acc56c472a242d0fe5ece27ddd1058d9b56c7066a5f1d'
-CLOSED_PIN='59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe'
+PIN='efb83473878fa45b4eb8ffb14d957538cddbe66626db721e139fd9ef7172c024'
+CLOSED_PIN='bba2907c57943ee90a5277d6da9f1a0e5bcd63b01df017893264ce493833c9a9'
 UPSTREAM = {
     '../results/R152-q151-material-chord-and-whole-phase-geometry.md',
     '../results/R154-q151-whole-material-and-image-distance.md',

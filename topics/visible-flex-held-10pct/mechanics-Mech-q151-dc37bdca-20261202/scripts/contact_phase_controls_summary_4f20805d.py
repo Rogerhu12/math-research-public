@@ -171,10 +171,13 @@ def stagger_tables(base,coarse,original):
             raise ValueError('Q2 member receipt mismatch')
         data[key] = checked(receipt.parent/'output'/name,spec[key+'_sha256'])
     o,audit = data['reported_field'],data['audit']
+    source_hashes = {Path(name).name: checksum for name, checksum in o['sha256'].items()}
+    if len(source_hashes) != len(o['sha256']):
+        raise ValueError('Ambiguous Q2 source basenames')
     if audit['original_receipt_sha256'] != original['receipt_sha256']:
         raise ValueError('Incorrect parent receipt')
     for k,name in [('cycle.json','cycle_sha256'),('states.npz','states_npz_sha256')]:
-        if not o['sha256'][k] == audit['original_output_sha256'][k] == original[name]:
+        if not source_hashes[k] == audit['original_output_sha256'][k] == original[name]:
             raise ValueError('Incorrect parent member: '+k)
     cases,rows = [],[]
     for e in o['cases']:
@@ -202,7 +205,7 @@ def stagger_tables(base,coarse,original):
             least_transverse_curvature=s['transverse_least'][0],transverse_residual=s['transverse_residual'],
             transverse_class=s['transverse_class']))
     doc = dict(schema='q151-contact-stagger-Q2-release-comparison-v1',source=spec,original_loaded_source=original,
-               original_script_sha256=coarse['model_source_sha256'],executed_material_and_contact_sources_sha256=o['sha256'],
+               original_script_sha256=coarse['model_source_sha256'],executed_material_and_contact_sources_sha256=source_hashes,
                contact_nr=o['radial_panels'],contact_nt=o['angular_nodes'],scope=Q2_SCOPE,cases=cases,paired=o['paired'],
                accepted_full_hand_cycle=False)
     return doc,rows

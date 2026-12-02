@@ -214,8 +214,8 @@
       "sha256": "4ca35340a0d74484354f8af9ba7236a4a025fa183b87965c7d3338494a227c22"
     },
     "scripts/contact_phase_controls_summary_4f20805d.py": {
-      "bytes": 14443,
-      "sha256": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1"
+      "bytes": 14642,
+      "sha256": "79a9f1fe26c1c374aa9937c8f83c5230fd8f1527d565f86c72b4dc459d7ec215"
     },
     "scripts/free_paths_verify_observed_4f20805d.py": {
       "bytes": 6017,

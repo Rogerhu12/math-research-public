@@ -1,6 +1,6 @@
 {
   "schema": "q151-software-suite-v1",
-  "closed_manifest_sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe",
+  "closed_manifest_sha256": "bba2907c57943ee90a5277d6da9f1a0e5bcd63b01df017893264ce493833c9a9",
   "checks": {
     "closed": [
       "scripts/software_receipt_checks_4f20805d.py",
@@ -56,7 +56,7 @@
     },
     "parameters/software_receipt_checks_4f20805d.json": {
       "bytes": 17072,
-      "sha256": "59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe"
+      "sha256": "bba2907c57943ee90a5277d6da9f1a0e5bcd63b01df017893264ce493833c9a9"
     },
     "results/contact_family5_h020_fixed_free_4f20805d.csv": {
       "bytes": 47279,
@@ -159,8 +159,8 @@
       "sha256": "74f45f44002748c4f120fef4e39a3eb1449600b5d3912efb299c790bdb552961"
     },
     "scripts/contact_phase_controls_summary_4f20805d.py": {
-      "bytes": 14443,
-      "sha256": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1"
+      "bytes": 14642,
+      "sha256": "79a9f1fe26c1c374aa9937c8f83c5230fd8f1527d565f86c72b4dc459d7ec215"
     },
     "scripts/contact_zero_yaw_4f20805d.py": {
       "bytes": 6752,
@@ -168,7 +168,7 @@
     },
     "scripts/software_receipt_checks_4f20805d.py": {
       "bytes": 8792,
-      "sha256": "b1db1f542e065000bd45465fceb1e112c323e1ff19577469b1d290edc88f0063"
+      "sha256": "0dcd2b28e44bef5936661732af1c9b0cb4e68e0e0bc5da60229a1ea0a770411a"
     },
     "../results/R152-q151-material-chord-and-whole-phase-geometry.md": {
       "bytes": 9541,
