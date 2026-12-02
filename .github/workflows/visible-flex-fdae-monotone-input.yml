@@ -120,6 +120,13 @@ jobs:
           input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_free_inner.py"
           sha256sum "$input"
           python "$input" --parent "$RUNNER_TEMP/two-primary-fine.npz" --angles 96 --cut 45 --rate 1024 --steps 3 --phases .25 .5 .75 1
+      - name: Calibrate the actual outer Cauchy input on two physical return circles
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_outer_return.py"
+          sha256sum "$input"
+          python "$input" --parent "$RUNNER_TEMP/two-primary-fine.npz" --angles 144 --cut 69 --rate 1024 --steps 4
       - name: Fit both forced Cauchy bands into the complete time-dependent position
         shell: bash
         run: |
