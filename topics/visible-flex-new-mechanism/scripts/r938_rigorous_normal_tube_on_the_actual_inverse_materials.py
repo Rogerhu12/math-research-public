@@ -145,7 +145,7 @@ def flow(profile,a,b,start):
     return propagate(ends),propagate(ranges),qr
 
 
-def certify(profile,Dguess,depth):
+def certify(profile,Dguess,depth,halfwidth):
     # The candidate radius is rounded upwards as an input to the proof.
     D=F(Dguess)*(1+F(1,2000));D=F(-((-D*10**8)//1),10**8)
     B=F(10,1)/D*(1-F(1,10000));R=iv(D/2);B2=iv(B).square()
@@ -162,14 +162,14 @@ def certify(profile,Dguess,depth):
             z=seed(a+(b-a)*j/12,a+(b-a)*(j+1)/12,z)
     y,v,u,w=z;d=y.square()-v.square()
     if y.l<=0 or d.l<=0:return dict(passed=False,reason='positive tail not enclosed',D=str(D),D0=d.dump())
-    chi=d.root();count=0;worst=0;unresolved=[];pole=iv(WAIST)+chi*u/y+(ONE-v/y)/chi
+    chi=d.root();count=0;worst=0;unresolved=[];pole=iv(halfwidth)+chi*u/y+(ONE-v/y)/chi
     poleok=pole.square().h<=R.square().l and d.h<=B2.l
     def walk(a,b,start,span,q,n):
         nonlocal count,worst
         count+=1;Y,V,U,_=span
         if Y.l>0:
             den=d+V.square();Y2=Y.square()
-            rad=ONE/Y2+(iv(WAIST)+chi*U/Y).square()
+            rad=ONE/Y2+(iv(halfwidth)+chi*U/Y).square()
             k1=d*Y2/den;k2=d*q.square()*Y2*Y2*Y2/(den*den*den)
             if rad.h<=R.square().l and max(k1.h,k2.h)<=B2.l:
                 worst=max(worst,k1.h,k2.h);return
@@ -182,7 +182,7 @@ def certify(profile,Dguess,depth):
     for a,b,start,end,span,q in cells:
         if len(unresolved)>12:break
         walk(a,b,start,span,q,depth)
-    belt=iv(1)+iv(WAIST).square()
+    belt=iv(1)+iv(halfwidth).square()
     valid=poleok and belt.h<=R.square().l and B>=1 and not unresolved
     return dict(passed=bool(valid),dyadic_shift=P,D_upper=str(D),curvature_upper=str(B),
         verified_D_times_B_below_10=bool(valid and D*B<10),
@@ -198,7 +198,18 @@ def main():
     args=ap.parse_args();clock=time.perf_counter_ns();raw=Path(args.inverse_summary).read_bytes()
     if hashlib.sha256(raw).hexdigest()!=INV:raise ValueError('unrecognized actual inverse material')
     doc=json.loads(raw);row=next(v for v in doc['fixed_refinements'] if v['index']==2336)
-    candidates=[('actual original 2336',row['parameters'],[0]*10,row['independent_DOP853']['D_sample'])]
+    ref=row['independent_DOP853']
+    candidates=[('actual original 2336',row['parameters'],[0]*10,ref['D_sample'],WAIST)]
+    # The old radius and cylindrical envelope only propose a tighter D test
+    # after translating both fixed caps. The interval proof recomputes all
+    # points of each proposed new closed surface, without transporting a bound.
+    for row in doc['fixed_refinements']:
+        if row['index'] not in (2336,2326):continue
+        r=row['independent_DOP853'];oldR=r['D_sample']/2
+        caprad=max(1.,1/r['minimum_Y'],1/r['chi']);cut=float(WAIST-F('.005'))
+        z=max(float(WAIST),max(0.,oldR**2-caprad**2)**.5)
+        newD=2*min(caprad**2+(z-cut)**2,oldR**2-2*cut*z+cut**2)**.5
+        candidates.append(('new .005 halfwidth / '+str(row['index']),row['parameters'],[0]*10,newD,F('.005')))
     if args.signed_summary:
         raw=Path(args.signed_summary).read_bytes()
         if not args.expected_signed_sha or hashlib.sha256(raw).hexdigest()!=args.expected_signed_sha:raise ValueError('different signed material receipt')
@@ -206,16 +217,16 @@ def main():
         if signed['input_summary']!=INV:raise ValueError('different lineage')
         for z in signed['branches']:
             if 'final_independent' in z and z['final_independent']['kappa_D_over_10']<1:
-                candidates.append((z['name'],z['parameters'],z['fixed_controls'],z['final_independent']['Dsample']))
+                candidates.append((z['name'],z['parameters'],z['fixed_controls'],z['final_independent']['Dsample'],WAIST))
     out=dict(source_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),inverse_summary=INV,
-        signed_summary=args.expected_signed_sha,inputs_as_exact_binary64=True,waist_as_exact_decimal=str(WAIST),certificates=[])
+        signed_summary=args.expected_signed_sha,inputs_as_exact_binary64=True,original_waist_as_exact_decimal=str(WAIST),certificates=[])
     def save():
         out['elapsed_ns']=time.perf_counter_ns()-clock;Path(args.output).write_text(json.dumps(out,indent=2))
     save()
-    for name,row,c,Dguess in candidates:
-        item=dict(name=name,profile_hex=[float(a).hex() for a in row],controls_hex=[float(a).hex() for a in c])
+    for name,row,c,Dguess,halfwidth in candidates:
+        item=dict(name=name,exact_physical_cylinder_halfwidth=str(halfwidth),profile_hex=[float(a).hex() for a in row],controls_hex=[float(a).hex() for a in c])
         out['certificates'].append(item);save()
-        item['certificate']=certify(Canonical(row,c),Dguess,10);save()
+        item['certificate']=certify(Canonical(row,c),Dguess,10,halfwidth);save()
     print(json.dumps(dict(passed=[v['certificate']['passed'] for v in out['certificates']],elapsed_ns=out['elapsed_ns'])),flush=True)
 
 
