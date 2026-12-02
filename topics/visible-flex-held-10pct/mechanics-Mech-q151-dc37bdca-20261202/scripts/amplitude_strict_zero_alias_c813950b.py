@@ -80,7 +80,7 @@ def strict_arc(gq,K0,alpha0,alpha1,tolerance):
 
 def positive(inertia):
     return bool(inertia and inertia.get("negative")==0 and inertia.get("near_zero")==0
-                and inertia.get("positive",0)>0)
+                and isinstance(inertia.get("positive"),(int,np.integer)) and inertia["positive"]>0)
 
 
 class StrictZeroSteps:
@@ -105,7 +105,7 @@ class StrictZeroSteps:
         # Frozen fixed-C profiles can support independent ray diagnostics. A
         # serial-cycle predecessor must itself be an accepted orientation row.
         if not (row.get("accepted_step") and row.get("active_zero") and ctrl.get("kind")=="orientation"
-                and ctrl.get("active_zero") is True and rb.get("active_zero") is True
+                and ctrl.get("active_zero") is True and rb.get("active_zero") is True and rb.get("control_kind")=="orientation"
                 and ctrl.get("alpha_deg")==row.get("alpha_deg")==rb.get("control_alpha_deg")
                 and row.get("basis_signature")==m.basis_signature and row.get("control_signature")==m.control_signature
                 and row.get("size")==m.size and row.get("h_mm")==m.h_mm and row.get("frame")=="polar_caps"):
