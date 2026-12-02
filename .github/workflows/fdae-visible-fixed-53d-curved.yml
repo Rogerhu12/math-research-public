@@ -14,13 +14,13 @@ permissions:
   contents: read
 
 concurrency:
-  group: fdae-visible-fixed-boundary-v1
+  group: fdae-visible-fixed-boundary-material
   cancel-in-progress: false
 
 jobs:
   physical:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 110
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -69,7 +69,7 @@ jobs:
           git -C "$repo" sparse-checkout set --no-cone '/README.md' "/$top/README.md" "/$top/scripts/"
           cp -a "$repo/$top/scripts" "$work/old-scripts"
           git -C "$repo" checkout --detach "$lib"
-          sha256sum "$work/consumers/domain.py" "$work/consumers/march.py"
+          sha256sum "$work/consumers/domain.py" "$work/consumers/march.py" "$work/consumers/bvp.py"
           echo "historical_producers=$old reference_and_interval_library=$lib consumers=$GITHUB_SHA"
           echo "SCI_WORK=$work" >> "$GITHUB_ENV"
           echo "SCI_LIB=$repo/$top/scripts" >> "$GITHUB_ENV"
@@ -106,7 +106,7 @@ jobs:
                     ("Sandy-no-avx2","Sandybridge",avx512+["AVX2","FMA3"],{"avx"}),
                     ("Prescott-baseline","Prescott",list(features-baseline),set())]
           profiles += [("native-glibc-no-fma","",[],set()),("native-glibc-no-avx2","",[],set()),("Haswell-glibc-no-avx2","Haswell",[],{"avx2","fma"})]
-          profiles=[row for row in profiles if row[0] in ("native","Haswell","SkylakeX")]
+          profiles=[row for row in profiles if row[0] in ("native","Haswell-no512","SkylakeX")]
           for label,kernel,off,need in profiles:
               if not need<=flags:
                   print(json.dumps(dict(profile=label,skipped="host lacks required instructions")),flush=True)
@@ -121,7 +121,7 @@ jobs:
               tiny=subprocess.run([sys.executable,"-c",code],cwd=work/"torus",env=env,capture_output=True,text=True)
               digest=tiny.stdout.strip().splitlines()[-1] if tiny.returncode==0 else None
               print(json.dumps(dict(profile=label,torus_sha=digest,torus_bf907=digest=="bf907effff343d74276e74c146cfea325de240a675f7303fdaa92d027fbe6411",torus_error=tiny.stderr[-250:] if tiny.returncode else None)),flush=True)
-              if not avx512 and "glibc" not in label and label not in ("native","Haswell"):
+              if not avx512 and "glibc" not in label and label not in ("native","Haswell-no512"):
                   continue  # Other AVX2-profile three-step outcomes were published by run 46896537751.
               here=work/("runtime-"+label);here.mkdir()
               stage=[("3f95_short_waist_outer_rotating_solve.py","--spans 16 --degree 13 --sample 24 --angles 72 --steps 16 --out a".split()),
@@ -150,7 +150,7 @@ jobs:
           print(json.dumps(dict(literal_metrics_restored=recovered,missing=sorted(set(wanted.values())-set(recovered)))),flush=True)
           if not recovered:raise RuntimeError("No registered reference matches both hashes")
           PY
-      - name: Two-end boundary solve and physical positions at first resolution
+      - name: 7 harmonic levels with free-load material condition and fixed-load comparison
         id: boundary1
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -160,11 +160,15 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary1=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary1=started"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary1-$target" --target "$target" --modes 3 --nodes 41 --maxnodes 401 --metric 512 --hol 60 --angular 360 --radial 120 --held 559 --amplitudes .002 .02 .06 .10 .15 -.002 -.02 -.06 -.10 -.16 || status=1
+            for condition in material fixed; do
+              extra=()
+              if test "$condition" = material; then extra=(--rms); fi
+              echo "target=$target boundary1=$condition"
+              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary1-$condition-$target" --target "$target" --modes 7 --nodes 81 --maxnodes 1057 --metric 1536 --hol 180 --angular 1080 --radial 320 --held 1543 --offset .4193 --tol 6e-6 "${extra[@]}" --amplitudes .02 .06 .10 .12 .15 -.02 -.06 -.10 -.12 -.16 || status=1
+            done
           done
           exit "$status"
-      - name: Independent radial and harmonic boundary refinement
+      - name: 9 harmonic levels with free-load material condition and fixed-load comparison
         id: boundary2
         if: always() && steps.cold.outcome == 'success'
         continue-on-error: true
@@ -174,8 +178,12 @@ jobs:
           for target in 53d e72; do
             input="$SCI_WORK/accepted/$target.npz"
             if test ! -f "$input"; then echo "target=$target boundary2=skipped-no-literal-reference"; continue; fi
-            echo "target=$target boundary2=started"
-            python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary2-$target" --target "$target" --modes 5 --nodes 65 --maxnodes 641 --metric 1024 --hol 120 --angular 720 --radial 240 --held 1009 --offset .6187 --tol 1e-5 --amplitudes .002 .02 .06 .10 .15 -.002 -.02 -.06 -.10 -.16 || status=1
+            for condition in material fixed; do
+              extra=()
+              if test "$condition" = material; then extra=(--rms); fi
+              echo "target=$target boundary2=$condition"
+              python -u "$SCI_WORK/consumers/bvp.py" "$input" "$SCI_WORK/boundary2-$condition-$target" --target "$target" --modes 9 --nodes 97 --maxnodes 1249 --metric 2048 --hol 216 --angular 1296 --radial 384 --held 1873 --offset .6143 --tol 3e-6 "${extra[@]}" --amplitudes .02 .06 .10 .12 .15 -.02 -.06 -.10 -.12 -.16 || status=1
+            done
           done
           exit "$status"
       - name: Certify the two signed radial domains for each recovered identity
