@@ -3,16 +3,17 @@
   "source_commit": "7a808f6ee05c112e054afef4b816675f2542c39c",
   "label": "serial-H150-h010-P-F24-L24x32-46962837848",
   "stage": "progress",
-  "at_utc": "2026-12-02T23:10:36.761300+00:00",
+  "at_utc": "2026-12-02T23:13:42.717184+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_checkpoint.json": "3c0b64454bed2a16852ee092bef05756074f95a2e107ad52174dfc1863bebd77",
-    "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_forward.json": "a5a1750a2b8f66b135cf6cd457fa57f820e043f1cb3e3e670ecde3423d1e7c91",
-    "progress.json": "d2d4b502201b99b10aa1567ff187bd094c90e8a23b37c8ba07c397faf363bea5",
-    "serial_native_accepted_small.json": "86269695bf4df12f776a9e5954eed2633c28e647ab8053a9b810edc931c8f04c",
+    "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_checkpoint.json": "e2ca4d189ac3ae26d8fcd209fd002000434bc926c36e683818b16c13bf014259",
+    "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_forward.json": "90e5a2871b7753ab8f4eeb8e467aeb492c00b5364cb8a7c17db3b869a3cfec27",
+    "progress.json": "e1f842c3f7db4ef84ca2aa2f4e57965e96e15f5b77f977b8c68f8365d5f8f607",
+    "serial_native_accepted_small.json": "020cf23e2b29cb48a0b2d447257d1cc53631471e424f6324c555e4280c556b0f",
     "states/H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_0000_forward_a0.0000000000.npy": "9b2b554a5aef570705188366be3e04c9b730216b7cf366e6d47d0d25f56fe74e",
-    "states/H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_0001_forward_a7.5000000000.npy": "f7c7b8af2fbd2e949dfee4af297ecb654ef6aaf071ff939f86406276479524f6"
+    "states/H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_0001_forward_a7.5000000000.npy": "f7c7b8af2fbd2e949dfee4af297ecb654ef6aaf071ff939f86406276479524f6",
+    "states/H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_0002_forward_a11.2500000000.npy": "2b59e729ca2d81e574cb37424304a59e1d6b88719b719c609435ba2114d928e0"
   },
   "copied_small_files": [
     "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_checkpoint.json",
