@@ -174,3 +174,8 @@ R875/R882/R886/R899/R905、R927中央/trim传播、R915原R910高度指标、R92
 真闭torus的[单调和形式全时误差](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)已证明，实际目标转为同一闭叶上lambda恒定并同时达到物理厚/材。已存76系数/r不变真加密；改变候选初g必须作为另一形状步骤，不混作同g收敛。长直轨真136周期未有材厚同时过门，接原BM厚核心作短恒κ平台。
 
 [同支实际继续](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)后仍无Schur异号；[重复四次因子](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)只刻画有限模型全部领先兼容。实际g4后态六二阶场/全部15系数与固定加密正在读取，固定非零detuning的次领先项、全阶range、全闭g和宏厚仍开。
+
+
+### 2026-12-02：宽弯新g与执行恢复
+
+[新返回](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)：原帽真实初参考已复原，变形κ/Gram仍失败；换Rf.85/L.105/B.001初g配真螺旋极盘，170共享控制待全帽实返。极场Gram已改善而K4/O5/O7仍开。g4完整quartic无重复因子且初厚失败。Hodge半开区间错误修复，不把失败回执当数值结论；BM恒κ短相移仍须真实全闭载体。

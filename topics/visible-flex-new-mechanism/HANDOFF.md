@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 10:55:58 UTC / 782f8a3b84d5a85fa1beee448307b2a9ba27c126**。
 私库最近实际终端 pull 为 **2026-12-02 10:55:58 UTC / c8bfa780d615c90f386f9143eb63b950b2707841**；QUEUE保持本会话进行中。
 
-已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。初次实跑 46835208379 已推 0e166b3336c108c39e0fec7c651b9270903e37d6。每条结论推一次；数学工作不因执行故障中止。09:09 UTC云执行状态重置后已从远程主支恢复；已推结论及实际Actions未丢失。
+已读公开根 README blob 7995ed481ede27c17bd5bc67b80604612403a328、题 README 54ea7190110fd3437ef032ea4d51363d401ac264、私根 ed9da425aff9f33396e31bb43abfdf086c20f3f7。每次实际 pull（含非快进重试）比较双 README；有变读差异，至少每小时实际同步一次。私 QUEUE 是本会话进行中。当前没有可挂接的本地终端，GitHub 小文本暂存后由自己的公开 Actions 部分克隆、pull --rebase、推 main，失败立即重拉重推，绝不 force。初次实跑 46835208379 已推 0e166b3336c108c39e0fec7c651b9270903e37d6。每条结论推一次；数学工作不因执行故障中止。09:09和11:04 UTC云执行上下文重置均已从远程恢复，已推结论/实际Actions未丢失。
 
 遵守根12/15：完整证明直接 results；未证写明缺口，不设审查/冻结前置。科学计算只用公开 Actions，如实记录各次独占时间；只存源/参数/run/hash、短结论与必要小状态，不放整日志/可重算包/Release。HANDOFF<10KB、open<30KB、md<100KB。当前日志 [log-2026-12-02.md](log-2026-12-02.md)。[接手时全部分支与旧参数/费用入口](notes/2026-12-02-inherited-state-before-new-work.md)按原文保留，所有旧结论与失败范围继续有效，不重做。
 
@@ -23,7 +23,7 @@ H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a
 
 [全局Cayley作用](results/R935-the-global-Cayley-rotation-action-and-the-eighth-degree-reading-of-seventh-work.md)把同g闭合写为一阶二次旋转方程；真六jet的O7=16[t8]S，实际只需W1..4。参考逆损2+epsilon，不能直接Neumann得到近态逆。[四核Schur定理](results/R935-the-four-kernel-quartic-Schur-limit-for-balanced-seventh-work.md)现已全文刊出：有限权4补解给epsilon²O7极限16pi sqrt(sigma²−q²)chi；计算只需有限角≤58，构造六/八jet仍需88/118及更高闭合。相反x分支不能用IVT。
 
-[固定真实场的新返回](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)：LD46859047773两selected原九系数/x/q不变，sigma21/25、epsilon.1；384/576/768/1024真加密，线性残差~1e−15，负/正完整弱O5约2.4279e−5/3.3115e−4，驻式O7约3.31090363e8/−1.73480583e9；三阶极尾仍1.96e−5，未成精确根。[五个实际四核方向](notes/2026-12-02-five-four-kernel-same-ray-seventh-schur-directions.md)46859930263所有7点/组达声明谱容差，但两主支均没有同支chi异号。[真实续算46864241092](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)：组2正支到1.2的chi−26687；组4负支到.796875的chi22542，仍无同支异号。新[平面重复因子定理](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)刻画全部首项兼容，现只读组4实际后态的六二阶场并加密，不重复扫描。真实极场匹配run46865196976已启动。所有原费用见链接保留。
+[固定真实场的新返回](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)：LD46859047773两selected原九系数/x/q不变，sigma21/25、epsilon.1；384/576/768/1024真加密，线性残差~1e−15，负/正完整弱O5约2.4279e−5/3.3115e−4，驻式O7约3.31090363e8/−1.73480583e9；三阶极尾仍1.96e−5，未成精确根。[五个实际四核方向](notes/2026-12-02-five-four-kernel-same-ray-seventh-schur-directions.md)46859930263所有7点/组达声明谱容差，但两主支均没有同支chi异号。[真实续算46864241092](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)：组2正支到1.2的chi−26687；组4负支到.796875的chi22542，仍无同支异号。新[平面重复因子定理](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)刻画全部首项兼容，现只读组4实际后态的六二阶场并加密，不重复扫描。极场46865196976把细三/四阶位置Gram降至4e−10/1.14e−8，但K4全域仍约6.9，O5/O7非零；完整quartic46866158645无重复因子且原g4初轴κ6.067已不厚。详见[新返回](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)。所有原费用见链接保留。
 
 ### R938：真实双端帽及新的大极盘
 
@@ -32,7 +32,7 @@ H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a
 [完整新初球/真实极边界](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)：同.35环加新深帽，初D<2.29、reach≥.235、真实fan无焦、完整边界r_hit(u)/theta_hit(u)/斜V明确。精确球极盘Y_eta的同g嵌入与.235有符号法管现已扩至eta∈[.36,1]，κ<3.27；这不是未建补帽的全局reach。若全帽真匹配原宏腰，条件材>.3136D/像>.12358D，仍待实际构造。
 
 新初g的46854104179部分环15例在固定r=.16均走完，最高级wholeGram≤1.182e−7、s1κ4.27887、法弦样本.23544；未走完全帽。原初g20例的早期κ5.44/Gram8.95e−7及费用不迁新输入。
-[真双端46859047929](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)两层全算并存物理NPZ，末包装打印失败后46859930409只读收回。桥s1Gram1.132→1.138、无空间重叠，eta1参考自身也失配；不能把反射早停当解析排除。实际q=.2182701/phase−1.570442已转正确极化。真实旋转材料/解析直锥及90参数全桥run46865196209已启动，先核参考的独立p/z空间导数；所有时间共享参数，旧正向检查点直接读取。
+[真双端46859047929](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)两层全算并存物理NPZ，末包装打印失败后46859930409只读收回。桥s1Gram1.132→1.138、无空间重叠，eta1参考自身也失配；不能把反射早停当解析排除。实际q=.2182701/phase−1.570442已转正确极化。真实转锥46865196209初桥Gram~1e−13已恢复，但原eta.78173外κ6.716，90共享桥终Gram.6616/κ33.518；全部费用见[新返回](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)。改用[新短环宽弯初g](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)（D<2.081/reach.235已证）及[厚螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)，170共享控制真全帽实算接旧90初猜，绝不迁旧环物理检查点。
 
 ### 常挠率闭载体：真实闭合、厚度与像变化
 
@@ -41,14 +41,11 @@ H120的[厚闭六jet](results/R935-a-strictly-thick-analytic-mixed-sphere-with-a
 
 首全torus46854104895两向自交914/1854、近退化且g不合；保原76后态。受约束跑道46859930427从新全轮廓扩至r=.214296875后停止，fine g=.9463946、κ31.2937、材/填充D=.29617、reach样本/D=.01187；网格无交不等于全厚或同g。全部原参数/费用/hash见[完整返回](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)。
 
-[长螺旋直轨四标记](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)已完整证明：若真实宏厚闭S1载体含一条长度>目标相移的直轨，4个C²局部标记随同一螺旋刚移，整族精确同g'且保严格材/厚余量；全部O(3)全等被四点唯一性和非零轴移排除，δE>0。不假设现有样本已满足载体前提。[真实长轨46864241994](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)1024控制给136周期/36修根/8全带，两门同时0；最好厚比.05541，材比.44074者厚仅.05119。接原较厚BM核心作恒κ平台与短相移延拓。[全局调和流定理](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)给真实周期材料流及全相位标量误差；对已存76系数整torus启动33/65/97真加密和有几何约束的改型。
+[长螺旋直轨四标记](results/R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md)已完整证明：若真实宏厚闭S1载体含一条长度>目标相移的直轨，4个C²局部标记随同一螺旋刚移，整族精确同g'且保严格材/厚余量；全部O(3)全等被四点唯一性和非零轴移排除，δE>0。不假设现有样本已满足载体前提。[真实长轨46864241994](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)1024控制给136周期/36修根/8全带，两门同时0；最好厚比.05541，材比.44074者厚仅.05119。接原较厚BM核心作恒κ平台与短相移延拓。[全局调和流定理](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)给真实周期材料流及全相位标量误差；原76系数Hodge46866158520在周期取余端点报错，费用2061942944ns已记；半开区间修复并逐项保存后恢复。BM恒κ平台源已接真实厚核心，目标相移独立实测，四标记引理已推广至任恒κ短走廊。
 
 ## 其他真实后态与接续入口
 
-[R520任意接近1/2厚度的精确闭flex](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md)严格同g、全时厚、δE/δmat正，但仍小幅，未达.3D。
-H118原18路54级中ray2/.003的同g误差6.67e−7→1.33e−7→2.29e−8，材仅.00136D；六宏载虽材>.3D却g/厚失败，缩载不算同载收敛。H116初厚不能推广全时。H101八叶未覆盖、15普通逆已证；H120六有限环残差.63–.70未闭。
-
-Cubic46771388285真1/54、315556119034ns；R940B1原g真全环/四端hull仍缺领圈与全reach；B0/C及R938强初g两芯7/整转9/螺旋矩阵5/拼接6均保各自末态、g和费用。所有详细参数/来源及其余open按[继承原文](notes/2026-12-02-inherited-state-before-new-work.md)、[本次压缩前完整状态](notes/2026-12-02-state-before-same-ray-continuations.md)和[open.md](open.md)继续；归档不关闭任何未解义务。
+R520精确闭flex已保厚但幅小；H118/H116/H101/H120、Cubic、R940B/C和各旧R938输入的全部证明、参数、费用和未闭量词保留在[本轮前完整HANDOFF](notes/2026-12-02-state-before-harmonic-recovery-and-helical-inputs.md)、[接手原文](notes/2026-12-02-inherited-state-before-new-work.md)及[open](open.md)。归档不关闭任何义务，不重跑旧结论。
 
 ## 执行中的恢复事项
 

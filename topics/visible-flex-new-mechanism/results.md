@@ -4,6 +4,10 @@
 
 ## 新增结论
 
+- **2026-12-02 / 初始闭面与完整极盘已证明**：[短环宽弯新初g的全法管](results/R938-a-short-anisotropic-ring-and-a-wide-turning-cap-with-global-initial-tube.md)给D<2.081、reach≥.235和无焦真实材料注册；[可调测地挠率的螺旋极盘](results/R938-a-thick-screw-motion-polar-disk-with-adjustable-geodesic-torsion.md)完整保球g与全时.235有符号法管。全非圆闭帽仍须匹配，已起真实新输入。四标记引理现推广至任何恒κ走廊及更短的真实相移。
+
+- **2026-12-02 / 真实返回与执行恢复**：[转锥、极场修复和完整四次型](notes/2026-12-02-actual-mantle-pole-fields-and-complete-quartic.md)。初桥参考与三阶位置Gram明显改善，完整g/厚仍未合；g4完整quartic无重复因子且初态已薄。Hodge周期端点错误的全部费用保留，修复后继续并逐项保存。
+
 - **2026-12-02 / 全局判据已证明，实际载体仍开**：[一个调和形式的完整环面周期流](results/R938-one-harmonic-form-and-the-full-period-material-flow-of-a-closed-torus.md)。全时同g等价于同一闭叶上正标量恒定，误差精确为叶内最大/最小比减一；原实际完整torus启动固定输入加密及物理几何约束改型。
 
 - **2026-12-02 / 有条件代数刻画已证明**：[重复平面四次因子与全部领先极点](results/R935-a-repeated-plane-quartic-factor-for-all-leading-four-mode-poles.md)。有限四次模型的临界曲线等价于重复直线/二次因子，也可用十二阶接触检验；不推出固定g完整分支。[实际同支续算与长轨返回](notes/2026-12-02-same-ray-continuation-and-long-rail-returns.md)保留两组新费用与真实后态，均未达到原题。

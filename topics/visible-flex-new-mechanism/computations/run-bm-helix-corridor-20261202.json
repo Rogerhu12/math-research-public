@@ -1,0 +1,12 @@
+{
+  "identity": "Continue the actual thick BM ribbon to a constant-curvature screw corridor with independently checked short material shifts",
+  "source_commit": "b83677b91f99c007e9e32abb0388762418365d12",
+  "source_git_blob": "b5906f3a462abfd8497282cebbb7add3565ad620",
+  "dependencies": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "bab24397b4c3a4b752733aa987a7b6f4ccac26224c14ee9d016a2d1e3cbdabee",
+    "scripts/torsion_full_torus_periodic_fit.py": "712ba42ed55f3400c50ec0249b603282bfa8c5d8cde1b7ce6852a449999d04b6",
+    "scripts/torsion_long_rail_scalar_closure_scan.py": "e1cf004a36e40e15dc093d939eda495eee1002ebfca939959235b550a8893d59"
+  },
+  "argv": [],
+  "scope": "New curvature continuation from actual BM parameters. Each measured material phase is shorter than its actual constant-curvature corridor. Independent full-period Frenet integration, whole band and both rolling orientations; no complete carrier yet."
+}

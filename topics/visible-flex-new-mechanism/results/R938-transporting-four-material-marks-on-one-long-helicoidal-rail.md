@@ -63,3 +63,24 @@ Suppose an ambient isometry $A$ carried $F_0(M)$ to $F_H(M)$. Each uniquely reco
 Remove the marked open patch $A_HZ(U)$ from the two purportedly equal images $A_HF_0(M)$ and $F_H(M)$. Embeddedness ensures the remaining sets coincide with the original complementary parts of the two images. Restore the unmarked open patch $A_HG(U)=G(\rho_H U)$ on both sides. This gives $A_HS=S$. But every iteration of $A_H$ advances the coordinate in direction $T_0$ by $H>0$, and no nonempty bounded set can be invariant under it. This contradiction proves noncongruence. For compact sets, a sequence of Euclidean alignments with Hausdorff errors tending to zero has a convergent subsequence: its orthogonal factors lie in compact $O(3)$ and its translations are bounded. Hence the optimized endpoint Hausdorff distance is strictly positive.
 
 No currently sampled torus is used as a premise of this proof. A closed fixed-$g$ circle-symmetric carrier satisfying all three hypotheses, with a regular return across the transverse direction, remains to be constructed. The positive reach formula used above is Federer's Theorem 4.18 in *Curvature measures* (1959), [published original, p. 449, Theorem 4.18](https://www.ams.org/tran/1959-093-03/S0002-9947-1959-0110078-1/S0002-9947-1959-0110078-1.pdf#page=32).
+
+
+## Any constant-curvature corridor and a shorter material phase
+
+The third hypothesis may instead require $\kappa=k$ constant on one interval $I$ longer than the selected phase $H$. No quarter-period assumption on $H$ is needed. On this interval
+$$
+\Omega=\tau T+kB,\qquad \Omega'=\tau kN-k\tau N=0 .
+$$
+The ambient Euclidean Killing field
+$$
+V(x)=\Omega\times(x-\gamma(s_0))+T(s_0)
+$$
+satisfies $V(\gamma(s))=T(s)$: both sides have derivative $kN$ and agree at $s_0$. Also $\Omega\times B=-\tau N=B'$. Its ambient flow $A_t$ therefore gives
+$$
+A_t\{\gamma(s)+uB(s)\}=\gamma(s+t)+uB(s+t)
+$$
+for every $[s,s+t]\subset I$. The translation per unit time along $\Omega/|\Omega|$ is $\tau/\sqrt{\tau^2+k^2}\ne0$.
+
+Choose the same $U\Subset(a,b-H)\times(-h,h)$. The binormal ribbon still has negative Gaussian curvature $-\tau^2/(1+\tau^2u^2)^2$, so it contains four affinely independent point positions. Every marking, same-metric, embedding, reach and noncongruence step above applies, replacing the final bounded-set contradiction by the nonzero advance $H\tau/\sqrt{\tau^2+k^2}$. The strict material inequality must hold at this actual $H$; a measurement at another phase cannot be substituted.
+
+The [BM corridor continuation](../scripts/torsion_bm_helix_corridor_continuation.py) supplies a concrete input test from the preceding thicker core. It does not supply the still missing complete circle-symmetric carrier.
