@@ -165,16 +165,24 @@ def measurements(provider,axis,sgn,ub,vb,t,degree,tests,radius,mask,alpha=None,e
     jac=[[jg*eta*sum(score[h][i]*ctrl[h][j] for h in range(6)) for j in range(len(ctrl[0]))] for i in range(len(A))]
     initial=[jg*pair(b,q) for q in A]
     finite=None
+    updated=None
+    trial_dirs=None
     if alpha is not None:
         if len(alpha)!=len(ctrl[0]):
             raise ValueError('coefficient/test count mismatch')
         T=eye()
+        dT=[sc(0,eye()) for _ in alpha]
         for uu,row in zip(U,ctrl):
             beta=eta*sum(z*a(c) for z,c in zip(row,alpha,strict=True))
-            T=mul(T,plus(eye(),sc(beta,uu)))
+            factor=plus(eye(),sc(beta,uu))
+            dT=[plus(mul(v,factor),mul(T,sc(eta*z,uu))) for v,z in zip(dT,row,strict=True)]
+            T=mul(T,factor)
         updated=mul(tr(T),mul(b,T))
+        half=[mul(tr(v),mul(b,T)) for v in dT]
+        trial_dirs=[plus(q,tr(q)) for q in half]
         finite=[jg*pair(updated,q) for q in A]
-    return dict(moment=initial,gram=gram,jacobian=jac,trial=finite,hessian=jg*anorm*B2,
+    return dict(moment=initial,gram=gram,jacobian=jac,trial=finite,trial_b=updated,trial_derivative_controls=trial_dirs,
+                hessian=jg*anorm*B2,
                 b_first=B1,b_second=B2,calibration=cal,determinant=det(b),
                 b=b,g=g,G=G,christoffel=[val(q) for q in k],derivative_controls=[sc(eta,[[sum(ctrl[h][j]*Ev[h][k][l] for h in range(6))
                 for l in range(2)] for k in range(2)]) for j in range(len(ctrl[0]))])
@@ -189,6 +197,8 @@ def integrate(provider,cells,degree,tests,radius,mask,alpha=None,extra=None):
     """
     verify_partition(cells)
     n=len(tests)
+    if not n:
+        raise ValueError('a finite root test needs at least one actual equation')
     m=[arb(0) for _ in tests]
     H=[[arb(0) for _ in tests] for _ in tests]
     trial=[arb(0) for _ in tests] if alpha is not None else None
@@ -270,7 +280,7 @@ def ident(n):
     return [[arb(int(i==j)) for j in range(n)] for i in range(n)]
 
 
-def path_generators(record,rate):
+def path_generators(record,rate,trial=False):
     """Coordinate tangent of a prescribed labelled path in one oriented cube chart.
 
     In the local orthonormal tangent frame its connection spin is explicit.
@@ -289,7 +299,11 @@ def path_generators(record,rate):
         f=[inner(rate,b,v) for v in e]
         return [[arb(0),-spin,-f[0],tau[0]],[spin,arb(0),-f[1],tau[1]],
                 [f[0],f[1],arb(0),arb(0)],[arb(0)]*4]
-    return form(record['b'],spin,tau),[form(b,arb(0),[arb(0),arb(0)]) for b in record['derivative_controls']]
+    b=record['trial_b' if trial else 'b']
+    fields=record['trial_derivative_controls' if trial else 'derivative_controls']
+    if b is None or fields is None:
+        raise ValueError('rerun the local arithmetic at the selected shear coefficients')
+    return form(b,spin,tau),[form(db,arb(0),[arb(0),arb(0)]) for db in fields]
 
 
 def peano_step(K,h,order):
