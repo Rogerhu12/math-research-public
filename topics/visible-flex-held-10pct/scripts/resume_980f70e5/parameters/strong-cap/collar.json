@@ -1,0 +1,23 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "depth": 8,
+  "modes": 32,
+  "stages": 1152,
+  "source_state": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "native_binding": "d0f1a718a1d453407f9b9ed12854685221151516974b51696ae5026fdbf1c470",
+  "runtime": "ab8506d2027f59b2b78d1c8d3fe44715355a1558a5698015f9e8111965de6fd5",
+  "cut_boundary": "d6ac4aa797c6ff302c020f5e74966c0a67627a155a0ffef89c250a6a95cfa4ec",
+  "root_input_fingerprint": "3b7066d962c4d94316ce103d23cdccca97fc48a06ee97bb981ebb0886a25cf13",
+  "original_FJ_input_sha256": "7046796c734c62e65971ef6e8f15aa4c26c9e0ab1ff0dbecf1666e4d15d0b020",
+  "original_FJ_output_sha256": "0c08a76a0f85e058c2c595c6d6a15c83fbca427eab1b65b8168731b34e96ce8a",
+  "original_FJ_wire_pair_verified": true,
+  "fixed_cuff": 2.2023294850975573e-35,
+  "fixed_cuff_factor": "900719925474099/18014398509481984",
+  "developed": "cd743011d39357a37c1e11c7f5e1dae6aeda5a52ac1f9fd42267d73b30cd9a99",
+  "circle_provenance": "b34538ec050226145f68d69a086e5d12e74499e29fdcbff5d7501852cd1dc7a2",
+  "collar_metric": 3.7930253816351515e-105,
+  "collar_K": 2.91537313193984,
+  "collar_hessian": 5.5436058357564246e-33,
+  "scope": "Bound finite developed terminal collar and exactly rotational inner disk; full core/annular seam and the marked family require separate checks."
+}

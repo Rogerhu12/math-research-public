@@ -1,0 +1,23 @@
+{
+  "field_sha256": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "geometry_sha256": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "geometry_file_sha256": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "physical_radius_height_jets_sha256": "cf09002cff29ad151bb902d305077c464485da18be9d69a42915cb992b0d0509",
+  "radial_nodes": 977,
+  "modes": 32,
+  "macro_subspans": 368,
+  "fixed_bits": 224,
+  "relative_metric_upper": 1.0991026736646605e-08,
+  "eta_upper": 4.396410679195901e-09,
+  "initial_circular_eta": 5.065121464559324e-65,
+  "micro_weighted_upper": 9.077922437493409e-11,
+  "macro_weighted_upper": 3.979971404510159e-09,
+  "lower_D": 0.993348737748372,
+  "prefix_integral_over_r": 9.078126341826888e-06,
+  "max_abs_background_slope": 0.06514701657995324,
+  "metric_factor": 1.0800000000000003,
+  "worst_micro": 8.417209930739727,
+  "worst_macro": 1.2941883268012352e-05,
+  "largest_weighted_macro_span": 719,
+  "scope": "All material radii between the first rounded knot and R, all angles, exact 13-window metric, circular initial horizontal frame as in R160. Actual native frame transport, complete surface, reach, and convergence remain distinct."
+}

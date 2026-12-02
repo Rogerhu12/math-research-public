@@ -1,0 +1,24 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "metric": "25b778686096cf8417a479edb23b968cc88d16c6c73f7599170d08bec1d34931",
+  "source_state": "1f5c50c85f206582d8dce1f786fab56d63e5b6993cec020d21753cb76e668e8a",
+  "corrected_first_span": "a5cfd4455ac717a4b8df1b1ffade2d05127363f8125c47742a108f30eaf6689b",
+  "unchanged_outer_certificates": {
+    "metric_sha": "c962de8cd220efb6a7c5f4ffc8be55b7e523772e855e0e1810101b1c2114f9e7",
+    "curvature_sha": "55f32eba2d019c078f2f2beda7b945366236dff5fb00d9a93d498762d18a9584"
+  },
+  "first_original_knot": 1.299374396207565e-34,
+  "outer_restart_radius": "3637231094499043/23384026197294446691258957323460528314494920687616",
+  "right_jet_sha256": "8a8d08b3ceefd462c68669d19e8a691ab19b15c18e1b950a7c8133e5a5247679",
+  "actual_initial_normalized": {
+    "V_over_r2": 6.221736267152988e-31,
+    "V_theta_over_r2": 3.9819112087560353e-29,
+    "chi_over_r": 1.7109774725962945e-30,
+    "chi_theta_over_r": 1.095025582389347e-28
+  },
+  "actual_unchanged_remainder_metric_upper": 1.0991026736646608e-08,
+  "actual_unchanged_remainder_curvature_upper": 3.3147745898530387,
+  "complete_registered_annular_metric_upper": 1.0991026736646608e-08,
+  "complete_registered_annular_curvature_upper": 3.3147745898530387,
+  "scope": "Exact same scalar height from r[1] to R developed with the common horizontal frame of the reconstructed first span. Old nonnegative weighted and prefix integrals over the unchanged scalar field from r[0] bound their restrictions to r[1] through R. Only the new segment contributes over the analytic cut through r[1]. Deep region and outer-shoulder seam must be accounted separately."
+}

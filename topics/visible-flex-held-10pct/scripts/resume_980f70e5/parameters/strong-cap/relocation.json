@@ -1,0 +1,30 @@
+{
+  "archive": "15589554169",
+  "physical_stage_metadata_words_identical": true,
+  "cloud_binding": "d0f1a718a1d453407f9b9ed12854685221151516974b51696ae5026fdbf1c470",
+  "local_independent_binding": "5c6b8c68bdbed12ae61c78d469cdd00bbe5d4b2d4924c1a9e989e7850f6cc55e",
+  "sole_scientific_report_difference": {
+    "archived_annulus_residual": 7.692244821073979e-10,
+    "independent_annulus_residual": 7.692244820994784e-10
+  },
+  "first": "65007a16c7c99953e7dd9c396bba2ea08f9a71fe73d6cb61cda8391f71013ab7",
+  "template": "8fdc2923a5602a04808bf176fc5016e4d788a418911c108a6b2f547a493fdaad",
+  "local_manifest": "eaf26c8e5a04ca9a2c276257e3f01cbacb99ead21b4b5a86fff5f6f3ee4b0285",
+  "cloud_manifest": "35b33ed006e856fa766aa14516343390d8192783ddb27ff4a234de9e04472901",
+  "result": "e3d7a77cde9884ec5ee3844ffb007a7c9805bb40898f5373fe10d6d47c8cd44b",
+  "owned_sources": 46,
+  "raw_identical_owned_sources": 44,
+  "path_relocations_only": [
+    {
+      "file": "950f-tail-stage-port-v3.mjs",
+      "local": "20be9e0db1e5023e1197097ad2a285c4139e240e92c24563d236dd25192f8acf",
+      "cloud": "13b64c4704dc8d4f8aa383bde50cc7578e30acaa97612602a823f6c04aed655a"
+    },
+    {
+      "file": "native_batch_adapter.mjs",
+      "local": "0aa9e643f7b392b7b83318970bad7c615dbc35ff92ed130c0c3538d28649e6af",
+      "cloud": "73ccffda3a700d67b9bd3a4ac731721a8105164f5351bc907692dd2361eb52ba"
+    }
+  ],
+  "matched_first_physical_cut_jet_words": 99
+}
