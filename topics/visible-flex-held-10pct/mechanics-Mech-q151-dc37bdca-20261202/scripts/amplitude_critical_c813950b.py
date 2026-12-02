@@ -169,7 +169,9 @@ class Corrector:
         from amplitude_free_spline import FreeShell
         from run_amplitude import provenance
         self.args,self.cfg,self.profile=args,cfg,profile
-        source_params=json.loads(Path(profile["receipt"]).read_text()).get("parameters",{})
+        source_doc=json.loads(Path(profile["receipt"]).read_text())
+        source_params=source_doc.get("parameters",{})
+        source_mesh=source_doc["mesh"]
         self.quad_config=source_params.get("native_quadrature")
         self.rb=dict(order=source_params.get("readback_gauss",cfg["independent_readback"]["order"]),
                      n_angle=source_params.get("readback_n_angle",cfg["independent_readback"]["n_angle"]))
@@ -179,14 +181,24 @@ class Corrector:
         hseed=profile["h_mm"]
         self.frame=profile.get("frame","area_eckart")
         frame_options={} if self.frame=="area_eckart" else {"frame":self.frame}
-        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,
-                            radial_refine=radial,family_order=family,**frame_options)
+        frame_options.update({key:source_mesh[key] for key in ("gauge_n_angle","control_n_angle")
+                              if source_mesh.get(key) is not None})
+        self.base=getattr(args,"prepared_seed_model",None)
+        if self.base is None:
+            self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,
+                                radial_refine=radial,family_order=family,**frame_options)
+        recorded_signature=source_doc["records"][0].get("control_signature")
+        if recorded_signature is not None and recorded_signature!=self.base.control_signature:
+            raise BranchFailure("source and replay use different gauge or equatorial sampling")
         if getattr(self.base,"frame","area_eckart")!=self.frame:
             raise BranchFailure("constructed body frame differs from the recorded seed")
         self.initial_ch=(candidate.get("seed_C_mm"),candidate.get("seed_h_mm")) if candidate else (None,None)
+        if getattr(args,"restart_ch",None) is not None:
+            self.initial_ch=args.restart_ch
         self.prov=provenance(args.parameters,args.cache)
         self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
-        self.prov.update(native_quadrature=self.quad_config,readback=self.rb,
+        self.prov.update(control_signature=getattr(self.base,"control_signature",None),
+                         native_quadrature=self.quad_config,readback=self.rb,
                          seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
                          seed_source=profile["source_commit"],seed_run=profile["run_id"])
         self.cache={}
@@ -257,6 +269,8 @@ class Corrector:
         m=copy.copy(self.base)
         ratio=h/self.base.h_mm
         m.h_mm=h
+        m._last_hessian=None
+        m._fixed_minimum=None
         m.cm=self.base.cm*ratio
         m.cb=self.base.cb*ratio**3
         for name in ("reference_hessian","_reference_solve"):
@@ -336,7 +350,38 @@ class Corrector:
             disp=(m.position_basis@(x-seed)).reshape(-1,3)
             rec["rms_step_mm"]=float(np.sqrt(np.average(np.sum(disp*disp,axis=1),weights=m.w)))
         self.cache[key]=x,rec
+        callback=getattr(self.args,"section_finished",None)
+        if callback is not None:
+            callback(x,rec,self.prov)
         return x,rec
+
+    def verify_full_connection(self,h,c_min):
+        """Independently descend in C from the prescribed full field on the pair side."""
+        from amplitude_orientation import check_fixed_minimum
+        m=self.model(float(h))
+        target=self.cache[(float(c_min),float(h))][0]
+        x,rec=m.solve(self.args.alpha,1.,initial=None,tolerance=self.cfg["stationarity_tolerance"],
+                      maxiter=self.cfg["max_fixed_iterations"])
+        x,rec=check_fixed_minimum(m,x,self.args.alpha,1.,tolerance=self.cfg["stationarity_tolerance"],max_escapes=4)
+        if not rec.get("converged") or not rec.get("stable_fixed_C"):
+            return dict(passed=False,reason="could not establish independent full-amplitude equilibrium")
+        previous,anchors=self.cache,self.anchors
+        self.cache={}
+        self.anchors={(m.C0,h):x}
+        checks=[]
+        try:
+            n=max(2,int(np.ceil((m.C0-c_min)/(.05*m.C0))))
+            for c in np.linspace(m.C0,c_min,n+1):
+                v,obs=self.section(float(c),h)
+                checks.append(dict(C_mm=float(c),force_N=obs["force_N"],k_N_per_mm=obs["k_N_per_mm"],
+                                   U_J=obs["U_J"],section_inertia=obs["section_inertia"]))
+            disp=(m.position_basis@(v-target)).reshape(-1,3)
+            rms=float(np.sqrt(np.average(np.sum(disp*disp,axis=1),weights=m.w)))
+            return dict(passed=bool(rms<=2e-4*m.C0 and min(o["force_N"] for o in checks)>=-self.cfg["force_tolerance_N"]),
+                    h_mm=h,max_fraction_step=.05,rms_return_mm=rms,rms_gate_mm=2e-4*m.C0,points=checks,
+                    scope="same field recovered from full amplitude; inward slope sign checked at sampled sections")
+        finally:
+            self.cache,self.anchors=previous,anchors
 
     def fold(self):
         from amplitude_readback import readback_many
@@ -446,7 +491,14 @@ class Corrector:
         exact_section=getattr(self.args,"native",False)
         result["status"]=("mesh_local_radial_fold" if exact_section and native_ok and secant_ok and result["local_barrier_J"]>0
                 else "solver_grid_candidate" if not exact_section else "native_stationarity_curvature_or_barrier_unresolved")
-        result["scope"]="local pair only; arrival at C=0 and connection to the released full-amplitude state require separate continued paths"
+        if result["status"]=="mesh_local_radial_fold" and getattr(self.args,"verify_full_connection",False):
+            if not high_min or side>=0:
+                result["status"]="other_radial_fold_not_large_lobe_loss_on_thickening"
+            else:
+                result["large_lobe_connection"]=self.verify_full_connection(hp,minimum["C_mm"])
+                if not result["large_lobe_connection"]["passed"]:
+                    result["status"]="local_pair_full_amplitude_connection_unresolved"
+        result["scope"]="local radial pair; arrival at C=0 requires an independently continued downhill path"
         return result
 
 
@@ -511,6 +563,8 @@ def compare(a,b,cfg):
     out=dict(coarse_status=a["status"],fine_status=b["status"],pass_gate=False)
     if a.get("frame","area_eckart")!=b.get("frame","area_eckart"):
         return dict(out,reason="body-frame and azimuth observable mismatch")
+    if a.get("provenance",{}).get("control_signature")!=b.get("provenance",{}).get("control_signature"):
+        return dict(out,reason="collective gauge or harmonic observation quadrature mismatch")
     if a.get("native_quadrature")!=b.get("native_quadrature"):
         return dict(out,reason="physical output integration rules differ")
     identity=("size","alpha_deg","direction","larger_C_root_is_minimum","pair_disappears_as_h_increases")

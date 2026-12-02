@@ -216,13 +216,21 @@ def point(r):
     return (r["size"], r["h_mm"], r["branch"], r["angle_step_deg"], round(r["alpha_deg"], 10), fraction)
 
 
+def proper_frame(r):
+    if r["frame"]=="polar_caps":
+        return r.get("frame_proper") is True and r.get("rigid_orbit_rank")==6
+    return r.get("gauge_covariance_min_eig_mm2",-math.inf)>0.
+
+
 def stationary(r):
     key = "projected_gradient_dual_norm" if r["branch"]=="fixed" else "orientation_dual_residual"
     return (r.get("converged") is True and r.get(key, math.inf) <= 2e-5
-            and r.get("gauge_covariance_min_eig_mm2", -math.inf) > 0.)
+            and proper_frame(r))
 
 
 def native_stationary(r):
+    if not proper_frame(r):
+        return False
     if r["branch"]=="fixed":
         return r.get("native_projected_gradient_dual_norm",math.inf)<=2e-5
     return (r.get("native_orientation_dual_residual",math.inf)<=2e-5 and

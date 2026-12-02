@@ -1,0 +1,128 @@
+"""Recover an actual full-amplitude branch and refine a conditional radial fold."""
+import argparse
+import json
+import os
+from pathlib import Path
+from types import SimpleNamespace
+
+from amplitude_critical_c813950b import ROOT, digest, dump, mesh_key, refine
+from amplitude_free_spline import FreeShell
+from amplitude_orientation import check_fixed_minimum
+from run_amplitude import provenance, save
+
+
+def run(a):
+    launch=json.loads(a.request.read_text())
+    production_path=ROOT/"parameters"/launch["production_parameters"]
+    production=json.loads(production_path.read_text())
+    cfg_path=ROOT/"parameters"/launch["corrector_parameters"]
+    cfg=json.loads(cfg_path.read_text())
+    level=next(v for v in production["levels"] if v["name"]==a.level and v["name"] in launch["levels"])
+    spec=next(v for v in launch["seeds"] if v["alpha_deg"]==a.alpha)
+    ext=ROOT/launch["external_receipt_template"].format(alpha=a.alpha)
+    other=json.loads(ext.read_text())
+    if (other.get("schema")!="q151-local-radial-fold-v1" or not other.get("bracket_verified")
+            or other["angle_deg"]!=a.alpha or other["scale_case"]!=launch["size"]
+            or not other.get("script_sha256") or not other.get("input_sha256")):
+        raise ValueError("external candidate metadata does not identify the requested case")
+    h=float(other["fold"]["h_mm"])
+    fraction=float(other["fold"]["C_over_C0"])
+    lo,hi=spec["h_bracket_mm"]
+    flo,fhi=spec["C_fraction_bracket"]
+    if not (0<lo<h<hi and 0<flo<fraction<fhi<1):
+        raise ValueError("external candidate outside requested seed window")
+    case=launch["size"]
+    args=dict(frame=level["frame"],gauge_n_angle=level["gauge_n_angle"],
+              control_n_angle=level["control_n_angle"],family_order=level["family_order"])
+    if args["frame"]!="polar_caps" or args["gauge_n_angle"]!=1024 or args["control_n_angle"]!=1024:
+        raise ValueError("the documented production body frame and harmonic sampling are required")
+    model=FreeShell(a.cache,case,h,level["n_meridian"],level["n_angular"],quad=level["quad"],
+                    source_stride=level["source_stride"],radial_refine=level.get("radial_refine",1),**args)
+    model.use_tangent_predictor=production.get("use_tangent_predictor",False)
+    prov=provenance(production_path,a.cache)
+    prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
+    prov["parameter_sha256"][a.request.name]=digest(a.request)
+    prov["parameter_sha256"][cfg_path.name]=digest(cfg_path)
+    seedfile=a.out/"seed_from_A.json"
+    mesh_name=level["name"]
+    details={k:production[k] for k in ("native_quadrature","stationarity_tolerance","maxiter",
+             "readback_gauss","readback_n_angle","max_negative_escapes","check_stability")}
+    doc=dict(**prov,mesh=level,level=mesh_name,level_order=level["order"],branch="fixed",
+             continuation_direction="from_A",size=case,h_mm=h,parameters=details,records=[],
+             external_initial_values=dict(file=str(ext.relative_to(ROOT)),sha256=digest(ext),source=other["source_revision"]),
+             scope="Compact equilibria followed from full amplitude; initialization for independent original-span correction.")
+    x=None
+    for j,f in enumerate((1.,.5*(1.+fraction),fraction)):
+        x,rec=model.solve(a.alpha,f,initial=x,maxiter=production["maxiter"],
+                          tolerance=production["stationarity_tolerance"])
+        if rec.get("converged"):
+            x,rec=check_fixed_minimum(model,x,a.alpha,f,tolerance=production["stationarity_tolerance"],
+                                      max_escapes=production["max_negative_escapes"])
+        rec["state"]=save(a.states,"seed_%d"%j,x)
+        doc["records"].append(rec)
+        dump(seedfile,doc)
+        print(json.dumps(dict(stage="from_full_seed",fraction=f,force=rec["dU_dC_N"],
+                              residual=rec["projected_gradient_dual_norm"])),flush=True)
+        if not rec.get("converged") or not rec.get("stable_fixed_C") or not rec.get("frame_proper"):
+            raise RuntimeError("selected full-amplitude branch lost compact equilibrium or section stability at seed")
+        model.remember_fixed_minimum(x)
+    completed=[]
+    def save_probe(v,rec,p):
+        n=len(completed)
+        item=dict(rec,state=save(a.states,"section_%03d"%n,v))
+        completed.append(item)
+        dump(a.out/"sections.json",dict(source=prov["source_commit"],run=prov["run_id"],
+             alpha_deg=a.alpha,size=case,mesh=level,seed_sha256=digest(seedfile),
+             control_signature=model.control_signature,native_quadrature=production["native_quadrature"],
+             scope="Intermediate native fixed-C equilibria and their native Schur curvatures",sections=completed))
+        print(json.dumps(dict(stage="native_section",index=n,h=rec["h_mm"],C=rec["C_mm"],
+                              force=rec["force_N"],K=rec["k_N_per_mm"])),flush=True)
+    param=SimpleNamespace(receipts=[seedfile],parameters=cfg_path,out=a.out/"event.json",cache=a.cache,
+                 states=a.states,alpha=a.alpha,size=case,mesh=mesh_key(level),direction="from_A",
+                 h_bracket=[lo,hi],C_bracket=[model.C0*flo,model.C0*fhi],external_candidate=ext,
+                 frame=level["frame"],native=True,prepared_seed_model=model,section_finished=save_probe,verify_full_connection=True)
+    windows=[]
+    for attempt in range(3):
+        result=refine(param,cfg)
+        windows.append(dict(h_bracket_mm=list(param.h_bracket),C_bracket_mm=list(param.C_bracket),
+                       status=result["status"],h_mm=result.get("h_mm"),C_mm=result.get("C_mm")))
+        dump(a.out/("event_window_%d.json"%attempt),result)
+        if result["status"]!="no_verified_interior_radial_fold" or "h_mm" not in result:
+            break
+        h0,h1=param.h_bracket
+        c0,c1=param.C_bracket
+        ch,hv=result["C_mm"],result["h_mm"]
+        eh=.02*(h1-h0)
+        ec=.02*(c1-c0)
+        edges=[hv<h0+eh,hv>h1-eh,ch<c0+ec,ch>c1-ec]
+        if not any(edges):
+            break
+        param.h_bracket=[h0/3 if edges[0] else h0,h1*1.8 if edges[1] else h1]
+        param.C_bracket=[max(.20*model.C0,c0-.12*model.C0) if edges[2] else c0,
+                        min(.999*model.C0,c1+.10*model.C0) if edges[3] else c1]
+        param.restart_ch=(ch,hv)
+    result["attempted_windows"]=windows
+    result["launch_provenance"]=dict(launch_sha256=digest(a.request),runner_sha256=digest(__file__),
+          production_parameter_sha256=digest(production_path),run=prov["run_id"],source=prov["source_commit"])
+    dump(param.out,result)
+    print(json.dumps({k:result.get(k) for k in ("alpha_deg","status","h_mm","C_mm","reason")}),flush=True)
+    return result["status"]=="mesh_local_radial_fold"
+
+
+if __name__=="__main__":
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--request",type=Path,default=ROOT/"parameters"/"amplitude_fold_launch_c813950b.json")
+    parser.add_argument("--cache",type=Path,required=True)
+    parser.add_argument("--states",type=Path,required=True)
+    parser.add_argument("--out",type=Path,required=True)
+    parser.add_argument("--alpha",type=int,choices=(30,45,60,90),required=True)
+    parser.add_argument("--level",required=True)
+    args=parser.parse_args()
+    args.out.mkdir(parents=True,exist_ok=True)
+    try:
+        success=run(args)
+    except Exception as exc:
+        dump(args.out/"failure.json",dict(stage="physical_fold",reason=repr(exc),
+             source=os.getenv("GITHUB_SHA"),run=os.getenv("GITHUB_RUN_ID")))
+        raise
+    raise SystemExit(0 if success else 3)
