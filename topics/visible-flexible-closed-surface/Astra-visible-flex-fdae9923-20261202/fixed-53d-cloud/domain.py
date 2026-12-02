@@ -10,8 +10,12 @@ import numpy as np
 
 J = importlib.import_module("2026-12-02-2f975-fixed-r436-curved-circle-proof")
 R, T, C, S = J.R, J.T, J.C, J.S
-ARCHIVE = "275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"
-METRIC = "53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d"
+REFERENCES = {
+    "53d": ("53d87bcba619a254ca6829d006d8f219a007125dc029d15c9ffa7e2d9eb5854d",
+            "275cc81130e6312f044176f2705f965c6e640debf903c3fa4df701ffc670ebc5"),
+    "e72": ("e72fdcf59f8ea586e27b8cbed8cbf57cc0aea26836d5ce28712d2248724f1dd6",
+            "1bcb5c105dd2bca8376c30afb22f0f194cb9bd9685f2298555cfe05f7fd7a554"),
+}
 
 
 def sha(path):
@@ -26,13 +30,15 @@ def main():
     parser.add_argument("--angles", type=int, default=192)
     parser.add_argument("--cells", type=int, default=128)
     parser.add_argument("--depth", type=int, default=15)
+    parser.add_argument("--target", choices=REFERENCES, default="53d")
     args = parser.parse_args()
-    if sha(args.reference) != ARCHIVE:
+    metric, archive = REFERENCES[args.target]
+    if sha(args.reference) != archive:
         raise ValueError("foreign reference archive")
     arc = T.Arc(args.arc)
     C.exact_at(arc)
     ref = J.Local(args.reference, arc)
-    if ref.sha != METRIC:
+    if ref.sha != metric:
         raise ValueError("foreign coefficient tensor")
     n = args.angles
     if n % 6 or n <= 2 * max(4, len(ref.ks) + 1):
@@ -90,7 +96,7 @@ def main():
                    visited=visited, deepest=deepest)
         report.append(row)
         print(json.dumps(row), flush=True)
-    result = dict(metric=ref.sha, reference_archive=sha(args.reference), source=sha(Path(__file__)),
+    result = dict(target=args.target, metric=ref.sha, reference_archive=sha(args.reference), source=sha(Path(__file__)),
                   arc=args.arc, angles=n, initial_cells=args.cells, full_v=[str(lo), str(hi)],
                   outer_v=[str(lo), str(cut)], charts=report)
     tmp = args.out.with_suffix(".tmp")
