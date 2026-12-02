@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**r436-seven：** [同53d真实256跨/19阶、1480 XYZ七步a291至629.307697ppm；自己的两整圈、嵌入、D<3.694723168和5%材料已付。R475排该准确保肩类的精确C²延拓，停止把此类当最终收敛路线，后继采用已实核a291新变rim。](notes/2026-12-02-2f975-fixed-last-rotational-shoulder-steps.md)
+
 **r436-six：** [同53d的5bf100后真实578变量六步至13a02d，六网2731.333→1643.958ppm；两完整圈全角全时负定及自身嵌入/D/材料/δE已付，自己的reach仍待。R475准确保肩排除继续适用。](notes/2026-12-02-2f975-fixed-r436-six-guarded-steps.md)
 
 **R476 对称限制：** [镜像环带引理](results/R476-mirror-annulus-excludes-essential-closed-asymptotic-curves.md)排有固定边到边经弧的负K环带内本质闭渐近线。固定与自由两线已加入真实C3双相通道及有限非镜像种子；不声称这对全部柔性机制必要，也不删混合Gram项。
