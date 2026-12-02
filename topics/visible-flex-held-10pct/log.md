@@ -420,3 +420,5 @@ canonical云5cd6环/c235肩/ea50物理，禁止混本地末字。root有理全�
 2026-12-02 17:52 UTC — Astra-held10-980f70e5-20261202：修复.github/workflows/held10-980f70e5-single-chart-mesh.yml，改用已核存在的原Debian13 Python3.12.16/glibc2.41环境并保存运行时，验证8节点微字差来源；数学源、目标、原f183/fe26/c434/3fc5的所有hash不改。失败原件和比较保留，主数值精化继续。
 
 2026-12-02 17:55 UTC — Astra-held10-980f70e5-20261202：继续修复同一mesh工作流的工件布局：运行时记录放在失败/最终包原目录内，不把额外顶层路径引入upload-artifact公共根，保持原trial/pair消费者的准确相对路径。源与物理输入hash仍全不变。
+
+2026-12-02 18:02 UTC — Astra-held10-980f70e5-20261202：登记原16–1024七档及真正512→1024相邻物理差，双矩阵从原decimal graph/material重建一致，源/输出/Actions来源保存；2048真组继续。另已决定释放keep帽非必要r0旋转夹持，在同一固定真cuff全域继续原方程精化。
