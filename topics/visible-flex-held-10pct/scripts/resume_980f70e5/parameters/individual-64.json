@@ -1,0 +1,187 @@
+{
+  "source": "3d4382671cb5301e742c7c7cc488b5cbf398801af0bb265dc5e4e9eb574a3997",
+  "dependencies": {
+    "rim_darboux_split": "47de046fb7f320d1e8664d7743f39823e2f9f8ddbb46661625f904b1309a04a5",
+    "verify_earned_rim_ratio": "b7991c4cc4ac960773b4e17c05c4d367b7f82847bf2fdb65dd9741ba5f80650e",
+    "verify_35d_rim": "eb4600da7daa2b6e56d7901fa177afdaf491adac871006dd885978a9df536e83"
+  },
+  "physical_45": "2f7c045b28bb116cfa881bef167a45f3212e91aa28d8af71e2154c742f380760",
+  "center": "7e6ea4c0747c634abebc0227fb8318ac6d27e016e76a1d1737020963687c4c0c",
+  "rows": [
+    {
+      "case": "half",
+      "field": "eb3fb1c1e6b6a414ae57f84525efa76c192ac7c2872b39299be21af885c5f9d9",
+      "measured_shoulder": "a3a241590e2d80035d880155b52064319ca727b2c4c7d34351cd0f02ff0beaf0",
+      "source_pair": "4ef5685df9470fb0c6177239402b7a3b5ad7244e4a29b8f9b34f5af7ca6f6709",
+      "actual_ratio_receipt": "f074896acc12c2060a3fa8f60b423424471d24881c7c96e35bdc7fc74b5a8c04",
+      "actual_axis": [
+        -7.485687868728302e-08,
+        -7.485687868728301e-08
+      ],
+      "whole_circle": [
+        7.485687868728301e-08,
+        7.485687868728302e-08
+      ],
+      "counterfactual": {
+        "all_affine": {
+          "axis": [
+            -6.016195541316273e-08,
+            -6.016195534729407e-08
+          ],
+          "error_upper": 3.29343237727972e-17,
+          "whole_circle": [
+            6.031193612724845e-08,
+            6.031593299941547e-08
+          ],
+          "ratio_certificate": "5f31e0e3648c90e1dd1b8e7ed247fcd054b295550d5882196f1468956379e777",
+          "subdivisions": 74
+        },
+        "only_64_actual": {
+          "axis": [
+            -7.425587087999198e-08,
+            -7.425587083797141e-08
+          ],
+          "error_upper": 2.1010282352091058e-17,
+          "whole_circle": [
+            7.425587083797141e-08,
+            7.425587087999198e-08
+          ],
+          "ratio_certificate": "2aca0a67c9e48bbd5c009633de7743f24ee23d9cdf6457f9382a5aad0ce0eb10",
+          "subdivisions": 37
+        },
+        "only_64_affine": {
+          "axis": [
+            -6.076502928114301e-08,
+            -6.076502920246013e-08
+          ],
+          "error_upper": 3.9341428210835416e-17,
+          "whole_circle": [
+            6.081474581673146e-08,
+            6.082021302883339e-08
+          ],
+          "ratio_certificate": "ddaa8ad7d310789762cc7bb2eed29d0931632200ccf5e8e7a4b944fa92317389",
+          "subdivisions": 74
+        }
+      },
+      "fraction_from_64_alone_lower": 0.9591009832936833,
+      "fraction_removed_by_reverting_64_lower": 0.9589603892517226
+    },
+    {
+      "case": "three-quarters",
+      "field": "af70915f49141e5fc1483572ad84707a8ce0b4cee9dae4cd4f8456732dd0dcd4",
+      "measured_shoulder": "4c280eb564262bddb41df29671896f18adc7a906171fbdb206a34e7b3411d238",
+      "source_pair": "b6f9566bba9761631aed6fcc45d6500daa7d32e3f64aabf72c954b403008202e",
+      "actual_ratio_receipt": "f7bcaa481d36ac628360fa70ab1c223144a82b6600ce79631850bd7b3551328d",
+      "actual_axis": [
+        -1.0858568011881828e-07,
+        -1.0858568011881827e-07
+      ],
+      "whole_circle": [
+        1.0858568011881827e-07,
+        1.0858568011881828e-07
+      ],
+      "counterfactual": {
+        "all_affine": {
+          "axis": [
+            -6.56313888838413e-08,
+            -6.563138877939447e-08
+          ],
+          "error_upper": 5.2223407712840586e-17,
+          "whole_circle": [
+            6.567182616589685e-08,
+            6.567705318347366e-08
+          ],
+          "ratio_certificate": "2028d4b16d3b98d75cc1d167d70d7a8c39486aad092698439e6f3dcf02b726d8",
+          "subdivisions": 75
+        },
+        "only_64_actual": {
+          "axis": [
+            -1.0670402263796892e-07,
+            -1.0670402253724996e-07
+          ],
+          "error_upper": 5.035947896641722e-17,
+          "whole_circle": [
+            1.0670402253724996e-07,
+            1.0670402263796892e-07
+          ],
+          "ratio_certificate": "c43bba5ebaf8eb1c68e9fe84701e7698993fda11b4b9f85a94b533a9a0f73465",
+          "subdivisions": 26
+        },
+        "only_64_affine": {
+          "axis": [
+            -6.7526589044886e-08,
+            -6.752658893676057e-08
+          ],
+          "error_upper": 5.4062706350265457e-17,
+          "whole_circle": [
+            6.752658893676057e-08,
+            6.752926781860235e-08
+          ],
+          "ratio_certificate": "711c7d84f4bb0c3b0d35bbbf4cf971a85fc4fd37d7426472724643e662945a8c",
+          "subdivisions": 58
+        }
+      },
+      "fraction_from_64_alone_lower": 0.9561939534481823,
+      "fraction_removed_by_reverting_64_lower": 0.955878674600503
+    },
+    {
+      "case": "29-of-32",
+      "field": "833d56c77dd40f55f1a9b7edefe4313f07c56f69b732e2f6f5b54f336ce855fd",
+      "measured_shoulder": "5ddbc422f7615e8032e372520001b278f46accbae9d21ff0badfab84d2b5f6da",
+      "source_pair": "e933e9c82179bba646239c5a8df5814c0fd761e2f68e2ba44d246521ad71611c",
+      "actual_ratio_receipt": "ebce3c415273d3435bbe0f3168d90fcde9aac5f659ec7b18e75661fdfe489827",
+      "actual_axis": [
+        -1.483099119652226e-07,
+        -1.4830991196522258e-07
+      ],
+      "whole_circle": [
+        1.4830991196522258e-07,
+        1.483099119652226e-07
+      ],
+      "counterfactual": {
+        "all_affine": {
+          "axis": [
+            -6.909449009988064e-08,
+            -6.9094490076803e-08
+          ],
+          "error_upper": 1.1538815420637917e-17,
+          "whole_circle": [
+            6.910739369998084e-08,
+            6.911315546330234e-08
+          ],
+          "ratio_certificate": "325fdbb15eb1d9c47b561a1377e4014090a1fbe6be37e54a8243d7d71cfc7a99",
+          "subdivisions": 70
+        },
+        "only_64_actual": {
+          "axis": [
+            -1.4470907790857128e-07,
+            -1.4470907785521618e-07
+          ],
+          "error_upper": 2.667754500844348e-17,
+          "whole_circle": [
+            1.4470907785521618e-07,
+            1.4470907790857128e-07
+          ],
+          "ratio_certificate": "6ecf1a8c22fa3efded6fcc631dd75192652bad99ae8030f41725645659a955a1",
+          "subdivisions": 22
+        },
+        "only_64_affine": {
+          "axis": [
+            -7.273190653689403e-08,
+            -7.27319064954581e-08
+          ],
+          "error_upper": 2.0717953288681827e-17,
+          "whole_circle": [
+            7.27319064954581e-08,
+            7.273190653689403e-08
+          ],
+          "ratio_certificate": "bd4d3473eb4714d228d6302be816af9f0626d9936e43a95bbda6569ba60e65b3",
+          "subdivisions": 50
+        }
+      },
+      "fraction_from_64_alone_lower": 0.9545437738354019,
+      "fraction_removed_by_reverting_64_lower": 0.9540819656907898
+    }
+  ],
+  "scope": "Endpoint counterfactuals preserve the measured annulus P32(Ca-b\u00b2) in all 33 rows and the entire observed opposite trace. Only the endpoint annulus slope coefficients are exchanged. These are finite boundary responses, without a claim of nonlinear full annulus realizability."
+}
