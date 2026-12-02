@@ -1,7 +1,7 @@
 {
   "identity": "First directed curvature requests at the returned physical shoulder peak and on a complete initial frontier",
   "source_script": "scripts/torsion_helix_true_graft_directed_shoulder_curvature.py",
-  "source_git_blob": "1458815455280153d10cd48b96325599a57b153f",
+  "source_git_blob": "6334f82788e61e5223f92176147f3307202dfaf2",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
@@ -155,5 +155,5 @@
     "result"
   ],
   "kind": "first-directed-actual-graft-curvature",
-  "scope": "Restore the accepted physical peak NPZ and all other eleven-input identities. Prove or leave unresolved the point/box curvature test on the real C2 graft, keep the canonical complete frontier, and retain the independent normal-ray and original-parent flags. This radius is one tenth of the certified whole diameter upper."
+  "scope": "Restore the accepted physical peak NPZ and all other eleven-input identities. Prove or leave unresolved the point/box curvature test on the real C2 graft, keep the canonical complete frontier, and retain the independent normal-ray and original-parent flags. This radius is one tenth of the certified whole diameter upper. A negative point records a rigorous lower bound for the actual absolute physical normal curvature and tests it against a fresh exact two-label lower for this graft's own diameter, with no second Gibbs query."
 }
