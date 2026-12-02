@@ -190,8 +190,9 @@ class Check:
         if g<=0 or disc<=0:return None
         foot=lower_sqrt(disc,58)
         radius=2*E/(g+foot)
-        if foot<=0 or radius>=self.rho:return None
-        return up(radius),lo(foot)
+        recorded_radius,recorded_foot=up(radius),lo(foot)
+        if recorded_foot<=0 or recorded_radius>=self.rho:return None
+        return recorded_radius,recorded_foot
 
 
 def main():
