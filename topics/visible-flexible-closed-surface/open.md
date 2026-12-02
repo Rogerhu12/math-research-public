@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**R477 新固定完整输入：** [实际三扇非平面rim与六步时空场](results/R477-nonplanar-rims-and-a-new-complete-fixed-metric.md)已付闭C²、自己的全时嵌入/D/材料/δE；新g89388不再变化。后继C3双相/五真时间列及离网曲率恢复持续，自己的完整管/Gram仍待。
+
 **b11c-stream：** [同b11c闭返fb822再4+5实际低内存步至4fde7f；自己D≤3.684582707357、材料比≥.053141748878、δE≥.070382228033。第8独网K2.71829305仍有限；短弦639604对所构路径仅数值积分，不替全对全时reach。](notes/2026-12-02-2f975-closure-streamed-contacts-and-chord-probes.md)
 
 **b708-gauss：** [b708纯Rayleigh四步f456到14.461543ppm却使Gauss冲突变坏；独立同时Gauss支两步1975到15.417370ppm并降四个几何量，加52通道一实步e08c至15.4009142ppm。各场均值g随场变，所有未读中止步骤不计入，非固定收敛。](notes/2026-12-02-2f975-structure-signed-rayleigh-and-gauss-joint.md)
