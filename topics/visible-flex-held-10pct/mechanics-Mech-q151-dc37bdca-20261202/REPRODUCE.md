@@ -653,3 +653,24 @@ python scripts/amplitude_folds_4f20805d.py \
 `scripts/amplitude_source_section_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --ordinal 200 --order 4 --nt 256 --max-steps 1 --hvp-count 0 --out "$Q151_OUT/original-section"` 是备用的原源跨度单截面修正。它保持原K17场、材料环、整体登记和变换矩阵，使用原源积分的真实能量与梯度验收下降；原紧凑积分Hessian仅决定试探方向。一次步长或少数HVP试探不构成平衡/全空间稳定性验收。冻结的最小参数为 `parameters/free_shell_H060_source_section_4f20805d.json`，当前只备好入口，先等已提交的四格积分诊断及96级修正结果决定是否执行。
 
 高阶折叠若到时限，原作业的求解step上限为310分钟、整job上限350分钟，随后始终执行数组工件与小回执保存；这与接触/联合路径入口自带的300分钟预算不同。`scripts/amplitude_fold_resume_4f20805d.py` 先核实际部分工件的ZIP、每个成员、原始数组载荷、截面键及原缓存签名，只有明确加 `--resume-solve` 才用原 `fa0a95e4e175de96e00964c071820d20b799863f` 源码和完整原argv续算。工件号及两个SHA必须取实际回执，不能预填；成功的原fold拒绝被这一路径重复求解。K21的实际签名是 `84a3fa9443b49c7cb64c`，K25的原设置签名复算为 `e16c6686387666b29c45`；后者只是恢复目录身份，不是已经返回的K25物理结果。
+
+#### 两条固定指距L2的实际超时检查点
+
+第十批冻结于 `parameters/extension_jobs_4f20805d_tenth.json`（`dc34910e9422632014180239bddc613ca41d575f`），活动请求提交 `adc76289a94a96450ba356c700ade0ec2e60caf8` 对应运行46978155586。它接续原运行46926975423的两条固定指距循环，并独立读取已完成的K21折叠场；提交请求不表示计算已完成。
+
+原自由下端已保存129/145个加载态，最后为回程80°；同步端已保存87/145个，最后为回程290°。两者都是原300分钟预算耗尽，尚无松手态和独立读场。各自真实ZIP、NPZ、11个原始数组摘要、冻结源码和未决谱索引列在 `parameters/contact_resume_parents_4f20805d.json`。只对已完整保存的两条去程作比较，可执行 `python scripts/contact_partial_outward_4f20805d.py --out "$Q151_OUT/fixed-outward" --verify-directory results`；其结果不能冒称完整循环。
+
+```bash
+python scripts/contact_resume_4f20805d.py \
+  --case contact-h060-fixed-free-L2 \
+  --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" \
+  --out "$Q151_OUT/fixed-free-resumed"
+python scripts/contact_resume_4f20805d.py \
+  --case contact-h060-fixed-sync-L2 \
+  --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" \
+  --out "$Q151_OUT/fixed-sync-resumed"
+```
+
+加 `--verify-only` 只恢复实际父包并回放末态，不作新优化。入口 `d8b8e19184211003a8082413bf1436c8fdc5e513` 按原目录恢复8107bf的8份工程Python和14份必要上游模块，保持原物理参数、源码、角度顺序和既有稳定性标记。旧生产程序本身支持从保存历史长度接续；新入口不使用只读的 `--replay-from` 代替续算。原来的路径参数在历史metadata中保留，执行所用临时目录可迁移。完成后逐位核对全部旧位移/指位移前缀，并要求145个加载态加全部实际释放态的独立读回逐项匹配。此前未收敛的谱不会因续算结束自动变为稳定。
+
+同批的K21只读参数来自 `parameters/free_shell_fold_K21_readback_4f20805d.json`：恢复原774截面中的唯一实际中心场，在96×256和192×512重新积分，并核验原始系数、约束及预条件身份。它不再次求解已完成的K21折叠。第八批材料滑移回执返回后，应再用当前 `contact_material_phase_summary_4f20805d.py` 做一次小汇总，以应用 `d7da6fde` 新增的直接原几何SHA检查；只重做汇总，不重复原物理积分。
