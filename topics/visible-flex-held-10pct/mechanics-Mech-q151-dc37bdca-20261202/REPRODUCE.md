@@ -603,3 +603,17 @@ python scripts/amplitude_folds_4f20805d.py \
 - `scripts/contact_material_archive_4f20805d.py --cache "$CACHE" --grid-dir "$GRID" --out "$OUT"` 从已签名的L1真实释放场重建两均匀积分级和原源分段积分，并调用 `contact_material_phase_summary_4f20805d.py` 生成汇总JSON/CSV。对原观察、实际父状态、原模块、几何输入和新脚本分别记录哈希。该过程是材料滑移方向的给定场积分，不求新的释放终态。
 
 第六与第七批分别冻结在 `parameters/extension_jobs_4f20805d_sixth_rules.json`、`parameters/extension_jobs_4f20805d_seventh.json`；已观察到运行46952928086和46953509948，仍需按各自实际输出判断是否完成。源码存在、请求已提交、作业排队以及程序退出成功，均不能替代2%或驻点验收。原平均位置及倾角受控的L1/L2数值保留，严格轴角模型另记来源和结果，见 `notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md`。
+
+
+#### 已提交的第八、九批与接触姿态读回
+
+第八批 `parameters/extension_jobs_4f20805d_eighth.json` 对应源码 `9128d0484613d67251596bd28d8040bcc888f9ef`、运行46957360340。其八项分别核验Python轴角导数、四厚度自然场的水平刚体逃逸间隙、实际90°保存场的严格轴角松弛接口、嵌套小空间传场、七个固定幅值及四个方位态的细积分平衡修正、原材料滑移读回的恢复，以及真实H150/0.6 mm K17路径的五张临时判定图。渲染入口读取实际JSON和哈希；图标记PROVISIONAL，并不增加收敛证据。严格轴角单点接口关闭全谱，它不是完整循环或耦合稳定性验收。
+
+第九批 `parameters/extension_jobs_4f20805d_ninth.json` 的实际生产源码是 `d8fce4dce6a9a3093fc83fe2d9fc30ba77ff7826`，运行46960928130。冻结参数的独立命名副本在后续提交 `92c8288b871929289dfa548880109ce42dca375c` 中保存；生产运行以自身活动参数的SHA-256为准。两项均只读真实保存场：
+
+- `scripts/amplitude_quadrature_axes_4f20805d.py` 保持原系数、原材料环、原登记和预条件映射不变，对48×128、96×128、48×256、96×256四套积分比较投影残余力，分别定位经向、角向及二者的相互作用。
+- `scripts/free_fixed_thickness_4f20805d.py` 从实际30°与90°半幅态读取同一材料场，在同一96×256/G4积分上独立重算五个厚度的本构权重；它验证固定场的 $h$、$h^3$ 关系，不把重加权当成另一个厚度的松弛解。
+
+`scripts/contact_yaw_endpoints_4f20805d.py` 是后续严格轴角输出的只读终态检查：使用实际保存的刚体矩阵Q、平移、材料场和父状态，分别报告回到自然A的配准误差、倾角、两种轴角、精确赤道谐波与其近零相位不确定性，以及双球接触的力矩平衡恒等式。该脚本后于第八批源码提交，不能把其存在算成第八批已执行它。旧 `contact_geometry_4f20805d.py` 的实验室接触斑读取假定Q=Rzθ、平移为零；倾斜或横移的严格轴角场必须先按实际Q和位移转换球心、法向、剖面及手指合力，再用对应读回。详见 `notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md`。
+
+截至2026-12-03 04:25（Asia/Taipei），上述两批仍在排队，没有把请求参数、初值或预计输出登记成数值结果。
