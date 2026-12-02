@@ -73,6 +73,8 @@
 
 ## 新增结论
 
+- [R466：逐偏移面嵌入与无焦点推出整法管](results/R466-separate-parallel-embeddings-give-a-normal-tube.md)：正单位法速及局部逆推出全部偏移有界域严格套叠，各叶可使用不同辅助投影中心；连续偏移仍须全覆盖。
+
 - [R467：完整共形三标记族及其内禀正则集障碍](results/R467-conformal-waist-and-intrinsic-mark-obstruction.md)：自身reach/D>.100267、材料比>.053108、δE>0和等面积准确；纯Möbius平移不能全时精确等距，须真实改像。
 
 - [R465：三真实闭返族自身的最小宽度图像分离](results/R465-minimum-width-separation-of-closed-returns.md)（已证明，未完整等距/嵌入）：对20f82b15、c9aedfcb、982bb3d1各自全初面与96真末点，完整方向有向网给δE/D分别≥.028590593696、.015954892974、.021121553317；宽度的全E(3)不变性和Hausdorff二Lipschitz涵盖任意反射/旋转/平移，不借父几何。全时嵌入、reach及1ppm另待。
