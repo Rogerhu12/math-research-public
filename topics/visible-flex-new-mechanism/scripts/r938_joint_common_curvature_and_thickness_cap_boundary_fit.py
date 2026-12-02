@@ -80,6 +80,69 @@ class CommonMetric:
             vals.append(np.stack(cols,axis=-1).reshape(shape+(5,)))
         return np.stack(vals)
 
+    def vertical_rule(self,v,order):
+        # This partition belongs to the fixed physical reference, independently
+        # of the BVP collocation. Always resolve both 2epsilon shoulders.
+        v=np.asarray(v); shape=v.shape; distances=self.old.far-v.ravel()
+        grid=np.unique(np.r_[0.,distances,np.linspace(0,self.length,65),
+              self.old.far-self.old.edges[(self.old.edges>=self.old.outer)&(self.old.edges<=self.old.far)]])
+        ab,wt=leggauss(order); width=np.diff(grid)
+        qv=self.old.far-(grid[:-1,None]+.5*width[:,None]*(ab+1))
+        return self.precompute(qv)[1],wt,width,np.searchsorted(grid,distances),shape
+
+    def z_values(self,rule,controls):
+        slopes,wt,width,ids,shape=rule
+        v=slopes@np.r_[1.,controls]
+        ar=.5*width*(np.sqrt(1-v*v)@wt)
+        val=np.r_[0.,np.cumsum(ar)]
+        return base.old.H+base.old.D_STRAIGHT+base.old.LENGTH+val[ids].reshape(shape)
+
+    def check_frozen_position(self,c):
+        """Global-point finite differences and recentered high-resolution
+        finite differences of physical position increments. Neither method
+        inserts the prescribed second derivative into the measured answer."""
+        v0,v1=self.old.outer,self.old.far
+        regular=np.linspace(v0+.001,v1-.001,119)
+        # All stencils stay on one side of a join; sample every interior part.
+        blocks=[('regular',regular,1e-4),('inner_shoulder',
+              self.old.switch[1]+base.EPS*np.linspace(-.92,.92,159),base.EPS/64),
+              ('outer_shoulder',self.old.switch[2]+base.EPS*np.linspace(-.92,.92,159),base.EPS/64)]
+        out={}
+        pars=np.r_[1.,c]; q,w=leggauss(48)
+        for label,v,h in blocks:
+            pos=v[:,None]+h*np.arange(-2,3)
+            p,dp,ddp=self.precompute(v)@pars
+            sy=np.sqrt(1-dp*dp)
+            target_first=np.column_stack((dp,-sy))
+            target_second=np.column_stack((ddp,dp*ddp/sy))
+            radial=self.precompute(pos)[0]@pars
+            zs=[self.z_values(self.vertical_rule(pos,o),c) for o in (12,24,48)]
+            absolute=np.stack((radial,zs[-1]),axis=-1)
+            d=h*np.arange(-2,3)
+            # Position differences through integration in coordinates centered
+            # at each physical point avoid O(eps_machine/h²) cancellation.
+            nodes=v[:,None,None]+d[None,:,None]*(q+1)/2
+            slopes=self.precompute(nodes)[1]@pars
+            local=np.stack((slopes,-np.sqrt(1-slopes**2)),axis=-1)
+            local=.5*d[None,:,None]*np.einsum('inqc,q->inc',local,w)
+            def evaluate(P):
+                first=(P[:,0]-8*P[:,1]+8*P[:,3]-P[:,4])/(12*h)
+                second=(-P[:,0]+16*P[:,1]-30*P[:,2]+16*P[:,3]-P[:,4])/(12*h*h)
+                return dict(first=np.max(abs(first-target_first),axis=0).tolist(),
+                            second=np.max(abs(second-target_second),axis=0).tolist())
+            out[label]=dict(h=h,position_nodes=len(v),global_z_12_24=float(np.max(abs(zs[0]-zs[1]))),
+                global_z_24_48=float(np.max(abs(zs[1]-zs[2]))),
+                represented_delta_vs_recentered=np.max(abs(absolute-absolute[:,2,None]-local),axis=(0,1)).tolist(),
+                global_double_position_finite_difference=evaluate(absolute),
+                recentered_position_finite_difference=evaluate(local))
+        v=np.unique(np.r_[np.linspace(v0,v1,97),self.old.edges[(self.old.edges>=v0)&(self.old.edges<=v1)]])
+        ab,ws=leggauss(48); width=np.diff(v); nodes=v[:-1,None]+width[:,None]*(ab+1)/2
+        force=-(self.precompute(nodes)[2]@pars)
+        moments=[float(np.sum(.5*width*(quantity@ws))) for quantity in (force,(v1-nodes)*force)]
+        out['independent_closure_moments']=dict(measured=moments,
+                      residual=[moments[0]-self.a,moments[1]-(self.p0+self.a*self.length-1)])
+        return out
+
     def schedule(self,c):
         x=np.linspace(self.old.outer,self.old.far,361)
         p,dp,ddp=self.precompute(x)@np.r_[1.,c]
@@ -146,20 +209,16 @@ class Material:
         self.ez=np.zeros_like(self.er); self.ez[:,2]=1
         d=self.t[self.mask]-base.old.LENGTH
         self.values=metric.precompute(self.old.far-d)
-        lo=np.r_[0.,d[:-1]]
-        self.width=d-lo
-        nodes=lo[:,None]+.5*self.width[:,None]*(Q+1)
-        self.quad=metric.precompute(self.old.far-nodes)[1]
+        self.zrule=metric.vertical_rule(self.old.far-d,12)
 
     def K(self,controls):
         p,_,ddp=self.values@np.r_[1.,controls]
         return -ddp/p
 
     def source(self,controls):
-        a=np.r_[1.,controls]; p,pv,pvv=self.values@a; vel=self.quad@a
-        if np.max(abs(pv))>=1 or np.max(abs(vel))>=1:
-            raise ValueError('invalid physical meridian in certified control box')
-        z=base.old.H+base.old.D_STRAIGHT+base.old.LENGTH+np.cumsum(.5*self.width*(np.sqrt(1-vel**2)@W))
+        a=np.r_[1.,controls]; p,pv,pvv=self.values@a
+        if np.max(abs(pv))>=1: raise ValueError('invalid physical meridian in certified control box')
+        z=self.metric.z_values(self.zrule,controls)
         sy=np.sqrt(1-pv**2); er=self.er; et=self.et; ez=self.ez
         scale=lambda v,f:v[:,None,None]*f[None,:,:]
         X=scale(p,er)+scale(z,ez); U=scale(p,et); T=scale(-pv,er)+scale(sy,ez)
@@ -280,8 +339,29 @@ def main():
                 batch[s]=(base_all[s][:,ix][:,:,iu]+field[:,:,:,:,0],field[:,:,:,:,1:])
             vals=np.r_[.86,np.zeros(3+k)]
             lo=np.r_[.72,-np.ones(3),-2*np.ones(k)]; hi=np.r_[1.,np.ones(3),2*np.ones(k)]
-            hist=[]
+            hist=[]; checkpoints=0
+            def save_progress(candidate,stage,kind,objective):
+                nonlocal checkpoints
+                weights=seed+directions@candidate[4:]
+                final=dest/'retained_common_curvature_fit.npz'
+                temp=dest/'retained_common_curvature_fit.tmp.npz'
+                np.savez_compressed(temp,geometry=candidate[:4],weights=weights,
+                        search_direction_coefficients=candidate[4:],stage=stage,objective=objective,n=n)
+                temp.replace(final)
+                checkpoints+=1
+                status=dict(n=n,stage=stage,kind=kind,objective=float(objective),
+                       geometry=candidate[:4].tolist(),updates=checkpoints,elapsed_ns=time.perf_counter_ns()-start,
+                       checkpoint=final.name,sha256=hashlib.sha256(final.read_bytes()).hexdigest())
+                progress=Path(args.output).with_suffix('.progress.json')
+                scratch=progress.with_suffix('.tmp'); scratch.write_text(json.dumps(status,indent=2)+'\n'); scratch.replace(progress)
+                # A partial job retains an honest machine-readable receipt and
+                # the last real physical fields even before dense validation.
+                if not result['levels']:
+                    partial=dict(result,partial_fit=status)
+                    mainout=Path(args.output); tmpout=mainout.with_suffix('.tmp')
+                    tmpout.write_text(json.dumps(partial,indent=2)+'\n'); tmpout.replace(mainout)
             for stage in range(2):
+                best=[float('inf')]
                 ini,ortho=mesh.source(vals[:4])
                 active={s:ordered_pairs(trial(ini,ortho,b,vals[4:])[0][0],
                         trial(ini,ortho,b,vals[4:])[-1])[1] for s,b in batch.items()}
@@ -296,16 +376,23 @@ def main():
                         budget=curvature_budget(jets,norm,mesh.mask,mesh.K(v[:4]))
                         rows.append(np.r_[err.ravel(),1.8*curve.ravel(),1.5*rank.ravel(),1.5*budget.ravel(),
                                           3*np.maximum(0,chords/BTHICK-1)])
-                    return np.concatenate(rows)
+                    residuals=np.concatenate(rows)
+                    score=float(np.mean(residuals**2))
+                    if np.isfinite(score) and score<best[0]*(1-1e-4):
+                        best[0]=score
+                        save_progress(v,stage,'retained evaluated physical state',score)
+                    return residuals
                 oldres=residual(vals)
                 fit=least_squares(residual,vals,bounds=(lo,hi),max_nfev=args.fit_evals,
                      tr_solver='lsmr',ftol=2e-7,gtol=2e-7,xtol=2e-7,diff_step=2e-5)
                 vals=fit.x
+                save_progress(vals,stage,'accepted least-squares state',float(np.mean(fit.fun**2)))
                 hist.append(dict(stage=stage,nfev=fit.nfev,initial_rms=float(np.sqrt(np.mean(oldres**2))),
                                  final_rms=float(np.sqrt(np.mean(fit.fun**2))),message=fit.message))
             choice=vals[:4].copy(); actual=seed+directions@vals[4:]; info['optimizer']=hist
         info['fixed_geometry_controls']=choice.tolist(); info['physical_coefficients']=actual.tolist()
         info['fixed_K_schedule']=metric.schedule(choice)
+        info['independent_frozen_position']=metric.check_frozen_position(choice)
         allx=np.arange(len(t)); allu=np.arange(n); mesh=Material(grid,metric,allx,allu)
         surface,ot=mesh.source(choice)
         keep_ids=np.unique(np.linspace(0,len(t)-1,6).round().astype(int))
