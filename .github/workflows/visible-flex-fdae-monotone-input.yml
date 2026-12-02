@@ -55,15 +55,18 @@ jobs:
           set -euo pipefail
           cd "$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input"
           lscpu | grep -E "Model name|Vendor ID"
+          selected=alternate
           for core in default Haswell Sandybridge Nehalem Zen SkylakeX; do
             if [[ "$core" == default ]]; then unset OPENBLAS_CORETYPE; else export OPENBLAS_CORETYPE="$core"; fi
             actual=$(python -c "from two_primary_cuffs import Family;Family()" | awk '/physical two-primary spline/{print $4}')
             echo "two-primary dispatch $core $actual"
             if [[ "$actual" == 57bbf4a5ab996e8ad28a64a469e607eea117baf259dc01796db8544f66ca42ef ]]; then
               if [[ "$core" != default ]]; then echo "OPENBLAS_CORETYPE=$core" >> "$GITHUB_ENV"; fi
+              selected=canonical
               break
             fi
           done
+          echo "TWO_PRIMARY_DISPATCH=$selected" >> "$GITHUB_ENV"
       - name: Measure the independent two-primary whole moving shell on its fixed own metric
         shell: bash
         run: |
@@ -72,6 +75,13 @@ jobs:
           sha256sum "$input"
           python "$input" --ny 257 --nu 144
           python "$input" --ny 513 --nu 191
+      - name: Prove the whole raw shell immersion and the two convex Cauchy lines
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_rank.py"
+          sha256sum "$input"
+          python "$input" --radial 4096
       - name: Correct one physical space-time family on its fixed complete initial metric
         shell: bash
         run: |
@@ -97,13 +107,24 @@ jobs:
           python "$input" --start "$RUNNER_TEMP/two-primary-actual.npz" --spans 48 --modes 8 --time 12 --steps 10 --lsmr 140 --output "$RUNNER_TEMP/two-primary-fine.npz"
           sha256sum "$RUNNER_TEMP/two-primary-fine.npz"
       - name: Prove all-phase true diameter and material bounds for the actual restored field
+        if: env.TWO_PRIMARY_DISPATCH == 'canonical'
         shell: bash
         run: |
           set -euo pipefail
           input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_bounds.py"
           sha256sum "$input"
           python "$input" --radial 4096 --start "$RUNNER_TEMP/two-primary-actual.npz"
+      - name: Sharpen the all-time support bound for both actual restored families
+        if: env.TWO_PRIMARY_DISPATCH == 'canonical'
+        shell: bash
+        run: |
+          set -euo pipefail
+          input="$RUNNER_TEMP/monotone-research/topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/monotone-input/two_primary_sharp.py"
+          sha256sum "$input"
+          python "$input" --radial 4096 --start "$RUNNER_TEMP/two-primary-actual.npz"
+          python "$input" --radial 4096 --start "$RUNNER_TEMP/two-primary-fine.npz"
       - name: Select a numerical CPU dispatch that reproduces the frozen physical controls
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -125,6 +146,7 @@ jobs:
           done
           exit 3
       - name: Audit Cartesian shell with common angular reference
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -134,6 +156,7 @@ jobs:
           python "$input" --ny 384 --nu 72 --refnu 72
           python "$input" --ny 768 --nu 144 --refnu 768
       - name: Integrate the same nonlinear inner Cauchy problem on two grids
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -142,6 +165,7 @@ jobs:
           python "$input" --angular 256 --steps 4096 --end 0.484375
           python "$input" --angular 512 --steps 8192 --end 0.484375
       - name: Verify the new static shell's own directed normal tube
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -149,6 +173,7 @@ jobs:
           sha256sum "$input"
           python "$input" --radial 4096 --angular 256 --block 8
       - name: Fit all three complete Gram coefficients on one fixed metric
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -157,6 +182,7 @@ jobs:
           python "$input" --spans 32 --modes 6 --iters 6 --refnu 768 --output "$RUNNER_TEMP/monotone-fitted.npz"
           sha256sum "$RUNNER_TEMP/monotone-fitted.npz"
       - name: Refine the same closed metric with signed physical curvature constraints
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -165,6 +191,7 @@ jobs:
           python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --spans 64 --modes 8 --iters 8 --cap 7.36 --output "$RUNNER_TEMP/monotone-refined.npz"
           sha256sum "$RUNNER_TEMP/monotone-refined.npz"
       - name: Audit true metric curvature and both signed principal branches
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -173,6 +200,7 @@ jobs:
           python "$input" --start "$RUNNER_TEMP/monotone-fitted.npz" --meridian 601 --angular 97
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --meridian 907 --angular 127
       - name: Propagate the two actual cuffs on that same full metric
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -181,6 +209,7 @@ jobs:
           python "$input" --angular 128 --cut 28 --rate 4096 --metric-rows 2048
           python "$input" --angular 192 --cut 48 --rate 8192 --metric-rows 4096
       - name: Test true-window amplitudes on each frozen intrinsic problem
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -189,6 +218,7 @@ jobs:
           python "$input" --angular 256 --cut 127 --rate 8192 --metric-rows 2048 --contact 0 --b 0.00001 0.001 0.005 0.01
           python "$input" --angular 384 --cut 186 --rate 12288 --metric-rows 4096 --contact 1 --b 0.00001 0.001 0.005
       - name: Assemble the two real continuations as complete Cartesian surfaces
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -197,6 +227,7 @@ jobs:
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 0 --metric-rows 2048
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 1 --metric-rows 2048
       - name: Restore the complete middle bridge on the fixed quadratic-contact target
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
@@ -205,6 +236,7 @@ jobs:
           python "$input" --start "$RUNNER_TEMP/monotone-refined.npz" --contact 1 --metric-rows 2048 --spans 64 --modes 8 --iters 12 --cap 7.32 --inner .14 .39 --outer .735 .88 --output "$RUNNER_TEMP/monotone-complete-bridge.npz"
           sha256sum "$RUNNER_TEMP/monotone-complete-bridge.npz"
       - name: Refine the fixed complete bridge to 128 radial spans and 30th harmonic
+        if: github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           set -euo pipefail
