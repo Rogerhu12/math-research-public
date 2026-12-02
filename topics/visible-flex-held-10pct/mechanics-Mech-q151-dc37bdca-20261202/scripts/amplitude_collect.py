@@ -196,8 +196,31 @@ def compare(rows, ref):
             g.update(previous_receipt_id=prev["receipt_id"], previous_level=prev["level"])
             metrics = FIELDS + ("torque_Nmm", "dU_dC_N" if key[2]=="fixed" else "C_mm")
             statuses = []
+            same_readback_grid = all(prev.get("native_"+k) is not None and
+                                     prev.get("native_"+k)==r.get("native_"+k)
+                                     for k in ("native_gauss_order","n_angle"))
+            g["same_native_readback_grid"] = same_readback_grid
             for m in metrics:
                 a,b = prev.get(m),r.get(m)
+                if m!="C_mm":
+                    # Keep compact-grid differences separate. The formal gate
+                    # requires observations on a shared original-span grid.
+                    coarse_solver = prev.get("solver_"+m,a)
+                    fine_solver = r.get("solver_"+m,b)
+                    if coarse_solver is not None and fine_solver is not None:
+                        if abs(fine_solver)>floor_value(m,r,ref):
+                            g[m+"_solver_grid_relative_diag"] = abs(fine_solver-coarse_solver)/abs(fine_solver)
+                    if m in FIELDS:
+                        common = all(m in v["native_fields"] for v in (prev,r))
+                    else:
+                        common = all("native_dU_dqx_N" in v and "native_dU_dqy_N" in v for v in (prev,r))
+                    if m=="torque_Nmm" and key[2]!="fixed":
+                        common = common and prev.get("native_torque_scope")==r.get("native_torque_scope")
+                    if not common or not same_readback_grid:
+                        status = "no_common_native_readback"
+                        g[m+"_gate"] = status
+                        statuses.append(status)
+                        continue
                 status = "missing"
                 if a is not None and b is not None and math.isfinite(a) and math.isfinite(b):
                     g[m+"_abs_diff"] = abs(b-a)
@@ -317,6 +340,22 @@ def curve_summary(rows, ref):
             dU = peak["U_J"] - first["U_J"]
             unit = ref*(h/.6)**3
             increments = [b["U_J"]-a["U_J"] for a,b in zip(ordered,ordered[1:])]
+            # A rise above the initial endpoint and a rise out of a lower
+            # intermediate well are different observables on sampled states.
+            energy_roundoff = 64*sys.float_info.epsilon*max(abs(r["U_J"]) for r in ordered)
+            rises = any(v>energy_roundoff for v in increments)
+            falls = any(v<-energy_roundoff for v in increments)
+            sampled_trend = ("both_rises_and_falls" if rises and falls else "rises" if rises
+                             else "falls" if falls else "flat_at_machine_scale")
+            low = first
+            uphill = 0.
+            from_fraction = to_fraction = None
+            for obs in ordered[1:]:
+                rise = obs["U_J"]-low["U_J"]
+                if rise>uphill+energy_roundoff:
+                    uphill,from_fraction,to_fraction = rise,low["fraction"],obs["fraction"]
+                if obs["U_J"]<low["U_J"]:
+                    low = obs
             free_stationary = last.get("native_gauge_only_stationary_at_tolerance")
             full_scope = ("not_stationary_at_native_tolerance" if free_stationary is False else
                           "stationary_requires_gauge_only_spectrum" if free_stationary is True else
@@ -331,6 +370,9 @@ def curve_summary(rows, ref):
                        zero_amplitude_B_rms_roundoff_scale_mm=last.get("native_B_rms_roundoff_scale_mm"),
                        zero_amplitude_B_distance_gate=last.get("B_registered_rms_gate","unavailable"),
                        sampled_climb_above_full_lobe_J=dU,
+                       sampled_energy_trend_full_to_zero=sampled_trend,
+                       largest_sampled_uphill_from_prior_low_J=uphill,
+                       uphill_from_fraction=from_fraction,uphill_to_fraction=to_fraction,
                        climb_membrane_change_J=peak["Um_J"]-first["Um_J"],
                        climb_bending_change_J=peak["Ub_J"]-first["Ub_J"],
                        sampled_peak_fraction=peak["fraction"],
