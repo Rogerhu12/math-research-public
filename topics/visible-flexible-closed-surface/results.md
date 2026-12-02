@@ -67,3 +67,5 @@
 - [R9023：五条真正变号纬圈的精确K/K_y修正与厚度保持](results/R9023-five-true-parabolic-circles-with-reach.md)（已证明）：原固定g五个严格唯一根、全角非特征和秩一曲率界；ea21闭C²实体保一jet精确匹配K及径导数，充分小截断仍reach>.1258275、D<1.257、材料>5%及δE>0。未指定有效截断宽或全域Gram下降。
 
 - [R9024：三阶d743真实闭壳的自身全管和材料位移](results/R9024-cubic-resonant-closed-field-own-normal-tube.md)（已证明）：两独立均值支付共振三谐端量，实际256片实体精确C²闭合，自己的2048×192全管给D<1.260941、reach>.12642689、材料>.05756D及δE>0。新完整g0固定后有限相位Gram峰.006699；没有完整等距或收敛结论。
+
+- [R9026：原R9009真零圈的非平面闭Cauchy数据与全角曲率界](results/R9026-original-central-closed-cauchy-circle.md)（已证明）：独立有向原g输入、完整整数Frenet误差预算和半周期反射闭合；真实嵌入空间圈、秩一主曲率<7.091、共同正宽等距有边环带。全域闭返、全时几何及一ppm仍未付。

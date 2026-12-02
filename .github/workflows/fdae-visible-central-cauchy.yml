@@ -7,6 +7,7 @@ on:
       - .github/workflows/fdae-visible-central-cauchy.yml
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/central_speed_consumer.py
       - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/central_m6_consumer.py
+      - topics/visible-flexible-closed-surface/Astra-visible-flex-fdae9923-20261202/central_m3_consumer.py
 permissions:
   contents: read
 concurrency:
@@ -53,7 +54,7 @@ jobs:
           for name in files:
               raw=subprocess.check_output(["git","-C",str(repo),"show",source+":"+owner+"/resonant-torus/"+name]);(work/name).write_bytes(raw)
           hashes={}
-          names=("central_m6_consumer.py","central_speed_consumer.py")
+          names=("central_m6_consumer.py","central_speed_consumer.py","central_m3_consumer.py")
           for name in names:
               raw=subprocess.check_output(["git","-C",str(repo),"show",event+":"+owner+"/"+name]);(work/name).write_bytes(raw);hashes[name]=hashlib.sha256(raw).hexdigest()
           print(json.dumps(dict(source_commit=source,consumer_commit=event,source_hashes=hashes,retained_arrays="none")),flush=True)
