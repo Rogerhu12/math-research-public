@@ -67,6 +67,7 @@ def main():
     parser.add_argument('--spectral-cap',type=float)
     parser.add_argument('--trust',type=float,default=.25)
     parser.add_argument('--s-floor',type=float)
+    parser.add_argument('--g-floor',type=float,help='Lower support-gap guard in design units; omit to require no loss at the center.')
     parser.add_argument('--advance',type=float,default=.5)
     parser.add_argument('--goal-floor',type=float,default=.9)
     parser.add_argument('--rim-acceptance',choices=('affine','corrected'),default='corrected')

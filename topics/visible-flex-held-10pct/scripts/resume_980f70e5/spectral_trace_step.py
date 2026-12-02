@@ -211,7 +211,11 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
                 C.add(-derivative*scale, base, t=-norm)
     # Keep the material-axis displacement witness to first order.
     dG = np.r_[np.zeros(q-m),packet['support_gap_height_jacobian']]*scale
-    C.add(-dG, 0.)
+    requested_g_floor=getattr(options,'g_floor',None)
+    g_floor=receipt['actual_G'] if requested_g_floor is None else requested_g_floor
+    if not np.isfinite(g_floor) or g_floor>receipt['actual_G']:
+        raise ValueError('The selected lower support guard excludes the actual base')
+    C.add(-dG, receipt['actual_G']-g_floor)
     base = shape['base_S_K_X_Y_Z_D'].reshape(-1,6)
     dS = shape['dS'][:,:,cols].reshape(-1,q)*scale
     dB = shape['dshape_X_Y_Z'][:,:,:,cols].reshape(-1,3,q)*scale
@@ -340,7 +344,7 @@ def guard_step(model, background, x, y, v, H, shape, tang, packet, receipt, opti
                 fixed_window_coefficients=not vary_metric,spectral_cap=options.spectral_cap,darboux_rim=options.darboux_rim,
                 rim_acceptance=options.rim_acceptance if rim is not None else None,
                 corrected_rim_independent_budget_verified=False,
-                minimum_sampled_S_guard=float(s_floor),height_basis=32,radial_samples=len(off),angles=ANGLE_COUNT,
+                minimum_sampled_S_guard=float(s_floor),minimum_predicted_G=float(g_floor),height_basis=32,radial_samples=len(off),angles=ANGLE_COUNT,
                 offband_physical_frequencies=[2*(m+1),4*m],signed_top8_radial_frequencies=[2*(m-7),2*m],
                 initial=dict(offband_rms_max=rms0,top8_radial_max=radial0,sampled_min_S=float(base[:,0].min()),
                              sampled_max_K=float(base[:,1].max()),G=receipt['actual_G']),
