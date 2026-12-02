@@ -330,3 +330,9 @@
 - [保留完整近stadium腰和两真极盘的一次静态Gauss问题](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md)，[首完整非Fourier实际源](scripts/r938_one_static_near_stadium_cap_with_exact_Codazzi_and_true_disk.py)：所有Codazzi由真实积分/全π逆构造，κ、β、窄宽β差和α/κ不截断；两紧支transfer列可完全撤销整球盘的原强制角层，肩上Gauss仍待解。397982/cd13/6ec9首次真实拟合与冻结后独立XYZ/曲率/法弦检查已发；旧c890受限空间未运行，新G的D/reach不借比较壳。
 
 - [真正厚新材料上的全部非共振整数 Green 多项式界](results/R938-a-thick-physical-lens-with-polynomial-Green-bounds-for-every-nonresonant-integer.md)：增加一个真实负段长度、同时调整真锥长保留k2；几乎处处参数满足|F_k|≥c k⁻ᴾN_k(P>4)。完整负井能量与两正块有序传播消去指数放大，实际半线核只多项式损失、真球尾指数衰减。新D<2.38/reach≥1/4.1；无显式认证参数、非线性解或共振矩闭合。
+
+
+## 2026-12-02：整腰负入口、温和真腰厚比较、宽真接入和球盘全边界
+
+[真.06接入](results/the-verified-inner-ruling-already-proves-the-six-centimeter-entropy-graft.md)从已严格inner整列转运得到E<.003584、m>.397、2E<mZ，配原.06整管与独立D证，新闭C²torus已成立；无新科学执行，未声称接后reach或全共g。[全非线性负入口](results/R938-an-exact-negative-entrance-for-the-full-marked-near-stadium-waist.md)通过奇异耗散双曲系统H4估计在整实际腰上给每固定T、充分小c的精确等距肩、完整monodromy和两真刚性扇区。[新温和腰及有效双肩](results/R938-a-thick-closed-comparison-with-two-exact-negative-shoulders-and-waist-curvature-at-least-point-three.md)改用minκ=.30/width=.04，Riemann变量有效延拓锁c=1e−10、双.10肩；真实闭比较全时D<2.77、reach>.28、全O3材料位移>.848与五标δE>0，仅腰/肩/标记共g，远cap仍待匹配。
+[真normal atlas定量化](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)在已通过全44456面的物理图上给双向intrinsic Lipschitz和全连续outer-rim误差球，非UV参数图的虚假一致常数。[完整球盘与环面积收支](results/R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md)以CNS真Dirichlet盘消掉全部极内未知，把边缝化为一个完整非线性Neumann函数；Codazzi整环精确恒等要求混剪工作支付非圆腰严格面积缺额，旧真腰仅k2已>1。未把辅助support图当实际等距位置、未宣称annular Gauss已解。全部已root全文核，cap/exact独审；CNS原文Theorem1.1由root重新打开确认。
