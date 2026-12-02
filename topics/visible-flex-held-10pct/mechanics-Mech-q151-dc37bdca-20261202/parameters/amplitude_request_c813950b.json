@@ -13,14 +13,16 @@
       "order": 1,
       "n_meridian": 12,
       "n_angular": 16,
-      "quad": 4
+      "quad": 4,
+      "source_stride": 8
     },
     {
       "name": "L24x32",
       "order": 2,
       "n_meridian": 24,
       "n_angular": 32,
-      "quad": 4
+      "quad": 4,
+      "source_stride": 4
     }
   ],
   "alpha_deg": [
