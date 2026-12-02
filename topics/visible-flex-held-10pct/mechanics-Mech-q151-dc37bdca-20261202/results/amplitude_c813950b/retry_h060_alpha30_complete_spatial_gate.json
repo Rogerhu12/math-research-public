@@ -1,0 +1,252 @@
+{
+  "schema": "q151.h060.a30.polar_caps.fixed_amplitude.spatial_comparison_after_native_retries.v1",
+  "case": {
+    "size": "H150",
+    "h_mm": 0.6,
+    "alpha_deg": 30,
+    "frame": "polar_caps",
+    "family_order": 24,
+    "coarse": "P-F24-L12x16",
+    "fine": "P-F24-L24x32",
+    "directions": [
+      "from_A",
+      "from_B"
+    ]
+  },
+  "audit": "Independent Python amplitude_collect.load_runs/compare on four final scalar receipts. Direct per-row CSV provenance and matching finite differences also checked. Existing saved-state metadata and manifest byte digests were used; no NPY file was reopened and no energy or equilibrium was recomputed.",
+  "collector_source_commit": "08a26c2c2e9f0c49728602b14f584dc7020d5424",
+  "collector_sha256": "0df6d8894f87be1e12ffc9a673f2b4ea8554e2e1fb66d12d741d9eabb0093f40",
+  "reference_sha256": "bd5123389889c722ca37694724ac67b42d1f0e711e832304791ebdaadc06b71f",
+  "common_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "common_peak_grid_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "gate_formula": "100 * abs(fine - coarse) / abs(fine)",
+  "gates": {
+    "U_and_torque": 0.01,
+    "other_observables": 0.02,
+    "dual_residual_sqrt_Nmm": 2e-05,
+    "near_zero": "64 machine eps times physical scale; unresolved, no automatic pass"
+  },
+  "paired_states": 26,
+  "fixed_stationary_and_stable_pairs": 26,
+  "fully_spatially_accepted_pairs": 0,
+  "coarse_native_source_counts": {
+    "46960908826 corrected_from_original_failed_native_checkpoint": 12,
+    "46932471762 reused_original_with_verified_npy_no_new_solve": 14
+  },
+  "finite_relative_values_independently_crosschecked": 258,
+  "metric_summaries": {
+    "B_registered_rms": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 2,
+      "resolved": 2,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 64.9343113054232,
+      "max_relative_percent": 64.93431130543864,
+      "max_at_fraction": 0.0
+    },
+    "U_J": {
+      "report_threshold_percent": 1,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 2.055033402466147,
+      "max_relative_percent": 3.1142902487080746,
+      "max_at_fraction": 0.6
+    },
+    "Ub_J": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 3.8464015013779322,
+      "max_relative_percent": 4.140952949628816,
+      "max_at_fraction": 1.0
+    },
+    "Um_J": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 31.00898614710303,
+      "max_relative_percent": 84.85005676731706,
+      "max_at_fraction": 0.0
+    },
+    "dU_dC_N": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 18,
+      "within_two_percent": 18,
+      "near_zero": 0,
+      "min_relative_percent": 0.2871372408504623,
+      "max_relative_percent": 40.325934404306615,
+      "max_at_fraction": 0.5
+    },
+    "face_peak_pct": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 12,
+      "within_two_percent": 12,
+      "near_zero": 0,
+      "min_relative_percent": 0.6989912567357991,
+      "max_relative_percent": 5.865652397353037,
+      "max_at_fraction": 1.0
+    },
+    "face_vm_MPa": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 4.298728285610793,
+      "max_relative_percent": 6.595747108386631,
+      "max_at_fraction": 0.2
+    },
+    "inner_peak_pct": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 4.306457314311751,
+      "max_relative_percent": 11.42160373683569,
+      "max_at_fraction": 0.5
+    },
+    "inner_vm_MPa": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 4.530668395251113,
+      "max_relative_percent": 7.072287294227437,
+      "max_at_fraction": 0.6
+    },
+    "mid_peak_pct": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 18.961281943136857,
+      "max_relative_percent": 76.62032949704557,
+      "max_at_fraction": 0.0
+    },
+    "outer_peak_pct": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 16,
+      "within_two_percent": 16,
+      "near_zero": 0,
+      "min_relative_percent": 0.07808885894093835,
+      "max_relative_percent": 5.865652397353037,
+      "max_at_fraction": 1.0
+    },
+    "outer_vm_MPa": {
+      "report_threshold_percent": 2,
+      "applicable_pairs": 26,
+      "resolved": 26,
+      "report_pass": 0,
+      "within_two_percent": 0,
+      "near_zero": 0,
+      "min_relative_percent": 4.298728285610793,
+      "max_relative_percent": 6.966379216168604,
+      "max_at_fraction": 0.5
+    },
+    "torque_Nmm": {
+      "report_threshold_percent": 1,
+      "applicable_pairs": 26,
+      "resolved": 24,
+      "report_pass": 0,
+      "within_two_percent": 22,
+      "near_zero": 2,
+      "min_relative_percent": 1.6173601830027737,
+      "max_relative_percent": 2.0085726861803757,
+      "max_at_fraction": 1.0
+    }
+  },
+  "original_record": {
+    "path": "results/amplitude_c813950b/official_h060_a30_original_space_gate.json",
+    "sha256": "dcd7dc79483fd30e05f6ee48526d92372ff15ea43ac9ee9bfa8558eb1222a32c",
+    "git_blob": "cc90246b2babe8fde84d301afd56d29c09ed9171"
+  },
+  "original_native_valid_pairs": 14,
+  "pair_tables": [
+    {
+      "path": "results/amplitude_c813950b/retry_h060_alpha30_from_A_spatial_pairs.csv",
+      "sha256": "1f323bb1e2907d42b034154c49bf56008732e2d49402e4a3512ca51bccd0d62a",
+      "git_blob": "2bfafebc8e4e950a7f25059f48dd615f9513e921"
+    },
+    {
+      "path": "results/amplitude_c813950b/retry_h060_alpha30_from_B_spatial_pairs.csv",
+      "sha256": "f1cd29815ff155ffdbd537c9f56617112d61f0a58d84c476be65311d608c8e6c",
+      "git_blob": "8fc9f5739b3a366451e9aba85886fab6972b4629"
+    }
+  ],
+  "physical_receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+      "git_blob": "fe4d6de40806c772ecdbf323243c9bc23d40ddfe"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334",
+      "git_blob": "b745049700decd9066544ed7dc42bc90429cc4b1"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_A/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "sha256": "dd2dd8934ae7e955408df14980c50c923f3c7d7fa2c44a69a156eb8addd6e74e",
+      "git_blob": "5db5a64a3df2d0394c98c6064885ca838760bfe1"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_B/H150-h060_P-F24-L12x16_a30_from_B.json",
+      "sha256": "d391311dce003550e51076d2c98f68b19d6564776e1d42b7d904917ce1dab931",
+      "git_blob": "67ed95f9d2991cc04ecb702b6c69e2987f773886"
+    }
+  ],
+  "original_coarse_receipts": [
+    {
+      "direction": "A",
+      "grid": "12x16",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "git_blob": "0e9fb85af5e8a66a726e003196efe101e938cf80",
+      "sha256": "4b6f0a26536744c1abc47fda788bd11d0ba3ad7cfb0d74e7a5152df1c0f928cd"
+    },
+    {
+      "direction": "B",
+      "grid": "12x16",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L12x16-a30/H150-h060_P-F24-L12x16_a30_from_B.json",
+      "git_blob": "681d14ec89f441c269d225e249046e665679b4f3",
+      "sha256": "9f7647120ab16db1e77a3cc0fc6edb128c2fc789becf3a7b508f377fdee4b847"
+    }
+  ],
+  "python_collector_command": [
+    "python",
+    "scripts/amplitude_collect.py",
+    "--frame",
+    "polar_caps",
+    "--runs",
+    "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+    "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+    "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_A/H150-h060_P-F24-L12x16_a30_from_A.json",
+    "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_B/H150-h060_P-F24-L12x16_a30_from_B.json",
+    "--out",
+    "<empty-output-dir>"
+  ],
+  "interpretation": "These 26 pairs compare fixed C and fixed orientation. They establish neither free-amplitude stability nor hysteresis."
+}
