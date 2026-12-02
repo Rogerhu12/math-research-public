@@ -69,10 +69,12 @@ def catalog(paths,cfg):
                 valid = bool(r.get("converged") and r.get("stable_fixed_C") and
                              r.get("projected_gradient_dual_norm",float("inf"))<=
                              d.get("parameters",{}).get("stationarity_tolerance",2e-5))
-                samples.append(dict(C_mm=r["C_mm"],fraction=r["fraction"],solver_force_N=r["dU_dC_N"],
+                samples.append(dict(C_mm=r["C_mm"],fraction=r["fraction"],section_force_N=r["dU_dC_N"],
+                    solver_force_N=r.get("solver_dU_dC_N",r["dU_dC_N"]),
+                    solver_U_J=r.get("solver_U_J",r["U_J"]),native_polished=bool(r.get("native_polish")),
                     native_force_N=force,stable_stationary=valid,state=r.get("state"),
                     conditional_inertia=r.get("section_inertia"),U_J=r["U_J"]))
-            f = lambda v:v["solver_force_N"]
+            f = lambda v:v["section_force_N"]
             roots,zeros,negative = [],[],[]
             for rec in samples:
                 if rec["stable_stationary"] and sign(f(rec),cfg["force_tolerance_N"])==0:
@@ -209,9 +211,23 @@ class Corrector:
                     raise BranchFailure("replayed seed path failed")
                 if abs(r["fraction"]-seed["fraction"])<=1e-12:
                     break
-            if (abs(rr["U_J"]-seed["U_J"])>max(1e-8,2e-5*abs(seed["U_J"])) or
+            if (abs(rr["U_J"]-seed["solver_U_J"])>max(1e-8,2e-5*abs(seed["solver_U_J"])) or
                 abs(rr["dU_dC_N"]-seed["solver_force_N"])>max(.002,2e-4*abs(seed["solver_force_N"]))):
-                raise BranchFailure("source seed energy or reaction differs on replay")
+                raise BranchFailure("source compact seed energy or reaction differs on replay")
+            if seed.get("native_polished"):
+                from amplitude_native_polish import polish_many
+                ctrl=dict(kind="fixed",alpha_deg=args.alpha,fraction=seed["fraction"])
+                xs,records,audits=polish_many(self.base,[x],[ctrl],cache=args.cache,
+                    order=old.get("readback_gauss",4),n_angle=old.get("readback_n_angle",256),
+                    tolerance=old.get("stationarity_tolerance",2e-5),
+                    max_steps=old.get("native_polish_max_steps",8),stability=True)
+                nr,au=records[0],audits[0]
+                if (not au.get("native_stationarity_pass") or not au.get("stable_computed_tangent")
+                    or abs(nr["U_J"]-seed["U_J"])>max(1e-8,2e-5*abs(seed["U_J"]))
+                    or abs(nr["radial_force_N"]-seed["section_force_N"])>
+                        max(.002,2e-4*abs(seed["section_force_N"]))):
+                    raise BranchFailure("native seed energy, reaction or stability differs on replay")
+                x=xs[0]
             self.seed=x
             self.prov["replayed_seed"]=save(args.states,"critical_replay_"+args.out.stem,x)
             mode="verified_numerical_replay"
@@ -249,8 +265,15 @@ class Corrector:
         points=list(self.cache)+list(self.anchors)
         near=min(points,key=lambda p:((p[0]-c)/(self.c1-self.c0))**2+((p[1]-h)/max(1e-10,self.h1-self.h0))**2)
         seed=self.cache[near][0] if near in self.cache else self.anchors[near]
-        x,r=m.solve(self.args.alpha,c/m.C0,initial=seed,maxiter=self.cfg["max_fixed_iterations"],
-                    tolerance=self.cfg["stationarity_tolerance"])
+        direct_native=(getattr(self.args,"native",False) and near in self.anchors and near[1]==h
+                       and abs(near[0]-c)<1e-9 and
+                       np.max(np.abs(m.constraints@seed-m.target(self.args.alpha,c/m.C0)))<1e-9)
+        if direct_native:
+            x=seed.copy()
+            r=m.record(x,self.args.alpha,c/m.C0)
+        else:
+            x,r=m.solve(self.args.alpha,c/m.C0,initial=seed,maxiter=self.cfg["max_fixed_iterations"],
+                        tolerance=self.cfg["stationarity_tolerance"])
         rec=dict(C_mm=float(c),h_mm=float(h),force_N=float(r["dU_dC_N"]),U_J=r["U_J"],
                  projected_residual=r["projected_gradient_dual_norm"],constraint_inf=r["constraint_inf"])
         self.records.append(rec)
@@ -258,7 +281,7 @@ class Corrector:
             if "frame_proper" in rec:
                 return bool(rec["frame_proper"])
             return self.frame=="area_eckart" and rec.get("gauge_covariance_min_eig_mm2",0)>0
-        if not r["converged"] or r["min_area_ratio"]<=0 or not proper(r):
+        if (not direct_native and not r["converged"]) or r["min_area_ratio"]<=0 or not proper(r):
             raise BranchFailure("conditional solve failed on candidate branch")
         if getattr(self.args,"native",False):
             from amplitude_native_polish import polish_many
