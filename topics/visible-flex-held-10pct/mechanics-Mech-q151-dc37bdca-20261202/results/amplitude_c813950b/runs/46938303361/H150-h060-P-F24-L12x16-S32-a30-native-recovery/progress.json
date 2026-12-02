@@ -5,18 +5,11 @@
   "level": "P-F24-L12x16-S32",
   "mode": "fixed",
   "label": "H150-h060-P-F24-L12x16-S32-a30-native-recovery",
-  "at_utc": "2026-12-02T23:01:18.769039+00:00",
-  "elapsed_s": 14126.625377969,
+  "at_utc": "2026-12-02T23:04:28.296024+00:00",
+  "elapsed_s": 14316.152363938,
   "process_returncode": null,
-  "output_lines": 2684,
+  "output_lines": 2691,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 1760, \"total\": 4376, \"states\": 1, \"elapsed_s\": 184.58833003044128}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 1920, \"total\": 4376, \"states\": 1, \"elapsed_s\": 187.91499829292297}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2080, \"total\": 4376, \"states\": 1, \"elapsed_s\": 191.24137353897095}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2240, \"total\": 4376, \"states\": 1, \"elapsed_s\": 194.50744700431824}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2400, \"total\": 4376, \"states\": 1, \"elapsed_s\": 197.7745177745819}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2560, \"total\": 4376, \"states\": 1, \"elapsed_s\": 201.0667724609375}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2720, \"total\": 4376, \"states\": 1, \"elapsed_s\": 204.33361768722534}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 4376, \"states\": 1, \"elapsed_s\": 207.59208011627197}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3040, \"total\": 4376, \"states\": 1, \"elapsed_s\": 210.83900928497314}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 4376, \"states\": 1, \"elapsed_s\": 214.1292462348938}",
@@ -25,7 +18,14 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3680, \"total\": 4376, \"states\": 1, \"elapsed_s\": 223.99632048606873}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3840, \"total\": 4376, \"states\": 1, \"elapsed_s\": 227.25108671188354}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 4000, \"total\": 4376, \"states\": 1, \"elapsed_s\": 230.3746156692505}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 4160, \"total\": 4376, \"states\": 1, \"elapsed_s\": 233.50751781463623}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 4160, \"total\": 4376, \"states\": 1, \"elapsed_s\": 233.50751781463623}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 4320, \"total\": 4376, \"states\": 1, \"elapsed_s\": 236.60867357254028}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 237.65894985198975}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 239.76293230056763}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 486, \"states\": 1, \"elapsed_s\": 239.8580048084259}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 160, \"total\": 486, \"states\": 1, \"elapsed_s\": 241.86806082725525}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 486, \"states\": 1, \"elapsed_s\": 243.94533896446228}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 486, \"states\": 1, \"elapsed_s\": 246.00830006599426}"
   ],
   "status": "progress only; not acceptance"
 }
