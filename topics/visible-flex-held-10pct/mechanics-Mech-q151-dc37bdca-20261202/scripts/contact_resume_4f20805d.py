@@ -2,6 +2,7 @@
 import argparse
 import fcntl
 import hashlib
+import gzip
 import json
 from pathlib import Path
 import shutil
@@ -16,6 +17,17 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 MANIFEST = BASE/'parameters/contact_resume_parents_4f20805d.json'
+# Transitive local imports used when the original Q151Geometry constructs/evaluates
+# SharedJetQuintic, the cap polynomials and their conversions. CLI-only imports
+# of unrelated curve regenerators are not part of these calls.
+UPSTREAM = (
+    'smallcut_c2_representative.py','smallcut_center_lift.py','resume_a1252693/geometry/phase_mesh.py',
+    'resume_605683e0/q20/regular_closed_mesh.py','resume_605683e0/q20/regular_tensor_cap.py',
+    'resume_605683e0/q20/regular_tensor_certificate.py','resume_605683e0/q20/regular_cap_certify.py',
+    'resume_605683e0/q20/regular_cap_darboux.py','resume_605683e0/q20/new_metric_cut.py',
+    'resume_605683e0/q20/new_metric_dn.py','resume_605683e0/q20/resume.py','resume_605683e0/q20/metric_384.py',
+    'geometry_605683e0_cone/full_branch.py','geometry_605683e0_cone/physical_worker.py',
+)
 
 
 def check(value, message):
@@ -48,28 +60,24 @@ def freeze(tmp, manifest):
     actual = subprocess.check_output([*git,'rev-parse',commit+'^{commit}'],text=True).strip()
     check(actual==commit,'Frozen Git commit differs')
     rel = BASE.relative_to(repo)
-    # Restore the original layout, including the topic-level imported geometry.
-    listing = subprocess.check_output([*git,'ls-tree','-r','--name-only','-z',commit,'--',
-                                       rel/'scripts',rel.parent/'scripts'])
-    names = [p.decode() for p in listing.split(b'\0') if p.endswith(b'.py')]
-    names.append(str(rel/'parameters/extension_jobs_4f20805d.json'))
+    names = [str(rel/name) for name in manifest['source_files_sha256']]
+    names.extend(str(rel.parent/'scripts'/name) for name in UPSTREAM)
     tree = tmp/'frozen'
-    for i in range(0,len(names),175):
-        selected = names[i:i+175]
-        pack = tmp/'source.tar'
-        subprocess.run([*git,'archive','--format=tar','-o',pack,commit,'--',*selected],check=True)
-        with tarfile.open(pack) as archive:
-            for path in selected:
-                info = archive.getmember(path)
-                check(info.isfile(),'Non-regular frozen source '+path)
-                dest = tree/path
-                dest.parent.mkdir(parents=True,exist_ok=True)
-                with archive.extractfile(info) as src,dest.open('wb') as dst:
-                    shutil.copyfileobj(src,dst)
+    pack = tmp/'source.tar'
+    subprocess.run([*git,'archive','--format=tar','-o',pack,commit,'--',*names],check=True)
+    with tarfile.open(pack) as archive:
+        for path in names:
+            info = archive.getmember(path)
+            check(info.isfile(),'Non-regular frozen source '+path)
+            dest = tree/path
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            with archive.extractfile(info) as src,dest.open('wb') as dst:
+                shutil.copyfileobj(src,dst)
     frozen = tree/rel
     for name,h in manifest['source_files_sha256'].items():
         check(sha(frozen/name)==h,'Frozen solver source differs: '+name)
-    return frozen/'scripts'
+    upstream = {name:sha(frozen.parent/'scripts'/name) for name in UPSTREAM}
+    return frozen/'scripts',upstream
 
 
 def restore(tmp, manifest, parent, case, cache, archives):
@@ -159,6 +167,8 @@ def prefix(origin, child, parent, *, final=False):
                 source_d_sha256=raw(d[i]),x_sha256=raw(new['release_x'][j]),d_sha256=raw(new['release_d'][j])))
         return dict(original_rows_unchanged=n,saved_rows=len(rows),saved_releases=len(saved['releases']),
                     verified_json_mirror=bool(final),continued_parent_links=links,release_parent_links=released,
+                    original_inconclusive_spectrum_indices=[r['index'] for r in rows[:n] if r['stability_status']=='inconclusive'],
+                    appended_inconclusive_spectrum_indices=[r['index'] for r in rows[n:] if r['stability_status']=='inconclusive'],
                     parent_last_index=n-1,parent_last_x_sha256=raw(x[n-1]),parent_last_d_sha256=raw(d[n-1]),
                     first_resumed_index=n,first_resumed_theta_deg=float(angles[n]),prefix_verified=True)
 
@@ -194,6 +204,25 @@ def replay(args):
         stored_spectrum=row['stability_check'],new_optimization_performed=False))
 
 
+def readbacks(out, child, final):
+    with gzip.open(out/'readback.json.gz','rt') as stream:
+        checkdoc = json.load(stream)
+    records = checkdoc['records']
+    counts = {'loaded':final['saved_rows'],'release':final['saved_releases']}
+    expected = {(group,i) for group,n in counts.items() for i in range(n)}
+    check(child['completed_readbacks']==child['planned_readbacks']==len(records)==len(expected) and
+          {(r['group'],r['index']) for r in records}==expected and checkdoc['all_requested_fields_read'],
+          'Original independent readback did not cover every stored field')
+    check(checkdoc['cycle_sha256']==sha(out/'cycle.json') and checkdoc['state_archive_sha256']==sha(out/'states.npz'),
+          'Final readback source differs from the completed run')
+    with np.load(out/'states.npz',allow_pickle=False) as z:
+        fields={'loaded':z['x'],'release':z['release_x']}
+        for row in records:
+            check(row['coefficient_raw_sha256']==raw(fields[row['group']][row['index']]),
+                  'Readback field SHA differs')
+    return dict(matched_fields=len(records),passed_discrete_2pct=sum(bool(r['passes_discrete_2pct']) for r in records))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--case')
@@ -222,7 +251,7 @@ def main():
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         tmp = Path(temp)
         origin = restore(tmp,manifest,parent,args.case,args.cache,args.archive_dir)
-        frozen = freeze(tmp,manifest)
+        frozen,upstream = freeze(tmp,manifest)
         if audit_file.exists():
             check(json.loads(audit_file.read_bytes())['identity']==identity,'Output belongs to a different parent')
         else:
@@ -242,7 +271,8 @@ def main():
                         '--frozen',frozen,'--origin',origin,'--replay-output',replay_file],check=True)
         audit = dict(identity=identity,stage='parent replay passed',initial=initial,
                      parent_replay_sha256=sha(replay_file),original_outputs=parent['outputs'],
-                     source_files_sha256=manifest['source_files_sha256'],verified_cached_fields=manifest['source_fields_sha256'])
+                     source_files_sha256=manifest['source_files_sha256'],upstream_import_sha256=upstream,
+                     verified_cached_fields=manifest['source_fields_sha256'])
         save(audit_file,audit)
         if args.verify_only:
             return 0
@@ -260,6 +290,7 @@ def main():
         if result.returncode==0:
             check(child['status']=='completed' and audit['final']['saved_rows']==parent['planned_loaded_count'],
                   'A successful wrapper did not finish all original states/readbacks')
+            audit['readback'] = readbacks(out,child,audit['final'])
         save(audit_file,audit)
         return result.returncode
 
