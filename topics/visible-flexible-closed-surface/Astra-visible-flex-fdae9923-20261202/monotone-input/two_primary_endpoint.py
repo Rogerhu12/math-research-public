@@ -6,7 +6,7 @@ from math import factorial
 from bisect import bisect_right
 import numpy as np
 from mpmath import iv
-from two_primary_cuffs import Family
+from two_primary_cuffs import Family,PAR
 from two_primary_bounds import I,pack,dyad,meridian,ab
 from finite_window_tube_interval import dot,cross
 
@@ -32,6 +32,36 @@ class ExactSpline:
 
 def ik(x):
     return iv.mpf(x.numerator)/x.denominator
+
+def point_tangent(y,parameters):
+    v=ik(y);pi=iv.pi;B,B2,d,k=parameters
+    left=y<=F(1,2)
+    arg=2*pi*v if left else pi*(2*v-1)
+    s,c=iv.sin(arg),iv.cos(arg)
+    phi=pi*v**2*(3-2*v);dp=6*pi*v*(1-v);dd=6*pi*(1-2*v)
+    fac=iv.mpf(1);log=iv.mpf(0)
+    if left:
+        fac=iv.exp(s*s*(B+B2*c*c));log=4*pi*s*c*(B+B2*c*c-B2*s*s)
+    else:
+        phi+=s**3*(d+k*c+c*c)
+        dp+=2*pi*s*s*(3*c*(d+k*c+c*c)-s*s*(k+2*c))
+        dd+=(2*pi)**2*(d*(6*s*c*c-3*s**3)+k*(6*s*c**3-10*s**3*c)+6*s*c**4-17*s**3*c*c+2*s**5)
+    hyp=iv.sqrt(dp*dp+iv.mpf(1)/4)
+    ell=(iv.mpf(3)/5+hyp/10)*fac;ep=dp*dd*fac/(10*hyp)+ell*log
+    sp,cp=iv.sin(phi),iv.cos(phi)
+    return [pack([v])[0] for v in (ell*sp,ell*cp,ep*sp+ell*dp*cp,ep*cp-ell*dp*sp)]
+
+def tight_radii(ph,n,parameters):
+    R=dyad(F(17,100));pref=[R]
+    h=dyad(F(1,n));sq=dyad(F(1,4*n*n))
+    for i in range(n):
+        derivative=point_tangent(F(2*i+1,2*n),parameters)[0]
+        slope=ph[4][i,0]
+        center=(float(slope.a)+float(slope.b))*.5
+        err=ab(slope-I(center))*sq
+        R=R+h*derivative+I(-err.b,err.b)
+        pref.append(R)
+    return pref
 
 def cuff_disk(R,amp,sg,n):
     # R is already a directed radius interval, possibly containing an integral.
@@ -83,7 +113,9 @@ def main():
     pc=ExactSpline(kk,angular_combinations(c1,modes))
     knots=sorted(set(p0.t+pc.t+[F(7,20),F(7,10)]))
     ph=meridian(a.radial)
-    radii=[dyad(F(17,100)),ph[0][-1]]
+    parameters=[ik(F(float(x))) for x in PAR]
+    prefix=tight_radii(ph,a.radial,parameters)
+    radii=[prefix[0],prefix[-1]]
     for t in (0,1):
         pending=list(zip(knots,knots[1:]));all_found=[]
         for axis in (0,1):
@@ -103,7 +135,8 @@ def main():
                 margins=[]
                 for q in (F(1,2),F(1,4),F(3,4),F(1,8),F(7,8)):
                     y=start+(end-start)*q;i=min(a.radial-1,int(y*a.radial))
-                    rr,zz,dr,dz,drr,dzz=[v[i,0] for v in ph]
+                    rr=prefix[i]+dyad(y-F(i,a.radial))*ph[2][i,0]
+                    dr,dz,drr,dzz=point_tangent(y,parameters)
                     c=[p0.eval(y,j) for j in range(3)]
                     def radial(k):return signs[0]*c[k][0]+signs[1]*c[k][3]
                     def height(k):return signs[0]*c[k][2]+signs[1]*c[k][5]
