@@ -99,3 +99,8 @@ R520厚精确小柔性仍欠宏材.3D及可算系数；R940B/C、全Cubic真时�
 ## 整网到真解析载体的度数门
 
 [全域投影与绕数定理](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)第一次实际输入b6e92/1e54/2bb5已发。每面定量法管与整数degree1都过才给旧PL空间嵌入和真Σ参数图；未决frontier保全。真实两接口可从Qτ法线逆映，不借近core旧cut；外域物理度量、全g和接后reach继续独立核。
+
+
+## 原PL接触声明的限定
+
+[2026-12-02-native-contact-scope-correction.md](notes/2026-12-02-native-contact-scope-correction.md)：原float候选0/dyadic调用0不能当严格空间嵌入；所有历史简写依此解释。新normal-degree全部门通过才补该输入的真单射。三原方相位有理材比/Gram证不需单射仍保留，但完全同像、非C²/非同g，非候选完成品。
