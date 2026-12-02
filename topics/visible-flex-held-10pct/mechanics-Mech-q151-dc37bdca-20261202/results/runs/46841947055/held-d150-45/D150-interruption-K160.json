@@ -1,0 +1,8 @@
+{
+  "K": 160,
+  "mode": "Newton",
+  "error": "ArithmeticError",
+  "detail": "Constrained Hessian failed consecutive Richardson checks; see HELD_HESSIAN_FD",
+  "completedPasses": [],
+  "note": "No acceptance is inferred from the saved starting field; inspect the structured Hessian audit in the job log."
+}
