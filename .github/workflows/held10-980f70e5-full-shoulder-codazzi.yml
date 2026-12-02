@@ -1,0 +1,80 @@
+name: Held10 original full shoulder Codazzi and genuine endpoint Schur
+'on':
+  push:
+    branches: [main]
+    paths: ['.github/workflows/held10-980f70e5-full-shoulder-codazzi.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original-rows:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      TOPIC: topics/visible-flex-held-10pct
+      RULES_READ: 3312d81c3a9503b8cfaaa64f040f6fffabfbf169
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-held-10pct/scripts
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bind the original material definitions and read current research rules
+        run: |
+          set -euo pipefail
+          P="$RUNNER_TEMP/codazzi"
+          mkdir -p "$P"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$RULES_READ"
+          git worktree add --detach --no-checkout "$RUNNER_TEMP/codazzi-rules" HEAD
+          git -C "$RUNNER_TEMP/codazzi-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/codazzi-rules" checkout --detach HEAD
+          git -C "$RUNNER_TEMP/codazzi-rules" pull --rebase origin main
+          git -C "$RUNNER_TEMP/codazzi-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+          git -C "$RUNNER_TEMP/codazzi-rules" rev-parse HEAD > "$P/rules-heads.txt"
+          S="$GITHUB_WORKSPACE/$TOPIC/scripts"
+          echo "PYTHONPATH=$S/resume_980f70e5:$S:$S/resume_605683e0/regular_prefix:$S/resume_closed" >> "$GITHUB_ENV"
+          python -m pip install numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+          cd "$S/resume_980f70e5"
+          sha256sum full_codazzi_schur.py mixed_codazzi_shoulder.py actual_equator_cauchy.py project_inner_cone_port.py parameters/keep-shared-shoulder/equator-support.json parameters/keep-shared-cap/raw-100.json parameters/keep-shoulder/{fixed-target,physical}.json > "$P/inputs.sha256"
+      - name: Solve the actual increasing Fourier and radial spaces and retain the off-grid equations
+        run: |
+          set -euo pipefail
+          cd "$TOPIC/scripts/resume_980f70e5"
+          P="$RUNNER_TEMP/codazzi"
+          (
+            set -euo pipefail
+            args=(--support parameters/keep-shared-shoulder/equator-support.json --raw parameters/keep-shared-cap/raw-100.json --fixed parameters/keep-shoulder/fixed-target.json --physical parameters/keep-shoulder/physical.json)
+            seed=()
+            for shape in 6:96 12:180 24:300 32:440; do
+              K="${shape%:*}"
+              n="${shape#*:}"
+              python -u full_codazzi_schur.py "${args[@]}" --order "$K" --radial "$n" --sample 4096 --rounds 9 "${seed[@]}" --out "$P/order-$K.json" 2>&1 | tee "$P/order-$K.log"
+              sha256sum "$P/order-$K".{npz,json} >> "$P/outputs.sha256"
+              seed=(--seed "$P/order-$K.npz")
+            done
+          ) &
+          task=$!
+          while kill -0 "$task" 2>/dev/null; do
+            sleep 20
+            if (( SECONDS >= 1200 )); then
+              git -C "$RUNNER_TEMP/codazzi-rules" pull --rebase origin main
+              git -C "$RUNNER_TEMP/codazzi-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+              git -C "$RUNNER_TEMP/codazzi-rules" rev-parse HEAD >> "$P/rules-heads.txt"
+              SECONDS=0
+            fi
+          done
+          wait "$task"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-full-codazzi-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/codazzi
+          if-no-files-found: warn
+          retention-days: 90
