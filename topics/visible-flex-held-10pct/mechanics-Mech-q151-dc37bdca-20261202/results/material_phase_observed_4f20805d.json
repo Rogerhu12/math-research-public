@@ -1,0 +1,152 @@
+{
+  "schema": "q151-material-sliding-observation-recovery-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "archival_status": "Numerical values preserved from completed local tool output before the 2026-12-02T18:40Z execution outage. The complete original JSON and its producer snapshots are pending workspace recovery; this is not a replacement for their full provenance.",
+  "source": {
+    "run_id": 46921753317,
+    "commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+    "artifact_id": 15629495708,
+    "zip_sha256": "16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+    "frozen_free_shell_sha256": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+    "script": "contact_material_phase_4f20805d.py",
+    "variation": "Y_beta(q,u)=Y(q,u-beta). After v=u-beta, evaluate the fixed saved field at v and reference forms at v+beta; fixed finger travel, laboratory pose and spatial gaps.",
+    "h_mm": 0.6,
+    "gap": "compliant",
+    "lower_end": "free"
+  },
+  "original_outputs": [
+    "/tmp/q151-material-phase-L1-pilot-4f20805d.json",
+    "/tmp/q151-material-phase-L1-coarse-fine-4f20805d.json"
+  ],
+  "quadrature": [
+    {
+      "label": "source-knots-G4-u128",
+      "all_original_radial_knots": true,
+      "additional_uniform_radial_panels": 8,
+      "gauss_order": 4,
+      "angular": 128,
+      "contact_radial": 8,
+      "contact_angular": 384,
+      "natural_area_mm2": 85842.52356005686
+    },
+    {
+      "label": "uniform16-u128",
+      "all_original_radial_knots": false,
+      "radial_panels": 16,
+      "gauss_order": 4,
+      "angular": 128,
+      "contact_radial": 12,
+      "contact_angular": 384,
+      "natural_area_mm2": 85842.52203285135
+    },
+    {
+      "label": "uniform32-u256",
+      "all_original_radial_knots": false,
+      "radial_panels": 32,
+      "gauss_order": 4,
+      "angular": 256,
+      "contact_radial": 24,
+      "contact_angular": 768,
+      "natural_area_mm2": 85842.52455722852
+    }
+  ],
+  "states": [
+    {
+      "release_index": 1,
+      "source_loaded_index": 9,
+      "theta_deg": 90,
+      "native_total_J": 0.11227681637875685,
+      "source_knots_zero_phase": {
+        "membrane_J": 0.0022431526021242437,
+        "bending_J": 0.07672165339539377,
+        "contact_J": 0.0006503096534714262,
+        "finger_J": 0.0366721920980808,
+        "total_J": 0.11628730774907024
+      },
+      "source_knots_derivatives": [
+        {
+          "halfwidth_deg": 0.25,
+          "slope_Nm": 1.5795484127145567e-8,
+          "curvature_Nm_per_rad": -0.09864293794590134,
+          "membrane_curvature": -1.3193416291677025e-11,
+          "bending_curvature": -0.09864293793234559,
+          "contact_curvature": -3.623364603630645e-13
+        },
+        {
+          "halfwidth_deg": 0.5,
+          "slope_Nm": 1.5795027886490394e-8,
+          "curvature_Nm_per_rad": -0.09864111531417588
+        }
+      ],
+      "uniform16_curvatures_Nm_per_rad": {
+        "1": -0.09933163545348316,
+        "2": -0.0993023084654754,
+        ".25": -0.09934080855024964,
+        ".5": -0.09933897360862044
+      },
+      "uniform32_curvatures_Nm_per_rad": {
+        "1": -0.09838354932732576,
+        "2": -0.098354488696866,
+        ".25": -0.0983926390954237,
+        ".5": -0.09839082082433148
+      },
+      "uniform32_positive_half_degree_delta_J": -0.000003746307261476043,
+      "direction_status": "Negative material-sliding curvature resolved by phase-step and independent quadrature comparisons; the saved coarse candidate is not an accepted stable release endpoint.",
+      "derived_comparisons": {
+        "half_phase_step_relative": 0.000018477062457950493,
+        "adjacent_uniform_relative": 0.009544611813244163,
+        "fine_uniform_vs_source_knots_relative": 0.0025374229082158303,
+        "source_knots_energy_vs_native_relative": 0.03448778244111909
+      },
+      "derived_paired_second_difference_J": -0.0000018780223273288045
+    },
+    {
+      "release_index": 3,
+      "source_loaded_index": 36,
+      "theta_deg": 360,
+      "native_total_J": 2.4380675960379203e-17,
+      "source_knots_zero_phase": {
+        "membrane_J": 2.0778731568621384e-17,
+        "bending_J": 2.371324117267739e-19,
+        "contact_J": 0,
+        "finger_J": 3.3126010927730533e-18,
+        "total_J": 2.432846507312121e-17
+      },
+      "source_knots_derivatives": [
+        {
+          "halfwidth_deg": 0.25,
+          "slope_Nm": -1.1609001565678165e-10,
+          "curvature_Nm_per_rad": 0.4633974581437002
+        },
+        {
+          "halfwidth_deg": 0.5,
+          "slope_Nm": -1.1606893399908766e-10,
+          "curvature_Nm_per_rad": 0.4633719577426984
+        }
+      ],
+      "uniform16_curvatures_Nm_per_rad": {
+        "1": 0.466141660374294,
+        "2": 0.4657329955861876,
+        ".25": 0.46626962506079106,
+        ".5": 0.46624402230636475
+      },
+      "uniform32_curvatures_Nm_per_rad": {
+        "1": 0.462183597242943,
+        "2": 0.46177731493919555,
+        ".25": 0.4623108165632107,
+        ".5": 0.4622853629130476
+      },
+      "accepted_reference_curvature_Nm_per_rad": 0.4634059630791805,
+      "accepted_reference_file": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+      "direction_status": "Positive in this tested direction only; comparison with the already accepted initial family stiffness is a consistency check.",
+      "derived_comparisons": {
+        "half_phase_step_relative": 0.00005502922071249525,
+        "adjacent_uniform_relative": 0.00849038471477572,
+        "fine_uniform_vs_source_knots_relative": 0.00234494506042914,
+        "source_knots_energy_vs_native_relative": 0.002141486451927756
+      }
+    }
+  ],
+  "complete_hand_cycle_accepted": false,
+  "relative_gate": 0.02
+}
