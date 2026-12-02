@@ -271,5 +271,13 @@
       "notes/D150_B_REPLAY_CONTINUATION.md": "b444562b14908f1a832d21ab119a01cd7e5cc37c88d02e6ad8f023b32b743b45"
     },
     "scope": "Nine original-geometry points and the actual H150 K72/E48 coefficient transformation. The original receipt was restored byte for byte after a disposable-host reset; no accepted equilibrium was recomputed."
+  },
+  "controlled_physical_face_area_audit": {
+    "scope": "Read-only comparison of actual G4 physical-face area extrema, independently of the 24 boundary traces. No equilibrium was recomputed.",
+    "filesSHA256": {
+      "scripts/check_controlled_face_peaks.py": "55084d5aad14d6c826788bd08bca65222b1932dc355fcfc279be914d140f0cde",
+      "results/controlled_h150_e96_faces.json": "67a905943bd561205bf0d0ccbb9a0b0d59925ffa014c207e3a762df61d863831",
+      "results/controlled_d150_e192_faces.json": "93d94158f6d49810c82af04eacd7a27463712556843fcef1e39fd42042aedb29"
+    }
   }
 }

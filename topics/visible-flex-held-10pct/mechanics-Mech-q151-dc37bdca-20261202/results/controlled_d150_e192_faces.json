@@ -1,0 +1,75 @@
+{
+  "size": "D150",
+  "phaseDeg": 90,
+  "coarse": 96,
+  "fine": 192,
+  "comparison": "absolute difference divided by the finer absolute value",
+  "inputs": [
+    {
+      "path": "results/runs/46760602972/held-trace/C1-E96-peak.json",
+      "sha256": "565221253b5336bad349c6b0060da54c25de36aa095a6f6082ca82e8a634ecf1",
+      "run": 46760602972,
+      "sourceCommit": "712fe2dc6e670efa5dd9e789fabb058b0b4130a9"
+    },
+    {
+      "path": "results/runs/46838663806/held-trace-E192/C1-E192-peak.json",
+      "sha256": "acc8d0baaff0570be27df4dabec5e98c05decbee743cbffa8e4230a9fb9d304d",
+      "run": 46838663806,
+      "sourceCommit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9"
+    }
+  ],
+  "byPhysicalFace": {
+    "exterior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.003503329409380245,
+        "strainMax": 0.0032560090891668096,
+        "vmMaxMPa": 0.0022806881531271797,
+        "collarStrainMin": 0.006497777583419858,
+        "collarStrainMax": 0.010384734608501095,
+        "collarVmMaxMPa": 0.009610946250898441
+      },
+      "global": {
+        "coarseAbsStrain": 0.01256558152304273,
+        "fineAbsStrain": 0.012521713834709748,
+        "coarseVMMPa": 22.557612253345184,
+        "fineVMMPa": 22.50628244160967,
+        "relativeAbsStrain": 0.003503329409380245,
+        "relativeVM": 0.0022806881531271797
+      },
+      "collar": {
+        "coarseAbsStrain": 0.003391966450841894,
+        "fineAbsStrain": 0.0034275607596857428,
+        "coarseVMMPa": 4.516252582090532,
+        "fineVMMPa": 4.560079258746178,
+        "relativeAbsStrain": 0.010384734608501095,
+        "relativeVM": 0.009610946250898441
+      }
+    },
+    "interior": {
+      "signedAndVMDeltas": {
+        "strainMin": 0.0019644002037698728,
+        "strainMax": 0.0019032239995039216,
+        "vmMaxMPa": 0.0014748639359704278,
+        "collarStrainMin": 0.011161440871391056,
+        "collarStrainMax": 0.015698161760829072,
+        "collarVmMaxMPa": 0.011161440871391355
+      },
+      "global": {
+        "coarseAbsStrain": 0.012742102556085487,
+        "fineAbsStrain": 0.012717897548248428,
+        "coarseVMMPa": 19.93562965949236,
+        "fineVMMPa": 19.90627061885694,
+        "relativeAbsStrain": 0.0019032239995039216,
+        "relativeVM": 0.0014748639359704278
+      },
+      "collar": {
+        "coarseAbsStrain": 0.00271648625517944,
+        "fineAbsStrain": 0.0026865010327514535,
+        "coarseVMMPa": 3.6086139822131496,
+        "fineVMMPa": 3.568781241404285,
+        "relativeAbsStrain": 0.011161440871391056,
+        "relativeVM": 0.011161440871391355
+      }
+    }
+  }
+}
