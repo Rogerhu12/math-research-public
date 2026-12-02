@@ -1,11 +1,12 @@
 'use strict';
 // Full endpoint derivative after eliminating the collocated original interior equations.
-function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}) {
+function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}, selectedModes=null) {
     const nx=grid.length,d=2*K+1;
     const base=read(y,endpoints(co),1,true);
     const interior=base.F.reduce((m,x)=>Math.max(m,Math.abs(x)),0);
     if(interior>2e-10) throw Error('The original interior is not converged.');
-    const modes=[...new Set([...Array.from({length:K},(_,i)=>2*i+2),68,70])];
+    const modes=Array.isArray(selectedModes)?selectedModes:[...new Set([...Array.from({length:K},(_,i)=>2*i+2),68,70])];
+    if(!modes.length || new Set(modes).size!==modes.length || modes.some(m=>!Number.isInteger(m) || m<2 || m%2 || !raw.even.includes(m) || !raw.odd.includes(m-1) || !raw.odd.includes(m+1))) throw Error('Invalid requested material shape modes.');
     const columns=[...modes.map(m=>['z',m]),...modes.map(m=>['p',m])];
     const rhs=base.F.map(()=>new Float64Array(columns.length)),direct=[], steps=[];
     function boundary(component,mode,offset) {
