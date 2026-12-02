@@ -100,7 +100,7 @@
       "run": 46743470285,
       "source_commit": "d668f8874c7011b867d10476c495d52e560e0f06",
       "scope": "H150 constrained Newton/Krylov stationarity polish in K80 and K96",
-      "completion_and_convergence": "Completed. Both K80/K96 and both 45/90-degree states satisfy original 2e-5 projected-stationarity tolerance. All adjacent energy/torque targets (1%) and signed-strain/VM targets (2%) pass. This is the original C2 trial space; a separate C1 clamp-edge enrichment checks its extra curvature trace constraint."
+      "completion_and_convergence": "Completed. Both K80/K96 and both 45/90-degree states satisfy original 2e-5 projected-stationarity tolerance. Adjacent energy and phase-torque targets pass1%. Scope correction: the old crosscheck signed-strain/VM comparison and the stored held_K80/K96_G4 files cover90 degrees only. They do not establish45-degree surface convergence; actual45-degree saved fields are being independently read on the original-span G4 grid. The90-degree separate C1 clamp-edge enrichment remains accepted."
     },
     {
       "run": 46743470377,
@@ -248,7 +248,9 @@
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
     "last_actual_pull_private_UTC": "2026-12-02T09:44:52.660739+00:00",
-    "last_actual_pull_public_UTC": "2026-12-02T09:44:29.456637+00:00"
+    "last_actual_pull_public_UTC": "2026-12-02T09:44:29.456637+00:00",
+    "last_public_actual_pull_UTC": "2026-12-02T10:14:33.300417Z",
+    "last_public_actual_pull_origin_head": "087dad1513bc9bd0c7d96ae98b4df334cf1009a9"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
