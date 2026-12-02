@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R223](results/R223-the-exact-normalized-keep-rim-is-holomorphic-on-the-full-eleven-hundredths-strip.md)：R208同一原空间共边在整个复角条带|Im ψ|≤.11上真正P/H/D实部严格为正，原有号b/v/c单值全纯且付完整范数；扩大边界解析域，R221径向范围另计。
+
 - [R221](results/R221-complex-characteristics-extend-the-signed-keep-collar-to-radius-1283-over-5000.md)：真实复特征后验与原方程Taylor桥把同一准确keep空间领推进到r=1283/5000=.2566，全程嵌入、νz>.7962642、末角带>.00023182；给完整特征迭代收敛，原固定角Galerkin范围仍按R219。
 
 - [R220](results/R220-nonaxisymmetric-fixed-cuff-cap-levels-on-the-original-entire-deep-metric.md)：原全部1152深模板/59log窗上的一次固定真cuff域，真实非轴二次高度场加三次水平补偿使整个深域误差≤2.73278e−12，严格低于前场一点≥5.05763e−12；全帽仍由宏域限制，保持原标记g*与共同外二jet。
