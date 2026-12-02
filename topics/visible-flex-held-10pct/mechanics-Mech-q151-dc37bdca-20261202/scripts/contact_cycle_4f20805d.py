@@ -4,6 +4,8 @@ import json
 from pathlib import Path
 
 import numpy as np
+from scipy.linalg import eigvalsh
+from scipy.sparse.linalg import ArpackNoConvergence, LinearOperator, eigsh
 from scipy.optimize import minimize, minimize_scalar
 from scipy.spatial.transform import Rotation
 
@@ -51,7 +53,8 @@ class Isometry:
         g = shell.grid
         y = shell.jets(x)[0]
         def ms(a):
-            return np.einsum('ruc,ruc,ru->',y-self.position(a),y-self.position(a),self.w)
+            delta = y-self.position(a)
+            return np.einsum('ruc,ruc,ru->',delta,delta,self.w)
         scores = [np.einsum('ruc,ruc,ru->',y-p,y-p,self.w) for p in self.bank]
         a = self.labels[np.argmin(scores)]
         step = np.pi/36
@@ -91,10 +94,31 @@ class Experiment:
         bottom = shell.frame((patch & (g.side<0))[:,None])
         load = top if args.end=='free' else np.vstack((top,bottom[-1]))
         self.W = shell.whitener(load)
+        self.pose_weights = []
+        for side in (1,-1):
+            w = shell.weights*(patch & (g.side==side))[:,None]
+            w = w/w.sum()
+            p0 = g.y0[0]-(w[...,None]*g.y0[0]).sum(axis=(0,1))
+            self.pose_weights.append((w,p0))
         # During polar release the upper mean-pose rows merely define body
         # coordinates; a free rotation and translation move this frame in lab.
         self.Wrel = self.W if args.end=='free' else shell.whitener(top)
         self.iso = Isometry(shell)
+
+    def pose_branch(self,x,sync):
+        y = self.shell.jets(x)[0]
+        values = []
+        for w,p in self.pose_weights:
+            H = np.einsum('ruc,rud,ru->cd',p,y,w)
+            H0 = np.einsum('ruc,rud,ru->cd',p,p,w)
+            if not values:
+                a = np.trace(H)*np.eye(3)-(H+H.T)/2
+                a0 = np.trace(H0)*np.eye(3)-H0
+                values.append(float(eigvalsh(a,a0)[0]))
+            else:
+                values.append(float((H[0,0]+H[1,1])/(H0[0,0]+H0[1,1])))
+        return dict(upper_pose_min_correlation=values[0],lower_yaw_correlation=values[1],
+                    proper_pose=values[0]>0 and (not sync or values[1]>0))
 
     def solve(self,x0,d0,theta,release=None):
         args,shell = self.args,self.shell
@@ -150,10 +174,59 @@ class Experiment:
             iterations += int(r.nit)
             if abs(r.jac).max() <= args.gtol:
                 break
+        stability = None
+        do_check = args.stability=='all' or (args.stability!='none' and any(
+            abs(np.rad2deg(theta)-float(a))<1.e-6 for a in args.stability.split(',')))
+        if do_check:
+            # H is in the same constrained, stiffness-scaled coordinates used
+            # for stationarity. Finite differences also differentiate contact
+            # normals and the six free-pose variables on release.
+            for attempt in range(3):
+                zref = best.copy()
+                rng = np.random.default_rng(151)
+                def hv(v):
+                    norm = np.linalg.norm(v)
+                    if not norm:
+                        return np.zeros_like(v)
+                    t = args.hessian_step/norm
+                    return (potential(zref+t*v)[1]-potential(zref-t*v)[1])/(2*t)
+                H = LinearOperator((len(best),len(best)),matvec=hv,dtype=float)
+                try:
+                    eig,ve = eigsh(H,k=1,which='SA',v0=rng.standard_normal(len(best)),
+                                   tol=2.e-4,maxiter=300)
+                    v = ve[:,0]
+                    lam = float(eig[0])
+                except ArpackNoConvergence:
+                    stability = dict(converged=False)
+                    break
+                residual = float(np.linalg.norm(hv(v)-lam*v))
+                t = args.hessian_step/2
+                half = float(v@(potential(zref+t*v)[1]-potential(zref-t*v)[1])/(2*t))
+                tol = max(2.e-4,5*abs(lam-half),5*residual)
+                stability = dict(converged=True,least_ritz_curvature=lam,half_step_rayleigh=half,
+                                 eigen_residual=residual,negative_resolved=lam < -tol,
+                                 tolerance=tol,branch_restart_count=attempt)
+                if lam >= -tol or attempt==2:
+                    break
+                options = []
+                for sign in (1,-1):
+                    seed = best+sign*.03*v
+                    trial = minimize(potential,seed,method='L-BFGS-B',jac=True,
+                                     options={'maxiter':args.maxiter,'maxcor':24,'maxls':40,
+                                              'gtol':args.gtol/4,'ftol':2.e-15})
+                    iterations += int(trial.nit)
+                    options.append(trial)
+                trial = min(options,key=lambda t:t.fun)
+                if trial.fun >= potential(best)[0]-1.e-10:
+                    break
+                best,r = trial.x,trial
         row = potential(best,True)
         row.update(theta_deg=float(np.rad2deg(theta)),release=release,iterations=iterations,
                    stationary=row['grad_inf_scaled']<=args.gtol,optimizer_message=str(r.message))
         x,d,_,_ = unpack(best)
+        row.update(self.pose_branch(x,args.end=='sync' and release!='polar'))
+        row['stability_check'] = stability
+        row['stationary'] = row['stationary'] and row['proper_pose']
         return row,x,d
 
 
@@ -178,6 +251,8 @@ def main():
     p.add_argument('--angles',help='explicit comma-separated degrees for partial pilot')
     p.add_argument('--skip-release',action='store_true')
     p.add_argument('--gtol',type=float,default=2.e-4)
+    p.add_argument('--stability',default='none',help='none, all or a comma-separated list of degrees')
+    p.add_argument('--hessian-step',type=float,default=2.e-5)
     p.add_argument('--maxiter',type=int,default=450)
     p.add_argument('--restarts',type=int,default=1)
     args = p.parse_args()
