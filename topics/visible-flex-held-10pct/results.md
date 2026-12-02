@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R224](results/R224-exact-common-analytic-cap-and-entire-outgoing-cone.md)：固定g*全帽经精确Wiener端提升，与同raw整常坡肩锥形成共二jet嵌入盘；全域误差≤1.771659e−8、K≤3.200001、support≥1.221216。完整帽生成与连续界附于证明，r=.619内肩仍待。
+
 - [R223](results/R223-the-exact-normalized-keep-rim-is-holomorphic-on-the-full-eleven-hundredths-strip.md)：R208同一原空间共边在整个复角条带|Im ψ|≤.11上真正P/H/D实部严格为正，原有号b/v/c单值全纯且付完整范数；扩大边界解析域，R221径向范围另计。
 
 - [R221](results/R221-complex-characteristics-extend-the-signed-keep-collar-to-radius-1283-over-5000.md)：真实复特征后验与原方程Taylor桥把同一准确keep空间领推进到r=1283/5000=.2566，全程嵌入、νz>.7962642、末角带>.00023182；给完整特征迭代收敛，原固定角Galerkin范围仍按R219。

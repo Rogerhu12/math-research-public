@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **d77ca93a80529a21db8cb850d4a5e5e1d9deb883**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库18:25 UTC真实pull至 **bb7a50ff3bd5c0d8591c27c4ecd5f8c5d6288740**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟19:20 UTC；两次SIGKILL后低内存退避实际恢复。
+公开读头 **d2774458d16eabe40983806069aab91148d97704**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库19:00 UTC真实pull至 **2052d5e352c3307deb99ddebae17f12a2ef85ed7**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟19:55 UTC；两次SIGKILL后低内存退避实际恢复。
 
-根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB、普通MD<100KB；可重算证/数组/网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、逐次读头与来源保于[前H](https://github.com/Rogerhu12/math-research-public/blob/761fbe3426e4057a00155aaa98d789cd619890b5/topics/visible-flex-held-10pct/HANDOFF.md)及历史链，不重做已登记结论。
+根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB、普通MD<100KB；可重算证/数组/网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、逐次读头与来源保于[前H](https://github.com/Rogerhu12/math-research-public/blob/47428a631b1bb5ca7d78691ab0358c1b9a9d5dfb/topics/visible-flex-held-10pct/HANDOFF.md)及历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：71035639a739185d69354a1c7cd743c2953a3e4c、39e3fa841723d4339b258a3ca60a3052492e71e8、8aaf02e6ed5e3bb67b4ce30d6c0c504b108b8367、70dcd7e8ea16566db31be13e0533d7c62aa4d894、23db1d9ae416ada14ff54abbe15e1983053eb4de、d77ca93a80529a21db8cb850d4a5e5e1d9deb883。
+本次续接重推规则读头（双README空差）：d77ca93a80529a21db8cb850d4a5e5e1d9deb883、d2774458d16eabe40983806069aab91148d97704。
 
 ## 1. keep完整闭族与真实空间精化
 
@@ -22,7 +22,8 @@ R209已公开34b08060：原g全部59真log窗和深微核的精确旋转内核�
 
 R208同一实际空间rim的精确Gauss–Codazzi领，R210/R215/R216逐步延拓已公开（完整证及范围见结果索引）。R218该rim的整个原常坡外肩锥到r=.6190173221336065，准确等距嵌入/共二jet，K≤.771615、support≥1.234941、角Jac>.39649；新内端须真实重解内肩。R219完整有号参考/原双残差给全角Galerkin收敛至r=.261、νz>.7989476；R221真复特征/Taylor桥进一步至r=.2566、末条带>.00023182、νz>.7962642，完整特征迭代收敛。R221不冒伸R219固定角Galerkin范围。**R223已登记**：同rim全.11复角带真ReP>.08702388、ReH>.00754846、ReD>5.12399569e−7，完整全纯b/v/c界；新448参考继续。
 
-**R222整理中，未登记**：帽/肩共同使用新raw9ce5681d…和有限同端39ad94f6…。新帽1c4e80e7全连续≤1.761139421913183e−8，旧c23真点≥3.428165289750623e−8；更精c88cf17e全帽≤1.425738249947168e−8、前层真点≥1.5294526383394505e−8。全帽K≤3.2/support≥1.2212163684179054；新肩及整闭几何仍待联合付清。
+**R222完整肩仍待**：raw9ce5681d与有限端39ad，新帽1c4e全域≤1.761139421913183e−8，旧c23真点≥3.428165289750623e−8；帽完整源/必要控制及证已随R224公开。肩24c449f5/1320跨逐字恢复，完整metric与geometry正在跑。**R224已登记**：帽用严格Wiener余量精确提升到同raw解析端，与整常坡肩锥形成嵌入C²盘，全域≤1.7716581250210814e−8、K≤3.200000364/support≥1.22121636827；r_c内肩未接。c88控制已恢复持久并准备R225同解析端实际严格降，不能把盘当闭面。
+
 ## 2. 原固定g深层精化
 
 旧fieldf51939c9…、g7dbece97…的16–256五档已公开。512原根/1152FJ/quad/物理完整返且核过；256→512坡差3.631643633039694e−8。1024 run46882221033完整art15632830389 ZIP a3362c41806d59b142d2ba9c62679615f5c5c4c787658ea3af7bd7aab43b1737，真实相邻512→1024坡差**2.1234386171631315e−9**、再降17.10265倍、非均二阶8.96581026864573e−12、恒等行0；原矩阵双重建一致。[七档说明](notes/2026-12-02-980f70e5-seven-original-rk-physical.md)和verify_radial_physical_return.py已登记，输出SHA8362399a…；不能误把完整回执的老baseline差叫相邻差。
@@ -41,4 +42,4 @@ R202原5cd6c5d7…/g51c64e17…完整46909966567/art15622029919，347成员/84�
 
 ## 恢复与协作
 
-15:32、16:45 UTC两次宿主重置后已恢复；18:39 UTC宿主再失效，根以接口提交669009f6保全；18:49恢复，workspace源保留，临时件按原SHA重建并接实际pull。workspace源持久，临时大件重新单份恢复。public为held10-public；private软链/tmp/held10-private-live-1656。共同旧输入/dev/shm/held10-shared-paid，避免重复344MB。源/必要小参数在held10-{runs,history,geometry}-recovered；大输出用shm/tmp。根顺序推完整结果并查云；runs肩、history帽、geometry原方程后验并行。故障/磁盘/云等待均继续其他可做工作。只有全部条件真完成才改QUEUE。
+15:32、16:45 UTC两次宿主重置后已恢复；18:39 UTC宿主再失效，根以接口提交669009f6保全；18:49恢复，workspace源保留，临时件按原SHA重建并接实际pull。workspace源持久，临时大件重新单份恢复。public为held10-public；private软链/tmp/held10-private-live-1900。共同旧输入/dev/shm/held10-shared-paid，避免重复344MB。源/必要小参数在held10-{runs,history,geometry}-recovered；大输出用shm/tmp。根顺序推完整结果并查云；runs肩、history帽、geometry原方程后验并行。故障/磁盘/云等待均继续其他可做工作。只有全部条件真完成才改QUEUE。
