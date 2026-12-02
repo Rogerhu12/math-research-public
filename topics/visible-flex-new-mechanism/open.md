@@ -85,3 +85,10 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 自由42帽fine真Gram464591、极散1.3978、disk Codazzi3.6528，转Gauss及指定曲率精确的74变量求完整两Codazzi/XYZ。零态2ε肩固定6点的二阶误差已定位，真实改17/33/65及直接物理增量，仍须独立真位置/全reach。[holomorphic整个极盘](results/R938-an-exact-nonlinear-spherical-disk-from-holomorphic-boundary-data.md)只小参数精确，不给全帽。Poisson3048实体的5精化首模均薄且固定根未收敛，改平顶负角和正弯新初g、复用根、不重扫。
 
 加权真皮r小续算复用三实态重核全部jet/权/fullreach/D/Betti；即使有限几何过.1，连续误差、真全流g和相对C²仍开。连续极场用已存par/q/x做新分片双端算子，不重35.88s形拟合。所有主量词继续。
+
+
+## 2026-12-02：真实半径及双端场恢复后继续全闭方程
+
+[实际新返回](notes/2026-12-02-actual-radius-panel-and-exact-shape-returns.md)：18个真权半径候选best reach/D=.09842005仍薄，直接接完整8心后态启动全CGAL皮面Hodge/真材料膜/有限步三Gram，不能把finite图当连续C²族。双端分片已恢复真实场，但固定g三网O5趋−662.69而非0、ODE缺陷仍3.14e−5，不嫁接旧DCT零点。74变量虽恒保指定Gauss/形界，真实Gram153697/XYZ .9315仍未合；肩导数独立加密确下降，真后态全保，接新物理角速/真正全盘解。
+
+[全时Hodge充分证书](results/R935-spherical-Hodge-derivatives-and-a-whole-time-material-and-reach-test.md)已证C¹误差、真材料幅传递和近远对的全reach；仍须实际统一时空界与足够宏幅/厚余量。任何局部或短态都未关闭A的完成量词。
