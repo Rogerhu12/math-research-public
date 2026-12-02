@@ -1,0 +1,68 @@
+{
+  "analytic_cases": [
+    {
+      "unknowns": 20,
+      "eigenvalue": -0.25,
+      "d2U_dq2_N_per_mm": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0000000000000004
+        ]
+      ],
+      "d2U_dC2_N_per_mm": 1.7500000000000004,
+      "sensitivity_skew_rel": 0.0,
+      "bordered_residual_rel": 1.570092458683775e-16,
+      "section_inertia": {
+        "negative": 1,
+        "near_zero": 0,
+        "positive": 11,
+        "method": "symmetric_pivoted_ldl",
+        "full_inertia_checked": true
+      }
+    },
+    {
+      "unknowns": 620,
+      "eigenvalue": -0.25,
+      "d2U_dq2_N_per_mm": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0000000000000004
+        ]
+      ],
+      "d2U_dC2_N_per_mm": 1.7500000000000004,
+      "sensitivity_skew_rel": 0.0,
+      "bordered_residual_rel": 1.570092458683775e-16,
+      "section_inertia": {
+        "negative": 1,
+        "near_zero": 0,
+        "positive": 611,
+        "method": "symmetric_pivoted_ldl",
+        "full_inertia_checked": true
+      }
+    }
+  ],
+  "natural_C_mm": 8.977427635821446,
+  "natural_U_J": 3.8533852646860804e-29,
+  "ray": {
+    "negative": 0,
+    "near_zero": 0,
+    "positive": 142,
+    "method": "symmetric_pivoted_ldl",
+    "full_inertia_checked": true
+  },
+  "section": {
+    "negative": 0,
+    "near_zero": 0,
+    "positive": 141,
+    "method": "symmetric_pivoted_ldl",
+    "full_inertia_checked": true
+  }
+}
