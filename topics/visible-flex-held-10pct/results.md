@@ -2,6 +2,14 @@
 
 ## 新增结论
 
+- [R259](results/R259-original-sixth-order-cells-and-their-complete-endpoint-jacobian.md)：同原有限角方程的四节点六阶单元、全部原端点Schur和共同C¹ bubble重构；37个精确代数阶条件及独立非线性导数核对已付，实际肩精化另算。
+
+- [R258](results/R258-the-exact-inward-collar-of-the-axis-constrained-common-curve.md)：988d自己的全无穷模准确嵌入领到.280，完整原Wiener/1500径盒及几何已付；与.2566内环之间的真实空间域及接缝另付。
+
+- [R257](results/R257-exact-988d-annulus-and-signed-physical-slope-feedback.md)：988d自己准确零周期正K全环，626真内高定心后内坡<1.125e−9、外坡严格7.6336e−8<sup<7.7497e−8，并付全部非恒有号端系数。
+
+- [R256](results/R256-full-second-turn-of-three-actual-equators.md)：三条实际自由赤道各自准确等距/C²收敛及双侧嵌入到|ℓ|=.28569279820409；原特征全段不爆破、正支撑，当前曲率充分界6.952仍待收紧。
+
 - [R255](results/R255-two-material-axis-constraints-on-the-same-original-cap-and-shoulder.md)：988d同词帽/肩真回代，双轴约1e−11、帽双坡RMS2.73352e−8、肩49行1.30400e−5；全N高尾和若干空间二jet仍反升，完整共同接缝未付。
 
 - [R254](results/R254-exact-cbb-shared-rim-and-quantified-true-slope-gap.md)：cbb自己的精确零旋转、零平移嵌入正K全环及真实双坡；外坡sup严格介于9.93e−8和1.700e−7，固定双高度精化不能消掉这条实体缝。
