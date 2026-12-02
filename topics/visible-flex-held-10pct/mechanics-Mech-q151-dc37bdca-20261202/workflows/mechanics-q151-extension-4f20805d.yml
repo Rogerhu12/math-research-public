@@ -1,0 +1,229 @@
+name: q151 contact and amplitude extension 4f20805d
+on:
+  workflow_dispatch:
+    inputs:
+      request:
+        description: Job list relative to the engineering parameters directory
+        default: extension_jobs_4f20805d.json
+        type: string
+        required: true
+  push:
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json
+permissions:
+  contents: read
+env:
+  TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  REQUEST: ${{ inputs.request || 'extension_jobs_4f20805d.json' }}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.select.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/
+      - name: Read requested numerical cases
+        id: select
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          params = (Path(os.environ['TASK']) / 'parameters').resolve()
+          request = (params / os.environ['REQUEST']).resolve()
+          if not request.is_relative_to(params):
+              raise ValueError('Request path leaves the parameters directory')
+          jobs = json.loads(request.read_text())['jobs']
+          names = [job['name'] for job in jobs]
+          if not names or len(set(names)) != len(names):
+              raise ValueError('Expected distinct case names in a nonempty request')
+          for job in jobs:
+              if not re.fullmatch(r'[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}', job['name']):
+                  raise ValueError('Invalid case directory name')
+              if not re.fullmatch(r'[a-zA-Z0-9_-]+\.py', job['script']):
+                  raise ValueError('Expected a filename within the engineering scripts directory')
+              if not isinstance(job['args'], list) or not all(isinstance(x, str) for x in job['args']):
+                  raise ValueError('Expected an argv list of strings')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('matrix=' + json.dumps({'case': names}, separators=(',', ':')), file=out)
+          PY
+
+  compute:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      actions: read
+      contents: write
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    name: ${{ matrix.case }}
+    env:
+      CASE: ${{ matrix.case }}
+      PYTHONUNBUFFERED: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/
+            /topics/visible-flex-held-10pct/scripts/smallcut_c2_representative.py
+            /topics/visible-flex-held-10pct/scripts/smallcut_center_lift.py
+            /topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/full_branch.py
+            /topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/physical_worker.py
+            /topics/visible-flex-held-10pct/scripts/resume_a1252693/recover_artifacts.py
+            /topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/metric_384.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_cut.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_dn.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_certify.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_darboux.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_closed_mesh.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_cap.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_certificate.py
+            /topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/resume.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install the recorded numerical environment
+        run: |
+          python -m venv "$RUNNER_TEMP/q151-venv"
+          "$RUNNER_TEMP/q151-venv/bin/python" -m pip install -r "$TASK/requirements.txt"
+          echo "$RUNNER_TEMP/q151-venv/bin" >> "$GITHUB_PATH"
+      - name: Recover the four SHA-verified source fields
+        id: source
+        env:
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: python "$TASK/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/q151-cache" --archived-basis
+      - name: Run the requested shell calculation
+        id: solve
+        timeout-minutes: 310
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          task = Path(os.environ['TASK']).resolve()
+          request = task / 'parameters' / os.environ['REQUEST']
+          case, = [j for j in json.loads(request.read_text())['jobs'] if j['name'] == os.environ['CASE']]
+          tmp = Path(os.environ['RUNNER_TEMP'])
+          paths = {'{cache}': tmp/'q151-cache', '{out}': tmp/'q151-output', '{grid}': tmp/'q151-grid', '{task}': task}
+          for output in ('{out}', '{grid}'):
+              paths[output].mkdir(parents=True, exist_ok=True)
+          args = list(case['args'])
+          for key, value in paths.items():
+              args = [a.replace(key, str(value)) for a in args]
+          command = [sys.executable, str(task/'scripts'/case['script']), *args]
+          print('argv', json.dumps(command), flush=True)
+          subprocess.run(command, cwd=task, check=True)
+          PY
+      - name: Preserve finite-element and Ritz coefficient arrays
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-extension-${{ github.run_id }}-${{ github.run_attempt }}-${{ matrix.case }}
+          path: |
+            ${{ runner.temp }}/q151-output/**/*.npz
+            ${{ runner.temp }}/q151-output/**/*.npy
+            ${{ runner.temp }}/q151-output/**/*.json
+            ${{ runner.temp }}/q151-output/**/*.csv
+          retention-days: 5
+          if-no-files-found: ignore
+      - name: Record source, output, and array hashes
+        if: always()
+        env:
+          SOURCE_STATUS: ${{ steps.source.outcome }}
+          SOLVE_STATUS: ${{ steps.solve.outcome }}
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, shutil, subprocess, zipfile
+          from pathlib import Path
+          def digest(source):
+              with source.open('rb') as stream:
+                  return hashlib.file_digest(stream, 'sha256').hexdigest()
+          def array_hash(stream):
+              magic = stream.read(8)
+              if len(magic) != 8 or magic[:6] != b'\x93NUMPY' or magic[6] not in (1, 2, 3):
+                  raise ValueError('Invalid NPY member')
+              size = int.from_bytes(stream.read(2 if magic[6] == 1 else 4), 'little')
+              if len(stream.read(size)) != size:
+                  raise ValueError('Incomplete NPY header')
+              return hashlib.file_digest(stream, 'sha256').hexdigest()
+          task = Path(os.environ['TASK'])
+          tmp = Path(os.environ['RUNNER_TEMP'])
+          out = tmp / 'q151-output'
+          case = os.environ['CASE']
+          run = os.environ['GITHUB_RUN_ID']
+          attempt = os.environ['GITHUB_RUN_ATTEMPT']
+          dest = task/'results'/'runs'/run/f'extension-{attempt}-{case}'
+          dest.mkdir(parents=True, exist_ok=True)
+          request = task/'parameters'/os.environ['REQUEST']
+          spec, = [j for j in json.loads(request.read_text())['jobs'] if j['name'] == case]
+          script = task/'scripts'/spec['script']
+          inputs = {n: digest(tmp/'q151-cache'/n) for n in ['15391484434/tensor.npz', '15391678210/cap-field.npz',
+                    '15390973981/unjoined-fit-data.npz', 'joined/cartesian-cap-basis.npz'] if (tmp/'q151-cache'/n).is_file()}
+          files = {}
+          for p in sorted(out.rglob('*')):
+              if not p.is_file() or p.is_symlink():
+                  continue
+              rel = p.relative_to(out)
+              item = {'bytes': p.stat().st_size, 'sha256': digest(p)}
+              if p.suffix in ('.npy', '.npz'):
+                  try:
+                      if p.suffix == '.npy':
+                          with p.open('rb') as s:
+                              item['npy_raw_payload_sha256'] = array_hash(s)
+                      else:
+                          members = {}
+                          with zipfile.ZipFile(p) as z:
+                              for name in z.namelist():
+                                  if name.endswith('.npy'):
+                                      with z.open(name) as s:
+                                          members[name] = array_hash(s)
+                          item['npy_raw_payload_sha256'] = members
+                  except (ValueError, OSError, EOFError, zipfile.BadZipFile) as exc:
+                      item['array_read_failure'] = type(exc).__name__
+              elif p.suffix in ('.json', '.csv') and item['bytes'] < 1_000_000:
+                  target = dest / 'output' / rel
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  shutil.copyfile(p, target)
+              files[rel.as_posix()] = item
+          receipt = {'run_id': run, 'attempt': attempt, 'case': case, 'source_sha': os.environ['GITHUB_SHA'],
+                     'source_recovery': os.environ['SOURCE_STATUS'], 'solver_step': os.environ['SOLVE_STATUS'],
+                     'request': str(request), 'request_sha256': digest(request), 'job': spec,
+                     'script_sha256': digest(script) if script.exists() else None,
+                     'source_fields_sha256': inputs, 'outputs': files}
+          (dest/'run.json').write_text(json.dumps(receipt, indent=2, sort_keys=True) + '\n')
+          PY
+      - name: Commit the small numerical receipts
+        if: always()
+        run: |
+          receipts="$TASK/results/runs/$GITHUB_RUN_ID/extension-$GITHUB_RUN_ATTEMPT-$CASE"
+          test -f "$receipts/run.json"
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git add -- "$receipts"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "q151 extension $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+          for attempt in $(seq 1 40); do
+            prior=$(git rev-parse HEAD^)
+            if git pull --rebase --no-stat origin main; then
+              git diff "$prior" origin/main -- README.md topics/visible-flex-held-10pct/README.md
+              if git push origin HEAD:main; then exit 0; fi
+            fi
+            sleep 3
+          done
+          exit 1

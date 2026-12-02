@@ -1,0 +1,154 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "baseline_commit": "e023679fe0d13b2f7a155187a7b48a8e156fba46",
+  "baseline_kernel_sha256": "9300e5411c316586e073a58b7e5a20e1b2b287aeff0a1a54711c2dc538c127b8",
+  "optimized_kernel_sha256": "b839afeed873082cdaa15e2e2e89016f7bedb557950b219feb8d0f3ea6cacdec",
+  "shell_grid": [
+    8,
+    64,
+    6,
+    4
+  ],
+  "contact_grid": [
+    24,
+    768
+  ],
+  "h_mm": 0.6,
+  "penalty_N_per_mm3": 8,
+  "comparison": [
+    {
+      "angle_rad": 0.0,
+      "errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "active_old": [
+        0,
+        0
+      ],
+      "active_new": [
+        0,
+        0
+      ],
+      "seconds_dense": 0.13295536500299932,
+      "seconds_sparse": 0.004197023001324851
+    },
+    {
+      "angle_rad": 0.17,
+      "errors": [
+        0.0,
+        1.6396824293596122e-16,
+        0.0,
+        0.0
+      ],
+      "active_old": [
+        18,
+        0
+      ],
+      "active_new": [
+        18,
+        0
+      ],
+      "seconds_dense": 0.3394823510025162,
+      "seconds_sparse": 0.007137207001505885
+    },
+    {
+      "angle_rad": 0.4,
+      "errors": [
+        2.2015400409008605e-16,
+        5.725056147905965e-16,
+        0.0,
+        2.0503169976159947e-16
+      ],
+      "active_old": [
+        480,
+        480
+      ],
+      "active_new": [
+        480,
+        480
+      ],
+      "seconds_dense": 0.3711591889987176,
+      "seconds_sparse": 0.008854546998918522
+    },
+    {
+      "angle_rad": 1.1,
+      "errors": [
+        0.0,
+        1.1728808853297968e-15,
+        0.0,
+        0.0
+      ],
+      "active_old": [
+        1500,
+        1480
+      ],
+      "active_new": [
+        1500,
+        1480
+      ],
+      "seconds_dense": 0.3746993009990547,
+      "seconds_sparse": 0.018742113999905996
+    },
+    {
+      "angle_rad": 0.4,
+      "errors": [
+        5.968942526338888e-16,
+        4.953979730124645e-16,
+        2.964085444006219e-16,
+        0.0
+      ],
+      "active_old": [
+        172,
+        172
+      ],
+      "active_new": [
+        172,
+        172
+      ],
+      "seconds_dense": 0.33034515399776865,
+      "seconds_sparse": 0.011233688001084374
+    },
+    {
+      "angle_rad": 0.17,
+      "errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "active_old": [
+        0,
+        0
+      ],
+      "active_new": [
+        0,
+        0
+      ],
+      "seconds_dense": 0.1265500939989579,
+      "seconds_sparse": 0.015925594001600984
+    },
+    {
+      "angle_rad": 0.0,
+      "errors": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "active_old": [
+        0,
+        0
+      ],
+      "active_new": [
+        0,
+        0
+      ],
+      "seconds_dense": 0.1236779339997156,
+      "seconds_sparse": 0.00608255699989968
+    }
+  ],
+  "accepted_scope": "Algebraically identical integral evaluation, not shell or contact convergence."
+}

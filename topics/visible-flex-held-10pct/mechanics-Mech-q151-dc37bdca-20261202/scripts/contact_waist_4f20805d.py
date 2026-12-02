@@ -27,55 +27,103 @@ def skin(jets, sign, h):
 
 
 class Band:
+    """Exact broad phase; integral nodes stay fixed throughout the solve."""
     def __init__(self, field, exterior_sign, weights):
-        self.field, self.sign, self.weights = field, exterior_sign, weights
+        b,g = field.basis,field.grid
+        self.size,self.coeff_shape,self.nbase = field.size,b.shape,b.size
+        self.B,self.H = b.B[:2],b.H[:2]
+        self.ref = g.y0[:3].copy()
+        self.extra = [np.stack([f[j] for f in b.extra],axis=-1) for j in range(3)]
+        self.weights = weights
+        self.sign = np.broadcast_to(exterior_sign,weights.shape)
+        self.q,self.u,self.side,self.dq = g.q,g.u,g.side,g.dq
+        self.anchor_x = np.zeros(field.size)
+        self.anchor_pos = self.ref[0]
+        self.harmonic_bound = abs(self.B[0]).max(axis=0)*abs(self.H[0]).max(axis=0)[:,None]
+        self.extra_bound = np.sqrt((self.extra[0]**2).sum(axis=2)).max(axis=(0,1))
 
-    def contribution(self, x, rotation, translation, centers, radius, penalty, stats):
-        field = self.field
-        jets = field.jets(x)
-        surf, n, jac, offset = skin(jets, self.sign, stats['h_mm'])
+    def candidates(self,x,centers,radius,h):
+        dc = x-self.anchor_x
+        dz = dc[:self.nbase].reshape(self.coeff_shape)
+        bound = float(np.sum(self.harmonic_bound*np.linalg.norm(dz,axis=-1))
+                      +abs(dc[self.nbase:])@self.extra_bound)
+        if bound>4.:
+            z = x[:self.nbase].reshape(self.coeff_shape)
+            mer = np.einsum('rmk,mkc->rmc',self.B[0],z)
+            pos = self.ref[0]+np.einsum('rmc,um->ruc',mer,self.H[0],optimize=True)
+            pos += self.extra[0]@x[self.nbase:]
+            self.anchor_pos,self.anchor_x = pos,x.copy()
+            bound=0.
+        # Triangle bounds include all displacement and the full exterior offset.
+        reach = radius+h/2+bound+1.e-8
+        inside = np.zeros(self.weights.shape,dtype=bool)
+        for center in centers:
+            delta = self.anchor_pos-center
+            inside |= np.einsum('ruc,ruc->ru',delta,delta)<=reach**2
+        return np.nonzero(inside & (self.weights>0))
+
+    def contribution(self,x,rotation,translation,centers,radius,penalty,stats):
+        centers_body = (centers-translation)@rotation
+        ri,ui = self.candidates(x,centers_body,radius,stats['h_mm'])
+        grad,gd,moment,resultant = np.zeros_like(x),np.zeros(2),np.zeros(3),np.zeros(3)
+        if not len(ri):
+            return 0.,grad,gd,moment,resultant
+        z = x[:self.nbase].reshape(self.coeff_shape)
+        matrices,extras,jets = [],[],[]
+        for j,(a,b) in enumerate(((0,0),(1,0),(0,1))):
+            mat = self.B[a][ri]*self.H[b][ui,:,None]
+            extra = self.extra[j][ri,ui]
+            val = np.einsum('amk,mkc->ac',mat,z,optimize=True)
+            val += extra@x[self.nbase:]
+            matrices.append(mat)
+            extras.append(extra)
+            jets.append(self.ref[j,ri,ui]+val)
+        X,p,q = jets
+        cross = np.cross(p,q)
+        jac = np.maximum(np.linalg.norm(cross,axis=-1),1.e-16)
+        n = cross/jac[:,None]
+        offset = self.sign[ri,ui]*stats['h_mm']/2
+        surf = X+offset[:,None]*n
         rotated = surf@rotation.T
         lab = rotated+translation
-        grad_lab = np.zeros_like(lab)
         energy = 0.
-        moment, resultant = np.zeros(3), np.zeros(3)
-        center_derivative = np.zeros(2)
-        for i, center in enumerate(centers):
-            vector = lab-center
-            distance = np.linalg.norm(vector, axis=-1)
-            overlap = np.maximum(radius-distance, 0.)
-            active = (overlap > 0) & (self.weights > 0)
-            if not np.any(active):
+        lab_gradient = np.zeros_like(lab)
+        for i,center in enumerate(centers):
+            vec = lab-center
+            distance = np.linalg.norm(vec,axis=-1)
+            delta = radius-distance
+            active = np.flatnonzero(delta>0)
+            if not len(active):
                 continue
-            measure, delta = self.weights[active], overlap[active]
-            density = penalty*delta
-            unit = vector[active] / np.maximum(distance[active,None], 1.e-16)
-            force_gradient = -(measure*density)[:,None]*unit
-            grad_lab[active] += force_gradient
-            center_derivative[i] -= SIGNS[i]*np.sum(force_gradient[:,1])
-            moment += np.cross(rotated[active],force_gradient).sum(axis=0)
-            resultant += force_gradient.sum(axis=0)
-            energy += .5*np.dot(measure*density,delta)
+            r,u = ri[active],ui[active]
+            w = self.weights[r,u]
+            overlap = delta[active]
+            load = penalty*w*overlap
+            f = -load[:,None]*vec[active]/np.maximum(distance[active,None],1.e-16)
+            lab_gradient[active] += f
+            resultant += f.sum(axis=0)
+            moment += np.cross(rotated[active],f).sum(axis=0)
+            gd[i] -= SIGNS[i]*f[:,1].sum()
+            energy += .5*(load@overlap)
             rec = stats['fingers'][i]
-            rec['active_area_mm2'] += float(measure.sum())
-            rec['active_nodes'] += int(active.sum())
-            if delta.max() > rec['peak_overlap_mm']:
-                r,u = np.unravel_index(np.argmax(np.where(active,overlap,-1.)),overlap.shape)
-                grid = field.grid
-                rec['peak_overlap_mm'] = float(delta.max())
-                rec['peak_material'] = dict(chart='shoulder' if grid.dq[r]<0 else 'cap',
-                                            side=int(grid.side[r]),q=float(grid.q[r]),u=float(grid.u[u]))
-                rec['current_skin_body_mm'] = surf[r,u].tolist()
-            rec['pressure_normal_force_N'] += float(measure@density)
-        grad = np.zeros(field.size)
-        if grad_lab.any():
-            g = grad_lab@rotation
-            # d(normalized(p x q)) = (I-nn.T)d(p x q)/|p x q|.
-            c = offset[...,None]*(g-(g*n).sum(-1)[...,None]*n)/np.maximum(jac[...,None],1.e-16)
-            f = np.zeros_like(jets)
-            f[0],f[1],f[2] = g,np.cross(jets[2],c),np.cross(c,jets[1])
-            grad = field.jet_adjoint(f)
-        return energy, grad, center_derivative, moment, resultant
+            rec['active_area_mm2'] += float(w.sum())
+            rec['active_nodes'] += len(active)
+            rec['pressure_normal_force_N'] += float(load.sum())
+            j = int(np.argmax(overlap))
+            if overlap[j]>rec['peak_overlap_mm']:
+                rr,uu = r[j],u[j]
+                rec['peak_overlap_mm'] = float(overlap[j])
+                rec['peak_material'] = dict(chart='shoulder' if self.dq[rr]<0 else 'cap',
+                                            side=int(self.side[rr]),q=float(self.q[rr]),u=float(self.u[uu]))
+                rec['current_skin_body_mm'] = surf[active[j]].tolist()
+        if np.any(lab_gradient):
+            g = lab_gradient@rotation
+            c = offset[:,None]*(g-(g*n).sum(-1)[:,None]*n)/jac[:,None]
+            base = grad[:self.nbase].reshape(self.coeff_shape)
+            for mat,extra,f in zip(matrices,extras,(g,np.cross(q,c),np.cross(c,p))):
+                base += np.einsum('amk,ac->mkc',mat,f,optimize=True)
+                grad[self.nbase:] += np.einsum('ace,ac->e',extra,f,optimize=True)
+        return energy,grad,gd,moment,resultant
 
 
 class Contact:

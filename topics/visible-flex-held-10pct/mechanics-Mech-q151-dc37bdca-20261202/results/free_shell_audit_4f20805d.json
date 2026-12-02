@@ -1,0 +1,100 @@
+{
+  "schema": "q151-free-ritz-backend-audit-v1",
+  "grid": [
+    4,
+    24,
+    3,
+    3
+  ],
+  "h_mm": 0.6,
+  "scale_case": "H150",
+  "source_revision": "e023679fe0d13b2f7a155187a7b48a8e156fba46",
+  "script_sha256": {
+    "free_shell_4f20805d.py": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+    "amplitude_backend_audit_4f20805d.py": "abe3b75b6dd7fe006fda81b0cc8b1136b2d662a0302aa739ef57e0fe3548351e",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "n_coeff": 78,
+  "frame_rank": 6,
+  "natural_C_mm": 8.968293334546235,
+  "natural_energy_Nmm": 0.0,
+  "family_checks": [
+    {
+      "alpha_deg": 0.0,
+      "C_mm": 8.968293334546235,
+      "S_mm": -6.217248937900877e-15,
+      "frame_inf": 0.0
+    },
+    {
+      "alpha_deg": 30.0,
+      "C_mm": 8.96829333454623,
+      "S_mm": 2.6645352591003757e-15,
+      "frame_inf": 1.7763568394002505e-15
+    },
+    {
+      "alpha_deg": 45.0,
+      "C_mm": 8.968293334546232,
+      "S_mm": 7.105427357601002e-15,
+      "frame_inf": 9.769962616701378e-15
+    },
+    {
+      "alpha_deg": 60.0,
+      "C_mm": 8.968293334546232,
+      "S_mm": 8.881784197001252e-15,
+      "frame_inf": 6.217248937900877e-15
+    },
+    {
+      "alpha_deg": 90.0,
+      "C_mm": 8.968293334546242,
+      "S_mm": 8.456557733083595e-15,
+      "frame_inf": 1.638237026506622e-15
+    }
+  ],
+  "finite_difference_step": 1e-05,
+  "seed": 124,
+  "relative_errors": {
+    "gradient_relative": 8.33358290548938e-10,
+    "hessian_action_relative": 1.355641015579474e-10,
+    "reference_HVP_relative": 5.33933763640846e-16
+  },
+  "sampled_charts": [
+    {
+      "side": 1,
+      "chart": "shoulder",
+      "jet_relative": 1.4305270538950158e-16,
+      "jet_abs": 5.684341886080802e-14,
+      "adjoint_relative": 1.6396674526937944e-14
+    },
+    {
+      "side": 1,
+      "chart": "cap",
+      "jet_relative": 1.4314919951993713e-16,
+      "jet_abs": 2.842170943040401e-14,
+      "adjoint_relative": 2.0975682987576282e-16
+    },
+    {
+      "side": -1,
+      "chart": "shoulder",
+      "jet_relative": 1.4960322673332767e-16,
+      "jet_abs": 5.684341886080802e-14,
+      "adjoint_relative": 5.194052659445061e-16
+    },
+    {
+      "side": -1,
+      "chart": "cap",
+      "jet_relative": 1.4425915098775328e-16,
+      "jet_abs": 2.842170943040401e-14,
+      "adjoint_relative": 8.031866690325528e-16
+    }
+  ],
+  "reference_whitened_min": 0.9999999999998788,
+  "reference_whitened_max": 1.0000000000007598,
+  "pass": true
+}

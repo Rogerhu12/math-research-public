@@ -1,6 +1,10 @@
 """Quasistatic q151 waist contact cycle and independent releases (N, mm, rad)."""
 import argparse
+import atexit
+import fcntl
+import hashlib
 import json
+import os
 from pathlib import Path
 
 import numpy as np
@@ -18,6 +22,77 @@ def json_save(path, data):
     tmp = path.with_suffix('.tmp')
     tmp.write_text(json.dumps(data,allow_nan=False,indent=2)+'\n')
     tmp.replace(path)
+
+
+def work_balance(states):
+    """Trapezoidal external work, including the turning point in both sweeps."""
+    sweeps = {}
+    for prev, cur in zip(states, states[1:]):
+        angle = np.deg2rad(cur['theta_deg'] - prev['theta_deg'])
+        work = float(.5 * angle * (prev['drive_torque_Nm'] + cur['drive_torque_Nm']))
+        delta = cur['total_potential_J'] - prev['total_potential_J']
+        rec = sweeps.setdefault(cur['direction'], dict(steps=0, work_J=0., delta_potential_J=0.,
+                                                       max_abs_step_defect_J=0.))
+        rec['steps'] += 1
+        rec['work_J'] += work
+        rec['delta_potential_J'] += delta
+        rec['max_abs_step_defect_J'] = max(rec['max_abs_step_defect_J'], abs(work-delta))
+    for rec in sweeps.values():
+        rec['work_minus_delta_J'] = rec['work_J'] - rec['delta_potential_J']
+    return dict(sweeps=sweeps, work_J=sum(r['work_J'] for r in sweeps.values()),
+                delta_potential_J=sum(r['delta_potential_J'] for r in sweeps.values()),
+                work_minus_delta_J=sum(r['work_minus_delta_J'] for r in sweeps.values()))
+
+
+def save_cycle(out, data, loaded, released):
+    """Publish the self-contained restart before its human-readable JSON mirror."""
+    data['external_work'] = work_balance(data['states'])
+    n = data['n_shell_dofs']
+    release_rows = data['releases']
+    tmp = out/'states.npz.tmp'
+    with tmp.open('wb') as stream:
+        np.savez_compressed(stream, checkpoint_version=2, metadata=json.dumps(data, allow_nan=False),
+            x=np.asarray([s[0] for s in loaded]).reshape(-1,n),
+            d=np.asarray([s[1] for s in loaded]).reshape(-1,2),
+            theta_deg=np.asarray([r['theta_deg'] for r in data['states']]),
+            release_x=np.asarray([s[0] for s in released]).reshape(-1,n),
+            release_d=np.asarray([s[1] for s in released]).reshape(-1,2),
+            release_from_index=np.asarray([r['from_index'] for r in release_rows], dtype=int),
+            release_hand=np.asarray([r['release'] for r in release_rows], dtype='U5'),
+            release_rotvec_rad=np.asarray([r['pose_increment_rotvec_rad'] for r in release_rows]).reshape(-1,3),
+            release_shift_mm=np.asarray([r['pose_translation_mm'] for r in release_rows]).reshape(-1,3))
+    tmp.replace(out/'states.npz')
+    json_save(out/'cycle.json', data)
+
+
+def resume_cycle(out, data, angles):
+    archive = out/'states.npz'
+    if not archive.exists():
+        if (out/'cycle.json').exists():
+            raise ValueError('Existing partial JSON has no restart coefficients. Use a new output directory.')
+        return data, [], []
+    with np.load(archive, allow_pickle=False) as z:
+        if 'checkpoint_version' not in z or int(z['checkpoint_version']) != 2:
+            raise ValueError('Legacy output has no complete restart metadata. Use a new output directory.')
+        saved = json.loads(z['metadata'].item())
+        if saved.get('model_source_sha256') != data.get('model_source_sha256'):
+            raise ValueError('Restart model source differs from the saved coefficient basis or contact law')
+        for key, value in data['parameters'].items():
+            if key not in ('out','cache','grid_dir') and saved['parameters'].get(key) != value:
+                raise ValueError(f'Restart parameter differs: {key}')
+        n, m = len(saved['states']), len(saved['releases'])
+        if (z['x'].shape != (n,data['n_shell_dofs']) or z['d'].shape != (n,2)
+                or z['release_x'].shape != (m,data['n_shell_dofs']) or z['release_d'].shape != (m,2)
+                or n > len(angles) or not np.allclose(z['theta_deg'],angles[:n],rtol=0,atol=1e-9)):
+            raise ValueError('Inconsistent restart dimensions or loading history')
+        if (not np.array_equal(z['release_from_index'],[r['from_index'] for r in saved['releases']]) or
+                z['release_hand'].tolist()!=[r['release'] for r in saved['releases']] or
+                not np.allclose(z['theta_deg'],[r['theta_deg'] for r in saved['states']],rtol=0,atol=1e-9)):
+            raise ValueError('Restart source-state labels disagree with diagnostics')
+        loaded = list(zip(z['x'],z['d']))
+        released = list(zip(z['release_x'],z['release_d']))
+    json_save(out/'cycle.json', saved)
+    return saved, loaded, released
 
 
 def left_jacobian(v):
@@ -93,6 +168,7 @@ class Experiment:
         top = shell.frame((patch & (g.side>0))[:,None])
         bottom = shell.frame((patch & (g.side<0))[:,None])
         load = top if args.end=='free' else np.vstack((top,bottom[-1]))
+        self.constraint_rows = load
         self.W = shell.whitener(load)
         self.pose_weights = []
         for side in (1,-1):
@@ -159,8 +235,21 @@ class Experiment:
                 return total,gradient
             diagnostics = shell.strains(x)
             diagnostics.update(self.iso.evaluate(x,theta,stats))
+            upper = lower = None
+            if release is None:
+                lower = 0.
+                if args.end == 'sync':
+                    A = self.constraint_rows
+                    norms = np.linalg.norm(A, axis=1)
+                    multipliers = np.linalg.lstsq((A/norms[:,None]).T, gx, rcond=None)[0] / norms
+                    w, p = self.pose_weights[-1]
+                    y = shell.jets(x)[0]
+                    correlation = np.sum(w*(p[...,0]*y[...,0] + p[...,1]*y[...,1]))
+                    lower = float(multipliers[-1]*correlation/1000)
+                upper = float(m/1000 - lower)
             return dict(**diagnostics,contact_J=cp/1000,finger_J=finger_u/1000,
                         total_potential_J=total/1000,drive_torque_Nm=m/1000 if release is None else None,
+                        upper_drive_torque_Nm=upper,lower_drive_torque_Nm=lower,
                         fingers=stats['fingers'],pose_translation_mm=shift.tolist(),
                         pose_increment_rotvec_rad=rot.tolist(),
                         grad_inf_scaled=float(abs(gradient).max()))
@@ -226,6 +315,10 @@ class Experiment:
         x,d,_,_ = unpack(best)
         row.update(self.pose_branch(x,args.end=='sync' and release!='polar'))
         row['stability_check'] = stability
+        row['stability_status'] = ('unchecked' if stability is None else
+                                   'inconclusive' if not stability['converged'] else
+                                   'resolved_negative' if stability['negative_resolved'] else
+                                   'no_resolved_negative')
         row['stationary'] = row['stationary'] and row['proper_pose']
         return row,x,d
 
@@ -267,6 +360,10 @@ def main():
         forward = np.linspace(0.,360.,n+1)
         angles = np.r_[forward,forward[-2::-1]]
     args.out.mkdir(exist_ok=True,parents=True)
+    # Each output directory belongs to one continuation at a time.
+    directory_fd = os.open(args.out, os.O_RDONLY)
+    atexit.register(os.close, directory_fd)
+    fcntl.flock(directory_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
     sh = FreeShell(args.cache,args.nr,args.nt,args.K,args.M,args.h,grid_dir=args.grid_dir)
     contact = Contact(sh,args.contact_radial,args.contact_angular,args.radius)
     ex = Experiment(sh,contact,args)
@@ -275,14 +372,21 @@ def main():
     data = dict(parameters=params,short_axis_skin_width_mm=contact.short_axis_skin_width_mm,
                 rest_centers_mm=contact.rest_centers.tolist(),n_shell_dofs=sh.size,
                 natural_projected_C_mm=sh.natural_C,states=[],releases=[])
-    history = []
-    for i,deg in enumerate(angles):
+    scripts = Path(__file__).resolve().parent
+    data['model_source_sha256'] = {name: hashlib.sha256((scripts/name).read_bytes()).hexdigest() for name in
+        ('contact_cycle_4f20805d.py','contact_waist_4f20805d.py','free_shell_4f20805d.py',
+         'q151_ritz.py','q151_geometry.py','ritz_tangent.py')}
+    data, history, released = resume_cycle(args.out, data, angles)
+    if history:
+        x,d = history[-1]
+    for i in range(len(history),len(angles)):
+        deg = angles[i]
         row,x,d = ex.solve(x,d,np.deg2rad(deg))
         row['index'] = i
         row['direction'] = 'decreasing' if i and deg<angles[i-1] else 'increasing'
         data['states'].append(row)
         history.append((x.copy(),d.copy()))
-        json_save(args.out/'cycle.json',data)
+        save_cycle(args.out,data,history,released)
         print(f"{i}  theta={deg:g}  U={row['total_potential_J']:.8g} J  "
               f"torque={row['drive_torque_Nm']:.8g} Nm  ginf={row['grad_inf_scaled']:.4g}  nit={row['iterations']}",flush=True)
     if not args.skip_release:
@@ -294,14 +398,15 @@ def main():
                 candidates.add(int(found[0]))
         for i in sorted(candidates):
             for hand in ('waist','polar'):
-                row,_,_ = ex.solve(*history[i],np.deg2rad(angles[i]),release=hand)
+                if any(r['from_index']==i and r['release']==hand for r in data['releases']):
+                    continue
+                row,rx,rd = ex.solve(*history[i],np.deg2rad(angles[i]),release=hand)
                 row['from_index'] = i
                 data['releases'].append(row)
-                json_save(args.out/'cycle.json',data)
-    np.savez_compressed(args.out/'states.npz',x=np.stack([t[0] for t in history]),
-                        d=np.stack([t[1] for t in history]),theta_deg=angles)
+                released.append((rx,rd))
+                save_cycle(args.out,data,history,released)
     data['all_stationary'] = all(r['stationary'] for r in data['states']+data['releases'])
-    json_save(args.out/'cycle.json',data)
+    save_cycle(args.out,data,history,released)
 
 
 if __name__=='__main__':
