@@ -22,16 +22,7 @@ def read_peak(path):
                                   run=int(receipt['run_id']), sourceCommit=receipt['source_sha'])
 
 
-def compare(coarse, fine):
-    a, b = read_peak(coarse), read_peak(fine)
-    old, new = a[0], b[0]
-    size = new['input'].split('-')[0]
-    if size != old['input'].split('-')[0] or new['localElements'] <= old['localElements']:
-        raise ValueError('The inputs must have the same size and increasing local refinement')
-    for key in ('widthD','bodyDivisions','collarDivisions','azimuths','reintegrationGaussOrder'):
-        if old[key] != new[key]:
-            raise ValueError(f'Inconsistent G4 settings: {key}')
-
+def compare_faces(old, new):
     def relative(prev, current):
         if not math.isfinite(prev) or not math.isfinite(current) or current == 0:
             raise ValueError('A physical-face relative peak requires a finite nonzero fine value')
@@ -50,6 +41,20 @@ def compare(coarse, fine):
             rows[face][region] = dict(coarseAbsStrain=v0, fineAbsStrain=v1, coarseVMMPa=c[vm],
                                       fineVMMPa=f[vm], relativeAbsStrain=relative(v0,v1),
                                       relativeVM=signed[vm])
+    return rows
+
+
+def compare(coarse, fine):
+    a, b = read_peak(coarse), read_peak(fine)
+    old, new = a[0], b[0]
+    size = new['input'].split('-')[0]
+    if size != old['input'].split('-')[0] or new['localElements'] <= old['localElements']:
+        raise ValueError('The inputs must have the same size and increasing local refinement')
+    for key in ('widthD','bodyDivisions','collarDivisions','azimuths','reintegrationGaussOrder'):
+        if old[key] != new[key]:
+            raise ValueError(f'Inconsistent G4 settings: {key}')
+
+    rows = compare_faces(old, new)
     return dict(size=size, phaseDeg=90, coarse=old['localElements'], fine=new['localElements'],
                 comparison='absolute difference divided by the finer absolute value',
                 inputs=[a[1],b[1]], byPhysicalFace=rows)

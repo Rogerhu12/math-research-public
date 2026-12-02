@@ -201,7 +201,17 @@
       "run": 46841947055,
       "source_commit": "b3632405151d664672715b1a8c2a52b1c2796cc3",
       "scope": "D150 45-degree continuation from the actual K128 with three additional larger diagnostic steps; analytic Hessian and all numerical acceptance thresholds preserved",
-      "completion_and_convergence": "Running at registration. A stable diagnostic window only allows the Newton solve to proceed; K144/K160 stationary fields and adjacent peaks must be accepted separately."
+      "completion_and_convergence": "K144 checkpoint completed and stationary (projected residual2.28950485e-6); the original fixed-step error remains3.59699013e-5, while the first accepted Richardson triple [.0128,.0064,.0032] passes the unchanged2e-5. K128-to-K144 U/torque differences0.0880912%/0.0701542%, but signed global peaks/VM5.50503%/4.13401%/3.06397% and each-physical-face area maxabs/VM up to5.12231%, so K144 is not accepted. K160 continues from the actual K144 field.",
+      "checkpoints": [
+        {
+          "K": 144,
+          "artifact_id": 15589557206,
+          "zip_sha256": "ef48c3bc8a1c354e437e78112392ef2b31f0de7cbbcdc4e62c0885ef43dc842f",
+          "state_sha256": "863b83d0ba8962365f33015f3a391874c07fc4dc38e41219bae030d721334bd9",
+          "receipt": "results/runs/46841947055/held-d150-45-K144-checkpoint/run.json",
+          "accepted": false
+        }
+      ]
     }
   ],
   "rule_reads": {
@@ -280,7 +290,7 @@
   "controlled_physical_face_area_audit": {
     "scope": "Read-only comparison of actual G4 physical-face area extrema, independently of the 24 boundary traces. No equilibrium was recomputed.",
     "filesSHA256": {
-      "scripts/check_controlled_face_peaks.py": "55084d5aad14d6c826788bd08bca65222b1932dc355fcfc279be914d140f0cde",
+      "scripts/check_controlled_face_peaks.py": "0885695edfd7c4563882fea29e12674250c15a2be2a7eca26e593dbd6faea58a",
       "results/controlled_h150_e96_faces.json": "67a905943bd561205bf0d0ccbb9a0b0d59925ffa014c207e3a762df61d863831",
       "results/controlled_d150_e192_faces.json": "93d94158f6d49810c82af04eacd7a27463712556843fcef1e39fd42042aedb29"
     }
@@ -290,6 +300,13 @@
     "filesSHA256": {
       "scripts/clamped_revolution_audit.py": "d541da8556f2fd82ef69dadd2a6917153d9d938dc4bd5665cf0d13c5695b81e8",
       "scripts/fixed_b_face_readback.py": "477ac578bd433253f1ea179b61047653c2349ab5fa1dd387504fa81b68aecbef"
+    }
+  },
+  "D150_45_physical_face_audit": {
+    "scope": "Read-only independent physical-face area-peak comparison from actual fixed original-span G4 receipts. Both maxabs/VM and signed extrema retained; no optimization.",
+    "filesSHA256": {
+      "scripts/check_d45_face_peaks.py": "f08229c590a68e81479f28b3602af9be7529843b62829146a07ca0cfa89c19ac",
+      "results/D150_45_K128_K144_face_peaks.json": "20a337b4d6c7c86c06da4339d41aae172a984be515d480ac74bb7b4397f6a0a2"
     }
   }
 }
