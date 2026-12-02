@@ -281,3 +281,5 @@
 - [R938 全帽有限Green、所有奇偶模与真实极盘的全幅共振公差](results/R938-a-whole-cap-Green-equation-for-finite-bends-of-the-strictly-thick-inverse-material-2326.md)：3c859已根/exact核，零signed2326的指定内极盘合矩<.014；完整有限解和全k逆界仍开。
 
 - [首次熵接入产生精确包含宏观真带的闭C²嵌入环面](results/the-first-entropic-graft-is-a-closed-C2-carrier-of-the-macroscopic-genuine-ribbon.md)：46969789619真实.03接入过、新整面D和条件材比>.3；接入后reach/共g仍开，首肩d961已配置。
+
+- [两个真螺旋上的五标点能分离动态注册端面的整像](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)：c163ce已根/exact核，任意C²背景亦可；20fab首实际标签检查已配置，不能替代全时共g载体。
