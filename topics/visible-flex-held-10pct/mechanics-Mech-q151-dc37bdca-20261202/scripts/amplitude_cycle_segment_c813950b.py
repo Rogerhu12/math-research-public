@@ -16,6 +16,7 @@ def sha(path):
 
 def files(root):
     items=sorted((root/"out").glob("*.json"))+sorted((root/"states").glob("*.npy"))
+    items += sorted((root/"quadrature").glob("*"))
     return {str(p.relative_to(root)):sha(p) for p in items if p.is_file()}
 
 
@@ -117,7 +118,15 @@ def finish(root):
         prev=checksum
     if not info["prior_accepted"]<=count<=info["prior_accepted"]+10:
         raise ValueError("Segment entry count mismatch")
-    result=dict(schema=1,run_id=os.environ["GITHUB_RUN_ID"],workflow_commit=os.environ["GITHUB_SHA"],
+    from amplitude_exact_axes_bridge_c813950b import CERTIFICATE, ARCHIVE, expected_metadata, identity
+    witness_dir=root/"quadrature"
+    cert=json.loads((witness_dir/CERTIFICATE).read_text())
+    if (sha(witness_dir/ARCHIVE)!=cert["npz_sha256"] or
+            (count and identity(expected_metadata(data))!=identity(cert["native_quadrature"]))):
+        raise ValueError("Completed trajectory has a different native quadrature witness")
+    result=dict(grid_witness=dict(npz_sha256=cert["npz_sha256"],
+                    integration_sha256=cert["native_quadrature"]["integration_sha256"],
+                    peak_rule_sha256=cert["native_quadrature"]["peak_rule_sha256"]),schema=2,run_id=os.environ["GITHUB_RUN_ID"],workflow_commit=os.environ["GITHUB_SHA"],
                 fingerprint=data["fingerprint"],status=data["status"],accepted_entries=count,
                 accepted_this_segment=count-info["prior_accepted"],last_entry_sha256=prev,files_sha256=files(root),**info)
     temp=root/"segment.tmp";temp.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
@@ -135,4 +144,16 @@ if __name__=="__main__":
         finish(a.root)
     else:
         src=json.loads((a.root.parent/"segment_request.json").read_text())["numerical_source"]
-        os.execve(sys.executable,[sys.executable,*command(a.root,a.frozen,a.cache)],dict(os.environ,GITHUB_SHA=src))
+        cfg=settings()
+        bridge=Path(__file__).with_name("amplitude_exact_axes_bridge_c813950b.py")
+        adapter=[str(bridge),"--frozen",str(a.frozen),"--cache",str(a.cache),
+                 "--parameters",str(a.frozen/"parameters"/cfg["parameters"]),
+                 "--witness-dir",str(a.root/"quadrature")]
+        if os.environ.get("RESUME_ID"):
+            journal,=(a.root/"out").glob("*_checkpoint.json")
+            adapter.extend(("--expected-receipt",str(journal)))
+        donor=os.environ.get("Q151_GRID_DONOR")
+        if donor:
+            adapter.extend(("--donor",donor,"--donor-sha256",os.environ["Q151_GRID_DONOR_SHA256"]))
+        env=dict(os.environ,GITHUB_SHA=src,Q151_GRID_CONTROLLER_COMMIT=os.environ["GITHUB_SHA"])
+        os.execve(sys.executable,[sys.executable,*adapter,"--",*command(a.root,a.frozen,a.cache)],env)
