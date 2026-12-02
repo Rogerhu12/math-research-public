@@ -1,0 +1,98 @@
+{
+  "mesh": "L12x16",
+  "source_stride": 8,
+  "unknowns": 557,
+  "points": 58880,
+  "build_sec": 11.457411224000026,
+  "reference_H_sec": 3.840135800000013,
+  "reference_LU_sec": 0.012239191999981358,
+  "prescribed_quadrature": {
+    "sample_U_J": 0.16873110200290042,
+    "sample_Um_J": 7.096939614043022e-14,
+    "sample_Ub_J": 0.16873110200282945,
+    "reference_U_J": 0.168745121242343,
+    "relative_error": 8.307937639540506e-05,
+    "sampled_area_mm2": 85842.52371191392,
+    "reference_area_mm2": 85842.52356074266
+  },
+  "energy_gradient_sec": 0.05137857400001167,
+  "euclidean_initial": {
+    "U_J": 0.024564364451900446,
+    "dual": 7.009999362388683,
+    "constraint_inf": 5.551115123125783e-17
+  },
+  "predictor_initial": {
+    "U_J": 0.00015958287438871464,
+    "dual": 0.18538872407485202,
+    "constraint_inf": 5.551115123125783e-17
+  },
+  "chord_states": [
+    {
+      "U_J": 0.00014273647001508373,
+      "dual": 0.006751254424828049,
+      "constraint_inf": 1.6653345369377348e-16
+    },
+    {
+      "U_J": 0.00014271463576856852,
+      "dual": 0.00034915921186361496,
+      "constraint_inf": 3.734800402622622e-17
+    },
+    {
+      "U_J": 0.00014271457778667024,
+      "dual": 1.9182265033975937e-05,
+      "constraint_inf": 3.0220077557952396e-17
+    }
+  ],
+  "predictor_with_polish": {
+    "seconds": 0.5862254970000151,
+    "new_H": 0,
+    "iterations": 0,
+    "U_J": 0.0001427145777866702,
+    "dual": 1.9182265034400348e-05,
+    "converged": true
+  },
+  "ordinary": {
+    "seconds": 11.971996093000001,
+    "new_H": 3,
+    "iterations": 3,
+    "U_J": 0.00014271457761156869,
+    "dual": 1.4961002395080472e-11,
+    "converged": true
+  },
+  "difference": {
+    "U_J": 1.7510152399216605e-13,
+    "force_N": 9.857711427252447e-06,
+    "position_max_mm": 7.575392874268897e-07,
+    "face_peak_pct": 1.1403871916920716e-07
+  },
+  "all_exact_H": [
+    {
+      "sec": 3.840119880000003,
+      "nodal_sec": 0.6054939059999072,
+      "nnz": 82999
+    },
+    {
+      "sec": 3.8301600739999913,
+      "nodal_sec": 0.6006675379998967,
+      "nnz": 82999
+    },
+    {
+      "sec": 3.842624951000005,
+      "nodal_sec": 0.6058608099998537,
+      "nnz": 82999
+    },
+    {
+      "sec": 3.8326056509999944,
+      "nodal_sec": 0.6056388430001789,
+      "nnz": 82999
+    }
+  ],
+  "peak_rss_MiB": 1364.2734375,
+  "wall_sec": 28.063037140000006,
+  "source": "1cab28d34a89eb9505ab3ebbc9fa2f7c9825a437",
+  "run_id": "46921827254",
+  "sha256": {
+    "amplitude_free_spline.py": "7c86b70833450ad432a8158660f72e3fc8185b382a7c0f902f7b4f39a8042e91",
+    "amplitude_perf_c813950b.py": "660c18382ff34dd37cf111b61ee4c22c0252d45d13e64bc88421ce55b91cc204"
+  }
+}
