@@ -5,7 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 import numpy as np
-from free_shell_4f20805d import FreeShell
+from contact_readback_4f20805d import model_class
 from phase_enrichment_4f20805d import phase_angles, sampler_audit
 from contact_waist_4f20805d import rotate_z,skin
 from koiter import forms,surface_fields
@@ -296,6 +296,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',required=True);p.add_argument('--cycle',type=Path,required=True)
     p.add_argument('--states',type=Path,required=True);p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--frozen-free-shell',type=Path,help='exact producer FreeShell source for archived coefficients')
     p.add_argument('--grid-dir');p.add_argument('--sections',type=Path)
     p.add_argument('--n',type=int,default=24)
     selection=p.add_mutually_exclusive_group()
@@ -305,9 +306,13 @@ def main():
     if args.n<3:
         p.error('--n must be at least 3')
     data=json.loads(args.cycle.read_text());c=data['parameters']
+    scriptdir=Path(__file__).resolve().parent
+    FreeShell,replay_model=model_class(data,scriptdir,args.frozen_free_shell)
     family_step=float(c.get('family_step_deg',15.))
     sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],
                  angles=phase_angles(family_step),grid_dir=args.grid_dir)
+    if sh.size!=data['n_shell_dofs']:
+        raise ValueError('Producer and evaluator coefficient counts differ')
     phase_map=sampler_audit(sh)
     if 'raw_angles_deg' in data and list(sh.angles)!=data['raw_angles_deg']:
         raise ValueError('Saved family enrichment list differs')
@@ -344,7 +349,7 @@ def main():
     provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states)}
     provenance[str(Path(__file__))]=script_sha
     args.out.parent.mkdir(parents=True,exist_ok=True)
-    args.out.write_text(json.dumps(dict(parameters=c,independent_phase_basis=phase_map,raw_angles_deg=list(sh.angles),input_and_script_sha256=provenance,
+    args.out.write_text(json.dumps(dict(parameters=c,recorded_model_source_sha256=data['model_source_sha256'],replay_model_source_sha256=replay_model,independent_phase_basis=phase_map,raw_angles_deg=list(sh.angles),input_and_script_sha256=provenance,
                                        samples_per_axis=2*args.n+1,
                                        contact_readback='local exterior gap clipped on both natural-surface triangle diagonals; direct two-coordinate continuous peak refinement',
                                        states=out),indent=2,allow_nan=False)+'\n')

@@ -1,0 +1,55 @@
+{
+  "changed_shell_methods": [
+    "__init__",
+    "strains",
+    "whitener"
+  ],
+  "coefficient_producer_commit": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+  "constructor_diagnostic_assignments": [
+    "registration_weights",
+    "registration_template"
+  ],
+  "contact_function_ast_sha256": {
+    "rotate_z": "c80a7b86dd088b2d47c24a7f35861e1bad7226bd937694ef5ef6e4e7da78d435",
+    "skin": "ad743f88131dbcd4da1b6f8a43915d6bc1ed8dc0ea4815dbb932eb6145ff1d99"
+  },
+  "free_shell_sample_ast_sha256": "f2f81778211c1f64cec2c19a6b7f3c01c88f76b68f2a395ab5178e55955eb92a",
+  "identical_Field_class": true,
+  "imported_module_sha256": {
+    "contact_waist_4f20805d.py": {
+      "producer": "b839afeed873082cdaa15e2e2e89016f7bedb557950b219feb8d0f3ea6cacdec",
+      "readback": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+    },
+    "free_shell_4f20805d.py": {
+      "producer": "ff894c079d6be06925096a90ab8570f370fdf68fa26683419da69146d96c3530",
+      "readback": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+    },
+    "koiter.py": {
+      "producer": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "readback": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+    },
+    "q151_geometry.py": {
+      "producer": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "readback": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+    },
+    "q151_ritz.py": {
+      "producer": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "readback": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+    },
+    "ritz_tangent.py": {
+      "producer": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+      "readback": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    }
+  },
+  "interpretation": "The footprint reader imported the later shell and waist modules. The coefficient basis, sampled jets and the two waist functions it calls have the same definitions. The reader does not call FreeShell.strains or FreeShell.whitener. A frozen producer module is available for explicit original-source readbacks.",
+  "producer_and_reader_shell_file_identical": false,
+  "readback_modules_matching_commit": "8157d29530b4c63a283618e538148292369d1e64",
+  "recorded_main_kernel_sha256": [
+    "e4b17527c6418b4132090bf9dd09dffb4cdc7afade2f6c3cd69f7bad25e63525",
+    "9aeb66a09be03eddc2c46935439f3a98a355e724cd9dbcfb932fc41465f6f072"
+  ],
+  "same_constructor_after_removing_two_unused_assignments": true,
+  "schema": "q151-selected-footprint-model-provenance-v1",
+  "scope": "Source audit of 16 saved L1 states in the fixed/free and compliant/free footprint readbacks.",
+  "summary_sha256": "e4502723da6d620bcda910075a3e50a0bb706b8f417ab7482f90cef5d509f135"
+}

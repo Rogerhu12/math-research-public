@@ -2,10 +2,13 @@
 import argparse
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
 import tempfile
+import time
+from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 
@@ -145,7 +148,8 @@ def stagger(args, source, run):
     result = args.out/'release-stagger-Q2.json'
     run('contact_stagger', '--cycle', source/'cycle.json', '--states', source/'states.npz',
         '--angles', '90', '--contact-radial', '48', '--contact-angular', '1536',
-        '--cache', args.cache, '--grid-dir', args.grid_dir, '--out', result)
+        '--cache', args.cache, '--grid-dir', args.grid_dir, '--out', result,
+        '--frozen-free-shell', args.frozen_free_shell)
     data=doc(result)
     require(len(data['cases'])==2 and len(data['paired'])==1, 'Incomplete shifted release pair')
     return dict(scope='same saved loaded state, doubled contact quadrature with two grid phases',
@@ -159,7 +163,7 @@ def geometry(args, source, run):
         path = args.out/f'geometry-n{n}.json'
         run('contact_geometry', '--cycle', source/'cycle.json', '--states', source/'states.npz',
             '--indices', ','.join(map(str,INDICES)), '--n', n, '--out', path, '--cache', args.cache,
-            '--grid-dir', args.grid_dir)
+            '--grid-dir', args.grid_dir, '--frozen-free-shell', args.frozen_free_shell)
         data = doc(path)['states']
         require([s['index'] for s in data] == list(INDICES), 'Missing requested contact samples')
         docs.append(data)
@@ -217,6 +221,7 @@ def main():
     p.add_argument('--out', required=True, type=Path)
     p.add_argument('--base', type=Path, default=Path(__file__).resolve().parents[1])
     p.add_argument('--archive-dir', type=Path, help='optional scratch directory with original ZIPs')
+    p.add_argument('--frozen-free-shell',type=Path,help='optional locally restored exact producer source')
     args = p.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     audit = dict(mode=args.mode,driver_sha256=digest(Path(__file__)),status='running',steps=[])
@@ -237,6 +242,28 @@ def main():
         else:
             with tempfile.TemporaryDirectory(prefix='q151-audit-') as d:
                 source = recover(args,Path(d),audit)
+                if args.mode!='readers':
+                    expected=doc(source/'cycle.json')['model_source_sha256']['free_shell_4f20805d.py']
+                    if args.frozen_free_shell is None:
+                        relative='topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py'
+                        url='https://raw.githubusercontent.com/Rogerhu12/math-research-public/'+audit['original_source_commit']+'/'+relative
+                        headers={}
+                        token=os.environ.get('HELD10_GH_TOKEN')
+                        if token:headers['Authorization']='Bearer '+token
+                        for attempt in range(3):
+                            try:
+                                with urlopen(Request(url,headers=headers),timeout=30) as stream:
+                                    content=stream.read()
+                                break
+                            except Exception:
+                                if attempt==2:raise
+                                time.sleep(3*(attempt+1))
+                        require(sha256(content).hexdigest()==expected,'Retrieved producing module hash differs')
+                        args.frozen_free_shell=Path(d)/'producer_free_shell.py'
+                        args.frozen_free_shell.write_bytes(content)
+                    require(digest(args.frozen_free_shell)==expected,'Frozen producing module hash differs')
+                    audit['frozen_model_source_sha256']=expected
+                    save(receipt,audit)
                 operation = readers if args.mode=='readers' else stagger if args.mode=='stagger-compliant' else geometry
                 audit['checks'] = operation(args,source,run)
         audit['status'] = 'completed'

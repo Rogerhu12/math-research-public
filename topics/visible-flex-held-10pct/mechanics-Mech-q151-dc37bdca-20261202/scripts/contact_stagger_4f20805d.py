@@ -10,7 +10,8 @@ from scipy.linalg import eigh, null_space
 from scipy.spatial.transform import Rotation
 from contact_cycle_4f20805d import Experiment, left_jacobian
 from contact_waist_4f20805d import Contact, SIGNS
-from free_shell_4f20805d import FreeShell
+from contact_readback_4f20805d import model_class
+from phase_enrichment_4f20805d import phase_angles, sampler_audit
 
 
 class ShiftedWaist:
@@ -103,6 +104,7 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache',required=True)
     parser.add_argument('--grid-dir')
+    parser.add_argument('--frozen-free-shell',type=Path,help='exact producer FreeShell source for archived coefficients')
     parser.add_argument('--cycle',required=True,type=Path)
     parser.add_argument('--states',required=True,type=Path)
     parser.add_argument('--out',required=True,type=Path)
@@ -115,7 +117,15 @@ def main():
     p.stability='all'
     nr=a.contact_radial or p.contact_radial
     nu=a.contact_angular or p.contact_angular
-    sh=FreeShell(a.cache,p.nr,p.nt,p.K,p.M,p.h,grid_dir=a.grid_dir)
+    here=Path(__file__).resolve().parent
+    FreeShell,replay_model=model_class(data,here,a.frozen_free_shell)
+    sh=FreeShell(a.cache,p.nr,p.nt,p.K,p.M,p.h,
+                 angles=phase_angles(float(getattr(p,'family_step_deg',15.))),grid_dir=a.grid_dir)
+    if sh.size!=data['n_shell_dofs']:
+        raise ValueError('Producer and evaluator coefficient counts differ')
+    if 'raw_angles_deg' in data and list(sh.angles)!=data['raw_angles_deg']:
+        raise ValueError('Producer and evaluator phase enrichments differ')
+    phase_map=sampler_audit(sh)
     ids=[]
     for angle in map(float,a.angles.split(',')):
         match=next((i for i,r in enumerate(data['states']) if r['direction']=='increasing' and
@@ -132,10 +142,11 @@ def main():
                    [r['theta_deg'] for r in data['states']],rtol=0,atol=1e-8):
             raise ValueError('coefficient checkpoint and phase sequence disagree')
         init={i:(z['x'][i].copy(),z['d'][i].copy()) for i in ids}
-    here=Path(__file__).parent
     files=[a.cycle,a.states,Path(__file__)]+[here/s for s in
-           ('contact_cycle_4f20805d.py','contact_waist_4f20805d.py','free_shell_4f20805d.py')]
+           ('contact_cycle_4f20805d.py','contact_waist_4f20805d.py','phase_enrichment_4f20805d.py','contact_readback_4f20805d.py')]
     result=dict(sha256={str(f):hashlib.sha256(f.read_bytes()).hexdigest() for f in files},
+                recorded_model_source_sha256=data['model_source_sha256'],replay_model_source_sha256=replay_model,
+                raw_angles_deg=list(sh.angles),independent_phase_basis=phase_map,
                 physical_parameters=data['parameters'],angular_nodes=nu,radial_panels=nr,cases=[],paired=[])
     a.out.parent.mkdir(parents=True,exist_ok=True)
     ex=None
