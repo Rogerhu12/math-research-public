@@ -1,0 +1,100 @@
+name: q151 H150 45-degree archived faces
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/mechanics-q151-h150-45-face-readback-7a71d21b.yml
+permissions:
+  contents: write
+  actions: read
+jobs:
+  readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - k: 80
+            artifact: 15537799450
+          - k: 96
+            artifact: 15541145852
+    env:
+      TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      K: ${{ matrix.k }}
+      ARCHIVE_ID: ${{ matrix.artifact }}
+      HELD10_GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Recover verified fields and read the archived stationary H150 state
+        run: |
+          set -euo pipefail
+          cache="$RUNNER_TEMP/q151-cache"
+          out="$RUNNER_TEMP/H15045-K$K"
+          mkdir -p "$cache" "$out"
+          python -m pip install -r "$TASK_DIR/requirements.txt"
+          python "$TASK_DIR/scripts/recover_inputs.py" --cache "$cache" --archived-basis
+          python topics/visible-flex-held-10pct/scripts/resume_a1252693/recover_artifacts.py --out "$cache" "$ARCHIVE_ID"
+          python "$TASK_DIR/scripts/check_h150_45_frozen.py" --cache "$cache" --out "$out" --K "$K"
+      - name: Save completed readback and register original source
+        if: always()
+        env:
+          OUTCOME: ${{ job.status }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os
+          k=os.environ['K']
+          root=Path(os.environ['RUNNER_TEMP'])/('H15045-K'+k)
+          root.mkdir(exist_ok=True)
+          files={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in root.glob('*.json')}
+          expected={f'H150-K{k}-G4.json',f'H150-K{k}-source.json'}
+          row=dict(run_id=os.environ['GITHUB_RUN_ID'],job='H15045-K'+k,source_sha=os.environ['GITHUB_SHA'],
+                   outcomeBeforePublishing=os.environ['OUTCOME'],hashes=files,
+                   completeReadback=expected.issubset(files),originalRun=46743470285,
+                   note='Read-only physical G4 at one K. Compare both levels before assessing convergence.')
+          (root/'run.json').write_text(json.dumps(row,indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-H15045-K${{ matrix.k }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/H15045-K${{ matrix.k }}/*.json
+          overwrite: true
+          retention-days: 5
+      - name: Publish small JSON receipts
+        if: always()
+        run: |
+          set -euo pipefail
+          out="$RUNNER_TEMP/H15045-K$K"
+          target="$TASK_DIR/results/runs/$GITHUB_RUN_ID/H15045-K$K"
+          git config user.name 'q151 mechanics Actions'
+          git config user.email 'q151-mechanics@users.noreply.github.com'
+          git checkout -B q151-receipt "$GITHUB_SHA"
+          git pull --ff-only --no-stat origin main
+          git diff "$GITHUB_SHA" HEAD -- README.md topics/visible-flex-held-10pct/README.md
+          mkdir -p "$target"
+          cp "$out"/*.json "$target/"
+          git add "$target"
+          git diff --cached --quiet && exit 0
+          git commit -m "q151 mechanics: H150/45 frozen K$K face readback (run $GITHUB_RUN_ID)"
+          for attempt in $(seq 1 50); do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase --no-stat origin main
+            git diff "$GITHUB_SHA" HEAD -- README.md topics/visible-flex-held-10pct/README.md
+            sleep 3
+          done
+          exit 1

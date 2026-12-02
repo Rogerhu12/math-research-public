@@ -1,0 +1,32 @@
+{
+  "intendedOperation": "Read original G4 physical faces for the existing H150/45 K80 and K96 stationary states, without minimization.",
+  "originalRun": 46743470285,
+  "sourceCommit": "d668f8874c7011b867d10476c495d52e560e0f06",
+  "startObservedUTC": "2026-12-02T10:16:12Z",
+  "parallelLocalProcesses": [
+    {
+      "K": 80,
+      "artifact": 15537799450,
+      "archiveSHA256": "c0676af8f0bfd49fcdf30f8c2c89dce40c2eb3904cb958dcbdc778fdb5711bec",
+      "stateSHA256": "81a94c35f4defc4deb2aa27639d74637e73266f3a104c4eda279f51ac79982d5",
+      "exitCode": 137,
+      "stdout": "",
+      "completedG4": false
+    },
+    {
+      "K": 96,
+      "artifact": 15541145852,
+      "archiveSHA256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+      "stateSHA256": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b",
+      "exitCode": 137,
+      "stdout": "",
+      "completedG4": false
+    }
+  ],
+  "threads": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "cause": "unknown",
+  "effect": "No G4 result was recovered from these two local attempts. Preserve the original accepted stationarity and historical acceptance scopes."
+}
