@@ -186,3 +186,5 @@
 - **2026-12-02 / 真连续局部skin图充分条件已证明**：[强凹对偶、全真柱转移与局部tube注入](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)。完整证明52d53经root复核；首次源94871289已修梯度常数2sqrt(2gap)，尚无实际pass。有限skin不因此等于原P，全reach与同g另需完成。
 
 - **2026-12-02 / 同一个厚闭初面的两个独立非刚体方向及完整二次空间jet已证明**：[真正非平面腰、双帽与混合项](results/R938-two-independent-thick-waist-modes-and-their-full-mixed-quadratic-spatial-jet.md)。9886f356根审通过，初reach>.15D，两个参数的平方及混合空间系数全相容。只到二阶；尖层H10额外三阶共振不能遗漏，不转借旧宏材或有限族。
+
+- **2026-12-02 / 非度量共同联络的真实全局位置与统一Gram界已证明**：[GL3两极发展、粘合与精确Hodge部分](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)，8962b536经root逐式复核。只用G一阶导数、全连接曲率及metricity；明确C³时间拓扑使Y在C²连续。此为充分误差估计，不声称已有合格g或实际全时嵌入。

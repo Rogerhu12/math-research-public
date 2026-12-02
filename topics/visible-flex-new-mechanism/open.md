@@ -69,3 +69,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 [真Frenet有限柱图定理](results/the-continuous-finite-skin-as-one-graph-over-genuine-local-frenet-columns.md)完整给出连续转移和局部注入；94871289首次有向程序按同节点强凹gap算全部梯度，原13db遗漏sqrt2已在运行前更正。实际graph尚待返回；之后必须真正换成精确P领并验证全reach/Killing，不能把近图当相等。
 
 [两个独立腰模式的完整混合二阶jet](results/R938-two-independent-thick-waist-modes-and-their-full-mixed-quadratic-spatial-jet.md)已在同一真实reach>.15D闭初面构造。曲率2与挠率4独立，真rectifying belt的全labelled平度量、双帽均值与全部二次空间系数都已闭合；该新g不承接旧宏材比。后续真正三阶还有H10等共振，有限宏族和高阶兼容仍开。
+
+[尚未完全metricity时也能构造真实全S²位场](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)：GL3两极规范与round Hodge给统一Gram充分界，空间C³范数下时间连续给Y的C²连续。此结论消除“只能先得到完全metric联络才有XYZ”的程序障碍；实际空间/全时间e,f上界、真宏材料与全reach仍须取得，节点曲率不自动构成证书。

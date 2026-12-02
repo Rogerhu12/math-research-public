@@ -46,3 +46,5 @@ R935全时Gauss有理双图、共同torsionfree Γ消元及任意平滑零集的
 现唯一顺序追加分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface等待native真实pull/push；旧重复publisher46933736779/job143650459598仍queued。已暂存不冒称已main。最后实际pull17:37:05 UTC，下次不晚于18:37 UTC；若服务排队持续则保留追加、退避重试并继续推导，不能把connector GET冒充pull。
 
 cap接真实第五、规范锥口、新full l/m/n有限方程；exact接完整共同联络/真实位场并交叉核帽盖；constructive接真正保护带与完整Killing/全材；root独立审查、实际回报和native提交。每结论立推，NFF立pull --rebase再推，直到README全部满足再收尾。
+
+[非metric共同联络到真实全S²位场](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)8962b536完整证明根审通过：先用GL3两极发展再全局Hodge积分，真实Gram由metricity一阶缺陷与完整曲率统一控制；C³系数随t连续保证实际Y在C²连续。并未给出实际小残差/嵌入/reach，下一步接真实新affine全域场。
