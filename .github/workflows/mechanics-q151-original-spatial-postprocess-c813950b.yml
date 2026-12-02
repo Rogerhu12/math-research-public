@@ -86,7 +86,7 @@ jobs:
         run: |
           python - <<'PY'
           from pathlib import Path
-          import os, subprocess, time
+          import os, shutil, subprocess
           work = Path(os.environ["RUNNER_TEMP"]) / "q151-original-spatial"
           files = sorted((work / "out").iterdir())
           dest = os.environ["BASE"] + "/results/amplitude_c813950b/official_h060_a30_python"
@@ -95,37 +95,61 @@ jobs:
           if any(not p.is_file() or p.suffix not in (".json", ".csv", ".gz", ".png") or
                  p.stat().st_size > 5_000_000 for p in files):
               raise ValueError("Invalid postprocessing output")
-          env = dict(os.environ, GIT_INDEX_FILE=str(work / "publish.index"))
+          env = dict(os.environ, GIT_EDITOR="true", GIT_SEQUENCE_EDITOR="true")
           def git(*args, **kwargs):
               return subprocess.run(["git", *args], env=env, check=True, **kwargs)
           def val(*args):
               return git(*args, capture_output=True, text=True).stdout.strip()
+          def files_at(commit):
+              entries = {}
+              for line in val("ls-tree", "-r", commit, "--", dest).splitlines():
+                  meta, name = line.split("\t", 1)
+                  entries[name] = meta.split()[2]
+              return entries
+          def readme_at(commit):
+              new = val("rev-parse", commit + ":README.md")
+              reviewed = "7995ed481ede27c17bd5bc67b80604612403a328"
+              if new != reviewed:
+                  print("Root README changed, reviewed=" + reviewed + " new=" + new, flush=True)
+                  git("diff", "--no-ext-diff", reviewed, new)
+                  raise RuntimeError("Review the README difference before publication; results retained as artifact")
+              print("Checked root README at " + commit + ": " + new, flush=True)
           git("config", "user.name", "github-actions[bot]")
           git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-          blobs = {dest + "/" + p.name: val("hash-object", "-w", str(p)) for p in files}
-          for i in range(12):
-              git("fetch", "--no-tags", "--depth=1", "--filter=blob:none", "origin", "refs/heads/main")
-              parent = val("rev-parse", "FETCH_HEAD")
-              existing = {}
-              for line in val("ls-tree", "-r", parent, "--", dest).splitlines():
-                  meta, name = line.split("\t", 1)
-                  existing[name] = meta.split()[2]
-              if existing:
-                  if existing == blobs:
-                      print("Identical postprocessing files already published")
-                      break
+          git("switch", "-C", "q151-original-spatial-publication", os.environ["GITHUB_SHA"])
+          readme_at("HEAD")
+          blobs = {dest + "/" + p.name: val("hash-object", str(p)) for p in files}
+          existing = files_at("HEAD")
+          if existing:
+              if existing != blobs:
                   raise ValueError("The fixed output directory already has different contents")
-              git("read-tree", parent)
-              for name, blob in blobs.items():
-                  git("update-index", "--add", "--cacheinfo", "100644," + blob + "," + name)
-              tree = val("write-tree")
-              commit = val("commit-tree", tree, "-p", parent, "-m",
-                           "Publish original H150 0.6 mm alpha30 spatial tables and energy figure")
-              push = subprocess.run(["git", "push", "origin", commit + ":refs/heads/main"], env=env)
+              print("Identical postprocessing files already published")
+              raise SystemExit(0)
+          target = Path(dest)
+          target.mkdir(parents=True, exist_ok=True)
+          for p in files:
+              shutil.copyfile(p, target / p.name)
+          git("add", "--sparse", "--force", "--", dest)
+          if set(val("diff", "--cached", "--name-only").splitlines()) != set(blobs):
+              raise ValueError("Staged paths differ from the postprocessor output list")
+          git("commit", "-m", "Publish original H150 0.6 mm alpha30 spatial tables and energy figure")
+          for attempt in range(12):
+              if files_at("HEAD") != blobs:
+                  raise ValueError("Fixed output directory changed after rebase")
+              push = subprocess.run(["git", "push", "origin", "HEAD:refs/heads/main"], env=env)
               if push.returncode == 0:
-                  print("Published " + commit)
+                  print("Published " + val("rev-parse", "HEAD"))
                   break
-              time.sleep(min(2 + i, 7))
+              before = val("rev-parse", "HEAD:README.md")
+              pull = subprocess.run(["git", "pull", "--rebase", "origin", "main"], env=env)
+              readme_at("HEAD")
+              if pull.returncode:
+                  readme_at("FETCH_HEAD")
+                  conflicts = val("diff", "--name-only", "--diff-filter=U").splitlines()
+                  print("Rebase stopped; conflicting paths: " + repr(conflicts), flush=True)
+                  raise RuntimeError("Rebase did not complete; no conflicting files altered; artifact retained")
+              if before != val("rev-parse", "HEAD:README.md"):
+                  raise RuntimeError("Unexpected root README identity after rebase")
           else:
               raise RuntimeError("Could not fast-forward main; results retained as workflow artifact")
           PY
