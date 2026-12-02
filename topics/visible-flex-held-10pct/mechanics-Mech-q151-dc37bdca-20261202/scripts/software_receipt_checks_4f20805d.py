@@ -183,6 +183,7 @@ def main():
         pid=os.fork()
         if pid==0:
             os.setsid()
+            os.nice(19)
             try:
                 result=worker(args.base.resolve(),args.out.resolve(),start+WALL_SECONDS-1.)
             except Exception as e:
@@ -197,7 +198,10 @@ def main():
         try:
             os.killpg(pid,signal.SIGKILL)
         except ProcessLookupError:
-            pass
+            try:
+                os.kill(pid,signal.SIGKILL)
+            except ProcessLookupError:
+                pass
         os.waitpid(pid,0)
         return 124
 
