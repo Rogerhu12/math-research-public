@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R9030：原冻结g精确中央环带嵌入同一厚闭体](results/R9030-original-metric-central-annulus-in-a-thick-closed-body.md)（已证明）：真实中央闭圈的全角有向jet与近远管预算、名义舍入均付；全时reach>.1258275、D<1.25795、材料≥.06910、δE>0，可作正宽精确g环带。原外域Gram仍约.01169，未满足全域等距/收敛门。
+
 - [R9016：7bc真实六点跨支、两新全时障碍及自身几何](results/R9016-six-crossings-new-obstructions-and-own-temporal-geometry.md)（已证明）：原六处全t实际K翻正；v=.815两新点同g正Kg/实K负仍严格排各时片C²邻域。自身全时嵌入/D<3.695310241/5%材料/δE>0；九时十一网1607.78ppm、κ2.94035，只是有限数值且未过reach门。
 
 - [R9015：同一完整g强制外三阶迹及新尾修自己的全管](results/R9015-compatible-outer-third-jet-and-own-repaired-tube.md)（已证明）：完整水平/竖/相位三阶迹，正宽n:.88/.966/.015新场独立4096×384法管、D<1.25880/reach>.12642689/材料>.05489/δE>0。外端全角局部正K已证；501网外16错圈修复只限该网，变号根邻仍有窄错支，全Gram/收敛继续。
