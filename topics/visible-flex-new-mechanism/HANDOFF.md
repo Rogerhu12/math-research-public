@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 22:43:09 UTC / 7746c77505bbd1540ce66890f6e2d484ff2de343**。
 私库最近实际终端 pull 为 **2026-12-02 22:43:08 UTC / 56a33061fe6d805163f208d659e6740b08d8f018**；QUEUE本会话2026-12-02进行中。
-最后已官核native46981659943/job143824558423：22:11:25私pull、22:11:26公pull/双README，22:11:27真push7fcc78b4，science0；下一actual≤23:11:26 UTC。新ARM小时同步95d06d11185b4ee47606d0374b18ce6e6ad624c6于22:41:49触发，尚非pull回执。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull包括失败/NFF立查；有变只读diff立从新规并记commit。
+最后已官核native46981659943/job143824558423：22:11:25私pull、22:11:26公pull/双README，22:11:27真push7fcc78b4，science0；下一actual≤23:11:26 UTC。新ARM95d06d/run46987557376于22:41:49触发queued，尚非pull回执。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull包括失败/NFF立查；有变只读diff立从新规并记commit。
 旧native46968707737的21:58:52公pull因重放已发表日log冲突返回1，不计成功。现在只有阶段净树等于共同祖先才在临时clone切fetch主线后实际pull，远端历史保留；19:23/20:23/21:40延期和恢复均留档。API根8小UTF8发表不是pull，不force。22:39会话缓存重置，从已main完整内容恢复，未重任何科学计算。
 
 [22:42前完整本页](notes/2026-12-02-state-before-the-exact-normal-degree-and-static-cap-route.md)保存全部早期状态、哈希、成本和archive链；[完整open历史](notes/2026-12-02-open-through-the-three-strict-initial-tubes.md)全部量词仍有效。新逐条log在log-2026-12-02-late.md，前log完整保留。只小源/config/hash/必要态入Git，科学全公开Actions；内时含于外时不相加。H<10KB/open<30KB/md<100KB/topic<200MB。root每新结果官读/独核。
@@ -24,7 +24,7 @@
 ## 全域共g及精确外域
 
 [双真领精确DtN与全Fourier尾](results/eliminating-both-genuine-Frenet-strips-in-the-moving-harmonic-annulus.md)b75d37/0c345已root+exact核：两实际外接口、整H/p变分、容量消去的全尾、真实phase与bulkphase常数分别保留；有限迹PSD尾不冒连续PDE误差。实际外接口仍要构造。
-真normal投影/整数绕数degree1稿c0c570已root+exact独核，b6e92源+1e54/2bb5首实际5输入尚待root源核/发。旧native浮筛contact0不是严空间嵌入，正修订原record；通过新degree门才能补旧PL嵌入。
+[真normal投影/整数绕数degree1](results/one-physical-winding-and-positive-face-projections-give-the-true-entropy-torus-chart.md)c0c570已root+exact独核；b6e92+1e54/2bb5首实际5输入已main，整网/完整frontier，未返不冒图。旧native浮筛contact0不是严空间嵌入，正修订原record；通过新degree门才能补旧PL嵌入。
 原PL d151/run46964155638三phase材比>.31145/.30884/.33457，但正面积tensor Gram下界239/295/155，完全同像且非C²/共g，待root发表完整实返。cb681/run46972623238 exact pinned deck全45790面/全部边/双rim/area1过，只PL柱同胚；c423 density1.144944/3.158844未好，不重22bump/旧势。dabcef全Λ/capacity与e336伴随保留，世界Cartesian自由方向继续，已排解析Frenet锁类不重拟合。
 
 ## R938实际输入与单态路线
