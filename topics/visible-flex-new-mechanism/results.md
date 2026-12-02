@@ -336,3 +336,10 @@
 
 [真.06接入](results/the-verified-inner-ruling-already-proves-the-six-centimeter-entropy-graft.md)从已严格inner整列转运得到E<.003584、m>.397、2E<mZ，配原.06整管与独立D证，新闭C²torus已成立；无新科学执行，未声称接后reach或全共g。[全非线性负入口](results/R938-an-exact-negative-entrance-for-the-full-marked-near-stadium-waist.md)通过奇异耗散双曲系统H4估计在整实际腰上给每固定T、充分小c的精确等距肩、完整monodromy和两真刚性扇区。[新温和腰及有效双肩](results/R938-a-thick-closed-comparison-with-two-exact-negative-shoulders-and-waist-curvature-at-least-point-three.md)改用minκ=.30/width=.04，Riemann变量有效延拓锁c=1e−10、双.10肩；真实闭比较全时D<2.77、reach>.28、全O3材料位移>.848与五标δE>0，仅腰/肩/标记共g，远cap仍待匹配。
 [真normal atlas定量化](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)在已通过全44456面的物理图上给双向intrinsic Lipschitz和全连续outer-rim误差球，非UV参数图的虚假一致常数。[完整球盘与环面积收支](results/R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md)以CNS真Dirichlet盘消掉全部极内未知，把边缝化为一个完整非线性Neumann函数；Codazzi整环精确恒等要求混剪工作支付非圆腰严格面积缺额，旧真腰仅k2已>1。未把辅助support图当实际等距位置、未宣称annular Gauss已解。全部已root全文核，cap/exact独审；CNS原文Theorem1.1由root重新打开确认。
+
+
+## 2026-12-02：实际返回的几何与共同度量门
+
+[.03 quintic严格失败](notes/2026-12-02-strict-failure-of-the-first-physical-quintic-shoulder.md)用真实D下而非D上排除题定厚度；[五真标记](notes/2026-12-02-five-real-marks-on-the-two-returned-rigid-screws.md)完成两真实螺旋区的独立定位/仿射分离但仍需整共g载体；[实际rim注册与提名](notes/2026-12-02-actual-registered-rims-and-first-fixed-seam-witnesses.md)分别记全144dyadic注册和原固定缝浮点候选，不混用量词。
+[共同G两案非正定](notes/2026-12-02-the-two-actual-shared-metrics-are-not-positive.md)LC真实拒绝；[局部signed双输出响应](notes/2026-12-02-actual-local-signed-response-and-the-unusable-full-linear-step.md)只有浮点局部可动性，联合线性整步log幅9432，零新物理材料，须改稳定小步。各原始NPZ、summary/ZIP哈希和实测内外成本已登记。
+[全宽区间真实闭载体](results/a-continuum-of-wider-closed-tori-with-the-exact-ribbon-and-full-diameter-control.md)从原同一有向数据严格推出每w∈[.06,.11]新闭C²torus，原D≤2.194512728606014与保护材潜在比>.30007409全保；同号分解给新充分门E<mZ，tube与全diameter三情形另证，没有借接前reach。
