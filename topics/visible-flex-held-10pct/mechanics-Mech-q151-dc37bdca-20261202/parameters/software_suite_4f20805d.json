@@ -42,6 +42,11 @@
       "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
       "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv",
       "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json"
+    ],
+    "feasible": [
+      "scripts/amplitude_feasible_smoke_4f20805d.py",
+      "scripts/amplitude_feasible_path_4f20805d.py",
+      "scripts/q151_ritz.py"
     ]
   },
   "signed_members": {
@@ -176,6 +181,18 @@
     "scripts/q151_geometry.py": {
       "bytes": 15510,
       "sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+    },
+    "scripts/amplitude_feasible_smoke_4f20805d.py": {
+      "bytes": 3292,
+      "sha256": "0a878c3d8237238e5a4523157bdf445aeb337edb4d95caf8e97b40d77db8443f"
+    },
+    "scripts/amplitude_feasible_path_4f20805d.py": {
+      "bytes": 27366,
+      "sha256": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7"
+    },
+    "scripts/q151_ritz.py": {
+      "bytes": 13957,
+      "sha256": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
     }
   }
 }
