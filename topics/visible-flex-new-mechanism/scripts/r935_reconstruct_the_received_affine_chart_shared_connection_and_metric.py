@@ -96,6 +96,24 @@ def main(args):
                 seed=chart.bernstein_seed(ref,wx,wp,degree)
                 row["seed"]=checkpoint(tag+"-seed",M=seed["M"],dM=seed["dM"],basis=seed["basis"])
                 save("seed",dict(degree=degree,checkpoint=row["seed"]))
+                try:
+                    from r935_freeze_and_restore_the_single_global_material_chart import snapshot
+                    # U here is the original UniformRing returned by actual_source.
+                    # ref.A and the Bernstein seed are exactly the ones in this row.
+                    # This material chart archive is shared by this row's candidate metrics.
+                    arrays=snapshot(U,ref,seed,x,p)
+                    row["global_chart_snapshot"]=checkpoint(tag+"-material-chart",
+                        time_seed_sha256=np.array(row["seed"]["sha256"]),
+                        reference_sha256=np.array(record["reference"]["sha256"]),
+                        static_summary_sha256=np.array(addresses["static"]),
+                        ring_summary_sha256=np.array(addresses["ring"]),
+                        previous_summary_sha256=np.array(addresses["previous"]),**arrays)
+                    del arrays
+                    save("global_chart_snapshot",dict(degree=degree,checkpoint=row["global_chart_snapshot"]))
+                except Exception as exc:
+                    row["global_chart_snapshot_error"]=repr(exc)
+                    save("global_chart_snapshot_partial",dict(degree=degree,error=repr(exc),
+                         traceback=traceback.format_exc()))
                 fields={}
                 opts={**opt,"common_connection":True,"recover_elliptic":False,"retain_time_polynomials":True}
                 row["chart"]=chart.complete_read(ref,seed,opts,state_out=fields)
@@ -116,7 +134,8 @@ def main(args):
                 def store_metric(level,coeff,state):
                     j=level["degree"]
                     output=checkpoint(tag+"-metric-"+str(j),coefficients=coeff,**state)
-                    entry={**level,"checkpoint":output}
+                    entry={**level,"checkpoint":output,
+                           "global_chart_snapshot_sha256":row.get("global_chart_snapshot",{}).get("sha256")}
                     row["elliptic_levels"].append(entry)
                     save("metric",dict(degree=degree,J=j,all_nodes=level["all_archived_material_nodes"],checkpoint=output))
                     try:
@@ -132,7 +151,7 @@ def main(args):
                 solve_common_elliptic(ref,fields["Gamma"],fields["P"],opts,on_level=store_metric)
                 positions_ok=all("error" not in v for v in row["positions"])
                 metrics_ok=all(v["same_G_connections"]["status"]!="partial" for v in row["elliptic_levels"])
-                row["status"]="complete" if positions_ok and metrics_ok else "partial"
+                row["status"]="complete" if positions_ok and metrics_ok and "global_chart_snapshot" in row else "partial"
             except Exception as exc:
                 row.update(status="partial",error=repr(exc),traceback=traceback.format_exc())
             save("degree",dict(degree=degree,status=row["status"],error=row.get("error"),traceback=row.get("traceback")))
