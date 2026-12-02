@@ -212,3 +212,8 @@
 ## 2026-12-02：逆材料的全初面法管与独立缩腰变量
 
 [完整证明](results/R938-a-dyadic-certificate-for-the-full-normal-tube-of-signed-inverse-materials.md)用两列真实ODE的Wronskian精确给出物理高度，证明112bit有向多项式传播、全子午线直径和两主曲率检验的正确性，并给出包括对侧帽的带符号法管单射证明。缩短平面腰改变固定初g的D，而不改变同一帽的首/三/五阶兼容性；两独立包络的交点只提议新D阈值。最终源3d6a34e与首次配置run-inverse-normal-tube-20261202只接actual2436返回中2336、2326的已存参数，未重扫。未运行前没有数值pass；即使pass，有限同g宏族和全时reach仍必须独立完成。
+
+
+## 2026-12-02 19:18:53 UTC：通过解析函数排除接入后的所有远法向接触
+
+[完整定理](results/excluding-every-distant-graft-contact-by-two-values-on-modified-normal-rays.md)用旧解析层函数的全空间梯度Lipschitz界和全新闭面上的函数值带宽，证明两个端点不等式即可排除每条改片法线的整个长段。结合覆盖完整短法段的ambient Hess界及全肩曲率，Federrer商的极小/double-normal论证给出整闭面reach。文件逐项给出真实Frenet坐标的逆导数、参数Hess、截止导数与短段区域覆盖常数。该严格条件结论免去新的全远对大扫；仍要实际有向验证肩曲率和新法向梯度。无科学运行或未测数值。

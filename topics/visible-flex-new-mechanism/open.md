@@ -101,3 +101,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 缩腰和逆材料全初态严证的实际门
 
 [全法管正确性证明](results/R938-a-dyadic-certificate-for-the-full-normal-tube-of-signed-inverse-materials.md)已经完整核过。run-inverse-normal-tube-20261202首次只接04dc0889实际summary：原2336、h=.005的2336/2326。3d6a34e源必须真的逐区间返回passed，不能把oldD/minY采样提议算成证。缩腰只对镜面对称平面腰的帽兼容性无影响；非平面扭转宽度转移不在该命题内。未来signed仅接真实冻结控，改初g后各自重验几何，保留所有失败边界与费用；尚无有限时间族、全时厚度或全O3宏终点。
+
+
+### 2026-12-02 19:18:53 UTC 接入后全reach的新充分门
+
+[全远法向接触定理](results/excluding-every-distant-graft-contact-by-two-values-on-modified-normal-rays.md)已全文核过：实际graft一旦给出全肩|II|≤1/ρ、g*=inf∇Sτ·ν与|Sτ(M)|≤E，且能选a满足a(g*−a)>2E、2ρ(g*−2ρ)>2E及覆盖整短法段的a<2m/L，即证整个闭面reach≥ρ。必须用真γ整法圆盘、q+J0a<zi和全ambient Hess证明短段，不以面上Hess替代；必须真有向全肩界，不以采样诊断替代。对应新shoulder源待actual local/graft态才配置，禁止旧百万frontier盲重复。
