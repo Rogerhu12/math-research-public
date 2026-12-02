@@ -227,3 +227,8 @@
 ## 2026-12-02 19:35:27 UTC：变化闭面之间的共同度量和两实点闭缝
 
 [新增完整定理](results/two-physical-rim-points-close-the-moving-harmonic-registration-on-the-genuine-ribbon.md)在已登记R886/R894的全annulus标量判据上补出严格两点化：两张含相同真带的torus，其core均nonseparating；capacity和整个平移Λ相等后，每条rim仅一个实物点即可固定全部弧长相移，由单位法测地线唯一性得到整真领并闭缝。另给实际target密度模ω下近似修正的C¹/全Gram定量界。初参考Λ可以有大变化，目标是变化形状追踪整个Λ图样；并未证明已有这样的形状族或essential core，后者另验。
+
+
+## 2026-12-02 19:36:35 UTC：真正框带的空间link及essential充分检验
+
+[完整证明](results/a-directed-framing-link-test-for-the-essential-genuine-ribbon.md)用原有有向云恢复两条真带边的整数折线，给出全近/中/远标签分离以及逐段插值尾，从而严格保持两分量Gauss映射degree。整数有理投影拒全部退化后计算异分量有符号交叉总和的一半。若实际link非零，则任何包含该同一真带的闭torus上，核心均essential且切开为annulus；零值不作否定结论。源79238813与首次配置仅接已有cloud2d41/core58e4，未有未测数值。

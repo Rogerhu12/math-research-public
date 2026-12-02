@@ -125,3 +125,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 19:35:27 UTC 动态Λ共同g与真core拓扑的门
 
 [dabcef17两点真领定理](results/two-physical-rim-points-close-the-moving-harmonic-registration-on-the-genuine-ribbon.md)已核；新shape求解可以匹配变化面的整个Λ平移及capacity，再以两rim各一实点定真实位移，无须先把初面的纵向λ压成常数。前提包括两torus上真core均nonseparating、所有谐和图正则；仅含一条真带不够。有限残差必须用修后DA/Λ及指定材标宽给全Gram，双点本身不保证闭合。真边非零空间link是对任何含该带torus的充分essential检验；未实际返回前没有拓扑pass。
+
+
+2026-12-02 19:36:35 UTC：run-true-ribbon-link-20261202首次入口已核。读取实际link及完整homotopy有向余量；只有非零返回才能解除动态两rim定理的essential前提。即使过拓扑仍需真实local/graft/肩曲率、整闭metric匹配与不同整像。无须重复已有PL cut或Frenet求根。

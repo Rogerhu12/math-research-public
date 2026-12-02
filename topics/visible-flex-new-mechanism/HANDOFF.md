@@ -5,11 +5,11 @@
 ## 规矩与实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-02 18:25:25 UTC / ddd70b6f38c32834c197333b221fd04ec36c6288**。
-私库最近实际终端 pull 为 **2026-12-02 19:23:27 UTC / d89d5a71c2d45a5699ade2baa8dcfca641665a00**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916；此前NFF于18:25:25立即pull/recheck/retry成功。
+私库最近实际终端 pull 为 **2026-12-02 19:23:50 UTC / a2242718c0273f9dccc9ecbd19b53dca5c43a1bb**；QUEUE本会话进行中。native46933736779在18:25:27真push2029d916；此前NFF于18:25:25立即pull/recheck/retry成功。
 
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7均已全文读、未变不重读。每次pull含NFF立查双README，变即只读差异照新规；至少每小时actual pull。最近19:23:29真public pull后立查双README未变（HEAD8e780fff），重放失败不能冒成功；下次实际pull不晚20:23 UTC。18:37:36 private实际pull1c28b28f；18:37:38 public在首b22e045重放冲突退出，HEAD71035639双README仍未变。失败不能冒最近成功。
 
-无可挂终端；Actions执行真partial clone/pull --rebase/push，connector仅暂存源/文/config。native28fb受限合并仅处理已逐字核定的两自动pull字段；实质双改则输出三个版本供root具体合并，不盲选ours/theirs。旧a1fc/job143673436474已19:23:29实际重放首b22冲突退出；收据art15644361561/1083B ZIP4804f2c0…。旧3316/job143680354606待查，均是缺修复的内联版本；d065204已改verified-rebase版本串行组，使正确版本不被旧组挡住。仍同branch串行/no force/NFF立即重拉重推。所有研究暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface等待真main，不能写成已main。
+无可挂终端；Actions执行真partial clone/pull --rebase/push，connector仅暂存源/文/config。native28fb受限合并仅处理已逐字核定的两自动pull字段；实质双改则输出三个版本供root具体合并，不盲选ours/theirs。旧a1fc/job143673436474已19:23:29实际重放首b22冲突退出；收据art15644361561/1083B ZIP4804f2c0…。旧3316/job143680354606亦19:23:52实际pull后首b22冲突退出、双README仍未变，均是缺修复的内联版本；d065204已改verified-rebase版本串行组，使正确版本不被旧组挡住。仍同branch串行/no force/NFF立即重拉重推。所有研究暂存分支astra-4fe8b2c7-analytic-frame-lock-and-rational-interface等待真main，不能写成已main。
 
 根12/15完整证明放results，缺口放open。所有科学实际Actions、外内重叠fee不相加；只源/config/run/hash/短note/必要小态入git，不存可重算全档。H<10KB/open<30KB/md<100KB/topic<200MB。[本页前状态逐字归档](notes/2026-12-02-state-before-global-graft-contact-test.md)保所有旧参数、hash、费用、失败、同步收据及更早归档链；不关闭旧义务，不重做已登记结论。
 
@@ -47,7 +47,7 @@ de284f/46933999156原生Cartesian PL环面22228点44456面无非邻接触；667�
 
 最终8c19a59全reach定理及d961eae纯肩诊断源已根全文审：Federrer商最小若低于曲率阈值必真double-normal；旧analytic S在全新M上|S|≤E，沿改片±法线用t(g*−t)>2E的两端界排[a,2ρ]全远对；短0<t<a用覆盖整段的ambient G Hess和m排。真γ法圆盘+DX逆/Hess显式常数保证不碰竖截止导数。附g*≥√(v²−B²)的有向fallback及γ全法圆盘证明；源全法线门与样本曲率分列。仍需实际肩的统一曲率；保守g*失败时需更锐有向界，不能拿sample代替。相对平滑/真领闭缝旧定理仍按各自假设使用。
 
-dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparating，匹配两张变化闭面的capacity和整个平移Λ后，每rim一个实点就固定完整圆周及真法测地领；初Λ无需Killing。有限误差仍用实际target模ω和修正DA重算全Gram，指定非零u材标宽另验。真core essential前提不能由‘含带’自动借；新的真边link证首次入口在准备。
+dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparating，匹配两张变化闭面的capacity和整个平移Λ后，每rim一个实点就固定完整圆周及真法测地领；初Λ无需Killing。有限误差仍用实际target模ω和修正DA重算全Gram，指定非零u材标宽另验。真core essential前提不能由‘含带’自动借；95d4d60完整真边link证明+7923881源已根审锁首次run-true-ribbon-link：既有cloud的1024边点、全有向无交同伦、严格regular整数投影；不重Frenet/抽网。若lk=0仅未判，仍不借essential。
 
 ## 分工与继续
 
