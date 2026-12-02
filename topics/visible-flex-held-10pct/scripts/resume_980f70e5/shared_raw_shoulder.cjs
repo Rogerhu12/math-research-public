@@ -634,7 +634,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator','--linear-solver'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator','--linear-solver','--raw-modes'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -718,7 +718,9 @@ function run(args) {
     if(opt.jacobian) {
         if(!opt.seed || !prior.final) throw Error('A Jacobian requires a completed checkpoint for this exact material curve.');
         const response=mode==='free' ? require('./free_raw_joint_schur.cjs').endpointResponse : require('./raw_joint_schur.cjs').endpointResponse;
-        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,Number(opt['support-max-mode']||16)),equatorBuilder,linearSolver);
+        if(opt['raw-modes'] && mode!=='free') throw Error('Mode selection requires a reconstructed equator.');
+        const control=mode==='free' ? (opt['raw-modes']?opt['raw-modes'].split(',').map(Number):null) : Number(opt['support-max-mode']||16);
+        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,control),equatorBuilder,linearSolver);
         write(opt.jacobian,{binding,...actual});
         return;
     }
