@@ -4,8 +4,8 @@
 
 ## 规矩、真实同步与保存
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 20:40:33 UTC / fa63e46c5381a043ae15ac297e4d4d1206e1c26b**。
-私库最近实际终端 pull 为 **2026-12-02 20:40:29 UTC / 361438bf73b17741799b81597d998c9e43c478f7**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-02 21:54:18 UTC / e0b37e407a7b2fcbce57860ae0f8f787aa0a1010**。
+私库最近实际终端 pull 为 **2026-12-02 21:54:15 UTC / 2f81c95fd9126aae4e0f2440423a42a92b468314**；QUEUE本会话2026-12-02进行中。
 native46950413777/job143709721771：20:40:31公pull，NFF立即20:40:33重pull/check，20:40:35真push6cae2c8a6e189ffd0da31e1ec0d89900c8234f04。21:40 UTC小时期限因原native和替代ARM均queued再度延迟，继续重试，不冒写新pull。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7已读；每pull含NFF立查，变只读diff立即从新规。
 
 19:23旧rebase失败、20:23排队延期与随后恢复全部保留。无可挂终端，公开Actions做真partial clone/pull --rebase/push；native只自动合并逐字核过的两pull字段，实质冲突具体合并，不force。
