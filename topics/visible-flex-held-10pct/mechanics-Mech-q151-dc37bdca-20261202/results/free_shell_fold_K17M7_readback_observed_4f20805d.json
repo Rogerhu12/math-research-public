@@ -1,0 +1,67 @@
+{
+  "schema": "q151-frozen-fold-observed-output-recovery-4f20805d-v1",
+  "run_id": "46931697963",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "artifact": 15639794670,
+  "artifact_sha256": "1fb3c2b28cba0c61a855e7b377ff7a9543057a13bbd9f7240e062e0fed4587c1",
+  "run_sha256": "b834efed8b3cac8dc175978fecac9f3be76f3f390ec5b513ca3453413783a9f7",
+  "fold_sha256": "a1b6cf4b1437b6400f04472e089325b565cbf62c54392efa6f80b6a8cfc40dd0",
+  "npz_member": "states/16f3117026f7c5c80709/b25f88d7df16d69141e1c75b.npz",
+  "npz_sha256": "2c44052c37b8376d63b45dca301029cbce59bfcbf501080b2e6e1cdffc49fd7b",
+  "coefficient_sha256": "3b0f4de0384db054d875c91196215b61ce57a9d50dfb873e6bb31c84749c88c2",
+  "trial_grid": [
+    48,
+    128,
+    17,
+    7
+  ],
+  "seed_h": 0.02494,
+  "h_mm": 0.02487639829896386,
+  "C_over_C0": 0.8833597647059446,
+  "initial_reader_sha256": "4c5408c6abdcb629ed9409a0a3eee763076e1603771fddeda44174891cf7c465",
+  "native": {
+    "membrane_J": 9.715048560468957e-7,
+    "bending_J": 0.000010634913711063874,
+    "total_J": 0.00001160641856711077,
+    "projected_gradient_inf": 1.2954605668980251e-8,
+    "projected_gradient_l2": 5.204259598678123e-8,
+    "radial_reaction_N": 1.5270623811371302e-8,
+    "original_ring_C_S_mm": [
+      7.9302935675129405,
+      4.550035723372383e-17
+    ]
+  },
+  "independent_96_256": {
+    "nr": 96,
+    "nt": 256,
+    "native_shoulder_gauss": 0,
+    "membrane_J": 9.714736212685777e-7,
+    "bending_J": 0.000010650104629042834,
+    "total_J": 0.000011621578250311411,
+    "mid_abs": 0.0001506859627227512,
+    "exterior_abs": 0.00039985916096468903,
+    "interior_abs": 0.0004033650555416169,
+    "surface_abs": 0.0004033650555416169,
+    "exact_equator_natural_mm": [
+      8.977427635821446,
+      6.869504964868156e-16
+    ],
+    "exact_equator_deformed_mm": [
+      -7.930305322238707,
+      6.890321646579878e-15
+    ],
+    "projected_gradient_inf": 0.0000030314490869438427,
+    "projected_gradient_l2": 0.000004441305758185105,
+    "radial_reaction_N": 0.000004626712727517917,
+    "radial_force_ratio_to_native_bracket_margin": 0.18755785017303625
+  },
+  "independent_192_512_stdout": {
+    "projected_gradient_inf": 0.0000019906618,
+    "radial_reaction_N": 0.0000021590975,
+    "radial_force_ratio_to_native_bracket_margin": 0.08752557361200657
+  },
+  "scope": "Actual values recovered from the initial reader's local JSON and completed second-mesh stdout. Second-mesh values were printed to eight significant digits. Original full second-mesh JSON and distinct 855-span readback are awaiting executor recovery; no independent fold re-localization or Hessian certification was performed.",
+  "native_side_force_margin_N": 0.000024668190231704116,
+  "stationarity_tolerance": 0.00002,
+  "fold_relative_force_tolerance": 0.1
+}
