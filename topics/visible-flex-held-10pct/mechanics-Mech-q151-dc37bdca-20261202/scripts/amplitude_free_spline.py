@@ -38,7 +38,7 @@ def _arc(q):
     return integrate(cap_speed, 0., q, epsabs=1e-14)[0]
 
 
-def _meridians(n, order, geometry, split_source):
+def _meridians(n, order, geometry, split_source, radial_refine, source_stride):
     """Split at spline knots, chart seams and optionally all source spans."""
     samples = []
     for side in (1, -1):
@@ -47,8 +47,9 @@ def _meridians(n, order, geometry, split_source):
         for chart in ('shoulder', 'cap'):
             if chart=='shoulder':
                 edges = HALF-distances[(distances>DC) & (distances<HALF)]
-                if split_source:
-                    edges = np.r_[edges, geometry.data['knots'], geometry.data['lift_width'], .75*L]
+                if split_source or source_stride:
+                    stride = 1 if split_source else source_stride
+                    edges = np.r_[edges, geometry.data['knots'][::stride], geometry.data['lift_width'], .75*L]
                 end = L
             else:
                 edges = [brentq(lambda r: _arc(r)-v, 0, R) for v in distances
@@ -56,6 +57,9 @@ def _meridians(n, order, geometry, split_source):
                 end = R
             edges = np.unique(np.clip(np.r_[0., edges, end], 0., end))
             edges = np.r_[edges[0], edges[1:][np.diff(edges)>1e-12]]
+            if radial_refine>1:
+                edges = np.r_[np.concatenate([np.linspace(a, b, radial_refine, endpoint=False)
+                                               for a, b in zip(edges[:-1], edges[1:])]), edges[-1]]
             q, w = _gauss(edges, order)
             t, tq, tqq = _coordinates(chart, side, q)
             samples.append((side, chart, q, w, t, tq, tqq))
@@ -83,13 +87,14 @@ def _sample(geom, side, chart, q, u):
     return natural, np.stack(extras, axis=-1)
 
 
-def _geom_data(cache, n, m, order, split_source):
-    cp = Path(cache)/f'amplitude_geometry_v3_{n}_{m}_{order}_{int(split_source)}.npz'
+def _geom_data(cache, n, m, order, split_source, radial_refine=1, source_stride=0):
+    refinement = '' if (radial_refine, source_stride)==(1, 0) else f'_r{radial_refine}_s{source_stride}'
+    cp = Path(cache)/f'amplitude_geometry_v3_{n}_{m}_{order}_{int(split_source)}{refinement}.npz'
     if cp.exists():
         with np.load(cp, allow_pickle=False) as f:
             return dict(f)
     geom = Q151Geometry.from_cache(cache)
-    rows = _meridians(n, order, geom, split_source)
+    rows = _meridians(n, order, geom, split_source, radial_refine, source_stride)
     u, wu = _gauss(np.linspace(0., 2*np.pi, m+1), order)
     jets, enrich = zip(*[_sample(geom, side, chart, q, u) for side, chart, q, *_ in rows])
     # The material equator q=0 is identical across meshes; never clamp it pointwise.
@@ -167,14 +172,19 @@ def _dot(a, b):
 class FreeShell:
     """One common shell space for all material azimuths at a size and thickness."""
 
-    def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False):
+    def __init__(self, cache, size, h_mm, n_meridian, n_angular, quad=4, split_source=False,
+                 radial_refine=1, source_stride=0):
         if size not in ('H150', 'D150') or h_mm<=0 or n_meridian<4 or n_angular<6 or quad<3:
             raise ValueError('size, thickness, span counts or quadrature outside supported range')
+        if min(radial_refine, source_stride+1)<1 or int(radial_refine)!=radial_refine or int(source_stride)!=source_stride:
+            raise ValueError('radial_refine and source_stride require positive and nonnegative integer values respectively')
+        self.radial_refine, self.source_stride = int(radial_refine), int(source_stride)
         self.cache = Path(cache)
         self.size, self.h_mm = size, float(h_mm)
         self.n_meridian, self.n_angular = n_meridian, n_angular
         self.quad, self.split_source = quad, split_source
-        d = _geom_data(cache, n_meridian, n_angular, quad, split_source)
+        d = _geom_data(cache, n_meridian, n_angular, quad, split_source,
+                       self.radial_refine, self.source_stride)
         scale = 150/(float(d['height']) if size=='H150' else D)
         jets, enrich = d['jets']*scale, d['enrich']*scale
         self.length = scale
@@ -284,6 +294,23 @@ class FreeShell:
         if alpha_deg in PHASES:
             x[1-N_EXTRA+PHASES.index(alpha_deg)] = fraction*self.length
         return x
+
+    def quadrature_audit(self):
+        """Check native integration on the exact admissible 90-degree q151 shape.
+
+        Compare to the published H150/.6-mm original-span G4 result after
+        independent membrane/bending thickness and geometric scaling. No
+        equilibrium or fixed-clamp case is rerun by this sampling audit.
+        """
+        h_ratio = self.h_mm/.6
+        length_ratio = self.length/60.88067725470119
+        reference = (1.4999349947978301e-13*h_ratio*length_ratio**2
+                     +.168745121242193*h_ratio**3)
+        qm, qb = self._point(self._jets(self.seed(90., 1.)))[0]/1000
+        return dict(sample_U_J=float(qm+qb), sample_Um_J=float(qm), sample_Ub_J=float(qb),
+                    reference_U_J=float(reference), relative_error=float(abs(qm+qb-reference)/reference),
+                    sampled_area_mm2=float(self.w.sum()),
+                    reference_area_mm2=float(85842.52356074266*length_ratio**2))
 
     def target(self, alpha_deg, fraction):
         a = 2*np.deg2rad(alpha_deg)
@@ -416,6 +443,7 @@ class FreeShell:
             return np.stack((.5*tr-hdiff, .5*tr+hdiff), axis=1)
         out = dict(size=self.size, h_mm=self.h_mm, n_meridian=self.n_meridian,
                    n_angular=self.n_angular, quad=self.quad, split_source=self.split_source,
+                   radial_refine=self.radial_refine, source_stride=self.source_stride,
                    unknowns=self.n, quadrature_points=self.n_points, alpha_deg=float(alpha_deg),
                    fraction=float(fraction), C_mm=c, S_mm=float(angular@obs), C0_mm=self.C0,
                    U_J=float(u.sum()/1000), Um_J=float(u[0]/1000), Ub_J=float(u[1]/1000),
