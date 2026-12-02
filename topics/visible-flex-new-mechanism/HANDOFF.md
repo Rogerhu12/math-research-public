@@ -39,7 +39,7 @@
 ## R935真实场→同一G
 
 [真实三非空场](notes/2026-12-02-actual-nonempty-affine-fields-and-first-common-G-continuation.md)84fca/run46964156251：同载荷细123×88 max Gram .002567419、材比.01164173；改load1.5不算精化。实际state1/5579a531(6541761B)接702213/b89/500唯一首共Γ/G/真LC run46983700859/job143831506589。J4/J8是不同g设计，先选定一个再真精化；reference XYZ不是新G的Y0。
-[全atlas LC/真极](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)612/a7e827/1667已main，全空间×时间方程不能省。c6e8/d15固定g校准/弱矩、13353全Gauss预算、b780有限Codazzi紧性/精确二次系统稿均已交叉核，root接着全文核发表；有限矩不冒无限闭合，真实新Y0/D/全时reach另验。
+[全atlas LC/真极](results/R935-directed-whole-sphere-Levi-Civita-curvature-and-the-regular-fixed-ring-pole.md)612/a7e827/1667已main，全空间×时间方程不能省。[有限Codazzi紧性/精确二次系统](results/R935-compactness-and-the-exact-finite-quadrics-of-a-fixed-Codazzi-space.md)b780已root全文与cap独核发表：全Gauss集紧，时间多项式仅刚性，真实有限函数空间可化精确二次式；有理圆环/静态Gauss仍开。c6e8/d15固定g弱矩与13353全Gauss预算接着root核；有限矩不冒无限闭合，真实新Y0/D/全时reach另验。
 
 ## 继续执行
 
