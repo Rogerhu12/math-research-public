@@ -1,0 +1,37 @@
+{
+  "natural": "q151 A",
+  "E_MPa": 1300,
+  "nu": 0.38,
+  "angles_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "H150_thickness_mm": [
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "D150_thickness_mm": [
+    0.6
+  ],
+  "D_model_interval": [
+    2.9798748,
+    2.98005629
+  ],
+  "native_quadratures": [
+    [
+      128,
+      2
+    ],
+    [
+      256,
+      4
+    ]
+  ],
+  "relative_gate": 0.02
+}
