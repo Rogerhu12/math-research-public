@@ -1,5 +1,7 @@
 # 结论索引
 
+- [R471：两正曲率整圈的局部实现障碍与真实修复](results/R471-two-elliptic-circle-obstructions-and-actual-axial-repair.md)（已证明）：同53d在e743两圈出现严格II反号，排其C²邻域精确实现；真实轴向a925于两完整圈全角全时恢复正定。误差升至约5018ppm，完整几何与1ppm未付，不外推全题不可能。
+
 - [R470：偏心双圆领的准确闭合与全时 reach 转移](results/R470-eccentric-cuff-exact-closure-and-reach.md)（已证明的条件构造）：旋转内禀环带接各自轴转帽，实材料弦给正下界；小异型标记给δE>0，显式微分同胚界支付全时reach。所需偏心等距环带及静态厚度仍未构造，首次数值输入因曲率尖峰失败。
 
 - [R469：固定度量的完整残余应力 Hessian 与准确四次线搜索](results/R469-fixed-metric-residual-stress-hessian.md)（已证明的恒等式）：含 GN 省略的有号应力项；真实位置沿任一方向的能量准确四次。首个实际五维试算有一接受场，九网联合峰49.15505→49.04519ppm，未出现负特征值，非全域证，未胜既有38ppm线。
