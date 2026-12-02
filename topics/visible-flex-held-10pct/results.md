@@ -2,6 +2,12 @@
 
 ## 新增结论
 
+- [R253](results/R253-continuous-transmission-residual-and-true-boundary-slopes.md)：同b0d6原两端和313/626网，跨窗原跳跃及谱角重求的全连续F降至1.225123e−6；真内/外Neumann差界4.338e−7/2.109e−6，外主缝仍由物理边界决定。
+
+- [R252](results/R252-cartesian-development-of-both-cap-ends-on-one-material-axis-system.md)：cbb同一内核、同一材料镜面和两整径线的真实Cartesian端读回；完整六jet及外两轴有号位置缺口已量出，实际单侧二导与端方程消元分开，仍未闭。
+
+- [R251](results/R251-entire-first-turn-for-two-reconstructed-equators.md)：R247两条实际新赤道分别在整个原首加速弧有精确全圆C²等距嵌入和全序列收敛；同K24形的实际角4→32与径64→128重求，末角差约5e−13，仅该首弧。
+
 - [R250](results/R250-complete-signed-body-residuals-in-the-original-angular-chart.md)：固定ξ图保全部对流，六个原Cartesian有号残差乘Jr²N²变成明确有限角多项式；原正交误差输运与精确Gram谱保持，无需内部逆映射。精确有理核对已付，实际全径角残差包围仍待。
 
 - [R249](results/R249-two-exact-inward-collars-and-one-material-frequency-cutoff.md)：3108及新cbb各自真实完整Cauchy领严格到.280；cbb明确另定义|k|>128归零的共同三维候选，自身576角精化重算，不能冒原3108固定输入收敛。

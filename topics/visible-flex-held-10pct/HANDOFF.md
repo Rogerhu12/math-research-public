@@ -6,9 +6,9 @@
 
 根blob **7995ed481ede27c17bd5bc67b80604612403a328**，题 **97184886944bc839ebc52d95162523125f9608c8**，私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。根/题/授权/母题/H/log/open/notes已读。完整前史、输入SHA、失败与读头保在[23:02前H](https://github.com/Rogerhu12/math-research-public/blob/8795d40860ddfd0727385955bb3523b6b615a73d/topics/visible-flex-held-10pct/HANDOFF.md)、[终端原读头](notes/2026-12-02-2258-publication-pull-heads.md)和继承链，不重算。
 
-22:40宿主暂恢复：workspace满，后来/tmp也满；只迁本次自己clones，未删其他会话或原研究文件。22:42:51公开实际pull至a5425766bcf013707404ba70bf39808b21f54c3e；22:42:45私库实际pull至6ea6a86d3c31d9c31547dfa88f15cf12c780c2b5，规则diff空，QUEUE本会话/2026-12-02进行中。终端随后30余次非force重推，每次先真pull/rebase和双规diff；公开读头 **0a8e36a80bfcdaaa24e6a1b8b1692b08e8bc2bd1** 是最后回读输出之一。22:57附近再失效，22:58/23:08/23:21真实pull无环境；未获session10553末输出，不冒成功。复用其已上传未合并022fe2f原blob，接口非force正式发表8795d408。当前双规接口读头 **7286a6a3a74bb0b6ac442db41d0fc9e7c75ceba4**。
+22:40宿主暂恢复：workspace满，后来/tmp也满；只迁本次自己clones，未删其他会话或原研究文件。22:42:51公开实际pull至a5425766bcf013707404ba70bf39808b21f54c3e；22:42:45私库实际pull至6ea6a86d3c31d9c31547dfa88f15cf12c780c2b5，规则diff空，QUEUE本会话/2026-12-02进行中。终端随后30余次非force重推，每次先真pull/rebase和双规diff；公开读头 **0a8e36a80bfcdaaa24e6a1b8b1692b08e8bc2bd1** 是最后回读输出之一。22:57附近再失效，22:58/23:08/23:21/23:26真实pull无环境；未获session10553末输出，不冒成功。复用其已上传未合并022fe2f原blob，接口非force正式发表8795d408。当前双规接口读头 **3d248c39fcff537bd87bad0b04ef5c9822dc0a7d**。
 
-恢复先检查/workspace/scratch/4d0141167f63及其held10-work；public软链held10-public-live-2240原指/tmp同名，private指/tmp再转/dev/shm同名，重置可能已失。Fortran旧session59585资源实际为SIGKILL、119116KB、1.58秒，无新场。V8 joint16 K24只付α=.2/.4通知即丢失，不计完整层。R235九原源/唯一e293控制de566841及R236五源c43b39fe都已同步。后续至少每小时实际pull；拒推立即pull --rebase再推；有规则差只读差并执行。H<10KB、MD<100KB、题<200MB；生成数组/回执/网格只工件，git/Release只源/必要控制/run/SHA，token仅CLI/env。
+恢复先检查/workspace/scratch/4d0141167f63及其held10-work；public软链held10-public-live-2240原指/tmp同名，private指/tmp再转/dev/shm同名，重置可能已失。旧session59585已实读SIGKILL，无新场；V8 joint16 K24未完成丢失，不计层。R235九原源/唯一e293控制de566841及R236五源c43b39fe都已同步。后续至少每小时实际pull；拒推立即pull --rebase再推；有规则差只读差并执行。H<10KB、MD<100KB、题<200MB；生成数组/回执/网格只工件，git/Release只源/必要控制/run/SHA，token仅CLI/env。
 
 ## 固定目标和最好完整族
 
@@ -26,15 +26,15 @@ R242/244/245已完整读登记：0/8/16→20/32两法向真实共同词，再以
 
 **R247（ea3e2fea、最新badaefdb）自由赤道**：原混合BVP改为左M≡0及完整物理平均N=−1、右K个非恒N。由自己的N0<0定义φ'=−N0、γ_u=(−sinφ,cosφ,0)，π对称给严格凸闭γ，原角连接E0准确0。物理均值按固定参考J用原dyadic算，非机器减法；全N+d修正对L/f/k及右均值已逐式支付。3108的真实K16/K24源已实返，各自全角有理凸性/材料弦证；K24 d≈−3.49554e−17，−N>.3638565233，**.29956745198<G<.29985438716**。自己的γ发展Gram采样7.10586e−9、右M/N≈4.188e−5/7.819e−6。free-cbb K24/300实际F1.982e−16、G=.299768260081、1024角Gram7.092318e−9，右M/N4.187954e−5/5.943925e−6，完整原Codazzi偏格峰1.02507e−4/2.62461e−5；52个z/p2..48及68/70真形状列、δN0→δφ→δG正在算；新场须自己的完整D/reach/接缝，不能借R222几何。
 
-入口shared_raw_shoulder.cjs --equator free --warm-field 原真实场；不同curve仅用作初态，须重求原F/J。所有完整场包括binding{inputs,raw,support,cut,chart}和field{K,grid,y,c,z,...}；y=[M_sin,Nmean,N_cos]为固定参考ξ图。history做cbb原细Jac/6极核/帽真空间位姿与jet；runs做free-cbb原肩/真G约束。两侧始终同最终物理词，完整N尾、均值、一个共同刚体下六jet不可省。
+入口shared_raw_shoulder.cjs --equator free --warm-field 原真实场；不同curve仅用作初态，须重求原F/J。所有完整场包括binding{inputs,raw,support,cut,chart}和field{K,grid,y,c,z,...}；y=[M_sin,Nmean,N_cos]为固定参考ξ图。history做cbb原细Jac/6极核/帽真空间位姿与jet；runs做free-cbb原肩/真G约束。两侧始终同最终词，完整N尾/均值及一刚体六jet不可省。**R252（d2c0d22c，格式f0c6f465）** 以真实内核一次锚定，两整径线和端圈空间发展给cbb外轴差−2.51724e−10/+1.54492e−10；外rr实际差2.236e−5，不能借边界原F消元冒已闭。双方52肩列/32帽列+6核及两真轴已选下一988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278（ca687b39），两侧原回代中，模型降幅不计真结果。
 
 ## 精确正K环及连续肩误差
 
-**R246（c7cdea93，626补证33f22d81）** 是b0d6自身fine-polar406c31f3的原精确嵌入环[.018,.2566]，不是新cbb。313全原下解/两完整符号旋转给唯一零周期，π对称消平移。严格嵌套626保同输入/同g/同真解，全连续|EF|由4.792825e−5降1.147212e−5；同内圈两符号比较把相对高度夹至(−1.799e−8,2.992e−8)，真内/外Neumann误差<2.035e−6/2.369e−6。两侧坡仍非零。原g本身2470整径盒证K∈(.00310958585,.16538669758)至.265，人工界面可外移但需各自原rim数据。geometry继续同场跨窗/端点与连续C²原Gauss配点；未付新cbb真环不借b0d6。
+**R246（c7cdea93，626补证33f22d81）** 是b0d6自身fine-polar406c31f3的原精确嵌入环[.018,.2566]，不是新cbb。313全原下解/两完整符号旋转给唯一零周期，π对称消平移。严格嵌套626保同输入/同g/同真解，全连续|EF|由4.792825e−5降1.147212e−5；同内圈两符号比较把相对高度夹至(−1.799e−8,2.992e−8)，真内/外Neumann误差<2.035e−6/2.369e−6。两侧坡仍非零。原g本身2470整径盒证K∈(.00310958585,.16538669758)至.265，人工界面可外移但需各自原rim数据。**R253（cd214612）** 同b0d6两级跨窗原连续F降8.28555e−6/1.225123e−6，真Neumann内/外<4.338e−7/2.109e−6；后续C²五次原配点313/626到1.913e−8/1.353e−8，notes9e926f16保原字。geometry正付cbb自己真环，R254预留，不借b0d6。
 
-R243的joint16精确环与真Neumann、旧R236/238/240的5b22原范围不变。R226原c434领、R232旧9ce领、R233旧赤道首转不重做。R251留runs新自由赤道自身首弧；R252留history新帽全部Cartesian接缝；R253留geometry同场连续精化。
+R243的joint16精确环与真Neumann、旧R236/238/240的5b22原范围不变。R226原c434领、R232旧9ce领、R233旧赤道首转不重做。**R251（65859bc6）** 两新赤道各自全原首弧已证，|ℓ|≤.03174364424489925，K<3.185911、support>.6673591；同一K24形k24→32末M/v差5.002e−13/4.119e−13。仅首弧，不代后肩。
 
-**R241与R250**：六有号e/v ODE、精确Gram特征值和无指数后验误差；原ξ图下乘Jr²N²后六完整残差为明确有号多项式，原对流全部保留，内部无需inverse。source scaled_chart_body_residual.cjs接受精确/区间算术；源码已解析并与原式48组精确有理核等，完整径角包围仍须实算，不计未付证。新自由赤道E0=0，试v正常分量只二阶进入。旧inner_shoulder_metric.py真实0→s_m源仍可用，未执行。
+**R241与R250**：六有号e/v ODE、精确Gram特征值和无指数后验误差；原ξ图下乘Jr²N²后六完整残差为明确有号多项式，原对流全部保留，内部无需inverse。source scaled_chart_body_residual.cjs接受精确/区间算术；源码已解析并与原式48组精确有理核等，完整径角包围仍须实算，不计未付证。新自由赤道E0=0，试v正常分量只二阶进入。新fixed_chart_signed_body.cjs直接ξ谱格推进全有号e/v；变图制造输入与独立物理角读回128角末状态差<3.221e−17，仍为诊断，整格残差待付。
 
 ## 已付长算与接续
 
@@ -42,10 +42,7 @@ R234旧9ce领≤1.821925e−12、R235 e293全帽≤4.012377e−9、R229/230/239�
 
 根固定b0d6原肩24/300→32/440→48/660，run**46990937095** queued；每段checkpoint、全源/输入/网格绑定和半小时真实pull已接。它只诊断固定旧共同控制的真精化，不替代现在free-cbb联解。旧wide46975977786的extended-band SHA失败完整保留，守卫不改，fit未开。
 
-原L2 M40/M48只到τ≈.00375835/.00364137、unforced≈.000839/.001193，335min超时而非无解证明；部分工件已实际读，不重求。RK2048 physical46932603740已成功；其prior_steps=256，3.83164e−8是跨级差。已知一个带号分量的真1024→2048差−1.23449e−10，尚非整矩阵范数；geometry只读四档小物理矩阵run46993326360 queued，不重算根。mesh46950173926 pair失败/export跳，五PLY与旧时间层保留。M48新H46934020091肩付/环续。
+原L2 M40/M48仅τ≈.00375835/.00364137，335min超时，原部分工件已读。旧RK四档完整98×32已由run46993326360只读205553B回收原SHA：256→512→1024→2048归一坡相邻max3.63164e−8/2.12344e−9/2.72831e−10，末峰(31,30)，旧单分量不代全范数；非恒二阶末级反升2.46560e−11。notes9e926f16。mesh旧pair失败/export跳；五PLY/时间层保留，M48新H46934020091环续。
 
 保持当前QUEUE进行中；逐结论即时推，做完子题接下一真实闭合缺口，整个完成门达到之前不收尾。
 
-本次续接重推规则读头（双README空差）：7286a6a3a74bb0b6ac442db41d0fc9e7c75ceba4。
-
-本轮拒推后实际pull均无宿主，随后接口重读同两规则：9a0577983324f19de453cc7e2ed9ba9c8d9ccf09，f0dbe515ef2f42c11e718dc776a05be8024b5b8f，bcbf378a3cc66a8c1ba343642ddc0fd1069d3c09。

@@ -97,3 +97,11 @@ $
 [原六变量与精确谱公式](R241-original-codazzi-residuals-to-the-entire-cartesian-joint.md) · [自由赤道及准确均值](R247-free-equator-from-the-original-normal-curvature-trace.md) · [六个分子的共同算术入口](../scripts/resume_980f70e5/scaled_chart_body_residual.cjs)
 
 入口接受调用者提供的 add/sub/mul，因此可用于精确有理数、严格向外区间或多项式系数运算。普通 binary64 调用只给诊断。源曾与另行直接构造的六个原物理商式，在48组非退化任意精确有理输入上逐分量核等；这里的符号代入才是全输入的证明。尚无未计算的场、原径盒或全族几何被计入本结论。
+
+## 固定参考角上的六变量试场入口
+
+[fixed_chart_signed_body.cjs](../scripts/resume_980f70e5/fixed_chart_signed_body.cjs) 给后验验证构造有限试场。它在固定均匀 $\xi$ 网格求角谱导，把六个左侧 $\mathcal D z$ 改写为 $z_\ell-(V/J)z_\xi$，因此推进时保留全部 $+(V/J)z_\xi$。原 $M,N$ 由传入节点及传入原径导数词作三次 Hermite，$r,r',r''$ 仍由原剖面入口给出。函数要求真实自由赤道的所有左 $M$ 字为零，并从零 $e,v$ 开始。它不调用内部逆角；原图 $q,q_\xi$ 直接从全部固定参考词求值。传入的全场均值修正一并用于 $N,L,f,k$。
+
+例如在原肩入口的 bodyReader 参数中传入 `fixedChartBody(eq,{hex,rays:512})`，另保留原 `freeGeometry` 参数。回传明写为有限试场，径步、角格和这些点上的 Gram 数不冒连续证。可用 `onCell` 保存自己试场以供上面的完整残差多项式检查；生成数组不入 git。
+
+独立坐标核对使用 $r=1$、参考 $q=-.12\sin(2\xi)$、原退出权 $\eta$，在 $0\le\ell\le.8$ 取 $M=.003\ell\sin2\xi+.0009\ell^2\sin4\xi$、$N=-1+.0018\ell\cos2\xi-.0006\ell^2\cos4\xi$。其起点误差为零，每个固定图系数都是精确的二次径式。与另一个真正固定物理 $u$ 的六ODE逐变量末端比较，64角最大差 $4.572\,10^{-13}$，128角差 $3.221\,10^{-17}$；后者两种计算的 Gram 采样峰分别为 $6.650146322776266\,10^{-7}$、$6.650146322776107\,10^{-7}$。这个交叉核对验证实现中的变图对流与符号，不能替代实际肩场的整格证。
