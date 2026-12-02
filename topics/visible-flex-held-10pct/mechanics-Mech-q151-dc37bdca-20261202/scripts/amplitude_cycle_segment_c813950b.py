@@ -59,6 +59,21 @@ def settings():
     return result
 
 
+def previous_settings(cfg, transition):
+    if not transition:
+        return cfg
+    fixed={key:value for key,value in cfg.items() if key!="phase_tangent"}
+    if transition.get("schema")==2:
+        expected={"strict_zero_alias":{"before":False,"after":True}}
+        if (transition.get("algorithmic_changes")!=expected or fixed.get("strict_zero_alias") is not True
+                or transition.get("old_source")!="acc8b37ef68a63144b8880ae27609d954f0f36a9"):
+            raise ValueError("Unexpected phase migration algorithm or prior source")
+        del fixed["strict_zero_alias"]
+    elif transition.get("schema")!=1 or transition.get("algorithmic_changes"):
+        raise ValueError("Unknown algorithmic change in the reviewed phase migration")
+    return fixed
+
+
 def prepare(root):
     cfg=settings();parent=os.environ.get("RESUME_ID","").strip();requested=os.environ.get("SOURCE_REF","").strip()
     for name in ("out","states"):
@@ -83,7 +98,7 @@ def prepare(root):
         if not parent.isdigit():
             raise ValueError("Invalid previous run ID")
         previous=json.loads((root/"segment.json").read_text())
-        expected_cfg={k:v for k,v in cfg.items() if k!="phase_tangent"} if transition else cfg
+        expected_cfg=previous_settings(cfg,transition)
         if (str(previous["run_id"])!=parent or previous["settings"]!=expected_cfg or
                 files(root)!=previous["files_sha256"] or not previous.get("fingerprint")):
             raise ValueError("Prior artifact identity, settings, or file hashes differ")
