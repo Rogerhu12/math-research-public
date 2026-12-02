@@ -20,8 +20,12 @@ import time
 BASE=Path(__file__).resolve().parent.parent
 SUITE='parameters/software_suite_4f20805d.json'
 CLOSED='parameters/software_receipt_checks_4f20805d.json'
-PIN='ae42098b14fc8272bc72dd6feac2bf4b7f20cb51d2b0bc956127ca4e93b79d2a'
+PIN='16a77085704ac5aa2fc7e2a958157ea696be5811582aeb4cee7dd0e4e7627ded'
 CLOSED_PIN='59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe'
+UPSTREAM = {
+    '../results/R152-q151-material-chord-and-whole-phase-geometry.md',
+    '../results/R154-q151-whole-material-and-image-distance.md',
+}
 LABELS=('closed','zero','h020','competitors')
 LIMITS=(29,13,28,20)
 CAP=115.
@@ -62,10 +66,12 @@ def write_receipt(path,doc):
 
 def copy_member(base,scratch,key,expected):
     rel=Path(key)
-    if rel.is_absolute() or '..' in rel.parts or rel.parts[0] not in ('scripts','parameters','results'):
+    upstream=key in UPSTREAM
+    if not upstream and (rel.is_absolute() or '..' in rel.parts or rel.parts[0] not in ('scripts','parameters','results')):
         raise ValueError('Unsafe file path')
     src=base/rel
-    if src.is_symlink() or not src.resolve().is_relative_to(base):
+    allowed=base.parent/'results' if upstream else base
+    if src.is_symlink() or not src.resolve().is_relative_to(allowed):
         raise ValueError('Unsafe source: '+key)
     if expected['bytes']>1_000_000 or src.stat().st_size!=expected['bytes']:
         raise ValueError('Unexpected size: '+key)
@@ -191,13 +197,17 @@ def execute(key,paths,base,entries,tmp,out,remaining):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--list-inputs',action='store_true')
+    p.add_argument('--repo-relative',action='store_true',help='print canonical paths from the repository root')
     p.add_argument('--out',type=Path)
     p.add_argument('--base',type=Path,default=BASE)
     a=p.parse_args()
     base=a.base.resolve()
     entries,checks=manifests(base)
     if a.list_inputs:
-        print('\n'.join(sorted(set(entries)|{SUITE,CLOSED,'scripts/'+Path(__file__).name})))
+        files=sorted(set(entries)|{SUITE,CLOSED,'scripts/'+Path(__file__).name})
+        if a.repo_relative:
+            files=sorted((base/name).resolve().relative_to(base.parents[2]).as_posix() for name in files)
+        print('\n'.join(files))
         return 0
     if a.out is None:
         p.error('--out is required for execution')
