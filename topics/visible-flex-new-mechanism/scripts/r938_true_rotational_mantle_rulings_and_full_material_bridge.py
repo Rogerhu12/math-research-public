@@ -82,6 +82,23 @@ class Profile:
         return X,m,N,p*np.sin(b),p,np.cos(b),db,radial,tau
 
 
+def profile_checks(profile):
+    """Differentiate the actual stored cubic positions at off-grid points.
+    Compare independently with the prescribed exact profile derivatives, including
+    514 substeps in EACH narrow shoulder rather than sampling only its endpoints."""
+    def check(grid):
+        angles=np.array([profile.angle(float(v)) for v in grid]); b,db=angles.T
+        errors=np.stack((profile.p(grid,1)-np.cos(b),profile.z(grid,1)+np.sin(b),
+                         profile.p(grid,2)+db*np.sin(b),profile.z(grid,2)+db*np.cos(b)))
+        return dict(max_abs=np.max(abs(errors),axis=1).tolist(),
+                    at_v=grid[np.argmax(abs(errors),axis=1)].tolist(),n=len(grid))
+    # Adjacent interior samples, displaced from the 24 tabulation subdivisions.
+    return dict(components=['p_prime-cos_beta','z_prime+sin_beta',
+                            'p_second+beta_prime*sin_beta','z_second+beta_prime*cos_beta'],
+                whole=check(np.linspace(0,profile.far,4098)[1:-1]),
+                narrow=[check(sw+EPS*((np.arange(514)+.371)/257-1)) for sw in profile.switch])
+
+
 def disk(r,u,eta,phase,pole):
     th=u+phase; p,c=np.sin(r),np.cos(r); v=np.arcsin(p*np.sin(th)); cv=np.cos(v)
     ph=np.arctan2(p*np.cos(th),c)
@@ -481,7 +498,7 @@ def main():
         profile=Profile(max(384,2*steps)); phi_e,r_e=ring_labels(u)
         report=dict(n=n,modes=m,steps=steps,bridge_radial_nodes=nt,S=profile.S,pole_height=profile.pole,
                     hemisphere_D_lower=float(2*np.hypot(1,old.H+old.D_STRAIGHT+old.LENGTH)),
-                    samples=[],belt_necessary=[],direct_bridge=[])
+                    source_profile_differentiated=profile_checks(profile),samples=[],belt_necessary=[],direct_bridge=[])
         states={}; saved=dict(u=u,theta_far_ring=phi_e,true_ring_length=r_e)
         needed={round(1-(1-end)*s,12) for end in [OLD_ETA,.5,.45,.4,.36] for s in train}
         needed.update(round(1-(1-end)*s,12) for end in (.4,.45) for s in ts)
