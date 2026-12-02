@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R228](results/R228-unclamped-thirteen-cell-core-on-the-original-fixed-polar-domain.md)：同g*真实非轴核跨全部13旧过渡窗及6接合窗，完整真cuff至第19节点≤7.885057e−11，严格小于旧同域真点≥1.978530e−10；全帽锥仍由R225外域控制，两原源码待宿主恢复补推。
+
+- [R227](results/R227-a-fixed-rotational-open-core-cannot-extend-the-normalized-keep-collar.md)：证明C²正K区域的空间唯一延拓，原真实有号系数排除R221实际分支与R209额外旋转开核共存；该约束并非固定g*或真平cuff的要求，已转向释放后的全域联解。
+
 - [R222](results/R222-one-changed-common-rim-and-a-complete-marked-closed-family.md)：24c肩+1c4帽共用真实39ad二jet，整闭族同g*全时误差≤7.9766441e−8、reach/D≥.10060324、δmat/D≥.10029725、δE>0；完整1320跨/844800几何盒及舍入提升均付，严格小于R213旧闭面一点。
 
 - [R225](results/R225-strict-whole-disk-refinement-at-the-same-analytic-cone.md)：同一个准确解析端口及整肩锥保持不变，实际c88帽使整个极点至r_c盘误差≤1.436257e−8，严格小于前层真实点≥1.529452e−8；全新几何和同域严格下降均付，内肩继续。
