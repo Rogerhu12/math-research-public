@@ -12,7 +12,9 @@ R434/R435完整包已恢复到 `vf-recovery/`；冷生产器逐字重生53d/9a7f
 
 新算法 `scripts/2026-12-02-2f975-fixed-spectral-split.py` 保完整三Gram耦合谱球、材料半空间及实际几何。256径、角85→91、23644未知六次非线性接受至 `707d7b491b947f2e9b62bd5058b78718b06fbf4a40e5f5223625f5bfabd2a8e6` / NPZ4c43a851；第四网48.75751586→44.95857315ppm，材料绝对下界 .195989857349。[六步实录](notes/2026-12-02-2f975-fixed-r435-six-nonlinear-projections.md)是有限证据。实档 `vf-work-fixed/proj256/step-6.npz`；原4网及新热点均保留。
 
-新全域证只有2056行首层：真L45.41412664ppm，全部胞粗U .00500181034572，达49.1ppm的质量31077/12800，总4；805行仍待精化。不得冒完整49.1ppm证。宿主恢复后原512求解/法管输出空，旧会话均transport-disconnected。现只单线程低内存实际求解：保原4网加601×143错位网，将六个真接受方向径向局部化为54列，直接非线性验收；未读到终值前不记接受。自己的全管/直径/δE仍待。另一796a的3a367341整U27.2426513ppm、04b6的035c5245整U24.9881ppm各属别的固定g，不能串为53d收敛。
+同一层再以54个双符号径向局部化历史方向做8次真实非线性最小极大步，保原4网并纳601×143错位第5网。末 `03cc8e40819619d9406a0e121b3d82c0af795d5f4d3e5eeec3ba905df2d9cefd` / 档5e998acd；五网峰37.91890838/38.82465135/37.95080311/38.65689141/38.62772607ppm，材料真下界.196008188017，采样K≤2.613098128，实测RSS190108KiB。[八步实录](notes/2026-12-02-2f975-fixed-r435-eight-localized-steps.md)。只是同层非线性新场，非完整全域下降；后继保全部五网并实际增径/角。
+
+707d的全域证只有2056行首层：真L45.41412664ppm，全部胞粗U .00500181034572，达49.1ppm的质量31077/12800，总4；805行仍待精化。不得冒完整49.1ppm证。宿主恢复后原512求解/法管输出空，旧会话均transport-disconnected。54列低内存求解已读到上述八步终行；全域/法管重计算仍未重启。自己的全管/直径/δE仍待。另一796a的3a367341整U27.2426513ppm、04b6的035c5245整U24.9881ppm各属别的固定g，不能串为53d收敛。
 
 ## 2. b11c的实际完整闭返
 
@@ -49,8 +51,14 @@ c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但92
 - 06:29:15 UTC `d1d6db5dba4662985d9a6b03b405c24f6fdf0ea8`；根/题README相对前次无变。
 - 06:29:27 UTC `a289393d8c9fff468cb2d2bbec0d4d15791d08ca`；根/题README相对前次无变。
 
+- 06:33:25 UTC `4d981cc3ef4ad776d6edc7bab8867851da210cd0`；根/题README无变。
+- 06:33:34 UTC `bc2ada1da81b4b1f854efbbfd2066e724b9f64cd`；根/题README无变。
+- 06:33:45 UTC `2bfb20206ba8e00c987a2a0ce80042cef70fc694`；根/题README无变。
+
+R466已正常推 `b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660`。
+
 最新私库真pull `90fc57b7dcc7b9ad6002a0793580a563830054f7`（06:12:54读到成功终行），相对dac3ac417aa12dfa3985059d3cbc068fbb91dce3及初读e3d9963cf516b47fd24759bc34401bd2f866a720根README无变。QUEUE已在0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话，仍正确；API写不算pull。继续至少每小时真实双pull并将新HEAD记本页。
 
-公开checkout `visible-flex-public`，当前私库 `visible-flex-private-small`，均位于 `/workspace/scratch/2f97531a329c/`。原私库因索引OOM/ENOSPC移 `/tmp/visible-flex-private-first-2f975`，`visible-flex-private`是其符号链接；旧ce3031870a/0335733038及未完rebase全部保留，勿删除。两次短暂宿主断联后恢复；CONNECT403退避后重试正常。主卷曾18MB，搬自有旧clone后恢复约1GB，不删他人文件。
+公开checkout `visible-flex-public`，当前私库 `visible-flex-private-small`，均位于 `/workspace/scratch/2f97531a329c/`。原私库因索引OOM/ENOSPC移 `/tmp/visible-flex-private-first-2f975`，`visible-flex-private`是其符号链接；旧ce3031870a/0335733038未主动删除；06:40实际发现宿主重启后/tmp原clone消失、alternates断链。原科学成果均已推，QUEUE远端正确；当前小私clone正修复缺失对象并重试实际pull。两次短暂宿主断联后恢复；CONNECT403退避后重试正常。主卷曾18MB，搬自有旧clone后恢复约1GB，不删他人文件。
 
 工作断点 `vf-work-fixed` / `vf-work-closure` / `vf-work-structure`，只提交代码、参数、小标量与hash，不提交可重算数组/整证/网格到Git、Release或Actions缓存。题<200MB、每md<100KB、H<10KB。根统一维护H/open/log/results与git；子代理均gpt-6.2-astra/ultra，独占fixed/closure/structure前缀；一次只跑一项重计算，断点原子保存。
