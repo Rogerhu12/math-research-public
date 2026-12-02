@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / 真实返回，均未完成**：[扩展精度固定场、双端帽和受几何约束环面](notes/2026-12-02-refined-fixed-fields-true-two-sided-caps-and-guarded-torus.md)。LD降低底层误差后O5/O7仍非零；帽的零形变参考也有数值误差，未得到重叠；环面网格无交但g/厚未合。全部实际计时、失败范围、状态和hash保留。
+
 - **2026-12-02 / 实际计算与精确必要式**：[弱第五功、七阶作用读数及闭载体双侧滚球](notes/2026-12-02-weak-fifth-seventh-action-and-closed-carrier-balls.md)。两固定近jet七阶量约3.31e8/−1.73e9稳定非零，低阶精度仍欠；全闭载体内球D下界与内外球半径上界排除两core正向的浮点候选，负向有余量。新g部分带完整诊断只读收回。
 
 - **2026-12-02 / R935（已证明；精确分支仍开）**：[全局Cayley旋转作用与七阶功的八次读数](results/R935-the-global-Cayley-rotation-action-and-the-eighth-degree-reading-of-seventh-work.md)。固定g闭合等价于一阶二次旋转方程；参考逆损2+ε，不能自动近态求逆。真六jet的O7由W1..4的作用t⁸项严格给出，驻式免W4二阶导；下一全阶障碍可实际计算。
