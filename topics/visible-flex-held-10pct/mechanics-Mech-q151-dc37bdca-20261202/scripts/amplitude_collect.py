@@ -219,6 +219,32 @@ def compare(rows, ref):
     return gates
 
 
+def gate_summary(gates):
+    """Count each observable separately and identify the actual worst matched pair."""
+    result = {}
+    for g in gates:
+        metrics = [k[:-5] for k in g if k.endswith("_gate")]
+        for k in metrics:
+            key = (g["size"],g["h_mm"],g["branch"],g["direction"],g["angle_step_deg"],
+                   g["previous_level"],g["level"],k)
+            if key not in result:
+                result[key] = dict(zip(("size","h_mm","branch","direction","angle_step_deg",
+                                       "coarse_level","fine_level","observable"),key))
+                result[key].update(total=0,passed=0,above_tolerance=0,near_zero=0,
+                                   unavailable=0,both_native_stationary=0,matched_stable=0)
+            summary = result[key]
+            summary["total"] += 1
+            bucket = {"pass":"passed","fail":"above_tolerance","near_zero":"near_zero"}.get(g[k+"_gate"],"unavailable")
+            summary[bucket] += 1
+            summary["both_native_stationary"] += int(g["both_native_stationary"])
+            summary["matched_stable"] += int(g["both_stable"])
+            rel = g.get(k+"_relative_diff")
+            if rel is not None and rel>summary.get("max_relative_difference",-1.):
+                summary.update(max_relative_difference=rel,at_alpha_deg=g["alpha_deg"],at_fraction=g["fraction"],
+                               receipt_id=g["receipt_id"],previous_receipt_id=g["previous_receipt_id"])
+    return list(result.values())
+
+
 def select_candidates(rows):
     groups = defaultdict(list)
     for r in rows:
@@ -327,7 +353,7 @@ def main():
     select_candidates(rows)
     curves,cycles = curve_summary(rows,ref),cycle_summary(rows)
     groups = {"amplitude_records":rows, "amplitude_adjacent":gates, "amplitude_curves":curves,
-              "amplitude_cycles":cycles}
+              "amplitude_cycles":cycles,"amplitude_gate_summary":gate_summary(gates)}
     a.out.mkdir(parents=True, exist_ok=True)
     outputs = [emit_csv(a.out,name,values) for name,values in groups.items()]
     sizes = [("H150",h) for h in (.1,.2,.4,.6,.8)]+[("D150",.6)]
