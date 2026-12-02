@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-07,
+  "metric_relative_bound_source_R153": 5.590867e-7,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -416,13 +416,13 @@
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
       "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
       "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-      "executor_status": "Terminal available; local compact fields preserved, heavy native corrections resumed in Actions after repeated local signal-9 interruptions.",
+      "executor_status": "Local execution environment unavailable again since about 2026-12-02T18:40Z. Existing cloud mechanics continue. Only bounded UTF-8 source/receipts are preserved through the repository API; API reads are not recorded as actual git pulls.",
       "private_clone": "blob:none retry using tree:0; read only, no edits",
       "accepted_new_results": [],
       "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
       "private_latest_actual_pull": "c510bc7155febdfd26444dd60b40debb0fa311fa",
       "public_latest_actual_pull": "91f4482557f16f5231f36a99f37d5a2c35250880",
-      "root_readme_checked_utc": "2026-12-02T18:29:27.790969+00:00",
+      "root_readme_checked_utc": "2026-12-02T18:55:00Z",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -441,14 +441,14 @@
         "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
         "parameters": "parameters/amplitude_batch_c813950b.json",
         "physical_jobs": 72,
-        "status": "first two H150/.6/a30 spatial jobs started; all numerical and convergence gates remain separate"
+        "status": "Four physical jobs observed in progress at 18:55 UTC; remaining jobs retain their original frozen source. Native gradient, true tangent, integration and spatial gates are tracked separately."
       },
       "radial_folds": {
         "run_id": 46933018738,
         "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
         "parameters": "parameters/amplitude_fold_launch_c813950b.json",
         "physical_jobs": 8,
-        "status": "five physical jobs started; first stable native sections exist, but no converged fold accepted"
+        "status": "All eight physical jobs in progress. Native stationary fixed-C sections exist at seed candidates; no converged fold accepted."
       },
       "method_audits": {
         "polar_frame_run": 46930026060,
@@ -464,12 +464,26 @@
         "parameters": "parameters/amplitude_recovery_a30_c813950b.json",
         "compact_source_commit": "6137217ba6607fa91a25406581e4f40afe3fd86a",
         "native_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
-        "status": "queued; reconstruct 26 unaccepted compact candidates, then native checks with per-state preservation"
+        "status": "In progress; reconstruct 26 unaccepted compact candidates, then preserve and verify native states."
       },
       "thickness_scaling_reference": {
         "script": "scripts/amplitude_scaling_c813950b.py",
         "results": "results/thickness_scaling_reference_c813950b.json",
         "scope": "algebraic reuse of accepted 46709564962 phase data and a conditional global-energy RMS comparison; no new equilibrium accepted"
+      },
+      "published_local_checkpoint": "52f8885f6cfef9b0cebddce5b13ac4d8adb218f3",
+      "software_recovery_checks": {
+        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "independent_workflow_request_commit": "c75f31e0b932ba1574c1c5ebfe0a60bf3f1add86",
+        "independent_workflow_status": "Request saved, but no Actions run observed from its API push by 18:55 UTC.",
+        "bounded_existing_host_run": 46933018738,
+        "bounded_existing_host_label": "fold-H150-a30-P-F24-L12x16",
+        "host_hook_commit": "de251c94ffa8c28c1f33a2654904f2b65062349a",
+        "checks": [
+          "fold_log_checkpoint",
+          "native_cycle"
+        ],
+        "status": "awaiting actual small check receipt; no physical acceptance implied"
       }
     },
     {
@@ -631,7 +645,7 @@
     "session": "Mech-q151-4f20805d-20261202",
     "report_section": 11,
     "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
-    "stationarity_gate": 2e-05,
+    "stationarity_gate": 0.00002,
     "adjacent_relative_gate": 0.02,
     "hand_model": {
       "geometry": "fixed spatial spherical pads; unilateral normal and frictionless tangential contact",
@@ -654,7 +668,7 @@
     "phase_trial_space_audit": "results/phase_basis_sampler_4f20805d.json",
     "phase_window_audit": "results/phase_window_h020_4f20805d.json",
     "rejected_raw_snapshot_spacing_deg": 2.5,
-    "independent_extra_transfer_relative_gate": 1e-07,
+    "independent_extra_transfer_relative_gate": 1e-7,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
     "next_request": "parameters/extension_jobs_4f20805d_fifth.json",
