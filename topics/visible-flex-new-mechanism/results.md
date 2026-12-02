@@ -263,3 +263,6 @@
 
 
 - **2026-12-02 / 已证明，严格全初态管**：[三件逆函数输入各自reach>.1D](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)。run46964156527通过全部真实分片/圆尾/柱/法向注入，三个D_*B_*=9.999；只有原2336和两缩腰零控初态及条件终腰界，未构有限宏族。
+
+
+- **2026-12-02 / 实际数值证据**：[pinned harmonic一步与未闭的浮点周期](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)，run46964156125未接近共同g。[完整度数判据已证明](results/an-exact-periodic-deck-for-a-returned-positive-harmonic-annulus.md)，只有exact deck/正面/两rim/整面积实际通过才给有限PL同胚，不冒共形或reach。

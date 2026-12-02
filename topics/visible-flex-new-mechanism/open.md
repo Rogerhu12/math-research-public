@@ -174,3 +174,8 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 ### 2026-12-02 21:08 UTC 三件逆材料初态的全法管已严格通过
 
 [全初态证明与实际有向回执](results/R938-three-strictly-thick-inverse-inputs-from-the-whole-normal-tube.md)：46964156527原2336及h=.005的2336/2326全部passed，无失败单元；D_*B_*=9.999严格给各自reach>.1D，原条件终腰位移门也过。此处signed控制全部零；每个改后材料和所有后时刻仍须重新真证。初态厚度这一门不再只用采样κD，但实际闭帽三/五阶、有限全时共同g和真实可达宏终腰继续开，不重这三原证书。
+
+
+### 2026-12-02 21:12 UTC Pinned首次实际步仍远离完整metric
+
+[46964156125实际返回](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)：22系数唯一小步仅极小改善density，RMS1.144944/L∞3.158844、两rim散布.897079。45790面正但重复副本浮点周期未精确闭，单位面积false；cb681首次只接1d419030+原disk做exact deck，所有degree/面积必须新返回，既有大metric误差不消。条件浮点reach guard不冒严格全reach。原22bump/势不重跑，真smooth全曲面继续entropy/肩与动态Λ门。

@@ -27,7 +27,7 @@ d2017304/46925676845：真O3 lower=.6585164101675685，Dupper=2413285256921/1099
 ce8a7fe7 entropy/graft首次配置现接真实local summary036b25bb/art15650830881：tau1e−8、保护宽.015、最大肩宽.06，锁18递归依赖；e770工作流先保存summary再结束外费。只在旧corrected-weight triangulation失败时生成一个新有理候选；保regular-state，不重局部图。接入前整层reach、接入闭C²/P精确保护领、整径与材界分别返回；接入后reach/共同g仍另门。
 全肩2×2 PSD定理f5e3已入results；纯最终145881源亦备。必须等actual graft及d961肩返回才配有向全cover。真frame Taylor盒、归一Gibbs pair Loewner界、interval Newton根、两sign PSD均须全域过；盒未决不算反例，点负二次型才算。远normal-ray接触按8c19/d961的a(g*−a)>2E、2ρ(g*−2ρ)>2E和a<2m/L独立核；不能转借接入前reach或样本κ。
 
-de284f/46933999156：原生PL闭torus22228点/44456面无非邻接触，667近core rim误差.00133，切图23661点/45790面全UV正；art15636177616含63fb66a6/477dc7ae/bcfd6eb2。23叶λ比22.87–83.86不近Killing。c423504 pinned-harmonic首run46964156125与d15159 phase首run46964155638消费这三NPZ，不重抽网/旧射线。
+de284f/46933999156：原生PL闭torus22228点/44456面无非邻接触，667近core rim误差.00133，切图23661点/45790面全UV正；art15636177616含63fb66a6/477dc7ae/bcfd6eb2。23叶λ比22.87–83.86不近Killing。c423504/46964156125已返：22控一步RMS1.144945→1.144944、L∞3.158844，rim散布.897079仍大；45790正图但单位面积false。[官返/原账](notes/2026-12-02-actual-pinned-harmonic-step-and-periodic-deck.md)。cb681/355只读末1d419030修冗余副本精确deck，首次入口不解势/22bump；仍无同g。d15159 phase首run46964155638待真返。
 7923881真边framing首run46964155928：只复用cloud和全有向同伦，非零lk才证真core essential，lk0不判。dabcef双rim理论允许整个动态Λ平移匹配，每rim一实点在nonseparating和capacity条件下锁全真领。87ca曲率矩/热尾要求独立Λ上界与真实有限矩；e336 site伴随保真cut/共享XYZ/两rim独立势。解析moving-frame锁类已排，世界Cartesian方向仍开。
 
 ## R938：真实输入和下一支
