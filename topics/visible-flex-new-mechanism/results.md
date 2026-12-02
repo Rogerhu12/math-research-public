@@ -168,3 +168,7 @@
 ## 2026-12-02：规范锥长的有限多项式兼容
 
 [完整证明](results/R938-polynomial-first-and-cubic-traces-on-canonical-conical-lengths.md)：每个齐次Robin迹对各零势锥长多仿射，完整真三阶迹为N/(χ⁴H4)，N每长≤10；所有切口首模驻点时首共振自动保留、次数≤6。真二阶均值和整个规范球尾都有闭式。一般支必须另施H2=0及几何正性；不把分母穿零或浮点插值当根证书。
+
+## 2026-12-02：共同联络的完整消元与跨抛物线度量恢复
+
+[完整证明](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)给出时间Codazzi的全部六分量消元、真实区间多项式投影下界、全局正度量的holonomy等价以及无曲率除法充分判据。正则零或实解析数据可由Q对称、h∇Q−dh⊗Q=0和一点正定恢复全域正g；S²上的完整Gauss–Codazzi继而构造全局浸入。数值低秩截断、全时嵌入、reach及宏幅分别保留缺口。

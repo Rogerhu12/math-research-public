@@ -50,3 +50,5 @@ native46933736779是前一分支自动追加事件的同步排队，不是新科
 ## 持续工作
 
 cap_metric_completion接真实双帽/逆函数回报及锥口代数方向；exact_jet_extension接真实affine态及完整共同Γ/正定g条件；constructive_global_route接实际nativecut/真调和形状；root接8edge/aux诊断、独立复核和native提交。每真结论立推，NFF实际pull --rebase循环，不force。HANDOFF随实返更新；直到README全部过，不以阶段、无现成输入、时长或环境失败收尾。R520/H118/H116/H101/Cubic/R940等未解决义务沿完整open归档继续，不能因为归档关闭。
+
+2026-12-02 17:44:30 UTC：[完整共同联络及度量恢复](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)已证明/root独立核对。所有时间Codazzi先消为两行共同Γ投影，rank变处须光滑；Gauss迫Q=hg⁻¹。Q对称、h∇ΓQ−dh⊗Q=0及一点正定，在h正则零或实解析非恒零两类可严格跨抛物线恢复全域正g；一般光滑退化零保holonomy检验。S²平坦ambient重建全局浸入，但嵌入/宏幅/厚度均另证。

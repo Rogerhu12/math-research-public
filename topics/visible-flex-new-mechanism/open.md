@@ -53,3 +53,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 每次真实pull含NFF立查根/topic README，至少每小时一次，变只读diff立从新规；NFF立即pull --rebase重推直到成功，不force。QUEUE本会话进行中。每条真结论立推，不积攒；17:37 native46931747958已真pull并push主批，五项首次科学输入已触发；逐项按真实回报接续。科学全在公开Actions，外内费重叠不相加；只留源/参数/run/hash/必要小态，不复制可重算全档。环境失效退避恢复同时继续，直到A全部过，不停阶段报告。
 
 解析周期相对Frenet框的native等长圆类已被[严格排除](results/a-periodic-analytic-moving-frame-lock-on-the-true-hermite-core.md)。此类限制不排世界Cartesian紧支撑形状场或真实材料重参数；不得再以同一解析框仅增频率企图越过它。
+
+共同g进一步释放为[完整时间联络消元和正定度量恢复](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)：先解两Codazzi的全时间共列条件，再检查平滑Γ及Q=hg⁻¹。无除曲率判据在正则零/实解析两类充分；它没有替代actual residual、全时嵌入和新初态量纲。后续实际连接投影要区别时间不相容、非可度量与真正可重建三种情况。
