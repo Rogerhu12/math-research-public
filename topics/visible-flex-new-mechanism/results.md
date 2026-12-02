@@ -4,6 +4,8 @@
 
 ## 新增结论
 
+- **2026-12-02 / 实际计算与精确必要式**：[弱第五功、七阶作用读数及闭载体双侧滚球](notes/2026-12-02-weak-fifth-seventh-action-and-closed-carrier-balls.md)。两固定近jet七阶量约3.31e8/−1.73e9稳定非零，低阶精度仍欠；全闭载体内球D下界与内外球半径上界排除两core正向的浮点候选，负向有余量。新g部分带完整诊断只读收回。
+
 - **2026-12-02 / R935（已证明；精确分支仍开）**：[全局Cayley旋转作用与七阶功的八次读数](results/R935-the-global-Cayley-rotation-action-and-the-eighth-degree-reading-of-seventh-work.md)。固定g闭合等价于一阶二次旋转方程；参考逆损2+ε，不能自动近态求逆。真六jet的O7由W1..4的作用t⁸项严格给出，驻式免W4二阶导；下一全阶障碍可实际计算。
 
 - **2026-12-02 / R938（已证明，真实输入与双端数据）**：[厚初闭球、精确可动极盘及真实到达边界](results/R938-a-thick-closed-source-and-the-true-boundary-of-an-exact-moving-polar-disk.md)。新初D<2.29、reach≥.235，整个真实fan无焦，标签/到达时刻/斜入射完全确定；极盘同g非全等，双端匹配可推出C²拼接。全非圆帽及全时厚仍待解。
