@@ -6,7 +6,7 @@ refine --receipts DIR --cache CACHE --states STATES --alpha 60 --size H150
 compare --coarse event1.json --fine event2.json --out comparison.json
 
 The mesh tuple is meridian spans, angular spans, Gauss order, original-knot
-stride, optionally radial subdivision. Candidate checks never infer a
+stride, optionally radial subdivision and explicit Fourier enrichment order. Candidate checks never infer a
 continuum global minimum or monotone release all the way to C=0.
 """
 import argparse
@@ -40,7 +40,7 @@ def dump(path, value):
 def mesh_key(mesh):
     return (int(mesh["n_meridian"]),int(mesh["n_angular"]),int(mesh["quad"]),
             1 if mesh.get("split_source") else int(mesh.get("source_stride",0)),
-            int(mesh.get("radial_refine",1)))
+            int(mesh.get("radial_refine",1)),int(mesh.get("family_order",0)))
 
 
 def sign(v,tol):
@@ -150,8 +150,10 @@ def parse_mesh(s):
     key=tuple(int(x) for x in s.split(","))
     if len(key)==4:
         key=key+(1,)
-    if len(key)!=5:
-        raise argparse.ArgumentTypeError("mesh is n,m,quad,source_stride[,radial_refine]")
+    if len(key)==5:
+        key=key+(0,)
+    if len(key)!=6:
+        raise argparse.ArgumentTypeError("mesh is n,m,quad,source_stride[,radial_refine[,family_order]]")
     return key
 
 
@@ -166,9 +168,9 @@ class Corrector:
         self.args,self.cfg,self.profile=args,cfg,profile
         self.h0,self.h1=args.h_bracket
         self.c0,self.c1=args.C_bracket
-        n,m,g,stride,radial=args.mesh
+        n,m,g,stride,radial,family=args.mesh
         hseed=profile["h_mm"]
-        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,radial_refine=radial)
+        self.base=FreeShell(args.cache,args.size,hseed,n,m,quad=g,source_stride=stride,radial_refine=radial,family_order=family)
         self.prov=provenance(args.parameters,args.cache)
         self.prov["script_sha256"]["scripts/"+Path(__file__).name]=digest(__file__)
         self.prov.update(seed_receipt=profile["receipt"],seed_receipt_sha256=profile["receipt_sha256"],
@@ -407,6 +409,8 @@ def refine(args,cfg):
     cl,ch=args.C_bracket
     if not 0<lo<hi or not 0<=cl<ch:
         raise ValueError("require positive ordered thicknesses and ordered nonnegative physical amplitudes in mm")
+    if len(args.mesh)==5:
+        args.mesh=tuple(args.mesh)+(0,)
     windows=[w for w in cat["possible_radial_fold_windows"] if
              abs(w["alpha_deg"]-args.alpha)<1e-10 and w["size"]==args.size and
              tuple(w["mesh"])==args.mesh and w["direction"]==args.direction and
@@ -441,6 +445,8 @@ def compare(a,b,cfg):
     if a.get("level_order") is None or b.get("level_order")!=a["level_order"]+1:
         return dict(out,reason="adjacent numbered space levels unverified")
     ac,bc=a["mesh"],b["mesh"]
+    if len(ac)>5 and len(bc)>5 and ac[5]!=bc[5] and (not ac[5] or bc[5]<ac[5]):
+        return dict(out,reason="enrichment families do not form an ordered refinement")
     if not (bc[0]>=ac[0] and bc[1]>=ac[1] and bc[2]>=ac[2] and bc[4]>=ac[4] and
             (ac[3]==0 or 0<bc[3]<=ac[3])):
         return dict(out,reason="fine space or integration rule is not an ordered refinement")
