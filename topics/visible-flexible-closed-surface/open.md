@@ -4,6 +4,8 @@
 
 ## 2026-12-02 当前实际前沿
 
+**3a-directed-gauss：** 3a两整时负定圈仍有真实全小盒K_X与K_g严格不符，较小|κ|分别<.003095/.003997；精确且厚的同g目标在D>3.66邻域必须有较小|κ|>.00437。此只限定向精确厚目标的C²修正方向，不排3a自身reach。 [详证](notes/2026-12-02-2f975-fixed-3a5348-directed-gauss-and-minimum-curvature.md)
+
 **central-support-floor：** 89388旧16650边缘支持控制的全部系数选择，在同一中心真实有理点均有Gram>44.87008378ppm；其74径向闭支撑全与该点及邻域分离。此为旧控制空间的严格下限，已实际转向全径跨赤道控制，不排完整固定度量问题。 [详证](notes/2026-12-02-2f975-fixed-central-support-uniform-gram-floor.md)
 
 **mobile-sector-diameters：** a291真全初始曲面D≤3.667381331350452，46080有向节点/双线性余项及6→12→24方向覆盖清零，静域/混合弦全含。自身位移转移给e6e2 D<3.670203636932、3a D<3.671718762218，科学半径可取.36703/.36718；各自全管另付。 [详证](notes/2026-12-02-2f975-closure-a291-mobile-sector-initial-diameters.md)
