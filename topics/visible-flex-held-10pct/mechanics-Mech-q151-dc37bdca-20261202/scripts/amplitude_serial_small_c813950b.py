@@ -97,6 +97,7 @@ def summarize(out, case, level, run_id, label, mode):
     values = []
     previous_state = previous_entry = previous_leg = None
     state_origins = {}
+    integration_axes, searched_peak_axes = {}, {}
     for step in steps:
         leg, r = step["branch"], step["record"]
         doc = docs[leg]
@@ -109,6 +110,15 @@ def summarize(out, case, level, run_id, label, mode):
             raise ValueError("Unaccepted candidate appeared in the canonical step list")
         rb, audit = r.get("native_readback") or {}, r.get("native_polish") or {}
         inertia = audit.get("critical_tangent_inertia") or {}
+        plan = rb.get("native_quadrature") or {}
+        axes_used = [(rb.get("native_quadrature_identity"), plan.get("positive_axis_sha256"), integration_axes)]
+        if rb.get("native_peak_search_performed") is True:
+            axes_used.append((rb.get("native_peak_grid_identity"), plan.get("peak_axis_sha256"), searched_peak_axes))
+        for grid, axes, registry in axes_used:
+            if grid is not None and axes:
+                signature = "\n".join(k + ":" + v for k, v in sorted(axes.items())).encode("ascii")
+                if sha(signature) != grid or registry.setdefault(grid, axes) != axes:
+                    raise ValueError("Observed grid identity differs from its axis byte digests")
         state = (r.get("state") or {}).get("sha256")
         parent = r.get("parent_native_state_sha256")
         if previous_state is not None and parent != previous_state:
@@ -154,6 +164,7 @@ def summarize(out, case, level, run_id, label, mode):
                 angle_step_deg=doc.get("angle_step_deg"), minimum_refined_step_deg=doc.get("minimum_refined_step_deg"),
                 requested_direction=doc.get("requested_direction"), source_status=journal["status"],
                 accepted_steps=len(values), final_journal_entry_sha256=previous_entry,
+                integration_axis_sha256_by_identity=integration_axes, searched_peak_axis_sha256_by_identity=searched_peak_axes,
                 protocol="native_predecessor", field_arrays_read=False,
                 interpretation="Only writer-accepted native steps. Null is missing or inapplicable. Every _i column indexes the local hashes array. Raw KKT and inertia flags refer to one discrete state; the table grants no spatial or angular convergence.")
     result = compact(head, values)
