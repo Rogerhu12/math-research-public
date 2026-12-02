@@ -4,11 +4,11 @@
 
 ## 规则、授权与读头
 
-公开读头 **8831e2d92ac6e0cea13f3859bf262c5dae38a19a**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库19:00 UTC真实pull至 **2052d5e352c3307deb99ddebae17f12a2ef85ed7**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟19:55 UTC；两次SIGKILL后低内存退避实际恢复。
+公开读头 **751e104d28b9fbb8d188784304dde9ad750c6a60**（本次推前实际pull，双README差空）。根blob7995ed481ede27c17bd5bc67b80604612403a328、题blob97184886944bc839ebc52d95162523125f9608c8不变。私库19:00 UTC真实pull至 **2052d5e352c3307deb99ddebae17f12a2ef85ed7**，根blobed9da425aff9f33396e31bb43abfdf086c20f3f7不变；QUEUE仍本会话2026-12-02“进行中”。下一次双pull最迟19:55 UTC；两次SIGKILL后低内存退避实际恢复。
 
-根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB、普通MD<100KB；可重算证/数组/网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、逐次读头与来源保于[前H](https://github.com/Rogerhu12/math-research-public/blob/47428a631b1bb5ca7d78691ab0358c1b9a9d5dfb/topics/visible-flex-held-10pct/HANDOFF.md)及历史链，不重做已登记结论。
+根/题/母题/H/open/log/notes和授权已读。普通非force main推；非快进立即pull --rebase、读双README差、重推至成功。PAT仅CLI环境。完整证明直接登记，不设冻结或独立审查门。H<10KB、普通MD<100KB；可重算证/数组/网格只留Actions，仓中保源/必要参数/run/哈希。全部旧输入、逐次读头与来源保于[前H](https://github.com/Rogerhu12/math-research-public/blob/3c9c9e3f5bada452cad1d9ecec596b19981d4b77/topics/visible-flex-held-10pct/HANDOFF.md)及历史链，不重做已登记结论。
 
-本次续接重推规则读头（双README空差）：d77ca93a80529a21db8cb850d4a5e5e1d9deb883、d2774458d16eabe40983806069aab91148d97704、477e7711d50b7434221a1029154054450f6c83d9、8831e2d92ac6e0cea13f3859bf262c5dae38a19a。
+本次续接重推规则读头（双README空差）：8831e2d92ac6e0cea13f3859bf262c5dae38a19a、35d09a8d730818043f149199180749458065579e、cd0917f3a0f915697d00d2ef88d85f2a6182ec8f、ace65b65ff09679cbb437d11ab6505b441b80ae4、68dd681a9dfad0652532d14648c0f6cbaf71326a、6a2e2791c186a6d1d8b04c187111519e5745f9b8、751e104d28b9fbb8d188784304dde9ad750c6a60。
 
 ## 1. keep完整闭族与真实空间精化
 
@@ -28,7 +28,7 @@ R208同一实际空间rim的精确Gauss–Codazzi领，R210/R215/R216逐步延�
 
 旧fieldf51939c9…、g7dbece97…的16–256五档已公开。512原根/1152FJ/quad/物理完整返且核过；256→512坡差3.631643633039694e−8。1024 run46882221033完整art15632830389 ZIP a3362c41806d59b142d2ba9c62679615f5c5c4c787658ea3af7bd7aab43b1737，真实相邻512→1024坡差**2.1234386171631315e−9**、再降17.10265倍、非均二阶8.96581026864573e−12、恒等行0；原矩阵双重建一致。[七档说明](notes/2026-12-02-980f70e5-seven-original-rk-physical.md)和verify_radial_physical_return.py已登记，输出SHA8362399a…；不能误把完整回执的老baseline差叫相邻差。
 
-2048 run46905368935原根及七个原144阶段均已成功。第三组在任何FJ前下载缺清单，重跑403；只恢复缺组的新入口已推d32a1e98，输入15633630774、原static15634070507，合并旧七组后原finish全物理，不重算成功根。缺组恢复run46932603740的144原F/J亦已success，全部1152阶段已付；18:40 UTC原physical job143674930497排队。mesh run46932497547在重建f183 tensor的字节绑定失败，partial15634906402保全，已定位仅8径节点1004个Cartesian字差≤9.368e−16、其余输入全同；同环境实际CPU实验精确复现：默认AVX512=f183，禁AVX512并Haswell=2fda；仅容器不保证成功，已用标量SVML原算法在禁AVX512环境全7052次原clip立方复现f183字同，另用原SVML exp/power标量转译全字复现原高度导数7f9b2a4d…；4个前驱已实际回放。尚缺恢复清单漏收的shoulder-bound/shoulder-dn.json（原SHA bf8daee43d44c6a9eee17d347dc5ca7a8b2276cf60b1d6342dc05057948a1c35），该原件已恢复，余3步待续；全部原hash不改。
+2048 run46905368935原根及七个原144阶段均已成功。第三组在任何FJ前下载缺清单，重跑403；只恢复缺组的新入口已推d32a1e98，输入15633630774、原static15634070507，合并旧七组后原finish全物理，不重算成功根。缺组恢复run46932603740的144原F/J亦已success，全部1152阶段已付；18:40 UTC原physical job143674930497排队。mesh原CPU差已定位，标量SVML pow/exp源码保存且禁NumPy AVX512实际全返f183/7f9/fe26/c434/3fc5，原hash全不改；强制Haswell BLAS会改角方向字，工作流保自动BLAS并记录CPU/库。漏取原shoulder-dn.json已补，五时刻PLY各<2.365MB与时间16/32/64及独立读回全返，SHA和复现见notes/2026-12-02-980f70e5-canonical-mesh-replay.md。容器故障入口移除，完整云回放新入口待返；本地完整成功不冒云返回。
 
 ## 3. a253原高径/高角
 
