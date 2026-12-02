@@ -1,0 +1,55 @@
+name: Visible R938 receive completed anisotropic physical diagnostics 20261202
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-receive-anisotropic-20261202.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  receive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Read source consistency and all reached-domain diagnostics without recomputing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o original.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15590975439/zip"
+          python - <<'PY'
+          import hashlib,io,json,zipfile
+          from pathlib import Path
+          raw=Path('original.zip').read_bytes()
+          assert len(raw)==61872
+          assert hashlib.sha256(raw).hexdigest()=='34a5a0140d7087f4847adcf75eef433a868ffc03be94254966871c09a9fe70cb'
+          archive=zipfile.ZipFile(io.BytesIO(raw))
+          body=archive.read('summary.json')
+          assert len(body)==385764
+          assert hashlib.sha256(body).hexdigest()=='b5f954d7f7230447f828e38309b2ee9bf7dbb7f192976999cc8642f12a4c6f45'
+          doc=json.loads(body)
+          print('ANISOTROPIC_ORIGINAL_RECEIPT '+archive.read('receipt.json').decode(),flush=True)
+          print('ANISOTROPIC_NUMERIC_DIGEST '+json.dumps({'numeric_sha256':doc['numeric_sha256'],
+                 'new_scientific_evaluations':0}),flush=True)
+          for source in doc['sources']:
+              checks=source['checkpoints']
+              print('ANISOTROPIC_SOURCE '+json.dumps({'angles':source['angles'],'steps':source['steps'],
+                'min_j':source['min_j'],'max_auxiliary_z':source['max_auxiliary_z'],
+                'max_relative_jacobi_vs_position':max(x['max_relative_jacobi_vs_position'] for x in checks),
+                'max_fan_cross':max(x['max_fan_cross'] for x in checks),
+                'max_unit_speed_error':max(x['max_unit_speed_error'] for x in checks)}),flush=True)
+          keys=['s','angles','radial_steps','accepted','reached_fixed_domain','max_sample_gram',
+                'max_sample_curvature','min_sample_signed_L','curvature_radius_sample',
+                'first_sampled_curvature_crossings','secants','short_domain_end','short_domain_reached',
+                'short_X_error','short_V_error','short_Gram_error','source_max_position_error',
+                'source_max_velocity_error','source_self_consistent']
+          for run in doc['runs']:
+              out={key:run[key] for key in keys if key in run}
+              common=run.get('common_physical_changes',[])
+              if common:
+                  out['common_change_max']={'dX':max(x['dX'] for x in common),
+                       'dV':max(x['dV'] for x in common),'end':common[-1]}
+              print('ANISOTROPIC_PHYSICAL_RETURN '+json.dumps(out,separators=(',',':')),flush=True)
+          PY
