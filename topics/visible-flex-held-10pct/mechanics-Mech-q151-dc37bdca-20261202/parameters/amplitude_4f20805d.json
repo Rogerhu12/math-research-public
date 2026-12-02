@@ -1,0 +1,55 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "levels": {
+    "pilot": [
+      4,
+      24,
+      3,
+      3
+    ],
+    "coarse": [
+      8,
+      48,
+      6,
+      6
+    ],
+    "medium": [
+      16,
+      64,
+      10,
+      8
+    ],
+    "fine": [
+      24,
+      96,
+      16,
+      12
+    ]
+  },
+  "D150_over_H150": 0.8268001397202,
+  "material": {
+    "E_MPa": 1300,
+    "nu": 0.38
+  },
+  "H150_thickness_mm": [
+    0.1,
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "D150_thickness_mm": [
+    0.6
+  ],
+  "angles_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "stationarity": 0.00002,
+  "relative_adjacent_gate": 0.02,
+  "phase_barrier_source": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+  "zero_policy": "Use absolute residuals for analytic zeros; no relative division by zero."
+}

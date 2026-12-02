@@ -1,0 +1,242 @@
+"""Continue and test free q151 amplitude and phase-controlled equilibria.
+
+For an amplitude scan we start independently at the full rotated shape and at
+the revolution end and retain both histories. The phase cycle always starts
+at natural A. C=0 is a shared control origin with undefined lobe orientation.
+"""
+import argparse
+import csv
+import json
+import hashlib
+import os
+import sys
+import subprocess
+from pathlib import Path
+import time
+
+import numpy as np
+from scipy.linalg import eigh, null_space
+from scipy.optimize import minimize
+
+from free_shell_4f20805d import FreeShell
+
+
+class PathSolver:
+    def __init__(self, shell, options):
+        self.s, self.options = shell, options
+        self.W = shell.whitener(shell.gauge)
+        self.frame_projection = self.W @ np.linalg.pinv(self.W)
+
+    def solve(self, seed, degree, target=None, spectrum=False, depth=0):
+        s, W = self.s, self.W
+        alpha = np.deg2rad(degree)
+        offset, rows = s.projected_equator(alpha)
+        controlled = [1] if target is None else [0,1]
+        rhs = np.array([0.] if target is None else [target,0.]) - offset[controlled]
+        J = rows[controlled]
+        A = J @ W
+        seed = self.frame_projection @ seed
+        x0 = seed + W @ np.linalg.pinv(A) @ (rhs-J@seed)
+        D = W @ null_space(A)
+        bounds = None
+        if target is None:
+            r = rows[0] @ D
+            norm = np.linalg.norm(r)
+            D = D @ np.column_stack((r/norm, null_space(r[None,:])))
+            amplitude = float(offset[0]+rows[0]@x0)
+            if amplitude < 0:
+                x0 -= D[:,0]*(amplitude/norm)
+                amplitude = 0.
+            bounds = [(-amplitude/norm,None)] + [(None,None)]*(D.shape[1]-1)
+
+        def fg(z):
+            energy, g = s.energy_gradient(x0+D@z)
+            return energy, D.T@g
+
+        ans = minimize(fg,np.zeros(D.shape[1]),jac=True,method='L-BFGS-B',bounds=bounds,
+                       options=dict(maxiter=self.options.maxiter,ftol=1.e-15,gtol=1.e-8,
+                                    maxcor=30,maxls=45))
+        x = x0+D@ans.x
+        C,S = offset+rows@x
+        active = target is None and C<=1.e-7
+        test = D[:,1:] if active else D
+        energy,g = s.energy_gradient(x)
+        def infgrad(force):
+            grad = D.T@force
+            if active:
+                grad[0] = min(0.,grad[0])
+            return float(np.max(np.abs(grad),initial=0.))
+        residual = infgrad(g)
+        need_tangent = spectrum or residual>self.options.stationarity
+        eigmin, eigmax, negative, eigenvector = None,None,None,None
+        polished = 0
+        if need_tangent:
+            # Newton correction and inertia are both calculated on the full
+            # space allowed by the active material constraints and body frame.
+            for _ in range(4):
+                action = s.hessian_action(x)
+                H = np.column_stack([test.T@action(v) for v in test.T])
+                val,vec = eigh((H+H.T)/2)
+                eigmin,eigmax = float(val[0]),float(val[-1])
+                negative = int(np.sum(val < -1e-7))
+                eigenvector = test@vec[:,0]
+                if residual<=self.options.stationarity or negative or polished==3:
+                    break
+                dx = -test @ (vec @ ((vec.T @ (test.T@g))/np.maximum(val,1.e-9)))
+                dc = rows[0]@dx
+                limit = min(1.,C/(-dc)) if target is None and dc<0 else 1.
+                if limit<1.e-8:
+                    break
+                for step in limit*(.5**np.arange(12)):
+                    trial=x+step*dx
+                    et, gt=s.energy_gradient(trial)
+                    if et<=energy+5.e-12*max(1.,abs(energy)) and infgrad(gt)<residual:
+                        x, energy, g, residual = trial,et,gt,infgrad(gt)
+                        C,S=offset+rows@x
+                        polished+=1
+                        break
+                else:
+                    break
+        # A symmetric initial shape can remain on a fully stationary saddle.
+        # Test both signs of an unstable mode and relax off the symmetry set.
+        if negative and depth<2:
+            seeds=[]
+            spacing=.03*max(1.,np.sqrt(energy))
+            for sign in (-1.,1.):
+                trial=x+sign*spacing*eigenvector
+                admitted = target is not None or offset[0]+rows[0]@trial>=-1.e-9
+                if admitted:
+                    candidate=self.solve(trial,degree,target,True,depth+1)
+                    seeds.append(candidate)
+            if seeds:
+                alt=min(seeds,key=lambda p:p[1]['total_J'])
+                if alt[1]['total_J']*1000 < energy-1.e-9:
+                    return alt
+
+        reactions = rows if target is not None or active else rows[1:2]
+        jj = reactions@W
+        lag = -np.linalg.solve(jj@jj.T,jj@(W.T@g))
+        slope = float(-lag[0]) if len(lag)==2 else 0.
+        tangential = float(lag[-1])
+        dc_dalpha, ds_dalpha = 2*S,-2*C
+        tau = (lag[0]*dc_dalpha if len(lag)==2 else 0.)+tangential*ds_dalpha
+        obs = s.strains(x)
+        obs.update(degree=float(degree),C_mm=float(C),S_mm=float(S),
+                   target_mm=float(target) if target is not None else None,
+                   C_over_C0=float(C/s.natural_C),amplitude_reaction_N=slope,
+                   angular_reaction_Nmm=float(tau),torque_Nm=float(tau/1000),
+                   boundary_active=bool(active),projected_gradient=residual,
+                   constraint_residual_mm=float(max(abs(S),abs(C-target) if target is not None else max(0,-C))),
+                   frame_residual=float(np.max(np.abs(s.gauge@x))),
+                   hessian_min=eigmin,hessian_max=eigmax,negative_modes=negative,
+                   iterations=int(ans.nit),polish_steps=polished,unstable_restarts=depth,
+                   optimizer_status=str(ans.message),stationary=bool(residual<=self.options.stationarity))
+        return x,obs
+
+
+def arguments():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument('--cache',required=True)
+    p.add_argument('--grid-dir')
+    p.add_argument('--out',type=Path,required=True)
+    p.add_argument('--case',default='H150:.6')
+    p.add_argument('--level',default='pilot',choices=('pilot','coarse','medium','fine'))
+    p.add_argument('--grid',help='override nr,nt,K,M')
+    p.add_argument('--kind',choices=('amplitude','cycle'),required=True)
+    p.add_argument('--angles',default='0,30,45,60,90')
+    p.add_argument('--intervals',type=int,default=12)
+    p.add_argument('--step-deg',type=float,default=10)
+    p.add_argument('--stability',choices=('none','endpoints','all'),default='endpoints')
+    p.add_argument('--maxiter',type=int,default=800)
+    p.add_argument('--stationarity',type=float,default=2.e-5)
+    p.add_argument('--histories',choices=('both','forward'),default='both')
+    return p.parse_args()
+
+
+def main():
+    args=arguments()
+    params_path=Path(__file__).resolve().parents[1]/'parameters/amplitude_4f20805d.json'
+    params=json.loads(params_path.read_text())
+    nr,nt,K,M=(map(int,args.grid.split(',')) if args.grid else params['levels'][args.level])
+    size,h=args.case.split(':')
+    if size not in ('H150','D150') or float(h)<=0 or args.intervals<2 or not 0<args.step_deg<=180:
+        raise ValueError('invalid dimension, wall or continuation spacing')
+    start=time.monotonic()
+    scale=1. if size=='H150' else params['D150_over_H150']
+    shell=FreeShell(args.cache,nr,nt,K,M,float(h),scale=scale,grid_dir=args.grid_dir)
+    solver=PathSolver(shell,args)
+    args.out.mkdir(parents=True,exist_ok=True)
+    tag=f'4f20805d-{args.kind}-{size}-h{float(h):g}-s{nr}u{nt}k{K}m{M}'
+    angles=list(map(float,args.angles.split(',')))
+    if args.kind=='amplitude':
+        tag+='-a'+'_'.join(f'{a:g}' for a in angles)+f'-n{args.intervals}'
+    else:
+        tag+=f'-step{args.step_deg:g}'
+    dest=args.out/(tag+'.json')
+    summary=dict(schema='q151-free-path-4f20805d-v1',size=size,h_mm=float(h),scale=scale,
+                 nr=nr,nt=nt,K=K,M=M,n_coeff=shell.size,frame_rank=6,
+                 C0_mm=shell.natural_C,kind=args.kind,stationarity_gate=args.stationarity,
+                 intervals=args.intervals,step_deg=args.step_deg,raw_angles_deg=list(shell.angles),
+                 family_frame_residuals={f'{a:g}':float(np.max(abs(shell.gauge@shell.phase_seed(a)))) for a in shell.angles},
+                 exact_natural_zero_J=0.,reference='natural q151 A',states=[])
+    scripts=Path(__file__).resolve().parent
+    def digest(file):
+        with Path(file).open('rb') as f:
+            return hashlib.file_digest(f,'sha256').hexdigest()
+    try:
+        revision=subprocess.check_output(['git','-C',str(scripts),'rev-parse','HEAD'],
+                                         stderr=subprocess.DEVNULL,text=True).strip()
+    except (subprocess.CalledProcessError,FileNotFoundError):
+        revision=None
+    summary['provenance']=dict(source_revision=revision,
+        run_id=os.environ.get('GITHUB_RUN_ID','local-4f20805d'),
+        script_sha256={name:digest(scripts/name) for name in
+                       ('amplitude_paths_4f20805d.py','free_shell_4f20805d.py','q151_ritz.py',
+                        'q151_geometry.py','ritz_tangent.py')},
+        input_sha256={name:digest(Path(args.cache)/name) for name in
+                      ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')},
+        parameter_sha256=digest(params_path),python=sys.version.split()[0],numpy=np.__version__,
+        settings={k:v for k,v in vars(args).items() if k not in ('out','cache','grid_dir')})
+    def record(x,obs,branch,index):
+        obs.update(branch=branch,index=int(index))
+        summary['states'].append(obs)
+        summary['runtime_s']=time.monotonic()-start
+        data=json.dumps(summary,separators=(',',':'),allow_nan=False)+'\n'
+        tmp=dest.with_suffix('.json.tmp');tmp.write_text(data);tmp.replace(dest)
+        cp=args.out/(tag+'-checkpoints')
+        cp.mkdir(exist_ok=True)
+        np.savez_compressed(cp/f'{branch}-{obs["degree"]:g}-{index}.npz',x=x)
+        print(f'{tag} {branch} alpha {obs["degree"]:g} C {obs["C_mm"]:.6f} U {obs["total_J"]:.8g} residual {obs["projected_gradient"]:.3g}',flush=True)
+
+    if args.kind=='amplitude':
+        for a in angles:
+            targets=shell.natural_C*np.linspace(1.,0.,args.intervals+1)
+            histories=[('from-full',targets,shell.phase_seed(a))]
+            if args.histories=='both':
+                histories.append(('from-revolution',targets[::-1],shell.enrichment_seed('revolution_minus_natural')))
+            for name,path,x in histories:
+                for i,target in enumerate(path):
+                    test=args.stability=='all' or (args.stability=='endpoints' and i in (0,len(path)-1))
+                    x,obs=solver.solve(x,a,float(target),test)
+                    record(x,obs,name,i)
+    else:
+        count=int(np.ceil(180./args.step_deg))
+        degs=np.linspace(0.,180.,count+1)
+        x=np.zeros(shell.size)
+        for name,path in [('forward',degs),('return',degs[::-1])]:
+            prior=None
+            for i,a in enumerate(path):
+                test=args.stability=='all' or (args.stability=='endpoints' and abs(a%90.)<1e-10)
+                old=x.copy()
+                x,obs=solver.solve(x,a,None,test)
+                if args.stability=='endpoints' and not test and prior is not None and abs(obs['C_mm']-prior)>.12*shell.natural_C:
+                    x,obs=solver.solve(old,a,None,True)
+                record(x,obs,name,i)
+                prior=obs['C_mm']
+    with dest.with_suffix('.csv').open('w',newline='') as f:
+        writer=csv.DictWriter(f,fieldnames=list(summary['states'][0]))
+        writer.writeheader();writer.writerows(summary['states'])
+
+
+if __name__=='__main__':
+    main()

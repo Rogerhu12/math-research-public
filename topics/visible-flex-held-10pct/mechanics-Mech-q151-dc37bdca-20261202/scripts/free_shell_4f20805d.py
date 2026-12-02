@@ -97,7 +97,12 @@ class FreeShell(Field):
             extend(f'phase_{a:g}',phase-g.y0)
         self.size = self.basis.size+len(self.basis.extra)
         s.size = self.size+2
-        self.gauge = self.frame(np.ones_like(self.weights))
+        # An axisymmetric registration template keeps every prescribed F_alpha
+        # in the same rigid frame. F_alpha = R_alpha F0(u-alpha) gives the
+        # same zero cross moment against Y_rev by change of angular variable.
+        _,_,_,rev_jac = forms(g.yr)
+        rev_w = rev_jac*g.w[:,None]*(2*np.pi/g.nt)
+        self.gauge = self.pose_rows(rev_w, g.yr[0])
         self.rings = np.argsort(abs(g.d-HALF))[:2]
         if set(g.side[self.rings]) != {-1,1}:
             raise ValueError('equator needs one Gauss latitude per hemisphere')
@@ -115,10 +120,12 @@ class FreeShell(Field):
 
     def frame(self,density):
         w = self.weights*np.broadcast_to(density,self.weights.shape)
+        return self.pose_rows(w,self.grid.y0[0])
+
+    def pose_rows(self,w,p):
         if w.sum() <= 0:
             raise ValueError('pose frame needs nonzero reference area')
         w = w/w.sum()
-        p = self.grid.y0[0]
         v = p-(w[...,None]*p).sum(axis=(0,1))
         fields = [w[...,None]*a for a in np.eye(3)]
         fields += [w[...,None]*np.cross(a,v) for a in np.eye(3)]
