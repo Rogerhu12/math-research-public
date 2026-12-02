@@ -752,7 +752,10 @@
       "strict_yaw_control": "Keep only the prescribed upper projected mean yaw; add shell-to-pad translation and tilt as physical variables. The lower end is free or has the same prescribed projected mean yaw.",
       "strict_yaw_note": "notes/HAND_YAW_ONLY_BOUNDARY_4f20805d.md",
       "strict_yaw_audit_script": "scripts/contact_yaw_pose_audit_4f20805d.py",
-      "strict_yaw_relax_script": "scripts/contact_yaw_relax_4f20805d.py"
+      "strict_yaw_relax_script": "scripts/contact_yaw_relax_4f20805d.py",
+      "strict_yaw_endpoint_script": "scripts/contact_yaw_endpoints_4f20805d.py",
+      "strict_yaw_endpoint_commit": "cd25c64d32b08b0d6991c411add31af7cb870a86",
+      "contact_readback_pose_scope": "Legacy contact_geometry assumes laboratory rotation Rz(theta) with zero translation; tilted/translated strict-yaw fields require actual Q and shift for contact footprints, normals and lab forces."
     },
     "working_report_commit": "8f3c63e34e02806e5da19fc9cb645831f2a3b1ba",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
@@ -770,7 +773,7 @@
     "independent_extra_transfer_relative_gate": 1e-7,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
-    "next_request": "parameters/extension_jobs_4f20805d_seventh.json",
+    "next_request": "parameters/extension_jobs_4f20805d_ninth.json",
     "phase_transfer_audit": "results/phase_transfer_4f20805d/",
     "observed_L2_hand_comparison": "results/contact_L2_observed_4f20805d.json",
     "observed_K17_full_paths": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
@@ -795,20 +798,43 @@
         "parameters": "parameters/extension_jobs_4f20805d_seventh.json",
         "source_commit": "ec322244797d24ce08ba07fecd62ff6b347c6af8",
         "scope": "Actual saved L2 strain refinement and yaw-only virtual-pose checks.",
-        "run_status": "Request committed; run ID not yet observed."
+        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet.",
+        "run_id": 46953509948
       },
       {
         "parameters": "parameters/free_shell_H150_h060_quadrature_correct_4f20805d.json",
         "parameter_correction_commit": "773c0c9fff4912fc250e1dd794ae3dfffd63942b",
         "scope": "Prepared selected exact-field transfer and denser-integration equilibrium corrections; not yet a completed numerical result."
+      },
+      {
+        "parameters": "parameters/extension_jobs_4f20805d_eighth.json",
+        "source_commit": "9128d0484613d67251596bd28d8040bcc888f9ef",
+        "run_id": 46957360340,
+        "scope": "Strict-yaw software/pilot checks; four-thickness natural rigid escape geometry; selected original-field integration corrections; signed material-release recovery; provisional plots.",
+        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet."
+      },
+      {
+        "parameters": "parameters/extension_jobs_4f20805d_ninth.json",
+        "source_commit": "d8fce4dce6a9a3093fc83fe2d9fc30ba77ff7826",
+        "run_id": 46960928130,
+        "scope": "Fixed-field 2-by-2 meridional/angular integration diagnosis and five-thickness constitutive reweighting; no equilibrium solve.",
+        "parameter_archive_commit": "92c8288b871929289dfa548880109ce42dca375c",
+        "run_status": "Plan queued when checked 2026-12-02T20:25Z; no numerical output yet."
       }
     ],
     "rule_api_check_during_executor_outage": {
-      "utc": "2026-12-02T19:22:00Z",
+      "utc": "2026-12-02T20:25:00Z",
       "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+      "public_topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
       "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
       "rules_changed": false,
-      "actual_git_pull": false
+      "actual_git_pull": false,
+      "executor_retry": "No usable execution environment at 20:25 UTC."
+    },
+    "phase_origin_control_note": {
+      "path": "notes/AMPLITUDE_ZERO_PHASE_4f20805d.md",
+      "commit": "90cc8ee7321795911427d1caa864655385a4e4c1",
+      "scope": "Exact control/KKT/torque definitions with explicitly provisional native K17 numerical examples."
     }
   }
 }
