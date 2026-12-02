@@ -135,9 +135,12 @@ def main():
         if a.level and a.level!=level['name']:continue
         begin=time.time()
         model=FreeShell(a.cache,case['size'],case['h_mm'],level['n_meridian'],level['n_angular'],
-            quad=level['quad'],split_source=level.get('split_source',False))
+            quad=level['quad'],split_source=level.get('split_source',False),
+            radial_refine=level.get('radial_refine',1),source_stride=level.get('source_stride',0))
         print(json.dumps(dict(event='model',case=case['id'],level=level['name'],unknowns=model.n,
             quadrature_points=model.n_points,elapsed_s=time.time()-begin)),flush=True)
+        audit=model.quadrature_audit()
+        write(a.out/(case['id']+'_'+level['name']+'_quadrature.json'),dict(prov,mesh=level,quadrature_audit=audit))
         if a.mode in ('fixed','all'):fixed(model,case,level,cfg,a.out,a.states,prov,a.cache)
         if a.mode in ('cycle','all'):cycle(model,case,level,cfg,a.out,a.states,prov,a.cache)
 if __name__=='__main__':main()
