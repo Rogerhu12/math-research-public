@@ -102,7 +102,7 @@ def main():
     else:
         grid=tuple(map(int,args.grid.split(',')))
         h,angle,fraction=args.h,args.angle,args.fraction
-    s=FreeShell(args.cache,*grid,h,grid_dir=args.grid_dir)
+    s=FreeShell(args.cache,*grid,h,angles=fold.get('raw_angles_deg') if fold else None,grid_dir=args.grid_dir)
     path=PathSolver(s,SimpleNamespace(maxiter=650,stationarity=2e-5))
     x,r=path.solve(s.phase_seed(angle),angle,s.natural_C*fraction,True)
     if not r['stationary'] or r['negative_modes'] or r['registration_min_eigen_mm2']<=0:

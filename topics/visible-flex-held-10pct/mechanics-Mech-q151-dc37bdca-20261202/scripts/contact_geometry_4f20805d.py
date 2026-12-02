@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import numpy as np
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import phase_angles, sampler_audit
 from contact_waist_4f20805d import rotate_z,skin
 from koiter import forms,surface_fields
 from q151_ritz import L
@@ -306,7 +307,10 @@ def main():
     data=json.loads(args.cycle.read_text());c=data['parameters']
     family_step=float(c.get('family_step_deg',15.))
     sh=FreeShell(args.cache,c['nr'],c['nt'],c['K'],c['M'],c['h'],
-                 angles=np.arange(family_step,180.,family_step),grid_dir=args.grid_dir)
+                 angles=phase_angles(family_step),grid_dir=args.grid_dir)
+    phase_map=sampler_audit(sh)
+    if 'raw_angles_deg' in data and list(sh.angles)!=data['raw_angles_deg']:
+        raise ValueError('Saved family enrichment list differs')
     rows=data['states']
     if args.all_states:ids=range(len(rows))
     elif args.indices:ids=list(map(int,args.indices.split(',')))
@@ -321,6 +325,12 @@ def main():
     out=[]
     if args.sections:args.sections.mkdir(exist_ok=True,parents=True)
     with np.load(args.states,allow_pickle=False) as states:
+        if states['x'].shape!=(len(rows),sh.size):
+            raise ValueError('Saved coefficient count differs')
+        if 'metadata' in states:
+            meta=json.loads(states['metadata'].item())
+            if meta['parameters']!=data['parameters'] or meta['model_source_sha256']!=data['model_source_sha256']:
+                raise ValueError('Coefficient archive and JSON identity differ')
         for i in ids:
             row=rows[i]
             if not np.isclose(states['theta_deg'][i],row['theta_deg']):raise ValueError('coefficient and JSON phases differ')
@@ -334,7 +344,7 @@ def main():
     provenance={str(p):hashlib.sha256(p.read_bytes()).hexdigest() for p in (args.cycle,args.states)}
     provenance[str(Path(__file__))]=script_sha
     args.out.parent.mkdir(parents=True,exist_ok=True)
-    args.out.write_text(json.dumps(dict(parameters=c,input_and_script_sha256=provenance,
+    args.out.write_text(json.dumps(dict(parameters=c,independent_phase_basis=phase_map,raw_angles_deg=list(sh.angles),input_and_script_sha256=provenance,
                                        samples_per_axis=2*args.n+1,
                                        contact_readback='local exterior gap clipped on both natural-surface triangle diagonals; direct two-coordinate continuous peak refinement',
                                        states=out),indent=2,allow_nan=False)+'\n')

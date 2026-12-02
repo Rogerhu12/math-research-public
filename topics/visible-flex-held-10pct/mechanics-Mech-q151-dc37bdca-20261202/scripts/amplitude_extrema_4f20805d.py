@@ -9,6 +9,7 @@ import numpy as np
 from scipy.optimize import brentq
 from amplitude_paths_4f20805d import PathSolver, provenance
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import LEGACY_PATH_SHA, unchanged_legacy_solver
 
 
 def main():
@@ -28,13 +29,15 @@ def main():
     data=json.loads(args.amplitude.read_text())
     if data['kind']!='amplitude' or data.get('status')!='complete_solver_grid':
         raise ValueError('complete amplitude-path receipt required')
-    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py'))
+    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py','phase_enrichment_4f20805d.py'))
     if source['input_sha256']!=data['provenance']['input_sha256']:
         raise ValueError('physical inputs differ from the computed continuation')
     grid=[data[n] for n in ('nr','nt','K','M')]
     s=FreeShell(args.cache,*grid,data['h_mm'],scale=data['scale'],grid_dir=args.grid_dir,
                 angles=data['raw_angles_deg'])
     for name,old in data['provenance']['script_sha256'].items():
+        if name=='amplitude_paths_4f20805d.py' and old==LEGACY_PATH_SHA and unchanged_legacy_solver(PathSolver):
+            continue
         if source['script_sha256'].get(name)!=old:
             raise ValueError(f'original solver script changed: {name}')
     if abs(s.natural_C/data['C0_mm']-1)>1e-11:

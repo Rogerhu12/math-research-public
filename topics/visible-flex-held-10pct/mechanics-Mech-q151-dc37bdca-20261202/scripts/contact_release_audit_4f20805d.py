@@ -23,7 +23,9 @@ def main():
     args=p.parse_args()
     data=json.loads(args.cycle.read_text())
     a=SimpleNamespace(**data['parameters'])
-    sh=FreeShell(args.cache,a.nr,a.nt,a.K,a.M,a.h,grid_dir=args.grid_dir)
+    family_step=float(getattr(a,'family_step_deg',15.))
+    sh=FreeShell(args.cache,a.nr,a.nt,a.K,a.M,a.h,
+                 angles=np.arange(family_step,180.,family_step),grid_dir=args.grid_dir)
     cp=Contact(sh,a.contact_radial,a.contact_angular,a.radius)
     ex=Experiment(sh,cp,a)
     W=ex.Wrel

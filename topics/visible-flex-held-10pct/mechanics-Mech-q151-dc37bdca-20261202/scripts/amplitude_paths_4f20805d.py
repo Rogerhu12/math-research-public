@@ -9,6 +9,7 @@ import csv
 import json
 import hashlib
 import os
+import shutil
 import sys
 import subprocess
 import tempfile
@@ -21,6 +22,7 @@ from scipy.linalg import eigh, null_space
 from scipy.optimize import minimize
 
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import LEGACY_PATH_SHA, phase_angles, sampler_audit, unchanged_legacy_solver
 
 
 def provenance(cache, names):
@@ -193,6 +195,7 @@ def arguments():
     p.add_argument('--cache',required=True)
     p.add_argument('--checkpoint-dir',type=Path,help='persistent scratch directory for resumable equilibrium states')
     p.add_argument('--grid-dir')
+    p.add_argument('--family-step-deg',type=float,default=15.,help='spacing of exact geometry snapshots in the fixed trial space')
     p.add_argument('--out',type=Path,required=True)
     p.add_argument('--case',default='H150:.6')
     p.add_argument('--level',default='pilot',choices=('pilot','coarse','medium','fine'))
@@ -212,7 +215,7 @@ def main():
     args=arguments()
     params_path=Path(__file__).resolve().parents[1]/'parameters/amplitude_4f20805d.json'
     params=json.loads(params_path.read_text())
-    source=provenance(args.cache,(Path(__file__).name,))
+    source=provenance(args.cache,(Path(__file__).name,'phase_enrichment_4f20805d.py'))
     source['parameter_sha256']=hashlib.sha256(params_path.read_bytes()).hexdigest()
     nr,nt,K,M=(map(int,args.grid.split(',')) if args.grid else params['levels'][args.level])
     size,h=args.case.split(':')
@@ -220,7 +223,8 @@ def main():
         raise ValueError('invalid dimension, wall or continuation spacing')
     start=time.monotonic()
     scale=1. if size=='H150' else params['D150_over_H150']
-    shell=FreeShell(args.cache,nr,nt,K,M,float(h),scale=scale,grid_dir=args.grid_dir)
+    shell=FreeShell(args.cache,nr,nt,K,M,float(h),scale=scale,angles=phase_angles(args.family_step_deg),grid_dir=args.grid_dir)
+    shell.independent_phase_basis=sampler_audit(shell)
     solver=PathSolver(shell,args)
     cases=('amplitude','cycle') if args.kind=='all' else (args.kind,)
     for kind in cases:
@@ -238,15 +242,19 @@ def run_kind(args,kind,shell,solver,source,start):
         tag+='-a'+'_'.join(f'{a:g}' for a in angles)+f'-n{args.intervals}'
     else:
         tag+=f'-step{args.step_deg:g}'
+    if args.family_step_deg!=15.:
+        tag+=f'-family{args.family_step_deg:g}'
     dest=args.out/(tag+'.json')
     summary=dict(schema='q151-free-path-4f20805d-v1',size=size,h_mm=float(h),scale=scale,
                  nr=nr,nt=nt,K=K,M=M,n_coeff=shell.size,frame_rank=6,
                  C0_mm=shell.natural_C,kind=kind,stationarity_gate=args.stationarity,
                  intervals=args.intervals,step_deg=args.step_deg,raw_angles_deg=list(shell.angles),
+                 family_step_deg=args.family_step_deg,independent_phase_basis=shell.independent_phase_basis,
                  family_frame_residuals={f'{a:g}':float(np.max(abs(shell.gauge@shell.phase_seed(a)))) for a in shell.angles},
                  exact_natural_zero_J=0.,reference='natural q151 A',states=[])
     settings={k:v for k,v in vars(args).items() if k not in ('out','cache','grid_dir','checkpoint_dir')}
     settings['kind']=kind
+    settings['phase_snapshot_angles_deg']=list(shell.angles)
     summary['provenance']=dict(**source,python=sys.version.split()[0],numpy=np.__version__,settings=settings)
     identity=json.dumps([source['input_sha256'],source['script_sha256'],source['parameter_sha256'],
                          settings,np.__version__],sort_keys=True)
@@ -254,6 +262,18 @@ def run_kind(args,kind,shell,solver,source,start):
     summary['checkpoint_signature']=signature
     cp=(args.checkpoint_dir or args.out)/(tag+'-checkpoints')/signature[:16]
     cp.mkdir(parents=True,exist_ok=True)
+    legacy_cp=None
+    if args.family_step_deg==15. and unchanged_legacy_solver(PathSolver):
+        oldsettings={k:v for k,v in settings.items() if k not in ('family_step_deg','phase_snapshot_angles_deg')}
+        oldscripts={k:v for k,v in source['script_sha256'].items() if k!='phase_enrichment_4f20805d.py'}
+        oldscripts['amplitude_paths_4f20805d.py']=LEGACY_PATH_SHA
+        oldidentity=json.dumps([source['input_sha256'],oldscripts,source['parameter_sha256'],oldsettings,np.__version__],sort_keys=True)
+        oldsign=hashlib.sha256(oldidentity.encode()).hexdigest()
+        candidate=cp.parent/oldsign[:16]
+        if candidate.is_dir():
+            legacy_cp=candidate
+            summary['legacy_checkpoint_source']=dict(signature=oldsign,script_sha256=oldscripts)
+    summary['legacy_restored_states']=0
     if dest.exists():
         old=json.loads(dest.read_text())
         if old.get('checkpoint_signature')!=signature:
@@ -268,9 +288,12 @@ def run_kind(args,kind,shell,solver,source,start):
     def point(seed,a,target,test,branch,index,parent,prior_C=None):
         statefile=cp/f'{branch}-{a:g}-{index}.npz'
         cached=False
-        if statefile.exists():
+        readfile=statefile
+        if not readfile.exists() and legacy_cp is not None:
+            readfile=legacy_cp/statefile.name
+        if readfile.exists():
             try:
-                with np.load(statefile,allow_pickle=False) as z:
+                with np.load(readfile,allow_pickle=False) as z:
                     obs=json.loads(str(z['record']))
                     x=z['x']
                     cached=(str(z['parent'])==parent and x.shape==(shell.size,) and
@@ -278,6 +301,13 @@ def run_kind(args,kind,shell,solver,source,start):
             except (OSError,ValueError,EOFError,KeyError,zipfile.BadZipFile):
                 cached=False
         if cached:
+            if readfile!=statefile:
+                with tempfile.NamedTemporaryFile(dir=cp,suffix='.tmp',delete=False) as f:
+                    tmp=f.name
+                    with readfile.open('rb') as old:
+                        shutil.copyfileobj(old,f)
+                os.replace(tmp,statefile)
+                summary['legacy_restored_states']+=1
             summary['restored_states']+=1
         else:
             x,obs=solver.solve(seed,a,target,test)

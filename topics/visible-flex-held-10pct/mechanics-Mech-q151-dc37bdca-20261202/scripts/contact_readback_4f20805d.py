@@ -13,6 +13,7 @@ from pathlib import Path
 
 import numpy as np
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import phase_angles, sampler_audit
 from q151_ritz import NU, L, R, forms
 
 
@@ -266,7 +267,12 @@ def main():
         original = cycle.get('model_source_sha256',{}).get(name)
         if original is not None and original!=sources[name]:
             raise ValueError('Native coefficient basis source mismatch: '+name)
-    shell = FreeShell(args.cache,par['nr'],par['nt'],par['K'],par['M'],par['h'],grid_dir=args.grid_dir)
+    family_step=float(par.get('family_step_deg',15.))
+    shell = FreeShell(args.cache,par['nr'],par['nt'],par['K'],par['M'],par['h'],
+                      angles=phase_angles(family_step),grid_dir=args.grid_dir)
+    phase_map=sampler_audit(shell)
+    if 'raw_angles_deg' in cycle and list(shell.angles)!=cycle['raw_angles_deg']:
+        raise ValueError('Saved family enrichment list differs')
     # Initialize the exact source geometry once; no equilibrium solver is called.
     shell.sample('shoulder',np.array([0.]),np.array([0.]),1)
     if shell.size!=cycle['n_shell_dofs']:
@@ -286,7 +292,7 @@ def main():
               passes_global_discrete_2pct=all(t['passes'] for t in metrics.values()),
               passes_discrete_2pct=all(t['passes'] for t in metrics.values()) and
                    all(t['passes'] for block in regional.values() for t in block.values())))
-    payload = dict(cycle_sha256=sha(cycle_path),state_archive_sha256=sha(archive),scripts_sha256=sources,
+    payload = dict(independent_phase_basis=phase_map,raw_angles_deg=list(shell.angles),cycle_sha256=sha(cycle_path),state_archive_sha256=sha(archive),scripts_sha256=sources,
         geometry_inputs_sha256={key:sha(args.cache/key) for key in
             ('15391484434/tensor.npz','15391678210/cap-field.npz','joined/cartesian-cap-basis.npz')},
         native_grid={k:par[k] for k in ('nr','nt','K','M','h')},source_knots=args.source_knots,

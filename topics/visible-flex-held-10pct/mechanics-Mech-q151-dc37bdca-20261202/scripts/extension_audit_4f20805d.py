@@ -16,6 +16,8 @@ SOURCES = {
                        '70348308a9b5c5d74a4d16bb073f3ae476a55475383fb7ad1c674cdda885b625'),
     'geometry-compliant': ('46921753317', 'contact-h060-compliant-free-L1', 15629495708,
                            '16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a'),
+    'stagger-compliant': ('46921753317', 'contact-h060-compliant-free-L1', 15629495708,
+                           '16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a'),
 }
 INDICES = (0, 1, 3, 8, 9, 17, 36, 72)
 
@@ -139,6 +141,18 @@ def readers(args, source, run):
                                  for r in intervals], phase_reference_sha256=digest(reference))
 
 
+def stagger(args, source, run):
+    result = args.out/'release-stagger-Q2.json'
+    run('contact_stagger', '--cycle', source/'cycle.json', '--states', source/'states.npz',
+        '--angles', '90', '--contact-radial', '48', '--contact-angular', '1536',
+        '--cache', args.cache, '--grid-dir', args.grid_dir, '--out', result)
+    data=doc(result)
+    require(len(data['cases'])==2 and len(data['paired'])==1, 'Incomplete shifted release pair')
+    return dict(scope='same saved loaded state, doubled contact quadrature with two grid phases',
+                numerical_pair=data['paired'], source_states_sha256=digest(source/'states.npz'),
+                outcome_acceptance='Inspect stationary endpoints and separate adjacent shell-space checks.')
+
+
 def geometry(args, source, run):
     docs = []
     for n in (24,48,96):
@@ -223,7 +237,8 @@ def main():
         else:
             with tempfile.TemporaryDirectory(prefix='q151-audit-') as d:
                 source = recover(args,Path(d),audit)
-                audit['checks'] = (readers if args.mode=='readers' else geometry)(args,source,run)
+                operation = readers if args.mode=='readers' else stagger if args.mode=='stagger-compliant' else geometry
+                audit['checks'] = operation(args,source,run)
         audit['status'] = 'completed'
     except Exception as error:
         audit.update(status='incomplete',diagnostic=str(error))

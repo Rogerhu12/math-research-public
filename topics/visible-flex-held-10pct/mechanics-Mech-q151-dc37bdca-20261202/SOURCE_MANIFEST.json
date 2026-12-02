@@ -624,6 +624,14 @@
       "figures/free_fold_resolution_4f20805d.png"
     ],
     "accepted_new_physical_results": [],
-    "source_definition": "Each producing run carries full source SHA, argv, field SHA256 and output SHA256. Software-only tests are kept separate from engineering refinement."
+    "source_definition": "Each producing run carries full source SHA, argv, field SHA256 and output SHA256. Software-only tests are kept separate from engineering refinement.",
+    "first_results_push": "7c3416080507698bcfba1c126c77f612fb03b3f6",
+    "phase_trial_space_audit": "results/phase_basis_sampler_4f20805d.json",
+    "phase_window_audit": "results/phase_window_h020_4f20805d.json",
+    "rejected_raw_snapshot_spacing_deg": 2.5,
+    "independent_extra_transfer_relative_gate": 1e-07,
+    "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
+    "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
+    "next_request": "parameters/extension_jobs_4f20805d_fifth.json"
   }
 }

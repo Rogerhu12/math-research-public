@@ -18,12 +18,14 @@ from scipy.optimize import brentq, least_squares, minimize_scalar
 
 from amplitude_paths_4f20805d import PathSolver, provenance
 from free_shell_4f20805d import E, NU, FreeShell
+from phase_enrichment_4f20805d import LEGACY_PATH_SHA, phase_angles, sampler_audit, unchanged_legacy_solver
 
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',type=Path,required=True)
     p.add_argument('--grid-dir')
+    p.add_argument('--family-step-deg',type=float,default=15.)
     p.add_argument('--grid',default='8,48,5,5')
     p.add_argument('--angle',type=float,default=90)
     p.add_argument('--seed-h',type=float,default=.2)
@@ -38,13 +40,17 @@ def main():
     args=p.parse_args()
     if args.angle%180==0:
         raise ValueError('natural A is a zero-energy global minimum for all h>0 at this angle')
-    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py'))
+    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py','phase_enrichment_4f20805d.py'))
     grid=tuple(map(int,args.grid.split(',')))
     lower_c,upper_c=map(float,args.c_bounds.split(','))
     lower_h,upper_h=map(float,args.h_bounds.split(','))
-    s=FreeShell(args.cache,*grid,args.seed_h,grid_dir=args.grid_dir)
+    s=FreeShell(args.cache,*grid,args.seed_h,angles=phase_angles(args.family_step_deg),grid_dir=args.grid_dir)
+    source['family_step_deg']=args.family_step_deg
+    source['raw_angles_deg']=list(s.angles)
+    source['independent_phase_basis']=sampler_audit(s)
     path=PathSolver(s,SimpleNamespace(maxiter=args.maxiter,stationarity=2e-5))
     settings={k:v for k,v in vars(args).items() if k not in ('cache','grid_dir','out','checkpoint_dir')}
+    settings['phase_snapshot_angles_deg']=list(s.angles)
     history={}
     store=None
     if args.checkpoint_dir:
@@ -52,7 +58,19 @@ def main():
         store=args.checkpoint_dir/hashlib.sha256(identity.encode()).hexdigest()[:20]
         store.mkdir(parents=True,exist_ok=True)
         saved_states=[]
-        for file in sorted(store.glob('*.npz')):
+        stored={f.name:f for f in store.glob('*.npz')}
+        if args.family_step_deg==15. and unchanged_legacy_solver(PathSolver):
+            legacy_settings={k:v for k,v in settings.items() if k not in ('family_step_deg','phase_snapshot_angles_deg')}
+            oldscripts={k:v for k,v in source['script_sha256'].items() if k!='phase_enrichment_4f20805d.py'}
+            oldscripts['amplitude_paths_4f20805d.py']=LEGACY_PATH_SHA
+            oldscripts[Path(__file__).name]='1f6af1f39673f49261adcd54fc67363782c1263adecea8f964bae42993fe30a2'
+            legacy_id=json.dumps([legacy_settings,oldscripts,source['input_sha256']],sort_keys=True)
+            legacy_dir=args.checkpoint_dir/hashlib.sha256(legacy_id.encode()).hexdigest()[:20]
+            if legacy_dir.is_dir():
+                source['legacy_checkpoint_source']=dict(signature=legacy_dir.name,script_sha256=oldscripts)
+                for f in legacy_dir.glob('*.npz'):
+                    stored.setdefault(f.name,f)
+        for file in sorted(stored.values()):
             try:
                 with np.load(file,allow_pickle=False) as z:
                     key=tuple(json.loads(str(z['key'])))

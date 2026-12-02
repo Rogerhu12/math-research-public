@@ -8,6 +8,7 @@ from types import SimpleNamespace
 import numpy as np
 from amplitude_paths_4f20805d import PathSolver, provenance
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import LEGACY_PATH_SHA, unchanged_legacy_solver
 
 
 def main():
@@ -28,10 +29,12 @@ def main():
     divisions=sorted(set(map(int,args.subdivisions.split(','))))
     if not divisions or min(divisions)<2 or args.threshold<=0:
         raise ValueError('invalid substep or interval settings')
-    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py'))
+    source=provenance(args.cache,(Path(__file__).name,'amplitude_paths_4f20805d.py','phase_enrichment_4f20805d.py'))
     if source['input_sha256']!=data['provenance']['input_sha256']:
         raise ValueError('physical inputs differ from original path')
     for name,old in data['provenance']['script_sha256'].items():
+        if name=='amplitude_paths_4f20805d.py' and old==LEGACY_PATH_SHA and unchanged_legacy_solver(PathSolver):
+            continue
         if source['script_sha256'].get(name)!=old:
             raise ValueError(f'original solver script changed: {name}')
     grid=[data[n] for n in ('nr','nt','K','M')]

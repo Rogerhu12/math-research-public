@@ -221,6 +221,9 @@ def main():
     for n in ('free_shell_4f20805d.py','q151_ritz.py','q151_geometry.py','ritz_tangent.py'):
         if n in original.get('script_sha256',{}) and srcs[n]!=original['script_sha256'][n]:
             raise ValueError('Use the actual source version that defines the stored basis: '+n)
+    claimed_angles=original.get('settings',{}).get('phase_snapshot_angles_deg')
+    if claimed_angles is not None and claimed_angles!=doc['raw_angles_deg']:
+        raise ValueError('Signed phase snapshot map differs from the coefficient receipt')
     signature = doc.get('checkpoint_signature')
     if signature:
         contract = [original['input_sha256'],original['script_sha256'],original['parameter_sha256'],

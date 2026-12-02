@@ -14,6 +14,7 @@ from scipy.optimize import minimize, minimize_scalar
 from scipy.spatial.transform import Rotation
 
 from free_shell_4f20805d import FreeShell
+from phase_enrichment_4f20805d import phase_angles, sampler_audit
 from contact_waist_4f20805d import Contact, skin
 from q151_ritz import D, components
 
@@ -347,6 +348,8 @@ def main():
     p.add_argument('--nt',type=int,default=48)
     p.add_argument('--K',type=int,default=4)
     p.add_argument('--M',type=int,default=3)
+    p.add_argument('--family-step-deg',type=float,choices=[5.,15.],default=15.,
+                   help='Spacing of exact family trial-space enrichments; independent of loading step')
     p.add_argument('--contact-radial',type=int,default=4)
     p.add_argument('--contact-angular',type=int,default=96)
     p.add_argument('--step',type=float,default=15.)
@@ -373,18 +376,21 @@ def main():
     directory_fd = os.open(args.out, os.O_RDONLY)
     atexit.register(os.close, directory_fd)
     fcntl.flock(directory_fd, fcntl.LOCK_EX | fcntl.LOCK_NB)
-    sh = FreeShell(args.cache,args.nr,args.nt,args.K,args.M,args.h,grid_dir=args.grid_dir)
+    sh = FreeShell(args.cache,args.nr,args.nt,args.K,args.M,args.h,
+                   angles=phase_angles(args.family_step_deg),grid_dir=args.grid_dir)
+    phase_map = sampler_audit(sh)
     contact = Contact(sh,args.contact_radial,args.contact_angular,args.radius)
     ex = Experiment(sh,contact,args)
     x,d = np.zeros(sh.size),np.zeros(2)
     params = {k:(str(v) if isinstance(v,Path) else v) for k,v in vars(args).items()}
     data = dict(parameters=params,short_axis_skin_width_mm=contact.short_axis_skin_width_mm,
                 rest_centers_mm=contact.rest_centers.tolist(),n_shell_dofs=sh.size,
-                natural_projected_C_mm=sh.natural_C,states=[],releases=[])
+                natural_projected_C_mm=sh.natural_C,states=[],releases=[],
+                raw_angles_deg=list(sh.angles),independent_phase_basis=phase_map)
     scripts = Path(__file__).resolve().parent
     data['model_source_sha256'] = {name: hashlib.sha256((scripts/name).read_bytes()).hexdigest() for name in
         ('contact_cycle_4f20805d.py','contact_waist_4f20805d.py','free_shell_4f20805d.py',
-         'q151_ritz.py','q151_geometry.py','ritz_tangent.py')}
+         'q151_ritz.py','q151_geometry.py','ritz_tangent.py','phase_enrichment_4f20805d.py')}
     data, history, released = resume_cycle(args.out, data, angles)
     if history:
         x,d = history[-1]

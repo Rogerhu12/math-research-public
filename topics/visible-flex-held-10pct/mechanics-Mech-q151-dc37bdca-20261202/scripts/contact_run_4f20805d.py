@@ -150,7 +150,9 @@ def release_worker(a):
         expected = doc.get('model_source_sha256',{}).get(name)
         if expected is not None and expected!=sha(HERE/name):
             raise ValueError('Source field basis differs: '+name)
-    shell = FreeShell(a.cache,par.nr,par.nt,par.K,par.M,par.h,grid_dir=a.grid_dir)
+    family_step=float(getattr(par,'family_step_deg',15.))
+    shell = FreeShell(a.cache,par.nr,par.nt,par.K,par.M,par.h,
+                      angles=np.arange(family_step,180.,family_step),grid_dir=a.grid_dir)
     contact = Contact(shell,par.contact_radial,par.contact_angular,par.radius)
     exp = Experiment(shell,contact,par)
     replay = dict(doc)
