@@ -57,3 +57,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 共同g进一步释放为[完整时间联络消元和正定度量恢复](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)：先解两Codazzi的全时间共列条件，再检查平滑Γ及Q=hg⁻¹。无除曲率判据在正则零/实解析两类充分；它没有替代actual residual、全时嵌入和新初态量纲。后续实际连接投影要区别时间不相容、非可度量与真正可重建三种情况。
 
 上述共同Γ稿现含任意平滑退化零的全局coercive椭圆恢复，唯一最小能量解为G。精确零能且一点正定才给共同度量；有限Galerkin残差仅作上界，不能把小数直接冒充存在证书。此步骤仍以全时间Codazzi和光滑Γ为前提。
+
+真实nativecut过门后接c423504的全环带Dirichlet密度形变。[完整导数和ambient厚度界](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)已证明；它以新真实参考reach为前提，polygon chart不能承接旧finite有理reach。真core与近似cut rim分别保护，真实全C²领、λ恒叶及同g仍待达到。

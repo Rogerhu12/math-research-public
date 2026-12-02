@@ -54,3 +54,5 @@ cap_metric_completion接真实双帽/逆函数回报及锥口代数方向；exac
 2026-12-02 17:44:30 UTC：[完整共同联络及度量恢复](results/R935-all-time-elimination-of-the-common-torsion-free-connection-and-recovery-of-its-positive-metric.md)已证明/root独立核对。所有时间Codazzi先消为两行共同Γ投影，rank变处须光滑；Gauss迫Q=hg⁻¹。Q对称、h∇ΓQ−dh⊗Q=0及一点正定，在h正则零或实解析非恒零两类可严格跨抛物线恢复全域正g；一般光滑退化零保holonomy检验。S²平坦ambient重建全局浸入，但嵌入/宏幅/厚度均另证。
  
 2026-12-02 17:52:11 UTC：同一共同Γ证明现补全任意平滑曲率零集的正向恢复：(DΓ*DΓ+h²)G=h symQ强椭圆/coercive/唯一；最小能量0且一点正定等价真全域正g。9386710纯接口新增全格无除h/真R/抛物线诊断，已root核对，仍等首次官档。
+
+2026-12-02 17:52:42 UTC：[调和标量形导数/厚度守卫](results/shape-derivative-and-thick-ambient-guard-for-the-pinned-harmonic-cylinder.md)已root核对。全Dirichlet形导数主符号2II(Jξ,Jξ)/|ξ|²，正负K不假装全局椭圆；ambient步reach≥(1−a)²/((1+a)/R+b)，内凸包支持保旧finite D。c423504纯后继源保护实际polygon rim全段及其.005邻域，真实core另报；只在nativecut完整过门后接，不把PL或浮R0当严格C²厚载体。
