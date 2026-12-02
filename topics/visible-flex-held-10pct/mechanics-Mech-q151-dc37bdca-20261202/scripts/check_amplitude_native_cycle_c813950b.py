@@ -128,7 +128,20 @@ def main():
                  RESUME_ID="",SOURCE_REF="",GITHUB_SHA="1"*40,GITHUB_RUN_ID="901",GITHUB_ENV="")
         with patch.dict(os.environ,env):
             segment.prepare(bundle)
-            entry=c.save_state(bundle/"states","w",np.zeros(9));r=dict(state=entry,solver_state_before_native_polish=entry)
+            from amplitude_exact_axes_bridge_c813950b import prepare_witness
+            import amplitude_restore_cap_axes_c813950b as cap_restore
+            from amplitude_native_quadrature import NativeQuadrature
+            from q151_ritz import L,R
+            geo=SimpleNamespace(R=R,data=dict(knots=np.linspace(0.,L,7),lift_width=.018))
+            rule=dict(angular_rule="cell_gauss",angular_cells=64,angular_order=4,radial_common_n=48,peak_n_angle=512)
+            grid=NativeQuadrature(geo,4,256,rule)
+            meta=grid.metadata()
+            prepare_witness(grid,meta,bundle/"quadrature",cap_restore)
+            entry=c.save_state(bundle/"states","w",np.zeros(9))
+            r=dict(state=entry,solver_state_before_native_polish=entry,accepted_step=True,
+                   native_readback=dict(state_sha256=entry["sha256"],native_quadrature=meta,
+                                        native_quadrature_identity=meta["integration_sha256"]),
+                   native_polish=dict(state_sha256=entry["sha256"],hessian_quadrature_identity=meta["integration_sha256"]))
             val=dict(fingerprint="verified-toy",status="paused_at_complete_native_step_count",steps=[c.stamp_step("forward",r,None)])
             (bundle/"out"/"test_checkpoint.json").write_text(json.dumps(val));segment.finish(bundle)
             os.environ.update(RESUME_ID="901",GITHUB_RUN_ID="902",GITHUB_SHA="2"*40);segment.prepare(bundle)
