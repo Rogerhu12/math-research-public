@@ -70,7 +70,7 @@ class Matched(bvp.Problem):
         return z
 
 
-def main():
+def main(problem_class=Matched):
     c=argparse.ArgumentParser(description=__doc__)
     c.add_argument("reference",type=Path);c.add_argument("rim",type=Path);c.add_argument("out",type=Path)
     c.add_argument("--target",choices=march.REFERENCES,required=True)
@@ -80,6 +80,7 @@ def main():
     c.add_argument("--hol",type=int,default=96);c.add_argument("--radial",type=int,default=192)
     c.add_argument("--angular",type=int,default=576);c.add_argument("--held",type=int,default=823)
     c.add_argument("--offset",type=float,default=.3617);c.add_argument("--tol",type=float,default=2e-5)
+    c.add_argument("--floor",type=float,default=.00012);c.add_argument("--center-order",type=int,choices=(2,4),default=2)
     c.add_argument("--A",type=float,nargs="+",default=[.02]);c.add_argument("--mu",type=float,nargs="+",default=[0,.001,.005,.025,.1,.25,.5,.75,1.])
     a=c.parse_args();a.rms=False;a.out.mkdir(parents=True,exist_ok=True)
     family=importlib.import_module("3f95_short_waist_complete_metric_jets").Waist(reference=a.reference)
@@ -87,7 +88,7 @@ def main():
     if family.metric_id!=metric or march.sha(a.reference)!=archive:raise ValueError("foreign reference")
     rim_receipt=json.loads((a.rim/"receipt.json").read_text())
     if rim_receipt["metric"]!=metric:raise ValueError("other metric shoulder")
-    prob=Matched(family,a);x=np.linspace(0,a.extent,a.nodes)
+    prob=problem_class(family,a);x=np.linspace(0,a.extent,a.nodes)
     info=dict(metric=metric,archive=archive,source=march.sha(Path(__file__)),positions=[],trials=[],seams=[])
     def save():
         q=a.out/"receipt.tmp";q.write_text(json.dumps(info,allow_nan=False)+"\n");q.replace(a.out/"receipt.json")
@@ -98,12 +99,13 @@ def main():
             try:
                 with np.errstate(over="raise",invalid="raise",divide="raise"):
                     sol=solve_bvp(prob.rhs,prob.bc,x,y,fun_jac=prob.jac,tol=a.tol,max_nodes=a.maxnodes,bc_tol=2e-9)
-                row=dict(A=A,mu=mu,status=int(sol.status),nodes=len(sol.x),
+                threshold=prob.inside(sol) if sol.success and hasattr(prob,"inside") else None
+                row=dict(A=A,mu=mu,status=int(sol.status),positive_chart_floor=threshold,nodes=len(sol.x),
                          boundary=float(np.max(abs(prob.bc(sol.y[:,0],sol.y[:,-1])))))
             except (ArithmeticError,ValueError) as ex:
                 row=dict(A=A,mu=mu,status="failed",reason=str(ex));info["trials"].append(row);print(json.dumps(row),flush=True);save();continue
             info["trials"].append(row);print(json.dumps(row),flush=True);save()
-            if not sol.success:continue
+            if not sol.success or (threshold is not None and threshold<=a.floor):continue
             last=sol
             i=k*len(a.mu)+j
             prob.positions(sol,A,i,info)
