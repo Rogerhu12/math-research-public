@@ -257,15 +257,18 @@ class FreeShell:
         self.length = scale
         b = _basis(d['t'], d['tq'], d['tqq'], d['u'], n_meridian, n_angular)
         mats = _design(b, jets, enrich, scale)
+        del b, enrich
         self.x0 = jets[:, :, 0].reshape(-1, 3)
         self.natural = jets[:, :, 1:].reshape(-1, 5, 3)
         self.n_points = len(self.x0)
         self.labels = {k: np.repeat(d[k], len(d['u'])) for k in ('q', 'cap', 'side')}
         self.labels['u'] = np.tile(d['u'], len(d['q']))
         perm = np.arange(15*self.n_points).reshape(5, self.n_points, 3).transpose(1, 0, 2).ravel()
-        self.J = sparse.vstack(mats[1:], format='csr')[perm]
+        stacked = sparse.vstack(mats[1:], format='csr')
+        del mats[1:]
+        self.J = stacked[perm]
+        del stacked, perm
         self.n = self.J.shape[1]
-        del b, enrich
         p, u, r, s, t = self.natural.transpose(1, 0, 2)
         cr = np.cross(p, u)
         jac = np.sqrt(_dot(cr, cr))
