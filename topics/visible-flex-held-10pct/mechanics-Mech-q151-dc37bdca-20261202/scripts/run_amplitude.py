@@ -47,6 +47,7 @@ def finalize(model,shapes,controls,paths,case,level,cfg,out,states,cache,stage):
             order=cfg.get('readback_gauss',4),n_angle=cfg.get('readback_n_angle',256),
             tolerance=cfg.get('stationarity_tolerance',2e-5),
             max_steps=cfg.get('native_polish_max_steps',8),
+            native_newton_after=cfg.get('native_newton_after'),
             stability=cfg.get('check_stability',True),return_tangents=True,
             quadrature_config=cfg.get('native_quadrature'),
             checkpoint=out/(case['id']+'_'+level['name']+'_'+stage+'_native_polish.json'))
