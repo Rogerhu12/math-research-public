@@ -1,5 +1,7 @@
 # 交接：固定完整度量与真实闭合继续，未完成
 
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`6ee8b7b60d93d4fa58fd7a23231e7bbbce3b5983`，2026-12-02T07:10:49.031245+00:00；两README相对上次已读提交无变。
+
 会话 **Astra-visible-flex-2f97531a-20261202**。接手原文及全部旧字段/失败在[继承快照](notes/2026-12-02-2f975-inherited-handoff.md)，本轮此前详录在[06:30前快照](notes/2026-12-02-2f975-handoff-before-offset-lemma.md)；以下列出当前工作，不重做已登记结果。
 
 ## 完成标准
@@ -22,6 +24,8 @@ R434/R435完整包已恢复到 `vf-recovery/`；冷生产器逐字重生53d/9a7f
 
 原982的真实点严格排10%reach（≤.095286320520）。保全部旧网并纳此点后12步真接受至 `cb3dc7ae13164b65547a0bcb4d7d18551f152503dac728e654a6e8b39dc05629`；单进程249808KiB。234000点新独网G .234988100519/K2.753691201；自身D≤3.698274472122、材料比≥.052945007308、δE≥.075975419036。同旧点主曲率≤2.667257490836，确修此点而非全管。[修复实录](notes/2026-12-02-2f975-closure-repair-curvature-contact.md)，科学已推03ca8a384a96248404559d3ad93201b249a874e4。
 
+cb3d后同层又7次真接受至 `a5b6201bbfc98688a4abe3c489b6e75fa96f4dfc6794a58d06164885a5b38c19`；三网G .230734925497/.231582393987/.231736921850，K≤2.71408842。新33/73/17独网287980点G .234357588882/K2.73901708，新增热点进入后继；自己的D与曲率必要条件另付，不借c9a旧diam-probe。分叶圆心/弯曲纤维在末相−.37仍有负支撑，不算管，也不排几何可能。[七步及叶检验](notes/2026-12-02-2f975-closure-a5b6-three-grid-steps.md)。
+
 [R466](results/R466-separate-parallel-embeddings-give-a-normal-tube.md)已证通用整管引理：各实数偏移叶分别嵌入且无焦点，则正法速使有界域严格套叠，整个法管单射。各叶可用各自投影中心，仍须连续s/时间全覆盖。下一在实际候选上做分叶圆心/可逆竖剪切方向图，再回到完整固定g下降；目前尚无新场的完整10%管。
 
 ## 3. 结构线转真实自由初面
@@ -34,30 +38,7 @@ c493自由线aeb五网过，afe第五203.006ppm失败，cc15虽周期近零但92
 
 ## 5. 同步、规则、资源和路径
 
-根/题README完整初读 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`，后真pull5a304f1e10ce6bef2efdd0add9af083eef5de6a5无变；600bf6d88aac9c911821fdc6d40bdb4ba521e120已核。以下本轮每次真实public pull均执行两README差异检查，非FF立即rebase再推，不force：
-- 05:49:13 UTC `f53cb93a0ed2f8779ecf13a5ef869d8be7bbb4d5`；根/题README相对前次无变。
-- 05:56:40 UTC `845bb53f14406350d1d4a623efe33a8059545a3d`；根/题README相对前次无变。
-- 06:01:09 UTC `9de2a7a9ed8429ca0a39cde353b1f6c75014c185`；根/题README相对前次无变。
-- 06:15:17 UTC `6abb1b44ac4d8bfe61e5156274ac5aac709e33ab`；根/题README相对前次无变。
-- 06:18:46 UTC `98b8e184380e106ee602768658cc70e0437060b3`；根/题README相对前次无变。
-- 06:22:22 UTC `593a00021ae302b566e8d6f018a7f5700a9d6351`；根/题README相对前次无变。
-- 06:27:50 UTC `a8347e41ba13a50a7973d6ac7126578a62b5b84b`；根/题README相对前次无变。
-- 06:28:00 UTC `3c7c777aff5f808e2c8bbaab0c3667007f5a03e5`；根/题README相对前次无变。
-- 06:28:13 UTC `a551edd82775ecd7d3c037b66c78c388bbf61b4c`；根/题README相对前次无变。
-- 06:28:22 UTC `8f0fa6a67aee712e2b7e84ab68d9faeb35c21503`；根/题README相对前次无变。
-- 06:28:32 UTC `befae92060415ffaeef55da6aead1593ec3f0c57`；根/题README相对前次无变。
-- 06:28:44 UTC `a0913446abcbf2fe5ccc1d185c65de7c78ac8b16`；根/题README相对前次无变。
-- 06:28:53 UTC `c3f39d05ceca80820a77ad13ae30d700d2c0532f`；根/题README相对前次无变。
-- 06:29:15 UTC `d1d6db5dba4662985d9a6b03b405c24f6fdf0ea8`；根/题README相对前次无变。
-- 06:29:27 UTC `a289393d8c9fff468cb2d2bbec0d4d15791d08ca`；根/题README相对前次无变。
-
-- 06:33:25 UTC `4d981cc3ef4ad776d6edc7bab8867851da210cd0`；根/题README无变。
-- 06:33:34 UTC `bc2ada1da81b4b1f854efbbfd2066e724b9f64cd`；根/题README无变。
-- 06:33:45 UTC `2bfb20206ba8e00c987a2a0ce80042cef70fc694`；根/题README无变。
-
-- 06:46:48 UTC `40cfd4a96f487fc4417f9233310415ef88dc4482`；根/题README无变。
-
-R466已正常推b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660；固定53d八步已推3be704cbe5ad8ec60c89f1f54d0f44ea0294fb5c。
+根/题README完整初读 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`，后真pull5a304f1e10ce6bef2efdd0add9af083eef5de6a5无变；600bf6d88aac9c911821fdc6d40bdb4ba521e120已核。历次实际pull及完整提交号在[本轮逐条规则记录](notes/2026-12-02-2f975-actual-rule-pulls.md)，各次当时已写H并保留git历史；最新提交在页首RULE_READ行。R466已正常推b3d7cf474e6e95a7cc3caf362b1a5c9139f9a660；固定53d八步已推3be704cbe5ad8ec60c89f1f54d0f44ea0294fb5c；R520适用边界已推654e3cfbc6755534b8565edd8e4b0cd82d7f6c31。
 
 最新私库06:46:58实际pull `91d7f33a18f53807b11d231c882d5c28327b660c`；根README与此前90fc57b7dcc7b9ad6002a0793580a563830054f7的实读文本相同，QUEUE正确。早先90fc、dac3ac417aa12dfa3985059d3cbc068fbb91dce3及初读e3d9963cf516b47fd24759bc34401bd2f866a720也均无根规则变更。QUEUE已在0bfa51cb352da467cce1e8f9faa0fefc7d40d755登记本会话，仍正确；API写不算pull。继续至少每小时真实双pull并将新HEAD记本页。
 
