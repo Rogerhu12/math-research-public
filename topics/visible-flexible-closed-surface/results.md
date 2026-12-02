@@ -59,3 +59,5 @@
 - [R9018：五带实际修复场自己的完整全相位法管](results/R9018-five-band-field-own-complete-normal-tube.md)（已证明）：从零生产复得faf0，8192×768完整有向法管两端截面0未决；标记reach>.12592746、D<1.256518、材料>.05499D及δE>0。稠密Gram约3696ppm，仍未完成固定度量方程。
 
 - [R9020：真实赤道位置迹核与38f全圈全时Gauss界](results/R9020-equatorial-trace-kernel-and-uniform-gauss-bound.md)（已证明）：锁二jet类有固定Gauss缺口；精确核(2,-1,2)/(1,0,-1)打开真实C²横迹。37→73真角扩展38f的整圈全t Gauss差<.00183558469，并有自身闭嵌入/材料>5%/δE>0；全域度量和自身管未付。
+
+- [R9021：d990整赤道精确Gauss闭族及一ppm长度障碍](results/R9021-exact-equatorial-gauss-and-one-ppm-length-obstruction.md)（已证明）：显式w=1/512法向二jet使全角全时K=Kg并有自身嵌入/5%/δE；同一曲线L/Lg<.999997145810，严格排除任何绕度±1重标及保其曲线像的后继满足1ppm。新曲线更新继续，未宣称一般无解。
