@@ -1,0 +1,32 @@
+{
+  "run": 46838663806,
+  "source": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+  "job": 143313343595,
+  "artifactId": 15586819133,
+  "archiveBytes": 153311,
+  "githubArtifactDigest": "sha256:bae9a876a96cf09e0218421f412086ea5f05e53e81ce16c3c3cb6eaf3a0da9e9",
+  "independentlyHashedDownloadedZip": "bae9a876a96cf09e0218421f412086ea5f05e53e81ce16c3c3cb6eaf3a0da9e9",
+  "actualUncompressedMemberSHA256": {
+    "C1-E192-peak.json": "acc8d0baaff0570be27df4dabec5e98c05decbee743cbffa8e4230a9fb9d304d",
+    "C1-E192.npz": "117f1f07d81f7ac4b8f5dbdf9509169e2246e73614348818c4016673d12218c2",
+    "C1-controlled-comparison.json": "56cc97ad1e40e88be505eef9647dd5e866fdd73cf492b18c5004478ab7fdc4e3",
+    "extension-E192.json": "1774e4abd14bdf86f937b45169daef72a94c950aadaf570a9a780849b08a7310",
+    "solve-C1-E192.json": "e0704c7d7e73b8253f73246e65e6e2fe1dd886fcc82b86f78af1c695fdeef619"
+  },
+  "allMembersMatchCommittedRunReceipt": true,
+  "state": {
+    "coeffShape": [
+      41,
+      476,
+      3
+    ],
+    "xShape": [
+      58550
+    ],
+    "allFinite": true,
+    "xTailEqualsCoefficients": true,
+    "globalK": 96,
+    "knotsEqualLinspace0ToPoint30With193Nodes": true,
+    "phaseRadians": 1.5707963267948966
+  }
+}

@@ -180,7 +180,12 @@
       "run": 46838663806,
       "source_commit": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
       "scope": "D150 90-degree E96-to-E192 and conditional E384 radial-only continuation; separate actual dual-repository rule pulls",
-      "completion_and_convergence": "Running at registration. Read the final numerical residual and adjacent-observable receipts; no convergence is asserted here."
+      "completion_and_convergence": "Completed and accepted from the actual E96 to E192 at fixed K96/M20 and local M10; E384 skipped. Both projected residuals pass (E1926.74314e-9). Native-G4 energy difference0.00930113%; every physical-face global signed-strain/VM difference<=0.350333%, collar physical-face difference<=1.569817%, all12 nonzero free-side trace differences<=1.569817%; all12 fixed-side entries zero. Original envelope marker and independent all-face checks both pass. Final U=.155073869698 J; signed face peaks -1.25217138%/+1.27178975%; VM22.50628244MPa; amplitude reaction20.66945578N.",
+      "artifact_id": 15586819133,
+      "artifact_zip_sha256": "bae9a876a96cf09e0218421f412086ea5f05e53e81ce16c3c3cb6eaf3a0da9e9",
+      "state_sha256": "117f1f07d81f7ac4b8f5dbdf9509169e2246e73614348818c4016673d12218c2",
+      "independent_archive_check": "results/controlled_d90_e192_archive.json",
+      "independent_all_face_trace_check": "results/D150_E192_physical_face_trace_audit.json"
     },
     {
       "run": 46840612420,
@@ -202,9 +207,9 @@
     "private_initial_main": "82375984edd172c71056bba5f0eed482e6d78af2",
     "private_initial_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "note": "Both original and recovery partial clones and actual pulls completed. During terminal unavailability or temporary-checkout loss, supported cloud reads and atomic non-force writes continued. No private-repository commits or pushes.",
-    "last_actual_pull_public_main": "a54dc8daca84ead826dc8366f156911e3b6178a3",
-    "last_actual_pull_private_main": "1467c55883261a0483724bc97a2989aa766216dc",
-    "last_actual_pull_context": "Public re-clone and actual pull succeeded after the 08:58 UTC host reset, with root and topic README blobs unchanged. Private last verified actual pull was 08:54:16 UTC; the new partial clone and authenticated checkout are being recovered separately. No private files committed or pushed.",
+    "last_actual_pull_public_main": "5928848428e6c8e36a3f4c6a794d6de60e1595c1",
+    "last_actual_pull_private_main": "4c1b51ed7bce76a44e3ab05b03580cbeed926235",
+    "last_actual_pull_context": "After the host replacement both partial checkouts completed actual pulls. Public root/topic and private root README blobs were immediately verified unchanged. Private authenticated lazy-fetch checkout and pull completed at09:13:41 UTC. No private edits or pushes.",
     "private_latest_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
     "last_actual_pull_verified_UTC": "2026-12-02T08:07:40.184388+00:00",
     "last_terminal_retry_UTC": "2026-12-02T08:07:40.184388+00:00",
@@ -214,7 +219,7 @@
     "continuation_private_pull": "Completed after recreating the missing scratch directory and partial clone; only process-scoped command-line authentication was used.",
     "continuation_cloud_check_head": "ef5499db5146f62739987196820f095fbfa33b75",
     "continuation_terminal_interruption": "2026-12-02: execution server returned No such file or directory for default pwd; continuing through supported repository APIs and Actions while retrying.",
-    "last_actual_pull_private_UTC": "2026-12-02T08:54:16.714590+00:00"
+    "last_actual_pull_private_UTC": "2026-12-02T09:13:41.196727+00:00"
   },
   "source_producer_note": "notes/geometry.md records frozen producer commits, commands, upstream warm starts, and separate member/archive SHA-256 identities. No upstream nonlinear geometry optimization was rerun for this mechanics study.",
   "derived_checks": [
