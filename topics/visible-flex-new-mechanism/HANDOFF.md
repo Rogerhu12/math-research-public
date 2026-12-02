@@ -19,23 +19,23 @@
 
 ## R938：真实输入和下一个动作
 
-6af29575/46928487508严格完整V1…V4：4D CAPD比<.000645，整盒4/6/8非共振，reach≥.235、D<2.181073；不能当第五或完整族。9886f3独立新厚初面给两个首模及全混合二次jet；新H10三阶共振仍开。
-
-4a3e5b3/46933999522同g同a=.0005的9/13/17最大Gram .0298521/.00291494/.000221435，fine材比.000180908，未过；common未变。fixed17 35aae8c1可复用。global46929729200同材第五R5=−73595323473.21118，与扣零fine有限polar flux相对差.000206，诊断不算严格排除。最终8d6541全三二型首次入口已双审配置，不除l、扣独立DOP首场、真正XYZ；待main首返，不重旧positive-l拟合。
+6af29575/46928487508严格完整V1…V4：4D CAPD比<.000645，整盒4/6/8非共振，初reach≥.235、D<2.181073；非有限族。9886f3新厚初面有双首模/全混合二阶，新H10仍开。4a3e5b3/46933999522同g同a=.0005的9/13/17最大Gram到.000221435，材比.000180908，未过；fixed17 35aae8c1可复用。第五与扣零fine flux相对差.000206仅诊断。8d6541完整l/m/n真三形首入口已审配置，等main，不能再归咎正l坐标或重原拟合。
 
 fadd44ca/46933999476的2436新inverse行实际返完；NPZ ca7ff9a0/art15639030976/summary04dc0889。2336 cubic+1536.66279065、κD/10=.99645458、条件macro=.30330615；两个新cubic零macro仅.11845/.17828，后者κD/10=3.69369。禁止重2436。signed新源从这三个真实输入接10个首模保持紧支控，做I3/I5/几何；最终6be4314已根/exact全文通过并锁首发配置；旧8dd/929均未科学运行。所有真f折点显式分片、独立k2/6/10 Robin和48/96/192冻结网、首场精确端值及partial/complete计数均保存；新增SL2响应只读同一已有导数atlas。
 
 ff0c11首次三canonical口只接actualglobal长cone，不重18路径/908根，先代数首/三阶再最多9新第五。完整N5证明：I5=N5/(d⁴H4³H6)，每口deg≤26；完整高频/均值/几何仍另核。等待首次实际返回。
 
-f596a80新完整定理已根/exact分段审：三actual逆初面严格存在，非平直首肩有三个SL2补偿方向，任意小核内控可精确保整外部/初D/真reach及首trace；I3/I5响应另核，不冒可控。纯flat领任非零首保持控退出斜率严格正，不能替代该肩。
+f596a80完整逆肩定理已核：三actual初面严格存在，非平直首肩三SL2方向和无限维核可精确保整外部/初D/真reach/首trace；I3/I5可控性另验，纯flat领不能替代。7074f60全法管定理和3d6a34e的112bit源首入口只原2336及新h=.005的2336/2326；各自全D/法管必须实际passed。缩平面腰不转借扭转宽度或后续全时reach。
 
-7074f60全法管定理及3d6a34e标准库112bit源已根审/配置。首入口只actual原2336和新h=.005的2336/2326，帽上对称平面腰首/三/五不变，各自全径/全跨帽法管重新证明；采样只提议阈值，未运行无pass。缩腰非扭转腰结论，也不是后续全时reach。
+b1419eb8真实I3/I5局域伴随全文根/exact核过：15态含显式首场/J5，五行伴随消c24/c36/c44，真pole代数取值，二Jet Lie括号给两权。连同三SL2权独立⇔叶上rank2；无实际rank/共同零。纯9d14e2c接真正完成6be行/NPZ，必要补一趟dense并对账全部末场，再读五点/五紧支矩阵；未配置/未运行，不重旧扫描。
 
 ## R935：真实输入检查后才求解
 
 d0af/46928488379旧完整Hopf细.05/.1全Ω=.0344968/.163225、Gram=.00079123/.00317772、材=.0073848/.0145272已平台。1f8d/46933999313仅输入检查失败，levels=[]无新A。84fca6只修配置original_identity为真正静态双子午线名称，所有hash/fee/严格门和源不变，之后才首次完整连接求解。
 
 共同Gauss有理chart、全时共Γ投影、允许抛物零集的coercive正g恢复、非metric GL3真实位置和统一Gram界均已有完整证明。d0e328/ffdad7纯算子状态回调及42fc293最小真实runner已根审；含a0e1的六项物理差、一次Γ/P读取、G/DΓG/hG−P逐层态和原A基准独立XYZ。须真实非空affine存态才配置，不跑空输入；候选G的几何不借原A。不能靠升时间degree冒近域可达。全时e/f、嵌入/reach及宏幅仍开。
+
+456e0195真LC补充已根全文核：G是逆度量，g=G⁻¹固定；精确K(E)换同材LC并给全Gauss/Codazzi、零K也有效的真skew曲率范数；SO3/Hodge q=15π(M/m)f给对真实Y0三Gram≤4q/(1−q)²。时分子仍≤6d；LC需真实G二阶导，不以小E推Gauss。J4/J8仅设计候选，后续固定G，实际新Y0的D/全reach/材另核。纯实现正在补，无新science。
 
 ## 真带、解析载体与全reach
 
@@ -45,17 +45,14 @@ de284f/46933999156原生Cartesian PL环面22228点44456面无非邻接触；667�
 
 52d53真柱图定理+948712修正源已审配置，等待actual local-return。e6e15e全entropy/graft定理与最终ce8a7源已双审并入库：改正权重精确整层梯度、全空间Hess≤2与接入前reach；把保护带精确替换P得到闭C2环面及整径/O3标记扰动界。没有local-return前不配置运行；接入后reach/共同g另验。
 
-最终8c19a59全reach定理及d961eae纯肩诊断源已根全文审：Federrer商最小若低于曲率阈值必真double-normal；旧analytic S在全新M上|S|≤E，沿改片±法线用t(g*−t)>2E的两端界排[a,2ρ]全远对；短0<t<a用覆盖整段的ambient G Hess和m排。真γ法圆盘+DX逆/Hess显式常数保证不碰竖截止导数。附g*≥√(v²−B²)的有向fallback及γ全法圆盘证明；源全法线门与样本曲率分列。仍需实际肩的统一曲率；保守g*失败时需更锐有向界，不能拿sample代替。相对平滑/真领闭缝旧定理仍按各自假设使用。
+8c19a59完整全reach定理和d961eae纯肩源已根审：已改片用旧Sτ沿真±normal的两端二次界排[a,2ρ]远接触，短段用全ambient G Hess与m排；需真γ整法圆盘、竖plateau和实际有向g*。仍欠实际全肩κ，样本不能代替。
 
-dabcef17新双rim定理根/exact核过：假设真core在两torus均nonseparating，匹配两张变化闭面的capacity和整个平移Λ后，每rim一个实点就固定完整圆周及真法测地领；初Λ无需Killing。有限误差仍用实际target模ω和修正DA重算全Gram，指定非零u材标宽另验。真core essential前提不能由‘含带’自动借；95d4d60完整真边link证明+7923881源已根审锁首次run-true-ribbon-link：既有cloud的1024边点、全有向无交同伦、严格regular整数投影；不重Frenet/抽网。若lk=0仅未判，仍不借essential。
+dabcef17双rim定理已核：若真core在两torus均nonseparating，整个动态Λ平移及capacity匹配后每rim一个实点固定整个真领，不需初Λ Killing。误差仍用真实DA/目标模ω/指定标宽。95d4d60真边link证明及7923881源首发只既有cloud1024边点和全有向同伦；非零lk才给essential，lk0未判。run-true-ribbon-link已配置等待main，不重Frenet或旧cut。
 
-87ca86e新曲率矩完整定理已根审（术语改total Gaussian curvature）：真测地rim给logΛ的Neumann反射，物理K矩精确给非零logΛ模；全热核尾由reach、真实Λ上界B、A/C显式控制，面积定零模。B是独立有向输入，有限矩/PL角缺陷不冒全g；尚无新科学运行。
+87ca86e曲率矩/热尾全文已核：真测地rim给Neumann，K矩给非零logΛ模、A/C定均值；真实Λ上界B是独立输入，未算高模不能冒同g。e336fa42面积矩/site伴随双审保真cut/周期lift/共轭phase/共享XYZ合力，两rim势场独立；PL另带真实非共形量，不冒光滑Λ。
 
-e336fa42面积矩/site正伴随完整稿已根/exact双审：真实cut两场自由点/周期lift/phase与capacity/物理2UE/site链式均保；共享XYZ合力而两rim势场仍独立。PL密度另带双图非共形e±(d0+dt)，不冒光滑Λ。暂无新大扫描/科研入口。
+f5e3a4d全肩有向曲率定理已核：真实切平面两张2×2 PSD恰等价|κ|≤1/ρ；dual残差及全归一Gibbs协方差Loewner界、真frame/参数root盒给全cover算子。中央与未改区域、远normal-ray另门。只有证明，尚无曲率或reach pass。
 
-f5e3a4d整肩有向曲率完整稿已根核：真implicit切平面两张2×2 PSD恰等价|κ|≤1/ρ，不需二阶root导；dual残差圈真最优a和S，完整归一Gibbs的head/tail协方差给Loewner Hess界，逐s/u盒带frame/根/舍入误差核。中央真带及未改entropy面分别覆盖，远normal-ray另门。只有证明、无新science/pass；实际local/graft态仍待。
-
-456e0195真LC补充已根全文核：G是逆度量，g=G⁻¹固定；精确K(E)换同材LC并给全Gauss/Codazzi、零K也有效的真skew曲率范数；SO3/Hodge q=15π(M/m)f给对真实Y0三Gram≤4q/(1−q)²。时分子仍≤6d；LC需真实G二阶导，不以小E推Gauss。J4/J8仅设计候选，后续固定G，实际新Y0的D/全reach/材另核。纯实现正在补，无新science。
 
 ## 分工与继续
 

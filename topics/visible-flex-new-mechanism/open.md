@@ -145,3 +145,6 @@ R935 affine身份失败已root/exact双核定位为一个配置字符串：同�
 
 
 2026-12-02 20:06:17 UTC：[同一恢复逆度量的真实LC与全时Gram预算](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)已根全文核。先识别G为逆型，精确换到LC(g=G⁻¹)后可令metricity误差零，但必须实际计算其Gaussian curvature和全部Codazzi，不能从小旧E推曲率。全时间有理分子仍≤6d；SO3真实全域f与M/m给完整三Gram预算。不同恢复级的G不是同g精化，须选择后冻结；Y0实际几何独立核。
+
+
+2026-12-02 20:14:30 UTC：[固定完整物理transfer叶上的真实三/五阶局域伴随](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)已全文双核。新纯9d14e2c只接实际6be完成行/核签NPZ，复用真三个腰系数，必要重建一条15态密解并对账全部末场后跑五伴随。五权/五紧支矩阵只浮诊断，实际rank2、严格局部右逆及从非零残差到共同零仍另证。全部高频/均值与有限宏族仍开；未取得signed真返之前不配置执行。

@@ -248,3 +248,6 @@
 
 
 - **2026-12-02 / 同一候选材料的真实联络修正已证明**：[恢复逆度量自身的LC与全时三Gram预算](results/R935-the-true-Levi-Civita-connection-of-one-recovered-inverse-metric-and-its-all-time-Gram-budget.md)完整给出精确K(E)、曲率/Codazzi变换、含parabolic点的真实SO3曲率范数及q=15π(M/m)f的物理误差界。它去掉试探联络metricity门而保持G，仍需真实二阶G/全域f/固定候选后的加密与自身几何，没有新数值pass。
+
+
+- **2026-12-02 / 固定外部几何的三五阶响应已给完整精确算子**：[局域三/五阶伴随与五权秩判据](results/R938-the-local-cubic-and-fifth-adjoints-on-the-physical-transfer-leaf.md)从真实球尾和三个非共振腰消元推出15动态/五反向行及无需径向有限差分的二Jet Lie括号；五权独立当且仅当SL2叶上两响应独立。纯scripts/r938_local_cubic_fifth_adjoint_on_a_frozen_inverse_shoulder.py已根/exact审，等实际signed后态；尚无实际满秩或共同零，完整有限族不由低阶响应自动推出。
