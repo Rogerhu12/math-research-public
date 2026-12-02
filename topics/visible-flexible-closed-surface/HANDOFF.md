@@ -9,7 +9,7 @@
 ## 同步、授权与工作路径
 
 - 公开部分 clone：`/workspace/scratch/2f97531a329c/visible-flex-public`；私有队列部分 clone：同父目录 `visible-flex-private`。新数值断点分别在 `vf-work-fixed`、`vf-work-closure`、`vf-work-structure`；不提交可重算数组。
-- 实际公开 pull 后已完整读根/题 README 于 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`；随后实际 pull 到 `5a304f1e10ce6bef2efdd0add9af083eef5de6a5`，根/题差异为空；05:49:13 UTC 又真pull `f53cb93a0ed2f8779ecf13a5ef869d8be7bbb4d5`（前 `600bf6d88aac9c911821fdc6d40bdb4ba521e120`），两README无变；非FF立即rebase后，首六步及接手稿已正常推 `845bb53f14406350d1d4a623efe33a8059545a3d`。私库实际 pull 到 `dac3ac417aa12dfa3985059d3cbc068fbb91dce3`，相对初读 `e3d9963cf516b47fd24759bc34401bd2f866a720` 根差异为空。
+- 实际公开 pull 后已完整读根/题 README 于 `cc4668df00bee3a0d875c4898d0f56d31ccb477f`；随后实际 pull 到 `5a304f1e10ce6bef2efdd0add9af083eef5de6a5`，根/题差异为空；05:49:13 UTC 又真pull `f53cb93a0ed2f8779ecf13a5ef869d8be7bbb4d5`（前 `600bf6d88aac9c911821fdc6d40bdb4ba521e120`），两README无变；非FF立即rebase后，首六步及接手稿已正常推 `845bb53f14406350d1d4a623efe33a8059545a3d`；05:56:40真pull该HEAD后两README无变，闭返两层已推 `9de2a7a9ed8429ca0a39cde353b1f6c75014c185`。私库实际 pull 到 `dac3ac417aa12dfa3985059d3cbc068fbb91dce3`，相对初读 `e3d9963cf516b47fd24759bc34401bd2f866a720` 根差异为空。
 - 私 QUEUE 已产生本会话状态提交 `ce3031870a`，后续 pull/rebase 在 signal 9 后恢复中；在终端成功回执前不称已推。旧失败的 index.lock 已在工作区保留副本后解除，不删除任何已推提交。公共目录初次较宽检出曾遇 ENOSPC，缩为脚本/结果/近三日笔记后成功，当前可工作。05:40–05:44宿主不可用；05:44:34实际轻读确认恢复。暂停额外大求解，先单项全域证及低内存几何。
 - 每次 pull 后核根及题 README，至少每小时真双 pull；在实际收到终行后更新本段。普通终端 git 逐结论推，非快进立即 rebase 重推；不把 API 读当 pull。不再触发已结束的旧 runner。
 - 开工文献状态复核见 [本轮记录](notes/2026-12-02-2f975-takeover-and-literature.md)。Hu 定性闭球面稿、Ghomi 等非刚性稿不能替代本题定量完成门。
@@ -25,6 +25,8 @@ R434/R435 已交完整包找回到 `vf-recovery/R434-fixed-53d-c493-complete.zip
 ## 2. 独立 b11c 闭返线
 
 子任务从 R464 两翼真实档 `ed48d7a8` / `cc67bf31` 恢复。新输入保赤道侧13/65真片（v≥.928），释放余52片为实际闭补域，完整 b11c 和同一时域不变；567→2340 XYZ 的10+6步真实接受，第三六图网G .48678484447→.31842412938、采样K3.54693→3.10897，远未达到1ppm或reach门。原保留子带本身峰约4.175e−11不代表整闭面。新场20f82b15、c9aedfcb的自身有向直径/材料界在独占 `scripts/2f975-closure-*` 中计算，详 [两层闭返及自身直径材料界](notes/2026-12-02-2f975-closure-released-bearing-return.md)：两场各自D≤3.757407765358/3.734298511788，δmat>.195805168956、比>.052111769917/.052434257287；全时嵌入/reach/δE未在此稿支付，不借父场几何。
+
+第三层同g/同截口/同时域真实7905 XYZ，四次非线性接触步至 `982bb3d1522de6043df7bf7d51d61d5b2303f1a4548c125f19c678018babc7f8`。独立29/65/13全六图175812点G=.261865650550/K2.906649163；自身D≤3.697621036280、δmat/D≥.052954363639。详 [第三层实录](notes/2026-12-02-2f975-closure-third-bearing-contact.md)。运行在第四断点后OOM；不称有第五步。新的逐图低内存观察保持全部点，下一给自己的δE以及把真实超曲率点纳新实际方程。
 
 ## 3. 结构线
 
