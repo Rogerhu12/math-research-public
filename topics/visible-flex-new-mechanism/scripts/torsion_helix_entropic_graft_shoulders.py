@@ -117,7 +117,32 @@ class Graft:
         det=area*area;E,F,G=dt(Xs,Xs),dt(Xs,Xu),dt(Xu,Xu);l,m,n=dt(oriented,yss),dt(oriented,ysu),dt(oriented,yuu)
         H=(G*l+E*n-2*F*m)/(2*det);gauss=(l*n-m*m)/det;disc=np.sqrt(np.maximum(0,H*H-gauss))
         return dict(x=x,normal=oriented,z=z,Xs=Xs,Xu=Xu,Xss=yss,Xsu=ysu,Xuu=yuu,
-            E=E,F=F,G=G,kmax=abs(H)+disc,area=area,fullzero=np.abs(f),s=s,u=u)
+            E=E,F=F,G=G,IIss=l,IIsu=m,IIuu=n,kmax=abs(H)+disc,area=area,fullzero=np.abs(f),s=s,u=u,
+            cutoff_value=c,cutoff_du=du,cutoff_duu=dd,normal_IIuu_per_cutoff_second=dt(oriented,N)*h0/den,
+            entropy_at_true_point=h0,entropy_vertical_at_root=den)
+
+def acceleration_intervals(Y,kcap):
+    E,F,G=Y['E'],Y['F'],Y['G'];l,m,n=Y['IIss'],Y['IIsu'],Y['IIuu']
+    scale=Y['normal_IIuu_per_cutoff_second'];c2=Y['cutoff_duu'];rows=[]
+    for value in np.unique(Y['u']):
+        ids=np.flatnonzero(Y['u']==value);lo=-np.inf;hi=np.inf;fixed=0;locked=0
+        for j in ids:
+            # The longitudinal and mixed entries stay fixed when only chi'' changes.
+            dminus=kcap*E[j]-l[j];dplus=kcap*E[j]+l[j]
+            if min(dminus,dplus)<=1.e-11:
+                fixed+=1;continue
+            nlo=-kcap*G[j]+(kcap*F[j]+m[j])**2/dplus
+            nhi=kcap*G[j]-(kcap*F[j]-m[j])**2/dminus
+            if nlo>nhi:
+                fixed+=1;continue
+            if abs(scale[j])<1.e-14:
+                locked+=int(not nlo<=n[j]<=nhi);continue
+            limits=sorted((c2[j]+(nlo-n[j])/scale[j],c2[j]+(nhi-n[j])/scale[j]))
+            lo=max(lo,limits[0]);hi=min(hi,limits[1])
+        rows.append(dict(u=float(value),current_chi_second=float(c2[ids[0]]),fixed_longitudinal_or_mixed_obstruction=fixed,
+            zero_response_conflicts=locked,common_second_interval=[float(lo) if np.isfinite(lo) else None,float(hi) if np.isfinite(hi) else None],
+            sampled_second_only_feasible=bool(not fixed and not locked and lo<=hi)))
+    return rows
 
 def fd_checks(A,s,u,base):
     out=[]
@@ -166,7 +191,8 @@ def main():
                     sampled_max_principal_abs=score,sampled_local_radius_over_directed_D=float(1/(D*score)),desired_rho=rho,
                     peak_label=[float(s[where]),float(u[where])],height_abs=float(abs(Y['z']).max()),
                     minimum_area=float(Y['area'].min()),zero_rms=float(np.linalg.norm(Y['fullzero'])/np.sqrt(len(s))),
-                    state_sha256=sha(actual),state_filename=actual.name,full_site_solve_residual_max=S.maxres,
+                    state_sha256=sha(actual),state_filename=actual.name,curvature_acceleration_at_fixed_value_and_slope=acceleration_intervals(Y,1/rho),
+                    full_site_solve_residual_max=S.maxres,
                     full_site_primal_dual_gap_max=S.maxgap,all_site_restarts=S.allsite_retries)
                 report['rows'].append(item);save()
                 print('GRAFT_SHOULDER_GEOMETRY_SAVED '+json.dumps(item,allow_nan=False),flush=True)
