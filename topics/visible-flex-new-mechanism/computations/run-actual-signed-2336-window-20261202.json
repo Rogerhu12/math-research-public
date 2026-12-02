@@ -1,0 +1,35 @@
+{
+  "identity": "Directed full geometry, fixed exterior and the short true waist window on the completed signed material 2336",
+  "source_script": "scripts/r938_check_the_true_final_signed_2336_tube_exterior_and_weak_window.py",
+  "source_git_blob": "4dbe1598c1ba7036287c3b24580d0b74c6005286",
+  "source_commit": "fd8705a4778fff8a2d53c3b67bc4c31f6fbadf46",
+  "dependency_blobs": {
+    "scripts/r938_rigorous_normal_tube_on_the_actual_inverse_materials.py": "3d6a34e57f4408614666d7273b2d0aedcc5bd4e2"
+  },
+  "artifacts": {
+    "signed": {
+      "run": 46970630436,
+      "job": 143783942974,
+      "artifact": 15659933808,
+      "bytes": 65294,
+      "sha256": "3ea725e1ebef5ba03e5085a0554ba6bb5d747ddb56ca06d943869322eb626add",
+      "summary_sha256": "7792413fdebdd140ae59700037e09c299c74bd59092854aececf48df11754d13"
+    }
+  },
+  "saved_states": {
+    "signed": {
+      "name": "signed_3.npz",
+      "sha256": "e957ae63ca10a249e990077b90d84eeaba0c933954ef5b7fab484a153a78373f"
+    }
+  },
+  "argv": [
+    "--summary",
+    "received/signed.json",
+    "--state-dir",
+    "received/signed-states",
+    "--output",
+    "result/summary.json"
+  ],
+  "kind": "actual_signed_2336_tube_and_weak_window",
+  "scope": "Only the exact finalized signed_3 coordinates and controls. Directed 112-bit compact whole-cap and fixed-exterior bounds for the two cylinder widths and the necessary two-Codazzi waist test. No original zero-control material is recertified. No claim about a changed signed flex."
+}
