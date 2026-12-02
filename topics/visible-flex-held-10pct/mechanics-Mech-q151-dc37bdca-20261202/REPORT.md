@@ -699,6 +699,8 @@ $$
 
 只规定方位的真正原生前态历史已独立保存：H150/0.6 mm粗级至22.5°时 $C=6.25814605$ mm、$U=0.02584224683$ J；细级15°时 $C=7.65753372$ mm、$U=0.01312022236$ J。15°的粗细幅值差1.411%通过2%，总能差3.488%、力矩差3.971%未过1%。这还是部分历史，不能据此给出完整跳转角或滞回结论；两级当前均未做独立峰搜。[粗级小表](results/amplitude_c813950b/runs/46948623547/serial-H150-h060-P-F24-L12x16-46948623547/serial_native_accepted_small.json) · [细级小表](results/amplitude_c813950b/runs/46949320372/serial-H150-h060-P-F24-L24x32-46949320372/serial_native_accepted_small.json)
 
-![H150 0.6 mm、30度的原生能量分项曲线，空间未收敛](results/amplitude_c813950b/official_h060_a30_python/amplitude_energy_H150.png)
+![已返回的H150幅值路径：总能、膜能、弯曲能，空间未收敛](results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_fixed_amplitude_energy_profiles.png)
 
-图只连接实际样点，生成运行46960791275没有重求平衡；[数据、脚本及图像哈希](results/amplitude_c813950b/official_h060_a30_python/postprocess.json)已保存。有限正厚度的 $h_c$ 仍须同支谷/鞍与相邻空间核对，不能把随 $h\to0$ 一起趋小的反力、刚度当作有限临界值。跨机原网恢复、原生续段和独立积分入口见 [复现10.5节](REPRODUCE.md#105-跨运行器的实际积分坐标与续段身份)。
+![H150 0.6 mm只规定方位的真实原生前态支路前缀，完整往返尚未完成](results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_native_orientation_response.png)
+
+两图由46933018738中的独立只读任务生成并于提交 `d78e9f9cf7a23b3180fb5353e67c09315b9cbce8` 发布：绘图冻结89a4b944、参数1203df50，读取104个固定幅样点及8个原生角前缀点，不重求平衡、不补画未算角度或逆程。[源文件、逐点CSV及图像哈希](results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_figure_sources.json)逐一列明原物理运行与生成运行。图的生成不提升收敛状态。有限正厚度的 $h_c$ 仍须同支谷/鞍与相邻空间核对，不能把随 $h\to0$ 一起趋小的反力、刚度当作有限临界值。跨机原网恢复、原生续段和独立积分入口见 [复现10.5节](REPRODUCE.md#105-跨运行器的实际积分坐标与续段身份)。
