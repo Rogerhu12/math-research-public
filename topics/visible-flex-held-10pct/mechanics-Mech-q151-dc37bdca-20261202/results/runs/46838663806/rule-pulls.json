@@ -1,0 +1,28 @@
+{
+  "math-research-public": {
+    "pull": "git pull --ff-only origin main",
+    "before": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+    "after": "1d238e3146ee71f64c96b2cf61b4f0cc491476a9",
+    "files": {
+      "README.md": {
+        "blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "sha256": "993ef8491f4729cef8126a4312834eba4c804b960be224081b603e560df841b2"
+      },
+      "topics/visible-flex-held-10pct/README.md": {
+        "blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "sha256": "69c519c34145c4cb02aca22d95cd345a60ab367684b14849aca33ba9feeec62f"
+      }
+    }
+  },
+  "math-research": {
+    "pull": "git pull --ff-only origin main",
+    "before": "28b837029c0472b811c8b28173c4ab4d7250bae8",
+    "after": "28b837029c0472b811c8b28173c4ab4d7250bae8",
+    "files": {
+      "README.md": {
+        "blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+        "sha256": "0eb3d2fd530fe25d14e28fa9df4206606a36b1f619561c1eb662f327b00e2651"
+      }
+    }
+  }
+}
