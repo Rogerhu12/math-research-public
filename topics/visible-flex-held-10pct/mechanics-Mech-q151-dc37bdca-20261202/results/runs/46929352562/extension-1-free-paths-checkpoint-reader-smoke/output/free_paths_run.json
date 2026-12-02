@@ -1,0 +1,55 @@
+{
+  "source_revision": "2e724039dce343088c7143df50bb82fa41b6a650",
+  "argv": [
+    "--cache",
+    "/home/runner/work/_temp/q151-cache",
+    "--grid-dir",
+    "/home/runner/work/_temp/q151-grid",
+    "--out",
+    "/home/runner/work/_temp/q151-output",
+    "--budget-minutes",
+    "30",
+    "--readback-nr",
+    "8",
+    "--readback-nt",
+    "48",
+    "--smoke",
+    "--",
+    "--case",
+    "H150:.1",
+    "--grid",
+    "4,24,3,3",
+    "--kind",
+    "all",
+    "--angles",
+    "90",
+    "--intervals",
+    "2",
+    "--step-deg",
+    "90",
+    "--histories",
+    "forward",
+    "--stability",
+    "endpoints"
+  ],
+  "status": "completed",
+  "phase": "done",
+  "scripts_sha256": {
+    "free_paths_run_4f20805d.py": "bb1045122ef677989f323d792e0821beeb364e90dd06e04bab03c1c3569eafd7",
+    "amplitude_paths_4f20805d.py": "3ab419cf85328fa552002e8fb0aeb0ccbb15071d04de297b036dbd0548875eef",
+    "free_paths_readback_4f20805d.py": "41188d0c80fb5eb4ed8380bd35eeb896a2ac85578a6e82a5118c2e6a09e22583"
+  },
+  "paths": [
+    {
+      "file": "4f20805d-amplitude-H150-h0.1-s4u24k3m3-a90-n2.json",
+      "kind": "amplitude",
+      "states": 3
+    },
+    {
+      "file": "4f20805d-cycle-H150-h0.1-s4u24k3m3-step90.json",
+      "kind": "cycle",
+      "states": 6
+    }
+  ],
+  "exact_checkpoint_replay": true
+}
