@@ -316,3 +316,5 @@
 
 - [一个真正厚的近stadium载体、全时五标及完整单静态帽问题](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md)：真实闭载体D<3.05、reach≥.34、quarter材料弦证>1.0009；ring相对Gram>.0135明确不达共g。真实常κ圆弧允许刚性标记；另给新p的完整静态Gauss/Codazzi/极正则输入。旧终oval若作F0也自身失厚。
 - [真Fermi外域的完整闭合条件与真实肩首横向内在jet](results/fermi-closure-and-the-first-intrinsic-jet-of-a-true-grafted-waist.md)：完整自由circle作用等价于整fan的同到达/同phase/同单位法速与同叶K。给全phase Gram误差界但保留C²跨缝条件；真rim的κc'''S/((1+i²)g_N)须纵向常数，只须两个严格不相容点即可排当前静态作用。未宣称实际fan或完整共同度量。
+
+- [实际原生整网的度数一法向投影证书](notes/2026-12-02-actual-whole-normal-degree-one-of-the-native-mesh.md)：46988275672全部7,324组/44,456面通过，真实足点梯度严格正、整数绕数+1，独立补齐原生网的空间嵌入和对analytic parent的全局同胚。summary cdea18d0，art15662804570；真graft接后reach和全g相移仍另验。
