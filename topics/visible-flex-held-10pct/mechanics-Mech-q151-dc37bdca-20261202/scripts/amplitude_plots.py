@@ -1,0 +1,177 @@
+"""Scientific figures for free-shell fixed-amplitude and angle-only continuations."""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+from collections import defaultdict
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+from matplotlib.ticker import MaxNLocator
+
+COLORS = {"U_J":"#25465e","Um_J":"#ab642a","Ub_J":"#087f79",
+          "forward":"#315797","reverse":"#bc542e"}
+ENERGY = {"U_J":"Total","Um_J":"Membrane","Ub_J":"Bending"}
+ANGLES = (0.,30.,45.,60.,90.)
+STYLE = {"font.size":10,"axes.labelcolor":"#28353b","text.color":"#213238",
+         "axes.edgecolor":"#b3bfc1","xtick.color":"#526166","ytick.color":"#526166",
+         "axes.spines.right":False,"axes.spines.top":False,"axes.grid":True,"grid.alpha":.28,
+         "grid.linewidth":.55,"axes.axisbelow":True,"legend.frameon":False,"savefig.facecolor":"white"}
+
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def records(path):
+    opener = gzip.open if path.suffix==".gz" else open
+    with opener(path, "rt", newline="") as f:
+        rows = list(csv.DictReader(f))
+    for r in rows:
+        for key in ("h_mm","alpha_deg","C_mm","C0_mm","U_J","Um_J","Ub_J","torque_Nmm","level_order"):
+            r[key] = float(r[key])
+        for key in ("fraction","angle_step_deg"):
+            r[key] = float(r[key]) if r.get(key) else None
+    return rows
+
+
+def finest(rows, keys):
+    """Display one measured grid per curve. Lower-level endpoints are never spliced in."""
+    groups = defaultdict(list)
+    for r in rows:
+        groups[tuple(r[k] for k in keys)].append(r)
+    result = {}
+    for k, group in groups.items():
+        last = max(r["level_order"] for r in group)
+        best = [r for r in group if r["level_order"]==last]
+        steps = [r["angle_step_deg"] for r in best if r["angle_step_deg"] is not None]
+        result[k] = [r for r in best if not steps or r["angle_step_deg"]==min(steps)]
+    return result
+
+
+def trace(ax, rows, xkey, ykey, color, marker="o"):
+    x = [r[xkey] for r in rows]
+    y = [r[ykey] for r in rows]
+    passed = [r["spatial_check"]=="observables_pass" for r in rows]
+    for i in range(1,len(rows)):
+        ax.plot(x[i-1:i+1], y[i-1:i+1], color=color, linewidth=1.35,
+                linestyle="-" if passed[i-1] and passed[i] else (0,(3,2)))
+    for status in (False,True):
+        axis_x = [v for v,p in zip(x,passed) if p==status]
+        axis_y = [v for v,p in zip(y,passed) if p==status]
+        ax.plot(axis_x,axis_y,color=color,linewidth=0,marker=marker,markersize=3.8,
+                markeredgewidth=.85,markeredgecolor=color,markerfacecolor=color if status else "white")
+
+
+def handle(color,label,marker="o",ls="-",filled=True):
+    return Line2D([],[],color=color,linewidth=1.4,linestyle=ls,marker=marker,markersize=4,
+                  markerfacecolor=color if filled else "white",markeredgewidth=.8,label=label)
+
+
+def states():
+    return [handle("#50616a","Adjacent checks pass"),
+            handle("#50616a","Unresolved / single level",ls="--",filled=False)]
+
+
+def header(fig,title,subtitle,handles):
+    height = fig.get_figheight()
+    fig.text(.075,1-.10/height,title,fontsize=17,fontweight="bold",va="top")
+    fig.text(.075,1-.40/height,subtitle,fontsize=10,va="top")
+    fig.legend(handles=handles,loc="upper left",bbox_to_anchor=(.07,1-.66/height),
+               ncol=len(handles),borderaxespad=0,columnspacing=1.4,fontsize=9)
+    fig.subplots_adjust(left=.075,right=.985,top=1-1.32/height,bottom=.54/height,hspace=.54,wspace=.30)
+
+
+def save(fig,path):
+    fig.savefig(path,dpi=145)
+    plt.close(fig)
+    if path.stat().st_size>5_000_000:
+        raise ValueError(f"Figure exceeds repository size limit: {path.name}")
+    return path
+
+
+def energy_figures(rows,out):
+    paths = []
+    candidates = (r for r in rows if r["branch"]=="fixed" and r["selected_for_plot"]=="True")
+    cases = finest(candidates,("size","h_mm","alpha_deg"))
+    for size in sorted({k[0] for k in cases}):
+        thickness = sorted({k[1] for k in cases if k[0]==size})
+        fig,axes = plt.subplots(len(thickness),len(ANGLES),figsize=(15.6,2.4*len(thickness)+1.65),
+                                squeeze=False,sharex=True,sharey="row")
+        header(fig,f"{size}  ·  Elastic energy along the amplitude sweep",
+               "Each panel holds orientation fixed. Lines join sampled candidates with lowest energy among stable solutions where available.",
+               [handle(COLORS[k],v) for k,v in ENERGY.items()]+states())
+        for i,h in enumerate(thickness):
+            for j,a in enumerate(ANGLES):
+                ax = axes[i,j]
+                group = sorted(cases.get((size,h,a),[]),key=lambda r:-r["fraction"])
+                if i==0:
+                    ax.set_title(rf"$\alpha={a:g}^\circ$",pad=6,fontsize=11)
+                if j==0:
+                    ax.set_ylabel(f"$h={h:g}$ mm\nEnergy (J)")
+                if i==len(thickness)-1:
+                    ax.set_xlabel(r"$C/C_0$")
+                ax.set_xlim(1.025,-.025)
+                ax.set_xticks([1,.5,0])
+                ax.yaxis.set_major_locator(MaxNLocator(4,min_n_ticks=3))
+                if not group:
+                    ax.text(.5,.5,"No samples",ha="center",transform=ax.transAxes,color="#66767b")
+                for key in ENERGY:
+                    trace(ax,group,"fraction",key,COLORS[key])
+            axes[i,0].set_ylim(bottom=0)
+        paths.append(save(fig,out/f"amplitude_energy_{size}.png"))
+    return paths
+
+
+def cycle_figures(rows,out):
+    paths = []
+    cases = finest((r for r in rows if r["branch"] in ("forward","reverse")),("size","h_mm","branch"))
+    for size in sorted({k[0] for k in cases}):
+        thickness = sorted({k[1] for k in cases if k[0]==size})
+        fig,axes = plt.subplots(len(thickness),3,figsize=(12.3,2.25*len(thickness)+1.65),squeeze=False,sharex=True)
+        header(fig,f"{size}  ·  Orientation-controlled loading and return",
+               "Each point records a free-amplitude solve at the imposed orientation. Opposite markers distinguish the two traversals.",
+               [handle(COLORS["forward"],"Forward"),handle(COLORS["reverse"],"Return",marker="x")]+states())
+        metrics = (("C_mm","Lobe amplitude (mm)"),("U_J","Elastic energy (J)"),("torque_Nmm","Driving torque (N mm)"))
+        for i,h in enumerate(thickness):
+            for j,(key,title) in enumerate(metrics):
+                ax = axes[i,j]
+                if i==0:
+                    ax.set_title(title,pad=7,fontsize=11)
+                if j==0:
+                    ax.set_ylabel(f"$h={h:g}$ mm")
+                if i==len(thickness)-1:
+                    ax.set_xlabel(r"Material orientation $\alpha$ (degrees)")
+                ax.set_xlim(-4,184)
+                ax.set_xticks([0,45,90,135,180])
+                ax.yaxis.set_major_locator(MaxNLocator(4,min_n_ticks=3))
+                for branch,m in (("forward","o"),("reverse","x")):
+                    group = sorted(cases.get((size,h,branch),[]),key=lambda r:r["alpha_deg"],reverse=branch=="reverse")
+                    trace(ax,group,"alpha_deg",key,COLORS[branch],m)
+        paths.append(save(fig,out/f"amplitude_cycle_{size}.png"))
+    return paths
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--records",type=Path,required=True)
+    p.add_argument("--out",type=Path,required=True)
+    args = p.parse_args()
+    data = records(args.records)
+    args.out.mkdir(parents=True,exist_ok=True)
+    with plt.rc_context(STYLE):
+        paths = energy_figures(data,args.out)+cycle_figures(data,args.out)
+    if not paths:
+        raise ValueError("No recorded free-shell solutions to plot")
+    receipt = dict(source_sha256=digest(__file__),records_sha256=digest(args.records),
+                   matplotlib_version=matplotlib.__version__,files={p.name:digest(p) for p in paths},
+                   scope="Solid segments require both endpoints to pass every spatial observable and stability check. Open symbols/dashed segments denote single-level, incomplete or unresolved observations. Connections do not establish a continuous branch or angular-step convergence.")
+    (args.out/"amplitude_plots.json").write_text(json.dumps(receipt,indent=2)+"\n")
+
+
+if __name__=="__main__":
+    main()
