@@ -55,11 +55,115 @@ def _metrics(natural,current,weights,h):
                        label+'_peak_pct':float(np.max(np.abs(ep))*100),label+'_vm_MPa':float(vm.max())})
     return record,fy
 
-def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None):
+class _Registration:
+    """Online material-area-weighted moments of B and delta=X-B (row vectors)."""
+
+    def __init__(self):
+        self.weight = 0.
+        self.blocks = 0
+        self.mean_b = np.zeros(3)
+        self.mean_delta = np.zeros(3)
+        self.bb = np.zeros((3,3))
+        self.bd = np.zeros((3,3))
+        self.dd = 0.
+
+    def update(self, b, delta, weights):
+        w = float(weights.sum())
+        if w == 0:
+            return
+        bmean = weights@b / w
+        dmean = weights@delta / w
+        bc,dc = b-bmean, delta-dmean
+        total = self.weight+w
+        correction = self.weight*w/total
+        db,dd = bmean-self.mean_b, dmean-self.mean_delta
+        weighted_b = weights[:,None]*bc
+        self.bb += weighted_b.T@bc + correction*np.outer(db,db)
+        self.bd += weighted_b.T@dc + correction*np.outer(db,dd)
+        self.dd += float(np.einsum('n,ni,ni->',weights,dc,dc)) + correction*float(dd@dd)
+        self.mean_b += (w/total)*db
+        self.mean_delta += (w/total)*dd
+        self.weight = total
+        self.blocks += 1
+
+    def result(self):
+        if self.weight <= 0:
+            raise ValueError('registration has zero natural area')
+        # C = B_centered.T W X_centered. B @ R + translation approximates X.
+        left,_,right = np.linalg.svd(self.bb+self.bd)
+        sign = 1. if np.linalg.det(left@right)>0 else -1.
+        left[:,-1] *= sign
+        rot = left@right
+        dr = rot-np.eye(3)
+        quadratic = float(np.sum(dr*(self.bb@dr)))
+        mixed = 2*float(np.sum(dr*self.bd))
+        error = self.dd+quadratic-mixed
+        scale = self.dd+abs(quadratic)+abs(mixed)
+        # The delta form avoids subtracting absolute coordinate energies when
+        # X nearly equals B. Large rotations may still cause cancellation.
+        roundoff = 128*max(1,self.blocks)*np.finfo(float).eps*scale
+        if error < -roundoff:
+            raise ArithmeticError('negative registered squared distance beyond roundoff')
+        return dict(B_registered_rms_mm=float(np.sqrt(max(0.,error)/self.weight)),
+                    B_rms_roundoff_scale_mm=float(np.sqrt(roundoff/self.weight)),
+                    B_unregistered_rms_mm=float(np.sqrt(max(0.,self.dd/self.weight)+self.mean_delta@self.mean_delta)),
+                    B_alignment_rotation_det=float(np.linalg.det(rot)),
+                    B_registration_area_A_mm2=self.weight)
+
+
+def _read_control(model, x, g, multipliers, fixed_residual, control, tolerance):
+    if control is None:
+        return {}
+    alpha = float(control['alpha_deg'])
+    theta = np.deg2rad(2*alpha)
+    direction = np.array([np.cos(theta),np.sin(theta)])
+    angular = np.array([-direction[1],direction[0]])
+    moment = model.q0+model.A@x
+    c = float(direction@moment)
+    s = float(angular@moment)
+    force = float(direction@multipliers[-2:])
+    values = dict(control_kind=control['kind'],control_alpha_deg=alpha,
+                  control_C_mm=c,control_S_mm=s,radial_force_N=force,
+                  torque_Nmm=float(2*c*(angular@multipliers[-2:])))
+    if control['kind']=='fixed':
+        return values
+    if control['kind']!='orientation' or not isinstance(control.get('active_zero'),(bool,np.bool_)):
+        raise ValueError('orientation controls require a boolean active_zero flag')
+    from amplitude_orientation import EqualitySystem
+    # Reference-dual norm on ker(G,S) for the interior. At the endpoint,
+    # use ker(G,A) plus the one-sided radial KKT force on the admissible ray.
+    ray = EqualitySystem(model,np.vstack((model.G,angular@model.A)))
+    radial_gradient = ray.project(direction@model.A)
+    compliance = float(radial_gradient@ray.tangent_solve(ray.reference,radial_gradient))
+    if not np.isfinite(compliance) or compliance<=0.:
+        raise ArithmeticError('singular reference compliance on the orientation ray')
+    force_tol = tolerance/np.sqrt(compliance)
+    active = bool(control['active_zero'])
+    dual = float(fixed_residual) if active else ray.residual(g)[0]
+    # The boundary tolerance is the activation distance in OrientationShell.
+    feasible = abs(s)<=1.e-10 and (abs(c)<=1.e-10 if active else c>=-1.e-10)
+    complementarity_ok = force>=-force_tol if active else True
+    violation = max(0.,-force)*np.sqrt(compliance) if active else 0.
+    values.update(active_zero=active, orientation_dual_residual=dual,
+                  orientation_kkt_dual_residual=float(np.hypot(dual,violation)),
+                  radial_compliance_mm_per_N=compliance,radial_force_tolerance_N=float(force_tol),
+                  complementarity_pass=bool(complementarity_ok),ray_feasible=bool(feasible),
+                  orientation_kkt_pass=bool(dual<=tolerance and feasible and complementarity_ok))
+    return values
+
+
+def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None,controls=None,tolerance=2e-5):
     start=time.time();geo=Q151Geometry.from_cache(Path(cache))
     u=np.arange(n_angle)*2*np.pi/n_angle
     records=[dict(U_J=0.,Um_J=0.,Ub_J=0.,min_area_ratio=float('inf')) for _ in states]
     gradients=[np.zeros(model.n) for _ in states]
+    controls = [None]*len(states) if controls is None else list(controls)
+    if len(controls)!=len(states):
+        raise ValueError('supply exactly one control description per readback state')
+    if not np.isfinite(tolerance) or tolerance<=0:
+        raise ValueError('stationarity tolerance must be positive')
+    reference_b = model.seed(0.,0.)
+    registration = [_Registration() for _ in states]
     for side in (1,-1):
         for chart in ('shoulder','cap'):
             qs,ws=quadrature(geo,chart,order)
@@ -74,8 +178,14 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None):
                 natural,mats=model.evaluation_design(chart,side,q,u)
                 natural=natural.reshape(-1,6,3)
                 weights=np.repeat(w,n_angle)*2*np.pi/n_angle
+                # Original shoulder knots and extra polar probes have zero
+                # integration weight. Use the natural A physical area for both
+                # the elastic integral and the material registration to B.
+                area_a = weights*np.linalg.norm(np.cross(natural[:,1],natural[:,2]),axis=1)
+                bpos = natural[:,0]+(mats[0]@reference_b).reshape(-1,3)
                 for index,x in enumerate(states):
                     current=natural+np.stack([(mat@x).reshape(-1,3) for mat in mats],axis=1)
+                    registration[index].update(bpos,current[:,0]-bpos,area_a)
                     r,fy=_metrics(natural,current,weights,model.h_mm)
                     dest=records[index]
                     for key,val in r.items():
@@ -90,8 +200,10 @@ def readback_many(model,states,cache,order=4,n_angle=256,checkpoint=None):
                 # A progress receipt, not a completed integration certificate.
                 Path(checkpoint).write_text(json.dumps(dict(status='incomplete',completed_side=side,
                     completed_chart=chart,states=len(states),elapsed_s=time.time()-start))+'\n')
-    for r,g in zip(records,gradients):
+    for r,g,x,reg,ctrl in zip(records,gradients,states,registration,controls):
         residual,multipliers=model._residual(g)
+        r.update(reg.result())
+        r.update(_read_control(model,x,g,multipliers,residual,ctrl,tolerance))
         r.update(face_peak_pct=max(r['outer_peak_pct'],r['inner_peak_pct']),
             face_vm_MPa=max(r['outer_vm_MPa'],r['inner_vm_MPa']),
             projected_gradient_dual_norm=float(residual),
