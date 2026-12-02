@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R220](results/R220-nonaxisymmetric-fixed-cuff-cap-levels-on-the-original-entire-deep-metric.md)：原全部1152深模板/59log窗上的一次固定真cuff域，真实非轴二次高度场加三次水平补偿使整个深域误差≤2.73278e−12，严格低于前场一点≥5.05763e−12；全帽仍由宏域限制，保持原标记g*与共同外二jet。
+
 - [R219](results/R219-a-signed-Fourier-reference-certifies-the-keep-collar-to-radius-261-over-1000.md)：原keep完整有号Fourier轨迹的连续双残差与有限误差稳定性给准确等距嵌入环至r=261/1000，全角Galerkin序列收敛；末角带>.00027675、全域法向νz>.7989476，深内域继续。
 
 - [R218](results/R218-the-exact-spatial-rim-extends-over-the-whole-outer-shoulder-cone.md)：R208同一真实空间共边精确延伸过整个原常坡肩，半径至.6190173221336065；全域等距、嵌入、完整二jet，角Jac>.39649、曲率≤.771615。内端必须重新匹配剩余肩，未借旧有限肩。
