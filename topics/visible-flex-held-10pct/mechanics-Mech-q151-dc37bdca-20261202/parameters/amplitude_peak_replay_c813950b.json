@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "scope": "Read-only location of the maximum absolute mid-surface principal strain on the archived compact and corrected native fields. No equilibrium solve.",
-  "source_ref": "b102dd4a6b5508985ad07a9351ff90d408b049c3",
+  "scope": "Only the saved 88ef75de native field is rescanned. Reconstruct all archived G4 and extrema axes by full SHA before evaluating membrane strains. The verified compact-field location is retained from the previous run.",
+  "source_ref": "1ea16e4fac6ecabf48499284ffe108a63d169b81",
   "parent_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
   "run_id": 46932471762,
   "artifact_id": 15647780086,
@@ -26,5 +26,8 @@
     "coefficients": 2254
   },
   "compact_peak_pct": 0.06556005285386754,
-  "native_peak_pct": 0.0655984127088935
+  "native_peak_pct": 0.0655984127088935,
+  "rerun_native_only": true,
+  "previous_peak_run_id": 46957811584,
+  "preserved_compact_source": "results/amplitude_c813950b/runs/46957811584/peak-H150h060-L24-a30-f0/compact_location.json"
 }
