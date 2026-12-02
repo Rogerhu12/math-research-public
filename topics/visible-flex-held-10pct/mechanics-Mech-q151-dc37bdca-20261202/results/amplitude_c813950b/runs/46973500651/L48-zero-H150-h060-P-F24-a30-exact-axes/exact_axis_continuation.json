@@ -1,0 +1,18 @@
+{
+  "stage": "verified_single_case_inputs",
+  "previous_run": 46961473814,
+  "previous_failure_sha256": "e399f9062d4843efc01ab4cd207791dce54061a4874df82b98fd0041ccf2aa6a",
+  "original_math_source": "b12c86175c1abcac29da3103269ece02bc61310f",
+  "restored_source": "0ab4425a2fcc0d7e9489e94eb380d4f6b076b1a1",
+  "unchanged_original_driver_sha256": "8502ba968c2c8fa5d883298fcfa12f3adf90e52a064e71941aab6bf95ce3e4f3",
+  "unchanged_original_parameters_sha256": "13662ba4718ff26c291f495f2e778edac9d7616db9d84fa8252501a15f464c33",
+  "source_field_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+  "previous_worker_grid": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+  "target_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "target_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "donor_path": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+  "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "bridge_sha256": "16685aafe3adf56c6a46539968172a1d1dd5d8c83d4cd5723120f4a7aac96d6d",
+  "derived_G6_helper_sha256": "e28355073032d7486ea51546813a494586ac66be4b2c7242fcd72417e082c421",
+  "retry_driver_sha256": "bed426514976419f76698d44e46f27406065b3739017e239673a68f31e8e3349"
+}

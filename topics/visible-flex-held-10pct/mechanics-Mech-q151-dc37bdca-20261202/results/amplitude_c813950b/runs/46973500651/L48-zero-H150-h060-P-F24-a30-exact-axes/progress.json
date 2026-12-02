@@ -1,0 +1,18 @@
+{
+  "run_id": "46973500651",
+  "source_commit": "f8d0125f9186440ea489885b6d94067229c2ff08",
+  "case": "H150-h060",
+  "level": "P-F24-L48x64-S16",
+  "mode": "transfer",
+  "label": "L48-zero-H150-h060-P-F24-a30-exact-axes",
+  "at_utc": "2026-12-02T22:34:32.421340+00:00",
+  "elapsed_s": 180.39831285700004,
+  "process_returncode": null,
+  "output_lines": 3,
+  "last_output": [
+    "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness",
+    "{\"stage\": \"verified_source\", \"elapsed_s\": 0.008554178999986561, \"peak_RSS_bytes\": 143073280}",
+    "{\"stage\": \"constructed_destination\", \"elapsed_s\": 62.09427485799998, \"peak_RSS_bytes\": 3445440512}"
+  ],
+  "status": "progress only; not acceptance"
+}

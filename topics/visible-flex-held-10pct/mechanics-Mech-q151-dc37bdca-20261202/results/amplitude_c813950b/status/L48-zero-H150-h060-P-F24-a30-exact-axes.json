@@ -2,10 +2,20 @@
   "run_id": "46973500651",
   "source_commit": "f8d0125f9186440ea489885b6d94067229c2ff08",
   "label": "L48-zero-H150-h060-P-F24-a30-exact-axes",
-  "stage": "start",
-  "at_utc": "2026-12-02T22:28:55.979033+00:00",
+  "stage": "progress",
+  "at_utc": "2026-12-02T22:34:32.461887+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "derived_G6_software_check.json": "a58e9f5dfec601f189ca53716a33f1597d65bac92882b742a322f17b80208c25",
+    "exact_axis_continuation.json": "963d3975f9a3d793424228da1fc0e58692a4d0c7cc802156ae4dd7182c0d81b5",
+    "pilot.json": "2c6c44b876f69c547e0c0a6cd85867692ae73ca9ce101e78b171586e6074a177",
+    "progress.json": "5d7f9d543db75fe09b198359561f4f3d90759e3ecf3b06aaf8f4622cc624ba7e"
+  },
+  "copied_small_files": [
+    "derived_G6_software_check.json",
+    "exact_axis_continuation.json",
+    "pilot.json",
+    "progress.json"
+  ]
 }

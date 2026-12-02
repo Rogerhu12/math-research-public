@@ -1,0 +1,91 @@
+{
+  "source": {
+    "run": "46932471762",
+    "commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+    "level": "P-F24-L24x32",
+    "direction": "from_A",
+    "receipt": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+    "receipt_sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+    "artifact_id": 15647780086,
+    "artifact_zip_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+    "state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+    "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+  },
+  "provenance": {
+    "run_id": "46973500651",
+    "source_commit": "0ab4425a2fcc0d7e9489e94eb380d4f6b076b1a1",
+    "script_sha256": {
+      "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+      "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+      "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+      "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+      "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+      "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "scripts/amplitude_l48_zero_pilot_c813950b.py": "8502ba968c2c8fa5d883298fcfa12f3adf90e52a064e71941aab6bf95ce3e4f3",
+      "scripts/resume_amplitude_native_c813950b.py": "e55d5f1b4f4f904baddadb1bf4012a3c592178eb6d82aacbae120b5ecdc1e506",
+      "scripts/amplitude_native_reference_c813950b.py": "0f8bf5450462d99ed2a5f2b2d85ef70bbc68ede4b5a207d01d4cf7e40d9cf709"
+    },
+    "parameter_sha256": {
+      "amplitude_l48_zero_pilot_c813950b.json": "13662ba4718ff26c291f495f2e778edac9d7616db9d84fa8252501a15f464c33"
+    },
+    "input_sha256": {
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "units": {
+      "length": "mm",
+      "energy": "J",
+      "torque": "N mm",
+      "strain": "percent"
+    },
+    "natural": "A",
+    "support": "six global rigid gauges; no pointwise displacement constraints"
+  },
+  "source_state": {
+    "file": "H150-h060_P-F24-L24x32_a30_from_A_f0.00000000.npy",
+    "sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+    "coefficients": 2254
+  },
+  "source_mesh": {
+    "name": "P-F24-L24x32",
+    "order": 2,
+    "n_meridian": 24,
+    "n_angular": 32,
+    "quad": 4,
+    "source_stride": 4,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "mesh": {
+    "name": "P-F24-L48x64-S16",
+    "n_meridian": 48,
+    "n_angular": 64,
+    "quad": 4,
+    "source_stride": 16,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "control_n_angle": 1024,
+    "gauge_n_angle": 1024,
+    "coefficients": 9070
+  },
+  "scope": "single conditioned zero-harmonic field, continued from the archived from-A shape",
+  "domain_note": "positive cap radius starts at 1e-9 model units; no exact azimuth symmetry imposed",
+  "stage": "constructed_destination",
+  "elapsed_s": 62.09427485799998,
+  "peak_RSS_bytes": 3445440512,
+  "offload": {
+    "csr_sha256": "08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e",
+    "csr_nbytes": 1275248644,
+    "compressed_bytes": 523016718,
+    "stored_as": "compact-J-08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e.npz"
+  }
+}
