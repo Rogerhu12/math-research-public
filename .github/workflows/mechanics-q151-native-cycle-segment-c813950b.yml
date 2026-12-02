@@ -34,9 +34,6 @@ on:
     branches: [main]
     paths:
       - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_native_cycle_launch_c813950b.json
-  schedule:
-    - cron: '27 19 2 12 *'
-    - cron: '32 19 2 12 *'
 permissions:
   contents: write
   actions: read
