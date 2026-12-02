@@ -473,7 +473,7 @@
         "native_source_commit": "3113481806aa69944447f742b4eb166532e0c4b0",
         "status": "First native zero-amplitude state and G4/G6 audit completed; remaining saved states continue. First state has finite-space stationarity and positive fixed-q critical tangent, but no spatial convergence acceptance.",
         "first_native": {
-          "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-first-native/first_native.json",
+          "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-first/first_native.json",
           "receipt_sha256": "f45c3828621e1a494199c69b900b91010a219b87ec0439fb12e062bf8c843065",
           "state_sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
           "artifact_id": 15641571684,
