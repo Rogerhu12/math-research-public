@@ -6,7 +6,7 @@ from pathlib import Path
 
 import numpy as np
 from scipy.integrate import solve_bvp, solve_ivp
-from scipy.interpolate import CubicSpline
+from scipy.interpolate import CubicSpline, CubicHermiteSpline
 
 import march
 
@@ -106,9 +106,19 @@ class Problem:
         f,fs,_,_,h0 = self.central
         length = 2*np.pi/(3 if sector else 1)
         du = length/nodes
-        S = self.four.matrices((np.arange(nodes)+.5)*du)[0]
-        b,h = S@ys[:n],h0*np.exp(S@ys[n:])
-        omega = du*np.column_stack((f*h,-f*b,np.full(nodes,fs)))
+        def angular_velocity(shift):
+            S=self.four.matrices((np.arange(nodes)+shift)*du)[0]
+            b,h=S@ys[:n],h0*np.exp(S@ys[n:])
+            return np.column_stack((f*h,-f*b,np.full(nodes,fs)))
+        splits=1
+        if getattr(self.a,"center_order",2)==4:
+            off=np.sqrt(3)/6
+            lo,hi=angular_velocity(.5-off),angular_velocity(.5+off)
+            alpha,beta=(3+2*np.sqrt(3))/12,(3-2*np.sqrt(3))/12
+            omega=du*np.stack((alpha*lo+beta*hi,beta*lo+alpha*hi),axis=1).reshape(-1,3)
+            splits=2
+        else:
+            omega=du*angular_velocity(.5)
         d = np.linalg.norm(omega,axis=1)
         M = hat(omega); M2 = M@M; eye = np.eye(3)
         sinc = np.sinc(d/np.pi)
@@ -118,9 +128,9 @@ class Problem:
         J = eye+cosc[:,None,None]*M+sincc[:,None,None]*M2
         P,C = np.zeros(3),eye
         rows = []
-        for rot,delta in zip(R,J[:,:,1],strict=True):
-            if not sector: rows.append(np.r_[P,C[:,0],C[:,1],C[:,2]])
-            P,C = P+f*du*(C@delta),C@rot
+        for i,(rot,delta) in enumerate(zip(R,J[:,:,1],strict=True)):
+            if not sector and i%splits==0: rows.append(np.r_[P,C[:,0],C[:,1],C[:,2]])
+            P,C = P+f*(du/splits)*(C@delta),C@rot
         if sector:
             ax = np.array([C[2,1]-C[1,2],C[0,2]-C[2,0],C[1,0]-C[0,1]])/2
             invariants=[(np.trace(C)-1)/2+.5,P@ax/f]
@@ -203,6 +213,9 @@ def main():
     parser.add_argument("--rms",action="store_true",help="Fix the actual central label radius and solve for the two-end load scalar")
     parser.add_argument("--eta",type=float,default=1.);parser.add_argument("--offset",type=float,default=.3167)
     parser.add_argument("--tol",type=float,default=3e-5);parser.add_argument("--maxnodes",type=int,default=513)
+    parser.add_argument("--center-order",type=int,choices=(2,4),default=2)
+    parser.add_argument("--save-states",action="store_true")
+    parser.add_argument("--warm-dir",type=Path)
     parser.add_argument("--price",type=float,nargs="+",help="Store physical fields only for the selected accepted amplitudes")
     parser.add_argument("--amplitudes",type=float,nargs="+",default=[.002,.01,.04,.08,.15,-.002,-.01,-.04,-.08,-.16])
     a=parser.parse_args()
@@ -219,13 +232,39 @@ def main():
     def save():
         dest=a.out/"receipt.tmp"
         dest.write_text(json.dumps(info,allow_nan=False)+"\n");dest.replace(a.out/"receipt.json")
-    accepted={}
+    accepted={};warm={}
+    if a.warm_dir is not None:
+        for path in sorted(a.warm_dir.glob("state-*.npz")):
+            with np.load(path,allow_pickle=False) as z:
+                if (str(z["metric"])!=metric or float(z["extent"])!=a.extent or
+                        bool(z["rms"])!=a.rms or float(z["eta"])!=a.eta):
+                    raise ValueError("foreign BVP checkpoint")
+                warm[float(z["A"])]=path
+        if not warm:raise ValueError("no literal input states")
+    basegrid=grid
     for i,amp in enumerate(a.amplitudes):
         sign=float(np.sign(amp));problem.amp=amp
         prev=accepted.get(sign)
+        grid=basegrid
         state=zero if prev is None else prev.sol(grid)
+        loadpar=None
+        if amp in warm:
+            path=warm[amp]
+            with np.load(path,allow_pickle=False) as z:
+                m=int(z["modes"]);old=1+2*m
+                if m>a.modes:raise ValueError("warm projection truncates input")
+                grid=np.unique(np.r_[grid,z["x"]])
+                v=CubicHermiteSpline(z["x"],z["y"],z["dy"],axis=1)(grid)
+                loadpar=z["par"].copy()
+                state=np.zeros((4*problem.n,len(grid)))
+                for k in range(4):
+                    target=state[k*problem.n:(k+1)*problem.n]
+                    source=v[k*old:(k+1)*old]
+                    target[:1+m]=source[:1+m]
+                    target[1+a.modes:1+a.modes+m]=source[1+m:]
+            print(json.dumps(dict(A=amp,warm_state=march.sha(path),from_modes=m,initial_nodes=len(grid))),flush=True)
         if a.rms:
-            params=[amp] if prev is None else prev.p.copy()
+            params=loadpar if loadpar is not None else ([amp] if prev is None else prev.p.copy())
             def field(p,y,param):return problem.rhs(p,y)
             def jac(p,y,param):return problem.jac(p,y),np.zeros((len(y),1,len(p)))
         else:
@@ -244,6 +283,13 @@ def main():
         info["trials"].append(trial);print(json.dumps(trial),flush=True);save()
         if not sol.success:continue
         accepted[sign]=sol
+        if a.save_states:
+            dest=a.out/f"state-{i}.npz"
+            tmp=dest.with_suffix(".tmp.npz")
+            np.savez_compressed(tmp,metric=metric,extent=a.extent,eta=a.eta,rms=a.rms,modes=a.modes,
+                                A=amp,x=sol.x,y=sol.y,dy=sol.yp,par=np.array([]) if sol.p is None else sol.p)
+            tmp.replace(dest)
+            print(json.dumps(dict(A=amp,state=march.sha(dest),modes=a.modes)),flush=True)
         if a.price is None or amp in a.price:
             problem.positions(sol,amp,i,info);save()
     if not info["positions"]:raise RuntimeError("no physical BVP continuation converged")
