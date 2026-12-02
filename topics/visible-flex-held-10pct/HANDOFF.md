@@ -4,8 +4,8 @@
 
 ## 授权、规则与读头
 
-- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **ada0d3d0c5e097c39c492de3ca1687ff59f0858e**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头28c4e651…的双README差异为空。
-- 私库实际pull读头 **18d4c065f17b436b128224b6410e6b6008020f21**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
+- 2026-12-02 已真实部分clone/sparse及pull双仓。公开读头 **4b2a134e12fcd87843613d787a9ea1e2d02dddbd**；根blob **7995ed481ede27c17bd5bc67b80604612403a328**、题blob **97184886944bc839ebc52d95162523125f9608c8**；与前读头ada0d3d0c…的双README差异为空。
+- 私库实际pull读头 **393d228512d8b53e59dedaea10240d81e2ae7bd9**；根blob **ed9da425aff9f33396e31bb43abfdf086c20f3f7**未变，本题README不存在。QUEUE新认领已普通推送 **96c379ff9d1cb1e5c49e7f9c37bad228d0cd71b5**；全部非快进均立即rebase再推，规则差异为空。
 - 已读全部根/题规则、母题定义、H/open/当前log及相关notes；采用含反射材料δmat及.1D reach。正常main写、不force；每pull检查双README，每条结论推送；令牌仅CLI环境；子代理gpt-6.2-astra/ultra；可再生数组不入Git。
 - 本轮接手、文献和晚返回入口见[续接记录](notes/2026-12-02-980f70e5-resumption.md)。[完整前会话H](https://github.com/Rogerhu12/math-research-public/blob/5932a317e4b9b8381bd3251de999adcb4bfde3a5/topics/visible-flex-held-10pct/HANDOFF.md)保全原授权/中断及旧链来源；不重复已付原根。
 
@@ -43,4 +43,6 @@
 
 **R182强肩同场全几何**：[证明](results/R182-strong-spectral-shoulder-geometry-and-metric.md)给同一bdd45975…张量598272闭盒零失败、Dsh<2.979715291191、G>.2991845659030225、K<3.347、support>.4562197，固定物理g误差<5.180770e−9。允许候选Gmin=.2990仍须新肩/全帽同场验证；未借来当闭面。
 
-本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原工件只恢复到同scratch的 `held10-cache`。已实读RK128、四代40与新977晚返回，后继从新原场继续；运行success不等同科学验收。本轮逐次重推pull读bcdaf7f52、868504ccb、0fa27a35c、b002ae07f、809490e46、d1291189c、7f55231d46，双README均无差。2026-12-02 08:26–08:35实际双pull：公开d1291189c、私库先抓1b8ad4f324后于18d4c065f1完成快进，双README均未变。私库一次merge进程被signal9终止后清本次遗留空锁、改稀疏索引即重试成功，QUEUE状态未丢。2026-12-02约09:00宿主整体换新，运行中数组与未推文件丢失。已从对话原始输出恢复待推证明/源/科学SHA，正在重建实际数组；这不算新研究结论或科学失败。公开重新部分clone/pull ada0d3d0c，双README仍原blob，私库同步恢复中。下一双pull不晚2026-12-02 09:55 UTC。
+本轮源树 `/workspace/scratch/4d0141167f63/held10-public`，私库 `held10-private`，原数组 `held10-cache`/`held10-work`。历次读头和恢复细节保存在[09:10 H](https://github.com/Rogerhu12/math-research-public/blob/8134163d5/topics/visible-flex-held-10pct/HANDOFF.md)。约09:00执行主机整体换新，已推内容完整；未推小源从实读输出恢复，原数组按冻结输入重建，不另计研究结论。公开重拉后非快进立即rebase到5928848428再推成功；私库重拉393d228512且QUEUE认领完整，双仓README仍原blob。强场原环已逐字重建，肩和源在恢复，深核与全45列转Actions分段保存。下一双pull不晚2026-12-02 09:55 UTC。
+
+**原物理切口精度**：[完整端口复验](notes/2026-12-02-980f70e5-physical-cut-graph-precision.md)重算全部98×32物理行列，保持两原根/完整jet。RK64→128归一坡层差由旧.000448667488降为高精9.174988011e−6，仍正；原动量比例组装的舍入只影响物理坡<4.05e−13。四个原根由`held10-980f70e5-four-chart-physical.yml`复演并保存全T；不重求旧非线性根，尚不冒完整RK极限。
