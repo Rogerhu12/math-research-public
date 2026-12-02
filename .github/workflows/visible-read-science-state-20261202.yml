@@ -56,6 +56,10 @@ jobs:
                   for item in level['loads']:
                       print('RECOVERED_ACTUAL_LOAD '+json.dumps(dict(key=key,degree=level['degree'],load=item['load'],coefficients=item['coefficients']),separators=(',',':')),flush=True)
                   continue
+              elif rec['select']=='common_final':
+                  level=max(doc['levels'],key=lambda x:x['degree'])
+                  value={k:v for k,v in doc.items() if k!='levels'}
+                  value['level']={k:level[k] for k in ('degree','material_coefficients','coefficients','holdout')}
               elif rec['select']=='whole':
                   value=doc
               else:raise ValueError('unknown selector')

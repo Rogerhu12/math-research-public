@@ -66,3 +66,11 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及实际可计算�
 新[105长帽参考](results/R938-a-thick-longer-reference-passing-every-positive-waist-window.md)已证初reach≥.235/D<2.35及整类正腰窗口必要条件通过。最终h=.135、q=A(21r⁵−35r⁶+15r⁷)，此前280只是未运行提案。新全Gauss/整圈位姿实际求解用真实slow .125，不固定传播帧冒XYZ导数；独立径导、全三Gram/曲率/缝及三网十时均保留。Poisson钟和自由极区为并行真实新输入，首模不当全族。
 
 只读档401已定位并用curl恢复，科学0；原35.88s两端场只读取错误再修，不重跑。所有未完成量词仍按前文。
+
+## 2026-12-02：真实接续进入加权闭皮及自由极
+
+新[实际note](notes/2026-12-02-actual-constrained-skin-common-material-and-moment-cap.md)记录：合法四中心将全有限皮reach/D升至.095448989但仍未过.1，接真实新critical[744,843]加权抬升；完整weighted全胞公式和有限到连续全薄层转移已证明，仍须真正共同g和全时宏流。源不重原r扫描。
+
+105全Gauss实际终Gram15.1495、Gauss28.20、XYZ缝.863，虽端II约4e−14仍失败；接[自由整个极盘](results/R938-a-free-regular-polar-field-and-the-global-cap-compatibility-criterion.md)联合全Gauss，不再固定helical位姿。[Poisson真球极首模](results/R938-a-Poisson-oval-clock-and-the-regular-pole-transfer-of-its-first-mode.md)为并行新初g，不把首模当有限幅。新共同X d3全系数也未合，真实40阶终Gram.0374、六系数非零；接真N/D非轴参考/核诊断，不盲加同参数。
+
+旧两端实档已读出mode4最大BVP节点错误和已冻结par/q/x，只修实际线性极算子，不重原形拟合。真实62/.036全球Gram证书独立跑，只单态不代表本题。

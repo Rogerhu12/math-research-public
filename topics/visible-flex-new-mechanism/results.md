@@ -78,3 +78,9 @@
 - **2026-12-02 / R938（已证明）**：[全正腰窗通过的厚长参考](results/R938-a-thick-longer-reference-passing-every-positive-waist-window.md)。初reach≥.235、D<2.35，真实beta(5,3)尾避开整类已证腰窗必要障碍；全Gauss/全时帽仍开。[可行内中心与完整皮面法速度](results/R938-admissible-interior-skin-centers-and-the-full-surface-normal-velocity.md)给保原带jets/全D的添心域、实体表示与真实法速度，仍须厚度拓扑及同g流。
 
 - **2026-12-02 / 实际完整几何与全方程（未通过）**：[62阶较大载荷及全Whitney skin](notes/2026-12-02-actual-larger-cayley-and-complete-skin.md)。固定g小载误差平台、宏载薄且失配；rank4完整细皮面reach/D=.08355，接已存最差胞而不重扫。独占/内部重叠费用、全部hash和必要状态均保。
+
+- **2026-12-02 / R938（已证明）**：[可行加权中心的连续抬升与全闭皮面幂胞](results/R938-continuously-lifting-admissible-weighted-skin-centers.md)，[有限全几何转移到真实连续带](results/R938-transferring-complete-finite-skin-geometry-to-the-continuous-material-ribbon.md)。分别给零初变化冗余混合、合法增权、真正weighted reach/拓扑及连续误差薄层，不替代共同g流。
+
+- **2026-12-02 / R938（已证明）**：[Poisson标记腰钟与真实正则极首模](results/R938-a-Poisson-oval-clock-and-the-regular-pole-transfer-of-its-first-mode.md)、[自由Hopf极盘及全帽匹配准则](results/R938-a-free-regular-polar-field-and-the-global-cap-compatibility-criterion.md)。全时腰同g/同终标记、真球极Robin、极盘Gauss恒等及完整Gauss–Codazzi/角ODE位姿闭合均明确，实际全族仍须解。
+
+- **2026-12-02 / 实际返回（未完成）**：[四中心真实修复、全N矩帽和共同时间材料](notes/2026-12-02-actual-constrained-skin-common-material-and-moment-cap.md)：有限全皮reach/D=.09545，旧105端II虽合而Gauss/XYZ失配，共同X d3未合；各真续态/费用/hash保留，后继直接读实际状态。

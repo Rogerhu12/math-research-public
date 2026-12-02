@@ -1,0 +1,23 @@
+{
+  "identity": "A whole-material Gram enclosure for the actual fixed degree62 load .036 Cayley state",
+  "source_commit": "44b43c966a22f23101c444413c265a4c7b1a72ad",
+  "source_git_blob": "d1cee6150169a977bb7e2225bd28f4f04f767dc6",
+  "dependency_blobs": {
+    "scripts/r935_the_isolated_13_26_39_52_fourth_order_cap_transfer.py": "b90175a7a6b7a4712819f97aafe05bddd70b001f"
+  },
+  "received": {
+    "run": 46883669744,
+    "job": 143469050015,
+    "artifact": 15603934680,
+    "bytes": 371342,
+    "sha256": "b8e6931f7c0e9946a11ce4369ae06074fa0bae34c3d034afd4310e12e4ecf97e",
+    "summary_sha256": "0b933cbf3224dac8bf637363958b32feb3c5cf39836fb41bcca2335d1645f416"
+  },
+  "search": {
+    "state_bound": {
+      "degree": 62,
+      "load": 0.036
+    }
+  },
+  "scope": "Read one paid-for complete rotation coefficient state only; no nonlinear fit. Rational latitude and trigonometric inputs, exact dyadic Legendre enclosures, explicit floating contraction error, original sqrt-octic C1 envelope, whole sphere Bernstein net and Hodge Green L1 bound. This gives a single-state global Gram bound if it succeeds, not an all-time thick macro flex."
+}

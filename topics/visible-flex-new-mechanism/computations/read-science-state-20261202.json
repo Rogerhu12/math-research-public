@@ -1,19 +1,12 @@
 {
-  "identity": "Read-only recovery of already computed physical states; no scientific fit or scan",
+  "identity": "Read-only recovery of the new actual rational-time last coefficient state",
   "artifacts": {
-    "two-ended": {
-      "id": 15603550388,
-      "bytes": 1938,
-      "sha256": "5a9a38163cf34a5fcc69bdf01a256cd9f0162016a4afa6d81569621b181b989f",
-      "summary_sha256": "2443b1cab48fe3524830ef8f5b97e1d474874fd620cdc52376f5078f67b6179d",
-      "select": "whole"
-    },
-    "cayley62": {
-      "id": 15603934680,
-      "bytes": 371342,
-      "sha256": "b8e6931f7c0e9946a11ce4369ae06074fa0bae34c3d034afd4310e12e4ecf97e",
-      "summary_sha256": "0b933cbf3224dac8bf637363958b32feb3c5cf39836fb41bcca2335d1645f416",
-      "select": "all_highest_individual"
+    "common-final": {
+      "id": 15608487021,
+      "bytes": 56515,
+      "sha256": "fffe4ebbea0caec1555a6d56dd44871bc36fbc94f2b368bac1d24ed389569b8c",
+      "summary_sha256": "63505abd749d43dd084db0c52080875b3da93b8707b7374bcfaf16870dbab7b8",
+      "select": "common_final"
     }
   }
 }
