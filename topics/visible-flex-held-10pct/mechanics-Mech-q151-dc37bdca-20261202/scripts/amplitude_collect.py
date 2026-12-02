@@ -56,7 +56,9 @@ def load_runs(files):
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
         doc = json.loads(p.read_text())
-        if p.name=="run.json" and doc.get("stage") in ("start","finish") and "hashes" in doc:
+        if p.name=="readback_algorithm_audit.json" and "B_registered_rms" in doc and "orientation_KKT" in doc:
+            continue
+        if p.name=="run.json" and doc.get("stage") in ("start","progress","finish") and "hashes" in doc:
             continue
         if "records" not in doc and "readback" in p.name and "states" in doc and doc.get("status") in ("complete","incomplete"):
             continue
@@ -75,7 +77,7 @@ def load_runs(files):
         archive_sha = None
         if archive.is_file() and archive != p:
             manifest = json.loads(archive.read_text())
-            if manifest.get("stage")=="finish" and manifest.get("run_id")==src["run_id"]:
+            if manifest.get("stage") in ("finish","progress") and manifest.get("run_id")==src["run_id"]:
                 if manifest["hashes"].get(p.name) != raw_sha:
                     raise ValueError(f"Cloud archive hash mismatch in {p}")
                 archive_sha = digest(archive)
