@@ -78,12 +78,14 @@ def stage_sealed_cycle(out,states,dest,case,level,run,source,label):
                     for value in witness.values())):
             raise ValueError('Sealed quadrature witness and segment identity differ')
         migration_hash=segment.get('phase_migration_sha256')
-        if bool(migration_hash)!=('phase_migration.json' in declared):
+        has_migration='phase_migration.json' in declared
+        transitions=journal.get('numerical_source_transitions') or []
+        if (bool(transitions)!=has_migration or
+                (migration_hash and (not has_migration or migration_hash!=declared['phase_migration.json']))):
             raise ValueError('Sealed phase migration membership differs')
-        if migration_hash:
-            transitions=journal.get('numerical_source_transitions') or []
-            if (migration_hash!=declared['phase_migration.json'] or not transitions or
-                    json.loads((root/'phase_migration.json').read_bytes())!=transitions[-1]):
+        if has_migration:
+            # Later segments inherit the epoch witness without repeating the source change.
+            if json.loads((root/'phase_migration.json').read_bytes())!=transitions[-1]:
                 raise ValueError('Sealed phase migration and trajectory lineage differ')
     prefix=journals[0].name.removesuffix('_checkpoint.json')
     source_json=[journals[0]]
