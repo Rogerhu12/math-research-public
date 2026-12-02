@@ -94,9 +94,47 @@ def save(fig,path):
     return path
 
 
+def single_fixed_case_energy(group, out, frame_label):
+    size, h, alpha = group[0]["size"], group[0]["h_mm"], group[0]["alpha_deg"]
+    fig, axes = plt.subplots(1, 3, figsize=(11, 4.45), sharex=True)
+    fig.text(.077, .96, f"{size}  ·  Fixed-amplitude shell energy", fontsize=17, fontweight="bold", va="top")
+    phase = rf"$h={h:g}$ mm   ·   $\alpha={alpha:g}^\circ$   ·   {frame_label}"
+    fig.text(.077, .856, phase, fontsize=10)
+    levels = sorted({(r["level_order"], r["level"]) for r in group})
+    palette = plt.get_cmap("tab10")
+    handles = []
+    for index, (order, level) in enumerate(levels):
+        color = palette(index % 10)
+        marker = ("o", "s", "^", "v")[index % 4]
+        label = level.rsplit("-L", 1)[-1].replace("x", " × ")
+        handles.append(handle(color, label, marker=marker, ls="--", filled=False))
+        rows = sorted((r for r in group if r["level_order"]==order), key=lambda r:-r["fraction"])
+        for ax, key in zip(axes, ENERGY):
+            trace(ax, rows, "fraction", key, color, marker=marker)
+    for ax, key in zip(axes, ENERGY):
+        ax.set_title(ENERGY[key], fontsize=12)
+        ax.set_xlabel(r"$C/C_0$")
+        ax.set_xlim(1.03, -.03)
+        ax.set_xticks([1, .75, .5, .25, 0])
+        ax.yaxis.set_major_locator(MaxNLocator(5, min_n_ticks=3))
+        ax.set_ylabel("Energy (J)")
+    fig.legend(handles=handles, loc="upper right", bbox_to_anchor=(.976,.924),
+               borderaxespad=0, ncol=min(len(handles), 4))
+    if all(r["spatial_check"]!="observables_pass" for r in group):
+        status = "All curves are spatially unresolved."
+    else:
+        status = "Open symbols and dashed segments mark unresolved spatial checks."
+    fig.text(.077, .05, status+" Each mesh shows one sampled state per amplitude from the two continuations.", fontsize=9)
+    fig.subplots_adjust(left=.077, right=.981, top=.74, bottom=.21, wspace=.42)
+    return save(fig, out/f"amplitude_energy_{size}.png")
+
+
 def energy_figures(rows,out,frame_label):
     paths = []
-    candidates = (r for r in rows if r["branch"]=="fixed" and r["selected_for_plot"]=="True")
+    candidates = [r for r in rows if r["branch"]=="fixed" and r["selected_for_plot"]=="True"]
+    observed = {(r["size"],r["h_mm"],r["alpha_deg"]) for r in candidates}
+    if len(observed)==1:
+        return [single_fixed_case_energy(candidates,out,frame_label)]
     cases = finest(candidates,("size","h_mm","alpha_deg"))
     for size in sorted({k[0] for k in cases}):
         thickness = sorted({k[1] for k in cases if k[0]==size})
