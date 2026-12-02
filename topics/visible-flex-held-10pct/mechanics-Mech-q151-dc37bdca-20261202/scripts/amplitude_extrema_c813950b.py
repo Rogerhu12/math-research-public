@@ -93,8 +93,8 @@ def stage_diff(a,b,gate):
             change={k:(abs(u[k]-v[k])/abs(v[k]) if abs(v[k])>limit else None)
                     for k in ("delta_U_J","delta_Um_J","delta_Ub_J")}
             checks.append(dict(relative_changes=change,
-                min_max_split_pass=all(z is not None and z<=gate for z in change.values())
-                    and v["delta_U_J"]>limit and max(u["split_closure_error_J"],v["split_closure_error_J"])<=limit))
+                min_max_split_pass=bool(all(z is not None and z<=gate for z in change.values())
+                    and v["delta_U_J"]>limit and max(u["split_closure_error_J"],v["split_closure_error_J"])<=limit)))
         out["adjacent_pair_split_comparison"]=dict(counts=[len(pairs_a),len(pairs_b)],pairs=checks,
                 pass_gate=bool(checks) and len(pairs_a)==len(pairs_b) and all(x["min_max_split_pass"] for x in checks))
     return out
