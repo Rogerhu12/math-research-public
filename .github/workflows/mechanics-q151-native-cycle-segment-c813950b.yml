@@ -26,6 +26,14 @@ on:
         description: Project-relative passed QA receipt for a manually requested strict zero-alias cycle
         required: false
         type: string
+      grid_donor:
+        description: Optional project-relative original cap rule receipt for the predecessor grid
+        required: false
+        type: string
+      grid_donor_sha256:
+        description: Required SHA-256 when specifying a cap rule receipt
+        required: false
+        type: string
       resume_run_id:
         description: Previous segment run containing the verified trajectory artifact
         required: false
@@ -51,6 +59,8 @@ jobs:
       CYCLE_LEVEL: ${{ inputs.level }}
       CYCLE_STEP: ${{ inputs.step_deg }}
       CYCLE_OPTIONS: ${{ inputs.options }}
+      MANUAL_GRID_DONOR: ${{ inputs.grid_donor }}
+      MANUAL_GRID_DONOR_SHA256: ${{ inputs.grid_donor_sha256 }}
       MANUAL_CYCLE_QA: ${{ inputs.software_check_receipt }}
       RESUME_ID: ${{ inputs.resume_run_id }}
       SOURCE_REF: ${{ inputs.source_ref }}
@@ -119,7 +129,26 @@ jobs:
           mkdir -p "$work/bundle" "$work/frozen" "$work/cache"
           if [ -n "${Q151_LAUNCH_PARAMETER_PATH:-}" ]; then cp "$Q151_LAUNCH_PARAMETER_PATH" "$work/bundle/launch_request.json"; fi
           cp "$TASK/scripts/amplitude_cycle_segment_c813950b.py" "$work/segment.py"
+          cp "$TASK/scripts/amplitude_exact_axes_bridge_c813950b.py" "$TASK/scripts/amplitude_restore_cap_axes_c813950b.py" "$work/"
           python "$work/segment.py" prepare --root "$work/bundle"
+          python - <<'PYCODE'
+          import hashlib,json,os,re
+          from pathlib import Path
+          env=os.environ
+          reqpath=env.get("Q151_LAUNCH_PARAMETER_PATH")
+          request=json.loads(Path(reqpath).read_text()) if reqpath else {}
+          name=request.get("grid_donor") or env.get("MANUAL_GRID_DONOR")
+          digest=request.get("grid_donor_sha256") or env.get("MANUAL_GRID_DONOR_SHA256")
+          if name or digest:
+              base=Path(env["TASK"]).resolve()
+              path=(base/name).resolve() if name else base
+              if (not path.is_relative_to(base/"results") or path.suffix!=".json" or
+                      not re.fullmatch("[a-f0-9]{64}",digest or "") or
+                      hashlib.sha256(path.read_bytes()).hexdigest()!=digest):
+                  raise ValueError("Incorrect archived native cap rule parameter identity")
+              with open(env["GITHUB_ENV"],"a") as f:
+                  f.write("Q151_GRID_DONOR="+str(path)+"\nQ151_GRID_DONOR_SHA256="+digest+"\n")
+          PYCODE
           echo "WORK=$work" >> "$GITHUB_ENV"
           echo "BUNDLE=$work/bundle" >> "$GITHUB_ENV"
           echo "FROZEN=$work/frozen/$TASK" >> "$GITHUB_ENV"
@@ -191,5 +220,6 @@ jobs:
             ${{ runner.temp }}/q151-segment/bundle/launch_request.json
             ${{ runner.temp }}/q151-segment/bundle/out/*.json
             ${{ runner.temp }}/q151-segment/bundle/states/*.npy
+            ${{ runner.temp }}/q151-segment/bundle/quadrature/*
           retention-days: 14
           if-no-files-found: warn
