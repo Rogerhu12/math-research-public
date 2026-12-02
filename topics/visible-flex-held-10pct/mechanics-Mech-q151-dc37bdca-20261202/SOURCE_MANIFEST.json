@@ -1170,6 +1170,21 @@
       },
       "note": "notes/AMPLITUDE_TWO_THICKNESS_COMPETITORS_4f20805d.md",
       "scope": "324 frozen field pairs: exact h and h^3 reweighting, not new equilibria. All 23 numerical CSV columns reproduce locally. H010 5 and 10 degree candidates exceed the accepted same-control F_alpha energies, so global-minimum interpretation is rejected."
+    },
+    "F90_feasible_path_local": {
+      "note": "notes/F90_FEASIBLE_PATH_4f20805d.md",
+      "reader_source_commit": "35d255ef41e045bebf48fd1744910cd1f1743e28",
+      "reader_sha256": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+      "source_document_sha256": "8b54ed5c682345e0ce69958634836b221b84222c9744acec9fae6cd5bee2d65b",
+      "summary": "results/F90_fixed_path_4f20805d_summary.json",
+      "complete_compressed_document": "results/F90_fixed_path_4f20805d.json.gz",
+      "segments": "results/F90_fixed_path_4f20805d_segments.csv",
+      "same_fields_thickness": "results/F90_same_fields_thickness_4f20805d.json",
+      "actual_elapsed_seconds": 264.7856,
+      "actual_peak_RSS_KiB": 433976,
+      "new_equilibrium_solves": 0,
+      "accepted_complete_physical_case": false,
+      "scope": "Two finite-quadrature continuous-t no-rise comparisons to their own F90. Primary combined spatial membrane gate and strict comparison to the accepted reference remain false; same-fields reweighting is not per-thickness relaxation."
     }
   }
 }
