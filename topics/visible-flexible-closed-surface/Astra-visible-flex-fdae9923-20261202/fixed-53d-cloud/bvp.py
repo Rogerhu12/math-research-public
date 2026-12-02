@@ -101,6 +101,11 @@ class Problem:
             res[i+n:i+2*n,i+n:i+2*n] = -project((F.D@b)/hs+2*fs*L/hs)*sp/f
         return res
 
+    def angular_shape(self,ys,S,side,p):
+        _,_,_,_,h0=self.values(side,p)
+        b,y=np.split(ys,2)
+        return S@b,h0*np.exp(S@y)
+
     def center(self,ys,nodes,sector,with_radius=False):
         n = self.n
         f,fs,_,_,h0 = self.central
@@ -108,7 +113,7 @@ class Problem:
         du = length/nodes
         def angular_velocity(shift):
             S=self.four.matrices((np.arange(nodes)+shift)*du)[0]
-            b,h=S@ys[:n],h0*np.exp(S@ys[n:])
+            b,h=self.angular_shape(ys,S,1,0.)
             return np.column_stack((f*h,-f*b,np.full(nodes,fs)))
         splits=1
         if getattr(self.a,"center_order",2)==4:
@@ -168,8 +173,7 @@ class Problem:
         for side,chart in enumerate((5,0)):
             def geom(p):
                 f,fs,K,sp,h0 = self.values(side,p)
-                b,y = np.split(np.split(sol.sol(p),2)[side],2)
-                bs,hs = S@b,h0*np.exp(S@y)
+                bs,hs = self.angular_shape(np.split(sol.sol(p),2)[side],S,side,p)
                 return (K+bs**2)/hs,bs,sp
             def steps(p,Y):
                 v,t,normal = Y[:,3:6],Y[:,6:9],Y[:,9:12]
