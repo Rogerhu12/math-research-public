@@ -34,3 +34,24 @@ For each cell the exact angular change of either comparison flow has magnitude a
 The implementation uses outward-rounded basic IEC 60559 binary64 operations with contraction and fast-math disabled. It encloses sine up to degree \(25\) on \([0,1.571]\) with a \(10^{-20}\) remainder, uses monotonicity for sine and cosine on the true angle domain, and independently brackets its \(\pi/2\) floating constants by the alternating rational Machin series. Every sign or nonresonance assertion requires a strict interval comparison. A rejected or inconclusive cell furnishes no sign.
 
 The true Robin function varies continuously in the real material parameter \(v\) by continuity of the exact closing moment and of each nonsingular linear initial-value problem. Opposite strictly certified signs give a continuum \(k=2\) zero by the intermediate value theorem. A full cover with one strict \(k=4\) sign excludes its simultaneous resonance, even if the \(k=2\) root is multiple. The [quadratic closure theorem](R938-quadratic-closure-and-the-cubic-resonance-at-a-regular-waist-mode.md) then constructs the true full closed-surface second jet and the compensating marked waist acceleration. The nonconstant curvature variation of the initial circle excludes an infinitesimal Euclidean rigid motion.
+
+
+## Certified closed reference and complete second jet
+
+For the exact decimal material
+\[
+ (d,b,u,B_1,S,a)=(.44,\ .405298814029528,\ .19,\ 3.85,\ 0,\ .58)
+\]
+there exists a true valley angle
+\[
+ .07856020990661188 < v < .08456020990661188
+\]
+with a regular nonrigid frequency-two first isometry jet and a complete global second isometry jet on the same closed marked \(C^2\) initial sphere. Its reach is at least \(.235\) and its diameter satisfies
+\[
+ 2\ \le D\ \le\ 1229254341640111/562949953421312 <2.184 .
+\]
+In particular \(.235>.1D\); the existing terminal-waist material lower bound \(.718175\) would exceed \(.3D\) if that waist is reached by a complete family. The certified second jet alone does not reach that terminal configuration.
+
+At \(N=2048\) physical subintervals per normalized piece, the frequency-two left endpoint had strictly negative Robin sign and the right strictly positive. Over the entire real parameter interval the certified frequency-four sign was strictly positive; the two separately normalized direction-ray Robin values at the final bracket were \(14.089648338684379\) and \(2.40688971432596\). Their signs are the invariant quantities. The full-interval ball-radius upper bound was \(1.0917971785674316\) and the principal-curvature upper bound was \(3.900000000000001\). The worker returned \(\texttt{verified=true}\). This certifies an exact first root and nonresonance at four; it leaves the cubic coefficient at that continuum root undetermined.
+
+The input was the retained three-candidate summary, SHA-256 \(\texttt{f20a8571d5fb75471fa9ac2d119ba283a2f1c629bca95a58623d5f508e0b92a0}\). The validation used its original fixed peak \(.405298814029528\). The nearby peak later repositioned for a floating cubic calculation is a different real parameter. The verified summary has 7,820 bytes and SHA-256 \(\texttt{128849d07601a2c4d6e5f52f7fea7dc28f2b936ec639202bd0234534b9202a24}\). Artifact 15622689168 has 2,330 ZIP bytes, SHA-256 \(\texttt{410941522316704334e0a53e475de4d07d245881b0f0c924509c0670527a130b}\). Measured external time was \(5\,365\,699\,191\) ns. The script's \(5\,258\,725\,600\) ns includes compilation and is part of that external time. [Public validation job](https://github.com/Rogerhu12/math-research-public/actions/runs/46915609916/job/143582608721)
