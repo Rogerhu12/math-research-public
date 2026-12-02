@@ -134,7 +134,7 @@ def main():
         gb=np.zeros(pcount+1);HH=np.zeros((pcount+1,pcount+1))
         gb[-1]=1-mu*(minus+plus).sum()
         HH[-1,-1]=W[0].sum()+W[1].sum()
-        band=np.zeros((6*m,nv))
+        band=np.zeros((6*m,nv),order='F')
         port_cache=port_columns(ports,z)
         for j in range(nr):
             JP=port_gram_columns(port_cache,ports,j,vx[:,j],tx[:,j],h[:,j],r[:,j],ga[:,j])
@@ -165,7 +165,10 @@ def main():
         ridge=a.ridge*max(1.,band[0].mean())
         band[0]+=ridge
         HH[:pcount,:pcount]+=ridge*np.eye(pcount)
-        solved=solveh_banded(band,np.column_stack([grad,cross]),lower=True,overwrite_ab=True,check_finite=False)
+        rhs=np.empty((nv,pcount+2),order='F')
+        rhs[:,0]=grad;rhs[:,1:]=cross
+        solved=solveh_banded(band,rhs,lower=True,overwrite_ab=True,overwrite_b=True,check_finite=False)
+        del band,rhs
         schur=HH-cross.T@solved[:,1:]
         db=np.linalg.solve((schur+schur.T)/2,-gb+cross.T@solved[:,0])
         dq=(-solved[:,0]-solved[:,1:]@db).reshape(q.shape)*1e-6

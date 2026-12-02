@@ -2,6 +2,13 @@
 
 ## 新增结论
 
+- [R237](results/R237-certified-material-jet-of-the-inner-analytic-cone.md)：真实内肩387/388二jet、九项全圈差、旧175空间三个不可消下界及准确左Hermite完成；完成增量以匹配有限端和自身基误差为条件，不冒整肩。
+
+- [R236](results/R236-closed-embedded-positive-annuli-from-the-new-two-boundary-Darboux-refinement.md)：新raw5b22实际392×256高度经原Cartan闭角发展，整[.018,.2566]C²嵌入、原g谱<1.636960e−7且角Gram准确零；两端共二jet另付，原源待宿主恢复同步。
+
+- [R235](results/R235-the-variable-polar-core-and-resolved-full-cap.md)：真实e293全帽保g*及同9ce5解析外锥，真cuff→R严格降至4.012377e−9、全部新几何和共二jet已付；必要原源/小控制待恢复原字同步，完整肩仍待。
+
+
 - [R234](results/R234-resolved-changed-rim-collar-with-exact-outer-cone.md)：9ce5自身255/256有限内端476b3和24跨整领，直接全域有理Gram及自身Wiener外接至同R224解析锥，完整领≤1.821925e−12、K≤.361134、support≥1.1449098；内圈可逐字接帽，不借R232解析内迹。
 
 - [R226](results/R226-two-signed-angular-refinements-extend-the-exact-keep-collar-to-1007-over-4000.md)：原c434准确空间领用448/768两个真实signed Fourier参考、全部原C₃乘子/连续双残差，分别严格推进至.25350/.25175；768全域νz>.79347248。原连续方程解由局部Taylor与特征构造，参考之间全域差另给，不混有限场与准确解。
