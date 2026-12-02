@@ -82,7 +82,7 @@ def solve(args,cfg):
     # Impose the real C=0 exactly despite roundoff in the source observable.
     pts=[0. if abs(r["fraction"])<=1e-12 else c0*r["fraction"] for r in samples]
     tol=cfg["force_tolerance_N"]
-    F={c:r["solver_force_N"] for c,r in zip(pts,samples)}
+    F={c:r["section_force_N"] for c,r in zip(pts,samples)}
     source_br=brackets(pts,F,tol)
     selected=([i for i in range(len(pts)-1)] if args.scope=="full" else
         [i for i in range(len(pts)-1) if any(a<pts[i+1] and b>pts[i] for a,b,_ in source_br)])
