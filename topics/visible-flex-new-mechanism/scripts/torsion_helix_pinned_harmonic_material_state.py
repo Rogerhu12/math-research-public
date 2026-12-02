@@ -13,6 +13,7 @@ from scipy.sparse.linalg import splu
 from scipy.spatial import ConvexHull,cKDTree
 from torsion_helix_native_cut_material_disk import contacts,exact_uv
 from torsion_helix_physical_halfturn_carrier_fit import sha
+from torsion_helix_whitney_weighted_lifts import Powers
 
 
 def basis(h,n,der=False):
@@ -101,14 +102,37 @@ def conjugate(D,disk_uv,disk_faces,src,L):
         rim_same_label_constant_phase=avg,rim_phase_scatter=float(abs(residual).max()),finite_cut_chart_orientations=ar)
 
 
-def supports(p,f,core,cnt,rmax):
+def hull_witness(p,original):
+    hull=ConvexHull(original);c=original.mean(axis=0);planes=hull.equations
+    heights=-(planes[:,:3]@c+planes[:,3]);yy=[];ww=[];ff=[]
+    if np.min(heights)<=0:raise ArithmeticError('The mean of all original centers must lie inside their spatial hull')
+    for i in range(0,len(p),128):
+        v=p[i:i+128]-c;den=v@planes[:,:3].T
+        t=np.full_like(den,np.inf);np.divide(heights[None,:],den,out=t,where=den>1.e-15)
+        ids=np.argmin(t,axis=1);tt=t[np.arange(len(v)),ids];finite=np.isfinite(tt);tt=np.where(finite,tt,1.)
+        facet=hull.simplices[ids];vert=original[facet];a=vert[:,1]-vert[:,0];b=vert[:,2]-vert[:,0]
+        z=(c+tt[:,None]*v)-vert[:,0];aa=np.einsum('ij,ij->i',a,a);bb=np.einsum('ij,ij->i',b,b)
+        ab=np.einsum('ij,ij->i',a,b);za=np.einsum('ij,ij->i',z,a);zb=np.einsum('ij,ij->i',z,b)
+        det=np.sum(np.cross(a,b)**2,axis=1)
+        u=(za*bb-zb*ab)/det;v2=(zb*aa-za*ab)/det
+        bary=np.maximum(0.,np.column_stack((1-u-v2,u,v2)));bary/=bary.sum(axis=1)[:,None]
+        frac=np.where(finite,np.minimum(1.,1/tt),0.)
+        weights=np.column_stack((1-frac,frac[:,None]*bary))
+        y=weights[:,:1]*c+np.einsum('ni,nij->nj',weights[:,1:],vert)
+        yy.append(y);ww.append(weights);ff.append(facet)
+    return np.linalg.norm(p-np.vstack(yy),axis=1),np.vstack(ww),np.vstack(ff)
+
+
+def supports(p,f,core,cnt,rmax,original,rball):
     centers=np.asarray(core);near=cKDTree(centers);dist=near.query(p)[0]
     raw=np.cross(p[f[:,1]]-p[f[:,0]],p[f[:,2]]-p[f[:,0]]);normal=np.zeros_like(p)
     for j in range(3):np.add.at(normal,f[:,j],raw)
     normal/=np.maximum(np.linalg.norm(normal,axis=1)[:,None],1.e-18)
-    ids=[];remain=np.minimum(dist-.05,rmax)
+    dh,witness,faces=hull_witness(p,original)
+    allowed=np.minimum(np.minimum(dist-.05,rmax),rball-dh-.008)
+    ids=[];remain=allowed.copy()
     for j in range(cnt):
-        i=int(np.argmax(remain));rad=min(rmax,float(dist[i]-.05))
+        i=int(np.argmax(remain));rad=float(allowed[i])
         if remain[i]<.07 or rad<.085:break
         ids.append((i,rad));remain=np.minimum(remain,np.linalg.norm(p-p[i],axis=1));remain[i]=0.
     if len(ids)<3:raise ArithmeticError('Too few protected physical normal fields outside the true core')
@@ -117,7 +141,8 @@ def supports(p,f,core,cnt,rmax):
         t=np.sum((p-p[i])**2,axis=1)/rad**2
         b=np.maximum(0.,1-t)**4
         V.append(b[:,None]*normal[i])
-    return np.stack(V,axis=1),ids
+    ii=np.array([i for i,_ in ids]);rr=np.array([r for _,r in ids])
+    return np.stack(V,axis=1),ids,dict(min_hull_bound=float(np.min(rball-dh[ii]-rr)),bary=witness[ii],vertices=faces[ii])
 
 
 def glued_contacts(p,f,b0,b1):
@@ -127,7 +152,7 @@ def glued_contacts(p,f,b0,b1):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for key in ('native-return','annulus','disk','cloud','material-return','output'):ap.add_argument('--'+key,required=True)
+    for key in ('native-return','annulus','disk','cloud','material-return','finite-archive','support-return','output'):ap.add_argument('--'+key,required=True)
     ap.add_argument('--profile-order',type=int,default=9);ap.add_argument('--shape-modes',type=int,default=22)
     ap.add_argument('--support-radius',type=float,default=.30);ap.add_argument('--stage-displacement',type=float,default=.003)
     ap.add_argument('--steps',type=int,default=1);o=ap.parse_args()
@@ -154,12 +179,28 @@ def main():
         initial=dict(H_inherited_max_error=float(abs(saved-current.H).max()),weak_residual=current.weak,
             capacity=current.cap,actual_PL_vertex_diameter=baseline_D,material_certified_D_ceiling=Dlimit,conjugate=cg)
         print('PINNED_HARMONIC_INITIAL '+json.dumps(initial,allow_nan=False),flush=True)
-        V,sel=supports(p,f,gamma,o.shape_modes,o.support_radius);rad=np.array([u for _,u in sel])
+        if sha(o.finite_archive)!=raw['source_hashes']['finite'] or sha(o.support_return)!=raw['source_hashes']['support']:
+            raise ArithmeticError('Corrected finite power state address mismatch')
+        support=json.loads(Path(o.support_return).read_text());caps=sorted(support['auxiliary_caps'],key=lambda t:t['site'])
+        with np.load(o.finite_archive,allow_pickle=False) as z:
+            sites=z['centers'];qold=z['squared_radii'].copy();n0=int(z['original_site_count'])
+        sizes=qold.copy()
+        for j in range(0,12,4):
+            sizes[n0+j:n0+j+4]=min(list(qold[n0+j:n0+j+4])+[float(Q(v['certified_q2_floor'])) for v in caps[j:j+4]])
+        if np.any(sizes>qold):raise ArithmeticError('The corrected finite skin must be contained in the addressed old finite solid')
+        R0=float(Powers(sites,sizes,.5).level()['reach'])
+        # This upper endpoint is from the original exact finite certificate; reducing
+        # any squared weights shrinks the half-shrink solid with its fixed centers.
+        Dold=float(Q(2194512477457525,10**15));target=Dold/10
+        V,sel,hw=supports(p,f,gamma,o.shape_modes,o.support_radius,sites[:n0],float(np.sqrt(qold[:n0].min()))-1.e-12)
+        rad=np.array([u for _,u in sel])
         # The selected spherical supports stay away from the physical sampled core.
         # A compact ambient C3 bump (1-|x-c|²/r²)_+^4 times its vector has global
         # first and second operator norm at most 2/r and 8/r² respectively.
         coeff=np.zeros(len(sel));hist=[]
         for stage in range(o.steps):
+            if R0<=target or Dold>=Dlimit:
+                hist.append(dict(stage=stage,status='initial_corrected_finite_geometry_guard',floating_new_R0=R0,subset_D_upper=Dold));break
             beta,res,w,F=current.profile(o.profile_order);J=current.derivative(V,beta)
             # No scientific baseline is repeated: only the Jacobian of this new
             # Dirichlet-density equation is checked by a two-sided physical step.
@@ -173,11 +214,24 @@ def main():
             direction=np.linalg.solve(QG.T@QG+reg,-QG.T@(w*res))[:len(sel)]
             bound=max(float(np.max(abs(direction)))/o.stage_displacement,2*float(np.sum(abs(direction)/rad))/.12,1.)
             direction/=bound;trials=[];accepted=False;old=float(np.linalg.norm(w*res))
-            for frac in (1.,.5,.25,.125,.0625):
+            def admissible(frac):
+                z=coeff+frac*direction;lip=2*np.sum(abs(z)/rad);hs=8*np.sum(abs(z)/(rad*rad))
+                bound=(1-lip)**2/((1+lip)/R0+hs) if lip<1 else 0.
+                return lip<.25 and bound>target+2.e-8 and np.sum(abs(z))<hw['min_hull_bound']
+            ml,mh=0.,1.
+            if admissible(1.):ml=1.
+            else:
+                for _ in range(34):
+                    u=(ml+mh)/2
+                    if admissible(u):ml=u
+                    else:mh=u
+            for frac in (.95*ml,.5*ml,.25*ml,.125*ml,.0625*ml):
                 z=coeff+frac*direction;lip=2*np.sum(abs(z)/rad);hessian=8*np.sum(abs(z)/(rad*rad))
                 pp=p+np.einsum('nki,k->ni',V,z);D=diameter(pp)
-                row=dict(fraction=frac,vertex_D=float(D),ambient_Lip_deformation=float(lip),ambient_Hessian_bound=float(hessian))
-                if D>Dlimit or lip>=.25:
+                row=dict(fraction=frac,vertex_D=float(D),ambient_Lip_deformation=float(lip),ambient_Hessian_bound=float(hessian),
+                    whole_reach_guard_using_floating_reference=float((1-lip)**2/((1+lip)/R0+hessian)),
+                    convex_hull_support_margin=float(hw['min_hull_bound']-np.sum(abs(z))))
+                if D>Dlimit or not admissible(frac):
                     row['accepted']=False;row['reason']='whole diameter or injective ambient guard';trials.append(row);continue
                 cand=Dirichlet(pp,f,rb,rt);_,r2,w2,_=cand.profile(o.profile_order);value=float(np.linalg.norm(w2*r2));row['density_RMS']=value
                 if value>=old-1.e-9:
@@ -194,9 +248,10 @@ def main():
         state=folder/'pinned_density_actual.npz'
         np.savez_compressed(state,p=current.p,f=f,rim0=rb,rim1=rt,H=current.H,disk_conjugate=pcoord,
             parent_vertex=p,control_indices=np.array([i for i,_ in sel]),support_radii=rad,coefficients=coeff,
-            density_profile=bb,source_annulus_sha256=sha(o.annulus),source_disk_sha256=sha(o.disk))
+            density_profile=bb,old_hull_barycentrics=hw['bary'],old_hull_facets=hw['vertices'],source_annulus_sha256=sha(o.annulus),source_disk_sha256=sha(o.disk))
         result=dict(parent_native_return_sha256=sha(o.native_return),parent_cut_annulus_sha256=sha(o.annulus),parent_disk_sha256=sha(o.disk),
             actual_state_sha256=sha(state),initial=initial,steps=hist,final_conjugate=final_chart,
+            corrected_finite_reference_reach_floating=R0,full_convex_hull_diameter_cap=Dold,conditional_full_reach_target=target,
             actual_density_RMS=float(np.linalg.norm(ww*rr)),actual_density_Linf=float(abs(rr).max()),actual_vertex_D=float(diameter(current.p)),
             nominal_shape_modes=len(sel),actual_changed_coefficients=int(np.count_nonzero(coeff)),science_ns=time.perf_counter_ns()-start,
             scope='The actual positive physical chart and its marked cut are used. A PL harmonic gradient and its conjugate may have face jumps or folds. A compatible C2 collar, true whole reach and a continuous exact-density equation are still required.')
