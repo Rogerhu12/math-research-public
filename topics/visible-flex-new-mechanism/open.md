@@ -125,3 +125,8 @@ Poisson200新平顶角速延拓从5实际根开始，终态去重和独立DOP853
 
 
 冻结物理强式/IBP/unit三网实读已改善，fine O5仍+.0238，不能承认旧近零；见[回执及无重复恢复](notes/2026-12-02-actual-frozen-residue-and-resumed-cap-inputs.md)。继续单位Gauss真实全标量、908根独立精化与异帽全三jet，接通过输入才求有限帽。
+
+
+## 2026-12-02：新真实Gauss与两帽精化后续
+
+[实际返回](notes/2026-12-02-actual-unit-gauss-cubic-caps-and-unequal-width.md)：单位Gauss60/.1仍scalar.1463/Gram.006810，首模投影及缺失24/26/28频率先修；三新双负cubic候选同源更细积分仍有小非零漂移，须真实二维重定位/全空间三jet守卫后接有限帽。异帽唯一粗正宽独立变负，拒绝该物理宽，不能计成三jet族。全曲面d5c12和真实12心b9d017首次运行；每个8/12谱候选g独立固定，不冒同g精化。
