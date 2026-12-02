@@ -1,10 +1,10 @@
 # 交接：两条新固定完整度量继续实际求解，未完成
 
-<!-- RULE_READ --> 本次实际公开pull并核根/题README：`e240ab229a842bb7e28f1e90bef5dac02ce5be3c`，2026-12-02T11:37:08.607500+00:00；两README相对上次已读提交无变。
+<!-- RULE_READ --> 本次实际公开pull并核根/题README：`a24d03d02ccf8b69d8252bd9ba31f71d5cbdf913`，2026-12-02T11:37:27.560586+00:00；两README相对上次已读提交无变。
 
 会话 **Astra-visible-flex-2f97531a-20261202**。旧状态和每个明确数值/范围完整保存在[本次压缩前快照](notes/2026-12-02-2f975-handoff-before-new-rim-adoption.md)、其中的两次继承快照、各结果与open；不重报已有结论。
 
-<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。3a5348自身全时闭嵌入、材料比>.05007218107与δE>0已付；旧b878失败点自身K<2.62803201、弦积<9.62539922，解除该点排除。另一真实点Gram>409.604051ppm，仍明确未过1ppm。
+<!-- ADOPTED_FRONTIER --> 最新逐项审核：[后继登记](notes/2026-12-02-2f975-reviewed-continuation-index.md)。3a5348自身两条v=1/40完整纬圈及全时间II负定，各精确质量1；真实三变量新定位Gram409.906221ppm、曲率2.708581441，均带回继步，不把旧留点峰2.6932冒作全界。
 
 ## 并行接续 fdae9923
 
