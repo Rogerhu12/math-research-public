@@ -1,0 +1,10 @@
+{
+  "predecessorK": 96,
+  "predecessorStateSHA256": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b",
+  "predecessorG4SHA256": "20c6d1851524fe529ce04ceb9d8243907ffdbba7a0daf6eb46b711a7b0ada0b4",
+  "precedingComparisonSHA256": "f3a5b8e25b8ad588fd9e112666890db3edea1fccb0776cc7bae3f74450447063",
+  "predecessorIdentity": "archived H150 control state",
+  "status": "completed",
+  "stationary": true,
+  "accepted": false
+}

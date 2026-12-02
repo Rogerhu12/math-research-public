@@ -1,0 +1,43 @@
+{
+  "size": "H150",
+  "K": 96,
+  "M": 20,
+  "phaseDeg": 45,
+  "physicalThicknessMm": 0.6,
+  "originalRun": 46743470285,
+  "sourceCommit": "d668f8874c7011b867d10476c495d52e560e0f06",
+  "originalRunReceiptSHA256": "e8aef323f17a0f32d253bde0c92174fd0b074899ec4e63fccd170007a65d8210",
+  "artifact": 15541145852,
+  "archiveSHA256": "d6ab1c89c10a7ff746e514639a871944295d8bee9b55d703d9a3d8a6866a4ae1",
+  "allArchivedMembersVerified": {
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz": "b7f1884ca177018575570ee08f43e6164cb83da9189ebe0a1248516c7f90c8ff",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe.json": "1a7664afdba0e923ddf104b24e0d29bde0ba97a2cfbdc8dd1a4e5c7bd39a893f",
+    "H150-input-states.json": "23bd9252b933c54e16e00fa03bdb5572397b505b7fead2fe744aa843f1496de3",
+    "held_K96_G4.json": "4a564e294a8d151c5bc89066dc7a0075aa5b0f2df6eb3a92719dbc3158637c56",
+    "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b"
+  },
+  "stateName": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-45.npz",
+  "stateSHA256": "4ed6d1cdc3007345c3b3a373ceabbf251389094d04dc37e862608bbb3d26700b",
+  "originalG4Input": "heldPathPositive-extra-s96-u224-k96-m20-w0.05-centralEven-fullLobe-forward-90.npz",
+  "historicalAcceptanceSourceSHA256": "758345c42599e341ddb1d1c07ddc3b35d1283ea34c498f2109658a8b7727c0c8",
+  "historicalObservedTargets": {
+    "torque45NmmPerRad": 0.01,
+    "U45NativeNmm": 0.01,
+    "U90G4Nmm": 0.01,
+    "faceMin90": 0.02,
+    "faceMax90": 0.02,
+    "vonMises90MPa": 0.02
+  },
+  "historicalScope": "Original 45-degree acceptance targets covered native energy and phase torque. The original G4 min/max strains and von Mises acceptance targets were all for 90 degrees.",
+  "projectedGradientInf": 1.1920866838098874e-06,
+  "nativeUNmm": 88.1039431316103,
+  "nativeSurfaceStrains": [
+    -0.0075155143691260605,
+    0.007595208719867399
+  ],
+  "torqueNmmPerRad": 151.78577701029153,
+  "amplitudeReactionN": 10.721263756771913,
+  "relativeNativeToG4U": 0.0001532169302611917,
+  "harmonicEvaluation": "batched SciPy, original ordering",
+  "physicalG4SHA256": "20c6d1851524fe529ce04ceb9d8243907ffdbba7a0daf6eb46b711a7b0ada0b4"
+}
