@@ -73,3 +73,5 @@ R520已有任意接近.5厚比的精确小柔性，宏材.3D及可计算系数�
 [尚未完全metricity时也能构造真实全S²位场](results/R935-actual-sphere-positions-before-exact-metricity-of-the-common-connection.md)：GL3两极规范与round Hodge给统一Gram充分界，空间C³范数下时间连续给Y的C²连续。此结论消除“只能先得到完全metric联络才有XYZ”的程序障碍；实际空间/全时间e,f上界、真宏材料与全reach仍须取得，节点曲率不自动构成证书。
 
 ff0c11b2的首次三个独立规范锥口已配好actual global46929729200官档；除了第一/三阶代数支和真实第五，它同时量H4B所需正物理腰宽。必须等真实官返，保持新材料物理正性/厚度，并检查全部较高空间系数，不能以分母跳号或条件宏腰量当解。
+
+[第五Robin准确预测有限polar缺口](notes/2026-12-02-R938-the-measured-fifth-Robin-predicts-the-finite-polar-seam-flux.md)：在核对的同g同首幅归一化下，2aΦ为物理Robin；fine .0005扣同层零幅与R5a⁴/2相对差.000206。保留高阶非严格/有限余项未知范围；新的full三形对原g仅作独立算子和第五诊断，真正完整族仍须改变输入、消高阶并通过有限空间方程。
