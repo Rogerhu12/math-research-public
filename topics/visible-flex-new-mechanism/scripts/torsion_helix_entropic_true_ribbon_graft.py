@@ -104,7 +104,8 @@ def main():
              exact_min_of_one_quarter_gradient_squared_over_all_levels=str(corr2),gradient_change_upper=physical(rg),
              entire_analytic_entropy_skin_reach_lower=physical(rent),all_zero_level_D_upper=physical(Dcent+2*rball),
              entropic_analytic_closed_torus_proved=topology,body_betti_F2=bt,details=info))
-        mats=Q(rr['actual_O3_lower']);rows=[]
+        original_material=Q(rr['actual_O3_lower'])
+        inset=max(Q(0),R.w-inner);mats=max(Q(0),original_material-2*inset);rows=[]
         for v in local['rows']:
             w=Q(v['width'])
             if not inner<w<=outer:continue
@@ -118,6 +119,8 @@ def main():
                 analytic_height_rhs=physical(E),uniform_fiber_increase=physical(m),vertical_cutoff_plateau=physical(zi) if valid else None,
                 full_interval_primal_homotopy_regular=valid,genuine_C2_closed_torus_exactly_contains_marked_ribbon=valid,
                 whole_grafted_torus_D_upper=physical(D),true_ribbon_material_over_all_graft_diameters_lower=physical(mats/D),
+                original_material_witness_width=str(R.w),endpoint_label_inset=str(inset),
+                two_time_registration_allowance=str(2*inset),valid_interior_material_lower=str(mats),
                 geometric_ratio_target_if_true_torus_slide=bool(mats>3*D/10),diameter_sources=det))
         save('exact_true_ribbon_replacement',rows)
         ret['scope']='The unchanged analytic entropy skin has a directed full reach bound. The grafted closed surface exactly contains P if the corresponding test passes. Its diameter is checked separately. The graft need not inherit the entropy skin reach or a fixed global marked metric.'
