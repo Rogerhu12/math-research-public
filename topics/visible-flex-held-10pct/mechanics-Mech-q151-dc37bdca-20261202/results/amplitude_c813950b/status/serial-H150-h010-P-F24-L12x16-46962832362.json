@@ -3,13 +3,13 @@
   "source_commit": "153eb76a9717cdf0bf3d66592793ef4999da0f44",
   "label": "serial-H150-h010-P-F24-L12x16-46962832362",
   "stage": "progress",
-  "at_utc": "2026-12-02T22:14:59.020510+00:00",
+  "at_utc": "2026-12-02T22:18:04.923917+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "H150-h010_P-F24-L12x16_serial_s7.5_f1db564ab1d2_checkpoint.json": "35839537d0861e81d079871634972e230fcb9015bbcb43f68e916bf947a0fca3",
     "H150-h010_P-F24-L12x16_serial_s7.5_f1db564ab1d2_forward.json": "0e3b356793358ead8414c6fbfc937793ecb1113a19bb23a6c52ffe00accc968a",
-    "progress.json": "587ed7341058e419e47aaf1c178b6a586e89c387b1f2ee47223ee827cd1483d1",
+    "progress.json": "d7afb8b232a738e44a4c30125e97a416760218642b09414eb215f55399acce23",
     "serial_native_accepted_small.json": "6e77bb1ed8cd1f9d67384632269135bdcaec9c8a3a9b5cf7c5d2a89ccffeb1e6",
     "states/H150-h010_P-F24-L12x16_serial_s7.5_f1db564ab1d2_0000_forward_a0.0000000000.npy": "919f86b3e2f0162b9ce58834fd0ba9db725f7d5c20b7dc44964c2b786fbc611d"
   },
