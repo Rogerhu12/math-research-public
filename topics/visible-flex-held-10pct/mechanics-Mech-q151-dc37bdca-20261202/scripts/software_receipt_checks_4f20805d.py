@@ -18,7 +18,7 @@ import time
 
 BASE = Path(__file__).resolve().parent.parent
 MANIFEST = 'parameters/software_receipt_checks_4f20805d.json'
-MANIFEST_SHA = '59182a6f4c726722d42ad5556a9a19743710415797b9e62024cb3599408d7efe'
+MANIFEST_SHA = 'bba2907c57943ee90a5277d6da9f1a0e5bcd63b01df017893264ce493833c9a9'
 RECEIPT = 'software_receipt_checks_4f20805d.json'
 PROGRAMS = {
     'levels':'contact_observed_tables_4f20805d.py',
