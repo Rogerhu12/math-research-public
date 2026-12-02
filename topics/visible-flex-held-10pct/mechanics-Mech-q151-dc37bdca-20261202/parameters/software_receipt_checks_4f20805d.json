@@ -1,0 +1,324 @@
+{
+  "schema": "q151-read-only-software-checks-v1",
+  "input_sha256": {
+    "results/contact_L2_observed_4f20805d.json": {
+      "bytes": 85520,
+      "sha256": "262f6da9c51b34758968f2f60462cd599dc7270c0ca0dda9197ec79cf746c6f4"
+    },
+    "results/contact_L2_end_control_4f20805d.json": {
+      "bytes": 27465,
+      "sha256": "a5acdd59e55d4fedb53c449936ca55b30956e0abdd8b27c33921d4a3d56527cd"
+    },
+    "results/contact_L2_release_poses_4f20805d.json": {
+      "bytes": 48127,
+      "sha256": "9253e8eafcfffadf97eea349f28456c9e44aed2b84722fdfad3eba90de2f0247"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json": {
+      "bytes": 3014,
+      "sha256": "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/output/cycle.json": {
+      "bytes": 264473,
+      "sha256": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json": {
+      "bytes": 3746,
+      "sha256": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json": {
+      "bytes": 575461,
+      "sha256": "720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/readback.json.gz": {
+      "bytes": 288827,
+      "sha256": "fbad7ca4a54a1b7bea1c8a41354851f3f6975fe3570c334923b1484b95ff69e5"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/run.json": {
+      "bytes": 3014,
+      "sha256": "633502168187c28cc7f66b7403758048979c68991f76c0974fecbf07aa7c05a0"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/output/cycle.json": {
+      "bytes": 259919,
+      "sha256": "5b624847294862bcc7bcf5c86e805841e0cc47e972ca68a712b524e74ede4b6f"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/run.json": {
+      "bytes": 3746,
+      "sha256": "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json": {
+      "bytes": 582618,
+      "sha256": "8e4f39f19510bbd98b079d1d86c7ef9ed6c92ee132a40b1f481bf065cf9ecce5"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/readback.json.gz": {
+      "bytes": 286401,
+      "sha256": "f1f13b98ea1e170c2152aa3179c99112dba305402dd5cf351298d1188ed7ac50"
+    },
+    "results/contact_fixed_partial_outward_4f20805d.json": {
+      "bytes": 18220,
+      "sha256": "a5f31b14d47f08770a36bdbb1cf370fc8e56a99ebc5c52c1eebcba0e7a4bec4c"
+    },
+    "parameters/contact_resume_parents_4f20805d.json": {
+      "bytes": 16641,
+      "sha256": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json": {
+      "bytes": 3002,
+      "sha256": "9f5c8c7fc4d5b66e2488a811bee6af444a0b982e6422b38ac636c2dc4dbf18e4"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/output/cycle.json": {
+      "bytes": 258884,
+      "sha256": "96d2adf1d63e023427541624af258f99ebdf29a474c596fab26c983fa8d41a2e"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/run.json": {
+      "bytes": 3460,
+      "sha256": "f4f8fdaa0074d8532e61c23ed660de7b2f7a52161394ca3e0f12186975fb1071"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/cycle.json": {
+      "bytes": 483111,
+      "sha256": "5eecc8a5da5ffab3b180123c59850e2a0ec767ae4d831774a4f5ad6c33c5ebe5"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/contact_run.json": {
+      "bytes": 1953,
+      "sha256": "2912eb18520d5ce8bacfd168891053f5eff6a7abc6d6bb0ff87b62afcfa78612"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/run.json": {
+      "bytes": 3002,
+      "sha256": "a0f20d8cf465a764a9b4d9b3d01f876b1972694cc5524f65ab94f3a5211dc2f4"
+    },
+    "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/output/cycle.json": {
+      "bytes": 265255,
+      "sha256": "2eee0eabaa34fabfaf83c8b2f33b3b1e158e1cd9a43c9a66f8384b1b90194b9e"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json": {
+      "bytes": 3459,
+      "sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/cycle.json": {
+      "bytes": 327946,
+      "sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc"
+    },
+    "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/contact_run.json": {
+      "bytes": 1956,
+      "sha256": "3a09e3eecf3ad45afd7ae4f3de1ca48977f19bcf7dd293cf4b931df6f68616cc"
+    },
+    "results/contact_family5_h060_compliant_free_4f20805d.csv": {
+      "bytes": 46769,
+      "sha256": "ee112e8f4b262a5575de62d92377c1fb813426e486d61b769bf1a4b98d7139ac"
+    },
+    "results/contact_family5_h060_compliant_free_4f20805d.json": {
+      "bytes": 39158,
+      "sha256": "6deac9ccb8db4f1ed08ceaeb463981c0288cfca10aafa8a0be9e5f89f1bbc8af"
+    },
+    "results/contact_family5_h060_fixed_free_4f20805d.csv": {
+      "bytes": 46120,
+      "sha256": "8656fbc85dd1196b88c6ad2d50c3b01d89bf1b59f98b92d81b7cd4a4a3f20bcd"
+    },
+    "results/contact_family5_h060_fixed_free_4f20805d.json": {
+      "bytes": 38339,
+      "sha256": "bd207cdcda5512dcbc48e0280dee1b7abc10a65d3bbf914d8fe257b8d64436d1"
+    },
+    "results/contact_stagger_Q2_4f20805d.csv": {
+      "bytes": 1330,
+      "sha256": "3221977606394759b0c79eb0e617f4389febdb4e70b70fce081b77ae6ac5da58"
+    },
+    "results/contact_stagger_Q2_4f20805d.json": {
+      "bytes": 6352,
+      "sha256": "7234d17a2a427ddecbef8eff9aa9ab15640a75141a3fca286f7cd24758be9c4e"
+    },
+    "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/run.json": {
+      "bytes": 3074,
+      "sha256": "91b7eab07fe2badd344c72eaa39096962bdccadd8e26fd94d73f40e502f23842"
+    },
+    "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/output/cycle.json": {
+      "bytes": 271275,
+      "sha256": "b0914a1488513a0c610576bf8e7800d2d04397a491edadc35684ebc16e0a1cf3"
+    },
+    "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json": {
+      "bytes": 3062,
+      "sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712"
+    },
+    "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/output/cycle.json": {
+      "bytes": 265457,
+      "sha256": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f"
+    },
+    "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/run.json": {
+      "bytes": 1510,
+      "sha256": "5fbf0fa75d4ed3406995b547b06b6b3eb02c4459a063bb13418eca2fb3ca3fbc"
+    },
+    "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/audit.json": {
+      "bytes": 2421,
+      "sha256": "050dd6ee5fdf9304b7017079eb4c89311d3300a607b1499f764a76648f9afca2"
+    },
+    "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/release-stagger-Q2.json": {
+      "bytes": 10491,
+      "sha256": "a3fd7b3a4c1168c7a795411609a91b3c62a6f34fb33a41ad5801ad17c66bc87e"
+    },
+    "results/free_paths_H150_h060_K17_readback_audit_4f20805d.json": {
+      "bytes": 8929,
+      "sha256": "b7075deafd517bb1b1a985131241f93733aa1b94c06525a367d1044cb3dab7f3"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json": {
+      "bytes": 178653,
+      "sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": {
+      "bytes": 322439,
+      "sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": {
+      "bytes": 165434,
+      "sha256": "f97e2a1d5c7896ecf0355f973fef72d519e473e4c86e473d1fc73eae2fef204d"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": {
+      "bytes": 95464,
+      "sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.json.gz": {
+      "bytes": 44718,
+      "sha256": "f679cc123c977158105810c9dd0bb48a9d7bd873cadd92c55fc6b0499a06ab6b"
+    },
+    "results/free_paths_H150_h010_K17_readback_audit_4f20805d.json": {
+      "bytes": 11135,
+      "sha256": "42417dbb0e106c2d980b66f3bb87c962dd518d4f5808735ded025609e1bea9d0"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json": {
+      "bytes": 178653,
+      "sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": {
+      "bytes": 325130,
+      "sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": {
+      "bytes": 169107,
+      "sha256": "bf49c1f8d0e526f6e5d062abdc916da8bc985899d459a4c3be253b2fd59cdf62"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": {
+      "bytes": 96876,
+      "sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78"
+    },
+    "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.json.gz": {
+      "bytes": 41510,
+      "sha256": "44fbffb20588f07c2702f0a8387c88c7aae1d799b3dabab1d3b7966b6e2876ce"
+    },
+    "scripts/contact_observed_tables_4f20805d.py": {
+      "bytes": 25786,
+      "sha256": "74f45f44002748c4f120fef4e39a3eb1449600b5d3912efb299c790bdb552961"
+    },
+    "scripts/contact_compare_4f20805d.py": {
+      "bytes": 9489,
+      "sha256": "61c293394cdba1322a64f9f8790a76c4f26048842651547ac197cdb7e60ee4fa"
+    },
+    "scripts/contact_partial_outward_4f20805d.py": {
+      "bytes": 6362,
+      "sha256": "4ca35340a0d74484354f8af9ba7236a4a025fa183b87965c7d3338494a227c22"
+    },
+    "scripts/contact_phase_controls_summary_4f20805d.py": {
+      "bytes": 14443,
+      "sha256": "ae24b306253d6bc6373f956c91fe084274ac98dc88a1d5897e2f2bd3c64517e1"
+    },
+    "scripts/free_paths_verify_observed_4f20805d.py": {
+      "bytes": 6017,
+      "sha256": "e7f25ee14219e7feeba1aef61cd5998d933b557ece50f468e3a3bd9600fb0dc1"
+    }
+  },
+  "checks": [
+    {
+      "id": "levels",
+      "script": "scripts/contact_observed_tables_4f20805d.py",
+      "local_imports": [
+        "scripts/contact_compare_4f20805d.py"
+      ],
+      "data": [
+        "results/contact_L2_observed_4f20805d.json",
+        "results/contact_L2_end_control_4f20805d.json",
+        "results/contact_L2_release_poses_4f20805d.json",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/output/readback.json.gz",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/run.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/output/readback.json.gz"
+      ]
+    },
+    {
+      "id": "partial",
+      "script": "scripts/contact_partial_outward_4f20805d.py",
+      "local_imports": [
+        "scripts/contact_observed_tables_4f20805d.py",
+        "scripts/contact_compare_4f20805d.py"
+      ],
+      "data": [
+        "results/contact_fixed_partial_outward_4f20805d.json",
+        "parameters/contact_resume_parents_4f20805d.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/run.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/output/contact_run.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/cycle.json",
+        "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/output/contact_run.json"
+      ]
+    },
+    {
+      "id": "family",
+      "script": "scripts/contact_phase_controls_summary_4f20805d.py",
+      "local_imports": [
+        "scripts/contact_observed_tables_4f20805d.py",
+        "scripts/contact_compare_4f20805d.py"
+      ],
+      "data": [
+        "results/contact_family5_h060_compliant_free_4f20805d.csv",
+        "results/contact_family5_h060_compliant_free_4f20805d.json",
+        "results/contact_family5_h060_fixed_free_4f20805d.csv",
+        "results/contact_family5_h060_fixed_free_4f20805d.json",
+        "results/contact_stagger_Q2_4f20805d.csv",
+        "results/contact_stagger_Q2_4f20805d.json",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/output/cycle.json",
+        "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/run.json",
+        "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/output/cycle.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json",
+        "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/output/cycle.json",
+        "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json",
+        "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/output/cycle.json",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/run.json",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/audit.json",
+        "results/runs/46935118573/extension-1-audit-contact-stagger-Q2/output/release-stagger-Q2.json"
+      ]
+    },
+    {
+      "id": "free_h060",
+      "script": "scripts/free_paths_verify_observed_4f20805d.py",
+      "local_imports": [],
+      "data": [
+        "results/free_paths_H150_h060_K17_readback_audit_4f20805d.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/run.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h060-K17/output/4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.json.gz"
+      ]
+    },
+    {
+      "id": "free_h010",
+      "script": "scripts/free_paths_verify_observed_4f20805d.py",
+      "local_imports": [],
+      "data": [
+        "results/free_paths_H150_h010_K17_readback_audit_4f20805d.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/run.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json",
+        "results/runs/46931697963/extension-1-free-all-H150-h010-K17/output/4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.json.gz"
+      ]
+    }
+  ]
+}
