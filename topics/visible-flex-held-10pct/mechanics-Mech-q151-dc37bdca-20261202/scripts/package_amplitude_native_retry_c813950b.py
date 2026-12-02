@@ -163,7 +163,8 @@ def seal(req,l,work,launch):
                 script_sha256=manifest["active_sha256"],parameters=cfg,records=records,
                 status="complete_original_span_correction_and_inertia" if complete else "partial_native_retry",
                 per_row_native_sources=True,new_execution_scope="six previously failed coefficients; seven retained accepted rows",
-                parent_original_source=req["parent_source"],parent_original_sha256=old["script_sha256"],
+                parent_original_run_id=str(req["parent_run_id"]),parent_original_source=req["parent_source"],
+                parent_original_sha256=old["script_sha256"],
                 retry_manifest_sha256=sha(root/"manifest.json"),request_sha256=sha(REQUEST),
                 launch_sha256=sha(launch),archive_sha256=req["artifact_zip_sha256"],
                 parent_receipt_sha256=l["receipt_sha256"],newly_accepted=successes,unprocessed_fractions=pending)
