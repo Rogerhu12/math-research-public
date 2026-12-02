@@ -452,20 +452,104 @@ def rotations(omega):
     return np.eye(3)+a*K+b*(K@K)
 
 
+def fixed_connection(fam,h,q):
+    d=fam.d
+    W=d["W"]
+    a,b,c=W*(h+q.real),-W*q.imag,W*(h-q.real)
+    e,f,g=d["E"],d["F"],d["G"]
+    det=e*g-f*f
+    def angular(A,B):
+        vec=((g*A-f*B)[:,:,None]*d["T"]+(e*B-f*A)[:,:,None]*d["V"])/det[:,:,None]
+        return -np.cross(d["N"],vec)
+    return angular(a,b),angular(b,c)
+
+
+def whole_connection_read(fam,coef,load):
+    # This uses the actual material tangents and actual inverse Gram from
+    # the isothermal inversion, including its finite conformality error.
+    # The family connection is linear in the four temporal curvature
+    # fields, and its curvature is quadratic, so it has degree at most 4.
+    d=fam.d
+    e,f,g=d["E"],d["F"],d["G"]
+    det=e*g-f*f
+    Q=d["W"]*d["q0"]
+    u=(2*det*d["H"]-(g-e)*Q.real-2*f*Q.imag)/(e+g)
+    bref=(u+Q.real,-Q.imag,u-Q.real)
+    co=np.cosh(fam.x)[:,None]
+    eigspread=np.sqrt((e-g)**2+4*f*f)
+    mx=float(np.max(co*np.sqrt((e+g+eigspread)/2)))
+    mn=float(np.min(co*np.sqrt(2*det/(e+g+eigspread))))
+    normal_mismatch=0.
+    round_fields=[]
+    parts=[np.zeros(fam.h.shape[2]) for _ in range(4)]
+    parts[0][0]=load
+    offset=0
+    for out,sel in zip(parts[1:],fam.selections,strict=True):
+        out[sel]=coef[offset:offset+len(sel)]
+        offset+=len(sel)
+    hs=np.stack([fam.h@v for v in parts])
+    qs=np.stack([fam.q@v for v in parts])
+    raw=[fixed_connection(fam,h,q) for h,q in zip(hs,qs,strict=True)]
+    wx=np.array([p[0] for p in raw])
+    wp=np.array([p[1] for p in raw])
+    derivatives=np.array([dx(b,fam.x)-dq(a) for a,b in raw])
+    for j in range(9):
+        t=4*j/9
+        v=time_functions(t)
+        angular_x=np.einsum("k,kijc->ijc",v,wx)
+        angular_p=np.einsum("k,kijc->ijc",v,wp)
+        F=np.einsum("k,kijc->ijc",v,derivatives)+np.cross(angular_x,angular_p)
+        h=np.einsum("k,kij->ij",v,hs)
+        q=np.einsum("k,kij->ij",v,qs)
+        a=bref[0]+d["W"]*(h+q.real)
+        b=bref[1]-d["W"]*q.imag
+        c=bref[2]+d["W"]*(h-q.real)
+        delta=(a*c-b*b)/det-d["K"]
+        normal_mismatch=max(normal_mismatch,float(np.max(abs(dots(F,d["N"])/np.sqrt(det)-delta))))
+        round_fields.append(F*co[:,:,None]**2)
+    four=np.fft.rfft(np.stack(round_fields),axis=0)/9
+    k=np.arange(1,5)
+    mag=lambda x:np.sqrt(np.sum(abs(x)**2,axis=-1))
+    curvature=2*(np.pi/2)**2*np.sum(k[:,None,None]**2*mag(four[1:]),axis=0)
+    normal4=np.sum(four*d["N"][None,:,:,:],axis=-1)
+    tangent4=four-normal4[:,:,:,None]*d["N"][None,:,:,:]
+    peak=np.zeros(fam.shape)
+    normal=np.zeros_like(peak)
+    tangent=np.zeros_like(peak)
+    endpoint=None
+    for t in np.linspace(0.,1.,97):
+        phase=np.exp(1j*k*np.pi*t/2)
+        F=four[0].real+2*np.einsum("i,ijkc->jkc",phase,four[1:],optimize=False).real
+        a=dots(F,d["N"])
+        b=F-a[:,:,None]*d["N"]
+        peak=np.maximum(peak,mag(F))
+        normal=np.maximum(normal,abs(a))
+        tangent=np.maximum(tangent,mag(b))
+        if t==1.:
+            endpoint=mag(F)
+    envelope=peak+curvature/(8*96**2)
+    normal+=2*(np.pi/2)**2*np.sum(k[:,None,None]**2*abs(normal4[1:]),axis=0)/(8*96**2)
+    tangent+=2*(np.pi/2)**2*np.sum(k[:,None,None]**2*mag(tangent4[1:]),axis=0)/(8*96**2)
+    allf=float(np.max(envelope))
+    worst=np.unravel_index(np.argmax(envelope),fam.shape)
+    s=fam.x
+    mask=lambda a:float(np.max(envelope[a]))
+    threshold=np.sqrt(1+1.e-6)-1
+    summary=dict(domain="finite material mesh and truncated two-pole cylinder, full t in [0,1]",
+        all_time_round_curvature_envelope=allf,all_time_tangential_Codazzi_envelope=float(np.max(tangent)),
+        all_time_normal_Gauss_envelope=float(np.max(normal)),normal_check_vs_actual_determinant=normal_mismatch,
+        core=mask(abs(s)<2),ring=mask((abs(s)>=2)&(abs(s)<=5.8)),tips=mask(abs(s)>5.8),
+        terminal_round_curvature_max=float(np.max(endpoint)),worst_isothermal_coordinates=[float(s[worst[0]]),float(fam.p[worst[1]])],
+        measured_initial_round_singular_range=[mn,mx],necessary_input_for_the_15pi_sufficient_Gram_bound=threshold*mn/(15*np.pi*mx),
+        measured_above_or_below_threshold=allf/(threshold*mn/(15*np.pi*mx)))
+    return summary,dict(h=hs,q_over_W=qs,wx=wx,wp=wp,x=fam.x,phi=fam.p)
+
+
 def transport(fam,coef,t,load):
     from scipy.spatial.transform import Rotation
     d=fam.d
     h,q=fam.fields(coef,t,load)
-    W=d["W"]
-    # H and q/W are increments. Raising the index uses the recovered
-    # actual material Gram before rounding it to conformality.
-    a,b,c=W*(h+q.real),-W*q.imag,W*(h-q.real)
-    det=d["E"]*d["G"]-d["F"]**2
-    def angular(A,B):
-        vec=((d["G"]*A-d["F"]*B)[:,:,None]*d["T"]+
-             (d["E"]*B-d["F"]*A)[:,:,None]*d["V"])/det[:,:,None]
-        return -np.cross(d["N"],vec)
-    wx,wp=angular(a,b),angular(b,c)
+    wx,wp=fixed_connection(fam,h,q)
     x,p=fam.x,fam.p
     mid=int(np.argmin(abs(x)))
     n,m=len(x),len(p)
@@ -516,11 +600,65 @@ def transport(fam,coef,t,load):
     return R,audit
 
 
+def full_mesh(n,m,phase):
+    z,w=np.polynomial.legendre.leggauss(n)
+    return z,w/2,2*np.pi*(np.arange(m)+phase)/m
+
+
+def project_full(z,p,w,T,P,J):
+    from r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere import radial
+    profiles=radial(z,J)
+    u=np.sqrt(1-z*z)
+    result=[]
+    for m in range(J+1):
+        v,d=profiles[m]
+        sc=1. if m==0 else np.sqrt(2.)
+        co,si=sc*np.cos(m*p),sc*np.sin(m*p)
+        def average(field,angle):
+            return np.einsum("ipc,p->ic",field,angle,optimize=False)*w[:,None]/len(p)
+        dc=d.T@average(T,co)-(m*v/u[:,None]).T@average(P,si)
+        ds=d.T@average(T,si)+(m*v/u[:,None]).T@average(P,co)
+        ell=np.arange(m,J+1)
+        lam=ell*(ell+1)
+        inv=np.divide(1.,lam,out=np.zeros(len(lam)),where=lam>0)
+        result.append(np.stack((inv[:,None]*dc,inv[:,None]*ds)))
+    return result
+
+
+def apply_full(z,p,J,coeff):
+    from r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere import radial
+    out,yt,yp=[np.zeros((len(z),len(p),3)) for _ in range(3)]
+    profiles=radial(z,J)
+    u=np.sqrt(1-z*z)
+    for m,(cc,ss) in enumerate(coeff):
+        v,d=profiles[m]
+        sc=1. if m==0 else np.sqrt(2.)
+        co=(sc*np.cos(m*p))[None,:,None]
+        si=(sc*np.sin(m*p))[None,:,None]
+        vc,vs=v@cc,v@ss
+        out+=vc[:,None,:]*co+vs[:,None,:]*si
+        yt+=(d@cc)[:,None,:]*co+(d@ss)[:,None,:]*si
+        yp+=m*(-vc[:,None,:]*si+vs[:,None,:]*co)/u[:,None,None]
+    return out,yt,yp
+
+
+def complete_moments(F,T,P,weights):
+    normal=np.cross(T,P)
+    dens=dots(F,normal)*weights
+    vol=float(np.sum(dens)/3)
+    if vol<=0:
+        raise ArithmeticError("reconstructed full-sphere position has nonpositive oriented volume")
+    center=np.sum(F*dens[:,:,None],axis=(0,1))/(4*vol)
+    Y=F-center
+    wc=dots(Y,normal)*weights
+    third=np.einsum("ab,abi,abj,abk->ijk",wc,Y,Y,Y)/(6*vol)
+    return dict(volume=float(4*np.pi*vol),centroid=center.tolist(),third_volume_tensor_norm=float(np.linalg.norm(third)))
+
+
 def position(fam,coef,t,load,J):
-    from r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere import Basis,mesh,symmetric_cloud,moments
     from r935_continue_the_received_full_cayley_fields_to_larger_fixed_loads import minimax_material
     R,rec=transport(fam,coef,t,load)
-    z,w,p=mesh(int(1.65*J)+7,4*J+16,.19)
+    z,w,p=full_mesh(2*(int(1.65*J)+7),4*J+16,.19)
     def original(z,p):
         geom=fam.U.geometry(np.arctanh(z),p)
         u=np.sqrt(1-z*z)[:,None,None]
@@ -536,24 +674,19 @@ def position(fam,coef,t,load,J):
     rec["rotation_interpolant_singular_range"]=[float(np.min(sv)),float(np.max(sv))]
     def diff(a):
         return np.einsum("...ij,...j->...i",ort,a)-a
-    B=Basis(z,p,J,"polar")
-    ww=w[:,None,None]/len(p)
-    f=B.adjoint(None,ww*diff(E),ww*diff(H))
-    lam=B.degrees*(B.degrees+1)
-    co=np.divide(f,lam,out=np.zeros_like(f),where=lam>0)
+    coeff=project_full(z,p,w,diff(E),diff(H),J)
     # The position belongs to a global regular spherical harmonic space.
     # Its differential is evaluated on new material latitudes/longitudes.
-    z,w,p=mesh(len(z)+7,len(p)+11,.431)
-    T=Basis(z,p,J,"polar")
+    z,w,p=full_mesh(len(z)+9,len(p)+11,.431)
     Z,E,H,g=original(z,p)
-    disp,du,dv=T.apply(co)
+    disp,du,dv=apply_full(z,p,J,coeff)
     Y,M,N=Z+disp,E+du,H+dv
     e,g0=dots(E,E),dots(H,H)
     gr=[(dots(M,M)-e)/e,(dots(M,N)-dots(E,H))/np.sqrt(e*g0),(dots(N,N)-g0)/g0]
-    iz=np.unique(np.linspace(0,len(z)-1,min(21,len(z)),dtype=int))
+    iz=np.unique(np.linspace(0,len(z)-1,min(31,len(z)),dtype=int))
     ip=np.unique(np.linspace(0,len(p)-1,min(41,len(p)),dtype=int))
     def cloud(v):
-        return symmetric_cloud(v[iz[:,None],ip])
+        return v[iz[:,None],ip].reshape(-1,3)
     X,Yc=cloud(Z),cloud(Y)
     normal=np.cross(M,N)
     normal/=np.sqrt(dots(normal,normal))[:,:,None]
@@ -571,7 +704,7 @@ def position(fam,coef,t,load,J):
     material["lower_over_fixed_initial_diameter_upper"]=material["lower"]/fam.U.g.diam
     rec.update(independent_relative_Gram_max=[float(np.max(abs(v))) for v in gr],
                material=material,sampled_tangent_ball_radius=radius,hodge_degree=J,
-               physical_moment=moments(Y,M,N,w[:,None]/len(p)))
+               physical_moment=complete_moments(Y,M,N,w[:,None]/len(p)))
     return rec
 
 
@@ -639,6 +772,13 @@ def main(old,cfg,ring,rootdoc,out):
                     previous[load]=c.copy()
                     rr["coefficients"]=c.tolist()
                     rr["all_time_Gauss"]=fam.time_envelope(c,load)
+                    rr["full_material_connection"],fields=whole_connection_read(fam,c,load)
+                    now=monotonic_ns()
+                    path=out/("time-curvature-fields-"+str(nx)+"-"+str(na)+"-"+str(load)+".npz")
+                    np.savez_compressed(path,**fields)
+                    rr["field_checkpoint"]=dict(file=path.name,bytes=path.stat().st_size,sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+                    excluded+=monotonic_ns()-now
+                    emit("full_connection",dict(grid=row["grid"],load=load,reading=rr["full_material_connection"]))
                     rr["holdout"]=[]
                     save()
                     for t in opt.get("holdout_times",[.33,.67,1.]):
