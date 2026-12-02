@@ -171,7 +171,7 @@ def run(a,tmp):
             parameters=settings,raw_angles_deg=list(s.angles),source_parent=origin,input_grid=src_grid,
             sampler_checks=samplers,transfer_checks=checks,transfer_frame_residual=frame,
             transfer_material_controls=[(a.tolist(),b.tolist()) for a,b in cs],cache_identity=signature,
-            restored_sections=bank.restored,analytic_corrections=[],side_checks=[],bracket_verified=False,**src)
+            restored_sections=bank.restored,analytic_corrections=[],rejected_trials=[],side_checks=[],bracket_verified=False,**src)
     # Keep this filename distinct from the signed final fold receipt so that
     # an interrupted search cannot accidentally masquerade as a complete fold.
     partial=a.out/'fold_search.json'
@@ -200,7 +200,11 @@ def run(a,tmp):
             hn,cn=h+scale*dh,c+scale*dc
             if not (heights[0]<hn<heights[1] and bounds[0]<cn<bounds[1]):
                 continue
-            xn,rn=bank.tangent(hn,cn,a.fd_fraction,x)
+            try:
+                xn,rn=bank.tangent(hn,cn,a.fd_fraction,x)
+            except (ValueError,RuntimeError,np.linalg.LinAlgError) as exc:
+                result['rejected_trials'].append(dict(h_mm=hn,C_over_C0=cn,error=str(exc)))
+                continue
             if merit(rn,hn)<last:
                 accepted=hn,cn,xn,rn
                 break
@@ -214,7 +218,12 @@ def run(a,tmp):
         save(partial,result)
         return
     result['fold']=dict(h_mm=h,C_over_C0=c,state=row)
-    result['side_checks']=actual_sides(bank,h,c,bounds,a.fd_fraction)
+    try:
+        result['side_checks']=actual_sides(bank,h,c,bounds,a.fd_fraction)
+    except (ValueError,RuntimeError,np.linalg.LinAlgError) as exc:
+        result.update(status='actual side verification unresolved',side_error=str(exc),local_section_samples=len(bank.history))
+        save(partial,result)
+        return
     margin=min(abs(q['min_reaction_N']) for q in result['side_checks'])
     result.update(local_section_samples=len(bank.history),
                   root_force_to_nearest_side_margin=abs(row['amplitude_reaction_N'])/max(margin,1e-30))
