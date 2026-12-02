@@ -1,0 +1,340 @@
+{
+  "field": "a253c500ea999435c495987a3dfaebac133f944fa29f3475a798a2bca2e9233f",
+  "cap": "de58f69571f7980c8c900b374c439457152a200ee29389c00d5f008ef3e31cfb",
+  "geometry": "479440e5e1e9c97875e6c11d7e55975f871c76b65142f62462d44c38107cbc0d",
+  "tensor": "112e276af632280ebe885c3b3375450f33bb0ce54984f3a6d8383477ab3c03c2",
+  "registration": "0a959fd5357804a38266027c88573793ed80553dc994325dc79c1f3d61c93071",
+  "physical_metric": "919668357641569aa5e669a2757418950831a49f73e43a160de7e2a142d2fa58",
+  "source": "f3ee873cacf1b8207819562108b1e71d5c315dff721665de4d34054e3681f56a",
+  "symmetry_axes": [
+    {
+      "angle": "0",
+      "cap_horizontal_coordinate": [
+        0.29510165221626905,
+        0.29510165221627044
+      ],
+      "shoulder_horizontal_coordinate": "2992650931201391191892793328889/10141204801825835211973625643008",
+      "delta_xy_axis": [
+        3.4868915149767086e-06,
+        3.486891516241008e-06
+      ],
+      "delta_height_mean_aligned": [
+        4.344800789687937e-19,
+        4.344800789687939e-19
+      ],
+      "delta_position_shoulder_tangent": [
+        3.4821707787097594e-06,
+        3.4821707799723475e-06
+      ],
+      "delta_position_shoulder_normal": [
+        1.8138110462898846e-07,
+        1.8138110469475483e-07
+      ],
+      "integration": {
+        "regular_atoms": 368,
+        "max_abs_radicand_change": 0.001385245010780069,
+        "micro_position_error": 2.8115580615883976e-16,
+        "regular_start": "2951479051793529/295147905179352825856"
+      },
+      "quintic_collar_observations": [
+        {
+          "last_spans": 1,
+          "width": 0.0015968419047796003,
+          "width_exact": "7191536607335/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.008160681479874232,
+            -0.008160681476920654
+          ],
+          "absolute_relative_defect_lower": 0.008160681476920654
+        },
+        {
+          "last_spans": 2,
+          "width": 0.004790525714338579,
+          "width_exact": "5393652455501/1125899906842624",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.0027238767277873075,
+            -0.002723876726799636
+          ],
+          "absolute_relative_defect_lower": 0.002723876726799636
+        },
+        {
+          "last_spans": 4,
+          "width": 0.011976314285846225,
+          "width_exact": "53936524555009/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.0010899296892643343,
+            -0.001089929688868542
+          ],
+          "absolute_relative_defect_lower": 0.001089929688868542
+        },
+        {
+          "last_spans": 8,
+          "width": 0.033957631062190304,
+          "width_exact": "152931574598065/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.00038439545171856126,
+            -0.00038439545157849107
+          ],
+          "absolute_relative_defect_lower": 0.00038439545157849107
+        },
+        {
+          "last_spans": 16,
+          "width": 0.06936282023886099,
+          "width_exact": "312382371381101/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.00018813807785910498,
+            -0.00018813807779018474
+          ],
+          "absolute_relative_defect_lower": 0.00018813807779018474
+        },
+        {
+          "last_spans": 32,
+          "width": 0.11247755166790864,
+          "width_exact": "506553859779139/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -0.00011597990603149571,
+            -0.00011597990598873703
+          ],
+          "absolute_relative_defect_lower": 0.00011597990598873703
+        },
+        {
+          "last_spans": 48,
+          "width": 0.1555922830969563,
+          "width_exact": "700725348177177/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -8.381105433523109e-05,
+            -8.381105430413579e-05
+          ],
+          "absolute_relative_defect_lower": 8.381105430413579e-05
+        },
+        {
+          "last_spans": 64,
+          "width": 0.19870701452600373,
+          "width_exact": "447448418287607/2251799813685248",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -6.560173398185554e-05,
+            -6.560173395736243e-05
+          ],
+          "absolute_relative_defect_lower": 6.560173395736243e-05
+        },
+        {
+          "last_spans": 96,
+          "width": 0.2849364773840993,
+          "width_exact": "1283239813371291/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -4.5714797551876785e-05,
+            -4.5714797534594196e-05
+          ],
+          "absolute_relative_defect_lower": 4.5714797534594196e-05
+        },
+        {
+          "last_spans": 128,
+          "width": 0.34247268726568697,
+          "width_exact": "96397491672145/281474976710656",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -3.8015629233638055e-05,
+            -3.801562921914701e-05
+          ],
+          "absolute_relative_defect_lower": 3.801562921914701e-05
+        },
+        {
+          "last_spans": 160,
+          "width": 0.3677726511945379,
+          "width_exact": "414075193719195/1125899906842624",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -3.5392666498715135e-05,
+            -3.5392666485175123e-05
+          ],
+          "absolute_relative_defect_lower": 3.5392666485175123e-05
+        },
+        {
+          "last_spans": 196,
+          "width": 0.4151788952426803,
+          "width_exact": "1869799517907029/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            -3.1338520753976945e-05,
+            -3.133852074190688e-05
+          ],
+          "absolute_relative_defect_lower": 3.133852074190688e-05
+        }
+      ]
+    },
+    {
+      "angle": "pi/2",
+      "cap_horizontal_coordinate": [
+        0.29484543717307843,
+        0.2948454371730853
+      ],
+      "shoulder_horizontal_coordinate": "2990123077218105763916645184513/10141204801825835211973625643008",
+      "delta_xy_axis": [
+        -3.4625039855391045e-06,
+        -3.4625039787614387e-06
+      ],
+      "delta_height_mean_aligned": [
+        -4.3289528967777133e-19,
+        -4.3289528967777123e-19
+      ],
+      "delta_position_shoulder_tangent": [
+        -3.4516744982770047e-06,
+        -3.451674491520537e-06
+      ],
+      "delta_position_shoulder_normal": [
+        -2.7363663464231284e-07,
+        -2.7363663410668377e-07
+      ],
+      "integration": {
+        "regular_atoms": 368,
+        "max_abs_radicand_change": 0.0021657863036953127,
+        "micro_position_error": 2.8115580615883976e-16,
+        "regular_start": "2951479051793529/295147905179352825856"
+      },
+      "quintic_collar_observations": [
+        {
+          "last_spans": 1,
+          "width": 0.0015968419047796003,
+          "width_exact": "7191536607335/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.00812254217240087,
+            0.008122542188332627
+          ],
+          "absolute_relative_defect_lower": 0.00812254217240087
+        },
+        {
+          "last_spans": 2,
+          "width": 0.004790525714338579,
+          "width_exact": "5393652455501/1125899906842624",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.0027040835357905976,
+            0.002704083541087247
+          ],
+          "absolute_relative_defect_lower": 0.0027040835357905976
+        },
+        {
+          "last_spans": 4,
+          "width": 0.011976314285846225,
+          "width_exact": "53936524555009/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.0010814110541493371,
+            0.001081411056266671
+          ],
+          "absolute_relative_defect_lower": 0.0010814110541493371
+        },
+        {
+          "last_spans": 8,
+          "width": 0.033957631062190304,
+          "width_exact": "152931574598065/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.0003815649759790814,
+            0.00038156497672599976
+          ],
+          "absolute_relative_defect_lower": 0.0003815649759790814
+        },
+        {
+          "last_spans": 16,
+          "width": 0.06936282023886099,
+          "width_exact": "312382371381101/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.00018697766450348352,
+            0.0001869776648694531
+          ],
+          "absolute_relative_defect_lower": 0.00018697766450348352
+        },
+        {
+          "last_spans": 32,
+          "width": 0.11247755166790864,
+          "width_exact": "506553859779139/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            0.0001154431330253777,
+            0.00011544313325131157
+          ],
+          "absolute_relative_defect_lower": 0.0001154431330253777
+        },
+        {
+          "last_spans": 48,
+          "width": 0.1555922830969563,
+          "width_exact": "700725348177177/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            8.355396944521118e-05,
+            8.35539696087206e-05
+          ],
+          "absolute_relative_defect_lower": 8.355396944521118e-05
+        },
+        {
+          "last_spans": 64,
+          "width": 0.19870701452600373,
+          "width_exact": "447448418287607/2251799813685248",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            6.550342433664994e-05,
+            6.550342446482505e-05
+          ],
+          "absolute_relative_defect_lower": 6.550342433664994e-05
+        },
+        {
+          "last_spans": 96,
+          "width": 0.2849364773840993,
+          "width_exact": "1283239813371291/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            4.57902657741329e-05,
+            4.5790265863719475e-05
+          ],
+          "absolute_relative_defect_lower": 4.57902657741329e-05
+        },
+        {
+          "last_spans": 128,
+          "width": 0.34247268726568697,
+          "width_exact": "96397491672145/281474976710656",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            3.815848097848139e-05,
+            3.815848105312884e-05
+          ],
+          "absolute_relative_defect_lower": 3.815848097848139e-05
+        },
+        {
+          "last_spans": 160,
+          "width": 0.3677726511945379,
+          "width_exact": "414075193719195/1125899906842624",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            3.555848795179078e-05,
+            3.55584880213488e-05
+          ],
+          "absolute_relative_defect_lower": 3.555848795179078e-05
+        },
+        {
+          "last_spans": 196,
+          "width": 0.4151788952426803,
+          "width_exact": "1869799517907029/4503599627370496",
+          "fraction": "8/16",
+          "radial_metric_defect_interval": [
+            3.1539861000396966e-05,
+            3.153986106208859e-05
+          ],
+          "absolute_relative_defect_lower": 3.1539861000396966e-05
+        }
+      ]
+    }
+  ],
+  "scope": "Signed measurements for the two material symmetry rays and genuine interior radial-metric observations for the specified quintic shoulder repairs. A bound at a single ray and radius can exclude a repair; it cannot certify the full strip."
+}
