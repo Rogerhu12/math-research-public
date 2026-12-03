@@ -24,6 +24,8 @@ jobs:
             /README.md
             /topics/visible-flex-held-10pct/README.md
             /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
       - name: Read current rules and pin the new exact kernel
         shell: bash
         run: |
@@ -92,6 +94,38 @@ jobs:
             "$RUNNER_TEMP/held10-716-piecewise/result/binding.json" \
             "$RUNNER_TEMP/held10-716-piecewise/result/outer-piecewise-bridge.json"
           sha256sum "$RUNNER_TEMP/held10-716-piecewise/result/"*.json
+      - name: Export signed centers only if the actual coarse bridge still exceeds its target
+        shell: bash
+        run: |
+          if python3 - "$RUNNER_TEMP/held10-716-piecewise/result/outer-piecewise-bridge.json" <<'PY'
+          import json, sys
+          v=json.load(open(sys.argv[1])); p=v["exact"]["metric_spectral"]
+          needed=int(p["hi"])*10**11>int(p["den"])
+          print(json.dumps({"stage":"actual_piecewise_budget","signed_capture_needed":needed,"metric":v["metric_spectral"]}))
+          sys.exit(0 if needed else 1)
+          PY
+          then
+            test "$(sha256sum "$SRC/export_common_cap_signed_delta_centers.cjs" | cut -d ' ' -f 1)" = 426640ce3e17c58c140b11d6cbad1961c4b87027697b4b8944742c4abd9c6754
+            python3 - <<'PY'
+          import gzip, os
+          from pathlib import Path
+          paid=Path(os.environ["RUNNER_TEMP"])/"held10-716-piecewise"/"paid"
+          for packed in paid.rglob("*.json.gz"):
+              target=packed.with_suffix("")
+              contents=gzip.decompress(packed.read_bytes())
+              if target.exists(): assert target.read_bytes()==contents
+              else: target.write_bytes(contents)
+          PY
+            "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/export_common_cap_signed_delta_centers.cjs" \
+              "$SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$RUNNER_TEMP/held10-716-piecewise/paid/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-716-piecewise/paid/annulus" \
+              "$RUNNER_TEMP/held10-716-piecewise/paid/collar" \
+              "$RUNNER_TEMP/held10-716-piecewise/paid/outer-centered-interface.json" \
+              "$RUNNER_TEMP/held10-716-piecewise/result/outer-signed-delta-centers.json"
+            sha256sum "$RUNNER_TEMP/held10-716-piecewise/result/outer-signed-delta-centers.json"
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
