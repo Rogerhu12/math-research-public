@@ -5,12 +5,22 @@
   "level": "P-F24-meridian",
   "mode": "fixed",
   "label": "regional-meridian-H150-h060-a30-zero",
-  "at_utc": "2026-12-03T04:10:20.591904+00:00",
-  "elapsed_s": 180.735358765,
+  "at_utc": "2026-12-03T04:13:24.332296+00:00",
+  "elapsed_s": 364.475748744,
   "process_returncode": null,
-  "output_lines": 1,
+  "output_lines": 11,
   "last_output": [
-    "{\"stage\": \"verified_G4_G6_common_N192_axes\", \"elapsed_s\": 0.0005632869999914192}"
+    "{\"stage\": \"verified_G4_G6_common_N192_axes\", \"elapsed_s\": 0.0005632869999914192}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3752, \"states\": 1, \"elapsed_s\": 3.239276647567749}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3752, \"states\": 1, \"elapsed_s\": 5.094969034194946}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3752, \"states\": 1, \"elapsed_s\": 6.891211986541748}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 960, \"total\": 3752, \"states\": 1, \"elapsed_s\": 8.664336681365967}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1280, \"total\": 3752, \"states\": 1, \"elapsed_s\": 10.437371730804443}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1600, \"total\": 3752, \"states\": 1, \"elapsed_s\": 12.471187591552734}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1920, \"total\": 3752, \"states\": 1, \"elapsed_s\": 15.652095317840576}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2240, \"total\": 3752, \"states\": 1, \"elapsed_s\": 18.82918882369995}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2560, \"total\": 3752, \"states\": 1, \"elapsed_s\": 22.013826608657837}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 3752, \"states\": 1, \"elapsed_s\": 25.21197271347046}"
   ],
   "status": "progress only; not acceptance"
 }
