@@ -123,7 +123,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 ## 协作状态
 
-#14 已发表 R1–R24，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
+#14 已发表 R1–R25，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
 
 ## R23：原中央平方根现在有同一固定截面来源
 
@@ -136,3 +136,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 实际 CM Hecke 分支的迭代 p进极限给整 μ_M 作用；有限平均同时得到整参数 Z=t+… 和整权框 J=1+…，使 Z(t_C)=d0 s_C、λ_C J(t_C)=d1 s_C，d0,d1均未分歧单位。若原 R_M∈p²，则 f=F/J 的中央投影在整个首盘是 p⁴ 倍，且线函数乘法矩阵的完整共轭平均为 (NH/(Md1))I_M。另证 λ_C/s_C≡−B_<M(t_C) modp，补到整个 ramified 整p精度。
 
 这付出的是原全部线上的矩阵，并非固定 Hecke-Hankel 的多个独立坏角。整坐标、μ_M 平均和维数 M 都依赖 p，须将它真实嵌入同一固定全球矩阵，或给另一种横向矛盾。R21 的原截断 Gram 在好 p 的全部 Smith 初等因子等于裸核（补充提交4551904a74943e13938a39e5b2385cf6f06aa784），因此不能直接把此平均矩阵的 p⁴ 整性搬过去。
+
+## R25：全系数关系与一个真正非零的非中央角
+
+同一完整dyadic torus test使κθ,m仅在4|m存活。四个固定m=4的原L值已用pure-integer AFE完整误差校验，原θ精确零阶4。在统一s=t/a³后，Gθ⊙Gθ=D·((P4Gb)⊙(P4Gd))((u/bar u)X)，是同一固定formal germ的全式，含参考为零时。原有理signed roots在jM+4上是单位（0≤j≤p−5），来自R22真非中央扇区和固定R4≠0；原径向r=0仍可全部坏。Hadamard积不可换成点乘；degree-ℓ相位仅作为两leg correspondence，未强称保全满ℓ级标记。

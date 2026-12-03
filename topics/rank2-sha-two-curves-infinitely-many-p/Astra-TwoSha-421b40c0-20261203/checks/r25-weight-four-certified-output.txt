@@ -1,0 +1,7 @@
+Exact integer verifier independently rerun in V8 on 2026-12-03 16:57 Asia/Taipei.
+No floating-point approximation is used in the certified sums or bounds.
+
+d=1   10^52 approximation tick=25059318138314698925243410590654355646967624136589947   strict endpoints over 10000: 25059, 25060
+d=3   10^52 approximation tick=6430224032384205773848418033562097491918885480103816   strict endpoints over 10000: 6430, 6431
+d=137   10^52 approximation tick=1618702383997519504599634676185186518390140726439392   strict endpoints over 10000: 1618, 1619
+d=219   10^52 approximation tick=97695754459731695479860449706970599809169019081357   strict endpoints over 10000: 97, 98
