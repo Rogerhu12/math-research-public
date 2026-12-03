@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 04:34:28 UTC / baa36ff014b95be22b326971b0817dd742f30761**。
 私库最近实际终端 pull 为 **2026-12-03 04:34:25 UTC / 2e55ed58ae6e70324be4b9090f0ad5ddf4855b75**；QUEUE本会话2026-12-02进行中。
-native x64 47005028442/143991553056在03:55:13、NFF rebase03:55:15成功；main ARM47021485049/143996010287随后03:55:34实pull，03:55:36 push79a50246909cd32080c78443d24ed5a762da7a94，art15684012317/684/ZIPb89a2eac。均0科学/QUEUE进行中，下一≤04:55:34 UTC。另ARM143978046303私pull03:53:51超时124，失败后核私规/0公pull，已存log；旧03:08迟3m32仍留archive。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
+native main ARM47021485049/144011977102在04:34:25实pull，NFF即rebase04:34:28复核双规，04:34:30推e902817a；art15686271300/965/ZIPe4d1c3d2。0科学/QUEUE进行中，下一≤05:34:28 UTC。旧x64 attempt4因staging范围不合于pull前退出，0实pull；旧失败与03:08迟3m32保archive/log。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-full-modified-region-return.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
 
 ## 完成标准
@@ -16,7 +16,7 @@ native x64 47005028442/143991553056在03:55:13、NFF rebase03:55:15成功；main
 ## 新径向材料：两条真轴与完整XYZ
 
 新腰R=.31/b=.21/平滑.04，严格A−B>.93；若厚闭实现则宏材>.3D。[首共同钟实际失败](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)5b23给T=.3311158363/peak=.97288837，端/κ/低扇均未过，旧斜向门移开不作成功。只接其真全圈，不加旧fit预算。
-**[全负首返partial](notes/2026-12-03-the-new-full-negative-entrance-preserves-38-rings-before-its-unresolved-panel.md)** a888/47032910983/144001888284：768层38圈/546步，末panel10重试CFL超；1536层与最终出口均未得。summary6a9c7930/art15685072206/ZIP56e7762c；prefix2005209/ead230bc完整保留。1b322/47034626964/144007615079前缀读取已排队：两套XYZ二差/Gram、L/m/n/高频尾、拒步与三点条件曲率门，PDE0重解；分清坐标失效/真物理超限。未过者改实际尾段或坐标，不喂假出口。
+**[全负首返partial](notes/2026-12-03-the-new-full-negative-entrance-preserves-38-rings-before-its-unresolved-panel.md)** a888/47032910983：768层38圈/546步至t.31272<T.33112；summary6a9c7930/prefixead230bc，末失败累计丢阶段3599（330仅末完整圈）。**[真实前缀诊断](notes/2026-12-03-the-retained-negative-piece-has-an-unresolved-angular-metric-defect.md)** 1b322/47034626964/144007615079：Gram峰.01257、n高频尾.612；XYZκ约4.49不同于场内3.33，三点必要门均κD<10，无几何排除；summary3b906d29/art15685912475/ZIPe96f6b67，0PDE。e61b/0e320/205443从原真腰/固定g首算1536/3072，扣真圆扇全背景、保守余量；两层独立保前缀/真二导，不重768。未取得真flat全圈不得喂后续中片。
 
 [完整纬线图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)用一次固定端领、双真轴/两端二jet、唯一正长度根与真弧长标记使Guu=p²严格。debb16/e10dd给局部H=pCt⊥·k+p′、J=|Ct⊥|²−1，B_q=aH/p，整路径|B|≤πsup|H|/2及全Gram谱范数/rank；六真jet、λ′/λ″、反射C²和精确Jac/transpose均有。∫aH=0与每纬Δ缩放两依赖须消；显式曲率速度主符号幂零，不假设稳定径向初值。数值模块未冒连续区间证。683567从全负Z/T/nN与fd53整环提全q/t各≤2九jet；镜投影误差显报，不以两轴填圈。[两独立轴钟与共享p矩](results/R938-clamped-mirror-arcs-and-an-exact-two-moment-test-for-their-common-radial-metric.md)443d给严格角锥、两线性质量矩/Volterra、早晚容量必要与充分门及真端ℓ两jet；只轴未代全角。新[共坡度q=θ_v正图](results/R938-a-single-slope-coordinate-makes-both-clamped-mirror-shapes-convex-in-one-physical-clock.md)f797把双轴位置/曲率/球/quarter与旋转参考曲率化为同λ,H,ρ凸门；5/6矩满秩正钟精确修复可定量消端差。须真flat整环，38圈未供此端。
 
