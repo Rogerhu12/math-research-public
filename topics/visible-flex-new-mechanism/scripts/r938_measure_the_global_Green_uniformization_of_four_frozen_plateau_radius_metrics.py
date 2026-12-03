@@ -70,6 +70,20 @@ base_orders=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
 names=('w','wt','wu','wtt','wtu','wuu','p','v','pp')
 
 
+class RetainedPosition:
+    """One archived finite world position, with physical t and angular derivatives."""
+    def __init__(self,t,x,xt,xtt,period):
+        self.ends=t[[0,-1]]
+        field=np.stack([x,xt,xtt],axis=1)
+        self.s=pspline(t,coeff(field,2));self.k=2*np.pi/period*np.arange(x.shape[1]//2+1)
+
+    def eval(self,t,u):
+        t=np.clip(t,*self.ends)
+        base_phase=np.exp(1j*self.k[:,None]*u)
+        return np.stack([np.real(np.einsum('akd,ku->aud',self.s(t,nu=i),
+                          (1j*self.k[:,None])**j*base_phase,optimize=True)) for i,j in base_orders])
+
+
 class Complete:
     def __init__(self,D,z,cfg):
         self.D,self.z,self.cfg=D,z,cfg
@@ -80,6 +94,11 @@ class Complete:
         self.tl=self.cyl+st[-1];self.tr=self.tl+L
         self.shoulder=Retained(st+self.cyl,y[:,:,0],y[:,:,1],y[:,:,3],
             1+st**4/64,st**3/16,3*st**2/16,np.pi)
+        # World positions are anti-periodic in horizontal coordinates on the
+        # half shoulder; use its full circle for physical seam reflection.
+        xx=np.concatenate((y,y*np.array([-1.,-1.,1.])),axis=1)
+        self.shoulder_world=RetainedPosition(st+self.cyl,xx[:,:,0],xx[:,:,1],xx[:,:,3],2*np.pi)
+        self.waist_world=xx[0,:,0].copy();self.waist_world[:,2]=0.
         self.waist=coeff(.5*base.dot(y[0,:,0,:2],y[0,:,0,:2]),0)[None,:]
         self.kw=2*np.arange(self.waist.shape[1])
         ii=d['spatial_ring_indices'][::-1]
@@ -89,6 +108,7 @@ class Complete:
         pp=-d['c']**2*(-np.expm1(-2*d['w'][ii]))*d['p'][ii]/a
         self.disk=Retained(cap_t,X,T,d['n'][ii,:,None]*N/a,
                            a*d['p'][ii],d['v'][ii],pp,2*np.pi,polar_height=h)
+        self.disk_world=RetainedPosition(cap_t,X,T,d['n'][ii,:,None]*N/a,2*np.pi)
         self.right=D.right(P,h)
         self.rleft=1-self.tl/self.total;self.rright=1-self.tr/self.total
 
@@ -273,12 +293,29 @@ def boundaries(mat,Hfun,Pfun,ne):
                     single_pose='true archived axis and its zero material meridian, identity rotation for both donors')
 
 
-def seam_read(mat,x,u,W,diff,swidth):
+def seam_read(mat,x,u,W,hfun,pfun,width):
+    # Continue the actual difference from inside each retained physical donor
+    # using the C2 three-reflection extension, then cut it off on the bridge.
+    # No angular re-interpolation of a sampled mismatch is needed.
+    from math import comb
     out=W.copy()
-    for side,raw,sign in ((0,diff[0],1),(1,diff[1],-1)):
+    for sign,edge,donor in ((1,mat.tl,mat.shoulder_world),(-1,mat.tr,mat.disk_world)):
+        width_t=min(width*mat.L,.32*np.diff(donor.ends)[0])
+        offset=mat.L*(x if sign==1 else 1-x)
+        ids=np.flatnonzero((offset>=-1e-12)&(offset<width_t))
+        if not len(ids):continue
+        y=np.clip(offset[ids]/width_t,0,1)
+        ext=np.zeros_like(W[:,ids])
+        for m,weight in ((1,6.),(2,-8.),(3,3.)):
+            sample_t=edge-sign*m*offset[ids]
+            ref=donor.eval(sample_t,u)
+            raw,*_=raw_world(mat,1-sample_t/mat.total,u,hfun,pfun)
+            for k,(it,_) in enumerate(base_orders):
+                ext[k]+=weight*(-m)**it*(ref[k]-raw[k])
         for k,(it,iu) in enumerate(base_orders):
-            edge=[base.fft_eval(a,u,iu) for a in raw]
-            out[k]+=base.correction(x,swidth,sign,edge,it,mat.L)
+            for j in range(it+1):
+                cutoff=base.HERM[0](y,nu=it-j)*(sign/width_t)**(it-j)
+                out[k,ids]+=comb(it,j)*cutoff[:,None,None]*ext[base_orders.index((j,iu))]
     return out
 
 
@@ -322,19 +359,33 @@ def physical(mat,rmesh,reg,nu,opt,out):
     cscale=2*mat.z[-1]*np.exp(reg[0,0])/mat.total
     # Polar horizontal Cartesian two-jet is regular by the imposed G_r and
     # psi_r at zero. The positive disk has only harmonics 0,2 in R_tt here.
-    ff=mat.material(np.array([0.]),np.array([0.,np.pi/2]))
-    kp=(4*mat.z[-1]*np.exp(2*reg[0,0])/mat.total**2-ff['wtt'][0]/mat.z[-1])/cscale**2
+    ff=mat.material(np.array([0.]),np.array([0.,np.pi/4,np.pi/2]))
+    dcurv=(4*mat.z[-1]*np.exp(2*reg[0,0])/mat.total**2-ff['wtt'][0]/mat.z[-1])/cscale**2
+    cross=dcurv[1]-(dcurv[0]+dcurv[2])/2
+    kp=np.linalg.eigvalsh([[dcurv[0],cross],[cross,dcurv[2]]])
     ne=max(512,nu)
-    diff,seam=boundaries(mat,Hfun,Pfun,ne)
+    _,seam=boundaries(mat,Hfun,Pfun,ne)
     xx=np.unique(np.r_[np.linspace(0,1,opt['world_bridge_rings']),
                       (epoch[(epoch>mat.tl)&(epoch<mat.tr)]-mat.tl)/mat.L])
     rr=1-(mat.tl+xx*mat.L)/mat.total
     WW,_,bf,_,_=raw_world(mat,rr,u,Hfun,Pfun)
-    WW=seam_read(mat,xx,u,WW,diff,opt['repair_width'])
+    WW=seam_read(mat,xx,u,WW,Hfun,Pfun,opt['repair_width'])
     fixed,fixedforms=base.world_forms(*WW,bf['p'])
     ends=[base.fft_eval(mat.D.left,u),base.fft_eval(mat.right,u)]
     seam['sixjet_after_interpolation']=[[base.normmax(WW[j,i]-ends[k][:,j]) for k,i in enumerate([0,-1])]
                                         for j in range(6)]
+    kept={}
+    for name,donor,mask in (('shoulder',mat.shoulder_world,(epoch>=mat.cyl)&(epoch<=mat.tl)),
+                            ('disk',mat.disk_world,epoch>=mat.tr)):
+        if np.any(mask):
+            kept[name],_=base.world_forms(*donor.eval(epoch[mask],u),f['p'][mask])
+    xv=base.fft_eval(mat.waist_world,u);xv[:,2]=mat.cyl
+    tv=np.zeros_like(xv);tv[:,2]=1.
+    wj=[xv,tv,base.fft_eval(mat.waist_world,u,1),0*tv,0*tv,base.fft_eval(mat.waist_world,u,2)]
+    kept['waist_outer_edge'],_=base.world_forms(*[a[None] for a in wj],np.ones(1))
+    seam['true_extension_widths']=[min(opt['repair_width']*mat.L,.32*np.diff(d.ends)[0])
+                                   for d in (mat.shoulder_world,mat.disk_world)]
+    seam['twojet_repair']='6,-8,3 donor-minus-map extension evaluated continuously, quintic C2 cutoff'
     iw=np.unravel_index(np.argmax(abs(q)),q.shape)
     adj_rad=mat.total*(1-r[iw[0]])
     result=dict(conjugate=chart,protected_seams=seam,all_q_range=[q.min(),q.max()],
@@ -343,7 +394,8 @@ def physical(mat,rmesh,reg,nu,opt,out):
         pole_metric_factor=near_pole_Q,pole_cartesian_principal_curvatures=kp,
         minimum_positive_oriented_polar_map_jacobian=np.min(det*r[:,None]),
         green_radial_monotonicity=np.min(Hr*r[:,None]),max_relative_conjugacy_error=crrel.max(),
-        sampled_unprotected_actual_world=actual,sampled_protected_physical_bridge=fixed,pieces=pieces)
+        sampled_unprotected_actual_world=actual,sampled_protected_physical_bridge=fixed,
+        sampled_retained_world_interpolants=kept,pieces=pieces)
     # On the sampled map compare its three actual components to the predicted
     # pullback e^(2q)h rather than assuming the discrete conjugate is exact.
     pg=f['p'];rad=np.sqrt(2*f['w'])
