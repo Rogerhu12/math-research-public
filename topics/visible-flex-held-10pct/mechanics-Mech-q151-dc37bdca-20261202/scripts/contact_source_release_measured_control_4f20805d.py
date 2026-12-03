@@ -5,7 +5,7 @@ import json
 import numpy as np
 from scipy.spatial.transform import Rotation
 
-from contact_F15_30deg_fine_4f20805d import check, raw
+from contact_F15_30deg_fine_4f20805d import check, digest, raw
 
 
 class ReleaseControl:
@@ -34,6 +34,9 @@ class ReleaseControl:
                         gap=parameters.gap, end=parameters.end, kp=parameters.penalty,
                         kf=parameters.finger_stiffness if self.soft else None,
                         pose_order='rotvec_rad_times_30_then_translation_mm')
+        if self.free_pose:
+            from contact_released_pose_tangent_4f20805d import assembled_pose_contact
+            identity['pose_contact_tangent_sha256']=digest(assembled_pose_contact.__code__.co_filename)
         self.operator_identity = hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest()
 
     def initial(self, fingers):
@@ -154,7 +157,6 @@ class ReleaseControl:
         m = n + len(tail)
         hs, shell_check = fine.stream.tangent(x, self.W)
         step = self.p.hessian_step
-        eye = np.eye(m)
         mats = []
         base_active, base_meta = self.active(x,tail,1.e-8)
         changes = []
@@ -163,20 +165,29 @@ class ReleaseControl:
             _,_,hand=self.contact(x,tail)
             check(hand['contact_J']==0 and len(hand['fingers'])==2 and all(f['active_nodes']==0 for f in hand['fingers']),
                   'The independent body-coordinate active search and original released contact disagree')
-        for t in (step, step/2):
-            H = np.zeros((m,m))
+        assembled=None;contact_audit=None
+        if self.free_pose and not inactive and not base_meta['nodes_within_contact_boundary_band']:
+            from contact_released_pose_tangent_4f20805d import assembled_pose_contact
+            try:
+                assembled,contact_audit=assembled_pose_contact(self,x,tail,step,guard)
+            except (ValueError,ArithmeticError) as error:
+                contact_audit=dict(method='complete original contact-gradient columns at both step sizes',
+                                   fallback_reason=str(error)[:400])
+        for level,t in enumerate((step,step/2)):
+            H=assembled[level] if assembled is not None else np.zeros((m,m))
             if inactive:
                 # At this discrete configuration every signed gap is strictly open. Contact is locally constant;
                 # the soft springs retain both independent travel curvatures and all six world directions remain.
                 if self.soft:H[n:n+2,n:n+2]=self.p.finger_stiffness*np.eye(2)
-            elif self.free_pose:
-                for j,v in enumerate(eye):
+            elif self.free_pose and assembled is None:
+                for j in range(m):
                     if columns is not None:
                         saved = columns(t, j, None)
                         if saved is not None:
                             H[:,j] = saved
                             continue
                     guard()
+                    v=np.zeros(m);v[j]=1.
                     xp, ep = self.trial(x,tail,t*v)
                     xm, em = self.trial(x,tail,-t*v)
                     gp = self.contact(xp,ep)[1]
@@ -216,6 +227,31 @@ class ReleaseControl:
                     pose_directional_curvatures=np.diag(b)[-6:].tolist() if self.free_pose else [],
                     scope='Finite-dimensional stationary release. Material HVP plus two full contact-gradient difference matrices.')
         result['inactive_contact_exact_block']=bool(inactive)
-        if self.free_pose:result['two_sphere_axis_orbit']=self.center_line_orbit(x,tail)
+        if contact_audit is not None:result['released_pose_contact_matrix_audit']=contact_audit
+        if assembled is not None:
+            result['scope']='Actual stationary polar release. Exact full G5 shell tangent and body-frame shell/contact block. All released travel and world-pose columns use original world-gradient differences at two radii; the lowest mode uses two complete physical source-gradient differences.'
+        if self.free_pose:
+            orbit=self.center_line_orbit(x,tail);result['two_sphere_axis_orbit']=orbit
+            axis=np.asarray(orbit['axis_world']);origin=np.asarray(orbit['point_on_line_mm'])
+            _,rot,shift=self.split(tail)
+            from contact_cycle_4f20805d import left_jacobian
+            dr=np.linalg.lstsq(left_jacobian(rot),axis,rcond=None)[0]
+            tangent=np.zeros(m)
+            tangent[-6:-3]=30.*dr;tangent[-3:]=np.cross(axis,shift-origin)
+            tangent/=np.linalg.norm(tangent)
+            # When arbitrary world rotations about the actual centers' line leave all gaps unchanged,
+            # the component of any unit vector perpendicular to this tangent along v0 is at most sqrt(1-c²).
+            c2=float(np.clip((mode@tangent)**2,0.,1.))
+            lower=float(eig[0]*(1-c2)+eig[1]*c2)
+            sm=(b+b.T)/2
+            orbit.update(numerical_hessian_action_on_unit_orbit_l2=float(np.linalg.norm(sm@tangent)),
+                         numerical_rayleigh_on_unit_orbit=float(tangent@sm@tangent),
+                         squared_lowest_mode_overlap=c2,second_ordered_eigenvalue=float(eig[1]),
+                         lower_bound_for_computed_matrix_perpendicular_to_this_orbit=lower,
+                         negative_modes_below_minus_tolerance=int(np.sum(eig<-tol)),
+                         modes_inside_numerical_zero_band=int(np.sum(np.abs(eig)<=tol)),
+                         positive_transverse_to_this_orbit_at_declared_numerical_resolution=bool(not kink and
+                              abs(eig[0])<=tol and lower>tol and orbit['local_rotvec_residual']<1.e-7),
+                         interpretation='Finite computed matrix on the orthogonal complement of the known orbit in the registered scaled coordinates. Negative modes and additional neutral directions remain in the full spectrum.')
         if inactive:result['scope']='Finite-model released spectrum from the true source material Hessian, two optional spring diagonals and six pose directions. The strict inactive contact set has zero pointwise contact Hessian. The two complete lowest-mode finite differences still include the actual contact.'
         return result, mode
