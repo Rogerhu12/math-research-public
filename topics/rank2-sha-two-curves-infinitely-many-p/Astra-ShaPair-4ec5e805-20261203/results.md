@@ -45,3 +45,5 @@
 - **R22（已证明）**：[原圆分导出 BF 类与混合 Hom 高度](results/R22-derived-original-beilinson-flach-class-and-mixed-hom-heights.md)。固定两原权二新形式，从 j=0 到 j=1 的真实不同 tame 支用完整函数方程连接；ξ 分量有恰一次平滑零，除后是非零 J 反圆分 Hom 类。在 Gaussian 普通、χ_D(p)=−1 的密度1/4支上，其四个已知 MW 混合高度 Qbar 线性独立。未推高度行列式非零或原 usual Selmer 上界。
 
 - **R23（已证明）**：[原法向值的固定水平 Taylor 函数公式](results/R23-original-normal-coefficients-from-fixed-horizontal-taylor-functions.md)。原两 weighted Cartier 列落在同一真实向量扩张截面；W 的逐项微分恒等式消去全部共同 p 阶积分常数，完整收缩先求和为整。进一步在准确分母预算内去掉 LT 参数，直接用固定 J_{d,i}(z) 的普通 Taylor 数和显式有理权给六原法向值。仍须这些指定收缩跨 p 非零。
+
+- **R24（已证明）**：[原交叉单位的完整反圆分轨道与 BF 整格](results/R24-original-cross-unit-orbit-and-integral-beilinson-flach-lattice.md)。两原 tame 除子的实际交叉 H 在双 primitive 分点的首范数为 U⁴；首 p 次反圆分层生成完整 Fp[C_p] 正则模，故其原二次矩非零。补真实 CM Hida 格识别，在密度1/16子集上与原 R20 BF 整系统差Λ单位；单源 tame/系数和完整K₂边界仍分清，未推 usual 上界。
