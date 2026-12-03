@@ -46,6 +46,8 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 [全局正常管判据](results/R938-a-pointwise-Cartesian-two-jet-test-for-the-global-normal-tube-of-the-wide-carrier.md)：同一六jet的四个d≤二次多项式正＋角degree1＋两极分离，Gale–Nikaidô矩形P矩阵定理给全signed normal map单射/reach≥r；真腰r=.30四严格余量给某完整短领，尚未证完整新帽。
 
+[真腰四扇双法球](results/R938-two-sided-normal-balls-for-the-whole-marked-waist-and-its-four-natural-circular-sectors.md)：半径.31覆盖全部腰/四真高扇所有有序点对，含跨上下扇/腰—扇双向/异圆心；仅缺其余片及新增交叉点对，另给整锥近短路与远母线二次式化简。
+
 ## 分工
 
 constructive_global_route永久全局：GAPS、整体路线/文献/邻题issue18/19；cap完整wide XYZ及全帽；exact唯一fine位置连续证/严格平锥；root整体审定、发布实际结果和小时native。子问题完继续open；不发阶段收尾。
