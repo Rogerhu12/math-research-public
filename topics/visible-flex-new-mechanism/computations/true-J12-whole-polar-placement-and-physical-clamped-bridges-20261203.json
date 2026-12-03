@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_place_whole_polar_donors_and_build_world_space_bridges_clamped_to_both_registered_rims.py",
-  "source_git_blob": "99dcc6b5163dbdb8f2713517c5c2f623aecbdbde",
+  "source_git_blob": "07111bc03be1b82d02440a74d32ab11876d15d21",
   "dependency_blobs": {
     "scripts/r938_join_short_true_rim_bridges_to_complete_expanding_even_polar_disks.py": "b886bc3be4a9e26b72f536769054e6fd67ca3c2c",
     "scripts/r938_close_all_nonconstant_traces_and_the_mean_Gauss_equations_of_the_true_rim_bridge.py": "a1f6f3b27ab16fe7dbd107f81a0865b2d55f8cae",
@@ -153,5 +153,59 @@
   "rank_angles": 64,
   "fine_candidates": 2,
   "fine_radial": 97,
-  "scope": "Pose and angular phase are sampled. All physical targets use the genuine J12 fixed original rim and one rigid donor. Three new shallow fixed P,V,tau donors are computed independently. Hemisphere expansions outside previous V>=0 center theorem do not inherit its bounds."
+  "scope": "Pose and angular phase are sampled. All physical targets use the genuine J12 fixed original rim and one rigid donor. Three new shallow fixed P,V,tau donors are computed independently. Hemisphere expansions outside previous V>=0 center theorem do not inherit its bounds.",
+  "completed_initial_center_checkpoint": {
+    "run": 47126786383,
+    "job": 144325263393,
+    "summary_bytes": 1930,
+    "summary_sha256": "5db4d89662a2c306ad3f51b83882dd4cbd790621ee7ecb5279732bd98500130f",
+    "disk_sha256": "72ed982f8a73ed83676d9424e78056bee444d95773ae760809b8ed333b6c1213",
+    "rows": [
+      {
+        "beta": 0.5,
+        "minimum": 0.48967651766760184,
+        "offset_budget": 0.48967651766760184,
+        "worst": [
+          0,
+          70
+        ]
+      },
+      {
+        "beta": 0.625,
+        "minimum": 0.6120956470845024,
+        "offset_budget": 0.5068082009198674,
+        "worst": [
+          0,
+          5
+        ]
+      },
+      {
+        "beta": 0.75,
+        "minimum": 0.7345147765014028,
+        "offset_budget": 0.5068082009198674,
+        "worst": [
+          0,
+          5
+        ]
+      },
+      {
+        "beta": 0.875,
+        "minimum": 0.7171408549025884,
+        "offset_budget": 0.5068082009198674,
+        "worst": [
+          96,
+          128
+        ]
+      },
+      {
+        "beta": 1,
+        "minimum": 0.624838473037149,
+        "offset_budget": 0.5068082009198674,
+        "worst": [
+          96,
+          128
+        ]
+      }
+    ]
+  }
 }
