@@ -1,5 +1,10 @@
 # 结果索引
 
+## 2026-12-03 20:57 UTC：同边盘实际精化与整个参数区间
+
+- **已证明：** [全参数同球g正Dirichlet浸入族及三变量代数残差判据](results/R938-a-regular-Dirichlet-disk-at-every-phase-and-a-polynomial-test-on-the-parameter-cylinder.md)，CNS、Schauder与参数IFT给C²连续的真实盘及完整新rim二jet；嵌入/正常管/同g全桥仍未推出。
+- **数值证据：** [九个同边盘和五张重新接合实体](notes/R938-nine-fixed-Dirichlet-data-on-one-continuous-meridian-and-five-reclamped-physical-spheres.md)，run47200105569；九站空间两阶强MA从1.780e−6降至2.688e−10，五细盘真实Gram<1e−10。八个中点的参数插值仍有.000226–.003517残差；五桥g仍.50–.64，末极原H姿态超过浮点必要窗。只继续真参数导、必要新站及真实桥改形。
+
 ## 2026-12-03 20:52 UTC：两种实际闭图已返回，新的整体替换已具体化
 
 **数值证据，均未完成。** [第22两张球](notes/the-restored-first-direction-and-the-two-returned-spheres-with-moving-material-latitudes.md)从已付首方向恢复成功，run47195921965；两形各4真实联合步，独立固定g误差 .550623448/.462344634，受测材料角对必要下读 .402858003/.336113990。下一实体取正混合b0ebe319；原开腰虽在线上配准，整带仍可能不容同g。[直接真实切向列的五闭图](notes/R938-five-registered-spheres-after-direct-optimization-of-their-physical-tangents.md)run47195691325已付三形共18LP及两中间实形；细网g .623666/.504710/.507802/.639680/.580451，真κ仍超预算，不能充全族。
