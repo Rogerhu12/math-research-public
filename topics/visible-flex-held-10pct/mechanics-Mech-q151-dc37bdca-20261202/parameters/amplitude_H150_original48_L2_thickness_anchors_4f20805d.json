@@ -1,0 +1,87 @@
+{
+  "schema": "q151-common-material-L2-thickness-anchors-v1",
+  "basis_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "basis_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "geometry_parameters": "parameters/amplitude_4f20805d.json",
+  "geometry_parameters_sha256": "3090e7a503803362931bba433070dd0f72f27045a5be98dbd2f841f36054d844",
+  "source_geometry_and_controls": "Each original path has 48 native radial nodes and 128 azimuths. Use both original material control rings and six rigid gauges, K17/M5/F15 extended by the common K57/L1/L2 meridian directions. Use the 855 original shoulder spans G3/16 cap and independent G5/32 cap with 128 azimuths.",
+  "observed_controls": [
+    {
+      "kind": "amplitude",
+      "degree": 90,
+      "history": "from-full",
+      "ordinal": 224,
+      "target_mm": 0
+    },
+    {
+      "kind": "cycle",
+      "degree": 30,
+      "history": "forward",
+      "ordinal": 6,
+      "target_mm": null
+    }
+  ],
+  "scope": "G3 correction from each signed same-thickness, same-size original K17 field only as required by its own complete constrained residual. G5 and B registration are per corrected field. No previously accepted H150/.6 candidate or equilibrium at any other thickness is reused as a substitute. The common L2 meridian space is a test space for these cases. Its previous H150/.6 spatial results do not qualify the current material cases.",
+  "cases": [
+    {
+      "case_label": "H150_h010",
+      "size": "H150",
+      "h_mm": 0.1,
+      "scale": 1,
+      "summary": "results/free_shell_H150_h010_K17_summary_4f20805d.json",
+      "summary_sha256": "00278ee98163eba7b9a5e88c5836a881cdbc9f2e0665be096981eafbb9a4da53",
+      "original": [
+        "46931697963",
+        "free-all-H150-h010-K17",
+        15660233200,
+        "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+      ],
+      "run_receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653"
+    },
+    {
+      "case_label": "H150_h020",
+      "size": "H150",
+      "h_mm": 0.2,
+      "scale": 1,
+      "summary": "results/free_shell_H150_h020_K17_summary_4f20805d.json",
+      "summary_sha256": "422861ff483a559f852441137939afb20d8be2ddc27d2a1fbeef8ba196ce4dca",
+      "original": [
+        "46931697963",
+        "free-all-H150-h020-K17",
+        15671016193,
+        "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+      ],
+      "run_receipt_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c"
+    },
+    {
+      "case_label": "H150_h040",
+      "size": "H150",
+      "h_mm": 0.4,
+      "scale": 1,
+      "summary": "results/free_shell_H150_h040_K17_summary_4f20805d.json",
+      "summary_sha256": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051",
+      "original": [
+        "46931697963",
+        "free-all-H150-h040-K17",
+        15676207705,
+        "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+      ],
+      "run_receipt_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750"
+    },
+    {
+      "case_label": "H150_h080",
+      "size": "H150",
+      "h_mm": 0.8,
+      "scale": 1,
+      "summary": "results/free_shell_H150_h080_K17_summary_4f20805d.json",
+      "summary_sha256": "8d80db03d67fa462fa244740c7866323ae1bd3499a321720789282779e196d48",
+      "original": [
+        "46931697963",
+        "free-all-H150-h080-K17",
+        15686826846,
+        "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+      ],
+      "run_receipt_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4"
+    }
+  ]
+}
