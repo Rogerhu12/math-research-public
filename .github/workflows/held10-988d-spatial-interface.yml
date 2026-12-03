@@ -1,5 +1,10 @@
 name: Compare the actual spatial two-jets of the 988d shared interface
 on:
+  push:
+    paths:
+      - .github/workflows/held10-988d-spatial-interface.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/joint_988d_refined_interface.cjs
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/joint_spatial_bridge_witness.cjs
   workflow_run:
     workflows: ["Restore the physical 988d annulus and solve its next marked grid"]
     types: [completed]
@@ -41,8 +46,8 @@ jobs:
       - name: Restore both actual fields without solving either BVP again
         uses: actions/download-artifact@v4
         with:
-          name: held10-988d-spatial-${{ github.event.workflow_run.id || inputs.parent_run }}-${{ github.event.workflow_run.run_attempt || inputs.parent_attempt }}
-          run-id: ${{ github.event.workflow_run.id || inputs.parent_run }}
+          name: held10-988d-spatial-${{ github.event.workflow_run.id || inputs.parent_run || '47013403696' }}-${{ github.event.workflow_run.run_attempt || inputs.parent_attempt || '1' }}
+          run-id: ${{ github.event.workflow_run.id || inputs.parent_run || '47013403696' }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/988d
       - name: Reconstruct the same two jets and enclose their differences over all angles
@@ -68,11 +73,42 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
+          name: held10-988d-original-interfaces-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/full-interface.json
+            ${{ runner.temp }}/inner-geometry.json
+            ${{ runner.temp }}/bridge.json
+            ${{ runner.temp }}/polar-interface.json
+          if-no-files-found: warn
+          retention-days: 60
+      - name: Recompute both interfaces and whole curvature of the actual 1252-cell field
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          p="$RUNNER_TEMP/988d"
+          cp "$RUNNER_TEMP/full-interface.json" "$p/full-interface.json"
+          cp "$RUNNER_TEMP/bridge.json" "$p/outer-bridge.json"
+          node "$d/joint_988d_refined_interface.cjs" "$p"
+      - name: Prove actual positive original Gram errors on the two finite bridges
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          node "$d/joint_spatial_bridge_witness.cjs" "$RUNNER_TEMP/988d" 626
+          node "$d/joint_spatial_bridge_witness.cjs" "$RUNNER_TEMP/988d" 1252
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
           name: held10-988d-spatial-interface-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/full-interface.json
             ${{ runner.temp }}/inner-geometry.json
             ${{ runner.temp }}/bridge.json
             ${{ runner.temp }}/polar-interface.json
+            ${{ runner.temp }}/988d/1252-interface.json
+            ${{ runner.temp }}/988d/1252-bridge.json
+            ${{ runner.temp }}/988d/1252-polar-interface.json
+            ${{ runner.temp }}/988d/1252-geometry.json
+            ${{ runner.temp }}/988d/626-bridge-witness.json
+            ${{ runner.temp }}/988d/1252-bridge-witness.json
           if-no-files-found: warn
           retention-days: 60

@@ -71,50 +71,50 @@ and the original annular metric controls
 `acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5`.
 
 On each of the 626 original closed radial cells, form the exact quintic
-Hermite coefficient polynomials \(z_k(r)\) from the two endpoint jets and
-the rational material endpoints. With \(p=rE'/2\), the three orthonormal
-covariant Hessian entries of one \(z_k\cos(2k\theta)\) contribution have
+Hermite coefficient polynomials $z_k(r)$ from the two endpoint jets and
+the rational material endpoints. With $p=rE'/2$, the three orthonormal
+covariant Hessian entries of one $z_k\cos(2k\theta)$ contribution have
 radial coefficients
-\[
+$$
  \frac{z_k''-p z_k'/(rE)}{E},\qquad
  \frac{2k(rz_k'-z_k)}{r^2\sqrt E},\qquad
  \frac{rz_k'/E-(2k)^2z_k}{r^2}.
-\]
+$$
 The middle entry multiplies a sine, up to sign. Use the exact original
-metric polynomial on the cell to enclose \(r,E,p\). Multiply and sum the
+metric polynomial on the cell to enclose $r,E,p$. Multiply and sum the
 quintic radial coefficients with these directed intervals, convert to
 Bernstein coefficients, and sum the largest absolute Bernstein bound
 over every one of the 97 angular modes. The rational divisions and square
-roots use outward integer bounds on the common \(2^{-240}\) grid. Thus
+roots use outward integer bounds on the common $2^{-240}$ grid. Thus
 all angles and every point of every closed cell are included; this is not
 a check of selected angles or radial sample points.
 
 The separate global absolute bounds for the three entries are respectively
-\[
+$$
  .481456330,\qquad .074913097,\qquad .504175819.
-\]
+$$
 For the spectral bound, combine the two diagonal bounds and the
 off-diagonal bound **within each cell** before taking the maximum:
-\[
+$$
  \|\nabla_g^2Z\|_{g,\infty}<.579088915.
-\]
+$$
 The maximum occurs in cell 0; taking unrelated global component maxima
 would merely give a weaker valid bound. The same polynomial pass gives
-\[
+$$
  |\nabla_g Z|<.080478906,\qquad
  1.211910225<Z<1.250453301.
-\]
+$$
 The formula of the preceding section gives
-\[
+$$
  \|v_\theta\|_\infty<1.589064\,10^{-8},\quad
  e_m<3.325206\,10^{-10},\quad e_a<8.914341\,10^{-7},\quad
  \max_i|\kappa_i|<.58109485.
-\]
+$$
 Apply the same support formula with this sharper gradient bound and the
 unrounded directed height bounds. It gives
-\[
+$$
  n_z>.99675631,\qquad X\cdot n>1.18677008,\qquad |X|<1.27792200.
-\]
+$$
 The rounded height display alone is not substituted for the directed
 values in this last evaluation. The earlier looser support estimates
 remain valid.
@@ -126,10 +126,10 @@ has SHA-256
 the complete small JSON result, including its final newline, has SHA-256
 `682bfc0538788d0b8759cb866a650f8d9e70174283e236495c80d24dc524198b`.
 Diagnostic decimal readouts of the directed endpoints are
-\(H=.5790889147979934\),
-\(K=.5810948438270972\),
-\(n_z=.9967563121629255\),
-support \(1.186770086467037\), and radius \(1.2779219955365098\).
+$H=.5790889147979934$,
+$K=.5810948438270972$,
+$n_z=.9967563121629255$,
+support $1.186770086467037$, and radius $1.2779219955365098$.
 Large field arrays remain generated execution artifacts.
 
 ~~~sh

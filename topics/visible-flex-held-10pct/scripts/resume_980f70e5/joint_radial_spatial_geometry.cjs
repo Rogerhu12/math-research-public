@@ -1,8 +1,8 @@
 "use strict";
 const g=require("./joint_positive_annulus_guard.cjs"),{hex}=require("./raw100_inward_height.cjs"),{hash,words}=require("./joint_positive_height.cjs");
 const {q,Q,fl,dec,SCALE}=g;
-function geometry(w,raw,geo){
- const fine="c0a415ba0c14f4547e745039472dd44d989d8a7addc19da345c2c5fc22b569c4";if(hash(words(w.jets.flat(2)))!==fine)throw Error("Different marked spatial field");
+function geometry(w,raw,geo,refined=false){
+ const fine=refined?"cca2eedd0b9fb53a7df4981121497ea516e5945e3df9f3aed52bc45cb2447566":"c0a415ba0c14f4547e745039472dd44d989d8a7addc19da345c2c5fc22b569c4";if(hash(words(w.jets.flat(2)))!==fine)throw Error("Different marked spatial field");
  const ground=require("./joint_988d_positive_annulus.cjs").ids;if(w.canonical!==ground.canonical||w.geometry!==ground.geo)throw Error("Different original metric or actual rim");
  const R=fl(hex(raw.R_hex)),W=fl(hex(raw.W_hex)),co=geo.coefficients_hex.map(x=>fl(hex(x))),m=w.jets[0][0].length-1,a=q(9,500),b=q(1283,5000),one=q(1),zero=q(0);
  const C=(n,k)=>{let v=1;for(let j=1;j<=k;j++)v=v*(n+1-j)/j;return v;};
@@ -27,7 +27,7 @@ function geometry(w,raw,geo){
   for(let d=0;d<3;d++)components[d]=mx(components[d],sums[d]);grad=mx(grad,grows[0].pow(2).div(E).add(grows[1].pow(2)).sqrt());
  }
  if(grad.h>=dec('.083').l)throw Error("Angular gradient budget");
- const F=dec('.000000001199469'),vmax=dec('.00000000000511947'),x=dec('.000000000000850542'),metricError=dec('.00000000000255163'),se=dec('1.003'),gradB=dec('.083'),D=one.sub(gradB.pow(2));
+ const F=dec(refined?'.0000000002504112':'.000000001199469'),vmax=dec(refined?'.000000000001688168':'.00000000000511947'),x=dec(refined?'.0000000000004176342':'.000000000000850542'),metricError=dec(refined?'.000000000001252903':'.00000000000255163'),se=dec('1.003'),gradB=dec('.083'),D=one.sub(gradB.pow(2));
  const vt=dec('1.011').mul(q(400)).mul(F).mul(b.pow(2).sub(a.pow(2))).div(q(2));
  const mix=vmax.mul(se).add(x).div(a),ang=vmax.add(se.mul(vt)).add(q(20).mul(vmax)).div(a);
  const K=hMax.div(D.sqrt()).add(mix).add(ang).div(one.sub(metricError));

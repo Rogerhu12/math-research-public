@@ -1,7 +1,7 @@
 "use strict";
 const g=require("./joint_positive_annulus_guard.cjs"),{algebra}=require("./joint_interface_wiener.cjs"),{hex}=require("./raw100_inward_height.cjs");
 function verify(inside,outer,raw,geo,options={}){
- const original="988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278",oldJet="c0a415ba0c14f4547e745039472dd44d989d8a7addc19da345c2c5fc22b569c4";
+ const original="988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278",oldJet=options.refined?"cca2eedd0b9fb53a7df4981121497ea516e5945e3df9f3aed52bc45cb2447566":"c0a415ba0c14f4547e745039472dd44d989d8a7addc19da345c2c5fc22b569c4";
  if(!options.test&&(inside.jet!==oldJet||inside.canonical!==original||outer.canonical_curve!==original||outer.exact_radius!==(options.inner?"9/500":"1283/5000")))throw Error("Different material port");
  const K=options.order||384,H=algebra(K,g),{unit,add,mul,sc,inverse,upper,sup,dsup,d2sup,primitive}=H,{q,Q,fl,dec,SCALE}=g;
  const neg=a=>sc(a,q(-1)),sub=(a,b)=>add(a,b,-1n),sum=xs=>xs.slice(1).reduce((a,b)=>add(a,b),xs[0]);
@@ -28,9 +28,9 @@ function verify(inside,outer,raw,geo,options={}){
  const cr=[0,1,2].map(i=>C(i,1)),cth=[0,1,2].map(i=>sc(C(i,0,1),q(1).div(radius))),dot=(a,b)=>sum(a.map((v,i)=>mul(v,b[i])));
  const normal=[0,1,2].map(i=>sub(mul(cr[(i+1)%3],cth[(i+2)%3]),mul(cr[(i+2)%3],cth[(i+1)%3])));
  const invN=inverse(dot(normal,normal),true),nh=normal.map(a=>mul(a,invN));
- const length=(a,fun)=>a.reduce((z,v)=>z.add(fun(v).pow(2)),q(0)).sqrt(),nTheta=length(nh,dsup),nThetaTheta=length(nh,d2sup),vmax=(options.test||options.inner)?q(0):dec(".00000000000511947"),xmax=(options.test||options.inner)?q(0):dec(".000000000000850542");
+ const length=(a,fun)=>a.reduce((z,v)=>z.add(fun(v).pow(2)),q(0)).sqrt(),nTheta=length(nh,dsup),nThetaTheta=length(nh,d2sup),vmax=(options.test||options.inner)?q(0):dec(options.refined?".000000000001688168":".00000000000511947"),xmax=(options.test||options.inner)?q(0):dec(options.refined?".0000000000004176342":".000000000000850542");
  const phaseError=vmax.mul(q(355,226)),phaseDerivative=vmax.mul(q(2)),deltaT=radius.mul(phaseError.add(xmax));
- const se=dec("1.003"),vtheta=(options.test||options.inner)?q(0):dec("1.011").mul(q(400)).mul(dec(".000000001199469")).mul(radius.pow(2).sub(q(9,500).pow(2))).div(q(2)),tangent=T.map(a=>mul(L,a));
+ const se=dec("1.003"),vtheta=(options.test||options.inner)?q(0):dec("1.011").mul(q(400)).mul(dec(options.refined?".0000000002504112":".000000001199469")).mul(radius.pow(2).sub(q(9,500).pow(2))).div(q(2)),tangent=T.map(a=>mul(L,a));
  const step=length(tangent,dsup).mul(phaseError).add(radius.mul(phaseDerivative)).add(radius.sub(q(9,500)).mul(se.mul(vtheta).add(q(20).mul(vmax))));
  const err=[[deltaT.mul(q(355,226)),deltaT,step],...[Xs,Xss].map(v=>[length(v,sup).mul(phaseError),length(v,dsup).mul(phaseError).add(length(v,sup).mul(phaseDerivative)),length(v,d2sup).mul(phaseError).add(length(v,dsup).mul(phaseDerivative).mul(q(2))).add(length(v,sup).mul(vtheta.add(phaseDerivative.pow(2))))])];
  const number=x=>Number(x.h)/Number(SCALE),records=[];
