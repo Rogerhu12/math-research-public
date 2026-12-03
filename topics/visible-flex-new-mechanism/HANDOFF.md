@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 03:08:13 UTC / 1e8b0575cec6adc1db6c28844899cdf8059644cc**。
 私库最近实际终端 pull 为 **2026-12-03 03:08:01 UTC / 2e4bd92e6d6361f6ac622af51b57c1071ab56261**；QUEUE本会话2026-12-02进行中。
-native47014992968/job143942121743：02:04:30 pull、02:04:31 NFF即rebase、02:04:32双README未变、02:04:34 push3e7a59ca；art15677292698/ZIP35aeb113，科学0。下次≤03:04:32 UTC。02:39首发小时请求47021485049/job143964012842（71d92f），2:43 queued，未冒actual pull；旧x64重试143936574758待返。
+native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pull，每NFF立rebase并核规，03:08:15 push d3e6fdd30f98b14ad1619d4c2ddcc5daff57ae82；art15681785947/1114/ZIPbc1604fd。首轮较03:04:32期限迟3m32，排队未冒pull。下次≤04:08:13 UTC；ARM小时请求仍排队。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-exterior-adjoint-return.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
 
@@ -31,7 +31,7 @@ ce8/46969789619真闭C²torus含2e45 Frenet带|u|≤.015；D≤9651569049619/439
 e3e64完整双rim Codazzi势涵所有偶频/均值，不除l或p′；强Gauss+单盘全SE3rim消monodromy给闭C²浸入，尚需实际强解/全管。
 **[完整真实正端](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)** 885426/1b06b已证：σ=.21实际盘延到.16、穿整.04正K+全部x+∈(.35,.37)平环；E<.23/M<.95/J>.16/κ<2.50，整紧片含边界reach>.36，两反射端距>2.02。实际σ∈[.19,.23]/H∈[1.14,1.17]全盒四段Wiener半径>.015、末M<1.011/J>.118/κ<3.49，统一reach>.26。真实选出的(.19,1.17)因初Wiener majorant随σ单调，可用更强>.36；中桥未闭，不迁整球。
 eebd5[固定宽真实闭合](results/R938-a-fixed-width-physical-two-jet-polar-join-and-an-integrated-Gauss-bound-for-the-whole-material-Gram.md)：单盘三真迹用d=.45二jet Hermite给闭C² map；SO3曲率积分+rim角导给Gram≤2ε+ε²，真腰/同g/宽不变，嵌入/全管另查。fd53dd/ea7a7/a56ac已锁b32末三真SHA首发，真sphere核后新.04+整flat外rim六jet，0旧肩/BVP；官方首run47023562656，后求缩短中桥。aaf880/e45bb9/855e8/56da7另首run47023571899同系数两真位置的d=.45闭图与可收紧有向Gram：精确真腰/单盘，失败点真排，完整cover才给全域界；固定t=0与B的XYZ后态正在接续。
-34928同g h_j合作输运，真.90前沿迫β>.30，可越t_b=(15/14)^(1/3)。**fd75/4f0c/a8f98 run47017112459/job143949229691**只恢复900a18的.5，续.65/.80/.90/t_b/1.05，逐15态/双径导/β/工作；旧.5管不迁新段。
+34928同g输运真可越旧slope。fd75/47017112459官返12新站至1.05：β=.3861584、B3.0302488<π、工作.8179385，真Gram尾6.299e−4、κ3.002565；summary0b4fec7d/art15679403592/ZIPa0a4ac1b，末a9acdd34。[实返](notes/2026-12-03-negative-shoulder-crosses-the-old-slope-and-the-horizontal-curvature-margin-changes-sign.md)。**[ea789b真尺寸排除](results/R938-the-preserved-long-shoulders-and-the-old-high-curvature-waist-cannot-be-thick-together.md)**：保旧两镜肩至.83有真对点x>1.37/z>.839⇒D>3.2，腰κ25/8⇒reach≤.32，因此不能厚。不再延此旧双肩；不排同g不同实现。
 55b412真负转平锥：保旧.5后新一次p，耗散坐标过q=0，非零m、全XYZ标签锥和短新旧法管任意r<.32、工作>.10；闭帽开。72bfb闭厚短肩比较：b5e−7、真.30肩消极圆、.34回柱+凸core/.31球，标后D<2.93/reach>.30/材>1.04>.35D/δE>0；仅腰/标/两肩共g，远strip/cap开。
 0bb0真实闭球全管判据：|S|≤1/r；水平v≠0时kh>0且kh≥r|detS|、v=0时S>0，推出所有signed offsets全单射/reach≥r；必须喂真实全局浸入S。
 
