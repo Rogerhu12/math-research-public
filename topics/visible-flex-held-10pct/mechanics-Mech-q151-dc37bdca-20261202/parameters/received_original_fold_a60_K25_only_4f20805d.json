@@ -1,0 +1,44 @@
+{
+  "schema": "q151-two-remaining-original-K25-angle-archives-v1",
+  "run": "46931697963",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "reference": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+  "reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+  "reducers": {
+    "scripts/free_paths_recover_returned_case_4f20805d.py": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+    "scripts/amplitude_case_summary_4f20805d.mjs": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "scripts/free_paths_D150_first_reception_4f20805d.py": "827787d1290922b95055f45e03169e6f01e711e160619f6910e39eeb68eaad7d",
+    "scripts/free_paths_H150_K25_dual_reception_4f20805d.py": "e1314ab8fb7ae2febddafe1a4de5611bae98eebcdca0d070d7c5b58226c990c3",
+    "scripts/returned_H040_K25_and_A30_K21_4f20805d.py": "4117c4ae2cf055ab67e998d3a260b6401db2e15cee7919d94bb0446d97a5b4e3"
+  },
+  "cases": [
+    {
+      "kind": "fold",
+      "case": "fold-a60-K25",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "publication": "558429a716f848fb3b6df9af5c58c38a03e80edb",
+      "receipt_path": "results/runs/46931697963/extension-1-fold-a60-K25/run.json",
+      "job_id": 143649485594,
+      "artifact_id": 15715189422,
+      "artifact_bytes": 7773291,
+      "artifact_sha256": "bc7daa36e00c2dc718c072d82e67b1bb97498a2936123611f3f3689a18779110",
+      "artifact_created_utc": "2026-12-03T12:11:55Z",
+      "degree": 60,
+      "grid": [
+        64,
+        128,
+        25,
+        5
+      ],
+      "samples": 922,
+      "fold_sha256": "f3315998419832aef50a7292727f45320b99b43e7254930bc31b7af29b086407"
+    }
+  ]
+}
