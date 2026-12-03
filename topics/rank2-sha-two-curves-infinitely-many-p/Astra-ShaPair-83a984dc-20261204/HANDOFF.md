@@ -54,16 +54,17 @@
 
 ## 同步与环境
 
-- 重置前公开真实 partial clone/pull：bda408ce00c638dbcb20789159ea13c543d4c2f3；私库真实 pull：1f4445b27c990d1ea34642820f9eb6a66c12636d。
-- 执行环境重置后，公库重建并真实 pull 至37dd8d5d35c1c86c6c84d56f72a76c214d27987a。私库非锥稀疏索引副本在pull时merge被signal9终止；改建根目录锥稀疏索引副本后，真实pull成功至74178505af2e6fa84f59589382a42d08eb2fa0cf（根README blob不变）。
-- 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次 pull 后核差异，至少每小时实际拉取。
-- 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
-- 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
+- 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
+- 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
+- 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 的本地提交 1cf131b 尚未出现于远端。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
+- 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
 public_pull_utc: 2026-12-03T19:12:08.661366+00:00
-
 private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
+private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-private_pull_utc: 2026-12-03T18:38:00+00:00
+public_api_read_commit: bd1542c8f042cee49caa33fbea950bccea133617
+private_api_read_commit: 08ada5bb7c0e3dde6ef2c31c09f91410664690e1
+api_rule_check_utc: 2026-12-03T19:26:00+00:00
