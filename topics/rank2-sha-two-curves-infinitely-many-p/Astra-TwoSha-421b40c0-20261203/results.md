@@ -357,3 +357,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R59 补充：固定椭圆投影在原中央 Cartier 泛函内的精确分解](results/R59-supplement-the-fixed-elliptic-projection-in-the-original-central-cartier-functional.md)。已证明。在原 Cartier 泛函内显式求出 supersingular 椭圆微分的有理原函数，保持两相对余项；构造原点任意固定高阶消失但仍有非挠值的椭圆投影，并验证其 quotient 不自动属于原 tame type。
+
+
+- [R65：两原 first-tame Robert 单位格与指定 ordinary 角色](results/R65-the-first-tame-robert-unit-lattices-and-the-distinguished-ordinary-character.md)。已证明。原单位整性、全部 odd 角色非零、usual bad 的指定 j=1 全局 p³ 除性以及固定小 odd j 的 primitive 性均已付；Amoroso–Zannier 下界与网格高度给精确平均指数界，保留 distinguished j=1 缺口。

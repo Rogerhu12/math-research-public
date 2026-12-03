@@ -178,3 +178,6 @@ R64-global 已将低阶周期提升为全局实际 divided Frobenius 伴列，�
 
 
 R59-Cartier 补全原泛函与固定椭圆投影的实际比较，四 jet 变标保留原中央系数。后续改用实际相邻临界因子对应的指定 Heegner 投影，须付两余项之和或新精确原值比较。
+
+
+R65 给 first-tame 原单位格而非任意辅助单位。平均高度估价只限制坏角色比例，不能搬到指定 j=1。继续原反号 unramified central 权的全局问题，同时核交叉 Robert 的真实相对边界。

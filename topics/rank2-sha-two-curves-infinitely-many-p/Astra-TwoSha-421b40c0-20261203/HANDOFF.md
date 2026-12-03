@@ -26,29 +26,19 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
 | 结果 | 已付内容 |
 |---|---|
-| R33及补充 | 原signed整元逐权精确为原中央平方；usual无限使每个参考非零的R_{jM}有v_p≥2(1+v_pj)，与#17普通比较覆盖全部大p |
-| R37 | B/U全Newton及实际节点穷尽；原primitive全盘带log延拓，整moving p迹=M I*，保留全部tame/Frob标记 |
-| R38 | U_C=λ_C¹²(1−z_C)，原even校正L₂h全角满秩且跨层Qbar线性独立 |
-| R40及补充 | 唯一全盘反差分W(0)=−I*；H/δⁿ为单Jordan块，完整原signed形式平方与δ-adic坐标相等；bad给二阶全盘可解 |
-| R39/R41/R42 | 真权二测试、crossed p-new微分及geometric Cartan相对lift已付；各与原log端点的不同及smooth核完整保留 |
-| R44 | 固定数域germ Hα=B⁻¹Σκ_m X^m/(γ^m−1)的整moving迹=−pM I*/(L_p T_source log_pγ)，无原根假设 |
-| R43 | 固定13个Gaussian α的tame原根惰素并集每dyadic区间≫x/log²x，某一固定输入Σlogp/p发散；具体13个素性证书已复算 |
-| R46/R55 | 原Hα+c/B复超越；另真实非零oldvector和原正theta两同源差分的中央读数全零，后者仍有全深单位柱与有限log非零；须保原向量 |
-| R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
-| R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
-| R64及补充 | 原κ_(p+1)是原O的精确Cartier读数；实际相对Frobenius规范列B_Fr全局整、固定cusp极界O(p)，Wronskian常数−H_p′(0)²。双Cartier固定极界、两cusp log和I*/p定标均已付；∞非零未证 |
-| R63 | 原Gauss–Manin frame与真Hasse水平列上的relative p曲率皆非零；两行全Hasse残数rank2。证明不等于原中心平均，须R64保留出生点 |
-| R62及全h | 同原反圆分两坐标Robert乘积D_h局部为p^h幂恰h≤2v_pKθ′；首次检测深度为2v+1，涵盖任意正估价。首digit单位更推出usual Sha[p∞]=0；无穷检测未证 |
-| R61及补充 | 原even cone椭圆log全部非零；whole sphere最高(p+1)φ(pⁿ⁻¹)角色在充分深处注入，Pila+四固定Gaussian图逐tame角色排零，完整壳跨层独立；仍不评价I* |
-| R59及补充 | 原F乘固定Eis有两原E的非零投影；原Cartier内显式有理primitive及两余项，原4jet变标精确。可使椭圆微分在O任意固定高阶零而点仍非挠；投影quotient不自动在原Π |
-| R60 | 原theta推广全部ordinary p；对置位真Gauss估价−1+j/(p−1)，原bad只控制j=1及对置−1。正密度E非零、全arch均值≤p^(1/2+o1)、非p分母O(1)，原central占比仍不足 |
-| R57 | 原theta在2处K(4)不含两目标型；K(8)的三nilpotent角色各重2，显式unit局部系统保原两步读数，同一signed divisor有两原非零椭圆log，微分比较仍待证 |
-| R58 | 完整tame torus Πtype由有限Gaussian角平移生成；规范a(V)给I*_V=a(V)I*与K′_V=a(V)Kθ′，仍待真非零V |
-| R49/R52/R54/R56 | 原ordinary ST整测度、signed平方、单CM tangent与同一固定正theta单位log矩均精确；全柱代数非零、全深单位及有限log非零未给中央斜率 |
-| R53 | 全部充分大4倍指标κ_m非零；A^(m+1)m!κ_m整，大素正质量≤3n²log n/32+O(n²)，小素负质量超二次；>Bn仍占全部分母主项，却与两原曲线残余惯性不匹配 |
-| R51及补充 | 原两步迹及全偶壳切向值；同一relative divisor有两原E的固定非挠椭圆商，测试微分不同，尚无原I*比较 |
-| R48 | alternate CM的原空间双jet来自固定Jacobi germ；真实中心Euler归一与对称延拓保留全部原对角系数 |
-| R47 | p>n的真实系数分母由κ_m与γ^m−1逐位精确给出；原forcing在对角X中没有有限秩有理q-difference系统 |
+| R33/R37/R40 | 原signed整元逐权为原中央平方；全marked盘、完整moving迹=M I*、W(0)=−I*和δ²可解性准确保留。usual无限使参考非零时v_p R_(jM)≥2(1+v_pj) |
+| R38/R51/R57 | 原全even壳log跨层独立；同一relative divisor有两原E的非挠椭圆商，2处K(4)/K(8)与flat sign已核，但测试微分不同 |
+| R39/R41/R42 | 真权二测试、crossed p-new微分和geometric Cartan相对lift已付；smooth核及原端点差异仍保留 |
+| R43/R44/R47/R53 | 固定13 Gaussian角的tame满阶并集≫x/log²x；原反差分moving迹精确读I*。κ大素分母主项已付，小素factorial负项阻止旧高度论证；无有限秩有理q-difference系统 |
+| R45/R50 | 真CM Hida导数even抵消，三boundary读回I*；ordinary完整p-root迹和全ray(Tp−a_p)读回同一K′ |
+| R49/R52/R54/R56/R60 | 原ST整测度、signed平方、固定正theta的单位log矩与两CM branch精确。全柱非零/全深单位未给中央斜率；全ordinary p的原bad只控j=1及对置−1，平均估价不足 |
+| R55/R58 | 真非零oldvector及正theta差分可使原中央全零；完整tame Π由Gaussian角平移生成，规范a(V)给I*_V=a(V)I*、K′_V=a(V)K′，仍需a(V)≠0的真非零输入 |
+| R59及补充 | 原F乘Eis有两原E非零固定投影；原Cartier内显式有理primitive及两余项、四jet变标均精确。可升投影微分O零阶而点仍非挠；quotient不自动属原Π |
+| R61及补充 | 原even cone全部非零；whole sphere充分深的全部最高角色注入，Pila+四Gaussian图逐tame排零，完整壳跨层独立；仍不评价I* |
+| R62及全h | 同原反圆分Robert乘积D_h局部为p^h幂恰h≤2v_pKθ′，首次检测2v+1；首digit单位推出usual主部零。无穷检测未证 |
+| R63 | 真Gauss–Manin与Hasse水平列上的relative p曲率非零，两原行全Hasse残数rank2；不能替代原中心取值 |
+| R64及补充 | 原κ_(p+1)是原O的Cartier读数；实际相对Frobenius列B_Fr全局整、固定极界O(p)，Wronskian常数−H_p′(0)²。双Cartier固定极界、两cusp log及I*/p定标已付 |
+| R65 | 两原first-tame Robert单位在所有odd角色非零；joint bad使两指定j=1全局单位线各含p³、local更深。固定较小odd j均primitive，平均index≤(1/2+o1)·rank，尚不控原j=1 |
 
 R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允许亚纯的半径；R46复超越仍需真实算术代数化。R47的大素分母二次主项和统一复半径已付，但R53的原factorial小素分母阻止把Weil高度当O(m)。R45两棵marked树的三边界精确恢复I*，边界本身的非零仍待证。
 
@@ -60,7 +50,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：40014fc1bb60d66f7fa2ab8e3315ea4f142f76d0；private pull：5864bc4c0bda5259df50d20282af464d9a43160f（21:42）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于22:42。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：694a1900ca1396fc42da0c4f7fd25b294527055d；private pull：5864bc4c0bda5259df50d20282af464d9a43160f（21:42）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于22:42。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
