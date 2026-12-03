@@ -1,0 +1,50 @@
+# A broad plateau in turning angle retains a rigid waist disk and leaves the entire pole free
+
+**状态：已证明（完整种子的几何与条件标记定理）；尚未得到其整面内在圆作用。**
+
+This is a different physical input from the [22-mode sphere](a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md). It trades finite angular spectrum for a genuine interval of constant curvature longer than the entire material quarter-shift. The initial closed body has reach at least $.34$, diameter less than $3$, and half-chord difference greater than $.942$. A completed exact circle carrier with this waist needs no physically rotational open polar patch. The selected initial parallel ring still fails the full circle metric; its shape remains free to change in the design.
+
+## The material and the real oval
+
+Fix $r=9/25$, $a=.09$, $e=.03$, $\ell=(1-r)\pi/2$. Write $S(x)=\eta(x)/(\eta(x)+\eta(1-x))$, where $\eta(x)=e^{-1/x}$ for $x>0$ and $\eta=0$ otherwise. On the circle of period $\pi$ take $\delta$ to be the signed displacement from $\pi/2$ in $[-\pi/2,\pi/2]$. The even function $q$ of this displacement equals $1$ for $|\delta|\le a$, equals $1-S((|\delta|-a)/e)$ for $a<|\delta|<a+e$, and is zero elsewhere. Its periodic continuation is smooth, including the coordinate cut. Since $S(x)+S(1-x)=1$, $I=\int_0^{\pi/2}q\,d\delta=a+e/2=.105$. With the same smooth function on the full $2\pi$ circle put
+$$
+ \rho(\theta)=r+(1-r)\frac{q(\theta-\pi/2)}{2I/\pi},\qquad
+ h(\theta)=\frac14\int_0^{2\pi}\rho(\phi)|\sin(\theta-\phi)|\,d\phi.    \tag{1}
+$$
+Here $q(\cdot)$ denotes the plateau centered at zero before its displayed shift. Distributionally $(\partial_\theta^2+1)|\sin\theta|=2\delta_0+2\delta_\pi$ on the full circle, so $h+h''=\rho$. The unique centered support with these symmetries is (1). In particular $\gamma=h n+h' t$ is a strictly convex smooth oval with $\gamma'=\rho t$ and perimeter $2\pi$. Its four axes again occur at real arclength $u=j\pi/2$ with $u_\theta=\rho$. In the [turning-mass initial data](R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md), $C_0=\rho,Y_0=0,J_0=\langle\rho\rangle=1$. Evaluation uses the stated angular transition width $.03$ directly. The nonconstant density cannot be a trigonometric polynomial because it has open exact plateaus.
+
+Let $\mathbb E$ denote probability on $[0,a+e]$ with density $q(\delta)/I$. At the horizontal and vertical axes, (1) gives
+$$
+ A=r+\ell\mathbb E\cos\delta,\qquad
+ B=r+\ell\mathbb E\sin\delta,\qquad h(\theta)\le r+\ell .
+$$
+The last bound holds for every direction by (1), using the constant-radius part $r$ and $|\sin|\le1$ for the remaining mass. Since the transition has half-mass $e/2$,
+$$
+ \mathbb E\sin\delta\le\mathbb E\delta
+ \le \frac{a^2/2+(a+e)e/2}{I}
+ =\frac{39}{700},\qquad
+ \mathbb E\cos\delta\ge1-(a+e)^2/2=.9928 .
+$$
+Thus $A-B\ge (8\pi/25)(.9928-39/700)>.942$, using for instance $\pi>3.1415$. A registered quarter phase changes the opposite axial chord by exactly $2(A-B)$, proving its uniform material discrepancy after all of $O(3)$ and translations is at least $A-B$.
+
+On the plateau around the upward normal the curvature radius is exactly
+$$
+ \rho_* = .36+.64\pi/.21>9.9,\qquad L_*=2a\rho_*>1.782>\pi/2.
+$$
+The physical arc is therefore a circular arc, not merely close to one. Its circle center is $c=(0,B-\rho_*)$, with $c\ne0$ since $B\le r+\ell<1.37$. All shifts $0\le s\le\pi/2$ of a sufficiently short open subarc remain strictly inside this same plateau. Indeed the available starting arc has positive length $L_*-\pi/2$. The rigid motion on it is the rotation by $s/\rho_*$ about the vertical line through $c$.
+
+## A closed geometry and the scope of its tube
+
+For an explicit initial surface, use the waist cylinder of half-height $.01$, the two $.24$-high rings with horizontal normal displacement $.0025\sin^4(\pi z/.24)$, and the two convex gauge core caps with offset $R=.34$ and $t_0=.02$ in the [complete physical definition](a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md), replacing only the waist support by (1). We may take the flat gauge caps themselves; no pole marking is used. The core $P$ has support $h-R$ and curvature radius $\rho-R\ge .02$. The strict two-sided nesting proof of the original [closed near-stadium carrier](R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) applies at every signed distance $|d|<.34$. It uses the convex core parallels, the monotone parallel heights of the ring, and the common signed seam feet in each physical slab. Both surfaces assemble to a closed smooth sphere. The horizontal radius is at most $r+\ell+.0025$ throughout and the upper height is $.61$, so the full diameter is less than $3$ by the same inequality with $\pi<22/7$. Thus the closed physical seed meets both strict geometry budgets. Positive $b(z)$ on a noncircular waist still prevents its unmodified ring from having the required isometric circle, by its exact normal-geodesic metric. The [free sectional support and two-sided tube inequalities](whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md) permit changing the complete ring and both caps. The quantitative chord bound survives those changes if the true waist is retained. The geometric reference itself does not settle the common metric.
+
+## A single transported waist patch, including the actual endpoint
+
+Now assume a subsequent embedded mirror sphere $X$ contains this entire genuine cylindrical waist in the same physical plane and retains the stated curve on its equator. Assume its unmarked family has a continuous exact isometric circle $\Phi_s$ for the fixed metric $g=X^*e$, normalized to period $2\pi$, preserving the waist and the chosen upper side and shifting arclength there by $s$. In the three-mirror spherical criterion these properties follow from the [normalized whole circle](three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md) once its density is truly radial. Require $F_s=X\circ\Phi_s$ to be continuous in $C^2$ as in the [exact low-regularity formulation](the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md). On the flat cylinder near the equator the material metric is literally $du^2+dz^2$. Orthogonal unit geodesics from the equator are the vertical generators. The isometry therefore acts as $(u,z)\mapsto(u+s,z)$ on a sufficiently small positive-height substrip, uniformly in $s$. This follows also by the isometries of a flat open neighborhood and their prescribed value and derivative on its equator.
+
+Choose a material disk whose closure lies inside that positive substrip and inside the starting arc above, with all its $0\le s\le\pi/2$ translates still in the same circular piece. It is disjoint from the four waist witnesses. On this disk $X\circ\Phi_s=A_sX$ with exactly the one off-center ambient rotation $A_s$ computed above. The disk lies on a nonplanar circular cylinder and contains four affinely independent centers. Give them distinct, arbitrarily small $C^2$ graph marks with fixed centers and collars, transported by $A_s$ on that one material disk. For arbitrary $C^2$ backgrounds one may use the [uniform-modulus construction identifying marked centers](five-transported-marks-on-two-screws-separate-moving-registered-images.md). In particular an ambient congruence of marked images must send each center to its own corresponding center. The four centers force any such endpoint congruence to equal $A_{\pi/2}$ even when reflections are allowed.
+
+To see that the marked endpoint images differ, require that the original surface meets the equatorial plane precisely in $\gamma$, as for the complete sectional-support sphere. Keep every mark strictly above this plane in all phases. Both marked equatorial sections then still equal $\gamma$. Any Euclidean motion equal to $A_{\pi/2}$ would rotate $\gamma$ around $c$ by the nonzero angle $\pi/(2\rho_*)<2\pi$. A planar rigid rotation preserving a bounded convex body preserves its area centroid, which here is zero by central symmetry. Its only planar fixed point is $c\ne0$. Thus $A_{\pi/2}$ cannot preserve $\gamma$, excluding it as an endpoint congruence. Since the two images are compact, the infimum Euclidean-registration Hausdorff distance is attained and positive.
+
+The common metric after marking is one $g'$ on the original closed material $M$: use the marked disk's induced metric at phase zero there, and $g$ off it. They agree on the open material collar; the rigid transportation makes every actual modified map induce $g'$ on that same disk at every phase. The other material points are unchanged from $X\circ\Phi_s$. Marking leaves the endpoint chord witness unchanged and preserves $C^2$ continuity in time. When the original geometry has uniform strict margins, compactness and the [uniform two-point stability theorem](R938-transporting-four-material-marks-on-one-long-helicoidal-rail.md) let the mark size preserve the whole reach and diameter inequalities. Reparametrizing $s=t\pi/2$ gives $0\le t\le1$. This conclusion is conditional on the exact whole circle or its independently justified fixed-metric approximation, not on either cap being axially symmetric. In particular no physical positive-curvature polar component is frozen to provide the marking.
+
+The earlier near-stadium and [wide smoothed waist](R938-a-wider-smooth-waist-keeps-the-macroscopic-axis-gap-and-controls-its-high-angular-modes.md) specify curvature with plateaus in the arclength input. The neighboring [finite power-radius cores](../../visible-flex-larger-amplitude/results/R2-rational-curvature-power-cores.md) specify a nonconstant analytic turning-angle radius without an open plateau. Here the defining function itself is in turning mass, with a broad exact plateau and a smooth intervening strip of fixed width. The all-angle tube and the endpoint marking above refer to this complete choice of waist.
