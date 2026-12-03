@@ -1,0 +1,56 @@
+{
+  "request_sha256": "998f7a4656d0dd6ff18708eb081bc561878eac2950f943f22b6fc53929dca3ba",
+  "selected": {
+    "mode": "current",
+    "frequency_mask_sha256_complex": "8545986fd53f7fef76cc909c6a0d94e0d4379eeffa2683c22437327607416479",
+    "signed_frequency_mask_equal": true,
+    "change_of_coordinates_sha256": "6ed8bb3a670f58499371f65596a681692a93bec1c72bb79c8421ec058bab0fd1",
+    "signed_transform_equal": true,
+    "ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "original_ring_equal": true,
+    "native_four_chart_sha256": {
+      "shoulder/1": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+      "cap/1": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+      "shoulder/-1": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+      "cap/-1": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59"
+    },
+    "original_four_chart_bytes_equal": true,
+    "singular_range": [
+      4.586626036240765e-07,
+      0.00022738093443879314
+    ],
+    "payload_sha256": "fc6c4f598db97bdc4a4913812542b32f480c9cfdcb9cea1dd6e329087b2ea8fe"
+  },
+  "attempts": [
+    {
+      "mode": "current",
+      "frequency_mask_sha256_complex": "8545986fd53f7fef76cc909c6a0d94e0d4379eeffa2683c22437327607416479",
+      "signed_frequency_mask_equal": true,
+      "change_of_coordinates_sha256": "6ed8bb3a670f58499371f65596a681692a93bec1c72bb79c8421ec058bab0fd1",
+      "signed_transform_equal": true,
+      "ring_q": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ],
+      "original_ring_equal": true,
+      "native_four_chart_sha256": {
+        "shoulder/1": "4fac422917c86dafee2766bafcf9e70bcd570419d28af759b2f91c59eb53acf9",
+        "cap/1": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+        "shoulder/-1": "69939f435ea740223fbb2707b056fe294af2b9e1160e33259358ac99d8a66b0d",
+        "cap/-1": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59"
+      },
+      "original_four_chart_bytes_equal": true,
+      "singular_range": [
+        4.586626036240765e-07,
+        0.00022738093443879314
+      ],
+      "payload_sha256": "fc6c4f598db97bdc4a4913812542b32f480c9cfdcb9cea1dd6e329087b2ea8fe"
+    }
+  ],
+  "signed_K49_phase_chart_exact": true,
+  "no_current_K49_state_solved": true,
+  "original_K49_nonzero_tail_can_be_read": true
+}

@@ -1,0 +1,46 @@
+{
+  "charts": {
+    "shoulder/1": {
+      "coordinates": [
+        0.025485596800281465,
+        0.4158176320045923,
+        1.3087716251573116,
+        1.879802290306475
+      ],
+      "q_sha256": "d67e9570fac1324abf7cd3dbcb3a9b39c8c3ea5fccde7d2f9d5277c997b4992b",
+      "newly_registered": 4
+    },
+    "cap/1": {
+      "coordinates": [
+        0.0039235,
+        0.064015,
+        0.201485,
+        0.28939499999999996
+      ],
+      "q_sha256": "a3c75179b589cd3987b1d86288edcfa7069c28542d55fa5a9b8ff04acb00efd0",
+      "newly_registered": 4
+    },
+    "shoulder/-1": {
+      "coordinates": [
+        0.025485596800281465,
+        0.4158176320045923,
+        1.3087716251573116,
+        1.879802290306475
+      ],
+      "q_sha256": "d67e9570fac1324abf7cd3dbcb3a9b39c8c3ea5fccde7d2f9d5277c997b4992b",
+      "newly_registered": 4
+    },
+    "cap/-1": {
+      "coordinates": [
+        0.0039235,
+        0.064015,
+        0.201485,
+        0.28939499999999996
+      ],
+      "q_sha256": "a3c75179b589cd3987b1d86288edcfa7069c28542d55fa5a9b8ff04acb00efd0",
+      "newly_registered": 4
+    }
+  },
+  "retained_source_lookups": 12884,
+  "original_batches_preserved": true
+}
