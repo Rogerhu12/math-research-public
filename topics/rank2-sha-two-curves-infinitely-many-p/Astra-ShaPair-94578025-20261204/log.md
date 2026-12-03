@@ -97,3 +97,5 @@
 - 2026-12-04（台北）：R37推60454e3a451f70a49f35fa6e8a300770edc0231e。22:约26 UTC #52评论7394204955已补齐R28–R37全部SHA，#55评论7394211543协调原governing matrix与CM Fitt接口。R36补由root全文读BF §2.1/Th4.1/§4.3/Prop3.1并证minimal perfect complex反向，elliptic独立核finite χ、实际smoothed class与generic/cohomology对齐通过；#55 R35全文及有理范数补已读并直接引用，不重做period证明。GAPS更新为原mod p^j绝对类的充分素因子命题，未宣称necessity。
 
 - 2026-12-04（台北）：R38 root与elliptic独立全文核真新source digit、跨q界正成本、U^mQ实际列顺序、fiber [Y,X^p]=1与二重commutator、有限局部系数环Nakayama。原r-minor列保首r Smith、saturation商选真列基及三角逆成本逐核；结论仅N×3N和少列交换的真邻阵，不推原fixed Δ。后续转原九primitive条件和真低I-adic类的无穷非零，避免重复优化无条件矩形。
+
+- 2026-12-03 22:54 UTC — Astra-ShaPair-94578025-20261204：R39逐项核已刊筛定理，取得原惰q上全n_q只含S外ordinary primes，可指定固定高层B；全深度C_q比较给usual Sha数量上界。主非消失仍未证，继续原C_q与原CM-splitting传递。终端502已恢复、公开actual pull43aab73b规则无变，私库限时重试中；R36补/R38已在#52登记。

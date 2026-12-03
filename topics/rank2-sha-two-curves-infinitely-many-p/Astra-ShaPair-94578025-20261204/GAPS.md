@@ -7,7 +7,7 @@
 1. **未解决。** 对每个有限素数集 $S$，存在 $p\notin S$ 使 $\min_d s_d(p)=2$。容许 $d$ 随 $p$ 在这两个取值中变动。由有限并集的性质，这等价于其中一个固定的 $d$ 对无穷多个 $p$ 成立。
 2. **未解决。** 对同一条固定曲线证明存在有限集 $T$，使每个 $p\notin T$ 有 $\Sha(E_d/\mathbf Q)[p]=0$，并证明每个 $p\in T$ 的整个 $p$ 主群有限。这两项合起来才使整个扭群有限。第 1 项所得的无限集合本身不决定 $T$。
 
-## 当前可检验的同一通常群命题（至 R37）
+## 当前可检验的同一通常群命题（至 R39）
 
 设 $t_d(p)=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。在固定有限例外外，$t_d(p)=2+\dim_{\mathbf F_p}\Sha(E_d/\mathbf Q)[p]$。对每个固定的充分大 $p$，[R36](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md) 给出正密度的辅助素数 $q\equiv3\pmod4$、$q\equiv1\pmod p$，可为两条曲线取同一个 $q$。令 $M$ 为 $\mathbf Q(\mu_q)$ 的 $p$ 次子域，$B_d=\ker(\operatorname{Tr}:\operatorname{Res}_{M/\mathbf Q}E_d\to E_d)$，$\pi=\zeta_p-1$。这些 $q$ 的通常 $\operatorname{Sel}_{\pi^\infty}(B_d/\mathbf Q)$ 被 $\pi$ 杀死，恰为 $\mathbf F_p^{t_d(p)}$，并有 $\#\Sha(B_d/\mathbf Q)[p^\infty]=p^{t_d(p)}$。这个长度读出底域残余维数；正密度是固定 $p$ 后对 $q$ 而言。原底域主群有限只需 $s_d(p)=2$。
 
@@ -25,9 +25,13 @@ $$
 $$
 取整指标的不同提升所得二项式模 $n_q$ 相同。各 $q$ 剩余类内旧导子的角色和为零，故边界消失。[R31 绝对类补篇 (3)](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) 是特征零群环恒等式。在固定周期、Euler 常数、等源次数和已列坏素数的有限例外外，它在每个普通 $p^j\Vert n_q$ 上把两个共轭符号分量的二次坐标与原 $b_{d,q,p}$ 逐一相差单位。因此 $p\mid\operatorname{ord}(C_q)$ 时，至少一条原曲线满足 R37 的主群有限判据。降到模 $p$ 得 R31 的 $C_{q,p}$；在全深度上一个非零分量可能降为零。
 
-**未证的充分命题。** 对每个含上述固定例外素数的有限集合 $S$，存在 $q\nmid2A$、$q\equiv3\pmod4$ 及普通 $p\equiv1\pmod4$，使得 $p\notin S$ 且 $p\mid\operatorname{ord}(C_q)$。证明这条素因子断言即可完成第一个目标。原通常主群有限本身是否必有这样的辅助见证仍未证明。
+**未证的充分命题。** 令 $S_0$ 为 R37、R39 的固定例外集合。对每个有限 $S\supseteq S_0$，置 $m_S=\prod_{r\in S,\ r\text{ 奇}}r$。证明存在素数 $q=1+x^2+y^2$，其中 $(x,y)=1$、$q\equiv-1\pmod {m_S}$，且
+$$
+ C_q\ne 0\quad\text{于 }H_1(X_0(32)(\mathbf C),\mathbf Z/n_q).
+$$
+[R39](results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md) 已给出 $\gg_S X/(\log X)^{3/2}$ 个 $q\le X$ 满足这些素数与表示条件。所有这样的 $q$ 都是惰辅助，且 $n_q$ 的每个素因子都是 $S$ 外的普通素数。因此以上单个非零断言就充分；无需分别证明成功的 $p$ 具有所需的分裂型及支撑。若 $p^j\Vert n_q$ 且 $C_q$ 的 $p$ 分量阶为 $p^e>1$，则两条原通常主群中至少一条的阶的 $p$ 赋值至多 $j-e$。尚未证明对每个 $S$ 有这样的非零循环，也未证明原通常主群有限必有这种见证。
 
-[#55 R26 的筛选结论](../Astra-ShaPair-83a984dc-20261204/results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md) 对任给有限例外集合给出大量**分裂**有理辅助 $\ell\equiv1\pmod4$，其 $\ell-1$ 的奇部为平方自由数，素因子全是集合外的普通素数。这一供给已对原单个 Gaussian 素理想的 Robert 系统使用。R37 已登记的 $q$ 惰于 $\mathbf Q(i)$；筛选定理没有给上述绝对二次类或分裂辅助的对应类非零。
+若需预设层数，同一定理允许先固定奇数 $B$，其素因子均普通且在 $S$ 外，改取 $q=1+B(x^2+y^2)$。仍有 $\gg_{S,B} X/(\log X)^{3/2}$ 个允许的 $q\le X$，且 $B\mid n_q$，每个分量按真实深度 $p^j\Vert n_q$ 检验。首要目标只需上段的 $B=1$。同期 [#55 R26](../Astra-ShaPair-83a984dc-20261204/results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md) 将同一已刊筛用于分裂辅助的单个 Gaussian 素理想及其 Robert 系统。
 
 | 结果 | 在无穷性论证中已完成的步骤 | 同一对象的待证步骤 |
 |---|---|---|
@@ -35,12 +39,13 @@ $$
 | [R28](results/R28-all-true-central-two-column-minors-and-bounded-cancellation.md) | 同一未平方中央两行的实际两列外积在特征零非零，消去上界适用于这个外积。 | 排除相应模 $p$ 归一化在余有限惰 $p$ 的共同消失。特征零非零本身允许 R28(3) 的下界。 |
 | [R29](results/R29-one-global-sign-for-the-original-elliptic-and-theta-roots.md) | 每一颜色在全部真中央权与各惰素分支上只需一个固定相对符号。 | 得到无穷多个研究素数的实际未平方端点非零。 |
 | [R30](results/R30-the-original-regular-miller-unit-at-the-second-shell.md) | 计算原径向 Miller 正则单位第二壳，给出统一对数系数界。 | 检出作用于该单位的原 secondary 函数值；单位自身的系数不依赖通常主群是否无限。 |
-| [R31](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md) 与[绝对类](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) | $p\mid q-1$ 的完整原 Robert 投影、Mazur–Tate 元素与上述绝对类之间的标记、Euler 因子和周期已核。 | 证明整绝对类的阶有无穷多个普通素因子，或实现更强的模 $p$ 非零。 |
+| [R31](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md)、[绝对类](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) 与 [R39](results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md) | $p\mid q-1$ 的完整原 Robert 投影、Mazur–Tate 元素与绝对类的标记、Euler 因子和周期已核；惰辅助筛已支付阶的普通素因子支撑。 | 对任给有限 $S$ 在上述筛族证明至少一个原 $C_q\ne0\bmod n_q$。 |
 | [R32](results/R32-the-same-original-map-on-a-positive-density-ordinary-ray.md) | 同一个固定映射在全部好惰素及密度 $1/4$ 的普通族上分别无消去地读取相应两行的最小赋值。 | 在该族上对某一原端点给出无穷多个有限赋值；族的密度是读数适用范围。 |
 
 ### 同期接口的最新归属
 
 - [#53 R11](../Astra-ShaPair-371d49f5-20261204/results/R11-a-full-tame-representative-and-genuine-scalar-transcendence.md) 的全素 $\tau=0$ 作用于选出的单一 CRT 标量。每个固定标量所需的严格 adelic 容量 $>1$ 仍未证明。[#53 R15](../Astra-ShaPair-371d49f5-20261204/results/R15-the-physical-robert-radical-of-the-integral-angular-kato-class.md) 已识别同深度角类的原 Robert 根式。[#53 R16](../Astra-ShaPair-371d49f5-20261204/results/R16-two-actual-auxiliary-divisor-rows-with-zero-class-loss.md) 在每个大分裂 $p$ 可共同选无两行类群损失的辅助 $Q$，使共坏蕴含真正 theta 元素落 $I^3$。二阶系数是否在无穷多个 $p$ 避开这一约束仍未证。
+- [#53 R19](../Astra-ShaPair-371d49f5-20261204/results/R19-nonzero-leading-angular-coefficients-on-one-or-two-actual-ratio-fields.md) 对每个充分大普通 $p$ 已取得真正角角色 $\xi=(\psi_1^2\chi_{30003})_p\bmod p$ 的非零首项。其结论是单个分裂辅助 $Q_1$ 的 ratio 二阶项非零，或增选 $Q_2$ 后双 ratio 的 $(2,2)$ 项非零。这解决了角角色自己的非零供给。[R15 残余卷积 (1)](../Astra-ShaPair-371d49f5-20261204/results/R15-supplement-residual-additive-convolution-and-exact-cofactor-components.md) 使用对方的 tame 标记 $A$ 及形式平移 $u+v$；在扩大标记域中投到对方二次角色会消掉原单行的直接分量。仍须构造保留原标记及增广阶的双行比较，才能将角首项用于 $J_{137},J_{219}$ 的共同坏条件。R39 惰辅助上的原 $C_q$ 非零也仍待证明。
 - [#55 R32](../Astra-ShaPair-83a984dc-20261204/results/R32-single-inert-auxiliary-hall-projection-vanishes.md) 对应 $p\mid q+1$ 的反圆分投影，其中心恒零。本会 R31 用 $p\mid q-1$。[#55 R33](../Astra-ShaPair-83a984dc-20261204/results/R33-common-primitivity-of-actual-prime-to-p-hall-traces.md) 与 [R34](../Astra-ShaPair-83a984dc-20261204/results/R34-published-euler-system-control-and-genuine-divided-hall-units.md) 给两行共同的本原 Hall 迹与上层类群维数 $\le p-1$。真正二、三阶余矩及底域的 usual 维数上界仍需另证。
 - [#55 R35](../Astra-ShaPair-83a984dc-20261204/results/R35-finite-augmentation-sha-and-the-original-cubic-hall-test.md) 及其[有理范数补篇](../Astra-ShaPair-83a984dc-20261204/results/R35-supplement-rational-modular-symbols-and-finite-relative-sha.md) 已给 $p$ 次增广因子有限主群与实 Mazur–Tate 范数的比较。本会 R36 构造同时对两条原曲线达到最小相对长度的辅助 $q$；R37 则允许用 $p^j$ 深度处的正赋值二次类直接控制原底域通常主群。
 
