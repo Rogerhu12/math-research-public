@@ -56,7 +56,7 @@ No inversion of the computed angular map is needed to find these coefficients. F
  T_1=\frac{\operatorname{TV}_u(\bar r)+\operatorname{TV}_u(\bar s)}{2\pi},\quad
  G_1=\sup_u\frac{\bar a}{\bar L}\max(|\bar r_u|,|\bar s_u|).
 \]
-The frozen potential gives $\bar L=\kappa+H_{uu}+J$ and $\bar a=1+\langle J\rangle_u$. Starting from the common waist, $U,V,d\to0$ since both solutions tend to $1/\kappa$ with the same angle and mass. Integrate from $\epsilon>0$ and pass to zero if the upper coefficients and defects are integrable. At the actual first quartic, $q/t$ is bounded above and below by positive constants. The saved polynomial has $F(0)=F_t(0)=F_{tt}(0)=0$, hence $F_u=O(t^3)$, $\bar n=O(t^2)$ and $w,w_u=O(t^2)$ in angular norms. This gives integrable defects.
+The frozen potential gives $\bar L=\kappa+H_{uu}+J$ and $\bar a=1+\langle J\rangle_u$. Starting from the common waist, $U,V,d\to0$ since both solutions tend to $1/\kappa$ with the same angle and mass. Integrate from $\epsilon>0$ and pass to zero if the upper coefficients and defects are integrable. At the actual first quartic, $q/t$ is bounded above and below by positive constants. The saved polynomial has $F(0)=F_t(0)=0$ exactly. Its rounded bubble coefficient may leave a small nonzero $F_{tt}(0)$. Nevertheless $F_u=O(t^2)$, $\bar n=O(t)$ and $w,w_u=O(t)$ in every finite angular norm. Since $q/t$ is bounded below, the defects remain bounded and integrable.
 
 A finite supersolution with $2V<\inf_x(\bar r+\bar s)$ throughout the interval keeps $r+s$ positive and both values bounded. The transported-gradient identities of the preceding theorem give continuation while $q>0$. To compare the original material labels observe that
 \[
