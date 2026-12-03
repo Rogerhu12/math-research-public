@@ -462,3 +462,6 @@
 - **已证明：** [R938：真实非圆负肩可穿过K=0接成显式平锥，并保整个短延伸的法管](results/R938-a-true-noncircular-negative-shoulder-crosses-to-a-developed-flat-cone-with-its-normal-tube.md)。沿真实输运y_t=−m/L的Q=q/L,V,G对称能量只受(q′/q)+控制；P=1/L无奇恢复。真全XYZ/标签/法线锥公式及旧法管坐标的正Jacobian给所有r<.32短延伸，两侧与腰联合，面积工作仍>.10。保旧p至.5后是一次新材料选择，不充同g的闭帽精化。
 
 - **已证明（明确范围）：** [R938：小真极盘的一组固定材料、完整旋转参考和两真实镜轴同长连接](results/R938-a-small-round-polar-metric-with-a-physical-two-axis-bridge-of-common-length.md)。A=.10/W1.83/R.10给p>0、4+pp″−p′²>1；旋转参考D<2.85/reach≥.52。真实非圆肩到同一spindle两轴有严格正三段长度、匹全端2jet、κ<3.04。全角ln−m²=K/Codazzi/闭嵌入仍开，不把参考或两轴当目标。
+
+- **已证明：** [联合凸形状锥的材料方差、主曲率和有序法弦导数](results/the-convex-anchor-shape-cone-tests-the-material-curvature-and-double-normal-derivatives-together.md)。每真实锚列的三类导数均仿射于锚，支持函数和LP对偶给同一场的有限maximin；重复主曲率需全切向矩阵，后验有限重读不充连续reach。
+- **已证明：** [每个已认证native面上的真正定曲面元](results/a-positive-curved-surface-element-on-each-certified-native-face-of-the-exterior.md)。严格normal-foot导数、Jπ=(m·n)/det A_T、真梯度与能量张量、共享边trace及变Q的coarea。只用原native法向与全域degree界，不用新XYZ弦面法向；切域/数值求积/同g收敛另需。
