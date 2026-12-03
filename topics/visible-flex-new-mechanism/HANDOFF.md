@@ -4,8 +4,8 @@
 
 ## 规矩、实际同步与历史
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 01:12:01 UTC / 8a3823e9e8a1acf04c3bc2e26a63e6dbfb857655**。
-私库最近实际终端 pull 为 **2026-12-03 01:11:59 UTC / 5251ea0d32913453ba481fdf213580c558d79062**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 02:04:32 UTC / 6ea3a6b3f2103d66241d69cd03e212c2f3081fb7**。
+私库最近实际终端 pull 为 **2026-12-03 02:04:29 UTC / 7ef212215fa84ad8b695985af2f78512694cedcf**；QUEUE本会话2026-12-02进行中。
 root官读native47006599257/job143913280722真pull/01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4；科学0，下次≤2026-12-03 02:12:01 UTC。01:39重试失败x64 run47005028442/job143936574758；01:51新main直接native09dc818触发run47014992968，两者科学0待实际回执。原故障/全部art见archive/log。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force；根8只小UTF8 API发表。无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-consuming-the-actual-mixed-bridge-and-projector.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
