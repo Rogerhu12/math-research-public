@@ -117,8 +117,6 @@ def run(a,tmp,s):
     oldsolver=radial.PathSolver(old,opts)
     report['native_rank']=rank.check(model,oldsolver,None,guard)
     radial.save(path,report)
-    if not report['native_rank']['identified']:
-        return unresolved('native_complete_natural_complement_unresolved')
     cache=tmp/'g3-tiles'
     cache.mkdir(exist_ok=True)
     safe=set()
@@ -132,8 +130,8 @@ def run(a,tmp,s):
         if key not in report:
             report[key]=rank.check(model,oldsolver,axis,guard)
             radial.save(path,report)
-    if not all(report[k]['identified'] for k in ('G3_rank','G3_half_rank')):
-        return unresolved('source_natural_complement_unresolved')
+    if not all(report[k]['identified'] for k in ('native_rank','G3_rank','G3_half_rank')):
+        return unresolved('complete_natural_complement_unresolved_on_one_or_more_measured_rules')
     solver=radial.PathSolver(model,opts)
     row=dict(degree=5.,target_mm=None)
     q=theta.DuringBudget(model,rules[0],False)
