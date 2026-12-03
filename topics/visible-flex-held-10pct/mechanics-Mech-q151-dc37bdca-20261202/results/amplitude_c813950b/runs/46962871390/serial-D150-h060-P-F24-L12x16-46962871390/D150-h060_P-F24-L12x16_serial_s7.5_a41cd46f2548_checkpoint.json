@@ -3144,6 +3144,103 @@
           "predecessor_rms_mm": 1.059744157812159e-06
         }
       ]
+    },
+    {
+      "branch": "forward",
+      "alpha_deg": 46.875,
+      "parent_sha256": "a0a2a5cc931dd3ef109e533bd44a6c14ae155257580b43dc17745842b0dfbd2f",
+      "target_deg": 52.5,
+      "outcome": "subdivide",
+      "stage": {
+        "projected_rms_mm": 7.843537804910398e-08,
+        "predictor_kind": "previous_native_reference_metric_projection",
+        "negative_mode_event": null,
+        "stable_candidates": 1,
+        "multiple_distinct_stable_candidates": false,
+        "tie_tolerance_J": 1e-12,
+        "distance_metric": "Cartesian displacement RMS with the compact reference-A area weights",
+        "selection": "lowest measured native energy of reached stable candidates, then predecessor RMS in the stated energy tie",
+        "section_inertia": {
+          "negative": 0,
+          "near_zero": 0,
+          "positive": 566,
+          "method": "sparse_core_and_pivoted_border",
+          "full_inertia_checked": true
+        },
+        "ray_inertia": {
+          "negative": 0,
+          "near_zero": 0,
+          "positive": 567,
+          "method": "sparse_core_and_pivoted_border",
+          "full_inertia_checked": true
+        },
+        "critical_space": "strict_active_fixed_section",
+        "lowest_reference_normalized": {
+          "fixed_C": {
+            "lowest": 0.27368115769122575
+          },
+          "free_C_ray": {
+            "lowest": 0.014377739847570216
+          }
+        },
+        "candidate_records": [
+          {
+            "state": {
+              "file": "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_0007_forward_a46.8750000000.npy",
+              "sha256": "93eeedeeabc82057ce8b79f2df5bc5100e21b395b53f68514994cf488a1e3a0f",
+              "coefficients": 574
+            },
+            "native_U_J": 0.046980837499522275,
+            "C_mm": -2.3228961802924514e-18,
+            "active_zero": true,
+            "native_orientation_kkt_dual": 6.079045857419554e-06,
+            "native_critical_tangent": {
+              "negative": 0,
+              "near_zero": 0,
+              "positive": 566,
+              "method": "sparse_core_and_pivoted_border",
+              "full_inertia_checked": true
+            },
+            "native_stationary": true,
+            "native_stable": true,
+            "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+            "source_perturbation_sign": null,
+            "source_perturbation_mm": null,
+            "predecessor_rms_mm": 1.058253249814032e-06
+          }
+        ],
+        "active_set_changed": true,
+        "C_change_mm": -2.6741126314405835e-06,
+        "predecessor_rms_mm": 1.058253249814032e-06,
+        "previous_alpha_deg": 45.0,
+        "advanced_angle_deg": 1.875
+      },
+      "candidates": [
+        {
+          "state": {
+            "file": "D150-h060_P-F24-L12x16_serial_s7.5_a41cd46f2548_0007_forward_a46.8750000000.npy",
+            "sha256": "93eeedeeabc82057ce8b79f2df5bc5100e21b395b53f68514994cf488a1e3a0f",
+            "coefficients": 574
+          },
+          "native_U_J": 0.046980837499522275,
+          "C_mm": -2.3228961802924514e-18,
+          "active_zero": true,
+          "native_orientation_kkt_dual": 6.079045857419554e-06,
+          "native_critical_tangent": {
+            "negative": 0,
+            "near_zero": 0,
+            "positive": 566,
+            "method": "sparse_core_and_pivoted_border",
+            "full_inertia_checked": true
+          },
+          "native_stationary": true,
+          "native_stable": true,
+          "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+          "source_perturbation_sign": null,
+          "source_perturbation_mm": null,
+          "predecessor_rms_mm": 1.058253249814032e-06
+        }
+      ]
     }
   ]
 }
