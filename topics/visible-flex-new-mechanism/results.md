@@ -400,3 +400,5 @@
 - 已证明：[三种及连续族真正不同的同球面内蕴度量空间极帽](results/R938-three-genuinely-different-spatial-polar-caps-on-one-round-metric-and-their-complete-receiving-traces.md)，显式全rim/三矩/全角正常场端条件，κ<3.68与盘自身法管；整桥T、接缝和闭面厚度仍须另付。
 
 - 已证明：[一份真实半径场使全部材料经线等长的凸根、C²正则与几何容量](results/equalizing-the-lengths-of-every-material-meridian-by-a-single-physical-radius-field.md)。给短轴增长/长轴缩短的量化条件及全正常管充分预算；经线等长只消E一项，F与G全角共同性另需解。
+
+- 已证明：[两硬纬圈及多纬圈差约束回路给真正非零共同度量误差下界](results/R938-a-near-chord-and-a-distant-meridian-between-two-hard-latitudes-bound-the-common-metric-error.md)，只需真实位置/厚度与同一完整g；给C²短证、任意相位配准及有限正宽位置证方式，旧数组自动包真母图未假定。
