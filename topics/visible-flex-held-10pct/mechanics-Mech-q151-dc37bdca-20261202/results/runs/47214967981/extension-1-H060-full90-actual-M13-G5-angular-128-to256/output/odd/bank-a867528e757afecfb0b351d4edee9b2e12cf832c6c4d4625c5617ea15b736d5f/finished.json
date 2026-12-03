@@ -1,0 +1,29 @@
+{
+  "observables": {
+    "energy_J": 0.15618713103005688,
+    "membrane_J": 0.004758652831465191,
+    "bending_J": 0.15142847819859168,
+    "min_area_ratio": 0.9986075253917871,
+    "mid_abs": 0.0018500517923154649,
+    "exterior_abs": 0.009736097213118015,
+    "interior_abs": 0.009562280596474411,
+    "surface_abs": 0.009736097213118015
+  },
+  "block_receipt": {
+    "contract_sha256": "b0748561f4e6b88bb769d5971fea3a582224c2a3e524a94cc9eb8d1b39b48607",
+    "resumed_blocks": 0,
+    "completed_blocks": 556,
+    "index_sha256": "b1493a640f296b84515d62298afd4a5c318bb875e6be1e4f3db89a67755fec43",
+    "physical_field_sha256": "a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288",
+    "source_identity": "603a42203e359eac2cb7edecf54af098e50f9030c2b18c62f87f05dad02fbbb8",
+    "dimension": 9087,
+    "operator_energy_minus_positive_components_J": 5.551115123125783e-17,
+    "index": "odd/bank-a867528e757afecfb0b351d4edee9b2e12cf832c6c4d4625c5617ea15b736d5f/states/blocks/angular_half_first_variation/index.json",
+    "original_u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "odd_u_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+    "paired_256_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+    "angular_weight_per_half": 0.04908738521234052,
+    "numerical_force_sha256": "f5e2ef03164ae4ea77a499a21956eb620a78529ef27ca87cc90df6619537b29d",
+    "numerical_bending_force_sha256": null
+  }
+}
