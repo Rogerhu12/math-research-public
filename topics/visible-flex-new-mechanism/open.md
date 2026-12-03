@@ -212,3 +212,8 @@ R935实际正定00bc93d1 G/24630e5f LC的首次二形修正已发：source18472f
 
 
 bounded-turn首方向官返46996977084/job143878924615、summaryc1515f461d75d8f804ca03df9d74da4192df2834959cdb3d2a369d03f7ee6509：[实际记录](notes/2026-12-03-the-bounded-turn-direction-stops-before-cubic-closure.md)。两精度同选.125/.12，dI3≈662897.71336；小幅−.000784147545实际I3≈519290.08650，较大−.3207841475仍正346962.25645且κD/10样1.27370。无cross/无R32/无I5，不能继续原单方向假称闭合。四完整态留，下一仅可换受几何预算限制的新方向。
+
+
+全补域8862465[谐密度方差与真实clamped伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)已root/cap/exact全文核：J=0精确等价于包括两肩的完整材料等距流，边界通量/双缝C²和横向period均证明；一次真实Dirichlet伴随给法速度导数。真能量转sup需W0/Kp/Kt，有限PL的帽三矩与全标高heap仅为离散实读。下一在真实全外域状态上计算，再接全肩，不把中域零或近零当全族。
+
+新短肩dbefd[双向极值前沿判据与闭比较](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)：b=.17、H=3.125+.01cos真卷积、p″=.375到T=.30，全低圆极值已经消失，κ<3.135；恒高度凸片与支函数二jet封顶给实闭D<3.14、δmat>.946>.3D及五标δE>0。root/exact独核。两肩共g而薄远帽g/reach未解；不把它覆盖旧.5已在跑的mixed。进一步需厚闭几何或完整真同g远盘。
