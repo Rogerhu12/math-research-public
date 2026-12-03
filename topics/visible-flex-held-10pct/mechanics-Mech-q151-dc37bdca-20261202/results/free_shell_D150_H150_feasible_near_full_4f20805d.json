@@ -1,0 +1,57 @@
+{
+  "inputs_sha256": {
+    "results/free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.csv": "3a8b5c06928d474ac187a9dc898e8e6215310dbb7c1835073dd2f9714e07610b",
+    "results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.csv": "8d0f2deec8f719832296b15273e465346ed252be6406814afe9f1177a6675fbd",
+    "parameters/amplitude_4f20805d.json": "3090e7a503803362931bba433070dd0f72f27045a5be98dbd2f841f36054d844"
+  },
+  "count": 10,
+  "size_factor": 0.8268001397202,
+  "D150_h060_equivalent_H150_wall_mm": 0.7256892823010986,
+  "angular_grid": 128,
+  "rules": "original48 material-ring L2 equilibria; G5 readouts",
+  "control": "equal C/C0 at equal alpha; target lengths and thickness held at their target values for both energies",
+  "energy_of_rescaled_field": "lambda^2 (h_target/h_source) U_membrane + (h_target/h_source)^3 U_bending",
+  "excess_denominator": "actual target-state total potential energy at the same C and angle",
+  "observed": {
+    "H040_to_D_relative_excess": {
+      "minimum": 0.01750902887686395,
+      "minimum_alpha_i": [
+        90,
+        2
+      ],
+      "maximum": 0.029858023615794524,
+      "maximum_alpha_i": [
+        0,
+        1
+      ]
+    },
+    "H080_to_D_relative_excess": {
+      "minimum": 0.0007682544747116373,
+      "minimum_alpha_i": [
+        90,
+        2
+      ],
+      "maximum": 0.0013601303265910023,
+      "maximum_alpha_i": [
+        0,
+        1
+      ]
+    },
+    "D_to_H080_relative_excess": {
+      "minimum": 0.0006798520917244319,
+      "minimum_alpha_i": [
+        90,
+        2
+      ],
+      "maximum": 0.001203592089158758,
+      "maximum_alpha_i": [
+        0,
+        1
+      ]
+    }
+  },
+  "source_fields_reoptimized": 0,
+  "transferred_fields_assessed_for_stationarity": false,
+  "global_minima_or_history_connection_verified": false,
+  "table_sha256": "86612a51a5eaf95f30c7e14aa95a7bd2ffda26415b7a73b82eba992440d3bcb4"
+}
