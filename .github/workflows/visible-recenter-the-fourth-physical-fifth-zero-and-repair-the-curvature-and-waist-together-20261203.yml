@@ -1,0 +1,154 @@
+name: Recenter the fourth physical fifth zero and couple the measured waist and curvature
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-recenter-the-fourth-physical-fifth-zero-and-repair-the-curvature-and-waist-together-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-recenter-the-fourth-physical-fifth-zero-and-repair-the-curvature-and-waist-together-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 150
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-recenter-the-fourth-physical-fifth-zero-and-repair-the-curvature-and-waist-together-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/*.py
+            /topics/visible-flex-new-mechanism/computations/run-recenter-the-fourth-physical-fifth-zero-and-repair-the-curvature-and-waist-together-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 mpmath==1.3.0
+      - name: Restore actual received states and verify all source identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git rev-parse HEAD
+          mkdir -p received
+          for key in $(jq -r '.artifacts | keys[]' "$PROJECT/$CFG"); do
+            id=$(jq -er --arg key "$key" '.artifacts[$key].artifact' "$PROJECT/$CFG")
+            hash=$(jq -er --arg key "$key" '.artifacts[$key].sha256' "$PROJECT/$CFG")
+            bytes=$(jq -er --arg key "$key" '.artifacts[$key].bytes' "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "$key.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+            echo "$hash  $key.zip" | sha256sum -c -
+            test "$(wc -c <"$key.zip")" -eq "$bytes"
+            unzip -p "$key.zip" summary.json > "received/$key.json"
+            test -s "received/$key.json"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_text())
+          def blob(data):
+              return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          source=root/cfg['source_script']
+          assert blob(source.read_bytes())==cfg['source_git_blob']
+          compile(source.read_bytes(),str(source),'exec')
+          for path,wanted in cfg.get('dependency_blobs',{}).items():
+              data=(root/path).read_bytes()
+              assert blob(data)==wanted,path
+              print('SOURCE_SHA256',hashlib.sha256(data).hexdigest(),path,flush=True)
+          for path,wanted in cfg.get('source_sha256',{}).items():
+              assert hashlib.sha256((root/path).read_bytes()).hexdigest()==wanted,path
+          for key,row in cfg['artifacts'].items():
+              data=Path('received',key+'.json').read_bytes()
+              if 'summary_sha256' in row:
+                  assert hashlib.sha256(data).hexdigest()==row['summary_sha256'],key
+              print('RECEIVED_SUMMARY',key,len(data),hashlib.sha256(data).hexdigest(),flush=True)
+          for key,meta in cfg.get('saved_states',{}).items():
+              with zipfile.ZipFile(key+'.zip') as archive:
+                  hits=[name for name in archive.namelist() if Path(name).name==meta['name']]
+                  if len(hits)!=1:raise ValueError('Expected one exact stored state for '+key)
+                  data=archive.read(hits[0])
+              if hashlib.sha256(data).hexdigest()!=meta['sha256']:raise ValueError('Stored state identity differs: '+key)
+              target=Path('received',key+'-states',meta['name'])
+              target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
+              print('RECEIVED_STATE',key,len(data),meta['sha256'],flush=True)
+          prior=json.loads(Path('received/parent.json').read_bytes())
+          if len(prior['accepted'])!=4 or len(prior['samples'])!=133:raise ValueError('Wrong four-step physical return')
+          last=prior['accepted'][-1];target=last['physical']['four'][0]
+          target_iter=prior['iterations'][2]
+          rejected,=[x for x in target_iter['tries'] if x['fraction']==1.]
+          badfour=rejected['trial']['physical']['four']
+          wanted=[last['state'],target_iter['adjoint']]
+          for item in prior['samples']:
+              z=item.get('four')
+              if z is None:continue
+              if abs(z[0]-target)<2e-7 or (item['stage']=='trial' and z==badfour):
+                  wanted.extend(item[k] for k in ('state','lower','upper'))
+          dest=Path('received/physical');dest.mkdir(exist_ok=True)
+          with zipfile.ZipFile('parent.zip') as archive:
+              for name,meta in {x['name']:x for x in wanted}.items():
+                  names=[k for k in archive.namelist() if Path(k).name==name]
+                  if len(names)!=1:raise ValueError(name)
+                  data=archive.read(names[0])
+                  if len(data)!=meta['bytes'] or hashlib.sha256(data).hexdigest()!=meta['sha256']:raise ValueError(name)
+                  (dest/name).write_bytes(data)
+                  print('REAL_PRIOR_FINITE_FIELD',name,len(data),meta['sha256'],flush=True)
+          PY
+      - name: Evaluate the released physical materials and their full sphere
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_text())
+          source=root/cfg['source_script'];raw=source.read_bytes()
+          sys.path.insert(0,str(root/'scripts'))
+          result=Path('result');result.mkdir(exist_ok=True)
+          sys.argv=[str(source)]+[str(config) if x=='{CONFIG}' else x for x in cfg['argv']]
+          started=time.perf_counter_ns()
+          try:
+              runpy.run_path(str(source),run_name='__main__')
+          finally:
+              cost=time.perf_counter_ns()-started
+              receipt=dict(actual_entry_imports_and_output_ns=cost,source_commit=os.environ['GITHUB_SHA'],
+                source_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],
+                timing_scope='Actual new scientific entry and its imports/report output; dependency install and artifact retrieval excluded; contained script timing is not additive')
+              if (result/'summary.json').exists():
+                  data=(result/'summary.json').read_bytes();doc=json.loads(data)
+                  receipt.update(summary_sha256=hashlib.sha256(data).hexdigest(),summary_bytes=len(data),
+                     reported_internal_ns=doc.get('science_ns'),new_pole_fields=len(doc.get('samples',[])),
+                     actual_fifth_zero_steps=len(doc.get('accepted',[])))
+                  def brief(z):
+                      geo=z.get('geometry',{})
+                      return {**{k:z.get(k) for k in ('four','A2','d','x','H2','curvature','read_gap','pass_reference')},
+                              **{k:geo.get(k) for k in ('D','kappa','thickness_product','max_old_waist_weak_excess','max_excess_s','old_one_fifth_excess','diameter_weak_max','diameter_weak_s','B_from_sample_D','optimized_triangle','optimized_at_old_worst')}}
+                  print('RECENTER_STATUS',json.dumps({k:doc.get(k) for k in ('status','error','stop','old_strongest_curvature','old_Dcap','new_trial_Dcap','added_pulse_supports','former_weak_site','optimized_weak_site','rejected_comparison')}),flush=True)
+                  print('RESTORED_PHYSICAL_ORIGIN',json.dumps(brief(doc.get('initial_frozen_same_coefficients',{}))),flush=True)
+                  for row in doc.get('iterations',[]):
+                      print('REAL_NEW_TRANSVERSE',json.dumps({k:row.get(k) for k in ('iteration','transverse','plans','state')}),flush=True)
+                      for v in row.get('trials',[]):
+                          print('ACTUAL_ZERO_TRIAL',json.dumps(dict(iteration=row['iteration'],fraction=v['fraction'],root=v.get('trial_root'),stop=v.get('stop'),state=v.get('state'),trial=brief(v.get('trial',{})),frozen=brief(v.get('frozen',{})))),flush=True)
+                  cp=doc.get('separate_coupled_comparison',{})
+                  if cp:
+                      print('SEPARATE_FIFTH_RELEASED_PLAN',json.dumps(cp.get('model')),flush=True)
+                  for v in cp.get('trials',[]):
+                      print('SEPARATE_FIFTH_RELEASED_FINITE',json.dumps(dict(fraction=v['fraction'],stop=v.get('stop'),state=v.get('state'),trial=brief(v.get('trial',{}).get('physical',{})),frozen=brief(v.get('frozen',{}).get('physical',{})))),flush=True)
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_NUMERIC_RECEIPT '+json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: recentered-physical-fifth-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
