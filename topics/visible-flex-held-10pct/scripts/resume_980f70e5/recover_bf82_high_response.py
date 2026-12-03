@@ -16,6 +16,7 @@ import sys
 
 
 HISTORY={
+    "988d32":"e02abe4a684df494aa673b29003483b8753c460b3848a53f0deaf22f32376d90",
     "0d32":"d496d715c2e3259de5fad6612daa01d2f9cb2da41cce8752c2e5f439405e36f3",
     "5d32":"f398a6ebc1d61ac6719c6e02db528405eb05c92af014b023dc297828d1425ddd",
     "bf32":"10a4c307d98193a696196ac58d541f07ae6964e64e26deddf79fb3f145094e0f",
@@ -46,8 +47,12 @@ def main():
         temp=out/"recovery-ledger.partial.json";temp.write_text(json.dumps(ledger,indent=2)+"\n");temp.replace(out/"recovery-ledger.json")
     def command(name,args):
         print(json.dumps({"stage":name,"state":"start"}),flush=True)
-        with (out/(name+".log")).open("a") as log:
-            subprocess.run([str(x) for x in args],cwd=s,stdout=log,stderr=subprocess.STDOUT,check=True)
+        log_path=out/(name+".log")
+        with log_path.open("a") as log:
+            result=subprocess.run([str(x) for x in args],cwd=s,stdout=log,stderr=subprocess.STDOUT)
+        if result.returncode:
+            print(log_path.read_text(errors="replace")[-16000:],flush=True)
+            raise subprocess.CalledProcessError(result.returncode,[str(x) for x in args])
         print(json.dumps({"stage":name,"state":"complete"}),flush=True)
     def record(name,path):
         actual=sha(path)
@@ -57,6 +62,8 @@ def main():
         save()
     def original(name,control,order,radial,source,seed=False,lobatto=False):
         folder=out/name;folder.mkdir(exist_ok=True)
+        if not (folder/"field.json").exists() and (folder/"checkpoint.json").exists():
+            source=folder/"checkpoint.json";seed=True
         args=["node","--max-old-space-size="+str(a.heap),s/"shared_raw_shoulder.cjs"]
         for key,value in fixed_inputs.items():args+=["--"+key,value]
         args+=["--joint",control,"--order",str(order),"--radial",str(radial),
@@ -67,13 +74,21 @@ def main():
         if not (folder/"field.json").exists():command(name,args)
         return folder
     candidates=list(a.paid.rglob("*.json"))
+    ledger["paid_json_files"]=[{"file":str(q.relative_to(a.paid)),"sha256":sha(q),"bytes":q.stat().st_size} for q in candidates]
+    save()
+    print(json.dumps({"paid_inventory":ledger["paid_json_files"]}),flush=True)
     exact_high=next((q for q in candidates if sha(q)==HISTORY["bf48"]),None)
     if exact_high:
-        field=out/"paid-bf82-field.json";shutil.copy2(exact_high,field)
+        field=out/"paid-bf82-field.json"
+        if exact_high.resolve()!=field.resolve():shutil.copy2(exact_high,field)
         ledger["path"]="reuse exact paid bf82 field; no nonlinear recovery";record("bf48",field)
     else:
         old=next((q for q in candidates if sha(q)==HISTORY["0d32"]),None)
-        if old is None:raise RuntimeError("Paid artifact does not contain the recorded 0d32 field")
+        if old is None:
+            warm=next((q for q in candidates if sha(q)==HISTORY["988d32"]),None)
+            if warm is None:raise RuntimeError("Paid artifact contains neither the exact recorded 0d32 field nor its exact paid 988d32 warm field")
+            record("988d32",warm)
+            old=original("0d32",base/"keep-shared-shoulder/joint-988d-high-mode-guards.json",32,440,warm)/"field.json"
         record("0d32",old)
         d5=original("5d32",base/"common72-analytic-r256/keep-shared-shoulder/joint-full72-axis-return.json",32,440,old)
         record("5d32",d5/"field.json")
@@ -84,7 +99,7 @@ def main():
         # not edit history, nodes, dense coefficients, or metadata to fit a hash.
         complete=original("bf48-completed-checkpoint",joint,48,290,first/"checkpoint.json",seed=True,lobatto=True)
         field=complete/"checkpoint.json";record("bf48",field)
-        ledger["path"]="paid 0d32 -> original 5d32 -> original bf32 -> original bf48 -> original completed-checkpoint path"
+        ledger["path"]="exact paid 988d32 or 0d32 -> original 0d32 when needed -> original 5d32 -> original bf32 -> original bf48 -> original completed-checkpoint path"
     actual=ledger["restored"]["bf48"]["sha256"]
     ledger["status"]="historical bf82 field recovered bitwise" if actual==HISTORY["bf48"] else "distinct original bf82 finite field; all subsequent quantities independently measured"
     save()
