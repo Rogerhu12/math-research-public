@@ -61,3 +61,5 @@
 - [R25：四个CM分支上的同一对角类及其原椭圆分量的中心消失](results/R25-the-coherent-four-branch-diagonal-and-its-vanishing-in-both-elliptic-factors.md)：全普通塔的重数晶格给确切两条分支关系；实际BSV类的四个Hecke特征中心全部零。共同权因子的除法仍受非自由晶格约束，不含导后类非零或通常Sha上界。
 
 - [R26：原法向与中心三次项的规范全局Massey积](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)：精确cochain、完整indeterminacy、真实一元除参及单p处H²给原配对首项的全局解释；原交叉单位给同目标的非零Bockstein基。未证明两者的比例非零或无穷通常有限性。
+
+- [R28：两个正规化原对角类与通常Sha](results/R28-two-normalized-diagonal-classes-and-the-usual-shafarevich-tate-groups.md)，及[原整Robert系统和首个p次反圆分层的二次矩](results/R28-original-integral-robert-system-and-quadratic-anticyclotomic-moment.md)：实际局部调节子为单位、两对偶指数给e=2t+τ，正规化中心非零恰等价通常有限性；固定平滑给原函数与AH类的全二变量整单位等式。通常无限迫原二次加权Kummer乘积为p次幂，尚无横向非消失。
