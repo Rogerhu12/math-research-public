@@ -85,7 +85,7 @@ def main():
         state = rec["state"]["sha256"]
         selection = rec["step_selection"]
         rb = rec["native_readback"]
-        if not (rec["alpha_deg"] == 0 and doc["trajectory_anchor"] is None and
+        if not (rec["alpha_deg"] == 0 and (doc.get("anchor") or {}).get("kind") == "natural_A" and
                 rec.get("parent_native_state_sha256") is None and rec["accepted_step"] and
                 rec["frame_proper"] and rec["rigid_orbit_rank"] == 6 and
                 rec["native_polish"]["native_stationarity_pass"] and
