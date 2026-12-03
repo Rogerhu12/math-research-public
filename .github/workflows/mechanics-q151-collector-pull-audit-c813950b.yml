@@ -1,0 +1,106 @@
+name: Mechanics q151 sealed collector and README audit c813950b
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_collector_pull_launch_c813950b.json'
+
+permissions:
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      DATA_REF: f5270438da092eb69ec2e93de0881440eaa45400
+      COLLECTOR_REF: e0a24ac965fefa132c8fe9890571254cc268dbc0
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters
+      - id: config
+        name: Verify the explicit software audit source
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,re
+          from pathlib import Path
+          base=Path(os.environ["TASK"])
+          config=json.loads((base/"parameters/amplitude_collector_pull_launch_c813950b.json").read_text())
+          assert config["collector_source"]==os.environ["COLLECTOR_REF"] and config["natural_data_source"]==os.environ["DATA_REF"]
+          assert config["request_id"]=="c813950b-e0a-sealed-collector-true-pulls" and config["read_coefficient_arrays"] is False
+          tool=base/"scripts/check_project_readme_pulls_c813950b.py"
+          assert config["pull_probe_sha256"]==hashlib.sha256(tool.read_bytes()).hexdigest()=="bdbbac4830c773b6db2dde6abe5192178621a3cb0ba811537395069f42cc465d"
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.COLLECTOR_REF }}
+          path: collector
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check the fourteen frozen journals and the natural-origin receipts
+        run: |
+          set -euo pipefail
+          dest="$GITHUB_WORKSPACE/$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/collector-pulls"
+          mkdir -p "$dest"
+          git -C collector fetch --no-tags --depth=1 --filter=blob:none origin "$DATA_REF"
+          cd "collector/$TASK"
+          test "$(git rev-parse HEAD)" = "$COLLECTOR_REF"
+          python scripts/check_amplitude_collect_sealed_c813950b.py --output "$dest/sealed_collector_qa.json"
+          python scripts/check_amplitude_natural_origin_c813950b.py --output "$dest/natural_origin_qa.json"
+      - name: Pull both main branches and fingerprint the designated READMEs
+        if: always() && steps.config.outcome == 'success'
+        env:
+          Q151_PRIVATE_READ_TOKEN: ${{ secrets.MR_TOKEN }}
+        run: |
+          set -euo pipefail
+          tool="$TASK/scripts/check_project_readme_pulls_c813950b.py"
+          echo "bdbbac4830c773b6db2dde6abe5192178621a3cb0ba811537395069f42cc465d  $tool" | sha256sum --check --status
+          dest="$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/collector-pulls"
+          python -I -S "$tool" --output "$dest/readme_pulls.json"
+      - name: Preserve recoverable JSON and checksums in the ordinary run log
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          d=Path(os.environ["TASK"])/"results/amplitude_stability_c813950b/runs"/os.environ["GITHUB_RUN_ID"]/"collector-pulls"
+          manifests={}
+          for name in ("sealed_collector_qa.json","natural_origin_qa.json","readme_pulls.json"):
+              p=d/name
+              if p.is_file():
+                  raw=p.read_bytes();digest=hashlib.sha256(raw).hexdigest()
+                  manifests[name]=digest
+                  print("Q151_VERIFIED_RECEIPT "+json.dumps({"name":name,"sha256":digest,"json_text":raw.decode("utf-8")},separators=(",",":")))
+          d.mkdir(parents=True,exist_ok=True)
+          index=dict(run_id=os.environ["GITHUB_RUN_ID"],workflow_commit=os.environ["GITHUB_SHA"],
+                     collector_source=os.environ["COLLECTOR_REF"],natural_data_source=os.environ["DATA_REF"],files_sha256=manifests)
+          (d/"audit_index.json").write_text(json.dumps(index,indent=2)+"\n")
+          PY
+      - if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-c813950b-collector-pulls-${{ github.run_id }}
+          path: ${{ env.TASK }}/results/amplitude_stability_c813950b/runs/${{ github.run_id }}/collector-pulls/*.json
+          if-no-files-found: warn
+      - name: Publish the same small JSON on a run-specific reference
+        if: always()
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          dir="$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/collector-pulls"
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse -- "$dir/"*.json
+          git commit -m "Record sealed-shell collector and actual README pulls for run $GITHUB_RUN_ID"
+          git rev-parse HEAD
+          timeout 90 git push origin "HEAD:refs/heads/Mech-q151-c813950b-collector-result-$GITHUB_RUN_ID"
