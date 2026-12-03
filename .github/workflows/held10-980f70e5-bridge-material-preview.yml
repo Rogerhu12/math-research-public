@@ -1,0 +1,63 @@
+name: Check the original physical-angle bridge adapter
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bridge-material-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: held10-bridge-material-preview-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 63015ce7b57954fdc2b1edd44a9867c30016ba7e
+  RULES_READ: 63015ce7b57954fdc2b1edd44a9867c30016ba7e
+jobs:
+  new_adapter_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Read the already published adapter
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/registered-bridge-check"
+        Q="$RUNNER_TEMP/registered-bridge-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and check the current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/registered-bridge-check/rules-read.txt"
+    - name: Check the new nonuniform material interpolation
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/registered-bridge-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/registered-bridge-check"
+        node "$S/verify_registered_bridge_material_interpolator.cjs" "$P/material-interpolation.json"
+        cp "$S/verify_registered_bridge_material_interpolator.cjs" "$S/registered_shoulder_cone_preview.cjs" "$P/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-registered-bridge-check-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/registered-bridge-check
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
