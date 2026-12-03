@@ -188,7 +188,7 @@ def run(a):
             details={k:old[k] for k in ('membrane_J','bending_J','shell_J','min_area_ratio','quadrature_strain_extrema')}
             high.bind_signed(x,old['shell_J']*1000.,frame['shell_gradient'],details)
             first=ctrl.read(high,x,d)
-            check(high.traversals==0 and matches(first[1],predicted) and
+            check(high.traversals==0 and np.allclose(first[1],predicted,rtol=2.e-7,atol=2.e-9) and
                   abs(first[2]['total_potential_J']-pad['rules']['fine']['quantities']['total_J'])<=2.e-11,'Parent source reuse differs')
             result['initial']=dict(fine=first[2],measured_parent_inf=old['projected_inf'],
                  shell_source_traversals=high.traversals,direct_replay_gradient_abs_inf=float(np.max(abs(first[1]-fine_grad['projected_total']))))
