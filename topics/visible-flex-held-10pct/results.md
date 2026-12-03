@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R296](results/R296-the-complete-bf5e-original-shoulder-certificate.md)：bf5e自身原L48/290肩全部1182真闭格/六带/完整角圈metric≤5.2375427104502e−12，四个后验状态全齐。首粗K≤5.39902158321，自己128角盒继续；真肩锥桥与全闭几何未合，不借988d数字。
+
 - [R295](results/R295-full-circle-original-developable-terminal-series.md)：原Frenet可展端口6jet、物理角非线性变换及严格有限Fourier组合余项；1278独立断言已过。同bf5e诊断分支全正，尚待真实端点与后验残余，不冒肩锥已闭。
 
 - [R294](results/R294-registered-full-time-family-and-material-mesh-generator.md)：原物理角全时共轭、固定上3下1标、材料ID及闭面网格入口；11737结构核对和真实Node五份合成PLY回读已过，每份≤304270字节。实际bf5e分段与真桥仍待，不把测试网格计成品。
