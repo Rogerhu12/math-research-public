@@ -51,7 +51,7 @@ function run(args,hooks={}){
   throw Error('Unknown optional finite-trial hook: '+key);
  if(hooks.onValidated)hooks.onValidated({fieldSHA,saved,parameters,inputs,hashes,curve,rays,step,sub});
  let terminal=null;
- const reader=fixedChartBody(support,{...bodyOptions,hex:core.hex,rays,maxStep:step,physicalEnd,onFinish:opt['terminal-state']?z=>{terminal={rays:z.n,theta:Array.from(z.theta),state:Array.from(z.state)};}:undefined});
+ const reader=(hooks.readerFactory||fixedChartBody)(support,{...bodyOptions,hex:core.hex,rays,maxStep:step,physicalEnd,onFinish:opt['terminal-state']?z=>{terminal={rays:z.n,theta:Array.from(z.theta),state:Array.from(z.state)};}:undefined});
  const numerical=core.audit(saved.field,support,raw,fixed,rays,sub,reader,freeGeometry);
  const report={field_sha256:fieldSHA,curve,inputs:hashes,source_sha256:Object.fromEntries(['shared_raw_shoulder.cjs','free_equator_geometry.cjs','fixed_chart_signed_body.cjs','read_signed_shoulder_body.cjs'].map(name=>[name,digest(fs.readFileSync(path.join(__dirname,name)))])),radial_rule:saved.field.radial_rule||'hermite-simpson',order:saved.field.K,maximum_step:step,minimum_substeps:sub,continuous_certificate:false,closed_surface_complete:false,numerical};
  if(terminal)fs.writeFileSync(opt['terminal-state'],JSON.stringify({field_sha256:fieldSHA,...terminal})+'\n');
