@@ -57,3 +57,7 @@
 ## R14 — an explicit integral relation on the original 219 self-product
 
 [Full proof](results/R14-explicit-genus-two-relation-on-the-original-219-self-product.md). A concrete genus-two curve through the two certified original E219 points and five rational functions give an exact integral boundary twice their cross zero-cycle. The whole decomposable rational-point image in CH₀(E219×E219) is finite. The maps, signs, point and divisor arithmetic are explicit. Opposite quadratic eigenspaces prevent this marked self-product relation from becoming the mixed entry of R4; it gives no original Sha bound.
+
+## R15 — the complete section group of the crossed cubic pencil misses the original pairs
+
+[Full proof](results/R15-all-sections-of-the-actual-crossed-cubic-pencil-miss-the-marked-pairs.md). For all four original point pairs and their 64 rational two-torsion translates, exact finite-field certificates make the marked point independent of the two torsion-grid sections. Computing the two IV* and four I₂ fibers on the actual Kummer equation bounds the full geometric section rank by two. Therefore every marked pair is outside the saturation of the specialization of all geometric sections of this pencil. The claim excludes that precise source of a rational relation; other multisections and fibrations remain available.

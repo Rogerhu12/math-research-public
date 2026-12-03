@@ -29,3 +29,5 @@
 - 2026-12-04 02:39 台北：完成R13，独立核有限非自由Selmer群的双重湮灭子测试、无缩放深层下降及原full circle的Hall生成元约定；所有原一次类落原MW像。私库真实pull至dd5d61e9，根README差异为空；记录私库读取提交。R12已推c99774d并在#55登记。
 
 - 2026-12-04 02:43 台北：完成R14原E219自乘积的显式genus-two关系，独立有理算术核原点和全部五项boundary；保持self/cross区别。R13已推e38f93e并在#55登记。
+
+- 2026-12-04 02:44 台北：完成R15，主代理用独立Fraction/有限群运算复算全部64项证书；实际IV*、I₂纤维与Shioda–Tate给全几何section排除。已打开Kumar–Kuwata已刊原文核fibration背景。R14已推614e9ae。
