@@ -187,3 +187,6 @@ R66 已付共同固定空间和精确 scalar，没有把 weighted Frobenius 当�
 
 
 R66-surface 已给全 cohomology 推前和原两读数的共同负号。接续 R67 固定椭圆 primitive 及其 normal-function/Frobenius 比较，检验是否能真正控制原 marked 除p读数。
+
+
+R67 的新源是两 fixed weight-two elliptic periods 的共同相邻因子；接着支付原 inert I* 的确切二阶 primitive 比较，随后只追该指定端点非零。

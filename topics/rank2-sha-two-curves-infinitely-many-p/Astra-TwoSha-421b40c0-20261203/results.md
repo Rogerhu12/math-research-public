@@ -366,3 +366,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R66 补充：实际 projective Frobenius 的 tautological 比值和全上同调推前](results/R66-supplement-tautological-frobenius-ratio-and-projective-pushforward.md)。已证明。同一原 multiplier 是真实 divided Frobenius 图上拉回固定 hyperplane Frobenius 比值的 z^p 系数；固定曲面 H² 的整个算子推前等于 −A_p，moving divisor 的惯性 p+1 明示。
+
+
+- [R67：同一相邻临界因子的两实际椭圆周期恢复原中央比](results/R67-original-central-ratios-from-two-adjacent-elliptic-periods.md)。已证明。在 actual quartic-twist A_s 上选 fixed finite vectors，逐处核 CM characters、dyadic conductor、Tunnell–Saito signs、full-Euler phase，恢复原中央平方比；原 numerator 的 Heegner 投影为挠，reference 非挠，E5/E15导数有严格有理证书。

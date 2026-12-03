@@ -437,3 +437,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R66 补充：实际 projective Frobenius 的 tautological 比值和全上同调推前
 
 固定曲面与 tautological ratio 已真实构造，且推前恒等式对整个 H² 成立；但所用归一 divided Frobenius 图 Γ_p 仍随 p 变，沿其 multiplier 的 Kummer 惯性为 p+1。需把原标点两矩阵项接到可用的非消失输入。
+
+
+### R67：同一相邻临界因子的两实际椭圆周期恢复原中央比
+
+R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠参考，不再用任意椭圆投影。但外部 CM 系数 tensor 的非挠还须在同一标记中分离两个 p-adic coefficient embeddings；原中央读数将在伴稿由指定二阶 primitive 精确读回。
