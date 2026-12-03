@@ -2,10 +2,21 @@
   "run_id": "46932471762",
   "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
   "label": "H150-h010-P-F24-L24x32-a90",
-  "stage": "start",
-  "at_utc": "2026-12-03T01:53:10.790679+00:00",
+  "stage": "progress",
+  "at_utc": "2026-12-03T01:56:45.114622+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-  "hashes": {},
-  "copied_small_files": []
+  "hashes": {
+    "H150-h010_P-F24-L24x32_a90_from_A.json": "1dd4baefa71aa7f719fddb9d913e7e10f14b39bbfc3d4eaf98baedacc7981ca8",
+    "H150-h010_P-F24-L24x32_quadrature.json": "190da8782335e486c2bf58691d792daec3e5936796ad5b000d5105a0d7b1684a",
+    "progress.json": "f5eb9f63b464719f958dcac3cb8b3171e58c33c85a5fbac3df1e3f26027f89e7",
+    "readback_algorithm_audit.json": "b97f7ee29ad0b061241d22675222faff4c819d1efe6d87618cfd42b51e478cb7",
+    "states/H150-h010_P-F24-L24x32_a90_from_A_f1.00000000.npy": "a9858aa54dd1ee85e8ad789d436c13a200c3dee101aedbfd8324a0f51f12f20b"
+  },
+  "copied_small_files": [
+    "H150-h010_P-F24-L24x32_a90_from_A.json",
+    "H150-h010_P-F24-L24x32_quadrature.json",
+    "progress.json",
+    "readback_algorithm_audit.json"
+  ]
 }
