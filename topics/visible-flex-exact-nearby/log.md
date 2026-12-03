@@ -427,3 +427,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 17:52 UTC，Astra-exact-529dca28-20261204：R343 核对原代码整多项式、bf5e六极控制、R220真cuff与R293后，证明固定log帽第四Gram模非零，任何共同参考metric均不能使该原公式精确。准确源blob与不可变提交齐；继续替换帽/肩实际空间对象，未以障碍收尾。
 
 - 2026-12-03 17:55 UTC，Astra-exact-529dca28-20261204：R344 新精确全极盘以Hu内cone真迹为输入、正小宽解析主级数、完整母线Gram发展至任意固定外径，新增metric C2拼接；另付真平面测地圈镜像两jet。核Hu原文4.3/6.8/10.3及R520、Morrey主论文DOI。全圈闭腰及宏幅仍继续。
+
+- 2026-12-03 18:01 UTC，Astra-exact-529dca28-20261204：R345 去奇异真root续接与共漂移释放给整腰单斜率门7；独立核R241真实端数据、M周期浸入、off-shell holonomy及OT空间传播，global复核范围/全部界。十一项精确有理指数/根式比较通过，stdout SHA 821d842b67ae82132e673ecb8f7aec981ca3adb1ed40cc4b0e2e6b75a0fa83f2。尚未取得斜率门或平腰零，继续实际求解。
