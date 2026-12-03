@@ -8,6 +8,7 @@ untruncated arclength waist. No prior negative shoulder field is reused.
 """
 
 from contextlib import contextmanager
+from fractions import Fraction
 from collections import deque
 from itertools import pairwise
 import numpy as np
@@ -217,7 +218,9 @@ def develop(state, nangle, panels, order, cfl=.65):
     T=np.zeros_like(e0);T[:,2]=1.
     N=np.cross(T,e0)
     y=np.column_stack((kappa,np.zeros((nangle,2)),e0,T,N,np.zeros_like(e0)))
-    xs=np.unique(np.r_[prof.edges,np.linspace(0,1,panels+1)])
+    knots_x={Fraction(j,panels) for j in range(panels+1)}
+    knots_x.update((Fraction(9,200),Fraction(9,100),Fraction(91,100)))
+    xs=np.array(sorted(knots_x),float)
     ts=prof.T*xs
     steps=0;fixed=prof.characteristic_speed_upper();knots=[];reports=[]
     def snapshot(t):
