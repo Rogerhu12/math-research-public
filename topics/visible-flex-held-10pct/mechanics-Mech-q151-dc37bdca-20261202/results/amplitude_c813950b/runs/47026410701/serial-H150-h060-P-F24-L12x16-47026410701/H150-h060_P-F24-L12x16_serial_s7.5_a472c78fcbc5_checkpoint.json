@@ -8230,6 +8230,112 @@
           "predecessor_rms_mm": 0.8592209852211404
         }
       ]
+    },
+    {
+      "branch": "forward",
+      "alpha_deg": 138.75,
+      "parent_sha256": "dc0671c0a4629987b7966c4b9f23ea463f4abedb49039383cc547398d12d498c",
+      "target_deg": 142.5,
+      "outcome": "subdivide",
+      "stage": {
+        "projected_rms_mm": 2.5825942491667323e-20,
+        "predictor_kind": "reference_projection",
+        "negative_mode_event": null,
+        "phase_prediction": {
+          "requested": true,
+          "cross_segment": "refresh",
+          "source": "reference_projection",
+          "selected": "reference_projection",
+          "original_span_seed_comparison": false,
+          "reason": "no open positive-amplitude parent or the reference projection touches C=0",
+          "elapsed_s": 4.248000095685711e-06
+        },
+        "stable_candidates": 1,
+        "multiple_distinct_stable_candidates": false,
+        "tie_tolerance_J": 1e-12,
+        "distance_metric": "Cartesian displacement RMS with the compact reference-A area weights",
+        "selection": "lowest measured native energy of reached stable candidates, then predecessor RMS in the stated energy tie",
+        "section_inertia": {
+          "negative": 0,
+          "near_zero": 0,
+          "positive": 566,
+          "method": "sparse_core_and_pivoted_border",
+          "full_inertia_checked": true
+        },
+        "ray_inertia": {
+          "negative": 0,
+          "near_zero": 0,
+          "positive": 567,
+          "method": "sparse_core_and_pivoted_border",
+          "full_inertia_checked": true
+        },
+        "critical_space": "interior_free_amplitude_ray",
+        "lowest_reference_normalized": {
+          "fixed_C": {
+            "lowest": 0.27453779731980626
+          },
+          "free_C_ray": {
+            "lowest": 0.010312523322108675
+          }
+        },
+        "candidate_records": [
+          {
+            "state": {
+              "file": "H150-h060_P-F24-L12x16_serial_s7.5_a472c78fcbc5_0020_forward_a138.7500000000.npy",
+              "sha256": "f6fc5c1e38d05da803fed6772d078fe6899c0217696df852b17274490c2aa540",
+              "coefficients": 574
+            },
+            "native_U_J": 0.04638792062390059,
+            "C_mm": 1.0849793541959272,
+            "active_zero": false,
+            "native_orientation_kkt_dual": 1.6793873439056524e-05,
+            "native_critical_tangent": {
+              "negative": 0,
+              "near_zero": 0,
+              "positive": 567,
+              "method": "sparse_core_and_pivoted_border",
+              "full_inertia_checked": true
+            },
+            "native_stationary": true,
+            "native_stable": true,
+            "native_quadrature_identity": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+            "source_perturbation_sign": null,
+            "source_perturbation_mm": null,
+            "predecessor_rms_mm": 0.42923527332053746
+          }
+        ],
+        "active_set_changed": true,
+        "C_change_mm": 1.0849793541959272,
+        "predecessor_rms_mm": 0.42923527332053746,
+        "previous_alpha_deg": 135.0,
+        "advanced_angle_deg": 3.75
+      },
+      "candidates": [
+        {
+          "state": {
+            "file": "H150-h060_P-F24-L12x16_serial_s7.5_a472c78fcbc5_0020_forward_a138.7500000000.npy",
+            "sha256": "f6fc5c1e38d05da803fed6772d078fe6899c0217696df852b17274490c2aa540",
+            "coefficients": 574
+          },
+          "native_U_J": 0.04638792062390059,
+          "C_mm": 1.0849793541959272,
+          "active_zero": false,
+          "native_orientation_kkt_dual": 1.6793873439056524e-05,
+          "native_critical_tangent": {
+            "negative": 0,
+            "near_zero": 0,
+            "positive": 567,
+            "method": "sparse_core_and_pivoted_border",
+            "full_inertia_checked": true
+          },
+          "native_stationary": true,
+          "native_stable": true,
+          "native_quadrature_identity": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+          "source_perturbation_sign": null,
+          "source_perturbation_mm": null,
+          "predecessor_rms_mm": 0.42923527332053746
+        }
+      ]
     }
   ],
   "numerical_source_transitions": [
