@@ -88,3 +88,6 @@
 
 
 - **已证明**：[R938 同一6fd6位置的移动正交框全正常管证算子](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)：18个体坐标量直接给真六jet/四P门；反对称ODE三角误差无指数、无需重Gauss密度与旧Gram。
+
+
+- [完整水平支撑形状的凸reach充分域](results/whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md)：已证明两个局部二阶矩阵门给同一完整球两侧全正常管，预定斜率窗下整个形状函数的可行约束凸；给真实Hodge矩阵、面积、K、严格极图及完整自由ring/cap。全内在圆方程可行仍开。
