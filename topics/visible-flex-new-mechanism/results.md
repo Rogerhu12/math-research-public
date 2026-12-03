@@ -97,3 +97,6 @@
 
 
 - **已证明（充分检验）** [实际双质量场的全时空有向残差检验](results/R938-an-outward-two-dimensional-residual-test-for-the-actual-finite-turning-mass-fields.md)：真初腰四阶包络；显式误差受控FFT、先消去残差再界时间多项式、全3K角频与L1/∞节点延拓；逐盒U/V/logmass继续。整肩是否通过由新实际运行判定。
+
+
+- **已证明** [两项内域不等式与两项边缘测试保证整个有符号法管单射](results/R938-two-interior-normal-tests-suffice-with-rim-data-and-one-support-inequality-closes-the-sphere.md)：允许内域方位回折；固定物理高度的截断半径严格随偏距增加。另给两轴极闭球的曲率及单个水平支持充分条件。原68圈因此只余末缘A检验。
