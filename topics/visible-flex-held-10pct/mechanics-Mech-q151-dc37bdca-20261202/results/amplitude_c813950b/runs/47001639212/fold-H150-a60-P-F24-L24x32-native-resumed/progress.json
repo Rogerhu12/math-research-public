@@ -5,12 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "fold",
   "label": "fold-H150-a60-P-F24-L24x32-native-resumed",
-  "at_utc": "2026-12-03T02:56:45.970649+00:00",
-  "elapsed_s": 1289.535825658,
+  "at_utc": "2026-12-03T02:59:49.691560+00:00",
+  "elapsed_s": 1473.256733266,
   "process_returncode": null,
-  "output_lines": 138,
+  "output_lines": 139,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 27.024649143218994}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 28.233717918395996}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 28.320213794708252}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 29.807524919509888}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3500, \"states\": 1, \"elapsed_s\": 50.16218090057373}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 52.6505663394928}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 53.90623593330383}",
-    "{\"event\": \"native_polish\", \"iteration\": 1, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 123.40629529953003}"
+    "{\"event\": \"native_polish\", \"iteration\": 1, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 123.40629529953003}",
+    "{\"stage\": \"native_section\", \"index\": 45, \"h\": 0.01993666111277127, \"C\": 7.568518302607295, \"force\": 1.3345920932155854e-05, \"K\": 2.261572773849181e-07}"
   ],
   "status": "progress only; not acceptance"
 }
