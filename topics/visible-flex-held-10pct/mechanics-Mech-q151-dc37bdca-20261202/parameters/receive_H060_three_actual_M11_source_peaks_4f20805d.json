@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "run": "47168598134",
+      "job": 144475538601,
+      "case": "H060-three-actual-M9-anchors-to-M11-membrane-peak",
+      "path": "results/runs/47168598134/extension-1-H060-three-actual-M9-anchors-to-M11-membrane-peak",
+      "source": "5079bb469903838e9ebf074cf86feff94d666b07",
+      "artifact": 15770446732,
+      "archive_bytes": 158326374,
+      "zip_sha256": "96862408558014df58a8b47dea2c608ad60b1e1fa7293a6749e062fafceb8e32",
+      "manifest_sha256": "affc953156606fae2894992b27e4a5be955299f652f5de63833f1a7cb2a119c4",
+      "name": "free_shell_H060_three_actual_M11_source_peaks_received_4f20805d.json"
+    }
+  ]
+}

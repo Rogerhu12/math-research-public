@@ -1,0 +1,18 @@
+{
+  "mode": "fixed-k16",
+  "run": "results/runs/47168598134/extension-1-contact-H040-fixed-free-75-K12-to-K16/run.json",
+  "plan": "parameters/contact_H040_fixed_free_actual_source_K12_K16_4f20805d.json",
+  "head": "results/runs/47168598134/extension-1-contact-H040-fixed-free-75-K12-to-K16/output/ritz_summary.json",
+  "artifact": "parameters/contact_H040_fixed_75_K16_actual_artifact_4f20805d.json",
+  "registration": {
+    "run": 47168598134,
+    "case": "contact-H040-fixed-free-75-K12-to-K16",
+    "source": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "worker_sha256": "499527937c6e33658e99ad5af18722277097876af8a208696f607b21f00d3058",
+    "job": 144475538530
+  },
+  "spectra": {
+    "fixed": "results/runs/47168598134/extension-1-contact-H040-fixed-free-75-K12-to-K16/output/current_fixed_spectrum.json"
+  },
+  "group": "results/runs/47168598134/extension-1-contact-H040-fixed-free-75-K12-to-K16/output/grouped_material_tangent_actual.json"
+}
