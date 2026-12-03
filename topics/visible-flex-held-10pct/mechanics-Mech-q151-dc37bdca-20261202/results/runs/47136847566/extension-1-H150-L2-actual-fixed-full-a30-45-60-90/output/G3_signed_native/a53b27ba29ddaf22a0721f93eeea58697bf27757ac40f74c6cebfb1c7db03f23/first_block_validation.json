@@ -1,0 +1,38 @@
+{
+  "contract": "a53b27ba29ddaf22a0721f93eeea58697bf27757ac40f74c6cebfb1c7db03f23",
+  "passed": true,
+  "first_signed_rule_block": [
+    {
+      "x_sha256": "19979322fb7511f9d8a476f88c4fbe9299ea8e23a18ef69c89f813f2590071f1",
+      "h_mm": 0.1,
+      "energy_abs_J": 2.5849394142282115e-26,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "x_sha256": "3250072ac2bab201d9dac08b654340d9bb863167d36a8919321a3795823881a9",
+      "h_mm": 0.2,
+      "energy_abs_J": 0.0,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "x_sha256": "0ef0ba98f824b804e6aa63a49e7bf02fb6dd5a22313e70d73d5634c7e3e34712",
+      "h_mm": 0.4,
+      "energy_abs_J": 2.710505431213761e-20,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "x_sha256": "28d7a22aa982d92ef99b7b621ffad68aa9bea0e282715fea33e52f59922c2232",
+      "h_mm": 0.8,
+      "energy_abs_J": 8.470329472543003e-22,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 5.684341886080802e-14,
+      "passed": true
+    }
+  ]
+}

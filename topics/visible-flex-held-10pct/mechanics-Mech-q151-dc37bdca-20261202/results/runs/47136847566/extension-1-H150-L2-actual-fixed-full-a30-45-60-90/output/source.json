@@ -1,0 +1,916 @@
+{
+  "contract": "ea2ef82abd3ab9a6de02bd22e6eaa1d35842f31108bc8604c2e280da55be5547",
+  "plan_sha256": "4f73cc19b037b83df76a6482d9d35b210f9b093985780b82e8fa2354c0f89f4f",
+  "sources": {
+    "amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "amplitude_source_B_registration_4f20805d.py": "3091a20818e18062af23d5b45cac0c5649c9f14b190b1948944ad732c8f7e95e",
+    "amplitude_H060_signed_L2_path_segments_4f20805d.py": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+    "amplitude_real_L1_to_L2_three_anchors_4f20805d.py": "575fe2451e61a39188f8428f05a74465f57d89ec76429464b8de1eea0aa4d0c4",
+    "amplitude_L1_to_L2_meridian_basis_4f20805d.py": "d50967caf335c635d7a6ac8492729b010e5d168e31111f97ad69823b4d8ddf0d",
+    "amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3"
+  },
+  "material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "numeric_axes": [
+    "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+    "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+  ],
+  "rule": [
+    {
+      "order": 3,
+      "nt": 128,
+      "cap_panels": 16,
+      "original_knots": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "edges": {
+        "shoulder": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db"
+      }
+    },
+    {
+      "order": 5,
+      "nt": 128,
+      "cap_panels": 32,
+      "original_knots": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "edges": {
+        "shoulder": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109"
+      }
+    }
+  ],
+  "original": {
+    "H150_h010-a30-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "manifest_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 50,
+        "angle_deg": 30,
+        "parent_x_sha256": "initial-from-full-30",
+        "x_sha256": "162b7836f1b719cfb40f277fedec49c1ef3e92d79b72061e4caaaa1f6a7592ea",
+        "npz_sha256": "3557b068c09ca1c55ab1d720eba5c08da8748cff6ced37ff8ebeccc22b115c87",
+        "member": "states/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/49cd91eac46ec58e/from-full-30-0.npz",
+        "path_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "162b7836f1b719cfb40f277fedec49c1ef3e92d79b72061e4caaaa1f6a7592ea",
+        "embed_x_sha256": "19979322fb7511f9d8a476f88c4fbe9299ea8e23a18ef69c89f813f2590071f1",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          0.0
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 7.801363546386472e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h010-a45-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "manifest_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 100,
+        "angle_deg": 45,
+        "parent_x_sha256": "initial-from-full-45",
+        "x_sha256": "a66a544cc5dc346c77dc52dbb7596ea28eb25004461dbb38c9c4c116aa5c1145",
+        "npz_sha256": "234733ead79f5710f09617f1a1a666a4737ebf006716aaf5f41df9140089fa63",
+        "member": "states/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/49cd91eac46ec58e/from-full-45-0.npz",
+        "path_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "a66a544cc5dc346c77dc52dbb7596ea28eb25004461dbb38c9c4c116aa5c1145",
+        "embed_x_sha256": "9cf7ffa645ba321fb7cb4c6178644a930bdab5b194b2aad8a483e6d6af844c9e",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.9774222059489,
+          1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 5.78295476808944e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h010-a60-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "manifest_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 150,
+        "angle_deg": 60,
+        "parent_x_sha256": "initial-from-full-60",
+        "x_sha256": "e0615c0e9b069376de526741089bb6c3651fa8257e46f6ebbed8d627b69552c2",
+        "npz_sha256": "d6700f94981718d17ac821133cbb4c2198f8fb5e5b9cfdfab1e1c4ad48bd48da",
+        "member": "states/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/49cd91eac46ec58e/from-full-60-0.npz",
+        "path_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "e0615c0e9b069376de526741089bb6c3651fa8257e46f6ebbed8d627b69552c2",
+        "embed_x_sha256": "8b4cddbfed16d4b3c98f2f4909983e122b9724f2e33ae42c3607649d81f06ed0",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.9774222059489,
+          1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 1.0204118239205598e-15,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h010-a90-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "manifest_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 200,
+        "angle_deg": 90,
+        "parent_x_sha256": "initial-from-full-90",
+        "x_sha256": "041ad7c488eb8e6d87aa36c2270f9b70b5c5c22d19eb4c72f696003a5253c94d",
+        "npz_sha256": "5175676ca4b6762e6e5c7f5ac9bfdd64234614aa7cdec712cfea9437fde0807d",
+        "member": "states/4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/49cd91eac46ec58e/from-full-90-0.npz",
+        "path_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "041ad7c488eb8e6d87aa36c2270f9b70b5c5c22d19eb4c72f696003a5253c94d",
+        "embed_x_sha256": "863e8ec97fc4d0b5bc1c5d2a027a86f3fc2f2c18f35b71d7b8b06cbb36606fe7",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948901,
+          4.3672438619844205e-16
+        ],
+        "ring_delta_mm": 3.552713678800501e-15,
+        "frame_delta": 2.4178969732405482e-17,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-a30-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "manifest_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 50,
+        "angle_deg": 30,
+        "parent_x_sha256": "initial-from-full-30",
+        "x_sha256": "3d5b129b4fb963a16d52de2903da57fa44a359963088695037a4c270c8db884c",
+        "npz_sha256": "3daac8c15980485b22c27a1256c3b7f3c0708e62111b93b19d02643a1f0ad3e8",
+        "member": "states/4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/0d441defc1b13b5b/from-full-30-0.npz",
+        "path_sha256": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "checkpoint_signature": "0d441defc1b13b5b034f5000e28d5d03c1e2bce68b2c079658bca9a9db7d92d7"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "3d5b129b4fb963a16d52de2903da57fa44a359963088695037a4c270c8db884c",
+        "embed_x_sha256": "bfd6d6fb2d2c0d4109be5d003fcfe54dde79a0c4ee4006ab6b0c81a7897d8bf0",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          -8.881784197001252e-16
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 2.59836291919011e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-a45-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "manifest_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 100,
+        "angle_deg": 45,
+        "parent_x_sha256": "initial-from-full-45",
+        "x_sha256": "8d8777a87d1616790ed803c40b47715680b3240f0770dd5aa1a0ab4c07f0044c",
+        "npz_sha256": "cf8d3f3edf1e5de0c532bc40ab1053c4eab92f909e73f9b27ac4e66e002ff59a",
+        "member": "states/4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/0d441defc1b13b5b/from-full-45-0.npz",
+        "path_sha256": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "checkpoint_signature": "0d441defc1b13b5b034f5000e28d5d03c1e2bce68b2c079658bca9a9db7d92d7"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "8d8777a87d1616790ed803c40b47715680b3240f0770dd5aa1a0ab4c07f0044c",
+        "embed_x_sha256": "871b40d38f4c7a8f42738d310f46c64a62a9dcaa9b4ad0b042c6c473d8df99d3",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948896,
+          1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 3.8619200820027903e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-a60-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "manifest_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 150,
+        "angle_deg": 60,
+        "parent_x_sha256": "initial-from-full-60",
+        "x_sha256": "8e332cd3071fe0b16d0a6102c329e2db44d1982dcf040a8d6b075b6e17746dd6",
+        "npz_sha256": "6436468ce18441ec4d720b832d1defeb2512ae0d01815b3c49bf10788b35ee9d",
+        "member": "states/4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/0d441defc1b13b5b/from-full-60-0.npz",
+        "path_sha256": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "checkpoint_signature": "0d441defc1b13b5b034f5000e28d5d03c1e2bce68b2c079658bca9a9db7d92d7"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "8e332cd3071fe0b16d0a6102c329e2db44d1982dcf040a8d6b075b6e17746dd6",
+        "embed_x_sha256": "3250072ac2bab201d9dac08b654340d9bb863167d36a8919321a3795823881a9",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948896,
+          1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 2.97999573828877e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-a90-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "manifest_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 200,
+        "angle_deg": 90,
+        "parent_x_sha256": "initial-from-full-90",
+        "x_sha256": "dfbebbd772eb066b36afb3de6f1b9fe0ae80a8edc6008c443242ea5f9dc3766a",
+        "npz_sha256": "e09fa1813d12e3664e6bd560ea4c10c3f6eaaeae4fb4f073dc32094dd9b39f2d",
+        "member": "states/4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/0d441defc1b13b5b/from-full-90-0.npz",
+        "path_sha256": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "checkpoint_signature": "0d441defc1b13b5b034f5000e28d5d03c1e2bce68b2c079658bca9a9db7d92d7"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "dfbebbd772eb066b36afb3de6f1b9fe0ae80a8edc6008c443242ea5f9dc3766a",
+        "embed_x_sha256": "ebc1270fde4ebb5984f0a1431d0da8bab2518f57e0cf7d959e52109c476d99e1",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          -3.941025790718982e-17
+        ],
+        "ring_delta_mm": 4.327725171747028e-17,
+        "frame_delta": 2.577349553303182e-17,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-a30-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "manifest_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 50,
+        "angle_deg": 30,
+        "parent_x_sha256": "initial-from-full-30",
+        "x_sha256": "0c0ff489cbb3e46ec721a23afae4fd9c6e05a404794f11024e410a3e9540b331",
+        "npz_sha256": "7642ab9720134371e3bc6e3eb6d8e826847fc3ac8f1dfd486ecaee3a49485789",
+        "member": "states/4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/74edfb9543c7e993/from-full-30-0.npz",
+        "path_sha256": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "checkpoint_signature": "74edfb9543c7e99381e743e8ec63213dc822ea50ce07116748e65d41d5e5dfac"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "0c0ff489cbb3e46ec721a23afae4fd9c6e05a404794f11024e410a3e9540b331",
+        "embed_x_sha256": "dd46641eb157530dbbfd7907ea8e1ff368c4645a4d922371a1bd184a7527dfd9",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          -2.6645352591003757e-15
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 5.516765426437373e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-a45-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "manifest_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 100,
+        "angle_deg": 45,
+        "parent_x_sha256": "initial-from-full-45",
+        "x_sha256": "1fc92873a22d54f9c7484d1c905e59429b30ed28ad6fb02a69db8111de1dfc3a",
+        "npz_sha256": "53ce5aeaae2bad083153b9688804c4ea4cd15471b26897a0a8f933462ec6cf04",
+        "member": "states/4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/74edfb9543c7e993/from-full-45-0.npz",
+        "path_sha256": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "checkpoint_signature": "74edfb9543c7e99381e743e8ec63213dc822ea50ce07116748e65d41d5e5dfac"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "1fc92873a22d54f9c7484d1c905e59429b30ed28ad6fb02a69db8111de1dfc3a",
+        "embed_x_sha256": "836fd0645836cfc5058c0b5177a9807a91adcfa078342077c71d4b97b0281f98",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          -1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 1.2795827108557146e-15,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-a60-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "manifest_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 150,
+        "angle_deg": 60,
+        "parent_x_sha256": "initial-from-full-60",
+        "x_sha256": "44aff92294eef226646be413118718ff0b25ff31ae1e665c78af6c7e1204d988",
+        "npz_sha256": "d2016c21355459f4aec6c5b8804a6e4bc00c4415e4e3cccb3d97e90d1d6ac33b",
+        "member": "states/4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/74edfb9543c7e993/from-full-60-0.npz",
+        "path_sha256": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "checkpoint_signature": "74edfb9543c7e99381e743e8ec63213dc822ea50ce07116748e65d41d5e5dfac"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "44aff92294eef226646be413118718ff0b25ff31ae1e665c78af6c7e1204d988",
+        "embed_x_sha256": "0ef0ba98f824b804e6aa63a49e7bf02fb6dd5a22313e70d73d5634c7e3e34712",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948896,
+          0.0
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 2.0565196526769523e-15,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-a90-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "manifest_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 200,
+        "angle_deg": 90,
+        "parent_x_sha256": "initial-from-full-90",
+        "x_sha256": "f3a1dfa2291cb57dab4240733d4353aecc7d9a387cc60078c5167d25e22fba3d",
+        "npz_sha256": "213770af248f1861688522daae86a53fa7796216e88ef7a4bafe818e647e882d",
+        "member": "states/4f20805d-amplitude-H150-h0.4-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/74edfb9543c7e993/from-full-90-0.npz",
+        "path_sha256": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "checkpoint_signature": "74edfb9543c7e99381e743e8ec63213dc822ea50ce07116748e65d41d5e5dfac"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "f3a1dfa2291cb57dab4240733d4353aecc7d9a387cc60078c5167d25e22fba3d",
+        "embed_x_sha256": "cedfa444c804de343e83a2757f60e06aea69c5aa5326aad09a84c7fa493c965b",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          4.997558927337527e-17
+        ],
+        "ring_delta_mm": 3.552713678800501e-15,
+        "frame_delta": 3.080368554630546e-17,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-a30-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "manifest_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 50,
+        "angle_deg": 30,
+        "parent_x_sha256": "initial-from-full-30",
+        "x_sha256": "0b0786ac4daef5db3d8c50c4af6916730f248f78513fb01b3307a17974cfff8a",
+        "npz_sha256": "c984eaec541e08f735e414c72758a437b4dbffc5c09bfaa5a429b405618ccece",
+        "member": "states/4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/1b7f71314eb5ab3f/from-full-30-0.npz",
+        "path_sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "0b0786ac4daef5db3d8c50c4af6916730f248f78513fb01b3307a17974cfff8a",
+        "embed_x_sha256": "f57a6c54d3192bde4a81feec397000c24878a304727effdec8bd3176f0e666ba",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948898,
+          -1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 8.881784197001252e-16,
+        "frame_delta": 6.810182348028673e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-a45-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "manifest_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 100,
+        "angle_deg": 45,
+        "parent_x_sha256": "initial-from-full-45",
+        "x_sha256": "7996cfe0933203d279ea777686ed5f08899f0488ace0f9d87baa330718aefaa2",
+        "npz_sha256": "616f0c67c42b4742323409b0f10eb448cb087ca45e23fe76d541327c7f9e9f2e",
+        "member": "states/4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/1b7f71314eb5ab3f/from-full-45-0.npz",
+        "path_sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "7996cfe0933203d279ea777686ed5f08899f0488ace0f9d87baa330718aefaa2",
+        "embed_x_sha256": "f6586df7539807c2e6e1afe392b5655e4832ae55c8a9bd6db92d95de15bfe6a9",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.9774222059489,
+          0.0
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 1.8122372325413913e-15,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-a60-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "manifest_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 150,
+        "angle_deg": 60,
+        "parent_x_sha256": "initial-from-full-60",
+        "x_sha256": "d80019fff4fa9357f5cd392744cc4e4f3624f0f57f569d94ec5c82f023ec1126",
+        "npz_sha256": "7edb5da4c223d0092382f95de5ed8f7fd830737cf13a077d1912f403f8817dc7",
+        "member": "states/4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/1b7f71314eb5ab3f/from-full-60-0.npz",
+        "path_sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "d80019fff4fa9357f5cd392744cc4e4f3624f0f57f569d94ec5c82f023ec1126",
+        "embed_x_sha256": "28d7a22aa982d92ef99b7b621ffad68aa9bea0e282715fea33e52f59922c2232",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948896,
+          8.881784197001252e-16
+        ],
+        "ring_delta_mm": 8.881784197001252e-16,
+        "frame_delta": 2.231991205238505e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-a90-i00": {
+      "source": {
+        "archive": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "manifest_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "history": "from-full",
+        "index": 0,
+        "ordinal": 200,
+        "angle_deg": 90,
+        "parent_x_sha256": "initial-from-full-90",
+        "x_sha256": "8cad24f7bc8e38032272d054bfbc3248bbecd1b770328d971a2fa43fb4e4c250",
+        "npz_sha256": "f6ccb97ce1171506e0d0976af1f1b3be807e88e78b3583f49f368a1cf3fc37f7",
+        "member": "states/4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-checkpoints/1b7f71314eb5ab3f/from-full-90-0.npz",
+        "path_sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b"
+      },
+      "field_transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "8cad24f7bc8e38032272d054bfbc3248bbecd1b770328d971a2fa43fb4e4c250",
+        "embed_x_sha256": "713ce4ddc5db23e828bd9803a3f88e505d78b4ea7cea544c2c8608afcb1b5372",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          8.977422205948901,
+          4.4365205400476396e-16
+        ],
+        "ring_delta_mm": 3.552713678800501e-15,
+        "frame_delta": 1.0567944661296168e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    }
+  }
+}
