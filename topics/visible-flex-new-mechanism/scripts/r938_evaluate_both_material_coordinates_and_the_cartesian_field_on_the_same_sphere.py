@@ -1,5 +1,6 @@
 """Free increasing two-coordinate registration, Cartesian corrections, and full six-jet inversion."""
 import numpy as np
+from fractions import Fraction
 from scipy.interpolate import BSpline
 from scipy.spatial import cKDTree
 import r938_make_one_position_and_one_fixed_rotational_metric_for_two_moving_material_coordinates as atlas
@@ -48,6 +49,23 @@ class Fields:
             angular_label_displacement_upper=float(al[4]),jacobian_increment_entry_upper=G,
             jacobian_increment_frobenius_upper=lip,positive_degree_one=lip<1.,
             rendering_within_parent_origin_ball=norm<=room,arithmetic='Floating coefficient hull; undirected rounding.')
+
+    def exact_certificate(self,c,room):
+        q=Fraction.from_float;C=np.asarray(c).reshape(5,self.nr,self.nm)
+        coeff=[[[q(float(x)) for x in row] for row in a] for a in C]
+        size=[max(sum(map(abs,row)) for row in a) for a in coeff]
+        limit=q(float(room));d=self.knots
+        sq=Fraction(0)
+        for a in (3,4):
+            zero=[Fraction(0)]*self.nm;full=[zero]*3+coeff[a]+[zero]*3
+            rt=max(sum(3*abs(x-y)/(q(float(d[i+4]))-q(float(d[i+1]))) for x,y in zip(v,u,strict=True))
+                   for i,(v,u) in enumerate(zip(full[1:],full[:-1],strict=True)))
+            au=max(sum(abs(x)*int(k) for x,k in zip(row,self.k[a],strict=True)) for row in coeff[a])
+            sq+=rt*rt+au*au
+        ball=sum(x*x for x in size[:3])
+        return dict(squared_jacobian_increment_upper=str(sq),positive_degree_one=sq<1,
+            squared_spatial_displacement_upper=str(ball),exact_spatial_room=str(limit),
+            whole_origin_control_pass=ball<limit*limit)
 
     def positive(self,c,room):
         # Proposals start in the feasible set. Back off the entire finite increment together.
