@@ -1,73 +1,21 @@
 # visible-flex-larger-amplitude — 工作记录
 
-此前全部会话和本轮截至R1306的完整记录见[不可变原文](https://github.com/Rogerhu12/math-research-public/blob/b4092f0b93b6aa1dbd76f7d88d33faa5129a1cc0/topics/visible-flex-larger-amplitude/log.md)（原blob 9319b902ce9991d841bd4c72688315abe81f1dd9）。本次只缩并旧导航，全部原源、参数、科学结果与提交历史保留。以下为本会话持续工作记录。
+Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。本文件保当前工作入口；[截至本次的完整记录](https://github.com/Rogerhu12/math-research-public/blob/74e98bab7a92902ce0c4f840b7672b12fb441417/topics/visible-flex-larger-amplitude/log.md)包含前会话入口、本会话全部逐次记录和原运行SHA，原blob 62b8c6928c7c6f3b34453b4397e60314d74abb27。只缩并重复导航以遵守topic容量；源、参数、结果、全部历史均保留。
 
-## 接手 — 2026-12-04 / Astra-larger-bbc97128-20261204
+## 当前已付结论
 
-实际部分克隆并pull公开main至37dd8d5d、私库main至859f1e70；完整读双方根授权及全部规矩、本题README/H/open/log、母题δmat定义；实施专职global子代理。修改私库QUEUE仅登记本题新会话。保留前会话原交接与全部运行，不重派未知任务；下一步查原运行实际结果，并并行推进闭族构造及邻题幅度升级。
+[R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)排原固定g加原平面腰的.1D厚度；[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)更强地排原g加真帽的任何C²外延，与腰无关。原fixedg分支已停止，严格证书/弱Codazzi及实际工件在正文。
 
-2026-12-04 / Astra-larger-bbc97128-20261204：根15退去Run157已完成派生报告16份（76978B），保留audit、冻结输入、源码、原参数和逐件SHA/历史恢复；释放空间供新的强截线与整肩计算。
+## 完整候选的实际状态
 
-2026-12-04 / Astra-larger-bbc97128-20261204：R1304证明两个强赤道的准确弦差/曲率与首例整相位商，提供有理复核和肩方程脚本；下一步用cos16真实.40肩边界继续双端闭帽。
+[曲率约束](notes/2026-12-04-bbc97128-curvature-constrained.md)47206025779最佳完整design26谱.008489721153，κD9.99332、支撑/D .0924659，仍无固定g收敛或reach证。
 
-2026-12-04 / Astra-larger-bbc97128-20261204：登记新cos16双侧开放肩在固定目标/参数上的三层实算精化，K128独立重放到.4得保存站误差1.14358e−10；.475仍约8.05e−6，明确未闭且未付全域误差。采用母题已证R9032原bf5e幅度上界，不另登记重复结论。
+[新帽g和真材料整图](notes/2026-12-04-bbc97128-cubic-cap-and-true-material-world.md)47212972677已实返：新固定谱.0677583、幅样比.2014049、κD11.6576，真六jet核≤2.43e−10。窄帽角定向谱至多.0025795，主要误差在近腰t≈.1167。继续修改负K腰带和实际初场。
 
-2026-12-04 / Astra-larger-bbc97128-20261204：完整取回Run159/163终审原工件并逐字节核SHA；两原冻结输入的真实密网Gram .09486008117/4.93631320897，均已科学完成而失败，撤销过时的等待F3导航。Run161保可恢复但不继续坏输入的后验开销。
+[平领P](notes/2026-12-04-bbc97128-flat-collar-potential.md)47212516940 support实际whole Gram203.424、负支撑，失败；compatible初Jac固定步长未过，已只补其阶梯差分检验，不把shape审核异常误称为未得到科学结果。下一输入共同修改P/r为真柱领和无限平启动，先查完整world初值。
 
-2026-12-04 / Astra-larger-bbc97128-20261204：实取Run164/165全部24原种子包的小报告，登记36报告SHA总清单及真实步数/物理误差；160/164/165规则停机不是排除定理。160原坏图无需算光后验盒；164所有D2仍>.9406、165接受步过慢，保留可恢复原断点而集中新整闭构造。
+[原角腰](notes/2026-12-04-bbc97128-original-angle-waist.md)47212684082原seed折叠，没有接受QP步。现修成真实旧弧长复合逆、保切向加速度、独立三jet窗口；仅做完整种子消融和密审核，见[失败回执与修复](notes/2026-12-04-bbc97128-original-angle-waist-seeds.md)。不能只凭局部Gauss正确选种子。
 
-2026-12-04 / Astra-larger-bbc97128-20261204：登记一张轴差.64的完整闭合比较图、固定源码/系数与五个同材料网格的真实SHA；密查Gram=.01367261否定当前图的ppm要求，20.58%/10.21%仍是有限几何代理。私库QUEUE已在566ccd7bfad71cca709bbef88e82e4733e04c6dd登记本会话。继续改实际闭图，不对失败图投入更多证书开销。
+## 执行记录
 
-2026-12-04 / Astra-larger-bbc97128-20261204：按根13在共享`.github/workflows/visible-larger-bbc97128.yml`新增本题固定输入运行，复算已提交三层肩与闭比较图/五网格，源参不改，输出只留Actions；更正open中对Actions安排的过宽表述。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：原公开Actions47173564540完整返回，工件15759576146已取回核SHA；同输入三层肩与五完整网格真实重建，整闭比较图仍Gram=.01367261失败。终端18:26–18:31 UTC中断期间继续推导，现已恢复继续整图构造。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：根15退去Run157已完终审/材料报告与Run159/163已完旧producer快照四件81308B，保全部科学源参、冻结输入、原SHA/Git恢复和失败结论，为新全图求解源腾出空间。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：登记固定图完整正则K=1圈的内蕴数值诊断及离散投影失败；共享Actions新增两项原输入计算，继续真改形而不追坏图更强排除。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：冻结真平极盘八标闭图的有理系数/独立审计，真实镜点对暴露厚度缺口，未把采样幅度代理称为证书；共享Actions加入该固定图复算。另取回47178122435工件，双网内蕴与160步离散修正实际重现，GAPS同步当前全图与可撤销设计约束。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：终端502后按根8/17经仍可用的文本接口保存真常负K帽及第二真实极点的全E3计算源和本题Actions；完整闭桥仍缺。API对照ab79a47d705dfdcbd3ca288e6490f398d315eb45双README不变，恢复后补终端pull。另登记47181729442原fine14审计工件，未把候选和采样必要式称为完成。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：按根8/17保存三条自含整面求解源并启动本题公开Actions：负K真帽到自由可展盘、原弱主体到精确非圆极盘、仅保五标的自由整球；采用R343/R731的实际输入限制，未称达标。按15退去R46/48/49九份已完可重算报告242084B，保源参/拟合及完整SHA。共享两workflow仅运行本题计算。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：读取47192585677与47192586492实际日志/工件摘要；公开真实全图失败数值与可续检查点，修复空块索引，启动宽真卷帽与三个五标整球续行。未把设计时改g说成固定g精化。API双README未变，终端仍失效时按根8/17继续。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：实读47192585365三job与工件SHA，登记三支全闭设计失败；修matched初种相位、ramp-chord并用两端真实98标fullE3软目标，从free .04存档继续sigma.10/.30，J7保原空间。另保存全三镜面实际轨道后处理源。H压缩到当前状态，历史仍在原笔记/提交。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：取回宽卷47194161338实际日志/工件SHA；同整图幅比.20392、κD9.9257但Gram.01416，非完成。保存固定同g* ABC/Jac程序和同输入不同自由设计、腰外鞍高三arm公开workflow；源参/引用/规则读取更新，继续完整整面求解。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：从同一核SHA宽整图发布多纬活动材料约束求解，保真实极盘、解除指定腰，单55步配同初末独立审计。固定g与腰外鞍高分支已在47196206294正式计算。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：保存whole_potential源与公开双臂工作流，从同宽整面生成真角P，显式固定g与自由设计分列；独立develop实际世界图，不以MA残差代替全闭空间证据。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：归档固定钟/偏腰/活动纬/wholeP实际失败输出与SHA。发布精确嵌套六jet核对、同像纬重标、三真帽参数和P实际world transport诊断workflows，继续改变已识别的完整输入自由度。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：实际signed world transport已交叉核验，合入整P主目标并含末端frame闭帽、真实精确幅度、design周期消元；启新完整地图计算，输出全部真实二jet。继续实际任务。
-
-- 2026-12-04 / Astra-larger-bbc97128：按实际闭图平台启[纯度量方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)。两真实输入/全系数Jac/有限实际试步，数据仍只进Actions工件；同步检查整个topic追踪字节预算。API规则读基准dc5dc65bd0b66791093ff28ceda3e1bcfdb26006。
-
-- 2026-12-04 / Astra-larger-bbc97128：从实际71726662…强闭图制作[单径格真柱腰](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)，同时核原冻结g的平腰必要曲率界；改变的是实际全图输入，不重复原不兼容的保腰冻结迭代。API规则基准97835d048a68564fbb28999838f8cdb1ed05763a。
-
-- 2026-12-04 / Astra-larger-bbc97128：[worldP新实返与帽jet续行](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md)。已核47202760840两个真实工件；设计谱.05479、二阶缝.08798仍失败，加入实际缺少的帽角导及自由轴距，继续原设计checkpoint。压缩HANDOFF并保旧提交链接；更正上版21:14写为已实际重试的21时（未记录更精确时分）。API规则基准9559f6091b621c2bb3cc935a3b1def42bdbaff5e。
-
-- 2026-12-04 / Astra-larger-bbc97128：完成并立即发表[R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)，实run47204243610/112bit有向核与平面测地线的主方向证明给reach/D<.040874，仅排原g+原腰。真柱领实返失败已登记；继续更换实际腰以保原g，绝不把排除当本题完成。API规则读b43b6f1f22aa0cdbd2c2a4aec0b84f46bf901f59。
-
-- 2026-12-04 / Astra-larger-bbc97128：47204077938两完整图纯度量大步确降误差却破厚度，已逐项核实；立即启[实际曲率矩阵约束](notes/2026-12-04-bbc97128-curvature-constrained.md)。先对真世界系数独立差分g/II/support/radius，含腰、近峰、中桥、卷帽、端口；再做有限受限试步。数据只留工件。API规则读950f2ff324800f0d107f2d7799bfdfe8e8d3720d。
-
-- 2026-12-04 / Astra-larger-bbc97128：为后续真实输入预留topic预算，仅缩短retention38/40两份重复行政说明，逐字原文和blob/字节位于固定提交d9e8668d72d924766da046011b899b7d33d6aa37；账本与所有科学payload/参数保持，旧表恢复先还原原note。API规则读d9e8668d72d924766da046011b899b7d33d6aa37。
-
-- 2026-12-04 / Astra-larger-bbc97128：R1305后立即换[真实腰而保同g](notes/2026-12-04-bbc97128-fixed-metric-with-a-new-geodesic-waist.md)，真周长/轴差/纵速/Gauss二jet直接支付，开放全肩并保真两帽。原帽近口K项新增实际检查，避免隐含端条件不可行；单层求解仍不冒同g收敛。API规则基准e83176c6c1b6e59b902c9a5221d21b9c5863c786。
-
-- 2026-12-04 / Astra-larger-bbc97128：补原g帽口的一次小Arb方向符号审计，独立公开workflow `visible-larger-bbc97128-cap-edge.yml`；只读实际71726662…输入，不重复正在运行的完整matched求解。正号可能给不同于R731解析限定的C²排除，需实际证书与完整证明齐备再登记。API规则读514e6e5d2ba3ffb168432f6bd3eeb12e724a4900。
-
-- 2026-12-04 / Astra-larger-bbc97128：曲率矩阵真实两臂已返并保原工件，改以[自由支撑腰整闭图](notes/2026-12-04-bbc97128-free-support-waist.md)推进：真有限腰和Gauss二jet从首三控制点直接消元，新的整肩和共同度量同时设计，原极盘形状保留。API规则读3c9261936affaff1e670db2969f758b03c24a827。
-
-- 2026-12-04 / Astra-larger-bbc97128：完成并立即发表[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)；实Arb run47208394294给原帽K正斜率，独立C²弱Codazzi排除原g+真帽全部肩/腰延拓。停止重复该已不可能输入，继续实际新帽端g和非分离C²层。API核356c7408b018247735eb232c34c76d0d7c3c1893两README未变。
-
-2026-12-04 / Astra-larger-bbc97128-20261204：47205394941自由p/H¹实际world谱.049976、六帽缝最大.047864，120步已近平台，MA块占成本1.364/2.802。改为末整径格真平度量领、K22精确零填充、MA权.001；另一臂局部植入c=.90支撑腰。两臂均是改g设计，不记同g精化。旧log/GAPS/H重复过程压为固定历史链接以支付源码预算。API核ce955e14b66e194a35a43da182fea7ea3f730959根/topic规则无变；终端21:53重试仍无环境，恢复立即pull。
-
-2026-12-04：实读自由支撑腰47209593036末图失败后，原角外肩不动的局部Hermite整图已提交；全部世界六jet和实际曲率矩阵约束有独立数值核，见[本次完整输入](notes/2026-12-04-bbc97128-original-angle-waist.md)。
-
-2026-12-04：按R1306换真实帽领g，完整C²角径层及全肩真材料初场已提交公开计算；排掉正宽端点捷径、加收窄角层实际审核。见[完整源与范围](notes/2026-12-04-bbc97128-cubic-cap-and-true-material-world.md)。
+私库QUEUE已在566ccd7b登记进行中。真实pull最后16eb9a99；终端19:17后失效，22:07重试仍无环境。按根8/17用小文本API和公开Actions不中断数学；恢复立刻真实pull/rebase并读README差异。最新本次API规则核21efb346755c01effd3b56bb13a98dc61a22fe8b两README blob不变。HANDOFF持续列可重放状态；未到完成标准，不以阶段记录收尾。

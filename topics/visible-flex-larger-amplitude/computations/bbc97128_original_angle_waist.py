@@ -14,35 +14,69 @@ from bbc97128_weak_cylindrical import CurvedRaw,CurvedModel,SLOTS
 from bbc97128_weak_free_cap import FreeCap
 from bbc97128_weak_orbit_pool import OrbitModel,sha
 
+CLOCK_CACHE={}
 HERMITE=[[1,0,0,-10,15,-6],[0,1,0,-6,8,-3],[0,0,.5,-1.5,1.5,-.5]]
 def hs(rad,width):
-    z=np.minimum(rad/width,1.);vals=np.zeros((3,3,len(rad)))
+    widths=np.broadcast_to(np.asarray(width,dtype=float),(3,));vals=np.zeros((3,3,len(rad)))
     for j,coef in enumerate(HERMITE):
+        z=np.minimum(rad/widths[j],1.)
         for a in range(3):
             p=np.polynomial.polynomial.polyder(coef,a)
-            vals[j,a]=width**(j-a)*np.polynomial.polynomial.polyval(z,p)
-    vals[:,:,rad>=width]=0.
+            vals[j,a]=widths[j]**(j-a)*np.polynomial.polynomial.polyval(z,p)
+        vals[j,:,rad>=widths[j]]=0.
     return vals
 
 class Lift:
-    def __init__(self,raw,initial,params,width,signs):
-        self.raw=raw;self.h0=np.asarray(initial);self.v=np.array(params);self.width=width
-        self.signs=signs;self.cache={}
+    def __init__(self,raw,initial,params,width,signs,old_clock=True,keep_tangent=True,groups=(1,1,1)):
+        self.raw=raw;self.h0=np.asarray(initial);self.v=np.array(params);self.width=np.broadcast_to(width,(3,)).copy()
+        self.signs=signs;self.cache={};self.keep_tangent=keep_tangent;self.groups=np.array(groups)
+        self.clock=None
+        if old_clock:
+            token=raw.cf[:,:,0].tobytes()
+            if token not in CLOCK_CACHE:
+                def table(size,order):
+                    nodes,weights=np.polynomial.legendre.leggauss(order);du=2*np.pi/size
+                    q=du*(np.arange(size)[:,None]+.5*(nodes+1))
+                    w=np.linalg.norm(Raw.at(raw,[0.],q.ravel(),0,1)[:,0],axis=0).reshape(q.shape)
+                    return nodes,weights,du,np.r_[0.,np.cumsum(.5*du*(w@weights))]
+                nodes,weights,du,cdf=table(1024,10);_,_,_,other=table(512,16)
+                if len(CLOCK_CACHE)>6:CLOCK_CACHE.clear()
+                CLOCK_CACHE[token]=(nodes,weights,du,cdf,float(np.max(abs(cdf[::2]-other))))
+            self.clock=CLOCK_CACHE[token];self.mean=self.clock[3][-1]/(2*np.pi)
+    def old_angle(self,u):
+        if self.clock is None:return u,np.ones_like(u),np.zeros_like(u)
+        nodes,weights,du,cdf,_=self.clock;uq=u%(2*np.pi);cycles=np.floor(u/(2*np.pi))
+        idx=np.minimum(np.floor(uq/du).astype(int),len(cdf)-2);start=idx*du;part=uq-start
+        q=start[:,None]+.5*part[:,None]*(nodes+1)
+        wq=np.linalg.norm(Raw.at(self.raw,[0.],q.ravel(),0,1)[:,0],axis=0).reshape(q.shape)
+        total=cdf[idx]+.5*part*(wq@weights)
+        U=Raw.at(self.raw,[0.],u,0,1)[:,0];UU=Raw.at(self.raw,[0.],u,0,2)[:,0];w=np.linalg.norm(U,axis=0)
+        return 2*np.pi*cycles+total/self.mean,w/self.mean,np.sum(U*UU,axis=0)/(w*self.mean)
     def fields(self,u,derivative=False):
         u=np.asarray(u,dtype=float);key=(u.tobytes(),derivative)
         if key in self.cache:return self.cache[key]
         h=self.h0;k=2*np.arange(len(h));r=h*(1-k*k)
-        # Bisection brackets the increasing normalized material angle on the real line.
-        lo=u-np.pi;hi=u+np.pi
+        # Both sides use one material arclength coordinate; the outside chart still uses original raw u.
+        goal,theta1,theta2=self.old_angle(u)
+        lo=goal-np.pi;hi=goal+np.pi
         for _ in range(56):
             ph=(lo+hi)/2
             phase=ph+(r[1:]/(k[1:]*h[0]))@np.sin(k[1:,None]*ph)
-            lower=phase<u;lo=np.where(lower,ph,lo);hi=np.where(lower,hi,ph)
+            lower=phase<goal;lo=np.where(lower,ph,lo);hi=np.where(lower,hi,ph)
         ph=(lo+hi)/2;cp=np.cos(k[:,None]*ph);sp=np.sin(k[:,None]*ph)
-        r0=r@cp;r1=-(r*k)@sp;p1=h[0]/r0;p2=-h[0]**2*r1/r0**3
+        r0=r@cp;r1=-(r*k)@sp;p1=h[0]*theta1/r0;p2=(h[0]*theta2-r1*p1**2)/r0
         sy,sz=self.signs
         n=np.stack((0*u,sy*np.sin(ph),sz*np.cos(ph)))
         tang=np.stack((0*u,sy*np.cos(ph),-sz*np.sin(ph)))
+        original=np.array([[Raw.at(self.raw,[0.],u,j,a)[:,0]/self.raw.l**j for a in range(3)] for j in range(3)])
+        oldU=original[0,1];oldUU=original[0,2];oldUUU=Raw.at(self.raw,[0.],u,0,3)[:,0]
+        oldW=np.linalg.norm(oldU,axis=0);oldT=oldU/oldW;wp=np.sum(oldT*oldUU,axis=0)
+        Tp=(oldUU-wp*oldT)/oldW
+        wpp=np.sum(Tp*oldUU+oldT*oldUUU,axis=0);Tpp=(oldUUU-wpp*oldT-2*wp*Tp)/oldW
+        B,Bp,Bpp=original[2]
+        tau=np.sum(B*oldT,axis=0);taup=np.sum(Bp*oldT+B*Tp,axis=0)
+        taupp=np.sum(Bpp*oldT+2*Bp*Tp+B*Tpp,axis=0)
+        if not self.keep_tangent:tau,taup,taupp=0*tau,0*taup,0*taupp
         def head(v):
             h,speed,lam=v[:-2],v[-2],v[-1];rad=h*(1-k*k)
             a=h@cp;b=-(h*k)@sp;c=rad@cp;d=-(rad*k)@sp;e=-(rad*k*k)@cp
@@ -52,13 +86,16 @@ class Lift:
             out[1,0,0]=speed
             out[2,0]=lam*c*n;out[2,1]=lam*(d*n+c*tang)*p1
             out[2,2]=lam*(((e-c)*n+2*d*tang)*p1**2+(d*n+c*tang)*p2)
+            out[2,0]+=tau*tang
+            out[2,1]+=taup*tang-tau*p1*n
+            out[2,2]+=(taupp-tau*p1*p1)*tang-(2*taup*p1+tau*p2)*n
             return out
         target=head(self.v)
         if derivative:
             result=np.stack([head(self.v+e)-target for e in np.eye(len(self.v))],axis=-1)
         else:
-            original=np.array([[Raw.at(self.raw,[0.],u,j,a)[:,0]/self.raw.l**j for a in range(3)] for j in range(3)])
             result=target-original
+        result*=self.groups.reshape((3,)+(1,)*(result.ndim-1))
         if len(self.cache)>15:self.cache.clear()
         self.cache[key]=result
         return result
@@ -70,22 +107,31 @@ class LocalRaw(CurvedRaw):
     def __init__(self,path):
         super().__init__(path);d=self.d['original_angle_waist']
         pars=np.array([float(F(x)) for x in d['params']]);self.params=pars
-        self.lift=Lift(self,np.array([float(F(x)) for x in d['initial_h']]),pars,float(F(d['width'])),d['signs'])
+        width=[float(F(x)) for x in d['widths']] if 'widths' in d else float(F(d['width']))
+        self.lift=Lift(self,np.array([float(F(x)) for x in d['initial_h']]),pars,width,d['signs'],
+            old_clock=d.get('old_clock',False),keep_tangent=d.get('keep_tangent',False),groups=d.get('groups',(1,1,1)))
     def at(self,t,u,ds=0,du=0):
         t=np.atleast_1d(t);x=super().at(t,u,ds,du)
-        mask=self.l*t<self.lift.width
+        mask=self.l*t<self.lift.width.max()
         if mask.any():
             p=hs(self.l*t[mask],self.lift.width)[:,ds]
             f=self.lift.fields(u)[:,du]
             x[:,mask]+=np.einsum('jt,jcu->ctu',p,f)*self.l**ds
         return x
+    def witness2(self):
+        if self.tw==0 and np.all(self.lift.groups):return self.gap2()
+        raise ValueError('use the complete lift at this ring')
     def gap2(self):
+        if not self.lift.groups[0]:
+            saved=self.tw;self.tw=F(0)
+            try:return Raw.witness2(self)
+            finally:self.tw=saved
         h=list(map(F,self.d['original_angle_waist']['params'][:-2]))
         return (2*sum(h[1::2]))**2
 
 def audit(path,per,nu,pairs=False):
     raw=LocalRaw(path);t=np.unique(np.r_[np.linspace(0,1,per*raw.j+1),1-np.linspace(0,raw.endcap.width,41)/raw.l,
-                                      np.linspace(0,raw.lift.width/raw.l,35)])
+                                      np.linspace(0,raw.lift.width.max()/raw.l,35)])
     u=np.arange(nu)*2*np.pi/nu
     X,S,U,SS,SU,UU=[raw.at(t,u,a,b).reshape(3,-1) for a,b in SLOTS]
     N=np.cross(U.T,S.T).T;area=np.linalg.norm(N,axis=0);N/=area
@@ -120,13 +166,15 @@ class Family:
         self.raw=raw;self.m=model;self.width=width
         w=Waist(model,raw,5)
         self.free=w.f;self.signs=w.signs[1:];self.native=model.initial(raw)
-        self.initial=np.array([.9,.26,-.02,0,0,0])
+        self.initial=np.array([.9,.26,-.02,0,0,0]);self.groups=(1,1,1)
+        self.old_clock=True;self.keep_tangent=True
         self.scale=np.r_[1,.7,.23,.1,.055,.035,.7,2.]
     def write(self,z,p,path):
         zz=self.native.copy();zz[self.free]=z;OrbitModel.write(self.m,zz,path)
         d=json.loads(Path(path).read_text());small=lambda y:str(F(round(y*2**45),2**45))
         d['original_angle_waist']=dict(initial_h=list(map(small,self.initial)),params=list(map(small,p)),
-                                       width=small(self.width),signs=self.signs,reader='LocalRaw')
+                                       widths=[small(x) for x in np.broadcast_to(self.width,(3,))],signs=self.signs,reader='LocalRaw',
+                                       groups=list(self.groups),old_clock=self.old_clock,keep_tangent=self.keep_tangent)
         d['witness_t']='0'
         Path(path).write_text(json.dumps(d,separators=(',',':'))+'\n')
     def chart(self,z,p):
@@ -134,10 +182,10 @@ class Family:
         n=len(p);q.xp=np.r_[b.xp+b.T@zz,np.zeros(n)]
         q.T=sparse.block_diag((b.T[:,self.free],sparse.diags(self.scale)),format='csr')
         q.prow=np.r_[b.prow,np.zeros(n)]
-        lift=Lift(self.raw,self.initial,p,self.width,self.signs)
+        lift=Lift(self.raw,self.initial,p,self.width,self.signs,self.old_clock,self.keep_tangent,self.groups)
         def ring(inst,t,settings):
             r,ids=CurvedModel.ring(inst,t,settings)
-            if inst.l*t>=self.width:return r,ids
+            if inst.l*t>=max(self.width):return r,ids
             r.base+=lift.jets([t],inst.u)[:,:,0]
             dj=lift.jets([t],inst.u,True)[:,:,0]
             glob=np.arange(b.next,b.next+n);old=np.split(ids,np.cumsum(r.nc)[:-1])
@@ -168,20 +216,63 @@ class Family:
         Path(path).unlink();print(json.dumps(dict(stage='whole_lift_derivative',stations=report)),flush=True)
         if max(max(x) for t,x in report)>2.e-5:raise RuntimeError('incorrect true lift derivative')
 
+def screen(family,z,p,dest,raw):
+    def tiny(g):
+        return dict(gram=g['arc_spectral'],kD=g['kappa_times_D'],D=g['D_sample'],delta=g['delta8_over_Dsample'],
+                    W_D=g['support_sample']/g['D_sample'],area=g['min_area'],peak=g['kappa_station'])
+    def rank(g):
+        bad=g['support_sample']<=0 or g['min_area']<.02
+        return (bad,g['arc_spectral']+.025*max(0.,g['kappa_times_D']-10.)+3*max(0.,.2-g['delta8_over_Dsample']))
+    u=np.arange(1024)*2*np.pi/1024;test=Lift(raw,family.initial,p,[.79]*3,family.signs)
+    uo,duo,_=test.old_angle(u);d=test.fields(u)
+    old=np.array([Raw.at(raw,[0.],u,j,0)[:,0]/raw.l**j for j in range(3)])
+    gu=Raw.at(raw,[0.],u,0,1)[:,0];gu/=np.linalg.norm(gu,axis=0)
+    print(json.dumps(dict(stage='true_waist_data',max_old_material_minus_raw=float(abs(uo-u).max()),independent_cumulative_arclength_difference=test.clock[-1],
+        old_clock_speed=[float(duo.min()),float(duo.max())],old_jet_norms=[float(np.linalg.norm(v,axis=0).max()) for v in old],
+        old_tangent_acceleration=float(abs(np.sum(old[2]*gu,axis=0)).max()),
+        corrected_jet_change=[float(np.linalg.norm(v,axis=0).max()) for v in d[:,0]])),flush=True)
+    tmp=dest/'screen.tmp'
+    for ck,tan in ((False,False),(True,False),(False,True),(True,True)):
+        family.width=(.79,.79,.79);family.old_clock=ck;family.keep_tangent=tan
+        groups=[(1,1,1)] if not (ck and tan) else [(0,0,0),(1,0,0),(0,1,0),(0,0,1),(1,1,0),(1,0,1),(0,1,1),(1,1,1)]
+        for gr in groups:
+            family.groups=gr;family.write(z,p,tmp);g=audit(tmp,4,144)
+            print(json.dumps(dict(stage='ablation',old_clock=ck,keep_tangent=tan,groups=gr,**tiny(g))),flush=True)
+    family.groups=(1,1,1);family.old_clock=True;family.keep_tangent=True
+    pool=[]
+    for w0 in (.4,.64,.88,1.12,1.34):
+        for w1 in (.16,.40):
+            for w2 in (.07,.15,.30):
+                w=(w0,w1,w2);family.width=w;family.write(z,p,tmp);g=audit(tmp,4,144)
+                pool.append((rank(g),w))
+                print(json.dumps(dict(stage='width_screen',widths=w,**tiny(g))),flush=True)
+    held=[]
+    for _,w in sorted(pool)[:5]:
+        family.width=w;family.write(z,p,tmp);g=audit(tmp,10,256)
+        held.append((rank(g),w));print(json.dumps(dict(stage='held',widths=w,**tiny(g))),flush=True)
+    _,widths=min(held);family.width=widths;family.write(z,p,dest/'seed.json');tmp.unlink()
+    g=audit(dest/'seed.json',12,280);pair=audit(dest/'seed.json',3,104,True)
+    print(json.dumps(dict(stage='screen_final',widths=widths,sha=sha(dest/'seed.json'),whole=g,
+        sampled_positive_support=g['support_sample']>0,area=g['min_area'],finite_pair_upper=pair['pair_upper'])),flush=True)
+    return g
+
 def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('source');a.add_argument('out')
     a.add_argument('--source-sha',required=True);a.add_argument('--steps',type=int,default=6)
-    a.add_argument('--width',type=float,default=.79);args=a.parse_args()
+    a.add_argument('--width',type=float,default=.79);a.add_argument('--screen-only',action='store_true')
+    a.add_argument('--resume-widths',help='three physical widths from an audited seed screen');args=a.parse_args()
     if sha(args.source)!=args.source_sha:raise ValueError('wrong complete input')
     raw=CurvedRaw(args.source);dest=Path(args.out);dest.mkdir(parents=True,exist_ok=True)
     m=FreeCap(raw,SimpleNamespace(k=raw.k,j=raw.j,orbits=80,dsamp=85,usamp=32,ratio=.2,weight=0.),
         dict(stream=True,peak=0.,arc=True,rel=True,exactk=True,cw=0.,rw=0.,kr=3.84,rb=1.28,gauge=0.,
              arc_fair=0.,ball_weight=0.,mirror_ball=.255,support=.255,support_weight=0.,collar_points=20))
-    family=Family(raw,m,args.width);z=family.native[family.free].copy();p=np.r_[family.initial,1.,.6]
+    family=Family(raw,m,(args.width,)*3);z=family.native[family.free].copy();p=np.r_[family.initial,1.,.6]
+    if args.resume_widths:family.width=tuple(map(float,args.resume_widths.split(',')))
+    if args.screen_only:screen(family,z,p,dest,raw)
     path=dest/'seed.json';family.write(z,p,path)
     family.check_chart(z,p,dest/'check.tmp')
     seed=LocalRaw(path);uu=np.linspace(.017,2*np.pi-.017,73)
-    far=np.unique(np.r_[args.width/raw.l,np.linspace(args.width/raw.l+.001,1,9)])
+    edge=max(family.width)/raw.l;far=np.unique(np.r_[edge,np.linspace(edge+.001,1,9)])
     far_error=[float(np.max(abs(seed.at(far,uu,a,b)-raw.at(far,uu,a,b)))/raw.l**a) for a,b in SLOTS]
     ts=np.array([.0813,.2137,.3607,.5143,.8317]);eps=3e-6;spatial=[]
     for aa,bb,axis in ((1,0,0),(0,1,1),(2,0,0),(1,1,0),(0,2,1)):
@@ -190,7 +281,10 @@ def main():
         exact=seed.at(ts,uu,aa,bb);spatial.append(float(np.max(abs(fd-exact))/max(1.,np.max(abs(exact)))))
     print(json.dumps(dict(stage='unchanged_outer_shoulder_and_spatial_jets',far_errors=far_error,spatial_scaled=spatial)),flush=True)
     if max(far_error)>2.e-8 or max(spatial)>2.e-5:raise RuntimeError('incorrect true outer shoulder or lift spatial jets')
+    if args.screen_only:return
     nu=max(208,8*raw.k);geom=audit(path,8,nu)
+    if geom['support_sample']<=0 or geom['min_area']<.02:
+        print(json.dumps(dict(stage='initial_chart_rejected',whole=geom)),flush=True);return
     print(json.dumps(dict(stage='source',sha=sha(path),whole=geom)),flush=True)
     def score(g):return g['arc_spectral']+.04*max(0.,g['kappa_times_D']-9.99)+1.5*max(0.,.2001-g['delta8_over_Dsample'])
     for it in range(args.steps):
@@ -198,6 +292,8 @@ def main():
             support_rise=0.,damp=.013,trust=.009,metric_scale=.006,exchange=12)
         d=convex_step(q,np.zeros(q.T.shape[1]),raw,geom,obj)
         if d is None:break
+        if not np.isfinite(d).all() or max(abs(d))>1.003*obj.trust*geom['D_sample']:
+            print(json.dumps(dict(stage='infeasible_qp_trust_box',peak=float(max(abs(d))))),flush=True);break
         best=score(geom);pick=None;trials=[]
         for alpha in (.08,.2,.4,.65,1.):
             zz=z+alpha*d[:len(z)];pp=p+alpha*family.scale*d[len(z):];K0=-pp[-1]/pp[-2]**2

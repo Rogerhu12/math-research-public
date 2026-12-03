@@ -45,3 +45,5 @@ Dsample始终只是D下界，pair半径是reach上界，样本支撑/κ不是全
 [新帽g与真材料整图](notes/2026-12-04-bbc97128-cubic-cap-and-true-material-world.md)已发单臂70步：旧正线性K变新正三次K，真正C²角径层，口部稳定六jet到nextafter(1,0)，十个径站定向解b≈(d/h)²角根，真实κ/Gram与径向r″独核。输入真实matched-seed，保原真帽。新g单独冻结，未获完整解前不记完成。API规则核f614a054a688c3721cf14955bb698a85602e3028两README未变。
 
 P平领run47212516940 compatible未进入优化：高阶固定h随机Jac.00100779，p列9.35e−9。改阶梯缩h且连续两次≤3e−5才过门禁，仅补跑compatible，support原臂保留。API核fa7580a942f69f88b933050dbc4ea79d1296fb8d两README未变。
+
+原角腰47212684082只有坏seed：谱2.71862/κD81451/pair绝对上界.00108813，QP无接受步。修正φ=A_new^{-1}(A_old(u))、真实角一二导、保旧切向加速度；独立三jet窗口先做完整种子筛选，暂不运行QP，详见[回执与真实修正](notes/2026-12-04-bbc97128-original-angle-waist-seeds.md)。22:07终端重试仍无环境；API规则21efb346755c01effd3b56bb13a98dc61a22fe8b两README不变。log重复导航再压为完整不可变入口。

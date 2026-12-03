@@ -73,10 +73,10 @@ jobs:
           Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt))
           PY
-      - name: Fit the exact local waist lift with physical curvature constraints
+      - name: Screen complete physical seeds in the original angular coordinate
         run: |
           set -euo pipefail
-          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" | tee output/local-waist.jsonl
+          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --screen-only | tee output/local-waist.jsonl
       - name: Hash numeric records and complete candidate maps
         if: always()
         run: |
