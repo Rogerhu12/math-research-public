@@ -1,0 +1,5 @@
+{
+  "name": "local-angles-h060-fixed-free-L2-25to35",
+  "script": "contact_local_angle_paths_4f20805d.py",
+  "args": ["--cache", "{cache}", "--grid-dir", "{grid}", "--out", "{out}"]
+}

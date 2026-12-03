@@ -1,0 +1,239 @@
+{
+  "schema": "q151-refinement-batch13-v1",
+  "at_utc": "2026-12-03T01:56:08.753565+00:00",
+  "published_batch12_commit": "de3617111a4935591736c0c1e809cf14791209fb",
+  "published_batch12_run": 47014392602,
+  "request": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "purpose": "Resolve the fixed-gap 25-to-35-degree branch discrepancy by 24 new continuation states at two loading steps, and correct two existing K17 controls on source-aligned radial quadrature. The local full90 source-aligned case is excluded from the cloud matrix. No accepted solution is recomputed.",
+    "source_parameters": [
+      "parameters/extension_contact_local_angle_job_4f20805d.json",
+      "parameters/free_shell_H060_K17_radial_source2_4f20805d.json"
+    ],
+    "jobs": [
+      {
+        "name": "local-angles-h060-fixed-free-L2-25to35",
+        "script": "contact_local_angle_paths_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}"
+        ]
+      },
+      {
+        "name": "radial-K17-H060-zero90",
+        "script": "amplitude_radial_refine_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--case",
+          "zero90",
+          "--max-steps",
+          "14"
+        ]
+      },
+      {
+        "name": "radial-K17-H060-well30",
+        "script": "amplitude_radial_refine_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--case",
+          "well30",
+          "--max-steps",
+          "14"
+        ]
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "parameters/extension_jobs_4f20805d.json",
+      "bytes": 1426,
+      "sha256": "f30146db39dbe2ec8bb587162f53e587812284af2aeff170959a7325173eb724"
+    },
+    {
+      "path": "notes/AMPLITUDE_K25_PAIR_QUADRATURE_4f20805d.md",
+      "bytes": 5339,
+      "sha256": "bda7d5f3f60107932abfdeb9ca052c43f330ae3962f66c0cd464a37f647c9db0"
+    },
+    {
+      "path": "notes/AMPLITUDE_K25_PAIR_QUADRATURE_V2_4f20805d.md",
+      "bytes": 4699,
+      "sha256": "b9a6bfdb212b1eb7b9e5918a6bf8858ef1e82d7215064d9980a4542c13fe6d47"
+    },
+    {
+      "path": "notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md",
+      "bytes": 3070,
+      "sha256": "38b07add43e60f93f5299b527296716553f224b4568acd5ea99446969dd3ebcb"
+    },
+    {
+      "path": "parameters/extension_contact_local_angle_job_4f20805d.json",
+      "bytes": 184,
+      "sha256": "1dc05d19d658395ec530481b78fce37e045239724939fd8df019446e727a6413"
+    },
+    {
+      "path": "parameters/extension_jobs_4f20805d_thirteenth.json",
+      "bytes": 1426,
+      "sha256": "f30146db39dbe2ec8bb587162f53e587812284af2aeff170959a7325173eb724"
+    },
+    {
+      "path": "parameters/free_shell_H060_K17_radial_4f20805d.json",
+      "bytes": 1874,
+      "sha256": "0de9f2e1638c87de5c182f31881434e2f10ea71aaee329e83c175dbc43d4f3ac"
+    },
+    {
+      "path": "parameters/free_shell_H060_K17_radial_source2_4f20805d.json",
+      "bytes": 2026,
+      "sha256": "b0eb5e4c7406b2d55bc07bf7f18eff80eaa2b9da4fb31a60269da9838b38531e"
+    },
+    {
+      "path": "parameters/free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+      "bytes": 4295,
+      "sha256": "7c90b6f0976e2def9ec86f9251e80365bac2497a28c622330a6ec7bbbee4378e"
+    },
+    {
+      "path": "parameters/free_shell_fold_K25_lower_pair_readback_v2_4f20805d.json",
+      "bytes": 6662,
+      "sha256": "80646afe1c1a7d224737dd73a635c9a509b303dfc7642b8baf40a6d47f5875ac"
+    },
+    {
+      "path": "results/contact_local_angle_archive_preflight_4f20805d.json",
+      "bytes": 3574,
+      "sha256": "85048e9317330fb80ca848636fbdd200aa9ea8d5d9ccb9eae9a23d8f1096dfa3"
+    },
+    {
+      "path": "results/contact_phase_source_sampling_4f20805d.json",
+      "bytes": 4657,
+      "sha256": "45b01e06aded5b5bc5f20275d8cd2dc2c445f03991f592bcb06b2823f1642b67"
+    },
+    {
+      "path": "results/free_shell_H060_K17_full90_transfer_4f20805d.json",
+      "bytes": 6584,
+      "sha256": "d07d5d1ce02c49045591ccb55a3ae4eb52a527d7985aad7ff510283a340dba8a"
+    },
+    {
+      "path": "results/free_shell_H060_K17_full90_uniform_fine_denominator_4f20805d.json",
+      "bytes": 2767,
+      "sha256": "df0dbe0cfc6d1c05d3b0a159cb6b162e750b51eae186c6e1ba7a9c4ef0b7dca9"
+    },
+    {
+      "path": "results/free_shell_H060_K17_full90_uniform_radial_4f20805d.json",
+      "bytes": 13105,
+      "sha256": "1098575b30bb8715b6c601c83828a99488174878b28fcddb24a7442dd0296c66"
+    },
+    {
+      "path": "results/free_shell_H060_K17_well30_source_4f20805d.json",
+      "bytes": 5868,
+      "sha256": "8ad9751afb2bd4f97fa2c6b4951dd78219cc36c9d9b513ae69916f73939c2753"
+    },
+    {
+      "path": "results/free_shell_H060_K17_zero90_source_4f20805d.json",
+      "bytes": 5861,
+      "sha256": "a3ccb13817aa4e2f0ed381751e58723f6287e4e535f0c8cdbf028cb0a566928d"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_quadrature_4f20805d.csv",
+      "bytes": 1424,
+      "sha256": "179fc3a063abc9b5bcc7b7cb6a438dbbf34e40088636d5d525c616abee1a7b92"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_quadrature_4f20805d.json",
+      "bytes": 4751,
+      "sha256": "50891594dd9778d7f3b31ba20dfae574fc74f2af05300a9cd1c76c77d3d3cb59"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_quadrature_v2_4f20805d.csv",
+      "bytes": 5518,
+      "sha256": "c7c7dd23bdeefc886ff92e4761c03d6e7b95b9c3ba9016971385f7676f0b3062"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_quadrature_v2_4f20805d.json",
+      "bytes": 29609,
+      "sha256": "0816ffd2d5b9184e283ba451078082bd4689016b988b54d8589cc0b7b2b04d0a"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_384_4f20805d.json",
+      "bytes": 13274,
+      "sha256": "216457c90aa037d951eaff522fa5ae160687a76afc24acded784c3d8ac711074"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+      "bytes": 10522,
+      "sha256": "d8f102c8204ead88ac86dbbe560f999b81af02b89511f66fe43be5ac5cf9e168"
+    },
+    {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_angular_4f20805d.json",
+      "bytes": 15768,
+      "sha256": "4fafe00499eb796d9502d7cc9ee5f33b062a976bc758c3618bd04621ec199604"
+    },
+    {
+      "path": "scripts/amplitude_fold_pair_extend_4f20805d.py",
+      "bytes": 11303,
+      "sha256": "9d4b1d2ca332d3352786475459b8f78b9925e7fd0bdd4a2c24171dd0e18c1c86"
+    },
+    {
+      "path": "scripts/amplitude_fold_pair_summary_4f20805d.py",
+      "bytes": 4997,
+      "sha256": "b347bf45988fe681a49220fd9910beb10dbdc876bc5993290afec36ab9f6328d"
+    },
+    {
+      "path": "scripts/amplitude_fold_pair_summary_v2_4f20805d.py",
+      "bytes": 9513,
+      "sha256": "afde51a356825e43b47ec8124d9ed8db687d19685e46a334584e903dfcbbc89b"
+    },
+    {
+      "path": "scripts/amplitude_fold_saved_pair_readback_4f20805d.py",
+      "bytes": 9698,
+      "sha256": "b16fcaf7d06b947b8d2a613d9564a30194bd86556f4a4f0c317b211be8e591c9"
+    },
+    {
+      "path": "scripts/amplitude_radial_equilibrium_4f20805d.py",
+      "bytes": 19275,
+      "sha256": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6"
+    },
+    {
+      "path": "scripts/amplitude_radial_refine_4f20805d.py",
+      "bytes": 7941,
+      "sha256": "a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4"
+    },
+    {
+      "path": "scripts/contact_local_angle_paths_4f20805d.py",
+      "bytes": 13557,
+      "sha256": "0f6e7d7379f1bd6f27db4fc916b39f4e6b043f982b1e3012d1057b87df8a7fa4"
+    },
+    {
+      "path": "scripts/contact_phase_source_sampling_4f20805d.py",
+      "bytes": 3642,
+      "sha256": "dd8139f8e7a09b383d6ea980dd3714d26eeca4f8064bb330cc14d953495781a3"
+    },
+    {
+      "path": "scripts/contact_local_angle_summary_schema_4f20805d.py",
+      "bytes": 3626,
+      "sha256": "2893eee790dd020b726b3ceca725ea3d8a7fcedb51420ae9156969b5fa09f425"
+    },
+    {
+      "path": "results/contact_local_angle_summary_schema_4f20805d.json",
+      "bytes": 6237,
+      "sha256": "0cd5d06fa74785dcc9c92009e746ecc1ead49ccaefc0e5fce1a516cc4d219ba9"
+    },
+    {
+      "path": "notes/HAND_BOUNDARY_REPORT_DETAIL_4f20805d.md",
+      "bytes": 2148,
+      "sha256": "55ad5a07dc3849433b598525e01751a482198fbe31e4ac068877533410e218dd"
+    }
+  ],
+  "complete_physical_acceptance_added": false,
+  "scope": "Only fixed-field quadrature, one unaccepted real radial correction, source representation checks, and necessary new continuation tasks. Source full90 is local, not duplicated in the cloud."
+}

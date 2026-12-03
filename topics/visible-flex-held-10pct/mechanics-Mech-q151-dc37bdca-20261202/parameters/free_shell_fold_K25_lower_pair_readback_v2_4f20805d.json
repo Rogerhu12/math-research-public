@@ -1,0 +1,218 @@
+{
+  "schema": "q151-K25-signed-lower-pair-quadrature-plan-v2",
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "original_run": 46931697963,
+  "original_case": "fold-a90-K25",
+  "native_grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "material": "PA12",
+  "E_MPa": 1300,
+  "nu": 0.38,
+  "h_stored_mm": 0.01856723826,
+  "h_storage_precision_mm": 1e-12,
+  "seed_h_mm": 0.024,
+  "field_orders": [
+    1302,
+    1314
+  ],
+  "state_directory_suffix": "states/e16c6686387666b29c45",
+  "pair_record": {
+    "path": "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+    "sha256": "ad04049b5e3bbbde5954bbcfe5658a18e5af4bab73734a6bad3c6528c2fc7b61"
+  },
+  "local_append_manifest": {
+    "path": "results/free_shell_fold_K25_local_delta_1273_1333_4f20805d.json",
+    "sha256": "b87c10d1cf1057756684a83b6bf017837b03c144d584b6f0f63fcd3f69e2a653"
+  },
+  "force_margin_source": {
+    "path": "results/free_shell_fold_K25_upper_tail_anchor_4f20805d.json",
+    "sha256": "bd879c2065653efb6354256f66219f329491f9653cd1dfbb490ac94fe4b9d9c3",
+    "lower_minimum_order": 1276,
+    "lower_minimum_radial_N": -1.0835282698739186e-05,
+    "upper_minimum_order": 1328,
+    "upper_minimum_radial_N": 1.1233394529421688e-05,
+    "rule": "minimum of their absolute radial reactions"
+  },
+  "grids": [
+    [
+      96,
+      256
+    ],
+    [
+      192,
+      512
+    ],
+    [
+      384,
+      512
+    ],
+    [
+      192,
+      256
+    ]
+  ],
+  "acceptance": {
+    "relative_adjacent_direct_delta_total_energy": 0.02,
+    "relative_adjacent_direct_delta_components": 0.02,
+    "projected_gradient_in_original_fixed_preconditioner": 2e-05,
+    "absolute_radial_force_over_original_side_margin": 0.1
+  },
+  "steps": [
+    {
+      "script": "amplitude_fold_saved_pair_readback_4f20805d.py",
+      "sha256": "b16fcaf7d06b947b8d2a613d9564a30194bd86556f4a4f0c317b211be8e591c9",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--states",
+        "{state_bank}",
+        "--pair",
+        "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+        "--manifest",
+        "results/free_shell_fold_K25_local_delta_1273_1333_4f20805d.json",
+        "--audit-grids",
+        "96,256;192,512",
+        "--out",
+        "{out}/free_shell_fold_K25_lower_pair_readback_4f20805d.json"
+      ]
+    },
+    {
+      "script": "amplitude_fold_pair_extend_4f20805d.py",
+      "sha256": "9d4b1d2ca332d3352786475459b8f78b9925e7fd0bdd4a2c24171dd0e18c1c86",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--states",
+        "{state_bank}",
+        "--pair",
+        "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+        "--manifest",
+        "results/free_shell_fold_K25_local_delta_1273_1333_4f20805d.json",
+        "--audit-grids",
+        "384,512",
+        "--out",
+        "{out}/free_shell_fold_K25_lower_pair_readback_384_4f20805d.json",
+        "--resume",
+        "results/free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+        "--resume-sha256",
+        "d8f102c8204ead88ac86dbbe560f999b81af02b89511f66fe43be5ac5cf9e168"
+      ]
+    },
+    {
+      "script": "amplitude_fold_pair_extend_4f20805d.py",
+      "sha256": "9d4b1d2ca332d3352786475459b8f78b9925e7fd0bdd4a2c24171dd0e18c1c86",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--states",
+        "{state_bank}",
+        "--pair",
+        "results/free_shell_fold_K25_lower_pair_4f20805d.json",
+        "--manifest",
+        "results/free_shell_fold_K25_local_delta_1273_1333_4f20805d.json",
+        "--audit-grids",
+        "192,256",
+        "--out",
+        "{out}/free_shell_fold_K25_lower_pair_readback_angular_4f20805d.json",
+        "--resume",
+        "results/free_shell_fold_K25_lower_pair_readback_384_4f20805d.json",
+        "--resume-sha256",
+        "216457c90aa037d951eaff522fa5ae160687a76afc24acded784c3d8ac711074"
+      ]
+    }
+  ],
+  "scope": "The independent energy difference of the same two already saved fields. This checks quadrature and force residuals. It does not re-relax the two fields, finish the upper-side scan, enrich the displacement space, or certify the critical thickness.",
+  "summary_sources": {
+    "initial": {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+      "sha256": "d8f102c8204ead88ac86dbbe560f999b81af02b89511f66fe43be5ac5cf9e168"
+    },
+    "radial": {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_384_4f20805d.json",
+      "sha256": "216457c90aa037d951eaff522fa5ae160687a76afc24acded784c3d8ac711074"
+    },
+    "angular": {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_angular_4f20805d.json",
+      "sha256": "4fafe00499eb796d9502d7cc9ee5f33b062a976bc758c3618bd04621ec199604"
+    }
+  },
+  "summary_script": {
+    "path": "scripts/amplitude_fold_pair_summary_v2_4f20805d.py",
+    "sha256": "afde51a356825e43b47ec8124d9ed8db687d19685e46a334584e903dfcbbc89b"
+  },
+  "prior_angular_attempt": {
+    "requested_grid": [
+      192,
+      256
+    ],
+    "comparison_grid": [
+      192,
+      512
+    ],
+    "exit_code": 137,
+    "new_quadrature_results": 0,
+    "accepted": false,
+    "cause": "Process termination observed; OOM is not established from this record."
+  },
+  "angular_check_status": {
+    "status": "complete",
+    "requested_grid": [
+      192,
+      256
+    ],
+    "comparison_grid": [
+      192,
+      512
+    ],
+    "readback_sha256": "4fafe00499eb796d9502d7cc9ee5f33b062a976bc758c3618bd04621ec199604"
+  },
+  "independent_axis_comparisons": {
+    "angular_at_192": [
+      [
+        192,
+        256
+      ],
+      [
+        192,
+        512
+      ]
+    ],
+    "radial_at_512": [
+      [
+        192,
+        512
+      ],
+      [
+        384,
+        512
+      ]
+    ]
+  },
+  "relative_change_convention": "Use the absolute fine value as denominator. For a zero fine value record null and the absolute difference; symmetric legacy ratio is auxiliary only.",
+  "grid_execution_order_note": "192x256 was appended after 384x512. Use the declared coarse/fine grid edges for comparisons.",
+  "summary_command": [
+    "python",
+    "scripts/amplitude_fold_pair_summary_v2_4f20805d.py",
+    "--parameters",
+    "parameters/free_shell_fold_K25_lower_pair_readback_v2_4f20805d.json",
+    "--out",
+    "results"
+  ],
+  "execution_environment": {
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1,
+    "MKL_NUM_THREADS": 1,
+    "pinned_base_option": "Optional local checkout or cache of the recorded source revision. The extension verifies the six source-file hashes."
+  }
+}

@@ -1365,6 +1365,20 @@
       "workflow_census": "results/extension_workflow_census_0133_4f20805d.json",
       "batch12": "parameters/extension_jobs_4f20805d_twelfth.json",
       "scope": "Actual recovered fields, unchanged-prefix checks, independent postprocessing and two pending necessary continuations. No newly accepted complete physical case."
+    },
+    "batch13_refinements": {
+      "receipt": "results/extension_refinement_batch13_4f20805d.json",
+      "request": "parameters/extension_jobs_4f20805d_thirteenth.json",
+      "preceding_published_merge": "de3617111a4935591736c0c1e809cf14791209fb",
+      "preceding_actions_run": 47014392602,
+      "K25_pair_summary": "results/free_shell_fold_K25_lower_pair_quadrature_v2_4f20805d.json",
+      "K25_radial_and_angular_quadrature_pass": true,
+      "K25_hc_converged": false,
+      "uniform_full90_result": "results/free_shell_H060_K17_full90_uniform_radial_4f20805d.json",
+      "uniform_full90_independent_stationarity_pass": false,
+      "contact_step_preflight": "results/contact_local_angle_archive_preflight_4f20805d.json",
+      "source_sampling_check": "results/contact_phase_source_sampling_4f20805d.json",
+      "newly_accepted_complete_physical_cases": 0
     }
   }
 }

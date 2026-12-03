@@ -787,3 +787,18 @@ K25原64×128下真实新增61个截面清单为`free_shell_fold_K25_local_delta
 第十二批只发两项物理余项，原参数归档为`extension_jobs_4f20805d_twelfth.json`。`free_shell_fold_K25_upper_tail_4f20805d.json`的v2入口实际来源预检已通过，回执`free_shell_fold_K25_upper_tail_v2_preflight_4f20805d.json`，但该预检未新增平衡。其15个上侧目标从官方1261场及真实标量锚续做，未声称把本地72数组移到云上；`free_shell_fold_K25_same48_cloud_4f20805d.json`则由真实K21中心在相同48×128积分上进入K25，不冒充恢复旧本地5个中断步骤。两项仍须独立积分和相邻空间2%核对。
 
 工作流改为只由main的active request变化触发push，防止检查点分支重复排队。回写时只把本worker的新receipt提交cherry-pick到当前main，再逐次pull/rebase检查规则差异并非强制push；使用`--no-thin`避免部分克隆为打薄包下载大量旧delta基础。新回写分支尚待第十二批实际运行验证，旧#16两个job是求解/上传/哈希成功而回写失败，不归类为物理求解失败。新的census脚本支持离线完整字段投影回放，当前16run/107job结果已两次实际重现；在线模式尚未执行，仍需实时检查新增job。
+
+
+### 11.19 K25两轴读场及局部角步、源分片驻点纠正（4f20805d）
+
+K25原两根不重新松弛，完整数值链见`notes/AMPLITUDE_K25_PAIR_QUADRATURE_V2_4f20805d.md`。原native/96/192/384输出、第一次缺失角向计算exit137与恢复结果均保留。新增192×256实际86.145 s，峰RSS520156 KiB；与原192×512比较角向，与原192×512→384×512比较径向。v2汇总明确以细级绝对值为分母，零分母给null/绝对差，旧对称相对差仍列辅助；两次执行JSON/CSV逐字相同。复现：
+
+```bash
+python scripts/amplitude_fold_pair_summary_v2_4f20805d.py --parameters parameters/free_shell_fold_K25_lower_pair_readback_v2_4f20805d.json --out /tmp/q151-pair-summary-v2
+```
+
+接触相位源采样检查`contact_phase_source_sampling_4f20805d.py`使用冻结halfstep计划的四图、71个2.5°相位和10个独立留出角；每种128/256/512源采样324对。256/512源图误差通过1e-7，但这不单独证明完整新增试形空间稳定或任何新物理循环通过。结果JSON给出六源码、14几何依赖和三个输入场哈希。
+
+第十三批的手持任务`contact_local_angle_paths_4f20805d.py`从完整子artifact15670344876的实际F15/L2场续做：前向25°索引5、返向35°索引137。两种加载步2.5°/1.25°、两方向，共24个新场，保留原壳空间、罚参数、接触积分、冻结优化器和每步稳定性检查；逐态检查点后使用原24×128/48×256读场。四个文件及两个真实anchor的`--verify-only`已执行，回执`contact_local_angle_archive_preflight_4f20805d.json`；这项不冒充新的F2.5空间求解。相邻角步指标用细级分母，膜/弯/总能、幅值、力矩、表面应变及两指力均列出。
+
+同批两项源分片径向任务见`notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md`，独立于已实际执行但未通过径向驻点的uniform pilot。原v1代码/结果保持；v2支持逐块模式、续存检查点与细级分母。只派zero90/well30；full90本地逐块进行。活动参数在`extension_jobs_4f20805d_thirteenth.json`原样归档，共3个物理任务，前批K25不重发。

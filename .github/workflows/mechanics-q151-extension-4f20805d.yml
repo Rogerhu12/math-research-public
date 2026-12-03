@@ -239,7 +239,7 @@ jobs:
           git cherry-pick "$payload"
           while :; do
             prior=$(git rev-parse HEAD)
-            if git pull --rebase --depth=128 --no-stat origin main; then
+            if git pull --rebase --no-stat origin main; then
               git diff "$prior" origin/main -- README.md topics/visible-flex-held-10pct/README.md
               if git push --no-thin origin HEAD:main; then exit 0; fi
             else

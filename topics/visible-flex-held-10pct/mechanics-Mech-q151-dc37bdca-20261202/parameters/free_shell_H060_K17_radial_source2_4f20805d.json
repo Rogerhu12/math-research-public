@@ -1,0 +1,64 @@
+{
+  "schema": "q151-original-coordinates-radial-refinement-v2",
+  "source_run": 46931697963,
+  "archive_id": 15645460880,
+  "archive_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+  "original_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "purpose": "H150 h0.6 K17 source-aligned radial equilibrium correction and independent secondary quadrature in the original 576 material coordinates. The 30-degree case leaves C free on the phase ray. The 90-degree cases impose the original full or zero material amplitude.",
+  "rules": {
+    "solve": {
+      "source_shoulder_spans": 855,
+      "gauss": 3,
+      "cap_panels": 16,
+      "angular": 128
+    },
+    "readback": {
+      "source_shoulder_spans": 855,
+      "gauss": 5,
+      "cap_panels": 32,
+      "angular": 128
+    }
+  },
+  "gate": 2e-05,
+  "metric_relative_threshold": 0.02,
+  "jobs": [
+    {
+      "name": "radial-K17-H060-zero90",
+      "script": "amplitude_radial_refine_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--case",
+        "zero90",
+        "--max-steps",
+        "14"
+      ]
+    },
+    {
+      "name": "radial-K17-H060-well30",
+      "script": "amplitude_radial_refine_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--case",
+        "well30",
+        "--max-steps",
+        "14"
+      ]
+    }
+  ],
+  "metric_convention": "absolute coarse-fine difference divided by abs(fine), null at zero fine denominator; legacy symmetric difference recorded separately.",
+  "local_case": "full90 is executed locally in --stream mode and excluded from this cloud matrix.",
+  "sources": {
+    "amplitude_radial_refine_4f20805d.py": "a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6"
+  }
+}

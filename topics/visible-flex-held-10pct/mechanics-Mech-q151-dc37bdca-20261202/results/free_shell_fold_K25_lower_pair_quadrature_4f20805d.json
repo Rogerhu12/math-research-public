@@ -1,0 +1,128 @@
+{
+  "schema": "q151-K25-pair-quadrature-summary-v1",
+  "reader_sha256": "b347bf45988fe681a49220fd9910beb10dbdc876bc5993290afec36ab9f6328d",
+  "parameters_sha256": "7c90b6f0976e2def9ec86f9251e80365bac2497a28c622330a6ec7bbbee4378e",
+  "sources": {
+    "initial": {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_4f20805d.json",
+      "sha256": "d8f102c8204ead88ac86dbbe560f999b81af02b89511f66fe43be5ac5cf9e168"
+    },
+    "radial": {
+      "path": "results/free_shell_fold_K25_lower_pair_readback_384_4f20805d.json",
+      "sha256": "216457c90aa037d951eaff522fa5ae160687a76afc24acded784c3d8ac711074"
+    }
+  },
+  "rows": [
+    {
+      "comparison": "native",
+      "nr": 64,
+      "nt": 128,
+      "h_mm": 0.01856723826,
+      "saddle_total_J": 4.881009838280054e-06,
+      "minimum_total_J": 4.879072692654044e-06,
+      "delta_total_J": 1.9371456260101777e-09,
+      "delta_membrane_J": 1.4619892448942788e-07,
+      "delta_bending_J": -1.4426177886341847e-07,
+      "relative_direct_barrier_change": null,
+      "max_projected_gradient": 6.299841842639244e-08,
+      "max_radial_force_over_side_margin": 0.015311562656801862,
+      "saddle_mid_abs": 0.00010295097601286993,
+      "minimum_mid_abs": 8.249038130215836e-05,
+      "saddle_surface_abs": 0.000326566139895413,
+      "minimum_surface_abs": 0.0003190663484420844
+    },
+    {
+      "comparison": "radial",
+      "nr": 96,
+      "nt": 256,
+      "h_mm": 0.01856723826,
+      "saddle_total_J": 4.884205484447293e-06,
+      "minimum_total_J": 4.882393349677238e-06,
+      "delta_total_J": 1.8121347700553338e-09,
+      "delta_membrane_J": 1.4620337616850028e-07,
+      "delta_bending_J": -1.4439124139844487e-07,
+      "relative_direct_barrier_change": 0.06453353546388829,
+      "max_projected_gradient": 2.6398086140743913e-06,
+      "max_radial_force_over_side_margin": 0.06812196900536982,
+      "saddle_mid_abs": 0.00010749092411477083,
+      "minimum_mid_abs": 8.545289460604367e-05,
+      "saddle_surface_abs": 0.00032695853672613546,
+      "minimum_surface_abs": 0.0003195050086498315
+    },
+    {
+      "comparison": "radial",
+      "nr": 192,
+      "nt": 512,
+      "h_mm": 0.01856723826,
+      "saddle_total_J": 4.882760176835599e-06,
+      "minimum_total_J": 4.880891000762673e-06,
+      "delta_total_J": 1.869176072926074e-09,
+      "delta_membrane_J": 1.4620382779443015e-07,
+      "delta_bending_J": -1.4433465172150442e-07,
+      "relative_direct_barrier_change": 0.030516816311181333,
+      "max_projected_gradient": 1.595083963101323e-06,
+      "max_radial_force_over_side_margin": 0.08089747189928272,
+      "saddle_mid_abs": 0.00010749019847458272,
+      "minimum_mid_abs": 8.545325209541983e-05,
+      "saddle_surface_abs": 0.0003273719261003592,
+      "minimum_surface_abs": 0.0003200052261099654
+    },
+    {
+      "comparison": "radial",
+      "nr": 384,
+      "nt": 512,
+      "h_mm": 0.01856723826,
+      "saddle_total_J": 4.882755397225648e-06,
+      "minimum_total_J": 4.8808844351462696e-06,
+      "delta_total_J": 1.8709620793782618e-09,
+      "delta_membrane_J": 1.462040895403386e-07,
+      "delta_bending_J": -1.4433312746096045e-07,
+      "relative_direct_barrier_change": 0.0009545925445913799,
+      "max_projected_gradient": 2.6739551314997297e-06,
+      "max_radial_force_over_side_margin": 0.04981714245715459,
+      "saddle_mid_abs": 0.00010750408380130707,
+      "minimum_mid_abs": 8.545308301174332e-05,
+      "saddle_surface_abs": 0.00032769652281949856,
+      "minimum_surface_abs": 0.0003204584071232069
+    }
+  ],
+  "radial_grid_pair": [
+    [
+      192,
+      512
+    ],
+    [
+      384,
+      512
+    ]
+  ],
+  "angular_grid_pair": null,
+  "direct_radial_change": {
+    "total_J": 0.0009545925445913799,
+    "membrane_J": 1.7902776131624893e-06,
+    "bending_J": 1.0560600145487658e-05
+  },
+  "direct_angular_change": null,
+  "radial_field_absolute_measure_changes": [
+    {
+      "total_J": 9.78874607469454e-07,
+      "membrane_J": 5.725311593194988e-06,
+      "bending_J": 1.5274560704484267e-06,
+      "mid_abs": 0.00012916092331913148,
+      "surface_abs": 0.0009905406268780528
+    },
+    {
+      "total_J": 1.3451675939145497e-06,
+      "membrane_J": 8.303868471766968e-06,
+      "bending_J": 1.807374114603632e-06,
+      "mid_abs": 1.978668714849956e-06,
+      "surface_abs": 0.0014141648437617723
+    }
+  ],
+  "direct_barrier_radial_2pct": true,
+  "direct_barrier_angular_2pct": null,
+  "final_force_and_stationarity_gate": true,
+  "adjacent_displacement_space_converged": false,
+  "critical_thickness_converged": false,
+  "scope": "Quadrature of exactly two saved K25 fields. A positive converged fixed-field difference is not a convergence certificate for the critical thickness or for the displacement trial space."
+}
