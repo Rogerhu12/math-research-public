@@ -116,3 +116,8 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 J12真实四次领已解析延到t*+.028并保.30全管；新有限Cauchy后段Gauss约4.9e−7，整桥7步则在.1985357–.2真实Hermite跨漏控、held峰28346.4。见[实际回执](notes/R938-continued-J12-quartic-collar-is-resolved-before-a-missed-radial-spline-span.md)。下一消费者直接恢复已存PPoly/x/newcollar，对每个真实径跨布置独立非线性守卫并继续修同一完整桥；不能把训练下降算成完整实体。
 
 [全周真实Wiener](results/R938-measured-summable-Fourier-errors-of-all-three-true-J12-inlet-traces.md)与[旧p高频响应](notes/R938-actual-high-frequency-trace-transfer-on-the-returned-J12-bridge-20261203.md)已完成；后者只用于旧cf29，不向新领/新p移植。exact下一项为新领同标强Codazzi残差的真误差包围，global继续全桥闭合，cap继续完整宽腰空间形变。完成一个即接下一个，完整README验收仍未满足。
+
+
+## 2026-12-03 · 新实返后的正在执行项
+
+旧bf5e原族全部相位材料比<.265125已结，不能作本题30%交付；换输入继续。旧J12的129系数接口已有同标ell/m严格正误差下界，最终同g精化必须换端。exact从已存质量384真实端只续新增.028；global先一次检验放开公共p/正盘Dirichlet的大尺度Gauss方向，随后接新真口；cap从8e52九步实体用阻尼正规核与实际六导trust/极端谱切面继续，不重复旧245次LSMR。全体完成标准仍开放，详GAPS/HANDOFF与最新actual notes。
