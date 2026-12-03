@@ -29,7 +29,7 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 [真全腰精确到.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：真gate负log变差J<.097，.022<r,s<6.06、加权梯度线性续接；法足角单调、定足高度速度>.6给上下真肩＋腰整体嵌入。全.3265八侧屏障尚待验。
 [转角质量后验比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：速度±q/a−B𝒫(rs)，U/V/logmass三标量；尖梯度只乘速度误差，反应指数不含它。四镜primitive常数π/2，真实dyadic Ftt(0)舍入已纳入。[新mass实际47065501016](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)：3072×6/6144×12均越cut68，至.317319/.318469才正性比较界不足；末L仍>.2606而w_u52.75/E∞2324，非真解爆炸。summary75636/0d79a29d，art15699488199/527307/2c05afe0；完整74系数已存。先把cut68全域比较定向，末端需利用导数源消差/换输入，不盲加密旧两读；0科学cut摘要47066776227已返：细cut68 U=.00246416,V=.14284668,d=7.37706e−5，minsum=.62082829，余量可用。
 
-[新双质量场](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)源e95b235/cfgcfdb3/wf4f8已由c8ae487c触发：同原p/真腰在固定质量角生成768/1536两参考、冻结五次时间jets，保全部3K未投影残差/移位初误差。后续q=0仍需Jordan良定另证。另有[体坐标管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)，原F的反对称ODE残差给全六jet，不重旧Gram。
+[新双质量场](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)47070013748两级完74段；fine比较至.321918（未定向），cut68 V=.0826066；完整EC/EY直接给SE3旋/平移缺陷，无残差角导，回真物料Gram≤2δ+δ²。后续q=0仍需另证。另有[体坐标管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)，原F的反对称ODE残差给全六jet，不重旧Gram。
 
 ## 可直接用于同一整体的已证明工具
 
