@@ -175,7 +175,7 @@ def main():
                 for center,patch in components_at(cut,score,graph,f,incident):
                     # The whole patch and its halo must lie in the retained annular discretization.
                     if np.any(rim[f[patch]]) or nearest[center]<.15:continue
-                    tag=(sg,center,len(patch),int(patch[0]),int(patch[-1]),hash(patch.tobytes()))
+                    tag=(sg,center,patch.tobytes())
                     if tag in seen:continue
                     seen.add(tag);tested+=1
                     nodes=np.unique(f[patch])
