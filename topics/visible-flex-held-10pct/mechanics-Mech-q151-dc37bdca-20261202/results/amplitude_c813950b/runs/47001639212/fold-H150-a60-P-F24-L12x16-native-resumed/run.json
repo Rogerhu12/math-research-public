@@ -2,11 +2,12 @@
   "run_id": "47001639212",
   "source_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
   "label": "fold-H150-a60-P-F24-L12x16-native-resumed",
-  "stage": "progress",
-  "at_utc": "2026-12-03T05:44:51.289362+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-03T05:44:56.054742+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {
+    "host-47001639212-1.json": "013b9fd80c79af17d4a349b226278c59a2eaceb7f7c2a9a5d1a93090bf1a5a0b",
     "progress.json": "7afbd148e357d0ae0fed740186efc6427639aa136a64884a7be6347b5cb1f440",
     "resume_inputs.json": "a1910160c1c15afbe0b8c2874c13504025569995b0ed8d6d30d367dc0510a4a6",
     "sections.json": "b9053d2d8e04da545f8f8d733a1806034ced9e84e2f4e0afc33dd756725d72b9",
@@ -17,12 +18,11 @@
     "states/seed_2.npy": "e28a4753e3c815a0c93a6a2aa411b5cbe74193e8942fcfd8df2802846b781e3d"
   },
   "copied_small_files": [
+    "host-47001639212-1.json",
     "progress.json",
     "resume_inputs.json",
     "sections.json",
     "seed_from_A.json",
     "terminal_zip_tables.json"
-  ],
-  "root_rules_changed": true,
-  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
+  ]
 }
