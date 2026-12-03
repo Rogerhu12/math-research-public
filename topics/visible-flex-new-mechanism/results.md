@@ -94,3 +94,6 @@
 
 
 - [有限44阶转角腰与完整厚球、回转极盘标记](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)：已证明正J12卷积真腰与双帽reach≥.34、D<3、四真材料半弦差>.93；有限质量初值无尾，真实圆极盘足作最终刚运标记。全同g圆作用仍待解；明确区别邻题已有sin幂腰。
+
+
+- **已证明（充分检验）** [实际双质量场的全时空有向残差检验](results/R938-an-outward-two-dimensional-residual-test-for-the-actual-finite-turning-mass-fields.md)：真初腰四阶包络；显式误差受控FFT、先消去残差再界时间多项式、全3K角频与L1/∞节点延拓；逐盒U/V/logmass继续。整肩是否通过由新实际运行判定。
