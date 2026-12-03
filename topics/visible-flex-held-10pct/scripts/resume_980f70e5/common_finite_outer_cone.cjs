@@ -65,9 +65,10 @@ if(require.main===module){
  const [base,control,out,...rest]=process.argv.slice(2);
  if(!base||!control||!out||![0,1,3].includes(rest.length))throw Error("Use base.json cap-control.json out.json [r [r_s r_ss]]");
  const ctrl=read(control),signed=path.resolve(path.dirname(control),ctrl.shared_definition.file);
- if(hash(fs.readFileSync(base))!=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"||hash(fs.readFileSync(signed))!=="d50c4f20a83f4becd083486ebcafd9d4051b4281d613a12cbb58a1e865a7f463")throw Error("Wrong input definition");
+ const expected=new Map([["988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278","d50c4f20a83f4becd083486ebcafd9d4051b4281d613a12cbb58a1e865a7f463"],["0d6f634586fcc67777d2277371e5fffca0adbe9cb09ea60e72871e180087e8f4","c163ed17c084f4bf2b379a0ccfb19d009ca27e6d5393e2c66e4f30c55093fd1a"]]);
+ if(!expected.has(ctrl.complete_cartesian_words_sha256)||hash(fs.readFileSync(base))!=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"||hash(fs.readFileSync(signed))!==expected.get(ctrl.complete_cartesian_words_sha256))throw Error("Wrong input definition");
  const {install,canonical}=require("./joint_cap_extended_dirichlet.cjs"),raw=install(read(base),ctrl,read(signed)),id=hash(JSON.stringify(canonical(raw))+"\n");
- if(id!=="988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278")throw Error("Wrong shared curve");
+ if(id!==ctrl.complete_cartesian_words_sha256)throw Error("Wrong shared curve");
  const r=rest.length?Number(rest[0]):.6156127417091892,rs=rest.length===3?Number(rest[1]):-.9979613885149055,rss=rest.length===3?Number(rest[2]):0;
  const point=boundaryFrame(raw),data={canonical_curve:id,full:bounds(raw),exact_fixed_section:fixedSection(raw),sample_qualification:"Floating centers of the analytic formulas. Default r and r_s reproduce the original shoulder profile quadrature.",sample:[0,Math.PI/4,Math.PI/2].map(a=>point(r,a,rs,rss))};
  fs.writeFileSync(out,JSON.stringify(data)+"\n");
