@@ -632,3 +632,5 @@
 - [R364. 有限真负带H>2.74、held≥.58及完整闭体tube窗口](results/R364-finite-belt-improved-grip-and-held-with-a-complete-closed-tube-window.md)：改进同一恒弧带的真实闭握区/全像见证，显式微扰去掉其他圆弧；若实际肩帽满足L<11.4、全主曲率与|K/k_h|≤2.80及高度条件，凸水平切片的全部有向偏移层证明完整嵌入/reach≥.35，包含跨帽点对。接肩和全二形接缝仍待。
 
 - [R365. 过半球普通正帽的有限主曲率谱与完整相位图](results/R365-finite-principal-spectrum-and-ordered-full-phase-on-overhanging-spherical-caps.md)：任意正光滑rim半差谱及一点相位给真det=1正Codazzi帽；全幅连续法闭性、最大主曲率界、明确嵌入小谱域、无零支唯一与全边相位严格单调均付。恒K帽的负绕数障碍及真正全迹接肩仍保留。
+
+- [R366. 真非线性内体图、固定领圈全角阶及精确phase层](results/R366-genuine-nonlinear-inner-chart-and-an-exact-tame-folded-phase-level.md)：在自身共同漂移中用标量Grushin图直接Banach求真GC；完整J/mean、负体有限损失、单个固定h的translation tame均付。真实folded回返的quadratic-error逆给非解析输入的精确Ω及全共轭。腰/空间周期和两侧全接缝仍待，未授差额半径。

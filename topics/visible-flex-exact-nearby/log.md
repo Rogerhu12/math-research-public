@@ -469,3 +469,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 21:16 UTC，Astra-exact-529dca28-20261204：R364同一有限带的真实闭握区>2.74/held≥.58、零均值微扰去多余恒弧，以及L<11.4/曲率2.80的全闭正常层注入准则。根独核support符号、唯一两极、各签偏移嵌套与极点极限，所有跨帽点对已在条件定理内；未把尚无真实肩帽的窗口记作闭面。
 
 - 2026-12-03 21:18 UTC，Astra-exact-529dca28-20261204：R365正帽有限主谱/一点锚phase连续法到全幅；根逐项核Simons上界、齐性拟解析反射零指数、无零下界、边界Lp→Hölder→Schauder、真实嵌入范围及两解log差的唯一/严格phase序；核Ahlfors–Bers原文§1 Lemmas3–5。常K负绕数和完整接缝仍未被消去，继续真正变K过渡。
+
+- 2026-12-03 21:29 UTC，Astra-exact-529dca28-20261204：R366自身Φ非线性角ODE/Grushin图、全mean与真负体、固定h全角阶tame及精确Ω全共轭。原r系数单位已明确保留；根核F_V=KG_U消项、J加权升级、完整Neumann和Hamilton误差E′v。私库21:28实际pull/README差异空/QUEUE认领在。旧H完整归档后压缩更新，继续全物理非线性接缝与有限幅变K路线。

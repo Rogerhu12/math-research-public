@@ -10,16 +10,16 @@ Let $D_R$ be the closed geodesic disk of radius $0<R<\pi$ in the unit round sphe
 ## Equation and curvature bound
 
 Write $S=hI+\begin{pmatrix}\Re w&-\Im w\\-\Im w&-\Re w\end{pmatrix}$ in the smooth orthonormal conformal frame, with $q=e^{2\omega}w$. Gauss is $h=\sqrt{1+e^{-4\omega}|q|^2}$, so the smaller eigenvalue stays positive. The two Codazzi equations give $q_{\bar z}=e^{2\omega}\partial_z h$ (the conformal Hopf equation). On the rim put $G=e^{2\omega}d$. For $H=2h$, commute the covariant derivatives in Codazzi. On the unit round surface contraction of the curvature tensor gives $\Delta S=\nabla^2H+2S-Hg$. Directly differentiating $\det S=1$ twice in an orthonormal frame gives $0=(\operatorname{cof}S):\Delta S+2\sum_i\det(\nabla_iS)$. Since $(\operatorname{cof}S):S=2$ and $\operatorname{tr}(\operatorname{cof}S)=H$, substitution gives
-\[
+$$
  (\operatorname{cof}S):\nabla^2H=H^2-4-2\sum_i\det(\nabla_iS).
-\]
+$$
 At an interior maximum each $\nabla_iS$ is traceless, hence has nonpositive determinant. Therefore $H$ cannot attain a maximum greater than two except on the rim. This gives the asserted curvature upper bound independently of the boundary geodesic curvature.
 
 With $\ell=e^{-2\omega}|q|$, expanding the Hopf equation gives coefficients $e^{-2\omega}\bar q/(2h)$ and $e^{-2\omega}q/(2h)$ multiplying $q_z,\overline{q_{\bar z}}$ plus a term bounded by $C|q|$. In particular
-\[
+$$
  |q_{\bar z}|\le k|q_z|+C|q|,\qquad
  k=\sup \ell/(2h-\ell)<1.
-\]
+$$
 Both constants are uniform on trajectories with fixed bounds on $\ell$ and the conformal metric. The homogeneous linearization at a fixed smooth solution has the same type of inequality, where its lower-order bound may additionally depend on that solution's derivatives.
 
 ## Openness and the point on the boundary
@@ -33,9 +33,9 @@ For the kernel extend $V$ to the double by minus conjugation composed with circl
 ## Closedness at finite amplitude
 
 For a compact interval $0<\lambda_0\le\lambda\le1$ the trace bound controls $q$ and ellipticity uniformly. In the *actual* equation the measurable lower term $\nu$ in the similarity factorization has a bound independent of derivatives of $q$. Extend $\mu,\nu$ by zero outside the disk. The Beurling transform $\mathcal B$ is an $L^2$ isometry with $L^p$ norms tending to one as $p\to2$. For $p>2$ sufficiently close to two the Cauchy transform of $(I-\mu\mathcal B)^{-1}\nu$ gives the factor $\sigma$ with a uniform local $W^{1,p}$ bound and $\|\sigma\|_\infty\le C_0$ on the fixed disk. Factor $q=e^\sigma H_0\circ\chi$, with $H_0$ holomorphic on the quasidisk and $\chi$ a quasiconformal homeomorphism on a neighborhood of the closed disk. Boundary winding stays zero during continuation. Interior zeros would have positive indices adding to that winding, so there are none. The maximum principle for $1/H_0$ now gives the uniform gap
-\[
+$$
  \inf_{D_R}|q|\ge e^{-2C_0}\lambda_0\min_{\partial D_R}G .
-\]
+$$
 
 Divide $q$ by a smooth positive extension of $\lambda G$ on a collar. The quotient $v$ has unit boundary modulus and takes values in a fixed compact subannulus of the punctured plane. Reflect by target $v\mapsto1/\bar v$ and domain circle reflection. This defines a continuous extension with uniform inequality $|v_{\bar z}|\le k|v_z|+C$ through the boundary; both reflections are anticonformal with bounded factors on these compact collars. Local cutoff and the same $L^p$ Beltrami inversion yield uniform $W^{1,p}$, hence $C^\alpha$, up to the boundary. For this estimate a bounded additive right side suffices: multiply by a cutoff, write the resulting inhomogeneous Beltrami equation with bounded compactly supported source, and invert near $p=2$. In a sufficiently small fixed chart choose a logarithm of $v$ with bounded imaginary part. Its real boundary part is zero. The principal coefficients are now uniformly $C^\alpha$ with the fixed real-line boundary condition. The real and imaginary parts of $\log v$ form a real-linear elliptic two-component system with the real part as Dirichlet row. Its fixed real line satisfies the complementary symbol condition proved above; the local sup norm is controlled by the compact annular range and choice of logarithm. Boundary data for the real part are zero and the bulk right side has the same $C^\alpha$ bound after the known smooth divisor. The local first-order elliptic boundary Schauder estimates give $C^{1,\alpha}$ and their differentiated estimates bootstrap to each fixed order. The same interior argument works off the collar. The constants may depend on all relevant derivatives of the prescribed data. Compactness gives a smooth zero-free solution at any endpoint of the path in this interval. Together with the scaled local start this reaches $\lambda=1$.
 
@@ -44,9 +44,9 @@ The classical analytic inputs used here are L. V. Ahlfors and L. Bers, *Riemann'
 ## Embedded range and the phase that remains
 
 Put $e_0=\sqrt{1+d_{\max}^2}+d_{\max}-1$, so $\|S-I\|\le e_0$. Normalize the frame and position at the pole to the ordinary spherical embedding $F_0$ with the same normal convention. On every unit-speed radial meridian the angular-velocity difference of the intrinsic parallel tangent frame augmented by its normal is at most $\|(S-I)\dot\gamma\|\le e_0$ by Gauss–Weingarten. The pointwise difference of differentials is thus bounded by $e_0R$. A path inside the spherical disk joining any two points has length at most $(\pi^2/4)|F_0(p)-F_0(q)|$: use a shortest great-circle arc, replacing any portion in the smaller complementary polar disk (for $R>\pi/2$) by its shorter small-circle boundary arc. This costs at most $\pi/2$ times the removed length; the original spherical distance is at most $\pi/2$ times its world chord. Therefore
-\[
+$$
  |F(p)-F(q)|\ge (1-e_0R\pi^2/4)|F_0(p)-F_0(q)|.
-\]
+$$
 This gives a genuine complete embedded cap if $e_0R<4/\pi^2$, e.g. $R=1.8$, $d_{\max}=.15$. To scale to curvature $1/L^2$, multiply positions by $L$ and divide principal curvatures by $L$. A target material radius $a_*$ and polar outward derivative $v\in(-1,1)$ give $R=\arccos v$, $L=a_*/\sqrt{1-v^2}$, allowing either derivative sign. Existence for arbitrary positive spectra asserts an immersion; the displayed sufficient bound is what supplies embedding.
 
 Matching the negative donor requires more than its spectrum. In the oriented polar frame put $q_{\rm pol}=(\mathcal A-\mathcal C)/2-i\mathcal M$. In the global smooth conformal frame $w=e^{-2i\phi}q_{\rm pol}$ since $e_r+i$-orientation rotates through material polar angle $\phi$. The positive conformal factor in $q=e^{2\omega}w$ does not affect winding. On the genuine negative belt $\mathcal A>0>\mathcal C$, so the nonzero polar coefficient stays in the open right half-plane; flipping the chosen normal puts it in the left half-plane, again of degree zero. In cap orientation one may take $e_r=-e_s$, $\phi=-\theta$ so $e_\phi=-e_{\rm ang}$: the two form signs cancel in $\mathcal M$, and reversing the degree-zero angular trace still gives degree zero. Using a reflected frame conjugates the coefficient consistently and likewise does not change that zero. More generally, if the negative meridional convention is kept for $q_{\rm neg}$, then with $\phi=\theta$, $e_r=-e_s$, $e_\phi=e_{\rm ang}$ one has $q_{\rm pol}=\overline{q_{\rm neg}}$. The two-frame flip with $\phi=-\theta$ gives the same result. Thus $\operatorname{wind}_\phi q_{\rm cart}=-2-\operatorname{wind}_\theta q_{\rm neg}$ apart from an irrelevant constant normal sign. The zero-free branch needs $\operatorname{wind}_\theta q_{\rm neg}=-2$. Thus continuity through a shoulder with *no umbilic* would deliver global smooth-frame winding $-2$ to the cap. This is impossible for **any** constant-positive-curvature cap, since all isolated zeros of its global Hopf coefficient have positive index; an identically vanishing coefficient cannot match the nonzero belt trace either. A variable-curvature shoulder reaching the zero-free cap branch in this theorem must change the cap-oriented *polar* winding to $+2$ and then match the entire boundary phase function, not just the spectrum. The shoulder may contain umbilics because varying curvature introduces a source term in the traceless equation. This is an explicit requirement on a real transition, not its construction. The isometric closed completion and its global reach are open.
