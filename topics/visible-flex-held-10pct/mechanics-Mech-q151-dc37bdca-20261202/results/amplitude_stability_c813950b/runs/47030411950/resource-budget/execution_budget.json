@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "real_archive": {
+    "parent_artifact_id": 15680367331,
+    "source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+    "segment_sha256": "5831d158d64f88a37c993146bbb75eb608035d12ab524318412d599f4f355692",
+    "verified_members": 24,
+    "parent_fingerprint": "3498ac3ce3d34fcaaf5ea702a5a5c6189802cc9a4698edd7ba8016f28e127e7c",
+    "last_entry_sha256": "4de8d42875f2e1b1be09ac4712bfa25a5742e56a4c1b894940467fa0f4bb323e",
+    "accepted_entries": 7,
+    "only_changed_argument": "--max-new-steps 10 -> 40",
+    "complete_step_budget_seconds": 15000
+  },
+  "toy_prefix": {
+    "budget_10_prefix_entries": 10,
+    "all_entries": 19,
+    "fingerprint": "4709d5b9c6bd894c99ac1db51295a2dfb448eecca6496b82ec4b1eb48fd254d8",
+    "last_entry_sha256": "8f9171fe464a3b40598cceaf5234d9b59a8b3455e29279ea4039d210b0488997"
+  },
+  "physical_equilibria_computed": 0
+}
