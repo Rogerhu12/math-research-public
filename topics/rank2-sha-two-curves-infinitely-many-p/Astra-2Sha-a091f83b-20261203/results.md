@@ -49,3 +49,5 @@
 - [R19：第二真CM分支上的原普通Selmer不升举](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)：在密度1/4普通素上整族Shapiro识别原两分量，核对通常局部条件及完整高度比较；原四个MW点的非零Qbar系数组合不能一阶升举，未给Sha上界。
 
 - [R20：两个原Robert单位的联合局部Iwasawa–Tate配对](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)：完整原函数等同、两种真实CM扭曲和通常Kummer正交性给配对阶数至少s137+s219−1；同时无限时至少七阶。给保留全部角色和下降因子的有限Hilbert公式，尚无六阶以内系数的无穷非消失。
+
+- [R21：原双源局部配对低阶系数的单个留数公式](results/R21-one-residue-for-the-original-joint-local-tate-coefficients.md)：逐层Hilbert符号由Steinberg关系、精确常数配对及原标记消去化至O处有限germ；四次Cartier降核。角色和符号全部保留，仍无实际留数的无穷非零。

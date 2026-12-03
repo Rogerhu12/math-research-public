@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R20 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R21 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -35,7 +35,9 @@ R18（0ada922f3003c790832aaf7196772cb43642be34）构造p≡1 mod4且(137/p)=(219
 
 R19（75a43edaa5d76e0bd3fddf476d316dac2b3b1655）给同一权一D4形式的第二真CM家族，整条四维分量为Ind_{k′}Q(V137⊗Θ⁻)，f-dominant局部条件正好是通常普通条件。完整核Nekovář2006任意Zp扩张的五条件/符号、1993 universal norm与de Rham比较、Besser同全局对数比较；R16四高度使原四点的Qbar系数组合无非零一阶升举、Bockstein秩≥2。未扩张成一般Qp系数的断言或Sha上界。
 
-R20（本次提交）对两个原Robert单位作ψ⁻¹与共轭ψ⁻¹扭曲，给真实局部Iwasawa–Tate配对。原全局余子式的首齐次系数在通常Kummer线，Tate正交性多消一次，故ord≥s137+s219−1；同时无限迫ord≥7。完整有限Hilbert公式保留角色、tame下降及群环变量。无穷p上六阶以内非零仍未证明。
+R20（ae5d6d4883df351b9574925e21040c19eab80a2d）对两个原Robert单位作ψ⁻¹与共轭ψ⁻¹扭曲，给真实局部Iwasawa–Tate配对。原全局余子式的首齐次系数在通常Kummer线，Tate正交性多消一次，故ord≥s137+s219−1；同时无限迫ord≥7。完整有限Hilbert公式保留角色、tame下降及群环变量。无穷p上六阶以内非零仍未证明。
+
+R21（本次提交）完整证明每个原配对总次数≤6的modp系数等于单个O留数：Steinberg关系先拆实际Hilbert符号，逐层范数和Artin–Schreier计算固定符号，再以高有限差分消去原tame残数；四次Cartier降核指数。保留原角色、全部轨道迹和下降因子，无移动除点残项。该留数无穷非零仍缺。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -52,7 +54,7 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 077609293656b7f56671e9890d73ee7524db8cff；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 ae7beef6a5810b4b3a78da4a8b6f679bc364e1a2；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
 当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库17:40前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 

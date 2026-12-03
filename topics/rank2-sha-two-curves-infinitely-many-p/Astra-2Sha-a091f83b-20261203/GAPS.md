@@ -180,3 +180,5 @@ $$
 [R20](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)在同一惰素Lubin–Tate塔上，分别使用ψ⁻¹与共轭ψ⁻¹扭曲原R137、R219。完整函数等同及平滑单位使两局部列仍是原全局cofactor的像；首齐次项落在通常Kummer线，Tate对偶多消一次，得到ord P≥s137+s219−1。同时无限则至少七阶。所有总次数≤6的modp系数均由二层原Hilbert符号的明确带权和给出；没有证明这些系数在无穷p非零。这里不采用Schneider–Venjakob主regulator定理排除的异常τ商。
 
 #17 R16所引初版7a32a4…的平滑因子已在8c8a7824d115b1857550c18a98eb55c1c838d168原位校正为q²+q（母题R1067§100），非q²+q⁻¹；q≡1 modp保证其单位，原中央Cauchy有限性入口不变。
+
+[R21](results/R21-one-residue-for-the-original-joint-local-tate-coefficients.md)完成了R20全有限Hilbert公式的单O留数表达。K=((R137∘[−p]/R137^(p²)−1)/p) modp的极点仍在原固定标记、阶O(p²)；原群环≤6系数的高有限差分消去这些残数。其余O、T0两残数相等，抵消Y商映射的度二。真实常数配对的因子、算术Artin符号、原残余角色、无除轨道度的迹均已保留；四次Cartier后仍是特定p依赖算子值，不含无穷非消失。
