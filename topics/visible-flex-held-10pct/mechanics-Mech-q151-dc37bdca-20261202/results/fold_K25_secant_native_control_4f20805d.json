@@ -1,0 +1,91 @@
+{
+  "h_mm": 0.01856723826,
+  "inputs": [
+    {
+      "order": 1302,
+      "file": "b276d05428cd67d86c40757a.npz",
+      "npz_sha256": "ae5042e081ffd1bfa76ac142bee12b9a3cb653ad24d148e3ef9494aa48575353",
+      "coefficient_sha256": "47dca45fae137b74c941a3b7cd89783a8c37a0c3e954df7b7916d91cb439bc6d"
+    },
+    {
+      "order": 1314,
+      "file": "7def279bf7ed2e07e0d4b42e.npz",
+      "npz_sha256": "b3a3cbfb1bd7c62fea24cff897b8ab321aa4d58871df9c976ab7f0a14a19fb23",
+      "coefficient_sha256": "7edea24b96d1017153318c76db4f2c785af4fb9f88011e92cae3182cf5e484b3"
+    }
+  ],
+  "material_CS_mm": [
+    [
+      8.094014174504926,
+      -3.640914506620993e-15
+    ],
+    [
+      8.363949415061569,
+      2.2137665913723998e-15
+    ]
+  ],
+  "delta_C_mm": 0.2699352405566433,
+  "Cprime_Sprime": [
+    0.9999999999999991,
+    -9.52941136594792e-17
+  ],
+  "gauge": [
+    -5.636871656585419e-19,
+    -1.0816732828376608e-18,
+    6.711211447685272e-17,
+    -4.8035913418171215e-17,
+    6.003809234807883e-19,
+    1.630857590539335e-15
+  ],
+  "gauge_units": [
+    "mm/mm",
+    "mm/mm",
+    "mm/mm",
+    "mm^2/mm",
+    "mm^2/mm",
+    "mm^2/mm"
+  ],
+  "nat_quadratic_J_per_mm2": [
+    0.024754647902659604,
+    1.8953574201978982e-08
+  ],
+  "symmetric_natural_perturbation_relative_error": {
+    "0.001": [
+      1.2363469825747367e-09,
+      -3.1877500533928195e-11
+    ],
+    "0.0001": [
+      1.1294678561515653e-11,
+      2.8088287547556196e-13
+    ]
+  },
+  "original_energy_relative_replay": [
+    [
+      2.7236091462817485e-15,
+      0.0
+    ],
+    [
+      -1.933837572147216e-14,
+      -1.8192431948550856e-16
+    ]
+  ],
+  "enrichment": [
+    "rigid_rotation_0",
+    "rigid_rotation_1",
+    "rigid_rotation_2",
+    "revolution_minus_natural",
+    "phase_15",
+    "phase_30",
+    "phase_45",
+    "phase_60",
+    "phase_75",
+    "phase_90",
+    "phase_105",
+    "phase_120",
+    "phase_135",
+    "phase_150",
+    "phase_165"
+  ],
+  "secant_raw_sha256": "54d8a85f99b8028be5547d9617d3683111e2bc8812215b550b6b25cad396b290",
+  "coordinate_archive_sha256": "7ddb2e3b8f9740f57bf92ad1c727f4e788c7ab7946560d088f25f0dac72156b1"
+}

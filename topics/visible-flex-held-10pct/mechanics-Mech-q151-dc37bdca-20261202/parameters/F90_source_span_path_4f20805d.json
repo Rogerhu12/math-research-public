@@ -1,0 +1,148 @@
+{
+  "schema": "q151-prescribed-F90-frozen-source-span-path-plan-v1",
+  "base_revision": "221331e6060be6d443d62311990a39ab6733af0c",
+  "topic": "H150 PA12 h=0.6 mm, E=1300 MPa, nu=0.38; prescribed F90 to 25 fixed-C, alpha=90 degree fields to zero amplitude",
+  "source_archive": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "parent_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "parent_receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "parent_path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+  "parent_signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384",
+  "pinned_files": {
+    "scripts/amplitude_feasible_path_4f20805d.py": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_source_section_4f20805d.py": "a475d47aa5c67c29b5311a81733804e88e83ee6e2760eed643c466600a5d1542",
+    "scripts/amplitude_grid_correct_4f20805d.py": "e3b1c9d03d631b62d14bb7f5161a319c677f366294d146441b8a7393e77951d9",
+    "scripts/contact_readback_4f20805d.py": "89a0b6c094aa5b1f5274bd3e0e1cf82f343c55f05f69b52c187b59004c6b7fc3",
+    "scripts/free_paths_readback_4f20805d.py": "1bd6fe39232a4b0110658494a594d26a87f86b57629722df09be3f8f8e486736",
+    "scripts/amplitude_paths_4f20805d.py": "5c8b8b53885f0ce57c68548763da2bf616e9bb0bd29247aab78ffdfcf81b4472",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "scripts/amplitude_free_spline.py": "9913d95eec772c09077ef9cb888ecbcb3d3e8ce25f4c30c4760b9b427170db62",
+    "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+    "../scripts/smallcut_c2_representative.py": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
+    "../scripts/smallcut_center_lift.py": "fa748d2b9459db8e66f708d4dabbf813519faa296354585d32f8aa411fcc93c3",
+    "../scripts/geometry_605683e0_cone/full_branch.py": "684abcf138448ace0f93830fa9d95aa525303ff964ea1877206584264c914c22",
+    "../scripts/geometry_605683e0_cone/physical_worker.py": "59668f4318fb3048db63095e5517bf1cdd7a02da362cef9891de9f92c89d8435",
+    "../scripts/resume_a1252693/recover_artifacts.py": "e00dc492192dabf4816ccf776523b4083595dd2ea5a4be23c0a6b98368eaf51a",
+    "../scripts/resume_a1252693/geometry/phase_mesh.py": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+    "../scripts/resume_605683e0/q20/metric_384.py": "3f26033f1e44126d06f23ba869e1160322a2e4ac119738feb825fac53532c666",
+    "../scripts/resume_605683e0/q20/new_metric_cut.py": "74b026fdbfb0e7697c4aaf5f8b2b828ee00c7dbaecdf170599b86991d2af338b",
+    "../scripts/resume_605683e0/q20/new_metric_dn.py": "76a7265e3d942f542b659504be66bada933b2c539d5c8118b1989f3331deac57",
+    "../scripts/resume_605683e0/q20/regular_cap_certify.py": "8e004b1d6c066446eb245e97ce514ad2b64804f3941f88e446f6fedc1e3abd7b",
+    "../scripts/resume_605683e0/q20/regular_cap_darboux.py": "8c27c52795663b56f2e6c737bb551dbf81c1b40d4ca63e3fb99f2a8c0493f0a6",
+    "../scripts/resume_605683e0/q20/regular_closed_mesh.py": "bf7ad8ac40efeeb3b6c6f643c1e99034b7950b352dfb612f2bc692801de3157a",
+    "../scripts/resume_605683e0/q20/regular_tensor_cap.py": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
+    "../scripts/resume_605683e0/q20/regular_tensor_certificate.py": "8142ea166aabd611ae57c533e88b3ffe77ce4416c1c5b80a1c63b514a94a9fda",
+    "../scripts/resume_605683e0/q20/resume.py": "732b1cc170e1a0932c059984b3fdfd43c3613c1e1cfeeb0f47ebd78e0126d54a"
+  },
+  "material_files": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "state_x_sha256": [
+    "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+    "e6370ae5997d354f1ebc9ed39111b1aeeaa9ee726d40ec655099f33b2099088a",
+    "0b3aa4e5e9345dc8c393c69c7be94a6a7ed7783a0171bfee7689bde9c70459a4",
+    "d74edeaab3cd397ef29089a13528cc9941af0398281577f75e6759682e16094d",
+    "97892012ad5ed6a91dc56e663ae54dac5b40db503a975be43b171fbd5d7d6760",
+    "3ecc7e064d49ec74c18246ad2b8e4a10996a7e641071b3bb3d122a9408bde1a2",
+    "9ce68cd0d2630fccdd768433f71e0c375e8ccb5724d636059902b59c33386d51",
+    "725142176290fa4fabc1108834e20f19c4a05891b4bce4706cbe305b8adbf770",
+    "0782d3659995faa3957fcb4589a415b5479098bc3f2b1a7911d02ee9f4f59e3f",
+    "cdb41f758451ba3f857fb0a7bf19de6a8f7b338a56e64b6c12a6ead3a24421ab",
+    "7150ff1f00009d4dd5bab9c83321b55d418177dfc8812ba1affa9db670c41329",
+    "bd308a5c8844a04bffd0122a65bddf5ca5290f53149ef0fa8db00891b233d0f3",
+    "f491bac3147c6b6d220f2a7996d38cae564a6b603a20bfbfacde17f38ad15674",
+    "567faed54337ca8e28e9c14c6f908c7107da403190d04d19614bb32eb48ca9c3",
+    "9ca8ea81320199c7a9be2b331caea904dfa7a3459ab33b615ed88cd9d2d6e2da",
+    "308b7824ba7475ee948209324f29ce3dde9bb3b2d38a1896606a06a7584039ff",
+    "ed2b104389d3bb4627f2640edb868c56c98e14231d3fcf304496866a065e8f5a",
+    "71bd2ebea56200591708ab032ff2e3594c16fd9d28986452c0a8d464aa84a390",
+    "4048b0c135dc9e85a84394da3bd47f4ed3376e256bd707adb43ac0c88578e96f",
+    "84da0c05afd11a0c434724809fd3281952f4a8a37f8b993603baac00051f2f56",
+    "fbe5ee8f53d47ca4fb053f49054cc4ebc100932b332d68d5df4a16271712ca24",
+    "1fff3454fb1b4bb4bcbf46f34c3eacdf998393dd57425b096ead2cdd0a30372a",
+    "bbac1e7a688cd6247c643f66d38d725d9d0bd36c0cff8b297d17545279554d78",
+    "9a21f3de0bace3b67a6662ba418070215f5362e004321f848e0d6e72082bb26f",
+    "8f706d84bafc02694f222b264a0c79c9fdae97519cc586468b1ecff359a0a1cf"
+  ],
+  "prior_summary": {
+    "path": "results/F90_fixed_path_4f20805d_summary.json",
+    "sha256": "2a3f77417c0e10b655bf98bc070922ad0cb073ec7b401d63694ea3126bdf6c60"
+  },
+  "prescribed_reference": {
+    "file": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "F90_total_J": 0.16874512124234298
+  },
+  "t_intervals": 16,
+  "blocks_per_seal": 8,
+  "max_points_per_block": 1536,
+  "levels": {
+    "G3-n128": [
+      3,
+      128,
+      16
+    ],
+    "G5-n128": [
+      5,
+      128,
+      32
+    ],
+    "G3-n256": [
+      3,
+      256,
+      16
+    ],
+    "G5-n256": [
+      5,
+      256,
+      32
+    ]
+  },
+  "comparison_pairs": [
+    [
+      "G3-n128",
+      "G5-n128"
+    ],
+    [
+      "G3-n256",
+      "G5-n256"
+    ],
+    [
+      "G3-n128",
+      "G3-n256"
+    ],
+    [
+      "G5-n128",
+      "G5-n256"
+    ]
+  ],
+  "gate": 0.02,
+  "default_scope": "No relaxation; four finite quadratures of one prescribed feasible path. Record original uniform near-zero component failure, finite-rule temporal bound and separate signed first-link derivative.",
+  "checkpoint_layout": {
+    "numeric": "delta-NNNNNN.npz in the open group; cumulative-NNNNNN.npz for each sealed boundary; six native float64 arrays, no coefficient checkpoint output",
+    "receipts": "identity.json plus block/prefix/complete JSON with external/inner hashes and parent links; terminal metrics only",
+    "restoration": "--resume-archive PATH or --resume-artifact-id ID, together with --resume-archive-sha256 SHA. The physical --archive remains the independently signed 15645460880.",
+    "combined_read_only_arguments": [
+      "--levels",
+      "G3-n128,G5-n128",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--work",
+      "{out}"
+    ],
+    "combined_behavior": "Replay the original input fields once, verify and carry any other recognized rules from the earlier signed ZIP without integrating them, integrate only the requested G3/G5 rules, then compare every fully verified radial or angular pair. No dispatch."
+  }
+}
