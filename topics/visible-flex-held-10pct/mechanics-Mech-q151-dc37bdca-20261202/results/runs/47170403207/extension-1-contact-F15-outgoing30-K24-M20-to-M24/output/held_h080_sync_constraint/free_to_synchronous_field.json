@@ -1,0 +1,165 @@
+{
+  "schema": "q151-actual-free-pole-to-synchronous-subspace-v1",
+  "producer_sha256": "951d28304451b56850906dad2daa95432039c5584f89e9d08e2cf83101b721e7",
+  "plan_sha256": "d03b566956996d88d8cb41b49e3b92c507448398725a33b8d4852d0bbce8d32e",
+  "source": {
+    "run": "47151843517",
+    "case": "contact-H080-compliant-free-270-K12-to-K16",
+    "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+    "receipt_path": "results/runs/47151843517/extension-1-contact-H080-compliant-free-270-K12-to-K16/run.json",
+    "receipt_sha256": "00097b66bb9faf183519d7ba7844ef5b8e539eaf76a378d391c654ff5a06a237",
+    "artifact_id": 15752203417,
+    "zip_bytes": 9668383,
+    "zip_sha256": "a2a715ed740f84229e070ed161c227b2d4e5f3358bfb48bdf59e6c5fba9f0f70",
+    "kind": "H080-compliant-source-K16",
+    "index": 54,
+    "theta_deg": 270,
+    "direction": "increasing",
+    "worker_sha256": "d8acf495e63f37cac5f808d16a6d9634f81f485caecc7067c67c5ef423e37ded",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "8fb9c7f1657db0282c7ad9fa6140bf6176e688db5e8fc59ab8da4cb4366cb2da",
+    "spectrum_member": "current_soft_spectrum.json",
+    "spectrum_sha256": "16e4ea33f9553ee499835ac8576c936d2b7a2325e12c1df5352209d9b516e810",
+    "endpoint": "completed/0a67187a1fc5bbaff7a920c58a2f10446217184bb29632d1607c03f0c7083db8.npz",
+    "endpoint_sha256": "0a67187a1fc5bbaff7a920c58a2f10446217184bb29632d1607c03f0c7083db8",
+    "x_sha256": "a4688352df539de2a0254ee69044014175b04a0c39ae03f677b6b39894840ed8",
+    "d_sha256": "8122910224573f61e1d5a71de7d56b337cea7210f8fead140b20df32286c5cc2",
+    "registered_source_x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "declared_source_spectrum": {
+      "dimension": 827,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0023764659038389285,
+      "tolerance": 0.0002,
+      "projected_inf": 1.4776237122759994e-08
+    },
+    "target_frame_identity": {
+      "A_sha256": "f4da835b7c153f5e2f00f73631bd80b1a3893e369d9c8936483b49e4a4d05164",
+      "W_sha256": "63b97e04de897db8644a39424a5fbcb3c0ef64fa54d2ea4d1d813537d8db34ec",
+      "H0_sha256": "7d4325866f3c3df8fb58b0199212c35a16a3e5c92f9df0c020612f1ed3379a34"
+    },
+    "original_source": {
+      "run": "46926975423",
+      "case": "contact-h080-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+      "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+      "artifact_id": 15723762624,
+      "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+      "zip_bytes": 1333681
+    }
+  },
+  "original_sync": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+    "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+    "artifact_id": 15734418475,
+    "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+    "zip_bytes": 1349631
+  },
+  "source_x_sha256": "a4688352df539de2a0254ee69044014175b04a0c39ae03f677b6b39894840ed8",
+  "fingers_sha256": "8122910224573f61e1d5a71de7d56b337cea7210f8fead140b20df32286c5cc2",
+  "native": {
+    "free_x": "7e7d42485cfcb7a5923ac853de9ff0c8bb454b6bb89b02f4351381ca7f4a9280",
+    "sync_x": "2f82c7d25f89b4b3c51fb3992d31fdbaad16916e043040da5d237ff1d0d0e11f",
+    "free_d": [
+      10.021541255948355,
+      10.021543843459787
+    ],
+    "sync_d": [
+      10.021542117403065,
+      10.021541108283365
+    ],
+    "raw_shape_equal": false,
+    "raw_fingers_equal": false,
+    "maximum_six_native_jet_differences": [
+      1.817975193253485e-05,
+      1.236354454947864e-05,
+      8.778213425803085e-06,
+      4.120617647425538e-05,
+      1.2382375265344462e-05,
+      1.0897684829677034e-05
+    ],
+    "shell_source_to_original_free_six_jet_differences": [
+      0.07554867399463094,
+      0.18416913185320843,
+      0.10749517603172332,
+      2.6307726483061957,
+      0.4689177076262827,
+      0.39737397137082375
+    ],
+    "shell_source_to_original_sync_six_jet_differences": [
+      0.07554703298378318,
+      0.18416884264500105,
+      0.10749404976764379,
+      2.6307676073551156,
+      0.46891567442187304,
+      0.39737083676677765
+    ],
+    "source_vs_original_sync_finger_difference_mm": [
+      -0.07466652964695086,
+      -0.0746655205272706
+    ],
+    "original_free_amplitude": 0.1140884618083972,
+    "original_sync_amplitude": 0.11408835732470045,
+    "original_sync_stability": "inconclusive"
+  },
+  "chart": {
+    "free_shell_directions": 825,
+    "sync_shell_directions": 824,
+    "independent_travels": 2,
+    "free_full": 827,
+    "sync_full": 826,
+    "upper_rows_relative_difference": 1.354476612071372e-15,
+    "lower_row_norm": 19.247967371555646,
+    "bottom_yaw_row_times_source_x": 2.57910976225744e-18,
+    "bottom_normalized_constraint": 2.6081382634057955e-19,
+    "maximum_all_seven_normalized": 7.549516567451064e-15,
+    "induced_orthogonality_error": 6.661338746115826e-16,
+    "induced_lower_row_error": 2.8649334341325113e-18,
+    "registered_free_to_standard_sync_map_relative": 7.195166752709193e-16,
+    "canonical_map_minimum_singular_value": 0.9999999998558183,
+    "canonical_map_maximum_singular_value": 1.0000000000617322
+  },
+  "same_actual_field": {
+    "free_gradient_inf": 1.4776234836502873e-08,
+    "induced_sync_gradient_inf": 1.4776234836475768e-08,
+    "canonical_sync_gradient_inf": 1.6417237772145196e-08,
+    "proper_pose": true,
+    "lower_yaw_correlation": 1.0000479969894425,
+    "total_torque_Nm": 7.093770015842438e-16,
+    "lower_reaction_torque_at_trial_Nm": 4.6828748092004944e-15,
+    "upper_reaction_torque_at_trial_Nm": -3.973497807616251e-15,
+    "satisfies_sync_constraints_and_stationarity_at_engineering_tolerances": true,
+    "original_source_active_lambda": 0.0023764659038389285,
+    "source_cut": 0.0002,
+    "computed_induced_subspace_lower": 0.002376465903838927,
+    "canonical_subspace_lower_estimate_from_measured_coordinate_inclusion": 0.002376465903153643,
+    "canonical_subspace_lower_estimate_exceeds_original_cut": true,
+    "scope": "Curvature of the same physical shell, pads and two springs at the unchanged free-pole field, restricted to the tested synchronous tangent. The canonical coordinate inclusion is measured in finite precision. A loaded synchronous equilibrium additionally requires its own seven constraints and stationary residual on that same field."
+  },
+  "required_projection": {
+    "changes_raw_field": true,
+    "projected_x": "6311421c8244111f871c9b379ecfbede824602ccb6ed25b501629683d096bbd2",
+    "coefficient_infinity": 2.2840379651038822e-18,
+    "free_coordinate_shift_l2": 2.3008450145586254e-17,
+    "maximum_six_native_jet_changes": [
+      1.2572182213204937e-18,
+      2.3928043013995234e-18,
+      1.2206631921959373e-18,
+      1.2717769287900588e-17,
+      3.480000058213467e-18,
+      1.9491505355745556e-18
+    ],
+    "corrected_bottom_normalized": 4.397339184347866e-20,
+    "all_seven_after": 7.549516567451064e-15,
+    "fine_residual_or_spectrum_transferred_to_changed_field": false
+  },
+  "new_source_integrals": 0,
+  "new_equilibria": 0,
+  "source_history_assigned_to_sync": false,
+  "scope": "The original synchronous and free histories are separate measured states. This reading compares their geometry and checks a same-field fixture restriction; independent source continuation establishes a historical branch."
+}
