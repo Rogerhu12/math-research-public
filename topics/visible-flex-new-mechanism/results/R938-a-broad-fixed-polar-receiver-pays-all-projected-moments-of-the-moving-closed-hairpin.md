@@ -96,3 +96,17 @@ Indeed its normal component is $-M/(1+A_\alpha)+p[Y_s\sin\phi/r-A_sL/(1+A_\alpha
                 p e-X_u=\int_0^s\frac{{\cal T}}{1+A_\alpha}\,N\,db .
 \]
 All integrands are evaluated at the unique $\alpha(b,u)$ with $u=\alpha+A(b,\alpha)$. A zero terminal vector integral at every $u$ makes the developed endpoint circle equal to the prescribed round one up to a single translation, so the actual round disk can be attached with its full jets if the residual vanishes in an open seam collar. The numerator is an actual angular position error, and hence bounds the three entries of the relative Gram matrix after division by $p$ where $p>0$. The vector period for one full angular circuit vanishes since all fields and the initial $\gamma_\lambda$ are periodic. This formulation has a genuine central and polar physical anchor. The variable-width positive and negative curvature strata, the remaining scalar residual on the intervening full annulus, and bounds on physical principal curvatures, normal tubes and diameter still have to be treated for any complete spatial solution.
+
+
+## The calibrated seed cannot be frozen on the long flat section
+
+Whenever $p=p_m$ on an interval and $\mathcal T=0$, $P,Y,\phi,L,M$ are independent of $s$. While $r>0$, one has $L^2+M^2=r^2+(P_{\alpha\alpha}/r)^2>0$. Hence a regular solution in this longitude chart requires $L\ne0$, and it obeys exactly
+\[
+       A(s,\alpha)=A_{\rm in}(\alpha)
+            -(s-s_{\rm in})\,M(\alpha)/(p_m L(\alpha)).
+\]
+This is the straight ruling of the real developable surface. In particular its area contribution uses the arithmetic mean of the two actual end densities. Holding the seed's opposite end densities fixed makes its extra integrated area on this section zero.
+
+There is even a finite focal obstruction at its specific incoming longitude $\alpha=0$. There $g=1$, $g'=g''=0$, $h=0$, $Y=G_*$, $\phi=0$, and $P=G_*h$. Thus $M=0$, $L=r>0$ and $M_\alpha/L=G_*$ by differentiating $M$. The forced angular density there is $1+A_\alpha=1-b_0-(s-s_{\rm in})G_*/p_m$. It vanishes after $(1-b_0)p_m/G_*<.346$ within the section of length $.90$. Since $|N_\alpha|=r>0$, the physical $|N_u|$ diverges when approaching that longitude from the regular side. This excludes every smooth continuation that keeps this particular incoming $A,P$. Varying the first pulse changes both functions, while leaving the prescribed material $p(s)$ fixed.
+
+On every genuine isometric embedded completion of this one rotational material the changing waist alone would ensure noncongruence. The connected isometry group of the metric sphere is the latitude circle. Indeed the nonconstant $K(s)$ has a regular latitude point; at that point the connected stabilizer fixes the nonzero gradient and hence has trivial oriented tangent action, while the orbit dimension is at most one by preservation of $K$. The given circle action therefore exhausts the identity component. Its two fixed points are the two poles; any isometry permutes that unordered pair. The set of points equidistant from the poles is precisely the central waist by unit radial arclength and north-south symmetry. The initial waist has minimum curvature $1/2$ while the terminal one has curvature below $.022$ on the true outer constant arc. These unlabelled plane curves cannot be congruent. If both whole spatial surfaces were embedded and congruent, the induced intrinsic isometry would carry waist to waist, a contradiction; compactness of the rigid registration gives a strictly positive image distance.
