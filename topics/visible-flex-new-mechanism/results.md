@@ -208,3 +208,6 @@
 ## 三个已经返回并核对的完整记录
 
 [真J12口自由经向与完整Robin盘](notes/2026-12-03-true-J12-free-mean-gauss-shoot-and-whole-robin-disks-actual.md)的全角均值已近机器误差，非零Gauss与物理闭合仍有上述实际缺口；[宽腰三次空间凸改形](notes/R938-the-three-accepted-spatial-convex-updates-of-the-complete-wide-sphere.md)保连续D及>.3材料见证，真实度量和曲率门仍未过；[同一1025项的全原u一二导数有向界](results/R938-two-certified-original-material-derivatives-of-the-same-J12-bridge-inlet.md)为后续真实端输入提供分项预算，尤其ℓ二阶仍>1。三者的官方run、实际时费、源及工件身份均完整公开。
+
+
+[真J12完整四次肩的收敛时间Taylor递推](results/R938-a-convergent-time-Taylor-recurrence-from-the-true-J12-waist-to-the-full-quartic-bridge-inlet.md)在s=t²的复盘|s|<1/5、质量角带.019给真实场范数<65；每阶是可精确递推的有限角谱。对全t≤T+.028，截尾≤65(5t²)^(d+1)/(1−5t²)，另需付有限算术和原u坐标传播。当前整桥误差远大于接口预算，尚不启动该替代算法的计算。
