@@ -87,7 +87,12 @@ def matrix_rows(grid,h,data,material,geom_rows):
             i=k["i"];idx=k["eigen"];kl,t,n=old.principal(data,i);v=float(kl[idx]);t=t[:,idx]
             b,g,K=jet(i);bt=g@t;bn=g@n;btt=np.einsum("i,nij,j->n",t,K,t)
             R=(btt+v*bn)[:,None]*n-2*v*bt[:,None]*t
-            U.append(-R/v);C.append(R@x[i]/v-b)
+            if "bound_sign" in k:
+                scale=k["bound_sign"]/k["envelope_scale"]
+                U.append(-scale*R);C.append(scale*(R@x[i]-v*b))
+            else:
+                if not abs(v)>1e-12:raise ArithmeticError("Zero base principal cannot use a relative derivative")
+                U.append(-R/v);C.append(R@x[i]/v-b)
         elif k["type"]=="half_distance":
             i,j=k["i"],k["j"];d=x[j]-x[i];l2=d@d
             bi,_,_=jet(i);bj,_,_=jet(j);w=d/l2;vy=bj[:,None]*w;vx=-bi[:,None]*w
@@ -175,12 +180,15 @@ def indexed_row(data,i,j,category):
     return dict(type="half_distance" if category=="near_double" else "ordered_quotient",i=int(i),j=int(j),
                 read=l/2 if category=="near_double" else l*l/(2*q),group=category)
 
-def curvature_row(data,i,nouter,eigen=None):
+def curvature_row(data,i,nouter,eigen=None,target_value=None,envelope=None):
     kval=data["kvals"][i];j=int(np.argmax(abs(kval))) if eigen is None else int(eigen)
-    return dict(type="curvature",i=int(i),eigen=j,read=float(kval[j]),group="exterior" if i<nouter else "ribbon")
+    k=dict(type="curvature",i=int(i),eigen=j,read=float(kval[j]),group="exterior" if i<nouter else "ribbon")
+    if target_value is not None and (abs(kval[j])<=1e-8*envelope or kval[j]*target_value<=0):
+        k.update(bound_sign=1. if target_value>0 else -1.,envelope_scale=float(envelope))
+    return k
 
 def signature(k):
-    return (k["group"],k["i"],k.get("j",-1),k.get("eigen",-1))
+    return (k["group"],k["i"],k.get("j",-1),k.get("eigen",-1),k.get("bound_sign",0))
 
 def add_rows(existing,extra):
     keys={signature(k) for k in existing};added=0
@@ -195,7 +203,9 @@ def trust_margins(rows,ceil,floor,step):
     off=[]
     for r in rows:
         group=r["group"]
-        if r["type"]=="curvature":margin=np.log(ceil[group]/abs(r["read"]))
+        if "bound_sign" in r:
+            margin=(ceil[group]-r["bound_sign"]*r["read"])/r["envelope_scale"]
+        elif r["type"]=="curvature":margin=np.log(ceil[group]/abs(r["read"]))
         else:margin=np.log(r["read"]/floor[group])
         off.append(float(margin)/float(step))
     return np.asarray(off)
@@ -226,6 +236,21 @@ def main():
     def save():
         report["science_ns"]=time.perf_counter_ns()-start;tmp=out/"return.tmp"
         tmp.write_text(json.dumps(report,separators=(",",":"),allow_nan=False)+"\n");tmp.replace(out/"return.json")
+    def emit():
+        compact=dict(status=report["status"],science_ns=report["science_ns"],scales=[])
+        for stage in report["scales"]:
+            rounds=[]
+            for r in stage["rounds"]:
+                rounds.append(dict(index=r["index"],tests=len(r["tests"]),lower=r["restricted_lower"],
+                    dual=r["supporting_dual"],new_separators=r.get("new_distinct_separators"),
+                    trials=[dict(step=q["step"],status=q.get("status"),all_curvatures=q["new_all_point_curvatures"],
+                                 separators=q["separators"],complete_short_pairs=q.get("all_indexed_short_pairs",{}).get("rows"),
+                                 new_energy=q.get("changed_energy",{}).get("finite_energy"),
+                                 new_rim_penalty=q.get("changed_rim_readings",{}).get("finite_rim_penalties"),
+                                 changed_state=q.get("changed_harmonic_geometry")) for q in r["trials"]]))
+            compact["scales"].append(dict(h=stage["h"],rounds=rounds))
+        print("ALL_POINT_JOINT_COMPACT "+json.dumps(compact,separators=(",",":")),flush=True)
+        print("ALL_POINT_JOINT_RETURN "+json.dumps(report,separators=(",",":")),flush=True)
     save()
     try:
         old_normal=np.cross(P[faces[:,1]]-P[faces[:,0]],P[faces[:,2]]-P[faces[:,0]])
@@ -266,7 +291,7 @@ def main():
                 save()
                 if chosen is None or left<=1e-8:rr["status"]="finite cone yielded no positive returned design";save();break
                 V,mass,weighted,terms,cap,diam=chosen;e=min(cap,trust)
-                rr["true_field"]=diam;rr["working_design"]=keep_design(terms,grid,h,e,out/("active_candidate_%d.npz"%h.denominator));save()
+                rr["true_field"]=diam;rr["working_design"]=keep_design(terms,grid,h,e,out/("active_candidate_%d_round_%d.npz"%(h.denominator,iteration)));save()
                 add=[];relevant={(k["i"],k["j"]) for k in constraints if k["type"]!="curvature"}
                 for factor in (Q(1),Q(1,2),Q(1,4)):
                     step=e*factor;mapping=TrialMap(grid,mass,weighted,h,step);new=mapping.carry_blocks(data)
@@ -277,7 +302,11 @@ def main():
                             ind=np.arange(len(new["x"]))[sl];ids=ind[np.argsort(-new["kmax"][sl])[:4]]
                             for i in ids:
                                 if new["kmax"][i]>=base-1e-8:
-                                    k=curvature_row(data,i,nouter);add.append(k);row["separators"].append([group,int(i)])
+                                    vals=new["kvals"][i];viol=np.flatnonzero(abs(vals)>=base-1e-8)
+                                    if abs(vals[1]-vals[0])<=1e-7*max(1.,base):viol=np.array([0,1])
+                                    for eig in viol:
+                                        k=curvature_row(data,i,nouter,int(eig),float(vals[eig]),base)
+                                        add.append(k);row["separators"].append([group,int(i),int(eig)])
                     for k in constraints:
                         if k["type"]=="curvature":continue
                         x,y=R[(k["i"],k["j"])]
@@ -315,13 +344,13 @@ def main():
                     row["changed_all_jets"]=post.records(out/"new_full_point_all_second_jets.npz",**new,region=region,nouter=np.array(nouter))
                     row["changed_modes"]=row["new_trial_rim_state"]
                     row["status"]="accepted one genuine composed ambient map on all fixed measurements"
-                    report["status"]=row["status"];save();print("ALL_POINT_JOINT_RETURN "+json.dumps(report,separators=(",",":")),flush=True);return
+                    report["status"]=row["status"];save();emit();return
                 newrows=add_rows(constraints,add);rr["new_distinct_separators"]=newrows
                 rr["status"]="new full-point worst addresses added" if newrows else "no distinct separator; scale held"
                 save()
                 if not newrows:break
         report["status"]="held; no candidate completed all measured geometric and material gates";save()
-        print("ALL_POINT_JOINT_RETURN "+json.dumps(report,separators=(",",":")),flush=True)
+        emit()
     except Exception as exc:
         report["status"]="partial";report["error"]=repr(exc);save();raise
 
