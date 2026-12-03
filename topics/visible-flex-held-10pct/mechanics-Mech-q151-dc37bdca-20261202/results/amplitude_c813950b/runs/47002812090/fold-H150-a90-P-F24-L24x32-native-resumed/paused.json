@@ -1,0 +1,6 @@
+{
+  "stage": "restart_required",
+  "reason": "native section and coefficient checksum preserved before runner time limit",
+  "source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "run": "47002812090"
+}
