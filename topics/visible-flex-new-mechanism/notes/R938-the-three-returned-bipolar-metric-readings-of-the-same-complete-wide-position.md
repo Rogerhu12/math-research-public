@@ -597,3 +597,12 @@
   }
 ]
 ```
+
+
+## Zero-solve receipt recovery, completed
+
+The scientific matrices and three fields were already finished in the original run. [Recovery run 47063058443](https://github.com/Rogerhu12/math-research-public/actions/runs/47063058443), job `144103065088`, trigger `9a198f4ff81f215fd84f66c9d517e16fcb82f297`, successfully downloaded the original artifact, verified every saved field against its original hash, and read the original summary. It performed zero Green solves, zero physical PDE steps, zero old position developments, and zero fits.
+
+Original source SHA-256: `7b2538725e8de9b8c9bc1e8075aee9335c925f578b76d20f65fd7fd5ab79e157`. Original summary: `16412` bytes / `42bef7e9899d2c02789d10a5cd48218015dc6f3a23a19b4ff8128a7414c1f0da`. Original actual internal scientific time: `2717191966 ns`. The original outer perf-counter never reached its receipt because of the wrapper's wrong environment-variable key; no outer duration is inferred or invented. Recovery-only time: `12259295 ns`, separate from the original computation.
+
+Recovery artifact `15698860289`, `3106` bytes, ZIP SHA-256 `bcf4b73b416b8a77fb25bc7069bd6728ad2c16152a3badb39dc32d73c37426a1`. The original three numerical readings, limitations, and all three field hashes above are unchanged; there is no new convergence evidence from this metadata recovery.
