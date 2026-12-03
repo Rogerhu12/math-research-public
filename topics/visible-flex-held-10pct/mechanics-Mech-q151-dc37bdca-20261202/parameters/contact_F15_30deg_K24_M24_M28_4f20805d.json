@@ -1,0 +1,49 @@
+{
+  "schema": "q151-M24-to-M28-at-signed-K24-outgoing30-v1",
+  "fixed_K": 24,
+  "target_M": 28,
+  "anchor": {
+    "kind": "K24-M24-terminal-30",
+    "direction": "increasing",
+    "index": 6,
+    "registered_parent_x_sha256": "9be5198216e7bd15157bbd50f402b4d6618c0691543a2b947709274a3f24926c",
+    "run": "47170403207",
+    "case": "contact-F15-outgoing30-K24-M20-to-M24",
+    "source_sha": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+    "producer_sha256": "cf4e7984b4932b1e5704bf33247f50f2f85dcab53b1b0b6df786c495094b6b2e",
+    "receipt_path": "results/runs/47170403207/extension-1-contact-F15-outgoing30-K24-M20-to-M24/run.json",
+    "receipt_sha256": "4aeda3f1564ed7cc1c2d4a3d41b104e9790bf6c36dfc375dd7ddfa6b4c3d3836",
+    "artifact_id": 15767576171,
+    "zip_bytes": 153294358,
+    "zip_sha256": "5d64737bc7f5bbb2556797665e059edb9647f5e7ebfdd89b9d0fbebe4cc2de05",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "f454f94977ce0152ec0edd8e3f15c0b07a5a84741107c59f3f1528658e38f1a7",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "118a57658448744c312109dd17e9b44ef889c79c3d237cca2f8978c4fa3846b1",
+    "endpoint": "completed/a67faabe69c874091ba5dddb50458c21f041690b87fc78231ab0b853c153c03e.npz",
+    "endpoint_sha256": "a67faabe69c874091ba5dddb50458c21f041690b87fc78231ab0b853c153c03e",
+    "x_sha256": "e382200060c30a7f013afa5df28e65edd0f3ccca04524a9d924eaf50c8bac28e",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.03956117469845826,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 24,
+      "theta_deg": 29.999999999999996,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "77bbc6336ed8bdd6f93c7c523bfaa0492a8cacafc4550bfa32d53ddf0f341b9a",
+      "W_sha256": "b60a529391d38be173188c6ea7802a8a99634aebea6455511aa0aa575cd2c572"
+    }
+  },
+  "terminal_loader_sha256": "44ddc3d25bf067b8a566fb012ccdd0c80691a6aa9894a01646c34577eee31ab2",
+  "order_map_sha256": "f06e79933f1fca514da5ff01cf6f3e5cc4d41dd4c0761026ddae0ba473ceda0f",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "scope": "M20 to M24 exterior maximum absolute strain differs by 2.0818995% at the upper equator on matched 48x512 reads. K24/M24 middle absolute strain separately differs by 2.0837846% on its 24 to 48 radial read. Compare the measured M24 and M28 fields at common 96x512, retain all accepted hand and source results, and resolve the current 4113-dimensional spectrum only at the new field.",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4"
+}
