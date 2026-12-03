@@ -149,3 +149,6 @@
 
 
 [三个真实J12入口的全频可和误差已实际有向通过](results/R938-measured-summable-Fourier-errors-of-all-three-true-J12-inlet-traces.md)：run47098297244的ell/m/n全Wiener差分别<.050231/.002110/.000150，包含全部无限真尾，名义别名余量≤1.385e−30。桥中误差需要相应冻结算子，[有符号三分量传递式](results/R938-the-signed-high-frequency-response-of-the-returned-J12-hard-seam.md)给旧cf29高k层的准确关系，不转借新径函数。
+
+
+[严格球预算内保留全部Cartesian一阶方向](results/R938-a-diameter-preserving-retraction-with-all-Cartesian-infinitesimal-directions.md)：显式球内复合映射对任意有限C²位移仍保持D<2L，零步对完整位置六jet的微分恒等；锁肩、真正极图与对称性均可保留。任一新实体的曲率、同g和法管另验。
