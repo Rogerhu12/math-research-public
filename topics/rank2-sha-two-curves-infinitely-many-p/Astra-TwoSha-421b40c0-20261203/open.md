@@ -133,3 +133,6 @@ R56实际全柱及有限log测试已付；优先推进一般split p的有限tame
 
 
 R56真实整刚化与全深单位柱已付。终端20:49恢复，已重新部分clone/pull两库并核三规则；接着核一般ordinary ray相位及opposite Gauss，并寻找原特定截面除全柱单位外的额外约束。
+
+
+R58已完成Π完整type与原F的真实定标。当前可把任何该type的原Gaussian读数非零回传F；正寻找从全局geometry确实产生此读数的V，不把不同relative divisor/cusp lift算成同一个functional。

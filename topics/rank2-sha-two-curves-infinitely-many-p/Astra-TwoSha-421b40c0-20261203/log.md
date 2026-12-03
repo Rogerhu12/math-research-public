@@ -286,3 +286,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 20:54 台北：R56整刚化补充及native恢复
 
 根全文核128612d8ac681c89da91cd721a6691846c478786：复核原σ/w刚化的γ^m精确抵消、generic同构vertical divisor与O值1、真实theta descent整纤维、1/pⁿ投影已由精确(3)吸收、étale降阶保留及Hasse/全2-torsion的p^f不整除。20:49执行端恢复，旧/tmp副本已不在；两库重新tree:0/depth1/sparse clone并实际pull，public542720455c73c752f774864b436457f708c6b47f、private7259763fc879579ea30bca6cdc9a595ec2b386e2，三个规则blob未变。新native发表器每次push（包括首次）先实际pull --rebase并核规则，非快进循环重试。R55评论7378913103，R56评论7378913485。
+
+
+## 2026-12-03 20:58 台北：R58完整torus type
+
+根全审1e90cd9fd65d9273d8ea20d90946799358d48df1：核nonsplit B\T的实际dimension1、2处ramified uniformizer、split twist后K1生成及每深旧型支撑三角、全局分式理想与所有单位、p处sphere、arch Gaussian phase、Greenberg Vandermonde、真正fine-mark CRT枝的整性/严格盘一致收敛与节点置换。Schmidt作者刊稿Theorem1.2.1(ii)、2.4(50)–(53)已核。R56units已native推4c5853ab1470f11d84717b5e6332b6265ca68cb8，实际pull00e97cd6010bea63df78c5ae91714312bf6a5705，两规则未变，#17评论7379104320。

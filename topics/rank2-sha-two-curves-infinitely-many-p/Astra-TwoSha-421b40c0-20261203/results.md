@@ -300,3 +300,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ### R56补充：真实整刚化与两原测度的同时单位柱
 
 [完整证明](results/R56-supplement-integral-theta-transfer-and-simultaneous-unit-masses.md)。i_γ两pullback的实际reduced同构在原代数刚化处值1，所有γ^m因子精确抵消，故在每好DVR整延拓，逐n不增例外。原质量估价等于固定theta零除子的交数；若n−v_p(a)≥固定Galois定义域的剩余度f_p，则该非零柱必为单位。统一深度[k:Q]已涵所有unit柱；在固定正密度完全分裂素集，两原行所有n、所有非零残基同时为单位。它控制实际质量，不排除其原对数矩抵消。
+
+
+## R58：完整tame torus type与原读数的增广定标
+
+[R58完整证明](results/R58-complete-tame-torus-type-and-calibrated-original-readings.md)。nonsplit取整个compact-mod-center角色，split取原unit角色；经此Π的每个真实tame向量都写成有限Σc_j gθ(γ_j X)。局部Casselman旧型维数与支撑三角覆盖整个type，不除Satake；全局以一个Gaussian分式理想主化并保p球面。Greenberg+Vandermonde使a(V)=Σc_j无歧义，a(F)=1。真正marked CRT枝逼近给I*_V=a(V)I*，普通ST给K′_V=a(V)Kθ′。某个正确投影向量的同一原functional非零可回传原向量；仍未把固定尖点HT读数等同该functional。

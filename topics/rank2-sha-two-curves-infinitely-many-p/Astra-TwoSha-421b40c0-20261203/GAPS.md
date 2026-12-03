@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 20:32 台北更新至 R54。原usual判据已付，主目标未完成；当前四项准确缺口如下，旧路线证明与限制保留在后文。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 20:58 台北更新至 R58。原usual判据已付，主目标未完成；当前四项准确缺口如下，旧路线证明与限制保留在后文。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -346,3 +346,8 @@ R51椭圆商补充已给同一原两步relative divisor在两原E上的固定非
 
 
 R56整刚化补充证明固定共同正密度上两原theta测度所有非零残基全深同时为p单位，全部允许p的unit柱在固定统一深度后也为单位。此结论没有对weighted log sum施加非抵消；将其与原usual二维cofactors比较仍须逐项原对象映射。
+
+
+## R58：原向量定标已付，但仍须同一functional的非零见证
+
+[R58](results/R58-complete-tame-torus-type-and-calibrated-original-readings.md)对完整tame torus type给a(V)及两原读数的精确比例，R55差分向量的增广恰零。可以寻找随p变化的正确Πtype向量作为见证；必须读Gaussian CM primitive或原ordinary Mellin，固定cusp的HT functional仍含不同相对标点。quaternion分支稠密本身不支付这个nonzero input。
