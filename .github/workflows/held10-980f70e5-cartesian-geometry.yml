@@ -82,7 +82,7 @@ jobs:
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/cartesian-certificate"
         python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 --max-semi-space-size=4 "$S/combine_cartesian_shoulder_geometry.cjs" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --support "$S/parameters/keep-shared-shoulder/equator-support.json" --out "$P/geometry.json"
-        python3 -c 'import hashlib,json,pathlib,sys; p=pathlib.Path(sys.argv[1]); print(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in p.iterdir() if x.is_file()}))' "$P" > "$P/outputs.json"
+        python3 -c 'import hashlib,json,pathlib,sys; p=pathlib.Path(sys.argv[1]); print(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in p.iterdir() if x.is_file() and x.name!="outputs.json"}))' "$P" > "$P/outputs.json"
     - uses: actions/upload-artifact@v4
       if: always()
       with:
