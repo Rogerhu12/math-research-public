@@ -1,0 +1,152 @@
+{
+  "identity": "Trace the actual conditional fifth zero with new compact rates at the measured weak waist window",
+  "source_script": "scripts/r938_track_the_measured_conditional_fifth_zero_and_repair_the_old_waist_window.py",
+  "source_git_blob": "1c5f73e627e0fbdce66b02b87288791bca3eebec",
+  "dependency_blobs": {
+    "scripts/r938_true_rotational_mantle_rulings_and_full_material_bridge.py": "9dc7e01c84f244cc4a3977c97dbf20eb2b3169ac",
+    "scripts/r938_true_two_sided_polar_cap_positions_and_geodesic_jets.py": "aa6033834770cd0f14709eb415748a109a2a3af8",
+    "scripts/r938_cauchy_from_an_actual_anisotropic_initial_metric.py": "a3b2e33bbd2994306f8f66e562f1003041932270",
+    "scripts/r938_cartesian_cauchy_on_the_original_released_oval_ring.py": "21de108233fea1a3dea0916d071041096fef95ed",
+    "scripts/r938_helical_pole_true_mantle_and_full_chiral_cap_bridge.py": "d73d655607c6bbea9bd1b32e0d38ecdea8977f34",
+    "scripts/r938_poisson_waist_search_for_a_regular_true_spherical_first_mode.py": "e55fbf7d387bf7ae6cd2ceef286b0063644cb601",
+    "scripts/r938_continue_actual_pole_roots_with_flat_angular_rates.py": "ae9fdf6ff58b617eb0274c5b742294d182187fe2",
+    "scripts/r938_joint_regular_pole_and_cubic_resonance_with_spatial_jets.py": "2f8368daebcfb1e68f0e10701741e0c6dd34c63f",
+    "scripts/r938_two_separated_negative_turns_and_a_new_small_polar_disk.py": "3c0876615cef0f554d90f439b9df59e8d8357899",
+    "scripts/r938_unequal_cap_flux_columns_and_analytic_belt_width.py": "b74cdfd91c7750bbaea2fdddffb09d19c09adfc6",
+    "scripts/r938_free_Hopf_polar_disk_and_full_waist_to_pole_boundary_fit.py": "3224aeaeaef129cb933d3ea19d9adee053080967",
+    "scripts/r938_scalar_gauss_cap_with_both_exact_shape_moments.py": "bfd847a72a0260505b9282e964698b73b1aa02ff",
+    "scripts/r938_signed_curvature_cone_budget_and_full_cap_fit.py": "5986d181de907ea6910002fa2adc43e2349e0716",
+    "scripts/r938_joint_common_curvature_and_thickness_cap_boundary_fit.py": "009067550a43988cb5a62dab820cc769e11515bc",
+    "scripts/r938_nonlinear_two_cap_XYZ_with_the_true_developable_middle_belt.py": "2f959938582909ce980bf1bb60972fc8897aed14",
+    "scripts/r938_fourth_complete_polar_shape_and_new_fifth_waist_obstruction.py": "702d62f26a15a76874d4f6a85bf0b82d3a19e545",
+    "scripts/r938_global_fifth_continuation_between_three_actual_cubic_materials.py": "89c09e1e232147e60c0535b85fe4aa792111e259",
+    "scripts/r938_algebraic_canonical_cones_on_an_actual_cubic_material.py": "ff0c11b25cb72e0fced1e32f7aede136d6a40917",
+    "scripts/r938_signed_first_preserving_fifth_on_three_returned_inverse_materials.py": "6be4314280485874075dbd774575a49847bc7aa9",
+    "scripts/r938_local_cubic_fifth_adjoint_on_a_frozen_inverse_shoulder.py": "9d14e2c2185269707b2165f28404b7cf423971bb",
+    "scripts/r938_actual_microstep_on_the_five_frozen_full_transfer_shoulder_windows.py": "05e34f112f42cfb4c1fd3441eccb87e2f3a40a62",
+    "scripts/r938_full_shoulder_acceleration_budget_on_the_measured_finite_transfer_leaf.py": "5de6278a89de6ea9ae42b9352a79cc98b81798d0",
+    "scripts/r938_resume_the_released_core_from_its_actual_physical_joint_plan.py": "66688d113330dd7fec051faf66238ae58fd918de"
+  },
+  "artifacts": {
+    "signed": {
+      "run": 46970630436,
+      "job": 143783942974,
+      "artifact": 15659933808,
+      "bytes": 65294,
+      "sha256": "3ea725e1ebef5ba03e5085a0554ba6bb5d747ddb56ca06d943869322eb626add",
+      "summary_sha256": "7792413fdebdd140ae59700037e09c299c74bd59092854aececf48df11754d13"
+    },
+    "leaf": {
+      "run": 47000151407,
+      "job": 143890244419,
+      "artifact": 15670405914,
+      "bytes": 6324,
+      "sha256": "cb3bfaf84d2f0a20e561f2f097531b7d3c1f2d85e489aa58b2c1b2abe332a91e",
+      "summary_sha256": "5139b35847d2eaead02153a684760bd2b21df2e610b07066f9f7dfd1b9bc0dbe"
+    },
+    "parent": {
+      "run": 47024171312,
+      "job": 143972911543,
+      "artifact": 15682791042,
+      "bytes": 73830,
+      "sha256": "5d3e132ecb4b66ae9f3c61d945dbe60ddea577d948814f4bad9d0564b642f07d",
+      "summary_sha256": "232af5cefe815d08c4a2a4ca3c77c728015e2149bd837141f7491c784979c601"
+    }
+  },
+  "saved_states": {
+    "signed": {
+      "name": "signed_3.npz",
+      "sha256": "e957ae63ca10a249e990077b90d84eeaba0c933954ef5b7fab484a153a78373f"
+    },
+    "leaf": {
+      "name": "new_leaf_controls_1.npz",
+      "sha256": "7d84287f2bac3730b460e9561ba330047da70c9d1c76c214f0f2691d1de65e7c"
+    }
+  },
+  "argv": [
+    "--signed",
+    "received/signed.json",
+    "--state",
+    "received/signed-states/signed_3.npz",
+    "--leaf",
+    "received/leaf.json",
+    "--new",
+    "received/leaf-states/new_leaf_controls_1.npz",
+    "--parent",
+    "received/parent.json",
+    "--bundle",
+    "received/bracket",
+    "--out",
+    "result",
+    "--steps",
+    "4"
+  ],
+  "scope": "No prior accepted or rejected finite material is re-fitted. Use trial 10 and trial 9's archived opposite fifth signs, real trial 13's worst window address, and compact real C2 local rate controls. First solve the physical auxiliary fifth crossing. Each later predictor is tangent, each finite candidate is corrected using the same measured transverse direction and rechecked at two accuracies. Positive sampled window is prioritized while the two cubic magnitudes decrease; if it passes zero then keep every sampled window nonpositive. The fifth is conditional unless the cubic also vanishes. Sampled physical geometry and a small numerical scalar are not a reach or existence certificate.",
+  "actual_files": [
+    {
+      "name": "actual-terminal-trial-9.npz",
+      "bytes": 1171,
+      "sha256": "72ef2f8aff68b172947b18698f2b0d9c53159d53a495649e2909378120518116"
+    },
+    {
+      "name": "trial-9-lower.json",
+      "bytes": 884,
+      "sha256": "1af22cbe352aed13996bb2d177af68ae7a9380aab61b27a16314e9b330a6ec22"
+    },
+    {
+      "name": "trial-9-upper.json",
+      "bytes": 2284,
+      "sha256": "62953775f5ae85258f9654304236dcf52b144d9bc4e88403a9cde089bd53d7b8"
+    },
+    {
+      "name": "actual-terminal-trial-10.npz",
+      "bytes": 1171,
+      "sha256": "09eaab91404a97534c204115ba72e5c4b5390e06f399baa39d522cf74b6512c2"
+    },
+    {
+      "name": "trial-10-lower.json",
+      "bytes": 881,
+      "sha256": "43030e510cf6cbaff86ee5be64d1091867a565f5bcfa70ee2e28330aec0fd791"
+    },
+    {
+      "name": "trial-10-upper.json",
+      "bytes": 2286,
+      "sha256": "a18a21da45aba185f5f29a0c34d854bf8533271264c8e0b56ae2de861157ce54"
+    },
+    {
+      "name": "frozen-10-lower.json",
+      "bytes": 883,
+      "sha256": "4dbb7aec8b8200cf3b779f359e3d885d01d39b11b1e8ec2b2e43dffbf18c9bb2"
+    },
+    {
+      "name": "frozen-10-upper.json",
+      "bytes": 2294,
+      "sha256": "7d02d53f2a606f262726230862220be23de8ecf8e219546d0081ca8e18b614ed"
+    },
+    {
+      "name": "actual-terminal-trial-13.npz",
+      "bytes": 1171,
+      "sha256": "78a0125c4742e5e98513f4bc9167f44873b41a9135d33819fce86500138a3934"
+    },
+    {
+      "name": "trial-13-lower.json",
+      "bytes": 885,
+      "sha256": "28284f1196cb73b6a0ba5ebc439ba3f96d7a99fcfbe2f41e571e1ef1276d3c51"
+    },
+    {
+      "name": "trial-13-upper.json",
+      "bytes": 2294,
+      "sha256": "0a1e41d5471b6bb82698205cdcb04603cbea83ff13f79671b8966afb06bd0551"
+    },
+    {
+      "name": "frozen-13-lower.json",
+      "bytes": 889,
+      "sha256": "82d7d2b24e9a0bc2e0601b09b96447c92b6ca05acc798d94701c3fabe4f48037"
+    },
+    {
+      "name": "frozen-13-upper.json",
+      "bytes": 2290,
+      "sha256": "3da35b117377aed7c6215713654f811d5ffada6812352841906b80391e1f974e"
+    }
+  ]
+}
