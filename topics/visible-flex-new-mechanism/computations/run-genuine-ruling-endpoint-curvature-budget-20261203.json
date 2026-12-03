@@ -1,7 +1,7 @@
 {
   "identity": "Recover both old principal curvatures and the sharp planar graph interval at all 384 genuine shoulder ends",
   "source_script": "scripts/torsion_helix_saved_ruling_endpoint_curvature_budget.py",
-  "source_git_blob": "c732669d4703664a6449551a80015d5c61aa9107",
+  "source_git_blob": "66f1159093726f26409605de921b68c08e9e0ce3",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
@@ -70,6 +70,86 @@
       "sha256": "e03d7d1a256990799ffc79c6c44da3c385cb725fa89ad001bcd68202b586f614"
     },
     "post": [
+      {
+        "name": "true_changed_exterior_00000.npz",
+        "sha256": "f6f7734b49a5940743d7d61ad37cd0a4a97caa9e7a478d3d9f1b85d02c4320b9"
+      },
+      {
+        "name": "true_changed_exterior_01024.npz",
+        "sha256": "be44a8618ecf6918bd2e6a88928af422508f345d2cd5326e2b57d976e75ab54e"
+      },
+      {
+        "name": "true_changed_exterior_02048.npz",
+        "sha256": "be30fa36d1b65c0eb58df91d93eca2fdacafb480d7af5750be3de146976c48ea"
+      },
+      {
+        "name": "true_changed_exterior_03072.npz",
+        "sha256": "0eb83b716f7f3d3b198aeb9902b72c10ae2e11337c43dca8cb419d9803361ed2"
+      },
+      {
+        "name": "true_changed_exterior_04096.npz",
+        "sha256": "b7a2cd4878f755c22a920be4b17000e7928a26706f126c3c12d376039180df48"
+      },
+      {
+        "name": "true_changed_exterior_05120.npz",
+        "sha256": "052e67b00cef9ebea5fb736cf7e44c8de8ba9aca449dd5f253da31f86b2f5259"
+      },
+      {
+        "name": "true_changed_exterior_06144.npz",
+        "sha256": "fafd8415264a1ed0daf2fe484238a0d03916b8b9b3b381035a5a39ad5cd48276"
+      },
+      {
+        "name": "true_changed_exterior_07168.npz",
+        "sha256": "d14906a8963238d185699407708e10415e8b63a81f05eff5533524196ce074f6"
+      },
+      {
+        "name": "true_changed_exterior_08192.npz",
+        "sha256": "2c919a31a6133f86d0c55fad086f226f3b438dd4023e59984c6bc9f7958df46f"
+      },
+      {
+        "name": "true_changed_exterior_09216.npz",
+        "sha256": "8941d70b771b646a0fdb99e5a3dd6f72fd1c78f079082de33413776bc9e9a488"
+      },
+      {
+        "name": "true_changed_exterior_10240.npz",
+        "sha256": "124c5c6ac5211bb63ce49486cea4ec62fd54ae1af0a8351006de7e5516b6d3ca"
+      },
+      {
+        "name": "true_changed_exterior_11264.npz",
+        "sha256": "249b3ad2892c6afb4d945937490f1fe4a1a2e107964d936fcdf9dea1d1d28bee"
+      },
+      {
+        "name": "true_changed_exterior_12288.npz",
+        "sha256": "1841be95f7f3831e1dbe24d55610249495842fffc42a3d38016552cc89cbbfbd"
+      },
+      {
+        "name": "true_changed_exterior_13312.npz",
+        "sha256": "bed07f922209f823bc8b1a052aa7492c7dade8fdfca6f92ac22e15f840e15d56"
+      },
+      {
+        "name": "true_changed_exterior_14336.npz",
+        "sha256": "dd9e27e6401353f68fcf983970c7572a2ca0a49ce35f04e2216ebdb13d900f1d"
+      },
+      {
+        "name": "true_changed_exterior_15360.npz",
+        "sha256": "ac269123ce46c5372255240f0e5f357872c6b70d2e9ad1a3bc0bc5a799b2d8c5"
+      },
+      {
+        "name": "true_changed_exterior_16384.npz",
+        "sha256": "10b44ee7eabc5380ad7300990a2c184221eff087e0b4b96747a00e2e50f91fd7"
+      },
+      {
+        "name": "true_changed_exterior_17408.npz",
+        "sha256": "c01dbba4d9ce2a6b0678408a6a38112f2b2c9bf3efd34be1f2d288d88e988a53"
+      },
+      {
+        "name": "true_changed_exterior_18432.npz",
+        "sha256": "548b84b854a7f827d867e4ec06ccaf03fac411d7c4c829f57cd0c0b9518ca7ef"
+      },
+      {
+        "name": "true_changed_exterior_19456.npz",
+        "sha256": "94ba8eced3134d026134e55a946466d18fbf2feeadb4760a6faf4972b2a809ff"
+      },
       {
         "name": "true_changed_shoulder_00000.npz",
         "sha256": "704f63390a07aeea9a13472ab19c54fa32015b651a4991d45e8052a1f9a04602"
@@ -156,5 +236,5 @@
     "--output",
     "result"
   ],
-  "scope": "Use the 18 previously returned genuine shoulder blocks, the exact existing ambient map design and the true protected anchors. Invert the old first/second ambient jets only at existing addresses. No Frenet integration, entropy projection, old or new harmonic solve. Planar curvature feasibility at the saved stations is distinct from all-surface principal curvature, reach and an exact metric."
+  "scope": "Use the 18 previously returned genuine shoulder blocks and all 20 exterior blocks, the exact existing ambient map design and the true protected anchors. Invert the old first/second ambient jets at the 384 genuine rim ends and all 19969 existing exterior addresses, preserving a paired original/first-map spectral atlas. No Frenet integration, entropy projection, old or new harmonic solve. Planar curvature feasibility at the saved stations is distinct from all-surface principal curvature, reach and an exact metric."
 }
