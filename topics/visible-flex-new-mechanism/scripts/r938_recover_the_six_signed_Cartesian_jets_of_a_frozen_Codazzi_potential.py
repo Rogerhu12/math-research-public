@@ -62,12 +62,23 @@ class Field:
         F=definition["F"];Q=definition["Q"]
         jump=F[1:]-F[:-1];q0=dt*Q[:-1];q1=dt*Q[1:]
         self.cell=np.stack((F[:-1],q0,3*jump-2*q0-q1,-2*jump+q0+q1),axis=1)
+        self.bubbles=definition.get("bubble_coefficients")
+        if self.bubbles is not None:
+            if self.bubbles.ndim!=3 or self.bubbles.shape[::2]!=(len(self.t)-1,len(self.mode)):
+                raise ValueError("Wrong clamped interior time controls")
 
     def material(self,j,z):
         h=self.t[j+1]-self.t[j]
         p=self.profile.at(self.t[j]+z*h)
         c0,c1,c2,c3=self.cell[j]
         F=c0+z*(c1+z*(c2+z*c3));Q=(c1+z*(2*c2+3*z*c3))/h
+        if self.bubbles is not None:
+            c=self.bubbles[j]
+            val=c[-1].copy();der=np.zeros_like(val)
+            for row in c[-2::-1]:
+                der=der*z+val;val=val*z+row
+            a=z*(1-z);F=F+a*a*val
+            Q=Q+(2*a*(1-2*z)*val+a*a*der)/h
         return F,Q,p
 
     def sample(self,rows):
