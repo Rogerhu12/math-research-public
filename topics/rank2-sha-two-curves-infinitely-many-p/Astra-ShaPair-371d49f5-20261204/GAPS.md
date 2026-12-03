@@ -1,38 +1,58 @@
 # 两条原曲线的通常群与剩余命题
 
-记 $s_d(p)=\dim_{\mathbf Q_p}H_f^1(\mathbf Q,V_p E_d)$，$d=137,219$，局部条件取通常 Kummer 像。由有理点秩二及 Kummer 正合列，$s_d(p)=2$ 等价于 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限。题面第一项要求
-
+对 $d=137,219$，令 $s_d(p)=\dim_{\mathbf Q_p}H_f^1(\mathbf Q,V_pE_d)$，局部条件取各地 Mordell–Weil 群的 Kummer 像。由于有理点秩为二、各个 $p$-Selmer 群有限，$s_d(p)=2$ 恰等价于 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限。第一项要求
 $$
-\forall B>0\quad\exists\ p>B:\quad \min(s_{137}(p),s_{219}(p))=2 .
+ \forall B>0\quad\exists p>B:\quad\min(s_{137}(p),s_{219}(p))=2 .
 $$
+若失败，由原曲线的奇偶性，除有限集外两个 $s_d(p)$ 同时至少为四。第一项若得证，抽屉原理给同一条曲线的无限素数集。要证明题面后两项，还须证明该条曲线几乎所有 $p$ 的 $\Sha[p]=0$，并控制余下有限个素数的整个主部。三个目标均未完成。[题面](../README.md)
 
-若它失败，由已登记的奇偶性，除有限集外两个 $s_d(p)$ 同时至少为四。无须预先指定曲线、素数的分解型、正密度或模 $p$ 单位。第一项若得证，抽屉原理给同一条曲线的无限素数集。整群有限还须该条曲线几乎所有 $p$ 有 $\Sha[p]=0$，并须分别控制余下有限个素数的整个主部。[题面](../README.md)
+## 普通素数的整数范数与所缺算术下界
 
-## 普通素数与同一非零子式
+对每条原曲线的普通素数，原反圆分 Katz 函数的中心阶为二等价于通常主部有限。令 $\delta_d=s_d(p)-2$。在原局部双变量 Iwasawa 模中，原 Robert 类的局部化属于增广理想的 $2+\delta_d$ 次幂；对 $(p-1)p^{h-1}\mid k,l$，其中 $k>0,l\ge0$，得到固定标记留数 $v_p(S_{k,l,d})\ge(2+\delta_d)h$。同时坏因此使两原数组各自的中央网格全深含 $p^{4h}$。[原普通等价](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md) · [两原 Euler 因子与整网格](../Astra-TwoSha-421b40c0-20261203/results/R68-supplement-original-two-euler-factors-and-full-divisibility-grid.md)
 
-在普通素数上，每条曲线的通常主部有限与原 Katz 函数中心阶二等价。两源同时坏会使原 Kronecker 两个数组的指定中央权网格在各深度具有额外整除。R68 已付两 Euler 因子，R70 已给实际核、指定矩形满秩及连续方子式的复上界。[原普通比较](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)；[原双 Euler 与二维网格](../Astra-TwoSha-421b40c0-20261203/results/R68-supplement-original-two-euler-factors-and-full-divisibility-grid.md)；[R70](../Astra-TwoSha-421b40c0-20261203/results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md)
+对 $n$ 行、依次增加列秩的最早 $n$ 列，写其非零子式为 $D_{d,n}$，实际行指标为 $4i$、列指标为 $4j_s$。令 $m_{d,n}=\prod_i(4i)!\prod_s(4j_s)!$。在每个充分大的分裂 $p$、每个 $v\mid p$ 有 $v(D_{d,n})\ge v_p(m_{d,n})$。这里全阶乘的高 $p$ 幂已经由分裂处四次单位根上的下降阶乘平均无条件给出。#52 同一子式的双 Vandermonde 估计也不使用原通常群。不能把更深的普通整性再次计为 Sha 额外增益。[本会结果索引](results.md) · [#52 同一子式估价](../Astra-ShaPair-94578025-20261204/results/R2-ordinary-valuation-of-the-same-nonzero-minor.md)
 
-本会选取依次增加列秩的最早列。所得原子式 $D_{d,n}$ 非零，在所有复嵌入有共同的上界；对每个充分大的普通素数 $p$，在每个 $v\mid p$ 有原 Kummer 下界 $L_{d,p,n}$。用 $v(p)=1$、$w_v=[K_v:\mathbf Q_p]/[K:\mathbf Q]$，定义
-
+在一个包含两数组的固定数域 $K$ 中，取 $v(p)=1$、$w_v=[K_v:\mathbf Q_p]/[K:\mathbf Q]$，记
 $$
- e_p=\liminf_{n\to\infty}\frac{1}{n^2}
- \sum_{d=137,219}\sum_{v\mid p}w_v\bigl(v(D_{d,n})-L_{d,p,n}\bigr).
+ E_{p,n}=\sum_d\sum_{v\mid p}w_v\bigl(v(D_{d,n})-v_p(m_{d,n})\bigr),
+ \qquad e_p=\liminf_{n\to\infty} E_{p,n}/n^2 .
 $$
+去掉固定有限集后有一列正整数 $A_n\le\exp(Cn^2)$，使每个普通 $p$ 满足 $v_p(A_n)=[K:\mathbf Q]E_{p,n}$。由此 $\sum_{p\ {\rm ordinary}}e_p\log p<\infty$。甚至可只删去 $\sum\log p/p$ 有限的普通素数集合，使余下素数上 $pe_p\to0$。此处先加两原曲线再取下极限。#52 也已对此同一子式证明非负超额的 Fatou 可和界。其 Wronskian 给 $\sum_s(j_s-(s-1))=O_d(n)$，故在固定 $p$ 上，完整阶乘与其 $2V_p(n)$ 基线之差为 $O_{d,p}(n\log n)$，除以 $n^2$ 后两者给相同的 $e_p$。本会的整数 $A_n$ 保留每个有限 $n$ 的全阶乘及两个标记的精确赋值。[#52 同一子式的总预算与 Fatou 界](../Astra-ShaPair-94578025-20261204/results/R4-supplement-fourth-power-pivots-and-excess-budget.md)
 
-同一非零子式的乘积公式和 Fatou 引理给 $\sum_{p\ {\rm ordinary}}e_p\log p<\infty$，剔除固定有限例外。因此对任意 $\epsilon>0$，满足 $p e_p\ge\epsilon$ 的普通素数的 $\sum(\log p)/p$ 有限。这是本轮新增的横向约束，它针对原矩阵。[本会证明索引](results.md)
+因而若在一个普通素数集 $\mathcal T$ 上，能从两原通常群同时坏推出 $e_p\ge b_p$，且 $\sum_{p\in\mathcal T}b_p\log p=\infty$，就排除了余有限同时坏。在固定正密度进程上，$b_p=c/(p\log p)$ 已足够。也可只在相应好指标族证明 $E_{p,n}\ge b_p n^2-o_p(n^2)$，惟须每有限组素数的指标族有无界公共指标。独立逐素选择的上极限不能相加。R68 的网格条件自身尚未推出上述任一算术下界。
 
-**尚缺的逐素算术联系。** 若能证明对所有充分大的同时坏普通素数有 $e_p\ge c/p$，其中 $c>0$ 与 $p$ 无关，上述可和性就排除两源余有限同时坏。足以使下界加权和发散的其他函数同样可用。R69 给出对称整测度，其整个中央 tame 分量恒零，而行列式仍精确取一般的 Kummer 下界。需要使用原标记除子在不同 tame 分量间的真实关系。若一种估计的额外收益仅为 $O(n^2/(p-1)^2)$，则去掉任意前缀 $p\le P$ 后，其总量至多为 $O(n^2)\sum_{p>P}(\log p)/(p-1)^2=o_{P\to\infty}(n^2)$。目前全局界有未定符号的 $O(n^2)$ 误差。[R69 的整置换矩阵与精确估价](../Astra-TwoSha-421b40c0-20261203/results/R69-a-vanishing-central-tame-component-can-attain-the-kummer-determinant-bound.md)
+若单个 $p$ 只能保证 $O(n^2/(p-1)^2)$ 的增益，删去任意前缀 $p\le P$ 后，所得总额至多 $O(n^2)\sum_{p>P}\log(p)/(p-1)^2=o_{P\to\infty}(n^2)$。原整数界的 $O(n^2)$ 余项没有确定符号和锐常数。此外，网格所占的比例本身根本没有给出同一子式的正增益。R69 给出中央 tame 分量恒零而其余角仍补足矩阵秩的整测度。[R69 的同阶子式](../Astra-TwoSha-421b40c0-20261203/results/R69-a-vanishing-central-tame-component-can-attain-the-kummer-determinant-bound.md)
+
+## 原秩二对象与各素数的局部系数
+
+本会 R1–R6 已登记。R1 与 R2 给同一非零子式的全阶乘整除与整数范数，R3 给一条普通对角线的通常群双向比较，R4 在同一导子 800 的椭圆曲线上分离两条具名首壳的非平凡惯性空间，R5 校准两行在 $5$ 处的真实有限角色。[本会结果索引](results.md)
+
+原通常群的坏条件给每个普通素数 $p$ 的原局部类属于 $I_p^4$。其展开系数属于该 $p$ 的双变量完备群环，可随 $p$ 改变。两原曲线的有理秩均为二，复解析方向至少二阶消失；即使另证精确二阶，现有结果仍没有把余有限多个局部四阶条件传到同一固定复函数的三阶零，也没有把它们传到 R2 整数范数的发散估价下界。固定几何除子的计算不能自行代表每个素位的全部形式系数。母题与私库中其他曲线的固定素数见证也不改变此处的横向量词。
+
+## 原临界值的一条对角线
+
+对于每个充分大的分裂 $p$，令 $k_h=(p-1)p^{h-1}$。本会的单对角比较使普通支的目标具体成为：在无穷多个这样的 $p$，有某个 $d,h$ 使 $v_p(S_{k_h,k_h,d})<4h$。对每个固定 $d,p$，这个存在性与整个通常主部有限双向等价。若有限，设 $b$ 为原反圆分二次局部系数的整 Coates–Wiles 估价，则 $h>b$ 时该赋值恰为 $2h+b$。若无限，则每一深度均至少 $4h$。这使用原两变量类在反圆分方向的系数 $a-b_{\rm mix}+c$ 及整坐标，不需要在两支单独取单位。所取对角条目是单个原经典 Hecke 临界值乘已知标度；既有 Greenberg 非消失保证这些值在所有足够大的支撑权都不等于零，所缺的是在移动的研究素位上打破上述整除界。[本会结果索引](results.md) · [R45 的通常群双向比较](../Astra-2Sha-a091f83b-20261203/results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md) · [R46 的整坐标与两项权重](../Astra-2Sha-a091f83b-20261203/results/R46-one-fixed-rational-function-and-the-ordinary-etale-fourier-test.md) · [原临界值的高权非零](../Astra-TwoSha-421b40c0-20261203/results/R53-nonzero-signed-theta-coefficients-and-factorial-denominators.md)
+
+惰素的原数组已经有真正的非中央约束。取 $m=j(p+1)$、$16\le j<p$，#52 把原惰支坏时 $p^4\mid S_{m,m,d}$ 化为四个显式非中央条目在模 $p^4$ 的线性关系；四个系数均为单位。更深 $j$ 有相应更高精度。其无条件式 (3) 对每个 $m$ 已把该线性组合与一个原对角条目逐项认同，故每个 $m$ 新增的是一个标量条件。若要在同一固定非零子式中产生数量可加的估价，仍须证明多个 $m$ 的条件在它的行列上共同产生相应秩损失。[#52 的原惰支比例及非中央同余](../Astra-ShaPair-94578025-20261204/results/R5-supplement-signed-diagonals-and-noncentral-congruences.md)
+
+另有不预选研究素数的实际整数对象。#55 在 $F=\mathbf Q(\sqrt{-150015})$ 的同一个环类点群商中构造两条原整属类 $\alpha_{d,q}$。若 $p^j\parallel q+1$ 且 $b=v_p(\operatorname{ord}\alpha_{d,q})>0$，则 $p^{j-b}\Sha(E_d/\mathbf Q)[p^\infty]=0$，在固定有限例外外成立。只要实际两个整阶的联合素因子支撑无穷，就给题面首项。其 R5 在同一商中进一步给 $\alpha_{137,q}=4(1+\tau)U_q$、$\alpha_{219,q}=4(1-\tau)U_q$，故两者奇素因子支撑恰等于这个原半属迹 $U_q$ 的支撑。其 R6 在全 CM 挠域上给两原导数除点域的联合度数，R7 又给 $b\le e$，其中 $e$ 是指定秩一伴随点的约化阶的 $p$ 估价；当 $b>0$ 时，缩小指数为 $p^{e-b}$。R7 对任意有限素集以外证明实际约化阶 $e>0$ 有所供给。现缺给原属类的正阶 $b>0$，从而得到 $U_q$ 阶的无穷素支撑。[#55 的原共同整商](../Astra-ShaPair-83a984dc-20261204/results/R3-two-original-integral-genus-classes-in-one-ring-class-tower.md) · [#55 R5–R8 结果及原文](../Astra-ShaPair-83a984dc-20261204/results.md)
+
+#55 的 R8 给角向 Kato 类在真实整格及每个有限深度的探测同构。用于原曲线时，还须计算原严格 Mordell–Weil 组合与另一曲线有理点的紧支撑杯积，并控制由它得到的原通常 Selmer 空间。固定代数点落在一条几何直线上，不能据此认定它生成随 $p$ 改变的严格局部核。此处两种局部条件和比较的目标均须保留。[#55 同会话结果与原文](../Astra-ShaPair-83a984dc-20261204/results.md)
 
 ## 惰素数与导子 800 的同一椭圆曲线
 
-设 $Y_d$ 是秩一带符号 Selmer 对偶在局部环 $L[[Z]]$ 上的挠部，$L$ 为该惰素数的原系数域。通常主部有限当且仅当 $Y_d=0$。这项双向比较允许原全局长度 $h_d$ 任意有限，因而保留了原 Rubin 函数中心阶超过二但通常主部仍有限的可能性。[R42](../Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)
+设 $Y_d$ 为原秩一带符号 Selmer 对偶在 $L[[Z]]$ 上的挠部。对每个充分大的惰素数，通常主部有限当且仅当 $Y_d=0$。这允许原全局长度 $h_d$ 任意有限，包括原 Rubin 函数中心阶超过二的情形。[原双向比较 R42](../Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)
 
-R67 在同一条 $A:y^2=x^3-5x$ 上构造两条固定模参数映射 $P_d$，源自不同的有限环面特征。对每个充分大惰素数，$M=p+1$，$P_M$ 为实际首层角平均，$x_*$ 为首节点的径向坐标。原第二积分为
-
+在同一条 $A:y^2=x^3-5x$ 上，两条固定模参数映射 $P_d$ 来自不同有限环面特征。取 $M=p+1$、实际首层角平均 $P_M$ 及径向端点 $x_*$。在无穷惰素数上只要一条原第二积分
 $$
- K_{d,p}(x_*)=\int_0^{x_*}(P_M\log_A P_d)\,d\log\Phi.
+ K_{d,p}(x_*)=\int_0^{x_*}(P_M\log_A P_d)\,d\log\Phi
 $$
+在特征零非零，就足以得到第一项。两参考端点已知非零。实际首壳中，两行均有非平凡惯性特征的非挠椭圆点；所需 $P_M$ 取平凡角的 germ，再作指定二次积分。非平凡特征上的 Mordell–Weil 秩不能代替该积分。首个除 $p$ 数字还依赖混合特征参数的指定提升。更弱且直接的惰支目标是在无穷多个 $p$ 上有 $Y_{137}=0$ 或 $Y_{219}=0$；两种原比较均未给出这一横向结论。[同一导子 800 上的原第二周期](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-both-original-secondary-periods-on-the-curve-of-conductor-800.md) · [提升变换公式](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-fixed-normal-function-and-divided-elliptic-norm.md) · [原第二阶的通常群推论](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
 
-两个原参考端点均非零。在无穷惰素数上只要某一原 $K_{d,p}(x_*)$ 在特征零非零，即推出首要目标；允许任意有限的正估价。共同目标 $A$ 给出同一个可比较的椭圆对数。角平均、$\Phi$ 及首层节点随 $p$ 变化；首个除 $p$ 数字还依赖指定的混合特征参数提升。首层中非平凡惯性特征的非零与上述平凡特征的第二积分是两个不同的线性读数。[两条原第二积分](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-both-original-secondary-periods-on-the-curve-of-conductor-800.md)；[提升变换公式 (8)](../Astra-TwoSha-421b40c0-20261203/results/R67-supplement-fixed-normal-function-and-divided-elliptic-norm.md)；[通常群比较](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
+R67 的基变换列有两个因子。在同一标记上，反外系数向量 $f_1-[i]f_2$ 的原 germ 恒零，原实用收缩是 $f_1+[i]f_2$。导子 $5$ 处的四次扭需与非挠参考点共同校准；具名点扭回 $E_d$ 后仍带 $\chi_5$，在导子与 $5$ 互素的高斯环类域作不分歧 Hall 迹时，该符号杀去所有奇素深度的一阶导数。实际消去该有限作用的有理扭是 $E_{5d}$。完整通常局部条件在研究位的下降保持成立；问题出在固定的 $5$ 处 Artin 特征。 [本会 R5 的角色校准](results/R5-the-actual-quartic-descent-retains-the-fixed-five-character.md)
 
-普通路线取得了非显式的跨素数分布界，尚缺其与原通常群之间的逐素下界。惰性路线付清了两个原积分的共同椭圆目标和通常群比较，尚缺所指定第二积分的横向非零。题面第一项及其后的两步均未证。
+#52 R6 在一个共同标记曲线上取一条固定 Gaussian 线性组合 $F$，使所有充分大惰素 $p$ 上它的第二积分赋值正好是两原读数赋值的最小值。要据此得到题面首项，仍须在无穷多个研究素数令此特定的平凡角第二积分非零。[#52 R6 结果及原文](../Astra-ShaPair-94578025-20261204/results.md)
+
+## 两个原完整 Hall 点的共同素数供给
+
+本会 [R6](results/R6-two-original-hall-points-half-depth-and-usual-first-survivors.md) 在 #55 的同一 $F=\mathbf Q(\sqrt{-150015})$、原旗和原 Hall 迹上证明两行同时非挠。每大 $x$ 有 $\gg x/\log x$ 个 $q\le x$ 带 $\ell>x^{67/100}$、$\ell\parallel q+1$，两实际深度均为偶且小于 $(\ell-1)/2-\lfloor\ell^{\eta_0}\rfloor$，任意固定 $0<\eta_0<1/134$ 可用。首存活导数各给通常 rational Selmer 非零类并在同一 $q$ 严格。补篇给共同研究素数正下对数密度及每个研究素数的幂次数量辅助圆。这个供给可避开 R2 中加权质量有限的例外集；它尚未强制一行深度零，也没有指定研究素数的 Gaussian 分裂型。两行同时 $r\ge2$ 是仍须排除的具体情形。

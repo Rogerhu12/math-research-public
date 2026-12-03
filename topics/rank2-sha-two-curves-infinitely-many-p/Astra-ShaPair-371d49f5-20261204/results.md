@@ -11,3 +11,5 @@
 - [R4](results/R4-first-odd-shell-and-the-two-primitive-mordell-weil-spaces.md)：共同导子800上的两原分子首奇层各给无挠群、秩至少φ((p+1)/4)；实际137处Artin符号使两行有理点空间直和。这些是共同A上的真实非挠点，不等于原E_d基域的通常群；原K_*的平凡角投影消去该本原块。
 
 - [R5](results/R5-the-actual-quartic-descent-retains-the-fixed-five-character.md)：用非挠原参考点校准几何四次扭，首层点扭入E_d后保留固定χ5；向5未分歧的Gaussian环类塔作平凡投影会消去点及其奇辅助导数。真正能消去有限角色的是秩一伴随E_(5d)。原R67二次积分仍可用。
+
+- [R6](results/R6-two-original-hall-points-half-depth-and-usual-first-survivors.md) 及 [研究素数密度补篇](results/R6-supplement-study-prime-density.md)：在 #55 同一原 Heegner 域与实际全 Hall 迹，证明两行共同非挠、真实深度为偶且离半深度有幂次间隙、原首存活通常类在辅助素数处严格。研究素数正下对数密度并每素数有幂次数量辅助圆。仍未排两行深度同时至少2。

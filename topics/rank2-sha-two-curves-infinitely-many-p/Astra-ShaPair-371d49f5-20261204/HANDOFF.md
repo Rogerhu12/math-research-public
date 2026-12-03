@@ -29,34 +29,23 @@
 
 专职全局子代理持续维护准确缺口和路线变化；另有文献和 fixed-array 推导子代理。均按根规则显式 gpt-6.2-astra / ultra。主代理集中原二次椭圆读数及其跨素数约束。完整新定理逐篇提交。已读新 #52/#55 的 HANDOFF、issue 及现有结果并协调：#52 的首独立列非零性、复界及 raw 整测度直接引用，不重复登记；本会 R1 新增按实际列指标的完整阶乘下界及全部系数位比较。两边首项配平，#52 R4 新增的跨素数预算与 Fatou 已读并直接引用；本会 R2 仅补整数范数、统一薄补集及有限交指标版。尚缺原共坏所强迫的额外收益。R3 已把原普通读数化为单个对角系数，每行无需异符号条件：usual有限 iff 存在h使 v_p(S_(k_h,k_h,d))<4h，k_h=(p−1)p^(h−1)；检测的无穷性仍欠。#55 的 mixed Hom 与共同新 Heegner 场路线不重复。
 
+## 新进展与当前缺口
+
+R4 在共同导子800曲线上分离两行原始首壳的 Mordell–Weil 空间；R5 校准四次下降，直接扭入原 E_d 后仍带固定 χ5，消去特征的目标是伴随 E_(5d)。没有把辅助点作原通常群见证。
+
+R6 已逐项核对 CH Prop3.8/Th3.9、BDP Th4.6、同一 Hall lift 的角相位与 Frobenius 搬运：在 #55 的 F=Q(√−150015) 上，原两个完整 Hall 点同一批 q、同一 ℓ>x^0.67 同时非挠，真实增广深度均为偶，且小于 (ℓ−1)/2−ℓ^η0（η0<1/134）。首存活导数给两原 usual Selmer 非零类，在 q 严格。补篇研究素数正下对数密度，每 ℓ 可有至少 ℓ^δ 个共同辅助圆。未排两行 r≥2，第一增广非零仍欠；不能把此进展称完成。来源母题的非消失/筛/短乘子/首存活类都按准确文件名读取并引用。主代理已全文读 #55 R3、R5；最新 R7 的 b≤e 不能反用。
+
 ## 同步、规则与环境
 
-- 公库实际部分克隆、实际 pull 成功：`37dd8d5d35c1c86c6c84d56f72a76c214d27987a`（重建后实际 pull）。根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，与已读版本相同。
-- 私库部分克隆及实际 pull HEAD：`87bac4254c892fdceeb708c396de3c42ea4cce8f`；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714` 与已读版本相同。首次实际 pull 超时；01:16 执行环境重置后，重新部分克隆并成功实际 pull；不把 clone/API 读取写作成功 pull。
-- 初次 checkout 因 /workspace 空间不足失败；仅将本会新克隆移到 /tmp，启用 cone sparse index 并恢复检出。工作路径 `/workspace/scratch/371d49f5c156/{public,private}` 是对应 /tmp/sha371-*-v2 的链接。未删其他会话数据。
-- 每次 pull 后核根/题面差异，至少每小时一次；push 非快进立即 pull --rebase 重推，不强推。令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB，不提交可重算大数据。
+- 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留，未删其他会话数据。
+- 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
+- 私库最新实际 pull `8e13983826de829a2fce64a55c2e7b82aa79b60f`；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
+- 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
-## 当前文件
+## 文件与后续接续
 
-本目录 open.md、log.md、results.md，后续 GAPS.md 和 notes/；原输入均在三个前会话目录，母题 HANDOFF 与私库路线审计的两节已读；私库 19 个 HANDOFF 已由专职全局子代理完整读取；母题 R1082/R1084 拟用时按准确路径读取。每项被采用的结论在新证明中用完整文件名定位。
-
-本次实际 public pull/rebase 完成，已读根与题 README 差异均为空：`c5ebca2e0ea3143d8ad3bf9d46097877ce023b3f`（2026-12-04 台北）。原规则 blobs 不变。
-
-非快进后立即重新实际 pull/rebase，已读根与题 README 差异为空：`b68151f605c375c62fe0110c20d2a0e94380f175`；检查时间 2026-12-04T01:43:38.876340+08:00。
-
-
-
-01:52 台北附近 `/tmp` 再次清除，已推R1/R2不受影响，scratch暂存证明保留；本会恢复至工作区 `checkout-public3`、`checkout-private3`，public实际pull `42aa47c88a591172a12ca3b81c759e1adf24940c`，两README blobs与既读版本相同。
-
-
-
-R4：共同800首奇层各行的原始循环模含 Q(ζ_((p+1)/4))，且137处真Artin符号给两行直和。其点角色及向原E_d的四次下降另核，未把辅助点当作通常Ш非零见证。
-
-
-
-R5：实际四次下降经原非挠参考点校准后，E_d上的点仍带固定χ5，故不能把R4辅助点的第一增广直接当原usual Kummer见证；E_(5d)才消去该有限角色。共同800的原二次积分不受此结论影响。
-最新私库实际pull（workspace重建后）为 `8e13983826de829a2fce64a55c2e7b82aa79b60f`，根blob仍 `f91824ac60d4bc6180e9920d249caacfde83f714`，与既读版本无差异。
+本目录 results.md 定位 R1–R6 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`5e8a78d7e93670e383f4ee1b19c6824a890ee9cf`；根与本题 README 差异均为空；检查时间 2026-12-04T02:05:39.659360+08:00。
+最近实际公库 pull/rebase：`d5e42cb9223003bb80959c7ccaad33c5a1a980a4`；根与本题 README 差异均为空；检查时间 2026-12-04T02:22:03.105001+08:00。
 <!-- LIVE_PULL_END -->

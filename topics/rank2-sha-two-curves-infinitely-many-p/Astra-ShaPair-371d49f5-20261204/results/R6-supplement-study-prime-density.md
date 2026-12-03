@@ -1,0 +1,22 @@
+# The harmonic density of the study primes of the original Hall points
+
+Let $0<\theta<1$ be fixed, here $\theta=67/100$. Suppose the geometric argument supplies, for every large $x$, at least $c x/\log x$ distinct good auxiliary primes $q\le x$, each carrying a prime $\ell>x^\theta$ dividing $q+1$ and having the two claimed original Hall properties. Let $\mathcal L$ be the set of these study primes. There are constants $0<\varepsilon<1-\theta$, $\delta>0$ and $c_1>0$ with the following property. One may restrict $\mathcal L$ throughout to study primes for which at least $\ell^\delta$ distinct auxiliary primes have these simultaneous properties. For every sufficiently large $x$,
+$$
+ \sum_{\substack{x^\theta<\ell\le x^{1-\varepsilon}\\ \ell\in\mathcal L}}\frac1\ell\ \ge c_1 .
+$$
+Consequently $\liminf_{X\to\infty}(\log\log X)^{-1}\sum_{\ell\in\mathcal L,\ell\le X}1/\ell>0$. This is a positive lower logarithmic density among primes for the simultaneous Hall properties. In particular $\sum_{\ell\le X,\ell\in\mathcal L}\log\ell/\ell\gg\log X$, and removing any study-prime set whose harmonic sum up to $X$ is $o(\log\log X)$ preserves positive lower logarithmic density. The assertion concerns the two specified Hall points at once. It does not assert that their first augmentation classes survive, or that a prescribed Gaussian splitting type occurs.
+
+Discard the auxiliary primes $q\le2\sqrt{x+1}$. There are at most $2\sqrt{x+1}=o(x/\log x)$ of these. For the rest, use the upper-bound sieve for an arbitrary set of at most two forbidden residues at each prime, with implicit constant depending only on two. For a fixed even $m\le 2x^\varepsilon$ put $Y=(x+1)/m$ and sieve integers $h\le Y$, forbidding $0\pmod r$ and also $m^{-1}\pmod r$ if $r\nmid m$, for all primes $r\le\sqrt Y$. Every pair $q=mh-1>2\sqrt{x+1}$, $h=\ell>x^{1-\varepsilon}$ survives when $\varepsilon<1/4$. The local product is at most
+$$
+ \prod_{r\le\sqrt Y}(1-1/r)^2\prod_{r\mid m}(1-1/r)^{-1}.
+$$
+Indeed at $r\nmid m$, $1-2/r\le(1-1/r)^2$, and at $r\mid m$ just one residue is forbidden. The sieve and Mertens bound this count by $C Y(m/\varphi(m))/(\log Y)^2$ for an absolute $C$. Odd $m$ cannot occur since $q,\ell$ are odd. The identity $m/\varphi(m)=\sum_{d\mid m}\mu^2(d)/\varphi(d)$ gives
+$$
+ \sum_{m\le M}\frac1{\varphi(m)}\le(1+\log M)\sum_{d\ge1}\frac{\mu^2(d)}{d\varphi(d)}
+ \ll 1+\log M.
+$$
+Thus the total number of pairs in the upper end $\ell>x^{1-\varepsilon}$ is $O(\varepsilon x/\log x+x/(\log x)^2)$, with absolute constant uniform in $0<\varepsilon<1/4$. Take $\varepsilon$ small enough in terms of $c$ to retain at least $(c/2)x/\log x$ auxiliary primes. The sieve used here is Ford, *Integers divisible by a large shifted prime*, Lemma 4.3, which permits arbitrary forbidden residues, hence the sign $mh-1$. [Author's paper, Lemma 4.3](https://ford126.web.illinois.edu/wwwpapers/divshift.pdf#page=8)
+
+For each remaining $\ell$ let $n_x(\ell)$ be the number of good auxiliary $q\le x$ it carries. Put $\delta=\varepsilon/2$. Since $\ell\le x^{1-\varepsilon}$, all $\ell$ with $n_x(\ell)<x^\delta$ together account for at most $O(x^{1-\varepsilon/2})=o(x/\log x)$ pairs. Discard them, retaining $\gg x/\log x$ pairs. Each surviving $\ell$ has at least $x^\delta\ge\ell^\delta$ simultaneous good auxiliary primes. The removal of short cofactors and low multiplicity already appears for the single $E_{137}$ construction over $\mathbf Q(\sqrt{-7})$ in the parent topic. The harmonic lower bound below applies to the present pair on the same conductors. [Parent result for many circles at a single study prime](https://github.com/Rogerhu12/math-research-public/blob/main/topics/rank2-sha-infinitely-many-p/results/R1082-many-complete-original-heegner-circles-at-one-study-prime.md)
+
+For any remaining $\ell\in\mathcal L$ put $Y=(x+1)/\ell$ and sieve integers $m\le Y$ with $\ell m-1=q>2\sqrt{x+1}$. This time one residue is forbidden for each $r\le\sqrt Y$ that does not divide $\ell$. The missing $r=\ell$, if any, costs at most two. Hence at most $C'Y/\log Y\ll x/(\varepsilon\ell\log x)$ auxiliary primes remain for this $\ell$. Summing proves the displayed window bound. For the cumulative harmonic sum take disjoint windows with $x_{j+1}=x_j^{1/\theta}$, giving $\gg\log\log X$ such windows below $X$. For the log-weighted sum the single window with $x=X$ suffices. The proof uses the uniform lower bound for good auxiliary $q\le x$ after the two exceptional coefficient norm sets have been discarded in the Hall construction.
