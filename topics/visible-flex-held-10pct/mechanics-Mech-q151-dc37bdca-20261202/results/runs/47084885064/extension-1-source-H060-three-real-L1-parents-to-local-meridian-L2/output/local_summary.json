@@ -1,0 +1,55 @@
+{
+  "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50",
+  "source_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "states": {
+    "full90": {
+      "source_x_sha256": "464e31d33264f02efa959bca44510458e7e908be09528d8a5d471fee1ae21412",
+      "corrected": {
+        "member": "states/full90/8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4.npz",
+        "x_sha256": "8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4",
+        "npz_sha256": "02b502bfa2dff1fd4acbb08a4a96e575359bb08fc3029b29efa99b38ee15449b",
+        "iteration": 41,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "small_result": "full90_local_result.json",
+      "sha256": "4935539e5e725d394f93026e9d9f4c55a1310c5543a3e1db07a93ee840e1adc5",
+      "original_G3_G5": true,
+      "adjacent_displacement": false,
+      "adjacent_with_equator_and_ring": false,
+      "both_reference_gradient_gates": true
+    },
+    "well30": {
+      "source_x_sha256": "6a6ac4b5c771062e04006ac317c9546dc718b352b735a247b4391247f30faf77",
+      "corrected": {
+        "member": "states/well30/f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb.npz",
+        "x_sha256": "f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb",
+        "npz_sha256": "57da3db0d238adeab280c0bdeb3b382285d423ad2a48d4de86108f9e5e602b35",
+        "iteration": 18,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "small_result": "well30_local_result.json",
+      "sha256": "3030dba303d6f6851ec454e827d9373c45b9d64e03dbea7eebd4dd004e3aefdc",
+      "original_G3_G5": true,
+      "adjacent_displacement": false,
+      "adjacent_with_equator_and_ring": false,
+      "both_reference_gradient_gates": true
+    },
+    "zero90": {
+      "source_x_sha256": "3d041b589bf550bf45218533644ddaa50a3dd811adf2b1380f2541b2c641c0cb",
+      "corrected": {
+        "member": "states/zero90/35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c.npz",
+        "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+        "npz_sha256": "57c2c9b93e26953f18b679c0b22469bb1c9e159097b9901ed8da3eaf2502e3bf",
+        "iteration": 15,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "small_result": "zero90_local_result.json",
+      "sha256": "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737",
+      "original_G3_G5": true,
+      "adjacent_displacement": false,
+      "adjacent_with_equator_and_ring": false,
+      "both_reference_gradient_gates": true
+    }
+  },
+  "physical_case_or_path_converged": false
+}
