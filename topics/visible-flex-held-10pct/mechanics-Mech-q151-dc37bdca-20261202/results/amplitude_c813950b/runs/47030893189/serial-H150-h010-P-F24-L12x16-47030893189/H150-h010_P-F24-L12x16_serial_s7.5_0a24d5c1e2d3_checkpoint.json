@@ -3599,6 +3599,77 @@
           "predecessor_rms_mm": 0.3399582323080159
         }
       ]
+    },
+    {
+      "branch": "forward",
+      "alpha_deg": 37.5,
+      "parent_sha256": "996e8877becc016854f6aa80895a33997115f496fa429f31ff01a25a44c15637",
+      "target_deg": 37.5,
+      "outcome": "subdivide",
+      "stage": {
+        "projected_rms_mm": 1.5224248188744187,
+        "predictor_kind": "same_accepted_field_cached_native_H",
+        "negative_mode_event": null,
+        "phase_prediction": {
+          "requested": true,
+          "cross_segment": "refresh",
+          "source": "same_accepted_field_cached_native_H",
+          "selected": "same_accepted_field_cached_native_H",
+          "original_span_seed_comparison": true,
+          "bordered_relative_residual": 2.231534606656049e-15,
+          "lambda_s_N": -0.04129973775016162,
+          "parent_state_sha256": "996e8877becc016854f6aa80895a33997115f496fa429f31ff01a25a44c15637",
+          "alpha_from_deg": 30.0,
+          "alpha_to_deg": 37.5,
+          "delta_radians": 0.1308996938995747,
+          "tangent_parent_eigenvalue": 0.0007005896235965433,
+          "trust_radius_mm": 11.583549221974906,
+          "full_prediction_max_mm": 2.2054447425010792,
+          "comparison": [
+            {
+              "U_J": 0.8900670772003965,
+              "native_dual": 3945.0639561593166,
+              "min_area_ratio": 0.9997280525467308,
+              "ray_feasible": true,
+              "C_mm": 11.024243981519534,
+              "predecessor_rms_mm": 1.5224248188744187,
+              "predecessor_max_mm": 3.861183073991635
+            },
+            {
+              "U_J": 0.004365919850770829,
+              "native_dual": 48.040546755420074,
+              "min_area_ratio": 0.9999489922993906,
+              "ray_feasible": true,
+              "C_mm": 8.142516264557143,
+              "predecessor_rms_mm": 0.8729182972357479,
+              "predecessor_max_mm": 2.2054447425010792
+            }
+          ],
+          "blend": 1.0,
+          "selection_rule": "local feasible candidate with non-increasing native energy and residual, one strictly improved",
+          "elapsed_s": 74.70039547600004
+        }
+      },
+      "candidates": [
+        {
+          "state": {
+            "file": "H150-h010_P-F24-L12x16_serial_s7.5_0a24d5c1e2d3_0008_forward_a37.5000000000_candidate0.npy",
+            "sha256": "54a6f737389cc1010e5ca63151e9eb430fd9d22eff5134017a8d69de35902f6b",
+            "coefficients": 574
+          },
+          "native_U_J": 0.00031655037094456616,
+          "C_mm": 7.1614108608541995,
+          "active_zero": false,
+          "native_orientation_kkt_dual": 0.8261364022401877,
+          "native_critical_tangent": null,
+          "native_stationary": false,
+          "native_stable": false,
+          "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+          "source_perturbation_sign": null,
+          "source_perturbation_mm": null,
+          "predecessor_rms_mm": 0.9427693951573896
+        }
+      ]
     }
   ],
   "numerical_source_transitions": [
