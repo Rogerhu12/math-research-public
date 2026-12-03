@@ -42,7 +42,7 @@ signed3/e957旧h47/400严证失厚；h1/200初管严格过.996275但仍排指定
 
 ## R935共g与持续分工
 
-旧affine Gram .002567/材.01164不冒新Y0。46983700859官返f071170c：J4/J8真实存节点λmin−.05711/−.01177，LC拒绝，curvature空，本批无法定g。5fde/46997806643已官返506ff682：两新G全域严格(.5,2)，degree3态00bc93d1/真LC场24630e5f；原空间节点全时LC Gauss8.47997/Codazzi23.99976/full25.19006未闭，Γ-metricity约2.30e13。下一固定此G直接真实二形校准；没有新XYZ/D/材证。
+旧affine Gram .002567/材.01164不冒新Y0。46983700859官返f071170c：J4/J8真实存节点λmin−.05711/−.01177，LC拒绝，curvature空，本批无法定g。5fde/46997806643已官返506ff682：两新G全域严格(.5,2)，degree3态00bc93d1/真LC场24630e5f；原空间节点全时LC Gauss8.47997/Codazzi23.99976/full25.19006未闭，Γ-metricity约2.30e13。固定此G的18472/f542/8eb4首发：真Kg校准det后，6幂零因子/96幅度只改二形，51弱矩+四真弦；P24/D6空间先清分子，全时30阶节点包络及全柱XYZ Gram独读。最后系数全冻，不重Γ/G；没有全闭XYZ/D/材证。
 完整外域edef28/61126/3fbc首发：直接2e45真Hermite传播重新登记±.11缝；真entropy KKT全顶点→完整有向link/cut环→FE谐H→21整叶全phase的Q与AC及全部正则PL标高容量。逐阶段存态，不重旧网/22fit。PL与光滑真曲面误差分账，a93e1e完整公式已独核main。
 全atlas LC、c6e8/d15弱Gauss预算、13353最小预算、b780有限Codazzi紧性/精确二次式都已main；有限矩非全PDE、负K角损失、时间多项式只能恒定均保留。
 cap真实SL2/全频控制；exact真负肩+mixed环+完整盘及共g；constructive宽真肩/连续rim/实际余环叶；root官读独核、每结论main与小时actual同步。其它R520/H118/H116/H101/Cubic/R940按open继续，不以阶段结束。
