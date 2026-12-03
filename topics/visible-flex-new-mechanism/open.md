@@ -146,3 +146,7 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 ### 2026-12-03：真正新径向材料的两条物理轴与单一正时钟
 
 [共同钟证明](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)从真实Gauss轴推出六个线性位置/半径/时长矩，正密度有限精确修正及满秩局部稠密性；R=.31/b=.21保留条件宏下>.93。5c266/3070/3ff6仅一新输入，含真负扇域、两轴主曲率、所有采样有向经线/纬线必要门、统一H与真实极端新t；全flat g_t/tt从实际m_u恢复。100+70eval/第三层冻结；只消费fd53的95945586与988b9030，不重旧解。通过双轴必要门后仍须求全角两强场/完整嵌入与全时法管。
+
+### 2026-12-03：剩余两项度量有完整局部几何式
+
+[隐式长度图增量](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)给B_q=aH/p、镜轴B=0；H=pCt⊥·k+p′、J=|Ct⊥|²−1。全域|H|≤h、|J|≤j即给|B|≤πh/2和完整Gram谱范数/秩界；需整条轴到点路径，采样非此证。e10dd局部两行Jac与transpose不含角不定积分，仍含λ/λ′两个全纬标量。真实曲率速度公式有双支与ℓ=0退化，主导导数幂零不保证稳定初值推进；全BVP须处理∫aH=0与每纬Δ缩放两种依赖。
