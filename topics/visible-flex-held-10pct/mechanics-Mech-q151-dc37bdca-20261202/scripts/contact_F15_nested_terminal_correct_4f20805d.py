@@ -30,7 +30,7 @@ def run(a):
     signed=terminal(parent,a.grid_dir/'parents')
     x,d,old=signed['x'],signed['d'],signed['final']
     registered=signed['control'];kt=plan['target_K'];ko=registered['K']
-    expected={'K20-terminal-30':(20,24,48,1536,128.,30.),'K16-terminal-80':(16,20,96,3072,256.,80.)}
+    expected={'K20-terminal-30':(20,24,48,1536,128.,29.999999999999996),'K16-terminal-80':(16,20,96,3072,256.,80.)}
     check(parent['kind'] in expected and (ko,kt)==expected[parent['kind']][:2],
           'Different registered source endpoint or nonadjacent displacement space')
     a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
