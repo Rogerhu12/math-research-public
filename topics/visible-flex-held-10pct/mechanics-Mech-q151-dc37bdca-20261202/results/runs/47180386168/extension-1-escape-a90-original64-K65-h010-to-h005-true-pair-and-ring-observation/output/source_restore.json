@@ -1,0 +1,82 @@
+{
+  "actual_roots": {
+    "saddle": {
+      "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+      "role": "saddle",
+      "field": "points/saddle/G5/states/099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6.npz",
+      "x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+      "npz_sha256": "099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6",
+      "full_H_index": "5cf29905d59ef365839e1ea9b8e7c71921b44bb6f05e0929db07e556f83ee6e0",
+      "manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767"
+    },
+    "minimum": {
+      "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+      "role": "minimum",
+      "field": "points/minimum/G5/states/1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e.npz",
+      "x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+      "npz_sha256": "1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e",
+      "full_H_index": "83b0ed7947d772106a621e19377be752dc421a87a89969440ef7e44ee8f01b2e",
+      "manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767"
+    }
+  },
+  "actual_root_witnesses": {
+    "saddle": {
+      "x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 8.881784197001252e-16,
+      "pose_inf": 8.356558854036066e-15
+    },
+    "minimum": {
+      "x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 3.084776138764667e-18,
+      "pose_inf": 7.337862206174203e-15
+    }
+  },
+  "metric": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "identity": "59a601363c4c37b09471bff0404adc0a1b66ec5d5032eed30f3994984ed517fc",
+    "matrix_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+    "material_replay_sha256": "b3a0707876113b04dc3f0da9a601c4d972399679f4444f0ed2c28b37027c5951",
+    "index_sha256": "f203f0fafa5d7dcf61b91714a4e1a0e9f1787c49962d5845af0128c93286ad66",
+    "verified_manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767",
+    "source_reference_replay_relative": 1.598301089529276e-15
+  },
+  "reference_thickness_mm": 0.024,
+  "native_reference_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+  "source_axes": {
+    "3": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    },
+    "5": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    }
+  },
+  "parent_equilibria_or_source_H_recomputed": false
+}

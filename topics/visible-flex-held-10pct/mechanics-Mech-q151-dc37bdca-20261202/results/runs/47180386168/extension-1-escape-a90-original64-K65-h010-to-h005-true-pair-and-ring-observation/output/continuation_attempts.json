@@ -1,0 +1,42 @@
+{
+  "saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66": {
+    "h_mm": 0.005,
+    "from_h_mm": 0.01,
+    "actual_parent_x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+    "target_role": "saddle",
+    "levels": {
+      "G3": {
+        "status": "solved",
+        "stop": {},
+        "x_sha256": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+        "actual_radial_type": "saddle"
+      },
+      "G5": {
+        "status": "solved",
+        "stop": {},
+        "x_sha256": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+        "actual_radial_type": "saddle"
+      }
+    }
+  },
+  "minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3": {
+    "h_mm": 0.005,
+    "from_h_mm": 0.01,
+    "actual_parent_x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+    "target_role": "minimum",
+    "levels": {
+      "G3": {
+        "status": "solved",
+        "stop": {},
+        "x_sha256": "54fc652d1481d746330be80ecbd6c17268123310e4e947240e2ab67107edf6ab",
+        "actual_radial_type": "minimum"
+      },
+      "G5": {
+        "status": "solved",
+        "stop": {},
+        "x_sha256": "54fc652d1481d746330be80ecbd6c17268123310e4e947240e2ab67107edf6ab",
+        "actual_radial_type": "minimum"
+      }
+    }
+  }
+}

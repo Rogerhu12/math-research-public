@@ -1,0 +1,8 @@
+{
+  "common_wall_pair_both_rules": true,
+  "ring_observation": {
+    "status": "observed",
+    "sha256": "c349314cffd308e6c231ee70ad2a2a28b07dfe86fbd4b739d86b2b5883e6756c"
+  },
+  "all_requested_stages_complete": true
+}
