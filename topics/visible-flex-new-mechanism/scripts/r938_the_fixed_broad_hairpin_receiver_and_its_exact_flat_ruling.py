@@ -1,6 +1,7 @@
 """Physical hairpin inlet, fixed broad meridian, and endpoint-constrained radial columns."""
 import numpy as np
 from scipy.integrate import quad, solve_ivp
+from scipy.optimize import brentq
 from scipy.interpolate import BSpline
 from scipy.special import expit, roots_legendre
 
@@ -125,7 +126,10 @@ class Radial:
         cut={0.,.32,.40,.50,LEFT,RIGHT,RIGHT+.08,RIGHT+.18,RIGHT+.26,END}
         for a,L in ((0,.32),(.32,.08),(.50,.08),(RIGHT,.08),(RIGHT+.18,.08)):
             cut.update(a+L*z for z in (.015,.085,.915,.985))
-        # Include every elementary bump/BSpline break, then use an adaptive common ODE for primitives.
+        for j in range(1,n-3):
+            x=brentq(lambda z:float(step(np.asarray(z))-j/(n-3)),.015,.985,xtol=1e-15)
+            cut.update((LEFT*x,RIGHT+(END-RIGHT)*x))
+        # Actual radial spline break preimages are included in the moment quadrature.
         self.cut=np.array(sorted(cut))
         self.left_den=self.integral(lambda s:prof(s)[1]*self.bump(s,.32,.40)[0],0,LEFT)
         self.right_den=self.integral(lambda s:prof(s)[1]*self.bump(s,RIGHT,RIGHT+.08)[0],RIGHT,END)
