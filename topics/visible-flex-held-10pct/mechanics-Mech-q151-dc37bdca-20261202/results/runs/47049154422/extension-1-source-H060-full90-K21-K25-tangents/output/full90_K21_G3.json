@@ -1,0 +1,101 @@
+{
+  "schema": "q151-full90-complete-material-section-tangent-v1",
+  "K": 21,
+  "M": 5,
+  "order": 3,
+  "C_mm": 8.977422205948898,
+  "h_mm": 0.6,
+  "alpha_deg": 90.0,
+  "x_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309",
+  "producer": {
+    "run": "47024586442",
+    "attempt": "1",
+    "case": "source-H060-full90-native-seed-K21-K25",
+    "artifact": "15690975048",
+    "ZIP_SHA256": "db8abccf2d10fa1b76b17165cc451292c42c4b3ed7da165eeed6e599b8fd3b22",
+    "receipt_sha256": "774b94f32867939047f5cdb1dd38c6b679c050373941063deeaa25e6f29c7232",
+    "members": {
+      "nested_full90.json": "fc0e88d8a69e6e25af3449852d77459c4bb9824ad6fef227125d1e1501afb12b",
+      "states/K21_corrected.npz": "a8a1b597419ee402f4cffe73ab5caece4ecfe62226ae16f129591c7eca8584db"
+    }
+  },
+  "producer_document_sha256": "fc0e88d8a69e6e25af3449852d77459c4bb9824ad6fef227125d1e1501afb12b",
+  "checkpoint_sha256": "a8a1b597419ee402f4cffe73ab5caece4ecfe62226ae16f129591c7eca8584db",
+  "numerator": "Complete nonlinear Koiter tangent on all registered fixed-C modes",
+  "denominator": "Natural-state material Koiter Hessian on common 48x128 compact reference integration",
+  "tangent_dimension": 700,
+  "physical_coefficients": 708,
+  "positive_weight_rule": {
+    "order": 3,
+    "nt": 128,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 16,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 2565,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+        "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+        "q_first": 0.0003599334840320824,
+        "q_last": 1.9161652940499445
+      },
+      "cap": {
+        "panels": 16,
+        "nodes": 48,
+        "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+        "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+        "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+        "q_first": 0.0020779369554300747,
+        "q_last": 0.2929220630445699
+      }
+    },
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+  },
+  "reference_min": 0.9999999991165667,
+  "reference_max": 1.00000000008322,
+  "reference_sha256": "870db5c283339fe4902cb10d691d8118d62d67ac92e7daddc03561d6e1a1fb79",
+  "tangent_coordinates_sha256": "9558896825902860f1acc7f34e488c173fd5c68a8eba75dd0b8498986c3f7799",
+  "kernel_sha256": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+  "readback_source_sha256": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+  "complete": true,
+  "status": "assembled",
+  "assembly_helper_sha256": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+  "assembly_kernel": "separable",
+  "stationary_input_projected_inf": 1.0654582825002368e-06,
+  "contract_sha256": "8f0b607b96eacbb369854cb7852918ba3141f9f037ff762eb2dd869e0f99c9e7",
+  "total_chunks": 328,
+  "processed_chunks": 328,
+  "wall_seconds": 89.95021585400002,
+  "analytic_block_probe_peak": 1.250939957515801e-14,
+  "analytic_block_probes": 328,
+  "classification": "positive_on_entire_section",
+  "negative_count": 0,
+  "near_zero_count": 0,
+  "lambda_min": 0.051689658011367635,
+  "lambda_max": 19.741787011316273,
+  "lowest_generalized_eigenvalues": [
+    0.051689658011367635,
+    0.052743013308599894,
+    0.061621750481208014,
+    0.0664244019793104,
+    0.07180552657661914,
+    0.07815826531877916,
+    0.08381140102508755,
+    0.09630430862525294,
+    0.09897808122559447,
+    0.10457212294016835
+  ],
+  "eigenvalues_sha256": "cd86ad2c9c9fb3b341132acbf496c918648a94b3a21a05c0c29da4a4d1a9edcf",
+  "symmetric_H_sha256": "e745224b2266571412db4b2362d1cb4c33de0326381c2bbb01c0813122b0246b",
+  "symmetry_relative_upper_bound": 8.271794935363315e-14,
+  "probe_epsilon": 0.0001,
+  "independent_energy_gradient_FD_relative": [
+    2.91369365194968e-10,
+    1.8254466734336023e-10
+  ],
+  "lowest_pair_relative_residual": 2.8997946235026565e-15
+}

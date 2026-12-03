@@ -1,0 +1,85 @@
+{
+  "schema": "q151-full90-complete-tangent-comparison-v1",
+  "computed_K": [
+    21,
+    25
+  ],
+  "K17_spectrum_available": false,
+  "radial": [
+    {
+      "K": 21,
+      "x_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309",
+      "G3_G5": {
+        "lambda_min": {
+          "coarse": 0.051689658011367635,
+          "fine": 0.05168965801148739,
+          "absolute_difference": 1.1975143099363095e-13,
+          "relative_to_abs_fine": 2.3167386978458566e-12,
+          "passes_2pct": true
+        },
+        "lambda_max": {
+          "coarse": 19.741787011316273,
+          "fine": 19.74178701131629,
+          "absolute_difference": 1.7763568394002505e-14,
+          "relative_to_abs_fine": 8.99795362183786e-16,
+          "passes_2pct": true
+        }
+      },
+      "both_numerically_positive": true,
+      "coarse_negative": 0,
+      "fine_negative": 0
+    },
+    {
+      "K": 25,
+      "x_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c",
+      "G3_G5": {
+        "lambda_min": {
+          "coarse": 0.040033321774999076,
+          "fine": 0.04003332177510148,
+          "absolute_difference": 1.0240419623386288e-13,
+          "relative_to_abs_fine": 2.557973999987996e-12,
+          "passes_2pct": true
+        },
+        "lambda_max": {
+          "coarse": 24.445943957073098,
+          "fine": 24.445943957075237,
+          "absolute_difference": 2.1387336346379016e-12,
+          "relative_to_abs_fine": 8.748828183494634e-14,
+          "passes_2pct": true
+        }
+      },
+      "both_numerically_positive": true,
+      "coarse_negative": 0,
+      "fine_negative": 0
+    }
+  ],
+  "spatial": [
+    {
+      "from_K": 21,
+      "to_K": 25,
+      "fine_space_comparison": {
+        "lambda_min": {
+          "coarse": 0.05168965801148739,
+          "fine": 0.04003332177510148,
+          "absolute_difference": 0.011656336236385907,
+          "relative_to_abs_fine": 0.29116585183384674,
+          "passes_2pct": false
+        },
+        "lambda_max": {
+          "coarse": 19.74178701131629,
+          "fine": 24.445943957075237,
+          "absolute_difference": 4.704156945758946,
+          "relative_to_abs_fine": 0.1924309797166761,
+          "passes_2pct": false
+        }
+      }
+    }
+  ],
+  "physical_reference": "Original 48x128 natural material Hessian, restricted to each fixed-C registered section",
+  "spectrum_SHA256": {
+    "full90_K21_G3.json": "c55a7614d60567b44059ad3c0abf5640472da0fe2aa4e5ba42dab37d41af761b",
+    "full90_K21_G5.json": "8bfda1629041b151309d7f6baa0ca00fc1fa4efd0909891f61f05d072fdc4d68",
+    "full90_K25_G3.json": "0109fb96e95c1493d2707ac0eef3603fb07bd3b83ef3f0c5952538fe4f6fff0d",
+    "full90_K25_G5.json": "a6d5d590ec2fc27ae652f3113b75d81eb50e48f8e4e2f092bfb6fce97d8eea58"
+  }
+}

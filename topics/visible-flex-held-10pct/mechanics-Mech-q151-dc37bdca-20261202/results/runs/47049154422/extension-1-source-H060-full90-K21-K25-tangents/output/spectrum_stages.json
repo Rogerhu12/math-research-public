@@ -1,0 +1,49 @@
+{
+  "producer": "47024586442/1/source-H060-full90-native-seed-K21-K25/15690975048/db8abccf2d10fa1b76b17165cc451292c42c4b3ed7da165eeed6e599b8fd3b22",
+  "stages": [
+    {
+      "K": 21,
+      "order": 3,
+      "returncode": 0,
+      "seconds": 90.39499058700005,
+      "complete": true,
+      "restored_completed": false,
+      "classification": "positive_on_entire_section",
+      "state_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309",
+      "result_sha256": "c55a7614d60567b44059ad3c0abf5640472da0fe2aa4e5ba42dab37d41af761b"
+    },
+    {
+      "K": 21,
+      "order": 5,
+      "returncode": 0,
+      "seconds": 137.028437575,
+      "complete": true,
+      "restored_completed": false,
+      "classification": "positive_on_entire_section",
+      "state_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309",
+      "result_sha256": "8bfda1629041b151309d7f6baa0ca00fc1fa4efd0909891f61f05d072fdc4d68"
+    },
+    {
+      "K": 25,
+      "order": 3,
+      "returncode": 0,
+      "seconds": 94.15427974400001,
+      "complete": true,
+      "restored_completed": false,
+      "classification": "positive_on_entire_section",
+      "state_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c",
+      "result_sha256": "0109fb96e95c1493d2707ac0eef3603fb07bd3b83ef3f0c5952538fe4f6fff0d"
+    },
+    {
+      "K": 25,
+      "order": 5,
+      "returncode": 0,
+      "seconds": 151.50708343399992,
+      "complete": true,
+      "restored_completed": false,
+      "classification": "positive_on_entire_section",
+      "state_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c",
+      "result_sha256": "a6d5d590ec2fc27ae652f3113b75d81eb50e48f8e4e2f092bfb6fce97d8eea58"
+    }
+  ]
+}
