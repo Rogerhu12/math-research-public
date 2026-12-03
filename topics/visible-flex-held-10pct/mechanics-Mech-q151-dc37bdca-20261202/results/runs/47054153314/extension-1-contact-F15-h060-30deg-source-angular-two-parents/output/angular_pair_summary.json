@@ -1,0 +1,21 @@
+{
+  "schema": "q151-F15-angular-512-two-physical-parents-v1",
+  "plan_sha256": "cf04a64a87a91a3135a8c28b30716fe82713ee06bdeae2b402da4532243c2cef",
+  "driver_sha256": "ae633dd7b7216a3240292434aaf3c99d03ca1496bc413712838170818eeb7bd3",
+  "states": {
+    "increasing": {
+      "exit_code": 1,
+      "summary_sha256": "35d5a51f25e8242362e8ffd3603fcbb1c0ebb2fda40bc71d8447d1f4ce1f083d",
+      "stage": "signed_parent",
+      "physical_equilibrium_attempts": 0,
+      "rules": {}
+    },
+    "decreasing": {
+      "exit_code": 1,
+      "summary_sha256": "e2c9b283ea276e497649a714231bf43ef8e121ed80b6f75913debc22dc2f8163",
+      "stage": "signed_parent",
+      "physical_equilibrium_attempts": 0,
+      "rules": {}
+    }
+  }
+}

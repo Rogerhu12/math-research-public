@@ -1,0 +1,89 @@
+{
+  "schema": "q151-F15-held-30-fine-headlines-v1",
+  "stage": "signed_parent",
+  "original": {
+    "run": "47016983500",
+    "case": "local-angles-h060-fixed-free-L2-25to35",
+    "direction": "decreasing",
+    "index": 4,
+    "x_sha256": "a4aac2adcc278e4ceeae9a6d2a9dcab2a137867afb56b4d09e22bd9744df0a2e",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "receipt_sha256": "4e26a2f16e1aff5ba82db9a1fbb1f29db927aab394e9087daaa62672227431f3",
+    "zip_sha256": "bea251ea393b0a50ec7e2f21c7782ab18b8d5e27b961a05a0fe24e907212597f",
+    "member_hashes": {
+      "cycle.json": "1b5ae8ffeb94a6ddfb1f0f7d029dd8ac2431c55462cbfe3ee154667e237bb2ad",
+      "states.npz": "59dea6bc50662817e67bcb550dd96a078ece28795c01b1b68f8aa6ed897483c2",
+      "readback.json.gz": "ea125fc58c0263fb208589c34339bd7a5da792e32fd6fc4b7aeb9642e2ded067"
+    }
+  },
+  "detailed_result_sha256": "a93ed4a39f893256a89cf65c65c8023a008c4326ad75c1a1329491ffe80cd985",
+  "physical_equilibrium_attempts": 0,
+  "original_independent_readback": {
+    "original_pass": false,
+    "failed_items": 1,
+    "worst_original_items": {
+      "equator/exterior_max": {
+        "absolute_difference": 9.71681861793609e-05,
+        "relative_difference": 0.02252379305286407,
+        "passes": false
+      }
+    },
+    "strict_global": {
+      "membrane_J": {
+        "coarse": 0.0034395006933491934,
+        "fine": 0.0034381906023208592,
+        "abs_difference": 1.3100910283342024e-06,
+        "relative_to_fine": 0.0003810408380064387
+      },
+      "bending_J": {
+        "coarse": 0.00963261025025849,
+        "fine": 0.009648221987271301,
+        "abs_difference": 1.56117370128106e-05,
+        "relative_to_fine": 0.0016180947156281065
+      },
+      "shell_J": {
+        "coarse": 0.013072110943607685,
+        "fine": 0.01308641258959216,
+        "abs_difference": 1.430164598447553e-05,
+        "relative_to_fine": 0.0010928622253473703
+      },
+      "middle_min": {
+        "coarse": -0.002304007143578409,
+        "fine": -0.002304176796339781,
+        "abs_difference": 1.696527613718156e-07,
+        "relative_to_fine": 7.362836117493742e-05
+      },
+      "middle_max": {
+        "coarse": 0.0017539682797662883,
+        "fine": 0.0017541848888642793,
+        "abs_difference": 2.1660909799094304e-07,
+        "relative_to_fine": 0.00012348133846437552
+      },
+      "exterior_min": {
+        "coarse": -0.002839851205242254,
+        "fine": -0.0028396756879360465,
+        "abs_difference": 1.7551730620768077e-07,
+        "relative_to_fine": 6.180892661557824e-05
+      },
+      "exterior_max": {
+        "coarse": 0.004314024105589447,
+        "fine": 0.004314422839713857,
+        "abs_difference": 3.987341244092446e-07,
+        "relative_to_fine": 9.24188794707219e-05
+      },
+      "interior_min": {
+        "coarse": -0.004203089309567943,
+        "fine": -0.004203089309567943,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "interior_max": {
+        "coarse": 0.0029808796855770626,
+        "fine": 0.002980944514842883,
+        "abs_difference": 6.482926582021542e-08,
+        "relative_to_fine": 2.174789416489102e-05
+      }
+    }
+  },
+  "rules": {}
+}

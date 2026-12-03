@@ -1,0 +1,89 @@
+{
+  "schema": "q151-F15-held-30-fine-headlines-v1",
+  "stage": "signed_parent",
+  "original": {
+    "run": "47016983500",
+    "case": "local-angles-h060-fixed-free-L2-25to35",
+    "direction": "increasing",
+    "index": 4,
+    "x_sha256": "fc82605dd525b3aec90a36c1bc302f733445499069b1da388ee6d6f2eaed14c6",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "receipt_sha256": "4e26a2f16e1aff5ba82db9a1fbb1f29db927aab394e9087daaa62672227431f3",
+    "zip_sha256": "bea251ea393b0a50ec7e2f21c7782ab18b8d5e27b961a05a0fe24e907212597f",
+    "member_hashes": {
+      "cycle.json": "d13ee86a94e6f7ec0441e9e4dbbbc61af62a3b3046971d252dde7e83f37e29f5",
+      "states.npz": "76253d0b52742a5757baaa5d563746ff91ae873533794764316ab35b87f814f5",
+      "readback.json.gz": "c7754a9e065feb5c94908e238d58b0efc4b923871826f6fdf9a6c7f223e60618"
+    }
+  },
+  "detailed_result_sha256": "dd87c9ac7001dd4fc50415a0d4e083b36fc5c5fb1937bc30c14e07bcb80a6e97",
+  "physical_equilibrium_attempts": 0,
+  "original_independent_readback": {
+    "original_pass": false,
+    "failed_items": 1,
+    "worst_original_items": {
+      "equator/exterior_max": {
+        "absolute_difference": 7.772085362744204e-05,
+        "relative_difference": 0.02200871224824379,
+        "passes": false
+      }
+    },
+    "strict_global": {
+      "membrane_J": {
+        "coarse": 0.007530766843904824,
+        "fine": 0.007525887141686782,
+        "abs_difference": 4.8797022180416955e-06,
+        "relative_to_fine": 0.0006483889707849119
+      },
+      "bending_J": {
+        "coarse": 0.006351136934195372,
+        "fine": 0.0063661987177608655,
+        "abs_difference": 1.5061783565493113e-05,
+        "relative_to_fine": 0.002365899060529276
+      },
+      "shell_J": {
+        "coarse": 0.013881903778100196,
+        "fine": 0.013892085859447647,
+        "abs_difference": 1.018208134745055e-05,
+        "relative_to_fine": 0.0007329411472450683
+      },
+      "middle_min": {
+        "coarse": -0.002664024664442494,
+        "fine": -0.002664029087441299,
+        "abs_difference": 4.422998804883005e-09,
+        "relative_to_fine": 1.660266708698414e-06
+      },
+      "middle_max": {
+        "coarse": 0.0028800952408676254,
+        "fine": 0.002880410257744794,
+        "abs_difference": 3.1501687716879723e-07,
+        "relative_to_fine": 0.00010936528097752244
+      },
+      "exterior_min": {
+        "coarse": -0.002656763155448283,
+        "fine": -0.0026569733661609032,
+        "abs_difference": 2.1021071262014926e-07,
+        "relative_to_fine": 7.911660511820845e-05
+      },
+      "exterior_max": {
+        "coarse": 0.00353755536434606,
+        "fine": 0.0035376747759626025,
+        "abs_difference": 1.1941161654274723e-07,
+        "relative_to_fine": 3.375426632038421e-05
+      },
+      "interior_min": {
+        "coarse": -0.004715447148467884,
+        "fine": -0.004715447148467884,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "interior_max": {
+        "coarse": 0.002997104688061706,
+        "fine": 0.0030192459196419635,
+        "abs_difference": 2.2141231580257402e-05,
+        "relative_to_fine": 0.00733336474389705
+      }
+    }
+  },
+  "rules": {}
+}

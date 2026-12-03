@@ -1,0 +1,307 @@
+{
+  "schema": "q151-F15-held-30-fine-v1",
+  "original": {
+    "run": "47016983500",
+    "case": "local-angles-h060-fixed-free-L2-25to35",
+    "direction": "decreasing",
+    "index": 4,
+    "x_sha256": "a4aac2adcc278e4ceeae9a6d2a9dcab2a137867afb56b4d09e22bd9744df0a2e",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "receipt_sha256": "4e26a2f16e1aff5ba82db9a1fbb1f29db927aab394e9087daaa62672227431f3",
+    "zip_sha256": "bea251ea393b0a50ec7e2f21c7782ab18b8d5e27b961a05a0fe24e907212597f",
+    "member_hashes": {
+      "cycle.json": "1b5ae8ffeb94a6ddfb1f0f7d029dd8ac2431c55462cbfe3ee154667e237bb2ad",
+      "states.npz": "59dea6bc50662817e67bcb550dd96a078ece28795c01b1b68f8aa6ed897483c2",
+      "readback.json.gz": "ea125fc58c0263fb208589c34339bd7a5da792e32fd6fc4b7aeb9642e2ded067"
+    }
+  },
+  "parameters_sha256": "81ebef66da369966586e0a75e03f3655ea6cf83afa3e396470091b6392615ef3",
+  "driver_sha256": "98f2df37f7b7a23773708953c47c0be5d3e3b09c3a278818b0f5173a35821c73",
+  "source_readback": {
+    "raw_original_pass": false,
+    "raw_original_failed": {
+      "equator/exterior_max": {
+        "absolute_difference": 9.71681861793609e-05,
+        "relative_difference": 0.02252379305286407,
+        "passes": false
+      }
+    },
+    "strict_global": {
+      "membrane_J": {
+        "coarse": 0.0034395006933491934,
+        "fine": 0.0034381906023208592,
+        "abs_difference": 1.3100910283342024e-06,
+        "relative_to_fine": 0.0003810408380064387
+      },
+      "bending_J": {
+        "coarse": 0.00963261025025849,
+        "fine": 0.009648221987271301,
+        "abs_difference": 1.56117370128106e-05,
+        "relative_to_fine": 0.0016180947156281065
+      },
+      "shell_J": {
+        "coarse": 0.013072110943607685,
+        "fine": 0.01308641258959216,
+        "abs_difference": 1.430164598447553e-05,
+        "relative_to_fine": 0.0010928622253473703
+      },
+      "middle_min": {
+        "coarse": -0.002304007143578409,
+        "fine": -0.002304176796339781,
+        "abs_difference": 1.696527613718156e-07,
+        "relative_to_fine": 7.362836117493742e-05
+      },
+      "middle_max": {
+        "coarse": 0.0017539682797662883,
+        "fine": 0.0017541848888642793,
+        "abs_difference": 2.1660909799094304e-07,
+        "relative_to_fine": 0.00012348133846437552
+      },
+      "exterior_min": {
+        "coarse": -0.002839851205242254,
+        "fine": -0.0028396756879360465,
+        "abs_difference": 1.7551730620768077e-07,
+        "relative_to_fine": 6.180892661557824e-05
+      },
+      "exterior_max": {
+        "coarse": 0.004314024105589447,
+        "fine": 0.004314422839713857,
+        "abs_difference": 3.987341244092446e-07,
+        "relative_to_fine": 9.24188794707219e-05
+      },
+      "interior_min": {
+        "coarse": -0.004203089309567943,
+        "fine": -0.004203089309567943,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "interior_max": {
+        "coarse": 0.0029808796855770626,
+        "fine": 0.002980944514842883,
+        "abs_difference": 6.482926582021542e-08,
+        "relative_to_fine": 2.174789416489102e-05
+      }
+    },
+    "strict_regional": {
+      "shoulder side of seam/middle_min": {
+        "coarse": -6.67922756293533e-05,
+        "fine": -6.67922756293533e-05,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "shoulder side of seam/middle_max": {
+        "coarse": 0.00010471616702708981,
+        "fine": 0.0001047624258781964,
+        "abs_difference": 4.625885110658449e-08,
+        "relative_to_fine": 0.00044155956411669997
+      },
+      "shoulder side of seam/exterior_min": {
+        "coarse": -0.0001301406782272155,
+        "fine": -0.0001302075427198754,
+        "abs_difference": 6.686449265992135e-08,
+        "relative_to_fine": 0.0005135224216908203
+      },
+      "shoulder side of seam/exterior_max": {
+        "coarse": 0.0001739071712872354,
+        "fine": 0.0001739653274803144,
+        "abs_difference": 5.81561930789972e-08,
+        "relative_to_fine": 0.00033429760930710775
+      },
+      "shoulder side of seam/interior_min": {
+        "coarse": -0.00020330218765930356,
+        "fine": -0.0002033187231180592,
+        "abs_difference": 1.653545875565784e-08,
+        "relative_to_fine": 8.132777199302176e-05
+      },
+      "shoulder side of seam/interior_max": {
+        "coarse": 0.0001339085990431074,
+        "fine": 0.0001340238648285702,
+        "abs_difference": 1.1526578546280637e-07,
+        "relative_to_fine": 0.0008600392595023485
+      },
+      "equator/middle_min": {
+        "coarse": -0.0023004636800551094,
+        "fine": -0.002300463680055293,
+        "abs_difference": 1.8344700758454735e-16,
+        "relative_to_fine": 7.974349222507095e-14
+      },
+      "equator/middle_max": {
+        "coarse": 0.0017514163287832884,
+        "fine": 0.00175141632878335,
+        "abs_difference": 6.158268339717665e-17,
+        "relative_to_fine": 3.5161647396513694e-14
+      },
+      "equator/exterior_min": {
+        "coarse": -0.0028292554069002055,
+        "fine": -0.0028379857579608875,
+        "abs_difference": 8.730351060682023e-06,
+        "relative_to_fine": 0.0030762490742571027
+      },
+      "equator/exterior_max": {
+        "coarse": 0.004216855919409961,
+        "fine": 0.004314024105589322,
+        "abs_difference": 9.71681861793609e-05,
+        "relative_to_fine": 0.02252379305286407
+      },
+      "equator/interior_min": {
+        "coarse": -0.004202182792521937,
+        "fine": -0.004202182792521936,
+        "abs_difference": 8.673617379884035e-19,
+        "relative_to_fine": 2.0640742700006567e-16
+      },
+      "equator/interior_max": {
+        "coarse": 0.0029310140651204863,
+        "fine": 0.0029789731685210975,
+        "abs_difference": 4.7959103400611186e-05,
+        "relative_to_fine": 0.01609920623233419
+      },
+      "cap side of seam/middle_min": {
+        "coarse": -6.689123224192932e-05,
+        "fine": -6.689123224192932e-05,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "cap side of seam/middle_max": {
+        "coarse": 8.630308738060136e-05,
+        "fine": 8.639331261971118e-05,
+        "abs_difference": 9.022523910981461e-08,
+        "relative_to_fine": 0.0010443544340864776
+      },
+      "cap side of seam/exterior_min": {
+        "coarse": -0.00013019036072390395,
+        "fine": -0.0001302289096794247,
+        "abs_difference": 3.854895552074522e-08,
+        "relative_to_fine": 0.0002960092011492568
+      },
+      "cap side of seam/exterior_max": {
+        "coarse": 0.0001587454316739262,
+        "fine": 0.0001587454316739262,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "cap side of seam/interior_min": {
+        "coarse": -0.00020330218765862333,
+        "fine": -0.00020340260814875205,
+        "abs_difference": 1.004204901287214e-07,
+        "relative_to_fine": 0.0004937030603623433
+      },
+      "cap side of seam/interior_max": {
+        "coarse": 0.00013470058478181815,
+        "fine": 0.0001347286072441364,
+        "abs_difference": 2.8022462318253935e-08,
+        "relative_to_fine": 0.00020799192459160164
+      },
+      "near pole/middle_min": {
+        "coarse": -2.115415440223861e-05,
+        "fine": -2.1154252752378605e-05,
+        "abs_difference": 9.835013999628635e-11,
+        "relative_to_fine": 4.64918998309821e-06
+      },
+      "near pole/middle_max": {
+        "coarse": 1.0512112150030707e-05,
+        "fine": 1.0512112150030707e-05,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "near pole/exterior_min": {
+        "coarse": -9.784686064033287e-05,
+        "fine": -9.784686064033287e-05,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "near pole/exterior_max": {
+        "coarse": 0.00013989112548810405,
+        "fine": 0.00013989115257001799,
+        "abs_difference": 2.7081913941224764e-11,
+        "relative_to_fine": 1.935927572522486e-07
+      },
+      "near pole/interior_min": {
+        "coarse": -0.0001501402068366027,
+        "fine": -0.0001501402068366027,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "near pole/interior_max": {
+        "coarse": 8.727157972665841e-05,
+        "fine": 8.727157972665841e-05,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "plus contact neighborhood/middle_min": {
+        "coarse": -0.0001660178575071795,
+        "fine": -0.0001660178575071795,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "plus contact neighborhood/middle_max": {
+        "coarse": 0.00011478577818001826,
+        "fine": 0.00011482788564916334,
+        "abs_difference": 4.2107469145084755e-08,
+        "relative_to_fine": 0.0003667007269796538
+      },
+      "plus contact neighborhood/exterior_min": {
+        "coarse": -0.0013502427768570886,
+        "fine": -0.0013502427768570886,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "plus contact neighborhood/exterior_max": {
+        "coarse": 0.00021339787261918073,
+        "fine": 0.00021339787261918073,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "plus contact neighborhood/interior_min": {
+        "coarse": -0.00019481349380730771,
+        "fine": -0.00019506529458667075,
+        "abs_difference": 2.5180077936303434e-07,
+        "relative_to_fine": 0.0012908538133171357
+      },
+      "plus contact neighborhood/interior_max": {
+        "coarse": 0.0012074210958302745,
+        "fine": 0.0012148561090029836,
+        "abs_difference": 7.435013172709098e-06,
+        "relative_to_fine": 0.006120077198945738
+      },
+      "minus contact neighborhood/middle_min": {
+        "coarse": -0.00016601790144141014,
+        "fine": -0.00016601790144141014,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "minus contact neighborhood/middle_max": {
+        "coarse": 0.00011478513566111654,
+        "fine": 0.0001148272234883926,
+        "abs_difference": 4.208782727606157e-08,
+        "relative_to_fine": 0.00036653178573386
+      },
+      "minus contact neighborhood/exterior_min": {
+        "coarse": -0.0013502427331772862,
+        "fine": -0.0013502427331772862,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "minus contact neighborhood/exterior_max": {
+        "coarse": 0.00021339768704394186,
+        "fine": 0.00021339768704394186,
+        "abs_difference": 0.0,
+        "relative_to_fine": 0.0
+      },
+      "minus contact neighborhood/interior_min": {
+        "coarse": -0.0001948139027446114,
+        "fine": -0.00019506570756679857,
+        "abs_difference": 2.51804822187161e-07,
+        "relative_to_fine": 0.0012908718058551251
+      },
+      "minus contact neighborhood/interior_max": {
+        "coarse": 0.0012074206976709057,
+        "fine": 0.0012148556674044606,
+        "abs_difference": 7.434969733554914e-06,
+        "relative_to_fine": 0.0061200436669482956
+      }
+    }
+  },
+  "stage": "signed_parent",
+  "physical_equilibrium_attempts": 0,
+  "rules": {}
+}
