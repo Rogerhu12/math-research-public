@@ -71,7 +71,7 @@ def exact_curvature(p,knots,c,L,diam,depth=8):
             a,b,*data,j=stack.pop();leaves+=1
             if min(min(z) for z in data)>0:continue
             mid=[split(z,F(1,2)) for z in data]
-            if any(z[0][-1]<=0 for z in mid):
+            if any(z[0][-1]<0 for z in mid):
                 code='violated';witness=str((a+b)/2);break
             if j==depth:code='unresolved';continue
             m=(a+b)/2
