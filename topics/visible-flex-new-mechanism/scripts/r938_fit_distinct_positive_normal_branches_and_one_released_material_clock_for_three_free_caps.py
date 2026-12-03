@@ -457,7 +457,11 @@ def main():
         edges=stable_rule(C,D[0].turns,[d.eta for d in D])
         rad=Radial(C,D[0].turns,edges,opt['clock_modes'],opt['clock_order'])
         wx,ww=free.gp(edges,opt['work_order'])
-        work=[d.grid(wx,free.ang_grid(d.wa,opt['work_angles']),ww) for d in D]
+        work=[]
+        for i,g in enumerate(D):
+            work.append(g.grid(wx,free.ang_grid(g.wa,opt['work_angles']),ww))
+            doc['stages'].append(dict(phase=i,transport_work_cells=len(wx),angular_tree_source_checks=g.data.source_read))
+            save()
         fam=Family(rad,work,opt)
         zero=np.zeros(fam.size)
         c,z,reps=fam.residual(zero,True)
@@ -476,6 +480,25 @@ def main():
         for k,g in enumerate(D):
             f=g.grid(hx,free.ang_grid(g.wa,opt['held_angles']),ww);H=wr[k]['H']
             r=f.scan(zz[k],clock,H);hr.append(f);hrep.append(r);rec=results(f,r)
+            endpoint=g.grid(np.array([0.,1.]),f.a,np.ones(2))
+            A,Ax,j,P,Y,Ya=endpoint.chart(zz[k])
+            ve,vx,pp,dd,_=clock(endpoint.x);pB=pp[-1];vB=ve[-1]
+            rb=np.sqrt((1-Y[-1])*(1+Y[-1]));phi=vB*A[-1]-P[-1]
+            cs=np.cos(phi);sn=np.sin(phi)
+            bvec=-Y[-1,:,None]*endpoint.er+rb[:,None]*endpoint.ez
+            ea=cs[:,None]*endpoint.et+sn[:,None]*bvec
+            fa=-sn[:,None]*endpoint.et+cs[:,None]*bvec
+            Nc=rb[:,None]*endpoint.er+Y[-1,:,None]*endpoint.ez
+            trace=endpoint.target;ce=trace[0,1]/g.cap.P;cf=trace[1,0]
+            cn=np.cross(ce,cf);cn/=np.linalg.norm(cn,axis=-1)[:,None]
+            LF=rb*cs+Ya[-1]/rb*sn;MF=-rb*sn+Ya[-1]/rb*cs
+            ell=LF/(pB*j[-1]);mixed=MF/(pB*j[-1]);n=(vx[-1]*j[-1]*cs/rb-Ax[-1]*MF/j[-1])/(pB*dd[-1])
+            capshape=np.stack((-polar.dot(cn,trace[0,2])/g.cap.P**2,-polar.dot(cn,trace[1,1])/g.cap.P,
+                              -polar.dot(cn,trace[2,0])))
+            rec['endpoint_frame_e_f_N_errors']=np.max(np.linalg.norm(np.stack((ea-ce,fa-cf,Nc-cn)),axis=-1),axis=1).tolist()
+            rec['actual_disk_minus_bridge_second_form']=np.max(abs(capshape-np.stack((ell,mixed,n))),axis=1).tolist()
+            rec['true_waist_j_error']=float(abs(j[0]-(1+g.wa.inverse(f.a)[1])).max())
+            rec['finite_branch_source_read']=g.data.source_read
             tag=f'phase-{k}';fp=out/(tag+'-new-whole-normal-field.npz')
             np.savez_compressed(fp,**{n:r[n] for n in ('x','s','p','v','vx','d','A','Ax','j','Y','Yalpha','P','T','op','U','M','normE','gap')},
                   alpha=f.a,H=H,moments=r['moments'],controls=zz[k])
