@@ -1,12 +1,12 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 06:15 UTC，尚无同一个闭族通过全部条件。** 已有精确同度量且可很厚的小幅闭族，也已有能实现宏观材料运动和整像改变的闭环面。当前缺的是把宏观运动、规定厚度和固定度量落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 06:24 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
 | 缺口 | 核销所需证据 | 目前达到的位置 |
 |---|---|---|
-| **1. 同一个宏观闭族的全时几何** | 在同一个紧致、连通、无边界材料面上，给出对 $t\in[0,1]$ 在 $C^2$ 中连续的嵌入族。用其自身的 $D=\operatorname{diam}F_0(M)$，证明或按题意检查 $\delta_{\rm mat}\ge0.3D$、$\delta_{\rm E}>0$、$\inf_t\operatorname{reach}F_t(M)\ge0.1D$。两种配准均允许反射和平移。 | 环面路线已能把真带的材料证书接到闭面运动，并用五个可辨标记使整像改变；移植后整个闭面的定量 reach 仍缺。Hu 路线已给足厚度、同度量和非全等，量出的材料幅度仍小。 |
+| **1. 同一个宏观闭族的全时几何** | 在同一个紧致、连通、无边界材料面上，给出对 $t\in[0,1]$ 在 $C^2$ 中连续的嵌入族。用其自身的 $D=\operatorname{diam}F_0(M)$，证明或按题意检查 $\delta_{\rm mat}\ge0.3D$、$\delta_{\rm E}>0$、$\inf_t\operatorname{reach}F_t(M)\ge0.1D$。两种配准均允许反射和平移。 | **这项几何存在性单独已证**：近跑道形标记球族全时 reach 和宏观位移对最大时刻直径都过门，并有 $\delta_{\rm E}>0$；该族的固定度量误差过大。真 Frenet 环面是另一对象，其定量 reach 仍开。 |
 | **2. 在缺口 1 同一材料和整个时间区间上的度量** | 指定一个正定 $g$。在全 $M\times[0,1]$ 上相对 Gram 的算子范数最大值 $\le10^{-6}$，且固定该 $g$、几何参数与时间范围，细化空间、频率和时间后误差持续降至机器精度或求解容差。解析路线可直接证明 $F_t^*e=g$。 | 环面有同一实体上的全补环域判据；球帽有固定材料的真实负曲率入口和某些精确局部段。两路线都没有把一个合格的整体等距解接到缺口 1。 |
 | **3. 交付同一解** | 公开可复现脚本、固定参数、各层全域误差及全时嵌入和 reach 检查、若干不同 $t$ 的整面网格（每个小于 5 MB），交代数值结论离严格存在还有什么。 | 现有工件分别对应局部带、不同试验载体或不达标闭族。请在 1、2 指向同一个对象后生成并关联整套交付。 |
 
@@ -18,9 +18,9 @@
 
 第一次完整新肩保留原解析外皮，19,392 个真实材料地址的最大主曲率绝对值为 6.23495，2,588 个超出设计阈值 $10/D_*$，其中 $D_*$ 是直径上界。这个结果缩小了形状设计范围；全肩、近法弦、以及最终全时 reach 仍要在同一实体核验。另一经改形的环面，其有限元全补域目标 $J=3.59236$，边界测试也未通过。新肩尚无与之对应的同度量改善证据。继续细分某一肩的失败情形不会单独核销第 1 或 2 项。[新肩实返](notes/actual-single-rounded-ruling-shoulder-on-the-original-entropy-exterior.md) · [全补域泛函及边界条件](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
 
-这一路的**一个充分目标**是找到一个带已证真开领、双螺旋标记走廊、宏幅和严格全局厚度余量的闭载体，使自由内在圆作用在真带上等于所需相移。只需一个这样的静态嵌入。对非分离中心圈切出的补环域，已有判据要求调和函数的 $Q=|\nabla H|^2$ 沿水平圈恒定、两个真实边圈的通量及标号匹配，并满足文中正则性与跨缝延拓条件；随后横向周期可按同一坐标粘合。若一个固定外皮开片本身排除这种圆作用，应放开该外片或换度量。顶点曲率峰和单网格的 $J>0$ 都不足以断定任何新载体无解。题面本身允许无圆作用的真正等距路径。[全补域判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
+这一路的**一个充分目标**是找到一个带已证真开领、双螺旋标记走廊、宏幅和严格全局厚度余量的闭载体，使自由内在圆作用在真带上等于所需相移。只需一个这样的静态嵌入。对非分离中心圈切出的补环域，已有判据要求调和函数的 $Q=|\nabla H|^2$ 沿水平圈恒定、两个真实边圈的通量及标号匹配，并满足文中正则性与跨缝延拓条件；随后横向周期可按同一坐标粘合。保留旧解析外皮时，存在一个能决定是否应换对象的全局检验。设原皮为连通解析正则面，内在二形式 $\Omega=dK\wedge d(|\nabla K|^2)$ 若在其任一真点非零，就不可能在任何非空开片恒零；而自由内在等距圆作用在保留的开片内必须同时保存这两个标量，迫 $\Omega=0$。因此一份非零真点证书能排除**保留任一原外皮开片**的自由圆作用方案，允许在验证点附近换皮也不能避开。此处只用不变量的必要性；尚无该真点证书，也不排改变整个外皮或不经圆作用的路径。单网格的 $J>0$ 与曲率峰都不提供这份证明。[Kruglikov §3, Thm. 1 及 Remark 1](https://doi.org/10.1016/j.geomphys.2008.03.005) 题面本身允许无圆作用的真正等距路径。[全补域判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
 
-**闭球面与完整帽。** 另一充分目标是把近跑道形的非轴对称真腰带闭成一个光滑到两极的嵌入球面，其固定度量具有纬向等距作用，并在这个完整非轴初态自身的 $D$ 下保足厚度和材料相移；五个标记可使整像改变。也可直接构造一族真实改变形状的同度量帽。现有真负段与重置积分窗缩短了到达合法帽入口的工作，仍须在同一个 $p$ 下完成全角匹配、极点正则、嵌入和全局正常管。原旋转参考的 $D$ 与 reach 只属于该参考。在 9ce 已证真负口的实际位置和二阶导数固定后，原正转、缩锥、球尾续接现已排除一切 $C^2$ 等距浸入；证明无需预设镜像对称、嵌入或 reach。这删去了一个完整尾部候选。允许后段改变 $p''$ 符号的方案须重新冻结一个共同 $p$，尚未核销完整帽。[单静态帽的充分目标](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) · [含两极的单态方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md) · [9ce 原尾的严格排除](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md) · [当前真实入口与限定](open.md)
+**闭球面与完整帽。** 近跑道形几何载体已经闭合：未标记球面 $D<3.05$、reach $\ge0.34$，四分之一相位的材料见证 $>1$；五标后同一真实闭族有 $\delta_{\rm E}>0$、$\delta_{\rm mat}>0.3D_*$、全时 reach $>0.1D_*$，$D_*=\max_t\operatorname{diam}F_t(M)$。同一族的一根材料切向在两个相位的平方长度相对较大者改变 $>0.0135$。若两者均与任一固定 $g$ 相差至多 $\varepsilon g$，则这项相对改变至多 $2\varepsilon/(1+\varepsilon)$，故该族也不能靠改选一个中间 $g$ 达标。真正待解的是保住这些几何余量时，重造整肩和两极的度量；或者直接找到另一条真正改变形状的等距路径。现有真负段与重置积分窗缩短了到达合法帽入口的工作，仍须在同一个 $p$ 下完成全角匹配、极点正则、嵌入和全局正常管。原旋转参考的 $D$ 与 reach 只属于该参考。9ce 的原窄 oval 一旦用作**初态**，本身已失败：其真实支撑为圆半径 $0.24$ 加上半轴 $1,0.035$ 的椭圆之 $c$ 倍，$1.189<c<1.195$。故全体 $D\ge2(0.24+c)>2.858$，真腰主曲率半径在长轴尖端 $0.24+c(0.035)^2<0.24147<0.1D$。若仍用这个 oval 作终态，须从直径较小的初态给出同一 $g$ 的整段路径；两幅静态的半弦相对旋转参考 $D$ 过 $0.3$，并不给这条路径。较宽腰或近跑道形是需另验的替代初态。[原 oval 的真实归一](results/R938-a-fixed-true-negative-oval-outlet-and-the-complete-reset-angular-window.md) 在 9ce 已证真负口的实际位置和二阶导数固定后，原正转、缩锥、球尾续接现已排除一切 $C^2$ 等距浸入；证明无需预设镜像对称、嵌入或 reach。这删去了一个完整尾部候选。允许后段改变 $p''$ 符号的方案须重新冻结一个共同 $p$，尚未核销完整帽。[单静态帽的充分目标](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) · [含两极的单态方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md) · [9ce 原尾的严格排除](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md) · [当前真实入口与限定](open.md)
 
 ## 两种不要求从旋转参考连续变到新初态的整体机制
 
