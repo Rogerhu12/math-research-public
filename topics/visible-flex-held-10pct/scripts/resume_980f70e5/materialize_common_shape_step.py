@@ -34,6 +34,8 @@ def main():
         for m,w in words.items():raw[side][modes.index(int(m))]=w
     signature=lambda q:[q['R_hex'],q['W_hex'],q['z_mean_hex'],q['odd'],q['even'],q['x_odd_cos_hex'],q['y_odd_sin_hex'],q['z_even_cos_hex']]
     assert sha(encode(signature(raw)))==shared['canonical_sha256']==cap['complete_cartesian_words_sha256']
+    if 'raw' in model:
+        assert model['raw']==shared['canonical_sha256'], 'Linear model belongs to another original curve'
     row=model['candidates'][a.candidate]
     x=[a.fraction*z for z in row['coordinates']]
     columns,units=model['mode_order'],model['units']
@@ -53,7 +55,7 @@ def main():
     ns=copy.deepcopy(shared)
     ns['parent_canonical_sha256']=shared['canonical_sha256']
     ns['canonical_sha256']=identity
-    ns['direction']={'origin':'0d6f original K32/440 and cap 1152x256, 72 common raw and six polar columns',
+    ns['direction']={'origin':'recorded common raw and polar direction at '+shared['canonical_sha256'],
                      'model_sha256':sha(a.model.read_bytes()),'candidate':a.candidate,'fraction':a.fraction,
                      'modes':columns,'units':units,'coordinates':x[6:],'polar_coordinates':x[:6],
                      'status':'trial words; require actual original nonlinear returns on both sides'}
