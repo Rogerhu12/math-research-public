@@ -1,0 +1,99 @@
+{
+  "schema": "q151-actual-a30-K21-source-G3-G5-receipt-v1",
+  "producer": "47077499725/1/fold-source-a30-K21-actual-native-G3-G5/15705067330/6916589b987a8c30d93a7b9bf3da57a35a5ef76eec956bc3b9cace37a902afdc",
+  "source_sha": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
+  "source_script_sha256": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+  "receipt_sha256": "a921853791374ce4a66f65cbced86028883bb5dfa32a5046fcdd921fe49b08ec",
+  "pair_document_sha256": "6559955bb0a34f411ee155702c56e1580c12c385abaa2b572bb5f21fba0aa53b",
+  "source_plan_sha256": "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+  "original_control_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "native_reference_h_mm": 0.05,
+  "h_mm": 0.038172939410668454,
+  "C_mm": 8.016104225575829,
+  "C_over_C0": 0.8929182611311239,
+  "actual_natural_C_mm": 8.977422205948898,
+  "same_source_field": true,
+  "centers": {
+    "G3": {
+      "status": "solved",
+      "x_sha256": "fea8f2538bb8b1cd0d521e7b8239bb3b15d8f260e72107051504306ec4882205",
+      "checkpoint_file": "G3/states/bbb67414f53a3aaba678c4b76463769c66eed55fa47117bfbd0390ba2dad5ee0.npz",
+      "checkpoint_sha256": "bbb67414f53a3aaba678c4b76463769c66eed55fa47117bfbd0390ba2dad5ee0",
+      "progress_sha256": "227855e9fb34fb0f8c47166470859892d6d7ab702a46f368f7eff32a8e5db75d",
+      "projected_inf": 2.2460405729837936e-9,
+      "force_N": 8.035600413801997e-9,
+      "relaxed_radial_force_N": 1.050839966723782e-9,
+      "curvature_N_per_mm": 2.861111897495358e-9,
+      "fixed_section_dimension": 700,
+      "physical_dimension": 708,
+      "lambda_min": 0.11563219774642229,
+      "lambda_max": 5.185473433798217,
+      "positive_fixed_section": true,
+      "dr_dh": 0.07045444767867633,
+      "dk_dC": 0.0017766584570711949,
+      "fold_rank_resolved": true
+    },
+    "G5": {
+      "status": "solved",
+      "x_sha256": "fea8f2538bb8b1cd0d521e7b8239bb3b15d8f260e72107051504306ec4882205",
+      "checkpoint_file": "G5/states/c7cbca3569de9548941f4828205463410930c12586ecf1ec7f0a1d396ffbe575.npz",
+      "checkpoint_sha256": "c7cbca3569de9548941f4828205463410930c12586ecf1ec7f0a1d396ffbe575",
+      "progress_sha256": "4d4db19e7ad5deff78bb864f3a755bb55dcd6d0a406c5dc1d67be8fe8a22a7d2",
+      "projected_inf": 2.23821249435794e-9,
+      "force_N": 8.03559486637316e-9,
+      "relaxed_radial_force_N": 1.0508131282000669e-9,
+      "curvature_N_per_mm": 2.861692286510206e-9,
+      "fixed_section_dimension": 700,
+      "physical_dimension": 708,
+      "lambda_min": 0.11563219773940552,
+      "lambda_max": 5.185473433731111,
+      "positive_fixed_section": true,
+      "dr_dh": 0.07045444767329447,
+      "dk_dC": 0.001776658457702353,
+      "fold_rank_resolved": true
+    }
+  },
+  "G3_G5_comparisons": {
+    "energy_J": {
+      "G3": 0.000012747520771742319,
+      "G5": 0.000012747520775897353,
+      "relative_to_G5": 3.259483783899038e-10
+    },
+    "membrane_J": {
+      "G3": 0.0000010340729377292002,
+      "G5": 0.0000010340729374882558,
+      "relative_to_G5": 2.330052768447516e-10
+    },
+    "bending_J": {
+      "G3": 0.00001171344783401312,
+      "G5": 0.000011713447838409097,
+      "relative_to_G5": 3.752932006086924e-10
+    },
+    "mid_abs": {
+      "G3": 0.00011890561652906672,
+      "G5": 0.00011890673665472225,
+      "relative_to_G5": 0.0000094202034892679
+    },
+    "exterior_abs": {
+      "G3": 0.00034170789854285407,
+      "G5": 0.00034171025416856755,
+      "relative_to_G5": 0.000006893634840460897
+    },
+    "interior_abs": {
+      "G3": 0.0003289171825797123,
+      "G5": 0.00032893632127756406,
+      "relative_to_G5": 0.00005818359546752204
+    }
+  },
+  "maximum_primary_radial_relative": 0.00005818359546752204,
+  "independent_source_rule_center_qualified": true,
+  "original_native_field_recomputed": false,
+  "displacement_space_convergence_verified": false,
+  "source_side_brackets_verified": false,
+  "scope": "Actual source-rule K21 fold center at alpha30. The original K25 native fold uses 64 rings and cannot directly be its same-control spatial neighbor. This does not supply a converged critical thickness or re-rooted source side branches."
+}
