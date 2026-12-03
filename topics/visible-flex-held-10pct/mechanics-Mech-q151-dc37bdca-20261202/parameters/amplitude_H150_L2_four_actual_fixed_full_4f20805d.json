@@ -1,0 +1,47 @@
+{
+  "schema": "q151-same-material-signed-L2-fixed-path-requests-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "routes": [
+    {
+      "degree": 30,
+      "history": "from-full",
+      "indices": [
+        0
+      ]
+    },
+    {
+      "degree": 45,
+      "history": "from-full",
+      "indices": [
+        0
+      ]
+    },
+    {
+      "degree": 60,
+      "history": "from-full",
+      "indices": [
+        0
+      ]
+    },
+    {
+      "degree": 90,
+      "history": "from-full",
+      "indices": [
+        0
+      ]
+    }
+  ],
+  "incoming": {},
+  "scope": "Recover each registered source-size K17 full-amplitude member and extend only into its own L2 physical section. The natural A at zero angle and the H150 h=.6 case were already evaluated. Zero and 30-degree phase states remain in the prior signed calculation. Quadrature, adjacent displacement spaces and deformed stability are separate checks."
+}
