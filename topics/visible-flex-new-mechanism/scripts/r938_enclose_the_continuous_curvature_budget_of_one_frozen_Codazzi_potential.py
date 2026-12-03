@@ -132,8 +132,9 @@ class Waist:
         return self.b+(self.hi_k-self.b)*(arb(1)/2-q/(2*self.mass))
 
 
-def radial_cells(definition,parts):
-    t=[asq(a) for a in definition["t"]];mer=ExactMeridian(*definition["controls"])
+def radial_cells(definition,parts,meridian=None):
+    t=[asq(a) for a in definition["t"]]
+    mer=ExactMeridian(*definition["controls"]) if meridian is None else meridian
     if t[0]!=0 or t[-1]>mer.T:raise ValueError("Different terminal time")
     cuts=set()
     for a,b in zip(t[:-1],t[1:],strict=True):
@@ -168,7 +169,7 @@ def time_polynomial_matrix(definition):
     return arb_mat([list(r) for r in zip(*cols,strict=True)])
 
 
-def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=2048,bits=120,on_block=None):
+def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=2048,bits=120,on_block=None,*,meridian=None):
     """Enclose every t,u in this frozen definition, retaining a rational upper.
 
     Spatial first-order boxes and radial product ranges converge under joint
@@ -183,7 +184,7 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
         raise ValueError("Missing true clamped initial potential")
     previous=ctx.prec;ctx.prec=bits
     try:
-        time=radial_cells(definition,parts_per_cell)
+        time=radial_cells(definition,parts_per_cell,meridian)
         matrix=time_polynomial_matrix(definition);k=[int(x) for x in definition["mode"]]
         if k!=list(range(0,k[-1]+1,2)):raise ValueError("The material symmetry differs")
         waist=Waist(density_panels)
