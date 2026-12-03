@@ -4,15 +4,15 @@
 
 ## 规则、读取与恢复
 
-已全文读根/题README、授权及母题、H/log/open/notes；后续只读双README变更。原blob：根 **7995ed481ede27c17bd5bc67b80604612403a328**，题 **97184886944bc839ebc52d95162523125f9608c8**，私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。私QUEUE **e79e7f448b3832f57f5e4c7a843a188ee1858205**仍本会话/12-02进行中。
+已全文读根/题README、授权及母题、H/log/open/notes；后续只读双README变更。原blob：根 **b9484a599d60e395cafa7258690df32bca330fc2**（05:46读新增第18条），题 **97184886944bc839ebc52d95162523125f9608c8**，私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。私QUEUE **e79e7f448b3832f57f5e4c7a843a188ee1858205**仍本会话/12-02进行中。
 
-本机最后成功实际pull/read **c7e2bd733c03ae3f64aebdaae3e57c6fe2bb0202**；终端成功push最后2417cd7d。03:30起明确unavailable，**05:30:44 UTC实际pull重试仍因无环境失败**。当前API规则读头 **a9a8550210ab603c7856f35b76a5ce78d3f740e8**，双原blob；API不冒本机pull。接口逐文件blob守卫，冲突读新头合并重试。
+本机最后成功实际pull/read **c7e2bd733c03ae3f64aebdaae3e57c6fe2bb0202**；终端成功push最后2417cd7d。03:30起明确unavailable，**05:30:44 UTC实际pull重试仍因无环境失败**。当前API规则读头 **b2947a6742646ac46942b348e3e79d5567b3ab11**，根仅新增第18条、题无差；API不冒本机pull。接口逐文件blob守卫，冲突读新头合并重试。
 
 云真pull/read新头（均双规空差，非本机pull）：R292 **3fa48da1a5eb5bc1b0bd4a8fa7bc3af504b50bd9**@04:20:02、**d47f4f4bf82b28ec28836b6e573badb3d5e8d53c**@04:50:03；R291肩 **27affdc31de9fa0db35d454227aedb0f3a2e31ac**@05:06:27；帽 **9abbe43e7a0e879cc7720e9153e993ac58258718**。新云真读852841fe78610abb6a17cbed0f2d4f55de7cdacb（R290）、4e9425af4e8cf1b8fc35b1fb572f52db7fb1ad8a@05:35:42（134模型）亦双规空差。此前读头保在[05:07完整H](https://github.com/Rogerhu12/math-research-public/blob/8a66975c435bad0325c9873a3dfea444141ca96c/topics/visible-flex-held-10pct/HANDOFF.md)及各R。
 
 根部分clone **/workspace/scratch/4d0141167f63/held10-public-active**，工作检查点 **/workspace/scratch/4d0141167f63/held10-work**。未推根分支最后观察1f264dd63c；恢复先保未推对象再真pull --rebase，合并接口保存文件，不reset。/tmp不放git；0245/0247/0325/0328逐SHA缓存清单保留，/home/agent若失按工件恢复。
 
-能执行就至少每小时真实pull；每次比双README，有变只读差立即照做、记头。non-FF立即真pull --rebase再推，不能因并发改API。H<10KB、各MD<100KB、题<200MB；生成数组/网格/逐格证只Actions工件，不放git/Release。每条结论即推。token仅CLI/env。后续子代理须显式gpt-6.2-astra/ultra。
+能执行就至少每小时真实pull；每次比双README，有变只读差立即照做、记头。non-FF立即真pull --rebase再推，不能因并发改API。H<10KB、各MD<100KB、题<200MB；生成数组/网格/逐格证只Actions工件，不放git/Release。每条结论即推。token仅CLI/env。后续子代理须显式gpt-6.2-astra/ultra。按新第18条，**history_v4即日起专职global**：准确命题GAPS、完成门/对象/存在路线审视、其他会话/课题/外文献及本题issue互通；原716局部帽归根，geometry仍管桥，runs仍管原回代。
 
 ## 固定目标和最好完整闭族
 
@@ -40,10 +40,7 @@ truepartition **77aa158f9d8c51b08b88e341474cf4426fbf4f5120d51c5eee5042ffbc41720d
 metricrows cdf8fc1d、geometryrows f211ec91，完整SHA见R292/manifest。
 云1356+224+160+512项核验通过；日志/上传与元数据摘要一致，未本机另解压。
 
-新同角盒曲率消费源6e3c2035/driver2aa168f7已推，保冻结446/30c。
-**47042830611**已排队消费上述已付6分子/真实body/partition，128全角闭盒；
-不重算原残差/原场。必须保原全局分子归一化ε才作Bernstein角导，四状态仍全圆传播；
-p.error一般C0球不得微分。0504 note详证。geometry另提出同盒2×2准确特征值上界可继续收紧，尚未接入此已排队版本。
+同盒曲率新源381bcfd3/driver2aa168f7，冻结446/30c不变。准确2×2谱界已1155双侧PSD+512收缩核验；旧47042830611明确无steps后取消，新47044440184仍queued，须按新第18条更新规则基线。只消费已付6分子/原body/partition，不重算原残差；必须保原全局归一化ε，四状态全圆传播，C0球不得微分，见0504 note。
 
 ## R288：实际位置、半径和支持继续
 
@@ -83,13 +80,9 @@ root待读R291全文新段；该号归runs，R290归history，R292归root。
 
 ## 各候选自身全帽与新精化
 
-R285已读至§10：同5d3a全部626有号传播/中心化接口/新桥后整帽<**1.033764e−10**；
-support>1.1823951047、radius<1.27792199、标后K<3.3264。
-47035990933/artifact15687491763，ZIP79ebbd17。同环估计收紧与新选宽桥分记，未计新整族层。
+R285已读至§10：5d3a自己的整帽<**1.033764e−10**，support>1.1823951047、radius<1.27792199、标后K<3.3264；47035990933/artifact15687491763/ZIP79ebbd17。非新整族层。
 
-R287已读至§10：bf82自己的全626/90领/Frenet端/两桥/1152深/59窗/四标，
-完整C²嵌入帽<**6.980715e−10**，support>1.1823950898、radius<1.277921970、标后K<3.3264。
-47036094309/artifact15686352248/ZIP9d764a27。不能借给716。
+R287已读至§10：bf82自己的完整C²嵌入帽<**6.980715e−10**，support>1.1823950898、radius<1.277921970、标后K<3.3264；47036094309/artifact15686352248/ZIP9d764a27，不借716。
 
 R290 **47040196468**queued，只消费716已付quintic/rows/spins，付自己完整帽/双桥。
 geometry唯一后续新C²零阶核（准确范数1、64/63、6144/63）workflow4c6afebe等其完整interface；
