@@ -67,9 +67,39 @@ def test_fork_selection():
             rejects(lambda:provenance.select_sealed([directories["p"],directories["x"]]),"predecessor boundary")
 
 
+def check_same_source_h080():
+    case, level, parent, child = "H150-h080", "P-F24-L12x16", "46962853848", "47022339741"
+    paths = [canonical(case, level, run) for run in (parent, child)]
+    rows, refs = collect.load_runs(paths, "polar_caps", "native_predecessor")
+    assert len(rows) == 20 and len(refs) == 1
+    by_index = {r["serial_journal_index"]: r for r in rows}
+    assert sorted(by_index) == list(range(20))
+    assert all(by_index[i]["serial_entry_source_run_id"] == parent for i in range(10))
+    for i in range(10, 19):
+        row = by_index[i]
+        assert row["serial_entry_source_run_id"] == row["serial_readback_source_run_id"] == child
+        assert row["serial_coefficient_source_run_id"] == parent
+        assert row["state_sha256"] == by_index[9]["state_sha256"]
+    last = by_index[19]
+    assert last["alpha_deg"] == 135 and last["serial_readback_kind"] == "fresh_native_state_readback"
+    assert last["serial_coefficient_source_run_id"] == last["serial_readback_source_run_id"] == child
+    assert last["state_sha256"] == "f7c904478cff8019050b1497831fbd8a70537891d9214bf7f9ff3e12cf2b9286"
+    bundles = [provenance.read_seal(p.parent, json.loads((p.parent/"run.json").read_text()), set()) for p in paths]
+    original, updated = bundles
+    assert "parent_segment_sha256" not in updated["seal"]
+    assert provenance.verify_parent_binding(updated, original)
+    corrupted = dict(original, seal_sha="0"*64)
+    assert not provenance.verify_parent_binding(updated, corrupted)
+    return dict(parent_run_id=parent, child_run_id=child, unchanged_prefix=10, new_strict_aliases=9,
+                fresh_weak_boundary_at_135=1, terminal_state_sha256=last["state_sha256"],
+                child_segment_sha256=updated["seal_sha"], parent_segment_sha256=original["seal_sha"],
+                mismatched_parent_digest_rejected=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output",type=Path)
+    parser.add_argument("--same-source-h080", action="store_true", help="Also check the sealed 135-degree same-source successor")
     args = parser.parse_args()
     parents = [canonical(c,"P-F24-L"+mesh,run) for c,a,b in FIRST for mesh,run in (("12x16",a),("24x32",b))]
     children = [canonical("H150-h060","P-F24-L12x16","47008393513"),canonical("H150-h060","P-F24-L24x32","47014025382")]
@@ -115,6 +145,8 @@ def main():
         verified_natural_origins=12,fork_selection_rejections_and_successes=4,provenance_checks=totals,
         collector_sha256=collect.digest(collect.__file__),selector_sha256=collect.digest(provenance.__file__),
         witness_sha256=hashlib.sha256(witness.read_bytes()).hexdigest(),new_equilibria=0,coefficient_arrays_read=0)
+    if args.same_source_h080:
+        result["same_source_H150_h080"] = check_same_source_h080()
     out = json.dumps(result,indent=2,allow_nan=False)+"\n"
     if args.output:
         args.output.write_text(out)
