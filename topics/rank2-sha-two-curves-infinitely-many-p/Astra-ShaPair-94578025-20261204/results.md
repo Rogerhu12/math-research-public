@@ -17,3 +17,5 @@
   [R5 补充：原 signed 对角及真实非中央关系](results/R5-supplement-signed-diagonals-and-noncentral-congruences.md)。逐值匹配 raw Kronecker 对角与原 integral Rubin scalar，允许参考为零；用同一整函数的可交换p次算子给任意深精度的四倍数非中央线性关系。尚未将这些关系转成完整子式的额外Smith因子。
 
 - **R6（已证明，中间结果）**：[同一个原共同椭圆映射及二次读数的最小赋值](results/R6-single-original-secondary-reading-with-minimum-valuation.md)。原参考点的固定 CM 字符和秩一下降把两条未平方二次读数各放在固定代数标量乘 Q_p 的线上；一个固定 Gaussian 整数端同态在全部充分大惰素同时避消，使同一实际映射的二次读数赋值等于两条原读数的最小值。仍需证明这个固定读数在无穷多个 p 非零。
+
+- **R7（已证明，中间结果）**：[两个原惰素块的四维共同余核](results/R7-original-pair-of-inert-blocks-with-four-dimensional-cokernel.md)。原权四 CM 临界值的已刊不等式给两二次切锥无共同直线；两原 p² 块的联合模 p 余核准确为四维，保留删去补行的秩变化。原 signed 中央位置落在其联合像内，不能把这些位置的高除性直接当成余核障碍。
