@@ -1,0 +1,62 @@
+{
+  "identity": "Recover the actual compact fit's single positive polar end through its entire following flat annulus",
+  "source_script": "scripts/r938_recover_the_actual_fitted_spindle_and_flat_outlet_without_refitting.py",
+  "source_git_blob": "fd53dd12724121886961398722e61e6510248047",
+  "dependency_blobs": {
+    "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
+    "scripts/r938_compact_true_axial_rims_for_the_new_polar_material.py": "4d1d662848e89e1bd71918cdc9e079f571fc68f4"
+  },
+  "artifact": {
+    "id": 15680636170,
+    "run": 47019727451,
+    "job": 143958100994,
+    "bytes": 20239882,
+    "sha256": "d65a3b0f2eb7ea95b9d3ac446eadce95ccf4eb7c492ae979006817217c426ad7"
+  },
+  "parent_level": 2,
+  "parent_summary_sha256": "b32eeaed15ab9c7b73f0bdd58af3cfd8bfed566758bbf3fc153fdacc767eb17c",
+  "parent_summary_bytes": 40809,
+  "parent_source_sha256": "4eb5edf8b4f48de1ee91f82c5a67fef6ef9f8ba1997c538d54de1a2a0a3a854f",
+  "parent_fields": {
+    "field_checkpoint": "0fd96f5ab74fb9e4fc150bfc03f658e7dd466485c9a75f03a300e9c0f837bc32",
+    "real_position_checkpoint": "8b8604c2399b18a85e11092250090f6551e9141897faf4c1d8b3a815804dba53",
+    "single_disk_checkpoint": "72ed34983139c2e9498f1440e0b778189889179b9022a1660e148b0e9ef92a55"
+  },
+  "parent_files": [
+    {
+      "name": "compact-material-field-2.npz",
+      "bytes": 15150,
+      "sha256": "0fd96f5ab74fb9e4fc150bfc03f658e7dd466485c9a75f03a300e9c0f837bc32"
+    },
+    {
+      "name": "compact-material-real-positions-2.npz",
+      "bytes": 8692081,
+      "sha256": "8b8604c2399b18a85e11092250090f6551e9141897faf4c1d8b3a815804dba53"
+    },
+    {
+      "name": "one-rigid-polar-disk-with-both-rim-limits-2.npz",
+      "bytes": 3591176,
+      "sha256": "72ed34983139c2e9498f1440e0b778189889179b9022a1660e148b0e9ef92a55"
+    }
+  ],
+  "require_fixed_field_read": true,
+  "levels": [
+    {
+      "angular": 128,
+      "retained_mode": 18,
+      "radial_steps": 112
+    },
+    {
+      "angular": 192,
+      "retained_mode": 24,
+      "radial_steps": 176
+    },
+    {
+      "angular": 256,
+      "retained_mode": 32,
+      "radial_steps": 240
+    }
+  ],
+  "scope": "Use the unchanged fixed-field validation of the fitted sigma=.19, H=1.17 cap. Verify its single posed disk, independently recover the spherical overlap, then compute the positive ramp and rule its entire adjacent flat. Compare both physical position two-jets at the new annular boundary. These finite spectra do not bound the full defect rigorously. There is no fit, refitting of the parent or re-integration of the lower shoulder."
+}
