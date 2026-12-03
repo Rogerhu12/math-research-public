@@ -22,16 +22,19 @@ from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save,s
 from contact_held_signed_terminal_4f20805d import terminal,stability
 
 
-def receive_original_archive(a,cfg):
+def receive_original_archive(a):
     """Reproduce the completed native H080 cycle in its own directory without blocking the new equilibrium."""
     import csv
-    base=a.out/'held_h080ff';base.mkdir(exist_ok=True)
+    cfg=dict(plan='parameters/contact_h080_fixed_free_returned_archive_4f20805d.json',
+             plan_sha256='7e64515271ad068ff47456c31e896d0aad90dc1c4ddb3486853101534bc63d81',
+             worker_sha256='e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb')
+    base=a.out/'held_h080ff';base.mkdir(parents=True,exist_ok=True)
     try:
         worker=BASE/'scripts'/'contact_held_physical_readback_received_4f20805d.py'
         param=BASE/cfg['plan']
         check(digest(worker)==cfg['worker_sha256'] and digest(param)==cfg['plan_sha256'],'Wrong archive reader')
         subprocess.run([sys.executable,str(worker),'--out',str(base),'--grid-dir',str(a.grid_dir),
-                        '--plan',str(param),'--plan-sha256',cfg['plan_sha256'],'--include-original-compact'],check=True)
+                        '--plan',str(param),'--plan-sha256',cfg['plan_sha256'],'--include-original-compact'],check=True,timeout=600)
         case=json.loads(param.read_bytes())['cases'][0]
         sub=base/case['case'];sm=json.loads((sub/'contact_held_complete_small.json').read_bytes())
         with (sub/'contact_held_complete_curve_small.csv').open(newline='') as fh:
@@ -58,8 +61,6 @@ def run(a):
     check(digest(a.parent_plan)==a.parent_plan_sha256,'Wrong actual hand and Ritz parent')
     plan=json.loads(a.parent_plan.read_bytes())
     a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
-    if plan.get('receive_original_archive'):
-        receive_original_archive(a,plan['receive_original_archive'])
     parent=plan['anchor']
     signed=terminal(parent,a.grid_dir/'parents')
     x,d,old=signed['x'],signed['d'],signed['final']
@@ -278,6 +279,18 @@ def main():
         save(a.out/'failure_small.json',dict(type=type(err).__name__,message=str(err)[:600],
              frames=[dict(file=Path(k.filename).name,line=k.lineno,function=k.name) for k in traceback.extract_tb(err.__traceback__)[-6:]]))
         raise
+    finally:
+        # This independently signed native archive is secondary to the new equilibrium.
+        # Its exit, download and audit time are kept apart from the primary calculation.
+        try:
+            receive_original_archive(a)
+        except Exception as aux_error:
+            print('Native H080 archive reception unavailable:',type(aux_error).__name__,str(aux_error)[:280],file=sys.stderr)
+            try:
+                aux=a.out/'held_h080ff';aux.mkdir(parents=True,exist_ok=True)
+                save(aux/'stage.json',dict(exit=1,complete=False,type=type(aux_error).__name__,message=str(aux_error)[:500]))
+            except Exception as receipt_error:
+                print('Unable to save the auxiliary receipt:',type(receipt_error).__name__,file=sys.stderr)
 
 
 if __name__=='__main__':sys.exit(main())
