@@ -316,3 +316,10 @@
 
 
 [平台腰的同一全时厚族，极桥无须完整旋转圈](results/the-plateau-waist-realizes-a-thick-closed-marked-family-with-the-entire-polar-bridge-free-of-prescribed-rotation-rings.md)：对原明确平顶转角密度，自己的真quartic肩使用已证统一界，两个凸内核保完整非旋转正盘；真实圆弧长度>π/2，四个不同Hölder小标记均可腰内刚运。全时D<2.98、reach≥.30、材>.942、δE>0同属于这一不同对象；保留片各自固定g，完整自由帽不预设刚转带。其全桥共同g与同参精化仍欠。
+
+
+## 全闭平方半径条件与新实体回报（2026-12-03）
+
+- [Darboux二jet凸全厚约束、C²全球重建及右真盘校正](results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md)：E=det(I−Hess_g w)−K_g(2w−|dw|²)，全S²分布平坦连接、正支持径投影与全偏距单覆盖；经典公式据原文，新增本课题的全厚/硬端恢复。固定g的可行E→0序列仍欠。
+- [四个实际orbit尾与两个有符号加速度LP](notes/2026-12-03-wide-waist-orbit-tail-four-position-and-two-acceleration-return.md)：run47143350341四新提案全失败；signed LP只是放松有限门，因原权w=w′=0须w″≥0而不具simplex轨道。当前实体仍73947af3。
+- [两个真实浅盘摆位的全物理桥](notes/two-genuine-shallow-polar-placements-and-their-full-material-radial-bridges.md)：run47141500731只新解一个盘，两个完整实桥曲率/共同度量均失败，源、父输入、二层位置、实际时间/ZIP身份已锁。
