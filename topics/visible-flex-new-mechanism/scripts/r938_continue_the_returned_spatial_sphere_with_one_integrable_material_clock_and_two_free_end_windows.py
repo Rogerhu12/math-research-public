@@ -47,6 +47,37 @@ def row_menu(gates,opt):
         yield i,mu
 
 
+def signed_shapes(groups,fields,disks,clock,c,gates,mu,donor,y):
+    a,b=gates.m.a,gates.m.b;lw,rw=gates.extents
+    areas=[('left',a,a+lw),('middle',a+lw,b-rw),('right',b-rw,b)]
+    out={}
+    for name,lo,hi in areas:
+        best=None
+        for ig,(g,J) in enumerate(zip(groups,fields,strict=True)):
+            idx=np.flatnonzero((g.t>=lo)&(g.t<=hi))
+            if not len(idx):continue
+            n,_,_,k,v=cart.shape(J[:,idx])
+            it,iu,ip=np.unravel_index(np.argmax(abs(k)),k.shape)
+            if best is None or abs(k[it,iu,ip])>abs(best[0]):
+                best=(float(k[it,iu,ip]),ig,int(idx[it]),int(iu),n[it,iu].copy(),v[it,iu,:,ip].copy())
+        if best is None:continue
+        curv,ig,it,iu,N,v=best;g=groups[ig];tt=g.t[it:it+1];u=g.th[it,iu:iu+1]
+        Q=gates.free_position(donor,y,g)[:,it,iu]
+        L,R=gates.weight_fields(tt,u,mu);F=-L-R;F[0]+=1
+        def parts(source,weight):
+            d=v[0]*weight[1,0]+v[1]*weight[2,0]
+            dd=v[0]**2*weight[3,0]+2*v[0]*v[1]*weight[4,0]+v[1]**2*weight[5,0]
+            DX=v[0]*source[1]+v[1]*source[2]
+            DDX=v[0]**2*source[3]+2*v[0]*v[1]*source[4]+v[1]**2*source[5]
+            return [float(weight[0,0]*(N@DDX)),float(2*d*(N@DX)),float(dd*(N@source[0]))]
+        blocks=[parts(X,w) for X,w in zip((g.P[:,it,iu],disks[ig][:,it,iu],Q),(L,R,F),strict=True)]
+        out[name]=dict(t=float(tt[0]),original_material_angle=float(u[0]),new_material_angle=float(clock.jet(c,tt,u)[0,0]),
+            signed_curvature=curv,original_material_unit_ray=v.tolist(),physical_normal=N.tolist(),
+            LRF=[float(x[0,0]) for x in (L,R,F)],source_order=['registered_old_surface','extended_positive_disk','free_spatial_net'],
+            three_Hessian_product_terms=blocks,reconstructed_minus_physical=float(np.sum(blocks)-curv))
+    return out
+
+
 def reports(groups,fields,m):
     return [[integral.signed_rectangles(g,J,m.a,m.b,d1,d2) for d1,d2 in ((2,2),(1,1))]
             for g,J in zip(groups,fields,strict=True)]
@@ -160,7 +191,8 @@ def main():
         if np.max(sample_errors)>3e-9 or any(abs(v[k][0]-receipt['final'][k][0])>5e-8 for k in ('common','phase','k','flow','D_sample_lower')):
             raise ValueError('Continuous position did not recover the five final layouts')
         doc['old_fields_replay']=sample_errors;doc['parent_metrics']=v
-        doc['parent_circulation']=reports(groups,fields,m);save()
+        doc['parent_circulation']=reports(groups,fields,m)
+        doc['parent_separated_curvature']=signed_shapes(groups,fields,disks,clock,c,gates,mu,donor,y);save()
         seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc)
         chosen=None
         for target,frac,cc,cert in seeds:
@@ -220,6 +252,7 @@ def main():
         doc['collar_simplexes_proved']=gates.admissible(mu);save()
         v,fields=physical(clock,c,gates,donor,y,mu,groups,disks,disk,cfg,out)
         doc['final']=v;doc['final_circulation']=reports(groups,fields,m)
+        doc['final_separated_curvature']=signed_shapes(groups,fields,disks,clock,c,gates,mu,donor,y)
         doc['scope']='Same physical position on all stored material samples, exact end jets, global orientation and inherited upper diameter; selected ray, rectangle quadrature, curvature and metric bounds are finite reads.'
         doc['status']='complete';save()
     except Exception as err:
