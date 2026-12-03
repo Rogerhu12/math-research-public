@@ -1,13 +1,6 @@
 name: Visible larger bbc97128 true two-end mean curvature and meridian development
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/visible-larger-bbc97128-holomorphic-codazzi.yml'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_hopf_world_input.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_hopf_moments.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_hopf_development.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_hopf_solve.py'
 permissions:
   contents: read
   actions: read

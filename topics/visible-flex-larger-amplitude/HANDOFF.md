@@ -6,7 +6,7 @@
 
 同一连通闭面的强C²连续嵌入族；整个初像直径D，全部E(3)含反射的δmat≥.2D、δE>0，全时reach≥.1D。同一固定g/物理参数/时间区间，全域Gram≤1e−6并真加密趋机器或原求解容差；若干完整材料网格各<5MB。数值与精确存在缺口分列；允许材料滑移，无握持区要求。
 
-已部分克隆并读根/topic README、H/log/open/notes。最后**确认实际pull**及README差异核为abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC），相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README差异空。之后单次pull末输出遗失，不记成功；23:19 UTC重试仍无执行环境。恢复立即真实pull/rebase和差异核，每小时至少重试。最新API规则核：62c74df5680e84d51814adb2c8e6bcad26ece337。根/topic已读blob为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；每次发表前重核，变更只读差异并立即遵守。
+已部分克隆并读根/topic README、H/log/open/notes。最后**确认实际pull**及README差异核为abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC），相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README差异空。之后单次pull末输出遗失，不记成功；23:41 UTC直接git pull --rebase重试仍无执行环境。恢复立即真实pull/rebase和差异核，每小时至少重试。最新API规则核：2618898ac964d4f67e23b23e53a0695188c4dff8。根/topic已读blob为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；每次发表前重核，变更只读差异并立即遵守。
 
 依根8/17用小文本API和公开Actions继续。自动审核已拒绝的无限git脚本已停用；只做单次、有界普通期望head快进，拒绝后重读/合并，不force。原本地重复C∞提交恢复后先比对，勿覆盖已发布成果。根13正式计算只公开Actions；根15派生数据只工件，git保源/参数/run/SHA。topic<200000000B，H<10000B，md<100KB；最近H作业实核199954429B（后续小提交另增）。只缩并已结束行政重述保固定全文，不删科学输入；本次将两旧domain行政审计的41231B重述转到0977992c固定全文，未重复其旧删除。始终留global顾问做全局审查。
 
@@ -45,9 +45,9 @@ P=|X|²/2，g=L²dt²+r²du²，MA与闭发展用R1234；实际reach充分判据
 
 [交叉帽](notes/2026-12-04-bbc97128-crossed-cap-and-waist-curvature.md)：真闭盘两正交柱弓互斥，ηy=√(ρ²−ηz²)，外侧交叉项保留；真M12周长与13/25幅。旧末249ebb/best8b8eeb和原g延至.128的κ>12数值已登记，不再盲续，不误作一般C²排除。
 
-[Gauss整图续行](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)：新g在物理弧长0≤t≤13/40用五次r保两端二jet，释放11真腰系数。47223099082的真实00413b0a…，末谱.01582781569、κD10.76852；改g将t=.127的CK峰从11.88392降到3.32478，但肩部K差RMS1.01201。随后47226708876固定同g接36步实际高斯行、解除人工ρ>.257而保正域/世界曲率；正式结果已返，待下一回执写完整paid来源并转真Cauchy内带。
+[Gauss整图续行](notes/2026-12-04-bbc97128-world-gauss-belt-step.md)：新g在物理弧长0≤t≤13/40用五次r保两端二jet，释放11真腰系数。47223099082的真实00413b0a…，末谱.01582781569、κD10.76852；改g将t=.127的CK峰从11.88392降到3.32478，但肩部K差RMS1.01201。随后47226708876/job144682801625/artifact15784097811固定同g接36步，paid SHAf8e27340c26a7b3bccb4cd8bdd229efcd7e405a25775f8b77118ea3ecdf8f8f9：K差RMS降.408151、峰2.32198（迁t=.0333），κD10.10352，但Gram升.01688587，仍失败；旧人工ρ门禁确有约−1.17e−14余量。真实重启六jet全0、K参数Jac2.02e−10。
 
-[双端H实际回执](notes/2026-12-04-bbc97128-two-ended-mean-curvature.md)：47227066117/job144684062898/artifact15785075615真柱world≤2.44e−13、全Jac≤5.34e−10；raw H投影后32eval仍Gmax7.9534、world153.095。NPZ d918bac31a38e80a90fe8e0065a53d231ca29aeb06f5624f96d2ae9309b0cb9c。同有限H的224×256核world70.958，另一定义的无限尾投影world70.2805、Gmax7.9505，两候选分报，不算收敛。原内部高模被冻且很大，不盲续。用真实Cauchy内带与新paid整图重新接两端，付Gauss累计世界缺陷。
+[双端H实际回执](notes/2026-12-04-bbc97128-two-ended-mean-curvature.md)：47227066117/job144684062898/artifact15785075615真柱world≤2.44e−13、全Jac≤5.34e−10；raw H投影后32eval仍Gmax7.9534、world153.095。NPZ d918bac31a38e80a90fe8e0065a53d231ca29aeb06f5624f96d2ae9309b0cb9c。同有限H的224×256核world70.958，另一定义的无限尾投影world70.2805、Gmax7.9505，两候选分报，不算收敛。原内部高模被冻且很大，不盲续。本次[paid真Cauchy内带](notes/2026-12-04-bbc97128-paid-core-and-cap-closure.md)以同f8e273腰/g独立512/1024角积分至.15（失稳才明示缩短/回真腰），存全部X/F/II/六jet；剩余肩删冻结错误高模而保真端谱，加入累计v,d与全Jac，18eval后240×512原有限H/独立全尾定义分别核。另整域核r_s²判旋转参照是否真实可用，不能据样点非负直接声称存在。
 
 r'''(0+)实为7.54995；腰/内拼口仅保二jet，H只要求连续与正确一侧自由，不能额外硬锁H_y(0)=0。下一实际解须同时付整域Gauss、所有帽六jet与厚度，线性Codazzi证明不能替代。
 

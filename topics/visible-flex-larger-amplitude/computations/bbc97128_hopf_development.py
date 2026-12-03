@@ -19,7 +19,9 @@ def audit(data,a,b,c,substeps=4):
     s,r,rp,K=[data[k] for k in ['s','r','rprime','K']]
     X=data['X0'].copy();F=data['F0'].copy();N=len(X);e1=np.array([1.,0.,0.]);e2=np.roll(e1,1)
     rr=BPoly.from_derivatives(s,np.stack((r,rp,-K*r),axis=1))
-    state=np.zeros((2,2,N,3));peak_direct=0.;peak_focal=0.;support=np.inf;radius=0.;minarea=np.inf;xx=None
+    state=np.zeros((2,2,N,3))
+    if 'initial_transfer' in data:state[:]=data['initial_transfer'][None,:,:,:]
+    peak_direct=0.;peak_focal=0.;support=np.inf;radius=0.;minarea=np.inf;xx=None
     fft_error=np.zeros(2);transfer_gram=np.zeros(2);max_codazzi=np.zeros(2);cap_jet=None;worst=None
     au=np.array([angular(x) for x in a]);bu=np.array([angular(x) for x in b])
     for i in range(len(s)):
