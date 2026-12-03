@@ -4,7 +4,7 @@
 const frenet=require("./common_finite_collar_frenet.cjs");
 const terminal=require("./certified_developable_terminal_series.cjs");
 const GUARDS={
-  "certified_developable_terminal_series.cjs": "78fe3312f538e1af9026eb1ba02868e4bd0c3da7fc1590442c4ca9bdc7f3b8e5",
+  "certified_developable_terminal_series.cjs": "e44fb0d396d78924c4b68df51c033b6f5d15b09799d8dc0733f25d2c3a53a428",
   "common_finite_collar_frenet.cjs": "658c530bdf3d3a68e8eb8733982df59aad9f67a801cc3f9cbc54cdcfd3727ecd",
   "keep_macro_variable_anisotropy.cjs": "b6f37d71a83d829f3ec43900162c9ec7e4fef87608695bc6f51f639247553c0e",
   "raw100_inward_height.cjs": "e87bf1136434e4699a18a1f4cdc4fac9e4d3bc2bd61fc63ed61c0e3500ed0e85"
