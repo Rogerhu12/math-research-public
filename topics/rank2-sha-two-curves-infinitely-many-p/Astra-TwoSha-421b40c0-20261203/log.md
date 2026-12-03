@@ -74,3 +74,5 @@
 - 2026-12-03 17:25 台北：补R28两个固定单位及Katz值的联合独立性，并全文复读第16会R16后核公共普通密度1/64与六方向AST。明确只得线性独立；未对重复Up根点调用模符号周期比较。
 
 - 2026-12-03 17:37 台北：R30 根全文核毕；发现并付清period-one dz与Tate dq/q之间2πi，逐项核有理slash路径分母、newvector有限平均及Iwahori矩阵。Ferrara locally analytic系数定义及普通Up有界性另核。补记RH theta-jet读回材料的精确scope，未采用其未审结论。继续同一原Cauchy功能；17:27终端仍unavailable。
+
+- 2026-12-03 17:43 台北：发表R28全部非平凡p幂导子twists的真实Katz非零。根核Stark源单位、primitive L′零阶与单位basis的AST，并核对Ferrara两个稿本的ψ(−1)/Gauss差异，固定使用arXiv v2。继续同一符号特化周期的完整tame检测。

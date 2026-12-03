@@ -93,6 +93,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R28 | 29d1ce738f6f3946fcb3e6b127e0e5c79afcabd1 |
 | R29 | 4bc4c6b6d286ff97f2a9f8f8fbe20423629f8291 |
 | R28 联合独立补充 | 422b5feb9875e937b71caf8d981a0b316affdff9 |
+| R30 | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -121,3 +122,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R30 — 同一 theta 截面的真实共轭与固定 Stark 尖点周期
 
 [R30 完整证明](results/R30-original-theta-real-structure-and-fixed-stark-cusp-period.md) 给 F* = C F|ι(u) 的单一固定有理同源式，并由实际有限向量的 determinant 支撑、K₁新向量有限平均明确构造同一 F 的尖点 Cauchy 组合，Tate 归一后精确为 −log|Uℓ|_v/eℓ。完整保留物理微分 dz 到 Tate 微分的2πi、全部 cusp 权重和端点。p-Iwahori重投影混合两个普通refinement；Ferrara真实minus符号在+i、−i的Cauchy值相等。普通符号的bounded measure与全部Stark矩给谱重构，未断言某一个Cauchy读数非零，也未将尖点换成R27的CM端点。
+
+## R28 补充 — 全部真正分歧圆分扭曲的 Katz 非零
+
+[补充完整证明](results/R28-all-ramified-cyclotomic-katz-values-are-nonzero.md) 对每个允许 p 和每个非平凡 Dirichlet 角色 ψ（精确导子 pⁿ），证明同一固定 λℓ 的 Katz 值 L_Katz(λℓ·ψ∘Norm)≠0。导子包含三个有限素位，Stark 元本身为全局单位；复 L′ 非零与单位对数的 p 进代数线性无关给精确角色投影非零。保留 Ferrara arXiv v2 的 ψ(−1)、primitive Gauss 和全部 Euler 因子。尚须付同一符号周期及原 CM 端点比较。

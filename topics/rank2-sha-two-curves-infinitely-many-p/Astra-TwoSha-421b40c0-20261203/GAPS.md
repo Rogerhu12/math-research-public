@@ -176,3 +176,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ### 补查 RH 读回材料（未作为证明输入）
 
 2026-12-03 又查 [O’Desky 的 thetaLaws_unit_period 陈述](https://andrewodesky.com/rh/lean/GlobalTheory.MomOne.GenusOne.thetaLaws_unit_period/) 和 [grh-compact CM theta jets 读回稿](https://nasqret.github.io/riemann-rev/writeup/browse/notes/cm-theta-jets.pdf)，核其Theorems A–F及Parameters定义。前者要求CM域Q(√−d)、d≡7 mod16及所选split素数；后者要求18480|N₀、d≡N₀/2−1 modN₀，研究完整椭圆theta产品、多变量Schur jets与其共轭，不是本题固定Gaussian模形式的那个中央傅里叶角。读回稿注明所读commit72fead10，不能替代用户指定a6ac91a…的Lean主定理/公理核对。没有将此二材料的未审外部论证或scope外估值用于任何本题结论。
+
+### R28 全部圆分分歧扭曲非零
+
+在原共同惰素进程，λℓ·(ψ∘Norm) 对每个非平凡 conductor pⁿ 的ψ，primitive Katz值均非零。固定tame导子与两个p位皆分歧，Stark原单位global、复L′简单零、Baker–Brumer/同一torus AST给其确切投影p-log非零。已明确依Ferrara arXiv:1904.10561v2 Th5.5保留ψ(−1)；旧作者稿Gauss规范有不同式子，不混用。此结果包括odd Teich×wild及纯wild各支，但非零Katz测度尚不能直接换同一Φ的绝对周期或原CM单个Cauchy测试。
