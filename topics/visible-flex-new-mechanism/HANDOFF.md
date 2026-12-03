@@ -22,7 +22,7 @@ root官回读/独审/main/小时pull；cap真宽桥/正盘，global单片球全g
 [第18正式官返](notes/the-calibrated-waist-and-whole-axis-lengths-on-the-eighteenth-material-sphere.md)：47174802970/job144497608703，triggerd1e1bac0/srcf4124337/cfg6ba63352/wfb8fdf1cb。6真腰窗/参照候选、4轮45新幅，接受axis1/8、rms1/4、rms1/16；第4轮不改。整腰相对误差2.665e−15，0饱和/0腰标位移/0真扫片及极区六jet差。三窗选[.06,.68]；正chart下界[.24097293,.82892089]。
 实际两镜全程长度4/8Gauss、336panel：2.17382104599017/1.58771980544809，对所有此类换叶的必要误差≥.304241875（原.321227109）；固定两领间2.05534023982067/1.47258880367132、下界.321589958。4/8差<4.4e−14仅数值一致；短轴π/2要增.58610124才等长，不属小扰动。
 冻结同一g/controls后新146×144反解真全图：relative .6855280628，common .4266964945、任意同叶钟下界.4230334034；Lie2.09211。κ3.397177804/support .305611874/R1.443725183、有限预算−.019081771；全部4工作guard最坏κ3.435348878/预算−.008060299必须保留，不能只报独立较好值。轴长和几何仍非连续认证。
-新state3199/22d7a278、整图5062900/2ccec974（只artifact）、summary35777/ab702fb6；art15759597262/4961107/0d79e0f0。外41768429901含41207738848ns。下一#19以36真实水平/竖向场比较长轴缩短/短轴增长/联合等长容量，首发前核最终源；全g仍未付，换g不算精化。
+新state3199/22d7a278、整图5062900/2ccec974（只artifact）、summary35777/ab702fb6；art15759597262/4961107/0d79e0f0。外41768429901含41207738848ns。#19已首发7b923e54/7f63069f/ddf8bb11，36实水平/竖向场比较两轴联合等长容量；全g仍未付，换g不算精化。
 [轴长门](results/the-two-mirror-meridian-lengths-give-a-foliation-independent-metric-test-and-a-physical-shape-direction.md)给ε≥|La²−Lb²|/(La²+Lb²)，实形δL=−∫f(X·N)κds；[腰速正图](results/the-true-waist-meridian-speed-can-be-corrected-without-moving-its-four-markers-or-its-transported-patch.md)已证保全腰位置/真扫片与跨腰C²。
 
 ## 宽桥：新高度图已付，下一释放实际受阻左口
