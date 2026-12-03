@@ -1,0 +1,55 @@
+{
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "argv": [
+    "--cache",
+    "/home/runner/work/_temp/q151-cache",
+    "--grid-dir",
+    "/home/runner/work/_temp/q151-grid",
+    "--out",
+    "/home/runner/work/_temp/q151-output",
+    "--budget-minutes",
+    "300",
+    "--readback-nr",
+    "48",
+    "--readback-nt",
+    "128",
+    "--",
+    "--case",
+    "H150:.2",
+    "--grid",
+    "48,128,17,5",
+    "--kind",
+    "all",
+    "--angles",
+    "0,30,45,60,90",
+    "--intervals",
+    "24",
+    "--step-deg",
+    "5",
+    "--histories",
+    "both",
+    "--stability",
+    "endpoints",
+    "--maxiter",
+    "1000"
+  ],
+  "status": "completed",
+  "phase": "done",
+  "scripts_sha256": {
+    "free_paths_run_4f20805d.py": "bb1045122ef677989f323d792e0821beeb364e90dd06e04bab03c1c3569eafd7",
+    "amplitude_paths_4f20805d.py": "3ab419cf85328fa552002e8fb0aeb0ccbb15071d04de297b036dbd0548875eef",
+    "free_paths_readback_4f20805d.py": "41188d0c80fb5eb4ed8380bd35eeb896a2ac85578a6e82a5118c2e6a09e22583"
+  },
+  "paths": [
+    {
+      "file": "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24.json",
+      "kind": "amplitude",
+      "states": 250
+    },
+    {
+      "file": "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5.json",
+      "kind": "cycle",
+      "states": 74
+    }
+  ]
+}
