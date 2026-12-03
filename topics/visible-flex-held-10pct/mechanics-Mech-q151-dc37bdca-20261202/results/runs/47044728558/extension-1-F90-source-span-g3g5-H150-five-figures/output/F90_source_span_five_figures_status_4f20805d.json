@@ -1,0 +1,38 @@
+{
+  "physical_equilibrium_solves": 0,
+  "requested_rules": [
+    "G3-n128",
+    "G5-n128"
+  ],
+  "minutes": 245,
+  "self_test": "passed",
+  "figures": "complete",
+  "fixed_readback": "both_rules_complete",
+  "angular_levels_requested": [],
+  "physical_path_convergence_accepted": false,
+  "self_test_returncode": 0,
+  "figures_returncode": 0,
+  "figure_receipt_sha256": "b97e11859e95056a3df5470b9a3015a351103583e1b692c13954b985d4907cb1",
+  "fixed_readback_returncode": 0,
+  "progress": {
+    "levels": {
+      "G3-n128": {
+        "published_blocks": 436,
+        "all_blocks": 436,
+        "complete": true,
+        "identity_sha256": "d25fb477a091b8ae85e620f8008b188c4fb126c146a01ce2a85e7233637ea976",
+        "last_prefix_sha256": "8b538228265dbdc2d8e9f533a7c115c1ee2bcc4ef2e38cfe19e92c54354a3512",
+        "complete_sha256": "4efdab0a6286fc1151713a65471528fb78a8ce22cebb8213bc7656a0ac21a42b"
+      },
+      "G5-n128": {
+        "published_blocks": 742,
+        "all_blocks": 742,
+        "complete": true,
+        "identity_sha256": "d4b08051c05378c25e772a48b16b3416b14c98abc0924e9a180d559da629ff54",
+        "last_prefix_sha256": "640a15dc2703670de3542d2541029e0492d3c1995c1ab7a8bd0eb1f6894e53e4",
+        "complete_sha256": "a815934fafc915933bf02417857d42bfc94783156d185f04b8d1f5af60e3fc0d"
+      }
+    },
+    "radial_comparison_sha256": "176150bc58bbeba3435b9219710e9f72282cbeb5aaf597351a543daa5edbc8de"
+  }
+}

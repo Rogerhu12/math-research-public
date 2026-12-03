@@ -755,6 +755,72 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "progress16_recovery": {
+      "receipt": "results/extension_progress16_recovery_4f20805d.json",
+      "receipt_sha256": "7980888c3c37f0a106eb163a41199279f8b4f1a1a0104d105824523d1f44b2a7",
+      "new_physical_equilibria": 0,
+      "new_physical_spectra": 0,
+      "new_cloud_requests": 0
+    },
+    "contact_fixed_free_sync_completed": {
+      "run": 46979218720,
+      "source_revision": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "sync_artifact": 15683447726,
+      "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+      "script": "scripts/contact_fixed_free_sync_completed_4f20805d.cjs",
+      "parameters": "parameters/contact_fixed_free_sync_completed_4f20805d.json",
+      "result": "results/contact_fixed_free_sync_completed_4f20805d.json",
+      "loaded_per_case": 145,
+      "release_free_sync": [
+        8,
+        10
+      ],
+      "independent_loaded_pass_per_case": 41,
+      "physical_whole_cases_accepted": 0
+    },
+    "batch15_source_fold_and_contact_implementation": {
+      "request": "parameters/extension_jobs_4f20805d_fifteenth.json",
+      "request_sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea",
+      "physical_results_pending": true,
+      "model_unchanged": true
+    },
+    "f90_source_spans_preparation": {
+      "parameter": "parameters/F90_source_span_path_4f20805d.json",
+      "script": "scripts/amplitude_feasible_source_spans_4f20805d.py",
+      "production_complete": false
+    },
+    "fold_K25_secant_support": {
+      "parameter": "parameters/fold_K25_secant_source_4f20805d.json",
+      "observed": "results/fold_K25_secant_partial_observed_4f20805d.json",
+      "scope": "Natural-A positive quadratic on a finite unit-amplitude secant; no critical-mode or hc convergence claim."
+    },
+    "H150_h080_K17": {
+      "parameter": "parameters/free_shell_H150_h080_K17_summary_4f20805d.json",
+      "summary": "results/free_shell_H150_h080_K17_summary_4f20805d.json",
+      "text_gates": "results/free_shell_H150_h080_K17_text_gates_4f20805d.json",
+      "archive_independently_read": false,
+      "physical_case_converged": false
+    },
+    "radial_zero90_source_equilibrium": {
+      "run": 47016983500,
+      "artifact": 15686457641,
+      "summary": "results/free_shell_H060_K17_zero90_aligned_observed_4f20805d.json",
+      "raw": "results/runs/47016983500/extension-1-radial-K17-H060-zero90/output/radial_equilibrium.json",
+      "accepted_scope": "Two radial rules, fixed K17/M5, first variations and integration-node maxima only."
+    },
+    "H020_compliant_free_L2_prefix94": {
+      "artifact": 15687678613,
+      "parameter": "parameters/contact_resume_h020_parent_4f20805d.json",
+      "count": 94,
+      "next_index": 94,
+      "converged": false
+    },
+    "batch16_actual_prefix_and_radial_path": {
+      "request": "parameters/extension_jobs_4f20805d_sixteenth.json",
+      "request_sha256": "4c34b86e801d11cf88f33d9b56eeea5bfeb1e21f7748ebd24999db85d372fea7",
+      "new_jobs": 3,
+      "production_scope": "One exact compliant-contact continuation, 23 uncompleted source-radial equilibria, one fixed-path source readback with figures."
+    },
     "session": "Mech-q151-4f20805d-20261202",
     "report_section": 11,
     "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
