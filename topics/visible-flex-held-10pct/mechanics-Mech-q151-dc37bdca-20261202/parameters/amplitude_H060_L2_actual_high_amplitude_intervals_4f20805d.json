@@ -1,0 +1,104 @@
+{
+  "schema": "q151-real-H060-K17-to-L2-source-segments-v1",
+  "original_native": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "native_manifest_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "native_path_summary": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
+  "native_path_summary_sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f",
+  "source90_receipt": "results/free_shell_H060_K17_a90_source_profile_receipt_4f20805d.json",
+  "source90_receipt_sha256": "94aafb83bfd4033cb0fae3eeb73cc865f65c2c30bb2f4b72dd4225dce040cf3c",
+  "L2_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "L2_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "L2_reception": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "L2_reception_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "L2_producer": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "additional_signed_parents": [],
+  "regional_or_whole_space_convergence_assumed": false,
+  "scope": "The original H060 48-ring paths. At 0 and 90 degrees the genuine full-amplitude anchors are reused; ascend/descend tangents and side brackets require their own evidence.",
+  "routes": [
+    {
+      "name": "fixed-a30-0-to-1",
+      "kind": "amplitude",
+      "initial": "own_original_K17",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a30_down_i0",
+          "degree": 30,
+          "index": 0
+        },
+        {
+          "label": "fixed_a30_down_i1",
+          "degree": 30,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed-a45-0-to-1",
+      "kind": "amplitude",
+      "initial": "own_original_K17",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a45_down_i0",
+          "degree": 45,
+          "index": 0
+        },
+        {
+          "label": "fixed_a45_down_i1",
+          "degree": 45,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed-a60-0-to-1",
+      "kind": "amplitude",
+      "initial": "own_original_K17",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a60_down_i0",
+          "degree": 60,
+          "index": 0
+        },
+        {
+          "label": "fixed_a60_down_i1",
+          "degree": 60,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed-a90-1-to-1",
+      "kind": "amplitude",
+      "initial": "full90",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a90_down_i1",
+          "degree": 90,
+          "index": 1
+        }
+      ]
+    },
+    {
+      "name": "fixed-a0-1-to-1",
+      "kind": "amplitude",
+      "initial": "natural0",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a0_down_i1",
+          "degree": 0,
+          "index": 1
+        }
+      ]
+    }
+  ]
+}

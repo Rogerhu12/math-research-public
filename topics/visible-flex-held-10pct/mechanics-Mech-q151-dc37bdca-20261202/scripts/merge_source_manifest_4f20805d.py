@@ -57,6 +57,8 @@ RECEIPTS = (
      ("hand_H040_compliant_sync_complete_original_archive", "hand_H020_second_ancestor_identity_restored", "hourly_rules_1135_unchanged",)),
     ("extension_progress39_actual_source_and_peak_returns_4f20805d.json", "fb363336ea87b7001f366b57f0b1c305421e6b277bc2080bab30110f942220e6",
      ("fold_a30_same48_K25_actual_source_received", "H010_F1_sampler_and_original_M7_a45_archive_received", "H060_full90_real_L2_to_broad_L3_received", "fold_a90_K33_same_field_peak512_received", "batch34_actual_source_and_peak_followups",)),
+    ("extension_progress40_actual_K20_and_source_path_segments_4f20805d.json", "d2180906fb77b44a044153e57b228eb21248f477fae9d2f7dcf90e9e53065bb7",
+     ("hand_actual_K20_both_30_degree_branches_received", "batch35_real_K24_and_L2_source_path_segments", "batch34_actual_workflow_identity",)),
 )
 
 
