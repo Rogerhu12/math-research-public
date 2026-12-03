@@ -32,9 +32,10 @@ function angularDerivative(f){
  return new p.Poly(f.degree,f.order,1-f.parity,a,0n);
 }
 function normBound(xs){return p.normUp(xs.map(p.bound));}
-function budget({F,J,V,D,Ds,Dx,B,C,h,denominator_lower,jacobian_lower}){
+function budget({F,J,V,D,Ds,Dx,B,C,h,denominator_lower,jacobian_lower,primitive_offset=null}){
  if(F.length!==3||h.n<=0n||h.d<=0n||denominator_lower<=0n||jacobian_lower<=0n)throw Error("Invalid original cell");
- const P=F.map(f=>primitive(f,h)),Ps=P.map(f=>radialDerivative(f,h)),Px=P.map(angularDerivative);
+ if(primitive_offset&&(!Array.isArray(primitive_offset)||primitive_offset.length!==3||primitive_offset.some((f,i)=>f.degree!==0||f.error!==0n||f.parity!==F[i].parity)))throw Error("The carried primitive must be exact finite endpoint coefficients");
+ const P=F.map((f,i)=>primitive_offset?p.add(primitive(f,h),primitive_offset[i]):primitive(f,h)),Ps=P.map(f=>radialDerivative(f,h)),Px=P.map(angularDerivative);
  const FminusPs=F.map((f,i)=>p.sub(f,Ps[i]));
  const primitive_sup=p.quotientUp(normBound(P),denominator_lower);
  const primitive_right=p.quotientUp(normBound(P.map(f=>p.endpoint(f,1))),denominator_lower);
@@ -54,6 +55,7 @@ function budget({F,J,V,D,Ds,Dx,B,C,h,denominator_lower,jacobian_lower}){
    omega,relative_denominator_derivative,A_increment,B_local_from_e,
    primitive_centers:P,FminusPs,LDnum,
    original_remainder_norm:p.normUp(F.map(f=>f.error)),
-   exact_primitive_left_zero:P.every(f=>p.bound(p.endpoint(f,0))===0n)};
+   exact_primitive_left_zero:P.every(f=>p.bound(p.endpoint(f,0))===0n),
+   exact_primitive_left_matches_offset:P.every((f,i)=>p.bound(p.sub(p.endpoint(f,0),primitive_offset?primitive_offset[i]:p.zero(f.parity)))===0n)};
 }
 module.exports={primitive,radialDerivative,angularDerivative,budget,normBound,center};
