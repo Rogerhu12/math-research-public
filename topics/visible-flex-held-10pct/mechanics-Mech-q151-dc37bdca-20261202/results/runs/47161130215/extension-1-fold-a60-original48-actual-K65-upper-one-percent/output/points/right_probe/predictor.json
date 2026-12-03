@@ -1,0 +1,39 @@
+{
+  "original": {
+    "original_center": {
+      "label": "center",
+      "producer": "47141520823/1/fold-source-a60-original-48ring-K49-to-K65-G3-G5/15749463697/6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+      "report": "rule_pair.json",
+      "report_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9",
+      "receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+      "field": "G5/segment-000/states/9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153.npz",
+      "npz_sha256": "9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153",
+      "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+      "progress_sha256": "71059ea43904be4077d049aef7a300108f47a7576ff195c5d3aab6e9c0c61f92",
+      "full_section_index_sha256": "89a25ac235cd3bb2fcff4f26d31f73c5eebcd05b51d5528622becc1c80871bcb",
+      "verified_receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808"
+    },
+    "source_sensitivity": {
+      "replay": {
+        "k_N_per_mm": 2.650768691741441e-10,
+        "force_N": 2.557701329566507e-09,
+        "relaxed_radial_force_N": 8.237627675258472e-11,
+        "dr_dh_N_per_mm": 0.036206872286147274,
+        "projected_inf": 6.669384725071408e-10,
+        "energy_J": 2.6159729023488473e-06
+      },
+      "H_sha256": "828c3feaa76bc5632c751df6a08e6cb274c9ea5468b39fa452d32fdacd69a94e",
+      "radial_tangent_sha256": "b63ee37c9bb053f396ee489865f785d2afe99a296dd0b9f934815f7cef1d8073",
+      "wall_tangent_sha256": "0fecd66d17069b535fc1b97c0ac7cdef4de17b6dc595b67aa8153bfe0514c076",
+      "original_full_tangent_reassembled": false
+    },
+    "predictor_halfwidth_mm": 0.10867496109853929
+  },
+  "original_projection_source_sha256": "e1572142bc2314e248c9e77b96143a0004542d6e0a5f3c70f658b7cd92c45f88",
+  "projected_x_sha256": "f94323c6d740c648e304052270a5e597497eba1d9828b57314c6fdbd5a16ec37",
+  "gauge_error_before": 5.329070518200751e-15,
+  "control_and_gauge_correction_l2": 4.9422496323910274e-14,
+  "physical_h_mm": 0.01646296668401035,
+  "C_mm": 8.519573271593579,
+  "source_stationarity_assumed": false
+}

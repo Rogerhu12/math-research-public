@@ -1,0 +1,56 @@
+{
+  "contract": "853a57b965499eb4bf3a3313f8f39ad4f57797fb9c36e664727ee4907d8fd1ad",
+  "original_inputs": {
+    "center": {
+      "label": "center",
+      "producer": "47141520823/1/fold-source-a60-original-48ring-K49-to-K65-G3-G5/15749463697/6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+      "report": "rule_pair.json",
+      "report_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9",
+      "receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+      "field": "G5/segment-000/states/9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153.npz",
+      "npz_sha256": "9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153",
+      "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+      "progress_sha256": "71059ea43904be4077d049aef7a300108f47a7576ff195c5d3aab6e9c0c61f92",
+      "full_section_index_sha256": "89a25ac235cd3bb2fcff4f26d31f73c5eebcd05b51d5528622becc1c80871bcb",
+      "verified_receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808"
+    }
+  },
+  "actual_field_witnesses": {
+    "center": {
+      "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 1.7763568394002505e-15,
+      "pose_inf": 1.0658141036401503e-14
+    }
+  },
+  "exact_source_axes": {
+    "3": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    },
+    "5": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    }
+  },
+  "independent_native_axes": {
+    "q_max_abs": 2.220446049250313e-16,
+    "w_max_abs": 7.632783294297951e-17,
+    "side_equal": true,
+    "angular_max_abs": 0.0
+  },
+  "native_reference_sha256": "0c7497133d4b4e01d613c4d13ff26cea43e3b0a60d1ce8fdd12e275816a4d99c",
+  "native_metric_three_action_relative": 2.1528145200876637e-15,
+  "reference_thickness_mm": 0.028,
+  "native_center_resolved_again": false
+}
