@@ -1,0 +1,47 @@
+{
+  "fixed-a45-2-to-22": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a45_down_i1",
+    "points": [
+      "fixed_a45_down_i2",
+      "fixed_a45_down_i3",
+      "fixed_a45_down_i4",
+      "fixed_a45_down_i5",
+      "fixed_a45_down_i6",
+      "fixed_a45_down_i7",
+      "fixed_a45_down_i8",
+      "fixed_a45_down_i9",
+      "fixed_a45_down_i10",
+      "fixed_a45_down_i11",
+      "fixed_a45_down_i12",
+      "fixed_a45_down_i13",
+      "fixed_a45_down_i14",
+      "fixed_a45_down_i15",
+      "fixed_a45_down_i16",
+      "fixed_a45_down_i17",
+      "fixed_a45_down_i18",
+      "fixed_a45_down_i19",
+      "fixed_a45_down_i20",
+      "fixed_a45_down_i21",
+      "fixed_a45_down_i22"
+    ],
+    "complete": true
+  },
+  "fixed-a90-2-to-11": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a90_down_i1",
+    "points": [
+      "fixed_a90_down_i2",
+      "fixed_a90_down_i3",
+      "fixed_a90_down_i4",
+      "fixed_a90_down_i5",
+      "fixed_a90_down_i6",
+      "fixed_a90_down_i7",
+      "fixed_a90_down_i8",
+      "fixed_a90_down_i9",
+      "fixed_a90_down_i10",
+      "fixed_a90_down_i11"
+    ],
+    "complete": true
+  }
+}
