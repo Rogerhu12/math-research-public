@@ -304,6 +304,40 @@ def world_forms(x,t,u,tt,tu,uu,p):
                 all_phase_common_necessary_diagonal_samples=phase),dict(first=np.stack((g1,g2,g3)),second=np.stack((II1,II2,II3)))
 
 
+
+def shifted_angular(a, shift, order):
+    """All derivatives of one real angular trigonometric interpolant."""
+    k=np.fft.rfftfreq(a.shape[1])*a.shape[1]
+    fac=np.exp(1j*k*shift)*(1j*k)**order
+    if a.shape[1]%2==0:
+        fac[-1]=(k[-1]**order)*np.cos(k[-1]*shift+order*np.pi/2)
+    return np.fft.irfft(np.fft.rfft(a,axis=1)*fac.reshape(1,-1,1),n=a.shape[1],axis=1)
+
+
+def interior_position_read(D,cfg,z,x,u,X,T,TT):
+    # A single periodic C2 annular polynomial position on each reported mesh:
+    # angular trigonometric interpolation of the value/first/second t jets
+    # at each row, followed by quintic Hermite interpolation in physical t.
+    # The unarchived true continuous endpoint fields still have data errors.
+    L=z[-3];width=L*np.diff(x)
+    raw=(X,T,TT)
+    spanjet=[a[sl]*width[:,None,None]**k for sl in (slice(None,-1),slice(1,None))
+             for k,a in enumerate(raw)]
+    reads=[]
+    for lam in (.21132486540518713,.5,.7886751345948129):
+        tt=[sum(float(HERM[j](lam,nu=i))*spanjet[j] for j in range(6))/width[:,None,None]**i
+            for i in range(3)]
+        shift=2*np.pi*.37/len(u)
+        jets=[shifted_angular(tt[it],shift,iu) for it,iu in ((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))]
+        loc=x[:-1]+lam*np.diff(x)
+        c=Chart(D,loc,u[:1],cfg)
+        p=c.fields(z)['p']
+        report,_=world_forms(*jets,p)
+        reads.append(dict(span_fraction=lam,material_angle_offset=shift,world=report))
+    return dict(radial_spans=len(width),angular_samples=len(u),
+                definition='One tensor-product C2 annular position with all derivatives from its analytic interpolant; the arrays X,Xt,Xtt and material_t/u fully reproduce it.',
+                independently_shifted_interior_reads=reads)
+
 def z_rotation(A):
     # One permitted origin-preserving yaw for the entire disk. All donor
     # quantities on every ring use this same rotation, including the pole.
@@ -389,7 +423,8 @@ def develop(D,z,cfg,nr,nu,path):
     physical['twice_largest_sampled_radius_on_retained_pieces_and_bridge']=2*max(physical['maximum_actual_radius'],
                 retain['whole_positive_disk_radius'],retain['whole_retained_shoulder_radius'])
     physical['radius_spread_after_world_correction']=np.max(np.abs(dot(X,X)-2*f['w']))
-    meta.update(status='actual glued world field sampled after the two end corrections',
+    meta.update(status='registered tensor-product Hermite bridge with true nodal and shifted interior position derivatives',
+        explicit_interpolant=interior_position_read(D,cfg,z,x,u,X,T,TT),
         material_metric=physical,retained=retain,endpoint_jet_error=er,
         position_differentiation_error_after_correction=normmax(np.gradient(X,L*x,axis=0,edge_order=2)-T),
         physical_state=archive(path/'registered-world-bridge.npz',X=X,Xt=T,Xu=Xu,Xtt=TT,Xtu=Xtu,Xuu=Xuu,
@@ -475,7 +510,7 @@ def main():
             report.setdefault('world_levels',{})[name]=out
             record(name,out)
         report['status']='completed new squared-radius bridge from the independently registered plateau shoulder and the full positive disk'
-        report['scope']='Finite regular-grid residual, radial transport and actual position checks; strict C2 endpoint agreement, equality of metrics, full reach and diameter require separate continuous verification.'
+        report['scope']='Each layout defines its own explicit Fourier by radial quintic C2 bridge. Interpolant derivatives are measured at nodes and shifted interior stations. The two layouts share the same scalar coefficients and differ in the discrete development and resulting finite positions. Spatial C2 equality with the genuine continuous donors, all-time metric, full reach and diameter require separate verification.'
         save();print('RADIUS_DARBOUX_RETURN',json.dumps(clean(report),allow_nan=False,separators=(',',':')),flush=True)
     except Exception as exc:
         report['status']='failed after saved stages';report['error']=type(exc).__name__+': '+str(exc)
