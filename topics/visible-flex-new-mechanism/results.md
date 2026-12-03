@@ -143,3 +143,6 @@
 [径变形的精确曲率与共同度量窗口](results/R938-the-exact-second-derivative-window-for-a-radially-bounded-cap.md)：同空间半径的全部材料点共用ψ,ψ′，真实二型只对ψ″作秩一变化，两个完整Schur条件给精确窗口；两零矩控制保持两端。镜相位的最优相对误差给L=(sψ′/ψ)²的必要一维区间；不排一般XYZ变化。
 
 [整圈双端高频Codazzi层无角导损失](results/end-layers-match-both-complete-high-frequency-cap-traces-without-losing-angular-derivatives.md)：同一p上的宽度λ/|k|层硬匹配三真实迹且中间全灭，每模及加权Wiener范数有与k无关的界；实际6154径函数满足可用的显式条件。Parseval把全周真实值/一导误差转成可和尾，Gauss和闭合另解。
+
+
+[一个横截流认证整个正负法向管](results/R938-a-transverse-flow-certifies-the-entire-signed-normal-tube-of-a-closed-surface.md)：|κ|<1/r且所有平行面与同一完整流横截时，每张图的覆盖为一层，同轨参数严格随偏距增加，故全法管单射与reach≥r。正定线性流或单调奇轴向场只需内偏距−r的一条支撑不等式；有限网的可行窗口本身仍不是连续证书。
