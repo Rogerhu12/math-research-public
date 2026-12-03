@@ -1,0 +1,20 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Correct the actual saved 30-degree h0.6 F5 fixed-gap, free-lower-end state on common 8x256 native quadrature, and then in a nested source-only space. Preserve the original penalty of 8 and the original mean-held top controls.",
+  "jobs": [
+    {
+      "name": "contact-h060-F5-vs-source-30deg-common-n8t256",
+      "script": "contact_dense_space_correction_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--nt",
+        "256"
+      ]
+    }
+  ]
+}
