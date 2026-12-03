@@ -48,3 +48,5 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 P的[世界目标已实核后接入](notes/2026-12-04-bbc97128-world-potential-objective.md)：47200867999 signed transport与原真实world峰6.498/1.555吻合，链Jac≤1.26e-9。新LM主残差是实际B/C及末cap三向frame，撤额外C³腰锁、精确保.52弦，design精确period根；fixed和design共读同一原NPZ efa7caff…，不重新制g。独立develop另报真实曲率/support及六帽jet。API核8a547e8d0799650fad3f62568299603b53958a92规则未变。
 
 新增[完整图度量方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)，复用真实free-cap f943bb24…与design26 d2a6f0da…，每图只建一次纯度量Jac、两阻尼实际试步，并重审完整图/材料/κ/support/非局部弦；结果待返，L²预测不写成整域sup。终端21:14 UTC仍无可用环境，继续API；API核dc5dc65bd0b66791093ff28ceda3e1bcfdb26006双README无变。
+
+[真柱腰新输入](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)只改strong wide的第一个完整径格成精确广义柱面，原有理γ和.52弦逐项保留，外肩885自由量续行85步；是新g设计。另Arb核原g+原平面测地腰的Gauss/主曲率必要界，未出实返前不登记为证毕。API核97835d048a68564fbb28999838f8cdb1ed05763a两README无差异。

@@ -207,3 +207,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 2026-12-04 / Astra-larger-bbc97128-20261204：实际signed world transport已交叉核验，合入整P主目标并含末端frame闭帽、真实精确幅度、design周期消元；启新完整地图计算，输出全部真实二jet。继续实际任务。
 
 - 2026-12-04 / Astra-larger-bbc97128：按实际闭图平台启[纯度量方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)。两真实输入/全系数Jac/有限实际试步，数据仍只进Actions工件；同步检查整个topic追踪字节预算。API规则读基准dc5dc65bd0b66791093ff28ceda3e1bcfdb26006。
+
+- 2026-12-04 / Astra-larger-bbc97128：从实际71726662…强闭图制作[单径格真柱腰](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)，同时核原冻结g的平腰必要曲率界；改变的是实际全图输入，不重复原不兼容的保腰冻结迭代。API规则基准97835d048a68564fbb28999838f8cdb1ed05763a。
