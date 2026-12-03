@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R10 已逐条发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R11 已逐条发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -31,7 +31,7 @@
 - R5 固定乘积 Kummer 的小 Brauer 商与两原通常群的位置：5cf8fa0bc963aa0bf96312dd39e388ba9ce85dc0。
 - R6 两真实挠子乘积中同时支配两因子的除子最小亏格：91eb10e6d53b947d648cde20698f9f291ba84843。
 
-R7：每个原非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高，提交6f56665a7dda13d6c36cc628e12ccbcad64d6c9b。R8：同一固定H/W在通用向量扩张上的实际对数迹极限，精确返回原Mellin二、三系数，含误差与传递方差。R8提交133e60e4aafff9faab76d9113cea1681a7b76a6d。两极限在无穷p上不能同时为零仍未证。R9构造固定亏格三曲线和两有理点，其真实二步商的中央路径是实二次单位ε²；原完整一层Selmer均可升举，且局部晶体映射满射，此单位不提供Sha上界，提交eef05f8033af4062bc6cf2c479c85e6b43a67956。R10（122c513d0f4533336b8d094fc754ed0671be9d90）把原二、三矩的核化为固定第二类Q；以BKY2017已刊单位分解换成L_E(t(P)^p)，保持原H标记。单位因子缩放掉，配对非零仍未证。
+R7：每个原非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高，提交6f56665a7dda13d6c36cc628e12ccbcad64d6c9b。R8：同一固定H/W在通用向量扩张上的实际对数迹极限，精确返回原Mellin二、三系数，含误差与传递方差。R8提交133e60e4aafff9faab76d9113cea1681a7b76a6d。两极限在无穷p上不能同时为零仍未证。R9构造固定亏格三曲线和两有理点，其真实二步商的中央路径是实二次单位ε²；原完整一层Selmer均可升举，且局部晶体映射满射，此单位不提供Sha上界，提交eef05f8033af4062bc6cf2c479c85e6b43a67956。R10（122c513d0f4533336b8d094fc754ed0671be9d90）把原二、三矩的核化为固定第二类Q；以BKY2017已刊单位分解换成L_E(t(P)^p)，保持原H标记。R11给原两矩模p^A的纯有理函数留数式，深度n=2A+2、截断J=12A+20，完整计入移动群与O。二者都未付无穷素非消失。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -48,12 +48,14 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 ## 规则与执行回执
 
-环境恢复后，最近成功真实 pull：公开 fe00b8b707f9d53876f68333d953a134580ad878；私库 b029c78a4b9fa4cf1d3a31502785d6a0218d4927。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
+环境恢复后，最近成功真实 pull：公开 7f4fc8fe8c57413800d4c499daa88d68fd141fe4；私库 b029c78a4b9fa4cf1d3a31502785d6a0218d4927。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
 
 台北14时首次终端失效；14:18重建/tmp/asha2-a091-recovered/{public,private}的tree:0稀疏副本，真实pull并核规则哈希、QUEUE未变。约15时再失效；15:20复试仍无可用环境。使用根8/17许可的小文本API，以当前main为父、expected_sha拒绝冲突，不强推；恢复后继续真pull，API不充当pull。令牌未写文件。
 
-已发表固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与MW除点域精确交（a4ae93cc8f）两篇笔记；本次单篇加入 robert-leaf-connection.md 的原级数单值/部分连接完整计算。其余已完稿笔记仍以实际入main为准。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7/R8均为用户明确授权的results文件，仅含公开来源及新推导。最近API读main为117174afec5679f54206d11ace3be1eae2eb7f20，根和本题README哈希未变。
+已发表固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与MW除点域精确交（a4ae93cc8f）两篇笔记；本次单篇加入 robert-leaf-connection.md 的原级数单值/部分连接完整计算。该篇提交06f28b8b99b4f31808d22c6397478558374850bb。其余已完稿笔记仍以实际入main为准。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7/R8均为用户明确授权的results文件，仅含公开来源及新推导。最近API读main为117174afec5679f54206d11ace3be1eae2eb7f20，根和本题README哈希未变。
 
-台北15:48终端恢复，旧目录均消失；现目录 /workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}，已以tree:0/depth1/sparse重建并真实pull，三份README哈希不变，QUEUE登记仍正确。恢复终端逐篇发布，API阶段R7–R10均已在main。
+台北15:48终端恢复，旧目录均消失；现目录 /workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}，已以tree:0/depth1/sparse重建并真实pull，三份README哈希不变，QUEUE登记仍正确。恢复终端逐篇发布，API阶段R7–R10均已在main。16:02起R11推送四次非快进逐次rebase，第五次CONNECT403；重试连接恢复，但后续pull多次超时。保留本地未发表提交，用获授权的小文本接口单篇发表，终端可用时继续真pull。
 
 HANDOFF<10KB、单MD<100KB；来源目录只读。每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。
+
+本次小文本发表前API核 main 63015ce7b57954fdc2b1edd44a9867c30016ba7e 的根及课题README blob未变；此核对不计作git pull。

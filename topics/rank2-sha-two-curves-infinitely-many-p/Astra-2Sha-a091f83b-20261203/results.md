@@ -29,3 +29,5 @@
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。上述结果均为中间进展，尚未证明无穷多个研究素数的结论。
+
+- **R11（已证明，中间结论）**：[原二、三阶分点迹的任意精度有理留数公式](results/R11-ordinary-residue-reciprocity-for-the-original-two-arithmetic-moments.md)。无需辅助选点或代数正规化常数；给出显式深度与截断界，保留全部固定标记、移动除点和原点留数。仍未证明该总和在无穷多个研究素数上非零。
