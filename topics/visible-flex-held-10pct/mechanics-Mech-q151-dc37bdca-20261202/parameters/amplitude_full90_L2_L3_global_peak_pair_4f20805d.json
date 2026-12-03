@@ -1,0 +1,26 @@
+{
+  "schema": "q151-compare-two-real-full90-shapes-g5-angular-and-local-peak-v1",
+  "broad_plan": "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
+  "broad_plan_sha256": "d2116b691a53f732a7390f5094aed898e39d13cda5617ebce0cbbce7e963fe22",
+  "broad_driver_sha256": "0097279a603b48a8520de19d0adfebed6ef998e3a1a11bf6851cd82fe4c79087",
+  "broad_receipt": "results/free_shell_H060_full90_real_L2_to_broad_L3_received_4f20805d.json",
+  "broad_receipt_sha256": "38b28531d6bb29f7c4a761798e3c265d6f335b09672f2aca8837ee45ab27f2a1",
+  "broad_producer": "47096280639/1/source-H060-real-full90-L2-to-broad-shoulder-L3/15714530843/d403caa5a3f7e87831771f62a38eb882659c7524d1887443daefda368b4fa8b5",
+  "broad_small": "results/runs/47096280639/extension-1-source-H060-real-full90-L2-to-broad-shoulder-L3/output/full90_broad_L3_result.json",
+  "broad_progress": "results/runs/47096280639/extension-1-source-H060-real-full90-L2-to-broad-shoulder-L3/output/L3_progress.json",
+  "local_q_bands": [
+    [
+      0.015,
+      0.055
+    ],
+    [
+      0.145,
+      0.245
+    ]
+  ],
+  "source_g5_shoulder_spans": 855,
+  "original_azimuths": 128,
+  "first_odd_to": 256,
+  "next_odd_on_observed_angular_failure": 512,
+  "new_equilibria": 0
+}

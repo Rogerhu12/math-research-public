@@ -52,14 +52,45 @@ def resumed(a,tmp,contract):
     folder,_=sources.fetch_members(a,a.resume,['continuation_identity.json'],tmp)
     identity=json.loads((folder/'continuation_identity.json').read_bytes())
     require(identity['contract']==contract,'Different actual parent or requested physical continuation')
-    names=[name for name in manifest['outputs'] if name.startswith(('G3/','G5/'))]
+    names=[name for name in manifest['outputs'] if name.startswith(('G3/','G5/')) or
+           name in ('pending_source_G3.json','pending_source_G5.json')]
     if names:
         root,proof=sources.fetch_members(a,a.resume,names,tmp)
         for name in names:
             dst=a.out/name
             dst.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(root/name,dst)
+        recovered_pending=[]
+        for label in STAGES:
+            stage=a.out/label
+            marker=stage/'segment_parent.json'
+            if (stage/'progress.json').is_file():
+                continue
+            pending_record=a.out/f'pending_source_{label}.json'
+            source_marker=marker if marker.is_file() else pending_record
+            if not source_marker.is_file():
+                continue
+            info=json.loads(source_marker.read_bytes())
+            relative=Path(info['retained_segment'])
+            require(len(relative.parts)==2 and relative.parts[0]=='retained_sources' and
+                    relative.parts[1].startswith(label+'_segment') and
+                    relative.parts[1][len(label+'_segment'):].isdigit(),
+                    'Invalid retained source segment path')
+            prefix=relative.as_posix()+'/'
+            extra=[name for name in manifest['outputs'] if name.startswith(prefix)]
+            require(prefix+'progress.json' in extra,'The interrupted new segment lost its retained source pointer')
+            bank,bank_proof=sources.fetch_members(a,a.resume,extra,tmp)
+            for name in extra:
+                target=a.out/name
+                target.parent.mkdir(parents=True,exist_ok=True)
+                shutil.copy2(bank/name,target)
+            stage.mkdir(parents=True,exist_ok=True)
+            if not marker.is_file():
+                shutil.copy2(source_marker,marker)
+            recovered_pending.append(dict(stage=label,retained_segment=relative.as_posix(),
+                                           files=len(extra),proof=bank_proof))
         radial.save(a.out/'restored_stage_files.json',dict(proof=proof,source_run=run,files=len(names),
+            pending_segments=recovered_pending,
             scope='Only the original source work and fields are retained. A partial state is not relabeled as a solved parent.'))
 
 
@@ -95,6 +126,28 @@ def solve_stage(a,name,seed):
     out=a.out/name
     out.mkdir(exist_ok=True)
     previous=state(out,a)
+    old_bank=None
+    pending=None
+    marker=out/'segment_parent.json'
+    pending_record=a.out/f'pending_source_{name}.json'
+    if not marker.is_file() and pending_record.is_file():
+        marker=pending_record
+    if previous is None and marker.is_file():
+        info=json.loads(marker.read_bytes())
+        rel=Path(info['retained_segment'])
+        require(len(rel.parts)==2 and rel.parts[0]=='retained_sources' and
+                rel.parts[1].startswith(name+'_segment') and
+                rel.parts[1][len(name+'_segment'):].isdigit(),'Invalid pending segment path')
+        pending=a.out/rel
+        require(radial.sha(pending/'progress.json')==info['original_progress_sha256'],
+                'The retained source pointer changed before the new segment saved a field')
+        previous=state(pending,a)
+        require(previous is not None and radial.sha(previous[0])==info['original_checkpoint_sha256'] and
+                previous[2]['x_sha256']==info['original_x_sha256'] and
+                previous[2]['status']==info['original_status'],'Different pending physical field')
+        old_bank=pending/'source_block_receipts.json'
+        bank_sha=radial.sha(old_bank) if old_bank.is_file() else None
+        require(bank_sha==info['retained_block_index_sha256'],'Different pending immutable block bank')
     if previous is not None:
         require(previous[2]['order']==int(name[1:]),'Saved source order differs')
         if previous[2]['status']=='solved':
@@ -102,7 +155,38 @@ def solve_stage(a,name,seed):
             return previous
         require(previous[2]['status'] in ('assembling_source_section','assessed_source_section','outer_iteration_budget'),
                 'Prior target field stopped for a physical reason, not a resumable numerical budget')
-        chosen=previous
+        if pending is not None:
+            # Continue the same retained source after interruption before the first new pointer.
+            chosen=previous
+        else:
+            # A continuation seed has a new run identity. Keep its old progress and
+            # all block-index files immutable, and write the new segment elsewhere.
+            root=a.out/'retained_sources'
+            root.mkdir(exist_ok=True)
+            serial=1
+            bank=root/f'{name}_segment{serial:03d}'
+            while bank.exists():
+                serial+=1
+                bank=root/f'{name}_segment{serial:03d}'
+            relative_state=previous[0].relative_to(out)
+            old_index=out/'source_block_receipts.json'
+            info=dict(
+                retained_segment=str(bank.relative_to(a.out)),
+                original_progress_sha256=radial.sha(out/'progress.json'),
+                original_checkpoint_sha256=radial.sha(previous[0]),
+                original_x_sha256=previous[2]['x_sha256'],
+                original_status=previous[2]['status'],
+                retained_block_index_sha256=radial.sha(old_index) if old_index.is_file() else None,
+                old_progress_and_block_indices_writable=False,
+                new_solver_output=str(out.relative_to(a.out)))
+            # Write intent before the atomic directory rename. If interrupted
+            # before any canonical pointer is saved, the exact old bank remains recoverable.
+            radial.save(a.out/f'pending_source_{name}.json',info)
+            out.rename(bank)
+            out.mkdir()
+            chosen=(bank/relative_state,*previous[1:])
+            old_bank=bank/'source_block_receipts.json'
+            radial.save(out/'segment_parent.json',info)
         path,digest=current(a,chosen,name+'_partial',False)
     else:
         chosen=seed
@@ -111,9 +195,9 @@ def solve_stage(a,name,seed):
     child.out=out
     child.order=int(name[1:])
     child.from_state,child.from_sha=path,digest
-    block_index=out/'source_block_receipts.json'
-    child.from_block_index=block_index if block_index.is_file() else None
-    child.from_block_sha=radial.sha(block_index) if block_index.is_file() else None
+    block_index=old_bank
+    child.from_block_index=block_index if block_index is not None and block_index.is_file() else None
+    child.from_block_sha=radial.sha(child.from_block_index) if child.from_block_index is not None else None
     try:
         fold.run(child,a.fold_plan)
     finally:

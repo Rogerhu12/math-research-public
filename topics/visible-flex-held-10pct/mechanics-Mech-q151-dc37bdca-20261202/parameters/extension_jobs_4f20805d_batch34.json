@@ -1,0 +1,105 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue three actual source folds in their original material-ring spaces; repair the original F1.875 sampler under its unchanged gate before any new equilibrium; read only the actual L2/L3 full90 fields on finer whole-domain angular peak grids.",
+  "source_parameters": [
+    "parameters/fold_source_a45_actual_K21_to_K25_4f20805d.json",
+    "parameters/fold_source_a60_actual_K21_to_K25_4f20805d.json",
+    "parameters/fold_actual_K33_to_K49_source_4f20805d.json",
+    "parameters/phase_density_F1p875_registered_source_and_correction_4f20805d.json",
+    "parameters/amplitude_full90_L2_L3_global_peak_pair_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a45-actual-48ring-K21-to-K25-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_K21_to_K25_4f20805d.json",
+        "--request-sha",
+        "ac6d36cf0b02934e8f94f889e48e779d74febd5b4ef04aa92e664ff52316cf93",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "fold-source-a60-actual-48ring-K21-to-K25-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_actual_K21_to_K25_4f20805d.json",
+        "--request-sha",
+        "02968b49d3ec07198d7f40ca7036911294e15779ea27184fb61b191a0a4639bb",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "fold-source-a90-actual-K33-to-K49-G3-G5",
+      "script": "fold_actual_K33_to_K49_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K33_to_K49_source_4f20805d.json",
+        "--request-sha",
+        "856a926dfb977699b3d50c2425dc752750cca43ea7d49acb6f39ce03fcb94531",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "H010-alpha5-K41-F1p875-registered-source-actual-parent",
+      "script": "amplitude_phase_density_registered_F1p875_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/phase_density_F1p875_registered_source_and_correction_4f20805d.json",
+        "--plan-sha",
+        "db6009461c8c2a4c44f66a443e67a06943f9c99811a2a934260ce6bba8ce7641",
+        "--max-steps",
+        "55",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "source-H060-real-full90-L2-L3-whole-G5-angular-strain-peaks",
+      "script": "amplitude_full90_L2_L3_global_surface_peaks_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_full90_L2_L3_global_peak_pair_4f20805d.json",
+        "--plan-sha",
+        "3fede48ab148e4e0cecb2df941b88a43cdd442a3ffb0164d877fbcc9e91b0dd0",
+        "--minutes",
+        "230"
+      ]
+    }
+  ]
+}
