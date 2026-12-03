@@ -38,6 +38,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R46 | 每个Hα+c/B在C(t)上超越，真实cuspidal投影与Gaussian球面严格正谱排除代数性 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
+| R51 | 真两步(p+U_geom²)I=pM I*；偶壳同源切向均值=(1−(−p)^−h)I*，代数切向精确减L₂h/(6e₂h) |
 | R52 | 原普通Kθ′=c₀G₋′(0)(x)，真实tame半det提升的另CM支在原点恒零，全depletion及Igusa框已核 |
 | R48 | alternate CM的原空间双jet来自固定Jacobi germ；真实中心Euler归一与对称延拓保留全部原对角系数 |
 | R49 | 原普通ST测度的unit Mellin给整个原Katz商的规范signed平方根，原K′非零即usual有限 |
@@ -63,4 +64,4 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 - 20:11执行端再次中断（transport恢复超时45秒），native本条未能启动，按根8/17继续API小文本发表；恢复后重取远端。20:12 API核public 558429a716f848fb3b6df9af5c58c38a03e80edb、private 37361dbcc02fd2bcba8eb48059d7f70e1f122789，两根及题blob均未变；此非实际pull。此前18:31已从远端取回两次中断的API进度。旧未发表847dc85不是成功提交，不覆盖其后结果。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
-最近API public规则回读：ad52040a7428587f76dab65dd06c778105e86587。
+最近API public规则回读：cbc96df00a37022bf2961c3075d8f4ef21079cc2。

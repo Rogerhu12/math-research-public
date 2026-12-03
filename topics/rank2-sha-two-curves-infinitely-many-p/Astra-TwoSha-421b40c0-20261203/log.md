@@ -235,8 +235,13 @@ R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19d
 根全审1c5f1c3f8c188ef38d8398385b52cdd240fc0c76，逐式核第一圈V_p返回及Euler、P_L理想格和unit计数、Maass迭代binomial系数、det-normalized真实tame同源因子、2πi与原κ的全部常数、两refinement对称平均的even符号。R50已实际推9e3d5cf80a8504405cc667c5a6a8a08d9ad84c72。未将固定空间生成函数当成二p-adic权family或给未知I*非零。
 
 
-## 2026-12-03 20:29 台北：R52原普通单支
+## 2026-12-03 20:26 台北：R52原普通单支
 
 根全文审核7bc2b23d6dba8b28d233506b43aab18ac00ba287，核cB恒定、Igusa换框、Howe Theorem A之det共轭与负指数、双half-det导数、同一primitive conductor、两个CM型及class-number-one完整toric period。Howe arXiv2003.11129v2 ThA/Cor6.3.1/Cor6.5.1/§7.1与Castella–Hsieh§3.1原文已核；所有finite Euler逐项保留，非unit π^s未非法解析插值。普通signed root已由R49付清，活支非零仍未知。R48实际提交e11115500627a621aac7d8e9fbc1ed77ee6b23a2。
 
 R52 API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。
+
+
+## 2026-12-03 20:27 台北：R51完整相对两步
+
+根全审fd867e70019648d305ba529ce1f0c2340d6ce09f，核每首步的M条完整移动迹、[-p]diamond、归一primitive常数、étale切向log Jacobian、全部壳计数与递推、判别式切向1/6系数、K的u logu余项及Gauss边界聚极论证。R52实际提交cbc96df00a37022bf2961c3075d8f4ef21079cc2，#17评论7378237048；R48评论7378237554。20:26再次native读取直接报无可用执行环境，继续API小文本，不虚报pull；前条日志时间依据实际clock改为20:26。

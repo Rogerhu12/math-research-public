@@ -260,3 +260,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R52：原普通斜率的单一holomorphic CM族切向
 
 [R52完整证明](results/R52-original-ordinary-logarithmic-slope-as-one-holomorphic-cm-tangent.md)。对全部充分大Gaussian分裂p，规范Igusa框给Gθ=c₀Fθ^Ig；Howe完整circle算子与原ST测度的unit Mellin精确相等。真实有限tame向量以负half-det指数提升为两个holomorphic CM族，两导数之和等于原Kθ′。固定正秩L(E_d,1)=0经原完整toric period使其中一支在原CM点恒零，包含全部p-depletion和传递标记，故Kθ′(0)=c₀G₋′(0)(x)。不假设weight-one étaleness，不把该导数认同固定代数对数或高度；非零仍未证明。
+
+
+## R51：真实两步primitive及偶壳切向值
+
+[R51完整证明](results/R51-oriented-two-step-primitive-and-even-tangent-values.md)。对每一真实首步D，I(x)+Σ_{q′≠q_D∨}I(q′q_Dx)=M I*，保留[-p]传递标记及原归一。排一首线后得到(p+U_geom²)I=pM I*和指定relative divisor。偶壳同源传来的切向均值精确为(1−(−p)^−h)I*；改为代数判别式切向则减L₂h/(6e₂h)。统一K=I−FB logX同时给odd/even常数，但仍含u logu，未成为解析函数。裸微分的无限非零even极点阻止经Gauss边界亚纯延拓；完整trace可消极，尚无其固定尖点值。
