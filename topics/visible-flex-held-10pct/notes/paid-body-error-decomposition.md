@@ -570,7 +570,9 @@ b9484a599d60e395cafa7258690df32bca330fc2 /
 - c56f552e5d62b4a4ae17c63ac8940f41805960e8（10:07:22 UTC）；
 - 3d50bc3d0c7aee8e3776f5e4cab4001fabd52fac（10:11:42 UTC）。
 
-合并工作树实际 checkout 到最后一个头，并继续使用冻结计算源；
-没有把 checkout 称为额外一次 pull。
+合并工作树在 10:15:09 UTC 另外实际执行了一次
+pull --rebase origin main，回报 Already up to date，
+再次确认 3d50bc3d0c7aee8e3776f5e4cab4001fabd52fac
+和两规空差，并继续使用冻结计算源。
 本地终端在发布前再次尝试真实 pull 时仍报告不可用，
 故小源和正文通过已有授权的非 force GitHub 写入保存。
