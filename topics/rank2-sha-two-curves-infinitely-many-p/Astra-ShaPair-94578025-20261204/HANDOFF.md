@@ -58,30 +58,15 @@
 
 - R12：原共同800的split Mellin平方保留reference相位及Euler项，H_F′(0)非零给usual有限；δβ^-2首壳解析准确等价于被tame角群杀掉的全部分支两矩为零。full tame模μ4时usual无限付同一R9向量延拓，有限固定角不能覆盖所有p。
 
+- R13：同一固定Euler D²与角差分平方的扩行向量保留原首壳条件；全好位t喷射由n!C_n清分母，log C_n=O(n/log n)。此o(n)在阶乘之后，原τ不能据此视为零。
+
 ## 规则与实际同步
 
-初期规则核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`；后续实际同步记录如下。
+初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
 
-已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
+公开实际pull核点：
 
-部分克隆在本会workspace的repos/，public/private为别名；旧/tmp失效。源目录只读，不强推；令牌仅临时命令环境。
-
-每结论单独commit/push，非快进立即pull/rebase重试。HANDOFF≤10KB，Markdown≤100KB；未完证明只放notes/open。
-
-重置恢复后公开实际 pull `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`，根及题面 blobs 未变；未将 clone/API 读点冒充 pull。
-
-新会 #53/#55 的 HANDOFF 和当前全部评论已读；#53普通完整阶乘/精确整数范数/薄集与共同指标、#55 mixed Hom/新共同Heegner场与半属迹直接引用，避免重复。本会继续惰素完整块、原高位算子、固定共同800读数，以及旧D=−959原属类。
-
-私库恢复后的实际 pull：`436d75ae0a15b673f0d2b719f3cd98c675052461`；根 README blob 仍为上述 f91824ac，无规则差异。R5补充已推 `b87706ba068cce792ccde0f8485a7eb3c6d47367`。
-
-R6 已推 `5e8a78d7e93670e383f4ee1b19c6824a890ee9cf`。
-
-R7 已推 `3cc759cb66deb82b7755b439be40eb9a643c164f`（一次非快进后立即 rebase 重推成功）。
-
-R6全部中央权补充已推 `67a92808283d890a7ef6901c9df5434c4577f841`。
-
-后续实际公开 pull 均已比较上述根与题面 blob、无变化，提交依次为：
-
+- `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`
 - `c5ebca2e0ea3143d8ad3bf9d46097877ce023b3f`
 - `e4eccc5e7e8f20ae7320b7d74a58f170dee4999a`
 - `a4a1d71377eef0eca41625bc6282360b0e96c2e3`
@@ -93,25 +78,21 @@ R6全部中央权补充已推 `67a92808283d890a7ef6901c9df5434c4577f841`。
 - `2fc5e6ba35e6feba06c05d72aa8c01b5269530eb`
 - `a428de05b66e9a16a7830851dbd3d1ba7dd62517`
 - `07894cf64141a955a8db23e6a5da308dab0592b8`
+- `dccef54a0e3fa6a53b20a526d3ecd8374b0af999`
+- `9ce29fe712e4b86054240ecfe40f09abc902d9e6`
+- `c32f93873e24860816dc57968885f3d65732dd25`
+- `899205d5e049a48c962f5c70c7737a4c5f82e286`
+- `7586292334d08b94d39c4e9568adaafc6347069e`
+- `e24f86289974b2e069b5aa001c4ad92925b21e6f`
 
-R8 已推 `b868deddf922dbe0987f2ebc0407aecb46b11f9b`。
+私库后续实际pull：`436d75ae0a15b673f0d2b719f3cd98c675052461`、`98313c2f2f49585920dd13ddf72f8c2ebfeff022`（18:40 UTC）；根blob未变。没有把API读点冒充pull。
 
-已核公开 pull：`dccef54a0e3fa6a53b20a526d3ecd8374b0af999`，规则未变。
+部分克隆在本会workspace的repos/，public/private为别名；旧/tmp失效。源目录只读，不强推；令牌仅临时命令环境。每结论单独commit/push，非快进立即pull/rebase重试。HANDOFF≤10KB，Markdown≤100KB；未完证明只放notes/open。逐篇发布SHA和细节在log/results与#52相应评论。
 
-R9 已推 `3f92394d65a145dddff5c8bb247843758a941292`。
+已读新会#53/#55的HANDOFF及增量issue评论，已核#53原Hankel R7，R8新惰素无条件基线待细读；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-已核公开 pull：`9ce29fe712e4b86054240ecfe40f09abc902d9e6`，规则未变。
+最近已推R11 `aa6e179eb6cadf28f602dbfbf51967b4e8d400d4`、R12 `6c7ea6b61dae27381d07bc0d79af87630ee72e52`；后续Euler扩行与原raw τ分别核算。
 
-私库实际 pull `98313c2f2f49585920dd13ddf72f8c2ebfeff022`，根 README blob 未变；R10已推 `d6dd24cb6a7f5b3e53673c04827374a134e59368`。
+规则差异核验后的实际 pull 主线提交：`1c59bbded83428a65d3907fa67f01cb4e391426c`（根与题面无变化）。
 
-已核公开 pull：`c32f93873e24860816dc57968885f3d65732dd25`，规则未变。
-
-已核公开 pull：`899205d5e049a48c962f5c70c7737a4c5f82e286`，规则未变。
-
-R9全局向量补充已推 `c4ddc950fe7abdf43db74796361f18dfdd4d5e5b`；原同一J在split处的Mellin/首壳桥正审核，保留full-tame条件。
-
-已核公开 pull：`7586292334d08b94d39c4e9568adaafc6347069e`，规则未变。
-
-R11已推 `aa6e179eb6cadf28f602dbfbf51967b4e8d400d4`；Euler扩行的额外分母与原未归一τ区别继续审计。
-
-规则差异核验后的实际 pull 主线提交：`e24f86289974b2e069b5aa001c4ad92925b21e6f`（根与题面无变化）。
+规则差异核验后的实际 pull 主线提交：`eae94b1e0efa9d640494a2b5979ffbc221e81c8e`（根与题面无变化）。

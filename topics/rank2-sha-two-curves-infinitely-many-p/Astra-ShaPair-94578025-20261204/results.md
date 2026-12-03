@@ -33,3 +33,5 @@
 - **R11（已证明，中间结果）**：[真实几何局部基与归一原mixed族](results/R11-integral-geometric-basis-and-the-normalized-original-mixed-family.md)。在整个原局部整格上支付任意j的j!，得到U_d(Z)属于(pZ)^{s_d}的限制解析族；所有正整数值的绝对收敛Hecke乘积非零，故原深读数斜率e_d有限且≥s_d。尚未证明其中一个e_d在无穷p至多3。
 
 - **R12（已证明，中间结果）**：[同一原共同800函数的普通首壳](results/R12-the-ordinary-first-shell-of-the-same-original-elliptic-germs.md)。原ordinary Katz商严格等于两个真实椭圆导数测度Mellin之商的平方与单位相位，参考常数在所有好split p非零；固定二次角解的首壳延拓准确检验全体残余不变分支的前两矩。joint tame模μ4满时usual无限付给R9同一向量；未控制分支在有限角列表的正密度素数上仍存在。
+
+- **R13（已证明，中间结果）**：[固定Euler与Gaussian扩行及次线性额外分母](results/R13-one-fixed-euler-and-gaussian-equation-with-sublinear-extra-denominators.md)。D²U+Σδ_iδ_jV_ij=J有同一固定全局向量，保原两类素数的首壳条件；全好位的原t喷射由n!C_n清分母，log C_n=O(n/log n)，固定坏位另为O(n)。这是额外于n!的界，不证明原τ为零或主目标。
