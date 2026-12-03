@@ -1490,6 +1490,50 @@
         "sha256": "644451d047c7a590ee402c3dfa9242ab1c1cbe9d520ae931c08607790db605e9",
         "coefficients": 574
       }
+    },
+    {
+      "C_mm": 7.393083885748059,
+      "h_mm": 0.062346298759707895,
+      "force_N": 1.576420302346245e-06,
+      "U_J": 0.00018089897037100079,
+      "initializer": "native_fixed_C_sensitivity",
+      "projected_residual": 7.84737640251757e-07,
+      "constraint_inf": 1.6161791458948865e-19,
+      "Um_J": 2.3365449129772927e-05,
+      "Ub_J": 0.0001575335212412281,
+      "native_stationarity_pass": true,
+      "native_tolerance": 1.9756206310976495e-06,
+      "native_newton_directions": 0,
+      "energy_and_tangent": "original_span",
+      "final_peak_search": false,
+      "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "native_reference_audit": {
+        "dual": 8.151994749902079e-07,
+        "bordered_relative_residual": 1.3975830102878827e-15,
+        "metric_id": "204b3a188f3c98c6825dbc15472c55b12b0e6998764a72c17c6b52391f6b2597",
+        "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "h_mm": 0.062346298759707895,
+        "state_sha256": "13c134c5c6400a4efd7d201ef82d6fb47bd56cc7310a89955dc3cae9d717df50"
+      },
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -0.002783775468096776,
+      "native_tangent_state_sha256": "13c134c5c6400a4efd7d201ef82d6fb47bd56cc7310a89955dc3cae9d717df50",
+      "native_tangent_sha256": "7556cbd15fbeec115bfd439e4effad79354beef006716681f15f8d8e7d2e255a",
+      "native_tangent_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "continuation_stage": "radial_corrector",
+      "rms_step_mm": 0.00033775361997002984,
+      "attempt": 0,
+      "state": {
+        "file": "section_040.npy",
+        "sha256": "13c134c5c6400a4efd7d201ef82d6fb47bd56cc7310a89955dc3cae9d717df50",
+        "coefficients": 574
+      }
     }
   ]
 }
