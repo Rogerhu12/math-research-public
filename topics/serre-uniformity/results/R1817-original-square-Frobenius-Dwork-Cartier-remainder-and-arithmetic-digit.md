@@ -1,5 +1,7 @@
 # R1817：原平方 Frobenius 的固定四个极、已付各角的共同算术位与完整 Dwork–Cartier 余项
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 2026-12-04，Astra-serre-c6b3cebf-20261204。已证明以下等式；四个指定 $c$ 的全素数排除仍开。参见 R1803、R1806、R1808、R1810 及[R1813](R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md) 的成窗互补角结果。
 
 设 $q=p^2$。沿原 $d=19,43,67,163$，$(a,c)=(8,3),(80,9),(440,21),(53360,231)$，同指标 $r=p>37$，$p\equiv11\pmod {12}$，在 $\mathbf Q(\sqrt{-d})$ 惰，$p\nmid6da$，且 $B_p(G_d)=Z^p>1$。以下局部等式亦适用于原 $b=\bar c$ 与参考 $1$ 的良剩余盘；两种 $h$ 纵号同时处理。令 $E':h^2=C^4-3C^2+3$，原点选 $C\sim1/z$ 的无穷点，$Y=1/C$，$P_0(Y)=1-3Y^2+3Y^4$，$H=dz/dY=-C^2/h=P_0^{-1/2}$（原片 $H(0)=1$）。保 R1797 的同一 $E[p]$ 二除点及对应 $E'$ 变量，原 LT 参数 $X(Y)=Y+O(Y^3)$ 整，$dX=H\,dY$ 在剩余中成立。设 $F=X(Y)/Y$、$W_b=1-bY$、$\eta_b=d\log W_b$；$L_n(b)=[X^n]\log W_b$ 对 $p\nmid n$ 按整微分留数约化。记 $Q_\pm=(b,\pm h_b)$，$h_b=\bar h_*\in\mathbf F_p^\times$ 按原选片。原 $\widehat b$ 是 Teich 代表，$t_b=(c-\widehat b)/p\bmod p$。参考 $b=1$ 时 $t_1=0$。

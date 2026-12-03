@@ -1,5 +1,7 @@
 # R1819：全部异常指数的低权、判别式线性层 CM 参考
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 日期 2026-12-04。本文推广[线性射线标记](R1818-original-linear-ray-class-marking-and-prescribed-dyadic-CM-reference.md)的 CM 比较到全部 $p>37$。允许任意有理 $j$；不假设商域固定或其类数为一。
 
 ## 1. 结论

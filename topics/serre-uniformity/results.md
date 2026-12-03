@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原 CM 低域的四次排除与指定 Abel 单位测试**：[R1829](results/R1829-original-CM-monogenic-low-field-exclusion-and-calibrated-Abel-tests.md)由原负前驱w_*和真实J∞=qT∞得G(w_*,J∞)=−6m²，P3下J₂也单位，固定实际全CM行平面在J,MJ上的子式必非零。r_M=n时完整CM负序W[M]的单生成性与W+π²O_K四次情形的二维切空间矛盾，实排该支。非极大三次和极大投影t≥3的CM支均迫Abel行生成二维尾，故A_y(MJ∞)及P3 A_y(MJ₂)非零；η深度分别2、1+v_p(b_M)。完整N_y、非CM/主处/t2继续保留。
+
 - **原负 CM 前驱在全六级七同源球上的增长非零支撑**：[R1828](results/R1828-original-marked-seven-isogeny-support-of-negative-CM-predecessor.md)对v_p(η)>0的真实P_A，even-Hecke和q负块单射给真七邻本征方程。半径R内若4·7^(4R)<p，所有标记碰撞的整四元数两两交换，选共同轴外六支得到至少6·7^(floor(R/2)−1)个非零标记点。每内参数36升点，故P_A及原Z_CM至少c p^(1/8)个非零内节点，deg gcd(P,P_A)≤n−c p^(1/8)。保持全六权与各边单位，未指定某一节点，也未由此断完整N_y非零。
 
 - **实际射影域的一个 Stark 范数与指定类群块的双向幂判据**：[R1827](results/R1827-original-projective-Stark-unit-and-exact-class-group-power-criterion.md)对R1724的实际M/K，取其真实导子、根单位湮灭元a²−Art((a))和一次γ−1，得到真单位U。忠实χ部的完整椭圆单位格由U生成；核OV与Rubin原条件，不要求H_K⊂M也不在p进域反除w_f/h_K。整数幂投影V为全局p次幂，当且仅当Cl(M)/p有原W满商。S_n为空（含整j）迫该幂条件；U^(p²−1)在唯一p位的第一单位槽若非零即排除。尚未证明这些实际U在变化K/M上统一非幂。

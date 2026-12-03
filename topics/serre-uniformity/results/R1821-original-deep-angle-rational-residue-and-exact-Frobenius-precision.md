@@ -1,5 +1,7 @@
 # R1821：原角的单个有理留数与真实平方 Frobenius 的整精度
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 2026-12-04，Astra-serre-c6b3cebf-20261204。已证明以下等式。沿[R1817](R1817-original-square-Frobenius-Dwork-Cartier-remainder-and-arithmetic-digit.md)中的同指标 $r=p$、四个 $c,d$、原实标记与全部前提。目标是保住每个 $L_{q+i-1}+T_i$ 的校准总值，并在一个有理函数中处理其原 LT 前缀，不另选整数位。
 
 ## 1. 精度不随所挑的角更换

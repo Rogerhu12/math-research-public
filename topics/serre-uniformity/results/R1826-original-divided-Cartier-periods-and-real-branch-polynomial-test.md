@@ -1,5 +1,7 @@
 # R1826　固定四次的一次除 p Cartier、两条准周期与原实支检验
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 2026-12-04，Astra-serre-c6b3cebf-20261204。沿 [R1825 §4](R1825-original-nonlinear-marked-Cartier-elimination-and-four-branch-residues.md) 的同指标 O2 限定。此处 $p>37,\ p\equiv11\bmod12$，$q=p^2$，$F=1-3Y^2+3Y^4,\ H=F^{-1/2}=\sum_{n\ge0}h_nY^n$（$H(0)=1$）。固定特征零原函数
 \[
  z=\int_0^Y H(t)\,dt,\qquad u=\int_0^Y t^2H(t)\,dt.

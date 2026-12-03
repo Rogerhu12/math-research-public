@@ -1,5 +1,7 @@
 # R1820：实际整数迹、CM 系数域在 p 的分解与 Hilbert 类域上的真椭圆参考
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 日期 2026-12-04。沿用[四同余类构造](R1819-original-all-prime-low-weight-linear-level-CM-comparison.md)。$K$ 为真 Cartan 商域，$D=|d_K|$，$h=h_K$，$p>37$ 是真异常素数，$m=\gcd(12,p+1)/2\in\{1,2,3,6\}$。主陈述仍允许非整 $j$。
 
 ## 1. 先明确被比较的系数

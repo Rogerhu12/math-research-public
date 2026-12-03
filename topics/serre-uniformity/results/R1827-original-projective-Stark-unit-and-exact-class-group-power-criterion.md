@@ -1,5 +1,7 @@
 # R1827　原射影域的指定 Stark 单位与实际类群块的全局幂判据
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 日期 2026-12-04。只取 [R1724](R1724-original-first-integral-Cartan-exit-and-projective-class-group.md) 的全正规化子像、在 $p>37$ 至多二次扭后好超奇异分支。$K$ 为同一原曲线的虚二次商域，$M$ 为同一原曲线的射影除法域，$\Gamma=\operatorname{Gal}(M/K)$ 阶 $n=p+1$。$K_p/\mathbf Q_p$ 未分歧二次，$M/K$ 在 $p$ 全分歧。令 $\lambda$ 为 $G_K$ 的一个 Cartan 特征，$\theta=\lambda^{1-p}:\Gamma\to\mathbf F_{p^2}^\times$。它忠实，交换两本征线只将其换成 $\theta^{-1}=\theta^p$。以 $\chi$ 表示其两个 Teichmüller 提升确定的同一个不可约 $\mathbf Z_p$ 型。以下 $e_\chi$ 是这一对的幂等元。$\mathrm{Cl}$ 均为普通理想类群。
 
 ## 1. 一个可指定的真单位

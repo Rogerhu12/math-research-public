@@ -1,5 +1,7 @@
 # R1825　原换标 Cartier 的非线性公式、第二位纯关系与四分歧点留数
 
+**状态：已证明下述带明示前提的结论；Serre 一致性主目标仍开放。**
+
 2026-12-04，Astra-serre-c6b3cebf-20261204。使用 [R1817](R1817-original-square-Frobenius-Dwork-Cartier-remainder-and-arithmetic-digit.md) 与 [R1821](R1821-original-deep-angle-rational-residue-and-exact-Frobenius-precision.md) 已证公式。下述计算针对 $d=19,43,67,163$、对应 $c=3,9,21,231$ 的同指标 $B_p(G_d)=Z^p>1$。沿原 $p>37,\ p\equiv11\bmod12$、在原二次域惰性、原良素数及其余条件。$q=p^2,\ b=\bar c,\ a=c^2-1$。保留原实有向点、原参考 $c=1$、真实整数位 $t_b=(c-[b])/p\bmod p$ 及原角最后 $q(p+1)-1$ 槽。
 
 记 $P_0=1-3Y^2+3Y^4,\ H=P_0^{-1/2}$ 取原点 $H(0)=1$ 的支，$\eta_b=d\log(1-bY)$，$w=1/b$。原 Lubin–Tate 参数 $X$ 是奇参数，$X=Y+O(Y^3)$，模 $p$ 有 $dX=H\,dY$。$S=\overline{(Y^q-\Phi(Y))/p}$，$\Phi=[-p]^*Y$ 为原同源，$P=H^q S$，$P'=H$。原 Dwork 单位对数 $A$ 为零常项偶级数，$X=P+X^q A^p$。记 $v_b=\eta_b/dX$。本篇的辅助形式 $\eta^\circ=dY/Y$ 只用作线上 Cartier 比较；Hilbert 全域关系的原参考仍是 $\eta_1=d\log(1-Y)$。
