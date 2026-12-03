@@ -74,7 +74,8 @@ def run(a):
         from contact_F15_native_frame_replay_4f20805d import loaded_sources
         from contact_F15_nested_ritz_4f20805d import coordinate_indices,nested_tangent,embed
         from contact_parent_stream_rule_4f20805d import StreamedShell
-        from contact_source_predict_correct_4f20805d import LoadedControl,ShellRule,certificate
+        from contact_source_predict_correct_4f20805d import ShellRule,certificate
+        from contact_source_material_tangent_reuse_4f20805d import MaterialTangentCache,PathControl
         from contact_source_path_select_4f20805d import advance,physical_label,POSITIVE
         from contact_source_path_sampling_4f20805d import audit
         modules=loaded_sources(frozen,native['model_source_sha256'],(Contact,Experiment,FreeShell,Q151Geometry),before)
@@ -151,7 +152,7 @@ def run(a):
             return StreamedShell(sh,SimpleNamespace(geometry=geo),None,'source',c['angular'],None,c['cap_panels'],
                                  c['order'],a.grid_dir,share*budget,a.tile_rings,guard)
         low=ShellRule(stream('predictor',.34),'g3t256')
-        high=ShellRule(stream('fine',.66),'g5t512')
+        high=ShellRule(MaterialTangentCache(stream('fine',.66)),'g5t512')
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
                     material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
@@ -165,7 +166,8 @@ def run(a):
             receipt.update(stage='registered-target',physical_model_sha256=physical,operator=identity,
                            imported_modules=modules,initial_pose_sha_matches=raw(A)==target['A_sha256']);flush()
             def ctrl(deg):
-                q=LoadedControl(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
+                q=PathControl(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
+                q.fine_material_rule=high
                 q.refine_contact_switch=(p.gap=='fixed')
                 return q
             point=ctrl(target['theta_deg'])
@@ -256,7 +258,8 @@ def run(a):
                 receipt['completed'].append(dict(index=i,theta_deg=actual['theta_deg'],endpoint=actual['endpoint'],
                           projected_inf=actual['actual']['projected_inf'],stationary=actual['stationary_on_fine_rule'],
                           stable=actual['stable_on_fine_rule'],selected=actual['selected_seed']))
-                receipt['traversals']=dict(mixed=low.traversals,fine=high.traversals,mixed_cache_uses=low.hits,fine_cache_uses=high.hits)
+                receipt['traversals']=dict(mixed=low.traversals,fine=high.traversals,mixed_cache_uses=low.hits,fine_cache_uses=high.hits,
+                                           fine_material_H=high.stream.summary())
                 receipt['stage']='path-progress';flush()
                 if not actual['stationary_on_fine_rule']:
                     receipt['stage']='unresolved-fine-stationarity';flush();return 2
@@ -298,6 +301,7 @@ def run(a):
                     if release_complete:release_complete=releases(closure)
             if not release_complete:
                 receipt['stage']='loaded continuation preserved, one or more release fields unresolved';flush();return 2
+            receipt['fine_material_H']=high.stream.summary()
             receipt['stage']='complete';flush()
         finally:
             low.stream.close();high.stream.close()
