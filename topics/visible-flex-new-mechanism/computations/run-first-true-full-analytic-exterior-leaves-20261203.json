@@ -2,7 +2,7 @@
   "identity": "Read normalized material motion on the physical entropy exterior with two genuine Frenet rims",
   "kind": "first-true-full-analytic-exterior-leaves",
   "source_script": "scripts/torsion_helix_actual_full_analytic_exterior_leaves.py",
-  "source_git_blob": "842dd8369e84804ae22196409dda086b75116ae4",
+  "source_git_blob": "edef28abacf8a9b6bc4bfd6d8f91deff039e150b",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
