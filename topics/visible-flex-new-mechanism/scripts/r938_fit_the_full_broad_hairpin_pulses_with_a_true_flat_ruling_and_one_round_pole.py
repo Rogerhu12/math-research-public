@@ -112,10 +112,14 @@ class Work:
         aa,ww=gauss(ac,cfg['angle_quad'])
         self.a=np.r_[0.,aa,np.pi/2];self.wa=np.r_[0.,ww,0.]
         self.tab,self.xy=mat.angular(self.a,sheet.waist,sheet.m)
+        self.flatends=sheet.rad.fields(np.array([LEFT,RIGHT]))
         self.W=np.sqrt(self.wt[:,None]*(self.wa[None,:]+.002/len(ww)))
         self.density=self.wt[:,None]*self.wa[None,:]
 
     def evaluate(self,x,read=False):
+        # Along each longitude the entire flat-section angle Jacobian is affine in s.
+        # Its exact radial minimum is the minimum of these two genuine end stations.
+        flatends=self.sheet.fields(x,self.flatends,self.tab) if not np.iscomplexobj(x) else None
         d=self.sheet.fields(x,self.rr,self.tab);N,e,F=vectors(d,self.a)
         tor=d['T'];kap=shape(d);p=d['p'][:,None]
         # Upper receiver starts at .18. The round pole is attached by one height; horizontal center is fixed by mirrors.
@@ -132,7 +136,7 @@ class Work:
             i,j=np.unravel_index(np.argmax(abs(tor)),tor.shape)
             return dict(torsion_max=float(abs(tor[i,j])),torsion_rms=float(np.sqrt(np.sum(self.density*tor**2)/self.density.sum())),
                  worst_torsion=[float(self.s[i]),float(self.a[j])],flat_torsion=float(np.max(abs(tor[flat]))),
-                 flat_min_angle_jac=float(d['den'][flat].min()),min_angle_jac=float(d['den'].min()),
+                 flat_min_angle_jac_complete_radius_sampled_angle=float(flatends['den'].min()),min_angle_jac=float(d['den'].min()),
                  max_abs_Y=float(np.max(abs(d['y']))),smallest_flat_L=float(d['flat'].min()),
                  marked_rim_max=float(np.max(np.linalg.norm(gap,axis=1))),
                  terminal_vector_primitive_max=float(np.max(np.linalg.norm(charge,axis=1))),height=float(height),
