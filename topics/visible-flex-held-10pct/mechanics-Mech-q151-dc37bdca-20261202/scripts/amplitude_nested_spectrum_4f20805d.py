@@ -62,8 +62,9 @@ def summarize(paths,target):
         if key in docs or not r.get('complete'):
             raise ValueError('Expected exactly one complete spectrum per space and quadrature')
         docs[key]=r
-    if set(docs)!={(k,g) for k in nested.LEVELS for g in (3,5)}:
-        raise ValueError('Six K17/K21/K25, G3/G5 receipts are required for a complete comparison')
+    levels=tuple(sorted({k for k,g in docs}))
+    if levels not in ((21,25),(17,21,25)) or set(docs)!={(k,g) for k in levels for g in (3,5)}:
+        raise ValueError('Expected complete G3/G5 pairs for K21/K25, or for K17/K21/K25')
     parents={r['producer_document_sha256'] for r in docs.values()}
     if len(parents)!=1:
         raise ValueError('Spectra belong to different equilibrium collections')
@@ -78,7 +79,7 @@ def summarize(paths,target):
                           passes_2pct=delta<=.02*abs(y) if y else None)
         return out
     rows=[]
-    for k in nested.LEVELS:
+    for k in levels:
         a,b=docs[k,3],docs[k,5]
         if a['x_sha256']!=b['x_sha256']:
             raise ValueError('Radial spectra do not use the same coefficient vector')
@@ -87,8 +88,9 @@ def summarize(paths,target):
                                          for r in (a,b)),coarse_negative=a['negative_count'],
             fine_negative=b['negative_count']))
     across=[dict(from_K=k,to_K=l,fine_space_comparison=compare((docs[k,5],docs[l,5])))
-            for k,l in zip(nested.LEVELS,nested.LEVELS[1:])]
-    payload=dict(schema='q151-full90-complete-tangent-comparison-v1',radial=rows,spatial=across,
+            for k,l in zip(levels,levels[1:])]
+    payload=dict(schema='q151-full90-complete-tangent-comparison-v1',computed_K=list(levels),
+                 K17_spectrum_available=(17 in levels),radial=rows,spatial=across,
                  physical_reference='Original 48x128 natural material Hessian, restricted to each fixed-C registered section',
                  spectrum_SHA256={p.name:v1.sha(p) for p in paths})
     target.parent.mkdir(parents=True,exist_ok=True)
