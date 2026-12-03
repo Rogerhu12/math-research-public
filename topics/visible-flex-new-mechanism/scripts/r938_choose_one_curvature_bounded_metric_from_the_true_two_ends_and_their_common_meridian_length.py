@@ -143,7 +143,7 @@ class Reference:
 
 
 def choose(groups,original_labels,left,right,hard,op):
-    b=op['endpoint_b'];dist,envelope=all_labels(left,right,b)
+    b=op['endpoint_b'];dist,envelope=all_labels(left,right,1/op['reach'])
     axes=mirrors(original_labels,left,right,b)
     d={}
     for g in groups:
@@ -164,7 +164,10 @@ def choose(groups,original_labels,left,right,hard,op):
         diagnostics.append(dict(length=float(L),label_deficit=gap,strict_axes=len(arms)))
         if gap<=1.e-7 and len(arms)==2:
             candidates.append((abs(L-ideal),L,arms))
-    report=dict(label_count=len(original_labels),largest_actual_chord=float(max(dist)),
+    report=dict(label_count=len(original_labels),necessary_directional_b=1/op['reach'],constructed_axis_b=b,
+                terminal_meridian_speed_ranges=[[float(np.linalg.norm(J[1],axis=-1).min()),float(np.linalg.norm(J[1],axis=-1).max())] for J in (left,right)],
+                terminal_mixed_max=[float(np.max(abs(np.sum(J[1]*J[2],axis=-1)))) for J in (left,right)],
+                largest_actual_chord=float(max(dist)),
                 largest_chord_angle=float(original_labels[int(np.argmax(dist))]),original_span=D,ideal_integrated_rms_speed=ideal,
                 spans=diagnostics,actual_two_mirror_poses=[{k:v for k,v in a.items() if k!='windows'} for a in axes])
     if not candidates:return None,report
