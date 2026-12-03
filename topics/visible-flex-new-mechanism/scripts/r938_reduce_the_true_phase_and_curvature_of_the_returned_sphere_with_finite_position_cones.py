@@ -165,12 +165,20 @@ class Finite:
                 v=V[i,k,:,0];grad=-self.k*f.row(i,k,cov_g(p[i],v,v@J[i,k]))
                 val=.02-self.k*(v@L[i,k]@v)
                 yield float(bad[i,k]),(val-grad@dc,grad,[],[],wk[i,k],'tangent metric')
-        Mpos=M+np.maximum(0.,.03-lam)[...,None,None]*G
+        shift=np.maximum(0.,.03-lam)
+        Mpos=M+shift[...,None,None]*G
         v,upper=curvature_direction(W,Mpos)
         v/=np.sqrt(forms_at(G,v))[...,None]
         Wv=square_vector(W,v);mag=NORM(Wv)
         viol=(mag-self.k*forms_at(L,v))/wk-s
-        for i,k in aff.picks(viol,count):
+        # The maximizing ratio need not maximize the additive violation
+        # normalized by old G. Bound the latter on the ENTIRE unit circle:
+        # |W|-M <= (upper-1) Mpos + shift G. Choose the appropriate
+        # extremal eigenvalue according to the sign of upper-1.
+        scale=np.where(upper>=1,emin[...,1]+shift,lam+shift)
+        excess_upper=((upper-1)*scale+shift)/wk
+        self.secular_violation_upper=float(excess_upper.max())
+        for i,k in aff.picks(excess_upper,count):
             ray=v[i,k];n=Wv[i,k]/max(mag[i,k],np.finfo(float).tiny)
             coeff=np.array([ray[0]**2,2*ray[0]*ray[1],ray[1]**2])
             conn=coeff@self.conn[i,k]
@@ -276,13 +284,14 @@ def separate_all(models,dc,hc,s,op,first=False):
             # layout, including the near-boundary tangent rays at zero.
             if gap>op['separation_tolerance'] or (first and gap>-.5):rows.append(row)
             if kind not in tops or gap>tops[kind][0]:tops[kind]=(gap,row)
+        worst['curvature']=max(worst.get('curvature',-np.inf),m.secular_violation_upper)
         secular=max(secular,m.secular_error);small=min(small,m.min_augmented_metric)
     if first:
         for _,row in tops.values():rows.append(row)
     soft=max((v for key,v in worst.items() if any(a in key for a in ('metric','curvature','phase'))))
     hard=max((v for key,v in worst.items() if not any(a in key for a in ('metric','curvature','phase'))),default=-1.)
     return rows,dict(by_kind=worst,worst_soft=float(soft),worst_hard=float(hard),
-        attained_reward_lower_on_work=float(-s-soft),largest_secular_upper_minus_ray=secular,
+        exchange_reward_score=float(-s-soft),largest_secular_upper_minus_ray=secular,
         minimum_curvature_whitening=small,selected=len(rows))
 
 
@@ -462,7 +471,7 @@ def run(args,cfg,out,doc,save):
         checks.append(dict(layout=i,six=err,polar=pol,source=identity))
         if max(*err,pol)>2e-11:raise ArithmeticError('stored physical closure failed reproduction')
     ne=len(c);coords=np.unique(np.concatenate([f.t for f in fs]))
-    net=aff.coefficient_bounds(fs[0],op)
+    net=aff.coefficient_bounds(fs[0],{**opt,**op})
     doc.update(source=paid['state'],old_scientific_optimizations_repeated=0,old_PDE_runs=0,
         parent_map_reproduction=checks,geometry_coefficients=ne,free_metric_components=2*len(coords),
         complete_layouts=[[len(f.t),len(f.u)] for f in fs],starting_room=aff.true_room(room,L,c))
@@ -495,7 +504,7 @@ def run(args,cfg,out,doc,save):
         stage['exchange']=report;save()
         if not proposals:stage['stop']='no nonzero master direction';save();break
         ranked=sorted(range(len(proposals)),key=lambda j:(
-            proposals[j][3]['attained_reward_lower_on_work']-
+            proposals[j][3]['exchange_reward_score']-
               max(0.,proposals[j][3]['worst_hard']),-proposals[j][2]),reverse=True)
         # Later exchanges remove false active directions. Keep a second
         # distinct proposal if its unscaled optimum is materially different.
