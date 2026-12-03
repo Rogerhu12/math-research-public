@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-7,
+  "metric_relative_bound_source_R153": 5.590867e-07,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -420,24 +420,27 @@
         "path": "results/amplitude_c813950b/SOURCE_MANIFEST_c813950b.json",
         "initial_commit": "59cd2237758a1abe656c65e2764c5c4532b4550e",
         "previous_commit": "9e2c151374fca7d2d1bde55a386ac239d78fd659",
-        "git_blob": "b5e6228ee761b31f6b226228041f4dfeef13fcdb",
-        "sha256": "bf621c7a370fbe57910d8592cfa7784b45882f6d723b9522d6b0b960c17d99a6",
-        "updated_utc": "2026-12-03T01:02:00Z",
+        "git_blob": "f137566e23be4a29d6cd954c3413947fbb384918",
+        "sha256": "b92df50b7aeaf2c47967298f70b1355c9b16f226fd2299fbd89dc10834c2dfe5",
+        "updated_utc": "2026-12-03T01:27:32.668312+00:00",
         "revision_selection": "Read at the same Git revision as this index; blob and SHA identify exact content.",
-        "contents": "Complete run/source/gate and recovery provenance, including actual restored-executor pulls, terminal ZIP verification, L48 result, native seal, and new independent continuation requests."
+        "contents": "Complete run/source/gate and recovery provenance, including actual restored-executor pulls, terminal ZIP verification, L48 result, native seal, and new independent continuation requests.",
+        "bytes": 84706
       },
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
-      "public_latest_actual_pull": "41ed0f4046bc9576f861493ebcbc280b77704424",
-      "public_latest_actual_pull_utc": "2026-12-03T00:25:13Z",
-      "private_latest_actual_pull": "8b8bd1ca65d3f701c01e5dd34e2e112f963192be",
-      "private_latest_actual_pull_utc": "2026-12-03T00:22:56Z",
+      "public_latest_actual_pull": "d15e77459bc7db0c434ffeaee215260d7dc31c8a",
+      "public_latest_actual_pull_utc": "2026-12-03T01:22:15.426853Z",
+      "private_latest_actual_pull": "a1c1b183694e22e21a06bc43b88c1b77f321f3f9",
+      "private_latest_actual_pull_utc": "2026-12-03T01:22:05.755196Z",
       "rule_observation": {
-        "utc": "2026-12-03T00:59:46Z",
+        "utc": "2026-12-03T01:22:15.426853Z",
         "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
-        "actual_local_pull": false,
-        "scope": "Read-only rule observation during the second executor outage."
+        "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+        "topic_readme_blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "actual_local_pull": true,
+        "rules_changed": false
       },
-      "executor_status": "Local executor became unavailable again at 2026-12-03T00:49Z. The attempted final checkpoint push was verified not to have landed. Main integration uses the root README section 8 fallback: small UTF-8 text and existing Git blob identities. API observations are not represented as actual local pulls.",
+      "executor_status": "Executor restored again at approximately 2026-12-03T01:13Z. Previous /home/agent worktrees were absent; a new filtered sparse public clone was created. All 11 previously verified continuation ZIPs survived under /workspace. Terminal git publication resumed; no API main writes after restoration.",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -466,10 +469,13 @@
         ],
         "confirmed_first_segment_runs": 12,
         "protocol": "Each accepted predecessor is native stationary and stable for the orientation ray, with exact saved-state parent hashes and a shared 180-degree turning state.",
-        "status": "Partial native histories only. H150/.6 coarse first segment is sealed at 45.46875 degrees, fine prefix is recorded through 37.5 degrees. No full forward/reverse cycle, spatial, angular-step or strain-peak acceptance.",
+        "status": "Two H150/.6 first segments sealed through 45.46875 degrees. Coarse unique b81 successor created; full cycle, spatial, angle-step and strain-peak gates remain unresolved.",
         "next_segment_source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
-        "status_note": "Unique coarse b81 continuation request prepared from the verified eight-entry seal and included in this main update. First physical successor run ID will be recorded after the push-triggered run is observed. Fine successor is not launched.",
-        "sealed_first_run": 46948623547
+        "status_note": "Coarse b81 successor is actual unique push run47008393513; the fine first segment is now truly sealed. A fine request has not yet been activated by this revision.",
+        "sealed_first_run": 46948623547,
+        "successor_runs": [
+          47008393513
+        ]
       },
       "L48_zero_field": {
         "first_run": 46961473814,
@@ -539,6 +545,18 @@
         ],
         "meridian_local16_run": 47002812056,
         "scope": "Distinct requests, immutable numerical sources and exact parent artifacts. No new critical thickness accepted."
+      },
+      "latest_reproduction_file": {
+        "path": "REPRODUCE.md",
+        "bytes": 91328,
+        "sha256": "609d4e7c1e2bbb15a1c528247db174659310acedb26aa0b4293cc5b70da7209f",
+        "git_blob": "ba9f06539f7f650c09509f9d573ebc9529c9bd5c"
+      },
+      "native_continuation_reproduction_note": {
+        "path": "notes/AMPLITUDE_NATIVE_CONTINUATION_REPRO_c813950b.md",
+        "bytes": 10452,
+        "sha256": "358d1b96d91aed86b9c37913f94d0b1461e61f89261ff9f6d7338033d32cf6d8",
+        "git_blob": "84c883d5b126b6e320fece5cb57911113be3970d"
       }
     },
     {
@@ -700,7 +718,7 @@
     "session": "Mech-q151-4f20805d-20261202",
     "report_section": 11,
     "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
-    "stationarity_gate": 0.00002,
+    "stationarity_gate": 2e-05,
     "adjacent_relative_gate": 0.02,
     "hand_model": {
       "geometry": "fixed spatial spherical pads; unilateral normal and frictionless tangential contact",
@@ -741,7 +759,7 @@
     "phase_trial_space_audit": "results/phase_basis_sampler_4f20805d.json",
     "phase_window_audit": "results/phase_window_h020_4f20805d.json",
     "rejected_raw_snapshot_spacing_deg": 2.5,
-    "independent_extra_transfer_relative_gate": 1e-7,
+    "independent_extra_transfer_relative_gate": 1e-07,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
     "next_request": "parameters/extension_jobs_4f20805d_eleventh.json",
