@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - '.github/workflows/visible-read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.yml'
       - 'topics/visible-flex-new-mechanism/computations/read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.json'
   workflow_dispatch:
 permissions:
@@ -66,7 +65,7 @@ jobs:
           source=root/cfg['source_path'];folder=Path('green-result');folder.mkdir()
           start=time.perf_counter_ns()
           code=subprocess.call([sys.executable,str(source),'--config',str(config),'--input','original-maps','--out',str(folder)])
-          receipt=dict(run=os.environ['GITHUB_${{ github.run_id }}'],commit=os.environ['GITHUB_SHA'],returncode=code,
+          receipt=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],returncode=code,
               outer_actual_ns=time.perf_counter_ns()-start,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
               config_sha256=hashlib.sha256(config.read_bytes()).hexdigest())
           summary=folder/'summary.json'
@@ -83,7 +82,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
-          name: three-whole-wide-bipolar-Green-RUN_ID-${{ github.run_attempt }}
+          name: three-whole-wide-bipolar-Green-${{ github.run_id }}-${{ github.run_attempt }}
           path: green-result/
           if-no-files-found: warn
           retention-days: 7
