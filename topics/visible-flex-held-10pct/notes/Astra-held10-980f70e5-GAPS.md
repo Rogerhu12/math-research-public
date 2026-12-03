@@ -161,7 +161,7 @@ R293 的有号环界比 R291 原粗界更小是同场估计的收紧；完整两
 **R296已付同bf5e的整肩度量。** 正式提交13aef7e0、blob b9fdb492，准确覆盖 $0\le s\le7182982917234425/4503599627370496$。297原Lobatto格与六个真转向带组成1182个闭验证格，首尾连续且没有缩域。实际run47048069684/art15695486759（ZIP `263b216937dbda643da8b0e5a272a2ed178c060e623dc83ac276e5ff9cacb15f`）逐SHA恢复原6955，未重求非线性场。自己的完整谱界和R293帽界现在均小于原 $10^{-11}$，剩余静态度量义务是其间的真实肩锥桥。
 R296的 `frame_error_upper` 是六体连接后验 $A_{\rm body}$，不是R288的9分量Cartesian frame误差 $E$；后者和位置误差 $Z$ 仍由自身任务支付。其自身首粗曲率上界 $5.39902158320972312427$ 不给实际曲率下界；自己的同角盒收紧不借R292旧988d数字。全文已核六个显示小数均向外包住原2^-240整数界，未新增局部计算或定义新场。
 
-剩余肩锥桥须保自己的实际材料窗口。当前bf5e锥的**几何**证覆盖到 $r=.62$，
+剩余肩锥桥须保自己的实际材料窗口。当前bf5e锥的**几何**证已由[R291§8.5](../results/R291-original-high-mode-common-response.md)自己的原工件15690460574/full给出，覆盖 $R\le r\le.62$：$J\ge.7695492900995144$、支撑 $\ge1.2349410377359973$、半径 $\le1.3711686204841835$、$K\le.4004566469229276$。它是本输入已付组件，不用重算或借bf82值；共同平移后仍按自身 $|d|$ 调整支撑/半径。
 肩cut半径约 $.6156127417$；但
 [R218](../results/R218-the-exact-spatial-rim-extends-over-the-whole-outer-shoulder-cone.md) /
 [R264](../results/R264-the-common-988d-frenet-rim-covers-the-entire-outer-shoulder-cone.md)
@@ -289,6 +289,8 @@ R23 §8 对空间 $C^2$ 图的平移连续性
 
 - 相邻全局工作又给出两项完整结果：[原解析熵皮的真实非零内在雅可比](../../visible-flex-new-mechanism/results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)（blob `6969f474dd0429b9720b95a3bf9ae51ff1d36863`）及[固定开盘对近等距自由圆作用的正缺口](../../visible-flex-new-mechanism/results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)（blob `c566078c13e36224dbc268cf898a3796927fd7c8`）。原熵环面真点满足 $-15916<\Omega_{12}<-15915$，$\Omega=dK\wedge d|\nabla K|^2$。自由环面轨道的非平凡性给固定盘内不消失的位移；全相位近等距的正反映射紧性迫出旧度量的非平凡局部等距，与局部不变量注入矛盾。因此每个固定旧开盘有一个定性 $C^0$ 正缺口，尚无与 $10^{-6}$ 的数值比较。它不适用于keep的当前任务：未标记目标 $g$ 本有准确角作用，空间图随层变化；真平cuff不满足该非零不变量假设，$g_*$ 的标记又按R212另行处理。已在[issue18](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7370390095)同步范围。
 
+- 相邻新文[两平领接回程得到自由内在圆作用的嵌入环面](../../visible-flex-new-mechanism/results/a-smooth-embedded-torus-with-a-free-nonambient-isometric-circle-from-Hus-two-collars.md)（blob `19201316c9d4ecf8ad3c575962ae142fbd4e8288`）明确假定Hu Theorem10.3/Proposition2.3，构造非环境的自由等距圆作用及无连续欧氏对称的闭环面。这排除一个过强的普适刚性假设，不给本题宏幅/reach数值；仅作材料圆作用仍保持同一整像，且该构造通量为0，不能移给相邻指定非零通量带。当前bf5e不据此换对象。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -312,3 +314,5 @@ R23 §8 对空间 $C^2$ 图的平移连续性
 07:17 UTC 终端探测仍在启动前失败；只读main为022003cf244f2c635d743042e2cad08951d8f2a3，两README仍为b9484a59/97184886。已全文读R293更新blob8a6e858c、R294当前blob2774d2de（含真实synthetic网格与准确放置）、R295当前blob3b21c2a2；只记录已付接口与范围，不计为实际肩端、接缝或新完整层。修正本文件全时恒等式的显示数学分隔。实际pull仍为29f7476f。
 
 07:25 UTC 已全文读R296正式13aef7e0/b9fdb492。G仍一项，但G.a中bf5e整肩的全域度量义务实际关闭；剩余静态度量只集中到同图肩锥桥，几何按G.b继续。终端再次探测仍在启动前失败，未冒记实际pull。R295最新ab14a5bd的格式修正与独立Fourier审计增段已只读差；它仍非实际肩端证。
+
+07:28 UTC 按原R291§8.5核回bf5e自身整锥已付数及工件范围，避免把几何覆盖误算作未付组件；精确恒坡域仍独立保留。相邻exact/larger交接本轮blob未变，新mechanism GAPS差与上述条件环面证明已读；最新30天的一手文献检索仍返回此前已读两篇v1，未据检索范围外推不存在其他文献。
