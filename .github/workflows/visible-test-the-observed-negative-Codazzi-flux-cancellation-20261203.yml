@@ -1,0 +1,105 @@
+name: Measure the actual complete and split Codazzi fluxes on both archived negative fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-test-the-observed-negative-Codazzi-flux-cancellation-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/test-the-observed-negative-Codazzi-flux-cancellation-on-both-whole-rings-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 55
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/test-the-observed-negative-Codazzi-flux-cancellation-on-both-whole-rings-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_measure_split_and_complete_Codazzi_fluxes_on_both_returned_negative_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compare_actual_negative_frames_as_closed_periodic_positions_on_the_same_material.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_whole_negative_position_from_an_orthonormal_angular_frame.py
+            /topics/visible-flex-new-mechanism/scripts/r938_balanced_negative_development_from_the_true_circular_sector_background.py
+            /topics/visible-flex-new-mechanism/scripts/r938_complete_negative_cauchy_piece_of_the_returned_shared_axis_material.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py
+            /topics/visible-flex-new-mechanism/computations/test-the-observed-negative-Codazzi-flux-cancellation-on-both-whole-rings-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0
+      - name: Verify the two signed scientific returns and their complete or partial fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p received/0 received/1
+          for lev in 0 1; do
+            id=$(jq -er ".parents[$lev].artifact" "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "received/$lev.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_bytes())
+          for name,want in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              data=(root/name).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==want,name
+              compile(data,str(root/name),'exec')
+          for i,p in enumerate(cfg['parents']):
+              folder=Path('received')/str(i);archive=folder.with_suffix('.zip')
+              assert archive.stat().st_size==p['zip_bytes'] and hashlib.sha256(archive.read_bytes()).hexdigest()==p['zip_sha256']
+              with zipfile.ZipFile(archive) as z:
+                  for f in [dict(name='summary.json',bytes=p['summary_bytes'],sha256=p['summary_sha256']),*p['files']]:
+                      matches=[n for n in z.namelist() if Path(n).name==f['name']]
+                      assert len(matches)==1,matches
+                      payload=z.read(matches[0])
+                      assert len(payload)==f['bytes'] and hashlib.sha256(payload).hexdigest()==f['sha256']
+                      (folder/f['name']).write_bytes(payload)
+                      print('VERIFIED_PHYSICAL_PARENT',i,p['run'],p['job'],f,flush=True)
+          PY
+      - name: Read actual fluxes, their modal and angular balance, and the true time-integrated error at retained stations
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          source=root/cfg['source_script'];sys.path.insert(0,str(root/'scripts'))
+          result=Path('result');result.mkdir(exist_ok=True)
+          sys.argv=[str(source),'--config',str(config),'--parents','received','--out',str(result)]
+          start=time.perf_counter_ns()
+          try:
+              runpy.run_path(str(source),run_name='__main__')
+          finally:
+              receipt=dict(entry_wall_ns_including_import=time.perf_counter_ns()-start,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                           commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'])
+              f=result/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();a=json.loads(data)
+                  receipt.update(contained_inner_ns=a.get('science_ns'),status=a.get('status'),error=a.get('error'),
+                                 summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+                  for row in a.get('levels',[]):
+                      print('PERSISTED_FLUX_DIAGNOSIS',row.get('level'),row.get('field'),flush=True)
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_NUMERIC_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: observed-negative-Codazzi-fluxes-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
