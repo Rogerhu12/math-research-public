@@ -20,10 +20,31 @@ def restore(path,q):
     cap=polar.PhysicalDisk.__new__(polar.PhysicalDisk)
     with np.load(path,allow_pickle=False) as f:
         if float(f['phase'])!=q or int(f['zero_basis_degree'])!=20:raise ValueError('Incorrect physical disk')
-        cap.data=BPoly(f['disk_bernstein'].copy(),f['disk_radial_breaks'].copy())
+        raw=f['disk_bernstein'].copy();breaks=f['disk_radial_breaks'].copy()
+        # Freeze the exact two-mirror projection of the finite Cartesian disk. The true
+        # polynomial solution has these symmetries. The parent floating-point archive
+        # is also read on its own so that the modification is measured explicitly.
+        projected=np.zeros_like(raw)
+        projected[:,:,1::2,0]=raw[:,:,1::2,0].real
+        projected[:,:,1::2,1]=1j*raw[:,:,1::2,1].imag
+        projected[:,:,::2,2]=raw[:,:,::2,2].real
+        cap.data=BPoly(projected,breaks)
+        delta=BPoly(projected-raw,breaks)
+        # An ordinary real Fourier series doubles every non-DC, non-Nyquist coefficient.
+        # Bernstein convexity gives an envelope for each physical cylindrical derivative.
+        k=np.arange(raw.shape[2]);mult=np.full_like(k,2);mult[[0,-1]]=1
+        cap.projection_delta=[]
+        for i,j in forms.orders:
+            field=delta.derivative(i).c
+            part=np.sum(abs(field)*(mult*k**j)[None,None,:,None],axis=2)
+            cap.projection_delta.append(float(np.linalg.norm(part,axis=-1).max()) )
+        cap.parent=polar.PhysicalDisk.__new__(polar.PhysicalDisk);cap.parent.data=BPoly(raw,breaks)
         cap.S,cap.r=float(f['disk_S']),float(f['disk_r'])
         cap.coef=f['disk_gnomonic_coefficients'].copy()
     cap.P=cap.S*np.sin(cap.r);cap.v=np.cos(cap.r)
+    cap.parent.S,cap.parent.r,cap.parent.P,cap.parent.v=cap.S,cap.r,cap.P,cap.v
+    cap.parent.deriv_coeff=[cap.parent.data(cap.r,nu=i)*(-1/cap.S)**i for i in range(3)]
+    cap.projection_delta=[w/cap.S**i for w,(i,j) in zip(cap.projection_delta,forms.orders,strict=True)]
     cap.deriv_coeff=[cap.data(cap.r,nu=i)*(-1/cap.S)**i for i in range(3)]
     return cap
 
@@ -103,8 +124,10 @@ def selection(clock,patch,wa,caps,controls,opt):
     for i,(q,cap) in enumerate(zip(np.linspace(0,1,5),caps,strict=True)):
         c=SimpleNamespace(wa=wa,cap=cap,stem=0.,s0=0.,L=clock.L,H=1.)
         window=family.placement(c,cap,B)
+        parent_metrics=prev.disk_data(cap.parent,c.H,opt)
+        projected_metrics=prev.disk_data(cap,c.H,opt)
         lower=max(opt['height_floor'],window['H_lower']);upper=min(opt['height_ceiling'],window['H_upper'])
-        trial=[];row=dict(phase=float(q),directional_window=window,allowed=[lower,upper],trials=trial)
+        trial=[];row=dict(phase=float(q),directional_window=window,allowed=[lower,upper],trials=trial,reference_H=c.H,real_parent=parent_metrics,\n                 projected_disk=projected_metrics,physical_sixjet_projection_envelope=cap.projection_delta)
         rows.append(row)
         if upper<lower or window['horizontal_excess']>1e-8:continue
         w=prev.phase_weights(q)
@@ -183,7 +206,7 @@ def main():
             np.savez_compressed(target,correction=c,old_homogeneous=amount*old,
                  phase=q,H=H,a=a,patch_stop=patch.stop,waist_quadrature=48,length=cm.L,
                  radial=opt['radial'],angular=opt['angular'],bumps=opt['bumps'],
-                 cap_input_sha256=cfg['inputs'][f'degree-20-phase-{i}-clamped-physical-disk.npz'])
+                 cap_operation='Cartesian reflection-group projection of every radial Bernstein/Fourier coefficient',cap_input_sha256=cfg['inputs'][f'degree-20-phase-{i}-clamped-physical-disk.npz'])
             return family.design.identity(target)
         doc['initial_all_meshes']=[summary(g) for g in grids];doc['definition']=persist('initial-static-sphere.npz');save()
         for j in range(opt['iterations']):
@@ -200,7 +223,7 @@ def main():
             row=dict(index=j,chosen_alpha=pick['alpha'],model=info,trials=trials,definition=persist(f'static-step-{j}.npz'))
             doc['steps'].append(row);save()
         doc['final_all_meshes']=[summary(g) for g in grids]
-        doc['disk']=prev.disk_data(cm.cap,H,opt);doc['waist']=prev.waist_data(wa,0.)
+        doc['disk']=prev.disk_data(cm.cap,H,opt);doc['parent_disk_at_selected_height']=prev.disk_data(cm.cap.parent,H,opt);doc['waist']=prev.waist_data(wa,0.)
         doc['pairs']=signed_chords(cm,grids[-1],grids[-1].state(c,amount))
         doc['definition']=persist('selected-static-sphere.npz')
         doc['status']='complete';save()
