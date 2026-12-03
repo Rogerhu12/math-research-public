@@ -92,13 +92,9 @@ endpoint674a4da4888ba76dbdeac1a2a1155404b8bddd0d9482a6f1a3feb5f5ffd7bab8；
 纯标量重价47084194820/art15706374485，
 receipt1d03834e816aeabff387f1e4411838faa2014488ce0aae00577f9bdf823276f4，
 保原30有限组合、Au/Bu和真实mean；同候选Cang/系数不混拼。
-新桥47084596168/art15706294917，
-bridge bc59298c468cc9f032afafe692a8c2fd698894858de06771bd6d4cf546f8d09a；
-全120行只读核47085102824/art15708366109，
-review2c15af1ed1356794ef803bf47af3b62d83421edd595c1f8fddccae56f6dd27cb。
-d=2向量后验保旧、有限项按原有理恒等式恢复，零个新有限组合或新图参数。
+新桥47084596168/art15706294917及120行准确只读47085102824/art15708366109的完整SHA见R295§16；d=2向量后验保旧，零个新有限组合/新图参数。
 
-## 更强目标：已完成的推进与当前工作
+## 更强目标：R300已证，独立新包正在生成
 
 R299§5已推9c7871cb02a11ed300ed51c04c6aeafe93358f81。
 [原Cartesian半径note§5](notes/paid-cartesian-radius-boxes.md)
@@ -107,14 +103,24 @@ SHA20a561f2669fa92e39d6af3debb79f6f19533b182c4fd421c6b96b306ec2ad3e。
 773/805闭角半径整数无改善，789仅169ticks；不继续720格无效大算。
 同图只收紧D最多改善reach比例6.340955e−9，不是所有构造的全局上限。
 
-已核旧R200的3.326396670822303仅旧场上界，不是曲率下界。
-当前R293实际深域core严格K<3.283269020，完整同图肩/桥更低。
-因此另建保旧标高h及四中心、降低四峰为k'_j=(3283270000+j)/10^9的变体；
-r_j'^2=8h/k'_j，定义独立固定g'，绝不改名为旧g*的精化。
-global编R300完整证明；geometry算严格比例；runs准备原网格逐点更新标高的轻量包。
-全部旧精化层须统一安装同一新标记才组成g'的继承精化链。
-原完成族及最终包保持。新变体尚未登记交付完成。
-私QUEUE仍进行中，待上述强目标具体交付后关闭。
+[R300](results/R300-the-fixed-height-lower-curvature-marker-variant.md)已推
+83e5ec9244782a0efee76860771e5184668b6d5f，完整解析链已证明。
+旧R200的3.326396670822303只是旧上界；当前完整未标K<3.283269020。
+保原h及四中心，一次固定k'_j=(3283269996+j)/10^9、r_j'^2=8h/k'_j。
+最终definition提交5be243b6a76d7ac780e5ffca782efe1ee28052f4，
+文件bbafa7382bf7373a8f9b95c0b1c6c78d94249545da85dd183f4af8c46183bfb9；
+新固定度量gdagger：
+d3a09c9372479e1ea423ce2f647cf41e2a902ae5687df14bf31cd7a702f8c971。
+它与旧g*不同；原包/原证明保留。
+全部旧未标层统一安装这一组新标，误差链严格搬运到同一gdagger，
+当前全域误差仍≤6.00171258471e−12；没有改名为旧g*精化。
+新全时reach恰100000/328327，新旧所有时刻D准确相同；
+reach/D∈[.102215514046308176264829,.102215520470559207788216]，
+相对原实际比例严格提高4313/328327（约1.3136294%）。
+材料保证及0<δE/D<2.726e−76保持；不声称δmat极值本身完全不变。
+r'<10^−36/31、坡度<10^−36/9；修改点norm<1.278，所以不控制真实D。
+global已完全图证明；runs只重评已存PLY全部新支撑内的标高并生成独立包。
+原1182/场/ODE不重算。私QUEUE仍进行中，具体新包交付后关闭。
 
 ## 规则、pull与恢复
 
@@ -128,11 +134,11 @@ history_v4始终专职global，[GAPS](notes/Astra-held10-980f70e5-GAPS.md)/issue
 密钥只CLI/env，不进文件/日志。
 
 根tree:0窄克隆/home/agent/held10-root-active最后真pull
-d08133634f238b47ae6c7371eba579a8c8b7ff24；10:27:48重试仍启动前unavailable。
+d08133634f238b47ae6c7371eba579a8c8b7ff24；10:55:13重试仍启动前unavailable。
 API读头不是git pull；按退避重试并用可用集成/云继续。
 最新实际云pull：c2068a5453f97bdbc6fb5e46feff74e40984c993，
 10:37:13/22/31 UTC，三任务双规则均空差。
-根10:47后读取9c7871cb02a11ed300ed51c04c6aeafe93358f81及双原blob，规则不变。
+根10:55:13 API冻结436047110cbff131b1b3d9d25d5fb42216ed0833并读双原blob，规则不变。
 所有此前实际pull头、旧未推1f264dd6/patch/bundle及恢复位置保存在
 [de09bc22时H](https://github.com/Rogerhu12/math-research-public/blob/de09bc225a0a07a3188898521b4ce8de4e425fbf/topics/visible-flex-held-10pct/HANDOFF.md)
 及其链接。恢复先护未推对象，再真rebase合并；旧H/log/index不可覆盖新稿。
