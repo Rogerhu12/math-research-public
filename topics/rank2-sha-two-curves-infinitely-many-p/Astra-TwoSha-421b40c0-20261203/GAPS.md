@@ -407,3 +407,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R64：原中心首位的完整固定坐标式
 
 现在原κ_(p+1)在原O准确等于Cartier(F b_< dt/(d h²))的中央值之p次幂，原I*/p的符号与node单位亦已付。h为实际Hasse，b_<来自原B的p整低jet，并可用规范Bezout多项式与一个固定两cusp log表达。须证明这些原中心值在无穷p至少一行非零，或转向允许其首位为零的更深原读数；全曲线曲率rank2不自动给这个评价。
+
+
+### R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出
+
+实际相对 Frobenius 已识别，含对偶行列式、原点归一矩阵、Hodge 列的 p 除法和双 Cartier 的半线性。输出极点界固定，但该输出仍依赖 p；不能据此调用固定绝对 motive 的 Chebotarev 非零。

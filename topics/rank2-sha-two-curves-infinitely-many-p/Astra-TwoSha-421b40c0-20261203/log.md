@@ -346,3 +346,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:52 台北：R64原中心Cartier
 
 根全文核9552e1a81ef5c0852a7c8420f8691970339c2d2c：独立核Cayley residue指数、F order4容许的≤p−3低jet、h/t、Frobenius取常数的精度、原node符号、R_p部分分式与cusp留数、Bezout式符号及charp常数/奇性余项。R63 nativedbe1b2b12f777c4a58677d1fe829c6fd2cca086a，实际pull158ef8efea454ccb1b1a1367c9d081d968c507e3，首次成功，两规则未变。
+
+
+## 2026-12-03 22:00 台北：R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出
+
+核 Lauder 原文相对 Frobenius/连接矩阵以及原点两 CM 特征列。分清 H、H∨⊗detH、除 p 的 Hodge 源列和 Frobenius-twisted Cartier 输出，低 jet 与原 B/T 一致；固定输出不冒充绝对 motive 非零。 前条R64 native 1b622a5bc8b5c4ea95ab3f650706de552dbd32fc，实际pull dbe1b2b12f777c4a58677d1fe829c6fd2cca086a；每次pull核两public规则未变。

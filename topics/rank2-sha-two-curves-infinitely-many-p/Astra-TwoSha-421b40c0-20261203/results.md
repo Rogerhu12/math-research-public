@@ -348,3 +348,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R64：原出生中心的精确Cartier首digit与固定两cusp对数](results/R64-original-central-cartier-evaluation-and-the-two-cusp-logarithm.md)。已证明。真实Cayley系数κ_(p+1)等于Cartier(F b_< dt/(d h²))在同一marked O的读数之p次幂，原I*/p还带−1/(M c_b^node)。所需B/U低jet确为p整，h是原Hasse列；全局部分分式给唯一规范Bezout多项式P及固定两cusp log，明确特征p的pth-power歧义为何不影响原系数。不以全Hasse残数非零替代中央读数，无穷非零未证。
+
+
+- [R64 补充：实际相对 Frobenius 周期 jet 与固定 Cartier 输出](results/R64-supplement-relative-frobenius-period-jet-and-fixed-cartier-output.md)。已证明。把原 B 截断识别为实际相对椭圆 Frobenius 的规范列；双 Cartier 把原中央系数送入固定极点界的微分空间，仍在原 O 取值。

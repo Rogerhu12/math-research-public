@@ -169,3 +169,6 @@ R63原相对曲率及两行rank2已完整证明。R64的中心Cartier与两个cu
 
 
 R64原O的Cartier首位已证。对应period jet已在原相对Frobenius矩阵识别，double Cartier可落于固定有限维pole空间；更强的global divided Hodge Frobenius列及O(p)极阶正在审。下一须保原O将relative操作接向fixed absolute比较，而非仅固定输出维数。
+
+
+R64-relative 已把原周期 jet 接到真实相对 Frobenius，并在原 O 保留中央取值。继续核全局 divided Hodge 列的整性与极界，然后对同一原矩阵项寻找无穷非零。
