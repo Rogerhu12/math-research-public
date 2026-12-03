@@ -16,6 +16,8 @@
 
 [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md) 已给该有限顶点函数及原全角乘积，并对每个大惰 p 证明存在实际非恒函数。已证明同一有限标记终点可来自不同真 CM 定向，故后续角算子不能仅依该状态定义。当前继续完整未旋转角和，或能强迫其非零的实际算术输入。
 
+[R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md) 已证完整原标点函数的普通 Hecke 关系 T_q b=q(1+χ−4(q))b；惰 q 无权和严格为零。固定原 ℓ 角变换与异素 Hecke 交换，仍不能把普通混合的顶点非恒改作原角非零。下一输入须保原 CM 定向及其完整角标。
+
 ## 原超奇异低阶候选已排除
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。

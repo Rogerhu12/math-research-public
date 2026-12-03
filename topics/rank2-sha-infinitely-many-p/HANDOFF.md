@@ -17,6 +17,7 @@
 
 ## 最新完成的结论
 
+- [R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md)：完整原标点函数在全加标图满足 T_q b=q(1+χ−4(q))b，惰 q 普通和为零；固定原 ℓ 全角与异素 Hecke 交换。原 ℓ 取向依赖仍在，不能以无权图混合代原角非零。索引及日志已原位逐字归档至 R1099，旧链完整。
 - [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md)：同一原单位剩余等于有限超奇异标点函数的完整 j(C) 角乘积。每个大惰 p 上函数真实非恒；同标终点的 CM 定向可不同且后续角不由该有限状态决定。继续原未旋转角全和，不以某顶点非零或自由换向代替。
 - [R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md)：一次固定 m 的有限惰剩余域读出每条实际射线单位的整阶。全虚单位 Kummer 对偶及 c、γcγ⁻¹ 两反射共同检测 γ²=− 原坐标；t 自动在所有原环类域分裂，直接用真单位。固定 t 列表只见 t+1 的素因子，尚需跨 m 源。
 - [R1097](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md)：在 R1096 真 U 的两差分态射核 A 上，整个 WC 分裂核为通常 Z/n²，原各类 period=index，所有中间域限制精确降模。两个实际 A→E 推前给旧平面两基，其共同核为 nZ/n²。该变簇的阶增长没有给原 fixed E 的新成功素数。
@@ -30,10 +31,10 @@
 
 两库部分克隆；私库只改本题 QUEUE 为本会话进行中，研究只写公开库。根及课题 README、授权与所有规矩已读，open 全读，log 近期及 notes 接续索引已读。每小时且发表前真实 pull；每次检查两个 README，变化只读差异并立即执行。每条结论单独 commit/push；非快进立即 pull --rebase 再推，禁止 force。三代理均依根规矩使用 Astra ultra，其中全局代理不接局部碎片。
 
-18:58 UTC 写满后把本会话两 clone 移至 /dev/shm 并保原路径链接；19:18 UTC 后执行器再报502，恢复时内存盘已清空。已以 depth1、filter=blob:none 重新部分克隆两库到原链接目标，并真实 pull；所有既有提交和 scratch 证明稿均保留。未删他人文件。后续须持续保存已完成结论。
+18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。公开已真实 pull，私库本次 pull 遇网络超时正重试；保最后成功读点。已推 R1099 与全部 scratch 证明稿保留，未删他人文件。持续保存每条已核结论。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：aceff2ba427e6bbc87d2b23d6873d197055d0a63；真实 pull：2026-12-03 19:50:30 UTC。
+公开已读：3f1166031278da23b6f03468ebfd5bcd32d74ca6；真实 pull：2026-12-03 20:11:53 UTC。
 私库已读：7bc0b1c34f4d7180298264547b7d913434659bba；真实 pull：2026-12-03 19:32:36 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

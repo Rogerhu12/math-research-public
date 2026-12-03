@@ -87,3 +87,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md) 对固定 m 用有限预选惰 t 的实际单位剩余读取全部原整数幂阶，省去随 ℓ 变化的辅助域或理想分解。所欠仍是这些指定读数在无界 m 素部上非零；每个固定 t 的原有限局部像被 t+1 杀死。测试目标有限、可显式求值和某个顶点非平凡均不证明原角权全和非零。
 
 [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md) 排除了“原有限图函数可能恒零”的未付前提，并精确指出剩余问题是源处实际 Cartan 的全角相关。有限标记顶点不记全 quasi-CM orientation；同终点的两条实际路径提供可核反例，不能把多射线算子当有限状态上的可交换普通 Hecke 作用。
+
+[R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md) 证明原全标点函数的普通关系 T_q b=q(1+χ−4(q))b。惰 q 的无权和严格为零；固定原 ℓ 全角与异素 Hecke 交换，原 CM 定向处的全角非零仍须另付。
