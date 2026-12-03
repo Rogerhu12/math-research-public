@@ -1,0 +1,66 @@
+{
+  "identity": "One mild true shoulder with a fully matched off-axis positive spindle disk and static mixed bridge",
+  "source_script": "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py",
+  "source_git_blob": "d9975be11efd7acc672dd3a178bb564232429046",
+  "dependency_blobs": {
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "reference_results": {
+    "negative_shoulder": "3555744d536685d575138a2c0d273ff7aba47c53",
+    "finite_area": "a8a4efd6c2e104bc445902ab1b8f0292df6cd211",
+    "elliptic_seam": "cfc14255ebf83c6015cf1c52bd8e4f30fdd1ddb7"
+  },
+  "initial_static_design": [
+    0,
+    0,
+    0.2345679012345679
+  ],
+  "levels": [
+    {
+      "shoulder_angles": 512,
+      "shoulder_steps": 160,
+      "shoulder_quadrature": 44,
+      "bridge_mode": 8,
+      "bridge_radials": 3,
+      "radial_fit": 28,
+      "angular_fit": 80,
+      "radial_checks": 49,
+      "angular_checks": 156,
+      "position_angles": 144,
+      "position_timesteps": 96,
+      "iterations": 18,
+      "change_static_design": true
+    },
+    {
+      "shoulder_angles": 1024,
+      "shoulder_steps": 320,
+      "shoulder_quadrature": 56,
+      "bridge_mode": 14,
+      "bridge_radials": 5,
+      "radial_fit": 44,
+      "angular_fit": 128,
+      "radial_checks": 73,
+      "angular_checks": 224,
+      "position_angles": 256,
+      "position_timesteps": 160,
+      "iterations": 24,
+      "change_static_design": false
+    },
+    {
+      "shoulder_angles": 1536,
+      "shoulder_steps": 480,
+      "shoulder_quadrature": 72,
+      "bridge_mode": 14,
+      "bridge_radials": 5,
+      "radial_fit": 44,
+      "angular_fit": 128,
+      "radial_checks": 106,
+      "angular_checks": 320,
+      "position_angles": 384,
+      "position_timesteps": 240,
+      "iterations": 0,
+      "change_static_design": false
+    }
+  ],
+  "scope": "The proved new .30/.04 waist and p=1+.07t^4 enter through actual physical .43/.5 full-circle developments. The first level designs one static meridian and one exactly round-metric nonaxisymmetric disk. The second and third levels keep both fixed; the third also freezes every bridge coefficient. The continuum bridge construction preserves both Codazzi equations and joins all three shape traces. Output quadrature, spatial Gauss residuals, developed positions and relative Gram readouts are floating calculations. Cross-piece reach, positional closure and visibility for a changing unlabelled image have to be assessed independently."
+}
