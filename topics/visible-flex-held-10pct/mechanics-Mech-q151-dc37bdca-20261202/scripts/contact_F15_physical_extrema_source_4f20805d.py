@@ -22,8 +22,10 @@ from contact_multiple_source_tiles_4f20805d import evaluate_many
 
 
 def parents(a):
-    path=BASE/'parameters/contact_F15_physical_extrema_4f20805d.json'
-    check(digest(path)=='8904e906879624442f1ce5a7e697a47d2529d04daa96dfe36dea71e214b01acb','Different physical peak parents')
+    observed=getattr(a,'observed_cycle_peak_plan',None)
+    path=observed if observed is not None else BASE/'parameters/contact_F15_physical_extrema_4f20805d.json'
+    expected='af52ae2599155ad20c12f6badd086496e7c3b77c0882708041cdeda4874918ea' if observed is not None else '8904e906879624442f1ce5a7e697a47d2529d04daa96dfe36dea71e214b01acb'
+    check(digest(path)==expected,'Different physical peak parents')
     plan=json.loads(path.read_bytes())
     official=BASE/plan['receipt_path']
     check(digest(official)==plan['receipt_sha256'],'Wrong completed cycle receipt')
@@ -48,6 +50,23 @@ def parents(a):
         buf=read('states.npz')
     check(saved_read['cycle_sha256']==run['outputs']['cycle.json']['sha256']
           and saved_read['state_archive_sha256']==run['outputs']['states.npz']['sha256'],'Wrong independent field archive')
+    if observed is not None:
+        src=plan['surface_selection']
+        check(digest(BASE/src['report'])==src['sha256'],'Changed physical peak comparison')
+        summary=json.loads((BASE/src['report']).read_bytes())['cases'][src['case']]
+        claim=summary['envelopes']['loaded']['surface_abs']['fine']
+        records=sorted((v for v in saved_read['records'] if v['group']=='loaded'),key=lambda v:v['index'])
+        check([r['index'] for r in records]==list(range(145)),'Incomplete loading/unloading candidate list')
+        def abs_surface(record):
+            e=record['fine']['extrema']
+            return max(abs(e[k]['strain']) for k in ('exterior_min','exterior_max','interior_min','interior_max'))
+        winner=max(records,key=abs_surface)
+        selected=plan['states']['outgoing_80']
+        check(winner['index']==selected['index']==summary['control_states'][claim['state']]['index']
+              and winner['coefficient_raw_sha256']==selected['x_sha256']==summary['control_states'][claim['state']]['x_sha256']
+              and abs_surface(winner)==selected['fine_surface_abs']==claim['value']
+              and summary['input_sha256']['held_physical_loaded.csv']==src['independent_table_sha256'],
+              'The actual archived two-surface maximum selects a different material field')
     state={}
     with np.load(BytesIO(buf),allow_pickle=False) as d:
         check(json.loads(d['metadata'].item())==cycle and d['x'].shape==(145,627)
@@ -58,7 +77,7 @@ def parents(a):
             rec,=[v for v in saved_read['records'] if v['group']=='loaded' and v['index']==i]
             check(raw(x)==cfg['x_sha256']==rec['coefficient_raw_sha256'] and abs(row['theta_deg']-cfg['theta_deg'])<1.e-8 and
                   row['direction']==cfg['direction'] and np.all(travel==0) and row['stationary'] and
-                  rec['passes_discrete_2pct'] and np.isclose(row['theta_deg'],d['theta_deg'][i],rtol=0,atol=1.e-10),
+                  rec['passes_discrete_2pct']==cfg.get('already_independent_producer_gate',True) and np.isclose(row['theta_deg'],d['theta_deg'][i],rtol=0,atol=1.e-10),
                   'Different extremum source '+name)
             state[name]=(x,travel,row)
     return plan,cycle,state
@@ -80,6 +99,7 @@ def run(a):
         save(a.out/'physical_peaks_shared.json',r)
     flush()
     with tempfile.TemporaryDirectory(prefix='q151-peaks-frozen-') as directory:
+        preloaded=[Path(k).stem for k in cycle['model_source_sha256'] if Path(k).stem in sys.modules]
         frozen,_=freeze(Path(directory),manifest)
         sys.path.insert(0,str(frozen.resolve()))
         from contact_cycle_4f20805d import Contact,Experiment,FreeShell
@@ -94,6 +114,13 @@ def run(a):
         geom=Q151Geometry.from_cache(a.cache);shell._geom=geom
         contact=Contact(shell,p.contact_radial,p.contact_angular,p.radius)
         ex=Experiment(shell,contact,p);W=ex.W;A=ex.constraint_rows
+        if getattr(a,'observed_cycle_peak_plan',None) is not None:
+            from contact_F15_native_frame_replay_4f20805d import loaded_sources,preserve_arrays
+            imported=loaded_sources(frozen,cycle['model_source_sha256'],(FreeShell,Contact,Experiment,Q151Geometry),preloaded)
+            r['runtime_sources']=imported;flush()
+            check(imported['actual_files_match_signed'],'Actual imported code differs from original model')
+            r['reference_frame_arrays']=preserve_arrays(a.out,dict(A=A,W=W,H0=shell.reference_stiffness()))
+            r['selection']=plan['surface_selection'];flush()
         check(W.shape==(627,621) and np.linalg.matrix_rank(W)==621,'Unexpected original full allowed tangent')
         check(np.allclose(contact.rest_centers,cycle['rest_centers_mm'],rtol=1.e-10,atol=1.e-9) and
               np.isclose(shell.natural_C,cycle['natural_projected_C_mm'],rtol=1.e-10,atol=1.e-10),'Different physical pose or amplitude grid')
@@ -150,6 +177,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     for k in ('cache','grid-dir','out'):
         p.add_argument('--'+k,type=Path,required=True)
+    p.add_argument('--observed-cycle-peak-plan',type=Path)
     p.add_argument('--rule',choices=('g3t256','g5t256','g5t512'),default='g5t512')
     p.add_argument('--tile-rings',type=int,default=4)
     p.add_argument('--save-every',type=int,default=64)
