@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fold-source-a30-actual-48ring-K25-to-K33-G3-G5",
+    "script": "fold_native_angle_actual_successor_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--request",
+      "parameters/fold_source_a30_actual_K25_to_K33_4f20805d.json",
+      "--request-sha",
+      "57163bd20d16545168623657fa3b3461b3f1a1b47412630f48d9fa4dec40d12d",
+      "--minutes",
+      "270"
+    ]
+  },
+  {
+    "name": "fold-source-a60-actual-48ring-K25-to-K33-G3-G5",
+    "script": "fold_native_angle_actual_successor_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--request",
+      "parameters/fold_source_a60_actual_K25_to_K33_4f20805d.json",
+      "--request-sha",
+      "2b3dc3ee0793a87cb7a088479a38f86513741e368160799ac9b601f59bc9a6d4",
+      "--minutes",
+      "270"
+    ]
+  }
+]
