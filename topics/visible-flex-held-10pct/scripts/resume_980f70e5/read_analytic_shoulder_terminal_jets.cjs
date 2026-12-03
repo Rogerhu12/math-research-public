@@ -28,7 +28,7 @@ function run(args){
    const u=right.values.map(x=>x[0]),target=right.values.map(x=>x.slice(4));
    const computed=terminal.reconstruct({context,physicalEnd,angles:u,bodyState,frameState,rays:bodyN}),final=computed.final;
    const dz=final.reduce((sum,row,j)=>sum+row[0][2]-target[j][0][2],0)/final.length;
-   const peaks=Array(6).fill(0),squares=Array(6).fill(0),normal=[],tangent=[];
+   const peaks=Array(6).fill(0),squares=Array(6).fill(0),normal=[],tangent=[],radial=[],fullTangent=[];
    const dot=(a,b)=>a.reduce((s,x,k)=>s+x*b[k],0),cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
    for(let j=0;j<final.length;j++){
     for(let a=0;a<6;a++){
@@ -37,7 +37,10 @@ function run(args){
      if(a===0){
       const n=cross(target[j][2],target[j][1]),length=Math.hypot(...n),t=target[j][2],tl=Math.hypot(...t);
       if(!(length>0&&tl>0))throw Error('Actual cone reference degenerates');
-      normal.push(dot(delta,n)/length);tangent.push(dot(delta,t)/tl);
+      const nh=n.map(x=>x/length),th=t.map(x=>x/tl),an=dot(target[j][1],th),ar=target[j][1].map((x,k)=>x-an*th[k]),al=Math.hypot(...ar);
+      if(!(al>0))throw Error('Radial reference tangent degenerates');
+      const dn=dot(delta,nh);normal.push(dn);tangent.push(dot(delta,th));radial.push(dot(delta,ar)/al);
+      fullTangent.push(Math.hypot(...delta.map((x,k)=>x-dn*nh[k])));
      }
     }
    }
@@ -49,7 +52,7 @@ function run(args){
     reference:'the original whole raw cone at the exact bound physical endpoint',
     angular_modes_retained:computed.angular_modes_retained,position_fourier_derivative_order:0,body_fourier_derivative_order:1,
     translated_six:peaks,translated_six_rms:squares.map(x=>Math.sqrt(x/final.length)),
-    signed_position:{normal:stats(normal),tangent:stats(tangent)},
+    signed_position:{normal:stats(normal),angular_tangent:stats(tangent),radial_tangent:stats(radial),full_tangent:stats(fullTangent)},
     continuous_certificate:false,closed_surface_complete:false};
    return {body,frame,analytic_terminal:{physicalEnd,translated_six:edge.translated_six,translated_six_rms:edge.translated_six_rms,
     signed_position:edge.signed_position,vertical_alignment:dz,all_resolved_modes_retained:true,world_position_differentiated:false,continuous_certificate:false}};
