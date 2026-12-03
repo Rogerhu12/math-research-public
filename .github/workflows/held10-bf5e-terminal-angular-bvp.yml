@@ -1,0 +1,106 @@
+name: Held10 bf5e physical terminal two-axis posterior
+'on':
+  push:
+    paths:
+    - .github/workflows/held10-bf5e-terminal-angular-bvp.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-terminal-angular-bvp
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  endpoint:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 6818570734e917acf96626295356f11d78c42586
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Bind the actual paid terminal packet parent
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id:47063193927});
+          const {data:a}=await github.rest.actions.getArtifact({...context.repo,artifact_id:15698861674});
+          if(r.status!=='completed'||r.conclusion!=='success'||r.run_attempt!==1||r.head_sha!=='5d926d40e0e0f1d7c77b24300210236183fd20c4')throw Error('Different actual terminal parent');
+          if(a.id!==15698861674||a.expired||a.workflow_run.id!==47063193927||a.digest!=='sha256:da9745eec128d0087de0ab4bd4470211cd9b1b93e6ec376ca76f20bd21d6f816')throw Error('Different paid packet artifact');
+          core.info(JSON.stringify({run:47063193927,artifact:15698861674,sha256:a.digest}));
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47063193927
+        artifact-ids: 15698861674
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-terminal
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/terminal-angular-bvp"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/terminal-bvp-rules" HEAD
+        git -C "$RUNNER_TEMP/terminal-bvp-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/terminal-bvp-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/terminal-bvp-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/terminal-bvp-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/terminal-bvp-rules" rev-parse HEAD | tee "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Audit original packet dependencies without repeating its extraction or composition
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/terminal-angular-bvp"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib,shutil
+        S=pathlib.Path(os.environ["GITHUB_WORKSPACE"])/os.environ["TOPIC"]/"scripts/resume_980f70e5"
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"terminal-angular-bvp"
+        f=pathlib.Path(os.environ["RUNNER_TEMP"])/"paid-terminal"/"terminal-packet.json"
+        b=f.read_bytes();assert hashlib.sha256(b).hexdigest()=="7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc"
+        packet=json.loads(b);sources=packet["identity"]["sources"]
+        expected={"extract_paid_shoulder_terminal_packet.cjs":"b8415fdf94b401886306970a83862622c5872e752b2b4d5139ddc6b05ee06463","certify_signed_polynomial_trial.cjs":"30c0aac1a7d0ec263975df0a7d4bcfee64347c714475058cba959d7924609410","certified_signed_polynomial.cjs":"4461444a24cdcf6a2287c87144de30785e86302a47167714c3eec92dee38bb88","cartesian_polynomial_trial_reader.cjs":"ec3aadab7459e9b638fb122fe997c0e4524cbc5222d37ca6f43c290cce184d41","keep_macro_variable_anisotropy.cjs":"b6f37d71a83d829f3ec43900162c9ec7e4fef87608695bc6f51f639247553c0e"}
+        for n,h in expected.items():assert sources.get(n)==h,n
+        matched={}
+        for n,h in sources.items():
+            if n=="extract_paid_shoulder_terminal_packet.cjs":continue
+            actual=hashlib.sha256((S/n).read_bytes()).hexdigest();assert actual==h,n
+            matched[n]=actual
+        for n,h in {"certify_terminal_angular_bvp.cjs":"7f88ae453886dbf056b8f568c968273d1425a222c0a8e38c69ce002a4cf51a9b","verify_terminal_angular_bvp.cjs":"7678bfc354d66df6308f0686de054e2d3b357bf89157bb85064614588c6ecee3"}.items():
+            assert hashlib.sha256((S/n).read_bytes()).hexdigest()==h,n
+        audit={"packet_sha256":hashlib.sha256(b).hexdigest(),"original_extractor_sha256":sources["extract_paid_shoulder_terminal_packet.cjs"],"all_original_dependencies_present_and_currently_equal":matched,"no_extraction_or_composition_repeated":True}
+        (P/"original-packet-dependency-audit.json").write_text(json.dumps(audit,indent=2)+"\n")
+        print(json.dumps(audit))
+        PY
+        node --check "$S/certify_terminal_angular_bvp.cjs"
+        node "$S/verify_terminal_angular_bvp.cjs" | tee "$P/independent-checks.json"
+    - name: Enclose the same true endpoint with full body and two finite validation frames
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/terminal-angular-bvp"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/terminal-bvp-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 "$S/certify_terminal_angular_bvp.cjs" "$RUNNER_TEMP/paid-terminal/terminal-packet.json" 7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc "$P/terminal-angular-bvp.json"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"terminal-angular-bvp"
+        outputs={x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in P.iterdir() if x.is_file() and x.name!="outputs.json"}
+        (P/"outputs.json").write_text(json.dumps(outputs,indent=2)+"\n")
+        print(json.dumps(outputs))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-terminal-angular-bvp-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/terminal-angular-bvp
+        retention-days: 90
+        if-no-files-found: error
