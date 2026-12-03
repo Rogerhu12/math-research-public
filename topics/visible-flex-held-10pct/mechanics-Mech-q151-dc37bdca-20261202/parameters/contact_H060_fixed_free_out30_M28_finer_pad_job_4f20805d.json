@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-free-30-K24-M28-finer-pads",
+  "script": "contact_H060_30_M28_fixed_fine_pad_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_free_out30_M28_finer_pad_4f20805d.json",
+    "--plan-sha256",
+    "d2af00f7131cd1eba1bfeab32ac29a265459f62565fdd72994595ef52c3b3875",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

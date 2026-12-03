@@ -1,0 +1,63 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h020"
+  ],
+  "indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "degrees": [
+    60
+  ],
+  "incoming": {
+    "H150_h020-a60-i02": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h020-a60-i02/point_result.json",
+      "document_sha256": "fbd9e6b78590685db5d50bd62c5628d3effc1f918d00dcf163704740755135ec",
+      "field": {
+        "member": "points/H150_h020-a60-i02/states/d2545373fe0f1ae3ce9976fe9843bbd2071d006010c06df9c6affb4b56e7e81f.npz",
+        "x_sha256": "d2545373fe0f1ae3ce9976fe9843bbd2071d006010c06df9c6affb4b56e7e81f",
+        "npz_sha256": "61c1349cfa8fc9308e33a339ad4d839651f42b9af083d4c736153471f0731436",
+        "iteration": 80
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h020-a60-i01": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h020-a60-i01/point_result.json",
+      "document_sha256": "9ce4fa23dad17621c23b7c76cf570dca9ab81cf3862345541793ac1068561aa1",
+      "field": {
+        "member": "points/H150_h020-a60-i01/states/19aef9ebe20687f264e90c83f3177d9e2ba272304d5ee6642f957e6560409dc9.npz",
+        "x_sha256": "19aef9ebe20687f264e90c83f3177d9e2ba272304d5ee6642f957e6560409dc9",
+        "npz_sha256": "8e0fadf5393912968645e62f9ac252a2d45798b561245a6b73c2fd0e97a704fb",
+        "iteration": 94
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Only the previously missing original-angle routes, using both actual assessed i1/i2 fields from the restored four-thickness calculation. Each descendant needs its own source equilibrium."
+}
