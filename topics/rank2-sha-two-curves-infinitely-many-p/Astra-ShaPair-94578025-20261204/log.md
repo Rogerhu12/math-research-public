@@ -89,3 +89,5 @@
 - 2026-12-04（台北）：R34非快进后立即实际pull/rebase重推至84bc13ac43508e360eec6fe9fa58410d8d8bda7c，规则差异空。R31实范数补充根核odd循环群环Chebyshev整除、真实functional translation、唯一p处均匀化与Gauss对积；逐读Kriz–Nordentoft 5.11/5.13/5.14/5.16、Lee–Sun D/E及cubic论文Prop5.1，不以一般非零替代指定最小赋值。
 
 - 2026-12-04（台北）：R35根核真两Q的固定resultant及xy余类、四个homogeneous源输入的截断/one-carry精确输出、全度归纳、finite-local-ring Nakayama与真实矩形右逆。elliptic独立复核通过；修明R4结论只适用于两套earliest列的拼接。删完整matching的同界仅用R33无条件s_d≥2及全高阶ρ界，未引入usual bad或新target multiplier。
+
+- 2026-12-04（台北）：R35磁盘不足恢复后实际pull/rebase推844c7554130cd74eb6092c80987454e3674e1d95；规则不变。R36由root完成，elliptic独立全文审查Morgan–Smith原文及构造通过：以相容(p/πⁿ) tensor式补全same-coordinate usual Kummer，用原a₅两迹和CM normalizers证明所有大p的两残余simple型；Chebotarev选exact Frob、原Heisenberg对称中心、ε=−χ∪b及q处local invariant全核。明确仅固定p辅助q的结论，未知t_d保留。

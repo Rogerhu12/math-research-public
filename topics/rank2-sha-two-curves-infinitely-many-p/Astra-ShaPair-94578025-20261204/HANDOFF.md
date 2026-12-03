@@ -75,3 +75,7 @@ R35：真正连续两square拼接全部Smith深度≤h+λ+2/(p+1)，全matching�
 规则差异核验后的实际 pull 主线提交：`c6289c6d7242979f34085e3ef1c8398ae184ae24`（根与题面无变化）。
 
 规则差异核验后的实际 pull 主线提交：`93494a96fc4100e1d5ea743c0b6b670d2e84134a`（根与题面无变化）。
+
+R36：每个充分大p都有正密度单prime循环辅助q，使两真实trace kernel的通常Sel_{π∞}恰Fp^{t_d}；原t_d=dim Sel_p仍未知，未完成跨p目标。证明含完整usual Kummer和实际CTP提升。
+
+规则差异核验后的实际 pull 主线提交：`abc7196016b99d67973c65b4c7ac8a4c6245ca7d`（根与题面无变化）。

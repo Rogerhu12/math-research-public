@@ -89,3 +89,5 @@
   [R31补充：原quadratic Hall测试的实整除与单个实范数](results/R31-supplement-real-integral-division-and-one-real-order-p-value.md)。在完整循环p群环中准确对称化后，真MT元素整除g+g^(−1)−2；原B₂非零恰等价一个order-p实值的有理范数p赋值恰1。其平方等于含真周期与Gauss因子的全部order-p复L值乘积，不用相对BSD。已核horizontal/模符号分布的原文，均未供应此最小估值。
 
 - **R35（已证明，中间结果）**：[两个原连续方块没有共同的深Smith方向](results/R35-no-deep-common-direction-in-the-two-original-consecutive-squares.md)。真paired fiber的两个二次节点连同其one-carry联合满射，所以全部偶h原拼接矩阵最大Smith深度≤h+λ+2/(p+1)，总长O_p(N log N)。删除完整matching分支后也成立，不要求usual bad。R4两套独立列拼接只损O(√N)方向；不控制任一单曲行列式的深方向。
+
+- **R36（已证明，中间结果）**：[单个prime循环辅助同时达到两曲的最小通常Selmer长度](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md)。每个充分大p（不限ordinary）有正密度q≡3 mod4、q≡1 modp，使真实degree-p trace kernel B_d 的通常Sel_{π∞}恰Fp^{t_d}，t_d=dim Sel_p(E_d/Q)。原Weil cups的全局primitive与真实commutator自由给非退化Morgan–Smith提升障碍；全部local Kummer逐位核清。故B_d秩0、通常Sha主部大小p^{t_d}。没有证明原t_d=2或跨p的有限性。
