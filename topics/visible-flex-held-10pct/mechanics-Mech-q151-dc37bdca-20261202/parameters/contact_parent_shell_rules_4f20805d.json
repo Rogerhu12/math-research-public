@@ -1,0 +1,54 @@
+{
+  "schema": "q151-held-one-physical-parent-rules-v1",
+  "origin_case": "contact-h060-F5-vs-analytic-cap-30deg-common-n8t256",
+  "origin_run": 47024586442,
+  "initial": [
+    "u24t256",
+    "u48t256",
+    "u48t512"
+  ],
+  "rules": [
+    {
+      "id": "u24t256",
+      "kind": "uniform",
+      "radial": 24,
+      "angular": 256,
+      "order": 4
+    },
+    {
+      "id": "u48t256",
+      "kind": "uniform",
+      "radial": 48,
+      "angular": 256,
+      "order": 4
+    },
+    {
+      "id": "u48t512",
+      "kind": "uniform",
+      "radial": 48,
+      "angular": 512,
+      "order": 4
+    },
+    {
+      "id": "g3t256",
+      "kind": "source",
+      "cap": 16,
+      "angular": 256,
+      "order": 3
+    },
+    {
+      "id": "g5t256",
+      "kind": "source",
+      "cap": 32,
+      "angular": 256,
+      "order": 5
+    },
+    {
+      "id": "g5t512",
+      "kind": "source",
+      "cap": 32,
+      "angular": 512,
+      "order": 5
+    }
+  ]
+}
