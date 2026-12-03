@@ -1,0 +1,62 @@
+{
+  "contract": "2fc3ea0285e55fd3033e82a9237eee172af59bd2566315b19f520ad86432f7c2",
+  "original_inputs": {
+    "center": {
+      "label": "center",
+      "producer": "47149935428/1/fold-source-a45-original-48ring-K49-to-K65-G3-G5/15756336217/b85afade70625abb4bdd14da6220defa0b83b07531229dcdcf98574b9ba284e7",
+      "report": "rule_pair.json",
+      "report_sha256": "a4e33d8f888362c0033f204bc4c0bfb2ec882256c29f62a589daed0ce08f0014",
+      "receipt_sha256": "131ed6826b08453bf6a147f0e5b17310dac25fd045cc8cf5164475d25015f4ac",
+      "field": "G5/segment-000/states/a5026ab83d4ea978079e5bc99ed9afb9d15585bca38db3a0239adffc7626e9a0.npz",
+      "npz_sha256": "a5026ab83d4ea978079e5bc99ed9afb9d15585bca38db3a0239adffc7626e9a0",
+      "x_sha256": "6ca7e918a57c2605e37ea80b919bd16308da6c4ea6f133ef60fcd282f1585057",
+      "progress_sha256": "d60b71541fa04481c481886e15179d7a560e556c83aaa87a731f18bf74413f05",
+      "full_section_index_sha256": "e0cfefdbc92f9c7e80abd1f24764466aa198e4a49d05a2f62f93ffe973d66e4f",
+      "verified_receipt_sha256": "131ed6826b08453bf6a147f0e5b17310dac25fd045cc8cf5164475d25015f4ac"
+    }
+  },
+  "actual_field_witnesses": {
+    "center": {
+      "x_sha256": "6ca7e918a57c2605e37ea80b919bd16308da6c4ea6f133ef60fcd282f1585057",
+      "reference_actions_relative": 5.641068577267606e-16,
+      "six_jet_relative": [
+        3.784965542733687e-16,
+        3.5015683712289227e-16,
+        8.227761574542768e-16,
+        6.225866969904457e-16,
+        5.882916984100284e-16,
+        5.9274792144159035e-16
+      ],
+      "original_grid_raw_equal": false,
+      "changed_native_keys": [
+        "dqq",
+        "polqq",
+        "y0",
+        "yr",
+        "samples"
+      ],
+      "control_error_mm": 1.7763568394002505e-15,
+      "pose_inf": 1.3322676295501878e-14
+    }
+  },
+  "exact_source_axes": {
+    "3": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    },
+    "5": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    }
+  },
+  "independent_native_axes": {
+    "q_max_abs": 2.220446049250313e-16,
+    "w_max_abs": 7.632783294297951e-17,
+    "side_equal": true,
+    "angular_max_abs": 0.0
+  },
+  "native_reference_sha256": "5f2c7c73b0f3555b46bea782db871ab826f41288a12d9be2be52fc9cccb4d643",
+  "native_metric_three_action_relative": 1.2893871033754531e-15,
+  "reference_thickness_mm": 0.034,
+  "native_center_resolved_again": false
+}
