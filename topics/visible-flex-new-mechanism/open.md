@@ -206,3 +206,6 @@ d1c813已核新.11和原.06两形的全局nearest normal graph及全部mixed短�
 
 
 [完整二阶导数预算定理](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)：在固定真实7d842材料，K_i=P_i/4−∫_s^bP_iω，clamped与SL2共五矩，最大两相对下降的较小值=B min_{λ∈[0,1]} dist_L1(λg1+(1−λ)g2,span{1,s,K1,K2,K3})；C∞紧支精确五矩同sup。root/exact全文核source5de6278a89de6ea9ae42b9352a79cc98b81798d0、cfg115942ff6e1e9bbab9bc012572af9d16ee7e8e52/wfe384139da25134c293240a58f1202d2d9d5e961e后首发。原对偶只数值求积，连续严上下界须真右逆/余量/有向误差；预算B=2不是曲率或厚度证。
+
+
+R935实际正定00bc93d1 G/24630e5f LC的首次二形修正已发：source18472fdb8326ade3753b958b5e9b8402f6be8ffc、cfgf542c3f11e8f48559568bcf00d76683021b93a66、wf8eb40ad825aa611c544b2a24bd45f4fef3d0bc36；root/cap全文独核。先以真Kg校准Gauss，再6det1幂零/96幅度拟51弱矩与四物理弦。最后系数冻结，加密弱积分与全时间节点多项式，实际全柱位置Gram/闭缝/极spread独验；四弦尺度非初D，51矩非全PDE，节点全时非连续空间。
