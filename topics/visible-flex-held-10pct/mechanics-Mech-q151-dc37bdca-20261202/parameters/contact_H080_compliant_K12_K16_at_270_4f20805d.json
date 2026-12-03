@@ -1,0 +1,60 @@
+{
+  "schema": "q151-H080-compliant-source-K12-to-K16-saved-minimum-amplitude-v1",
+  "anchor": {
+    "run": "47136847566",
+    "case": "contact-H080-compliant-free-270-source-and-actual-K24-pair",
+    "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+    "receipt_path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/run.json",
+    "receipt_sha256": "a1d5400633132ee6c32f34186e30b364ca35030a9656bc997f09309480aa6256",
+    "artifact_id": 15744614643,
+    "zip_bytes": 6158292,
+    "zip_sha256": "04e6040f4b4083ac7313ca1ca7fdb5efb10942086325977b3a1d7dc53bb8f8a6",
+    "worker_sha256": "d28013eaac8f7245eb03754dfc0b2b861646c8f9c198f1f81b941dbec483b97e",
+    "summary_member": "compliant_source_summary.json",
+    "summary_sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5",
+    "endpoint": "states/daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860.npz",
+    "endpoint_sha256": "daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860",
+    "x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "d_sha256": "33f7d64755598eff62432a8fa33bc108112955ab1a6518cb3c7d0cb1206cda16",
+    "kind": "H080-compliant-source-K12",
+    "index": 54,
+    "theta_deg": 270,
+    "direction": "increasing",
+    "registered_native_x_sha256": "7e7d42485cfcb7a5923ac853de9ff0c8bb454b6bb89b02f4351381ca7f4a9280",
+    "physical_frame": {
+      "W_sha256": "dac8e65e201cc911130d8efe9a26ed92d455ee8c6f34b3603cf148c5686420bd",
+      "A_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+      "H0_sha256": "bb6e21d0a2ca080a48d65530bea0bbf6763f0dc9da7cdfe10e0d1c908f448f56",
+      "shell_allowed": 621,
+      "independent_finger_coordinates": 2,
+      "complete_allowed": 623,
+      "provenance": "Frame reconstructed from the signed original physical model and checked at both archived fields. No historical spectrum is transferred."
+    },
+    "declared_source_spectrum": {
+      "dimension": 623,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.008631588169500186,
+      "tolerance": 0.0002,
+      "projected_inf": 3.4306393104088784e-7
+    },
+    "spectrum_member": "compliant_spectrum.json",
+    "spectrum_sha256": "fd10fa662da8646c69624ff6a2d1d79201c7e35be24c354b19c66df32e3f6c70",
+    "detailed_member": "compliant_source_result.json",
+    "detailed_sha256": "b9c58e59da6ff84775611af9506fc3d79e44dca0da930bb2e83f1ad70a81babf"
+  },
+  "old_K": 12,
+  "target_K": 16,
+  "fixed_M": 8,
+  "primary_rule": "g5t512",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "old_full_allowed": 623,
+  "target_full_allowed": 827,
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "scope": "Extend only radial Cartesian Ritz order on the measured 270-degree field. The 621 old shell columns and the two independent spring coordinates form the old 623-dimensional system. The 204 new shell columns give 827 total. Keep both original sphere positions, finger stiffness, contact quadrature and G5 material rule.",
+  "loader_sha256": "bab5efbebf2c22d64e9f0cfa98a3112dfdccc89967fa4654558aaa71ff619da6",
+  "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+  "half_turn_operator_sha256": "fe0d7590547c994548dd4e000ed7c045e34c3c2a7352dc9b3798e446a7579c13"
+}

@@ -1,0 +1,20 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_three_anchors_M7_to_M9_4f20805d.json",
+    "--plan-sha",
+    "32ea21af06060052df909a7709b8373a72940fbafe67f589102503038f9ee3b3",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ],
+  "name": "H060-three-actual-M7-anchors-to-M9-membrane-peak",
+  "script": "amplitude_actual_angular_M9_three_anchors_4f20805d.py"
+}

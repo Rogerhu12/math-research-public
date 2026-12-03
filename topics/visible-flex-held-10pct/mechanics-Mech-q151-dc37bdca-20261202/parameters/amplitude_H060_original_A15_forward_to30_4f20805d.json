@@ -1,0 +1,55 @@
+{
+  "schema": "q151-real-H060-K17-to-L2-source-segments-v1",
+  "original_native": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "native_manifest_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "native_path_summary": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
+  "native_path_summary_sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f",
+  "source90_receipt": "results/free_shell_H060_K17_a90_source_profile_receipt_4f20805d.json",
+  "source90_receipt_sha256": "94aafb83bfd4033cb0fae3eeb73cc865f65c2c30bb2f4b72dd4225dce040cf3c",
+  "L2_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "L2_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "L2_reception": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "L2_reception_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "L2_producer": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "additional_signed_parents": [
+    {
+      "name": "actual_forward_from_natural_at_15",
+      "producer": "47133821200/1/H060-L2-true-A-forward-phase-5-10-15/15745493884/f6d5f0bdcbfe2c7413de18d8db55790ab762dc096f9ad3e19443ab78fabc5617",
+      "receipt_sha256": "64a3b891054498a86fb9eddd3492186cc162d60496012f0f3201a4aeb10a9cec",
+      "node_document": "points/phase_forward_from_A_a15/source_result.json",
+      "document_sha256": "9d662e5ddb93c7bfb6cf183d6c7803d4e43be1154d4ae930e2e825912de9a214",
+      "field_member": "points/phase_forward_from_A_a15/states/82d75ac5d01a85bb1d3c4473fb34fdf3c3e51313b324f0eef40480b75a38658d.npz",
+      "npz_sha256": "a4123d5777e39fc4ca5cd9c6d9db274a873b2c6dc4aad33331e5d7cfc1e98c82",
+      "x_sha256": "82d75ac5d01a85bb1d3c4473fb34fdf3c3e51313b324f0eef40480b75a38658d"
+    }
+  ],
+  "regional_or_whole_space_convergence_assumed": false,
+  "scope": "Continue the increasing original A history from its verified 15-degree L2 field to 20, 25, 30 degrees, using the immediately previous actual field. Compare the results with the independently seeded decreasing branch only after both particular fields are identified. The existing 30-degree free well is never used as an initial field or solved again as that existing history.",
+  "routes": [
+    {
+      "name": "phase-forward-from-real-A15-to30",
+      "kind": "cycle",
+      "initial": "actual_forward_from_natural_at_15",
+      "original_history": "forward",
+      "points": [
+        {
+          "label": "phase_forward_from_A_a20",
+          "degree": 20
+        },
+        {
+          "label": "phase_forward_from_A_a25",
+          "degree": 25
+        },
+        {
+          "label": "phase_forward_from_A_a30",
+          "degree": 30
+        }
+      ]
+    }
+  ]
+}
