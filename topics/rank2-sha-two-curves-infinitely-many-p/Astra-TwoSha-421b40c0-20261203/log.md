@@ -233,3 +233,10 @@ R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19d
 ## 2026-12-03 20:19 台北：R48固定Jacobi双jet
 
 根全审1c5f1c3f8c188ef38d8398385b52cdd240fc0c76，逐式核第一圈V_p返回及Euler、P_L理想格和unit计数、Maass迭代binomial系数、det-normalized真实tame同源因子、2πi与原κ的全部常数、两refinement对称平均的even符号。R50已实际推9e3d5cf80a8504405cc667c5a6a8a08d9ad84c72。未将固定空间生成函数当成二p-adic权family或给未知I*非零。
+
+
+## 2026-12-03 20:29 台北：R52原普通单支
+
+根全文审核7bc2b23d6dba8b28d233506b43aab18ac00ba287，核cB恒定、Igusa换框、Howe Theorem A之det共轭与负指数、双half-det导数、同一primitive conductor、两个CM型及class-number-one完整toric period。Howe arXiv2003.11129v2 ThA/Cor6.3.1/Cor6.5.1/§7.1与Castella–Hsieh§3.1原文已核；所有finite Euler逐项保留，非unit π^s未非法解析插值。普通signed root已由R49付清，活支非零仍未知。R48实际提交e11115500627a621aac7d8e9fbc1ed77ee6b23a2。
+
+R52 API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。

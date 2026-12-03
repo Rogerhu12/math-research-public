@@ -255,3 +255,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R48 — 固定空间Jacobi双jet与alternate普通权中心归一
 
 [完整证明](results/R48-fixed-jacobi-spatial-jets-and-center-euler-normalization.md)：alternate CM域J的primitive权族由一组固定正定二元格给出；exp(−xy/(4πImτ))修正的Jacobi germ，其(s+m,m)导数精确是Maass升m次的weight1+s值。全部真实tame翻译以明确det半权延拓组合，同一原κ_m对角保持全常数。实际ordinary中心只解析插值Euler-modified值；趋权一的正整数列使非unit Euler项消到任意固定阶。对称延拓的A_p重新定义，未冒充旧A_p；空间变量不被当作两p-adic权变量，未认同辅助轴向导数与原I*。
+
+
+## R52：原普通斜率的单一holomorphic CM族切向
+
+[R52完整证明](results/R52-original-ordinary-logarithmic-slope-as-one-holomorphic-cm-tangent.md)。对全部充分大Gaussian分裂p，规范Igusa框给Gθ=c₀Fθ^Ig；Howe完整circle算子与原ST测度的unit Mellin精确相等。真实有限tame向量以负half-det指数提升为两个holomorphic CM族，两导数之和等于原Kθ′。固定正秩L(E_d,1)=0经原完整toric period使其中一支在原CM点恒零，包含全部p-depletion和传递标记，故Kθ′(0)=c₀G₋′(0)(x)。不假设weight-one étaleness，不把该导数认同固定代数对数或高度；非零仍未证明。

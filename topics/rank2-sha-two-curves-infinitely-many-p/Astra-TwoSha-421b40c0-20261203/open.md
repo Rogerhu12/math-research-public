@@ -106,3 +106,6 @@ R50已使普通原K′等于固定Hα的完整moving迹；原水平两项不能�
 
 
 R48固定Jacobi双空间jet和中心Euler均已付；惰I/普通J的轴向family与普通I的R52不同，必须各自保原period/branch，不能跨对象合并两个斜率。
+
+
+R52已把原普通Kθ′精确写成一个holomorphic CM族在原marked点的导数；另一支恒零由固定L(E_d,1)付清。接着检查这一活支是否来自同一固定正theta截面及真正ST测度，以便寻找跨p非消失；不得从空间截面非零直接推出Mellin导数非零。
