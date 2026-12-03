@@ -167,7 +167,10 @@ class Collar:
             h-=V/den;y=P+h[:,None]*N
         else:raise ArithmeticError("Unresolved exact-target physical rim")
         if np.max(abs(h))>=DEPTH:raise ArithmeticError("Outer geometry outside the known normal tube")
-        return y,normal_rows(g),dict(entropy_root_residual=float(np.max(abs(V))),\n            maximum_directed_P_halfwidth_euclidean_display=float(maxP),maximum_directed_N_halfwidth_euclidean_display=float(maxN),\n            true_Frenet_midpoint_protected_Gram_error=float(protected_control),true_protected_Gram_error_by_identity=0.,\n            geometry_scope="Rim stations are proposals from the stored native and cloud, followed by genuine Hermite/Frenet frame enclosures. Entropy roots and polygonal faces are floating.")
+        return y,normal_rows(g),dict(entropy_root_residual=float(np.max(abs(V))),
+            maximum_directed_P_halfwidth_euclidean_display=float(maxP),maximum_directed_N_halfwidth_euclidean_display=float(maxN),
+            true_Frenet_midpoint_protected_Gram_error=float(protected_control),true_protected_Gram_error_by_identity=0.,
+            geometry_scope="Rim stations are proposals from the stored native and cloud, followed by genuine Hermite/Frenet frame enclosures. Entropy roots and polygonal faces are floating.")
 
 
 def loops(edges):
@@ -417,8 +420,17 @@ def main():
         log["actual_projection_checkpoint"]=dict(name=path.name,sha256=digest(path),bytes=path.stat().st_size)
         save()
         for level in range(a.boundary_refinements+1):
-            P,N,fs,tags,labels,diag=cut_world(y,n,f,col)
-            area,fn,grad,align=finite_geometry(P,N,fs)
+            try:
+                P,N,fs,tags,labels,diag=cut_world(y,n,f,col)
+                area,fn,grad,align=finite_geometry(P,N,fs)
+            except ArithmeticError as cut_error:
+                diag=dict(level=level,cut_error=str(cut_error),input_vertices=len(y),input_faces=len(f))
+                log["cut_stages"].append(diag);save()
+                if level<a.boundary_refinements:
+                    y,n,f,rr=refine_boundary(y,n,f,col,proj);diag["local_refinement"]=rr;save()
+                    continue
+                log["status"]="held at exterior cutting; the complete entropy normal projection remains saved"
+                save();print("WHOLE_ANALYTIC_EXTERIOR_HELD "+json.dumps(diag),flush=True);return
             diag.update(level=level,reversed_or_tangent_faces=int(np.sum(align<=0)),minimum_alignment=float(align.min()))
             log["cut_stages"].append(diag);save()
             if (not diag["same_sign_centroid_discrepancies"] and not max(diag["nonmonotone_rim_edges"])
