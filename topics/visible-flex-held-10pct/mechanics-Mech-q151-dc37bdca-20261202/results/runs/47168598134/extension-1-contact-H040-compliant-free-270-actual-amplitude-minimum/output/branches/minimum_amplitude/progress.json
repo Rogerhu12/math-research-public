@@ -1,0 +1,112 @@
+{
+  "origin": {
+    "index": 54,
+    "theta_deg": 270,
+    "direction": "increasing",
+    "x_sha256": "910b690a219859ddb9a759a60a6a9a698fe74329ccfafc2f4b946c27aeff55a6",
+    "finger_travel_mm": [
+      2.2620667285675813,
+      2.262055554428818
+    ],
+    "finger_force_N": [
+      2.2620671489888253,
+      2.262054031135038
+    ],
+    "amplitude_ratio": 0.7520918071343443,
+    "total_potential_J": 0.044139633591375474,
+    "torque_Nm": 1.1667200340453877e-07
+  },
+  "model_contract": {
+    "A_sha256": "1a744be745b4de28cddbb4da99259598b6b0e370704416bac7da02b12b93a073",
+    "W_sha256": "56279ffa0405c090ef4eb9954255658e0352769afbf0f7ac3eccfc61e2b5513e",
+    "H0_sha256": "8990f6ba67b36e15e83bbaa2dec25b8af8827dba351c5af75d2608bb3a4702eb",
+    "geometry": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "model": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "source": {
+      "run": "46926975423",
+      "case": "contact-h040-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+      "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+      "artifact_id": 15700952625,
+      "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+      "zip_bytes": 1373598
+    },
+    "producer_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+    "K": 12,
+    "M": 8,
+    "h_mm": 0.4,
+    "contact": [
+      48,
+      1536,
+      128.0,
+      1.0
+    ],
+    "gap": "compliant",
+    "end": "free"
+  },
+  "rule": "g5t512",
+  "observed": {
+    "membrane_J": 0.0002731536807927712,
+    "bending_J": 0.03850896255999966,
+    "shell_J": 0.03878211624079243,
+    "min_area_ratio": 0.9996556606521348,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.00036919268826374554,
+      "middle_max": 0.0002993051971210563,
+      "exterior_min": -0.005567111517489126,
+      "exterior_max": 0.005571949789067216,
+      "interior_min": -0.005571922085530719,
+      "interior_max": 0.005333237328983926
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "c607a547db1c4dc06c81145c2c33bd19693e2a1b0f292ad4c52f3bb898b984c9",
+    "d_sha256": "325d5ed5d96e7300927a00cf41915844f43d2747d8719d98889d7bd432555ae0",
+    "total_potential_J": 0.0438712628071341,
+    "contact_J": 3.513570117887669e-05,
+    "finger_J": 0.005054010865162788,
+    "drive_torque_Nm": -3.0947596985075875e-12,
+    "upper_drive_torque_Nm": -3.0947596985075875e-12,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      2.2481127340670737,
+      2.24811273406835
+    ],
+    "finger_travel_mm": [
+      2.248112734086175,
+      2.24811273408723
+    ],
+    "finger_area_mm2": [
+      1.5068833670241168,
+      1.506883367024117
+    ],
+    "C_over_C0": -0.7536320451569993,
+    "projected_C_mm": -6.765566662234358,
+    "projected_S_mm": 4.88896112829651e-10,
+    "amplitude_ratio": 0.7536320451569993,
+    "projected_inf": 2.223247156934603e-08,
+    "projected_l2": 2.7822794751323903e-08,
+    "constraint_residual": 2.224782857940255e-15,
+    "operator_identity": "117f08fd08b35ac6106b425e955decd513dfa7f52ba0e66790a0dd19daf5c0e3",
+    "upper_pose_min_correlation": 0.9993802026172687,
+    "lower_yaw_correlation": 1.0000307496010252,
+    "proper_pose": true
+  },
+  "x_sha256": "c607a547db1c4dc06c81145c2c33bd19693e2a1b0f292ad4c52f3bb898b984c9",
+  "d_sha256": "325d5ed5d96e7300927a00cf41915844f43d2747d8719d98889d7bd432555ae0",
+  "state_sha256": "a9ca6995e1e7bc1fd55ab50897f4737a16a55f2b769e5d306dace255e2549e73",
+  "file": "states/a9ca6995e1e7bc1fd55ab50897f4737a16a55f2b769e5d306dace255e2549e73.npz",
+  "previous": "b80eef17dbbd58edbb512204433ca6a70a59f874ca1075e65040304647e0d555"
+}
