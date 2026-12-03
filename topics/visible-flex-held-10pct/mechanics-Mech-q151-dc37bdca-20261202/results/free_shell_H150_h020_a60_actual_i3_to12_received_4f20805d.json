@@ -1,0 +1,36 @@
+{
+  "source": {
+    "producer": "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+    "job": "H150-h020-actual-restored-angles-i3-to12",
+    "archive_bytes": 1152803,
+    "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "script_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c",
+    "manifest_sha256": "af84eb0f19a26276e4ba23f5ecd3de8bef0776a6e668ccadd8c0f81612175e5f",
+    "summary_sha256": "8192564518d172f53cfd91d6c339f66974bdd5e2d9b9faeaaf3f99a54623e428",
+    "physical_plan": "parameters/amplitude_H150_h020_recovered_actual_missing_angles_i3_to12_4f20805d.json",
+    "physical_plan_sha256": "ee1d267905bc9d8afda78db8232b7cc0f444a7f5bf4be847506c7ed26e857315",
+    "result_basename": "free_shell_H150_h020_a60_actual_i3_to12_received_4f20805d"
+  },
+  "requested": 10,
+  "actual_states": 10,
+  "source_stationary": 10,
+  "all_listed_G3_G5_comparisons_passed": 10,
+  "routes": [
+    {
+      "size": "H150",
+      "h_mm": 0.2,
+      "degree": 60,
+      "first": 3,
+      "states_seen": 10,
+      "stationarity_prefix_last_index": 12,
+      "source_quantities_prefix_last_index": 12,
+      "last_received_x_sha256": "6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc",
+      "minimum_sampled_G5_C_reaction_N": 0.3374457945253146,
+      "maximum_sampled_G5_C_reaction_N": 0.495836054431148
+    }
+  ],
+  "actual_source_table_sha256": "c672fc8872aec4ac797de5083f9bce61c49070fc9e9fb22b72a8fdf65e89fb29",
+  "source_job_complete": true,
+  "displacement_or_complete_spectrum_verified": false,
+  "reopened_binary_fields": false
+}

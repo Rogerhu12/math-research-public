@@ -32,6 +32,7 @@
     0,
     30,
     45,
+    60,
     90
   ],
   "incoming": {
@@ -81,6 +82,18 @@
         "x_sha256": "95c16de5f0aa214b280543948f740b65df717ce090cd4ed178eff82b3b927afc",
         "npz_sha256": "e6209b4c6c9dd51184d96abf14f4588059016e7e3be05de2432d6ec7c6cfaa4d",
         "iteration": 42
+      }
+    },
+    "H150_h020-a60-i12": {
+      "producer": "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+      "manifest_sha256": "af84eb0f19a26276e4ba23f5ecd3de8bef0776a6e668ccadd8c0f81612175e5f",
+      "document": "points/H150_h020-a60-i12/point_result.json",
+      "document_sha256": "fc4b6b264092f6ccb68b323b128777220ffd92540af014b466101f8ec636605c",
+      "field": {
+        "member": "points/H150_h020-a60-i12/states/6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc.npz",
+        "x_sha256": "6c169e0fec92ef4831bd13190cb41a522f00627c982d6a79cd87e21639d899bc",
+        "npz_sha256": "4f9a0b0bf4c91341dba27aec6c332efc7c75ff196cc2721f0c38cd64afe1f07d",
+        "iteration": 41
       }
     }
   },
@@ -132,8 +145,20 @@
         "npz_sha256": "f178e0effae768a54811bbccdfdd0aa136e6ff720356782b4125bbce9242afaf",
         "iteration": 41
       }
+    },
+    "H150_h020-a60-i11": {
+      "producer": "47213375578/1/H150-h020-actual-restored-angles-i3-to12/15785427151/5df62f99d75e464444d3f7deac506c606cfa7dea6f0dd7193c3c97e2dd63f1ff",
+      "manifest_sha256": "af84eb0f19a26276e4ba23f5ecd3de8bef0776a6e668ccadd8c0f81612175e5f",
+      "document": "points/H150_h020-a60-i11/point_result.json",
+      "document_sha256": "8759ae09631bdab0d4ddc5b2ecbe428eca9b1b061eb0f9c77ae122e3b9280ce9",
+      "field": {
+        "member": "points/H150_h020-a60-i11/states/f175a9b22c884743d6a0c72a3bbe74ab3084b3b22a17ab02bbf9c0e25d156e5c.npz",
+        "x_sha256": "f175a9b22c884743d6a0c72a3bbe74ab3084b3b22a17ab02bbf9c0e25d156e5c",
+        "npz_sha256": "09973d94cd3f9989f970fa477e323118e49e9505c4010d0b5778b25802f0d97a",
+        "iteration": 43
+      }
     }
   },
   "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
-  "scope": "Continue the four original 0.2-mm paths from their own signed levels 11 and 12 at the same material controls."
+  "scope": "Continue the five original 0.2-mm paths from their own signed levels 11 and 12 at the same material controls."
 }
