@@ -35,7 +35,8 @@
 | R9 | 整数乘法差分提高真Mellin阶；原R*的纯阶548分量禁止该有理来源，甚至逐p的解析商也无同载体有理来源 | 2bd8a3197d00d0b8dc123080ab8c08ba831c84fe |
 | R10 | 单一高斯湮没理想的完整标记源一维、升导精确保阶；纯加法阶可增阶；两原Mellin函数对整数伸缩角色域线性独立 | 6e22493f041d4b92f63096848d016f98ebbb1ce2 |
 | R11 | 原两曲线有同一惰素权切向(1,i)；给真全局minor向量和真局部Mellin行的二/三阶精确公式 | b2a2862435318f462a73e418256a0537e6221fa2 |
-| R12 | 原Phi3的p⁴整条件等于固定四步系统第p阶Smith阻碍，并等于惰素八维截断的规范Frobenius同源提升 | 本次提交 |
+| R12 | 原Phi3的p⁴整条件等于固定四步系统第p阶Smith阻碍，并等于惰素八维截断的规范Frobenius同源提升 | 90a7885e5a27b5618e3439bce102b107648c9b5d |
+| R13 | 兼容primitive Fourier核给全Mellin恒等；比值在Q_p亚纯下降；每个Z_p权点均精确取最小估价和最小阶 | 本次提交 |
 
 ## 正在研究的准确缺口
 
@@ -57,4 +58,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R12 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R13 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

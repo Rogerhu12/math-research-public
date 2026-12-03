@@ -27,3 +27,5 @@
 - [R11：原惰素权方向及真正二、三阶系数](results/R11-original-inert-direction-and-true-hesse-coefficients.md)。已证明。沿同一(1,i)切向精确展开原全局minor列和原局部Mellin行；保留所有单位和导数。两扭曲不提供不同切向，纯轴非退化不足给原e≤3。
 
 - [R12：原四重整除的共振jet与真实Frobenius截断](results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md)。已证明。固定四步系统在p阶有唯一Smith因子p⁴；惰素处等价规范八维水平Frobenius同源的p阶整提升。实际曲率及3p/5p障碍均已精确计算，不把该单条件当作全叶整性。
+
+- [R13：兼容Fourier核与整个有理权盘的最小估价](results/R13-compatible-fourier-kernels-on-the-whole-weight-disk.md)。已证明。全函数比较保留原周期、导子和平滑；归一化商下降到Frac(Q_p〈U〉)，每个Z_p权点皆无二项相消。允许中央点共同四阶，故不是目标完成。
