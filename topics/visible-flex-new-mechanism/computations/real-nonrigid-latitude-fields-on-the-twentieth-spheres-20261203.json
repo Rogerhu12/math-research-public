@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_fit_full_nonrigid_physical_latitudes_to_the_same_fixed_sphere_metric.py",
-  "source_git_blob": "03ad0bc4955959be6837dcdd3731d832146d694d",
+  "source_git_blob": "9ba944c0cc11b6ee8ba6e036b548ad1a9b1effcf",
   "dependency_blobs": {
     "scripts/r938_recover_an_actual_closed_material_sphere_from_the_squared_radius_on_the_plateau_shoulder_and_shallow_disk.py": "c980a5683cb2f564cc6ba370ca95572239f29d96",
     "computations/true-plateau-shoulder-disk-squared-radius-Darboux-bridge-20261203.json": "6652348c5a38b532011900b4a0dfc2e95567b295",
@@ -180,7 +180,7 @@
   },
   "design": {
     "support_left": 0.06,
-    "support_right_fraction": 0.965,
+    "support_right_fraction": 0.94,
     "radial_modes": 11,
     "modes_per_axis": 4,
     "active_peak_count": 5,
@@ -212,7 +212,16 @@
       0.08
     ],
     "held_radii": 126,
-    "held_angles": 144
+    "held_angles": 144,
+    "receiver_transition_starts": [
+      0.52,
+      0.62,
+      0.7,
+      0.76,
+      0.82,
+      0.86
+    ],
+    "restoration_metric_allowance": 0.065
   },
-  "scope": "New globally defined additive Cartesian positions, with frozen reference, original angular labels, the archived 0 and 1/4 actual geometries, and the noncongruent single swept waist patch. Five-grid cone generation is separated from nonlinear acceptance and a new material evaluation. All geometric reads are finite."
+  "scope": "New globally defined additive Cartesian positions, with frozen reference, original angular labels, the archived 0 and 1/4 actual geometries, and the noncongruent single swept waist patch. Five-grid cone generation is separated from nonlinear acceptance and a new material evaluation. All geometric reads are finite. Both new pole disks are explicit complete curved isometries of the original fixed flat cap reference. Their analytic radius scales and physical principal axes are preserved. The discarded positive polar jet is checked directly in the stored scalar Bernstein and constant Green pole coefficients. Geometry restoration permits a reported finite increase in metric error when no initial measured receiver passes its guards."
 }
