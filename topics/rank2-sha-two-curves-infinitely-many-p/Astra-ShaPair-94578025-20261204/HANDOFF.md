@@ -47,7 +47,7 @@
 - R11：真实Coleman整基使mixed族U_d(Z)∈(pZ)^{s_d}；深斜率e_d有限且≥s_d，尚缺无穷p的e≤3。
 - R12：原ordinary Mellin平方保参考Euler/相位；首壳检全tame不变分支前两矩，full tame时usual bad支付。
 - R13：固定Euler/角扩行解全好位n-jet由n!C_n清分母，log C_n=O(n/log n)，不可将此当raw τ=0。
-- R14：任意原Euler扩行解joint raw τ在U≠0时≥1，U=0时≥1/8；不是每一指定分量均付全部成本。
+- R14及补充：原Euler扩行raw τ在U≠0时≥1，U=0时≥1/8；微分后非零Euler项仍给≥1/2，初阶>1（含μ4对称）给≥1。只有纯角微分另核。
 - R15：原ordinary全单位盘检闭角群商全部有限字符二阶零；真实水平两相位逐row保留，full tame不足以付principal支。
 - R16及补充：contact-a真实椭圆log的raw τ=1/(2a)；同一δ²商类任意高contact，但固定r角全有限轨道的ρ≳a^(1/r)，有同商族达到ρ≈T、τ≈T^(−r)，原jet指标aτ=1/2。
 
@@ -85,3 +85,9 @@ R18已推 `622667be8dc95f47153057a20a970081837ca4d2`。R19的全ordinary整性�
 R19已推 `9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`。19:59后GitHub评论遇secondary rate limit，已保留待退避补发；终端提交继续。R17保同一原尺度、原target及全部标记。
 
 规则差异核验后的实际 pull 主线提交：`b1c47705e434325bcc67e01dbbd1cd025cc8a252`（根与题面无变化）。
+
+R17已推 `b7ab81397f458b091f4be22868f6a5e7d78444aa`。R14微分补充用实际Lie导数逐位计费，不把dJ整性误推广到Euler项。
+
+规则差异核验后的实际 pull 主线提交：`3f1166031278da23b6f03468ebfd5bcd32d74ca6`（根与题面无变化）。
+
+规则差异核验后的实际 pull 主线提交：`6d37f79bf401d77c80d69a97a9d9a5d7e08f65be`（根与题面无变化）。

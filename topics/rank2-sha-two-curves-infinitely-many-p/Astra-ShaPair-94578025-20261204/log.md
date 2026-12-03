@@ -49,3 +49,5 @@
 - 2026-12-04（台北）：R18推622667b。R19根核原乘法Iwasawa distinguished整除、每有限χ双零、带真实deck因子的微分Hecke shell递推、零球总质量0的整测度拼接及formal唯一性。其同一global微分向量整性强于解析；保留moving p>n与proper分支费用，未声称无穷usual有限性。
 
 - 2026-12-04（台北）：R19推9bf5cbc，issue评论secondary rate limit退避待补。R17根审137的完整紧torus与SL2平均、共同四次商étale局部图；补显式A→E1尺度使raw三角对角1。固定λ加权row公式与原T的全积分分母核清，代数微分全support仍付二次预算；局部小式不充作单因子除性。
+
+- 2026-12-04（台北）：R17推b7ab813。根另证R14一形式补充：Lie_D²的首负系数为(pc)a(r+k−1)(r+2k−1)，inert r=p+2无例外、split r=p仅k=1当前项消失。目标dJ整而角拉回保整，给同一微分扩行joint正尾；纯角R19与Euler路线因此分清。
