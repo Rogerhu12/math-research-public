@@ -15,7 +15,9 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
 主候选真腰R=.31、宽.15、半弦差>.9323；同完整体若D≤3.1、reach≥.1D则有宏余量。已有[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。
-[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，t0=.3/.6/.9新完整高帽已触发，选定者再持出，原ring仍必须改。新J12 C/Y及真SE3位置（5e76db/f531a6/1e6d72）另起192→384角频，同原p，仅读原controls；保存真材料u六jet并同标签比，不能借6fd6证。
+[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，[高帽47076829314](notes/R938-three-new-whole-cap-heights-and-one-fixed-shape-refinement-in-the-true-Green-chart.md)实返t0=.3/.6/.9全Ω3.4893/5.0917/6.2157，选.3细层3.7572；峰移极区且未有向，单增高不改善。原ring必须改。新J12 C/Y及真SE3位置（5e76db/f531a6/1e6d72）另起192→384角频，同原p，仅读原controls；保存真材料u六jet并同标签比，不能借6fd6证。
+
+[直接转角平台腰](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)另已证：rho底.36，a=.09/e=.03，真台长>π/2、半弦差>.942、初完整体reach.34/D<3；一腰柱盘口可承全部相位标记，完全释放极帽。仍以先取得整个内在圆为条件。
 
 ## 当前真实整帽：cut68后释放六区间
 
