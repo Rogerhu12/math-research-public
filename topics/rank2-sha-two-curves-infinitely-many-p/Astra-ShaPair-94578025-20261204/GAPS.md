@@ -7,7 +7,7 @@
 1. **未解决。** 对每个有限素数集 $S$，存在 $p\notin S$ 使 $\min_d s_d(p)=2$。容许 $d$ 随 $p$ 在这两个取值中变动。由有限并集的性质，这等价于其中一个固定的 $d$ 对无穷多个 $p$ 成立。
 2. **未解决。** 对同一条固定曲线证明存在有限集 $T$，使每个 $p\notin T$ 有 $\Sha(E_d/\mathbf Q)[p]=0$，并证明每个 $p\in T$ 的整个 $p$ 主群有限。这两项合起来才使整个扭群有限。第 1 项所得的无限集合本身不决定 $T$。
 
-## 当前可检验的同一通常群命题（至 R40）
+## 当前可检验的同一通常群命题（至 R41）
 
 设 $t_d(p)=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。在固定有限例外外，$t_d(p)=2+\dim_{\mathbf F_p}\Sha(E_d/\mathbf Q)[p]$。对每个固定的充分大 $p$，[R36](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md) 给出正密度的辅助素数 $q\equiv3\pmod4$、$q\equiv1\pmod p$，可为两条曲线取同一个 $q$。令 $M$ 为 $\mathbf Q(\mu_q)$ 的 $p$ 次子域，$B_d=\ker(\operatorname{Tr}:\operatorname{Res}_{M/\mathbf Q}E_d\to E_d)$，$\pi=\zeta_p-1$。这些 $q$ 的通常 $\operatorname{Sel}_{\pi^\infty}(B_d/\mathbf Q)$ 被 $\pi$ 杀死，恰为 $\mathbf F_p^{t_d(p)}$，并有 $\#\Sha(B_d/\mathbf Q)[p^\infty]=p^{t_d(p)}$。这个长度读出底域残余维数；正密度是固定 $p$ 后对 $q$ 而言。原底域主群有限只需 $s_d(p)=2$。
 
@@ -47,6 +47,8 @@ $$
 对每个充分大好惰素数 $p$，取原公共导子 $800$ 映射给出的两个带标记权二形式 $f_d$、原 CM 分裂标架 $x_0$、几何 Ramanujan 导子 $R$ 和 $A=E_{p-1}$。[R40 (2)、(4)](results/R40-the-original-divided-ramanujan-value-and-exact-hecke-propagation.md) 给出全局 $p$ 整的 $G_{p,d}=(R^{p-1}f_d-A^2f_d)/p$，且 $(RG_{p,d})(x_0)\in pW$。R20 的原第一行恰为 $D_{p,d}=-\bar\lambda\bar\kappa^{p+1}\,\overline{(RG_{p,d})(x_0)/p}$，两个前因子都是单位。由此得到同一个充分命题的另一表示：对每个有限素集 $S$，存在好惰素 $p\notin S$ 和 $d\in\{137,219\}$，使 $(RG_{p,d})(x_0)\notin p^2W$。该非消失仍未证明。
 
 [固定挠点补篇 (6)](results/R40-supplement-fixed-torsion-sums-in-the-original-hecke-error.md) 将 $(T_\ell-\ell^p a_\ell)RG_{p,d}$ 在 $x_0$ 的模 $p$ 误差写为固定挠点横坐标和 $s_C$ 的 Frobenius 与原相邻值 $f_d(C)$ 的加权和，乘以非零因子。[同时非零补篇](results/R40-supplement-simultaneous-nonzero-original-propagation-errors.md) 为每个 $d$ 固定一个分裂素数 $\ell_d\equiv1\pmod{\mathrm{lcm}(N,4)}$，使标记留在原行列式分量；在同一正密度惰素集的指定嵌入，两误差同时非零。因原点 $(RG_{p,d})(x_0)$ 本已落入 $pW$，这个结论检测到 $(T_{\ell_d}RG_{p,d})(x_0)\bmod p$ 的相邻点迹。原点除 $p$ 后的下一位仍需独立控制，故这批正密度素数尚不能计入任何一条原通常主群已证有限的集合。
+
+[R41 (5)–(7)](results/R41-the-supersingular-hecke-correction-on-the-original-witt-lifts.md) 在整个增强超奇异轨迹上用同一项 $2(T_\ell-\ell a_\ell)(z^p f_d)$ 给出各好 $\ell$ 的上述误差。这里 $\eta=(x+z)\omega$，$c=D^{p-1}x$ 是各超奇异纤维的非零常数。对所选 $W_2$ 提升置 $I=z^p-c\overline{A/p}$，则输送到每个 $\ell$ 次相邻标架有 $I'=\ell I$。原 CM 标架及其实际同源输送链均满足 $I=0$，一次除 $p$ 的截面 $\overline{R^p f_d/p}-I f_d$ 具有原归一化 Hecke 特征值 $\ell a_\ell$，修正在原点为零。这给出第一次传播的统一校正。上段未证命题要求在同一原点检出再除一次的 $R^p f_d(x_0)/p^2\bmod p$；一次除法后的 Hecke 迹关系没有确定这一个点的下一位。
 
 ### 同期接口的最新归属
 

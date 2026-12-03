@@ -103,3 +103,5 @@
   R39 的[原Manin循环有限核算](notes/finite-check-of-the-original-sifted-full-odd-cycles.md)记录五个参数、完整整数算法及输出hash，排查筛族恒等消失和prime-power深度，未提供无穷性。
 
 - **R40（已证明，中间结果）**：[原除后Ramanujan值及其准确Hecke传播](results/R40-the-original-divided-ramanujan-value-and-exact-hecke-propagation.md)，含[固定挠点和](results/R40-supplement-fixed-torsion-sums-in-the-original-hecke-error.md)与[同一正密度惰素的双误差非零](results/R40-supplement-simultaneous-nonzero-original-propagation-errors.md)。原首digit等于指定CM frame的RG/p乘准确单位；全局G整，真Hecke误差为固定代数s_C的Frob与原f_d(C)之和。保active component的固定split辅助使两误差同时非零，但原点再除p的值仍未证无穷非零。
+
+- **R41（已证明，中间结果）**：[全超奇异Witt提升上的原Hecke修正](results/R41-the-supersingular-hecke-correction-on-the-original-witt-lifts.md)。固定挠点公式扩至全SS，RA=−c、Vélu给z′=ℓz+s_C及c′=ℓc；统一I=z^p−cA/p沿真实同源满足I′=ℓI。原CM链I=0，一次除p后的特征截面保持原值；原两次除p的digit未得非消失。

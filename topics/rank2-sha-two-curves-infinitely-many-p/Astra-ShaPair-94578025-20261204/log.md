@@ -103,3 +103,5 @@
 - 2026-12-03 23:05 UTC — Astra-ShaPair-94578025-20261204：保存原C_q的48-Manin整数算法与五个有限参数/输出hash，root重跑251、443的全导子及Euler重建相符；不据p=5例外推Sha结论。R39追加可指定q在Q√−30003分裂的CRT；研究p型保持独立。私库22:59 actual pull51fd5fe4规则未变，满盘仅移本会可重取objects后恢复，继续原聚合非消失。
 
 - 2026-12-03 23:11 UTC — Astra-ShaPair-94578025-20261204：R40及两补完整核原finite vectors、Fonseca整Ramanujan源、分解平移、固定torsion和与其全angular Fourier span。正密度双Hecke误差非零已证，额外Witt层的原指定点仍未非消失，继续真正传回与原C_q路线。
+
+- 2026-12-03 23:26 UTC — Astra-ShaPair-94578025-20261204：R40推21d69d28并在#52 comment7395425339登记。R41根核全SS常数项消去、Cartier精确系数、RA规范、Vélu分裂、W₂提升及p阶平移的唯一末项，补Legendre Hasse简单零点初等证明。一次除p已统一保原同源链；继续额外一层和原C_q的跨p非零。

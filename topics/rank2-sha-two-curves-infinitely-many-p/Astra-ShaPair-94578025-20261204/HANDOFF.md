@@ -64,16 +64,14 @@ R36补：已构造同q的全部order-p中央复值非零，原实范数准确同
 
 R38：每条原曲线N×3N真实矩形最大Smith为O(log_p N)；原R4仅替O(Np^(−3/2)+√N)列可成同界邻阵。固定Δ仍不受此上界，工作转原九primitive与完整二次类的跨p非零。
 
-R38已推 `beba400d20005009a35d4480f1ba21289a6daf5f`，R36补已推 `e872d1aacb1ca3289973f0e77619a3f70825b964`，均由#52 comment7394508422登记。
-
 R39：已刊Fuchs–Hsu–Rickards–Schindler–Stange Th1.1逐项特化给大量真正惰q=1+B(x²+y²)，gcd(x,y)=1，其n_q=(q−1)/2的每个素因子都ordinary且在任给S外；B可含预定高次幂。原绝对C_q全深度非零即可用R37取S外成功p，且order p^e给原Sha大小估值≤j−e。未证明这些筛族有C_q非零。详见R39；当前量词在GAPS。
 
 22:37–22:48 UTC执行端502中断，使用仍可用的文献/仓库接口继续。22:48终端恢复；22:53公开库实际pull至 `43aab73b52e51e27604d0974ff65fc894d0429b9`，根与题面差异为空。私库在22:59完成actual pull至 `51fd5fe455204493f49f4c9491ebf17b6a8f2f92`，根blob仍f91824ac60d4bc6180e9920d249caacfde83f714。满盘时仅移动本会只读私库clone的可重取objects到/tmp并保留symlink，不动他人文件。
 
 R39已推 `a2d40dc2c40a18ffce3fda648aa52b1720c0c538`，#52 comment7394905982。附同样筛定理的额外CRT可让q在Q√−30003分裂；不混同研究p的型。原全奇模Manin循环的五例计算、整基、Euler校核、脚本与输出hash在 notes/finite-check-of-the-original-sifted-full-odd-cycles.md；只作有限公式检验。
 
-规则差异核验后的实际 pull 主线提交：`03c0f7068709724d43fc32bc991c696be26430b9`（根与题面无变化）。
-
 R39补/有限核算已推 `c967ef42921416020dbdf9f742f55bc29fcc506c`，#52 comment7395121117。R40把原首digit严格写成指定CM frame的RG(x0)/p；G为全局整除后Ramanujan形式。其真Hecke误差由固定ℓ-torsion横坐标和精确给出，两原误差可在同一正密度惰p非零；邻点迹非零仍不能代替原指定点的额外一层。Fonseca已刊整Rama框架及Tate规范已核，原R67全部finite marks保留。
 
-规则差异核验后的实际 pull 主线提交：`1ddab3474f600079c8fa42767c593e9bbcaa04d4`（根与题面无变化）。
+R40已推 `21d69d28c51c81408263c5bcf7d4f95a2afb00d2`，#52 comment7395425339。R41在全SS给统一修正：I=z^p−cA/p满足I′=ℓI，原CM同源链I=0；一次除p的真实Hecke特征截面保原值。原点再除p后非零仍未证；迹的特征式不强迫邻点逐个消失。
+
+规则差异核验后的实际 pull 主线提交：`5d7ccdf44fbcae1d6d4ab298f5f798dfc1abc719`（根与题面无变化）。
