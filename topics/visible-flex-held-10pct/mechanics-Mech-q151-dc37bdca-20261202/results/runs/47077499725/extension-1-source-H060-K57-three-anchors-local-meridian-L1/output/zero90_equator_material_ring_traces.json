@@ -1,0 +1,390 @@
+{
+  "K57": [
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": 1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009142833910806129,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.0036909554629451667,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": 1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009133738496223942,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        },
+        "interior": {
+          "value": 0.0036918290255914575,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": -1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009142833910806129,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.0036909554629451667,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": -1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009133738496223942,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        },
+        "interior": {
+          "value": 0.0036918290255914575,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": 1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009142833910806129,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.0036909554629451667,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": 1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009133738496223942,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        },
+        "interior": {
+          "value": 0.0036918290255914575,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": -1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009142833910806129,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.0036909554629451667,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005102514740529717,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": -1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009133738496223942,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        },
+        "interior": {
+          "value": 0.0036918290255914575,
+          "azimuth_deg": 0.0
+        },
+        "both_faces": {
+          "value": 0.005101508567892298,
+          "azimuth_deg": 0.0
+        }
+      }
+    }
+  ],
+  "new": [
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": 1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009850174894609882,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004113109997074175,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": 1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.000982361177449978,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005220684408437492,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004099217086602138,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005220684408437492,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": -1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.0009850174894609882,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004113109997074175,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": -1,
+      "angular_points": 128,
+      "peaks": {
+        "mid": {
+          "value": 0.000982361177449978,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005220684408437496,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.00409921708660214,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005220684408437496,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": 1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009850174894609882,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004113109997074175,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": 1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.000982361177449978,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005220684408437492,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004099217086602138,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005220684408437492,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": -1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.0009850174894609882,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.004113109997074175,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005223440926432095,
+          "azimuth_deg": 180.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.0027717919587358225,
+      "side": -1,
+      "angular_points": 256,
+      "peaks": {
+        "mid": {
+          "value": 0.000982361177449978,
+          "azimuth_deg": 270.0
+        },
+        "exterior": {
+          "value": 0.005220684408437496,
+          "azimuth_deg": 180.0
+        },
+        "interior": {
+          "value": 0.00409921708660214,
+          "azimuth_deg": 90.0
+        },
+        "both_faces": {
+          "value": 0.005220684408437496,
+          "azimuth_deg": 180.0
+        }
+      }
+    }
+  ]
+}

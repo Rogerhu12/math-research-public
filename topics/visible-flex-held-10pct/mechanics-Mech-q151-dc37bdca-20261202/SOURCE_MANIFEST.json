@@ -755,6 +755,49 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "three_held_source_peaks_equilibrated": {
+      "receipts": [
+        "results/contact_F15_outgoing80_source_equilibrium_4f20805d.json",
+        "results/contact_F15_outgoing90_source_equilibrium_4f20805d.json",
+        "results/contact_F15_return120_source_equilibrium_4f20805d.json"
+      ],
+      "source_axes_and_physical_peak_sampling_pass": true,
+      "finite_621_spectra_positive": true,
+      "full_cycle_and_space_not_inferred": true
+    },
+    "H010_F3p75_theta256_returned": {
+      "receipt": "results/free_shell_H010_K41_F3p75_theta256_received_4f20805d.json",
+      "receipt_sha256": "8d627469a8dfdacc0a7413277c5557934182120229b2c81d48bc3b0a56cc1bcb",
+      "same_field": true,
+      "new_equilibria": 0,
+      "radial_and_angular_pass": true,
+      "phase_space_not_inferred": true
+    },
+    "H040_K25_and_a30_K21_archives_authenticated": {
+      "receipts": [
+        "results/free_shell_H150_h040_K25_original_payloads_received_4f20805d.json",
+        "results/fold_a30_K21_original_payloads_received_4f20805d.json"
+      ],
+      "native_fields_recomputed": false
+    },
+    "H020_compliant_free_true_cycle_received": {
+      "receipt": "results/contact_h020_compliant_free_held_4f20805d.json",
+      "loaded": 145,
+      "releases": 10,
+      "source_or_spatial_qualification_not_inferred": true
+    },
+    "batch26_actual_parent_continuations": {
+      "request": "parameters/extension_jobs_4f20805d_batch26.json",
+      "request_sha256": "246ef2dc0e86f040d4e0352f29710102ea68f171150770c740e194836bd43413",
+      "jobs": [
+        "contact-F15-outgoing80-finer-finger-quadrature",
+        "source-H060-K57-three-anchors-local-meridian-L1",
+        "fold-source-a30-K21-actual-native-G3-G5"
+      ],
+      "status": "prepared",
+      "source_a30_native_center_replayed_only": true,
+      "old_receptions_repeated": false
+    },
     "H010_K41_F3p75_returned": {
       "receipt": "results/free_shell_H010_K41_phase5_F3p75_received_4f20805d.json",
       "receipt_sha256": "92c846250bfa7fa4b7732db87146d05c1db022503be3f534e093aff0c4666168",
