@@ -240,3 +240,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R47 补充 — 原固定germ的统一复uniformization半径
 
 [完整证明](results/R47-supplement-uniform-complex-radius-of-the-original-fixed-germ.md)：在所有复嵌入，原Hα有André亚纯uniformization半径至少b³Γ(1/4)^4/(6√3π²)>1，与Gaussian输入α无关。用真实Weierstrass smooth base的三穿孔通用覆盖，再独立提升原椭圆族周期映射；不把这两个映射混同。Baker小除子保证整个Cayley盘收敛，覆盖导数常数按Tang原lambda的倒数规范逐项算出。有限place乘积、τ及ρ仍未付，b=3的坐标伸缩在3位按乘积公式补偿。
+
+
+## R49 — 原普通ST有界测度与完整signed平方
+
+[完整证明](results/R49-ordinary-serre-tate-measure-and-the-original-signed-square.md)：在所有充分大的Gaussian split p，真实ST坐标给X=C log q，B整且为unit，故原BFθ和BF_b确给bounded Amice测度。unit Mellin K_b是整单位；保留每个有限权Euler因子并用趋权一的正整数列，证明整个原Katz商A=c²(1+T)^(2λ_u)(Kθ/K_b)²。规范根整下降至Z_p，未从有理点平方直接猜全局开方。原usual无限强迫Kθ′(0)=0，其非零即原通常群有限；尚未证明无穷p的非零。

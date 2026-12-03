@@ -284,3 +284,8 @@ R47二次补充已将同一s、多固定Gaussian角的共同分母用真实lcm�
 
 
 R47复补充已付统一的archimedean半径>1；它不补有限位product或zero-tail。b³的复增益不能脱离3位的反向缩放比较。
+
+
+## R49：普通split的同一原signed根已完整识别
+
+原ST测度、全weight signed平方和整下降都已付。普通目标是同一个原始函数的log单位矩Kθ′(0)非零，不是任意theta测度或未定period倍数。下一比较保持原Igusa框、Katz共同period、finite Euler和tame向量，不能由正权处参考unit断言该导数非零。

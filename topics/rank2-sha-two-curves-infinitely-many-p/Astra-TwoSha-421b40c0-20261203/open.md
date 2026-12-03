@@ -97,3 +97,6 @@ R47二次分母和任固定k的同s gcd已付；继续原κ_s的按素数正/负
 
 
 R47的复uniformization常数已精确核出；后续代数化须直接付全finite-place product及真实τ，而非重新估复半径。
+
+
+R49已给普通split的原Kθ′精确usual判据及全盘signed根；继续同一原log-Θ算子的真Hida单支表达和固定Jacobi几何。
