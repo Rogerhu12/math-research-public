@@ -1,0 +1,71 @@
+{
+  "schema": "q151-returned-signed-case-args-v3",
+  "run": "46931697963",
+  "case": "free-all-D150-h060-K17",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "artifact_id": 15690242117,
+  "artifact_sha256": "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6",
+  "artifact_bytes": 2486998,
+  "artifact_created_utc": "2026-12-03T05:43:53Z",
+  "job_id": 143649483052,
+  "receipt_git_blob": "a25309ad97271e94f79b94f516bf961811a61ebe",
+  "receipt_path": "results/runs/46931697963/extension-1-free-all-D150-h060-K17/run.json",
+  "receipt_sha256": "ed0e5066b75fb5a2b49b24d88958e7a490ad505d7e2f79ec0c154d6ad66952e8",
+  "source_text_sha256": {
+    "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "fbee904a391ad28b527ddfd0ab1a7ead6651906963a9be9aea9ad823b577c42a",
+    "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": "a32d78fb1b1e2b8f4078ebec532dcf8ab84dec99d66bf9b8bcf76611f8a84100",
+    "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.csv": "0825c3031d8ac119e2cf015fa48f34137b4beddb0ec21a475fe18603a0eeb717",
+    "4f20805d-amplitude-D150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "199890f21ae54a8577f4f286fb38e76f18df3ecc674c0cd4ff37888cda8e4a73",
+    "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5-readback.csv": "a9d4c34f6fba0656625cb723f6772453360730a5453398c91f9a93384b6997db",
+    "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5-readback.json.gz": "d685c0099cc8bcb359b59f8670de8ce950301f053abb430b86906c0f3773970c",
+    "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5.csv": "3cf19b91c889c879656514eb3c02423cbcdc7024aaf024daa4e711d3b459ce7e",
+    "4f20805d-cycle-D150-h0.6-s48u128k17m5-step5.json": "35cb642e4369c9cdb6fa0730fbecb9ef86d54ba6c38abe92f5ce7f7d5cc965d4",
+    "free_paths_run.json": "ce067f768a64860db9a52e0b708ac164c4549b9aa7cb046634fbf4bcfee222a3",
+    "run": "ed0e5066b75fb5a2b49b24d88958e7a490ad505d7e2f79ec0c154d6ad66952e8",
+    "phase_reference": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071"
+  },
+  "script": "scripts/amplitude_case_summary_4f20805d.mjs",
+  "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+  "text_gate_script": "scripts/free_paths_returned_text_gates_4f20805d.mjs",
+  "text_gate_script_sha256": "adcd5e9ebfb5da4faaf732a630070ae62cfe692b91368c916bb8f07fb94f48cf",
+  "audit_script": "scripts/free_paths_recover_returned_case_4f20805d.py",
+  "audit_script_sha256": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+  "summary_files": {
+    "summary": "free_shell_D150_h060_K17_summary_4f20805d.json",
+    "states_csv": "free_shell_D150_h060_K17_states_4f20805d.csv",
+    "text_gate": "free_shell_D150_h060_K17_text_gates_4f20805d.json"
+  },
+  "first_reception_script_sha256": "827787d1290922b95055f45e03169e6f01e711e160619f6910e39eeb68eaad7d",
+  "parent_reception_plan_sha256": "6895e13353ad686db523cddead550ce8e7b83ed761e21add3b2cff37b8ce6ff2",
+  "physical_equilibrium_solves": 0,
+  "archive_verification": {
+    "whole_zip": true,
+    "all_members": 333,
+    "state_npz": 324,
+    "raw_payloads": 972,
+    "parent_links": 324
+  },
+  "argv": [
+    "results/runs/46931697963/extension-1-free-all-D150-h060-K17/run.json",
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "results/free_shell_D150_h060_K17_summary_4f20805d.json",
+    "results/free_shell_D150_h060_K17_states_4f20805d.csv",
+    "15690242117",
+    "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6"
+  ],
+  "audit_argv": [
+    "--archive",
+    "{original_D150_artifact_zip}",
+    "--receipt",
+    "results/runs/46931697963/extension-1-free-all-D150-h060-K17/run.json",
+    "--parameters",
+    "parameters/free_shell_D150_h060_K17_summary_4f20805d.json",
+    "--out",
+    "results"
+  ],
+  "output_sha256": {
+    "summary": "5cf038ad6aaea0f8928fc2f293efc722e370b3f728ce25a39c781bd156c4d7b5",
+    "states_csv": "e96037135a19bdf4cbacd8c0c0eb15d4a368c20b27c9301287c0c722c743d1a7",
+    "text_gate": "987af6b210e92775ea6cb0c80cf9eaeeda3b0fbf2b98639081aa4535fbbd79ce"
+  }
+}
