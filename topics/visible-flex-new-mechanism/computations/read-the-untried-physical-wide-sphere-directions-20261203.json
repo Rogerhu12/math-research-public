@@ -3,8 +3,8 @@
   "sources": [
     [
       "scripts/r938_measure_the_untried_physical_steps_of_the_returned_curvature_cone_directions.py",
-      "6d5cbe34deb8967a49a830ef878d4cec220c193e",
-      "61b97bbc494c092c5b12039d94cfb83fe08449eb9e546017114fd16aa49be444"
+      "c45762f52aa6d13570063907ad68340cdcba8ff0",
+      "38490d901454f8a18a6467ef9623c94a3807c397acf7b515dd32fd4ae5015a2a"
     ],
     [
       "scripts/r938_reduce_the_true_phase_and_curvature_of_the_returned_sphere_with_finite_position_cones.py",
@@ -626,6 +626,236 @@
         3072,
         0.000045
       ]
+    ],
+    "locked_stages": [
+      {
+        "stage": 0,
+        "chosen_plan": 8,
+        "accepted_fraction": 0.032,
+        "proposals": [
+          {
+            "name": "finite-cone-plan-0-0.npz",
+            "bytes": 8473,
+            "sha256": "7b377a6704d4ada6a65132edd3644a0124fb456d7c568a21cef4b62fdc8e4a75"
+          },
+          {
+            "name": "finite-cone-plan-0-1.npz",
+            "bytes": 9486,
+            "sha256": "b8ba711512e810ddd2a5b1387ea91815f947c5c15a243e2b800fc24dc88738f8"
+          },
+          {
+            "name": "finite-cone-plan-0-2.npz",
+            "bytes": 10329,
+            "sha256": "67d49aadad15dde448d19cbff65f194d5346f2077145506d8646030ce0ef8e7f"
+          },
+          {
+            "name": "finite-cone-plan-0-3.npz",
+            "bytes": 11142,
+            "sha256": "bfa0dc4c9c9d1e56db1dd463b0cf83bef4b807975aaafb2ceed1688ae8042860"
+          },
+          {
+            "name": "finite-cone-plan-0-4.npz",
+            "bytes": 12002,
+            "sha256": "21e36090f6bbcd924fec0a6e8adf37cd6f75292a83abf14f1daab1c9be13fcba"
+          },
+          {
+            "name": "finite-cone-plan-0-5.npz",
+            "bytes": 12732,
+            "sha256": "29069bb50ca97bedb7906058e026832e0feb02bfc955d1ed5ebac1f754b6ecd9"
+          },
+          {
+            "name": "finite-cone-plan-0-6.npz",
+            "bytes": 13499,
+            "sha256": "ce54b80dba77ff3ca047feeab43c0cbc8aae966ac4cc54dc12a6ef2ba6726777"
+          },
+          {
+            "name": "finite-cone-plan-0-7.npz",
+            "bytes": 14299,
+            "sha256": "a8df7ee43ade56a25ca4bdb7dc5c4571d26be2fe599756af9030c5589eccc3a7"
+          },
+          {
+            "name": "finite-cone-plan-0-8.npz",
+            "bytes": 14913,
+            "sha256": "cd09d9c06d7e452523e68d5857418ec0a89d0f9f37995baa6996bdc549cbdff0"
+          },
+          {
+            "name": "finite-cone-plan-0-9.npz",
+            "bytes": 15899,
+            "sha256": "9e88bcdb99ad875348bf28baf87d8dfd350dbe658045ec4829fb6250081583db"
+          }
+        ]
+      },
+      {
+        "stage": 1,
+        "chosen_plan": 8,
+        "accepted_fraction": 0.032,
+        "proposals": [
+          {
+            "name": "finite-cone-plan-1-0.npz",
+            "bytes": 8478,
+            "sha256": "03567c14f68c6c6704f701e4e8e2e3102c89907e507c12083a3fe9dc906a854b"
+          },
+          {
+            "name": "finite-cone-plan-1-1.npz",
+            "bytes": 9392,
+            "sha256": "d68d57c1c0208265b91431f8f44144987fb9ed4e3804291b0ce01dd06218f5f5"
+          },
+          {
+            "name": "finite-cone-plan-1-2.npz",
+            "bytes": 10333,
+            "sha256": "4def04c8057789e76866865f827130ddcb6f52c096609b7c8a8368eaff165abc"
+          },
+          {
+            "name": "finite-cone-plan-1-3.npz",
+            "bytes": 10972,
+            "sha256": "3f09770b1dbc2b2c854227f1221cd2e2c8fb657b0606ab555fe2ac5720a44f7d"
+          },
+          {
+            "name": "finite-cone-plan-1-4.npz",
+            "bytes": 11856,
+            "sha256": "19aa01879c082960c4975ff20fce229805881332a6e48119becd390e3e8f9772"
+          },
+          {
+            "name": "finite-cone-plan-1-5.npz",
+            "bytes": 12648,
+            "sha256": "132d0912f618cbfed3c71249787a3a5cf8d510134d596ff5bd5accf00cc0a846"
+          },
+          {
+            "name": "finite-cone-plan-1-6.npz",
+            "bytes": 13438,
+            "sha256": "9c2ad3739516988330f803f221a9265fea93d7394c24f43655cb540173a55310"
+          },
+          {
+            "name": "finite-cone-plan-1-7.npz",
+            "bytes": 14099,
+            "sha256": "23d6a77f73fc888b3cd690c862b677065e8cf91fa1bded1e4fb49faa39e01c2d"
+          },
+          {
+            "name": "finite-cone-plan-1-8.npz",
+            "bytes": 15253,
+            "sha256": "b155bec19580e10cfc006b643b3dbbcfc748a9c66ceb91092696314b82754bd6"
+          },
+          {
+            "name": "finite-cone-plan-1-9.npz",
+            "bytes": 15696,
+            "sha256": "513c73fbaf25de26862fac482bb3f63a2c1914ae10d394184261c0ec8cd3ac41"
+          }
+        ]
+      },
+      {
+        "stage": 2,
+        "chosen_plan": 9,
+        "accepted_fraction": 0.032,
+        "proposals": [
+          {
+            "name": "finite-cone-plan-2-0.npz",
+            "bytes": 8562,
+            "sha256": "7aca8ace2a8591daa888455b83223f5eba78de4ce2da431fb52d1dc9314e5293"
+          },
+          {
+            "name": "finite-cone-plan-2-1.npz",
+            "bytes": 9403,
+            "sha256": "42533d614818a4409ff6af4e78cb227d4388cd6d099dcfbcd60e8927386f7f6d"
+          },
+          {
+            "name": "finite-cone-plan-2-2.npz",
+            "bytes": 10344,
+            "sha256": "5cfd5e9b45f76dafc10dfae3702add85ba39db5b2efad4a07f711964953c9638"
+          },
+          {
+            "name": "finite-cone-plan-2-3.npz",
+            "bytes": 11093,
+            "sha256": "d024b666abf6e66c6707e8a12a3390400f620b33c19f1f92f1ffee5c4fcc1dc7"
+          },
+          {
+            "name": "finite-cone-plan-2-4.npz",
+            "bytes": 12047,
+            "sha256": "030bd7292a08c9a983b07a452fcd8155fa338abbb09329b80e88b98b42269c96"
+          },
+          {
+            "name": "finite-cone-plan-2-5.npz",
+            "bytes": 12725,
+            "sha256": "388c78e9a81a5a4bbe8c33c51eda0b09c7aba575177d840f9d36115c47d4b4e3"
+          },
+          {
+            "name": "finite-cone-plan-2-6.npz",
+            "bytes": 13401,
+            "sha256": "96578da5dd58254387f47825384f9de77b5db7b12faaf4b1264127ecbff17cf0"
+          },
+          {
+            "name": "finite-cone-plan-2-7.npz",
+            "bytes": 14168,
+            "sha256": "f7700670cdba72fb3c42ca30651d0873672543199d15c2f183facd43f3f37eb2"
+          },
+          {
+            "name": "finite-cone-plan-2-8.npz",
+            "bytes": 14968,
+            "sha256": "fc79429e33d3800a7bff1817dd844d1d42866a22aeb5b032193ddf92964af6ab"
+          },
+          {
+            "name": "finite-cone-plan-2-9.npz",
+            "bytes": 15702,
+            "sha256": "127056a598c001478111e24ede0876e2273c3dcf7bd657d8e98f637d0046bc78"
+          }
+        ]
+      },
+      {
+        "stage": 3,
+        "chosen_plan": 9,
+        "accepted_fraction": 0.032,
+        "proposals": [
+          {
+            "name": "finite-cone-plan-3-0.npz",
+            "bytes": 8594,
+            "sha256": "66b1717da218b4e7d6325cc0ddb99fb79ed143c929dd328cc77ea726764d15fb"
+          },
+          {
+            "name": "finite-cone-plan-3-1.npz",
+            "bytes": 9648,
+            "sha256": "d3d6a7e0145eaf38a4da1addc29535a6f6f44d63868e8e0e03d65309b023bc77"
+          },
+          {
+            "name": "finite-cone-plan-3-2.npz",
+            "bytes": 10449,
+            "sha256": "d312cea88e70c20ebbc77911dce546df65fd228645fdc88ae98cd88c03fb27dd"
+          },
+          {
+            "name": "finite-cone-plan-3-3.npz",
+            "bytes": 11090,
+            "sha256": "34da9d360651109ed0fffd4865e11819c26fc2482377969cbc4096d8858587ec"
+          },
+          {
+            "name": "finite-cone-plan-3-4.npz",
+            "bytes": 11948,
+            "sha256": "d38abb596902e7d3920b380f537e2d963d9059f110f380d09aa55ce3c3bf2834"
+          },
+          {
+            "name": "finite-cone-plan-3-5.npz",
+            "bytes": 12658,
+            "sha256": "32f2470aea7f68cef2d65eb0844fed20141ac22bcba60bce9db0a2bbe5da2b99"
+          },
+          {
+            "name": "finite-cone-plan-3-6.npz",
+            "bytes": 13509,
+            "sha256": "d9511bb59436fe64fbc8a090bd62aa5f126b78eeae3eca9743f4bd77b25114d9"
+          },
+          {
+            "name": "finite-cone-plan-3-7.npz",
+            "bytes": 14242,
+            "sha256": "0402eb3525b79e2edba71af72ad0a561aeeb38cd4e302502a0187a206ea23b0b"
+          },
+          {
+            "name": "finite-cone-plan-3-8.npz",
+            "bytes": 15244,
+            "sha256": "f9a329fb3af98814c095771ba4190a486968bb25b5199ac5745dd42234c333a6"
+          },
+          {
+            "name": "finite-cone-plan-3-9.npz",
+            "bytes": 16004,
+            "sha256": "ac29eda086c70931343552ccd73ad33071ad605ae3cf6db00872fc884fce66c0"
+          }
+        ]
+      }
     ]
   }
 }
