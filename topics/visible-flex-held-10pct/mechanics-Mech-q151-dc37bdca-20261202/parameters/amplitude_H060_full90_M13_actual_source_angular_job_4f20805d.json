@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H060-full90-actual-M13-G5-angular-128-to256",
+      "script": "amplitude_full90_actual_M13_source_angular_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_full90_M13_actual_source_angular_4f20805d.json",
+        "--plan-sha",
+        "6bd73d40106662933d8537279b132201c595b59e3e8d0d28465f593abf415429",
+        "--minutes",
+        "265"
+      ]
+    }
+  ]
+}

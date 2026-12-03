@@ -100,6 +100,8 @@ RECEIPTS = (
      ('batch55_four_actual_held_neighbors', 'batch55_contact_fine_pad_and_material_phase_followups', 'batch55_H_D_47_actual_source_angular_fields', 'batch55_H060_original_F15_actual_cycle', 'batch55_H_D_five_true_F5_first_states', 'batch55_H060_M7_actual_angular_and_M11_low_reads', 'batch55_two_M7_well_JSON_only_recovery', 'batch55_H010_actual_membrane_location', 'batch55_canonical_material_geometry_and_polar_reader', 'batch55_execution_and_rules')),
     ('extension_progress62_hand_peaks_thin_barrier_and_material_phase_4f20805d.json', '696f51783f18dfbbbe888d71eb12fdecec216350f836eb78876f5892493d3c66',
      ('batch56_four_returned_hand_sources', 'batch56_four_hand_successors', 'batch56_common_h005_a90_real_barrier', 'batch56_thin_actual_H010_meridian_successor', 'batch56_three_fold_M_successors', 'batch56_forty_H_first_nodes_and_sixty_D_inner_nodes', 'batch56_canonical_material_F5_geometry_only', 'batch56_execution_and_rules')),
+    ('extension_progress63_hand_history_and_anchor_angular_checks_4f20805d.json', '632119ca49c3d1f10f16119b9ad01c34037b4346c4de3be37186bec826365f3a',
+     ('batch57_held_H040_actual_fine_pad', 'batch57_five_held_successors', 'batch57_free_H060_actual_full_M13', 'batch57_K65_common_h010_angular_barrier', 'batch57_sixty_D_eight_H_source_angular', 'batch57_H010_two_true_segments', 'batch57_execution_and_scope')),
 )
 
 

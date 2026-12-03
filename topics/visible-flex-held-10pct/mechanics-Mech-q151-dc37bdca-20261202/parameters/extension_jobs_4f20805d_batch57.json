@@ -1,0 +1,201 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue five measured hand states on their own signed control histories. Reuse signed even-angle source fields for 68 previously unread H/D amplitude states and the full H060 M13 anchor. Continue two H010 amplitude histories from their actual twelfth positive control to the twenty-third.",
+  "source_parameters": [
+    "parameters/contact_H040_compliant_free_actual_270_K16_K20_on_fine_pads_4f20805d.json",
+    "parameters/contact_H080_fixed_sync_out310_K12_K16_4f20805d.json",
+    "parameters/contact_H080_fixed_sync_return310_K12_K16_4f20805d.json",
+    "parameters/contact_H020_soft_out295_K16_fine_pad_4f20805d.json",
+    "parameters/contact_H020_soft_return295_K16_fine_pad_4f20805d.json",
+    "parameters/amplitude_D150_sixty_actual_i4_to23_source_angular_4f20805d.json",
+    "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+    "parameters/amplitude_H060_full90_M13_actual_source_angular_4f20805d.json",
+    "parameters/amplitude_H150_h010_actual_a0_a30_i13_to23_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H040-soft-270-K16-to-K20-on-fine-pads",
+      "script": "contact_soft_fine_pad_ritz_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_compliant_free_actual_270_K16_K20_on_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "4c6ca4f789258f0236c4c9df6cd39b15d5d17a3c5cfcec35283cdcdf4281e4a7",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-out310-K12-to-K16",
+      "script": "contact_fixed_sync_branch_K12_K16_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_out310_K12_K16_4f20805d.json",
+        "--plan-sha256",
+        "1bdb33589fe24b8b244fbb76e2ca8955b65022521efd36b52c19e410fe274e9f",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H080-fixed-sync-return310-K12-to-K16",
+      "script": "contact_fixed_sync_branch_K12_K16_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_fixed_sync_return310_K12_K16_4f20805d.json",
+        "--plan-sha256",
+        "93d2abd322c4d64aa28dc7001772d091fb1fc45992cf042e2e733dbe3815c5f2",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_out295_K16_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "80025e06b50382aed07d3da6af0a336ce7ceb197e18f10336c997e28072c949f",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-soft-out295-K16-from-signed-finer-pad",
+      "script": "contact_thin_soft_measured_fine_pad_replay_4f20805d.py"
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_return295_K16_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "29131bf8a157dc53243c6e78bd3d403718651cb429b347b0d6bcf516e1737ca5",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ],
+      "name": "contact-H020-soft-return295-K16-from-signed-finer-pad",
+      "script": "contact_thin_soft_measured_fine_pad_replay_4f20805d.py"
+    },
+    {
+      "name": "D150-60-actual-positive-i4-to23-odd-source-orbits",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_sixty_actual_i4_to23_source_angular_4f20805d.json",
+        "--plan-sha",
+        "2065485dc98680993aff61a82b34f96ced17a1cb821abb69d35fa8c4716c59ab",
+        "--minutes",
+        "263"
+      ]
+    },
+    {
+      "name": "H150-8-resolved-positive-i1-i2-odd-source-orbits",
+      "script": "amplitude_previously_unread_path_angles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+        "--plan-sha",
+        "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
+        "--minutes",
+        "263"
+      ]
+    },
+    {
+      "name": "H060-full90-actual-M13-G5-angular-128-to256",
+      "script": "amplitude_full90_actual_M13_source_angular_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_full90_M13_actual_source_angular_4f20805d.json",
+        "--plan-sha",
+        "6bd73d40106662933d8537279b132201c595b59e3e8d0d28465f593abf415429",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "H150-h010-original-a0-a30-from-i12-to-i23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_actual_a0_a30_i13_to23_4f20805d.json",
+        "--plan-sha",
+        "32d4532fee98c288848738ece6a007d3166ea4246a2d1a556538e6102c6410d5",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    }
+  ]
+}
