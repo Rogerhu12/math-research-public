@@ -38,9 +38,8 @@ global下一正向：已有全CNS/gnomonic/DtN原文不重发；[Hong全正盘](
 
 [原6fd6连续Gram](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)47055245033全角×74段/151盒，严格≤7.711594597450042e−7，cut68≤2.667713731486599e−7。finite921728/6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3；原47049343096十二位置全存，禁止重跑。
 [同有限双肩/腰闭法条.3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：原连续BCD＋末缘512格A>.0101435，两门度数+代数增宽，|κ|<2000/601。不转远帽或真正Cauchy像。
-[真周期Cauchy目前严格到.3150](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)：有向891盒47078709083通过354680907115879/1125899906842624；68 V≤.178232/71≤.241480/最后.285322；861盒充分bootstrap不足，不是真爆炸。真嵌入仍只证.18。
-原3072全74冻结场/所有强残量已有；art15706360059/199799/919236ce，summary55337/89f0f103，891系数711329/90255a12。
-成因47084864559/job144178094001只读：source_growth主导；唯改它为sample会全终点V=.0472，**仅诊断**。art15707664712/320457/55778a37；已main触发新46ff63b/2238721/5ef97b2，只用精确1D p'''/p''分解收紧B,D，必要时只读选定低阶角量；与所有旧有效界交，不重PDE/3K残量/初值证。
+**[原wide真周期解全肩已证](results/R938-the-original-broadened-waist-has-an-exact-periodic-development-through-the-entire-returned-negative-shoulder.md)**：47088414411/job144190580515只收紧精确径向B,D，旧891强残量不重算；全部891盒到t*=5882007452315891/18014398509481984。末U≤.001743841/V≤.05017085/d≤5.483267e−6；真实全角周期等距浸入完成，真全肩嵌入/法管未随之证。旧6fd6有限连续证不自动迁移。
+summary36500/981f667f6eb1bdbe278494ac9ad05a4846c7cd5251b48b9c39b9b39a6e31ee4a；新系数700543/3b6a6457c0192b6a5771d5b06c2796a94fe86d0b3710f0ce6f57a2520cdc6deb；art15710036594/194179/37ebc0d949168e27eb66f24b1e2ec0cbd0234830498a3d03a9fc8785a515f0b8。源46ff63，原3072场和891系数90255a12全复用，0PDE/0新角格。
 
 ## 全局门与分工
 
