@@ -1,0 +1,76 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a60-original48-actual-K65-lower-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_K65_original48_actual_lower_side_4f20805d.json",
+        "--request-sha",
+        "3ee4c2612d2e8bda725789b75bef5948a5638b9a6e0ee6ef821c9a3cf18f3fba",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "fold-a60-original48-actual-K65-upper-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a60_K65_original48_actual_upper_side_4f20805d.json",
+        "--request-sha",
+        "57574f67f6a83e1bfcf94e637fbb799af5630006a9b5d36f32ef214b50aeec61",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K65-true-saddle-well-h0p010",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_K65_original64_actual_roots_h0010_4f20805d.json",
+        "--request-sha",
+        "55c4f110212683503e4e88ae627e8901ad713fc8c7c9fa3c633b23bdeb1d0a31",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K49-true-saddle-well-h0p010",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_K49_original64_actual_roots_h0010_4f20805d.json",
+        "--request-sha",
+        "5344a9e69cdc570c1660463c03d97d302c8c6a1af91b40afc63f31789deabe43",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
