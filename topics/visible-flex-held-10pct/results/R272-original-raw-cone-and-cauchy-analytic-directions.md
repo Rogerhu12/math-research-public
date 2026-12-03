@@ -342,3 +342,21 @@ words, support words, free-equator binding, convergence, and absence
 of auxiliary raw offsets before consuming that field. This gives the
 joint cap/shoulder solve an actual original 65-by-58 matrix and actual
 five-by-58 spatial matrix; no new nonlinear candidate is asserted here.
+
+### Filling the omitted raw modes without changing that field
+
+The same driver now accepts an optional final comma-separated mode list.
+Calling it with `50,52,54,56,58,60,62` supplies the 14 missing z/p columns
+between the old 48 and 64 modes. No nonlinear shoulder solve is repeated:
+the same K32/440 field and original linearized rows are used. The base
+endpoint and five spatial values remain word-identical to section 8.
+The additional complete response SHA-256 is
+`63fcc9717a0aa102a2519dd439b962f1842030a221e3a1b4e5d41811b64f95f2`.
+
+Together with the original 58 columns, this supplies all 72 z/p raw
+directions at even modes 2 through 72. This enlarges the material input
+space for the next joint solve; it does not change the retained shoulder
+order or count as a physical refinement layer. The derivatives are per
+unit raw coefficient, so their application may choose smaller physical
+units than the driver's original display convention. In particular, the
+new joint calculation uses 1e−11 for z50–z62 and 1e−13 for p50–p62.

@@ -4,7 +4,7 @@
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 function main(argv){
- const [sourceDir,jointFile,fieldFile,radialArg,out]=argv;
+ const [sourceDir,jointFile,fieldFile,radialArg,out,modeList]=argv;
  if(!out)throw Error('Usage: source-directory joint.json field.json radial output.json');
  const source=path.resolve(sourceDir),get=n=>require(path.join(source,n));
  const shared=get('shared_raw_shoulder.cjs'),{endpointResponse}=get('free_raw_joint_schur.cjs'),{structuredSolve}=get('structured_shoulder_linear.cjs'),{freeGeometry}=get('free_equator_geometry.cjs'),{runAxes}=get('terminal_shoulder_axis_response.cjs'),{rightPortDirection}=get('analytic_raw_cone_derivatives.cjs');
@@ -17,7 +17,7 @@ function main(argv){
  for(const [side,words]of Object.entries(joint.words))for(const [m,w]of Object.entries(words)){const j=(side==='z_even_cos_hex'?raw.even:raw.odd).indexOf(Number(m));if(j<0)throw Error('Absent raw frequency');raw[side][j]=w;}
  const sig=[raw.R_hex,raw.W_hex,raw.z_mean_hex,raw.odd,raw.even,raw.x_odd_cos_hex,raw.y_odd_sin_hex,raw.z_even_cos_hex];
  if(sha(JSON.stringify(sig)+'\n')!==joint.canonical_sha256||binding.raw!==joint.canonical_sha256||binding.equator!=='free'||field.dense||!field.final||field.final.f>2e-10||field.z.some(x=>x!==0))throw Error('Require the completed same-curve original free field');
- const K=field.K,radial=Number(radialArg),control=Array(K).fill(0),modes=[...Array.from({length:24},(_,i)=>2*i+2),64,66,68,70,72];
+ const K=field.K,radial=Number(radialArg),control=Array(K).fill(0),modes=modeList?modeList.split(',').map(Number):[...Array.from({length:24},(_,i)=>2*i+2),64,66,68,70,72];
  for(const [m,w]of Object.entries(joint.support_delta_hex)){const j=support.core_frequencies.indexOf(Number(m));if(j<0||j>=K)throw Error('Missing support mode');control[j]=shared.hex(w);}
  if(control.some((v,i)=>v!==field.c[i]))throw Error('Different equator input');
  const tail={modes:Array.from({length:96},(_,j)=>2*j+2),M:[],N:[],columns:[]},profile=shared.makeProfile(fixed);
