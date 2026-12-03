@@ -1,0 +1,171 @@
+name: Export the actually proved bf5e registered family
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-actual-five-family-meshes.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-actual-five-family-meshes-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: eb09c7ed8b330f6d107f7c8b9d7713f66f02fdfa
+  RULES_READ: eb09c7ed8b330f6d107f7c8b9d7713f66f02fdfa
+jobs:
+  actual_five_registered_meshes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-held-10pct/results
+        persist-credentials: false
+    - uses: denoland/setup-deno@v2
+      with:
+        deno-version: v2.9.6
+    - name: Freeze the actual family and proof sources
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/actual-bf5e-family"
+        Q="$RUNNER_TEMP/actual-bf5e-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5" "$TOPIC/results"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and inspect both current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/actual-bf5e-family/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$RUNNER_TEMP/actual-bf5e-family/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47059904275
+        artifact-ids: 15696292089
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/cap-preview
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47057850863
+        artifact-ids: 15694394588
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/polar-preview
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47062004486
+        artifact-ids: 15695849882
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/cap-components
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47064155611
+        artifact-ids: 15698861388
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/shoulder-preview
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048073357
+        artifact-ids: 15691496363
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/terminal-preview
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47047430486
+        artifact-ids: 15690814917
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/cap-proof
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/shoulder-metric
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47064693166
+        artifact-ids: 15699286363
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/shoulder-geometry
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47072135879
+        artifact-ids: 15700534383
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/physical-mean
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47075967508
+        artifact-ids: 15702918801
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/directional-bridge
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47077372052
+        artifact-ids: 15705235200
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/bridge-review
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47063193927
+        artifact-ids: 15698861674
+        merge-multiple: true
+        path: ${{ runner.temp }}/actual-bf5e-assets/terminal-packet
+    - name: Bind the twelve actual proofs and adopted exact kernels
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/actual-bf5e-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/actual-bf5e-family"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-prepare.json" -- deno run -A --v8-flags=--max-old-space-size=2048 "$S/prepare_bf5e_registered_export.cjs" "$RUNNER_TEMP/actual-bf5e-assets" "$P"
+    - name: Export the five finite material samples of this same closed family
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/actual-bf5e-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/actual-bf5e-family"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-mesh.json" -- deno run -A --v8-flags=--max-old-space-size=2048 "$S/assemble_registered_family_mesh.cjs" "$P/assembly-spec.json" "$P/mesh"
+        mkdir -p "$P/sources"
+        cp "$S/prepare_bf5e_registered_export.cjs" "$S/assemble_registered_family_mesh.cjs" "$S/registered_family_mesh.cjs" "$S/registered_family_material_plan.cjs" "$S/registered_closed_family.cjs" "$S/registered_original_family_provider.cjs" "$S/registered_family_vertical_placement.cjs" "$S/registered_shoulder_cone_preview.cjs" "$S/segmented_cone_bridge.cjs" "$S/write_bf5e_closed_family_ledger.cjs" "$P/sources/"
+        cp "$RUNNER_TEMP/actual-bf5e-source/$TOPIC/results/R298-the-complete-bf5e-marked-closed-family.md" "$P/sources/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-actual-bf5e-five-family-meshes-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/actual-bf5e-family
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
