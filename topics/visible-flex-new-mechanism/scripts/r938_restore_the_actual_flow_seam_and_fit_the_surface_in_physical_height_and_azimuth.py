@@ -61,6 +61,7 @@ def measure_join(cfg,root,acts,s,c):
     rf=g.value(s.r.field,ph);P=-g.product(y,rf[1])+.5*g.product(g.product(y,y),rf[2])
     w=one-g.smooth(y/s.field_width)
     cut=np.zeros_like(f)
+    for i in (1,2):cut[i]=w[i]*P[0]
     for i,j,k in [(1,1,3),(1,2,4),(2,2,5)]:
         cut[k]=w[k]*P[0]+w[i]*P[j]+w[j]*P[i]
     JJ=g.join(J,JD,t,s.t1-A.seam,s.t1)
@@ -74,19 +75,23 @@ def measure_join(cfg,root,acts,s,c):
     C=np.linalg.inv(np.linalg.cholesky(G))
     S=C@np.array([[II[0],II[1]],[II[1],II[2]]])@C.T
     ks,Q=np.linalg.eigh(S);k=np.argmax(abs(ks));ev=C.T@Q[:,k]
-    A0=a.copy();A0[...,2]*=s.lam
-    piece=-np.exp(f[0,0,0])*cut[3:,0,0,None]*A0[0]
-    toss=(b-a)
-    parts=dict(graph_without_right_logroom_cut_derivatives=(1-v[0])*(a[3:]-piece),
-         graph_right_logroom_cutoff_derivatives=(1-v[0])*piece,
-         polar_disk=v[0]*b[3:],outer_blend_first_derivative=np.stack((2*v[1]*toss[1],v[1]*toss[2],0*toss[0])),
+    # Freeze only the right interior switch at its actual value at this point.
+    # Recompose all nonlinear terms, including products of first derivatives.
+    rho_cf=g.radial_limit(eta,s.L,s.lam)-g.exp(f-cut)
+    cf=phys.xyz(ph,eta,rho_cf,s.lam)[:,0,0]
+    def outer_first(difference):
+        return np.stack((2*v[1]*difference[1],v[1]*difference[2],0*difference[0]))
+    toss=b-a
+    parts=dict(graph_with_locally_frozen_right_logroom_switch=(1-v[0])*cf[3:],
+         full_right_logroom_switch_derivative_effect=(1-v[0])*(a[3:]-cf[3:])-outer_first(a-cf),
+         polar_disk=v[0]*b[3:],outer_blend_first_with_frozen_graph_switch=outer_first(b-cf),
          outer_blend_second_derivative=np.stack((v[3]*toss[0],0*toss[0],0*toss[0])))
     signed={}
     for key,val in parts.items():
         z=val@N
         signed[key]=float(z[0]*ev[0]**2+2*z[1]*ev[0]*ev[1]+z[2]*ev[1]**2)
     return dict(label=rr,old_sixjet_reconstruction_error=delta,source=reading(a),true_registered_disk=reading(b),
-          blended=reading(cross),old_graph_minus_disk_position=float(np.linalg.norm(toss[0])),
+          blended=reading(cross),graph_with_locally_frozen_switch=reading(cf),old_graph_minus_disk_position=float(np.linalg.norm(toss[0])),
           old_graph_minus_disk_tangent=float(np.linalg.norm(toss[1])),
           blend_weights=[float(v[0]),float(v[1]),float(v[3])],true_G_unit_material_ray=ev.tolist(),
           additive_signed_normal_curvature_on_that_same_ray=signed,
