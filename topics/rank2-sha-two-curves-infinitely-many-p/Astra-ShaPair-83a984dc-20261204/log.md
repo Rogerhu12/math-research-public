@@ -7,3 +7,5 @@
 - 2026-12-04 01:34 台北：完成 R2，逐项核 Kato 原文12.5(1)、13.12及14.10的几何Frobenius、Tate扭和CM适用范围；同一重量三角向类在每个好p有非零双指数，未推论原Sha有限。R1已推3babd6c。私库pull的merge被系统signal9终止，正在改用根目录稀疏索引副本继续真实pull。
 
 - 2026-12-04 01:36 台北：核完R3，与母题完整阶和partial-order原证明逐项比对；对新共同场和两真实属包补全全旗/奇延拓/局部比较。R2已推6f1f954。私库重建锥稀疏索引后实际pull至74178505，根README未变。
+
+- 2026-12-04 01:47 台北：完成R4，作者、主代理及专职global分别核非deRham period-ring有限条件和端点对偶；得到原usual Selmer真实连接箭头及strict MW行的compact cup表达，未声称该杯积非零。R3经历/tmp空间满导致rebase中断后已恢复并推88b7f20；本会副本迁移workspace，旧路径symlink可用。

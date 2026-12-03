@@ -21,7 +21,7 @@
 
 已读两库根 README 全部规矩、本题 README、三前会话 HANDOFF/log/open；#14/#16/#17 的 87/94/131 条评论共312条分工逐条读完，正文均已读。母题 README/HANDOFF/open 和本次实际引用的 R1082 原文件、私库19份 HANDOFF、路线审计两节均已核。#14 最新 R67–R70 增量保留，不能仅按旧交接的 R66 截止。
 
-开工期间另有 #52（94578025）与 #53（371d49f5）加入，正文与当时评论均已读；#52 的 HANDOFF 已读，#53 的 HANDOFF 当时尚未检得。二者在做 R67 共同800及 R68–R70；#52 主代理另做原 $D=-959$ 单属类。为免重复，本会明确负责：
+开工期间另有 #52（94578025）与 #53（371d49f5）加入，正文与当时评论均已读；#52 的 HANDOFF 已读，#53 的 HANDOFF 当时尚未检得，随后已于其发表后全文读取。二者在做 R67 共同800及 R68–R70；#52 主代理另做原 $D=-959$ 单属类。为免重复，本会明确负责：
 
 1. 原四维 mixed Hom/Tate tensor 的 Bloch–Kato 有限群及 $p$ 处放宽的全局方向；检查能否给原通常群施加实际约束。
 2. 新共同 Heegner 场 $F=\mathbf Q(\sqrt{-150015})$ 的两个完整属包，分别用 $\chi_{137},\chi_{-219}$。两秩一补曲线 $E_{1095},E_{685}$ 的严格导数可引用 #14 R67；必须重新付共同场的全旗、符号及通常整比较。
@@ -31,18 +31,18 @@
 
 ## 已证结果与当前缺口
 
-本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
+本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。R4 进一步证明纯角扩张保持两原通常Kummer条件，并得到真实∂_z:S137→S219*及原MW严格行的compact cup公式；中项非de Rham的period-ring步骤与端点Poitou–Tate已独立二审。∂的秩/杯积非零仍未付。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
 
 ## 同步与环境
 
 - 重置前公开真实 partial clone/pull：bda408ce00c638dbcb20789159ea13c543d4c2f3；私库真实 pull：1f4445b27c990d1ea34642820f9eb6a66c12636d。
 - 执行环境重置后，公库重建并真实 pull 至37dd8d5d35c1c86c6c84d56f72a76c214d27987a。私库非锥稀疏索引副本在pull时merge被signal9终止；改建根目录锥稀疏索引副本后，真实pull成功至74178505af2e6fa84f59589382a42d08eb2fa0cf（根README blob不变）。
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次 pull 后核差异，至少每小时实际拉取。
-- 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前公库工作副本 /tmp/rank2-shapair-83a984dc/public，私库 /tmp/rank2-shapair-83a984dc/private-root；旧private只读可重算副本已清理以释放空间。
+- 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: bb00b4444102548c161610395b48eb096a8ffb85
-public_pull_utc: 2026-12-03T17:45:49.148439+00:00
+public_read_commit: 1b96bf1551258dda5b5679d865812a6beacde237
+public_pull_utc: 2026-12-03T17:47:43.934147+00:00
 
 private_read_commit: 74178505af2e6fa84f59589382a42d08eb2fa0cf
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714

@@ -13,3 +13,7 @@
 ## R3 — two original integral genus classes in one ring class tower
 
 [Full proof](results/R3-two-original-integral-genus-classes-in-one-ring-class-tower.md). In F=Q(√−150015), the original 32-flags and genus characters χ₁₃₇ and χ₋₂₁₉ give two integral elements α₁₃₇,q and α₂₁₉,q of the same finite group K/(σ−1)K, independently of the research prime. Outside one fixed finite set, pʲ∥q+1 and b=v_p(ord α_d,q)>0 imply p^(j−b)Sha(E_d/Q)[p∞]=0. The full proof checks the odd rational character, actual flags, exact norm, Hall descent, all usual local conditions and unequal-order testing. Joint infinite prime support is unproved.
+
+## R4 — an actual connecting map on the two usual Selmer spaces
+
+[Full proof](results/R4-kummer-preserving-angular-extension-and-original-strict-cup.md). The pure angular Hom extensions preserve the original finite local Kummer spaces, although the middle representation is not assumed de Rham. A nonzero odd Artin component instead kills every nonzero finite lift at p. The angular extension yields the genuine global connecting map ∂_z:S₁₃₇→S₂₁₉*, where both endpoint groups have their usual conditions. Its value on the strict line of the original Mordell–Weil group is the compact angular cup evaluated by R2's Kato generator. The compact cup, and hence the rank of ∂_z, has not been shown nonzero.
