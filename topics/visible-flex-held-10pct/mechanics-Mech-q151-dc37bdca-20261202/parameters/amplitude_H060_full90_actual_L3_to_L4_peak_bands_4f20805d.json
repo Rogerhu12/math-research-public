@@ -1,0 +1,71 @@
+{
+  "schema": "q151-actual-H060-full90-L3-to-L4-measured-peak-bands-v1",
+  "parent_pair_plan": "parameters/amplitude_full90_L2_L3_global_peak_pair_4f20805d.json",
+  "parent_pair_plan_sha256": "3fede48ab148e4e0cecb2df941b88a43cdd442a3ffb0164d877fbcc9e91b0dd0",
+  "parent_loader_sha256": "8c3ee7903f1c50c22fd6fcb48c9c7f6d38b79030bfb8a8bc7450f5552216e3bc",
+  "parent_peaks": "results/free_shell_H060_full90_L2_L3_whole_G5_peak_pair_received_4f20805d.json",
+  "parent_peaks_sha256": "e299ff30f2f2225bffab619389a8aa5255716881a7e41325ef7de5855b7a66ad",
+  "parent_L3_x_sha256": "7200a85133597261f3211407e84303ffa4deb05591c3cbd8563a4999fd6f9c0f",
+  "parent_L3_contract": "23619088b18407c05104a87ce4a4428df7619f0e890dfb54c618511b950cacd0",
+  "peak_basis_sha256": "e7a51cb36748e979dffb4992c38ef7726fa6dcc38b6daea8e3d06a110c84f888",
+  "target_source_bands": [
+    [
+      0.008,
+      0.016,
+      0.025,
+      0.038,
+      0.052,
+      0.07
+    ],
+    [
+      0.11,
+      0.14,
+      0.17,
+      0.2,
+      0.23,
+      0.27
+    ]
+  ],
+  "maximum_source_knot_offset": 0.004,
+  "local_peak_read_bands": [
+    [
+      0.008,
+      0.07
+    ],
+    [
+      0.11,
+      0.27
+    ]
+  ],
+  "parent_coordinates": 3447,
+  "new_coordinates": 3711,
+  "source_rules": [
+    [
+      3,
+      128,
+      16
+    ],
+    [
+      5,
+      128,
+      32
+    ]
+  ],
+  "angular_peak_check": [
+    128,
+    256
+  ],
+  "angular_on_failure_only": 512,
+  "stationarity_gate": 0.00002,
+  "physical_relative_gate": 0.02,
+  "scope": "One actual H150 h0.6 fixed-amplitude alpha90 field; new equilibrium only in eight additional signed-shoulder cubic columns. Preserve all 3447 old coordinates. Old accepted equilibria are read, embedded and replayed but not reoptimized. No continuum or full-stability claim.",
+  "independent_signed_fold_figure": {
+    "script": "scripts/free_fold_signed_ring_resolution_figure_4f20805d.py",
+    "script_sha256": "df6193f367abf3244c4932ad02c9247936e5a1f3618238d632927bec1af1f4b7",
+    "plan": "parameters/free_fold_original_and_source_ring_resolution_4f20805d.json",
+    "plan_sha256": "59f9f92149cc5824a501fa2711ea62cbbede9ba53412746fc55c3981351dbabf",
+    "output_subdir": "fold_figure",
+    "new_equilibria": 0,
+    "new_field_integrations": 0
+  }
+}

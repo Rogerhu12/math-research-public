@@ -1,0 +1,113 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue the actual K24 hand parent on the independent azimuthal axis, the actual full90 L3 field in measured strain-peak bands, the own-48-ring 45-degree K25 fold, and the five original L2 amplitude paths from their accepted real first steps. The signed fold figure is a separate small-JSON read at the end of the new L4 job.",
+  "source_parameters": [
+    "{task}/parameters/contact_F15_30deg_increasing_K24_M8_M12_4f20805d.json",
+    "parameters/amplitude_H060_full90_actual_L3_to_L4_peak_bands_4f20805d.json",
+    "parameters/fold_source_a45_actual_K25_to_K33_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_i1_a0_30_60_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_i1_a45_90_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-outgoing30-K24-M8-to-M12",
+      "script": "contact_F15_azimuthal_order_from_terminal_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_30deg_increasing_K24_M8_M12_4f20805d.json",
+        "--parent-plan-sha256",
+        "661903537522fb9fd533888ca2c3c617688d645ed69eecfbd63685817ac19f90",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-full90-actual-L3-to-L4-two-peak-bands",
+      "script": "amplitude_actual_L3_to_L4_peak_bands_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/amplitude_H060_full90_actual_L3_to_L4_peak_bands_4f20805d.json",
+        "--request-sha",
+        "e0c26ade4582c7c09a6a7553a7a60a2d200959081daeec31eec5e551c8af84b0",
+        "--max-steps",
+        "65",
+        "--minutes",
+        "280"
+      ]
+    },
+    {
+      "name": "fold-source-a45-actual-48ring-K25-to-K33-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a45_actual_K25_to_K33_4f20805d.json",
+        "--request-sha",
+        "9bc04fb9ea2f344571906b573574a2fe0afb2d232c27cf06412eb2847ac32ade",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-L2-fixed-from-i1-a0-30-60",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_from_i1_a0_30_60_4f20805d.json",
+        "--plan-sha",
+        "77754173f93d68bf2e3564b8c50640fb41e2a6bd42fc95d2f92138ac27516a55",
+        "--max-steps",
+        "70",
+        "--minutes",
+        "280"
+      ]
+    },
+    {
+      "name": "H060-L2-fixed-from-i1-a45-90",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_from_i1_a45_90_4f20805d.json",
+        "--plan-sha",
+        "ffd7d4665d0cfc2edb208e64fc5f415c8c2cd8fbe3c95075072867c72759a28a",
+        "--max-steps",
+        "70",
+        "--minutes",
+        "280"
+      ]
+    }
+  ]
+}
