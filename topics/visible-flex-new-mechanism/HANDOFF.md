@@ -40,7 +40,7 @@ dbefd真极值前沿：r/s达R_k iff整[u−J_k,u+J_k]初态恒k；b=.17短.30�
 ## 全传递材料与R935
 
 signed e957的h47/400严失厚、h1/200初管严过但旧终oval禁例保留。首有限SL2叶7d842两paired降I3约1e−8/I5约1e−6，直接I5相减同阶误差，不链微步。全肩连续预算51e5已证；5de627首47004333229/a5fe9ad3实返43/75/123格B2共同相对下降仅约2.2e−7，末dual求积2.278e−7，三控制0099bad8等留，浮矩/求积不充连续严格证。
-新b91244[释放真实极参数](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)给全q变化的d/x核、15态端角+Jd链项、三waist Schur与首模自由幅，真R_j=−I_j/a_e导数防幅缩。87fd/f539/a054首新全六段15节点：同时降I3/I5/R32/R52与原终腰weak窗，真D/κ/TV/Xi和极参数随材重算；首run47013205038/job143936050082已有共同线性fraction .802318、plan dac95ec6，但新probe读内存整数键时KeyError('3')；summary3e6e08e，0接受新材。修两类索引，从已存plan续，不重原LP/adjoint；原弱窗真正超量.5521保留。
+新b91244[释放真实极参数](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)给全q变化的d/x核、15态端角+Jd链项、三waist Schur与首模自由幅，真R_j=−I_j/a_e导数防幅缩。87fd/f539/a054首新全六段15节点：同时降I3/I5/R32/R52与原终腰weak窗，真D/κ/TV/Xi和极参数随材重算；首run47013205038/job143936050082已有共同线性fraction .802318、plan dac95ec6，但新probe读内存整数键时KeyError('3')；summary3e6e08e，0接受新材。66688/6ed6/9278恢复真plan八字段，兼容两类数字键；初LP/adjoint均0重复，新lower/upper各原子存后再几何，待官返；真弱窗.5521保留。
 bounded首新单方向46996977084/c1515f的大步I3仍正346962且κD/10样1.27370失败，无cross/R32/I5，不重旧根/此方向。3b8d/46d5全频与全非线性/有限宏支仍开；旧inverse49slice/18path/ff0c不重，完整态在archive/open。
 
 R935旧f071170c/J4/J8节点λmin−.05711/−.01177无g；新5fde/46997806643/506ff682有两独立全域(.5,2)G，d3态00bc93d1/LC24630e5f，节点全时Gauss8.47997/Codazzi23.99976/full25.19006仍失败。18472/f542/8eb4已76b5d15首发：冻真G和LC校准det、6幂零96幅度/51弱矩/四真弦，P24/D6清分子全时30阶，最后全系数冻独读XYZ Gram/缝/极。四弦尺度不是初D，无全闭XYZ。既有c6e8/d15/13353/b780有限预算/角损失/时间多项式只能恒定仍有效。
