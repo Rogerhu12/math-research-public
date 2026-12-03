@@ -78,7 +78,7 @@ def ball_cloud(J):
 
 
 def signed_pairs(J,r,howmany=0,short=.025):
-    X,N=ball_cloud(J);tree=cKDTree(X);nums=np.arange(len(X))
+    X,N=ball_cloud(J);tree=cKDTree(X)
     out=[];ids=[]
     for side in (-1,1):
         dist,j=tree.query(X+side*r*N,k=1);i=int(np.argmin(dist));p=int(j[i]);D=X[p]-X[i];d2=dot(D,D)
@@ -107,7 +107,7 @@ def position_rows(S,t,u,J,ids,coeff):
     return out
 
 
-def pair_cuts(S,cloud,base,jet,ids,r):
+def pair_cuts(S,cloud,anchor,base,jet,ids,r):
     t,u=cloud;R=np.array([1.,1.,-1.]);n=len(t)
     def dsel(J,ii):
         return J[:,ii%n]*np.where(ii[:,None,None]>=n,R[None,None,:],1).transpose(1,0,2)
@@ -122,4 +122,4 @@ def pair_cuts(S,cloud,base,jet,ids,r):
     cp[:,0]=(2*r*unit-2*D0)/denom[:,None];cm[:,0]=-cp[:,0]
     cm[:,1]=-2*r*unit*xi[:,0,None]/denom[:,None];cm[:,2]=-2*r*unit*xi[:,1,None]/denom[:,None]
     for ii,c in ((i,cm),(j,cp)):c*=np.where(ii[:,None,None]>=n,R[None,None,:],1)
-    return value,position_rows(S,t,u,base,i%n,cm)+position_rows(S,t,u,base,j%n,cp)
+    return value,position_rows(S,t,u,anchor,i%n,cm)+position_rows(S,t,u,anchor,j%n,cp)
