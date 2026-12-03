@@ -588,3 +588,5 @@
 - [R342. 自由旋转度量的宽静态几何靶](results/R342-a-wide-static-geometric-target-with-a-free-rotational-metric.md)：静态真图只需 C0 距 bf5e≤.06、|κ|<8、正支撑>.11及两真实平极盘；独立选新四峰标记后，held>.1795、D<3.10、reach≥4/39、Hdiam>2.24且含反射δE>0。无需保旧指定metric或微标；静态真图存在仍待证。
 
 - [R343. bf5e 原对数帽公式不存在共同相位度量](results/R343-fixed-logarithmic-bf5e-cap-has-no-common-phase-metric.md)：以完整准确多项式、真实二进制λ和非恒定log截止，证明角Gram的第四模在开环不恒零；相位π/4反号，故任何共同参考tensor都不能使该原公式全时精确。此为换空间表示的依据，不排除R342宽窗内新真解。
+
+- [R344. 有真平握区和全圈非轴外迹的精确极盘](results/R344-exact-gripped-polar-disk-with-a-full-nonradial-outer-rim.md)：从Hu/R520真解内正带截取，明确短带Darboux主级数并逐真母线发展到任意固定外半径，g为C2旋转度量、全部Gram准确，真二模高度/径导不同时零。另证平面测地边圈自动给C2镜像接合；全模平腰与可见幅度仍未付。
