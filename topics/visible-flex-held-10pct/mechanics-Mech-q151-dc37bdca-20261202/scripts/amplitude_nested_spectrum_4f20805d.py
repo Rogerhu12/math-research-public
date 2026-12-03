@@ -46,11 +46,11 @@ def fetch_members(a,which,names,tmp):
                      receipt_sha256=v1.sha(receipt),members={name:off['outputs'][name]['sha256'] for name in names})
 
 
-def partial_save(path,sig,count,H,fd,skew_bound):
+def partial_save(path,sig,count,H,fd,skew_bound,kernel_probe_peak):
     tmp=path.with_suffix('.tmp')
     with tmp.open('wb') as f:
         np.savez_compressed(f,contract=sig,processed=count,H_upper=H[np.triu_indices(len(H))],
-                            fd=fd,skew_bound=skew_bound)
+                            fd=fd,skew_bound=skew_bound,kernel_probe_peak=kernel_probe_peak)
     tmp.replace(path)
 
 
@@ -165,13 +165,17 @@ def run(a,tmp):
                 reference_min=float(ref_values[0]),reference_max=float(ref_values[-1]),
                 reference_sha256=v1.digest(ref),tangent_coordinates_sha256=v1.digest(D),kernel_sha256=v1.sha(Path(v1.__file__)),
                 readback_source_sha256=v1.sha(Path(__file__)),complete=False,status='assembling')
+    if a.kernel=='separable':
+        from koiter_block_tangent_kernel_4f20805d import cartesian_tangent
+        public['assembly_helper_sha256']=v1.sha(Path(__file__).with_name('koiter_block_tangent_kernel_4f20805d.py'))
+    public['assembly_kernel']=a.kernel
     m=level['coarse' if a.order==3 else 'fine']
     public['stationary_input_projected_inf']=m['projected_inf']
     if m['projected_inf']>v1.GATE:
         raise ValueError('Spectrum is not being evaluated at a stationary input')
     sig=nested.signature(dict(K=a.K,x=level['x_sha256'],order=a.order,axes=rule.meta,
                               physical=physical['input_sha256'],source=public['readback_source_sha256'],
-                              chunk=a.chunk,reference=public['reference_sha256'],tangent=public['tangent_coordinates_sha256'],probe_step=eps))
+                              chunk=a.chunk,kernel=a.kernel,helper=public.get('assembly_helper_sha256'),reference=public['reference_sha256'],tangent=public['tangent_coordinates_sha256'],probe_step=eps))
     name=f'full90_K{a.K}_G{a.order}'
     target=a.out/(name+'.json')
     partial=a.out/'states'/(name+'_partial.npz')
@@ -184,6 +188,7 @@ def run(a,tmp):
     H=np.zeros((dim,dim))
     fd=np.zeros((dim,2))
     skew_bound=0.
+    kernel_probe_peak=0.
     if partial.exists():
         with np.load(partial,allow_pickle=False) as za:
             if str(za['contract'])!=sig:
@@ -195,30 +200,44 @@ def run(a,tmp):
             ij=np.triu_indices(dim)
             H[ij]=upper;H[ij[::-1]]=upper
             fd=za['fd'].copy();skew_bound=float(za['skew_bound'])
+            kernel_probe_peak=float(za['kernel_probe_peak'])
     public.update(contract_sha256=sig,total_chunks=len(chunks),processed_chunks=done)
     v1.save(target,public)
     # Only dense products at batch boundaries. The persistent matrix uses one
     # triangle; the full stress-dependent HVP is evaluated for every actual DOF.
     for first in range(done,len(chunks),a.batch):
         end=min(first+a.batch,len(chunks))
-        raw=np.zeros((shell.size,dim))
+        raw=np.zeros((shell.size,shell.size if a.kernel=='separable' else dim))
         fraw=np.zeros((shell.size,2))
         for chart,side,part in chunks[first:end]:
             one=ChartBlock(rule,chart,side,part)
             q=v1.SplitQuadrature(shell,one,False)
             block,=list(q.blocks())
             s=block[0]
-            action=s.hessian_action(x)
-            for j in range(dim):
-                raw[:,j]+=action(D[:,j])
+            if a.kernel=='separable':
+                local=cartesian_tangent(s,x)
+                check_vec=probes[:,(part.start//a.chunk)%2]
+                direct=s.hessian_action(x)(check_vec)
+                rel=float(np.linalg.norm(local@check_vec-direct)/max(np.linalg.norm(direct),np.finfo(float).tiny))
+                if not np.isfinite(rel) or rel>2.e-8:
+                    public.update(status='analytic_block_probe_failed',chart=chart,side=side,first_ring=part.start,
+                                  block_probe_relative=rel if np.isfinite(rel) else None)
+                    v1.save(target,public)
+                    raise ValueError('Tiled Hessian differs from the independent production scalar HVP')
+                kernel_probe_peak=max(kernel_probe_peak,rel)
+                raw+=local
+            else:
+                action=s.hessian_action(x)
+                for j in range(dim):
+                    raw[:,j]+=action(D[:,j])
             for j in range(2):
                 dy=eps*probes[:,j]
                 fraw[:,j]+=(s.energy_gradient(x+dy)[1]-s.energy_gradient(x-dy)[1])/(2*eps)
-        red=D.T@raw
+        red=(D.T@raw)@D if a.kernel=='separable' else D.T@raw
         skew_bound+=float(np.linalg.norm(red-red.T))
         H+=(red+red.T)/2
         fd+=D.T@fraw
-        partial_save(partial,sig,end,H,fd,skew_bound)
+        partial_save(partial,sig,end,H,fd,skew_bound,kernel_probe_peak)
         public['processed_chunks']=end
         public['wall_seconds']=time.monotonic()-start
         if public['wall_seconds']>=60*a.minutes and end<len(chunks):
@@ -237,7 +256,8 @@ def run(a,tmp):
     passed=bool(symerr<=1.e-7 and np.max(ferr)<=2.e-5 and residual<=1.e-7)
     classification=('kernel_check_failed' if not passed else
            'negative_direction' if vals[0]<-tol else 'positive_on_entire_section' if vals[0]>tol else 'near_zero_unresolved')
-    public.update(complete=True,status='assembled',classification=classification,negative_count=int(np.sum(vals<-tol)),
+    public.update(analytic_block_probe_peak=(kernel_probe_peak if a.kernel=='separable' else None),
+        analytic_block_probes=(len(chunks) if a.kernel=='separable' else 0),complete=True,status='assembled',classification=classification,negative_count=int(np.sum(vals<-tol)),
         near_zero_count=int(np.sum(abs(vals)<=tol)),lambda_min=float(vals[0]),lambda_max=float(vals[-1]),
         lowest_generalized_eigenvalues=vals[:min(10,len(vals))].tolist(),eigenvalues_sha256=v1.digest(vals),
         symmetric_H_sha256=v1.digest(H),symmetry_relative_upper_bound=symerr,probe_epsilon=eps,
@@ -266,6 +286,7 @@ def main():
     p.add_argument('--resume',help='Previous spectrum run/attempt/case/artifact/zip-sha256')
     p.add_argument('--K',type=int,choices=nested.LEVELS)
     p.add_argument('--order',type=int,choices=(3,5))
+    p.add_argument('--kernel',choices=('scalar','separable'),default='scalar')
     p.add_argument('--chunk',type=int,default=16)
     p.add_argument('--batch',type=int,default=8)
     p.add_argument('--minutes',type=float,default=270.)
@@ -279,7 +300,7 @@ def main():
             p.error('Available complete equilibrium levels must be 17,21,25 or 21,25')
         jobs=[dict(name=f'full90-source-tangent-K{k}-G{order}',script=Path(__file__).name,
                    args=['--cache','{cache}','--grid-dir','{grid}','--out','{out}','--producer',
-                         a.producer,'--K',str(k),'--order',str(order),'--minutes','270'])
+                         a.producer,'--K',str(k),'--order',str(order),'--kernel','separable','--minutes','270'])
               for k in available for order in (3,5)]
         a.out.parent.mkdir(parents=True,exist_ok=True)
         v1.save(a.out,dict(schema='q151-full90-source-tangent-job-list-v1',producer=a.producer,jobs=jobs))

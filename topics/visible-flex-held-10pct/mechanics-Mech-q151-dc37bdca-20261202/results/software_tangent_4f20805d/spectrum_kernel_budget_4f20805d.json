@@ -1,0 +1,65 @@
+{
+  "scope": "Synthetic microbenchmark forecast only, one BLAS thread, nonzero stress and fifteen enrichment arrays. No q151 equilibrium, geometry initialization, reference stiffness, I/O, stationarity or production spectrum was evaluated.",
+  "timings": [
+    {
+      "K": 21,
+      "order": 3,
+      "blocks": 328,
+      "points": 668928,
+      "coefficients": 708,
+      "free_tangent": 700,
+      "current_pure_kernel_min": 29.57971980473286,
+      "separable_pure_kernel_min": 1.5157372765184847,
+      "reference_and_geometry_excluded": true,
+      "scalar_gradient_ms": 7.450990000506863,
+      "synthetic_dense_fro_relative": 3.37755490501784e-16,
+      "synthetic_centered_gradient_peak": 6.55762710306961e-12,
+      "process_peak_MiB": 96.75390625
+    },
+    {
+      "K": 21,
+      "order": 5,
+      "blocks": 556,
+      "points": 1135360,
+      "coefficients": 708,
+      "free_tangent": 700,
+      "current_pure_kernel_min": 50.14123235192521,
+      "separable_pure_kernel_min": 2.569359529708163,
+      "reference_and_geometry_excluded": true,
+      "scalar_gradient_ms": 7.450990000506863,
+      "synthetic_dense_fro_relative": 3.37755490501784e-16,
+      "synthetic_centered_gradient_peak": 6.55762710306961e-12,
+      "process_peak_MiB": 96.75390625
+    },
+    {
+      "K": 25,
+      "order": 3,
+      "blocks": 328,
+      "points": 668928,
+      "coefficients": 840,
+      "free_tangent": 832,
+      "current_pure_kernel_min": 30.405599771295158,
+      "separable_pure_kernel_min": 0.9917191465579284,
+      "reference_and_geometry_excluded": true,
+      "scalar_gradient_ms": 5.015527502109762,
+      "synthetic_dense_fro_relative": 3.336740101443777e-16,
+      "synthetic_centered_gradient_peak": 5.525582716382106e-12,
+      "process_peak_MiB": 98.0859375
+    },
+    {
+      "K": 25,
+      "order": 5,
+      "blocks": 556,
+      "points": 1135360,
+      "coefficients": 840,
+      "free_tangent": 832,
+      "current_pure_kernel_min": 51.541199612317406,
+      "separable_pure_kernel_min": 1.681084894775025,
+      "reference_and_geometry_excluded": true,
+      "scalar_gradient_ms": 5.015527502109762,
+      "synthetic_dense_fro_relative": 3.336740101443777e-16,
+      "synthetic_centered_gradient_peak": 5.525582716382106e-12,
+      "process_peak_MiB": 98.0859375
+    }
+  ]
+}

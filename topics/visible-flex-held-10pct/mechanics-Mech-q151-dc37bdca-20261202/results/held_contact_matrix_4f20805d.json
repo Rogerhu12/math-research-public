@@ -1,0 +1,1474 @@
+{
+  "schema": "q151-held-contact-matrix-snapshot-v1",
+  "observed_utc": "2026-12-03 03:04:58 UTC",
+  "h020_request_observed_utc": "2026-12-03 03:06:00 UTC",
+  "older_requests_observed_utc": "2026-12-03 03:07:28 UTC",
+  "snapshot_sha256": "92f07bf24974f5e72e25d11be7f1f18f28dcbbedb4e5e138bef2d270e00137a0",
+  "script_sha256": "62b36b2142c69a2df367a5d1b5acc26390de90a85af3a1bb7bc4a1d7d451caeb",
+  "evidence_sha256": {
+    "parameters/extension_jobs_4f20805d_fourteenth.json": "ab9ca87b0217958961febe12900b31e24edaefad85c08df33221fea7fef5a4d8",
+    "parameters/contact_resume_h020_parent_4f20805d.json": "ebe8746387d3ac4b013efc5cb309bf865b250e390f4780c9795ec3cb1d182984",
+    "parameters/contact_resume_parents_4f20805d.json": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae",
+    "results/contact_footprint_manifest_4f20805d.json": "be8bed134d7d84e7cfde7a9befcd06febf284fb0982a82371db3ed92b43773e7",
+    "results/material_phase_recovered_4f20805d/material_phase_summary.json": "bccd24359b66799c69f4bcc927b11b165cacd6316e3f2bd77f2d7009ae801ab6",
+    "results/contact_L2_observed_4f20805d.json": "262f6da9c51b34758968f2f60462cd599dc7270c0ca0dda9197ec79cf746c6f4",
+    "results/contact_fixed_free_resume_curve_4f20805d.json": "60d10ff2816069a428385754826740f21626e2e07a8a69b24c415dd80eecd617",
+    "results/runs/46979218720/extension-1-audit-frozen-fold-a90-K21/output/fold_K21_frozen.json": "a6d3c8e6a73e7cadc93ce9ededb3b4c46e99e47aaf8baca0f5ea8cfc636fd17c"
+  },
+  "scope": [
+    "Sixteen H150 mean-pose held cases. L1 step 10 deg, native 8x64 K6 M4. L2 step 5 deg, native 16x128 K12 M8. The forward count includes 0 and 360; reverse omits the turn.",
+    "Null returned counts mean no published cycle artifact. In-progress runner checkpoints are unknown. Releases marked waist and polar are counted separately. The child includes the original prefix once.",
+    "Native stationary, proper pose, and no resolved negative spectrum count different checks. Unchecked and inconclusive spectra remain separate. All full mechanical cycle acceptances remain open.",
+    "The independent rows use the original 24x128 and 48x256 4-point Gaussian readbacks on fixed coefficients. The CSV records read/global pass/regional pass/joint pass counts using fine-denominator with the source absolute quiet floor. Blank means no independent table.",
+    "receipt_quiet_floor reproduces the archived max-magnitude relative denominator and source absolute floor. fine_quiet_floor keeps the same quiet classification (both magnitudes at or below the floor), uses the archive's absolute check there and |fine| elsewhere. Floors are 1e-6 J and 2e-5 strain.",
+    "fine_strict checks every nonzero fine value directly against 2%, without floors. At exact zero the relative result is undefined; a row containing zero and no failed nonzero tests is undefined. fine_zero_metrics includes absolute differences and differences normalized by same-metric fine peaks across this case, with zero-peak counts.",
+    "Each CSV spectrum triple is no_resolved_negative/inconclusive/unchecked. The JSON retains all reported statuses. Absence of a full independent L1 readback allows selected diagnostics: h060 fixed/free and compliant/free have eight selected contact footprint points each; h060 compliant/free has selected polar-release material checks.",
+    "Old run 46978155586 has two duplicate contact requests and one duplicate frozen-field K21 job. Later run 46979218720 has returned fixed/free and K21; its fixed/sync request was running. Cancelling only the older run would remove the standby copy and no unique output. The cancellation request at 03:08:57 UTC returned 403 (API rate limit)."
+  ],
+  "cases": [
+    {
+      "case": "contact-h020-fixed-free",
+      "L1": "46923338874/contact-h020-fixed-free-L1",
+      "L2_original": "46926975423/contact-h020-fixed-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h020-fixed-free-L2",
+      "L2_requests": [
+        {
+          "run": "47024586442",
+          "job": null,
+          "status": "workflow_queued_job_not_listed"
+        }
+      ],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h020-fixed-sync",
+      "L1": "46923338874/contact-h020-fixed-sync-L1",
+      "L2_original": "46926975423/contact-h020-fixed-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h020-fixed-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h020-compliant-free",
+      "L1": "46923338874/contact-h020-compliant-free-L1",
+      "L2_original": "46926975423/contact-h020-compliant-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h020-compliant-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h020-compliant-sync",
+      "L1": "46923338874/contact-h020-compliant-sync-L1",
+      "L2_original": "46926975423/contact-h020-compliant-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h020-compliant-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h040-fixed-free",
+      "L1": "46923338874/contact-h040-fixed-free-L1",
+      "L2_original": "46926975423/contact-h040-fixed-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h040-fixed-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h040-fixed-sync",
+      "L1": "46923338874/contact-h040-fixed-sync-L1",
+      "L2_original": "46926975423/contact-h040-fixed-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h040-fixed-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h040-compliant-free",
+      "L1": "46923338874/contact-h040-compliant-free-L1",
+      "L2_original": "46926975423/contact-h040-compliant-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h040-compliant-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h040-compliant-sync",
+      "L1": "46923338874/contact-h040-compliant-sync-L1",
+      "L2_original": "46926975423/contact-h040-compliant-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h040-compliant-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h060-fixed-free",
+      "L1": "46921753317/contact-h060-fixed-free-L1",
+      "L2_original": "46926975423/contact-h060-fixed-free-L2",
+      "L2_most_complete_return": "46979218720/resume-contact-h060-fixed-free-L2",
+      "L2_requests": [
+        {
+          "run": "46979218720",
+          "job": 143816586122,
+          "status": "success"
+        },
+        {
+          "run": "46978155586",
+          "job": 143957403022,
+          "status": "queued"
+        }
+      ],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h060-fixed-sync",
+      "L1": "46921753317/contact-h060-fixed-sync-L1",
+      "L2_original": "46926975423/contact-h060-fixed-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h060-fixed-sync-L2",
+      "L2_requests": [
+        {
+          "run": "46979218720",
+          "job": 143816586032,
+          "status": "in_progress"
+        },
+        {
+          "run": "46978155586",
+          "job": 143957403046,
+          "status": "queued"
+        }
+      ],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h060-compliant-free",
+      "L1": "46921753317/contact-h060-compliant-free-L1",
+      "L2_original": "46926975423/contact-h060-compliant-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h060-compliant-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h060-compliant-sync",
+      "L1": "46921753317/contact-h060-compliant-sync-L1",
+      "L2_original": "46926975423/contact-h060-compliant-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h060-compliant-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h080-fixed-free",
+      "L1": "46923338874/contact-h080-fixed-free-L1",
+      "L2_original": "46926975423/contact-h080-fixed-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h080-fixed-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h080-fixed-sync",
+      "L1": "46923338874/contact-h080-fixed-sync-L1",
+      "L2_original": "46926975423/contact-h080-fixed-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h080-fixed-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h080-compliant-free",
+      "L1": "46923338874/contact-h080-compliant-free-L1",
+      "L2_original": "46926975423/contact-h080-compliant-free-L2",
+      "L2_most_complete_return": "46926975423/contact-h080-compliant-free-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    },
+    {
+      "case": "contact-h080-compliant-sync",
+      "L1": "46923338874/contact-h080-compliant-sync-L1",
+      "L2_original": "46926975423/contact-h080-compliant-sync-L2",
+      "L2_most_complete_return": "46926975423/contact-h080-compliant-sync-L2",
+      "L2_requests": [],
+      "physically_accepted_full_cycle": false
+    }
+  ],
+  "sources": {
+    "46923338874/contact-h020-fixed-free-L1": {
+      "run": "46923338874",
+      "job": 143611005468,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15630712564,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 4,
+            "unchecked": 2
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "82ba92f8a0afc45df8f19b83f9a5f3cf57e4f629e4585edad5505453f3429267",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h020-fixed-free-L1/run.json",
+      "receipt_sha256": "cdad826647eaf8a327cb778aeb11cce4c21e55c7d791eedafa33cb476cfa5e8a",
+      "cycle_sha256": "8a15c151e2a03c8571ee1e039784bea63ba1aaef639e909e7c0e6ae3e2c1b658",
+      "states_npz_sha256": "fdcbcb7ea5e5b4926c86f0a29f9b60325537c1f7b0dfcee797a50696a5158efd",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h020-fixed-free-L2": {
+      "run": "46926975423",
+      "job": 143624525686,
+      "status": "completed",
+      "conclusion": "failure",
+      "artifact": 15675139739,
+      "counts": {
+        "loaded": {
+          "returned": 88,
+          "stationary": 88,
+          "proper_pose": 88,
+          "stability": {
+            "inconclusive": 3,
+            "no_resolved_negative": 85
+          }
+        },
+        "release": {
+          "returned": 0,
+          "stationary": 0,
+          "proper_pose": 0,
+          "stability": {}
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 15
+        },
+        "hand": {},
+        "last_index": 87,
+        "last_angle_deg": 285.0,
+        "expected_loaded": 145
+      },
+      "independent": null,
+      "artifact_zip_sha256": "a23575dfbd231fc9b27a7feea36baf6bea82a6284bfd4a5c0c07d5ba30966012",
+      "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt": "results/runs/46926975423/extension-1-contact-h020-fixed-free-L2/run.json",
+      "receipt_sha256": "961e2f03566e630e725ab515d270ff4ffb67bcd076f9017e4c092baa7b2c94a0",
+      "cycle_sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3",
+      "states_npz_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
+      "signed_npz_member_count": 11
+    },
+    "46923338874/contact-h020-fixed-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005473,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15630706677,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 6,
+            "unchecked": 2
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "55a188aa20dbf5be9be35403b146774ebcc0d093e9c54ce69a3e8b0f2c5776d7",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h020-fixed-sync-L1/run.json",
+      "receipt_sha256": "05ab35e36d789631aa2fcd775b45ea2a96ee884b91976f86cd0d31bac6fd4415",
+      "cycle_sha256": "3eaacd6aeecc5c96154cca0e3049d0f9b01463dd9170b3541f0a67b0026e39b8",
+      "states_npz_sha256": "295ee174bb28349df7d3e59bf97be62526d187e1d85487d987e806bac704d16a",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h020-fixed-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525865,
+      "status": "in_progress",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h020-compliant-free-L1": {
+      "run": "46923338874",
+      "job": 143611005448,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629897044,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "inconclusive": 1,
+            "no_resolved_negative": 5,
+            "unchecked": 2
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "68ec1b318ce710c153dee0135069a0dc66bff474bef7f2a21a62b3a532cfe9cf",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h020-compliant-free-L1/run.json",
+      "receipt_sha256": "3f640dde470be4ae16d6b57306ca17e066ed815e871ba3188d55aa7ccce5c6e0",
+      "cycle_sha256": "474324181efb95aa4b8e21609a053d5fc4f6b82c0c5451cff9e29f522f615651",
+      "states_npz_sha256": "3e2137d89c3fa20febda854b39d55108ff9e1df5d744efb09fc2d7f47de5a41d",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h020-compliant-free-L2": {
+      "run": "46926975423",
+      "job": 143624525731,
+      "status": "in_progress",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h020-compliant-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005522,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15630041963,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "inconclusive": 1,
+            "no_resolved_negative": 3,
+            "unchecked": 2
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "8d15e7bfd8eb2fb42295536d0ac699292ef3b42cb592a69cbd88679bf536c45f",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h020-compliant-sync-L1/run.json",
+      "receipt_sha256": "4847aa301b439ee6518e4fd668622c7fb7af77db4a2d3e3ab97eb4e6ae101661",
+      "cycle_sha256": "cfbd38387adf0fff0186d42221fe9e29f702d52e3d8c5fc026f598185a6855d7",
+      "states_npz_sha256": "5b09f43ed9c82b90d53d66762ead202902dd9ccd62b298a4ac7a39fd4398db99",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h020-compliant-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525628,
+      "status": "in_progress",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h040-fixed-free-L1": {
+      "run": "46923338874",
+      "job": 143611005485,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15630948403,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 4,
+          "stationary": 4,
+          "proper_pose": 4,
+          "stability": {
+            "no_resolved_negative": 4
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 2,
+          "polar": 2
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "d54e870db4cc72af2ce72d164e76760ad9171a11af42b5f0e7ceae0af5edcd1a",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h040-fixed-free-L1/run.json",
+      "receipt_sha256": "de6ea4882fb192093def34ea8740a7c16ac718b9a62f545208dd74ef34165827",
+      "cycle_sha256": "acbaab240851a5e4b99865b73ebfea90ad0e6a18cc64cbd7311bf962ba56d0ce",
+      "states_npz_sha256": "bea8dd20e63f9e675c49d825321af79a4ae55a5e1a25d7032bfbb312e1bf62cd",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h040-fixed-free-L2": {
+      "run": "46926975423",
+      "job": 143624525601,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h040-fixed-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005418,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629133336,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "ec44ff2b8dfeec38188ee00d14264e980ec4736264a84b0dc11d558501982798",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h040-fixed-sync-L1/run.json",
+      "receipt_sha256": "9b65b541352973ec1bfc8fd86e8ddc0753acd4dc6ea9baf71e28ffa6a64f8d97",
+      "cycle_sha256": "acc0c4907cb3293bba2b87de3387797be7c99675ce40ae60a2787c1026761b43",
+      "states_npz_sha256": "5dd8a7db14fe298cb85df4ab74c51d95f86be06712af214943c9906de442e9ed",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h040-fixed-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525639,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h040-compliant-free-L1": {
+      "run": "46923338874",
+      "job": 143611005423,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629972449,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "a3c016f3828b3b5a7bed1d265e79550b1d7460e103bd9db9f89c61675904831a",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h040-compliant-free-L1/run.json",
+      "receipt_sha256": "906c89164f6a2ec93b62da3b32670ea295f25e7cc185da73c8ba47f4872f68c1",
+      "cycle_sha256": "b666a1f9b6fa04b0003aa73c6314fa2e3c72d9e1c3251332d28b9128c8f7915a",
+      "states_npz_sha256": "b7d3f8f92303133a42b2a1b14fdfbf50c29fb6def01fa654c81b3d7ae06f00c6",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h040-compliant-free-L2": {
+      "run": "46926975423",
+      "job": 143624525791,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h040-compliant-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005600,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629903700,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "45a5b96063b92a97c5eac53912411922408401b74871db5a254931b0c47e698f",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h040-compliant-sync-L1/run.json",
+      "receipt_sha256": "63bda577dcd39f25a77e86701a6569002078e6c653e4e93298b54148fc33ca82",
+      "cycle_sha256": "3fa29181cbf391b06619419f16f171d63bd46ac38ab4e929a247cbf6699a3fdb",
+      "states_npz_sha256": "e80141c5f13e7ab764befd78437e55a590df4aa7ca2ca1d07e5a0b3f598e10eb",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h040-compliant-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525736,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46921753317/contact-h060-fixed-free-L1": {
+      "run": "46921753317",
+      "job": 143604924784,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15627858159,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "70348308a9b5c5d74a4d16bb073f3ae476a55475383fb7ad1c674cdda885b625",
+      "source": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "receipt": "results/runs/46921753317/extension-1-contact-h060-fixed-free-L1/run.json",
+      "receipt_sha256": "9f5c8c7fc4d5b66e2488a811bee6af444a0b982e6422b38ac636c2dc4dbf18e4",
+      "cycle_sha256": "96d2adf1d63e023427541624af258f99ebdf29a474c596fab26c983fa8d41a2e",
+      "states_npz_sha256": "d39e35163de9744c1875040f7b202646a9e06dae1287328b7c11481a4b3e103a",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h060-fixed-free-L2": {
+      "run": "46926975423",
+      "job": 143624525592,
+      "status": "completed",
+      "conclusion": "failure",
+      "artifact": 15657932637,
+      "counts": {
+        "loaded": {
+          "returned": 129,
+          "stationary": 129,
+          "proper_pose": 129,
+          "stability": {
+            "inconclusive": 7,
+            "no_resolved_negative": 122
+          }
+        },
+        "release": {
+          "returned": 0,
+          "stationary": 0,
+          "proper_pose": 0,
+          "stability": {}
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 56
+        },
+        "hand": {},
+        "last_index": 128,
+        "last_angle_deg": 80.0,
+        "expected_loaded": 145
+      },
+      "independent": null,
+      "artifact_zip_sha256": "d49b93fc55e39790692b8b640450b828daab0b7a892616af3b3cf384d23add27",
+      "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt": "results/runs/46926975423/extension-1-contact-h060-fixed-free-L2/run.json",
+      "receipt_sha256": "f4f8fdaa0074d8532e61c23ed660de7b2f7a52161394ca3e0f12186975fb1071",
+      "cycle_sha256": "5eecc8a5da5ffab3b180123c59850e2a0ec767ae4d831774a4f5ad6c33c5ebe5",
+      "states_npz_sha256": "84f9cc6a516eaefc6d3a1d742764dad1056d2aeeab65fbcd11d9156af9256cab",
+      "signed_npz_member_count": 11
+    },
+    "46979218720/resume-contact-h060-fixed-free-L2": {
+      "run": "46979218720",
+      "job": 143816586122,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15670344876,
+      "counts": {
+        "loaded": {
+          "returned": 145,
+          "stationary": 145,
+          "proper_pose": 145,
+          "stability": {
+            "inconclusive": 8,
+            "no_resolved_negative": 137
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 72
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 144,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 145
+      },
+      "independent": {
+        "loaded": {
+          "read": 145,
+          "receipt_quiet_floor": {
+            "global_fail": 16,
+            "global_pass": 129,
+            "joint_fail": 104,
+            "joint_pass": 41,
+            "regional_fail": 104,
+            "regional_pass": 41
+          },
+          "fine_quiet_floor": {
+            "global_fail": 16,
+            "global_pass": 129,
+            "joint_fail": 104,
+            "joint_pass": 41,
+            "regional_fail": 104,
+            "regional_pass": 41
+          },
+          "fine_strict": {
+            "global_fail": 16,
+            "global_pass": 128,
+            "global_undefined": 1,
+            "joint_fail": 104,
+            "joint_pass": 40,
+            "joint_undefined": 1,
+            "regional_fail": 104,
+            "regional_pass": 40,
+            "regional_undefined": 1
+          },
+          "fine_zero_metrics": {
+            "J": {
+              "count": 3,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            },
+            "strain": {
+              "count": 30,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            }
+          }
+        },
+        "release": {
+          "read": 8,
+          "receipt_quiet_floor": {
+            "global_pass": 8,
+            "joint_pass": 8,
+            "regional_pass": 8
+          },
+          "fine_quiet_floor": {
+            "global_pass": 8,
+            "joint_pass": 8,
+            "regional_pass": 8
+          },
+          "fine_strict": {
+            "global_pass": 8,
+            "joint_pass": 8,
+            "regional_pass": 8
+          },
+          "fine_zero_metrics": {}
+        }
+      },
+      "artifact_zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "receipt": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+      "cycle_sha256": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888",
+      "states_npz_sha256": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d",
+      "signed_npz_member_count": 11,
+      "readback_sha256": "5d20ea508186e0554b38ffdd759580e69fd61f22f81085650715f4d2e17014f4"
+    },
+    "46921753317/contact-h060-fixed-sync-L1": {
+      "run": "46921753317",
+      "job": 143604924846,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15628726531,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "f9493b5f8620060e648bbe40050710542d7d1bced823ebda88d7e31121ecbcb0",
+      "source": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "receipt": "results/runs/46921753317/extension-1-contact-h060-fixed-sync-L1/run.json",
+      "receipt_sha256": "a0f20d8cf465a764a9b4d9b3d01f876b1972694cc5524f65ab94f3a5211dc2f4",
+      "cycle_sha256": "2eee0eabaa34fabfaf83c8b2f33b3b1e158e1cd9a43c9a66f8384b1b90194b9e",
+      "states_npz_sha256": "8c8694d7d5b031d14dfa625d680b09eb7177feb77fc125040bf9267896645415",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h060-fixed-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525509,
+      "status": "completed",
+      "conclusion": "failure",
+      "artifact": 15656258014,
+      "counts": {
+        "loaded": {
+          "returned": 87,
+          "stationary": 87,
+          "proper_pose": 87,
+          "stability": {
+            "inconclusive": 4,
+            "no_resolved_negative": 83
+          }
+        },
+        "release": {
+          "returned": 0,
+          "stationary": 0,
+          "proper_pose": 0,
+          "stability": {}
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 14
+        },
+        "hand": {},
+        "last_index": 86,
+        "last_angle_deg": 290.0,
+        "expected_loaded": 145
+      },
+      "independent": null,
+      "artifact_zip_sha256": "e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+      "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt": "results/runs/46926975423/extension-1-contact-h060-fixed-sync-L2/run.json",
+      "receipt_sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23",
+      "cycle_sha256": "64d4b2d1cb2893d0d8d3000e198fd179a905cf32aff714ac7aebad49d808e9fc",
+      "states_npz_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+      "signed_npz_member_count": 11
+    },
+    "46979218720/resume-contact-h060-fixed-sync-L2": {
+      "run": "46979218720",
+      "job": 143816586032,
+      "status": "in_progress",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46921753317/contact-h060-compliant-free-L1": {
+      "run": "46921753317",
+      "job": 143604924829,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629495708,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "16dc02d33494b58aee9f81233a3283c7df437eb00ebff7862eabd74dded02e7a",
+      "source": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "receipt": "results/runs/46921753317/extension-1-contact-h060-compliant-free-L1/run.json",
+      "receipt_sha256": "fe008cf28e117a5441d3ad7a35757a8094106a7d556f744d15ca55b00067bdef",
+      "cycle_sha256": "57185964758669423096f5246b3474c7178d91d62b64f60e83ca26b401f7d86e",
+      "states_npz_sha256": "a44231274447a3c1a6ea0146cb429d83c99061f4fb89a108322f4013e103f09f",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h060-compliant-free-L2": {
+      "run": "46926975423",
+      "job": 143624525560,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15651655783,
+      "counts": {
+        "loaded": {
+          "returned": 145,
+          "stationary": 145,
+          "proper_pose": 145,
+          "stability": {
+            "no_resolved_negative": 145
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 72
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 144,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 145
+      },
+      "independent": {
+        "loaded": {
+          "read": 145,
+          "receipt_quiet_floor": {
+            "global_fail": 32,
+            "global_pass": 113,
+            "joint_fail": 88,
+            "joint_pass": 57,
+            "regional_fail": 72,
+            "regional_pass": 73
+          },
+          "fine_quiet_floor": {
+            "global_fail": 32,
+            "global_pass": 113,
+            "joint_fail": 88,
+            "joint_pass": 57,
+            "regional_fail": 72,
+            "regional_pass": 73
+          },
+          "fine_strict": {
+            "global_fail": 32,
+            "global_pass": 112,
+            "global_undefined": 1,
+            "joint_fail": 88,
+            "joint_pass": 56,
+            "joint_undefined": 1,
+            "regional_fail": 80,
+            "regional_pass": 64,
+            "regional_undefined": 1
+          },
+          "fine_zero_metrics": {
+            "J": {
+              "count": 3,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            },
+            "strain": {
+              "count": 30,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            }
+          }
+        },
+        "release": {
+          "read": 8,
+          "receipt_quiet_floor": {
+            "global_pass": 8,
+            "joint_pass": 8,
+            "regional_pass": 8
+          },
+          "fine_quiet_floor": {
+            "global_pass": 8,
+            "joint_pass": 8,
+            "regional_pass": 8
+          },
+          "fine_strict": {
+            "global_fail": 1,
+            "global_pass": 7,
+            "joint_fail": 1,
+            "joint_pass": 7,
+            "regional_pass": 8
+          },
+          "fine_zero_metrics": {}
+        }
+      },
+      "artifact_zip_sha256": "2556a520cacb953b8046b02fb404ee32de8c2775700ea2e990dffcd72ca3ed82",
+      "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt": "results/runs/46926975423/extension-1-contact-h060-compliant-free-L2/run.json",
+      "receipt_sha256": "d7d426229911f68315d7ee829b142cf5e5ee2db4d123f42ca3cc4f82b860f40b",
+      "cycle_sha256": "720328cb3e7c47428985ddd1420c6104e253bfca92c68bc96dc6e208d92a9ee5",
+      "states_npz_sha256": "cf09195b5e913709dfee8d38c71d8b397844e8e4f5acbaa6034a6a64af11ab3d",
+      "signed_npz_member_count": 11,
+      "readback_sha256": "fbad7ca4a54a1b7bea1c8a41354851f3f6975fe3570c334923b1484b95ff69e5"
+    },
+    "46921753317/contact-h060-compliant-sync-L1": {
+      "run": "46921753317",
+      "job": 143604924832,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629410784,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 4,
+          "stationary": 4,
+          "proper_pose": 4,
+          "stability": {
+            "no_resolved_negative": 4
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 2,
+          "polar": 2
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "3bc9bf87aa476e1afd7aee8ae3b64344a00069cdb99b61b4bba3f1d3d20fd0aa",
+      "source": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "receipt": "results/runs/46921753317/extension-1-contact-h060-compliant-sync-L1/run.json",
+      "receipt_sha256": "633502168187c28cc7f66b7403758048979c68991f76c0974fecbf07aa7c05a0",
+      "cycle_sha256": "5b624847294862bcc7bcf5c86e805841e0cc47e972ca68a712b524e74ede4b6f",
+      "states_npz_sha256": "80c3fd3ea2f9f726743a730167889e4b793ec26c116f7656d5b4b9e5ac1fa5b4",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h060-compliant-sync-L2": {
+      "run": "46926975423",
+      "job": 143624525551,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15642571593,
+      "counts": {
+        "loaded": {
+          "returned": 145,
+          "stationary": 145,
+          "proper_pose": 145,
+          "stability": {
+            "no_resolved_negative": 145
+          }
+        },
+        "release": {
+          "returned": 10,
+          "stationary": 10,
+          "proper_pose": 10,
+          "stability": {
+            "no_resolved_negative": 10
+          }
+        },
+        "sweeps": {
+          "increasing": 73,
+          "decreasing": 72
+        },
+        "hand": {
+          "waist": 5,
+          "polar": 5
+        },
+        "last_index": 144,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 145
+      },
+      "independent": {
+        "loaded": {
+          "read": 145,
+          "receipt_quiet_floor": {
+            "global_fail": 24,
+            "global_pass": 121,
+            "joint_fail": 80,
+            "joint_pass": 65,
+            "regional_fail": 72,
+            "regional_pass": 73
+          },
+          "fine_quiet_floor": {
+            "global_fail": 24,
+            "global_pass": 121,
+            "joint_fail": 80,
+            "joint_pass": 65,
+            "regional_fail": 72,
+            "regional_pass": 73
+          },
+          "fine_strict": {
+            "global_fail": 24,
+            "global_pass": 120,
+            "global_undefined": 1,
+            "joint_fail": 80,
+            "joint_pass": 64,
+            "joint_undefined": 1,
+            "regional_fail": 80,
+            "regional_pass": 64,
+            "regional_undefined": 1
+          },
+          "fine_zero_metrics": {
+            "J": {
+              "count": 3,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            },
+            "strain": {
+              "count": 30,
+              "max_absolute": 0.0,
+              "max_peak_normalized": 0.0,
+              "without_nonzero_metric_peak": 0
+            }
+          }
+        },
+        "release": {
+          "read": 10,
+          "receipt_quiet_floor": {
+            "global_pass": 10,
+            "joint_pass": 10,
+            "regional_pass": 10
+          },
+          "fine_quiet_floor": {
+            "global_pass": 10,
+            "joint_pass": 10,
+            "regional_pass": 10
+          },
+          "fine_strict": {
+            "global_pass": 10,
+            "joint_fail": 1,
+            "joint_pass": 9,
+            "regional_fail": 1,
+            "regional_pass": 9
+          },
+          "fine_zero_metrics": {}
+        }
+      },
+      "artifact_zip_sha256": "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+      "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt": "results/runs/46926975423/extension-1-contact-h060-compliant-sync-L2/run.json",
+      "receipt_sha256": "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0",
+      "cycle_sha256": "8e4f39f19510bbd98b079d1d86c7ef9ed6c92ee132a40b1f481bf065cf9ecce5",
+      "states_npz_sha256": "c5c707a2ff2abff4fe8599e4a4db8bc7a698612b5a5fade4eb01fb1c58c42258",
+      "signed_npz_member_count": 11,
+      "readback_sha256": "f1f13b98ea1e170c2152aa3179c99112dba305402dd5cf351298d1188ed7ac50"
+    },
+    "46923338874/contact-h080-fixed-free-L1": {
+      "run": "46923338874",
+      "job": 143611005480,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15631079129,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "777c48cd819bf3db00836f55f58a5f9fe3215679cb9c40e3147fbba588d3fecd",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h080-fixed-free-L1/run.json",
+      "receipt_sha256": "9ec3fffffe4949c01c99a3f531cd7e934bd4c56d7cb24b3b4f4193a68bc144d7",
+      "cycle_sha256": "bf23f5d8ba5c5ac8b043d95a2accb9b89c477f0864c09707352d0a1fdab52dcc",
+      "states_npz_sha256": "e4b9515ff20b4632e420e9e7780ffd92a6b109b81ff519409cbf25cd128b092d",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h080-fixed-free-L2": {
+      "run": "46926975423",
+      "job": 143624525752,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h080-fixed-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005519,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629982905,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 8,
+          "stationary": 8,
+          "proper_pose": 8,
+          "stability": {
+            "no_resolved_negative": 8
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 4,
+          "polar": 4
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "9c68ff5111d0e692bafd3bc4e8e03803ce70475bc410280a99c9a4ce2c43a189",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h080-fixed-sync-L1/run.json",
+      "receipt_sha256": "e12acb449cf51c03bdc3de1afa04c07a607b23db79395dcdafe4b2f335f43d96",
+      "cycle_sha256": "933031aab3c7921eef0e5eaf74dfef4758f61f8007cf8cd711849de3c6f7ff84",
+      "states_npz_sha256": "d9943750d2525700ebaea9fbcd8595d1cc80fcbf3a1150e3f53d7ee3bdc3b552",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h080-fixed-sync-L2": {
+      "run": "46926975423",
+      "job": 143624532151,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h080-compliant-free-L1": {
+      "run": "46923338874",
+      "job": 143611005429,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15631078730,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "42c690b7f3b221d6465b29a2a60cbd01a5f756644200af7639e0fda12dec424f",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h080-compliant-free-L1/run.json",
+      "receipt_sha256": "fd07d718ad3c32ec1dfb912473f2b47b205bf547e3e3a911ad84b2eaad25f2bf",
+      "cycle_sha256": "b86ca955fb8ff510476fa678b24298f372e676a3f31e808f7c6079d284b448ac",
+      "states_npz_sha256": "fddfbee49930ed666282d357513a8ae94d53c3003c787c729fbde20859a92386",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h080-compliant-free-L2": {
+      "run": "46926975423",
+      "job": 143624525872,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    },
+    "46923338874/contact-h080-compliant-sync-L1": {
+      "run": "46923338874",
+      "job": 143611005488,
+      "status": "completed",
+      "conclusion": "success",
+      "artifact": 15629598337,
+      "counts": {
+        "loaded": {
+          "returned": 73,
+          "stationary": 73,
+          "proper_pose": 73,
+          "stability": {
+            "no_resolved_negative": 7,
+            "unchecked": 66
+          }
+        },
+        "release": {
+          "returned": 6,
+          "stationary": 6,
+          "proper_pose": 6,
+          "stability": {
+            "no_resolved_negative": 6
+          }
+        },
+        "sweeps": {
+          "increasing": 37,
+          "decreasing": 36
+        },
+        "hand": {
+          "waist": 3,
+          "polar": 3
+        },
+        "last_index": 72,
+        "last_angle_deg": 0.0,
+        "expected_loaded": 73
+      },
+      "independent": null,
+      "artifact_zip_sha256": "105552b7b9f51bab58ff5df19396f360dbc8b239430fadf6b2782ecf10facc97",
+      "source": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "receipt": "results/runs/46923338874/extension-1-contact-h080-compliant-sync-L1/run.json",
+      "receipt_sha256": "5cf0e97ff1954fcb92555619aa137a6530f3420030e8f54a1766758d228417f9",
+      "cycle_sha256": "2b49793794f15ed9f0309109ab8b35286ff3c02936c9c3e532aa441990c621df",
+      "states_npz_sha256": "96856dc08e6d4441d1d4bb4cb8213431d416316899e12d472557c430e84d595d",
+      "signed_npz_member_count": 11
+    },
+    "46926975423/contact-h080-compliant-sync-L2": {
+      "run": "46926975423",
+      "job": 143624532480,
+      "status": "queued",
+      "conclusion": null,
+      "artifact": null,
+      "counts": null,
+      "independent": null
+    }
+  }
+}

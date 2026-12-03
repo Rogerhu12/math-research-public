@@ -709,3 +709,16 @@ python scripts/contact_saved_branch_chord_4f20805d.py --cache CACHE --grid-dir G
 PARENT_F5.zip为运行46935118573的正式工件15659181387；其整包和保存态SHA在JSON中。W维数201×195与290×284均满列秩；24个数值只设预条件分母下限，未删方向。原195维切空间嵌入新空间的最大主角正弦2.64e−15。30°旧场8×256原/增广空间余力均未过门，∞范数坐标不同，不按其大小比较优劣。[实际余力](notes/CONTACT_DENSE_SEED_RESIDUAL_4f20805d.md) · [完整候选切空间](notes/CONTACT_WHITENER_SUBSPACE_4f20805d.md)
 
 弦路径用已完成F15/L2固定间距自由端的去/返30°场，源8107bf2058b0a19ba98825ade2fe11a7da122696，完成工件15670344876、运行46979218720。它保持六项上极片整体控制；16/32/64区间的方向导数括根峰一致至2.1e−17 J，但不是独立壳积分或空间收敛。其最大势能0.01795661607 J，高于两端3.87071/4.73417 mJ；只给这条允许路径的离散模型能垒估计，不给最小逃逸垒、完整空间鞍点或实物滞回。[方法及限制](notes/CONTACT_SAVED_BRANCH_CHORD_4f20805d.md)
+
+### 11.23 完整切线的等价块组装与手持覆盖表（4f20805d）
+
+`amplitude_nested_spectrum_4f20805d.py --kernel separable` 在相同节点、权重、预应力和全部700/832个容许方向上计算完整切线；仅改变矩阵组装。原解析HVP在每个真实块作独立核对，原两个中心差分、skew、完整广义谱和G3/G5比较仍保留。只有新的K21/K25实际平衡工件返回后才生成谱任务；本次没有提交生产谱或重复平衡请求。
+
+```bash
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/tangent_kernel_microbench_4f20805d.py --K 21 --full
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/tangent_kernel_microbench_4f20805d.py --K 25 --full
+```
+
+合成预应力块的708²/840²完整矩阵与原HVP逐列法相对差3.38e−16/3.34e−16，8个中心差分各不超过6.56e−12；软件过程RSS约97–98 MiB。纯组装时基预测缩短，不含真实几何、自然参考或I/O，不承诺云墙钟；这些数值不是壳平衡或物理特征值。[方法与适用范围](notes/AMPLITUDE_COMPLETE_TANGENT_ASSEMBLY_4f20805d.md) · [时基和原始检查](results/software_tangent_4f20805d/spectrum_kernel_budget_4f20805d.json)
+
+手持覆盖表冻结03:04:58 UTC的16工况查询，并将03:06/03:07的h020及旧重复批次补充另记时间。`scripts/held_contact_matrix_4f20805d.py`只读保存小表，输出 [JSON](results/held_contact_matrix_4f20805d.json) 和 [CSV](results/held_contact_matrix_4f20805d.csv)；已两次逐字复现。L1为16完整、L2为3完整+2前缀，16个工程工况均未通过完整验收。旧零量绝对容差与严格细级相对口径分列，零初态不伪造相对通过；未发布工件不计新平衡。
