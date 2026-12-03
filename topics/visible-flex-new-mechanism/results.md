@@ -227,3 +227,8 @@
 ### 真 J12 肩部至有限参数箱完整极点盘的净曲率梯度支付
 
 [全模真输入的定量支付](results/R938-a-positive-curvature-gradient-payment-between-the-true-J12-shoulder-and-an-exact-even-harmonic-polar-disk.md)从实际 Fejér 腰三项整数系数得初始模范数 >.474，真 quartic 全肩保持 >.443，因此 `W(T_B)−1>.0045`。已登记短偶谐波盘参数箱内，包括所有统一缩放，`0≤W_rim−1<.002`。无活跃共振的角平均 Gauss 精确桥必须在全段支付 `∫p²K′||h_*||²>.0025`，并得到给定曲率上界的形状无关必要条件。只约束所述短盘箱；新超半球盘不继承此上界。
+
+
+### 可接收任意扩张边界及小正负二阶曲率的完整偶谐波盘
+
+[完整 k=2 极点盘](results/a-complete-even-polar-disk-can-receive-any-expanding-rim-and-both-small-curvature-signs.md)在给定 `P>0, −1<V<1` 时提供全解析浸入，边界 `p=P,p_t(in)=V,K=0`，整盘 `|κ|<2.405/P`。径向 sinh-Gordon 首零的 Bessel 比较与 Liouville 极限给全部所需 V；二维中间值定理在固定 P,V 下再指定足够小的正或负 K。正 K 末口避免镜面对称负 K 桥接到 rank-one 抛物圈的符号障碍。该扩展盘未继承旧短盘的嵌入／双切球证明，下一步必须核真实整盘、rim 和桥的全局关系。
