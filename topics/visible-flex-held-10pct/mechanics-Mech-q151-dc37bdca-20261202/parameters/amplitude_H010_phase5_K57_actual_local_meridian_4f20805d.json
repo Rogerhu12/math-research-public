@@ -1,0 +1,39 @@
+{
+  "locator_plan": "parameters/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.json",
+  "locator_plan_sha256": "2c6f514c09ddbafb007bc0d345ae30e385363d0e245ab586e8d52e02d643e8ee",
+  "location": "results/runs/47200813531/extension-1-H010-5deg-K49-K57-actual-source-membrane-location-no-solve/output/H010_membrane_location.json",
+  "location_sha256": "338e267940f36d3528e8b21c06a274b83d55f5775f9595340fecfe3e9518dfc3",
+  "field": "3ba2b491859d9fc3d3adf69b6fef93e0f4854befd0aa38649826c7d0ffce436d",
+  "source_knot_target_q": [
+    0,
+    0.00319,
+    0.00958,
+    0.01437,
+    0.02555,
+    0.04152,
+    0.07984,
+    0.12136,
+    0.2012,
+    0.28957,
+    0.4056,
+    0.58764,
+    0.76648,
+    0.87507,
+    1.23915,
+    1.45828,
+    1.65
+  ],
+  "target": "Free signed cubic supports in the measured change region. Both material rings and all displacement slopes remain free.",
+  "sources": {
+    "scripts/amplitude_H010_registered_local_source_basis_4f20805d.py": "881c2b3e6e8b50086ea2c285f5c5544d1ec3c148c0d1eb4af2d416fded64c255",
+    "scripts/amplitude_H010_actual_K57_free_local_meridian_4f20805d.py": "3dfdea94acbe3273096ba8a67693681c95a0831e5390301301f138755da495c9",
+    "scripts/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.py": "903da363a58c698d66dcc65ead9886a3caa6434c2a22456afda1fca2bd3b2ffd",
+    "scripts/amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "scripts/amplitude_radial_profile_4f20805d.py": "2780806580d8a7bc93cce3fdd4dd03ea5f92e64c5c846db03dece744b658b953",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463"
+  }
+}
