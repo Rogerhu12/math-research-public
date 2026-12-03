@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1124（已证明）**：[任意固定数量的原moving CM节点在每大残余素数下本原](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)。每条原F、任意固定k、所有充分大第一层ℓ，任何k个不同μ₄轨道的真实节点像End(A)独立，log Qbar独立。PT有限exemplary的真实étale分支落回Gaussian中心，保原标记。实际像全在同一K^ab且height≪log²ℓ；BS与index q^{k−1}的2k维Gaussian短向量给模λ本原（先商全部tors也成立），只需log²ℓ=o(q^{1/k})，q=Nλ。涵盖ℓ=p及ℓ≤p^C，split每个Gaussian因子和inert均可。整个轨道最小非零残余关系支撑趋∞，尚不替代完整tame/Euler中心。
+
 - **R1123（已证明）**：[原两分子的Gaussian差分自由性和真实点上的固定支撑独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。137处实际quadratic Kirillov单位型与另一行spherical型分离；先作全部determinant分量投影，只保1/χ−4两个self-twists，故分离在原分量仍成立。R67全充分大4|m非零和Vandermonde排每行annihilator。真实Jacobian度Gram正定、degree0 height为O(√h)，给所有高height点上固定双行角集合End(A)独立；CM conductor-p点的高度已直接由reduced forms证明发散，elliptic logs亦Qbar独立。未声称原增长全平均或二阶积分非零。
 
 - **R1122（已证明）**：[同一governing射线实现原基域残余Sha维数的完整忠实群](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)。所有充分大好惰p的同一R1121正密度族，全部忠实扭曲解析秩1。原非平均类经JLK/Kato与BKO附录B.3，得到真实点格；d_eta=h−1，Y_eta=k^{h−1}，e′_eta=1−ε。实际Q-symmetric同构[i](s−s⁻¹)和CT配对给整个Sha(B∨/I)[p∞]=k^d、Sha(B₀∨/Q)[p∞]=(Z/p)^d，d=dim_Fp base Sha[p]包括Div贡献。原J模p成功仍等价h≤2。真upper轨精确r=p−h−1+ε。附类群T²平坦直接迫忠实rational strict=0的独立整格论证；不以变簇有限冒充固定基域有限。

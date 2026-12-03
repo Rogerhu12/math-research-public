@@ -6,7 +6,7 @@
 
 固定 E/Q 的 rank≥2，须对无穷不同 p 证明整个通常 Sha[p∞] 有限。固定有限族可；变曲线、有限样本、条件非零、只读可除商均不完成。
 
-[至R1121完整交接](HANDOFF-before-R1122-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
+[至R1123完整交接](HANDOFF-before-R1124-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
 
 ## 当前真正前沿
 
@@ -19,7 +19,9 @@
 
 ## 最新证明与复核
 
-- [R1123：原两分子的有限Gaussian差分自由性及固定支撑点独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。根全文复核R67原始supplement的真实test tensor、component、torsion center、μ₄和eventual4|m支持；单行用Vandermonde，未额外依赖KMN/Raynaud。Jacobian高度Gram给所有大height点上允许任意系数的固定双行独立，原CM first nodes高度发散已直接付。增长支撑仍欠，正在核moving节点及BS跨p本原桥。
+- [R1124：原moving CM节点在固定最大阿贝尔域中的跨p本原性](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)。PT有限exemplary→固定special块→同约化finite étale branch→Gaussian center形式恒等→Vandermonde，给每固定k所有moving支持独立。一个固定K容纳实际模点及其F值；不要求t_C的缩放根也在K^ab。ĥ≤O(log²ℓ)，Gaussian λ关系格index(Nλ)^{k−1}的2k维短向量、BS统一高度下界给模λ独立。根直接读PT、BS、Fuchs完整定理及R17/R12真first-shell两种标记；未在B(t_C)=0处代X。完整长平均仍欠。
+
+- [R1123：原两分子的有限Gaussian差分自由性及固定支撑点独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。根全文复核R67原始supplement的真实test tensor、component、torsion center、μ₄和eventual4|m支持；单行用Vandermonde，未额外依赖KMN/Raynaud。Jacobian高度Gram给所有大height点上允许任意系数的固定双行独立，原CM first nodes高度发散已直接付。增长支撑仍欠，正在核moving节点及BS跨p本原桥。已推fe1440e164f4a4318de0e823aec5638b47bb71f7。
 
 - [R1122：同一governing射线的解析秩一及完整忠实通常群](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)。原z_H modp来自同一Hall单位；非平均θ在任意O-free模块逐summand单射，JLK cofactor特化直接给H²有理零。Kato15.10/15.12/15.16.1的任意CM导子比较仅用非零标量，实际Robert十二次及[5]-norm校准；Betti+投影非零。根直接读BKO Appendix B.3完整GL2-type一般范围，未套正文(rt)。cm独审Y[π]注入、实际different框、Φ积分同构和PS Cor6；根亦全审。附T²L⊂pL的独立strict消失证明。整数指数只用已付R1118/R1093。
 - [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md) 已推ce955e14b66e194a35a43da182fea7ea3f730959。完整全部地方、extra radical角色分离、惰平方Frob实skew矩阵均三方核；不假h小。
@@ -29,34 +31,16 @@
 
 两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-公开scratch/rank2-public的.git链接/dev/shm/rank2-e59f2d70/public-git-2140；私库链接同目录rank2-private。21:40重建index已恢复，四README blobs未变；QUEUE已确认正确。历次重置与磁盘恢复见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
+22:25执行器再次清空/dev/shm，已核R1122/R1123均远端成功后重建部分克隆。公开scratch/rank2-public现链接/dev/shm/rank2-e59f2d70/public-clone-222520，原73MB工作树备份在同目录public-saved-222520并释放scratch空间；R1123正文逐字核对远端一致。真实pull与两README差异检查已完成。私库现链接/dev/shm/rank2-e59f2d70/private-clone-222553，22:31:51真实pull成功，QUEUE本题本会话进行中已核；四README无变，已读blob见下。历次重置与磁盘恢复见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：626308772e58f5167a5f53e1ebc655616e731181；真实 pull：2026-12-03 22:22:29 UTC。
-私库已读：efee04b7072b8d90314d99a9901c212e56ce8473；真实 pull：2026-12-03 21:42:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
+公开已读：7402458aa606ebc2b6f6ec6e0802e18cd7b00bd8；真实 pull：2026-12-03 22:32:29 UTC。
+私库已读：08a5c284b97b6cf149ba09ca632226e4eb6ca5fb；真实 pull：2026-12-03 22:31:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 
-- 2026-12-03 21:29:01 UTC：已读3b8d8b7ebf18f974694bdc7bd75180c0f35394c8，公开真实pull后两README无变。
-- R1116非快进两次立即重拉的已读点：2026-12-03 21:32:39 UTC 9dcfea1d4dd45676ffdf6b82c034c77ea1ec4831；21:32:49 UTC e83176c6c1b6e59b902c9a5221d21b9c5863c786；21:32:58 UTC 3ca125db8367bde6326d34a480bb56d29515ffd0。每次均真实pull、两README无变，第三次push成功。
+全部此前逐次pull读点已逐字保存在[至R1123交接](HANDOFF-before-R1124-20261204.md)，包括R1122四次nonFF重拉和22:25恢复pull。
+- 2026-12-03 22:31:51 UTC：私库重新partial clone后真实pull成功，两个README无变，QUEUE正确；已读08a5c284b97b6cf149ba09ca632226e4eb6ca5fb。
 
-- 2026-12-03 21:44:15 UTC：公开真实pull并核两README无变，已读8d9762b40d2f446077941144472d567d820eb838。
-
-- 2026-12-03 21:50:24 UTC：公开真实pull并核两README无变，已读c2b32b80922ade95418f0328536d78f9e16b5290。
-
-- 2026-12-03 21:52:39 UTC：公开真实pull并核两README无变，已读9751d0b49ad70d09bd6bdbadfc86529a5baf35eb。
-
-- 2026-12-03 21:54:46 UTC：公开真实pull并核两README无变，已读3c8f64fd2e558af9306d6c8fb7275f43bb142fba。
-
-- 2026-12-03 21:58:39 UTC：公开真实pull并核两README无变，已读28e3e768a8e09bbcd170f00020e49bc70634a8f7。
-
-- 2026-12-03 22:15:39 UTC：公开真实pull并核两README无变，已读133669502dd792d9edd141d8b17d563231d78015。
-
-- 2026-12-03 22:15:50 UTC：公开真实pull并核两README无变，已读93494a96fc4100e1d5ea743c0b6b670d2e84134a。
-
-- 2026-12-03 22:16:00 UTC：公开真实pull并核两README无变，已读844c7554130cd74eb6092c80987454e3674e1d95。
-
-- 2026-12-03 22:16:27 UTC：公开真实pull并核两README无变，已读414b01e512b05376db311c23579683d84180eff0。
-
-- 2026-12-03 22:22:29 UTC：公开真实pull并核两README无变，已读626308772e58f5167a5f53e1ebc655616e731181。
+- 2026-12-03 22:32:29 UTC：公开真实pull并核两README无变，已读7402458aa606ebc2b6f6ec6e0802e18cd7b00bd8。
 <!-- RULE_RECEIPTS_END -->

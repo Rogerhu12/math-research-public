@@ -32,6 +32,8 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 [R1123](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)现已排除原两行任何固定有限Gaussian群环关系，并在所有大height的真实节点得到固定双行支撑的End(A)/log独立。允许每点关系系数变化，但支撑固定；继续实际moving节点和增长支撑，不将该结论误用于完整中心积分。
 
+[R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)进一步给每固定k的所有moving节点支持，在每大λ下于同一K^ab模λ独立（允许先商tors），条件log²ℓ=o((Nλ)^(1/k))；ℓ=p或多项式辅助ℓ均涵盖。原整体residual relation最小支撑趋∞。当前继续用真实C_p环类轨道的Gaussian/二次Gauss和算子控制随p线性增长的支撑，核其有限域作用、饱和与高度；仍须连到完整原平均及Euler积分。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。

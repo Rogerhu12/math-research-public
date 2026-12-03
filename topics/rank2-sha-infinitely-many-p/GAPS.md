@@ -169,3 +169,8 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 原两全局分子的有限差分关系已排
 
 [R1123](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)给真正原两行的Gaussian群环自由性，且固定支撑在全部高height点仍End(A)独立；无须给变动关系系数任何高度上界。剩余是原完整tame平均及Euler积分的增长支撑，尚未证明其零会产生这种有限差分关系。此固定函数的算术输入须继续推进，不能代替主目标。
+
+
+## 原实际节点已有所有大p上的残余本原性
+
+[R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)已把固定支撑提升到任意moving的固定大小支持，并在K^ab模每个Gaussian残余素λ上保独立；这是同一原F(s)的真正横向结果。所需height关系由真实CM点统一log²ℓ支付。它控制全部bounded support，但原完整tame投影和Euler积分用增长support；尚无把原零中心转成bounded residual relation的桥。继续真长轨算子，不混Robert-unit导与这些椭圆点。
