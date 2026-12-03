@@ -1,0 +1,42 @@
+{
+  "identity": "Continue the actual finest negative-curvature shoulder from its complete t=1/2 state",
+  "kind": "resume-the-true-shoulder-past-its-minimum-curvature-slope-20261203",
+  "source_script": "scripts/r938_resume_the_true_negative_shoulder_across_its_minimum_curvature_slope.py",
+  "source_git_blob": "fd75d54e7368e29ea87c7cd8a676ffa8d7f67172",
+  "dependency_blobs": {
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "dependency_sha256": {
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "f1f3061615b517a68803dac9250bbfb3eda1e7b623c078e215414cd364d515f2"
+  },
+  "antecedent_summary_sha256": "90de27a2954046c6139ff49edc1382615427904b79d1073b2c2d82498379bfb6",
+  "antecedent_summary_bytes": 70805,
+  "antecedent_entry_sha256": "c4f8a5c6d0f27a4263baa06d00251216381d22929b8809148734403d109af2d6",
+  "artifact": {
+    "id": 15676225836,
+    "run": 47002297778,
+    "job": 143897931885,
+    "bytes": 21459593,
+    "sha256": "e4166adc5104fc89e3b3ba226ea78b21254f80af1bbb998cb34b712e3da1cfec"
+  },
+  "resumed_levels": [
+    {
+      "antecedent_level": 2,
+      "state_name": "physical-shoulder-2.npz",
+      "state_bytes": 1874830,
+      "state_sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b",
+      "cfl": 0.27,
+      "max_block_steps": 5000,
+      "additional_outlets": [
+        0.94,
+        0.97,
+        1.01,
+        1.02,
+        1.024,
+        1.03,
+        1.05
+      ]
+    }
+  ],
+  "scope": "Restore the actual 1536 angular labels, full spatial frame, shape and position at t=.5. Advance only new material on p=1+.07t^4, first to each authenticated new outlet, then beyond the former .30 slope if the numerical chart persists. Two independent position-derivative radial strides are measured. This single angular grid reports neither a convergence proof nor a full cap or global reach."
+}
