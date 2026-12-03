@@ -79,3 +79,6 @@
 
 
 - **已证明**：[全内叶面积矩的有限实体可控及完整径向度量判据](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md)：非轴多项式全矩⇔λ径向、任意有限列表与腰谐矩同时满射、正核完整sup尾及明确紧性闭合条件；不主张无穷可行列已存在。
+
+
+- **已证明**：[极限后重插真平腰柱而全局reach不下降](results/a-flat-waist-of-vanishing-width-can-be-reinserted-after-the-limit-without-decreasing-reach.md)：保柱二jet即可C²拼接，全部有序法球直接继承、D至多加2ε，精确circle/新刚盘保留；不再要求整阶可行列有统一正宽buffer。
