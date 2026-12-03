@@ -1,0 +1,20 @@
+{
+  "name": "H060-true-L2-phase-release-135-forward-to-180",
+  "script": "amplitude_H060_actual_phase_release_from_135_4f20805d.py",
+  "args": [
+    "--plan",
+    "parameters/amplitude_H060_true_phase135_forward_to180_4f20805d.json",
+    "--plan-sha",
+    "51f1b6ed5848caa218891b7cb46149eeebd825e25cd0bd65efe47d9a703e39c1",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}
