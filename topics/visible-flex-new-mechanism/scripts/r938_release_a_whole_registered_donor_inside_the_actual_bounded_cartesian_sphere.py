@@ -143,10 +143,12 @@ def seed_weight(m,left,right,peak):
 
 
 def finite_witnesses(X0,X,t,u,tests,r,opt):
-    lookup={(float(tt),float(uu)):i for i,(tt,uu) in enumerate(zip(t,u,strict=True))}
     high=0.;near=0.;raw=-1.;details=None
     for obs in tests:
-        i,j,k,l=[lookup[tuple(z)] for z in obs['labels']]
+        ids=obs['work_indices']
+        if [[float(t[h]),float(u[h])] for h in ids]!=obs['labels']:
+            raise ValueError('Changed a registered working witness')
+        i,j,k,l=ids
         e0=X0[k]-X0[l];f0=X0[i]-X0[j];e=X[k]-X[l];f=X[i]-X[j]
         h0=np.linalg.norm(e0);h=np.linalg.norm(e);F0=2*r*np.arcsin(h0/(2*r))
         q=opt['witness_ratio'];slope=e0/h0/np.sqrt(1-(h0/(2*r))**2)
