@@ -375,3 +375,8 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ### R60范数补充：现有product-formula缺口已量化
 
 [完整预算](results/R60-supplement-global-norm-budget-for-the-original-theta-digit.md)已付真实全部arch均值及非p分母，不再将它们列为未知。原方向平均≤3/2+o1，因此至少1/4−o1的变角色共轭v<2；这并不选中原central角色。所有原bad条件的平均额外贡献只是2/φ(p−1)，不能压过3/4量级缺口。固定Gauss归一化同时移动finite和arch预算，无增益。
+
+
+## R59：原乘法投影确实非零，仍有两项精确relative差
+
+[R59](results/R59-fixed-nonzero-elliptic-projection-of-the-original-theta-section.md)已不再用任意另一个weight2测试：α=KS(FθH)真的由原Fθ乘固定holomorphic Eisenstein得来，eΦα=cΦ*ω非零，H(o)非零。原ω=Wα，W=(k_bTH)^−1，故 pM(I*+c logP)=R_Z((W−1)eΦα)+R_Z(W(1−eΦ)α)。右侧两项有同一原基点、t切向与log分支，原even极点没有删去。要证I*非零仍须控制这个确切和；仅eΦα非零或整壳其他读数非零不够。

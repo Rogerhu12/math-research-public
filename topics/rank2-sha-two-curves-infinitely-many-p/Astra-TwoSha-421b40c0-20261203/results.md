@@ -325,3 +325,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ### R60补充：全部共轭的实际范数预算
 
 [完整证明](results/R60-supplement-global-norm-budget-for-the-original-theta-digit.md)。原point derivatives的Chern范数≤固定C；实际torsion Galois只重排a，Parseval使E所有arch共轭几何均值≤C(p−1)/sqrt([k(μ_(p−1)):k])，无须cyclotomic/torsion互不相交。固定potential-good模型、原origin刚化及完整导数frame使非p分母预算O(1)，包括旧坏位。E≠0时两Gaussian位合平均≤1/2+o1；结合对置平均≥−1/2，原方向至少1/4−o1的共轭v(E)<2。原判据只选一个tame角色；要由该预算直接矛盾须超过3/4角色同时v≥2，尚无此输入。
+
+
+## R59：由原theta构造的非零固定椭圆投影
+
+[R59完整证明](results/R59-fixed-nonzero-elliptic-projection-of-the-original-theta-section.md)及[精确有理检查器](checks/r59-one-sided-gaussian-central-values.js)。对w=11+4i、3+8i，原一侧Gaussian quadratic twist的两个复L值以zeta格点公式、有理有限和及严格tail界证明非零；checker只用BigInt分数并核全544/2304残基。原F乘某固定代数weight1 Eisenstein H，KS(FH)在指定原E的固定Φ投影为cΦ*ω、c非零，且P=Φ(o)非挠；真实两步divisor读数−p(p+1)c logP非零。完整Rankin depletion和imprimitive Eisenstein、tame rational translate、dyadic H0和共同m均已付。原ω=(k_bTH)^−1 KS(FH)，式(10)精确写出Cauchy权及投影补空间的两个余项；未把投影非零替代原I*非零。

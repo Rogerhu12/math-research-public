@@ -148,3 +148,6 @@ R60全部ordinary p的原measure和第一digit相位已付；继续与同一Robe
 
 
 R60范数补充已付全部复共轭和固定坏位预算，原角色选择仍缺。转向同一原Robert乘积的全h比较及原fixed截面特有关系，不再重复一般Parseval或分母控制。
+
+
+R59已给原F的真实固定Rankin椭圆投影及完整Cauchy缺陷。继续原W=(k_bTH)^−1与eΦ不交换的两relative项，或在原Π/ker(a)中构造非零归一boundary；不得以positive Rankin复L值直接替代原Gaussian central。

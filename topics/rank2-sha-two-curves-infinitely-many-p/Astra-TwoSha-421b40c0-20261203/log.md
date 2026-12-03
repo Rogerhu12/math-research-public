@@ -311,3 +311,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:17 台北：R60完整范数预算
 
 根全审63272586e34a0bc1f59605f4778c512a2a58ca74：核全部Gaussian共轭的Chern点导数、torsion置换与cyclotomic交域、Parseval子轨平均、3/5-torsion固定潜在好约化、原刚化vertical-divisor整延拓、局部line frame首导数中的p b_v项、固定非p分母及乘积公式符号。据R60将barπ scalar扩到α_d（仅单位符号）。R60 main native239e95a63be50a364171065c13e8ae62741563fd，pull4791f7bbbd4326164c083ca84a5675faa6505f0e，两规则未变。
+
+
+## 2026-12-03 21:21 台北：R59固定原Rankin投影及精确证书
+
+根全文核f09bf67e462ad4845831fd5a8fb454119189dba6及checker0d2abbbb64f8374f7aa5da5494e8a4ee475616d5。独立推导zeta regularization的−πbarv、三重误差<1.04及544/2304单位数；本地node实际运行通过两个严格有理区间（不保存可再生输出）。核BDR作者稿Prop2.1(4)与BD(3)/(14)原文、含全Euler的两个one-sided factor、(7)除容系数、原F的实际SL2强逼近、H0 torsion-Eis、Φm投影及BP、KS常数、全部relative基点和切向。R60norm native3adb17f97dd60011f6c76c42b87633c5d22b48b2，pull0fa2e5e9fee0b7054c573953dbf8667dc18392ef，一次非快进后立即rebase重推，两规则未变。
