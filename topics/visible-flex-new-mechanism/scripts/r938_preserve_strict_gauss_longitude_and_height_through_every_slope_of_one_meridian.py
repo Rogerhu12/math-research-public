@@ -202,7 +202,23 @@ class RegisteredField:
         self.ez=np.array([0.,0.,1.])
         self.x0=np.column_stack((self.xy,0*alpha+stem))
         self.uB=alpha+self.ax[0][1]
-        self.end=cap.jets(self.uB,0.)[0,0]
+        rim=cap.jets(self.uB,0.)
+        self.end=rim[0,0]
+        cap_e,cap_f=rim[0,1]/cap.P,rim[1,0]
+        cap_n=np.cross(cap_e,cap_f)
+        cap_n/=np.linalg.norm(cap_n,axis=-1)[:,None]
+        y=cap.v+self.ax[1][3]
+        if np.any(abs(y)>=1):raise ValueError('Terminal normal height left its open chart')
+        r=np.sqrt((1-y)*(1+y))
+        phi=cap.v*self.ax[0][1]-self.ax[0][3]
+        cs,sn=np.cos(phi)[:,None],np.sin(phi)[:,None]
+        b=-y[:,None]*self.er+r[:,None]*self.ez
+        self.frame_gap=np.stack((cs*self.et+sn*b-cap_e,-sn*self.et+cs*b-cap_f,
+                                 r[:,None]*self.er+y[:,None]*self.ez-cap_n))
+        self.shape_budget=opt['shape_budget']
+        self.shape_weight=opt['shape_weight']
+        self.frame_weight=opt['frame_weight']
+        self.slope_breaks=np.asarray(density.breaks)
         self.hbounds=opt['height_range']
         self.Hopt=opt['torsion_scale']
 
@@ -234,10 +250,29 @@ class RegisteredField:
         return dict(A=A,As=As,j=j,P=P,Y=Y,ya=ya,T=T,N=N,e=e,f=f,V=V,H=H,gap=gap,
                     actual_controls=c,scale=float(scale),optimal_H_on_this_rule=optimal_H)
 
+    def normal_rate(self,w):
+        # dN columns in the orthonormal metric frame at fixed material u.
+        j=w['j'];y=w['Y'];ya=w['ya'];r=np.sqrt((1-y)*(1+y))
+        e1=r/(self.p[:,None]*j);e2=ya/(r*self.p[:,None]*j)
+        f1=-w['As']*r/j;f2=self.vp[:,None]*j/r-w['As']*ya/(r*j)
+        aa=e1**2+e2**2;bb=e1*f1+e2*f2;cc=f1**2+f2**2
+        return np.sqrt(.5*(aa+cc+np.hypot(aa-cc,2*bb)))
+
+    def peak(self,values,w):
+        i,k=np.unravel_index(np.argmax(abs(values)),values.shape)
+        v=float(self.v[i])
+        span=np.clip(np.searchsorted(self.slope_breaks,v,side='right')-1,0,len(self.slope_breaks)-2)
+        return dict(value=float(values[i,k]),x=float(self.x[i]),s_from_stem=float(self.C.L*self.x[i]),
+                    alpha=float(self.a[k]),u=float(self.a[k]+w['A'][i,k]),slope=v,
+                    density_span=self.slope_breaks[span:span+2].tolist(),p=float(self.p[i]),
+                    j=float(w['j'][i,k]),Y=float(w['Y'][i,k]),A_s=float(w['As'][i,k]))
+
     def residual(self,z):
         w=self.state(z);measure=np.sqrt(self.wx[:,None]*self.wa[None,:]*2/np.pi)
         proj=self.cap.area+4*self.C.L*np.einsum('i,ia,a',self.wx,self.p[:,None]*w['j']*w['Y'],self.wa)
         return np.r_[(self.Hopt*measure*w['T']).ravel(),
+                     (self.shape_weight*measure*np.log(np.maximum(1,self.normal_rate(w)/self.shape_budget))).ravel(),
+                     (self.frame_weight*np.sqrt(self.wa[None,:,None])*self.frame_gap).ravel(),
                      (4*np.sqrt(self.wa[:,None])*w['gap']).ravel(),2*(proj-self.area)]
 
     def report(self,z):
@@ -252,6 +287,9 @@ class RegisteredField:
         return dict(sites=[len(self.x),len(self.a)],min_j=float(j.min()),max_absY=float(abs(Y).max()),
           max_torsion=float(abs(T).max()),rms_torsion=float(np.sqrt(2/np.pi*np.einsum('i,ia,a',self.wx,T*T,self.wa))),
           rim_position_max=float(np.max(np.linalg.norm(w['gap'],axis=-1))),fitted_pole=w['H'],optimal_H_on_this_rule=w['optimal_H_on_this_rule'],step_scale=w['scale'],
+          signed_torsion_peak=self.peak(T,w),prescribed_normal_operator_peak=self.peak(self.normal_rate(w),w),
+          target_shape_threshold=self.shape_budget,Cartesian_terminal_frame_error_e_f_N=
+                    np.linalg.norm(self.frame_gap,axis=-1).max(axis=1).tolist(),
           shear_skew_max=float(abs(et-te).max()),normal_shape_norm_max=float(np.sqrt(ee*ee+te*te+et*et+tt*tt).max()),
           three_full_projected_vertical_integrals=[self.cap.area+integ(p*j*Y),
                 self.cap.area/self.cap.S**2+integ(vp*j*Y),self.cap.trace+integ(p*j*Y*(ee+tt))])
