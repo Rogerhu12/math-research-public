@@ -1,7 +1,10 @@
 name: Held10 actual Cartesian shoulder support and radius
 'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-cartesian-geometry.yml]
   workflow_run:
-    workflows: [Held10 full signed metric and actual curvature on paid shoulder]
+    workflows: [Held10 independent original Cartesian frame]
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -10,15 +13,33 @@ permissions:
   actions: read
 concurrency:
   group: held10-cartesian-geometry-980f70e5
-  cancel-in-progress: false
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: f35ab9010b4a621ad57081216a8bb7babc924865
+  RULES_READ: 2760e53ae322cb9de8b951d57b19f1ee5b76363e
 jobs:
-  geometry:
-    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47034166041 && github.event.workflow_run.conclusion == 'success') }}
+  completed_inputs:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 10
+    outputs:
+      ready: ${{ steps.inputs.outputs.ready }}
+    steps:
+    - id: inputs
+      uses: actions/github-script@v7
+      with:
+        script: |
+          let ready = true;
+          for (const run_id of [47034166041, 47041736351]) {
+            const {data} = await github.rest.actions.getWorkflowRun({...context.repo, run_id});
+            core.info(JSON.stringify({run_id, status:data.status, conclusion:data.conclusion}));
+            ready = ready && data.status === 'completed' && data.conclusion === 'success';
+          }
+          core.setOutput('ready', String(ready));
+  geometry:
+    needs: completed_inputs
+    if: ${{ needs.completed_inputs.outputs.ready == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
     - uses: actions/checkout@v4
       with:
@@ -34,8 +55,14 @@ jobs:
       with:
         github-token: ${{ github.token }}
         run-id: 47034166041
-        name: held10-signed-certificate-47034166041-${{ github.event.workflow_run.run_attempt || 1 }}
+        name: held10-signed-certificate-47034166041-1
         path: ${{ runner.temp }}/paid-certificate
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47041736351
+        name: held10-cartesian-frame-47041736351-${{ github.event.workflow_run.run_attempt || 1 }}
+        path: ${{ runner.temp }}/paid-frame
     - name: Actual pull and original rules comparison
       run: |
         set -euo pipefail
@@ -49,13 +76,13 @@ jobs:
         git -C "$RUNNER_TEMP/cartesian-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         git -C "$RUNNER_TEMP/cartesian-rules" rev-parse HEAD > "$P/rules-start.txt"
         git rev-parse HEAD > "$P/source-head.txt"
-        node --version > "$P/runtime.txt"
-    - name: Same original development, full position and orthogonal frame residuals
+    - name: Join the same complete physical cells without repeating frame residuals
       run: |
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/cartesian-certificate"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_geometry.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-certificate" --expected-field 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --out "$P" --heap 1024 --batch 32
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 --max-semi-space-size=4 "$S/combine_cartesian_shoulder_geometry.cjs" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --support "$S/parameters/keep-shared-shoulder/equator-support.json" --out "$P/geometry.json"
+        python3 -c 'import hashlib,json,pathlib,sys; p=pathlib.Path(sys.argv[1]); print(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in p.iterdir() if x.is_file()}))' "$P" > "$P/outputs.json"
     - uses: actions/upload-artifact@v4
       if: always()
       with:
