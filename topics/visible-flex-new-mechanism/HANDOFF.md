@@ -16,9 +16,9 @@ native x64 47005028442/143991553056在03:55:13、NFF rebase03:55:15成功；main
 ## 新径向材料：两条真轴与完整XYZ
 
 新腰R=.31/b=.21/平滑.04，严格A−B>.93；若厚闭实现则宏材>.3D。[首共同钟实际失败](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)5b23给T=.3311158363/peak=.97288837，端/κ/低扇均未过，旧斜向门移开不作成功。只接其真全圈，不加旧fit预算。
-**[全负首返partial](notes/2026-12-03-the-new-full-negative-entrance-preserves-38-rings-before-its-unresolved-panel.md)** a888/47032910983/144001888284：768层38圈/546步，末panel10重试CFL超；1536层与最终出口均未得。summary6a9c7930/art15685072206/ZIP56e7762c；prefix2005209/ead230bc完整保留。1b322/9f200/125519只读前缀已首发：两套XYZ二差/Gram、L/m/n/高频尾、拒步与三点条件曲率门，PDE0重解；分清坐标失效/真物理超限。未过者改实际尾段或坐标，不喂假出口。
+**[全负首返partial](notes/2026-12-03-the-new-full-negative-entrance-preserves-38-rings-before-its-unresolved-panel.md)** a888/47032910983/144001888284：768层38圈/546步，末panel10重试CFL超；1536层与最终出口均未得。summary6a9c7930/art15685072206/ZIP56e7762c；prefix2005209/ead230bc完整保留。1b322/47034626964/144007615079前缀读取已排队：两套XYZ二差/Gram、L/m/n/高频尾、拒步与三点条件曲率门，PDE0重解；分清坐标失效/真物理超限。未过者改实际尾段或坐标，不喂假出口。
 
-[完整纬线图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)用一次固定端领、双真轴/两端二jet、唯一正长度根与真弧长标记使Guu=p²严格。debb16/e10dd给局部H=pCt⊥·k+p′、J=|Ct⊥|²−1，B_q=aH/p，整路径|B|≤πsup|H|/2及全Gram谱范数/rank；六真jet、λ′/λ″、反射C²和精确Jac/transpose均有。∫aH=0与每纬Δ缩放两依赖须消；显式曲率速度主符号幂零，不假设稳定径向初值。数值模块未冒连续区间证。683567从全负Z/T/nN与fd53整环提全q/t各≤2九jet；镜投影误差显报，不以两轴填圈。[两独立轴钟与共享p矩](results/R938-clamped-mirror-arcs-and-an-exact-two-moment-test-for-their-common-radial-metric.md)443d给严格角锥、两线性质量矩/Volterra、早晚容量必要与充分门及真端ℓ两jet；只轴未代全角。
+[完整纬线图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)用一次固定端领、双真轴/两端二jet、唯一正长度根与真弧长标记使Guu=p²严格。debb16/e10dd给局部H=pCt⊥·k+p′、J=|Ct⊥|²−1，B_q=aH/p，整路径|B|≤πsup|H|/2及全Gram谱范数/rank；六真jet、λ′/λ″、反射C²和精确Jac/transpose均有。∫aH=0与每纬Δ缩放两依赖须消；显式曲率速度主符号幂零，不假设稳定径向初值。数值模块未冒连续区间证。683567从全负Z/T/nN与fd53整环提全q/t各≤2九jet；镜投影误差显报，不以两轴填圈。[两独立轴钟与共享p矩](results/R938-clamped-mirror-arcs-and-an-exact-two-moment-test-for-their-common-radial-metric.md)443d给严格角锥、两线性质量矩/Volterra、早晚容量必要与充分门及真端ℓ两jet；只轴未代全角。新[共坡度q=θ_v正图](results/R938-a-single-slope-coordinate-makes-both-clamped-mirror-shapes-convex-in-one-physical-clock.md)f797把双轴位置/曲率/球/quarter与旋转参考曲率化为同λ,H,ρ凸门；5/6矩满秩正钟精确修复可定量消端差。须真flat整环，38圈未供此端。
 
 **真实正端可直接复用**：[c00953全片](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)σ.19/H1.17整正K+flat给κ<2.50/紧片reach>.36；σ[.19,.23]/H[1.14,1.17]盒>.26。[C²唯一](results/R938-the-single-positioned-spindle-forces-the-full-rim-of-the-shortened-middle.md)由二维弱椭圆UC+直母线迫真rim，不借C³。fd53/47023562656三层实际X差4.23e−15、Gram1.41e−12，outer95945586/ramp988b9030，summary783229d9/art15681495004/ZIP6030affd。可整体移高/移t原点，0重积分；旧桥X缝.18747和不稳Xtt不能借作真迹。中片与混合法管仍未证。
 
@@ -35,7 +35,8 @@ ce8真闭torus含2e45 Frenet带，D≤9651569049619/4398046511104、全O3材下.
 ## 全物理材料与正G
 
 b91244全材伴随/waist Schur及51e5全肩预算仍有效；原五窗/43,75,123预算仅2.2e−7，不串旧微步。[66688三步](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)末aea9d433已被下一真实计算消费。
-**[11fb7五个新步官返](notes/2026-12-03-five-real-material-steps-cross-the-conditional-fifth-projection-and-leave-a-positive-waist-window.md)** 47024171312/job143972911543：13试/5接受，末78a0125c，I3=500.55950、条件I5=−552.35933、R32=−522.83918/条件R52=576.94460，真W+.01184866仍败。D样2.37658/κD10=.993426；A2=.957387115285。summary232af5ce/art15682791042/73830/ZIP5d3e132e，frozen lower82d7d2b2/upper3da35b11。同iteration3物理线trial9(+1703.57)/10(−563.93)已给条件I5异号；1c5f/3ac/d633条件零47032923346/job144001929601已排队：恢复真实9/10/13和物理端字段，只新求异号线零点、两个C²窗脉冲与最多4接受步，双精度全物理I3/I5/W；不重13试；条件第五不当III已解除或全族存在。
+**[条件第五实零及四步官返](notes/2026-12-03-four-corrected-material-steps-from-the-actual-conditional-fifth-crossing.md)** 1c5f/47032923346/144001929601：真实旧9/10线α.3346873取辅助I5零；133新场/10有限试/4接受，末21f755ab，I3=501.004049、条件I5=−7.899e−7、R32=−523.303522、W+.000221966仍未过；D样2.37905/κD10=.99631129。summary305ef8aa/art15684672300/369576/ZIP873bc220，外369903076355ns含内368889233453。与旧78a末I3=500.5595比略高，不能混作继续单降。原1/5窗已负，真最大s.029717；it2全步W负但κD1.047875拒。cap从真实终态取新横向/真κ及W窗，旧h横导已弱；辅第五非正式III/五阶同零。旧66688/11fb全部数据保归档，不重旧试。
+
 [18472正G实败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)47004863786：Gauss节点2.50e−13但Codazzi75403/真Gram~3e11/极不闭；末da88d74a、summary69db7111/art15679891119/ZIP7a9ae41a。固定00bc93d1/LC24630e5f保留，禁重96弱窗冒强解。
 
 ## 持续执行
