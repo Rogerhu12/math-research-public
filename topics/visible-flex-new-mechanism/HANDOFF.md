@@ -4,8 +4,8 @@
 
 ## 规矩、实际同步与历史
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 03:08:13 UTC / 1e8b0575cec6adc1db6c28844899cdf8059644cc**。
-私库最近实际终端 pull 为 **2026-12-03 03:08:01 UTC / 2e4bd92e6d6361f6ac622af51b57c1071ab56261**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 03:55:15 UTC / b52f92536de7c91348d0bb4dc6b56adb55b409e4**。
+私库最近实际终端 pull 为 **2026-12-03 03:55:10 UTC / 96e9c503d705fe2ff8265978edca2574243badd6**；QUEUE本会话2026-12-02进行中。
 native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pull，每NFF立rebase并核规，03:08:15 push d3e6fdd30f98b14ad1619d4c2ddcc5daff57ae82；art15681785947/1114/ZIPbc1604fd。首轮较03:04:32期限迟3m32，排队未冒pull。下次≤04:08:13 UTC。ARM143964012842私pull超时124/0公pull；main两重试排队，独立x64再试143991553056，排队不冒actual。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-the-whole-complement-and-five-more-material-steps.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
