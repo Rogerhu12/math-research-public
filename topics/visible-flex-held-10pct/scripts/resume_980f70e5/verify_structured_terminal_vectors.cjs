@@ -46,6 +46,7 @@ function run(){
  const simple=seed.circleInput(),circle=dev.terminalSeries(seed.raw,"3/8");
  const base=v.posteriorSixJetBundles(simple,circle),projected=u.projectDifferenceBundles(base,circle);
  for(const row of projected.bounds)for(const x of row.ambient){if(parse(x).cmp(q(1,10n**29n))>0)throw Error("Exact circle was changed");checks++;}
+ for(const [key,j]of [["position",0],["frame",1]]){const input={...simple,posterior:{...simple.posterior,[key]:"1/1000"}},z=v.posteriorSixJetBundles(input,circle),p=u.projectDifferenceBundles(z,circle);if(parse(p.bounds[j].ambient[0]).cmp(q(1,1000))<0)throw Error("Ambient output omitted the whole-vector posterior");checks++;}
  let rejected=0;
  for(const change of [x=>x.posterior_vectors[0][0]="-1/1",x=>x.posterior_vectors[1]=["0/1"]]){
   const z=v.posteriorSixJetBundles(simple,circle);change(z);let bad=false;try{u.projectDifferenceBundles(z,circle);}catch{bad=true;}if(!bad)throw Error("Invalid vector posterior accepted");rejected++;
