@@ -1,0 +1,80 @@
+{
+  "schema": "q151-native-intermediate-authentic-lower-pair-v1",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "alpha_deg": 90,
+  "scale": "H150",
+  "original_source_sha": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "original_run": "46931697963",
+  "original_case": "fold-a90-K25",
+  "original_archive_id": 15667028418,
+  "source_sections": 1261,
+  "restored_after_first_pass": 1272,
+  "local_attempt": 2,
+  "local_invocation_sha256": "d602b2e7b4a332022634e30da96424f64931270993a700b638f962e6010d5bdb",
+  "phase_orbit_enrichment_deg": 15,
+  "checkpoint_signature": "e16c6686387666b29c45",
+  "true_hessian_lower_side_roots": [
+    {
+      "order": 1302,
+      "key": [
+        0.01856723826,
+        0.901596377956,
+        true
+      ],
+      "file": "b276d05428cd67d86c40757a.npz",
+      "sha256": "ae5042e081ffd1bfa76ac142bee12b9a3cb653ad24d148e3ef9494aa48575353",
+      "state": {
+        "C_mm": 8.094014174504924,
+        "C_over_C0": 0.9015963779556948,
+        "amplitude_reaction_N": -1.407718023056723e-08,
+        "radial_stiffness_N_per_mm": -0.00014397116558484413,
+        "projected_gradient": 2.1990654031455376e-08,
+        "constraint_residual_mm": 4.549997279925306e-17,
+        "hessian_min": 0.024146116170292782,
+        "hessian_max": 25.998133155338877,
+        "negative_modes": 0,
+        "total_J": 4.881009837995615e-06,
+        "membrane_J": 3.693083591737407e-07,
+        "bending_J": 4.511701478821874e-06,
+        "mid_abs": 0.00010295097601286993,
+        "surface_abs": 0.00032656613988983006,
+        "rms_distance_B_mm": 3.291960108847675,
+        "stationary": true
+      }
+    },
+    {
+      "order": 1314,
+      "key": [
+        0.01856723826,
+        0.931664602439,
+        true
+      ],
+      "file": "7def279bf7ed2e07e0d4b42e.npz",
+      "sha256": "b3a3cbfb1bd7c62fea24cff897b8ab321aa4d58871df9c976ab7f0a14a19fb23",
+      "state": {
+        "C_mm": 8.363949415061569,
+        "C_over_C0": 0.9316646024388026,
+        "amplitude_reaction_N": 1.6590508895380685e-07,
+        "radial_stiffness_N_per_mm": 0.00017869095206179963,
+        "projected_gradient": 6.299840016144508e-08,
+        "constraint_residual_mm": 3.552713678800501e-15,
+        "hessian_min": 0.02322519096119613,
+        "hessian_max": 26.64503647873523,
+        "negative_modes": 0,
+        "total_J": 4.879072692363742e-06,
+        "membrane_J": 2.2310943468730355e-07,
+        "bending_J": 4.655963257676439e-06,
+        "mid_abs": 8.249038130215836e-05,
+        "surface_abs": 0.00031906634843642946,
+        "rms_distance_B_mm": 3.409070983339411,
+        "stationary": true
+      }
+    }
+  ],
+  "scope": "Two local-continuation lower-thickness roots from signed true-tangent states. The upper-thickness bounded scan, independent integration and adjacent-space convergence are separate gates."
+}

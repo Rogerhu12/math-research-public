@@ -1,0 +1,1291 @@
+{
+  "schema": "q151-read-only-workflow-census-v2",
+  "repository": "Rogerhu12/math-research-public",
+  "workflow": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+  "observed_utc": "2026-12-03 01:27:30 UTC",
+  "since": "2026-12-02T15:50:00Z",
+  "reader_sha256": "767a9d2e11f7c0e21c68d2877ade0e8d14f045e41acc6cb65a227dbdb68574be",
+  "counts": {
+    "runs": 16,
+    "jobs": 107
+  },
+  "run_numbers_contiguous": true,
+  "runs": [
+    {
+      "number": 1,
+      "id": 46921753317,
+      "source_sha": "2dbfd5ae0002e0ccff069ff78026f31084988ea0",
+      "branch": "main",
+      "api_status": "completed",
+      "api_conclusion": "success",
+      "jobs": [
+        {
+          "id": 143604868128,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:01:55Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924784,
+          "name": "contact-h060-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:02:02Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924829,
+          "name": "contact-h060-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:02:02Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924832,
+          "name": "contact-h060-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:02:02Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924836,
+          "name": "fold-a90-K8",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:06:23Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924846,
+          "name": "contact-h060-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:02:02Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924849,
+          "name": "fold-a30-K8",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:05:08Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604924864,
+          "name": "fold-a45-K8",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:05:37Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143604925004,
+          "name": "fold-a60-K8",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:05:43Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 2,
+      "id": 46923338874,
+      "source_sha": "a067014248261f9946eefe80df18ff9eae04c6db",
+      "branch": "main",
+      "api_status": "completed",
+      "api_conclusion": "success",
+      "jobs": [
+        {
+          "id": 143610959496,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:12:31Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005418,
+          "name": "contact-h040-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:19:24Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005423,
+          "name": "contact-h040-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:19:13Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005429,
+          "name": "contact-h080-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:22:15Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005445,
+          "name": "fold-a30-K12",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:23:59Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005448,
+          "name": "contact-h020-compliant-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:12:38Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005451,
+          "name": "fold-a45-K12",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:24:54Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005468,
+          "name": "contact-h020-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:12:38Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005473,
+          "name": "contact-h020-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:12:39Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005480,
+          "name": "contact-h080-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:22:11Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005485,
+          "name": "contact-h040-fixed-free-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:18:54Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005488,
+          "name": "contact-h080-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:23:06Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005519,
+          "name": "contact-h080-fixed-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:22:27Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005522,
+          "name": "contact-h020-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:12:38Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611005600,
+          "name": "contact-h040-compliant-sync-L1",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:19:30Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611010438,
+          "name": "fold-a60-K12",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:25:43Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143611010500,
+          "name": "fold-a90-K12",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:26:04Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 3,
+      "id": 46926975423,
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143624442224,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:36:02Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525509,
+          "name": "contact-h060-fixed-sync-L2",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-02T16:36:09Z",
+          "solver_step": "failure",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525551,
+          "name": "contact-h060-compliant-sync-L2",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:36:09Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525560,
+          "name": "contact-h060-compliant-free-L2",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:36:09Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525592,
+          "name": "contact-h060-fixed-free-L2",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-02T16:36:09Z",
+          "solver_step": "failure",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525601,
+          "name": "contact-h040-fixed-free-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525628,
+          "name": "contact-h020-compliant-sync-L2",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-03T01:14:36Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143624525639,
+          "name": "contact-h040-fixed-sync-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525686,
+          "name": "contact-h020-fixed-free-L2",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-02T20:58:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143624525731,
+          "name": "contact-h020-compliant-free-L2",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:17:53Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143624525736,
+          "name": "contact-h040-compliant-sync-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525752,
+          "name": "contact-h080-fixed-free-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525791,
+          "name": "contact-h040-compliant-free-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624525865,
+          "name": "contact-h020-fixed-sync-L2",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:33:04Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143624525872,
+          "name": "contact-h080-compliant-free-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624532151,
+          "name": "contact-h080-fixed-sync-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143624532480,
+          "name": "contact-h080-compliant-sync-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T16:36:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 4,
+      "id": 46929352562,
+      "source_sha": "2e724039dce343088c7143df50bb82fa41b6a650",
+      "branch": "main",
+      "api_status": "completed",
+      "api_conclusion": "success",
+      "jobs": [
+        {
+          "id": 143633290439,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:54:41Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143634809387,
+          "name": "free-paths-checkpoint-reader-smoke",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T16:57:56Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 5,
+      "id": 46931697963,
+      "source_sha": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143641784013,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T17:32:59Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649482947,
+          "name": "free-all-H150-h060-K17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T18:23:44Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649482965,
+          "name": "free-all-H150-h020-K17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T22:43:18Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649482994,
+          "name": "free-all-H150-h060-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649482999,
+          "name": "fold-a90-K17M7",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T18:24:07Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483006,
+          "name": "free-all-H150-h010-K17",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T20:18:13Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483014,
+          "name": "free-all-H150-h080-K17",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483022,
+          "name": "fold-a90-K21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T18:15:37Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483033,
+          "name": "free-all-H150-h040-K17",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:32:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143649483041,
+          "name": "fold-a90-K25",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-02T18:23:09Z",
+          "solver_step": "failure",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483052,
+          "name": "free-all-D150-h060-K17",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483056,
+          "name": "free-all-H150-h080-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483076,
+          "name": "free-all-H150-h020-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483082,
+          "name": "free-all-H150-h010-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649483176,
+          "name": "free-all-H150-h040-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649484461,
+          "name": "fold-a30-K21",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649484502,
+          "name": "free-all-D150-h060-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649484543,
+          "name": "fold-a45-K21",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649484581,
+          "name": "fold-a30-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649484623,
+          "name": "fold-a45-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649485575,
+          "name": "fold-a60-K21",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649485594,
+          "name": "fold-a60-K25",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143649485764,
+          "name": "free-angular-h010-a45-a90-K25M7",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T17:33:09Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 6,
+      "id": 46935118573,
+      "source_sha": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143654549155,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T19:08:15Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700934466,
+          "name": "audit-contact-stagger-Q2",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T21:41:40Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700934510,
+          "name": "free-cycle-H150-h010-K17-family5",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T19:08:21Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700934572,
+          "name": "free-cycle-H150-h060-K17-family5",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T19:08:21Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700934594,
+          "name": "contact-h060-compliant-free-family5-probe",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T21:37:21Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700934617,
+          "name": "contact-h060-fixed-free-family5-probe",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T21:53:46Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143700935072,
+          "name": "contact-h020-fixed-free-family5-probe",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T22:14:53Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 7,
+      "id": 46952928086,
+      "source_sha": "962901340a7da212ebacab5407f33eb48e245873",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143719045707,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:14:24Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143863877429,
+          "name": "rules-refresh",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:14:29Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 8,
+      "id": 46953509948,
+      "source_sha": "ec322244797d24ce08ba07fecd62ff6b347c6af8",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143721194408,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:22:23Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143868362695,
+          "name": "yaw-h060-compliant-sync-L2",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:22:28Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143868362955,
+          "name": "readback-h060-compliant-sync-L2-n48-96",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:22:28Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 9,
+      "id": 46957360340,
+      "source_sha": "9128d0484613d67251596bd28d8040bcc888f9ef",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143735332248,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:26:12Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870463995,
+          "name": "yaw-formula-python-check",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464018,
+          "name": "H060-K17-r96-phase-frozen-corrections",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464019,
+          "name": "render-H060-K17-provisional-free-paths",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464031,
+          "name": "validate-grid-transfer-nested-smoke",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464046,
+          "name": "yaw-relax-h060-compliant-sync-L2-90-smoke",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464084,
+          "name": "natural-horizontal-escape-four-thicknesses",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464129,
+          "name": "H060-K17-r96-fixed-frozen-corrections",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143870464147,
+          "name": "material-release-L1-recovery",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:26:17Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 10,
+      "id": 46960928130,
+      "source_sha": "d8fce4dce6a9a3093fc83fe2d9fc30ba77ff7826",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143748415060,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T00:05:07Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143890800841,
+          "name": "fixed-thickness-H150-K17-a30-a90-half",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:05:16Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143890800908,
+          "name": "audit-free-H060-K17-quadrature-axes",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:05:16Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 11,
+      "id": 46964176139,
+      "source_sha": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+      "branch": "astra-4fe8b2c7-analytic-frame-lock-and-rational-interface",
+      "api_status": "completed",
+      "api_conclusion": "success",
+      "jobs": [
+        {
+          "id": 143760299098,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T22:06:30Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143823605943,
+          "name": "fixed-thickness-H150-K17-a30-a90-half",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:14:30Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143823606082,
+          "name": "audit-free-H060-K17-quadrature-axes",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:27:42Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 12,
+      "id": 46978155586,
+      "source_sha": "adc76289a94a96450ba356c700ade0ec2e60caf8",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143811393843,
+          "name": "plan",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T21:47:34Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 13,
+      "id": 46979218720,
+      "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "branch": "astra-4fe8b2c7-true-graft-and-actual-ports",
+      "api_status": "in_progress",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143815234270,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T21:55:35Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143816586032,
+          "name": "resume-contact-h060-fixed-sync-L2",
+          "status": "in_progress",
+          "conclusion": null,
+          "started_at": "2026-12-02T23:13:40Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": [
+            "Run the requested shell calculation"
+          ]
+        },
+        {
+          "id": 143816586070,
+          "name": "audit-frozen-fold-a90-K21",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T00:02:01Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143816586122,
+          "name": "resume-contact-h060-fixed-free-L2",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:53:09Z",
+          "solver_step": "success",
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 14,
+      "id": 46979793964,
+      "source_sha": "bbace8f92bd9bd7523cf9f1bff3203117b667051",
+      "branch": "main",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143817327885,
+          "name": "plan",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-02T21:56:50Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 15,
+      "id": 46980273054,
+      "source_sha": "d31f753e597af910462f432a9ab6fa67366099b1",
+      "branch": "astra-4fe8b2c7-true-graft-and-actual-ports",
+      "api_status": "queued",
+      "api_conclusion": null,
+      "jobs": [
+        {
+          "id": 143819093087,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-03T00:15:47Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143896199497,
+          "name": "read-F90-feasible-H060-K17",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:15:53Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143896199665,
+          "name": "audit-K21-fold-Schur-sensitivity",
+          "status": "queued",
+          "conclusion": null,
+          "started_at": "2026-12-03T00:15:53Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    },
+    {
+      "number": 16,
+      "id": 46987557311,
+      "source_sha": "95d06d11185b4ee47606d0374b18ce6e6ad624c6",
+      "branch": "astra-4fe8b2c7-hourly-arm-20261202-2138",
+      "api_status": "completed",
+      "api_conclusion": "failure",
+      "jobs": [
+        {
+          "id": 143845344474,
+          "name": "plan",
+          "status": "completed",
+          "conclusion": "success",
+          "started_at": "2026-12-02T23:28:57Z",
+          "solver_step": null,
+          "publication_only_failure": false,
+          "active_steps": []
+        },
+        {
+          "id": 143871957979,
+          "name": "audit-K21-fold-Schur-sensitivity",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T00:24:30Z",
+          "solver_step": "success",
+          "publication_only_failure": true,
+          "active_steps": []
+        },
+        {
+          "id": 143871958059,
+          "name": "read-F90-feasible-H060-K17",
+          "status": "completed",
+          "conclusion": "failure",
+          "started_at": "2026-12-03T00:05:29Z",
+          "solver_step": "success",
+          "publication_only_failure": true,
+          "active_steps": []
+        }
+      ],
+      "artifacts": null,
+      "artifact_read_status": "not included in this offline snapshot"
+    }
+  ],
+  "cancellations_performed": [],
+  "scope": "Read-only scheduling evidence. A solver step marked success is not a numerical convergence certificate. Artifact listing does not verify artifact contents. Run status may lag job status."
+}

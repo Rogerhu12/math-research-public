@@ -1,0 +1,186 @@
+{
+  "schema": "q151-contact-phase-halfstep-plan-v2",
+  "scope": "Representation and adjoint tests on a common shell discretization. Future correction selections are metadata only.",
+  "origin_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+  "common_grid": [
+    8,
+    64
+  ],
+  "K": 6,
+  "M": 4,
+  "h_mm": 0.6,
+  "relative_tolerance": 1e-7,
+  "old_snapshot_spacing_deg": 5,
+  "new_snapshot_spacing_deg": 2.5,
+  "heldout_angles_deg": [
+    1.25,
+    11.25,
+    31.25,
+    46.25,
+    61.25,
+    88.75,
+    103.75,
+    128.75,
+    151.25,
+    176.25
+  ],
+  "probe_q_fractions": [
+    0.013,
+    0.227,
+    0.613,
+    0.911
+  ],
+  "probe_u_rad": [
+    0.071,
+    0.517,
+    1.901,
+    3.271,
+    5.922
+  ],
+  "residual_cutoffs_relative_to_max_raw_midpoint": [
+    0,
+    1e-14,
+    1e-12,
+    1e-10,
+    1e-9,
+    1e-8,
+    1e-7,
+    0.000001,
+    0.00001
+  ],
+  "script_sha256": {
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "phase_enrichment_4f20805d.py": "0e2cd8530e81b9a6e2d97a71d04963cc303351b7ce1e589a962aa1b5b5bd6858",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5"
+  },
+  "upstream_geometry_imports_sha256": {
+    "smallcut_c2_representative.py": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
+    "smallcut_center_lift.py": "fa748d2b9459db8e66f708d4dabbf813519faa296354585d32f8aa411fcc93c3",
+    "resume_a1252693/geometry/phase_mesh.py": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+    "resume_605683e0/q20/regular_closed_mesh.py": "bf7ad8ac40efeeb3b6c6f643c1e99034b7950b352dfb612f2bc692801de3157a",
+    "resume_605683e0/q20/regular_tensor_cap.py": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
+    "resume_605683e0/q20/regular_tensor_certificate.py": "8142ea166aabd611ae57c533e88b3ffe77ce4416c1c5b80a1c63b514a94a9fda",
+    "resume_605683e0/q20/regular_cap_certify.py": "8e004b1d6c066446eb245e97ce514ad2b64804f3941f88e446f6fedc1e3abd7b",
+    "resume_605683e0/q20/regular_cap_darboux.py": "8c27c52795663b56f2e6c737bb551dbf81c1b40d4ca63e3fb99f2a8c0493f0a6",
+    "resume_605683e0/q20/new_metric_cut.py": "74b026fdbfb0e7697c4aaf5f8b2b828ee00c7dbaecdf170599b86991d2af338b",
+    "resume_605683e0/q20/new_metric_dn.py": "76a7265e3d942f542b659504be66bada933b2c539d5c8118b1989f3331deac57",
+    "resume_605683e0/q20/resume.py": "732b1cc170e1a0932c059984b3fdfd43c3613c1e1cfeeb0f47ebd78e0126d54a",
+    "resume_605683e0/q20/metric_384.py": "3f26033f1e44126d06f23ba869e1160322a2e4ac119738feb825fac53532c666",
+    "geometry_605683e0_cone/full_branch.py": "684abcf138448ace0f93830fa9d95aa525303ff964ea1877206584264c914c22",
+    "geometry_605683e0_cone/physical_worker.py": "59668f4318fb3048db63095e5517bf1cdd7a02da362cef9891de9f92c89d8435"
+  },
+  "input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "future_physical_probes": [
+    {
+      "case": "contact-h060-fixed-free-family5-probe",
+      "parent": {
+        "run_id": "46935118573",
+        "case": "contact-h060-fixed-free-family5-probe",
+        "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+        "run_receipt": "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json",
+        "receipt_sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712",
+        "cycle_sha256": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f",
+        "states_npz_sha256": "f8fe4370882187353e4b5449c07c306c80bbb7647cac3ea689e7f578f48f3e32",
+        "inputs_sha256": {
+          "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+          "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+          "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+          "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+        },
+        "artifact_id": 15659181387,
+        "advertised_zip_sha256": "f4bbafdb395d17e6565e891ad4706d0692bcbcce15481eee643c4d4350744490"
+      },
+      "indices": [
+        9,
+        30,
+        48,
+        62
+      ],
+      "release_source_indices": [
+        9,
+        27
+      ],
+      "release_hands": [
+        "waist",
+        "polar"
+      ],
+      "requirements": "Only after representation gates: verify original NPZ and individual fields, preserve original controls and loads, compare relative force, torque, energy, both face extrema, phase and pad geometry at these specific states. Repeat each selected release with its actual lab pose and identify reseeded releases separately."
+    },
+    {
+      "case": "contact-h060-compliant-free-family5-probe",
+      "parent": {
+        "run_id": "46935118573",
+        "case": "contact-h060-compliant-free-family5-probe",
+        "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+        "run_receipt": "results/runs/46935118573/extension-1-contact-h060-compliant-free-family5-probe/run.json",
+        "receipt_sha256": "91b7eab07fe2badd344c72eaa39096962bdccadd8e26fd94d73f40e502f23842",
+        "cycle_sha256": "b0914a1488513a0c610576bf8e7800d2d04397a491edadc35684ebc16e0a1cf3",
+        "states_npz_sha256": "9c55b035b6c5455fe3ddc30775a264fee4be5695c80f708657ffa1f4be6eaf83",
+        "inputs_sha256": {
+          "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+          "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+          "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+          "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+        },
+        "artifact_id": 15657208426,
+        "advertised_zip_sha256": "1f10d30a331763e4b285cab6ccd7f7e4907529e87fc1ed6868e0c60ac9d90e0e"
+      },
+      "indices": [
+        9,
+        25,
+        63
+      ],
+      "release_source_indices": [
+        9,
+        63
+      ],
+      "release_hands": [
+        "waist",
+        "polar"
+      ],
+      "requirements": "Only after representation gates: verify original NPZ and individual fields, preserve original controls and loads, compare relative force, torque, energy, both face extrema, phase and pad geometry at these specific states. Repeat each selected release with its actual lab pose and identify reseeded releases separately."
+    },
+    {
+      "case": "contact-h020-fixed-free-family5-probe",
+      "parent": {
+        "run_id": "46935118573",
+        "case": "contact-h020-fixed-free-family5-probe",
+        "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+        "run_receipt": "results/runs/46935118573/extension-1-contact-h020-fixed-free-family5-probe/run.json",
+        "receipt_sha256": "f5bdbdaf632febf80572f8f758ea593f3022df4693bf041f273db0312cb3d895",
+        "cycle_sha256": "77e856149a6fbc1de2b54a46ff5d80491cb89a9eb9acc448b6889e1859107ef5",
+        "states_npz_sha256": "d05dd87c7232414688314f3c539d0fa094904d8f525379977b2f9e90a17189b1",
+        "inputs_sha256": {
+          "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+          "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+          "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+          "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+        },
+        "artifact_id": 15661873759,
+        "advertised_zip_sha256": "5e2b66128a74114e68a2e324c7af7da460329dc1bf4e8910b5b5f358d03b4c00"
+      },
+      "indices": [
+        9,
+        26,
+        31,
+        63
+      ],
+      "release_source_indices": [
+        9,
+        63
+      ],
+      "release_hands": [
+        "waist",
+        "polar"
+      ],
+      "requirements": "Only after representation gates: verify original NPZ and individual fields, preserve original controls and loads, compare relative force, torque, energy, both face extrema, phase and pad geometry at these specific states. Repeat each selected release with its actual lab pose and identify reseeded releases separately."
+    }
+  ]
+}

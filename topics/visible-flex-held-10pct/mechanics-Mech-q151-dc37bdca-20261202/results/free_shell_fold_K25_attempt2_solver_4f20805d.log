@@ -1,0 +1,3 @@
+restored 1272 fixed sections on (64, 128, 25, 5)
+fold alpha=90 grid=(64, 128, 25, 5) samples=1296 h=0.018567238 C/C0=0.90159772
+fold alpha=90 grid=(64, 128, 25, 5) samples=1320 h=0.018942334 C/C0=0.91709287

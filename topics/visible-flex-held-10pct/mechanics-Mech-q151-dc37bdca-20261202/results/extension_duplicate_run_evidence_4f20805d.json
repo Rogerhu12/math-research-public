@@ -1,0 +1,237 @@
+{
+  "schema": "q151-redundant-actions-evidence-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "observed_utc": "2026-12-03 01:27:30 UTC",
+  "scope": "Read-only evidence for a later queue cleanup. No cancellation was performed. Re-read current run/job status immediately before any cancellation.",
+  "ready": [
+    {
+      "queued_run_id": 46960928130,
+      "queued_source_commit": "d8fce4dce6a9a3093fc83fe2d9fc30ba77ff7826",
+      "queued_jobs": [
+        {
+          "id": 143890800841,
+          "name": "fixed-thickness-H150-K17-a30-a90-half",
+          "observed_status": "queued"
+        },
+        {
+          "id": 143890800908,
+          "name": "audit-free-H060-K17-quadrature-axes",
+          "observed_status": "queued"
+        }
+      ],
+      "completed_run_id": 46964176139,
+      "completed_source_commit": "09e6893bacc299c5c81cf4b5252a1a06ebbf2c68",
+      "identical_request_git_blob": "8013f9e2bb7bb764db20463b153e9acdd82de588",
+      "identical_workflow_git_blob": "0326137512296e04cacd8a96d5c3763d21348b35",
+      "identical_requirements_git_blob": "d0d5038ae858fcd25056258499c2da896b008630",
+      "dependency_closure": {
+        "starting_modules": [
+          "free_fixed_thickness_4f20805d",
+          "amplitude_quadrature_axes_4f20805d",
+          "recover_inputs"
+        ],
+        "closure": {
+          "recover_inputs": {
+            "a": "ca3004ef433da46fbe8685cc583bce28fbe6e90a",
+            "b": "ca3004ef433da46fbe8685cc583bce28fbe6e90a",
+            "local": "ca3004ef433da46fbe8685cc583bce28fbe6e90a"
+          },
+          "amplitude_quadrature_axes_4f20805d": {
+            "a": "3ca645bae2304fb0e726b6d5e3872d2e77ee9243",
+            "b": "3ca645bae2304fb0e726b6d5e3872d2e77ee9243",
+            "local": "3ca645bae2304fb0e726b6d5e3872d2e77ee9243"
+          },
+          "free_shell_4f20805d": {
+            "a": "886ae41a921eea6181a789b16cbcc8b437d154a4",
+            "b": "886ae41a921eea6181a789b16cbcc8b437d154a4",
+            "local": "886ae41a921eea6181a789b16cbcc8b437d154a4"
+          },
+          "q151_geometry": {
+            "a": "45e6e938b9340a1ef8e659d4aa36ccf36161195c",
+            "b": "45e6e938b9340a1ef8e659d4aa36ccf36161195c",
+            "local": "45e6e938b9340a1ef8e659d4aa36ccf36161195c"
+          },
+          "ritz_tangent": {
+            "a": "5eb0efa45f77feecf5cec9c18cdbef4722ce73ec",
+            "b": "5eb0efa45f77feecf5cec9c18cdbef4722ce73ec",
+            "local": "5eb0efa45f77feecf5cec9c18cdbef4722ce73ec"
+          },
+          "q151_ritz": {
+            "a": "99ceb26d65d216a1514abf3181e69156e2e5cc76",
+            "b": "99ceb26d65d216a1514abf3181e69156e2e5cc76",
+            "local": "99ceb26d65d216a1514abf3181e69156e2e5cc76"
+          },
+          "free_paths_readback_4f20805d": {
+            "a": "cbaee9ae99339647ca11c79c3c3b933de0bfaa50",
+            "b": "cbaee9ae99339647ca11c79c3c3b933de0bfaa50",
+            "local": "cbaee9ae99339647ca11c79c3c3b933de0bfaa50"
+          },
+          "contact_readback_4f20805d": {
+            "a": "1e2e2e0addeb196bfe1f98bd989024ffc4af6552",
+            "b": "1e2e2e0addeb196bfe1f98bd989024ffc4af6552",
+            "local": "1e2e2e0addeb196bfe1f98bd989024ffc4af6552"
+          },
+          "stored_field_4f20805d": {
+            "a": "f56efa7b6374b22f4bd72a5641fa05d6e06095e0",
+            "b": "f56efa7b6374b22f4bd72a5641fa05d6e06095e0",
+            "local": "f56efa7b6374b22f4bd72a5641fa05d6e06095e0"
+          },
+          "phase_enrichment_4f20805d": {
+            "a": "c65cff1aef7516677b1d199ac3014be54c27b72a",
+            "b": "c65cff1aef7516677b1d199ac3014be54c27b72a",
+            "local": "c65cff1aef7516677b1d199ac3014be54c27b72a"
+          },
+          "amplitude_paths_4f20805d": {
+            "a": "d692af003b6319936ab6093ab1f46848f786f500",
+            "b": "d692af003b6319936ab6093ab1f46848f786f500",
+            "local": "d692af003b6319936ab6093ab1f46848f786f500"
+          },
+          "amplitude_grid_correct_4f20805d": {
+            "a": "4374a48dcec089f59b2c6e514a4f48eae50a89d3",
+            "b": "4374a48dcec089f59b2c6e514a4f48eae50a89d3",
+            "local": "4374a48dcec089f59b2c6e514a4f48eae50a89d3"
+          },
+          "amplitude_fold_readback_4f20805d": {
+            "a": "854af36c9eb89209d37398266a5046627694b251",
+            "b": "854af36c9eb89209d37398266a5046627694b251",
+            "local": "854af36c9eb89209d37398266a5046627694b251"
+          },
+          "free_fixed_thickness_4f20805d": {
+            "a": "7d3ef3ed83cd53c9757b9fd179648abe48d28648",
+            "b": "7d3ef3ed83cd53c9757b9fd179648abe48d28648",
+            "local": "7d3ef3ed83cd53c9757b9fd179648abe48d28648"
+          }
+        },
+        "all_equal_between_sources": true,
+        "local_content_matches_source": true
+      },
+      "external_geometry_identity": [
+        {
+          "path": "geometry_605683e0_cone",
+          "type": "tree",
+          "git_sha": "d4adaf73d103c4511831ebb7685f641b68bbaff9",
+          "equal_in_both_source_commits": true
+        },
+        {
+          "path": "resume_605683e0",
+          "type": "tree",
+          "git_sha": "1200fbbaa65a483d0b4d78082fabdcb2b5d7f551",
+          "equal_in_both_source_commits": true
+        },
+        {
+          "path": "resume_a1252693",
+          "type": "tree",
+          "git_sha": "3d68bb5b56d3c1e01e6a341d32ec7d96aaa9f878",
+          "equal_in_both_source_commits": true
+        },
+        {
+          "path": "smallcut_c2_representative.py",
+          "type": "blob",
+          "git_sha": "9aa0fbc7e74a2cc2b28317f2a5c0e65c8c401f46",
+          "equal_in_both_source_commits": true
+        },
+        {
+          "path": "smallcut_center_lift.py",
+          "type": "blob",
+          "git_sha": "90da429ae37d835056d42ac469dd128c307902a4",
+          "equal_in_both_source_commits": true
+        }
+      ],
+      "durable_small_outputs": [
+        {
+          "path": "results/runs/46964176139/extension-1-fixed-thickness-H150-K17-a30-a90-half/output/fixed_thickness.json",
+          "commit": "e93588bc2de6e9895a6aee9be9e123b206d8e3d4",
+          "blob": "d6e7aa57e6b434dcafbaa5c3bee43cff54b8fa99",
+          "error": false,
+          "bytes": 11722
+        },
+        {
+          "path": "results/runs/46964176139/extension-1-audit-free-H060-K17-quadrature-axes/output/separated_quadrature.json",
+          "commit": "e93588bc2de6e9895a6aee9be9e123b206d8e3d4",
+          "blob": "6ca78868e743511d010cfcf3570bcbd72d47caf6",
+          "error": false,
+          "bytes": 28014
+        }
+      ],
+      "completed_receipts": [
+        {
+          "path": "results/runs/46964176139/extension-1-fixed-thickness-H150-K17-a30-a90-half/run.json",
+          "git_blob": "3aa891f8e35fb7c5609a5f670dd56952599d4d12",
+          "solver_step": "success",
+          "script_sha256": "3f6d94a7ad6d72dc9bc53d9529959a0963a3c5d02622b3a2e946658a852e2d8d",
+          "output_json_sha256": "d90ef8e1e57c92ff4f9c52da24849e5c0e5f92a91036fca86e4c0d48e82374cb"
+        },
+        {
+          "path": "results/runs/46964176139/extension-1-audit-free-H060-K17-quadrature-axes/run.json",
+          "git_blob": "2b24872a06ed5f9eac6244bb26408c38f0c46817",
+          "solver_step": "success",
+          "script_sha256": "1a2d85ec509ffa1a8fdec482f86d7edfb3ae993048d0166c9ef8843f142c949d",
+          "output_json_sha256": "84c057f7bed070e2c9fdcdb82e75e13eb84bf3d7db74e3aa7c563b32fa9263da"
+        }
+      ],
+      "interpretation": "Both queued computations have an already completed execution with the same active request, workflow, pinned Python package requirements, 14-module local import closure and all workflow-mounted external geometry source subtrees. No independent spatial or stationarity gate is promoted by cancelling duplicate scheduling."
+    }
+  ],
+  "conditional": [
+    {
+      "run_ids": [
+        46979793964,
+        46980273054
+      ],
+      "queued_worker_ids": [
+        143896199497,
+        143896199665
+      ],
+      "completed_sibling": 46987557311,
+      "reason": "The Schur worker is identical. The later F90 worker includes the required correction, so this is supersession, not exact script identity. Both numerical steps and artifact preservation succeeded; only git publication failed.",
+      "durable_local_outputs": [
+        {
+          "path": "results/F90_fixed_path_4f20805d_summary.json",
+          "commit": "e93588bc2de6e9895a6aee9be9e123b206d8e3d4",
+          "blob": "78b00d6686c6d1052b532ebdc95dc77e115c7dbd",
+          "error": false,
+          "bytes": 14725
+        },
+        {
+          "path": "results/free_shell_fold_K21_schur_readback_4f20805d.json",
+          "commit": "e93588bc2de6e9895a6aee9be9e123b206d8e3d4",
+          "blob": "977ed8bfebc8823618c42c7da11465c51d99a176",
+          "error": false,
+          "bytes": 11548
+        }
+      ],
+      "additional_receipts_to_publish_before_cleanup": [
+        {
+          "path": "results/free_H060_F90_sibling_audit_4f20805d.json",
+          "detached_git_blob": "7be6d50aa0e2a310faa594faf3d8537abc248dbd"
+        },
+        {
+          "path": "results/free_shell_fold_K21_cloud_local_reproduction_4f20805d.json",
+          "detached_git_blob": "cc1e615c1fcd28354206ef67c36191d03f567595"
+        }
+      ],
+      "interpretation": "Keep until the corrected cloud outputs are linked durably to the published local results, and check the full requested job set again."
+    }
+  ],
+  "preserve": [
+    {
+      "run_id": 46978155586,
+      "reason": "Request duplicates 46979218720, but the unique fixed/sync continuation is still running there. Do not remove its fallback before completion and preservation."
+    },
+    {
+      "run_id": 46952928086,
+      "reason": "The rules-refresh job is not the completed local nine-check software suite."
+    },
+    {
+      "run_ids": [
+        46926975423,
+        46931697963,
+        46935118573,
+        46953509948,
+        46957360340
+      ],
+      "reason": "These still contain unique pending or active numerical work. No cancellation evidence was established here."
+    }
+  ],
+  "cancellations_performed": []
+}

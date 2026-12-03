@@ -1,0 +1,143 @@
+{
+  "schema": "q151-extension-workflow-census-delta-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "observed_utc": "2026-12-03 01:27:30 UTC",
+  "previous_census_git_blob": "bff47d9a06a5312914cc43282c01e8ad5fa5b83c",
+  "readme_git_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "source": "GitHub REST GET actions/runs pages 1 through 4, per_page=100; filtered workflow path. Then all 16 individual runs /jobs?per_page=100.",
+  "coverage": {
+    "run_numbers": [
+      1,
+      16
+    ],
+    "runs": 16,
+    "jobs": 107,
+    "new_run_ids": [],
+    "new_completed_physical_jobs": [],
+    "latest_run_id": 46987557311
+  },
+  "changes": [
+    {
+      "run_id": 46926975423,
+      "job_id": 143624525628,
+      "name": "contact-h020-compliant-sync-L2",
+      "previous": {
+        "status": "queued",
+        "conclusion": null
+      },
+      "current": {
+        "status": "in_progress",
+        "conclusion": null
+      },
+      "started_at": "2026-12-03T01:14:36Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-03T01:14:56Z"
+        }
+      ]
+    }
+  ],
+  "running": [
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "job_id": 143624525628,
+      "name": "contact-h020-compliant-sync-L2",
+      "started_at": "2026-12-03T01:14:36Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-03T01:14:56Z"
+        }
+      ]
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "job_id": 143624525686,
+      "name": "contact-h020-fixed-free-L2",
+      "started_at": "2026-12-02T20:58:17Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-02T20:58:40Z"
+        }
+      ]
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "job_id": 143624525731,
+      "name": "contact-h020-compliant-free-L2",
+      "started_at": "2026-12-03T00:17:53Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-03T00:18:15Z"
+        }
+      ]
+    },
+    {
+      "run_id": 46926975423,
+      "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "job_id": 143624525865,
+      "name": "contact-h020-fixed-sync-L2",
+      "started_at": "2026-12-03T00:33:04Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-03T00:33:27Z"
+        }
+      ]
+    },
+    {
+      "run_id": 46931697963,
+      "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "job_id": 143649483033,
+      "name": "free-all-H150-h040-K17",
+      "started_at": "2026-12-03T00:32:07Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-03T00:32:30Z"
+        }
+      ]
+    },
+    {
+      "run_id": 46979218720,
+      "source_commit": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "job_id": 143816586032,
+      "name": "resume-contact-h060-fixed-sync-L2",
+      "started_at": "2026-12-02T23:13:40Z",
+      "active_steps": [
+        {
+          "number": 6,
+          "name": "Run the requested shell calculation",
+          "started_at": "2026-12-02T23:14:11Z"
+        }
+      ]
+    }
+  ],
+  "caveats": [
+    "Run-level status can lag job status. No new numerical or convergence result is inferred from in-progress jobs.",
+    "No jobs were cancelled and no existing physical computation was relaunched.",
+    "Workflow-specific runs endpoint was rejected by the connector allowlist; repository runs pagination remained available."
+  ],
+  "executor_recovery": {
+    "pwd_command_succeeded_utc": "2026-12-03 01:25:26 UTC",
+    "missing": [
+      "/tmp/q151-public-worktree-4f20805d",
+      "/tmp/q151-thickness-triple-4f20805d"
+    ],
+    "checkpoint_directory_present": "/workspace/scratch/438838bad3b7/q151-amplitude-state-4f20805d",
+    "workspace_available_MB_reported": 391,
+    "tmp_available_GiB_reported": 4.1
+  }
+}

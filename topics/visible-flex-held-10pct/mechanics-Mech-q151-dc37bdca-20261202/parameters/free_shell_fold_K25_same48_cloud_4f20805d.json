@@ -1,0 +1,53 @@
+{
+  "schema": "q151-new-cloud-K25-same-quadrature-v1",
+  "purpose": "A fresh physical continuation from the authentic K21 center at the same radial and angular integration. Sets the original source and actual x identity explicitly. The five earlier local Newton outputs are interrupted diagnostics and are not claimed as restored by this job.",
+  "unchanged_solver_source": "31436b6aee6ded0389877eb5fade28266c60724d",
+  "unchanged_solver_blob": "ad25d147e4a52ddea9b001fd9b0d06ad0a9bff84",
+  "unchanged_solver_sha256": "15d63326d4f72df18c0cd415522628a051e5f13da02ee3987126ea8b6d602119",
+  "parent_x_sha256": "185d41a850ba51d5b82e2cd83047e56eb8444d87c9ff4076f7330c4205d89477",
+  "source_state_fold_sha256": "668f51f88ff7c061280ef79e34daba53fbbdaecf8ff79a36f58cbe9ac78afa32",
+  "reference_integration": [
+    48,
+    128
+  ],
+  "target_grid": [
+    48,
+    128,
+    25,
+    5
+  ],
+  "earlier_local_interrupted_prefix": {
+    "states": 5,
+    "signature": "adaab36f839ac40bc6d45e0d4ff5e1903fa3e0898f96418115e4055707a9a2e4",
+    "prefix_receipt_sha256": "e7b729b49926b061f4dea2d1cc436cdd70175176d4e1caa2f9199a39e2a6ad21",
+    "earlier_native_fold_complete": false,
+    "transported_here": false,
+    "restored_by_this_job": 0
+  },
+  "reproducible_job": {
+    "name": "fold-schur-a90-K25-q48",
+    "script": "amplitude_fold_newton_4f20805d.py",
+    "args": [
+      "--source",
+      "46931697963",
+      "fold-a90-K21",
+      "15653395019",
+      "fe0ea407e509a206a5af0f3fb96567e20ca4f65d2f74f631e84c33990e4e4312",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--grid",
+      "48,128,25,5",
+      "--fd-fraction",
+      ".001",
+      "--max-centers",
+      "8",
+      "--maxiter",
+      "650",
+      "--out",
+      "{out}"
+    ]
+  },
+  "acceptance": "Original material control, same angular carrier, transfer of six jets, native stationarity, two scales for Schur derivatives, real lower-thickness transverse Hessians and two radial roots, and bounded upper-thickness probes. Spatial-order and independent integration gates apply separately."
+}

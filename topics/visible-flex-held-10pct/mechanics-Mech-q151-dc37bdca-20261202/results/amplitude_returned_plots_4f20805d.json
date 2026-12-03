@@ -1,0 +1,72 @@
+{
+  "schema": "q151-signed-returned-plots-v1",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "source_run": "46931697963",
+  "inputs_sha256": {
+    "010": {
+      "run_receipt": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+      "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24.json": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+      "4f20805d-amplitude-H150-h0.1-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "dcb93ce38c8a12f2344a558c0a5c970dd9e2f1a956f74faa88238d6b48993843",
+      "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5.json": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+      "4f20805d-cycle-H150-h0.1-s48u128k17m5-step5-readback.csv": "c05d8771ae9391fe5aaf559b38fb4ce14c8ef297dbfbd1427c7088cde6b7adf3"
+    },
+    "020": {
+      "run_receipt": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+      "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24.json": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+      "4f20805d-amplitude-H150-h0.2-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "c1ee7a585459ca49f3d483c51eaff73cd397a56957238bc14df390ac6326c3b2",
+      "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5.json": "cd63f1f531499929b2e26f076f00438b05363cf27c9cf6c34752e75c617d81b6",
+      "4f20805d-cycle-H150-h0.2-s48u128k17m5-step5-readback.csv": "8e333283822890795467b65ba7862d948b34369b1150337680951d8165bf6187"
+    },
+    "060": {
+      "run_receipt": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+      "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+      "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "65bd6f70cfea5e212fe2a515e60dc73690ce47e20d34d6d49c728d9e2662139b",
+      "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+      "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5-readback.csv": "36e5c82fe365e69257214485f4753743648b887b39294939e4452a59b11f4142"
+    }
+  },
+  "plot_script_sha256": "1f656f18ee9a5fc6255281eff09077d88841608388dff5fd9fb0e6d2e6d4807c",
+  "loader_sha256": "a4b178b64cf2ed5fa0fd4e35b215d988a0a820e29493d966e30c142dd11ef952",
+  "tags": [
+    "010",
+    "020",
+    "060"
+  ],
+  "python": "3.12.16",
+  "matplotlib": "3.10.8",
+  "h020_summary_actual_node_replay": {
+    "node": "v24.22.3",
+    "parameter_sha256": "85a9c9395b75a6a606cae1574b72168c487543f81e7a31ffbaa0f92f6c82e204",
+    "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "output_sha256": {
+      "summary": "422861ff483a559f852441137939afb20d8be2ddc27d2a1fbeef8ba196ce4dca",
+      "states_csv": "5b5fb637defcad4bd200e8ee950ce8acf74e96cd006225d3ef4147d32c85a3ef"
+    },
+    "physical_solves": 0
+  },
+  "new_equilibrium_solves": 0,
+  "accepted_complete_physical_case": false,
+  "plotted_records": 972,
+  "files": {
+    "q151_amplitude_H150_h010_K17_4f20805d.png": {
+      "bytes": 184844,
+      "sha256": "a9168e70be7c44a2351c76b93dba1ef11b5746fb27786224ce1e52f5e7ddb7a2"
+    },
+    "q151_amplitude_H150_h020_K17_4f20805d.png": {
+      "bytes": 212228,
+      "sha256": "14bff6aeb2e8a73aed8f6dee06fd9a3ef711299b8af747610fa9e6f0366c445c"
+    },
+    "q151_amplitude_H150_h060_K17_4f20805d.png": {
+      "bytes": 179298,
+      "sha256": "b42bcaac163951011ad57a0a359faeb7144f0110a6f1fa2790f9de8e284b7031"
+    },
+    "q151_phase_only_returned_K17_4f20805d.png": {
+      "bytes": 115847,
+      "sha256": "42a57670b0d728f9595304871450bd800f671b35c843c211bf57b28596f99d50"
+    },
+    "amplitude_returned_plot_data_4f20805d.csv": {
+      "bytes": 176791,
+      "sha256": "a566fd21923e2ab5d435e22a4f635427a7ef839fab5fec06bbc98882ab3faf7f"
+    }
+  }
+}

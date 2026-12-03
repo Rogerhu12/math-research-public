@@ -1,0 +1,60 @@
+{
+  "schema": "q151-F90-sibling-fixed-field-audit-v2",
+  "cloud_run": 46987557311,
+  "cloud_attempt": 1,
+  "cloud_job": 143871958059,
+  "cloud_source_commit": "95d06d11185b4ee47606d0374b18ce6e6ad624c6",
+  "cloud_artifact_id": 15667959452,
+  "cloud_artifact_sha256": "77193286bd581f3d6bc83538d0d01cdea8af0e8cf464de0e02cbd1d8dd721640",
+  "cloud_json_sha256": "7966fbccf8b3b52b1cf7b0bd0349b6d5ac171e59175ae76a4bf4d8559dc4025d",
+  "local_json_sha256": "8b54ed5c682345e0ce69958634836b221b84222c9744acec9fae6cd5bee2d65b",
+  "cloud_reader_sha256": "39e44c52473b1b4117039e5b5f498f4f9e2d6851c8a3452f3c4e44163233c3a1",
+  "local_reader_sha256": "2089b5cbd2ab9d99dd419c06ccff3b9c55c3c3f8bc331c7676492f5a065742d7",
+  "source_parent_receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "signed_parent_count": 25,
+  "signed_parent_chain_and_coefficients_equal": true,
+  "cloud_area_block_hashes_verified": 186,
+  "area_blocks_matching_local_manifest": 170,
+  "comparison_dictionaries_equal": true,
+  "levels": [
+    {
+      "grid": [
+        48,
+        128,
+        0
+      ],
+      "segments_nodes_components": [
+        25,
+        17,
+        4
+      ],
+      "max_abs_sample_difference_J": 1.0842021724855044e-19,
+      "temporal_bounds_equal": true,
+      "M2_bounds_equal": true,
+      "minimum_area_ratios_equal": true
+    },
+    {
+      "grid": [
+        96,
+        256,
+        0
+      ],
+      "segments_nodes_components": [
+        25,
+        17,
+        4
+      ],
+      "max_abs_sample_difference_J": 2.168404344971009e-19,
+      "temporal_bounds_equal": true,
+      "M2_bounds_equal": true,
+      "minimum_area_ratios_equal": true
+    }
+  ],
+  "cloud_job_steps": {
+    "solve": "success",
+    "upload": "success",
+    "assemble_receipt": "success",
+    "publish_receipt": "failure"
+  },
+  "scope": "Two evaluations of the same 25 saved parents. Compare raw energy and derivative samples and continuous-t bounds; retain the original spatial gates."
+}

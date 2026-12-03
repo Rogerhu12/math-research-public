@@ -1321,6 +1321,50 @@
           "sha256": "91d070d0ad7bf2ca8f14e2da736d3b070f1f07adfd27b4b8f6cc1b58522aad6b"
         }
       ]
+    },
+    "returned_results_20261203_0133": {
+      "receipt": "results/extension_returned_results_0133_4f20805d.json",
+      "h020": {
+        "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+        "run_id": 46931697963,
+        "artifact_id": 15671016193,
+        "states": 324,
+        "fine_stationarity_pass": {
+          "amplitude": 4,
+          "cycle": 4
+        },
+        "all_gates_pass": {
+          "amplitude": 2,
+          "cycle": 4
+        },
+        "accepted": false
+      },
+      "fixed_free_L2": {
+        "run_id": 46979218720,
+        "artifact_id": 15670344876,
+        "loaded": 145,
+        "releases": 8,
+        "independent_combined_pass": {
+          "loaded": 41,
+          "releases": 8
+        },
+        "spectral_inconclusive": 8,
+        "accepted": false
+      },
+      "K25_original": {
+        "restored_states": 1333,
+        "original_cloud_states": 1261,
+        "local_new_states": 72,
+        "native_lower_pair_barrier_J": 1.93714563187e-09,
+        "remaining_upper_targets": 15,
+        "accepted_hc": false
+      },
+      "phase_representation": "results/contact_phase_nested_execution_4f20805d.json",
+      "phase_representation_accepted": false,
+      "plot_receipt": "results/amplitude_returned_plots_4f20805d.json",
+      "workflow_census": "results/extension_workflow_census_0133_4f20805d.json",
+      "batch12": "parameters/extension_jobs_4f20805d_twelfth.json",
+      "scope": "Actual recovered fields, unchanged-prefix checks, independent postprocessing and two pending necessary continuations. No newly accepted complete physical case."
     }
   }
 }

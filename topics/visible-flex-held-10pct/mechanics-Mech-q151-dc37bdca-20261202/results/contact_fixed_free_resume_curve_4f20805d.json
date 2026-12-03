@@ -1,0 +1,288 @@
+{
+  "scope": "Mean-held upper centroid and tilt, H150 h0.6 fixed waist separation, free lower end. Computed native curve; statewise convergence remains incomplete.",
+  "parent_run": "46926975423",
+  "parent_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "parent_case": "contact-h060-fixed-free-L2",
+  "parent_artifact_id": 15657932637,
+  "parent_zip_sha256": "d49b93fc55e39790692b8b640450b828daab0b7a892616af3b3cf384d23add27",
+  "parent_npz_sha256": "84f9cc6a516eaefc6d3a1d742764dad1056d2aeeab65fbcd11d9156af9256cab",
+  "unchanged_parent_rows": 129,
+  "child_run": "46979218720",
+  "child_attempt": "1",
+  "child_source": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+  "child_artifact_id": 15670344876,
+  "child_zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+  "child_receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+  "child_outputs_sha256": {
+    "contact_resume.json": "bbd34f2451f28758039e409915825dddd63809be7a13a205037c2d26a187bfd4",
+    "contact_resume_parent_replay.json": "566273dbabbc63f28d81212af5be041f180509d8596040ecadc8e45c58335c80",
+    "contact_run.json": "1d399a981700a714c0a4d711ef478aee01c98bbd672c48a11636e3ebfec7f1e9",
+    "cycle.json": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888",
+    "readback.csv": "f99057af15c8a31f36b392899657a0977c41af657d6b5ffcce32ddd21b9184ab",
+    "readback.json.gz": "5d20ea508186e0554b38ffdd759580e69fd61f22f81085650715f4d2e17014f4",
+    "states.npz": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d",
+    "trace.csv": "c267bfe626538f75f3ebc56197d9197acff923348d53376583f60ebcadcd0b7d"
+  },
+  "both_archives_raw_npy_per_archive": 11,
+  "actual_binary_reaudit_sha256": "52ade24ed427bb9c3916d82c37371089b9fabebccf83cbee740034f9c331fa3d",
+  "first_appended_index": 129,
+  "last_appended_index": 144,
+  "loaded": {
+    "count": 145,
+    "stationary": 145,
+    "independent_combined_2pct_pass": 41,
+    "native_spectra": {
+      "no_resolved_negative": 137,
+      "inconclusive": 8
+    }
+  },
+  "release": {
+    "count": 8,
+    "stationary": 8,
+    "independent_combined_2pct_pass": 8,
+    "native_spectra": {
+      "no_resolved_negative": 8
+    }
+  },
+  "original_inconclusive_indices": [
+    15,
+    21,
+    51,
+    57,
+    87,
+    93,
+    123
+  ],
+  "new_inconclusive_indices": [
+    129
+  ],
+  "verified_coefficient_readbacks": 153,
+  "complete_curve_accepted_at_2pct": false,
+  "native_loaded_peaks": {
+    "absolute_drive_torque_Nm": {
+      "value": 0.28240349549210403,
+      "index": 120,
+      "theta_deg": 119.99999999999999,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "potential_J": {
+      "value": 0.16834905085204996,
+      "index": 18,
+      "theta_deg": 90,
+      "direction": "increasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "membrane_J": {
+      "value": 0.0075391163625425205,
+      "index": 120,
+      "theta_deg": 119.99999999999999,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "bending_J": {
+      "value": 0.16707529401213259,
+      "index": 54,
+      "theta_deg": 270,
+      "direction": "increasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "outward_y_force_N": {
+      "value": 10.619695632891544,
+      "index": 120,
+      "theta_deg": 119.99999999999999,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "integrated_pressure_N": {
+      "value": 10.880126532224274,
+      "index": 120,
+      "theta_deg": 119.99999999999999,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "outer_max_abs_strain": {
+      "value": 0.009502046941863889,
+      "index": 19,
+      "theta_deg": 95,
+      "direction": "increasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "inner_max_abs_strain": {
+      "value": 0.009791129673918951,
+      "index": 120,
+      "theta_deg": 119.99999999999999,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    "phase_lag_abs_deg": {
+      "value": 28.810536209691634,
+      "index": 81,
+      "theta_deg": 315,
+      "direction": "decreasing",
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": false
+    }
+  },
+  "drive_work": {
+    "sweeps": {
+      "increasing": {
+        "steps": 72,
+        "work_J": 0.01401643719880373,
+        "delta_potential_J": 7.303448414076007e-16,
+        "max_abs_step_defect_J": 0.004600566022849473,
+        "work_minus_delta_J": 0.014016437198803
+      },
+      "decreasing": {
+        "steps": 72,
+        "work_J": 0.014016149088899489,
+        "delta_potential_J": 8.58383188747508e-18,
+        "max_abs_step_defect_J": 0.004600573807495661,
+        "work_minus_delta_J": 0.01401614908889948
+      }
+    },
+    "work_J": 0.02803258628770322,
+    "delta_potential_J": 7.3892867329507575e-16,
+    "work_minus_delta_J": 0.028032586287702478
+  },
+  "release_endpoints": [
+    {
+      "index": 0,
+      "source_index": 9,
+      "hand": "waist",
+      "theta_deg": 45,
+      "potential_J": 2.500618747924777e-15,
+      "contact_J": 0,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "body_amplitude_ratio": 1.000000023813651,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 1,
+      "source_index": 9,
+      "hand": "polar",
+      "theta_deg": 45,
+      "potential_J": 7.057280880446699e-15,
+      "contact_J": 0,
+      "translation_mm": [
+        -2.2482775403410726,
+        0.03807333099817673,
+        -0.0865483319491211
+      ],
+      "body_amplitude_ratio": 1.0000000395950106,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 2,
+      "source_index": 18,
+      "hand": "waist",
+      "theta_deg": 90,
+      "potential_J": 3.734357714262932e-14,
+      "contact_J": 0,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "body_amplitude_ratio": 1.000000018692414,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 3,
+      "source_index": 18,
+      "hand": "polar",
+      "theta_deg": 90,
+      "potential_J": 5.932181807316427e-14,
+      "contact_J": 0,
+      "translation_mm": [
+        -434.19879279794765,
+        2.173452426170594,
+        68.50140384537087
+      ],
+      "body_amplitude_ratio": 0.9999999267664674,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 4,
+      "source_index": 72,
+      "hand": "waist",
+      "theta_deg": 360,
+      "potential_J": 7.303356956583751e-16,
+      "contact_J": 0,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "body_amplitude_ratio": 0.9999999848808606,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 5,
+      "source_index": 72,
+      "hand": "polar",
+      "theta_deg": 360,
+      "potential_J": 7.303356956583751e-16,
+      "contact_J": 0,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "body_amplitude_ratio": 0.9999999848808606,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 6,
+      "source_index": 90,
+      "hand": "waist",
+      "theta_deg": 270,
+      "potential_J": 1.226966055273168e-14,
+      "contact_J": 0,
+      "translation_mm": [
+        0,
+        0,
+        0
+      ],
+      "body_amplitude_ratio": 0.9999999812242599,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    },
+    {
+      "index": 7,
+      "source_index": 90,
+      "hand": "polar",
+      "theta_deg": 270,
+      "potential_J": 8.570112424846224e-15,
+      "contact_J": 0,
+      "translation_mm": [
+        -458.65098061716924,
+        13.308745797315693,
+        -48.67928004629022
+      ],
+      "body_amplitude_ratio": 0.9999999827421666,
+      "native_spectrum": "no_resolved_negative",
+      "independent_combined_2pct": true
+    }
+  ],
+  "conventions": "Outward y is each pad’s outward laboratory-y force component. The scalar pressure integral, numerical pad overlap, and inward defect versus the fitted family have separate columns. Polar-release lab phase is omitted because pose is free. Zero-energy detached end positions are nonunique.",
+  "csv_sha256": "3552223357a6ad2f054e783ecf65ed9a79472cbc6a576e9c172fe73261070a69"
+}
