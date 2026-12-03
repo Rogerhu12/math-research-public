@@ -67,3 +67,6 @@
 
 
 - **已证明**：[R938 原始全宽腰的真实等距肩发展至 .18 并整体嵌入](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：计实际gate变差，线性加权梯度控制；另给可从6fd6残差验证的八侧继续条件。
+
+
+- **已证明**：[C² 嵌入下的三镜唯一腰圆作用与强 C² 相位连续](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：低正则等温结构、紧Möbius群和精确等距的Christoffel公式完成正则性；不升级一般非等距比较。
