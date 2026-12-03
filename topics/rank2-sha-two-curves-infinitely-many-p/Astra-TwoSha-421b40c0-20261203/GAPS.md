@@ -129,3 +129,6 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [R19](results/R19-mixed-miller-vector-with-a-nonzero-original-rank-zero-projection.md)在固定共同tame域中实际构造混合Miller列，使函数因子上的χ30003投影等于非零固定代数倍的原最小秩零列。g=f137 f219/f1²在D-primitive轨不全零，有限Vandermonde给一个固定偶次非零矩；分离各同源逆像极点后可保持simple poles与完整范数。此处没有丢掉角色投影：所得非零primitive常数由补投影在原点抵消。混合运算含普通傅里叶点乘和除法，尚未把两原Mellin的高阶条件传入该投影，因此主缺口不因这个非零固定源消失。
+
+
+[除Frobenius及5p窗口笔记](notes/divided-frobenius-and-the-fifth-multiple-window.md)区别于R12预定整A₀：最低log层除以p的Dwork校正可整，但保dZ/Z的真正形式Frobenius及原函数在更高次数失整，已给首项。原L₃在固定n≡p mod4分量整到5p−1恰等于原c_p∈p⁴；在此条件下5p系数估值精确−4。不能将这个有限窗口升级为g(p)/p→∞的整性。
