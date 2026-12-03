@@ -391,3 +391,9 @@
 
 [有向完整记录](notes/2026-12-03-directed-fixed-narrow-seam-exclusion.md)：f37d首run46996972455用14个真点/44次定址Gibbs，两组同柱真端点各独立满足10U<Dlower，故所有保持该两缝位置与切面的C²插值都不满足reach≥.1D。另两侧真横向K一阶跳跃有异号严格分离，排当前.03静态profile的完整纵移群。两个排除的范围明确：不排新外缝或移动图。完整actual报告ecf7cba6留存。
 
+
+
+### 正球盘开弧唯一性及真正完整非圆盘出口（2026-12-03）
+
+[cfc142完整证明](results/R938-open-arc-uniqueness-and-two-exact-annular-controls-for-the-whole-nonround-polar-rim.md)已root/cap/constructive逐式核，root直接核Alessandrini原文Theorem1.1。实际C²盘弱Codazzi产生C²严格凸势；两真rim开弧同L,M可减仿射后零梯度弱延拓，二维有界椭圆散度唯一延拓给全盘同一。因此开弧恒(L,M)只能整个单位球，mixed桥必须真正传播完整角剪切。新a=.9斜spindle目标有真实全盘±2/3正常管；球缝前两个固定脉冲对全部偶频完整匹L,M，保n和均值，逆具有1/k、1/k²界，完整Codazzi精确。余下中环非线性Gauss与真实全闭位置/厚度尚待解。
+
