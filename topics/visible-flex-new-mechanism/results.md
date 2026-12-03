@@ -502,3 +502,8 @@
 - 2026-12-03：[首joint全修改区后态](notes/2026-12-03-actual-joint-poststate-exposes-new-shoulder-curvature-short-chords-and-marked-second-modes.md)，38真二jet块和89,553,106有向对揭示六选点外的κ/弦恶化；同新H的J与双rim力已存，接全30145点共同优化，全部题标仍未过。
 
 - 2026-12-03：[同坡度坐标的凸两轴共同钟与精确端矩校正](results/R938-a-single-slope-coordinate-makes-both-clamped-mirror-shapes-convex-in-one-physical-clock.md)，含真端pℓ两jet、5/6矩开稠密满秩、全几何严格余量消费与旋转参考曲率门。另[条件第五四步实返](notes/2026-12-03-four-corrected-material-steps-from-the-actual-conditional-fifth-crossing.md)把最大腰窗降至+.000221966，III仍远非零。
+
+### 新负肩输入与真实直径的两项严格改进（2026-12-03）
+
+- [真实D下见证与最优三角窗](results/R938-the-measured-diameter-and-the-optimal-triangle-on-the-true-terminal-oval.md)：以 B=10/d₀（d₀为初态真实弦下见证）代通用5，并精确消去0<ω<1.1的三角宽度，必要窗为 pK/B−BT−(P+C+√(P(P+2C)))/2≤0。它适用于真终oval及连续正分支，前肩可混号；D上界不能拿来替代这项必要门。旧21f755末态与被拒it2全步的存档浮点值已分别给新窗>.0138/.0121，须区间包围才作单态严排。
+- [宽平滑腰仍有宏观标签差](results/R938-a-wider-smooth-waist-keeps-the-macroscopic-axis-gap-and-controls-its-high-angular-modes.md)：R=.31/b=.21保持，ε=.15时以核矩m₂≤73/449严证A−B>.9323>.93，低圆弧仍长于π/2。初始高角模包络按(4/15)^(m−1)降低；这仅给可更换的真初腰，不代完整负肩、同g收敛或全闭管。当前先看原ε=.04两新角层，不同时盲开第二套整PDE。
