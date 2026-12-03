@@ -64,10 +64,24 @@ def work(a,p,tmp):
             expected=p['completed_source']['manifest']
             require(len(raw)==expected['bytes'] and blob_sha1(raw)==expected['git_blob_sha1'] and
                     mf['script_sha256']==p['completed_source']['entry_sha256'] and
-                    mf['source_sha']==p['completed_source']['source_commit'] and mf['solver_step']=='failure',
+                    mf['source_sha']==p['completed_source']['source_commit'] and mf['solver_step']=='failure' and
+                    radial.sha(path)==expected['sha256'],
                     'Different signed completed-spectrum parent manifest')
         names=[n for n in mf['outputs'] if n.startswith(('tangents/','original_failure_receipts/')) or
                n in ('source.json','summary.json','recovery.json')]
+        # Failed atomic JSON writes leave named temporary text files in run.json.
+        # They are not physical arrays, signed canonical records or ZIP inputs.
+        # Exclude only the two exact, signed remnants of the original failure.
+        omitted={}
+        if not arg.resume:
+            for name,expected_temp in p['completed_source']['omitted_atomic_JSON_temporary_members'].items():
+                require(name in names and mf['outputs'][name]==expected_temp and
+                        name.startswith(('tangents/well30/G3/tmp','tangents/well30/G5/tmp')) and
+                        name.endswith('.tmp'), 'A named atomic JSON remnant changed')
+                omitted[name]=mf['outputs'][name]
+            names=[name for name in names if name not in omitted]
+        require(not any(name.endswith('.tmp') for name in names),
+                'An unregistered temporary file cannot be silently excluded')
         folder,proof=original.spectra.fetch_members(arg,source,names,temp)
         source_doc=json.loads((folder/'source.json').read_bytes())
         require(source_doc['contract']==signature==p['physical_source_contract'],
@@ -109,7 +123,9 @@ def work(a,p,tmp):
             copied+=1
         restore_audit.update(producer=source,manifest_sha256=radial.sha(path),
             manifest_git_blob_sha1=blob_sha1(raw),archive_receipt_sha256=proof['receipt_sha256'],
-            restored_members=len(names),copied_members=copied,hardlinked_immutable_arrays=linked)
+            restored_members=len(names),copied_members=copied,hardlinked_immutable_arrays=linked,
+            omitted_atomic_JSON_temporary_members=omitted,
+            canonical_records_and_numerical_array_members_excluded=0)
         radial.save(arg.out/'recovery.json',dict(
             recovery_plan_sha256=formal_plan_sha,recovery_script_sha256=formal_script_sha,
             recovery_module_sha256=radial.sha(Path(recovery.__file__)),

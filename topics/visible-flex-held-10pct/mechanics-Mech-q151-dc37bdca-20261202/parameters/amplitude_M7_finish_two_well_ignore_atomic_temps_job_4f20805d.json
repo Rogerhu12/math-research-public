@@ -1,0 +1,18 @@
+{
+  "name": "H060-M7-finish-two-well-JSON-ignore-signed-temporary-files",
+  "script": "amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json",
+    "--plan-sha",
+    "e097803cd05f75fef0aaaf4b36934c25e0d498b17080e551390f82107f4dbea2",
+    "--minutes",
+    "270"
+  ]
+}

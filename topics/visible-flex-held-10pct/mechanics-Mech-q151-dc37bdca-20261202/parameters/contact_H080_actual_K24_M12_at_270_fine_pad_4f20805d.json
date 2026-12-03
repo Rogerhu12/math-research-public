@@ -1,0 +1,83 @@
+{
+  "scope": "Correct the actual H.8 K24/M12 outgoing 270 degree two-spring equilibrium on the finer finger-pad quadrature with its signed shell space and source rule. Source-center retreat and displacement-space error have separate roles. Same-field fine-pad gradients are already archived; no new shell pass is needed at the original seed.",
+  "original": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+    "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+    "artifact_id": 15723762624,
+    "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+    "zip_bytes": 1333681
+  },
+  "anchor": {
+    "run": "47191054342",
+    "case": "contact-H080-compliant-free-270-K24-M8-to-M12",
+    "source_sha": "ed6927c738519820a4a5e6b411cbbebdbf52cab7",
+    "receipt_path": "results/runs/47191054342/extension-1-contact-H080-compliant-free-270-K24-M8-to-M12/run.json",
+    "receipt_sha256": "94cc614ec1b501508c9a5abc3bbf24b03d2b67785130c52028a9f251a43e46d0",
+    "artifact_id": 15772290280,
+    "zip_bytes": 41365657,
+    "zip_sha256": "b75925c6a569966173f38cb9a20b6c189177413045d82f70335c7035eeedb826",
+    "kind": "registered-angular-peak",
+    "h_mm": 0.8,
+    "index": 54,
+    "theta_deg": 270,
+    "direction": "increasing",
+    "producer_sha256": "65abf66f2ec2a7f99cf30020d27b79fd81a48aaceaab76b95c1035b1aa3c97b9",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "de27cf0adcb59723b700250c6ce56bf6b30eeb1c0f4e77976a79f69f6142f2b4",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "c73fe24a9ee7c8708060a92500633936bfc357fa3726c2afd177c16b8a171f6d",
+    "endpoint": "completed/a8161bc63a3d855d1b6b7ee269315eeb639ec56022e804c8a169833ab96b620a.npz",
+    "endpoint_sha256": "a8161bc63a3d855d1b6b7ee269315eeb639ec56022e804c8a169833ab96b620a",
+    "x_sha256": "673cb51d607576c8a94a81094703edb3de108de9d86ac64fe6a2f975a1ae46cc",
+    "d_sha256": "a4e45b1ac85bd45b5cb04df2797ccc095fa55b945f08d5dc439eda4c87ed3d13",
+    "registered_parent_x_sha256": "c0adcbdd0153b345e44de15fe99555b133ac3c7b3e3638b8630cd33cfcaba1f2",
+    "registered_control": {
+      "K": 24,
+      "M": 12,
+      "theta_deg": 270,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "W_sha256": "e9e75531527555b68d7ea589955ca2119e8cac0d1a6fcfe56cc90318bc307c41",
+      "A_sha256": "9f83e96d4551201b24085dfb5ef4dede6bdc7a8326923c98c00efe2e898be87d"
+    },
+    "declared_spectrum": {
+      "dimension": 1811,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0005512873463517841,
+      "tolerance": 0.0002,
+      "projected_inf": 0.000003512614174638884
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 256,
+    "original_source": {
+      "run": "46926975423",
+      "case": "contact-h080-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+      "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+      "artifact_id": 15723762624,
+      "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+      "zip_bytes": 1333681
+    }
+  },
+  "loader_sha256": "ff1c7704c61595a9e029bf38a6fc38ef389d9d68277b60a0656e199c0695de94",
+  "pad_same_field_sha256": "82b174391fba088b6ec2fdb429305d37e4399089bf498cdf2372e1fe9dd8be07",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "fine_source": "g5t512",
+  "fine_quadrature_projected_inf": 0.015240647498831805,
+  "initial_pad_travel_gradient_sha256": "faf433406a49d1e4cd6c3d817ea885e294eed94d7a689a3373565587dd18693b",
+  "initial_pad_shell_gradient_sha256": "a527b90bcd0451b01a28fb66b258dd5958437c5ae176a0df5f360c95f5a637f1",
+  "initial_projected_sha256": "1c24868f5f37c1c4e95ff2bac43ece8faae4f0e3b344b1345347a5155a64a8ce"
+}

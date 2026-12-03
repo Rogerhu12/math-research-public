@@ -1,0 +1,162 @@
+{
+  "producer": {
+    "run": "47168598134",
+    "case": "H060-actual-L2-return-135-to-zero-and-three-meetings",
+    "job": 144475538934,
+    "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings",
+    "previous_path": "results/runs/47161130215/extension-1-H060-true-L2-decreasing-phase-actual180-to135",
+    "source_revision": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "script_sha256": "bf5a3f7ebb6145a54bf411ce734f38ad5be4cd122dc69bf51d7755b0400e7fa3",
+    "manifest_sha256": "cb3f5f7450536198452163deb395b6046249d06497ee940c79f9e71f6172c8b2",
+    "artifact": 15770168072,
+    "archive_bytes": 1188557,
+    "zip_sha256": "6d11678430cba58be97258793d64e5397a0df925ae15d91e1f91e5b869c9acfd"
+  },
+  "actual_true_135": {
+    "member": "points/return_a135/states/364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98.npz",
+    "x_sha256": "364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98",
+    "npz_sha256": "d07c8f7c4cea4f832d47f58e2a2c14173a5f773904defbb3d762c93643f990c6",
+    "iteration": 36
+  },
+  "actual_true_180": {
+    "member": "points/forward_a180/states/b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a.npz",
+    "x_sha256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+    "npz_sha256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+    "iteration": 12
+  },
+  "final_0_x_sha256": "f7842c3dd90d0bbe9cdeb6168e6fcc5a16d29df4af38951e248dc4270d1c3f74",
+  "measured_positive_and_decreasing_angles": [
+    37,
+    37
+  ],
+  "new_returning_history_positions": 27,
+  "return_continuation_counts": {
+    "same_zero_field": 18,
+    "corrected_from_actual_previous": 9
+  },
+  "return_residual_counts": {
+    "G3": 27,
+    "G5": 27
+  },
+  "maximum_return_residual_inf": {
+    "G3": 0.0000018807499437567111,
+    "G5": 0.0000018807542626890075
+  },
+  "return_130_to_zero_maximum_registered_gap_to_outgoing_G5": {
+    "degree": 15,
+    "RMS_mm": 3.59255608899933e-7
+  },
+  "three_actual_outgoing_G5_shape_joins": {
+    "20": {
+      "from_A_x": "8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35",
+      "from_low_x": "6aaddd072762c9eff2385b24a721b05a004eb7c95634437674311f594835efe8",
+      "registered_RMS_mm": 5.242425466651236e-7,
+      "ratio_to_incoming_shape_step": 8.171621998833524e-7
+    },
+    "25": {
+      "from_A_x": "2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be",
+      "from_low_x": "fcf0f20a5778ccffb8779db428efc8f74c496c9923c89f8faf4b445487f22df8",
+      "registered_RMS_mm": 2.388955440277761e-7,
+      "ratio_to_incoming_shape_step": 3.881083963502591e-7
+    },
+    "30": {
+      "from_A_x": "4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7",
+      "from_low_x": "f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb",
+      "registered_RMS_mm": 6.149340791043718e-7,
+      "ratio_to_incoming_shape_step": 0.0000010102171201090425
+    }
+  },
+  "signed_work_by_direction": {
+    "outgoing": {
+      "trapezoidal_5deg_J": 1.118610165932142e-8,
+      "delta_U_J": 1.6632107118817211e-15,
+      "work_minus_delta_U_J": 1.1186099996110708e-8,
+      "sum_absolute_sampled_work_J": 0.08661479601157238
+    },
+    "returning": {
+      "trapezoidal_5deg_J": -5.473710296046569e-8,
+      "delta_U_J": 3.350335651823424e-24,
+      "work_minus_delta_U_J": -5.4737102960465696e-8,
+      "sum_absolute_sampled_work_J": 0.08661483794872173
+    }
+  },
+  "complete_5degree_work_J": -4.355100129497132e-8,
+  "final_minus_initial_potential_J": 1.6632107152320568e-15,
+  "complete_5degree_work_minus_potential_J": -4.355100295818203e-8,
+  "fixed_history_trapezoid_subsampling": {
+    "outgoing": {
+      "trapezoidal_10deg_subsample_J": 9.978253022457917e-9,
+      "largest_local_subsampling_differences": [
+        {
+          "angle_interval_deg": [
+            40,
+            50
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0011414308308971579
+        },
+        {
+          "angle_interval_deg": [
+            130,
+            140
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0011414306391819642
+        },
+        {
+          "angle_interval_deg": [
+            170,
+            180
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0007394735814487575
+        }
+      ]
+    },
+    "returning": {
+      "trapezoidal_10deg_subsample_J": -5.5865739299366945e-8,
+      "largest_local_subsampling_differences": [
+        {
+          "angle_interval_deg": [
+            140,
+            130
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0011414300421553494
+        },
+        {
+          "angle_interval_deg": [
+            50,
+            40
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0011414300160999134
+        },
+        {
+          "angle_interval_deg": [
+            10,
+            0
+          ],
+          "absolute_10deg_minus_two_5deg_work_J": 0.0007394741642778322
+        }
+      ]
+    }
+  },
+  "complete_10degree_subsample_minus_5degree_J": -2.3364849757647604e-9,
+  "relative_integral_difference_to_abs_5degree": 0.05364939739521835,
+  "maximum_same_angle_differences": {
+    "C_mm": 0.000001096786689025464,
+    "S_mm": 8.881784197001252e-15,
+    "total_J": 7.400330348517059e-14,
+    "membrane_J": 2.3756121932897584e-9,
+    "bending_J": 2.3755381897694328e-9,
+    "torque_Nm": 4.550282480808576e-7,
+    "quadrature_mid_abs": 2.874173134735647e-9,
+    "quadrature_exterior_abs": 2.110193769288421e-9,
+    "quadrature_interior_abs": 1.8046009784156852e-9
+  },
+  "actual_74point_table_sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00",
+  "figure": {
+    "path": "results/runs/47168598134/extension-1-H060-actual-L2-return-135-to-zero-and-three-meetings/output/actual_H060_L2_5deg_phase_cycle.png",
+    "sha256": "339a9c5c56d6d46df07379e446f76a513e23b55489434f77773e9d9d3ccb9094",
+    "bytes": 125258
+  },
+  "measured_angular_step_convergence": false,
+  "complete_deformed_stability_or_other_displacement_space_verified": false,
+  "archived_binary_fields_reopened_by_this_reducer": false
+}

@@ -1,0 +1,17 @@
+{
+  "operation": "M7_angular",
+  "expected_points": 3,
+  "producers": [
+    {
+      "run": 47191054342,
+      "job": 144556450714,
+      "case": "H060-three-actual-M7-fields-G5-angular-128-to256",
+      "path": "results/runs/47191054342/extension-1-H060-three-actual-M7-fields-G5-angular-128-to256",
+      "source_revision": "ed6927c738519820a4a5e6b411cbbebdbf52cab7",
+      "script_sha256": "58a821c02fb9514a09245b111677e1b80fe275c77d494907ac28eab5fa9f013c",
+      "artifact": 15772071131,
+      "ZIP_SHA256": "082e6b3b21f4472a3e0b2ac4641cab71684956009778a5f6f921f33091828836",
+      "run_sha256": "bba16ca51a00fd73f6faefd6f2edbc50a1afc489d232056a9ec0f3c49a4b8c27"
+    }
+  ]
+}

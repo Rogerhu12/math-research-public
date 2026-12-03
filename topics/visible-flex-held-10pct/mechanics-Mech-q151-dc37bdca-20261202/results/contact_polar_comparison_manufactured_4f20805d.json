@@ -1,0 +1,153 @@
+{
+  "schema": "q151-local-polar-operator-manufactured-check-v1",
+  "source_sha256": {
+    "contact_polar_comparison_manufactured_4f20805d.py": "42f161c0dbd4e2157d163fd9b8b7b4d4bf01eace682953228891694438bc9431",
+    "contact_local_polar_field_comparison_4f20805d.py": "7aa3263f22ae99163baa48fe874986faa39cb9e596869847743181a50e6eadd9",
+    "contact_material_marker_disk_4f20805d.py": "01aadd491cb6da29455b5f5d0ab9af0d8b1c4d0785691647bbec8bd2371ae5d6",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+  },
+  "numpy_version": "2.3.5",
+  "material": {
+    "E_MPa": 1300.0,
+    "nu": 0.38,
+    "h_mm": 0.2
+  },
+  "sample": {
+    "meridian_edges": [
+      0.0,
+      0.13,
+      0.34,
+      0.62
+    ],
+    "gauss_order": 4,
+    "angular_nodes": 24,
+    "physical_sides": [
+      -1,
+      1
+    ]
+  },
+  "actual_directional_gradients_Nmm": [
+    0.851994588984437,
+    -0.06346417467033497
+  ],
+  "central_energy_derivatives": [
+    {
+      "step": 0.0002,
+      "directional_fd_Nmm": [
+        0.8519939483581096,
+        -0.06346243052055
+      ],
+      "relative_error": [
+        7.519136103835774e-07,
+        2.7482430741755912e-05
+      ]
+    },
+    {
+      "step": 0.0001,
+      "directional_fd_Nmm": [
+        0.8519944288280096,
+        -0.06346373863347354
+      ],
+      "relative_error": [
+        1.8797822136907772e-07,
+        6.870598470524892e-06
+      ]
+    },
+    {
+      "step": 5e-05,
+      "directional_fd_Nmm": [
+        0.8519945489469938,
+        -0.06346406566076768
+      ],
+      "relative_error": [
+        4.6992602731639314e-08,
+        1.7176551630237495e-06
+      ]
+    },
+    {
+      "step": 2.5e-05,
+      "directional_fd_Nmm": [
+        0.8519945789764449,
+        -0.06346414742286477
+      ],
+      "relative_error": [
+        1.1746544204749017e-08,
+        4.2933624108901705e-07
+      ]
+    },
+    {
+      "step": 1.25e-05,
+      "directional_fd_Nmm": [
+        0.8519945864809975,
+        -0.06346416786762177
+      ],
+      "relative_error": [
+        2.9383280118515435e-09,
+        1.071898158865675e-07
+      ]
+    },
+    {
+      "step": 6.25e-06,
+      "directional_fd_Nmm": [
+        0.8519945883500579,
+        -0.06346417298797036
+      ],
+      "relative_error": [
+        7.44581142890393e-10,
+        2.650888658796866e-08
+      ]
+    }
+  ],
+  "natural_membrane_bending_quadratics_Nmm": [
+    0.1768062445769275,
+    0.0004605489371720219
+  ],
+  "symmetric_energy_second_variations": [
+    {
+      "step": 0.01,
+      "quadratic_fd_membrane_bending_Nmm": [
+        0.1768062482636821,
+        0.00046054894609040125
+      ],
+      "relative_error": [
+        2.0851947875918855e-08,
+        1.936467247520347e-08
+      ]
+    },
+    {
+      "step": 0.005,
+      "quadratic_fd_membrane_bending_Nmm": [
+        0.17680624549862028,
+        0.000460548939401647
+      ],
+      "relative_error": [
+        5.21301032020174e-09,
+        4.841233770213007e-09
+      ]
+    },
+    {
+      "step": 0.0025,
+      "quadratic_fd_membrane_bending_Nmm": [
+        0.17680624480729787,
+        0.0004605489377289847
+      ],
+      "relative_error": [
+        1.3029537628999957e-09,
+        1.209345506130358e-09
+      ]
+    }
+  ],
+  "same_sixjet_field_maxima": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "raw_phase_weights": {
+    "phase_15": -0.3,
+    "phase_30": 0.8
+  },
+  "scope": "Constructed curved material patch with independent three- and four-coordinate displacement readers. No q151 equilibrium or material-pole geometric convergence is inferred."
+}

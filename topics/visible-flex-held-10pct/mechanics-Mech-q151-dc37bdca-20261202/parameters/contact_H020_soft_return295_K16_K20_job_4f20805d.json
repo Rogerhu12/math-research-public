@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_soft_return295_K16_K20_4f20805d.json",
+    "--plan-sha256",
+    "feabffb4ab34105c078bb3e81e12e5b8367f62b8d827e778705a8ca87e2a1dae",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H020-compliant-free-return295-K16-to-K20",
+  "script": "contact_thin_compliant_history_K16_K20_4f20805d.py"
+}
