@@ -12,6 +12,8 @@
 最近 R1809/R1810 改进的是限定分支内的计算，并未关闭上述全局量词。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1812](results/R1812-original-arithmetic-orbits-of-nonprincipal-Hecke-heads.md)由真实算术下降排d₊2下唯一二次剩余域的非主处。余零的两处一次因子保留：r_M=n时两个真实负乘子张满两处socle特征线，但这与共同首根仍相容，尚须原同一δ的完整下一位；不把首层独立当新非零值。
+
 [R1811](results/R1811-original-nonprincipal-period-head-rank-defect-and-Hecke-slope-budget.md)将共同首根在真实I/pI上的秩界扣去每个非主头的剩余次数；余一时全部小于1的特征值赋值只能同为1−1/t，余零时完整两周期乘积各自可除p。非主头须同时满足同一δ的两个完整读数；尚缺原指定Hecke谱或下一位的不相容性，主I支、全部G★与正p补仍保。
 
 [R1810](results/R1810-original-global-tame-parameter-exact-Cartier-kernel-and-fixed-trace.md)以原八分歧点和真正a_λ≡[λ] modp²、≡1 mod8(p+1)构造全域P，保完整μ_{p²−1}到q²；P=X+uX^q+vX^{q(p+1)−p}的全部角变化逐槽相消，第一角边界由同Δ₁消。双Cartier无全纯余项，原D_b支撑固定且P值零；所有极纤维的逆像求和经真实同源迹改为八固定点核。泛点W(Z)^{1/p}先严格相消成有理函数再施Cartier，原标记/逆Frobenius/末槽均保。实际窗只删A_T的p与q+p−1两槽；没有据运输或留数断定四c共同零已排。

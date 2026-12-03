@@ -1,5 +1,7 @@
 # 结论索引
 
+- **非主剩余头的算术轨道与两条实际 Hecke 特征线**：[R1812](results/R1812-original-arithmetic-orbits-of-nonprincipal-Hecke-heads.md)从原饱和whole的真实半线性下降及对偶相容性，证非主剩余次数f_j、轨长s须满足gcd(f_j,f/s)=1；原ζ₃使f偶，d₊2因此排除唯一二次剩余域非主处。r_M=n且两处一次非主时，原I/pI各分成x循环部与z的单头，Γ₋和真负period的实际乘子张满两处socle特征线（除固定有限p）。不把裸x,z宣为算术固定，不从两线独立断指定下一位非零。
+
 - **非主周期头的实际秩扣减与指定 Hecke 斜率预算**：[R1811](results/R1811-original-nonprincipal-period-head-rank-defect-and-Hecke-slope-budget.md)在原 I=(x,z) 格上由共同首根迫每个非主局部头的两个实际乘子同时入极大理想，得 rank(Γ₋|I/pI)≤d₊−Σf_j；指定泛特征值满足 Σ(1−v_pλ)₊≤该余秩。d₊2的余一支仅准一个共同低斜率1−1/t，余零支给Γ₋∈p(I:I)及两个完整周期乘积分别整除。非主两生成元读出同一δ的两条完整下一位，秩2f_j时对该局部因子充要。全GH、critical、双上尾和正p补保留，未证指定总值非零，主I支不外推。
 
 - **保完整tame标记的全域参数与固定分歧点Cartier迹**：[R1810](results/R1810-original-global-tame-parameter-exact-Cartier-kernel-and-fixed-trace.md)以原八分歧点和真正a_λ≡[λ] modp²、≡1 mod8(p+1)构造全域P，保完整μ_{p²−1}到q²；P=X+uX^q+vX^{q(p+1)−p}的全部角变化逐槽相消，第一角边界由同Δ₁消。双Cartier无全纯余项，原D_b支撑固定且P值零；所有极纤维的逆像求和经真实同源迹改为八固定点核。泛点W(Z)^{1/p}先严格相消成有理函数再施Cartier，原标记/逆Frobenius/末槽均保。实际窗只删A_T的p与q+p−1两槽；没有据运输或留数断定四c共同零已排。
