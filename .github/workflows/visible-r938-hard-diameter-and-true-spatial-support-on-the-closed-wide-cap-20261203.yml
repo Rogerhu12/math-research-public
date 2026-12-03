@@ -80,6 +80,7 @@ jobs:
           base=Path(os.environ['PROJECT']);config=base/os.environ['CFG'];cfg=json.loads(config.read_bytes())
           for p,sha,digest in cfg['sources']:
               raw=(base/p).read_bytes()
+              compile(raw,str(base/p),'exec')
               assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha and hashlib.sha256(raw).hexdigest()==digest
           out=Path('full-Cartesian');out.mkdir()
           tick=time.perf_counter_ns()
