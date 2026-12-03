@@ -1,0 +1,120 @@
+# The actual nonrotational spindle disk extends isometrically from circumference coefficient .21 to .75
+
+**已证明。** Keep the true nonrotational $h=.94$, $S=.35$ polar disk and the new full negative shoulder. Take polar height $H=1.218$. There is an exactly isometric $C^2$ enlargement of the upper disk from its original $p=.21$ to $p=.75$. It has the original material labels and both mirrors. Together with its reflected lower disk and the true waist/shoulders, the three retained pieces lie in $B(1.25)$ and have mutually disjoint, individually injective signed normal coordinates for $|d|\le .25$, with strict room. The unknown entire annulus now joins the shoulder ($p$ about $.82$) to this wide **noncircular** rim. Its two first fundamental forms, position, full frame, $C^2$ seams and every remaining ordered normal pair must still be paid on one closed surface. [Original spindle position](R938-three-genuinely-different-spatial-polar-caps-on-one-round-metric-and-their-complete-receiving-traces.md) · [True shoulder and allowable heights](R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)
+
+## Bounds on the actual circular material rim
+
+Use outward meridian arclength $t$ increasing from the north pole towards the waist, $T=X_t$, $e=X_u/p$ and the outward normal $N$, with positive curvature convention $dN$. Write $\ell=\langle dN(e),e\rangle$, $m=\langle dN(T),e\rangle$, $n=\langle dN(T),T\rangle$. Set $a=\sin r_b=.6$, $v=\cos r_b=.8$, $P=Sa=.21$, $x=\sin^2u$, $d^2=1-a^2x$, $b^2=1-h^2a^2x$ and $\varphi=\arg(v+ia\cos u)$. These symbols in this section refer to the original rim. In its two principal directions the normalized angular components have magnitude $v|\sin u|/d,|\cos u|/d$, and the first curvature is $b/(Shd)$, the second $hd/(Sb)$. With the sign of $T$ above, the true shear ratio is
+$$
+ \beta=\frac m\ell=-\frac{(1-h^2)v\sin u\cos u}{D},\qquad
+ D=h^2d^2\cos^2u+b^2v^2\sin^2u=h^2(1-a^2x)^2+v^2(1-h^2)x .
+$$
+In particular $D>.436$ and $|D_u|<.563$ by differentiating the right hand side. Thus $|\beta|<.107$, $|\beta_u|<(1-h^2)v[1/.436+.563/(2(.436)^2)]<.353$. In particular
+$$ v(1+\beta^2)-\beta_u>.44 .                                   \tag{1} $$
+
+In the first quadrant with $|\varphi|\le r_b<.644$ one has $\cos(\varphi/h)/\cos\varphi>.96$ and $\sin\varphi\le\sin(\varphi/h)\le(\sin\varphi)/h$. These follow from the decreasing cosine ratio, $\cos(r_b/h)>.768$, and concavity of sine. The signed fields elsewhere follow from the mirrors. The rim has $N_z=b\cos(\varphi/h)\le vb/d<.83$, $|X_h|\le Sr_b<.2254$, and $.065<H-X_z<.077$ since $d\cos\varphi=v$. Differentiating the actual height gives
+$$
+ -T_z=[h a v\sin^2u\cos(\varphi/h)+\cos u\sin(\varphi/h)]/d,
+ \qquad
+ e_z=\sin u[v\sin(\varphi/h)-ha\cos u\cos(\varphi/h)]/d .
+$$
+Using $d^2=\cos^2u+v^2\sin^2u$ gives $.541<-T_z<.639$ and $|e_z|<.062$; indeed the bounds on $-T_z$ are $a\min(1,.96h)$ and $a/h$, and $|e_z|\le av(1/h-.96h)|\sin u\cos u|/d^2$. Thus the slope and height comparisons below refer to the actual entire rim.
+
+## A common two-jet at the transition to zero curvature
+
+Let $\delta>0$ be sufficiently small, fixed once as part of the new material. Write $t=0$ at the original rim in this paragraph. On $0\le t\le\delta$ use $K=S^{-2}[1-\chi(t/\delta)]$ where $\chi$ is smooth, flat at the endpoints, $\chi(0)=0,\chi(1)=1$ and $0<\chi<1$ inside. Solve $p''=-Kp$, $p(0)=P,\ p'(0)=v$. Continue into the original disk on the left and linearly on the right. This is one smooth rotational metric. Starting with the original full periodic traces, advance
+$$
+ \ell_t=p^{-1}\{m_u+p'(n-\ell)\},\qquad
+ m_t=p^{-1}\{n_u-2p'm\},\qquad n=(K+m^2)/\ell .                 \tag{2}
+$$
+The sign convention on all three shape entries is the same, so the two Codazzi equations and Gauss give exactly (2).
+
+Here is the regularity point in using a short transition with a steep $K'$. The true rim data extend holomorphically to a complex $u$ strip where $\ell$ stays separated from zero. On a ball around these initial functions in the sup norm of the strip algebra, the undifferentiated rational functions in (2) are bounded and Lipschitz, uniformly for $0\le K\le S^{-2}$, $p$ bounded away from zero and $p'$ bounded. One angular derivative costs at most $1/(\rho-\rho')$ on a narrower strip. Subtracting the initial data gives zero initial value, the uniform one-strip-loss Lipschitz bound and the same bound on the forcing at zero. One may extend $K$ as a continuous function, constant on either side of its short changing interval, on a common small time interval, then solve the same scalar ODE for $p$ there. The real-time analytic-scale existence theorem therefore supplies a common positive time and a common bounded smaller strip, independent of $\delta$; it requires continuity in time and no bound on $K'$. On a further smaller strip (2) is uniformly bounded. Hence $(\ell,m)$ differ from the original rim by $O(\delta)$ there, also with any fixed number of real angular derivatives by Cauchy's inequality. This does not assert that $n$ stays close to its original value while $K$ changes. [Nishida, *Nonlinear Hyperbolic Equations and Related Topics in Fluid Dynamics*, Ch. III §2, Hypothesis 2.1 and Theorem 2.1, pp. 64–65](https://bibliotheque.imo.universite-paris-saclay.fr/media/filer_public/bb/b2/bbb2303a-1e17-4807-a319-290a5b030b2f/n_nishida-102.pdf#page=70)
+
+Develop the Gauss–Weingarten system from the original position and frame. The initial angular loop has trivial rigid holonomy as it is the actual closed donor; (2) makes the connection flat and retains this holonomy. Periodicity, both specified mirrors and the one fixed placement follow; the frame, position and their needed angular derivatives stay close to their original rim values. At $t=0$ the full original two-jet agrees. At each transition ring the true shape has positive eigenvalues for $K>0$ and is positive semidefinite at $K=0$. Uniformly it differs by $O(\delta)$ from the original matrix with just its radial diagonal entry replaced by $(K+m(0,u)^2)/\ell(0,u)$. That matrix lies between a positive semidefinite rank-one matrix and the original true positive matrix. The original principal curvatures are strictly below $3.68$; shrinking $\delta$ preserves a common bound $\kappa_*<3.69$ for the core and transition. In particular $1/\kappa_*>.27$.
+
+At the end set $\gamma=X(\delta,\cdot)$, $P_0=p(\delta)>.21$, $v_0=p'(\delta)>.798$, $\beta=m/\ell$ and $V=T-\beta e$. Shrink $\delta$ so that (1) stays positive throughout the transition, $|V_z|$ has the signed bounds $-.648<V_z<-.532$, $|V_h|<.856$, $N_z<.831$, $|\gamma_h|<.226$ and $.065<H-\gamma_z<.077$. These statements follow with strict room from the original bounds, $|V|^2=1+\beta^2$, and continuity.
+
+## The exact developed annulus
+
+Beyond this ring take $p=P_0+v_0 s$ where $s$ is outward meridian arclength from the end of the transition. The [marked cone transfer, R884 §1](R884-a-full-marked-cone-transfer-and-two-complete-shoulders.md), supplies a particularly simple exact continuation. In ruling coordinates put
+$$
+             X(\alpha,\sigma)=\gamma(\alpha)+\sigma V(\alpha),
+             \qquad \sigma\ge0 .
+$$
+Since $N_u=P_0(mT+\ell e)$, $N$ remains the normal on each line. In the frame $T,e$, $V_u=v_0\beta T+(v_0-\beta_u)e$. The two physical derivatives are the same linear combinations of this orthonormal pair as for rays issuing from a planar circle of radius $r_0=P_0/v_0$ at plane angle $v_0\alpha$, with initial vector $e_r-\beta e_\varphi$. Their full Gram matrices coincide. At material radius $\rho=p/v_0$ and material angle $u$ the explicit inversion is
+$$
+ \sigma={\rho^2-r_0^2\over r_0+\sqrt{(1+\beta^2)\rho^2-\beta^2 r_0^2}},
+ \qquad u=\alpha+v_0^{-1}\arg(r_0+\sigma-i\beta\sigma).
+$$
+The ruling Jacobian is $P_0+\sigma[v_0(1+\beta^2)-\beta_\alpha]>0$. At fixed $\alpha$ the developed radius has positive derivative at least one in $\sigma$ (differentiate its squared length). Consequently $0\le\sigma\le(p-P_0)/v_0$, and the angular change at fixed $p$ has positive derivative and winding one on the marked material circle. Its single inverse restores the true $u$. For all $p$ through $.75$, the three Gram entries in $(s,u)$ are exactly $(1,0,p^2)$. At $\sigma=0$ the circumferential and mixed shape entries are the prescribed $\ell,m$; the ruling kernel fixes the radial one to $m^2/\ell$, exactly the terminal value of (2). The first metric jets match; the position and frame match in the same marked chart. Hence the join is $C^2$ across its entire circle. All derivatives at $p=.75$ follow from these formulas. Toward the pole the arriving $p'$ is $-v_0$; reversing $T$ also reverses the mixed entry.
+
+## Global normals, including chords between the three parts of this larger disk
+
+Every transition ring has $N_z>0$ and $v(1+\beta^2)-\beta_u>0$ with $v=p'(t)$. In its normal sphere the tangent is proportional to $e+\beta T$, and its outward conormal is proportional to $V=T-\beta e$. Differentiating the tangent gives signed outward curvature numerator $\beta_u-v(1+\beta^2)<0$. The designation “outward” follows on the positive side because $N_t\cdot V=n-\beta m=K/\ell>0$. Gnomonic projection sends these normals to a strictly locally convex plane curve. Its tangent winding is one: at the original circle the positive Gauss map extends across the regular material disk and the derivative frames contract to one at the pole; the winding persists through the transition. Thus every such curve, including the limit ring at $\delta$, is a simple strictly convex boundary of a geodesically convex Gauss domain in the upper hemisphere. For any truncated disk ending before $\delta$, positivity of the interior Jacobian and degree one give one preimage per interior normal. This argument is the [convex Gauss-image proof](R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md) applied to the actual rim just verified.
+
+On each truncated disk the inverse Gauss map integrated along a short great circle therefore gives, for any points $A,B$,
+$$
+ (X_A-X_B)\cdot N_A\ \ge\ (1-N_A\cdot N_B)/\kappa_* .             \tag{3}
+$$
+This uses $S_{\rm shape}^{-1}\succeq\kappa_*^{-1}I$ and integration of the positive sine weight along the arc. Taking limits proves (3) also on the taper's final ring without an inverse of its rank-one shape operator. The final rim's Gauss domain contains all earlier normals by the positive outward speed, or by degree on the full disk interior and its final simple boundary. No interior normal lies on the final boundary since its Gauss map is open there. At each final rim normal $N_A$ the entire domain lies in $\{N:N\cdot V_A\le0\}$, the limiting inward side of the supporting great circle. Hence adding any nonnegative ruling lengths at $A$ or $B$ preserves (3): its left side gains $-\sigma_B V_B\cdot N_A\ge0$, and $V_A\cdot N_A=0$ whenever the first point is extended.
+
+For completeness, fix $r_1$ with $.25<r_1<1/\kappa_*$. The convex hull of all material $X_B-r_1N_B$ on the compact enlarged disk has $X_A-r_1 N_A$ as a support point with normal $N_A$ by (3). Its parallel body at radius $r_1$ contains the whole material image on its boundary with the prescribed normal. The convex core has unique metric projection; the elementary parallel-body nearest-point proof in the cited rolling-ball result gives injectivity of all its signed normals for $|d|<r_1$. There is also no multiple covering with the same normal: in the original disk and open taper the Gauss map is injective, the final Gauss boundary is simple, and a fixed boundary normal occurs on only one physical straight ruling, whose affine parameter is injective. Thus this is a statement for the **material fibers** of the entire enlarged disk, including the cap-to-ruling chords.
+
+## Diameter and separation at the wide receiving rim
+
+Fix $p\le .75$. Since $\sigma<.54/.798<.677$, the ruled positions satisfy
+$$
+ |X|^2 < (.226+.856\sigma)^2+(1.218-.065-.532\sigma)^2.
+$$
+The vertical coordinate is positive by the following lower bound. The displayed convex quadratic is below $1.25^2$ at both $0$ and $.677$. The core is in $B(1.241)$ by the original donor estimate; shrinking the taper places it inside $B(1.25)$ too. For every $|d|\le .25$ on a ruling, its entire signed offset has height
+$$
+       (X+dN)_z>1.218-.077-.648(.677)-.25(.831)>.494 .
+$$
+On the original core and taper the corresponding inequality follows already from their height $>1.218-.103$ and $|N_z|\le1$. All offset points of the new shoulders and the waist have $|z|\le.49$, and the reflected disk offsets land below $-.494$. All three individually controlled pieces are therefore disjoint for every combination of their normal parameters. The bounds are strict and the original shoulder has a strict individual margin, so they persist for some radius above $.25$. This does not include any chords to a yet unbuilt middle ring.
+
+A solver can now take the real rim at **any** $p\in[P_0,.75]$, its explicit developed two-jet in the original $u$, and its full cap fixed behind it. One sufficient new input freezes the chosen taper width, receiving $p=.75$, the resulting linear piece, polar height and the true left shoulder. The remaining transition has to turn the shoulder heading, recover this entire new rim with one physical bridge, maintain $B(1.25)$ and all remaining normal fibers, and have a common fixed metric under refinement. The old receiver at $.21$ remains available as a distinct design. Increasing the known isometric, thick region does not by itself solve the turn between its two prescribed spatial ends.
+
+## One free boundary function on exactly the same widened material
+
+The wide receiver can now vary as a genuine full disk with its ruled annulus. The cap does not have to keep the second form of the original $h=.94$ spindle. Here are the scope and the remaining boundary equation.
+
+Write $\sigma$ for the **unit** spherical metric on the core and use the convention of [the full-shear disk theorem, §§1–3](R938-the-full-shear-determines-the-positive-round-disk-and-its-largest-curvature-is-on-the-rim.md). Its inward mixed entry and tangential entry are $M=-S m$ and $L=S\ell$ with the outward $t$ and physical-length units in this paper. Let $M_*$ be the actual spindle value. For $k\ge4$, $0<\alpha<1$, all sufficiently close zero-mean, $\pi$-periodic real $M$ in $C^{k-2,\alpha}$ give complete positive disks on the same metric. Impose $M(-u)=-M(u)$ for the two marked meridian mirrors. The constant of its angular primitive $J$ is set by $\langle J\rangle=0$. In the gnomonic disk $q=\tan r_b$ the actual convex potential solves $\det D^2 H_c=(1+|x|^2)^{-2}$ and $(H_c)_\nu-H_c/q=-va J$ on the boundary. This normalization fixes the additive constant; half-turn evenness removes the two homogeneous linear potentials. The cited theorem proves invertibility from $C^{k,\alpha}$ half-turn-even potentials to $C^{k-2,\alpha}$ interior and $C^{k-1,\alpha}$ boundary data. Thus each such shear determines one $L=\mathcal L(M)$, and a physical immersion up to a single rigid motion. This is a neighborhood of an existing positive disk, not a claim at all shears.
+
+For the **same fixed taper** we use the smaller infinite-dimensional neighborhood of shears analytic in a common angular strip, small there: for some $\omega>0$ take the supremum of the $C^{k-2,\alpha}$ circle norms of $M(\cdot+z)-M_*(\cdot+z)$ for $|\operatorname{Im}z|<\omega$. The spindle data have such a strip. All these solutions have rim entries close on a slightly smaller common strip. To see it without assuming radial analyticity from real-time Hölder control, complexify the preceding elliptic implicit-function theorem. Its determinant map is polynomial, its boundary map linear, and its invertible derivative remains invertible on the complexified half-turn-even spaces. The unique local solution map is holomorphic. Use as boundary input the primitive of $M(u+z)$ for small complex $z$. For real $z$, rotation of the physical parameter disk rotates the normalized potential, since the disk and density are rotation invariant. Extracting the polar-frame traces at a fixed boundary point therefore agrees with angular translate for real $z$, and gives its holomorphic continuation for complex $z$. Real rotations are isometries on the underlying function spaces; rotate the base solution as well to get one common strip along the full circle. Odd reflection is required of the unshifted real shear only. Cauchy's estimate allows fixed extra angular derivatives by decreasing the strip. Applied to (2), the uniform strip and lower bound on $\ell$ give one sufficiently small fixed $\delta>0$ for this entire neighborhood. The Fredholm result alone on real Hölder data would not justify positive-curvature Cauchy evolution of arbitrary real Hölder traces.
+
+Take this one $\delta$ small enough and shrink the shear neighborhood. Every strict rim, Jacobian, height, curvature and Gauss-domain condition proved above persists. Initial full disks are $C^2$ close in a common world registration by frame development; use the same pole height and the two marked reflection planes. Equation (2) has uniform smaller-strip continuous dependence (equivalently apply the same analytic-scale iteration with these nearby initial data). In particular (3) is proved again on each whole truncated disk by the Gauss-domain argument, and hence holds for every pair on its own completed receiver. All these true receivers have the *same* prescribed $p(t)$ including the taper, slope and outer radius $.75$; $M$ is a shape parameter, not a change of material. A small change of height from $1.218$ can also be allowed within the strict spatial margins.
+
+Equivalently, suppose a proposed middle bridge supplies its two true shape entries at the wide rim in the original parameter and the prescribed meridian metric jets. On the analytic neighborhood in which the following inverse is regular, transfer the data backwards across the flat part by the same marked ruling formulas and backwards across (2) on the same taper. The flat transfer is invertible near this actual transfer: throughout its compact span the base radial branch, angular Jacobians and nonzero circumferential curvature have strict margins, including at both ends. The reverse analytic Cauchy step has the same one-strip estimates; one can reserve strips in advance and decrease $\delta$ once for both directions. Uniform angular analyticity and proximity of these incoming data, or independent justification of their reverse continuation, are genuine input conditions. Denote the two resulting unit-core traces by $(L_{\rm in},M_{\rm in})$. Within the stated neighborhood the entire remaining shape match on the core is **one scalar function equation**
+$$
+                         L_{\rm in}(u)=\mathcal L(M_{\rm in})(u)
+                         \qquad(0\le u<2\pi).
+$$
+The shear is already realized exactly by the complete solved disk. Its positive tangential entry and spherical Gauss equation fix the last normal entry. Agreement of the angular position/frame ODE after one rigid registration matches the entire rim, and uniqueness of the regular transfers preserves that registration on the wide end. A physical bridge anchored to the given shoulder must still realize an allowed global pose and height, and all of its own and cross-piece normal inequalities. This reduction removes the need to prescribe two independent angular shape functions from an arbitrarily frozen receiver. It does not prove the remaining function vanishes. The existence of a sufficiently small common taper width is analytical; a numerical implementation using a particular positive dyadic width must check that width and its actual traces.
+
+## A specified positive taper width for the reference spindle
+
+For the original $h=.94$ disk one can take exactly $\delta=2^{-38}$ in the preceding construction. This estimate, using the two reciprocal-shape variables, makes the reference input reproducible without a guess about the size of the analytic existence neighborhood. Other Robin caps on this particular width can be admitted by verifying the same strip and physical margins for their actual traces; the qualitative neighborhood argument above also permits choosing a smaller common width.
+
+Set $A=1/\ell,\ B=m/\ell$ in (2). Direct substitution gives
+$$
+ \begin{aligned}
+ p A_t&=B A_u-A B_u-v A(K A^2+B^2-1),\\
+ p B_t&=K A A_u+B B_u-v B(1+B^2+K A^2),\qquad v=p'.
+ \end{aligned}
+$$
+No reciprocal of an evolved shape variable occurs on the right. Initially $A_0=Shbd^3/D,\ B_0=\beta$. On $|\operatorname{Im}u|\le.08$ we have $|\sin u|,|\cos u|<1.004$. Both analytic square roots $d,b$ are the continuations of their positive real branches (the squared quantities stay in the right half-plane). The displayed polynomial for $D$ gives $|D_u|<1.91$ on that strip and $D>.436$ on the real circle, hence $|D|>.283$. The formulas give $|A_0|<2.2,\ |B_0|<.34$ on the strip.
+
+For two-sided complex Fourier coefficients set $\|f\|_\rho=\sum_j|\widehat f_j|e^{\rho|j|}$, $\Phi=\|A\|_\rho+\|B\|_\rho$, and let $\Psi$ denote the corresponding sum with an extra factor $|j|$. Parseval on both lines $\operatorname{Im}u=\pm.08$, then Cauchy–Schwarz with $\sum_{j\in\mathbb Z}e^{-.08|j|}=\coth(.04)$, imply $\Phi(0)<2.54\sqrt{2\coth(.04)}<18.1$ at width $.04$. On $[0,\delta]$, the scalar radial system with $0\le K<9$ has $p>.2,\ 0<v\le.8$; for instance the bootstrap $p\le.211$ costs at most $9(.211)\delta$ in $v$ and $.8\delta$ in $p$, which closes it. Use $\rho(t)=.04-1100t$. For the Fourier Galerkin equations contraction of projection in this norm, convolution, and the upper derivative of each absolute coefficient give, as long as $\Phi\le20$,
+$$
+ D^+\Phi\le [-1100+(1+9)\Phi/p]\Psi+5(\Phi+10\Phi^3)
+             \le -100\Psi+401000 .
+$$
+Indeed the transport products are bounded in sum by $(1+K)\Phi\Psi$ and the cubic terms by $(1+K)\Phi^3$. Since $18.1+401000\delta<20$, the bound closes independently of the truncation. On the smaller width $.02$, the loss of one angular derivative is $1/[e(\rho(t)-.02)]<20$, yielding $\|A_t\|_{.02}+\|B_t\|_{.02}<801000$. The uniform exponential coefficient tails and bounded time derivatives give a subsequential limit on a smaller strip; the convolution tails there converge absolutely, so the limit solves the equations and retains the original data. The analytic uniqueness above identifies the same reference solution. Equivalently one can apply these bounds on its initial analytic existence interval and continue by the same strip theorem. Lower semicontinuity gives the same integrated $.02$ estimate in the limit.
+
+In particular at every real angle throughout the taper,
+$$
+  |A-A_0|+|B-B_0|<3\cdot10^{-6},\qquad
+  |A_u-(A_0)_u|+|B_u-(B_0)_u|<5.5\cdot10^{-5}.
+$$
+For the second bound use the integrated $.02$ estimate $801000\delta$ and the derivative multiplier bound $1/(e\cdot .02)$. Since $A_0\ge1/3.68$, $\ell=1/A,\ m=B/A,\ n=KA+B^2/A$ differ from $1/A_0,\ B_0/A_0,\ KA_0+B_0^2/A_0$ by less than $.00005,.00002,.000031$, respectively. In particular all taper principal curvatures are below $3.681$, the positive outward margin (1) remains substantial, and the changes in $T,e,N$ from their initial values are individually at most $4\delta$ by the radial frame equations. The radial position change is at most $\delta$. These bounds preserve the declared strict estimates on $V_z,V_h,N_z,\gamma$ and both mirrors. At $K=0$ the genuine end data, not the unadvanced core data, are used by the ruled continuation. A numerical evaluator may use the separate normalized interval $[0,1]$ for $t/\delta$ so that the width does not disappear in the long annular grid. The bounds in this paragraph are mathematical enclosures for the reference input, not a report that a numerical endpoint file has already been returned.
