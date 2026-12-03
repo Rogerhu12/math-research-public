@@ -41,7 +41,8 @@
 | R15 | 原四角色Fay式含明确非零余项；在p≡−1 mod120012的真正Miller列上，原primitive零阶精确抵消rank0项 | 8bf9fabcb2f8be6b812ed42542deb028981aac12 |
 | R16 | 真正惰素中央块首位零时，下一位平方全为j²(A+Bj)²；或整块再升一位，或仅至多一个非零j再升 | 8ab744e31d091aa5a6549361879680f10da63020 |
 | R17 | 原p+1个惰素同源节点恰为固定周期B的首圈全部简单零点；给真实全条目求积及原微分乘子 | 116f087ce99659395db16e7ac50f6afaf34464c7 |
-| R18 | 全部大有理p在同一固定BU核、同一代数权及同一p−χ(p)个实际节点上有逐条目求积；两twist节点逐点兼容 | 本次提交 |
+| R18 | 全部大有理p在同一固定BU核、同一代数权及同一p−χ(p)个实际节点上有逐条目求积；两twist节点逐点兼容 | c29cc9b394fb15db450f47d233c70d79cea608de |
+| R19 | 两原标记函数构造固定混合Miller向量，其原χ30003投影为非零固定倍的最小秩零单位；未投影常数仍精确抵消 | 本次提交 |
 
 ## 正在研究的准确缺口
 
@@ -63,4 +64,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R18 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R19 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

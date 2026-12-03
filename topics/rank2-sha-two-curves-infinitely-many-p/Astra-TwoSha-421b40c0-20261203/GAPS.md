@@ -126,3 +126,6 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [R18](results/R18-one-fixed-quadrature-on-the-same-nodes-at-all-primes.md)将无条件逐条目公式扩展到普通分裂素的p−1条非坐标线。它们在共同实际étale商的fine chart上是U的首圈全部简单零点；互补period在外环为单位。故两类p统一用1/(BU)、同一代数权，且t=a³s使两条坏曲线和两条参考曲线真的共用节点。全局应用须固定有限标记共轭并证明相应det非零，再取域范数；未凭节点数得到主无限性。
+
+
+[R19](results/R19-mixed-miller-vector-with-a-nonzero-original-rank-zero-projection.md)在固定共同tame域中实际构造混合Miller列，使函数因子上的χ30003投影等于非零固定代数倍的原最小秩零列。g=f137 f219/f1²在D-primitive轨不全零，有限Vandermonde给一个固定偶次非零矩；分离各同源逆像极点后可保持simple poles与完整范数。此处没有丢掉角色投影：所得非零primitive常数由补投影在原点抵消。混合运算含普通傅里叶点乘和除法，尚未把两原Mellin的高阶条件传入该投影，因此主缺口不因这个非零固定源消失。

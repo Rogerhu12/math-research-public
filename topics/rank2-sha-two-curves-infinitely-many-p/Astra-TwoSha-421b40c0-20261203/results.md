@@ -39,3 +39,5 @@
 - [R17：原首层同源节点、周期零点与全条目求积](results/R17-actual-first-division-period-roots-and-entrywise-quadrature.md)。已证明。惰素全部p+1个实际节点是固定B的首圈简单零点；到明确约p²/2的次数有差在pO_K的逐条目求积，原λ_C和Fourier权也精确识别。无条件秩界本身不解决无限性。
 
 - [R18：全素、同一固定核与同一实际节点的求积](results/R18-one-fixed-quadrature-on-the-same-nodes-at-all-primes.md)。已证明。分裂的非坐标p线是U的首圈零点，与惰素B零点统一为核1/(BU)、权−χ(p)(1−z_C)、节点数p−χ(p)；两原twist经同一代数缩放逐点兼容。条件性的额外秩亏仍未证。
+
+- [R19：混合Miller向量的真正非零秩零特征投影](results/R19-mixed-miller-vector-with-a-nonzero-original-rank-zero-projection.md)。已证明。通过原g=f137 f219/f1²的固定偶次非零矩及分离极点同源差分，构造e_D U_h=c₀A_r U_fD，固定scalar非零；原primitive常数被补投影精确抵消。构造本身不传递两个原低阶Mellin坏条件。
