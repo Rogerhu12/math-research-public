@@ -1,0 +1,20 @@
+{
+  "name": "H060-actual-one-F5-to-fixed-canonical-material-F5-geometry",
+  "script": "amplitude_actual_canonical_F5_geometry_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_canonical_F5_geometry_4f20805d.json",
+    "--plan-sha",
+    "9db435907cce33a347bf19b5e14408dc3d848d4ec4a536f6ce0d4b726d9737f0",
+    "--minutes",
+    "270",
+    "--tile-rows",
+    "16"
+  ]
+}
