@@ -30,6 +30,8 @@ python "$reader" --levels G3-n128,G5-n128 --cache "$cache_dir" --grid-dir "$grid
   --resume-artifact-id "$resume_id" --resume-archive-sha256 "$resume_sha"
 ```
 
+若先前工件已经完成 128 个角向点，下一次可将上例的 `--levels` 改为 `G3-n256,G5-n256`，其余恢复参数指向该 128 点工件。脚本会从原 25 场重建两个旧级别的身份，核对既有累计量，仅积分所请求的 256 点规则。四级完成后自动写出两个角向与两个径向比较。
+
 进度 ZIP 已在本地时，可将 `--resume-artifact-id "$resume_id"` 换成 `--resume-archive "$resume_zip"`。
 
 与旧均匀规则在 96×256 的 F90 超额 +0.000058118684733099446 J 单列比较。接受的规定 F90 为 0.16874512124234298 J。首段需要检查 `first_link_end_components`、全部一阶导采样和连续时间包络，以及有限积分上界相对接受 F90 的有符号差。细级非零时逐点差除以细级绝对值，细级为零时列绝对差与细级曲线峰归一值。旧均匀读回的近零膜分量及首段导数失败记录保留在比较回执内。
