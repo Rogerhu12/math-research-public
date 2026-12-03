@@ -5,13 +5,11 @@
   "level": "P-F24-L12x16",
   "mode": "fold",
   "label": "fold-H150-a30-P-F24-L12x16-native-resumed",
-  "at_utc": "2026-12-03T04:36:46.904876+00:00",
-  "elapsed_s": 6556.544648114,
-  "process_returncode": null,
-  "output_lines": 783,
+  "at_utc": "2026-12-03T04:38:51.862648+00:00",
+  "elapsed_s": 6681.502421008,
+  "process_returncode": 3,
+  "output_lines": 785,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 32.06398105621338}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 33.60731339454651}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 33.70941758155823}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 35.57124400138855}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3500, \"states\": 1, \"elapsed_s\": 37.35912013053894}",
@@ -25,7 +23,9 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3500, \"states\": 1, \"elapsed_s\": 59.704463481903076}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 62.53001093864441}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 64.0718297958374}",
-    "{\"event\": \"native_polish\", \"iteration\": 2, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 268.03293466567993}"
+    "{\"event\": \"native_polish\", \"iteration\": 2, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 268.03293466567993}",
+    "{\"stage\": \"native_section\", \"index\": 27, \"h\": 0.12611157755747865, \"C\": 7.103011940384161, \"force\": 2.351816127561725e-05, \"K\": 9.825713347028552e-06}",
+    "{\"alpha_deg\": 30, \"status\": \"candidate_directional_jacobian_or_equilibrated_difference_unresolved\", \"h_mm\": 0.12606857755747866, \"C_mm\": 7.103011940384161, \"reason\": null}"
   ],
   "status": "progress only; not acceptance"
 }
