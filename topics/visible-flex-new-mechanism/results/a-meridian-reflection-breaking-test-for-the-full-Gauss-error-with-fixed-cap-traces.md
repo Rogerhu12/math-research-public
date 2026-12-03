@@ -49,4 +49,17 @@ The half turn can still remove the first spherical Robin harmonic. The upper and
 
 In the [free-meridian chart](a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md) the radius \(p\) is determined by the angular mean Gauss equation. Holding a shot's \(p\) fixed in (1) generally changes the angular mean by \(s^2\langle\det H(z)\rangle_u\), even when its starting mean Gauss error is exactly zero. Equation (1) includes that change in the full error. If the mean must remain exactly zero at every radius at fixed \(p\), the extra condition \(\langle\det H(z)\rangle_u(t)=0\) at every radius is necessary and sufficient for the perturbation of a mean-exact base. Reintegrating a moving meridian requires recomputing the actual new metric, its endpoint traces, sphere and remaining Gauss error. The fixed-metric quartic need not be the moving-meridian objective.
 
+The additional mean at fixed \(p\) has its own signed global identity. For one of the real amplitudes above put \(I_k(t)=\int_{-\infty}^t H_kB_k\). The real sine signs are \(\delta\ell_k=-(I_k-gB_k)\sin(ku)/(kp)\) and \(\delta n_k=B_k'\sin(ku)/(kp)\). Squaring and averaging gives
+\[
+ 2k^2p^2\langle\det H\rangle_u
+ =-I_k B_k'+gB_k B_k'-k^2B_k^2/p^2
+ =(-I_kB_k+gB_k^2/2)'+g'B_k^2/2.
+\]
+Different positive frequencies have zero angular cross average. Combining seed amplitudes at the same frequency first and integrating in \(t\) yields
+\[
+ \int p^2\langle\det H(z)\rangle_u\,dt
+ =\sum_{k>0}\frac{1}{4k^2}\int g' B_k^2\,dt .
+\]
+There are no endpoint terms by support. In particular, on a region where \(g'=(\log p)''\) is strictly of one sign, no nonzero combination supported there keeps the whole angular mean Gauss equation at fixed \(p\). This only constrains a *pure* antisymmetric correction of a mean-exact base. A simultaneous even correction at quadratic order, or a newly integrated meridian, changes the conclusion.
+
 This test can expose directions missed by a reflection-symmetric first derivative or rule out a prescribed finite search space at all amplitudes. It gives no quantitative closed reach, no bound on an unsampled supremum, and no existence statement for an exact closed carrier without the full equations and geometric checks.
