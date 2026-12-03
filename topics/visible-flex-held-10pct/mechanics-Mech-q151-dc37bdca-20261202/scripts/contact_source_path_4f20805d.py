@@ -31,7 +31,7 @@ def run(a):
           and method['stationarity']==2.e-5 and method['adjacent_relative_to_fine']==.02,
           'Unexpected source rule or physical acceptance')
     native,nx,nd,native_id=native_fields(plan,a.grid_dir/'parent-archives')
-    signed_terminal=start['kind'] in ('K20-terminal-30','K16-terminal-80')
+    signed_terminal=start['kind'] in ('K20-terminal-30','K16-terminal-80','K24-terminal-30','K20-terminal-80')
     if signed_terminal:
         from contact_held_signed_terminal_4f20805d import terminal,stability
         v=terminal(start,a.grid_dir/'parent-archives')
@@ -48,7 +48,8 @@ def run(a):
     previous_index=-1 if start_mode=='verified_natural_zero' else i0
     check(indices and len(set(indices))==len(indices) and all(0<=i<145 for i in [i0,*indices])
           and all(b==a0+1 for a0,b in zip([previous_index,*indices],indices))
-          and native['states'][i0]['theta_deg']==target['theta_deg'],'Expected forward continuation along the saved 0–360–0 sequence')
+          and np.deg2rad(native['states'][i0]['theta_deg'])==np.deg2rad(target['theta_deg']),
+          'Expected forward continuation along the saved 0–360–0 sequence at the signed hand angle')
     reg=json.loads(DEFAULT.read_bytes());manifest=BASE/reg['frozen_model_manifest']
     check(digest(manifest)==reg['frozen_model_manifest_sha256'],'Wrong original model manifest')
     orig=json.loads(manifest.read_bytes())
@@ -60,7 +61,8 @@ def run(a):
     def guard():
         if time.monotonic()>=deadline:raise TimeoutError('Saved accepted candidates and path nodes are resumable')
     receipt=dict(schema='q151-loaded-source-path-mixed-predictor-v1',plan_sha256=a.path_plan_sha256,algorithm_sha256=digest(alg),
-                 source_anchor=start,native=native_id,stage='signed-inputs',completed=[],driver_sha256=digest(__file__))
+                 source_anchor=start,native=native_id,native_seed_angle_deg=native['states'][i0]['theta_deg'],
+                 registered_operator_angle_deg=target['theta_deg'],stage='signed-inputs',completed=[],driver_sha256=digest(__file__))
     def flush():put(a.out/'source_path_summary.json',encoded(receipt))
     flush()
     with tempfile.TemporaryDirectory(prefix='q151-source-path-') as td:
@@ -83,7 +85,7 @@ def run(a):
             return ob
         sh12=make(12);ex12=Experiment(sh12,None,p)
         if signed_terminal:
-            check(p.h==.6 and p.gap=='fixed' and p.end=='free' and target['K'] in (16,20) and
+            check(p.h==.6 and p.gap=='fixed' and p.end=='free' and target['K'] in (16,20,24) and target['M']==8 and
                   v['physics']['geometry']==orig['source_fields_sha256'],'Wrong signed held chart or material surface')
             for basename,h in v['physics']['model'].items():
                 check(digest(frozen/basename)==h,'Different actual source coefficient implementation '+basename)
@@ -101,12 +103,19 @@ def run(a):
                   'Rebuilt physical patch or Koiter metric differs from its saved arrays')
             replay_spectrum=raw(A)==raw(frame['A']) and raw(H)==raw(frame['H0'])
             from contact_F15_ritz_order_map_4f20805d import coordinate_indices as adjacent
-            if target['K']==16:kept,_=adjacent(sh12,sh)
-            else:
-                mid=make(16)
-                first,_=adjacent(sh12,mid);second,_=adjacent(mid,sh)
-                kept=second[first];del mid
-            check(len(set(kept.tolist()))==sh12.size,'Incomplete K12 physical injection')
+            # Compose the literal coefficient restriction of each measured adjacent K order.
+            # Replaying a native candidate uses the original signed A/W; no projection or new old equilibrium.
+            previous=sh12;kept=np.arange(sh12.size)
+            for order in range(16,target['K']+1,4):
+                next_shell=sh if order==target['K'] else make(order)
+                step,_=adjacent(previous,next_shell)
+                kept=step[kept]
+                previous=next_shell
+            expected=(np.arange(sh.basis.size).reshape(sh.basis.shape)[:,:sh12.K,:].ravel())
+            expected=np.r_[expected,np.arange(sh.basis.size,sh.size)]
+            check(len(np.unique(kept))==sh12.size and np.array_equal(kept,expected),
+                  'Incomplete or reordered signed physical K12 injection')
+            del previous,next_shell
             def native_embedded(vv):return embed(vv,sh.size,kept)
         elif target['K']==12:
             sh,ex=sh12,ex12;A,W,H=ex.constraint_rows,frame['W'],sh.reference_stiffness()
