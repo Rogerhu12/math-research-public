@@ -59,3 +59,5 @@
 - 2026-12-04（台北）：R21经实际pull/rebase两次拒推重试后推8c136ae8cbbd68e501aa720f491013150ab8c936，规则差异空。R22根核同一Θ精确全矩形族、边行精度、绝对收敛Hecke种子、两方向必要收敛条件、固定外幂系数及真实R4子方阵的行单位/列阶乘/离块支付。直接归引#53 R8已证下界，不重复证明。
 
 - 2026-12-04（台北）：R22推7685d8dd1c9da13ed0f7feb1cd8a602fb98c0d5b。R23根审#53 R8的同参考sigma整缩放、两次真实Θ平移及移动A,B的两种误差界；大carry用Lucas/数位和支付，得到rank-zero参考精确2v(j!)。原R5 signed恒等式保完整原常数并给r h+c。将无限情形r≥4写成已登记even parity的推论，不额外假定Sha余秩已至少2。20:32–20:39 UTC终端502期间继续原Frob/读数推导，20:36已成功以issuecomment-7391510435补R19至R22六项SHA。
+
+- 2026-12-04（台北）：R23推3d543f49ea7711b962ad38fc39dfaa22cb88625e。R20补根审actual relative Frobenius矩阵、T_p边界整性、Witt坐标变换、Hermite rational primitive、node第二位及uniform DP尾；补R21全指标整模型。真fine curve RR隔离函数与两种Cartier残数逐核pole阶和cusp width。复用旧R27已登记首位/径向结论；新增原归一double-central系数=两倍原digit，纠正所有λ幂。
