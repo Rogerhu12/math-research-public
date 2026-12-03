@@ -1,0 +1,948 @@
+{
+  "G5_replays": {
+    "K49": {
+      "values": [
+        4.7850565116047597e-08,
+        7.957600277788836e-06,
+        1.1797148657861546e-05,
+        0.000184100512509443,
+        0.000184100512509443,
+        0.00017657812624644932
+      ],
+      "relative_errors": [
+        8.297638555835915e-16,
+        6.386595840596792e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "K57": {
+      "values": [
+        5.4353252179295684e-08,
+        7.941126794665168e-06,
+        1.4051379194002405e-05,
+        0.00018281184114490696,
+        0.00018281184114490696,
+        0.00017795778378952058
+      ],
+      "relative_errors": [
+        1.217488307524853e-16,
+        4.266563016338361e-16,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "G5_absolute_peak_locations": {
+    "K49": {
+      "middle": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.012774735238236324,
+          0.014371577143015865
+        ],
+        "q": 0.014003081370033336,
+        "azimuth_deg": 210.9375,
+        "value": 1.1797148657861546e-05
+      },
+      "both_faces": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.09581051428677244,
+          0.09900419809633151
+        ],
+        "q": 0.0965475058327375,
+        "azimuth_deg": 174.375,
+        "value": 0.000184100512509443
+      },
+      "exterior": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.09581051428677244,
+          0.09900419809633151
+        ],
+        "q": 0.0965475058327375,
+        "azimuth_deg": 174.375,
+        "value": 0.000184100512509443
+      },
+      "interior": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.14371577143015865,
+          0.1469094552397177
+        ],
+        "q": 0.14531261333493817,
+        "azimuth_deg": 175.78125,
+        "value": 0.00017657812624644932
+      }
+    },
+    "K57": {
+      "middle": {
+        "side": -1,
+        "chart": "shoulder",
+        "q_span": [
+          0.009581051428677243,
+          0.011177893333456784
+        ],
+        "q": 0.010379472381067014,
+        "azimuth_deg": 210.9375,
+        "value": 1.4051379194002405e-05
+      },
+      "both_faces": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.07984209523897703,
+          0.08303577904853611
+        ],
+        "q": 0.08057908678494209,
+        "azimuth_deg": 354.375,
+        "value": 0.00018281184114490696
+      },
+      "exterior": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.07984209523897703,
+          0.08303577904853611
+        ],
+        "q": 0.08057908678494209,
+        "azimuth_deg": 354.375,
+        "value": 0.00018281184114490696
+      },
+      "interior": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.12135998476324505,
+          0.12455366857280416
+        ],
+        "q": 0.12150980071676307,
+        "azimuth_deg": 174.375,
+        "value": 0.00017795778378952058
+      }
+    },
+    "absolute_pointwise_difference": {
+      "middle": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.0,
+          0.003193683809559081
+        ],
+        "q": 0.00014981595351801376,
+        "azimuth_deg": 239.0625,
+        "value": 3.131280320040052e-06
+      },
+      "both_faces": {
+        "side": -1,
+        "chart": "shoulder",
+        "q_span": [
+          0.011177893333456784,
+          0.012774735238236324
+        ],
+        "q": 0.01125280131021579,
+        "azimuth_deg": 241.875,
+        "value": 5.63666545879973e-06
+      },
+      "exterior": {
+        "side": 1,
+        "chart": "shoulder",
+        "q_span": [
+          0.19481471238310394,
+          0.19800839619266303
+        ],
+        "q": 0.19727140464669796,
+        "azimuth_deg": 254.53125,
+        "value": 4.06429274213085e-06
+      },
+      "interior": {
+        "side": 1,
+        "chart": "cap",
+        "q_span": [
+          0.0,
+          0.00921875
+        ],
+        "q": 0.00043245227262647077,
+        "azimuth_deg": 127.96875,
+        "value": 6.374718847707865e-06
+      }
+    }
+  },
+  "energy_redistribution": {
+    "membrane": {
+      "by_chart": [
+        {
+          "chart": "shoulder",
+          "positive_J": 1.1654790109629196e-08,
+          "negative_J": -5.210346199423266e-09,
+          "fraction_absolute_change": 0.9867312790713703,
+          "q_through_percent_of_own_absolute_energy_change": {
+            "50": 0.2895722035823951,
+            "80": 0.587637820958871,
+            "90": 0.8750693638191882,
+            "95": 1.4582836671135306
+          }
+        },
+        {
+          "chart": "cap",
+          "positive_J": 1.4251556323989555e-10,
+          "negative_J": -8.427241019773028e-11,
+          "fraction_absolute_change": 0.013268720928629432,
+          "q_through_percent_of_own_absolute_energy_change": {
+            "50": 0.13828125,
+            "80": 0.2396875,
+            "90": 0.26734375,
+            "95": 0.28578125
+          }
+        }
+      ],
+      "largest_absolute_pointwise_change_panels": [
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.0,
+            0.003193683809559081
+          ],
+          "positive_J": 9.913578662645891e-11,
+          "negative_J": -8.531675545817428e-13,
+          "fraction_of_absolute_change": 0.00585007004059074
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.0,
+            0.003193683809559081
+          ],
+          "positive_J": 9.913578662645122e-11,
+          "negative_J": -8.531675545817401e-13,
+          "fraction_of_absolute_change": 0.0058500700405902896
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.19800839619266303,
+            0.20120208000222212
+          ],
+          "positive_J": 2.518135822599956e-12,
+          "negative_J": -6.451328853278038e-11,
+          "fraction_of_absolute_change": 0.003921818470963566
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.19800839619266303,
+            0.20120208000222212
+          ],
+          "positive_J": 2.5181358225961708e-12,
+          "negative_J": -6.451328853276561e-11,
+          "fraction_of_absolute_change": 0.0039218184709624805
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.19481471238310394,
+            0.19800839619266303
+          ],
+          "positive_J": 2.784499046726772e-12,
+          "negative_J": -6.419148802060532e-11,
+          "fraction_of_absolute_change": 0.003918574992515383
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.19481471238310394,
+            0.19800839619266303
+          ],
+          "positive_J": 2.7844990467289352e-12,
+          "negative_J": -6.419148802059581e-11,
+          "fraction_of_absolute_change": 0.003918574992514952
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.3896294247662079,
+            0.392823108575767
+          ],
+          "positive_J": 6.520827038281542e-11,
+          "negative_J": -1.1032819743328106e-12,
+          "fraction_of_absolute_change": 0.0038797008026229935
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.3896294247662079,
+            0.392823108575767
+          ],
+          "positive_J": 6.520827038280137e-11,
+          "negative_J": -1.1032819743339545e-12,
+          "fraction_of_absolute_change": 0.003879700802622238
+        }
+      ]
+    },
+    "bending": {
+      "by_chart": [
+        {
+          "chart": "shoulder",
+          "positive_J": 4.570286803179651e-08,
+          "negative_J": -6.235170024595945e-08,
+          "fraction_absolute_change": 0.994498375510439,
+          "q_through_percent_of_own_absolute_energy_change": {
+            "50": 0.20439576381178118,
+            "80": 0.40559784381400327,
+            "90": 0.7664841142941795,
+            "95": 1.2391493181089235
+          }
+        },
+        {
+          "chart": "cap",
+          "positive_J": 3.865567122202961e-10,
+          "negative_J": -2.112076217241694e-10,
+          "fraction_absolute_change": 0.005501624489561065,
+          "q_through_percent_of_own_absolute_energy_change": {
+            "50": 0.15671875,
+            "80": 0.258125,
+            "90": 0.2765625,
+            "95": 0.28578125
+          }
+        }
+      ],
+      "largest_absolute_pointwise_change_panels": [
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.2778504914316401,
+            0.2810441752411991
+          ],
+          "positive_J": 1.0011924197175772e-13,
+          "negative_J": -7.623871266380141e-10,
+          "fraction_of_absolute_change": 0.007017679487884974
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.2778504914316401,
+            0.2810441752411991
+          ],
+          "positive_J": 1.0011924197171612e-13,
+          "negative_J": -7.623871266380132e-10,
+          "fraction_of_absolute_change": 0.0070176794878849666
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.27465680762208095,
+            0.2778504914316401
+          ],
+          "positive_J": 1.661364085779642e-13,
+          "negative_J": -7.365057461428895e-10,
+          "fraction_of_absolute_change": 0.006780083453745729
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.27465680762208095,
+            0.2778504914316401
+          ],
+          "positive_J": 1.661364085779743e-13,
+          "negative_J": -7.365057461428883e-10,
+          "fraction_of_absolute_change": 0.006780083453745717
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.27146312381252186,
+            0.27465680762208095
+          ],
+          "positive_J": 2.375612403995184e-13,
+          "negative_J": -7.043832834111448e-10,
+          "fraction_of_absolute_change": 0.00648509634091064
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.27146312381252186,
+            0.27465680762208095
+          ],
+          "positive_J": 2.375612403995039e-13,
+          "negative_J": -7.043832834111437e-10,
+          "fraction_of_absolute_change": 0.00648509634091063
+        },
+        {
+          "side": -1,
+          "chart": "shoulder",
+          "q_span": [
+            0.1852336609544267,
+            0.18842734476398582
+          ],
+          "positive_J": 6.964507883663905e-10,
+          "negative_J": -3.0050647776201322e-12,
+          "fraction_of_absolute_change": 0.006437559473699586
+        },
+        {
+          "side": 1,
+          "chart": "shoulder",
+          "q_span": [
+            0.1852336609544267,
+            0.18842734476398582
+          ],
+          "positive_J": 6.964507883663884e-10,
+          "negative_J": -3.0050647776201205e-12,
+          "fraction_of_absolute_change": 0.006437559473699567
+        }
+      ]
+    }
+  },
+  "exact_shoulder_traces": [
+    {
+      "side": 1,
+      "q": 0.0,
+      "location": "equator",
+      "nt": 256,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1596061303184255e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017801083630026508,
+            "azimuth_deg": 352.96875
+          },
+          "interior": {
+            "value": 0.00017634847757211608,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017801083630026508,
+            "azimuth_deg": 352.96875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.393658392953899e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017984346663251754,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.00017452560613740185,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017984346663251754,
+            "azimuth_deg": 172.96875
+          }
+        }
+      }
+    },
+    {
+      "side": 1,
+      "q": 0.0027717919587358225,
+      "location": "original_material_ring",
+      "nt": 256,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1620516128657041e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017803231036772624,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.00017633447893276362,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017803231036772624,
+            "azimuth_deg": 172.96875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.39598237085059e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017986019456250882,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.0001745208093535835,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017986019456250882,
+            "azimuth_deg": 172.96875
+          }
+        }
+      }
+    },
+    {
+      "side": 1,
+      "q": 0.0,
+      "location": "equator",
+      "nt": 512,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1611173525553204e-05,
+            "azimuth_deg": 30.234375
+          },
+          "exterior": {
+            "value": 0.00017812219778332912,
+            "azimuth_deg": 173.671875
+          },
+          "interior": {
+            "value": 0.00017634847757211608,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017812219778332912,
+            "azimuth_deg": 173.671875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.393658392953899e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017987460989177126,
+            "azimuth_deg": 173.671875
+          },
+          "interior": {
+            "value": 0.00017452560613740185,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017987460989177126,
+            "azimuth_deg": 173.671875
+          }
+        }
+      }
+    },
+    {
+      "side": 1,
+      "q": 0.0027717919587358225,
+      "location": "original_material_ring",
+      "nt": 512,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1632805116113897e-05,
+            "azimuth_deg": 30.234375
+          },
+          "exterior": {
+            "value": 0.0001781445638630542,
+            "azimuth_deg": 353.671875
+          },
+          "interior": {
+            "value": 0.00017633447893276362,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.0001781445638630542,
+            "azimuth_deg": 353.671875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.39598237085059e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017989297893557308,
+            "azimuth_deg": 353.671875
+          },
+          "interior": {
+            "value": 0.0001745208093535835,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017989297893557308,
+            "azimuth_deg": 353.671875
+          }
+        }
+      }
+    },
+    {
+      "side": -1,
+      "q": 0.0,
+      "location": "equator",
+      "nt": 256,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1596061303184255e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017801083630026508,
+            "azimuth_deg": 352.96875
+          },
+          "interior": {
+            "value": 0.00017634847757211608,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017801083630026508,
+            "azimuth_deg": 352.96875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.393658392953899e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017984346663251754,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.00017452560613740185,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017984346663251754,
+            "azimuth_deg": 172.96875
+          }
+        }
+      }
+    },
+    {
+      "side": -1,
+      "q": 0.0027717919587358225,
+      "location": "original_material_ring",
+      "nt": 256,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1620516128657022e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017803231036772626,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.00017633447893276362,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017803231036772626,
+            "azimuth_deg": 172.96875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.3959823708505897e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017986019456250882,
+            "azimuth_deg": 172.96875
+          },
+          "interior": {
+            "value": 0.0001745208093535835,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017986019456250882,
+            "azimuth_deg": 172.96875
+          }
+        }
+      }
+    },
+    {
+      "side": -1,
+      "q": 0.0,
+      "location": "equator",
+      "nt": 512,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1611173525553204e-05,
+            "azimuth_deg": 30.234375
+          },
+          "exterior": {
+            "value": 0.00017812219778332912,
+            "azimuth_deg": 173.671875
+          },
+          "interior": {
+            "value": 0.00017634847757211608,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017812219778332912,
+            "azimuth_deg": 173.671875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.393658392953899e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017987460989177126,
+            "azimuth_deg": 173.671875
+          },
+          "interior": {
+            "value": 0.00017452560613740185,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017987460989177126,
+            "azimuth_deg": 173.671875
+          }
+        }
+      }
+    },
+    {
+      "side": -1,
+      "q": 0.0027717919587358225,
+      "location": "original_material_ring",
+      "nt": 512,
+      "quantities": {
+        "K49": {
+          "mid": {
+            "value": 1.1632805116113884e-05,
+            "azimuth_deg": 30.234375
+          },
+          "exterior": {
+            "value": 0.0001781445638630542,
+            "azimuth_deg": 353.671875
+          },
+          "interior": {
+            "value": 0.00017633447893276362,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.0001781445638630542,
+            "azimuth_deg": 353.671875
+          }
+        },
+        "K57": {
+          "mid": {
+            "value": 1.3959823708505897e-05,
+            "azimuth_deg": 30.937499999999996
+          },
+          "exterior": {
+            "value": 0.00017989297893557308,
+            "azimuth_deg": 353.671875
+          },
+          "interior": {
+            "value": 0.0001745208093535835,
+            "azimuth_deg": 352.96875
+          },
+          "surface": {
+            "value": 0.00017989297893557308,
+            "azimuth_deg": 353.671875
+          }
+        }
+      }
+    }
+  ],
+  "panel_file": "source_panels.npz",
+  "panel_npz_sha256": "c9e55e17c090870ef6127a9a15d9c81a0a41b28d85c3f360039aaa588909c99c",
+  "panel_axis_order": [
+    "positive_shoulder",
+    "positive_cap",
+    "negative_shoulder",
+    "negative_cap"
+  ],
+  "accumulated_energy_order": [
+    "K49",
+    "K57",
+    "positive_pointwise_K57_minus_K49",
+    "negative_pointwise_K57_minus_K49"
+  ],
+  "G5_observable_order": [
+    "membrane_J",
+    "bending_J",
+    "middle",
+    "both_faces",
+    "exterior",
+    "interior"
+  ],
+  "contract": "d2797c8cdf6fc26845bf898470c51f2a9871df9555778e60eccfb32bfa0da298",
+  "complete": true,
+  "actual_sources": {
+    "K49": {
+      "run": "47133821200",
+      "attempt": "1",
+      "case": "H010-phase5-F1p875-K41-to-K49-registered-transfer-probes",
+      "artifact": "15745189950",
+      "ZIP_SHA256": "033497e4537e26cb6b927abb1a126edc97f56b0650996c10f5b3a02c27907307",
+      "receipt_sha256": "156eb7124450b271759c9ba847f94dbbca084e4f49adcebf290e659c321e3139",
+      "members": {
+        "K49_result.json": "d4cfc5f9dadeb1aa1107d300088fd6b3c6fb458b2a31a739cb3f084bfe33e26a",
+        "states/K49_corrected.npz": "3d04a2edea36109e4895303b7508d5e2c5795bf2508136173c744f83f99f633b"
+      }
+    },
+    "K57": {
+      "run": "47168598134",
+      "attempt": "1",
+      "case": "H010-phase5-real-K57-restore-phase-chart-or-true-K41-seed",
+      "artifact": "15768424788",
+      "ZIP_SHA256": "85b1893ce23f60cd2e2a2dda969114f717f3c077e4423b2abde530bcd0d53e40",
+      "receipt_sha256": "718e570b9abdaf02315e702a1fdda1d46e35ec4816a021b9b440fbde75e8a7e1",
+      "members": {
+        "K57_result.json": "ee3adb6606fd7f4fc8967088f7504ab1b3996e2d7b6ed9b099e1cec55d854c82",
+        "physical_phase_chart/normalization.npz": "fc6c4f598db97bdc4a4913812542b32f480c9cfdcb9cea1dd6e329087b2ea8fe",
+        "physical_phase_chart/selected.json": "735d1908a41d12a1374851283455175d5cab52649ea44f209c62a85bca7397d2",
+        "states/K57_corrected.npz": "a26f4e71bcd6050f086b460a4779f5c8be854839fb031435fbfbfb32e16395bb"
+      }
+    },
+    "K49_x_sha256": "0759d0b40a5244662a3ece5be2f7cbec7a1a439933bf98a30211f6cc4e40e167",
+    "K57_x_sha256": "3ba2b491859d9fc3d3adf69b6fef93e0f4854befd0aa38649826c7d0ffce436d",
+    "embedded_K49_x_sha256": "25462764fecfc90dbf280cbf54fbe92836647be9a4afc288ae8ea9c079af8a46",
+    "K49_native_indices_sha256": "8cc25b38785c57e8a2b2aed6b057c147c3e9da87d88fbb13a156b705138f65d4",
+    "six_material_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_phase_chart": "6ed8bb3a670f58499371f65596a681692a93bec1c72bb79c8421ec058bab0fd1",
+    "numerical_source_layout": {
+      "selected_mode": "current",
+      "K57_original_G5_signature": "59fa435ef9c9469eda91655cc777551dfe703350c045b27d45eaae4eec55a49b",
+      "tried": {
+        "current": "59fa435ef9c9469eda91655cc777551dfe703350c045b27d45eaae4eec55a49b"
+      },
+      "K49_original_grid_exact": true,
+      "K57_original_grid_exact": true,
+      "pointwise_comparison_grid": "exact registered K57/G5/256 for both physical fields"
+    },
+    "native_chart_bytes_match_original": {
+      "shoulder/1": true,
+      "cap/1": true,
+      "shoulder/-1": true,
+      "cap/-1": true
+    },
+    "actual_registration": {
+      "shoulder/1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      },
+      "shoulder/-1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/-1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      }
+    },
+    "signed_registration": {
+      "shoulder/1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      },
+      "shoulder/-1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/-1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      }
+    }
+  },
+  "source_G5": {
+    "order": 5,
+    "nt": 256,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 32,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 4275,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588
+      },
+      "cap": {
+        "panels": 32,
+        "nodes": 160,
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354
+      }
+    },
+    "u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+    "angular_weights_sha256": "fcdfa8b4b985b60c7f4c74b9c5459b14881cff6c290ded0287b1538562862fc6"
+  },
+  "material_blocks": 1110,
+  "source_panels": 1774,
+  "new_equilibria": 0,
+  "new_Hessians": 0,
+  "scope": "Two frozen physical fields. Sampled strain locations and direct energy redistribution guide the next meridian refinement."
+}
