@@ -3,11 +3,11 @@
   "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
   "label": "fold-H150-a90-P-F24-L12x16-native-resumed",
   "stage": "progress",
-  "at_utc": "2026-12-03T04:39:10.276616+00:00",
+  "at_utc": "2026-12-03T04:42:14.130679+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "progress.json": "25de5cd52a4fdaebde327a53e02fd77bc665e4ae01088c56862e6b9261976e13",
+    "progress.json": "b7b52191597b35eabe76231b874d0dfca72c583800ed8360e963e99abc02e552",
     "resume_inputs.json": "26d05b50aa02f66db6616d7ee85b9d283415ee4ee6abec35bcdaa3edcd592cb7",
     "sections.json": "e1650bd99ec55fdab4ea1512528833342df00a0e0c7585f20f3752177603e7e6",
     "seed_from_A.json": "1cd6c05d1df49463c17ce094d1955b6ef71370c9f42a817063d4069e8422f2a2",
