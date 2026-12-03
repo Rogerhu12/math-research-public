@@ -20,7 +20,7 @@ ce8/46969789619已接真实|u|≤.015带入闭C²torus；D≤9651569049619/43980
 6c029e6[全局真实材料流](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)已三方核：真实谐外域无临界叶接带，归一化叶角给C²全族。五标|u|=3/400避O3见证|u|=3/200，δmat>.3D、δE>0无流存在缺口；只某正reach，未过.1D。全时精确log-Gram=|ΔlogQ|+2asinh(A|ΔC|/2)，未过1e−6。
 0b32自由真高图/叶给Y+vN+ψB全域/2jet守卫。新aefa[凸包全空间变形](results/clamped-convex-combinations-preserve-the-true-diameter-during-whole-complement-shape-search.md)：非负B样条与精确真γ锚的凸组合固定保护带开放领，全D不增；ε(1+6D*/h)<1保全空间C²双Lip。云/真锚/浮显示误差分列，整reach与J=0仍另需，选新g不作精化。
 新8862465全补域J=minℓ½∫WQ(logQ−ℓ(H))²，J=0 iff保护带相位延真全局Killing，含双rim通量/C²/横period；一次真clamped形状伴随和连续L²→sup条件已证。4bf单共轭图全相位log-Gram≤Ω+2log((1+d0)/(1−d0))+σ，d0=(5+2A)(exp(Ω/2)−1)，只解阈值门，固定非零Ω不能靠精网/缩带过同g精化。实际完整补域J零与全厚仍缺，证明链接见open/results索引。
-edef28/61126/3fbc首真实全外域47004183517/job143904690793：原2e45阶30真Frenet定址±.11、native全顶点entropy KKT、完整有向link/cut环、FE H、21整叶全phase Q/AC及全正则PL标高容量。a93证明已main，逐阶段存态；PL与真曲面误差分开，0旧22fit。待官返后可直接接入整肩至±.015，真全补域另一个实际问题。
+edef28首全外域47004183517/job143904690793实在native投影遇full-site residual失败；summary12efe5eb、art15674739368/ZIP13a4498a保已完prefix，未cut/H/leaf。5aae/f956/dc249恢复同真852site/原3e−6门：全凸对偶与单参数法足，旧prefix0重做，新点原子保存；独立NPZ身份由恢复首次打印。[实返与恢复](notes/2026-12-03-actual-exterior-projection-failure-and-full-site-resume.md)存全地址/成本。真2e45阶30/±.11与完整cut/叶任务保留；之后另接全补域至±.015。
 
 ## 宽肩已返与严格排除
 
