@@ -1,6 +1,9 @@
 # 结论索引
 
-- **R1837：同一曲线全部异常整 Cartan 深度积受平方根支撑控制**：[R1837](results/R1837-original-Rankin-separation-and-all-Cartan-depth-product.md) 定义原 $j$ 的非中心潜好/Tate 平方自由支撑 $R$，实际 $\operatorname{End}V$ 及所有商字符扭的导子均至多绝对常数乘 $R^2$。完整 Rankin Euler 因子、已刊伴随留数下界和凸性给真好惰性非零迹素数 $q\ll_\epsilon R^{1+\epsilon}$。进一步在全部真实商域合成上以同一个复共轭作角色投影，得到带非零 End 系数的小合数；其奇指数素因子同时支付全部素数，故 $\prod_{p>37\ {m exceptional}}p^{b_p}\ll_\epsilon R^{1/2+\epsilon}$。整 $j,p\equiv1\bmod12$ 时得 $D\gg_\epsilon p^{2-\epsilon}$，仍无反向支撑界。
+- **R1838：全部真实 Cartan 深度的整周期界与整 j 的有界高层**：[R1838](results/R1838-original-period-lattice-and-integral-Cartan-depth-bounds.md) 在实际商域合成 $H_T$ 上构造 $E^2/\operatorname{Graph}(g)$，以未分歧二次代数的单位范数、CRT 及 $\mathrm{SL}_2(\mathbf Z)$ 提升逐个支付所有复嵌入的整周期基。已刊 Le Fourn 命题遂给 $P_T\le\sqrt{10^7}[H_T:\mathbf Q](\max\{h_F(E),985\}+4\log[H_T:\mathbf Q])$。配已刊 Bajolet–Sha 界，整 $j$ 时充分大 $p$ 有 $b_p\le6d+5$（$d\ge3\mid(p-1)/2$），并约束全部 $\ell\ge p$ 的深度之和；特别两同余子族得 23、29。没有排除深度一，也未依赖未刊层分类。
+
+- **R1837：同一曲线全部异常整 Cartan 深度积受平方根支撑控制**：[R1837](results/R1837-original-Rankin-separation-and-all-Cartan-depth-product.md) 定义原 $j$ 的非中心潜好/Tate 平方自由支撑 $R$，实际 $\operatorname{End}V$ 及所有商字符扭的导子均至多绝对常数乘 $R^2$。完整 Rankin Euler 因子、已刊伴随留数下界和凸性给真好惰性非零迹素数 $q\ll_\epsilon R^{1+\epsilon}$。进一步在全部真实商域合成上以同一个复共轭作角色投影，得到带非零 End 系数的小合数；其奇指数素因子同时支付全部素数，故 $\prod_{p>37\ {
+m exceptional}}p^{b_p}\ll_\epsilon R^{1/2+\epsilon}$。整 $j,p\equiv1\bmod12$ 时得 $D\gg_\epsilon p^{2-\epsilon}$，仍无反向支撑界。
 
 - **R1836：全部原平方 Frobenius 化为两个线性次数多项式**：[R1836](results/R1836-original-global-square-Frobenius-and-common-CM-primitive.md) 在原 $E_0:y^2=x^3+1$ 取 $W=D^{p-2}x$，证明真实 $P=(\beta/3)(W-Z^p)$、$Z=-H^p(I(Y)-I(1)Y^p)$，从而 $S=-B^{-1}\{H^{-q}W+I(Y)^p-I(1)Y^q\}$。$I$ 是明确有限积分，$W=-(B/2)xyP_p(x^3)$ 的次数 $(p-5)/6$ 多项式由一阶递推唯一给出；四原点的 $S(1/b)$ 及 $H_*=t_b-b^2S(1/b)$ 全显式。所有标定在原四挠/六挠点支付，未自由选择准周期或算术位；尚未判四点全部完整深行不相容。
 
