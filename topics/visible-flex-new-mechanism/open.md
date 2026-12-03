@@ -41,3 +41,8 @@
 ## 5. 持续执行
 
 cap负责宽腰完整位置，exact负责真实同标误差与新源互审，global永久负责完整桥帽和整体路线；root逐式核、核官方实返、逐结论推main。至少每小时实际部分克隆/pull main，所有pull后查根和课题README；有变只读差异并更新HANDOFF已读提交。私库QUEUE保持本会话进行中。推送非快进即pull --rebase再推；失败保实态并换可用方式继续。完成一个子题接下一个实际未解项，完整验收前不停。
+
+
+## 第七次完整实返之后
+
+[六种硬双迹尺寸](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)已全读，5个有限正分支均未满足非零Gauss、单值闭合与厚度；最短最小盘的首18提议全径节点未过，未检查者仍未判定。停止重复这六案。下一正向输入为[有全盘法球预算的偶单谐精确极盘](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)，再改变实际全桥曲率和三迹连接；圆极参数与整物理端必须一同冻结，完整标记/异像条件仍不可省。
