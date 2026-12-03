@@ -20,8 +20,8 @@ ce8/46969789619真P内带|u|≤.015已接入闭C²torus；D≤9651569049619/4398
 [全闭真实周期材料流](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)6c029e6已三方核：真实外域调和无临界叶接保护带，按叶归一化真角给C²全族。真五标|u|=3/400避所有原O3证点|u|=3/200，全族δmat>.3D和δE>0已无流存在缺口；仅某正reach，未过.1D。精确全时log-Gram = |ΔlogQ|+2asinh(A|ΔC|/2)，尚未过1e−6。
 [自由真高图与材料叶](results/free-ruling-heights-and-material-foliations-inside-the-proved-closed-torus.md)0b32完整图、D、混合正则和coeff全域守卫已核；Y+vN+ψB允许同一实际label的shape/叶联设计，冻结候选g后才能精化。
 .03原quintic 5e926/46986258544已严格排曲率厚度。f37d/46996972455官返ecf7cba6：14点44有向Gibbs，两真同柱对严格排所有保原缝位置/切面的C²插值；两侧真∂vK跳跃亦排当前静态完整纵移群。不排新.06/.11或真移动图；不再调旧cutoff。
-.06首run46996961065实际517004，quintic/全flat κ样8.489/9.215仍不够；新固定缝最小半径样.263883/.143048D下。flat完整二jet NPZcdea0fe直接供49fefe/4a0c/6e3a首自由高度+叶拟合，run47000905195，半s拟合全72读，不重Gibbs。
-新.11低二阶峰全flat肩937801/e016/9d2a三方全核首发，run47001012597，原内7行保留、仅新外label/二jet/真实叶/全肩法弦；归一χ″≤4.3264。尚待实际返。[混合远弦全排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)d1c813三方核：本.11真实d*<.00862、法对齐>.14，全球nearest normal graph成立；所有一端未改的短双法弦皆排。整reach只余改区全曲率和改区双方双法弦；.06两原shape也排mixed，free v/ψ须新核。
+.06首run46996961065实际517004，quintic/全flat κ样8.489/9.215仍不够；新固定缝最小半径样.263883/.143048D下。flat完整二jet NPZcdea0fe直接供49fefe/4a0c/6e3a首自由高度+叶拟合，run47000905195实返36d6811：半步κ7.032/phase log.3718，全步κ7.909/log.2971，仍远；三完整NPZ留。保护浮控制7.687e−5，近1e−6须真Frenet恢复，不能cloud spline代真g。
+新.11低二阶峰全flat肩937801/e016/9d2a三方全核首发，run47001012597，原内7行保留；官返c7a1a4a6/实际NPZ58896e6：κ9.929、phase log.9644、肩法半径样.10167，未过。归一χ″≤4.3264不代真实κ。[混合远弦全排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)d1c813三方核：本.11真实d*<.00862、法对齐>.14，全球nearest normal graph成立；所有一端未改的短双法弦皆排。整reach只余改区全曲率和改区双方双法弦；.06两原shape也排mixed，free v/ψ须新核。
 另一c456/46986267657返192过/0held/305pending，未全括；已有transfer全证明，保留frontier不重算。五标20fab/46982317842严格det与两真螺旋不同已核。b6e92/46988275672完整44456面normal度+1证明旧native嵌入/normal图；旧float0更正保留。3b6f首144外rimknots定位全过但非连续rim覆盖；940db全atlas双Lip给真实连续误差换算。Fermi41e04/b75d完整DtN限制仍有效。
 
 ## 真负肩、完整圆盘与混合环
