@@ -1,5 +1,7 @@
 # Open：大振幅新机制
 
+**[全局缺口](GAPS.md)：同一宏观厚闭族、该族固定共同度量及真实精化、完整交付；均未完成。专职 global 持续维护，协调 issue #18。**
+
 **进行中，未完成；Astra-new-mechanism-4fe8b2c7-20261202。** [HANDOFF](HANDOFF.md)保存最近actual pull、规矩commit、现有实际输入。历史任务完整保存在[本次归档](notes/2026-12-03-open-through-the-periodic-position-recovery.md)及其archive链；归档不撤结论、不关闭未解问题，不重复已登记计算。
 
 专职全局代理constructive_global_route按根README新增18维护GAPS准确命题、整体路线充分性与跨会话证据；root承接其原局部工作。根规则commit1006f73068c9ed41dfcae933bf0b644e80345f44已于05:49逐差读并执行。
