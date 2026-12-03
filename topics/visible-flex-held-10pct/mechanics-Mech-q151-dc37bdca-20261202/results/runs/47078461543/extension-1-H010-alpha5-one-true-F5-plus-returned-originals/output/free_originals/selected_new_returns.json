@@ -1,0 +1,21 @@
+{
+  "cases": {
+    "free-all-D150-h060-K25": {
+      "verified": true,
+      "receipt": "free-all-D150-h060-K25/free_shell_D150_h060_K25_archive_audit_4f20805d.json",
+      "sha256": "7f33f33b59d9de30fa96c2220cca95026e39840596fa3d651457897ba05f1a8a"
+    },
+    "fold-a30-K25": {
+      "verified": true,
+      "receipt": "fold-a30-K25/fold_a30_K25_native_archive_received_4f20805d.json",
+      "sha256": "52a27fe8e15e7f28352d5badbad00f8b7f7909db10900dfef276191f5a8d7054"
+    },
+    "fold-a45-K21": {
+      "verified": true,
+      "receipt": "fold-a45-K21/fold_a45_K21_native_archive_received_4f20805d.json",
+      "sha256": "dc2940b0e2930ee17e75dfc75087f06cc23500f5843f4c04e3ae78e4a78ba11d"
+    }
+  },
+  "new_field_integrations": 0,
+  "new_equilibria": 0
+}

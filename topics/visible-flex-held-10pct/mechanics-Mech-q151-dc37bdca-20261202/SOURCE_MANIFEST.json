@@ -755,6 +755,40 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H020_fixed_free_original_complete": {
+      "receipt": "results/contact_h020_fixed_free_completed_4f20805d.json",
+      "receipt_sha256": "b1e25ae6ad88876a3ef7a4ea0ba309c0486ee40689a9cb67c3c1a59f791a8425",
+      "loaded": 145,
+      "releases": 10,
+      "independent_physical_read_reception": "prepared",
+      "source_and_spatial_convergence_not_inferred": true
+    },
+    "batch27_single_true_F5_and_real_h040_prefix": {
+      "request": "parameters/extension_jobs_4f20805d_batch27.json",
+      "request_sha256": "7819730e660eb1b9409be1b7e8f28fe7b2114f8cf91044cdd460689ca84492af",
+      "jobs": [
+        "H010-alpha5-one-true-F5-plus-returned-originals",
+        "resume-contact-h040-fixed-free-L2-from-130"
+      ],
+      "status": "prepared",
+      "F5_new_directions": 1,
+      "h040_retained_prefix_states": 130,
+      "original_equilibria_recomputed": false
+    },
+    "hourly_rules_0935_unchanged": {
+      "checked_UTC": "2026-12-03 09:35:22 UTC",
+      "public_head": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
+      "public_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_head": "827300fdbcc2896b8bed1f0a616e6465150074fa",
+      "private_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "unchanged": true,
+      "actual_git_pull": false,
+      "executor_status": "No usable execution environment",
+      "executor_retry_window_UTC": [
+        "2026-12-03 09:35 UTC",
+        "2026-12-03 09:40 UTC"
+      ]
+    },
     "three_held_source_peaks_equilibrated": {
       "receipts": [
         "results/contact_F15_outgoing80_source_equilibrium_4f20805d.json",

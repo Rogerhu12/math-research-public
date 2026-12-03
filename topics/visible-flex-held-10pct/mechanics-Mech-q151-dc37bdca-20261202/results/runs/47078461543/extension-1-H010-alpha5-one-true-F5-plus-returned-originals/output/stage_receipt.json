@@ -1,0 +1,73 @@
+{
+  "plan_sha256": "c6939bb2c03726d31d271d9611340c1b5c686c9d425802c8b2d73cd682f5e6a6",
+  "stages": [
+    {
+      "name": "verify-only-D150-K25-and-two-returned-native-folds",
+      "kind": "receipt_only",
+      "output": "free_originals",
+      "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+      "script_sha256": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa",
+      "requested_arguments": [
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D150_K25_and_returned_native_folds_4f20805d.json",
+        "--plan-sha",
+        "7ee2812c67fc8e4879c1ed5540e204cf8a709a0a1257e83db85ba52ee1725c23"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 74.85698712499999
+    },
+    {
+      "name": "receive-h020-fixed-free-only",
+      "kind": "receipt_only",
+      "output": "held_h020ff",
+      "script": "contact_held_physical_readback_received_4f20805d.py",
+      "script_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+      "requested_arguments": [
+        "--plan",
+        "parameters/contact_h020_fixed_free_returned_archive_4f20805d.json",
+        "--plan-sha256",
+        "74ac64c0ea5e21abc325924bfd7271b8dbaacc883553c55b9aa4e4564e35e1b7",
+        "--include-original-compact",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ],
+      "exit_code": 0,
+      "wall_seconds": 1.4307794479999956
+    },
+    {
+      "name": "H010-K41-alpha5-single-true-F5-direction",
+      "kind": "physical",
+      "output": ".",
+      "script": "amplitude_one_true_F5_4f20805d.py",
+      "script_sha256": "18937ceba7ee6ba57d56ca46cd799f8f0a44022187f514a7ca4740c9b3c37e8d",
+      "requested_arguments": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_phase5_one_true_F5_4f20805d.json",
+        "--plan-sha",
+        "17878cb9e51edc1c0324ebd5efbf9d81f4925916f8ef36c9a72385beaf2ca2e9",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
+      ],
+      "exit_code": 0,
+      "numerical_receipt_sha256": "ab017d4770d98f4ae72fc88acedc3e3f372af5df07ca816650ce236a00ea7ee8",
+      "numerical_status": "evaluated_single_direction",
+      "numerical_complete": true,
+      "three_gradient_gates": true,
+      "wall_seconds": 805.553080797
+    }
+  ],
+  "all_programs_finished": true,
+  "numerical_qualification": "Consult each signed numerical receipt for convergence and source gates."
+}

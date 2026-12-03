@@ -1,0 +1,100 @@
+{
+  "source_model_height": 2.463835928967381,
+  "mm_per_model": 60.88067725470119,
+  "h_mm": 0.1,
+  "profiles": [
+    {
+      "j": 1,
+      "p": 2.2,
+      "max_abs": [
+        0.07001063566798667,
+        0.24635677093784555,
+        1.8217333149553996,
+        1.2876486802590907
+      ],
+      "at_r_over_radius": [
+        0.46442036401282427,
+        0.6743595189622905,
+        0.4682773433338652,
+        0.11207530682044638
+      ]
+    },
+    {
+      "j": 2,
+      "p": 2.4,
+      "max_abs": [
+        0.060261518863878656,
+        0.21834691149444685,
+        1.631865607679368,
+        0.9484580776399515
+      ],
+      "at_r_over_radius": [
+        0.48038446141526137,
+        0.6857762407412215,
+        0.48743005442551024,
+        0.15869360436818475
+      ]
+    },
+    {
+      "j": 3,
+      "p": 2.6,
+      "max_abs": [
+        0.05220405209994967,
+        0.1945449047002839,
+        1.4707419963648642,
+        0.7333849985723018
+      ],
+      "at_r_over_radius": [
+        0.49526055654364975,
+        0.6963261543648007,
+        0.5049796961590074,
+        0.19441114304468443
+      ]
+    },
+    {
+      "j": 4,
+      "p": 2.8,
+      "max_abs": [
+        0.045487588360186154,
+        0.1741688249864598,
+        1.332691682966808,
+        0.584617692967434
+      ],
+      "at_r_over_radius": [
+        0.5091750772173156,
+        0.7061150847165772,
+        0.5211600324323966,
+        0.22437066321588986
+      ]
+    }
+  ],
+  "two_whole_disks_area_upper_mm2": 2.328835530324057e-14,
+  "unit_height_slope_curvature": [
+    1.2702694819208638e-25,
+    1.1747217178344726e-16,
+    2.2829531174911682e-07
+  ],
+  "unit_field_bounds": {
+    "aligned_direct_versus_direct": {
+      "height_difference_mm": 2.5405389638417276e-25,
+      "slope_difference": 2.349443435668945e-16,
+      "curvature_difference_per_mm": 4.565906234982466e-07,
+      "membrane_strain_difference": 1.3799711143519744e-32,
+      "maximum_surface_strain_difference": 2.2829531174912333e-08,
+      "standalone_membrane_J": 9.298876350281698e-79,
+      "standalone_bending_J": 8.483268490181684e-31,
+      "fraction_of_observed_maximum_surface": 0.0001233314024405386
+    },
+    "any_angle_256_real_FFT_versus_direct": {
+      "height_difference_mm": 2.1594581192654686e-24,
+      "slope_difference": 1.9970269203186034e-15,
+      "curvature_difference_per_mm": 3.881020299735096e-06,
+      "membrane_strain_difference": 1.773262881942287e-30,
+      "maximum_surface_strain_difference": 1.9405101498675478e-07,
+      "standalone_membrane_J": 1.5354537101493894e-74,
+      "standalone_bending_J": 6.129161484156265e-29,
+      "fraction_of_observed_maximum_surface": 0.001048316920744578
+    }
+  },
+  "scope": "Analytic snapshots of unit displacement amplitude over the planar polar marker support. These are not bounds for arbitrary coefficients, perturbed tilted shells or their local principal strain maxima."
+}
