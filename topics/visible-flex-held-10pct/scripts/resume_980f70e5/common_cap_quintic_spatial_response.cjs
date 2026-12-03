@@ -19,13 +19,14 @@ function run(rawPath,geoPath,controlPath,paid,out,which=null,angles=1024,splits=
  else{
   const model=fullChart(w,raw,geo,empty,options),checkIndices=[0,angles/8,angles/4],original=chartPoints(w,raw,geo,angles,checkIndices,splits);
   for(let j=0;j<checkIndices.length;j++)for(const [side,index]of[["inner",0],["outer",w.jets.length-1]])for(let k=0;k<3;k++)if(!Object.is(model.samples[checkIndices[j]][side].base[0][k],original.samples[j].curve[index][k+1]))throw Error("Original complete chart position changed");
-  const fine=fullChart(w,raw,geo,empty,{...options,splits:2*splits}),sides={};
+  const fine=fullChart(w,raw,geo,empty,{...options,splits:2*splits}),angularFine=fullChart(w,raw,geo,empty,{...options,angles:2*angles,indices:indices.map(j=>2*j)}),sides={};
   for(const side of["inner","outer"]){
    const actual=model.samples.map(s=>s[side].base),reference=model.samples.map(s=>targets[side](s.theta)),residual=actual.map((a,j)=>a.map((v,k)=>v.map((x,d)=>x-reference[j][k][d]))),difference=actual.map((a,j)=>a.map((v,k)=>v.map((x,d)=>x-fine.samples[j][side].base[k][d])));
-   sides[side]={theta:model.samples.map(s=>s.theta),actual,reference,baseline:residual,maximum:maxima(residual),radial_substep_difference:maxima(difference),phase:model.samples.map(s=>s[side].phase)};
+   const angularDifference=actual.map((a,j)=>a.map((v,k)=>v.map((x,d)=>x-angularFine.samples[j][side].base[k][d])));
+   sides[side]={theta:model.samples.map(s=>s.theta),actual,reference,baseline:residual,maximum:maxima(residual),radial_substep_difference:maxima(difference),angular_node_difference:maxima(angularDifference),phase:model.samples.map(s=>s[side].phase)};
   }
   baseline={identity,sides,actual_sha256:hash(encode(model.samples.map(s=>[s.inner.base,s.outer.base]))),scope:model.scope};save(baseFile,baseline);
-  console.log(JSON.stringify({stage:"whole_cartan_baseline",canonical:w.canonical,sha256:hash(encode(baseline)),inner:sides.inner.maximum,outer:sides.outer.maximum,radial_substep_difference:{inner:sides.inner.radial_substep_difference,outer:sides.outer.radial_substep_difference}}));
+  console.log(JSON.stringify({stage:"whole_cartan_baseline",canonical:w.canonical,sha256:hash(encode(baseline)),inner:sides.inner.maximum,outer:sides.outer.maximum,radial_substep_difference:{inner:sides.inner.radial_substep_difference,outer:sides.outer.radial_substep_difference},angular_node_difference:{inner:sides.inner.angular_node_difference,outer:sides.outer.angular_node_difference}}));
  }
  const selected=which||response.columns,columns=[];
  for(const j of selected){
