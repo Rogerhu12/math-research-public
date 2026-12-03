@@ -13,7 +13,7 @@
     "error_time": "2026-12-03T22:40:20.4875513Z",
     "exception": "TypeError: bound() got multiple values for argument 'original'"
   },
-  "code_location": "amplitude_previously_unread_path_angles_4f20805d.py:44",
+  "code_location": "amplitude_previously_unread_path_angles_4f20805d.py:43",
   "actual_failure_phase": "binding the private runner before entering the numerical main function",
   "artifact_output_count": 0,
   "new_equilibria": 0,
