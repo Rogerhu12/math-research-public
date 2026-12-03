@@ -722,3 +722,15 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python scripts/tangent_kernel_microbenc
 合成预应力块的708²/840²完整矩阵与原HVP逐列法相对差3.38e−16/3.34e−16，8个中心差分各不超过6.56e−12；软件过程RSS约97–98 MiB。纯组装时基预测缩短，不含真实几何、自然参考或I/O，不承诺云墙钟；这些数值不是壳平衡或物理特征值。[方法与适用范围](notes/AMPLITUDE_COMPLETE_TANGENT_ASSEMBLY_4f20805d.md) · [时基和原始检查](results/software_tangent_4f20805d/spectrum_kernel_budget_4f20805d.json)
 
 手持覆盖表冻结03:04:58 UTC的16工况查询，并将03:06/03:07的h020及旧重复批次补充另记时间。`scripts/held_contact_matrix_4f20805d.py`只读保存小表，输出 [JSON](results/held_contact_matrix_4f20805d.json) 和 [CSV](results/held_contact_matrix_4f20805d.csv)；已两次逐字复现。L1为16完整、L2为3完整+2前缀，16个工程工况均未通过完整验收。旧零量绝对容差与严格细级相对口径分列，零初态不伪造相对通过；未发布工件不计新平衡。
+
+### 11.24 固定指距两端条件的完整实际往返（4f20805d）
+
+`scripts/contact_fixed_free_sync_completed_4f20805d.cjs` 只读取已完成的运行46979218720自由/同步实际曲线及原46926975423同步87态，按冻结参数逐个核run.json、文本成员SHA、原87记录、58新父边与10释放父边，再输出两条145点、8/10释放及共同控制差额。准备检查点382d258190233ade299dce0380afc59a31264743；脚本SHA与各ZIP身份见参数和主JSON。新同步NPZ的额外独立二进制复核尚未完成，摘要明记false。
+
+在工程目录运行（先取得原文本回执，不重新运行求解器）：
+
+```bash
+node scripts/contact_fixed_free_sync_completed_4f20805d.cjs . /tmp/q151-fixed-end-comparison
+```
+
+所有六CSV和主JSON须逐字匹配提交版；脚本可在标准Node或纯JS运行器调用其两段纯函数，先前云端V8实执行已一致。root另独立从小CSV核145+145和8+10、41/145两组门、8个谱未决、三项峰值和弧度圈功，与主JSON一致。文件不替代新NPZ核验、位移空间/角步收敛，也不触发新物理作业。详见[完整范围与原值](notes/CONTACT_FIXED_ENDS_COMPLETED_4f20805d.md)。
