@@ -26,6 +26,8 @@
 
 [R1110](results/R1110-small-height-proves-horizontal-primitivity-of-the-original-scalar-line-units.md) 另给真实横向输入：每个大惰p的原完整scalar-line L_C及奇比V_C非p次幂，h≪logp，单ray轨长度≫p loglogp/log²p。此处p幂检测在整个I^ab，原常数已付；但完整Δ指定ψ及末端D_ℓ仍可能消失。继续把小高度约束带到这两项，不能将原值本原直接替代κ_ℓ本原。
 
+[R1111](results/R1111-small-integral-selectors-preserve-the-prescribed-growing-tame-character.md) 进一步保原ω在指定H_m上的角色，无需另选有利Frobenius轨；同一V、ℓ对m≤logp/(8loglogp)全部有长非零ray。完整Δ的目标角色仍可能不出现：多个限制可由不同full角色供给，全Δ的selector高度界失效。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除
