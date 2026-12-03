@@ -20,7 +20,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
       with:
-        ref: 23e753023312ff409c7c0d0cfecf323d8722c3ad
+        ref: 698ae3ff21d80097aa2d5c877fa1f5088d020632
         fetch-depth: 1
         filter: blob:none
         sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
@@ -54,7 +54,7 @@ jobs:
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/uniform-terminal"
-        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); assert hashlib.sha256(p.read_bytes()).hexdigest()=="9643a2f09508f59192e47fc38ed83d42c55212117a63aa173c0fdf917e11c01c"' "$S/refine_paid_shoulder_terminal_uniform.cjs"
+        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); assert hashlib.sha256(p.read_bytes()).hexdigest()=="b184746bf3a129cd976581b5831678c55307558bfa6589e9abd552d3fdf664a2"' "$S/refine_paid_shoulder_terminal_uniform.cjs"
         node --check "$S/refine_paid_shoulder_terminal_uniform.cjs"
         python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/uniform-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 "$S/refine_paid_shoulder_terminal_uniform.cjs" "$RUNNER_TEMP/original-terminal" "$P"
     - uses: actions/upload-artifact@v4
