@@ -43,8 +43,9 @@ def embed(x, fine_size, kept):
 
 
 def _basis_equal(old, fine, oldK):
-    if (not all(np.array_equal(a, b) for a,b in zip(old.H, fine.H))
-            or not all(np.array_equal(a, b[:, :, :oldK]) for a,b in zip(old.B, fine.B))
+    harmonics=old.H[0].shape[1]
+    if (not all(np.array_equal(a, b[:,:harmonics]) for a,b in zip(old.H, fine.H))
+            or not all(np.array_equal(a, b[:,:harmonics,:oldK]) for a,b in zip(old.B, fine.B))
             or len(old.extra) != len(fine.extra)
             or not all(np.array_equal(a,b) for a,b in zip(old.extra, fine.extra))):
         raise ValueError('Old Cartesian jets differ in the extended physical basis')

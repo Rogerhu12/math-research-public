@@ -28,18 +28,23 @@ export function receive(runText,headText,planText,artifact,registration) {
   assert.equal(r.job.args[r.job.args.indexOf('--parent-plan-sha256')+1],H(planText));
   assert.equal(artifact.name,'q151-extension-'+r.run_id+'-'+r.attempt+'-'+r.case);
   assert.ok(Number.isInteger(artifact.id) && artifact.size_in_bytes>0 && /^sha256:[0-9a-f]{64}$/.test(artifact.digest));
-  const target=registration.kind==='K20'?20:16;
-  const allowed=target===20?1029:825,oldallowed=allowed-204;
-  const head=target===20?'order20_summary.json':'ritz_summary.json';
-  const detail=target===20?'order20_result.json':'ritz_result.json';
+  const legacy20=registration.kind==='K20';
+  const next=registration.kind==='terminal-radial';
+  assert.ok(legacy20 || next || registration.kind==='K16','Unregistered Ritz summary family');
+  const target=legacy20?20:next?p.target_K:16;
+  assert.ok([16,20,24].includes(target));
+  if(next){assert.equal(s.target_K,target);assert.equal(s.coarse_K,target-4);assert.equal(p.anchor.registered_control.K,target-4);}
+  const allowed=51*target+9,oldallowed=allowed-204;
+  const head=legacy20?'order20_summary.json':'ritz_summary.json';
+  const detail=legacy20?'order20_result.json':'ritz_result.json';
   assert.equal(H(headText),r.outputs[head].sha256);
   assert.equal(Buffer.byteLength(headText),r.outputs[head].bytes);
   assert.equal(s.detailed_sha256,r.outputs[detail].sha256);
   const ep=r.outputs[s.endpoint];
   assert.ok(ep && ep.npy_raw_payload_sha256['x.npy']===s.final.x_sha256);
-  const registered=target===20?p.K16:p.anchor;
-  if (target===20) assert.deepEqual(s.parent,p); else assert.deepEqual(s.parent,p.anchor);
-  const nesting=target===20?s.space:s.inclusion;
+  const registered=legacy20?p.K16:p.anchor;
+  if (legacy20) assert.deepEqual(s.parent,p); else assert.deepEqual(s.parent,p.anchor);
+  const nesting=legacy20?s.space:s.inclusion;
   assert.equal(nesting.old_allowed,oldallowed);assert.equal(nesting.fine_allowed,allowed);
   assert.equal(nesting.added,204);assert.ok(nesting.old_columns_retained_exact);
   assert.equal(s.spectrum_head.dimension,allowed);
@@ -50,11 +55,11 @@ export function receive(runText,headText,planText,artifact,registration) {
     'surface_most_compressive_strain','surface_most_tensile_strain'];
   const vm=['exterior_von_mises_MPa','interior_von_mises_MPa','surface_von_mises_MPa'];
   const allFace=['membrane_J','bending_J','shell_J',...faceNames];
-  const hand=compare(target===20?s.adjacent:s.quantities_adjacent,handNames);
-  const handTable=target===20?s.adjacent:s.quantities_adjacent;
+  const hand=compare(legacy20?s.adjacent:s.quantities_adjacent,handNames);
+  const handTable=legacy20?s.adjacent:s.quantities_adjacent;
   const shellHand=compare(handTable,handNames.filter(x=>x!=='contact_J'));
   const area=compare(handTable,['finger_area_mm2_0','finger_area_mm2_1']);
-  const indentation=target===16?compare(s.hand_adjacent,['minus_inward_from_fitted_family_mm','plus_inward_from_fitted_family_mm']):null;
+  const indentation=legacy20?null:compare(s.hand_adjacent,['minus_inward_from_fitted_family_mm','plus_inward_from_fitted_family_mm']);
   const material=compare(s.face_adjacent,faceNames);
   const optionalVM=compare(s.face_adjacent,vm);
   const axes={};
@@ -65,15 +70,15 @@ export function receive(runText,headText,planText,artifact,registration) {
   }
   for(const name of ['radial','angular']) assert.ok(axes[name]);
   const src={};
-  for (const [name,k] of Object.entries(target===20?s.independent_source:s.source_axes)){
-    const table=target===20?k.quantities:k.physics;
+  for (const [name,k] of Object.entries(legacy20?s.independent_source:s.source_axes)){
+    const table=legacy20?k.quantities:k.physics;
     const items=compare(table,[...handNames.filter(x=>x!=='contact_J'),...faceNames]);
     const penalty=compare(table,['contact_J']);
     src[name]={projected_inf:k.projected_inf,stationary:k.stationary,pass:items.pass,contact_penalty_relative:penalty.items.contact_J.relative_to_fine,
           failed:items.failed,undefined_fine:items.undefined_fine};
   }
   for(const name of ['g3t512','g5t256']) assert.ok(src[name]);
-  const refine=target===20?s.K20_contact_probe_refinement:s.spectrum_refinement;
+  const refine=legacy20?s.K20_contact_probe_refinement:s.spectrum_refinement;
   const refined=refine?.final_classification;
   const positive=s.spectrum_head.classification==='resolved_positive' ||
       (s.spectrum_head.classification==='inconclusive_active_set_switch_at_probe' &&
@@ -93,10 +98,10 @@ export function receive(runText,headText,planText,artifact,registration) {
      discrete_contact_coverage:area,local_indentation_adjacent:indentation,space_global_strains:material,additional_von_mises:optionalVM,
      same_field_peak_axes:axes,separate_source_axes:src,original_full_tangent:s.spectrum_head,
      refined_same_field_if_needed:refine??null,finite_model_stability_resolved_positive:positive,
-     original_parent_stability:target===20?s.signed_K16_spectrum:s.old_spectrum,
+     original_parent_stability:legacy20?s.signed_K16_spectrum:s.old_spectrum,
      parent_refinement_if_needed:s.K16_contact_probe_refinement??null,
-     time_s:target===20?s.timing_seconds:s.timing_s,
-     actual_finger_quantities:target===20?s.local_indentation:s.hand_adjacent,
+     time_s:legacy20?s.timing_seconds:s.timing_s,
+     actual_finger_quantities:legacy20?s.local_indentation:s.hand_adjacent,
      shell_force_torque_shape_and_strain_scope_pass:pass,
      shell_force_torque_shape_strain_and_indentation_scope_pass:indentation==null?null:pass&&indentation.pass,
      coverage_scope_pass:area.pass,
