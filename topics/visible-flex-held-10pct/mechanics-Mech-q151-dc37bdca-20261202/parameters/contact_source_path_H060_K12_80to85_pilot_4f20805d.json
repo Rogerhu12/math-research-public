@@ -1,0 +1,40 @@
+{
+  "schema": "q151-pilot-one-genuine-held-source-step-v1",
+  "native_plan": "parameters/contact_F15_physical_extrema_4f20805d.json",
+  "native_plan_sha256": "8904e906879624442f1ce5a7e697a47d2529d04daa96dfe36dea71e214b01acb",
+  "native_zip_bytes": 1337051,
+  "algorithm_parameters": "parameters/contact_source_path_predictor_4f20805d.json",
+  "algorithm_sha256": "c7aee5b2f1bf045066bc2e460bdbc99ebd44fe15e5bb40393adc59d910b9527c",
+  "anchor": {
+    "kind": "K12-fine-finger",
+    "index": 16,
+    "run": "47077499725",
+    "case": "contact-F15-outgoing80-finer-finger-quadrature",
+    "source_sha": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
+    "receipt_path": "results/runs/47077499725/extension-1-contact-F15-outgoing80-finer-finger-quadrature/run.json",
+    "receipt_sha256": "98b4c5f097dc73003d2642b02bce070e8eed0a148713f0ef919e3af1a4f9ea2b",
+    "artifact_id": 15706861251,
+    "zip_bytes": 6077052,
+    "zip_sha256": "03ef592ada2a0268c0374ef67965ba5c71fa260fa473b450563e7641017d5465",
+    "summary_member": "contact_grid_summary.json",
+    "summary_sha256": "67ecdd9d783c98f12db38c25e16f66252ef87f3141d193bc976563dc289e506a",
+    "detailed_member": "contact_grid_result.json",
+    "endpoint": "completed/5885def6ff4d874e57cc27c1db403f5660b57eba2322ec44a253a2b7f476e7d0.npz",
+    "endpoint_sha256": "5885def6ff4d874e57cc27c1db403f5660b57eba2322ec44a253a2b7f476e7d0",
+    "x_sha256": "a8922157e81b26237ed2ee84385978942a620f8352d657fefab5d736f2c9d2f9",
+    "registered_control": {
+      "K": 12,
+      "M": 8,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 128,
+      "theta_deg": 80,
+      "W_sha256": "d12542811b033438f8ecee3c6a7ffc1a59207d192ead65766cb3b9f49299a093",
+      "A_sha256": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9"
+    }
+  },
+  "indices": [
+    17
+  ],
+  "scope": "Executable single-step reference on the measured K12, kp128, fine-contact endpoint. No spatial or penalty convergence is inherited. The target and launch are selected after the separate actual K16 and penalty results."
+}
