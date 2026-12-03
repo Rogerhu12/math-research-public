@@ -248,3 +248,15 @@ $$
 [R34](results/R34-the-original-two-variable-cofactor-and-one-prime-quadratic-product.md)在全部充分大普通分裂p把实际原global class识别为整微分矩阵的signed maximal minors。usual Sha[p]非零迫所有原残余二次项分别消失，不抹去高余维项。单π核的精确范数及Euler算子的可逆性给单barπ²除点群上的三个原二次加权乘积皆为p幂。任一非幂足以推出整个usual primary group零；这是强于仅有限性的modp充分判据，尚未证明在无穷p触发。原特征零二维低阶条件仍保留。
 
 [R35](results/R35-the-original-cubic-as-two-ramified-hilbert-measures.md)在p≡−1 mod20·137·219的固定正密度素类，把原C³精确写为两个实际moving Hilbert测度的annulus积分。600系数、完整CM twist及第二边的Norm(u)均保留。真正半线性反对称使所有深层环带模p为零，只余非Fp残余斜率的level2双测度差，权由首Witt有限对数明确给出。固定图交数U^600被完整vertical项U^−600抵消；尚未证明剩余积分在无穷p非零。若把其模p值降到固定单位的Fermat商，仍须单独证明所需无穷非Wieferich性质，不能把它当已知。
+
+
+## 两个原反圆分全局行与通常群的当前缺口
+
+[R36](results/R36-the-three-variable-global-determinant-and-the-original-gaussian-normal.md)在 $\eta(p)=-1$ 的惰素上将两个原 Gaussian 行放在同一三变量全局限制行列式中。新增的 $J$ 反圆分方向在 $G_F$ 上一阶交换两行，调整圆分切向后在严格处给非零非分歧角色。[R39](results/R39-the-self-dual-anticyclotomic-plane-and-the-original-two-source-torsion-length.md)由实二次底域上的真实辛极化证明整个 $C=0$ 双平面行列式为零，反圆分泛点有唯一严格线。因而 R23 的原 $Q$ 只读非分歧切向的行列式一阶导数。R33 新 §5 将同一 $Q\bmod Z^6$ 化为两个真实局部一阶杯积 primitive 的中心差减去 $J$-Artin 的 uniformizer 修正，无须给出整个全局盘的几何 primitive。尚无该导数在无穷 $p$ 非零的定理。
+
+R39 的 $t_p$ 是两源严格复形在 $L[[Z]]$ 上的 $H^2$ 挠部长度。$t_p\le4$ 足以推出一条原通常主部有限，无须圆分高度非零；$t_p=2$ 推出两条都有限。设 $h_d$ 为原全局 $H^2$ 在同一反圆分 DVR 上的长度，$b_d$ 为其 primitive 全局核在原正号局部线中的指数。则 $t_p=h_a+h_b-|b_a-b_b|$。不能从固定有限个 Robert 单位的乘法独立推得这些局部化、饱和后的指数有界。
+
+[R42](results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)对两条各自、充分大惰 $p$ 的两个 $\eta$ 符号都给精确判据。记 $Y_d$ 为秩一 signed 对偶 Selmer 的 $L[[Z]]$-挠部，$\tau_d=\operatorname{length}Y_d=h_d-b_d$。则 $\dim_L Y_d/ZY_d$ 为原通常 $\Sha[p^\infty]$ 余秩，故原主部有限当且仅当 $\tau_d=0$，也当且仅当 $\operatorname{ord}_ZA_d=2h_d$；允许 $h_d>1$。Agboola–Howard II Th.4.2 的理想乘积、母题 R1067 §99 的 $b_d\le h_d$ 及二阶非零的充分判据是已有输入。最短惰素缺口为**在无穷多个 $p$ 上证明 $\min(\tau_{137},\tau_{219})=0$**。这准确消除了单独要求原二阶系数非零的强条件；尚无控制 $\tau_d$ 跨研究素数分布的界。
+
+R37/R38 在全部充分大惰素上将原模 $p$ 的 $I^3$ 条件刻画为升层 Robert 乘积的 Lang/Artin–Schreier 惯性消失。谱系、Swan 或首圈的精确改写没有新增水平非消失。#14 R53（9405f3804c122664981778c287709e128b248533）已给正权支撑和分母质量，但未控制同块分子抵消；#14 R54（2cc228ae9ca3e1187bbd9c6c9bb487d7a8d6dda4）给真固定正次数 Gaussian theta 截面与其普通原 Mellin 测度，但截面非零不决定原对数矩。#17 R27（e470e6d4d4af0977547d06b62b505d585bb50704）确定原模 $p$ 二维局部模的两个增广坐标，并给逐源新恒等式，仍须控制原正阶局部化/全局饱和。
+
