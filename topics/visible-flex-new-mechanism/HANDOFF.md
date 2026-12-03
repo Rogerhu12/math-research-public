@@ -30,9 +30,9 @@ d1c813完整mixed几何证明+8c9b纯Fraction首47004416413/b9d0bc6b已过：原
 ## 真负肩、整个正盘与全闭几何
 
 d8f593完整非线性负入口/周期monodromy与355574的c=.07真肩成立：t≤.5主曲率≤3.125；新73ea已证明整个真.5肩+腰全|d|<.32法管单射，达到入口真焦距，自身D<2.97。仅证明用旧p虚延.65，不可代实际mixed桥。a8a4真面积工作B(.43)−B0>.0119、B(.5)−B0>.0195，原>.80缺额未付清。e084的floor.30/width.04闭比较D<2.77、reach>.28、fullO3材>.848，远cap真g未匹。
-57035完整球盘SPD Monge–Ampère Dirichlet；1ee9全rim M局部唯一盘/κmax在rim；a0fa真实两侧切球给整个盘内嵌入和盘内双切球，外cap弦未证。cfc142开rim弧(L,M)决定C²正盘，常对只准单位球；真a=.9斜spindle全盘±2/3管，两个紧支径向脉冲对所有偶频完整匹L/M并独保n/均值，Codazzi精确，中环Gauss仍缺。
+完整正盘Dirichlet/全rim与开弧唯一性/盘内两侧球已证；真a=.9斜spindle全盘±2/3管，两径向脉冲匹所有偶频L/M并独保n/均值，Codazzi精确，中环Gauss仍缺；原57035/1ee9/a0fa/cfc142详archive/open。
 旧静态397982/46993792525/d28e05e1：Gauss1.3159865、XYZ Gram尾16020.05、极spread.876349、材比.24689失败，fine4601a2c6留，不再狭腰升阶。
-真.5出口+mixed环+全spindle d9975/8c94/855c/7781，run47002297778/job143897931885：512设计p/σ、1024固定p/σ拟桥、1536全系数冻独读，三迹/单刚rim/XYZ Gram/极spread全读，待返。
+真.5出口+mixed环+全spindle d9975/8c94/855c/7781，run47002297778/job143897931885待返：512设计、1024冻p/σ拟桥、1536全系数冻读，三迹/单刚rim/XYZ Gram/极spread。新34928[同g越旧斜率门](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)：h_j=p′²+r_j⁻²合作输运，真.90前沿消最低圆区使β>b=.30；同p=1+.07t⁴真全圈可过t_b=(15/14)^(1/3)并更长。只从已保存.5态接新段，新增reach不借旧证。
 dbefd真极值前沿：r/s达R_k iff整[u−J_k,u+J_k]初态恒k；b=.17短.30肩消低圆区但旧薄帽未厚。新72bfb[闭厚短肩](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)：b=5e−7、H=3.125+.001cos、p″≤5e−12，真T=.30的J_b>1.31，原极圆弧全消。到.34按真2jet回柱，w_u主项aγ′不用a≈κ；固定高polar Jacobian余量>.00057−.00018，全signed.303单射。真凸core+.31球双帽跨区法管完整，标后D<2.93、全时reach>.30、材>1.04>.35D且δE>0。只是腰/标/两完整.30肩共g；远strip及cap共同g仍开，不把小系数当同g精化。
 
 新0bb0[实际闭球全reach判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)：真实C² X:S²→R³，内向S满足|S|≤1/r、水平v=a×n非零时kh>0且kh≥r|detS|、v0时S>0，则全部|d|<r有符号法图单射并reach≥r。Morse/Poincaré–Hopf给同两极，每一层单凸圈，固定高度/法角支持导数1/|N_h|≥1给所有偏距全局分离，含极点限值。只作用实际全局X，不能把数值二形或多份cap配准当输入；未解桥尚不适用。
