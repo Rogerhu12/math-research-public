@@ -65,3 +65,7 @@ R343已严格证原bf5e固定对数极段的G有第四谐波；约6e−12上界�
 第一次同g fixed-clock最终谱.0526868，非收敛；free设计.00909395有降低但支撑坏。wholeP第一次标量/世界输出也诚实失败，世界谱6.498/1.555。新工作分别查精确嵌套起点、保像材料纬、真卷帽参数，及P同一空间发展的有符号角框transport；全部依据原实际工件，见[回执](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)。
 
 wholeP第一次的实际world坏峰已用独立signed transport重现，整Jac数值核对≤1.26e−9；新主求解用实际world BC和终端frame闭帽行，保原同一NPZ并精确锁真实幅差，解除额外三阶镜限制。固定与改g范围明列，仍须用真实develop/二jet/连续法管决定，不以条件P读数代替全图。
+
+## 2026-12-04：世界目标的实际下降与二阶帽缝
+
+[47202760840实返](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md) fixed/design实际Gram .08830/.05479，真二阶帽缝 .07795/.08798；设计还在下降，但未闭且厚度未过。从真实design checkpoint续行同空间，加入末frame的角H¹行并开放真实极盘轴距p，全部Jac链与独立develop检查保留。MA读数不再替代world读数。

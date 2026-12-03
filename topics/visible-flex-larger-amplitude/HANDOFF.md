@@ -1,52 +1,39 @@
 # HANDOFF — visible-flex-larger-amplitude
 
-**未完成。当前会话 Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。** 私库Rogerhu12/math-research的QUEUE已于566ccd7bfad71cca709bbef88e82e4733e04c6dd登记进行中。
+**未完成；Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。** 私库 QUEUE 已于566ccd7bfad71cca709bbef88e82e4733e04c6dd登记进行中。不得停在阶段报告或等回复，达到README全部完成标准后仍改进强比值。
 
-## 目标、规则与同步
+## 目标与规则
 
-同一个连通闭曲面，F_t为强C²连续嵌入；同一个固定度量在同一物理参数、同一时间区间做整域精化。全E3（含反射）材料商δmat≥.2D，整像商δE>0，全时reach≥.1D，D为整个初始像直径；不以tiny-scale非等距扰动冒充精化。数值与严格存在缺口分别报告；提供多份<5MB的全材料网格。材料滑移有效，握持区不是条件。
+同一连通闭曲面，F_t为强C²连续嵌入；D是整个初始像直径，全E3含反射的δmat≥.2D、整像商δE>0、全时reach≥.1D。必须同一固定g、同物理参数/时间区间整域Gram≤1e-6，并真实精化至机器/原求解容差；tiny非等距扰动不算。数值与严格存在缺口分开；多份全材料网格各<5MB。握持区非条件，材料滑移有效。
 
-已真实部分克隆/pull，完整读两README、原HANDOFF、log/open/notes；公开库最后实际pull/规则已读提交16eb9a99fb88454ad9db205e97258c4ddbf07ccb。私库已读3b015ce39058702db2c1c275754bdef8f42baf64，QUEUE前核b88d4c77a7fb9934945dfa720e8b0af27b49b9d0根规无变。19:17 UTC起终端502，20:12再次返回无可用执行环境。按根8/17用GitHub小文本API及公开Actions继续；本次基准6b590985aef2c2b60cdcc2c4e14ca198e8ffe204双README blob仍为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。API核对没有写成git pull；环境恢复立即pull/rebase，仅读规则差异；此后每小时至少pull一次。非快进立即重读当前head/规则并普通提交、CAS重试，绝不force。
+已真实部分克隆/pull并完整读根/topic README、原H、log/open/notes。最后真实pull/规则读16eb9a99fb88454ad9db205e97258c4ddbf07ccb；19:17 UTC后终端502，20:12及21时重试均报无可用执行环境。按根8/17用小文本GitHub API和公开Actions；没有将API核对写成git pull。恢复立刻pull/rebase、仅读README差异，以后每小时至少pull；NFF立即重读最新head/规则、普通提交CAS重试，不force。本次两README读9559f6091b621c2bb3cc935a3b1def42bdbaff5e，blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e，无变化。
 
-正式计算在本公开库Actions；所有可重算数据留工件，git保源/参数/运行与SHA。目录<200000000B，H<10000B，单md<100000B。本轮已退去原完成派生报告，见相应notes，原源/拟合参数/精确SHA与历史未删。专职全局代理global_review保留；另外amplitude_transfer负责自由整图与卷帽，constructive_path负责真实双端闭桥；全部gpt-6.2-astra/ultra。
+正式算例在本公开库Actions；可重算数据只留工件，git存源/参数/真实run与SHA。topic<200000000B；97835d实际CI核199903709B，此后新增源/正文须继续预留预算。H<10000B，md<100000B。global_review保全局核验；amplitude_transfer管真腰/全图，constructive_path管完整世界约束；三者同gpt-6.2-astra/ultra。各结论写完即推。
 
-## 前记录与不重复边界
+## 不重复范围
 
-前会话完整[接手HANDOFF](https://github.com/Rogerhu12/math-research-public/blob/37dd8d5d35c1c86c6c84d56f72a76c214d27987a/topics/visible-flex-larger-amplitude/HANDOFF.md)、open.md/log.md/results索引保全部旧结论。Run159/163已返完整密查，Gram.09486008/4.93631321，失败；160/164/165按12月3日新规停过，断点保留，非不可行证明。原bf5e全族幅度上界R9032<.171259，禁止重登记；R343更证明其固定对数极段没有共同相位g，约6e-12上界仍真，不能仅求值细化成精确零。R731有限分段解析真平整圆端限制不能靠升一次样条次数消掉。所有失败和SHA见本会话notes。
+[前完整H](https://github.com/Rogerhu12/math-research-public/blob/37dd8d5d35c1c86c6c84d56f72a76c214d27987a/topics/visible-flex-larger-amplitude/HANDOFF.md)与本轮较早[H快照](https://github.com/Rogerhu12/math-research-public/blob/aef36acd449be9d5c020df9715c972f1b6670a7f/topics/visible-flex-larger-amplitude/HANDOFF.md)、open/log/results、[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)保原全部结论。Run159/163实谱.09486/4.93631失败；160/164/165按新规停过，保断点，非不可行证明。R9032原bf5e全族幅比<.171259；R343固定对数cap无共同phase g，约6e-12上界仍真但不是零收敛。R731有限分段解析平圆端限制不能只升次数。R1304仅强局部赤道；cos16开放肩K64/96/128至1.14e-10，未闭。R351/R520/R1236真小幅闭族无宏幅区间下界；R1252静强盘不能借另一角钟；R1028窄关节不自动积宏角。
 
-R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的K64/96/128误差4.26e-7/6.57e-9/1.14e-10，未闭。R1236、R351、R520等真闭精确小幅族没有可用宏幅区间下界；R1252含强盘但该盘逐点静止，不能借R1243另一角钟幅度。R1028的多窄关节在固定厚度下不会自动累成宏角。全局缺口见[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)。
+原.64强闭比较图已有5份2.15MB材料PLY和Gram.01367，几何尚无全域证书；三次云回放已核不重做。负帽实际端组强下界.43583，但整桥47192585365、47194892084实际全图谱.17至3.4、非局部法弦极差；不再细化同坏负帽输入，见[负帽续行](notes/2026-12-04-bbc97128-joint-endpoint-continuation.md)。五标离腰鞍终态谱.05271、κD23.27，最优权后幅比也仅.19652；不能借端组幅度当全图通过。
 
-## 已冻结的整面比较与实际输出
+## 当前实际完整闭图
 
-[.64强闭比较图](notes/2026-12-04-bbc97128-constructive-path.md)已有源参及5个约2.15MB材料PLY，真实Gram.01367261，几何代理幅比.2058/厚比.1021未获全域证书。原固定形状K=1纬的内蕴角变说明需改形；世界位置交替投影只降RMS不降max。三次公开重放47173564540/47178122435/47181729442均取回核SHA，不重跑同一失败图。
+[宽图/冻结g](notes/2026-12-04-bbc97128-wide-body-and-frozen-metric.md)：run47194161338强artifact15767778908/wide.json（SHA7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd），δ=.52、Dsample2.550022、幅比.2039198、κD9.92572、pair上界/D≈.10078；真卷帽六jet误差≤2.83e-13，但arc谱.01415744、W=.250149<.1D。旧窄领曲率峰已定位并真实改宽，不重复原窄输入。
 
-[自由平极盘fine14](notes/2026-12-04-bbc97128-free-polar-comparison.md)：独立arc谱.1319686、δ/Dsample=.20113，镜对reach必要比.09980964。旧终端s18/s22分别arc谱约.029/.023，尚未补交的本地字节不得凭空重造；新云端卷帽程序不依赖这些本地文件。
+[最新实返](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)：设计run47196206294的design26（artifact15769712850，SHA d2a6f0da…）完整闭图谱.00909395、幅比.2029309、κD10.00995、W=.2370。多纬run47196658352最强仍原腰，谱.013465/幅比.200475。freecap run47200867745真实三帽参改变后谱.0133615，只有.77%改善，勿重跑相同55步。
 
-[真实负帽/P](notes/2026-12-04-bbc97128-negative-cap-and-second-pole.md)的47185870890/artifact15766285222已由云runner回读全部JSON：R=.6,y0=2.5,P=C-.8nC，65/257标fullE3浮点下界.42998689/.43582919，必要D≥1.59619、曲率允许D≤2.25013。只是实际端组输入，未闭。
+原冻结g的非嵌套J30→33先把导数弄坏；[严格嵌套](notes/2026-12-04-bbc97128-nested-clock-and-latitude-scope.md)已保六jet≤8.37e-12，真实同g谱.0141574→.0132098→.0117084，未收敛。保像重标仅~.2%改善，不重复附近基。原g+原测地平腰存在局部厚度冲突；有向证书见下一项，只排这组同时保留条件。
 
-## 当前整图续行
+[单真柱腰](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)实际run47204243610保完整有理γ与.52弦、首径格K=0，885自由量；85步密查谱.0281342、κD13.1245、幅比.196416，失败在新过渡，不扫描宽度。artifact15772738825有原/末完整系数和Arb。同run的112bit/4096胞原g平腰证书确证κmaxD>24.466，reach/D<.040874（原腰本身D≥2.23154），正文正登记；不排改变腰线或改g。
 
-[弱卷帽实际回执](notes/2026-12-04-bbc97128-actual-whole-body-continuation.md)：47192585677/artifact15768404408保baseline/.42/.512所有参数；.512密查arc谱.013003874、δ/Dsample=.19963256、κD12.1890、法弦上界/D=.08437，失败。真帽2jet误差≤2.83e-13。新的47194161338在原.42/.512上直接续行，真lifting W=.38、停径.08，额外采整个接合区并打印曲率峰位置。先核实际结果，再决定新的自由度，不重拟126MB原输入。
+[全图方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)run47204077938已返：freecap/design26纯度量步密谱.00794493/.00716356，却κD17.8969/18.9260且实际pair上界/D .06071/.05747，厚度失败。低阶角误差在前1/4径段集中；下一输入直接限制实际κg±II的一阶矩阵，不复跑相同无曲率方向。
 
-五标整球47192586492曾因空系数块索引dtype失败，已修np.intp。新版只有南真卷帽和五个真实标量点约束，撤中央反射及硬整帽，北极自由二次项；幅度软行用实际min{hypot(|a|-|b|,2h),hypot(|a|-|b|,p)}。47194161364三支为独立温和种、原弱baseline转移、原.42转移；保存完整cap宽/停径参数，训练/审计均采真collar。增加K/J时g仍在设计，不是固定g收敛。
+## 平方距离完整闭合路线
 
-[负帽闭桥三支实际回执](notes/2026-12-04-bbc97128-joint-endpoint-continuation.md)：47192585365的free/bent/matched都已返回，末谱.33935/3.41241/1.33761，均失败。free的真实sigma.04 checkpoint artifact15766784632/state_0.04000.npz被直接续用。新源修matched平种的90度材料剪切及过早弦差；两新支只到sigma.10/.30，用两端98个真实材料点的fullE3权重下界，同时开放末端15变量、去gauge/pole正则。沿用J7（不冒称J7→J8为嵌套）、K4→5。小matched0/.02只验修复。源码及workflow已保存，待实际云输出；不再强追sigma1单负帽。
+[全P源](notes/2026-12-04-bbc97128-whole-potential.md)使用P=|X|²/2、g=L²dt²+r²du²；真实卷帽非解析lift支付两jet。精确MA零+W正的闭S²发展依R1234；全normal-offset reach判据复用R1182/邻题R342，不重登记。MA不是实际world Gram。首run47198806249 fixed/design真实world谱6.498/1.555，皆失败。
 
-两种算法的sample法弦半径都是reach上界，不能当下界；输出两端接缝近零不能代替全局同g。每获得一条真正结论即记录、普通推送。唯一当前主缺口仍是同一完整闭族的20%/10%与固定g全域精化；不断按实际输出改输入继续。
+signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世界目标](notes/2026-12-04-bbc97128-world-potential-objective.md)保精确.52材料弦、design真quarter根、末帽三向frame。run47202760840真实world fixed/design谱.088297/.054795，但帽六jet最坏.07795/.08798、κ及support仍不够，未闭。
 
+[本次回执与接续](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md)：只从实际design solved.npz（artifact15771054765，SHA65115f64a3180a9f7a72f26641b1f21fa9eedceec2737dbd703382127ca8a541）同J30/K14续行，加入末帽H¹角jet及自由真轴距p，精确p链和硬幅/period链均独核。打印分组成本、实际六jet、K0/平腰κ。保原权，数据只留工件；fixed旧g平台不重复。
 
-## 宽图已返、固定g与不同输入续行
-
-[实际宽图与同g程序](notes/2026-12-04-bbc97128-wide-body-and-frozen-metric.md)：47194161338强artifact15767778908/wide.json已核SHA，真δ=.52、δ/Dsample=.20391981、κD9.92572、法弦上界/D≈.10078，但arc谱.01415744、support=.250149仍低于.1Dsample。旧曲率峰确在s=.0425的旧collar，改宽后已移至腰侧。新fixed-clock分支永用此同一文件定义g*（SHA71726662…），ABC三项与完整Jac，关闭gauge/fair、不随层更新g*；另独立自由设计/腰外鞍高支换输入。参平均g*可实现性未证。API核05b322f9a014d60751127b22b1237c3c4a64a0ae双README未变。
-
-同宽输入另启[多纬材料整面](notes/2026-12-04-bbc97128-orbit-pool-scope.md)：去指定腰幅等式，仅保真实端条件；每步在≥97条实际纬上取fullE3八标与包含真帽的整图样径比，ratio.2007/55步。是g自由设计，Dsample下界和法弦upper的方向不变。负帽joint47194892084已返仍失败（soft/moderate谱.17016/.18771），不重细化这两坏图。API核8c136ae8cbbd68e501aa720f491013150ab8c936规则无差异。
-
-新增[完整P=|X|²/2路线](notes/2026-12-04-bbc97128-whole-potential.md)：同wide整图先真角重采样，再显式选g=L²dt²+r²du²；P两jet用真卷帽非解析lift付，三镜闭S2依R1234发展。固定/设计各45步并独立161×192实际空间积分，报world ABC/帽口/环闭合；MA小不冒充world小，采样κ/support不冒充连续界。法管判据复用R1182/R342。API核0c48f24f13b06e44cebe75f2c6c42c1878a202e2双README未变。
-
-[最新实返与续行](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)：47196206294 fixed谱.0526868（不收敛），design26谱.00909395但support.2370，saddle谱.05271/κD23.27；47196658352多纬最强仍腰，谱.013465/幅比.200475。47198806249 wholeP fixed/design实际world谱6.498/1.555、帽口.02775/.03978，皆失败。已启严格保原六jet嵌套、design26保像重标、orbit三真帽参数自由；P另用signed transport与这两份实际world逐点对照，核准后才把世界行放进LM。API核6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855根/topic规未变。
-
-P的[世界目标已实核后接入](notes/2026-12-04-bbc97128-world-potential-objective.md)：47200867999 signed transport与原真实world峰6.498/1.555吻合，链Jac≤1.26e-9。新LM主残差是实际B/C及末cap三向frame，撤额外C³腰锁、精确保.52弦，design精确period根；fixed和design共读同一原NPZ efa7caff…，不重新制g。独立develop另报真实曲率/support及六帽jet。API核8a547e8d0799650fad3f62568299603b53958a92规则未变。
-
-新增[完整图度量方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)，复用真实free-cap f943bb24…与design26 d2a6f0da…，每图只建一次纯度量Jac、两阻尼实际试步，并重审完整图/材料/κ/support/非局部弦；结果待返，L²预测不写成整域sup。终端21:14 UTC仍无可用环境，继续API；API核dc5dc65bd0b66791093ff28ceda3e1bcfdb26006双README无变。
-
-[真柱腰新输入](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)只改strong wide的第一个完整径格成精确广义柱面，原有理γ和.52弦逐项保留，外肩885自由量续行85步；是新g设计。另Arb核原g+原平面测地腰的Gauss/主曲率必要界，未出实返前不登记为证毕。API核97835d048a68564fbb28999838f8cdb1ed05763a两README无差异。
+所有Dsample是下界、pair半径是reach上界；支撑/κ样本不是全域证。唯一总缺口仍为真正完整闭族的全部20%/10%及同g整域精化；按实际输出更换输入继续，不以本H收尾。
