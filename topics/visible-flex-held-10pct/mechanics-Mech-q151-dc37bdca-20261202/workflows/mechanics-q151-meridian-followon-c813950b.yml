@@ -1,0 +1,113 @@
+name: q151 continue one sealed zero-amplitude meridian refinement
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_meridian_followon_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  LABEL: regional-meridian-H150-h060-a30-zero
+jobs:
+  one-point:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pin the numerical revision and the measured regional decision
+        run: |
+          set -euo pipefail
+          req="$TASK_DIR/parameters/amplitude_meridian_followon_launch_c813950b.json"
+          frozen="$RUNNER_TEMP/frozen"
+          mkdir -p "$frozen" "$RUNNER_TEMP/output" "$RUNNER_TEMP/states" "$RUNNER_TEMP/work"
+          ppath="$TASK_DIR/parameters/amplitude_meridian_followon_c813950b.json"
+          region="$TASK_DIR/results/amplitude_c813950b/local16_regional_change_c813950b.json"
+          git show "$GITHUB_SHA:$ppath" > "$RUNNER_TEMP/parameters.json"
+          git show "$GITHUB_SHA:$region" > "$RUNNER_TEMP/regional.json"
+          python - "$req" "$RUNNER_TEMP/parameters.json" "$RUNNER_TEMP/regional.json" "$GITHUB_ENV" <<'PY'
+          from pathlib import Path
+          import hashlib,json,re,sys
+          req,par,region,env=map(Path,sys.argv[1:])
+          r=json.loads(req.read_text());p=json.loads(par.read_text())
+          sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+          assert re.fullmatch("[0-9a-f]{40}",r["numerical_source"])
+          assert r["parameters_sha256"]==sha(par) and r["regional_receipt_sha256"]==p["regional_receipt_sha256"]==sha(region)
+          assert r["source_run"]==p["source_run"]==47002812056 and p["schema"]=="q151-meridian-followon-v1"
+          assert type(p["source_artifact_id"]) is int and p["source_artifact_id"]>0
+          assert re.fullmatch("[0-9a-f]{64}",p["source_zip_sha256"]) and p["common_radial_n"] in (96,192)
+          with env.open("a") as out:
+              for k,v in {"NUMERIC_SHA":r["numerical_source"],"SOURCE_ZIP_ID":p["source_artifact_id"],"SOURCE_ZIP_SHA":p["source_zip_sha256"]}.items():
+                  out.write(f"{k}={v}\n")
+          PY
+          freeze="$(python -c 'import json,sys;print(json.load(open(sys.argv[1]))["numerical_source"])' "$req")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$freeze"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          axes="$TASK_DIR/results/amplitude_c813950b/meridian_N192_axes_c813950b.json"
+          git archive "$freeze" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" "$axes" topics/visible-flex-held-10pct/scripts | tar -x -C "$frozen"
+          echo "FROZEN=$frozen/$TASK_DIR" >> "$GITHUB_ENV"
+          oldrules="$(git rev-parse "$GITHUB_SHA:README.md")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin main
+          pubmain="$(git rev-parse FETCH_HEAD)"
+          test "$oldrules" = "$(git rev-parse "$pubmain:README.md")"
+          git switch --detach "$pubmain"
+      - name: Verify the terminal archive, source geometry and both rule grids
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/artifacts"
+          gh api "$api/$SOURCE_ZIP_ID" > "$RUNNER_TEMP/asset.json"
+          python - "$RUNNER_TEMP/asset.json" "$SOURCE_ZIP_ID" "$SOURCE_ZIP_SHA" <<'PY'
+          import json,sys
+          d=json.load(open(sys.argv[1]))
+          assert d["id"]==int(sys.argv[2]) and d["workflow_run"]["id"]==47002812056
+          assert d["name"]=="q151-meridian-local16-c813950b-47002812056" and not d["expired"]
+          assert d["digest"]=="sha256:"+sys.argv[3]
+          PY
+          gh api "$api/$SOURCE_ZIP_ID/zip" > "$RUNNER_TEMP/source.zip"
+          gh api "$api/15666035590/zip" > "$RUNNER_TEMP/original-l48.zip"
+          echo "$SOURCE_ZIP_SHA  $RUNNER_TEMP/source.zip" | sha256sum --check
+          echo "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1  $RUNNER_TEMP/original-l48.zip" | sha256sum --check
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+          python "$FROZEN/scripts/run_meridian_followon_c813950b.py" solve --preflight-only \
+            --parameters "$RUNNER_TEMP/parameters.json" --artifact "$RUNNER_TEMP/source.zip" --original-l48-zip "$RUNNER_TEMP/original-l48.zip" \
+            --regional "$RUNNER_TEMP/regional.json" --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" --work "$RUNNER_TEMP/work"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level P-F24-meridian --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Compare only the selected adjacent pair
+        run: |
+          set -euo pipefail
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" --case H150 --level P-F24-meridian --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/run_meridian_followon_c813950b.py" solve \
+            --parameters "$RUNNER_TEMP/parameters.json" --artifact "$RUNNER_TEMP/source.zip" --original-l48-zip "$RUNNER_TEMP/original-l48.zip" \
+            --regional "$RUNNER_TEMP/regional.json" --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" --work "$RUNNER_TEMP/work"
+      - name: Publish small adjacent-level receipts
+        if: always()
+        run: |
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level P-F24-meridian --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-meridian-followon-c813950b-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/output
+            ${{ runner.temp }}/states
+          retention-days: 7
+

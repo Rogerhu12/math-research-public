@@ -1,0 +1,126 @@
+name: q151 locate both sealed meridian equilibria on their independent original-span rules
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_local16_regional_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  LABEL: local16-regional-readback-H150-h060-a30-zero
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  read-saved-fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 185
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze the two-grid regional lookup and the terminal numerical receipt
+        shell: bash
+        run: |
+          set -euo pipefail
+          req="$TASK_DIR/parameters/amplitude_local16_regional_launch_c813950b.json"
+          cp "$req" "$RUNNER_TEMP/region-request.json"
+          python - "$req" "$GITHUB_ENV" <<'PY'
+          import json,re,sys
+          d=json.load(open(sys.argv[1]))
+          assert d["source_run"]==47002812056 and d["numerical_source"]=="9bc4d82db553c93274156575666e5c6d2ba4300a"
+          assert d["source_numerical_commit"]=="2a093644f4ee7405dd53f76e1345aa0a66ceddf7" and d["orders"]==[4,6]
+          assert type(d["artifact_id"]) is int and d["artifact_id"]>0
+          assert re.fullmatch("[0-9a-f]{40}",d["terminal_commit"])
+          for key in ("artifact_sha256","terminal_receipt_sha256"):
+              assert re.fullmatch("[0-9a-f]{64}",d[key])
+          with open(sys.argv[2],"a") as out:
+              for env,key in (("NUMERIC_SHA","numerical_source"),("SOURCE_ASSET","artifact_id"),
+                              ("SOURCE_ZIP_SHA","artifact_sha256"),("TERMINAL_SHA","terminal_receipt_sha256")):
+                  out.write(f"{env}={d[key]}\n")
+          PY
+          read -r freeze terminal <<< "$(python -c 'import json,sys;d=json.load(open(sys.argv[1]));print(d["numerical_source"],d["terminal_commit"])' "$req")"
+          mkdir -p "$RUNNER_TEMP/frozen" "$RUNNER_TEMP/output" "$RUNNER_TEMP/states"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$freeze"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$terminal"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          rel="$TASK_DIR/results/amplitude_c813950b/runs/47002812056/local16-H150-h060-a30-zero-commonN96/meridian_local16.json"
+          git show "$terminal:$rel" > "$RUNNER_TEMP/terminal.json"
+          git archive "$freeze" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
+          frozen="$RUNNER_TEMP/frozen/$TASK_DIR"
+          echo "3ca46f9f06bae9325b03c4aa232fb1fcab288aade42fcf741cb54086fe38fb48  $frozen/scripts/locate_local16_meridian_change_c813950b.py" | sha256sum --check
+          echo "FROZEN=$frozen" >> "$GITHUB_ENV"
+          rules="$(git rev-parse "$GITHUB_SHA:README.md")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin main
+          pubmain="$(git rev-parse FETCH_HEAD)"
+          test "$rules" = "$(git rev-parse "$pubmain:README.md")"
+          git switch --detach "$pubmain"
+      - name: Verify the actual completed job, archives and all four state identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HELD10_GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47002812056" > "$RUNNER_TEMP/producer.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$SOURCE_ASSET" > "$RUNNER_TEMP/asset.json"
+          echo "$TERMINAL_SHA  $RUNNER_TEMP/terminal.json" | sha256sum --check
+          python - "$RUNNER_TEMP" <<'PY'
+          import json,sys
+          from pathlib import Path
+          p=Path(sys.argv[1]);d=json.loads((p/"region-request.json").read_text())
+          j=json.loads((p/"producer.json").read_text());a=json.loads((p/"asset.json").read_text())
+          t=json.loads((p/"terminal.json").read_text())
+          assert j["id"]==d["source_run"] and j["status"]=="completed" and j["conclusion"]=="success"
+          assert a["id"]==d["artifact_id"] and a["workflow_run"]["id"]==j["id"] and not a["expired"]
+          assert a["name"]=="q151-meridian-local16-c813950b-47002812056" and a["digest"]=="sha256:"+d["artifact_sha256"]
+          assert t["stage"]=="completed_adjacent_local_meridian_observations" and t["numerical_source"]==d["source_numerical_commit"]
+          assert str(t["run"])==str(j["id"]) and set(d["state_sha256"])=={"uniform_L48x64","central16_L64x64"}
+          states={k:{o:t["levels"][k]["rules"][o]["state"]["sha256"] for o in ("G4","G6")} for k in d["state_sha256"]}
+          assert states==d["state_sha256"]
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$SOURCE_ASSET/zip" > "$RUNNER_TEMP/local16.zip"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15666035590/zip" > "$RUNNER_TEMP/l48.zip"
+          echo "$SOURCE_ZIP_SHA  $RUNNER_TEMP/local16.zip" | sha256sum --check
+          echo "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1  $RUNNER_TEMP/l48.zip" | sha256sum --check
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level local16-regions --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Read the two archived fields on G4 and G6
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/read-both.sh" <<'SH'
+          set -euo pipefail
+          for order in 4 6; do
+            out="$RUNNER_TEMP/output/local16_regional_change_c813950b.json"
+            if test "$order" = 6; then out="$RUNNER_TEMP/output/local16_regional_change_G6_c813950b.json"; fi
+            python "$FROZEN/scripts/locate_local16_meridian_change_c813950b.py" --order "$order" \
+              --cache "$RUNNER_TEMP/cache" --artifact "$RUNNER_TEMP/local16.zip" --artifact-sha256 "$SOURCE_ZIP_SHA" \
+              --receipt-sha256 "$TERMINAL_SHA" --original-l48-zip "$RUNNER_TEMP/l48.zip" --out "$out"
+          done
+          SH
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" --case H150 --level local16-regions --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
+            timeout --signal=TERM --kill-after=20s 145m bash "$RUNNER_TEMP/read-both.sh"
+      - name: Publish the two small regional result tables
+        if: always()
+        shell: bash
+        run: |
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level local16-regions --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-local16-regional-c813950b-${{ github.run_id }}
+          path: ${{ runner.temp }}/output
+          retention-days: 7

@@ -1,0 +1,23 @@
+{
+  "source_run": 47002812056,
+  "source_numerical_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
+  "numerical_source": "9bc4d82db553c93274156575666e5c6d2ba4300a",
+  "terminal_commit": "799fb20a661e19d4ae97f5b9c4588bd98fa9e9bc",
+  "terminal_receipt_sha256": "b07208b65a1537c3e0478490bc0464816f265b25d437141f3d1526b3d4587920",
+  "artifact_id": 15677872781,
+  "artifact_sha256": "c6c387788ea91850fde61f41f576d19e1e3d17ab4479ef073fb65164277b2bc7",
+  "orders": [
+    4,
+    6
+  ],
+  "state_sha256": {
+    "uniform_L48x64": {
+      "G4": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+      "G6": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50"
+    },
+    "central16_L64x64": {
+      "G4": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+      "G6": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2"
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "scope": "H150, h=0.1 mm at material orientations 45 and 60 degrees; fixed two-harmonic paths from both seeds on both specified meshes. Sampled monotonicity applies only to these thirteen actual points per direction and level; 45-degree zero-amplitude reactions are numerically weak. Widths, activation barriers, full release stability, and critical thickness are unresolved.",
+  "data_checkout": "4abdc59cda9d3baed747064dc173822de1aae3ab",
+  "physical_run_id": "46932471762",
+  "new_equilibria": 0,
+  "field_arrays_opened": 0,
+  "frame": "polar_caps",
+  "family_order": 24,
+  "rule": "Same exact native integration identity; peak comparisons also require same exact peak axes. Nonmatching axes retain the absolute diagnostics only and are excluded from the spatial test. Relative percent uses the fine absolute value as denominator. Absolute near-zero scale floor is 64*machine_epsilon times the reference quantity; relative entries unresolved.",
+  "tolerances_percent": {
+    "U_J": 1,
+    "torque_Nmm": 1,
+    "other_mechanical_observables": 2
+  },
+  "native_kkt_sqrt_Nmm": 0.00002,
+  "physical_floor_scales": {
+    "U_J": 0.0007812274131583012,
+    "Um_J": 0.0007812274131583012,
+    "Ub_J": 0.0007812274131583012,
+    "radial_force_N": 0.08702129884523624,
+    "torque_Nmm": 0.7812274131583012,
+    "mid_peak_pct": 1,
+    "outer_peak_pct": 1,
+    "inner_peak_pct": 1,
+    "face_peak_pct": 1,
+    "mid_vm_MPa": 1,
+    "face_vm_MPa": 1,
+    "outer_vm_MPa": 1,
+    "inner_vm_MPa": 1
+  },
+  "per_observable_gate_counts": {
+    "45": {
+      "U_J": {
+        "different_native_axes": 26
+      },
+      "Um_J": {
+        "different_native_axes": 26
+      },
+      "Ub_J": {
+        "different_native_axes": 26
+      },
+      "radial_force_N": {
+        "different_native_axes": 26
+      },
+      "torque_Nmm": {
+        "different_native_axes": 26
+      },
+      "mid_peak_pct": {
+        "different_native_axes": 26
+      },
+      "outer_peak_pct": {
+        "different_native_axes": 26
+      },
+      "inner_peak_pct": {
+        "different_native_axes": 26
+      },
+      "face_peak_pct": {
+        "different_native_axes": 26
+      },
+      "mid_vm_MPa": {
+        "different_native_axes": 26
+      },
+      "face_vm_MPa": {
+        "different_native_axes": 26
+      },
+      "outer_vm_MPa": {
+        "different_native_axes": 26
+      },
+      "inner_vm_MPa": {
+        "different_native_axes": 26
+      }
+    },
+    "60": {
+      "U_J": {
+        "pass": 6,
+        "fail": 20
+      },
+      "Um_J": {
+        "fail": 26
+      },
+      "Ub_J": {
+        "pass": 26
+      },
+      "radial_force_N": {
+        "pass": 6,
+        "fail": 20
+      },
+      "torque_Nmm": {
+        "pass": 24,
+        "near_zero": 2
+      },
+      "mid_peak_pct": {
+        "fail": 26
+      },
+      "outer_peak_pct": {
+        "pass": 6,
+        "fail": 20
+      },
+      "inner_peak_pct": {
+        "pass": 8,
+        "fail": 18
+      },
+      "face_peak_pct": {
+        "pass": 6,
+        "fail": 20
+      },
+      "mid_vm_MPa": {
+        "fail": 26
+      },
+      "face_vm_MPa": {
+        "pass": 8,
+        "fail": 18
+      },
+      "outer_vm_MPa": {
+        "pass": 8,
+        "fail": 18
+      },
+      "inner_vm_MPa": {
+        "pass": 16,
+        "fail": 10
+      }
+    }
+  },
+  "spatial_joint_counts": {
+    "45": {
+      "different_native_axes": 26
+    },
+    "60": {
+      "fail": 26
+    }
+  },
+  "source_receipts": [
+    {
+      "alpha_deg": 45,
+      "level": "P-F24-L12x16",
+      "branch": "from_A",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a45/H150-h010_P-F24-L12x16_a45_from_A.json",
+      "receipt_sha256": "38ff1eed54d7745202669f1c32abb8d806f507333a14b150f8d861408bfa74d4",
+      "receipt_blob": "36445ab5d60fdeac68b2d371538f0cbd54b796ef",
+      "run_receipt_sha256": "d30cff443e4e2ceee79e2ec255f168fd98cb82f3c494485b4410b6956cf4743f",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15675783615,
+      "github_zip_digest": "sha256:0845749124defa5d65c1afebb1d8ff1f2f99955ad53a0e3ad9d739c8345f46f8",
+      "quadrature_sha256": [
+        "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01"
+      ],
+      "peak_grid_sha256": [
+        "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750"
+      ]
+    },
+    {
+      "alpha_deg": 45,
+      "level": "P-F24-L12x16",
+      "branch": "from_B",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a45/H150-h010_P-F24-L12x16_a45_from_B.json",
+      "receipt_sha256": "484e5c931f5fc57144792d8db96ed20aca875f7266f3df8d52c804b89c216490",
+      "receipt_blob": "5f0dcbe7973b209c3d9c7f0a5a6bf3ce54f69320",
+      "run_receipt_sha256": "d30cff443e4e2ceee79e2ec255f168fd98cb82f3c494485b4410b6956cf4743f",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15675783615,
+      "github_zip_digest": "sha256:0845749124defa5d65c1afebb1d8ff1f2f99955ad53a0e3ad9d739c8345f46f8",
+      "quadrature_sha256": [
+        "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01"
+      ],
+      "peak_grid_sha256": [
+        "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750"
+      ]
+    },
+    {
+      "alpha_deg": 60,
+      "level": "P-F24-L12x16",
+      "branch": "from_A",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a60/H150-h010_P-F24-L12x16_a60_from_A.json",
+      "receipt_sha256": "224dffba30778cce93b2ddab24927ce8ee89faafdff270d5382cbdf09d530932",
+      "receipt_blob": "e7911f4eb3d2f68988c3df4f9e56a70f68cd7cbd",
+      "run_receipt_sha256": "ebf25a12535c618e492e3a521c8eeb843841e86c297a29197cb27445c32ab259",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15678396450,
+      "github_zip_digest": "sha256:046bf9ecbd9501ad860d5d05fb3846f0f03e70e0c7d17e3fb15ac11997204ef2",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    },
+    {
+      "alpha_deg": 60,
+      "level": "P-F24-L12x16",
+      "branch": "from_B",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a60/H150-h010_P-F24-L12x16_a60_from_B.json",
+      "receipt_sha256": "c6406575d5037e33c6a512189462510cabe0057d2d3cb618246e4028779cb182",
+      "receipt_blob": "6ee88f0b743199b543e5fb01a4a8265c2ec0281d",
+      "run_receipt_sha256": "ebf25a12535c618e492e3a521c8eeb843841e86c297a29197cb27445c32ab259",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15678396450,
+      "github_zip_digest": "sha256:046bf9ecbd9501ad860d5d05fb3846f0f03e70e0c7d17e3fb15ac11997204ef2",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    },
+    {
+      "alpha_deg": 45,
+      "level": "P-F24-L24x32",
+      "branch": "from_A",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a45/H150-h010_P-F24-L24x32_a45_from_A.json",
+      "receipt_sha256": "04200d72a5ed9399f142765e1dbe92e9544addc3f60f0858f2093660b76a160b",
+      "receipt_blob": "78ccbd45bd35ee5895054aef4a08d32bd2e8d1c9",
+      "run_receipt_sha256": "44f538a95f142a88de394ce9f3b53ba6d551f3bab2724caa3e4a83c5b3ee7bd1",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15676212746,
+      "github_zip_digest": "sha256:590517cfa27dc9684aa7281fd80110416d635d71e76dc1c1402ecbfd0a19ca24",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    },
+    {
+      "alpha_deg": 45,
+      "level": "P-F24-L24x32",
+      "branch": "from_B",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a45/H150-h010_P-F24-L24x32_a45_from_B.json",
+      "receipt_sha256": "5c43da4c68d281b8d8e96752a41268596c1f4adbf80d172390df521d3eb4bd6c",
+      "receipt_blob": "c4eb5fed40513eaa03bb1eb398c38bb11fac5c22",
+      "run_receipt_sha256": "44f538a95f142a88de394ce9f3b53ba6d551f3bab2724caa3e4a83c5b3ee7bd1",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15676212746,
+      "github_zip_digest": "sha256:590517cfa27dc9684aa7281fd80110416d635d71e76dc1c1402ecbfd0a19ca24",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    },
+    {
+      "alpha_deg": 60,
+      "level": "P-F24-L24x32",
+      "branch": "from_A",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a60/H150-h010_P-F24-L24x32_a60_from_A.json",
+      "receipt_sha256": "b3b46f1d87dc66b83b0ac6d2a2e7cb285546eb2cf4a1a748fedc1e10405ff38f",
+      "receipt_blob": "c8bff167ca6e5fcf411166dd79074512de69dbbe",
+      "run_receipt_sha256": "be1480e58650934859717aa3f4cf80b00a5db8df10f64d3caa8e8cd35d01b2a0",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15674478402,
+      "github_zip_digest": "sha256:5c02e69f03e28a6ef096e852b7883f9b3f5395da5ccdcbe0f390585ed0070070",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    },
+    {
+      "alpha_deg": 60,
+      "level": "P-F24-L24x32",
+      "branch": "from_B",
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a60/H150-h010_P-F24-L24x32_a60_from_B.json",
+      "receipt_sha256": "753b61587d2985ceede51903d5d4dbd56044dae94022e3be2165bba782d610cb",
+      "receipt_blob": "4f1eea993fd27f2bf3c0bc9df64f4cced91e51e2",
+      "run_receipt_sha256": "be1480e58650934859717aa3f4cf80b00a5db8df10f64d3caa8e8cd35d01b2a0",
+      "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+      "script_sha256": {
+        "scripts/run_amplitude.py": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+        "scripts/amplitude_free_spline.py": "5b5b5ca5dc994cbb47e3a042de81d3db507d38a74fd038ad6e1a1f146ce810f0",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "c840b77686ab4496a12db1a3911d9aeddb8913787cdebaf45280ed372aac831e",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9a37a4011b8c3809de11e211cffa7691c6f8b717bcec06e640da6a5e9b05e0b9",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "github_artifact_id": 15674478402,
+      "github_zip_digest": "sha256:5c02e69f03e28a6ef096e852b7883f9b3f5395da5ccdcbe0f390585ed0070070",
+      "quadrature_sha256": [
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477"
+      ],
+      "peak_grid_sha256": [
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3"
+      ]
+    }
+  ],
+  "verification": "Checked the canonical fixed-span receipts against the actual published run manifest and verified state_sha256 against both the same-state native Hessian and native readback, as well as the archived NPY hash in the inventory. Positivity and the correct total of non-rigid fixed-section directions, proper rigid frame, and native residual were checked for every record. Positive and peak grid identity, source commit, run, script hashes, and three geometric inputs come from the frozen source receipts. No actual NPY was opened in this read-only extraction.",
+  "outputs": {
+    "points.csv": {
+      "sha256": "c029e6c409a9eca4965727b1257f2b72435bf27be71555e304a011add33a15bc",
+      "bytes": 78269
+    },
+    "sampled_profiles.csv": {
+      "sha256": "602638dc4e0962c49ff830620654844dbba0f6520a8e944ec4d3477f3ed6a353",
+      "bytes": 1929
+    },
+    "adjacent.csv": {
+      "sha256": "5fd7bde8bf40925434abb79a7da00da1ea7b1bd26549061c0ba65af7605a551a",
+      "bytes": 47924
+    }
+  },
+  "extraction_runtime": "Read-only JavaScript V8 receipt reduction, with SHA-256 over source UTF-8 bytes; Python amplitude_collect.py was consulted for conventions but was not run for this packet.",
+  "zero_force_note": "At 45 degrees the apparent last coarse sign change goes to -7.25e-14 / -9.39e-15 N at f=0. On the fine mesh the endpoint is +4.66e-9 / +4.53e-14 N. Keep these raw signs as diagnostics of a weak endpoint, not a finite adjacent well or barrier."
+}

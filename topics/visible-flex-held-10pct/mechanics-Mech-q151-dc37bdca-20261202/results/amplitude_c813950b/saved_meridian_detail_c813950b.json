@@ -1,0 +1,127 @@
+{
+  "source_sha256": "1073335fc1a3bcffa4acb78a4610559ee9b487dc8a2a35773ee47d95a6e6f84a",
+  "rows": [
+    {
+      "label": "H150/.6 fixed C/C0=1.0",
+      "archive_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+      "state_sha256": "36395d7e3fc6986fffc0cbab6cfab99629b3f8609780f87145070e291ff205d7",
+      "alpha_deg": 30.0,
+      "C_mm": 8.977427635821455,
+      "h_mm": 0.6,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.006572316259456822,
+        "remove_six_outer_t_knots": 0.0010270964888624498,
+        "remove_all_ten_t_knots": 0.007836643184540923,
+        "halve_angular_resolution": 0.0025206955333442116
+      },
+      "G4_G5_max_abs_difference_mm": 8.673617379884035e-18
+    },
+    {
+      "label": "H150/.6 fixed C/C0=0.9",
+      "archive_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+      "state_sha256": "19217b94c007914191783700548954a7bd92b488a5902fe0125d3d015eccec9a",
+      "alpha_deg": 30.0,
+      "C_mm": 8.079684872239309,
+      "h_mm": 0.6,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.006353777928674988,
+        "remove_six_outer_t_knots": 0.0009993818308318447,
+        "remove_all_ten_t_knots": 0.007540305713359872,
+        "halve_angular_resolution": 0.0022926078772625967
+      },
+      "G4_G5_max_abs_difference_mm": 6.071532165918825e-18
+    },
+    {
+      "label": "H150/.6 fixed C/C0=0.5",
+      "archive_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+      "state_sha256": "da511f147697a2f190f844dc9737d6a36b4786cd525147e475f3570b24d7325e",
+      "alpha_deg": 30.0,
+      "C_mm": 4.488713817910726,
+      "h_mm": 0.6,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.0053227668983428815,
+        "remove_six_outer_t_knots": 0.0009510330362655661,
+        "remove_all_ten_t_knots": 0.006220912941689085,
+        "halve_angular_resolution": 0.0014768568916031079
+      },
+      "G4_G5_max_abs_difference_mm": 5.204170427930421e-18
+    },
+    {
+      "label": "H150/.6 fixed C/C0=0.0",
+      "archive_sha256": "5a5b294c18844ddd58187a971ad80a3628dbc7376d779619480707e89d026285",
+      "state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
+      "alpha_deg": 30.0,
+      "C_mm": -5.082994150667709e-18,
+      "h_mm": 0.6,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.005289117828510118,
+        "remove_six_outer_t_knots": 0.001094444035698289,
+        "remove_all_ten_t_knots": 0.006150736192937355,
+        "halve_angular_resolution": 0.0009717155022889841
+      },
+      "G4_G5_max_abs_difference_mm": 9.86623976961809e-18
+    },
+    {
+      "label": "historical candidate section",
+      "archive_sha256": "219ba41d8c4b8fb4155eecd87c742a82ad3a0932284be890d594ab0eec999f1d",
+      "state_sha256": "312de2fcc9e7b5545902b133db8be8c772948698661e7e9e784fbf71b0f1be91",
+      "alpha_deg": 30,
+      "C_mm": 5.837199504681014,
+      "h_mm": 0.062269290669140547,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.002126637586281383,
+        "remove_six_outer_t_knots": 0.0002727051881329017,
+        "remove_all_ten_t_knots": 0.0024469124983509632,
+        "halve_angular_resolution": 0.00039107115180024213
+      },
+      "G4_G5_max_abs_difference_mm": 1.734723475976807e-18
+    },
+    {
+      "label": "historical candidate section",
+      "archive_sha256": "bc2a83d969ba7c31cd15bab5abc62e93a8e49e1aecc3f4bdcdc061d7f23ad0c2",
+      "state_sha256": "9273b64d1344faf90454f11e07e02552813133fc9202eb4255afdc8b62e1c531",
+      "alpha_deg": 60,
+      "C_mm": 7.471199849100928,
+      "h_mm": 0.02500275056861249,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.0015234731576007467,
+        "remove_six_outer_t_knots": 0.00013174396318869862,
+        "remove_all_ten_t_knots": 0.001745260713101842,
+        "halve_angular_resolution": 0.00029020217989173474
+      },
+      "G4_G5_max_abs_difference_mm": 1.5720931501039814e-18
+    },
+    {
+      "label": "historical candidate section",
+      "archive_sha256": "0284e847b7a91850d60d79af4a7302bd070ecf905cdace0844aebefc4abd28a6",
+      "state_sha256": "3df995fdc7140baf2f3a62fc5db2adfc2f1be69dc2d04e0bd0de4a0d94ad275e",
+      "alpha_deg": 45,
+      "C_mm": 7.247111813809267,
+      "h_mm": 0.03200051490064451,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.0016619257559195085,
+        "remove_six_outer_t_knots": 0.00015704101695719378,
+        "remove_all_ten_t_knots": 0.0019052253126678087,
+        "halve_angular_resolution": 0.0003531300859774992
+      },
+      "G4_G5_max_abs_difference_mm": 1.5178830414797062e-18
+    },
+    {
+      "label": "historical candidate section",
+      "archive_sha256": "86612eafe14a8b410a91b68de719c4547255cbd61efefdd0e844aa4b3b56bef9",
+      "state_sha256": "a816bc87cb676669cfb68dac4421d97c01be5e5e9f572aab26c79c3e810e030b",
+      "alpha_deg": 90,
+      "C_mm": 7.451336234840291,
+      "h_mm": 0.026874583687007767,
+      "coordinate_L2_position_RMS_mm": {
+        "remove_four_central_t_knots": 0.001548091481883087,
+        "remove_six_outer_t_knots": 0.0001182279623667559,
+        "remove_all_ten_t_knots": 0.0017684296580532353,
+        "halve_angular_resolution": 0.0003576345825483237
+      },
+      "G4_G5_max_abs_difference_mm": 1.5178830414797062e-18
+    }
+  ],
+  "measure": "Unweighted dt du/(4 pi) mean square of Cartesian displacement position error in mm, QR least squares. All polar and enriched coefficients fixed; harmonic and rigid controls are not imposed on projected fields.",
+  "scope": "Saved-shape representation only. The four central and six outer removals have different ranks. Their separate squared errors need not add. Equilibrium, energy, a saddle and a critical thickness require independent physical checks."
+}

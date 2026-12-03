@@ -1,0 +1,43 @@
+{
+  "origin_artifact_sha256": "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1",
+  "local_injection_state_sha256": "75c4309809809182d67d45224cca15baa47b15d2754e9fbab17fa01e00bbb001",
+  "QA_source_sha256": "6028581c55a26dadc78543ef87c22466f3776411c7bde4af1bf18a675d66016f",
+  "tests": [
+    {
+      "probe_span": 8,
+      "mirrored_spans": [
+        8,
+        55
+      ],
+      "common_radial_n": 96,
+      "next_coefficients": 12526,
+      "max_scaled_error_by_t_u_jet": [
+        7.187055579119443e-17,
+        3.1150879633706355e-16,
+        1.1839129655881831e-16,
+        2.1597011411355575e-15,
+        8.849199146185161e-16,
+        6.439381890602437e-16
+      ]
+    },
+    {
+      "probe_span": 31,
+      "mirrored_spans": [
+        31,
+        32
+      ],
+      "common_radial_n": 192,
+      "next_coefficients": 12526,
+      "max_scaled_error_by_t_u_jet": [
+        4.59448708790329e-16,
+        4.5439056206433856e-15,
+        1.1768603114058488e-15,
+        7.087165843836348e-14,
+        1.321454934960232e-14,
+        6.178811314972276e-15
+      ]
+    }
+  ],
+  "altered_polar_support_rejected": true,
+  "scope": "Two manufactured marking patterns on one real archived shape. No final local16 artifact, spatial pass or physical continuation is assumed."
+}
