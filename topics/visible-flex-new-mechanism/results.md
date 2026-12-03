@@ -1,5 +1,16 @@
 # 结果索引
 
+## 2026-12-03 20:20 UTC：极盘已换、三真实闭图已恢复，继续实体和材料联合求解
+
+[第21](notes/the-twenty-first-sphere-replaces-both-polar-disks-and-fits-the-full-cartesian-latitude-fields.md)在同固定g上完成两真圆柱极盘；旧极严格K>.42与参考K=0不容。真实同g曲率全格包|K|<6.022755，不排除此g。两实际父形独立误差.551212789/.677422423，仍非整体等距。第22 run47194256917已付首形双Ritz和首联合LP，固定双标签验导时单点维度失败；从已存starting_state/方向恢复，禁止重Ritz/LP。新的材料叶和XYZ均是真函数，原双盘与腰带保留。
+
+[有界控制网](notes/2026-12-03-47188618052-five-finite-steps-on-the-bounded-cartesian-control-net.md)五步25trial已付，κ8.795839/common.585279/phase2.822501；真连续球包D≤3.050382已证，reach未证。新完整空间供体run47192228131直接接b225/7c8；不重旧拟合。新增[任角钟闭路门](results/R938-circulation-and-transported-arcs-bound-every-angular-relabeling-of-the-physical-latitudes.md)允许任公共径剖面，但保持同物理纬族。
+
+[分支同钟首返与首次恢复](notes/R938-actual-branchwise-normal-transport-on-three-free-caps-and-the-shared-physical-clock.md)后，原件优先run47193974953成功恢复三真闭图，0GN/0root/0盘重解。三原始Gram8999.273/263.858/14159.024，夹后8999.426/265.387/12410.988；最坏均在x.07857143/s.05755246，闭合前已坏。下一直接优化同位置的两列切向量、真实曲率和全空间控制，不以辅助法向场代真实第一形式。三离散图和拟读两中间时刻不充全族。
+
+新增[真实Gram向量原函数](results/the-vector-primitive-of-torsion-gives-the-actual-metric-of-a-registered-position-including-both-closed-rim-corrections.md)保留有限clock/角场/两端修补的全部导残；[同边同球g精化](results/a-fixed-positive-Dirichlet-disk-can-be-refined-on-the-same-spherical-metric-with-a-scalar-whole-disk-error-bound.md)给真正同Dirichlet全阶盘逼近与连续Gram界，未声称三个有限盘已合格。[两侧面积闭包](results/two-sided-area-comparison-passes-curvature-bounds-to-a-uniform-limit-of-induced-metrics.md)补负K门，不重复R135正K实例。根与两peer逐式核，全部已main。
+
+
 **未完成。** [三个精确全局缺口](GAPS.md) · [当前续接](HANDOFF.md) · [当前未结问题](open.md)。
 
 2026-12-03此前全部结果原文保存在[完整索引归档](notes/2026-12-03-results-through-the-fixed-oval-tail-obstruction.md)；未删除结论，不重算已登记事项。
