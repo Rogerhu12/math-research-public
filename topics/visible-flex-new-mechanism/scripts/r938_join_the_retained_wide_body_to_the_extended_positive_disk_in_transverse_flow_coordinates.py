@@ -130,7 +130,7 @@ def sublayouts(acts,ids,disk,options):
     for a,ix in zip(acts,ids,strict=True):
         if not ix:continue
         strides=[k for k in range(1,40) if len(a.u)%k==0 and len(a.u)//k>=options['working_angles']]
-        d=max(strides);ix=np.array(ix,dtype=int)
+        d=max(strides or [1]);ix=np.array(ix,dtype=int)
         result.append(Layout(a.t[ix],a.u[::d],a.parent[:,ix,::d],a.b,disk,options['seam_fraction']))
     return result
 
@@ -244,6 +244,8 @@ def run(cfg,root,out,doc,save):
                  item['proves_entire_hard_disk_unclipped'] for item in prf['hard_extent_rational_bounds']):
         raise ValueError('No hard-extent origin bound on the same emitted disk')
     disk=trace.restore_disk(old.checked(root/'disk',cfg['disk']['field']))
+    if not np.array_equal(pole,disk.polar_curvatures):
+        raise ValueError('Protected Cartesian pole differs from the registered fine disk')
     if disk.L!=float(Fraction(cfg['D_upper_exact'])/2) or disk.L!=cfg['origin_limit']:
         raise ValueError('Actual finite disk and inherited physical ball do not match')
     b=select_rims(groups,disk,cfg,doc,save)
