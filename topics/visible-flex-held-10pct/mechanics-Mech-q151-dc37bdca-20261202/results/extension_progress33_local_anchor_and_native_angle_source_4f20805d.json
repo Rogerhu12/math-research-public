@@ -61,7 +61,9 @@
     "results/fold_source_a30_K21_G3_G5_received_4f20805d.json": {
       "sha256": "6b1ffccb983ac05c540ee12ca0175165fd0817afaefa3fef8aebc04699a6a0f9",
       "bytes": 4150,
-      "source_checkpoint": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9"
+      "producer_source_commit": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
+      "first_publication_commit": "b194fbef6c2ca82b19937901f2866f39c8a5712d",
+      "derived_from": "results/runs/47077499725/extension-1-fold-source-a30-K21-actual-native-G3-G5/output/rule_pair.json"
     },
     "results/free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json": {
       "sha256": "b8dc19998ac5d08c22fbeed4f06921096b1df8dcebe86109902468d20614ee4c",

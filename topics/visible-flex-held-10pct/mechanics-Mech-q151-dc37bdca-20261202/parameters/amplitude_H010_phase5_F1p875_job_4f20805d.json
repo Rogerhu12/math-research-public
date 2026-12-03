@@ -1,0 +1,20 @@
+{
+  "name": "H010-alpha5-K41-F3p75-to-F1p875-theta256",
+  "script": "amplitude_phase_density_F1p875_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
+    "--plan-sha",
+    "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+    "--minutes",
+    "255",
+    "--max-steps",
+    "55"
+  ]
+}

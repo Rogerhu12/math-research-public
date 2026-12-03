@@ -1,0 +1,22 @@
+{
+  "schema": "q151-alpha30-original-48-ring-K21-source-to-K25-request-v1",
+  "source_plan": "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+  "source_plan_sha256": "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+  "target_K": 25,
+  "fast_inner_steps": 24,
+  "parent": {
+    "producer": "47077499725/1/fold-source-a30-K21-actual-native-G3-G5/15705067330/6916589b987a8c30d93a7b9bf3da57a35a5ef76eec956bc3b9cace37a902afdc",
+    "receipt_sha256": "a921853791374ce4a66f65cbced86028883bb5dfa32a5046fcdd921fe49b08ec",
+    "document": "G5/progress.json",
+    "document_sha256": "4d4db19e7ad5deff78bb864f3a755bb55dcd6d0a406c5dc1d67be8fe8a22a7d2",
+    "checkpoint_file": "G5/states/c7cbca3569de9548941f4828205463410930c12586ecf1ec7f0a1d396ffbe575.npz",
+    "checkpoint_sha256": "c7cbca3569de9548941f4828205463410930c12586ecf1ec7f0a1d396ffbe575",
+    "x_sha256": "fea8f2538bb8b1cd0d521e7b8239bb3b15d8f260e72107051504306ec4882205",
+    "K": 21,
+    "order": 5,
+    "h_mm": 0.038172939410668454,
+    "C_mm": 8.016104225575829
+  },
+  "unchanged_physical_material_ring": true,
+  "original_64_ring_native_K25_used_as_spatial_parent": false
+}
