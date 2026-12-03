@@ -755,6 +755,148 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch52_actual_held_source_successors": {
+      "request": {
+        "path": "parameters/extension_jobs_4f20805d_batch52.json",
+        "bytes": 8952,
+        "sha256": "9d89adcc98352fa8f2a27b337273d703c31d6d3246a871f116599229a2b26001",
+        "prepared_commit": null
+      },
+      "jobs": [
+        "contact-H020-fixed-free-90-K16-to-K20",
+        "contact-H020-compliant-free-out295-K12-to-K16",
+        "contact-H020-compliant-free-return295-K12-to-K16",
+        "contact-H080-compliant-free-270-K24-M8-to-M12",
+        "contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface",
+        "contact-H040-soft-270-K16-finer-pads",
+        "H060-M7-finish-two-well-JSON-scalars-preserve-four-sections",
+        "H060-three-actual-M7-fields-G5-angular-128-to256",
+        "H150-four-L2-actual-i1-budget-fields-to-i2",
+        "H150-h010-actual-L2-positive-i3-to12",
+        "H150-h020-actual-L2-positive-i3-to12",
+        "H150-h040_h080-actual-L2-positive-i3-to8",
+        "escape-a90-original64-K65-h010-held-pair-odd128"
+      ],
+      "new_jobs_prepared": 13,
+      "physical_results_not_predicted": true
+    },
+    "batch52_H020_fixed90_K16": {
+      "sources": [
+        {
+          "path": "results/contact_H020_fixed_free_measured_90_K16_received_4f20805d.json",
+          "bytes": 30835,
+          "sha256": "a517a08386be0e80430f2f86eede5bf80bc97778bedddabdb7e6f42f37e91205",
+          "prepared_commit": "3658057acb8351c4211cd88d2c0eeb33db44bfeb"
+        }
+      ],
+      "K16_to_K20_prepared": true,
+      "passed_axes_retained": true
+    },
+    "batch52_H020_soft_two_actual_295": {
+      "sources": [
+        {
+          "path": "results/contact_H020_soft_actual_two_295_sources_received_4f20805d.json",
+          "bytes": 77955,
+          "sha256": "dc406f2dfc48702b2ff3455b5d000345ccf3f1d083f1da9893c420402dc720b6",
+          "prepared_commit": "8d36a31495046bb5c232583d0f74bf01de667d83"
+        }
+      ],
+      "own_real_outgoing_and_return_fields": true,
+      "does_not_establish_full_cycle_hysteresis": true
+    },
+    "batch52_H040_soft_actual_K16": {
+      "sources": [
+        {
+          "path": "results/contact_H040_soft_i54_K16_measured_4f20805d.json",
+          "bytes": 43547,
+          "sha256": "d12b95088e4846b9f69f8cb2e346cd79b5fd6da57139115624cb2a77db300c7b",
+          "prepared_commit": "f66fd4e9943172892612b2363d2964d326fb3ac1"
+        }
+      ],
+      "same_K_fine_pad_correction_prepared": true
+    },
+    "batch52_M7_four_accepted_two_JSON_failures": {
+      "sources": [
+        {
+          "path": "results/amplitude_M7_four_complete_sections_and_two_JSON_failures_received_4f20805d.json",
+          "bytes": 47130,
+          "sha256": "f23ef50af71390f21fac309e64684b49286fca269241a775f508eab7c274de10",
+          "prepared_commit": null
+        }
+      ],
+      "preserve_four_accepted_tangents_byte_for_byte": true,
+      "two_free_amplitude_classifications_unaccepted": true,
+      "new_H_or_full_spectrum_forbidden": true
+    },
+    "batch52_original_H150_32_source_states": {
+      "sources": [
+        {
+          "path": "results/free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.json",
+          "bytes": 9781,
+          "sha256": "f50a0c5b14e662ac836b8af0a39603579ae42ddd588565b893cb09ae961f4d0f",
+          "prepared_commit": "f9b8b4db5223fa723cb0d3de8fef91ae5451475c"
+        },
+        {
+          "path": "results/free_shell_H150_four_actual_L2_five_i1_to2_received_4f20805d.csv",
+          "bytes": 22488,
+          "sha256": "3a8b5c06928d474ac187a9dc898e8e6215310dbb7c1835073dd2f9714e07610b",
+          "prepared_commit": "f9b8b4db5223fa723cb0d3de8fef91ae5451475c"
+        }
+      ],
+      "stored_states": 36,
+      "requested_states": 40,
+      "accepted_on_original_source_gates": 32,
+      "continues_own_actual_parents": true
+    },
+    "batch52_a45_K65_actual_two_sides": {
+      "sources": [
+        {
+          "path": "results/free_shell_fold_a45_K65_actual_lower_side_received_4f20805d.json",
+          "bytes": 10875,
+          "sha256": "fdbb57c229f54074a4a210c231d352d7d0e57385920bd1b35c9bbb15de636922",
+          "prepared_commit": "f9b8b4db5223fa723cb0d3de8fef91ae5451475c"
+        },
+        {
+          "path": "results/free_shell_fold_a45_K65_actual_upper_side_received_4f20805d.json",
+          "bytes": 10663,
+          "sha256": "ba0925525b8f8058a25fe2642a672b861ff56de9a404f97918a5bcf77a4c226b",
+          "prepared_commit": "f9b8b4db5223fa723cb0d3de8fef91ae5451475c"
+        }
+      ],
+      "K_h_axis_and_original_side_signs_passed": true,
+      "barrier_space_and_independent_M_still_separate": true
+    },
+    "batch52_a30_original48_K81_actual_center": {
+      "sources": [
+        {
+          "path": "results/free_shell_fold_a30_original48_K81_actual_center_received_4f20805d.json",
+          "bytes": 5243,
+          "sha256": "feaeb29b4cdb401e71509e15d9b9796fa34b20d1e9ecc45a7df902426ad9d797",
+          "prepared_commit": "2cb81e4b075e5b542a1ce588736db07dbcad9850"
+        }
+      ],
+      "h_adjacent_K_axis_passed": true,
+      "two_sides_and_independent_M_pending": true
+    },
+    "batch52_source_angular_reads_prepared": {
+      "plans": [
+        {
+          "path": "parameters/amplitude_H060_actual_M7_G5_angular_128_to256_4f20805d.json",
+          "bytes": 1380,
+          "sha256": "afa379c0742868ce46b37e3222fc7d5ad194c2eb4a58f823a966059d3075b710",
+          "prepared_commit": "dd42594053520aeb0ea12a7f4fb79891032c2ff9"
+        },
+        {
+          "path": "parameters/fold_actual_a90_common_h010_K65_angular128_256_4f20805d.json",
+          "bytes": 4555,
+          "sha256": "6bc1036f3acef109e42b8afbc0b475cb98d3d6116600bf6574135ff8069800df",
+          "prepared_commit": "d23c86e3b79d7ca132870b4303361cb0bcd6fd5f"
+        }
+      ],
+      "same_saved_fields": true,
+      "even_source_preserved_only_odd_integrated": true,
+      "old_full_spectra_not_transferred_to_new_rule": true
+    },
     "progress57_actual_receptions": {
       "batch": 51,
       "receptions": {
