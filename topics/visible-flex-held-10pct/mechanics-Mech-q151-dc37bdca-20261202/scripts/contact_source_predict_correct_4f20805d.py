@@ -93,11 +93,55 @@ class LoadedControl:
                   direction_shell_tangent_rule=predictor.name,shell_HVP_error=checks)
 
     def spectrum(self,fine,x,d,guard):
-        from contact_loaded_tangent_4f20805d import full_loaded_spectrum
+        from time import monotonic
+        from contact_loaded_tangent_4f20805d import assemble_loaded,full_loaded_spectrum
         hs,cal=fine.stream.tangent(x,self.W)
-        s=full_loaded_spectrum(hs,lambda v:fine(v)[1],self.cp,x,self.theta,d,self.p.penalty,self.W,self.p.hessian_step,
+        hc,_,_,_=assemble_loaded(self.cp,x,self.theta,d,self.p.penalty,self.W,
+                                 spring_stiffness=self.stiffness,guard=guard)
+        # Recreate the producer's lowest mode only to share the material geometry pass.
+        # The unchanged full-spectrum routine below repeats its own contact/eigen calculation,
+        # chooses its own mode and explicitly requests every actual finite-difference point.
+        n=self.W.shape[1];full=hc.copy();full[:n,:n]+=hs
+        _,V=np.linalg.eigh((full+full.T)/2)
+        dx=self.W@V[:n,0];step=self.p.hessian_step
+        points=[x]
+        for t in (step,step/2):points.extend((x+t*dx,x-t*dx))
+        keys=list(dict.fromkeys(raw(v) for v in points))
+        xs={raw(v):v for v in points}
+        grads={k:np.zeros_like(x) for k in keys}
+        start=monotonic()
+        from copy import copy
+        for i in range(len(fine.stream.schedule)):
+            guard();block,ref_area=fine.stream.block(i)
+            for k in keys:
+                y=block.jets(xs[k]);forms=block.forms_at(y)
+                ratio=forms[1]/ref_area
+                check(np.isfinite(ratio).all() and ratio.min()>0,'Degenerate shared-pass material field')
+                here=copy(block)
+                here.jets=lambda _,saved=y:saved
+                here.forms_at=lambda _,saved=forms:saved
+                energy,g=here.energy_gradient(xs[k])
+                check(np.isfinite(energy) and np.isfinite(g).all(),'Nonfinite shared-pass material derivative')
+                grads[k]+=g
+        ordinary=fine(x)[1];base_error=float(np.linalg.norm(grads[raw(x)]-ordinary))
+        check(base_error<=1.e-10+2.e-11*np.linalg.norm(ordinary),
+              'Shared material traversal disagrees with the actual saved fine-rule gradient')
+        used=set();fallbacks=[]
+        def physical(v):
+            k=raw(v)
+            if k in grads:
+                used.add(k)
+                return grads[k]
+            # A changed numerical eigenvector requires its own actual gradient.
+            fallbacks.append(k)
+            return fine(v)[1]
+        s=full_loaded_spectrum(hs,physical,self.cp,x,self.theta,d,self.p.penalty,self.W,self.p.hessian_step,
                                self.p.gtol,self.ex.pose_branch(x,self.p.end=='sync')['proper_pose'],
                                spring_stiffness=self.stiffness,guard=guard)
+        s['material_gradient_geometry_sharing']=dict(unique_control_fields=len(keys),
+             shared_geometry_traversals=1,matched_requested_fields=len(used),unmatched_requested_fields=fallbacks,
+             raw_base_gradient_l2_error=base_error,elapsed_including_full_spectral_check_s=monotonic()-start,
+             scope='Each requested x has its own complete nonlinear derivative at all G5x512 points. Only immutable material factors are shared.')
         return s,cal
 
 
