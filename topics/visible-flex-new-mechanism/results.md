@@ -70,3 +70,6 @@
 
 
 - **已证明**：[C² 嵌入下的三镜唯一腰圆作用与强 C² 相位连续](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：低正则等温结构、紧Möbius群和精确等距的Christoffel公式完成正则性；不升级一般非等距比较。
+
+
+- **已证明**：[R938 真实Cauchy肩与固定有限势的转角质量后验比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：以三个标量超解控制误差及原材料标号，处理真实端点与镜对称；全域严格系数仍待付。
