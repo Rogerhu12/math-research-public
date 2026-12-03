@@ -57,3 +57,98 @@ $$
 共同高层基点现为 `bf82dfa13aeb5c98ed43c79d464851bf73ae382b8a8295984ac458965c3ce65e`。已付626场的 stored jet 是 `78dbac11c0ca53fd1de5e5b875ee8185fb70888045073715f83f7e46b15cca86`。`common_cap_quintic_inputs.cjs` 正为这个新 raw 重新计算全部72个解析 Cauchy方向及6个原有理极区方向，每列基值与bf82自身保存的四个原Cauchy端口逐字核对。第1节5d3a首列不改名成bf82。
 
 后续批量驱动将相对线性容差收紧到2e−12，全部实际线性残差仍显式记录；可重算的完整方向jet缓存与持久的列端口/哈希分开保存。第1节两个源码SHA对应其已完成首列的版本。
+
+## 3. 完整闭合相位空间发展的切向
+
+可信度：下列链式法则恒等式已证明；本节程序的合成场检查为数值证据。这里处理原 `joint_radial_development.cjs::chartPoints` 的完整有限离散表达式的实数导数，包括内圈闭合相位、唯一共同高度平移及径向发展，不使用外圈局部发展代替全图。本节尚未声称已取得 bf82 的全部空间列。
+
+保持固定度量 $E(r)$。令实际高度的五次插值为 $z$，
+$s=z_r,\tau=z_\theta/r,u=z_{\theta\theta}/r$，并记
+
+$$
+l=\sqrt{1-\tau^2},\qquad d=E-s^2-E\tau^2,\qquad
+a=-s\tau/l,\quad b=\sqrt d/l,\quad L=rl,
+$$
+
+$$
+\omega=\frac{1+s u/(1-\tau^2)}{\sqrt d},\qquad
+b_\theta=b\left(\frac{-ss_\theta-E\tau u}{d}
++\frac{\tau u}{1-\tau^2}\right),\qquad
+c=\frac{a\omega-b_\theta}{L}.
+$$
+
+所有分母在正图支上非零。五次 Hermite 插值对高度三 jet 线性，
+故其方向值通过同一插值精确给出；其余值依次使用乘积、商和正平方根的链式法则。例如
+
+$$
+\delta d=-2s\,\delta s-2E\tau\,\delta\tau,\qquad
+\delta l=-\tau\,\delta\tau/l,\qquad
+\delta c=\frac{\delta a\,\omega+a\,\delta\omega-\delta b_\theta}{L}
+-c\,\frac{\delta L}{L}.
+$$
+
+令 $A$ 为原角网格去均值后的离散反导算子，$C f=f-f(\pi)/2$
+为原居中算子。内圈初值恰为
+
+$$
+\phi_0=\pi/2+\theta+A\omega_0,\qquad
+(x_0,y_0)=C A\bigl(L_0(\cos\phi_0,\sin\phi_0)\bigr).
+$$
+
+$A,C$ 均线性，因而 $\delta\phi_0=A\delta\omega_0$，
+位置初值的方向为
+
+$$
+(\delta x_0,\delta y_0)=CA\left[
+\delta L_0(\cos\phi_0,\sin\phi_0)
++L_0\delta\phi_0(-\sin\phi_0,\cos\phi_0)
+\right].
+$$
+
+这一处保留原去均值操作；没有把局部角速度均值重新加入闭合相位。
+径向方程为 $\phi_r=c$ 及
+
+$$
+x_r=a\cos\phi+b\sin\phi,\qquad
+y_r=a\sin\phi-b\cos\phi.
+$$
+
+故
+
+$$
+\delta x_r=\delta a\cos\phi+\delta b\sin\phi+
+(-a\sin\phi+b\cos\phi)\delta\phi,
+$$
+
+$$
+\delta y_r=\delta a\sin\phi-\delta b\cos\phi+
+(a\cos\phi+b\sin\phi)\delta\phi,\qquad
+\delta\phi_r=\delta c.
+$$
+
+将这些导数按原四个 RK4 stage 和同一有理格逐次组合，就是原有限发展的方向导数；这由有限次链式法则直接归纳。唯一高度均值只加在 $z$ 和 $\delta z$ 上，不改其径向、角向导数或相位。这里的全图有限采样并不替代 R261 的连续误差包围。
+
+源 `common_cap_cartan_chart_tangent.cjs` 在提交
+`500780654a18fef28bc783ba41cc760a1323ae3f` 保存。
+独立核对源 `verify_common_cap_cartan_tangent.cjs` 在
+`ac7c860f0482fe5cfd5eb7d72576708c991b6328` 保存。终端失效期间按根规矩第8、17条只通过接口保存这些小文本文件；没有上传数组。
+
+在仍可用的 JavaScript 执行器中，以原固定 $E$、脚本明确给出的
+四径点合成场、512角点、每格3子步和7条射线运行：
+新程序基值与原 `chartPoints` 的全部输出逐字一致；
+独立调用原程序做中心差分得到：
+
+| 中心差步长 | 最大绝对导数误差 |
+|---|---:|
+| 0.1 | 2.307550963121809e−10 |
+| 0.05 | 5.7684649449414507e−11 |
+| 0.025 | 1.4403715057427404e−11 |
+| 0.0125 | 3.674519747449891e−12 |
+
+连续缩步表现为二阶误差；共同高度纯平移的方向输出严格是
+$(\delta x,\delta y,\delta z,\delta\phi)=(0,0,1,0)$。
+复现命令为 `deno run --allow-read verify_common_cap_cartan_tangent.cjs
+parameters/keep-shared-cap/raw-100.json
+parameters/null-original-returns/keep/annulus-final.json`。
+本次合成核对未冒称原 Deno 2.9.6 上的 bf82 全场回执；
+bf82 已付字段及其全部原 Jacobian 方向恢复后将直接接入。
