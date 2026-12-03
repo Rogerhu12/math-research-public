@@ -479,3 +479,6 @@
 - [旧长双肩与原高曲率腰不能同时厚](results/R938-the-preserved-long-shoulders-and-the-old-high-curvature-waist-cannot-be-thick-together.md)：真实常曲率高轴在$t=.83$给$x>1.37,z>.839$，两反射点迫$D>3.2$，而原腰迫reach$\le.32$。只排所保留的两片实际肩，不排抽象同度量的其它实现。对应[十二新站实返](notes/2026-12-03-negative-shoulder-crosses-the-old-slope-and-the-horizontal-curvature-margin-changes-sign.md)保留全部输入、输出与成本。
 
 - [单一定位的spindle迫出缩短中桥的全部边界](results/R938-the-single-positioned-spindle-forces-the-full-rim-of-the-shortened-middle.md)：对真实C²等距实现，把Darboux差写成连续一致椭圆主项和有界drift的二维散度方程，应用Alessandrini Thm1.1；flat rank-one Gauss map给真实直母线并用内在测地线唯一性。推出同盘的全部正端与flat六jet相同，仍须中桥闭合/全reach。[首实回收](notes/2026-12-03-the-actual-small-polar-end-reaches-the-new-middle-ring.md)提供实际边界。
+
+- [同固定材料的宏观物理腰与整常扇曲率筛选](results/R938-the-constant-low-sector-selects-a-macro-waist-for-the-actual-compact-meridian.md)：原R.32/b.16自然低扇κ>4.31排除；R=.299/b=.275保全部p/极端，真平滑δmat>.899>3R且若厚则D≤2.99。8个有理入口区间给常扇|κ|≤1/R，非全肩厚证。[基础四标签引理](results/R938-a-marked-quarter-turn-on-the-same-compact-metric-forces-macroscopic-motion-whenever-the-body-is-thick.md)保留并注明其旧物理肩已排。
+- [完整闭Hermite图的有向Gram真实失败点](notes/2026-12-03-the-fixed-width-closed-Hermite-spheres-and-their-directed-Gram-violation.md)：同形场的两XYZ离散定义都闭C²，但Arb真标签严格失败；完整状态ac9cd716被强XYZ新求解直接消费。
