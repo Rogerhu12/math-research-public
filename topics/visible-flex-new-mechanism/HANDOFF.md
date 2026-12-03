@@ -29,7 +29,7 @@ bff60d近stadium五标闭族已独立满足全部几何门，环上真实固定�
 [冻结单F实际后验](notes/R938-the-actual-continuous-positions-and-budgets-of-both-frozen-wide-potentials.md)47046435046：粗/细完整真Gram2.19e−5/1.65e−5；Arb只首段[0,.0045988311]≤1.11e−7。加入尾段不能修此前误差。
 [新物理时间矩回执](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)47049343096/job144057004715：三定义×两父×两读精全完成，0旧PDE/cubic；细单Z的cut最大5.24430382385e−8、完整已存圈2.93416841935e−7，粗单Z仍1.6938e−6/2.17604e−5。细新定义6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3/921728。仅时间圈读数，不是连续全域。粗Arb.39555/.20607；细Arb非有限使JSON失败，所有科学已原子保存，summary1293856/0b943b36/art15692780558。不得重跑12读；exact恢复官方定义做新残差组合证法。双矩定理47866与signedI定理已主线。
 [新关断实返](notes/R938-the-actual-two-fixed-curvature-shutdowns-and-their-first-flat-rings.md)47048948420：保原0..68，1/128关p″、后1/64开锥，两层只完成新22/23圈后失稳。真B=.309127911细角Gram1.286e−9，但原直纹Xtt/Xtu差.002799/.000912；首开圈直纹Gram3.21e−6、末κ11.8968，不称已C²等距接。
-exact正以同一真实纬圈重推严格相容直纹T*及首焦距，给独立精确平锥与CK向左真负小环；尚未追回原68或接整帽。全部原+新zip40e530ce/35918559、3ea659c6/73013417保留。
+[真实纬圈确定精确平锥](results/R938-an-actual-space-curve-determines-an-exact-flat-collar-and-an-inner-negative-analytic-annulus.md)已证：归一化有限真切向及闭原函数、严格Darboux T*与直纹给精确同p锥；整圈Jac正则/嵌入三门、主曲率半径/弦径反证与CK向左存在真负小环分清。c44a/920cb入口已触发两真实B圈新几何读取+1024/2048×112/144bit整域证，0PDE、0旧解；尚无实际回执、未追回原68、未整帽。全部原+新zip40e530ce/35918559、3ea659c6/73013417保留。
 
 ## C. 真负口与完整帽
 
