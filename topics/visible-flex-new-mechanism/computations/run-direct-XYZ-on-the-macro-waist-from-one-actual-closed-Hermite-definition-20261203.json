@@ -1,0 +1,137 @@
+{
+  "source_script": "scripts/r938_direct_xyz_strong_metric_on_the_complete_fixed_width_closed_sphere.py",
+  "source_git_blob": "82eb1c5695c1eee05268cc2bf69326c5c16672c6",
+  "dependency_blobs": {
+    "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
+    "scripts/r938_compact_true_axial_rims_for_the_new_polar_material.py": "4d1d662848e89e1bd71918cdc9e079f571fc68f4",
+    "scripts/r938_directed_local_gram_of_the_one_closed_hermite_position.py": "e45bb9e3932ccea6e73005c32de6b86ce7d5a696",
+    "scripts/r938_one_closed_hermite_position_from_the_actual_short_polar_bridge.py": "aaf880d0ea6ffdefe72c64351a3b0ac560106632"
+  },
+  "parent": {
+    "run": 47023571899,
+    "job": 143970945020,
+    "artifact": 15681041371,
+    "zip_bytes": 13390059,
+    "zip_sha256": "9b3754d37007ddab0c59622233421f4937fb041989398567ee0068e5a031d962",
+    "summary_bytes": 10342,
+    "summary_sha256": "592368216e0b11b1847ec04f07ead763a5016088e084f25a39da4382eed852a3",
+    "source_level": 2,
+    "definition_sha256": "ac9cd716f5a6107f6cd4e164ece99881d18567b14ab53d0c7301e319170f59ae",
+    "physical_waist_low": "3/10",
+    "physical_waist_radius": "8/25",
+    "files": [
+      {
+        "name": "closed-material-2-definition.npz",
+        "sha256": "ac9cd716f5a6107f6cd4e164ece99881d18567b14ab53d0c7301e319170f59ae",
+        "bytes": 5381235
+      }
+    ]
+  },
+  "physical_waist_low": "11/40",
+  "physical_waist_radius": "299/1000",
+  "new_material": {
+    "A": ".1",
+    "W": "1.83",
+    "R": ".1",
+    "radius": "1",
+    "h": "10/11",
+    "pole": "1.155",
+    "curvature": "100/33",
+    "metric_proof": "792f0ffd2511d8c0121cbc5a34e4f6567dcbece1",
+    "waist_proof": "e084c2a7d2c90f4b14ee05964cf40344427f4a83",
+    "first_signed_height_exclusion": "d59cf33c7b5283f72a7d442e92ea827aff801b69"
+  },
+  "separate_unmarked_image_certificate": false,
+  "levels": [
+    {
+      "radial_cells": 6,
+      "highest_mode": 8,
+      "updates": 5,
+      "training": {
+        "angles": 56,
+        "radial": 42,
+        "waist_order": 16
+      },
+      "held": {
+        "angles": 88,
+        "radial": 74,
+        "waist_order": 20
+      },
+      "position": {
+        "angles": 128,
+        "radial": 92,
+        "waist_order": 20
+      },
+      "gram_quartic_weight": 0.004,
+      "support_weight": 1.2,
+      "curvature_weight": 0.8,
+      "target_material_ratio": 0.3,
+      "material_weight": 3,
+      "damping": 0.008,
+      "lsmr_iterations": 45,
+      "physical_step_limit": 0.12
+    },
+    {
+      "radial_cells": 9,
+      "highest_mode": 12,
+      "updates": 6,
+      "training": {
+        "angles": 80,
+        "radial": 64,
+        "waist_order": 20
+      },
+      "held": {
+        "angles": 112,
+        "radial": 94,
+        "waist_order": 24
+      },
+      "position": {
+        "angles": 176,
+        "radial": 120,
+        "waist_order": 20
+      },
+      "gram_quartic_weight": 0.004,
+      "support_weight": 1.2,
+      "curvature_weight": 0.8,
+      "target_material_ratio": 0.3,
+      "material_weight": 3,
+      "damping": 0.008,
+      "lsmr_iterations": 45,
+      "physical_step_limit": 0.12
+    },
+    {
+      "radial_cells": 9,
+      "highest_mode": 12,
+      "updates": 0,
+      "held": {
+        "angles": 144,
+        "radial": 128,
+        "waist_order": 26
+      },
+      "position": {
+        "angles": 256,
+        "radial": 180,
+        "waist_order": 24
+      },
+      "directed_checks": [
+        {
+          "bits": 112,
+          "waist_panels": 384,
+          "disk_series": 12,
+          "initial_angle_cells": 8,
+          "maximum_cells": 36,
+          "maximum_depth_per_coordinate": 8
+        }
+      ],
+      "gram_quartic_weight": 0.004,
+      "support_weight": 1.2,
+      "curvature_weight": 0.8,
+      "target_material_ratio": 0.3,
+      "material_weight": 3,
+      "damping": 0.008,
+      "lsmr_iterations": 45,
+      "physical_step_limit": 0.12
+    }
+  ]
+}
