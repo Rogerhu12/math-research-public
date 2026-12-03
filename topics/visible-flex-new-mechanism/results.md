@@ -100,3 +100,6 @@
 
 
 - **已证明** [两项内域不等式与两项边缘测试保证整个有符号法管单射](results/R938-two-interior-normal-tests-suffice-with-rim-data-and-one-support-inequality-closes-the-sphere.md)：允许内域方位回折；固定物理高度的截断半径严格随偏距增加。另给两轴极闭球的曲率及单个水平支持充分条件。原68圈因此只余末缘A检验。
+
+
+- **已证明（条件结论）** [转角中的宽曲率平台保住全部四分之一相位的腰柱标记盘](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)：新真腰半弦差 >.942、完整种子 reach ≥.34/D<3；若取得整体等距圆，一盘错轴刚体运输使端像非全等，极帽无需保持物理旋转片。
