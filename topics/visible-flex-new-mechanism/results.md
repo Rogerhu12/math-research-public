@@ -379,3 +379,9 @@
 
 [官返完整记录](notes/2026-12-03-actual-nonfourier-static-cap-does-not-close.md)：397982首run46993792525两fit后的同系数精化Gauss max1.3159865、RMS.221058、极位置spread.876349；真实XYZ Gram数组末16020.0495，实际法弦样本1.68464e−6、材比.24689。三个完整NPZ均留，不能用指定二形或frame法向作真实位置证。下一真正不同输入采用新κ≥.30腰+已证非线性负肩+mixed环/完整正盘。
 
+
+
+### 首次真正宽肩返回及后继真实输入（2026-12-03）
+
+[完整记录](notes/2026-12-03-first-actual-wide-shoulders-and-partial-ruling-frontier.md)：.06两profile采样κ8.489/9.215，固定缝半径样本.263883/.143048D下；有严格闭形存在和D，但尚无接后厚度或共同g。实际flat全位置二jet `cdea0fe...` 已留给新高度/材料叶联合设计。另一旧corrected-face ruling首跑192/192过、305仍pending，没有完整括；全.06存在已由独立transfer证明，保留frontier而不重算。
+
