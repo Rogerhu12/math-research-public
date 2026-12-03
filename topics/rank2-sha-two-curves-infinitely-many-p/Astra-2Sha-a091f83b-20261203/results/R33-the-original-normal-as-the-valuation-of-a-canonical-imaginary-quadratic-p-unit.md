@@ -86,3 +86,34 @@ $
 $
 Either nonzero coefficient forces at least one of the two original usual primary groups to be finite by R23. The remaining horizontal assertion is such nonvanishing for infinitely many research primes. Formula (1) puts the calculation on the two vertical primes of the fixed field $J$. A proposed motivic or Gersten calculation must represent the *difference of the two full positive-disk primitives* in (5) and produce its $[\mathfrak q]-[\bar{\mathfrak q}]$ divisor. A common central boundary or a power of the horizontal real-quadratic unit $U$ does not compute that divisor. None of (1)–(5) proves that its initial coefficients are nonzero at infinitely many primes.
 
+
+## 5. Finite local primitives and the correction by the $J$-Artin character
+
+The valuation in (1) can already be extracted from *local* one-sided primitives modulo first order in the moving variables. Put $B=L[T]/(T^6)$, $\mathfrak n=(c,z)$, and restrict the two actual cup cochains of §3 to $G_\Phi$, with coefficients in $B\otimes_L L[c,z]/\mathfrak n^2$. Retain the original positive coefficient action on both one-sided deformations, the same compatible central cochain representatives for the two factors, and their specified two-variable derivatives in $c,z$. Let $h_x,h_y$ be any local degree-one cochains over this ring whose differentials equal these two restricted cup cochains, respectively. Such primitives exist by restriction and truncation of §3. Their central difference is a cocycle; write $d=[h_x(0,0)-h_y(0,0)]\in H^1(\Phi,L(1))\otimes_L B$, where $\eta$ has been trivialized at the chosen place as in §1. Set $\lambda_J=\ell_{J,\mathfrak q}\circ N_{\Phi/\mathbf Q_p}$ on $\Phi^\times$, with $\ell_J$ the nonzero idele character of the anticyclotomic $\mathbf Z_p$-extension of $J$. Use the same notation for the resulting $L$-linear functional on local Kummer classes, and extend it coefficientwise to $B$. Then
+$
+ \operatorname{loc}_v(\Xi_p(T)\bmod T^6)
+        =d-\kappa(p)\frac{\lambda_J(d)}{\lambda_J(\kappa(p))},
+ \qquad
+ Q_p(T)\bmod T^6
+     = b_{p,\mathfrak q}
+       \left(\operatorname{ord}_v d-
+                    \frac{\lambda_J(d)}{\lambda_J(\kappa(p))}\right).        \tag{6}
+$
+All projectors and choices of representatives here are over $L$. No $p$-adic unit condition on the denominator is required.
+
+For the proof, change any one local primitive by a closed degree-one cochain modulo $\mathfrak n^2$. Its central class $z_0$ lifts to that first-order deformation. The exact sequence for the square-zero coefficient extension says
+$
+                  \ell_c\cup z_0=\ell_-\cup z_0=0.
+$
+The assertion holds over $B$ coefficientwise. Local Tate duality and Kummer theory identify these two scalar tests, up to the compatible Artin sign, with evaluation of the two Gaussian characters on $\Phi^\times\widehat\otimes L$. Both vanish on the uniformizer $p$. On principal units, under $\log_p$, their restrictions span the dual of the two-dimensional $L$-space $(\Phi,+)\otimes_{\mathbf Q_p}L$: the cyclotomic character is a nonzero trace and the Gaussian anticyclotomic one its independent anti-invariant counterpart. Thus their common kernel is exactly $L\kappa(p)$. Comparing $h_x,h_y$ with the restrictions of the full global primitives in (5) gives
+$
+             d-\operatorname{loc}_v(\Xi_p\bmod T^6)\in B\kappa(p).
+$
+
+Next $\lambda_J$ kills both vectors in the localized global space (2). For $u=\kappa(U)$, the norm of the local unit $U\in M\subset\Phi$ is its rational norm, equal to $1$ or $-1$. For $e_{\mathfrak q}$, the global anti-$p$-unit $\pi/\bar\pi\in J$ has no valuations away from the two primes over $p$. In its zero global Artin sum the two local summands agree by anticyclotomic symmetry, because complex conjugation sends the element to its inverse. They both vanish in characteristic zero. Local pullback to $\Phi$ multiplies this value by two. Finally write $\pi/p^h=t\in\mathbf Z_p^\times$ and normalize $\ell_{J,\mathfrak q}$ on units as $k\log_p$ for $k\ne0$. The principal idele $\pi$ gives $\ell_{J,\mathfrak q}(p)=-(2k/h)\log_p(t)$ and hence
+$
+                   \lambda_J(\kappa(p))=-(4k/h)\log_p(t)\ne0.
+$
+As in §1, a zero logarithm would make $\pi/p^h$ a global root of unity despite its nonzero divisor at $\bar{\mathfrak q}$. Equations (1) and $\operatorname{ord}_v(p)=1$ now prove (6). Since the restrictions of $u$ and $e_{\mathfrak q}$ have distinct valuations and $u$ has nonzero logarithm, they span precisely the local plane killed by $\lambda_J$; the displayed correction is projection along $L\kappa(p)$ onto that plane.
+
+Thus to apply the six-coefficient test it suffices to exhibit *both* local primitives for the actual one-sided cup cocycles with the stated finite coefficients, compute their central difference, and apply (6). An arbitrary central primitive without both moving first derivatives does not meet this finite condition. Formula (6) does not by itself supply the required nonzero valuation for infinitely many $p$.
