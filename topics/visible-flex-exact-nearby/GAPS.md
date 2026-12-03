@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–370。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–371。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -76,3 +76,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R369](results/R369-real-finite-jet-Airy-return-on-the-full-smooth-genuine-chart.md) 已将R359真实Airy/小除数返回推广到R366整个smooth真解图，保持同一个固定正领圈和固定有限构造。完整4/3强余项有tame高界，HS列尾给实际低operator norm连续，β图域在固定窗口相同。于是不能再以“试探非解析，Airy未定义”作为原路线缺口；当前仍需完整两侧非线性section/真实far selector及实际差额覆盖。
 
 [R370](results/R370-complete-nonlinear-selected-matching-has-a-local-section-at-its-actual-output.md) 已付原宏幅路线完整selected非线性局部section：原两腰行、精确optical phase、全部物理seam reduced行和真实远Lip选择器都保留；同点finite余核、smooth真图、全open逆及far反馈不再是缺口。唯一必须继续解决的分析问题是从实际已达d*到0的覆盖半径或完整全局继续，随后在同一真实零上消费几何证书。局部onto的输出原点不可偷换。
+
+[R371](results/R371-global-full-curvature-charts-on-positive-rotational-disks.md) 给每个固定正metric的全幅完整曲率图：短帽任意非mean C；过半帽任意P≥4 C̃。所有未指定低行与混合行都由真帽返回，不再以未知phase代替整个边界解；同metric双图的全函数自洽/标量选择和有限几何仍待。

@@ -642,3 +642,5 @@
 - [R369. 全smooth真内体图的实有限jet Airy返回](results/R369-real-finite-jet-Airy-return-on-the-full-smooth-genuine-chart.md)：负侧real transport、正侧有限Taylor/eikonal残差和真实源纠正，固定一次构造付所有角阶；n^(7/6)后完整列给4/3 tame强余项及直接HS尾低范数连续。同一β窗口的graph域等价，非平waist的mean有限秩全保；完整非线性零仍待。
 
 - [R370. 完整selected非线性匹配在实际已达输出有局部section](results/R370-complete-nonlinear-selected-matching-has-a-local-section-at-its-actual-output.md)：右帽严格缝全阶/远端仅H²、两腰/精确phase/两物理迹同图，固定边框全open tame逆；有限新增真metric核方向抵消compact height导数并收缩付原Lip selector。中心为实际d*，未证明零在其像或几何容差内。
+
+- [R371. 任意有限幅的完整正帽曲率边界图](results/R371-global-full-curvature-charts-on-positive-rotational-disks.md)：短帽PC全局唯一；过半帽一次旋转后的P≥4 C̃全局唯一，其mean/cos2是真输出。全有限幅闭性、根本边界最大值/shear界和全八次变号已付；未给耦合不动点或任意输入κ<2.8。
