@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1832：原全部 tame 首退的单位指定槽与实际 Stark 条件**：[R1832](results/R1832-original-tame-Cartan-exit-and-projective-unit-coefficient.md) 在所有 Tate 深度 $t_q>n$ 下，$\nu>n$ 直接给第一层射影域普通类群的指定 $W$ 商；$\nu=n$ 由精确混合特征 Honda 根得唯一跳 $k_B=(p^2-1)(1-\delta)-p+1$。全部 $p$ 位诱导模中 $\chi$ 只出现一次，配实际纯低项范数，迫每个真全局单位的 $k_B$ 系数为零。原 Stark 单位该槽非零遂排整 $j$，并迫非整支 $n=\min t_q$；尚无变化数据的一致非零。
+
 - **四个固定分歧点的两位整展开恢复全部 Dwork 分子**：[R1831](results/R1831-original-four-branch-integral-jets-and-complete-Dwork-digit.md)在真实LT分歧坐标中先算Φ模(p³,x^(2q))，交叉项由1+p l_q消去，得S̃(r+t)=((r+t)^q−r)/p−pW_r(t) mod(p²,t^q)，W_r为固定代数Puiseux积分的平方。四窗总长4q，真实S̃模p²代表次数≤3q，故唯一恢复整份Ψ，包括此前共同偶余项和首角终槽。全部L+T及T₁从规定固定积分截断给出，原t_b及增长抽系数仍须保留。
 
 - **原四挠分歧点唯一确定完整平方 Frobenius 第二位**：[R1830](results/R1830-original-four-torsion-branch-jets-and-square-Frobenius-polynomial.md)原四点被[−p]固定、剩余在Fp²，S(r)=rT、T=−q_p(3)/4，并给真实Ψ(r)。以原LT平移证明Φ(r+t)−r模(p²,t^((q+1)/2))为零；四份展开总长度2q+2大于degS，严格恢复S=S₀+TY^q，S₀是明确有限对数在Fp[Y]/F^((q+1)/2)的唯一余式。普通/首角的T项皆由原校准消去；还精确分类四点是否p重根。未判原实支的J_p指定取值。
