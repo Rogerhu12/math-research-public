@@ -1,0 +1,146 @@
+name: Append bf82 high-mode cap directions at the paid common point
+on:
+  push:
+    paths:
+      - .github/workflows/held10-bf82-append-high-modes.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-append-high-modes
+  cancel-in-progress: false
+jobs:
+  append-directions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+      PARENT_RUN: "47030474327"
+      APPEND_MODES: "74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128"
+      APPEND_COLUMNS: "78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-full-space-r256/
+      - name: Pull and preserve the actual source and rule identities
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-cap-append"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-cap-append/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-cap-append/source.txt"
+          sha256sum "$SRC/append_common_cap_quintic_inputs.cjs" "$SRC/common_cap_quintic_response.cjs" "$SRC/common_cap_quintic_tangent.cjs" "$SRC/common_cap_quintic_spatial_response.cjs" "$SRC/common_cap_cartan_full_jet.cjs" >> "$RUNNER_TEMP/held10-cap-append/source.txt"
+          mkdir -p "$RUNNER_TEMP/held10-cap-append-src"
+          cp -a "$SRC/." "$RUNNER_TEMP/held10-cap-append-src/"
+          echo "HELD10_SRC=$RUNNER_TEMP/held10-cap-append-src" >> "$GITHUB_ENV"
+          cat > "$RUNNER_TEMP/held10-cap-run-with-rules.sh" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          "$@" &
+          HELD10_CHILD=$!
+          trap 'kill "$HELD10_CHILD" 2>/dev/null || true' EXIT
+          HELD10_NEXT=$((SECONDS+1800))
+          while kill -0 "$HELD10_CHILD" 2>/dev/null; do
+            if (( SECONDS >= HELD10_NEXT )); then
+              HELD10_BEFORE=$(git rev-parse HEAD)
+              git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+              git diff "$HELD10_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md >> "$RUNNER_TEMP/held10-cap-append/readme-diff.txt"
+              test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+              test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+              git rev-parse HEAD >> "$RUNNER_TEMP/held10-cap-append/readme-pull-heads.txt"
+              HELD10_NEXT=$((SECONDS+1800))
+            fi
+            sleep 45
+          done
+          wait "$HELD10_CHILD"
+          trap - EXIT
+          SH
+          chmod +x "$RUNNER_TEMP/held10-cap-run-with-rules.sh"
+      - name: Select the immutable paid bf82 full Jacobian input
+        id: artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run_id = Number(process.env.PARENT_RUN);
+            const artifacts = await github.paginate(github.rest.actions.listWorkflowRunArtifacts, {...context.repo, run_id, per_page: 100});
+            const a = artifacts.find(x => x.id === 15683932919 && !x.expired);
+            if (!a || a.digest !== "sha256:eae87d3d86a7b79293cd46933b4560d0802b651e827bf390b64f355bc308495f") throw new Error("Changed paid bf82 Jacobian artifact");
+            core.setOutput("name", a.name);
+            core.info(JSON.stringify({id:a.id,name:a.name,digest:a.digest,run_id}));
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ env.PARENT_RUN }}
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/held10-cap-append-parent
+      - name: Install the original runtime and retain only the paid field and boundary input
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+          test "$(sha256sum "$RUNNER_TEMP/held10-cap-append-parent/annulus/quintic.json" | cut -d ' ' -f 1)" = 56271fdcf9b93dd0d9c0db6d94ceae01506d0c8d0e5b4860ed74f04945af85eb
+          test "$(sha256sum "$RUNNER_TEMP/held10-cap-append-parent/inputs/inputs.json" | cut -d ' ' -f 1)" = d888ca5a38be7d8cda94ee2353b12ac33480870b40bcec82444e233231444955
+          mkdir -p "$RUNNER_TEMP/held10-cap-append/inputs" "$RUNNER_TEMP/held10-cap-append/response" "$RUNNER_TEMP/held10-cap-append/spatial"
+          cp -a "$RUNNER_TEMP/held10-cap-append-parent/annulus" "$RUNNER_TEMP/held10-cap-append/"
+          cp "$RUNNER_TEMP/held10-cap-append-parent/inputs/inputs.json" "$RUNNER_TEMP/held10-cap-append/inputs/parent-inputs.json"
+      - name: Append only the 56 new original Cauchy directions
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/held10-cap-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/append_common_cap_quintic_inputs.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$HELD10_SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-cap-append/annulus" "$RUNNER_TEMP/held10-cap-append/inputs/parent-inputs.json" "$RUNNER_TEMP/held10-cap-append/inputs" "$APPEND_MODES"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-appended-cauchy-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-cap-append
+          if-no-files-found: error
+          retention-days: 60
+      - name: Solve only the 56 new columns of the same original full quintic Jacobian
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/held10-cap-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/common_cap_quintic_response.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$HELD10_SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-cap-append/annulus/quintic.json" "$RUNNER_TEMP/held10-cap-append/inputs/inputs.json" "$RUNNER_TEMP/held10-cap-append/response" "$APPEND_COLUMNS"
+          sha256sum "$RUNNER_TEMP/held10-cap-append/response/response.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-appended-quintic-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-cap-append
+          if-no-files-found: error
+          retention-days: 60
+      - name: Read all six actual whole-chart jets of the 56 new columns
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/held10-cap-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/common_cap_quintic_spatial_response.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$HELD10_SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-cap-append" "$RUNNER_TEMP/held10-cap-append/spatial" "$APPEND_COLUMNS" 1024 2
+          sha256sum "$RUNNER_TEMP/held10-cap-append/response/response.json" "$RUNNER_TEMP/held10-cap-append/spatial/response.json" "$RUNNER_TEMP/held10-cap-append/spatial/baseline.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-appended-full-space-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-cap-append
+          if-no-files-found: error
+          retention-days: 60
