@@ -76,6 +76,9 @@ def run(a):
           ids['state_raw_sha256'][a.state]==head['x_sha256']==raw(x) and head['direction']==row['direction'] and
           np.isclose(head['theta_deg'],row['theta_deg'],rtol=0,atol=1.e-10),'Different real peak coefficient field')
     fine0=head['source_same_field']
+    expected=psource['source_fields'][a.state]
+    check(raw(x)==expected['x_sha256'] and fine0['source_projected_inf']==expected['source_projected_inf']
+          and fine0['stationary_on_source_rule']==expected['stationary'],'Physical source residual differs from the signed selection')
     check(not fine0['stationary_on_source_rule'] and fine0['source_projected_inf']>2.e-5,
           'The real peak already passed its signed source stationarity check')
     cfg=json.loads(DEFAULT.read_bytes())
@@ -93,9 +96,23 @@ def run(a):
     def flush():
         save(a.out/'peak_source_result.json',r)
         small={k:r[k] for k in ('schema','stage','selected','input_x_sha256','source_read','new_equilibria','initial','final',
-               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume') if k in r}
+               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback') if k in r}
         small['detailed_sha256']=digest(a.out/'peak_source_result.json')
         save(a.out/'peak_source_summary.json',small)
+    if a.held_read_plan:
+        helper=BASE/'scripts'/'contact_held_physical_readback_received_4f20805d.py'
+        expected_sha='e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb'
+        try:
+            if digest(helper)!=expected_sha or digest(a.held_read_plan)!=a.held_read_plan_sha256:
+                r['held_archive_readback']=dict(status='separate archive helper or plan SHA differs')
+            else:
+                args=[sys.executable,str(helper),'--plan',str(a.held_read_plan),'--plan-sha256',a.held_read_plan_sha256,
+                      '--grid-dir',str(a.grid_dir),'--out',str(a.out/'held_archives')]
+                status=subprocess.run(args,check=False).returncode
+                r['held_archive_readback']=dict(exit_code=status,script_sha256=expected_sha,
+                                                plan_sha256=a.held_read_plan_sha256)
+        except OSError as exc:
+            r['held_archive_readback']=dict(status=type(exc).__name__)
     flush()
     deadline=time.monotonic()+60*a.minutes
     def guard():
@@ -234,6 +251,8 @@ def main():
     for k in ('cache','grid-dir','out','parent-plan'):
         p.add_argument('--'+k,type=Path,required=True)
     p.add_argument('--parent-plan-sha256',required=True)
+    p.add_argument('--held-read-plan',type=Path)
+    p.add_argument('--held-read-plan-sha256')
     p.add_argument('--state',required=True,choices=('return_120','outgoing_90'))
     p.add_argument('--kernel-cache-mib',type=float,default=6500.)
     p.add_argument('--tile-rings',type=int,default=4)
@@ -242,6 +261,8 @@ def main():
     p.add_argument('--resume-zip-sha256')
     p.add_argument('--resume-sha256')
     a=p.parse_args()
+    if bool(a.held_read_plan)!=bool(a.held_read_plan_sha256):
+        p.error('Specify the real companion archive plan and its SHA together')
     if min(a.minutes,a.tile_rings)<=0 or a.kernel_cache_mib<0 or not (bool(a.resume_artifact_id)==bool(a.resume_sha256)==bool(a.resume_zip_sha256)):
         p.error('Invalid cache, time, block size or signed partial state')
     try:
