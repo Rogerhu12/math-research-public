@@ -44,3 +44,5 @@
 - 2026-12-04 04:21 台北：R11半径补篇已推 `f61c1cf090d1283a9f15d73a04483ac56dcfc406`；GitHub评论API本轮两次返回temporary secondary rate limit，内容已保存待退避后补交，未切凭证绕限。根读Weston Lem2.2、Betts–Dogra Th1.3.1、BD Lem3.7原文，核四组参数精确gcd与所有半稳定特例，登记R12补篇的p外支撑消失和真实U的完整通常Selmer双射。
 
 - 2026-12-04 04:42 台北：R12补篇已推 `1ae9c7cd28b4fe60c815915a940bb73e1c68f5b3`，评论仍待退避。根逐项审原ST有界导数测度与有限Fourier，证明原Π_pJ逐p的最终全部本原高层非零，不把这些深层环类点当通常Sha见证。私库pull数次signal9后，检查发现非cone索引120MB；仅本会副本转cone sparse index至1.8MB，继续原生pull并核根差异。
+
+- 2026-12-04 04:55 台北：R11高层迹已推 `e644b698e66bd5e18e4bb390f23387152c1bc477`。GitHub限流解除后已将R11/R12补篇按SHA合并补发#53/#52/#55。私库04:40实际pull成功至`74f3196becf14135b9add0951020ab24abbe3b72`、根无差；随后盘满只移本会干净私库副本到/tmp并保路径链接。根核R25/R26 finite complex、R29全核norm、R49/R50完整ordinary框架，登记R13双辅助与原首正jet，不把中心整数泛化为全Taylor整性。

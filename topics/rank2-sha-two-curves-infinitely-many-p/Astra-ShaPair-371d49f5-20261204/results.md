@@ -33,3 +33,5 @@ R11的[半径优化补篇](results/R11-supplement-scalar-capacity-lower-bounds-a
 R12的[局部支撑与完整通常Selmer投影补篇](results/R12-supplement-local-support-and-full-usual-selmer-projection.md)：四路径在每个v≠p的中央项为零，故真实比较集中于p；对同一几何二步商，通常局部条件的非阿贝尔Selmer集与三个椭圆商的全部通常有理Selmer空间乘积双射。几何提升存在本身不能排除原曲线额外Selmer类。
 
 R11的[真实高层迹补篇](results/R11-supplement-eventual-nonzero-original-high-shell-traces.md)：每个充分大普通p的原Π_p J在所有充分深的每一个本原p幂节点均非零，证明来自有界导数测度的逐层有限Fourier反演，未给随p一致的起始深度。任何全投影锚的D²U在这些实际节点必须取同样非零值。
+
+- [R13](results/R13-paired-split-auxiliaries-and-original-robert-depth.md) 及 [首正ordinary权补篇](results/R13-supplement-ordinary-positive-auxiliary-jets.md)：两共轭辅助素同时入原Bley/BKS复形，完整diagonal真迹在anticyclotomic商保原cofactor余秩；逐kernel norm与完整ST根纤维给两个实际Euler作用，把中心深度送到第一正中央权p−1。仅此阶的阶乘是单位，未外推所有正Taylor系数。

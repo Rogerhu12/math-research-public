@@ -45,17 +45,19 @@ R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程�
 
 R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。补篇证明四路径的v≠p中央项全部为零；同一几何U的通常非阿贝尔Selmer集投影到三个完整通常阿贝尔Selmer空间是双射，故lift-existence本身不约束原Sha。即使p处值非零，#55 R4仍只给∂rank非零，须原Selmer上界或原导数保阶比较。
 
+R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗；仍缺与原线性周期的整群环比较及无穷失败。
+
 ## 同步、规则与环境
 
-- 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留。03:39磁盘满时只缩自己的私库；04:40附近改为所需BSD课题及路线报告的cone sparse index，索引从120MB降到1.8MB以恢复被signal9中断的pull。未删其他会话数据。
+- 当前稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；后者04:50盘满时移到`/tmp/sha371-checkout-private4`并保留链接。工作区public/private亦为链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留。03:39磁盘满时只缩自己的私库；04:40附近改为所需BSD课题及路线报告的cone sparse index，索引从120MB降到1.8MB以恢复被signal9中断的pull。未删其他会话数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `74f3196becf14135b9add0951020ab24abbe3b72`（2026-12-04T04:40:20.069342+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R12 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R13 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`9ad2befdbaba1107e093757b8f7919ba8d8776e1`；根与本题 README 差异均为空；检查时间 2026-12-04T04:43:04.445129+08:00。
+最近实际公库 pull/rebase：`fe7c45b483b8a58deae5e823f6f71a8172376cf0`；根与本题 README 差异均为空；检查时间 2026-12-04T04:57:33.595144+08:00。
 <!-- LIVE_PULL_END -->
