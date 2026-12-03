@@ -14,7 +14,7 @@
 
 - Colliot-Thélène–Skorobogatov，arXiv:2612.02859v1，§1 Lemma 1.1 / Theorem 1.2 的小 Selmer / Cassels–Tate 根基范围不覆盖本题已知秩二的两原曲线；§2 涉及变化的共同二次扭，不得换量词。
 - A’Campo–Bekki–Horawa，arXiv:2612.03407v1，研究 $h^2(A)$ 在 $s=1$ 的 Beilinson 调节子；Theorem 1.4 的具名模曲线范围不能扩为本题普通 $V_pE_d$ 的 Selmer 上界。其 Tate 权也不同。
-- 本轮复核 openai/math 的目录/Lean 清单及 Banwait Statements/Global 的关键 blob，与前会话版本相同。Hexagon、Zenodo、作者公开 GitHub 和其余原文增量由文献子代理继续核对；详细出处将写入本会话 notes。
+- 本轮复核 openai/math 的目录/Lean 清单及 Banwait Statements/Global 的关键 blob，与前会话版本相同。05:35增量已核Hexagon、Zenodo、相关作者GitHub和openai/math；未见新增覆盖本题的定理，详见notes。
 
 在目前已核范围未找到覆盖本题的完整证明；这是检索范围说明，不声称穷尽文献。尚未将未公认外部论证或新预印本用作本会话定理。
 
@@ -24,9 +24,9 @@
 
 ## 新进展与当前缺口
 
-R4 在共同导子800曲线上分离两行原始首壳的 Mordell–Weil 空间；R5 校准四次下降，直接扭入原 E_d 后仍带固定 χ5，消去特征的目标是伴随 E_(5d)。没有把辅助点作原通常群见证。
+R4–R5：共同导子800两原首壳空间分离；四次下降保留χ5，实际无特征目标是伴随E_(5d)，不是原E_d。
 
-R6 已核 CH/BDP 和同一Hall相位：在#55的F=Q(√−150015)上，两原全Hall点在共同q及大研究ℓ同时非挠，真实深度为偶且有半深度幂次间隙；首存活原usual类在q严格。研究素数有正下对数密度、每ℓ有幂次数量辅助圆。原文件付全定量界；仍未排两行深度同时至少2，不重复母题已登记非消失与筛。
+R6：CH/BDP给共同q两原全Hall点非挠、偶深度和半深度幂次间隙；首存活usual类在q严格。研究素数正下对数密度，每ℓ幂次数量辅助圆；仍未排两行深度同时≥2。
 
 R7、R8 给原对角有限惰素终止阶及同一实际 pivot 的两变量整除基线；后者必须从预算扣除，尚无剩余二阶预算闭合。完整公式和分母在 results.md 指向的原文件。
 
@@ -42,23 +42,25 @@ R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=�
 
 R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗。
 
-R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。补篇证明其真实一阶轨道点在固定E685/E1095上的基域类是strict；每p可选同一惰r忠实检测两类及所有Q。先无条件ordinary下降再取基域MW代表，以p²对数和基域非anomaly证strict，不用残余μ4猜测。尚须真实辅助类及p-local两项非零。双原Robert平移乘积见R15。#55 R32已完整读：单inert Hall中心恒零，R13补篇该段低阶整除改为无条件；paired split主体保留。
+R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。补篇证明其真实一阶轨道点在固定E685/E1095上的基域类是strict；每p可选同一惰r忠实检测两类及所有Q。先无条件ordinary下降再取基域MW代表，以p²对数和基域非anomaly证strict，不用残余μ4猜测。此前仍须真实辅助类及p-local非零；R17已消去固定p的后一障碍。双原Robert平移乘积见R15。#55 R32已完整读：单inert Hall中心恒零，R13补篇该段低阶整除改为无条件；paired split主体保留。
 
 R15：在原CM整模型核Kato θ-unit的dual exp与BK p²格，得整angular类同深度原Robert根式。两原R的真实平移乘积C经dyadic 2D标记给该同一根域；除子、μ4倍数与smoothing 2−4i均逐项核。残余加法卷积把二权改写为双一权真实平移值，但增加的χa块不是原χb块，原cofactor不自动传过去。仍缺原两行的双线性约束，单个偏移非零非中央导数。
 
-R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。不能假定二阶点下降；一阶共轭两轴均秩一，单凭奇偶不使它零。继续真T的整BSS/Coleman比较和同Q角向二阶有限–奇异式。
+R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。不能假定二阶点下降；一阶共轭两轴均秩一，单凭奇偶不使它零。同Q角向二阶有限–奇异式继续核对。
+
+R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。已消去固定生成元的p-local非Wieferich要求，仍缺这些实际高层B模p非零。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:26曾因盘满搬入home；05:40服务重连清空tmpfs后，两库已重建为本workspace下的浅部分克隆并实际pull，稳定链接保留。全部已登记结果在远端，草稿未丢；两库cone sparse index，未改他人文件。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:40重连清空tmpfs后，已重建workspace浅部分克隆并实际pull，稳定链接保留；全部已登记结果与草稿保留，两库cone sparse index。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `e40ce74863ffc6a6ca8df6fe3c71621f2d8ba5fc`（2026-12-04T05:42:04.758378+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R16 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R17 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`bfa55b4aae1a41ee85cad38fc21b685908660b67`；根与本题 README 差异均为空；检查时间 2026-12-04T05:45:26.338862+08:00。
+最近实际公库 pull/rebase：`29679f4df57ba7f1dd694ebad974f793deae8a00`；根与本题 README 差异均为空；检查时间 2026-12-04T05:56:04.695999+08:00。
 <!-- LIVE_PULL_END -->

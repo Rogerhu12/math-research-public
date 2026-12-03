@@ -43,3 +43,6 @@ R14的[实际点与固定秩一下降](results/R14-supplement-the-actual-paired-
 - [R15](results/R15-the-physical-robert-radical-of-the-integral-angular-kato-class.md)、[两原Robert平移乘积](results/R15-supplement-two-original-robert-functions-give-the-angular-radical.md)及[残余双一权卷积](results/R15-supplement-residual-additive-convolution-and-exact-cofactor-components.md)：把真正整angular Kato类写为同深度原θ单位根式；以两原R137、R219的带符号平移乘积给相同根域，逐项付清primitive dyadic conductor 2D、完整μ4计数和norm20的smoothing。残余加法卷积把二权写成两次真一权的平移读数。新增的旧角色与formal偏移不能冒充原未平移cofactor；它们的实际class-group块已另受rank0有限性控制。未给原通常Selmer上界。
 
 - [R16](results/R16-two-actual-auxiliary-divisor-rows-with-zero-class-loss.md)及[实际共轭两轴](results/R16-supplement-the-two-conjugation-axes-of-the-actual-points.md)：每个充分大普通p可同时选两原Hilbert p-class fields完全分裂的共轭辅助素数，新增divisor两维不损类群，原cofactor达到r+2；参考仍为单位，usual共坏迫原theta入I³及真实二阶点log入p²。两伴随CM秩一格的实/虚轴均非零，复共轭奇偶alone不消掉一阶；未给实际导数非零或二阶基域下降。
+
+
+- [R17](results/R17-integral-augmentation-and-arbitrarily-deep-actual-paired-points.md)：真CM Tate系数的BSS II给原weight-zero source在特征零I^r；原shifted theta与Flach互反律付清统一p整数格。对P=C_(p^a)，坏行迫实际第一点B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)，固定p下a任意高，故无需假设固定生成元局部非Wieferich。仍未证明这些高层实际点在模p下非零。
