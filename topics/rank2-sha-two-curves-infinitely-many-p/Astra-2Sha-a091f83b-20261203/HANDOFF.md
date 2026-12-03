@@ -37,11 +37,11 @@
 
 #17 R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192，平滑校正8c8a7824d115b1857550c18a98eb55c1c838d168）已把#14原中央Cauchy平均任意非零接到通常有限性，无须单位。已读#17 R17/R18原U障碍和BF固定交叉，以及#14 R33全中央指标整除；各原位剩余比较保持未付。
 
-专职全局代理维护GAPS.md，继续原配对的全局次级杯积与固定高度输入。原参数完整p²整性笔记（00e3d877c567974717fc9952be256978c395136b）只对原E1参数给代数化；原坏标量到此前提的桥未付。实际低阶配对另用小规模整数模计算寻找可证明的统一式，有限素结果不算目标。四枝真类已定位后，继续真实导后类的归一与非消失。
+专职全局代理维护GAPS.md，继续原配对的全局次级杯积与固定高度输入。原参数完整p²整性笔记（00e3d877c567974717fc9952be256978c395136b）只对原E1参数给代数化；原坏标量到此前提的桥未付。R27候选的实际局部商与完整原标记已经整数算术复算，程序见scripts/robert-q2-{marks.cpp,ghost.py}；公开workflow rank2-two-sha-a091-original-quotient对p=7,11运行，原始输出仅在Actions日志，收到run编号/哈希后写入结论。有限素数不算目标。下一步核原signed二次系数外积、正规化真实对角类、两整圆分轴primitive中心差的跨p几何来源。
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 def121c179ba4d41e707965fcba71ead510ca4ff；私库 983bb625fbfebd383f9d9f68d733ee6a9fee1524。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 5d68d5001f6e304245d1bfcec42cc59c0eac0a2d；私库 983bb625fbfebd383f9d9f68d733ee6a9fee1524。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
 当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库18:28前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 
