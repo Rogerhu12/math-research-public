@@ -473,3 +473,5 @@
 - **数值证据：** [实际完整外域全高度方差与物理形状伴随](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)：47019034281复用原H，全部18614高度Ω6.336286/方差6.713611；两中心差验证实际导数，两个新形状真实下降，仍远离完整固定度量目标。
 
 - **数值证据：** [新固定材料完整极桥实际返回](notes/2026-12-03-the-actual-compact-bridge-return-and-its-single-polar-rim.md)：真实两轴必要条件通过，末同场加密仍有强Gauss/实际位置大误差和单盘rim开缝；单盘自身正确。已锁全部实际档案，接真正端与固定宽闭图。
+
+- **数值证据：** [三个真实释放材料有限步](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)末旧窗+.03185、I3=989仍未过，真正终态已锁续算；[固定正J9实际兼容失败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)节点Gauss小但Codazzi与真实XYZ极大，非闭等距解。
