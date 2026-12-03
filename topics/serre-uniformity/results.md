@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1851：全 D 的真实外型除子、整小基与反向高度**：[R1851](results/R1851-original-full-Cartan-discriminant-and-outer-elliptic-divisor-height.md) 在 $X_{\rm ns}^+(p)$ 的外型四阶固定除子上取 $s\asymp p$，Riemann–Roch 无基点性支付每个实际非 CM 点的非零截面。权一 Eisenstein 整生成元、CM jet 与有理 Cramer 子式给 $O(p^3\log p)$ 系数高度；逐位正规整性覆盖全部 $q\ge5\mid D$，得到 $s\sum v_q(j-1728)\log q\le h(j)+Cp^3\log p$，从而 $\log D\ll h(j)/p+p^2\log p$。非图分解交集；无绝对上界。
+
 - **R1850：二次极大边界、纤维积与深一邻分量的完整补项**：[R1850](results/R1850-original-quadratic-CM-boundary-and-maximal-neighbour-supplement.md) 用余切维数与 Nakayama 证明原二次边界同为 $B=\mathcal O\times_\kappa W$，故统一全部 $t\ge2$。真实 Smith 长度为 $(e,1)$；$e=1$ 的指定 whole 有明确非零邻分量补，$e\ge2$ 恰消掉且唯一裸方向由原周期决定。完整 even/CM 最高幂、原标度和同一 $\delta$ 均保留，未宣称整个行非零。
 
 - **R1849：浅非极大三次的真实 whole、强制正 p 补与指定单位**：[R1849](results/R1849-original-shallow-cubic-CM-forced-supplement-and-complete-row.md) 在原 $B=W+\pi^2\mathcal O$ 证明饱和图参数恰为导子 $\pi^2\mathcal O$；两个裸终端均不可无补升至 $p^2$。对实际 $\Omega$ 算出 $k_{\rm corr}=\bar d_\zeta\bar\upsilon(0)((A-a_0)\Gamma_-/p\bmod\pi)\ne0$，并连同两原 CM 列、全 GH 与同一 $\delta$ 写成完整行；补项非零尚不排支。
