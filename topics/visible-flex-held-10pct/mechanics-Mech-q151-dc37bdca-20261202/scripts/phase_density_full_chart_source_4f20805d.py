@@ -176,10 +176,11 @@ def independent_gauss(model,rules):
                     primary=table.sample(chart,q,u,side,True)
                     natural=table.sample(chart,q,u,side) if offset else independent_natural
                     # Use the exact production entry point for all 48 columns, on both angular lattices.
-                    view=model.sample(chart,q,u,side)
+                    full_u=rule.u if not offset else rule.u+np.pi/256
+                    view=model.sample(chart,q,full_u,side)
                     require(len(view.basis.extra)==len(model.parent.basis.extra)+48,
-                            'The production sample omitted an added physical direction')
-                    actual=view.basis.extra[len(model.parent.basis.extra):]
+                            'The full production angular grid omitted an added physical direction')
+                    actual=(column[:,:,indices] for column in view.basis.extra[len(model.parent.basis.extra):])
                     reconstructed=legacy.evaluate(primary,natural,u,model.phase_masks,model.rest_weight)
                     source_error=np.maximum(source_error,np.max(abs(np.fft.ifft(primary,axis=2).real*256-
                         independent),axis=(1,2,3)))
@@ -199,7 +200,7 @@ def independent_gauss(model,rules):
             worst=int(np.argmax(rel))
             passing=bool(rel[worst]<1e-7 and np.max(rawgap)<1e-7)
             checks[f'G{order}/{angular}']=dict(native_spectrum_source_reconstruction_abs_by_jet=source_error.tolist(),
-                actual_source='FixedBatchShell.sample(...).basis.extra[parent_extra_count:]',
+                actual_source='True full G3/G5 256-azimuth production sample, then restriction of its 48 newly returned columns to the selected angular coordinates',
                 reconstruction_to_actual_absolute_by_jet=reconstructed_to_production_abs.tolist(),
                 independent_rows=chart_counts,angular_nodes=len(indices),raw_carrier_absolute_by_jet=rawgap.tolist(),
                 normalized_sixjet_max=float(rel[worst]),worst_column=worst,absolute_normalized_by_jet=maxabs.max(axis=0).tolist(),
