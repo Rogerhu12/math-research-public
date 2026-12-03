@@ -9,3 +9,5 @@
 - [R3](results/R3-one-original-diagonal-moment-detects-usual-finiteness.md)：在每个充分大普通素数上，原通常主部有限当且仅当某一深度 h 的单项 S_(k_h,k_h,d) 估价小于4h；有限时最终精确为2h加原CW坐标估价。也写成一个原固定导子高权中央Hecke值。未证明检测在无穷p发生。
 
 - [R4](results/R4-first-odd-shell-and-the-two-primitive-mordell-weil-spaces.md)：共同导子800上的两原分子首奇层各给无挠群、秩至少φ((p+1)/4)；实际137处Artin符号使两行有理点空间直和。这些是共同A上的真实非挠点，不等于原E_d基域的通常群；原K_*的平凡角投影消去该本原块。
+
+- [R5](results/R5-the-actual-quartic-descent-retains-the-fixed-five-character.md)：用非挠原参考点校准几何四次扭，首层点扭入E_d后保留固定χ5；向5未分歧的Gaussian环类塔作平凡投影会消去点及其奇辅助导数。真正能消去有限角色的是秩一伴随E_(5d)。原R67二次积分仍可用。
