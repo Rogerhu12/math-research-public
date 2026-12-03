@@ -814,7 +814,27 @@
             "control_signature": "polar_caps/cap1024/ring1024",
             "native_quadrature_identity": "1bf856cd43686a35ae0cd9250a1ec5574d9b5a14c6dd9c251f57c296f66c6427"
           },
-          "chunks": []
+          "chunks": [
+            {
+              "state": {
+                "file": "central16_L64x64_G6_00.npy",
+                "sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+                "coefficients": 12142
+              },
+              "U_J": 0.043757721670514865,
+              "compact_dual": 1.8536507619368641e-06,
+              "original_reference": {
+                "dual": 1.85444905747181e-06,
+                "bordered_relative_residual": 9.384406812960775e-12,
+                "metric_id": "2fd3497509ce30f1e3e531f4fc3517224fc08382f0ed49d2b55c829605188a5a",
+                "native_quadrature_identity": "1bf856cd43686a35ae0cd9250a1ec5574d9b5a14c6dd9c251f57c296f66c6427",
+                "h_mm": 0.6,
+                "state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2"
+              },
+              "history": [],
+              "stationarity_pass": true
+            }
+          ]
         }
       },
       "injection": {
@@ -899,6 +919,6 @@
       }
     }
   },
-  "stage": "central16_L64x64_G6_initial_duals",
-  "elapsed_s": 5540.77623194
+  "stage": "central16_L64x64_G6_native_chunk",
+  "elapsed_s": 6334.39518666
 }
