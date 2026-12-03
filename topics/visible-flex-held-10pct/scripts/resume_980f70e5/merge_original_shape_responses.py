@@ -21,6 +21,8 @@ def main():
     p.add_argument('extra_cap',type=Path)
     p.add_argument('extra_shoulder',type=Path)
     p.add_argument('out',type=Path)
+    p.add_argument('--replace-cap',type=Path,
+                   help='Replace the old cap shape columns by complete analytic columns at the identical primal point')
     a=p.parse_args()
     cap,sh,ec,es=map(read,[a.cap,a.shoulder,a.extra_cap,a.extra_shoulder])
     assert cap['identity']['canonical_curve']==sh['binding']['raw']==ec['identity']['canonical_curve']==es['binding']['raw']
@@ -88,6 +90,31 @@ def main():
     v['linear_max']=max(v['linear_max'],max(x['max_linear_residual'] for x in ec['actual']['variations']))
     merged_cap['shape_columns']=len(columns);merged_cap['shape_modes']=modes
     merged_cap['assembled_from']=[sha(a.cap),sha(a.extra_cap)]
+    if a.replace_cap:
+        ac=read(a.replace_cap)
+        assert ac['identity']['baseline']==sha(a.cap)
+        assert ac['identity']['canonical_curve']==cap['identity']['canonical_curve']
+        assert ac['identity']['field']==ec['identity']['field']
+        assert ac['identity']['initial_source']==ec['identity']['initial_source']
+        assert ac['identity']['tangent_source']==ec['identity']['tangent_source']
+        for key in ['inner','outer','original_residual','minimum_concavity','minimum_vertical']:
+            assert ac['actual'][key]==c['unprojected']['actual'][key],key
+        assert ac['axis_baseline']==c['axis_baseline_frozen']
+        assert ac['outer_turn_baseline']==c['outer_turn_unprojected'][0]
+        replacement_columns=[''.join(map(str,x)) for x in ac['columns']]
+        assert replacement_columns==old_columns
+        assert ac['units']==[unit[name] for name in replacement_columns]
+        for j,name in enumerate(replacement_columns):
+            k=columns.index(name)
+            v['unprojected']['actual']['variations'][6+k]=ac['actual']['variations'][j]
+            v['unprojected']['boundary_inputs'][6+k]=ac['variations'][j]
+            v['axis_shape'][k]=ac['axis_shape'][j]
+            v['outer_turn_unprojected'][7+k]=ac['outer_turn_shape'][j]
+        v['linear_max']=max(q['max_linear_residual'] for q in v['unprojected']['actual']['variations'])
+        v['shape_derivative_method']='complete original analytic Cauchy directions and original linearized cap solve'
+        v['shape_derivative_sources']=[sha(a.replace_cap),sha(a.extra_cap)]
+        v['polar_derivative_source']=sha(a.cap)
+        merged_cap['assembled_from'].append(sha(a.replace_cap))
     a.out.mkdir(parents=True,exist_ok=True)
     for name,data in [('cap72.json',merged_cap),('shoulder72.json',merged_sh)]:
         q=a.out/name;q.write_text(json.dumps(data,separators=(',',':'))+'\n')
