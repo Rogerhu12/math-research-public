@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1858：全分歧 H4 约化、真实下降障碍及非零 Igusa 值**：[R1858](results/R1858-original-Humbert-four-reduction-and-nonzero-Igusa-pullback.md) 每个非标量范数−1真图在全部K分歧q≥5落H₄，非中心内惯性另给H₁。非CM特零Aut=±1且避开两除子，粗点有理但下降类为(K,−1)、无实模型。整Δ₃₅拉回在外椭圆点横截，U=Φ⁶/Δ³⁵粗阶恰3、每尖极阶35p−30，全部分母与正规局部整性给3A_D+(30/p)log b≤35h+210log p+O(1)。常数阶不能替代R1851的大除子。
+
 - **R1857：浅三次原 H_v、w₂ 单位及前八具名输入的完整目标**：[R1857](results/R1857-original-shallow-cubic-named-inputs-and-complete-bare-targets.md) 在全部三种实际周期阶2/3/4中，用原R1672/74向量算出指定 $F_3=f(\mathfrak i w_2)$ 单位、$H_v$ 的准确值及整whole三基。原固定点分离子式在阶2支必为单位。全部两裸完整参考的必要值由 $b_0,\ldots,b_7,F_2,\ldots,F_5$ 和同一δ指定为(10)，原物理尺度、正补及第三槽均保留；未宣称这些值不合。
 
 - **R1856：主处低域整孤立与深一负母的全部进位**：[R1856](results/R1856-original-principal-low-CM-isolation-and-depth-one-complete-row.md) 在主周期处实际谱投影已属原局部阶，迫该处恰为 $\mathcal O_K$；若为CM则 $v_p\eta=1$，原正母首值单位、负母才是whole裸方向。真局部提升保全局负端差及正补，标准 $M^h$ 首次降阶给完整(7)；全共轭插值固定原常项，未以模η值代其首p位。
