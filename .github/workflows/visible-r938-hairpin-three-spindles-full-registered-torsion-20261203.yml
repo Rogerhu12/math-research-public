@@ -50,7 +50,8 @@ jobs:
               print('VERIFIED_SPINDLE_CLOCK_SOURCE',path,entry['blob'],hashlib.sha256(data).hexdigest())
           PY
       - name: Install the pinned numerical runtime
-        run: python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+        run: |
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
       - name: Fit one common clock, freeze it and develop all three complete polar receivers
         run: |
           python - <<'PY'
