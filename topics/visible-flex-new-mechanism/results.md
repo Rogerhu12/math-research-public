@@ -114,3 +114,6 @@
 
 - [完整平柱腰唯一可能极轴](results/a-complete-flat-waist-fixes-the-only-possible-circle-axis-on-a-three-mirror-sphere.md)：三镜非圆球的候选圆轴离散为三个轴；完整开平柱的平移deck排其内部固定极，故原所有完整体只可取z轴。不是存在性定理。
 - [真实有限法图的整圈初值方程](results/R938-a-finite-normal-graph-and-an-angular-initial-value-problem-for-the-complete-cap-metric.md)：精确Schur和零扭闭式、每纬二维ODE/公共λ,k全圈相容、完整周期与极/夹紧退化条件。不是整帽可解证。
+
+
+- [单外张厚球的全负Gauss面积>.031](results/a-thick-quarter-shift-sphere-with-one-outward-excursion-needs-more-than-point-zero-three-one-negative-Gauss-area.md)：在已明确三镜/精确quarter-circle/D≤3.10/reach≥D/10及单外张条件下，由同长平面测地线与有向高度鞍点面积得到必要条件。新quartic肩贡献<.0275，后段须补真实负量；不是无条件全课题不可能。
