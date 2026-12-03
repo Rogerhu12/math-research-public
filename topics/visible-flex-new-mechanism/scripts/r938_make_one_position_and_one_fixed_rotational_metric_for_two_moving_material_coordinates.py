@@ -3,7 +3,7 @@ from fractions import Fraction
 import numpy as np
 from numpy.polynomial import Polynomial
 from numpy.polynomial.legendre import leggauss
-from scipy.interpolate import BSpline, BPoly, PPoly
+from scipy.interpolate import BSpline, BPoly
 
 ORD=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
 KEY=('X','Xt','Xu','Xtt','Xtu','Xuu')
@@ -80,6 +80,8 @@ class Atlas:
         self.radius=float(Fraction(op['parent_D_upper'])/2)
         if not 0<self.lower<self.upper<self.radius:raise ValueError('Insufficient spatial ball')
         self.room=self.radius-self.upper-5.e-13
+        if Fraction.from_float(self.room)+Fraction.from_float(self.upper)>=Fraction(op['parent_D_upper'])/2:
+            raise ValueError('Uniform correction reserve exceeds the true parent sphere')
 
     def inside(self,t,u):
         t,u=np.broadcast_arrays(t,u);shape=t.shape;t=t.ravel();u=u.ravel();Y=np.empty((6,len(t),3))
@@ -147,11 +149,16 @@ class Reference:
             np.vstack((w[:,None]*speeds[use],np.zeros((n-2,2)))),rcond=1e-12)[0]
         self.coeff=np.maximum(C,op['speed_floor']);self.knots=knots
         self.spline=BSpline(knots,self.coeff,3,extrapolate=False)
-        self.pp=[PPoly.from_spline((knots,self.coeff[:,j],3)) for j in range(2)]
-        self.bounds=[]
-        for deriv in (1,2):
-            bs=self.spline.derivative(deriv)
-            self.bounds.append(np.max(abs(bs.c[:len(bs.t)-bs.k-1]),axis=0))
+        # The finite metric is defined by the stored dyadic spline coefficients.
+        # Differentiate those exact coefficients, then round each upper bound out.
+        rat=Fraction.from_float;kt=[rat(float(x)) for x in knots]
+        control=[[rat(float(x)) for x in row] for row in self.coeff];self.bounds=[];self.bound_fractions=[]
+        for degree in (3,2):
+            control=[[degree*(hi-lo)/(kt[i+degree+1]-kt[i+1]) for lo,hi in zip(v,q,strict=True)]
+                     for i,(v,q) in enumerate(zip(control[:-1],control[1:],strict=True))]
+            kt=kt[1:-1];upper=[max(abs(row[j]) for row in control) for j in range(2)]
+            self.bound_fractions.append([str(x) for x in upper])
+            self.bounds.append([np.nextafter(float(x),np.inf) for x in upper])
         self.bounds=np.asarray(self.bounds)
         w0,w1,w2,w3=op['reference_blends']
         if not a<=w0<w1<w2<w3<=b or w1>=self.neg.T:raise ValueError('Misplaced donor overlap')
