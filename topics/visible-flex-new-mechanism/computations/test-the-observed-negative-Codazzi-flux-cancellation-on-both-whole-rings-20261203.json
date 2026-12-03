@@ -1,0 +1,50 @@
+{
+  "source_script": "scripts/r938_measure_split_and_complete_Codazzi_fluxes_on_both_returned_negative_fields.py",
+  "source_git_blob": "3603cfecf87f514dee62aa5fe350fbfa5ab9076b",
+  "dependency_blobs": {
+    "scripts/r938_compare_actual_negative_frames_as_closed_periodic_positions_on_the_same_material.py": "658a0f4310a8ac44195671b86bcc9fe90eb04ccc",
+    "scripts/r938_recover_the_whole_negative_position_from_an_orthonormal_angular_frame.py": "32609d4ee43525a58a704f3ac285e890b43bc82b",
+    "scripts/r938_balanced_negative_development_from_the_true_circular_sector_background.py": "e61b137217d0fa1388aa6da1695e915b9f4d7be2",
+    "scripts/r938_complete_negative_cauchy_piece_of_the_returned_shared_axis_material.py": "a888c67b8b79b4fa714dfcb36bb9e39f398d0051",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "parents": [
+    {
+      "run": 47036887562,
+      "job": 144015230730,
+      "level": 0,
+      "artifact": 15687493813,
+      "zip_bytes": 10187805,
+      "zip_sha256": "e4df289f70f40bea2ac57b55d804a26a4643caf64a7311290eda8e705a93ad5e",
+      "summary_bytes": 186075,
+      "summary_sha256": "cc9fb206c6ba871d450ffad7b4f558a76e71928c42cfac852b48f9d59a8c9e93",
+      "source_sha256": "8bfeb182bc6ede163510d3a627e2fddc3e10537cf4af3e9662ec8cf232a05d41",
+      "files": [
+        {
+          "name": "balanced-negative-0.npz",
+          "bytes": 10255945,
+          "sha256": "30bd3f07011902ea6e197de6aa5b4fb21d87fdcb93c74bbc3da2960bcc15cd3f"
+        }
+      ]
+    },
+    {
+      "run": 47036887562,
+      "job": 144015230351,
+      "level": 1,
+      "artifact": 15687951524,
+      "zip_bytes": 21891032,
+      "zip_sha256": "35fb05f0d59d0740144f2e7d7094bb0fe57f1bf74f41062cbddf1fe383ab602e",
+      "summary_bytes": 187628,
+      "summary_sha256": "38e3d27fb7ebcc68a86bedc9e7ede713e111325e73d0349ac426033bc0b04d20",
+      "source_sha256": "8bfeb182bc6ede163510d3a627e2fddc3e10537cf4af3e9662ec8cf232a05d41",
+      "files": [
+        {
+          "name": "balanced-negative-1.npz",
+          "bytes": 21981668,
+          "sha256": "148a7d703f2a6654717eea6ea2b18e0aa0cf426b5223aeaaf680fd0859913368"
+        }
+      ]
+    }
+  ],
+  "scope": "Read the 152 stored observed rings of precisely the two fixed boundary developments. Compare split and complete WENO, independent spatial fluxes, explicit background, observed angular frame mismatch and two radial quadratures. No new PDE stage, shape fit or extrapolated field. All numerical correlations are diagnostic."
+}
