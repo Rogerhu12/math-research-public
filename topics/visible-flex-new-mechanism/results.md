@@ -471,3 +471,5 @@
 - **已证明：** [R938 固定宽真实二阶极缝及全材料Gram积分界](results/R938-a-fixed-width-physical-two-jet-polar-join-and-an-integrated-Gauss-bound-for-the-whole-material-Gram.md)：单一物理盘三真迹可固定宽闭C² map，正交传输给完整Gauss/Codazzi缺陷的角框和位置积分界，连同rim角导数控制全域Gram；另需嵌入/全管。指定正端文末已加实际拟合全参数盒统一reach>.26。
 
 - **数值证据：** [实际完整外域全高度方差与物理形状伴随](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)：47019034281复用原H，全部18614高度Ω6.336286/方差6.713611；两中心差验证实际导数，两个新形状真实下降，仍远离完整固定度量目标。
+
+- **数值证据：** [新固定材料完整极桥实际返回](notes/2026-12-03-the-actual-compact-bridge-return-and-its-single-polar-rim.md)：真实两轴必要条件通过，末同场加密仍有强Gauss/实际位置大误差和单盘rim开缝；单盘自身正确。已锁全部实际档案，接真正端与固定宽闭图。
