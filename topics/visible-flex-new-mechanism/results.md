@@ -460,3 +460,5 @@
 - **已证明：** [全852-site熵对偶的精确gap与全部真实native法足首括号](results/full-site-entropy-duals-and-a-certified-first-normal-foot-bracket-for-the-real-exterior-prefix.md)。P−D=½|a+m−2x|²；消λ后全Hess正定、三坐标部分极小化保单调；原degree距离<.046与原全Σ梯度>.44给唯一法足|λ*|<.046/.44，并在±1/8有严格level余量>.00075。梯度来自全corridor证明，非由reach反推；浮恢复与后续cut/H另验。
 
 - **已证明：** [R938：真实非圆负肩可穿过K=0接成显式平锥，并保整个短延伸的法管](results/R938-a-true-noncircular-negative-shoulder-crosses-to-a-developed-flat-cone-with-its-normal-tube.md)。沿真实输运y_t=−m/L的Q=q/L,V,G对称能量只受(q′/q)+控制；P=1/L无奇恢复。真全XYZ/标签/法线锥公式及旧法管坐标的正Jacobian给所有r<.32短延伸，两侧与腰联合，面积工作仍>.10。保旧p至.5后是一次新材料选择，不充同g的闭帽精化。
+
+- **已证明（明确范围）：** [R938：小真极盘的一组固定材料、完整旋转参考和两真实镜轴同长连接](results/R938-a-small-round-polar-metric-with-a-physical-two-axis-bridge-of-common-length.md)。A=.10/W1.83/R.10给p>0、4+pp″−p′²>1；旋转参考D<2.85/reach≥.52。真实非圆肩到同一spindle两轴有严格正三段长度、匹全端2jet、κ<3.04。全角ln−m²=K/Codazzi/闭嵌入仍开，不把参考或两轴当目标。
