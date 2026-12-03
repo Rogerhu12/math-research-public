@@ -40,9 +40,19 @@ def load(path,plan_sha,cache):
         check(run['script_sha256']==s['producer_sha256']==src['producer_sha256'] and
               run['outputs']['summary.json']['sha256']==src['summary_sha256'] and
               s['stage']=='complete' and s['direction']==plan['direction'] and
-              s['spectrum_head']['classification']=='resolved_positive' and s['spectrum_head']['dimension']==825
+              s['spectrum_head']['classification']==src['old_spectrum'] and src['old_spectrum'] in
+              ('resolved_positive','inconclusive_active_set_switch_at_probe') and s['spectrum_head']['dimension']==825
+              and s['spectrum_head']['active_side_lowest']==src['old_active_side_lowest'] and s['spectrum_head']['tolerance']==src['old_tolerance']
+              and s['nesting']['fine_W_sha256']==src['old_W_sha256']
               and s['final']['proper_pose'] and s['final']['projected_inf']<=2.e-5,
               'Wrong signed K16 source equilibrium, direction or stability')
+        check(s['result_sha256']==run['outputs']['result.json']['sha256']==src['detailed_sha256'],
+              'Different K16 full spectrum receipt')
+        detail=json.loads(member(z,run,'result.json'))
+        sp=detail['spectrum']
+        check(all(sp[k]==s['spectrum_head'][k] for k in ('classification','dimension','active_side_lowest','tolerance','projected_inf')),
+              'K16 complete matrix and summary disagree')
+        s['signed_full_spectrum']=sp
         ep=s['endpoint']
         check(ep==src['endpoint'] and run['outputs'][ep]['sha256']==src['endpoint_sha256'],'Different K16 endpoint')
         with np.load(BytesIO(member(z,run,ep)),allow_pickle=False) as npz:

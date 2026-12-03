@@ -1,0 +1,46 @@
+{
+  "schema": "q151-request-actual-K16-parent-to-K20-v1",
+  "direction": "increasing",
+  "K16": {
+    "run": "47060890303",
+    "source_sha": "c729c8886082277624a4379eca7c1b49a2d6f5cc",
+    "case": "contact-F15-30deg-increasing-K12-to-K16",
+    "receipt_path": "results/runs/47060890303/extension-1-contact-F15-30deg-increasing-K12-to-K16/run.json",
+    "receipt_sha256": "6da0742a70d0f6a21c5a8818ef8972027105eefba5d399550924595119168fc1",
+    "producer_sha256": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "summary_sha256": "150da078ca46c849f40e01cf01f79c66651e55af60d93c0b439e451e0b76fcb6",
+    "detailed_sha256": "23c7913fb9b4c79cfe2d93f69387ce74ba75647ce56803595a8b6fdb242cb589",
+    "artifact_id": 15708663403,
+    "zip_bytes": 79869,
+    "zip_sha256": "45a82740b5f2463d7d5d42061a41563c52d75b15268546e9016df275a1378b92",
+    "endpoint": "completed/ee14d531e80a0af65f4bd30d755a8f5d9717632d3f14f20e471f6e1131911c10.npz",
+    "endpoint_sha256": "ee14d531e80a0af65f4bd30d755a8f5d9717632d3f14f20e471f6e1131911c10",
+    "x_sha256": "1de5e4f974e22ce8ec30cae127818eaba8534e8aab6cc00526ea2dbd93f6fad4",
+    "old_spectrum": "inconclusive_active_set_switch_at_probe",
+    "old_active_side_lowest": 0.051826626017485174,
+    "old_tolerance": 0.0002,
+    "old_W_sha256": "baf989d794b336fd16861ae6b6ecdc645af10142c261ef45e1633a37b0a1f713"
+  },
+  "cause": {
+    "independently_stationary": true,
+    "failed_primary_fields": [
+      "drive_torque_Nm",
+      "finger_N_0",
+      "finger_N_1",
+      "membrane_J",
+      "bending_J",
+      "shell_J",
+      "contact_J",
+      "total_potential_J",
+      "C_over_C0",
+      "amplitude_ratio",
+      "middle_max_abs_strain",
+      "exterior_max_abs_strain",
+      "interior_max_abs_strain",
+      "surface_most_compressive_strain",
+      "surface_most_tensile_strain"
+    ],
+    "fine_step": "K16 to K20 with every admissible K16 column retained",
+    "K16_spectrum_qualification": "Preserve the actual reported unilateral probe switch; only signed extra same-field probes can refine it."
+  }
+}
