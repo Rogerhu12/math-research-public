@@ -39,6 +39,22 @@ def restore_clock(rad, c, z):
     return clock
 
 
+def restored_disk_geometry(cap,r,u):
+    """Measure the restored position; the original evolving RK frame was not archived."""
+    X,Dr,U,Drr,Dru,Duu=cap.six(r,u)
+    W=np.array((X,Dr/cap.S,U,Drr/cap.S**2,Dru/cap.S,Duu))
+    p=cap.S*np.sin(r)
+    gram,area,curvature,N=free.read_geometry(W,p)
+    II11=-polar.dot(W[3],N)
+    II12=-polar.dot(W[4],N)/p[:,None]
+    II22=-polar.dot(W[5],N)/p[:,None]**2
+    K=(II11*II22-II12**2)/np.maximum(area**2,1e-100)
+    return dict(relative_Gram=float(gram.max()),normalized_area_min=float(area.min()),
+                principal_curvature_peak=float(curvature.max()),original_RK_frame_defect=None,
+                position_radius=float(np.linalg.norm(X,axis=-1).max()),
+                position_gauss_error=float(abs(K-1/cap.S**2).max()))
+
+
 def position(G,z,clock,H,edges,opt,root,tag,rec,save):
     # The integration rule resolves true turning points. The spatial function
     # itself is a local C² Hermite interpolation in physical meridian length.
@@ -129,7 +145,7 @@ def position(G,z,clock,H,edges,opt,root,tag,rec,save):
         ignored+=int(np.sum(sq<=1e-20))
         sl=np.where(sq>1e-20,1-.5*abs(polar.dot(dx,N[i:i+32,None,:]))/np.maximum(1e-100,sq),np.inf)
         slack=min(slack,float(sl.min()))
-    capr=cap.read((np.arange(31)+.35)*cap.r/31,(np.arange(79)+.32)*2*PI/79)
+    capr=restored_disk_geometry(cap,(np.arange(31)+.35)*cap.r/31,(np.arange(79)+.32)*2*PI/79)
     return dict(position=design.identity(fpath),seam_six_jets=seam,physical_pole=H,
            raw_terminal_gap=float(np.linalg.norm(Q[-1]-F.target[0,0]-[0.,0.,H],axis=-1).max()),
            raw_bridge_metric=raw_peak,closure_derivative_s_max=corr1,
