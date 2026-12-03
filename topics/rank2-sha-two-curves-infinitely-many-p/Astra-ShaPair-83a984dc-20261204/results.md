@@ -85,3 +85,7 @@
 ## R21 — the actual weight-three-by-two BF projection is the original Kato line
 
 [Full proof](results/R21-weight-three-by-two-bf-and-the-original-kato-order.md). On the specified ordinary CM branches, the opposite-type projection of the actual smoothed weight3×2 KLZ class generates the same cyclic submodule as the original elliptic Kato class at the characteristic-zero cyclotomic augmentation DVR. The proof compares bounded measures with all omitted tame Euler factors, then compares the two regular ordinary regulators by a unit. Its finite order is at least 1+corank Sha(E_a)[p∞]; its central value, the quartic germ and the entire parallel-weight central germ vanish. This is a lower bound on the Iwasawa class order, not the upper bound needed to prove finiteness.
+
+## R22 — the exact local and compact parts of the class-group defect
+
+[Full proof](results/R22-local-and-compact-parts-of-the-angular-class-group-defect.md). The R19 multiplicity satisfies M_p=t_at_b−δ_p−ε_p, with ε_p the dimension (zero or one) of a canonical compact-support image. The finite-group local defect δ_p is one precisely when p splits in Q(i), η(p)=−1 and e_a=e_b, or when p is inert and e_a≠e_b. The two local Kummer axes and the finite torsion-field translation images determine this term without any Sha assumption. The remaining global bit and the first-layer sizes are not evaluated.

@@ -43,3 +43,5 @@
 - 2026-12-04 03:06 台北：完成R20，复核原quartic中心值登记、ACR §4/6.5的实际权重/特征/分裂条件；将直接转移障碍加强至所有Gaussian阿贝尔有限层。区分absolute cup消失与原degree-one类，未得新的研究素数。
 
 - 2026-12-04 03:10 台北：完成R21，主代理与global独立核KLZ2.7.4/8.1.7/8.2.8/10.2.2、Kato12.4/12.5(3)/16.2/16.4/16.6/17.11原文。保持真实ordinary quotient、有限角色周期及全部tame缺因子；不使用大像版12.5(4)，不把类消失阶下界当Sha上界。R20已推0bd4b04并登记#55。
+
+- 2026-12-04 03:11 台北：完成R22，主代理与pair独立核局部对称Tate pairing的两条isotropic线、惰性本原表示full joint image及有限群local H¹零。明确δ来自finite H²的局部限制，ε来自剩余compact标记；不以absolute cup零替代这些条件。R21已推0ef0392。
