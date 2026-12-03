@@ -1,0 +1,97 @@
+{
+  "schema": "q151-extension-progress19-readonly-preparation-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "parent_main": "2325eb7de39d8992ea2415d6446948f4206a9e16",
+  "f90_checkpoint": "8df8cf56680f15af07453f7084c54c27952c705e",
+  "secant_checkpoint": "5e721a6554e6e85e1d321fbe4266a4b1dce588fe",
+  "workflow_run_15": 47036070638,
+  "request_unchanged_sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea",
+  "f90_new_production_levels": 0,
+  "f90_self_test_executed": false,
+  "secant_actual_complete_levels": [
+    [
+      48,
+      128
+    ],
+    [
+      96,
+      128
+    ],
+    [
+      96,
+      256
+    ],
+    [
+      192,
+      256
+    ]
+  ],
+  "secant_384_complete": false,
+  "secant_consistency": {
+    "rows": 12,
+    "observed_scalars_exactly_matched": 72
+  },
+  "new_jobs": 0,
+  "terminal_unavailable_observed_utc": "2026-12-03 04:56:30 UTC",
+  "private_rules": {
+    "head": "f4fb00d97c53682362668c79e9470bc8b6ee03c2",
+    "root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "actual_pull": false
+  },
+  "files": {
+    "scripts/amplitude_feasible_source_spans_4f20805d.py": {
+      "sha256": "05c70d2fec44b6e4301cbdce6445fdc24a202c2e7f26187a511ccb10fe3e1141",
+      "bytes": 31727
+    },
+    "parameters/F90_source_span_path_4f20805d.json": {
+      "sha256": "2ca9595bdb3b022941861c3b32dde00b9252067cd8d9e83e2c686fd6dabd78c5",
+      "bytes": 8472
+    },
+    "notes/F90_source_span_path_4f20805d.md": {
+      "sha256": "6d6687d5684e305a00a8b8fa06c5a93033bccf4f02085b67816601a53509f400",
+      "bytes": 4922
+    },
+    "parameters/fold_K25_secant_source_4f20805d.json": {
+      "sha256": "aec565df230713f4cac6f5ea3f88692c5808d524ec80bda58f3201ebb439245b",
+      "bytes": 5776
+    },
+    "scripts/fold_K25_secant_support_4f20805d.py": {
+      "sha256": "ba9d3aab6783bab047dbd79935129ad798031d9c7c39dd99cb926632976db1ce",
+      "bytes": 12901
+    },
+    "scripts/fold_K25_secant_coordinate_4f20805d.py": {
+      "sha256": "1200291b9ff5689554202b12e26cc637b62ec0fcf26dc994b417e6436d897dcb",
+      "bytes": 9660
+    },
+    "results/fold_K25_secant_partial_observed_4f20805d.json": {
+      "sha256": "f43f428f0b272dc1513dc8caa999846207685571518ae21e3c86b86e92194cb3",
+      "bytes": 6075
+    },
+    "results/fold_K25_secant_observed_levels_4f20805d.csv": {
+      "sha256": "e74302e36cb358c53264f6d93debde9c16996458b57b68110ca76f0388a83dd9",
+      "bytes": 3259
+    },
+    "results/fold_K25_secant_native_control_4f20805d.json": {
+      "sha256": "6434e4ee6722da9c6f739c116e5475ea34fdfe50d068f994390d66cfc48335b4",
+      "bytes": 2111
+    },
+    "notes/FOLD_K25_SECANT_SUPPORT_4f20805d.md": {
+      "sha256": "08410b9f58e061661fd56938a523e950326cdedb47b019b381b101e8a00063fb",
+      "bytes": 3888
+    }
+  },
+  "source_manifest_pending_merge": {
+    "extension_4f20805d": {
+      "f90_source_spans_preparation": {
+        "parameter": "parameters/F90_source_span_path_4f20805d.json",
+        "script": "scripts/amplitude_feasible_source_spans_4f20805d.py",
+        "production_complete": false
+      },
+      "fold_K25_secant_support": {
+        "parameter": "parameters/fold_K25_secant_source_4f20805d.json",
+        "observed": "results/fold_K25_secant_partial_observed_4f20805d.json",
+        "scope": "Natural-A positive quadratic on a finite unit-amplitude secant; no critical-mode or hc convergence claim."
+      }
+    }
+  }
+}

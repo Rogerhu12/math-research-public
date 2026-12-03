@@ -1,0 +1,228 @@
+{
+  "stage": "Partial receipt transcribed from locally completed, signed-field readouts before the execution environment became unavailable. Original per-panel CSVs and the producer scripts are preserved in a workspace checkpoint; this file has its own byte identity.",
+  "reference": "H150 natural stress-free surface A; E=1300 MPa, nu=0.38, h=0.01856723826 mm. Direction (x1314-x1302)/(C1314-C1302), unit native material-ring C, alpha=90 degrees. The positive natural Koiter quadratic measures directional membrane and bending energy in J/mm^2 of amplitude.",
+  "production": {
+    "run": "46931697963",
+    "source": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "native_grid": [
+      64,
+      128,
+      25,
+      5
+    ],
+    "pair_record_sha256": "ad04049b5e3bbbde5954bbcfe5658a18e5af4bab73734a6bad3c6528c2fc7b61",
+    "local_state_manifest_sha256": "b87c10d1cf1057756684a83b6bf017837b03c144d584b6f0f63fcd3f69e2a653",
+    "pair_files": [
+      [
+        "b276d05428cd67d86c40757a.npz",
+        "ae5042e081ffd1bfa76ac142bee12b9a3cb653ad24d148e3ef9494aa48575353",
+        "47dca45fae137b74c941a3b7cd89783a8c37a0c3e954df7b7916d91cb439bc6d"
+      ],
+      [
+        "7def279bf7ed2e07e0d4b42e.npz",
+        "b3a3cbfb1bd7c62fea24cff897b8ab321aa4d58871df9c976ab7f0a14a19fb23",
+        "7edea24b96d1017153318c76db4f2c785af4fb9f88011e92cae3182cf5e484b3"
+      ]
+    ]
+  },
+  "controls": {
+    "C_mm": [
+      8.094014174504926,
+      8.363949415061569
+    ],
+    "delta_C_mm": 0.2699352405566433,
+    "Cprime": 0.9999999999999991,
+    "Sprime": -9.52941136594792e-17,
+    "gauge": [
+      -5.636871656585419e-19,
+      -1.0816732828376608e-18,
+      6.711211447685272e-17,
+      -4.8035913418171215e-17,
+      6.003809234807883e-19,
+      1.630857590539335e-15
+    ],
+    "native_quadratic_membrane_bending": [
+      0.024754647902659604,
+      1.8953574201978982e-8
+    ],
+    "native_perturbation_1e_4_relative_error": [
+      1.1294678561515653e-11,
+      2.8088287547556196e-13
+    ],
+    "original_field_energy_relative_replay": [
+      [
+        2.7236091462817485e-15,
+        0
+      ],
+      [
+        -1.933837572147216e-14,
+        -1.8192431948550856e-16
+      ]
+    ],
+    "secant_raw_sha256": "54d8a85f99b8028be5547d9617d3683111e2bc8812215b550b6b25cad396b290",
+    "coordinate_npz_sha256": "7ddb2e3b8f9740f57bf92ad1c727f4e788c7ab7946560d088f25f0dac72156b1"
+  },
+  "support_method": "Both hemispheres integrated separately then folded onto azimuth-averaged natural meridional arclength from the equator. Shortest 50% and 90% connected bands with uniform energy within each Gauss-integrated panel. Control translation and rotation gauges have units mm/mm and mm^2/mm.",
+  "columns": [
+    "shoulder_radial_panels",
+    "angular_samples",
+    "component",
+    "energy_J_per_mm2",
+    "cap_fraction",
+    "50_lo_mm",
+    "50_hi_mm",
+    "90_lo_mm",
+    "90_hi_mm"
+  ],
+  "rows": [
+    [
+      48,
+      128,
+      "membrane",
+      0.02475473217152855,
+      0.0000014784213681062752,
+      14.582522494732633,
+      27.136970504411877,
+      0,
+      35.457287864584984
+    ],
+    [
+      48,
+      128,
+      "bending",
+      1.8937687303243764e-8,
+      0.0013644518375782733,
+      5.523536083878533,
+      17.01294291052483,
+      0,
+      30.67419107384908
+    ],
+    [
+      48,
+      128,
+      "total",
+      0.024754751109215854,
+      0.000001479464059372937,
+      14.582522494732633,
+      27.136977456742976,
+      0,
+      35.45728588775821
+    ],
+    [
+      96,
+      128,
+      "membrane",
+      0.024754701505423613,
+      0.0000014784231998632436,
+      14.582522494196844,
+      27.107696084805156,
+      0,
+      35.38835535399306
+    ],
+    [
+      96,
+      128,
+      "bending",
+      1.8965421351613528e-8,
+      0.0013624565339004358,
+      5.505362109294465,
+      17.012942909989153,
+      0,
+      30.574641667395635
+    ],
+    [
+      96,
+      128,
+      "total",
+      0.024754720470844965,
+      0.000001479465890685816,
+      14.582522494196844,
+      27.107702522942123,
+      0,
+      35.38835323421619
+    ],
+    [
+      96,
+      256,
+      "membrane",
+      0.024754701505423585,
+      0.0000014784231998632436,
+      14.582522494196844,
+      27.107696084805106,
+      0,
+      35.38835535399309
+    ],
+    [
+      96,
+      256,
+      "bending",
+      1.8965421351562527e-8,
+      0.0013624565339040995,
+      5.5053621093255245,
+      17.012942909989153,
+      0,
+      30.574641667089743
+    ],
+    [
+      96,
+      256,
+      "total",
+      0.024754720470844937,
+      0.0000014794658907968383,
+      14.582522494196844,
+      27.10770252294208,
+      0,
+      35.38835323421623
+    ],
+    [
+      192,
+      256,
+      "membrane",
+      0.024754721927489096,
+      0.0000014784219801722287,
+      14.582522494482635,
+      27.093249481596,
+      0,
+      35.38377242670055
+    ],
+    [
+      192,
+      256,
+      "bending",
+      1.895953451008455e-8,
+      0.0013628795699186513,
+      6.147869169714985,
+      17.62054801834372,
+      0,
+      30.572008973826165
+    ],
+    [
+      192,
+      256,
+      "total",
+      0.024754740887023605,
+      0.0000014794646706617343,
+      14.582522494482635,
+      27.093255674633127,
+      0,
+      35.38377037538777
+    ]
+  ],
+  "fine192_256": {
+    "half_meridian_length_mm": 134.64078965366974,
+    "seam_mm": 116.66017996044042,
+    "peak_membrane_panel_mm": [
+      18.835758226237573,
+      19.44336333974883
+    ],
+    "peak_bending_panel_mm": [
+      16.405337806326777,
+      17.012942910274845
+    ],
+    "upper_energy_fraction": [
+      0.5000000000320777,
+      0.4999999979219126
+    ]
+  },
+  "limits": "On 96x256 to 192x256 the 50% bending-band width differs by 0.3042%, but its lower and upper locations differ by 10.45% and 3.45% relative to fine. The fine=0 lower endpoint of each 90% band has 0 absolute difference and undefined relative difference. No complete 384x256 return was observed before outage. The secant connects two finite controls and cannot establish the fold tangent, narrowing with K or convergence of the physical critical thickness."
+}

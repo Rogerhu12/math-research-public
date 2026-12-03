@@ -752,3 +752,16 @@ python scripts/fold_source_center_4f20805d.py --cache "$Q151_CACHE" --grid-dir "
 折点入口对原生保存场只读回放，不重求原折点。先核固定截面正定性与驻点，再核有限截面余力对径向反力的影响、两种Schur式、两步导数和带量纲缩放的局部Jacobian；未分辨就保存原始值，不冠以非退化折点。不可变状态NPZ及每32块积分检查点只留Actions工件，Git保留哈希和小回执；同一目标恢复不改已存x的单个ULP。正常超时可接续，硬中断的阶段索引可重建bank。完整命令和恢复合同见[源折点说明](notes/AMPLITUDE_SOURCE_FOLD_ENTRY_4f20805d.md)。
 
 本次提交前已完成两名执行者的静态复核与逐文件SHA核对；Python完整运行和真实源折点尚未执行，首次CI回件才据实记录，不能写成提前通过。源码检查点为77ebddcd（折点）、bd16ae45（紧凑算子）、2894a98e（同步数组读回）及45107a5a（顺序入口）。
+
+### 11.26 可恢复F90固定路径读场和K25单位差分布（4f20805d）
+
+[源跨度读场入口](scripts/amplitude_feasible_source_spans_4f20805d.py) 复用run46931697963的H150 h=0.6、K17/M5、25个实际场，先接真实F90，再连接原相邻控制。原Frame.segment已经返回J，新的分块累加不再换算单位。每块数值和每8块累计量只放NPZ；小JSON保留源/规则/25场/父链与各摘要。换runner须给独立读场工件的ID及整ZIP SHA，旧物理父工件15645460880的作用和读场进度工件区分。恢复只复用严格匹配的级别和完成块。
+
+```bash
+python scripts/amplitude_feasible_source_spans_4f20805d.py --self-test
+python scripts/amplitude_feasible_source_spans_4f20805d.py --levels G3-n128,G5-n128 --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --work "$Q151_OUT/f90-source"
+```
+
+此处只提交准备代码，未激活云请求、未执行Python自测，也没有新的源积分结果。四个预定积分规则及后续256角节点的独立比较、实际恢复命令见[说明](notes/F90_source_span_path_4f20805d.md)。现有近零膜量和首连接未决仍保留；给定连续路径的有限积分上界不能替代Emin(C)或逃逸垒。
+
+另收录已完成的K25单位幅值差自然态二次量：48×128、96×128、96×256、192×256四级；只是同两个真实场的分布读场，无新平衡。两个原局部NPZ的严格摘要、自然控制回放、12行小表及限制见[说明](notes/FOLD_K25_SECANT_SUPPORT_4f20805d.md)和[参数](parameters/fold_K25_secant_source_4f20805d.json)。384×256部分未完成，不据此改临界厚度验收。
