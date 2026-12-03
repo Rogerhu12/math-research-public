@@ -397,3 +397,9 @@
 
 [cfc142完整证明](results/R938-open-arc-uniqueness-and-two-exact-annular-controls-for-the-whole-nonround-polar-rim.md)已root/cap/constructive逐式核，root直接核Alessandrini原文Theorem1.1。实际C²盘弱Codazzi产生C²严格凸势；两真rim开弧同L,M可减仿射后零梯度弱延拓，二维有界椭圆散度唯一延拓给全盘同一。因此开弧恒(L,M)只能整个单位球，mixed桥必须真正传播完整角剪切。新a=.9斜spindle目标有真实全盘±2/3正常管；球缝前两个固定脉冲对全部偶频完整匹L,M，保n和均值，逆具有1/k、1/k²界，完整Codazzi精确。余下中环非线性Gauss与真实全闭位置/厚度尚待解。
 
+
+
+### 实际宽肩全部mixed双法弦已严格排除（2026-12-03）
+
+[d1c813完整证明](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)已三方全文核，root读Federer原文1959 p449 Theorem4.18。对于旧reach≥R的解析Σ及其全局nearest normal graph M，若位移d*<2(R−ρ)，所有长<2ρ且有未改端点的双法弦皆不可能。若全曲率≤1/ρ，真正Federer inf<ρ在离对角处达到，I+rDn可逆使最坏弦成为双法弦，因此仅需核改区。新.11全平头低峰χ的7段位移界d*<.00862、5段真实对齐>.14支付全投影和mixed排除；原.06两profile同样通过mixed。尚未通过改区曲率与改区双方弦；新free高度/叶不能借旧守卫。
+
