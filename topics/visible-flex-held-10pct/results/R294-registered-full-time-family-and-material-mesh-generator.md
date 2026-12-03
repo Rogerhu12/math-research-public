@@ -1049,3 +1049,251 @@ b9484a599d60e395cafa7258690df32bca330fc2 /
 准确整体族的比例、严格存在性尚未支付的部分及更强目标，
 仍由 R298 / R299 与题目 HANDOFF 逐项陈述；
 本交付不把微小 $\delta_{\rm E}$ 上界宣传为整像 10% 的变化。
+
+
+## 20. R300 新固定标记度量的实际五网格交付
+
+本节属于 [R300 的独立新固定问题](R300-the-fixed-height-lower-curvature-marker-variant.md)，
+不覆盖 §19 已完成的原 marked-$g_*$ 包。
+保留同一个 bf5e 未标记图、原肩帽、全部桥、真物理角均值 $d_*$、
+四个标记中心和原共同高度，只按 R300 一次固定
+
+$$
+k'_j=\frac{3283269996+j}{10^9},\qquad
+(r'_j)^2=\frac{8h}{k'_j},\qquad j=1,2,3,4.
+$$
+
+最终新材料度量身份为
+d3a09c9372479e1ea423ce2f647cf41e2a902ae5687df14bf31cd7a702f8c971。
+原 definition 的四项半径平方以外全部字保持不变；
+新定义文件的 SHA256 为
+bbafa7382bf7373a8f9b95c0b1c6c78d94249545da85dd183f4af8c46183bfb9。
+它不是原 $g_*$ 的一次网格精化，也没有把原五份 PLY 直接改名。
+
+### 20.1 全材料支撑成员与真实高度更新
+
+[fixed_height_marker_variant.cjs](../scripts/resume_980f70e5/fixed_height_marker_variant.cjs)
+从原有理定义计算新半径，准确核对 $8h/(r'_j)^2=k'_j$、
+四峰互异、$r'_j<10^{-36}/31$、支撑不交及包含于原真平 cuff。
+其 SHA256 为
+76cd97df0171cd756db7b110be3578f261e5ceee749e9b2c6aee652584e48da8。
+
+成员检查先以 $10^{-36}$ 归一材料坐标和半径，再调用已付
+certified_signed_angular_boxes.cjs 的有向 $2^{-240}$ 角算术。
+这样没有把量级 $10^{-75}$ 的原平方半径放入一个更粗的绝对舍入刻度。
+64 个材料角采用原准确半角表，四条坐标轴使用准确值。
+对每个材料标签和同侧标记，准确包围
+
+$$
+\left(\frac{r'_j}{10^{-36}}\right)^2
+-\left|\frac{q-p_j}{10^{-36}}\right|^2.
+$$
+
+上端不正给支撑外，严格正的下端给支撑内；
+任何跨零的未决情形都会停止，实际没有未决成员。
+在支撑内分别包围 $(1-|q-p_j|^2/(r'_j)^2)^4$，
+再以原有理 $h$ 生成独立有限高度词。
+四个中心特殊保留原高度显示词，未因计算表达式改变一个 ulp。
+这一步只评价局部标记多项式，不评价一个原未标记曲面点。
+
+[inspect_fixed_height_marker_supports.cjs](../scripts/resume_980f70e5/inspect_fixed_height_marker_supports.cjs)
+逐项消费 §19 的真实五 PLY、共同 recipe 和原 ledger。
+其 SHA256 为
+65a7732d770a64375ac2a25918616d70905751955dfe4e535fc8b10699b53f90。
+唯一实际检查为 run 47091668481 / job 144201934439；
+[工件 15710402886](https://github.com/Rogerhu12/math-research-public/actions/runs/47091668481/artifacts/15710402886)
+的 ZIP SHA256 为
+a5c077f2895734130f82275ab575642fd2c4fcf8bfd355644dbd773d781c3ccb。
+
+14,018 个共同材料点、五时共 70,090 个顶点全部检查后得到：
+
+| 标记 | 原支撑内点数 | 新支撑内点数 |
+|---|---:|---:|
+| 北 1 | 3 | 5 |
+| 北 2 | 3 | 5 |
+| 北 3 | 3 | 5 |
+| 南 4 | 65 | 129 |
+
+共有 70 个材料点新进入支撑，144 个活跃点中
+140 个非峰点的独立高度改变；四个峰的原高度词不变。
+不是只更改四个标记标签。
+所有旧 split 高度均已对原材料公式核回，
+真平 cuff 的原水平坐标也逐时核为原字。
+成员小报告 SHA256 为
+398efe7908af875364f2553924f6ff1b2254bb54d244c7e3d9584ce101579f3e，
+完整新高度缓存的解压 SHA256 为
+7fe06339b6771421f023882fb85b4d331d3065143bb60ebfd2f00321d6c5e192。
+
+### 20.2 独立新账本与唯一实际打包
+
+[package_fixed_height_marker_variant.cjs](../scripts/resume_980f70e5/package_fixed_height_marker_variant.cjs)
+冻结源提交为 37edace97639f55b66812276acaff58ac31765e1，
+文件 SHA256 为
+ed6bf30fe5532205e25cf4bc6c5d44060679bc4060376dbe22298311580b2411。
+它只消费 §19 的原工件和 §20.1 的高度小缓存，
+逐字保留每个 x、y、z_base、材料列、面索引和原取样映射。
+每时实际改变 140 个非峰 marker_z_offset；共 700 个时间顶点的 split 高度更新。
+
+普通 merged z 在五时均没有改变一个显示词。
+原因是峰高远小于量级 1 高度的 binary64 间距；
+独立 marker_z_offset 没有被合并丢弃。
+完整连续新图由准确 R300 公式定义，
+有限文件以 z_base 与 marker_z_offset 两列保存可读的局部微小高度。
+原基底预览的误差范围不因此变成一个新的总顶点误差证书。
+
+[write_bf5e_marker_variant_ledger.cjs](../scripts/resume_980f70e5/write_bf5e_marker_variant_ledger.cjs)
+的实际文件 CLI 只读三个严格冻结输入：
+
+| 输入 | SHA256 |
+|---|---|
+| 原完成账本 | 3114c111b083b12b0b76b5b6c0d4a821e1e43fdb97f419dcd3bd37a3a79605c3 |
+| 新定义文件 | bbafa7382bf7373a8f9b95c0b1c6c78d94249545da85dd183f4af8c46183bfb9 |
+| R300 数学证明原版 | 4cf057b9acacabc6fbebec6be3b49eed02534a4afacbf0d535a3178d0ab31646 |
+
+ledger 源 SHA256 为
+543a1acd87afa349edee666efa7995907e689c00bdc83e5093928898c9a9f0c6。
+实际产出的新账本为独立的
+HELD10-FIXED-HEIGHT-MARKER-VARIANT-LEDGER-v1，
+明确 same_unmarked_surface_as_parent=true、
+same_marked_surface_as_parent=false、new_fixed_metric=true。
+父账本的二十份实际证明全部逐 SHA 核对并以原字保存在新包中。
+后续 R300 交付附录不改写本次冻结的数学证明输入。
+
+唯一新打包 run 47092546465 / job 144204980363 已成功。
+[最终工件 held10-bf5e-fixed-height-marker-variant-47092546465-1](https://github.com/Rogerhu12/math-research-public/actions/runs/47092546465/artifacts/15712980003)
+为 artifact 15712980003，2811692 bytes，
+ZIP SHA256 为
+24c4611515715582cc79535423abffc743d64ad3d6f12d4c8b9d349bf9103abf。
+旧 artifact 15708387991 及其原 PLY 没有覆盖。
+
+| bundle 内文件 | SHA256 |
+|---|---|
+| delivery.json | 235ee7f13f1054399547e0dea832612fb5aafd7e39983293b742b1fbe68ed638 |
+| variant-ledger.json | 3227b260bc076840e8d026818c4623fbea511261868a459574bd9c30e3072a26 |
+| family-recipe.json | b97dbc42a17e14b861791b9c911332cacb523d00892563ef31ab0e5588d18e06 |
+| mesh/mesh.json | f9618f74f95a0c28ac16489f9fa7dd9535628b0c5f3274249d1c565a38405476 |
+| finite-mesh-audit.json | fa4cfc64bae2a3c112a56451ac147b1e19ef47200b0658aab4dc92720798a521 |
+| README.txt | 4f4704eeec76724843b2cd2b627b945c9fb9a1703d8d4b6d16a7df25239c2694 |
+
+独立 global 核对先由原三份完整字重建了 ledger 预期 SHA，
+此次文件 CLI 实返与之完全相同。
+这项准确聚合没有调用原 PDE / ODE、任一原矩阵列、
+全域 metric cell 验证器或新的曲面 provider。
+
+### 20.3 五份真实文件与完整有限面检查
+
+| $t$ | mesh 文件 | bytes | SHA256 |
+|---|---|---:|---|
+| 0/4 | t-0-of-4.ply | 2398426 | 8b7c5b8bcad9cbb4f6b68dfe55636fae1093d3abc75ac43d259e79880997e41d |
+| 1/4 | t-1-of-4.ply | 2398964 | e9f16de47094df0d4d7f5e997171a560a128802baf98c0f9f02c9b55ce4f99ca |
+| 2/4 | t-2-of-4.ply | 2398996 | 984489a7b7adf68a063922797d64c7aeb8b7136460163c5999308ea3facfc382 |
+| 3/4 | t-3-of-4.ply | 2398946 | 1158a86218945a33aea91e0400c461b1f7fd54e123a124680184e3b4a2b39ddd |
+| 4/4 | t-4-of-4.ply | 2398669 | 4058cf1d1e4f304f7f155db3286e42a643769ef76de53fa20ebb93e53ed4abd5 |
+
+每份仍为 14,018 顶点、28,032 三角面和 42,048 边，
+每边恰有两张反向相邻面，Euler 特征为 2。
+每时各有四个唯一峰标签和四个原赤道轴标签。
+五份均严格小于 5 MB。
+
+全部 140,160 个面再次使用 exactOutward：
+从保存的 binary64 词准确恢复有理 x、y、z_base 和 marker_z_offset，
+先准确相加 split 高度，再准确计算方向 determinant；
+此次浮点快判次数为 0，所有值严格正。
+这是新有限三角网格的准确外向检查，
+未把有限面误称连续 $C^2$ 证明。
+
+原共同材料列 SHA256 仍为
+5a916b04c45306bac5a391bbd895079edf629748490000487c1eedb65cc33ff6，
+原面索引 SHA256 仍为
+8f573e6a00d240c882a8dc28c516e7ae08b716deac41f6d7328cd253dd73b583。
+原 14,146 到 14,018 的取样映射和那 128 个非相同准确标签的有限代表
+全部保持；没有为本变体再合并一个材料环。
+
+连续 R300 新图本身的全域、全时界为
+
+$$
+\varepsilon_\dagger\le\frac{600171258471}{10^{23}}<10^{-11},
+\qquad
+\operatorname{reach}(F^\dagger_t)=\frac{100000}{328327},
+$$
+
+$$
+0.102215514046308176264829
+\le \frac{\operatorname{reach}(F^\dagger_t)}D
+\le 0.102215520470559207788216 .
+$$
+
+新、旧图的准确直径相同。
+材料位移仍有超过 10% 的已证下界，
+整像位移仍只具有严格正性及 $2.726\,10^{-76}$ 的归一化上界。
+本有限交付不增加整像振幅结论，不声称最优，也不填补无限精化的精确存在性缺口。
+
+### 20.4 可直接执行的复现
+
+新包 README 含下面同一组具体命令、全部源与输入下载位置。
+Actions 入口保留 workflow_dispatch；其 workflow 提交为
+766e4eb37c3f41823205760fb50f78eb63c48c24：
+
+```bash
+gh workflow run held10-980f70e5-package-marker-variant.yml \
+  --repo Rogerhu12/math-research-public --ref main
+
+gh run download 47092546465 \
+  --repo Rogerhu12/math-research-public \
+  --name held10-bf5e-fixed-height-marker-variant-47092546465-1 \
+  --dir final-marker-variant
+```
+
+如需在本地从两个已付输入重建，安装 Git、GitHub CLI、unzip 和 Deno 2.9.6，
+使用同一冻结源：
+
+```bash
+git clone --filter=tree:0 --no-checkout \
+  https://github.com/Rogerhu12/math-research-public.git source
+
+git -C source sparse-checkout set --cone \
+  topics/visible-flex-held-10pct/scripts/resume_980f70e5 \
+  topics/visible-flex-held-10pct/results
+
+git -C source fetch --no-tags --depth=1 origin \
+  37edace97639f55b66812276acaff58ac31765e1
+
+git -C source checkout --detach \
+  37edace97639f55b66812276acaff58ac31765e1
+
+mkdir -p paid/parent paid/support
+gh api repos/Rogerhu12/math-research-public/actions/artifacts/15708387991/zip \
+  > paid/parent.zip
+gh api repos/Rogerhu12/math-research-public/actions/artifacts/15710402886/zip \
+  > paid/support.zip
+
+sha256sum paid/parent.zip paid/support.zip
+unzip -q paid/parent.zip -d paid/parent
+unzip -q paid/support.zip -d paid/support
+
+deno run -A --v8-flags=--max-old-space-size=2048 \
+  source/topics/visible-flex-held-10pct/scripts/resume_980f70e5/package_fixed_height_marker_variant.cjs \
+  paid/parent paid/support rebuilt-marker-variant
+```
+
+两个 ZIP 的准确 SHA256 依次为
+eb3a482bf9feaaaa323619bfb44642a9d12cb0d41e8770bac7057d43c232a55b、
+a5c077f2895734130f82275ab575642fd2c4fcf8bfd355644dbd773d781c3ccb。
+直接输入链接分别是
+[原完整五网格包](https://github.com/Rogerhu12/math-research-public/actions/runs/47087820888/artifacts/15708387991)
+和[全部材料支撑缓存](https://github.com/Rogerhu12/math-research-public/actions/runs/47091668481/artifacts/15710402886)。
+consumer 在文件入口再次强制全部 payload 摘要，未以 ZIP 名称替代身份。
+如独立重建支撑缓存，只运行
+inspect_fixed_height_marker_supports.cjs paid/parent rebuilt-support；
+它仍只读原 PLY 并评价局部标记。
+
+支撑检查的云工作树于 11:00:40 UTC 真实 pull 到
+7a9e5c0b87d83cc33fe3bde720c345b3f808c944。
+最终打包于 11:06:02 UTC 真实 pull 到
+ec8e3944ca3387310f197993ff2ff64df442c850。
+两次均立即比较根 / 题目 README，差异为空，
+两 blob 仍为
+b9484a599d60e395cafa7258690df32bca330fc2 /
+97184886944bc839ebc52d95162523125f9608c8。
+本地终端启动仍不可用，故上述实际 pull 明确归于相应云工作树，
+不把 API 读取或发布称作 pull。
