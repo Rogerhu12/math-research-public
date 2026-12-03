@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 18:26 台北更新至 R36。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 18:38 台北更新至 R36 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -18,14 +18,15 @@ $$
  \frac{L(\bar\psi_d^{\,2m+1},m+1)}
       {L(\bar\psi_b^{\,2m+1},m+1)}.
 $$
-若目标失败，则对每个充分大的有理素数、两条曲线以及 $1\le j\le p-1$，同时有
+若目标失败，则对每个充分大的有理素数、两条曲线以及每个原参考非零的正整数指标 $j$，同时有
 $$
- v_p R_{d,jt_p}\ \ge 2.
+ v_p R_{d,jt_p}\ \ge 2(1+v_pj).
 $$
 这个共同结论使用两个不同的局部证明。
 
-- 在惰素，$t_p=p+1$。首个原分点行所读的非零首位足以使原通常主部为零。#17 R4、R5 的整平方及短块刚性给 $(R_{d,jt_p}/p)^2\equiv j^2\lambda^{2j-2}(R_{d,t_p}/p)^2\bmod p$，覆盖 $1\le j\le p-1$。在相应的非零中央分母及固定有限坏素以外使用公式。[#17 R4](../Astra-ShaPair-4ec5e805-20261203/results/R4-e219-e3-matched-central-squareclasses-and-original-row.md) [#17 R5](../Astra-ShaPair-4ec5e805-20261203/results/R5-all-short-central-weights-determine-one-square.md)
-- 在分裂素，$t_p=p-1$。#17 R9 的原导子 Katz 商 $A_{d,p}(T)\in\mathbb Z_p[[T]]$ 在 $T_m=(1+p)^m-1$ 插值同一平方乘明确 Euler 单位平方。其零阶 $e_d$ 为偶数并至少为二，且 $e_d=2$ 当且仅当该通常主部有限。因此反设给出对**所有**正整数 $j$ 的强估计 $v_pR_{d,j(p-1)}\ge2(1+v_pj)$。此处使用共同 CM 周期与同一反圆分坐标。已刊的非分裂 Katz 插值在 Andreatta–Iovita 命题 5.9 取正的 $p$-幂导子，并无原素于 $p$ 的这组中央根，不能由此延长惰素短块。[#17 R9，e6f0161](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md) [Andreatta–Iovita，命题 5.9](https://ems.press/content/serial-article-files/48931)
+- 在惰素，$t_p=p+1$。R33将原全部平滑Robert列的正signed整商精确插值为原中央平方乘固定单位。#17 R16给usual无限时该整元阶至少四，故每个原参考非零的正整数 $j$ 都有 $v_pR_{d,j(p+1)}\ge2(1+v_pj)$；包括全部carry-free指标和 $j=p^\nu$。证明只用原整元在深度一权盘的估值，不把零分母除掉。[R33全指标补充](results/R33-all-inert-central-weights-under-usual-infinity.md)
+
+- 在分裂素，$t_p=p-1$。#17 R9 的原导子 Katz 商 $A_{d,p}(T)\in\mathbb Z_p[[T]]$ 在 $T_m=(1+p)^m-1$ 插值同一平方乘明确 Euler 单位平方。其零阶 $e_d$ 为偶数并至少为二，且 $e_d=2$ 当且仅当该通常主部有限。因此反设给出对**所有**正整数 $j$ 的强估计 $v_pR_{d,j(p-1)}\ge2(1+v_pj)$。此处使用共同 CM 周期与同一反圆分坐标。已刊的非分裂 Katz 插值在 Andreatta–Iovita 命题 5.9 取正的 $p$-幂导子，并无原素于 $p$ 的这组中央根，惰素的此次延长使用R33的原signed整列，并不来自该已刊插值。[#17 R9，e6f0161](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md) [Andreatta–Iovita，命题 5.9](https://ems.press/content/serial-article-files/48931)
 
 ## 有限节点行列式路线
 

@@ -52,3 +52,6 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R35 已付原未tame扭的真实HT第一商角Cauchy和在共同密度1/8集的非零，误差≥p−O(p/logp)。现核R26原移动fiber primitive常数与完整T_p/cusp cocycle的真实比较：全p-level改变时系数与Hodge-line不可冻结，η(det)component及Frob tame标记必须同时走。此处才是到原Iθ*的尚缺箭头。
 
 - R36 已付真正球面符号的全Tp及原函数常数，并写为同一Gaussian torus-log测试。当前比较该常数与原CM盘的全壳留数、一次原函数/double-index边界；Howe裸cup对classical weight1为0，Pan lift必须保留N₁核，不能凭核形状认同两种相对功能。
+
+
+2026-12-03 18:38：R33全指标补充已证明usual无限时每个参考非零的原惰素中央比满足v_pR_{j(p+1)}≥2(1+v_pj)。原短块范围已延长；要在同一固定全球对象上由这些条件得矛盾，仍缺足够的估值增益。R37原全盘/全壳与Δ-unit配对正在逐式核对，尚不登记原Iθ*非零。

@@ -25,21 +25,18 @@
 
 | 编号 | 完整结论及限制 | 已发表提交 |
 |---|---|---|
-| R27 | 原signed长径向根的一阶p进极限为真实Cauchy积分；原unsigned一次平均精确0，二次为同积分平方 | 3cc56221eb01f7c497d05bf8110c1a9f614b57b9 |
-| R28 | 同一Artin表示另CM域的真实Katz值在共同密度1/8素集为固定单位非零log；不是原Cauchy/通常群 | 29d1ce738f6f3946fcb3e6b127e0e5c79afcabd1 |
-| R30 | 同一theta截面的真实共轭/同源式、固定Stark单位尖点Cauchy组合及p符号两极点奇偶；保留2πi | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 | R31 | 原native全层角质量=偶层Cauchy留数，整插值有控重构原二次端点 | 3059237920d7a0832aea938f1595ce6466b6329f |
 | R32 | 真实tame Fricke精确交换两refinement/sign的unit测度，含完整tame扭曲与辅助twist非零引理 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
 | R33 | 原平滑Robert列的真正整signed系数逐权精确等于已定标中央平方；全部odd角质量为零 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
 | R34 | 同一signed Katz/普通符号period在权一为解析单位；保留两sign和两refinement | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
 | R35 | 原未tame扭cuspidal测度在真实首商HT坐标的角和非零，误差≥p−O(p/logp) | a9d023e97bffcb9ac740a79b44e8add12211466c |
-| R36 | 全球面Tp、实际移动cusps/line系数及原函数常数=同一Gaussian torus-log功能 | 本次提交 |
+| R36 | 全球面Tp、实际移动cusps/line系数及原函数常数=同一Gaussian torus-log功能 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
 
 ## 正在研究的准确缺口
 
 详见 GAPS.md、open.md 和各完整证明。#17 的通常整比较、R5 原中央短块、R6 联合单位、R9 普通 Katz 商均已全文读；#16 的全素 Phi3 判据回到原通常群，仍缺无穷非整除。原联合 Mellin 阶是两原阶的最小值；无穷惰 p 上≤3 已足够，但逐 p 有限阶不够。
 
-当前原反例在全部大素p强迫两曲线的整块中央平方根被p²整除。R17–R22已给同一BU核、真节点、固定Hecke/Gram矩阵及角首位；坏假设尚仅加强一个中央角，固定全球额外估值仅O(n)。R23–R26已付统一signed theta来源、实际整角坐标、精确零阶4和完整移动纤维的T_p=0，详见索引。
+R33补充现把惰素短块延长到每个原参考非零的正指标：usual无限迫v_p R_{j(p+1)}≥2(1+v_pj)。与#17 R9分裂比较合用，反例在全部大素p、全部定义的原中央比强迫同一强整除；未付横向上界。R17–R22已给同一BU核、真节点、固定Hecke/Gram矩阵及角首位；坏假设尚仅加强一个中央角，固定全球额外估值仅O(n)。R23–R26已付统一signed theta来源、实际整角坐标、精确零阶4和完整移动纤维的T_p=0，详见索引。
 
 R27的长径向signed斜率是原CM首商Cauchy均值Iθ*；原unsigned二次端点为其平方。R31又把同一端点以有误差界的整插值接回原native全层角质量。#17 R16已全文读（校勘提交8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443）：Iθ*任意非零即通常群有限；直接引用，不重做。R33现证明真实Γ协变、finite angular行杀twisted cyclotomic商核，原平滑signed群环系数逐权精确给C√ℓ·ℓ^(-m)R_m²，二次系数精确为Iθ*²的已定标倍数；原全部odd角质量为零，偶层留数直接读unit angular质量。
 
@@ -51,11 +48,11 @@ R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独�
 
 - 两库均已部分克隆并真实 pull。私库 QUEUE 唯一登记由本会话 native push：90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”；不重复添加。
 - 本题 README 由 #17 在 24bb65edc6db7dbb257a0fe05cfba07a200609a0 先创建；保留三节原文，不改。
-- 最后成功实际 public pull：27bf354d381a9986ede1fa76ac38539d2146dbf1；private pull：01ae810543d67dfe6eacc92aa2826ec486c7afcc。每次 pull 均比较规则。
-- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03 18:06台北时间 API 再核两根和题面未变，终端重试仍 unavailable；API 不记作实际 pull。
+- 2026-12-03 18:31执行端恢复后重新部分克隆；最后成功实际 public pull：6e1b4ed2f8f94fbd6b798478e8e5feb3cb7a8aad；private pull：55e9b3ce4455d9b55a5b790d7c1fb927e859ede9。18:35–18:38核对两根及题面，blob均未变。
+- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。API核验不记作pull；以上18:35–18:38均为native真实pull后的核验。
 - 公开 native push 遇非快进均立即 pull --rebase 重试，未强推。初次公开只读附认证被自动审查拒绝后，改无认证公开读成功；私库及写入使用已授权认证，凭据不落盘。
-- 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。18:06最新终端重试仍无可用执行环境；保持退避，同时继续数学工作和有父提交/非快进保护的文本发表。
-- 恢复后从最新远端同步；不要把未发表847dc85当成功或覆盖后续API文件。每项结论单独提交，并在相关 issue 给实际提交号。
+- 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。18:06仍不可用，18:31恢复并从最新远端重新同步，R6至R36的API发表均已取回。
+- 当前副本在/tmp/rank2-two-421b40c0-{public,private}；不把未发表847dc85当成功或覆盖后续API文件。每项结论单独提交，并在相关 issue 给实际提交号。
 
 ## 文件
 

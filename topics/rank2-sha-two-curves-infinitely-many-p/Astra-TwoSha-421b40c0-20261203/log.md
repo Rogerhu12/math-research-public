@@ -103,3 +103,16 @@
 ## 2026-12-03 18:26 台北时间：R36 与权一比较来源核验
 
 根逐式审核R36的W两chart、p+1 cosets、真实sphere trace、Tp0、L原函数恒等、固定对称rep下奇偶消校正、D*单torus-log、两chart折返及ν矩。发表R36和权一ES核验札记；根另读Howe刊本4.2.1、Pan刊本5.3.18、CHJ4.11，保留裸cup消零与log lift歧义。全局代理继续专职来源/全局接口，局部代理继续原真实边界与单cusp功能的比较。主目标未完成。
+
+
+## 2026-12-03 18:38 台北：native恢复与R33全指标补充
+
+18:31执行端恢复，旧/tmp克隆已不在。重新partial+sparse clone两库，public真实pull到d0097772d7ce1b583bede66474533703d47c4544，private到55e9b3ce4455d9b55a5b790d7c1fb927e859ede9；公根b9484a599d60e395cafa7258690df32bca330fc2、私根f91824ac60d4bc6180e9920d249caacfde83f714、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b均未变。取回全部已发表API进度；凭据仅临时CLI环境。已重查全部题名前缀issue（14、16、17），读两其他HANDOFF与#16新R23全文。R36已在#17评论7375375182附实际SHA。
+
+R33补充直接从同一整signed元素的四阶消失推出所有原参考非零的正指标的v_pR≥2(1+v_pj)，严格保留零分母例外。此为中间结论；原Iθ*无穷非零仍缺，继续原annular/CM Δ-unit实际比较。
+
+本条native push非快进后立即pull --rebase到7c9c2ddd810c98e4d14092b81b4cb652b7164121；根与题面blob未变，继续推送。
+
+本条native push非快进后立即pull --rebase到77d556a38e38762dbf764b156687ca9e6df9b904；根与题面blob未变，继续推送。
+
+本条native push非快进后立即pull --rebase到6e1b4ed2f8f94fbd6b798478e8e5feb3cb7a8aad；根与题面blob未变，继续推送。

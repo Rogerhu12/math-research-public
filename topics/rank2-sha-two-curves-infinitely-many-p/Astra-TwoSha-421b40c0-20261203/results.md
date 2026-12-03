@@ -100,6 +100,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R34 | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
 | R33 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
 | R35 | a9d023e97bffcb9ac740a79b44e8add12211466c |
+| R36 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -161,3 +162,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R36 — 真正球面 Hecke 原函数及 Gaussian torus-log 常数
 
 [R36 完整证明](results/R36-spherical-cuspidal-primitive-and-gaussian-torus-logarithm.md) 将实际ordinary D_(−1)符号扩至P¹两chart，Sα=v+α⁻¹v|W真实球面且Tp=0，U chart仍是原符号。全部Hecke项同时移动cusp divisor、HT极点和line权；确切log primitive之和为常数，进一步算成S(D*)[log((v₂−iv₁)/(v₂+iv₁))/(2v₁)]。两chart折返式和全部V矩都由同一D₀数据读出，α=+1时V常数=−μ(x⁻¹)/2非零。没有因此断言该特定torus-log常数非零或它等于R27。另存[权一ES与CM端点的原文核验](notes/weight-one-eichler-shimura-and-relative-cm-primitive.md)：Howe裸cup为零、Pan log提升的真实核和CHJ/RC小斜率范围均保留。
+
+
+## R33 补充 — usual无限时全部原惰素中央指标的强整除
+
+[完整证明](results/R33-all-inert-central-weights-under-usual-infinity.md)：同一几何signed整元阶至少四，在每个原参考非零的m=j(p+1)上给v_pR_m≥2(1+v_pj)。与#17 R9合成两类素数的全指标必要条件；不对零参考作除法，仍无跨p上界。
