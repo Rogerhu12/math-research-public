@@ -9,8 +9,10 @@
 - **O2 的全素数命题仍缺。** 同指标 $B_p(G_d)=Z^p$ 的十一角条件尚未排除共同零；此外需处理独立的大素数 $r,p$ 的 $B_r(G_d)=Z^p$。即使此分支闭合，上一项变化数据问题仍在。
 - **O6 的检测素数仍缺。** 应用扭不变的 $T_q(j)=|a_q(E'_q)|$，其中 $E'_q$ 为真正有好约化的局部二次扭。需统一得到 $q\ne p$、$q<p^2/4$、$\varepsilon(q)=-1$、$T_q(j)>0$。原模型好素数可被二次扭移出任意有限窗；R6/R7 已给更强的有限局部模仿障碍。
 
-本轮 R1811–R1816 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
+本轮 R1811–R1817 保留并细化上述全局量词；没有登记主目标已经完成。接续时先核新的论证真正减少哪项缺口。
 
+
+[R1817](results/R1817-original-square-Frobenius-Dwork-Cartier-remainder-and-arithmetic-digit.md)将原真[−p]和全LT盘给出X−P=X^q A^p，双Cartier保明确全纯u_b。所有已付角共用真实t_b，普通角仍含原L_{q+i−1}+T_i，首角保T_p−T_1及终槽。未收缩Dwork输入的有界线性微分表示被排，不能外推已收缩总值；继续原总和的有理留数与四分歧点读数。
 
 [R1816](results/R1816-original-integral-cube-j-exact-conductor-and-arbitrary-local-CM-windows.md)给真满像的整j、N=D_t²和任意有限局部CM窗口构造，D_t任意大；这里K_t仅是真二挠符号域，不能冒作这些曲线不存在的Cartan商域。故R1815的反向上界不能只用这些输入，继续同一全局异常标记的线性射线/CM比较。
 
