@@ -64,6 +64,8 @@ R222 自身的精确终端校正也只在末跨，刚体放置/镜像不改第�
 
 [R294](../results/R294-registered-full-time-family-and-material-mesh-generator.md) 已完成原物理角、北三南一标记、固定材料拓扑与正式闭图登记的生成结构；真实 Node 运行又写出并独立读回五份小于5 MB的 **synthetic-only** 网格。它们不消费bf5e实际完整闭图，故不提前抵销D中最终候选网格的交付。该结果的原料身份、真实接缝证、桥宽与统一放置门可供最终输入直接接入，不另求一个时间场。
 
+R294 §8–11又实际接入原深核primitive、同bf5e帽的4224点、所选双桥/90格collar/三个原Frenet lift宽度/原锥，以及同6955肩的完整256模trial有限读取。它们全部只读既有场，帽端口在原Deno运行时与旧回包逐字相同，原肩取准确cut；共同放置 $d$ 由总装只加一次。肩trial→ODE的 $7.14213\times10^{-10}$ 位置界仍明确不包含浮点评价/反解误差，也不是接缝差。当前总装仍等待自身真正肩锥adapter及已付桥宽，五份已有PLY仍只为synthetic结构核对；这些接入减少最后交付的恢复工作，不新增物理场、精化层或完整闭图。
+
 ## 2. G 的四项依赖：不是四个新增问题
 
 下表针对主代理最终选用的**同一个**新共同输入 $\xi$。现在局部最优对象已经变化，故本表按完整对象而非按结果号组织。
@@ -314,6 +316,10 @@ $$
 
 - 相邻新文[两平领接回程得到自由内在圆作用的嵌入环面](../../visible-flex-new-mechanism/results/a-smooth-embedded-torus-with-a-free-nonambient-isometric-circle-from-Hus-two-collars.md)（blob `19201316c9d4ecf8ad3c575962ae142fbd4e8288`）明确假定Hu Theorem10.3/Proposition2.3，构造非环境的自由等距圆作用及无连续欧氏对称的闭环面。这排除一个过强的普适刚性假设，不给本题宏幅/reach数值；仅作材料圆作用仍保持同一整像，且该构造通量为0，不能移给相邻指定非零通量带。当前bf5e不据此换对象。
 
+- 新的[一盘运输定理](../../visible-flex-new-mechanism/results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)（blob `6f743f2b347a3777e5742d0925292bed44127cb6`）在**完整精确同度量族**已有严格材料幅度/reach余量且一个材料开盘全时随刚体运输的条件下，允许任意小的统一 $C^2$ 局部修改。它一次性得到另一个固定度量 $g'$，并用一个内在曲率不变量非退化的光滑小盘保证整像改变。该结论确实去掉另找第二种刚性轨道或多个可识别峰的需要；当前keep的有限误差层不能冒其精确假设，也不能在固定 $g_*$ 精化中悄换 $g'$。它是未来精确存在/换对象路线的工具，未删当前G。
+- 配套[有限内在对称群定理](../../visible-flex-new-mechanism/results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)（blob `8775ebdf7df76de73c1d93ac1d65acea498d270f`）对闭 $C^2$ 嵌入、含一个光滑且 $dK\wedge d|\nabla K|^2\ne0$ 的开片证明等距群有限；沿**同一准确度量**连续的族于是由 $\delta_{\rm mat}>0$ 推出 $\delta_{\rm E}>0$。它不量化后者，且不直接用于近似同度量族。其球面补充把旧固定开盘的定性 $C^0$ 正缺口扩至可变极点的圆作用，仍无与题面误差阈值的显式比较。keep保留R212已付四峰论证，不据此增删当前接缝条件。
+- [三镜唯一共形圆作用](../../visible-flex-new-mechanism/results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)（blob `dd5d3a681098591d0d0dde9801cd988bc025de56`）对完整**光滑**球面、三真镜和整圈平腰，用固定南北极/正轴点的等温图把四个真实轴点置于 $1,i,-1,-i$。若 $g=\lambda g_{\rm round}$，唯一候选的全四分之一相位误差准确为 $e^\Omega-1$，其中 $\Omega$ 为圆纬上 $\log\lambda$ 的最大振荡；相对任意固定比较度量的最优误差下确界为 $\tanh(\Omega/2)$。它给另一条完整输入的路线判据，不替本题已知物理角作用或其真桥。邻题188参数场的离散 $\Omega$ 读数及另一带边环带的连续证均不移借keep。我们也没有能任取邻题宽广义柱腰全二jet而闭到极点的已付正半帽定理；R293是bf5e自身Frenet边界的特定帽。此次交换见[issue18评论7372379743](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7372379743)。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -343,3 +349,5 @@ $$
 07:59:03 UTC 在上一小时失败后再次直接执行独立clone的 `git pull --rebase origin main`，执行器仍在启动前报无可用环境，故未发生成功pull。随后只读main为484072de501da4e51739a0b22876b508e8bbc2fb、两README仍b9484a59/97184886；没有新规则差。已同步主代理，继续核对同图闭合依赖，原成功pull头仍29f7476f。
 
 08:19 UTC 已全文核R297八节，并亲读原空间和角盒最终job JSON；G.b中的自身肩支撑/半径/曲率/赤道弦输入实际关闭，完整桥及全图合账保留。发现的R297均值修正记号、N0/J0原函数表述及三个双逗号已通知作者作文字澄清，不影响已付原数组和界。G仍1，完整层仍以R222为最近已合齐者。
+
+08:32 UTC 再探独立clone时执行器仍在启动前失败，未发生实际pull。已只读R297文字修正的新blob `99661899d65d5ae038ec35d6320e4095b1857306`：均值修正记号改为 $\delta N$，自由赤道明确按 $\phi_\xi=-N_0J_0$、$\gamma_\xi=J_0T_0$，三个区间标点修复；原数组和数字界未改。全文读R294新增§8–11（blob `a81184d23857f7f1a6ba086827ea39d57ca344c2`），只计实际原场生成接入。相邻三篇新全局定理全文与假设范围已核，issue18已同步；G仍1，不由精确族前提的定理跳过当前有限层的桥。
