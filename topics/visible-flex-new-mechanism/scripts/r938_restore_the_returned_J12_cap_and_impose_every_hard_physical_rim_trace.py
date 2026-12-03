@@ -407,13 +407,30 @@ def support_read(path,kmax):
     with np.load(path,allow_pickle=False) as f:
         x=f['position'];N=-f['frame'][:,:,:,2];time_axis=f['coord']
         dot=np.sum(x*N,axis=-1)
+        p=f['p'];u=f['u']
+        nr=len(x)-1  # a scattered putative pole has no regular polar tangent chart
+        xt=np.gradient(x,time_axis,axis=0,edge_order=2)[:nr]
+        modes=np.fft.fftfreq(len(u))*len(u)
+        xu=np.fft.ifft(1j*modes[None,:,None]*np.fft.fft(x[:nr],axis=1),axis=1).real
+        jac=np.cross(xu,xt)
+        size=np.linalg.norm(jac,axis=-1)
+        normalized=size/p[:nr,None]
+        regular=normalized>1e-5
+        normal=jac/np.maximum(size[...,None],1e-300)
+        agreement=np.sum(normal*N[:nr],axis=-1)
+        physical_dot=np.sum(x[:nr]*normal,axis=-1)
         maxrad=np.linalg.norm(x,axis=-1).max()
         spacing=max(1,x.reshape(-1,3).shape[0]//1000)
         cloud=x.reshape(-1,3)[::spacing]
         cloud=np.r_[cloud,cloud*np.array([1.,1.,-1.])]
         from scipy.spatial.distance import pdist
         ds=pdist(cloud).max()
-        return dict(sampled_min_full_X_dot_outward_N=dot.min(),
+        return dict(sampled_min_X_dot_transport_outward_N=dot.min(),
+                    sampled_min_X_dot_position_cross_normal=(physical_dot[regular].min() if regular.any() else None),
+                    min_cross_vs_transport_normal_dot=(agreement[regular].min() if regular.any() else None),
+                    reversed_regular_position_normals=int((regular & (agreement<0)).sum()),
+                    excluded_small_relative_area=int((~regular).sum()), position_normal_threshold=1e-5,
+                    position_relative_area_extrema=[normalized.min(),normalized.max()],
                     worst_support_label=[float(time_axis[np.unravel_index(dot.argmin(),dot.shape)[0]]),
                                          float(f['u'][np.unravel_index(dot.argmin(),dot.shape)[1]])],
                     sampled_max_abs_kappa=kmax,sampled_local_radius=1/kmax,
