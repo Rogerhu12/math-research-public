@@ -755,6 +755,53 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "held80_actual_fine_contact_axis": {
+      "receipt": "results/contact_F15_outgoing80_finger_grid_4f20805d.json",
+      "receipt_sha256": "163eea29f907bc0675a82044c56f8f22f0b87dadb40f1036255a2c1a56ad487a",
+      "contact_grid_axis_qualified": true,
+      "penalty_axis_qualified": false,
+      "displacement_axis_qualified": false
+    },
+    "three_new_original_complete_held_cycles": {
+      "receipts": [
+        "results/contact_h020_fixed_free_full_cycle_received_4f20805d.json",
+        "results/contact_h040_compliant_free_full_cycle_received_4f20805d.json",
+        "results/contact_h040_fixed_free_full_cycle_received_4f20805d.json"
+      ],
+      "per_case_loaded": 145,
+      "per_case_releases": 10,
+      "whole_cycle_peak_sampling_pass": true,
+      "source_or_spatial_qualification_not_inferred": true
+    },
+    "actual_K33_mode_location_received": {
+      "receipt": "results/fold_actual_K33_meridian_received_4f20805d.json",
+      "receipt_sha256": "f2a832feece6742fcf02f925e697a9b19a4e368ea217463ecb87102c272321ee",
+      "source_replay": true,
+      "new_equilibrium": false,
+      "new_complete_H_assembly": false,
+      "next_independent_axis": "same-field angular integration"
+    },
+    "H010_one_true_direction_and_D150_archives_received": {
+      "receipts": [
+        "results/free_shell_H010_K41_single_true_F5_received_4f20805d.json",
+        "results/free_shell_D150_K25_and_two_native_folds_received_4f20805d.json"
+      ],
+      "single_direction_source_stationarity": true,
+      "phase_density_axis_not_qualified": true,
+      "original_accepted_solves_recomputed": false
+    },
+    "batch29_four_actual_parent_axes": {
+      "request": "parameters/extension_jobs_4f20805d_batch29.json",
+      "request_sha256": "9a552e22ddb43f96c4c63e3a93889c2a2a698b808104524ea7a6003b7da7879e",
+      "jobs": [
+        "contact-F15-outgoing80-fine-finger-kp128-to-256",
+        "source-H060-three-real-L1-parents-to-local-meridian-L2",
+        "fold-source-a30-actual-48ring-K21-to-K25-G3-G5",
+        "H010-alpha5-K41-F3p75-to-F1p875-theta256"
+      ],
+      "status": "prepared",
+      "hand_penalty_first": true
+    },
     "H060_local_L1_three_actual_equilibria": {
       "receipt": "results/free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json",
       "receipt_sha256": "b8dc19998ac5d08c22fbeed4f06921096b1df8dcebe86109902468d20614ee4c",

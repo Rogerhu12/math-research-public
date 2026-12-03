@@ -1,0 +1,97 @@
+{
+  "schema": "q151-H010-alpha5-phase-density-F1p875-v1",
+  "contract": "60a1214b31f197274400c1245a99bb430170d3c77024d606550f654832efb7c8",
+  "source": {
+    "run": "47069575178",
+    "attempt": "1",
+    "case": "H010-F3p75-K41-theta256-and-original-two-archive-reception",
+    "artifact": "15701599829",
+    "ZIP_SHA256": "9abe35c350bb687469d70b2cba817c42b128b1e8944ea9c84ea005511016aa24",
+    "receipt_sha256": "66a7c77af8f71b75a7a970e64f1912c3eea035f09f1dc3c07aa15edaeefe7c10",
+    "members": {
+      "theta_check.json": "6796595a6a02d39eadad9a20e5bf0ccce2b51b7352e0b76de10e17851220c58a",
+      "states/K41_corrected.npz": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7"
+    }
+  },
+  "parent_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+  "parent_npz_sha256": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7",
+  "h_mm": 0.1,
+  "degree": 5.0,
+  "K": 41,
+  "M": 5,
+  "theta": 256,
+  "embedded_parent_spacing_deg": 3.75,
+  "new_spacing_deg": 1.875,
+  "native_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "original_size": 1404,
+  "expected_additional_directions": 48,
+  "previous_single_exact_F5_reception_sha256": "740fe7dc54b5939bca1f1b7854e0a8ba6ec878ce8e49bda8eaaaec8b9a71e7b6",
+  "status": "unresolved_original_sixjet_sampler",
+  "phase_density_qualified": false,
+  "complete": true,
+  "representation": {
+    "checked_new_half_phases": 48,
+    "raw_displacement_difference_singular_range": [
+      4.586626036240654e-07,
+      0.00022738093443879336
+    ],
+    "retained_phase_grid_deg": 3.75,
+    "candidate_phase_grid_deg": 1.875,
+    "source_fft": 256,
+    "representation_rank": 48,
+    "representation_floor": 1e-11,
+    "numerical_rank_pass": true,
+    "all_previous_coordinates_retained": true,
+    "frequency_mask_sha256_complex": "8545986fd53f7fef76cc909c6a0d94e0d4379eeffa2683c22437327607416479",
+    "old_size": 1404,
+    "new_size": 1452,
+    "change_of_coordinates_sha256": "2cedf2c2d6c5cb4d7138230c33c26e7252f45f0e50019032b4c6b463ce16fad6",
+    "true_phase_orbit": "The original cyclic material Fourier snapshots, including their original cap markers."
+  },
+  "physical_transfer": {
+    "raw48_six_jet_worst": 8.31975091646299e-15,
+    "worst_raw_half_degree": 151.875,
+    "old_six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "independent_all_new_normalized_columns_max": 1.7166643323210166e-06,
+    "worst_new_individual_jet_relative": 0.022576268322456194,
+    "individual_jet_maxima": [
+      0.022576268322456194,
+      0.0008154942816565346,
+      9.646752567583826e-06,
+      1.1905528507181062e-06,
+      1.0940242901637336e-06,
+      3.67926645776076e-06
+    ],
+    "passed": false,
+    "source_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+    "embedded_x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+    "all_raw_seeds_sha256": "0ff25a099ecaaabf73d97448a9470998ce42125a7b33755dad2b15e93c539911"
+  },
+  "old_sampler": {
+    "max_individual_extra_relative": 9.470950615270315e-10,
+    "worst_enrichment": "phase_176.25",
+    "force_adjoint_relative": 4.2126262969870616e-15,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "new_sampler": {
+    "max_individual_extra_relative": 1.614083324242541e-06,
+    "worst_enrichment": "new_F1p875_47",
+    "force_adjoint_relative": 1.0175193484045722e-14,
+    "tolerance": 1e-07,
+    "passed": false
+  },
+  "embedded_parent_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+  "physical_unknowns": 1452,
+  "new_equilibrium_claimed": false
+}
