@@ -52,6 +52,8 @@
 
 - R29：原K₂相对边界准确集中于O、X，给实际Somekawa及Kummer杯积零；奇部constant闭合在p^m层恰耗p^m，未消Tate权。
 
+- R30：η(p)=−1原normal恰由两ramified Hilbert测度读出，200因子、二周期lag和首两层式完整；未给无限非零。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -59,8 +61,8 @@
 
 ## 最新同步与当前工作
 
-public_read_commit: 9a4590117b3658b853c66672bd3b5f39c1dfe077
-public_pull_time: 2026-12-03 21:07 台北；根及题面差异为空。
+public_read_commit: c55d4eba81aebd0685ad1cb41a3d16e2cb22f69c
+public_pull_time: 2026-12-03 21:11 台北；根及题面差异为空。
 private_read_commit: da9ff0b3c992291f1e5c0966d26bd51cc7c98ee8
 private_pull_time: 2026-12-03 20:56 台北；根差异为空，QUEUE多会话登记未变。
 

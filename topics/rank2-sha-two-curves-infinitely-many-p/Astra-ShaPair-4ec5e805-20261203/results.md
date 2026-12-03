@@ -57,3 +57,5 @@
 - **R28（已证明）**：[原整有限线与逐源低字消失](results/R28-exact-finite-line-and-termwise-original-low-word-vanishing.md)。以Coates–Wiles真trace的−(p+1)单位识别H_f=ker f0；原两显式局部基上的principal轨道度数给每曲低Taylor/算子字的逐项消失。bothbad使R26各乘积单独为零；单曲某degree≤3原字非零已足够，但无限见证仍欠。
 
 - **R29（已证明）**：[原Robert除子的相对两点K₂类](results/R29-relative-two-point-k2-class-for-the-original-robert-divisors.md)。用固定p单位分母将真符号边界精确集中于O、X，给全层原Kummer杯积零；偶部proper投影为零，奇部由base constants闭合的必要Pic张量在真ordinary p^m轨道上恰有p^m成本。保留额外Tate权及K上J反圆分边界，未识别原两primitive中心差。
+
+- **R30（已证明）**：[原规范法向的两moving Hilbert测度式](results/R30-canonical-original-normal-from-ramified-hilbert-measures.md)。在η(p)=−1的正密度进程，用固定有理H=2¹²/ψ5付两周期tame轨道、lag、完整semilinear符号及degree2下降；精确200|Δ|²bν为两测度总和，前六数模p只读真实首两层，奇数项深环带全消。尚无无穷p非零。

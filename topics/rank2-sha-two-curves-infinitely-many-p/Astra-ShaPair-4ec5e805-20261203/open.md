@@ -100,3 +100,7 @@ R21 的原六法向系数现已彻底去掉未知共同截面常数和移动 LT 
 ## R29 后的真实相对边界
 
 固定分母的相对K₂类及其全层Kummer杯积已付；偶部没有h¹，奇部用baseconstant symbols关闭在原ordinary p^m层需恰p^m，不能伪装成统一整proper类。inverse Tate twist后K上Artin边界仍有J反圆分线；尚须把真实相对类、全部边界及规范化接到#16R31/R33两个指定moving primitives的差。未得无穷p通常上界。
+
+## R30 后的原 Hilbert 测度入口
+
+η(p)=−1正密度进程上，原bν的全部normal系数现有两moving Hilbert测度的准确积分式。前六项模p只需首两层，奇数项只有shell0的非Fp斜率，偶数项尚有shell1。剩余是原指定和在无穷p非零；不能将b当残余单位，也不能把一个单独mass非零当原加权总和非零。正继续P¹/Bass–Tate保全部边界的实际降层。
