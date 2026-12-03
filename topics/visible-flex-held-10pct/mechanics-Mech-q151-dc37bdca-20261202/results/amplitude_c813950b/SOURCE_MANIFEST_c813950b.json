@@ -4,13 +4,13 @@
   "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
   "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-  "executor_status": "Local executor became unavailable again at 2026-12-03T00:49Z. The attempted final checkpoint push was verified not to have landed. Main integration uses the root README section 8 fallback: small UTF-8 text and existing Git blob identities. API observations are not represented as actual local pulls.",
+  "executor_status": "Executor restored again at approximately 2026-12-03T01:13Z. Previous /home/agent worktrees were absent; a new filtered sparse public clone was created. All 11 previously verified continuation ZIPs survived under /workspace. Terminal git publication resumed; no API main writes after restoration.",
   "private_clone": "blob:none retry using tree:0; read only, no edits",
   "accepted_new_results": [],
   "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
-  "private_latest_actual_pull": "8b8bd1ca65d3f701c01e5dd34e2e112f963192be",
-  "public_latest_actual_pull": "41ed0f4046bc9576f861493ebcbc280b77704424",
-  "root_readme_checked_utc": "2026-12-03T00:25:13Z",
+  "private_latest_actual_pull": "a1c1b183694e22e21a06bc43b88c1b77f321f3f9",
+  "public_latest_actual_pull": "d15e77459bc7db0c434ffeaee215260d7dc31c8a",
+  "root_readme_checked_utc": "2026-12-03T01:22:15.426853Z",
   "final_control": {
     "body_frame": "polar_caps",
     "gauge_n_angle": 1024,
@@ -72,13 +72,13 @@
       "full_amplitude": {
         "C_fraction": 1,
         "U_J": 0.00023774880018058285,
-        "Um_J": 2.391458255864821e-7,
+        "Um_J": 2.391458255864821e-07,
         "Ub_J": 0.00023750965435499625,
         "dU_dC_N": 0.032185362423249174
       },
       "zero_amplitude": {
         "U_J": 0.0002182986399066423,
-        "Um_J": 1.770153387436008e-7,
+        "Um_J": 1.770153387436008e-07,
         "Ub_J": 0.0002181216245678988,
         "state_sha256": "7ef8ce41df4a1bf67c5f61c92983fdc9824cc9a190249efeb1e1023f14538ef0"
       },
@@ -278,7 +278,7 @@
       "U_J": 0.047045313122165186,
       "Um_J": 0.00014104948256641356,
       "Ub_J": 0.04690426363959876,
-      "native_projected_dual": 0.000009205822730641834,
+      "native_projected_dual": 9.205822730641834e-06,
       "critical_inertia": {
         "positive": 566,
         "negative": 0,
@@ -292,7 +292,7 @@
       "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-G4G6/first_G4_G6.json",
       "same_state_sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
       "total_energy_relative_difference": 1.6027108429563865e-10,
-      "membrane_energy_relative_difference": 2.7291029261690793e-9,
+      "membrane_energy_relative_difference": 2.7291029261690793e-09,
       "bending_energy_relative_difference": 1.5254548213759593e-10,
       "radial_force_relative_difference": 1.7972937350047105e-10,
       "scope": "Same-field positive integration refinement passes; this is not spatial or independent peak-search convergence."
@@ -318,8 +318,8 @@
     "status": "Both actual cloud checks passed with exit code zero at the bounded existing host; source acc8 is eligible for native-cycle launches.",
     "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json"
   },
-  "private_latest_actual_pull_utc": "2026-12-03T00:22:56Z",
-  "public_latest_actual_pull_utc": "2026-12-03T00:25:13Z",
+  "private_latest_actual_pull_utc": "2026-12-03T01:22:05.755196Z",
+  "public_latest_actual_pull_utc": "2026-12-03T01:22:15.426853Z",
   "public_subsequent_actual_pull_checks": [
     {
       "utc": "2026-12-02T19:04:40Z",
@@ -349,6 +349,13 @@
       "root_readme_changed": false,
       "topic_readme_changed": false,
       "scope": "Actual integration pull/rebase; main push retried immediately after non-fast-forward."
+    },
+    {
+      "utc": "2026-12-03T01:22:15.426853Z",
+      "head": "d15e77459bc7db0c434ffeaee215260d7dc31c8a",
+      "root_readme_changed": false,
+      "topic_readme_changed": false,
+      "scope": "Actual terminal pull after restoration and filtered sparse clone; private actual pull separately recorded."
     }
   ],
   "saved_field_readback": {
@@ -384,7 +391,7 @@
         "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
         "launch_commit": "35d09a8d730818043f149199180749458065579e",
         "run_id": 46949320372,
-        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred"
+        "observed_status": "Actual first segment completed and sealed: eight accepted native predecessors through 45.46875 degrees."
       },
       {
         "request_id": "c813950b-native-cycle-H150-h010-L12-s075-strict-first",
@@ -582,7 +589,7 @@
         "Um_J": 0.0002697391970676049,
         "Ub_J": 0.04416642902052243,
         "torque_Nmm": 39.44307610966622,
-        "native_ray_dual": 1.9819807011490567e-8,
+        "native_ray_dual": 1.9819807011490567e-08,
         "state_sha256": "4246e40d8fa4801dd1f905de43797ded8cf3c4bc15fdf7733e88aa040709f96f",
         "parent_sha256": "71e2858f0e7b4abf3dc68a139d30779be8dc3f92c5e20a982263e074d37c0bc9",
         "inertia": {
@@ -607,7 +614,7 @@
         "Um_J": 0.0005871684419331739,
         "Ub_J": 0.02436281150975517,
         "torque_Nmm": 90.62007509659271,
-        "native_ray_dual": 5.697851281075573e-8,
+        "native_ray_dual": 5.697851281075573e-08,
         "state_sha256": "eaef31069757ead3897d092499cd2cc268db49486dc24a05d2d6e5cebe828920",
         "parent_sha256": "b53996df2be232abaaa0f2907a1cf4200c5611ed8895f6e72788c873162f6816",
         "inertia": {
@@ -631,7 +638,7 @@
         "Ub_J": 0.046904263639000875,
         "torque_Nmm": 9.49183888030794e-18,
         "radial_force_N": 0.15183694329230316,
-        "orientation_kkt_dual_sqrt_Nmm": 2.191078745240018e-9,
+        "orientation_kkt_dual_sqrt_Nmm": 2.191078745240018e-09,
         "state_sha256": "1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9",
         "parent_state_sha256": "098edbfd176207a3c633913cad9f2fa20f15be60a705254f675b6c97300227cf",
         "state_source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
@@ -653,8 +660,8 @@
         "Um_J": 0.0008951965031472984,
         "Ub_J": 0.04252031099924542,
         "torque_Nmm": 40.34707226307944,
-        "radial_force_N": 1.4445319163058912e-8,
-        "orientation_kkt_dual_sqrt_Nmm": 1.2246524110072948e-8,
+        "radial_force_N": 1.4445319163058912e-08,
+        "orientation_kkt_dual_sqrt_Nmm": 1.2246524110072948e-08,
         "state_sha256": "f5434bff7e9b5e6d0392a712eed675a3d9db8b28b6eec9dd990fc420f86a774d",
         "parent_state_sha256": "8653ae6badffaa6fdd71152be200d402b427212bd76e5bb8a99c836b011fb312",
         "state_source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
@@ -697,11 +704,35 @@
       },
       "status": "C fails 2%; U and torque fail 1%; full trajectory convergence unresolved.",
       "same_actual_axis_identity": true
+    },
+    "status": "Two H150/.6 first segments sealed through 45.46875 degrees. Coarse unique b81 successor created; full cycle, spatial, angle-step and strain-peak gates remain unresolved.",
+    "successor_runs": [
+      {
+        "run_id": 47008393513,
+        "source_ref": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+        "launch_commit": "320e2a72ca511e84e40a4937e6781a2ad090e92e",
+        "parent_run": 46948623547,
+        "case_id": "H150-h060",
+        "level": "P-F24-L12x16",
+        "event": "push",
+        "uniqueness": "Exactly one run for the launch head was observed; no duplicate request issued."
+      }
+    ],
+    "fine_first_seal": {
+      "run_id": 46949320372,
+      "artifact_id": 15673613636,
+      "archive_bytes": 283519,
+      "archive_sha256": "f23d8164e4070139df8715e2d2c069aa6b950e664571b5197713f57623320127",
+      "segment_sha256": "714433ca7967f31387dff253df7cea21679559bdc0e5e36e9fe45064202f55a7",
+      "accepted_count": 8,
+      "sealed_members": 24,
+      "last_angle_deg": 45.46875,
+      "local_download": "Official ZIP downloaded after executor restoration and whole-archive SHA256 matched; internal verification and successor launch separately recorded."
     }
   },
-  "private_root_readme_checked_utc": "2026-12-03T00:22:56Z",
+  "private_root_readme_checked_utc": "2026-12-03T01:22:05.755196Z",
   "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-  "public_latest_actual_pull_head_note": "Recorded actual successful pull/rebase with immediately checked root/topic README. The ongoing integration loop checks them again after every later pull; later integration receipts may supersede this observation.",
+  "public_latest_actual_pull_head_note": "Actual terminal pull/rebase on the reconstructed main worktree; root and topic README blobs unchanged.",
   "original_failed_state_recovery": {
     "run_id": 46960908826,
     "launch_commit": "cda48547c6f8f353420872f9ed9ebda1b8c3316e",
@@ -748,7 +779,7 @@
       "qualified_native_pairs": 26,
       "all_required_observables_pass_pairs": 0,
       "actual_python_against_saved_V8_comparisons": 258,
-      "maximum_native_dual_sqrt_Nmm": 0.00001940036
+      "maximum_native_dual_sqrt_Nmm": 1.940036e-05
     },
     "spatial_relative_pct_ranges": {
       "U": [
@@ -947,9 +978,9 @@
         4.16e-17
       ],
       "manufactured_pole_mode_max_six_jet_errors": [
-        5.78e-8,
-        0.00000177,
-        0.00000367,
+        5.78e-08,
+        1.77e-06,
+        3.67e-06,
         0.000104,
         0.000113,
         0.000357
@@ -1046,7 +1077,7 @@
           "full_inertia_checked": true
         },
         "native_dual": {
-          "dual": 3.1799554101338104e-7,
+          "dual": 3.1799554101338104e-07,
           "KKT_relative_residual": 4.180553467284798e-12,
           "natural_Hessian_sha256": "a8330b1849059d44bf0eb880a3dbe8fa790e632f1900f4ee5c8d212ad2210dae"
         },
@@ -1174,7 +1205,7 @@
           "gauge_only_dual_residual": 7.209311436254871,
           "gauge_only_stationary_at_tolerance": false,
           "min_area_ratio": 0.9991815964481688,
-          "projected_gradient_dual_norm": 3.1771495657629987e-7,
+          "projected_gradient_dual_norm": 3.1771495657629987e-07,
           "dU_dqx_N": -8.847004676563987,
           "dU_dqy_N": 2.3009370212396054e-16
         }
@@ -1192,7 +1223,7 @@
             "coarse": 0.0016038853725708097,
             "fine": 0.0016038853449903852,
             "absolute": 2.7580424489387356e-11,
-            "relative": 1.7196007542267736e-8
+            "relative": 1.7196007542267736e-08
           },
           "Ub_J": {
             "coarse": 0.04276228797482249,
@@ -1203,13 +1234,13 @@
           "dU_dqx_N": {
             "coarse": -8.847004676563987,
             "fine": -8.84700465345009,
-            "absolute": 2.311389657450036e-8,
-            "relative": 2.6126239874290753e-9
+            "absolute": 2.311389657450036e-08,
+            "relative": 2.6126239874290753e-09
           }
         },
         "total_energy_change_within_1pct": true,
         "native_G4_reference_on_G6_gradient": {
-          "dual": 0.0000019202761888653196,
+          "dual": 1.9202761888653196e-06,
           "KKT_relative_residual": 1.609433758325159e-12,
           "natural_Hessian_sha256": "a8330b1849059d44bf0eb880a3dbe8fa790e632f1900f4ee5c8d212ad2210dae"
         },
@@ -1445,17 +1476,18 @@
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-03T01:02:00Z",
+  "updated_utc": "2026-12-03T01:27:32.668312+00:00",
   "parent_manifest": "SOURCE_MANIFEST.json",
   "git_delivery": {
     "checkpoint_branch": "Mech-q151-c813950b-20261202-checkpoint01",
-    "latest_confirmed_push": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+    "latest_confirmed_push": "79b401abb958a0c41ca0d04dcca499bd1ed171fc",
     "source_policy": "Single-writer fast-forward checkpoint branch; never rebased or forced. Its own branch-only requests are distinct from the main-only cycle launch request.",
     "main_software_gate_push": "ac5e67a1a953c78959f5f574acb0108319a1ad58",
-    "main_integration_status": "This revision integrates the saved checkpoint with current main while retaining current report preamble, all other session log entries and other manifest sessions. The two recovered source branches are included as commit parents; no force update.",
+    "main_integration_status": "Confirmed non-forced main update during executor outage. All 66 changed paths were checked: engineering directory or own temporary workflow; current report prefix and other sessions preserved. Real checkpoint/source ancestry retained.",
     "pre_outage_checkpoint": "79b401abb958a0c41ca0d04dcca499bd1ed171fc",
     "report_recovery_commit": "56f69647cf4d040ad530d0e133c9436726364de4",
-    "cycle_request_recovery_commit": "bb22d35119d5614e5618cad7587ee9d325d4c61b"
+    "cycle_request_recovery_commit": "bb22d35119d5614e5618cad7587ee9d325d4c61b",
+    "main_integration_commit": "320e2a72ca511e84e40a4937e6781a2ad090e92e"
   },
   "api_recovery": {
     "exhausted_core_quota": 5000,
@@ -1610,6 +1642,19 @@
   "local_saved_work_after_checkpoint": {
     "commit": "5528fe226e",
     "remote_object_present_at_005050": false,
-    "scope": "Reproduction section 10.6 and the native-continuation note were prepared locally before the outage; not claimed remotely delivered in this revision."
+    "scope": "Reproduction section 10.6 and the native-continuation note were prepared locally before the outage; not claimed remotely delivered in this revision.",
+    "status": "The unavailable local 5528fe226e bytes were not claimed as published. The missing section 10.6 and continuation note were reconstructed from the retained records, checked against the committed command interfaces, and are delivered in this revision."
+  },
+  "latest_reproduction_file": {
+    "path": "REPRODUCE.md",
+    "bytes": 91328,
+    "sha256": "609d4e7c1e2bbb15a1c528247db174659310acedb26aa0b4293cc5b70da7209f",
+    "git_blob": "ba9f06539f7f650c09509f9d573ebc9529c9bd5c"
+  },
+  "native_continuation_reproduction_note": {
+    "path": "notes/AMPLITUDE_NATIVE_CONTINUATION_REPRO_c813950b.md",
+    "bytes": 10452,
+    "sha256": "358d1b96d91aed86b9c37913f94d0b1461e61f89261ff9f6d7338033d32cf6d8",
+    "git_blob": "84c883d5b126b6e320fece5cb57911113be3970d"
   }
 }
