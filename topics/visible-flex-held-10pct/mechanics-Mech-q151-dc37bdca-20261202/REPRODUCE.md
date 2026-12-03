@@ -819,3 +819,7 @@ L2/L3全域读峰保留两场全部x及原G5径向坐标。先增加128个奇角
 本批同时正式接收#39生产F1采样拒收和两已存L2/L3场的G5全域角峰。F1的native门通过但实际Gauss/半格门仍未过，未派新的F1求解。两场128→256峰轴已过，局部补点只修正原L2外峰，下一物理空间另行准备；无需为已过角轴重复512。脚本、参数、父场、原运行与每个小件SHA见[progress41](results/extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json)。
 
 本批另恢复第35批实际失败的四项，所有失败均为零次新平衡、零发布中间场。两30°父计划改用原双精度角29.999999999999996，并以另名signed_angle参数保存；登记fixture也逐字取同值，未放宽控制/谱/残差门。[两角字节修复回执](results/contact_F15_K20_K24_frozen_angle_repair_4f20805d.json)保留原失败ZIP、14个父成员与唯一不一致字段。两个幅值入口漏随提交的amplitude_source_field_bank_4f20805d.py配套接口已补齐（实际UTF-8 14351B，SHA3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb）；新增state_reader/write_rows可选入口和真实S/边界双谐波反力，默认旧入口保留。[两个125B失败件](results/free_shell_H060_L2_segment_bank_interface_failures_4f20805d.json)保留真实#40来源。原两幅值计划与求解器不变，均等实际失败归档后再派各自唯一恢复。
+
+### 11.49 第36批计划标签修复（4f20805d）
+
+run47105879060的plan在读取请求时失败，compute整体skipped，六物理job均未启动。根侧给其中一标签写了81字符，超过既有工作流正则80字符限制；现只缩短两个幅值恢复标签，所有script与argv逐字不变，不修改工作流校验。原batch36请求保留，实际使用[名称修复请求](parameters/extension_jobs_4f20805d_batch36_names_repaired.json)，SHA-256 1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000。实际计划状态、原工作流blob/文本SHA、原/新标签和逐项参数等同性见[修复回执](results/extension_batch36_case_names_repair_4f20805d.json)。

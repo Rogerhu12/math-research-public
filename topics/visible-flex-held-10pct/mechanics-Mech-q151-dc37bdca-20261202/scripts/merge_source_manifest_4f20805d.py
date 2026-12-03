@@ -61,6 +61,8 @@ RECEIPTS = (
      ("hand_actual_K20_both_30_degree_branches_received", "batch35_real_K24_and_L2_source_path_segments", "batch34_actual_workflow_identity",)),
     ("extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json", "5e90b1f59d7e10fd7fb99ebca53de85fa31e2ca651744ada965140aeb038ed8f",
      ("hand80_actual_K16_received", "H010_F1_actual_registered_Gauss_sampler_rejected", "H060_L2_L3_same_field_global_angular_peak_received", "batch35_real_zero_equilibrium_failures_repaired", "batch36_actual_hand_successors_source_recovery_and_original_archive",)),
+    ("extension_progress42_plan_name_recovery_4f20805d.json", "066b4c577f3c515294045027c01cbfe32ef373adf6a3e99fd3ecfab13efb08e5",
+     ("batch36_plan_label_recovery",)),
 )
 
 

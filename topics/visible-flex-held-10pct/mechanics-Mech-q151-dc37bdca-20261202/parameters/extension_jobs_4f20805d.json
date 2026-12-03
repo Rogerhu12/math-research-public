@@ -1,6 +1,6 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue three actual hand equilibria in their own control/contact spaces, restore the four batch35 jobs that failed before any new equilibrium (exact parent-angle bytes and omitted compatible source-bank interface), and independently receive the already completed original native64 60-degree K25 archive.",
+  "purpose": "Continue three actual hand equilibria in their own control/contact spaces, restore the four batch35 jobs that failed before any new equilibrium (exact parent-angle bytes and omitted compatible source-bank interface), and independently receive the already completed original native64 60-degree K25 archive. Only the two orchestration case labels are shortened to obey the unchanged existing workflow name validator; no physical script or argument is changed.",
   "source_parameters": [
     "parameters/contact_F15_30deg_increasing_actual_K20_to_K24_signed_angle_4f20805d.json",
     "parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_signed_angle_4f20805d.json",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "name": "H060-L2-actual-five-fixed-high-amplitude-segments-bank-interface-restored",
+      "name": "H060-L2-high-amplitude-source-bank-restored",
       "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
         "--cache",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "name": "H060-L2-actual-amplitude-interiors-and-two-phase-segments-bank-interface-restored",
+      "name": "H060-L2-interiors-phase-source-bank-restored",
       "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
         "--cache",
