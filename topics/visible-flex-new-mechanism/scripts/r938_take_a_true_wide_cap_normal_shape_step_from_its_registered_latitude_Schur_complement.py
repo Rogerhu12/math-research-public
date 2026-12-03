@@ -152,6 +152,22 @@ def displacements(d,knots,coeff):
             L=np.cos(m[:,None]*u+(0 if ax!=1 else -np.pi/2)+b*np.pi/2)*(m**int(b))[:,None]
             buf[:,jet,:,:,ax]=np.einsum('jrk,tk,ru->jtu',coeff[:,ax],T,L,optimize=True)
     return buf
+def correction_audit(knots,coef,control):
+    # Differentiate the *position correction* alone by independent centered
+    # differences at generic interior sites, before adding the archived map.
+    c=np.einsum('i,ijkl->jkl',control,coef,optimize=True)[None]
+    t=np.r_[A+.018,A+.109,.59,.734,.90,1.22,END-.041];u=np.r_[.041,.197,.652,1.31]
+    def jets(s,x):return displacements(dict(t=s,u=x),knots,c)[0]
+    base=jets(t,u);out=[]
+    for h in (2e-4,1e-4):
+        rt=[jets(t+step*h,u)[0] for step in (-2,-1,1,2)]
+        ru=[jets(t,u+step*h)[0] for step in (-2,-1,1,2)]
+        def d1(q):return (q[0]-8*q[1]+8*q[2]-q[3])/(12*h)
+        def d2(q):return (-q[0]+16*q[1]-30*base[0]+16*q[2]-q[3])/(12*h*h)
+        mixed=(jets(t+h,u+h)[0]-jets(t+h,u-h)[0]-jets(t-h,u+h)[0]+jets(t-h,u-h)[0])/(4*h*h)
+        out.append(dict(step=h,five_max=[float(NORM(v-w).max()) for v,w in zip((d1(rt),d1(ru),d2(rt),mixed,d2(ru)),base[1:],strict=True)]))
+    return out
+
 def geometry(d,pre,P,pole_k,with_chords=True):
     i,j=np.unravel_index(P['k'].argmax(),P['k'].shape)
     k=max(float(P['k'][i,j]),pre['sampled_k'],pole_k)
@@ -275,7 +291,7 @@ def main():
         doc['new_spaces']=old.save_npz(out/'one-physical-normal-space.npz',knots=knots,coefficients=coef,names=np.array(names))
         save()
         delta,plan=proposal(d,pre,P,bank,eta,pk[1]);doc['new_plan']=old.save_npz(out/'one-physical-normal-plan.npz',delta=delta,**plan);save()
-        selected=(score(init[j],ref),np.zeros(n),eta)
+        selected=(score(init[j],ref),np.zeros(n),eta);alternative=None
         # Test the unprojected Schur prediction only through its actual ambient projection.
         # Use the three disjoint-direction tapers jointly. Test the full constrained direction too.
         seed=np.zeros(n);seed[:3]=1
@@ -287,12 +303,18 @@ def main():
                     for e in (0.,.5,1.):
                         diag,_=read(d,pre,Q,e,pk[1]);val=score(diag,ref)
                         doc['line'].append(dict(direction=name,fraction=f,score=val,**brief(diag)))
-                        if not diag['duplicate'] and val<selected[0]-1e-9:selected=(val,v.copy(),e)
+                        if not diag['duplicate'] and np.any(v):
+                            if alternative is None or val<alternative[0]:alternative=(val,v.copy(),e)
+                            if val<selected[0]-1e-9:selected=(val,v.copy(),e)
                 except (ArithmeticError,ValueError) as exc:doc['line'].append(dict(direction=name,fraction=f,failure=str(exc)))
                 save()
         val,control,eta=selected;doc['accepted']=dict(score=val,eta=eta,coefficients=control.tolist(),nonzero=bool(np.any(control)))
         doc['state']=old.save_npz(out/'selected-physical-normal-step.npz',knots=knots,cartesian_angular_Bsplines=coef,
             coefficients=control,eta=eta,names=np.array(names),parent=np.array(cfg['early_parent']['frozen']['sha256']))
+        doc['correction_position_derivative_audit']=correction_audit(knots,coef,control)
+        if alternative is not None:
+            alt_score,alt_mode,alt_eta=alternative
+            doc['best_nonzero']=dict(score=alt_score,eta=alt_eta,coefficients=alt_mode.tolist())
         save();del bank
         for lev,d in enumerate(data):
             bank=displacements(d,knots,coef);plus=np.einsum('i,i...->...',control,bank,optimize=True)
@@ -305,6 +327,12 @@ def main():
                pole=d['pole'],X=Q['j'][0],Xt=Q['j'][1],Xu=Q['j'][2],Xtt=Q['j'][3],Xtu=Q['j'][4],Xuu=Q['j'][5],
                xi=R['xi'],xi_t=R['xi_t'],xi_u=R['xi_u'],g_in_registered_labels=R['gram'],
                clock_squared=R['la'],radius_squared=R['ra']*d['p']**2)
+            if not np.any(control) and alternative is not None:
+                other=old.physical(d,d['j']+np.einsum('i,i...->...',alternative[1],bank,optimize=True))
+                v,r=read(d,pre,other,alternative[2],pk[lev])
+                v['field']=old.save_npz(out/f'nonzero-Schur-whole-map-{lev}.npz',t=d['t'],u=d['u'],jets=other['j'],
+                    xi=r['xi'],xi_t=r['xi_t'],xi_u=r['xi_u'],clock_squared=r['la'],radius_squared=r['ra']*d['p']**2)
+                diag['best_nonzero_alternative']=v
             doc['held'].append(diag);save();del bank
         doc['status']='completed the physical normal-derived step and three material registrations';save()
     except Exception as e:
