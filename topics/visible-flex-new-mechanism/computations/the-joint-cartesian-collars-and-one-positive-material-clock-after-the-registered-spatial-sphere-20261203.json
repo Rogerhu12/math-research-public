@@ -3,8 +3,8 @@
   "sources": [
     {
       "path": "scripts/r938_continue_the_returned_spatial_sphere_with_one_integrable_material_clock_and_two_free_end_windows.py",
-      "blob": "76d95c03e96f07753360f852dc65b6605e929869",
-      "sha256": "d6ffc95d65b719820c4b53e30883108f2af8d5bdabe9cddb0197fb0ff9d80322"
+      "blob": "62462564ba9574b248a722de04fa1611478c50c9",
+      "sha256": "351dba1998ee700a013d9e0891d394c370ce2d235096d456c935d5b9d2c85609"
     },
     {
       "path": "scripts/r938_exchange_metric_and_curvature_rays_after_varying_smooth_end_windows_and_one_global_clock.py",
@@ -18,8 +18,8 @@
     },
     {
       "path": "scripts/r938_compute_one_positive_angular_clock_from_two_spectral_cones_on_the_same_cartesian_rings.py",
-      "blob": "89fc717bb5c7b552b03477779894c91484ae2929",
-      "sha256": "238ea045b5cb705c2c744d3395632bbb754229c5dfd2a6e99d335654ef024376"
+      "blob": "cff8705b94d1623226307da97afe4555009ba481",
+      "sha256": "28a5eac10f6017026668810269b20d563242cf22b7679967614948266e6b2bc5"
     },
     {
       "path": "scripts/r938_measure_signed_circulation_and_normal_speed_on_returned_complete_cartesian_latitudes.py",
@@ -713,13 +713,61 @@
     "angle_step": 0.07,
     "shared_profile_step": 0.14,
     "joint_primary_seconds": 240,
-    "joint_secondary_seconds": 150
+    "joint_secondary_seconds": 150,
+    "angle_lp_seconds": 45
   },
   "scope": "One returned spatial state, five physical layouts, freely changing Cartesian collars and one positive material clock. Signed circulation is a numerical quadrature. Continuous diameter and angular orientation are certified separately.",
   "perspective": {
     "run": 47192228131,
     "job": 144560536658,
-    "status": "Awaiting the official artifact. This is a continuation template, and cannot launch before the complete parent is pinned."
+    "artifact": 15776867973,
+    "zip_bytes": 54101,
+    "zip_sha256": "1784a0f496dc6dd29984597c50325f6491049e215b1173e4e74591a33e563ff2",
+    "summary": {
+      "bytes": 9390,
+      "name": "summary.json",
+      "sha256": "a60fa7cd8954b0718b058f6afe5d4700e3983120d45bfe6eff70d4543899a12e"
+    },
+    "status": "entered",
+    "selected_seed": 4,
+    "state": {
+      "bytes": 11545,
+      "name": "whole-donor-seed-4.npz",
+      "sha256": "218d128ccf5af7e45b55494fba3067c61d959973aee1dd7ebf59abe4961aca72"
+    },
+    "seed_manifest": [
+      {
+        "bytes": 10166,
+        "name": "whole-donor-seed-0.npz",
+        "sha256": "3146ec44c155f0a2333f1d77643857c4e41d3ded8ce737903188264974562040"
+      },
+      {
+        "bytes": 9701,
+        "name": "whole-donor-seed-1.npz",
+        "sha256": "d477934b85e3f2e1090f0c89b42247967c111b4fc992be916dd976ac3f1d4ae4"
+      },
+      {
+        "bytes": 9241,
+        "name": "whole-donor-seed-2.npz",
+        "sha256": "422aac15ee8620ba275afc11d589335e7d2144341dfc15f689adcb46a35f80e7"
+      },
+      {
+        "bytes": 11546,
+        "name": "whole-donor-seed-3.npz",
+        "sha256": "7b448593030e88217ae06fcc79961b2d19a8c7564a1fb6c5d5261e56996f9ac4"
+      },
+      {
+        "bytes": 11545,
+        "name": "whole-donor-seed-4.npz",
+        "sha256": "218d128ccf5af7e45b55494fba3067c61d959973aee1dd7ebf59abe4961aca72"
+      }
+    ],
+    "recorded_steps": 0,
+    "source_blob": "3c8f5f194dca18991e1b06ee7739263cade01809",
+    "verified_by": {
+      "run": 47210772060,
+      "job": 144627252065
+    }
   },
   "bounded_polar_certificate": {
     "extent": 0.165,
