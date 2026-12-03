@@ -377,3 +377,12 @@
 - [真扫片上的局部Green因子控制注册二阶](results/a-small-Green-conformal-factor-on-the-true-waist-patch-controls-its-registered-second-jet.md)：固定真柱片上Δ_hq=1−e^{2q}，局部Poisson估计和镜交点刚姿给全C²误差O(q)，不需外域dq或曲率残差。全域固定g趋零与严格管余量仍未实现。
 - [两个空间两jet测试全局滚动半径](results/R938-two-spatial-two-jets-of-a-material-latitude-test-the-global-rolling-radius.md)：内外法球分离给r²|Ni−Nj|²+2r|d·(Ni+Nj)|≤|d|²。相同纬圈的候选法由同一常数c和二号决定；全c箱严排可转2SAT，只需C²和带误差的真实两jet，不需三阶Frenet。
 - [宽固定极帽支付弯曲腰圈的全部投影矩](results/R938-a-broad-fixed-polar-receiver-pays-all-projected-moments-of-the-moving-closed-hairpin.md)：新ε=0真柱、固定旋转材料、真圆极、全Gauss及三个投影矩有显式全参数场；半帽面积<13.8且不缩带内距离。剩余一个真实相容T及三向末圈积分。原矩种子若冻结前脉冲，在长平段必于s<.346焦化；新求解须改其真实入口。任何合格闭嵌入自动有整像非合同，因内在两极唯一确定腰圈。未宣称空间帽存在。
+
+
+## 2026-12-03：整材料先验筛选与两条真实全图续步
+
+[Codazzi纬圈平均排除短宽脉冲](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)给C²弱Codazzi的J′=p′〈n〉、正K时|p″|≤B(|Ja|+B∫|p′|)，以及J²+(p′)²和两端迹的更强约束。原宽帽即使所有normal投影矩已付，首坡8.05仍超过厚度允许4.68；该旧科学包未首发。固定p必须改变。
+
+[真正盘半单位外弧](results/R938-the-registered-positive-polar-disk-is-embedded-and-transverse-to-the-thickness-flow-through-a-half-unit-of-meridian.md)保同W,c、全盘嵌入、κ<3.172、R<1.497、全±.306加权流支持>.0005，包含原rim外>.123。此为真连续盘的估计，有限重建和中桥独付误差。
+
+[第15单真片全球](notes/R938-one-transported-waist-patch-on-the-fourteenth-physical-radius-sphere.md)已付真片全部六jet及四轴.950606，候选3细共同g必要.519838/κ3.415344；[宽桥新空间法速度步](notes/2026-12-03-47163542843-the-first-spatial-latitude-velocity-step-on-the-retained-polar-bridge.md)官返common .137728/phase .319271/κ5.203448，却使固定圈二阶下界3.293025越10/Dlow。完整状态、全部真实幅和收费均已存，尚未共同达标。
