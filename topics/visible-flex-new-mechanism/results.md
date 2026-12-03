@@ -44,3 +44,6 @@
 
 
 - **已证明（有向计算）：[固定 fine 单矩宽腰全连续Gram≤7.711594597450042e−7](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)**；全部74原间隔/151时间单元及整圈，cut68≤2.667713731486599e−7。run47055245033，0旧PDE/矩拟合/位置重读。带边环带，闭面与固定g实际精化仍缺。
+
+
+- **已证明：[完整宽腰固定位置的全部相位相对度量公式与最优公共径向钟](results/R938-the-entire-quarter-phase-metric-of-a-single-fixed-wide-waist-position.md)**。有序角对等价全部四分之一相位，给任意共同度量必要界及径向钟Loewner充要区间；实际有限读数另记，不宣称连续达标。
