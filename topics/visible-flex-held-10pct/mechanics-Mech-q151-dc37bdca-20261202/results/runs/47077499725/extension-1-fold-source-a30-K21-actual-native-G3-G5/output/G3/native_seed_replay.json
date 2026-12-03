@@ -1,0 +1,22 @@
+{
+  "native_label": "center",
+  "order": 177,
+  "npz_sha256": "909011daad27bed1ec560b37b5d3aaa1092d6ad310aaa20dea38a25ab04e46e9",
+  "x_sha256": "c4e9db04c1676ac88ae4e2b06da005d77a685d065a21bf4f7f0614b8cdc3f58f",
+  "native_replay": {
+    "energy_J": 1.2753624931176604e-05,
+    "energy_strain_differences": {
+      "total_J": 1.484967341149404e-16,
+      "membrane_J": 4.244482098691299e-18,
+      "bending_J": 1.4425309904919636e-16,
+      "mid_abs": 0.0,
+      "surface_abs": 9.404369644139265e-16
+    },
+    "force_N": -2.6635608558166213e-09,
+    "projected_inf": 6.4755820474435895e-09,
+    "original_complete_tangent_min": 0.11569989637154893,
+    "original_radial_stiffness_N_per_mm": 3.50349580457987e-08,
+    "recomputed_native_hessian": false,
+    "new_native_optimization": false
+  }
+}

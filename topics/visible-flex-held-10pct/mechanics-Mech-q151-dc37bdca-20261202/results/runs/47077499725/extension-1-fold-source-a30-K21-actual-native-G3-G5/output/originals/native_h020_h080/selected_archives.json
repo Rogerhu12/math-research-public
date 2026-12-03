@@ -1,0 +1,15 @@
+{
+  "cases": {
+    "h020": {
+      "verified": true,
+      "archive_audit": "h020/free_shell_H150_h020_K25_archive_audit_4f20805d.json",
+      "sha256": "085f36e30d150c0416f9f4dedc568f3a13b7e72bb904677a9110d10b41204d91"
+    },
+    "h080": {
+      "verified": true,
+      "archive_audit": "h080/free_shell_H150_h080_K25_archive_audit_4f20805d.json",
+      "sha256": "464e3666184f1bb23c9a0c7f25d5dc58f547e9f356861eba8624d94ca32189d2"
+    }
+  },
+  "new_equilibrium_solves": 0
+}

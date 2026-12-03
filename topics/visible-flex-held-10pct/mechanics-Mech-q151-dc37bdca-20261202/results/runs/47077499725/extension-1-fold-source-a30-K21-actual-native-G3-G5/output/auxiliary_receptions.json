@@ -1,0 +1,16 @@
+{
+  "native_h020_h080": {
+    "exit_code": 0,
+    "worker_sha256": "a1cb983360fd750107286587bf5b7370ea7fb71440df56361b2a17b06a142a48",
+    "plan_sha256": "670ab584cfb6e1cc2ab23c30e9eaa9c48546677de24469b2fb0e2df419d895eb",
+    "new_equilibria": 0,
+    "new_field_integrations": 0
+  },
+  "held_h040_compliant_free": {
+    "exit_code": 0,
+    "worker_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+    "plan_sha256": "daa97b4bc83bc4da9d31a745214c7824f8b8c088156eb5fea6d2cd6ff2476a74",
+    "new_equilibria": 0,
+    "new_field_integrations": 0
+  }
+}
