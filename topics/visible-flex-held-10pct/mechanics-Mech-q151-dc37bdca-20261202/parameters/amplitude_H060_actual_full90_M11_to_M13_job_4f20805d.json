@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-full90-actual-M11-to-M13-membrane-peak",
+      "script": "amplitude_actual_H060_full90_M11_to_M13_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_full90_M11_to_M13_4f20805d.json",
+        "--plan-sha",
+        "1783ee7f31b6b982f3e4dec3d51adc8131f44e543ea8e4b57bf8db25c7a0ab0d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "80"
+      ]
+    }
+  ]
+}
