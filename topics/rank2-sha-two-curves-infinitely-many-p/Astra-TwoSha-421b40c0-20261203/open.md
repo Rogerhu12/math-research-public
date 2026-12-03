@@ -211,3 +211,6 @@ R65-double-boundary：后续只接受保留原 O 值与实际双中央角色的�
 
 
 R67-difference：寻求固定 U₂ 的真实大素分母下界或另一全球代数化准则；需利用原 elliptic J 与 algebraic A 的实际关系，不能从Lucas分母候选高度直接得实际系数高度。
+
+
+R69：继续在真正固定 Kronecker 核上检验跨非中央耦合；已排除仅凭 bounded measure、对称性与中央 I⁴ 来制造全 determinant 增量。专职全局代理更新三条标准数学命题形式的当前缺口。

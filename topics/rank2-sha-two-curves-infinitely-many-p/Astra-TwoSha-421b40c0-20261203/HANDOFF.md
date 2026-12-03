@@ -30,6 +30,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
 | 结果 | 已付内容 |
 |---|---|
+| R69 | 显式对称整测度的中央整支恒零而全moment determinant恰取双Kummer基线；仅bounded+symmetry+central I⁴无额外Smith增益。原Kronecker关系仍须另用 |
 | R67共同800 | 两原K均为同一A:y²=x³−5x上指定torsion投影的第二读数；全Gauss finite vector/相邻因子/相位已付，reference685/1095导数有有理证书。不同χ尚无强迫共同非零关系 |
 | R68及补充 | 原全h ordinary C_h为固定tame留数数组七项，division kernel全消。真实双Euler/Weil帧识为原二维矩；全I^(2+δ)迫每个原(k,l)网格项含p^((2+δ)h)，含l=0轴；未获水平上界 |
 | R67及补充 | 同一adjacent L-factor的两实际elliptic periods精确恢复原中央平方比；GZ给numerator挠、reference非挠。原marked Tp使J*分子=0、参考≠0；两次径向留数给(M cθ I*/a₀)²=c_e²(K*/J*)² |
@@ -58,7 +59,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：75cafa93971605aa963b4b9a48f4ecf9376acaf7；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：468c2765e187c5596c9b88e2c6af24abcdb95bc3；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。

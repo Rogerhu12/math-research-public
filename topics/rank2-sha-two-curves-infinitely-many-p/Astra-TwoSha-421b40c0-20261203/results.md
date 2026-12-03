@@ -390,3 +390,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R67补充：固定 Gaussian 差分提升及其真实算术代价](results/R67-supplement-fixed-gaussian-difference-lifts-and-their-arithmetic-cost.md)。已证明。在原代数 t 坐标解 δU₁=J、δU₂=U₁；真 Volkenborn 轨道均值证明 U₂ 越过第一奇壳恰当原 K*=0。原椭圆 J jets 仅 lcm 分母；逐 p≤n 成本 O(n²/log n)，p>n 精确原 cokernel 保留，未把候选二次量当已获分母下界。
+
+
+- [R69：中央 tame 支全零仍可达到 Kummer 行列式基线](results/R69-a-vanishing-central-tame-component-can-attain-the-kummer-determinant-bound.md)。已证明。对每个 p,n 显式构造对称有界整测度，整条中央二维支恒零，而 moment determinant 精确取普通双 Kummer 基线。以有限tame Fourier与对称置换矩阵构造，Vandermonde/LTE逐项给等式，并证明该基线对全部bounded measures有效。
