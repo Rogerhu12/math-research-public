@@ -1,0 +1,61 @@
+{
+  "model_plan": "parameters/fold_source_center_4f20805d.json",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "actual_pair": {
+    "producer": "47180386168/1/escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/15772454005/445d67c252db3f14466b8bede235e9698a0f264714ac69d95109a4b0b993a91f",
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "entry_sha256": "74e84922656da5adab0c5a7825fd994f642dcf129d523f3bbdba1083a6420a19",
+    "manifest_bytes": 198512,
+    "manifest_sha256": "2a6d3c3c9cfbae4659763c80c749487036571fff42df304ded9da63d7b7500c0",
+    "report": "wall_results.json",
+    "report_sha256": "6826e12a0de9ada3583326b8bedd94b2681105c3952946300e2046023d856719",
+    "states": {
+      "saddle": {
+        "field": "points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G5/states/5c8b85b9baf8c8e6ace9c06c9235934733860e61ec080eb1c49b3a8ff1dc0146.npz",
+        "npz_sha256": "5c8b85b9baf8c8e6ace9c06c9235934733860e61ec080eb1c49b3a8ff1dc0146",
+        "x_sha256": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+        "progress": "points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G5/progress.json",
+        "progress_sha256": "bfac3e4ff10f5ef87b570c95d48e23e70d9c2cac6bdc8da1e8d587e3a7b59fef",
+        "index": "points/saddle-h0.005000000000-from-3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66/G5/states/blocks/full_section/index.json",
+        "index_sha256": "48d240ec9df9aad06bb1e860edc138754a87f18bb63b6b1ff6bc4b51487ad779"
+      },
+      "minimum": {
+        "field": "points/minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3/G5/states/6017efb20db1ffd4d2027aa67ae7035f31cba0b13c7f57ca94f775b4b2f82bd5.npz",
+        "npz_sha256": "6017efb20db1ffd4d2027aa67ae7035f31cba0b13c7f57ca94f775b4b2f82bd5",
+        "x_sha256": "54fc652d1481d746330be80ecbd6c17268123310e4e947240e2ab67107edf6ab",
+        "progress": "points/minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3/G5/progress.json",
+        "progress_sha256": "5f5e224fd15cc01fe9473e8f49b5269e818389f5c1373cf93b1155a17a22629a",
+        "index": "points/minimum-h0.005000000000-from-cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3/G5/states/blocks/full_section/index.json",
+        "index_sha256": "789dd57fd3f941b7ac290e98e98ce360c0db13dea26e2f5a11156eb1e98ddfcc"
+      }
+    }
+  },
+  "existing_H0": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "identity": "59a601363c4c37b09471bff0404adc0a1b66ec5d5032eed30f3994984ed517fc",
+    "matrix_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+    "material_replay_sha256": "b3a0707876113b04dc3f0da9a601c4d972399679f4444f0ed2c28b37027c5951",
+    "index_sha256": "f203f0fafa5d7dcf61b91714a4e1a0e9f1787c49962d5845af0128c93286ad66"
+  },
+  "operators": {
+    "scripts/fold_true_common_wall_root_inputs_4f20805d.py": "5e3cdf1689236d9555ba342814a9cc3006a9c7e793400a36a77dc9006e06660e",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_a90_ring_pair_existing_arrays_4f20805d.py": "7b665d27288094d08445f6e066b0af8e808b30a00b77592909be1236e84ed7b0",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5"
+  },
+  "h_mm": 0.005,
+  "K": 65,
+  "degree": 90,
+  "scope": "Read the true saddle and minimum at the common 0.005 mm wall. Pair each original even G5 force and energy with the missing odd material azimuths. Keep the measured common-wall barrier, strain and stationarity tests separate; no stability transfer or new equilibrium."
+}

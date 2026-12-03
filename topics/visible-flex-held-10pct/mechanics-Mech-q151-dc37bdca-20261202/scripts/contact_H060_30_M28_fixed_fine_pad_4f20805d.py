@@ -19,7 +19,7 @@ for variable in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','BLI
 import numpy as np
 from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save,snapshot
 from contact_source_path_inputs_4f20805d import archive,member,raw_arrays
-from contact_source_higher_angular_terminal_4f20805d import endpoint
+from contact_F15_outgoing30_M28_pad_terminal_4f20805d import endpoint,old_model
 
 
 def parent(plan,folder):
@@ -53,7 +53,8 @@ def partial_state(a,contract,origin):
 
 def run(a):
     check(digest(a.plan)==a.plan_sha256,'Different parent plan');plan=json.loads(a.plan.read_bytes());q=plan['anchor']
-    check(digest(endpoint.__code__.co_filename)==plan['loader_sha256'],'Different measured-state loader')
+    check(digest(endpoint.__code__.co_filename)==plan['loader_sha256'] and
+          digest(old_model.__code__.co_filename)==plan['parent_chain_reader_sha256'],'Different measured-state loader or source-chain reader')
     a.grid_dir.mkdir(parents=True,exist_ok=True);a.out.mkdir(parents=True,exist_ok=True)
     signed=parent(plan,a.grid_dir/'signed-pad-parents')
     x,d=signed['x'],signed['d'];frame=signed['frame'];old=signed['final']
@@ -75,6 +76,7 @@ def run(a):
         if time.monotonic()>=cutoff:raise TimeoutError('Last signed accepted physical field is resumable')
     result=dict(schema='q151-held-fixed-free-H060-out30-K24-M28-finer-pads-v1',stage='signed parent',
                 producer_sha256=digest(__file__),parent=q,plan_sha256=a.plan_sha256,old_spectrum=signed['original_spectrum'],
+                source_role_replay=signed['source_role_replay'],
                 old=old,original_pad=plan['original_pad'],target_pad=plan['target_pad'],timing_seconds={},
                 frame={key:raw(frame[key]) for key in ('A','W','H0')},complete_dimension=4113)
     def flush():

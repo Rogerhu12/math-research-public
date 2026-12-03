@@ -1,0 +1,70 @@
+{
+  "schema": "q151-held-M28-source-role-authentication-replay-v1",
+  "role_validation": {
+    "native_coordinate_sources": {
+      "contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+      "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+      "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+      "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+    },
+    "auxiliary_python_files": {
+      "contact_readback_4f20805d.py": "9771ed1506e45c5f731bb152a5b293baf389689e0eebe931f00b1fdd3f0a4821",
+      "contact_run_4f20805d.py": "59c7c8500a48c4163c43ad2674773e3bb74fa02c3fe87f5875ed5b7fa06f2b5a"
+    },
+    "workflow_parameter_sha256": "503fddf60ab00159cc73a3b911b640168b7414bbf298eefb11543072771d6959",
+    "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "signed_angle_summary": "e779b2fed203b92462ed4e14879cf9cb8ab92920a76f786ece70060396ea7cc3",
+    "signed_angle_cycle": "d13ee86a94e6f7ec0441e9e4dbbbc61af62a3b3046971d252dde7e83f37e29f5",
+    "comparison": "The M28 ancestry retains all eight signed Python files. Both actual cycle records retain the six coordinate-producing modules."
+  },
+  "native_source": {
+    "run": 46979218720,
+    "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+    "member": "cycle.json",
+    "bytes": 564003,
+    "sha256": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888"
+  },
+  "M28_parent": {
+    "run": "47197802046",
+    "source": "72297cdb8e512f06441cbb6f1b451a6a75a62aad",
+    "member": "progress.json",
+    "sha256": "ac261b93f99b525ea3aa57c27fbdeb1c004e49c58532b020c3403168e42fa068",
+    "bytes": 12153,
+    "x_sha256": "6a627f0e70a003258d8200ce3e71774e5cb90e5d7ac248ecf6e5c511b90fd92f",
+    "producer": "e382e86d3a38369c554aba706e84720b176efa3a69dd10a60aff4c3c72d5f452"
+  },
+  "failed_attempt": {
+    "run": "47213375578",
+    "source": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "artifact": 15778626218,
+    "zip_bytes": 631,
+    "zip_sha256": "06213c0149395264d96cc692cf8c8c65e5e3262da0b346706c65b08cdef1f251",
+    "failure_sha256": "daf157b1388791c84c89c0947fc4760499ef04e1f5c1ae2358cf80f4718a7aec",
+    "old_model_match": false,
+    "fine_pad_evaluations": 0
+  },
+  "actual_comparison": {
+    "shared_keys_equal": true,
+    "producer_only": [
+      "contact_readback_4f20805d.py",
+      "contact_run_4f20805d.py"
+    ],
+    "native_only": [],
+    "rejected_each_one_hash_perturbation": [
+      "contact_cycle_4f20805d.py",
+      "contact_readback_4f20805d.py",
+      "contact_run_4f20805d.py",
+      "contact_waist_4f20805d.py",
+      "free_shell_4f20805d.py",
+      "q151_geometry.py",
+      "q151_ritz.py",
+      "ritz_tangent.py"
+    ],
+    "rejected_one_missing_coordinate_module": true
+  },
+  "source_check_sha256": "0c8bdf3228a205ebfa70cf90dee467786c6be2396834da918395ce827c12f9bd",
+  "reception_script_sha256": "c0de6ddd848ce597e4e283eaf82cfaeeec45695d1d06871fa479dd941e1b4e04",
+  "scope": "Source-identity replay. The finer-pad equilibrium comparison is pending."
+}

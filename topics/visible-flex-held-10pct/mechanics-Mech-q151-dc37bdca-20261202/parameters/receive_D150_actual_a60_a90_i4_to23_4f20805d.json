@@ -1,0 +1,12 @@
+{
+  "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+  "job": "D150-L2-actual-positive-i4-to23-a60-a90",
+  "archive_bytes": 4560432,
+  "source_sha": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+  "script_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c",
+  "manifest_sha256": "f29afe2dff9baa195d69390ca91eb1ce994f72224d4730dba5571501b2424187",
+  "summary_sha256": "79fc0623ecbb04cd433f9eef3b846ae1101f7fa5d87c72073f415b8125b43ba5",
+  "physical_plan": "parameters/amplitude_D150_actual_secant_i3_to_i23_a60_a90_4f20805d.json",
+  "physical_plan_sha256": "6c744615db3d8166ce646bf2c5d7f67f11580652682ee8cd36dcdbdd1789da06",
+  "result_basename": "free_shell_D150_actual_a60_a90_i4_to23_received_4f20805d"
+}

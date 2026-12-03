@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-phase5-actual-K57-W1-exact-native-material-recovery",
+      "script": "amplitude_H010_W1_exact_native_environment_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_K57_actual_W1_four_native_material_payloads_4f20805d.json",
+        "--plan-sha",
+        "db1de3ca17c09b2cab0ac91e24615e777cd40d5223fcc617f533241ec8a844fb",
+        "--minutes",
+        "260",
+        "--max-steps",
+        "60"
+      ]
+    }
+  ]
+}
