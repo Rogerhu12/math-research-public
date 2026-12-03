@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "H150-L2-actual-fixed-full-a30-45-60-90",
+      "script": "amplitude_multithickness_fixed_paths_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_L2_four_actual_fixed_full_4f20805d.json",
+        "--plan-sha",
+        "4f73cc19b037b83df76a6482d9d35b210f9b093985780b82e8fa2354c0f89f4f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "70"
+      ]
+    },
+    {
+      "name": "D150-L2-actual-fixed-full-a30-45-60-90",
+      "script": "amplitude_multithickness_fixed_paths_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_L2_four_actual_fixed_full_4f20805d.json",
+        "--plan-sha",
+        "6834fe6b6707dec118fbe837a7af09fdbdd9d1996c090d0bf9fed32de9595b60",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "70"
+      ]
+    }
+  ]
+}
