@@ -1,5 +1,7 @@
 # 结论索引
 
+- **固定四次的一次除 p Cartier 与全部倍数槽**：[R1826](results/R1826-original-divided-Cartier-periods-and-real-branch-polynomial-test.md)把全列h_(pm−1)/p化为(α+βY²)H dY+d(γYH−βY³H)，由真实LT第q槽证明βh_(p−3)=−1。原U的所有p倍数槽只需固定z=∫H、u=∫Y²H及这三个共同量；其余由真有理函数R_p=M_pH^p给出。R_p加法差的唯一p次根落在十二条固定纤维的简单极空间。还核实全部非平凡实支对应的首一无重根因子次数(p−7)/4；是否整除R1825的J_p仍待，不能由二者次数单独判定。
+
 - **原换标 Cartier 的共同偶余项、第二位消元与固定分歧点留数**：[R1825](results/R1825-original-nonlinear-marked-Cartier-elimination-and-four-branch-residues.md)用真X−P=X^qA^p得到X(V_b−V°)=G_b(X^pA)，G_b次数≤p−1；角窗内第三位仅剩同一偶V°。原O2/O3/O4消真实t_b及e₂后给K₄−bK₃/2+(3−2b²)K₂/4=0，全部由固定H的模p²系数给D_p(b)=b²(b²−1)J_p(b²)，度J≤(p−5)/2。首角另计κ末槽并由原Δ₁消去；权(S/Y)^(2q)/P₀^(q²)保持原点留数且消尽其余活动根，四次Cartier只余四分歧与真标记、五个指定高槽。未证四指定J_p值非零，不另算新独立全局行。
 
 - **全部异常指数的真 CM 椭圆参考与有界相对扩张**：[R1824](results/R1824-original-all-prime-Hilbert-CM-elliptic-reference-and-separating-places.md)对每个变化K在p前构造B_K/H_K，满O_K-CM且二外好；一般域用一个分裂奇素的二次Hecke符号和Hilbert主理想化扭，两个特殊域给显式模型。原λ¹²主理想式使E[p]|G_H与B_K[p]只差阶|gcd(12,p+1)的角色，故相对循环度≤12后线性同构，或度≤6后取真正CM曲线扭。分裂有理素上H位范数≥D/4；原E好且q<p²/4的惰性位在任意后继扩域整迹仍相同。未给变化D或分辨位绝对界。
