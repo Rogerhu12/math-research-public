@@ -1,0 +1,33 @@
+{
+  "contract": "8f2b65699df3085a9e8754d3a5222abad9f53ed83bbaf06707f436770bbf8964",
+  "states": {
+    "a0": {
+      "status": "evaluated",
+      "history_meeting": true,
+      "shape_ratio": 6.796111961897786e-07
+    },
+    "a30": {
+      "status": "evaluated",
+      "history_meeting": true,
+      "shape_ratio": 3.1521284532676035e-07
+    },
+    "a45": {
+      "status": "evaluated",
+      "history_meeting": true,
+      "shape_ratio": 2.3303941704701126e-07
+    },
+    "a60": {
+      "status": "evaluated",
+      "history_meeting": true,
+      "shape_ratio": 1.8033800729973183e-07
+    },
+    "a90": {
+      "status": "evaluated",
+      "history_meeting": true,
+      "shape_ratio": 1.8087305649407482e-07
+    }
+  },
+  "actual_original_endpoints_reoptimized": 0,
+  "verified_global_uniqueness": false,
+  "complete_fixed_section_spectra": false
+}

@@ -1,0 +1,33 @@
+{
+  "contract": "8f2b65699df3085a9e8754d3a5222abad9f53ed83bbaf06707f436770bbf8964",
+  "source_metric": {
+    "original_layout": "f40c13099083b593e6710be2a589c5e3f846d10f6031f7bf7fbd2c94e995f9d8",
+    "current_layout": "f40c13099083b593e6710be2a589c5e3f846d10f6031f7bf7fbd2c94e995f9d8",
+    "portable_HVP_relative": [],
+    "source_matrix_sha256": "55e35aef5d2503911ff4cec21e2f4ef3d115b2e9db9ffb7ed498623d5ba7e35b",
+    "new_reference_matrices": 0
+  },
+  "plan_sha256": "c6c86f6bcd8442225cafdba8bda68ae4b7c8ccb8401550e64d6b0abda7cbfe55",
+  "full_coordinates": 2985,
+  "old_endpoints_reoptimized": 0,
+  "source_groups": [
+    {
+      "producer": "47114020726/1/H060-L2-fixed-from-i1-a0-30-60/15734473401/5ecd18693e34682e9e417d53eb87a47398776faf5742ea4504a51269279fa821",
+      "manifest_sha256": "2c500cbfa45dcc5e92f0482399e8a9790816a31bfea2b4af4e25f3e47bb2c2c3",
+      "producer_commit": "901854f041e1de98959391078257000ba3806681",
+      "case": "H060-L2-fixed-from-i1-a0-30-60"
+    },
+    {
+      "producer": "47114020726/1/H060-L2-fixed-from-i1-a45-90/15739156202/9894b93aae1c49d96be9198df64d94d6b4307b777b538e0f72a2d0fc9d6020d1",
+      "manifest_sha256": "f193ef1aec8665f5090b075593080bfd43bd327e04b784274564b5a8527244c4",
+      "producer_commit": "901854f041e1de98959391078257000ba3806681",
+      "case": "H060-L2-fixed-from-i1-a45-90"
+    },
+    {
+      "producer": "47106720222/1/H060-L2-interiors-phase-source-bank-restored/15726146314/e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+      "manifest_sha256": "af2d53a575d196adfa006176e0461c0092ad82907c360520da16df7a605cb2ad",
+      "producer_commit": "bbcdbeb25cdf2901a58e8b906116fa2fedcd56ff",
+      "case": "H060-L2-interiors-phase-source-bank-restored"
+    }
+  ]
+}
