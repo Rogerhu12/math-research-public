@@ -1,0 +1,45 @@
+{
+  "fixed-a30-0-to-1": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a30_down_i0",
+      "fixed_a30_down_i1"
+    ],
+    "complete": true
+  },
+  "fixed-a45-0-to-1": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a45_down_i0",
+      "fixed_a45_down_i1"
+    ],
+    "complete": true
+  },
+  "fixed-a60-0-to-1": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a60_down_i0",
+      "fixed_a60_down_i1"
+    ],
+    "complete": true
+  },
+  "fixed-a90-1-to-1": {
+    "original_history": "from-full",
+    "initial": "full90",
+    "points": [
+      "fixed_a90_down_i1"
+    ],
+    "complete": true
+  },
+  "fixed-a0-1-to-1": {
+    "original_history": "from-full",
+    "initial": "natural0",
+    "points": [
+      "fixed_a0_down_i1"
+    ],
+    "complete": true
+  }
+}

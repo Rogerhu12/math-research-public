@@ -755,6 +755,136 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand80_actual_K16_received": {
+      "receipt": "results/contact_F15_80deg_K12_K16_received_4f20805d.json",
+      "receipt_sha256": "15c1b10b8b21dc186931398c611b5506344857aed021b6190867a1818e1f185b",
+      "producer": {
+        "run": "47096280639",
+        "case": "contact-F15-outgoing80-kp256-K12-to-K16",
+        "source_sha": "eae67ce7f3ac8d071d635bfa90a1abcb99688c82",
+        "job": 144218072809,
+        "worker_sha256": "a45303e6130134850f8bd00e815cb96f9fb876f4a2684dffc35ad3247454d336",
+        "official_sha256": "a8c13c9a7249d67834714e4915a691904b64281659f6c04fbdf5aa3ad0aaed63",
+        "summary_sha256": "7cd106d8d9f531f4db380babd93858736ed7b9675832733ae38c444f93b2bb55",
+        "detailed_sha256": "71c692e658728e80560452dd366414818efadca98d353cc95f20baf01d625c0a",
+        "plan_sha256": "25c6f27bdecacfcedfdb3080391a0806bf10faa420cf1509cc07d21028e2f834",
+        "artifact_id": 15715124889,
+        "zip_bytes": 9668369,
+        "zip_sha256": "873daea37205d55e3c608628a2139a5e34b391aa2f884555d30c4f8b6b28392b"
+      },
+      "actual_x_sha256": "653ee56ea36d6c3a3d5757038ba9a1bdea52ee63e937a5607a5f6459719988a3",
+      "complete_dimension": 825,
+      "full_source_stationarity": true,
+      "spectrum": {
+        "dimension": 825,
+        "classification": "resolved_positive",
+        "active_side_lowest": 0.0013774215114679411,
+        "tolerance": 0.0002,
+        "projected_inf": 1.9622387270601394e-08
+      },
+      "force_torque_faces_and_indentation_adjacent_pass": true,
+      "membrane_energy_relative": 0.216555,
+      "membrane_peak_relative": 0.025646,
+      "all_displacement_physical_gates_pass": false
+    },
+    "H010_F1_actual_registered_Gauss_sampler_rejected": {
+      "receipt": "results/free_shell_H010_registered_F1p875_actual_Gauss_sampler_received_4f20805d.json",
+      "receipt_sha256": "8262682c334fa9892728dbe19909ab12df64689b15f89af31db935c3eef442dd",
+      "run": "47102319913",
+      "job": 144239042208,
+      "source_commit": "0069ce7823bd321014a9d6c940888e9a485f4cce",
+      "raw_output_sha256": "d63d07314e4538ebba22de175ea254f75dac505ad033f1ec561bb4ac1166d57f",
+      "all_native_four_chart_bytes_identical": true,
+      "native_sampler_pass": true,
+      "actual_Gauss_independent_sampler_pass": false,
+      "original_gate": 1e-07,
+      "new_Hessians": 0,
+      "new_equilibria": 0
+    },
+    "H060_L2_L3_same_field_global_angular_peak_received": {
+      "receipt": "results/free_shell_H060_full90_L2_L3_whole_G5_peak_pair_received_4f20805d.json",
+      "receipt_sha256": "e299ff30f2f2225bffab619389a8aa5255716881a7e41325ef7de5855b7a66ad",
+      "run": "47102319913",
+      "job": 144239042247,
+      "source_commit": "0069ce7823bd321014a9d6c940888e9a485f4cce",
+      "raw_output_sha256": "d29e9ab85699c8c1bff7a2dc27f17efcaa1ddefe32179d03d8acef35cff5cb7c",
+      "new_equilibria": 0,
+      "target_nt": 256,
+      "whole_domain_peak_angular_2pct": true,
+      "theta512_required": false,
+      "spatial_comparison": {
+        "mid": {
+          "coarse": 0.001865359948588611,
+          "fine": 0.0018564517408350637,
+          "absolute_difference": 8.908207753547184e-06,
+          "relative_to_fine": 0.0047985129683684215,
+          "passes_2pct": true
+        },
+        "exterior": {
+          "coarse": 0.010075247131844394,
+          "fine": 0.009445305034003672,
+          "absolute_difference": 0.0006299420978407213,
+          "relative_to_fine": 0.06669367432527498,
+          "passes_2pct": false
+        },
+        "interior": {
+          "coarse": 0.009658520289706247,
+          "fine": 0.00954956621047166,
+          "absolute_difference": 0.00010895407923458729,
+          "relative_to_fine": 0.01140932235383768,
+          "passes_2pct": true
+        },
+        "surface": {
+          "coarse": 0.010075247131844394,
+          "fine": 0.00954956621047166,
+          "absolute_difference": 0.0005256809213727339,
+          "relative_to_fine": 0.055047623084312866,
+          "passes_2pct": false
+        }
+      }
+    },
+    "batch35_real_zero_equilibrium_failures_repaired": {
+      "failed_run": 47103963604,
+      "hand_receipt": "results/contact_F15_K20_K24_frozen_angle_repair_4f20805d.json",
+      "hand_receipt_sha256": "3b14df79368893eb854bc12d0c335a3d3de3737cabd95ce5db9ef24527033f9b",
+      "amplitude_receipt": "results/free_shell_H060_L2_segment_bank_interface_failures_4f20805d.json",
+      "amplitude_receipt_sha256": "45ea50632ddefa2f5342c4ec5ee5848e9e728b95f7156f5cc045296830b42319",
+      "failed_jobs": [
+        144244753303,
+        144244753352,
+        144244753244,
+        144244753281
+      ],
+      "new_equilibria_in_all_failed_jobs": 0,
+      "usable_new_partial_fields": 0,
+      "actual_registered_angle_deg": 29.999999999999996,
+      "original_gates_changed": false,
+      "missing_compatible_bank_restored_sha256": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb"
+    },
+    "batch36_actual_hand_successors_source_recovery_and_original_archive": {
+      "request": "parameters/extension_jobs_4f20805d_batch36.json",
+      "request_sha256": "b0b19801e8445ca14212d3941c692ad679fc47bb008ea56adb1c28215f573ac8",
+      "jobs": [
+        "contact-F15-30deg-increasing-K20-to-K24-signed-angle",
+        "contact-F15-30deg-decreasing-K20-to-K24-signed-angle",
+        "contact-F15-outgoing80-kp256-K16-to-K20",
+        "H060-L2-actual-five-fixed-high-amplitude-segments-bank-interface-restored",
+        "H060-L2-actual-amplitude-interiors-and-two-phase-segments-bank-interface-restored",
+        "original-a60-K25-native64-signed-archive-only"
+      ],
+      "accepted_equilibria_repeated": false,
+      "original60_reader_sha256": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa"
+    },
+    "batch36_plan_label_recovery": {
+      "receipt": "results/extension_batch36_case_names_repair_4f20805d.json",
+      "receipt_sha256": "dd0940798e4e7a6e8feda8fdbbf4cd5f307bb7fd26d287fd4c2c9b9470cfe6f8",
+      "request": "parameters/extension_jobs_4f20805d_batch36_names_repaired.json",
+      "request_sha256": "1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000",
+      "failed_run": 47105879060,
+      "actual_new_equilibria": 0,
+      "only_two_case_labels_changed": true,
+      "physical_sources_and_arguments_unchanged": true
+    },
     "hand_actual_K20_both_30_degree_branches_received": {
       "increasing": {
         "receipt": "results/contact_F15_30deg_increasing_K16_K20_received_4f20805d.json",
