@@ -14,7 +14,7 @@ function createProvider(recipe,paths,closure){
  const cap=require("./registered_cap_preview_evaluator.cjs").createCapEvaluator(path.dirname(paths[c.cap_assets_input]),path.dirname(paths[c.polar_primitive_input]));
  const shoulder=read(paths[c.shoulder_input]),field=writer.EXPECTED.shoulder_field_sha256,curve=writer.EXPECTED.canonical_curve;
  if(shoulder.schema!=="HELD10-PAID-SHOULDER-PREVIEW-v1"||shoulder.identity.field!==field||shoulder.identity.canonical!==curve||!f.same(shoulder.physical_end_exact,CUT))throw Error("Another actual shoulder or physical cut");
- if(!recipe.placement||recipe.placement.convention!=="original_equator_zero_translate_north_cap_and_cone_then_reflect_unmarked"||!f.same(recipe.placement.north_cap_cone_z_shift_exact,SHIFT))throw Error("The registered common placement is required");
+ const placement=require("./registered_family_vertical_placement.cjs").bind(recipe.placement,recipe,paths,closure);
  if(f.compare(recipe.exact_flat_radius,cap.data.primitive.true_cuff_bounds[0])>0)throw Error("The claimed fixed cuff exceeds the proved original cuff");
  const definitionPath=paths[recipe.shoulder_cone_seam.definition_input],definition=read(definitionPath);
  if(sha(fs.readFileSync(definitionPath))!==recipe.inputs[recipe.shoulder_cone_seam.definition_input].sha256)throw Error("Changed original bridge definition");
@@ -24,10 +24,10 @@ function createProvider(recipe,paths,closure){
  if(!seam||seam.schema!=="HELD10-ACTUAL-SHOULDER-CONE-PREVIEW-v1"||seam.canonical!==curve||seam.shoulder_field_sha256!==field||
     seam.certificate_id!==recipe.shoulder_cone_seam.certificate_id||!f.same(seam.exact_cut_s,CUT)||
     JSON.stringify(seam.widths_exact)!==JSON.stringify(recipe.shoulder_cone_seam.widths_exact)||
-    seam.exterior_shift_application!=="assembler_once"||!f.same(seam.exterior_shift_exact,SHIFT)||
+    seam.exterior_shift_application!=="assembler_once"||JSON.stringify(seam.exterior_shift_definition)!==JSON.stringify(recipe.placement)||
     seam.delta_definition!=="actual_shoulder_s_jets_minus_original_cone_s_jets_and_registered_position_shift"||
     typeof seam.pointFromRadius!=="function"||typeof seam.pointFromArc!=="function")throw Error("Incomplete or different actual shoulder-cone seam");
- const shoulderByLabel=new Map(shoulder.rings.map(r=>[f.word(...f.rational(r.ell_exact)),r])),shift=f.number(SHIFT),R=require("./sample_registered_shoulder_trial.cjs").rationalHelpers().hex(cap.data.raw.R_hex),Rword=f.word(...R);
+ const shoulderByLabel=new Map(shoulder.rings.map(r=>[f.word(...f.rational(r.ell_exact)),r])),shift=placement.finite_preview_value,R=require("./sample_registered_shoulder_trial.cjs").rationalHelpers().hex(cap.data.raw.R_hex),Rword=f.word(...R);
  const observations={maximum_finite_inverse_residual:0,shoulder_trial_to_true_position_bounds:[],total_floating_vertex_error_bound:null};
  function placed(v){if(!Array.isArray(v)||v.length!==3||v.some(x=>!Number.isFinite(x)))throw Error("Nonfinite component preview");return [v[0],v[1],v[2]+shift];}
  function unmarkedAt(p,u){
@@ -49,8 +49,8 @@ function createProvider(recipe,paths,closure){
  return {identity:{...writer.EXPECTED},exactFlatRadius:recipe.exact_flat_radius,poleHeight:cap.poleHeight+shift,unmarkedAt,
   closure_certificate_sha256:recipe.closure_certificate.sha256,
   previewErrorLedger(){return {schema:"HELD10-COMPONENT-PREVIEW-ERROR-LEDGER-v1",shoulder_identity:shoulder.identity,cap_identity:cap.identity,
-    actual_seam_certificate:seam.certificate_id,exact_cut_s:CUT,exterior_shift_exact:SHIFT,...observations,
+    actual_seam_certificate:seam.certificate_id,exact_cut_s:CUT,vertical_placement:placement,legacy_reference_shift_exact:SHIFT,...observations,
     seam:typeof seam.previewErrorLedger==="function"?seam.previewErrorLedger():null,
-    scope:"The continuous closed surface is defined by its cited original certificates. Mesh coordinates are finite component evaluations. The shoulder trial-to-true bounds do not include floating interpolation, angular inversion, exterior rotation, cap/cone interpolation, or seam evaluation; no uncomputed total vertex error is asserted."};}};
+    scope:"The continuous closed surface is defined by its cited original certificates. Mesh coordinates are finite component evaluations. The shoulder trial-to-true bounds do not include floating interpolation, angular inversion, exterior rotation, cap/cone interpolation, or seam evaluation; the exact mean-shift interval is reported separately, and no uncomputed total vertex error is asserted."};}};
 }
 module.exports={CUT,SHIFT,createProvider};
