@@ -4,8 +4,8 @@
 
 ## 规矩与真实同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 07:56:25 UTC / 57c8969797532c024c77184b04843b10a5728763**。
-私库最近实际终端 pull 为 **2026-12-03 07:56:25 UTC / 30fd67643a8e3820d2f4f8f84cff4faaa77b323e**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 08:14:15 UTC / ce33754fa52adad43be105583e3d9c8cda908abe**。
+私库最近实际终端 pull 为 **2026-12-03 08:14:14 UTC / 9a66a7da1882983e704fe7a5ba11461df4c9f165**；QUEUE本会话2026-12-02进行中。
 根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。新根18/1006f73068c9ed41dfcae933bf0b644e80345f44及私17/ba08d8db8f52656d10e3e9404530e98ed3172807已读diff遵从；global专职代理不分局部。
 ARM47046345625 attempt4私库pull120s超时后已核README不变，0public pull；退避后attempt5/job144099756815成功：07:56:25真partial-clone双pull，public57c8969797532c024c77184b04843b10a5728763/private30fd67643a8e3820d2f4f8f84cff4faaa77b323e，双公README/私README不变、QUEUE本会话进行中，07:56:28已推c3679be7b7a6230a5d8df0b84ba7148695be408a。下一真实pull≤08:56:25 UTC；rerun144099756815。NFF立即pull --rebase再推并每次核README；API不算pull。
 无附加电脑；按根8用小UTF8 API，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；可重算二进制仅artifact不进git。内计时包含于外计时，不相加。
