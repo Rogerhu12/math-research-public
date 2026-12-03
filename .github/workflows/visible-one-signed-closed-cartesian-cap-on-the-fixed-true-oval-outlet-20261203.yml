@@ -56,7 +56,7 @@ jobs:
               b=summary.read_bytes();d=json.loads(b)
               receipt.update(summary_bytes=len(b),summary_sha256=hashlib.sha256(b).hexdigest(),
                   reported_internal_ns=d['elapsed_ns'],status=d['status'],error=d.get('error'),
-                  negative=d['negative'],fits=d['fits'],frozen=d.get('frozen'),
+                  negative=d['negative'],fits=d['fits'],frozen=d.get('frozen'),reference_certificate=d.get('frozen_reference_certificate'),
                   validation=[{k:r[k] for k in ('true_relative_Gram','true_principal_peak','common_polar_jet',
                           'conditional_negative_turn_integral','sampled_restarted_all_angle_sufficient_excess_at_B4',
                           'C2_allocated_same_map_junction','true_GW_outlet_six_trace_discrepancies','checkpoint')} for r in d['fixed']])
