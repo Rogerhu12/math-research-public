@@ -486,3 +486,7 @@
 - [完整compact镜腰到固定小盘的厚度目标不可能](results/R938-the-true-compact-mirror-waist-cannot-reach-its-small-spindle-with-the-original-long-negative-turn.md)：任意C²镜实现而非某条自然肩，负Gauss前缀迫真实向外转，剩余材料弧长在一个斜方向上的最优三维位移仍不够。需>1.413、允许<1.402。原.30/.32及新.275/.299均排，第一.10自由不救。真极端与局部宏引理不受影响，继续选择新完整输入。
 
 - [一个正隐式长度根使全周向Gram与双真轴二jet精确成立](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)：统一严格弦图、固定短端领、非零Δ、Lλ正界给同一C²实体图，真弧长u使Guu=p²。给λ两阶导、全六jet、两剩强场及其真实变分，端反射和单盘接入，附完整Gram谱公式。仍须真正求解两场与全嵌入/法管。
+
+### 2026-12-03：共同正时钟可线性控制两条真实Gauss镜轴的全部位置矩
+
+[完整构造](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)。选β、两正增益g_j，写dt=λdx，则p_t=sinβ、θ_j′=g_jβ′、ℓ_j=cosβ/(pg_j)、n_j=−g_jβ_x/λ，精确同满足ℓ_j n_j=−p_tt/p；两角端约束之外，双轴四位置/p/时长六矩对λ线性。内支撑六光滑bump给显式精确校正，正性/曲率/包络球严格裕量有扰动界，满秩条件局部稠密；不保证指定目标在正锥内。真flat ℓ径向高jet由实际m_u传入。另新腰R=.31,b=.21严格A−B>.93=3R；厚闭面若实现即有材比>.3。纬线/经线两端曲率支持不等式用于真实必要筛查，非全曲面存在结论。
