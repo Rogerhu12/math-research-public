@@ -5,7 +5,7 @@
   "stage": "progress",
   "at_utc": "2026-12-03T05:45:31.815554+00:00",
   "status": "running",
-  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {
     "progress.json": "fe6a92b7cec34892fd1e7089a11c4fd141fe995465dfad5aee56e18b303fbc67",
     "resume_inputs.json": "fbe0fca769a46f68548afdfbcbc6626b747214e55e6f950a66b3d038ee359dc1",
@@ -20,5 +20,7 @@
     "resume_inputs.json",
     "sections.json",
     "seed_from_A.json"
-  ]
+  ],
+  "root_rules_changed": true,
+  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
