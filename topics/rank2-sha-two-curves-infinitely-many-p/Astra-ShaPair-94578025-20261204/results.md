@@ -29,3 +29,5 @@
   [R9 补充：同一全局向量、全好素与逐权乘积预算](results/R9-supplement-one-global-vector-and-weighted-product-denominators.md)。在原代数坐标逐系数强逼近得到一个固定有限向量，全好位同时实现共同分母并保留原首壳等价；逐权分母之积及任意互异Taylor行的同一子式均有次二次额外预算。真后段非零与固定p小角盘由文内构造支付；未支付移动素数总和及同一子式的另一半阶乘基线。
 
 - **R10（已证明，中间结果）**：[原联合惰素块的准确第一次Bockstein](results/R10-the-exact-first-bockstein-of-the-original-joint-inert-block.md)。用真实进位公式和两原核中的整列组合，证明R7四维余核的第一次Bockstein满射；增广及真正positive-row联合块的整余核均恰(O/p)^4，四个非单位Smith指数全为1，完全不依赖bad。尚未给单曲线固定大子式的上界。
+
+- **R11（已证明，中间结果）**：[真实几何局部基与归一原mixed族](results/R11-integral-geometric-basis-and-the-normalized-original-mixed-family.md)。在整个原局部整格上支付任意j的j!，得到U_d(Z)属于(pZ)^{s_d}的限制解析族；所有正整数值的绝对收敛Hecke乘积非零，故原深读数斜率e_d有限且≥s_d。尚未证明其中一个e_d在无穷p至多3。

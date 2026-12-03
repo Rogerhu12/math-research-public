@@ -29,3 +29,5 @@
 - 2026-12-04（台北）：R9推3f92394。R10根审一重进位展开、Wilson符号、三个边带的真核输入、Y截断与四阶滤过，实际第一次Bockstein满射。联合p²整余核恰p⁴长度，每个非单位指数1；删人工行的integral class在p倍余核故为零。该明确排错不涉及单曲线固定minor估价。
 
 - 2026-12-04（台北）：R10推d6dd24c；私库实际pull98313c2f，根规则未变。R9补充根核每completion的同一全深局部解、有限支持CRT和Minkowski代表、DP逆坐标与全素界；逐权分母乘积/Cauchy–Binet免除重复分母，Boolean齐次扰动固定真实后段非零。用原PF Wronskian在Banach代数直接构造小角盘，未以未刊Lo定理替代证明。仍欠同一子式移动p及split factorial账。
+
+- 2026-12-04（台北）：R9补充推c4ddc95。R11经根与global双审：通过原有限Taylor行构造几何Coleman基，核KS对一般sum-zero除子的整性、H0完整相位、外部eω投影；Θ展开使整个原格支付j!，真usual finite-line再给一阶。原Hecke Euler乘积只证有限精确深斜率，不冒充其横向上界。ordinary同一A800 Mellin/first-shell桥仍审核，尤其有限角的非满tame失支。
