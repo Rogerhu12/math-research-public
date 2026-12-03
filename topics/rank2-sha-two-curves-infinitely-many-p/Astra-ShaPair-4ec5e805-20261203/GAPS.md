@@ -208,3 +208,7 @@ $$
 本轮后准确剩余可选为：无穷惰 $p$ 上两个具名原 Cauchy 平均至少一非零。BKO 整函数非零不保证其二阶项非零；#14 R28 的另一个 CM 型 Katz 值、#16 R16 的混合高度线性独立、双方原交叉单位的非零，均须先有真正连接才可用于该命题。未证明 G0。
 
 #16 R17（ceeab22f64d731f11546d9f732c84b9f3a89e42f）全文已读，给同一原 U 的具体指数 −15360、h(-30003)=40、h(120012)=8 及真正全函数平移恒等式；本会话 R15 的符号与类数公式一致。最新文献去重及 WXX/FW/Kato 范围审计见本轮两份 literature notes。
+
+## R17及本轮交叉审计
+
+R17给原U在真实Artin–Tate整格中的ac Bockstein，非零素集准确为(-30003/p)=+1；R18实际两目标张量的一阶连接是±2β。仍欠两原global低jet同零⇒该U提升的相对类，故没有原Sha上界。较宽global k≤2入口继续保留。#14R30/R31、#16R18/R19及正确素数交集详见 notes/GAPS-supplement-r16-cauchy-nonvanishing.md；六指数已刊工具和原对象不匹配处详见 notes/literature-six-exponentials-original-regulators.md。三个主节点未完成。

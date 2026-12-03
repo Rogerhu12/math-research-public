@@ -55,20 +55,14 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
 
 
-## 最新同步与下一块
+## 最新同步与当前工作
 
-多次中断后，显式 /tmp 工作目录已恢复。两库重新浅部分克隆，恢复终端提交；R7曾按根8/17以小文本API发表，其余已发表结果均在远端。私库真实pull读点6140572eaf2286001b933f4c4d34798c60fa9f8b（2026-12-03 17:10台北开始的本轮pull），根blob f91824ac60d4bc6180e9920d249caacfde83f714 未变。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
+私库真实 pull 读点 04866b545ff5d461c958f9a52e13df31aed569b3（2026-12-03 17:58台北开始），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：cf142f1f5d31d2116dc0f668f3057f3062ef9129；根与题面差异为空。
+- 最新公库实际 pull / README 读点：ae5d6d4883df351b9574925e21040c19eab80a2d；根与题面差异为空。
 
-后续集中三项替代入口：(a) cofinite全深度失败的全球矛盾；(b) 原迹或rank0辅助B的whole λ核增长上界，惰素原范数费用已由私库R2025付成floor(h/2)；(c) 原signed低jet的非零固定点互反律。#16已付固定曲面原迹，#14 R12已证generic曲率非零，故不再把这两处列成待补接口。原single-disk负权积分与完整正权beta尾已由R12付清；当前核原单辅助素数Robert导数的跨p非零，普通支核真实Kato类在(S)处原始性；不能将已知MW非退化块当作全Selmer上界。
+保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2的有限见证已可复用，跨p非零未付。母题R1067 §99/102/103已登记global一次类⇔原Rubin二阶、PT读数及更宽global k≤2充分条件；原对象j=0，本文需逐项本题整比较后使用。R16已付两Gaussian原平均到完整usual群，不再补任意local column的几何实现。R16辅助平滑按母题§100纠为q²+q，旧式不影响单位性。
 
-私库 R2032 已发表且读全文：原通常主部有限 iff 某层 actual aug Fitt2 非零；惰素预算每层自动满足，跨p非零仍未证。新节点与#14 R17见 notes/GAPS-supplement-r2032-r17.md。
+R17新增原交叉U的整全局ac障碍β=s cup κU：非零 iff (-30003/p)=+1，密度1/2；全局H²整等于当地Zp，β子格指数p^(v(log U)−1)，并覆盖#16 R18密度1/8普通集合。在实际两目标变形的张量因子中，U firstlift障碍是±2β。仍缺两原global低jet同零⇒U可lift的具体相对连接，未声称usual上界。
 
-最新全局增量：#14 R18–R20已付共同节点及保整格Hankel转移，但额外保证增益只有O(n)；私库R2031未给本题CM原非零。指定来源新作者稿审计可直接复用，见两份0830增量notes。
-
-本轮文献增量：Sano相关四篇2026预印本的范围和BSS II正式出版状态，详见 notes/literature-sano-20261203.md；未将新插值等式或全系统原始性当作指定低阶分量非零。
-
-最新协作输入：R16已将#14 R27的原中央Cauchy平均接到整个通常Selmer；参考整线和全部周期抵消已付，当前须证明两平均在无穷惰p不同时零。#16 R17（ceeab22f）独立给同一原交叉U=ε^(−15360)，类数40、8；其全函数传播仍不把乘积角色换成原低jet。#14 R28的另一CM型Katz非零未识别为原I。新稿WXX/FW的适用与母题先例详见 notes/literature-central-mixed-weight-bridge-audit.md。
-
-R16辅助平滑因子已按母题R1067 §100更正为q²+q；旧q²+q^(−1)同为模p的2，结论不变。该文件§99/102/103的原global前两jet和PT身份已读，k≤2亦足够通常有限，作为比Iθ非零更宽的已登记入口保留。
+最新协作已读：#14 R30固定Stark尖点functional和R31原native角柱/Cauchy留数完整重构；两者测度有界性不同，原CM均值非零未证。#16 R18真balanced类D²=u F219^ιF137、R19第二CM支ordinary nonlifting（75a43ed）已读。R18素数集是R16四mixed高度集合的子集；仅六项Stark+height的另一个密度1/64子集与其不交，旧误述已校正。R19排除Qbar系数MW组合提升，并未排除任意Cp组合，也未界Sha。母题E225真实六指数reader属Q(ω)另一rank4 Rankin；不能用R18跨源顶替其global箭头。详细全局清单及文献接口见notes本轮增量。
