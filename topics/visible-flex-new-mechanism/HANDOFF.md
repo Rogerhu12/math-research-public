@@ -4,8 +4,8 @@
 
 ## 规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 21:49:34 UTC / 9a3673e09dc98daeb4d308e99d8c7fc6227904bf**。
-私库最近实际终端 pull 为 **2026-12-03 21:49:34 UTC / e438d3d6221077cda674fca4afb732eacaa18c30**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 22:35:36 UTC / 769e73f2da8dca4a441b2e77ceac110c797fffc9**。
+私库最近实际终端 pull 为 **2026-12-03 22:35:35 UTC / 9d92a8962df5f7d994a4d30450750b56d2412715**；QUEUE本会话/2026-12-02进行中。
 native第20次47090535734/job144627157573成功：公先21:49:27，私/公末21:49:34，push21:49:36/35f348c3ec2b71c1b10f8c4f3bd52e687337c698；art15774803969/748/a4467ea16f114f270810d89e0fdc0f033a9bfdb9f0ad0a5c6a46ce02272fcc0e。下一真实pull≤22:49:34 UTC，rerun144627157573。
 第19、20次为API原子ref失败后立即实际pull/rebase、成功push；无force，未应用原子commit不用于科学。
 已读根/题至9a3673e09dc98daeb4d308e99d8c7fc6227904bf，20次后再次独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均无变；QUEUE c684d418a8cdb981e1e00e8421995649bee55f25本会话正确。每次pull含NFF后均查双README，有变只读差异并执行。NFF立即pull --rebase再推循环；API不算pull。
