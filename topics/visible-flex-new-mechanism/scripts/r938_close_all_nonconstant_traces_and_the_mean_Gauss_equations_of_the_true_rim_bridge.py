@@ -227,11 +227,14 @@ class Bridge:
                     self.fs.append((k,region,parity))
         self.quad=self.end_polynomial()
 
-    def candidate_fields(self,z,full=False):
+    def nonzero(self,z):
         d=self.low.astype(complex)
         for zi,(j,a) in zip(z,self.columns,strict=True):
             if zi:d[:,:,j]+=zi*a
-        L,B,N=d
+        return d
+
+    def candidate_fields(self,z,full=False):
+        L,B,N=self.nonzero(z)
         Lb,Bb,Nb=self.low
         mean=self.bmean+.5*((abs(B)**2-Bb**2)/self.p[:,None]**3-(L*N.conj()).real+Lb*Nb).sum(axis=1)
         w=self.L0**2+2*integrals(self.y,self.v*self.speed*mean)
@@ -312,7 +315,7 @@ class Work:
         self.radw/=np.linalg.norm(self.radw)
         self.n=n
 
-    def residual(self,z):
+    def work_field(self,z):
         m=self.m
         w,mean=m.candidate_fields(z)
         if w.min()<=1e-9:
@@ -328,10 +331,40 @@ class Work:
         l+=(delta[0]@self.phi).real/m.p[Y,None]
         B+=(1j*delta[1]@self.phi).real/m.p[Y,None]**2
         n+=(delta[2]@self.phi).real
-        E=l*n-B*B+(m.acc[Y]/m.p[Y])[:,None]
+        return w,mean,l,B,n
+
+    def residual(self,z):
+        m=self.m;state=self.work_field(z)
+        if state is None:return None
+        w,mean,l,B,n=state
+        E=l*n-B*B+(m.acc[self.Y]/m.p[self.Y])[:,None]
         lo,hi=spectrum(l,B,n)
         weight=self.radw[:,None]/np.sqrt(self.n)
         return np.r_[ (E*weight).ravel(),(.16*np.maximum(0,np.maximum(abs(lo),abs(hi))-3.4)*weight).ravel() ]
+
+    def jacobian(self,z):
+        m=self.m;Y=self.Y
+        w,mean,l,mix,n=self.work_field(z)
+        L,B,N=m.nonzero(z)
+        L0=np.sqrt(w)
+        d=(l-n)/2;rad=np.hypot(d,mix);lo,hi=spectrum(l,mix,n)
+        peak=np.maximum(abs(lo),abs(hi))
+        weight=self.radw[:,None]/np.sqrt(self.n)
+        rows=[]
+        for j,(dl,db,dn) in m.columns:
+            dmean=(B[:,j]*db.conj()).real/m.p**3-.5*(dl*N[:,j].conj()+L[:,j]*dn.conj()).real
+            dmeanL=integrals(m.y,m.v*m.speed*dmean)/L0
+            dmeanN=(dmean-mean*dmeanL/L0)/L0
+            phase=self.phi[j,None,:]
+            aa=((dl[Y,None]*phase).real+dmeanL[Y,None])/m.p[Y,None]
+            bb=(1j*db[Y,None]*phase).real/m.p[Y,None]**2
+            cc=(dn[Y,None]*phase).real+dmeanN[Y,None]
+            de=n*aa+l*cc-2*mix*bb
+            dr=np.divide(d*(aa-cc)/2+mix*bb,rad,out=np.zeros_like(rad),where=rad>1e-12)
+            dc=(aa+cc)/2
+            dp=np.where(abs(lo)>abs(hi),np.sign(lo)*(dc-dr),np.sign(hi)*(dc+dr))
+            rows.append(np.r_[(de*weight).ravel(),(.16*(peak>3.4)*dp*weight).ravel()])
+        return np.column_stack(rows)
 
 
 def optimize(m,work,start):
@@ -344,19 +377,23 @@ def optimize(m,work,start):
             log.append(dict(stop='scalar root is singular'));break
         # QR gives a reproducible tangent basis to the complete scalar quadric.
         Q=np.linalg.qr(grad[:,None],mode='complete')[0][:,1:]
-        J=[];vectors=[]
-        for d in Q.T:
+        J=work.jacobian(z)@Q
+        check=None
+        if it==0 and Q.shape[1]:
+            d=Q[:,0]
             zp,zm=(project(m.quad,z+pm*step*d) for pm in (1,-1))
-            if zp is None or zm is None:continue
-            rp,rm=work.residual(zp),work.residual(zm)
-            if rp is not None and rm is not None:
-                vectors.append(d);J.append((rp-rm)/(2*step))
-        if not J:
-            log.append(dict(stop='no positive two-sided tangent evaluation'));break
-        J=np.column_stack(J);jj=np.linalg.norm(J,axis=0)
+            if zp is not None and zm is not None:
+                rp,rm=work.residual(zp),work.residual(zm)
+                if rp is not None and rm is not None:
+                    fd=(rp-rm)/(2*step)
+                    half=len(fd)//2
+                    check=dict(Gauss_relative=np.linalg.norm(fd[:half]-J[:half,0])/max(1,np.linalg.norm(fd[:half])),
+                               all_relative=np.linalg.norm(fd-J[:,0])/max(1,np.linalg.norm(fd)))
+                    if check['Gauss_relative']>2e-4:raise ArithmeticError('actual tangent Gauss Jacobian mismatch')
+        jj=np.linalg.norm(J,axis=0)
         S=1/np.maximum(jj,.005);JS=J*S
         dt=-np.linalg.solve(JS.T@JS+cfg['damping']**2*np.eye(len(S)),JS.T@r)*S
-        direction=dt@np.array(vectors)
+        direction=Q@dt
         direction/=max(1,np.linalg.norm(direction)/cfg['step_norm'])
         trials=[];best=z;val=np.linalg.norm(r)
         for h in (1.,.5,.25,.125):
@@ -367,7 +404,7 @@ def optimize(m,work,start):
             score=np.linalg.norm(rr)
             trials.append(dict(h=h,score=score,endpoint=quadratic(m.quad,q)))
             if score<val-1e-8:best=q;val=score
-        log.append(dict(i=it,before=np.linalg.norm(r),after=val,trials=trials,used_directions=len(vectors)))
+        log.append(dict(i=it,before=np.linalg.norm(r),after=val,trials=trials,used_directions=Q.shape[1],Jacobian_check=check))
         if best is z:break
         z=best
     return z,log
