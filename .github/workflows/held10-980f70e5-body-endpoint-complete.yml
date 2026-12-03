@@ -1,0 +1,206 @@
+name: Complete original body endpoint from paid independent cells
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-body-endpoint-complete.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-complete-body-endpoint-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: e4d6fb43c0e4b11a757d98eb069dabd7238a65c6
+  RULES_READ: e4d6fb43c0e4b11a757d98eb069dabd7238a65c6
+jobs:
+  paid_cells:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the published posterior source
+      run: |
+        set -euo pipefail
+        Q="$RUNNER_TEMP/body-endpoint-source"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-r296
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47077774434
+        artifact-ids: 15703973445
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-original-block
+    - name: Prepare persistent per-cell checkpoints
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-shard-${{ matrix.shard }}"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        mkdir -p "$P/sources"
+        cp "$S/certify_body_primitive_endpoint.cjs" "$S/paid_body_primitive_inputs.cjs" "$S/body_radial_primitive_budget.cjs" "$S/certified_signed_angular_boxes.cjs" "$S/certified_signed_polynomial.cjs" "$S/certify_signed_polynomial_trial.cjs" "$S/scaled_chart_body_residual.cjs" "$S/keep_macro_variable_anisotropy.cjs" "$S/joint_positive_annulus_guard.cjs" "$P/sources/"
+    - name: Actually pull and pay independent cell batch 1
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-shard-${{ matrix.shard }}"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/rules-read-batch-1.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-read-batch-1-time.txt"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-batch-1.json" -- node --max-old-space-size=4096 "$S/certify_body_primitive_endpoint.cjs" shard "$RUNNER_TEMP/paid-r296" "$P" ${{ matrix.shard }} 4 "$RUNNER_TEMP/paid-original-block" 512 80
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-endpoint-shard-${{ matrix.shard }}-stage-1-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-endpoint-shard-${{ matrix.shard }}
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
+    - name: Actually pull and pay independent cell batch 2
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-shard-${{ matrix.shard }}"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/rules-read-batch-2.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-read-batch-2-time.txt"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-batch-2.json" -- node --max-old-space-size=4096 "$S/certify_body_primitive_endpoint.cjs" shard "$RUNNER_TEMP/paid-r296" "$P" ${{ matrix.shard }} 4 "$RUNNER_TEMP/paid-original-block" 512 80
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-endpoint-shard-${{ matrix.shard }}-stage-2-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-endpoint-shard-${{ matrix.shard }}
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
+    - name: Actually pull and pay independent cell batch 3
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-shard-${{ matrix.shard }}"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/rules-read-batch-3.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-read-batch-3-time.txt"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-batch-3.json" -- node --max-old-space-size=4096 "$S/certify_body_primitive_endpoint.cjs" shard "$RUNNER_TEMP/paid-r296" "$P" ${{ matrix.shard }} 4 "$RUNNER_TEMP/paid-original-block" 512 80
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-endpoint-shard-${{ matrix.shard }}-stage-3-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-endpoint-shard-${{ matrix.shard }}
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
+    - name: Actually pull and pay independent cell batch 4
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-shard-${{ matrix.shard }}"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/rules-read-batch-4.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-read-batch-4-time.txt"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic-batch-4.json" -- node --max-old-space-size=4096 "$S/certify_body_primitive_endpoint.cjs" shard "$RUNNER_TEMP/paid-r296" "$P" ${{ matrix.shard }} 4 "$RUNNER_TEMP/paid-original-block" 512 80
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-endpoint-shard-${{ matrix.shard }}-final-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-endpoint-shard-${{ matrix.shard }}
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
+  exact_endpoint_merge:
+    needs: paid_cells
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the published posterior source
+      run: |
+        set -euo pipefail
+        Q="$RUNNER_TEMP/body-endpoint-source"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-r296
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: ${{ github.run_id }}
+        pattern: held10-body-endpoint-shard-*-final-${{ github.run_id }}-${{ github.run_attempt }}
+        merge-multiple: false
+        path: ${{ runner.temp }}/body-endpoint-merge/shards
+    - name: Actually pull, check rules and merge all 1182 exact cells
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-endpoint-merge"
+        S="$RUNNER_TEMP/body-endpoint-source/$TOPIC/scripts/resume_980f70e5"
+        mkdir -p "$P/final"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/final/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/final/rules-read-time.txt"
+        node --max-old-space-size=4096 "$S/certify_body_primitive_endpoint.cjs" merge "$RUNNER_TEMP/paid-r296" "$P/shards" "$P/final" 512 4
+        cp -a "$P/shards" "$P/final/source-rows"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-complete-body-endpoint-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-endpoint-merge/final
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
