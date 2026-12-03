@@ -69,3 +69,5 @@
 - 2026-12-04（台北）：R24/R25已在#52 comment7392455977登记。R25 Hankel补根核真实径向P非恒多项式、0与∞同纤维排除有理性、leading Hankel正常指数的Gram反三角证明及全部π缩放。21:12 UTC私库实际pull至808df540405ae33ad5287a91c497cf99e5086c7d，根差异空；私库index由115MB变为1.2KB sparse index，避免每小时pull临时空间峰值。
 
 - 2026-12-04（台北）：R25 Hankel补推156c5bfbbbcba895a62599bcf11e8775a4619096，已在#52登记。R26根审完整紧fiber u=β的原Gaussian残数与两个不交support、边界极点清除、fractional ideal有限支撑、固定分离张量及每一截断DVR深度的因子秩方向。实际R4转换用同一已缩放无限数组的删除/添列，O(√N)无p/T损失。
+
+- 2026-12-04（台北）：R27根完整核唯一σ临界项、严格反参数与实际torsion的ρ_T分解，后者保S临界因子而非错当overconvergent。digit加权Banach界逐case支付，no-carry原系数矩阵等于偶长path的真实代换；两端digit不折回。真Q_d余核及reference全Smith用同一归一格给出，R4只添删原行列，未称deep总长度已受控。
