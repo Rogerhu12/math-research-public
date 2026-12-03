@@ -1,6 +1,7 @@
 """The scaled turning-angle plateau and one fixed rotating patch on the selected meridian."""
 from functools import lru_cache
 from math import factorial
+from fractions import Fraction
 from types import SimpleNamespace
 import numpy as np
 from scipy.special import expit, roots_legendre
@@ -77,16 +78,49 @@ def jet_product(a,W):
                      p*M+t*U+u*T+tu*X,p*C+2*u*U+uu*X))
 
 
+def exact_germ(original,beta_count):
+    # First nonzero possible power is x^3. The three clamped differences of the
+    # quintic spline give 10*c1/(k1*k2*k3); the additive bump contributes 64*zeta.
+    k=[Fraction(i,beta_count+1) for i in (1,2,3)]
+    c=Fraction.from_float(float(original['controls'][1]))
+    z=Fraction.from_float(float(original['zeta']))
+    return 10*c/(k[0]*k[1]*k[2])+64*z
+
+
+class ProtectedMeridian:
+    """Retain the exact old meridional arclength and the whole receiver after 2a.
+
+    On a positively curved initial germ only, replace p in physical s by a smooth
+    interpolation from the proved scaled quartic. The result defines one new g.
+    """
+    def __init__(self,base,a):
+        self.base,self.a=base,a
+        self.L,self.R,self.P,self.S=base.L,base.R,base.P,base.S
+        self.edges=base.edges
+
+    def __call__(self,x):
+        v,vx,p,d,s=self.base(x);sx=p*d
+        if self.a==0:return v,vx,p,d,s
+        w,w1,w2=bump((s-self.a)/self.a);w1=w1/self.a;w2=w2/self.a**2
+        eps=1/(64*self.R**3)
+        quart=self.R+eps*s**4
+        ds=quart-p;d1=4*eps*s**3+v;d2=12*eps*s**2+vx/sx
+        pp=p+w*ds;ps=-v+w1*ds+w*d1;pss=-vx/sx+w2*ds+2*w1*d1+w*d2
+        if np.any(pp<=0):raise ValueError('Initial replacement exhausted the latitude radius')
+        return -ps,-pss*sx,pp,sx/pp,s
+
+
 class RigidArc:
     """Fix a positive-area orbit patch for the entire quarter shift."""
     def __init__(self,clock,wa):
         self.clock,self.wa=clock,wa
+        base=clock.base
         # Near x=0 all other cutoff terms vanish. Bound the exact finite initial b polynomial.
         cf=np.zeros(7)
-        cf[:6]=[clock.bs(0,nu=j)/factorial(j) for j in range(6)]
-        cf[3:]+=clock.extra*np.array([64.,-192.,192.,-64.])
-        lo=np.exp(clock.logd.min()-abs(clock.z));hi=np.exp(clock.logd.max()+abs(clock.z))
-        w=min(.0625,float(clock.knots[1]))
+        cf[:6]=[base.bs(0,nu=j)/factorial(j) for j in range(6)]
+        cf[3:]+=base.extra*np.array([64.,-192.,192.,-64.])
+        lo=np.exp(base.logd.min()-abs(base.z));hi=np.exp(base.logd.max()+abs(base.z))
+        w=min(.0625,float(base.knots[1]))
         for _ in range(48):
             vbound=np.sum(abs(cf)*w**np.arange(7))
             dbbound=np.sum(np.arange(1,7)*abs(cf[1:])*w**np.arange(6))
@@ -95,6 +129,12 @@ class RigidArc:
             if star*vbound<.35 and radial_bound<2.65:break
             w/=2
         else:raise ValueError('Cannot resolve a positive rotating collar')
+        if clock.a:
+            from scipy.optimize import brentq
+            w=brentq(lambda xx:float(clock(np.array([xx]))[-1][0])-.75*clock.a,0,1)
+            length=float(clock(np.array([w]))[-1][0])
+            vbound=length**3/(16*clock.R**3)
+            radial_bound=star*3*length**2/(16*clock.R**3)
         self.stop=w;self.L=float(clock(np.array([w]))[-1][0])
         self.info=dict(stop_x=w,stop_s=self.L,core_s=self.L/2,core_angular_halfwidth=.81,
             angular_fade=.05,star=star,angle_extent=.09*star,meridian_slope_bound=star*vbound,
@@ -105,8 +145,14 @@ class RigidArc:
         self.zprefix=np.r_[0.,np.cumsum(self.increment(self.edges[:-1],self.edges[1:]))]
 
     def increment(self,a,b):
-        c=self.clock;x=c.nodes(np.asarray(a),np.asarray(b));v,d,f=c.integrands(x)
-        return np.sum(c.weights(a,b)*c.p_at(x)*d*np.exp(c.z*f)*np.sqrt(1-(star*v)**2),axis=-1)
+        c=self.clock;base=c.base;x=base.nodes(np.asarray(a),np.asarray(b))
+        if c.a:
+            # Here s is inside the quartic. Its slope is an explicit polynomial in s.
+            _,_,_,_,sa=base(np.asarray(a));_,_,_,_,sb=base(np.asarray(b))
+            sd=base.nodes(sa,sb);v=-sd**3/(16*c.R**3)
+            return np.sum(base.weights(sa,sb)*np.sqrt(1-(star*v)**2),axis=-1)
+        v,d,f=base.integrands(x)
+        return np.sum(base.weights(a,b)*base.p_at(x)*d*np.exp(base.z*f)*np.sqrt(1-(star*v)**2),axis=-1)
 
     def data(self,x,s,u):
         c=self.clock
