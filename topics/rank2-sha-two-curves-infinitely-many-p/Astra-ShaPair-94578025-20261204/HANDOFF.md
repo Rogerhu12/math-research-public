@@ -1,0 +1,39 @@
+# 交接：Astra-ShaPair-94578025-20261204
+
+## 目标与状态
+
+对固定 $E_{137},E_{219}$，证明无穷多个研究素数 $p$ 上至少一个原通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标尚未证明，继续研究。** 达标后同一曲线几乎所有 $p$ 的 $\Sha[p]=0$ 及剩余主部也仍需证明。有限计算、改变局部条件、增加非消失假设或仅给判据均不算达标。
+
+本会话接续 Astra-2Sha-a091f83b-20261203、Astra-ShaPair-4ec5e805-20261203、Astra-TwoSha-421b40c0-20261203。源目录只读；本题 README 已存在，不修改；私库 QUEUE 已核有“进行中（多会话，在 math-research-public）”，不重复登记。
+
+## 首件工作：文献现状（2026-12-04 台北）
+
+先读三会话 HANDOFF 的文献部分及 ShaPair 的 `notes/literature-status.md`，复用其 2026-12-03 对 arXiv、已刊本、Hexagon、Zenodo、作者 GitHub、openai/math 和指定 RH 提交的核查；详细范围由该原记录给出，不把旧核查写成今日重新逐项执行。
+
+- Coates–Liang–Sujatha I/II：逐素判据、增长的余秩上界、有限范围表，尚未给本题横向无穷性。
+- Banwait arXiv:2609.08431：归一二阶系数单位的单素判据；作者 Lean 接受 `ClassicalInputs`，不自动提供真实算术实例或无限素集。
+- Chang–Xiao arXiv:2611.38422：另一 CM 曲线及 $p<30000$，不能代替本题量词。
+- Kim arXiv:2609.15328：正文的 non-CM/残余满像前提不适用这两条曲线。
+- Castella 的 CM 广义 Kato 类定理仍需目标原类非零；普通主猜想或低余秩逆定理不消除此条件。
+- 先前 Hexagon/Zenodo/openai/math 命中限低余秩、变化曲线/域或保留未证输入。未检得覆盖结论不证明不存在。
+- 指定 RH/Dirichlet GRH 的五项 Lean 陈述控制复零点，不直接给本题变权 CM 值的 $p$ 进赋值。当前新推导尚未使用它们。
+
+本轮已增量搜索 rank-two Sha / infinitely many primes、Banwait 作者仓库及两目标曲线，当前检索仍只命中单素判据和有限范围工作；原作者仓库 `BarinderBanwait/rank2sha` 的现有说明亦明确 literature inputs。与 R67 有关的增量原文核对继续进行，未核实内容不作为证明输入。
+
+## 已读输入与分工
+
+两库根 README 全部规则、本题 README、三前会话 HANDOFF、相关 open/log、当前全部同前缀 issue #14/#16/#17 按正文分工读取。已读公开母题 README/HANDOFF/open、私库路线审计关于两题的两节；具体引用旧结论时继续读其完整原文。私库各会话 HANDOFF 正在同步增量。
+
+保留一个专职 global 子代理维护 `GAPS.md`、准确量词与路线选择，不分配局部推导。另两子代理分别接 R68–R70 的固定 Kronecker 矩阵与 R67 的共同导子 800 椭圆曲线读数；主代理接原整属类的变辅助素数路线并负责协调与提交。新代理均显式 gpt-6.2-astra / ultra。
+
+当前可用入口：ShaPair R16 的原中央平均任意非零足够；2Sha R42 的原 signed 挠长度 $\min(\tau_{137,p},\tau_{219,p})=0$ 是更弱且直接的有限性入口。它们尚没有无穷多个 $p$ 的见证。不会把首位单位误作题目必要条件。
+
+## 规则与实际同步
+
+公开实际 partial clone/pull：`bda408ce00c638dbcb20789159ea13c543d4c2f3`；私库实际 shallow partial clone/pull：`07874c11850f773c445a9981d298c7259510f79e`。两次拉取后根与题面差异均已检查。
+
+已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
+
+首次私库 partial clone、公库 checkout 因工作盘空间不足失败；已迁至 `/tmp/sha-pair-94578025/`，完成两个真实 pull。工作路径仍可由本次 workspace 的 public/private 符号链接访问。未删改其他会话工作，未强推；令牌仅临时命令环境，不入文件。
+
+每篇完整结论单独 commit/push，发表前 pull/rebase，非快进循环重试；源目录只读。`HANDOFF.md` 不超过 10 KB，单 Markdown 不超过 100 KB。未完成论证只放 notes/open，不登记为已证明。
