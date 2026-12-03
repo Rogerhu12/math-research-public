@@ -1,0 +1,48 @@
+{
+  "C_mm": 4.348111406381265,
+  "S_mm": 0.0,
+  "adjacent_eigenvalue_2pct_gate_added": false,
+  "all_feasible_coordinates": 4688,
+  "case": "well30",
+  "complete": false,
+  "control": {
+    "degree": 30,
+    "target_mm": null
+  },
+  "identity": "43bbf0dd2e6264d8570dfcdae8b1f053a6acc1e4d0f9e0824990b627573d788f",
+  "natural_metric_used_as_stability": false,
+  "physical_coordinates": 4695,
+  "schema": "q151-actual-complete-source-tangent-v2",
+  "source_equilibrium_was_previously_verified": true,
+  "source_rule": {
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+    "axes": {
+      "cap": {
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "nodes": 160,
+        "panels": 32,
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      },
+      "shoulder": {
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "nodes": 4275,
+        "panels": 855,
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588,
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      }
+    },
+    "cap_panels": 32,
+    "nt": 128,
+    "order": 5,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "source_aligned": true,
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+  },
+  "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134"
+}

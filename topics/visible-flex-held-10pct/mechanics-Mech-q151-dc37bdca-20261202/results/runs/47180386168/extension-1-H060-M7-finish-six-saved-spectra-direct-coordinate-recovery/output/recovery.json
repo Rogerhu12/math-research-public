@@ -1,0 +1,18 @@
+{
+  "recovery_plan_sha256": "020555fbfbd71659f3fae4e9954648e7d436efef05723f211a69569a6316904e",
+  "recovery_script_sha256": "faf648180edebfc0624580575ed3ffa0be3735241d86933ea71e394841828a81",
+  "recovery_module_sha256": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+  "physical_source_contract": "f0ad17311ad4237741e3801e82126b26698872ca97cbf831644337bd4a12f5cf",
+  "original_physical_code_unchanged": true,
+  "coordinate_map_replaced_only": true,
+  "restoration": {
+    "producer": "47156224346/1/H060-actual-M7-three-complete-deformed-source-sections/15757264817/d85814af0e9419fa4d07d3ce4e4090e365bab03d399c92bebbbf6a62c61b9bb4",
+    "manifest_sha256": "5482f572786860e7ecf655d8e25118806be720fce7e26586618f2a58fdeaea9a",
+    "manifest_git_blob_sha1": "36746e4225a7b367d6b9bfa61861fe97c50f18a5",
+    "archive_receipt_sha256": "5482f572786860e7ecf655d8e25118806be720fce7e26586618f2a58fdeaea9a",
+    "restored_members": 1624,
+    "copied_members": 44,
+    "hardlinked_immutable_arrays": 1580
+  },
+  "all_original_reconstruction_and_spectral_gates_retained": true
+}

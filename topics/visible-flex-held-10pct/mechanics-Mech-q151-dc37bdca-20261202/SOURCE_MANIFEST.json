@@ -755,6 +755,346 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "progress57_actual_receptions": {
+      "batch": 51,
+      "receptions": {
+        "results/contact_H040_soft_i54_actual_source_received_4f20805d.json": {
+          "sha256": "c89b52409052e1ef082bac9aef1a47961ed6bd7ccfe1033f6b514f5f8b03c7fb",
+          "source": {
+            "job": 144475538684,
+            "run": "47168598134",
+            "case": "contact-H040-compliant-free-270-actual-amplitude-minimum",
+            "producer": "5079bb469903838e9ebf074cf86feff94d666b07",
+            "worker_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+            "solver_step": "success",
+            "official_receipt_sha256": "1564a71d6eb374948b4a2dfe87a32164f5da38fc5184267813df3fda449cb8bc",
+            "primary_small_summary_sha256": "c691e26f7b9d0779bfac6f9949cfeefccbec2ed56aab3fba0faba0444b8f9ba1",
+            "producer_plan_sha256": "c911e61af4dbbbbfc40c6cbf13d1af53f65761b63e075faec490528cdab1fd81",
+            "artifact": 15760580172,
+            "archive_bytes": 6141032,
+            "archive_sha256": "8ecf47d1fd852b05613d87ba12882173c0556b9c35a7a3ffed24655f0607cdc8"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/contact_material_moments_synthetic_4f20805d.json": {
+          "sha256": "8afabece4222847d580fe3c89ab9e7c3537c7a69cb8520f88c68bedf3a4954a4",
+          "source": null,
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a60_K65_actual_lower_side_received_4f20805d.json": {
+          "sha256": "82a754de608b4690643a98ff7a46b5478164e2d73d99e5a782631a2e1c84cb60",
+          "source": {
+            "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-lower-one-percent",
+            "run": 47161130215,
+            "job": 144448674484,
+            "artifact": 15760811831,
+            "archive_bytes": 435406959,
+            "archive_sha256": "7caac76446c1f2e47519e537c04b758f485047860db5e5761798475c9331140e",
+            "manifest_bytes": 252628,
+            "manifest_git_blob_sha1": "933f65a0e7b92c3c636d39b5f5cb2a0b08a43326",
+            "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+            "wall_results_sha256": "66f765f7d06c70b28ff90842cd50c6b150a0bc1dffd62463123e68c9343f5234",
+            "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+            "degree": 60,
+            "K": 65,
+            "kind": "bracket",
+            "side": "lower",
+            "result_file": "free_shell_fold_a60_K65_actual_lower_side_received_4f20805d.json"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json": {
+          "sha256": "4f71cacffbbd2a7faebeb55810094ef83bde6beea0414150dcb17a1b7293b40a",
+          "source": {
+            "path": "results/runs/47161130215/extension-1-escape-a90-original64-K65-true-saddle-well-h0p010",
+            "run": 47161130215,
+            "job": 144448674243,
+            "artifact": 15759469371,
+            "archive_bytes": 305866098,
+            "archive_sha256": "cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+            "manifest_bytes": 180216,
+            "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+            "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+            "wall_results_sha256": "b59039aef754275d45402d790598b6ee35a241a79bfabf27605ed906d17425a9",
+            "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+            "degree": 90,
+            "K": 65,
+            "kind": "common_thin_wall",
+            "side": "lower",
+            "result_file": "free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a60_K65_actual_upper_side_received_4f20805d.json": {
+          "sha256": "93afe8102ff4e9b396ddc197f5044ad3adc254f2f2feef033c23049a2df577e6",
+          "source": {
+            "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent",
+            "run": 47161130215,
+            "job": 144448674244,
+            "artifact": 15758362600,
+            "archive_bytes": 434131723,
+            "archive_sha256": "dbea549f27acfd57f13e6c16f6aca5c5b6713aa382283de9299878d9643625c1",
+            "manifest_bytes": 245075,
+            "manifest_git_blob_sha1": "c877a1e98eac2d84fbb1df7c61ab3486dcadc1b1",
+            "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+            "wall_results_sha256": "5f15b2dd312661b6d5fb403c28ef9b6472e9b9d91bc61b6fb4d360102a812434",
+            "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+            "degree": 60,
+            "K": 65,
+            "kind": "bracket",
+            "side": "upper",
+            "result_file": "free_shell_fold_a60_K65_actual_upper_side_received_4f20805d.json"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json": {
+          "sha256": "ec9a585fb36904641562f537507da649c0d363f3313d48a0595be41f8319157d",
+          "source": {
+            "path": "results/runs/47161130215/extension-1-escape-a90-original64-K49-true-saddle-well-h0p010",
+            "run": 47161130215,
+            "job": 144448674612,
+            "artifact": 15760828478,
+            "archive_bytes": 175664364,
+            "archive_sha256": "1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+            "manifest_bytes": 132925,
+            "manifest_git_blob_sha1": "65ed0a4aa3872f822b53a681cbf67898eab9f2fb",
+            "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+            "wall_results_sha256": "bb72dfa491fca0b3429500c5a7e610856116b6243ed3746445ead3e5a8406a36",
+            "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+            "degree": 90,
+            "K": 49,
+            "kind": "common_thin_wall",
+            "side": "lower",
+            "result_file": "free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a90_h010_true_K49_K65_4f20805d.json": {
+          "sha256": "46085f0b2bb776da468034fef923a387b85d1fa8d0af481c332c188c57171686",
+          "source": [
+            {
+              "path": "results/free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json",
+              "K": 49,
+              "sha256": "ec9a585fb36904641562f537507da649c0d363f3313d48a0595be41f8319157d"
+            },
+            {
+              "path": "results/free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json",
+              "K": 65,
+              "sha256": "4f71cacffbbd2a7faebeb55810094ef83bde6beea0414150dcb17a1b7293b40a"
+            }
+          ],
+          "raw_arrays_reopened_here": false
+        },
+        "results/amplitude_M7_six_complete_spectra_coordinate_failure_received_4f20805d.json": {
+          "sha256": "36ad33ef73a97a0817f48287fb569dd1f64ccdc51e8ae2ae033648f24db2ff9b",
+          "source": {
+            "producer": "47156224346/1/H060-actual-M7-three-complete-deformed-source-sections/15757264817/d85814af0e9419fa4d07d3ce4e4090e365bab03d399c92bebbbf6a62c61b9bb4",
+            "source_commit": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+            "manifest": {
+              "bytes": 596234,
+              "git_blob_sha1": "36746e4225a7b367d6b9bfa61861fe97c50f18a5",
+              "metadata_only_received": true,
+              "full_SHA256_to_be_recorded_by_Actions_reader": true
+            },
+            "source_json_sha256": "94794367aac56843b19b910c5a9dfffbb7086d7a73fc4da0f7e3494694c04d0b",
+            "summary_json_sha256": "f294b22b3eb73c42fca2f28724d4145f7877815f650bc3ac7acfcd180b77fc09"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/contact_h080_fixed_sync_full_cycle_received_4f20805d.json": {
+          "sha256": "9a540c65b842e4841a2f417cb7268d0ebc8ae045417953ff2d672c85ef155012",
+          "source": {
+            "run": "47149935428",
+            "case": "contact-h080-fixed-sync-L2-actual88-resume",
+            "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+            "job": 144408446712,
+            "artifact_id": 15761737653,
+            "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+            "zip_bytes": 1424079,
+            "official_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+            "small_output_members": {
+              "contact_held_complete_small.json": {
+                "bytes": 45460,
+                "sha256": "b56c412eafdd30467ed1ee44835d73aa33ce098bdafe39a51fd3f7646d8ec21c"
+              },
+              "contact_held_complete_curve_small.csv": {
+                "bytes": 63956,
+                "sha256": "97bdbf9ce743e6e387540bbd76d2478ddf348d35bd74e540e913aa3fd0211e64"
+              },
+              "held_physical_readback.json": {
+                "bytes": 12223,
+                "sha256": "aa3c2f2f954cbc1e00ce316867d3a41ee22b078359d9f47ad432345bc51af9a4"
+              },
+              "held_physical_loaded.csv": {
+                "bytes": 70941,
+                "sha256": "727a55519252f50864266f777d78c10b6cb1dfa06b8a9cb698f19526a92e6e8f"
+              },
+              "held_physical_release.csv": {
+                "bytes": 5550,
+                "sha256": "0ab47ea2d771ab67bff7427f90d0d364fa22bb5fa73b9b7324cd1dea502622a6"
+              }
+            }
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/contact_h080_fixed_sync_88_to_145_lineage_4f20805d.json": {
+          "sha256": "c710571efde3a40b5d7f1ddfaa69630d29eeaa02ee470b03c5a2e1ef2748c37a",
+          "source": {
+            "run": "47149935428",
+            "case": "contact-h080-fixed-sync-L2-actual88-resume",
+            "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+            "job": 144408446712,
+            "artifact_id": 15761737653,
+            "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+            "zip_bytes": 1424079,
+            "official_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+            "small_output_members": {
+              "contact_held_complete_small.json": {
+                "bytes": 45460,
+                "sha256": "b56c412eafdd30467ed1ee44835d73aa33ce098bdafe39a51fd3f7646d8ec21c"
+              },
+              "contact_held_complete_curve_small.csv": {
+                "bytes": 63956,
+                "sha256": "97bdbf9ce743e6e387540bbd76d2478ddf348d35bd74e540e913aa3fd0211e64"
+              },
+              "held_physical_readback.json": {
+                "bytes": 12223,
+                "sha256": "aa3c2f2f954cbc1e00ce316867d3a41ee22b078359d9f47ad432345bc51af9a4"
+              },
+              "held_physical_loaded.csv": {
+                "bytes": 70941,
+                "sha256": "727a55519252f50864266f777d78c10b6cb1dfa06b8a9cb698f19526a92e6e8f"
+              },
+              "held_physical_release.csv": {
+                "bytes": 5550,
+                "sha256": "0ab47ea2d771ab67bff7427f90d0d364fa22bb5fa73b9b7324cd1dea502622a6"
+              }
+            }
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/contact_H080_compliant_K20_K24_270_received_4f20805d.json": {
+          "sha256": "dd9ba31076ab2038feb18754708b024549f1594ca461cdf132ea96e731afd052",
+          "source": {
+            "run": "47170403207",
+            "case": "contact-H080-compliant-free-270-K20-to-K24",
+            "source_sha": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+            "job": 144481966728,
+            "official_sha256": "d21541ae1f030097d3e1bb7b862d45972bb8020ffbcee1c9756cc767594cf96b",
+            "worker_sha256": "76bbc4f15bb87b79b9ba4e4e7e4d06c26a80e90c4b18b5c325d362596c3a2cf2",
+            "summary_sha256": "f837fa820b96d93961a1abf02f845df4233bc345d4e34f56e83dff262f7ad7cb",
+            "detailed_sha256": "8aea724a99ed4a485c6c9feec33f90db066906b15daeaaa1b86ce6f0fd72a715",
+            "parent_plan_sha256": "5f6cd9aa4a9c6812fafa4e7e70218c22323e9a31cf9ceaa2b999e332099bd2c7",
+            "archive_id": 15761596818,
+            "archive_bytes": 19645838,
+            "archive_sha256": "5fc773612db76c9f6b0752df6485d369f341c0c69e55b6ace0223300e84408ec"
+          },
+          "raw_arrays_reopened_here": false
+        }
+      },
+      "new_equilibria_in_receivers": 0,
+      "complete_native_hand_cases": 16,
+      "native_loaded_count": 2320,
+      "native_released_count": 146,
+      "all_hand_cases_fully_converged": false,
+      "H040_soft_actual_i54": {
+        "force_N": 2.248112734,
+        "amplitude_ratio": 0.7536320452,
+        "source_projected_inf": 2.22325e-08,
+        "finite_lowest_eigenvalue": 0.000777573,
+        "K_axis_qualified": false
+      },
+      "H080_soft_actual_K24": {
+        "force_N": 9.70665752639526,
+        "amplitude_ratio": 0.08151699584249489,
+        "total_potential_J": 0.18570665156625096,
+        "membrane_J": 0.003998339137613268,
+        "bending_J": 0.08717322692502255,
+        "source_projected_inf": 9.443186036053815e-08,
+        "finite_lowest_eigenvalue": 0.0007030423656331998,
+        "force_relative_difference": 0.01129002814903621,
+        "amplitude_relative_difference": 0.1444062065233626,
+        "membrane_relative_difference": 0.26920824289230455,
+        "middle_peak_relative_difference": 0.39444797545259946,
+        "external_peak_relative_difference": 0.08075627822910297,
+        "internal_peak_relative_difference": 0.0805258788543221,
+        "force_axis_passed": true,
+        "amplitude_and_required_surface_space_qualified": false
+      },
+      "H080_fixed_sync_original_cycle": {
+        "loaded": 145,
+        "releases": 10,
+        "continued_loaded_edges": 57,
+        "whole_loop_source_and_space_qualified": false,
+        "sampled_force_N": 22.70904460039565,
+        "sampled_abs_torque_Nm": 0.6514009974349717,
+        "sampled_work_J": 0.0875654353025046,
+        "work_is_accepted_physical_hysteresis": false
+      },
+      "a60_K65_original_plus_minus_1pct": {
+        "center_h_mm": 0.016299967013871635,
+        "both_source_sides_qualified": true,
+        "same_ring_K_h_axis_passed": true,
+        "independent_M_axis_qualified": false
+      },
+      "a90_common_h010_actual_pairs": {
+        "h_mm": 0.01,
+        "K49_barrier_J": 8.260645721240916e-08,
+        "K65_barrier_J": 7.661481371754118e-08,
+        "K49_ratio_to_prescribed": 0.10573932227807081,
+        "K65_ratio_to_prescribed": 0.09806979686978372,
+        "barrier_adjacent_relative_to_fine": 0.07820476490300697,
+        "barrier_space_qualified": false,
+        "both_roots_total_energy_K_axis_qualified": true,
+        "previous_hc_K_gate_reopened": false
+      }
+    },
+    "batch51_actual_successors": {
+      "request": "parameters/extension_jobs_4f20805d_batch51.json",
+      "request_sha256": "bf7c9f4f15fb7d28fc6e2de184ec933f114807fb54f2739ed0b78bfaf07cefe0",
+      "jobs": [
+        "contact-H040-compliant-free-270-K12-to-K16",
+        "contact-H040-compliant-free-actual-force59-surface89",
+        "contact-H020-fixed-return-zero-two-releases-and-torque90",
+        "H060-M7-finish-six-saved-spectra-direct-coordinate-recovery",
+        "fold-source-a60-actual-original48-K65-M5-to-M7",
+        "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+        "escape-a90-original64-K49-h010-to-h005-true-pair",
+        "escape-a90-original64-actual-h010-K65-to-K81"
+      ],
+      "only_actual_signed_parents": true,
+      "no_unreturned_job_claimed_as_qualified": true,
+      "a90_common_wall_compares_actual_h_not_inherited_center_h": true,
+      "ring_observation_new_equilibria": 0,
+      "ring_observation_new_Koiter_integrals": 0
+    },
+    "M7_six_completed_spectrum_coordinate_recovery": {
+      "receipt": "results/amplitude_M7_six_complete_spectra_coordinate_failure_received_4f20805d.json",
+      "receipt_sha256": "36ad33ef73a97a0817f48287fb569dd1f64ccdc51e8ae2ae033648f24db2ff9b",
+      "completed_full_tangents": 6,
+      "completed_all_mode_spectra": 6,
+      "classification_accepted": false,
+      "recovery_plan": "parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json",
+      "recovery_plan_sha256": "020555fbfbd71659f3fae4e9954648e7d436efef05723f211a69569a6316904e",
+      "new_complete_H_blocks_forbidden_before_assembly": true,
+      "new_full_diagonalization_forbidden_before_eigensolve": true,
+      "physical_reconstruction_gate_unchanged": true,
+      "all_section_columns_retained": true,
+      "complete_source_manifest_reopened_via_API": false
+    },
+    "batch51_rules_and_execution": {
+      "README_checked_UTC": "2026-12-03 18:25:36 UTC",
+      "public_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "next_README_check_UTC": "2026-12-03 19:25 UTC",
+      "executor_retry_UTC": "2026-12-03 18:58:11 UTC",
+      "executor_available": false,
+      "next_executor_retry_UTC": "2026-12-03 19:28 UTC",
+      "API_is_git_pull": false,
+      "ordinary_UTF8_under_100000_bytes": true,
+      "REPORT_sections_1_to_10_and_11_7_preserved": true,
+      "free_shell_128_to256_source_angular_axis_separate_from_peak_scans": true
+    },
     "progress56_actual_receptions": {
       "batch": 50,
       "receptions": {

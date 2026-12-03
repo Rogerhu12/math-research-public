@@ -1,0 +1,15 @@
+{
+  "all_modes": true,
+  "binding": {
+    "H0_sha256": "82554dabf24ab2aefd3c3567e38dd9da700df9c47a54f7159c58b0b8b364534f",
+    "H_sha256": "a9cf2277dc57bde5f7ebcfd31bfecb429472372a7f09d3660539f0a7558e71f0",
+    "case": "well30",
+    "dimension": 4688,
+    "identity": "43bbf0dd2e6264d8570dfcdae8b1f053a6acc1e4d0f9e0824990b627573d788f",
+    "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134"
+  },
+  "eigenvalues_sha256": "c3997555d2dd066720ec6f60c7b74f43c4fcd62f84f5ded742067bf1b29d1484",
+  "npz_sha256": "b7ba221de982a925da2773cb5023db94e3ec0ae1d34417c210d264c8aebd3b66",
+  "physical_mode_sha256": "c756664fdd4b4279d75390e796f4a5838b7ed801c5eef2981c5beb8d91628e1a",
+  "saved_before_optional_mode_test": true
+}
