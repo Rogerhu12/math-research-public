@@ -164,3 +164,8 @@
 ### R938：无近壁除法的球内位置坐标
 
 [完整公式与定量内部余量](results/R938-a-Cartesian-ball-chart-without-boundary-division-and-with-a-quantified-interior-reserve.md)：直接控制球参数，零步微分为L[(1+s)I−2xxᵀ]，在球内覆盖全部C²方向；每步全域|z|≤η使球隙至少乘exp(−2asinhη)。全部六导不含1/(1−s)的近壁除法；扩球预算必须同步提高reach要求。root推导、exact独核，回应47101084032实际贴球的病态。
+
+
+### R938：新领上两个冻结场和真正原标物理导数
+
+[完整定义与比较证明](results/R938-two-distinct-frozen-bridge-fields-and-their-comparison-with-the-marked-quartic-Cauchy-collar.md)区分实际B的精确Codazzi原函数L_B与99点Hermite比较场L，支付PPoly二进制微跳、同标真Riemann误差及正交标架Duhamel误差，保真正六导。首个实际47102913066虽完整结束，界尚宽（终ell/m/n误差上界约56.574/3.093/.339），不能充小接缝或完整帽。下一只读已有残差并紧化初始同标比值误差，不重原PDE与已付全格残差。
