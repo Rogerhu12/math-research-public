@@ -25,3 +25,5 @@
 - 2026-12-04（台北）：R6补充推67a9280。R8根审原文Tsuji整PD分裂与零节D_p、整Coleman普遍提升、Hopkins–Gross的真framed变形动作；用实际Gaussian étale isogeny及Kodaira–Spencer次数因子独立证明角色。原有限线先在ordinary base进(p,t^p)，再进p倍PD环，故J≥p也保留一层p。只登记实际matched系数，未将其误作Smith余核。
 
 - 2026-12-04（台北）：R8推b868ded。R9核多角闭群的真实盘作用、二次差分像、prime-power带重数鸽巢及LTE全深项；固定有理sum-of-squares正规化保留原二阶障碍而非提高条件。同一固定解得惰素subquadratic尾，仍未消除split成本。HANDOFF压缩同步措辞并保留每个已核提交号。
+
+- 2026-12-04（台北）：R9推3f92394。R10根审一重进位展开、Wilson符号、三个边带的真核输入、Y截断与四阶滤过，实际第一次Bockstein满射。联合p²整余核恰p⁴长度，每个非单位指数1；删人工行的integral class在p倍余核故为零。该明确排错不涉及单曲线固定minor估价。
