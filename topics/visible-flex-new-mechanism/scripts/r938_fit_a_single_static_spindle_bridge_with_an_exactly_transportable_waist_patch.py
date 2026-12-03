@@ -138,7 +138,8 @@ def selection(clock,patch,wa,caps,controls,opt):
         parent_metrics=parent_disk_read(cap.parent,c.H,opt)
         projected_metrics=prev.disk_data(cap,c.H,opt)
         lower=max(opt['height_floor'],window['H_lower']);upper=min(opt['height_ceiling'],window['H_upper'])
-        trial=[];row=dict(phase=float(q),directional_window=window,allowed=[lower,upper],trials=trial,reference_H=c.H,real_parent=parent_metrics,\n                 projected_disk=projected_metrics,physical_sixjet_projection_envelope=cap.projection_delta)
+        trial=[];row=dict(phase=float(q),directional_window=window,allowed=[lower,upper],trials=trial,reference_H=c.H,real_parent=parent_metrics,
+                 projected_disk=projected_metrics,physical_sixjet_projection_envelope=cap.projection_delta)
         rows.append(row)
         if upper<lower or window['horizontal_excess']>1e-8:continue
         w=prev.phase_weights(q)
@@ -175,11 +176,13 @@ def main():
             if family.design.identity(o.inputs/name)['sha256']!=h:raise ValueError('Unverified '+name)
         opt=cfg['static'];n=ac['design']['beta_controls']
         with np.load(o.inputs/'level-1-independent.npz') as src,np.load(o.inputs/'one-new-material-clock-and-all-branch-controls.npz') as prm:
-            germ=neck.exact_germ(src,n)
+            base=family.metric.FixedMeridian(src,prm,n,16)
+            germ=neck.initial_polynomial(base)[3]
+            ideal=neck.exact_germ(src,n)
             doc['germ']=dict(first_cubic_exact=str(germ),sign=int(np.sign(float(germ))),
+                ideal_uniform_knot_cubic=str(ideal),actual_minus_ideal=str(germ-ideal),
                 first_beta_coefficient=float(src['controls'][1]),archived_zeta=float(src['zeta']))
             save()
-            base=family.metric.FixedMeridian(src,prm,n,16)
         if not germ:raise ValueError('Vanishing cubic: first nonzero order requires a separate exact read')
         a=opt['replacement_halfwidth'] if germ>0 else 0.
         clock=neck.ProtectedMeridian(base,a);wa=neck.Plateau();patch=neck.RigidArc(clock,wa)
