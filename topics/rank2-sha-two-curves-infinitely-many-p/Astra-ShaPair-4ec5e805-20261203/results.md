@@ -7,3 +7,5 @@
 - [R3：E219 权 p 的通常 Selmer 上界](results/R3-e219-weight-p-highest-critical-value-bounds-usual-selmer.md)：独立在 ψ^p 处评价原整方阵，不将权 p² 或仅模 p 的同行误作数值比较；补全固定 Φ3 的惰素数接口。
 
 - [R4：E219/E3 的匹配平方类与原第一分点行](results/R4-e219-e3-matched-central-squareclasses-and-original-row.md)：匹配 −219、−3，导出同一原二次式；以线域和 Hasse 导数给实际 Frobenius 商首位。
+
+- [R5：全部短中央权由一个平方决定](results/R5-all-short-central-weights-determine-one-square.md)：完整控制超几何尾项和整 isogeny 投影；平方多项式刚性排除所有惰素数上的原二项抵消，仍缺首位的无限素数非零。
