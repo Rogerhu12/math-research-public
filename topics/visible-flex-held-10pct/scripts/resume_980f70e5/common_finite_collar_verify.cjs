@@ -114,4 +114,14 @@ function directPoint(field,ix,t){
  }
  return true;
 }
-module.exports={bound,geometry,directPoint,Q,q};
+function exactInner(raw,field,r=q(1283,5000)){
+ const left=knot(field.knots[0]),h=knot(field.knots[1])-left,H=q(h,D0),t=r.sub(q(left,D0)).div(H);
+ if(t.cmp(zero)<0||t.cmp(one)>0)throw Error("Physical radius outside first finite cell");
+ const jet=Array.from({length:3},(_,a)=>Array.from({length:3},(_,d)=>field.axes[a][0][0].map((_,j)=>{
+  const p=hermite(field.axes[a][0].map(s=>s[j]),field.axes[a][1].map(s=>s[j]),h);
+  let value=zero;for(let k=d;k<=5;k++)value=value.add(q(p[k],Jden).mul(q(d===2?k*(k-1):d===1?k:1)).mul(t.pow(k-d)));value=value.div(H.pow(d));
+  if(a<2&&j===0&&d===0)value=value.add(r);if(a<2&&j===0&&d===1)value=value.add(one);if(a===2&&j===0&&d===0)value=value.add(signedHex(raw.z_mean_hex));return value.toString();
+ })));
+ return {exact_radius:r.toString(),stored_left:q(left,D0).toString(),displacement:r.sub(q(left,D0)).toString(),order:"jet[XYZ axis][physical radial derivative 0..2][increasing angular frequency]; x,y odd cosine,sine; z even cosine including zero",jet};
+}
+module.exports={bound,geometry,directPoint,exactInner,Q,q};

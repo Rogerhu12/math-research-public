@@ -13,6 +13,7 @@ function materialProject(x,speed,mu,phase,fft,ks){
 function collect(raw,geo,opts={}){
  const R=hex(raw.R_hex),knots=radii(R,opts.width||.00045),orders=opts.orders||256,modes=opts.modes||224,nodes=opts.nodes||1024,step=opts.step||.000035;
  function sample({r,N,axis,y,theta,qangle,speed,mu,lat,physical}){
+  if(opts.innerOnly && r!==knots.at(-1) && r!==knots.at(-2))return null;
   const [E,q,d]=physical,se=Math.sqrt(E),parity=axis===2?0:1,ks=Array.from({length:1+Math.floor((orders-parity)/2)},(_,k)=>2*k+parity),F=Array.from({length:4},()=>new Float64Array(N));
   for(let j=0;j<N;j++){
    const s=axis<2?theta[j]:0,f=y[j],v=y[N+j],n=-Math.exp(f)/16,L=((n*v)**2+q)/(n*se),t=y[4*N+j],sr=y[3*N+j],w=sr*se;
