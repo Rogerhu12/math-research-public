@@ -109,8 +109,13 @@ def constants(row,y,p,v,pp,q,angle,position,J0,J1):
     if not(c>0 and V<arb('0.36') and J0>0):raise ArithmeticError('True/finite r,s positivity or regularity unresolved')
     M=arb(row['M']);C1=arb(row['max_C']);G=arb(row['grad_sup'])
     du=(arb.pi()/4*(d.exp()*U/(2*J0)+d.expm1())).upper();dx=(J1*du/c).upper()
-    err=(V+G*dx).upper();B0=(((p*q*M)**2+1+(v*C1)**2).sqrt()/J0).upper()
-    db=(d.exp()*V*((p*q)**2+v**2).sqrt()/J0+d.expm1()*B0).upper()
+    # These are upper Euclidean norms. The two material factors both
+    # vanish at the waist. Squaring a centred enclosure can return a
+    # slightly negative lower endpoint and an undefined interval sqrt.
+    # Take directed absolute upper endpoints before squaring.
+    pq=ab(p*q);vv=ab(v)
+    err=(V+G*dx).upper();B0=(((pq*ab(M))**2+1+(vv*ab(C1))**2).sqrt()/J0).upper()
+    db=(d.exp()*V*(pq*pq+vv*vv).sqrt()/J0+d.expm1()*B0).upper()
     dA=(d.exp()*V/J0+C1*d.expm1()/J0).upper()
     k=(angle+arb.pi()*db/2).upper()
     frame=(k+B0*dx).upper()
