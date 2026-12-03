@@ -1,0 +1,84 @@
+name: Append the measured high modes on the identical paid bf82 shoulder
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf82-append-shoulder.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-append-shoulder-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: d797a608febd3e270d0569635d54ef38e3266a38
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  append-original-directions:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Prepare exact original numerical runtimes
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        node --check "$S/export_lobatto_shoulder_tangent.cjs"
+        python -m py_compile "$S/append_paid_lobatto_response.py" "$S/lobatto_full_shoulder_endpoint_tangent.py"
+        python -m pip install numpy scipy
+    - name: Recover the completed original field and every paid local stage matrix
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47032660357'
+        artifact-ids: '15685232279'
+        path: ${{ runner.temp }}/bf82-high-paid
+        merge-multiple: true
+    - name: Pull current rules separately from the immutable computation checkout
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf82-appended-shoulder"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf82-append-rules" HEAD
+        git -C "$RUNNER_TEMP/bf82-append-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf82-append-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf82-append-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf82-append-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/bf82-append-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        python -c 'import json,numpy,scipy,sys; print(json.dumps(dict(python=sys.version,numpy=numpy.__version__,scipy=scipy.__version__)))' > "$P/python-runtime.json"
+    - name: Append only raw modes 74 through 128 on the same original field
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf82-appended-shoulder"
+        python -u "$S/held10_rule_command.py" \
+          --repo "$RUNNER_TEMP/bf82-append-rules" --baseline "$RULES_READ" --topic "$TOPIC" \
+          --record "$P/rules-periodic.json" -- \
+          python -u "$S/append_paid_lobatto_response.py" \
+          --scripts "$S" --paid "$RUNNER_TEMP/bf82-high-paid" --out "$P" \
+          --modes 74,76,78,80,82,84,86,88,90,92,94,96,98,100,102,104,106,108,110,112,114,116,118,120,122,124,126,128
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf82-appended-original-shoulder-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf82-appended-shoulder
+        if-no-files-found: error
+        retention-days: 90
+        compression-level: 0
