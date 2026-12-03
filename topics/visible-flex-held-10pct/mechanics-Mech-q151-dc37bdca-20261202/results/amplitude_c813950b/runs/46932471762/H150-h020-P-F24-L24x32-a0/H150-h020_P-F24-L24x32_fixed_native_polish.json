@@ -1,1 +1,1030 @@
-{"status": "native_correction_in_progress", "iteration": 1, "histories": [[], [], [{"iteration": 0, "step": 1.0, "before_J": 2.626563424426569e-05, "after_J": 2.626563377386681e-05, "before_dual": 3.0184920660924248e-05, "after_dual": 3.4097508656541227e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 5.680837216679348e-05, "after_J": 5.680837153749508e-05, "before_dual": 3.4668958414112105e-05, "after_dual": 3.962721784763706e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 9.735434949914398e-05, "after_J": 9.735434883103923e-05, "before_dual": 3.557360234103243e-05, "after_dual": 4.095818516841751e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.0002051171705951517, "after_J": 0.00020511717003785822, "before_dual": 3.2629732951081286e-05, "after_dual": 3.7525153036534095e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.00034456415429909374, "after_J": 0.0003445641539102992, "before_dual": 2.7540861954903636e-05, "after_dual": 3.1353662732952804e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.0005126801782121365, "after_J": 0.0005126801779482826, "before_dual": 2.3181466373372315e-05, "after_dual": 2.5752943722020064e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.0007076822151711588, "after_J": 0.0007076822149855642, "before_dual": 2.0029622990190815e-05, "after_dual": 2.1336392559664683e-07, "status": "accepted_original_span_descent"}], [], [], [], [], [], [], [], [], [{"iteration": 0, "step": 1.0, "before_J": 0.0007076822151707824, "after_J": 0.0007076822149855633, "before_dual": 2.0010350054842253e-05, "after_dual": 2.1340041751361658e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.0005126801782116095, "after_J": 0.0005126801779482828, "before_dual": 2.3140115368057107e-05, "after_dual": 2.575600274376585e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.0003445641542977242, "after_J": 0.0003445641539102993, "before_dual": 2.7437527220667184e-05, "after_dual": 3.132819853501331e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 0.00020511717059047552, "after_J": 0.00020511717003785762, "before_dual": 3.238051789057044e-05, "after_dual": 3.737715080134933e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 9.735434949935103e-05, "after_J": 9.735434883103921e-05, "before_dual": 3.559078432607817e-05, "after_dual": 4.097310218667574e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 5.680837216678602e-05, "after_J": 5.680837153749517e-05, "before_dual": 3.466868436911133e-05, "after_dual": 3.962692183697965e-07, "status": "accepted_original_span_descent"}], [{"iteration": 0, "step": 1.0, "before_J": 2.6265634244255528e-05, "after_J": 2.626563377386683e-05, "before_dual": 3.0184519119244554e-05, "after_dual": 3.409708164232298e-07, "status": "accepted_original_span_descent"}], [], []], "elapsed_s": 424.7660038471222}
+{
+  "status": "native_correction_finished",
+  "audits": [
+    {
+      "initial_native_energy_J": 9.546773825717202e-30,
+      "final_native_energy_J": 9.546773825717202e-30,
+      "initial_native_dual": 7.075578759603881e-14,
+      "final_native_dual": 7.075578759603881e-14,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 1.0
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 6.851731753984886e-06,
+      "final_native_energy_J": 6.851731753984886e-06,
+      "initial_native_dual": 1.976526989073953e-05,
+      "final_native_dual": 1.976526989073953e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.95
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 2.626563424426569e-05,
+      "final_native_energy_J": 2.626563377386681e-05,
+      "initial_native_dual": 3.0184920660924248e-05,
+      "final_native_dual": 3.4097508656541227e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 2.626563424426569e-05,
+          "after_J": 2.626563377386681e-05,
+          "before_dual": 3.0184920660924248e-05,
+          "after_dual": 3.4097508656541227e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.9
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 5.680837216679348e-05,
+      "final_native_energy_J": 5.680837153749508e-05,
+      "initial_native_dual": 3.4668958414112105e-05,
+      "final_native_dual": 3.962721784763706e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 5.680837216679348e-05,
+          "after_J": 5.680837153749508e-05,
+          "before_dual": 3.4668958414112105e-05,
+          "after_dual": 3.962721784763706e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.85
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 9.735434949914398e-05,
+      "final_native_energy_J": 9.735434883103923e-05,
+      "initial_native_dual": 3.557360234103243e-05,
+      "final_native_dual": 4.095818516841751e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 9.735434949914398e-05,
+          "after_J": 9.735434883103923e-05,
+          "before_dual": 3.557360234103243e-05,
+          "after_dual": 4.095818516841751e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.8
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0002051171705951517,
+      "final_native_energy_J": 0.00020511717003785822,
+      "initial_native_dual": 3.2629732951081286e-05,
+      "final_native_dual": 3.7525153036534095e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0002051171705951517,
+          "after_J": 0.00020511717003785822,
+          "before_dual": 3.2629732951081286e-05,
+          "after_dual": 3.7525153036534095e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.7
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.00034456415429909374,
+      "final_native_energy_J": 0.0003445641539102992,
+      "initial_native_dual": 2.7540861954903636e-05,
+      "final_native_dual": 3.1353662732952804e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.00034456415429909374,
+          "after_J": 0.0003445641539102992,
+          "before_dual": 2.7540861954903636e-05,
+          "after_dual": 3.1353662732952804e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.6
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0005126801782121365,
+      "final_native_energy_J": 0.0005126801779482826,
+      "initial_native_dual": 2.3181466373372315e-05,
+      "final_native_dual": 2.5752943722020064e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0005126801782121365,
+          "after_J": 0.0005126801779482826,
+          "before_dual": 2.3181466373372315e-05,
+          "after_dual": 2.5752943722020064e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.5
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0007076822151711588,
+      "final_native_energy_J": 0.0007076822149855642,
+      "initial_native_dual": 2.0029622990190815e-05,
+      "final_native_dual": 2.1336392559664683e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0007076822151711588,
+          "after_J": 0.0007076822149855642,
+          "before_dual": 2.0029622990190815e-05,
+          "after_dual": 2.1336392559664683e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.4
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0009285530329333146,
+      "final_native_energy_J": 0.0009285530329333146,
+      "initial_native_dual": 1.791316514516281e-05,
+      "final_native_dual": 1.791316514516281e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.3
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0011747508040525476,
+      "final_native_energy_J": 0.0011747508040525476,
+      "initial_native_dual": 1.6518571666660614e-05,
+      "final_native_dual": 1.6518571666660614e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.2
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.001446031775933987,
+      "final_native_energy_J": 0.001446031775933987,
+      "initial_native_dual": 1.560180026016471e-05,
+      "final_native_dual": 1.560180026016471e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.1
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.001742346799073472,
+      "final_native_energy_J": 0.001742346799073472,
+      "initial_native_dual": 1.504606118200334e-05,
+      "final_native_dual": 1.504606118200334e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.0
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0017423467990733666,
+      "final_native_energy_J": 0.0017423467990733666,
+      "initial_native_dual": 1.5032245693004517e-05,
+      "final_native_dual": 1.5032245693004517e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.0
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0014460317759336378,
+      "final_native_energy_J": 0.0014460317759336378,
+      "initial_native_dual": 1.5592116581513803e-05,
+      "final_native_dual": 1.5592116581513803e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.1
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0011747508040522,
+      "final_native_energy_J": 0.0011747508040522,
+      "initial_native_dual": 1.650782298554097e-05,
+      "final_native_dual": 1.650782298554097e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.2
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0009285530329329595,
+      "final_native_energy_J": 0.0009285530329329595,
+      "initial_native_dual": 1.790045684668461e-05,
+      "final_native_dual": 1.790045684668461e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.3
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0007076822151707824,
+      "final_native_energy_J": 0.0007076822149855633,
+      "initial_native_dual": 2.0010350054842253e-05,
+      "final_native_dual": 2.1340041751361658e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0007076822151707824,
+          "after_J": 0.0007076822149855633,
+          "before_dual": 2.0010350054842253e-05,
+          "after_dual": 2.1340041751361658e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.4
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0005126801782116095,
+      "final_native_energy_J": 0.0005126801779482828,
+      "initial_native_dual": 2.3140115368057107e-05,
+      "final_native_dual": 2.575600274376585e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0005126801782116095,
+          "after_J": 0.0005126801779482828,
+          "before_dual": 2.3140115368057107e-05,
+          "after_dual": 2.575600274376585e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.5
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.0003445641542977242,
+      "final_native_energy_J": 0.0003445641539102993,
+      "initial_native_dual": 2.7437527220667184e-05,
+      "final_native_dual": 3.132819853501331e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.0003445641542977242,
+          "after_J": 0.0003445641539102993,
+          "before_dual": 2.7437527220667184e-05,
+          "after_dual": 3.132819853501331e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.6
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 0.00020511717059047552,
+      "final_native_energy_J": 0.00020511717003785762,
+      "initial_native_dual": 3.238051789057044e-05,
+      "final_native_dual": 3.737715080134933e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 0.00020511717059047552,
+          "after_J": 0.00020511717003785762,
+          "before_dual": 3.238051789057044e-05,
+          "after_dual": 3.737715080134933e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.7
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 9.735434949935103e-05,
+      "final_native_energy_J": 9.735434883103921e-05,
+      "initial_native_dual": 3.559078432607817e-05,
+      "final_native_dual": 4.097310218667574e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 9.735434949935103e-05,
+          "after_J": 9.735434883103921e-05,
+          "before_dual": 3.559078432607817e-05,
+          "after_dual": 4.097310218667574e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.8
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 5.680837216678602e-05,
+      "final_native_energy_J": 5.680837153749517e-05,
+      "initial_native_dual": 3.466868436911133e-05,
+      "final_native_dual": 3.962692183697965e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 5.680837216678602e-05,
+          "after_J": 5.680837153749517e-05,
+          "before_dual": 3.466868436911133e-05,
+          "after_dual": 3.962692183697965e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.85
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 2.6265634244255528e-05,
+      "final_native_energy_J": 2.626563377386683e-05,
+      "initial_native_dual": 3.0184519119244554e-05,
+      "final_native_dual": 3.409708164232298e-07,
+      "native_stationarity_pass": true,
+      "history": [
+        {
+          "iteration": 0,
+          "step": 1.0,
+          "before_J": 2.6265634244255528e-05,
+          "after_J": 2.626563377386683e-05,
+          "before_dual": 3.0184519119244554e-05,
+          "after_dual": 3.409708164232298e-07,
+          "status": "accepted_original_span_descent"
+        }
+      ],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.9
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 6.851731753973621e-06,
+      "final_native_energy_J": 6.851731753973621e-06,
+      "initial_native_dual": 1.9764640989338067e-05,
+      "final_native_dual": 1.9764640989338067e-05,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 0.95
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    },
+    {
+      "initial_native_energy_J": 9.3112053637154e-22,
+      "final_native_energy_J": 9.3112053637154e-22,
+      "initial_native_dual": 1.3649377510063795e-09,
+      "final_native_dual": 1.3649377510063795e-09,
+      "native_stationarity_pass": true,
+      "history": [],
+      "controls": {
+        "kind": "fixed",
+        "alpha_deg": 0.0,
+        "fraction": 1.0
+      },
+      "hessian_quadrature_role": "compact tangent for directions; original spans for final inertia",
+      "original_span_energy_acceptance": true,
+      "spatially_converged": false,
+      "critical_tangent_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "hessian_native_gauss_order": 4,
+      "hessian_native_n_angle": 256,
+      "hessian_quadrature_config": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512
+      },
+      "hessian_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "stable_computed_tangent": true
+    }
+  ],
+  "elapsed_s": 4078.302358865738
+}
