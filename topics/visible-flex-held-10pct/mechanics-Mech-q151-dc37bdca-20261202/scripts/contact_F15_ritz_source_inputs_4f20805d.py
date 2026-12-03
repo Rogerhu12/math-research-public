@@ -20,7 +20,7 @@ def load_parents(plan_path, plan_sha, grid_dir):
     run=json.loads(official.read_bytes())
     check(run['run_id']==str(plan['run']) and run['source_sha']==plan['source_sha']
           and run['case']==plan['case'] and run['solver_step']=='success'
-          and run['job']['script']=='contact_F15_source_angular_4f20805d.py'
+          and run['job']['script']=='contact_F15_source_angular_recovery_4f20805d.py'
           and run['script_sha256']==plan['angular_wrapper_sha256'], 'Wrong angular source workflow')
     folder=grid_dir/'F15-signed-angular-parents'
     folder.mkdir(parents=True,exist_ok=True)
@@ -40,7 +40,10 @@ def load_parents(plan_path, plan_sha, grid_dir):
             return b
         pair=json.loads(member('angular_pair_summary.json'))
         check(pair['plan_sha256']==plan['upstream_G5t256_plan_sha256']
-              and pair['driver_sha256']==run['script_sha256'], 'Unexpected pair provenance')
+              and pair['driver_sha256']==run['script_sha256']
+              and pair['strict_physical_driver_sha256']==plan['angular_driver_sha256']
+              and run['outputs']['angular_pair_summary.json']['sha256']==plan['pair_sha256'],
+              'Unexpected recovered strict-pair provenance')
         for direction in ('increasing','decreasing'):
             signed=plan['parents'][direction]
             prefix=direction+'/'

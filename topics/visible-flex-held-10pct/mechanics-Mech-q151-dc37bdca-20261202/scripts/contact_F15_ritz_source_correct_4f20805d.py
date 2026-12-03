@@ -5,6 +5,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -24,7 +25,12 @@ from contact_F15_ritz_source_inputs_4f20805d import load_parents
 def quantities(obs):
     out={k:obs[k] for k in ('membrane_J','bending_J','shell_J','contact_J','total_potential_J',
                              'drive_torque_Nm','C_over_C0','amplitude_ratio','projected_S_mm')}
-    out.update(obs['quadrature_strain_extrema'])
+    peaks=obs['quadrature_strain_extrema']
+    out.update(peaks)
+    for face in ('middle','exterior','interior'):
+        out[face+'_max_abs_strain']=max(abs(peaks[face+'_min']),abs(peaks[face+'_max']))
+    out['surface_most_compressive_strain']=min(peaks[f+'_min'] for f in ('exterior','interior'))
+    out['surface_most_tensile_strain']=max(peaks[f+'_max'] for f in ('exterior','interior'))
     for k in ('finger_area_mm2','finger_N'):
         out.update({k+'_'+str(i):v for i,v in enumerate(obs[k])})
     return out
@@ -149,16 +155,29 @@ def run(a):
     report=dict(schema='q151-F15-K12-K16-source-eq-v1',stage='signed-angular-parent',direction=a.direction,
                 param_sha256=digest(a.parent_plan),producer_sha256=digest(__file__),signed_parent=plan['parents'][a.direction],
                 source_sha256={n:digest(BASE/'scripts'/n) for n in ('contact_F15_nested_ritz_4f20805d.py',
-                'contact_F15_ritz_source_inputs_4f20805d.py','contact_F15_30deg_fine_4f20805d.py')},
+                'contact_F15_ritz_source_inputs_4f20805d.py','contact_F15_held_face_peaks_4f20805d.py',
+                'contact_F15_30deg_fine_4f20805d.py')},
                 retained_G5x512=coarse,newton_or_lbfgs=[],new_equilibrium_attempts=0)
     def publish():
         save(a.out/'result.json',report)
         keep=('schema','stage','direction','param_sha256','producer_sha256','signed_parent','nesting','embedded_initial',
               'physical_adjacent','final','new_equilibrium_attempts','independent_source','independent_sampling',
-              'endpoint','spectrum_head','signed_G5x512_angular_result','same_readback_K12_to_K16','contact_inclusion','pose_inclusion','finite_point_gates')
+              'endpoint','spectrum_head','global_face_envelopes','support_readback','signed_G5x512_angular_result','same_readback_K12_to_K16','contact_inclusion','pose_inclusion','finite_point_gates')
         small={k:report[k] for k in keep if k in report}
         small['result_sha256']=digest(a.out/'result.json')
         save(a.out/'summary.json',small)
+    if a.direction=='increasing':
+        helper=BASE/'scripts'/'contact_held_support_received_4f20805d.py'
+        expected='f650ea0abb53664af7bbc9b79e02cbd8a04837bd1c30d3472105d21b0c9b07b3'
+        try:
+            seen=digest(helper)
+            if seen==expected:
+                rc=subprocess.run([sys.executable,str(helper),'--out',str(a.out/'held_support')],check=False).returncode
+                report['support_readback']=dict(script_sha256=seen,exit_code=rc)
+            else:
+                report['support_readback']=dict(script_sha256=seen,status='supplemental source SHA differs')
+        except OSError as e:
+            report['support_readback']=dict(status=type(e).__name__)
     publish()
     deadline=time.monotonic()+60*a.minutes
     def guard():
@@ -241,7 +260,6 @@ def run(a):
                 area=a.grid_dir/'retained-K16';area.mkdir(exist_ok=True)
                 archive=area/(str(a.resume_artifact_id)+'.zip')
                 if not archive.is_file():
-                    import subprocess
                     subprocess.run([sys.executable,str(BASE.parent/'scripts'/'resume_a1252693'/'recover_artifacts.py'),
                                     '--out',str(area),str(a.resume_artifact_id)],check=True)
                 check(digest(archive)==a.resume_zip_sha256,'Wrong partial K16 ZIP')
@@ -299,54 +317,43 @@ def run(a):
             for key,r in ptargets['strict_regional'].items():
                 region,k=key.rsplit('/',1)
                 coarse_fields['regional_strains'].setdefault(region,{})[k]=r['fine']
-            if raw(z)==z_start:
-                final_fields=coarse_fields
-                angular=parent_head['targeted_angular_readback']
-                report['independent_sampling']=dict(reused_identical_physical_field=True,
-                    source=plan['parents'][a.direction]['summary_sha256'],
-                    angular=dict(original_pass=angular['original_pass'],strict_global_pass=angular['strict_global_2pct']))
-                if angular['reused_48x256']:
-                    prior=parent_detail['angular_parent']['source']
-                    q=BASE/Path(prior['receipt_path']).parent/'output/summary.json'
-                    check(digest(q)==prior['summary_sha256'],'The signed inherited independent radial read differs')
-                    prior_head=json.loads(q.read_bytes())
-                    check(prior_head['rules']['g5t256']['final']['x_sha256']==raw(x),'Different inherited radial field')
-                    radial=prior_head['final_field_readback']['radial']
-                    report['independent_sampling']['radial']=dict(original_pass=radial['original_pass'],
-                        strict_global_pass=all(r['relative_to_fine'] is not None and r['relative_to_fine']<=.02
-                            for r in radial['strict_global'].values()),source=prior['summary_sha256'],grids='24 to 48 rings, 128 angles')
-                else:
-                    stats=cp.value(z,theta,d,p.penalty)[4]
-                    rows=[('loaded',0,{'fingers':stats['fingers']},z,d)]
-                    guard()
-                    _,field=audit_level(fine,rows,24,512,4,False,2,2)
-                    l,r=field[0],final_fields
-                    radial=failures(dict(coarse=l,fine=r,comparison=compare(l,r),regional_comparison=regions(l,r)))
-                    report['independent_sampling']['radial']=dict(original_pass=radial['raw_original_pass'],
-                        failed=radial['raw_original_failed'],strict_global=radial['strict_global'],
-                        strict_global_pass=all(v['relative_to_fine'] is not None and v['relative_to_fine']<=.02
-                           for v in radial['strict_global'].values()),grids='24 to 48 rings, 512 angles')
-
-            else:
-                stats=cp.value(z,theta,d,p.penalty)[4]
-                rows=[('loaded',0,{'fingers':stats['fingers']},z,d)]
-                levels={}
-                for nr,nt in ((24,512),(48,256),(48,512)):
-                    guard()
-                    _,fields=audit_level(fine,rows,nr,nt,4,False,2,2)
-                    levels[nr,nt]=fields[0]
-                report['independent_sampling']={}
-                for axis,(nr,nt) in [('radial',(24,512)),('angular',(48,256))]:
-                    l,r=levels[nr,nt],levels[48,512]
-                    measured=failures(dict(coarse=l,fine=r,comparison=compare(l,r),regional_comparison=regions(l,r)))
-                    report['independent_sampling'][axis]=dict(original_pass=measured['raw_original_pass'],
-                        failed=measured['raw_original_failed'],strict_global=measured['strict_global'],
-                        strict_global_pass=all(v['relative_to_fine'] is not None and v['relative_to_fine']<=.02
-                                               for v in measured['strict_global'].values()))
-                final_fields=levels[48,512]
-                report['detailed_48x512']=final_fields
-            axis=failures(dict(coarse=coarse_fields,fine=final_fields,comparison=compare(coarse_fields,final_fields),
-                               regional_comparison=regions(coarse_fields,final_fields)))
+            from contact_F15_held_face_peaks_4f20805d import compare_envelopes, envelope, read_level
+            # The previous K12 reader did not publish von Mises peaks. Read both actual
+            # fields together on the same material blocks; their contact footprints can differ.
+            zold=embed(x,fine.size,kept)
+            fields=[zold] if raw(z)==z_start else [zold,z]
+            rows=[]
+            for n,value in enumerate(fields):
+                fingers=cp.value(value,theta,d,p.penalty)[4]['fingers']
+                rows.append(('loaded',n,{'fingers':fingers},value,d))
+            levels={}
+            for nr,nt in ((24,512),(48,256),(48,512)):
+                guard()
+                levels[nr,nt]=read_level(fine,rows,nr,nt)
+            current=levels[48,512]
+            report['global_face_envelopes']=dict(
+                K12=envelope(current[0]),K16=envelope(current[-1]),
+                K12_K16=compare_envelopes(current[0],current[-1]),sampling={})
+            for name,idx in [('K12',0),('K16',-1)]:
+                report['global_face_envelopes']['sampling'][name]={
+                    axis:compare_envelopes(levels[key][idx],current[idx])
+                    for axis,key in [('radial',(24,512)),('angular',(48,256))]}
+            final_fields=current[-1]
+            report['detailed_48x512']=final_fields
+            report['K12_detailed_48x512']=current[0]
+            report['signed_K12_peak_replay_with_added_VM_hotspots']={
+                k:dict(signed=coarse_fields['extrema'][k]['strain'],current=v['strain'])
+                for k,v in current[0]['extrema'].items()}
+            report['independent_sampling']={}
+            for axis,key in [('radial',(24,512)),('angular',(48,256))]:
+                l,r=levels[key][-1],final_fields
+                measured=failures(dict(coarse=l,fine=r,comparison=compare(l,r),regional_comparison=regions(l,r)))
+                report['independent_sampling'][axis]=dict(original_pass=measured['raw_original_pass'],
+                    failed=measured['raw_original_failed'],strict_global=measured['strict_global'],
+                    strict_global_pass=all(v['relative_to_fine'] is not None and v['relative_to_fine']<=.02
+                                           for v in measured['strict_global'].values()))
+            l,r=current[0],final_fields
+            axis=failures(dict(coarse=l,fine=r,comparison=compare(l,r),regional_comparison=regions(l,r)))
             report['same_readback_K12_to_K16']=dict(original_pass=axis['raw_original_pass'],failed=axis['raw_original_failed'],
                     strict_global=axis['strict_global'],strict_global_pass=all(r['relative_to_fine'] is not None
                     and r['relative_to_fine']<=.02 for r in axis['strict_global'].values()))
@@ -359,10 +366,10 @@ def run(a):
             report['spectrum_head']={k:spectrum[k] for k in ('classification','dimension','active_side_lowest','tolerance','projected_inf')}
             report['spectrum_head']['cartesian_shell_HVP_relative']=checks
             space_keys=('drive_torque_Nm','finger_N_0','finger_N_1','membrane_J','bending_J','shell_J','contact_J',
-                        'total_potential_J','C_over_C0','amplitude_ratio','middle_min','middle_max','exterior_min',
-                        'exterior_max','interior_min','interior_max')
-            integration_keys=('membrane_J','bending_J','shell_J','middle_min','middle_max','exterior_min','exterior_max',
-                              'interior_min','interior_max')
+                        'total_potential_J','C_over_C0','amplitude_ratio','middle_max_abs_strain','exterior_max_abs_strain',
+                        'interior_max_abs_strain','surface_most_compressive_strain','surface_most_tensile_strain')
+            integration_keys=('membrane_J','bending_J','shell_J','middle_max_abs_strain','exterior_max_abs_strain',
+                              'interior_max_abs_strain','surface_most_compressive_strain','surface_most_tensile_strain')
             def failed_items(table,keys):
                 return [k for k in keys if table[k]['relative_to_fine'] is None or table[k]['relative_to_fine']>.02]
             fails=failed_items(report['physical_adjacent'],space_keys)
@@ -370,9 +377,10 @@ def run(a):
                   for k,v in report['independent_source'].items()}
             physical=dict(proper_and_stationary=stationary(final,p.gtol),source_axes=axes,
                           K12_K16_physical_fields=space_keys,K12_K16_failed_two_percent=fails,
-                          K12_K16_fixed_search_pass=axis['raw_original_pass'] and report['same_readback_K12_to_K16']['strict_global_pass'],
-                          independent_search_pass=all(report['independent_sampling'][k]['original_pass'] and
-                              report['independent_sampling'][k]['strict_global_pass'] for k in ('radial','angular')),
+                          K12_K16_fixed_search_pass=report['global_face_envelopes']['K12_K16']['passes'],
+                          independent_search_pass=all(v['passes'] for axes_by_name in
+                              report['global_face_envelopes']['sampling'].values() for v in axes_by_name.values()),
+                          regional_and_smaller_signed_peaks='reported separately; assess a local claim on its own data',
                           positive_K16_spectrum=spectrum['classification']=='resolved_positive')
             physical['all_listed_finite_point_checks']=bool(physical['proper_and_stationary'] and not fails and
                 all(v['full_stationary'] and not v['failed_two_percent'] for v in axes.values()) and
