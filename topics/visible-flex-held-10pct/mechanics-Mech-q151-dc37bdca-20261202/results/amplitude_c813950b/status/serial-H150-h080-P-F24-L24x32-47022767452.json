@@ -1,0 +1,11 @@
+{
+  "run_id": "47022767452",
+  "source_commit": "6dbaeeac710521bcc01de5783b2324dd303d79f4",
+  "label": "serial-H150-h080-P-F24-L24x32-47022767452",
+  "stage": "start",
+  "at_utc": "2026-12-03T04:02:28.898015+00:00",
+  "status": "running",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {},
+  "copied_small_files": []
+}
