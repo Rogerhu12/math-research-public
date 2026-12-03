@@ -103,3 +103,7 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1106](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)用两条实际full-m单位带标的值，连同真finite–singular/Tate单位，重建整个带符号b(m)并跨模相容，非仅理想。它的非零p分量严格在两点log核，坐标比超越，故不能直接认作固定代数点；纯标量的横向来源仍须另证。
 
 [R1107](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md) 将原未旋转全角读数严格变为固定四元数格壳产生的Gaussian整数G_ℓ在F_(ℓ²)的m次幂余阶；不更换方向。当前可以针对该具体范数壳乘积证非幂，但尚无所需跨p/ℓ频度。
+
+### R1108：真运输角与原基域平均须区分
+
+原角经实际同源环运输后，非恒packet保证某个非零值；对应完整主标和实际函数已核。入射同源核只选一个，未做原Artin导数的全平均，因此不推出原未旋转单导非零。

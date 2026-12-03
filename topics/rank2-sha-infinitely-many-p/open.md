@@ -20,6 +20,8 @@
 
 [R1107](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md) 将原未旋转全角读数严格变为固定四元数格壳产生的Gaussian整数G_ℓ在F_(ℓ²)的m次幂余阶；不更换方向。当前可以针对该具体范数壳乘积证非幂，但尚无所需跨p/ℓ频度。
 
+[R1108](results/R1108-the-original-angular-vector-is-nonzero-after-a-true-transported-isogeny-loop.md) 已把某个非零运输角实现为实际split同源环或两条惰同源边；PGL₂角轨张全augmentation。此结论不含入射方向的完整Artin平均，仍未给原Cartan在基域非零。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除

@@ -19,3 +19,5 @@
 - 2026-12-03 20:42:06 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1106全m的tame β求值/Q≡−1、μ_m→μ_d与Brauer invariant乘m的相容，以及两真实读数解两点行矩阵的带符号公式。独立打开Fuchs–Pham原文Th2.2，End(E)独立两点的Zariski密性排代数log比例，仅在非零b_p处推出非对角。私库root-only sparse-index已重建，20:40:21真实pull至198e12f9d77df2b43d7fc7a4743c6c0f01f381e1，两个README未变且QUEUE保持。
 
 - 2026-12-03 20:43:52 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1107 β_v Hom整格、满mark唯一同构与norm恰d_vℓ的实际邻点bijection；ell-valuation1排零矩阵，a,b均非零。原π_t在ell-torsion为u共轭，核比−ub/a与原Artin角同构差unit/phase；无权惰Hecke总权0杀相位，m奇且m|ℓ+1令B_ℓ进F_(ℓ²)×的m幂商同构、 rational norm为m幂。保原方向，未宣称非幂存在或频率。
+
+- 2026-12-03 20:52:30 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1108角向量的非平凡仿射Fourier分量、全augmentation与dot annihilator；无全PGL半单假设。完整Mℓ determinant进度保同一端点函数，真q核可lift，末端同构只在测试约化。两惰边保个别方向，不把运输非零当原Artin平均。20:49共享磁盘满，仅移本会话clean .git至内存盘，公开证明树不动；R1106、R1107均确认已推。
