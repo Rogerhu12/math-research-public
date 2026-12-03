@@ -329,3 +329,9 @@
 
 [统一化恢复完整厚材料球](results/effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md)把平方半径式化成同材料h=(g−dR²)/R²上的K_h=1−(R/s)^4E。Klainerman–Szeftel的全近圆统一化加球面Poisson估计只用sup(E)，就控制q,dq；实际X=Rω的g_X=g+(e^{2q}−1)(g−dR²)，其真形算子和全管由同样误差控制。真供体内领6,-8,3延拓保整块到末rim，强C²逼近处理合法拼接，弱C¹,¹极限与精确C²要求分开。未找到所需固定g可行序列，不报完成。
 [平台肩首个两层真实发展](notes/two-independent-plateau-waist-shoulders-in-their-own-original-material-labels.md)正式记录47144130590：Gram下降至8.486e−8但二导跨网最大.0335，非线性残差亦不单调；有限读数不作真连续证书。
+
+
+## 同一解析材料的整盘强弯与闭形门；完整浅盘全流余量（2026-12-03）
+
+- [Cartesian同g全盘跨过p′=1的强弯](results/R938-a-strongly-bending-whole-material-disk-crosses-a-unit-slope-circle-for-one-fixed-analytic-metric.md)：带明确固定盒majorant的Gauss–Codazzi解、真实直径Cauchy弦、全两法球。原k=2.5/3圆卷虽有盘法管，依闭reach与同材外延测地线严格不可达目标。新的狭椭圆hairpin保整真特征圈、宏差>.695及.24盘法管，真正闭合时仍须同g实现整补盘。
+- [真实非旋转浅盘的完整加权全流与原点球界](results/R938-a-complete-nonrotational-polar-donor-with-the-flow-and-origin-radius-margins-of-the-wide-sphere.md)：V=−.95,τ=.14,P=.37,H1.41，真整盘|κ|<1/.3108、n>.31，N·diag(1,1,.23)(X−.306N)>.0316，连外领|X|<1.496。其有限3502963 Hermite实例须另作二阶误差/实际读数，不能直接继承这些真盘界。
