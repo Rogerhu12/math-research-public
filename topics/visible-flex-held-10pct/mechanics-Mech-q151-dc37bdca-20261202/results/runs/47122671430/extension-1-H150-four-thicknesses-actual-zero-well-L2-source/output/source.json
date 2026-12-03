@@ -1,0 +1,802 @@
+{
+  "contract": "8e43c1c5a2e098042fcf2342459f703f528f8676552373e157ceaee8cf86c192",
+  "plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "operators": {
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "amplitude_source_B_registration_4f20805d.py": "3091a20818e18062af23d5b45cac0c5649c9f14b190b1948944ad732c8f7e95e",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "amplitude_H060_signed_L2_path_segments_4f20805d.py": "2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482",
+    "amplitude_real_L1_to_L2_three_anchors_4f20805d.py": "575fe2451e61a39188f8428f05a74465f57d89ec76429464b8de1eea0aa4d0c4",
+    "amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "amplitude_L1_to_L2_meridian_basis_4f20805d.py": "d50967caf335c635d7a6ac8492729b010e5d168e31111f97ad69823b4d8ddf0d",
+    "amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "amplitude_nested_equilibria_4f20805d.py": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3"
+  },
+  "basis": {
+    "original_globally_free_radial_K": 57,
+    "retained_meridian_columns": 68,
+    "new_meridian_columns": 90,
+    "retained_local_splines": 11,
+    "inserted_actual_source_q": [
+      0.003193683809559081,
+      0.009581051428677243,
+      0.015968419047795404,
+      0.02395262857169311,
+      0.1341347200014814,
+      0.15010313904927683,
+      0.15968419047795407,
+      0.1692652419066313,
+      0.17565260952574946,
+      0.19162102857354488,
+      0.21717049905001753
+    ],
+    "inserted_shoulder_knot_indices": [
+      1,
+      5,
+      9,
+      14,
+      57,
+      62,
+      65,
+      68,
+      70,
+      75,
+      83
+    ],
+    "final_positive_knots": [
+      0.0,
+      0.003193683809559081,
+      0.006387367619118162,
+      0.009581051428677243,
+      0.011177893333456784,
+      0.015968419047795404,
+      0.020758944762134027,
+      0.02395262857169311,
+      0.027096663370528216,
+      0.043838678865351415,
+      0.07664841142941795,
+      0.10539156571544969,
+      0.1341347200014814,
+      0.15010313904927683,
+      0.15968419047795407,
+      0.1692652419066313,
+      0.17565260952574946,
+      0.19162102857354488,
+      0.21717049905001753
+    ],
+    "old_to_Boehm_refined_coefficient_matrix_sha256": "6da5eb544439f7e859da63e4f1c0e8c4515c317d8961ead85c32c29ea1a5f6fa",
+    "appended_complement_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "hierarchical_change_condition": 3.217456389858402,
+    "old_splines_value_slope_curvature_relative": [
+      4.440892098500626e-16,
+      5.546327119318531e-16,
+      1.0962371445351737e-15
+    ],
+    "analytic_identity_test_coordinates": 219,
+    "source_span_split_required": false,
+    "actual_parent_coefficients_unchanged_in_retained_coordinates": true
+  },
+  "scale": 1.0,
+  "material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "numerical_axes": [
+    "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+    "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+  ],
+  "physical_rule_structure": [
+    {
+      "order": 3,
+      "nt": 128,
+      "cap_panels": 16,
+      "original_knots": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "edges": {
+        "shoulder": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db"
+      }
+    },
+    {
+      "order": 5,
+      "nt": 128,
+      "cap_panels": 32,
+      "original_knots": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+      "edges": {
+        "shoulder": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "cap": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109"
+      }
+    }
+  ],
+  "original": {
+    "H150_h010-zero90": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "path_sha256": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "history": "from-full",
+        "ordinal": 224,
+        "kind": "amplitude",
+        "index": 24,
+        "npz_sha256": "4d9de8dc01a23e4bfed04549caaf7122b6d2c1a80e81e91c481af29c7758d6cf",
+        "x_sha256": "362eb0e3f18c3b8bcbaad7449a3de09e7698f071aba9fc5257ca897fd01f5705",
+        "parent_x_sha256": "69609c38df1909d129b63d5c82a04bfa63ad86c6dff0e15ff62efa6108890932",
+        "checkpoint_signature": "49cd91eac46ec58e2a73209bdd13a22cf4bc53104d5bdd0ca441094491310d63"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          1.4210854715202004e-14,
+          7.105427357601002e-15,
+          7.105427357601002e-15,
+          1.4210854715202004e-14,
+          7.105427357601002e-15,
+          1.4210854715202004e-14
+        ],
+        "relative_by_jet": [
+          1.8788679097295355e-16,
+          1.1670933064584094e-16,
+          9.996407084056124e-17,
+          1.3843103185730642e-16,
+          1.1671037553523042e-16,
+          1.9993112495094495e-16
+        ],
+        "native_total_J": 0.0002181712861632298,
+        "native_ring_C_S_mm": [
+          1.7763568394002505e-15,
+          2.120134821367632e-16
+        ],
+        "native_pose_inf": 1.1584917053442112e-14,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "362eb0e3f18c3b8bcbaad7449a3de09e7698f071aba9fc5257ca897fd01f5705",
+        "embed_x_sha256": "db241f9a5845619250c3ed7738960dd793548b869838dbbe480e75fe7ede82c7",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          3.552713678800501e-15,
+          2.119412473817408e-16
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 1.906124243750578e-19,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h010-well30": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h010-K17",
+          15660233200,
+          "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+        ],
+        "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+        "path_sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+        "history": "forward",
+        "ordinal": 6,
+        "kind": "cycle",
+        "index": 6,
+        "npz_sha256": "ab17f101e33d6e5b3013cd9ccf1a15328ef2896542fa1a5130e387d114750b97",
+        "x_sha256": "eacf065b25f4701f17a7190253b0236a2d4509991af7d843751491e7ee183212",
+        "parent_x_sha256": "0399038408bb60b54df752f0f6da68e788e1686ad0c2cbe0ae63427f8e31341f",
+        "checkpoint_signature": "48da4d0f07caae3203945601b5bccdabf9df552cc1a8daaed4941d5273f4597b"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          2.1316282072803006e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          2.1316282072803006e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14
+        ],
+        "relative_by_jet": [
+          2.822516358421304e-16,
+          2.3337457262178006e-16,
+          1.9998349842814412e-16,
+          1.999113643152036e-16,
+          2.334227435331469e-16,
+          1.8940540689843594e-16
+        ],
+        "native_total_J": 0.00017836993031403753,
+        "native_ring_C_S_mm": [
+          3.8833077120340618,
+          0.0
+        ],
+        "native_pose_inf": 3.241851231905457e-14,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "eacf065b25f4701f17a7190253b0236a2d4509991af7d843751491e7ee183212",
+        "embed_x_sha256": "2f8397c84f9c50a443903bbf9b1f4b5e8d9c337dc789387605ac4e719e9b1984",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          3.8833077120340613,
+          -8.881784197001252e-16
+        ],
+        "ring_delta_mm": 8.881784197001252e-16,
+        "frame_delta": 3.916913511797498e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-zero90": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "receipt_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "path_sha256": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "history": "from-full",
+        "ordinal": 224,
+        "kind": "amplitude",
+        "index": 24,
+        "npz_sha256": "602cbb29bfa561239cd44d067c0785aa2dcd33a0e65aa7a4775d15e6a29d3d6a",
+        "x_sha256": "5ff6e7c09b7be564306949d90b41ccc21a29467eb02d98bbc8a688fbd73179f0",
+        "parent_x_sha256": "1b5a8d00805765fca69cdc4c1ae77657a2add1315813eef01f731528f904ac41",
+        "checkpoint_signature": "0d441defc1b13b5b034f5000e28d5d03c1e2bce68b2c079658bca9a9db7d92d7"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14,
+          7.105427357601002e-15,
+          1.4210854715202004e-14
+        ],
+        "relative_by_jet": [
+          1.8788589096078173e-16,
+          2.3341131571441106e-16,
+          1.9992977661850145e-16,
+          2.7670014031642465e-16,
+          1.1670955489562402e-16,
+          1.999417421188757e-16
+        ],
+        "native_total_J": 0.0017437028406235462,
+        "native_ring_C_S_mm": [
+          0.0,
+          -3.6546587613377254e-18
+        ],
+        "native_pose_inf": 8.760353553682876e-17,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "5ff6e7c09b7be564306949d90b41ccc21a29467eb02d98bbc8a688fbd73179f0",
+        "embed_x_sha256": "e8b8ca39a9bf3ecfd12814c012c79d8e39b9d9350a6b585a9ced45fb765edea7",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          -1.7763568394002505e-15,
+          -2.822445452274633e-18
+        ],
+        "ring_delta_mm": 1.7763568394002505e-15,
+        "frame_delta": 2.0637801898010064e-18,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h020-well30": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h020-K17",
+          15671016193,
+          "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+        ],
+        "receipt_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+        "path_sha256": "cd63f1f531499929b2e26f076f00438b05363cf27c9cf6c34752e75c617d81b6",
+        "history": "forward",
+        "ordinal": 6,
+        "kind": "cycle",
+        "index": 6,
+        "npz_sha256": "bbc968537f0993f3ea1730b9d11216373caa4c5400da97edfdf33e52fd08423d",
+        "x_sha256": "5414da2f22860d0c2aa78512550baf48025d778823deb78da04f9f387b7fa2a0",
+        "parent_x_sha256": "a06749480946554beab3d18ab6d27d51841e393e74f97e9b7060082de4b564bb",
+        "checkpoint_signature": "af176dcd769f87be94052ad127cd6a080ba7ab3277848ca2d0f902e011f46bd3"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          2.842170943040401e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14
+        ],
+        "relative_by_jet": [
+          3.7645648522905084e-16,
+          2.333663685335832e-16,
+          1.999824220350877e-16,
+          2.650361887817201e-16,
+          2.3342606391771074e-16,
+          3.7641166101950587e-16
+        ],
+        "native_total_J": 0.0013751378255187701,
+        "native_ring_C_S_mm": [
+          4.278811982021217,
+          -8.881784197001252e-16
+        ],
+        "native_pose_inf": 3.552713678800501e-15,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "5414da2f22860d0c2aa78512550baf48025d778823deb78da04f9f387b7fa2a0",
+        "embed_x_sha256": "c16d79c9f92b29f202d2a084e90fa336b61d977d192c55e9993acd06421547ae",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          4.2788119820212165,
+          -1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 8.881784197001252e-16,
+        "frame_delta": 9.969332396894539e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-zero90": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "receipt_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "path_sha256": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "history": "from-full",
+        "ordinal": 224,
+        "kind": "amplitude",
+        "index": 24,
+        "npz_sha256": "8dfc4c22075bb3e73edb41e2840f22d1895727946628533959e6d0c330b869e1",
+        "x_sha256": "dcca2f1c5903872829113bfd24c8e55fef478266067eec92b8b2a08f68a7d545",
+        "parent_x_sha256": "1042de6868b8f5f218ca6cc085a9c40c1d543e6db3a057ab24dd3fb6b4cb86c8",
+        "checkpoint_signature": "74edfb9543c7e99381e743e8ec63213dc822ea50ce07116748e65d41d5e5dfac"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          1.4210854715202004e-14,
+          7.105427357601002e-15,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          7.105427357601002e-15,
+          2.1316282072803006e-14
+        ],
+        "relative_by_jet": [
+          1.8788354787222395e-16,
+          1.1669524853076586e-16,
+          1.9993648465695873e-16,
+          1.3769569756829475e-16,
+          1.167081868111769e-16,
+          2.999766040488629e-16
+        ],
+        "native_total_J": 0.013899159447375365,
+        "native_ring_C_S_mm": [
+          -1.7763568394002505e-15,
+          7.553281196731177e-18
+        ],
+        "native_pose_inf": 3.8163916471489756e-17,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "dcca2f1c5903872829113bfd24c8e55fef478266067eec92b8b2a08f68a7d545",
+        "embed_x_sha256": "c2d2053bbe1f52e648669730fd3d9b3409dc849ef9770322754b9a6bda4deaf5",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          -1.7763568394002505e-15,
+          1.0844910447006452e-17
+        ],
+        "ring_delta_mm": 3.2916292502752757e-18,
+        "frame_delta": 1.1682226940272803e-17,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h040-well30": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h040-K17",
+          15676207705,
+          "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+        ],
+        "receipt_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+        "path_sha256": "b644177b87f78d14bc0ea2b7d608a1378ce4c1c92375b761bc70753960b0fb81",
+        "history": "forward",
+        "ordinal": 6,
+        "kind": "cycle",
+        "index": 6,
+        "npz_sha256": "7fc436e7d383a09828b0072c866cd78f06b58b1c464effc9eab1f4c71e9022fd",
+        "x_sha256": "a6ffdde1a960ef937757a78ebb0bf7755ef4516a4cef84d8aa9db543ef22a205",
+        "parent_x_sha256": "03be14a2c4e13a5e009e7b9679da52d0e989e9a959851ff6dfdb0d4df69b7211",
+        "checkpoint_signature": "8e78795c6e4617fb4a699d869f1c9072e314b1dc6f2d13b79ca3b433a7f2ec2b"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          2.842170943040401e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14,
+          1.4210854715202004e-14,
+          4.263256414560601e-14
+        ],
+        "relative_by_jet": [
+          3.7648119374130645e-16,
+          2.3335262594077077e-16,
+          1.999695527908406e-16,
+          2.6381527069365065e-16,
+          2.334242837044343e-16,
+          5.638338222143748e-16
+        ],
+        "native_total_J": 0.010851857461658839,
+        "native_ring_C_S_mm": [
+          4.363949754939704,
+          1.7763568394002505e-15
+        ],
+        "native_pose_inf": 1.7763568394002505e-15,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "a6ffdde1a960ef937757a78ebb0bf7755ef4516a4cef84d8aa9db543ef22a205",
+        "embed_x_sha256": "f9cd69a3bbd397bfb6fc64394d6e2a758e26744a7a87848285869647489a04d7",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          4.363949754939704,
+          1.7763568394002505e-15
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 9.762204255977698e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-zero90": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "receipt_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "path_sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "history": "from-full",
+        "ordinal": 224,
+        "kind": "amplitude",
+        "index": 24,
+        "npz_sha256": "4208dbf772a87783ce01d1ad0db9c576fc8b15c37ec58a3cb60afd5f89d8a296",
+        "x_sha256": "2219f2743ba5d69ca209708ad52ebb4d13273b082bd879c3197ce4b9a8349a22",
+        "parent_x_sha256": "ef5e029ecac0ff988245102bd34d33bebee3bc6a20102c0c55c8dad36e40929f",
+        "checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14,
+          1.4210854715202004e-14,
+          2.1316282072803006e-14
+        ],
+        "relative_by_jet": [
+          1.878811721237576e-16,
+          2.333452754959179e-16,
+          1.9996291792137774e-16,
+          2.7093929998506864e-16,
+          2.3338393024902686e-16,
+          2.9968268886374357e-16
+        ],
+        "native_total_J": 0.10977014403536099,
+        "native_ring_C_S_mm": [
+          -3.552713678800501e-15,
+          1.7918248510118653e-16
+        ],
+        "native_pose_inf": 1.0880185641326534e-14,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "2219f2743ba5d69ca209708ad52ebb4d13273b082bd879c3197ce4b9a8349a22",
+        "embed_x_sha256": "dc7fab166fa9ef6ff8ce6378d3d9b292da1ea80868544d07c97ab8900e8d0cb3",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          -3.552713678800501e-15,
+          1.8481360792949708e-16
+        ],
+        "ring_delta_mm": 5.631122828310547e-18,
+        "frame_delta": 8.661481749045987e-18,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    },
+    "H150_h080-well30": {
+      "source": {
+        "original": [
+          "46931697963",
+          "free-all-H150-h080-K17",
+          15686826846,
+          "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+        ],
+        "receipt_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+        "path_sha256": "b54cf7976c9b00a352eeb5ca45715c00afc2e7f12d7612e748c0607671ade12b",
+        "history": "forward",
+        "ordinal": 6,
+        "kind": "cycle",
+        "index": 6,
+        "npz_sha256": "b3f211ccda5a4689e71a479c518ce33d42bf2373d4488773c47f3901f463af42",
+        "x_sha256": "a86802b2131cbacfae50961c0e9830902ca43e49146f0ee085ccd5f1c1c818ad",
+        "parent_x_sha256": "1880781351373148d34fc7723851ec815ee9a6b0148bacac7385b15f8a316435",
+        "checkpoint_signature": "37c04b0d552851a4c0f877b0fb97a7ec3557c4ec5bbd4b08c4757b4ded63d444"
+      },
+      "replay": {
+        "native_nodes": 160,
+        "absolute_by_jet": [
+          2.1316282072803006e-14,
+          1.4210854715202004e-14,
+          1.4210854715202004e-14,
+          4.263256414560601e-14,
+          1.4210854715202004e-14,
+          2.842170943040401e-14
+        ],
+        "relative_by_jet": [
+          2.8236280680238324e-16,
+          2.3331984130052545e-16,
+          1.9991866633169236e-16,
+          3.907298947758508e-16,
+          2.333936039294274e-16,
+          3.7573082789423693e-16
+        ],
+        "native_total_J": 0.08542296359215053,
+        "native_ring_C_S_mm": [
+          4.384057180274824,
+          -8.881784197001252e-16
+        ],
+        "native_pose_inf": 3.2862601528904634e-14,
+        "original_ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ],
+        "orbital_FFT_length": 256
+      },
+      "transfer": {
+        "nodes": 176,
+        "old_K": 17,
+        "new_K": 57,
+        "old_x_sha256": "a86802b2131cbacfae50961c0e9830902ca43e49146f0ee085ccd5f1c1c818ad",
+        "embed_x_sha256": "b3a048a679eae74cf31d515d0126ea363f46aaa16c637f41f23d16d734ca74b3",
+        "six_jet_absolute": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "six_jet_relative": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "material_C_S_mm": [
+          4.384057180274824,
+          -8.881784197001252e-16
+        ],
+        "ring_delta_mm": 0.0,
+        "frame_delta": 6.377786786463337e-16,
+        "ring_q": [
+          0.0027717919587358225,
+          0.0027717919587358225
+        ]
+      }
+    }
+  }
+}

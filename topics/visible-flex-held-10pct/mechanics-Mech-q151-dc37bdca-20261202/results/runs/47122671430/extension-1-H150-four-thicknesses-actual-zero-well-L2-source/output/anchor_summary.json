@@ -1,0 +1,185 @@
+{
+  "schema": "q151-signed-thickness-L2-anchors-v1",
+  "contract": "8e43c1c5a2e098042fcf2342459f703f528f8676552373e157ceaee8cf86c192",
+  "points": {
+    "H150_h010-zero90": {
+      "result": "points/H150_h010-zero90/point_result.json",
+      "sha256": "59da90c9aa0b822543ae86d5c3e32bc258cad7e42d6207fb542cb0664e2b51ae",
+      "field": {
+        "member": "points/H150_h010-zero90/states/e62e7fe19568b0c5595e56037adbbfcad246e50d278350fae2d8179a3ecfc252.npz",
+        "x_sha256": "e62e7fe19568b0c5595e56037adbbfcad246e50d278350fae2d8179a3ecfc252",
+        "npz_sha256": "ab018ce88677c3130b87e06bb47f70b3e27eeb77f69b72081af4d2b26a6a0c17",
+        "iteration": 33
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h010-well30": {
+      "result": "points/H150_h010-well30/point_result.json",
+      "sha256": "57274814cc0df8b3f5d047ab1c81a073369b98086af8476d1d05753f92fcf708",
+      "field": {
+        "member": "points/H150_h010-well30/states/21f1af8e3ab9b7822ecd97bf85ccb64ad94c47f0e17a7cc27d62554b7a1e4efd.npz",
+        "x_sha256": "21f1af8e3ab9b7822ecd97bf85ccb64ad94c47f0e17a7cc27d62554b7a1e4efd",
+        "npz_sha256": "84b66cf334f16e6c80f05b14998ace7af87f6b1af9be6c532c68df3a083ca1dd",
+        "iteration": 49
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h020-zero90": {
+      "result": "points/H150_h020-zero90/point_result.json",
+      "sha256": "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
+      "field": {
+        "member": "points/H150_h020-zero90/states/44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26.npz",
+        "x_sha256": "44378c790e4a3919c4457ce62af5c505a601ca7067fdf349646f8dfd47c2de26",
+        "npz_sha256": "e09974a68d53381a0b207c2630b46425efb2a135b6d1231aec1f48622850f124",
+        "iteration": 36
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h020-well30": {
+      "result": "points/H150_h020-well30/point_result.json",
+      "sha256": "abe7e73d3dd4763edd902dd0c82c38134fdd38fbe9361a1c84cd622ad2d1a2c4",
+      "field": {
+        "member": "points/H150_h020-well30/states/82a252e5d21f81a2cd3bf7a91b7bf0ddff21b326098ded4c5d72856851f839cb.npz",
+        "x_sha256": "82a252e5d21f81a2cd3bf7a91b7bf0ddff21b326098ded4c5d72856851f839cb",
+        "npz_sha256": "7a6d2787066332ee0a42be41b9ee6a5386d1f43615b539402958e0f11cf64240",
+        "iteration": 43
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h040-zero90": {
+      "result": "points/H150_h040-zero90/point_result.json",
+      "sha256": "536a7a45c254bcadd9ed5d048dc326b3d04fdc55b66bd2ed9dd06d11127968ff",
+      "field": {
+        "member": "points/H150_h040-zero90/states/a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c.npz",
+        "x_sha256": "a987c7ef1b256a40d9c37256f62e833ff72c034cc9bba569604d90ac5615222c",
+        "npz_sha256": "1ed62337862f33d0347ce8f7f496cf2451e385d8b8907ffe7d829e22eaefffac",
+        "iteration": 26
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h040-well30": {
+      "result": "points/H150_h040-well30/point_result.json",
+      "sha256": "d6660a895b6dbfcbeee071426ce892a051414418ef5d203b57f6e944d23bef5f",
+      "field": {
+        "member": "points/H150_h040-well30/states/6dcd14094c1265786e000fc86bb992095d366494cb628e940bcb4007bdeaeca5.npz",
+        "x_sha256": "6dcd14094c1265786e000fc86bb992095d366494cb628e940bcb4007bdeaeca5",
+        "npz_sha256": "dd1743caacc99343c2a2501e762b1cd3653c40dbdd90855861e8863c3040bbc0",
+        "iteration": 29
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h080-zero90": {
+      "result": "points/H150_h080-zero90/point_result.json",
+      "sha256": "a2fca410ee6022b277d9e3ad74701b11d865b3224468dea0b63ecfca6596c061",
+      "field": {
+        "member": "points/H150_h080-zero90/states/768c4aa14549b4b8c7dfbb43b49b9d0a85f9411e58f3c4d885403e4b4fa16636.npz",
+        "x_sha256": "768c4aa14549b4b8c7dfbb43b49b9d0a85f9411e58f3c4d885403e4b4fa16636",
+        "npz_sha256": "ac92234f6183a68cd51ef8d796d546186b98a466d9a2aab736aa6acc6ef4da47",
+        "iteration": 34
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "H150_h080-well30": {
+      "result": "points/H150_h080-well30/point_result.json",
+      "sha256": "0b0e3f84bac12cbdf17dba1d9715226de881d0d7549523c8cfc2d0f009fee63f",
+      "field": {
+        "member": "points/H150_h080-well30/states/ee14349083f468f3389c5c0c209fceaaf51c05c23bc469e8f0ede39f6fde8a46.npz",
+        "x_sha256": "ee14349083f468f3389c5c0c209fceaaf51c05c23bc469e8f0ede39f6fde8a46",
+        "npz_sha256": "16c4d32029a796bf124de4312d3b893585e28e98fb664a6f1269d0eb75af99b5",
+        "iteration": 34
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    }
+  },
+  "zero_and_30_degree_phase_well": {
+    "H150_h010": {
+      "G3_well_to_zero_energy_J": 4.741482403343645e-05,
+      "G5_well_to_zero_energy_J": 4.741482409435305e-05,
+      "two_actual_source_stationarity_gates": true
+    },
+    "H150_h020": {
+      "G3_well_to_zero_energy_J": 0.00037668484734527203,
+      "G5_well_to_zero_energy_J": 0.0003766848478215445,
+      "two_actual_source_stationarity_gates": true
+    },
+    "H150_h040": {
+      "G3_well_to_zero_energy_J": 0.00295072344263941,
+      "G5_well_to_zero_energy_J": 0.0029507234459768238,
+      "two_actual_source_stationarity_gates": true
+    },
+    "H150_h080": {
+      "G3_well_to_zero_energy_J": 0.02267693448573188,
+      "G5_well_to_zero_energy_J": 0.02267693450679685,
+      "two_actual_source_stationarity_gates": true
+    }
+  },
+  "eligible_for_numerical_continuation": [],
+  "unresolved_numerical_or_physical_states": [],
+  "complete_source_stationarity_all": true,
+  "whole_paths_or_thickness_convergence_inferred": false,
+  "requested_equilibrium_candidates": 8
+}
