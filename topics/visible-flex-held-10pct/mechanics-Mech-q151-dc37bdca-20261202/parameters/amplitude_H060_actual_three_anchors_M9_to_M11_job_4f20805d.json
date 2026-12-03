@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-three-actual-M9-anchors-to-M11-membrane-peak",
+      "script": "amplitude_actual_angular_M11_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_three_anchors_M9_to_M11_4f20805d.json",
+        "--plan-sha",
+        "1683db2e81303d4199bd9f640d54fc1fb7a8de2a4f3531792e7f82512a95e748",
+        "--minutes",
+        "275",
+        "--max-steps",
+        "70"
+      ]
+    }
+  ]
+}

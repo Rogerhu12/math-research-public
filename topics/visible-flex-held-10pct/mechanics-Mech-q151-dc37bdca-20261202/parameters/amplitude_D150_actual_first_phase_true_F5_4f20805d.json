@@ -1,0 +1,36 @@
+{
+  "schema": "q151-one-actual-F5-source-first-points-v1",
+  "degree": 5,
+  "stationarity_gate": 0.00002,
+  "new_physical_phase_columns": 1,
+  "original_anchor_plan": "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "216c415c0cb7a53bc66c9fe11eee403066a596f7eea8ae924a42de4aa4b8f9a5",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/D150-h060-actual-zero-well-L2-source/15730624534/d2c9ea9f0fb9df29a12e3b70018326c9ababf0503d4c12f0dc8ec2bf5c4918e1",
+    "manifest_sha256": "df130f2fee277b91d362b79a10318923cf64d0842b86e47e1a1e6bed236709f7",
+    "identity": "e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203",
+    "documents": {
+      "source.json": "e5b1da12423d63e449ba49272116771c48d780035183dcd1ad27e73064e731b2",
+      "natural_metric.json": "1be6777d3f50ba005b550dcdd9b341e13e9df9a1c1f00e573851ed65cbf20516",
+      "reference_matrices/e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203/index.json": "d79d86573b9851fc2274f15fbf8e9cf873aa545245b471db3968d6157e7f38bf"
+    }
+  },
+  "operators": {
+    "amplitude_L2_true_phase_carrier_4f20805d.py": "deb36f34cdd641413a590db43f54421a4a178e1d4c7e55ef177989a1bda06308",
+    "amplitude_actual_F5_first_phase_points_4f20805d.py": "589c337325aa92344e703f684a22ca23af8feec315f33651344c783ed449a3d6",
+    "single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+    "amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8"
+  },
+  "cases": [
+    {
+      "label": "D150_h060_first5_F5",
+      "size": "D150",
+      "h_mm": 0.6,
+      "scale": 0.8268001397202,
+      "kind": "natural_A_forward_first_step"
+    }
+  ],
+  "scope": "One true analytic F5 carrier is appended to the exact original48 L2/F15 basis. This is a first physical phase-space test and first control step, not a completed phase-density or full-cycle convergence claim. A predecessor from another thickness is never used as its history."
+}
