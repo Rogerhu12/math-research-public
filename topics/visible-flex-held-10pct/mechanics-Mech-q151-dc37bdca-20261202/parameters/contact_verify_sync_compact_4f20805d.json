@@ -1,0 +1,17 @@
+{
+  "schema": "q151-sequential-contact-verification-job-v1",
+  "jobs": [
+    {
+      "name": "contact-sync-binary-and-compact-F5-no-solve",
+      "script": "contact_verify_sync_compact_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}
