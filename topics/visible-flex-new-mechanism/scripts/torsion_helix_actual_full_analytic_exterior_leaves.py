@@ -205,6 +205,7 @@ def loops(edges):
 
 def cut_world(y,n,f,collar):
     phi,s,u,z,e=collar.coordinates(y)
+    if np.any(phi==0):raise ArithmeticError("A cutting vertex lies on the zero level; refine the labelled complex")
     all_edge=np.sort(np.concatenate((f[:,[0,1]],f[:,[1,2]],f[:,[2,0]])),axis=1)
     edge=np.unique(all_edge,axis=0)
     cross=edge[(phi[edge[:,0]]>=0)!=(phi[edge[:,1]]>=0)]
@@ -235,6 +236,32 @@ def cut_world(y,n,f,collar):
     E,cnt=np.unique(np.sort(np.concatenate([fs[:,[0,1]],fs[:,[1,2]],fs[:,[2,0]]]),axis=1),axis=0,return_counts=True)
     if np.max(cnt)>2 or len(P)-len(E)+len(fs)!=0:raise ArithmeticError("The cut triangulation fails its annulus topology")
     boundary=loops(E[cnt==1])
+    boundary_indices=set(map(int,E[cnt==1].ravel()))
+    # Every oriented triangle contributes one directed edge in each vertex link.
+    # An interior link is a single cycle and a boundary link is a single path.
+    stars=[{} for _ in P]
+    for a,b,c in fs:
+        for i,j,k in ((a,b,c),(b,c,a),(c,a,b)):
+            if i==j or j==k or k==i or j in stars[i]:
+                raise ArithmeticError("Repeated simplex or inconsistent directed physical vertex link")
+            stars[i][j]=k
+    for i,follower in enumerate(stars):
+        heads=set(follower.values());tails=set(follower)
+        if not tails or len(heads)!=len(tails):
+            raise ArithmeticError("A physical vertex link branches")
+        start=tails-heads;finish=heads-tails
+        if i in boundary_indices:
+            if len(start)!=1 or len(finish)!=1:
+                raise ArithmeticError("A physical rim has an incorrect link")
+            u=next(iter(start));last=next(iter(finish))
+        else:
+            if start or finish:raise ArithmeticError("An interior physical vertex has an open link")
+            u=last=next(iter(tails))
+        seen=set()
+        while u in follower and u not in seen:
+            seen.add(u);u=follower[u]
+        if u!=last or len(seen)!=len(tails):
+            raise ArithmeticError("A physical vertex link is disconnected")
     if len(boundary)!=2 or sorted(int(tags[k[0]]) for k in boundary)!=[-1,1]:raise ArithmeticError("The actual outer rings do not bound one two-rim component")
     csr=coo_matrix((np.ones(len(E)),(E[:,0],E[:,1])),shape=(len(P),len(P))).tocsr()
     if connected_components(csr,directed=False,return_labels=False)!=1:raise ArithmeticError("Disconnected physical exterior")
@@ -253,7 +280,7 @@ def cut_world(y,n,f,collar):
     diag=dict(raw_vertices=len(y),exterior_vertices=len(P),exterior_faces=len(fs),physical_rim_sizes=[len(k) for k in boundary],
        projected_chord_to_analytic_rim_max=float(np.max(length(yr-proposal))),outer_rim_error_account=err,
        maximum_frenet_coordinate_residual=float(e.max()),rim_oriented_degrees=wind,
-       minimum_rim_arclength_increment=minstep,maximum_rim_arclength_increment=maxstep,nonmonotone_rim_edges=negative,
+       all_vertex_links_are_single_oriented_paths_or_cycles=True,minimum_rim_arclength_increment=minstep,maximum_rim_arclength_increment=maxstep,nonmonotone_rim_edges=negative,
        same_sign_centroid_discrepancies=center_defects)
     return P,N,fs,tags,labels,diag
 
