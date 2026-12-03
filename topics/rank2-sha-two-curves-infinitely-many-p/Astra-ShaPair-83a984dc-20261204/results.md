@@ -73,3 +73,7 @@
 ## R18 — an exact marked compact-cup/class-group identity
 
 [Full proof](results/R18-exact-angular-class-group-order-of-two-original-division-points.md). At every depth, the fixed field cut out by one original normalized strict point and one original opposite-curve point has a cyclic equivariant angular S-class-group character group. Its size times the exact order of the original compact cup equals pᵏ. The proof calculates H² of the actual finite affine Galois group, verifies local H¹ injectivity at p and all old places, and identifies transgression with the full compact marking. This gives a concrete finite arithmetic quantity, without asserting its size or either original Sha bound.
+
+## R19 — explicit two-layer class-field bounds for the full usual dimensions
+
+[Full proof](results/R19-two-layer-ray-class-bounds-for-both-original-usual-selmer-dimensions.md). Let s_a,s_b be the full original residual usual dimensions. The angular S-class-group multiplicity m of their actual joint Selmer splitting field satisfies s_as_b−2≤m≤s_as_b, hence s_as_b=4⌈m/4⌉. A canonical type-filtered ray field R_p defined without first computing Selmer has multiplicity M_p≥s_as_b−2, so M_p≤13 forces one entire original p-primary Sha to vanish. More precisely its first-layer multiplicities t_d satisfy s_d=2⌊t_d/2⌋ and t_at_b−2≤M_p≤t_at_b. No cross-prime upper bound is proved; the new second-layer quantity does not bypass the original critical elliptic multiplicities.

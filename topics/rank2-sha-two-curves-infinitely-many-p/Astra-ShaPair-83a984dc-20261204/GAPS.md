@@ -67,3 +67,12 @@ Burungale–Castella–Grossi–Skinner，*Non-vanishing of Kolyvagin systems an
 R9 已证除固定有限p外，原usual有限Selmer之间的absolute tensor cup对所有深度均零，包含惰性p。R11逐cochain识别：若真实cross rational equivalence给开曲面regulator的lift r，则原compact cup等于各处 loc(r) 减去唯一严格局部lift h_v⊗y_v 的boundary；好p的h_p由Frobenius-fixed且Fil⁰的条件规范确定。Absolute nullhomotopy的存在并未给这些局部差。R10又证指定ordinary CM支的BF角向投影在两权/圆分所有形式阶为零，不能在该分支继续求导来产生R2的角类。
 
 截至18:11 UTC的协调：#52 R6把两个真实inert读数包成一固定A_5映射，但没有证明其非零；R7证明单级中央格点的修改落在已有共同剩余像，不能自动增加Smith长度。#53 R5证明共同800高斯壳推到原曲线仍带χ5惯性，通常Hall平凡投影为零，只落到补曲线。我们F=-150015的属包确已落到原曲线，但未有把其U_q连到原Kronecker子式的证明；研究p|q+1须q≠p，不能混同以研究p作壳指标的阶p+1。
+
+## 8. 射线类群上界的缺口
+
+取原残余扭系数的射线扩域 $R_p/D$。令 $t_d$ 为 $E_d[p]$ 在 $\operatorname{Gal}(R_p/D)$ 中的重数，$M_p$ 为其 $S$-类群到角向系数的等变同态维数。固定有限例外外，
+\[
+ t_{137}t_{219}-2\le M_p\le t_{137}t_{219},\qquad
+ \dim\mathrm{Sel}_p(E_d/\mathbf Q)=2\lfloor t_d/2\rfloor .
+\]
+一次射线重数计算放开 $p$ 局部条件的椭圆上同调。其 $p$ 处局部像由 Poitou–Tate 等于自身正交补，是二维局部空间的一条直线。与通常有限直线相交取本线或零，再用偶性给第二式。二次交换子空间有 $t_{137}t_{219}$ 个混合坐标，至多一个没有严格因子，其余紧支撑杯积的目标只有一维，给第一式。$M_p\le13$ 可迫使至少一条原曲线通常 $p$ 主部为零。两重数之积和二次角向量相差至多二；无穷多个 $p$ 的上界仍需新的算术输入。R8 的底域 Kato 消失不能控制这些有非零交换子转移的类群角色。[射线层](results/R19-two-layer-ray-class-bounds-for-both-original-usual-selmer-dimensions.md) · [标记转移](results/R18-exact-angular-class-group-order-of-two-original-division-points.md)

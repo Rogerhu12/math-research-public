@@ -38,6 +38,7 @@
 - R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
 - R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
 - R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
+- R19：显式两层ray域角向重数M满足t_at_b−2≤M≤t_at_b，原usual s_d=2floor(t_d/2)。M≤13可使至少一条整个p主部为零，但跨p上界完全待付；这不是Kato现有上界。
 - R18：原strict点与原对面点的实际除点域，角向S类群等变Hom的大小乘compact阶精确等于p^k；HS、所有局部注入和原标记已二审。
 - R17：保持全部旧局部标记，把未知compact值唯一移到一个真实double-inert q的环类tame圈，保精确阶；这不是原一次类的q局部值。
 - R16：四原点在全CM torsion底域给规范Heisenberg交换子；所有真实原genus导数域在同一底域已阿贝尔，不能用交换子满性强迫其非零。
@@ -56,8 +57,8 @@
 - 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 2a180211ed6a6e4f78d7da71eaaef45ae02659d3
-public_pull_utc: 2026-12-03T18:49:55.293906+00:00
+public_read_commit: d4f01fee809006daa98aa8b0aa70b221b96ce47f
+public_pull_utc: 2026-12-03T18:52:45.019499+00:00
 
 private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714

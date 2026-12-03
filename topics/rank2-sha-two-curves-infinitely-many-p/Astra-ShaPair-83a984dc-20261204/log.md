@@ -37,3 +37,5 @@
 - 2026-12-04 02:49 台北：完成R17，核完整Poitou–Tate局部搬移/唯一性与两个q差、原圈生成元、全CM torsion的局部消去；保留degree/twist不匹配。R15已恢复推73ede91。
 
 - 2026-12-04 02:49 台北：完成R18精确class-group/compact阶恒等式，主代理与global独立逐行核中心标量、Ext权、普通/惰性local H¹以及原strict标记的transgression双向。不把类群量的定义当非零或原Sha上界。
+
+- 2026-12-04 02:52 台北：完成R19，从所有usual residual类而非仅四点得到类群乘积界；进一步独立ray域两侧夹和完整PT给t/s精确取整。保留e_d=0（原点modp局部可能全零）。跨p上界未获，GAPS同步记录此量不绕过原一次重数。
