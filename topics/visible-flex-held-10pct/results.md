@@ -2,6 +2,26 @@
 
 ## 新增结论
 
+- [R269](results/R269-signed-shoulder-cone-jets-and-two-rigid-gap-witnesses.md)：0d6f同1024原空间端的六jet法切分解；整数半弦证明任意E(3)材料失配>1.26988697335e−9，两经向不变量证任意统一竖移切向差>1.83235784842e−9。有限端下界，不冒任意变形的度量障碍。
+
+- [R268](results/R268-support-and-covariant-curvature-of-the-marked-positive-annulus.md)：988d自己626径发展全环法向>.99674346、支撑>1.18667470、半径<1.27795923；原六极宏核K<.493499、深g<5.220e−12。原环完整Hess到曲率的公式已证，数值环K仍待。
+
+- [R267](results/R267-actual-equator-enters-the-positive-curvature-shoulder.md)：同988d准确全角解保解析带、非零复N并以原多项式Cauchy方程越过抛物纬，正K侧真宽2^-167；同空间二jet/嵌入，宽度不冒整个正K肩。
+
+- [R266](results/R266-free-equator-through-the-parabolic-latitude.md)：988d自身全角准确嵌入达到第三转窗q=0：N绝对值介于.2925919和3.628180、全段支撑>.05215276；逐阶角导耗散与终纬C²匹配。第三窗粗K<19.237，未借前两窗紧界。
+
+- [R265](results/R265-two-sided-return-and-high-tail-reduction-on-the-same-0d6f-curve.md)：新0d6f同字三帽网+原K32/440肩真正回代，帽坡RMS2.210224e−8、未截断66–192 M/N尾实比.63136/.65905，自己准确全锥另付。全部反升/二jet缝保留，不冒988d精化。
+
+- [R264](results/R264-the-common-988d-frenet-rim-covers-the-entire-outer-shoulder-cone.md)：同988d准确恒斜率全锥接R263真空间二jet，J>.76887523、K<.40088650；180位原L给r(s_m)真区间(.6156127417091887414,.6156127417091895398)，全领到r_c保持C²及metric<8.887e−13。
+
+- [R263](results/R263-the-complete-finite-collar-meets-its-unprojected-frenet-two-jet.md)：988d自己的全Wiener真实Frenet端与有限端九项差，三宽Hermite准确修补整个外二jet；全领metric<8.88698e−13、K<.636179，内环空间桥仍另付。
+
+- [R262](results/R262-curvature-of-the-actual-free-characteristic-collar.md)：对988d-K24自己真实双窗，完整有号原残差/58径段/全角包络控制准确特征解；实际曲率<3.078729满足所选reach充分预算，但不代全闭面reach。
+
+- [R261](results/R261-spatial-annular-refinement-from-the-original-Darboux-residual.md)：同cbb/988d各自固定Dirichlet含相对内高，原313→626全部三Gram真连续下降>14.2倍；988d全环metric<2.55163e−12、rr严格为原E，C²/闭周期/嵌入，不把坡缝忽略。
+
+- [R260](results/R260-a-complete-finite-cartesian-collar-on-the-shared-988d-curve.md)：同988d完整fl(.2566)→fl(.295)90跨C²Cartesian领，原Gram的有理Laurent/Bernstein全域证<1.89538e−13、K<.632252，覆盖此前领间真空隙；真环端1283/5000须取真实限制。
+
 - [R259](results/R259-original-sixth-order-cells-and-their-complete-endpoint-jacobian.md)：同原有限角方程的四节点六阶单元、全部原端点Schur和共同C¹ bubble重构；37个精确代数阶条件及独立非线性导数核对已付，实际肩精化另算。
 
 - [R258](results/R258-the-exact-inward-collar-of-the-axis-constrained-common-curve.md)：988d自己的全无穷模准确嵌入领到.280，完整原Wiener/1500径盒及几何已付；与.2566内环之间的真实空间域及接缝另付。
@@ -12,9 +32,9 @@
 
 - [R255](results/R255-two-material-axis-constraints-on-the-same-original-cap-and-shoulder.md)：988d同词帽/肩真回代，双轴约1e−11、帽双坡RMS2.73352e−8、肩49行1.30400e−5；全N高尾和若干空间二jet仍反升，完整共同接缝未付。
 
-- [R254](results/R254-exact-cbb-shared-rim-and-quantified-true-slope-gap.md)：cbb自己的精确零旋转、零平移嵌入正K全环及真实双坡；外坡sup严格介于9.93e−8和1.700e−7，固定双高度精化不能消掉这条实体缝。
+- [R254](results/R254-exact-cbb-shared-rim-and-quantified-true-slope-gap.md)：cbb自己的精确零旋转、零平移嵌入正K全环及真实双坡；原313外缝已付；同626定心真外坡1.31078e−7<sup<1.32839e−7、内<1.671e−9，固定双高度精化不能消这条实体缝。
 
-- [R253](results/R253-continuous-transmission-residual-and-true-boundary-slopes.md)：同b0d6原两端和313/626网，跨窗原跳跃及谱角重求的全连续F降至1.225123e−6；真内/外Neumann差界4.338e−7/2.109e−6，外主缝仍由物理边界决定。
+- [R253](results/R253-continuous-transmission-residual-and-true-boundary-slopes.md)：同b0d6原两端跨窗/原角重求，后续C² quintic原Gauss配点313/626/1252全域EF降至1.911834e−8/1.199682e−9/2.587618e−10；不冒988d同形或实体坡缝消失。
 
 - [R252](results/R252-cartesian-development-of-both-cap-ends-on-one-material-axis-system.md)：cbb同一内核、同一材料镜面和两整径线的真实Cartesian端读回；完整六jet及外两轴有号位置缺口已量出，实际单侧二导与端方程消元分开，仍未闭。
 
