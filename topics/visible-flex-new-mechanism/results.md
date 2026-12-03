@@ -247,3 +247,8 @@
 ### 新短桥与三个从极点独立发展的完整盘：第八次实际返回
 
 [五案官方实返](notes/2026-12-03-five-short-bridges-with-independent-complete-expanding-physical-polar-donors.md)run47122188327/job144308834075，source b886bc3b/cfg e578a49b/triggerfd22a863。三真盘的有限最小方位导(.356872,.439333,.517611)、固定方位球径导(.703953,.802284,.867929)均正；纬高导变号，故沿第二跨offset判据续。三盘κ(1.973133,1.766709,1.575942)，独立空间图已存。5桥中3案径均值Gauss根成立，最佳单刚体整rim差.05359748，但该案全Gauss峰2.080451、κ6.419705、pole散.184282、trial点对D5.413275，未闭合。5真场af91c66d/c5757ad4/c09cf46a/04f9a614/da2848c7，summary94192/7fd34e22，art15731636795/108495536/81b31045；外14467456884ns含13881570874，不重5案。
+
+
+### 完整扩张盘法管可由真实 rim 法向条带控制
+
+[真实边界条带判据](results/R938-injectivity-of-the-rim-normal-strip-controls-all-signed-parallels-of-the-expanding-disk.md)：已有整盘同中心正支持下，若每个有符号偏移的 rim 是一次经度图，且 rim 的正常柱单射，则整个闭盘×偏移区间单射。固定经度曲线的 Jordan 最高点定序覆盖纬高反复转向和不连通可达集。rim 曲率 `<2.503/P` 已控制所有短弦；远 rim 对只需证真实有序法弦商>.30P（或距离>.60P），无需全盘点对×双offset。实际闭桥跨件和全闭族仍另核。
