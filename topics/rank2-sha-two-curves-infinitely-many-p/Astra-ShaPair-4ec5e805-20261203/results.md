@@ -21,3 +21,5 @@
 - **R10（已证明）**：[原 signed syntomic 坐标的周期全消](results/R10-original-signed-syntomic-coordinates-without-periods.md)。给原Mellin首项的无未知单位极限和准确估值斜率；不提供横向上估值。
 
 - **R11（已证明）**：[固定五除法核的原带符号积分](results/R11-original-signed-moments-from-one-fixed-fifth-division-kernel.md)。保留全部Euler因子与阶乘，给原积分的准确斜率；固定几何读数与原Mellin低jet明确区分。
+
+- **R12（已证明）**：[完整 beta 插值与真实 Mellin 阶的有限证书](results/R12-complete-beta-interpolation-and-finite-certificate-for-the-original-mellin-order.md)。完整权盘收敛、全部正权尾、负权原signed积分、五位系数界与两层精度均明确；无限见证仍未证。

@@ -161,3 +161,16 @@ $\mathrm{aug}_h\mathrm{Fitt}^{\mathscr R_h}_2(X_h)\ne0$。
 这给节点(b)的等价有限证书，仍没有任何所需跨p见证。
 
 #14 R17 的真实超几何节点逐项求积和 #16 leaf note 的模型限制亦已核读；前者保留原node权与整性条件，后者不排除原低jet迹极限。准确范围见 notes/GAPS-supplement-r2032-r17.md。三个主节点不变。
+
+## R12：低阶零点的真正有限证书
+
+R12 对原 R6 源建立整个闭盘的 regularized beta 函数，精确有
+$\mathcal B(p^a)=-4p(1+p^{Np^a-1})D_a$。
+对充分大的惰p>1000，全部次数≥4的系数在p⁵，二/三阶分别在p³/p⁴。因此
+$e_J\le3$ iff 某a有 $v_p(D_a)<4(a+1)$；
+$e_J=2$ iff 某a有 $v_p(D_a)<3(a+1)$。
+这是原单深度值到真实 Mellin 阶的等价，不只是到 usual 群的单向判据；仍无无穷p的任何见证存在结论。
+
+#14 R18–R20 已付共同实际节点、固定 BU 核及保惯性整格的全部 Hankel 条目/行列式比较；不能再将这些转移列为缺口。其从h≥2到h≥4的保证额外log整除总量仍仅O(n)，尚无全球矛盾。R19真实rank0投影非零，但补投影在原点抵消，原低jet消失不沿其操作传播。私库R2031的实际复首项比只给最小估价阈值且其usual箭头有非CM满像前提，未付本题原非零。详见 notes/GAPS-supplement-r18-r20-r2031-beta.md。
+
+指定私库新源审计亦未找到可直接使用的all-rank证明；正39的扩大prime比较和辅助范数伴簇都保留原未知可除余秩。详见 notes/GAPS-source-monitor-0830.md。主目标、三个剩余节点不变。
