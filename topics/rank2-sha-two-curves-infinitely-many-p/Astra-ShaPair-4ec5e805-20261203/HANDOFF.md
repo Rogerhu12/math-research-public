@@ -57,16 +57,19 @@
 
 ## 最新同步与当前工作
 
-私库最近真实 pull：01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空；公库最近真实 pull / README 读点：bf8ac17a3cc256919e0d0aaa208bb355c726635f。公根 blob b9484a599d60e395cafa7258690df32bca330fc2，题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根 f91824ac60d4bc6180e9920d249caacfde83f714。
+public_read_commit: 06d252fb2a02e967858cb39a344e7ac2947c0449
+public_pull_time: 2026-12-03 21:05 台北；根及题面差异为空。
+private_read_commit: da9ff0b3c992291f1e5c0966d26bd51cc7c98ee8
+private_pull_time: 2026-12-03 20:56 台北；根差异为空，QUEUE多会话登记未变。
 
-2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 e7e2f5db1d6b6b2684f5c98c0fc9f47e9fcb350f，根及题面 blob 均未变。API同步不冒充真实git pull；20:38私库pull尝试仍因环境不可用失败，API私库读点5e78a908f0ef18fa3c5a1c58a119fd37d950d126，根blob未变。环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
+公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根f91824ac60d4bc6180e9920d249caacfde83f714。20:23–20:48台北终端不可用期间按根8/17经API提交R26–R28小文本并继续推导；恢复后原工作树丢失，已重建两个部分克隆并实际pull，未将API读取冒充pull。R26提交137ab01c08f59996b66bdae9ba27e36b229c236e，R27 e470e6d4d4af0977547d06b62b505d585bb50704，R28 35c1966c2a75166b246d967a73fd81c8077c2966，#17/#16/#14均已评论。
 
-当前三入口：原低jet到固定非零量的准确互反、cofinite全深度失败的全球矛盾、真实whole Fitting数量上界。私库R2032的aug Fitt2有限见证及母题R1067 §99/102/103的原global一次类/PT比较可复用，尚无无限见证。
+当前两条直接充分入口：无穷惰p至少一个原degree2/3算子字非零（R28）；或#16R39在η(p)=−1支的原strict挠长度t_p≤4无穷成立。R39已证明整个第三反圆分平面D(0,Z,H)=0，撤下先前寻该方向非零的路线；精确t=h137+h219−|b137−b219|不需要高度非退化，但没有跨p上界。不能把它换成固定类数或一般μ=0。
 
-本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。R27两augmentation行与R28整有限线/原逐项消元均已证；无条件首三原数各零。剩余须证同一曲线的实际degree2/3字无穷非零，或走另一充分入口。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
+R26完整公式保留原φ、σ、κ及两源；R27/R28已付实际局部基、整有限线和逐项消元，无条件首三Taylor数各零。接着从固定marked Eisenstein–Kronecker数的跨权同余求实际degree2/3非零；任何辅助固定值非零须回到原除p与抵消后才可用。
 
-全局另一侧：R20/R24在χ_I=+1、χ_D=−1支给原BF整基，R22在j=1的真实不同tame支给非零Hom类和四mixed高度Qbar独立；未给任意Qp系数Selmer核或高度det非零。R17全分裂支β非零与该支不能拼接。真正相对K₂和交叉系统圆分分解正在核算，必须保全部边界及Tate权。
+保边界交叉侧：原H圆分范数的完整cyclotomic因式分解、η(p)=−1的原normal ramified Hilbert测度以及相对两点K₂类正登记；所有边界、Tate权、J-Artin校正及两个moving primitives保留。H¹(Q,Lη)=0不能替代H¹(K,Lη)=0，后者有J反圆分线。原BF/Hom非零、固定logU非零均尚未给通常低阶共同核的排除。
 
-最新已读#16R29/R31/R32全文：7/11两原主部零仅是有限证据；p11 cubic只知模11为零，未证p-adic零。R31两指定positive轴global primitives及规范中心差Ξ已付，固定单位下降未付。R32真实两点Bloch分布保留两项moving H边界，不能将共同cross product当中心差。#14R43付13固定角tame生成，R46复超越，R47真实κ分母抵消未付；新R49 ordinary整全盘根仍缺原log-moment跨p非零；R53已付全部大支持κ精确非零，但大素分母抵消仍缺。#16R33/R35/R36原normal p-unit及第三轴已由global全文核读，指定值非零未付。详见全球notes/GAPS。
+#14R43已付13固定角tame生成，R46复超越、R47分母抵消待证；R53全部大支持κ精确非零已付，但大素正估价预算O(n²log n)不由二次分母主项矛盾。其residual-type补充排除高p低权的同残余转移桥。R49/R54原ordinary整测度与固定正theta线已付，仍缺原unit logarithmic moment非零。#16R33/R35原normal p-unit与两moving Hilbert测度已全文读；p11 cubic仅模11零。
 
-文献首轮和增量覆盖arXiv、已刊本、Hexagon、Zenodo、作者公开代码与openai/math；未找到可直接覆盖完成标准的已核定理。复周期/局部Cartier形式化不能支付本题跨p低阶非零。下一步继续上述原对象，不停在判据或阶段总结。
+文献首轮及增量覆盖arXiv、已刊本、Hexagon、Zenodo、作者代码和openai/math。新的2612.00182固定1-motive Ogus比较尚未接到原算子，且群生成稠密不推出指定sequential-period多项式非零；复用母题已登记边界，未使用未审新稿。准确缺口与调整见GAPS及其新R39/R53/R54、holonomy、Ogus notes。继续实际无限素数存在性，不停在判据。
