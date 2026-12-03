@@ -113,7 +113,9 @@ class Basis:
         def pulse(lo,hi):
             a=np.clip((x-lo)/(hi-lo),0.,1.)
             return (4*a*(1-a))**3
-        return np.array([1-cutoff,cutoff*nrev,pulse(.015,.47),pulse(.53,.985),cutoff]+
+        early=np.clip(x/.22,0.,1.)
+        early=early**3*(10-15*early+6*early*early)
+        return np.array([1-early,early*nrev,pulse(.015,.47),pulse(.53,.985),cutoff]+
             [x*poly(2*x-1)/(1+j) for j,poly in enumerate(self.radial_polynomials)])
 
     def antiderivatives(self,profile):
@@ -347,7 +349,12 @@ def actual_position(model,x,lower_arrays,level):
     bridge=np.array(bridge)
     X0,E0,_=spindle(R,u,model.sigma,True)
     EF=np.stack((f[:,:3],f[:,3:6],f[:,6:9]),axis=-1)
-    O=EF@np.transpose(E0,(0,2,1))
+    Oraw=EF@np.transpose(E0,(0,2,1))
+    left,sv,right=np.linalg.svd(Oraw)
+    signs=np.linalg.det(left@right)
+    if np.min(signs)<0:raise ArithmeticError("The propagated true frame changed orientation")
+    O=left@right
+    rotation_drift=float(np.max(abs(sv-1)))
     Xseam=f[:,9:12]
     error=Xseam-Xseam[0]-(X0-X0[0])@O[0].T
     frame_error=EF-O[0]@E0
@@ -419,7 +426,7 @@ def actual_position(model,x,lower_arrays,level):
         if np.any(ok):rr=min(rr,float(np.min(d2[ok]/(2*dp[ok]))))
     a=1/np.sqrt(1+model.sigma);true_radius=1/np.sqrt(1+model.sigma/C**2)
     return dict(X=full[:,:,9:12],frames=full[:,:,:9],u=u,t=t),dict(one_anchor_rim_position_mismatch=float(
-        np.max(np.linalg.norm(error,axis=1))),one_anchor_rim_frame_mismatch=float(np.max(abs(frame_error))),
+        np.max(np.linalg.norm(error,axis=1))),one_anchor_rim_frame_mismatch=float(np.max(abs(frame_error))),rim_rotation_polar_correction=rotation_drift,
         last_cap_pole_spread=float(np.max(pdist(disk[-1,:,9:12]))),
         last_cap_pole_normal_spread=float(np.max(pdist(disk[-1,:,6:9]))),position_by_piece=info,
         sampled_D=float(D),sampled_material_change_lower=float(dmat),lower_over_sample_D=float(dmat/D),
