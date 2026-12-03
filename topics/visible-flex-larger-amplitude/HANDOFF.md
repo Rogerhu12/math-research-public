@@ -43,3 +43,5 @@ Dsample始终只是D下界，pair半径是reach上界，样本支撑/κ不是全
 [原角完整腰lift](notes/2026-12-04-bbc97128-original-angle-waist.md)已推实际源/公开workflow：保曲率受限design26第三图的外肩，在物理.79窗内恰换新腰0/1/2jet；c=.90/K0−.6，真实曲率矩阵约束至多6步。先核参数与空间全六jet以及窗外原图相等，保完整LocalRaw读法。API规则读800c8845eb5d119df937d85da2fc53c9fea403df两README无变；待实返不作达标声明。
 
 [新帽g与真材料整图](notes/2026-12-04-bbc97128-cubic-cap-and-true-material-world.md)已发单臂70步：旧正线性K变新正三次K，真正C²角径层，口部稳定六jet到nextafter(1,0)，十个径站定向解b≈(d/h)²角根，真实κ/Gram与径向r″独核。输入真实matched-seed，保原真帽。新g单独冻结，未获完整解前不记完成。API规则核f614a054a688c3721cf14955bb698a85602e3028两README未变。
+
+P平领run47212516940 compatible未进入优化：高阶固定h随机Jac.00100779，p列9.35e−9。改阶梯缩h且连续两次≤3e−5才过门禁，仅补跑compatible，support原臂保留。API核fa7580a942f69f88b933050dbc4ea79d1296fb8d两README未变。

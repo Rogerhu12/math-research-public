@@ -413,20 +413,29 @@ def report(state,per=7,nu=128):
 
 def jacobian_check(b,z):
     rng=np.random.default_rng(413);d=rng.normal(size=len(z));d/=np.linalg.norm(d)
-    h=2e-7;J=b.energy(z,True);f=b.energy(z+h*d);g=b.energy(z-h*d)
-    if J is None or f is None or g is None:return None
-    fd=(f-g)/(2*h);an=J@d;err=float(np.linalg.norm(fd-an)/max(1,np.linalg.norm(fd)))
-    details=dict(stage="model_jacobian",random_relative=err,
-                 block_absolute={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,fd-an).items()})
+    J=b.energy(z,True)
+    if J is None:return None
+    an=J@d;records=[];passed=0
+    for h in (2e-7,6e-8,2e-8,6e-9,2e-9):
+        f=b.energy(z+h*d);g=b.energy(z-h*d)
+        if f is None or g is None:raise ArithmeticError("direction leaves the regular chart")
+        fd=(f-g)/(2*h);err=float(np.linalg.norm(fd-an)/max(1,np.linalg.norm(fd)))
+        record=dict(h=h,relative=err,finite_difference_norm=float(np.linalg.norm(fd)),
+                    block_absolute={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,fd-an).items()})
+        records.append(record);print(json.dumps(dict(stage="model_jacobian_scale",**record)),flush=True)
+        passed=passed+1 if err<=3e-5 else 0
+        if passed>=2:break
+    details=dict(stage="model_jacobian",random_relative=err,scales=records)
     if b.free_pole:
-        direction=np.zeros(len(z));direction[b.pindex]=1.
+        h=2e-7;direction=np.zeros(len(z));direction[b.pindex]=1.
         plus=b.energy(z+h*direction);minus=b.energy(z-h*direction)
+        if plus is None or minus is None:raise ArithmeticError("pole test leaves regular chart")
         polefd=(plus-minus)/(2*h);polean=J[:,b.pindex]
         details["pole_relative"]=float(np.linalg.norm(polefd-polean)/max(1,np.linalg.norm(polefd)))
         details["pole_block_absolute"]={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,polefd-polean).items()}
-        if details["pole_relative"]>3e-4:raise ArithmeticError("pole derivative mismatch "+str(details))
+        if details["pole_relative"]>3e-5:raise ArithmeticError("pole derivative mismatch "+str(details))
     print(json.dumps(details),flush=True)
-    if err>3e-4:raise ArithmeticError("scalar derivative mismatch "+str(err))
+    if passed<2:raise ArithmeticError("directional derivative did not converge "+str(details))
     return err
 
 def objective_costs(b,res):
