@@ -109,8 +109,19 @@ def evaluate(model,solver,parents,other,source48,metric_source):
     new=other['original_ring_q']
     need(src['angle_deg']==90 and src['K']==65 and src['M']==5 and src['mode']=='fold' and src['status']=='solved' and
        old==model.grid.q[model.rings].tolist() and old!=new and set(parents)=={3,5},'Wrong original physical fold or prior')
+    actual_jets=cp.sampled_jets(model,x)
+    signed_checks={}
+    orig_offset,orig_rows=model.projected_equator(np.pi/2)
+    orig_control=orig_offset+orig_rows@x
+    need(abs(orig_control[0]-src['C_mm'])<=1e-8 and abs(orig_control[1])<=1e-8 and
+         np.max(abs(model.gauge@x))<=1e-8,'The signed 90-degree field no longer meets its original section')
     for order,v in parents.items():
         m=v['m'];e=v['e']
+        jets=[cp.max_relative(a,b) for a,b in zip(actual_jets,e['jets'],strict=True)]
+        rdiff=cp.max_relative(orig_rows,e['control_rows'])
+        odiff=float(np.max(abs(orig_offset-e['offset'])))
+        need(max(jets)<1e-9 and rdiff<=1e-10 and odiff<=1e-9,'The original physical field or its affine controls changed')
+        signed_checks['G'+str(order)]=dict(six_jet_relative=jets,control_rows_relative=rdiff,offset_error_mm=odiff)
         need(m['order']==order and m['status']=='solved' and h==m['h_mm'] and m['C_mm']==src['C_mm'] and
             m['x_sha256']==radial.digest(v['x'])==radial.digest(x) and m['original_ring_q']==old and
             cp.max_relative(model._reference@cp.reference_probes(model.size),e['reference_actions'])<1e-9 and
@@ -138,6 +149,6 @@ def evaluate(model,solver,parents,other,source48,metric_source):
             profile.setdefault('G'+str(order),{})[label]=rec
     return dict(x_sha256=radial.digest(x),h_mm=h,physical_center_producer_by_source={k:v['receipt'] for k,v in parents.items()},
          body_registration='original 64-ring trial shell and its six linear pose conditions',M=5,K=65,angle_deg=90,
-         other_ring_witness=source48,existing_natural_metric=metric_source,ring_evaluation=tables,physical_derivatives=profile,
+         other_ring_witness=source48,existing_natural_metric=metric_source,signed_original_witness=signed_checks,ring_evaluation=tables,physical_derivatives=profile,
          new_source_blocks=0,new_equilibria=0,new_critical_thickness_at_changed_measuring_ring=False,
          cross_angle_common_ring_or_azimuthal_convergence_assumed=False)
