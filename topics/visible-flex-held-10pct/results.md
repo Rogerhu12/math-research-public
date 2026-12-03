@@ -2,11 +2,11 @@
 
 ## 新增结论
 
-- [R297](results/R297-bf5e-paid-cartesian-geometry.md)：bf5e自身整肩全1182格实际法向support≥.45479717244047936905、radius≤1.48986387144734626091、128闭角盒K≤3.04939708108368318295，自身赤道轴差≥.299771200788193418520782。原Cartesian与body/角盒逐同字段合账，不借旧988d；完整肩几何已付，粗C0 E/Z不代真实桥精度。
+- [R297](results/R297-bf5e-paid-cartesian-geometry.md)：bf5e自身整肩全1182格实际法向support≥.45479717244047936905、radius≤1.48986387144734626091、128闭角盒K≤3.04939708108368318295，自身赤道轴差≥.299771200788193418520782。原Cartesian与body/角盒逐同字段合账，不借旧988d；完整肩几何已付；R295后继方向端口与真实桥保持同场，不借粗C0界冒1e−11。
 
-- [R296](results/R296-the-complete-bf5e-original-shoulder-certificate.md)：bf5e自身原L48/290肩全部1182真闭格/六带/完整角圈metric≤5.2375427104502e−12，四个后验状态全齐。自身128角盒和Cartesian几何已由R297付齐；真肩锥桥与整闭族仍待，不借988d数字。
+- [R296](results/R296-the-complete-bf5e-original-shoulder-certificate.md)：bf5e自身原L48/290肩全部1182真闭格/六带/完整角圈metric≤5.2375427104502e−12，四个后验状态全齐。自身128角盒和Cartesian几何已由R297付齐，R295桥已有连续上界；原body账本定位B的99.8053%来自e传播，继续端点锐界而不重求肩。整族合账与终容差继续。
 
-- [R295](results/R295-full-circle-original-developable-terminal-series.md)：原Frenet可展端口6jet、物理角非线性变换及严格有限Fourier组合余项；1278独立断言已过。同bf5e准确cut packet、原30组合和完整C0后验粗回执已实返；已知高频原字逐角导收C0尾并复用18个组合。尚需更尖锐的同场后验与真桥，不冒肩锥已闭。
+- [R295](results/R295-full-circle-original-developable-terminal-series.md)：同bf5e全角原Frenet六jet、明确C0九jet、18+12有限组合、两轴skew/单位Gram及真实physical-u均值全部实际消费。第14节同六宽C²桥在120真闭区间/全角付metric≤1.83497958648e−11、K≤.559861581921、support≥1.23493458706、radius≤1.371174000006。几何已过，1e−11终容差未过；原ODE真实两jet定义桥系数，有限中心只付界/显示。整族/生成合账与端点锐界继续。
 
 - [R294](results/R294-registered-full-time-family-and-material-mesh-generator.md)：原物理角全时共轭、固定上3下1标、材料ID及闭面网格入口；11737结构核对和真实Node五份合成PLY回读已过，每份≤304270字节。实际bf5e原primitive、完整帽组件及全256频肩预览均已接入；真实桥仍待，不把合成网格或有限表计完整成品。
 
