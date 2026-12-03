@@ -63,5 +63,6 @@
 - [R26：原法向与中心三次项的规范全局Massey积](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)：精确cochain、完整indeterminacy、真实一元除参及单p处H²给原配对首项的全局解释；原交叉单位给同目标的非零Bockstein基。未证明两者的比例非零或无穷通常有限性。
 
 - [R28：两个正规化原对角类与通常Sha](results/R28-two-normalized-diagonal-classes-and-the-usual-shafarevich-tate-groups.md)，及[原整Robert系统和首个p次反圆分层的二次矩](results/R28-original-integral-robert-system-and-quadratic-anticyclotomic-moment.md)：实际局部调节子为单位、两对偶指数给e=2t+τ，正规化中心非零恰等价通常有限性；固定平滑给原函数与AH类的全二变量整单位等式。通常无限迫原二次加权Kummer乘积为p次幂，尚无横向非消失。
+- [R27：有限商的精确识别及7、11处原配对首项](results/R27-exact-finite-local-quotient-and-the-original-pairing-at-seven-and-eleven.md)：有限单位商维数12证明原二阶jet完整，完整两原标记的精确程序与实际Tate配对比较给mod7首项C³、mod11首项C³Z+CZ³。run47097178114两job成功，保留程序/参数/哈希；两个固定素数不算横向目标。
 
 - [R31：两条原单源圆分轴的全局primitive与原交叉单位的Solomon导数](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)：形式H²全深不变，两个原杯积的primitive中心差模全层范数线唯一；其Bockstein正是原纯三次项。固定U识别为同一圆分单位的960次幂，Solomon类给核线。跨p的非零中心差仍未证明。
