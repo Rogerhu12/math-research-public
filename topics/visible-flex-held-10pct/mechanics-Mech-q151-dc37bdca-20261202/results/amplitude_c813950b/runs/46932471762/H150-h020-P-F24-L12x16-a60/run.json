@@ -5,7 +5,7 @@
   "stage": "progress",
   "at_utc": "2026-12-03T05:44:39.670843+00:00",
   "status": "running",
-  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {
     "H150-h020_P-F24-L12x16_a60_from_A.json": "b0b33bc8ae72ae512718df72051b6a3966b8b0a4ea49cfa6955485b206779d9f",
     "H150-h020_P-F24-L12x16_a60_from_B.json": "785c6c9869ad40bae5ba29df9669e0f5128e3d24161cf68e4267824fa7a77f9b",
@@ -47,5 +47,7 @@
     "H150-h020_P-F24-L12x16_quadrature.json",
     "progress.json",
     "readback_algorithm_audit.json"
-  ]
+  ],
+  "root_rules_changed": true,
+  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
