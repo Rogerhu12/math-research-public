@@ -44,7 +44,8 @@ function receive(runText,headText,planText,artifact,registration) {
     assert.ok((older===8 && fineM===12) ||
       (older===12 && fineM===16 && ['K24-M12-terminal-30','K24-M12-terminal-80'].includes(s.parent.kind)) ||
       (older===16 && fineM===20 && ['K24-M16-terminal-30','K24-M16-terminal-80'].includes(s.parent.kind)) ||
-      (older===20 && fineM===24 && s.parent.kind==='K24-M20-terminal-30'));
+      (older===20 && fineM===24 && ['K24-M20-terminal-30','K24-M20-terminal-80'].includes(s.parent.kind)) ||
+      (older===24 && fineM===28 && s.parent.kind==='K24-M24-terminal-30'));
     assert.equal(s.coarse_M,older);assert.equal(s.target_M,older+4);assert.equal(s.angular_probe.added_columns,added);
     assert.deepEqual(Object.keys(s.angular_probe.groups).sort(),Array.from({length:4},(_,i)=>String(older+i+1)).sort());
     for(const g of Object.values(s.angular_probe.groups)){
@@ -94,6 +95,17 @@ function receive(runText,headText,planText,artifact,registration) {
     assert.equal(a.parent_source_summary,s.parent.summary_sha256);
     assert.deepEqual(a.parent_old,[48,512]);assert.deepEqual(a.parent_new,[96,512]);assert.deepEqual(a.fine_final,[96,512]);
     parentPeak=compare(s.parent_face_radial_48_to_96,allFace);
+  }
+  let parentRead=null;
+  if(s.parent_48_to_96_read){
+    const r=s.parent_48_to_96_read;
+    assert.equal(r.x_sha256,s.parent.x_sha256);
+    assert.deepEqual(r.original_grid,[48,512]);assert.deepEqual(r.fine_grid,[96,512]);
+    assert.ok(s.face_comparison_sampling.parent_refined_this_job);
+    for(const name of allFace)assert.equal(r.fine_envelope[name],s.face_adjacent[name].coarse);
+    parentRead={x_sha256:r.x_sha256,original_grid:r.original_grid,fine_grid:r.fine_grid,
+      radial:compare(r.same_field_axes.radial.items,allFace),
+      angular:compare(r.same_field_axes.angular.items,allFace)};
   }
   let locations=null;
   if(angular&&s.face_comparison_sampling){
@@ -145,7 +157,7 @@ function receive(runText,headText,planText,artifact,registration) {
        ['resolved_positive_at_refined_same_field_probes','resolved_positive_by_same_field_common_lower_bound'].includes(refined)
        && refine.lower_bound>s.spectrum_head.tolerance);
   const stationary=s.final.proper_pose && s.final.constraint_residual<1.e-7 && s.final.projected_inf<=2.e-5;
-  const pass=stationary&&positive&&shellHand.pass&&material.pass&&(parentPeak===null||parentPeak.pass)&&Object.values(axes).every(v=>v.pass)&&
+  const pass=stationary&&positive&&shellHand.pass&&material.pass&&(!parentRead||(parentRead.radial.pass&&parentRead.angular.pass))&&(parentPeak===null||parentPeak.pass)&&Object.values(axes).every(v=>v.pass)&&
     Object.values(src).every(v=>v.stationary&&v.projected_inf<=2.e-5&&v.pass);
   return {schema:angular?'q151-held-azimuthal-ritz-physical-balance-reception-v1':'q151-held-radial-ritz-physical-balance-reception-v1',source:{run:r.run_id,case:r.case,
      source_sha:r.source_sha,job:registration.job,worker_sha256:r.script_sha256,official_sha256:H(runText),
@@ -156,7 +168,7 @@ function receive(runText,headText,planText,artifact,registration) {
      ...(angular?{old_M:s.coarse_M,target_M:fineM,added_directions:added,angular_probe:s.angular_probe}: {all_204_new:true}),
      native_frame:nesting,initial:s.initial,final:s.final,full_source_stationary:stationary,
      space_hand_energy_and_shape_including_contact_penalty:hand,space_hand_shell_energy_and_shape:shellHand,
-     ...(locations?{matched_material_peak_and_pad_positions:locations}:{}),discrete_contact_coverage:area,local_indentation_adjacent:indentation,space_global_strains:material,additional_von_mises:optionalVM,
+     ...(locations?{matched_material_peak_and_pad_positions:locations}:{}),...(parentRead?{parent_finer_peak_read:parentRead}:{}),discrete_contact_coverage:area,local_indentation_adjacent:indentation,space_global_strains:material,additional_von_mises:optionalVM,
      same_field_peak_axes:axes,...(parentPeak===null?{}:{parent_surface_sampling_48_to_96:parentPeak,matched_surface_readback:s.face_comparison_sampling}),
      separate_source_axes:src,original_full_tangent:s.spectrum_head,
      refined_same_field_if_needed:refine??null,finite_model_stability_resolved_positive:positive,

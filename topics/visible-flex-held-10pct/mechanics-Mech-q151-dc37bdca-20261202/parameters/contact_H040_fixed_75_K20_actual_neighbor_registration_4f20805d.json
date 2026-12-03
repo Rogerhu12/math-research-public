@@ -1,0 +1,33 @@
+{
+  "run_id": "47200813531",
+  "case": "contact-H040-fixed-free-75-K16-to-K20",
+  "head_sha": "6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855",
+  "job_id": 144591732438,
+  "worker_sha256": "fc5f1c208dfb55bf158f67f96790fd98e2dded9796a21e33360fa071adfc8fdc",
+  "run_sha256": "f470cb9efa4e143dafff6f68b0be1d851d8b829fe445604f5b56de81c25ca7a3",
+  "spectrum_member": "current_fixed_spectrum.json",
+  "matrix_block_rows": 256,
+  "face_grid": [
+    48,
+    512
+  ],
+  "artifact": {
+    "id": 15776225530,
+    "name": "q151-extension-47200813531-1-contact-H040-fixed-free-75-K16-to-K20",
+    "size_in_bytes": 14232360,
+    "url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15776225530",
+    "archive_download_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/artifacts/15776225530/zip",
+    "expired": false,
+    "created_at": "2026-12-03T21:22:53Z",
+    "expires_at": "2026-12-08T21:22:51Z",
+    "updated_at": "2026-12-03T21:22:53Z",
+    "digest": "sha256:32c8f96e6a99fa2bfe81a01766863201006dc3d0972553513042eab18abc7847",
+    "workflow_run": {
+      "id": 47200813531,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855"
+    }
+  }
+}
