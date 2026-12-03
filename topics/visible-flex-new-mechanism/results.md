@@ -403,3 +403,9 @@
 
 [d1c813完整证明](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)已三方全文核，root读Federer原文1959 p449 Theorem4.18。对于旧reach≥R的解析Σ及其全局nearest normal graph M，若位移d*<2(R−ρ)，所有长<2ρ且有未改端点的双法弦皆不可能。若全曲率≤1/ρ，真正Federer inf<ρ在离对角处达到，I+rDn可逆使最坏弦成为双法弦，因此仅需核改区。新.11全平头低峰χ的7段位移界d*<.00862、5段真实对齐>.14支付全投影和mixed排除；原.06两profile同样通过mixed。尚未通过改区曲率与改区双方弦；新free高度/叶不能借旧守卫。
 
+
+
+### 五真实窗口首个非线性有限步实返（2026-12-03）
+
+[完整实际记录](results/R938-one-actual-finite-step-on-the-five-window-full-transfer-leaf.md)c49e经root官读并核：run47000151407第一试验完成，theta=1.13657068e−11，三SL2归一有限除差<8e−14，两真实paired容差下I3/I5均下降，真实改变量约−1.26e−8/−1.27e−6。完整材料新NPZ7d842保留；I3≈1155/I5≈104906仍未零。独立绝对相减第五量误差与变化同量级，未作有向符号证或额外高相对精度声称。新厚度仅样本，不继承旧母本。
+
