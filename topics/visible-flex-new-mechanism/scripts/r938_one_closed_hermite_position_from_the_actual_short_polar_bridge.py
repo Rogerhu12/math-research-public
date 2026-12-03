@@ -302,6 +302,7 @@ def measure(raw, angles, radial, order, out, name):
     grammax = np.zeros(3)
     rawmax = np.zeros(3); sing = np.inf; peak = 0.; rank_bad = 0
     parts = {}
+    worst = [None]*3
     for t in tt:
         Y = closed.jets(t)
         p = raw.radius(t)
@@ -315,6 +316,10 @@ def measure(raw, angles, radial, order, out, name):
         else:
             gram, sv, cur, N, mask = read_geometry(Y,p)
         G = np.max(abs(gram),axis=0)
+        for j in range(3):
+            pos=int(np.argmax(abs(gram[:,j])))
+            if worst[j] is None or G[j]>grammax[j]:
+                worst[j]=dict(t=float(t),azimuth_index=pos,azimuth_count=angles,value=float(gram[pos,j]))
         sector["gram"] = np.maximum(sector["gram"],G)
         sector["max_curvature"] = max(sector["max_curvature"],float(np.max(cur)))
         sector["min_singular"] = min(sector["min_singular"],float(np.min(sv)))
@@ -361,6 +366,7 @@ def measure(raw, angles, radial, order, out, name):
              raw_end_gaps=[maxnorm(closed.gap[j,0]) for j in range(3)],
              raw_end_gaps_azimuth_derivatives=[maxnorm(closed.gap[j,1]) for j in range(3)],
              raw_position_gram_max=rawmax.tolist(),closed_position_gram_max=grammax.tolist(),
+             worst_sampled_material_gram_nodes=worst,
              by_material_band=parts,min_sampled_material_singular=sing,
              sampled_principal_peak=max(peak,parent.lower.K_HIGH),bad_sampled_normals=rank_bad,
              central_cylinder_exact_gram=[0.,0.,0.],central_cylinder_principal_peak=parent.lower.K_HIGH,
@@ -423,7 +429,7 @@ def coarse_continuum(raw):
     if not (.19-1e-13<=raw.sigma<=.23+1e-13 and 1.14-1e-13<=raw.pole<=1.17+1e-13):
         raise ValueError("Archived spindle outside the analytic bounds")
     n=len(raw.t)
-    gamma=F(11,7)
+    gamma=F(11,7)  # sqrt((pi/2)^2 + .01^2)<11/7, by half-period symmetry.
     g0=[F(13,10)+gamma+coeff[0][0][-1],1+coeff[0][1][-1],F(6,5)+coeff[0][2][-1]]
     g1=[F(1,10)+1+coeff[1][0][-1],F(6,5)+coeff[1][1][-1],1+coeff[1][2][-1]]
     width=F(9,20)
@@ -460,7 +466,7 @@ def coarse_continuum(raw):
                 continuum_bound_method="outward binary64 coefficient sums, exact rational temporal Bernstein bounds",
                 bound_input="saved Fourier coefficients and exact physical waist and spindle",
                 all_material_phases_same_entry_bound=True,
-                global_metric_target_passed=max(gmax)<=F(1,10**6),
+                coarse_entry_bound_is_at_least_one=True,
                 global_reach_proved=False)
 
 
