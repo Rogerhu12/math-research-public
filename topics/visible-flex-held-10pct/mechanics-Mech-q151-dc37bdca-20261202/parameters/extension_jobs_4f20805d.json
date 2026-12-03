@@ -1,16 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "First continue both actual 30-degree hand branches from their own complete K20 endpoints to K24; in parallel compute genuine H060 fixed-amplitude and phase segments from signed original and L2 fields. Previously completed equilibria and source checks are reused, and each physical convergence axis remains separate.",
+  "purpose": "Continue three actual hand equilibria in their own control/contact spaces, restore the four batch35 jobs that failed before any new equilibrium (exact parent-angle bytes and omitted compatible source-bank interface), and independently receive the already completed original native64 60-degree K25 archive.",
   "source_parameters": [
-    "parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_4f20805d.json",
-    "parameters/contact_F15_30deg_increasing_actual_K20_to_K24_4f20805d.json",
+    "parameters/contact_F15_30deg_increasing_actual_K20_to_K24_signed_angle_4f20805d.json",
+    "parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_signed_angle_4f20805d.json",
+    "parameters/contact_F15_80deg_actual_K16_to_K20_4f20805d.json",
+    "parameters/received_original_fold_a60_K25_only_4f20805d.json",
     "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
     "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-30deg-increasing-K20-to-K24",
-      "script": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "name": "contact-F15-30deg-increasing-K20-to-K24-signed-angle",
+      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -19,9 +21,9 @@
         "--out",
         "{out}",
         "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_increasing_actual_K20_to_K24_4f20805d.json",
+        "{task}/parameters/contact_F15_30deg_increasing_actual_K20_to_K24_signed_angle_4f20805d.json",
         "--parent-plan-sha256",
-        "0f0dfe6e909fd706743e9d52eacc1cbb47b0c7481753f9c19d58ebcbca9c6f31",
+        "5169be0cdae6de4ca1c693d01ab564fa5976b69e6c5731cb4365b177ecc8ad65",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -31,8 +33,8 @@
       ]
     },
     {
-      "name": "contact-F15-30deg-decreasing-K20-to-K24",
-      "script": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "name": "contact-F15-30deg-decreasing-K20-to-K24-signed-angle",
+      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -41,9 +43,9 @@
         "--out",
         "{out}",
         "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_4f20805d.json",
+        "{task}/parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_signed_angle_4f20805d.json",
         "--parent-plan-sha256",
-        "f2ecef918fb3d35a8df101ac682260e1a9edc2da8ebd9daa43f4d2777115ad06",
+        "0c435b6f8134ab7939038bd40e0602f54f729a0d2b1481695be0af5b726f81d7",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -53,7 +55,29 @@
       ]
     },
     {
-      "name": "H060-L2-actual-five-fixed-high-amplitude-segments",
+      "name": "contact-F15-outgoing80-kp256-K16-to-K20",
+      "script": "contact_F15_nested_terminal_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_80deg_actual_K16_to_K20_4f20805d.json",
+        "--parent-plan-sha256",
+        "cf670f8eb78f57003a66669c743c8a0f4c5af237f0f22555fcd959ddb888f5fb",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-L2-actual-five-fixed-high-amplitude-segments-bank-interface-restored",
       "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
         "--cache",
@@ -73,7 +97,7 @@
       ]
     },
     {
-      "name": "H060-L2-actual-amplitude-interiors-and-two-phase-segments",
+      "name": "H060-L2-actual-amplitude-interiors-and-two-phase-segments-bank-interface-restored",
       "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
         "--cache",
@@ -90,6 +114,18 @@
         "60",
         "--minutes",
         "255"
+      ]
+    },
+    {
+      "name": "original-a60-K25-native64-signed-archive-only",
+      "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/received_original_fold_a60_K25_only_4f20805d.json",
+        "--plan-sha",
+        "b559d91b66fff239c0a0e3215d89b9ebcca2da3dee07b2932281a02ad7a542a5",
+        "--out",
+        "{out}/original60"
       ]
     }
   ]

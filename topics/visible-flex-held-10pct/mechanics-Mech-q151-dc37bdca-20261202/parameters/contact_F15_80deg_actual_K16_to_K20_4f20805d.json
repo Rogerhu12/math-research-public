@@ -1,0 +1,39 @@
+{
+  "schema": "q151-F15-measured-K16-to-K20-80-degree-v1",
+  "target_K": 20,
+  "anchor": {
+    "kind": "K16-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "run": "47096280639",
+    "case": "contact-F15-outgoing80-kp256-K12-to-K16",
+    "source_sha": "eae67ce7f3ac8d071d635bfa90a1abcb99688c82",
+    "producer_sha256": "a45303e6130134850f8bd00e815cb96f9fb876f4a2684dffc35ad3247454d336",
+    "receipt_path": "results/runs/47096280639/extension-1-contact-F15-outgoing80-kp256-K12-to-K16/run.json",
+    "receipt_sha256": "a8c13c9a7249d67834714e4915a691904b64281659f6c04fbdf5aa3ad0aaed63",
+    "artifact_id": 15715124889,
+    "zip_bytes": 9668369,
+    "zip_sha256": "873daea37205d55e3c608628a2139a5e34b391aa2f884555d30c4f8b6b28392b",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "7cd106d8d9f531f4db380babd93858736ed7b9675832733ae38c444f93b2bb55",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "71c692e658728e80560452dd366414818efadca98d353cc95f20baf01d625c0a",
+    "endpoint": "completed/6eb76525bc613e6487e6e80ced4efb1233339fdc705a97949134d66ae3f9a023.npz",
+    "endpoint_sha256": "6eb76525bc613e6487e6e80ced4efb1233339fdc705a97949134d66ae3f9a023",
+    "x_sha256": "653ee56ea36d6c3a3d5757038ba9a1bdea52ee63e937a5607a5f6459719988a3",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.0013774215114679411,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 16,
+      "M": 8,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "f4da835b7c153f5e2f00f73631bd80b1a3893e369d9c8936483b49e4a4d05164",
+      "W_sha256": "8478df8f0da5096a964a934f9e9aa73ff857811c14a5e3df7e4b5fff6b0729fd"
+    }
+  },
+  "scope": "Four more radial Cartesian orders on the same fine material finger mesh and fixed doubled penalty at the actual signed outgoing 80-degree field. A separate changed-field tangent and physical observable comparison are required by this axis."
+}

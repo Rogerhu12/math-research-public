@@ -1,0 +1,148 @@
+{
+  "schema": "q151-held-actual-K20-parent-control-repair-v1",
+  "branches": [
+    {
+      "direction": "increasing",
+      "original_parent_receipt_sha256": "8c7d6816fac0282a7bbbbb7b57e686f4edb01aa0eca2bd3a6bf9814a4fddef48",
+      "parent_summary_sha256": "7308d14180a9a6e09cbc90764af318897f5dcd7d572d6a14573ab74643e95712",
+      "parent_progress_sha256": "f585fcb68e4769db71ac339335494e44d6ec1623da65498f8d61279e3a6a484d",
+      "failed_run": "47103963604",
+      "failed_case": "contact-F15-30deg-increasing-K20-to-K24",
+      "failed_source": "fcb7353dea9ba4d354ca6620f80512003ee33287",
+      "job": 144244753303,
+      "failure_artifact_id": 15716107665,
+      "zip_sha256": "eb4e94be1aec7aaecefe7ca40d795767390c7f6c5469087d545caf384a138ebe",
+      "zip_bytes": 385,
+      "failed_receipt_sha256": "5e45709fddbe8312f01b74d594ad99f3db975cd3f987fe241103e938b583d990",
+      "failure_sha256": "52aea04a3e844057a45411cdf1c33913309e2ba06d8a8ba41242dfc64cacc84f",
+      "failure": {
+        "type": "ValueError",
+        "message": "Different control, complete dimension or original spectrum classification",
+        "frames": [
+          {
+            "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+            "line": 219,
+            "function": "main"
+          },
+          {
+            "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+            "line": 30,
+            "function": "run"
+          },
+          {
+            "file": "contact_held_signed_terminal_4f20805d.py",
+            "line": 53,
+            "function": "terminal"
+          },
+          {
+            "file": "contact_F15_30deg_fine_4f20805d.py",
+            "line": 28,
+            "function": "check"
+          }
+        ]
+      },
+      "observed_control_mismatch": [
+        {
+          "key": "theta_deg",
+          "signed": 29.999999999999996,
+          "requested": 30
+        }
+      ],
+      "old_plan_sha256": "0f0dfe6e909fd706743e9d52eacc1cbb47b0c7481753f9c19d58ebcbca9c6f31",
+      "repaired_plan_sha256": "5169be0cdae6de4ca1c693d01ab564fa5976b69e6c5731cb4365b177ecc8ad65",
+      "repaired_registered_control": {
+        "K": 20,
+        "M": 8,
+        "theta_deg": 29.999999999999996,
+        "radial": 48,
+        "angular": 1536,
+        "penalty": 128,
+        "A_sha256": "0ddcd407920142632649d257661a9e2efc782525a97ef14aa4b66e186fa9e7b1",
+        "W_sha256": "7318093c793c34b7eb4a3501b9be73ce36bd001d34620e17c10874b487e17446"
+      },
+      "spectrum_head": {
+        "classification": "resolved_positive",
+        "dimension": 1029,
+        "active_side_lowest": 0.03621679701799353,
+        "tolerance": 0.0002,
+        "projected_inf": 0.000006523695661897477
+      },
+      "parent_coordinates": 1035,
+      "gradient_and_frame_member_hashes_agree_in_published_manifest": true,
+      "registered_terminal_members": 14,
+      "new_K24_states_in_failed_artifact": 0
+    },
+    {
+      "direction": "decreasing",
+      "original_parent_receipt_sha256": "be9583d69fe8b81f0246ae3941190d84486ea0faa05c46cf62713f704bdb938a",
+      "parent_summary_sha256": "b6f38da9df25d6425b9602647c5bdd91eafb01fc7d4faad36005bc6e550c2fe4",
+      "parent_progress_sha256": "008112af9e524dedcd544499cb84207d16720b2c84ccf3c3e238f4492cbb9025",
+      "failed_run": "47103963604",
+      "failed_case": "contact-F15-30deg-decreasing-K20-to-K24",
+      "failed_source": "fcb7353dea9ba4d354ca6620f80512003ee33287",
+      "job": 144244753352,
+      "failure_artifact_id": 15717480706,
+      "zip_sha256": "eb4e94be1aec7aaecefe7ca40d795767390c7f6c5469087d545caf384a138ebe",
+      "zip_bytes": 385,
+      "failed_receipt_sha256": "be57b4ef515f1973c078c505692ddf73c54e96a54b619968afeb90ebf567854b",
+      "failure_sha256": "52aea04a3e844057a45411cdf1c33913309e2ba06d8a8ba41242dfc64cacc84f",
+      "failure": {
+        "type": "ValueError",
+        "message": "Different control, complete dimension or original spectrum classification",
+        "frames": [
+          {
+            "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+            "line": 219,
+            "function": "main"
+          },
+          {
+            "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+            "line": 30,
+            "function": "run"
+          },
+          {
+            "file": "contact_held_signed_terminal_4f20805d.py",
+            "line": 53,
+            "function": "terminal"
+          },
+          {
+            "file": "contact_F15_30deg_fine_4f20805d.py",
+            "line": 28,
+            "function": "check"
+          }
+        ]
+      },
+      "observed_control_mismatch": [
+        {
+          "key": "theta_deg",
+          "signed": 29.999999999999996,
+          "requested": 30
+        }
+      ],
+      "old_plan_sha256": "f2ecef918fb3d35a8df101ac682260e1a9edc2da8ebd9daa43f4d2777115ad06",
+      "repaired_plan_sha256": "0c435b6f8134ab7939038bd40e0602f54f729a0d2b1481695be0af5b726f81d7",
+      "repaired_registered_control": {
+        "K": 20,
+        "M": 8,
+        "theta_deg": 29.999999999999996,
+        "radial": 48,
+        "angular": 1536,
+        "penalty": 128,
+        "A_sha256": "0ddcd407920142632649d257661a9e2efc782525a97ef14aa4b66e186fa9e7b1",
+        "W_sha256": "7318093c793c34b7eb4a3501b9be73ce36bd001d34620e17c10874b487e17446"
+      },
+      "spectrum_head": {
+        "classification": "resolved_positive",
+        "dimension": 1029,
+        "active_side_lowest": 0.016007538026449775,
+        "tolerance": 0.0002,
+        "projected_inf": 0.0000036315524494234808
+      },
+      "parent_coordinates": 1035,
+      "gradient_and_frame_member_hashes_agree_in_published_manifest": true,
+      "registered_terminal_members": 14,
+      "new_K24_states_in_failed_artifact": 0
+    }
+  ],
+  "scope": "The failure was raised by the strict terminal registration before initializing a new trial space. The two repaired plans take the stored angle verbatim. All other registered physical fields and original spectrum classifications retain their signed values. Full arrays are checked from the signed archives in the physical jobs."
+}

@@ -206,7 +206,7 @@ def restore(out,contract,nb,arrays):
     return done,saved
 
 
-def read_bank(shell,solvers,rule,specs,out,deadline=None,group=8):
+def read_bank(shell,solvers,rule,specs,out,deadline=None,group=8,*,state_reader=None,write_rows=True):
     require(1<=group<=32,'Expected 1 through 32 streamed source blocks per checkpoint')
     require(rule.meta['source_aligned'] and rule.meta['nt']==128 and rule.meta['order'] in (3,5)
             and rule.meta['axes']['shoulder']['panels']==855,'Different source-aligned integration rule')
@@ -219,7 +219,10 @@ def read_bank(shell,solvers,rule,specs,out,deadline=None,group=8):
         if model is not shell:
             require(layout(model)==reference and v1.provenance(model._source,())['input_sha256']==material,
                     'Group only identical native geometry, material carriers and controls')
-    fields,requests,keys=read_states(specs,solvers,shell.size)
+    if state_reader is None:
+        fields,requests,keys=read_states(specs,solvers,shell.size)
+    else:
+        fields,requests,keys=state_reader(specs,solvers,shell)
     by_x={field:[h for sha,h in keys if sha==field] for field in fields}
     index={key:i for i,key in enumerate(keys)}
     sizes=(len(keys),shell.size)
@@ -275,8 +278,16 @@ def read_bank(shell,solvers,rule,specs,out,deadline=None,group=8):
                      maximum_surface_abs=float(max(arrays['peaks'][i,1:])),min_area_ratio=float(arrays['area'][i]))
             solve=solvers[h]
             obs.update(v1.assess(solve.s,solve,r,fields[key],arrays['gradient'][i]))
+            fixed=r['target_mm'] is not None
+            lifted_fixed=fixed or obs['active_C_nonnegative']
+            lift=solve.control(r['degree'],lifted_fixed)[5]
+            reactions=lift.T@arrays['gradient'][i]
+            obs['S_constraint_reaction_N']=float(reactions[-1])
+            if lifted_fixed:
+                canonical=solve.control(0.,True)[5].T@arrays['gradient'][i]
+                obs['canonical_Ccos_reaction_N'],obs['canonical_Csin_reaction_N']=map(float,canonical)
             obs['registration_min_eigen_mm2']=float(solve.s.strains(fields[key])['registration_min_eigen_mm2'])
             rows.append(dict(**r,**obs))
         result['rows']=rows
-    v1.save(out/'observations.json',result)
+    v1.save(out/'observations.json',result if write_rows else {k:v for k,v in result.items() if k!='rows'})
     return result
