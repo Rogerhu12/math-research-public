@@ -1,0 +1,180 @@
+{
+  "schema": "q151-held-local-angle-return-v1",
+  "official_local_summary_sha256": "e779b2fed203b92462ed4e14879cf9cb8ab92920a76f786ece70060396ea7cc3",
+  "run": "47016983500",
+  "actions_source": "cb7c0f6fa433969303214929f76c204219f79c0f",
+  "solver_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "new_equilibria": 24,
+  "stationary": 24,
+  "producer_no_resolved_negative": 24,
+  "independent_field_passes": 0,
+  "adjacent_angle_pairs_passing_all_nine_values": 8,
+  "qualified_angle_pairs_with_both_independent_fields": 0,
+  "worst_pair_change_by_observable": {
+    "torque_Nm": {
+      "relative_to_fine": 0.0000012265233902690246,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996
+    },
+    "potential_J": {
+      "relative_to_fine": 1.5272663649372675e-11,
+      "direction": "increasing",
+      "theta_deg": 27.5
+    },
+    "C_over_C0": {
+      "relative_to_fine": 2.069890162015949e-7,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996
+    },
+    "projected_amplitude_ratio": {
+      "relative_to_fine": 1.6477164102115754e-7,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996
+    },
+    "membrane_J": {
+      "relative_to_fine": 0.0000016702020645387157,
+      "direction": "increasing",
+      "theta_deg": 35
+    },
+    "bending_J": {
+      "relative_to_fine": 6.431464734328028e-7,
+      "direction": "decreasing",
+      "theta_deg": 25
+    },
+    "surface_abs": {
+      "relative_to_fine": 0.0000010103923365233275,
+      "direction": "decreasing",
+      "theta_deg": 25
+    },
+    "plus_finger_N": {
+      "relative_to_fine": 9.931062345260553e-7,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996
+    },
+    "minus_finger_N": {
+      "relative_to_fine": 0.0000018986181863982982,
+      "direction": "increasing",
+      "theta_deg": 35
+    }
+  },
+  "thirty_degree_states": [
+    {
+      "step_deg": 2.5,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996,
+      "torque_Nm": 0.13844747111163208,
+      "potential_J": 0.014085906201864711,
+      "C_over_C0": 1.2608922155262683,
+      "projected_amplitude_ratio": 1.2723471043550219,
+      "membrane_J": 0.0074892292355592605,
+      "bending_J": 0.006443173294148105,
+      "surface_abs": 0.004681313963961085,
+      "plus_finger_N": 5.882053965220352,
+      "minus_finger_N": 5.882052555383757,
+      "minimum_ritz": 0.03392993563361646,
+      "stability": "no_resolved_negative",
+      "grad_inf_scaled": 0.0000016184398452412808,
+      "stationary": true,
+      "x_sha256": "470e7702939d5174121b678c191fa01589ba2fa7de81d57e2c8f3bd468de61bb",
+      "independent_field_gate": false
+    },
+    {
+      "step_deg": 2.5,
+      "direction": "decreasing",
+      "theta_deg": 29.999999999999996,
+      "torque_Nm": 0.05814072826800232,
+      "potential_J": 0.013222448168777113,
+      "C_over_C0": 1.079950126615709,
+      "projected_amplitude_ratio": 1.1505650532831004,
+      "membrane_J": 0.003428927089359367,
+      "bending_J": 0.00972481849294644,
+      "surface_abs": 0.00421416358142186,
+      "plus_finger_N": 3.4347663537876105,
+      "minus_finger_N": 3.4347714340876117,
+      "minimum_ritz": 0.025054622337876253,
+      "stability": "no_resolved_negative",
+      "grad_inf_scaled": 0.0000033351928832790994,
+      "stationary": true,
+      "x_sha256": "91dd1bfa60bb2a3c71241e04cdf930eb325295f4e75c386e75e239172c46a84f",
+      "independent_field_gate": false
+    },
+    {
+      "step_deg": 1.25,
+      "direction": "increasing",
+      "theta_deg": 29.999999999999996,
+      "torque_Nm": 0.1384473013027787,
+      "potential_J": 0.014085906201877309,
+      "C_over_C0": 1.260891954535483,
+      "projected_amplitude_ratio": 1.272346894708336,
+      "membrane_J": 0.007489233310019785,
+      "bending_J": 0.0064431693820455604,
+      "surface_abs": 0.0046813170278022665,
+      "plus_finger_N": 5.882048123721688,
+      "minus_finger_N": 5.88205027229736,
+      "minimum_ritz": 0.03392919398112593,
+      "stability": "no_resolved_negative",
+      "grad_inf_scaled": 0.000001811175919661488,
+      "stationary": true,
+      "x_sha256": "fc82605dd525b3aec90a36c1bc302f733445499069b1da388ee6d6f2eaed14c6",
+      "independent_field_gate": false
+    },
+    {
+      "step_deg": 1.25,
+      "direction": "decreasing",
+      "theta_deg": 29.999999999999996,
+      "torque_Nm": 0.05814074253463904,
+      "potential_J": 0.013222448168797338,
+      "C_over_C0": 1.0799501451915896,
+      "projected_amplitude_ratio": 1.1505650655928594,
+      "membrane_J": 0.0034289265444109956,
+      "bending_J": 0.009724819018285945,
+      "surface_abs": 0.004214163902132455,
+      "plus_finger_N": 3.4347695889010508,
+      "minus_finger_N": 3.4347696402384855,
+      "minimum_ritz": 0.025054702702610676,
+      "stability": "no_resolved_negative",
+      "grad_inf_scaled": 0.0000029676858273088984,
+      "stationary": true,
+      "x_sha256": "a4aac2adcc278e4ceeae9a6d2a9dcab2a137867afb56b4d09e22bd9744df0a2e",
+      "independent_field_gate": false
+    }
+  ],
+  "local_work": {
+    "2.5": {
+      "branch_trapezoid_J": {
+        "increasing": 0.015827797769127665,
+        "decreasing": -0.01232375431537595
+      },
+      "branch_delta_U_J": {
+        "increasing": 0.013102980124947549,
+        "decreasing": -0.013102980124920866
+      },
+      "summed_work_J": 0.003504043453751715,
+      "summed_delta_U_J": 2.6683516507475247e-14
+    },
+    "1.25": {
+      "branch_trapezoid_J": {
+        "increasing": 0.014873125752502773,
+        "decreasing": -0.012078974805927735
+      },
+      "branch_delta_U_J": {
+        "increasing": 0.013102980124930282,
+        "decreasing": -0.013102980124897412
+      },
+      "summed_work_J": 0.0027941509465750376,
+      "summed_delta_U_J": 3.286954042280854e-14
+    }
+  },
+  "work_change_relative_to_fine": 0.2540637641809711,
+  "observed_candidate_branch_switch_intervals_deg": {
+    "increasing": [
+      30,
+      31.25
+    ],
+    "decreasing": [
+      28.75,
+      27.5
+    ]
+  },
+  "interpretation": "The two angle schedules agree on their common points. Independent spatial readbacks failed all 24 states. The local work is a trapezoid on each finite-model branch, with independent initial anchors; no physical hysteresis certification."
+}

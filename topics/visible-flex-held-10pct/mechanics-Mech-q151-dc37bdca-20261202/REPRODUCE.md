@@ -799,3 +799,16 @@ python scripts/free_paths_F90_source_span_figures_4f20805d.py --cache "$Q151_CAC
 脚本准备时本地执行器仍不可用，未声称已编译或产新PNG；实际CI返回后记录真实数值/图/退出状态。源幅值内部读取和F90入口均支持独立进度工件ID或本地ZIP与完整SHA的恢复，未完成点不补零。既有h020固定指距、其他厚度/端部及源折点作业继续运行，不重复派发。
 
 本批同时补齐发布阶段的来源清单登记：每次普通push尝试先fetch最新main，只恢复本run唯一的数值回执目录，再由 `merge_source_manifest_4f20805d.py` 在runner本地读取完整清单。它只插入本会话16–21六件固定SHA回执所列的新键，原清单字节保留；已有不同值不覆盖，写独立 `source_manifest_merge_4f20805d.json` 状态。16本身没有patch对象，只加指向其原回执的条目。manifest错误不阻断数值回执发布；源清单实际合入状态须等真实CI返回，不提前称已完成。
+
+### 11.29 第十七计算批：固定同步端真实续算和D150首次接收（4f20805d）
+
+活动请求与 `parameters/extension_jobs_4f20805d_seventeenth.json` 相同，只有两项。h020固定指距同步端的原任务在300分钟预算结束时保留85态，官方run46926975423/artifact15689905866，ZIP `f59fe03fe5543845ab0eb6cc3a42800d3444cd367ced7d21f76dc8d2e6cfb2c0`。先核完整ZIP及全部实际数组，保留index0–84，index85从回程295°继续60态，之后依原模型选择释放和独立读场。原两个h020父参数逐字段不变；本批不重发其续算。原85态全部本级驻定，4谱未决，独立读场尚无；[小前缀回执](results/contact_h020_fixed_sync_timeout_text_4f20805d.json) 不冒充二进制检验。
+
+D150的接收入口核官方run清单的Git对象、完整ZIP `65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6`、333成员、324状态及972原数组和父链，再用原后处理脚本生成三件小结果及实际输出哈希。当前74相位小表仅来自四件小于100KB文本，尚未读取大源件。它与新正式结果核对后，只画D150分项E(C)与六工况C(α)，不重画五个H150单图；同作业内对h080已返回ZIP作首次独立数组核验，重建旧三表只验哈希而不发布替代旧结果。该接收总计零次新积分、零次平衡。各子阶段独立实记成功或失败。
+
+```bash
+python scripts/contact_resume_h020_4f20805d.py --case contact-h020-fixed-sync-L2 --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/contact-h020-fixed-sync"
+python scripts/free_paths_D150_first_reception_4f20805d.py --out "$Q151_OUT/D150-first-reception" --also-audit-h080
+```
+
+另外接收三个已发生结果，不触发重算：run47036070638中sync-binary和compact两个子阶段各自通过；run47016983500局部2.5/1.25°的24态在原规则驻定但独立场0/24、局部功差25.4064%；同run的30°自由幅源平衡在G3/G5全569切向驻定。最后两端同规则能差由 `amplitude_aligned_zero_well30_4f20805d.cjs` 读取已验四份小源字节相减。代码、父场、子回执、两规则和未过的物理门均由本批小回执链接。已通过的软件检查不再运行。[软件接收](results/contact_sync_binary_compact_receipts_4f20805d.json) · [角步摘要](results/contact_local_angle_return_4f20805d.json) · [30°源积分](results/free_shell_H060_K17_well30_aligned_observed_4f20805d.json)
