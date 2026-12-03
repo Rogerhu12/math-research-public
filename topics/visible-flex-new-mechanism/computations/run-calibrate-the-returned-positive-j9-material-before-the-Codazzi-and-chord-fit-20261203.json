@@ -1,0 +1,157 @@
+{
+  "identity": "Correct the Gauss determinant and physical weak Codazzi and chord rows on the returned positive J9 metric",
+  "source_script": "scripts/r935_the_actual_calibrated_j9_metric_with_four_material_chord_rows.py",
+  "source_git_blob": "18472fdb8326ade3753b958b5e9b8402f6be8ffc",
+  "source_commit": "f3c9e2664d3812567f4b04ba0832667f343c71b0",
+  "dependency_blobs": {
+    "scripts/r935_longdouble_refined_meridian_and_rotation_fields.py": "8b5ead92c3edab53fd4142060e1b11da7c43c55c",
+    "scripts/r935_matched_quadratic_pole_and_physical_rotation_derivatives.py": "f1bb7b5ffa5a2685993e369b0f094b47c7c509da",
+    "scripts/r935_seventh_work_from_the_global_rotation_action.py": "6546db230672980a3cd336aedd24125ef0f29529",
+    "scripts/r935_weak_fifth_work_without_cofactor_second_derivatives.py": "febc955e4ee05a278723640897b5d6b0e3c17d8e",
+    "scripts/r935_cubic_rational_rotation_closure_on_the_thick_octic.py": "60ba61212231563054ff743fb6d3a330c6d04b6c",
+    "scripts/r935_the_full_fixed_metric_cayley_equation_on_a_reflected_thick_sphere.py": "198724243b70491eb0c9170eaa9e92264e566726",
+    "scripts/r935_continue_the_received_full_cayley_fields_to_larger_fixed_loads.py": "aa063de8e61e74c5b4adc592c70c3d6438ac9122",
+    "scripts/r935_one_material_for_the_full_rational_rotation_polynomial.py": "6fce7e3bb912d4805c4b74e85ec53bb25ffab41a",
+    "scripts/r935_nonaxisymmetric_common_reference_for_the_received_rational_rotation.py": "4b35bee2682c9e2bee78c95050f7842f79b508b8",
+    "scripts/r935_drive_the_full_polynomial_by_registered_material_motion_and_tangent_balls.py": "666ba185e08a4d90dc9c5fda9dced912c22e4ccf",
+    "scripts/r935_the_isolated_13_26_39_52_fourth_order_cap_transfer.py": "b90175a7a6b7a4712819f97aafe05bddd70b001f",
+    "scripts/r935_overlap_tracked_primary_modes_and_the_released_fifth_ring.py": "f138a03720c8a299f267801f38c7400fbf1b2383",
+    "scripts/r935_continuous_sturm_phase_and_the_released_ring_width.py": "a1a03ac4390a379409eba032b0c42bd37a1ea622",
+    "scripts/r935_two_ended_polar_work_on_the_continuously_tracked_ring.py": "9d0f1b45d9032b80249d80d791bce9737c2a97a2",
+    "scripts/r935_unit_Gauss_rotation_and_scalar_closure_across_the_actual_octic_sheets.py": "05fa5a37eaf972a58cfb4dd469d9dde6258e9eaa",
+    "scripts/r935_unit_Gauss_scalar_family_on_the_frozen_continuous_fifth_ring.py": "7fb4133b89f08c3836fc7d1a47a255ac89a11589",
+    "scripts/r935_solve_both_polar_Hopf_moments_in_the_actual_ring_isothermal_chart.py": "d0af9aee4877b597a014644a98a0e38112368a45",
+    "scripts/r935_optimize_the_archived_full_connection_on_one_common_affine_material.py": "1f8d6158ff8da66f37fd76c838adf59811d13cb7",
+    "scripts/r935_global_rational_Gauss_chart_and_full_time_Codazzi_operator.py": "a7e590387d4d44f198a67a15577cc240d7c4e8f4",
+    "scripts/r935_positive_common_metric_recovery_by_one_global_elliptic_operator.py": "ffdad7dd42f4be26a18994f5a55dfd6e5b1431a5",
+    "scripts/r935_true_levi_civita_curvature_on_each_recovered_inverse_metric.py": "80064a560c19ccdb0285bb83d19777f37bd3e687",
+    "scripts/r935_directed_whole_atlas_Levi_Civita_and_regular_polar_meridian.py": "a7e82711fe4df6e1d8efe05d8fb4ef46ca451c3b",
+    "scripts/r935_freeze_and_restore_the_single_global_material_chart.py": "1667d64ee3780bbbe566a5abb1a018ea0d1833b6"
+  },
+  "artifacts": {
+    "prior": {
+      "run": 46983700859,
+      "job": 143831506589,
+      "artifact": 15667172983,
+      "bytes": 64954351,
+      "sha256": "9619d5dbd06db3f58fe7d3d14f17559a3ddef6b27b1819ea324e1a11f3920c12",
+      "summary_sha256": "f071170c135e41de9ed72aeaab9ad3d4e7b34ecb96b0ecee3a0fd1ba278f70ab"
+    },
+    "positive": {
+      "run": 46997806643,
+      "job": 143881875910,
+      "artifact": 15669048344,
+      "bytes": 12634178,
+      "sha256": "87a9e3a7a8e0a514c80da7907877a9624965e7ae1c7f5856b489a5efb9cff9b8",
+      "summary_sha256": "506ff68259c2b61c43ee734c61d3bed43c988000485e6780f8b6824e6902cc77"
+    }
+  },
+  "saved_states": {
+    "prior": [
+      {
+        "name": "actual-affine-reference.npz",
+        "sha256": "11226bb040b86846cba4aee5216af45519790f078d9acd867756aa28a1271dc4"
+      },
+      {
+        "name": "t3-material-chart.npz",
+        "sha256": "9b1e23329fff1fd6af1d10fa907df4c4c49a1342c77659d8dc0b43d7949ca435"
+      }
+    ],
+    "positive": [
+      {
+        "name": "positive-frozen-3.npz",
+        "sha256": "00bc93d1f89d653fc9d78c0078a7e88a9800ebc483bc08e6528bae87998527df"
+      },
+      {
+        "name": "positive-curvature-3.npz",
+        "sha256": "24630e5fa6cc3206278919d55b93defc0538ad27e2b19ca7f08b93356c16e92e"
+      }
+    ]
+  },
+  "argv": [
+    "--config",
+    "{CONFIG}",
+    "--antecedent",
+    "received/prior.json",
+    "--positive-summary",
+    "received/positive.json",
+    "--reference",
+    "received/prior-states/actual-affine-reference.npz",
+    "--snapshot",
+    "received/prior-states/t3-material-chart.npz",
+    "--inverse",
+    "received/positive-states/positive-frozen-3.npz",
+    "--curvature",
+    "received/positive-states/positive-curvature-3.npz",
+    "--output",
+    "result"
+  ],
+  "scope": "Same returned globally positive d=3, J=9 material for every correction. Fix the Gauss density using its own LC field, then vary only the second form using determinant-one factors. The final level freezes every coefficient, changes weak quadrature and held time rows, and reads genuine path-dependent developed positions and their independently differentiated Gram. The all-time polynomial envelope uses sampled material nodes. No whole sphere, actual reach, embedding, diameter, or .3D material certificate is inferred.",
+  "frozen_sha256": {
+    "antecedent": "f071170c135e41de9ed72aeaab9ad3d4e7b34ecb96b0ecee3a0fd1ba278f70ab",
+    "positive_summary": "506ff68259c2b61c43ee734c61d3bed43c988000485e6780f8b6824e6902cc77",
+    "reference": "11226bb040b86846cba4aee5216af45519790f078d9acd867756aa28a1271dc4",
+    "snapshot": "9b1e23329fff1fd6af1d10fa907df4c4c49a1342c77659d8dc0b43d7949ca435",
+    "inverse": "00bc93d1f89d653fc9d78c0078a7e88a9800ebc483bc08e6528bae87998527df",
+    "curvature": "24630e5fa6cc3206278919d55b93defc0538ad27e2b19ca7f08b93356c16e92e"
+  },
+  "calibrated_fit": {
+    "coefficient_limit": 0.4,
+    "chord_weight": 4,
+    "levels": [
+      {
+        "stride": [
+          6,
+          2
+        ],
+        "train_tests": 24,
+        "times": [
+          0,
+          0.5,
+          1
+        ],
+        "equator_sub": 1,
+        "target": 0.12,
+        "updates": 7
+      },
+      {
+        "stride": [
+          4,
+          2
+        ],
+        "train_tests": 36,
+        "times": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "equator_sub": 2,
+        "target": 0.3,
+        "updates": 10
+      },
+      {
+        "stride": [
+          2,
+          1
+        ],
+        "train_tests": 51,
+        "times": [
+          0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          0.75,
+          0.875,
+          1
+        ],
+        "equator_sub": 4,
+        "target": 0.3,
+        "updates": 0
+      }
+    ]
+  }
+}
