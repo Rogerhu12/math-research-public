@@ -91,3 +91,6 @@
 
 
 - [完整水平支撑形状的凸reach充分域](results/whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md)：已证明两个局部二阶矩阵门给同一完整球两侧全正常管，预定斜率窗下整个形状函数的可行约束凸；给真实Hodge矩阵、面积、K、严格极图及完整自由ring/cap。全内在圆方程可行仍开。
+
+
+- [有限44阶转角腰与完整厚球、回转极盘标记](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)：已证明正J12卷积真腰与双帽reach≥.34、D<3、四真材料半弦差>.93；有限质量初值无尾，真实圆极盘足作最终刚运标记。全同g圆作用仍待解；明确区别邻题已有sin幂腰。
