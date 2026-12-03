@@ -1,0 +1,22 @@
+[
+  {
+    "name": "H010-phase5-actual-F1p875-K41-to-K49",
+    "script": "amplitude_actual_F1p875_K41_to_K49_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
+      "--plan-sha",
+      "1b81f74c14d084425b8adbb094536442ec420728f2659be5cf59c7c8025ed27a",
+      "--minutes",
+      "275",
+      "--max-steps",
+      "65"
+    ]
+  }
+]
