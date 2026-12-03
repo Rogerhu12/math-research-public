@@ -15,7 +15,7 @@ native x64 47005028442/143991553056在03:55:13、NFF rebase03:55:15成功；main
 
 ## 新径向材料：两条真轴与完整XYZ
 
-**当前唯一新输入**：[共同正时钟](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)，腰R=.31/b=.21/平滑.04，严格A−B>.93=3R，厚闭面若实现则材比>.3。β/正g_j/单λ严格同满足两轴Gauss；六个位置/半径/时间矩线性、精确有限校正及满秩局部稠密已证，但不保证指定目标在正锥内。5c266/3070/3ff6 **run47030226461/job143992975211**，100+70eval后冻系数；只读fd53真端，负扇域/有向经线与纬线/真实曲率/共同H和新t均检查，真flat g_t/tt由实际m_u给出。[实际首返](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)：末5b23a29e，端误.0187956/κ限余−.208545/低扇覆盖−.195585；旧斜向已+.1066但未入选。summaryc211d592/art15683074971/ZIPf392661c。仅接同T/peak首次真全负片，不重同轴拟合。
+**当前唯一新输入**：[共同正时钟](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)，腰R=.31/b=.21/平滑.04，严格A−B>.93=3R，厚闭面若实现则材比>.3。β/正g_j/单λ严格同满足两轴Gauss；六个位置/半径/时间矩线性、精确有限校正及满秩局部稠密已证，但不保证指定目标在正锥内。5c266/3070/3ff6 **run47030226461/job143992975211**，100+70eval后冻系数；只读fd53真端，负扇域/有向经线与纬线/真实曲率/共同H和新t均检查，真flat g_t/tt由实际m_u给出。[实际首返](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)：末5b23a29e，端误.0187956/κ限余−.208545/低扇覆盖−.195585；旧斜向已+.1066但未入选。summaryc211d592/art15683074971/ZIPf392661c。a888/bf879/5e02首次真全负片现已首发：768×36与1536×60，逐RK去混叠阶段真速度(|m|+sqrt(p″/p))/L控CFL，出口即存可恢复prefix/双独立XYZ导；仅同T/peak，不重旧轴fit或旧负解。
 
 [完整纬线图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)用一次固定端领、双真轴/两端二jet、唯一正长度根与真弧长标记使Guu=p²严格。debb16/e10dd给局部H=pCt⊥·k+p′、J=|Ct⊥|²−1，B_q=aH/p，整路径|B|≤πsup|H|/2及全Gram谱范数/rank；六真jet、λ′/λ″、反射C²和精确Jac/transpose均有。∫aH=0与每纬Δ缩放两依赖须消；显式曲率速度主符号幂零，不假设稳定径向初值。数值模块未冒连续区间证。exact接同新p的完整真负片与真fd53外环，不随意填两轴之间。
 
@@ -37,7 +37,7 @@ ce8真闭torus含2e45 Frenet带，D≤9651569049619/4398046511104、全O3材下.
 ## 全物理材料与正G
 
 b91244全材伴随/waist Schur及51e5全肩预算仍有效；原五窗/43,75,123预算仅2.2e−7，不串旧微步。[66688三步](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)末aea9d433已被下一真实计算消费。
-**[11fb7五个新步官返](notes/2026-12-03-five-real-material-steps-cross-the-conditional-fifth-projection-and-leave-a-positive-waist-window.md)** 47024171312/job143972911543：13试/5接受，末78a0125c，I3=500.55950、条件I5=−552.35933、R32=−522.83918/条件R52=576.94460，真W+.01184866仍败。D样2.37658/κD10=.993426；A2=.957387115285。summary232af5ce/art15682791042/73830/ZIP5d3e132e，frozen lower82d7d2b2/upper3da35b11。同iteration3物理线trial9(+1703.57)/10(−563.93)已给条件I5异号；cap从真实端字段定位并在其零叶压I3/W，不重13试；条件第五不当III已解除或全族存在。
+**[11fb7五个新步官返](notes/2026-12-03-five-real-material-steps-cross-the-conditional-fifth-projection-and-leave-a-positive-waist-window.md)** 47024171312/job143972911543：13试/5接受，末78a0125c，I3=500.55950、条件I5=−552.35933、R32=−522.83918/条件R52=576.94460，真W+.01184866仍败。D样2.37658/κD10=.993426；A2=.957387115285。summary232af5ce/art15682791042/73830/ZIP5d3e132e，frozen lower82d7d2b2/upper3da35b11。同iteration3物理线trial9(+1703.57)/10(−563.93)已给条件I5异号；1c5f/3ac/d633条件零跟踪已首发：恢复真实9/10/13和物理端字段，只新求异号线零点、两个C²窗脉冲与最多4接受步，双精度全物理I3/I5/W；不重13试；条件第五不当III已解除或全族存在。
 [18472正G实败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)47004863786：Gauss节点2.50e−13但Codazzi75403/真Gram~3e11/极不闭；末da88d74a、summary69db7111/art15679891119/ZIP7a9ae41a。固定00bc93d1/LC24630e5f保留，禁重96弱窗冒强解。
 
 ## 持续执行
