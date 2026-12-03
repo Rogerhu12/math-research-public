@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原中央自对偶 Hilbert 整窗及两个实际参考单位（已证明）**：[R1862](results/R1862-original-central-self-dual-Hilbert-window-and-two-reference-units.md)：同一原有向单位的 (p−1)/2 个二元角轨道给完整列二选一；原AH投影、根单位核、临界负槽及全部共轭已付。两个浅端参考为−1/B、1/(2B²)，迫原 c 的 q−p+1、q−2p+2 槽为零，未据此排全部允许 p。
+
 - **R1861：任意固定曲线的真p有限与条件性A₂稠密**：[R1861](results/R1861-original-fixed-curve-bound-and-density-of-Cartan-graphs.md) 固定精细3级给有界次数提升；CT的GLP一致开像、Faltings与Q代数专化单射处理泛End跳跃，泛M₂(Q)分支由固定椭圆极化度处理。因此任一固定曲线上全部真图的p有界，涵盖H₅备用t曲线。若固定t²+4在无界真p列非剩余，奇幂迹产生无限不同原始H_d并迫全图A₂稠密；不假此序列存在。无条件排固定有限Humbert/曲线并覆盖整个约p/4图族。
 
 - **R1860：真六点代数K⊗L_E与五线L_E加二次因子**：[R1860](results/R1860-original-six-point-algebra-and-five-line-Galois-decomposition.md) 不假属二曲线有Q模型，由全部奇二次型直接求六Weierstrass点代数K⊗L_E，精确像(ε_K,ρ_E,2)、符号ε_K。迹一O₅的五个实际最大各向同性平面给L_E×Q(√δ(j−1728))；K分歧q≥5处二点不分歧、三点为换位。同E的L_E固定，K仍可随p变化。
