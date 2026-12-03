@@ -1,0 +1,20 @@
+{
+  "name": "source-H060-three-real-L1-parents-to-local-meridian-L2",
+  "script": "amplitude_real_L1_to_L2_three_anchors_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+    "--plan-sha",
+    "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+    "--minutes",
+    "255",
+    "--max-steps",
+    "55"
+  ]
+}
