@@ -174,10 +174,10 @@ def restore_groups(archive, folder, identity):
         seen = set()
         for item in z.infolist():
             path = PurePosixPath(item.filename)
-            if path.parent != root or not path.name.startswith('group-') or path.suffix != '.receipt':
+            if path.parent != root or not path.name.startswith('group-') or path.suffix != '.json':
                 continue
             name = path.name
-            middle = name.removeprefix('group-').removesuffix('.receipt')
+            middle = name.removeprefix('group-').removesuffix('.json')
             if not (len(middle) == 6 and middle.isdigit()) or name in seen:
                 raise ValueError('Invalid or repeated targeted group')
             seen.add(name)
@@ -196,13 +196,13 @@ def integrate_groups(folder, identity, desc, ts, evaluate, deadline):
     total = empty(len(ts))
     parent = None
     ends = list(range(8, len(desc), 8)) + [len(desc)]
-    known = {p.name for p in folder.glob('group-*.receipt')}
-    valid = {f'group-{end:06}.receipt' for end in ends}
+    known = {p.name for p in folder.glob('group-*.json')}
+    valid = {f'group-{end:06}.json' for end in ends}
     if not known <= valid:
         raise ValueError('Unexpected targeted group receipt')
     first = 0
     for n, end in enumerate(ends):
-        path = folder/f'group-{end:06}.receipt'
+        path = folder/f'group-{end:06}.json'
         bank = path.with_suffix('.npz')
         if path.exists():
             row, digest = span.receipt(path)
@@ -212,7 +212,7 @@ def integrate_groups(folder, identity, desc, ts, evaluate, deadline):
             with np.load(bank, allow_pickle=False) as src:
                 chunk = shape_checked(src, shape)
         else:
-            if any(f'group-{v:06}.receipt' in known for v in ends[n+1:]):
+            if any(f'group-{v:06}.json' in known for v in ends[n+1:]):
                 raise ValueError('Targeted archive has a gap in its committed prefix')
             if deadline and time.monotonic() >= deadline:
                 return total, first, parent
