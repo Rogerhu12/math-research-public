@@ -73,7 +73,30 @@
   "reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
   "source_scope": "Four directly read small UTF-8 sources at the frozen repository revision. The five other output members and run.json are linked by Git object, size and archive metadata for runner-side verification. No large source body, compressed readback or coefficient data was sent through the fallback API.",
   "preliminary_script": "scripts/free_paths_D150_cycle_small_4f20805d.mjs",
-  "preliminary_script_sha256": "6bcfda3c44baac21401bcc67cc6ec9efe307aca3529c4cd37112dcd5238bd664",
+  "preliminary_script_sha256": "d70d8610c8b690755424a1f7a1f8f711bc6f924218dd5731474587c5977e309e",
   "preliminary_summary": "results/free_shell_D150_h060_K17_cycle_received_4f20805d.json",
-  "preliminary_sha256": "0e41b6ce05db4040a292627dc67231c3e6409c16a20bd3615e86677550d804a7"
+  "preliminary_sha256": "f02babdcfc5ef99aebf77feb0bf552341aa11a0f8b9a39c2ed5a4fb1819039bf",
+  "scale_relative_to_H150": 0.8268001397202,
+  "C0_mm": 7.422533934205774,
+  "plot_script_sha256": "08ddcb8e293e2b3c5a7ce97c0295feed65a5e72e04f900edfa3e394938a6c633",
+  "plot_sources_sha256": "ab57f1af17b43082ff9e8c214332a24ee91a33aec993241ecda0707a688ed251",
+  "H150_h080_parameters_sha256": "ac66089d809fb8446b76cebaaf149d0b03590ffdb8db473fd303b4175b0b4694",
+  "first_reception_script": "scripts/free_paths_D150_first_reception_4f20805d.py",
+  "first_reception_script_sha256": "a947f1ca91e9170fbe442e78303a208831de65be295ecc78fc11b73cb476d276",
+  "cloud_args": [
+    "--out",
+    "{out}",
+    "--also-audit-h080"
+  ],
+  "full_reception_outputs": [
+    "parameters/free_shell_D150_h060_K17_summary_4f20805d.json",
+    "results/free_shell_D150_h060_K17_summary_4f20805d.json",
+    "results/free_shell_D150_h060_K17_states_4f20805d.csv",
+    "results/free_shell_D150_h060_K17_text_gates_4f20805d.json",
+    "results/free_shell_D150_h060_K17_archive_audit_4f20805d.json",
+    "results/free_shell_D150_h060_K17_archive_audit_4f20805d.csv",
+    "figures/",
+    "H150_h080_audit/",
+    "D150_first_reception_status_4f20805d.json"
+  ]
 }
