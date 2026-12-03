@@ -55,3 +55,7 @@ $$
 If the exact hard interval reaches all sufficiently small $s>0$, using the integral from zero is a conservative upper bound for the payment from any of those positive starting slices. This avoids a singular Cauchy assumption at the waist. A test which finds no contradiction gives no cap construction, and a strict exact-isometry obstruction by itself gives no numerical lower bound on a prescribed finite Gram tolerance or compactness theorem for a merely $C^{1,1}$ limit.
 
 [Actual fixed waist and its hard spatial sector](../notes/R938-the-first-single-static-spindle-bridge-with-an-exactly-transported-waist-patch.md) · [Single static spindle criterion](R938-a-single-thick-spindle-bridge-with-a-quarter-turn-hairpin-waist-suffices-at-every-phase.md)
+
+The C² characteristic-wedge uniqueness argument by three independent height functions and partial Legendre transforms is also available in the linked propagation proof. The mass-coordinate argument above yields the same sharp characteristic speeds directly from the two continuous Codazzi fields of this frozen meridian.
+
+[Propagation to a specified real point, R918](../../visible-flex-larger-amplitude/results/R918-a-rigid-shoulder-characteristic-wedge-forces-an-overlong-terminal-cap-chord.md)
