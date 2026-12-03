@@ -755,6 +755,46 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "held_physical_extrema_source_failed": {
+      "run": 47060890303,
+      "job": 144095857027,
+      "official_receipt": "results/runs/47060890303/extension-1-contact-F15-physical-two-extrema-source-G5t512/run.json",
+      "official_receipt_sha256": "51bce1d494a0d217541135660b1503bd40bd080dfd6d7883245355a419bcae16",
+      "source_result": "results/runs/47060890303/extension-1-contact-F15-physical-two-extrema-source-G5t512/output/physical_peaks_shared.json",
+      "source_result_sha256": "a6c5e5c11ce5a9bdcaf5a82f842494c6210f7ca601a4b3a99002a27634de0b36",
+      "new_equilibria": 0,
+      "source_projected_inf": [
+        0.11135722653428526,
+        0.11609758352661081
+      ],
+      "source_stationary": false
+    },
+    "H010_phase5_K41_F7p5_returned": {
+      "receipt": "results/free_shell_H010_K41_phase5_F7p5_received_4f20805d.json",
+      "run": 47060890303,
+      "radial_qualified": true,
+      "energy_below_actual_F5": true,
+      "adjacent_phase_space_qualified": false,
+      "adjacent_K_qualified": false
+    },
+    "batch23_actual_peak_and_phase_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch23.json",
+      "request_sha256": "c68bc69ba0644ec121e481ed4a27c84d4f4d9b8841c40bed0dafd571f21a06ef",
+      "jobs": [
+        "contact-F15-return120-source-correction",
+        "contact-F15-outgoing90-source-correction",
+        "source-H010-phase5-K41-F7p5-to-F3p75"
+      ],
+      "status": "prepared",
+      "old_source_gradients_reused": true
+    },
+    "optional_source_efficiency_helpers_prepared": {
+      "field_bank": "scripts/amplitude_source_field_bank_4f20805d.py",
+      "inner_relax": "scripts/fold_source_inner_relax_4f20805d.py",
+      "executed_in_a_physical_continuation": false,
+      "original_full_section_still_required": true,
+      "arrays": "NPZ artifacts only"
+    },
     "hand_angular_two_parents_closed": {
       "receipt": "results/contact_F15_angular_returned_4f20805d.json",
       "run": 47057163366,

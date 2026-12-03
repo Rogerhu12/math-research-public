@@ -1,0 +1,21 @@
+{
+  "error": "ValueError",
+  "message": "Different prescribed upper material pose or projected coordinates",
+  "frames": [
+    {
+      "file": "contact_F15_physical_peak_correct_4f20805d.py",
+      "function": "main",
+      "line": 269
+    },
+    {
+      "file": "contact_F15_physical_peak_correct_4f20805d.py",
+      "function": "run",
+      "line": 137
+    },
+    {
+      "file": "contact_F15_30deg_fine_4f20805d.py",
+      "function": "check",
+      "line": 28
+    }
+  ]
+}

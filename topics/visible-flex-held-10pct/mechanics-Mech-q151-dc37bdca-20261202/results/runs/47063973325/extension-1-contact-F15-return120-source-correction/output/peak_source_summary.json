@@ -1,0 +1,41 @@
+{
+  "schema": "q151-existing-free-bottom-peak-source-correction-v1",
+  "stage": "signed-raw-source-gradient",
+  "selected": "return_120",
+  "input_x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab",
+  "source_read": {
+    "schema": "q151-source-nonstationary-physical-peak-parents-v1",
+    "run": "47060890303",
+    "case": "contact-F15-physical-two-extrema-source-G5t512",
+    "source_sha": "c729c8886082277624a4379eca7c1b49a2d6f5cc",
+    "receipt_path": "results/runs/47060890303/extension-1-contact-F15-physical-two-extrema-source-G5t512/run.json",
+    "receipt_sha256": "51bce1d494a0d217541135660b1503bd40bd080dfd6d7883245355a419bcae16",
+    "job_id": 144095857027,
+    "artifact_id": 15697454086,
+    "zip_bytes": 18297,
+    "zip_sha256": "6d96337736627a6ea01bd72734a6e1dd1e3b4ee5c5b6ace4e6d2db9a073d233f",
+    "members": {
+      "partial_source_tiles.npz": "57cab04de5a40afdd92b040d51cfee63bb52697e59ba7eb16200f2de0ef89ff9",
+      "physical_peaks_shared.json": "a6c5e5c11ce5a9bdcaf5a82f842494c6210f7ca601a4b3a99002a27634de0b36"
+    },
+    "source_fields": {
+      "return_120": {
+        "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab",
+        "source_projected_inf": 0.11135722653428526,
+        "stationary": false
+      },
+      "outgoing_90": {
+        "x_sha256": "921f070ef086b199424297b1c3cd79766bf986545830c2277c18443d9532dc24",
+        "source_projected_inf": 0.11609758352661081,
+        "stationary": false
+      }
+    }
+  },
+  "new_equilibria": 0,
+  "held_archive_readback": {
+    "exit_code": 0,
+    "script_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+    "plan_sha256": "286ecd920728d8f445495e646d856e75c524b675dfadf8c12bd8598087d9a3df"
+  },
+  "detailed_sha256": "26c0b93cbe4083bcddf962089aa4e504073b111754e8a538f739ebf109321420"
+}
