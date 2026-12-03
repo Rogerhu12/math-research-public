@@ -41,3 +41,5 @@
 - 2026-12-04（台北）：R14推5257ca1。R15根核全部primitive torsion轨道、真实weight2 Hecke递推、q^(p^c)有限自由Fourier极限与正确阶乘；保留actual compact-unit两相位并逐row传播，未把不同character的组合冒充单scalar Hecke方程。全盘仍需完整有限商字符tests。既往同步列表移入notes/readme-sync-history保持H<10KB。
 
 - 2026-12-04（台北）：R15推21ba168。R16根核同一真正quasi-map、普通首分母与height2整性、所有好素的准确尾1/(2a)、有限Gaussian商类代表及固定坏位测度最小壳半径。inf τ=0不误作存在τ=0，Taylor半径不冒充André亚纯uniformization。
+
+- 2026-12-04（台北）：R16主篇推d55d228。补充根读原R67/R53的全部大中央权非零输入，核乘法测度每tame分量无零因子、独立角的两坏位极层不抵消及Vandermonde构造Q=2B−B²。全有限轨道ρ/contact下界与同商族上界相合；绝不把ρ界作André亚纯半径界。

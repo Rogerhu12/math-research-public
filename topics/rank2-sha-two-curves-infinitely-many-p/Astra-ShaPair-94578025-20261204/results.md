@@ -41,3 +41,5 @@
 - **R15（已证明，中间结果）**：[原ordinary全部挠壳与两个实际标记字符](results/R15-all-ordinary-torsion-shells-with-the-actual-marking-characters.md)。δβ^(−d)J在整个开单位盘解析恰当且仅当闭角群商的每个有限字符Mellin至少d阶零；保留两真实CM水平相位，适用于每个大split p。usual无限只给主分支二阶零，principal未生成时额外tests仍必须保留。
 
 - **R16（已证明，中间结果）**：[同商真实Gaussian代表及准确算术尾](results/R16-genuine-gaussian-representatives-and-their-exact-arithmetic-tails.md)。contact-a真实椭圆log的raw André τ=1/(2a)；同一原二次差分商类中有限角组合可使contact任意高，但每个固定非零代表τ>0。固定角坏处ρ至少线性增长，按原椭圆jet计费aτ恒为1/2。
+
+  [R16补充：完整有限Gaussian轨道的准确权衡](results/R16-supplement-full-finite-gaussian-orbit-and-sharp-tradeoff.md)。固定r个独立角的任意非零有限Laurent组合均有ρ≥½Σw_i log l_i−C及contact≪support大小；同一二次差分类有显式族contact≈T^r、ρ≈T、τ≈T^(−r)。固定r的指数最优，不证明τ=0或uniformization容量。
