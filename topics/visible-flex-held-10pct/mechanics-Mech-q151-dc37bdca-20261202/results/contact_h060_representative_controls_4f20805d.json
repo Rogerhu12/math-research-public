@@ -1,0 +1,363 @@
+{
+  "schema": "q151-h060-fixed-extremal-loaded-states-v1",
+  "source_sha256": {
+    "free": "9399fcdbaf66199e4e0a665f1e628aa59df76b1163b891b6ba5b1eef647c8f20",
+    "sync": "db8bbf285de55e7e40041cd7dde871211a093b63c3cccb7731fb40c134c8d2ea",
+    "metadata": "1e997f1312772b08143bd3053d0fb5a5b4be2aec1feded77f8bd80490a2f60b3"
+  },
+  "cases": {
+    "free": {
+      "artifact": {
+        "run": 46979218720,
+        "case": "resume-contact-h060-fixed-free-L2",
+        "archive_id": 15670344876,
+        "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+        "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea"
+      },
+      "absolute_peaks": {
+        "drive_torque_Nm": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": -0.28240349549210403,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "plus_outward_center_force_N": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 10.619687711486208,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "minus_outward_center_force_N": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 10.619695632891544,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "membrane_J": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 0.0075391163625425205,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "bending_J": {
+          "index": 54,
+          "theta_deg": 270,
+          "direction": "increasing",
+          "value": 0.16707529401213259,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "be30ff2dc223c3fd79500b9e625da2cbe895b18b985001c4624181a57a610aed"
+        },
+        "contact_J": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 0.0003707763071169622,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "total_potential_J": {
+          "index": 18,
+          "theta_deg": 90,
+          "direction": "increasing",
+          "value": 0.16834905085204996,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "921f070ef086b199424297b1c3cd79766bf986545830c2277c18443d9532dc24"
+        },
+        "surface_abs": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 0.009791129673918951,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab"
+        },
+        "projected_C_mm": {
+          "index": 42,
+          "theta_deg": 210.00000000000003,
+          "direction": "increasing",
+          "value": 11.31938511838606,
+          "independent_original_pass": false,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "af53415bb796a40a0c60df2d5bf51331b4b55d1e4db2a3af416fca347e8a2874"
+        },
+        "projected_amplitude_ratio": {
+          "index": 81,
+          "theta_deg": 315,
+          "direction": "decreasing",
+          "value": 1.3367620214833023,
+          "independent_original_pass": false,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "7615dba24040768bcddb448fca6dc6bae7f06871a186977fb958bc03b98ea853"
+        }
+      },
+      "same_direction_half_turn": {
+        "increasing": {
+          "pairs": 37,
+          "torque_Nm": {
+            "indices": [
+              12,
+              48
+            ],
+            "theta_deg": [
+              59.99999999999999,
+              239.99999999999997
+            ],
+            "absolute": 5.038921184197243e-7
+          },
+          "finger_plus_against_swapped_minus_N": {
+            "indices": [
+              21,
+              57
+            ],
+            "theta_deg": [
+              105.00000000000001,
+              285
+            ],
+            "absolute": 0.000031706760719174554
+          },
+          "finger_minus_against_swapped_plus_N": {
+            "indices": [
+              20,
+              56
+            ],
+            "theta_deg": [
+              100,
+              280
+            ],
+            "absolute": 0.000035311850997032934
+          }
+        },
+        "decreasing": {
+          "pairs": 36,
+          "torque_Nm": {
+            "indices": [
+              131,
+              95
+            ],
+            "theta_deg": [
+              65,
+              245.00000000000003
+            ],
+            "absolute": 0.0000015346806668536939
+          },
+          "finger_plus_against_swapped_minus_N": {
+            "indices": [
+              131,
+              95
+            ],
+            "theta_deg": [
+              65,
+              245.00000000000003
+            ],
+            "absolute": 0.00007566367833788945
+          },
+          "finger_minus_against_swapped_plus_N": {
+            "indices": [
+              131,
+              95
+            ],
+            "theta_deg": [
+              65,
+              245.00000000000003
+            ],
+            "absolute": 0.00007942938466420912
+          }
+        }
+      }
+    },
+    "sync": {
+      "artifact": {
+        "run": 46979218720,
+        "case": "resume-contact-h060-fixed-sync-L2",
+        "job": 143816586032,
+        "archive_id": 15683447726,
+        "zip_bytes": 1354303,
+        "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+        "receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d"
+      },
+      "absolute_peaks": {
+        "drive_torque_Nm": {
+          "index": 60,
+          "theta_deg": 300,
+          "direction": "increasing",
+          "value": -0.28254900811219796,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "b5ec7d1339082e9a33597ade47fc3ca73e75acb2a987eb2446c9adcd6d1f6ff1"
+        },
+        "plus_outward_center_force_N": {
+          "index": 60,
+          "theta_deg": 300,
+          "direction": "increasing",
+          "value": 10.626937446430235,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "b5ec7d1339082e9a33597ade47fc3ca73e75acb2a987eb2446c9adcd6d1f6ff1"
+        },
+        "minus_outward_center_force_N": {
+          "index": 24,
+          "theta_deg": 119.99999999999999,
+          "direction": "increasing",
+          "value": 10.626933974149981,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "61e141d8713430629ea9572cb8de9f53bfc1a27d15d9a2062aa4435ede391324"
+        },
+        "membrane_J": {
+          "index": 120,
+          "theta_deg": 119.99999999999999,
+          "direction": "decreasing",
+          "value": 0.007531566397063754,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "d16d00772d453e12db2fe6f97ac157408e976c7cd04084ca3fd35daa0903210e"
+        },
+        "bending_J": {
+          "index": 18,
+          "theta_deg": 90,
+          "direction": "increasing",
+          "value": 0.16707530087595795,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "87233e92b49f8274246d09ea0f89af86276c8b8407904f2130de30d8e109d9f5"
+        },
+        "contact_J": {
+          "index": 60,
+          "theta_deg": 300,
+          "direction": "increasing",
+          "value": 0.00037105640083686075,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "b5ec7d1339082e9a33597ade47fc3ca73e75acb2a987eb2446c9adcd6d1f6ff1"
+        },
+        "total_potential_J": {
+          "index": 54,
+          "theta_deg": 270,
+          "direction": "increasing",
+          "value": 0.16834905085314283,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "2c641ee332896c887c07d5851914f780449220acbbb1b554829bbad3627917ef"
+        },
+        "surface_abs": {
+          "index": 96,
+          "theta_deg": 239.99999999999997,
+          "direction": "decreasing",
+          "value": 0.009795286953579653,
+          "independent_original_pass": true,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "c758a74065b0110cb0adb019ac99a46d286a82708f171c31cf34ae035b81740d"
+        },
+        "projected_C_mm": {
+          "index": 6,
+          "theta_deg": 29.999999999999996,
+          "direction": "increasing",
+          "value": 11.31761761587905,
+          "independent_original_pass": false,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "ab5dcda7146f45ec6d6d0f05ff478291f29ab2520db2fae018ee018494655ec0"
+        },
+        "projected_amplitude_ratio": {
+          "index": 27,
+          "theta_deg": 135,
+          "direction": "increasing",
+          "value": 1.3369128812115407,
+          "independent_original_pass": false,
+          "native_spectrum": "no_resolved_negative",
+          "x_sha256": "989a1966bf6d85e5157974df94643cd73e0bc230b15ad70585b0774f7ed93d00"
+        }
+      },
+      "same_direction_half_turn": {
+        "increasing": {
+          "pairs": 37,
+          "torque_Nm": {
+            "indices": [
+              14,
+              50
+            ],
+            "theta_deg": [
+              70,
+              250.00000000000003
+            ],
+            "absolute": 0.0000010049116007659897
+          },
+          "finger_plus_against_swapped_minus_N": {
+            "indices": [
+              14,
+              50
+            ],
+            "theta_deg": [
+              70,
+              250.00000000000003
+            ],
+            "absolute": 0.00005796367017119053
+          },
+          "finger_minus_against_swapped_plus_N": {
+            "indices": [
+              14,
+              50
+            ],
+            "theta_deg": [
+              70,
+              250.00000000000003
+            ],
+            "absolute": 0.00004014489774206709
+          }
+        },
+        "decreasing": {
+          "pairs": 36,
+          "torque_Nm": {
+            "indices": [
+              127,
+              91
+            ],
+            "theta_deg": [
+              85,
+              265
+            ],
+            "absolute": 0.000001553963908218492
+          },
+          "finger_plus_against_swapped_minus_N": {
+            "indices": [
+              127,
+              91
+            ],
+            "theta_deg": [
+              85,
+              265
+            ],
+            "absolute": 0.00009774546258434214
+          },
+          "finger_minus_against_swapped_plus_N": {
+            "indices": [
+              127,
+              91
+            ],
+            "theta_deg": [
+              85,
+              265
+            ],
+            "absolute": 0.00010686511681257116
+          }
+        }
+      }
+    }
+  },
+  "scope": "Measured at the archived native fixed-gap 5-degree sampling. Matching scalar peaks or half-turn values are not a coefficient-field identity or a convergence certificate on a different model."
+}
