@@ -1,0 +1,107 @@
+name: Visible larger bbc97128 smooth physical radius and jointly varying waist
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-smooth-joint-waist.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_smooth_waist_metric.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_joint_turning_waist.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_gauss_waist_growth.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_smooth_joint_body.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue-whole-body:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Verify the actual strong whole surface
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,subprocess,time,zipfile
+          from pathlib import Path
+          expected='386a00f3f1c2d5854b7a6b4832f360c2006893d8008ae9123628a0d7fef6e21d'
+          p=Path('input/archive.zip')
+          for attempt in range(5):
+              with p.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15767778908/zip'],stdout=f)
+              if q.returncode==0 and hashlib.sha256(p.read_bytes()).hexdigest()==expected:break
+              time.sleep(min(8*2**attempt,45))
+          else:raise RuntimeError('incorrect source archive')
+          with zipfile.ZipFile(p) as z:
+              names=[n for n in z.namelist() if Path(n).name=='wide.json']
+              if len(names)!=1:raise ValueError('ambiguous source')
+              data=z.read(names[0])
+          if hashlib.sha256(data).hexdigest()!='7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd':raise ValueError('incorrect original world parameters')
+          Path('input/wide.json').write_bytes(data)
+          checkpoint=Path('input/matched.zip')
+          for attempt in range(5):
+              with checkpoint.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15778059264/zip'],stdout=f)
+              if q.returncode==0 and hashlib.sha256(checkpoint.read_bytes()).hexdigest()=='2885db6a71b048ce93890b5c8d986f915a3b078d6fffb103c5e6bd6777edde2f':break
+              time.sleep(min(8*2**attempt,45))
+          else:raise RuntimeError('incorrect previous closed world archive')
+          with zipfile.ZipFile(checkpoint) as z:
+              names=[n for n in z.namelist() if Path(n).name=='cross-fit.json']
+              if len(names)!=1:raise ValueError('ambiguous previous closed world')
+              data=z.read(names[0])
+          if hashlib.sha256(data).hexdigest()!='249ebb089654a2200bb941c980702cc63f4b9645a744023df0ff9673826aedeb':raise ValueError('incorrect previous closed world')
+          Path('input/cross-fit.json').write_bytes(data)
+          PY
+      - name: Compare actual locked and released waist Newton steps, then continue the complete world
+        shell: bash
+        run: |
+          set -euo pipefail
+          D=topics/visible-flex-larger-amplitude/computations
+          S="$D/bbc97128_smooth_joint_body.py"
+          python "$D/bbc97128_gauss_waist_growth.py" input/wide.json input/cross-fit.json | tee output/cauchy-growth.jsonl
+          python "$S" solve input/wide.json input/cross-fit.json output/joint.json --steps 60 --per 8 --nu 256 | tee output/solve.jsonl
+          python "$S" audit input/wide.json output/joint.json --per 12 --nu 384 | tee output/terminal-dense.json
+          python "$S" audit input/wide.json output/joint-best.json --per 12 --nu 384 | tee output/best-dense.json
+          python "$D/bbc97128_world_gauss_band.py" input/wide.json input/cross-fit.json output/joint.json output/joint-best.json --nu 256 --per 10 | tee output/world-gauss.jsonl
+      - name: Record actual parameter and audit checksums
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          p=Path('output');p.mkdir(exist_ok=True)
+          files=[dict(path=x.name,bytes=x.stat().st_size,sha256=hashlib.sha256(x.read_bytes()).hexdigest()) for x in sorted(p.glob('*')) if x.is_file()]
+          d=dict(run_id=os.environ['GITHUB_RUN_ID'],source_commit=os.environ['GITHUB_SHA'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,scope='New fixed radius in physical arclength to t=13/40, eleven movable turning-angle waist coefficients with fixed perimeter and material gap, true crossed caps.',files=files)
+          (p/'manifest.json').write_text(json.dumps(d,indent=2)+'\n');print(json.dumps(d))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-smooth-joint-waist-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
