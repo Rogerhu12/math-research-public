@@ -386,3 +386,8 @@
 [真正盘半单位外弧](results/R938-the-registered-positive-polar-disk-is-embedded-and-transverse-to-the-thickness-flow-through-a-half-unit-of-meridian.md)保同W,c、全盘嵌入、κ<3.172、R<1.497、全±.306加权流支持>.0005，包含原rim外>.123。此为真连续盘的估计，有限重建和中桥独付误差。
 
 [第15单真片全球](notes/R938-one-transported-waist-patch-on-the-fourteenth-physical-radius-sphere.md)已付真片全部六jet及四轴.950606，候选3细共同g必要.519838/κ3.415344；[宽桥新空间法速度步](notes/2026-12-03-47163542843-the-first-spatial-latitude-velocity-step-on-the-retained-polar-bridge.md)官返common .137728/phase .319271/κ5.203448，却使固定圈二阶下界3.293025越10/Dlow。完整状态、全部真实幅和收费均已存，尚未共同达标。
+
+
+## 2026-12-03：90个有向盒、同纬钟的极限及固定材料正误差隙
+
+[两代全圈两jet盒的官回读](notes/2026-12-03-47166003050-opposed-balls-exclude-positive-width-material-latitude-jet-boxes-on-both-returned-bridges.md)给有正宽的严格条件排除；特别保±1.41极点的任何合格目标不得留在t1.3和7c8的t1.368214大盒内。[第16单片实形](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)证明纯角钟已接近该固定纬族的下界，实际径向步的细几何失败也完整保留。[加权流图桥](results/R938-an-embedded-hard-ended-annular-bridge-in-the-coordinates-of-the-thickness-flow.md)给真正C²双开领的单值嵌入桥及局部凸约束；全闭厚度和度量尚不由此自动成立。[均值Codazzi材料排除](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)新增固定reach紧致性与正曲率升级，从精确排除加强为固定材料/真领的严格正误差隙。原文Theorem7.1已经根独立核对；不声称这个隙大于1e−6。
