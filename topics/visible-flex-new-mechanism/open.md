@@ -162,3 +162,10 @@ cb618 / cfg5f6c / wf542fd只消费47037350679的第二接受材料，完整原�
 3603cf/f2d38/697cdd只读原152实环，同一LF速度/真实M下比较分拆和完整WENO、独立谱/局部角导、纯背景误差与非线性权交互；另比较实际GW失配和两种径积分，不外插新PDE轨迹。若缺陷确实来自分拆抵消，将用共同离散角导的Codazzi势或新更宽真腰实现强解，不能盲加原离散层。
 
 [9e100全角闭图证明](results/a-global-shoulder-from-regionwise-feasible-rounded-rulings-and-the-original-entropy-exterior.md)补足未采角的实际定义：不可行邻域A=0，所有纵向守卫导数入II，内/外开放领与原真实图接合，整图落在已证单射管并保D上界。它只闭合实体与直径证明，不解决新全曲率/全法管或共同g。
+
+
+### 原末态严格排除与真正新宽腰首算（2026-12-03）
+
+[47040810964有向全窗](notes/2026-12-03-directed-all-angle-window-strictly-excludes-the-recentered-fifth-material.md)细层最大[.33557898,.33956418]，单真站正下界已严格排5f493配指定旧oval；初κD包围跨1，没有另称初厚度成功或失败。[47041332521周期位置](notes/R938-the-actual-periodic-positions-of-both-narrow-waist-negative-fields.md)虽然修掉大部分径向位置误差，细真Gram仍.0005748533、真κ27.2003、跨父Xuu差16.4166；旧窄腰不得当合法中片入口。
+
+016176/d64b4/7184d现在首次解ε=.15的另一真初腰，960/1920层的p/T/边界固定。共享势Q让两Codazzi逐系数一致，Gauss投影残、密角复读和两种位置完整二jet各自报告；新结果不能替代旧.04边界的收敛。
