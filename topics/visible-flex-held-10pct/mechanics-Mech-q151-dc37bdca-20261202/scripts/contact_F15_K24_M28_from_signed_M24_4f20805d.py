@@ -122,7 +122,7 @@ def run(a):
         save(a.out/'ritz_result.json',r)
         keys=('schema','stage','parent','producer_sha256','old_spectrum','inclusion','reference',
               'fixed_K','coarse_M','target_M','parent_stability_classification','angular_probe','initial','final','iterations','endpoint','hand_adjacent','quantities_adjacent','source_axes',
-              'target_frame_identity','resumed_target_frame','parent_48_to_96_read','material_operator_log_sha256','face_adjacent','face_sampling','face_comparison_sampling','parent_peak_locations','current_peak_locations','same_physical_peak_read_reused','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
+              'target_frame_identity','resumed_target_frame','parent_48_to_96_read','material_operator_log_sha256','face_adjacent','face_sampling','face_comparison_sampling','parent_peak_locations','current_peak_locations','same_physical_peak_read_reused','same_physical_peak_read_source','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
         summary={k:r[k] for k in keys if k in r}
         if 'target_frame' in r and 'terminal_arrays' not in r:
             summary['target_frame']=r['target_frame']
@@ -339,6 +339,8 @@ def run(a):
             if raw(z)==raw(z0):
                 env=parent_face;r['face_sampling']=parent_sampling
                 r['same_physical_peak_read_reused']=parent['summary_sha256']
+                r['same_physical_peak_read_source']=dict(source='parent_48_to_96_read',grid=[96,512],parent_x_sha256=raw(x),
+                            old_48x512_summary_sha256=parent['summary_sha256'])
                 r['current_peak_coordinates']=parent_coordinates
                 r['current_peak_locations']=dict(r['parent_peak_locations'],x_sha256=raw(z),M=mt,
                         reused_from_parent_x_sha256=raw(x),distinct_material_position_reads=0)
