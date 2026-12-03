@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1854：小截面例外除子、全点导数高度与全族超额总量**：[R1854](results/R1854-original-small-sections-base-divisors-and-total-height-budget.md) 原有理核格的逐次极小给 $d-k$ 个小截面及次数至多 $2k$ 的公共基除子；其有理点总高度由正确的几何范数控制。首个非零 Serre 导数连同新增权数支付每个例外点，得 $\log D\ll h/p+\sqrt{ph\log p}+p\log p$。全族正超额之和至多 $Cp^3\log p$，不依赖固定曲线有理点有限性；仍未排变化p孤点。
+
 - **R1853：全部实际整层同一曲线、全 R 与尖点分数极阶**：[R1853](results/R1853-original-all-Cartan-levels-and-full-bad-support-height.md) 对 $M=\prod p^{d_p}$ 精确计指标、所有尖宽和粗椭圆点；原有理点的一个完整小整系同时控制分母、四阶及三阶实际坏位。全轨道首一式在包括坏水平素数的所有分母处给 $s\,v_q(b)/M$ 整除。得 $\log R\ll h(j)(\log\log(3M))^5/M+\mu\log(2M)$，保全部实际深度且不要求同一K。单层内型支撑另得p²斜率，但不可当全D。
 
 - **R1852：真实 Hasse 反元、模尖 p-depletion 与全部 L+E 的同一 SS 迹**：[R1852](results/R1852-original-Hasse-Lame-inverse-and-complete-three-row-SS-trace.md) 真实 CM 标记的 $H=xyh(x^3)$ 满足 $D^2H=-xH/4$，全部零简单，$C(\omega/H^2)=\omega$。$P_{\rm ss}=-D^{p-2}H^{-2}$ 的模尖公式严格支付原窗及唯一 $Y^{p^2}$ 平移。两次同一 $p$-基常数投影把全部高项、一次投影把全部有限对数低项合并为(23)：至多 $p-1$ 个真正 Hasse 点、每点至多 $p+1$ 阶极部，无活动根余迹或全纯常数。总值未证非零。
