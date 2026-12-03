@@ -1,8 +1,5 @@
 name: Held10 actual Cartesian shoulder support and radius
 'on':
-  push:
-    branches: [main]
-    paths: [.github/workflows/held10-980f70e5-cartesian-geometry.yml]
   workflow_run:
     workflows: [Held10 independent original Cartesian frame]
     types: [completed]
@@ -13,7 +10,7 @@ permissions:
   actions: read
 concurrency:
   group: held10-cartesian-geometry-980f70e5
-  cancel-in-progress: true
+  cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
   RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
@@ -31,13 +28,14 @@ jobs:
         script: |
           let ready = context.eventName !== 'workflow_run' || context.payload.workflow_run.id === 47047068985;
           let frameAttempt = 1;
-          for (const run_id of [47034166041, 47047068985]) {
+          for (const run_id of [47034166041, 47047068985, 47045279377]) {
             const {data} = await github.rest.actions.getWorkflowRun({...context.repo, run_id});
             core.info(JSON.stringify({run_id, status:data.status, conclusion:data.conclusion}));
             if (run_id === 47047068985) {
               if (data.head_sha !== '30ea103a90372082a4ec98d3470dc85b1acc8821') throw new Error('Unexpected original frame recovery source');
               frameAttempt = data.run_attempt;
             }
+            if (run_id === 47045279377 && data.head_sha !== '0e7a6b1c89ece941bdd5c928fc921d6649fd9c8f') throw new Error('Unexpected paid angular-curvature source');
             ready = ready && data.status === 'completed' && data.conclusion === 'success';
           }
           core.setOutput('ready', String(ready));
@@ -70,6 +68,13 @@ jobs:
         run-id: 47047068985
         name: held10-cartesian-frame-47047068985-${{ needs.completed_inputs.outputs.frame_attempt }}
         path: ${{ runner.temp }}/paid-frame
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47045279377
+        artifact-ids: 15692461154
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-angular-curvature
     - name: Actual pull and original rules comparison
       run: |
         set -euo pipefail
@@ -88,7 +93,9 @@ jobs:
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/cartesian-certificate"
+        python3 -c 'import ast,hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); b=p.read_bytes(); assert hashlib.sha256(b).hexdigest()=="540899a2df9998c35565a0d328de157f5f7b9c479b2f58273a492325382473a2"; ast.parse(b)' "$S/attach_paid_cartesian_curvature.py"
         python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 --max-semi-space-size=4 "$S/combine_cartesian_shoulder_geometry.cjs" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --support "$S/parameters/keep-shared-shoulder/equator-support.json" --out "$P/geometry.json"
+        python3 -u "$S/attach_paid_cartesian_curvature.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --angles "$RUNNER_TEMP/paid-angular-curvature" --spatial "$P/geometry.json"
         python3 -c 'import hashlib,json,pathlib,sys; p=pathlib.Path(sys.argv[1]); print(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in p.iterdir() if x.is_file() and x.name!="outputs.json"}))' "$P" > "$P/outputs.json"
     - uses: actions/upload-artifact@v4
       if: always()
