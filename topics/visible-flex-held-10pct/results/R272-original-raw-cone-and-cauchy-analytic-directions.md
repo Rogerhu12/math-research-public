@@ -290,3 +290,55 @@ in git. The complete generated verification JSON belongs in the run
 artifact, as do later full 58-column fields and responses. This result
 supplies a more accurate original raw tangent for the still-open joint
 shoulder/cap correction; it does not mark that correction complete.
+
+## 8. The complete 58-column original elimination has now run
+
+The already-paid 988d K32/440 field was used only as a warm start for a
+new solve of the **0d6f** original rows. Two Newton updates restored that
+same R265 point: original residual `2.0036056147532122e−16`, 65-row
+endpoint norm `1.3433543281977912e−5`, right mean
+`−3.232455436652515e−8`, material gap `0.29976992528619506`.
+This is recovery of an existing grid, not a new refinement layer.
+The complete restored field SHA-256 is
+`d496d715c2e3259de5fad6612daa01d2f9cb2da41cce8752c2e5f439405e36f3`.
+
+The new `measure_analytic_shoulder_response.cjs` then applies the
+analytic provider to all 58 raw columns, in the fixed order z2 through
+z48 in even steps, z64/66/68/70/72, followed by the same 29 planar
+columns. The full original nodal system is eliminated once for these
+right-hand sides. It also returns the true cone M/N columns through
+physical mode 192, and integrates the five spatial rows from R269
+with the same original field and its original Hermite representation.
+
+The five base rows, in order (x half-chord, y half-chord, relative
+vertical axis position, x tangent angle, y tangent angle), are
+
+\[
+(-7.821808756247606\,10^{-10},\ -1.2706234953085982\,10^{-9},\
+ 5.674509018227525\,10^{-8},\ 1.223426023155838\,10^{-6},\
+ 6.448566103323117\,10^{-7}).
+\]
+
+For the independently integrated 3/6 subdivisions, the maximum
+difference in each of the five **physically scaled derivative rows**
+was, respectively,
+
+\[
+(1.6902041437094588\,10^{-15},\ 4.475630026931493\,10^{-14},\
+ 5.42003546785751\,10^{-13},\ 5.4134661705597387\,10^{-14},\
+ 7.024751331845269\,10^{-12}).
+\]
+
+The units are 1e−9/1e−11 for low z/p columns and 1e−13/1e−14
+for modes at least 64. These are finite comparisons, not certified
+integration errors. The complete original response JSON has SHA-256
+`240ab71614778ad48837902c4ee47fe04335edceb175c7ccc5cd189b77762ede`.
+It remains outside git with the generated field and edge arrays.
+
+The executable accepts the original source directory, shared control,
+restored field, base radial count, and output pathname. It validates
+all four original source-input hashes, the complete raw canonical
+words, support words, free-equator binding, convergence, and absence
+of auxiliary raw offsets before consuming that field. This gives the
+joint cap/shoulder solve an actual original 65-by-58 matrix and actual
+five-by-58 spatial matrix; no new nonlinear candidate is asserted here.
