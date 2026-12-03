@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 21:49 UTC（台北 2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 21:58 UTC（台北 2026-12-04）。
 **未达完成标准，持续研究。** 目标：连通闭材料面、一个固定度量、C²连续的精确C²嵌入族；闭固定握区H有内部且diamH≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改成材料位移不取消本题标准。
 
 ## 同步、规则和状态
 
-- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`35f348c3ec2b71c1b10f8c4f3bd52e687337c698`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
+- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`4967d8cc5b1b2f89ff4c4552e860c5385dd750fc`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
 - 私库21:28 UTC实际pull至`476cc0100d081c8311f51b200a8ab61bf481c398`，README差异空，blob f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍是进行中（本会话/2026-12-04），原认领提交a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。
 - 每次pull检查两README差异，至少每小时同步；每条结论先pull再push。令牌仅临时CLI环境，不入文件。私库tree:0/depth1/cone+sparse-index；公开库仍部分克隆。21:40读取稿件时执行器短暂断线，继续推导并重试后21:41恢复。20:49共享磁盘满时已在tmpfs核全317268个现有对象后无损压缩公开pack，git与推送恢复；前次执行器中断及私库恢复经过保留在下列归档。
 - 三子代理均gpt-6.2-astra/ultra：full_operator推完整非线性匹配，existence_route推有限恒弧带/变K帽，global_route专做完成标准/全局缺口/外部路线。详细当前缺口见[GAPS](GAPS.md)。每次工具中断后检查代理是否interrupted，并用followup_task恢复。
@@ -25,7 +25,9 @@
 
 - R369已付R366全smooth真图上的实有限jet Airy返回，固定一次构造给4/3 tame强余项和HS低范数连续，同一β窗口graph域一致，非平腰/mean列全保。
 
-**下一步**：在这张真图上完成完整匹配的局部可用逆，解决实际非线性差额半径或受控全程继续；每个最终独立ν/height/phase/normalizer/Robin、腰、两mean、位置/标架周期及正则帽都要保留。局部onto不自动包含旧差额。
+- R370已付完整selected非线性局部section：右帽严格缝全角阶而远端仍H²；全open边框tame逆、实际新增metric方向compact预补及Lip far收缩均完成。当前中心是已达d*，不是0。全跨块用frozen-current Jacobi口；own-flow最后还原且允许有限grade loss，不假装根记忆全平滑。
+
+**下一步**：解决实际非线性差额d*→0的覆盖半径或受控全程继续；每个最终独立ν/height/phase/normalizer/Robin、腰、两mean、位置/标架周期及正则帽都要保留。局部onto不自动包含旧差额。
 
 ## 独立有限幅路线与已闭小幅对象
 
