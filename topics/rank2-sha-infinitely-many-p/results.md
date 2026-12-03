@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1102（已证明）**：[同一个紧交替形式给所有原两点筛射线读数](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)。双射线互反和惰 Chebotarev 在完整有限 relaxed Selmer 对偶构造真实 Θ_α,B；全 σ、β、Q 与杯积的深浅相容给一个紧交替形式。其系数 a_p≠0 恰整个 usual Ш[p∞] 有限。每个 B、每一只用原两点及其 primitive strict 组合筛出的 s,t，原未旋转 κ_s 及其 t 读取的阶都恰 p^max(0,B−v(a_p))；所有单射线类均在原两点张成中。跨 p 的 a_p 非零仍欠。
+
 - **R1101（已证明）**：[每个充分大的原一射线包内出现不同的实际顶点值](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md)。对每个大惰研究 p，可固定真实测试 t、全标 M、两个具名异值顶点及允许进度类；该进度中每个充分大 ℓ 的原全部 ℓ+1 邻点分别以 (ℓ+1)/h+O(√ℓ) 次击中两顶点，误差绝对值≤2√ℓ。实际非零多射线类先迫同一 Weil fiber 非恒，再用原全标图谱界。结论保原未旋转 packet，但尚未控制 j(C) 与值的相关。
 
 - **R1100（已证明）**：[原标记单位的普通 Hecke 本征关系](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md)。在任意完整加标超奇异图上，原平衡单位剩余函数满足 T_q b=q(1+χ_{−4}(q))b；所有惰 q 的普通邻接为零。证明保全部 q+1 个核及标记函数的实际范数，q 重零纤维和逆权重再标各给 q、χ(q)q。固定额外射线的原全角变换与异素普通 Hecke 交换，但未比较不同 CM 定向处的原角值。

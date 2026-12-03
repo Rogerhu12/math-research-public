@@ -20,6 +20,8 @@
 
 [R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md) 已把实际非恒性加强为每个大惰 p 上某固定允许进度中每个大 ℓ 的原 packet 都含两个具名不同值，次数各为 (ℓ+1)/h+O(√ℓ)。这排除原一射线全体邻点值相同，但完整 j(C) 加权和仍可能为零；须控制原角相关。
 
+[R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md) 将原射线读数统一为一个紧交替形式与一个 a_p；每个精度、每一已知两点筛 s,t 的阶均恰 p^max(0,B−v(a_p))，所有单射线类落在原两点中。已有点的 p 局部同时深整除仍可取 primitive 紧 strict 核。下一门是该真实标量的跨 p 非零；不能把紧相容本身当横向输入。
+
 ## 原超奇异低阶候选已排除
 
 已证明：原 E137 的完整混合函数 K 对所有充分大 p≡3 mod4 满足 [z^p]K≡[z^(2p−1)]K≡0 modp。先前单Fricke、全二步树角、P¹留数和绕行首p商中等价的低阶单位判据，均不能在充分大惰素数给出所需实例；旧文的条件比较公式保留，非零频率问题由此消去，主目标并未完成。证明来自每一极小global列的实际finite local row与完整Coleman Γ作用，见[全低系数消失](results/R1082-the-true-finite-local-row-forces-both-low-coefficients-of-the-original-mixed-critical-series-to-vanish.md)。新的原整读数是 R_p=[z^(2p)]K2+2Bp[z^p]K；Bp估价−1，必须保Kp/p，bad维至少4迫R_p≡0，rank2下未自动消失。继续原全标记的更高读数及真实双Γ方向，不把辅助单位或抽象det当非零。

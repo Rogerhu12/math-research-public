@@ -91,3 +91,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md) 证明原全标点函数的普通关系 T_q b=q(1+χ−4(q))b。惰 q 的无权和严格为零；固定原 ℓ 全角与异素 Hecke 交换，原 CM 定向处的全角非零仍须另付。
 
 [R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md) 已把实际非恒性加强为每个大惰 p 上某固定允许进度中每个大 ℓ 的原 packet 都含两个具名不同值，次数各为 (ℓ+1)/h+O(√ℓ)。这排除原一射线全体邻点值相同，但完整 j(C) 加权和仍可能为零；须控制原角相关。
+
+[R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md) 将原射线读数统一为一个紧交替形式与一个 a_p；每个精度、每一已知两点筛 s,t 的阶均恰 p^max(0,B−v(a_p))，所有单射线类落在原两点中。已有点的 p 局部同时深整除仍可取 primitive 紧 strict 核。下一门是该真实标量的跨 p 非零；不能把紧相容本身当横向输入。

@@ -17,6 +17,7 @@
 
 ## 最新完成的结论
 
+- [R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)：原双射线互反给一个紧交替形式；每个深度与每个已知点筛对的原单射线和局部读数阶恰 p^max(0,B−v(a_p))，a_p≠0 恰 whole usual 有限。原所有单射线类落两点中；实际跨 p 非零待付。
 - [R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md)：对每个大惰 p 固定真实 t、M、两个异值标点和一进度；该进度每个大 ℓ 的原全部邻点各以正比例击中两点。原无权异值存在性已付，j(C) 相关未付。
 - [R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md)：完整原标点函数在全加标图满足 T_q b=q(1+χ−4(q))b，惰 q 普通和为零；固定原 ℓ 全角与异素 Hecke 交换。原 ℓ 取向依赖仍在，不能以无权图混合代原角非零。索引及日志已原位逐字归档至 R1099，旧链完整。
 - [R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md)：同一原单位剩余等于有限超奇异标点函数的完整 j(C) 角乘积。每个大惰 p 上函数真实非恒；同标终点的 CM 定向可不同且后续角不由该有限状态决定。继续原未旋转角全和，不以某顶点非零或自由换向代替。
@@ -35,7 +36,7 @@
 18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。公开已真实 pull，私库本次 pull 遇网络超时正重试；保最后成功读点。已推 R1099 与全部 scratch 证明稿保留，未删他人文件。持续保存每条已核结论。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：ab6a5c1ab8c1a46e2582ed44ab6c0fab9cafdd0c；真实 pull：2026-12-03 20:17:09 UTC。
+公开已读：92921d336e22a2b05b5c9dfa62a55419d39bf834；真实 pull：2026-12-03 20:22:00 UTC。
 私库已读：7bc0b1c34f4d7180298264547b7d913434659bba；真实 pull：2026-12-03 19:32:36 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
