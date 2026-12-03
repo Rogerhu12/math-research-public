@@ -3,13 +3,13 @@
   "sources": [
     {
       "path": "scripts/r938_resume_the_returned_hard_disk_at_the_two_actual_bridge_peaks_with_a_complete_CMC_exterior.py",
-      "blob": "3d7e2adfd0e4d9407ef2d7c3e421dbe24ff75737",
-      "sha256": "149ee607ea0f54bcafcbb87d0502d73747dfe2a6d88261ee7b0c13d1da5af449"
+      "blob": "91915c830cb8cb1ee704f15f781686600f5193bb",
+      "sha256": "77ffa2adc77598a07a7a412e4b2abf0d98965d7fbfd733dbbf1497940ed96094"
     },
     {
       "path": "scripts/r938_continue_the_same_shallow_Smyth_disk_by_radial_series_and_high_order_registered_transport.py",
-      "blob": "7b4debae8571c14d41fc7640d5373271291121dc",
-      "sha256": "00045c6a4d619cfc70c0d1f3c75db6aa177e5710ae6c0eabc816964b5a18875d"
+      "blob": "b9984c294aabb71cdf879437b7ce8e9b7f74a18a",
+      "sha256": "7a3b58dbc158b1376a11dfcd89f807c1c1a27deb2cd39f279eb0e8d88825dbff"
     },
     {
       "path": "scripts/r938_fit_a_complete_wide_sphere_with_the_full_positive_disk_clamped_at_its_physical_rim.py",
@@ -176,5 +176,6 @@
     0.9
   ],
   "regularization": 0.075,
-  "scope": "The original scalar IVP is fixed by the two archived dyadic values of W,c and is evaluated by a new analytic series; no repeated shooting. Two independent higher-order SE3 developments and the external meridian strip are new. The original three hard-bridge steps are imported through their four physical maps exactly."
+  "scope": "The original scalar IVP is fixed by the two archived dyadic values of W,c and is evaluated by a new analytic series; no repeated shooting. Two independent higher-order SE3 developments and the external meridian strip are new. The original three hard-bridge steps are imported through their four physical maps exactly.",
+  "clip_start": 1.515
 }
