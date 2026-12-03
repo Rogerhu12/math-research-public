@@ -612,3 +612,5 @@
 - [R354. 原宏幅真平腰的任意预给有限独立观测可控](results/R354-generic-finite-observations-of-the-true-macroscopic-planar-waist.md)：精确缩放在零尺度给全角模Sturm响应；径向应力jet的完整矩唯一性给稠密像，解析参数行列式使任意近原腰的真非线性支上有限读出满秩。保全空间周期/腰mean，未冻结folded相位，未声称完整右逆或旧误差落在局部像。
 
 - [R355. 宏平腰有限控制穿过整负体到真严格正缝](results/R355-finite-control-through-the-whole-negative-body-to-a-true-positive-seam.md)：物理quarter mean与两仿射反射保全frame/位置周期，真特征解析带往返及短raw过根给完整material有限观测满秩；e=0缩放的有限亚纯行正规化全部付。正缝可近根，不冒领旧b_*，未冻folded相位/未给纠错半径或完整左图。
+
+- [R356. 真folded目标相位与有限物理缝观测独立控制](results/R356-exact-folded-rotation-and-independent-finite-physical-seam-control.md)：严格负窗的N⁻²快metric源使全普通state/有限一导收敛原支，双腿光学平方根平均给严格有号相位柱；先冻结有限逆再取有限N，完整非线性压缩同时精确保原Ω及全部预给有限读数。保空间period与正侧metric，未消费旧匹配差或给整闭面。
