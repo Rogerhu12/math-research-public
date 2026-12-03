@@ -1,0 +1,88 @@
+name: Held10 bf82 paid field recovery and original high-layer spatial response
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf82-high-response.yml]
+  workflow_dispatch:
+    inputs:
+      paid_run_id:
+        description: Run containing the paid original field or an interrupted response artifact
+        default: '47005103532'
+        required: false
+      paid_artifact_id:
+        description: Artifact with the exact recorded 0d32 field or a saved bf82 recovery
+        default: '15679290012'
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-high-response-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 8b8bb7667a28f156b43ae3e515e0d1d5e07dc4ce
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  original_response:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Prepare numerical runtime and parse the complete response sources
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -m py_compile "$S/recover_bf82_high_response.py" "$S/lobatto_full_shoulder_endpoint_tangent.py"
+        node --check "$S/export_lobatto_shoulder_tangent.cjs"
+        node --check "$S/verify_lobatto_stage_direction.cjs"
+        python -m pip install numpy scipy
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: ${{ inputs.paid_run_id || '47005103532' }}
+        artifact-ids: ${{ inputs.paid_artifact_id || '15679290012' }}
+        path: ${{ runner.temp }}/bf82-high-response
+        merge-multiple: true
+    - name: Read current original rules with a real pull
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf82-high-response"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf82-rules" HEAD
+        git -C "$RUNNER_TEMP/bf82-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf82-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf82-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf82-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/bf82-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/node-version.txt"
+        python -c 'import json,numpy,scipy,sys; print(json.dumps(dict(python=sys.version,numpy=numpy.__version__,scipy=scipy.__version__)))' > "$P/python-runtime.json"
+    - name: Recover the same raw words and compute their own original response
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf82-high-response"
+        python -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/bf82-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python -u "$S/recover_bf82_high_response.py" --scripts "$S" --paid "$P" --out "$P" --heap 2048
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf82-original-high-response-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf82-high-response
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: warn
