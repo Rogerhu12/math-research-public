@@ -84,7 +84,11 @@ def matrix_rows(grid,h,data,material,geom_rows):
         return st[i]
     for k in geom_rows:
         if k["type"]=="curvature":
-            i=k["i"];idx=k["eigen"];kl,t,n=old.principal(data,i);v=float(kl[idx]);t=t[:,idx]
+            i=k["i"];idx=k["eigen"]
+            if "rayleigh_material_direction" in k:
+                v,t,n=rayleigh(data,i,np.asarray(k["rayleigh_material_direction"]))
+            else:
+                kl,t,n=old.principal(data,i);v=float(kl[idx]);t=t[:,idx]
             b,g,K=jet(i);bt=g@t;bn=g@n;btt=np.einsum("i,nij,j->n",t,K,t)
             R=(btt+v*bn)[:,None]*n-2*v*bt[:,None]*t
             if "bound_sign" in k:
@@ -180,15 +184,29 @@ def indexed_row(data,i,j,category):
     return dict(type="half_distance" if category=="near_double" else "ordered_quotient",i=int(i),j=int(j),
                 read=l/2 if category=="near_double" else l*l/(2*q),group=category)
 
-def curvature_row(data,i,nouter,eigen=None,target_value=None,envelope=None):
+def rayleigh(data,i,q):
+    t=q[0]*data["Xs"][i]+q[1]*data["Xu"][i];n=data["normal"][i];norm2=float(t@t)
+    second=q[0]**2*data["Xss"][i]+2*q[0]*q[1]*data["Xsu"][i]+q[1]**2*data["Xuu"][i]
+    return float(n@second/norm2),t/np.sqrt(norm2),n
+
+def violating_parameter_direction(data,i,eig):
+    ds=np.stack([data["Xs"][i],data["Xu"][i]]);n=data["normal"][i]
+    W=np.array([[n@data["Xss"][i],n@data["Xsu"][i]],[n@data["Xsu"][i],n@data["Xuu"][i]]])
+    _,vec=old.eigh(W,ds@ds.T);q=vec[:,eig].copy();q/=np.linalg.norm(q)
+    return np.copysign(1.,q[np.argmax(abs(q))])*q
+
+def curvature_row(data,i,nouter,eigen=None,target_value=None,envelope=None,direction=None):
     kval=data["kvals"][i];j=int(np.argmax(abs(kval))) if eigen is None else int(eigen)
-    k=dict(type="curvature",i=int(i),eigen=j,read=float(kval[j]),group="exterior" if i<nouter else "ribbon")
-    if target_value is not None and (abs(kval[j])<=1e-8*envelope or kval[j]*target_value<=0):
+    v=float(kval[j]) if direction is None else rayleigh(data,i,direction)[0]
+    k=dict(type="curvature",i=int(i),eigen=j,read=v,group="exterior" if i<nouter else "ribbon")
+    if direction is not None:k["rayleigh_material_direction"]=direction.tolist()
+    if target_value is not None and (abs(v)<=1e-8*envelope or v*target_value<=0):
         k.update(bound_sign=1. if target_value>0 else -1.,envelope_scale=float(envelope))
     return k
 
 def signature(k):
-    return (k["group"],k["i"],k.get("j",-1),k.get("eigen",-1),k.get("bound_sign",0))
+    q=tuple(round(x,7) for x in k.get("rayleigh_material_direction",[]))
+    return (k["group"],k["i"],k.get("j",-1),k.get("eigen",-1),k.get("bound_sign",0),q)
 
 def add_rows(existing,extra):
     keys={signature(k) for k in existing};added=0
@@ -232,7 +250,8 @@ def main():
     report=dict(source_sha256=hull.sha(Path(__file__)),parent=PARENT,returned_change=CHANGED,original_harmonic_solves=0,
         restored_current_harmonic_solves=0,true_entropy_and_Frenet_reevaluations=0,physical_jet_points=len(data["x"]),
         threshold=RHO,original_group_curvature_ceilings=ceil,original_group_chord_minima=minpair,original_rim_penalties=base_pen,
-        original_energy=J,scales=[],new_geometry_harmonic_solves=0,new_rim_rhs=0)
+        original_energy=J,scales=[],new_geometry_harmonic_solves=0,new_rim_rhs=0,
+        spectral_scope="Finite generated Rayleigh rows guide the search, including at near-multiple roots. Nonlinear acceptance separately diagonalizes and verifies the full two-by-two forms at every saved point.")
     def save():
         report["science_ns"]=time.perf_counter_ns()-start;tmp=out/"return.tmp"
         tmp.write_text(json.dumps(report,separators=(",",":"),allow_nan=False)+"\n");tmp.replace(out/"return.json")
@@ -305,7 +324,8 @@ def main():
                                     vals=new["kvals"][i];viol=np.flatnonzero(abs(vals)>=base-1e-8)
                                     if abs(vals[1]-vals[0])<=1e-7*max(1.,base):viol=np.array([0,1])
                                     for eig in viol:
-                                        k=curvature_row(data,i,nouter,int(eig),float(vals[eig]),base)
+                                        qbad=violating_parameter_direction(new,i,int(eig))
+                                        k=curvature_row(data,i,nouter,int(eig),float(vals[eig]),base,qbad)
                                         add.append(k);row["separators"].append([group,int(i),int(eig)])
                     for k in constraints:
                         if k["type"]=="curvature":continue
