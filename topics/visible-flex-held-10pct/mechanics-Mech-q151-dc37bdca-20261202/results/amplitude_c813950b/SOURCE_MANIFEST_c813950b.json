@@ -1345,7 +1345,7 @@
     },
     "independent_summary_comparison": "50 summary items agree between actual V8 and actual Python calculation within 1e-10."
   },
-  "latest_report_update": "c6f308e113446663e0aaf5753a3e1a8889bae3ba",
+  "latest_report_update": "71d1f51d96",
   "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
   "root_rule_observation_time_scope": "Actual local pulls since executor restoration, separate from outage-era API observations. Public root 7995ed48..., private root ed9da425..., topic README 97184886... are unchanged.",
   "original_cap_rule_portability": {
@@ -1443,7 +1443,7 @@
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-03T00:27:57Z",
+  "updated_utc": "2026-12-03T00:29:58Z",
   "parent_manifest": "SOURCE_MANIFEST.json",
   "git_delivery": {
     "checkpoint_branch": "Mech-q151-c813950b-20261202-checkpoint01",
@@ -1469,7 +1469,7 @@
     "run_id": 47002812056,
     "launch_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
     "source_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
-    "status": "unique queued Actions run observed 2026-12-03T00:23:12Z; no physical result yet",
+    "status": "actual runner allocated; checkout observed at 2026-12-03T00:28:40Z. No physical result yet.",
     "request": {
       "path": "parameters/amplitude_meridian_local16_branch_c813950b.json",
       "bytes": 458,
@@ -1568,8 +1568,30 @@
   },
   "latest_report_file": {
     "path": "REPORT.md",
-    "bytes": 99161,
-    "sha256": "c33afaed87da507365c52ac86c2d26a85f74abe69f74c76c6a2e7015d70c988a",
-    "git_blob": "062646f7f18ba3abe3ff8655fade8e7256bc67b1"
+    "bytes": 99328,
+    "sha256": "7a2e48e44e8b4a7ef673b49f289e471f699ed0797d812be0052b6811215eb041",
+    "git_blob": "0a71da056fdb6468fa037ff927d97e1876ca363b"
+  },
+  "metric_RMS_bounds": {
+    "source_commit": "584e480962204371cc1497c22ddfd8aaadce2dff",
+    "note": {
+      "path": "notes/AMPLITUDE_METRIC_RMS_c813950b.md",
+      "bytes": 3537,
+      "sha256": "a890d74839d72ada9686ff2b0c260bfa2ab901c86d6bba4692ca5497492fad06",
+      "git_blob": "80b858318ad05eaf4f04a54d435076005efbfdcc"
+    },
+    "script": {
+      "path": "scripts/amplitude_metric_rms_c813950b.py",
+      "bytes": 3857,
+      "sha256": "6d5d3ef2910b342bc017705cdd0e8c03efd9b681b56df48fce70c2b3b6e239cb",
+      "git_blob": "4439c8ed3c2cfe43746391386a4236d2d51bc994"
+    },
+    "results": {
+      "path": "results/amplitude_c813950b/metric_rms_bounds_H150_alpha30_L24.csv",
+      "bytes": 16697,
+      "sha256": "3884b36f67f5cb9de3a70d037209b1de65308eee498c94a4ed9778256bcf357b",
+      "git_blob": "5876488a06aa9bb1201ea3b5e2d0550a3595bd55"
+    },
+    "scope": "Two-sided Koiter bounds directly from each stored native membrane energy, no global minimization assumption and no new equilibrium; 26 same-grid H150 alpha30 L24 h.1/.6 pairs have thin/thick RMS ratio upper bound at most 0.30487663. Spatial convergence remains unresolved."
   }
 }

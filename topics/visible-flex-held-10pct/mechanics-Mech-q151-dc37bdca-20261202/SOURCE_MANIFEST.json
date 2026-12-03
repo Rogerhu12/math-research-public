@@ -420,9 +420,9 @@
         "path": "results/amplitude_c813950b/SOURCE_MANIFEST_c813950b.json",
         "initial_commit": "59cd2237758a1abe656c65e2764c5c4532b4550e",
         "previous_commit": "9e2c151374fca7d2d1bde55a386ac239d78fd659",
-        "git_blob": "cfcd476de1ff9a3b6117a66e937e1ec1675a10c8",
-        "sha256": "657780653bf77fcc699dbd6d9305d1eb83223fadda032ed1083c8f41fa7f4cb4",
-        "updated_utc": "2026-12-03T00:27:57Z",
+        "git_blob": "e9e8527dcaa2db2d75840002b8c942dc9126df4b",
+        "sha256": "4d4cabd1def630f483c2bded152af80585af7975cc752ab62859de18aceb4863",
+        "updated_utc": "2026-12-03T00:29:58Z",
         "revision_selection": "Read at the same Git revision as this index; blob and SHA identify exact content.",
         "contents": "Complete run/source/gate and recovery provenance, including actual restored-executor pulls, terminal ZIP verification, L48 result, native seal, and new independent continuation requests."
       },
@@ -490,7 +490,7 @@
         "status": "Original native field readback complete/success at 46973166624; all nine axes match, scalar reproduced exactly. No new equilibrium.",
         "native_receipt_sha256": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24"
       },
-      "latest_report_update": "c6f308e113446663e0aaf5753a3e1a8889bae3ba",
+      "latest_report_update": "71d1f51d96",
       "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
       "report_detail_archive": {
         "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
@@ -528,9 +528,9 @@
       },
       "latest_report_file": {
         "path": "REPORT.md",
-        "bytes": 99161,
-        "sha256": "c33afaed87da507365c52ac86c2d26a85f74abe69f74c76c6a2e7015d70c988a",
-        "git_blob": "062646f7f18ba3abe3ff8655fade8e7256bc67b1"
+        "bytes": 99328,
+        "sha256": "7a2e48e44e8b4a7ef673b49f289e471f699ed0797d812be0052b6811215eb041",
+        "git_blob": "0a71da056fdb6468fa037ff927d97e1876ca363b"
       },
       "active_refinements": {
         "fold_successor_runs": [
