@@ -1,0 +1,100 @@
+{
+  "identity": "Measure one actual 0.11 closed shoulder with a nearly optimal smooth acceleration cutoff",
+  "kind": "first-wide-minimum-acceleration-shoulder",
+  "source_script": "scripts/torsion_helix_near_minimum_acceleration_wide_shoulder.py",
+  "source_git_blob": "937801ef37827af769e4bd28a66c8dc3250ae4d7",
+  "dependency_blobs": {
+    "scripts/torsion_helix_entropic_graft_shoulders.py": "d961eae38ec6045721aa1213b37a42277bb904ea",
+    "scripts/torsion_helix_actual_rim_killing_jet.py": "7d38368005c4c9a4f345634f654a12b5308223ab",
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752",
+    "scripts/torsion_helix_actual_free_leaf_shoulders.py": "49fefe275384dc90ce4000b840c340ec0966469d"
+  },
+  "artifacts": {
+    "local": {
+      "run": 46964156517,
+      "job": 143760226452,
+      "artifact": 15650830881,
+      "bytes": 7399,
+      "sha256": "02f1da19855ae596178f5e541a0a76b06f152f5eac6ebc2cf7053203739b8956",
+      "summary_sha256": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "wide": {
+      "run": 46996961065,
+      "job": 143878863654,
+      "artifact": 15667623154,
+      "bytes": 1109660,
+      "sha256": "85181c36db84f873ddae392ceabb7b9c2ebcb001b6412f945aec050104f08d71",
+      "summary_sha256": "517004079aee15755037173ae70ce08dd0bf201e58ca57f0bf62c594d27c6c0e"
+    }
+  },
+  "saved_states": {
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    },
+    "wide": {
+      "name": "wide_flat_to_all_orders.npz",
+      "sha256": "cdea0fe47186d9d5fdd300f9d9f97f7f91cfa201b8d8da36f501cfb72dc46d52"
+    }
+  },
+  "input_sha256": {
+    "local": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff",
+    "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "cloud": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732",
+    "regular": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce",
+    "finite": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f",
+    "wide": "517004079aee15755037173ae70ce08dd0bf201e58ca57f0bf62c594d27c6c0e",
+    "jets": "cdea0fe47186d9d5fdd300f9d9f97f7f91cfa201b8d8da36f501cfb72dc46d52"
+  },
+  "argv": [
+    "--local",
+    "received/local.json",
+    "--graft",
+    "received/graft.json",
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--regular",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--finite",
+    "received/skin-states/exact_finite.npz",
+    "--wide",
+    "received/wide.json",
+    "--jets",
+    "received/wide-states/wide_flat_to_all_orders.npz",
+    "--output",
+    "result"
+  ],
+  "scope": "Read the authenticated 0.06 flat state for its seven unchanged protected rows only. Establish the larger free-height tube and diameter with directed rational arithmetic. Evaluate a new smooth near-minimax-acceleration physical shoulder at width 0.11 on both sides, then read the true registered leaf coordinate's held-grid shear, principal curvatures and full sampled shoulder chords. Continuous post-graft reach and common metric are not asserted."
+}
