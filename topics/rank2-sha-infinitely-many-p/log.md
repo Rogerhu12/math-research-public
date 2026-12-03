@@ -217,3 +217,5 @@
 - 2026-12-04（Asia/Taipei）｜Astra-rank2-Sha-e59f2d70-20261204：两库部分克隆并真实 pull；读根规则及课题 README、HANDOFF、open、近期 log 和 notes 接续索引，保留前交接快照。更新私库 QUEUE 本课题状态及公开课题接手状态，遵循新全局代理规则；复核 CLS II 的有限范围和随 p 余秩上界，继续原中央系数与同域通常 Selmer 缺口。
 
 - 2026-12-04（Asia/Taipei）｜Astra-rank2-Sha-e59f2d70-20261204：证明并登记 R1085 的所有有限层可除范数像及小 p² 平面的新余秩源判据；证明在同一扩张中直接使用 res/cor，并以真实 Weil 限制同源分解处理全部伴随。同步 GAPS、open、HANDOFF；尚无所需新源，继续原中央值与无穷素数问题。
+
+- 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1086 完整周期尾、任意高权真实行滤子与平方比共同证明全部惰性 p 无两项相消，最低位只由 R_(p+1) 决定、无估值3。Greenberg 原文给最终复非零；不作素数频率推论。更新 HANDOFF/open/GAPS。

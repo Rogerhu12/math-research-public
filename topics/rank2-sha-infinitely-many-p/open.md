@@ -169,3 +169,8 @@ stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该nor
 ## 本次接手的同域范数问题
 
 [R1085](results/R1085-divisible-norm-images-at-every-depth-on-an-elementary-splitting-plane.md) 已计算所有旧可除类的逐层基域范数。在同一指定 p² 平面上，寻找一个真正可除的 p 阶通常 Ш 类，其对原基域的范数非零；或者改用另一种能排除原基域可除部分的算术输入。必须同时控制所有相关真实循环伴随，不能把到中间域的范数当作到基域的范数。
+
+### R1086 后的单一中央首位缺口（2026-12-04）
+
+[R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md) 已把 E137 的两共振条件合为全部充分大惰性素数上的 $v_p(R_{p+1})=1$，并排除真实行估值3。对任意 $X$ 找到满足该式的 $p>X$ 仍未证明。无进位的 $j$ 若 $p
+mid j$，$R_{j(p+1)}$ 恰一位整除与原 $R_{p+1}$ 等价，不能靠增添权重提高成功机会。固定导子复中央值最终非零只排除数本身为零；不得替代其变素数整除频率。

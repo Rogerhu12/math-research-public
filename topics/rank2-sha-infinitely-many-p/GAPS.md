@@ -34,7 +34,7 @@ $$
 
 ## 最近工作究竟缩短了哪一项
 
-在 $p\equiv7\pmod{12}$ 的超奇异路线，原课题最新 Waldspurger 平方类比较排除了两个最低估值项相互抵消的可能。仍需有无穷多个这样的 $p$ 满足至少一项的指定有理平方根恰可被 $p$ 整除一次。在 $p$ 可变时，固定 $p$ 处任意多的权值、非零辅助类或高导子点均不能推出这个频率命题。第一项或第二项可逐 $p$ 改选，但仍是同一条 $E_{137}$ 的两个读数。相邻 R16 确实降低了足够估值条件，R42 确实识别有限性的代数充要条件，四个相邻会话的交接都仍将无限性列为未解决。若新推导仅增加同一 $p$ 的可选层数，应检查它是否实际给出了在任意 $X$ 以上选取 $p$ 的理由。[Waldspurger 平方类比较](https://github.com/Rogerhu12/math-research-public/blob/main/topics/rank2-sha-infinitely-many-p/results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)
+本次 [R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md) 排除了全部充分大惰性素数上的两个最低项相消，证明 $v_p(H)=2$ 当且仅当 $v_p(R_{p+1})=1$，且其他情形有 $v_p(H)\ge4$。仍需在任意界以上找到该平方根恰一位整除的素数。所有无进位高权读数的归一化首位平方是同一个平方乘 $j^2$；它们不是独立测试。Greenberg 的固定导子定理证明这些复中央值最终非零，不给随 $p$ 的估值。相邻 R16 降低了足够估值条件，R42 识别了有限性的代数充要条件；都仍欠无限素数断言。
 
 ## 本次通常群范数进展
 
