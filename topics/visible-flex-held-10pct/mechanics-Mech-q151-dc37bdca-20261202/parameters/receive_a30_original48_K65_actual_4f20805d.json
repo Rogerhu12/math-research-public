@@ -1,0 +1,16 @@
+{
+  "degree": 30,
+  "source": {
+    "path": "results/runs/47149935428/extension-1-fold-source-a30-original-48ring-K49-to-K65-G3-G5",
+    "run": "47149935428",
+    "job": 144408447116,
+    "case": "fold-source-a30-original-48ring-K49-to-K65-G3-G5",
+    "artifact": 15752691515,
+    "archive_bytes": 140178925,
+    "archive_sha256": "cb9692b4346bb610e5bb35ddc290c0ce4e49dacdf38dc5a70ee02a58469828fa",
+    "manifest_sha256": "3140a557a0b47790dc31a15c6a75fbc0539dddda0ee5c8aaab55acbcc0f7c760",
+    "report": "rule_pair.json",
+    "report_sha256": "00aecdd6beb53c1d5b142fbc3d8ae49c2f4fbb3a00e83b1c3bb7ab9b74dab77b"
+  },
+  "output_name": "free_shell_fold_a30_original48_actual_K65_received_4f20805d.json"
+}
