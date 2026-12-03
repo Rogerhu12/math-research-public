@@ -44,4 +44,4 @@ R12补篇进一步证明同一真实二步商的通常非阿贝尔Selmer集投�
 
 R13与R14已付清同一anticyclotomic商的完整diagonal原Robert cofactor、第一正权p−1、真正common800 theta平方及完整普通权盘。r_{d,p}≥3迫同一原线性群环元素在I²，参考行是单位；trivial-character差是norm元素，未除以p部分的轨道度。
 
-还须证明该线性增广条件对同批无穷研究p的真实辅助失败，或给独立原通常Selmer上界。真点的固定伴随E685/E1095下降可把低阶读数放入固定rank1 MW类，但其p-local非消失以及同p的辅助类非零都须证明；不能从全Q-orbit非挠或无权Hecke迹替代。正在核双原Robert真实平移乘积，需保其新增旧角色与权，不能将不同角色的cofactor秩混同。
+还须证明该线性增广条件对同批无穷研究p的真实辅助失败，或给独立原通常Selmer上界。真点补篇已把低阶读数放入固定伴随E685/E1095的strict rank1 MW类，并用每p一个固定惰r忠实读取所有Q；其p-local非消失以及同p的辅助类非零仍都须证明；不能从全Q-orbit非挠或无权Hecke迹替代。正在核双原Robert真实平移乘积，需保其新增旧角色与权，不能将不同角色的cofactor秩混同。

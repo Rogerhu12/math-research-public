@@ -43,7 +43,7 @@ R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=�
 
 R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗。
 
-R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。尚无此条件的无穷失败；真实点下降与双原Robert平移乘积正在审核。
+R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。补篇证明其真实一阶轨道点在固定E685/E1095上的基域类是strict；每p可选同一惰r忠实检测两类及所有Q。先无条件ordinary下降再取基域MW代表，以p²对数和基域非anomaly证strict，不用残余μ4猜测。尚须真实辅助类及p-local两项非零。双原Robert平移乘积正在审核。#55 R32已完整读：单inert Hall中心恒零，R13补篇该段低阶整除改为无条件；paired split主体保留。
 
 ## 同步、规则与环境
 
@@ -57,5 +57,5 @@ R14：同一common800两原向量与参考的真实Q邻居给整theta平方比�
 本目录 results.md 定位 R1–R14 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`f9758e6c25ec71ad75eb90f6bb15c43f55a4ef65`；根与本题 README 差异均为空；检查时间 2026-12-04T05:07:23.544422+08:00。
+最近实际公库 pull/rebase：`1a76c813ca425836dfb05c476942fe53dc4c9b0e`；根与本题 README 差异均为空；检查时间 2026-12-04T05:15:18.652644+08:00。
 <!-- LIVE_PULL_END -->

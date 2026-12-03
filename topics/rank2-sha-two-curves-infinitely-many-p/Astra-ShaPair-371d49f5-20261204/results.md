@@ -37,3 +37,5 @@ R11的[真实高层迹补篇](results/R11-supplement-eventual-nonzero-original-h
 - [R13](results/R13-paired-split-auxiliaries-and-original-robert-depth.md) 及 [首正ordinary权补篇](results/R13-supplement-ordinary-positive-auxiliary-jets.md)：两共轭辅助素同时入原Bley/BKS复形，完整diagonal真迹在anticyclotomic商保原cofactor余秩；逐kernel norm与完整ST根纤维给两个实际Euler作用，把中心深度送到第一正中央权p−1。仅此阶的阶乘是单位，未外推所有正Taylor系数。
 
 - [R14](results/R14-paired-split-auxiliaries-and-linear-heegner-elements.md) 及 [完整普通权盘补篇](results/R14-supplement-the-full-ordinary-central-weight-disk.md)：在两个原 common800 向量的真实非水平 Q-邻居上，逐项核 split 局部 Gauss 因子、相反 Fourier 标记及未归一轨道平方，给整群环的同一 theta 平方比较；原 cofactor 余秩至少3迫原线性元素落入 I²。还给模 norm 元素的整个有界普通权盘恒等式；参考行是单位。没有证明线性增广条件对无穷研究素数失败。
+
+R14的[实际点与固定秩一下降](results/R14-supplement-the-actual-paired-point-and-fixed-rank-one-descent.md)和[同一超奇异外测素数](results/R14-supplement-one-supersingular-test-for-all-paired-auxiliaries.md)：原I²条件使真实一阶轨道点下降到E685/E1095的strict MW类；每固定p可选一个惰r，独立于全部Q，同时忠实读取两原伴随基域类。普通下降本来无条件，新增的是strict条件；未证明实际辅助类及其p-local读数非零。
