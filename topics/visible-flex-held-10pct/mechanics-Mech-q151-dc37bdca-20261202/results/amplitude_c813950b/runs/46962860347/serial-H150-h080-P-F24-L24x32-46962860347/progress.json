@@ -5,13 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "serial-H150-h080-P-F24-L24x32-46962860347",
-  "at_utc": "2026-12-03T00:57:16.698759+00:00",
-  "elapsed_s": 7418.063203146,
+  "at_utc": "2026-12-03T01:00:22.368757+00:00",
+  "elapsed_s": 7603.733204019,
   "process_returncode": null,
-  "output_lines": 1024,
+  "output_lines": 1026,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 32.4472393989563}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 34.04970693588257}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 34.15516662597656}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 36.03806257247925}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3500, \"states\": 1, \"elapsed_s\": 37.83742046356201}",
@@ -25,7 +23,9 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3500, \"states\": 1, \"elapsed_s\": 60.50503420829773}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 63.44970631599426}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 65.0257248878479}",
-    "{\"event\": \"native_polish\", \"iteration\": 2, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 308.12370920181274}"
+    "{\"event\": \"native_polish\", \"iteration\": 2, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 308.12370920181274}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 3.233281373977661}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 5.125389575958252}"
   ],
   "status": "progress only; not acceptance"
 }
