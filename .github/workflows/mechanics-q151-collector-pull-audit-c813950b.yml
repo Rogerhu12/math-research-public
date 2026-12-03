@@ -35,7 +35,7 @@ jobs:
           assert config["collector_source"]==os.environ["COLLECTOR_REF"] and config["natural_data_source"]==os.environ["DATA_REF"]
           assert config["request_id"]=="c813950b-e0a-sealed-collector-true-pulls" and config["read_coefficient_arrays"] is False
           tool=base/"scripts/check_project_readme_pulls_c813950b.py"
-          assert config["pull_probe_sha256"]==hashlib.sha256(tool.read_bytes()).hexdigest()=="bdbbac4830c773b6db2dde6abe5192178621a3cb0ba811537395069f42cc465d"
+          assert config["pull_probe_sha256"]==hashlib.sha256(tool.read_bytes()).hexdigest()=="d177438259a6f1b293b07875a64181f7f9ab14124c88d52051e23bf551ab12d8"
           PY
       - uses: actions/checkout@v4
         with:
@@ -64,7 +64,7 @@ jobs:
         run: |
           set -euo pipefail
           tool="$TASK/scripts/check_project_readme_pulls_c813950b.py"
-          echo "bdbbac4830c773b6db2dde6abe5192178621a3cb0ba811537395069f42cc465d  $tool" | sha256sum --check --status
+          echo "d177438259a6f1b293b07875a64181f7f9ab14124c88d52051e23bf551ab12d8  $tool" | sha256sum --check --status
           dest="$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/collector-pulls"
           python -I -S "$tool" --output "$dest/readme_pulls.json"
       - name: Preserve recoverable JSON and checksums in the ordinary run log

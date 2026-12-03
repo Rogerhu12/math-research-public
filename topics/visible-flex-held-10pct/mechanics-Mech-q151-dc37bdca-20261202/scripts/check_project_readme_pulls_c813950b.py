@@ -34,8 +34,7 @@ def inspect(private, work):
         record.update(status="private_credential_unavailable", finished_utc=utc())
         return record
     # Each child gets a clean Git environment. The header is passed to Git through its environment.
-    home=work/"home";home.mkdir()
-    env=dict(PATH=os.environ["PATH"], HOME=str(home), GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1",
+    env=dict(PATH=os.environ["PATH"], GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1",
              GIT_TERMINAL_PROMPT="0", GIT_ASKPASS="/bin/false", GIT_LFS_SKIP_SMUDGE="1", LC_ALL="C")
     binary=["git","-c","credential.helper=","-c","core.hooksPath=/dev/null","-c","protocol.file.allow=never"]
     if credential:
@@ -48,28 +47,28 @@ def inspect(private, work):
                               stderr=subprocess.PIPE,check=True,timeout=75).stdout
     try:
         record["operation"]="partial_clone"
-        repo=work/"checkout"
+        task_git_dir=work/"checkout"
         git(["clone","--quiet","--no-checkout","--filter=blob:none","--depth=1","--single-branch","--branch","main",
-             PRIVATE if private else PUBLIC,str(repo)])
+             PRIVATE if private else PUBLIC,str(task_git_dir)])
         record["operation"]="sparse_checkout"
         patterns="".join("/"+name+"\n" for name in paths)
-        git(["sparse-checkout","set","--no-cone","--stdin"],repo,patterns.encode())
-        git(["checkout","--quiet","main"],repo)
-        record["head_before_pull"]=git(["rev-parse","HEAD"],repo).decode().strip()
+        git(["sparse-checkout","set","--no-cone","--stdin"],task_git_dir,patterns.encode())
+        git(["checkout","--quiet","main"],task_git_dir)
+        record["head_before_pull"]=git(["rev-parse","HEAD"],task_git_dir).decode().strip()
         record["operation"]="git_pull_rebase_origin_main"
         record["pull_started_utc"]=utc()
-        git(["pull","--rebase","--no-stat","origin","main"],repo)
+        git(["pull","--rebase","--no-stat","origin","main"],task_git_dir)
         record["pull_completed_utc"]=utc()
         record["actual_pull_succeeded"]=True
-        record["head_after_pull"]=git(["rev-parse","HEAD"],repo).decode().strip()
-        if git(["status","--porcelain","--untracked-files=no"],repo).strip():
+        record["head_after_pull"]=git(["rev-parse","HEAD"],task_git_dir).decode().strip()
+        if git(["status","--porcelain","--untracked-files=no"],task_git_dir).strip():
             raise ValueError("unexpected tracked worktree differences")
         record["operation"]="read_worktree_and_compare_git_blobs"
         identity={}
         for name in paths:
-            body=(repo/name).read_bytes()
+            body=(task_git_dir/name).read_bytes()
             actual=hashlib.sha1(b"blob "+str(len(body)).encode()+b"\0"+body).hexdigest()
-            if actual!=git(["rev-parse","HEAD:"+name],repo).decode().strip():
+            if actual!=git(["rev-parse","HEAD:"+name],task_git_dir).decode().strip():
                 raise ValueError("working README does not correspond to its commit")
             identity[name]=actual
         record["observed_readme_blob"]=identity
