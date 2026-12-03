@@ -18,8 +18,8 @@
     },
     {
       "path": "scripts/r938_make_one_position_and_one_fixed_rotational_metric_for_two_moving_material_coordinates.py",
-      "blob": "b4889b8f744735b8fc8802c2eb0e71741d42a081",
-      "sha256": "14b0eae74ead7cacb9a8355b849d576e323d205329db64f232d998995f07c8de"
+      "blob": "37643a6c49b6bbf71d398ab14ec1fa6ffb6d1ffa",
+      "sha256": "b7378366e594fa838032795f69ffa202be1495e0912d293b2259b9e93d77ecb8"
     },
     {
       "path": "scripts/r938_join_a_circle_orbit_tail_to_the_actual_wide_sphere_and_solve_its_physical_acceleration.py",
@@ -232,6 +232,10 @@
       0.2
     ],
     "ball_rings": 64,
-    "ball_angles": 80
+    "ball_angles": 80,
+    "polar_open_and_blend_radii": [
+      0.012,
+      0.028
+    ]
   }
 }
