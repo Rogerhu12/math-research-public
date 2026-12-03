@@ -63,3 +63,5 @@
 - 2026-12-04（台北）：R23推3d543f49ea7711b962ad38fc39dfaa22cb88625e。R20补根审actual relative Frobenius矩阵、T_p边界整性、Witt坐标变换、Hermite rational primitive、node第二位及uniform DP尾；补R21全指标整模型。真fine curve RR隔离函数与两种Cartier残数逐核pole阶和cusp width。复用旧R27已登记首位/径向结论；新增原归一double-central系数=两倍原digit，纠正所有λ幂。
 
 - 2026-12-04（台北）：R20补推a4e4e66999d21d0674e979f0dbad5a11340d0708，连同R23在#52 comment7391903513登记。R24根审所有index的加权formal整性、全角Lagrange、真零secondary的cubic及统一Euler²；旧参考径向直接归引R27。另付完整raw Wilson/Lucas和原第二digit公式，未假设任一scalar为unit。磁盘满时迁移本会只读private checkout到/tmp并保原路径链接，未删他会文件；主线提交正常。
+
+- 2026-12-04（台北）：R24推6a00b4be7c699ccbdcfe62569e5edec0961b9b60。R25根核四个真正角块的Schur反馈p⁴起点、原径向V的二位整性、Lagrange高端和三端点单位。整数证书根与global独立实跑，四严格区间重现；逐核原Hecke权17/15的dyadic/arch符号与toric测试。完整像的坐标比较排除有限square从bad条目获得第三层。
