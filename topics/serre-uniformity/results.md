@@ -1,5 +1,7 @@
 # 结论索引
 
+- **四个固定分歧点的两位整展开恢复全部 Dwork 分子**：[R1831](results/R1831-original-four-branch-integral-jets-and-complete-Dwork-digit.md)在真实LT分歧坐标中先算Φ模(p³,x^(2q))，交叉项由1+p l_q消去，得S̃(r+t)=((r+t)^q−r)/p−pW_r(t) mod(p²,t^q)，W_r为固定代数Puiseux积分的平方。四窗总长4q，真实S̃模p²代表次数≤3q，故唯一恢复整份Ψ，包括此前共同偶余项和首角终槽。全部L+T及T₁从规定固定积分截断给出，原t_b及增长抽系数仍须保留。
+
 - **原四挠分歧点唯一确定完整平方 Frobenius 第二位**：[R1830](results/R1830-original-four-torsion-branch-jets-and-square-Frobenius-polynomial.md)原四点被[−p]固定、剩余在Fp²，S(r)=rT、T=−q_p(3)/4，并给真实Ψ(r)。以原LT平移证明Φ(r+t)−r模(p²,t^((q+1)/2))为零；四份展开总长度2q+2大于degS，严格恢复S=S₀+TY^q，S₀是明确有限对数在Fp[Y]/F^((q+1)/2)的唯一余式。普通/首角的T项皆由原校准消去；还精确分类四点是否p重根。未判原实支的J_p指定取值。
 
 - **原 CM 低域的四次排除与指定 Abel 单位测试**：[R1829](results/R1829-original-CM-monogenic-low-field-exclusion-and-calibrated-Abel-tests.md)由原负前驱w_*和真实J∞=qT∞得G(w_*,J∞)=−6m²，P3下J₂也单位，固定实际全CM行平面在J,MJ上的子式必非零。r_M=n时完整CM负序W[M]的单生成性与W+π²O_K四次情形的二维切空间矛盾，实排该支。非极大三次和极大投影t≥3的CM支均迫Abel行生成二维尾，故A_y(MJ∞)及P3 A_y(MJ₂)非零；η深度分别2、1+v_p(b_M)。完整N_y、非CM/主处/t2继续保留。
