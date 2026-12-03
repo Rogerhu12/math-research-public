@@ -1902,7 +1902,7 @@
       "dU_dqx_N": -0.34402483979133824,
       "dU_dqy_N": 5.835481615297536e-08,
       "projected_gradient_inf": 1.8693056874648766e-07,
-      "projected_gradient_dual_norm": 1.3771364141659752e-07,
+      "projected_gradient_dual_norm": 1.3771364145294952e-07,
       "constraint_inf": 1.9387189523213473e-18,
       "min_area_ratio": 0.9999171825530712,
       "polar_cap_midpoint_mm": [
@@ -1952,10 +1952,24 @@
         "sha256": "ed8ebcf8b734e16845f742efb0e2d06c14a858b4045b0b01cc324d2e31d392dc",
         "coefficients": 2254
       },
-      "stable_fixed_C": false,
-      "convergence_status": "solver_stationarity_only_pending_stability",
-      "mesh_converged": false
+      "stable_fixed_C": true,
+      "convergence_status": "awaiting_native_and_adjacent_mesh",
+      "mesh_converged": false,
+      "escapes": [],
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "stability_reason": "positive computed tangent",
+      "elapsed_s": 62.00946259498596,
+      "continuation_direction": "from_A",
+      "solver_U_J": 0.0017423036786490954,
+      "solver_Um_J": 5.187582191312495e-06,
+      "solver_Ub_J": 0.0017371160964577829
     }
   ],
-  "status": "running"
+  "status": "complete_solver_grid"
 }
