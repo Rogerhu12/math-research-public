@@ -47,6 +47,11 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 - R21：原六法向值成为项数有界、权独立于p的两原Taylor列模板；实际索引仍变p。
 - R22：原BF在j=1的ξ投影恰一次平滑零，除后为非零J反圆分Hom类；M/J惰的普通支上四原mixed高度Qbar独立，未得det或usual上界。
 
+- R23：实际共同 Cartier 截面的全部常数在 W 收缩消去；原读数由固定水平函数 J 的 Taylor 数精确表示。
+- R24：原交叉 H 的首反圆分层为完整正则轨道；原 BF 在密度1/16子集与 H 系统差整 Λ 单位，单源角色仍不同。
+- R25：原整 X/Y/Z 分布及 κ 传输已付；首原函数无歧义地满足 ι(H1)=−K，非零相反标记迹尚非O处原读数。
+- R26：完整原 W 收缩中的所有移动 Artin–Hasse 数精确消去，内部 h+g=v 与唯一边界给固定有理权算子闭式；原六读数跨 p 非零仍缺。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -54,22 +59,16 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 ## 最新同步与当前工作
 
-私库真实 pull 读点 01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
+私库最近真实 pull：01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空；公库最近真实 pull / README 读点：bf8ac17a3cc256919e0d0aaa208bb355c726635f。公根 blob b9484a599d60e395cafa7258690df32bca330fc2，题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根 f91824ac60d4bc6180e9920d249caacfde83f714。
 
-- 最新公库实际 pull / README 读点：bf8ac17a3cc256919e0d0aaa208bb355c726635f；根与题面差异为空。
+2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 98c54e7f6148ef2883568929d19555fdb1c25aaf，根及题面 blob 均未变。API同步不冒充真实git pull；环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
 
-保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2有限见证与母题R1067 §99/102/103的global一次类/PT读数已可复用；跨p非零未付。R16已付两Gaussian原平均到完整usual群；辅助平滑沿母题§100为q²+q。
+当前三入口：原低jet到固定非零量的准确互反、cofinite全深度失败的全球矛盾、真实whole Fitting数量上界。私库R2032的aug Fitt2有限见证及母题R1067 §99/102/103的原global一次类/PT比较可复用，尚无无限见证。
 
-R17原U的全局ac障碍非零 iff (-30003/p)=+1，并给原张量firstlift的±2β。R18经典BF交叉qU非零，但在全分裂普通支标准大BF的两个稳定化因子为零；χ_D(p)=−1普通支则β=0。R20在后一支给真实反向Hida BF基，R22又用不同tame支的函数方程得到j=1非零Hom类。其四个原MW混合高度独立；尚缺对任意Qp系数Selmer核的限制，不能以Qbar线性独立代替二次det非零。
+本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。正在推原逐源augmentation读数的精确关系和完整低行消元，未审草稿不作已证输入。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
 
-R19/R21已将#16 R23原圆分法向Q的r≤5六值严格化为固定有理权有限Taylor模板，χ_D(p)=±1的交换符号和全部Frobenius保留；两原usual∞会迫使六值全零。现正在接#16 R14固定标记向量扩张的同一真实截面及两层Cartier，所需无穷p非零仍未付。
+全局另一侧：R20/R24在χ_I=+1、χ_D=−1支给原BF整基，R22在j=1的真实不同tame支给非零Hom类和四mixed高度Qbar独立；未给任意Qp系数Selmer核或高度det非零。R17全分裂支β非零与该支不能拼接。真正相对K₂和交叉系统圆分分解正在核算，必须保全部边界及Tate权。
 
-最新协作：#16R25原coherent四分支共同除法不能从逐支除法得到；R26原纯C³ Massey已规范且无indeterminacy，但在非零Artin–Tate基中的比例未算。#14R38原外边界保留未界项；R39对实际解析test给固定整Hecke模，但缺原log test的奇层极点，不能冒作原均值非零。#14R34共同Hida etale素集合须保持，详见notes增量。
+最新已读#16R29/R31/R32全文：7/11两原主部零仅是有限证据；p11 cubic只知模11为零，未证p-adic零。R31两指定positive轴global primitives及规范中心差Ξ已付，固定单位下降未付。R32真实两点Bloch分布保留两项moving H边界，不能将共同cross product当中心差。#14R43付13固定角tame生成，R46复超越，R47真实κ分母抵消未付；新R49 ordinary整全盘根仍缺原log-moment跨p非零。详见全球notes/GAPS。
 
-文献增量：已刊Ray–Sujatha细Selmer μ=0的残余Massey张成条件不指定本题cubic输入或长度。最新Hexagon2612.00109虽含CM仍始于rank0。Waldschmidt/Lean复周期、Mohajer B_dR和横向扭L值均未给原低阶非零；准确原文范围见notes。本轮没有使用未审外部论证作证明依赖。
-
-R23已把R21模板接上#16R14固定F_{d,i}，同一真实Cartier截面与水平ζ截面之差仅共同c_p w^p；W微分恒等式使它及非整b_p项精确消去。准确分母估值又将LT对数替成w−w^(p²)/p，最终只剩固定J_{d,i}(z)普通Taylor数和显式有理权。先求和整归约，非零尚待证。#16R28两篇全文已读：原整Robert全局U³及首p层二次矩是新真实接口，仍无无限见证。
-
-R24给真正保γ的H(z)=R_b(D_a−z)交叉系统：双primitive首范数U⁴，首p层完整正则Fp[C_p]；原R20 BF在密度1/16普通子集已付真实整格且相差Λ单位。仍非R28单源：tame角色与ψ投影不同；完整K₂边界逐γ抵消，Hom杯积的局部Brauer轨道平凡。下一步只攻真实全局相对连接及R23原收缩非零。
-
-R25原Θ^p=𝒟及整Artin–Hasse三因子已付，κ_*Z_E=Y给真实降阶。首原函数ιH1=−K由两导数、每标记极阶<q和固定trace完整证明，φ(ZH1(O))=−[w^(p³)]K。异源迹(1−q)logU/p非零但原tame平均会杀固定副本，移动余项还需证明。最新#16R29/R31全文已读；有限7/11实例和Ξ的两primitive存在都未补跨p非零。
+文献首轮和增量覆盖arXiv、已刊本、Hexagon、Zenodo、作者公开代码与openai/math；未找到可直接覆盖完成标准的已核定理。复周期/局部Cartier形式化不能支付本题跨p低阶非零。下一步继续上述原对象，不停在判据或阶段总结。

@@ -49,3 +49,5 @@
 - **R24（已证明）**：[原交叉单位的完整反圆分轨道与 BF 整格](results/R24-original-cross-unit-orbit-and-integral-beilinson-flach-lattice.md)。两原 tame 除子的实际交叉 H 在双 primitive 分点的首范数为 U⁴；首 p 次反圆分层生成完整 Fp[C_p] 正则模，故其原二次矩非零。补真实 CM Hida 格识别，在密度1/16子集上与原 R20 BF 整系统差Λ单位；单源 tame/系数和完整K₂边界仍分清，未推 usual 上界。
 
 - **R25（已证明）**：[原整分布算子与准确 Frobenius 原函数](results/R25-integral-distributions-and-the-original-frobenius-primitive.md)。真正 Θ^p=𝒟 与整 Artin–Hasse 三因子在归约前消分母；原 κ 将第二除幂算子降一级。首原函数满足 ι(H_{d,1})=−K_d，极阶和固定 trace 消去全部歧义，并准确读 [w^(p³)]K。非零 opposite-divisor 迹仍不能替代O处的原完整法向值。
+
+- **R26（已证明）**：[全部原法向值的闭式分布公式](results/R26-closed-operator-formula-for-all-original-normal-coefficients.md)。对完整 W 收缩证明 Artin–Hasse p-section 的反向乘积为1至所需精度，所有移动 e_m 精确消去；内部只留 h+g=v，唯一边界单独保留。得到项数统一有界、权完全固定的两原 X/Y/Z 读数式，仍欠跨 p 非零。
