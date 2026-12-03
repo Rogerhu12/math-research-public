@@ -51,6 +51,11 @@ R8 提交 `8491887db3a0ae13eeb5a3be1a204de9b2158136`。
 R9 提交 e6f0161f18441459d4af24a56945d5fc0a10072a。
 - R10：原 signed BKT syntomic 坐标完全消去 LT 周期及剩余单位；准确 v(E_{Np^a})=−p^{a+1}+ae+v(C_e)−1。主目标尚缺无穷p的剩余斜率≤3，非逐个坐标非零。
 
+
+- R11：同一原 signed syntomic 值精确等于固定五除法核积分 $W_j/[25p(1-5^{-j-1})(j-2)!]$；原 $p^{-p^a}W_{Np^a}$ 的斜率为 $e-1$。核的非零约化及固定几何三阶端点迹非零均已分开，未据此声称原 Mellin 二/三阶非零。
+
+R10 提交 bc323c5548b98e38ef65ee446fea126083879ef7。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -58,8 +63,10 @@ R9 提交 e6f0161f18441459d4af24a56945d5fc0a10072a。
 
 ## 最新同步与下一块
 
-多次中断后，显式 /tmp 工作目录已恢复。两库重新浅部分克隆，恢复终端提交；R7曾按根8/17以小文本API发表，其余已发表结果均在远端。私库真实pull读点4235d26f52c4c9c8d7b1f756fb0fd1308c47ae64，根blob f91824ac60d4bc6180e9920d249caacfde83f714 未变。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
+多次中断后，显式 /tmp 工作目录已恢复。两库重新浅部分克隆，恢复终端提交；R7曾按根8/17以小文本API发表，其余已发表结果均在远端。私库真实pull读点9a3a4a2a2c743bebaa271ba76d399fd4e24ad12d（2026-12-03 16:13台北），根blob f91824ac60d4bc6180e9920d249caacfde83f714 未变。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：001804028104aa6118f214eae9d569f231c63396；根与题面差异为空。
+- 最新公库实际 pull / README 读点：98fe153dd2bd5f7a0486af79c36911349dd373da；根与题面差异为空。
 
 后续集中三项替代入口：(a) cofinite全深度失败的全球矛盾；(b) 原迹或rank0辅助B的whole λ核增长上界，惰素原范数费用已由私库R2025付成floor(h/2)；(c) 原signed低jet的非零固定点互反律。#16已付固定曲面原迹，#14 R12已证generic曲率非零，故不再把这两处列成待补接口。当前局部工作核原single-disk负权积分与完整正权beta尾，普通支核真实Kato类在(S)处原始性；不能将已知MW非退化块当作全Selmer上界。
+
+私库 R2032 已发表且读全文：原通常主部有限 iff 某层 actual aug Fitt2 非零；惰素预算每层自动满足，跨p非零仍未证。新节点与#14 R17见 notes/GAPS-supplement-r2032-r17.md。

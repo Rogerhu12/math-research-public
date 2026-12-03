@@ -19,3 +19,5 @@
 - **R9（已证明）**：[普通整 Katz 商与跨权中央平方](results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)。原理想导子、共同周期、Euler平方、整下降及完整usual Selmer零阶均明确；仍欠无穷p的斜率一。
 
 - **R10（已证明）**：[原 signed syntomic 坐标的周期全消](results/R10-original-signed-syntomic-coordinates-without-periods.md)。给原Mellin首项的无未知单位极限和准确估值斜率；不提供横向上估值。
+
+- **R11（已证明）**：[固定五除法核的原带符号积分](results/R11-original-signed-moments-from-one-fixed-fifth-division-kernel.md)。保留全部Euler因子与阶乘，给原积分的准确斜率；固定几何读数与原Mellin低jet明确区分。

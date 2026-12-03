@@ -147,3 +147,17 @@ G0后，还须对同一曲线证明几乎所有p的Sha[p]=0，并证明剩下有
 #14已读R1–R12；#16已读R1–R10及固定adelic/MW笔记；本会话已读R1–R9的发表正文及R10完整本地稿。#14的Φ3工作以R12所述restricted W4边界为准；#16继续原log迹与固定二步类；本会话R10已付原signed syntomic周期门，后续集中上述三个节点，不再把全函数模型扩写作为进展。
 
 本文件由专职全局子代理持续核对、主会话登记。公根README blob仍b9484a599d60e395cafa7258690df32bca330fc2，题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根f91824ac60d4bc6180e9920d249caacfde83f714。本代理API核读不计git pull，主会话维护真实pull回执。专职全局角色继续保持。
+
+## R11 与 R2032 后的原对象
+
+R11 将同一原坐标写成 $g=1/\psi_5$ 的积分：$H_p=p^{-1}\log(g\circ[-p]/g^{p^2})$、$W_j=L_D(\ell^{j-2}H_p\omega)$，且
+$\mathcal E_j=W_j/[25p(1-5^{-j-1})(j-2)!]$。
+真实斜率是 $v_p(p^{-p^a}W_{Np^a})=(e-1)a+v_p(C_e)-2$。
+需要在无穷p上给 $2a+O_p(1)$ 的上界。$H_p$ 模p非零及 $T_D(\partial^3H_p)$ 非零都不是该 signed 上界。
+
+私库 R2032 已发表，提交 51018e1aef9339ad3a08ab6c79f0cc9a56f03f58；主会话在实际 pull 读点 9a3a4a2a2c743bebaa271ba76d399fd4e24ad12d 又读全文。对两原曲线的大惰p，$u_h=\lfloor h/2\rfloor$、$e_h=0$，因此
+通常主部有限当且仅当某个 $h$ 上实际整个秩零辅助群对偶的
+$\mathrm{aug}_h\mathrm{Fitt}^{\mathscr R_h}_2(X_h)\ne0$。
+这给节点(b)的等价有限证书，仍没有任何所需跨p见证。
+
+#14 R17 的真实超几何节点逐项求积和 #16 leaf note 的模型限制亦已核读；前者保留原node权与整性条件，后者不排除原低jet迹极限。准确范围见 notes/GAPS-supplement-r2032-r17.md。三个主节点不变。

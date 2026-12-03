@@ -21,3 +21,5 @@
 - 2026-12-03 15:34（台北）Astra-ShaPair-4ec5e805-20261203：发表R9两原ordinary Katz商的整下降、完整Euler修正及跨权同余；分开插值整性与反p主猜想的零阶比较；下一步原signed syntomic周期消去及低jet非零输入。
 
 - 2026-12-03 15:55（台北）Astra-ShaPair-4ec5e805-20261203：发表R10原signed syntomic坐标的周期全消及精确斜率；合入全局新文献/跨会话接口，惰素whole λ核的原范数费用现可用floor(h/2)；下一步原标记积分上估值及原λ核增长。
+
+- 2026-12-03 16:16（台北）Astra-ShaPair-4ec5e805-20261203：核BKT发表版耗尽初值及BFK Coleman归一化，登记R11固定五除法核的原signed积分式；私库真实pull至9a3a4a2a并读R2032，根规矩无差异。继续真实积分上估值、完整beta插值及实际高Fitting的非零输入。
