@@ -1,0 +1,44 @@
+{
+  "source_sha256": "2522712b98a5cfedc27dbd889042b94d41dc71db054c8ed582e65453534d0d5d",
+  "source_geometry_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "prior_parameters_sha256": "eba1f083a01036fe94560d8e1d8e377c79e81629359ae1a4d337354cf52f0f8e",
+  "original_N48": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "N192": {
+    "radial_common_n": 192,
+    "prior_common_n": 96,
+    "parent_and_child_use_same_new_rules": true,
+    "previous_edges_retained_bitwise": true,
+    "previous_radial_peak_nodes_retained": true,
+    "split_counts": {
+      "shoulder": 42,
+      "cap": 6
+    },
+    "new_cap_roots_model": [
+      0.023036666051327374,
+      0.06910230705514611,
+      0.11514775906249819,
+      0.16116784601461495,
+      0.2071657843970654,
+      0.2531504073157526
+    ],
+    "expected_grids": {
+      "G4_peak512": {
+        "integration_sha256": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e",
+        "peak_rule_sha256": "0a9ce3302e84942f636f84a36992f010cf47484d207ad3ee863ebaa3f0661451"
+      },
+      "G6_peak512": {
+        "integration_sha256": "2ac53265d24530a2932a7aa8e608be79a0bde582b2596c86f371f91f7a0cb8c6",
+        "peak_rule_sha256": "628e790d7e0905697189b468fc8fb8c06e0a0a317f04d5cf36677e90f8d3127b"
+      },
+      "G4_peak1024": {
+        "integration_sha256": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e",
+        "peak_rule_sha256": "c81eca12acb947b2489e767edd34a1d6ad0df23dc1bb6ea3a7f2aa6d08a209b8"
+      }
+    }
+  },
+  "scope": "Physical quadrature construction and exact metadata replay. No equilibrium or spatial comparison was computed."
+}
