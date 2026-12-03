@@ -2,6 +2,8 @@
 
 ## 新增结论
 
+- [R286](results/R286-posterior-angular-transport-and-actual-curvature.md)：原变图中一次物理角后验误差的整格无指数传播、完整分子角导收费，以及实际六体的真法向/第二基本形式/正交主曲率矩阵；224精确等式与160有向上界核对，不代实际肩几何。
+
 - [R282](results/R282-common-full-spatial-step-and-own-lobatto-return.md)：完整空间联解的新bf82原双方真实返回；自己626环全Gram<3.477287e−12、锥K<.400544243。肩32/cubic切向位置峰降至6.28381e−11，同词48/290六阶有号有限Gram1.973e−12，但真实切向位置反升；后继必须在高层自己线性化。
 
 - [R281](results/R281-the-5d3a-continuous-spatial-annulus-and-its-actual-period-defects.md)：5d3a自己626全环、整个领、准确Frenet端、真实深域及双桥齐全，整张C²嵌入帽metric<6.424557e−10、标后K<3.3264。外桥主项仍为保守绝对残差传播，不是误差下界。
