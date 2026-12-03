@@ -1,0 +1,186 @@
+name: Reprice held10 terminal moments from the complete same-body endpoint
+'on':
+  workflow_run:
+    workflows: [Complete original body endpoint from paid independent cells]
+    types: [completed]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-terminal-paid-moment-repricing
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+  BODY_SOURCE: e4d6fb43c0e4b11a757d98eb069dabd7238a65c6
+jobs:
+  posterior:
+    if: github.event.workflow_run.id == 47080837798 && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 9bf63467693727d24b5fb18490c8a53646e439ae
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Bind every actual successful parent and the unique complete endpoint artifact
+      id: parents
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const fs=require('fs'),path=require('path'),dir=path.join(process.env.RUNNER_TEMP,'terminal-moment-repricing');
+          fs.mkdirSync(dir,{recursive:true});
+          const old=[
+            [47063193927,'5d926d40e0e0f1d7c77b24300210236183fd20c4',15698861674,'da9745eec128d0087de0ab4bd4470211cd9b1b93e6ec376ca76f20bd21d6f816'],
+            [47067945608,'13cabd9e4cd932725a4cbf79e14dacd8094aae7b',15700676337,'ec6b4a4ed28777f550f4745f545fc5a2f9a9da6a422255b2a758fff34effcaf3'],
+            [47069528444,'7b7ada67d7ae1ddb5313e82a8675979e0934c678',15700107683,'affe74824cd46d8baaab48631dee74181c959b99db49ea878e97ee7969de2deb'],
+            [47073288762,'3b2e0ea2f25b302bf79bfd6756fbfc9a3d13839d',15703380238,'12c049b609e176bafc1f9a972dfb1cab7c2a1fac3b530913805698c3396e2514'],
+            [47074968983,'115a1c5549dc30343edd5c51b4fe57d111ee06a6',15704405365,'b25fdcdc127602fdc3a7db1833d7e419d5fd63e6d432f15c2f366dfe725d0ba5']
+          ],verified=[];
+          for(const [run_id,head,artifact_id,digest] of old){
+            const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id});
+            const {data:a}=await github.rest.actions.getArtifact({...context.repo,artifact_id});
+            if(r.status!=='completed'||r.conclusion!=='success'||r.run_attempt!==1||r.head_sha!==head||a.expired||a.workflow_run.id!==run_id||a.digest!=='sha256:'+digest)throw Error('Different actual original parent');
+            verified.push({run_id,head,artifact_id,digest});
+          }
+          const run_id=47080837798,head='5f83e3659124a5b90b40beda03a1cb3a9417f08d';
+          const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id});
+          if(r.status!=='completed'||r.conclusion!=='success'||r.run_attempt!==1||r.head_sha!==head||r.path!=='.github/workflows/held10-980f70e5-body-endpoint-complete.yml')throw Error('Different complete endpoint parent');
+          const {data:aa}=await github.rest.actions.listWorkflowRunArtifacts({...context.repo,run_id,per_page:100});
+          const exact=aa.artifacts.filter(a=>a.name==='held10-complete-body-endpoint-47080837798-1');
+          if(exact.length!==1||exact[0].expired||exact[0].workflow_run.id!==run_id||!/^sha256:[0-9a-f]{64}$/.test(exact[0].digest))throw Error('Missing unique complete endpoint artifact');
+          const a=exact[0],endpoint={run_id,head,artifact_id:a.id,digest:a.digest.slice(7),name:a.name,source:'e4d6fb43c0e4b11a757d98eb069dabd7238a65c6'};
+          fs.writeFileSync(path.join(dir,'parents.json'),JSON.stringify({original:verified,endpoint},null,2)+'\n');
+          core.setOutput('endpoint_artifact_id',String(a.id));core.info(JSON.stringify({original:verified,endpoint}));
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47063193927
+        artifact-ids: 15698861674
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-terminal
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47067945608
+        artifact-ids: 15700676337
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-bvp
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47069528444
+        artifact-ids: 15700107683
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-refinement
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47073288762
+        artifact-ids: 15703380238
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-skew
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47074968983
+        artifact-ids: 15704405365
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-tangent
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47080837798
+        artifact-ids: ${{ steps.parents.outputs.endpoint_artifact_id }}
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-body-endpoint
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/terminal-moment-repricing"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ" "$BODY_SOURCE"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/terminal-repricing-rules" HEAD
+        git -C "$RUNNER_TEMP/terminal-repricing-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/terminal-repricing-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/terminal-repricing-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/terminal-repricing-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git -C "$RUNNER_TEMP/terminal-repricing-rules" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git -C "$RUNNER_TEMP/terminal-repricing-rules" rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git -C "$RUNNER_TEMP/terminal-repricing-rules" rev-parse HEAD | tee "$P/rules-start.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-start-time.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Bind exact completed body proof and test the scalar reuse
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/terminal-moment-repricing"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib,shutil,subprocess
+        root=pathlib.Path(os.environ["GITHUB_WORKSPACE"])
+        src=root/os.environ["TOPIC"]/"scripts/resume_980f70e5"
+        temp=pathlib.Path(os.environ["RUNNER_TEMP"])
+        out=temp/"terminal-moment-repricing"
+        sha=lambda b:hashlib.sha256(b).hexdigest()
+        pins={
+         "reprice_terminal_paid_moments.cjs":"ac4740582c162bd5a25a922d898993fdf1fe4ce3861ba4463813a78f119b179b",
+         "verify_terminal_paid_moment_repricing.cjs":"f1c42fb81b3df96fa9c3d8b32dd7524c86f7b5ea6057d892a15b72b644951573",
+         "certified_signed_polynomial.cjs":"4461444a24cdcf6a2287c87144de30785e86302a47167714c3eec92dee38bb88",
+         "certify_terminal_spatial_skew.cjs":"fb1c228afee6aca90d01627eb27e49329e9d162b4947c4a1338370c9fdd0bcb4",
+         "certify_terminal_tangent_skew.cjs":"1e8ae29172b96986b1cd6f99d308458914ed7a85ec74024c35589676f56d9f1b",
+         "refine_terminal_angular_bvp.cjs":"142850ac958dc8cc414414d69c26975edbbaf7e2ce7b5583265b52ea0f7380a4",
+         "certify_terminal_angular_bvp.cjs":"7f88ae453886dbf056b8f568c968273d1425a222c0a8e38c69ce002a4cf51a9b",
+         "verify_terminal_angular_bvp.cjs":"7678bfc354d66df6308f0686de054e2d3b357bf89157bb85064614588c6ecee3",
+         "keep_macro_variable_anisotropy.cjs":"b6f37d71a83d829f3ec43900162c9ec7e4fef87608695bc6f51f639247553c0e"}
+        for n,h in pins.items():assert sha((src/n).read_bytes())==h,n
+        names=["certify_body_primitive_endpoint.cjs","paid_body_primitive_inputs.cjs","body_radial_primitive_budget.cjs","certified_signed_angular_boxes.cjs","certified_signed_polynomial.cjs","certify_signed_polynomial_trial.cjs","scaled_chart_body_residual.cjs","keep_macro_variable_anisotropy.cjs","joint_positive_annulus_guard.cjs"]
+        body_sources={}
+        for name in names:
+            ref=os.environ["BODY_SOURCE"]+":"+os.environ["TOPIC"]+"/scripts/resume_980f70e5/"+name
+            body_sources[name]=sha(subprocess.check_output(["git","show",ref],cwd=root))
+        assert body_sources["certify_body_primitive_endpoint.cjs"]=="1b0437aba49e809c52ce07a28b903950f639cb1e5cb510e1279458fb8b1e68e7"
+        assert body_sources["paid_body_primitive_inputs.cjs"]=="f4c5299655c9acb5808baff96e505ad4583e2a7bba7cce2ab4e13808b97c8be4"
+        ep=temp/"paid-body-endpoint"/"endpoint.json"
+        endpoint=json.loads(ep.read_bytes())
+        assert endpoint["schema"]=="HELD10-COMPLETE-PAID-BODY-PRIMITIVE-ENDPOINT-v1"
+        assert endpoint["complete_body_endpoint_certificate"] is True and endpoint["original_primal_recomputed"] is False
+        assert endpoint["identity"]["source_sha256"]==body_sources
+        assert sha((temp/"paid-body-endpoint"/"endpoint-rows.jsonl").read_bytes())==endpoint["rows_sha256"]
+        assert len((temp/"paid-body-endpoint"/"endpoint-rows.jsonl").read_text().splitlines())==1182
+        parents=json.loads((out/"parents.json").read_text())
+        binding={"kind":"HELD10-SAME-TRIAL-ENDPOINT-BODY-BINDING-v1","original_packet_sha256":"7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc","endpoint_sha256":sha(ep.read_bytes()),"endpoint_source_sha256":body_sources,"original_body_parent":parents["endpoint"],"semantics":"Same original field, trial, true physical cut and mean; only new complete A/B endpoint bounds are consumed"}
+        (out/"endpoint-binding.json").write_text(json.dumps(binding,indent=2)+"\n")
+        shutil.copyfile(ep,out/"endpoint.json")
+        audit=temp/"paid-bvp"/"original-packet-dependency-audit.json"
+        assert sha(audit.read_bytes())=="eaf280759245db4c3b7d9b142218d698335c3d96092a0b65e6bb1bdd00e46e50"
+        shutil.copyfile(audit,out/audit.name)
+        (out/"sources.json").write_text(json.dumps(pins,indent=2)+"\n")
+        print(json.dumps({"endpoint_sha256":binding["endpoint_sha256"],"endpoint_binding_sha256":sha((out/"endpoint-binding.json").read_bytes()),"complete_original_cells":1182,"body_sources":body_sources}))
+        PY
+        node --check "$S/reprice_terminal_paid_moments.cjs"
+        node "$S/verify_terminal_paid_moment_repricing.cjs" | tee "$P/independent-checks.json"
+    - name: Reprice only the already-paid scalar posterior moments
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/terminal-moment-repricing"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/terminal-repricing-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 "$S/reprice_terminal_paid_moments.cjs" "$RUNNER_TEMP/paid-terminal/terminal-packet.json" "$RUNNER_TEMP/paid-bvp/terminal-angular-bvp.json" "$RUNNER_TEMP/paid-refinement/terminal-operator-primitive.json" "$RUNNER_TEMP/paid-skew/terminal-spatial-skew.json" "$RUNNER_TEMP/paid-tangent/terminal-tangent-skew.json" "$P/endpoint.json" "$P/endpoint-binding.json" "$P/terminal-repricing.json"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"terminal-moment-repricing"
+        outputs={x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in P.iterdir() if x.is_file() and x.name!="outputs.json"}
+        (P/"outputs.json").write_text(json.dumps(outputs,indent=2)+"\n")
+        print(json.dumps(outputs))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-terminal-paid-moment-repricing-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/terminal-moment-repricing
+        retention-days: 90
+        if-no-files-found: error
