@@ -236,7 +236,10 @@ def run(a):
                     flags=[]
                     if i==indices[0] or i==indices[-1]:flags.append('scope endpoint')
                     if i in (0,72,144):flags.append('original cycle start, turnaround or closure')
-                    if ang in method['both_candidates_at_original_H060_fixed_free_angles'] and p.h==.6 and p.gap=='fixed' and p.end=='free':
+                    nominal=5*min(i,144-i)
+                    check(abs(ang-nominal)<=4*np.spacing(max(1.,abs(ang),abs(nominal))),
+                          'Native chronology does not match the declared five-degree sweep')
+                    if nominal in method['both_candidates_at_original_H060_fixed_free_angles'] and p.h==.6 and p.gap=='fixed' and p.end=='free':
                         flags.append('original same-angle outward/return discrepancy')
                     if not row['stability_check'].get('converged',False):flags.append('original unresolved spectrum')
                     origin=dict(index=i,theta_deg=ang,direction=row['direction'],raw_x_sha256=raw(nx[i]),

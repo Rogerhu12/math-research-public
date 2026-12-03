@@ -36,7 +36,10 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
            operator_identity=control.operator_identity,initial_reasons=list(flags),candidates={})
     inputs={'source_predecessor':(px,pd),'same_control_native':(nx,nd)}
     for name,(x,d) in inputs.items():
-        r['candidates'][name]=dict(seed_x=raw(x),seed_d=raw(d),mixed_rule_at_seed=control.read(predictor,x,d)[2])
+        entry=dict(seed_x=raw(x),seed_d=raw(d))
+        if name=='source_predecessor':
+            entry['mixed_rule_at_seed']=control.read(predictor,x,d)[2]
+        r['candidates'][name]=entry
     solutions={};restored=restored or {}
     def solve(name):
         x,d=inputs[name]
@@ -55,7 +58,11 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
         if signature in solutions:
             other,fx,fd,history=solutions[signature]
             entry.update(identical_seed_and_operator=other,actual=history['actual'],spectrum=history['spectrum'])
+            if 'mixed_rule_at_seed' in history:entry['mixed_rule_at_seed']=history['mixed_rule_at_seed']
             return fx,fd,entry
+        if 'mixed_rule_at_seed' not in entry:
+            seed_x,seed_d=inputs[name]
+            entry['mixed_rule_at_seed']=control.read(predictor,seed_x,seed_d)[2]
         def record(tx,td,ob):
             save(index,name,entry['seed_x'],entry['seed_d'],tx,td,ob)
         fx,fd,tr=candidate(control,predictor,fine,x,d,record,guard)
@@ -116,7 +123,8 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
             r['selected_seed']='source_predecessor'
     else:
         r['selected_seed']='source_predecessor'
-        r['candidates']['same_control_native']['status']='native seed and direct mixed-rule field retained; no duplicate relaxation'
+        r['candidates']['same_control_native']['status']='Native field and travel registered. The frozen branch criteria selected only the previous physical source field at this control.'
+        r['candidates']['same_control_native']['mixed_seed_read_performed']=False
     if 'continuity' not in r:r['continuity']='Numerical continuation from the previous actual G5 equilibrium.'
     r['actual']=primary['actual'];r['selected_spectrum_classification']=classification(primary)
     if control.allowed(r['actual']):r['selected_work']=work_check(pr,dict(theta_deg=theta_deg,actual=r['actual']))

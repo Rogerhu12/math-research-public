@@ -1,0 +1,57 @@
+{
+  "schema": "q151-source-path-registered-angle-selector-on-original-H060-v1",
+  "actual_native_curve": "results/contact_fixed_free_resume_curve_4f20805d.csv",
+  "curve_sha256": "3552223357a6ad2f054e783ecf65ed9a79472cbc6a576e9c172fe73261070a69",
+  "read_indices_and_signed_degrees": [
+    [
+      6,
+      29.999999999999996
+    ],
+    [
+      30,
+      150
+    ],
+    [
+      42,
+      210.00000000000003
+    ],
+    [
+      66,
+      330
+    ],
+    [
+      78,
+      330
+    ],
+    [
+      102,
+      210.00000000000003
+    ],
+    [
+      114,
+      150
+    ],
+    [
+      138,
+      29.999999999999996
+    ]
+  ],
+  "previous_exact_integer_degree_match": [
+    30,
+    66,
+    78,
+    114
+  ],
+  "chronology_selected_index": [
+    6,
+    30,
+    42,
+    66,
+    78,
+    102,
+    114,
+    138
+  ],
+  "solver_control": "Use the original saved floating angle. The five-degree chronological index identifies the declared branch comparison at both outward and return visits.",
+  "new_equilibria": 0
+}
