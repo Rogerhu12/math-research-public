@@ -84,8 +84,12 @@ def main():
     require(sha(field) == a.field_sha and sha(shared) == a.shared_sha,
             "Different complete nonlinear field or shared original words")
     old = load(edge_path)
+    old_readback = load(root / "shoulder/readback.json")
     require(old["field_sha256"] == a.field_sha and old["binding"]["raw"] == a.canonical and
-            old["rays"] == 1024 and old["minimum_RK4_substeps"] == 6,
+            old["rays"] == 1024 and old_readback["minimum_RK4_substeps"] == 6 and
+            old_readback["frame_rays"] == 1024 and old_readback["binding"] == old["binding"] and
+            old_readback["case"] == a.canonical and old_readback["order"] == old["order"] and
+            old_readback["radial"] == old["radial"],
             "Not the original recorded 1024-ray/sub6 baseline")
     sources = {
         "shared_raw_shoulder.cjs": "e3302927e33b080dbf3ed539213f090c469b01171202c22edcb5be7a0f309dfe",
@@ -96,7 +100,8 @@ def main():
     base = residual(old)
     report = dict(
         canonical=a.canonical, field=a.field_sha, shared=a.shared_sha,
-        baseline_edge=sha(edge_path), source=sha(Path(__file__)),
+        baseline_edge=sha(edge_path), baseline_readback=sha(root / "shoulder/readback.json"),
+        source=sha(Path(__file__)),
         reader=sha(s / "read_paid_shoulder_cartesian.cjs"), original_sources=sources,
         baseline=dict(sub=6, full_six_peak=peak(base), position=position(base, reference)),
         levels={}, scope="Only finite integration refinement of the identical original shoulder field; differences are not rigorous error upper bounds")
@@ -113,8 +118,11 @@ def main():
             print(log.read_text(errors="replace")[-16000:], flush=True)
             raise subprocess.CalledProcessError(run.returncode, command)
         now = load(folder / "edge.json")
+        now_readback = load(folder / "readback.json")
         require(now["binding"] == old["binding"] and now["field_sha256"] == a.field_sha and
-                now["target"] == old["target"] and now["rays"] == 1024,
+                now["target"] == old["target"] and now["rays"] == 1024 and
+                now_readback["binding"] == old["binding"] and
+                now_readback["minimum_RK4_substeps"] == sub and now_readback["frame_rays"] == 1024,
                 "The observation refinement changed the original physical comparison")
         value = residual(now)
         row = dict(sub=sub, edge_sha256=sha(folder / "edge.json"),
