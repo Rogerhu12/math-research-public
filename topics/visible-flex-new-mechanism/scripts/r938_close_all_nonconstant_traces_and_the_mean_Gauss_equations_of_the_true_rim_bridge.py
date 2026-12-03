@@ -96,7 +96,7 @@ def packed(o, cfg):
 
 
 class Bridge:
-    def __init__(self, bank, st, cap, rim, cfg, stretch, scale, refine):
+    def __init__(self, bank, st, cap, rim, cfg, stretch, scale, refine, frozen=None):
         self.cfg,self.bank,self.st,self.cap = cfg,bank,st,cap
         self.scale,self.stretch = scale,stretch
         left,end = bank.cut,float(st['t'][-1])
@@ -157,6 +157,8 @@ class Bridge:
         self.R=scale*cap.R
         self.L0=bank.L0[0];self.M0=bank.M0
         self.target=self.p[-1]*self.rim[0,0].real
+        if not (np.isfinite([self.L0,self.target]).all() and self.L0>0 and self.target>0):
+            raise ValueError('positive signed endpoint branch required')
         self.nl=cfg['angular_controls']
         self.ids=np.unique(np.r_[0,np.searchsorted(y,np.linspace(left,end,cfg['observations'])),len(y)-1])
         kr=np.arange(1,1025)*2
@@ -176,7 +178,7 @@ class Bridge:
             a0,b0,_=bank.eval_layout(y[j:j+32],st['control'])
             vals[j:j+32]=a0[:,1:]
             diff[j:j+32]=b0[:,1:]*kr
-        self.corr_choices=[];self.min_ratio=1.
+        self.corr_choices=[];self.corr_weights=[]
         # Right Hermite correction to M and dM/dy, supported in the last quarter.
         right=.72; w=(1-right)*length
         q=np.clip((x-right)/(1-right),0,1)
@@ -195,12 +197,13 @@ class Bridge:
             L=D0+gB-integrals(y,kernel*B)[...,:]/k
             required=k*(L[-1]-self.p[-1]*self.rim[0,ix+1].real)
             moment=np.stack([integrals(y,kernel*f[:,None])[-1] for f,fp in self.moment_shapes])
-            which=np.argmax(abs(moment),axis=0)
+            which=np.argmax(abs(moment),axis=0) if frozen is None else frozen['which'][ix]
             denominator=moment[which,np.arange(len(k))]
             if np.min(abs(denominator)/k**2)<1e-5:
                 raise ArithmeticError('insufficient independent right moment')
+            weights=required/denominator if frozen is None else frozen['weights'][ix]
             for a,(f,fp) in enumerate(self.moment_shapes):
-                cfac=np.where(which==a,required/denominator,0)
+                cfac=np.where(which==a,weights,0)
                 B+=f[:,None]*cfac;By+=fp[:,None]*cfac
             L=D0+self.g[:,None]*B/k-integrals(y,kernel*B)/k
             n=By/(k*self.p[:,None]*self.speed[:,None])
@@ -212,9 +215,10 @@ class Bridge:
             take=ix<self.nl
             if take.any():
                 self.low[0][:,ix[take]]=L[:,take];self.low[1][:,ix[take]]=B[:,take];self.low[2][:,ix[take]]=n[:,take]
-            self.corr_choices.extend(which.tolist())
+            self.corr_choices.extend(which.tolist());self.corr_weights.extend(weights.tolist())
         del vals,diff
-        self.fs=[];self.columns=[]
+        self.fs=[];self.columns=[];self.fac=[];self.norm=[]
+        frozen_id=0
         for kidx in range(self.nl):
             k=2*(kidx+1); kernel=self.speed*(k*k+self.A)/self.p**2
             a=self.corr_choices[kidx];mf,mfp=self.moment_shapes[a]
@@ -222,16 +226,19 @@ class Bridge:
             for region,(aa,bb) in enumerate(((.05,.49),(.28,.70),(.5,.92))):
                 for parity in ('symmetric','antisymmetric'):
                     seed,seedp=cut_bump(x,aa,bb)
-                    fac=integrals(y,kernel*seed)[-1]/den
+                    fac=integrals(y,kernel*seed)[-1]/den if frozen is None else frozen['colfac'][frozen_id]
                     B=seed-fac*mf; By=seedp/length-fac*mfp
                     L=(self.g*B-integrals(y,kernel*B))/k
                     N=By/(k*self.speed*self.p)
-                    norm=max(abs(L/self.p).max(),abs(B/self.p**2).max(),abs(N).max())
+                    norm=max(abs(L/self.p).max(),abs(B/self.p**2).max(),abs(N).max()) if frozen is None else frozen['norm'][frozen_id]
                     if norm<1e-7:
-                        continue
+                        raise ArithmeticError('degenerate planned physical control')
+                    self.fac.append(fac);self.norm.append(norm);frozen_id+=1
                     phase=1. if parity=='symmetric' else 1j
                     self.columns.append((kidx,phase*np.array([L,B,N])/norm))
                     self.fs.append((k,region,parity))
+        self.design=dict(which=np.asarray(self.corr_choices),weights=np.asarray(self.corr_weights),
+                         colfac=np.asarray(self.fac),norm=np.asarray(self.norm))
         self.quad=self.end_polynomial()
 
     def nonzero(self,z):
@@ -246,7 +253,8 @@ class Bridge:
         mean=self.bmean+.5*((abs(B)**2-Bb**2)/self.p[:,None]**3-(L*N.conj()).real+Lb*Nb).sum(axis=1)
         w=self.L0**2+2*integrals(self.y,self.v*self.speed*mean)
         if not full:return w,mean
-        if w.min()<=1e-9:raise ArithmeticError('nonpositive squared zero mode')
+        if not np.isfinite(w).all() or w.min()<=1e-9:
+            raise ArithmeticError('nonpositive or nonfinite squared mean at a quadrature node')
         ii=self.ids;p=self.p[ii,None]
         aa,bb,cc=[f.copy() for f in self.base_read]
         aa[:,1:1+self.nl]=L[ii]/p;bb[:,1:1+self.nl]=1j*B[ii]/p**2;cc[:,1:1+self.nl]=N[ii]
@@ -325,7 +333,7 @@ class Work:
     def work_field(self,z):
         m=self.m
         w,mean=m.candidate_fields(z)
-        if w.min()<=1e-9:
+        if not np.isfinite(w).all() or w.min()<=1e-9:
             return None
         Y=self.Y
         l,B,n=[a.copy() for a in self.base]
@@ -427,7 +435,7 @@ def numerical_read(model,z):
         diffval=prior.fft_field(diff,cfg['full_angles'],.37)
         return dict(all_angles=np.max(abs(diffval),axis=1),DC=diff[:,0].real,
                     sum_nonconstant_coefficients=abs(diff[:,1:]).sum(axis=1))
-    return f,dict(positive_square_min=wm,direct_endpoint_squared=res,
+    return f,dict(sampled_squared_mean_min=wm,direct_endpoint_squared=res,
                   analytic_quadratic_endpoint=quadratic(model.quad,z),
                   left=trace(0,rleft),right=trace(-1,rr),
                   endpoint_metric_curvature=[-f['acc'][0]/f['p'][0],-f['acc'][-1]/f['p'][-1],1/model.R**2],
@@ -483,24 +491,33 @@ def run(o,cfg,report,push):
                       merged_close_radii=coarse.merged,coarse_integral_nodes=len(coarse.y))
         np.savez_compressed(path/'complete-frozen-controls-and-scalar.npz',z=z,constant=coarse.quad[0],
                             linear=coarse.quad[1],quadratic=coarse.quad[2],mode_names=np.asarray(coarse.fs,dtype=str),
-                            stretch=stretch,cap_scale=scale,profile_restore=coarse.profile_restore)
+                            stretch=stretch,cap_scale=scale,profile_restore=coarse.profile_restore,**coarse.design)
         record['control_state']=prior.meta(path/'complete-frozen-controls-and-scalar.npz')
         try:
             _,rec=numerical_read(coarse,z);record['coarse']=rec
         except ArithmeticError as exc:
             record['coarse_error']=repr(exc)
         push('coarse',dict(index=idx,quadric=qr,read=record.get('coarse')))
+        design=coarse.design
         del w,coarse
+        held=Bridge(bank,st,cap,rim,cfg,stretch,scale,2,frozen=design)
+        try:
+            _,same=numerical_read(held,z);record['identical_physical_control_fine']=same
+        except ArithmeticError as exc:record['identical_physical_control_fine_error']=repr(exc)
+        del held
         fine=Bridge(bank,st,cap,rim,cfg,stretch,scale,2)
+        record['rediscretized_space_change']=dict(bump_choice_count=int(np.count_nonzero(fine.design['which']!=design['which'])),
+                    right_amplitude_max=abs(fine.design['weights']-design['weights']).max(),
+                    colfac_max=abs(fine.design['colfac']-design['colfac']).max(),norm_max=abs(fine.design['norm']-design['norm']).max())
         delta=quadratic(fine.quad,z)
-        record['fixed_control_fine_scalar']=delta
+        record['rediscretized_same_z_scalar']=delta
         record['fine_integral_nodes']=len(fine.y)
         # First report the same archived coarse vector; a single scalar adjustment on
         # the independent quadrature is recorded separately, never hidden in refinement.
         if 'coarse' in record:
             try:
-                _,frozen=numerical_read(fine,z);record['fixed_control_fine']=frozen
-            except ArithmeticError as exc:record['fixed_control_fine_error']=repr(exc)
+                _,frozen=numerical_read(fine,z);record['rediscretized_same_z_fine']=frozen
+            except ArithmeticError as exc:record['rediscretized_same_z_fine_error']=repr(exc)
         root=project(fine.quad,z) if qr['positive_read_count'] else None
         if root is None:
             record['status']='no admitted whole scalar root'
@@ -518,7 +535,7 @@ def run(o,cfg,report,push):
         np.savez_compressed(path/'hard-trace-all-mean-shapes.npz',**f,root=root,
                     y=fine.y[fine.ids],cap_R=cp.R,cap_alpha=cp.a,
                     radius_profile_knots=fine.ps.x,radius_profile_coefficients=fine.ps.c,
-                    squared_terminal_target=fine.target**2,absolute_inlet=bank.rim_time)
+                    squared_terminal_target=fine.target**2,absolute_inlet=bank.rim_time,**fine.design)
         record['field_state']=prior.meta(path/'hard-trace-all-mean-shapes.npz')
         record['development']=prior.world(bank,f,len(f['t'])-1,cp,path)
         prior_cap=cap.sampled_shape_max
@@ -539,7 +556,7 @@ def main():
     start=time.perf_counter_ns()
     report=dict(source_sha256=digest(Path(__file__)),config_sha256=digest(o.config),status='entered',
              old_cauchy_steps=0,old_volterra_integrations=0,old_disk_MA_solves=0,old_nonlinear_fits=0,
-             scope='Finite quadrature, scalar controls and reported physical developments; no verified continuous closed carrier, reach or material macro result.')
+             scope='Finite quadrature, squared-mean positivity only on all quadrature nodes. Frozen physical M and reclosed fine controls are separate. No verified continuous closed carrier, reach or material macro result.')
     def push(name,payload):
         report['science_ns']=time.perf_counter_ns()-start;dump(o.out/'summary.json',report)
         print('FIXED_MEAN_STAGE',name,json.dumps(clean(payload),allow_nan=False,separators=(',',':')),flush=True)
