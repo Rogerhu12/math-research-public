@@ -3,7 +3,7 @@
 会话：Astra-held10-980f70e5-20261202 / runs-v4  
 日期：2026-12-03 UTC
 
-本记只重新组织 R296 已付的 1182 条原有整数递推；没有重求原场、重建有限试场、重算全肩残差或替换 R296 的度量证书。以下数值是既有上界的来源分解，不是实际误差的下界。
+§1–4 只重新组织 R296 已付的 1182 条原有整数递推。§5–7 在同一原有限试场上构造新的有号原函数后验界；§8 已完成全 1182 格的端点证明。这些后继重组必要的已付多项式，却没有重求原场、改动有限试场或替换 R296 的全肩度量证书。以下数值均为误差的有效上界，不是实际误差的下界。
 
 ## 1. 原输入和实际执行
 
@@ -320,3 +320,257 @@ Fourier 系数逐项绝对值之和更锐。
 
 实际 pull 于 09:37:10 UTC 到
 7287a34288618bc7da588349a440a5e1a5f6bca5，两规无差。
+
+
+## 7. 同角闭区间的端点商与两条独立最小值
+
+### 7.1 不丢分子和分母的角对应
+
+§6 保存的四个完整多项式包足以重新支付 $\chi$ 的端点范数，
+无需重新求原场或重组它们的 $F$。
+本次复用 certified_signed_angular_boxes.cjs，源码 SHA256 为
+ffdbde1acbd6c9bcb13e23e1b3e711eaf1d582bd16940d0dbb7e53ae0eb2687d。
+它用完整径向 Bernstein 系数、有向三角包围和全部闭角盒；
+本输入的实际角频仍是 $2k$。
+对于每一个共同角盒 $I_j$，先分别取得三个
+$P_\nu(r_i,I_j)$ 的完整包围及 $D(r_i,I_j)$ 的下界，
+再在同一个盒内计算
+
+$$
+X_{R,j}
+=\frac{\left(\sum_{\nu=1}^3
+       \max\{|P_{\nu,j}^{-}|,|P_{\nu,j}^{+}|\}^2\right)^{1/2}}
+       {\max\{D_j^-,D_{\rm old}^-\}},
+\qquad
+X_R^{\rm box}=\max_j X_{R,j}.
+$$
+
+原 $D_{\rm old}^->0$ 是已经支付的全格正下界；
+与同盒下界取最大值仍然是有效下界。
+所有开方、乘除和舍入均按 $2^{-240}$ 整数向外。
+只在完成同盒商后才取全角最大值，
+没有用全角最大分子和另一个角的最小分母来替代。
+最终端点费用再同原 Fourier 范数收费取较小的有效值。
+格内 $X$、skew、chart advection、真 $D_s$、$D_\xi$、
+以及 $F-P_s$ 中的 C0 余项全部保留原收费。
+
+实际 run 47078901111 / job 144157319540 成功，
+冻结源 e08adef15f73fc8defb88e06823e7c74df127851。
+artifact 15703644940 的 ZIP SHA256 为
+f54bf80e08fb7435cf9841e44c2611bfa3602f8f6a54d49dc62dffcc6e683a85；
+summary.json SHA256 为
+167d0fcc3fadf516d8819598bd2c70abd36a6a04f51bfb08295dc3671a281a9d。
+该任务只消费 §6 的四个保存包。
+
+512 个完整闭角盒把逐验证格重置时的四个 $X_R$ 从约
+$3\,10^{-15}$ 收紧到
+$9.58868,9.43861,9.48298,9.70268$ 乘 $10^{-17}$。
+对原径格 4 的全部四格，
+
+| 费用 | 原值 | 新值 | 新 / 原 |
+|---|---:|---:|---:|
+| 端点 $A$ 增量 | $1.964927343726\,10^{-14}$ | $7.987833329261\,10^{-16}$ | 0.0406520544 |
+| 传播至终端的本块 $B$ 费用 | $3.085219336728\,10^{-14}$ | $1.270408078878\,10^{-15}$ | 0.0411772370 |
+
+同样支付角盒后的连续 carry 方案，第二行比值约 0.07336，
+故本次选逐验证格重置方案。
+这只比较两条有效后验界，没有改动原场，
+也没有把四格结果外推为全部 1182 格的结论。
+实际 pull 于 09:43:54 UTC 到
+69f8715456c6cd93be20570787e7ba0244c9c9fb，两规无差。
+
+### 7.2 两个最小值可以分别选择：完整证明
+
+先说明两个误差的关系。设 $v$ 为原后三体，
+其真解减试场的差满足
+
+$$
+\mathcal L\delta v=\Omega\delta v+
+(0,\delta c,-\delta b)-\rho_v .
+$$
+
+中间线性算子 $(\delta a,\delta b,\delta c)
+\mapsto(0,\delta c,-\delta b)$ 的欧氏算子范数是 1；
+$\Omega$ 反对称。因此沿固定物理角，
+
+$$
+|\delta v(s)|\le |\delta v(l_i)|
+ +\int_{l_i}^s|\rho_v(t)|\,dt
+ +\int_{l_i}^s|\delta e(t)|\,dt .
+$$
+
+原直接残差界给出两条有效估计：
+
+$$
+|\delta e(r_i)|\le A_i+h_i\varepsilon_{e,i},
+\qquad
+\int_{l_i}^{r_i}|\delta e(s)|\,ds
+\le h_i A_i+\frac{h_i^2\varepsilon_{e,i}}2 .
+$$
+
+§5 的校正取 $P(l_i,\xi)=0$，
+所以 $\zeta(l_i)=\delta e(l_i)$；
+反对称能量估计又给出
+
+$$
+|\delta e(r_i)|\le A_i+X_{R,i}+h_i\mathcal R_i,
+$$
+
+$$
+\int_{l_i}^{r_i}|\delta e(s)|\,ds
+\le h_i A_i+h_i X_i+\frac{h_i^2\mathcal R_i}{2}.
+$$
+
+第一对直接界和校正界都控制同一个真实端点范数；
+第二对都控制同一个真实积分。
+所以它们可以**各自独立**取最小值，
+不必强制两个最小值采用同一方法。
+这不是把两条不同轨迹拼在一起：真实误差轨迹始终同一条，
+变化的只是给它提供上界的方式。
+
+写成实际整数程序的量，$E_i=S\varepsilon_{e,i}$、
+$V_i=S\varepsilon_{v,i}$，而 $X_i,X_{R,i},R_i$
+均以下文整数刻度 $S=2^{240}$ 保存。令
+
+$$
+\Delta A_i
+=\min\left\{
+  \lceil h_iE_i\rceil,\ 
+  X_{R,i}+\lceil h_iR_i\rceil
+\right\},
+$$
+
+$$
+I_i
+=\min\left\{
+ \left\lceil h_i^2E_i/2\right\rceil,\
+ \lceil h_iX_i\rceil+\left\lceil h_i^2R_i/2\right\rceil
+\right\}.
+$$
+
+正确顺序是
+
+$$
+B_{i+1}=B_i+\lceil h_i(V_i+A_i)\rceil+I_i,
+\qquad
+A_{i+1}=A_i+\Delta A_i.
+$$
+
+$B$ 右侧必须用更新前的 $A_i$。
+准确上取整保持每个有效不等式。
+以原相同 $A_0,B_0$ 开始归纳，
+新 $A_i,B_i$ 在每一格端点都不超过原已付递推：
+$\Delta A_i$ 不超过原 $A$ 增量，$I_i$ 不超过原局部积分费，
+且 $B$ 中使用的新 $A_i$ 也不超过原值。
+这同时证明了全局有效性和不会比原上界更宽；
+不要求校正法的两个局部候选费用分别下降。
+
+每个验证格重置 $\chi$ 并不修改真实误差。
+在下一格只携带已经证明的真实 $A_i,B_i$ 范数，
+故不需要把上一格的辅助校正函数延长过去。
+六个真结点带保留原行及原收费，没有把普通格多项式
+跨结点延伸，也没有遗漏该处覆盖。
+
+## 8. 同一原图的全 1182 格端点证明：实际完成
+
+### 8.1 全域覆盖、输入与源的闭合
+
+唯一完整任务为 run 47080837798，
+workflow head 5f83e3659124a5b90b40beda03a1cb3a9417f08d，
+实际计算冻结在 e4d6fb43c0e4b11a757d98eb069dabd7238a65c6。
+四个 shard 按原验证格编号模 4 分成互斥集合，
+分别覆盖 296、296、295、295 格。
+每批最多新算 80 格，保存每个完整小行及其 SHA256；
+已保存四格多项式包直接复用。
+
+普通格从原已付有限试场重组所需原分子，
+逐整数核对原 $\varepsilon_e,\varepsilon_v$ 与 R296 记录一致。
+这一步没有解新的 PDE、原 ODE 或局部 Jacobian，
+也没有修改原有限试场。
+六个不能按单一普通格支路处理的真结点行原样继承。
+每个新行都保存原输入身份、原行值摘要、准确左右端点、
+所有校正费用、两个原费用和实际最小值。
+
+最后的合并 job 144175506064 只做准确顺序传播。
+它要求恰好四份完成的 shard，并核对
+全部 1182 个编号无缺失、无重复、分区准确连续、
+相同原场 / trial / partition / 源集合 / 原初值及准确 cut。
+每个保存行重新核算两个最小值；
+逐格合并时还核对新 $A_i,B_i$ 均不超过原已付值。
+原自由赤道的 exact_mean_shift 连同原初值原样携带；
+没有再令一个非零原初值等于零。
+
+| 源文件 | SHA256 |
+|---|---|
+| certify_body_primitive_endpoint.cjs | 1b0437aba49e809c52ce07a28b903950f639cb1e5cb510e1279458fb8b1e68e7 |
+| paid_body_primitive_inputs.cjs | f4c5299655c9acb5808baff96e505ad4583e2a7bba7cce2ab4e13808b97c8be4 |
+| body_radial_primitive_budget.cjs | 9a6001095e624f86462727222ab4d4d1bfe9699e16529030f31b47c565131e2e |
+| certified_signed_angular_boxes.cjs | ffdbde1acbd6c9bcb13e23e1b3e711eaf1d582bd16940d0dbb7e53ae0eb2687d |
+| certified_signed_polynomial.cjs | 4461444a24cdcf6a2287c87144de30785e86302a47167714c3eec92dee38bb88 |
+| certify_signed_polynomial_trial.cjs | 30c0aac1a7d0ec263975df0a7d4bcfee64347c714475058cba959d7924609410 |
+| scaled_chart_body_residual.cjs | e29a497dbe6a452eb83d29b4a643901d3fb7883751f137342e79c9a0d0570202 |
+| keep_macro_variable_anisotropy.cjs | b6f37d71a83d829f3ec43900162c9ec7e4fef87608695bc6f51f639247553c0e |
+| joint_positive_annulus_guard.cjs | e60cab5f5e3a8995c33c3976748f6da9b5c5e630c85d6c80294c70c2b480b48a |
+
+### 8.2 真实结果及其准确范围
+
+实际输出 artifact 15706718722
+（held10-complete-body-endpoint-47080837798-1，2242916 bytes），
+ZIP SHA256 为
+432f767dd6f98654568e4a6d2e2dab5080c7cad7e89e3740ca078726b268bf0d。
+
+| 输出 | SHA256 |
+|---|---|
+| endpoint.json | 674a4da4888ba76dbdeac1a2a1155404b8bddd0d9482a6f1a3feb5f5ffd7bab8 |
+| endpoint-rows.jsonl | 970decd8f8bdf1abbf3da993b469382252638355adf6305d7ea790134e29e99f |
+
+全格端点费用的显示值为
+
+$$
+A(L)\le7.848765139382965\,10^{-14},\qquad
+B(L)\le3.598190233374405\,10^{-14}.
+$$
+
+严格值是 endpoint.json 中的
+frame_error_upper / $2^{240}$ 和 body_error_upper / $2^{240}$；
+上述小数只是其 binary64 显示。
+其中 frame_error_upper 沿用原六体 schema，指
+$e=(a,b,c)$ 的误差，**不是**独立空间 Cartesian frame 的 $E$。
+
+1176 格的 $A$ 选择校正法；
+1049 格的局部 $B$ 积分费选择校正法。
+这两个计数不同，正是 §7.2 两条独立有效界的实际使用；
+不是两条不一致轨迹。
+六个真结点行完全保留，四个既有完整多项式包确实复用。
+新 $A,B$ 分别约为原终端上界的 0.10472 和 0.03981。
+
+该输出证明同一原图、完整物理域和全部材料角的
+**六体端点误差**；它没有自称新的全肩 metric 证书、
+Cartesian frame 证书、闭图接缝证书或最终完成。
+原 R296 度量界和所有原场字节保持不变。
+后继空间输运和肩锥桥只能在严格核对同原 packet、
+父 metric / rows / manifest 及上述完整源集合之后消费此端点；
+不把探针报告或不完整 shard 当成完整端点。
+
+### 8.3 实际 pull 与规则检查
+
+各 shard 每批开始真实执行 pull，并对根 README 与本题 README
+同已读基线作差；两者仍分别为
+b9484a599d60e395cafa7258690df32bca330fc2 /
+97184886944bc839ebc52d95162523125f9608c8，差异均为空。
+去重后的实际读头为
+
+- bfd4c2f45b422dff2763248d88c5fa7bf8bbdb64（09:55:32 UTC）；
+- 37750d3b41fedae4a4ac48d405548885f3600550（09:55:36 UTC）；
+- 420ded6256bf57a1658c66e258f794f7e9924f9c（09:59:08 UTC）；
+- e479e1dd476d5ff2525a7897c967971826bee32e（10:00:05 UTC）；
+- ccaa2d0ca3b6bb73a859475b8e8d3550cdac1982（10:02:28 UTC）；
+- faba1e1ca9808792066be81c1c3e805302865fa1（10:04:21 UTC）；
+- a1f7b7175eecc6d0426fb0663860e91231026141（10:04:57 UTC）；
+- c56f552e5d62b4a4ae17c63ac8940f41805960e8（10:07:22 UTC）；
+- 3d50bc3d0c7aee8e3776f5e4cab4001fabd52fac（10:11:42 UTC）。
+
+合并工作树实际 checkout 到最后一个头，并继续使用冻结计算源；
+没有把 checkout 称为额外一次 pull。
+本地终端在发布前再次尝试真实 pull 时仍报告不可用，
+故小源和正文通过已有授权的非 force GitHub 写入保存。
