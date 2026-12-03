@@ -33,3 +33,7 @@
 ## R8 — an integral angular detector at every finite depth
 
 [Full proof](results/R8-integral-angular-kato-detector-and-original-compact-cups.md). For almost all p and all n simultaneously, the propagated finite Selmer groups of the actual angular lattice mod pⁿ and its Tate dual are zero, global singular localization is Z/pⁿ, and the p-supported compact boundary is its perfect dual. Kato's geometrically normalized class is primitive; a comparison preserving the actual elliptic lattice is chosen separately at each p, up to a local unit. It detects the exact order of the compatible compact cups of the two original Mordell–Weil point groups, whose orders are not computed here. The proof checks local invariants and finite propagation without an exceptional index varying with n.
+
+## R9 — vanishing of the absolute cup on the entire usual Selmer groups
+
+[Full proof](results/R9-absolute-usual-selmer-cup-vanishes-at-all-depths.md). Outside a fixed finite set and at every pʲ depth, the tensor cup of the two original usual Selmer groups is zero in absolute H²(Q,E₁₃₇[pʲ]⊗E₂₁₉[pʲ]). Over the fixed field Q(i,√30003), an explicit CM centralizer computation at every p-place, finite-coefficient Hasse principle, local Kummer self-orthogonality, and restriction/corestriction prove the claim. No assumption on the original Sha ranks enters. This does not calculate the compact cup of R4/R8 or its marked boundary.

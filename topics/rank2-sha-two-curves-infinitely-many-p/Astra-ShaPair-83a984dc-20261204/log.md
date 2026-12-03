@@ -17,3 +17,5 @@
 - 2026-12-04 01:58 台北：完成R7，通过负号补点与两辅助原类的全局互反，把原通常Sha指数界加强至e−b；给出任意有限集外的补点阶供应，同时保留b≤e不可逆的缺口。R6已推febd3b8。
 
 - 2026-12-04 02:01 台北：完成R8，主代理逐条核Kato14.16/14.21/14.22原文，专职global独立核finite propagation、CM格同似和15.23；保留逐p保格比较的单位歧义，不冒称任意固定有理标记为整生成元。R7已推fce3797；原compact杯积数值和原Selmer上界均未付。
+
+- 2026-12-04 02:06 台北：完成R9，全深absolute杯积的CM centralizer/Sah/Hasse与每处局部Kummer步骤经主代理复核；Milne I4.10(a)原文核为全体place可用。不把absolute消失搬到compact或restricted H²。R8已推2db0915。
