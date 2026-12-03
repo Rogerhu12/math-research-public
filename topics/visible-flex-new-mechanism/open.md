@@ -129,3 +129,8 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 ## 第18整腰已付，真实等长与非圆同g帽接续
 
 [第18实际](notes/the-calibrated-waist-and-whole-axis-lengths-on-the-eighteenth-material-sphere.md)修腰至2.665e−15，固定g新146×144误差.685528，真实轴长2.173821/1.587720迫使误差≥.304242；不能再靠换叶解除，下一改变真实两轴及全角位置并保全部guard最坏预算−.0080603。新的[不同空间同g极帽](results/R938-three-genuinely-different-spatial-polar-caps-on-one-round-metric-and-their-complete-receiving-traces.md)给h=.84+.1λ真实全rim与自身厚管，接续必须解全T及全部位置缝。宽桥新直接物理η/φ图先核cdcb峰五项贡献，再算新72/107列，0重旧拟合。全部闭族验收尚未完成。
+
+
+## 新实际高度图已付，接着改真实固定边界
+
+[47178064354完整两步](notes/2026-12-03-47178064354-the-physical-height-bridge-and-the-actual-right-seam-curvature.md)先付旧峰五项拆解，再付新72/107列的10实幅和五完整图。末manifest取值失败不抹去已付科学，下一只读恢复5图/未付门。新κ11.923/common .756仍败，保7c8；左口π/2实际迹κ约3.5802也提示硬界须释放。新[多纬真弦差图](results/R938-a-near-chord-and-a-distant-meridian-between-two-hard-latitudes-bound-the-common-metric-error.md)先决定仍需保哪些真实圈。新真实等长容量#19与非圆帽全T运行继续，未作任何完成宣称。
