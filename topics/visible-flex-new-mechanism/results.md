@@ -203,3 +203,8 @@
 ## 固定两端接口的精确均值空间及完整位置的双向改形
 
 [固定共同经向、两端全部三迹的整均值消元](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)：非零Codazzi模按线性端矩夹紧，零模由真实积分正根恢复，无需除p′，末端仅一个真实二次标量；必须另验全径根号严格正和端的Gauss误差。[破竖镜的完整Gauss二阶测试](results/a-meridian-reflection-breaking-test-for-the-full-Gauss-error-with-fixed-cap-traces.md)给固定p、双开领不动的全部振幅精确四次目标，配上有号均值恒等式，不能省掉产生的角均值。另有[单一整球内的双向仿射位置坐标](results/R938-signed-affine-Cartesian-variations-inside-a-single-global-ball.md)，其全六导均来自一个物理位置，且有精确凸球域、整连续直径余量和真实C²方向覆盖。上述是新的完整求解空间；剩余非零Gauss、全闭嵌入、厚度与同g精化均须实际完成。
+
+
+## 三个已经返回并核对的完整记录
+
+[真J12口自由经向与完整Robin盘](notes/2026-12-03-true-J12-free-mean-gauss-shoot-and-whole-robin-disks-actual.md)的全角均值已近机器误差，非零Gauss与物理闭合仍有上述实际缺口；[宽腰三次空间凸改形](notes/R938-the-three-accepted-spatial-convex-updates-of-the-complete-wide-sphere.md)保连续D及>.3材料见证，真实度量和曲率门仍未过；[同一1025项的全原u一二导数有向界](results/R938-two-certified-original-material-derivatives-of-the-same-J12-bridge-inlet.md)为后续真实端输入提供分项预算，尤其ℓ二阶仍>1。三者的官方run、实际时费、源及工件身份均完整公开。
