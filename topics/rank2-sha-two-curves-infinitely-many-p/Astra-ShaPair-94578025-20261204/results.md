@@ -39,3 +39,5 @@
 - **R14（已证明，中间结果）**：[原Euler方程的正raw算术尾](results/R14-the-original-euler-equation-forces-a-positive-raw-arithmetic-tail.md)。同一原坐标下任意固定扩行向量的joint André τ在U非零时至少1、U为零时至少1/8；这排除由R13额外o(n)直接套用τ=0，不限定某一个分量必须付出该全部成本。
 
 - **R15（已证明，中间结果）**：[原ordinary全部挠壳与两个实际标记字符](results/R15-all-ordinary-torsion-shells-with-the-actual-marking-characters.md)。δβ^(−d)J在整个开单位盘解析恰当且仅当闭角群商的每个有限字符Mellin至少d阶零；保留两真实CM水平相位，适用于每个大split p。usual无限只给主分支二阶零，principal未生成时额外tests仍必须保留。
+
+- **R16（已证明，中间结果）**：[同商真实Gaussian代表及准确算术尾](results/R16-genuine-gaussian-representatives-and-their-exact-arithmetic-tails.md)。contact-a真实椭圆log的raw André τ=1/(2a)；同一原二次差分商类中有限角组合可使contact任意高，但每个固定非零代表τ>0。固定角坏处ρ至少线性增长，按原椭圆jet计费aτ恒为1/2。
