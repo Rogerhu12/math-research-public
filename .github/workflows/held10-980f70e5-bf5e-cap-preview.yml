@@ -12,8 +12,8 @@ concurrency:
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
-  FROZEN_SOURCE: 8c69a3cb8810a01b5f32aebab80dcd911f7bc637
-  RULES_READ: 8c69a3cb8810a01b5f32aebab80dcd911f7bc637
+  FROZEN_SOURCE: d549f7a912f5fae42b008574423c0c22230f9756
+  RULES_READ: d549f7a912f5fae42b008574423c0c22230f9756
   PYTHONUNBUFFERED: '1'
 jobs:
   paid_components_only:
