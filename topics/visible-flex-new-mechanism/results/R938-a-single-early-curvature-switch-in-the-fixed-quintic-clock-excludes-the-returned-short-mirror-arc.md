@@ -31,4 +31,11 @@ Indeed $\sin(.5)>.479$, $\sin(.82)>.730$, and $.667<C<.668$. On the other hand $
 
 ## A joint choice of radius and spatial axes
 
-A finite-dimensional positive alternative uses three fields $a,b_0,b_1$ and one signed smooth function $c$ of physical arclength. Prescribe $p''=ca$ and $\theta_i'=cb_i$, so that where $K\ne0$ the required circumferential signed curvature is $-a/(pb_i)$ for the plane convention in which radial curvature equals $\theta_i'$. The same quotient extends through $c=0$. Positive functions $b_i$ and pointwise bounds $|c|\le1,\ b_i\le B,\ a\le Bp_{\min}b_i,\ p\ge p_{\min}>0$ enforce the two curvature budgets. The zeroth and first moments of $ca$ fix both right radius and slope; the zeroth moments of $cb_i$ fix both right tangent directions. Integrating $(\sin\theta_i,\cos\theta_i)$ then tests all four physical position conditions. In this construction the zeros and angular excursions of the two spatial rays participate in choosing the common metric. A successful pair still leaves the full angular bridge and its normal tube to be constructed.
+Choose three signed continuous weights $w,c_0,c_1$ with magnitudes at most one and two everywhere positive fields $b_0,b_1$. Define
+\[
+ p''=w c_0 c_1 a,\quad \theta_i'=w c_i b_i,\quad
+ \ell_i=-c_{1-i}a/(pb_i).
+\]
+Then $\theta_i'\ell_i=-p''/p$ everywhere, including at switches of either axis. If $b_i\le B$, $|a|\le Bp_{\min}b_i$ and $p\ge p_{\min}>0$, both required curvatures are bounded. Taking $w(L)=0$ and $c_i(L)\ne0$ allows two different finite nonzero terminal circumferential curvatures and zero meridian curvatures. The initial choices $w=c_i=1$ accommodate the positive initial angular accelerations. Choosing separate signs permits the long and short meridians to turn in opposite directions on part of the bridge. A meridian with $\ell_i$ of either sign still must agree continuously with each original signed end curvature.
+
+The zeroth and first moments of $w c_0 c_1a$ fix the right radius and slope, and the zeroth moments of $w c_i b_i$ fix both right tangent directions. Integrating $(\sin\theta_i,\cos\theta_i)$ tests all four physical position conditions. These data can be computed together before freezing the common metric. A successful pair leaves the full angular bridge and its normal tube to be constructed.
