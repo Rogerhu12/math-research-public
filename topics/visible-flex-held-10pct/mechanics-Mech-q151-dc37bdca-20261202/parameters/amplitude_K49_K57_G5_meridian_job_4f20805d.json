@@ -1,0 +1,20 @@
+{
+  "jobs": [
+    {
+      "name": "read-H060-K49-K57-G5-meridian-locations-three-anchors",
+      "script": "amplitude_G5_meridian_profiles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_K49_K57_G5_meridian_fields_4f20805d.json",
+        "--plan-sha",
+        "6d781bfadb33ab56c2ef9b0b4cb1a22e860f550c324cb69265af6c3f9b969450"
+      ]
+    }
+  ]
+}
