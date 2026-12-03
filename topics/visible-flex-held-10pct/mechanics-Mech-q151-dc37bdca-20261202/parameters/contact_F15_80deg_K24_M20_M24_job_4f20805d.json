@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-fixed-free-80-K24-M20-to-M24",
+  "script": "contact_F15_80deg_K24_M24_from_signed_M20_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--parent-plan",
+    "{task}/parameters/contact_F15_80deg_K24_M20_M24_4f20805d.json",
+    "--parent-plan-sha256",
+    "68e020281268b4f12ab4b8f908a8f466caf8a7f441a1541d4fde49f582e28a38",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema": "q151-M20-to-M24-at-signed-K24-outgoing80-v1",
+  "fixed_K": 24,
+  "target_M": 24,
+  "anchor": {
+    "kind": "K24-M20-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "f3b31355dcdddb8aa704bb99ed0a56ff84f519de83c7d89998c205865bd92667",
+    "run": "47168598134",
+    "case": "contact-F15-outgoing80-K24-M16-to-M20",
+    "source_sha": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "producer_sha256": "d80f586512035c5c10344b628782126b61d905ac0d7401e87da98f1d7c23968f",
+    "receipt_path": "results/runs/47168598134/extension-1-contact-F15-outgoing80-K24-M16-to-M20/run.json",
+    "receipt_sha256": "78746781bddffc4eba238f0165899786e9e8ec8bd074ca4686f4dee5880387ae",
+    "artifact_id": 15770010606,
+    "zip_bytes": 108252581,
+    "zip_sha256": "54e5dcde11a47151fb3de43890593a98466b28875c8dbee070c2a81ebfde48b3",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "ff58c37d91220d087774ccbbf33eaf40bc4322a0f38ad3c45c31566f637034fe",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "459dbae661c02094c1f9322cff4b70dd83091d0284ff7af947a1689e566d6d14",
+    "endpoint": "completed/7065d3df975c7696d7473c07bbae9feef1dc3daf9fa6fc2d207b19dcc71b1ef1.npz",
+    "endpoint_sha256": "7065d3df975c7696d7473c07bbae9feef1dc3daf9fa6fc2d207b19dcc71b1ef1",
+    "x_sha256": "8face49d896cebe30b9d5aa297813ad7808312c4f3c161b0defea53dfa789a2f",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.000730622300528529,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 20,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "2e60a1c55a77b62acff1e46257c33f89f437964fea3900d8733e10c302195d6d",
+      "W_sha256": "1f7ae7ba52bc0cae0ed4722c4b037b823b2db981b5a1a9a9573eee50148a760e"
+    }
+  },
+  "terminal_loader_sha256": "9b2f535d7adad12ab5701af96ac1358ead9f5f90c55d664c6ddfb18660b61c4e",
+  "order_map_sha256": "c39075cce3e4ccabe55f95cc56b671ec512dd7981730a9cbfbb870a0eb71dc91",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "scope": "At the actual 80-degree fixed-pad K24/M20 field, the forces, torque, energy, amplitude and both strain sampling axes meet their separate adjacent 2 percent checks. M16 to M20 changes the 96 by 512 midsurface absolute peak by 10.9956 percent and the inside and across-face tensile peaks by 2.7118 percent. Retain the entire signed parent space and add just circumferential harmonics 21 through 24; carry the same 96 by 3072 pad rule and penalty 256.",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4"
+}
