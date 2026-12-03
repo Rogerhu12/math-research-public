@@ -70,6 +70,7 @@ function certify(ports,options={}){
  const r0=parse(options.radius_lower||"615612741709189/1000000000000000"),baseR=parse(options.base_radius||"685587/500000"),baseS=parse(options.base_support||"154367/125000"),baseK=parse(options.base_curvature||"401/1000"),rs=parse(options.radial_slope_absolute||"1/1");
  const widths=options.widths||[["1/100000","8/25"],["1/100000000","1/100000000"],["1/100000000","1/100000000"]];
  if(widths.length!==3||widths.some(x=>x.length!==2))throw Error("All six exact widths are required");
+ if(n1.n<0n||n2.n<0n||baseR.n<0n||baseK.n<0n||r0.n<=0n||rs.n<0n||rs.cmp(O)>0)throw Error("Invalid paid geometric bounds");
  const terms=[];
  for(let j=0;j<3;j++)for(let k=0;k<2;k++){
   const normal=k===0,width=parse(widths[j][k]),name=normal?"normal_scalar":"tangent_vector";
@@ -77,6 +78,8 @@ function certify(ports,options={}){
   if(norms.length!==3||norms.some(x=>x.n<0n)||width.cmp(Z)<=0||width.cmp(q(8,25))>0)throw Error("Unpaid norm or cone-side width");
   terms.push({j,normal,width,norms,pieces:kernel(j,j===0&&!normal)});
  }
+ const longest=terms.reduce((m,t)=>max(m,t.width),Z),minimumRadius=parse(options.minimum_cone_radius||"5314247560297185/18014398509481984");
+ if(r0.sub(rs.mul(longest)).cmp(minimumRadius)<0)throw Error("The bridge leaves the paid original cone domain");
  const cells=options.subdivisions||24;if(!Number.isInteger(cells)||cells<1||cells>256)throw Error("Invalid verification partition");
  const nodes=new Map([["0/1",Z]]);
  for(const t of terms)for(const p of t.pieces)for(let k=0;k<=cells;k++){
