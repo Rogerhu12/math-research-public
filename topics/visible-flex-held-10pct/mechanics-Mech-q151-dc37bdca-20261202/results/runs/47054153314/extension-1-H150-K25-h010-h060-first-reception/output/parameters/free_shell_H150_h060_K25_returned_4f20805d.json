@@ -1,0 +1,57 @@
+{
+  "case": "free-all-H150-h060-K25",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "run": "46931697963",
+  "job": 143649482994,
+  "source_receipt": "results/runs/46931697963/extension-1-free-all-H150-h060-K25/run.json",
+  "source_receipt_git_blob": "01a91dcf13c92ac35ab3250f1f9108a7dc868642",
+  "receipt_sha256": "1870d1efea8a2c3dcbd9cbec0e0589dd588bf34b385f41baff9f1b55394e86dc",
+  "archive": 15692418736,
+  "archive_sha256": "1241ef581a777edd35d6cb89db5f6f634691ff4963fe7de289af53e931200c53",
+  "archive_bytes": 3813597,
+  "native_space": {
+    "size": "H150",
+    "h_mm": 0.6,
+    "scale": 1.0,
+    "nr": 64,
+    "nt": 128,
+    "K": 25,
+    "M": 5,
+    "n_coeff": 840,
+    "raw_angles_deg": [
+      15.0,
+      30.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0,
+      105.0,
+      120.0,
+      135.0,
+      150.0,
+      165.0
+    ],
+    "C0_mm": 8.977425345094577
+  },
+  "plan_sha256": "80ecc80b2395c9d471c5f3f15d434152b9e4b6c802ce228c15caf84cc7750159",
+  "worker_sha256": "e1314ab8fb7ae2febddafe1a4de5611bae98eebcdca0d070d7c5b58226c990c3",
+  "source_member_sha256": {
+    "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24-readback.csv": "485eafee8ba77f71fbd86e7e20335a2350fe5c9802344e6d02849510862f6db8",
+    "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24-readback.json.gz": "0086dc21a9348668851ee77537238bfd159b62b84c6c0d2bb034563efac13858",
+    "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24.csv": "63a603484fc47ba2a2e8f073aad70e8ecc791270e209a24da0b5067fd736ffa9",
+    "4f20805d-amplitude-H150-h0.6-s64u128k25m5-a0_30_45_60_90-n24.json": "28f9930c074e7ed09be884a300901be0196e4ff949ac92e87ac53b1ee4744fd2",
+    "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5-readback.csv": "562d31840ae00bbdaae87df0615def9bc999008b512c23d59a34498c94b7d8a3",
+    "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5-readback.json.gz": "1b955643ee40b522ed82937d04a7aca496e1213f0316280824cc44673dd591f3",
+    "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5.csv": "388769305246a7528d5557f1f0dd15bcf553c7675bcbcc71e57c45bedd4c06ae",
+    "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5.json": "7121b0ee711a464b6083924a104f4c88622a4f4ed393e10a6c50ea4fd523a1a1",
+    "free_paths_run.json": "981f4ededaedd07b10474109256ecceb7e3f6c5bf01ae3d066d2dff6dfd863b2"
+  },
+  "reproducible_from_original_zip": true,
+  "output_sha256": {
+    "results/free_shell_H150_h060_K25_summary_4f20805d.json": "9f0bada6bfa5f61cf8f01f7c7c97fc3c2529264f6a26b4f5ff05b1eb599310ad",
+    "results/free_shell_H150_h060_K25_curves_4f20805d.csv": "a0e815ef99fb82ddcb79cdf529a6b5c774d59b9dc93735da777914cb36250be9",
+    "results/free_shell_H150_h060_K25_gates_4f20805d.csv": "1dd218c05c7e9ea81c00bfad21492eafa745f16e2bc202af204682a5722cf767",
+    "results/free_shell_H150_h060_K25_archive_audit_4f20805d.json": "2c995391a695de627b320d141ba6941bb42e768c12b5d56c663dbea6ad9dd17f",
+    "figures/free_shell_H150_h060_K25_curves_4f20805d.png": "19d84561c0a2e83fe1333a9c32116a655441750311dbc909d3062e4158ee3708"
+  }
+}

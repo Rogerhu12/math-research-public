@@ -1,0 +1,31 @@
+{
+  "new_equilibrium_solves": 0,
+  "new_integrations": 0,
+  "physical_convergence_accepted": false,
+  "cases": {
+    "h010": {
+      "archive": "complete",
+      "figures": "complete",
+      "parameters_sha256": "0c0872d452f0dd54d659990c1e989d4d88474e2c1eb6696f1d4615a7c5c659a3",
+      "outputs": {
+        "results/free_shell_H150_h010_K25_summary_4f20805d.json": "8004ac7fb86f869fa0b127559f0cc22011f8b7b1dbfd4fa89883d1e317c8d4fe",
+        "results/free_shell_H150_h010_K25_curves_4f20805d.csv": "d2b18ea006e4d2e83de2bea335a3f6b18f0415d372b219d21304dd8c5c2ddeba",
+        "results/free_shell_H150_h010_K25_gates_4f20805d.csv": "57ec1f19422d5f7e1025ee935b8b4dcda41615a84536889025e967337342535c",
+        "results/free_shell_H150_h010_K25_archive_audit_4f20805d.json": "8f52d26889c059422d89253c509d999a04cd57f1d55344c3c4d4ce2df5b2203c",
+        "figures/free_shell_H150_h010_K25_curves_4f20805d.png": "d525a679ac0f612ab4f98819b19134ff87c6703e5c54cc6baade9de848beebba"
+      }
+    },
+    "h060": {
+      "archive": "complete",
+      "figures": "complete",
+      "parameters_sha256": "c9c303bc6b2e3803acd90cbbdf1b8c7355fe0cd2ea584b85b7cf10ad2d9089bc",
+      "outputs": {
+        "results/free_shell_H150_h060_K25_summary_4f20805d.json": "9f0bada6bfa5f61cf8f01f7c7c97fc3c2529264f6a26b4f5ff05b1eb599310ad",
+        "results/free_shell_H150_h060_K25_curves_4f20805d.csv": "a0e815ef99fb82ddcb79cdf529a6b5c774d59b9dc93735da777914cb36250be9",
+        "results/free_shell_H150_h060_K25_gates_4f20805d.csv": "1dd218c05c7e9ea81c00bfad21492eafa745f16e2bc202af204682a5722cf767",
+        "results/free_shell_H150_h060_K25_archive_audit_4f20805d.json": "2c995391a695de627b320d141ba6941bb42e768c12b5d56c663dbea6ad9dd17f",
+        "figures/free_shell_H150_h060_K25_curves_4f20805d.png": "19d84561c0a2e83fe1333a9c32116a655441750311dbc909d3062e4158ee3708"
+      }
+    }
+  }
+}

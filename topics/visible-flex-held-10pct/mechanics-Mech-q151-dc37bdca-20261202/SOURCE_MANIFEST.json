@@ -755,6 +755,56 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "contact_h060_source30_returned": {
+      "receipt": "results/contact_F15_source_30deg_received_4f20805d.json",
+      "run": 47049154422,
+      "source_radial_passed": true,
+      "angular_region_passed": false,
+      "whole_cycle_qualified": false
+    },
+    "free_H060_a90_source_profile25_returned": {
+      "receipt": "results/free_shell_H060_K17_a90_source_profile_receipt_4f20805d.json",
+      "csv": "results/free_shell_H060_K17_a90_source_profile_4f20805d.csv",
+      "radial_states": 25,
+      "radial_passed": 25,
+      "full_space_qualified": false
+    },
+    "free_H060_K33_and_four_tangents_returned": {
+      "K33_receipt": "results/free_shell_H060_full90_K33_source_receipt_4f20805d.json",
+      "spectrum_receipt": "results/free_shell_H060_full90_K21_K25_spectrum_receipt_4f20805d.json",
+      "radial_passed": true,
+      "space_passed": false
+    },
+    "F90_targeted_returned": {
+      "receipt": "results/F90_targeted_received_4f20805d.json",
+      "new_equilibria": 0,
+      "finite_nt128_nonincreasing_cells": 405,
+      "complete_nt256_path": false,
+      "constrained_Emin": false
+    },
+    "batch20_actual_parent_and_archive_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch20.json",
+      "jobs": [
+        "contact-F15-h060-30deg-source-angular-two-parents",
+        "source-H060-K17-zero90-well30-complete-tangents",
+        "H150-K25-h010-h060-first-reception",
+        "fold-source-a90-K25-G5-portable-center",
+        "source-H060-full90-K33-to-K41"
+      ],
+      "global_gap_file": "notes/global_4f20805d/GAPS.md",
+      "new_run_status": "prepared"
+    },
+    "H020_compliant_sync_L2_completed": {
+      "receipt": "results/contact_h020_compliant_sync_completed_receive_4f20805d.json",
+      "run": 47050351115,
+      "loaded": 145,
+      "releases": 8,
+      "new_loading": 0,
+      "new_releases": 7,
+      "independent_original_loaded": 56,
+      "independent_original_releases": 6,
+      "whole_cycle_qualified": false
+    },
     "H020_compliant_sync_L2_release_prefix": {
       "run": 46926975423,
       "job": 143624525628,
