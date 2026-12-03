@@ -18,6 +18,8 @@ PRIMARY=('membrane_J','bending_J','total_J','middle_abs','surface_abs')
 
 def complete_m7(cfg,tmp):
     raw,blob,m=src.original_manifest(cfg)
+    require(len(raw)==cfg['receipt_bytes'] and sha(raw)==cfg['receipt_sha256'],
+            'Native M7 receipt differs from the signed return')
     objects=src.source_objects(cfg,'output')
     members=m['outputs']
     archive=src.reception.archive_file(cfg,None,tmp)
