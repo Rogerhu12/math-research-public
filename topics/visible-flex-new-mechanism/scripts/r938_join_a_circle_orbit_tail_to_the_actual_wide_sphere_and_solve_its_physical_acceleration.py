@@ -72,6 +72,8 @@ class Basis:
         self.B = BSpline(self.knots, self.mapping, 3, extrapolate=False)
         self.greville = np.array([self.knots[i+1:i+4].mean()
                                   for i in range(4, self.size-3)])
+        if not (0<cfg['label_bound'] and len(self.freq)*cfg['label_bound']<1):
+            raise ValueError('No continuous global orientation bound for the angular material')
         self.n = self.active*self.per-len(self.freq)
 
     def parameters(self, c):
@@ -178,7 +180,7 @@ class Orbit:
         peak = abs(H)+np.sqrt(np.maximum(0,H*H-K))
         support = dot((X-R*N)*AXIS,N)
         out = dict(e=e, f=f, g=g, k=peak, flow=support, theta=theta, area=area/au,
-                   Dminus=2*norm(X), austr=au, left=left)
+                   Dminus=2*norm(X), austr=au, left=left, signed_angular_curvature=-b11/I11)
         if full:
             UU = (Yuu-auu[...,None]*U)/(au**2)[...,None]
             TU = (Ytu+v[...,None]*Yuu-(atu+v*auu)[...,None]*U)/au[...,None]
@@ -275,9 +277,20 @@ def read_all(models,c,ref,emit=None):
             rows.setdefault(float(t),[]).append((i,y['e'][q],y['f'][q],y['g'][q],m.u,y['theta'][q]))
         item = dict(layout=[len(m.t),len(m.u)],min_theta_u=y['austr'].min(),remaining_old_weight=y['left'].min(),
                     max_k=y['k'].max(),min_flow=y['flow'].min(),D_sample=y['Dminus'].max())
+        signed=y['signed_angular_curvature']
+        lo,hi=signed.min(1),signed.max(1)
+        for name,irow,col in [('minimum',*np.unravel_index(signed.argmin(),signed.shape)),
+                              ('maximum',*np.unravel_index(signed.argmax(),signed.shape))]:
+            item['signed_angular_'+name]=[float(signed[irow,col]),float(m.t[irow]),float(m.u[col])]
+        item['opposite_signs_on_one_circle']=int(np.sum((lo<0)&(hi>0)))
+        item['sampled_near_zero_station_count']=int(np.sum(np.min(abs(signed),axis=1)<1e-6))
+        rt=y['left']<1e-13
+        item['near_rotational_station_count']=int(rt.sum())
+        if rt.any():
+            item['near_rotational_signed_angular_range']=[float(lo[rt].min()),float(hi[rt].max())]
         if emit is not None:
             item['file']=record(emit/f'orbit-position-{i}.npz',t=m.t,source_u=m.u,material_theta=y['theta'],
-                p=m.p,**dict(zip(FIELDS,y['jets'],strict=True)),pole=m.pole,
+                p=m.p,signed_angular_curvature=signed,**dict(zip(FIELDS,y['jets'],strict=True)),pole=m.pole,
                 pole_shape=p['k'],pole_cartesian_stretches=p['stretch'])
             item['angular_curvature_budget_max']=float(y['angular_principal_gate'].max())
             if i==3:
@@ -413,8 +426,13 @@ def run(args, cfg, doc, save):
     lower,upper=b.bounds(cfg)
     protected=cfg['protected']
     baseline=read_all(models,zero,protected)
-    if np.max(abs(np.asarray(rec['final'])-current_vector(baseline)))>4e-8:
-        raise ValueError('Physical four-layout baseline not reproduced: '+str(current_vector(baseline)))
+    old=np.asarray(rec['final'])
+    new=current_vector(baseline)
+    # The previous receipt bounded cross-layout pairs by an envelope; this run
+    # actually observes every ordered pair, including duplicates across layouts.
+    if np.max(abs(old[[0,2]]-new[[0,2]]))>4e-8 or new[1]>old[1]+4e-8 or new[1]<max(v['phase'] for v in rec['held'])-4e-8:
+        raise ValueError('Physical four-layout baseline not reproduced: '+str(new))
+    doc['prior_phase_envelope_minus_full_observation']=old[1]-new[1]
     doc['baseline']=baseline
     doc['D_upper_exact']=cfg['D_upper_exact']
     doc['D_upper_is_inherited_from_convex_orbits']=True
