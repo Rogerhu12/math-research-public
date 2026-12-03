@@ -33,3 +33,7 @@
 
 - [有限内在等距群使宏观材料运动自动成为真正异像](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)：局部Ω满秩、全闭C²正则已足够；紧群离散及刚体商中连续有限值路径证明δmat>0⇒δE>0。另补两极可动球面的固定开盘C⁰缺口。
 - [真实窄oval的整路径强负肩与厚混K参考](results/R938-a-finite-short-axis-turn-on-a-true-thin-oval-shoulder-with-a-thick-mixed-reference.md)：同p的全σ完整肩，短轴真转角>.182、κ<4.143；其自身完整参考D0<2.32/reach≥.30，非圆帽及全时正常管仍缺，无新数值。
+
+
+- [一个被刚体运输的材料盘足以制造真正异像](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)：任意小C²改初图制造Ω≠0，全时同新g拼接，统一reach与宏幅严格余量保留；假设原完整同g族已存在。
+- [周向速度精确的单一完整宽腰位置](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：真腰到双极一个位置，余两Gram，非脐极强制φ₂及K0=H²−a²；只是完整候选空间，未声称残差已有零点。
