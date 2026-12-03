@@ -79,3 +79,75 @@ $[U^2]M_{J,p}=[U^3]M_{J,p}=0\quad\text{于特征零。}$
 ## 实际几何单位与第二类核
 
 [R9](results/R9-a-fixed-geometric-path-realizing-the-real-quadratic-unit.md) 在固定亏格三曲线上实现实二次单位的真实二步路径；这个二步商的全局Selmer到两原通常一层及局部晶体集合均满射，故单位非零没有压低通常Sha维数。[R10](results/R10-one-universal-second-kind-logarithm-for-the-original-two-arithmetic-moments.md) 以积分迹估计把 R8 的核 W 换为固定 Q（dQ=−xω），再用已刊 BKY2017 晶体分解换成 L_E(t(P)^p)。已付核的正规化，未付原 H 加权 log²/log³ 迹的跨素数非消失。固定横向单位在线性分解中非零，但从二阶原矩中恰好缩放掉。
+
+## 已知的横向非零坐标与原迹所需的互反关系
+
+对两条原曲线的有理权二新形式 $g_d$，Tajima 2026 预印本推论 1.2 给出每个 $p\equiv3\bmod 4$、$p\nmid 6N_d$ 上的非零 mock 模形式校正常数。把好提升按 Petersson 配对归一化，固定全球 de Rham 类 $C_d$ 满足 $\langle C_d,g_d\rangle=1$，其在局部基 $g_d,V_pg_d$ 的第二坐标为 $B_{d,p}=1/\langle V_pg_d,g_d\rangle\ne0$。$B_{d,p}$ 在权二乘 $E_{g_d|V_p}=p^{-1}E_{g_d}(q^p)$。一个仍待证明的接口是，从原 $H$ 加权的平方、立方对数迹同时消失推出上述一个坐标消失；现阶段该定理本身对两通常群的有限性没有推论。[文献、导子、归一化及原迹核对](notes/fixed-mock-modular-constants-and-elliptic-polylogarithm-traces.md)
+
+
+[R10](results/R10-one-universal-second-kind-logarithm-for-the-original-two-arithmetic-moments.md) 已在 122c513d0f4533336b8d094fc754ed0671be9d90 发表。其 $L(t(P)^p)$ 是代数非挠点的非零椭圆对数；按 Fuchs–Pham 定理 2.3，各项新外层对数甚至不等于任何全局代数数的普通 $p$ 进对数。这给出了逐点因子的区别。Tajima II 已刊证明原两条有理新形式的 BGK 规范常数在余有限惰素为单位；R10 说明在真二阶迹取外层对数时，横向单位因子的尺度完全消去。首要缺口仍是原 $H$ 加权极限在无穷惰素不能同时为零。[逐点推论及原迹的联系](notes/fixed-mock-modular-constants-and-elliptic-polylogarithm-traces.md) · [Tajima II，Res. Number Theory 11, 79 (2025)](https://doi.org/10.1007/s40993-025-00662-6)
+
+现有超奇异 Kronecker 第二极限公式给 $\log_p\theta$。后续第二类原函数稿使用的 $Q$ 是 theta 对数的不变导数，而迹中取 $\log_p Q$ 的普通幂再按 $H$ 归一化求和。KZB 实现允许沿椭圆曲线上有限挠点的逆像有极点，而 $d\log W$ 与 $d\log u$ 在支配基曲线的零除子上各有留数一。故上述来源尚未证明原分点迹与固定动机调节子之间的等式。若能给定保留原标记的等式，它才会进一步缩短跨素数非消失缺口。
+
+#14 [精确高斯湮没理想的来源](../Astra-TwoSha-421b40c0-20261203/results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)（6e22493f041d4b92f63096848d016f98ebbb1ce2）在单一精确高斯轨道上给出一维来源线及升导的中央非零因子，但所得完整 Mellin 函数的独立性未控制某个中心的低阶导数。其[原惰素切向与二三阶公式](../Astra-TwoSha-421b40c0-20261203/results/R11-original-inert-direction-and-true-hesse-coefficients.md)（b2a2862435318f462a73e418256a0537e6221fa2）给原标记在全局子式列与局部行的准确乘积；两扭曲在共同主单位群的切向同为 $(1,i)$，二、三阶同时涉及局部行导数。因而两条原曲线不能直接提供两个独立切向。
+
+## 固定整截断与完整 tame 函数
+
+#14 的[四步共振整截断](../Astra-TwoSha-421b40c0-20261203/results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md)（90a7885e5a27b5618e3439bce102b107648c9b5d）把指定的 $[Y^{p-1}]\Phi_3$ 精确实现为固定叶向系统的第 $p$ 阶整延拓条件；唯一非平凡 Smith 因子为 $p^4$。惰素处，原完整 $p$ 阶截断的规定 Frobenius 同态可延拓与原四重整条件等价。泛点的混合曲率却非零，且第一行在 $3p$ 和同余支的 $5p$ 另有非零障碍。这是对所需整条件的几何实现，依然需要证明首个共振处在无穷 $p$ 不可延拓。
+
+#17 的[完整 tame 函数的最小代数群维数](../Astra-ShaPair-4ec5e805-20261203/results/R8-minimum-algebraic-group-dimension-of-the-full-tame-function.md)（8491887db3a0ae13eeb5a3be1a204de9b2158136）给出另一范围内的精确结论。若完整 tame 投影沿局部群同态从交换代数群上的单个有理函数拉回，则最小维数恰为 $\varphi(p^2-1)/2$。该下界既不包含固定长度整截断，也不限制本会 R8、R10 在固定通用向量扩张上的极限迹。
+
+#14 的[兼容 Fourier 核](../Astra-TwoSha-421b40c0-20261203/results/R13-compatible-fourier-kernels-on-the-whole-weight-disk.md)（3ad418fd6d8d6107d60e5ea3c665b40ef49b15e5）把两条原曲线与最小标记单位的等式升级至整个闭权盘。兼容规范下两函数的规范比商在 $\mathbf Q_p$ 上亚纯，单一联合函数在每个 $u\in\mathbf Z_p$ 的值有两输入的最小估价，其零阶也取最小值。这消去了不同规范掩盖跨标记相消的疑问，但保留两函数在同一中心同时有四重零的可能。
+
+## 普通素数的特征零有理平方斜率
+
+#17 的[普通反圆分 Katz 整商](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)（e6f0161f18441459d4af24a56945d5fc0a10072a）使固定两曲线的普通判据成为等价式。对每条曲线的 $A_{d,p}(T)\in\mathbf Z_p[[T]]$，令 $e_{d,p}=\operatorname{ord}_0 A_{d,p}$ 及 $a_e=[T^{e_{d,p}}]A_{d,p}$。则 $e_{d,p}\ge 2+t_d(p)$，且 $e_{d,p}=2$ 当且仅当 $\Sha(E_d/\mathbf Q)[p^\infty]$ 有限。反向使用实际反圆分交替 Mordell–Weil 高度的非退化。若 $m_k=(p-1)p^k$，相同的全局有理 Waldspurger 根满足 $2v_p R_{d,m_k}=e_{d,p}(k+1)+v_p(a_e)$ 对充分大 $k$ 成立。故在无穷多个分裂素数有两条斜率之小者为二，与仅限分裂素数的目标等价。所有充分大惰素上的 R6/R13 比较与此为不同的局部实现。共同缺口仍是控制变化研究素数时的斜率。
+
+#14 的[原二进对合与五分点平移](../Astra-TwoSha-421b40c0-20261203/results/R14-dyadic-involution-and-one-five-division-translate.md)（679112b9f93aaeb929de13e15252a65040f9d2b2）在原最小标记上得到保中央阶的平移。其[四角色 Fay 恒等式](../Astra-TwoSha-421b40c0-20261203/results/R15-original-four-character-fay-identity-and-primitive-remainder.md)（8bf9fabcb2f8be6b812ed42542deb028981aac12）给 $f_{137}f_{219}=f_1f_{30003}+h_{\rm rem}$。所选惰素同余类上，两个秩零伴随贡献在原始 Mellin 算术点恰被同导子余项抵消。这里函数相乘对应分布的加法卷积，尚未把原两曲线各自的低阶 Mellin 项提取成上述非零量。
+
+[本会原微分方程与单值计算](notes/robert-leaf-connection.md)已在 06f28b8b99b4f31808d22c6397478558374850bb 发表。在任何 $\mathbf C(Y)$ 的有限代数扩张上，原 $\Phi_s$（$s\ge1$）都不满足非零标量线性微分方程。这一结论与 #14 R12 的固定四步叶向系统、随 $p$ 的整截断同时成立；它所排除的是对完整函数直接应用单变量有限阶线性方程的推理。反方向，由首个共振整条件直接推出全部泛点 $p$ 曲率消失也不成立。两项证明给出了会在哪一步失效的具体见证，未证明首个共振在无穷素数处非整。
+
+#14 的[下一层短权平方](../Astra-TwoSha-421b40c0-20261203/results/R16-quartic-square-profile-of-the-next-original-central-layer.md)（8ab744e31d091aa5a6549361879680f10da63020）在惰素首位为零时，将所有 $1\le j\le p-1$ 的下一层归一化平方写成 $j^2(A_p+B_pj)^2$ 于 $\mathbf F_p$。这一层或全零，或至多一项例外，其余原根估价二。现有通常群比较并没有将这个第二数字单独非零转换为主群有限。
+
+## 普通素数的有限特征估价与指定类群分量
+
+固定充分大的分裂素数 $p$。#17 [R9](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md) 的原整级数记为 $A_{d,p}$，原点阶为 $e_{d,p}$。对任意 $n\ge1$ 及 $p^n$ 阶本原单位根 $\zeta$，整除 $T^{e_{d,p}}\mid A_{d,p}$ 给
+$
+ \varphi(p^n)v_p(A_{d,p}(\zeta-1))\ge e_{d,p}.
+$
+因此只要在无穷多个分裂 $p$ 上各找到一个 $d,n,\zeta$ 使左边小于 $4$，就由该原点阶为不小于二的偶数及 R9 的通常群比较得到目标。这是充分条件。高阶扭特征在开圆盘中趋向边缘，给出的 Weierstrass 次数可以大于原点阶。
+
+Burungale–He–Kobayashi–Ota [arXiv:2408.13932v3，Thms. 1.1、1.3(a)、1.5](https://arxiv.org/html/2408.13932v3) 的量词对本题有实质区别。对原自对偶 $(1,0)$ 特征、符号正、普通分裂 $p$，其同剩余特征定理给所有充分高阶 $p^t$ 反圆分扭的精确估价；去局部导子项后为 $\mu_p(\psi_d)+c_{d,p}/\varphi(p^t)$。式 (1.2) 给本例 $\mu_p(\psi_d)=0$：137 与 73 分裂，2 分歧，219 唯一惰坏素 3 的单位惯性二次特征非平凡，可取值 $-1$。定理先固定 $p$ 再取该非负整数 $c_{d,p}$，没有控制它在无穷多个 $p$ 上小于四。不同剩余特征版在固定 $\ell\ne p$ 后变化扭特征。惰素定理给原两 CM 曲线全部好 $p\ge5$ 的 Rubin 函数 $\mu=0$，仍未给原点阶上界。使用其预印本结果也不闭合主缺口。[固定曲线变化 $p$ 的反圆分统计工作](https://arxiv.org/abs/2106.01517) §4 假设秩零、无 CM，§10 所用 Heegner 与像假设也不覆盖本题。
+
+在 [R1](results/R1-one-common-division-field-class-group.md) 的普通分裂情形，$L=K(E_{137}[\mathfrak p],\sqrt{30003})$ 对 $\mathbf Q$ 的次数为 $4(p-1)$。在 $\mathfrak p$ 处 CM 连通部分惯性满 $\mathbf F_p^\times$，在 $\bar{\mathfrak p}$ 处该扭点线是 étale 且无歧；固定二次域在两处无歧。因此 $L/\mathbf Q$ 非正规，且温分歧判别式公式给 $v_p(\mathrm{disc}\,L)=2(p-2)$。两待界特征不能由有理 Dirichlet 特征经范数产生。Ellenberg–Venkatesh 的 [§3.1 Proposition 1](https://math.stanford.edu/~akshay/research/sch.pdf) 在一般 GRH 下以判别式的 $1/2-1/(2p([L:\mathbf Q]-1))+\epsilon$ 次幂界全体 $p$ 挠，随域次数变的常数也未消去。它没有 R1 所需的指定特征重数上界。对含两 CM 线的素于 $p$ 次 Galois 闭包，Weil 配对给 $\omega\chi_{d,\mathfrak p}^{-1}=\chi_{d,\bar{\mathfrak p}}$。因此 [Gras 的反射定理](https://www.numdam.org/item/JTNB_1998__10_2_399_0/) 中的镜像特征保留同一个 $d$，并交换其局部条件；该对偶关系不能直接把原分量转为秩零参考分量。
+
+#17 的[原带符号 syntomic 坐标](../Astra-ShaPair-4ec5e805-20261203/results/R10-original-signed-syntomic-coordinates-without-periods.md)（bc323c5548b98e38ef65ee446fea126083879ef7）在同一带标记除子取 BKT 的坐标，并消去原 Lubin–Tate 周期。它给准确斜率，没有带符号坐标在无穷 $p$ 的上估值。#14 的[首圈实际节点](../Astra-TwoSha-421b40c0-20261203/results/R17-actual-first-division-period-roots-and-entrywise-quadrature.md)（116f087ce99659395db16e7ac50f6afaf34464c7）和[同一核的全素数求积](../Astra-TwoSha-421b40c0-20261203/results/R18-one-fixed-quadrature-on-the-same-nodes-at-all-primes.md)（c29cc9b394fb15db450f47d233c70d79cea608de）已把两曲线的原始 germ 拉回同一组 $p-\chi_{-4}(p)$ 个等源点，核 $BU$、代数权 $1-z$ 固定。误差落在 $p\mathcal O_K$，项本身可有分母。尚未证明当原两中心同时高阶消失时，这组实际节点上的加权矩阵有足够的额外秩下降。
+
+本会 [R11](results/R11-ordinary-residue-reciprocity-for-the-original-two-arithmetic-moments.md) 已在 2420a22f1e30f785b73959d900525c43e3ba36f9 发表。对每个充分大的惰素 $p$ 及任意要求精度 $p^A$，原二、三阶矩可由显式有限个代数留数之和确定，公式包含随 $p$ 和深度移动的极点。故逐素逐精度已有纯代数求值。尚待控制的是原聚合留数而非单个留数的估价；R11 没给使总和非零的无穷素数集。
+
+## 高度二整延拓的定位
+
+本会 [R12](results/R12-double-reciprocity-on-the-original-fixed-markings.md)（e59acd1786c08a2b30b9281856461b342aacbfe4）把 R11 的移动极点消入原标记上的有限推前，完整处理两次原点项；所得基支持固定，推前纤维与核仍随素数和精度变化。
+
+一条待比较的充分条件是：在原未分歧参数 $t=-x/y$ 下，若两个目标曲线的通常主部在某个大惰素都无限，须推出同一固定非恰当有理微分（或映至它的非分裂两层子商）在 $E_1\setminus S$ 的完整局部原函数整到 $p^2$，其中 $S$ 固定。还须证明这条从原通常群到该固定子商的蕴涵。普遍向量扩张是仿射直线挠子，沿非代数形式截面限制有理恰当项仍可引入分母；代数 de Rham 同调的同构不能给上述整性。半密度的惰素本身也不足以对一般平坦连接施用代数性定理。[Lam–Litt](https://arxiv.org/html/2501.13175v1) Theorem 1.3.3 与 Remark 3.3.3 在循环类／绝对 Tate 与 Hodge 类情形给有条件的充分准则，需要同一真正水平截面的全部 Taylor 坐标。[Herblot](https://webusers.imj-prg.fr/~mathilde.herblot/publi/SL.pdf) Proposition 3.6 及 Theorem 6.1 的部分密度版本同时要求足够的实际 $p$-曲率消失与有限阶的共同均匀化和点数不等式。
+
+#14 的[固定权一 theta 截面](../Astra-TwoSha-421b40c0-20261203/results/R23-fixed-weight-one-theta-section-and-original-signed-central-roots.md)（60c47f64f85292a9122212888a009a92c5aecff4）已为原中央有理根在各权确定相容符号，未给无穷 $p$ 的首位上界。其[实际中央角平均](../Astra-TwoSha-421b40c0-20261203/results/R24-exact-integral-angular-coordinates-and-original-multiplication-matrix.md)（da5e07e50f9575df9d69b8e2c96a337e3cf5db65）由原坏根得整个首盘中央投影的 $p^4$ 整除。式 (5) 在一圈实际节点上的矩阵恰等于同一标量 $NH/(Md_1)$ 乘恒等，不控制固定一形式的所有 Taylor 方向。其形变坐标属于模曲线，不可只按次数把它与原 $E_1$ 的参数等同。
+
+## 原算子和单辅助素导数
+
+本会 [R13](results/R13-integral-double-frobenius-operators-on-the-original-derivation.md)（f4e542262b20842e2697350df4426ce051c9b206）在原曲线上给出整算子 $T=D^p/p,\ S=(T^p-D)/p$。[R14](results/R14-fixed-characteristic-zero-functions-for-all-marked-cartier-polynomials.md)（2afe64a6f1f0837428e6f004f16ec44a98e93146）固定了普遍向量扩张上各低纤维次数的实际标记函数 $F_a$。[R15](results/R15-original-low-mellin-digits-as-fixed-marked-operator-values.md)（7960e1df21d0e7d29a209c14bd70c368be4cdca6）在原点、使用同一带标记输入，把 $M''(0)/p$ 首位及在 $M''(0)=0$ 后 $M'''(0)/p^2$ 首位分别写成 $\mathcal J^2\mathcal D^{p-1}F_2(e_G)$、$\mathcal J^3\mathcal D^{p-1}F_3(e_G)$ 的带显式单位的 Frobenius。对 $s=2,3$，每一式只探测 $F_0,\ldots,F_s$ 在该点截至 $3p-1$、$4p-1$ 的特定线性组合，且整性属于组合。它们没有将原坏条件提升为同一未分歧水平解的完整 $p^2$ 阶截断。即使 $M''=M'''=0$，也尚未从这些算子式推出整个平移族的消失。
+
+#17 的 [R13](../Astra-ShaPair-4ec5e805-20261203/results/R13-original-robert-one-prime-derivatives-and-the-first-fine-fitting-ideal.md)（8589917f34e01b8d09f694b7a4f55e99474403be）给另一项精确选择：对每个大惰素 $p$ 和深度 $h$，实际权一 Robert 单辅助素导数所有线性取值生成的理想，等于 $\mathrm{Fitt}_1(Y_1/p^h)$。在 $k=1+(p^2-1)p^{h-1}$ 的临界高权，取 $N>\ell_OY_k$，原空分量取值为非零 $(p^{\ell_OY_k})=\mathrm{Fitt}_0$，因此实际 Kolyvagin 系统模 $p^N$ 是生成元；随后降深度并比较两权在每个真实射线层的同余。[Burns–Sakamoto–Sano](https://kclpure.kcl.ac.uk/portal/files/345599305/bss-acceptedversion.pdf) Definition 5.3 和 Theorem 5.4(iii) 的支持数正好为一，单素的非恒等置换修正为空。故对固定 $d,p$，原通常主部有限当且仅当某个 $h$ 及某个可容辅助 $\mathfrak q$ 给非零导数。尚未证明这样的 $p$ 无限。辅助素条件含 $p^h\mid N\mathfrak q-1$，固定 $\mathfrak q$ 只能服务有限多个研究 $p$。
+
+## 分裂素上的原混合高度
+
+本会话 [R16](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)（05d0ab56bb5fb8209d1620b80694aff12c076243）固定 $N=\mathbf Q(i,\sqrt{137\cdot219})$。除有限多个外，对每个在 $N$ 完全分裂的 $p$（密度 $1/4$），按文中 $(-,-)$ 指标给定的全局对数特征，取普通单位根补空间。两条原 Mordell–Weil 群各取两个独立点后，得到的四个混合 Coleman–Gross 高度 $h_\lambda([i]P_j,Q_k)$ 在 $\overline{\mathbf Q}$ 上线性独立。因此任意一对非零有理方向的该高度非零。待证的 $h_{11}h_{22}-h_{12}h_{21}\ne0$ 是二次条件。该定理也未给出全部通常 Selmer 群的维数上界或严格局部条件所需的 $\mathbf Q_p$ 方向结论。
+
+## 两原除子的全局非零互评与整性桥
+
+本会 [R17](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)（ceeab22f64d731f11546d9f732c84b9f3a89e42f）将两个实际Robert除子的Weil互评精确算为固定实二次单位的 $-15360$ 次幂，并证明完整原卷积函数为 $R_{30003}(Z+\mathcal C)^4$。这给所有固定阶 $F_s$ 的真实tame加权传播，以及在每个大惰素上非零的混合 $x^{-1}$ 读数。它的角色是 $\chi_{30003}$；原两条曲线在原点的二、三阶零并不自动使其他纤维上的此加权和为零，真正的 $s=0$ 原对象已经展示两原零与混合非零并存。
+
+[原参数高度二整性笔记](notes/original-parameter-height-two-integrality-test.md)（00e3d877c567974717fc9952be256978c395136b）已证明：固定 $E_1$ 原参数 $t=-x/y$ 上，若固定一形式的完整原函数截断至 $p^2$ 对无穷惰素整，则该形式有有理原函数；同样适用于固定幺幂连接的完整基本解矩阵。无残数时，只需其真正的第 $p$、$p^2$ 原函数系数。该笔记也给固定亏格三覆盖 $t=w^2$ 上完整解至 $2p^2-1$ 整而仍不代数的例子。因此必须付清原坏标量到同一原参数固定子商的桥，不能仅用半密度、次数或de Rham同调同构。
+
+[compact控制校勘](notes/compact-anticyclotomic-specialization-in-castella-february-2026.md)（b5a23c3ab494aa051f8c203fcb62930adb717131）排除了无条件使用Castella二月稿Prop6.2.1的compact反向满射。其明确反例仅针对该满射与相关维数替换；正向有限性和离散控制不是该反例的结论。
+
