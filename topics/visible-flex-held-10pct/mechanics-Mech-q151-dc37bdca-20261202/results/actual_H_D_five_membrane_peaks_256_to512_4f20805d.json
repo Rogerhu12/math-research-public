@@ -1,0 +1,201 @@
+{
+  "producer": {
+    "run": 47224326225,
+    "job": 144674549139,
+    "artifact": 15785871152,
+    "artifact_zip_sha256": "601696d6e52c37b14752fc95ac417d872f7f28834e26f7a9cd3a5ff66ee6b598",
+    "source_sha": "4be8f4dd90c12a04c89faaf1f576d6085eb71f27",
+    "request_sha256": "767c554698568b4135ecb4c2fb1c9bb15b59f1d9d6da186d61f17f8bcfa44bcd",
+    "script_sha256": "3a9dc2c4978107ea499308c532b467820dfa57564b470a05c8750114a27bd56c",
+    "manifest": "results/runs/47224326225/extension-1-H-D-five-actual-midpeaks512-signed-path-reader/run.json",
+    "manifest_sha256": "5cd5010609f35dbf621eddeab57558db7ce5d6b9c5d917736de71fbae4ed7332"
+  },
+  "outputs": {
+    "H150": {
+      "member": "output/H150/membrane_peak.json",
+      "sha256": "a7537e3bba6bdcf67e5689efe71d25e37b7ebec1acc971d786736a4a426af56f",
+      "bytes": 13799,
+      "contract": "53bc5934daf91b280a52d09ab1f18abc5f7e128d287ce7c169c9c4f280a74283",
+      "new_odd_blocks": 1110
+    },
+    "D150": {
+      "member": "output/D150/membrane_peak.json",
+      "sha256": "631795fd94da88a473fcc19a7fd78a33160df662383179096f30924d467c3ec8",
+      "bytes": 3713,
+      "contract": "9e2c530dbf13e1f8d7bdd127dd55a5e14d5cebc7b48053ab7506ddf1d5bfd354",
+      "new_odd_blocks": 1110
+    }
+  },
+  "measured_fields": 5,
+  "passed_256_to_512_sampled": 5,
+  "passed_256_to_512_with_traces": 5,
+  "quantity": "Maximum absolute midsurface principal membrane strain on the signed field",
+  "scope": "One source-azimuth density comparison at fixed original source meridians and four registered traces. Displacement space and other load states have separate convergence tests.",
+  "rows": [
+    {
+      "point": "H150_h010-a0-i02",
+      "h_mm": 0.1,
+      "field": {
+        "member": "points/H150_h010-a0-i02/states/d93654ae61b87e9147bc552956a2945d08e34dc054725de83e2672b300c7aaed.npz",
+        "x_sha256": "d93654ae61b87e9147bc552956a2945d08e34dc054725de83e2672b300c7aaed",
+        "npz_sha256": "debad24224ae6b89de7c83e321c84f860cce6f948de8022d08c30c2bb8e2ad69",
+        "iteration": 4
+      },
+      "fraction_128_to_256": 0.024164879594462,
+      "source_G5_sampled_peak": {
+        "coarse": 0.00009495689235769527,
+        "fine": 0.00009541767319273882,
+        "absolute_difference": 4.607808350435476e-7,
+        "relative_to_abs_fine": 0.004829093181855251,
+        "passes_2pct": true
+      },
+      "G5_plus_exact_traces": {
+        "coarse": 0.00009495713849930381,
+        "fine": 0.00009541791240190269,
+        "absolute_difference": 4.6077390259887123e-7,
+        "relative_to_abs_fine": 0.004829008422004453,
+        "passes_2pct": true
+      },
+      "new_odd_peak": {
+        "value": 0.00009541767319273882,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.00014981595351801376,
+        "theta_deg": 169.453125,
+        "material_location": "new_odd256_on_512"
+      }
+    },
+    {
+      "point": "H150_h020-a0-i02",
+      "h_mm": 0.2,
+      "field": {
+        "member": "points/H150_h020-a0-i02/states/00afbc0e951e24e90a2c3335a15cd1440284e562886355ff41310cb2f8b9f802.npz",
+        "x_sha256": "00afbc0e951e24e90a2c3335a15cd1440284e562886355ff41310cb2f8b9f802",
+        "npz_sha256": "f9f528b2367900a3a1dfa54c4be747673404c00a451d58ed7562140d7540b567",
+        "iteration": 3
+      },
+      "fraction_128_to_256": 0.02761651276038246,
+      "source_G5_sampled_peak": {
+        "coarse": 0.00010659995041897583,
+        "fine": 0.00010677199640879979,
+        "absolute_difference": 1.7204598982395306e-7,
+        "relative_to_abs_fine": 0.0016113400105888965,
+        "passes_2pct": true
+      },
+      "G5_plus_exact_traces": {
+        "coarse": 0.00010660018761693811,
+        "fine": 0.00010677222030967977,
+        "absolute_difference": 1.720326927416593e-7,
+        "relative_to_abs_fine": 0.0016112120947068395,
+        "passes_2pct": true
+      },
+      "new_odd_peak": {
+        "value": 0.00010677199640879979,
+        "side": -1,
+        "chart": "shoulder",
+        "q": 0.00014981595351801376,
+        "theta_deg": 169.453125,
+        "material_location": "new_odd256_on_512"
+      }
+    },
+    {
+      "point": "H150_h040-a0-i01",
+      "h_mm": 0.4,
+      "field": {
+        "member": "points/H150_h040-a0-i01/states/a43edcef3b4d8750a610a7eaa8bbcd3aea2ddb3f181dc263a48cf5aa487986e8.npz",
+        "x_sha256": "a43edcef3b4d8750a610a7eaa8bbcd3aea2ddb3f181dc263a48cf5aa487986e8",
+        "npz_sha256": "2c4c1e0702adba767839e3fcdd2d3500182b498f9b0f446f780c0921d4a5f6c8",
+        "iteration": 2
+      },
+      "fraction_128_to_256": 0.020108452980198685,
+      "source_G5_sampled_peak": {
+        "coarse": 0.00007502659302641,
+        "fine": 0.00007528746312661815,
+        "absolute_difference": 2.608701002081523e-7,
+        "relative_to_abs_fine": 0.0034649872551745036,
+        "passes_2pct": true
+      },
+      "G5_plus_exact_traces": {
+        "coarse": 0.00007502660646616124,
+        "fine": 0.0000752874638762626,
+        "absolute_difference": 2.6085741010136083e-7,
+        "relative_to_abs_fine": 0.003464818665297167,
+        "passes_2pct": true
+      },
+      "new_odd_peak": {
+        "value": 0.00007528746312661815,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.00014981595351801376,
+        "theta_deg": 169.453125,
+        "material_location": "new_odd256_on_512"
+      }
+    },
+    {
+      "point": "H150_h040-a0-i02",
+      "h_mm": 0.4,
+      "field": {
+        "member": "points/H150_h040-a0-i02/states/8ccdd57d9f31473c437d16b540cb8adac9b87f09e082cb6c60ce896b576447df.npz",
+        "x_sha256": "8ccdd57d9f31473c437d16b540cb8adac9b87f09e082cb6c60ce896b576447df",
+        "npz_sha256": "e4dcfaecf573af262a6bff96ba238556b07251fa2645957c183633105d96ac69",
+        "iteration": 3
+      },
+      "fraction_128_to_256": 0.027630914805008535,
+      "source_G5_sampled_peak": {
+        "coarse": 0.00013200000132867394,
+        "fine": 0.00013200000132867394,
+        "absolute_difference": 0,
+        "relative_to_abs_fine": 0,
+        "passes_2pct": true
+      },
+      "G5_plus_exact_traces": {
+        "coarse": 0.00013200004703538073,
+        "fine": 0.00013200004703538073,
+        "absolute_difference": 0,
+        "relative_to_abs_fine": 0,
+        "passes_2pct": true
+      },
+      "new_odd_peak": {
+        "value": 0.00013187728073153304,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.00014981595351801376,
+        "theta_deg": 10.546875,
+        "material_location": "new_odd256_on_512"
+      }
+    },
+    {
+      "point": "D150_h060-a0-i03",
+      "h_mm": 0.6,
+      "field": {
+        "member": "points/D150_h060-a0-i03/states/ef79a22fbcdcd635c8e88c5b3d54ee678b44c19a78e5663d3ecdb400d2c657b8.npz",
+        "x_sha256": "ef79a22fbcdcd635c8e88c5b3d54ee678b44c19a78e5663d3ecdb400d2c657b8",
+        "npz_sha256": "00ea5d0af44e48cc703b309d606f4044b9d7c27527a463731cc7081a74a63e2e",
+        "iteration": 4
+      },
+      "fraction_128_to_256": 0.023074172106742438,
+      "source_G5_sampled_peak": {
+        "coarse": 0.0002417030154962851,
+        "fine": 0.0002417030154962851,
+        "absolute_difference": 0,
+        "relative_to_abs_fine": 0,
+        "passes_2pct": true
+      },
+      "G5_plus_exact_traces": {
+        "coarse": 0.0002417030154962851,
+        "fine": 0.0002417030154962851,
+        "absolute_difference": 0,
+        "relative_to_abs_fine": 0,
+        "passes_2pct": true
+      },
+      "new_odd_peak": {
+        "value": 0.00024113859262298845,
+        "side": -1,
+        "chart": "shoulder",
+        "q": 0.003992104761948851,
+        "theta_deg": 169.453125,
+        "material_location": "new_odd256_on_512"
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "producer": "47224326225/1/escape-a90-original64-K65-h005-held-pair-odd128/15783886094/0fa19207ec2adc2128e2020f98e02b973d81a1f2bf2511a44dcf805a86e3a454",
+  "manifest_sha256": "974096642eae06b6e098547aa1bb0211f3e73ee5ba86c8b2efc7fcf0e4fdf7d8",
+  "source_sha": "4be8f4dd90c12a04c89faaf1f576d6085eb71f27",
+  "entry_sha256": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+  "documents": {
+    "common_wall_angular_readback.json": "a70f0a7da2825334f77a4873d528540853322299bc5a6a2fed8deee8814252ee"
+  },
+  "K": 65,
+  "h_mm": 0.005,
+  "fields": {
+    "saddle": "39d5c67b85b05cb54ac35d1cd24669d06cf6fe7140a83051b67e75b3be6c9175",
+    "minimum": "54fc652d1481d746330be80ecbd6c17268123310e4e947240e2ab67107edf6ab"
+  },
+  "filename": "fold_a90_K65_actual_h005_source_orbit_received_4f20805d.json"
+}

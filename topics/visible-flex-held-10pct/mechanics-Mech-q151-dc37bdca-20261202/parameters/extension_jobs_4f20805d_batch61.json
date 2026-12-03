@@ -1,0 +1,136 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Compare actual 0.4 mm and 0.8 mm held equilibria on the measured contact or displacement grids, complete registered H150 positive paths, and measure the angular source rule at the H150 60 true fixed-control points and K81 h0.010 mm saddle/minimum.",
+  "source_parameters": [
+    "parameters/contact_H040_fixed_free_75_K24_M8_finer_pad_4f20805d.json",
+    "parameters/contact_H040_soft_270_K20_K24_on_fine_pads_4f20805d.json",
+    "parameters/contact_H080_soft_270_M12_M16_on_fine_pads_4f20805d.json",
+    "parameters/amplitude_H150_h010_h020_actual_sixty_i3_to12_odd_source_4f20805d.json",
+    "parameters/amplitude_H150_h020_five_actual_i13_to23_4f20805d.json",
+    "parameters/fold_actual_a90_common_h010_K81_angular128_256_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H040-fixed-free-75-K24-M8-measured-finer-pads",
+      "script": "contact_thin_fixed_K24_measured_fine_pad_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free_75_K24_M8_finer_pad_4f20805d.json",
+        "--plan-sha256",
+        "3f307fbe73cec5e0898d8ecf1e95fdf1638801f27f2eba17621757e5f6c9fa5d",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-270-K20-to-K24-on-fine-pads",
+      "script": "contact_soft_K20_K24_same_fine_grid_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_270_K20_K24_on_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "d6c7899dbe995f7b6d4070d6a5621db100ec87c79176f2f99a45c32efb22d429",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H080-soft-270-M12-to-M16-on-actual-fine-pads",
+      "script": "contact_H080_on_finer_pads_M12_to_M16_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H080_soft_270_M12_M16_on_fine_pads_4f20805d.json",
+        "--plan-sha256",
+        "5058dfc54c4d0b6f9cd09176804831bfb34314ef4442d148bddde960a64539c3",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_h020_actual_sixty_i3_to12_odd_source_4f20805d.json",
+        "--plan-sha",
+        "c476a0cecc1efe5fd5418dfa3f0c1f85986c95203154077fb79b521aacbf0bf3",
+        "--minutes",
+        "263"
+      ]
+    },
+    {
+      "name": "H150-h020-five-actual-positive-paths-i13-to23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_five_actual_i13_to23_4f20805d.json",
+        "--plan-sha",
+        "6632421de7519abe351b8e22347d7e7441706a26a969826452d72535575463dd",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-actual-K81-h010-pair-odd128",
+      "script": "fold_actual_wall_angular_first_variation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_actual_a90_common_h010_K81_angular128_256_4f20805d.json",
+        "--request-sha",
+        "95333f27d9e0ab9b1e2cc18bfa90f719f20c4c87ad689d860cc28e1d9553a7c0",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}

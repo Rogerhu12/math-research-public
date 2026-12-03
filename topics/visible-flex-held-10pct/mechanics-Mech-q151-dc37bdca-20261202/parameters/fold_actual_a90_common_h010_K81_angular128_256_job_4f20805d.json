@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-actual-K81-h010-pair-odd128",
+      "script": "fold_actual_wall_angular_first_variation_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_actual_a90_common_h010_K81_angular128_256_4f20805d.json",
+        "--request-sha",
+        "95333f27d9e0ab9b1e2cc18bfa90f719f20c4c87ad689d860cc28e1d9553a7c0",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "268"
+      ]
+    }
+  ]
+}
