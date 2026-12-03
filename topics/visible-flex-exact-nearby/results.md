@@ -636,3 +636,5 @@
 - [R366. 真非线性内体图、固定领圈全角阶及精确phase层](results/R366-genuine-nonlinear-inner-chart-and-an-exact-tame-folded-phase-level.md)：在自身共同漂移中用标量Grushin图直接Banach求真GC；完整J/mean、负体有限损失、单个固定h的translation tame均付。真实folded回返的quadratic-error逆给非解析输入的精确Ω及全共轭。腰/空间周期和两侧全接缝仍待，未授差额半径。
 
 - [R367. 变K正帽的有限差谱完整图与显式曲率预算](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md)：任意已知正参考S0上给任意正rim差半谱及一点phase的真同K帽，difference无零且唯一/phase严格序；固定metric齐次Beltrami启动。显式过半球多项式帽d≤.90时全κ<2.575、长度<2.713，绕数只约束S−S0；尚缺真实肩/完整phase匹配。
+
+- [R368. 同一有限握带真到simple根并保全差绕数](results/R368-the-finite-gripped-belt-reaches-a-true-simple-root-with-the-full-difference-winding.md)：真实SG两脚分离给全circle差系数wind−2；窄化真握弧仍H>2.74/held≥.58。实际变K负肩用对称耗散系统到K=0，再用未除权v方恢复全C∞/周期；新肩真κ<2.5、kh<−.15、|K/kh|<.3。完整正侧稳定相位仍待。

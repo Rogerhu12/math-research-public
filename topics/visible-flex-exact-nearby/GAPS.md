@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–367。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–368。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -70,3 +70,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R366](results/R366-genuine-nonlinear-inner-chart-and-an-exact-tame-folded-phase-level.md) 已把“内体off-shell反演”改成真正非线性源自由解图：固定短正领圈的低阶Banach逆加全圆平移给同一h的全角阶tame，整个真负体及原dynamical phase亦tame并能精确固定。后续试探可直接取真GC内体，不能再把这一内部非线性适用性列为未付。仍需真实全物理匹配在此图上的可用逆、实际差额所在像半径或完整受控继续，以及同解几何移交。
 
 [R367](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md) 用同K凸参考的差谱替代actual Hopf谱，已消“实际绕0无法进入恒K帽”的路线限制：正变K帽的actual Hopf可保绕0，差系数才需global绕0。任意正差谱的全幅真帽图、唯一/phase序与具体κ<2.575/长度<2.713已付。剩余真实变量是整条phase函数和过K=0的同一实际肩，不是再证明一个独立帽存在。
+
+[R368](results/R368-the-finite-gripped-belt-reaches-a-true-simple-root-with-the-full-difference-winding.md) 已把有限握带真实推进到整个simple K=0圈：实际完整差谱非零且global cap frame绕0，所有材料frame/位置周期和短负肩曲率预算已付。负到根不再需要解析腰，也不能再列为未付；真正缺口是从这些同一实际两迹进入正侧stable关系及完整正帽接合。仅有限奇脚配对或辅助正K重组不会付该关系。
