@@ -1,0 +1,49 @@
+{
+  "parent": {
+    "producer": "47156224346/1/D150-L2-actual-amplitude-five-angles-i1-to3/15757740124/7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+    "revision": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+    "entry_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+    "source_sha256": "1aa41340c103b1a61bf1c9d5c4a35684d13453e2fa8ded3ba56b2043e429607f",
+    "summary_sha256": "c016c609cac46f80808ab73497dcf39ad965d5ab6d895225d383e45406de6d01"
+  },
+  "physical_plan": "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+  "physical_plan_sha256": "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+  "G5_coordinates": "results/runs/47161130215/extension-1-fold-source-a30-original-48ring-K65-to-K81-G3-G5/output/G5/segment-000/progress.json",
+  "G5_coordinates_sha256": "938531044082312611c4f914a3266f88f07ee6d20c471f3b91a2ea40b0667625",
+  "operators": {
+    "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "scripts/amplitude_multithickness_fixed_paths_4f20805d.py": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+    "scripts/amplitude_curve_controls_and_source_fields_4f20805d.py": "d6e4e8ac83b89311f4d9c311fd264e749ebe1072b5db4b53e7164cd6069e3cb4",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "scripts/amplitude_multithickness_L2_anchors_4f20805d.py": "d1c282473d322fe6db0423d1705662b148709f5e1d6ed0ce35f076ed6193c4fb",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_source_B_registration_4f20805d.py": "3091a20818e18062af23d5b45cac0c5649c9f14b190b1948944ad732c8f7e95e",
+    "scripts/amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848"
+  },
+  "point_receipts": {
+    "D150_h060-a0-i01": "f6ba57a5f3b32a985187e671d5939590383622e2a346b8a2e7b1d4054ebdc0fb",
+    "D150_h060-a30-i01": "0c6a5c58af6516336f09021e00216e359aa9315cefa7b61ea7a542715e1b9334",
+    "D150_h060-a45-i01": "cdc8d27afee736c772f5e4f3a2806f6d98511aa19c2ea0fa314d59f7d59efa23",
+    "D150_h060-a60-i01": "343655e9e13c86c245b7138f4452ab59a03b7eb013601c2b9a22879fa969a812",
+    "D150_h060-a90-i01": "a46ba7c79222bc4667ea2037317e505264e41ec1249da3c1fa53f8bca261e81d",
+    "D150_h060-a0-i02": "b591c5a9ff3cff4801dbeb12aa8598b6209b89e585bd31c9394343cbc03f0da5",
+    "D150_h060-a30-i02": "3858ec24406756a4a93ca54c765e08ef58c5c1693e67bf0db2ec75cd379d669d",
+    "D150_h060-a45-i02": "f532503b12dae47f671d062b58ec1dd7e7dcc74fa1bb173213fe7fad557f0466",
+    "D150_h060-a60-i02": "6e8fea8d8f8cdbcb02b34d85e9b5e1f7671b0665054499a80834571f31bd7c68",
+    "D150_h060-a90-i02": "43e7a0074c7d62890ef8c738add91fd82063e84bfa5970c3d07c912bf8498b6e",
+    "D150_h060-a0-i03": "59e70403e25cadcb2288389c4a04b85991dc5a05b2fdf6019aa197742e531657",
+    "D150_h060-a30-i03": "f98a2f29b8da21148c5878703cc66c9e8d5b4401447c619ddac0962f6417620b",
+    "D150_h060-a45-i03": "351b99729e4331766f4fe0ed0b654fb4d6264daf53116521adf71774675458b9",
+    "D150_h060-a60-i03": "1dc81661a365aa734f45c91fb0bb901ad0871dbb609f5cad0d13437b04b2ca87",
+    "D150_h060-a90-i03": "5e4f1cc08b406d616fed98f62d168776aab24a2b79aea23e98b1da06145f8ce3"
+  },
+  "expected_measured_fields": 15
+}
