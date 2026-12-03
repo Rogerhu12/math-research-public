@@ -755,6 +755,54 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H060_K57_three_source_anchors_returned": {
+      "receipt": "results/free_shell_H060_K57_three_anchors_received_4f20805d.json",
+      "receipt_sha256": "7d5a45568e09ed35e3048f7d4bf91dded7e512eec9e65cb3c14a215d8ab35a5b",
+      "radial_qualified": true,
+      "energy_and_control_quantities_2pct": true,
+      "all_required_strains_2pct": false
+    },
+    "fold_a90_K33_G3_returned": {
+      "receipt": "results/fold_source_a90_K33_G3_received_4f20805d.json",
+      "receipt_sha256": "1f12dc91b8025791b54733d8b81ea48732223b8c5f67e2d8dd847ebe301cb84e",
+      "h_mm": 0.015847406463374427,
+      "adjacent_K_qualified": false,
+      "independent_G5_pending": true
+    },
+    "held_three_archives_physical_peaks_received": {
+      "receipt": "results/contact_held_cycle_peak_sampling_4f20805d.json",
+      "receipt_sha256": "36ef3e7d576204fbe7379629d421a62adc72a843aa1d0c2557fa1562091ac58c",
+      "existing_field_cycle_peak_sampling_2pct": true,
+      "source_stationarity_not_inferred": true
+    },
+    "hand_return120_frame_failure_recovery": {
+      "failed_run": 47063973325,
+      "failed_job": 144106169589,
+      "original_combined_identity_failure": true,
+      "cause_confirmed": false,
+      "source_code_byte_checks_required": true,
+      "physical_controls_full_tangent_and_source_replay_required": true
+    },
+    "H020_compliant_free_L2_completed": {
+      "receipt": "results/contact_h020_compliant_free_completed_4f20805d.json",
+      "receipt_sha256": "4563ca3f0285ed07b22edc9aac75256909a06dac9386aa3968325e770e16e9ab",
+      "retained_loaded_prefix": 94,
+      "loaded": 145,
+      "releases": 10,
+      "new_archive_postprocessing_only": true
+    },
+    "batch24_actual_locations_and_extrema": {
+      "request": "parameters/extension_jobs_4f20805d_batch24.json",
+      "request_sha256": "a292a1af547746c0e89fe653ce75f36f7bede7fcd654a9328bdd13cba405d368",
+      "jobs": [
+        "contact-F15-return120-strict-frame-source-recovery",
+        "read-H060-K49-K57-G5-meridian-locations-three-anchors",
+        "fold-source-a90-K33-G3-to-G5-actual-center",
+        "contact-F15-outgoing80-true-surface-peak-source-read"
+      ],
+      "status": "prepared",
+      "old_three_archive_postprocessing_repeated": false
+    },
     "held_physical_extrema_source_failed": {
       "run": 47060890303,
       "job": 144095857027,
