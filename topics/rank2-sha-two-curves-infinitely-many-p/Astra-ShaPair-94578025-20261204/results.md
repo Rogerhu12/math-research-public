@@ -26,4 +26,6 @@
 
 - **R9（已证明，中间结果）**：[固定Gaussian差分方程与共同惰素分母](results/R9-fixed-gaussian-equations-with-joint-inert-divisors.md)。原二次读数为零等价于真实角差分理想平方中的解析像；多个固定独立角的全prime-power共同因子lcm为O(n^(1+1/r))。一个固定标量方程在全部联合满阶惰素保留此等价，并把共同gcd上界付给同一个全局formal解；分裂素成本及无穷非消失另待处理。
 
+  [R9 补充：同一全局向量、全好素与逐权乘积预算](results/R9-supplement-one-global-vector-and-weighted-product-denominators.md)。在原代数坐标逐系数强逼近得到一个固定有限向量，全好位同时实现共同分母并保留原首壳等价；逐权分母之积及任意互异Taylor行的同一子式均有次二次额外预算。真后段非零与固定p小角盘由文内构造支付；未支付移动素数总和及同一子式的另一半阶乘基线。
+
 - **R10（已证明，中间结果）**：[原联合惰素块的准确第一次Bockstein](results/R10-the-exact-first-bockstein-of-the-original-joint-inert-block.md)。用真实进位公式和两原核中的整列组合，证明R7四维余核的第一次Bockstein满射；增广及真正positive-row联合块的整余核均恰(O/p)^4，四个非单位Smith指数全为1，完全不依赖bad。尚未给单曲线固定大子式的上界。
