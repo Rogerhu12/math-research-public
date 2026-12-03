@@ -3,8 +3,8 @@
   "sources": [
     {
       "path": "scripts/r938_vary_the_spatial_bridge_by_complete_latitude_velocity_and_curvature_equations.py",
-      "blob": "b34e386fad076a7cc0bd22cf985774e717f0b650",
-      "sha256": "2cc59ebc1fdd2670c11a371cf0dbc158dc4fe3395cfc22ce7614e98e4c5d87eb"
+      "blob": "b2efd640fc8c5c703586dd98d339fac33e3752e4",
+      "sha256": "8df7b844f99b62028ab964998134b4702b6d73049c15fca30fc55f0ab80b8a0c"
     },
     {
       "path": "scripts/r938_the_velocity_and_curvature_of_a_complete_physical_latitude_in_equal_arclength.py",
