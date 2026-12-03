@@ -386,3 +386,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:43 台北：R67补充：原惰性斜率与挠 Heegner 投影处第二原函数
 
 完整核验反系数投影的有限角色、原始 p+1 分支、Manin–Drinfeld 常数和两次留数的 O_p(j)、O_p(j²) 误差；使用 R67 固定 toric 公式，未引入新的非消失假设。 前条R67 native 208c62251d6a3cd0f38da25b5365d21ac55a9a62，实际pull 5fdec9b471aefb03a02284fa07629af60d9a7cb8；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:48 台北：R68：全深原普通迹的固定挠点留数下降
+
+逐项核验 Igusa/Hasse 归一、原二次与混合低矩消差、primitive/nonprimitive 分层的 p^(3h) 界、分点函数 Laurent 展开及有限 jet 的一致 p-adic 极限。新读 #16 R51 提交 34c6ed9cd3ed85bc86b07743f7f560536c0ee8da 的 issue 登记，来源证明仍按 R49。 前条R67-companion native c7ac78cf148045e552379631d1139ac50eb39bed，实际pull c5af3b4af8a06e90fb21b4f3c70ec33b0dba0b5a；每次pull核两public规则未变。

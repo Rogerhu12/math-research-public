@@ -372,3 +372,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R67补充：原惰性斜率与挠 Heegner 投影处第二原函数](results/R67-supplement-original-inert-slope-as-a-second-primitive-at-the-torsion-heegner-projection.md)。已证明。实际反系数 toric 投影在全部正中央角消失，结合同一 marked Tp 迹，参考首节点均值非零、分子均值为零；两次径向留数展开精确得到原 I* 与 K*/J* 的平方比较。
+
+
+- [R68：全深原普通迹的固定挠点留数下降](results/R68-all-depth-original-ordinary-trace-from-fixed-tame-residues.md)。已证明。从 #16 R49 的真实 U 坐标及原 I² 消差，逐 h 消去 generator/frame，七项固定留数数组精确给原 C_h；全部非零 étale 分点的和经分点函数和全局留数定理消去。两原 usual 均无限强迫每行原七项组合含 p^(3h)。
