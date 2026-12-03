@@ -87,9 +87,9 @@ jobs:
                        source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),returncode=code)
           if (out/'summary.json').is_file():
               raw=(out/'summary.json').read_bytes();s=json.loads(raw)
-              keep=('common','phase','D_sample','k','focal_at_D','focal_with_r','chord_with_r','normal_ball_radius','signed_support_min','support_at','metric_at','curvature_at','Schur','Schur_t','pole','pole_shape','sharp_common_all_observed_angles','actual_movement','material_radius','file')
+              keep=('common','phase','D_sample','k','focal_at_D','focal_with_r','chord_with_r','normal_ball_radius','protected_focal_at_r','protected_support_at_r','protected_support_at','free_support_min','signed_support_min','support_at','metric_at','curvature_at','Schur','Schur_t','pole','pole_shape','sharp_common_all_observed_angles','actual_movement','material_radius','file')
               def read(v):return {k:v[k] for k in keep if k in v}
-              def cut(z):return dict(cut=z['cut'],lp=z['lp'],plan=z.get('plan'),trial=[{k:v[k] for k in ('f','score','r','free_radius_upper_formula','common','phase','k','signed_support_min','error') if k in v} for v in z.get('trial',[])])
+              def cut(z):return dict(cut=z['cut'],lp=z['lp'],plan=z.get('plan'),trial=[{k:v[k] for k in ('f','score','r','free_radius_upper_formula','common','phase','k','signed_support_min','protected_support_at_r','finite_update_over_trust','error') if k in v} for v in z.get('trial',[])])
               receipt.update(status=s['status'],error=s.get('error'),traceback=s.get('traceback'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
                   contained_ns=s['contained_ns'],old_PDE=s['PDE'],old_840=s['old_840_steps'],old_1824=s['old_1824_steps'],old_GN_or_LSMR=s['old_GN_or_LSMR'],
                   parent=cfg['envelope']['state'],paid=[dict(index=v['index'],source=v['source'],first_and_last=v['stats'][::max(1,len(v['stats'])-1)]) for v in s.get('paid_plans',[])],
