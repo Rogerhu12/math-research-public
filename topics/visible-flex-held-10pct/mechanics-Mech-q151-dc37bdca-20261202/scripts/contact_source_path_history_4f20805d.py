@@ -91,7 +91,7 @@ class History:
         detail=self.obj(encoded(row),'.json')
         tiny={k:row[k] for k in ('index','theta_deg','endpoint','operator_identity','source_predecessor','native_origin',
               'dual_seed_reasons','work_check','selected_work','actual_same_control_comparison','selected_seed','continuity','actual',
-              'same_index_archive_anchor','selected_spectrum_classification','stationary_on_fine_rule','stable_on_fine_rule',
+              'same_index_archive_anchor','repeat_native_phase_index','reused_exact_original_transition','selected_spectrum_classification','stationary_on_fine_rule','stable_on_fine_rule',
               'sampled_stationary_chain_from_declared_anchor','sampled_positive_chain_from_declared_anchor') if k in row}
         tiny['candidate_states']={name:{k:e.get(k) for k in ('seed_x','seed_d','status','resumed_iterate','identical_seed_and_operator')}
                                   for name,e in row['candidates'].items()}
@@ -120,6 +120,7 @@ def recover(out,grid,artifact,zipsha,pointer_sha):
             if c.get('entry'):names.add(c['entry'])
         for node in p['nodes'].values():names.update([node['summary'],node['detail']])
         names.update(p.get('physical_field_reads',{}).values())
+        if p.get('cycle_excursions'):names.add(p['cycle_excursions'])
         for n in names:
             check(Path(n).name==n and len(n.split('.')[0])==64,'Unsafe partial path object')
             data=z.read('path_objects/'+n);check(sha256(data).hexdigest()==n.split('.')[0],'Different partial path object')

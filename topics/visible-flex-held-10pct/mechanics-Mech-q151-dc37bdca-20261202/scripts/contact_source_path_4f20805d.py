@@ -179,13 +179,14 @@ def run(a):
             if replay_spectrum:
                 anchor_positive=physical_label(spectrum) in POSITIVE
                 known[point.operator_identity,raw(x),raw(d)]=dict(classification=physical_label(spectrum),original_classification=spectrum['classification'],dimension=spectrum['dimension'],
-                    source_anchor=start['receipt_sha256'],x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
+                    source_anchor=start['receipt_sha256'],lambda_min=spectrum.get('same_discrete_field_refinement',{}).get('lower_bound',spectrum.get('active_side_lowest')),
+                    tolerance=spectrum.get('tolerance'),x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
             elif start_mode=='registered_endpoint':
                 current=certificate(point,high,x,d,known,guard)['spectrum'];label=physical_label(current)
                 anchor_positive=label in POSITIVE
                 receipt['recomputed_registered_anchor_spectrum']=current
                 known[point.operator_identity,raw(x),raw(d)]=dict(classification=label,original_classification=current['classification'],
-                    dimension=current['dimension'],lambda_min=current['active_side_lowest'],tolerance=current['tolerance'],
+                    dimension=current['dimension'],lambda_min=current.get('same_discrete_field_refinement',{}).get('lower_bound',current['active_side_lowest']),tolerance=current['tolerance'],
                     x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
             actual=dict(actual=start_eval,theta_deg=target['theta_deg'],endpoint='archived:'+start['endpoint_sha256'],
                         sampled_stationary_chain_from_declared_anchor=True,sampled_positive_chain_from_declared_anchor=anchor_positive)
@@ -213,7 +214,8 @@ def run(a):
                 if proof and entry.get('actual',{}).get('projected_inf',1.)<=p.gtol:
                     key=item['operator_identity'],item['x_sha256'],item['d_sha256']
                     known[key]=dict(classification=physical_label(proof),original_classification=proof['classification'],dimension=proof['dimension'],retained_entry=item['entry'],
-                                    x_sha256=key[1],d_sha256=key[2],operator_identity=key[0])
+                                    lambda_min=proof.get('same_discrete_field_refinement',{}).get('lower_bound',proof.get('active_side_lowest',proof.get('lambda_min'))),
+                                    tolerance=proof.get('tolerance'),x_sha256=key[1],d_sha256=key[2],operator_identity=key[0])
             for i in indices:
                 guard()
                 if str(i) in hs.doc['nodes']:
@@ -258,16 +260,35 @@ def run(a):
             receipt['discrete_segment_work']=dict(trapezoid_J=sum(y['trapezoidal_control_work_J'] for y in work),
                   delta_energy_J=actual['actual']['total_potential_J']-start_eval['total_potential_J'],
                   scope='Signed work on this sampled segment; candidate restarts and branch ambiguities remain in the node evidence.')
-            if plan.get('actual_source_releases',False):
+            first_complete=all(str(i) in hs.doc['nodes'] for i in range(145))
+            def releases(measured_repeat=None):
                 from contact_source_releases_4f20805d import process
-                receipt['stage']='actual releases from source fields';flush()
-                info=process(hs,sh,ex,cp,p,physical,low,high,probe,guard)
+                receipt['stage']='actual releases from registered source fields';flush()
+                info=process(hs,sh,ex,cp,p,physical,low,high,probe,guard,measured_repeat=measured_repeat)
                 receipt['source_release_selection']=info['release_selection']
+                receipt['identical_configuration_release_references']=info['identical_configuration_release_references']
                 receipt['completed_source_releases']=sum(h['complete'] for h in info['states'])
                 receipt['available_source_releases']=len(info['states'])
                 receipt['source_release_cycle_final_extrema_known']=info['all_145_actual_loading_points_available']
-                if any(not h['complete'] for h in info['states']):
+                return all(h['complete'] for h in info['states'])
+            release_complete=True
+            if first_complete or plan.get('actual_source_releases',False):
+                release_complete=releases()
+                if not release_complete and not first_complete:
                     receipt['stage']='unresolved release';flush();return 2
+            if first_complete:
+                from contact_source_cycle_closure_4f20805d import repeat
+                receipt['stage']='compare full source configurations and follow an open first period';flush()
+                closure=repeat(hs,sh,cp,ctrl,low,high,known,native,nx,nd,native_embedded,native_id,guard)
+                receipt['two_hand_cycle_closure']=closure
+                if closure['stage']=='second cycle unresolved fine stationarity':
+                    receipt['stage']=closure['stage'];flush();return 2
+                if closure.get('last_actual_index',144)>144:
+                    twice=native['states']+native['states'][1:]
+                    receipt['unique_independent_face_reads']=audit(hs,list(range(145,closure['last_actual_index']+1)),sh,ex,cp,ctrl,twice,probe,guard)
+                    if release_complete:release_complete=releases(closure)
+            if not release_complete:
+                receipt['stage']='loaded continuation preserved, one or more release fields unresolved';flush();return 2
             receipt['stage']='complete';flush()
         finally:
             low.stream.close();high.stream.close()

@@ -10,20 +10,6 @@ from contact_source_path_history_4f20805d import encoded, put
 from contact_source_predict_correct_4f20805d import candidate, source_comparison
 
 
-def selected(history):
-    ids = sorted(map(int, history.doc['nodes']))
-    rows = {i: history.restore(i)[2] for i in ids}
-    mandatory = {i for i in (9,18,72) if i in rows}
-    reasons = {i:['original outward angle '+str(rows[i]['theta_deg'])] for i in mandatory}
-    complete = ids == list(range(145))
-    if complete:
-        maximum = max(ids,key=lambda i:rows[i]['actual']['total_potential_J'])
-        minimum = min(ids,key=lambda i:rows[i]['actual']['amplitude_ratio'])
-        reasons.setdefault(maximum,[]).append('actual full-cycle maximum potential')
-        reasons.setdefault(minimum,[]).append('actual full-cycle minimum two-component amplitude')
-    return reasons,complete
-
-
 def sample_parent(history,i,kind,sh,ex,cp,p,physical,low,high,probe,guard):
     from contact_source_release_control_4f20805d import ReleaseControl
     from contact_F15_held_face_peaks_4f20805d import read_level, envelope, compare_envelopes
@@ -163,9 +149,11 @@ def sample_parent(history,i,kind,sh,ex,cp,p,physical,low,high,probe,guard):
     flush();return state
 
 
-def process(history,sh,ex,cp,p,physical,low,high,probe,guard):
-    reasons,complete=selected(history)
-    out=dict(all_145_actual_loading_points_available=complete,release_selection=reasons,states=[])
+def process(history,sh,ex,cp,p,physical,low,high,probe,guard,measured_repeat=None):
+    from contact_source_cycle_closure_4f20805d import select_releases
+    reasons,complete,aliases=select_releases(history,sh,cp,measured_repeat)
+    out=dict(all_145_actual_loading_points_available=complete,release_selection=reasons,
+             identical_configuration_release_references=aliases,states=[])
     path=history.out/'source_releases_summary.json'
     put(path,encoded(out))
     for i in sorted(reasons):

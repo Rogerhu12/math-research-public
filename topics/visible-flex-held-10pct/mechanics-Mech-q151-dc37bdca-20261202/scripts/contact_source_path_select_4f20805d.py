@@ -61,13 +61,21 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
         fx,fd,tr=candidate(control,predictor,fine,x,d,record,guard)
         actual=tr['final_fine'];entry.update(trace=tr,actual=actual)
         if control.allowed(actual):
+            # These shell gradients are still cached at the current candidate. Re-evaluate only
+            # the inexpensive fixture terms to retain their actual adjacent-rule vector difference.
+            _,gf,of=control.read(fine,fx,fd);_,gm,om=control.read(predictor,fx,fd)
+            measure=tr['mixed_same_final_field']['physics']
+            comparable=not measure['above_two_percent'] and all(measure['items'][k]['coarse']==0 for k in measure['zero_fine_denominator'])
+            entry['measured_gradient_resolution']=dict(fine_l2=float(np.linalg.norm(gf)),
+                    adjacent_difference_l2=float(np.linalg.norm(gm-gf)),fine_stationary=control.allowed(of),
+                    adjacent_stationary=control.allowed(om),adjacent_physical_comparison_resolved=comparable)
             proof=certificate(control,fine,fx,fd,known,guard)
             entry['spectrum']=proof
             k=(control.operator_identity,raw(fx),raw(fd))
             if proof['method']=='current complete G5x512 material and contact tangent':
                 original=proof['spectrum']
                 known[k]=dict(classification=physical_label(original),original_classification=original['classification'],dimension=original['dimension'],
-                   lambda_min=original['active_side_lowest'],tolerance=original['tolerance'],
+                   lambda_min=original.get('same_discrete_field_refinement',{}).get('lower_bound',original['active_side_lowest']),tolerance=original['tolerance'],
                    source_index=index,candidate=name,x_sha256=k[1],d_sha256=k[2],operator_identity=k[0])
         else:
             entry['spectrum']=dict(method='not evaluated at a nonstationary candidate',classification='inconclusive_nonstationary')
