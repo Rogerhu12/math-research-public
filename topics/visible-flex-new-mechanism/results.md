@@ -129,3 +129,6 @@
 
 
 [原6fd6物理肩的原点球与完整三迹夹口上界](results/R938-origin-balls-for-the-genuine-wide-shoulder-and-a-cap-clamped-to-its-actual-traces.md)：双积分直接包真帧ODE位置，Bernstein全角包外帽，显式Hermite三迹修正可保持真实C²缝。位置尺寸估计不冒充二阶误差或全管证；该物理肩与精确Gauss–Codazzi解分列。
+
+
+[同一真实材料出口的全六项定标](results/R938-registering-an-entire-true-material-rim-from-one-mirror-meridian-and-the-two-periodic-mass-fields.md)：质量平均误差给逆标签误差，单镜锚＋全纬正交传输给位置和框，Gauss–Weingarten恒等式直接给真实二阶导数。参照的后三项只是指定二型读数，不声称由有限位置独立微分得到。
