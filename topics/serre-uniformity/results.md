@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1848：同一 S 的 conic 纤维、两份固定截断与原整数位**：[R1848](results/R1848-original-conic-Frobenius-fibre-and-fixed-series-calibration.md) 在 $s=t^2+3/t^2-3,\ v=t^2-3/t^2$ 上，原 $G=t^{p^2}S(1/t)$ 精确为 $G-T=s^{np}vA+v^pC^p$；$A,C$ 由固定 $\varphi=(1-2s-s^2/3)^{-1/2}$ 的两份截断给定，Hasse 零槽和首系数都由真实微分证明。真实平方标记读 $G(b)=T+v_b(A+C)$，参考 $b=1$ 严格固定 $T$，保原 $t_b$。全部活动根成四元轨道，四个 p 重根仍支付实际高留数；总 J 非零另待。
+
 - **R1847：内图真实整序充要条件、迹一二次型与外图唯一标签**：[R1847](results/R1847-original-Cartan-graph-ramified-reduction-converses.md) 在真实分歧超奇异 $j=1728$ 位，选原正商号 $\pi_0$ 后，分解等价于 $4k(p-k)-t^2=qf^2$、原迹同余及 $(t+f\pi_0)/2$ 的真实整性；奇奇支须保原二挠作用。迹一给至多 $7\sqrt p$ 个候选及交集根积 $\le6(4p)^{7\sqrt p}$。对 $p\equiv1\bmod4$，外图以 $\alpha=ab i$ 覆盖各实际分歧位；普通或 $q>p^2$ 时仅唯一符号标签，其域一般随位而变。
 
 - **R1846：原极化图的小度唯一性、真实 Weil 下降与分解交集**：[R1846](results/R1846-original-polarized-Cartan-graphs-and-decomposable-reduction.md) 对实际范数−1的非标量 Cartan 图，用 Kani 判据和 $4k(p-k)<p^2$ 得真正整自同态的唯一性，故全 Weil 作用按原商号精确为 $\alpha$ 或 $\alpha^\vee$。真实分歧且同图分解的 $q\ne p$ 必整除负判别式，$q<p^2$；若 $(5/p)=-1$ 取迹一图则 $q<4p$，普通分歧位不在该分解集合。任意完整二水平的模域包含 $\mathbf Q(E[2])$；二挠不可约时至少三个无穷位，不能一般套已刊 $|S|<3$ Runge 条款。
