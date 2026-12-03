@@ -1921,6 +1921,50 @@
         "coefficients": 2254
       },
       "attempt": 0
+    },
+    {
+      "C_mm": 7.03800823012557,
+      "h_mm": 0.02000072367020481,
+      "force_N": 5.71505475970313e-05,
+      "U_J": 4.669989234039526e-06,
+      "initializer": "native_fixed_C_sensitivity",
+      "projected_residual": 1.964012226939507e-08,
+      "constraint_inf": 1.7763568394002505e-15,
+      "Um_J": 7.412046776112994e-07,
+      "Ub_J": 3.928784556428219e-06,
+      "native_stationarity_pass": true,
+      "native_tolerance": 1.4309250207971658e-06,
+      "native_newton_directions": 0,
+      "energy_and_tangent": "original_span",
+      "final_peak_search": false,
+      "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "native_reference_audit": {
+        "dual": 1.964577987333371e-08,
+        "bordered_relative_residual": 6.455667350166753e-14,
+        "metric_id": "afc71f5dead3d8ba7dedf678c3bc9b48d34494b257d1047eb864cf8f290e84ac",
+        "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "h_mm": 0.02000072367020481,
+        "state_sha256": "78980a2f6d8b3b44ef6d9bce466729d9626366d76d44ba3ff2d1e41ac90b5134"
+      },
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 2246,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": -0.0001389592041869802,
+      "native_tangent_state_sha256": "78980a2f6d8b3b44ef6d9bce466729d9626366d76d44ba3ff2d1e41ac90b5134",
+      "native_tangent_sha256": "e6559c1f3eb13d0d210cff40e3cdb9d8ac3040d925d0e127e7ed975e50a550d9",
+      "native_tangent_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "continuation_stage": "radial_corrector",
+      "rms_step_mm": 8.629220871373901e-06,
+      "state": {
+        "file": "repair_section_061.npy",
+        "sha256": "78980a2f6d8b3b44ef6d9bce466729d9626366d76d44ba3ff2d1e41ac90b5134",
+        "coefficients": 2254
+      },
+      "attempt": 0
     }
   ],
   "parent_bundle_sha256": "a311f3d96a216865cab216915a34be7b07d4a05362321a25af53a7760597b0f5"
