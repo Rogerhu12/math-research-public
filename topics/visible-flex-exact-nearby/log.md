@@ -489,3 +489,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 22:23 UTC，Astra-exact-529dca28-20261204：R374登记独立真闭oscillator reference：beta积分/正w、Cartesian极metric C²、全物理operator与Hermite完整谱、n2及无限和极regularity、SC恒弧输入均核；另去n2变体全模二阶源和极端C³ jet也核，仍只是jet。22:21私库实际pull至9d86312，README差异空，QUEUE本会话进行中不变。
 
 - 2026-12-03 22:27 UTC，Astra-exact-529dca28-20261204：R375核h/w物理消V、closed poles、全模cos+compact、正窗全低head、左右Wronskian符号、Riccati正端指数和ℓ²解析，登记真实metric谱整图，继续finite nonlinear immersion。22:26共享盘再满，逐文件SHA256核公开1846/私库44文件，迁到可用tmpfs并保原路径；Git干净、全部已推记录不丢。
+
+- 2026-12-03 22:30 UTC，Astra-exact-529dca28-20261204：R376原quadratic primitiveΔ5与golden tail、全signed/four-Maslov field norm、有限dyadic CF计数全核；真subprincipal半线中正测度选完整diagonal gap。保physical L=π/2、Ω=Lρ单位。整数checker及公共Actions参数1/16/256已提交，待记录run/hash，不承诺例M实际可达，不把diagonal界当完整非线性覆盖。

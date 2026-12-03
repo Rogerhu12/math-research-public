@@ -1,0 +1,26 @@
+name: Visible exact R376 all-frequency arithmetic
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-exact-nearby/results/R376-all-frequency-gap.py'
+      - '.github/workflows/visible-exact-r376-all-frequency-20261204.yml'
+permissions:
+  contents: read
+jobs:
+  exact-arithmetic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: topics/visible-flex-exact-nearby/results/R376-all-frequency-gap.py
+          sparse-checkout-cone-mode: false
+      - name: Certify every frequency with exact integers
+        shell: bash
+        run: |
+          python3 topics/visible-flex-exact-nearby/results/R376-all-frequency-gap.py 1 16 256 > /tmp/r376-all-frequency.jsonl
+          cat /tmp/r376-all-frequency.jsonl
+          sha256sum /tmp/r376-all-frequency.jsonl

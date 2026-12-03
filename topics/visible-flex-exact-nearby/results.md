@@ -652,3 +652,5 @@
 - [R374. 真闭C² oscillator reference及全部共振jet](results/R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md)：实际r=1/w、y′=w⁻²给完整W″+n²(.5−t²)W；n=8j+2全共振，含n2的真C²极端及恒弧无限和。另去n2变体给全频二阶radial metric jet；均未给有限精确等距。
 
 - [R375. 真闭oscillator metric的全部非线性谱图](results/R375-a-genuine-nonlinear-complete-spectral-chart-of-closed-oscillator-metrics.md)：真实径向L²控制的slope/mean/全部ℓ² moment有有界右逆，有限低行全保；实际Volterra与正端Riccati付全非线性解析图，可仅挪n2或保持它。控制的是新metric上的完整线性嵌入谱，非有限非轴对称immersion。
+
+- [R376. 原物理相位上的可选全频小除数界](results/R376-selectable-all-frequency-divisor-gaps-on-the-original-physical-phase.md)：原Ω15已有golden tail/Δ5；R358真β扫中正测度选择给全部signed频及四Maslov统一g/|j|，不替换有限头。整数convergent-basis checker及公共CI已加入；完整非对角逆/非线性覆盖仍待。

@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–375。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–376。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -86,3 +86,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R374](results/R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md) 新独立闭旋转reference的完整物理Jacobi算子恰为oscillator，n=8j+2共振及恒弧一阶输入、极端C²和全和已付；另去n2变体二阶非mean全消。未证明有限非线性immersion，更未证明自己的可见幅度。后续必须解真正非线性余核与全极端，而非重复小幅形式jet。
 
 [R375](results/R375-a-genuine-nonlinear-complete-spectral-chart-of-closed-oscillator-metrics.md) 已付R374真闭metric的全部径向非线性谱控制：slope/leadingmean/all centeredℓ²可独立选择，low head由正窗analytic independence付全，解析余项真实全频。接下来须解有限非轴对称immersion的非线性余核及极端/握区；不能把改变metric后的线性谱零当有限等距零。
+
+[R376](results/R376-selectable-all-frequency-divisor-gaps-on-the-original-physical-phase.md) 在同一物理Ω15上强化R359算术：真正足够负的β可选全部频统一gap，不再定义性替换有限diagonal。仅付diagonal，不给原强余项范数或Schur逆；实际scan起点非定量，示例M不能冒认已达。继续同解d*→0或全局存在。
