@@ -115,5 +115,36 @@
     "results"
   ],
   "zip_reproduction_contract": "Full audit verifies ZIP size and SHA, all 333 contents, 324 coefficient archives, 972 raw NPY payloads, stored native records and parents, before performing the two text reductions and comparing their three digests.",
-  "new_equilibrium_solves": 0
+  "new_equilibrium_solves": 0,
+  "actual_transfer": {
+    "mode": "GitHub API during terminal outage",
+    "over_100000_bytes": [
+      {
+        "name": "run.json",
+        "bytes": 178653
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.csv",
+        "bytes": 175790
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+        "bytes": 164523
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json",
+        "bytes": 321696
+      }
+    ],
+    "compressed_readbacks_transferred": [
+      "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+      "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz"
+    ],
+    "limitation": "These transfers exceeded the repository's text-only, <100000-byte API fallback. No further large or binary source transfer or chunking was used after identifying the error. No individual state NPZ was transferred by API."
+  },
+  "text_reproducibility": {
+    "check": "The same JavaScript CLI calculation and source ordering were replayed with in-memory I/O over the stored source bytes, reproducing all three SHA-256 values. The outputs contain no clock or runtime-version fields.",
+    "native_python_node_zip_run": false,
+    "byte_identity_on_other_runtimes": "The listed SHA-256 values are the observed output identities. The terminal runner checks the hashes explicitly. Matching output bytes on that runner still await execution."
+  }
 }
