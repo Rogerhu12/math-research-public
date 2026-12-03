@@ -351,7 +351,10 @@ def run(a,request,tmp):
         source_rule_center_qualified=bool(solved and all(v['passes_2pct'] is True for v in comparisons.values())),
         all_sampled_center_observables_and_h_adjacent_2pct=bool(solved and all(v['passes_2pct'] is True for v in spatial.values())),
         source_rule_critical_h_adjacent_2pct=(comparisons['h_mm']['passes_2pct'] if comparisons is not None else None),
-        complete_target_fixed_sections_computed=True,
+        complete_target_fixed_sections_computed=all(
+            t['observation'] is not None and t['observation'].get('x_sha256')==t['x_sha256'] and
+            t['observation'].get('all_fixed_coefficients')==2152 and
+            t['observation'].get('fixed_section_lambda_min') is not None for t in stages.values()),
         target_space_angular_peak_axis_verified=False,source_side_brackets_verified=False,
         spatial_convergence_verified=False,original_native_equilibria_recomputed=False,
         scope='Both real source centers use the original 64-ring material controls and the same 128-angle source rule as their K49/G5 parent. The critical-thickness adjacent test only compares h. Observables at the two changing critical thicknesses are additional center measurements. All old displacement directions are retained in K65. The target angular peak read and actual lower/upper thickness branches are independent remaining checks; no continuum proof or converged physical critical thickness is claimed.')
