@@ -39,12 +39,16 @@ def refine(prior, cp, x, theta, d, penalty, W, stiffness, step, gtol, guard):
         v=validate_loaded(cp,x,theta,d,penalty,W,hc,g,active,a,h,spring_stiffness=stiffness,guard=guard)
         names=[p['direction'] for p in v['probes']]
         check(names==['random_0','random_1','finger_0','finger_1'],'Wrong actual shell and spring probe set')
-        result['probes'].append(dict(step=h,half=h/2,directions=names,count=len(names),
+        resolved=all(p['tests'][1]['action_l2']>p['comparison_tolerance'] for p in v['probes'])
+        result['probes'].append(dict(step=h,half=h/2,directions=names,count=len(names),all_actions_resolved=resolved,
             all_actual_HVPs_consistent=v['all_probed_HVPs_consistent'],all_actual_active_sets_fixed=v['all_probed_active_sets_unchanged'],
             readings=[dict(direction=p['direction'],active_fixed=p['active_set_unchanged_at_both_steps'],
                half_step_consistent=p['half_step_consistent'],half_step_error=p['tests'][1]['centered_error_l2'],
+               centered_actions_step_half_l2_difference=p['coarse_to_half_l2'],
+               predicted_action_l2=p['tests'][1]['action_l2'],
+               floating_floor_by_step=[j['floating_floor'] for j in p['tests']],
                error_tolerance=p['comparison_tolerance']) for p in v['probes']]))
-        if v['all_probed_HVPs_consistent'] and v['all_probed_active_sets_unchanged']:
+        if resolved and v['all_probed_HVPs_consistent'] and v['all_probed_active_sets_unchanged']:
             result['final_classification']='resolved_positive_at_refined_same_field_probes'
             result['lower_bound']=prior['active_side_lowest']
             result['numerical_basis']='No centered node within the original 1e-8 mm band. The complete active-branch matrix and lowest-vector checks are those already measured at this x,d. The four recalibrated directions keep the same active nodes after step refinement.'
