@@ -64,3 +64,6 @@
 
 
 - **已证明**：[R938 真完整腰与四自然圆扇的半径 .31 双法球](results/R938-two-sided-normal-balls-for-the-whole-marked-waist-and-its-four-natural-circular-sectors.md)：全部有序点对、上下侧与两圆心；给整锥余点对的近路曲率/远母线精确二次式检验。
+
+
+- **已证明**：[R938 原始全宽腰的真实等距肩发展至 .18 并整体嵌入](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：计实际gate变差，线性加权梯度控制；另给可从6fd6残差验证的八侧继续条件。
