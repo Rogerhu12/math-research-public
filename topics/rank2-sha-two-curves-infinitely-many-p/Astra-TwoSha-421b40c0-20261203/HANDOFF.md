@@ -29,15 +29,14 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R33及补充 | 原signed整元逐权精确为原中央平方；usual无限使每个参考非零的R_{jM}有v_p≥2(1+v_pj)，与#17普通比较覆盖全部大p |
 | R37 | B/U全Newton及实际节点穷尽；原primitive全盘带log延拓，整moving p迹=M I*，保留全部tame/Frob标记 |
 | R38 | U_C=λ_C¹²(1−z_C)，原even校正L₂h全角满秩且跨层Qbar线性独立 |
-| R39 | 对BFθ测试的边界是固定weight2 Hecke值及整格；该测试无odd极点，故不能代替原log测试 |
 | R40及补充 | 唯一全盘反差分W(0)=−I*；H/δⁿ为单Jordan块，完整原signed形式平方与δ-adic坐标相等；bad给二阶全盘可解 |
-| R41 | 真crossed theta weight2微分为p-new，中环留数非零；其余原分支可抵消，无向原good-p曲线的char0投影 |
-| R42 | 真geometric Cartan相对arrow lift，其even smooth Hecke defect恰为L₂h倍数；有限点值不能无刚化下降绝对Čech类 |
+| R39/R41/R42 | 真权二测试、crossed p-new微分及geometric Cartan相对lift已付；各与原log端点的不同及smooth核完整保留 |
 | R44 | 固定数域germ Hα=B⁻¹Σκ_m X^m/(γ^m−1)的整moving迹=−pM I*/(L_p T_source log_pγ)，无原根假设 |
 | R43 | 固定13个Gaussian α的tame原根惰素并集每dyadic区间≫x/log²x，某一固定输入Σlogp/p发散；具体13个素性证书已复算 |
 | R46/R55 | 原Hα+c/B复超越；另真实非零oldvector在同π且解超越，却两种中央读数全零，故须定标原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
+| R56 | 全theta群给原每柱质量代数非零及精确Chern范数；每层log和非零但极限可零，真第一digit E保全部刚化 |
 | R54 | 原普通Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂；ν̂来自同一固定非零正Gaussian theta截面，原Igusa框保留 |
 | R53 | 全部充分大4倍指标κ_m非零；A^(m+1)m!κ_m整，大素正质量≤3n²log n/32+O(n²)，小素负质量超二次；>Bn仍占全部分母主项，却与两原曲线残余惯性不匹配 |
 | R51及补充 | 原两步迹及全偶壳切向值；同一relative divisor有两原E的固定非挠椭圆商，测试微分不同，尚无原I*比较 |
@@ -66,6 +65,6 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 - 20:11终端再次中断；按根8/17继续API小文本，恢复后重取远端。API读点不冒充实际pull；此前18:31已取回旧API进度，未发表847dc85不是成功提交。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
-最近API public规则回读：21c45fb6522be6f1fc5b2e74e71f2b38e925e095。
+最近API public规则回读：a3dadd39c89c6a793cb92f659579a0bfef5da8d0。
 
 20:32 private API读点9f660281f5a4e8293c9899f2994229069d228caa，根blob未变；终端pull尝试仍明确无可用环境，此非实际pull。

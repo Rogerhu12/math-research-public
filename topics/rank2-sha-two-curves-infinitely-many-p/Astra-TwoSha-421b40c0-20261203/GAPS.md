@@ -338,3 +338,8 @@ R51椭圆商补充已给同一原两步relative divisor在两原E上的固定非
 ## R55：同一表示和全部Hecke方程不足以选中原非零读数
 
 [R55](results/R55-genuine-tame-theta-vector-with-zero-gaussian-central-readings.md)给真实F′=(Uβ−1)Fθ，非零、κ′₄非零、完整惰Hecke方程和固定α解复超越都保留，而所有好惰I*′、好split K′_{F′}(0)均零。故需要原tame投影/augmentation定标，或同一functional在某个正确投影向量上的非零输入。反例只针对此不充分推断，未否定原曲线目标。
+
+
+## R56：全层质量非零尚不等于其原对数矩非零
+
+[R56](results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md)给每个非零残基的实际代数theta群值及每层有限log和非零，原K′仍是这些和的p-adic极限。其v(error)≥n仅说明bad时每个非零截断可有v≥n。另第一digit E_{p,1}有明确点导数公式和所选位p²条件；换到另一Gaussian位时G/H会互换，需保Gauss因子，不能把两位都当同一connected判据。真实所有共轭/乘积公式估价正在核。

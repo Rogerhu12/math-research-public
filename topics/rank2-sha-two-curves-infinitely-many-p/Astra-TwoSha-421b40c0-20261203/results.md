@@ -290,3 +290,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R55：同一表示的真实非零向量可有全部中央零读数
 
 [R55完整证明](results/R55-genuine-tame-theta-vector-with-zero-gaussian-central-readings.md)。取另固定Gaussian β，真实oldvector F′=(Uβ−1)Fθ非零，κ′_m=(δ^m−1)κ_m且κ′₄≠0；完整fine mark/β-kernel及Frob均传递。它在每个大惰p有实际I*′=0，在每个大split p有实际signed Mellin K′_{F′}(0)=0；对不同辅助α，其固定Hα,F′+c/B仍由R46严格复超越，惰完整Hecke迹为零。此F′不是原曲线的指定signed根；反例排除只靠同一π、超越及全Hecke方程作非消失推断。
+
+
+## R56：原普通测度的全theta群柱质量
+
+[R56完整证明](results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md)。同一固定Ψ=σ^mR给真代数有理f_n=Ψ(barπⁿZ)/Ψ(πⁿZ)；两pullback automorphy和刚化完全相同。connected/étale两个theta群以完整1/pⁿ Fourier idempotents给实际S_a(O)=ν̂(a+pⁿZ_p)，且S_a=barπ^-n T_{h_a}[πⁿ]*s。所有非零残基质量在全部充分大全ray p和全部深度均代数非零；复范数≤C/p^(n/2)。每一真实有限log截断由Baker–Brumer非零，但误差≥n允许极限为零。另代数第一digit E_{p,1}=Σ[a]^-1S′_a(O)保原frame，v(E)=1 iff原K′单位；bad迫p²|E，未证无穷p不整除。

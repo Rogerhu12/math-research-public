@@ -127,3 +127,6 @@ R51补充已得同一relative divisor的真实两原曲线固定非挠商点。�
 
 
 R55真实oldvector反例已付。下一步核完整tame toric投影的增广定标及一个真实非零读数；在sameπ任意向量上非零/超越本身不足。R56实际theta group及第一digit正根核，同时精算opposite Gaussian位，不把其étale Fourier测试当connected原判据。
+
+
+R56实际全柱及有限log测试已付；优先推进一般split p的有限tame相位、所有共轭与opposite Gaussian位的精确Gauss估价，再比较两曲线共同bad。单层BB非零与Chern复上界不提供无限层p-adic下界。

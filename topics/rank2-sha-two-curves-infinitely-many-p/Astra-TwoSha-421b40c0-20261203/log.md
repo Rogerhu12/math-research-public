@@ -276,3 +276,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 20:43 台北：R55真向量反例
 
 根全审5a107ca13028b68267d179c74e1582efbe62669c，核Gaussian slash归一、扩大fine level、原首odd节点的真实β作用、ST测度pushforward、原Kθ(0)=0与不同α处球面严格正谱。F′非零与全部中央读数零同时成立，未把新的向量读数赋予原usual Selmer。R51椭圆商实际0a8914f82e4da3e7ada47b252aaccfd91b9e31bd，#17评论7378644529；R53残余评论7378644193。20:43终端再试仍无可用环境，继续API发表与推导。
+
+
+## 2026-12-03 20:47 台北：R56实际theta群与有限精度
+
+根全审6f0f1f769aa6ca907b6c765376520c982fe38edb：核σ quasi-period、奇norm division polynomial的sign、两pullback完全相同j、真实G/H descent及Weil commutator、完整1/N正交投影、torsion处实际Amice继续、刚化标量及零除子。重算全复Chern范数、Baker–Brumer单个大素系数、log截断误差、原dZ点导数E及modp²式。补明hat s在全盘指真实有界继续，不能把log torsion代回外层Taylor。R55实际fa9b7367b7f4f51f46081ac872fd7bbb4d543b3d，未改变任何原Selmer条件。
