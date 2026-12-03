@@ -115,13 +115,13 @@ def correct(a,folder,rec,y,row,solver,retained,q,native_zero,pre):
             for start in range(0,len(st),96):
                 sl=slice(start,min(start+96,len(st)))
                 inv[sl]+=scale*np.outer(st[sl],st)-(np.outer(st[sl],b)+np.outer(b[sl],st))/sy
-            for first in range(0,len(st),96):
-                i=slice(first,min(first+96,len(st)))
-                for second in range(first,len(st),96):
-                    j=slice(second,min(second+96,len(st)))
-                    same=.5*(inv[i,j]+inv[j,i].T)
-                    inv[i,j]=same
-                    if second!=first:inv[j,i]=same.T
+            for row0 in range(0,len(st),96):
+                row_slice=slice(row0,min(row0+96,len(st)))
+                for col0 in range(row0,len(st),96):
+                    col_slice=slice(col0,min(col0+96,len(st)))
+                    same=.5*(inv[row_slice,col_slice]+inv[col_slice,row_slice].T)
+                    inv[row_slice,col_slice]=same
+                    if col0!=row0:inv[col_slice,row_slice]=same.T
         rec['history'][-1]['accepted_step']=float(t)
         x,E,g=z,val,new
     if pre is not None and radial.digest(x)==pre['identity']:
