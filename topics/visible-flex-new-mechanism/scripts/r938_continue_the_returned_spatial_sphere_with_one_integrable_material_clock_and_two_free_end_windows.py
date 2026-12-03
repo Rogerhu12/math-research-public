@@ -83,7 +83,7 @@ def reports(groups,fields,m):
             for g,J in zip(groups,fields,strict=True)]
 
 
-def chart_trial(groups,fields,m,clock,c,muopt,v,doc):
+def chart_trial(groups,fields,m,clock,c,muopt,v,doc,save):
     raw,t,u,station,_=paid.direct.work(groups,fields,paid.Frozen(m),muopt,paid.prior.interest(v,m.a,m.b))
     profiles=ac.ring_profiles(groups,fields)
     detail=np.array([[t0,lo,hi,p,(hi**2-lo**2)/(hi**2+lo**2)] for t0,(lo,hi,p) in sorted(profiles.items())])
@@ -91,13 +91,13 @@ def chart_trial(groups,fields,m,clock,c,muopt,v,doc):
     doc['fixed_leaf_speed_from_every_layout']=dict(peak=detail[j].tolist(),columns=['t','Smin','Smax','P','epsilon'])
     records=[]
     for target in muopt['clock_targets']:
-        sub=dict(target=target);doc['clock_cone_solves'].append(sub)
+        sub=dict(target=target);doc['clock_cone_solves'].append(sub);save()
         try:
             sites=ac.conic_rows(clock,raw,t,u,profiles,target,muopt['strict_radial_margin'])
             d,history=ac.angular_step(clock,sites,c,muopt)
         except ValueError as err:
-            sub['unavailable']=str(err);continue
-        sub['exchange']=history
+            sub['unavailable']=str(err);save();continue
+        sub['exchange']=history;save()
         sub['physical_epsilon_range']=[float(sites['local_epsilon'].min()),float(sites['local_epsilon'].max())]
         for f in muopt['clock_fractions']:
             cc=(1-f)*c+f*d
@@ -176,13 +176,39 @@ def main():
                 raise ValueError('Changed donor knots or the two original end windows')
             if h['left']!=m.a or h['right']!=m.b or h['reach']!=m.radius or h['ball']!=m.R:
                 raise ValueError('Changed donor physical interval or bounded controls')
-            donor=paid.core.Donor(m,h['controls'].copy())
+            anchor_controls=h['controls'].copy()
+            donor=paid.core.Donor(m,anchor_controls)
         p=cfg['perspective'];f=o.input/'perspective';receipt=json.loads(paid.digest(f,p['summary']).read_bytes())
-        if receipt['status']!='complete' or receipt['final_state']!=p['state'] or receipt['final']['files']!=p['maps']:
-            raise ValueError('Different final perspective state')
-        with np.load(paid.digest(f,p['state']),allow_pickle=False) as h:
-            if not np.array_equal(h['C_anchor'],donor.C):raise ValueError('Different Cartesian anchor')
-            y=np.r_[h['spatial_weights'],h['donor_weights']]
+        if receipt['status']!=p['status'] or receipt['accepted']!=0 or len(receipt['steps'])!=p['recorded_steps']:
+            raise ValueError('Different interrupted perspective experiment')
+        if any(step.get('plan') or step.get('accepted') is not None for step in receipt['steps']):
+            raise ValueError('A later recorded spatial direction requires recovery')
+        seeds=receipt['seeds']
+        if [z['state'] for z in seeds]!=p['seed_manifest']:
+            raise ValueError('Different archived seed controls')
+        best=receipt['zero_parent']['actual_merit'];selected=-1
+        for i,rec in enumerate(seeds):
+            if 'metrics' not in rec:
+                if 'failed' not in rec:raise ValueError('Candidate has no paid physical assessment')
+                continue
+            observed=rec['metrics']
+            if observed['actual_merit']<best and observed['k'][0]<=receipt['zero_parent']['k'][0]:
+                best=observed['actual_merit'];selected=i
+        if selected!=p['selected_seed'] or selected!=receipt['selected_physical_seed']:
+            raise ValueError('Archived selection disagrees with the actual merit and curvature comparisons')
+        if selected<0:
+            if p['state']!=parent_net['state']:raise ValueError('Different unchanged spatial net')
+            y=donor.start(anchor_controls);baseline=receipt['zero_parent']
+        else:
+            if p['state']!=seeds[selected]['state']:raise ValueError('Different selected seed')
+            with np.load(paid.digest(f,p['state']),allow_pickle=False) as h:
+                if not np.array_equal(h['C_anchor'],donor.C) or h['left']!=m.a or h['right']!=m.b:
+                    raise ValueError('Different selected spatial definition')
+                y=np.r_[h['spatial_weights'],h['donor_weights']]
+            baseline=seeds[selected]['metrics']
+        doc['parent_identity']=dict(run=p['run'],job=p['job'],summary=p['summary'],state=p['state'],
+            selected_seed=selected,recorded_steps=len(receipt['steps']),accepted=receipt['accepted'])
+        save()
         gates=spatial.Collar(m,opt);clock=ac.AngularClock(m,opt['angle_degree'],opt['angle_cells'])
         doc['physical_windows']=[w.tolist() for w in gates.widths]
         doc['whole_D_bound']=receipt['continuous_D']
@@ -196,18 +222,26 @@ def main():
         if 2*rr>Fraction(receipt['continuous_D']):raise ValueError('New collar would exceed the proved ball')
         disks=[gates.parents(g,disk,opt['pole_time']) for g in groups]
         c=np.zeros(clock.n);mu=np.zeros(gates.n);v,fields=physical(clock,c,gates,donor,y,mu,groups,disks,disk,cfg)
-        sample_errors=[]
-        for ref,J,g in zip(p['maps'],fields,groups,strict=True):
-            with np.load(paid.digest(f,ref),allow_pickle=False) as h:
-                if not np.array_equal(h['t'],g.t) or not np.array_equal(h['material_theta'],g.th):
-                    raise ValueError('Different perspective material sample')
-                sample_errors.append([float(np.max(abs(val-h[k]))) for val,k in zip(J,cart.FIELDS,strict=True)])
-        if np.max(sample_errors)>3e-9 or any(abs(v[k][0]-receipt['final'][k][0])>5e-8 for k in ('common','phase','k','flow','D_sample_lower')):
-            raise ValueError('Continuous position did not recover the five final layouts')
+        old_boundaries=[m.boundary(g,disk,opt['pole_time']) for g in groups]
+        old_fields=donor.maps(y,groups,old_boundaries)
+        sample_errors=[[float(np.max(np.abs(J[j]-K[j]))) for j in range(6)]
+                       for J,K in zip(fields,old_fields,strict=True)]
+        if selected<0:
+            # This winner already has independent physical tables from the completed bounded-net run.
+            for i,(ref,J,g) in enumerate(zip(parent_net['maps'],fields,groups,strict=True)):
+                with np.load(paid.digest(bf,ref),allow_pickle=False) as h:
+                    if not np.array_equal(h['t'],g.t) or not np.array_equal(h['material_theta'],g.th):
+                        raise ValueError('Different retained bounded material sample')
+                    sample_errors[i]=[max(e,float(np.max(np.abs(val-h[k]))))
+                                      for e,val,k in zip(sample_errors[i],J,cart.FIELDS,strict=True)]
+        del old_fields,old_boundaries
+        if np.max(sample_errors)>3e-9 or any(abs(v[k][0]-baseline[k][0])>5e-8 for k in ('common','phase','k','flow','D_sample_lower')):
+            raise ValueError('Inherited five-layout position or returned objective changed')
         doc['old_fields_replay']=sample_errors;doc['parent_metrics']=v
+        doc['restored_state']=state(out,'restored-selected-perspective-state',y,mu,c,clock,gates);save()
         doc['parent_circulation']=reports(groups,fields,m)
         doc['parent_separated_curvature']=signed_shapes(groups,fields,disks,clock,c,gates,mu,donor,y);save()
-        seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc)
+        seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc,save)
         chosen=None
         for target,frac,cc,cert in seeds:
             w,_=physical(clock,cc,gates,donor,y,mu,groups,disks,disk,cfg)
