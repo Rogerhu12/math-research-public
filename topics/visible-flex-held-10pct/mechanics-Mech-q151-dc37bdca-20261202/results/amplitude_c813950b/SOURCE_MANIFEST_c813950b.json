@@ -9,8 +9,8 @@
   "accepted_new_results": [],
   "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
   "private_latest_actual_pull": "a1c1b183694e22e21a06bc43b88c1b77f321f3f9",
-  "public_latest_actual_pull": "d15e77459bc7db0c434ffeaee215260d7dc31c8a",
-  "root_readme_checked_utc": "2026-12-03T01:22:15.426853Z",
+  "public_latest_actual_pull": "95df7cfb8fdde07fa371d4b9180800607826ae04",
+  "root_readme_checked_utc": "2026-12-03T01:43:56.254166+00:00",
   "final_control": {
     "body_frame": "polar_caps",
     "gauge_n_angle": 1024,
@@ -319,7 +319,7 @@
     "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json"
   },
   "private_latest_actual_pull_utc": "2026-12-03T01:22:05.755196Z",
-  "public_latest_actual_pull_utc": "2026-12-03T01:22:15.426853Z",
+  "public_latest_actual_pull_utc": "2026-12-03T01:43:56.254166+00:00",
   "public_subsequent_actual_pull_checks": [
     {
       "utc": "2026-12-02T19:04:40Z",
@@ -356,6 +356,12 @@
       "root_readme_changed": false,
       "topic_readme_changed": false,
       "scope": "Actual terminal pull after restoration and filtered sparse clone; private actual pull separately recorded."
+    },
+    {
+      "utc": "2026-12-03T01:43:56.254166+00:00",
+      "head": "95df7cfb8fdde07fa371d4b9180800607826ae04",
+      "root_readme_changed": false,
+      "scope": "Actual pull/rebase immediately before the unique fine b81 request push. Twenty-six total attempts across the documentation and fine-request integrations; all non-fast-forward rejections followed by pull/rebase."
     }
   ],
   "saved_field_readback": {
@@ -705,7 +711,7 @@
       "status": "C fails 2%; U and torque fail 1%; full trajectory convergence unresolved.",
       "same_actual_axis_identity": true
     },
-    "status": "Two H150/.6 first segments sealed through 45.46875 degrees. Coarse unique b81 successor created; full cycle, spatial, angle-step and strain-peak gates remain unresolved.",
+    "status": "Both actual H150/.6 eight-state first segments are sealed. Unique coarse and fine b81 successor runs are47008393513 and47014025382; creation or queuing is not a new equilibrium result. Full spatial, angle-step and forward/reverse convergence remain unresolved.",
     "successor_runs": [
       {
         "run_id": 47008393513,
@@ -716,6 +722,28 @@
         "level": "P-F24-L12x16",
         "event": "push",
         "uniqueness": "Exactly one run for the launch head was observed; no duplicate request issued."
+      },
+      {
+        "run_id": 47014025382,
+        "source_ref": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+        "launch_commit": "27499e63d6db2b96f5a1503ef340aec5804f4f6e",
+        "parent_run": 46949320372,
+        "case_id": "H150-h060",
+        "level": "P-F24-L24x32",
+        "event": "push",
+        "observed_status": "queued; no successor equilibrium claimed",
+        "request": {
+          "path": "parameters/amplitude_native_cycle_H150h060_L24_from_46949320372_b81_request_c813950b.json",
+          "bytes": 2613,
+          "sha256": "51fd24a395ee267c55532c4279aacd7b71b7ebc1a99c0bdd03224ad4a316bc1a",
+          "git_blob": "fefd3661050738f283cc1817a458de8a02341eed"
+        },
+        "migration": {
+          "path": "parameters/amplitude_native_cycle_H150h060_L24_from_46949320372_b81_migration_c813950b.json",
+          "bytes": 6028,
+          "sha256": "0c94dba619aed547f552227cff01840658fa57427be2a096d136f219d989ca8f",
+          "git_blob": "c14a67c6dfebd22f226ca9bcb52fde12ab2113b4"
+        }
       }
     ],
     "fine_first_seal": {
@@ -727,7 +755,26 @@
       "accepted_count": 8,
       "sealed_members": 24,
       "last_angle_deg": 45.46875,
-      "local_download": "Official ZIP downloaded after executor restoration and whole-archive SHA256 matched; internal verification and successor launch separately recorded."
+      "local_download": "Second-machine official ZIP and all 24 sealed member hashes verified; all eight finite2254-coefficient accepted NPY fields, exact parent chain, native KKT, fixed-ray inertia, proper frame and six gauge ranks checked. Frozen b81 migration generator reproduced the pre-reviewed manifest bytes."
+    },
+    "first_eight_spatial_pair": {
+      "csv": {
+        "path": "results/amplitude_c813950b/native_h060_first_sealed_pair/adjacent.csv",
+        "bytes": 14348,
+        "sha256": "409dba959552483b4c00aa68d49b0928dbb89ec5d239c9ad4511a1f991e7b3f0",
+        "git_blob": "4a5b5831238b113dee45cb71001b6188cba7b761"
+      },
+      "source_manifest": {
+        "path": "results/amplitude_c813950b/native_h060_first_sealed_pair/sources.json",
+        "bytes": 11991,
+        "sha256": "72e3dd17a6aed705830be82c92cfad1b96d477d12ea43f0a133f9813b3e236fc",
+        "git_blob": "3364f076f90abc8929f08faec22d4a7d6da08dec"
+      },
+      "pairs": 8,
+      "joint_U_C_T_pass": 0,
+      "joint_fail": 7,
+      "joint_unresolved": 1,
+      "scope": "Natural zero-energy/zero-torque entry is not a relative-convergence pass. Active zero amplitude and zero torque at45.46875 degrees are not silently passed either."
     }
   },
   "private_root_readme_checked_utc": "2026-12-03T01:22:05.755196Z",
@@ -1378,8 +1425,6 @@
     },
     "independent_summary_comparison": "50 summary items agree between actual V8 and actual Python calculation within 1e-10."
   },
-  "latest_report_update": "56f69647cf4d040ad530d0e133c9436726364de4",
-  "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
   "root_rule_observation_time_scope": "Actual local pulls since executor restoration, separate from outage-era API observations. Public root 7995ed48..., private root ed9da425..., topic README 97184886... are unchanged.",
   "original_cap_rule_portability": {
     "helper_commit": "cfeb4f8f840d78ddf96a64fa329e892b600c1cb5",
@@ -1476,7 +1521,7 @@
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-03T01:27:32.668312+00:00",
+  "updated_utc": "2026-12-03T01:47:31.589253+00:00",
   "parent_manifest": "SOURCE_MANIFEST.json",
   "git_delivery": {
     "checkpoint_branch": "Mech-q151-c813950b-20261202-checkpoint01",
@@ -1487,7 +1532,9 @@
     "pre_outage_checkpoint": "79b401abb958a0c41ca0d04dcca499bd1ed171fc",
     "report_recovery_commit": "56f69647cf4d040ad530d0e133c9436726364de4",
     "cycle_request_recovery_commit": "bb22d35119d5614e5618cad7587ee9d325d4c61b",
-    "main_integration_commit": "320e2a72ca511e84e40a4937e6781a2ad090e92e"
+    "main_integration_commit": "320e2a72ca511e84e40a4937e6781a2ad090e92e",
+    "main_reproduction_recovery_commit": "78085bcd7d40bf0c4bde79e31fb4b3a4bd675741",
+    "main_fine_native_successor_launch": "27499e63d6db2b96f5a1503ef340aec5804f4f6e"
   },
   "api_recovery": {
     "exhausted_core_quota": 5000,
@@ -1605,10 +1652,9 @@
   },
   "latest_report_file": {
     "path": "REPORT.md",
-    "git_blob": "031a7caeaf36c16c785ba4f6b327ff1b6ee16549",
-    "sha256": "dd5007ccbddf24c6aa3c5287fb9e3903ed1c20eae4a9cfacd6ae85e74e47f447",
-    "bytes": 98146,
-    "scope": "Current-main prefix followed by the exact recovered 4868-byte section 11.7; all previous accepted numerical sections retained."
+    "bytes": 98963,
+    "sha256": "a4fc3dfce5b81f77c74b72cc13c0ce4189609846c1e309526902f693674e1ca0",
+    "git_blob": "a6c254831b3a6985d7027ff4e15c7bfa84368f65"
   },
   "metric_RMS_bounds": {
     "source_commit": "584e480962204371cc1497c22ddfd8aaadce2dff",
@@ -1647,14 +1693,92 @@
   },
   "latest_reproduction_file": {
     "path": "REPRODUCE.md",
-    "bytes": 91328,
-    "sha256": "609d4e7c1e2bbb15a1c528247db174659310acedb26aa0b4293cc5b70da7209f",
-    "git_blob": "ba9f06539f7f650c09509f9d573ebc9529c9bd5c"
+    "bytes": 91598,
+    "sha256": "d3bd98b50add18c49bc5255ab7cdce634ef76aa8f29fc7770055a050bb690ce0",
+    "git_blob": "6fd7f9e0e663aa72ec5763d9c5230808a3ef25c0"
   },
   "native_continuation_reproduction_note": {
     "path": "notes/AMPLITUDE_NATIVE_CONTINUATION_REPRO_c813950b.md",
     "bytes": 10452,
     "sha256": "358d1b96d91aed86b9c37913f94d0b1461e61f89261ff9f6d7338033d32cf6d8",
     "git_blob": "84c883d5b126b6e320fece5cb57911113be3970d"
-  }
+  },
+  "relaxed_thickness_comparison": {
+    "analysis_run": "local-c813950b-20261203-relaxed-scaling",
+    "physical_solves": 0,
+    "arrays_opened": 0,
+    "pair_count": 26,
+    "both_saved_field_comparisons_pass": 26,
+    "physical_acceptance": "none; scalar comparisons and constitutive identities do not establish global minimization or spatial convergence",
+    "files": [
+      {
+        "path": "scripts/amplitude_relaxed_scaling_c813950b.py",
+        "bytes": 8671,
+        "sha256": "5a55e58df6027f8fca69a7b5afd88afe83e9ed01890599d37eebfd0ff1f97415",
+        "git_blob": "925e90a6672faaf0cf5aff3ff83cd5c5f0686884"
+      },
+      {
+        "path": "parameters/amplitude_relaxed_scaling_h010_h060_a30_c813950b.json",
+        "bytes": 1394,
+        "sha256": "db8ea76449373ec1cc0a2147c0d30566decc80e3ffd075d555ab442b4d389ed1",
+        "git_blob": "9fe87148600124497ec4b8bb1225fa62b5f294fa"
+      },
+      {
+        "path": "notes/AMPLITUDE_RELAXED_SCALING_c813950b.md",
+        "bytes": 4713,
+        "sha256": "965f705d556311876d50551c94e9b66c2f8edfc190d6e3cc0da4ef6c916f2a16",
+        "git_blob": "314fc3921b0461a5858ff4f99f5d0fde9dddac0d"
+      },
+      {
+        "path": "results/amplitude_c813950b/relaxed_scaling_h010_h060_a30/comparison.json",
+        "bytes": 3088,
+        "sha256": "e49a4907cb32ef58d8abb39cf83483d8994aacce0ab156d1fab7c313f4b142fc",
+        "git_blob": "4f386f0a761cf26477a2cd9dc428b9ea26eece30"
+      },
+      {
+        "path": "results/amplitude_c813950b/relaxed_scaling_h010_h060_a30/paired_fields.csv",
+        "bytes": 27023,
+        "sha256": "07f6dd9849daa41970641d2d0a28deadc018ac619c6bbac669c963a69080749b",
+        "git_blob": "6dcad0ae569465f4600ca0d5f097e86f3bf3c390"
+      }
+    ]
+  },
+  "saved_meridian_detail": {
+    "source_commit_before_integration": "eac3cdbfce09f1e9b2df11ed52d31901208646fc",
+    "result": {
+      "path": "results/amplitude_c813950b/saved_meridian_detail_c813950b.json",
+      "bytes": 5923,
+      "sha256": "d4e696968f7ca42c424eaf64065ff2fb5d089a0d721776c4c5756723b514e793",
+      "git_blob": "adee9848979a1579b1ce37afbfdfcaec1c23c42c"
+    },
+    "script": {
+      "path": "scripts/check_saved_meridian_detail_c813950b.py",
+      "bytes": 6990,
+      "sha256": "1073335fc1a3bcffa4acb78a4610559ee9b487dc8a2a35773ee47d95a6e6f84a",
+      "git_blob": "ff15b33da5242d5b7ead35f8d0a27879bcab8b40"
+    },
+    "physical_solves": 0,
+    "scope": "Eight saved L24 fields, low-memory position fits with fixed polar/enrichment fields. Uniform dt du weight and unequal removed-knot counts; neither energy nor critical-thickness error estimate."
+  },
+  "fixed_batch_coverage": {
+    "observed_utc": "2026-12-03T01:37:10Z",
+    "source_run": 46932471762,
+    "fixed_jobs": 60,
+    "fixed_success": 8,
+    "fixed_running": 5,
+    "fixed_queued": 47,
+    "case_pairs": 30,
+    "complete_both_level_cases": 4,
+    "receipt": {
+      "path": "results/amplitude_c813950b/status/fixed_matrix_46932471762_20261203T0137Z.csv",
+      "bytes": 9171,
+      "sha256": "c73f5132c445b420c785267b893ff1b64879d1dde24632cbf3cdfa8b303c7147",
+      "git_blob": "55d96c26346f3cbd7507b7b8edd3f0513091b887"
+    },
+    "scope": "Immutable job-state snapshot; later completions are not backfilled into this observation. Legacy compact-predecessor cycles are kept separate from the twelve native histories."
+  },
+  "previous_report_update_commit": "56f69647cf4d040ad530d0e133c9436726364de4",
+  "current_report_revision_selection": "Use latest_report_file at the same Git revision as this manifest; exact content SHA256 and Git blob are recorded, avoiding self-referential commit hashes.",
+  "previous_reproduction_update_commit": "78085bcd7d40bf0c4bde79e31fb4b3a4bd675741",
+  "current_reproduction_revision_selection": "Use latest_reproduction_file at the same Git revision as this manifest; exact content SHA256 and Git blob are recorded, avoiding self-referential commit hashes."
 }

@@ -1,0 +1,83 @@
+{
+  "schema": "q151.saved-field-thickness-comparison-result.v1",
+  "script_sha256": "5a55e58df6027f8fca69a7b5afd88afe83e9ed01890599d37eebfd0ff1f97415",
+  "parameter_sha256": "db8ea76449373ec1cc0a2147c0d30566decc80e3ffd075d555ab442b4d389ed1",
+  "input_files": [
+    {
+      "path": "results/amplitude_c813950b/official_h010_h060_alpha30_L24x32_normalized.csv",
+      "sha256": "587edcf656b5536914b0332709cc1a02c289d981351660cc680b65e5ab7d55ff"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_A.json",
+      "sha256": "b8caa122106c7da7e8bf02c353e2a00bab98179148b2a372eb9a9847537feadc",
+      "case": "H150-h010",
+      "direction": "A"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_B.json",
+      "sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63",
+      "case": "H150-h010",
+      "direction": "B"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+      "case": "H150-h060",
+      "direction": "A"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334",
+      "case": "H150-h060",
+      "direction": "B"
+    }
+  ],
+  "physical_solves": 0,
+  "arrays_opened": 0,
+  "analytic_checks": {
+    "fixed_field_exponents": [
+      1.0,
+      2.9999999999999996
+    ],
+    "exact_relaxed_example_absolute_defects_J": [
+      8.673617379884035e-19,
+      7.632783294297951e-17
+    ]
+  },
+  "pairs": 26,
+  "mutually_competing_fields_pass": 26,
+  "gates": {
+    "spatial": "unresolved",
+    "global_minimum": "not established",
+    "convergence_acceptance": "none; algebraic identities and saved-field comparisons only"
+  },
+  "interpretation": "M=Um/h, D=Ub/h^3. Each actual field is reweighted to the other thickness. Nonnegative competitor-minus-own energy is a necessary two-field test, not a global minimization proof. Effective exponents describe two independently relaxed saved fields; they are not fixed-field constitutive powers.",
+  "ranges": {
+    "membrane_effective_exponent": [
+      2.7724563533476436,
+      4.7817947067490705
+    ],
+    "bending_effective_exponent": [
+      2.9729821365246174,
+      2.9764421063030357
+    ],
+    "total_effective_exponent": [
+      2.9701273113219053,
+      2.9873766870166816
+    ],
+    "thin_own_field_advantage_J": [
+      0.00011798428516077267,
+      0.00018091581095058107
+    ],
+    "thick_own_field_advantage_J": [
+      0.0008230356031966174,
+      0.0012715165571798304
+    ],
+    "amplitude_difference_mm": [
+      0.0,
+      3.552713678800501e-15
+    ]
+  },
+  "maximum_identity_defect_J": 7.37257477290143e-18,
+  "output_csv_sha256": "07f6dd9849daa41970641d2d0a28deadc018ac619c6bbac669c963a69080749b"
+}

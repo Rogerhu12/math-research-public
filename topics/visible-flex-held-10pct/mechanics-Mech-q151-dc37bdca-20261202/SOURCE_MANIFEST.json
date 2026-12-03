@@ -420,16 +420,16 @@
         "path": "results/amplitude_c813950b/SOURCE_MANIFEST_c813950b.json",
         "initial_commit": "59cd2237758a1abe656c65e2764c5c4532b4550e",
         "previous_commit": "9e2c151374fca7d2d1bde55a386ac239d78fd659",
-        "git_blob": "f137566e23be4a29d6cd954c3413947fbb384918",
-        "sha256": "b92df50b7aeaf2c47967298f70b1355c9b16f226fd2299fbd89dc10834c2dfe5",
-        "updated_utc": "2026-12-03T01:27:32.668312+00:00",
+        "git_blob": "34c9a1a123714d3dabc5b33525b08706d4337958",
+        "sha256": "ceab8293bc150db294493feb2f5a5159a85deafa1891d0a28cf1c7f39f402731",
+        "updated_utc": "2026-12-03T01:47:31.589253+00:00",
         "revision_selection": "Read at the same Git revision as this index; blob and SHA identify exact content.",
         "contents": "Complete run/source/gate and recovery provenance, including actual restored-executor pulls, terminal ZIP verification, L48 result, native seal, and new independent continuation requests.",
-        "bytes": 84706
+        "bytes": 91052
       },
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
-      "public_latest_actual_pull": "d15e77459bc7db0c434ffeaee215260d7dc31c8a",
-      "public_latest_actual_pull_utc": "2026-12-03T01:22:15.426853Z",
+      "public_latest_actual_pull": "95df7cfb8fdde07fa371d4b9180800607826ae04",
+      "public_latest_actual_pull_utc": "2026-12-03T01:43:56.254166+00:00",
       "private_latest_actual_pull": "a1c1b183694e22e21a06bc43b88c1b77f321f3f9",
       "private_latest_actual_pull_utc": "2026-12-03T01:22:05.755196Z",
       "rule_observation": {
@@ -469,12 +469,13 @@
         ],
         "confirmed_first_segment_runs": 12,
         "protocol": "Each accepted predecessor is native stationary and stable for the orientation ray, with exact saved-state parent hashes and a shared 180-degree turning state.",
-        "status": "Two H150/.6 first segments sealed through 45.46875 degrees. Coarse unique b81 successor created; full cycle, spatial, angle-step and strain-peak gates remain unresolved.",
+        "status": "Both actual H150/.6 eight-state first segments are sealed. Unique coarse and fine b81 successor runs are47008393513 and47014025382; creation or queuing is not a new equilibrium result. Full spatial, angle-step and forward/reverse convergence remain unresolved.",
         "next_segment_source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
-        "status_note": "Coarse b81 successor is actual unique push run47008393513; the fine first segment is now truly sealed. A fine request has not yet been activated by this revision.",
+        "status_note": "Both unique requests are now on main. Fine original ZIP and all24 members were independently re-read before its request; neither queued successor is reported as a completed physical continuation.",
         "sealed_first_run": 46948623547,
         "successor_runs": [
-          47008393513
+          47008393513,
+          47014025382
         ]
       },
       "L48_zero_field": {
@@ -494,8 +495,6 @@
         "status": "Original native field readback complete/success at 46973166624; all nine axes match, scalar reproduced exactly. No new equilibrium.",
         "native_receipt_sha256": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24"
       },
-      "latest_report_update": "56f69647cf4d040ad530d0e133c9436726364de4",
-      "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
       "report_detail_archive": {
         "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
         "commit": "4a9c633bfd58867add4dde6bbf69a459f9977fce",
@@ -532,10 +531,9 @@
       },
       "latest_report_file": {
         "path": "REPORT.md",
-        "git_blob": "031a7caeaf36c16c785ba4f6b327ff1b6ee16549",
-        "sha256": "dd5007ccbddf24c6aa3c5287fb9e3903ed1c20eae4a9cfacd6ae85e74e47f447",
-        "bytes": 98146,
-        "scope": "Current-main prefix followed by the exact recovered 4868-byte section 11.7; all previous accepted numerical sections retained."
+        "bytes": 98963,
+        "sha256": "a4fc3dfce5b81f77c74b72cc13c0ce4189609846c1e309526902f693674e1ca0",
+        "git_blob": "a6c254831b3a6985d7027ff4e15c7bfa84368f65"
       },
       "active_refinements": {
         "fold_successor_runs": [
@@ -548,16 +546,33 @@
       },
       "latest_reproduction_file": {
         "path": "REPRODUCE.md",
-        "bytes": 91328,
-        "sha256": "609d4e7c1e2bbb15a1c528247db174659310acedb26aa0b4293cc5b70da7209f",
-        "git_blob": "ba9f06539f7f650c09509f9d573ebc9529c9bd5c"
+        "bytes": 91598,
+        "sha256": "d3bd98b50add18c49bc5255ab7cdce634ef76aa8f29fc7770055a050bb690ce0",
+        "git_blob": "6fd7f9e0e663aa72ec5763d9c5230808a3ef25c0"
       },
       "native_continuation_reproduction_note": {
         "path": "notes/AMPLITUDE_NATIVE_CONTINUATION_REPRO_c813950b.md",
         "bytes": 10452,
         "sha256": "358d1b96d91aed86b9c37913f94d0b1461e61f89261ff9f6d7338033d32cf6d8",
         "git_blob": "84c883d5b126b6e320fece5cb57911113be3970d"
-      }
+      },
+      "relaxed_thickness_comparison": {
+        "note": {
+          "path": "notes/AMPLITUDE_RELAXED_SCALING_c813950b.md",
+          "bytes": 4713,
+          "sha256": "965f705d556311876d50551c94e9b66c2f8edfc190d6e3cc0da4ef6c916f2a16",
+          "git_blob": "314fc3921b0461a5858ff4f99f5d0fde9dddac0d"
+        },
+        "receipt": {
+          "path": "results/amplitude_c813950b/relaxed_scaling_h010_h060_a30/comparison.json",
+          "bytes": 3088,
+          "sha256": "e49a4907cb32ef58d8abb39cf83483d8994aacce0ab156d1fab7c313f4b142fc",
+          "git_blob": "4f386f0a761cf26477a2cd9dc428b9ea26eece30"
+        },
+        "status": "26/26 necessary two-saved-field comparisons pass; spatial and global-minimum claims remain unresolved."
+      },
+      "previous_report_update_commit": "56f69647cf4d040ad530d0e133c9436726364de4",
+      "previous_reproduction_update_commit": "78085bcd7d40bf0c4bde79e31fb4b3a4bd675741"
     },
     {
       "session": "Mech-q151-4f20805d-20261202",

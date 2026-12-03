@@ -1,0 +1,34 @@
+{
+  "schema": "q151.saved-field-thickness-comparison.v1",
+  "expected_pairs": 26,
+  "pair_table": {
+    "path": "results/amplitude_c813950b/official_h010_h060_alpha30_L24x32_normalized.csv",
+    "sha256": "587edcf656b5536914b0332709cc1a02c289d981351660cc680b65e5ab7d55ff"
+  },
+  "receipts": [
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_A.json",
+      "sha256": "b8caa122106c7da7e8bf02c353e2a00bab98179148b2a372eb9a9847537feadc",
+      "case": "H150-h010",
+      "direction": "A"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_B.json",
+      "sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63",
+      "case": "H150-h010",
+      "direction": "B"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_A.json",
+      "sha256": "e3cc617496b4bd3cc965fdf71a6e873d05219848b8f20709d5356347f2cb9bde",
+      "case": "H150-h060",
+      "direction": "A"
+    },
+    {
+      "path": "results/amplitude_c813950b/runs/46932471762/H150-h060-P-F24-L24x32-a30/H150-h060_P-F24-L24x32_a30_from_B.json",
+      "sha256": "cbb48b46d30d734d16d60cc38f7cce36595094aec6730c8d99d8e41508c6d334",
+      "case": "H150-h060",
+      "direction": "B"
+    }
+  ]
+}
