@@ -67,7 +67,7 @@
     },
     {
       "path": "scripts/r938_fit_a_single_static_spindle_bridge_with_an_exactly_transportable_waist_patch.py",
-      "blob": "985d62214a32b9e7e50228f311084f06e9edc774"
+      "blob": "f9ed41125f28fb38e730c697bc32cfab2b1e6e30"
     }
   ],
   "axis_config": "computations/hairpin-three-spindles-full-registered-torsion-20261203.json",
@@ -132,7 +132,7 @@
     "degree-20-phase-3-clamped-physical-disk.npz": "c6dcd7f7c9e1b80862e5a9ef1f08479248b37ef2ad7e9a99f4ffe066518b6fb3",
     "degree-20-phase-4-clamped-physical-disk.npz": "aabff8f7f184b07e675ef066c652c6230c87c7ba56d8fd54f49681f6ffbe8bd6"
   },
-  "scope": "Read five paid physical disks and compare their registered endpoint height windows and shape. Select at most one cap and one height. Fit a single twice clamped position to the finite-waist-angular-plateau inlet with a protected true rotating patch. Signed origin geometry and chord tests are sampled, and a passing finite read is not a proof of whole-surface reach. The original implicit meridian is used if its exact cubic sign gives negative initial curvature. Otherwise a single quartic initial replacement is frozen and the original cap and entire meridian from twice the specified physical width onward are retained.",
+  "scope": "Read five paid physical disks and compare their registered endpoint height windows and shape. Select at most one cap and one height. Fit a single twice clamped position to the finite-waist-angular-plateau inlet with a protected true rotating patch. Signed origin geometry and chord tests are sampled, and a passing finite read is not a proof of whole-surface reach. The original implicit meridian is used if its exact cubic sign gives negative initial curvature. Otherwise a single quartic initial replacement is frozen and the original cap and entire meridian from twice the specified physical width onward are retained. The selected finite disk is the exact coordinate-parity projection of its original radial Bernstein-Fourier position. Read raw and projected maps separately, and the fully unclamped radial/angular projection envelopes.",
   "static": {
     "B": 4,
     "radial": 9,
