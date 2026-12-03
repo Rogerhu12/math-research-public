@@ -22,6 +22,8 @@ R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε�
 
 [R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)已在同一实际p²平面算清每mixed usual群：whole faithful为k^d、rank0；旧finite因子逐个+1，Div原样限制。R1128已用全部旧S的独立rows在任意深度使完整双迹核Sel=0、所有unit mixed norm算子相同；两q轴whole trace Sha=(W/p^b)^d、[t]≈A[p^b]。这些实际群仍容纳原Div，故继续同一无分歧中间域上的完整迹核谱及真正原点norm供体。所需主门仍是真正可除p类的非零原base norm或独立指数上界。
 
+[R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)算出同一无分歧中间域上的整个F=(O/π^p)^{d+2}及pF=F[π]，真实p阶norm可满每unit slope，但split-res^{-1}Div仅M⊕D。现须保原base I及真正Div源；同时继续原点full norm/old Sha exact cap供体和具备混合点的平面。
+
 ## 三、真正横向小高度、原角与固定塔
 
 R1110每个大惰p有Linnik辅助ℓ的原scalar-line单位非p幂。R1111指定增长H_m角色有长轨，多个m不能合并为同一个fullΔ角色。R1112半维筛给无穷双惰p,ℓ、p∥ℓ+1、真Hall height o(p)和多个全阶Δ长轨，尚未指定完整ω末端。R1117两物理log坐标的2(p−1)个转移在Qbar独立，D/J特征0非零；需在可用射线精度内的估值界。R1116未Hall首导的非零密度不能搬进odd Hall迹，后者特征0首导全零。

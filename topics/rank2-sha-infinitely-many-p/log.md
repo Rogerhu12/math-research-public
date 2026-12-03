@@ -68,3 +68,7 @@
 - 2026-12-03 23:17:46 UTC｜根全文核R1127：同一S/M gauge、实skew cochain的两个交换affine involutions、Morgan–Smith原Def3.2 local lift公式、实际different双格；adjacent differences整生成与两处local WC kernels由真实MW rows消去，推出whole norm满和每finite Smith+1。BT已正式发表的Th3.1给所有mixed中心非零。R1126已推f87d14aa2d075b4fc2eeffdc33045fba17e75447（两次nonFF后第三次成功）；私库23:10:57真实pull并核两README无变。新三稿公式统一根README要求的美元符号，无数学变更。
 
 - 2026-12-03 23:27:52 UTC｜根逐核R1128三段：tensor augmentation共同socle的两条H¹短列、−1杀全部H0、q处inertia不变群被n杀与Fr=−q；实际full Sel=0后同一群norm算子恒等；compact Selmer的2+c primitive columns给full WC缺陷。两q轴用真实invariant二层下降排所有residual非平坦块，t每次降p阶与norm binomial精确算kernel，再由同两MW rows同时消所有local point defects，得整个Sha(B)=(W/n)^d和[t]=A[n]。保留原Div，继续mixed点方向与fixed ordinary原读数。
+
+- 2026-12-03 23:35:23 UTC｜根核R1129同一B_*/L上两个轴的整同构、dual框单位比、真实核M与群环N_K−N1−N2+p；T1T2F落M且Σj²=0精确给p=N1+N2。joint cor由真正互补dual res而满，推出whole F每O块长p；再核C_U[p]同域norm构造与preimageDiv恰M⊕D。原目标仍欠Div-source，继续完整old point norm/cap及全向点格。
+
+- 2026-12-04 / Astra-rank2-Sha-e59f2d70：23:38 UTC公开push遭pack-objects signal 9、宿主重置；R1129尚未到远端。已保全六份待交文件和全部可读草稿，在RAM重建tree:0 partial clone，23:48:32真实pull至79ca0106710038a9e96e24199b09ee532630327a，根及课题README均无变，恢复补推。继续原基域whole usual研究。

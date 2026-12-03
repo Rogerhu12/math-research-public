@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1129（已证明）**：[R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)。在R1128同p²平面任意unit mixed L，真U/L trace B_*同时下降两轴；F[π]=X1⊕X2=S，true split kernel=M=k²。T1T2F⊂M、两Ti杀M、Σj²=0给p=N1+N2；actual dual res互补⇒两个cor联合满，故pF=F[π]、F≈(O/π^p)^{d+2}。构造同一C_U[p]对所有unit mixed C_L[p]的满norm；preimageDiv恰M⊕D，不能把finite p-source当divisible。
+
 - **R1128（已证明）**：[R1128：完整双迹核、任意深共范数与两素数轴的整个通常群](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)。在同一真实C_n²中，2与d个independent rows偶块使完整双augmentation usual Sel=0及T1T2 C_U=0；所有unit slopes之N=N1+N2−n、whole mixed群为同一old WC subgroup，有限local defect(W/n)^{d−c}、每finite Smith+b。两q轴还给实际全residual Sel只剩old、whole trace Sha≈C_H[n]≈(W/n)^d、其[t]≈base A[n]；pureDiv时整个t=0。未给sublinear b指数或原base primitive Div norm。
 
 - **R1127（已证明）**：[R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)。在同一真C_p²平面，两原MW Frobenius行定同一gauge X≈base whole Sha[p]；实际Heisenberg cochains可令每mixed首阶CT非退化，故whole faithful Sha=k^d、rank0，正式BT rank-zero converse给中心非零。对每个同域L，res单、Div恰旧Div、norm满、p·Sha(E/L)=resA；真实adjacent difference像是D的对应CT正交，finite Smith每个指数恰+1，无新长度1因子。仍允许原Div非零，不把不同mixed正交像当同一范数。

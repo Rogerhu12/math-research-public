@@ -190,3 +190,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 完整双迹核已为零，原Div仍在实际整群中
 
 [R1128：完整双迹核、任意深共范数与两素数轴的整个通常群](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)排除了把pure有理分解与完整双augmentation混同的疑点；实际整cross已Sel=0。全深mixed共像仍是旧WC群，包含Div；两q轴whole trace Sha=(W/p^b)^d可实际达到指数p^b，故不能作为R1126所需小于2b/3的独立上界。接续的真实无分歧中间域和原点norm构造必须产生同一原base的可除p-source，有限p-source或换target不够。
+
+## 同一无分歧中间域已算出整谱
+
+[R1129：同一无分歧迹核的whole Sha每块恰π^p](results/R1129-the-common-unramified-trace-kernel-has-every-integral-sha-block-of-length-p.md)的F每个O块恰长p，给同一个C_U[p]的mixed满norm；这些明确的finite p-source尚非Div-source。原p²-plane base norm的目标仍不能换成mixed L，preimageDiv的M⊕D限制已精确付清。
