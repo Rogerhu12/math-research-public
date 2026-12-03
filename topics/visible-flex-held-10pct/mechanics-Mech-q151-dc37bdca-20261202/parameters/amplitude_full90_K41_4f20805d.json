@@ -1,0 +1,21 @@
+{
+  "schema": "q151-source-H060-full-amplitude-K33-to-K41-v1",
+  "parent_archive": 15691133438,
+  "script_sha256": "131254704c6235949f5ac3bd7caab9539f55588cbb0b085cc21c2f15c3a3d6db",
+  "jobs": [
+    {
+      "name": "source-H060-full90-K33-to-K41",
+      "script": "amplitude_full90_K41_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}

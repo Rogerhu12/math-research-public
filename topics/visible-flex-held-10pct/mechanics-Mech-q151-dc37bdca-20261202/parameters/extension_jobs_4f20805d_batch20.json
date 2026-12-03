@@ -1,0 +1,77 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only actual signed fields: two fixed-gap hand parents to angular 512; four full source tangents of existing zero90/well30 fields; receive the first two returned K25 archives without new equilibria; validate portable geometry identity and continue the zero-block G5 fold; continue the returned K33 field to K41. Do not rerun accepted source equilibria, prescribed-family results or the fixed F90 path.",
+  "source_parameters": [
+    "parameters/contact_F15_source_angular_4f20805d.json",
+    "parameters/amplitude_zero_well_tangent_4f20805d.json",
+    "parameters/free_shell_H150_K25_dual_reception_4f20805d.json",
+    "parameters/fold_source_portable_G5_4f20805d.json",
+    "parameters/amplitude_full90_K41_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-h060-30deg-source-angular-two-parents",
+      "script": "contact_F15_source_angular_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "source-H060-K17-zero90-well30-complete-tangents",
+      "script": "amplitude_zero_well_tangent_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "250"
+      ]
+    },
+    {
+      "name": "H150-K25-h010-h060-first-reception",
+      "script": "free_paths_H150_K25_dual_reception_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K25-G5-portable-center",
+      "script": "fold_source_portable_G5_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "245"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K33-to-K41",
+      "script": "amplitude_full90_K41_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    }
+  ]
+}

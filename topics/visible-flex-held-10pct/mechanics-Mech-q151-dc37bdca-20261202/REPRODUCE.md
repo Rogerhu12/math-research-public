@@ -737,3 +737,27 @@ python scripts/F90_source_targeted_4f20805d.py --cache "$Q151_CACHE" --grid-dir 
 ```
 
 只在两级实际齐备后生成 `F90_targeted_comparison_4f20805d.json`；中断保留真实前缀，不填结果。该脚本不求平衡，不把固定场路径当成全空间最小能曲线。[实际父、误差与恢复](notes/F90_SOURCE_TARGETED_4f20805d.md)
+
+### 11.32 第二十计算批：真实源父场、K41和首次K25归档接收（4f20805d）
+
+本批参数为 [不可变快照](parameters/extension_jobs_4f20805d_batch20.json)。五个入口都只使用各参数文件签名的真实父；没有重算已接受规定族、手持源径向两点或F90固定路径。相应JSON/CSV的运行、脚本、参数和工件散列汇入本批小回执。
+
+```bash
+python scripts/contact_F15_source_angular_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_HAND" --kernel-cache-mib 6500 --tile-rings 4
+python scripts/amplitude_zero_well_tangent_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_TANGENT" --minutes 250
+python scripts/free_paths_H150_K25_dual_reception_4f20805d.py --out "$OUT_K25"
+python scripts/fold_source_portable_G5_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_FOLD" --minutes 245
+python scripts/amplitude_full90_K41_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_K41"
+```
+
+手持入口逐个核两G5×256实际NPZ，保持原上极片6行控制、W、kp128和接触48×1536；新增G5×512驻点检查和48×512区域峰。场未改变时复用原256峰，只有驻点失效才修正并补同场256读数；不重算原621谱。零幅/30°谷入口仅取其已纠正场的G3/G5完整H、两谐波反力和Schur/射线分类，不新求平衡；零幅若一阶非驻定则不称自由鞍点。
+
+K25首次接收核H150/.1、.6的两个正式ZIP，各405成员、396状态、1188数组与父链；每例原250固定幅与146方位态只做既有数据汇总和PNG再生，不重积分。它们的原64×128控制环与源48×128环不同，不能当作嵌套物理驻点；只有显式场和控制映射后可用作下一计算初值。
+
+90°折点原G5入口在任何积分前因重建网格身份不同退出。portable入口先保留原G3 NPZ与旧指纹；精确指纹相同时直接复用，否则检源物理量、13数组形状/类型、闭式积分轴、原控制环/规范/算子作用/六jet，再以原x在同一G3读能量、峰、面积和余力。通过原门及额外同场比较后才产生带旧新关系的版本元数据，并由原核心再次核身份进入G5。原13大数组未保存完整，不声称逐元素一致或已查明变化原因。[原零块失败](results/free_shell_fold90_K25_G5_initial_transfer_failure_4f20805d.json)
+
+K41从#23实际K33系数1104→1368无损嵌入，逐项检查176点六jet、同原材料环和体架；新G3平衡、盲G5读回后与真实K33比较分项能量、三峰及幅反力。保持M5；任一物理轴未过仍留未收敛。每迭代保存，程序支持签名partial恢复。
+
+本批同时接收源90°完整25点双规则50行CSV、K33和K21/K25四份完整谱、两个手持30°源摘要、F90定向小回执。数表链接在REPORT第11节；未打开大NPZ的文本接收与正式工件验二进制分别标注。公共根README新规则要求保留一名专职全局成员，执行后的[缺口表](notes/global_4f20805d/GAPS.md)只放本工程notes。真实终端仍不可用，云端README差分核对不记作git pull。
+
+第24批同作业还实际返回0.2 mm弹性指距/同步端的完整145+8态。用 `node scripts/contact_h020_compliant_sync_completed_receive_4f20805d.mjs` 可从正式小JSON/CSV重核153行、所有释放父关联、原145加载三数组官方哈希、功积分与三重门，零次新平衡。文本接收不声称本地重新打开大NPZ。

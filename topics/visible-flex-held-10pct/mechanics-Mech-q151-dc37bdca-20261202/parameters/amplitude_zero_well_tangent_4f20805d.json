@@ -1,0 +1,46 @@
+{
+  "schema": "q151-two-signed-physical-states-four-complete-source-tangents-v1",
+  "script_sha256": "c4a4732288e808f8f8400b48572350328e78bdcddea8440082bb6a7df2f0eec2",
+  "inputs": [
+    {
+      "case": "zero90",
+      "run": 47016983500,
+      "artifact_id": 15686457641,
+      "state_sha256": "785ab93f07d304272248baa1738e62370af9d7db1917265cff2c48529d8f7f75",
+      "x_sha256": "1a290928d6451331132c3121158081f59a9df527784c87361b38f31baa9fa62f",
+      "fixed_tangent": 568
+    },
+    {
+      "case": "well30",
+      "run": 47016983500,
+      "artifact_id": 15689563861,
+      "state_sha256": "f3d381080ba9f94502c523974756bfe5462deed58ecf14b59c36810eb6439fe8",
+      "x_sha256": "b9c74745aa040145057986c9d8623e6b77e3c225383881e40061b6ca2616bb8b",
+      "fixed_tangent": 569
+    }
+  ],
+  "zero_equilibrium_solves": true,
+  "zero_phase_rays_deg": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "jobs": [
+    {
+      "name": "source-H060-K17-zero90-well30-complete-tangents",
+      "script": "amplitude_zero_well_tangent_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "250"
+      ]
+    }
+  ]
+}

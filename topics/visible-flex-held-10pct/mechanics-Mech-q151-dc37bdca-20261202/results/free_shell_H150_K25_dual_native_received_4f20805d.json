@@ -1,0 +1,81 @@
+{
+  "schema": "q151-H150-K25-two-original-native-cycle-notice-v1",
+  "run": "46931697963",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "metadata_snapshot": "7548b54bb8e2b9d9e1b4d455da29dfea3811cea2",
+  "status": "Original producers returned all requested controls. Whole-ZIP validation is pending the first-reception worker.",
+  "observed_utc": "2026-12-03T06:30:00Z",
+  "cases": {
+    "free-all-H150-h010-K25": {
+      "artifact_id": 15691855908,
+      "artifact_sha256": "973bb9c05d64324431c9e61af9f2e71f82b7d2e77bd6569c6c56d86624aaf832",
+      "advertised_native_path_counts": {
+        "amplitude": 250,
+        "cycle": 146
+      },
+      "observed_native_cycle_rows": 146,
+      "observed_native_stationary": 146,
+      "tracked_full_amplitude_mm": 8.977425345094577,
+      "native_30deg": {
+        "ordinal": 12,
+        "C_mm": 4.215294426119793,
+        "C_over_C0": 0.4695438017118242,
+        "membrane_J": 0.0000029412160294547956,
+        "bending_J": 0.00016942712987279081,
+        "shell_J": 0.00017236834590224562,
+        "projected_inf": 1.6549392379975117e-7
+      },
+      "native_peak_absolute_torque": {
+        "branch": "return",
+        "degree": 162.5,
+        "torque_Nm": -0.0004801304334649327
+      },
+      "observed_fine_cycle": null,
+      "directly_checked_small_utf8": {
+        "4f20805d-cycle-H150-h0.1-s64u128k25m5-step2.5.csv": "a17e4880bc7a1a7f6231aab183ac1f92dbd2fd6cbb766a06ba372b2569e12ff6",
+        "free_paths_run.json": "8ab70f870724eef4b93cce025468e22de70b91f14dd0d7e097d15034f2cdeb8d"
+      },
+      "physical_case_converged": false
+    },
+    "free-all-H150-h060-K25": {
+      "artifact_id": 15692418736,
+      "artifact_sha256": "1241ef581a777edd35d6cb89db5f6f634691ff4963fe7de289af53e931200c53",
+      "advertised_native_path_counts": {
+        "amplitude": 250,
+        "cycle": 146
+      },
+      "observed_native_cycle_rows": 146,
+      "observed_native_stationary": 146,
+      "tracked_full_amplitude_mm": 8.977425345094577,
+      "native_30deg": {
+        "ordinal": 12,
+        "C_mm": 4.36888680723948,
+        "C_over_C0": 0.4866525355876913,
+        "membrane_J": 0.0011859637413105292,
+        "bending_J": 0.03389018143234796,
+        "shell_J": 0.035076145173658486,
+        "projected_inf": 4.367267370740485e-8
+      },
+      "native_peak_absolute_torque": {
+        "branch": "return",
+        "degree": 20,
+        "torque_Nm": 0.08952654897373684
+      },
+      "observed_fine_cycle": {
+        "count": 146,
+        "stationary": 4,
+        "producer_global": 146,
+        "producer_region": 126,
+        "three": 4,
+        "well30_J": 0.03508349109029556,
+        "well30_projected_inf": 0.0023327527560918853
+      },
+      "directly_checked_small_utf8": {
+        "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5-readback.csv": "562d31840ae00bbdaae87df0615def9bc999008b512c23d59a34498c94b7d8a3",
+        "4f20805d-cycle-H150-h0.6-s64u128k25m5-step2.5.csv": "388769305246a7528d5557f1f0dd15bcf553c7675bcbcc71e57c45bedd4c06ae",
+        "free_paths_run.json": "981f4ededaedd07b10474109256ecceb7e3f6c5bf01ae3d066d2dff6dfd863b2"
+      },
+      "physical_case_converged": false
+    }
+  }
+}

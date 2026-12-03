@@ -27,6 +27,8 @@ RECEIPTS = (
      ("H150_h080_and_D150_archive_verified", "F90_G3_G5_fixed_path_returned", "source_K25_G3_fold_returned", "source_full90_K21_K25_returned", "batch18_actual_parent_followups")),
     ("extension_progress24_release_targeted_4f20805d.json", "62bc2a978daa8d4763448b040fd4d199d72a9bef9977d0ca9dd3a284830b9782",
      ("H020_compliant_sync_L2_release_prefix", "F90_targeted_tail_angular_prepared", "batch19_release_and_targeted_readback")),
+    ("extension_progress25_source_returns_4f20805d.json", "f2e4ce9ab57b3acab5c2aab462e35110ada602ccc270217d7d5a94be78cc761e",
+     ("contact_h060_source30_returned", "free_H060_a90_source_profile25_returned", "free_H060_K33_and_four_tangents_returned", "F90_targeted_returned", "batch20_actual_parent_and_archive_followups", "H020_compliant_sync_L2_completed")),
 )
 
 

@@ -1,0 +1,67 @@
+{
+  "schema": "q151-G5-first-transfer-failure-v1",
+  "case": "fold-source-a90-K25-G5-center",
+  "run_id": "47049154422",
+  "job_id": 144056428496,
+  "artifact_id": 15692495051,
+  "archive_bytes": 1103,
+  "archive_sha256": "87c6718d1efb4ef1c9319600818526af127662e67c917f12d5b7782497a1683d",
+  "source_sha": "b11f63af6311775b28f21bb77277481a79dfc4e7",
+  "source_recovery": "success",
+  "solver_step": "failure",
+  "source_fields": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "receipt_path": "results/runs/47049154422/extension-1-fold-source-a90-K25-G5-center/run.json",
+  "receipt_sha256": "46933d014f168ff786bd55be8ac28d7062b4dcd99c91b8c2f635fd90ba1d496f",
+  "outputs": {
+    "actual_G3_parent.json": {
+      "bytes": 830,
+      "sha256": "fe338d9f523d6e6d45874582ad9cddfdb55a2e8615c38c22c78b4d661ca5eb76"
+    },
+    "incomplete.json": {
+      "bytes": 267,
+      "sha256": "dcfb07d52f35dd28b2914313da52d551d38f2b8b3e73d4a1e2e1bfccd2b74b8d"
+    },
+    "source_block_receipts.json": {
+      "bytes": 59,
+      "sha256": "95da26b7b2ab028ebc970ae29eaa41cc0d7d022dffd033089a0cbb3982e0906f"
+    }
+  },
+  "signed_parent_NPZ_sha256": "abcd611456b015aa0e0439eb629cacf8cfe69b713b8b6bb6f859669a4e5b5bf2",
+  "failure": {
+    "schema": "q151-source-K25-fold-continuation-v2",
+    "mode": "fold",
+    "K": 25,
+    "order": 5,
+    "status": "incomplete",
+    "exception": "ValueError",
+    "message": "Freshly regenerated native geometry differs from the signed parent; inspect its grid fingerprints"
+  },
+  "block_bank": {
+    "indexes": {},
+    "schema": "q151-fold-block-bank-v1"
+  },
+  "G5_blocks_computed": 0,
+  "G3_initial_runtime": {
+    "ubuntu": "26.04",
+    "image": "20261122.9.1",
+    "runner": "2.338.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "first_G5_runtime": {
+    "ubuntu": "26.04",
+    "image": "20261129.15.1",
+    "runner": "2.338.2",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "runtime_cause_established": false,
+  "which_grid_arrays_differed_in_first_failed_run": null,
+  "original_native_grid_arrays_available_in_parent": false,
+  "observation": "First attempt ended at the signed thirteen-array native-grid comparison. It produced no G5 center, iteration or block. A new execution must record its own per-array hashes and check original physical witnesses before any G5 attempt."
+}

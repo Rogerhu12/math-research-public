@@ -1,0 +1,23 @@
+{
+  "schema": "q151-source-fold-a90-K25-G5-portable-v1",
+  "script_sha256": "b8675f7cff781a3190704daa08187c4bec274fa2216a9de6cdf6165231150461",
+  "original_G3_artifact": 15690587643,
+  "G5_failed_before_integration_artifact": 15692495051,
+  "partial_checkpoint": "Original fold full-section/directional per-block bank and immutable current coefficient state",
+  "jobs": [
+    {
+      "name": "fold-source-a90-K25-G5-portable-center",
+      "script": "fold_source_portable_G5_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "245"
+      ]
+    }
+  ]
+}

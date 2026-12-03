@@ -1,0 +1,156 @@
+{
+  "schema": "q151-F90-targeted-readback-received-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "run": 47050351115,
+  "job": 144060509631,
+  "compute_commit": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+  "publication_commit": "7a41077a4ed76acb51d7cbbd25650cea75a7bde1",
+  "artifact": {
+    "id": 15692257719,
+    "bytes": 538810,
+    "zip_sha256": "fd6e1e2ee711c9084e65bc2e1efb7386966d2abab3a2e3dac5910dccbb5e4388"
+  },
+  "sources": {
+    "results/runs/47050351115/extension-1-F90-targeted-tail-and-angular-256/output/F90_targeted_comparison_4f20805d.json": {
+      "sha256": "7aec5ebc93526e0c2a4942b8f31825669e98addded205cbd15784be00b09919c",
+      "bytes": 24569
+    },
+    "results/runs/47050351115/extension-1-F90-targeted-tail-and-angular-256/output/F90-targeted-G5-n128/complete.json": {
+      "sha256": "75c2d20a14bb42ba4546c0b090bcea86f3ea3d029c438ccc73fdc5a9598335d6",
+      "bytes": 9915
+    },
+    "results/runs/47050351115/extension-1-F90-targeted-tail-and-angular-256/output/F90-targeted-G5-n256/complete.json": {
+      "sha256": "ce55bd4e3778e72e71d1ad12bbf7ac26d5ef927c2b6aae56550ae3dda38b3d8b",
+      "bytes": 9752
+    }
+  },
+  "first_link": [
+    {
+      "nt": 128,
+      "time_cells": 21,
+      "nonincreasing": 21,
+      "tail_upper_max_derivative_J": -0.000007277182412878225,
+      "upper_J": 0.16874512124239188,
+      "prescribed_reference": {
+        "accepted_total_J": 0.16874512124234298,
+        "analytic_prescribed_membrane_J": 0,
+        "coordinate_arithmetic_scope": "Stored Cartesian jets are fixed in both precisions.",
+        "direct_total_minus_accepted_J": -8.326672684688674e-17,
+        "finite_rule_first_link_under_reference": false,
+        "finite_rule_minus_original_direct_components_J": [
+          1.3217699419066172e-14,
+          3.577693696854567e-14
+        ],
+        "finite_rule_upper_minus_reference_J": 4.8905324234738146e-14,
+        "floating_allowance_J": 4.796024803749557e-15,
+        "original_direct_90_components_J": [
+          1.4999349946841723e-13,
+          0.1687451212421929
+        ],
+        "raw_sampled_start_J": 0.16874512124239188,
+        "sampled_Frame_membrane_J": 1.632111988874834e-13,
+        "sampled_bending_J": 0.16874512124222868,
+        "start_minus_reference_J": 4.8905324234738146e-14
+      },
+      "gram_double_membrane_J": 1.632111988393674e-13,
+      "gram_extended_membrane_J": 1.6321119886064348e-13
+    },
+    {
+      "nt": 256,
+      "time_cells": 21,
+      "nonincreasing": 21,
+      "tail_upper_max_derivative_J": -0.000007277187207879026,
+      "upper_J": 0.16874512124235558,
+      "prescribed_reference": {
+        "accepted_total_J": 0.16874512124234298,
+        "analytic_prescribed_membrane_J": 0,
+        "coordinate_arithmetic_scope": "Stored Cartesian jets are fixed in both precisions.",
+        "direct_total_minus_accepted_J": -8.326672684688674e-17,
+        "finite_rule_first_link_under_reference": false,
+        "finite_rule_minus_original_direct_components_J": [
+          1.321392780381774e-14,
+          -5.273559366969494e-16
+        ],
+        "finite_rule_upper_minus_reference_J": 1.2601031329495527e-14,
+        "floating_allowance_J": 4.796024803748525e-15,
+        "original_direct_90_components_J": [
+          1.4999349946841723e-13,
+          0.1687451212421929
+        ],
+        "raw_sampled_start_J": 0.16874512124235558,
+        "sampled_Frame_membrane_J": 1.6320742727223497e-13,
+        "sampled_bending_J": 0.16874512124219238,
+        "start_minus_reference_J": 1.2601031329495527e-14
+      },
+      "gram_double_membrane_J": 1.6320742724129666e-13,
+      "gram_extended_membrane_J": 1.6320742723412062e-13
+    }
+  ],
+  "angular_first_link": {
+    "bending_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 2.1675266091125346e-13
+    },
+    "d_bending_dt_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 6.870730967593668e-13
+    },
+    "d_membrane_dt_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 5.377666793058598e-7
+    },
+    "membrane_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 0.00002310933584009155
+    },
+    "total_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 2.1674427953335591e-13
+    },
+    "total_derivative_J": {
+      "paired_points": 22,
+      "all_pass": true,
+      "max_relative_to_abs_fine": 2.2163992085917472e-10
+    }
+  },
+  "zero_endpoint": {
+    "bending_J": {
+      "absolute_difference": 1.6958656701149266e-14,
+      "coarse": 0.046242254758113534,
+      "fine": 0.046242254758096575,
+      "passes_two_percent": true,
+      "relative_to_abs_fine": 3.667350735785644e-13
+    },
+    "membrane_J": {
+      "absolute_difference": 3.9085488318102435e-17,
+      "coarse": 0.0004541609905757802,
+      "fine": 0.0004541609905757411,
+      "passes_two_percent": true,
+      "relative_to_abs_fine": 8.606086636492855e-14
+    },
+    "total_J": {
+      "absolute_difference": 1.700029006457271e-14,
+      "coarse": 0.04669641574868932,
+      "fine": 0.04669641574867232,
+      "passes_two_percent": true,
+      "relative_to_abs_fine": 3.6405984896294884e-13
+    }
+  },
+  "combined_fixed_G5_nt128_time": {
+    "unchanged_other_links": 384,
+    "new_first_link": 21,
+    "total": 405,
+    "nonincreasing": 405
+  },
+  "whole_path_nt256_tested": false,
+  "source_radial_near_zero_membrane_gate_passed": false,
+  "constrained_Emin_obtained": false,
+  "whole_physical_case_converged": false,
+  "new_equilibria": 0,
+  "scope": "Only the formerly unresolved first-link time tail, selected angular counterparts and fixed-jet Gram diagnostics. Reuses the other 24 links. Finite quadrature envelope, not a continuum barrier proof."
+}
