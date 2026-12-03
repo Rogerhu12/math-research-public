@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "H150-L2-positive-actual-path-source-angular-128-to256",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_actual_positive_L2_G5_angular_4f20805d.json",
+        "--plan-sha",
+        "0aee94673731f4698b7c992c6b1f28bd8068f73230f7436d089e260f6d151401",
+        "--minutes",
+        "274"
+      ]
+    },
+    {
+      "name": "D150-L2-positive-actual-path-source-angular-128-to256",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_positive_L2_G5_angular_4f20805d.json",
+        "--plan-sha",
+        "3a0047805f6601d31f2ea5f6a84b7d7a3c5679f3349f4180e6268c11bc93b9de",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

@@ -92,6 +92,8 @@ RECEIPTS = (
      ("progress57_actual_receptions", "batch51_actual_successors", "M7_six_completed_spectrum_coordinate_recovery", "batch51_rules_and_execution",)),
     ("extension_progress58_actual_thin_hands_M7_sections_and_angular_axes_4f20805d.json", "e5bfeda50585ae74434df781ada5211e0f84b1a3d862e22eaecb4d6bf1e24d3a",
      ("batch52_actual_held_source_successors", "batch52_H020_fixed90_K16", "batch52_H020_soft_two_actual_295", "batch52_H040_soft_actual_K16", "batch52_M7_four_accepted_two_JSON_failures", "batch52_original_H150_32_source_states", "batch52_a45_K65_actual_two_sides", "batch52_a30_original48_K81_actual_center", "batch52_source_angular_reads_prepared",)),
+    ("extension_progress59_true_M24_peak_and_fixed_path_angles_4f20805d.json", "07af1f12bc8de0ff3765f506b95861385c08293bdc10521015f4702b373e78ee",
+     ("batch53_H060_out30_actual_M24_and_M28_successor", "batch53_a30_actual_original48_K81_two_sides_prepared", "batch53_fixed_amplitude_47_actual_fields_source_angular_prepared", "batch53_D150_H150_ten_feasible_competitors", "batch53_H080_soft_M12_fixed_only_helper_removed", "batch53_four_actual_source_followups")),
 )
 
 

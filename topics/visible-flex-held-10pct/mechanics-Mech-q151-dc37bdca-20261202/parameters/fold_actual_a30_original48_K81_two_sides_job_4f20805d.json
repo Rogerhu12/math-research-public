@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a30-original48-actual-K81-both-one-percent-sides",
+      "script": "fold_actual_K81_two_sides_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a30_original48_K81_two_sides_4f20805d.json",
+        "--request-sha",
+        "167f0e602647a5b09d1b720ff27d8f81509fd23a932c98b1d917ba1201b5afa7",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
