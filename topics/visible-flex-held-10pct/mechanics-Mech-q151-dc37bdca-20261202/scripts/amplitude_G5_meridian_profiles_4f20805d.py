@@ -79,11 +79,13 @@ def point_fields(block,x,sign):
     require(np.isfinite(j).all() and np.min(j)>0,'Singular material chart in archived field')
     ref=block.s
     mid=strain_abs(ref,e)
-    face=np.maximum(strain_abs(ref,e-sign*block.h*k/2),strain_abs(ref,e+sign*block.h*k/2))
+    exterior=strain_abs(ref,e-sign*block.h*k/2)
+    interior=strain_abs(ref,e+sign*block.h*k/2)
+    face=np.maximum(exterior,interior)
     # The invariant includes the native area and source Gauss weights.
     energies=np.stack((ref.invariant(e,block.Cm)[0].sum(axis=1),
                        ref.invariant(k,block.Cb)[0].sum(axis=1)))/1000
-    return np.stack((mid,face)),energies
+    return np.stack((mid,face,exterior,interior)),energies
 
 
 def save_npz(path,**arrays):
@@ -112,7 +114,7 @@ def assemble(a,cases,shell,rule,sig):
             starts[chart,side]=len(edges)
             edges.extend((chart,side,u,v,j) for j,(u,v) in enumerate(zip(boundaries[chart][:-1],boundaries[chart][1:])))
     n=len(cases)
-    shape=(n,3,2,len(edges))
+    shape=(n,3,4,len(edges))
     peak=np.zeros(shape)
     qhit=np.zeros(shape)
     uhit=np.zeros(shape)
@@ -167,7 +169,7 @@ def assemble(a,cases,shell,rule,sig):
     for ic,(case,_,records,transfer) in enumerate(cases):
         rows=[]
         for il,label in enumerate(('K49','K57','absolute_pointwise_K57_minus_K49')):
-            for im,measure in enumerate(('maximum_mid_abs','maximum_both_surfaces_abs')):
+            for im,measure in enumerate(('maximum_mid_abs','maximum_both_surfaces_abs','maximum_exterior_abs','maximum_interior_abs')):
                 v=peak[ic,il,im]
                 idx=int(np.argmax(v))
                 hotspot=loc(edges,idx,qhit[ic,il,im,idx],uhit[ic,il,im,idx])
@@ -195,19 +197,20 @@ def assemble(a,cases,shell,rule,sig):
         replays=[]
         for il,stored in enumerate(records):
             calc=[float(energy[ic,il,i].sum()) for i in range(2)]
-            calc.extend(float(peak[ic,il,i].max()) for i in range(2))
+            calc.extend(float(peak[ic,il,i].max()) for i in range(4))
             want=[stored['membrane_J'],stored['bending_J'],stored['quadrature_mid_abs'],
-                  max(stored['quadrature_exterior_abs'],stored['quadrature_interior_abs'])]
+                  max(stored['quadrature_exterior_abs'],stored['quadrature_interior_abs']),
+                  stored['quadrature_exterior_abs'],stored['quadrature_interior_abs']]
             diffs=[abs(x-y)/max(abs(y),1e-30) for x,y in zip(calc,want)]
             require(max(diffs)<=1e-8,'Direct source G5 profiles disagree with archived energy or strain')
-            replays.append(dict(K=(49,57)[il],order_of_values=['Um_J','Ub_J','maximum_mid_abs','maximum_both_surfaces_abs'],
+            replays.append(dict(K=(49,57)[il],order_of_values=['Um_J','Ub_J','maximum_mid_abs','maximum_both_surfaces_abs','maximum_exterior_abs','maximum_interior_abs'],
                                 integrated=calc,from_signed_state=want,relative_differences=diffs))
         summaries.append(dict(name=case['name'],G5_locations=rows,replayed_aggregates=replays,
                               K49_to_K57_embedding=transfer))
     return dict(cases=summaries,artifact_only_panel_bank=dict(name=final.name,sha256=v1.sha(final),bytes=final.stat().st_size,
         dimensions=list(shape),level_order=['K49','K57','absolute_pointwise_K57_minus_K49'],side_order=[1,-1],
         chart_order=['shoulder','cap'],source_panels_per_side=[len(knots)-1,len(cap)-1],
-        quantities=['maximum_mid_abs','maximum_both_surfaces_abs']),blocks=done)
+        quantities=['maximum_mid_abs','maximum_both_surfaces_abs','maximum_exterior_abs','maximum_interior_abs']),blocks=done)
 
 
 def main():
