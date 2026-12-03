@@ -41,8 +41,8 @@
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 5d68d5001f6e304245d1bfcec42cc59c0eac0a2d；私库 983bb625fbfebd383f9d9f68d733ee6a9fee1524。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 ef8f180b0d6458eaf1dec778acfd74459729beca；私库 4ae6b2e9a878be1c698657b328b306303ebcb93d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
-当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库18:28前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
+当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库19:20前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 
 来源目录只读；每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。HANDOFF<10KB、单MD<100KB，令牌不入文件。

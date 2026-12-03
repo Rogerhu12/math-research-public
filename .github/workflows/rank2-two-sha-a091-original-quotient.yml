@@ -1,0 +1,46 @@
+name: Rank2 two curves original local quotient
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-two-sha-a091-original-quotient.yml'
+      - 'topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/robert-q2-marks.cpp'
+      - 'topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/robert-q2-ghost.py'
+      - 'topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/robert-q2-manin.py'
+      - 'topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/run-robert-q2.sh'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rank2-two-sha-a091-original-quotient
+  cancel-in-progress: false
+jobs:
+  original-local-quotient:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        prime: [7, 11]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts
+          persist-credentials: false
+      - name: Pull the pinned Sage 10.6 image
+        shell: bash
+        run: |
+          set -euo pipefail
+          docker pull sagemath/sagemath@sha256:19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb
+      - name: Compute the original marked quotient using exact arithmetic
+        shell: bash
+        run: |
+          set -euo pipefail
+          scripts=topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts
+          sha256sum "$scripts/robert-q2-marks.cpp" "$scripts/robert-q2-ghost.py" "$scripts/robert-q2-manin.py" "$scripts/run-robert-q2.sh"
+          container=rank2-two-sha-a091-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT-${{ matrix.prime }}
+          trap 'docker rm -f "$container" >/dev/null 2>&1 || true' EXIT
+          timeout --kill-after=15s 1800s docker run --rm --name "$container" --init --cpus=4 --memory=16g --memory-swap=16g --pids-limit=256 --network=none --read-only --cap-drop=ALL --security-opt=no-new-privileges --tmpfs /tmp:rw,nosuid,nodev,size=512m --mount "type=bind,source=$GITHUB_WORKSPACE/$scripts,target=/work,readonly" -e DOT_SAGE=/tmp/rank2-sage -e PYTHONDONTWRITEBYTECODE=1 -e OPENBLAS_NUM_THREADS=1 --entrypoint /bin/bash sagemath/sagemath@sha256:19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb /work/run-robert-q2.sh ${{ matrix.prime }}

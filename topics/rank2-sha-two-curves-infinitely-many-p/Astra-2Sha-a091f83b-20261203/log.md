@@ -125,3 +125,5 @@ R25单独推送ebca4a4bda60f1d4bd8cdbe64f3c38db4938737c；四次pull超时后恢
 ## 2026-12-03 台北19:20 — 原局部商的公开复算
 
 R26已单独推送c0f2400b4b1731b1e6718fdb99dc34799e13623a，规则读取def121c179ba4d41e707965fcba71ead510ca4ff；三issue回执7376179903/7376180220/7376180820。根核了有限商维数满额才识别Iwasawa二阶jet、完整p²残余角色、有限域全部标记和实际Tate行列式比较，精确整数版本已完成本地复算。本次提交两计算源与运行器；题目录外仅新建.github/workflows/rank2-two-sha-a091-original-quotient.yml，用于本题p=7,11的公开Actions，依根第13/15条只记录run和哈希，不提交可再生数据或输出。下一步发表R27回执并继续真实跨p比较，不把两个素数当水平结论。
+
+计算源已推送319f0e3d62d25913e2dc86d2a01ce68f9ea01dc2；两次pull超时后读5d68d5001f6e304245d1bfcec42cc59c0eac0a2d，规则无变。首次git add因workflow在sparse范围外只纳入题内文件，本次用--sparse补入workflow，并把同素数的精确level32 Manin有符号系数放入同一运行器，未另扩素数表。私库19:20真实pull至4ae6b2e9a878be1c698657b328b306303ebcb93d，根规则无变。根已核AH正式版1.1.9/2.3.4/2.4.4和PR(10)–(13)、8.3及无有限子模论证；继续处理同一原对象的跨p比较。
