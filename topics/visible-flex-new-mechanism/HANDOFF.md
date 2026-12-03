@@ -9,7 +9,7 @@
 根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。新根18/1006f73068c9ed41dfcae933bf0b644e80345f44及私17/ba08d8db8f52656d10e3e9404530e98ed3172807已读diff遵从；global专职代理不分局部。
 ARM47046345625 attempt4私库pull120s超时后已核README不变，0public pull；退避后attempt5/job144099756815成功：07:56:25真partial-clone双pull，public57c8969797532c024c77184b04843b10a5728763/private30fd67643a8e3820d2f4f8f84cff4faaa77b323e，双公README/私README不变、QUEUE本会话进行中，07:56:28已推c3679be7b7a6230a5d8df0b84ba7148695be408a。下一真实pull≤08:56:25 UTC；rerun144099756815。NFF立即pull --rebase再推并每次核README；API不算pull。
 无附加电脑；按根8用小UTF8 API，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；可重算二进制仅artifact不进git。内计时包含于外计时，不相加。
-[最近完整H](notes/2026-12-03-state-before-the-clamped-full-wide-shoulder-cap.md)串接所有旧态；active log-2026-12-03.md、旧日志冻结；GAPS/issue18随整体变化更新。H<10KB。
+[最近完整H](notes/2026-12-03-state-after-the-first-clamped-wide-cap.md)串接所有旧态；active log-2026-12-03.md、旧日志冻结；GAPS/issue18随整体变化更新。
 
 ## 总缺口及当前主线
 
@@ -34,13 +34,9 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 ## 真平口与精确短锥
 
-[新关断47048948420](notes/R938-the-actual-two-fixed-curvature-shutdowns-and-their-first-flat-rings.md)：保0..68，1/128关p″后开锥，真实B=.309127911。两层仅22/23新圈后失稳，不再硬推。原粗/细zip40e530ce/35918559、3ea659c6/73013417全存。
-[新精确曲线回执47053493381](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：从B真切向有限coeff归一化定义闭C及T*。fine定义a7c6bd78/13215；B与旧角T差7.65e−7、Xtt.001451、Xtu.000514，未C²接回原场；新1/1024六jets8ac49fb3/1292460。
-[正根式恢复47054985434](notes/R938-the-restored-positive-radicands-and-an-exact-short-conical-width.md)fb7d/50830：修signed平方与径平方差，2048/8192×144/176bit全有有限结果，0PDE/0旧六jets重复。原直接盒仅width0 j正，正width仍宽界；真正指定点1/128过薄、1/64焦点继续成立。
-[严格width1/65536整圈嵌入平锥](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)由同次fine8192记录仿射λ推得j>.0249及三几何门，真Gram恰等于ds²+p²du²。左CK有真负小环但宽度未定；仍未追回原腰、未整帽、无全正常管。联合Taylor47058460600两层全finite却余项严重宽，未增宽度/主半径，0旧科学重算；旧1/65536仍成立。同job纯读既成Gram的745有向记录全finite、74有理前缀全部<1e−6。
-
-[真实高圆扇与新光滑全圈](results/R938-two-genuine-high-circular-sectors-and-one-smooth-periodic-annulus-through-the-actual-wide-waist-cutoff.md)已证：原高扇侵蚀<.072仍保|u|<.18；旧全解析归一圈不能恰接自然原肩。新支持函数圈保两扇绝对位置/框/全二jet，q=s³a弱双曲反向存在给全周期跨B的真C²环带，局部宽未量化，其余角块到腰/极/厚度仍开。
-[全局Jacobi条件](results/angularly-constant-curvature-along-the-waist-normal-geodesics-forces-a-global-circle-on-a-mirror-sphere.md)：光滑完整镜像球上，从真腰发射的高斯曲率每站角恒即自动两极/无割/单层真圆作用；实际尚未构造满足条件的闭图。
+旧关断47048948420保cut68、1/128关p″后两层仅22/23新圈失稳；原数据全存，不硬推旧PDE。新a7c6归一曲线与原B全二jet不符（Xtt .001451），不能冒充自然肩。同一精确锥已严格证width1/65536整圈嵌入j>.0249/真Gram；联合Taylor47058460600全finite却余项过宽，未增width/reach，不盲加密。其745记录纯审计证旧连续Gram回执完整。
+[真实高圆扇与新光滑全圈](results/R938-two-genuine-high-circular-sectors-and-one-smooth-periodic-annulus-through-the-actual-wide-waist-cutoff.md)：原高扇|u|<.18保留至cutB；全解析a7c6不能恰接自然肩；新光滑支持圈保两扇绝对位置/框/二jet，q=s³a反向存在给跨B全周期真C²环，未量局部宽/未全帽。
+[全局Jacobi条件](results/angularly-constant-curvature-along-the-waist-normal-geodesics-forces-a-global-circle-on-a-mirror-sphere.md)：完整光滑镜像球上真腰法测地线每站K角恒，自动两极/无割/单层圆作用；满足条件的整帽仍缺。
 
 ## 其他可转移输入与已排对象
 
