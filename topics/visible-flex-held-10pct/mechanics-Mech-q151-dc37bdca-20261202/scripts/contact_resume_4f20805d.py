@@ -116,7 +116,7 @@ def restore(tmp, manifest, parent, case, cache, archives):
             (origin/name).write_bytes(content)
     run = json.loads((origin/'contact_run.json').read_bytes())
     check(run['request']==parent['wrapper_request'] and run['status']=='time budget exhausted' and
-          run['stage']=='cycle' and run['loaded_count']==parent['loaded_count'] and run['releases_saved']==0,
+          run['stage']=='cycle' and run['loaded_count']==parent['loaded_count'] and run['releases_saved']==parent['releases_saved'],
           'Expected an interrupted genuine cycle at the declared complete state')
     return origin
 
@@ -125,17 +125,21 @@ def prefix(origin, child, parent, *, final=False):
     """Compare every old diagnostic and every old Cartesian/finger coordinate bit."""
     original = json.loads((origin/'cycle.json').read_bytes())
     n = parent['loaded_count']
-    check(len(original['states'])==n and not original['releases'] and
+    m=parent['releases_saved']
+    check(len(original['states'])==n and len(original['releases'])==m and
           original['parameters']==parent['parameters'],'Parent metadata does not match manifest')
     with np.load(origin/'states.npz',allow_pickle=False) as old,np.load(child/'states.npz',allow_pickle=False) as new:
         saved = json.loads(new['metadata'].item())
-        check(json.loads(old['metadata'].item())==original and saved['states'][:n]==original['states'] and
+        check(json.loads(old['metadata'].item())==original and saved['states'][:n]==original['states'] and saved['releases'][:m]==original['releases'] and
               saved['model_source_sha256']==original['model_source_sha256'] and
               saved['parameters']==original['parameters'],'Committed diagnostic or model prefix differs')
         check(int(old['checkpoint_version'])==int(new['checkpoint_version'])==2,'Checkpoint version differs')
         for key in ('x','d','theta_deg'):
             a,b = old[key],new[key][:n]
             check(a.shape==b.shape and a.dtype==b.dtype and raw(a)==raw(b),'Committed field prefix differs: '+key)
+        for key in ('release_x','release_d','release_from_index','release_hand','release_rotvec_rad','release_shift_mm'):
+            a,b=old[key],new[key][:m]
+            check(a.shape==b.shape and a.dtype==b.dtype and raw(a)==raw(b),'Committed release field prefix differs: '+key)
         x,d,theta = new['x'],new['d'],new['theta_deg']
         rows = saved['states']
         step = parent['parameters']['step']
@@ -156,7 +160,24 @@ def prefix(origin, child, parent, *, final=False):
             check(row['index']==i and row['direction']==direction and row['release'] is None and
                   abs(row['theta_deg']-angles[i])<=1.e-9 and row['stability_check'] is not None,
                   'Saved state index, direction, or attempted spectrum differs')
-        check(abs(angles[n]-parent['next_theta_deg'])<=1.e-9 and parent['next_index']==n,'Manifest next index differs')
+        if n<len(angles):
+            check(abs(angles[n]-parent['next_theta_deg'])<=1.e-9 and parent['next_index']==n and m==0,
+                  'Manifest next loading index or original release stage differs')
+        else:
+            check(n==len(angles) and parent['next_index'] is None and parent['next_theta_deg'] is None,
+                  'An already complete loading path must not request another angle')
+        release_plan=[]
+        if len(rows)==len(angles) and not parent['parameters']['skip_release']:
+            candidates={int(np.argmax([r['total_potential_J'] for r in rows])),
+                        int(np.argmin([r['projected_amplitude_ratio'] for r in rows]))}
+            for deg in (45.,90.,360.):
+                indices=np.flatnonzero(np.isclose(angles,deg))
+                if len(indices):
+                    candidates.add(int(indices[0]))
+            release_plan=[(i,hand) for i in sorted(candidates) for hand in ('waist','polar')]
+        observed=[(int(r['from_index']),r['release']) for r in saved['releases']]
+        check(observed==release_plan[:len(observed)],'Release schedule is not the frozen producer ordered prefix')
+
         if final:
             check(saved==json.loads((child/'cycle.json').read_bytes()),'Final JSON and NPZ metadata differ')
         links = []
@@ -171,18 +192,22 @@ def prefix(origin, child, parent, *, final=False):
                   'Release source and saved labels differ')
             released.append(dict(index=j,source_index=i,hand=r['release'],source_x_sha256=raw(x[i]),
                 source_d_sha256=raw(d[i]),x_sha256=raw(new['release_x'][j]),d_sha256=raw(new['release_d'][j])))
-        return dict(original_rows_unchanged=n,saved_rows=len(rows),saved_releases=len(saved['releases']),
+        return dict(original_rows_unchanged=n,original_release_rows_unchanged=m,saved_rows=len(rows),saved_releases=len(saved['releases']),
+                    remaining_release_plan=[dict(source_index=i,hand=hand) for i,hand in release_plan[len(observed):]],
+                    planned_release_count=len(release_plan) if len(rows)==len(angles) else None,
+                    added_release_rows=len(observed)-m,
                     verified_json_mirror=bool(final),continued_parent_links=links,release_parent_links=released,
                     original_inconclusive_spectrum_indices=[r['index'] for r in rows[:n] if r['stability_status']=='inconclusive'],
                     appended_inconclusive_spectrum_indices=[r['index'] for r in rows[n:] if r['stability_status']=='inconclusive'],
                     parent_last_index=n-1,parent_last_x_sha256=raw(x[n-1]),parent_last_d_sha256=raw(d[n-1]),
-                    first_resumed_index=n,first_resumed_theta_deg=float(angles[n]),prefix_verified=True)
+                    first_resumed_index=n if n<len(angles) else None,
+                    first_resumed_theta_deg=float(angles[n]) if n<len(angles) else None,prefix_verified=True)
 
 
 def replay(args):
     # New Python process: import the actual producer's modules before any diagnostic helpers.
     sys.path.insert(0,str(args.frozen))
-    from contact_cycle_4f20805d import Contact,Experiment,FreeShell
+    from contact_cycle_4f20805d import Contact,Experiment,FreeShell,Rotation,left_jacobian
     doc = json.loads((args.origin/'cycle.json').read_bytes())
     p = argparse.Namespace(**doc['parameters'])
     shell = FreeShell(args.cache,p.nr,p.nt,p.K,p.M,p.h,grid_dir=args.grid_dir)
@@ -206,12 +231,53 @@ def replay(args):
     A = ex.constraint_rows
     gauge = float(np.max(abs(A@x)/np.linalg.norm(A,axis=1)))
     proper = ex.pose_branch(x,p.end=='sync')['proper_pose']
-    check(ginf<=p.gtol and gauge<1.e-7 and proper and row['stationary'],'Last-state fixture/stationarity differs')
+    if not doc['releases']:
+        check(ginf<=p.gtol and gauge<1.e-7 and proper and row['stationary'],'Last-state fixture/stationarity differs')
+    else:
+        # Completed loading has no new angular continuation anchored on its final row.
+        # Preserve original stationarity labels and independently evaluate already saved releases.
+        check(np.isfinite(ginf) and gauge<1.e-7 and proper==row['proper_pose'],'Complete-path final fixture replay differs')
+    release_checks=[]
+    with np.load(args.origin/'states.npz',allow_pickle=False) as archive:
+        for j,rr in enumerate(doc['releases']):
+            rx,rd=archive['release_x'][j],archive['release_d'][j]
+            ri,kind=int(archive['release_from_index'][j]),str(archive['release_hand'][j])
+            check(ri==rr['from_index'] and kind==rr['release'],'Released archive identity differs')
+            rot,shift=archive['release_rotvec_rad'][j],archive['release_shift_mm'][j]
+            check(np.array_equal(rot,rr['pose_increment_rotvec_rad']) and np.array_equal(shift,rr['pose_translation_mm']),
+                  'Release pose coordinates differ')
+            ru,rg=shell.energy_gradient(rx)
+            rc=rs=0.;project=ex.W
+            if kind=='waist':
+                check(np.all(rd==0) and np.all(rot==0) and np.all(shift==0),'Waist release carries an unsupported fixture displacement')
+                projected_release=project.T@rg
+            else:
+                check(kind=='polar','Unknown release hand')
+                project=ex.Wrel
+                rc,rcg,rcd,_,rstats=contact.value(rx,np.deg2rad(doc['states'][ri]['theta_deg']),rd,p.penalty,
+                    Rotation.from_rotvec(rot).as_matrix(),shift)
+                projected_release=project.T@(rg+rcg)
+                if p.gap=='compliant':
+                    rs=.5*p.finger_stiffness*float(rd@rd)
+                    projected_release=np.r_[projected_release,rcd+p.finger_stiffness*rd]
+                projected_release=np.r_[projected_release,(left_jacobian(rot).T@rstats['pose_moment_Nmm'])/30,
+                                        rstats['pose_force_N']]
+            pieces=shell.strains(rx)
+            values_r=dict(membrane_J=pieces['membrane_J'],bending_J=pieces['bending_J'],contact_J=rc/1000,
+                          finger_J=rs/1000,total_potential_J=(ru+rc+rs)/1000)
+            check(all(np.isclose(values_r[k],rr[k],rtol=2.e-7,atol=2.e-10) for k in values_r),
+                  'Stored release physical energy replay differs')
+            rinf=float(np.max(abs(projected_release)))
+            pose=ex.pose_branch(rx,p.end=='sync' and kind!='polar')['proper_pose']
+            check(np.isfinite(rinf) and pose==rr['proper_pose'],'Stored release fixture replay differs')
+            release_checks.append(dict(index=j,source_index=ri,release=kind,x_sha256=raw(rx),d_sha256=raw(rd),
+                independent_grad_inf=rinf,native_grad_inf=rr['grad_inf_scaled'],native_stationary=rr['stationary'],
+                independent_stationary=bool(rinf<=p.gtol and pose),evaluated=values_r,proper=pose))
     save(args.replay_output,dict(index=row['index'],theta_deg=row['theta_deg'],direction=row['direction'],
         x_sha256=raw(x),d_sha256=raw(d),evaluated={k:float(v) for k,v in values.items()},
         value_differences={k:float(values[k]-row[k]) for k in values},
         grad_inf_scaled=ginf,stored_grad_inf_scaled=row['grad_inf_scaled'],normalized_fixture_residual=gauge,
-        stored_spectrum=row['stability_check'],new_optimization_performed=False))
+        stored_spectrum=row['stability_check'],already_saved_releases=release_checks,new_optimization_performed=False))
 
 
 def readbacks(out, child, final):
@@ -298,7 +364,8 @@ def main():
         audit['wrapper_status'] = child['status']
         audit['stage'] = 'completed' if result.returncode==0 else 'checkpointed incomplete continuation'
         if result.returncode==0:
-            check(child['status']=='completed' and audit['final']['saved_rows']==parent['planned_loaded_count'],
+            check(child['status']=='completed' and audit['final']['saved_rows']==parent['planned_loaded_count'] and
+                  audit['final']['saved_releases']==audit['final']['planned_release_count'],
                   'A successful wrapper did not finish all original states/readbacks')
             audit['readback'] = readbacks(out,child,audit['final'])
         save(audit_file,audit)
