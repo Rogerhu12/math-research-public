@@ -1,0 +1,111 @@
+{
+  "schema": "q151-rendered-small-returned-table-figures-v1",
+  "source_run": "46931697963",
+  "source_physics_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "plan_sha256": "ab57f1af17b43082ff9e8c214332a24ee91a33aec993241ecda0707a688ed251",
+  "script_sha256": "08ddcb8e293e2b3c5a7ce97c0295feed65a5e72e04f900edfa3e394938a6c633",
+  "matplotlib_version": "3.10.8",
+  "inputs": {
+    "H150-h010": {
+      "case": "free-all-H150-h010-K17",
+      "summary_sha256": "00278ee98163eba7b9a5e88c5836a881cdbc9f2e0665be096981eafbb9a4da53",
+      "states_csv_sha256": "90629ea29395cbcf52b8c41a9d49eefd002ae5e9659c429e365171818629f609",
+      "official_artifact": {
+        "id": 15660233200,
+        "sha256": "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 9.000005601889072e-14
+    },
+    "H150-h020": {
+      "case": "free-all-H150-h020-K17",
+      "summary_sha256": "422861ff483a559f852441137939afb20d8be2ddc27d2a1fbeef8ba196ce4dca",
+      "states_csv_sha256": "5b5fb637defcad4bd200e8ee950ce8acf74e96cd006225d3ef4147d32c85a3ef",
+      "official_artifact": {
+        "id": 15671016193,
+        "advertised_sha256": "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 8.673617379884035e-19
+    },
+    "H150-h040": {
+      "case": "free-all-H150-h040-K17",
+      "summary_sha256": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051",
+      "states_csv_sha256": "7435beca9cc90a97885e284827eb440bf66ccbc3860dabb38e817adc6bb9c76c",
+      "official_artifact": {
+        "id": 15676207705,
+        "advertised_sha256": "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 6.938893903907228e-18
+    },
+    "H150-h060": {
+      "case": "free-all-H150-h060-K17",
+      "summary_sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f",
+      "states_csv_sha256": "7196b345c3a609ad9d70eb47d58a512e5d8e30d80d72b0bed8b02137cb05eaf9",
+      "official_artifact": {
+        "id": 15645460880,
+        "name": "q151-extension-46931697963-1-free-all-H150-h060-K17",
+        "digest": "sha256:a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+        "bytes": 2489335
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 2.7755575615628914e-17
+    },
+    "H150-h080": {
+      "case": "free-all-H150-h080-K17",
+      "summary_sha256": "8d80db03d67fa462fa244740c7866323ae1bd3499a321720789282779e196d48",
+      "states_csv_sha256": "f227373fc1464b507e997b99dbb0f3afdc2db50779f885b191491a2aed7d07fe",
+      "official_artifact": {
+        "id": 15686826846,
+        "advertised_sha256": "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 5.551115123125783e-17
+    },
+    "D150-h060": {
+      "case": "free-all-D150-h060-K17",
+      "summary_sha256": "5cf038ad6aaea0f8928fc2f293efc722e370b3f728ce25a39c781bd156c4d7b5",
+      "states_csv_sha256": "e96037135a19bdf4cbacd8c0c0eb15d4a368c20b27c9301287c0c722c743d1a7",
+      "official_artifact": {
+        "id": 15690242117,
+        "advertised_sha256": "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6"
+      },
+      "counts": {
+        "amplitude": 250,
+        "cycle": 74
+      },
+      "native_energy_closure_max_J": 2.7755575615628914e-17,
+      "parameter_name": "free_shell_D150_h060_K17_summary_4f20805d.json",
+      "parameter_sha256": "69c269b1383b0b7e1dc2c8e320673542e3b8258483e0e96cb24c59577dfc0831"
+    }
+  },
+  "new_equilibrium_solves": 0,
+  "new_integrations": 0,
+  "physical_convergence_accepted": false,
+  "files": {
+    "q151_amplitude_D150_h060_K17_4f20805d.png": {
+      "bytes": 175944,
+      "sha256": "fc5bc1c211d5a518bd96c9896e23641c4377d8eeb00d1119ae22437f44f5d6c9"
+    },
+    "q151_phase_only_H150_h010_H150_h020_H150_h040_H150_h060_H150_h080_D150_h060_K17_4f20805d.png": {
+      "bytes": 168217,
+      "sha256": "bc301289801618e100586f74da1dd7e0ca2b68446303ed6f555e88507371678c"
+    }
+  }
+}

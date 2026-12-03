@@ -755,6 +755,60 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H020_fixed_sync_L2_prefix85": {
+      "state": "original_time_budget_prefix_and_unique_continuation_prepared",
+      "run": 46926975423,
+      "artifact": 15689905866,
+      "zip_sha256": "f59fe03fe5543845ab0eb6cc3a42800d3444cd367ced7d21f76dc8d2e6cfb2c0",
+      "loaded": 85,
+      "next_index": 85,
+      "next_theta_deg": 295,
+      "remaining_loaded": 60,
+      "receipt": "results/contact_h020_fixed_sync_timeout_text_4f20805d.json",
+      "receipt_sha256": "22d48abf572c425a490a258eed12142ec33431887fd19b8363ed8b028d410b3b",
+      "independent_binary_verification": "required_before_continuation"
+    },
+    "D150_K17_first_reception_prepared": {
+      "state": "official_native_result_returned_four_small_sources_read_full_archive_reception_prepared",
+      "run": 46931697963,
+      "artifact": 15690242117,
+      "zip_sha256": "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6",
+      "source": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "cycle_received": "results/free_shell_D150_h060_K17_cycle_received_4f20805d.json",
+      "cycle_received_sha256": "f02babdcfc5ef99aebf77feb0bf552341aa11a0f8b9a39c2ed5a4fb1819039bf",
+      "plan": "parameters/free_shell_D150_h060_K17_reception_4f20805d.json",
+      "plan_sha256": "6895e13353ad686db523cddead550ce8e7b83ed761e21add3b2cff37b8ce6ff2",
+      "completed_independent_zip_audits": 0,
+      "new_equilibria": 0,
+      "new_integrations": 0
+    },
+    "radial_well30_source_equilibrium": {
+      "state": "two_radial_rules_stationary_phase_only_K17_other_physical_axes_open",
+      "run": 47016983500,
+      "artifact": 15689563861,
+      "zip_sha256": "9907709c40531673f1ea9e513ae875f30cf7bf143d849fdf5eb546a972d59d47",
+      "receipt": "results/free_shell_H060_K17_well30_aligned_observed_4f20805d.json",
+      "receipt_sha256": "2cc2df3fd4cabafcb62018fdd77a9be7fd8e0a88785e90174570c3c53c7b9e3c",
+      "zero_well_comparison": "results/free_shell_H060_K17_zero_well30_comparison_4f20805d.json",
+      "zero_well_comparison_sha256": "06d64091afb3b7f844747870b33bd1bc6a01978a12a4dab86c72e9a556bcee24",
+      "physical_barrier_certified": false
+    },
+    "contact_software_and_local_angle_returned": {
+      "software_run": 47036070638,
+      "software_artifact": 15689628064,
+      "software_receipt": "results/contact_sync_binary_compact_receipts_4f20805d.json",
+      "software_receipt_sha256": "afde80b1199e6064c31190c594a91bf38123a98624e7e57bbcca18ab84fb7407",
+      "all_software_stages_passed": true,
+      "new_software_equilibria": 0,
+      "angle_run": 47016983500,
+      "angle_artifact": 15688949018,
+      "angle_receipt": "results/contact_local_angle_return_4f20805d.json",
+      "angle_receipt_sha256": "9dcf2223b46363673ce11b4218e4aaef73dc71e20d95debaa4c696cb6dcc4272",
+      "actual_new_angle_equilibria": 24,
+      "independent_field_passes": 0,
+      "work_relative_change": 0.2540637641809711,
+      "physical_hysteresis_certified": false
+    },
     "progress16_recovery": {
       "receipt": "results/extension_progress16_recovery_4f20805d.json",
       "receipt_sha256": "7980888c3c37f0a106eb163a41199279f8b4f1a1a0104d105824523d1f44b2a7",
