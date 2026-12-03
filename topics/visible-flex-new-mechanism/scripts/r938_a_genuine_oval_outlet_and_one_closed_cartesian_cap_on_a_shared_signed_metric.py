@@ -9,6 +9,8 @@ verification. All calculations are made by the selected public Actions job.
 """
 import argparse
 import hashlib
+import math
+from fractions import Fraction as R
 import json
 import time
 from pathlib import Path
@@ -221,10 +223,12 @@ class MaterialRead:
         self.h=np.diff(ends)/2
         sites=(ends[:-1,None]+ends[1:,None])/2+self.h[:,None]*GAUSS_X
         self.vi=material.base(sites)[1];self.di=material.changes(sites)[1]
+        self.ballquad=sites>=material.ball
+        self.ball_zprime=np.sin((material.end-sites)/RS)
 
     def fields(self,g):
         v=self.vi+self.di@g
-        zz=np.sqrt(np.maximum(1.e-12,1-v*v))
+        zz=np.where(self.ballquad,self.ball_zprime,np.sqrt(np.maximum(1.e-12,1-v*v)))
         zd=np.where(abs(v)<1-1.e-12,-v/zz,0.)
         z=self.m.z0+np.r_[0.,np.cumsum(self.h*(zz@GAUSS_W))][self.ids]
         dz=np.vstack((np.zeros((1,len(g))),np.cumsum(self.h[:,None]*np.einsum("rc,rcj,c->rj",zd,self.di,GAUSS_W),axis=0)))[self.ids]
@@ -426,6 +430,87 @@ class Fit:
         self.last=c.copy();self.cache=(np.concatenate(vals),np.vstack(jacs));return self.cache
 
 
+
+def exact_reference(controls):
+    """A posteriori rational bound for the one frozen rotational reference."""
+    def add(a,b):
+        return [(a[i] if i<len(a) else 0)+(b[i] if i<len(b) else 0) for i in range(max(len(a),len(b)))]
+    def scale(a,t):return [x*t for x in a]
+    def mul(a,b):
+        z=[R(0)]*(len(a)+len(b)-1)
+        for i,x in enumerate(a):
+            for j,y in enumerate(b):z[i+j]+=x*y
+        return z
+    def val(a,x):
+        y=R(0)
+        for i in reversed(a):y=y*x+i
+        return y
+    def power(l,h,n):return [math.comb(n,i)*l**(n-i)*h**i for i in range(n+1)]
+    def compose(a,l,h):
+        y=[R(0)]
+        for i,x in enumerate(a):y=add(y,scale(power(l,h,i),x))
+        return y
+    def bounds(a):
+        d=len(a)-1
+        y=[sum(a[i]*R(math.comb(j,i),math.comb(d,i)) for i in range(j+1)) for j in range(d+1)]
+        return min(y),max(y)
+    def sqlo(x):
+        if x<0:raise ValueError("Non-real square root in reference certificate")
+        k=2**92
+        return R(math.isqrt(x.numerator*k*k//x.denominator),k)
+    def squp(x):return sqlo(x)+R(1,2**92)
+    def outward(x):return [str(x.numerator),str(x.denominator)]
+    t,d,T,b,r,e=R(2,25),R(1,10**6),R(24,25),R(23,25),R(3,5),R(1,250)
+    X=mul(mul([t,d],[t,d]),mul([1,0,0,-10,15,-6],[1,0,0,-10,15,-6]))
+    v0=t**3/50;vv=[v0]+[d*R(3,50)*x/(i+1) for i,x in enumerate(X)]
+    a=sum(vv);p=1+t**4/200+d*sum(x/(i+1) for i,x in enumerate(vv))
+    centres=list(map(R,[".28",".48",".72","1.045","1.245"]))
+    widths=list(map(R,[".215",".3",".22",".24",".172"]))
+    G=list(map(lambda q:R.from_float(float(q)),controls))
+    cuts=sorted({R(0),T,*centres,*[c-w for c,w in zip(centres,widths)],*[c+w for c,w in zip(centres,widths)]})
+    S=[0,0,0,0,0,21,-35,15]
+    zlo=R(5,1000)+(t+d)*sqlo(1-a*a);zhi=R(5,1000)+t+d
+    radiuslo=sqlo(p*p+zlo*zlo);radiushi=squp(p*p+zhi*zhi)
+    kmax=R(1001,1000);peak=R(0);span=0
+    for start,end in zip(cuts[:-1],cuts[1:]):
+        for j in range(64):
+            lo=start+(end-start)*j/64;hi=start+(end-start)*(j+1)/64;h=hi-lo;mid=(hi+lo)/2
+            v=add([a],scale(compose(S,lo/T,h/T),-(a+b))) if mid<T else [-b]
+            for xc,w,coef in zip(centres,widths,G):
+                if abs(mid-xc)>=w:continue
+                # d/ds [ .012 coeff (1-y^2)^5 ] = -.12 coeff y(1-y^2)^4/w.
+                wl=(lo-xc)/w;wh=h/w;poly=[R(0)]
+                for k in range(5):poly=add(poly,scale(power(wl,wh,2*k+1),(-1)**k*math.comb(4,k)))
+                v=add(v,scale(poly,-R(3,25)*coef/w))
+            vl,vh=bounds(v);vm=max(abs(vl),abs(vh));peak=max(peak,vm)
+            vmin=R(0) if vl<=0<=vh else min(abs(vl),abs(vh))
+            if vm>=1:
+                bad=max(abs(val(v,x)) for x in (R(0),R(1,2),R(1)))>=1
+                return dict(complete=False,reason="frozen slope witness reaches one" if bad else "Bernstein slope range reaches one",
+                            certified_invalid_witness=bool(bad),interval=[str(lo),str(hi)],abs_slope_upper=outward(vm))
+            pp=[(i+1)*x/h for i,x in enumerate(v[1:])] or [R(0)]
+            k0,k1=bounds(pp);low=sqlo(1-vm*vm);up=squp(1-vmin*vmin)
+            pc=[p]+[h*x/(i+1) for i,x in enumerate(v)]
+            pl,ph=bounds(pc)
+            if pl<=0:return dict(complete=False,reason="positive radius not certified",interval=[str(lo),str(hi)])
+            kmax=max(kmax,up/pl,max(abs(k0),abs(k1))/low)
+            zlo+=h*low;zhi+=h*up;p=sum(pc);span+=1
+            radiuslo=max(radiuslo,sqlo(p*p+zlo*zlo));radiushi=max(radiushi,squp(ph*ph+zhi*zhi))
+    cblo=sqlo(1-b*b);cbhi=squp(1-b*b)
+    if p<=r*cbhi+e or zlo<=r:
+        return dict(complete=False,reason="round tail orientation or remaining cone not certified")
+    polehi=zhi+cbhi*p/b-(1-b)*r/b+e*(cbhi/(2*b)+cbhi)
+    # The cone starts at this bounded endpoint; every transition point lies
+    # within e of its spherical endpoint, whose norm is at most pole height.
+    radiushi=max(radiushi,polehi+e)
+    kmax=max(kmax,1/r,cbhi/(r*cblo-e/2))
+    return dict(complete=True,defined_full_rotational_reference=True,nonpolar_slope_upper=outward(peak),
+                reference_D_lower=outward(2*radiuslo),reference_D_upper=outward(2*radiushi),
+                reference_kappa_upper=outward(kmax),reference_normal_tube_lower=outward(1/kmax),
+                full_initial_point_one_D_proved=bool(2*radiushi*kmax<=10),panels=span,
+                conservative_display=[float(2*radiuslo),float(2*radiushi),float(kmax),float(1/kmax)])
+
+
 def collar_value(field,t,u):
     """The same frozen complete C2 trace used in the terminal Cartesian lift."""
     knots=field["times"];i=int(np.clip(np.searchsorted(knots,t,side="right")-1,0,len(knots)-2))
@@ -447,7 +532,7 @@ def disk_pole(model,c):
     x,xt,_,xtt,_,_=(a[0] for a in Y)
     U=np.stack((-xt[0],-xt[2]));g=U@U.T;N=np.cross(*U);a=norm(N)
     if a<1e-12:return dict(area=float(a),regular=False)
-    N/=a;mixed=xtt[1]-(xtt[0]+xtt[2])/2
+    N/=-a;mixed=xtt[1]-(xtt[0]+xtt[2])/2
     II=np.array([[xtt[0]@N,mixed@N],[mixed@N,xtt[2]@N]])
     k=np.linalg.eigvals(np.linalg.solve(g,II))
     return dict(regular=True,position_spread=float(norm(x-x[0]).max()),area=float(a),
@@ -515,7 +600,7 @@ def full_comparison(model,Y,normal,p,z,s,u,field,diameter_sample):
                 sampled_normal_chord=float(ratio),sample_ratio_is_not_a_directed_D_upper_bound=True)
 
 
-def finite_record(model,c,s,u,field,output,tag):
+def finite_record(model,c,s,u,field,output,tag,certificate):
     tab=model.table(s,u);Y=tab.values(c)[0];p,v,pp,z,dz=tab.mat.fields(c[model.k:])
     if (p[:-1]<=0).any():raise ValueError("Chosen finite model has nonpositive angular scale")
     stats,theta,N=embdiag(Y,p)
@@ -523,7 +608,8 @@ def finite_record(model,c,s,u,field,output,tag):
     kr=np.divide(abs(pp),refz,out=np.full_like(v,1/RS),where=refz>1e-9)
     kc=np.divide(refz,p,out=np.full_like(v,1/RS),where=p>1e-8)
     delta=np.max(np.diff(s));rad=np.hypot(p,z)
-    stats["common_reference"]=dict(D_sample=float(2*rad.max()),mesh_arclength_padding=delta,
+    stats["common_reference"]=dict(defined_full_reference_certified=certificate["complete"],
+        readings_are_clamped_surrogate_if_no_valid_reference=not certificate["complete"],D_sample=float(2*rad.max()),mesh_arclength_padding=delta,
         kappa_sample=float(max(kr.max(),kc.max())),changed_max_abs_v=float(np.max(abs(v[np.any(tab.mat.C!=0,axis=1)]))),
         reference_terminal_pole_height=float(z[-1]),signed_profile_peak_pdd=float(pp.max()),
         radius_if_simple_meridian_verified=float(1/max(kr.max(),kc.max())),actual_meridian_controls=c[model.k:].tolist())
@@ -537,6 +623,16 @@ def finite_record(model,c,s,u,field,output,tag):
     # regular Cartesian chart there instead of dividing an angular jet by zero.
     Ny=np.zeros_like(Y[0]);Ny[:-1]=N
     stats["full_labeled_comparison"]=full_comparison(model,Y,Ny,p,z,s,u,field,2*rad.max())
+    if certificate["complete"]:
+        upper=certificate["conservative_display"][1]
+        cmp=stats["full_labeled_comparison"]
+        cmp["finite_O3_RMS_over_enclosed_reference_D_upper"]=cmp["O3_RMS_lower"]/upper
+        cmp["finite_terminal_sample_diameter_excess_over_reference_D_upper"]=cmp["terminal_sampleD"]-upper
+    else:
+        cmp=stats["full_labeled_comparison"]
+        for k in ("O3_RMS_lower","half_pair_distortion","reference_sampleD","O3_RMS_fraction_using_sampleD"):
+            cmp.pop(k,None)
+        cmp["reference_comparison_valid"]=False
     # Both physical sides of every radial seam are already part of s; here the
     # cell-interior check is an independent centered difference of positions.
     interior=s[(s>.001)&(s<model.m.end-.001)][::max(1,len(s)//15)]
@@ -591,7 +687,7 @@ def main():
         a0,a1=bfields
         report["fixed_negative_comparison"]=[float(norm(a1["xyz"][::2,j]-a0["xyz"][:,j]).max()) for j in range(3)]
         field=bfields[-1]
-        if report["negative"][-1]["negative_position_EFG"][-1]>1e-6 or max(report["fixed_negative_comparison"])>1.e-5:
+        if max(report["negative"][-1]["negative_position_EFG"])>1e-6 or max(report["fixed_negative_comparison"])>1.e-5:
             raise ArithmeticError("The genuine negative position/refinement did not pass the numerical inlet gate")
         model=Cartesian(mat,field,radial=cfg["radial_basis"],high=cfg["largest_harmonic"])
         c=np.zeros(model.N);c[model.k:]=np.asarray(cfg["initial_material_controls"])
@@ -612,9 +708,10 @@ def main():
         report["frozen"]=saved(out/"one-signed-material-and-cap.npz",controls=c,centers=CENTERS,widths=WIDTHS,
                                spline_knots=model.spl.t,negative_sha=report["negative"][-1]["checkpoint"]["sha256"])
         save()
+        cert=exact_reference(c[model.k:]);report["frozen_reference_certificate"]=cert;save()
         for i,(ns,nu) in enumerate(cfg["validation"]):
             s=mat.grid(ns,np.r_[model.qknots,model.lift]);u=2*np.pi*np.arange(nu)/nu
-            rec=finite_record(model,c,s,u,field,out,f"complete-closed-map-{i}")
+            rec=finite_record(model,c,s,u,field,out,f"complete-closed-map-{i}",cert)
             report["fixed"].append(rec);save()
             print("CLOSED_SIGNED",i,json.dumps({k:rec[k] for k in ("true_relative_Gram","true_principal_peak",
                    "conditional_negative_turn_integral","common_reference","full_labeled_comparison","common_polar_jet")}),flush=True)
