@@ -1,0 +1,89 @@
+name: Read the same three whole wide metrics through one bipolar Green coordinate each
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  green:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_three_saved_wide_metrics_in_bipolar_Green_coordinates.py
+            /topics/visible-flex-new-mechanism/computations/read-the-existing-whole-wide-metric-by-bipolar-Green-20261203.json
+      - name: Verify the already returned physical maps and source identity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes());p=cfg['parent']
+          raw=(base/cfg['source_path']).read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==cfg['source_git_blob']
+          compile(raw,str(base/cfg['source_path']),'exec')
+          m=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}"]))
+          assert m['id']==p['artifact'] and m['workflow_run']['id']==p['run'] and not m['expired']
+          assert m['size_in_bytes']==p['archive_bytes'] and m['digest']=='sha256:'+p['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: recovered-wide-and-true-phase-47058176406-1
+          path: original-maps
+          run-id: 47058176406
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned finite-element linear algebra
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve three new global Green systems without repeating any old physical solve
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          source=root/cfg['source_path'];folder=Path('green-result');folder.mkdir()
+          start=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(source),'--config',str(config),'--input','original-maps','--out',str(folder)])
+          receipt=dict(run=os.environ['GITHUB_${{ github.run_id }}'],commit=os.environ['GITHUB_SHA'],returncode=code,
+              outer_actual_ns=time.perf_counter_ns()-start,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+              config_sha256=hashlib.sha256(config.read_bytes()).hexdigest())
+          summary=folder/'summary.json'
+          if summary.exists():
+              raw=summary.read_bytes();s=json.loads(raw)
+              receipt.update(status=s['status'],error=s.get('error'),contained_ns=s['contained_ns'],
+                  summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  old_physical_PDE_steps=s['old_physical_PDE_steps'],old_position_reads=s['old_position_reads'],
+                  old_fits=s['old_fits'],new_scalar_Green_systems=s['new_scalar_Green_systems'])
+          (folder/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('ACTUAL_WHOLE_METRIC_GREEN_RECEIPT '+json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: three-whole-wide-bipolar-Green-RUN_ID-${{ github.run_attempt }}
+          path: green-result/
+          if-no-files-found: warn
+          retention-days: 7
