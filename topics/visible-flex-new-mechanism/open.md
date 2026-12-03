@@ -124,3 +124,8 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 [整新流桥](notes/2026-12-03-47171640683-the-first-full-transverse-flow-bridge-and-three-saved-integer-witnesses.md)的两个70列系统虽降低自身坏峰，κ112.9497/common .574707/flow负均不胜7c8，旧基保留。下一先在同一峰位拆真实未混图、盘与λ′/λ″贡献，改为直接物理(φ,η)图域的ρ端数据，不重70列。[Hausdorff门与三位置形式](results/R938-a-failed-latitude-rolling-test-excludes-a-whole-Hausdorff-neighborhood-and-has-a-three-position-form.md)已证，但参考母图自身落输入盒尚未认证。
 
 新的浅硬圆帽也已被[R927逆向](results/R938-reversing-the-full-circular-Cauchy-data-excludes-the-shallow-round-ended-clock.md)排精确目标，最终4bba/17215/efd3包**未主发、0计算**；此前open的浅球口拟合计划撤下。六轴和full-normal代数保为必要/初始化；必须改真正非全等的同g非圆盘全rim，继续两端T/空间闭合，不能只刚移同一硬帽。
+
+
+## 第18整腰已付，真实等长与非圆同g帽接续
+
+[第18实际](notes/the-calibrated-waist-and-whole-axis-lengths-on-the-eighteenth-material-sphere.md)修腰至2.665e−15，固定g新146×144误差.685528，真实轴长2.173821/1.587720迫使误差≥.304242；不能再靠换叶解除，下一改变真实两轴及全角位置并保全部guard最坏预算−.0080603。新的[不同空间同g极帽](results/R938-three-genuinely-different-spatial-polar-caps-on-one-round-metric-and-their-complete-receiving-traces.md)给h=.84+.1λ真实全rim与自身厚管，接续必须解全T及全部位置缝。宽桥新直接物理η/φ图先核cdcb峰五项贡献，再算新72/107列，0重旧拟合。全部闭族验收尚未完成。
