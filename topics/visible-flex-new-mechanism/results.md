@@ -58,3 +58,6 @@
 
 - **已证明：[保护整条连续宽腰的一张Cartesian闭帽及真尾误差公式](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)**。同一X三主迹给全C²真缝，有限插值/节点求值误差独立计；只证闭位置与可估修正，不预判正则、同g、全厚或精确极限。
 - 三镜圆作用定理已加强：真平腰使两个水平候选轴由Gauss–Bonnet排除，竖轴λ径向等价于该光滑镜球存在任一非平凡连通内在等距群，无隐藏换标circle。
+
+
+- **已证明**：[R938 同一Cartesian六jet的四多项式全正常管判据](results/R938-a-pointwise-Cartesian-two-jet-test-for-the-global-normal-tube-of-the-wide-carrier.md)：消去正常偏移采样，以Gale–Nikaidô全局单射得到闭球reach；原腰r=.30有四严格余量。
