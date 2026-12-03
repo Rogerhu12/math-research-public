@@ -385,3 +385,9 @@
 
 [完整记录](notes/2026-12-03-first-actual-wide-shoulders-and-partial-ruling-frontier.md)：.06两profile采样κ8.489/9.215，固定缝半径样本.263883/.143048D下；有严格闭形存在和D，但尚无接后厚度或共同g。实际flat全位置二jet `cdea0fe...` 已留给新高度/材料叶联合设计。另一旧corrected-face ruling首跑192/192过、305仍pending，没有完整括；全.06存在已由独立transfer证明，保留frontier而不重算。
 
+
+
+### 原.03固定两缝的全插值厚度排除（2026-12-03）
+
+[有向完整记录](notes/2026-12-03-directed-fixed-narrow-seam-exclusion.md)：f37d首run46996972455用14个真点/44次定址Gibbs，两组同柱真端点各独立满足10U<Dlower，故所有保持该两缝位置与切面的C²插值都不满足reach≥.1D。另两侧真横向K一阶跳跃有异号严格分离，排当前.03静态profile的完整纵移群。两个排除的范围明确：不排新外缝或移动图。完整actual报告ecf7cba6留存。
+
