@@ -262,3 +262,8 @@
 ### 真闭解析中间环实现所需负度脐点过渡
 
 [实体脐点过渡](results/a-closed-analytic-umbilic-transition-ring-of-negative-degree-between-the-true-shoulder-and-an-even-polar-disk.md)明确真J12半周迹差A绕数0与偶极盘−1的变化，并构造有完整世界坐标的平面闭环、精确Darboux框和解析GC开放领，含一对半转负度脐点。例P=1,V=1/20,e=1/2在中央环|II|<1.703，某个双侧开放领拥有整个半径.5正常坐标；两端绕数确为0→−1。它提供可用的厚中间实体，仍须将其实际位姿、全形迹和度量分别接到真肩及极盘，未宣称完成全闭对象。
+
+
+## 四个实际同步位置步与完整刚体摆位规则
+
+[四步正式实返](notes/R938-four-simultaneous-metric-phase-and-curvature-decreases-on-the-wide-sphere.md)全部降低三项实际预算，当前8b40bc86仍未达度量/曲率要求；仅测小步导致的缺口已识别，未测大步继续。[法向帽凸曲率界](results/R938-a-sharper-convex-curvature-bound-from-the-actual-range-of-the-normal.md)由严格3×3条件保真实法向范围，并用支撑函数和全方向界控制同一位置曲率。[整盘摆位与单一世界桥](results/whole-polar-placement-and-a-single-world-position-bridge-matching-the-two-registered-rim-jets.md)以全盘直径/法带必要条件选刚姿，用两端真位置径向二阶jet给实际C²候选；浸入、固定g及全管仍须完成。
