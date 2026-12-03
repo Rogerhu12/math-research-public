@@ -241,3 +241,5 @@
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1095 给原 p^N 除点域 ordinary class group 的全层恢复。核中心−1消全Δ_N高阶cohomology而不除p群阶、唯一p素位类固定迫strict、局部像嵌套且pI_j⊂I_(j−1)，每步0/1再由偶性唯一补出usual所有Smith层。成功精度u_N≤2严格等价whole有限，非仅有限quotient。来源亲核Rubin §6；跨p上界继续。
 
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1096 完成原 n=p^m 反向纯轴的整切线、全旧行、低根真实有限Sha annihilator 与全点恢复。独立核完整 I² 权重及精度先后；得到全中间WC核和真实点范数，指定旧 z₀ 为norm。19:18 UTC起执行器502，恢复后内存盘清空；已重取depth1部分clone、真pull并检查规则blob未变，scratch稿及所有已推证明保留。R1086 Actions p11通过、p23 exit137，登记run和哈希，主目标仍未完成。
+
+- 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1097 实现两差分态射的连通核并精确计算整个通常分裂核 Z/n²。根核循环局部 coset criterion、两个 aug/n 实际态射及自然 Tate 维移；全中间限制为模群阶，period=index在同一U中实现。保存旧E389本节正文，当前门移到真正原base-divisible源。

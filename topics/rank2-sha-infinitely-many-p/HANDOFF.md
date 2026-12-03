@@ -17,6 +17,7 @@
 
 ## 最新完成的结论
 
+- [R1097](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md)：在 R1096 真 U 的两差分态射核 A 上，整个 WC 分裂核为通常 Z/n²，原各类 period=index，所有中间域限制精确降模。两个实际 A→E 推前给旧平面两基，其共同核为 nZ/n²。该变簇的阶增长没有给原 fixed E 的新成功素数。
 - [R1096](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md)：对任意 n=p^m 和预定精度，原完整反向纯轴的全部旧行可在 Zp[C_n] 一并杀去。整切线通过 Z/n 校准，I² 的带权群代数处理所有低根；有限预算先于新标数。所得真实 z 给 M_U=M_K⊕V，V=Zp[G]/ZpN_G。所有中间域 whole WC 核恰为原 usual 平面之相应子群，大小为次数；任意 F⊂F′ 的点范数为 [F′:F]M_K⊕V^{Gal(U/F)}。指定旧 z₀ 真为 U/C₀ 范数，原 norm-kernel Ш 类为零。导子可依赖精度，仍与 base bad 假设相容。
 - [R1095](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md)：原除点域普通类群的全层恢复；保 wild coinvariant，不除 p 群阶。有限性证书允许原非零有限 Ш。
 - [R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md)：原 raw 系统首个非零 squarefree 度=usual 余秩−1；残差层为 strict Sel_p 维数，含真实重复矩下降缺陷。
@@ -30,7 +31,7 @@
 18:58 UTC 写满后把本会话两 clone 移至 /dev/shm 并保原路径链接；19:18 UTC 后执行器再报502，恢复时内存盘已清空。已以 depth1、filter=blob:none 重新部分克隆两库到原链接目标，并真实 pull；所有既有提交和 scratch 证明稿均保留。未删他人文件。后续须持续保存已完成结论。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：6ddfa41322899f5442bd60ea3e604142e97ccfb0；真实 pull：2026-12-03 19:33:27 UTC。
+公开已读：f1d6b90bd18d8e88c0466678b2e10aa8eb89e602；真实 pull：2026-12-03 19:40:07 UTC。
 私库已读：7bc0b1c34f4d7180298264547b7d913434659bba；真实 pull：2026-12-03 19:32:36 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

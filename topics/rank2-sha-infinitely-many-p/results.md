@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1097（已证明）**：[原两差分态射的整个通常分裂核及椭圆推前](results/R1097-the-entire-usual-splitting-kernel-of-the-two-difference-morphism.md)。在 R1096 的实际 U/K 上取 B=Res E、D=ker N、A=ker((s−1,t−1):B²→D)。A 连通，完整 WC 分裂核恰 Z/n²，且全部通常；局部按实际循环分解群与 coset 求和核对。两个整态射 aug(a)/n、aug(b)/n 推出原 usual 平面的两基，全部 A→E 推前共同核恰 nZ/n²。所有中间域限制为降模，原每个类 period=index，并由同一 U 的中间域实现。A 与域随 n 变，不给固定 E 的无穷有限性。
+
 - **R1096（已证明）**：[任意原素数幂的完整反向纯轴、全整点格与全部中间范数](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md)。先把真实切线校准到 Z/n，再于完整 Zp[C_n] 的 I² 中以有限群代数权重杀全旧行，保每个低阶 faithful 因子与全部当地条件。真正 norm-zero z 生成 coaugmentation 整格，M_U=M_K⊕V；每个中间域的 whole WC 核恰为原 usual 平面相应子群，任意 F⊂F′ 的真实点范数为 [F′:F]M_K⊕V^{Gal(U/F)}。指定旧 norm-kernel 类实际为零。导子依赖预定精度，未构造 base-divisible 新范数，也未得无穷研究素数。
 
 - **R1095（已证明）**：[一个原除点域的普通类群恢复所有较浅 usual 截断](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md)。在 K_N=Q(i)(E[p^N]) 的 ordinary class group 取完整 ψ_N coinvariant C_N，保留 wild 群不除其阶。若 u_j 为其长度≥j 的因子数，则同一精度的原 usual 因子数精确为 2⌈u_j/2⌉；局部像每步只加0或1，parity唯一补足。某N的u_N≤2 ⇔ 原 whole Ш[p∞]有限，成功即恢复全部非零有限因子。无需高权值或辅助导子，跨 p 的成功精度仍欠。
