@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 23:15:19 UTC / 67e2f204c80474a943b3b1e74244496d1bab3eac**。
 私库最近实际终端 pull 为 **2026-12-03 23:15:15 UTC / be6c0bd202c17e3719655e1d6d3648a9663447f1**；QUEUE本会话/2026-12-02进行中。
-native21为47090535734/job144655670269，公先22:35:26/末22:35:36，push22:35:38/22173cc9；art15781175600/750/146c027b36d28e551a13fbc0519d8097d94eac82aac34f9716efb9fd74d7ae08。下一真实pull≤23:35:36 UTC，宜23:20 rerun144655670269。
+native22为47090535734/job144678695393：公先23:15:07，私23:15:15；23:15:18推送ref冲突后立即真pull --rebase/双规矩检查，公末23:15:19，push23:15:21/6ef0c0cf9da29ac95a6bc68fd11e46c3f0a34112。art15784430369/1005/de83b35ec6edaa9ffd4f1735a92ab5f6c41e61f2daf25da6cbb07b7dee1b15e4。下一真实pull≤2026-12-04 00:15:19 UTC，宜23:55 rerun144678695393。
 根/题已读至上述实际pull提交；独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均无变；QUEUE c684d418a8cdb981e1e00e8421995649bee55f25正确。每次pull含NFF后查双README，有变只读差异立即执行并记commit；NFF立即pull --rebase再推循环，无force。API不算pull。
 无电脑/终端，根§8准小UTF8 API；全部科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只artifact，git存源/配置/run/hash，内时含于外时。3子代理Astra ultra：global专整体/跨题，exact真静态桥，cap真实闭面。#18协调comment-7392827540。
 
@@ -15,11 +15,11 @@ native21为47090535734/job144655670269，公先22:35:26/末22:35:36，push22:35:
 同闭连通M，全τ C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D。同一固定g全M×τ相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干整面mesh各<5MB。准确标数值/严格差距；全过后.5D/最大比例。**当前无合格完整闭族。**
 [本次前完整H](notes/2026-12-03-state-before-the-actual-wide-cap-and-two-coordinate-runs.md)串接1865024d、4cc89b25/4948cbe/bcf7472a/e13e94b3全部旧科学、成本和失败。active log-2026-12-03-2.md；GAPS37主5022f767。归档不撤结论；已付运算不重做。
 
-## 当前两个实际作业（23:10 UTC）
+## 当前实际对象与紧接（23:17 UTC）
 
-1. **真宽盘及新的整中桥**：run47224463106/job144674968415运行，trigger5651f170f1a264b2302dadc6c0ac985338367fb4。只读已付32k肩；新增128/256角、32/72步的正→平δ=2^-38实际过渡及真母线宽盘，固定H1.218/P.75；同时输出P=.36/.45/.55/.65/.75原材料两镜端迹与曲率预算下的竖向转弯容量。之后6新完整初形、1新方向×3交换、6物理试幅及2独立完整持出。源f8f2acfb/6a4da335/8bb4039d；cfg9e044f291df753465e73298094ff9f7fa48e4e1f，wf5be5f427。文件 computations/one-actual-wide-spindle-at-a-fixed-taper-and-a-registered-32768-angle-shoulder-20261203.json。先保留全部真宽盘输出；宽口可截短，不因.75某初形失败弃整个范围。
-2. **双材料坐标真实闭面续算**：run47224526104/job144675195370成功（6LP/18试，接受.2/.5；末1aec9b74，g .362554/phase1.026707/κ5.608509，峰t=.3397须释放；两法球仍失败），triggera409d197ff22f51a395fb1711156dd0a0089958c。从2a4c五图/共享profile定义一张全内区C² Hermite–Fourier位置、同原图重叠回拼和球内压缩；选择并固定正λ,p后，同时变XYZ、径标签和角标签。新纬圈用全2D反解及一张位置的6真导，首零态差与原图分列。源b4889b8f/88f6cea7/a5349b10/e2672632，cfg6ce72e71/wf2d97dc24；2新阶段×3交换×3分数。文件 computations/actual-two-material-coordinates-and-one-fixed-metric-from-the-finite-cone-sphere-20261203.json。
-**该次参考极点另有待修项**：有限盘Parseval周长不自动证明p'(0)=1；不能称此首发已给完整正规极g。cap已准备真极r≤.012置p=sin(ωr)/ω、.012–.028 C²混接原Parseval、λ=1；其余同g不变。勿因这项补定义重复本次LP。只消费返回实态再读这个新的真极领；旧首发对象与后继完整g分开登记。运动支撑.368–1.413远离极领。
+1. **宽盘已完成，下一用p=.55真实口**：[五口及首宽桥实返](results/R938-five-registered-rims-of-the-ruled-spindle-and-the-first-complete-bridge-to-its-widest-rim.md)main56bca771。run47224463106/job144674968415，6新seed/3LP/6trial，接受1/32，但.75桥独立g .7678/κ20.21及负内球仍失败。.75短轴Δy=.385912大于B4上窗.101808、B5/H上窗.121595，排该数值端的向上镜桥；.55两镜通过必要窗。只消费同一128/256实际taper/母线盘和已付32k肩，下一原函数整桥改用.55，不重任一端。fine宽盘1481403/a10f6b84db2237ced21ecb075d021717e626a3274bed848cc482321c41bda5f9，art15783447518/5161803；外254534484322含253798841940ns。完整源/配置/7成员/hash见note。
+2. **双坐标两步已付，先补完整参考再接实态**：[824真新纬实返](notes/2026-12-03-47224526104-two-accepted-spatial-and-material-steps-on-824-common-latitudes.md)maineae2992e。run47224526104/job144675195370有6LP/18试幅，接受.2/.5；末state3388/1aec9b74608bb1d34c99a89eebe4f8f51e883e602ff1c73374e160118f2089ec，g .362554/phase1.026707/κ5.608509，峰t=.3397在自由场.368之前。两向法球仍失败；内穿还稍坏，下一须释放该真左峰并同时约束两向球。新atlas相2a4c的零态X差.0001331/Xtt差.92495，不冒原图。art15783511209/85856842；外83741740960含83251020666ns。
+其参考2f338c13的非极λ,p已由一张正样条固定，但极盘Parseval不自动给p'(0)=1。cap的0LP reader将取r≤.012真圆极p=sin(ωr)/ω、.012–.028 C²混到Parseval，直接从已存盘系数封全极Gram；另以固定双极弦作D下界，严格读参考K=−(p''λ−p'λ')/(λ³p)。若K先天超(10/D)^2，换明确合曲率预算的完整参考再走，不重复旧6LP/18trial。超K排精确实现/趋零厚度序列，不能无定量证冒有限1e−6排除。运动支撑.368–1.413不交新极领。修正是新完整g，不把旧表称为已证正规全极g。
 
 必须读取实际回执、失败及接受态后继续；有限LP最优/线性预测不冒真实锥，拒步不冒全局不可行。
 
