@@ -5,12 +5,11 @@
   "level": "P-F24-meridian",
   "mode": "fixed",
   "label": "regional-meridian-H150-h060-a30-zero",
-  "at_utc": "2026-12-03T05:13:23.378246+00:00",
-  "elapsed_s": 3963.521695587,
+  "at_utc": "2026-12-03T05:16:32.161544+00:00",
+  "elapsed_s": 4152.304995685,
   "process_returncode": null,
-  "output_lines": 593,
+  "output_lines": 594,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 368, \"states\": 1, \"elapsed_s\": 34.35693049430847}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 368, \"states\": 1, \"elapsed_s\": 35.99340558052063}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3752, \"states\": 1, \"elapsed_s\": 36.26023197174072}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3752, \"states\": 1, \"elapsed_s\": 38.14005923271179}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3752, \"states\": 1, \"elapsed_s\": 61.87499713897705}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3520, \"total\": 3752, \"states\": 1, \"elapsed_s\": 65.1170928478241}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 368, \"states\": 1, \"elapsed_s\": 67.40304136276245}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 368, \"states\": 1, \"elapsed_s\": 69.05818009376526}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 368, \"states\": 1, \"elapsed_s\": 69.05818009376526}",
+    "{\"event\": \"native_polish\", \"iteration\": 3, \"pending\": 1, \"blocked\": 0, \"elapsed_s\": 406.38794231414795}"
   ],
   "status": "progress only; not acceptance"
 }
