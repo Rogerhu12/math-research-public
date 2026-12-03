@@ -721,7 +721,7 @@ $\tau,\beta,a$。当同目标有限组合提供这三项后，才能据准确单
 ## 14. 外部同试场端点 $A/B$ 的纯标量重价接口
 
 reprice_terminal_paid_moments.cjs 的 SHA256 为
-66bc99584be90c3e776638630f3f5cf635e7c49c35f7743f4ce8c699e4185f5a。
+ac4740582c162bd5a25a922d898993fdf1fe4ce3861ba4463813a78f119b179b。
 它为后继已证明的更紧 $A_m,B_m$ 提供接口，未在本节宣称已有新的
 全域端点 $A/B$ 证书。原 packet、原 30 次组合及其有限体字均保持。
 
@@ -765,6 +765,8 @@ ENDPOINT 沿用原 R296 全域回执字段，必须满足：
 - initial.exact_mean_shift 与 packet 原均值逐字相同；
 - identity 中 field_sha256、trial_sha256、partition_sha256 分别等于
   原 6955 字段、ba43 体试场、c8e7 真闭格分段；
+- parent_metric_sha256、parent_rows_sha256、certificate_manifest_sha256
+  分别逐字等于原 packet 已付 metric.json、metric.json.rows.jsonl 和 metric manifest 的 SHA256；
 - frame_error_upper、body_error_upper 是非负的 $2^{-240}$ 整数。
 
 BINDING 的 kind 必须为 HELD10-SAME-TRIAL-ENDPOINT-BODY-BINDING-v1；
@@ -773,13 +775,37 @@ endpoint_source_sha256。最后一项必须逐字段等于端点回执的
 identity.source_sha256。后继实际 workflow 还须核对该证书的原 Actions
 run、artifact 和源码身份，不能用未完成 probe 的标签替代全域证明。
 
-56 项准确核验验证了标量重价随更紧 $A/B$ 单调、原输入完全不改、
+59 项准确核验验证了标量重价随更紧 $A/B$ 单调、原输入完全不改、
 较松外部界只采用旧有效界，并拒绝前缀、不同 cut／均值／原试场／分段／
 源码或错误尺度。核验源 verify_terminal_paid_moment_repricing.cjs 的
 SHA256 为
-1c7ac5c8ab85d15e8baa0a982876d580d81db817a4bc810b6350b78c3a1bccb1。
+f1c42fb81b3df96fa9c3d8b32dd7524c86f7b5ea6057d892a15b72b644951573。
 另对实际已付标量以原 $A_m,B_m$ 做了整数核回，所有固定求和式均相符；
 这不是新端点证书，也没有重新形成原有限矩阵。
+
+最终输出保留原 identity、packet_sha256 和四个 paid_* 父回执 SHA256，
+并另存 external_endpoint_sha256、external_binding_sha256、完整
+external_endpoint_identity、当前 source_sha256 和完整公式 sources。
+external_body_proof_binding_verified 与 complete_external_body_endpoint
+只有通过上述全部检查才为 true。
+
+results 按 frame_order 给出 256 和 128 两个验证框架，但每一项
+original_* 都已包含返回原 packet 256 频迹的完整费用。
+root 的有向消费者直接读取 original_frame_operator_bound、
+original_centered_horizontal_position_bound、original_centered_vertical_position_bound、
+original_A_error、angular_target_gap_constant 和 angular_target_gap_coefficient。
+每一界均是 {integer, scale_bits:240, decimal_upper}；只有前两字段定义准确值。
+不得把 128 验证框架误作新原曲面或省掉返回 256 的费用。
+
+selected 可分别取两个有效验证的最小 frame／水平位置／竖直位置上界，
+再以准确向上平方根合成位置范数；角切向候选仍需用同一候选的
+常数和系数，加上目标端独立已付的 tau 后比较。
+posterior 中只替换 A、B、frame、position，采用明确分母 $2^{240}$ 的
+有理字符串，原 Au、Bu 及其它字段逐字继承；original_Au、original_Bu
+另行保留。它是供新消费者使用的后验对象，不改写原 packet。
+mean/cut、已付有限矩阵矩与 18+12 次组合均不重算；
+original_paid_moments_reused_exactly 表示复用这些原有限量，
+不表示新的标量输出与旧标量回执逐字相同。
 
 在新完整 ENDPOINT 证明实际返回前，本接口不启动实际重价消费者，
 也不因此声称肩锥桥或完整闭族已完成。
