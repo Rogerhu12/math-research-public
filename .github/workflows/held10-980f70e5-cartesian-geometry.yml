@@ -1,0 +1,65 @@
+name: Held10 actual Cartesian shoulder support and radius
+'on':
+  workflow_run:
+    workflows: [Held10 full signed metric and actual curvature on paid shoulder]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-cartesian-geometry-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: f35ab9010b4a621ad57081216a8bb7babc924865
+jobs:
+  geometry:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47034166041 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47034166041
+        name: held10-signed-certificate-47034166041-${{ github.event.workflow_run.run_attempt || 1 }}
+        path: ${{ runner.temp }}/paid-certificate
+    - name: Actual pull and original rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/cartesian-certificate"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/cartesian-rules" HEAD
+        git -C "$RUNNER_TEMP/cartesian-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/cartesian-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/cartesian-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/cartesian-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/cartesian-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Same original development, full position and orthogonal frame residuals
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/cartesian-certificate"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_geometry.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-certificate" --expected-field 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --out "$P" --heap 1024 --batch 32
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-cartesian-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/cartesian-certificate
+        retention-days: 90
+        if-no-files-found: warn
