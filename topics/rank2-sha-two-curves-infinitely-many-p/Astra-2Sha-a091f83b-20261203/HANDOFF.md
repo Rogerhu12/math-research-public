@@ -12,13 +12,13 @@
 
 开工已检查arXiv原文、已发表文献、作者稿及公开GitHub、Hexagon、Zenodo、openai/math；范围内未找到原横向问题的完整证明。精确版本与检索见notes/LITERATURE-20261203.md；未检得不等于不存在。
 
-CLS I Th2.2须原临界值估价，II只给五曲线p<30000。Banwait 2609.08431v1的Lean主定理带未构造ClassicalInputs、Global.lean固定torsSqOverTam=1；Chang–Xiao 2611.38422v1是39曲线有限p计算。Kim 2609.15328v2要求非CM满像，SW2013不提供无穷p。Castella 2026-02-13稿仍需原广义Kato类非零。Calonge Fabregat 2611.09192的q_p=q_∞仍为猜想。RH/Dirichlet GRH仅按Lean主定理范围使用。新核BLV2306.17784v2要求模p满GL₂，Gaussian CM不满足，不能由其主猜想得本题水平界。
+CLS I Th2.2须原临界值估价，II只给五曲线p<30000。Banwait 2609.08431v1的Lean主定理带未构造ClassicalInputs、Global.lean固定torsSqOverTam=1；Chang–Xiao 2611.38422v1是39曲线有限p计算。Kim 2609.15328v2要求非CM满像，SW2013不提供无穷p。Castella 2026-02-13稿仍需原广义Kato类非零。Calonge Fabregat 2611.09192的q_p=q_∞仍为猜想。Agboola2026已刊 Katz 两变量值公式仍要求非零 restricted regulator 或对应非零 L 值，不自动覆盖原 rank2 中心。RH/Dirichlet GRH仅按Lean主定理范围使用。新核BLV2306.17784v2要求模p满GL₂，Gaussian CM不满足，不能由其主猜想得本题水平界。
 
 DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima II RNT11,79(2025)的BGK常数单位与原二三矩比较未付。BHTY2408.13932 Th1.5只控制原inert Rubin系列μ，不控制增广零阶。compact笔记b5a23c3...仅否定反向compact满射，不能把char长度当modS维数。
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R49已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R50已发表或随本次单篇提交。
 
 - R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反及原标记算子已付；跨p非零未付，低阶jet不等于完整p曲率。
 - R16–R19、R22、R25：实际mixed高度的Qbar线性独立、U=ε^−15360和原R30003卷积、BSV及四中心零已付。R18素集是R16子集；共同晶格二维缺口未补。
@@ -45,7 +45,9 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 - R40/R44：ordinary pure二次项来自单个base整类ν，全h原乘积及canonical-lift log G/p的迹保留完整单位；ν估价v有限时Swan恰p^{h−v}−1，étale trace排除proper歧义。
 - R48（a6551c33be）：原一次全Witt读数W(z)=φ(β1 Tr βz⁻¹)W(1)，系数在外λ内。周期βz与norm-fixed线性Coleman多项式逐h实现真测试；第二Tate支共轭及CW primitive消去周期。W(1)全h零⇔原finite一次类零；水平非零未付。
 
-- R49（本次）：固定代数E♮的U在原étale π^m点满足v(U)=−m、U(rW)/U(W)≡r modp^m；同一Weil frame给p^mU(W∨)≡−Ωι⁻¹。原C_h全权改写为固定函数与真实torsion Fourier trace，首位降至阶p及≤2p−2 jet；外和的跨p非零未付。
+- R49（b2d8392aec）：固定代数E♮的U在原étale π^m点满足v(U)=−m、U(rW)/U(W)≡r modp^m；同一Weil frame给p^mU(W∨)≡−Ωι⁻¹。原C_h全权改写为固定函数与真实torsion Fourier trace，首位降至阶p及≤2p−2 jet；外和的跨p非零未付。
+
+- R50（本次）：p≡7 mod20 时 z=1 与 primitive ζ5 的真周期线性 Coleman 测试给完整第二 Tate 支的整 Λ 基。对全部局部单位的两个残余读数 A,H，G1 为(1,0)，Gζ 的第二值 ζ^p(1−ζ⁻²)²非零；不除 p 地检测所有原一次、二次项。尚无无穷原非零。
 
 ## 当前推进
 
@@ -55,7 +57,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 adfb4dbaed605fcd162af3db5d2ccfda161941d0（台北22:13:36）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 d797fe43cb9bfc049c0727895b14ad72cac3986c（台北22:16:29）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 

@@ -42,3 +42,8 @@ D.De,D.Majumdar,S.Mondal，Relative p-class groups and p-Selmer groups，Journal
 ## 2026-12-03增量：BLV反圆分主猜想的实际适用范围
 
 亲读[Bertolini–Longo–Venerucci, arXiv:2306.17784v2](https://arxiv.org/pdf/2306.17784)，2026-02-05，§1 pp.2–3，Hypothesis 1.1(3)要求G_Q在E[p]上的表示满GL₂(F_p)。本题四条Gaussian CM曲线的像在Cartan正规化子内，p≥5时不满GL₂，故不能由其Th A–C直接得到原τ的界。另原CM基域K=Q(i)与E的导子在2共同分歧，不满足介绍中(N,disc K)=1。换辅助虚二次域不消除G_Q满像失败。该文inert局部Th5.2采用BKO原局部结果；本会R42已保留相同已知局部输入。刊本DOI：[10.1007/s00208-026-03381-0](https://doi.org/10.1007/s00208-026-03381-0)。这项增量未提供无穷研究p的结论。
+
+
+## Agboola：已刊两变量 Katz 值公式（2026-12-03续核）
+
+已全文核对引言及Theorems A–E：A. Agboola, On values of the Katz two-variable p-adic L-function, Annales mathématiques du Québec，2026-05-21，[出版社原文](https://link.springer.com/article/10.1007/s40316-026-00273-2)。Theorem A要求完整restricted regulator非零；B的localization无限可给两轴零阶差，但零阶识别仍需所述调节子；D明示相应Katz值非零，原rank2中心不满足；E亦有简单零点和对应值/调节子的非零假设。该已发表结果没有取消本题原中心的非消失缺口。

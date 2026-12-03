@@ -296,3 +296,8 @@ R48把每个原一次Witt系统在任闭点z、任h的值精确写成φ(β1·Tr 
 R49在固定代数Ga扩张E♮的唯一torsion lift上，用同一有理坐标U表达所有ordinary原log权。每个primitive étale π^m点都有v(U)=−m及U(rW)/U(W)≡r modp^m；真isogeny torsor与Weil配对还给p^mU(W∨)≡−Ωι⁻¹ modp^m。原I²消去两个常数后，R46的C_h成为全无标架、保完整Fourier的固定函数trace。首位可降到阶p étale点及≤2p−2 Igusa jet；外总和非零仍未证明。
 
 完整证明见[R49](results/R49-the-original-ordinary-weights-from-universal-extension-torsion.md)。U在底E上只有实解析截面，在E♮上才是有理坐标；所有torsion值由division函数给出，确为代数。Igusa期比较用有限平坦μ_{p^m}上的完整函数恒等后取切线，误差保p^m。Fourier的p^m分母在整coordinate algebra中消，不逐点强除。首位normal jet的Frob下降仅改变已知零的(ℓ,1)矩，保原值。
+
+
+## R50：两个固定闭点的整对偶基
+
+R50以两个固定闭点给真整Tate对偶基；所有局部单位而非仅norm-coherent子群上的A,H读数证明独立。z=1与ζ5足够检测原类的全部I阶及全部p深度，但没有原测试值的水平非零。
