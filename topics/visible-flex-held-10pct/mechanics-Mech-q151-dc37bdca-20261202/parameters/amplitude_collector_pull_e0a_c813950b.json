@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-e0a-sealed-collector-true-pulls",
+  "collector_source": "e0a24ac965fefa132c8fe9890571254cc268dbc0",
+  "natural_data_source": "f5270438da092eb69ec2e93de0881440eaa45400",
+  "pull_probe_sha256": "d177438259a6f1b293b07875a64181f7f9ab14124c88d52051e23bf551ab12d8",
+  "read_coefficient_arrays": false,
+  "source_archives": 14,
+  "expected_natural_origins": 12,
+  "expected_accepted_rows": 119,
+  "expected_H150_h060_rows": 36,
+  "usage": "Run two independent frozen-source JSON checks and perform fresh main pulls in separate temporary checkouts. Report the actual UTC and Git blob identities of the three README files."
+}

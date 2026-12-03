@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 04:12:01 UTC",
+  "official_run_id": 47032754182,
+  "workflow_id": 439143273,
+  "activation_commit": "8bff74224917e3c157ab7dfbf85c1e119eac77b6",
+  "event": "push",
+  "status_at_observation": "queued",
+  "unique_matching_workflow_run_count": 1,
+  "source_run": 47001639212,
+  "source_job": 143946515386,
+  "source_artifact_id": 15683467443,
+  "source_zip_sha256": "a4f8516017ca3bda1a1f987f5fbbe43a41ea30247e8bf6ebafce713d4f26b686",
+  "numerical_baseline": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "explicit_verifier_source": "cf46f86616c08d6ea5e2e0874388121c7468f7f3",
+  "request_path": "parameters/amplitude_fold60_stencil_repair_launch_c813950b.json",
+  "scope": "One continuation of a terminal unresolved derivative check, with the original 56 fields retained. Only the center and upper half-thickness stencil are corrected to a stricter residual. The original fold and branch-connection gates remain required; activation is not an accepted critical thickness."
+}
