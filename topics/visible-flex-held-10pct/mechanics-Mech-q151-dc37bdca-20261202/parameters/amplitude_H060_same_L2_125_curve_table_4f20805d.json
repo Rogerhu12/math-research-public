@@ -1,0 +1,46 @@
+{
+  "segments": [
+    {
+      "receipt": "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.json",
+      "csv": "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.csv",
+      "sha256": "95f85f21e66792b57e98eb127f7afe2f82f2d8ea756cc4f485397f090c83cc19"
+    },
+    {
+      "receipt": "results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json",
+      "csv": "results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.csv",
+      "sha256": "516ca58196ba9db71ce91f0c7e45cfadeda7665fee3fbb83c4f80369a791f254"
+    },
+    {
+      "receipt": "results/free_shell_H060_original48_L2_from_i1_a0_a30_a60_received_4f20805d.json",
+      "csv": "results/free_shell_H060_original48_L2_from_i1_a0_a30_a60_received_4f20805d.csv",
+      "sha256": "c7ba6d416a2e5bfb83aafc87892f546a84c188c9dcd44802ef03e4b768ebcf70"
+    },
+    {
+      "receipt": "results/amplitude_H060_a45_90_actual_L2_from_i1_within_segment_4f20805d.json",
+      "csv": "results/amplitude_H060_a45_90_actual_L2_from_i1_within_segment_4f20805d.csv",
+      "sha256": "147bf71a84a2e2804706987e2ffbc5b4eec185767df9ecd8fbcc40cc07ffc768"
+    },
+    {
+      "receipt": "results/amplitude_H060_a0_30_actual_L2_from_interiors_tail_4f20805d.json",
+      "csv": "results/amplitude_H060_a0_30_actual_L2_from_interiors_tail_4f20805d.csv",
+      "sha256": "fa312d16b3805d4f7f369c9409fe5772629e1e9fb93662148c1611c649038c91"
+    },
+    {
+      "receipt": "results/amplitude_H060_a60_90_actual_L2_from_interiors_tail_4f20805d.json",
+      "csv": "results/amplitude_H060_a60_90_actual_L2_from_interiors_tail_4f20805d.csv",
+      "sha256": "d52f8b15206e928a651df11ea04b210f27690799b2fe3aa991649f28c0638f3f"
+    }
+  ],
+  "anchors": {
+    "receipt": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+    "sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+    "full90": {
+      "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/full90_local_result.json",
+      "sha256": "4935539e5e725d394f93026e9d9f4c55a1310c5543a3e1db07a93ee840e1adc5"
+    },
+    "zero90": {
+      "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+      "sha256": "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737"
+    }
+  }
+}

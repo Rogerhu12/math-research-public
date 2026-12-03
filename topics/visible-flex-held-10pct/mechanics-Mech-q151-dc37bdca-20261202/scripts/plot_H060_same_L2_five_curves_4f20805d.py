@@ -68,7 +68,7 @@ def main():
     legend.legend(handles=handles,loc='upper left',bbox_to_anchor=(.02,.96),frameon=False,fontsize=10)
     legend.text(.04,.48,'Lines follow signed predecessor fields.\nDotted guides mark independently seeded\nsegments. The shared zero-amplitude field\nis shown as an isolated point.',
                 transform=legend.transAxes,va='top',fontsize=9,linespacing=1.5)
-    fig.suptitle('H150 free shell at 0.6 mm: fixed-amplitude source equilibria\n'
+    fig.suptitle('Fixed-amplitude equilibria of the 0.6 mm H150 free shell\n'
                  'L2 meridian space, M5, G5 source integration  •  C₀ = 8.97742 mm',
                  fontsize=14,fontweight='semibold')
     a.out.mkdir(parents=True,exist_ok=True)
