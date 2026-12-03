@@ -274,10 +274,37 @@
             },
             "pass_2pct": true
           }
+        },
+        "G6": {
+          "initial_state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+          "initial": {
+            "U_J": 0.04436617331444056,
+            "Um_J": 0.0016038853449903895,
+            "Ub_J": 0.04276228796945004,
+            "dU_dqx_N": -8.847004653450291,
+            "dU_dqy_N": 1.5880559177967902e-14,
+            "projected_gradient_dual_norm": 1.9198906813922872e-06
+          },
+          "initial_true_reference": {
+            "dual": 1.9204023371052063e-06,
+            "bordered_relative_residual": 2.368594969230308e-12,
+            "metric_id": "ae4cf22538ded41fb425936b151df3293ba4eb117bf4cf6f58c11f0a2723341c",
+            "native_quadrature_identity": "1bf856cd43686a35ae0cd9250a1ec5574d9b5a14c6dd9c251f57c296f66c6427",
+            "h_mm": 0.6,
+            "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50"
+          },
+          "original_reference": {
+            "id": "ae4cf22538ded41fb425936b151df3293ba4eb117bf4cf6f58c11f0a2723341c",
+            "basis_signature": "polar-cubic-v1/48x64/cyl-even-through-24-v1/polar-caps-v1",
+            "h_mm": 0.6,
+            "control_signature": "polar_caps/cap1024/ring1024",
+            "native_quadrature_identity": "1bf856cd43686a35ae0cd9250a1ec5574d9b5a14c6dd9c251f57c296f66c6427"
+          },
+          "chunks": []
         }
       }
     }
   },
-  "stage": "uniform_L48x64_G4_stationary",
-  "elapsed_s": 1214.93895227
+  "stage": "uniform_L48x64_G6_initial_duals",
+  "elapsed_s": 1986.6831835340001
 }
