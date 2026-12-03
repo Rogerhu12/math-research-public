@@ -38,13 +38,14 @@
 | R12 | 原Phi3的p⁴整条件等于固定四步系统第p阶Smith阻碍，并等于惰素八维截断的规范Frobenius同源提升 | 90a7885e5a27b5618e3439bce102b107648c9b5d |
 | R13 | 兼容primitive Fourier核给全Mellin恒等；比值在Q_p亚纯下降；每个Z_p权点均精确取最小估价和最小阶 | 3ad418fd6d8d6107d60e5ea3c665b40ef49b15e5 |
 | R14 | 两原最小标记单位有dyadic倒数对称、一个投影5分点平移保阶；原模四行有共同固定8次零因子 | 679112b9f93aaeb929de13e15252a65040f9d2b2 |
-| R15 | 原四角色Fay式含明确非零余项；在p≡−1 mod120012的真正Miller列上，原primitive零阶精确抵消rank0项 | 本次提交 |
+| R15 | 原四角色Fay式含明确非零余项；在p≡−1 mod120012的真正Miller列上，原primitive零阶精确抵消rank0项 | 8bf9fabcb2f8be6b812ed42542deb028981aac12 |
+| R16 | 真正惰素中央块首位零时，下一位平方全为j²(A+Bj)²；或整块再升一位，或仅至多一个非零j再升 | 本次提交 |
 
 ## 正在研究的准确缺口
 
 详见 GAPS.md 和 open.md。#17 的 E219 全深度通常比较 c80fb57f7d2b69bcb598e99595c49a762466a7ed、权 p 残余比较 42f36bc9e398705008683eb9579293ca2c53f692 已全文读；#16 的全素 Phi3 判据已能回到两条原曲线的通常群，仍缺无穷非整除。
 
-#17 R6（119d0638ea05bfd790c5c394cc003e88db9a684e）已全文读：原联合有理 Coleman 单位 R* 的真实 Mellin 阶等于两个原阶的最小值。若无穷惰 p 有该阶≤3，即足够；各 p 有限阶及 M(1)非零尚不够。R9 已区分原挠点除子的有理来源原始性与有限中央 jet 消失。R10 已分类单一精确高斯标记的源并给升导的完整Mellin因子，仍未给最小源的低阶非零。R12已给固定系统和规范截断Frobenius的精确桥接；泛点曲率及后续3p/5p阻碍表明它并非全叶整性。当前转用#17 R5及已全文读的R9在反例下对所有大素数强迫的整块中央权，研究真正跨p有理Gram矩阵，并核Fay的跨角色恒等式。R14的固定5分点零和单平移精确保阶已证。R15把四角色Fay式的真实余项放回同一primitive Mellin，秩零项在常数处被精确抵消，不能省略余项。
+#17 R6（119d0638ea05bfd790c5c394cc003e88db9a684e）已全文读：原联合有理 Coleman 单位 R* 的真实 Mellin 阶等于两个原阶的最小值。若无穷惰 p 有该阶≤3，即足够；各 p 有限阶及 M(1)非零尚不够。R9 已区分原挠点除子的有理来源原始性与有限中央 jet 消失。R10 已分类单一精确高斯标记的源并给升导的完整Mellin因子，仍未给最小源的低阶非零。R12已给固定系统和规范截断Frobenius的精确桥接；泛点曲率及后续3p/5p阻碍表明它并非全叶整性。当前转用#17 R5及已全文读的R9在反例下对所有大素数强迫的整块中央权，研究真正跨p有理Gram矩阵，并核Fay的跨角色恒等式。R14的固定5分点零和单平移精确保阶已证。R15把四角色Fay余项放回同一primitive Mellin，秩零项被精确抵消。R16保留真实整块再求出下一位四次平方形；继续把两坏条件送入原period节点的Gram，而不把径向矩当独立角频。
 
 原整属类路线仍保留：ord(alpha_q) 的素因子之并若无穷即可完成母题；原全 p 圈的整饱和尚未证明。R3排除 q 局部深度，R5只控制小包，R6排除普适首层高度收缩。
 
@@ -60,4 +61,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R15 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R16 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

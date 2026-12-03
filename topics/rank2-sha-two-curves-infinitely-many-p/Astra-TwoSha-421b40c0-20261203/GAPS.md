@@ -115,3 +115,6 @@ Matsusaka 2026 年 11 月 26 日预印本的定理 1.1 处理与本题量词相�
 
 
 [R15](results/R15-original-four-character-fay-identity-and-primitive-remainder.md)完整证明两原最小标记微分与两个秩零标记微分的平衡Fay式。对p≡−1 mod120012，两个实际乘积和余项都是固定有限Miller列的原不变微分，满足同一Tr_[−p]h=−ph；其primitive常数恰为(1+p⁻¹)h(O)。余项常数非零，并精确抵消秩零乘积的常数。普通函数点乘在ST下给加法卷积，且混合不同tame角；真实局部Coleman列已给该角混合的非零例。此处得到原对象上的精确关系，未把未消去的余项当低阶非零输入。
+
+
+[R16](results/R16-quartic-square-profile-of-the-next-original-central-layer.md)在#17 R5同一个整Hecke投影和原微分frame上，证明首层中央平方为零时，归一化(R_{d,j(p+1)}/p²)²·λ^{-2j}对j=1,…,p−1是j²(A_p+B_pj)²。不是新假设的代数模型：四个真实共振系数给次数≤4多项式，所有原值的平方性和有限域字符和界迫使它是平方。下一位全零或至多一个非零j例外。缺口仍为从两原整块推出跨p的固定有理矩阵秩下降；这一额外径向刚性本身不制造p个独立角频。
