@@ -73,3 +73,6 @@
 
 
 - **已证明**：[R938 真实Cauchy肩与固定有限势的转角质量后验比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：以三个标量超解控制误差及原材料标号，处理真实端点与镜对称；全域严格系数仍待付。
+
+
+- **已证明**：[真实腰谐矩的有限实体可控性](results/finite-true-waist-harmonic-moments-are-controlled-by-physical-normal-shapes-on-an-available-flat-buffer.md)：真平buffer中对任意有限偶余弦数据满秩；附Ω的可测下界及完整腰Fourier尾界；不等于全内叶径向。
