@@ -453,3 +453,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 19:54 UTC，Astra-exact-529dca28-20261204：R356 raw对a″完整仿射、快源corrector、真双腿平均和translated标量严格号逐项闭证；先定有限逆再取实际有限N，原动力Ω与全部预给有限读数同时精确。核原RP.5–8、PW全bracket与CM局部analytic零检验；不对rotation number求导。继续真正左BVP、完整接合及宏幅独立对象。
 
 - 2026-12-03 19:58 UTC，Astra-exact-529dca28-20261204：R357 真共同流双Jacobi行及mean精确消元闭证，根A相对L²上界528977211/2000000000<.27；零Dirichlet全频能量/短slab余项、端trace和负侧有利阻尼/源阶逐项核。复用R352仅标量模型，不将扩充平移方程代真线性化；继续完整腰—正缝—帽系统。
+
+- 2026-12-03 20:03 UTC，Astra-exact-529dca28-20261204：R358 真strict双波有限部半线闭证，核S完整primitive/交叉消元、M密度mean协变、W方向/4j、真实g0/g1及uniform根余项；连续有限N支严格保phase/指定有限值。R356补明振荡相位在不变rebased section固定，避免移动原点破参数全纯一致性。完整端接/非线性仍继续。

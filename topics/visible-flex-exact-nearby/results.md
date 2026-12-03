@@ -616,3 +616,5 @@
 - [R356. 真folded目标相位与有限物理缝观测独立控制](results/R356-exact-folded-rotation-and-independent-finite-physical-seam-control.md)：严格负窗的N⁻²快metric源使全普通state/有限一导收敛原支，双腿光学平方根平均给严格有号相位柱；先冻结有限逆再取有限N，完整非线性压缩同时精确保原Ω及全部预给有限读数。保空间period与正侧metric，未消费旧匹配差或给整闭面。
 
 - [R357. 宏幅真Jacobi短正两端逆及负侧有限损失接收](results/R357-true-short-positive-Jacobi-inverse-and-finite-loss-negative-reception.md)：真共同流上全二行/独立mean精确消元，根横向相对误差<.27，零Dirichlet模型全频Neumann逆；根回负侧用有利q′/q阻尼得有限角导损失。保全源/端数据，尚非整个腰—帽边值问题或非线性零。
+
+- [R358. 原相位及所选有限读数恰固定时的真实strict有限部半线](results/R358-unbounded-true-strict-finite-part-with-exact-phase-and-finite-values.md)：实际连续有限径向频率下，完整双波/primitive密度的q′²正项使严格有限部趋+∞，真实g0/g1根减项与所有外窗余部统一有界；含方向/4j单位。尚不替代完整root/waist边界首符号或非线性零。
