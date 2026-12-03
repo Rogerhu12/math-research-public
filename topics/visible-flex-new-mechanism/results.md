@@ -159,3 +159,8 @@
 [新 J12 四次领全管及残差定理](results/R938-the-actual-short-J12-quartic-collar-keeps-its-normal-strip-and-admits-a-physical-Cauchy-residual-test.md)将同一真实四次解延到原 t*+.028；双肩腰 .30 有符号法管、D<2.84。另给原标清分母 Codazzi 残差与真特征比较，有限 collar 尚待实际定量接续，.028 以后的改 p 不借用此定理。
 
 [硬直径实际整图的横截流与空间壳层](notes/R938-the-measured-axial-flow-interval-and-true-spatial-shells-of-the-hard-diameter-wide-sphere.md)47099167784 三网共有 λ 窗 (.06542585,.45347034)，固定 .23 可用于下一次全 Cartesian 形变。实际曲率峰仍在径压缩恒等区；同一空间壳层的径律角剪切窗口不能将原实体降到目标。全域连续支持、曲率、共同度量仍未过。
+
+
+### R938：无近壁除法的球内位置坐标
+
+[完整公式与定量内部余量](results/R938-a-Cartesian-ball-chart-without-boundary-division-and-with-a-quantified-interior-reserve.md)：直接控制球参数，零步微分为L[(1+s)I−2xxᵀ]，在球内覆盖全部C²方向；每步全域|z|≤η使球隙至少乘exp(−2asinhη)。全部六导不含1/(1−s)的近壁除法；扩球预算必须同步提高reach要求。root推导、exact独核，回应47101084032实际贴球的病态。
