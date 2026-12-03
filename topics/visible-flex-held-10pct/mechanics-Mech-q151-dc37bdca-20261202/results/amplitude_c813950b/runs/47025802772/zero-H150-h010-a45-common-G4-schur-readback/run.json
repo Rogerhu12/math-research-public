@@ -2,16 +2,18 @@
   "run_id": "47025802772",
   "source_commit": "9f1466f6c91b7c25de0c1a2939a53f178488061b",
   "label": "zero-H150-h010-a45-common-G4-schur-readback",
-  "stage": "progress",
-  "at_utc": "2026-12-03T03:49:26.983240+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-03T03:51:29.923156+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "progress.json": "7a23b1e36d1931777e19d6f940da4fad0dff33023272e5203f5a732eea143739",
-    "zero_schur_H150-h010-P-F24-L12x16-a60.json": "73ebdd1871d4148602a00e5f62c62a11f4c5aba8e5e03a41139bc4003bece3a7"
+    "progress.json": "4c4531b7c1514747c1fb18360ce45a4a4486e14c4d3862b2f87e0f74d2c89e43",
+    "zero_schur_H150-h010-P-F24-L12x16-a60.json": "73ebdd1871d4148602a00e5f62c62a11f4c5aba8e5e03a41139bc4003bece3a7",
+    "zero_schur_H150-h010-P-F24-L24x32-a30.json": "13c01e7feafa88fb2a054c3b1c7fbf31cff3f7fe4a156d8d8c44127575b2720f"
   },
   "copied_small_files": [
     "progress.json",
-    "zero_schur_H150-h010-P-F24-L12x16-a60.json"
+    "zero_schur_H150-h010-P-F24-L12x16-a60.json",
+    "zero_schur_H150-h010-P-F24-L24x32-a30.json"
   ]
 }

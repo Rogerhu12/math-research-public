@@ -5,16 +5,17 @@
   "level": "h010-saved-fields",
   "mode": "fixed",
   "label": "zero-H150-h010-a45-common-G4-schur-readback",
-  "at_utc": "2026-12-03T03:49:26.938792+00:00",
-  "elapsed_s": 561.529841056,
-  "process_returncode": null,
-  "output_lines": 5,
+  "at_utc": "2026-12-03T03:51:29.865439+00:00",
+  "elapsed_s": 684.4564851700001,
+  "process_returncode": 0,
+  "output_lines": 6,
   "last_output": [
     "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness",
     "Original state, zeros, gauges and nine axes verified a91688b3a5cae1daf36a28c62c599cc78411bb1c67e7b8cb895b05ca026025b9",
     "{\"state\": {\"file\": \"H150-h010_P-F24-L12x16_a60_from_B_f0.00000000.npy\", \"sha256\": \"a91688b3a5cae1daf36a28c62c599cc78411bb1c67e7b8cb895b05ca026025b9\", \"coefficients\": 574}, \"K45_N_per_mm\": 0.015285013305361925, \"elapsed_s\": 331.73026842800004}",
     "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness",
-    "Original state, zeros, gauges and nine axes verified bb0b36e9719c8f924a03666a5976919c7caa6f075b59d22d2cd757a969eb0faf"
+    "Original state, zeros, gauges and nine axes verified bb0b36e9719c8f924a03666a5976919c7caa6f075b59d22d2cd757a969eb0faf",
+    "{\"state\": {\"file\": \"H150-h010_P-F24-L24x32_a30_from_B_f0.00000000.npy\", \"sha256\": \"bb0b36e9719c8f924a03666a5976919c7caa6f075b59d22d2cd757a969eb0faf\", \"coefficients\": 2254}, \"K45_N_per_mm\": 0.005719493708880014, \"elapsed_s\": 343.55036775800005}"
   ],
   "status": "progress only; not acceptance"
 }

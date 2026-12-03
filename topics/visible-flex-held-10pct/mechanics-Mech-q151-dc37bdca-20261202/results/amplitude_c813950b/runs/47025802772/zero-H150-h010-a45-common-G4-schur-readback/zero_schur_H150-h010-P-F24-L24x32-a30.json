@@ -1,0 +1,87 @@
+{
+  "scope": "Native Hessian and Schur response of a saved C=0 field. No equilibrium was recomputed.",
+  "source_run": "46932471762",
+  "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "source_receipt": "H150-h010_P-F24-L24x32_a30_from_B.json",
+  "source_receipt_sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63",
+  "source_zip_sha256": "3abdc77a41229847b91e9d0a070c03476d6023526c0ccbc3bd539fc743f4633a",
+  "state": {
+    "file": "H150-h010_P-F24-L24x32_a30_from_B_f0.00000000.npy",
+    "sha256": "bb0b36e9719c8f924a03666a5976919c7caa6f075b59d22d2cd757a969eb0faf",
+    "coefficients": 2254
+  },
+  "size": "H150",
+  "h_mm": 0.1,
+  "source_alpha_deg": 30.0,
+  "mesh": {
+    "name": "P-F24-L24x32",
+    "order": 2,
+    "n_meridian": 24,
+    "n_angular": 32,
+    "quad": 4,
+    "source_stride": 4,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "q_xy_mm": [
+    -1.7763568394002505e-15,
+    -4.284004217867498e-19
+  ],
+  "gauge_inf_mm": 7.737773316428054e-21,
+  "original_gradient_dual": 4.9123430637109465e-06,
+  "harmonic_gradient_N": [
+    -0.0430765920225635,
+    4.533432493683591e-14
+  ],
+  "U_J": 0.00021829863990875523,
+  "positive_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "native_Hessian_sha256": "9ad8f91bcd1622962f871647805dcf70360df90c45fb0b2e50f4bcc259107bec",
+  "K45_N_per_mm": 0.005719493708880014,
+  "ray_responses": {
+    "0": {
+      "F_N": -0.0430765920225635,
+      "K_N_per_mm": 0.00450093515398383
+    },
+    "30": {
+      "F_N": -0.021538296011242488,
+      "K_N_per_mm": 0.005414854070150697
+    },
+    "45": {
+      "F_N": 4.533432493683591e-14,
+      "K_N_per_mm": 0.005719493708880014
+    },
+    "60": {
+      "F_N": 0.02153829601132101,
+      "K_N_per_mm": 0.005414854070161237
+    },
+    "90": {
+      "F_N": 0.0430765920225635,
+      "K_N_per_mm": 0.00450093515398383
+    }
+  },
+  "d2U_dq2_N_per_mm": [
+    [
+      0.00450093515398383,
+      -6.084761437778469e-15
+    ],
+    [
+      -6.084761437778469e-15,
+      0.005719493708880014
+    ]
+  ],
+  "d2U_dC2_N_per_mm": 0.005719493708880014,
+  "sensitivity_skew_rel": 2.4376745629660805e-16,
+  "bordered_residual_rel": 7.410935770492092e-15,
+  "section_inertia": {
+    "negative": 0,
+    "near_zero": 0,
+    "positive": 2246,
+    "method": "sparse_core_and_pivoted_border",
+    "full_inertia_checked": true
+  },
+  "readback_script_sha256": "d144d9a2131524bb8e3e9c1e47ef31922044b5faf944efa815ca86c32798e9af",
+  "elapsed_s": 343.55036775800005
+}
