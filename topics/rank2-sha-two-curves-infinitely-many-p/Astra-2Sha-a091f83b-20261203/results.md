@@ -22,6 +22,8 @@
 
 - [R8：原二、三阶 Mellin 系数的同一代数曲面迹极限](results/R8-original-low-mellin-coefficients-as-division-traces-on-the-universal-vector-extension.md)：两有限包的精确公式、零一阶中心矩逼近、全惰素同一 H/W、两条传递恒等式和二阶方差；尚无这些极限的联合非消失。
 
+- [R9：真实亏格三曲线上的固定单位路径及二步Selmer局部满射](results/R9-a-fixed-geometric-path-realizing-the-real-quadratic-unit.md)：显式Pell单位 ε² 实现唯一混合中心；每个原通常一层Selmer类均可升举，中央单位线填满局部自由度，因此此商不能给Sha维数上界。
+
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。上述结果均为中间进展，尚未证明无穷多个研究素数的结论。
