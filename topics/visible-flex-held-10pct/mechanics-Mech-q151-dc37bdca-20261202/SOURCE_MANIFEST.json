@@ -755,6 +755,64 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_30deg_K16_actual_up_down": {
+      "up": {
+        "receipt": "results/contact_F15_30deg_increasing_K12_K16_received_4f20805d.json",
+        "receipt_sha256": "3974e295a3e596e5f020d2de886fa1d8d838299e8ec89bec967b6c71893b6a3d"
+      },
+      "down": {
+        "receipt": "results/contact_F15_30deg_decreasing_K12_K16_received_4f20805d.json",
+        "receipt_sha256": "09568b629fef5cae257b65d02fa48a8cc6e7820cfc244ffefc6d5e243942c05f"
+      },
+      "source_rules_qualified": true,
+      "space_qualified": false,
+      "up_old_active_switch_stability_unresolved": true
+    },
+    "hand_80deg_kp256_actual_fine_grid": {
+      "receipt": "results/contact_F15_outgoing80_kp128_kp256_received_4f20805d.json",
+      "receipt_sha256": "03790c146f0e2c29b03f546919aff95c4c65c3ad221c4d6f97157b5818de2cf7",
+      "force_energy_strain_dent_penalty_axis_qualified": true,
+      "contact_area_qualified": false,
+      "displacement_space_qualified": false,
+      "full_cycle_qualified": false
+    },
+    "fold_a45_a60_original48_K21_source_pairs": {
+      "a45": {
+        "receipt": "results/fold_source_a45_K21_G3_G5_received_4f20805d.json",
+        "receipt_sha256": "806d71d0cceead34ad4eb48945aef8fc3bf78d5071bd08a7e5a9d48149712bf9"
+      },
+      "a60": {
+        "receipt": "results/fold_source_a60_K21_G3_G5_received_4f20805d.json",
+        "receipt_sha256": "e8b6501c1313963d1451945d6835278681fe8de5e8b49bb670aa1ec3b5bc3d1e"
+      },
+      "source_center_rule_qualified": true,
+      "space_and_sides_qualified": false
+    },
+    "fold_a90_K33_actual_theta256": {
+      "receipt": "results/free_shell_fold_a90_K33_G5_theta256_received_4f20805d.json",
+      "receipt_sha256": "889416716c7c648fd37bd6d82916d70a4503521a344f0883f293bddd2ce1c680",
+      "source_center_full_section_qualified": true,
+      "membrane_peak_relative": 0.029102484920194627,
+      "peak_sampling_qualified": false
+    },
+    "H060_L1_L2_actual_full_distribution": {
+      "receipt": "results/free_shell_H060_L1_L2_energy_distribution_received_4f20805d.json",
+      "receipt_sha256": "4c9a0bff000797b469e5b9539b47b8d9835e15a37b9fe0b101f3c4a52ec5b3f5",
+      "new_equilibria": 0,
+      "new_full_Hessians": 0,
+      "layer_response_is_not_rigorous_error_estimator": true
+    },
+    "batch31_actual_hand_successors_and_archives": {
+      "request": "parameters/extension_jobs_4f20805d_batch31.json",
+      "request_sha256": "1b62ceac73d30d44ea99605a5c50d63eb2ed3a1e04b9f3b93daa08980b499b75",
+      "jobs": [
+        "contact-F15-30deg-increasing-K16-to-K20",
+        "contact-F15-30deg-decreasing-K16-to-K20",
+        "contact-h040-fixed-sync-L2-actual90-resume",
+        "H010-F1p875-precision-and-original-M7-a45K25-archive-receipts"
+      ],
+      "status": "prepared"
+    },
     "H060_local_L2_three_actual_equilibria": {
       "receipt": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
       "receipt_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",

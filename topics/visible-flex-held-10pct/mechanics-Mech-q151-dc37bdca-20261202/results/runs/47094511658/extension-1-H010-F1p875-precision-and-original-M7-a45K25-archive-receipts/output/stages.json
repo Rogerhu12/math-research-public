@@ -1,0 +1,31 @@
+{
+  "schema": "q151-independent-F1-raw-M7-and-fold-archives-v1",
+  "plan_sha256": "1e87778b6424173aba443b405b974ee63023799a60871c2145be8c697396c765",
+  "stages": {
+    "original_M7": {
+      "completed": true,
+      "exit_code": 0,
+      "script_sha256": "849df0fd227a4eb70f301b8bf1bd66ca0e761db2bb08eb180d2096f8494736ab",
+      "signed_output": "original_M7/M5_M7_original_angular_comparison.json",
+      "signed_output_sha256": "89ff0cb3d30579664f7067b703d1375f0de3d100e549e76611433ad95ee7c12d",
+      "elapsed_seconds": 44.54616238899999
+    },
+    "original_a45_K25": {
+      "completed": true,
+      "exit_code": 0,
+      "script_sha256": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa",
+      "signed_output": "original_a45_K25/selected_new_returns.json",
+      "signed_output_sha256": "e45b7961198b2f663778d7b45b9722b4c73c092d70e7ad9cee72c1b4b4aa9c04",
+      "elapsed_seconds": 1.599054758999955
+    },
+    "phase_sampler": {
+      "completed": true,
+      "exit_code": 0,
+      "script_sha256": "45c7e7a1787b5e87640c32a447cce9c6c20b435430aa4de077d0714627a49aba",
+      "signed_output": "phase_sampler/F1p875_source_sampler_diagnosis.json",
+      "signed_output_sha256": "42a176857dd3da9afe709f7a6c432c3cd6d3f989edefa27ba0acfa5eafa8fbe8",
+      "elapsed_seconds": 53.01911743599999
+    }
+  },
+  "complete": true
+}

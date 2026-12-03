@@ -1,0 +1,11 @@
+{
+  "cases": {
+    "fold-a45-K25": {
+      "verified": true,
+      "receipt": "fold-a45-K25/fold_a45_K25_native_archive_received_4f20805d.json",
+      "sha256": "b1219c71b769e4a03161c195e6c437b5b47fa5335de932f0b02db1c44e5077c7"
+    }
+  },
+  "new_field_integrations": 0,
+  "new_equilibria": 0
+}
