@@ -18,7 +18,7 @@ def core_rows(groups, fields, disks, coordinates, model, donor, y, mu, cfg, v):
     return J,t,u,station,spatial.JointRows(coordinates,donor,y,mu,t,u,P,D,F)
 
 
-def finite_shape_step(J,t,u,station,rows,clock,c,mu,y,global_values,opt,priority):
+def finite_shape_step(J,t,u,station,rows,clock,c,mu,y,global_values,opt,priority,checkpoint=None):
     """Optimize an epigraph of each of the three physical maxima. Clocks are shared by time."""
     donor=rows.donor;gates=rows.gates
     nq=donor.n+gates.n;ng=nq+clock.n;ns=station.max()+1
@@ -119,10 +119,12 @@ def finite_shape_step(J,t,u,station,rows,clock,c,mu,y,global_values,opt,priority
     bds+=[(-opt['shared_profile_step'],opt['shared_profile_step'])]*(2*ns)
     bds+=[(0.,None)]*3
     scale=np.maximum(ref,[1.,.07,.09]);objective=np.r_[np.zeros(P),np.asarray(priority)/scale]
-    result=linprog(objective,A_ub=base,b_ub=r,bounds=bds,method='highs')
+    result=linprog(objective,A_ub=base,b_ub=r,bounds=bds,method='highs',
+                   options={'time_limit':float(opt['joint_primary_seconds'])})
     info=dict(success=bool(result.success),message=result.message,rows=base.shape[0],physical_sites=len(t),
               shared_times=int(ns),old_targets=ref.tolist(),active_ordered_sample=worst_rays)
     if not result.success:return None,info
+    if checkpoint is not None:checkpoint(result.x[:ng],result.x[-3:],info)
     # Keep almost all predicted improvement and select a smaller physical direction.
     I=sparse.eye(ng,format='csr')
     selector=sparse.hstack((I,sparse.csr_matrix((ng,size-ng))),format='csr')
@@ -133,7 +135,8 @@ def finite_shape_step(J,t,u,station,rows,clock,c,mu,y,global_values,opt,priority
     cutoff=result.fun+.06*max(0.,starting_eval-result.fun)+1e-8
     weights=np.r_[np.ones(donor.nb),.2*np.ones(donor.ns),.035*np.ones(gates.n),.22*np.ones(clock.n)]
     repair=linprog(np.r_[np.zeros(size),weights],A_ub=ext,b_ub=np.r_[r,cutoff,np.zeros(2*ng)],
-                   bounds=[*bds,*([(0.,None)]*ng)],method='highs')
+                   bounds=[*bds,*([(0.,None)]*ng)],method='highs',
+                   options={'time_limit':float(opt['joint_secondary_seconds'])})
     x=repair.x[:size] if repair.success else result.x
     info.update(first_epigraph=result.x[-3:].tolist(),selected_epigraph=x[-3:].tolist(),sparse_message=repair.message)
     return np.split(x[:ng],[donor.n,nq]),info
