@@ -238,4 +238,4 @@ class Bridge:
 def join(a,b,t,left,right):
     x=given(np.broadcast_to((t[:,None]-left)/(right-left),a.shape[1:3]).copy());x[1]=1/(right-left)
     W=smooth(x)
-    return np.stack([a[...,k]+product(W,b[...,k]-a[...,k]) for k in range(3)],axis=-1)
+    return np.stack([a[...,k]+product(W,b[...,k]-a[...,k]) for k in range(a.shape[-1])],axis=-1)
