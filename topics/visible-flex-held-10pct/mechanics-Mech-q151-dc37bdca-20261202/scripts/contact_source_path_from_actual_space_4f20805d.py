@@ -132,7 +132,9 @@ def run(a):
             if registered:
                 receipt['actual_signed_matrix_evidence']=v['spectrum_archive']
                 assembly=v['material_assembly']
-                if assembly=='grouped' and not plan.get('use_registered_grouped_tangent',False):
+                selected_method=('grouped' if plan.get('use_registered_grouped_tangent',False) else
+                                 'shoulder-moment' if plan.get('use_registered_shoulder_moments',False) else 'original')
+                if assembly!=selected_method:
                     # Same physical quadrature, different numerical contraction. Never declare an identical replay.
                     replay_spectrum=False
                 receipt['source_anchor_material_contraction']=assembly
@@ -201,6 +203,17 @@ def run(a):
                 elif ob['status'].startswith('grouped tangent rejected'):counters['fallback']+=1
                 receipt['grouped_material_assemblies']=dict(counters,last_event=ob,implementation_sha256=signed_sha);flush()
             fine_stream=GroupedMaterialTangent(fine_stream,grouped_event)
+        if registered and plan.get('use_registered_shoulder_moments',False):
+            from contact_material_shoulder_moments_4f20805d import ShoulderMomentTangent
+            check(not plan.get('use_registered_grouped_tangent',False) and v['material_assembly']=='shoulder-moment'
+                  and digest(ShoulderMomentTangent.tangent.__code__.co_filename)==v['shoulder_moment_sha256'],
+                  'Different registered terminal material-moment implementation')
+            counts={'complete':0,'fallback':0}
+            def moments_event(e):
+                if e['status']=='complete':counts['complete']+=1
+                elif e['status'].startswith('shoulder moment tangent rejected'):counts['fallback']+=1
+                receipt['shoulder_moment_assemblies']=dict(counts,last_event=e);flush()
+            fine_stream=ShoulderMomentTangent(fine_stream,moments_event)
         high=RecordedMaterialRule(MaterialTangentCache(fine_stream),'g5t512')
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
@@ -211,6 +224,7 @@ def run(a):
                       'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
                       'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py',
                       'contact_released_pose_tangent_4f20805d.py')},
+                    measured_shoulder_moment_sha256=(v['shoulder_moment_sha256'] if registered and plan.get('use_registered_shoulder_moments',False) else None),
                     signed_grouped_material_sha256=(v['grouped_code_sha256'] if registered and plan.get('use_registered_grouped_tangent',False) else None),
                     source_assembly_blobs={k:vv['current'] for k,vv in helper_audit.items()},material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
                     source_angles=list(sh.angles),frozen_W=raw(W),physical_A=raw(A),source_rule=high.stream.rule,

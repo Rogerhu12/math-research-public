@@ -140,6 +140,20 @@ def endpoint(q,native,identity,folder):
                       and any(t.get('status')=='initial complete multi-block matrix checked' for t in events),
                       'Missing measured complete-block calibration')
                 assembly='grouped';grouped_sha=trace['operator_sha256']
+        moment_sha=None
+        if 'shoulder_moment_actual_sha256' in sm:
+            name='shoulder_moment_actual.json'
+            check(assembly=='original' and run['outputs'][name]['sha256']==sm['shoulder_moment_actual_sha256'],
+                  'Unregistered mixture of material assembly modes')
+            trace=json.loads(member(z,run,name));events=trace['events'];last=events[-1]
+            check(trace['x_sha256']==raw(x) and trace['W_sha256']==model['W_sha256'] and trace['source_rule']=='g5t512'
+                  and last['status'] in ('complete','shoulder moment tangent rejected; original stream used'),
+                  'Wrong signed shoulder-moment terminal method')
+            if last['status']=='complete':
+                check(last['physical_dimension']==n and last['allowed_dimension']==allowed-2*soft and
+                      any(e['status']=='initial complete shoulder matrices checked' for e in events),
+                      'No complete source/allowed-matrix equivalence on the measured parent')
+                assembly='shoulder-moment';moment_sha=trace['implementation_sha256']
         data=sm['terminal_arrays'];refs=data['files']
         def read(name,shape):
             item=refs[name]
@@ -190,7 +204,7 @@ def endpoint(q,native,identity,folder):
                    signed_physical_read=dict(run=q['run'],summary=q['summary_sha256'],detail=q['detailed_sha256']))
     return dict(x=x,d=d,final=obs,control=controls,frame=frame,physics=physics,original_spectrum=head,refinement=ref,
                 face_grid=face_grid,signed_read=faces,spectrum_archive=spectrum_evidence,
-                material_assembly=assembly,grouped_code_sha256=grouped_sha)
+                material_assembly=assembly,grouped_code_sha256=grouped_sha,shoulder_moment_sha256=moment_sha)
 
 
 def operator_sources(registration,producer):
