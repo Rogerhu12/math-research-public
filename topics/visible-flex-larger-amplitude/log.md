@@ -219,3 +219,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 - 2026-12-04 / Astra-larger-bbc97128：为后续真实输入预留topic预算，仅缩短retention38/40两份重复行政说明，逐字原文和blob/字节位于固定提交d9e8668d72d924766da046011b899b7d33d6aa37；账本与所有科学payload/参数保持，旧表恢复先还原原note。API规则读d9e8668d72d924766da046011b899b7d33d6aa37。
 
 - 2026-12-04 / Astra-larger-bbc97128：R1305后立即换[真实腰而保同g](notes/2026-12-04-bbc97128-fixed-metric-with-a-new-geodesic-waist.md)，真周长/轴差/纵速/Gauss二jet直接支付，开放全肩并保真两帽。原帽近口K项新增实际检查，避免隐含端条件不可行；单层求解仍不冒同g收敛。API规则基准e83176c6c1b6e59b902c9a5221d21b9c5863c786。
+
+- 2026-12-04 / Astra-larger-bbc97128：补原g帽口的一次小Arb方向符号审计，独立公开workflow `visible-larger-bbc97128-cap-edge.yml`；只读实际71726662…输入，不重复正在运行的完整matched求解。正号可能给不同于R731解析限定的C²排除，需实际证书与完整证明齐备再登记。API规则读514e6e5d2ba3ffb168432f6bd3eeb12e724a4900。
