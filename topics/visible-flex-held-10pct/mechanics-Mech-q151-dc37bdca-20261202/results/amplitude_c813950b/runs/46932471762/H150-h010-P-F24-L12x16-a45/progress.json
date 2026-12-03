@@ -5,9 +5,9 @@
   "level": "P-F24-L12x16",
   "mode": "fixed",
   "label": "H150-h010-P-F24-L12x16-a45",
-  "at_utc": "2026-12-03T01:43:44.780999+00:00",
-  "elapsed_s": 9313.83042955,
-  "process_returncode": null,
+  "at_utc": "2026-12-03T01:44:49.608509+00:00",
+  "elapsed_s": 9378.65793836,
+  "process_returncode": 0,
   "output_lines": 435,
   "last_output": [
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 4376, \"states\": 26, \"elapsed_s\": 531.9012594223022}",
