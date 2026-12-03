@@ -44,7 +44,7 @@
 
 新混合输入返回后，先用完整实际状态判别障碍；若失败就换真实入口/正盘/中环控制，保留原态，不重旧狭腰Fourier升阶。旧397982已实际Gauss1.316、极spread.8763、XYZ Gram尾16020.05失败。
 
-[新的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)完整极值前沿充要条件已给b=.17、p″=.375、T=.30时原低圆扇区全消失、κ<3.135；水平凸片/二jet薄凸帽有真闭D<3.14、材>.946及五标δE>0。但薄远帽同g与reach未得。它是另一实际材料，不能当旧.5输入的精化。后继必须给自身全闭厚几何或真正共同度量的远帽。
+[新的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)的完整极值前沿现用于[另一真实闭厚材料](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)：b=5e−7、p″≤5e−12，两真.30肩全消原极值圆区，真2jet回柱+.31凸core双帽给完整signed.303法管，标后D<2.93/reach>.30/材>1.04>.35D/δE>0。远strip与远cap的共同g仍须求；只几何已闭厚，不把小p″或另一个g当精化。原b=.17薄帽比较仍在，非此材料。
 
 [真实闭球完整判据已证明](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)：|S|≤1/r，kh>0且kh≥r|detS|，水平退化标签S>0，即给全嵌入及整个signed法管/reach≥r，包含跨区与两极。必须作用于**实际全局浸入的S**，或由精确全域Gauss–Codazzi和真极regularity整合得到的S。当前未解mixed桥未获得这种输入，不能用有限二形拟合代替。
 
