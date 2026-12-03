@@ -761,4 +761,4 @@ function run(args) {
     else process.stdout.write(JSON.stringify(out,null,2)+'\n');
 }
 if (require.main === module) run(process.argv.slice(2));
-module.exports = {originalFull,audit,ports,hex};
+module.exports = {originalFull,audit,ports,hex,makeProfile};
