@@ -755,6 +755,57 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H020_compliant_sync_L2_release_prefix": {
+      "run": 46926975423,
+      "job": 143624525628,
+      "artifact": 15692072087,
+      "zip_sha256": "381cd150e27ad945c051f11f5671f95c6ade744d69515693a7da60b12836aabc",
+      "receipt": {
+        "path": "results/contact_h020_compliant_sync_release_timeout_4f20805d.json",
+        "sha256": "63647c9c4fea4482128ff27bf725b6c9549d9b0a25f98d9b091c7a5e715315ea"
+      },
+      "saved_loaded": 145,
+      "saved_releases": 1,
+      "independent_readbacks_returned": 0,
+      "remaining_loaded_solves": 0,
+      "remaining_release_count": "must_be_derived_from_original_saved_producer_selection",
+      "previous_three_parent_parameters_unchanged": true
+    },
+    "F90_targeted_tail_angular_prepared": {
+      "script": {
+        "path": "scripts/F90_source_targeted_4f20805d.py",
+        "sha256": "4c8933df8450c82dddfa2c4d31044cbb92959b123819a4b995e825eccf9d2585"
+      },
+      "parameters": {
+        "path": "parameters/F90_source_targeted_4f20805d.json",
+        "sha256": "a2738138a6ad3fa7c0111283b36e910c1febea27720ca5835140d69e32b679a9"
+      },
+      "original_completed_readback_run": 47044728558,
+      "original_quadrature_artifact": 15689928838,
+      "original_425_points_reused": true,
+      "new_time_points_128": [
+        0.96875,
+        0.984375,
+        0.9921875,
+        0.99609375,
+        0.998046875
+      ],
+      "angular_256_scope": "first_link_22_points_and_zero_amplitude_endpoint",
+      "new_equilibrium_solves": 0,
+      "numerical_execution": "not_yet_run"
+    },
+    "batch19_release_and_targeted_readback": {
+      "request": {
+        "path": "parameters/extension_jobs_4f20805d_nineteenth.json",
+        "sha256": "89182a9cea034071103e376495acd81cc39f32bdd5c64df9b4e6438be5f5a2d9"
+      },
+      "job_count": 2,
+      "postprocessing": {
+        "path": "scripts/contact_complete_small_4f20805d.py",
+        "sha256": "0c899e09f8cef8faf7a03f0e5415d86f6ed5446af239a9449974cd2c4ad43623"
+      },
+      "new_physics_results_at_preparation": 0
+    },
     "H150_h080_and_D150_archive_verified": {
       "run": 47047599804,
       "artifact": 15691735458,
