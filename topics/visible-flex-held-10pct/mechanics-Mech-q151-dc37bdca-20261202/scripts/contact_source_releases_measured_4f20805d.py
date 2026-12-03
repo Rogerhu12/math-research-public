@@ -12,7 +12,6 @@ from contact_source_predict_correct_4f20805d import candidate, source_comparison
 
 def sample_parent(history,i,kind,sh,ex,cp,p,physical,low,high,probe,guard):
     from contact_source_release_measured_control_4f20805d import ReleaseControl
-    from contact_F15_held_face_peaks_4f20805d import read_level, envelope, compare_envelopes
     x0,d0,parent = history.restore(i)
     theta = np.deg2rad(parent['theta_deg'])
     top = ex.constraint_rows[:6]
@@ -130,10 +129,9 @@ def sample_parent(history,i,kind,sh,ex,cp,p,physical,low,high,probe,guard):
     _,_,hand=ctrl.contact(x,e)
     shape=ex.iso.evaluate(x,theta,hand)
     fields=[('release',i,{'fingers':hand['fingers']},x,ctrl.split(e)[0])]
-    records={}
-    for nr,nt in ((24,512),(48,256),(48,512)):
-        guard();records[nr,nt]=read_level(sh,fields,nr,nt)[0]
-    last=records[48,512]
+    from contact_source_face_axes_4f20805d import peak_batch
+    nr,nt=getattr(ex,'source_face_grid',(48,512))
+    measured=peak_batch(sh,fields,nr,nt,guard)[0]
     axes={}
     for axis in ('radial_probe','angular_probe'):
         guard();source=probe(axis)
@@ -143,8 +141,9 @@ def sample_parent(history,i,kind,sh,ex,cp,p,physical,low,high,probe,guard):
                        stationary=ctrl.allowed(check_value),observables=source_comparison(check_value,ob))
         finally:source.stream.close()
     state.update(stage='complete',complete=True,observed=ob,shape=shape,contact=hand,source_axes=axes,
-                 fine_faces=envelope(last),radial_faces=compare_envelopes(records[24,512],last),
-                 angular_faces=compare_envelopes(records[48,256],last),peaks=last['extrema'],
+                 fine_faces=measured['fine_envelope'],radial_faces=measured['face_sampling']['radial'],
+                 angular_faces=measured['face_sampling']['angular'],face_grid=measured['grid'],
+                 original_face_axes_before_refinement=measured['initial_axes'],peaks=measured['peak_coordinates'],
                  spectrum_classification=state['attempts'][label]['spectrum']['classification'])
     flush();return state
 

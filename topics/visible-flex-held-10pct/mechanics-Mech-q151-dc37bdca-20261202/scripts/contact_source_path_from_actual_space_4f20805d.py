@@ -86,7 +86,7 @@ def run(a):
         from contact_source_predict_correct_4f20805d import ShellRule,certificate
         from contact_source_material_tangent_reuse_4f20805d import MaterialTangentCache,PathControl
         from contact_source_path_select_4f20805d import advance,physical_label,POSITIVE
-        from contact_source_path_sampling_4f20805d import audit
+        from contact_source_path_measured_reads_4f20805d import audit
         modules=loaded_sources(frozen,native['model_source_sha256'],(Contact,Experiment,FreeShell,Q151Geometry),before)
         check(modules['actual_files_match_signed'],'Unexpected actual imported mechanics modules')
         geo=Q151Geometry.from_cache(a.cache)
@@ -157,6 +157,7 @@ def run(a):
             def native_embedded(v):return embed(v,sh.size,kept)
         else:raise ValueError('No signed source path anchor is registered on this displacement space')
         ex.W=W
+        ex.source_face_grid=tuple(v['face_grid']) if registered else (48,512)
         if signed_terminal:ex.Wrel=W
         p.contact_radial=target['radial'];p.contact_angular=target['angular'];p.penalty=target['penalty']
         cp=Contact(sh,p.contact_radial,p.contact_angular,p.radius);ex.contact=cp
@@ -172,7 +173,12 @@ def run(a):
         high=ShellRule(MaterialTangentCache(stream('fine',.66)),'g5t512')
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
-                    material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
+                    path_implementation_sha256={name:digest(Path(__file__).parent/name) for name in (
+                      Path(__file__).name,'contact_source_path_measured_space_4f20805d.py','contact_source_path_measured_reads_4f20805d.py',
+                      'contact_source_face_axes_4f20805d.py','contact_source_path_select_4f20805d.py','contact_source_predict_correct_4f20805d.py',
+                      'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
+                      'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py')},
+                    source_assembly_blobs={k:vv['current'] for k,vv in helper_audit.items()},material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
                     source_angles=list(sh.angles),frozen_W=raw(W),physical_A=raw(A),source_rule=high.stream.rule,
                     contact_grid=[p.contact_radial,p.contact_angular],weights=[raw(b.weights) for b in cp.bands],
                     short_axis_skin_width_mm=cp.short_axis_skin_width_mm,rest_centers=cp.rest_centers.tolist(),
@@ -211,7 +217,13 @@ def run(a):
             check(point.allowed(start_eval) and np.allclose(start_eval['finger_N'],initial['finger_N'],rtol=2.e-7,atol=2.e-8)
                   and abs(start_eval['projected_inf']-initial['projected_inf'])<=max(5.e-9,.01*p.gtol),
                   'Signed equilibrium or its complete gradient changed')
-            known={};anchor_positive=False
+            known={};signed_faces={};anchor_positive=False
+            if registered and replay_spectrum:
+                # A previous signed read covers only this very state and pad operator and its recorded surface grid.
+                from contact_source_face_axes_4f20805d import REQUIRED
+                fs=v['signed_read']
+                if all(vals['items'][k]['within_two_percent'] for vals in fs['face_sampling'].values() for k in REQUIRED):
+                    signed_faces[point.operator_identity+'-'+raw(x)+'-'+raw(d)]=fs
             if replay_spectrum:
                 anchor_positive=physical_label(spectrum) in POSITIVE
                 known[point.operator_identity,raw(x),raw(d)]=dict(classification=physical_label(spectrum),original_classification=spectrum['classification'],dimension=spectrum['dimension'],
@@ -295,7 +307,7 @@ def run(a):
             def probe(lab):
                 c=method[lab]
                 return ShellRule(stream(lab,0.),'g'+str(c['order'])+'t'+str(c['angular']))
-            receipt['unique_independent_face_reads']=audit(hs,indices,sh,ex,cp,ctrl,native['states'],probe,guard)
+            receipt['unique_independent_face_reads']=audit(hs,indices,sh,ex,cp,ctrl,native['states'],probe,guard,face_grid=ex.source_face_grid,known=signed_faces)
             work=[hs.restore(i)[2].get('selected_work',{}) for i in indices]
             receipt['discrete_segment_work']=dict(trapezoid_J=sum(y['trapezoidal_control_work_J'] for y in work),
                   delta_energy_J=actual['actual']['total_potential_J']-start_eval['total_potential_J'],
@@ -325,7 +337,7 @@ def run(a):
                     receipt['stage']=closure['stage'];flush();return 2
                 if closure.get('last_actual_index',144)>144:
                     twice=native['states']+native['states'][1:]
-                    receipt['unique_independent_face_reads']=audit(hs,list(range(145,closure['last_actual_index']+1)),sh,ex,cp,ctrl,twice,probe,guard)
+                    receipt['unique_independent_face_reads']=audit(hs,list(range(145,closure['last_actual_index']+1)),sh,ex,cp,ctrl,twice,probe,guard,face_grid=ex.source_face_grid,known=signed_faces)
                     if release_complete:release_complete=releases(closure)
             if not release_complete:
                 receipt['stage']='loaded continuation preserved, one or more release fields unresolved';flush();return 2

@@ -130,7 +130,14 @@ def endpoint(q,native,identity,folder):
         check(data['x_sha256']==raw(x) and data['d_sha256']==raw(d) and raw(frame['A'])==model['A_sha256']
               and raw(frame['W'])==data['W_sha256']==model['W_sha256'] and raw(frame['H0'])==data['H0_sha256']
               and np.allclose(pred,frame['projected_total'],rtol=2.e-8,atol=2.e-9),'Physical loaded derivative or chart differs')
-    return dict(x=x,d=d,final=obs,control=controls,frame=frame,physics=physics,original_spectrum=head,refinement=ref)
+        face_grid=sm.get('face_comparison_grid',sm.get('face_comparison_sampling',{}).get('fine',[48,512]))
+        faces=dict(fine_envelope={key:v['fine'] for key,v in sm['face_adjacent'].items()},face_sampling=sm['face_sampling'],
+                   peak_coordinates=detail['current_peak_coordinates'],physical_fingers=detail['current_hand'],grid=face_grid,
+                   separate_source_axes=sm['source_axes'],x_sha256=raw(x),d_sha256=raw(d),source_equilibrium=obs,
+                   source_check='Actual signed material, two independent source gradients and registered face grids reused at identical controls and coefficients.',
+                   signed_physical_read=dict(run=q['run'],summary=q['summary_sha256'],detail=q['detailed_sha256']))
+    return dict(x=x,d=d,final=obs,control=controls,frame=frame,physics=physics,original_spectrum=head,refinement=ref,
+                face_grid=face_grid,signed_read=faces)
 
 
 def operator_sources(registration,producer):
