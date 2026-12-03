@@ -5,10 +5,10 @@
   "level": "P-F24-L24x32",
   "mode": "fixed",
   "label": "H150-h020-P-F24-L24x32-a45",
-  "at_utc": "2026-12-03T04:47:52.627306+00:00",
-  "elapsed_s": 926.137307148,
+  "at_utc": "2026-12-03T04:50:56.792603+00:00",
+  "elapsed_s": 1110.3026044590001,
   "process_returncode": null,
-  "output_lines": 13,
+  "output_lines": 15,
   "last_output": [
     "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 49.452982664108276}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.0034988011536641033, \"residual\": 2.030278714547878e-08, \"converged\": true}",
@@ -22,7 +22,9 @@
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.4, \"direction\": \"from_A\", \"U_J\": 0.0020073740505058934, \"residual\": 2.5904868106057245e-07, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.3, \"direction\": \"from_A\", \"U_J\": 0.0018910718088483286, \"residual\": 2.0694258108524952e-07, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.2, \"direction\": \"from_A\", \"U_J\": 0.0018083287045125953, \"residual\": 1.735922883522095e-07, \"converged\": true}",
-    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.1, \"direction\": \"from_A\", \"U_J\": 0.00175879693180548, \"residual\": 1.5275726733544295e-07, \"converged\": true}"
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.1, \"direction\": \"from_A\", \"U_J\": 0.00175879693180548, \"residual\": 1.5275726733544295e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.0, \"direction\": \"from_A\", \"U_J\": 0.0017423036786490954, \"residual\": 1.4128731775865236e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.0, \"direction\": \"from_B\", \"U_J\": 0.001742303678649086, \"residual\": 2.1265073311405053e-09, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
