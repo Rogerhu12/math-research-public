@@ -111,7 +111,7 @@ def unit_transverse(values,Ji,gain,grows):
         if not fit.success:logs.append([count,fit.message]);continue
         slope=float(J@fit.x);logs.append([count,slope])
         if slope>max(20.,.02*np.max(abs(J))):
-            return fit.x,dict(slope=slope,physical_rows_locked=count,stages=logs,
+            return fit.x,dict(slope=slope,physical_rows_requested=count,nonzero_locked_row_indices=np.flatnonzero(keep).tolist(),stages=logs,
                 actual_derivatives=[float(v@fit.x) for v in physical],norm=float(max(abs(fit.x))))
     raise ArithmeticError("No adequately transverse measured physical direction: "+str(logs))
 
@@ -200,16 +200,32 @@ def main():
         # Match archive entries by their original numeric pole values, then
         # separately compare the full coefficient arrays; names alone never determine g.
         terminal=item["physical"]["four"]
-        recs={};bad=None
+        attempt=parent["iterations"][2]
+        badtrial,=[r for r in attempt["tries"] if r["fraction"]==1.]
+        ad=attempt["adjoint"]
+        if ad["sha256"]!="44391bcb5e5619f375100bc3509df88c83a20325c240506d4a92cdd46fde5e6f" or badtrial["trial"]["passed"]:
+            raise ValueError("The previously rejected third predictor changed")
+        with np.load(get(ad),allow_pickle=False) as z:
+            guess=z["controls"]+badtrial["fraction"]*z["predictor"]
+            expected_bad=guess+badtrial["root"]["alpha"]*z["transverse"]
+        badfour=badtrial["trial"]["physical"]["four"]
+        recs={};bad=None;restored_marks={}
         for s in parent["samples"]:
             if "four" not in s:continue
             if abs(s["four"][0]-terminal[0])<2e-7:
                 with np.load(get(s["state"]),allow_pickle=False) as z:
                     match=np.array_equal(z["coefficients"],c0)
-                if match:recs[s["stage"]]=archived(s)
-            if s["stage"]=="trial" and abs(s["four"][0]-501.5739656783882)<5e-9 and abs(s["four"][1])<.002:
+                if match:
+                    mm=[s["lower"]["sha256"],s["upper"]["sha256"]]
+                    if s["stage"] in restored_marks and restored_marks[s["stage"]]!=mm:
+                        raise ValueError("Two different physical pole fields for the same prior state and accuracy")
+                    recs[s["stage"]]=archived(s);restored_marks[s["stage"]]=mm
+            if s["stage"]=="trial" and np.array_equal(s["four"],badfour):
                 with np.load(get(s["state"]),allow_pickle=False) as z:bc=z["coefficients"].copy()
-                bad=(bc,archived(s),s["state"])
+                if np.array_equal(bc,expected_bad):
+                    if bad is not None and bad[2]["sha256"]!=s["state"]["sha256"]:
+                        raise ValueError("Multiple archived materials for the designated rejected predictor")
+                    bad=(bc,archived(s),s["state"])
         if set(recs)!={"trial","frozen"} or bad is None:raise ValueError("Missing actual accepted and rejected physical comparisons")
         if not np.array_equal(ref.objectives(*recs["frozen"]),terminal):raise ValueError("True frozen pole trace fields differ")
         def remeasure(family,c,rec,tol,sub,need):
@@ -227,7 +243,7 @@ def main():
         pulses=select_pulses(s0,before["max_excess_s"],kc,kb,g0,base);fam=AddedRates(base,pulses)
         c=np.r_[c0,np.zeros(len(pulses))]
         initial=c.copy()
-        doc.update(material_from=mark,former_pulse_supports=old_pulses.tolist(),added_pulse_supports=pulses,
+        doc.update(material_from=mark,restored_same_state_fields=restored_marks,former_pulse_supports=old_pulses.tolist(),added_pulse_supports=pulses,
                    old_strongest_curvature=kc,rejected_comparison=dict(state=binfo,geometry=badgeometry,curvature=kb),
                    former_weak_site=before["max_excess_s"],old_Dcap=2.38,new_trial_Dcap=DCAP)
         save();cache={(initial.tobytes(),st):v for st,v in recs.items()}

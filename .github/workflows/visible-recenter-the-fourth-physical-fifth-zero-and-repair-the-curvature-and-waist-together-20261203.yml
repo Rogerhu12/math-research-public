@@ -85,11 +85,14 @@ jobs:
           prior=json.loads(Path('received/parent.json').read_bytes())
           if len(prior['accepted'])!=4 or len(prior['samples'])!=133:raise ValueError('Wrong four-step physical return')
           last=prior['accepted'][-1];target=last['physical']['four'][0]
-          wanted=[last['state']]
+          target_iter=prior['iterations'][2]
+          rejected,=[x for x in target_iter['tries'] if x['fraction']==1.]
+          badfour=rejected['trial']['physical']['four']
+          wanted=[last['state'],target_iter['adjoint']]
           for item in prior['samples']:
               z=item.get('four')
               if z is None:continue
-              if abs(z[0]-target)<2e-7 or (item['stage']=='trial' and abs(z[0]-501.5739656783882)<5e-9 and abs(z[1])<.002):
+              if abs(z[0]-target)<2e-7 or (item['stage']=='trial' and z==badfour):
                   wanted.extend(item[k] for k in ('state','lower','upper'))
           dest=Path('received/physical');dest.mkdir(exist_ok=True)
           with zipfile.ZipFile('parent.zip') as archive:
