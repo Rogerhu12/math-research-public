@@ -1,0 +1,91 @@
+{
+  "scope": "From this actual 0.2 mm compliant/free history at 295 degrees, correct the registered nonstationary 96 by 3072 pad read on the same K16/M8 shell space. Each sphere keeps its own independent spring, travel and material pad. Reuse the signed G5 shell contribution at precisely its original shell coefficients; report the two pad forces, signed torque, shell and finger energies and matched peak grids.",
+  "original": {
+    "run": "47044728558",
+    "case": "resume-contact-h020-compliant-free-L2",
+    "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+    "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+    "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+    "artifact_id": 15699112427,
+    "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+    "zip_bytes": 1402318
+  },
+  "anchor": {
+    "run": "47191054342",
+    "case": "contact-H020-compliant-free-return295-K12-to-K16",
+    "source_sha": "ed6927c738519820a4a5e6b411cbbebdbf52cab7",
+    "receipt_path": "results/runs/47191054342/extension-1-contact-H020-compliant-free-return295-K12-to-K16/run.json",
+    "receipt_sha256": "8ce5222b66c198237e47ef9f14c7ff301e735505fc87c006c0b7b749708a30ca",
+    "artifact_id": 15769064672,
+    "zip_bytes": 9743816,
+    "zip_sha256": "ca2307f17f34a907ac442413dd9f56374ac05120dc4e07569620706a15a5d0bb",
+    "kind": "registered-radial-peak",
+    "h_mm": 0.2,
+    "index": 85,
+    "theta_deg": 295,
+    "direction": "decreasing",
+    "producer_sha256": "aa3d680e7dbf869a0746ac0c9eee187e658a2cc5fc31d0f15e5ffb1d26d20a9a",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "18ab7daee157f6f178f4fed0f54dfc9485b69617f1bd839001064f6fadc1cb2c",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "22df6f4e24c70462311e1d9e060fc44085370af127fb893254e6618f889f4997",
+    "endpoint": "completed/b54e68d28ad3ae33083754037f4cc06d9e3f7bc5487c176f2046141533b57bee.npz",
+    "endpoint_sha256": "b54e68d28ad3ae33083754037f4cc06d9e3f7bc5487c176f2046141533b57bee",
+    "x_sha256": "4b2b586e24850923424969a65dad725ad78194d467821341bc8dc15c47dc58d3",
+    "d_sha256": "6e8128b97847b9b10a7c96f021d901cc83867d7ebd77c93b2fe7a34b84b07566",
+    "registered_parent_x_sha256": "c8debd9bb9f22f609777b306ac4c02f9281f16cb4638f8a160151be9e7abaff9",
+    "registered_control": {
+      "K": 16,
+      "M": 8,
+      "theta_deg": 295,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "W_sha256": "8f348e5e30316448d7811b2c50519bc7ea9fbb14860e1fff9d397a547788e85a",
+      "A_sha256": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50"
+    },
+    "declared_spectrum": {
+      "dimension": 827,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.00496366415137103,
+      "tolerance": 0.0002,
+      "projected_inf": 1.2388907233429336e-7
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 256,
+    "original_source": {
+      "run": "47044728558",
+      "case": "resume-contact-h020-compliant-free-L2",
+      "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+      "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+      "artifact_id": 15699112427,
+      "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+      "zip_bytes": 1402318
+    }
+  },
+  "loader_sha256": "4c58a387150b5fd47d6a0306e20feffc833364fa9bb5b7dbf952713f398d020f",
+  "pad_same_field_sha256": "3407a4813fed6fd7a7190896655be371ef6fbb30bc98dae62779f1a591cd4580",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "fine_source": "g5t512",
+  "fine_quadrature_projected_inf": 0.03634453809045399,
+  "initial_pad_travel_gradient_sha256": "7c673646fdc449c4ecf8111290f4d706540b6fa6cc0adf3d1837b0de4a9ca7e2",
+  "initial_pad_shell_gradient_sha256": "e485df584e829ced8f44d4ebabad07398e10bfd0fb4f717ecdd80f923693bd9e",
+  "initial_projected_sha256": "af1807e336320068eee129b44bcf92d4072d12044c51afbc0310c2dee67cf815",
+  "inactive_native_band": {
+    "failed_run": 47214967981,
+    "failed_artifact": 15781125184,
+    "failed_zip_sha256": "8c50fa6746d27771c6a05e146332897c2e6cd9a193031e01dcfc18de32908e57",
+    "implementation_sha256": "6e267c4b506075cb161b5de446df5e58c572855b3cae196a147f3121c960fc8a",
+    "current_native_weight_sha256": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "signed_native_weight_sha256": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23"
+  }
+}

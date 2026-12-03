@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+  "script": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_soft_out295_K16_K20_on_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "cbd98e5a33971cd57abe1a948517e601db73224fde8f6ba73d1df61650c061e4",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

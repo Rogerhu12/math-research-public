@@ -1,0 +1,58 @@
+{
+  "source_run": 47214967981,
+  "case": "contact-H020-soft-return295-K16-from-signed-finer-pad",
+  "producer_sha": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+  "artifact_id": 15781125184,
+  "zip_bytes": 9068,
+  "zip_sha256": "8c50fa6746d27771c6a05e146332897c2e6cd9a193031e01dcfc18de32908e57",
+  "run_receipt_path": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/runs/47214967981/extension-1-contact-H020-soft-return295-K16-from-signed-finer-pad/run.json",
+  "run_receipt_sha256": "6525e4632b62c3d97730757c0c90c39461d1502a5cbc6a1d6c9742425649819e",
+  "texts": {
+    "failure.json": {
+      "bytes": 1042,
+      "sha256": "693b2dae84c8af5020012468316a23bc700bf74900f933eb1d19bff8a4fc1407"
+    },
+    "fine_pad_result.json": {
+      "bytes": 11751,
+      "sha256": "c5df9a9419de04daffb70c37b2479909d2582a1d04a62cff6cfa77b99eda308b"
+    },
+    "fine_pad_summary.json": {
+      "bytes": 5453,
+      "sha256": "32b20a259f5c87c06aeaca23b6b8cf505cc00be7d864ce0d09b532e994ec13dc"
+    },
+    "pad_replay_components.json": {
+      "bytes": 14544,
+      "sha256": "fcf216db44da4d84cfbcb6eed0ea47b8bd33e020527df10c84381461ee8bd642"
+    }
+  },
+  "stage": "signed parent",
+  "error": "Signed fine-pad replay failed: reference_weight_hashes",
+  "failed_components": [
+    "reference_weight_hashes"
+  ],
+  "maximum_absolute_differences": {
+    "contact_shell": 6.743494651573201e-13,
+    "contact_travel": 1.3440359936112145e-12,
+    "full_projected": 2.693165135347897e-12,
+    "centers": 0
+  },
+  "weights": {
+    "affected_tile_indices": [
+      0
+    ],
+    "current_native_sha256": "7b62d16a55c0b2b54844c490e417ed6ea2df72821e12f98353205f543c9c2af6",
+    "signed_native_sha256": "36d321c3367284d82f5822553a36cc262f854387769367640258d0d0eb798c23",
+    "current_reference_area_mm2": 85842.52533485708,
+    "signed_reference_area_mm2": 85842.52533485708
+  },
+  "current_active_nodes": [
+    117,
+    117
+  ],
+  "signed_active_nodes": [
+    117,
+    117
+  ],
+  "fine_projected_inf": 0.03634453809045399,
+  "completed_finer_pad_equilibria": 0
+}

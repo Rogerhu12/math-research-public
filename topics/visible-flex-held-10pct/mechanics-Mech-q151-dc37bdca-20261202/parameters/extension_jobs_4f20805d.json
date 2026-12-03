@@ -1,18 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Two held-source recoveries, same-field K65 angular integration at h=.005 mm, the real thin-shell local-basis parent, five D150 terminal meetings, and the five unresolved source midplane peaks.",
+  "purpose": "Three measured held-shell contact follow-ups, the actual 60-degree thin fold at M9, the M11 zero and well complete tangents, and the two unresolved midplane peak angle reads at h=.010 mm.",
   "source_parameters": [
-    "parameters/contact_H060_fixed_free_out30_M28_source_roles_finer_pad_4f20805d.json",
-    "parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
-    "parameters/fold_actual_a90_common_h005_K65_angular128_256_4f20805d.json",
-    "parameters/amplitude_H010_K57_actual_W1_four_native_material_payloads_4f20805d.json",
-    "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
-    "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json"
+    "parameters/contact_H020_fixed_free_90_K24_M8_finer_pad_4f20805d.json",
+    "parameters/contact_H020_soft_out295_K16_K20_on_fine_pads_4f20805d.json",
+    "parameters/contact_H020_soft_return295_K16_guarded_fine_pad_4f20805d.json",
+    "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+    "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+    "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
+    "parameters/fold_actual_a90_common_h010_G5_midplane_peak512_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H060-out30-M28-finer-pads-source-roles",
-      "script": "contact_H060_30_M28_fixed_fine_pad_4f20805d.py",
+      "name": "contact-H020-fixed-free-90-K24-M8-measured-finer-pads",
+      "script": "contact_thin_fixed_K24_measured_fine_pad_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -21,9 +22,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H060_fixed_free_out30_M28_source_roles_finer_pad_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_90_K24_M8_finer_pad_4f20805d.json",
         "--plan-sha256",
-        "c7153ee99b306297c2124d2e7084cd74ba96cc68577ee2dade2410f7e1deae23",
+        "b39601b05058ae61d473bca39ceed9f7f75d0ad0b4cb9671a4f3ee1a79097883",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -33,8 +34,8 @@
       ]
     },
     {
-      "name": "contact-H080-soft-270-M12-finer-pads-checked-outer-band",
-      "script": "contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py",
+      "name": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
+      "script": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -43,9 +44,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_actual_K24_M12_at_270_fine_pad_outer_band_recovery_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_out295_K16_K20_on_fine_pads_4f20805d.json",
         "--plan-sha256",
-        "a35ce76f50e809ec8ce2bc7d25e4c175943294ef8f19b53097b829d279b23d91",
+        "cbd98e5a33971cd57abe1a948517e601db73224fde8f6ba73d1df61650c061e4",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -55,26 +56,50 @@
       ]
     },
     {
-      "name": "escape-a90-original64-K65-h005-held-pair-odd128",
-      "script": "fold_actual_wall_angular_first_variation_4f20805d.py",
+      "name": "contact-H020-soft-return295-K16-fine-pads-guarded-native-band",
+      "script": "contact_thin_soft_measured_fine_pad_guarded_4f20805d.py",
       "args": [
-        "--request",
-        "parameters/fold_actual_a90_common_h005_K65_angular128_256_4f20805d.json",
-        "--request-sha",
-        "da83ea09f0efa4e494ea62a552afe4c8c5554fdcafb852162cc2c17ec05c207c",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_soft_return295_K16_guarded_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "5a4952d6afe7f937717297269ff538becc02034b7f061954962533bda170df8a",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-actual-M11-zero90-complete-G5-256-and-G3-section",
+      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+        "--plan-sha",
+        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
+        "--case",
+        "zero90",
         "--minutes",
         "268"
       ]
     },
     {
-      "name": "H010-phase5-actual-K57-W1-exact-native-material-recovery",
-      "script": "amplitude_H010_W1_exact_native_environment_4f20805d.py",
+      "name": "H060-actual-M11-well30-complete-G5-256-and-G3-section",
+      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -83,18 +108,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_K57_actual_W1_four_native_material_payloads_4f20805d.json",
+        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
         "--plan-sha",
-        "db1de3ca17c09b2cab0ac91e24615e777cd40d5223fcc617f533241ec8a844fb",
+        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
+        "--case",
+        "well30",
         "--minutes",
-        "260",
-        "--max-steps",
-        "60"
+        "268"
       ]
     },
     {
-      "name": "D150-original48-five-actual-i23-meet-common-zero",
-      "script": "amplitude_original48_actual_i23_to_zero_4f20805d.py",
+      "name": "fold-a60-actual-original48-K65-M7-to-M9-shared-natural",
+      "script": "fold_a60_original48_actual_M7_to_M9_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -102,20 +127,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
-        "--plan-sha",
-        "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
+        "--request",
+        "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
+        "--request-sha",
+        "7ba83af3ed3f70daba4ae7f6857784d7aa8c3f7b57f05612125e8c6892e3040a",
         "--minutes",
-        "266",
-        "--max-steps",
-        "110",
-        "--stream"
+        "273"
       ]
     },
     {
-      "name": "H-D-five-actual-midpeaks512-signed-path-reader",
-      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "name": "escape-a90-h010-K65-actual-saddle-well-midplane-peak-256-to512",
+      "script": "fold_actual_wall_midplane_angular_peaks_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -124,11 +146,11 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
+        "parameters/fold_actual_a90_common_h010_G5_midplane_peak512_4f20805d.json",
         "--plan-sha",
-        "c24cfcb0d1171bb5451b2d8af11b6472c0b1c0f437cfb0d83c55fe2dec2f510f",
+        "1bf4158cc0e7637bd7fc9edb7c18dcb335f4ed0c670be71618bd0a75d29e74f8",
         "--minutes",
-        "258"
+        "248"
       ]
     }
   ]

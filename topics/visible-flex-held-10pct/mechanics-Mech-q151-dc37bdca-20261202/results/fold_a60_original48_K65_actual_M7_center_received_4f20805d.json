@@ -1,0 +1,96 @@
+{
+  "source": {
+    "folder": "results/runs/47213375578/extension-1-fold-a60-original48-K65-M7-continue-actual-G3-budget",
+    "run_id": 47213375578,
+    "case": "fold-a60-original48-K65-M7-continue-actual-G3-budget",
+    "production_source": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+    "artifact_id": 15779388696,
+    "ZIP_sha256": "d4ddd6223d5f2ed8d7617350697607e840ebc27a47dbd93699d6ba7c10c80dc8",
+    "manifest_bytes": 187147,
+    "manifest_git_blob_sha1": "676fe8a06426b989375f372e1ce6a2f6f0f1a3da"
+  },
+  "angle_deg": 60,
+  "K": 65,
+  "M": 7,
+  "original_native_control_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "branch": "coalescence of the near-full local equilibrium and the saddle",
+  "center": {
+    "G3": {
+      "h_mm": 0.011123448174421022,
+      "C_mm": 8.437939870608641,
+      "x_sha256": "2b2b72a56035b4ef576a1c7265d2e5de01c9653fd058e7089869dc8cc2332cbe",
+      "checkpoint_sha256": "b1b31a97695953a007f166fd5cbd2868f9ae6e66a4f724d2929ca8b069d6c1e2",
+      "energy_J": 8.339012274550844e-7,
+      "membrane_J": 3.6662415538462713e-8,
+      "bending_J": 7.972388119166217e-7,
+      "mid_abs": 0.00006629731626974625,
+      "exterior_abs": 0.00016136185865405379,
+      "interior_abs": 0.0001629535315918879,
+      "projected_inf": 7.265690645932258e-14,
+      "force_N": 8.035196076081793e-8,
+      "k_N_per_mm": -1.9188903715017894e-9,
+      "direct_schur_N_per_mm": -1.919183034715388e-9,
+      "fixed_section_lambda_min": 0.0014875290882012254,
+      "fixed_section_lambda_max": 106.14894550461692,
+      "all_fixed_coefficients": 2932,
+      "finite_section_force_correction_N": -6.078973955046914e-14
+    },
+    "G5": {
+      "h_mm": 0.011123448174421022,
+      "C_mm": 8.437939870608641,
+      "x_sha256": "2b2b72a56035b4ef576a1c7265d2e5de01c9653fd058e7089869dc8cc2332cbe",
+      "checkpoint_sha256": "23c62cdd23e7fb5698d42335abfc21719f1adee6b4f4ab006078b2a5fe848e1b",
+      "energy_J": 8.339012276294166e-7,
+      "membrane_J": 3.666241539498753e-8,
+      "bending_J": 7.97238812234429e-7,
+      "mid_abs": 0.00006629863447994423,
+      "exterior_abs": 0.00016136353314660313,
+      "interior_abs": 0.0001629543322642556,
+      "projected_inf": 6.398512435464568e-11,
+      "force_N": 8.035143593632972e-8,
+      "k_N_per_mm": -1.9189746428581953e-9,
+      "direct_schur_N_per_mm": -1.918582626103671e-9,
+      "fixed_section_lambda_min": 0.0014875290857840513,
+      "fixed_section_lambda_max": 106.14894550237737,
+      "all_fixed_coefficients": 2932,
+      "finite_section_force_correction_N": 4.2006055730876215e-13
+    }
+  },
+  "M5_parent": {
+    "producer": "47141520823/1/fold-source-a60-original-48ring-K49-to-K65-G3-G5/15749463697/6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+    "receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+    "rule_pair_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9",
+    "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+    "h_mm": 0.016299967013871635,
+    "C_mm": 8.357269862293279
+  },
+  "critical_h_same_K_M5_to_M7": {
+    "coarse": 0.016299967013871635,
+    "fine": 0.011123448174421022,
+    "absolute_difference": 0.005176518839450613,
+    "relative_to_abs_fine": 0.46536997865053226,
+    "adjacent_2pct": false
+  },
+  "h_G3_to_G5": {
+    "coarse": 0.011123448174421022,
+    "fine": 0.011123448174421022,
+    "absolute_difference": 0,
+    "relative_to_abs_fine": 0,
+    "adjacent_2pct": true
+  },
+  "C_same_K_M5_to_M7": {
+    "coarse": 8.357269862293279,
+    "fine": 8.437939870608641,
+    "absolute_difference": 0.0806700083153622,
+    "relative_to_abs_fine": 0.009560391464314068,
+    "adjacent_2pct": true
+  },
+  "M7_new_side_points_solved": false,
+  "radial_K_comparison_at_M7": false,
+  "finite_space_center_only": true
+}
