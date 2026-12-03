@@ -76,3 +76,6 @@
 
 
 - **已证明**：[真实腰谐矩的有限实体可控性](results/finite-true-waist-harmonic-moments-are-controlled-by-physical-normal-shapes-on-an-available-flat-buffer.md)：真平buffer中对任意有限偶余弦数据满秩；附Ω的可测下界及完整腰Fourier尾界；不等于全内叶径向。
+
+
+- **已证明**：[全内叶面积矩的有限实体可控及完整径向度量判据](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md)：非轴多项式全矩⇔λ径向、任意有限列表与腰谐矩同时满射、正核完整sup尾及明确紧性闭合条件；不主张无穷可行列已存在。
