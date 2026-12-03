@@ -552,3 +552,8 @@
 ### 真宽腰两完整或部分返回，以及旧窄腰误差归因（2026-12-03）
 
 [47043785996宽腰](notes/R938-broadened-waist-one-flux-complete-coarse-and-partial-fine-physical-return.md)：960到T但角Gram3.43e−5，1920最后完整圈.326517、后来步长失败未到T；稳定环68角Gram1.617e−10而径积2.925e−5，denseGauss1.05e−6。数值坐标失败不是几何排除，单环不能代表连续区域或跨层收敛。[47042443457原通量](notes/R938-the-actual-Codazzi-flux-cancellation-and-the-terminal-frame-moment-of-both-narrow-waists.md)只读已存圈，细通量累计差对真实GW矩相关.037137；不能把失败全归分拆抵消。全部真前缀和有符号六jet保存，后续0PDE冻结势连续后验，另从68圈C²续新的p″关断。
+
+
+### 纯熵外领与真法曲率的全二维高度变分（2026-12-03）
+
+[完整证明](results/the-pure-entropy-outer-collar-and-the-physical-rayleigh-derivative-of-an-actual-ruling-height.md)。0f507在整个|u|≤.11、|z|≤.045上给|V(P)|<.012134、V_N>.289，因此纯外根|h_E|<.0421，饱和保持真实外领；全角A守卫沿用，不能只认384站A=1。给包含法向变动与第一形分母的完整Rayleigh导数及±II的Schur横向区间。047a/644b/8e4c首次从d47/1102/05c2恢复真实全肩，换新纯熵donor后在19392地址对两主根做有限tensor minimax；保全部旧实际输入，采样通过仍须新结间、错角与连续全谱/法管。
