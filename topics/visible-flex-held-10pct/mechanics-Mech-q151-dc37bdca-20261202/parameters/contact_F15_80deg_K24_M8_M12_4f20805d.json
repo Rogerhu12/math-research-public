@@ -42,5 +42,7 @@
       "W_sha256": "8b531bc8504040d9ca259113737a612fdd67f0dfaccaf76393730a330ac12213"
     }
   },
-  "scope": "At the measured outgoing 80-degree G5x512 fine-pad K24 field, retain all 1233 original allowed columns and append only real azimuthal harmonics 9 through 12. Compare the measured force, torque, deformation and radial/azimuthal sampled peaks. Report material coordinates of original and updated peak strains and pressure maxima."
+  "scope": "At the measured outgoing 80-degree G5x512 fine-pad K24 field, retain all 1233 original allowed columns and append only real azimuthal harmonics 9 through 12. Compare the measured force, torque, deformation and radial/azimuthal sampled peaks. Report material coordinates of original and updated peak strains and pressure maxima.",
+  "terminal_loader_sha256": "22625f62059371dc0221cf7aee8e94a30fb6e2d417e4375a70190d6f10cc28d6",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7"
 }

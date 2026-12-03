@@ -30,13 +30,9 @@ def run(a):
     signed=terminal(parent,a.grid_dir/'parents')
     x,d,old=signed['x'],signed['d'],signed['final']
     registered=signed['control'];ko=kt=registered['K'];mo=registered['M'];mt=plan['target_M']
-    expected={'K24-terminal-30':(24,8,48,1536,128.,29.999999999999996),'K20-terminal-80':(20,8,96,3072,256.,80.),'K24-terminal-80':(24,8,96,3072,256.,80.)}
+    expected={'K24-terminal-30':(24,8,48,1536,128.,29.999999999999996),'K20-terminal-80':(20,8,96,3072,256.,80.)}
     check(parent['kind'] in expected and (ko,mo)==expected[parent['kind']][:2] and mt==12 and plan['fixed_K']==ko,
           'Wrong measured radial terminal or change of more than the azimuthal order')
-    matched96=parent['kind']=='K24-terminal-80'
-    if matched96:
-        check(plan['peak_read_grid']==[96,512] and plan['use_saved_material_peak_positions'],
-              'Expected matched 96-ring surface readings and the registered material locations')
     a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
     frame=signed['frame'];gs=frame['shell_gradient'];old_spec=signed['original_spectrum']
     prior_contract=signed['contract'];orig=signed['physics']
@@ -53,7 +49,7 @@ def run(a):
         save(a.out/'ritz_result.json',r)
         keys=('schema','stage','parent','producer_sha256','old_spectrum','inclusion','reference',
               'fixed_K','coarse_M','target_M','parent_stability_classification','angular_probe','initial','final','iterations','endpoint','hand_adjacent','quantities_adjacent','source_axes',
-              'face_adjacent','face_sampling','face_comparison_sampling','parent_peak_locations','current_peak_locations','same_physical_peak_read_reused','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
+              'face_adjacent','face_sampling','same_physical_peak_read_reused','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
         summary={k:r[k] for k in keys if k in r}
         summary['detailed_sha256']=digest(a.out/'ritz_result.json')
         save(a.out/'ritz_summary.json',summary)
@@ -115,11 +111,6 @@ def run(a):
         z0=embed(x,fine.size,kept)
         r['old_pose']=pose_inclusion(coarse,fine,ex0,ex,x,z0,kept)
         r['material_hand']=contact_inclusion(coarse,fine,cp,x,z0,d,theta,p,kept)
-        if matched96:
-            from contact_held_peak_material_locations_4f20805d import read_locations
-            r['parent_peak_locations']=read_locations(coarse,x,signed['saved_principal_extrema'],signed['saved_fingers'],parent['x_sha256'])
-            r['face_comparison_sampling']=dict(old=[96,512],fine=[96,512],old_source=parent['summary_sha256'])
-            flush()
         ex.iso=Isometry(fine)
         parent_gc=frame['contact_gradient'];parent_full=frame['projected_total']
         del coarse,ex0,H0,Hdiff,frame
@@ -235,20 +226,13 @@ def run(a):
             if raw(z)==raw(z0):
                 env=signed['face'];r['face_sampling']=signed['face_sampling']
                 r['same_physical_peak_read_reused']=parent['summary_sha256']
-                if matched96:
-                    r['current_peak_locations']=dict(r['parent_peak_locations'],x_sha256=raw(z),
-                          M=mt,reused_from_parent_x_sha256=raw(x),distinct_material_position_reads=0)
             else:
                 fields=[('loaded',parent['index'],{'fingers':stats['fingers']},z,d)];levels={}
-                nr_final=96 if matched96 else 48
-                for nr,nt in ((nr_final//2,512),(nr_final,256),(nr_final,512)):
+                for nr,nt in ((24,512),(48,256),(48,512)):
                     guard();levels[nr,nt]=read_level(fine,fields,nr,nt)[0]
-                final_read=levels[nr_final,512]
-                env=envelope(final_read);r['current_peak_coordinates']=final_read['extrema']
-                r['face_sampling']=dict(radial=compare_envelopes(levels[nr_final//2,512],final_read),
-                                        angular=compare_envelopes(levels[nr_final,256],final_read))
-                if matched96:
-                    r['current_peak_locations']=read_locations(fine,z,final_read['extrema'],stats['fingers'],raw(z))
+                env=envelope(levels[48,512]);r['current_peak_coordinates']=levels[48,512]['extrema']
+                r['face_sampling']=dict(radial=compare_envelopes(levels[24,512],levels[48,512]),
+                                        angular=compare_envelopes(levels[48,256],levels[48,512]))
             r['face_adjacent']=difference(signed['face'],env)
             r['timing_s']['peak_reads']=time.monotonic()-t;flush();t=time.monotonic()
             spectral,hcheck=ctrl.spectrum(high,z,d,guard)

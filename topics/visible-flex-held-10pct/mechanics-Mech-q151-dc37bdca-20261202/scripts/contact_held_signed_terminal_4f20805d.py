@@ -47,23 +47,17 @@ def terminal(q,work):
                         angular=contract['contact_angular'],penalty=contract['penalty'])
             head=sm['spectrum_head'];refine=sm.get('spectrum_refinement')
             old_hand={k:v['fine'] for k,v in sm['hand_adjacent'].items()}
-        elif q['kind'] in ('K24-terminal-30','K20-terminal-80','K24-terminal-80'):
-            oldK=20 if q['kind']=='K20-terminal-80' else 24
+        elif q['kind'] in ('K24-terminal-30','K20-terminal-80'):
+            oldK=24 if q['kind']=='K24-terminal-30' else 20
             parent=contract['parent_contract']
             check(contract['K']==oldK and contract['M']==8 and sm['target_K']==oldK and sm['coarse_K']==oldK-4
                   and contract['source_rule']=='g5t512' and meta['rule']=='g5t512' and meta['origin']==sm['parent']
                   and q['direction']==sm['parent']['direction'] and q['index']==sm['parent']['index']
                   and sm['parent']['x_sha256']==q['registered_parent_x_sha256'],'Wrong measured radial terminal or held direction')
-            if q['kind']=='K24-terminal-30':
+            if oldK==24:
                 older=parent['K16']['parent_model_contract'];params=older['parameters'];geometry=older['geometry']
                 model={k.split('/')[-1]:v for k,v in older['frozen_model'].items() if k.startswith('scripts/') and k.endswith('.py')}
             else:
-                if q['kind']=='K24-terminal-80':
-                    check(sm['parent']['kind']=='K20-terminal-80' and parent['K']==20 and parent['M']==8
-                          and sm['face_comparison_sampling']['fine_final']==[96,512]
-                          and sm['face_comparison_sampling']['parent_field_sha256']==sm['parent']['x_sha256'],
-                          'Different matched radial read or measured fine-pad K20 predecessor')
-                    parent=parent['parent_contract']
                 older=parent['parent_contract']['parent_contract']['parent_contract']['original_source']
                 params=older['parameters'];geometry=older['physical_geometry'];model=older['model']
             target=dict(K=oldK,M=8,theta_deg=contract['theta_deg'],radial=contract['contact_radial'],
@@ -102,8 +96,7 @@ def terminal(q,work):
                           rtol=2.e-8,atol=2.e-9),'Wrong saved frame or signed derivative at terminal equilibrium')
     return dict(x=x,d=d,final=final,original_spectrum=head,refinement=refine,control=target,frame=frame,
                 physics=dict(model=model,geometry=geometry,parameters=params),contract=contract,
-                face={k:v['fine'] for k,v in sm['face_adjacent'].items()},face_sampling=sm['face_sampling'],hand=old_hand,
-                saved_principal_extrema=detail.get('current_peak_coordinates'),saved_fingers=detail.get('current_hand',{}).get('fingers'))
+                face={k:v['fine'] for k,v in sm['face_adjacent'].items()},face_sampling=sm['face_sampling'],hand=old_hand)
 
 def stability(head, refinement=None):
     label=head['classification']
