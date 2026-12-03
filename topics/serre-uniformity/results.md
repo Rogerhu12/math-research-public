@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1835：不同度真同源的首 p 位相消及指定水平差**：[R1835](results/R1835-original-two-isogeny-degrees-and-integral-horizontal-difference.md) 取 $a=2+\sqrt{-3}$、$a'=a+6p$ 的真实循环核，第二度 $N'=36p^2+24p+7$ 的全部其它水平、下降与非循环项保留。原权 $2p+2$ 的两水平对相减除 $p$，精确得到 $r\{\nu(3/2-3\theta)A_{y/d}-\nu^{-1}(3/2-3\theta)A_{yd}\}$，其中 $r=6(a^{-1}-\bar a^{-1})\ne0$；未知整周期首位及 Hasse 比的首位消去。固定窗真 whole 可令该差为一；原 Hensel 门遂要求全部余迹/GH/共同 $\delta D$ 的指定总值为负一，尚未证明其不可能。
+
 - **一次新计算（p=983；DONE）**：[四原标记收据](notes/2026-12-04-original-Jp-983-probe.md)。两套原式的三行消元一致，四个实际J值均非零；否定实际平方支自动恒等，仅排本素数四列，不作全素数外推。
 
 - **R1834：真 CM 除 p 周期的显式二项式与全槽超同余**：[R1834](results/R1834-original-CM-divided-periods-and-explicit-binomial-supercongruence.md) 对每个 $p>37,\ p\equiv11\bmod12$，令 $B=\binom{(p-1)/2}{(p-2)/3}$，证明 $\beta=-3/B,\ \gamma=\beta/2,\ \alpha=-\beta/3$，全部抽槽等于 $-(1-6Y^2+3Y^4)H^3/(2B)$，并有 $\overline{h_{p-1}/p}=-1/(6\bar h_{p-3})$。证明在特征零有限微分迹中保项目 CM 两线，显式 Hermite 降极付清无限高项分母后才约化；原 $U$ 只剩一个固定准周期，其 zeta 表达一并给出。尚未由此判定原四点的 $J_p$ 非零。
