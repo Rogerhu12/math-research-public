@@ -260,16 +260,46 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('source');a.add_argument('out')
     a.add_argument('--source-sha',required=True);a.add_argument('--steps',type=int,default=6)
     a.add_argument('--width',type=float,default=.79);a.add_argument('--screen-only',action='store_true')
-    a.add_argument('--resume-widths',help='three physical widths from an audited seed screen');args=a.parse_args()
+    a.add_argument('--resume-widths',help='three physical widths from an audited seed screen')
+    a.add_argument('--match-radial-speed',action='store_true');args=a.parse_args()
     if sha(args.source)!=args.source_sha:raise ValueError('wrong complete input')
     raw=CurvedRaw(args.source);dest=Path(args.out);dest.mkdir(parents=True,exist_ok=True)
     m=FreeCap(raw,SimpleNamespace(k=raw.k,j=raw.j,orbits=80,dsamp=85,usamp=32,ratio=.2,weight=0.),
         dict(stream=True,peak=0.,arc=True,rel=True,exactk=True,cw=0.,rw=0.,kr=3.84,rb=1.28,gauge=0.,
              arc_fair=0.,ball_weight=0.,mirror_ball=.255,support=.255,support_weight=0.,collar_points=20))
     family=Family(raw,m,(args.width,)*3);z=family.native[family.free].copy();p=np.r_[family.initial,1.,.6]
+    retained=raw.d.get('original_angle_waist')
+    if retained:
+        family.initial=np.array([float(F(x)) for x in retained['initial_h']])
+        family.width=tuple(float(F(x)) for x in retained['widths'])
+        family.old_clock=retained.get('old_clock',False);family.keep_tangent=retained.get('keep_tangent',False)
+        p=np.array([float(F(x)) for x in retained['params']])
     if args.resume_widths:family.width=tuple(map(float,args.resume_widths.split(',')))
     if args.screen_only:screen(family,z,p,dest,raw)
     path=dest/'seed.json';family.write(z,p,path)
+    if retained:
+        original=LocalRaw(args.source);reproduced=LocalRaw(path)
+        tc=np.unique(np.r_[np.linspace(0,1,23),np.array(family.width)/raw.l]);uc=np.linspace(.037,2*np.pi+.037,125,endpoint=False)
+        delta=[float(abs(original.at(tc,uc,a,b)-reproduced.at(tc,uc,a,b)).max()/raw.l**a) for a,b in SLOTS]
+        print(json.dumps(dict(stage='restore_complete_screen_map',source=sha(args.source),restored=sha(path),six_fields=delta)),flush=True)
+        if max(delta)>2e-8:raise RuntimeError('the actual screened state was not restored')
+    if args.match_radial_speed:
+        u=np.arange(3072)*2*np.pi/3072
+        S=Raw.at(raw,[0.],u,1,0)[:,0]/raw.l;U=Raw.at(raw,[0.],u,0,1)[:,0];wgt=np.linalg.norm(U,axis=0)
+        vs=np.linalg.norm(S,axis=0);vbar=float((np.sum(wgt*vs**2)/np.sum(wgt))**.5)
+        kseed=-p[-1]/p[-2]**2;ww=family.width;best=None;tmp=dest/'speed.tmp'
+        for mix,w2 in ((0.,ww[2]),(.5,ww[2]),(1.,ww[2]),(1.,.09),(1.,.22),(1.,.34)):
+            v=(1-mix)*p[-2]+mix*vbar;pp=p.copy();pp[-2:]=[v,-kseed*v*v]
+            family.width=(ww[0],ww[1],w2);family.write(z,pp,tmp);g=audit(tmp,10,256)
+            valid=g['min_area']>=.02 and g['support_sample']>0
+            merit=g['arc_spectral']+.04*max(0.,g['kappa_times_D']-9.99)+1.5*max(0.,.2001-g['delta8_over_Dsample'])
+            print(json.dumps(dict(stage='radial_speed',old_min=float(vs.min()),old_max=float(vs.max()),old_RMS=vbar,
+                speed=v,widths=family.width,chart_eligible=valid,whole=g)),flush=True)
+            if valid and (best is None or merit<best[0]):best=(merit,pp.copy(),family.width,tmp.read_bytes())
+        tmp.unlink(missing_ok=True)
+        if best is None:raise RuntimeError('no screened map has positive sampled support and regular area')
+        _,p,family.width,data=best;path.write_bytes(data)
+        print(json.dumps(dict(stage='selected_radial_speed',speed=p[-2],K0=-p[-1]/p[-2]**2,widths=family.width,sha=sha(path))),flush=True)
     family.check_chart(z,p,dest/'check.tmp')
     seed=LocalRaw(path);uu=np.linspace(.017,2*np.pi-.017,73)
     edge=max(family.width)/raw.l;far=np.unique(np.r_[edge,np.linspace(edge+.001,1,9)])

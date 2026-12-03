@@ -21,3 +21,5 @@ Astra-larger-bbc97128-20261204，2026-12-04（Asia/Taipei）。本文件保当�
 私库QUEUE已在566ccd7b登记进行中。真实pull最后16eb9a99；终端19:17后失效，22:07重试仍无环境。按根8/17用小文本API和公开Actions不中断数学；恢复立刻真实pull/rebase并读README差异。最新本次API规则核21efb346755c01effd3b56bb13a98dc61a22fe8b两README blob不变。HANDOFF持续列可重放状态；未到完成标准，不以阶段记录收尾。
 
 2026-12-04：真实P改良47213221723已降whole Gram至.03238939、六帽缝.0241973，仍未闭。新helper共同真柱P/r、固定物理宽C∞启动，比较两实际checkpoint的完整初值后再优化。[回执/来源/新度量参数](notes/2026-12-04-bbc97128-true-flat-onset.md)。
+
+2026-12-04：47214275892完整种子筛实证原切向加速度69.375是初场折叠主因；保真切向项后选择38eab1eb…有正采样支撑、谱.0595849但κD14.833，继续匹配实际子午速度后受限更新。[原实物与回执](notes/2026-12-04-bbc97128-original-angle-waist-seeds.md)。

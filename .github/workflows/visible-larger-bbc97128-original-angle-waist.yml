@@ -54,7 +54,7 @@ jobs:
           import hashlib,json,os,subprocess,time,zipfile
           from pathlib import Path
           data={
-              'support-waist':(47206025779,144610298046,15776480436,'step3.json','b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d')}
+              'support-waist':(47214275892,144639514309,15779851224,'seed.json','c7918c0822dc499bdc59070b74c75edaad94e6f276d53057b095e87434d754bf','38eab1ebf77533ca4280fdd3e80abad64802e3abe4d9f0b42bab69033c168611')}
           run,job,artifact,name,za,fa=data[os.environ['ARM']]
           archive=Path('warm/zip');source=Path('warm/source.json')
           for it in range(6):
@@ -73,10 +73,10 @@ jobs:
           Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt))
           PY
-      - name: Screen complete physical seeds in the original angular coordinate
+      - name: Continue the actual screened map with its physical meridian speed
         run: |
           set -euo pipefail
-          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --screen-only | tee output/local-waist.jsonl
+          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --match-radial-speed --steps 6 | tee output/local-waist.jsonl
       - name: Hash numeric records and complete candidate maps
         if: always()
         run: |
