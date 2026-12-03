@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1834：真 CM 除 p 周期的显式二项式与全槽超同余**：[R1834](results/R1834-original-CM-divided-periods-and-explicit-binomial-supercongruence.md) 对每个 $p>37,\ p\equiv11\bmod12$，令 $B=\binom{(p-1)/2}{(p-2)/3}$，证明 $\beta=-3/B,\ \gamma=\beta/2,\ \alpha=-\beta/3$，全部抽槽等于 $-(1-6Y^2+3Y^4)H^3/(2B)$，并有 $\overline{h_{p-1}/p}=-1/(6\bar h_{p-3})$。证明在特征零有限微分迹中保项目 CM 两线，显式 Hermite 降极付清无限高项分母后才约化；原 $U$ 只剩一个固定准周期，其 zeta 表达一并给出。尚未由此判定原四点的 $J_p$ 非零。
+
 - **R1833：真七同源的共轭移盘与指定整 whole 的完整第二行**：[R1833](results/R1833-original-seven-isogeny-horizontal-Abel-and-complete-second-row.md) 用 $\alpha=2+\sqrt{-3}$ 在同一满六标记定义水平取向 $(\nu,u)$，原权零迹给水平点周期 $-L$ 和 Abel 行 $\nu A_{y/u^3}+\nu^{-1}A_{yu^3}$。固定短窗可在真饱和 whole 中同时取 $L=A_y=\theta A_y=U_y=0$、水平 $1$，从而真实六下降分支合计 $-1$。整单位主列提升消掉校准进位及共同 $\delta D$，完整 $N_y=0$ 精确化为实际周期修正与已给 canonical 项的等式；该等式失配仍未证明。
 
 - **R1832：原全部 tame 首退的单位指定槽与实际 Stark 条件**：[R1832](results/R1832-original-tame-Cartan-exit-and-projective-unit-coefficient.md) 在所有 Tate 深度 $t_q>n$ 下，$\nu>n$ 直接给第一层射影域普通类群的指定 $W$ 商；$\nu=n$ 由精确混合特征 Honda 根得唯一跳 $k_B=(p^2-1)(1-\delta)-p+1$。全部 $p$ 位诱导模中 $\chi$ 只出现一次，配实际纯低项范数，迫每个真全局单位的 $k_B$ 系数为零。原 Stark 单位该槽非零遂排整 $j$，并迫非整支 $n=\min t_q$；尚无变化数据的一致非零。
