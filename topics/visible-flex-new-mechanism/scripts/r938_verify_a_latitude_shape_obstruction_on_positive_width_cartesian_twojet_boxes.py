@@ -111,6 +111,8 @@ def suggested(X,k,F,Bi,i,j,r,c,count):
 
 
 def verify(X,U,UU,rational_radius,error_radii,shifts,parts,pair_budget):
+    if type(parts) is not int or parts<1 or type(pair_budget) is not int or pair_budget<1:
+        raise ValueError('Positive integer cell and witness budgets are required')
     r=I.rational(rational_radius)
     if r.lo<=0:raise ValueError('Need a positive exact radius')
     if len(error_radii)!=3 or any(Fraction(x)<0 for x in error_radii):raise ValueError('Invalid Cartesian error vector')
@@ -157,6 +159,9 @@ def verify(X,U,UU,rational_radius,error_radii,shifts,parts,pair_budget):
                       vertex=int(clash[0]),edges=[[p,q,[[str(t) for t in rr] for rr in s]] for p,q,s in edges]))
             else:
                 base['cells'].append(dict(left=str(ca),right=str(cb),status='unresolved',tried_pairs=len(ids)))
+    if len(base['cells'])!=parts or any(int(row['left'])!=a or int(row['right'])!=b
+            for row,a,b in zip(base['cells'],endpoints[:-1],endpoints[1:],strict=True)):
+        raise ValueError('Returned certificate did not account for every closed c-cell')
     omitted=sum(x['status']=='unresolved' for x in base['cells'])
     return dict(**base,status='exact conditional obstruction on the supplied boxes' if not omitted else 'unresolved',
                 c_lower_dyadic=str(lo),c_upper_dyadic=str(hi),unresolved=omitted)
