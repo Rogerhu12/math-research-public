@@ -1,0 +1,121 @@
+name: Certify bf82's own continuous cap and both spatial bridges
+on:
+  push:
+    paths:
+      - .github/workflows/held10-bf82-own-cap-bridges.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-own-cap-bridges
+  cancel-in-progress: false
+jobs:
+  own-field-and-bridges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-full-space-r256/
+      - name: Pull main and verify both current rule files
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-bf82-geometry/collar"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-bf82-geometry/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-bf82-geometry/source.txt"
+          sha256sum "$SRC/common_cap_quintic_trial.cjs" "$SRC/common_bf82_geometry_domain.cjs" "$SRC/common_bound_signed_transport.cjs" "$SRC/common_annular_signed_transport_first_order.cjs" "$SRC/replay_common_candidate_collar.cjs" "$SRC/common_bf82_spatial_interfaces.cjs" >> "$RUNNER_TEMP/held10-bf82-geometry/source.txt"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47030474327
+          name: held10-bf82-primal-inputs-47030474327-1
+          path: ${{ runner.temp }}/held10-bf82-geometry/paid
+      - name: Install the exact original runtime
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/quintic.json" | cut -d ' ' -f 1)" = 56271fdcf9b93dd0d9c0db6d94ceae01506d0c8d0e5b4860ed74f04945af85eb
+      - name: Recover this identical field's whole-cell domain certificates
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_cap_quintic_trial.cjs" verify \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus"
+          "$HELD10_DENO" run --allow-all "$SRC/common_bf82_geometry_domain.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus"
+      - name: Recover and verify bf82's own finite Cartesian collar
+        shell: bash
+        run: |
+          for action in build verify lift; do
+            "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/replay_common_candidate_collar.cjs" "$action" \
+              "$SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-bf82-geometry/collar"
+          done
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-geometry/collar/collar.json" | cut -d ' ' -f 1)" = e4403e263da1c4e9f714c0d5fd95e4405c4496d5e5e34949038ae6f38c8e63eb
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-bf82-own-cap-collar-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82-geometry
+          if-no-files-found: error
+          retention-days: 60
+      - name: Pay all 626 signed cells with this field's own proved direction remainder
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--max-semi-space-size=4,--expose-gc "$SRC/common_bound_signed_transport.cjs" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/quintic.json" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/continuous-spins.json" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/signed-transport.json" \
+            "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/signed-binding.json"
+      - name: Pay both complete Cartesian interfaces and both Hermite bridges
+        shell: bash
+        run: |
+          for side in inner outer; do
+            "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_bf82_spatial_interfaces.cjs" interface "$side" \
+              "$SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus" \
+              "$RUNNER_TEMP/held10-bf82-geometry/collar" \
+              "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/$side-interface.json"
+            "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_bf82_spatial_interfaces.cjs" bridge "$side" \
+              "$SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus" \
+              "$RUNNER_TEMP/held10-bf82-geometry/collar" \
+              "$RUNNER_TEMP/held10-bf82-geometry/paid/annulus/$side-bridge.json"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-own-cap-bridges-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82-geometry
+          if-no-files-found: error
+          retention-days: 60
