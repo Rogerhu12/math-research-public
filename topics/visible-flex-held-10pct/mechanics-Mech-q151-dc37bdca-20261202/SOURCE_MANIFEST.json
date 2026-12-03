@@ -755,6 +755,89 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H060_local_L2_three_actual_equilibria": {
+      "receipt": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+      "receipt_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+      "source_rule_pass_all_three": true,
+      "adjacent_space_pass_all_three": false,
+      "full90_exterior_peak_still_fails": true,
+      "complete_stability_spectrum_in_this_level": false,
+      "actual_trace_sources": [
+        {
+          "case": "full90",
+          "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/full90_local_result.json",
+          "sha256": "4935539e5e725d394f93026e9d9f4c55a1310c5543a3e1db07a93ee840e1adc5",
+          "combined_G5_and_trace_peak_values": {
+            "quadrature_mid_abs": 0.0018653599485879378,
+            "quadrature_exterior_abs": 0.010069359946001043,
+            "quadrature_interior_abs": 0.009658520289706242,
+            "maximum_surface_abs": 0.010069359946001043
+          }
+        },
+        {
+          "case": "well30",
+          "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/well30_local_result.json",
+          "sha256": "3030dba303d6f6851ec454e827d9373c45b9d64e03dbea7eebd4dd004e3aefdc",
+          "combined_G5_and_trace_peak_values": {
+            "quadrature_mid_abs": 0.0008318824707024524,
+            "quadrature_exterior_abs": 0.004711986707372299,
+            "quadrature_interior_abs": 0.00430142261219694,
+            "maximum_surface_abs": 0.004711986707372299
+          }
+        },
+        {
+          "case": "zero90",
+          "path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+          "sha256": "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737",
+          "combined_G5_and_trace_peak_values": {
+            "quadrature_mid_abs": 0.0009857779621325953,
+            "quadrature_exterior_abs": 0.005223384524708924,
+            "quadrature_interior_abs": 0.004535169753766575,
+            "maximum_surface_abs": 0.005223384524708924
+          }
+        }
+      ]
+    },
+    "H010_F1p875_original_sampler_rejection": {
+      "receipt": "results/free_shell_H010_F1p875_representation_received_4f20805d.json",
+      "receipt_sha256": "a6f32a8fbafbb8ce809e4507fa6afec397fd0a6e7a158ffdd6795daef75a6890",
+      "raw_new_direction_count": 48,
+      "raw_rank": 48,
+      "original_sampler_tolerance": 1e-07,
+      "new_H_assemblies": 0,
+      "new_equilibria": 0,
+      "phase_density_qualified": false
+    },
+    "batch30_independent_fold_source_axes": {
+      "request": "parameters/extension_jobs_4f20805d_batch30.json",
+      "request_sha256": "98e6daa962bd808c8800b77f2618cd73d9eb14c4670f7967e17097146195e3f4",
+      "jobs": [
+        "fold-source-a45-K21-actual-native-G3-G5",
+        "fold-source-a60-K21-actual-native-G3-G5",
+        "fold-a90-K33-G5-same-field-angular-128-to-256",
+        "source-H060-three-L1-L2-complete-meridian-differences"
+      ],
+      "status": "prepared",
+      "a45_native_reference_h_mm": 0.034,
+      "a60_native_reference_h_mm": 0.028,
+      "original_material_rings": 48,
+      "a90_existing_even_H_reassembled": false,
+      "a90_field_held_fixed": true,
+      "actual_L1_L2_distribution_only": {
+        "states": 6,
+        "new_equilibria": 0,
+        "new_full_Hessians": 0
+      }
+    },
+    "hourly_rules_1035_unchanged": {
+      "checked_UTC": "2026-12-03 10:35:17 UTC",
+      "public_main": "d0097772d7ce1b583bede66474533703d47c4544",
+      "public_README_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_main": "e687d458df01d13a44f36b636e75859df40c8f90",
+      "private_README_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "changed": false,
+      "actual_git_pull": false
+    },
     "held80_actual_fine_contact_axis": {
       "receipt": "results/contact_F15_outgoing80_finger_grid_4f20805d.json",
       "receipt_sha256": "163eea29f907bc0675a82044c56f8f22f0b87dadb40f1036255a2c1a56ad487a",
