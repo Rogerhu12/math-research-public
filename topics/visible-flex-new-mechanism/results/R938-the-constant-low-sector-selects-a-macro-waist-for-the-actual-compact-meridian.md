@@ -33,9 +33,9 @@ As in the previous waist, the quarter arclengths are \(R(\pi/2-\theta)\) and \(\
 \[
  \delta_{\rm mat}\ge a_{\rm w}-b_{\rm w}\ge
  (b^{-1}-R)(\sin\theta+\cos\theta-1)-(R^{-1}-b)\epsilon^2/3
- > .8978>3R=.897 .
+ > .899>3R=.897 .
 \]
-For the rational comparison, \(x=.3299<\theta<.3301<\pi/4\) and \(\sin\theta+\cos\theta-1\ge x-x^2/2-x^3/6\). The bounds on \(\theta\) follow from \(333/106<\pi<355/113\). The open high-curvature cylinder gives \(\operatorname{reach}\le R\); any full body satisfying the required thickness therefore has \(D\le2.99\) and the quarter material shift is macroscopic on its own diameter.
+For the rational comparison, \(x=.3299<\theta<.3301<\pi/4\) and \(\sin\theta+\cos\theta-1\ge x-x^2/2-x^3/6+x^4/24-x^6/720\) by the alternating trigonometric series. Dropping the last two terms still gives a bound above .8977, which suffices for the executable check. The bounds on \(\theta\) follow from \(333/106<\pi<355/113\). The open high-curvature cylinder gives \(\operatorname{reach}\le R\); any full body satisfying the required thickness therefore has \(D\le2.99\) and the quarter material shift is macroscopic on its own diameter.
 
 The same meridian now admits the following necessary physical curvature budget on **every surviving constant sector**. The larger possible magnitude of \(n\) at a fixed time occurs in the low sector. To prove it is below \(1/R\), check
 \[
