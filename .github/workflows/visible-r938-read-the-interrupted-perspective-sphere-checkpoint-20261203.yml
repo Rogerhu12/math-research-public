@@ -1,0 +1,66 @@
+name: Read the interrupted perspective sphere checkpoint
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-read-the-interrupted-perspective-sphere-checkpoint-20261203.yml'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  read-checkpoint:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 8
+    steps:
+      - name: Verify the uploaded bytes and read every recorded state and choice
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, subprocess, time, zipfile
+          from pathlib import Path
+          start = time.perf_counter_ns()
+          target = Path('interrupted.zip')
+          with target.open('wb') as f:
+              subprocess.run(['curl','--fail','--silent','--show-error','--location','--retry','3',
+                  '-H','Authorization: Bearer '+os.environ['GH_TOKEN'], os.environ['GITHUB_API_URL']+
+                  '/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/15776867973/zip'], stdout=f, check=True)
+          digest = lambda data: hashlib.sha256(data).hexdigest()
+          assert target.stat().st_size == 54101
+          assert digest(target.read_bytes()) == '1784a0f496dc6dd29984597c50325f6491049e215b1173e4e74591a33e563ff2'
+          with zipfile.ZipFile(target) as ar:
+              manifest = {}
+              for info in ar.infolist():
+                  if info.is_dir():
+                      continue
+                  k = Path(info.filename).name
+                  assert k not in manifest
+                  buf = ar.read(info)
+                  manifest[k] = dict(name=k, bytes=len(buf), sha256=digest(buf))
+              entry = next(info for info in ar.infolist() if Path(info.filename).name == 'summary.json')
+              d = json.loads(ar.read(entry))
+          print('ORIGINAL_MEMBERS '+json.dumps(manifest,sort_keys=True),flush=True)
+          def check_ref(ref):
+              assert manifest[ref['name']] == ref, (ref, manifest.get(ref['name']))
+          def measures(v):
+              return {k:v[k] for k in ['common','phase','k','flow','D_sample_lower','actual_merit','raw_radius_max','source_six_replay'] if k in v}
+          for i, x in enumerate(d.get('seeds',[])):
+              check_ref(x['state'])
+              record = {k:v for k,v in x.items() if k not in ('metrics','certificate')}
+              if 'metrics' in x:
+                  record['metrics'] = measures(x['metrics'])
+              print('RETURNED_SEED',i,json.dumps(record,sort_keys=True),flush=True)
+          for i, x in enumerate(d.get('steps',[])):
+              print('RETURNED_STEP',i,json.dumps({k:v for k,v in x.items() if k not in ('plan','trials','previous')},sort_keys=True),flush=True)
+              if 'plan' in x:
+                  print('RETURNED_PLAN',i,json.dumps(x['plan'],sort_keys=True),flush=True)
+              for j, t in enumerate(x.get('trials',[])):
+                  print('RETURNED_TRIAL',i,j,json.dumps({k:(measures(v) if k=='metrics' else v) for k,v in t.items()},sort_keys=True),flush=True)
+          sel=d.get('selected_physical_seed')
+          print('ORIGINAL_RESULT '+json.dumps(dict(keys=list(d),status=d.get('status'),selected=sel,
+              selected_state=d['seeds'][sel]['state'] if isinstance(sel,int) and sel>=0 else None,
+              steps=len(d.get('steps',[])),accepted=d.get('accepted'),zero_parent=measures(d.get('zero_parent',{})),
+              continuous_D=d.get('continuous_D'),science_ns=d.get('science_ns'),read_ns=time.perf_counter_ns()-start,
+              old_solves=0,old_trials=0),sort_keys=True),flush=True)
+          PY
