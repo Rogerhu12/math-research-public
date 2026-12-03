@@ -1,0 +1,89 @@
+{
+  "schema": "q151-H060-actual-source-reception-for-shared-field-reader-interface-failure-v1",
+  "run": "47103963604",
+  "records": [
+    {
+      "job": 144244753244,
+      "case": "H060-L2-actual-amplitude-interiors-and-two-phase-segments",
+      "producer": "fcb7353dea9ba4d354ca6620f80512003ee33287",
+      "artifact_id": 15717611501,
+      "zip_bytes": 2214,
+      "archive_sha256": "da98e866ee6d271116357d14a263cedff863e109dcbf63dfacf332bf88f73c93",
+      "actual_run_sha256": "f380d257a170f6f940fe2a5b6a1ff49e0a0afdca2095e71e5ebf39f4d95e1f2e",
+      "actual_signed_outputs": {
+        "incomplete.json": {
+          "bytes": 125,
+          "sha256": "2fa2ee3b4b660f1973e8dc40278a248ec7f9feaddaa2667cb9fcb70a59c8f0bd"
+        },
+        "path_source.json": {
+          "bytes": 4932,
+          "sha256": "2340e982cee6e61ac4caf32cc1d9ff5caa5c8631c2fcda1cb4a832529eef97eb"
+        }
+      },
+      "captured_source_fields": {
+        "amplitude": {
+          "path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+          "signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384"
+        },
+        "cycle": {
+          "path_sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+          "signature": "095b4a068902d109b78347dfbea1325bc7038fd342a8fc4b721edcba62b1118e"
+        }
+      },
+      "actual_bank_sha256": "7aacf85f1244d60227fd572e1436179f082df0062b6ad6f02ba0188409745a7c",
+      "error": {
+        "status": "failed",
+        "type": "TypeError",
+        "reason": "read_bank() got an unexpected keyword argument 'state_reader'"
+      },
+      "new_solved_equilibria": 0,
+      "published_partial_field_count": 0
+    },
+    {
+      "job": 144244753281,
+      "case": "H060-L2-actual-five-fixed-high-amplitude-segments",
+      "producer": "fcb7353dea9ba4d354ca6620f80512003ee33287",
+      "artifact_id": 15715904947,
+      "zip_bytes": 2217,
+      "archive_sha256": "d99f29dccf2e22a7a218308a0da261f96890a00f77b4b9c3ec3094a6851454c9",
+      "actual_run_sha256": "f65ce4e295f7453ebe20d57cef96becd0145a10de43792fabd527f091ae3832d",
+      "actual_signed_outputs": {
+        "incomplete.json": {
+          "bytes": 125,
+          "sha256": "2fa2ee3b4b660f1973e8dc40278a248ec7f9feaddaa2667cb9fcb70a59c8f0bd"
+        },
+        "path_source.json": {
+          "bytes": 4933,
+          "sha256": "90c268587675637c396f56984ef5bd629d20cd1e652492bcf844492a4f7e8577"
+        }
+      },
+      "captured_source_fields": {
+        "amplitude": {
+          "path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+          "signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384"
+        },
+        "cycle": {
+          "path_sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+          "signature": "095b4a068902d109b78347dfbea1325bc7038fd342a8fc4b721edcba62b1118e"
+        }
+      },
+      "actual_bank_sha256": "7aacf85f1244d60227fd572e1436179f082df0062b6ad6f02ba0188409745a7c",
+      "error": {
+        "status": "failed",
+        "type": "TypeError",
+        "reason": "read_bank() got an unexpected keyword argument 'state_reader'"
+      },
+      "new_solved_equilibria": 0,
+      "published_partial_field_count": 0
+    }
+  ],
+  "required_replacement": {
+    "path": "scripts/amplitude_source_field_bank_4f20805d.py",
+    "sha256": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "expected_keywords": [
+      "state_reader",
+      "write_rows"
+    ]
+  },
+  "physics_status": "Both jobs ended on their first common bank call after actual source recovery, before an equilibrium or corrected-state checkpoint. Original K17 and existing L2 states retain their prior results."
+}
