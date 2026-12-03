@@ -1,0 +1,176 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue actual source-qualified parents and stored extrema: two hand K12 to K16 fields, shared-rule readback of two true cycle extrema, H010 phase-carrier axis, and three H060 K49 to K57 states. Accepted family and completed equilibrium/source axes are reused. Local signed strain diagnostics do not replace the original required physical-quantity gates.",
+  "source_parameters": [
+    "parameters/contact_F15_K12_G5t512_ritz_parents_4f20805d.json",
+    "parameters/contact_F15_physical_extrema_4f20805d.json",
+    "parameters/amplitude_H010_phase5_K41_F15_to_F7p5_4f20805d.json",
+    "parameters/amplitude_full90_K49_to_K57_4f20805d.json",
+    "parameters/amplitude_well30_K49_to_K57_4f20805d.json",
+    "parameters/amplitude_zero90_K49_to_K57_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-30deg-increasing-K12-to-K16",
+      "script": "contact_F15_ritz_source_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_K12_G5t512_ritz_parents_4f20805d.json",
+        "--parent-plan-sha256",
+        "1fdca0a84ec9bc627132e6ebc9ff25c8ac3bfe994228e7af9d54d9f4584523c1",
+        "--direction",
+        "increasing",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-F15-30deg-decreasing-K12-to-K16",
+      "script": "contact_F15_ritz_source_correct_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_K12_G5t512_ritz_parents_4f20805d.json",
+        "--parent-plan-sha256",
+        "1fdca0a84ec9bc627132e6ebc9ff25c8ac3bfe994228e7af9d54d9f4584523c1",
+        "--direction",
+        "decreasing",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "contact-F15-physical-two-extrema-source-G5t512",
+      "script": "contact_F15_physical_extrema_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--rule",
+        "g5t512",
+        "--tile-rings",
+        "4",
+        "--save-every",
+        "64",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "source-H010-phase5-K41-F15-to-F7p5",
+      "script": "amplitude_source_phase_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "--plan-sha",
+        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
+        "--producer",
+        "47057163366/1/source-H010-phase5-K17-to-K41-F15/15696196788/4f16f0bf0360f81ecb62e4853482fd955dace0e58b67c4c02beec4660d3c943e",
+        "--parent-scope",
+        "single-K-diagnostic",
+        "--K",
+        "41",
+        "--axis",
+        "phase_snapshots",
+        "--max-steps",
+        "50"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K49-to-K57",
+      "script": "amplitude_full90_saved_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-K",
+        "49",
+        "--K",
+        "57",
+        "--producer",
+        "47057163366/1/source-H060-full90-K41-to-K49/15696057063/014370287dec0fc23291f0ea3f96940302c893d2b29b1209c79cc8c4a7bbe99e",
+        "--receipt-sha",
+        "172df1750edcdad2906088e515dabc92fd47ec3ebd33864e3cd60c52846ef8de",
+        "--document-sha",
+        "831c91310578394416e026d9479da01bff2ee187526d33cff74504f50bd0990b",
+        "--npz-sha",
+        "094fca182d7f6168a0f84406d9567203b6c82d0792a6b087f003577563b0d1de",
+        "--field-sha",
+        "e241a8998e2af44dac7d403e7fb334f0d7af84a7b9d2fc373eaaba6e45e254e8",
+        "--max-steps",
+        "50"
+      ]
+    },
+    {
+      "name": "source-H060-well30-K49-to-K57",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_well30_4f20805d.json",
+        "--plan-sha",
+        "76060a6f475fa99a3503b9f0c78a72f93a8b2e03a017d23f846db98df2d963f3",
+        "--from-source",
+        "47057163366/1/source-H060-well30-K17-to-K41-K49/15696630640/816dd04518db7a4674a4997b0e14a579edb358c6d6dc6f8e9863c52ca661e81c",
+        "--levels",
+        "57"
+      ]
+    },
+    {
+      "name": "source-H060-zero90-K49-to-K57",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_zero90_4f20805d.json",
+        "--plan-sha",
+        "8425f2344a5ee1b22f2e69cb3595637a9c62c1139386e202977ee05f3021ee37",
+        "--from-source",
+        "47057163366/1/source-H060-zero90-K17-to-K41-K49/15696486890/d9592d652bee52eb85c363a255d6b57c8c0e1c5ce90608ae715e0573cd1ad3f8",
+        "--levels",
+        "57"
+      ]
+    }
+  ]
+}

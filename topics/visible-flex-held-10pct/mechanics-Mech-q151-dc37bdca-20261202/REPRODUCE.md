@@ -782,3 +782,19 @@ python scripts/amplitude_branch_source_levels_4f20805d.py --cache "$GEOMETRY" --
 H010/5°先只在K41/F15生成真实源父，用于分辨相位载体误差；这个单层未作相邻K验收。后续 `amplitude_source_phase_space_4f20805d.py` 需该实际工件的完整 `--producer run/attempt/case/artifact/SHA`，并显式 `--parent-scope single-K-diagnostic --K 41 --axis phase_snapshots` 才可作F15→F7.5轴。当前只合代码，尚未请求该后续。保持M5、控制环及原父支；直接积分的真F5只作同控制竞争场，不能用插值或仅提高K替代相位空间核对。[设计与范围](notes/AMPLITUDE_PHASE_SPACE_H010_4f20805d.md)
 
 第25次运行已实得：K25/G3和G5折点中心、零/谷四完整切线及K41满幅场，本批只接收不重复求解。G5折点恢复时13原网格数组逐字相同，没有执行portable迁移，也没有新G3平衡。零幅完整释放余力非零，不分类为自由驻定鞍点；45°近零一阶保留容差和条件曲率。报告手持30°现同时列C分量和sqrt(C²+S²)/|C0|，其余全圈最小瓣幅本来即采用后者；两者不可混称。
+
+### 11.34 第二十二计算批：手持空间加密与原门口径（4f20805d）
+
+本批七任务的完整命令参数保存在[不可变请求](parameters/extension_jobs_4f20805d_batch22.json)，由原工程Actions入口逐条替换cache、grid、out、task路径后运行。顺序优先为两个30°手持空间、两个实际全圈峰的同块源读回，再到0.1 mm相位载体与三个0.6 mm自由锚。
+
+- 两个手持K16入口只接run47057163366实际G5×512父，原W字节相同、原x未变；627→831物理系数，621→825允许方向。保持kp128、原接触规则、极片平均控制和原材料环，先测新允许方向余力，超过门才松弛。原已过源角向不再加1024，不重算旧621维完整谱。
+- 面峰读者保留六个有符号极值，另明确计算中面/外面/内面的绝对主峰及跨表面张压包络。小区域的较小符号峰不自动否决整体结论；原9.1的实际硬夹圈/单侧迹只属于对应硬夹工况。旧严格区域诊断仍保存。独立源规则和位移空间分别判断，新的正谱只说明该有限空间。
+- 同块读回使用原固定指距/自由下端完整145态中的返程120°（原最大力矩、手力、膜能及表面应变）与去程90°（原最大总势能），每个源几何块只构造一次再读两个真实x。此job不求新平衡，余力若失败会明确返回，为下一步修正选真实父。
+- increasing作业顺带运行contact_held_support_received_4f20805d.py：从run46953509948已计算的145态虚功结果读三支承力与两保轴角倾转矩，输出小CSV/JSON，零次新积分。补充归档出错不会阻止K16主计算。其五反力在平均持端玩法中是手的物理载荷；解除五个支撑后才成为非平衡余力。
+- 三个自由锚均只从第26次运行真实K49接K57。满幅用amplitude_full90_saved_space_4f20805d.py与四个源SHA；井/零幅沿用同一个amplitude_branch_source_levels_4f20805d.py，通过--from-source接实际ZIP和父NPZ。原48环、M5和15°相位载体不变。
+- H010/5°严格以已返回K41/F15为父，用amplitude_source_phase_space_4f20805d.py --parent-scope single-K-diagnostic --K 41 --axis phase_snapshots；实际producer和四哈希见参数文件。新增F7.5场会另与直接F5作同控制能量比较。它不是一个已通过相邻K的母场。
+- 原通用摘要中的相位三量布尔显示问题由amplitude_returned_spatial_flags_4f20805d.py从同一数值重新判断；不覆盖原JSON/源SHA、不重新积分。K49井的三个相位物量实际上都过，膜能仍失败，两个事实分开保留。
+
+零幅整弧由node scripts/amplitude_zero_arc_4f20805d.mjs仅读原四切线小输出、检内部三角极值生成，不能替代轨迹实际进入/退出平台。原F5/解析帽的两场接收由node scripts/contact_F5_201_290_30deg_returned_4f20805d.mjs生成，保留其源积分/细读失败，不作为主F15物理父。
+
+本批将REPORT原11.4与11.6完整移入notes/AMPLITUDE_ACCEPTANCE_HISTORY_0745_4f20805d.md，保留原段SHA；前十节及c813950b的11.7原文不变。SOURCE_MANIFEST继续由同一CI发布者只追加本会话固定回执。执行器尚不可用，云端只读根README哈希核对不记作成功git pull。

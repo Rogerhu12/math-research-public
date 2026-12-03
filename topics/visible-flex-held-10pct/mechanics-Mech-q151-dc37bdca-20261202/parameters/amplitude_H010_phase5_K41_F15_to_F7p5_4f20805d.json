@@ -1,0 +1,36 @@
+{
+  "schema": "q151-signed-H010-phase5-K41-F15-F7p5-conditional-v1",
+  "original_F15_field": "e0f611917fababfdb767a63702355dc5fd8981c3b0e94c8740a25a535ceb328f",
+  "original_F15_npz": "a8ab9f8edf133beab99cb85162d7955448fadddf1ef8e3e25557eb07f8f0ebf2",
+  "parent_adjacent_K_qualified": false,
+  "script_sha256": "828324498ff43fff03786bb08c209ff4adf492e26ca49d53c92dabc793148318",
+  "numeric_flags_sha256": "149ab8c0d88f1c81675bb92b1b8492a8ef49876a32745fd00a315cfefadabf88",
+  "jobs": [
+    {
+      "name": "source-H010-phase5-K41-F15-to-F7p5",
+      "script": "amplitude_source_phase_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "--plan-sha",
+        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
+        "--producer",
+        "47057163366/1/source-H010-phase5-K17-to-K41-F15/15696196788/4f16f0bf0360f81ecb62e4853482fd955dace0e58b67c4c02beec4660d3c943e",
+        "--parent-scope",
+        "single-K-diagnostic",
+        "--K",
+        "41",
+        "--axis",
+        "phase_snapshots",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}

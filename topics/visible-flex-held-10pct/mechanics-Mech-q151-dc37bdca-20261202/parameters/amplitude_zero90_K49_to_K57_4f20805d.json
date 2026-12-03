@@ -1,0 +1,28 @@
+{
+  "schema": "q151-signed-H060-zero90-K49-to-K57-v1",
+  "source_x_sha256": "fc3a9ddbd6f20970ea03ca314c01bb3dcac7d85505f058ec0f0e1908554e1bd0",
+  "source_npz_sha256": "4323f0bd560fccf43bd4457b6e9bd1c244cc184efc62ce86d05fe4f9cc1bf846",
+  "script_sha256": "411972cf1982ed8d0f99c7de9aeb801e638cbb223b489d15ccd72c2e3b82430e",
+  "jobs": [
+    {
+      "name": "source-H060-zero90-K49-to-K57",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_zero90_4f20805d.json",
+        "--plan-sha",
+        "8425f2344a5ee1b22f2e69cb3595637a9c62c1139386e202977ee05f3021ee37",
+        "--from-source",
+        "47057163366/1/source-H060-zero90-K17-to-K41-K49/15696486890/d9592d652bee52eb85c363a255d6b57c8c0e1c5ce90608ae715e0573cd1ad3f8",
+        "--levels",
+        "57"
+      ]
+    }
+  ]
+}

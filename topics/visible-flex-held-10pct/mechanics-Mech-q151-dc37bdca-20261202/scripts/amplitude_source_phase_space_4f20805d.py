@@ -14,6 +14,7 @@ import amplitude_nested_equilibria_4f20805d as nested
 import amplitude_nested_spectrum_4f20805d as spectrum
 import amplitude_radial_equilibrium_4f20805d as v1
 import amplitude_radial_refine_4f20805d as v2
+from amplitude_returned_spatial_flags_4f20805d import numeric_flags
 from phase_enrichment_4f20805d import phase_angles,sampler_audit
 from q151_ritz import forms
 
@@ -30,8 +31,10 @@ def inherited(a,tmp,doc,row,origin):
     pair=r['adjacent_space_comparisons'][-1]
     require(old['K']==a.K and old['M']==5 and old['radial_pass'] and v2.material_gates(old),
             'Parent lacks the required source-rule stationarity and radial checks')
-    parent_K_qualified=bool(pair and pair['to_K']==a.K and pair['six_and_relevant_pass'] and
-            (row['target_mm'] is not None or pair['phase_C_torque_S_force_all_2pct']))
+    checked=numeric_flags(pair,row['target_mm'] is None)
+    parent_K_qualified=bool(checked['available'] and checked['to_K']==a.K and checked['six_and_relevant_2pct'] and
+            (row['target_mm'] is not None or checked['phase_observables_2pct']))
+    proof['numeric_spatial_flags']=checked
     require(parent_K_qualified or a.parent_scope=='single-K-diagnostic',
             'Parent lacks adjacent-K comparison; use explicit single-K diagnostic for conditional angular comparison')
     same=case['original']
@@ -183,7 +186,7 @@ def run(a,tmp):
     y,T,transfer=transferred(old,new,row,x)
     sig=nested.signature(dict(source=proof,source_x=level['x_sha256'],plan=a.plan_sha,K=a.K,
                   axis=a.axis,parent_scope=a.parent_scope,M=angular,spacing=spacing,embedding=transfer['full_embedding_sha256'],
-                  script=v1.sha(Path(__file__)),rules=case['rules']))
+                  script=v1.sha(Path(__file__)),numeric_flags_sha256=v1.sha(Path(__file__).with_name('amplitude_returned_spatial_flags_4f20805d.py')),rules=case['rules']))
     target=a.out/'angular_space.json'
     recovered=resume(a,tmp,sig)
     if recovered.get('status')=='evaluated':
@@ -235,6 +238,7 @@ def run(a,tmp):
     newlevel['radial_pass']=bool(pass_six is True and v2.material_gates(newlevel) and
                                  min(low['registration_min_eigen_mm2'],high['registration_min_eigen_mm2'])>0)
     comparison=branches.point_comparison(level,newlevel,row)
+    comparison['numeric_flags']=numeric_flags(comparison,row['target_mm'] is None)
     comparison.update(axis=a.axis,from_M=5,to_M=angular,from_spacing_deg=15.,to_spacing_deg=spacing)
     witness={}
     for rule,label,value in zip(rules,('G3','G5'),(low,high)):
