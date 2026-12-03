@@ -108,7 +108,7 @@ def certify_initial(definition,quarter_sites=24576,density_panels=4096,bits=128)
         vals=acb.dft(spec,inverse=True)
         turning=Turning(density_panels)
         h=arb.pi()/(2*quarter_sites)
-        nodal=arb(0);nodal_coord=arb(0);init_frame=arb(0)
+        nodal=arb(0);nodal_coord=arb(0);init_frame=arb(0);block=[];integral=arb(0)
         # Cubic Lagrange on nodes 0,1,2,3. In [0,3] the absolute
         # interpolation product is <=1: it is (z(z-3)+1)^2-1.
         # Indeed z(z-3) lies in [-9/4,0].
@@ -130,6 +130,12 @@ def certify_initial(definition,quarter_sites=24576,density_panels=4096,bits=128)
             true=dom.box(1/high,1/low)
             local=dom.ab(C-true)
             if not (local.is_finite() and du.is_finite() and kap.is_finite()):raise ArithmeticError(f'Nonfinite registered initial site {j}')
+            block.append(local)
+            if j and j%3==0:
+                # Mean integrals of the four absolute Lagrange basis functions
+                # on [0,3] are 11/72,37/72,37/72,11/72 respectively.
+                integral+=(11*(block[0]+block[3])+37*(block[1]+block[2]))/72
+                block=[local]
             nodal=nodal.max(local);nodal_coord=nodal_coord.max(du)
             init_frame=init_frame.max(dom.ab(1-kap*C))
         # The sum of the absolute Lagrange weights is <2. On [0,1]
@@ -137,6 +143,7 @@ def certify_initial(definition,quarter_sites=24576,density_panels=4096,bits=128)
         # on [1,2] both endpoint functions are negative with
         # |L0|+|L3|=(z-1)(2-z)/2<=1/8. Reflect [2,3].
         V=(2*nodal+cubic).upper()
+        U=(2*(integral/(quarter_sites//3)+cubic)).upper()
         # U(x)=x+P(C-1) and the exact inverse u0(x) have zero difference
         # at both quarter endpoints. Therefore |U-u0|<= (pi/4) sup |C-C0|.
         displacement=(arb.pi()*V/4).upper()
@@ -144,10 +151,10 @@ def certify_initial(definition,quarter_sites=24576,density_panels=4096,bits=128)
         ku=(turning.d.K-turning.d.b)*(-arb(1)).exp()/(2*turning.d.mass*turning.d.eps)
         frame=(turning.d.K*V+ku*displacement/turning.d.b).upper()
         enc=dom.base.encoded_upper
-        checks=[V,frame,nodal,nodal_coord,turning.k4,f4,cubic]
+        checks=[U,V,frame,nodal,nodal_coord,turning.k4,f4,cubic]
         if not all(x.is_finite() for x in checks):raise ArithmeticError('Nonfinite continuum initial certificate')
         return dict(quarter_sites=quarter_sites,density_panels=density_panels,arb_bits=bits,
-            initial_U=enc(2*V),initial_V=enc(V),initial_logmass_exact=0,
+            initial_U=enc(U),initial_V=enc(V),initial_logmass_exact=0,
             uniform_inverse_material_displacement=enc(displacement),initial_body_frame_error=enc(frame),
             nodal_density=enc(nodal),nodal_material_inverse_error=enc(nodal_coord),nodal_frame_error=enc(init_frame),
             true_inverse_fourth_derivative=enc(turning.k4),finite_Fourier_fourth_derivative=enc(f4),
