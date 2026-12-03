@@ -38,7 +38,52 @@
       "peak_rule_sha256": "fe6bf0406ee8331e0864893a616794789baf0055a84c5a155376e727a887f262"
     }
   },
-  "levels": {},
-  "stage": "verified_G4_G6_common_N96_axes",
-  "elapsed_s": 0.00043911000000207423
+  "levels": {
+    "uniform_L48x64": {
+      "coefficients": 9070,
+      "basis_signature": "polar-cubic-v1/48x64/cyl-even-through-24-v1/polar-caps-v1",
+      "compact": {
+        "csr_sha256": "08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e",
+        "csr_nbytes": 1275248644,
+        "compressed_bytes": 523016718,
+        "stored_as": "compact-J-08e35a0ec6edd5715c7a52f53ba2e75dc4b726538c68561027cec595f937024e.npz"
+      },
+      "rules": {
+        "G4": {
+          "initial_state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+          "initial": {
+            "U_J": 0.044366173347393345,
+            "Um_J": 0.0016038853725708132,
+            "Ub_J": 0.04276228797482253,
+            "dU_dqx_N": -8.84700467656393,
+            "dU_dqy_N": -4.438435985038526e-16,
+            "projected_gradient_dual_norm": 3.17714827235583e-07
+          },
+          "initial_true_reference": {
+            "dual": 3.179954180295711e-07,
+            "bordered_relative_residual": 4.881168335260356e-12,
+            "metric_id": "15f1b9ff42833b9a4f6ccb82dd683b895f81b21a7d0c0f97a1b25d005487d5af",
+            "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1",
+            "h_mm": 0.6,
+            "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50"
+          },
+          "original_reference": {
+            "id": "15f1b9ff42833b9a4f6ccb82dd683b895f81b21a7d0c0f97a1b25d005487d5af",
+            "basis_signature": "polar-cubic-v1/48x64/cyl-even-through-24-v1/polar-caps-v1",
+            "h_mm": 0.6,
+            "control_signature": "polar_caps/cap1024/ring1024",
+            "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1"
+          },
+          "chunks": [],
+          "N48_to_N96_initial_energy_change_J": {
+            "U_J": 2.0816681711721685e-17,
+            "Um_J": 3.469446951953614e-18,
+            "Ub_J": 4.163336342344337e-17
+          }
+        }
+      }
+    }
+  },
+  "stage": "uniform_L48x64_G4_initial_duals",
+  "elapsed_s": 438.617676503
 }
