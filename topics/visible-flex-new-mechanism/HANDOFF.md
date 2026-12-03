@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-03 03:08:01 UTC / 2e4bd92e6d6361f6ac622af51b57c1071ab56261**；QUEUE本会话2026-12-02进行中。
 native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pull，每NFF立rebase并核规，03:08:15 push d3e6fdd30f98b14ad1619d4c2ddcc5daff57ae82；art15681785947/1114/ZIPbc1604fd。首轮较03:04:32期限迟3m32，排队未冒pull。下次≤04:08:13 UTC。ARM143964012842随后03:11:34私pull超时124，失败后私README未变；0公pull，不冒成功，已退避重试。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
-[本次压缩前完整态](notes/2026-12-03-state-before-the-true-closed-position-return.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
+[本次压缩前完整态](notes/2026-12-03-state-before-the-exact-circumferential-chart.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
 
 ## 完成标准
 
@@ -16,11 +16,11 @@ native47005028442/job143936574758重试真成功：03:08:04/07/10/13四轮公pul
 
 ## 真闭torus与整个补域
 
-ce8/46969789619真闭C²torus含2e45 Frenet带|u|≤.015；D≤9651569049619/4398046511104，fullO3材下.65851641017，pre-graft reach.22390554614不可迁接后。f224/0f507已真w∈[.06,.11]宽肩同D。6c029e6完整C²材料流及五标已δmat>.3D、δE>0，只某正reach；全时logGram=|ΔlogQ|+2asinh(A|ΔC|/2)，共同g与.1D未过。
-8862465全补域J=0 iff原相位延成Killing，含双rim通量/横period/C²；4bf单共轭图给全部相位误差，非零Ω不代精化。aefa真γ凸包ambient形保持开放带/D不增，全空间ε(1+6D*/h)<1；a87a合选J/κ/ordered法弦，重复主κ须全矩阵。90c475真native曲元Dπ/面积/梯度，弦面不冒真曲元。
-原.03固定缝严失厚/静态∂vK跳排除；.06自由36d6811及.11 c7a1a4a6/58896e6仍远未过κ/log。d1c813+47004416413/b9d0bc6b严排原宽肩一端未改短双法弦，仍需改区κ及双方改区弦；free形不继承。不重旧22fit/frontier。
-[完整外域47016611888官返](notes/2026-12-03-actual-complete-exterior-and-its-full-harmonic-leaf-return.md)：5aae从5376续至22228点，19969顶/38582面、rim683/673、整link/方向通过；H容量7.78725、18614全PL高度单圈。summary9fb308a2/art15677479500/ZIPbb1139ef，mesh def0/H3e53/叶22039。871ace全site gap=½res²、native首±1/8法足余量>.00075，梯度源59ae真corridor。
-**[首完整外域伴随实返](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)**：b4ca/47019034281/job143955766906只消费3e53、0重解旧H。全18614高度Ω=6.336286081961797，相位窗必要Q-log下2.112095360653932；全高方差6.71361122，finite J6.71361802。真clamped预测−.7146303988，两中心差误1.00e−8/−2.92e−10；新+5e−5降J3.574e−5，仍远。summary25f366e4/art15679985871/ZIP80465343，force9a3442dd/allheightbb3b39e6/改形f2d92d72及69fd4d46。内1.824302268s⊂外2.303507124s。
+ce8/46969789619真闭torus含2e45 Frenet带；D≤9651569049619/4398046511104、全O3材下.6585164。6c029e6全C²材料流与五标给δmat>.3D/δE>0，仅正reach。接后.1D/共同g仍开；原pre-graft reach.223905不可迁。f224/0f507真.06–.11全肩同D。
+8862465：全补域J=0 iff规定相位可延Killing，需双rim通量/横period/C²。4bf共轭图给全phase误差，非零Ω不代同g精化。aefa/a87a：真γ凸包形保持开放带/D不增，合选J/κ/ordered法弦；重复κ需全矩阵。90c475曲元/871ace全site误差保留。
+原.03严失厚/静态∂vK跳排除；.06/.11自由形κ/log仍失败，不重22fit。d1c813/47004416413对原宽肩mixed弦已过；新形须独查改区全κ与双方改区弦。
+[完整外域官返](notes/2026-12-03-actual-complete-exterior-and-its-full-harmonic-leaf-return.md)47016611888：19969顶/38582面全拓扑通过；H容量7.78725/18614全PL高度单圈。summary9fb308a2/art15677479500/ZIPbb1139ef，mesh def0/H3e53/叶22039。旧5376投影prefix真实恢复，不重算。
+[首外域伴随实返](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)47019034281：全高Ω6.336286/相位窗必要Qlog下2.112095、finite J6.713618。伴随−.7146304/双中心差通过，+5e−5真降3.574e−5仍远；summary25f366e4/art15679985871/ZIP80465343，force9a3442dd/allheightbb3b39e6/改形f2d92d72、69fd4d46。0重旧H。
 **整个保护补域待实际**：9baa/597e/74a原run47019050952/job143955823958仍queued。8cee9e x64恢复只在同attempt未获runner/0科学时申请取消，终态确认科学从未开才接同payload；原已开或不明一律不算，不重已有H。恢复def0、真肩至±.015后只解新全域H+通量/J/shape。后继3a2265已main只吃真9baa H/force，保开放带/凸包D不增联合J/κ/弦，完整U/C/master/对偶已可零重复接续。
 
 ## 实际球形闭合与完整XYZ
@@ -35,12 +35,14 @@ ce8/46969789619真闭C²torus含2e45 Frenet带|u|≤.015；D≤9651569049619/439
 **真闭C²位置已有，度量严格失败**：[aaf/e45官返](notes/2026-12-03-the-fixed-width-closed-Hermite-spheres-and-their-directed-Gram-violation.md)47023571899/job143970945020，固定d=.45真腰+单盘，summary59236821/art15681041371/ZIP9b3754d3；fine definition ac9cd716（5381235B），coarse4494a384。同场的两真XYZ离散定义不同。细样Gram[1.4826,1.5484,2.2243]/κ331731；Arb真标签第3Gram=−.1870185014732939±3.88e−17，严格未过1e−6。无嵌入/全管证；不把二jet闭图冒等距。
 **[整原p镜类已严格排除](results/R938-the-true-compact-mirror-waist-cannot-reach-its-small-spindle-with-the-original-long-negative-turn.md)**：3e24cf由全0<t<.48的K<0、镜轴m0及l>0迫θ′>0；厚度使θ<π，t.48真x>1.36/z≤.49。到单盘余长1.45，在w=(−√3/2,0,.5)方向需>1.413而曲率限只许<1.402。任意C²镜实现、第一.10全自由亦排，不借Cauchy唯一。新R.299/b.275同样排；其[f9c常扇预算与宏幅](results/R938-the-constant-low-sector-selects-a-macro-waist-for-the-actual-compact-meridian.md)仍真，但不足。已先发82eb/d51c/abcb run47026554237/job143980781921若返留诊断，不再追加此完整输入。cap/exact正共同设计真正新p与物理端位姿；用真实双轴Gauss、所有有向弧长/曲率门及Cramer实际时段，避免首flat吞回缩短时间。fd53端可整体移位零重积分，最终选择后冻结全部g/参数。
 
-55b412真旧.5后负转平新p锥可短全管r<.32/工作>.10，闭帽开。72bfb新b5e−7闭厚比较D<2.93/reach>.30/材>1.04/δE>0，远strip/cap非共g。0bb0真闭球判据|S|≤1/r、kh>0≥r|K|及v0S>0给全signedoffset单射；必须输入真实全域S。
+55b412真短负转平新p锥可全管r<.32，闭帽开。72bfb另闭厚比较D<2.93/reach>.30/δmat>1.04/δE>0，远strip/cap非共g。0bb0闭球signedoffset全管判据需输入真实全域S。
+**[精确周向度量新表示](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)** 0c95ca：固定双真轴/端2jet与一次端领，正弦图长λ唯一隐根+真弧长标记使Guu=p²全域严格。剩B=Yt·Yu/p=0、|Ct⊥|²=1两强场；六真位置jet/均匀隐根/反射C²全部给出，仍需实际全域解/嵌入/法管。新clock设计接R.31/b.21、σ.19真实端平移；不从双轴可达冒完整曲面。
+
 
 ## 全物理材料与正G
 
-b91244真d/x/a_e全伴随+waist Schur。87fd首47013205038/3e6e08e只线性fraction.802318、plan dac95ec6；KeyError('3')前0接受。**[66688三步已真接受](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)** run47014082535/job143939045132：trial4/9/10的1/8、1/16、1有限步，末I3=989.3592、条件I5=21888.7976、R32−1033.395、条件Robin5−22863.058、weak+.03185383仍未过。D2.2596259/κD10=.9691414/条件材比.317829；末aea9d433、summary12a334a7/art15679407417/ZIPe74c5e3d。内71.903653760s⊂外73.498387409s，旧初LP/adjoint0重复。11fb7/3ef562/b291ba已只接真实trial10+独立lower/upper首发；新全材伴随，先最大共同降再≥80%处最小nodal∞步，保4量/弱窗/Dκ门，过窗后保持≤0。
-R935旧J4/J8非正。5fde/46997806643/506ff682两全正G，d3 00bc93d1/LC24630e5f，但Gauss8.48/Codazzi24/full25.19失败。**[18472实际失败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)** run47004863786/job143907123128：冻G下节点全时Gauss2.50e−13，但Codazzi75403/中心35.86；真位置Gram尾~3e11/中心3239.9，monodromy/极散不闭。末da88d74a、summary69db7111/art15679891119/ZIP7a9ae41a；内28.851903901s⊂外29.832302176s。不能重原96弱窗宣称收敛，后继必须强全LC与真实XYZ。旧signed/bounded、五窗微步、全肩预算43/75/123格只2.2e−7及51e5连续证均留archive；不重49slice/18path/微步/只升片。
+b91244全材伴随/waist Schur；[66688三步官返](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)47014082535：末I3=989.3592、条件I5=21888.8、Robin32−1033.4/条件5−22863.1、weak+.0318538。D2.25963/κD10=.96914；条件材比.31783非已实现。末aea9d433/summary12a334a7/art15679407417/ZIPe74c5e3d。**11fb7/3ef562/b291ba run47024171312/job143972911543**只接真实trial10及双侧物理场，新全材伴随/共同降LP后最小∞步；保四物理量/全weak/Dκ，0重复初LP。仍queued。
+正G00bc93d1/LC24630e5f已存。[18472实际失败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)47004863786：节点Gauss2.50e−13但Codazzi75403、真Gram~3e11、极不闭；末da88d74a/summary69db7111/art15679891119/ZIP7a9ae41a。禁重96弱窗冒收敛；强真实XYZ/全LC才可接。旧signed、五窗微步、全肩43/75/123预算仅2.2e−7及51e5证全留archive，不重。
 
 ## 持续执行
 
