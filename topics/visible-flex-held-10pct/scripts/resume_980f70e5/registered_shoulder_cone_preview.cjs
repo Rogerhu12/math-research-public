@@ -43,6 +43,13 @@ function createSeam({definition,recipe,paths,closure,cap,shoulder}){
  const radius=definition.original_radius_at_cut;
  if(!radius||!Array.isArray(radius.bounds)||radius.bounds.length!==2||!recipe.inputs[radius.proof_input]||recipe.inputs[radius.proof_input].sha256!==radius.proof_sha256||
     !closure.proof_files.some(p=>p.input===radius.proof_input&&p.sha256===radius.proof_sha256))throw Error("The original exact-cut radius requires its actual proof input");
+ if(radius.center_field!=="radius_center"||radius.error_field!=="radius_error"||!paths[radius.proof_input])throw Error("Bind the true cut-radius fields from the original packet");
+ const radiusBytes=fs.readFileSync(paths[radius.proof_input]);
+ if(hash(radiusBytes)!==radius.proof_sha256)throw Error("Changed original radius packet");
+ const radiusPacket=JSON.parse(radiusBytes),radiusCenter=Q.rat(radiusPacket.radius_center),radiusError=Q.rat(radiusPacket.radius_error);
+ if(Q.cmp(radiusError,[0n,1n])<0||radiusPacket.chart_inactive!==true||radiusPacket.rpp_exact_zero!==true||
+    !family.same(radius.bounds[0],Q.word(Q.sub(radiusCenter,radiusError)))||
+    !family.same(radius.bounds[1],Q.word(Q.add(radiusCenter,radiusError))))throw Error("The interval is not the actual true radius at the fixed cut");
  const low=Q.rat(radius.bounds[0]),high=Q.rat(radius.bounds[1]),R=Q.hex(cap.data.raw.R_hex),W=Q.hex(cap.data.raw.W_hex),E=Q.add([1n,1n],Q.mul(W,W)),distance=Q.sub(low,R);
  if(Q.cmp(high,low)<0||Q.cmp(distance,[0n,1n])<=0)throw Error("No certified original cone domain beyond the fixed cut");
  const sn=Math.sqrt(Q.num(E)),zshift=placement.finite_preview_value,center=Q.div(Q.add(low,high),[2n,1n]),rcenter=Q.num(center),widths=[];
