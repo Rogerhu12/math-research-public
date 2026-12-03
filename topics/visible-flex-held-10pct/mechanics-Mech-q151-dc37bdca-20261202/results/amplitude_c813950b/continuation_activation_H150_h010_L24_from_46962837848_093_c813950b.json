@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 03:43:53 UTC",
+  "status": "activation_prepared_no_new_equilibrium",
+  "request_path": "parameters/amplitude_native_cycle_H150h010_L24_from_46962837848_093_request_c813950b.json",
+  "request_git_blob_sha": "96f758f5049f784ad54c13b9ce450fb7ebd89efa",
+  "request_sha256": "e62550bf337c6c04bbc84257a295287efd85d7fc6559b9e4dbc2fd6741d8f7ca",
+  "request_source_commit": "ff7c5f86ea16f67973bdca39b6e67f169c7036c7",
+  "old_numerical_source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+  "numerical_source_ref": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+  "resume_run_id": "46962837848",
+  "parent_artifact_id": 15680367331,
+  "parent_artifact_sha256": "6a439c8d1b889a96e161dd2d651fd260b16cf2431c5ef52f635200d5968a6774",
+  "prior_accepted": 7,
+  "migration_sha256": "9010fbcaffbd3912b928aab670b67f0230150917df2d1cfab4d11c6e6bac7dd1",
+  "local_second_read_status": "Request and original QA truthfully retain false; the ZIP was later downloaded and checked for byte length/digest at 03:19 UTC, but a full local member/array second read was not completed before the fourth environment outage.",
+  "worker_preflight": "Original ZIP digest, complete manifest, accepted journal prefix, state arrays, frozen sources and nine material axes must all pass before a new shell step.",
+  "source_change": "Only an explicitly recorded native phase tangent initial predictor; strict-zero, stationarity, stability and grid gates remain unchanged.",
+  "outage_context": {
+    "terminal_available": false,
+    "transport": "README section 8 small UTF-8 file fallback",
+    "public_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "api_observation_is_not_git_pull": true
+  }
+}
