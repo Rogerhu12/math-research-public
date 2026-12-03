@@ -95,7 +95,7 @@ def endpoint(q,native,identity,folder):
         else:
             check(k==sm['target_K'] and k in (16,20,24) and m==sm['fixed_M']==8 and sm['old_K']==k-4
                   and ((soft and sm['schema']=='q151-loaded-compliant-radial-Ritz-actual-source-v1') or
-                       (not soft and k==16 and sm['schema']=='q151-thin-fixed-radial-Ritz-actual-source-v1'))
+                       (not soft and k in (16,20,24) and sm['schema']=='q151-thin-fixed-radial-Ritz-actual-source-v1'))
                   and model['h_mm']==p['h'] and model['gap']==p['gap'] and model['end']==p['end'],
                   'Different measured radial enrichment')
         step=(model['contact_radial'],model['contact_angular'],model['penalty'])
@@ -178,6 +178,12 @@ def endpoint(q,native,identity,folder):
             for name in ('contact_travel_gradient','spring_gradient'):frame[name]=read(name,(2,))
             check(np.array_equal(frame['spring_gradient'],p['finger_stiffness']*d),'Different terminal spring energy derivative')
             pred=np.r_[pred,frame['contact_travel_gradient']+frame['spring_gradient']]
+        elif sm.get('schema')=='q151-thin-fixed-radial-Ritz-actual-source-v1':
+            frame['contact_travel_gradient']=read('contact_travel_gradient',(2,))
+            frame['fixed_gap_travel']=read('fixed_gap_travel',(2,))
+            check(np.array_equal(frame['fixed_gap_travel'],d)
+                  and np.allclose(-frame['contact_travel_gradient'],obs['finger_N'],rtol=2.e-7,atol=2.e-8),
+                  'Different measured fixed-sphere reaction or prescribed zero travel')
         check(data['x_sha256']==raw(x) and data['d_sha256']==raw(d) and raw(frame['A'])==model['A_sha256']
               and raw(frame['W'])==data['W_sha256']==model['W_sha256'] and raw(frame['H0'])==data['H0_sha256']
               and np.allclose(pred,frame['projected_total'],rtol=2.e-8,atol=2.e-9),'Physical loaded derivative or chart differs')
@@ -202,7 +208,7 @@ def endpoint(q,native,identity,folder):
                    separate_source_axes=sm['source_axes'],x_sha256=raw(x),d_sha256=raw(d),source_equilibrium=obs,
                    source_check='Actual signed material, two independent source gradients and registered face grids reused at identical controls and coefficients.',
                    signed_physical_read=dict(run=q['run'],summary=q['summary_sha256'],detail=q['detailed_sha256']))
-    return dict(x=x,d=d,final=obs,control=controls,frame=frame,physics=physics,original_spectrum=head,refinement=ref,
+    return dict(x=x,d=d,final=obs,control=controls,contract=model,frame=frame,physics=physics,original_spectrum=head,refinement=ref,
                 face_grid=face_grid,signed_read=faces,spectrum_archive=spectrum_evidence,
                 material_assembly=assembly,grouped_code_sha256=grouped_sha,shoulder_moment_sha256=moment_sha)
 
