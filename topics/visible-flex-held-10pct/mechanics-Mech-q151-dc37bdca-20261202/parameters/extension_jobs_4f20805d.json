@@ -1,17 +1,19 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Verify the already completed fixed-sync NPZ and the compact contact operator without new equilibria; then compute one source-integrated alpha=90 K25/M5 fold center from its signed original native center. Existing contact, thickness and other-angle jobs stay active and are not repeated.",
+  "purpose": "Continue the actual h0.2 compliant/free L2 prefix without repeating its 94 stored states; correct the 23 uncompleted source-integrated H150 h0.6 K17/M5 alpha90 amplitude sections while reusing both accepted radial endpoints; read the existing F90 feasible path on G3/G5 and generate only the new h0.8 energy and five-thickness phase figures.",
   "source_parameters": [
-    "parameters/contact_verify_sync_compact_4f20805d.json",
-    "parameters/contact_compact_backend_check_4f20805d.json",
-    "parameters/fold_source_first_job_4f20805d.json",
-    "parameters/fold_source_center_4f20805d.json"
+    "parameters/contact_resume_h020_parent_4f20805d.json",
+    "parameters/amplitude_radial_profile_4f20805d.json",
+    "parameters/F90_source_span_path_4f20805d.json",
+    "parameters/free_paths_small_plot_sources_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-sync-binary-and-compact-F5-no-solve",
-      "script": "contact_verify_sync_compact_4f20805d.py",
+      "name": "resume-contact-h020-compliant-free-L2",
+      "script": "contact_resume_h020_4f20805d.py",
       "args": [
+        "--case",
+        "contact-h020-compliant-free-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -21,8 +23,8 @@
       ]
     },
     {
-      "name": "fold-source-a90-K25-G3-center",
-      "script": "fold_source_center_4f20805d.py",
+      "name": "source-K17-H060-a90-23-interior",
+      "script": "amplitude_radial_profile_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -30,17 +32,20 @@
         "{grid}",
         "--out",
         "{out}",
-        "--K",
-        "25",
-        "--order",
-        "3",
-        "--angle",
-        "90",
-        "--mode",
-        "fold",
-        "--fetch-original",
         "--minutes",
-        "255"
+        "250"
+      ]
+    },
+    {
+      "name": "F90-source-span-g3g5-H150-five-figures",
+      "script": "free_paths_F90_source_span_figures_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
       ]
     }
   ]

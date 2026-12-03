@@ -143,8 +143,14 @@ def prefix(origin, child, parent, *, final=False):
         angles = np.r_[ascending,ascending[-2::-1]]
         check(len(rows)<=len(angles) and len(rows)>=n and
               x.shape==(len(rows),parent['n_shell_dofs']) and d.shape==(len(rows),2) and
-              np.isfinite(x).all() and np.count_nonzero(d)==0 and
+              np.isfinite(x).all() and np.isfinite(d).all() and
               np.allclose(theta,angles[:len(rows)],rtol=0,atol=1.e-9),'Invalid physical loading path')
+        if parent['parameters']['gap']=='fixed':
+            check(np.count_nonzero(d)==0,'A fixed hand has nonzero finger coordinates')
+        else:
+            check(parent['parameters']['gap']=='compliant','Unknown original finger model')
+            travel=np.array([[f['center_travel_mm'] for f in row['fingers']] for row in rows])
+            check(np.array_equal(d,travel),'Saved elastic finger positions differ from the physical records')
         for i,row in enumerate(rows):
             direction = 'decreasing' if i and angles[i]<angles[i-1] else 'increasing'
             check(row['index']==i and row['direction']==direction and row['release'] is None and
@@ -186,13 +192,17 @@ def replay(args):
         x,d = z['x'][-1],z['d'][-1]
     row = doc['states'][-1]
     sh,g = shell.energy_gradient(x)
-    cp,cg,_,moment,_ = contact.value(x,np.deg2rad(row['theta_deg']),d,p.penalty)
+    cp,cg,gd,moment,_ = contact.value(x,np.deg2rad(row['theta_deg']),d,p.penalty)
+    spring=.5*p.finger_stiffness*float(d@d) if p.gap=='compliant' else 0.
     pieces = shell.strains(x)
     values = dict(membrane_J=pieces['membrane_J'],bending_J=pieces['bending_J'],
-                  contact_J=cp/1000,finger_J=0.,total_potential_J=(sh+cp)/1000,drive_torque_Nm=moment/1000)
+                  contact_J=cp/1000,finger_J=spring/1000,total_potential_J=(sh+cp+spring)/1000,drive_torque_Nm=moment/1000)
     check(all(np.isclose(values[k],row[k],rtol=2.e-7,atol=2.e-10) for k in values),
           'Frozen last-state energy or torque replay differs')
-    ginf = float(np.max(abs(ex.W.T@(g+cg))))
+    projected=ex.W.T@(g+cg)
+    if p.gap=='compliant':
+        projected=np.r_[projected,gd+p.finger_stiffness*d]
+    ginf = float(np.max(abs(projected)))
     A = ex.constraint_rows
     gauge = float(np.max(abs(A@x)/np.linalg.norm(A,axis=1)))
     proper = ex.pose_branch(x,p.end=='sync')['proper_pose']

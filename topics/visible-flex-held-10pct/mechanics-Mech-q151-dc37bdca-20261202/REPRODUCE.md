@@ -781,3 +781,21 @@ python scripts/free_paths_recover_returned_case_4f20805d.py \
 入口先核整ZIP、333成员、324 NPZ、972数值载荷及父链，再调用冻结的两份JS汇总器重建JSON/CSV与严格门小回执。现有三小结果通过同一实际输入的JS内存重放；正式Python/Node/ZIP全程尚未运行，独立数组复核计数仍为零。非零有限量用细级分母；零分母为未定义并列绝对尺度。九个指标名称和残量有限性强校验，区域门仅沿用原压缩读场标记，不能冒充区域数值重新判门。
 
 新表分别列原生驻点、细积分驻点及严格全局/原区域组合；自然形舍入能量的相对门失败不改变其零能极小性质。物理空间、相位角步及平衡余力仍待收敛。[数值及限制](notes/AMPLITUDE_H150_H080_K17_RETURNED_4f20805d.md) · [root小表一致性](results/free_shell_H150_h080_K17_root_consistency_4f20805d.json)。没有重复求解已保存状态。
+
+### 11.28 第十六计算批：实际接触前缀与源积分路径（4f20805d）
+
+本批[冻结请求](parameters/extension_jobs_4f20805d_sixteenth.json)共三个作业，SHA 4c34b86e801d11cf88f33d9b56eeea5bfeb1e21f7748ebd24999db85d372fea7。
+
+1. `resume-contact-h020-compliant-free-L2`从原run46926975423工件15687678613接续，完整原94态逐字保留，从下降250°的index94开始补51加载态，然后由原求解器选择释放并独立读场。原脚本、几何、627壳自由度、h=0.2、双指kf=1 N/mm、kp=128、壳16×128/K12/M8、接触48×1536和5°角步均不变。原任务的300分钟上限只说明未做完，不是物理失败。新版通用恢复将双指位移、弹簧能及双指余力纳入回放，fixed分支仍要求d=0；具体原件摘要与物理参数见[父记录](parameters/contact_resume_h020_parent_4f20805d.json)。
+2. `source-K17-H060-a90-23-interior`从原H150/h0.6/K17的201–223真实父场各做G3源跨度纠正，共用几何；G5按32块同时累计这些新场的第一变分、三能量和三节点峰。满幅200与零幅224的已过径向结果只引用；不重算其平衡。每态存恢复字段，资源中断或14步未达门限时按真实迭代续接，完整采样与物理验收分列。[原父计划](parameters/F90_source_span_path_4f20805d.json) · [唯一内部作业](parameters/amplitude_radial_profile_4f20805d.json) · [两个实际端点](notes/AMPLITUDE_SOURCE_ENDPOINTS_4f20805d.md)
+3. `F90-source-span-g3g5-H150-five-figures`先执行已准备的F90数值自测，独立生成0.8 mm新E(C)分项图与五厚度C(α)图，再以245分钟预算读原25场和真F90连接的G3/G5源积分。只读给定场，没有新平衡；自测失败不执行生产积分，已封存的部分进度可恢复。两个规则及其匹配比较齐备才报读场完成；仍不冒称连续壳物理路径已收敛。原四厚单独图不重新发布，D150不预造数据。[绘图小表清单](parameters/free_paths_small_plot_sources_4f20805d.json)
+
+```bash
+python scripts/contact_resume_h020_4f20805d.py --case contact-h020-compliant-free-L2 --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/contact-h020-compliant-free"
+python scripts/amplitude_radial_profile_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/profile90" --minutes 250
+python scripts/free_paths_F90_source_span_figures_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/F90-readback-figures"
+```
+
+脚本准备时本地执行器仍不可用，未声称已编译或产新PNG；实际CI返回后记录真实数值/图/退出状态。源幅值内部读取和F90入口均支持独立进度工件ID或本地ZIP与完整SHA的恢复，未完成点不补零。既有h020固定指距、其他厚度/端部及源折点作业继续运行，不重复派发。
+
+本批同时补齐发布阶段的来源清单登记：每次普通push尝试先fetch最新main，只恢复本run唯一的数值回执目录，再由 `merge_source_manifest_4f20805d.py` 在runner本地读取完整清单。它只插入本会话16–21六件固定SHA回执所列的新键，原清单字节保留；已有不同值不覆盖，写独立 `source_manifest_merge_4f20805d.json` 状态。16本身没有patch对象，只加指向其原回执的条目。manifest错误不阻断数值回执发布；源清单实际合入状态须等真实CI返回，不提前称已完成。

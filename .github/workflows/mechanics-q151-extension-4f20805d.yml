@@ -228,22 +228,50 @@ jobs:
           git config pack.useSparse true
           git config pack.window 0
           git add -- "$receipts"
-          if git diff --cached --quiet; then exit 0; fi
           source_parent=$(git rev-parse HEAD)
-          git commit -m "q151 extension $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+          if ! git diff --cached --quiet; then
+            git commit -m "Stage $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+          fi
           payload=$(git rev-parse HEAD)
-          # Transfer only this worker's receipt commit, not its older source ancestry.
-          git fetch --filter=blob:none --depth=64 --no-tags origin main
-          git diff "$source_parent" origin/main -- README.md topics/visible-flex-held-10pct/README.md
-          git switch --detach origin/main
-          git cherry-pick "$payload"
+          manifest="$TASK/SOURCE_MANIFEST.json"
+          status="$receipts/source_manifest_merge_4f20805d.json"
+          helper="$RUNNER_TEMP/q151-owned-manifest-merge.py"
+          git show "$source_parent:$TASK/scripts/merge_source_manifest_4f20805d.py" > "$helper" || rm -f "$helper"
+          previous_base="$source_parent"
+          delay=3
+          backoff() {
+            sleep "$delay"
+            delay=$((delay < 30 ? 2 * delay : 60))
+          }
           while :; do
-            prior=$(git rev-parse HEAD)
-            if git pull --rebase --no-stat origin main; then
-              git diff "$prior" origin/main -- README.md topics/visible-flex-held-10pct/README.md
-              if git push --no-thin origin HEAD:main; then exit 0; fi
-            else
-              git rebase --abort || true
+            if ! git fetch --filter=blob:none --depth=64 --no-tags origin refs/heads/main; then
+              backoff
+              continue
             fi
-            sleep 3
+            base=$(git rev-parse FETCH_HEAD)
+            git diff "$previous_base" "$base" -- README.md topics/visible-flex-held-10pct/README.md
+            previous_base="$base"
+            git switch --detach "$base"
+            # Rebuild from the current remote tree on each try, keeping every other run and session.
+            if git cat-file -e "$base:$receipts/run.json" 2>/dev/null; then
+              if ! git diff --quiet "$base" "$payload" -- "$receipts/run.json" "$receipts/output"; then
+                echo "Preserving the existing upstream output for $receipts because its contents differ." >&2
+                exit 1
+              fi
+              if git cat-file -e "$base:$status" 2>/dev/null; then exit 0; fi
+            else
+              git restore --source="$payload" --staged --worktree -- "$receipts"
+            fi
+            if ! python "$helper" --task "$TASK" --base-commit "$base" --status "$status"; then
+              if git cat-file -e "$base:$manifest" 2>/dev/null; then
+                git restore --source="$base" --worktree -- "$manifest"
+              fi
+              printf '%s\n' '{"schema":"q151-owned-manifest-publication-v1","publication":"deferred_error","reason":"merge helper failed and the numerical receipt was retained"}' > "$status"
+            fi
+            if git ls-files --error-unmatch -- "$manifest" >/dev/null 2>&1; then git add -- "$manifest"; fi
+            git add -- "$receipts"
+            if git diff --cached --quiet; then exit 0; fi
+            git commit -m "q151 extension $CASE numerical receipts for $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT"
+            if git push --no-thin origin HEAD:main; then exit 0; fi
+            backoff
           done
