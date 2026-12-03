@@ -59,6 +59,9 @@ class AngularPosition:
             raise ValueError("Need a real complete waist followed by at least one retained circle")
         self.prof=balanced.old.NegativeMaterial(archive["controls"],order=waist_order)
         base=balanced.CircleBackground(self.n,waist_order,self.prof)
+        archive_tangent=np.asarray(archive["true_waist_u"],float)
+        if archive_tangent.shape!=(self.n,3) or not np.array_equal(archive["e"][0],archive_tangent):
+            raise ValueError("Initial angular frame does not reproduce the archived waist samples")
         self.bg=balanced.CircleBackground(self.n*azimuth_multiplier,waist_order,self.prof)
         self.size=len(self.bg.u);self.axes=np.array([0,self.size//4])
         self.e=[];self.tan=[];self.parity=0.
@@ -72,7 +75,7 @@ class AngularPosition:
             mt=nu/p-2*v*m/p
             et=times(m,N)
             ett=times(mt,N)-times(m*m,e)-times(m*n,T)
-            er=np.stack((e-base.e0,et,ett))
+            er=np.stack((e-archive_tangent,et,ett))
             tr=np.stack((T-base.z,times(n,N)))
             for arr,k in ((er,"e"),(tr,"T")):
                 for j,row in enumerate(arr):
