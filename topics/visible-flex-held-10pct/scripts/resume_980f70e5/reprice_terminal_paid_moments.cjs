@@ -60,7 +60,7 @@ function reprice(b,r,s,t,newA,newB){
   original_A_error:out(bestFrame+d.removedA),angular_target_gap_constant:out(constant),angular_target_gap_coefficient:out(bestFrame),
   finite_physical_vertical_mean:s.finite_physical_vertical_mean,true_physical_vertical_mean_interval:s.true_physical_vertical_mean_interval,centered_position_definition:s.centered_position_definition,
   position_has_an_unfixed_vertical_mean:true,uniform_errors_are_C0_only:true,finite_polynomials_reconstructed:false,original_30_compositions_recomputed:false,
-  external_body_bounds_require_a_complete_same_trial_proof:true,angular_derivative_posteriors_not_replaced:true,original_true_surface_unchanged:true,new_primal_solved:false,whole_shoulder_recomputed:false,closed_surface_complete:false
+  original_paid_moments_reused_exactly:true,frozen_producer_sum_identities_verified:true,external_body_bounds_require_a_complete_same_trial_proof:true,angular_derivative_posteriors_not_replaced:true,original_true_surface_unchanged:true,new_primal_solved:false,whole_shoulder_recomputed:false,closed_surface_complete:false
  };
 }
 const originals={
@@ -77,6 +77,7 @@ function validateEndpoint(packet,endpoint,binding,hash){
  if(JSON.stringify(endpoint.initial?.exact_mean_shift)!==JSON.stringify(packet.exact_mean_shift))throw Error("External original mean normalization differs");
  const id=endpoint.identity||{},metric=packet.identity.metric_files;
  if(id.field_sha256!==packet.identity.field||id.trial_sha256!==metric["original.trial"]||id.partition_sha256!==metric["true-partition.jsonl.gz"])throw Error("External finite body trial or true closed-cell partition differs");
+ if(endpoint.parent_metric_sha256!==metric["metric.json"]||endpoint.parent_rows_sha256!==metric["metric.json.rows.jsonl"]||endpoint.certificate_manifest_sha256!==packet.identity.metric_manifest_sha256)throw Error("External proof parent metric/rows/manifest differ from the original packet");
  if(JSON.stringify(id.source_sha256)!==JSON.stringify(binding.endpoint_source_sha256))throw Error("External proof source set differs");
  const vals=[endpoint.frame_error_upper,endpoint.body_error_upper];if(vals.some(x=>typeof x!=="string"||!/^\d+$/.test(x)))throw Error("External posterior requires nonnegative 2^-240 integers");
  return vals.map(BigInt);
@@ -99,8 +100,26 @@ function run(args){
   const r=refined.results.find(x=>x.frame_order===b.frame_order),s=skew.results.find(x=>x.frame_order===b.frame_order),t=tangent.results.find(x=>x.frame_order===b.frame_order);
   if(!r||!s||!t)throw Error("Missing paired paid validation");return reprice(b,r,s,t,A,B);
  });
- const result={identity:packet.identity,original_scalar_inputs:originals,external_endpoint_sha256:hash(endpointBytes),external_binding_sha256:hash(bindingBytes),external_endpoint_identity:endpoint.identity,
-  external_body_proof_binding_verified:true,physical_end:packet.physical_end,exact_mean_shift:packet.exact_mean_shift,original_Au:packet.posterior.Au,original_Bu:packet.posterior.Bu,
+ const select=key=>results.reduce((best,x)=>val(x[key])<val(best[key])?x:best,results[0]);
+ const selectedFrame=select("original_frame_operator_bound"),selectedHorizontal=select("original_centered_horizontal_position_bound"),selectedVertical=select("original_centered_vertical_position_bound");
+ const H=val(selectedHorizontal.original_centered_horizontal_position_bound),V=val(selectedVertical.original_centered_vertical_position_bound),position=p.normUp([H,V]);
+ const adoptedA=val(results[0].adopted_body_A),adoptedB=val(results[0].adopted_body_B);
+ for(const x of results)if(val(x.adopted_body_A)!==adoptedA||val(x.adopted_body_B)!==adoptedB)throw Error("Different adopted body bounds across the same field");
+ const fraction=x=>x.toString()+"/"+S.toString();
+ const posterior={...packet.posterior,A:fraction(adoptedA),B:fraction(adoptedB),frame:fraction(val(selectedFrame.original_frame_operator_bound)),position:fraction(position)};
+ const result={
+  kind:"HELD10-BOUND-TERMINAL-PAID-MOMENT-REPRICING-v1",identity:packet.identity,packet_sha256:originals.packet,
+  paid_bvp_sha256:originals.bvp,paid_refinement_sha256:originals.refined,paid_spatial_skew_sha256:originals.skew,paid_tangent_skew_sha256:originals.tangent,
+  original_scalar_inputs:originals,external_endpoint_sha256:hash(endpointBytes),external_binding_sha256:hash(bindingBytes),external_endpoint_identity:endpoint.identity,
+  external_body_proof_binding_verified:true,complete_external_body_endpoint:true,physical_end:packet.physical_end,exact_mean_shift:packet.exact_mean_shift,
+  original_Au:packet.posterior.Au,original_Bu:packet.posterior.Bu,posterior,
+  posterior_semantics:"Only A/B and terminal C0 frame/physically-centered position bounds are repriced; finite original packet and all finite trace/cache descriptors are unchanged; Au/Bu are retained.",
+  selected:{
+   frame_order:selectedFrame.frame_order,horizontal_frame_order:selectedHorizontal.frame_order,vertical_frame_order:selectedVertical.frame_order,
+   original_frame_operator_bound:selectedFrame.original_frame_operator_bound,original_centered_horizontal_position_bound:out(H),
+   original_centered_vertical_position_bound:out(V),original_centered_position_bound:out(position),
+   tangent_candidates:"Use the same results array with the paid target tau; each original_A_error/angular_target_gap_constant/angular_target_gap_coefficient is already returned to original packet256."
+  },
   sources,source_sha256:hash(fs.readFileSync(__filename)),results};
  if(fs.existsSync(outfile))throw Error("Preserve existing repricing receipt");fs.writeFileSync(outfile,JSON.stringify(result,null,2)+"\n");console.log(JSON.stringify(result));return result;
 }
