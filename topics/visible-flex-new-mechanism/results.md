@@ -120,3 +120,6 @@
 
 
 - [厚度及宏观等距位移要求正的总负曲率预算](results/a-uniformly-thick-macroscopically-isometric-sphere-pair-has-a-positive-negative-curvature-budget.md)：任意同尺度reach下界r与材料距m给c(r,m)>0，允许两端同像、无需circle；reach紧性/稳健双超水平分支/凸极限标记刚性。常数不量化，不能据此判当前.0275不够；数值门须用另外假设明确的>.031定理。
+
+
+- [Hong整个正曲率盘、真实边相位与整盘reach](results/positive-spherical-caps-with-prescribed-boundary-mean-an-indexed-phase-and-a-full-disk-reach-bound.md)：作者Thm7大边均曲率双支；真rim指数−n−2；Codazzi–Simons给全盘κ最大由边h控制；同一短测地滚动球Duhamel给完整含边盘reach≥1/B。所有边II相位必须全圈匹配，跨片法球及整球仍未解；旧CNS/DtN不重述成新定理。
