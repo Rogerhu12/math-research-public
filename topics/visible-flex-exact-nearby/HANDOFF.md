@@ -1,14 +1,14 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 22:30 UTC（台北 2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 22:46 UTC（台北 2026-12-04）。
 **未达完成标准，持续研究。** 目标：连通闭材料面、一个固定度量、C²连续的精确C²嵌入族；闭固定握区H有内部且diamH≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改成材料位移不取消本题标准。
 
 ## 同步、规则和状态
 
-- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`e31eecf26a160a3c460abd94c641a663ff504541`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
+- 公开仓库部分克隆；最近实际pull远端头e31eecf（22:30 UTC）；根与本题 README 已读提交：`d0f2c07a5b952c25bab326d4d3d83e0a4b8a6d19`（22:45经远端逐字比对，差异空）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
 - 私库22:21 UTC实际pull至`9d86312a30722ead4c0cb72ca12cc75332183239`，README差异空，blob f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍是进行中（本会话/2026-12-04），原认领提交a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。
 - 每次pull检查两README差异，至少每小时同步；每条结论先pull再push。令牌仅临时CLI环境，不入文件。私库tree:0/depth1/cone+sparse-index；公开库仍部分克隆。21:40读取稿件时执行器短暂断线，继续推导并重试后21:41恢复。20:49及22:15共享磁盘满，分别在tmpfs核全现有对象后无损重打包；最近公开319093/私库212317对象集合核同。22:26再满后逐文件SHA256核公开1846/私库44文件并迁到可用tmpfs，原路径为symlink，git恢复；前次执行器中断及私库恢复经过保留在下列归档。
-- 三子代理均gpt-6.2-astra/ultra：full_operator推完整非线性匹配，existence_route推有限恒弧带/变K帽，global_route专做完成标准/全局缺口/外部路线。详细当前缺口见[GAPS](GAPS.md)。每次工具中断后检查代理是否interrupted，并用followup_task恢复。
+- 三子代理均gpt-6.2-astra/ultra：full_operator推完整非线性匹配，existence_route推有限恒弧带/变K帽，global_route专做完成标准/全局缺口/外部路线。详细当前缺口见[GAPS](GAPS.md)。每次工具中断后检查代理是否interrupted，并用followup_task恢复。22:36起执行器持续502，仍退避重试；22:45核同账号GitHub连接与远端两README，先以当前file SHA保护的远端提交保存结论，恢复后立即实际pull对齐，不冒称已本地pull。
 
 接手前完整状态：[前会话H](notes/2026-12-04-529dca28-takeover-previous-handoff.md)；本会话截至R365的完整展开：[R365时H](notes/2026-12-04-529dca28-through-r365-handoff.md)。这些原球、标量行、范围、失败/未付项和递归引用仍有效；open.md旧节未删。已读接手时log、open、相关notes；不重做登记结论。
 
@@ -27,7 +27,7 @@
 
 - R370已付完整selected非线性局部section：右帽严格缝全角阶而远端仍H²；全open边框tame逆、实际新增metric方向compact预补及Lip far收缩均完成。当前中心是已达d*，不是0。全跨块用frozen-current Jacobi口；own-flow最后还原且允许有限grade loss，不假装根记忆全平滑。
 
-- R376原Ω15已是Δ5 golden tail；真β扫描可选全部signed频/四Maslov统一gap，不用有限diagonal替换。整数checker与Actions已提交，示例M的实际扫描可达性未证；余项/完整逆范数仍独立。
+- R376原Ω15已是Δ5 golden tail；真β扫描可选全部signed频/四Maslov统一gap，不用有限diagonal替换。整数checker Actions run47218106975/#1成功（1/16/256全频），输出SHA256在R376；示例M的实际扫描可达性未证；余项/完整逆范数仍独立。
 
 **下一步**：解决实际非线性差额d*→0的覆盖半径或受控全程继续；每个最终独立ν/height/phase/normalizer/Robin、腰、两mean、位置/标架周期及正则帽都要保留。局部onto不自动包含旧差额。
 
