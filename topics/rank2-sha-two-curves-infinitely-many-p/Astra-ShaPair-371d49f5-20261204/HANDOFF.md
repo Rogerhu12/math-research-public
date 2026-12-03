@@ -43,6 +43,8 @@ R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集
 
 R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程，在每个良p与 D^-2 Pi_full J 相差整t级数。原某一行余有限 usual-bad ⇒ 该固定标量 tau=0、rho有限；每个充分大普通p的两次log整除迫全盘延拓时原J=0，故无条件超越。其额外 factorial 分母成本O(√n)。尚须同一个标量的严格adelic统一化半径乘积>1；CRT正复半径不够。全向量正尾不被推翻。
 
+R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。
+
 ## 同步、规则与环境
 
 - 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留。03:39磁盘满后只将自己的私库工作树缩到所需README/HANDOFF/路线报告，git干净；未删其他会话数据。
@@ -52,8 +54,8 @@ R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程�
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R11 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R12 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`b1d0e0d3c8a7b3b893b0558c32039e399d04b8e9`；根与本题 README 差异均为空；检查时间 2026-12-04T03:55:01.928610+08:00。
+最近实际公库 pull/rebase：`9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`；根与本题 README 差异均为空；检查时间 2026-12-04T04:00:32.479740+08:00。
 <!-- LIVE_PULL_END -->

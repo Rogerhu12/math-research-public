@@ -25,3 +25,5 @@ R9的进一步已证补充：[全部有限局部条件](results/R9-supplement-fi
 - [R10](results/R10-uniform-moving-disks-for-the-same-original-anchor.md) 及 [普通角列补篇](results/R10-supplement-moving-ordinary-angular-costs.md)：在#52 R13不变的全局anchor上，真bad+full条件下付清所有移动盘范数，v_(4/p²)U≥0，故该素数集合的原t-jet负分母尾归一为零；补篇在同一普通Euler子式用Mahler多项式给精确全移动角费用。未声称proper tame受控或已得全素数代数性。
 
 - [R11](results/R11-a-full-tame-representative-and-genuine-scalar-transcendence.md)：在同一有限方程重新选择 full-tame 标量代表，原余有限 usual-bad 假设给真正全素数 tau=0、rho有限；两次 log-Gauss 整除与实际正权非零无条件证明该代表超越。只改变代表，不要求固定有限角几乎处处满；仍缺同一个代表的严格 adelic 统一化半径乘积。
+
+- [R12](results/R12-actual-two-step-paths-and-the-original-strict-compact-row.md)：四个真实属三路径覆盖两原MW基；核Harris–Pulte的Γ_AJ/2归一，给原严格compact杯积的实际cochain表达；用双finite Selmer消失构造唯一全局finite G_f提升，保留路径与该提升在p处的差。未计算该差，也未推出目标的非零/无穷性。
