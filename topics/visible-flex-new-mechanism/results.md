@@ -214,3 +214,6 @@
 
 
 [全腰至正则极的有号曲率梯度平衡](results/R938-a-signed-curvature-gradient-balance-for-a-complete-waist-to-pole-annulus.md)适用于含完整非零两端迹的同一Codazzi场。W′=2p′p〈E〉−p²K′Σ|Hk|²/[2(k²+A)²]；单位长度真腰及光滑圆度量极的W均为1。共振低频保持未除式，分段C²接缝无虚构跳项。它给真实均值缺陷的必要积分，也为指定桥的全径正根号提供可有向包围的表达；尚未对新桥声称全域正性。
+
+
+[六种硬双迹/逐径均值实返](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)明确核销了所选五个有限支的非零三迹与均值方程数值困难，但未给全闭体；[偶单谐精确正极盘](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)新增可直接取真实二形、变高斯曲率且有整盘两法球的端几何。根逐式核scalar正规中心、所有Gauss/Codazzi及短测地弦角证明，exact/cap双独核；邻R352与原Smyth文献已对照，未复算其旧盘。
