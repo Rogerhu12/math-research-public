@@ -198,3 +198,8 @@
 ## 同一真实J12口与完整宽腰位置的后续
 
 [局部原材料证书](results/R938-the-local-original-material-certificate-for-the-released-J12-rim.md)把既定1025项三形全圈误差收紧至9.540079e−7、4.261498e−8、6.752212e−9；[全真解析质量条](results/R938-an-analytic-mass-strip-and-all-original-arclength-derivatives-at-the-genuine-J12-outlet.md)给该真实解所有原u导数的可定量路径，尚未把C0误当C2。宽腰新增[完整位置凸组合与实际曲率检验](results/R938-convex-combinations-of-complete-position-maps-in-a-fixed-ball-and-their-physical-curvature-tests.md)，复用已有共同度量计算器；[原三Schur方向21实试](notes/R938-the-three-restored-Schur-directions-and-the-first-21-nonlinear-trials-on-the-wide-sphere.md)无一步改善，因而新试空间可变权的完整位置。所有单次费用及工件身份见原记录；均未宣称全闭体达标。
+
+
+## 固定两端接口的精确均值空间及完整位置的双向改形
+
+[固定共同经向、两端全部三迹的整均值消元](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)：非零Codazzi模按线性端矩夹紧，零模由真实积分正根恢复，无需除p′，末端仅一个真实二次标量；必须另验全径根号严格正和端的Gauss误差。[破竖镜的完整Gauss二阶测试](results/a-meridian-reflection-breaking-test-for-the-full-Gauss-error-with-fixed-cap-traces.md)给固定p、双开领不动的全部振幅精确四次目标，配上有号均值恒等式，不能省掉产生的角均值。另有[单一整球内的双向仿射位置坐标](results/R938-signed-affine-Cartesian-variations-inside-a-single-global-ball.md)，其全六导均来自一个物理位置，且有精确凸球域、整连续直径余量和真实C²方向覆盖。上述是新的完整求解空间；剩余非零Gauss、全闭嵌入、厚度与同g精化均须实际完成。
