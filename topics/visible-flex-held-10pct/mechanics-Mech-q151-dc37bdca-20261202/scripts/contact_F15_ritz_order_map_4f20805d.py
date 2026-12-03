@@ -6,16 +6,21 @@ from contact_F15_nested_ritz_4f20805d import _raw,_relative,embed
 
 def coordinate_indices(old, fine):
     """Physical coefficients are indexed by parity/m, radial harmonic j, then XYZ."""
-    if (old.K,fine.K) not in ((12,16),(16,20)) or old.M != 8 or fine.M != old.M:
-        raise ValueError('Expected one adjacent four-order extension of the signed M8 F15 chart')
+    radial=(old.K,fine.K) in ((12,16),(16,20),(20,24)) and old.M==fine.M==8
+    angular=old.K==fine.K and old.K in (16,20,24) and (old.M,fine.M)==(8,12)
+    if not (radial or angular):
+        raise ValueError('Expected four radial orders at fixed M8 or four azimuthal harmonics at fixed radial K')
     if old.size!=3*(2*old.M+1)*old.K+15 or fine.size!=3*(2*fine.M+1)*fine.K+15:
         raise ValueError('Wrong old or fine F15 Cartesian chart dimension')
     if (old.enrichment != fine.enrichment or len(old.enrichment) != 15
             or tuple(old.angles) != tuple(fine.angles)):
         raise ValueError('Source-phase or rigid-motion enrichment identity changed')
     index = np.arange(fine.basis.size).reshape(fine.basis.shape)
-    kept = np.r_[index[:, :old.K, :].ravel(), np.arange(fine.basis.size, fine.size)]
-    added = index[:, old.K:, :].ravel()
+    angular_count=len(old.basis.m)
+    if not np.array_equal(fine.basis.m[:angular_count],old.basis.m):
+        raise ValueError('The original real harmonic labels changed')
+    kept = np.r_[index[:angular_count,:old.K,:].ravel(), np.arange(fine.basis.size, fine.size)]
+    added = (index[:,old.K:,:] if radial else index[angular_count:,:,:]).ravel()
     if not np.array_equal(np.sort(np.r_[kept, added]), np.arange(fine.size)):
         raise ValueError('The inclusion is not a partition of the full fine space')
     return kept, added
@@ -23,7 +28,9 @@ def coordinate_indices(old, fine):
 
 def nested_tangent(old, fine, Aold, Wold, Afine, kept, added):
     """Keep every old allowed column and scale only the appended physical directions."""
-    if Aold.shape != (6,old.size) or Afine.shape != (6,fine.size) or Wold.shape != (old.size,old.size-6) or len(added) not in (12,204):
+    angular_extension=(old.K==fine.K and (old.M,fine.M)==(8,12) and len(added)==24*old.K)
+    if (Aold.shape != (6,old.size) or Afine.shape != (6,fine.size) or Wold.shape != (old.size,old.size-6)
+            or not (len(added) in (12,204) or angular_extension)):
         raise ValueError('Wrong dimensions for the old and fine upper-patch control')
     relative_A = _relative(Afine[:,kept], Aold)
     if relative_A > 1.e-11 or np.linalg.matrix_rank(Aold) != 6:
