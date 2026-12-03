@@ -150,6 +150,8 @@ def angular(u,modes,cosine):
 class Exterior:
     def __init__(self,seed,c,rim,end,t,n,nobs):
         self.t=np.asarray(t);self.end=end;self.total=seed.total
+        if n%nobs or nobs%4 or rim.shape[1]%nobs or NREF%NCLOCK:
+            raise ValueError("Angular evaluation, terminal and fixed material grids are incompatible")
         ids=old.pick_sites(n,nobs)
         self.u=2*np.pi*ids/n;self.nobs=nobs
         self.base,self.p=frozen(seed,c,self.t,n,ids)
@@ -303,18 +305,24 @@ def store_map(out,name,t,u,j,p,clock,radsq,pole):
 def independent(seed,c,rim,end,x,rows,up,nobs):
     t=np.asarray(rows);step=min(.00003,(seed.total-end)*1e-4)
     all_t=np.concatenate([t+j*step for j in (-2,-1,0,1,2)])
-    vv=Exterior(seed,c,rim,end,all_t,up,nobs)
-    jj=vv.position(x);J=jj.reshape(6,5,len(t),nobs,3)
-    y=J[0];yd=(y[0]-8*y[1]+8*y[3]-y[4])/(12*step)
+    vv=Exterior(seed,c,rim,end,all_t,up,up)
+    J=vv.position(x).reshape(6,5,len(t),up,3);y=J[0]
+    yd=(y[0]-8*y[1]+8*y[3]-y[4])/(12*step)
     ydd=(-y[0]+16*y[1]-30*y[2]+16*y[3]-y[4])/(12*step**2)
-    # Independently differentiate the Cartesian position on the full angular grid.
-    vv2=Exterior(seed,c,rim,end,t,up,up);hh=vv2.position(x)
-    first=old.periodic(hh[0],1);second=old.periodic(hh[0],2)
-    mixed=old.periodic(yd,1) if nobs==up else old.periodic(hh[1],1)[:,::up//nobs]
-    return dict(radial_step=step,stations=t.tolist(),dXt=float(NORM(yd-J[1,2]).max()),
-                dXtt=float(NORM(ydd-J[3,2]).max()),dXu=float(NORM(first-hh[2]).max()),
-                dXtu=float(NORM(mixed-J[4,2]).max()),dXuu=float(NORM(second-hh[5]).max()),
-                radial_check="five nearby position layouts; angular derivatives differentiate full Cartesian profiles")
+    # Differentiate the actual Cartesian field, including the mixed derivative
+    # from the FIVE position layouts instead of reusing the transported Xt.
+    mid=y[2];first=old.periodic(mid,1);second=old.periodic(mid,2)
+    mixed=old.periodic(yd,1)
+    h=2*np.pi/up
+    def shift(d):return np.roll(mid,-d,axis=1)
+    fd1=(shift(-2)-8*shift(-1)+8*shift(1)-shift(2))/(12*h)
+    fd2=(-shift(-2)+16*shift(-1)-30*mid+16*shift(1)-shift(2))/(12*h*h)
+    return dict(radial_step=step,angular_step=h,stations=t.tolist(),dXt=float(NORM(yd-J[1,2]).max()),
+                dXtt=float(NORM(ydd-J[3,2]).max()),dXu=float(NORM(first-J[2,2]).max()),
+                dXtu=float(NORM(mixed-J[4,2]).max()),dXuu=float(NORM(second-J[5,2]).max()),
+                centered_angular_derivative_errors=[float(NORM(fd1-J[2,2]).max()),float(NORM(fd2-J[5,2]).max())],
+                radial_check="five Cartesian position layouts; both angular derivatives and mixed derivative checked")
+
 
 def run(args,cfg,out,doc,save):
     seed,c,pr,rim,identity=retrieve(cfg,args);pre=prefix_data(pr,seed);end=identity["end"]
