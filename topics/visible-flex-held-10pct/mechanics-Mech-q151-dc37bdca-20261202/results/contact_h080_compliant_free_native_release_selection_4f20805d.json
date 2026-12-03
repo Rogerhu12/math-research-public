@@ -1,0 +1,70 @@
+{
+  "schema": "q151-H080-compliant-free-authentic-archive-release-selection-v1",
+  "readback_case": "H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive",
+  "readback_run": "47122671430",
+  "readback_source": "aa3a8472cd7ed0a8da9dd622c07c809a09a427b9",
+  "original": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+    "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+    "artifact_id": 15723762624,
+    "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491"
+  },
+  "original_input_sha256": {
+    "cycle.json": "64a99acc356827b98dd91e24672e2c17d945716f3fdc738c12d9fd636b2cba1a",
+    "states.npz": "58fb10713a9aedfdd476e077fe44305fe39827b9b85db9fa3e7cbea87007daf2",
+    "readback.json.gz": "5ccab554c0092e80330cb029a1c7ae233cf0718f50b1e0a44b139c9d008832da"
+  },
+  "original_receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+  "small_readback_note_sha256": "0cb95badb67f6d5f1a14c11fb12a8ec6af4927831adea46392e62317c728f0a6",
+  "selection": {
+    "first45": 9,
+    "first90": 18,
+    "first360": 72,
+    "energy_max": 18,
+    "amplitude_min": 54
+  },
+  "actual_release_pairs": [
+    [
+      9,
+      "waist"
+    ],
+    [
+      9,
+      "polar"
+    ],
+    [
+      18,
+      "waist"
+    ],
+    [
+      18,
+      "polar"
+    ],
+    [
+      54,
+      "waist"
+    ],
+    [
+      54,
+      "polar"
+    ],
+    [
+      72,
+      "waist"
+    ],
+    [
+      72,
+      "polar"
+    ]
+  ],
+  "missing_pairs": [],
+  "unexpected_pairs": [],
+  "actual_terminal_i144_both": false,
+  "new_integrals": 0,
+  "new_equilibria": 0,
+  "reader_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+  "complete_signed_members": 5
+}
