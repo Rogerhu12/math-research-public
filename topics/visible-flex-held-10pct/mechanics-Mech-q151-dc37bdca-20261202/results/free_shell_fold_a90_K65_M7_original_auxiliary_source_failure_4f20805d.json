@@ -1,0 +1,45 @@
+{
+  "run": 47156224346,
+  "attempt": 1,
+  "case": "fold-source-a90-actual-K65-M5-to-M7-G3-G5",
+  "job": 144430973891,
+  "production_source": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+  "artifact": 15752974653,
+  "archive_bytes": 226,
+  "archive_sha256": "9a2269b192d30551d807722505b2edce37a72072836963a0c6106ba62dbd4f5d",
+  "manifest": {
+    "path": "results/runs/47156224346/extension-1-fold-source-a90-actual-K65-M5-to-M7-G3-G5/run.json",
+    "sha256": "7ec8ee27cbce57116d70104d08b0cf9ae4e372433de196a264768260cda9b383"
+  },
+  "failure": {
+    "path": "results/runs/47156224346/extension-1-fold-source-a90-actual-K65-M5-to-M7-G3-G5/output/incomplete.json",
+    "sha256": "64d167b6571f237b9930c9568b4888876aaea0af6bc2e187a01b47f40b9d9be7",
+    "status": "failed",
+    "exception": "ValueError",
+    "reason": "Different auxiliary operators"
+  },
+  "original_request": {
+    "path": "parameters/fold_actual_K65_M5_to_M7_original64_4f20805d.json",
+    "sha256": "d6275828a4acf569a17c1f1b1b02b75d82f839de0abf1cf92c50b7497f1fcd77"
+  },
+  "source_comparison": {
+    "entries": 10,
+    "matching": 9,
+    "only_mismatch": "scripts/amplitude_nested_spectrum_4f20805d.py",
+    "requested": "875a742f199b87a8911ffcbfb8bd353db839631ed3aeb747c3626ec35480570c",
+    "in_production": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "used_interface": "fetch_members",
+    "original_and_production_function_text_identical": true,
+    "function_text_sha256": "ee49d88b7086b068fccddf7613860b68c3e6968376801c60a597de51a173cea1"
+  },
+  "material_recovery": "success",
+  "angular_parent_loaded": false,
+  "new_quadrature_blocks": 0,
+  "new_equilibria": 0,
+  "checkpoints": 0,
+  "corrected_request": {
+    "path": "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+    "sha256": "3683e4ef111423b9164b5cefb64b65c2712c74f27e5e18f71ada94225b5a2422"
+  },
+  "physical_operator_or_solver_changed": false
+}

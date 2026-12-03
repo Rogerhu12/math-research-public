@@ -1,0 +1,97 @@
+{
+  "schema": "q151-thin-compliant-free-historical-branch-sources-v1",
+  "thickness_mm": 0.2,
+  "original": {
+    "run": "47044728558",
+    "case": "resume-contact-h020-compliant-free-L2",
+    "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+    "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+    "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+    "artifact_id": 15699112427,
+    "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+    "zip_bytes": 1402318
+  },
+  "received_summary": "results/contact_h020_compliant_free_held_4f20805d.json",
+  "received_summary_sha256": "1cf701667a1a2baf44bea0c9e24d93b1bed94c7ba3a42d2f7116008ea87b141a",
+  "compact_curve_sha256": "933f5020456c41466d33cd3710c15581fc03c88c8c76d1bb5350ca48d4373382",
+  "original_members": {
+    "cycle.json": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d",
+    "states.npz": "6bbc7bc4349f7ee90a3572d5e90a98ce6faa6046859716d98cbf2436e5e193ed",
+    "readback.json.gz": "25f6ff2e131e53ea678fca08d0d9269efd8ff1d92503706d2789c0d24fa27b55"
+  },
+  "states": {
+    "return295": {
+      "index": 85,
+      "theta_deg": 295,
+      "direction": "decreasing",
+      "x_sha256": "f0daec7d12d88ca1d810331dffb6e0c112a150b5ff97309355116f214f68625d",
+      "finger_travel_mm": [
+        1.345424320134859,
+        1.3454366386600118
+      ],
+      "finger_force_N": [
+        1.3454270789668872,
+        1.3454394622330124
+      ],
+      "amplitude_ratio": 1.2925323626459018,
+      "total_potential_J": 0.0069316634006985805,
+      "torque_Nm": -0.03956937489942958
+    },
+    "out295": {
+      "index": 59,
+      "theta_deg": 295,
+      "direction": "increasing",
+      "x_sha256": "1e44d884267a0b6513c139dca9e29bda41137cd00b109de0900d12fb4aa118cc",
+      "finger_travel_mm": [
+        0.310293347781562,
+        0.3102950970823838
+      ],
+      "finger_force_N": [
+        0.3102896169754955,
+        0.3102921513492084
+      ],
+      "amplitude_ratio": 0.9874572171891283,
+      "total_potential_J": 0.004858400127753228,
+      "torque_Nm": -0.0018864897226104015
+    },
+    "return_zero": {
+      "index": 144,
+      "theta_deg": 0,
+      "direction": "decreasing",
+      "x_sha256": "068c4ac2465bb3b99d1fdd89a285310531e8179fa772398f62acd7db8988cc2f",
+      "finger_travel_mm": [
+        0.12444570182110803,
+        0.12444362955929504
+      ],
+      "finger_force_N": [
+        0.1244474894300788,
+        0.12444410906678277
+      ],
+      "amplitude_ratio": 1.0446725113693573,
+      "total_potential_J": 0.0005709297125859586,
+      "torque_Nm": -0.001284099113044538
+    },
+    "minimum_amplitude": {
+      "index": 21,
+      "theta_deg": 105.00000000000001,
+      "direction": "increasing",
+      "x_sha256": "05672006bfe5570c04272d42ee91c4d6f2b593522b63b1daea731c75e765753c",
+      "finger_travel_mm": [
+        0.32801480008328615,
+        0.3280213163540053
+      ],
+      "finger_force_N": [
+        0.3280146189749147,
+        0.3280238630973276
+      ],
+      "amplitude_ratio": 0.9655561116628362,
+      "total_potential_J": 0.005796420999548397,
+      "torque_Nm": -0.000609675237346955
+    }
+  },
+  "correct": [
+    "return295",
+    "out295"
+  ],
+  "scope": "Two distinct saved histories at the same signed control, selected because the return field carries the original absolute torque and minus-finger force extrema. Correct each from its own saved field; time ordering and material dissipation require separate continuation. The actual terminal zero and minimum amplitude states receive only independent G5 source readings."
+}

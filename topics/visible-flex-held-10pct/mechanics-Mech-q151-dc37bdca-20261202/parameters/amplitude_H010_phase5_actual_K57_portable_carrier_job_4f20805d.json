@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H010-phase5-real-K57-restore-phase-chart-or-true-K41-seed",
+      "script": "amplitude_K57_recovered_or_zero_tail_carrier_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_phase5_actual_K57_portable_carrier_4f20805d.json",
+        "--plan-sha",
+        "998f7a4656d0dd6ff18708eb081bc561878eac2950f943f22b6fc53929dca3ba",
+        "--minutes",
+        "275",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

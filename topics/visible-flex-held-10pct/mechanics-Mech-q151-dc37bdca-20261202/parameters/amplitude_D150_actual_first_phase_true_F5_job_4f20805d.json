@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-actual-first-phase-with-one-true-F5",
+      "script": "amplitude_actual_F5_first_phase_points_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_first_phase_true_F5_4f20805d.json",
+        "--plan-sha",
+        "42fda2186e943ffdf8a670e58cd733a5cc3eb470943622b3ff987c45ec7dc28d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

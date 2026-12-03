@@ -1,0 +1,63 @@
+{
+  "schema": "q151-thin-fixed-primary-actual-source-K12-K16-v1",
+  "anchor": {
+    "run": "47156224346",
+    "case": "contact-H040-fixed-free-75-force-and-surface-source",
+    "source_sha": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+    "receipt_path": "results/runs/47156224346/extension-1-contact-H040-fixed-free-75-force-and-surface-source/run.json",
+    "receipt_sha256": "4fc08925c2af0e2de4ab62503638f1febf1f0f78d9b9ac9f327e0faf06c57366",
+    "artifact_id": 15753132973,
+    "zip_bytes": 6122985,
+    "zip_sha256": "db67be9d1783c5f55315f20ebd775c9875e22bfc5f7a320684efa98e2577beff",
+    "kind": "thin-fixed-free-source-K12",
+    "h_mm": 0.4,
+    "index": 15,
+    "theta_deg": 75,
+    "direction": "increasing",
+    "worker_sha256": "d90d7a1feb3386876ffcacecd855cb0f22ef5c70926cf57f11a47d32c4953331",
+    "summary_member": "thin_fixed_peak_summary.json",
+    "summary_sha256": "ec5741fcc48dc7d64d049973195364c3a8f16e17964d8b4d1afa63ade7ead8e1",
+    "detailed_member": "thin_fixed_peak_result.json",
+    "detailed_sha256": "ef586a211a8fb9cfa8af8338e0eeac8c81f24d3247497eb9ece55d3a65d5a593",
+    "spectrum_member": "thin_fixed_peak_spectrum.json",
+    "spectrum_sha256": "c2696a1e2f785f1839a7b7a3617f881444a2a3daeac9ce6126c9d886889ff11e",
+    "endpoint": "states/adf0555dc070281e05f7039b0fac58830b6076aea821b233ed51a5a44c39accf.npz",
+    "endpoint_sha256": "adf0555dc070281e05f7039b0fac58830b6076aea821b233ed51a5a44c39accf",
+    "x_sha256": "ac156df8f8953aaba52597274fe71dd2002d30be3ad5220c0d446d74ef7aaae4",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "registered_native_x_sha256": "4aa04fa0a18dd5d130d8542556942a2106e6624b0a7b9d30c69d8103a4ab56b9",
+    "declared_source_spectrum": {
+      "dimension": 621,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.005468968548203902,
+      "tolerance": 0.0002,
+      "projected_inf": 1.1139597688725189e-8
+    },
+    "effective_spectrum_classification": "resolved_positive",
+    "stability_role": "resolved_positive_parent",
+    "physical_frame": {
+      "W_sha256": "e01593d1f3dd99761e49d224b743fb433e0a0f605cf2c873482d6634ba96b5a6",
+      "A_sha256": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+      "H0_sha256": "7506d001c9ff5ff88b406bc6d04b30e5f4480ecf1d2ae2e4279d9822844fd113",
+      "shell_allowed": 621,
+      "independent_finger_coordinates": 0,
+      "complete_allowed": 621,
+      "provenance": "Frame reconstructed from the signed original physical model and checked at the selected archived fields. No historical spectrum is transferred."
+    }
+  },
+  "old_K": 12,
+  "target_K": 16,
+  "fixed_M": 8,
+  "old_full_allowed": 621,
+  "target_full_allowed": 825,
+  "primary_rule": "g5t512",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "loader_sha256": "41dcde6da46f4ca85c2995e316657a6e577c5ba99ebb66d9662b918df5be9f13",
+  "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "grouped_tangent_sha256": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
+  "scope": "Hold the actual gap and upper mean pose, free lower pole, F15/M8 displacement functions and both fixed finger travels. Append 204 radial Cartesian directions to the registered original 621 allowed columns. Only the parent peak is corrected if its measured expanded-space residual requires it. The other historical fields retain their separate roles."
+}
