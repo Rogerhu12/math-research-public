@@ -65,10 +65,6 @@ def high(v, floor):
     return np.where(v.real>=floor, v, 0*v+floor)
 
 
-def low(v):
-    return v[np.argmin(v.real,axis=0),np.arange(v.shape[1])]
-
-
 def identity(path):
     return dict(file=path.name, bytes=path.stat().st_size,
                 sha256=hashlib.sha256(path.read_bytes()).hexdigest())
@@ -210,6 +206,11 @@ class Clock:
             tilt=tilt-1j*dnum/dden
         p=self.R-L*self.qprim(v)
         vp=vx/L
+        p_measured=p
+        # Trials violating the separate p-positive gate only use a bounded
+        # surrogate here. The original moment identities are checked again
+        # with the measured p (without clipping) on both physical grids.
+        p=high(p_measured,.08)
         K=vp/p
         # The two smooth corrections have independent moments: their
         # determinant is a positive weighted variance of K.
@@ -349,6 +350,26 @@ class Clock:
         return np.array(out).T
 
 
+def w_energy_gate(clock,f):
+    # Only positive-K, contracting intervals have this monotonicity direction.
+    # This read follows consecutive positive sampled rows, not a proof that a
+    # derivative keeps one sign in the intervening cells.
+    rhs=f["vp"]/clock.bound;v=f["v"]
+    upper=np.minimum.reduce([f["Jleft"],f["Jright"],f["lt"],f["rt"]])**2+v*v
+    lower=np.maximum(rhs,0)**2+v*v
+    if abs(v[-1]-clock.vend)<1e-10:
+        lower[-1]=max(lower[-1],1.)
+    carried=np.inf;bad=-np.inf;where=None
+    for i in range(len(v)):
+        if f["vp"][i]>0 and v[i]>=0:
+            carried=min(carried,upper[i])
+            if lower[i]-carried>bad:
+                bad=float(lower[i]-carried);where=i
+        else:
+            carried=upper[i]
+    return dict(max_sampled_lower_minus_carried_upper=bad,index=where)
+
+
 def physical_sites(clock,f,j):
     """Two exact reference pieces and both trial mirror meridians in one pose."""
     pts=[];normals=[];tags=[]
@@ -416,7 +437,8 @@ def summary(clock,z,destination,pair):
         true_pole_heights=(f["hpair"]+clock.rise).tolist(),half_area=float(f["area_half"]),
         inlet_true_radii=clock.inlet.radii.tolist(),inlet_true_k=clock.inlet.k.tolist(),
         beta_terminal=float(f["beta"][-1]),meridian_length=float(f["L"]),moment_condition_number=float(np.linalg.cond(f["moment_matrix"])),
-        meridian_root=float(f["zeta"]),axis_roots=f["tilt"].tolist())
+        meridian_root=float(f["zeta"]),axis_roots=f["tilt"].tolist(),
+        contracting_positive_station_gate=w_energy_gate(clock,f))
     if pair:
         result["physical_axis_pairs"]=[pair_report(clock,f,j,clock.opt["normal_radius"])
                                        for j in range(clock.phase_count)]
