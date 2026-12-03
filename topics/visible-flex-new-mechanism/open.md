@@ -2,6 +2,14 @@
 
 **进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** [GAPS](GAPS.md)记录三个尚未核销的整体缺口；[HANDOFF](HANDOFF.md)记录实际双库pull、已读规矩和当前真实输入。此前完整清单存入[本次归档](notes/2026-12-03-open-before-the-true-J12-hard-trace-and-full-position-affine-routes.md)，并串接所有旧open；归档不撤结论、不把未解整体问题算完成。旧计算与已登记结论不得重复。
 
+## 19:49 UTC：三个实返已登记，下一真实输入已改变
+
+[第二十次](notes/the-twentieth-physical-sphere-tests-the-complete-rigid-motion-of-every-latitude.md)两形完整七速度的有界角向对偶仍为 .106586/.201331，八种改周长或姿态的真位置均超采样曲率预算；.25空间方向保留但固定g误差1.078044。[自由正盘三相](notes/R938-actual-free-Dirichlet-caps-on-the-returned-meridian-and-the-negative-slope-recrossing.md)均j>0、|Y|<1，T/dN峰落内部负v回零层，真实闭图Gram仍达5023至6.06e8。[cut68整XYZ五步](notes/2026-12-03-47185418159-five-cartesian-steps-from-the-earlier-waist-to-the-hard-disk.md)全部25trial已付，最终κ59.632/common.869/phase13.287；末.27另有已付定义，不能重拟。
+
+当前实体工作改为：global同g平极的真圆柱全盘与宽接头，先读固定g内蕴K及精确旧极；cap非负球内控制网运行47188618052，trigger a36e6955，连续D<3.050382已证但全管未证；exact每个单调坡分支独立密度、复用最近三盘并释放共同径钟，避内部重置尖峰。三路全g/全时与严格整体厚度仍未核销；[HANDOFF](HANDOFF.md)为最新身份与小时同步。
+
+新已证条件工具：[有序材料角距离容量](results/R938-ordered-material-angles-bound-the-distance-between-and-along-complete-latitudes.md)、[全控制网连续球界](results/R938-the-entire-bounded-control-net-inherits-the-true-centered-ball-of-its-two-registered-collars.md)、[分支正运输与共径钟](results/transporting-the-full-normal-density-on-distinct-meridian-branches-and-releasing-one-common-clock.md)。不以这些局部/必要结论替代本题完成标准。
+
 ## 1. 完整验收始终使用同一个对象
 
 同闭连通M，全τ∈[0,1]为C²嵌入且族C²连续；D=diam F0，全O3+平移后δmat≥.3D，另有δE>0，全时reach≥.1D。指定一个固定g，在全M×[0,1]上相对Gram≤1e−6；随后不换g、参数或时间范围继续精化至机器/solver容差。交付若干时刻整面网格、各<5MB，公开完整复现源与误差账，准确区分数值支持和严格存在；之后接.5D/最大比例。当前没有全过闭族。
