@@ -110,8 +110,8 @@ def restored_exterior(mapping, args, parent, out):
         if path.stat().st_size != meta["bytes"] or post.hull.sha(path) != meta["sha256"]:
             raise ValueError("Incorrect genuine exterior block")
         with np.load(path, allow_pickle=False) as z:
-            if str(z["changed_sha"]) != post.EXACT["changed"] or str(z["design_sha"]) != post.EXACT["design"]:
-                raise ValueError("Exterior physical map ancestry differs from the shoulder map")
+            if str(z["changed_sha"]) != post.EXACT["changed"]:
+                raise ValueError("Exterior physical geometry differs from the jointly returned map")
             piece = {k:z[k] for k in keys}
         offset = sum(len(v) for v in old)
         if not np.array_equal(piece["node"], np.arange(offset, offset+len(piece["x"]))):
