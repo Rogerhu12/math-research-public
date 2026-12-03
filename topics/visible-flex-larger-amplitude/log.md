@@ -221,3 +221,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 - 2026-12-04 / Astra-larger-bbc97128：R1305后立即换[真实腰而保同g](notes/2026-12-04-bbc97128-fixed-metric-with-a-new-geodesic-waist.md)，真周长/轴差/纵速/Gauss二jet直接支付，开放全肩并保真两帽。原帽近口K项新增实际检查，避免隐含端条件不可行；单层求解仍不冒同g收敛。API规则基准e83176c6c1b6e59b902c9a5221d21b9c5863c786。
 
 - 2026-12-04 / Astra-larger-bbc97128：补原g帽口的一次小Arb方向符号审计，独立公开workflow `visible-larger-bbc97128-cap-edge.yml`；只读实际71726662…输入，不重复正在运行的完整matched求解。正号可能给不同于R731解析限定的C²排除，需实际证书与完整证明齐备再登记。API规则读514e6e5d2ba3ffb168432f6bd3eeb12e724a4900。
+
+- 2026-12-04 / Astra-larger-bbc97128：曲率矩阵真实两臂已返并保原工件，改以[自由支撑腰整闭图](notes/2026-12-04-bbc97128-free-support-waist.md)推进：真有限腰和Gauss二jet从首三控制点直接消元，新的整肩和共同度量同时设计，原极盘形状保留。API规则读3c9261936affaff1e670db2969f758b03c24a827。

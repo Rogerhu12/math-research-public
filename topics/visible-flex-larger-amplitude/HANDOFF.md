@@ -47,3 +47,5 @@ signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世�
 [固定g换真腰](notes/2026-12-04-bbc97128-fixed-metric-with-a-new-geodesic-waist.md)：保旧wide真实整体参考，换有理13谐波腰，严格13/25轴差；真实周长由单调标量根定圆修正，Gauss二jet非多项式差直接lifting入完整六jet。首次全肩95步另读原帽口K线性项512/2048/8192角积分及距离-半径三阶交叉核；该新输入未获实返前不作存在/精化声明。API核e83176c6c1b6e59b902c9a5221d21b9c5863c786两README无变。
 
 原帽另开一次仅有向检查：`bbc97128_cap_edge_interval.py`核真实固定g口沿K线性系数，原有理三阶肩jet+真实卷帽角方程，区间含双精度/十进制参数，不重启matched优化。符号待实际返回；若为正须用C² Codazzi判据改变端度量，不能继续只换腰。API核514e6e5d2ba3ffb168432f6bd3eeb12e724a4900规则无变。
+
+[自由支撑腰完整续行](notes/2026-12-04-bbc97128-free-support-waist.md)从47206025779实际design26 step3（2286d5e9…）改完整腰/真二jet，保两真帽；h初1+.26cos2φ−.02cos4φ、λ=.6/v=1，整角K0=−.6，h六系数/λ/v与全部肩同动。上一受限曲率实返两图密谱.00965934/.00848972、κD9.96794/9.99332；仍非固定g收敛。API核3c9261936affaff1e670db2969f758b03c24a827两README无变。
