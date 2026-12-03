@@ -1,0 +1,14 @@
+{
+  "schema": "q151-extended-source-actual-phase-density-parent-precision-v1",
+  "original_density_plan": "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
+  "original_density_plan_sha256": "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+  "verified_precision_result": "results/runs/47094511658/extension-1-H010-F1p875-precision-and-original-M7-a45K25-archive-receipts/output/phase_sampler/F1p875_source_sampler_diagnosis.json",
+  "verified_precision_sha256": "42a176857dd3da9afe709f7a6c432c3cd6d3f989edefa27ba0acfa5eafa8fbe8",
+  "native_source_exact_required": true,
+  "independent_source_G3_G5_required": true,
+  "normalized_sixjet_tolerance": 1e-7,
+  "existing_stationarity_tolerance": 0.00002,
+  "scope": "H150 h=.1 mm, alpha=5 degrees, K41/M5, original material ring. Only the 48 new phase carrier computations use extended arithmetic throughout their source jets, angular analysis, synthesis and physical frame conversion. All 1404 old displacement coordinates and the four official native source charts are retained.",
+  "actual_registered_result": "results/runs/47102319913/extension-1-H010-alpha5-K41-F1p875-registered-source-actual-parent/output/phase_F1p875.json",
+  "actual_registered_result_sha256": "d63d07314e4538ebba22de175ea254f75dac505ad033f1ec561bb4ac1166d57f"
+}
