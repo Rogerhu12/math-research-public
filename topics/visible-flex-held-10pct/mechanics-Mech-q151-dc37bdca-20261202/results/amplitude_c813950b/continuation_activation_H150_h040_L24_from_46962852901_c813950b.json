@@ -1,0 +1,24 @@
+{
+  "schema": "q151.native-continuation-activation.v1",
+  "session": "Mech-q151-c813950b-20261202",
+  "prepared_utc": "2026-12-03 03:36:00 UTC",
+  "request_path": "parameters/amplitude_native_cycle_H150h040_L24_from_46962852901_same_source_c813950b.json",
+  "request_git_blob": "d4e79a37d808739c1bb22b233daf27b91fa9830d",
+  "request_sha256": "2752239cd7ed11112a6b588a60a5af57933bb54dac02beb3d05c752ae1e0644a",
+  "source_request_commit": "e138f331eed7bfbf8d985ce3682e75f2c4b6b880",
+  "parent_run_id": "46962852901",
+  "numerical_source": "f92840498a5bd4726cc983abe683612c1039e204",
+  "parent_artifact_id": 15678987124,
+  "parent_artifact_sha256": "19b7080966ed8ce7fea601a7563b7247dd3ab70391cd955f90eed8fd9ee2e047",
+  "local_second_zip_read_performed": true,
+  "activation_status": "This record accompanies one main request; the official run identifier is recorded after it is observed. A launched or queued run is not a new equilibrium or a convergence result.",
+  "recovery": {
+    "executor": "Fourth unavailability observed around 2026-12-03T03:32Z; small UTF-8 Git API fallback under root README section 8.",
+    "main_canonical_before_recovery": "c813950b-native-cycle-H150-h060-L12-from-47008393513-same-source",
+    "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "last_successful_private_actual_pull": "2026-12-03T02:30:43.083505+00:00",
+    "private_pull_failures": "03:25 existing-clone fetch: ENOSPC. New filtered read-only clone started 03:28 and exited 247; no new successful pull is claimed.",
+    "private_read_only_rule_check": "2026-12-03T03:32:49Z, unchanged; API observation is not a git pull."
+  }
+}
