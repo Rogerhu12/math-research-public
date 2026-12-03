@@ -94,6 +94,8 @@ RECEIPTS = (
      ("batch52_actual_held_source_successors", "batch52_H020_fixed90_K16", "batch52_H020_soft_two_actual_295", "batch52_H040_soft_actual_K16", "batch52_M7_four_accepted_two_JSON_failures", "batch52_original_H150_32_source_states", "batch52_a45_K65_actual_two_sides", "batch52_a30_original48_K81_actual_center", "batch52_source_angular_reads_prepared",)),
     ("extension_progress59_true_M24_peak_and_fixed_path_angles_4f20805d.json", "07af1f12bc8de0ff3765f506b95861385c08293bdc10521015f4702b373e78ee",
      ("batch53_H060_out30_actual_M24_and_M28_successor", "batch53_a30_actual_original48_K81_two_sides_prepared", "batch53_fixed_amplitude_47_actual_fields_source_angular_prepared", "batch53_D150_H150_ten_feasible_competitors", "batch53_H080_soft_M12_fixed_only_helper_removed", "batch53_four_actual_source_followups")),
+    ("extension_progress60_hand_successors_and_resolved_M11_low_anchors_4f20805d.json", "b078ed58b352f4239d28aab40b7758ae7e91629bbb86d7c0ab512e8cee7ad836",
+     ("batch54_five_remaining_actual_followups", "batch54_H040_fixed75_actual_K16", "batch54_H060_fixed80_actual_M20", "batch54_H080_soft_sync_actual_held_and_two_releases", "batch54_native_sixteen_actual_endpoints_read_prepared", "batch54_H010_actual_K57_and_membrane_location", "batch54_H060_M11_low_M_axes_passed_full90_remaining_peak")),
 )
 
 

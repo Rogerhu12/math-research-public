@@ -1,0 +1,67 @@
+{
+  "schema": "q151-H060-full90-actual-M11-to-M13-membrane-peak-v1",
+  "G": 0.00002,
+  "relative": 0.02,
+  "rules": [
+    [
+      3,
+      128,
+      16
+    ],
+    [
+      5,
+      128,
+      32
+    ]
+  ],
+  "geometry": {
+    "L2": [
+      "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+      "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f"
+    ],
+    "L3": [
+      "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
+      "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851"
+    ],
+    "L4": [
+      "parameters/amplitude_H060_full90_actual_L3_to_L4_peak_bands_4f20805d.json",
+      "e0c26ade4582c7c09a6a7553a7a60a2d200959081daeec31eec5e551c8af84b0"
+    ]
+  },
+  "source": {
+    "producer": "47168598134/1/H060-three-actual-M9-anchors-to-M11-membrane-peak/15770446732/96862408558014df58a8b47dea2c608ad60b1e1fa7293a6749e062fafceb8e32",
+    "manifest_sha256": "affc953156606fae2894992b27e4a5be955299f652f5de63833f1a7cb2a119c4",
+    "source_sha": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "script_sha256": "d9baa3be61ae1c16518cbc3f94f241b43cda000f02f575c993a2de812cfa0fa0",
+    "contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b",
+    "source_doc_sha256": "e26412849f58181a947c647cedacdcab025afe63d34c5ec2411d93d5247b2c02",
+    "summary_sha256": "eaa1d3b99dcfd16a527be64ac111a3bea51aa6a9c2638e76a1d33bd2bfa44131",
+    "natural_metric_sha256": "47d93f2d965ff0a021b5e1c1189a53fb552b0a9ba4b1de8f820695c3a17847c0"
+  },
+  "cases": [
+    {
+      "name": "full90",
+      "level": "L4",
+      "degree": 90,
+      "target_mm": 8.977422205948898,
+      "field": {
+        "member": "points/full90/states/0f9a16bb0ff225822fb6a209ea23c76f6fe9af5b6f9f073247de51b50b3a7f32.npz",
+        "x_sha256": "0f9a16bb0ff225822fb6a209ea23c76f6fe9af5b6f9f073247de51b50b3a7f32",
+        "npz_sha256": "23cadecd61db8a8c0c2b498181d57a96dadec11740c1ea9ee848464ecb1ccab9",
+        "iteration": 68
+      },
+      "contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b",
+      "result": "points/full90/result.json",
+      "result_sha256": "b8caf53694390b3700998600b31be8fb14142ccdc5a039a4646fbd2bdfc6f253",
+      "peaks": "points/full90/peaks.json",
+      "peaks_sha256": "d866e3e9abfb2b506ea80610ec824ddd8a909b2fa6e9d68f11e34c0876f1fa96"
+    }
+  ],
+  "sources": {
+    "scripts/amplitude_actual_full90_angular_M13_inputs_4f20805d.py": "e19e04361665731b5eb56766afb97efe5d45aa1bd0b0fc0048a657b1cf5ade79",
+    "scripts/amplitude_fixed_angular_source_corrector_4f20805d.py": "23105dd15a2299cc0c45e1f6af1872dadc895f1fbd5d553fc11c4fa977bb3877",
+    "scripts/amplitude_two_mode_reference_border_4f20805d.py": "8a406843dbba2748ffeda7724e7813ef3bae1366e20f26bd3aeef36d2cfdbccb",
+    "scripts/amplitude_actual_H060_full90_M11_to_M13_4f20805d.py": "c6d7d13c87b8e40df196a875ab3a03ced2dc1f961f9af5aa5bdb09f500e0eb33"
+  },
+  "scope": "Continue only the H150 h=0.6 mm 90-degree full-amplitude L4 field. Its M9-to-M11 equatorial midsurface strain changed by 2.4602377%. The stored M11 metric and state are retained, with new modes 12 and 13 measured on the same rings. Evaluate the source projections, energies, reactions, sampled strains and true equatorial/ring peaks. The zero and low-amplitude M11 fields passed this angular-space comparison and are outside this solve."
+}
