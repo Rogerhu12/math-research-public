@@ -1,0 +1,25 @@
+{
+  "source_script": "scripts/r938_verify_the_unique_expanding_polar_disk_and_all_of_its_normal_fibers_from_one_rim.py",
+  "source_git_blob": "f24ae429536829f888ad97ef413f64ab11cc0e45",
+  "design": 4,
+  "bits": 192,
+  "radial_cells": 2048,
+  "radial_order": 12,
+  "angular_cells": 512,
+  "angular_order": 10,
+  "offset_cells": 80,
+  "initial_half_width": "1/1000000",
+  "parent": {
+    "run_id": 47122188327,
+    "job_id": 144308834075,
+    "artifact": 15731636795,
+    "zip_bytes": 108495536,
+    "zip_sha256": "81b3104526b21662f6ab26e0788d578009a36fa20fc0eadb0793d3ffba702f48",
+    "summary_bytes": 94192,
+    "summary_sha256": "7fd34e22b37e4116f73420c13f49ca16a686ee8f14be007083ef65d54da7f47a",
+    "disk_suffix": "expanding-4/independent-pole-disk.npz",
+    "disk_bytes": 3329796,
+    "disk_sha256": "d985bbf370772c361d7788e0e53becd372ff9a0be040bffe5352967686b30d98",
+    "source_sha256": "5646758214a066a3aff96b3ed124557f4d42c94c1148c1f953539812e00d4e46"
+  }
+}
