@@ -71,7 +71,10 @@ class RefinedDisk(archived.ShallowDisk):
         top=float(self.q.max())
         if top>=2.0:raise ValueError('Radial series evaluation left the specified convergence domain')
         change=np.polynomial.polynomial.polyder(series)
-        self.reconstruction=dict(q_at_old_rim=float(self.q_of_arc(self.rim)[0]),
+        qr=float(self.q_of_arc(self.rim)[0]);wr=float(wq(qr))
+        dwr=2*qr/4.5*float(np.polynomial.polynomial.polyval(qr**2/4.5,change))
+        self.reconstruction=dict(q_at_old_rim=qr,w_at_old_rim=wr,
+            p_at_old_rim=qr*np.exp(wr/2)*P/(2*self.c),v_in_at_old_rim=-1-qr*dwr/2,
             old_q_at_rim=self.qrim,old_w_max_abs=float(np.max(abs(wq(q_old)-w_old))),
             old_wprime_max_abs=float(np.max(abs((2*q_old/4.5)*np.polynomial.polynomial.polyval(q_old*q_old/4.5,change)-wp_old))),
             qmax=top,degree=degree,numerical_tail_formula=.6*(top**2/4.5)**(degree+1),
