@@ -130,3 +130,10 @@ R37 native push非快进后立即pull --rebase到7ff8827b1c5911c6f83a5fdbcb097cb
 R37已native push 50ffecb6f4c4de764de2480733f6f8d500af29e5，并在#17评论7375785087附实际SHA。完整独立审核source的1b6c09c42221cf9a33906ab0f63726a10bb9e967：权12的λ方向、全部primitive及imprimitive Fourier、Poisson各常数、实际LT惯性Gal作用、local unit kernel与BB、先Q乘性空间再扩标的跨层projector、r_iC及noninflation精确估价差均已核。Brumer原刊元数据与正式研究文献Th2.1.1原文核对；Sarnak扫描OCR的(A.7)有明显识别问题，本文常数由完整Poisson计算独立确定。R38全保外边界，不把shell非零冒充原Iθ*非零。另读专职全局代理b11ec3892b2b9a963115a64cfcfcf51bdd628402的文献范围并核其中Gaussian稳定子与D4分解论证。
 
 R38 native push非快进后立即pull --rebase到09f4e11d4b4001e4acf7c59bab4f65c8dd8816e8；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 19:06 台北：R39固定weight2原边界
+
+R38已native push 436047110cbff131b1b3d9d25d5fb42216ed0833，并在#17评论7376136547协调。独立审核R39 b90222e2085416e3a7bc2854eb6b9281c8a476de的λ²/degree规范、全部非cyclic子群的[p]回项、实际toric向量scalar character²、weight2 cohomology整Hecke有限生成模及偶递推。结论只给原analytic BFθ测试，未替代logB̃。新的Pan相对lift已由global代理检出geometric Cartan与绝对Čech点值接口要求；均在发表前保留，未声称原积分非零。
+
+R39 native push非快进后立即pull --rebase到ec8e3944ca3387310f197993ff2ff64df442c850；根与题面blob未变，继续推送。

@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 18:50 台北更新至 R38 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 19:06 台北更新至 R39 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -228,3 +228,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R38：原Gaussian单位已给全部有限壳校正非零
 
 [R38](results/R38-gaussian-discriminant-units-and-independent-even-shell-corrections.md) 在同一实际CM商取U_C=λ_C¹²(1−z(t_C))；改B̃=B(1−z)^(1/12)不改原I及首环MIθ*。深环O_H=M(Σ_{j≤H}p^(2j))Iθ*−(1/12)Σ_{h≤H}L_{2h}。每L_{2h}=Σr_C logU_C非零，全部层Qbar线性独立，证明保留真实r_C并以整组单位的BB处理所有跨角色相消。由此O_0,...,O_H的span至少H维；任意Iθ*=0仍允许该边界式。缺口是原外边界的另一个严格全球关系，不是有限壳或单一角色非消失。现继续原weight2/secondary比较；[文献范围](notes/gaussian-cm-double-indices-and-stark-periods.md)已排除直接套RM稳定子、adjoint取值或不存在的单一Robba外端。
+
+
+## R39：一类真实边界已进入固定全球Hecke模
+
+[R39](results/R39-exact-weight-two-hecke-boundaries-for-the-original-primitive.md) 保留同一I，给⟨I,BFθ⟩_{D_H}=−T_{p^{2H}}(Fθ²)(E0)。所有这些值及Σr_C²位于一个固定有限生成Z模，故充分大p均整；在固定p有Hecke偶递推。此BFθ测试全盘解析，无odd节点留数，因此边界没有MIθ*项。R38的logB̃有全部odd极点，其边界span无界，尚无将这两个功能等同的依据。正在审R40原角Volkenborn除极和全盘差分H模块；它能精确保留Iθ*，但global落点仍须完整证明。

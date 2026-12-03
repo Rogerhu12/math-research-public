@@ -103,6 +103,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R36 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
 | R33 全指标补充 | e62dfb91022674f4de33a2a5db954394bc4bdd8c |
 | R37 | 50ffecb6f4c4de764de2480733f6f8d500af29e5 |
+| R38 | 436047110cbff131b1b3d9d25d5fb42216ed0833 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -179,3 +180,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R38 — 同一Gaussian判别式单位与跨层独立的原校正
 
 [完整证明](results/R38-gaussian-discriminant-units-and-independent-even-shell-corrections.md) 给U_C=λ_C¹²(1−z(t_C))与B̃换框的精确原double-index恒等。全非平凡ring-class角色（含非本原导子）有明确Kronecker导数，实际Gal作用使unit比的增强空间乘性满秩；BB对任意原代数留数权排除跨角相消。原r向量在每层都有新的primitive分量，故所有正偶壳校正非零且彼此Qbar线性独立。相应深边界span无界；不假定外边缘极限为零，未证原Iθ*非零。另附[Gaussian边界与Stark公式原文范围](notes/gaussian-cm-double-indices-and-stark-periods.md)。
+
+
+## R39 — 原primitive对代数测试的精确weight2 Hecke边界
+
+[完整证明](results/R39-exact-weight-two-hecke-boundaries-for-the-original-primitive.md)：任意固定权1 A给外边界为原FA的cyclic Hecke sphere和。特别A=Fθ时⟨I,BFθ⟩_{D_H}=−T_{p^{2H}}(Fθ²)(E0)，单壳Σr_C²=(T_{p^{2h}}−T_{p^{2h−2}})(Fθ²)(E0)。完整保留λ²/p^n、非cyclic子群与scalar diamond；固定曲线H¹(Z)上整Hecke作用使所有值属于独立p,h的有限生成Z模，偶序列有固定p有限递推。没有将此无odd极点测试替代R38的log边界。
