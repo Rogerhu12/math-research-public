@@ -304,3 +304,6 @@
 
 
 [两峰完整实返：七方向十真步均未接受](notes/R938-the-second-angular-peak-and-seven-working-directions-on-the-same-wide-sphere.md)：47135920300/job144357856152在同7394加21×768新圈，六jet重合差<2.88e−14，真κ峰升到3.55760246979、.306κ−1=.08862635575；共同误差/相位仍.04430258849/.09200795698。1127几何列、0钟列，七稀疏LP工作目标负但全角法帽及导数信赖严重超标，十实际分数均不三项改善；三整图字节不变。不得把新采样峰变化当曲面改变，也不得重复七LP。
+
+
+[保全部真肩/整非旋转盘的全时厚球与真实图像变化](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)：第三精确输入P=.02、V=−.999999、τ=.14。真水平截面停速到柱，内缩柱/浅盘/偏轴水平盘的凸包加.305球，径图Loewner界保端平滑，形成D<2.98、reach≥.30的完整C²球；两真实旋转纬带刚运两唯一非C²,¹点，其间距平方在两端差8bR*>0。同一全时族满足δmat>.93>.30D及δE>0。自由桥共同g/精化和完成标准所需复现网格仍未付，不是课题完成。
