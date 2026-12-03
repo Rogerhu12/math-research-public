@@ -31,7 +31,7 @@
 - R5 固定乘积 Kummer 的小 Brauer 商与两原通常群的位置：5cf8fa0bc963aa0bf96312dd39e388ba9ce85dc0。
 - R6 两真实挠子乘积中同时支配两因子的除子最小亏格：91eb10e6d53b947d648cde20698f9f291ba84843。
 
-R7：每个原非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高，提交6f56665a7dda13d6c36cc628e12ccbcad64d6c9b。R8：同一固定H/W在通用向量扩张上的实际对数迹极限，精确返回原Mellin二、三系数，含误差与传递方差。R8提交133e60e4aafff9faab76d9113cea1681a7b76a6d。两极限在无穷p上不能同时为零仍未证。R9构造固定亏格三曲线和两有理点，其真实二步商的中央路径是实二次单位ε²；原完整一层Selmer均可升举，且局部晶体映射满射，此单位不提供Sha上界，提交eef05f8033af4062bc6cf2c479c85e6b43a67956。R10把原二、三矩的核化为固定第二类Q；以BKY2017已刊单位分解换成L_E(t(P)^p)，保持原H标记。单位因子缩放掉，配对非零仍未证。
+R7：每个原非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高，提交6f56665a7dda13d6c36cc628e12ccbcad64d6c9b。R8：同一固定H/W在通用向量扩张上的实际对数迹极限，精确返回原Mellin二、三系数，含误差与传递方差。R8提交133e60e4aafff9faab76d9113cea1681a7b76a6d。两极限在无穷p上不能同时为零仍未证。R9构造固定亏格三曲线和两有理点，其真实二步商的中央路径是实二次单位ε²；原完整一层Selmer均可升举，且局部晶体映射满射，此单位不提供Sha上界，提交eef05f8033af4062bc6cf2c479c85e6b43a67956。R10（122c513d0f4533336b8d094fc754ed0671be9d90）把原二、三矩的核化为固定第二类Q；以BKY2017已刊单位分解换成L_E(t(P)^p)，保持原H标记。单位因子缩放掉，配对非零仍未证。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -48,10 +48,12 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 ## 规则与执行回执
 
-环境恢复后，最近成功真实 pull：公开 2a2d65902f15f426e58af661cc258a45e90094d4；私库 447f7a2c94e0a484c3c08bdf92435daadecd269e。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
+环境恢复后，最近成功真实 pull：公开 fe00b8b707f9d53876f68333d953a134580ad878；私库 b029c78a4b9fa4cf1d3a31502785d6a0218d4927。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
 
 台北14时首次终端失效；14:18重建/tmp/asha2-a091-recovered/{public,private}的tree:0稀疏副本，真实pull并核规则哈希、QUEUE未变。约15时再失效；15:20复试仍无可用环境。使用根8/17许可的小文本API，以当前main为父、expected_sha拒绝冲突，不强推；恢复后继续真pull，API不充当pull。令牌未写文件。
 
-已发表两篇 notes：固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与已知 Mordell–Weil 除点域的精确交（a4ae93cc8f）。其余有限商、局部兼容、原级数单值与分母笔记已完成，但不把未确认入 main 的文件作可引用结果。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7/R8均为用户明确授权的results文件，仅含公开来源及新推导。最近API读main为117174afec5679f54206d11ace3be1eae2eb7f20，根和本题README哈希未变。
+已发表固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与MW除点域精确交（a4ae93cc8f）两篇笔记；本次单篇加入 robert-leaf-connection.md 的原级数单值/部分连接完整计算。其余已完稿笔记仍以实际入main为准。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7/R8均为用户明确授权的results文件，仅含公开来源及新推导。最近API读main为117174afec5679f54206d11ace3be1eae2eb7f20，根和本题README哈希未变。
+
+台北15:48终端恢复，旧目录均消失；现目录 /workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}，已以tree:0/depth1/sparse重建并真实pull，三份README哈希不变，QUEUE登记仍正确。恢复终端逐篇发布，API阶段R7–R10均已在main。
 
 HANDOFF<10KB、单MD<100KB；来源目录只读。每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。
