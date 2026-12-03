@@ -4,8 +4,8 @@
 
 ## 规矩、实际同步、历史
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 05:26:55 UTC / ef03ca1650f42c6a11944621c5a8e61346215d86**。
-私库最近实际终端 pull 为 **2026-12-03 05:52:42 UTC / 2162a2775d77696ae0df9f9d55f2b31b47d61d14**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 05:57:33 UTC / cd30a3b7c55c238a82b74cfa9c3bef0def06e846**。
+私库最近实际终端 pull 为 **2026-12-03 05:57:25 UTC / 2d315e10b2343fd98da002b67b3d0825a3f11444**；QUEUE本会话2026-12-02进行中。
 根README blobb9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。每actual pull含失败/NFF立比双README；变只读diff立从新规，记commit。NFF立即pull --rebase再推，禁止force。
 05:49已逐差读根README新增18，commit 1006f73068c9ed41dfcae933bf0b644e80345f44（原7995→b948），题README未变。constructive_global_route即改专职global，维护GAPS精确命题/缺口变化、检索他会话/他课题/主文献和题issue；不再派局部推导。root接肩/盘执行。两native实际私pull05:51:08/0d6c02d1与05:52:42/2162a277后发现私根17同条新增，均按守卫停于公pull前；已只读私commit ba08d8db8f52656d10e3e9404530e98ed3172807差异并遵从，双workflow现以公b948/私f918继续。
 最近成功native ARM47021485049 attempt4/job144023134098：私05:26:50/01b281ba；公05:26:51/a6a1f4d7、NFF后05:26:55/ef03ca16，05:26:57推a4d2c10e。主线x64备份47042050284/job144032560766实际私pull05:41:01开始、05:43:02超时124，私HEAD c701cc23da18ecc14eadf441f8c6faf1ec319fc1/私README未变；尚未公pull，不能算成功同步。art15689348382/572/ZIP1c3914eb；05:46:33已重试同job。0科学。下一成功公pull须≤06:26:55 UTC。
