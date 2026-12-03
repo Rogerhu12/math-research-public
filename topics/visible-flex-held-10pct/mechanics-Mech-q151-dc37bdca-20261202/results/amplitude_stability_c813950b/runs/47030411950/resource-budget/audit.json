@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "run_id": "47030411950",
+  "workflow_commit": "14f4e5213e5d0cb28903ce12b0bb9eda0e4d4f64",
+  "reviewed_code": "11e66d616a6b1f8eaf70863d5e87c6b0d6d16958",
+  "numerical_source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+  "controller_sha256": "2b7851e7f1c67852706053ed5035f043326b623596030f7b06ff77b3e57dfde7",
+  "request_sha256": "e62550bf337c6c04bbc84257a295287efd85d7fc6559b9e4dbc2fd6741d8f7ca",
+  "parent_run_id": "46962837848",
+  "parent_artifact_id": 15680367331,
+  "parent_zip_sha256": "6a439c8d1b889a96e161dd2d651fd260b16cf2431c5ef52f635200d5968a6774",
+  "checks": {
+    "phase_parent": {
+      "entrypoint_sha256": "107d193e1dec56dcff00b75f498cb042a2d747c2d9a4498e7ad31fa50cc9fa10",
+      "receipt_sha256": "4f6729db7456837d8aed5783c6751c116e93bc8d884e95ab4f4957a7703cee26"
+    },
+    "execution_budget": {
+      "entrypoint_sha256": "82e5061b5e0a0248f9ea88c910dbeb4ea093a273384f326656108281a9f6d627",
+      "receipt_sha256": "8b1e6195fdace3e2f5e459e2c9717722b08710545ad1f130e913d2101d6f0bdc"
+    }
+  },
+  "physical_equilibria_computed": 0
+}

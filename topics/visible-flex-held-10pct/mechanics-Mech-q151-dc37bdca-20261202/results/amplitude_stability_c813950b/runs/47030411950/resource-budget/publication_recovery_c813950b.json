@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 03:57:28 UTC",
+  "original_run_id": 47030411950,
+  "original_job_id": 143993585822,
+  "original_worker_commit": "52ce75a6320991dc77e694e83847e1d97875a90d",
+  "recovered_original_ref": "Mech-q151-c813950b-budget-result-47030411950",
+  "original_artifact_id": 15684245643,
+  "original_artifact_bytes": 3783,
+  "original_zip_sha256": "c05425d8d0317826303bb86f72c9bdec6e6c9b0e675d3f50abb693b49aabca63",
+  "computation_steps": "Both actual software checks succeeded and three JSON receipts were uploaded.",
+  "publication_failure": "The original job's new-branch git push failed with GitHub fatal error in commit_refs_rules; this does not convert the whole job to success.",
+  "recovery": "The original worker commit and the three original JSON blobs were retrieved by SHA. The original intended branch was restored to that same commit through the small-text fallback. No check or physical equilibrium was rerun.",
+  "actual_receipt_blobs": [
+    {
+      "name": "audit",
+      "blob": "1ab1e16a0fcdde13bcd25b6c2c81eefb4c9f4809",
+      "status": "passed"
+    },
+    {
+      "name": "phase_parent",
+      "blob": "1653fb777fe70633e84fd45df3284a1e1d93ec97",
+      "status": "passed"
+    },
+    {
+      "name": "execution_budget",
+      "blob": "2e8d6dbc3589e173950d187c2d18e5beb9d7fcca",
+      "status": "passed"
+    }
+  ],
+  "controller_change": "Only the accepted-step count budget differs between 10 and 40; the 15000-second complete-step boundary, frozen numerical source and all physical acceptance gates remain unchanged."
+}

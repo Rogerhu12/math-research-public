@@ -1,36 +1,37 @@
 {
   "schema": 1,
-  "request_id": "c813950b-native-cycle-H150-h020-L24-from-46962845495-phase-093",
-  "source_ref": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
-  "case_id": "H150-h020",
+  "request_id": "c813950b-native-cycle-H150-h060-L24-from-47014025382-same-source-40",
+  "source_ref": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+  "case_id": "H150-h060",
   "level": "P-F24-L24x32",
   "step_deg": 7.5,
   "options": {
     "min_step": 0.46875,
     "peak_search": false,
-    "strict_zero_alias": true,
-    "phase_tangent": "refresh"
+    "phase_tangent": "refresh",
+    "strict_zero_alias": true
   },
-  "resume_run_id": "46962845495",
+  "max_new_steps_per_segment": 40,
+  "resume_run_id": "47014025382",
   "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_c813950b.json",
   "strict_zero_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_strict_c813950b.json",
-  "phase_migration_path": "parameters/amplitude_native_cycle_H150h020_L24_from_46962845495_093_migration_c813950b.json",
-  "phase_migration_sha256": "eb17c09172897b4089ee82df59b62f15f81062daf7109177ffffc6d2abe1c16c",
+  "strict_epoch_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_b81f247f_strict_epoch_c813950b.json",
+  "strict_epoch_qa_sha256": "e5228f048ce155cafc6d42938b3d789d2c3475fb345cba868481ab3a33c80049",
   "grid_donor": "results/amplitude_c813950b/native_cap_parameters_0fc_c813950b.json",
   "grid_donor_sha256": "248218a66b2d0d33c771b4e83b6ce599d7018abfd5d47cb6fdecdde1e19388bf",
-  "parent_artifact_id": 15682911185,
-  "parent_artifact_sha256": "fa9e6b8a1b1169a4e7d0a5b1bc0e4c02bba18a666d918555f451df6247420a1a",
-  "parent_fingerprint": "6e163ce82b4572602d3022f6b7398132a02be2f53a56a042e012104665affd97",
+  "parent_artifact_id": 15681400975,
+  "parent_artifact_sha256": "b4ee735dc38f2aab056879441fdf58fa2243dcb2bc68dc01e715710199830257",
+  "parent_fingerprint": "9c058b899f1a52fe82de4094902a04e03bd40184f3075cf20a91fd76fa4b94bc",
   "parent_artifact_verification": {
-    "action_service_zip_sha256": "fa9e6b8a1b1169a4e7d0a5b1bc0e4c02bba18a666d918555f451df6247420a1a",
-    "parent_publisher_receipt": "results/amplitude_c813950b/runs/46962845495/serial-H150-h020-P-F24-L24x32-46962845495/run.json",
-    "parent_segment_sha256": "9efb6a7502574948162ef5e017e8d4351a43fce6b5a50003536beaba3e35df14",
-    "sealed_members_verified_on_parent_worker": 19,
+    "action_service_zip_sha256": "b4ee735dc38f2aab056879441fdf58fa2243dcb2bc68dc01e715710199830257",
+    "parent_publisher_receipt": "results/amplitude_c813950b/runs/47014025382/serial-H150-h060-P-F24-L24x32-47014025382/run.json",
+    "parent_segment_sha256": "b9ad0a1abf831ba01e7547648a93657e02f38206281edbc576beb82662c76d64",
+    "sealed_members_verified_on_parent_worker": 47,
     "local_second_zip_read_performed": false,
     "local_sealed_members_verified": 0,
     "local_accepted_coefficient_arrays_reopened": 0,
-    "archived_last_accepted_state_sha256": "8d9092aa74331659ce6559bbbe8f2d5a13afa48e5bfdb7e20e36369321b34a47",
-    "prior_last_entry_sha256": "5842a840db77dcce67fcbd93654b339a0abbfb55ec8d4a916f7a7d8dc7ba6fed",
+    "archived_last_accepted_state_sha256": "40ce7666e3df071cb89631dce6defba1d189e01e51cfeb9cf040e8c55a20f9f5",
+    "prior_last_entry_sha256": "9c2eeb2bda869313b958133000697f04e83a4a8dc772f5403e10e7a9a19b4c5f",
     "original_grid": {
       "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
       "peak_rule_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
@@ -58,7 +59,8 @@
       },
       "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
     },
+    "inherited_historical_migration_sha256": "0c94dba619aed547f552227cff01840658fa57427be2a096d136f219d989ca8f",
     "successor_requires_all_artifact_members_sha256_before_equilibrium": true
   },
-  "scope": "Continue the 6 accepted stable states on their original material grid. Enable the native phase tangent as a local initial prediction with both original-grid merits recorded. Retain the original strict-zero rule and stability and stationarity checks."
+  "scope": "Resume immediately after the eighteen accepted native equilibria on the same sealed numerical source. Count at most 40 new accepted complete steps in the segment, with the same 15000-second boundary check, angle schedule, original quadrature, and stability rules."
 }
