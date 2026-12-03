@@ -101,7 +101,7 @@ class Taper:
         X,T,N,A,B=original(self.cap,self.u,height,1);self.X0=X[0];self.T0=T[0];self.E0=X[1]/self.cap.P
         self.N0=N[0];self.A0=A[0];self.B0=B[0];self.p0=self.cap.P;self.v0=self.cap.v
         self.Au=A[1];self.Bu=B[1]
-        self.state=np.zeros((18,n));self.times=[];self.jets=[];self.clocks=[]
+        self.state=np.zeros((16,n));self.times=[];self.jets=[];self.clocks=[]
         # The variables are (A-A0,B-B0,p-P,v-v0,T-T0,e-e0,N-N0)/delta and
         # (X-X0-delta*tau*T0)/delta^2. None of the tiny position differences is formed by subtraction.
         h=1/steps
@@ -116,7 +116,6 @@ class Taper:
         self.bpoly=BPoly.from_derivatives(self.times,self.jets)
         self.P=self.p0+delta*self.state[2,0];self.v=self.v0+delta*self.state[3,0]
         self.glast=self.jets[-1,0];self.tlast=self.jets[-1,1];self.blast=fourier(self.state[1])
-        self.vf= self.v0+delta*self.state[3,0]
 
     def rhs(self,tau,s):
         dg=self.delta
