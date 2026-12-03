@@ -1,6 +1,6 @@
 # R268. Support bounds and second fundamental form of the marked 988d radial development
 
-**Proved.** On the entire 626-cell R261 spatial annulus of the shared 988d curve, the upward unit normal satisfies $n_z>.99674346$, the support function about the common laboratory origin satisfies $X\cdot n>1.18667470$, and $|X|<1.27795923$. The physical polar core at the same unique assigned trial placement has macro Cartesian Hessian below $.493480$ and macro principal curvatures below $.493499$. A separate explicit estimate below relates the curvature throughout the R261 annulus to the covariant Hessian of its original height. The numerical polar curvature bound concerns the core, not the wider R261 annulus.
+**Proved.** On the entire 626-cell R261 spatial annulus of the shared 988d curve, the upward unit normal satisfies $n_z>.99675631$, the support function about the common laboratory origin satisfies $X\cdot n>1.18677008$, and $|X|<1.27792200$. Its absolute principal curvatures are below $.58109485$. These are bounds on the entire original annulus, obtained by the cellwise calculation below. The physical polar core at the same unique assigned trial placement has macro Cartesian Hessian below $.493480$ and macro principal curvatures below $.493499$.
 
 ## Fixed physical placement and support of the whole annulus
 
@@ -58,3 +58,82 @@ $$
       {1-\varepsilon}.
 $$
 Here the Hessian norm is the supremum of the spectral norm. The proof uses only continuous second derivatives of the actual spatial map. `joint_radial_spatial_geometry.cjs` encloses that remaining finite Hessian directly from the exact 626-cell jets by radial Bernstein conversion of the three covariant Hessian numerators; it also recomputes an independent gradient, support and radius bound.
+
+## Completed full 626-cell Hessian enclosure
+
+The saved field was recovered with exactly the same jet SHA above; the
+[signed-zero recovery audit](../notes/988d-recovery-signed-zero-identity.md)
+records why its unsaved JavaScript object's different byte hash does not
+change any nonzero field word. The calculation in this section consumes
+the saved original field, the original raw file
+`9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7`,
+and the original annular metric controls
+`acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5`.
+
+On each of the 626 original closed radial cells, form the exact quintic
+Hermite coefficient polynomials \(z_k(r)\) from the two endpoint jets and
+the rational material endpoints. With \(p=rE'/2\), the three orthonormal
+covariant Hessian entries of one \(z_k\cos(2k\theta)\) contribution have
+radial coefficients
+\[
+ \frac{z_k''-p z_k'/(rE)}{E},\qquad
+ \frac{2k(rz_k'-z_k)}{r^2\sqrt E},\qquad
+ \frac{rz_k'/E-(2k)^2z_k}{r^2}.
+\]
+The middle entry multiplies a sine, up to sign. Use the exact original
+metric polynomial on the cell to enclose \(r,E,p\). Multiply and sum the
+quintic radial coefficients with these directed intervals, convert to
+Bernstein coefficients, and sum the largest absolute Bernstein bound
+over every one of the 97 angular modes. The rational divisions and square
+roots use outward integer bounds on the common \(2^{-240}\) grid. Thus
+all angles and every point of every closed cell are included; this is not
+a check of selected angles or radial sample points.
+
+The separate global absolute bounds for the three entries are respectively
+\[
+ .481456330,\qquad .074913097,\qquad .504175819.
+\]
+For the spectral bound, combine the two diagonal bounds and the
+off-diagonal bound **within each cell** before taking the maximum:
+\[
+ \|\nabla_g^2Z\|_{g,\infty}<.579088915.
+\]
+The maximum occurs in cell 0; taking unrelated global component maxima
+would merely give a weaker valid bound. The same polynomial pass gives
+\[
+ |\nabla_g Z|<.080478906,\qquad
+ 1.211910225<Z<1.250453301.
+\]
+The formula of the preceding section gives
+\[
+ \|v_\theta\|_\infty<1.589064\,10^{-8},\quad
+ e_m<3.325206\,10^{-10},\quad e_a<8.914341\,10^{-7},\quad
+ \max_i|\kappa_i|<.58109485.
+\]
+Apply the same support formula with this sharper gradient bound and the
+unrounded directed height bounds. It gives
+\[
+ n_z>.99675631,\qquad X\cdot n>1.18677008,\qquad |X|<1.27792200.
+\]
+The rounded height display alone is not substituted for the directed
+values in this last evaluation. The earlier looser support estimates
+remain valid.
+
+The source
+[joint_radial_spatial_geometry.cjs](../scripts/resume_980f70e5/joint_radial_spatial_geometry.cjs)
+has SHA-256
+`0787c56e59265d510498ec812c4b27612abd2628f537308251b36fe21fdc3e3f`;
+the complete small JSON result, including its final newline, has SHA-256
+`682bfc0538788d0b8759cb866a650f8d9e70174283e236495c80d24dc524198b`.
+Diagnostic decimal readouts of the directed endpoints are
+\(H=.5790889147979934\),
+\(K=.5810948438270972\),
+\(n_z=.9967563121629255\),
+support \(1.186770086467037\), and radius \(1.2779219955365098\).
+Large field arrays remain generated execution artifacts.
+
+~~~sh
+node joint_radial_spatial_geometry.cjs 626.json \
+  parameters/keep-shared-cap/raw-100.json \
+  parameters/null-original-returns/keep/annulus-final.json inner-geometry.json
+~~~
