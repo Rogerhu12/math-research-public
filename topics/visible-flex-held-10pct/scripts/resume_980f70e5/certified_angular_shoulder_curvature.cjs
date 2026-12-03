@@ -32,6 +32,10 @@ function originalConstants(z){
  }
  return {rmin,rmax,nmin,jmin,L,T,eeu,evu,angular_boxes:boxes,local};
 }
+function symmetricSpectralUpper(a,b,c){
+ if([a,b,c].some(x=>typeof x!=='bigint'||x<0n))throw Error('Nonnegative symmetric entry bounds required');
+ return (a+c+p.normUp([a-c,2n*b])+1n)/2n;
+}
 function curvatureUpper(z){
  const {r,rp,M,N,e,v,vx,A,B,Bu,constants}=z,{rmin,rmax,angular_boxes:boxes,local}=constants;
  if([A,B,Bu].some(x=>typeof x!=='bigint'||x<0n)||local.length!==boxes)throw Error('Invalid global posterior state');
@@ -50,9 +54,9 @@ function curvatureUpper(z){
   const nra=div(absRange(nbox[i])+up(rmax,A),rmin),Qu=div(absRange(qxbox[i]),jmin)+Bu,Su=div(absRange(sxbox[i]),jmin)+Bu;
   const k11=L,k12=div(su+up(Pmax,L),hmin);
   const k22=div(nra,hmin)+div(up(Pmax,su),h2)+div(up(Vmax,Su)+up(Smax,Qu),h3)+div(up(up(Pmax,Pmax),L),h2);
-  principal=max(principal,max(k11,k22)+k12);lowest=lowest===null?hmin:min(lowest,hmin);
+  principal=max(principal,symmetricSpectralUpper(k11,k12,k22));lowest=lowest===null?hmin:min(lowest,hmin);
   K11=max(K11,k11);K12=max(K12,k12);K22=max(K22,k22);
  }
  return {principal_curvature_upper:principal,k11:K11,k12:K12,k22:K22,hmin:lowest,angular_boxes:boxes};
 }
-module.exports={originalConstants,curvatureUpper};
+module.exports={originalConstants,curvatureUpper,symmetricSpectralUpper};
