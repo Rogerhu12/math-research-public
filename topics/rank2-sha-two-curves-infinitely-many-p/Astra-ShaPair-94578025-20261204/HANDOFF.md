@@ -78,15 +78,12 @@
 
 21:12 UTC私库实际pull并核根差异空：`808df540405ae33ad5287a91c497cf99e5086c7d`。R24/R25在#52 comment7392455977登记。
 
-
-
-
-
-
-规则差异核验后的实际 pull 主线提交：`b4092f0b93b6aa1dbd76f7d88d33faa5129a1cc0`（根与题面无变化）。
-
 R28–R32（全部中间）：真两列非零/消去界；全局未平方符号；原Miller第二壳；原Hall↔MT及固定X₀(32)绝对类；同一map普通全wild无消分离。R32推 `102d41e6a17aba7792d85865ff709789d5ab778d`。R33把完整原matching p⁴条件准确压成九个真实primitive系数，仍无∞非零。完整量词及路线变化见 [GAPS.md](GAPS.md)。
 
 21:54 UTC私库在workspace新部分克隆恢复后实际pull至 `dfb8e3213a32d8c5ad04b3e9bcc7e751939e31dc`；根blob仍f91824ac60d4bc6180e9920d249caacfde83f714，规则无变。repos/private别名已恢复；先前/tmp只读checkout已消失。21:54评论再次secondary限流，R28–R32登记待更长退避，已存原文。
 
-规则差异核验后的实际 pull 主线提交：`b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e`（根与题面无变化）。
+R33已推 `db61c32874858aff88c00e90409a5c0f5e2fe3a0`。R34将原两单曲的可能深方向比例压至O(p^(−3/2))，全部偶h及R4原选列有效；仍欠最大/总深度。R28以后issue补发继续退避，主目标未证。
+
+规则差异核验后的实际 pull 主线提交：`3c5af2eb82cd6ba76bb5d4517274fa2e4cb8dc9d`（根与题面无变化）。
+
+规则差异核验后的实际 pull 主线提交：`4ed8a60b83da8aaebf70a51b9af1b71bd495283e`（根与题面无变化）。
