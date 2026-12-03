@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1095（已证明）**：[一个原除点域的普通类群恢复所有较浅 usual 截断](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md)。在 K_N=Q(i)(E[p^N]) 的 ordinary class group 取完整 ψ_N coinvariant C_N，保留 wild 群不除其阶。若 u_j 为其长度≥j 的因子数，则同一精度的原 usual 因子数精确为 2⌈u_j/2⌉；局部像每步只加0或1，parity唯一补足。某N的u_N≤2 ⇔ 原 whole Ш[p∞]有限，成功即恢复全部非零有限因子。无需高权值或辅助导子，跨 p 的成功精度仍欠。
+
 - **R1094（已证明）**：[原椭圆单位首个非零平方自由步数与真实重复矩障碍](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md)。指定 raw 系统在任意深度允许时的最小辅助素数数恰 usual 余秩−1，残差层恰 strict Sel_p 维数；高权全 Smith 因子逐步互反提供真实非零类，所有辅助可取有理惰素且后者分裂全部前射线。若原 Ш 可除余秩恰2，存在真实非零三素类，恰给 J₂λD_tD_u 的非零下降缺陷。增加矩阶不能免费越过；未给所需跨 p 余秩上界。
 
 - **R1093（已证明）**：[原相对椭圆单位的精确指数与类群长度](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md)。对每个充分大惰性 p，一族相对密度至少1−3/p 的原辅助 ℓ 上，norm-one 增广商就是精确 χ 的一维 capitulation 群。原标记单位生成全部相对 smoothed 单位；其 π 指数 s 精确等于 len_B((σ−1)Cl(KH_p)_χ)，该模最小生成元数 h−1，h=dim Cl(K)_χ/p。证明用最大整环 SSC 的半单限制及真实 arch 整格因子抵消，无 split μ 假设。原二阶矩非零恰 s≤1；尚无跨 p 长度上界。

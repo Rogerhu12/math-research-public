@@ -69,3 +69,7 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 高矩的真实停止项
 
 [R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md) 在原 raw 椭圆单位系统中证明首个非零平方自由步数为 usual 余秩减一，残差层为 strict Sel_p 维数。若原 Ш 可除余秩恰2，真实三素导数非零，成为 J₂λD_tD_u 在 λ 的下降缺陷。故 R1091 的二阶论证不能靠形式迭代自动杀整个可除部分；必须改变实际输入或证明横向的低步数非零。
+
+## 直接从原除点域普通类群读取
+
+[R1095](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md) 在一个固定 K_N 的完整 ψ_N coinvariant C_N 中读所有 j≤N；u_j 加上唯一可能的局部0/1位后，由p-parity精确得到 usual 因子数2⌈u_j/2⌉。原全初级群有限当且仅当某N有u_N≤2；可允许任意有限非零Ш。这将跨素数输入改为原 ordinary class group 的指定wild coinvariant，尚未证明任意界外存在成功的(p,N)。

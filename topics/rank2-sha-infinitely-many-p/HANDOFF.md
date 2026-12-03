@@ -12,12 +12,14 @@
 
 1. 原 full-m 椭圆单位路线：R1090 的指定代数整数已降到除点域；R1091 的二阶矩进一步给该域射线理想类 x_ℓ 的同素指数界。R1092 又将两个坐标收成一个，并允许固定 m 改变 ℓ。现在证明该指定类的非零素支撑无界，或相对单位在两个连续增广商中非零；不能以目标空间非零替代指定向量。
 2. CM 超奇异路线：R1086 已证明所有无进位高权读数共用一个首位，不能当独立试验；保留原真实低阶矩和全局高度预算，寻找付得起横向非零的输入。
-3. 通常 Selmer 路线：继续同一 full-m 源、二阶有限–奇异比较与射线理想的 Artin 读数；不同研究素数可共用辅助导子，尚无无界支撑证明。
+3. 通常 Selmer 路线：R1095 转向原除点域 ordinary class-group coinvariant 的全层因子数；并接续 E389 原反向纯轴的全部 p^m 整点格与真实点范数，先付旧行校准及所有地方条件。不同导子有限深结论不外推固定导子无限深。
 4. 专职全局代理持续核对目标、兄弟课题和原始文献；两个局部代理研究原单位格与通常群。模型均按根规则使用 Astra ultra。
 
 前会话报告的固定曲线 $E_{137}:y^2=x^3-137^2x$、$E_{219}$ 与 $389a1$ 的具体前沿、式子、来源均在接手快照。引用未公认来源必须补足本仓库证明。
 
 ## 本次新结论
+
+- [R1095](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md)：原 K_N=I(E[p^N]) 的普通类群之 ψ_N coinvariant C_N，在同一N恢复全部较浅 usual 截断，t_j=2⌈u_j/2⌉。某N的u_N≤2恰whole Ш有限，并恢复整群；保wild coinvariant，不需高权或辅助导子。继续找跨p的因子数上界。
 
 - [R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md)：原 raw 系统的最小非零平方自由步数为 usual 余秩−1，残差层为 strict Sel_p 维数，且真实有理惰辅助实现。原Div余秩2时真实三素类阻止所需重复矩下降；不能无限迭代二阶证明。
 
@@ -45,7 +47,7 @@
 两库部分克隆；真实终端 git 已恢复。本次 18:28 UTC 附近执行端 502 已重试恢复；18:58 UTC 工作区写满后，将本会话两检出搬至 /dev/shm/rank2-e59f2d70 并保留原路径符号链接，核 HEAD 与工作区清洁，恢复写入。没有删除其他工作或已提交资料。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：60d98dbdb64906e943ecb074b741bfa554d8f382；真实 pull：2026-12-03 19:09:22 UTC。
+公开已读：56315ad64664061e6aa2d54ec7303368d3da1b13；真实 pull：2026-12-03 19:12:19 UTC。
 私库已读：4901a468f8cf7646f52e4d2ce5f70792ca672b87；真实 pull：2026-12-03 18:51:34 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

@@ -237,3 +237,5 @@
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1093 证明真实一维 capitulation 商、相对类群首商及原单位精确指数。根亲核 Johnston–Nickel §4.4(iv) 无惰素限制、Prop4.1(i) 半单限制，Oukhaba r_m=w_m f_m 及12f_m消去，Bullach–Hofer 有限层 H¹ 正合列；arch W[G]→W⊕B 的 p 与基域投影 p 精确抵消。加入原二阶算子 s≤1 的同单位比较。私库18:51:34 UTC真pull、两README无变化、QUEUE仍本会话进行中。
 
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1094 完整核原 raw 最小非零平方自由度：各高权严格有限因子逐次选择精确阶α_j、消去全部旧辅助行，以真实singular阶差累加并降回原权。给原Div余秩2时的真实三素下降缺陷；未把抽象primitive系统替代具名单位。18:58 UTC磁盘写满，已迁移本会话两clone并保留原路径、核HEAD和清洁状态，继续写入推送。修open中旧换行误写的nmid。
+
+- 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1095 给原 p^N 除点域 ordinary class group 的全层恢复。核中心−1消全Δ_N高阶cohomology而不除p群阶、唯一p素位类固定迫strict、局部像嵌套且pI_j⊂I_(j−1)，每步0/1再由偶性唯一补出usual所有Smith层。成功精度u_N≤2严格等价whole有限，非仅有限quotient。来源亲核Rubin §6；跨p上界继续。
