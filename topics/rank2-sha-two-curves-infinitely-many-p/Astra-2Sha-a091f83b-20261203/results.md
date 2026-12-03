@@ -55,3 +55,5 @@
 - [R22：横截theta分支及原普通投影](results/R22-transverse-theta-branches-and-the-original-ordinary-projection.md)：T5、T11、Up给四CM枝及去p Hecke像，二三阶在各枝独立；真实非零权一切向量的原f投影为零，两Gaussian枝的完整投影互为参数反演。全部原坏点测试、Katz角色及权一插值已核，未给通常Sha上界。
 
 - [R23：原双源配对的真实首圆分法向](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)：证明整条反圆分轴恒零；给真实两源signed坐标的首法向式及r≤5系数的单一严格LT/Hasse读数，完整核CRT误差与原T算子。尚无指定系数的无穷非消失。
+
+- [R24：原Robert除点值的统一Kummer独立性](results/R24-uniform-kummer-independence-of-the-original-robert-values-at-division-points.md)：任意固定个数独立函数的实际值对所有大惰p及所有深度在F^ab×/p^h独立，含两原R及i旋转；每个R的非零标量tame角色数至少floor(log p/(4loglog p))。高度/惯性轨道证明不选择原ω/ω^p，未推出通常Sha有限性。

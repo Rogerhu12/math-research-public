@@ -188,3 +188,7 @@ $$
 [R22](results/R22-transverse-theta-branches-and-the-original-ordinary-projection.md)补齐同一不规则权一h的四CM枝：T5和T11分别检测K与k′，原Up补出缺的一阶方向。去p Hecke像只有共同常数及一个一阶和的关系，二三阶独立。原两Gaussian分支的f投影严格互为Y↔Y⁻¹，阶至少二；一个实际非零的q级数切向量被同一f投影消去。这不强迫单支偶性或三阶消失，也不把Katz有限阶Artin简单零换成原椭圆因子的零阶上界。Hsieh§3.7及Cor3.13的经典权一插值域已逐字核对；2处超出原sf/c1≤1的测试使用R18已展开的c1=2证明。
 
 [R23](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)用实际两系数扭曲和BKO符号线正交，证P|ac=0。Q=(P/C)|ac=B137·ι(A219)−A137·ι(B219)中A是原Rubin元素，B是实际反号坐标的圆分导数；两类不能只用A代替。各B的阶≥s_d−2、各A的阶≥s_d，所以同时无限迫ord Q≥6。原K、B核在严格w的唯一主部及CRT误差给r≤5的精确Hasse单系数；这仍保留全部相消问题。
+
+## 原除点值的统一全局高度约束
+
+[R24](results/R24-uniform-kummer-independence-of-the-original-robert-values-at-division-points.md)证明：固定r个乘法独立mod常数的F(E1)函数，对全部大惰p、任意精确p^n点P和prime-to-p扭点S，其值在F^ab×/p^h对全部h独立。F=Q(i,√137,√219)固定，AZ Theorem1.2可取c_F=3^−86；Minkowski给系数O(p^(1−1/r))的真非零modp关系，高度迫其p次根为根单位，而μ_{p+1}在同一纤维给p+1点，超过乘积函数次数。原四函数R137、i*R137、R219、i*R219支撑不交，直接适用。取m_j=1+2·137·219j的原pullback还给增长的非零标量tame角色数。它不挑原完整Δ上的ω/ω^p；原坏条件到固定r关系、或控制随p增长的投影系数仍未证明。

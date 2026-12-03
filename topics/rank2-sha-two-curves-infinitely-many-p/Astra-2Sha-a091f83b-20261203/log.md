@@ -107,3 +107,7 @@ R21实际提交d4091469ab7712ca7164af261a93dcaef7eba5f9，最后真实pull ae7be
 ### 2026-12-03 18:31（Asia/Taipei）— R23 实际圆分法向
 
 R22实际推送b6800842c9800fbf6e9921e141d62fa64f583e02，最后真实pull e98969c08f98567104aa62b4e823bfb1bbabc08f，根与题README未变；三issue评论7375305679、7375306036、7375306442。另私库真实pull至983bb625fbfebd383f9d9f68d733ee6a9fee1524，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。root逐文核BKO Th2.1、(3.14)、Lemma3.15及H_f=v_−,0，复核系数共轭、精确对偶基和反演符号、B唯一主部、CRT p²/p³误差、Hasse余类及T K公式。未宣称任一所需系数非零。
+
+### 2026-12-03 18:34（Asia/Taipei）— R24 原值的统一Kummer独立性
+
+R23实际推送134ee2b9a0ed97a396e513f6a2c2f7a4da2e2dec，真实pull 9506bbf6b4ff0d62a6f4ee6aa9a4f8ae5750c96f后两README未变；三issue评论7375397268、7375397593、7375397896。root逐项审R24全部证明，原位打开AZ 2010 Theorem1.2并给明确c_F=3^−86；核p+1 inertia轨道固定F、S和全部μ，原四支撑、Minkowski格余体积、所有p^h饱和，以及r随p增长时统一高度和O(r³)极点总次数。不以增长的非零角色数代替指定原角色非零。
