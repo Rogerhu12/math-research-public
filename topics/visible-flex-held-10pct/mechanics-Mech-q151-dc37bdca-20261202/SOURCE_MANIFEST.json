@@ -755,6 +755,190 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "progress56_actual_receptions": {
+      "batch": 50,
+      "receptions": {
+        "results/contact_F15_30deg_K24_M20_received_4f20805d.json": {
+          "sha256": "615b6bb03e338c729a0719c461a878b0a6a9365cd40495e16bb7619ffdbff407",
+          "source": {
+            "run": "47151843517",
+            "case": "contact-F15-outgoing30-K24-M16-to-M20",
+            "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+            "job": 144415217844,
+            "worker_sha256": "b888439e4fc431e95efe87cbe4a044bd6bf81ea4fa40d3818f154467496ea16d",
+            "official_sha256": "0e525b50ca755865a2fe0a22f811e7ded9e0144c4885d7a32657ba495bcc1def",
+            "summary_sha256": "be91fb549fe6bbc7b83905e42e13cd2de87749a20f7e5b837534fbefc1713371",
+            "detailed_sha256": "af78861290a91516a2222c0b414bc5de8178c9eddf00b2497bb218f73b5d9899",
+            "plan_sha256": "518422209db950e436cf50e0d8f799ffc0e899c5642081fe87c8a5df2c98d630",
+            "artifact_id": 15755491846,
+            "zip_bytes": 108259569,
+            "zip_sha256": "6244e9ecd2c6ccd2c2737e7aa8795f59b8507f53dc1b579711ea1b4d22e697a1"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_fold_a45_original48_actual_K65_received_4f20805d.json": {
+          "sha256": "31ac75160243d64eff751a227f5f2024312d0afc28d02cfa1c69f46c96291621",
+          "source": {
+            "path": "results/runs/47149935428/extension-1-fold-source-a45-original-48ring-K49-to-K65-G3-G5",
+            "run": "47149935428",
+            "job": 144408446811,
+            "case": "fold-source-a45-original-48ring-K49-to-K65-G3-G5",
+            "artifact": 15756336217,
+            "archive_bytes": 140582597,
+            "archive_sha256": "b85afade70625abb4bdd14da6220defa0b83b07531229dcdcf98574b9ba284e7",
+            "manifest_sha256": "131ed6826b08453bf6a147f0e5b17310dac25fd045cc8cf5164475d25015f4ac",
+            "report": "rule_pair.json",
+            "report_sha256": "a4e33d8f888362c0033f204bc4c0bfb2ec882256c29f62a589daed0ce08f0014",
+            "producer": "a501e9c68dbce889a10ad1119beec817c00ce730",
+            "script_sha256": "e49f13a37fa83a60e40e5148086e26793a7e90918772f38e14c69713fbc99c45"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/contact_H080_compliant_K20_at_270_received_4f20805d.json": {
+          "sha256": "246a2caf16c43bf1cd86de2fb44c594a987911a70c44a48a32fbd69da283ebaf",
+          "source": {
+            "run": "47161130215",
+            "case": "contact-H080-compliant-free-270-K16-to-K20",
+            "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+            "job": 144448674146,
+            "official_sha256": "c1c75c7ed19fb9c1a5e7aca23644eb2f3e3eededb18eef99b93c5a78e6e94a1c",
+            "worker_sha256": "d4a047bdff1b9144422e0a8c5d058104cfd4914dfdd6cef71bdc911acc5273c1",
+            "summary_sha256": "6d27e363b3f40c2c2bf04db15365eb44bfc953be038945a30cb3b1591503bb94",
+            "detailed_sha256": "5dfacff8490f930bdd62629596a3bedf298f67f872b18f73460f6a1f0003931f",
+            "parent_plan_sha256": "05a2646c2ed154555112fa315de95984a7b4427318509ba25ad6971f0fd18bf4",
+            "archive_id": 15755728094,
+            "archive_bytes": 14190614,
+            "archive_sha256": "212f91e1dab66cddf21b819fd86b2c206a572a14e6275d1fe11f71e28c0b4ff9"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d.json": {
+          "sha256": "f8beb2246607414c0f041f5a241f15edb47926a3ee03c984b10780371a440293",
+          "source": {
+            "producer": "47156224346/1/D150-L2-actual-amplitude-five-angles-i1-to3/15757740124/7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+            "job": 144430973896,
+            "archive_bytes": 1321547,
+            "source_sha": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+            "script_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+            "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+            "summary_sha256": "c016c609cac46f80808ab73497dcf39ad965d5ab6d895225d383e45406de6d01",
+            "physical_plan": "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+            "physical_plan_sha256": "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+            "result_basename": "free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d"
+          },
+          "raw_arrays_reopened_here": false
+        },
+        "results/free_shell_a90_K65_local_barrier_thickness_slope_4f20805d.json": {
+          "sha256": "770ae62158bd35ef2210cad422776f287c87220b8485c950341bd3b7390f019e",
+          "source": {
+            "lower_saddle_and_well": {
+              "run": 47125504537,
+              "job": 144320752196,
+              "artifact": 15748130120,
+              "ZIP_sha256": "10c25eac87a7df6f40097d9d8fc3db7c7ec40195501d5b8f17c1ec5b6cdc4551",
+              "producer_commit": "adb672e833a100ee6672804b694cc7bc2d9abcb7",
+              "signed_member": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/source_side.json",
+              "member_sha256": "70ce3d85cbc2d8e8f3f65934a3d51ba6f74875bf212afc13c913a503fc98975d",
+              "member_bytes": 19573,
+              "source_contract_path": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/side_contract.json",
+              "source_contract_sha256": "d8c268e25161456ba4fd9c442bcbe2e96a4a7dc83c931c12faaa3fc7192f7fe8",
+              "physics_script": "scripts/fold_K65_actual_side_brackets_4f20805d.py",
+              "physics_script_sha256": "e14de5e9559abc7ae8983f4ad132dc6e9d272a5556ac5f45c453a83dbf6f52b9",
+              "physics_plan": "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+              "physics_plan_sha256": "126a157b190977b01d1066fcf66c7cd46fbb9613ff5d4b7a20cc4c6a8e8521b2"
+            },
+            "prescribed_isometric_family": {
+              "run": 46709564962,
+              "producer_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+              "native_angular_points": 512,
+              "gauss_order": 4,
+              "accepted_summary": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+              "summary_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+              "reference_thickness_mm": 0.6,
+              "field": "models.q151.bending_max_J",
+              "value_J": 0.168745121242193
+            },
+            "signed_center_and_side_reception": {
+              "path": "results/free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json",
+              "sha256": "c81497f1bc186b671c73b462fe5669dbe9d940d073bd494cf6623002ad5b1466",
+              "reception_commit": "d97d2eaf17e1f32c5b954887cb5d1697ea4ba945"
+            }
+          },
+          "raw_arrays_reopened_here": false
+        }
+      },
+      "new_equilibria_in_reducers": 0,
+      "hand30_actual_M20_force_N": 2.289628208788444,
+      "hand30_actual_M20_torque_Nm": 0.05038473534482182,
+      "hand30_force_torque_M_axes_passed": true,
+      "hand30_remaining_M_axes": [
+        "membrane_energy",
+        "middle_strain",
+        "exterior_strain",
+        "interior_strain"
+      ],
+      "H080_actual_K20_force_N": 9.816245963101316,
+      "H080_actual_K20_amplitude_ratio": 0.0932885559792903,
+      "H080_positive_current_finite_spectrum": true,
+      "H080_remaining_K_axes": [
+        "amplitude",
+        "membrane_energy",
+        "middle_strain",
+        "exterior_strain",
+        "finger_energy"
+      ],
+      "a45_K65_h_mm": 0.019170469367399252,
+      "a45_same_ring_h_relative_difference": 0.01397698094,
+      "a45_meridian_axis_passed": true,
+      "a45_real_sides_not_yet_returned": true,
+      "D150_new_actual_positive_source_points": 15,
+      "D150_spatial_or_complete_spectrum_qualified": false
+    },
+    "batch50_actual_successors": {
+      "request": "parameters/extension_jobs_4f20805d_batch50.json",
+      "request_sha256": "a6138ea9a947a91b87abb7104235bd55b0e89c4c7aaa16158354b272e9b34a06",
+      "jobs": [
+        "contact-F15-outgoing30-K24-M20-to-M24",
+        "contact-H080-compliant-free-270-K20-to-K24",
+        "fold-a45-original48-actual-K65-lower-one-percent",
+        "fold-a45-original48-actual-K65-upper-one-percent",
+        "D150-L2-actual-positive-i4-to23-a0-a30-a45",
+        "D150-L2-actual-positive-i4-to23-a60-a90"
+      ],
+      "D_new_points_by_job": [
+        60,
+        40
+      ],
+      "D_original_unoptimized_jobs_dispatched": false,
+      "D_two_parent_predictors_are_initial_conditions_only": true,
+      "H080_cross_control_reader_new_Koiter_integrations": 0,
+      "H080_cross_control_reader_moved_x_inherits_spectrum": false,
+      "no_unreturned_job_claimed_as_qualified": true
+    },
+    "Q4_local_barrier_thickness_slope": {
+      "receipt": "results/free_shell_a90_K65_local_barrier_thickness_slope_4f20805d.json",
+      "receipt_sha256": "770ae62158bd35ef2210cad422776f287c87220b8485c950341bd3b7390f019e",
+      "h_mm": 0.014594879706638782,
+      "barrier_ratio": 0.00031349291312065327,
+      "ratio_local_slope_per_mm": -3.222604640856048,
+      "energy_local_slope_J_per_mm": -7.670328158806064e-06,
+      "new_integrals": 0,
+      "strict_derivative_error_bound": false,
+      "common_h_adjacent_space_qualified": false,
+      "thin_limit_power_law_measured": false
+    },
+    "batch50_rules_and_execution": {
+      "README_checked_UTC": "2026-12-03 17:26:30",
+      "public_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "next_README_check_UTC": "2026-12-03 18:26",
+      "executor_retry_UTC": "2026-12-03 17:57:20",
+      "executor_available": false,
+      "next_executor_retry_UTC": "2026-12-03 18:27",
+      "API_is_git_pull": false,
+      "ordinary_UTF8_under_100000_bytes": true,
+      "REPORT_sections_1_to_10_and_11_7_preserved": true
+    },
     "progress55_actual_receptions": {
       "batch": 49,
       "new_equilibria_in_receivers": 0,
