@@ -396,3 +396,5 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R70：真实 Kronecker 核、Gaussian 对称及有限非零矩阵](results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md)。已证明。从原留数定义完整推出实际 sigma 核、绝对收敛 Fourier 锥和正确 dyadic 对称；可分离清极给连续方子式的复上界。普遍向量扩张的紧化曲面及切触界给明确 O_d(n) 列截断的满行秩，故每 n 的指定矩形 Gram 严格为正。两类矩阵结论不混用。
+
+- **已证明，R69整性补充**：[原raw Kronecker数组在全部良素处整](results/R69-supplement-integrality-of-the-original-raw-kronecker-array-at-all-good-primes.md)。KS torsion class与BK展开给全部ordinary/inert良素整性；反对称使去平滑因子恒为单位，固定坏位只损O(k+l)，O(n)指标minor全球有限位代价O(n²)。不含额外Smith增益。

@@ -31,19 +31,16 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | 结果 | 已付内容 |
 |---|---|
 | R70 | 原S的真实Kronecker/sigma核、Gaussian对称、连续方子式复上界已付；固定O_d(n)列矩形满行秩并给正Gram。未把任意非零minor当享有连续det的同一上界 |
-| R69 | 显式对称整测度的中央整支恒零而全moment determinant恰取双Kummer基线；仅bounded+symmetry+central I⁴无额外Smith增益。原Kronecker关系仍须另用 |
+| R69及整性补充 | 显式对称整测度的中央整支恒零而全moment determinant恰取双Kummer基线；仅bounded+symmetry+central I⁴无额外Smith增益。原raw S在全部良素（含inert）整，余有限处线性极界；真实跨角额外增益仍缺 |
 | R67共同800 | 两原K均为同一A:y²=x³−5x上指定torsion投影的第二读数；全Gauss finite vector/相邻因子/相位已付，reference685/1095导数有有理证书。不同χ尚无强迫共同非零关系 |
 | R68及补充 | 原全h ordinary C_h为固定tame留数数组七项，division kernel全消。真实双Euler/Weil帧识为原二维矩；全I^(2+δ)迫每个原(k,l)网格项含p^((2+δ)h)，含l=0轴；未获水平上界 |
 | R67及补充 | 同一adjacent L-factor的两实际elliptic periods精确恢复原中央平方比；GZ给numerator挠、reference非挠。原marked Tp使J*分子=0、参考≠0；两次径向留数给(M cθ I*/a₀)²=c_e²(K*/J*)² |
 | R66及补充 | 同一固定V=H¹(O(−D))、原ε和两η给b^(3(p+1))κ_b；fixed surface上的真projective Frob/tautological比值全H²推前=−A_p。moving惯性显式，仍为weighted map |
 | R33/R37/R40 | 原signed整元逐权为原中央平方；全marked盘、完整moving迹=M I*、W(0)=−I*和δ²可解性准确保留。usual无限使参考非零时v_p R_(jM)≥2(1+v_pj) |
 | R38/R51/R57 | 原全even壳log跨层独立；同一relative divisor有两原E的非挠椭圆商，2处K(4)/K(8)与flat sign已核，但测试微分不同 |
-| R39/R41/R42 | 真权二测试、crossed p-new微分和geometric Cartan相对lift已付；smooth核及原端点差异仍保留 |
 | R43/R44/R47/R53 | 固定13 Gaussian角的tame满阶并集≫x/log²x；原反差分moving迹精确读I*。κ大素分母主项已付，小素factorial负项阻止旧高度论证；无有限秩有理q-difference系统 |
-| R45/R50 | 真CM Hida导数even抵消，三boundary读回I*；ordinary完整p-root迹和全ray(Tp−a_p)读回同一K′ |
 | R49/R52/R54/R56/R60 | 原ST整测度、signed平方、固定正theta的单位log矩与两CM branch精确。全柱非零/全深单位未给中央斜率；全ordinary p的原bad只控j=1及对置−1，平均估价不足 |
 | R55/R58 | 真非零oldvector及正theta差分可使原中央全零；完整tame Π由Gaussian角平移生成，规范a(V)给I*_V=a(V)I*、K′_V=a(V)K′，仍需a(V)≠0的真非零输入 |
-| R59及补充 | 原F乘Eis有两原E非零固定投影；原Cartier内显式有理primitive及两余项、四jet变标均精确。可升投影微分O零阶而点仍非挠；quotient不自动属原Π |
 | R61及补充 | 原even cone全部非零；whole sphere充分深的全部最高角色注入，Pila+四Gaussian图逐tame排零，完整壳跨层独立；仍不评价I* |
 | R62及全h | 同原反圆分Robert乘积D_h局部为p^h幂恰h≤2v_pKθ′，首次检测2v+1；首digit单位推出usual主部零。无穷检测未证 |
 | R63 | 真Gauss–Manin与Hasse水平列上的relative p曲率非零，两原行全Hasse残数rank2；不能替代原中心取值 |
@@ -63,7 +60,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 - 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：281a09e32bd133ae930fec7258b6e5a67c8a0993；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
+- 20:11–20:49及23:18起执行端中断，按根8/17用API逐篇发表小文本；保留最新main父节点、拒绝非快进，不冒称pull。最新API读取main：7f035a1fc24e33c055ef054f6f5c5bee353b9d91。恢复后取回并实际pull。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
 
