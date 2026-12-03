@@ -5,6 +5,7 @@ Every retained outlet includes its complete circle of position, frame and shape 
 The numerical histories are intended as the lower end of the subsequent mixed cap.
 """
 import hashlib
+from collections import deque
 import numpy as np
 from numpy.polynomial.legendre import leggauss
 from scipy.signal import resample
@@ -155,6 +156,34 @@ def rim_read(t, y, u, kappa):
                 min_n=float(np.min(n)),max_n=float(np.max(n)),constant_sectors=plateaus)
 
 
+def physical_position_read(stack, dt):
+    """Independently differentiate the last nine actual RK positions at a one-sided outlet."""
+    X = stack[-1]
+    Xu = derivative(X)
+    Xuu = derivative(Xu)
+    reads = []
+    for stride in (1, 2):
+        Y = [stack[-1-i*stride] - X for i in range(5)]
+        h = stride*dt
+        Xt = (-48*Y[1]+36*Y[2]-16*Y[3]+3*Y[4])/(12*h)
+        Xtt = (-104*Y[1]+114*Y[2]-56*Y[3]+11*Y[4])/(12*h*h)
+        Xtu = derivative(Xt)
+        normal = np.cross(Xt, Xu)
+        J = np.linalg.norm(normal,axis=1)
+        if np.min(J) < .05:
+            raise ArithmeticError("The independently differentiated outlet position lost rank")
+        normal /= J[:,None]
+        def dot(a,b):
+            return np.einsum("ij,ij->i",a,b)
+        E,F,G = dot(Xt,Xt),dot(Xt,Xu),dot(Xu,Xu)
+        a,b,c = dot(normal,Xtt),dot(normal,Xtu),dot(normal,Xuu)
+        mean = (G*a-2*F*b+E*c)/(2*J*J)
+        kg = (a*c-b*b)/(J*J)
+        curv=abs(mean)+np.sqrt(np.maximum(0.,mean*mean-kg))
+        reads.append((E,F,G,normal,float(np.max(curv)),float(np.min(kg)),float(np.max(kg))))
+    return reads
+
+
 def develop(nangle, nominal_steps, order, keep_t, checkpoint):
     """One fixed initial geometry. Save the physical lower-end data before any upper fit."""
     if nangle % 8 or nangle < 128 or nominal_steps < 16 or not 0 < min(keep_t) <= max(keep_t) <= .5:
@@ -173,11 +202,12 @@ def develop(nangle, nominal_steps, order, keep_t, checkpoint):
     arrays = {}
     total = 0
     for lo, hi in zip(times[:-1],times[1:]):
-        count = max(1, int(np.ceil(nominal_steps*(hi-lo)/.5)))
+        count = max(8, int(np.ceil(nominal_steps*(hi-lo)/.5)))
         h = (hi-lo)/count
         # Intermediate paid work uses full actual area snapshots at the RK time mesh.
         # Its independent quadrature below is on smoothed negative shoulder data.
         rates=[]
+        positions=deque([state[:,12:15].copy()],maxlen=9)
         for j in range(count):
             t=lo+j*h
             if j == 0 or j % max(1,count//24)==0:
@@ -187,8 +217,13 @@ def develop(nangle, nominal_steps, order, keep_t, checkpoint):
             k3=rhs(t+h/2,state+h*k2/2)
             k4=rhs(t+h,state+h*k3)
             state += h*(k1+2*k2+2*k3+k4)/6
+            positions.append(state[:,12:15].copy())
         total+=count
         row=rim_read(hi,state,u,kappa)
+        row["fully_independent_position_jets"]=[]
+        p=profile(hi)[0]
+        for stride,(E,F,G,nn,curv,kglo,kghi) in zip((1,2),physical_position_read(list(positions),h)):
+            row["fully_independent_position_jets"].append(dict(radial_stride=stride,relative_Gram=[float(np.max(abs(E-1))),float(np.max(abs(F/p))),float(np.max(abs(G/p**2-1)))],principal_peak=curv,Gauss_interval=[kglo,kghi],normal_agreement=float(np.min(np.sum(nn*state[:,9:12],axis=1)))))
         rates.append((hi,row["work_rate"]))
         row["work_since_waist"] = row["B"]-rows[0]["B"]
         row["segment_work_minus_trapezoid"] = row["B"]-rows[-1]["B"]-float(np.trapezoid(
