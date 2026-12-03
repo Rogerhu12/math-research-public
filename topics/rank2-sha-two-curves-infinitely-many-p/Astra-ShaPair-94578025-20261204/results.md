@@ -75,3 +75,5 @@
 - **R28（已证明，中间结果）**：[两条原中央行的全部两列外积及消去上界](results/R28-all-true-central-two-column-minors-and-bounded-cancellation.md)。全部充分大的不同四倍数权之外积非零；在原惰素中央权 j(p+1),k(p+1) 额外消去至多 v_p(h^(p+1)−1)+v_p(j−k)，h为固定非挠Gaussian相位。R24同一双权外积的无条件p²与同时usual无限的p⁴下界均保留，未推出横向矛盾。
 
 - **R29（已证明，中间结果）**：[两原椭圆/theta读数的一个全局符号](results/R29-one-global-sign-for-the-original-elliptic-and-theta-roots.md)，含[原比值的局部analytic符号](results/R29-supplement-signed-original-ratios-on-local-weight-branches.md)。用真正非中央角的两套不同binomial与可比惰素CRT，把所有4倍权的平方恒等式提升成一个固定符号的Hadamard恒等式；原两secondary端点获得准确未平方比较。正则化迭代在carry-free权处选出真signed analytic germ，未给零阶统一上界或横向非消失。
+
+- **R30（已证明，中间结果）**：[原径向Miller正则单位的完整第二壳](results/R30-the-original-regular-miller-unit-at-the-second-shell.md)。归一H=(Z/X)/(1−Z^(p+1)/(p x_*))在第二壳还原为(1+λs^(p(p+1)))^−1，内喷射首非零项为−Z^(p²−1)；原log系数全k满足v_p(l_k)≥k+1−floor((k+1)/p)，k≡−1 mod p时准确饱和。保同一Φ及原secondary，未推出其非零。

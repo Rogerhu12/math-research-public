@@ -88,4 +88,6 @@ R26已推 `950f2ff324800f0d107f2d7799bfdfe8e8d3720d`，R27已推 `2e68c6d596fba4
 
 R28已推 `e8fd78dfa270c68b10a3340138f45b57851714cb`。R29证明两原elliptic/theta全权只有一个固定相对符号，精确未平方比较同一原secondary；局部signed branch用真正则化迭代选择。没有无穷非消失结论。
 
-规则差异核验后的实际 pull 主线提交：`9766de83aa5c7e88f19421d01ba08806fd3c8f7d`（根与题面无变化）。
+R29已推 `5b7ed8d5c1878b90d5fffdd226080ebad423e77f`。R30给同一径向正则单位的完整第二壳、log系数新全界和饱和类；不改变原K。R28以后issue评论待21:36 UTC secondary限流退避补发。
+
+规则差异核验后的实际 pull 主线提交：`26a2e290adbc9b1b4d03579fd1a06ee54e82bf70`（根与题面无变化）。

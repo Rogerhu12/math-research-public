@@ -75,3 +75,5 @@
 - 2026-12-04（台北）：远端核R27为2e68c6d596fba483a0a473a071cae0542637e935；R26/R27在#52 comment7392854146登记。R28根复核R6补的真实Q(i)相位、在137处非挠性、惰素共轭等距及LTE；仅注册新的所有大两列非零/消去界，R24的原两深度明确归引。
 
 - 2026-12-04（台北）：R28推e8fd78dfa270c68b10a3340138f45b57851714cb；21:约36 UTC评论受GitHub secondary rate limit，待退避补发。R29根全文读两原R23/R67平方比较和R27端点相位，核非中央primitive/theta的不同binomial、可比素数gcd4的固定h与BT尾、CRT同一特征零±1以及补零权；global独立复审无缺口。局部branch完整核有限正则化递推、单位圆一致余项、平方形式唯一性及正权有极primitive的残数消去。
+
+- 2026-12-04（台北）：R29推5b7ed8d5c1878b90d5fffdd226080ebad423e77f。R30根核原Φ/H0的精确H^M、实际Frobenius两行、边界形式Gauss valuation及Laurent域归约；先验证ph_p+pB_M消去，再验证q=p²−1内喷射和全L/π₂^q有理还原。尾界及k=pj+p−1饱和所需p幂逐项核清。21:约38 UTC终端短时502后已恢复，评论继续退避。
