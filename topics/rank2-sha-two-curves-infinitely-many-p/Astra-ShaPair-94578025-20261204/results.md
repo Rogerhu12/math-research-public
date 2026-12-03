@@ -11,3 +11,5 @@
 - **R4（已证明，中间结果）**：[原 Kronecker 行的 Wronskian 与二次全局余量](results/R4-original-wronskian-and-quadratic-global-excess-budget.md)。椭圆 Wronskian 的极点总度给最早独立列的指标总缺陷 O_d(n)，使同一个非零原子式的复界与普通素数主项相抵，只留下 O_d(n²) 的惰素及普通超额估值预算。未证明同时坏会超支。
 
   [R4 补充：同一个四倍数子式](results/R4-supplement-fourth-power-pivots-and-excess-budget.md)。联动旋转保留三角平移律，证明 R1/R2 的原四倍数子式亦具有线性总列缺陷和二次超额预算；给出固定 p 的 liminf/Fatou 接口，未填入未证的 bad 下界。
+
+- **R5（已证明，中间结果）**：[原惰素完整块及其精确秩](results/R5-inert-kronecker-block-and-its-exact-rank.md)。在全体充分大惰素处，原增广p²×p²块化为截断多项式环上节点函数的乘法，秩恰(p−1)²；删去补入的第0行后真正positive-row数组秩不变。该结论无条件，不把有限Smith窗口误作完整估值上界。
