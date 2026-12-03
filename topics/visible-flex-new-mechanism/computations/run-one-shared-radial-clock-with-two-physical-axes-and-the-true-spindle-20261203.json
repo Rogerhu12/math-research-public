@@ -1,0 +1,50 @@
+{
+  "identity": "One released radial clock, two physical mirror axes and the restored single spindle end",
+  "source_script": "scripts/r938_one_new_radial_material_from_two_physical_mirror_axes_and_the_registered_spindle.py",
+  "source_git_blob": "5c26639851cc9d9ae4600a96f079391a4b608cfa",
+  "dependency_blobs": {},
+  "parents": {
+    "positive": {
+      "run": 47023562656,
+      "job": 143970915730,
+      "artifact": 15681495004,
+      "bytes": 5835305,
+      "sha256": "6030affddf379405391ebab5592ec860fda4baf241165db7eb3fd088004a0bce",
+      "summary_bytes": 11099,
+      "summary_sha256": "783229d9b39573edde5054f626c057f51ab910ddab68a4193b4554a44a569526",
+      "files": [
+        {
+          "name": "true-outer-rim-256.npz",
+          "bytes": 70812,
+          "sha256": "95945586be660eec4e4ec7cd258a2ae3e4d96d88915df8f0e53119ced66caac9"
+        },
+        {
+          "name": "positive-ramp-256.npz",
+          "bytes": 3357158,
+          "sha256": "988b90308f9091515897a1b6dc228c87ce33065f9d13a08f162757156718f64a"
+        }
+      ]
+    }
+  },
+  "levels": [
+    {
+      "panels": 22,
+      "quadrature": 5,
+      "directions": 38,
+      "evaluations": 100
+    },
+    {
+      "panels": 39,
+      "quadrature": 7,
+      "directions": 72,
+      "evaluations": 70
+    },
+    {
+      "panels": 103,
+      "quadrature": 11,
+      "directions": 252,
+      "evaluations": 0
+    }
+  ],
+  "scope": "New common p with waist R=.31,b=.21, epsilon=.04, two true axis Gauss systems, common signed onset/angle/length and the registered sigma=.19 end. H and clock origin can translate; physical right end is not integrated again. Only one control path is fitted. All final controls frozen across the last validation. No closed-surface or whole-reach claim."
+}
