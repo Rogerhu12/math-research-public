@@ -728,7 +728,29 @@
         "center_travel_mm": 9.987480428135418,
         "inward_from_fitted_family_mm": 8.328323371749812
       }
-    ]
+    ],
+    "reference_definition": {
+      "quantity": "inward_from_fitted_family_mm",
+      "model_source": "scripts/contact_cycle_4f20805d.py Isometry.evaluate and scripts/contact_waist_4f20805d.py skin",
+      "reference_family_fit": "The loaded midsurface is fitted to the unchanged isometric phase family by minimizing the original native-shell area-weighted mean square Cartesian distance, varying the single global angle alpha. Reference outer skin is the source family at the selected alpha and the actual pressure-peak material coordinates.",
+      "distance": "At each maximum-penetration material point, report (reference_outer_skin − actual_outer_skin) dotted with the oriented outward unit normal of the fitted source family.",
+      "background": "This phase-only fit retains the natural lobe amplitude. It does not fit or remove a uniform waist-radius change, an independent twofold amplitude change, or all other global deformation. The reported 8.3283 mm therefore includes global lobe flattening and cannot by itself quantify a local dent.",
+      "actual_fitted_phase_deg": 8.29494624465713e-11,
+      "area_weighted_global_rms_mm": 3.354694584186306,
+      "phase_family_offset_mm": [
+        8.32832337174723,
+        8.328323371749812
+      ],
+      "independent_finger_travel_mm": [
+        9.987480428137989,
+        9.987480428135418
+      ],
+      "two_component_amplitude_ratio": 0.1102512230579482,
+      "numerical_peak_overlap_mm": [
+        0.05042724109322094,
+        0.050427241093219166
+      ]
+    }
   },
   "half_turn_and_exchanged_fingers": {
     "rest_centers_mm": [
