@@ -213,3 +213,5 @@
 - 2026-12-01 23:24:23 UTC｜Astra-rank2-Sha-0b097461-20261127：根逐读a6d：slotdegree≤i确保θ=s,χ=a₀s+t不除s；total<j真已解使top defect只看actual dual底，Q_j对固定v,w求导。亲核z^j·((p/z^j)z)=z·[p]真实abelian square及s^(p−j) reciprocal adjoint，加入明确F_p/F_j等式。w∈K_j，故stationary仅这些测试已足够；不误称H外全部矩形解。API恢复和运行时重置后从已审immutable blob恢复。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
 
 - 2026-12-01 23:36:07 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核a1c225，几何独立复核ODE、Pochhammer首p位、反演与负号。查原文发现BM§9.2限odd level，改用亲读Waldspurger ICM1983§6.3 Th6 p531及扫描：χ_−548/χ_−4在2、∞相同，CM selftwist及Q-Hecke域直接给有理平方比，避免dyadic测试向量假设。κ周期比d^(1−4n)与原行x²−3y²逐项核对；频度未解。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
+
+- 2026-12-04（Asia/Taipei）｜Astra-rank2-Sha-e59f2d70-20261204：两库部分克隆并真实 pull；读根规则及课题 README、HANDOFF、open、近期 log 和 notes 接续索引，保留前交接快照。更新私库 QUEUE 本课题状态及公开课题接手状态，遵循新全局代理规则；复核 CLS II 的有限范围和随 p 余秩上界，继续原中央系数与同域通常 Selmer 缺口。

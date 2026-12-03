@@ -1,55 +1,35 @@
 # 交接
 
-会话：Astra-rank2-Sha-0b097461-20261127。**主目标未完成，持续研究，不等回复。**
+会话：Astra-rank2-Sha-e59f2d70-20261204。主目标未完成。
 
-## 目标、规矩与执行
+## 目标与接手
 
-固定E/Q、rank≥2，对无穷不同p证明整个通常Sha(E/Q)[p∞]有限；固定有限族可鸽巢。有限p、变曲线、条件桥、辅助域Sha、残余或局部比较都不算。每条完整结论独立发表；有可用终端git认证即commit/push，非FF/ref锁立即真pull --rebase再推，禁force。两库至少每小时及发表前真pull，四README变则只读差异立即照做，读点如下。根12不加批准门；根16新代理gpt-6.2-astra/ultra/fork:none；根17执行端、容量、网络等中断必须恢复重试并继续推导。根独占refs/H/open/log/index；代理只研究稿及ref-free blobs。令牌仅CLI临时环境，禁文件和日志。
+寻找固定 $E/\mathbf Q$，$\operatorname{rank}E(\mathbf Q)\ge2$，对无穷多个素数 $p$ 证明整个通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。固定有限族的并集无穷也足够，但有限素数、变曲线、条件非零、数值结果均不算完成。
 
-数学执行仅公开Actions≤4CPU/16GB/6h；启动前全账户unfinished jobs≤20。本地仅文本/Git维护。H<10000B、每MD<100KB、topic<200MB，逐字正常归档；不能以归档当解决。私库QUEUE已核保持“进行中（Astra-rank2-Sha-0b097461-20261127 / 2026-11-27）；已迁至 math-research-public”。
+前会话最后的完整交接逐字保存在 [接手快照](notes/2026-12-04-e59f2d70-handoff-at-takeover.md)，所有旧档链及已登记证明保留。[open](open.md) 保留未解决问题；[GAPS](GAPS.md) 用标准数学语言记录本次实际缺口。已有结论不因接手或归档而变成已复核的新定理。
 
-[open](open.md)、[results](results.md)、[续五索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-5.md)保全部证明和未闭门。[此前完整交接](HANDOFF-before-api-hilbert-base-change-angular-shell-20261201.md)逐字保旧读点、所有前沿及全部档链；不重做已登记结论。
+## 当前研究
 
-## 执行与恢复
+1. CM 超奇异路线：从最后的两中央共振平方类结果继续，核对其完整算术比较，尝试证明所需无穷素数非零。已有排消结论没有排除两个指定平方根同时多除一位。
+2. 固定级数路线：检查 R1082 的固定有理挠点除子与椭圆对数系数公式，是否可用其真实微分方程取得无穷素数结论；不能把整个级数非零当成第 $p-1$ 项模 $p$ 非零。
+3. 通常 Selmer 路线：保持同一个辅助域上的限制、核限制与 Cassels–Tate 配对，检查辅助群有限与基域可除部分的关系，不将不同域的核与像混用。
+4. 全局代理持续对照目标、兄弟课题和原始文献审视路线。两名局部代理分别做中央值与通常 Selmer；模型按现行根规则指定。
 
-执行端20:51中断，23:18/23:19/23:33仍无环境。23:12:44 API限额403，退避至23:18:29恢复；23:19临时运行时重置，已核321未写、H仍320后恢复。最新真pull尝试私22:40:06、公22:44:27均无回执。本次四README按API公65d77b940b88fa382501eb522fb9576489213392、私47741fac9d0dd5ff5dbef3cc5a8406ba58020f1f核未变，QUEUE保持；API不计pull。恢复先查/dev/shm/rank2-native-20261201-2042两库及旧70050发表进程，勿重复282。22:58:45公开15 runs未完jobs38（账户下界），禁新CI。旧记录保档。
+前会话报告的固定曲线 $E_{137}:y^2=x^3-137^2x$、$E_{219}$ 与 $389a1$ 的具体前沿、式子、来源均在接手快照。引用未公认来源必须补足本仓库证明。
 
-## 最后成功真实拉取
+## 文献核对
+
+已读 Coates–Liang–Sujatha, *The Tate–Shafarevich group for elliptic curves with complex multiplication II*, arXiv:1005.4206v2, Theorems 1.1、1.3：前者是随 $p$ 增长的余秩上界，后者只覆盖 $p<30000$ 的有限范围。Banwait, arXiv:2609.08431v1, §1、§7 同样没有给本题所需的无穷素数结论。未将这些有限范围结果外推。
+
+## 规矩、状态和读点
+
+两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开：2026-12-01 20:48:49 UTC，main 131d41413d2ff6bf469b487458f7cd9ee48c4427。
-私库：2026-12-01 20:38:34 UTC，main a51e9afc2ef9e7c1bae3a7f2d965a92d9c035682。
-四README blob：7995ed481ede27c17bd5bc67b80604612403a328, 2f3b3c9264fbba8189f85716e68f768830e921bc, ed9da425aff9f33396e31bb43abfdf086c20f3f7, 452d0127a4c3879807d70550d3eafd46c8fac642。
+公开已读：37dd8d5d35c1c86c6c84d56f72a76c214d27987a；本次真实 pull 完成于 2026-12-03 UTC（接手日期按 Asia/Taipei 为 2026-12-04）。
+私库已读：184f14b408f0dcddf77f2645d10f24e4c8fa5e29；本次真实 pull 完成于 2026-12-03 UTC。
+公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、2f3b3c9264fbba8189f85716e68f768830e921bc。
+私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-## E137：当前真正缺口
-
-固定E137:y²=x³−137²x exact rank2、Sha[2∞]=0，原两点MW index为odd。旧D−959完整usual桥p^j∥q+1、p^b∥ordαq,b>0⇒p^(j−b)Sha[p∞]=0，原阶支持无穷仍欠。K−7完整136属、双32/Hall及native双惰FS已付：bad迫原κq/首矩Wγ零，sameq参考W′unit，原二阶unit·WγW′；所有shear/换权/辅助GU未给原指定槽非零。[全部旧原式与局部费](HANDOFF-before-api-original-mixed-second-positive-usual-class-20261201.md)，[旧源](HANDOFF-before-api-actual-gaussian-triple-zero-auxiliary-usual-20261201.md)。
-
-ordinary ray p split KI、χ137=−：原ST测度A(−1)=Y，A²=C·两native Katz；A′0≠0或vY=1足够，后者等价原δ₂^(p−1)f(i)恰一位p。单marked Hida族J²=单位×原单Katz×B_k，真实St mod3/Tunnell411已证固定B1≠0，无穷p导数仍欠。移动A1 analytic rank1、whole usual有限、原GKS cc log与W=p MC不能跨tensor代原固定E；饱和B_p之dim Sha=d−2e仍待aux消失。[完整普通/角档](HANDOFF-before-api-minus23-octic-katz-complete-fourth-moments-20261201.md)，[原两Katz](results/R1082-the-fixed-gaussian-serre-tate-measure-two-katz-factors-and-a-single-algebraic-cm-value-for-the-original-usual-group.md)。
-
-SS：原c_p⁺整det估价≥whole usual维d；K_p、K_(2p−1)对所有大惰p恒零，旧低unit门关闭。R_p=[z^(2p)]K₂+2B_pK_p须保一次极项；原R_X≠0给d=2、whole Sha=0。真正ψ算术点上原余子式∈Iψ^(r−1)，reciprocity付r阶消失；同一原primitive Mellin的C₂=pM_g″(0)/2，零阶有限且≥r，但无穷p二阶非零仍未证。新[每个完整p^B层估价](results/R1082-one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth.md)：B=a+1、m=p^a时v_p A_m≥2B+log_p|Sha[p^B]|。因此某B有vA_m<4B即whole有限，≤2B+1即whole为0；特别原h_(p²)估价2或3均给0。若C₂≠0，整个有限群阶满足log_p|Sha[p∞]|≤v_pC₂−2。原全CM/137/周期/平滑、R_X和二阶积分均保[此前全式](HANDOFF-before-api-original-ss-true-arithmetic-taylor-disk-20261201.md)及本次归档；未证明所需无穷p上界。
-
-原短惯性t₀/C保持不动。局地PT的c等距交替图在单循环商上恒0，原浅t已给整个横截M^t=R⊕J₂^(d−2)、真cor=kv_t，无需p²惯性精度。实际Hall深w_t偶且<e/2；旧t上真横截局部条件与新增导子全split已付，[whole Sha(A_C)=M²有限且len M≤w_t](results/R1082-the-full-usual-group-of-the-specified-short-inert-norm-kernel-is-finite-and-its-even-blocks-have-half-length-at-most-its-actual-hall-depth.md)，全块偶长、p灭。完整娘导数在最浅regular J变形的首值张满H=S(t₀)，故固定A_C的整个z-socle在同一regular合成域cap。反向可保A_J整个whole Sha在pure regular L单射，同时任指定正类D_J(x)在同一固定C L中cap；两箭头不能混同。旧指定末点、全私标遗漏面及w≤r_q+(d−4)/2的完整路线保[原档](HANDOFF-before-api-original-fixed-short-inert-entire-transverse-span-20261201.md)。
-
-同一任深strong inert t，原全Hall高支/长多项式和old fibers给mixed D_c/L_(i−1)的whole WC核非usual，原usual全注入；原ξ在good D_c存活、U=C L_i分裂。pure L_i到顶a仍保ξ，old-strict usual S_i=k res x；N_(U/L_i)M=pM、真点格直和，整个usual限制核恰res ξ线。另一箭头U/D_c处处不歧，负Z地方norm却非全域；δ_DZ∈whole辅助Sha(A_C/D)[π]且所有层均π本原：真faithful compact源与负Z的CT仅t处χ·正余点一项非零，含top；present时源是本原Hall点。对whole第一输入，父层正值res u恰是此B的usual π² lift右核；原x无须div也升层，原div时另有整Kummer方图。不能换成原ξ非可除。[纯层全核](results/R1082-the-only-usual-class-lost-from-each-pure-deep-layer-is-the-prescribed-class.md)。
-
-最新同一strong t整紧Sel格S_i=O T⊕O[X]/F_i·v，F_i=(X^(p^i)−1)/(X−1)，其norm到下层第二summand整满。MR6.1/6.3付每mixed residual1支的Sel corank1；顶层只用真实finite G_a（transverse在此不必G稳定）。实际MW由缺角monic积D_i给出，辅助Sha全可除、corank B_i=deg D_i；完整norm到present D_c恰pure N_(L_i/L_(i−1))M ⊕π_i^(1+B_i)J_c。更强，同一完整W_a的所有层零角因子到首ζ_p^b各真费一z，加首norm一z≤w+1，故全塔无非挠分量的原B_(h,c)总数≤w，任意深仍同一界；不能据此抹原Sha可除部分。
-
-regular新轴局地H¹=0、真Euler单位保原137/32。指定短J的whole Sha(AJ)=M²且len M≤w+1<e，w≤1即原whole Sha[p∞]=0；可选任意秩V使原本原点为整Norm、全MW=O[G]P且whole WC限制单。实际一级障碍Bq可任处方，浅奇深严格下降；最小深w偶、B0≠0。真二阶点变形与全usual三槽反射给[最小圆精确群](results/R1082-the-full-second-variation-of-the-marked-split-circle-point-and-the-exact-two-slot-faithful-group.md)：whole Sha(AJ)=(O/z)^2⊕(O/z²)^(d−2)，负δZ唯一长1。真实切向D=L·(Bq(u,Z),Cq)是同构；单q可使任指定正x的δJ(x)在pure Jq cap，原x在JJq cap。若B0(x,Z)≠0则必Bq(u,Z)≠0，Z不能同时是pure usual norm。偶深0与基域whole有限仍欠。原constant flats、全fiber整Norm及旧全强标strict=0的mixed D上pS_D=resS_K、p²S_D0/完整old-local Smith费用保[此前全regular记录](HANDOFF-before-api-original-one-prime-tangent-capitulation-20261201.md)。
-
-## E219：较小原扭曲地方
-
-E219:y²=x³−219²x exact rank2、Sha[2∞]=0。K−23类数3全3/73/32/非水平q−1标记已付；E73和cubic λ参考首矩unit，原Γ差仍未知。真det1 kernel可调unit，指定Gaussian θψ^(κ−1)在任高权倍数列无限非零，但权零阶未证0。权零G有4(p−1)真简单极/Miller式，每深p^a极度≤4(p−1)J（a≤p−2时J=a），仍无全Γ和非零。[全部原标及旧档](HANDOFF-before-api-split-marked-determinant-one-kernel-20261201.md)。
-
-## E389 与其他原门
-
-E389/K−7 ordinary：两active whole usual=k¹⁰，负S=k²⊕(Z/p²)²；第五whole norm交L=kµ+pΓ，ν及真正p²根不在旧M之norm。须同一N的whole usual源或新基域，formal辛模型不能闭主门。完整原格及其他原门保open/旧档链。
-
-E389 SS同一原trace、O7/E17、E63、R295S、固定有限族/负二、306图1156格等保open及全文档链。生产门均未PASS，主目标未完成。
-
-[此前完整交接与已推结论](HANDOFF-before-api-waldspurger-squareclasses-two-central-resonances-20261201.md)，逐字正常归档并保全部旧读点与档链。
-
-## 本轮已核并逐条发表
-
-[完整新结论](results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)：p≡7 mod12的两中央项由有理平方比与(3/p)=−1排消；原H估价2等价于至少一项最低。基曲线首位、周期与源定理条件均独立复核；无穷素数频度仍未付。 依根8/17在执行端中断时以Contents小文本发表；本次不计终端pull/push。
+令牌仅命令行临时环境，不入文件、提交或日志。数学计算沿原要求用公开 Actions；目前未启动新计算。不保存可重算大输出。
