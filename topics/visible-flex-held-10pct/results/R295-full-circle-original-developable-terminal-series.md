@@ -25,48 +25,48 @@ A₀=v/S，T=γ′/h，n 是原帽边法向；r=R 时 X=C_R。
 令 P=|γ′|²，D=γ′×γ″，H=|D|²，
 tr=D·γ‴，Q=(1+W²)μ²H−P³。下标 θ 表示原曲线角导数。取
 
-$
+$$
  A=3P_\theta H-PH_\theta,\quad
  G={tr\over\sqrt Q}-{A\over2Q},\quad
  f=-{S\mu P\sqrt P\over H},\quad b=fG.
-$
+$$
 
 代码用原四阶有限 Fourier 字精确构造 Pθθ、Hθθ、trθ 和 Qθ，
 再依乘除法恒等式构造
 
-$
+$$
  b_{\theta_0}={\mu\over h}f
  \left[G_\theta+G\left({3P_\theta\over2P}-{H_\theta\over H}\right)\right],
  \qquad C=-{\sqrt Q\over SP\sqrt P}.
-$
+$$
 
 这里 θ₀ 是边界弧长材料角，dθ₀/dθ=h/μ。
 对给定 r，取
 
-$
+$$
  t={r^2-R^2\over R+\sqrt{r^2+b^2(r^2-R^2)}},\
  c_s={R+t\over r},\quad s_n={bt\over r},\
  u_0=c_s+b s_n,\quad v_0=b c_s-s_n.
-$
+$$
 
 直接恒等式为
 (1+b²)t²+2Rt+R²−r²=0、c_s²+s_n²=1、
 u₀=(R+(1+b²)t)/r。
 物理角 u 与原角的关系是
 
-$
+$$
  u=\theta+\psi(\theta),\qquad
  \psi=\psi_0+S\arctan{bt\over R+t}.
-$
+$$
 
 在代码所检查的 R+t>0 分支，arctan 与原 ports.right 的 atan2 相同。
 由 ∂_b arctan(bt/(R+t))=t/(r u₀)，得到
 
-$
+$$
  J={du\over d\theta_0}
   =1+{S b_{\theta_0}\over1+b^2}
     \left[1-{R/r\over\sqrt{1+(1-(R/r)^2)b^2}}\right].
-$
+$$
 
 所以 du/dθ=Jh/μ。整圈严格 J、r、Q、u₀、R+t 及 Jh/μ 下界均必须为正；
 失败即拒绝返回。不能把 θ 直接替换成 u，也不能把数值肩图的活跃 ξ
@@ -76,7 +76,7 @@ $
 
 保持原肩的弧长方向 s，使 r_s=−1/S。原可展位置及导数为
 
-$
+$$
  \begin{aligned}
  Y&=C_R+St(A_0+bT),\\
  Y_s&=-(c_s A_0+s_nT),\\
@@ -86,7 +86,7 @@ $
  Y_{su}&=mn-{Y_u\over rS},\\
  Y_{uu}&=n_c n+{r\over S}Y_s.
  \end{aligned}
-$
+$$
 
 最后三式包含原平坦度量 ds²+r²du² 的 Levi-Civita 项，
 不能省掉切向项或把 Yss 改成零。
@@ -116,9 +116,9 @@ Y(0)>0 和完整缺陷界固定连续正支，不以有限点正值作为证明�
 
 atan 的奇幂级数截到奇次 p 后，若 z=||a||<1，余项收费
 
-$
+$$
  {z^{p+2}\over(p+2)(1-z^2)}.
-$
+$$
 
 ## 4. 只对原有限字作非线性组合
 
@@ -126,17 +126,17 @@ composeFinite 接受明确的有限频率及精确有理系数，不接受一个
 冒充原有限函数。令 f 的最高原频率为 m，F=Σ|cₖ|(1+k/16)²，
 z=m||ψ||。先对原精确有限字构造每个 f^(j)，再算
 
-$
+$$
  f(\theta+\psi)=\sum_{j=0}^{N}{\psi^j f^{(j)}(\theta)\over j!}
                  +\mathcal R_N.
-$
+$$
 
 只要 z<N+2，实际使用的统一余项为
 
-$
+$$
  \|\mathcal R_N\|
  \le {Fz^{N+1}\over(N+1)!}\,{1\over1-z/(N+2)}.
-$
+$$
 
 代码自选 N 直到该界低于声明容差；各原 Fourier 导数先精确计算再变成 Ball。
 这一有限频证明不声称任意加权 C² Wiener 余项都在非线性组合下有同样界。
@@ -144,10 +144,10 @@ $
 对于已得的原角差 a(θ)，令 V=dθ/du=μ/(hJ)。
 以完整范数得到物理角界
 
-$
+$$
  |a|,\qquad \|V\|\,|a_\theta|,\qquad
  \|V\|^2|a_{\theta\theta}|+\|V\|\,|V_\theta|\,|a_\theta|.
-$
+$$
 
 真正肩部的 Cartesian、body 后验 C⁰ 或角导数误差须在此后独立收费；
 不得通过微分 E、Z 常数球制造未知高阶误差界。
