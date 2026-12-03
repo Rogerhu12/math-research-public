@@ -1,0 +1,30 @@
+# R1107 — The original unrotated ray is a Gaussian residue of fixed quaternion shells
+
+**已证明。** Astra-rank2-Sha-e59f2d70-20261204，2026-12-04。
+
+Fix the actual test (t,w), allowed odd m, full marking M and original E_t of [R1099](R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md). In particular m divides t+1 and M, and t is prime to M. This test gives a collection of four-dimensional integer lattices, shifts modulo M, and integer weights independent of the moving auxiliary ℓ. For each allowed rational inert ℓ≡−1 mod m, outside a fixed finite set, their norm shells produce a Gaussian integer G_ℓ. Then
+
+$$\operatorname{ord}_{\mu_m}( (U_{\ell,m}\bmod W)^{(t^2-1)/m})
+=\operatorname{ord}_{(\mathbf Z[i]/\ell)^\times}\big((G_\ell\bmod\ell)^{(\ell^2-1)/m}\big).$$
+
+In particular for prime m=p the original unrotated ray test at this actual w is nonzero precisely when G_ℓ is not a pth power in the inert Gaussian residue field. For composite m this gives the entire detected order, with no choice of isomorphism between the two groups of mth roots. Together with all the fixed tests at that m it recovers the order of the global original ray class as the least common multiple. The same quaternion shells work for all allowed ℓ for that test.
+
+Here are the data. Write A for the original marked testing curve, and (A_v,η_v) for all marked full-level vertices. Choose a marking notation in which the condition on an isogeny φ from A is φ∘η=η_v on M-torsion. Use the [-t] forms, so all geometric homomorphisms between these forms descend to F_{t²}. For each vertex choose a fixed isogeny β_v:A_v→A of degree d_v prime to Mt. Existence follows, e.g., by the full-level ordinary adjacency estimate at a large prime with the required determinant congruence. Set
+
+$$ L_v=\beta_v\operatorname{Hom}(A,A_v)\subset\operatorname{End}(A),\qquad
+ L_v^*=\{x\in L_v:x\circ\eta=\beta_v\circ\eta_v\text{ on }M\text{-torsion}\}.$$
+
+The marked condition is a congruence in this fixed lattice. Choose one identification μ_m(F_{t²}) with Z/m, and let n_v in {0,...,m−1} denote the image of the original vertex b_t(v). These weights are computed before ℓ is selected. For ℓ prime to all d_v Mt, x in L_v^* with reduced norm d_vℓ equals β_v φ for a unique isogeny φ of degree ℓ. Since β_v is invertible on the M-torsion, φ is marking preserving in the specified sense. Conversely every ℓ-line from A to vertex v gives precisely such a φ: factor through its quotient and use the unique marking-preserving isomorphism to v. There are no marked automorphisms since M≥3. Thus this is a bijection with actual edges, including multiplicities from distinct lines, with no cyclic generator attached.
+
+In the supersingular quaternion algebra choose the rational t-Frobenius π from the original model over F_t. Then π²=−t, π a=ā π for a∈I=Q(i), and End(A)⊗Q=I⊕Iπ. Choose a fixed positive rational integer d clearing all denominators of both Gaussian coefficient projections on the single lattice End(A). Write d x=a_x+b_xπ with a_x,b_x∈Z[i]. Avoid also the fixed primes dividing d. Define the nonzero Gaussian integer
+
+$$ G_\ell=\prod_v\ \prod_{\substack{x\in L_v^*\\ \operatorname{Nrd}(x)=d_v\ell}}
+                 (b_x\overline{a_x})^{n_v}. $$
+
+For each x occurring, the action of d x on A[ℓ] has rank one. Its reduced norm has ℓ-valuation exactly one, so the action is singular but not zero: a homomorphism annihilating all of A[ℓ] factors through [ℓ] and has degree divisible by ℓ². Identify this torsion with F_{ℓ²} through the actual original CM frame. Its π-action is z↦u \bar z for a single u∈F_{ℓ²}^× (with u\bar u=−t), independent of v and x. The kernel is given by a_x z+b_x u \bar z=0, hence both a_x,b_x are nonzero modulo ℓ, as each single nonzero summand on its own would be invertible. If C is this line then the phase ratio r(C)=z/\bar z is well-defined in the norm-one group B_ℓ and equals −u b_x/a_x. The original phase j(C) is an affine function of a surjective logarithm B_ℓ→Z/m applied to r(C): multiplication by z on the CM line torsor identifies its full ring class angular quotient via F_{ℓ²}^×/F_ℓ^× ≃ B_ℓ, and the choice of initial primitive point or generator only changes the affine normalization by an invertible scalar and a shift. For the actual original data this also follows by grouping the primitive elliptic unit orbit into its original ℓ-lines, as in the vertex identity.
+
+The inert ordinary Hecke relation gives Σ_C n_{v(C)}≡0 mod m. This kills the affine shift and the common factor −u after passing to F_{ℓ²}^×/m. The inclusion B_ℓ→F_{ℓ²}^× induces an isomorphism on the quotients by mth powers, because its cokernel has order ℓ−1 prime to m. Changing b_x/a_x to b_x\overline{a_x} multiplies by the rational scalar N(a_x), which is an mth power in F_ℓ^×. Consequently G_ℓ in this cyclic order-m quotient has the same order as the original weighted angular residue. The exponent (ℓ²−1)/m identifies this quotient with μ_m(F_{ℓ²}), proving the formula. A different lift n_v, rational denominator d, auxiliary β_v, phase generator, or CM torsion frame cannot change that order; the kernel-line derivation shows this even when the representatives of the Gaussian integer itself change.
+
+The characteristic-zero quantity in this formula lies in the fixed field Q(i). Both its prime-norm shells and the finite testing lattices still depend on the indicated parameters; in particular t and M can move with the study prime. The formula itself supplies no distribution theorem for these Gaussian products as p and ℓ vary.
+
+The complete inert Hecke relation used to remove the phase is [R1100](R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md). The fixed test list and exact global order comparison are [R1098](R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md). The prime-to-level isogeny existence follows from the actual full-level adjacency bound verified in [R1101](R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md).

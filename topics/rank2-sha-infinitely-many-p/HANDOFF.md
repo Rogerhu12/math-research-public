@@ -14,12 +14,13 @@
 
 1. **原未旋转单位的跨p标量。** R1102将双射线互反组为一个紧交替形式，所有原单射线均在原两点中；其阶由同一a_p控制，a_p≠0恰whole usual有限。R1103给有限时v(a_p)=e_p+log_p|Ш_Q[p∞]|。R1105用同一full-m的两条原单位互换在s,t取值，只按固定两点Kummer行列式选对，无需strict α或log，得到D(m)强gcd兼容。共同除点域满像已付；跨p非零及固定有理来源未付。
 2. **全部原射线与whole usual已精确回读。** R1104对所有B、n给最大阶：n<h全零；n=h+k时p^max(0,B−Σ_{i>k}f_i)。原whole usual可除余秩h−1、有限块f_2,f_4,…各重二。下一输入仍须无穷p上h=1；不以变n非零代一射线非零。R1094真实重复矩下降障碍保留。
-3. **完整图仍须原CM取向。** R1098有限惰测试读整阶，R1099给原j(C)全乘积；R1100普通惰Hecke无权和0，R1101某进度每个大ℓ的原packet必见两指定异值。有限标点不决定后续CM Cartan，原角相关仍欠。四元数Gaussian剩余、移标和固定tame塔稿待分别完整入库；变向量非零不能代原基域非零。
+3. **完整图仍须原CM取向。** R1098有限惰测试读整阶，R1099给原j(C)全乘积；R1100普通惰Hecke无权和0，R1101某进度每个大ℓ的原packet必见两指定异值。有限标点不决定后续CM Cartan，原角相关仍欠。四元数Gaussian剩余已由R1107入库；移标和固定tame塔稿待分别完整入库；变向量非零不能代原基域非零。
 4. **全局固定解析输入。** 专职代理保原conductor800 J_F137/J_F219。cofinite坏下full-tame CRT图A-analytic，但精确临界degree0，尚无strict gain。普通二圈Hecke簇留数可消，CRT误差支付仍须保。最新固定Gaussian双逆（不改CRT）在残余生成与非Wieferich条件下，把坏提升为整个普通盘解析和代数参数导数整；根已核全文R12/R50及BCL5.15/6.1，正审所有额外角色与任意mark相位。有限角的正密度Kummer缺口不能删。
 5. **非CM及旧门。** R1096完成E389任意n=p^m的原反向轴与整点格M_U=M_K⊕Zp[G]/ZpN_G；所有中间范数、whole WC核精确，指定旧z₀为范数，未给baseDiv新源。R1097两差分核变簇的通常Z/n²与推前随n变。D4/proper原源限制见open，不换标当原分量。
 
 ## 最新完成入口
 
+- [R1107：原角的固定四元数格与Gaussian幂余](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md)。同一实际测试的全部ℓ在固定格norm shell读取；准确核线给b_x bar(a_x)，无需自由旋转。真实乘积非幂频率未付。
 - [R1106：两真单位重建带符号严格adelic点](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)。全m局部单位保符号，b(m)相容于a_pα_p。非零坐标比超越，不能直接把向量当固定代数点。
 - [R1105：两原复合单位的相容标量理想](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)。共同K_m满像、两点筛、双向lcm消strict因子，未得无穷非零分量。
 - [R1104：全部原射线阶及whole usual群](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)。每B每n精确尾和及真实达到，循环local kernel和CT成对恢复偶数序块。
@@ -32,7 +33,7 @@
 18:58 UTC 写满后移本会话两 clone 至 /dev/shm；19:18 和19:53 UTC 两次执行器重置清空内存盘，均重新部分克隆。当前公开 clone 为 scratch 原路径的真实目录，私库 clean clone 在 /dev/shm、原路径链接保留；均 depth1、filter=blob:none。两库均已恢复真实 pull；私库缓存用只含根文件的 cone sparse-index，清去失败检出遗留且经 blob 核对的外部稀疏路径后成功快进。课题 README 通过对象差异核对，四 README blobs 均未变。20:32–20:38 UTC 又失效并重置；公开scratch clone和全部证明稿保留，已推至R1104。期间仅API读四README及准备小文本，未以API读取冒称pull，未产生API写入。私库内存clone再次清空后已以root-only cone sparse-index重建，并于20:40:21 UTC真实快进；四README blobs未变，QUEUE正确。未删他人文件。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：0fed6178e005c4108314c5881748e3241303f47c；真实 pull：2026-12-03 20:42:12 UTC。
+公开已读：10c89b1ff329d3a403e28ed44a8a707a21bea3a2；真实 pull：2026-12-03 20:43:59 UTC。
 私库已读：198e12f9d77df2b43d7fc7a4743c6c0f01f381e1；真实 pull：2026-12-03 20:40:21 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

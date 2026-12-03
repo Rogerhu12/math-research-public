@@ -101,3 +101,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1105](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)给两个真实复合射线单位的相容adelic标量理想。辅助对只按固定两点筛；Sah与CRT在共同K_m付满像。D(m)强gcd兼容尚不迫非零局部分量无穷，下一输入须来自原单位或固定全局方程的算术。
 
 [R1106](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)用两条实际full-m单位带标的值，连同真finite–singular/Tate单位，重建整个带符号b(m)并跨模相容，非仅理想。它的非零p分量严格在两点log核，坐标比超越，故不能直接认作固定代数点；纯标量的横向来源仍须另证。
+
+[R1107](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md) 将原未旋转全角读数严格变为固定四元数格壳产生的Gaussian整数G_ℓ在F_(ℓ²)的m次幂余阶；不更换方向。当前可以针对该具体范数壳乘积证非幂，但尚无所需跨p/ℓ频度。

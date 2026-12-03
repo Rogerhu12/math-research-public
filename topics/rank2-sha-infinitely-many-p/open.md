@@ -18,6 +18,8 @@
 
 [R1106](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)用两条实际full-m单位带标的值，连同真finite–singular/Tate单位，重建整个带符号b(m)并跨模相容，非仅理想。它的非零p分量严格在两点log核，坐标比超越，故不能直接认作固定代数点；纯标量的横向来源仍须另证。
 
+[R1107](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md) 将原未旋转全角读数严格变为固定四元数格壳产生的Gaussian整数G_ℓ在F_(ℓ²)的m次幂余阶；不更换方向。当前可以针对该具体范数壳乘积证非幂，但尚无所需跨p/ℓ频度。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除

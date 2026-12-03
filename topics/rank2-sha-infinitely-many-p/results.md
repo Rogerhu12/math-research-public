@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1107（已证明）**：[原未旋转射线等于固定四元数格壳的 Gaussian 幂余测试](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md)。固定真正t、m、全标M后，有限多个固定rank4格及mark coset的Nrd=d_vℓ壳与原ℓ邻点逐一对应。写dx=a_x+b_xπ_t，原核角由−u b_x/a_x给出；惰无权和杀相位，G_ℓ=∏(b_x bar(a_x))^{n_v}的m幂余阶恰实际原角读数阶。未转CM方向，所有ℓ用同一套测试格；尚欠这些真实Gaussian乘积的非幂频率。
+
 - **R1106（已证明）**：[两条原复合单位重建带符号的严格 adelic 点](results/R1106-two-original-composite-units-reconstruct-the-signed-strict-adelic-point.md)。保真实两坐标、全m的tame/根标架及有限Tate单位，两个实际局部读数解同一可逆2×2方程，恢复b(m)；所有模相容于b_p=a_pα_p，且strict generator的单位变化精确抵消。非零分量的坐标比是两独立原点椭圆log之比，p-adic analytic subgroup定理迫其超越；不能把此向量当固定代数点的对角像。除去变p对数向量后的纯标量来源仍未知。
 
 - **R1105（已证明）**：[两个互换原单位读取一个相容的 adelic 标量理想](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)。对任意允许惰素复合m，只用固定两点的行列式筛出s,t；同一I(E[m])上的联合平移全满，由Sah、完整tame标量、Nakayama和整数CRT直接证明。两个真实full-m单位互换取值的阶之lcm恰∏p^max(0,B−v(a_p))，无需预知strict α或p进log。D(m)=m/lcm与辅助对无关，且D(d)=gcd(d,D(m))；此真跨模理想仍可有无限零分量，未成固定非零有理数。
