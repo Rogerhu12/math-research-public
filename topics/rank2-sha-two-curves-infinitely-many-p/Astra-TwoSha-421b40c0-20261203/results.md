@@ -19,3 +19,5 @@
 - [R7：四个固定点的对数及1代数线性无关](results/R7-four-fixed-point-logarithms.md)。已证明。每对严格Kummer线斜率超越；有限权代数值不能成为其非零代数线性式。未给原Mellin二阶的互反式。
 
 - [R8：共同有限权数列及其稀疏序列的非递推性](results/R8-no-polynomial-linear-recurrence-for-common-moments.md)。已证明。真实椭圆极点排除全部正整数权的P递推；原 m=p^a 的复双指数渐近排除 C_p(a,p^a) 系数的有限移位。未排除模p幂同余、非线性递推，也未给原Mellin低阶非零。
+
+- [R9：整数同源差分与原Mellin函数的有理来源原始性](results/R9-isogeny-differences-and-original-mellin-primitivity.md)。已证明。固定有理运算逐惰素精确增阶；原R*的纯阶548非零投影除子阻止任何整数差分来源，且解析商也不是任何同载体有理strict单位的原Mellin函数。未证明原二/三阶非零。
