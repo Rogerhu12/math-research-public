@@ -212,15 +212,14 @@ def certify_radius(T,z,Bfinal):
     D=T.D;p0,v0,p1,v1=[bits(D[k]) for k in ('p0','v0','p1','v1')]
     a[0]=bits(D['a0'])
     B=F(Bfinal);floor=F('0.493')
-    def advance(A,p=p0,v=v0):
+    def advance(A,p=p0,v=v0,only_ends=False):
         lo=p;hi=p;abs_acc=F(0);bound=F(0);vm=F(0)
         for j in range(m-1):
             h=x[j+1]-x[j]
             acc=product(product(w[j:j+2],c[0][j:j+2]),product(c[1][j:j+2],A[j:j+2]))
             V=primitive(acc,v,h);P=primitive(V,p,h);v,p=V[-1],P[-1]
             lo=min(lo,*P);hi=max(hi,*P);abs_acc=max(abs_acc,*map(abs,acc));vm=max(vm,*map(abs,V))
-            if min(P)<=0:raise ValueError('The fitted meridian left the positive radius cone')
-            bound=max(bound,max(map(abs,acc))/min(P))
+            if not only_ends and min(P)>0:bound=max(bound,max(map(abs,acc))/min(P))
         return p,v,lo,hi,abs_acc,bound,vm
     p,v,*_=advance(a)
     # Pivot selection is numerical; both correction columns and the solve below are then exact.
@@ -228,7 +227,7 @@ def certify_radius(T,z,Bfinal):
     j,k=np.unravel_index(abs(det[1:-1,1:-1]).argmax(),(m-2,m-2));j,k=int(j+1),int(k+1)
     q=[]
     for i in (j,k):
-        vct=a.copy();vct[i]+=1;pj,vj,*_=advance(vct);q.append((pj-p,vj-v))
+        vct=a.copy();vct[i]+=1;pj,vj,*_=advance(vct,only_ends=True);q.append((pj-p,vj-v))
     det=q[0][0]*q[1][1]-q[1][0]*q[0][1]
     da=((p1-p)*q[1][1]-q[1][0]*(v1-v))/det;db=(q[0][0]*(v1-v)-(p1-p)*q[0][1])/det
     a[j]+=da;a[k]+=db
@@ -240,7 +239,7 @@ def certify_radius(T,z,Bfinal):
     exact=dict(p0=str(p0),v0=str(v0),L=str(L),a=[str(val) for val in a],p1=str(p1),v1=str(v1))
     passed=(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0 and lo>=floor and margin>0 and amp<B and bmin>0 and constant_bounds)
     return dict(passed=bool(passed),radius_min=float(lo),radius_max=float(hi),maximum_velocity=float(vmax),
-                maximum_abs_acceleration=float(max_acc),maximum_abs_intrinsic_K=float(K),
+                maximum_abs_acceleration=float(max_acc),maximum_abs_intrinsic_K=(float(K) if lo>0 else None),
                 exact_endpoint_radius_twojets=bool(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0),width_margin=float(margin),
                 turn_amplitude_upper=float(amp),turn_amplitude_lower=float(bmin),
                 two_exact_coefficient_corrections=[int(j),int(k),float(da),float(db)],definition=exact)
