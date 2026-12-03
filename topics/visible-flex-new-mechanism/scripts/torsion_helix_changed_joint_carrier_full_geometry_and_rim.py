@@ -71,6 +71,22 @@ class ActualMap:
                     S+=vec[:,:,None,None]*dd[:,None,:,:]
                     S-=m[:,None,None,None]*(I[None,:,:,None]*dw[:,None,None,:]+I[None,:,None,:]*dw[:,None,:,None])
         return p+self.e*v,(I+self.e*D if order else None),(self.e*S if order==2 else None)
+    def active_weights(self,p):
+        # Positive controls and nonnegative cubic weights describe the affected support more robustly
+        # than point displacement alone. A zero velocity at a point may still change its normal.
+        pieces=[]
+        for left in range(0,len(p),512):
+            x=p[left:left+512];k=np.floor(x/self.h).astype(int);delta=x/self.h-k
+            B=[basis(delta-i,self.h)[0] for i in (-1,0,1,2)];mass=np.zeros(len(x))
+            for a in range(4):
+                for b in range(4):
+                    for c in range(4):
+                        addr=k+np.array([a,b,c])-1-self.lo;ok=np.all((addr>=0)&(addr<self.box),axis=1)
+                        if not np.any(ok):continue
+                        j=self.index[tuple(addr[ok].T)]
+                        mass[ok]+=self.m[j]*B[a][ok,0]*B[b][ok,1]*B[c][ok,2]
+            pieces.append(mass)
+        return np.concatenate(pieces)
     def carry(self,raw):
         p,J,K=self.jets(raw["x"],2)
         def mv(v):return np.einsum("nab,nb->na",J,v)
@@ -144,17 +160,17 @@ def rank_peaks(data,L,number=12):
     return [dict(index=i,s=float(s[i]),u=float(u[i]),before=float(data["k_before"][i]),
         new_principal=data["kvals"][i].tolist(),new_max=float(data["kmax"][i])) for i in rows]
 
-def pair_bank(P,N,before,Nbefore,region,rho):
+def pair_bank(P,N,before,Nbefore,region,weight,rho):
     """All indexed node pairs in the KD radius; the bounded reports keep different physical clusters."""
-    tree=cKDTree(P);changed=var.length(P-before)>1e-11
-    damage=2*rho;radius=2.2*rho;heaps={};counts={};under={};total=0;small=0
+    tree=cKDTree(P);changed=weight>0.;moved=var.length(P-before)>1e-11
+    damage=2*rho;radius=2.2*rho;heaps={};counts={};under={};total=0;small=0;coincident=0
     def retain(name,value,i,j,ci,cj,d):
         # One best directed candidate per source and category, then cluster at both endpoints.
         heaps.setdefault(name,[]).append((float(value),int(i),int(j),float(ci),float(cj),float(d)))
     for i,xx in enumerate(P):
         js=np.asarray(tree.query_ball_point(xx,radius),int);js=js[js!=i]
         if not len(js):continue
-        d=P[js]-xx;l=var.length(d);small+=int(np.sum(l<=1e-8));keep=l>1e-8
+        d=P[js]-xx;l=var.length(d);small+=int(np.sum((l>0)&(l<=1e-8)));coincident+=int(np.sum(l==0));keep=l>0
         js=js[keep];d=d[keep];l=l[keep]
         if not len(js):continue
         nproj=var.dot(N[i],d)/l;other=var.dot(N[js],d)/l;c1=abs(nproj);c2=abs(other)
@@ -163,20 +179,21 @@ def pair_bank(P,N,before,Nbefore,region,rho):
         near=(np.minimum(c1,c2)>=.92)&(js>i)
         for num in range(3):
             mask=near&(changed[i].astype(int)+changed[js].astype(int)==num)
-            name="near_double_"+str(num)+"_changed";counts[name]=counts.get(name,0)+int(np.sum(mask))
+            name="near_double_"+str(num)+"_active";counts[name]=counts.get(name,0)+int(np.sum(mask))
             under[name]=under.get(name,0)+int(np.sum(mask&(l<damage)))
             if np.any(mask):
                 idx=np.flatnonzero(mask);k=idx[np.argmin(l[idx])]
                 retain(name,l[k]/2,i,js[k],nproj[k],other[k],l[k])
         # A smaller one-sided Federer quotient may occur without stationarity. Do not call it a bottleneck.
-        r=np.divide(l,2*c1,out=np.full_like(l,np.inf),where=c1>=.35)
+        r=np.divide(l,2*c1,out=np.full_like(l,np.inf),where=c1>0)
         for num in range(3):
-            mask=(changed[i].astype(int)+changed[js].astype(int)==num)&(c1>=.35)
-            name="ordered_"+str(num)+"_changed";counts[name]=counts.get(name,0)+int(np.sum(mask))
-            under[name]=under.get(name,0)+int(np.sum(mask&(r<rho)))
-            if np.any(mask):
-                idx=np.flatnonzero(mask);k=idx[np.argmin(r[idx])]
-                retain(name,r[k],i,js[k],nproj[k],other[k],l[k])
+            group=changed[i].astype(int)+changed[js].astype(int)==num
+            for prefix,inci in (("ordered_all_",c1>0),("ordered_incidence_",c1>=.35)):
+                mask=group&inci;name=prefix+str(num)+"_active";counts[name]=counts.get(name,0)+int(np.sum(mask))
+                under[name]=under.get(name,0)+int(np.sum(mask&(r<rho)))
+                if np.any(mask):
+                    idx=np.flatnonzero(mask);k=idx[np.argmin(r[idx])]
+                    if np.isfinite(r[k]):retain(name,r[k],i,js[k],nproj[k],other[k],l[k])
     rows={}
     def previous(i,j):
         d=before[j]-before[i];length=float(np.linalg.norm(d));q=abs(float(Nbefore[i]@d))
@@ -190,9 +207,10 @@ def pair_bank(P,N,before,Nbefore,region,rho):
             if len(chosen)==8:break
         rows[name]=[dict(value=z,i=i,j=j,source_region=int(region[i]),target_region=int(region[j]),
                          source_normal_cos=c1,target_normal_cos=c2,length=l,**previous(i,j)) for z,i,j,c1,c2,l in chosen]
-    return dict(search_radius=radius,coincident_or_near_pairs_excluded_directed=small,directed_pairs_in_radius=total,
-        moving_nodes=int(np.sum(changed)),counts=counts,below_reach_target=under,diverse_rows=rows,
-        interpretation="The tree enumerated every indexed pair in the stated radius. Absolute incidence .92 at both ends is a stationarity candidate; a directed quotient with source incidence at least .35 is separate. Neither filter exhausts the continuum normal equations."),changed
+    return dict(search_radius=radius,coincident_excluded_directed=coincident,nonzero_tiny_pairs_included_directed=small,directed_noncoincident_pairs_in_radius=total,
+        positive_control_support_nodes=int(np.sum(changed)),display_position_changed_nodes=int(np.sum(moved)),
+        display_normal_changed_nodes=int(np.sum(var.length(N-Nbefore)>1e-10)),counts=counts,below_reach_target=under,diverse_rows=rows,
+        interpretation="All nonzero indexed distances in the stated search radius are included in the ordered_all readings; a finite quotient below the target necessarily lies inside twice that target. Absolute incidence .92 at both endpoints is a distinct stationarity proposal. The additional ordered_incidence table uses source incidence at least .35. Active counts refer to positive cubic controls, independent of displayed point displacement. Continuous contact equations remain open."),moved
 
 def rim_modes(G,H,labels,period,phase,active=None,gradient=True):
     # Each protected rim is sampled on its own uniformly spaced true arclength grid.
@@ -366,10 +384,10 @@ def main():
         region=np.r_[np.zeros(nextt,int),np.where(abs(data["u"])<=.015,2,np.sign(data["u"]).astype(int))]
         xx=np.vstack((P[:nextt],data["x"]));nn=np.vstack((n[:nextt],data["normal"]))
         x0=np.vstack((P0[:nextt],data["x_before"]));nb=np.vstack((N0[:nextt],data["normal_before"]))
-        pairs,moved=pair_bank(xx,nn,x0,nb,region,float(DSTAR)/10)
+        weight=mp.active_weights(x0);pairs,moved=pair_bank(xx,nn,x0,nb,region,weight,float(DSTAR)/10)
         report["changed_all_domain_short_pairs"]=pairs
         report["full_pair_addresses"]=records(out/"joint_changed_short_chord_search_nodes.npz",p=xx,n=nn,p0=x0,n0=nb,
-                region=region,moved=moved,exterior_count=np.array(nextt),ribbon_s=data["s"],ribbon_u=data["u"],
+                region=region,moved=moved,ambient_active_weight=weight,exterior_count=np.array(nextt),ribbon_s=data["s"],ribbon_u=data["u"],
                 joint_changed_sha=np.array(EXACT["changed"]))
         report["status"]="complete first new full-complement force, marked rim modes, changed shoulder and exterior jets, and sampled short pairs"
         report["scope"]="Analytic formulas at the new actual addresses; the numerical outer roots, finite curvature and incidence samples, P1 harmonic energies and forces do not bound the true all-surface reach or supply an exact common metric."
