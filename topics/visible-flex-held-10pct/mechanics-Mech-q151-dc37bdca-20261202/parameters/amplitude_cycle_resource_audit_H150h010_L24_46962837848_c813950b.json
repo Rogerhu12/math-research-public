@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-resource-budget-ff7-parent-46962837848",
+  "reviewed_code": "11e66d616a6b1f8eaf70863d5e87c6b0d6d16958",
+  "numerical_source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+  "request": "parameters/amplitude_native_cycle_H150h010_L24_from_46962837848_093_request_c813950b.json",
+  "request_sha256": "e62550bf337c6c04bbc84257a295287efd85d7fc6559b9e4dbc2fd6741d8f7ca",
+  "parent_run_id": 46962837848,
+  "parent_artifact_id": 15680367331,
+  "parent_zip_sha256": "6a439c8d1b889a96e161dd2d651fd260b16cf2431c5ef52f635200d5968a6774",
+  "source_inspection": [
+    {
+      "source": "f92840498a5bd4726cc983abe683612c1039e204",
+      "blob": "18bbffd18c6b1e82d49ca98d2b51881212b1abba",
+      "recipe_start_line": 284,
+      "recipe_end_line": 294,
+      "complete_step_count_check_line": 446,
+      "wallclock_check_line": 448,
+      "next_target_read_line": 450
+    },
+    {
+      "source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+      "blob": "814ff0dcc35d926c49139893871414c7e7b5aaae",
+      "recipe_start_line": 288,
+      "recipe_end_line": 304,
+      "complete_step_count_check_line": 477,
+      "wallclock_check_line": 479,
+      "next_target_read_line": 481
+    },
+    {
+      "source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+      "blob": "814ff0dcc35d926c49139893871414c7e7b5aaae",
+      "recipe_start_line": 288,
+      "recipe_end_line": 304,
+      "complete_step_count_check_line": 477,
+      "wallclock_check_line": 479,
+      "next_target_read_line": 481
+    }
+  ],
+  "scope": "Read the original official artifact, compare default 10 and requested 40 accepted-step budgets with the same 15000-second complete-step boundary, and replay the seven-state phase predictor handoff. No new physical equilibria."
+}
