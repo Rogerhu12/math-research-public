@@ -12,8 +12,8 @@ concurrency:
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
-  FROZEN_SOURCE: eb09c7ed8b330f6d107f7c8b9d7713f66f02fdfa
-  RULES_READ: eb09c7ed8b330f6d107f7c8b9d7713f66f02fdfa
+  FROZEN_SOURCE: 9db44119fe1cb089993720e50e4006d217d866c0
+  RULES_READ: 9db44119fe1cb089993720e50e4006d217d866c0
 jobs:
   actual_five_registered_meshes:
     runs-on: ubuntu-24.04
