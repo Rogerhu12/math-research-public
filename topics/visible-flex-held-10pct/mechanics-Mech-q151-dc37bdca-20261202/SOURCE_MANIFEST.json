@@ -755,6 +755,36 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_H020_fixed_sync_second_actual_prefix": {
+      "receipt": "results/contact_H020_fixed_sync_second_prefix_4f20805d.json",
+      "receipt_sha256": "96d052b62c7d6ce19ecb0d777d742591960af882722251043e89afb569837ded",
+      "retained_original": 85,
+      "retained_actual": 130,
+      "new_required_loaded": 15,
+      "source_space_convergence_asserted": false
+    },
+    "hand_H040_compliant_sync_original_completed_wrapper": {
+      "receipt": "results/contact_H040_compliant_sync_official_wrapper_4f20805d.json",
+      "receipt_sha256": "d1181c4feeb1a7e21fc7e58125c00dfb60f01a22ea4684d43a369fb1e05a8d9f",
+      "original_loaded": 145,
+      "original_releases": 10,
+      "formal_binary_reception": "requested",
+      "no_new_equilibria_for_archive": true
+    },
+    "batch32_actual_space_peak_and_prefix_requests": {
+      "request": "parameters/extension_jobs_4f20805d_batch32.json",
+      "request_sha256": "761012d72138841a431bc5bbf2c30a39dba39f4c674d0ad0fac6b2947bfe297c",
+      "jobs": [
+        "contact-F15-outgoing80-kp256-K12-to-K16",
+        "source-H060-real-full90-L2-to-broad-shoulder-L3",
+        "fold-a90-K33-G5-same-field-strain-peaks-256-to-512",
+        "contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive"
+      ],
+      "status": "prepared",
+      "original_other_jobs_repeated": false,
+      "K33_new_deformed_Hessians": 0,
+      "L3_requested_equilibrium_cases": 1
+    },
     "hand_30deg_K16_actual_up_down": {
       "up": {
         "receipt": "results/contact_F15_30deg_increasing_K12_K16_received_4f20805d.json",

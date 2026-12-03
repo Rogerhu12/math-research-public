@@ -1,0 +1,30 @@
+{
+  "schema": "q151-h040-archive-then-h020-second-continuation-v1",
+  "phase": "finished",
+  "received_plan_sha256": "d49652b657826034368c8f6f917daa8b8c458a1417e99e9619adef6e362e3379",
+  "second_plan_sha256": "f57ca6144e899e41ef454def55cb69231753a366453b1ba183e40a87dd4d9663",
+  "stages": {
+    "original_h040_compliant_sync": {
+      "script": "contact_held_physical_readback_received_4f20805d.py",
+      "expected_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+      "output_directory": "held_h040cs",
+      "status": "completed",
+      "elapsed_s": 2.7243737570000093,
+      "returncode": 0,
+      "actual_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb"
+    },
+    "actual_h020_fixed_sync_from_130": {
+      "script": "contact_resume_second_measured_4f20805d.py",
+      "expected_sha256": "236a1d357c196fcdf78449e3c06cd5db7df7152456f05e1bcf11176f3d489b26",
+      "output_directory": "h020_fixed_sync",
+      "status": "returned nonzero",
+      "elapsed_s": 0.35293963799999517,
+      "returncode": 1,
+      "actual_sha256": "236a1d357c196fcdf78449e3c06cd5db7df7152456f05e1bcf11176f3d489b26"
+    }
+  },
+  "both_stages_succeeded": false,
+  "actual_native_continuation_succeeded": false,
+  "original_archive_read_succeeded": true,
+  "exit_policy": "The process status follows the actual h020 continuation. The independent h040 reception has its own recorded status."
+}
