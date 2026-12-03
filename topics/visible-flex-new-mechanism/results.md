@@ -1,5 +1,14 @@
 # 结果索引
 
+## 2026-12-03 22:09 UTC：旧硬扇严格排除、新完整负肩与真实三联合步
+
+- **已证明：** [连续二形的质量坐标传播及原g硬扇厚度排除](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)，run47210764951在整个见证区间Dκ>10.11913，原硬扇从任短正领仍达此处；所有同一旧g、同一硬扇的精确完成不合厚度。
+- **已证明的真实端片：** [全角缓负肩、解析正盘及高度释放](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)，新肩自身上下合并法管>.25、κ<3.48，材料幅>.7518；两独立正盘κ<3.68，H∈[.85,1.22]允许由实桥发展决定。完整同g厚桥仍未找到。
+- **实存数值记录：** [原95分钟中断后的五seed与唯一选择](notes/2026-12-03-47192228131-the-interrupted-perspective-sphere-selected-physical-seed-four.md)，纯reader47210772060确认seed4、0已存完成线性阶段；不猜未保存耗时。
+- **新实际数值进展：** run47212955128/job144634875364从该seed4作3完整联合步，接受.18/.065/.18；末state2733eba4真实common .3875066056、phase1.2653081886、κ5.96563696、D下2.94148418、flow+.0690500，全角钟导≥.93840462。已有连续球界，尚无全管和共同1e−6。完整官返note接续登记。
+- **已证明的有限候选门：** [两切向阵的逐方向一阶准确双SOC与全方向四次式](results/R938-two-moving-tangent-columns-have-a-first-order-accurate-finite-common-metric-test.md)；实际乘积必须实算，单材料点的所有方向不代整面。
+- **当前首次科学：** 新真肩两层4096/8192及.94解析盘出口run47214013855，源3d0/c743/3110、cfg4a365668、wf c0c63ba6。首47213392848没有job，仅修pip YAML格式后首次实际启动。
+
 ## 2026-12-03 21:31 UTC：整参数强盘、单静态充分条件与完整新开腰
 
 - **已证明：** [每个参数、整个真实盘的强度量](results/R938-the-strong-metric-on-every-point-of-every-registered-positive-disk-is-certified.md)，run47203870988全12跨有向包围，Gram≤8.225e−8；这是连续径向发展位置的全域证书，有限离散图另计。[仅新增四站的十三站共端参数jets](notes/R938-thirteen-shared-phase-jets-repair-the-interpolated-Dirichlet-disks-with-four-new-stations.md)给实际输入与成本。
