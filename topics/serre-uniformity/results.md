@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1850：二次极大边界、纤维积与深一邻分量的完整补项**：[R1850](results/R1850-original-quadratic-CM-boundary-and-maximal-neighbour-supplement.md) 用余切维数与 Nakayama 证明原二次边界同为 $B=\mathcal O\times_\kappa W$，故统一全部 $t\ge2$。真实 Smith 长度为 $(e,1)$；$e=1$ 的指定 whole 有明确非零邻分量补，$e\ge2$ 恰消掉且唯一裸方向由原周期决定。完整 even/CM 最高幂、原标度和同一 $\delta$ 均保留，未宣称整个行非零。
+
 - **R1849：浅非极大三次的真实 whole、强制正 p 补与指定单位**：[R1849](results/R1849-original-shallow-cubic-CM-forced-supplement-and-complete-row.md) 在原 $B=W+\pi^2\mathcal O$ 证明饱和图参数恰为导子 $\pi^2\mathcal O$；两个裸终端均不可无补升至 $p^2$。对实际 $\Omega$ 算出 $k_{\rm corr}=\bar d_\zeta\bar\upsilon(0)((A-a_0)\Gamma_-/p\bmod\pi)\ne0$，并连同两原 CM 列、全 GH 与同一 $\delta$ 写成完整行；补项非零尚不排支。
 
 - **R1848：同一 S 的 conic 纤维、两份固定截断与原整数位**：[R1848](results/R1848-original-conic-Frobenius-fibre-and-fixed-series-calibration.md) 在 $s=t^2+3/t^2-3,\ v=t^2-3/t^2$ 上，原 $G=t^{p^2}S(1/t)$ 精确为 $G-T=s^{np}vA+v^pC^p$；$A,C$ 由固定 $\varphi=(1-2s-s^2/3)^{-1/2}$ 的两份截断给定，Hasse 零槽和首系数都由真实微分证明。真实平方标记读 $G(b)=T+v_b(A+C)$，参考 $b=1$ 严格固定 $T$，保原 $t_b$。全部活动根成四元轨道，四个 p 重根仍支付实际高留数；总 J 非零另待。
