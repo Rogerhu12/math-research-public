@@ -1,0 +1,49 @@
+{
+  "schema": "q151-original-held-complete-official-wrapper-reception-v1",
+  "source": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-sync-L2/run.json",
+    "receipt_sha256": "9b7c120705f82e9dd5dbaa25956f1156541e8334022c684b9360e380511f991a",
+    "artifact_id": 15711799302,
+    "zip_sha256": "8fa946932074ede63ffce2d88ae661b90f9c91ddfc983294df756ecca98d93f1"
+  },
+  "job": 143624525736,
+  "zip_bytes": 1370124,
+  "original_declared_counts": {
+    "loaded": 145,
+    "releases": 10,
+    "releases_missing_coefficients": 0,
+    "readback_completed": 155,
+    "readback_planned": 155
+  },
+  "small_wrapper_sha256": "3b4a6510540408770382d37dfbd1e5e6ebdacbfa16fcafef4ae4356d4bb032e2",
+  "formal_members": {
+    "contact_run.json": {
+      "bytes": 1932,
+      "sha256": "3b4a6510540408770382d37dfbd1e5e6ebdacbfa16fcafef4ae4356d4bb032e2"
+    },
+    "cycle.json": {
+      "bytes": 584622,
+      "sha256": "3f64e8267ba440a93601c9e1591b8cf179baa465c404a7c771fb405701509948"
+    },
+    "readback.csv": {
+      "bytes": 102442,
+      "sha256": "f1d34091c2a0f48e1cbbf5e5d90583d181750879bd31e5d0717b7a52be350f3e"
+    },
+    "readback.json.gz": {
+      "bytes": 281815,
+      "sha256": "fd4ff8b4ef03a06f20baba6c0b223d0f88143888a48e618904ceadebb0c6c53c"
+    },
+    "states.npz": {
+      "bytes": 901176,
+      "sha256": "8c0ad07b044da157f3ce2721f7747be873d8ba69dcf40e214af845fb58322b91"
+    },
+    "trace.csv": {
+      "bytes": 172169,
+      "sha256": "df7e9068ff43a9fe54371a4b67c931bdcf187f7a1c551284b4e7eb04d27f249f"
+    }
+  },
+  "scope": "The wrapper and original run receipt were read. The binary arrays and full physical tables will be verified and reduced from the original archive on the runner."
+}

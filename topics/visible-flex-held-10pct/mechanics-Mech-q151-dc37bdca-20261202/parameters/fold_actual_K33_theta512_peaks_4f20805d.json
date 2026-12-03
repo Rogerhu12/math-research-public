@@ -1,0 +1,28 @@
+{
+  "schema": "q151-actual-K33-G5-256-to-512-absolute-peak-only-v1",
+  "fold_plan": "parameters/fold_source_center_4f20805d.json",
+  "fold_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "parent": {
+    "producer": "47067350701/1/fold-source-a90-K33-G3-to-G5-actual-center/15701110800/9acdc8dde2ce51e1967dd518b6ef8bca6884688868fa785bebab411f651bcecc",
+    "receipt_sha256": "10414c10a8f2e6713f132164d86cde153b2fa3edda793ff9f576b88343389380",
+    "document_sha256": "9e5a3897819749d13263321e5e5ef2e045ef75d5aee5954abc76fb7540de4b85",
+    "npz_sha256": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127",
+    "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+    "K": 33,
+    "order": 5,
+    "h_mm": 0.015847406463374427,
+    "C_mm": 8.329933189429706
+  },
+  "baseline_256": {
+    "producer": "47088786322/1/fold-a90-K33-G5-same-field-angular-128-to-256/15708614312/4b668d850cd5d3081e06b44f86467f9e70818f63a6fd81c3525fdf5385fb558f",
+    "receipt_sha256": "544cb5b76efcafd0e7ce163d4716793e4a005d23d2dcc0e1c66dff0574a8cfa8",
+    "members_sha256": {
+      "fold_theta256_fixed_field.json": "25360050ac02195b29a2d8edc6c90c17a919f8746817cfe183ee3b280f3e5592",
+      "existing_128_256_traces.json": "48aea13f64230d5b4659b13a87f44467656f97f23f30ce2cd556535493089c4b"
+    }
+  },
+  "original_gradient_tolerance": 0.00002,
+  "adjacent_relative_tolerance": 0.02,
+  "new_deformed_Hessians": 0,
+  "new_equilibria": 0
+}

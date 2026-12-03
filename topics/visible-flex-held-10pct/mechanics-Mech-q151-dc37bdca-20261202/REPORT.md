@@ -682,7 +682,7 @@ K21、K25等已完成的正有限维谱直接复用，不增设谱端值的2%门
 
 全部运行、脚本、参数和输出散列见[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json)、[复现步骤](REPRODUCE.md#11-自由瓣幅与腰部滑动接触补算)及各小回执；大数组仅留生成代码、工件身份与哈希。
 
-当前H010/F1.875只在原归一载体采样门被拒，未组新H或求平衡；本批诊断有限精度来源，并接收已完成的原M7与45°K25档。手持30°两实际K16态继续K20，0.4 mm固定/同步从真实90态只补剩余55态及释放。各项出处见[本批签名](results/extension_progress36_actual_hand_space_and_source_receipts_4f20805d.json)。
+当前手持30°两实际K16态继续K20，0.4 mm固定/同步从真实90态续算；80°固定同kp256细接触网只升K16。原0.2 mm固定/同步第二段已存130态，只续剩余15态及释放；0.4 mm弹性/同步原145+10态已实际完成，仅接收原档。自由壳先核满幅L2→宽肩L3，K33同场只补512角读峰；源位置和两侧分支不因此改变。[batch31签名](results/extension_progress36_actual_hand_space_and_source_receipts_4f20805d.json) · [batch32签名](results/extension_progress37_actual_space_and_peak_followups_4f20805d.json)
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 

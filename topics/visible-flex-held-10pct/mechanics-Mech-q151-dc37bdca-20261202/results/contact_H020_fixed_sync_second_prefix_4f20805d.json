@@ -1,0 +1,68 @@
+{
+  "schema": "q151-h020-fixed-synchronous-second-partial-reception-v1",
+  "case": "contact-h020-fixed-sync-L2",
+  "original": {
+    "run": "46926975423",
+    "job": 143624525865,
+    "source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "artifact": 15689905866,
+    "zip_sha256": "f59fe03fe5543845ab0eb6cc3a42800d3444cd367ced7d21f76dc8d2e6cfb2c0",
+    "states_npz_sha256": "b8c9752caf9140484b401415c33c8847cd5d1b77c92d6020f5a02b0bb2aa8f3f",
+    "registered_rows": 85
+  },
+  "latest": {
+    "run": "47047599804",
+    "job": 144051255016,
+    "source": "03b785b6bfc87c3f7256bcd1a9edcf1a0739adfa",
+    "artifact": 15712470843,
+    "zip_sha256": "83547bd1972559e57b83e571434114fd418b50237aca7f4fd887aadc2cba51d1",
+    "zip_bytes": 898231,
+    "official_sha256": "2d711bc1b10f21e9e2c27e85ce582e7484896275e89ef41052f529b7fee0d929",
+    "compact_member_sha256": {
+      "contact_resume.json": "458410857fc8cc74a31ff8cbac045b73b408ec5fd7cda96a119535e86d0bb8da",
+      "contact_resume_parent_replay.json": "838251870cd4502f22723c2d61a4d5586cb5e0ebefbb89cede113ff6f3a1d494",
+      "contact_run.json": "8c1a83c33d7b35d6d63d112a67ae67bf759e61b018773b76f4f7f6d18dba26e8"
+    }
+  },
+  "budget_stop": {
+    "stage": "cycle",
+    "status": "time budget exhausted",
+    "wrapper_exit": 124,
+    "original_native_budget_s": 18000
+  },
+  "original_prefix_rows": 85,
+  "appended_rows": 45,
+  "appended_stationary": 45,
+  "inconclusive_original_indices": [
+    13,
+    15,
+    49,
+    51
+  ],
+  "inconclusive_append_indices": [
+    87,
+    123
+  ],
+  "retained_loaded": 130,
+  "retained_released": 0,
+  "last_link": {
+    "index": 129,
+    "source_index": 128,
+    "theta_deg": 75,
+    "direction": "decreasing",
+    "source_x_sha256": "977aee5f49e4edcb3b93d3c1f3dac8c706433aae26a577132e6e5458c0d85c4a",
+    "source_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "x_sha256": "93624bf8c4e8578fce6fb02ba6848b04a2c49ec0ac5eca50f5c4ada305a9668e",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "stationary": true,
+    "stability_status": "no_resolved_negative"
+  },
+  "remaining": {
+    "next": 130,
+    "from_parent": 129,
+    "next_theta_deg": 70,
+    "loaded": 15,
+    "releases_and_readback": "Original producer schedule follows the complete loaded path."
+  },
+  "scope": "Native sampled prefix and signed provenance. No independent source-grid or spatial convergence follows from this partial archive."
+}
