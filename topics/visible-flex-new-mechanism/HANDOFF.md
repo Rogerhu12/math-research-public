@@ -39,7 +39,7 @@ rho=.36+.64J12，角频44，材料半差>.94。p=1+t⁴/64，真肩到t*=5882007
 [全部560跨修复](notes/R938-J12-all-radial-spans-remove-the-hidden-spike-and-leave-a-global-bridge-defect.md)47103206684/job144242045588：12局部回撤均劣零，保旧collar/盘。新8步第三网Gauss1.39090868/径RMS.45882436/κ6.243174，三缝~1e−13，Gauss有号功.19336628，径纬位置差.59959/极散.342；仍未闭。state111089/a0a7c0da，audit35060642/73b9723e，art15717196770/54615087/9626104a。
 [真实新领首次证书](notes/R938-first-continuous-comparison-to-the-real-returned-J12-quartic-bridge-collar-20261203.md)47102913066：全部380盒/98×256真六jet，终形界56.574/3.093/.339太宽；art15717090411/3710531/bd5dae98。精确B积分与Hermite参考分列，源78e0dc18勿重。
 [同标消差actual](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)47105559764/job144250312638：源12f528d0，同u直接r/s消差，入口上界2.68410降.03762151；更有严格真下界ell>.00647792、m>.0003208479、n>.00000712248，r/s各>.03644585（不同材料点）。旧129接口固定时不能任意精化三迹。复用全部旧forcing/增长，领全形界2.07997/.121839/.015977；末六jet见note，仍非小缝。summary3787/4ae640cd，art15719335163/72054/99f12535；外6485904639ns含5893158028ns。exact下一改输入：从已付真实mass384端只向前新.028，不重74/444，输出高分辨整周原材料口。
-global源8080932b/配置46946b1/wfbb529189已三方审：从a0a7整桥一次放开7个C4 logp控制与正盘真实2/4/6/8 Dirichlet，保14282全模，非零边值才新MA校正，独验全560跨/正盘。现旧129只作候选方向探索，终闭同g精化必须换真口。当前已审待主干触发；后续考虑真n驱动Volterra共同p和两Codazzi/平均Gauss的全局重述，不把均值消掉当完整Gauss闭合。
+global源8080932b/配置46946b1/wfbb529189已三方审：从a0a7整桥一次放开7个C4 logp控制与正盘真实2/4/6/8 Dirichlet，保14282全模，非零边值才新MA校正，独验全560跨/正盘。现旧129只作候选方向探索，终闭同g精化必须换真口。主干三件已发，待实际官返；后续考虑真n驱动Volterra共同p和两Codazzi/平均Gauss的全局重述，不把均值消掉当完整Gauss闭合。
 
 ## 分工与继续
 
