@@ -37,7 +37,7 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [新关断47048948420](notes/R938-the-actual-two-fixed-curvature-shutdowns-and-their-first-flat-rings.md)：保0..68，1/128关p″后开锥，真实B=.309127911。两层仅22/23新圈后失稳，不再硬推。原粗/细zip40e530ce/35918559、3ea659c6/73013417全存。
 [新精确曲线回执47053493381](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：从B真切向有限coeff归一化定义闭C及T*。fine定义a7c6bd78/13215；B与旧角T差7.65e−7、Xtt.001451、Xtu.000514，未C²接回原场；新1/1024六jets8ac49fb3/1292460。
 [正根式恢复47054985434](notes/R938-the-restored-positive-radicands-and-an-exact-short-conical-width.md)fb7d/50830：修signed平方与径平方差，2048/8192×144/176bit全有有限结果，0PDE/0旧六jets重复。原直接盒仅width0 j正，正width仍宽界；真正指定点1/128过薄、1/64焦点继续成立。
-[严格width1/65536整圈嵌入平锥](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)由同次fine8192记录仿射λ推得j>.0249及三几何门，真Gram恰等于ds²+p²du²。左CK有真负小环但宽度未定；仍未追回原腰、未整帽、无全正常管。exact进一步只针对同一角变量组合Taylor收紧1/1024及主半径，勿重复旧PDE/浮点图。
+[严格width1/65536整圈嵌入平锥](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)由同次fine8192记录仿射λ推得j>.0249及三几何门，真Gram恰等于ds²+p²du²。左CK有真负小环但宽度未定；仍未追回原腰、未整帽、无全正常管。联合角Taylor入口22342d/71fbd2已推：同一Laurent不变量G,J,D先合再包j和主半径，4096/8192角×4/5阶覆盖0..1/256；0PDE/0旧六jet/旧Darboux盒重复。工作流顺便0科学读取既成7.7116e−7 summary核所有finite/有理前缀，不重算480s。
 
 ## 其他可转移输入与已排对象
 
