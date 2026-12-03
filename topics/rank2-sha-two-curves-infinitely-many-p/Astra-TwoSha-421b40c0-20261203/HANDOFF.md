@@ -41,7 +41,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
 R40完整形式平方为A_geom/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²；ord A=2 ord Rθ且ord A≥2r等价Fθ⁰∈δʳH，仅已证小权盘收敛。R44在tame满阶且I*=0时消掉全部首奇极，扩大全纯半径至首偶壳；wild满生成另需非Wieferich条件。即使无bad假设也已有该处亚纯延拓，不能直接增加允许亚纯uniformization的André半径。R43不声称正密度或wild生成；R46也未从bad反设推出代数化。
 
-R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。大素分母二次主项/多个固定角同s的gcd控制、统一复半径另稿已核；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
+R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。R47补充给大素分母精确主项3 log(Nα)n²/(16π²)，固定k角同s的gcd总质量O(n^(1+1/k))，有限表lcm主项相加。统一复半径另稿已核；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
 
 正在完成普通split原theta的ST有界测度及其完整signed平方、固定Hα的full moving Hecke迹，以及真holomorphic CM Hida单支tangent。两曲线joint边界必须保留weight1商G/F_i及实际相对端点；不能把weight2 cusp投影当全部原读数。
 

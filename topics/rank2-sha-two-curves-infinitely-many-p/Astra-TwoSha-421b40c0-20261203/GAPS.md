@@ -278,3 +278,6 @@ R45校正测试含原log B̃与真Hida权导数除F。其在外环的额外log t
 ## R47：真实算术tail已逐位定位
 
 p>n的原Hα分母与原κ_m在每个有限place的精确差值相等，无坐标变换损耗。该处residue order≤n，通常并非全群p±1；usual中央整除不直接控制它。另一方面，forcing在对角X中有无限有理q-difference秩，故不能把p-line trace零当Di Vizio所需的有限秩full curvature零。待证仍是同一原分子的全球消除上界或不同的有效全球接口。
+
+
+R47二次补充已将同一s、多固定Gaussian角的共同分母用真实lcm相加，gcd有power saving。它仍是对τ=0的必要条件，不是bad反设已经给τ=0，也没有把原κ_s的复大小误当全Weil高度。

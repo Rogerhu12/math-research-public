@@ -230,3 +230,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R47 — 大素数算术大小与无限秩Gaussian差分
 
 [完整证明](results/R47-large-prime-arithmetic-size-and-infinite-gaussian-difference-rank.md)：在每个p>n处，Gauss–Manin B/T截断及逆参数变换为整GL_n，故Hα前n项的最大分母精确等于max_m(v(α^m−barα^m)−vκ_m)_+。同order指标必须取所有原分子的最小赋值；Stewart已刊定理给每个大支持指标的真正大素数除子。另原forcing的所有Gaussian乘法平移在C(X)上线性独立，排除直接套有限秩q-difference curvature定理。完整保留André的τ、ρ和亚纯uniformization条件；不把目前的中央整除换成非central大素分母抵消。
+
+
+## R47 补充 — 原大素分母的二次主项与同指标共同除子
+
+[完整证明](results/R47-supplement-quadratic-large-prime-mass-and-common-gaussian-divisors.md)：对(n+1)/2<s≤n且4|s，D_s=|Φ_s(α,barα)|的p>n部分两两互素，其log总量精确为3 log(Nα)n²/(16π²)+O(n²/log n)。所有小素损失仅来自s±1质的稀疏例外及rad(s)，全证明不依赖Stewart逐指标定理。对k个独立固定角，同一s的gcd总质量O(n^(1+1/k))，于是有限表同s lcm的二次主项严格相加。若所有原Hα满足τ=0，同一个原κ_s须在除o(n/log n)的指标外吸收整个lcm。没有证明实际分子无法抵消；原κ_s的factorial小素分母仍必须计入其高度。

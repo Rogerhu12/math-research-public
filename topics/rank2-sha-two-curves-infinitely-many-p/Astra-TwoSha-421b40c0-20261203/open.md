@@ -91,3 +91,6 @@ R45已付真Hida修正和三边界读回原I*；继续计算真实relative边界
 
 
 R47已定位p>n完整原分母，并排除在X中直接有限秩q-difference化。继续同一κ_s的多α共同分母及分子高度；factorial小素分母必须保留。
+
+
+R47二次分母和任固定k的同s gcd已付；继续原κ_s的按素数正/负高度及其usual非central接口。

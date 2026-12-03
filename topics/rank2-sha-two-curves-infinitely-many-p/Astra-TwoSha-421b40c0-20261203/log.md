@@ -208,3 +208,8 @@ R46实际推75219b9db128329557c1cb1c9917c63d3ae1d68a。根全审最新版R45 3b6
 R45已实际推cefdf90d30fcb2dbedd3037bcddc86464b574052，#17评论7377446361。根全文核R47 88fc0d9e5757ace4e8d5ad5bdf6f7412ecef11f8；所有Gauss–Manin factorial、GL_n整逆、same-order最小分子、Stewart大素数与每place估价、模函数域的X超越及finite Gaussian translates独立均通过。读Stewart作者站刊本Th1.1 pp294–295、DiVizio7.1.1的精确模数与有限秩前提、Tang3.1完整τ/ρ及uniformization定义。H已压缩保留全部现前沿和规则提交。
 
 R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19de3e654f9c；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 20:01 台北：R47二次主项补充
+
+根全审ec4ffa0009df05789689b4dcc7ad37d64a20ca8f，重算Σφ(4m)主项、p|s的完整LTE和2位例外、s±1素数稀疏损失、全部place权重及exception计数。对多个角的同s prime-power gcd，复核Teich循环群、k维指数盒碰撞和各p唯一order，确得O(n^(1+1/k))；逐素lcm差由pair minima控制。保留原分子抵消缺口。
