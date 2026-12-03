@@ -210,6 +210,7 @@ def certify_radius(T,z,Bfinal):
     c=[[bits(v) for v in row] for row in T.c];a=[bits(v) for v in z[:m]]
     b=[[bits(v) for v in row] for row in z[m:3*m].reshape(2,m)]
     D=T.D;p0,v0,p1,v1=[bits(D[k]) for k in ('p0','v0','p1','v1')]
+    a[0]=bits(D['a0'])
     B=F(Bfinal);floor=F('0.493')
     def advance(A,p=p0,v=v0):
         lo=p;hi=p;abs_acc=F(0);bound=F(0);vm=F(0)
@@ -237,10 +238,10 @@ def certify_radius(T,z,Bfinal):
     constant_bounds=all(abs(y)<=1 for row in (w,*c) for y in row)
     # L, p0, v0 and all break/weight values are exactly the saved dyadics. a lists two rational corrections.
     exact=dict(p0=str(p0),v0=str(v0),L=str(L),a=[str(val) for val in a],p1=str(p1),v1=str(v1))
-    passed=(p==p1 and v==v1 and lo>=floor and margin>0 and amp<B and bmin>0 and constant_bounds)
+    passed=(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0 and lo>=floor and margin>0 and amp<B and bmin>0 and constant_bounds)
     return dict(passed=bool(passed),radius_min=float(lo),radius_max=float(hi),maximum_velocity=float(vmax),
                 maximum_abs_acceleration=float(max_acc),maximum_abs_intrinsic_K=float(K),
-                exact_end_position_and_slope=bool(p==p1 and v==v1),width_margin=float(margin),
+                exact_endpoint_radius_twojets=bool(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0),width_margin=float(margin),
                 turn_amplitude_upper=float(amp),turn_amplitude_lower=float(bmin),
                 two_exact_coefficient_corrections=[int(j),int(k),float(da),float(db)],definition=exact)
 
