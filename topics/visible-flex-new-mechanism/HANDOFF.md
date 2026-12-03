@@ -20,7 +20,7 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 
 [夹紧定义](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保6fd6全75圈到t*=.326517005228893；外区以旧188图固定3840角Cartesian位置加三主迹Hermite及自由XYZ/正则极，全部六jet来自同一位置。真角尾修正有公式但尚未量化，finite seam Xuu差2.6952e−5不自动等于C²连续证。
 [首实际47062752065](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md)：两新12-eval fit都取半步，三持出共同g误差.229534/.235838/.237566；实际g0全phase .53335/.54943/.54859。κ=4.471180764在t*=+.018低轴；Dsample2.944688故κD/10=1.316623。法球有限quotient约.255非reach下界。冻结新8bf5d50bfcc8b64ee660d814d68e37fa4b8ee55795d27946c3ac228facffa8aa/5895；summary40325/27bd12af，art15698565278/11659164/aba182ff。旧PDE/旧fit/旧12位置读均0，不重此两新fit。
-[首60列实体Hermite47064954150](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)六非零因新空间曲率峰拒，冻结零；随后47068223515从9c309原plan补全phase/曲率/法弦及C²信域，满步metric/phase/主导曲率项均改善但次主动弦比略差，原逐门Pareto仍选0。不是60维无益的排除；下一采用真正总厚度预算、较早cut68及宽空间函数。
+[首60列实体Hermite47064954150](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)六非零因新空间曲率峰拒，冻结零；随后47068223515从9c309原plan补全phase/曲率/法弦及C²信域，满步metric/phase/主导曲率项均改善但次主动弦比略差，原逐门Pareto仍选0。不是60维无益的排除；新cut68至C+.42整区间加速度Jacobi/三迹桥已触发，真68/74完整3840迹保持，统一总厚度预算。
 同次新几何读：保护6fd6全75圈、r=.30四正常管多项式全已存材料标签为正，最小.022190/.146387/.032258/.022616；径/角连续包络仍待证。整新帽四门有负值。
 
 ## 同一wide肩：连续近似与真实精确分开
