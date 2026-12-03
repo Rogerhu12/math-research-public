@@ -66,3 +66,9 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 
 
 第三输入现已真正完成全时C²闭嵌入、D<2.98、reach≥.30、全O3材料位移>.93及δE>0，见[R938真实厚族](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)。继续只针对同一自由帽桥的共同g与严格同参精化；两真肩、整非旋转盘、刚运mark已各自冻结度量。已有R927传播唯一性要求精确圆作用在有限分段解析p、|p_s|<1区贯穿全部曲率符号；不能把加入负K或局部旋转带当同g解锁。查已付R731/R925后构造真正特征圈/非解析接续，同时推进直接完整位置求解。
+
+
+## 2026-12-03 新原始平台肩、标量全闭恢复与两类实际失败
+
+已证明[平方半径全闭Darboux恢复](results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md)：固定g下全厚约束凸，E=0全S²可直接恢复真C²闭面。当前要在自己的平台肩/完整极盘之间实际找一条满足这些约束且E→0的同g标量序列；uniformization误差版本在审，不等于已存在序列。
+新平台run47144130590真正付两独立肩；fine保存圈Gram8.486e−8但二导两网差至.0335，输入只能作有限新候选。宽腰orbit四个新全位置全拒，73947af3不变；两个signed点LP违反零非负权所需w″≥0。第十一P2/3与.37真实实桥κ5.216915/4.246508，公共度量必要下读.912436/.791595；这些都不再重算。下一宽腰输入硬保完整3502963浅盘并放开自由环，全部指标重新属于同一个实体。
