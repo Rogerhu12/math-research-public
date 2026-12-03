@@ -23,7 +23,7 @@
     },
     {
       "path": "scripts/r938_jointly_fit_the_positive_normal_coordinates_free_Dirichlet_caps_and_real_pole_positions.py",
-      "blob": "8e5cc0f91fdeef6c50bf5b3d742b7c57c7d0aacb"
+      "blob": "4139ee1639e2f5f7cc3cbf87fa7b722505f7b812"
     }
   ],
   "parent_config": "computations/hairpin-three-spindles-full-registered-torsion-20261203.json",
