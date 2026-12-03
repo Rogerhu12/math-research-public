@@ -427,4 +427,6 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 
 完整核验由J(u,D)逆算子得到simple principal parts及quasi-period唯一性、dyadic有限Fourier式、可分离三角行列变换、真实E♮紧化曲面上的有限jet切触界与矩形满秩。区别连续minor上界和指定Gram非零；不宣称额外Smith gain。 前条R69 native 281a09e32bd133ae930fec7258b6e5a67c8a0993，实际pull 468c2765e187c5596c9b88e2c6af24abcdb95bc3；每次pull核两public规则未变。
 
-- 2026-12-03 23:28 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：R69-integrality 原终端操作随环境失效未进入main，远端404已核；按根8/17以小文本API补交完整证明、更新三份规则未变。原raw S所有良素整，固定坏位代价O(n²)已付；目标未完成，继续真实跨角与原投影非消失。
+- 2026-12-03 23:23 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：R69-integrality 原终端操作随环境失效未进入main，远端404已核；按根8/17以小文本API补交完整证明、更新三份规则未变。原raw S所有良素整，固定坏位代价O(n²)已付；目标未完成，继续真实跨角与原投影非消失。
+
+- 2026-12-03 23:24 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：相邻L5(3)、L15(3)的有理证书给两原elliptic germs恰四阶接触，首层像的真实Miller函数恢复原径向除子；完整证明见 results/R67-supplement-fourth-contact-and-actual-elliptic-miller-divisor.md。嵌入文内的纯Fraction证书在23:18环境中断前已实际运行通过；不保存可重算数表。继续原第二读数的除p首位。
