@@ -8,7 +8,7 @@
 
 新形的另一个g、另一边界、有限点、独立六jet、弱矩、静态厚载体、缩带或极小振幅均不能代替此验收。位移、直径、厚度、异像和度量必须属于同一材料、同一族。完整位置图需要其真实导数，Gauss–Codazzi场还须实际发展、全缝、极点和单值。
 
-## 2. 宽腰：接真实8b40bc86完整位置
+## 2. 宽腰：接真实73947af3完整位置
 
 保护6fd6原有限腰/双肩至cut68；其连续Gram和.3005正常条带仅用于保护部分。14cc→e36c→8e52→ff3417→11574327→8b40bc86均有原态和费用，不能重做九步、首Schur核/21试、空间凸族8 LP/48试、c199八接受。最新[全物理回执](notes/R938-the-accepted-signed-affine-wide-sphere-and-its-joint-metric.md)给三网同纬联合一个H，最优共同误差.044960585、全有序相位.093995193；均值共同.067233702及实际κ3.553023169反升，.306κ1.08722509仍超预算。连续D≤219779186886816737/72057594037927936、材料比>.3056672，flow+.08749387只是有限读数。
 
@@ -56,3 +56,10 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 
 
 [新四次真实同步下降](notes/R938-four-simultaneous-metric-phase-and-curvature-decreases-on-the-wide-sphere.md)已将joint common/phase/rκ−1降至.04466420424/.09338934986/.08665044915；所有十二次实际试验均改善三项，但更大四种步幅未真测。下一步直接从40已付方向中取末两方向，按原父位置补大步全图，不再受旧保守锥排序的三试上限。之后用[实际法向帽](results/R938-a-sharper-convex-curvature-bound-from-the-actual-range-of-the-normal.md)和新物理自由度继续。
+
+
+## 最新完整输入与下一实际工作
+
+[十四个未付大步实返](notes/R938-fourteen-previously-unmeasured-physical-steps-on-two-returned-sphere-directions.md)取得完整73947af3；真common/phase/rκ−1=.04430258849/.09200795698/.08514564926。原有限锥主要高估来自共同钟，现用[固定目标下四物理射线消元](results/R938-projecting-the-common-latitude-metric-into-four-physical-Rayleigh-rays.md)，在真峰附近扩实际位置基底；旧40LP与14实试不再重复。
+
+[第4盘连续全正常管](results/R938-the-true-fourth-expanding-positive-polar-disk-and-its-complete-signed-normal-strip.md)已完整通过；[标量Fourier恢复](results/R938-the-whole-registered-expanding-polar-disk-from-scalar-radial-Fourier-equations-and-one-boundary-frame.md)可付新低模后控制全盘配准。第九全部24世界桥不合，后继使用[双真jet球环嵌入桥](results/an-embedded-world-bridge-with-two-prescribed-rim-jets-in-a-spherical-annulus.md)，先核所有片的球投影图条件，再新建无折桥。全closed reach、一个g全族及δE仍未核销。
