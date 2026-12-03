@@ -208,3 +208,36 @@ $B_C,e_D$ 中消费，不能漏项或相互代替。
 实际消费者仍必须绑定候选自身的 canonical、保存 jet、
 原 field、collar、中心导出、已付同桥及来源字节。
 在这些输入实际回包以前，本条不报告候选的度量数值。
+
+## 5. 已实现的通用入口与独立核对
+
+[数学核及文件入口](../scripts/resume_980f70e5/certify_signed_cartesian_bridge.cjs)
+的 SHA-256 为
+fcec6140ee999b036aa4c35c262c1a7a4597354fe0324e02a7d3fcce41324142。
+命令行依次接收：完整有号导出、同一分段桥、它实际消费的中心旧桥、
+自己的 collar 目录、原 geometry 文件、明确绑定文件、输出前缀。
+
+绑定文件列出 canonical、stored_jet、export_sha256、
+piecewise_bridge_sha256、centered_bridge_sha256、collar_sha256、
+collar_raw_sha256、collar_receipt_sha256、geometry_sha256、source_sha256，
+以及可选 subdivisions（默认四等分）。
+程序核对中心旧桥与新桥的准确 base 包、它们实际消费的接口和 collar、
+自己的完整六项修补、原几何字及所有科学依赖。
+每格记录三个有号 Gram 的包围和独立传播收费，逐格保存可恢复检查点；
+它不重新求解原场、传播 626 格或更改已有桥的几何。
+
+[独立解析核对](../scripts/resume_980f70e5/verify_signed_cartesian_bridge.cjs)
+的 SHA-256 为
+413dde3cde01f3d6e5d356854b9fe5aa7e00ee724cdfa4cfb30ed2f7d5d784c7。
+在十个闭格、有非零正常和切向二 jet 的精确解析模型中，
+720 个有理角/径点的完整三项 Gram 均被包含；
+原 exactInner 的 36 个有理端字逐项相同；
+原十三窗给出的 22 次径向度量与新多项式系数的总差落在其舍入球内。
+准确平面三项 Gram 的全域余量至多 $259\,2^{-240}$，
+另有四个无效输入被正确拒绝。
+
+这些核对检查实现中的相位、径向尺度、原存储字和抵消；
+全域正确性仍来自前四节的有向运算证明，
+不把 720 个点当作连续域证书。
+此入口尚未消费 bf5e 或其他真实候选；若自己的既有完整帽预算已经满足，
+不再为该候选额外运行它。
