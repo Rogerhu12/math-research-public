@@ -1,0 +1,55 @@
+{
+  "identity": "All-height physical exterior variance and four new finite deformations",
+  "source_script": "scripts/torsion_helix_whole_exterior_harmonic_variance_adjoint.py",
+  "source_git_blob": "b4ca8c1952822d5f4b79b05abe9eaea39d71abc2",
+  "dependency_blobs": {
+    "scripts/torsion_helix_actual_full_analytic_exterior_leaves.py": "edef28abacf8a9b6bc4bfd6d8f91deff039e150b"
+  },
+  "artifacts": {
+    "core": {
+      "run": 46918772533,
+      "job": 143594043439,
+      "artifact": 15626755746,
+      "bytes": 10073,
+      "sha256": "df180ac28abec2fac47bba5635792c28bd044fecb28fdeb531430b74a656c30d",
+      "summary_sha256": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad"
+    },
+    "exterior": {
+      "run": 47016611888,
+      "job": 143947536688,
+      "artifact": 15677479500,
+      "bytes": 4876590,
+      "sha256": "bb1139efc34d81e871443712ac14d4047a6185eb7aedf782f1fcb48d5939d8f4",
+      "summary_sha256": "9fb308a2e4be7d4ed0436436b2a022b4c4ddb730d1d4a5fe350426db9ee8db57"
+    }
+  },
+  "saved_states": {
+    "exterior": {
+      "name": "actual_exterior_harmonic_measure.npz",
+      "sha256": "3e53b4e03a15220ae50c202f3a3b920519a088ab9bcecb5e009c17e7f0babb38"
+    }
+  },
+  "argv": [
+    "--parent",
+    "received/exterior.json",
+    "--state",
+    "received/exterior-states/actual_exterior_harmonic_measure.npz",
+    "--parent-sha",
+    "9fb308a2e4be7d4ed0436436b2a022b4c4ddb730d1d4a5fe350426db9ee8db57",
+    "--state-sha",
+    "3e53b4e03a15220ae50c202f3a3b920519a088ab9bcecb5e009c17e7f0babb38",
+    "--parent-source",
+    "topics/visible-flex-new-mechanism/scripts/torsion_helix_actual_full_analytic_exterior_leaves.py",
+    "--core",
+    "received/core.json",
+    "--step",
+    ".00005",
+    "--degree",
+    "12",
+    "--order",
+    "4",
+    "--output",
+    "result"
+  ],
+  "scope": "Restore the actual outer Dirichlet field. Solve only the adjoint and four changed finite shapes. This exterior is a proper subdomain of the protected complement."
+}
