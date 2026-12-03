@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1849：浅非极大三次的真实 whole、强制正 p 补与指定单位**：[R1849](results/R1849-original-shallow-cubic-CM-forced-supplement-and-complete-row.md) 在原 $B=W+\pi^2\mathcal O$ 证明饱和图参数恰为导子 $\pi^2\mathcal O$；两个裸终端均不可无补升至 $p^2$。对实际 $\Omega$ 算出 $k_{\rm corr}=\bar d_\zeta\bar\upsilon(0)((A-a_0)\Gamma_-/p\bmod\pi)\ne0$，并连同两原 CM 列、全 GH 与同一 $\delta$ 写成完整行；补项非零尚不排支。
+
 - **R1848：同一 S 的 conic 纤维、两份固定截断与原整数位**：[R1848](results/R1848-original-conic-Frobenius-fibre-and-fixed-series-calibration.md) 在 $s=t^2+3/t^2-3,\ v=t^2-3/t^2$ 上，原 $G=t^{p^2}S(1/t)$ 精确为 $G-T=s^{np}vA+v^pC^p$；$A,C$ 由固定 $\varphi=(1-2s-s^2/3)^{-1/2}$ 的两份截断给定，Hasse 零槽和首系数都由真实微分证明。真实平方标记读 $G(b)=T+v_b(A+C)$，参考 $b=1$ 严格固定 $T$，保原 $t_b$。全部活动根成四元轨道，四个 p 重根仍支付实际高留数；总 J 非零另待。
 
 - **R1847：内图真实整序充要条件、迹一二次型与外图唯一标签**：[R1847](results/R1847-original-Cartan-graph-ramified-reduction-converses.md) 在真实分歧超奇异 $j=1728$ 位，选原正商号 $\pi_0$ 后，分解等价于 $4k(p-k)-t^2=qf^2$、原迹同余及 $(t+f\pi_0)/2$ 的真实整性；奇奇支须保原二挠作用。迹一给至多 $7\sqrt p$ 个候选及交集根积 $\le6(4p)^{7\sqrt p}$。对 $p\equiv1\bmod4$，外图以 $\alpha=ab i$ 覆盖各实际分歧位；普通或 $q>p^2$ 时仅唯一符号标签，其域一般随位而变。
