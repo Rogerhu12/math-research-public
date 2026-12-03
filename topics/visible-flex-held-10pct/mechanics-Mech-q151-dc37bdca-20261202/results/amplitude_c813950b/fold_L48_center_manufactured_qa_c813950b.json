@@ -1,0 +1,17 @@
+{
+  "status": "passed_manufactured_checks",
+  "archive_fields_verified": 3,
+  "rejected": [
+    "wrong_event_state",
+    "unconnected_large_lobe",
+    "different_positive_grid",
+    "relaxed_thin_dual",
+    "unsafe_member",
+    "singular_direction"
+  ],
+  "local_delta_C_h_mm": [
+    -0.01,
+    -0.0001
+  ],
+  "scope": "Manufactured coefficients and local equations. No physical field, next-space fold or critical thickness evaluated."
+}

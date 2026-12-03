@@ -90,7 +90,7 @@ def source(a,p):
 def source_view(dst,mesh,n):
     v=SimpleNamespace(n=n,n_meridian=mesh["n_meridian"],n_angular=mesh["n_angular"],n_extra=dst.n_extra,
             geometry=dst.geometry,length=dst.length,frame=mesh["frame"],gauge_n_angle=mesh["gauge_n_angle"],
-            control_n_angle=mesh["control_n_angle"],family_order=mesh["family_order"])
+            control_n_angle=mesh["control_n_angle"],family_order=mesh["family_order"],meridian_nodes=None)
     if (v.n!=3*((v.n_meridian-1)*v.n_angular+6)+v.n_extra or v.frame!=dst.frame
             or v.gauge_n_angle!=dst.gauge_n_angle or v.control_n_angle!=dst.control_n_angle
             or v.family_order!=dst.family_order or v.family_order!=24):
