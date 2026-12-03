@@ -1,0 +1,11 @@
+{
+  "run": "47114020726",
+  "job": 144280111527,
+  "case": "H060-L2-fixed-from-i1-a0-30-60",
+  "producer": "901854f041e1de98959391078257000ba3806681",
+  "artifact_id": 15734473401,
+  "zip_bytes": 2221112,
+  "archive_sha256": "5ecd18693e34682e9e417d53eb87a47398776faf5742ea4504a51269279fa821",
+  "manifest_path": "results/runs/47114020726/extension-1-H060-L2-fixed-from-i1-a0-30-60/run.json",
+  "manifest_sha256": "2c500cbfa45dcc5e92f0482399e8a9790816a31bfea2b4af4e25f3e47bb2c2c3"
+}
