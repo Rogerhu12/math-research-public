@@ -57,3 +57,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 - **已证路线调整（2026-12-03 06:51:21 UTC）**：[真实内在Ω](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)在原同一连通解析torus真点严格非零，保留任何原开片的自由S¹静态载体路线关闭；[固定开片C⁰正缺口](results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)也排除该路线趋真序列。仍须构造完整宽腰共同g封帽，或更换整个外皮/构造一般改变空间像的等距路径。无题目完成声明。
+
+
+- [真实精确平锥回执](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：新解析C/T*已保存，fine入口二阶与旧场仍差.001451/.000514。连续整带包围的有符号平方/非有限分母须修，仅恢复本次定义，不重复数值六jets；长锥1/128厚度、1/64焦点严格失败，改后续形状才能继续。
