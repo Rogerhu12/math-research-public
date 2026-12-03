@@ -9,3 +9,5 @@
 - [R4：E219/E3 的匹配平方类与原第一分点行](results/R4-e219-e3-matched-central-squareclasses-and-original-row.md)：匹配 −219、−3，导出同一原二次式；以线域和 Hasse 导数给实际 Frobenius 商首位。
 
 - [R5：全部短中央权由一个平方决定](results/R5-all-short-central-weights-determine-one-square.md)：完整控制超几何尾项和整 isogeny 投影；平方多项式刚性排除所有惰素数上的原二项抵消，仍缺首位的无限素数非零。
+
+- [R6：单一固定实际 Coleman 单位和原 Mellin 最小零阶](results/R6-one-fixed-rational-coleman-unit-and-minimum-mellin-order.md)：构造真正有理函数 R*，保留完整两标记，给严格范数恒等、全部原深层矩及首项最小估值；允许二或三阶非零的较弱有限性入口。
