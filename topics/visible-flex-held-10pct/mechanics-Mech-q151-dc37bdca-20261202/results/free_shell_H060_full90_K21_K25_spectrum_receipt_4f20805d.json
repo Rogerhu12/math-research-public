@@ -1,0 +1,192 @@
+{
+  "schema": "q151-receive-H060-K21-K25-full-source-tangents-v1",
+  "run": "47049154422",
+  "attempt": "1",
+  "case": "source-H060-full90-K21-K25-tangents",
+  "solver_step": "success",
+  "source_sha": "b11f63af6311775b28f21bb77277481a79dfc4e7",
+  "driver_sha256": "db3f64b6880387387861794a0a250eab1b93c14306ff3ee0a7656c5b09534b6f",
+  "receipt_path": "results/runs/47049154422/extension-1-source-H060-full90-K21-K25-tangents/run.json",
+  "receipt_sha256": "b590e7e3e1b8b0f0922979c0a72aa9697f5b6b2b482d8288b768be30e3510881",
+  "artifact_id": 15691683248,
+  "artifact_zip_sha256": "fa4a0e0a3292e5dabe345206d853eb81d2b11b7b877d0fabd00aaf37c87eb41e",
+  "artifact_bytes": 10742,
+  "published_at": "2026-12-03T06:29:32Z",
+  "full_comparison_path": "results/runs/47049154422/extension-1-source-H060-full90-K21-K25-tangents/output/full90_K21_K25_spectrum_comparison.json",
+  "full_comparison_sha256": "69958168bcc58d2768a8280ec5777145738e6ba834178b4517ba626153f15daa",
+  "stages_sha256": "18eaefe68d4805f5483256f132d21a5883ead708f1d4bc39ec9eb0632a252a75",
+  "physical_reference": "Original 48x128 natural material Hessian, restricted to each fixed-C registered section",
+  "scope": "Registered fixed-amplitude 90 degree section at h=.6 mm and M=5. Source G3/G5 integrated at each original stationary field. Full K-space eigenvalue convergence is assessed independently.",
+  "radial": [
+    {
+      "K": 21,
+      "x_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309",
+      "G3_G5": {
+        "lambda_min": {
+          "coarse": 0.051689658011367635,
+          "fine": 0.05168965801148739,
+          "absolute_difference": 1.1975143099363095e-13,
+          "relative_to_abs_fine": 2.3167386978458566e-12,
+          "passes_2pct": true
+        },
+        "lambda_max": {
+          "coarse": 19.741787011316273,
+          "fine": 19.74178701131629,
+          "absolute_difference": 1.7763568394002505e-14,
+          "relative_to_abs_fine": 8.99795362183786e-16,
+          "passes_2pct": true
+        }
+      },
+      "both_numerically_positive": true,
+      "coarse_negative": 0,
+      "fine_negative": 0
+    },
+    {
+      "K": 25,
+      "x_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c",
+      "G3_G5": {
+        "lambda_min": {
+          "coarse": 0.040033321774999076,
+          "fine": 0.04003332177510148,
+          "absolute_difference": 1.0240419623386288e-13,
+          "relative_to_abs_fine": 2.557973999987996e-12,
+          "passes_2pct": true
+        },
+        "lambda_max": {
+          "coarse": 24.445943957073098,
+          "fine": 24.445943957075237,
+          "absolute_difference": 2.1387336346379016e-12,
+          "relative_to_abs_fine": 8.748828183494634e-14,
+          "passes_2pct": true
+        }
+      },
+      "both_numerically_positive": true,
+      "coarse_negative": 0,
+      "fine_negative": 0
+    }
+  ],
+  "spatial": [
+    {
+      "from_K": 21,
+      "to_K": 25,
+      "fine_space_comparison": {
+        "lambda_min": {
+          "coarse": 0.05168965801148739,
+          "fine": 0.04003332177510148,
+          "absolute_difference": 0.011656336236385907,
+          "relative_to_abs_fine": 0.29116585183384674,
+          "passes_2pct": false
+        },
+        "lambda_max": {
+          "coarse": 19.74178701131629,
+          "fine": 24.445943957075237,
+          "absolute_difference": 4.704156945758946,
+          "relative_to_abs_fine": 0.1924309797166761,
+          "passes_2pct": false
+        }
+      }
+    }
+  ],
+  "stages": [
+    {
+      "K": 21,
+      "M": 5,
+      "order": 3,
+      "physical_coefficients": 708,
+      "tangent_dimension": 700,
+      "classification": "positive_on_entire_section",
+      "negative_count": 0,
+      "near_zero_count": 0,
+      "lambda_min": 0.051689658011367635,
+      "lambda_max": 19.741787011316273,
+      "stationary_input_projected_inf": 0.0000010654582825002368,
+      "independent_energy_gradient_FD_relative": [
+        2.91369365194968e-10,
+        1.8254466734336023e-10
+      ],
+      "lowest_pair_relative_residual": 2.8997946235026565e-15,
+      "processed_chunks": 328,
+      "symmetry_relative_upper_bound": 8.271794935363315e-14,
+      "eigenvalues_sha256": "cd86ad2c9c9fb3b341132acbf496c918648a94b3a21a05c0c29da4a4d1a9edcf",
+      "symmetric_H_sha256": "e745224b2266571412db4b2362d1cb4c33de0326381c2bbb01c0813122b0246b",
+      "actual_elapsed_seconds": 90.39499058700005,
+      "source_result_SHA256": "c55a7614d60567b44059ad3c0abf5640472da0fe2aa4e5ba42dab37d41af761b",
+      "x_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309"
+    },
+    {
+      "K": 21,
+      "M": 5,
+      "order": 5,
+      "physical_coefficients": 708,
+      "tangent_dimension": 700,
+      "classification": "positive_on_entire_section",
+      "negative_count": 0,
+      "near_zero_count": 0,
+      "lambda_min": 0.05168965801148739,
+      "lambda_max": 19.74178701131629,
+      "stationary_input_projected_inf": 0.0000010654699519568704,
+      "independent_energy_gradient_FD_relative": [
+        2.987105030987866e-10,
+        1.8063482054192248e-10
+      ],
+      "lowest_pair_relative_residual": 2.613605242332225e-15,
+      "processed_chunks": 556,
+      "symmetry_relative_upper_bound": 9.539211340602199e-14,
+      "eigenvalues_sha256": "ba0b7324954258edc560828973dca55ab134d9a6cd3be8d1b63aa6adbfc06a22",
+      "symmetric_H_sha256": "f2527e21d64849a37a208c174477483d9141e3af4927d1f9d7217cb269c17746",
+      "actual_elapsed_seconds": 137.028437575,
+      "source_result_SHA256": "8bfda1629041b151309d7f6baa0ca00fc1fa4efd0909891f61f05d072fdc4d68",
+      "x_sha256": "7bc3d3d12613a361021944f3fa5cbb47156196326f2a044aace67ca4e5873309"
+    },
+    {
+      "K": 25,
+      "M": 5,
+      "order": 3,
+      "physical_coefficients": 840,
+      "tangent_dimension": 832,
+      "classification": "positive_on_entire_section",
+      "negative_count": 0,
+      "near_zero_count": 0,
+      "lambda_min": 0.040033321774999076,
+      "lambda_max": 24.445943957073098,
+      "stationary_input_projected_inf": 1.3608067380647525e-7,
+      "independent_energy_gradient_FD_relative": [
+        2.6527850474760977e-10,
+        1.8545697188154118e-10
+      ],
+      "lowest_pair_relative_residual": 4.499844159825844e-15,
+      "processed_chunks": 328,
+      "symmetry_relative_upper_bound": 1.6698420006058544e-13,
+      "eigenvalues_sha256": "3fb84ce66933a9537000729e627fb1582a724d0c1de878a6b9750b82913d4a2f",
+      "symmetric_H_sha256": "93a71d1abba03d3a893c8a8573a58141d87a6df57e0fefa20bf83e230d56cfae",
+      "actual_elapsed_seconds": 94.15427974400001,
+      "source_result_SHA256": "0109fb96e95c1493d2707ac0eef3603fb07bd3b83ef3f0c5952538fe4f6fff0d",
+      "x_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c"
+    },
+    {
+      "K": 25,
+      "M": 5,
+      "order": 5,
+      "physical_coefficients": 840,
+      "tangent_dimension": 832,
+      "classification": "positive_on_entire_section",
+      "negative_count": 0,
+      "near_zero_count": 0,
+      "lambda_min": 0.04003332177510148,
+      "lambda_max": 24.445943957075237,
+      "stationary_input_projected_inf": 1.3604425901916559e-7,
+      "independent_energy_gradient_FD_relative": [
+        2.5580228944609003e-10,
+        1.6995964267919052e-10
+      ],
+      "lowest_pair_relative_residual": 4.289892332828454e-15,
+      "processed_chunks": 556,
+      "symmetry_relative_upper_bound": 1.8922987369408277e-13,
+      "eigenvalues_sha256": "e23b08f453eaff183f0ca711b156deafcafa64bd808969c989d22c340167b952",
+      "symmetric_H_sha256": "fd5b6af05e6b71363dc53d946550d220e9637516f68f841f254185de944c2820",
+      "actual_elapsed_seconds": 151.50708343399992,
+      "source_result_SHA256": "a6d5d590ec2fc27ae652f3113b75d81eb50e48f8e4e2f092bfb6fce97d8eea58",
+      "x_sha256": "796ae8a841e781fc26ecd46d752d57a2b5e0edea9f86f50be395a7555408c40c"
+    }
+  ]
+}
