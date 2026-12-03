@@ -1,4 +1,5 @@
 name: Held10 paid original angular curvature
+# Same-box symmetric spectral bound; replaces only this task's unstarted run.
 'on':
   push:
     branches: [main]
@@ -9,7 +10,7 @@ permissions:
   actions: read
 concurrency:
   group: held10-angular-curvature-980f70e5
-  cancel-in-progress: false
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
   RULES_READ: 2760e53ae322cb9de8b951d57b19f1ee5b76363e
