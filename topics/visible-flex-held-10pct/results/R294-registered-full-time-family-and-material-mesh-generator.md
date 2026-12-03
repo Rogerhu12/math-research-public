@@ -631,6 +631,19 @@ $$
 角向 BVP 对减去物理均值后的误差，不能用作对旧 $d_0$ 的绝对误差。
 完整候选仍未因本节的参数接线自动变成已完成闭图。
 
+这个准确常数也与族时间无关：绕 $z$ 轴旋转保持 $z$ 分量，
+而完整 $u$ 积分对周期角平移不变，所以
+
+$
+\frac1{2\pi}\int_0^{2\pi}
+ [(R_\alpha X(s_m,u-\alpha))_z-
+ (R_\alpha C(r_m,u-\alpha))_z],du=d_*.
+$
+
+因此采用 R212 的原全时共轭时不需重新选择竖移。
+下半面的符号由未标记北图的镜像产生，原上三、下一标记仍随后按固定材料点加入。
+
+
 新 `registered_family_vertical_placement.cjs` 定义
 `true_terminal_physical_mean_difference` 参数类型：
 绑定同 canonical、同肩字段、准确 cut、原 `du/(2*pi)` 平均、
