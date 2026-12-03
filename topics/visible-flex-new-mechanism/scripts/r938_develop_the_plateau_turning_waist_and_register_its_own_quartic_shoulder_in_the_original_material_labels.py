@@ -79,7 +79,10 @@ class OriginalWaist:
         state[0] = coef[:model.k + 1].real
         state[0, 0] = 1.
         target = theta + model.primitive(model.values(state[0])-1)
-        if np.min(np.diff(target)) <= 0 or target[0] != 0:
+        if abs(target[0])>2e-13:
+            raise ArithmeticError('reflection origin drift in initial label map')
+        target -= target[0]
+        if np.min(np.diff(target)) <= 0:
             raise ArithmeticError('invalid original-material label map')
         t = theta.copy()
         lo = np.zeros(len(t))
@@ -108,7 +111,10 @@ class OriginalWaist:
 
 
 def uniform_labels(u, data, counts, parity):
-    if u[0] != 0 or np.any(np.diff(u) <= 0) or u[-1] >= np.pi:
+    if abs(u[0])>2e-13:
+        raise ArithmeticError('reflection origin drift in physical labels')
+    u=u-u[0]
+    if np.any(np.diff(u) <= 0) or u[-1] >= np.pi:
         raise ArithmeticError('invalid arclength interpolation interval')
     abscissa = np.r_[u, u+np.pi, 2*np.pi]
     values = np.concatenate((data, data * parity, data[:1]), axis=0)
@@ -177,6 +183,7 @@ def run_level(out, opt, knots, uniform_count, doc, save):
             jet = newjet
         alljets.append(jet)
         reading, y, u = frame.physical(model,R,body,t,jet)
+        reading['floating_mirror_origin_label']=float(u[0])
         p,v,pp,_ = model.metric(t)
         C,Y=model.values(state)
         n = np.cross(y[1],y[2])
