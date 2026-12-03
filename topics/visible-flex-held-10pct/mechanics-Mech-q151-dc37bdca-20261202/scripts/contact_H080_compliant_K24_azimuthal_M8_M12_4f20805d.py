@@ -115,7 +115,6 @@ def run(a):
                 gap=p.gap,end=p.end,producer_sha256=digest(__file__))
         identity=sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
         ctrl=LoadedControl(fine,ex,cp,W,p,theta,identity)
-        ctrl.refine_contact_switch=True
         budget=min(a.kernel_cache_mib,max(0.,shutil.disk_usage(a.grid_dir).free/2**20-512.))
         def rule(nt,order,cap,share):
             stream=StreamedShell(fine,SimpleNamespace(geometry=geom),None,'source',nt,None,cap,order,a.grid_dir,share*budget,a.tile_rings,guard)
