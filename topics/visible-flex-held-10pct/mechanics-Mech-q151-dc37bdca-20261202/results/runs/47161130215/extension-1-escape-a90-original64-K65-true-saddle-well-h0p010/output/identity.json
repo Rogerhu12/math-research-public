@@ -1,0 +1,17 @@
+{
+  "contract": "38b7eb81c8ed5b352cee9d43baf9c7e4f74d5bdecc1e2e2637015e5d2f8725e9",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "anchor": {
+    "label": "center",
+    "producer": "47110704060/1/fold-source-a90-actual-K49-to-K65-G3-G5/15730061081/b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+    "report": "rule_pair.json",
+    "report_sha256": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d",
+    "receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+    "field": "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz",
+    "npz_sha256": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+    "x_sha256": "20e1a132bbcf0341e8281ad865f7c83046b77aeb3dbdb58442aa1cb6bfe2e25e",
+    "progress_sha256": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56"
+  },
+  "kind": "common_thin_wall",
+  "physical_wall_selector": 0.01
+}

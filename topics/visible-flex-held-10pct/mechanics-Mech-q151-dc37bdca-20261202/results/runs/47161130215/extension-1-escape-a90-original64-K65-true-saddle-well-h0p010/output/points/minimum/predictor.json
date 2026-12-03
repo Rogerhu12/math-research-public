@@ -1,0 +1,63 @@
+{
+  "original": {
+    "K65_true_center": {
+      "label": "center",
+      "producer": "47110704060/1/fold-source-a90-actual-K49-to-K65-G3-G5/15730061081/b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+      "report": "rule_pair.json",
+      "report_sha256": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d",
+      "receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+      "field": "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz",
+      "npz_sha256": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+      "x_sha256": "20e1a132bbcf0341e8281ad865f7c83046b77aeb3dbdb58442aa1cb6bfe2e25e",
+      "progress_sha256": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56",
+      "verified_receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911"
+    },
+    "K65_true_saddle": {
+      "label": "saddle",
+      "producer": "47125504537/1/fold-source-a90-K65-actual-lower-one-percent-side/15748130120/10c25eac87a7df6f40097d9d8fc3db7c7ec40195501d5b8f17c1ec5b6cdc4551",
+      "report": "source_side.json",
+      "report_sha256": "70ce3d85cbc2d8e8f3f65934a3d51ba6f74875bf212afc13c913a503fc98975d",
+      "receipt_bytes": 220356,
+      "receipt_git_blob_sha1": "7863bdeb2cc5368a233c8e7fc75745da594aec98",
+      "field": "points/saddle/G5/segment-00001/states/d9710f9b9112c92d55a7263f10efcb9344c5d56138d247f39143c3eca2beef0b.npz",
+      "npz_sha256": "d9710f9b9112c92d55a7263f10efcb9344c5d56138d247f39143c3eca2beef0b",
+      "x_sha256": "ed8de0d6d19350566faaa98f1c4a50abacc18695f81a532827fa8e1475d3e24b",
+      "progress_sha256": "c42326fc9efa892e44f58c51b444f84fd6194c4bf7593712f44f6e83bd731266",
+      "verified_receipt_sha256": "61b6d91d715ea841abd298c7149c26030b634f129f0e23672230d490aa6ddd98"
+    },
+    "K65_true_minimum": {
+      "label": "minimum",
+      "producer": "47125504537/1/fold-source-a90-K65-actual-lower-one-percent-side/15748130120/10c25eac87a7df6f40097d9d8fc3db7c7ec40195501d5b8f17c1ec5b6cdc4551",
+      "report": "source_side.json",
+      "report_sha256": "70ce3d85cbc2d8e8f3f65934a3d51ba6f74875bf212afc13c913a503fc98975d",
+      "receipt_bytes": 220356,
+      "receipt_git_blob_sha1": "7863bdeb2cc5368a233c8e7fc75745da594aec98",
+      "field": "points/minimum/G5/segment-00001/states/28e7afee49eae614544c67eff46113909c4e1786cde4289117db4d6cb92c2211.npz",
+      "npz_sha256": "28e7afee49eae614544c67eff46113909c4e1786cde4289117db4d6cb92c2211",
+      "x_sha256": "4d0e3f8c6c331072eb7a4b12e2a2ad8ba5e3319e3b4afaac2b0846a4d936ca15",
+      "progress_sha256": "5782d86d87d22a504f8ef0a99c33f1e39a5ebdb859d10561b2cc0cdbfc02bb1c",
+      "verified_receipt_sha256": "61b6d91d715ea841abd298c7149c26030b634f129f0e23672230d490aa6ddd98"
+    },
+    "old_lower_h_mm": 0.014594879706638782,
+    "absolute_new_h_mm": 0.01,
+    "square_root_scale": 5.671683330000215,
+    "initial_K65_field_sha256": "290f6b89250bfe114b2304f112179eff3efeb10c3c93f17a6596cdd97d94b937",
+    "target_K": 65,
+    "coordinate_restriction_relative_six_jet": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "lower_space_restriction_is_exact": true
+  },
+  "original_projection_source_sha256": "290f6b89250bfe114b2304f112179eff3efeb10c3c93f17a6596cdd97d94b937",
+  "projected_x_sha256": "7f6c98234933a52db64cf6044e9bdbcdb419c81d31c2609fed063b6e4782e75b",
+  "gauge_error_before": 7.96284332737798e-15,
+  "control_and_gauge_correction_l2": 4.874177132146631e-15,
+  "physical_h_mm": 0.01,
+  "C_mm": 8.839974748826801,
+  "source_stationarity_assumed": false
+}
