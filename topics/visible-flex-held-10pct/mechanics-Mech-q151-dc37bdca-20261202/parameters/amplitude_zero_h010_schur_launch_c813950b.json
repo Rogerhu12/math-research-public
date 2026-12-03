@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "run": 46932471762,
+  "numerical_source": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "purpose": "Read the original-span constrained Hessian and reduced harmonic response at two archived zero-amplitude H150 0.1 mm fields.",
+  "control": "polar_caps/cap1024/ring1024",
+  "common_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "common_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "reader_sha256": "d144d9a2131524bb8e3e9c1e47ef31922044b5faf944efa815ca86c32798e9af",
+  "bridge_sha256": "16685aafe3adf56c6a46539968172a1d1dd5d8c83d4cd5723120f4a7aac96d6d",
+  "cap_helper_sha256": "99bdef6eb8f2e56f910b48cb799e4e87a5968577dde15b1dd5018d11b672bd48",
+  "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "cases": [
+    {
+      "label": "H150-h010-P-F24-L12x16-a60",
+      "asset": 15678396450,
+      "zip_sha256": "046bf9ecbd9501ad860d5d05fb3846f0f03e70e0c7d17e3fb15ac11997204ef2",
+      "receipt": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L12x16-a60/H150-h010_P-F24-L12x16_a60_from_B.json",
+      "receipt_sha256": "c6406575d5037e33c6a512189462510cabe0057d2d3cb618246e4028779cb182",
+      "state_sha256": "a91688b3a5cae1daf36a28c62c599cc78411bb1c67e7b8cb895b05ca026025b9"
+    },
+    {
+      "label": "H150-h010-P-F24-L24x32-a30",
+      "asset": 15651591011,
+      "zip_sha256": "3abdc77a41229847b91e9d0a070c03476d6023526c0ccbc3bd539fc743f4633a",
+      "receipt": "results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_B.json",
+      "receipt_sha256": "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63",
+      "state_sha256": "bb0b36e9719c8f924a03666a5976919c7caa6f075b59d22d2cd757a969eb0faf"
+    }
+  ]
+}

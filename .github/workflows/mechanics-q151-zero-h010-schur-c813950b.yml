@@ -1,0 +1,111 @@
+name: Read radial curvatures at the two saved H150 zero-amplitude fields
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_zero_h010_schur_launch_c813950b.json
+permissions:
+  actions: read
+  contents: write
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  LABEL: zero-H150-h010-a45-common-G4-schur-readback
+jobs:
+  saved-fields:
+    runs-on: ubuntu-latest
+    timeout-minutes: 210
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+            topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pin the original numerical tree and saved fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tmp="$RUNNER_TEMP/zero-read"
+          mkdir -p "$tmp/frozen" "$tmp/receipt" "$tmp/controller" "$tmp/output" "$tmp/states"
+          cp "$TASK_DIR/parameters/amplitude_zero_h010_schur_launch_c813950b.json" "$tmp/request.json"
+          original=dd670fab43ae540d38a6ab700c108bdb835ac27b
+          git fetch --depth=1 --no-tags --filter=blob:none origin "$original"
+          git archive "$original" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" topics/visible-flex-held-10pct/scripts | tar -x -C "$tmp/frozen"
+          dir="$tmp/frozen/$TASK_DIR"
+          cp "$TASK_DIR/scripts/check_zero_radial_curvature_c813950b.py" "$dir/scripts/"
+          cp "$TASK_DIR/scripts/amplitude_exact_axes_bridge_c813950b.py" "$TASK_DIR/scripts/amplitude_restore_cap_axes_c813950b.py" "$tmp/controller/"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          cp "$donor" "$tmp/donor.json"
+          python - "$tmp" "$dir" "$TASK_DIR" <<'PY'
+          import hashlib,json,os,shutil,subprocess,sys
+          from pathlib import Path
+          t,f,task=map(Path,sys.argv[1:])
+          d=json.loads((t/'request.json').read_bytes())
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          assert d['run']==46932471762 and d['numerical_source']=='dd670fab43ae540d38a6ab700c108bdb835ac27b'
+          assert [row['asset'] for row in d['cases']]==[15678396450,15651591011]
+          assert sha(f/'scripts/check_zero_radial_curvature_c813950b.py')==d['reader_sha256']
+          assert sha(t/'controller/amplitude_exact_axes_bridge_c813950b.py')==d['bridge_sha256']
+          assert sha(t/'controller/amplitude_restore_cap_axes_c813950b.py')==d['cap_helper_sha256'] and sha(t/'donor.json')==d['donor_sha256']
+          for row in d['cases']:
+              p=task/row['receipt']
+              assert p.parent.name==row['label'] and sha(p)==row['receipt_sha256']
+              shutil.copyfile(p,t/'receipt'/p.name)
+              url=f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{row['asset']}"
+              meta=json.loads(subprocess.check_output(['gh','api',url]))
+              assert not meta['expired'] and meta['workflow_run']['id']==d['run'] and meta['digest']=='sha256:'+row['zip_sha256']
+              dest=t/(str(row['asset'])+'.zip')
+              with dest.open('wb') as out:
+                  subprocess.run(['gh','api',url+'/zip'],stdout=out,check=True)
+              assert sha(dest)==row['zip_sha256']
+          PY
+          python -m pip install -r "$dir/requirements.txt"
+          python "$dir/scripts/recover_inputs.py" --cache "$tmp/cache" --archived-basis
+          start_rules="$(git rev-parse "$GITHUB_SHA:README.md")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin main
+          pubmain="$(git rev-parse FETCH_HEAD)"
+          test "$start_rules" = "$(git rev-parse "$pubmain:README.md")"
+          git switch --detach "$pubmain"
+          printf 'ZERO_WORK=%s\nFROZEN=%s\n' "$tmp" "$dir" >> "$GITHUB_ENV"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level h010-saved-fields --mode fixed --label "$LABEL" --out "$tmp/output" --states "$tmp/states"
+      - name: Assemble the two original-span Hessians in separate processes
+        run: |
+          set -euo pipefail
+          cat > "$ZERO_WORK/driver.py" <<'PY'
+          import json,os,subprocess,sys
+          from pathlib import Path
+          t=Path(os.environ['ZERO_WORK']);f=Path(os.environ['FROZEN']);d=json.loads((t/'request.json').read_bytes())
+          for row in d['cases']:
+              r=t/'receipt'/Path(row['receipt']).name
+              entry=f/'scripts/check_zero_radial_curvature_c813950b.py'
+              command=[sys.executable,t/'controller/amplitude_exact_axes_bridge_c813950b.py','--frozen',f,
+                       '--cache',t/'cache','--parameters',f/'parameters/amplitude_batch_c813950b.json',
+                       '--expected-receipt',r,'--donor',t/'donor.json','--donor-sha256',d['donor_sha256'],
+                       '--witness-dir',t/('witness-'+str(row['asset'])),'--',entry,'--cache',t/'cache','--receipt',r,
+                       '--receipt-sha256',row['receipt_sha256'],'--artifact',t/(str(row['asset'])+'.zip'),
+                       '--artifact-sha256',row['zip_sha256'],'--state-sha256',row['state_sha256'],
+                       '--source-commit',d['numerical_source'],'--integration-sha256',d['common_integration_sha256'],
+                       '--peak-sha256',d['common_peak_sha256'],'--out',t/'output'/('zero_schur_'+row['label']+'.json')]
+              subprocess.run(command,check=True)
+          PY
+          python "$TASK_DIR/scripts/amplitude_cloud_supervisor.py" --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py"             --case H150 --level h010-saved-fields --mode fixed --label "$LABEL" --out "$ZERO_WORK/output" --states "$ZERO_WORK/states" --             timeout --signal=TERM --kill-after=20s 170m python "$ZERO_WORK/driver.py"
+      - name: Publish the small curvature receipts
+        if: ${{ always() && env.ZERO_WORK != '' }}
+        run: |
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level h010-saved-fields --mode fixed --label "$LABEL" --out "$ZERO_WORK/output" --states "$ZERO_WORK/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-zero-h010-schur-c813950b-${{ github.run_id }}
+          path: ${{ runner.temp }}/zero-read/output
+          retention-days: 7
