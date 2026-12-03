@@ -809,3 +809,13 @@ L2/L3全域读峰保留两场全部x及原G5径向坐标。先增加128个奇角
 各新场在2985维L2空间用真正源梯度驻定，保留旧L1余力核；原生切线仅作预条件，不作稳定性证据。独立G5读回后，能量/力/C、膜与各面峰分别输出原2%门。近满两点的端点力与能量割线给有限采样裕度，未算完整截面谱，也未证明整区间或排除其他盆地；这些限制在每个JSON内有字段，不等待单个应变峰通过才推进其他已具身份的能量路径段。
 
 [progress40](results/extension_progress40_actual_K20_and_source_path_segments_4f20805d.json)记录各脚本、参数、原生产run和哈希。本次根侧静读幅值恢复、控制、逐步父链与源核接口；全局协作者对两手持终态与分块/谱接口独立核查。实际运行结果仍以各后续run的小回执为准。
+
+### 11.48 第三十六计算批：细指垫真实K16后继与原60°档（4f20805d）
+
+冻结[batch36请求](parameters/extension_jobs_4f20805d_batch36.json)，SHA-256 b0b19801e8445ca14212d3941c692ad679fc47bb008ea56adb1c28215f573ac8。80°job使用contact_F15_nested_terminal_correct_4f20805d.py及签名80°参数，固定原96×3072指网、kp256、M8/F15，从真实K16/825允许方向只加204到K20/1029。原K16的分块A/W/H0、两源盲梯度和完整谱均有原成员/裸数组SHA；不重新求解父态，也不重开已通过的指积/罚轴。新的终态按原源驻点、各物量与本级完整允许谱实际核查。
+
+原60°只读job仅调用已在库的receive_D150_K25_and_new_native_folds_4f20805d.py（18217B，SHA-256 76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa），用received_original_fold_a60_K25_only参数读既有64环原K25、中心及原两侧状态。527065B的原run.json不通过API输送，由Actions读档；不重求原任何场，不把它混入48环源K21→K25序列。
+
+本批同时正式接收#39生产F1采样拒收和两已存L2/L3场的G5全域角峰。F1的native门通过但实际Gauss/半格门仍未过，未派新的F1求解。两场128→256峰轴已过，局部补点只修正原L2外峰，下一物理空间另行准备；无需为已过角轴重复512。脚本、参数、父场、原运行与每个小件SHA见[progress41](results/extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json)。
+
+本批另恢复第35批实际失败的四项，所有失败均为零次新平衡、零发布中间场。两30°父计划改用原双精度角29.999999999999996，并以另名signed_angle参数保存；登记fixture也逐字取同值，未放宽控制/谱/残差门。[两角字节修复回执](results/contact_F15_K20_K24_frozen_angle_repair_4f20805d.json)保留原失败ZIP、14个父成员与唯一不一致字段。两个幅值入口漏随提交的amplitude_source_field_bank_4f20805d.py配套接口已补齐（实际UTF-8 14351B，SHA3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb）；新增state_reader/write_rows可选入口和真实S/边界双谐波反力，默认旧入口保留。[两个125B失败件](results/free_shell_H060_L2_segment_bank_interface_failures_4f20805d.json)保留真实#40来源。原两幅值计划与求解器不变，均等实际失败归档后再派各自唯一恢复。

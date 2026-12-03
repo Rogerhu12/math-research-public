@@ -59,6 +59,8 @@ RECEIPTS = (
      ("fold_a30_same48_K25_actual_source_received", "H010_F1_sampler_and_original_M7_a45_archive_received", "H060_full90_real_L2_to_broad_L3_received", "fold_a90_K33_same_field_peak512_received", "batch34_actual_source_and_peak_followups",)),
     ("extension_progress40_actual_K20_and_source_path_segments_4f20805d.json", "d2180906fb77b44a044153e57b228eb21248f477fae9d2f7dcf90e9e53065bb7",
      ("hand_actual_K20_both_30_degree_branches_received", "batch35_real_K24_and_L2_source_path_segments", "batch34_actual_workflow_identity",)),
+    ("extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json", "5e90b1f59d7e10fd7fb99ebca53de85fa31e2ca651744ada965140aeb038ed8f",
+     ("hand80_actual_K16_received", "H010_F1_actual_registered_Gauss_sampler_rejected", "H060_L2_L3_same_field_global_angular_peak_received", "batch35_real_zero_equilibrium_failures_repaired", "batch36_actual_hand_successors_source_recovery_and_original_archive",)),
 )
 
 
