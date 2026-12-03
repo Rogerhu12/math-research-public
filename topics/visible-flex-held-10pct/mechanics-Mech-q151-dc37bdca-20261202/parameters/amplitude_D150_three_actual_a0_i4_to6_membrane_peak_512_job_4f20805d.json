@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "D150-three-actual-membrane-peaks-i4-i5-i6-source-angle512",
+      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_three_actual_a0_i4_to6_membrane_peak_512_4f20805d.json",
+        "--plan-sha",
+        "48355b40c0bffee48cb7588af7e2da98432eb4e826af6d59a5e217140c6d1689",
+        "--minutes",
+        "258"
+      ]
+    }
+  ]
+}
