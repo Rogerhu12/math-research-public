@@ -1,40 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Advance four remaining independent axes from actual signed states: the primary 80-degree hand penalty from kp128 to256 on the already checked fine contact grid; the three H060 L1 fields into a strictly nested local L2 space; the alpha30 source center from K21 toK25 with its original 48-ring control; and the H010 phase5 density from F3.75 toF1.875 at the same K41/M5 and theta256. No accepted native paths or existing source centers are recomputed.",
+  "purpose": "Complete the next independent source axes from actual signed fold fields: alpha45 and alpha60 original 48-ring K21 native centers each receive their own G3/G5 corrections, preserving reference thickness .034 and .028 mm; alpha90 holds the actual K33/G5 physical field fixed and complements its accepted 128 even azimuths with 128 new odd azimuths, then assembles the genuine 256-point complete spectrum and Schur complement. No original native solve or accepted even-node full tangent is repeated. A fourth read-only diagnostic uses the three actual L1/L2 pairs to locate signed membrane/bending redistribution and the additional/retained six-jet contributions across the local-support edge; it performs no new equilibrium or full Hessian.",
   "source_parameters": [
-    "parameters/contact_F15_outgoing80_fine_grid_penalty_parent_4f20805d.json",
-    "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
-    "parameters/fold_source_a30_actual_K21_to_K25_4f20805d.json",
-    "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json"
+    "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
+    "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+    "parameters/fold_actual_K33_theta256_4f20805d.json",
+    "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-outgoing80-fine-finger-kp128-to-256",
-      "script": "contact_F15_peak_penalty_axis_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_outgoing80_fine_grid_penalty_parent_4f20805d.json",
-        "--parent-plan-sha256",
-        "909fefb87613519062d8724b94e8d434ba7cd103004a8f9fb0e77ff5ebc5a4a3",
-        "--penalty",
-        "256",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4",
-        "--minutes",
-        "270"
-      ]
-    },
-    {
-      "name": "source-H060-three-real-L1-parents-to-local-meridian-L2",
-      "script": "amplitude_real_L1_to_L2_three_anchors_4f20805d.py",
+      "name": "fold-source-a45-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -43,18 +19,46 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+        "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
         "--plan-sha",
-        "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+        "68bf82ccbab54d7428032c572040a47574832d91055728ac5cc102f92adc5357",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--pair-rules",
         "--minutes",
-        "255",
-        "--max-steps",
-        "55"
+        "255"
       ]
     },
     {
-      "name": "fold-source-a30-actual-48ring-K21-to-K25-G3-G5",
-      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "name": "fold-source-a60-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+        "--plan-sha",
+        "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--pair-rules",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "fold-a90-K33-G5-same-field-angular-128-to-256",
+      "script": "fold_saved_K33_theta256_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -63,16 +67,16 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_source_a30_actual_K21_to_K25_4f20805d.json",
+        "parameters/fold_actual_K33_theta256_4f20805d.json",
         "--request-sha",
-        "9e1c2a16b8413438f398747b21d60d5ff4248dae341a04882a066297dbd23b97",
+        "33d17ad1bc72473e17dc8485a3e0091fe6df216927af7b95794d188c29541f28",
         "--minutes",
-        "255"
+        "245"
       ]
     },
     {
-      "name": "H010-alpha5-K41-F3p75-to-F1p875-theta256",
-      "script": "amplitude_phase_density_F1p875_4f20805d.py",
+      "name": "source-H060-three-L1-L2-complete-meridian-differences",
+      "script": "amplitude_real_L1_L2_distribution_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -80,14 +84,12 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
-        "--plan-sha",
-        "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+        "--request",
+        "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
+        "--request-sha",
+        "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
         "--minutes",
-        "255",
-        "--max-steps",
-        "55"
+        "230"
       ]
     }
   ]

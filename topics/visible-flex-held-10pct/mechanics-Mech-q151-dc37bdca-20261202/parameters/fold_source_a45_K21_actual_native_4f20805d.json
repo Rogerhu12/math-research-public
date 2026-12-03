@@ -1,0 +1,132 @@
+{
+  "schema": "q151-authenticated-native-angle-source-fold-plan-v1",
+  "original_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "source_archive": {
+    "run": 46931697963,
+    "case": "fold-a45-K21",
+    "artifact_id": 15703259747,
+    "bytes": 2067628,
+    "sha256": "89aece3b44319d56acf4fd29f14bbc8bbafda8173f55e0ba308363399049b68d",
+    "receipt_sha256": "8c5b77b52099ee1835fb572aa976ad967d67617b089b6b6d7a781f3e02fdcec9",
+    "fold_sha256": "7431c426c5bbc339357736816b6f0ce21f1bd1dadf18c27495c3dda9818d794e"
+  },
+  "native_archive_audit": {
+    "path": "results/runs/47078461543/extension-1-H010-alpha5-one-true-F5-plus-returned-originals/output/free_originals/fold-a45-K21/fold_a45_K21_native_archive_received_4f20805d.json",
+    "sha256": "dc2940b0e2930ee17e75dfc75087f06cc23500f5843f4c04e3ae78e4a78ba11d"
+  },
+  "frozen_geometry_and_shell": {
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "topics/visible-flex-held-10pct/scripts/smallcut_c2_representative.py": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
+    "topics/visible-flex-held-10pct/scripts/smallcut_center_lift.py": "fa748d2b9459db8e66f708d4dabbf813519faa296354585d32f8aa411fcc93c3",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/full_branch.py": "684abcf138448ace0f93830fa9d95aa525303ff964ea1877206584264c914c22",
+    "topics/visible-flex-held-10pct/scripts/geometry_605683e0_cone/physical_worker.py": "59668f4318fb3048db63095e5517bf1cdd7a02da362cef9891de9f92c89d8435",
+    "topics/visible-flex-held-10pct/scripts/resume_a1252693/geometry/phase_mesh.py": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/metric_384.py": "3f26033f1e44126d06f23ba869e1160322a2e4ac119738feb825fac53532c666",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_cut.py": "74b026fdbfb0e7697c4aaf5f8b2b828ee00c7dbaecdf170599b86991d2af338b",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/new_metric_dn.py": "76a7265e3d942f542b659504be66bada933b2c539d5c8118b1989f3331deac57",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_certify.py": "8e004b1d6c066446eb245e97ce514ad2b64804f3941f88e446f6fedc1e3abd7b",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_cap_darboux.py": "8c27c52795663b56f2e6c737bb551dbf81c1b40d4ca63e3fb99f2a8c0493f0a6",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_closed_mesh.py": "bf7ad8ac40efeeb3b6c6f643c1e99034b7950b352dfb612f2bc692801de3157a",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_cap.py": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/regular_tensor_certificate.py": "8142ea166aabd611ae57c533e88b3ffe77ce4416c1c5b80a1c63b514a94a9fda",
+    "topics/visible-flex-held-10pct/scripts/resume_605683e0/q20/resume.py": "732b1cc170e1a0932c059984b3fdfd43c3613c1e1cfeeb0f47ebd78e0126d54a"
+  },
+  "original_PathSolver_class_sha256": "de57468c38ed227ee65b177529e53046560c577f1d01ab583d7ba65bc2a9f18a",
+  "material": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "original_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "seed_h_mm": 0.034,
+  "C0_mm": 8.977422205948898,
+  "angle_deg": 45,
+  "initial_states": {
+    "center": {
+      "audit_label": "center",
+      "order": 207,
+      "key": [
+        0.027554708777,
+        0.905250589395,
+        true
+      ],
+      "path": "states/a27d7fca081ff382bb5e/5aad1fe136431dd3a9bf92a3.npz",
+      "npz_sha256": "1d5679f15928d06899a305b5775fc4542d3bd1fa1dae8b3ea33bcbe26409c265",
+      "x_sha256": "b5a10893a7ca260f2785c8effd29ce60ca5459f173a69d886a5ddde30faeb097"
+    },
+    "saddle": {
+      "audit_label": "lower_saddle",
+      "order": 237,
+      "key": [
+        0.02727916169,
+        0.887135090418,
+        true
+      ],
+      "path": "states/a27d7fca081ff382bb5e/231ee0e72cf2fd78a13b5243.npz",
+      "npz_sha256": "4ec14d3dbed0d44b537566ff567c4ed161989e43f72d0b202cfee484cdd9ab1d",
+      "x_sha256": "22032e5a2959f5755e75537265ee72b13d934776a8deaceef7bede1640e64770"
+    },
+    "high_min": {
+      "audit_label": "lower_minimum",
+      "order": 249,
+      "key": [
+        0.02727916169,
+        0.921729558448,
+        true
+      ],
+      "path": "states/a27d7fca081ff382bb5e/80cabdb71f3e2b7aa1d9ed98.npz",
+      "npz_sha256": "bbdcb144dcda19eb833affba64f9523d91bc8359fd87fd98a84b0905e3ddb9ea",
+      "x_sha256": "a93172b6471b3e4eca59682cf5483c376f90bc6aeda2453fa2a3a5f985911017"
+    }
+  },
+  "allowed_nested_levels": [
+    [
+      21,
+      25
+    ],
+    [
+      25,
+      33
+    ],
+    [
+      33,
+      49
+    ]
+  ],
+  "rules": [
+    {
+      "order": 3,
+      "angular": 128,
+      "cap_panels": 16
+    },
+    {
+      "order": 5,
+      "angular": 128,
+      "cap_panels": 32
+    }
+  ],
+  "native_side_margin_N": 0.00001981057363759722,
+  "original_bounds": {
+    "h_mm": [
+      0.001,
+      1.3
+    ],
+    "C_over_C0": [
+      0.38,
+      1.03
+    ],
+    "relative_bracket": 0.01
+  },
+  "section_gate": 0.00002,
+  "fixed_section_eigen_gate": 1e-7,
+  "raw_qualification": "Actual original alpha45 K21 native center and two lower-side roots authenticated in run 47078461543. The reference wall is 0.034 mm and original material control uses 48 rings. The native state is replayed once only; the G3/G5 source center, source sides and spatial claims require their own new actual results.",
+  "native_samples": 279
+}

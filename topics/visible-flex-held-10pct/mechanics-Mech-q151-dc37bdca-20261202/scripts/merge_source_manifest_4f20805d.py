@@ -47,6 +47,8 @@ RECEIPTS = (
      ("H060_local_L1_three_actual_equilibria", "a30_K21_actual_source_pair", "actual_K33_thin_fold_location_request",)),
     ("extension_progress34_contact_grid_and_actual_successors_4f20805d.json", "62996aaf227ed39f9085922bc29c295b464abf9280f58001d612e87dca516135",
      ("held80_actual_fine_contact_axis", "three_new_original_complete_held_cycles", "actual_K33_mode_location_received", "H010_one_true_direction_and_D150_archives_received", "batch29_four_actual_parent_axes",)),
+    ("extension_progress35_independent_source_axes_4f20805d.json", "793983cce69339fa7acb5851b7965d6e8bf4831ec6403efde320226d898ca3bc",
+     ("H060_local_L2_three_actual_equilibria", "H010_F1p875_original_sampler_rejection", "batch30_independent_fold_source_axes", "hourly_rules_1035_unchanged",)),
 )
 
 

@@ -1,0 +1,80 @@
+{
+  "schema": "q151-received-H010-F1p875-representation-only-v1",
+  "run": 47084885064,
+  "job": 144178268074,
+  "source": "82df62de08d92ab3fc1b2841553cc521ac2cecdc",
+  "zip_id": 15708461813,
+  "zip_bytes": 1800,
+  "zip_sha256": "79be01019abf436d453804862aad56b014707d976221705b0d1a6ab30cc23e61",
+  "receipt_path": "results/runs/47084885064/extension-1-H010-alpha5-K41-F3p75-to-F1p875-theta256/run.json",
+  "receipt_sha256": "7954c574b20750fff273d77c6aeda352a7f798ed35f77a1511f31aa8f8081c02",
+  "actual_output_sha256": "07ac6af50822cdc5d6c79afe521649b96f734ee7f66c8f60bf069ebad7feefa9",
+  "parent_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+  "parent_npz_sha256": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7",
+  "new_dimension": 1452,
+  "rank": {
+    "checked_new_half_phases": 48,
+    "raw_displacement_difference_singular_range": [
+      4.586626036240654e-7,
+      0.00022738093443879336
+    ],
+    "retained_phase_grid_deg": 3.75,
+    "candidate_phase_grid_deg": 1.875,
+    "source_fft": 256,
+    "representation_rank": 48,
+    "representation_floor": 1e-11,
+    "numerical_rank_pass": true,
+    "all_previous_coordinates_retained": true,
+    "frequency_mask_sha256_complex": "8545986fd53f7fef76cc909c6a0d94e0d4379eeffa2683c22437327607416479",
+    "old_size": 1404,
+    "new_size": 1452,
+    "change_of_coordinates_sha256": "2cedf2c2d6c5cb4d7138230c33c26e7252f45f0e50019032b4c6b463ce16fad6",
+    "true_phase_orbit": "The original cyclic material Fourier snapshots, including their original cap markers."
+  },
+  "transfer": {
+    "raw48_six_jet_worst": 8.31975091646299e-15,
+    "worst_raw_half_degree": 151.875,
+    "old_six_jet_relative": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "independent_all_new_normalized_columns_max": 0.0000017166643323210166,
+    "worst_new_individual_jet_relative": 0.022576268322456194,
+    "individual_jet_maxima": [
+      0.022576268322456194,
+      0.0008154942816565346,
+      0.000009646752567583826,
+      0.0000011905528507181062,
+      0.0000010940242901637336,
+      0.00000367926645776076
+    ],
+    "passed": false,
+    "source_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+    "embedded_x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+    "all_raw_seeds_sha256": "0ff25a099ecaaabf73d97448a9470998ce42125a7b33755dad2b15e93c539911"
+  },
+  "old_sampler": {
+    "max_individual_extra_relative": 9.470950615270315e-10,
+    "worst_enrichment": "phase_176.25",
+    "force_adjoint_relative": 4.2126262969870616e-15,
+    "tolerance": 1e-7,
+    "passed": true
+  },
+  "new_sampler": {
+    "max_individual_extra_relative": 0.000001614083324242541,
+    "worst_enrichment": "new_F1p875_47",
+    "force_adjoint_relative": 1.0175193484045722e-14,
+    "tolerance": 1e-7,
+    "passed": false
+  },
+  "status": "unresolved_original_sixjet_sampler",
+  "phase_density_qualified": false,
+  "natural_Hessians_assembled": 0,
+  "new_equilibria": 0,
+  "source_stationarity_evaluated": false,
+  "scope": "All 48 physical phase seeds and the zero-extended previous field transferred. The normalized-column source sampler exceeded its original 1e-7 limit and stopped before equilibrium or energy-rank evaluation."
+}
