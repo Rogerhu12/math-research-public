@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_build_the_two_registered_shallow_J12_spheres_and_vary_the_full_radial_bridge.py",
-  "source_git_blob": "1afb4392b0718946a1514b4b192efda242f4901e",
+  "source_git_blob": "8c2460cb203c2079dfe4b4ad871ab0ad124bd3d9",
   "dependency_blobs": {
     "scripts/r938_select_continuous_whole_disk_placements_and_construct_regular_spherical_annular_bridges.py": "baa01637fe80afde951113ded2bc28aa07d03b4e",
     "scripts/r938_place_whole_polar_donors_and_build_world_space_bridges_clamped_to_both_registered_rims.py": "07111bc03be1b82d02440a74d32ab11876d15d21",
