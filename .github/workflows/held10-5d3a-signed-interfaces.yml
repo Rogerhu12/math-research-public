@@ -1,0 +1,78 @@
+name: Join the exact 5d3a cap using its complete signed transport
+on:
+  push:
+    paths:
+      - .github/workflows/held10-5d3a-signed-interfaces.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/common_5d3a_signed_interface.cjs
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  paid-signed-interfaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common72-analytic-r256/
+      - name: Read current rules and retain the actual source identity
+        shell: bash
+        run: |
+          git fetch --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/held10-5d3a-interface"
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-5d3a-interface/source.txt"
+          sha256sum "$SRC/common_5d3a_signed_interface.cjs" "$SRC/common_5d3a_interface_bridge.cjs" "$SRC/certified_signed_polynomial.cjs" >> "$RUNNER_TEMP/held10-5d3a-interface/source.txt"
+          test "$(sha256sum "$SRC/common_5d3a_signed_interface.cjs" | cut -d ' ' -f 1)" = a9d90da5400d4e4df8c52b9ebdf9ce40e9d742b5275b2ec40aa4d133b79214f1
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-5d3a-signed-47029117340-1
+          run-id: 47029117340
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/held10-5d3a-interface
+      - name: Verify the paid finite field and collar identities
+        shell: bash
+        run: |
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-interface/annulus/quintic.json" | cut -d ' ' -f 1)" = 8726381086a2d3ae0562d4516ac80efee455aa80dbc87863305fb779cdd5c003
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-interface/annulus/continuous-spins.json" | cut -d ' ' -f 1)" = 34d22b112c3f57fe5076e9be062ebb62347e621b6c5283af2e92522b42131599
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-interface/collar/collar.json" | cut -d ' ' -f 1)" = 61415eb7f9b3630c3060640f8e7584bafd9402fcd2520df769a3c0c56e12cfa1
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-interface/collar/receipt.json" | cut -d ' ' -f 1)" = cbb0a9f7f24d9b8daa002783e99690549adf92bdbc5070355504b158010862e8
+          sha256sum "$RUNNER_TEMP/held10-5d3a-interface/annulus/signed-transport.json" "$RUNNER_TEMP/held10-5d3a-interface/annulus/signed-transport.json.state.json"
+      - name: Install the original runtime and check the independent exact determinant
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" run --allow-all "$SRC/audit_annular_signed_polynomial.cjs"
+      - name: Pay the complete actual outer spatial two-jet
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_signed_interface.cjs" outer \
+            "$RUNNER_TEMP/held10-5d3a-interface/paid" "$RUNNER_TEMP/held10-5d3a-interface/annulus" "$RUNNER_TEMP/held10-5d3a-interface/collar" \
+            "$RUNNER_TEMP/held10-5d3a-interface/annulus/outer-interface.json"
+      - name: Pay the complete actual outer Hermite bridge
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_interface_bridge.cjs" outer \
+            "$RUNNER_TEMP/held10-5d3a-interface/paid" "$RUNNER_TEMP/held10-5d3a-interface/annulus" "$RUNNER_TEMP/held10-5d3a-interface/collar" \
+            "$RUNNER_TEMP/held10-5d3a-interface/annulus/outer-bridge.json"
+          sha256sum "$RUNNER_TEMP/held10-5d3a-interface/annulus/outer-interface.json" "$RUNNER_TEMP/held10-5d3a-interface/annulus/outer-bridge.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-5d3a-signed-bridge-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-5d3a-interface
+          if-no-files-found: error
+          retention-days: 60
