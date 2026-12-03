@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-soft-270-M12-to-M16-on-actual-fine-pads",
+  "script": "contact_H080_on_finer_pads_M12_to_M16_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_soft_270_M12_M16_on_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "47d8ba80dbc1ae41107af501918a8b26e5abe4156cd1105437037045b8020a24",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
