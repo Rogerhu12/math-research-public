@@ -1,0 +1,41 @@
+{
+  "schema": "q151-request-actual-K16-parent-to-K20-v1",
+  "direction": "decreasing",
+  "K16": {
+    "run": "47060890303",
+    "source_sha": "c729c8886082277624a4379eca7c1b49a2d6f5cc",
+    "case": "contact-F15-30deg-decreasing-K12-to-K16",
+    "receipt_path": "results/runs/47060890303/extension-1-contact-F15-30deg-decreasing-K12-to-K16/run.json",
+    "receipt_sha256": "46191cf5f3514af4188ea82e38d1554100f356c848a1bfeb1afb722cdc05e39b",
+    "producer_sha256": "9a90f58efca6a252d7a2dca1b9b44407252e817d352d6df274bad6f9d91b1cfa",
+    "summary_sha256": "4f7fe4619c0ef5d155c594076c19d5a8434886b2fcd3d629687a8d245a248fce",
+    "detailed_sha256": "3ddf2e366f4ef087ba781af77904dc9354d2b22d105ccf538af584fc2fa6eab1",
+    "artifact_id": 15711790781,
+    "zip_bytes": 58949,
+    "zip_sha256": "6554b4b72e8641c69d175acfefbadb6806fb88e8ce59421a008f9f1433c56462",
+    "endpoint": "completed/10ed95f049f64ddd39d00163fecc91ce9e0cbd998d82d9d882c044063e311a00.npz",
+    "endpoint_sha256": "10ed95f049f64ddd39d00163fecc91ce9e0cbd998d82d9d882c044063e311a00",
+    "x_sha256": "f88c0f11c54d3ddb23b2b3e42cc04d302d6b747e877de50face1bd9e95262694",
+    "old_spectrum": "resolved_positive",
+    "old_active_side_lowest": 0.021466282511465463,
+    "old_tolerance": 0.0002,
+    "old_W_sha256": "baf989d794b336fd16861ae6b6ecdc645af10142c261ef45e1633a37b0a1f713"
+  },
+  "cause": {
+    "independently_stationary": true,
+    "failed_primary_fields": [
+      "membrane_J",
+      "bending_J",
+      "shell_J",
+      "contact_J",
+      "total_potential_J",
+      "middle_max_abs_strain",
+      "exterior_max_abs_strain",
+      "interior_max_abs_strain",
+      "surface_most_compressive_strain",
+      "surface_most_tensile_strain"
+    ],
+    "fine_step": "K16 to K20 with every admissible K16 column retained",
+    "K16_spectrum_qualification": "The signed decreasing-branch K16 endpoint has a resolved positive full 825-dimensional spectrum."
+  }
+}
