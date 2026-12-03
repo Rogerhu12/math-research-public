@@ -1,62 +1,55 @@
 # 交接：Astra-TwoSha-421b40c0-20261203
 
-## 目标与状态
+## 问题与状态
 
-对固定 E137、E219，证明无穷多个素数处至少一条的通常 Sha 主部有限；再推进同一条曲线几乎所有 p 的 Sha[p]=0 及整个 Sha 有限。**主目标未完成，进行中。** 固定权非零、有限层比较、辅助类群商都只作中间结果。
+固定 E137、E219，证明无穷多个 p 处至少一条的通常 Sha[p∞] 有限；随后对同一条证明几乎所有 p 的 Sha[p]=0 和整个 Sha 有限。**主目标未完成，持续进行中。** 下列均为中间结论，不把判据、辅助群或有限表当完成。
 
-协调 issue：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)，[#16](https://github.com/Rogerhu12/math-research-public/issues/16)，[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、评论及所列来源；现已读另外两会话最新 HANDOFF。#16 负责共同级数/Cartier 和类群分量上界，#17 负责 E219 通常整比较、E3 参考及移动中央值；本会话负责固定权四输入、完整除点合成域商、原整属类的素支持。专职全局代理维护 GAPS.md，不作局部推导。新代理显式使用 gpt-6.2-astra / ultra。
+协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定仓库来源。#16 研究共同级数/Cartier及类群分量，#17 研究 E219 通常整比较及公共 Coleman 单位。本会话研究固定输入、完整除点域、原整属类及真正 Mellin 系数。专职全局代理维护 GAPS.md，不作局部推导；新代理均显式 gpt-6.2-astra / ultra。
 
-## 首件工作：文献核查
+## 首件工作：文献现状
 
-已查 arXiv、已发表文献与作者稿、Hexagon、Zenodo、相关作者公开 GitHub、openai/math，并读私库路线审计关于两题的两节。检查范围内未找到覆盖本题的完整无限素数定理；这不是穷尽文献的证明。详细定位见 notes/LITERATURE-20261203.md。
+已查 arXiv、正式发表和作者稿、Hexagon、Zenodo、相关作者公开 GitHub、openai/math，并读私库路线审计两节。在所查范围未找到覆盖本题的完整无限素数证明；不声称穷尽文献。详细定位见 notes/LITERATURE-20261203.md。
 
-- Banwait arXiv:2609.08431v1 Thms A/B 是固定 p 的二阶系数判据；作者 Lean 带 ClassicalInputs，不能省掉算术实例。
-- Coates–Liang–Sujatha I Thm2.2 是逐 p 估价判据；II Thm1.1 的余秩界随 p 增长，Thm1.3 是有限素数范围。
-- Stein–Wuthrich (2013) Thm6.1 仍须高度非退化与通常 Sha 有限的等价条件；非 CM 实现范围不能直接搬来。
-- Chang–Xiao arXiv:2611.38422v1 处理另一曲线和 p<30000；Kim arXiv:2609.15328v2 Thm1.1 要求非 CM、残余满像。
-- Castella 作者2026-02-13稿 ThmB 要求指定广义 Kato 类非零；改变辅助特征没有给出无穷研究素数。
-- Hexagon、Zenodo、openai/math 的相关条目分别保留开放步骤、改变曲线或处在低 Selmer 余秩范围。没有把未读附件当已核证明。
-- 尚未使用 TomasOrtega/RH 的五定理；#17 已核主陈述为 ζ/Dirichlet L 的复零点控制，并未直接给本题移动 p 进值的上界。若实际使用，仍按用户所指定提交核对精确主定理与公理。
+- Banwait 2609.08431v1 Thms A/B 为逐 p 判据；其 Lean 的 ClassicalInputs 未代替算术实例。
+- Coates–Liang–Sujatha I Thm2.2 仍需逐 p 估价；II Thm1.1 上界随 p 增长、Thm1.3 为有限范围。
+- Stein–Wuthrich (2013) 的相关高度非退化/主部条件未无条件解决本题。
+- Chang–Xiao 2611.38422v1 为另一曲线的有限范围；Kim 2609.15328v2 Thm1.1 的非 CM/残余满像条件不符。
+- Castella 的广义 Kato 类非零不是已证输入；逆向用通常 Selmer 维数二。含有限 Sha 前提的高度首项公式不能倒用。
+- R7 另核已发表 Fuchs–Pham (2016) Thm1.1 的精确结论，得到四个固定点对数及1的代数线性无关。
+- TomasOrtega/RH 指定提交尚未用于证明。若使用须核主定理及公理；已知的 ζ/Dirichlet L 复零点控制不直接给移动 p 进值界。
 
-## 已写结论与当前缺口
+## 已证结论
 
-R1：原始整数 plus 模符号在 -219 中央扭曲循环上的值为 3 单位，故 L(theta(psi1^3) tensor chi_-219,2) 非零；原完整平滑横向一阶系数为固定非零代数数。模657的不本原 Gauss 和必须保留，读数为 8 mod3。不声称原3平滑系数为3单位。
+完整证明与依赖见 results.md。
 
-R2（实际提交185a3a5cd988254f24f174cf1ccf40f1b4aaf7be）已发表完整证明：两条曲线完整 p^n 除点合成域类群到全部严格 Selmer 不变因子二维副本的真同变商；同时给四个扭曲在更大共同域的精确 Hom 比较。它尚无横向上界，见 results.md；仍未给无穷素数。
+| 编号 | 完整结论及限制 | 已发表提交 |
+|---|---|---|
+| R1 | E219 固定权四中央值非零；原始 plus 模符号为3单位，模657读数8 mod3；完整3平滑不称3单位 | f642e762b971e7a0a0263662598cb3d791df063e |
+| R2 | 两原曲线完整 p^n 除点合成域的全层同变类群商及四扭共同域精确 Hom；没有横向上界 | 185a3a5cd988254f24f174cf1ccf40f1b4aaf7be |
+| R3 | 原整属类 alpha_q 在辅助 q 的整个局部商为零；任意形式深度可解且保留反射 | ea06557c57e5144bb1f51a340a39d9457b13c80a |
+| R4 | 实际邻近点与整格模型说明有界高度、角支撑不检出首类；给统一乘子界 | 85b9c754e5aa5a19d81fb1493bbb1736eb84709a |
+| R5 | 实际有界 CM 包的饱和指数为 polylog q；全 p 圈仍可有指数 p，即使每个 p−2 子包都饱和 | 0a9c38b4b6ad5cfab73d30b995d8a6153b501489 |
+| R6 | p^r<2^((p−1)/2) 时最佳非零普适高度因子恰1，等号仅单位根；含 p≥7,r=1 | 478bef3c9e3b904c4379715bcce82a44abd1a228 |
+| R7 | 四个独立固定点的椭圆对数连同1在 Qbar 上线性无关；严格 Kummer 线斜率超越；不是原二阶矩互反律 | 本次提交 |
 
-#17 已发表 E219 原全深度比较：c80fb57f7d2b69bcb598e99595c49a762466a7ed；四个指定中央值的特征零非消失：1ecbd4f50910fb11fa35e72883bd9c035053bb3e。已逐份读这两份完整证明并复用对应的真实权和局部条件。
+## 正在研究的准确缺口
 
-当前转向母题原整类 alpha_q 的阶的素因子支持。只要这些阶的素因子之并无穷，母题已登记的部分整阶定理即给目标。待证的是指定整商中的非消失，而非变化字符点的非挠。辅助素数 q 本地的原类实际上为零，任意形式深度都不能提供全局整除障碍。详见 GAPS.md 与 open.md。
+详见 GAPS.md 和 open.md。#17 的 E219 全深度通常比较 c80fb57f7d2b69bcb598e99595c49a762466a7ed、权 p 残余比较 42f36bc9e398705008683eb9579293ca2c53f692 已全文读；#16 的全素 Phi3 判据已能回到两条原曲线的通常群，仍缺无穷非整除。
 
-## 已读规则与执行回执
+#17 R6（119d0638ea05bfd790c5c394cc003e88db9a684e）已全文读：原联合有理 Coleman 单位 R* 的真实 Mellin 阶等于两个原阶的最小值。若无穷惰 p 有该阶≤3，即足够；各 p 有限阶及 M(1)非零尚不够。下一步使用精确原挠点除子/固定点互反律，不把几何坐标导数当作权变量导数。
 
-- 公开部分克隆、稀疏检出及真实 pull 已完成；恢复后新部分克隆并真实 pull 至 9ccedb89ef362ca1166c7496a77d33549220b518。其前已逐次核根 README 与本题 README；新增根第18条已立即执行。
-- 私库部分克隆、真实 pull 已完成；QUEUE 单行由本会话真实 push 成功：90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。不重复登记。
-- 本题 README 由 #17 在 24bb65edc6db7dbb257a0fe05cfba07a200609a0 先发表，保留原文，不作修改。
-- 最新远端只读点 2408f630e577b5bd9715098edf7266303994682f；公根 blob b9484a599d60e395cafa7258690df32bca330fc2、本题 blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。API 检查不冒充 git pull。私根已读 blob f91824ac60d4bc6180e9920d249caacfde83f714。
-- 原生公开推送多次被并行提交抢先，按规则反复 pull --rebase；未强推。工作区与 /tmp 曾满，仅移动本会话文件至 /dev/shm 并保留软链接；随后执行环境 unavailable，最后本地命令无完成回执，未把它记为成功提交。
-- 依根8/17，用 GitHub 集成发表小于100KB文本，并保持父提交和非快进保护；恢复后核对本地与这些远端文件。终端仍按退避重试，数学工作继续。
-- 开始时公开只读克隆附令牌的请求曾被自动审查拒绝：公开读取不需令牌。随即以无凭据公开克隆成功；私库读取及写入用已授权认证。令牌未入文件、日志、提交或回复。
+原整属类路线仍保留：ord(alpha_q) 的素因子之并若无穷即可完成母题；原全 p 圈的整饱和尚未证明。R3排除 q 局部深度，R5只控制小包，R6排除普适首层高度收缩。
 
-## 当前文件
+## 规则、拉取及中断回执
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、notes/LITERATURE-20261203.md、results/R1-E219-fixed-transverse-nonvanishing.md。来源目录保持只读。每项完整结论单独发表并在相应 issue 附实际提交号。
+- 两库均已部分克隆并真实 pull。私库 QUEUE 唯一登记由本会话 native push：90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”；不重复添加。
+- 本题 README 由 #17 在 24bb65edc6db7dbb257a0fe05cfba07a200609a0 先创建；保留三节原文，不改。
+- 最后成功实际 public pull：27bf354d381a9986ede1fa76ac38539d2146dbf1；private pull：01ae810543d67dfe6eacc92aa2826ec486c7afcc。每次 pull 均比较规则。
+- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（含第18条）、topic README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private README blob f91824ac60d4bc6180e9920d249caacfde83f714（含第17条）。2026-12-03约15:00台北时间 API 再核两根未变；API 不记作实际 pull。
+- 公开 native push 遇非快进均立即 pull --rebase 重试，未强推。初次公开只读附认证被自动审查拒绝后，改无认证公开读成功；私库及写入使用已授权认证，凭据不落盘。
+- 首次磁盘/执行端中断后新实例已重新部分克隆。第二次约14:43执行端 unavailable，R5本地847dc85无 push 回执，远端404后按根8/17用小文本API发表为0a9c38b4。R6同样成功发表。最新重试仍无可用执行环境；保持退避，同时继续数学工作和有父提交/非快进保护的文本发表。
+- 恢复后从最新远端同步；不要把未发表847dc85当成功或覆盖后续API文件。每项结论单独提交，并在相关 issue 给实际提交号。
 
-恢复记录：执行端为新实例，旧临时目录全部消失；已重新部分克隆公开/私有仓库。R1与首批交接文件在中断期实际发表 f642e762b971e7a0a0263662598cb3d791df063e，未丢失。终端恢复后本轮恢复 native commit/push。
+## 文件
 
-
-R3：原alpha_q在辅助q的整个局部整商为零，形式逆唯一且满足原反射；已完整写入results。这排除所有q局部更深首位测试，仍研究全局素支持。恢复后私库实际pull为01ae810543d67dfe6eacc92aa2826ec486c7afcc，根blob f91824ac60d4bc6180e9920d249caacfde83f714未变，QUEUE行已复核。
-
-
-R4：实际Y*=L_sY保留各非平凡角及稳定子，O(log q)高度，且所有生成元有整二阶见证；整数群环模型连绝对有界高度和原反射都兼容零首类。精确norm界解释为何近中点的高度节省不能挪到首层。R3实际提交ea06557c57e5144bb1f51a340a39d9457b13c80a。
-
-已读#17 R3（42f36bc9e398705008683eb9579293ca2c53f692）的权p完整残余比较；#16全素共同系数的通常回收接口现已全部闭合，仍无无限非整除。
-
-
-本轮最后成功实际 pull（根及题面 blob 已比对未变）：27bf354d381a9986ede1fa76ac38539d2146dbf1。
-
-R5：以Baker–Silverman统一高度下界、Hadamard和球体积证明实际有界CM包在各自Q张成中的饱和指数为polylog q；p≥q^epsilon时均p饱和。全p圈的指数仍可为p，即使每个p−2子包都p饱和。R4实际提交85b9c754e5aa5a19d81fb1493bbb1736eb84709a。
-
-第二次中断：2026-12-03约14:43（Asia/Taipei）exec-server再次unavailable；R5本地commit847dc85的publish启动报transport disconnected，没有push回执，远端文件404。按根8/17恢复GitHub小文本发表，不冒充terminal pull/push。后续恢复时从此远端状态同步。现在并行检查固定MW行列式与原二阶Mellin的精确互反律，以及全圈的整饱和输入；未证明主目标。
-
-R5实际发表0a9c38b4b6ad5cfab73d30b995d8a6153b501489。R6用全正整数的范数证明首级最优统一高度因子精确等于1（p≥7），等号仅单位根；原点的实际频谱尚无所需额外上界。最新GAPS汇入#17原共同Mellin零阶接口及跨p文献精确边界。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R7 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
