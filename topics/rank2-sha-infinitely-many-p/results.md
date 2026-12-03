@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1105（已证明）**：[两个互换原单位读取一个相容的 adelic 标量理想](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)。对任意允许惰素复合m，只用固定两点的行列式筛出s,t；同一I(E[m])上的联合平移全满，由Sah、完整tame标量、Nakayama和整数CRT直接证明。两个真实full-m单位互换取值的阶之lcm恰∏p^max(0,B−v(a_p))，无需预知strict α或p进log。D(m)=m/lcm与辅助对无关，且D(d)=gcd(d,D(m))；此真跨模理想仍可有无限零分量，未成固定非零有理数。
+
 - **R1104（已证明）**：[全部原平方自由射线阶恢复整个通常初级群](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)。令 h=r−1、f_i 为原 strict 离散群有限商的递降块。任意 B、n，原 n 射线导的最大阶在 n<h 时为1，在 n=h+k 时恰 p^max(0,B−Σ_{i>k}f_i)，由真实同权跃阶和最小高权 minor 两边精确达到。全部阶谱恢复 f_i；usual 可除余秩为 h−1，有限群恰直和 (Z/p^{f_{2j}})^2。循环局部kernel与CT交错保可能深整除点指数，无原群有限假设。
 
 - **R1103（已证明）**：[原紧射线标量的估值与整个通常初级群的精确阶](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)。有限时 v_p(a_p)=e_p+log_p|Ш(E/Q)[p∞]|，e_p 是已知两点在唯一 p 地方的紧 Kummer 像指数；无限时 a_p=0。一处已知点筛实际读数在精度 B 有阶 p^b>1，即给原整个通常群的确切阶 p^(B−b−e_p)。上界取 D(1) 最小 minor，下界在同 B、同权的真实多射线互反逐步支付 strict 有限块，无抽象 KS 本原性假定。

@@ -13,3 +13,5 @@
 - 2026-12-03 20:23:38 UTC｜私库真实 pull 成功至 e265b5ebf661e9a5f9491e65f44229d928e4bc31；根与课题 README 均未变，QUEUE 仍为本会话进行中。此前网络 pack 超时、浅边界缺对象与被杀的 checkout，改用新部分 clone 的 cone sparse-index、核同 blob 后清单个稀疏外缓存文件并快进恢复；仅清本会话失败且 clean 的旧 clone。
 
 - 2026-12-03 20:27:15 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核 R1104 的全B上界：先将新dual检测类规约至min(e,a′)，若a′≤e即与原非零矛盾，否则得真增阶≥e，毋须预设长层。每一截层的cyclic rows给sorted kernel tail；下界选原D(1)最小minor且tail<B，套同一R1094高权构造并规约。最后原usual可除部分到local线满，其strict有限商只差一循环；CT成对与逐层rank交错严格恢复f偶数序。没有把变n非零当一射线非零。
+
+- 2026-12-03 20:39:58 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1105共同K_m Kummer满像、惰Frob平方行、primal/dual同一半线性两点坐标。用plain λ_t与互换式，primitive α至少一行单位，真实两单位lcm给所有a_p理想。H/open完整原位归档至R1104再压缩接续入口。20:32–20:38执行器失效，API只读四README（未变）及准备小文本，无API写；恢复后公开clone、草稿均在，继续终端git，私库内存clone须再建。

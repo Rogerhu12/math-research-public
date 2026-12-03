@@ -6,25 +6,17 @@
 
 [此前完整 open 逐字归档](notes/OPEN-before-fixed-original-tame-source-20261130.md)，含全部旧门、公式、未闭分支与更早归档链；归档不代表其中问题已解决。当前状态见 [HANDOFF](HANDOFF.md)、[新增结论](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。以下只压缩接续入口，不更改任何原证明或否定结论。
 
-## 原权一导数、二阶矩与横向非零
+## 原单位、原点与跨素数非零
 
-[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 给 whole usual 有限性的原一素导数充要条件；[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 将所有 p 放到一个 full-m 类。[R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 的原二阶矩、指定 x_ℓ=[𝔟/(m)] 射线类，其阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0。[R1092](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md) 保任意 d|m 的兼容，两个坐标字面共轭，可固定 K_m 改变 ℓ。[R1093](results/R1093-the-original-relative-elliptic-unit-index-is-the-exact-relative-class-group-length.md) 在一族辅助素上把原单位指数精确化为相对类群长度；二阶测试恰要求长度≤1。当前须证指定射线理想的非零素支撑无界，或实际指数在无穷 p 足够小。
+[此节至 R1104 的完整状态](open-before-R1105-20261204.md) 保原矩、指定射线理想、完整图和全部已闭细节。
 
-[R1094](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md) 已给原最小非零平方自由步数=usual余秩−1；若原Div余秩2，真实三素类阻止所需重复矩下降。不得免费迭代高矩、以目标商非零替代指定向量，或以固定 p 的辅助素密度代研究 p 无穷。
+原权一一射线非零恰whole usual有限（R1089）；R1090–R1092给一次选定的真实full-m单位、明确整数、指定射线类及任意d|m的严格兼容。R1093的实际单位指数等于相对类群长度。R1098–R1101将其读作有限域原函数及全加标图：完整惰Hecke无权和为零，但原每个大单射线包含不同顶点值。后续角需要实际CM定向，不能由同一有限终点或无权混合代替。
 
-[R1098](results/R1098-fixed-inert-residue-fields-read-the-exact-original-ray-unit-order.md) 已将每个固定 m 的全部原射线证书化为有限预选 F_(t²) 中真实单位的幂余阶。下一输入可用同一完整原函数在有限带标超奇异顶点的值，但必须保源处实际 CM Cartan 角 j(C)；单顶点非零或无权 Hecke 混合不等于原一射线非零。固定有限 t 无法探测 p∤∏(t+1)。
+[R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)给一个原紧交替形式；固定两点筛下，所有B的原单导和局部读数阶为p^max(0,B−v(a_p))。[R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)给有限时v(a_p)=e_p+log_p|whole Ш[p∞]|。所有单射线类均落原两点中，局部共同深整除已计入e_p。[R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md)给每个B、每个射线数的最大阶精确尾和，恢复strict余秩h及有限块f_i，whole usual可除余秩为h−1、有限块f_2,f_4,…各重二。原真实三素类的重复矩下降障碍仍有效（R1094）。
 
-[R1099](results/R1099-the-original-marked-supersingular-values-and-their-necessary-orientation.md) 已给该有限顶点函数及原全角乘积，并对每个大惰 p 证明存在实际非恒函数。已证明同一有限标记终点可来自不同真 CM 定向，故后续角算子不能仅依该状态定义。当前继续完整未旋转角和，或能强迫其非零的实际算术输入。
+[R1105](results/R1105-two-interchanged-original-units-read-one-compatible-adelic-scalar-ideal.md)用两条互换的真实full-m单位，按固定两点的Kummer行列式选s,t，精确给各p标量理想的一次共同读取。无需原未知Sha、strict α或p进log选辅助；D(m)满足强gcd兼容。它尚未是固定非零有理数，兼容性不迫无穷非零分量。
 
-[R1100](results/R1100-the-ordinary-hecke-eigenrelation-of-the-original-marked-unit.md) 已证完整原标点函数的普通 Hecke 关系 T_q b=q(1+χ−4(q))b；惰 q 无权和严格为零。固定原 ℓ 角变换与异素 Hecke 交换，仍不能把普通混合的顶点非恒改作原角非零。下一输入须保原 CM 定向及其完整角标。
-
-[R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md) 已把实际非恒性加强为每个大惰 p 上某固定允许进度中每个大 ℓ 的原 packet 都含两个具名不同值，次数各为 (ℓ+1)/h+O(√ℓ)。这排除原一射线全体邻点值相同，但完整 j(C) 加权和仍可能为零；须控制原角相关。
-
-[R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md) 将原射线读数统一为一个紧交替形式与一个 a_p；每个精度、每一已知两点筛 s,t 的阶均恰 p^max(0,B−v(a_p))，所有单射线类落在原两点中。已有点的 p 局部同时深整除仍可取 primitive 紧 strict 核。下一门是该真实标量的跨 p 非零；不能把紧相容本身当横向输入。
-
-[R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md) 已证 v_p(a_p)=e_p+log_p|原 whole Ш[p∞]|（有限时），原点筛一处非零读数的精确阶给 whole 群确切阶。现有已知点与严格对偶群之间的有限指数已全部计入；仍须新的跨 p 非零输入。
-
-[R1104](results/R1104-all-original-squarefree-ray-orders-recover-the-entire-usual-primary-group.md) 已在每个精度、每个射线数给原 raw 系统的最大阶：strict 余秩 h 以下全零，其后按有限块尾和递增，且真实射线达到全部上界；usual 的可除余秩=h−1、有限块由 f_2,f_4,… 成对读取。剩余仍是无穷研究 p 上 h=1，或一个有限、实际的原一射线非零输入。
+**当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除
 
