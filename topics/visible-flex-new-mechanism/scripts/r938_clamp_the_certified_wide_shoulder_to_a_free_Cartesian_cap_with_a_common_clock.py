@@ -60,7 +60,14 @@ def retrieve(cfg, args):
     if old.sha(df)!=p["definition_sha256"]:raise ValueError("Different protected physical map")
     with np.load(df,allow_pickle=False) as a:
         orig=a["t"].copy();mc=a["controls"].copy()
-    if not np.array_equal(mc,seed.controls):raise ValueError("The material prior to the cutoff was changed")
+    # The signed potential producer's freeze() stores exactly controls[:2].
+    # The complete original chart controls above remain bit-for-bit checked
+    # against the unshortened 188-state parent. NegativeMaterial consumes
+    # only (T, peak), which must also agree as the exact archived binary64s.
+    native=np.asarray(seed.controls)
+    if mc.shape!=(2,) or native.ndim!=1 or native.size<2 or not np.array_equal(mc,native[:2]):
+        raise ValueError("Different physical (T,peak) in the original single-moment material: "
+                         +repr((mc.shape,native.shape,mc.tolist(),native[:2].tolist())))
     last=rec["readings"][-1];shared=last["shared_native_cut_six_jets"]
     terminal=next(k["field"] for k in last["saved_physical_circles"] if k["index"]==len(orig)-1)
     with np.load(filecheck(args.moment/shared["name"],shared),allow_pickle=False) as a:
@@ -74,6 +81,10 @@ def retrieve(cfg, args):
         raise ValueError("Full last rim disagrees with the saved common material")
     ids=dict(definition=rec["definition"],whole_prefix=shared,complete_terminal=terminal,old_whole=case["last_map"],
              restored=fs["frozen"],end=end,old_flat_B=seed.B)
+    ids["material_input_identity"]=dict(signed_shape=list(mc.shape),original_shape=list(native.shape),
+               signed_T_peak_binary64=[float(x).hex() for x in mc],
+               full_input_T_peak_binary64=[float(x).hex() for x in native[:2]],
+               unshortened_old_state_controls_match=True)
     ids["frozen_exterior_angular_order"]=NREF
     return seed,c,pre,rim,ids
 
