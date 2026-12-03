@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 05:55 UTC，尚无同一个闭族通过全部条件。** 已有精确同度量且可很厚的小幅闭族，也已有能实现宏观材料运动和整像改变的闭环面。当前缺的是把宏观运动、规定厚度和固定度量落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 06:05 UTC，尚无同一个闭族通过全部条件。** 已有精确同度量且可很厚的小幅闭族，也已有能实现宏观材料运动和整像改变的闭环面。当前缺的是把宏观运动、规定厚度和固定度量落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -24,9 +24,12 @@
 
 **非显式存在也是出口。** 例如，若能在同一标记域上找到一列保真带、保严格几何余量、具有统一 $C^{2,\alpha}$ 界及统一浸入下界的闭载体，证明平移等规范化后的 $C^2$ 极限仍嵌入并保住余量、调和坐标不退化且边界迹收敛，同时证明完整补域残差（含两端通量与相位匹配）趋零，则可将判据用于一个极限载体，再在这个固定解上检验细化。这里最关键的存在命题是满足这些同一约束的残差下确界为零和极限可用；现有下降的有限元 $J$ 没有证明其中任何一项。直接在固定 $g$ 的闭嵌入路径空间求解，亦可避开保留原外皮或采用圆作用的限制。[全补域判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
 
+一个可检索的替代机制只用**离散材料对称**。设同一度量 $g$ 的真实闭面路径 $B_s$，$0\le s\le1$，满足 $B_1=A\circ B_0\circ\phi$，其中 $A\in{\rm E}(3)$，$\phi$ 是 $g$ 的等距自同构。把第 $j$ 段定义为 $A^j\circ B_s\circ\phi^j$，便得到接缝逐材料完全吻合、关于时间 $C^2$ 拓扑连续的族。每一段的 reach 和未标记形变与首段相同，固定 $g$ 的相对 Gram 上界也相同。若首段出现非全等像，且某个 $\phi^k$ 在 $B_0$ 上的材料配准下界达到 $0.3D$，即得到所需宏幅。这里确切的缺口是一次真实的相对周期路径及其末端恒等式。普通闭回路取 $\phi={\rm id}$ 时不能累积位移；有限对称静态载体或彼此孤立的等距对也不给这条路径。
+
 ## 外部成果可转移到哪一步
 
 - Hu 的闭光滑球面预印本提供真实连续同度量路径；本题 R520 将全时 reach/$D$ 做到任意接近 $1/2$，尚缺同一条路径上的 $0.3D$ 材料下界。邻题 R1293 的十波封闭族也已含同度量、正常管和整像改变，但报告位移小于 $2.2\times10^{-6}$。两者说明全闭同度量与厚度能共存，不能据此把另一条带的材料读数移来。[Hu 原稿](https://hexagonmath.org/2611.00534v1) · [本题 R520](results/R520-arbitrarily-thick-exact-flexes-from-scaled-annular-reference-data.md) · [邻题 R1293](../visible-flex-larger-amplitude/HANDOFF.md)
+- 邻题 R222 已在**同一个完整标记球面族**上得到全域全时 Gram $\le7.97664403666572\times10^{-8}$、reach$/D\ge0.10060324485319165$、$\delta_{\rm mat}/D\ge0.10029725031091573$ 和 $0<\delta_{\rm E}\le8.121086425781251\times10^{-76}$；同一完整问题向约 $10^{-11}$ 的原容差精化仍开。该结果给本题直接可比较的肩帽共缝、材料标记和误差搬运方法。R222 的材料数字是下界。**另一固定对象** q151/M20 已有全相位双边界 $0.10123706<\delta_{\rm mat}/D<0.10124461$，延长 q151 的相位不能到 $0.3D$。尚无 R222 对应的全相位上界。[R222 整闭族](../visible-flex-held-10pct/results/R222-one-changed-common-rim-and-a-complete-marked-closed-family.md) · [R212 固定目标及全时搬运](../visible-flex-held-10pct/results/R212-one-fixed-marked-metric-and-exact-exterior-error-transport.md) · [R154 全相位上界](../visible-flex-held-10pct/results/R154-q151-whole-material-and-image-distance.md) · [邻题全局代理复核](https://github.com/Rogerhu12/math-research-public/issues/19#issuecomment-7369406160)
 - Han–Lin 的光滑环面旋转刚性有明确条件，包括其周期度量形式、总正高斯曲率 $4\pi$ 和恰两条干净的零曲率圈。对一般非凸环面，Ghomi–Qiu–Raffaelli–Zhang 给出了同一度量的不可数多个光滑紧致嵌入，论文同时明确其构造是否有连续非全等路径仍未知。Bobenko–Hoffmann–Sageman-Furnas 给出一对紧致 Bonnet **浸入**环面。现有三个结果均未给出这里所需的厚宏幅路径，也不能排除全部候选。Ghomi 等的负曲率带延拓到旋转端是可比较的几何工具，移植时须核实真实领上度量和转动量。[Han–Lin 定理 1.2、2.3](https://doi.org/10.4310/MAA.2008.v15.n2.a6) · [Ghomi 等定理 1.1、§§2–4](https://arxiv.org/html/2611.17269v1) · [紧致 Bonnet 对的原论文](https://doi.org/10.1007/s10240-025-00159-z)
 
 跨会话更新请给出已达到的编号、同一对象的材料域和 $D$、固定 $g$ 与时间区间，以及可核查的证明或运行身份。局部改进、分支排除与完整标准分别记账。[本题协调 issue](https://github.com/Rogerhu12/math-research-public/issues/18)
