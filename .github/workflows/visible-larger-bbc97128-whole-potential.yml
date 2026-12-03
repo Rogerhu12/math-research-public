@@ -66,7 +66,7 @@ jobs:
           Path('input/initial.npz').write_bytes(data)
           print(json.dumps(dict(run=47205394941,artifact=15773499917,zip_sha256=sha,source_sha256=digest)))
           PY
-      - name: Continue with a flat metric collar and a separately changed waist
+      - name: Continue the screened whole potential with a physical smooth flat collar
         shell: bash
         env:
           ARM: ${{ matrix.arm }}
@@ -92,10 +92,10 @@ jobs:
           else:raise RuntimeError('no valid support-waist initial star chart')
           PY
           fi
-          python "$script" design output/start.npz output/solved.npz --J 30 --K 22 --steps 90 --peak .02 --world-metric --hard-amplitude --hard-quarter --compatible-cap --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
+          python "$script" design output/start.npz output/solved.npz --J 30 --K 22 --steps 90 --peak .02 --world-metric --hard-amplitude --hard-quarter --flat-collar-width .04 --flat-collar-transition .12 --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
           python "$script" audit output/solved.npz --nu 160 | tee output/scalar-audit.json
           python "$script" develop output/solved.npz output/developed.npz --nt 201 --nu 256 | tee output/world-audit.json
-          python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --jac-check | tee output/transport-audit.json
+          python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --nt 201 --nu 256 --jac-check | tee output/transport-audit.json
       - name: Record actual outputs
         if: always()
         run: |
@@ -105,7 +105,7 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='New design input with a genuine flat radial metric collar and optional prescribed support waist. Same initial checkpoint, exact angular zero extension, independent world and cap-jet audits. This is not fixed-metric refinement.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='New design from the screened actual 7a69 checkpoint, with the complete physical C-infinity collar in both P and r. Its raw radial mesh and physical activation widths belong to the serialized metric identity. Independent 201 by 256 world and cap-jet audits. This is not fixed-metric refinement.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY

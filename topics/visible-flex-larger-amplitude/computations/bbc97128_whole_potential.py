@@ -90,29 +90,56 @@ class State:
             self.pc=q["pc"];self.rj=int(q["rj"]);self.rc=q["rc"];self.p=float(q["p"])
             self.cap=Cap(**json.loads(str(q["cap"])));self.origin=str(q["origin"])
             self.metric_id=str(q["metric_id"]) if "metric_id" in q else ""
+            self.collar_width=float(q["collar_width"]) if "collar_width" in q else 0.
+            self.collar_transition=float(q["collar_transition"]) if "collar_transition" in q else 0.
         else:
             self.__dict__.update(kw)
+        self.collar_width=getattr(self,"collar_width",0.)
+        self.collar_transition=getattr(self,"collar_transition",0.)
         self.ps=BSpline(knots(self.J),self.pc,5)
-        self.rs=BSpline(knots(self.rj),self.rc,5)
-    def fields(self,t,u):
+        self.sigma=BSpline(knots(self.rj),self.rc,5);self.rs=self.sigma
+        if self.collar_width:
+            from bbc97128_flat_collar import FlatRadius
+            self.rs=FlatRadius(self.sigma,self.L,self.cap.rho,self.collar_width,self.collar_transition)
+    def free_fields(self,t,u):
         t=np.atleast_1d(t);u=np.atleast_1d(u);m=2*np.arange(self.K+1)
         out=[]
         for a,b in SLOTS:
             tr=m[:,None]**b*np.cos(m[:,None]*u+b*np.pi/2)
             out.append(self.ps(t,a)@tr)
         return np.array(out).reshape(6,-1)+polar_lift(self.cap,self.p,self.L,t,u)
+    def fields(self,t,u):
+        P=self.free_fields(t,u)
+        if not self.collar_width:return P
+        from bbc97128_flat_collar import blend
+        t,u=np.atleast_1d(t),np.atleast_1d(u)
+        r=np.stack([np.repeat(self.sigma(t,i),len(u)) for i in range(3)])
+        return blend(t,u,self.L,self.cap,self.p,self.collar_width,self.collar_transition,P,r)[0]
     def save(self,path):
-        ident=hashlib.sha256(np.asarray([self.L],dtype="<f8").tobytes()+np.asarray(self.rc,dtype="<f8").tobytes()+str(self.rj).encode()).hexdigest()
+        identity=np.asarray([self.L],dtype="<f8").tobytes()+np.asarray(self.rc,dtype="<f8").tobytes()+str(self.rj).encode()
+        if self.collar_width:
+            identity=hashlib.sha256(identity).hexdigest().encode()+json.dumps(
+                dict(activation="logistic-reciprocal-Cinfty-v1",rho=self.cap.rho,
+                     width=self.collar_width,transition=self.collar_transition),sort_keys=True).encode()
+        ident=hashlib.sha256(identity).hexdigest()
         self.metric_id=ident
         np.savez_compressed(path,J=self.J,K=self.K,L=self.L,pc=self.pc,rj=self.rj,rc=self.rc,p=self.p,
                             cap=json.dumps(dict(rho=self.cap.rho,**self.cap.description()),sort_keys=True),
-                            origin=self.origin,metric_id=ident)
+                            origin=self.origin,metric_id=ident,collar_width=self.collar_width,collar_transition=self.collar_transition)
 
 class Model:
     def __init__(self,state,J,K,free_metric,nt,nu,args):
         self.old=state;self.cap=state.cap;self.p=state.p;self.J=J;self.K=K
+        self.collar_width=getattr(args,"flat_collar_width",None)
+        self.collar_transition=getattr(args,"flat_collar_transition",None)
+        if self.collar_width is None:self.collar_width=getattr(state,"collar_width",0.)
+        if self.collar_transition is None:self.collar_transition=getattr(state,"collar_transition",0.)
+        if not free_metric and (self.collar_width!=getattr(state,"collar_width",0.) or
+                                self.collar_transition!=getattr(state,"collar_transition",0.)):
+            raise ValueError("fixed mode must retain the serialized physical collar")
         self.free_metric=free_metric;self.args=args;self.rad=Radial(J);self.nf=len(self.rad.free);self.np=self.nf*(K+1)
         self.compatible_cap=free_metric and bool(getattr(args,"compatible_cap",False))
+        if self.compatible_cap and self.collar_width:raise ValueError("choose a physical smooth collar or the finite flat-tail basis")
         self.rrad=CapCompatibleRadial(J) if self.compatible_cap else self.rad
         self.rnf=len(self.rrad.free)
         self.world=bool(getattr(args,"world_metric",False))
@@ -120,6 +147,8 @@ class Model:
         if self.free_pole and not free_metric:raise ValueError("free pole is currently a metric design parameter")
         self.rsl=slice(self.np,self.np+self.rnf);self.pindex=self.np+self.rnf if self.free_pole else None
         self.t=np.unique(np.r_[np.linspace(0,1,nt),1-np.linspace(0,state.cap.width,25)/state.L])
+        if self.collar_width:
+            self.t=np.unique(np.r_[self.t,1-(self.collar_width+np.linspace(0,1,17)*self.collar_transition)/state.L])
         self.t=self.t[(self.t>=0)&(self.t<=1)]
         if self.world:
             from bbc97128_potential_transport import midpoint_grid
@@ -138,7 +167,8 @@ class Model:
             self.D.append(np.einsum("ti,ku->tuik",B@self.rad.T,tr).reshape(self.nr,self.np))
         self.RB=[self.rad.sp(self.t,d) for d in range(3)]
         self.targetL=state.L
-        self.fixedr=[np.repeat(state.rs(self.t,d),nu) for d in range(3)]
+        free_radius=state.sigma if self.collar_width else state.rs
+        self.fixedr=[np.repeat(free_radius(self.t,d),nu) for d in range(3)]
         self.cacheKey=None;self.cacheBase=None
         self.even=(self.D[0][0]+self.D[0][self.nu-1])/2
         self.odd=(self.D[0][0]-self.D[0][self.nu-1])/2
@@ -172,7 +202,7 @@ class Model:
             return z
         t=np.linspace(0,1,12*self.J+1);u=np.arange(max(128,8*self.K))*2*np.pi/max(128,8*self.K)
         L=self.old.L;pc,rc=self.parts(L);B=self.rad.sp(t);A=B@self.rad.T
-        raw=self.old.fields(t,u)[0].reshape(len(t),len(u))-polar_lift(self.cap,self.p,L,t,u)[0].reshape(len(t),len(u))
+        raw=self.old.free_fields(t,u)[0].reshape(len(t),len(u))-polar_lift(self.cap,self.p,L,t,u)[0].reshape(len(t),len(u))
         cc=2*np.fft.rfft(raw,axis=1).real/len(u);cc[:,0]*=.5
         coeff=[]
         for k in range(self.K+1):
@@ -181,7 +211,8 @@ class Model:
             coeff.append(np.linalg.lstsq(A,y,rcond=1e-12)[0])
         z=np.column_stack(coeff).ravel()
         if self.free_metric:
-            rz=np.linalg.lstsq(B@self.rrad.T,self.old.rs(t)-B@rc,rcond=1e-12)[0]
+            old_radius=self.old.sigma if self.collar_width else self.old.rs
+            rz=np.linalg.lstsq(B@self.rrad.T,old_radius(t)-B@rc,rcond=1e-12)[0]
             z=np.r_[z,rz]
             if self.free_pole:z=np.r_[z,self.old.p]
             z=np.r_[z,np.log(L)]
@@ -223,7 +254,11 @@ class Model:
             rcoef=rc+self.rrad.T@z[self.rsl]
             r=[np.repeat(B@rcoef,self.nu) for B in self.RB]
         else:r=self.fixedr
-        if not jac:return P,r,L
+        if not jac:
+            if self.collar_width:
+                from bbc97128_flat_collar import blend
+                P,r,_,_=blend(self.t,self.u,L,self.cap,p,self.collar_width,self.collar_transition,P,r)
+            return P,r,L
         dP=np.zeros((6,self.nr,self.m))
         for i in range(6):dP[i,:,:self.np]=self.D[i]
         dr=np.zeros((3,self.nr,self.m));dL=np.zeros(self.m)
@@ -254,6 +289,11 @@ class Model:
             goal=-simpson(dc,x=self.u,axis=0)/slope
             correction=(goal-dr[0,0])/self.rpivot_value
             for i in range(3):dr[i]+=np.repeat(self.RB[i]@self.rrad.T[:,self.rpivot],self.nu)[:,None]*correction
+        if self.collar_width:
+            from bbc97128_flat_collar import blend
+            dpole=np.zeros(self.m)
+            if self.free_pole:dpole[self.pindex]=1.
+            P,r,dP,dr=blend(self.t,self.u,L,self.cap,p,self.collar_width,self.collar_transition,P,r,dP,dr,dL,dpole)
         return P,r,L,dP,dr,dL
     def quantities(self,z,jac=False):
         val=self.fields(z,jac)
@@ -338,7 +378,8 @@ class Model:
         pc,rc=self.parts(L,p);pc=pc[:,None]*np.eye(1,self.K+1)+self.rad.T@z[:self.np].reshape(self.nf,self.K+1)
         if self.free_metric:rj=self.J;rc=rc+self.rrad.T@z[self.rsl]
         else:rj=self.old.rj;rc=self.old.rc.copy()
-        return State(J=self.J,K=self.K,L=L,pc=pc,rj=rj,rc=rc,p=p,cap=self.cap,origin=self.old.origin,metric_id=self.old.metric_id)
+        return State(J=self.J,K=self.K,L=L,pc=pc,rj=rj,rc=rc,p=p,cap=self.cap,origin=self.old.origin,metric_id=self.old.metric_id,
+                     collar_width=self.collar_width,collar_transition=self.collar_transition)
 
 def prepare(path,out,J,K):
     raw=CurvedRaw(path);nt=601;nu=768;t=np.linspace(0,1,nt);u=np.arange(nu)*2*np.pi/nu
@@ -397,6 +438,7 @@ def report(state,per=7,nu=128):
     area+=float(simpson(simpson(rr[:,None]*cw/cr**3,x=ur,axis=1),x=rr))
     point=np.unravel_index(abs(ma).argmax(),(b.nt,b.nu))
     return dict(valid_star_chart=True,J=state.J,K=state.K,L=state.L,pole_position=state.p,metric_id=state.metric_id,
+                physical_flat_collar_width=state.collar_width,physical_flat_collar_transition=state.collar_transition,
                 MA_sample_max=float(abs(ma).max()),round_curvature_defect_sample_max=float((abs(ma)*(R/W)**4).max()),
                 MA_peak=[float(b.t[point[0]]),float(b.u[point[1]])],sample_Rmax=Rmax,sample_Wmin=Wmin,
                 sample_curvature=kp,sample_curvature_D=2*Rmax*kp,sample_support_over_D=Wmin/(2*Rmax),
@@ -455,6 +497,20 @@ def solve_model(state,out,args):
     b=Model(state,args.J,args.K,args.mode=="design",(2 if args.world_metric else 3)*args.J+1,4*args.K+1,args);z=b.initial()
     res=b.energy(z)
     if res is None:raise ValueError("initial scalar star chart is invalid")
+    if b.collar_width:
+        initial=b.state(z);start=Path(out).with_name("activated-initial.npz");initial.save(start);saved=State(start)
+        fields,radial,L=b.fields(z)
+        six=abs(saved.fields(b.t,b.u)-fields).max(axis=1)
+        three=[float(abs(np.repeat(saved.rs(b.t,j),b.nu)-radial[j]).max()) for j in range(3)]
+        print(json.dumps(dict(stage="activated_state_roundtrip",metric_id=saved.metric_id,
+                              six_jet_error=six.tolist(),three_metric_jet_error=three)),flush=True)
+        if max(max(six),max(three))>2e-8:raise ArithmeticError("serialized activated fields disagree with the solver")
+        from bbc97128_potential_transport import transport,summary
+        B,C,_,_,vend,_=transport(b.t,b.u,fields,radial,L,return_end=True)
+        actual=summary(B,C,b.t[::2],b.u);actual["terminal_v_max"]=float(abs(vend).max())
+        print(json.dumps(dict(stage="activated_full_world_start",**actual)),flush=True)
+        if actual["spectral_max"]>.12 or actual["terminal_v_max"]>.2:
+            raise ArithmeticError("changed complete world input is outside the screened starting neighborhood")
     print(json.dumps(dict(stage="initial",jacobian_relative_check=jacobian_check(b,z),parameters=len(z),cost=float(res@res/2),objective_costs=objective_costs(b,res))),flush=True)
     mu=1e-3;cost=float(res@res/2)
     for it in range(args.steps):
@@ -567,6 +623,8 @@ def main():
     p.add_argument("--scalar-weight",type=float,default=.01)
     p.add_argument("--cap-jet-weight",type=float,default=0.);p.add_argument("--free-pole",action="store_true")
     p.add_argument("--compatible-cap",action="store_true")
+    p.add_argument("--flat-collar-width",type=float)
+    p.add_argument("--flat-collar-transition",type=float)
     p.add_argument("--closure-weight",type=float,default=8.);p.add_argument("--nt",type=int,default=161);p.add_argument("--nu",type=int,default=192)
     a=p.parse_args()
     if a.mode=="prepare":
