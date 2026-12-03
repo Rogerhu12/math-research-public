@@ -492,3 +492,67 @@ $$
 实际 closure 必须逐字携带同一宽度表达式；
 本支持不指定最终宽度，也不登记一条尚未支付的桥。
 目前尚未产生 bf5e 完整闭图网格。
+
+## 12. 原物理角接缝预览接口与已永久保存的共同控制
+
+`registered_shoulder_cone_preview.cjs` 现在准备从同场实际直接端口
+`12721c143ba689461dd713b5ffe34ed8c8ee2f68c753f8fe9808c3320f31fb60`
+读取六个 $s,u$ jet。原表按均匀 raw 角 $\theta$ 编号，物理角
+$u_j=\theta_j+\phi(\theta_j)$ 一般不均匀。因此先对周期相位
+$u_j-\theta_j$ 和各世界分量分别保留完整 Fourier 插值，再解
+$u=\theta+\phi(\theta)$，最后评价六个 jet。
+这里没有对世界位置再求 Fourier 二导，六个 jet 均来自已经付过的
+直接物理端口。
+
+接口以准确 $s_{\rm cut}$ 定义桥，从原 $r(s_{\rm cut})$ 的
+**实际连续包围**读取有限点评价参数；包围中点只用于有限预览，
+不重新定义 cut。法向与二维切向分解、六个准确 $s$ 宽度、
+统一外部 $d$ 以及证书引用必须来自采用的真实接缝。
+调用返回尚未加外部 $d$ 的锥与桥点，由总装只平移一次。
+当前接口未填写或假造一份已闭合的 bf5e 接缝证书。
+
+新增插值分支用独立解析曲面
+
+$$
+X(s,u)=((1+0.2s)\cos u,(1+0.2s)\sin u,s+0.3\cos 2u)
+$$
+
+在 $s=0$ 的六个准确 jet 复核。输入取
+$u=\theta+0.02\sin2\theta$ 的非均匀材料点，使用独立直接 DFT；
+另查 $[-\pi,3\pi]$ 上 $257$ 个非节点角。
+实际运行通过 **4626** 个标量检查，最大差
+$2.731148640577885\times10^{-14}$，材料角代回最大残差
+$1.7763568394002505\times10^{-14}$。
+这只检查新有限插值接口，不支付实际 bf5e 接缝或连续误差。
+
+| 文件 | SHA256 |
+|---|---|
+| `registered_shoulder_cone_preview.cjs` | `f8276747769731f763491eef96b0e1c5b0971c653c94b7b731d33dc6065d8c36` |
+| `verify_registered_bridge_material_interpolator.cjs` | `d218abebebb8201ab15b5c92e68edd035cc7ff75c20249b19ff4a53d1d4c3ce1` |
+| `material-interpolation.json` | `c1c200390712f6c6443d34ca894dcbce926a95176783a26db1daa0e04aa3f52a` |
+
+实际 run `47067771378`、job `144119090458` success；
+小工件 `held10-registered-bridge-check-47067771378-1`，
+artifact `15699991698`，ZIP **5077 字节**，SHA256
+
+`6ef196a35b96c19918f7f172554c30fc0908b609da4671a15d498ee791ebc37c`。
+
+执行前 2026-12-03 08:35:02 UTC 真正 pull 到
+`3b2b4195ea98ac5f4f591ce95c3531cf39a4bd43`，两 README 差异为空。
+本次只运行新插值检查，未重新求解任何原场。
+
+最终小型控制已经在 `00f235e113d98cd26e4f666ced19392b34f82a87`
+永久保存。复现直接使用
+`scripts/resume_980f70e5/parameters/common-lobatto48-raw128-r64-full/`
+下原兄弟目录：
+
+| 原相对路径 | 原字节 SHA256 |
+|---|---|
+| `keep-shared-shoulder/joint-full72-axis-return.json` | `d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28` |
+| `keep-shared-cap/joint-full72-axis-return-cap.json` | `a3f0ee771648562b31154627b905a6fd99854cd1a44c475243546fb87d9dfe89` |
+
+本次已直接核对这两份永久文件为 $17591$ 与 $1139$ 字节，
+帽的 `shared_definition.file` 仍准确指向原兄弟 shoulder 文件。
+原 raw 模板仍取
+`parameters/keep-shared-cap/raw-100.json`；
+不新建第二份参数树，不用生成的场替代这些原输入。
