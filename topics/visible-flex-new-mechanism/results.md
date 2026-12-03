@@ -1,5 +1,13 @@
 # 结果索引
 
+## 2026-12-03 21:31 UTC：整参数强盘、单静态充分条件与完整新开腰
+
+- **已证明：** [每个参数、整个真实盘的强度量](results/R938-the-strong-metric-on-every-point-of-every-registered-positive-disk-is-certified.md)，run47203870988全12跨有向包围，Gram≤8.225e−8；这是连续径向发展位置的全域证书，有限离散图另计。[仅新增四站的十三站共端参数jets](notes/R938-thirteen-shared-phase-jets-repair-the-interpolated-Dirichlet-disks-with-four-new-stations.md)给实际输入与成本。
+- **已证明的充分条件：** [一张厚静态桥生成全部相位](results/R938-a-single-thick-spindle-bridge-with-a-quarter-turn-hairpin-waist-suffices-at-every-phase.md)，固定g的全时间度量转为一个空间误差；真刚动开片上的固定标记给δE>0。[真负肩保留刚扫片、正曲率整环的周期障碍](results/R938-a-turning-plateau-can-move-rigidly-on-a-true-negative-shoulder-and-cannot-cross-a-positive-material-annulus.md)明确可用前端与不能跨过的区间。完整同g厚桥尚未构成。
+- **已证明的判据：** [固定真实纬叶的全有向路径与单角钟](results/R938-directed-paths-decide-whether-the-fixed-physical-latitudes-admit-one-angular-clock.md)，指定两径向profile时全路径条件等价Lipschitz角钟，严格余量给C²硬领及整族连续选择；允许全部profile的放宽只用于排除。
+- **严格旧对象见证＋数值新闭面：** [完整新圆柱领与第23张材料球](notes/R938-the-exact-open-cylinder-and-the-twenty-third-complete-material-sphere.md)，run47202196510严格排旧开腰的1e−6门；新完整开领g约2.22e−16，四新真实步后独立整面g仍.4399114603、受测相位下读.32460449。不充全域正常管或完成。
+- **数值证据：** 新单静态[run47206790398](https://github.com/Rogerhu12/math-research-public/actions/runs/47206790398/job/144613052251)确认原g首K负并保真转扇，9步后g .395554、κ4.986856、D下读2.225343，当前图厚度不合格。其实际控量和新必要门将直接续用。
+
 ## 2026-12-03 20:57 UTC：同边盘实际精化与整个参数区间
 
 - **已证明：** [全参数同球g正Dirichlet浸入族及三变量代数残差判据](results/R938-a-regular-Dirichlet-disk-at-every-phase-and-a-polynomial-test-on-the-parameter-cylinder.md)，CNS、Schauder与参数IFT给C²连续的真实盘及完整新rim二jet；嵌入/正常管/同g全桥仍未推出。
