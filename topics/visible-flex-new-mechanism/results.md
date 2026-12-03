@@ -1,5 +1,15 @@
 # 结果索引
 
+## 2026-12-03 23:13 UTC：32k肩、真实宽盘、两条已接受续算与双材料坐标
+
+- **同输入数值精化：** [32768角新负肩](notes/2026-12-03-47219506625-the-next-fixed-shoulder-refinement-at-32768-angles.md)，末全角Gram1.30264e−9、κ3.39110，跨层Xuu差.001916/移位.01717；仍无连续C²余项证。
+- **已证明的完整新端片：** [非圆解析盘的同材料正→平过渡及宽母线环](results/R938-the-actual-nonrotational-spindle-disk-extends-isometrically-to-a-wide-ruled-rim-with-its-full-normal-tube.md)，δ=2^-38、H1.218、P到.75；全等距、自身有号法管>.25、B1.25、与负肩/反射盘严格分离。一角函数Robin自由度与真实SE3兼容明确；整个中桥仍缺。
+- **实际未达标闭图：** [.21口局部化整桥两步](results/R938-the-complete-localized-bridge-after-two-material-arclength-steps-on-the-small-spindle-rim.md)，12新种子/8LP/12试幅，接受¼/⅛，独立Gram约.935/κ7.92至9.00，内球失败。已有结果不重求。
+- **另一闭面实际续算：** [有限共同度量及正常球两步](notes/2026-12-03-47219835820-two-accepted-finite-metric-and-normal-ball-steps-from-the-three-step-sphere.md)，12LP/48试幅，末2a4c同已选profile误差.368759、phase1.091508、κ5.659401；有限双锥本身仍失败。
+- **已证明的有限充分门：** [固定目标上同时释放两个材料坐标](results/a-finite-convex-metric-step-for-both-material-coordinates-of-one-registered-sphere.md)，用coframe二阶余项、两个SOC与全域正定度一注册，不把变工作标签当作固定g。
+- **新实际回执：** [47224526104](https://github.com/Rogerhu12/math-research-public/actions/runs/47224526104/job/144675195370)已付6LP/18试幅，接受.2/.5；真实824新纬末g .362554、phase1.026707、κ5.608509。原体、atlas零态和两步后分别记录；极点参考正规性另以真极领补定义，只读实态不重优化。全文实际note接续登记。
+
+
 ## 2026-12-03 22:47 UTC：同肩16k真精化、首整桥实返及全对锥二次损失
 
 - **数值记录：** [同一负肩16384新层](notes/2026-12-03-47216830443-one-new-refinement-of-the-identical-relieved-shoulder.md)，run47216830443末全角Gram4.4630246e−7、κ3.3912324、独立闭合约1e−12；跨层二阶差仍未封闭，正在同参数下一32768层。
