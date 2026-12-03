@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: 2760e53ae322cb9de8b951d57b19f1ee5b76363e
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
 jobs:
   curvature:
     runs-on: ubuntu-latest
