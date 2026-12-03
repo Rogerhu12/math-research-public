@@ -180,3 +180,9 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ### R28 全部圆分分歧扭曲非零
 
 在原共同惰素进程，λℓ·(ψ∘Norm) 对每个非平凡 conductor pⁿ 的ψ，primitive Katz值均非零。固定tame导子与两个p位皆分歧，Stark原单位global、复L′简单零、Baker–Brumer/同一torus AST给其确切投影p-log非零。已明确依Ferrara arXiv:1904.10561v2 Th5.5保留ψ(−1)；旧作者稿Gauss规范有不同式子，不混用。此结果包括odd Teich×wild及纯wild各支，但非零Katz测度尚不能直接换同一Φ的绝对周期或原CM单个Cauchy测试。
+
+## R31：原native分布已真正进入Cauchy端点
+
+完整原μ的cyclic pⁿ annihilator质量由真实quotient norm给出；native μ₀为μ_(p²−1)不变的scalar平均，目标μ_(p+1)是商群，非偷换子群。Gross/Yu的qclift uniformizer结合原物理frame给v(t_n)=1/((p+1)p^(n−1))、vλ_n=p(1−p^-n)/(p²−1)。全部degree-p管的同一period矩阵平方−p：偶层U=0、λ_n=(−p)^(n/2)B，奇层B=0。因而R27同一central differential的偶层留数恰为原μ₀角质量的明确倍数。
+
+该角限制本身无bounded measure，vμ₀(V_n)=−n+O_p(1)至少在一个完整奇偶子序列，不能搬用R30 ordinary测度的谱论。不过完整原central截面是整幂级数：所有偶层radial节点的Eisenstein多项式在首盘外的固定稍大盘Gauss范数=p⁻¹，整Weierstrass余项给O(p^r)插值误差。两次正则积分连续，故原二次端点由原finite angular数据以误差≥r−O_p(1)重构。此为真正同源输入；将全局cofactor的augmentation阶送入这个功能还须保持Λ作用和真实局部基，不能只对任意局部列假设同样整截面。

@@ -40,3 +40,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R29 已付两原Robert函数在全marked family的零Hecke迹，且其一次Cauchy零迹沿整个首纤维保持。继续原双变量Kronecker核、theta同截面尖点Cauchy值与固定Stark单位的精确比较；不能仅将辅助ordinary measure搬到原惰素方向。
 
 - R30 已付同一theta的固定Stark尖点功能、实际2πi归一、两refinement混合与真正minus符号的±i相等。继续同一原CM除点功能的比较；用全部非零Stark矩重构时，仍须证明所需单个Cauchy测试不发生抵消。
+
+- R31 已给原native质量→全层同Cauchy留数→首盘二次端点的有误差重构。当前将真实Γ作用在完整几何截面上逐系数积分，核辅助秩零/秩一的两条真实Robert局部基，争取让原usual cofactor的阶强迫Iθ*=0；不对任意local column无证假设几何整性。

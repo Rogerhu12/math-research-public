@@ -94,6 +94,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R29 | 4bc4c6b6d286ff97f2a9f8f8fbe20423629f8291 |
 | R28 联合独立补充 | 422b5feb9875e937b71caf8d981a0b316affdff9 |
 | R30 | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
+| R28 全圆分扭曲补充 | 398d0c2b03967f66db4fc7763413416a91c68f90 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -126,3 +127,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R28 补充 — 全部真正分歧圆分扭曲的 Katz 非零
 
 [补充完整证明](results/R28-all-ramified-cyclotomic-katz-values-are-nonzero.md) 对每个允许 p 和每个非平凡 Dirichlet 角色 ψ（精确导子 pⁿ），证明同一固定 λℓ 的 Katz 值 L_Katz(λℓ·ψ∘Norm)≠0。导子包含三个有限素位，Stark 元本身为全局单位；复 L′ 非零与单位对数的 p 进代数线性无关给精确角色投影非零。保留 Ferrara arXiv v2 的 ψ(−1)、primitive Gauss 和全部 Euler 因子。尚须付同一符号周期及原 CM 端点比较。
+
+## R31 — 原 native 角质量、真 Cauchy 留数与首层端点重构
+
+[R31 完整证明](results/R31-native-robert-cylinders-and-original-cauchy-residues.md) 在每个真实 cyclic pⁿ 商给 pⁿμ(V_n)=λ_nF(t_n)+λ_(n−1)F(t_(n−1))，保留完整 μ_(p²−1) tame projector。整条 supersingular 族的真实period矩阵平方为−p，因此同一原中央Cauchy微分在偶层的留数为(−p)^(-n/2)pⁿμ₀(L_n)；奇层无极点。原角质量精确有阶1增长，不能当bounded measure。偶层radial节点的Eisenstein多项式给整Lagrange重构，误差估值≥r−O_p(1)，于是同一原J_d*（即原theta Iθ*²的已定标倍数）是原finite angular质量的有控极限。仍须证明该功能与通常Selmer相互作用及其无限非零。
