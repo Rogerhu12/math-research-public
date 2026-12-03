@@ -156,6 +156,7 @@ def independent_gauss(model,rules):
             maxabs=np.zeros_like(err)
             rawgap=np.zeros(6)
             source_error=np.zeros(6)
+            reconstructed_to_production_abs=np.zeros(6)
             chart_counts={}
             for side in (1,-1):
                 for chart in ('shoulder','cap'):
@@ -174,13 +175,20 @@ def independent_gauss(model,rules):
                                            (denominator,positions))
                     primary=table.sample(chart,q,u,side,True)
                     natural=table.sample(chart,q,u,side) if offset else independent_natural
-                    actual=legacy.evaluate(primary,natural,u,model.phase_masks,model.rest_weight)
+                    # Use the exact production entry point for all 48 columns, on both angular lattices.
+                    view=model.sample(chart,q,u,side)
+                    require(len(view.basis.extra)==len(model.parent.basis.extra)+48,
+                            'The production sample omitted an added physical direction')
+                    actual=view.basis.extra[len(model.parent.basis.extra):]
+                    reconstructed=legacy.evaluate(primary,natural,u,model.phase_masks,model.rest_weight)
                     source_error=np.maximum(source_error,np.max(abs(np.fft.ifft(primary,axis=2).real*256-
                         independent),axis=(1,2,3)))
                     _,_,weights,mask=legacy.interpolation()
                     raw0=legacy.evaluate(primary,natural,u,mask,weights[0])
                     raw1=precision.synth(sp,u,mask,weights[0],independent_natural,(denominator,positions))
-                    for col,(p,b,t,v) in enumerate(zip(actual,direct,raw0,raw1,strict=True)):
+                    for col,(p,b,t,v,aux) in enumerate(zip(actual,direct,raw0,raw1,reconstructed,strict=True)):
+                        reconstructed_to_production_abs=np.maximum(reconstructed_to_production_abs,
+                            np.max(abs(p-aux),axis=(1,2,3)))
                         dif=np.asarray(p,dtype=np.longdouble)-b
                         err[col]+=np.asarray(np.sum(dif*dif,axis=(1,2,3)),float)
                         norm[col]+=np.asarray(np.sum(b*b,axis=(1,2,3)),float)
@@ -191,6 +199,8 @@ def independent_gauss(model,rules):
             worst=int(np.argmax(rel))
             passing=bool(rel[worst]<1e-7 and np.max(rawgap)<1e-7)
             checks[f'G{order}/{angular}']=dict(native_spectrum_source_reconstruction_abs_by_jet=source_error.tolist(),
+                actual_source='FixedBatchShell.sample(...).basis.extra[parent_extra_count:]',
+                reconstruction_to_actual_absolute_by_jet=reconstructed_to_production_abs.tolist(),
                 independent_rows=chart_counts,angular_nodes=len(indices),raw_carrier_absolute_by_jet=rawgap.tolist(),
                 normalized_sixjet_max=float(rel[worst]),worst_column=worst,absolute_normalized_by_jet=maxabs.max(axis=0).tolist(),
                 original_gate=1e-7,passed=passing)
