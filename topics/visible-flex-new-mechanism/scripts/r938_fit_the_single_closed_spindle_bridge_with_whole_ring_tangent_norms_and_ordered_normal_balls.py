@@ -129,10 +129,15 @@ def main():
             u0=a['material_labels'].copy()
         with np.load(inputs[1],allow_pickle=False) as a:
             assert np.array_equal(u0,a['u']);left=a['left'].copy();right=a['right'].copy();H0=float(a['pole_height'])
-        wa=relief.Waist(d,80);cap=seed.geom.polar.design.Spindle(d['cap_scale'],d['cap_rim'],d['spindle_h'])
+        wa=relief.Waist(d,112);cap=seed.geom.polar.design.Spindle(d['cap_scale'],d['cap_rim'],d['spindle_h'])
         original=seed.Donor(wa,cf,cap,H0,1.5)
         _,L,R=original.traces(u0)
-        z=[np.linalg.norm(L-left,axis=-1).max(),np.linalg.norm(R-right,axis=-1).max(),
+        with np.load(inputs[2],allow_pickle=False) as a:
+            oldcf=a['shoulder_primary_coefficients'][-1];assert np.array_equal(a['material_labels'],u0)
+            old_wa=relief.Waist(d,80);old_left=seed.geom.AngleRead(old_wa,u0,8192).all(oldcf)
+        if cf.shape!=(3,8193,3) or known.shape[:3]!=(6,91,512):raise ValueError('The fixed 16384-angle parent is required')
+        log['new_outlet_vs_previous_full_nine']=np.max(np.linalg.norm(L-left,axis=-1),axis=-1).tolist()
+        z=[np.linalg.norm(old_left-left,axis=-1).max(),np.linalg.norm(R-right,axis=-1).max(),
            np.linalg.norm(known[:,-1]-np.stack([L[i,j] for i,j in seed.geom.orders]),axis=-1).max()]
         log['both_original_traces']=list(map(float,z))
         if max(z)>2e-8:raise ArithmeticError('Registered donor replay failed')
@@ -162,7 +167,7 @@ def main():
         def checkpoint():
             log['frozen_candidate']=archive(out/'registered-complete-candidate.npz',controls=xp,
                 donor_kind=kind,base_height=H,length=length,final_height=H+xp[-1],configuration=args.config.read_bytes().decode(),
-                shoulder_sha256=cfg['files'][0]['sha256'],actual_registered_rims_sha256=cfg['files'][1]['sha256'])
+                shoulder_sha256=cfg['files'][0]['sha256'],previous_registered_rims_sha256=cfg['files'][1]['sha256'])
         checkpoint()
         for iteration,policy in enumerate(cfg['policies']):
             weights={**op['row_weights'],**policy}
@@ -188,7 +193,7 @@ def main():
             actual,data=evaluate(S,xp,op,True)
             actual['position_file']=archive(out/f'independent-closed-bridge-{j}.npz',**data,controls=xp,
                 order='X,T,U,TT,TU,UU; t physical on [0,L]',
-                clock_columns='t,s_trapezoid_or_simpson,A,G,A_t,G_t,G_tt,p_s,p_ss,K')
+                clock_columns='t,s_cumulative_simpson,A,G,A_t,G_t,G_tt,p_s,p_ss,K')
             log['independent'].append(actual);save()
         log['scope']='Search with two actual full-ring means; finite candidate and sampled ordered balls. No fixed-metric convergence, continuous diameter/reach, or replacement by the exact negative Cauchy outlet was certified.'
         log['status']='completed';save()
