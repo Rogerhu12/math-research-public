@@ -89,6 +89,7 @@ class Phase:
         cap,bd,de,m,info,rec=self.make(b)
         x,a,w=(self.held_x,self.held_a,self.held_w) if held else (self.work_x,self.a,self.work_w)
         F=self.field(b,x,a,w)
+        if held:F.fixed_height=self.field(b,self.work_x,self.a,self.work_w).state(z)['H']
         return dict(Gauss_chart=info,projected_boundary_height_mean_defect=bd.mean_defect,
                     projected_azimuth_inverse_error=bd.inverse_error,free_positive_disk=rec,
                     disk_and_Dirichlet_Neumann=compact(cap,self.disk,cap.coef),bridge=F.report(z))
@@ -233,7 +234,8 @@ def closed(A,b,z,root,stage,report,save):
     nr,nu=len(x),opt['close_angles']
     a=ang_grid(A.wa,opt['close_original_angles'])
     uq=np.linspace(0,np.pi/2,nu//4+1)
-    xq,w=gp(x,opt['position_order']);F=A.field(b,xq,a,w);field=F.state(z)
+    xq,w=gp(x,opt['position_order']);F=A.field(b,xq,a,w)
+    F.fixed_height=A.field(b,A.work_x,A.a,A.work_w).state(z)['H'];field=F.state(z)
     increments=C.L*np.einsum('ij,ijak->iak',w.reshape(nr-1,-1),
                         field['V'].reshape(nr-1,-1,len(a),3),optimize=True)
     X=F.x0[None]+np.concatenate((np.zeros((1,len(a),3)),np.cumsum(increments,axis=0)))
@@ -335,7 +337,8 @@ def main():
             raw_rim,rep['full_rim_Dirichlet_to_Neumann_audit']=boundary_audit(A,b,z)
             rname=root/(stage+'-complete-rim-identity.npz');np.savez_compressed(rname,**raw_rim)
             rep['full_rim']=design.identity(rname);save()
-            F=A.field(b,A.held_x,A.held_a,A.held_w);state=F.state(z)
+            F=A.field(b,A.held_x,A.held_a,A.held_w)
+            F.fixed_height=rep['held']['bridge']['fitted_pole'];state=F.state(z)
             fn=root/(stage+'-physical-normal-field.npz')
             np.savez_compressed(fn,x=F.x,alpha=F.a,p=F.p,v=F.v,vp=F.vp,Gnormal=state['N'],torsion=state['T'],
                     A=state['A'],j=state['j'],Y=state['Y'],P=state['P'],world_rim_defect=state['gap'],
