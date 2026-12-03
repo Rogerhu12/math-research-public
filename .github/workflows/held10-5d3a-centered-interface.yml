@@ -1,0 +1,82 @@
+name: Retain the signed integrals in the exact 5d3a Cartesian bridge
+on:
+  workflow_run:
+    workflows:
+      - Refine the same 5d3a signed transport and complete its actual outer bridge
+    types:
+      - completed
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  centered-whole-chart-interface:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47032353337 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common72-analytic-r256/
+      - name: Read current rules and bind the complete centered interface source
+        shell: bash
+        run: |
+          git fetch --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/held10-5d3a-centered"
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-5d3a-centered/source-centered-interface.txt"
+          sha256sum "$SRC/common_5d3a_centered_signed_interface.cjs" "$SRC/common_5d3a_interface_bridge.cjs" "$SRC/joint_interface_wiener.cjs" >> "$RUNNER_TEMP/held10-5d3a-centered/source-centered-interface.txt"
+          cat "$RUNNER_TEMP/held10-5d3a-centered/source-centered-interface.txt"
+          test "$(sha256sum "$SRC/common_5d3a_centered_signed_interface.cjs" | cut -d ' ' -f 1)" = 2b1a01f27ea62fbe01aca61c805f297bc9686a4e593efb7a58c00510d25603b7
+          test "$(sha256sum "$SRC/common_5d3a_interface_bridge.cjs" | cut -d ' ' -f 1)" = c1048d4d1663fbfb0b29141794758b6b4c560b174398996c1b43c0d6327ce2c3
+          test "$(sha256sum "$SRC/audit_centered_signed_interface.cjs" | cut -d ' ' -f 1)" = 257a6b97c56a152b401b7fe13225ad05a6ad5228a404ea8cef049edb69b41681
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-5d3a-first-order-47032353337-1
+          run-id: 47032353337
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/held10-5d3a-centered
+      - name: Preserve the preceding complete bridge and verify the identical finite map
+        shell: bash
+        run: |
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-centered/annulus/quintic.json" | cut -d ' ' -f 1)" = 8726381086a2d3ae0562d4516ac80efee455aa80dbc87863305fb779cdd5c003
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-centered/annulus/continuous-spins.json" | cut -d ' ' -f 1)" = 34d22b112c3f57fe5076e9be062ebb62347e621b6c5283af2e92522b42131599
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-centered/collar/collar.json" | cut -d ' ' -f 1)" = 61415eb7f9b3630c3060640f8e7584bafd9402fcd2520df769a3c0c56e12cfa1
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a-centered/collar/receipt.json" | cut -d ' ' -f 1)" = cbb0a9f7f24d9b8daa002783e99690549adf92bdbc5070355504b158010862e8
+          mv "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-interface.json" "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-interface-first-order-absolute.json"
+          mv "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-bridge.json" "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-bridge-first-order-absolute.json"
+          sha256sum "$RUNNER_TEMP/held10-5d3a-centered/annulus/signed-transport-first-order.json" "$RUNNER_TEMP/held10-5d3a-centered/annulus/signed-transport-first-order.json.state.json"
+      - name: Audit the complete weighted spectral conversion
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" run --allow-all "$SRC/audit_centered_signed_interface.cjs"
+      - name: Pay the actual centered spatial two-jet and full outer bridge
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_centered_signed_interface.cjs" outer \
+            "$RUNNER_TEMP/held10-5d3a-centered/paid" "$RUNNER_TEMP/held10-5d3a-centered/annulus" "$RUNNER_TEMP/held10-5d3a-centered/collar" \
+            "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-interface.json"
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_interface_bridge.cjs" outer \
+            "$RUNNER_TEMP/held10-5d3a-centered/paid" "$RUNNER_TEMP/held10-5d3a-centered/annulus" "$RUNNER_TEMP/held10-5d3a-centered/collar" \
+            "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-bridge.json"
+          sha256sum "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-interface.json" "$RUNNER_TEMP/held10-5d3a-centered/annulus/outer-bridge.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-5d3a-centered-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-5d3a-centered
+          if-no-files-found: error
+          retention-days: 60
