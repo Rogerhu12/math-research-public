@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H060-two-actual-M11-low-fields-G5-angular-128-to256",
+      "script": "amplitude_actual_M11_low_source_angular_union_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M11_two_low_G5_angular_128_to256_4f20805d.json",
+        "--plan-sha",
+        "7f00a4b9aaf30d60038610d94c0c28fe29d6db27b22f3c36e757fc3f1d44525d",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}
