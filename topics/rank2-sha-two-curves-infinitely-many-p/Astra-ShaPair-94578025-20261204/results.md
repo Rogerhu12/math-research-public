@@ -7,3 +7,5 @@
 - **R2（已证明，中间结果）**：[同一子式的普通素数估值下界](results/R2-ordinary-valuation-of-the-same-nonzero-minor.md)。由原未删因子的整测度构造原 raw moments 的整测度；双 Vandermonde 给全部大分裂素数上的确定下界，含原 l=0 轴。此下界不使用同时坏假设，尚无额外增益。
 
 - **R3（已证明，中间结果）**：[原椭圆除后系数的固定特征零 germ](results/R3-fixed-characteristic-zero-germs-for-the-original-divided-elliptic-coefficient.md)。通过原 Picard–Fuchs 坐标和 Lagrange 反演，把实际首权系数的任意有限精度写成固定解析 germ 的第 p 系数，并保留参考项可能有任意大共同深度。尚未证明两条原读数在无穷多个 p 不同时消失。
+
+- **R4（已证明，中间结果）**：[原 Kronecker 行的 Wronskian 与二次全局余量](results/R4-original-wronskian-and-quadratic-global-excess-budget.md)。椭圆 Wronskian 的极点总度给最早独立列的指标总缺陷 O_d(n)，使同一个非零原子式的复界与普通素数主项相抵，只留下 O_d(n²) 的惰素及普通超额估值预算。未证明同时坏会超支。

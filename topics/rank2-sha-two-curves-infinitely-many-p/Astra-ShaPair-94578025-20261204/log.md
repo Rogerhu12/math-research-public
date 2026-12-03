@@ -7,3 +7,5 @@
 - 2026-12-04（台北）：R1 经非快进后 pull/rebase 循环推送成功85aa7f5；R2支付同一原minor的普通双Vandermonde下界，含原形式轴。private真实pull恢复至b3d4431c；继续用Wronskian压缩首独立列指标并研究原对象额外整除。
 
 - 2026-12-04（台北）：R2已推 e3ebe50d7d3aacc498934329d923a27ab40d7ee3。审核原 R63/R64/R67/R33/R16 后，R3以 Lagrange 反演保留原图与参考系数，得到固定特征零 germ 的逐 p 任意有限精度公式；仍未取得无限素集。BCGS 的 Heegner 分支与 Kato 分支假设已区分。
+
+- 2026-12-04（台北）：R3推送 e125fd164c064c08a3a1ea22999c24421b8ccb3c。R4审核了椭圆Wronskian的局部单行极点、原点vanishing sequence、同一原子式的复界及所有嵌入权重；普通处用有限原子测度Cauchy–Binet消去不必要的n!损失。只余二次全局估值预算，尚无bad引起的超支。
