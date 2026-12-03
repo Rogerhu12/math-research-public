@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R285](results/R285-signed-full-cell-transport-for-the-same-5d3a-spatial-annulus.md)：同一5d3a有限空间图的完整626格有号传播，整环Gram<9.216726e−13、相位差<1.948741e−14；是同图界收紧，真实双桥须另消费，未计新网格精化层。
+
+- [R284](results/R284-full-quintic-jacobian-at-the-new-common-input.md)：bf82自身完整72+6五次原方程Jacobian及全图Cartan六jet导数公式；78列已实际完成，全部未投影残差保留，有限模型不冒连续导数证或接缝成功。
+
 - [R286](results/R286-posterior-angular-transport-and-actual-curvature.md)：原变图中一次物理角后验误差的整格无指数传播、完整分子角导收费，以及实际六体的真法向/第二基本形式/正交主曲率矩阵；224精确等式与160有向上界核对，不代实际肩几何。
 
 - [R282](results/R282-common-full-spatial-step-and-own-lobatto-return.md)：完整空间联解的新bf82原双方真实返回；自己626环全Gram<3.477287e−12、锥K<.400544243。肩32/cubic切向位置峰降至6.28381e−11，同词48/290六阶有号有限Gram1.973e−12，但真实切向位置反升；后继必须在高层自己线性化。
