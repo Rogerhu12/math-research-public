@@ -28,6 +28,8 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_two_physical_angular_curvature_peaks_and_eliminate_the_common_clock.py
+            /topics/visible-flex-new-mechanism/scripts/r938_project_the_whole_common_clock_and_separate_directional_curvature_in_material_angle.py
             /topics/visible-flex-new-mechanism/scripts/r938_measure_the_untried_physical_steps_of_the_returned_curvature_cone_directions.py
             /topics/visible-flex-new-mechanism/scripts/r938_reduce_the_true_phase_and_curvature_of_the_returned_sphere_with_finite_position_cones.py
             /topics/visible-flex-new-mechanism/scripts/r938_fit_a_signed_affine_ellipsoid_position_with_full_ordered_matrix_separation.py
