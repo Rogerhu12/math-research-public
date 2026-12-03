@@ -32,8 +32,8 @@ def native_seed(a,spec,tmp):
     # The descriptor names actual archive, receipt, document, row and both field hashes.
     # A native parent starts the larger solve and supplies no source-equilibrium comparison.
     run,attempt,case,aid,zsha=spec['producer'].split('/')
-    require(attempt=='1' and spec['kind'] in ('amplitude','cycle'),'Unexpected native producer schema')
-    arg=SimpleNamespace(base=a.base,archive=a.archive,source=(run,case,int(aid),zsha),kind=spec['kind'])
+    require(attempt=='1' and spec['kind_path'] in ('amplitude','cycle'),'Unexpected native producer schema')
+    arg=SimpleNamespace(base=a.base,archive=a.archive,source=(run,case,int(aid),zsha),kind=spec['kind_path'])
     path,receipt,manifest=archive_source(arg,tmp)
     require(v1.sha(path)==spec['document_sha256'] and v1.sha(receipt)==spec['receipt_sha256'],
             'Different native path or producer receipt')

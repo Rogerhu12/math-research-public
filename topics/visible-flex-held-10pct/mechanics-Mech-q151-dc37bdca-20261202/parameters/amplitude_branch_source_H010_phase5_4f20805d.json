@@ -1,0 +1,26 @@
+{
+  "schema": "q151-signed-48-ring-branch-anchor-v1",
+  "seed": {
+    "kind": "original_native_seed",
+    "producer": "46931697963/1/free-all-H150-h010-K17/15660233200/671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437",
+    "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+    "document_sha256": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78",
+    "kind_path": "cycle",
+    "ordinal": 1,
+    "branch": "forward",
+    "x_sha256": "8280a883823c3a7f306431b411b63c1d79af210bf3c811ba815a72abd78cc27f",
+    "npz_sha256": "fba38e75f9daa7d790a46e36d8d7cfb82ef09bf9be51b50fd25d5f212cef911c"
+  },
+  "material_control": {
+    "size": "H150",
+    "h_mm": 0.1,
+    "scale": 1,
+    "nr": 48,
+    "nt": 128,
+    "M": 5,
+    "alpha_deg": 5,
+    "target_C_mm": null,
+    "S_mm": 0
+  },
+  "required_regime": "interior_phase"
+}
