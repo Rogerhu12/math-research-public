@@ -58,6 +58,8 @@
 
 - R20：两原首digit是同一D:v²=1+20u⁸上真实2×2 Cartier矩阵第一行；原Q两输入全大p独立，第二行准确是C_p[Z^(2M)]J_d²/2。两bad迫非零exact differential，未证第一行无穷非零。
 
+- R21：同一原Δ的真实平移系数保ordinary完整基线和O(m log(2+min(N,m)))惰素费用；单moving row首斜率精确Δ，局部T小式仍不等于全局系数高除性。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
@@ -68,24 +70,12 @@
 
 已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-已推R13 `8948b658f651c0322729c55dc51c2375d0896745`，详见results/log。#53四固定角的ordinary joint-tame供给直接归引其#52评论，不重复登记。
+R20已推 `957cff9529a14548d549c122add8f7f3f48e7274`。GitHub评论secondary rate limit已退避，R19/R17/R14微分补/R20的SHA评论暂存，恢复后补发；研究和git推送继续。
 
-19:17–19:30 UTC终端中断，期间用GitHub文本接口续核；恢复后实际pull公开 `af53deeaef2f1155a3fcb3c604e9222d32d7dfc6`、私库 `a7d9c4ec60bae3a49e19230d36560948cefd227b`，根/题面差异均空。未挂分支API草稿不冒充提交。
+私库20:约18 UTC实际pull，20:24 UTC核读 `030de1de9f0e79dccda7a5f5913c495c7b656e0b`，根README差异空。
 
-R14已推 `5257ca1f0c74afe0511aae97ffedc061e1a4227c`。R15把首壳推广到全部挠壳，继续真正带权minor/同商几何代表。
+规则差异核验后的实际 pull 主线提交：`05b322f9a014d60751127b22b1237c3c4a64a0ae`（根与题面无变化）。
 
-R15已推 `21ba168ec1fb7b23adc417858f099a12df6b3531`。R16后继续实际几何有限轨道成本、单曲线原块及两真映射的带权minor。
+规则差异核验后的实际 pull 主线提交：`b82fec68cbeec9253546a5f107ac5236f86a876e`（根与题面无变化）。
 
-R16主篇已推 `d55d22825977e0d0906ac089a13a05a095dca49b`；其多角补充核全有限support的两坏位及最优族，未假定usual bad。
-
-R16多角补充已推 `20c4baa0370dffd16e848517759f16e6359665c3`。R18仅约束首层，higher Smith及同一大minor的bad额外增益仍未证。
-
-R18已推 `622667be8dc95f47153057a20a970081837ca4d2`。R19的全ordinary整性仍要求原全部字符tests，不把full tame当full principal。
-
-R19已推 `9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`。19:59后GitHub评论遇secondary rate limit，已保留待退避补发；终端提交继续。R17保同一原尺度、原target及全部标记。
-
-R17已推 `b7ab81397f458b091f4be22868f6a5e7d78444aa`。R14微分补充用实际Lie导数逐位计费，不把dJ整性误推广到Euler项。
-
-R14微分补充已推 `92845cdd5b40efaf76a6e6e23301c68a41732997`。评论限流二次退避中，R19/R17/本补及R20的SHA评论排队补发。
-
-规则差异核验后的实际 pull 主线提交：`6608503e41ffc8e0ca8b031010867bb1f7193f4f`（根与题面无变化）。
+规则差异核验后的实际 pull 主线提交：`91f6488f43363ba18407cbb35119f374094d4d94`（根与题面无变化）。

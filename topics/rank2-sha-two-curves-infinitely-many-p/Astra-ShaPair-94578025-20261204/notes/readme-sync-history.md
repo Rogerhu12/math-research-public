@@ -47,3 +47,28 @@
 规则差异核验后的实际 pull 主线提交：`b1c47705e434325bcc67e01dbbd1cd025cc8a252`（根与题面无变化）。
 规则差异核验后的实际 pull 主线提交：`3f1166031278da23b6f03468ebfd5bcd32d74ca6`（根与题面无变化）。
 规则差异核验后的实际 pull 主线提交：`6d37f79bf401d77c80d69a97a9d9a5d7e08f65be`（根与题面无变化）。
+
+
+## R21前的发布与同步记录归档
+
+已推R13 `8948b658f651c0322729c55dc51c2375d0896745`，详见results/log。#53四固定角的ordinary joint-tame供给直接归引其#52评论，不重复登记。
+
+19:17–19:30 UTC终端中断，期间用GitHub文本接口续核；恢复后实际pull公开 `af53deeaef2f1155a3fcb3c604e9222d32d7dfc6`、私库 `a7d9c4ec60bae3a49e19230d36560948cefd227b`，根/题面差异均空。未挂分支API草稿不冒充提交。
+
+R14已推 `5257ca1f0c74afe0511aae97ffedc061e1a4227c`。R15把首壳推广到全部挠壳，继续真正带权minor/同商几何代表。
+
+R15已推 `21ba168ec1fb7b23adc417858f099a12df6b3531`。R16后继续实际几何有限轨道成本、单曲线原块及两真映射的带权minor。
+
+R16主篇已推 `d55d22825977e0d0906ac089a13a05a095dca49b`；其多角补充核全有限support的两坏位及最优族，未假定usual bad。
+
+R16多角补充已推 `20c4baa0370dffd16e848517759f16e6359665c3`。R18仅约束首层，higher Smith及同一大minor的bad额外增益仍未证。
+
+R18已推 `622667be8dc95f47153057a20a970081837ca4d2`。R19的全ordinary整性仍要求原全部字符tests，不把full tame当full principal。
+
+R19已推 `9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`。19:59后GitHub评论遇secondary rate limit，已保留待退避补发；终端提交继续。R17保同一原尺度、原target及全部标记。
+
+R17已推 `b7ab81397f458b091f4be22868f6a5e7d78444aa`。R14微分补充用实际Lie导数逐位计费，不把dJ整性误推广到Euler项。
+
+R14微分补充已推 `92845cdd5b40efaf76a6e6e23301c68a41732997`。评论限流二次退避中，R19/R17/本补及R20的SHA评论排队补发。
+
+规则差异核验后的实际 pull 主线提交：`6608503e41ffc8e0ca8b031010867bb1f7193f4f`（根与题面无变化）。

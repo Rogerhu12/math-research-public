@@ -53,3 +53,5 @@
   [R14微分补充](results/R14-supplement-the-euler-one-form-retains-a-positive-tail.md)：同一扩行方程取真一形式后，非零Euler分量仍强迫joint raw τ≥1/2；primitive初阶>1时≥1。以Lie_D=g∂+g′计算首负项，允许primitive本身有可被d消去的分母，故不靠函数版的直接类比。
 
 - **R20（已证明，中间结果）**：[两原digit的同一显式亏格三Cartier矩阵](results/R20-both-original-digits-in-one-explicit-genus-three-cartier-matrix.md)。实际有限global jets给整多项式Q_(p,d)，同一D:v²=1+20u⁸上的Cartier第一行正是原T/(p²x_*²)，第二行为C_p[Z^(2M)]J_d²/2。两输入在全部大惰素独立；两usual坏迫一个非零真exact differential。保二挠inversion和基点搬移的区别，不把第二行平方值当自动为零。
+
+- **R21（已证明，中间结果）**：[同一原Kronecker子式的真实椭圆平移](results/R21-the-same-original-kronecker-pivot-under-elliptic-translation.md)。原完整列的竖直降低关系使外幂fiber次数仅O(N)；全部平移系数保ordinary双Vandermonde，惰素总分母O(m log(2+min(N,m)))，同一非零系数仍付二次预算。单moving row精确保原Δ为非零首斜率；原secondary为零只给局部functional的线性N高除性，未把它等同固定全局系数。
