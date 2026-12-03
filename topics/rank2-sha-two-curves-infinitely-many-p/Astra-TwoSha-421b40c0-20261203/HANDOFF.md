@@ -30,7 +30,8 @@
 | R4 | 实际邻近点与整格模型说明有界高度、角支撑不检出首类；给统一乘子界 | 85b9c754e5aa5a19d81fb1493bbb1736eb84709a |
 | R5 | 实际有界 CM 包的饱和指数为 polylog q；全 p 圈仍可有指数 p，即使每个 p−2 子包都饱和 | 0a9c38b4b6ad5cfab73d30b995d8a6153b501489 |
 | R6 | p^r<2^((p−1)/2) 时最佳非零普适高度因子恰1，等号仅单位根；含 p≥7,r=1 | 478bef3c9e3b904c4379715bcce82a44abd1a228 |
-| R7 | 四个独立固定点的椭圆对数连同1在 Qbar 上线性无关；严格 Kummer 线斜率超越；不是原二阶矩互反律 | 本次提交 |
+| R7 | 四个独立固定点的椭圆对数连同1在 Qbar 上线性无关；严格 Kummer 线斜率超越；不是原二阶矩互反律 | 530b73fb858ac417c7ef473efc730cb4fd41f9c0 |
+| R8 | 共同有限权序列不满足多项式系数线性递推；稀疏 m=p^a 序列也排除 C_p(a,p^a) 系数有限移位；不控制中央阶 | 本次提交 |
 
 ## 正在研究的准确缺口
 
@@ -52,4 +53,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R7 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R8 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

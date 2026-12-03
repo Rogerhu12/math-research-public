@@ -17,3 +17,5 @@
 - [R6：首级整深度的最佳统一高度因子恰为1](results/R6-no-uniform-height-contraction-at-first-depth.md)。已证明。若p^r<2^((p−1)/2)，任何非零普适整除乘子都不能统一缩小高度；等号仅为单位根旋转。特别覆盖p≥7的r=1。
 
 - [R7：四个固定点的对数及1代数线性无关](results/R7-four-fixed-point-logarithms.md)。已证明。每对严格Kummer线斜率超越；有限权代数值不能成为其非零代数线性式。未给原Mellin二阶的互反式。
+
+- [R8：共同有限权数列及其稀疏序列的非递推性](results/R8-no-polynomial-linear-recurrence-for-common-moments.md)。已证明。真实椭圆极点排除全部正整数权的P递推；原 m=p^a 的复双指数渐近排除 C_p(a,p^a) 系数的有限移位。未排除模p幂同余、非线性递推，也未给原Mellin低阶非零。
