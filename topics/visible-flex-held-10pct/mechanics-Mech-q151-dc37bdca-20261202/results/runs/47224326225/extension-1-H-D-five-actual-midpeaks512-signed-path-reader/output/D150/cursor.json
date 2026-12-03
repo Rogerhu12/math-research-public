@@ -1,0 +1,14 @@
+{
+  "contract": "9e2c530dbf13e1f8d7bdd127dd55a5e14d5cebc7b48053ab7506ddf1d5bfd354",
+  "done": 1110,
+  "maxima": {
+    "D150_h060-a0-i03": {
+      "value": 0.00024113859262298845,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.003992104761948851,
+      "theta_deg": 169.453125,
+      "material_location": "new_odd256_on_512"
+    }
+  }
+}
