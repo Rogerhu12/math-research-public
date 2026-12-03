@@ -103,3 +103,7 @@ R20实际推送ae5d6d4883df351b9574925e21040c19eab80a2d；真实pull读取077609
 ### 2026-12-03 18:25（Asia/Taipei）— R22 真实分支及原投影
 
 R21实际提交d4091469ab7712ca7164af261a93dcaef7eba5f9，最后真实pull ae7beef6a5810b4b3a78da4a8b6f679bc364e1a2后两README未变；三issue评论7375181874、7375182307、7375182662。审Betina–Dimitrov已刊Theorem C后biquadratic四枝原段、Hsieh§3.1/3.7的经典权一域、§3.6权twist、3处IIa和2处已付额外测试；逐项核T5/T11、Up非零对数、去p代数完整像、四Katz角色及两Gaussian支变量反演。原cohomology类和高度之间的低阶非消失尚未证明。
+
+### 2026-12-03 18:31（Asia/Taipei）— R23 实际圆分法向
+
+R22实际推送b6800842c9800fbf6e9921e141d62fa64f583e02，最后真实pull e98969c08f98567104aa62b4e823bfb1bbabc08f，根与题README未变；三issue评论7375305679、7375306036、7375306442。另私库真实pull至983bb625fbfebd383f9d9f68d733ee6a9fee1524，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。root逐文核BKO Th2.1、(3.14)、Lemma3.15及H_f=v_−,0，复核系数共轭、精确对偶基和反演符号、B唯一主部、CRT p²/p³误差、Hasse余类及T K公式。未宣称任一所需系数非零。

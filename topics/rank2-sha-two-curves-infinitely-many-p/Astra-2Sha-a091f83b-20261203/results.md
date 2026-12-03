@@ -53,3 +53,5 @@
 - [R21：原双源局部配对低阶系数的单个留数公式](results/R21-one-residue-for-the-original-joint-local-tate-coefficients.md)：逐层Hilbert符号由Steinberg关系、精确常数配对及原标记消去化至O处有限germ；四次Cartier降核。角色和符号全部保留，仍无实际留数的无穷非零。
 
 - [R22：横截theta分支及原普通投影](results/R22-transverse-theta-branches-and-the-original-ordinary-projection.md)：T5、T11、Up给四CM枝及去p Hecke像，二三阶在各枝独立；真实非零权一切向量的原f投影为零，两Gaussian枝的完整投影互为参数反演。全部原坏点测试、Katz角色及权一插值已核，未给通常Sha上界。
+
+- [R23：原双源配对的真实首圆分法向](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)：证明整条反圆分轴恒零；给真实两源signed坐标的首法向式及r≤5系数的单一严格LT/Hasse读数，完整核CRT误差与原T算子。尚无指定系数的无穷非消失。

@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R22 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R23 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -41,14 +41,16 @@ R21（d4091469ab7712ca7164af261a93dcaef7eba5f9）完整证明每个原配对总�
 
 完整原群的全深度比较、固定共同级数与全素第三位见R2、R3、R4及GAPS；它们已有返回原Q通常群的接口，缺无穷非消失。#17 R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192，平滑校正8c8a7824d115b1857550c18a98eb55c1c838d168）已将#14 R27原中央Cauchy平均的任意非零接到通常有限性，无需先证单位。
 
-R22（本次提交）用T5、T11及真实Up导数确定不规则权一h的四CM分支与去p Hecke像；二三阶各支可独立。两Gaussian分支的真实原f投影互为变量反演，阶均≥2，故一个明确非零的q级数切向量投影为零。已付最小导子、2/3处g(q24)测试、四Katz标签及Hsieh正文确实容许(2,1,1)的插值域。四支和四高度的p集相同；仍须真实Euler类比较。
+R22（b6800842c9800fbf6e9921e141d62fa64f583e02）用T5、T11及真实Up导数确定不规则权一h的四CM分支与去p Hecke像；二三阶各支可独立。两Gaussian分支的真实原f投影互为变量反演，阶均≥2，故一个明确非零的q级数切向量投影为零。已付最小导子、2/3处g(q24)测试、四Katz标签及Hsieh正文确实容许(2,1,1)的插值域。四支和四高度的p集相同；仍须真实Euler类比较。
+
+R23（本次提交）原P在整条反圆分轴恒零。真正首圆分法向Q=B137·ι(A219)−A137·ι(B219)，A为原signed Rubin坐标、B为原类反号横导数；同时无限迫ord_Z Q≥6。BKO已刊正交及符号、原两扭曲、严格LT参数的唯一主部均已核；[Z^r]Q(r≤5)有原Hasse单系数公式。实际这些系数的无穷非零仍缺。
 
 专职全局代理维护 GAPS.md；notes/original-parameter-height-two-integrality-test.md（00e3d877c567974717fc9952be256978c395136b）已证明固定E1原t上完整p²整截断迫使幺幂连接平凡，并给t=w²亏格三覆盖的相反例；原坏标量到此前提的桥仍缺。当前重点是全素共同整除能否产生可用的固定全局关系，而不是继续增加有限素表。直接把 elliptic-log 图或非D-finite联合级数当固定代数群/线性连接的水平坐标存在具体障碍，未据此声称所有新构造不可行。
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 e98969c08f98567104aa62b4e823bfb1bbabc08f；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 9506bbf6b4ff0d62a6f4ee6aa9a4f8ae5750c96f；私库 983bb625fbfebd383f9d9f68d733ee6a9fee1524。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
-当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库17:40前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
+当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库18:28前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 
 来源目录只读；每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。HANDOFF<10KB、单MD<100KB，令牌不入文件。
