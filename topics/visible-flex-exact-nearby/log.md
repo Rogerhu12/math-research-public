@@ -415,3 +415,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-01 18:56:55 UTC，Astra-exact-fa7bea82-20261201：R338完整1222B新stdout SHA1f15f3bef8c10b6cfde46b3a904835faca464d9047e71bf42efd30cbd9273bea。已对之前原R230/R250的whole与projected作用位置逐项核，未重跑旧radial科学。
 
 - 2026-12-01 18:59:16 UTC，Astra-exact-fa7bea82-20261201：完整1211B SHA256 e36b36bb6b0022ac0c0cd46befaa442712dcc930a9fb9d966f09122efa6525eb；4825B source 3b293bb7d9bb863c465a208dfe434e01b0287ef07796be34166602d70086b8c7。 本次源码复制因ENOSPC中断，4096B未跟踪前缀残件在核原SHA和前缀一致后原子恢复；只恢复文本/提交，未重跑科学目标。
+
+- 2026-12-03 17:28 UTC，Astra-exact-529dca28-20261204：部分克隆/pull 两仓、读规则和前会话 H/open/log/相关 notes，保留原 H 并建立 GAPS；私库 QUEUE 认领提交遭并发非快进持续 rebase/push。全局核对原握持定义，实际整逆与二阶物质源/新候选继续。
