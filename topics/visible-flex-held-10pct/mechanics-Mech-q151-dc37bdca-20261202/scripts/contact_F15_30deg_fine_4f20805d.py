@@ -375,6 +375,39 @@ def run(a):
                 if not stationary(obs):
                     result['stage']='incomplete_stationarity';publish(a.out,result)
                     return
+                if a.source_final_check!='none' and rule_id==rules[-1]:
+                    targets=['g3t256','g5t256']
+                    if a.source_final_check=='both':
+                        targets.append('g5t512')
+                    final_axes=result['source_final_same_field']={'x_sha256':raw(z),'rules':{},'axis_changes':{}}
+                    for key in targets:
+                        guard()
+                        cached=result['rules'].get(key,{}).get('final')
+                        if cached is not None and cached['x_sha256']==raw(z):
+                            final_axes['rules'][key]=dict(observed=cached,source='same signed endpoint on this rule')
+                        else:
+                            cfg=plan['rules'][key]
+                            other=StreamedShell(sh,SimpleNamespace(geometry=geom),None,cfg['kind'],cfg['angular'],cfg['radial'],cfg['cap'],
+                                                cfg['order'],a.grid_dir,0,a.tile_rings,guard)
+                            try:
+                                calibration=None if key in result['rules'] else other.check_actual_field(z)
+                                _,_,one=obj(other,z)
+                                final_axes['rules'][key]=dict(observed=one,source='independent same-field evaluation',
+                                                      cartesian_block_checks=calibration,evaluation_seconds=other.total_seconds)
+                            finally:
+                                other.close()
+                        publish(a.out,result)
+                    for lo,hi in zip(targets,targets[1:]):
+                        lc=final_axes['rules'][lo]['observed'];hc=final_axes['rules'][hi]['observed']
+                        def measurements(o):
+                            v={k:o[k] for k in ('membrane_J','bending_J','shell_J','contact_J','total_potential_J','drive_torque_Nm')}
+                            return v|o['quadrature_strain_extrema']
+                        l=measurements(lc);r=measurements(hc)
+                        final_axes['axis_changes'][lo+'-'+hi]=dict(values={k:dict(coarse=v,fine=r[k],absolute=abs(v-r[k]),
+                            relative_to_fine=abs(v-r[k])/abs(r[k]) if r[k] else None) for k,v in l.items()},
+                            coarse_full_projected_inf=lc['projected_inf'],fine_full_projected_inf=hc['projected_inf'],
+                            fine_stationary=bool(stationary(hc)))
+                    publish(a.out,result)
                 if a.spectrum and rule_id==rules[-1]:
                     hs,pr=shell.tangent(z,W)
                     entry['full_spectrum']=full_loaded_spectrum(hs,lambda y:shell.energy_gradient(y)[1],cp,z,theta,d,
@@ -385,39 +418,6 @@ def run(a):
                 entry.update(elapsed_shell_seconds=shell.total_seconds,complete_shell_evaluations=shell.calls,
                              cached_bytes=shell.bytes,cache_hits=shell.hits)
                 publish(a.out,result);shell.close()
-        if a.source_final_check!='none':
-            targets=['g3t256','g5t256']
-            if a.source_final_check=='both':
-                targets.append('g5t512')
-            final_axes=result['source_final_same_field']={'x_sha256':raw(z),'rules':{},'axis_changes':{}}
-            for key in targets:
-                guard()
-                cached=result['rules'].get(key,{}).get('final')
-                if cached is not None and cached['x_sha256']==raw(z):
-                    final_axes['rules'][key]=dict(observed=cached,source='same signed endpoint on this rule')
-                else:
-                    cfg=plan['rules'][key]
-                    other=StreamedShell(sh,SimpleNamespace(geometry=geom),None,cfg['kind'],cfg['angular'],cfg['radial'],cfg['cap'],
-                                        cfg['order'],a.grid_dir,0,a.tile_rings,guard)
-                    try:
-                        calibration=None if key in result['rules'] else other.check_actual_field(z)
-                        _,_,one=obj(other,z)
-                        final_axes['rules'][key]=dict(observed=one,source='independent same-field evaluation',
-                                              cartesian_block_checks=calibration,evaluation_seconds=other.total_seconds)
-                    finally:
-                        other.close()
-                publish(a.out,result)
-            for lo,hi in zip(targets,targets[1:]):
-                lc=final_axes['rules'][lo]['observed'];hc=final_axes['rules'][hi]['observed']
-                def measurements(o):
-                    v={k:o[k] for k in ('membrane_J','bending_J','shell_J','contact_J','total_potential_J','drive_torque_Nm')}
-                    return v|o['quadrature_strain_extrema']
-                l=measurements(lc);r=measurements(hc)
-                final_axes['axis_changes'][lo+'-'+hi]=dict(values={k:dict(coarse=v,fine=r[k],absolute=abs(v-r[k]),
-                    relative_to_fine=abs(v-r[k])/abs(r[k]) if r[k] else None) for k,v in l.items()},
-                    coarse_full_projected_inf=lc['projected_inf'],fine_full_projected_inf=hc['projected_inf'],
-                    fine_stationary=bool(stationary(hc)))
-            publish(a.out,result)
         if raw(z)!=origin['x_sha256']:
             _,_,_,_,stats=cp.value(z,theta,d,p.penalty)
             rows=[('loaded',0,dict(fingers=stats['fingers']),z,d)]
