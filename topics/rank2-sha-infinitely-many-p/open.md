@@ -28,6 +28,8 @@
 
 [R1111](results/R1111-small-integral-selectors-preserve-the-prescribed-growing-tame-character.md) 进一步保原ω在指定H_m上的角色，无需另选有利Frobenius轨；同一V、ℓ对m≤logp/(8loglogp)全部有长非零ray。完整Δ的目标角色仍可能不出现：多个限制可由不同full角色供给，全Δ的selector高度界失效。
 
+[R1112](results/R1112-large-inert-factors-give-primitive-original-degree-p-ray-units-at-infinitely-many-p.md) 已在无穷研究p真正去掉整个prime-to-p射线角色：双惰大因子半维筛给Hall u≪p^(1−ε)，原degree-p单位非幂，且多条全阶Δ角色带长ray。目标现在可在这同一真底层单位的指定ω列及末端D研究；不能把“全阶”替代“指定”，也不能把p^ε长度当p−1。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除
