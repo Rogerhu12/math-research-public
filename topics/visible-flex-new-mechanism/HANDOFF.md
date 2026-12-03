@@ -15,7 +15,7 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
 主候选真腰R=.31、宽.15、半弦差>.9323；同完整体若D≤3.1、reach≥.1D则有宏余量。已有[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。
-[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，t0=.3/.6/.9新完整高帽已触发，选定者再持出，原ring仍必须改。
+[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，t0=.3/.6/.9新完整高帽已触发，选定者再持出，原ring仍必须改。新J12 C/Y及真SE3位置（5e76db/f531a6/1e6d72）另起192→384角频，同原p，仅读原controls；保存真材料u六jet并同标签比，不能借6fd6证。
 
 ## 当前真实整帽：cut68后释放六区间
 
@@ -35,12 +35,9 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 ## 全局工具与其他对象
 
-[全水平支撑可行域](results/whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md)：X=(hn+hθt,z)，q²=1+hz²，rho=h+hθθ。|hzz|≤q³/r及[[rho−r/q,hθz],[hθz,q³/r+hzz]]半正定给完整有符号正常管reach≥r，含上下/远点/两极。预定斜率窗下得到全函数h的凸几何约束；完整ring及深帽都可改，固定真正极图。给同体Hodge矩阵/面积/K。几何可行非空不等于全内在圆方程可行。
-[全域规范面积矩](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md)：所有三镜非轴球多项式矩零⇔真实λ径向；有限全球矩+腰谐矩可实体满射，正核给sup尾。仍缺统一C²紧性/严格几何余量内任意阶实际可行列，有限IFT不能替代。
-[零宽腰可重插](results/a-flat-waist-of-vanishing-width-can-be-reinserted-after-the-limit-without-decreasing-reach.md)：真C²柱腰二jet+已精确circle时插平腰不降reach，D增≤2eps；可先让可改buffer宽趋零再插回，仍未证明所需可行列。
-[三镜唯一规范圆](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)及[C²版本](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：Ω=0等价真circle并给强C²相位；Ω给g0误差e^Ω−1/最优common tanh(Ω/2)。任何旧泛型开片固定可能阻止Ω归零。
-四多项式管/真腰四高扇.31双法球/真扇新圈/Jacobi全局条件均已证，准确适用对象见上次档案；不能拼接为已有全闭体。
-[旧188 Green](notes/R938-the-three-returned-bipolar-metric-readings-of-the-same-complete-wide-position.md)三实际Ω .3781/.3828/.3832仅旧188，不转8bf或新J12。原熵852有Ω严格障碍；邻题R296/bf5e证不转本6fd6。
+[全水平支撑与凸管约束](results/whole-horizontal-support-shapes-with-a-convex-reach-constraint-and-their-true-spherical-area.md)给完整h(θ,z)的全有符号法管含极充分条件、凸斜率窗与同体Hodge/面积；几何可行不等于全内在圆方程可行。
+[全非轴面积矩](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md)全部零⇔真λ径向，有限矩+腰谐矩有物理满射，但统一C²紧性/严格几何余量中的任意阶实际可行列未证。[零宽腰插入](results/a-flat-waist-of-vanishing-width-can-be-reinserted-after-the-limit-without-decreasing-reach.md)在已精确circle/真柱二jet下不降reach、D增≤2eps。
+[三镜唯一规范圆](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)与[C²相位连续](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：Ω=0⇔真circle，phase误差e^Ω−1/最优common tanh(Ω/2)。旧188全Green .3781/.3828/.3832不转8bf/J12；熵852严格Ω障碍与邻题R296/bf5e均不转本对象。其他已证真四高扇/全矩/Jacobi充分条件及旧源不重做，见档。
 
 ## 分工接续
 
