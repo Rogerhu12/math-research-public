@@ -9,6 +9,7 @@ function run(rawPath,geoPath){
  const jets=(coeff,grid=radial)=>grid.map(([p,q])=>{const r=p/q;return [0,1,2].map(d=>coeff.map(([c,k])=>d===0?c*r**k:d===1?c*k*r**(k-1):k<2?0:c*k*(k-1)*r**(k-2)));});
  const w={radial,jets:jets(a),base:.07},v={jets:jets(b),base_shift:.03125},zero={jets:jets(a).map(n=>n.map(row=>row.map(()=>0))),base_shift:0},indices=[0,13,64,128,201,256,511],options={angles:512,indices,splits:3};
  const result=fullChart(w,raw,geo,v,options),original=chartPoints(w,raw,geo,512,indices,3);
+ const untangent=fullChart(w,raw,geo,zero,options);for(let j=0;j<indices.length;j++)for(const side of["inner","outer"])if(JSON.stringify(result.samples[j][side].base)!==JSON.stringify(untangent.samples[j][side].base))throw Error("A tangent changed primal angular FFT words");
  for(let j=0;j<indices.length;j++)for(const [side,i]of[["inner",0],["outer",3]])for(let d=0;d<3;d++)if(!Object.is(result.samples[j][side].base[0][d],original.samples[j].curve[i][d+1]))throw Error("Original whole-chart base changed");
  const parameter=[];
  for(const h of [.1,.05,.025,.0125]){
