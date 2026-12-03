@@ -1,0 +1,245 @@
+{
+  "identity": "One newly constructed actual material shoulder, on the original analytic exterior, from all 384 returned endpoint jets",
+  "source_script": "scripts/torsion_helix_build_a_genuine_ruling_shape_from_the_actual_ends.py",
+  "source_git_blob": "43e97c6ae0bbe55aef5c4878961dc82227dc53bf",
+  "dependency_blobs": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
+    "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
+    "scripts/torsion_full_torus_periodic_fit.py": "ed895b5293a8f6656d1730a497e3718d5a38a685",
+    "scripts/torsion_guarded_racetrack_torus.py": "299acbb23e1d04b8bd19907b22209572aa857c45",
+    "scripts/torsion_helix_certified_closed_frenet_ribbon.py": "5a91c02210e09cc19ccdb6b12eab5cbdef540684",
+    "scripts/torsion_helix_rolling_center_whole_bvp.py": "68e5ae99f0d8f50ecc9483f07ee15b7181a15ee2",
+    "scripts/torsion_helix_skin_active_orbit_bundle.py": "b9d017cc243c9007806a81fcbfc74a16d27af259",
+    "scripts/torsion_helix_skin_actual_state.py": "5a6755c408d9156d1eb6f874c39a5d13a39e3fee",
+    "scripts/torsion_helix_skin_exact_finite_certificate.py": "601d59ae38c127af74b42856d61521f16330983e",
+    "scripts/torsion_helix_skin_hull_dual_cut.py": "23ed8e7be166f1af48273fdd4ff4effb17f62a9f",
+    "scripts/torsion_helix_true_band_minimax.py": "c1fb76cbad599eec44c326f839d4cd22bfa38b72",
+    "scripts/torsion_helix_true_continuous_support.py": "1287d49be8256ab5d5d58a24f4762f3fb0bc18d6",
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752",
+    "scripts/torsion_helix_whitney_constrained_center_repair.py": "d6daf24e7762258184f54b93e60e3eac29643c69",
+    "scripts/torsion_helix_whitney_global_skin.py": "deac58021217e49e67550fd69959184dbc1a7049",
+    "scripts/torsion_helix_whitney_weighted_lifts.py": "c3dc84099ef671fd04e2c26bbe304b1c114e4f35",
+    "scripts/torsion_hodge_material_flow.py": "57d58c460e5bef05e8957bcd69c88c3d61dcace7",
+    "scripts/torsion_long_rail_scalar_closure_scan.py": "ca435e6c44f0d6992424eb0f8fc99ff850f04eed",
+    "scripts/torsion_helix_entropic_graft_shoulders.py": "d961eae38ec6045721aa1213b37a42277bb904ea",
+    "scripts/torsion_helix_true_graft_directed_shoulder_curvature.py": "5e9268d04d85eaba3a64d3be90f32b3a1f4c4457",
+    "scripts/torsion_helix_actual_full_analytic_exterior_leaves.py": "edef28abacf8a9b6bc4bfd6d8f91deff039e150b",
+    "scripts/torsion_helix_near_minimum_acceleration_wide_shoulder.py": "937801ef37827af769e4bd28a66c8dc3250ae4d7",
+    "scripts/torsion_helix_whole_exterior_harmonic_variance_adjoint.py": "b4ca8c1952822d5f4b79b05abe9eaea39d71abc2",
+    "scripts/torsion_helix_resume_true_exterior_projection_full_site.py": "5aae9aab1e87f084f35c8c94c579e75afa5f47d2",
+    "scripts/torsion_helix_actual_rim_killing_jet.py": "7d38368005c4c9a4f345634f654a12b5308223ab",
+    "scripts/torsion_helix_actual_free_leaf_shoulders.py": "49fefe275384dc90ce4000b840c340ec0966469d",
+    "scripts/torsion_helix_true_whole_protected_complement_from_restored_mesh.py": "9baaed5b2987d177f8c05f8aa3884c3334476f24",
+    "scripts/torsion_helix_convex_clamped_ambient_shape_poststate.py": "a73c92be734de233eb824a8f8df11724f7a6fddc",
+    "scripts/torsion_helix_actual_whole_joint_convex_shape_poststate.py": "3a2265e0b8b4b03c33cf3f594b8271dd72e634da",
+    "scripts/torsion_helix_changed_joint_carrier_full_geometry_and_rim.py": "8fba9b14afdbaa8cd5d93659fe5064dd128fd758",
+    "scripts/torsion_helix_saved_ruling_endpoint_curvature_budget.py": "66f1159093726f26409605de921b68c08e9e0ce3",
+    "scripts/torsion_helix_smooth_endpoint_ruling_operators.py": "f61691d8b567b621eae5eeaa704580802b5069f5"
+  },
+  "artifacts": {
+    "core": {
+      "run": 46918772533,
+      "job": 143594043439,
+      "artifact": 15626755746,
+      "bytes": 10073,
+      "sha256": "df180ac28abec2fac47bba5635792c28bd044fecb28fdeb531430b74a656c30d",
+      "summary_sha256": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "joint": {
+      "run": 47031033761,
+      "job": 143995657720,
+      "artifact": 15683977675,
+      "bytes": 18476333,
+      "sha256": "9f05cecbaea41ea9e3ec4a4095915f76a4695291aedc4d6a260a6ee3e74ea5d4",
+      "summary_sha256": "5e60c5db614a0a59e4e13bdf308dd37fbadc4c23adc4fdba7ee71225de82567b"
+    },
+    "post": {
+      "run": 47033401404,
+      "job": 144003536816,
+      "artifact": 15683884658,
+      "bytes": 15860768,
+      "sha256": "991df5a715579b242d6f4c2f9cf07e023c75e85d9b7942fc4850f4d3e7696120",
+      "summary_sha256": "bce21ea0fd7b89f54f9f0828f31b55470f7498d4d63c3a7ddfaecccb040eb266"
+    },
+    "ends": {
+      "run": 47039234799,
+      "job": 144023093975,
+      "artifact": 15688053849,
+      "bytes": 694827,
+      "sha256": "1944bdd0b7a9891018a751148bec1177e691160aa9e7eb25c01cbae5ab7bdb52",
+      "summary_sha256": "5e65a748eb07d815cfe602233470df22725961b60276098946f1fdb0e6d155ef"
+    }
+  },
+  "saved_states": {
+    "core": {
+      "name": "true_hermite.npz",
+      "sha256": "2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    },
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "joint": {
+      "name": "joint_convex_design_32.npz",
+      "sha256": "e03d7d1a256990799ffc79c6c44da3c385cb725fa89ad001bcd68202b586f614"
+    },
+    "post": [
+      {
+        "name": "true_changed_shoulder_00000.npz",
+        "sha256": "704f63390a07aeea9a13472ab19c54fa32015b651a4991d45e8052a1f9a04602"
+      },
+      {
+        "name": "true_changed_shoulder_00576.npz",
+        "sha256": "8b3353ccbcb7d25bf7f1c9d23bae2af7e30f38f2749d626c58b7c086aacff0e9"
+      },
+      {
+        "name": "true_changed_shoulder_01152.npz",
+        "sha256": "aafd1c4e003cd62b133a75b009602352aad86f135b0f1a5e3c4f5042d46d8cce"
+      },
+      {
+        "name": "true_changed_shoulder_01728.npz",
+        "sha256": "3d6cb2a8b0698f4932cca123aae7d1a61714661633546a0e548bf9e6b40370e1"
+      },
+      {
+        "name": "true_changed_shoulder_02304.npz",
+        "sha256": "398b98b970d44cf1230dfd9d85580ef6c3e1dcd4902ae0d2885647f421e9e53a"
+      },
+      {
+        "name": "true_changed_shoulder_02880.npz",
+        "sha256": "e52cf797b9e4329d189dcddfdfcc2158da771e97cb6bc45ffa7bd83b4bff5f0c"
+      },
+      {
+        "name": "true_changed_shoulder_03456.npz",
+        "sha256": "aa0cebe6e6306612cc9d8d727b5e7ffbedc0253507697cce1be59bfdc6207b8c"
+      },
+      {
+        "name": "true_changed_shoulder_04032.npz",
+        "sha256": "a262e96da222aa522c8520663c82832a2f6d40797f7fac884411168e858f0b32"
+      },
+      {
+        "name": "true_changed_shoulder_04608.npz",
+        "sha256": "b105220350d6198bef5a189bf2537f000621e89581526774d4d4865f2181bf8f"
+      },
+      {
+        "name": "true_changed_shoulder_05184.npz",
+        "sha256": "6510925a9f0f9b2d3a2568e87ceea728fbad43d5672b64eb35425c01ad97ce04"
+      },
+      {
+        "name": "true_changed_shoulder_05760.npz",
+        "sha256": "ae3ee9cac9e5305105c4ad7ce4b3c6ca2a33b09d3482ea7dc009b5bbbd6f9f26"
+      },
+      {
+        "name": "true_changed_shoulder_06336.npz",
+        "sha256": "e223b0a6f7203ac79526b10429aff310dbfbec971929b9daaeafb6659ea259e1"
+      },
+      {
+        "name": "true_changed_shoulder_06912.npz",
+        "sha256": "002929555804a48fa1cf1d04a9c29567688b540d9e287ee25230f81dff2b43b3"
+      },
+      {
+        "name": "true_changed_shoulder_07488.npz",
+        "sha256": "90b4815ada6cb4ed443238f107268b77f55af13607636f27dacb3118cc26967e"
+      },
+      {
+        "name": "true_changed_shoulder_08064.npz",
+        "sha256": "625d78eb8ccffd04fdfbd78f564630be13566f7b7284adf190fa64cd0e313ac7"
+      },
+      {
+        "name": "true_changed_shoulder_08640.npz",
+        "sha256": "6c6547d47353bd72110af6bc806725f2949af910793a37f0954e61d058415cb9"
+      },
+      {
+        "name": "true_changed_shoulder_09216.npz",
+        "sha256": "2df4f4447b8f4c58c889accf5ab3046f79ff9528455313309336da4e68d627b3"
+      },
+      {
+        "name": "true_changed_shoulder_09792.npz",
+        "sha256": "3f4f52bce587e40d1c74a5888130863b0d103a25625b2bc127fa7e9cba0f11c6"
+      }
+    ],
+    "ends": {
+      "name": "all_saved_genuine_ruling_ends.npz",
+      "sha256": "2fd4fca0772e58702eddcfaf54dba179b31464f4b777580657fe08b8482b9f35",
+      "bytes": 96239
+    }
+  },
+  "actual_geometry": {
+    "end_summary": "5e65a748eb07d815cfe602233470df22725961b60276098946f1fdb0e6d155ef",
+    "end_state": "2fd4fca0772e58702eddcfaf54dba179b31464f4b777580657fe08b8482b9f35"
+  },
+  "argv": [
+    "--manifest",
+    "{CONFIG}",
+    "--ends",
+    "received/ends.json",
+    "--state",
+    "received/ends-states/all_saved_genuine_ruling_ends.npz",
+    "--post",
+    "received/post.json",
+    "--parts",
+    "received/post-states",
+    "--design",
+    "received/joint-states/joint_convex_design_32.npz",
+    "--core",
+    "received/core.json",
+    "--spec",
+    "received/core-states/true_hermite.npz",
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--finite",
+    "received/skin-states/exact_finite.npz",
+    "--regular",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--graft",
+    "received/graft.json",
+    "--budget",
+    "4.15",
+    "--rounding",
+    "0.004",
+    "--time-buffer",
+    "0.00008",
+    "--height-buffer",
+    "0.000012",
+    "--collar-width",
+    "0.024",
+    "--log-width",
+    "3",
+    "--quadrature",
+    "24",
+    "--output",
+    "result"
+  ],
+  "scope": "Reuse the original physical frame at 192 stored angles, both complete 192-angle boundary jets and 18 archived material shoulder blocks. Evaluate new analytic endpoint third derivatives at the existing positions and missing donor zeros only for distinct new labels required in the logarithmic collars. Compare the full physical two-by-two curvature against the saved original entropy exterior. No original or new harmonic solution; zero repetition of old exterior projection or Frenet integration. Finite material samples only."
+}
