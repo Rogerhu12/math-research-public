@@ -9,7 +9,7 @@
 根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。新根18/1006f73068c9ed41dfcae933bf0b644e80345f44及私17/ba08d8db8f52656d10e3e9404530e98ed3172807已读diff遵从；global专职代理不分局部。
 ARM47046345625最新job144079091470：真实partial clone及public/private pull后README均不变，07:11:48已推2873120c62511e0ec6b1f508c05695e86948c3b3。下一真实pull≤08:11:46 UTC；可rerun该job。NFF立即pull --rebase再推直到成功，每失败pull也核README；API不算pull。
 无附加电脑；按根8用小UTF8 API，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；可重算二进制仅artifact不进git。内计时包含于外计时，不相加。
-[本次压缩前全部H](notes/2026-12-03-state-before-the-first-complete-wide-waist-position.md)串接所有旧态；[旧完整结果索引](notes/2026-12-03-results-through-the-fixed-oval-tail-obstruction.md)、[旧open](notes/2026-12-03-open-through-the-periodic-position-recovery.md)。active log-2026-12-03.md，旧三log冻结。GAPS/issue18持续更新。
+[最近完整H](notes/2026-12-03-state-before-the-clamped-full-wide-shoulder-cap.md)串接所有旧态；active log-2026-12-03.md、旧日志冻结；GAPS/issue18随整体变化更新。H<10KB。
 
 ## 总缺口及当前主线
 
@@ -19,16 +19,16 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [完整位置方程](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：全周单位切向闭原函数，从真腰到真极同一XYZ，余两Gram；极强制φ₂=−aHsin2u/2−a²sin4u/4及K0=H²−a²。[一个刚性材料盘](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)就足在原全同g宏/厚严格余量下制造δE>0，无须两刚区/五标。
 **[首完整wide已验且不达标](notes/R938-the-actual-complete-wide-waist-and-all-quarter-phase-metric-errors.md)**：47055779241两fit存188controls b69ebc.../3531；47058176406/job144086724681零fit/PDE完成三持出与全角对。相位误差.50039/.51093/.51074，最优公共钟仍.20015/.20356/.20347；κmax约7在近腰t≈.0092，最大Gram约.44在t≈.56。D样点下界2.76322、半弦.935169不能代全D上界；有限法球非reach下界。summary28007/6983a0b0，art15696296657/7171606/403ce5fe。下一新位置保真腰并以E角变化/F为目标及厚度门；不再重复此候选fit/验证。
 
+**[新的完整夹紧帽](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)入口已推**：源5789910/SHA51921dd9、配置9cb0b39、wf0839893；保6fd6全75圈到t*=.326517005及原共同g，外区从188图的固定3840角Cartesian位置作三主迹Hermite续接，再拟真XYZ与正则极参数。全部角导由同一X/Xt/Xtt系数得出，真连续尾修正有明确公式但未量化，有限缝差单报。两新fit(25,480,48)/(39,768,96)，三持出加五布局独立导数；原PDE/12位置读/2旧fit均0。共同E/P的48固定标号不随验证改度量，曲率双Loewner锥、法弦及D=3门同时进目标；未预判成功。
+
 ## 原熵皮路线已作决定
 
-[真实Ω](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)47051433264/job144064060040：同一原852中心/更正q/有理τ=1e−8的连通解析torus，disk4真点256/384bit四变量Kraw+全Gibbs四jet给−15916<dK∧d|∇K|²<−15915。summary118332/50e41d06，art15692158591/16395/21062442。disk0/6含零不作对称结论。
-解析恒等原理排保任意原开片的自由内在S¹补全。固定开盘C⁰正缺口也已证且延至两极可动S²，常数未量化不冒充1e−6反证。[有限内在群](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)反向有用：保该片但走一般精确同g连续路径，δmat>0自动δE>0。整皮重做或真正改变像的路径仍开。
-旧真带/管/闭torus/宏幅成立；接前reach不能给新肩。纯熵供体47047255764峰6.23495→5.89155→5.49339346，6247/19392超设计4.55682；该保皮circle路线停止机械微步。旧全补域J3.59236/Gram.209、873候选盘、19969外点等均已存，不重做。
+[真实Ω](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)47051433264：原852中心/更正q/有理τ=1e−8连通解析torus，disk4真点256/384bit全Gibbs四jet严格−15916<Ω<−15915。解析恒等排保任一旧开片的自由圆作用；固定开盘C⁰正缺口亦证，常数未定不冒充1e−6反证。[有限内在群](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)保证同g真连续路径若δmat>0则δE>0。允许整皮改造或非circle形变。旧供体峰仍5.49339、原全补域J3.59236等全部归档，不重做保皮circle微步。
 
 ## 宽腰同一势与连续位置
 
 原016176宽.15腰同p/T=.3311158363，960到T，1920到.326517后CFL失败；真实cut68 A=.301315411角Gram1.617e−10不属于径积分位置。
-[冻结单F基线](notes/R938-the-actual-continuous-positions-and-budgets-of-both-frozen-wide-potentials.md)47046435046：粗/细全位置Gram2.19e−5/1.65e−5；只首连续短段≤1.11e−7已证。
+冻结旧cubic F47046435046全位置约1.65e−5，只首短段通过；已被后续单矩连续证推进，勿重算旧图。
 [新物理矩](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)47049343096：三定义×两父×两读全完成；fine单Z样圈cut5.2443e−8/全2.9341684e−7，粗不达标。唯一fine定义6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3/921728；原12读全存，禁止重跑。
 **[连续全宽腰已过1e−6](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)**：47055245033/job144076837869全74间隔/151Taylorcells、全部角×t到.326517005228893，严格Gram≤7.711594597450042e−7，cut68≤2.667713731486599e−7。固定6fd6b36e同一C²浸入，signed W/I/J全历史+3072角/quarter、12阶、152bit，0PDE/0矩拟合/0旧位置重读。summary137260/7d7a6551；art15695288341/22013/40c63493。外480376777940ns含内480203423314ns。只是环带；证明加密不等于实际固定g解误差趋零。
 
@@ -44,12 +44,9 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 ## 其他可转移输入与已排对象
 
-窄9ce初态自身D>2.858/曲率半径<.24147，不可作静态初载体；若终态需从小D参考整条同g路径。14ae已排固定9ce真实全口+原非负尾的任何C²等距浸入，未排新的混K输入。
-首窄完整XYZ47048922707：2048入口原门过，但冻结85d78b完整Gram.714724。诊断47050712854峰纯径内部可改，同纬重标必要误差约.3405；真实参考点κ²Dlower²/100>1.4136994严格排其初厚度，不能再借该参考D。
-[新窄全σ强肩/混K参考](results/R938-a-finite-short-axis-turn-on-a-true-thin-oval-shoulder-with-a-thick-mixed-reference.md)已证θshort>.182、κ<4.143，完整参考D0<2.32/reach≥.30；非圆闭帽仍缺，保留一次作为可转移输入，不取代wide主线。
-[完整凸正尾实现](results/R938-realizing-the-entire-positive-tail-of-a-marked-oval-by-a-closed-convex-metric.md)已证抽象闭凸metric及收敛；真rim距离函数、姿态/normal/II仍是匹配条件，不能把凸存在当原帽。fd53真正/flat端及c009 reach/dc39唯一性只属原同p，不能跨用。
+窄9ce腰初态D>2.858/曲率半径<.24147，初厚度失败；14ae已排固定真实口+原非负尾任何C²等距浸入。首窄XYZ的Gram.7147及参考κ²Dlower²/100>1.4136994均已归档。新的强窄肩θshort>.182、κ<4.143和旋转参考D0<2.32/reach≥.30只属对应对象，非圆闭帽仍缺。完整凸正尾仅证抽象凸实现，真rim全迹匹配不自动，见结果索引。
 
-[三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)已证，四轴点在真g的Green图恰为1,i,−1,−i；λ角波动Ω给e^Ω−1及最优共同g误差tanh(Ω/2)。旧完整188图的新3个整体Green线性系统已发，不重复其fit/位置/PDE；有限元只作路线诊断。
+[三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)已证（有真平腰时它是任何非平凡连通等距群的唯一可能），四轴点在真g的Green图恰为1,i,−1,−i；λ角波动Ω给e^Ω−1及最优共同g误差tanh(Ω/2)。旧完整188图的新3个整体Green线性系统已发，不重复其fit/位置/PDE；有限元只作路线诊断。
 
 ## 分工
 
