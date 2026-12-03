@@ -1,0 +1,149 @@
+name: Refine the exact completed bf5e common field without changing its input
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf5e-fixed-refinement.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: held10-bf5e-fixed-refinement-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: f559ebf012a714fcfdf2d40599936d14c4442fb0
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  fixed_input:
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [cap, shoulder]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Prepare the original runtimes
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -m py_compile "$S/refine_paid_common_candidate.py" "$S/refine_paid_shoulder_observations.py"
+        python -m pip install numpy scipy
+        npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+        "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+    - name: Download the completed full and half original returns
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e-original-returns
+        merge-multiple: true
+    - name: Pull the reviewed current rules in a separate worktree
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-fixed-${{ matrix.kind }}"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf5e-rules" HEAD
+        git -C "$RUNNER_TEMP/bf5e-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf5e-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf5e-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf5e-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git -C "$RUNNER_TEMP/bf5e-rules" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git -C "$RUNNER_TEMP/bf5e-rules" rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git -C "$RUNNER_TEMP/bf5e-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Publish only the four exact already-computed control files
+      if: matrix.kind == 'shoulder'
+      env:
+        HELD10_TASK_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-fixed-shoulder"
+        Q="$RUNNER_TEMP/bf5e-rules"
+        python - "$RUNNER_TEMP/bf5e-original-returns" "$Q/$TOPIC/scripts/resume_980f70e5/parameters" <<'PY'
+        import pathlib,hashlib,json,sys
+        source,target=map(pathlib.Path,sys.argv[1:])
+        expected={
+          "full":("bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9","d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28","a3f0ee771648562b31154627b905a6fd99854cd1a44c475243546fb87d9dfe89"),
+          "half":("df64b8ad4c83765ba78bee4e51a0064cdf2955c4e415f030dec7d0b9995f43b3","cd574a2581d93d664b12216ea824025114bd43ae64d3a4321d8a1439d67eb893","b3190de744bd0d8d1b7f15cf704b848c3b754692b3d39224807a0a5a2578d1e6")}
+        for leg,(canonical,shared,cap) in expected.items():
+            for rel,digest,key in [("keep-shared-shoulder/joint-full72-axis-return.json",shared,"canonical_sha256"),("keep-shared-cap/joint-full72-axis-return-cap.json",cap,"complete_cartesian_words_sha256")]:
+                data=(source/leg/"parameters"/rel).read_bytes()
+                assert hashlib.sha256(data).hexdigest()==digest
+                assert json.loads(data)[key]==canonical
+                dst=target/("common-lobatto48-raw128-r64-"+leg)/rel
+                if dst.exists():assert dst.read_bytes()==data
+                else:dst.parent.mkdir(parents=True,exist_ok=True);dst.write_bytes(data)
+                print(json.dumps({"leg":leg,"control":rel,"sha256":digest,"bytes":len(data)}))
+        PY
+        git -C "$Q" config user.name "Astra-held10-980f70e5"
+        git -C "$Q" config user.email "github-actions[bot]@users.noreply.github.com"
+        git -C "$Q" add --sparse -- "$TOPIC/scripts/resume_980f70e5/parameters/common-lobatto48-raw128-r64-full" "$TOPIC/scripts/resume_980f70e5/parameters/common-lobatto48-raw128-r64-half"
+        if ! git -C "$Q" diff --cached --quiet; then
+          git -C "$Q" commit -m "Restore exact R291 common full and half controls from the completed artifact"
+        fi
+        HELD10_AUTH=$(printf 'x-access-token:%s' "$HELD10_TASK_TOKEN" | base64 -w0)
+        HELD10_READ="$RULES_READ"
+        while true; do
+          until git -C "$Q" pull --rebase origin main; do sleep 5; done
+          git -C "$Q" diff "$HELD10_READ" HEAD -- README.md "$TOPIC/README.md" > "$P/publish-readme-diff.txt"
+          test "$(git -C "$Q" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git -C "$Q" rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          HELD10_READ=$(git -C "$Q" rev-parse HEAD)
+          printf '%s\n' "$HELD10_READ" >> "$P/publish-pull-heads.txt"
+          if git -C "$Q" -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $HELD10_AUTH" push origin HEAD:main > "$P/publish-push.txt" 2>&1; then
+            printf '%s\n' "$HELD10_READ" > "$P/published-controls-head.txt"
+            cat "$P/published-controls-head.txt"
+            break
+          fi
+          cat "$P/publish-push.txt"
+          sleep 3
+        done
+    - name: Refine the fixed raw word in its own numerical layers
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-fixed-${{ matrix.kind }}"
+        if test "${{ matrix.kind }}" = cap; then
+          python -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/bf5e-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+            python -u "$S/refine_paid_common_candidate.py" \
+            --scripts "$S" --trial "$RUNNER_TEMP/bf5e-original-returns" --out "$P" \
+            --deno "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --leg full \
+            --canonical bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9 \
+            --field-sha 47297f5f5c5a04616143ed35e617bf4c2ebf9f1998099cd7abe4f69381bf157a \
+            --control-sha a3f0ee771648562b31154627b905a6fd99854cd1a44c475243546fb87d9dfe89 \
+            --shared-sha d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28 \
+            --also-space-refine
+        else
+          python -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/bf5e-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+            python -u "$S/refine_paid_shoulder_observations.py" \
+            --scripts "$S" --trial "$RUNNER_TEMP/bf5e-original-returns" --out "$P" --leg full \
+            --canonical bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9 \
+            --field-sha 6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac \
+            --shared-sha d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28
+        fi
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-fixed-${{ matrix.kind }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-fixed-${{ matrix.kind }}
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: error
