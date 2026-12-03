@@ -1,0 +1,43 @@
+{
+  "schema": "q151-committed-H060-K17-figures-v1",
+  "status": "provisional; no equilibrium calculation",
+  "original_run_id": "46931697963",
+  "original_source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "original_paths_sha256": {
+    "4f20805d-amplitude-H150-h0.6-s48u128k17m5-a0_30_45_60_90-n24.json": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+    "4f20805d-cycle-H150-h0.6-s48u128k17m5-step5.json": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+  },
+  "original_run_receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "phase_reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+  "fold_first_manifest_sha256": "f0dfadbf0d2ec305e5024688e96d0dca3d85c38f27da9576605cb2b4a6ef962f",
+  "readback_gates": {
+    "amplitude": {
+      "total": 250,
+      "global_2pct": 250,
+      "regional_2pct": 226,
+      "fine_stationarity": 2,
+      "max_fine_residual": 0.008045107000567877
+    },
+    "cycle": {
+      "total": 74,
+      "global_2pct": 74,
+      "regional_2pct": 66,
+      "fine_stationarity": 4,
+      "max_fine_residual": 0.00465887484803014
+    }
+  },
+  "profile_sha256": "ffd3f8603e5aced56767de7d7a6e152d6c093a42a4000b8b2598467cfe50036f",
+  "source_sha256": {
+    "amplitude_H060_K17_render_4f20805d.py": "845555f0e2503dd8dfe9305ee5978775f330ec5e59ab16312ac9aacf7c29a96e",
+    "amplitude_profiles_4f20805d.py": "0a8a012cbd62e50a266976f5f7c0eb521c4443462cb3d22c3b2cae0139856cf3",
+    "amplitude_plots_4f20805d.py": "f8774b19d049a2d5fe062515a1818fda8ecdc6506987af782e316cb0823418bb"
+  },
+  "figure_manifest_sha256": "3e04a95d886b8b54a9bb4e66c4f89c742f556c942e44050f5605e9534f1c3fb2",
+  "figure_sha256": {
+    "free_amplitude_energy_4f20805d.png": "442e071f9f021aecb389c54b97fb9811ff5540fb0eca252e196333a17f6ace30",
+    "free_amplitude_partition_H150_h0p6_4f20805d.png": "bf6529263e2959ac7a2db8a892d02747a709dca5762637d114c32390345ca4fe",
+    "free_phase_cycle_4f20805d.png": "382a87adf5c9a45db010a85aff5a119315eafd9a7d7ae3347666084d98b815f2",
+    "free_fold_resolution_4f20805d.png": "1b47a44c32dd61a982945523c8756dd0312f60098a09fad7e0a70884a8f3e12e",
+    "free_barrier_ratio_4f20805d.png": "f76e8b9f3811dfe6197522afb9355c420b44a2671f236162c620525ef537d30d"
+  }
+}
