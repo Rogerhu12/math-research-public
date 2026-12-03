@@ -23,3 +23,6 @@
 
 
 - [真实空间纬圈确定精确平锥与左侧解析负曲率小环](results/R938-an-actual-space-curve-determines-an-exact-flat-collar-and-an-inner-negative-analytic-annulus.md)：全材料坐标的精确直纹、第一焦距、整条嵌入充分判据和完整六jets；左CK给非定量真负宽度，不等于已接回旧腰。
+
+
+- [单一物理矩位置的整圈有符号Gram后验](results/R938-a-whole-circle-signed-Gram-estimate-for-the-returned-physical-shape-moment.md)：完整Gauss残差与双时间原函数先组合、独立补真实κ尾及节点替换误差，再以双Bernstein控制全角/全时；固定6fd6b36定义，充分界失败不作存在性反证。
