@@ -1,0 +1,99 @@
+name: Solve a sparse Cartesian whole-cap design with a regular moving polar disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-sparse-full-Cartesian-wide-cap-with-an-independent-moving-pole-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/solve-the-sparse-free-polar-Cartesian-wide-sphere-on-the-real-2fa-state-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/solve-the-sparse-free-polar-Cartesian-wide-sphere-on-the-real-2fa-state-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_sparse_full_Cartesian_metric_and_polar_shape_of_the_actual_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_the_two_real_axis_peaks_and_take_one_clamped_physical_Hermite_step.py
+            /topics/visible-flex-new-mechanism/computations/solve-the-sparse-free-polar-Cartesian-wide-sphere-on-the-real-2fa-state-20261203.json
+      - name: Match the official complete-position artifact digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          for name in ('parent','normal_parent'):
+              p=cfg[name];m=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}"]))
+              assert m['id']==p['artifact'] and m['workflow_run']['id']==p['run'] and not m['expired']
+              assert m['size_in_bytes']==p['archive_bytes'] and m['digest']=='sha256:'+p['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: clamped-physical-wide-and-free-carts-47062752065-1
+          path: parent
+          run-id: 47062752065
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: registered-physical-Schur-wide-cap-47079392023-1
+          path: normal
+          run-id: 47079392023
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the same fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve the complete moving-pole Cartesian correction and validate the three held positions
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,time,subprocess
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);config=base/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          for p,sha,digest in cfg['sources']:
+              raw=(base/p).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha and hashlib.sha256(raw).hexdigest()==digest
+          out=Path('full-Cartesian');out.mkdir()
+          tick=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(base/cfg['source_path']),'--config',str(config),'--parent','parent','--normal','normal','--out',str(out)])
+          receipt=dict(outer_actual_subprocess_ns=time.perf_counter_ns()-tick,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                       source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),returncode=code)
+          if (out/'summary.json').is_file():
+              raw=(out/'summary.json').read_bytes();s=json.loads(raw)
+              ks=('metric','actual_ordered_phase','D_sample','actual_k','curvature_product','radius_ratio','max_budget','sampled_support_min','support_at','Schur_eps','Schur_t','pole_shape','pole_cartesian_stretches','pole_common_error','pole_height_separation','true_shape_movement','data')
+              def short(v):return {k:v.get(k) for k in ks}
+              receipt.update(status=s['status'],error=s.get('error'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  contained_ns=s['contained_ns'],old_PDE=s['old_PDE'],old_fits=s['old_fits'],old_12=s['old_12_programs'],old_126=s['old_126_programs'],
+                  geometry_parent=s.get('geometry_parent'),variables=s.get('variable_count'),initial=short(s.get('initial',{})),
+                  state=s.get('state'),steps=s.get('accepted_physical_steps'),
+                  stages=[dict(index=z['stage'],operator=z.get('operator'),accepted=z.get('accepted'),plan=z.get('plan')) for z in s.get('stages',[])],
+                  held=[short(v) for v in s.get('held',[])],derivative_audit=s.get('correction_derivative_audit'))
+          (out/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('GLOBAL_CARTESIAN_FREE_POLE_WHOLE_CAP '+json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: sparse-global-Cartesian-polar-wide-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: full-Cartesian/
+          if-no-files-found: warn
+          retention-days: 7
