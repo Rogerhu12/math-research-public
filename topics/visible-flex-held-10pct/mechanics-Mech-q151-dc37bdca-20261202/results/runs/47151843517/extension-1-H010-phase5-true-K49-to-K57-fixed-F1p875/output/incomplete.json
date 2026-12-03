@@ -1,0 +1,22 @@
+{
+  "status": "failed",
+  "reason": "The actual signed carrier transform or registered ring changed; keep the nonzero physical coefficients intact",
+  "exception": "ValueError",
+  "frames": [
+    {
+      "module": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py",
+      "line": 285,
+      "method": "main"
+    },
+    {
+      "module": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py",
+      "line": 98,
+      "method": "run"
+    },
+    {
+      "module": "single_F5_material_direction_4f20805d.py",
+      "line": 17,
+      "method": "require"
+    }
+  ]
+}
