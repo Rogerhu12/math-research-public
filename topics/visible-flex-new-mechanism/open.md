@@ -88,3 +88,9 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 ### 两项完整实返之后的具体输入
 
 47154425490和47154827256均已根全文读并入[Green正式记](notes/four-complete-Green-reconstructions-of-the-archived-plateau-radius-metrics.md)与[高阶盘正式记](notes/2026-12-03-47154827256-refined-true-polar-exterior-and-the-retained-wide-bridge.md)。下一全g固定第三旧Green，47156786848仅解新半径变分/真步，48新方向已预存，待官全文核；全冠强制修复可释放，只保标记真phase轨迹所需平台圆柱开片。宽腰保留43c557，下一唯一新旧盘差lift及实际整纬门，0旧fit。exact以[真实Gauss与空间扭率](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)接新全帽，不重窄帽。
+
+
+### 固定g已改善一步；宽桥已精化盘；下一真实目标
+
+#14 [真实Green变分](notes/the-first-fixed-metric-Green-shape-step-improves-the-raw-sphere-but-the-two-rim-correction-is-still-large.md)的.4幅fine raw Gram降1.07779，完整修复仍14.25375/κ119.07；48新强迫已存，0重做。下一仅保[四轴幅和整段运输平台片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)，先测真实正方向图再选几何。
+#471592 [唯一新旧盘差lift](notes/2026-12-03-47159232099-the-same-accepted-wide-bridge-with-the-refined-polar-trace.md)保原43共同误差，下一按[全圈S,b充要条件](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)直接改真实X。角钟须同一函数全六导，FFT积分只供初值；空间纬线必要门/全厚度另核。
