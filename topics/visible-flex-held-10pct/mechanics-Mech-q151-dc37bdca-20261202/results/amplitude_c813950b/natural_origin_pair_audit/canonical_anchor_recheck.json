@@ -1,0 +1,194 @@
+{
+  "schema": "q151.natural_origin.anchor_field_recheck.v1",
+  "data_commit": "f5270438da092eb69ec2e93de0881440eaa45400",
+  "checker_source_commit": "413b6da0f7021fc9f105d5881c05997da0fb4e0b",
+  "checker_blob": "4d2a401afe7f7690a9157aa22b9f98b198b8155d",
+  "checker_sha256": "ef54d9ac2523a105ec36089410489364d74660aea14ea02ff76b867db1cb38ae",
+  "status": "all_twelve_canonical_and_compressed_anchor_fields_verified",
+  "note": "Canonical records use anchor.kind=natural_A; derived small tables use trajectory_anchor.kind=natural_A. The first checkpoint used a different optional key in its Python entrypoint; this subsequent recheck addresses the software field name explicitly without changing the physical data or the earlier recorded raw values.",
+  "software_runtime": "JavaScript V8 verification of source bytes; the corrected Python entrypoint is separately queued for actual execution.",
+  "coefficient_arrays_opened": 0,
+  "new_equilibria": 0,
+  "records": [
+    {
+      "case": "D150-h060",
+      "level": "12x16",
+      "host_run_id": "46962871390",
+      "canonical_sha256": "1ee782dde345a801785f1a49cdb281bd71a35fc34d5d81dfe5db1bd33a8d522d",
+      "compressed_view_sha256": "3e3388378983b5e6078202ce4f3a9ed3931108a430aa9e1480ca1dad567d82d2",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "c28575cca3cc152fefd3ca4f5f4bce2ad5d100fd3ca39a4fefa42e92c6921090",
+      "predecessor_rms_mm": 2.1587372711281722e-15
+    },
+    {
+      "case": "D150-h060",
+      "level": "24x32",
+      "host_run_id": "46962873926",
+      "canonical_sha256": "fddc70196bb35b3ad7bd2bf2f90eb1fd680e2cdf943126fa2c30f1e4bb1099ad",
+      "compressed_view_sha256": "9d357abfd7424805e30ae5522d7d38c17ddc6f4741f1de99758bee1751f8abf6",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "c37b1255a3463f31e6ddf373db68da573b42740528ed9ec89eef61a976df0745",
+      "predecessor_rms_mm": 2.1460725202917635e-15
+    },
+    {
+      "case": "H150-h010",
+      "level": "12x16",
+      "host_run_id": "46962832362",
+      "canonical_sha256": "c290bd313a764653e3ea5ccda204ca63f3849a26f8b800317863c497c113dd0e",
+      "compressed_view_sha256": "71e27d11f89c3596c090a9e59ce983ac0ef50524d15d95e9bb8ee4898ad2095e",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "919f86b3e2f0162b9ce58834fd0ba9db725f7d5c20b7dc44964c2b786fbc611d",
+      "predecessor_rms_mm": 1.4384598308846643e-15
+    },
+    {
+      "case": "H150-h010",
+      "level": "24x32",
+      "host_run_id": "46962837848",
+      "canonical_sha256": "ff40b25f812ac80b6e145d72ec2661cf4d9ddc8f2646a910bff627da801fc9ac",
+      "compressed_view_sha256": "cfcec5422c5f5f9c58c76a49b3de0e51143e8b1b4c3ff41ce3fef21b5c07b2cf",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "9b2b554a5aef570705188366be3e04c9b730216b7cf366e6d47d0d25f56fe74e",
+      "predecessor_rms_mm": 1.438222381441598e-15
+    },
+    {
+      "case": "H150-h020",
+      "level": "12x16",
+      "host_run_id": "46962842766",
+      "canonical_sha256": "a936807007f64203344d7f4cfaca096c67aa2ce471bf6450dcca63b497d97d9f",
+      "compressed_view_sha256": "c288e95b926ef63825595fd61bf24614d65ee4285694870ece933c007964ac24",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "1fde80a9b9d15466be9133435f072830e438f3b83c945e9e27799bb654dd3324",
+      "predecessor_rms_mm": 1.438498385152416e-15
+    },
+    {
+      "case": "H150-h020",
+      "level": "24x32",
+      "host_run_id": "46962845495",
+      "canonical_sha256": "dc2f77567182e3b17834712a89c3fd05b0f0d8b5421ae60f8d4a98d372fa75b8",
+      "compressed_view_sha256": "8cc1f465a963df8e51b1c4cedf5e080bb61b1593523571dd17b448f56dca303e",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "8bd66d1ce21cfc7fab1dbe436f5fe3df4a5fe38effffaca63271397727346a95",
+      "predecessor_rms_mm": 1.437647408397238e-15
+    },
+    {
+      "case": "H150-h040",
+      "level": "12x16",
+      "host_run_id": "46962850721",
+      "canonical_sha256": "37174ee0f97d8f44e2a2803467c51e3ca46eedf001bfaca178ed5ec65adc7784",
+      "compressed_view_sha256": "425b2cc86a495108839fcce9600394a306392c99e494bbdd8a569a32311dcffd",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "5a212ae1e9976d20cf6a21d614641d4d82d12a8fc0e37165ff5ceceb67563c40",
+      "predecessor_rms_mm": 1.438656133511404e-15
+    },
+    {
+      "case": "H150-h040",
+      "level": "24x32",
+      "host_run_id": "46962852901",
+      "canonical_sha256": "bac31098b5b20e88f739c969f364e6678245420426a71a56f3d162ab5d633b43",
+      "compressed_view_sha256": "91cfc9ca0d17ac0b7fbb1464706af86ff8445f63e18634d748ab63a525674d66",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "58eaab2dd9a100ea13470401e52e68ace6532957b488a05d694799184d538303",
+      "predecessor_rms_mm": 1.435575236278943e-15
+    },
+    {
+      "case": "H150-h060",
+      "level": "12x16",
+      "host_run_id": "46948623547",
+      "canonical_sha256": "f6e49b6f3371f54f0bfccb172d4146e39d381fa3f9bf9258eb73aa4201d330de",
+      "compressed_view_sha256": "f2ff81dead54ad598db2ff3833a2f892db576d8e70beba6104a81afe1eb5434c",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "3f0424fd26094f1eed738d55d4d71bd9d454e07bb69b19e3191091804cb38b8a",
+      "predecessor_rms_mm": 1.4389271411393027e-15
+    },
+    {
+      "case": "H150-h060",
+      "level": "24x32",
+      "host_run_id": "46949320372",
+      "canonical_sha256": "43b3698e5b8b1120e7014c688694495da3d5b85c03a0001f3dda2eb1f3f721cc",
+      "compressed_view_sha256": "7a627f6d8374e5ff3b4da0203ba00fa32d28931189005556c40ac47ded5f4d42",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "ed221790a503f9931c664ae6e98f9689a9d8a4fd0c7f2bac3c9dc1eb719aea0d",
+      "predecessor_rms_mm": 1.4326984152507715e-15
+    },
+    {
+      "case": "H150-h080",
+      "level": "12x16",
+      "host_run_id": "46962853848",
+      "canonical_sha256": "ae47b63993c40ca7e66fc7863e5ef39c2533168ff5369b81c2b60e6383d42ce5",
+      "compressed_view_sha256": "63c81007996ff234f669f2dcb8aeea0bf386431c11893edddbba5d876bc8e4c3",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "7fa6bfb3dd32da09877f318d3ff2cb60bdfbd379d3bd45484101a984990b67f8",
+      "predecessor_rms_mm": 1.439317425502151e-15
+    },
+    {
+      "case": "H150-h080",
+      "level": "24x32",
+      "host_run_id": "46962860347",
+      "canonical_sha256": "87181f9f6208c964f58e3378d47a473d755ea18328faf7e30514d2d5b804263a",
+      "compressed_view_sha256": "c35787f05ccb7e01568a2fe515cd4fe554a483f8aac11fd4426c801a25530130",
+      "canonical_anchor": {
+        "kind": "natural_A"
+      },
+      "compressed_view_trajectory_anchor": {
+        "kind": "natural_A"
+      },
+      "first_state_sha256": "cb6be8aebfcba3132a7023c47de64de46b54e0f5e255be909552cc6dd7f6954e",
+      "predecessor_rms_mm": 1.4295358672210575e-15
+    }
+  ]
+}
