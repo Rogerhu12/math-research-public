@@ -594,3 +594,5 @@
 - [R345. 同一真实正半解的实根续接及整腰斜率门](results/R345-real-turning-continuation-and-the-whole-waist-slope-test.md)：R282全root H5数据经去奇异lift唯一续入共同正长度负域，真regular端空间quarter/位置周期保持；ξ=0时若原奇根差斜率≤7，真实共漂移短运输/释放与完整signed逆传给全负至腰H<.019，进入WAISTCOER。斜率7和精确平腰仍须取得，未宣称闭解。
 
 - [R346. 固定厚度测地肩与精确极盘的双侧法球余量](results/R346-fixed-width-geodesic-shoulder-and-normal-ball-margin-for-an-exact-polar-disk.md)：Hu右锥长缓冲提供任意预定解析角带，真实Gauss–Codazzi贯穿固定.4肩宽；触发半径的真二模高度恰零、水平support二模非零。全半盘diam<4.2、|κ|<6.1、所有有序点对满足半径.14双侧法球不等式；全高模平腰与.05可见量仍待。
+
+- [R347. 真实正侧对应无条件延拓到整负核心与周期腰](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md)：首原生格平方截止核的真顶部/径向原子与负侧实际共漂移磨光消除斜率门，根壳H<.000695、严格负段<.0174；同一metric/两均值/空间周期保持。小H8根输入紧图连续到腰，实际m最小值存在但等号−a(0)尚待；没有宣称闭面。
