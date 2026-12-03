@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 12:24 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 12:54 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -45,11 +45,11 @@
 
 若真环的正端选择单位圆球材料盘，$p=\sin R,\ p'=-\cos R,\ 0<R<\pi/2$，则可以免去极盘内部的自由拟合。已有凸 Monge–Ampère 定理对每个光滑 Dirichlet 数据给出整盘解。在同一真实环的有向二形边值 $L>0,M$ 上，满足三项周期相容后只剩一个完整边圈函数 $\mathcal D(L,M)(u)=0$。它成立时全圈位置、标架及二阶迹一致。两项另外的真实边圈检验可给盘内所有两侧切球；环内及跨环、跨帽的球仍须核对。负出口必须先由同一材料的实际环接到这种正端。[全凸盘与精确边值方程](results/R938-a-global-convex-disk-and-the-annular-area-needed-to-close-the-true-static-waist.md) · [整盘两侧切球](results/R938-both-physical-tangent-balls-on-the-entire-positive-cap-from-its-true-rim.md)
 
-**不同的 J12 真肩提供了一条可直接计算的整帽边界。** 固定 $p=1+t^4/64$，该对象在 $0\le t\le.327$ 已有真的全角等距嵌入、主曲率绝对值 $<2.79$ 和半径 $.30$ 的正常条带；该结论也适用于满足论文密度范围的有圆弧平台腰。J12 在原目标 $t_*$ 的延伸四次领已证明继续到 $t_*+.028$，并保半径 $.30$ 真正常条带。原出口有两档相同 256 个弧长标号的六个物理位置及导数分量 $(X,X_t,X_u,X_{tt},X_{tu},X_{uu})$，它们提供新整桥及正盘的真实数值入口。闭球的高斯–魏因加滕发展仍必须在同一环的全部角度与正盘极点闭合，并通过整体厚度。J12 任意非圆正盘也没有自动提供可刚性运输的极盘。全角解时间前沿的消除没有改变三个主缺口的条数。[四次型真肩](https://github.com/Rogerhu12/math-research-public/commit/35d2e60c3772ad5eab30caaf0a03a77b3fe79688) · [相同弧长地址的两档读数](https://github.com/Rogerhu12/math-research-public/actions/runs/47085835382)
+**不同的 J12 真肩提供了一条可直接计算的整帽边界。** 固定 $p=1+t^4/64$，该对象在 $0\le t\le.327$ 已有真的全角等距嵌入、主曲率绝对值 $<2.79$ 和半径 $.30$ 的正常条带；该结论也适用于满足论文密度范围的有圆弧平台腰。J12 在原目标 $t_*$ 的延伸四次领已证明继续到 $t_*+.028$，并保半径 $.30$ 真正常条带。原出口有两档相同 256 个弧长标号的六个物理位置及导数分量 $(X,X_t,X_u,X_{tt},X_{tu},X_{uu})$，它们提供新整桥及正盘的有限数值入口；真实接口的全部角频误差须另外付清。闭球的高斯–魏因加滕发展仍必须在同一环的全部角度与正盘极点闭合，并通过整体厚度。J12 任意非圆正盘也没有自动提供可刚性运输的极盘。全角解时间前沿的消除没有改变三个主缺口的条数。[四次型真肩](https://github.com/Rogerhu12/math-research-public/commit/35d2e60c3772ad5eab30caaf0a03a77b3fe79688) · [相同弧长地址的两档读数](https://github.com/Rogerhu12/math-research-public/actions/runs/47085835382)
 
-整帽现在有一个可直接替换整套候选的边值表述。共同未知量是负端以外的**经向函数** $p$、桥上的完整二形和正盘的 **Dirichlet 边值函数**。对每个所选边值解整盘凸 Monge–Ampère，在环内解 Gauss–Codazzi，令全部真实出口三迹相等；沿材料作高斯–魏因加滕积分，另核环单值、极点正则、完整直径和正常管。有限平滑帽盘的边值可动，单参数接缝或支撑曲面的坐标不能代替真实等距位置。固定某一历史 $p$ 和某个任意正盘所出现的缺陷，不能推成这两个自由函数下的不可解。
+整帽现在有两种全域表述。原表述把共同经向 $p$、全部二形及正盘的真实 Dirichlet 函数同时作为未知量，盘内服从凸 Monge–Ampère。另一表述以整桥的经向二形为输入，从同一真肩沿子午积分 Volterra 系统，令两条 Codazzi 和 Gauss 的全角平均在每个半径成立，剩下全角零均值 Gauss 函数。末口若 $P=p(d)>0$ 且 $|V|=|p'(d)|<1$，选择球半径 $R=P/\sqrt{1-V^2}$、极距角 $\alpha=\arccos(-V)$ 就能付掉首度量一阶接缝。小剪切的正盘 Robin 解可跨赤道，允许还在扩张的出口；仍须满足整圈切向二形与一个真正的经向二阶条件。只有准确的方程和同一物理左圈能给平连接、单值位置与正则极点。两种表述都不自动证明全闭嵌入、reach 或异像。[自由经向定理](results/a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md) · [跨赤道完整盘](results/positive-round-material-caps-with-small-shear-extend-across-the-equator-and-fit-expanding-outlets.md)
 
-同一 J12 状态的四次整桥读数已把三迹压到 $2.38\times10^{-13}$，亦补上了先前漏掉的极窄 Hermite 跨。独立覆盖全部 560 径跨后，Gauss 峰仍为 $1.39091$，径向加权 RMS $.458824$，最大绝对主曲率 $6.24318$，高斯缺陷的有号面积功 $.193366$；沿径/纬发展的位置差 $.59959$，极点散布 $.34201$。这些是同一未闭物理场上的有限读数。冻结旧桥三迹只是构造手段；上述公共 $p$ 与正盘边值的联合可行性、找到合格闭族及固定目标精化依然开放。对 θ 平台腰，整段圆弧上的运输盘可供一次修改保证异像；对无平台的 J12，一般正盘不能直接担当刚性运输盘。[完整径跨与真实发展回执](notes/R938-J12-all-radial-spans-remove-the-hidden-spike-and-leave-a-global-bridge-defect.md) · [真四次开领](https://github.com/Rogerhu12/math-research-public/commit/b147c2f)
+在旧有限入口上，完整覆盖 560 径跨的状态虽有两端三迹误差 $<2.38\times10^{-13}$，独立桥 Gauss 峰仍为 $1.39091$、径权 RMS $.458824$。第五次真正改变七个开放经向窗和四个完整正盘边值后，四步都接受；Gauss 峰/RMS 降为 $1.34828/.426642$，$j=1,2,3,4$ 占径权平方误差约 87%。新正盘 MA 峰 $2.20\times10^{-5}$，而桥的有号均值缺陷功反升到 $.219522$，两路空间发展位置差 $.65042$、极点散布 $.37729$，整尾未闭。旧 129 模入口已有同标 $\ell$ 真误差严格下界 $.0064779$，不能固定该接口做趋零结论。现在四次延长领的 96 个真时间格均已认证，在 $t_*+.028$ 取得新的 1025 项原材料单边角系数；$\ell,m,n$ 三个多项式对真形的全周误差分别小于 $8.343\times10^{-5}$、$3.232\times10^{-6}$、$2.504\times10^{-7}$，同口 256 个原标的空间六 jet 亦有真区间。该口可以接新的自由经向与可变正盘；其点值误差不等于整桥解或全局闭合误差。三项核销标准仍需在同一闭族取得。[$129$ 模真差](https://github.com/Rogerhu12/math-research-public/actions/runs/47105559764) · [整桥第五次真实分频/改形](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md) · [新 1025 项同标真口](https://github.com/Rogerhu12/math-research-public/actions/runs/47108500588)
 
 ## 两种不要求从旋转参考连续变到新初态的整体机制
 
@@ -70,3 +70,8 @@
 - Han–Lin 的光滑环面旋转刚性有明确条件，包括其周期度量形式、总正高斯曲率 $4\pi$ 和恰两条干净的零曲率圈。对一般非凸环面，Ghomi–Qiu–Raffaelli–Zhang 给出了同一度量的不可数多个光滑紧致嵌入，论文同时明确其构造是否有连续非全等路径仍未知。Bobenko–Hoffmann–Sageman-Furnas 给出一对紧致 Bonnet **浸入**环面。现有三个结果均未给出这里所需的厚宏幅路径，也不能排除全部候选。Ghomi 等的负曲率带延拓到旋转端是可比较的几何工具，移植时须核实真实领上度量和转动量。[Han–Lin 定理 1.2、2.3](https://doi.org/10.4310/MAA.2008.v15.n2.a6) · [Ghomi 等定理 1.1、§§2–4](https://arxiv.org/html/2611.17269v1) · [紧致 Bonnet 对的原论文](https://doi.org/10.1007/s10240-025-00159-z)
 
 跨会话更新请给出已达到的编号、同一对象的材料域和 $D$、固定 $g$ 与时间区间，以及可核查的证明或运行身份。局部改进、分支排除与完整标准分别记账。[本题协调 issue](https://github.com/Rogerhu12/math-research-public/issues/18)
+
+
+## 当前 J12 有限接口的已证实际误差
+
+同一原材料标号的有向比较 47105559764 给旧129系数入口的严格正差：某点 $|\Delta\ell|>0.00647792$，另有点 $|\Delta m|>0.0003208479$；不能靠继续拟合固定该接口的桥使三形任意精确匹配。真实肩的全部444盒仍有效。下一参考从已存的384质量真端向前延伸新增的 $.028$，给出整周高分辨原标接口。公共 $p$/正盘 Dirichlet 的现候选探索能检验大尺度 Gauss 缺陷的改进，但最终同一固定度量的精化必须换用相容的真端。[同标实际下界及传播](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)
