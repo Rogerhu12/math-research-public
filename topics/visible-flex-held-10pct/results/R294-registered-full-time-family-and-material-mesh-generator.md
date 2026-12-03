@@ -1,6 +1,6 @@
 # R294 — 原材料全时共轭、四标分配与最终生成入口
 
-本条给出当前共同候选的生成接口。§1–15 保留各接线阶段的实际范围；§16–18 已消费完整闭图回执并实际生成同一材料网格的五份 PLY。
+本条给出当前共同候选的生成接口。§1–15 保留各接线阶段的实际范围；§16–18 已消费完整闭图回执并实际生成同一材料网格的五份 PLY；§19 已实际完成原容差证明与网格的联合交付。
 本条首次登记的实际工作是通用生成核心及其独立结构核对；
 没有求解新帽场或肩场，没有物化 R291 §12 的备用方向，也没有新增精化层。
 
@@ -946,3 +946,106 @@ b9484a599d60e395cafa7258690df32bca330fc2 /
 97184886944bc839ebc52d95162523125f9608c8，差异为空。
 后继同图若只收紧完整误差账本，保留本表五份 PLY 原 SHA，
 只另外绑定新证明，不把证书收紧写成新的物理曲面或新精化层。
+
+
+## 19. 同图原容差证明和原字五网格的实际联合交付
+
+全 1182 格的六体端点新后验、其空间纯标量重价及完整 120 区间
+肩锥桥已由各自实际消费者完成，见
+[端点完整证明](../notes/paid-body-error-decomposition.md) §7–8、
+[R295](R295-full-circle-original-developable-terminal-series.md)
+和 [R298](R298-the-complete-bf5e-marked-closed-family.md) 的后继段。
+这些工作只把**同一准确图**的有效误差界收紧。
+原六宽、三个核、真均值定义、场、有限预览和 §18 的五份 PLY 字节
+均未改变。
+
+新的 write_bf5e_terminal_tolerance_ledger.cjs
+（SHA256 d9f04a24f8d742329705591fc5209ace3745d4f5db9b8eed450eaceeda1ed15f）
+保留旧十二份输入及旧 6308eefc…1999 ledger，
+再追加新完整端点、绑定、空间重价、同图桥、review 和后继数学证明。
+总共二十份实际文件均逐 SHA256 核对。
+旧 closure_proof 保留 da1babfd…4181，
+新增 terminal_tolerance_proof 单独冻结为
+4ab9e4cc044bfd4d892b5ff1139361d22f8d4e18bf4d0ddea4a6510744ea2917；
+没有改写初版未过终容差的历史回执。
+
+### 19.1 对已存有限面的全部准确复核
+
+§18 的 writer 对足够大的正浮点 determinant 采用快判，
+仅其余面使用 exactOutward。此次只读打包进一步对五份已存 PLY 的
+**全部 140160 个面**调用同一个 exactOutward：
+$x,y,z_{\rm base}$ 和 marker_z_offset 均由保存的 binary64
+词恢复为准确有理数，先准确相加 split 高度，再准确计算 determinant。
+本次浮点快判次数为 0，所有 determinant 都严格正。
+
+这没有重新计算一个曲面点，也没有改动任何 PLY。
+它完整支付了“每个已存有限三角面严格外向”这一附加核对，
+并继续把它与连续曲面的 $C^2$、支撑和 reach 证明分开。
+
+每份文件还逐行核对材料 ID、图表、原准确材料坐标的有限显示、
+角编号、四个原标记和四条赤道轴；
+五时的材料列和面索引摘要分别共同为
+
+- 材料列：
+  5a916b04c45306bac5a391bbd895079edf629748490000487c1eedb65cc33ff6；
+- 面索引：
+  8f573e6a00d240c882a8dc28c516e7ae08b716deac41f6d7328cd253dd73b583。
+
+原 14146 个 ID 全部有明确去向：
+14018 个保留精确标签各有唯一父 ID，
+另外 128 个分别来自上下两侧被并的那一个 64 角采样环，
+标记为非相同准确材料点的有限代表。
+每个新 ID 均被覆盖，五时使用同一索引选择。
+闭拓扑和各文件严格小于 5 MB 的检查再次只读通过。
+
+### 19.2 真实工件、配方与终容差
+
+唯一实际打包 run 47087820888 / job 144188500123 成功。
+冻结计算源为 e11db68183f6a88fb42c8e26fbc28088e64da0e4，
+workflow head 为 20b75f96dc77c9848dbe058ad45b2cf9e083917a。
+package_bf5e_registered_family.cjs 的 SHA256 为
+53bfbe3cd68a2cc3ac96d637f7de43cdfe8ce2b77e94e259a2dcede0e0c3d804。
+
+交付工件为
+[held10-bf5e-registered-family-delivery-47087820888-1](https://github.com/Rogerhu12/math-research-public/actions/runs/47087820888/artifacts/15708387991)，
+artifact ID 15708387991，2746456 bytes，
+ZIP SHA256 为
+eb3a482bf9feaaaa323619bfb44642a9d12cb0d41e8770bac7057d43c232a55b。
+其中 bundle/mesh 的五份 PLY 与 §18 表完全同字、同尺寸和同 SHA256。
+
+| 工件内文件 | SHA256 |
+|---|---|
+| bundle/delivery.json | dbd8f9b92a4e0ac87fd1d21c28ab76be10d3e88d6ceba2392afa482f5b58c7fb |
+| bundle/closure-ledger.json | 3114c111b083b12b0b76b5b6c0d4a821e1e43fdb97f419dcd3bd37a3a79605c3 |
+| bundle/family-recipe-with-terminal-certificate.json | 461ebce5bf4e1bedfabd5e25856d7fa2364c2f89e0d97b31f44d08a393180340 |
+| bundle/finite-mesh-audit.json | b179c1b650fbb254b04831b676051118c26dc586a1a7c3eb17269e0073e2c661 |
+
+新 ledger 的原容差标志已经在实际文件运行中成为 true，
+完整同图的准确度量上界为
+
+$$
+\varepsilon_{\rm whole}
+\le \frac{600171258471}{10^{23}}
+=6.00171258471\,10^{-12}
+<10^{-11}.
+$$
+
+它也准确核对相对 R222 的实际旧误差见证严格改善超过 2500 倍。
+这只是同一已付离散场的后验收紧，
+未登记成新的径角精化层，也不声称证明了一条无限精化极限定理。
+
+原 mesh/mesh.json、原 mesh/family-recipe.json 和全部 PLY 不作覆盖；
+新 recipe 只挂接同图的新证书，完整保留旧配方和 ledger 摘要。
+二十份小证明文件、准确全有限面审计、源摘要和 README
+均在该工件中。
+整个打包没有调用 provider、renderer、原 PDE / ODE、
+新的桥系数计算或曲面点评估。
+
+本次云工作树于 10:37:13 UTC 真实 pull 到
+c2068a5453f97bdbc6fb5e46feff74e40984c993，
+根 / 本题 README 仍分别为
+b9484a599d60e395cafa7258690df32bca330fc2 /
+97184886944bc839ebc52d95162523125f9608c8，差异为空。
+准确整体族的比例、严格存在性尚未支付的部分及更强目标，
+仍由 R298 / R299 与题目 HANDOFF 逐项陈述；
+本交付不把微小 $\delta_{\rm E}$ 上界宣传为整像 10% 的变化。
