@@ -44,7 +44,7 @@ function fullChart(w,raw,geo,direction,options={}){
  const corr=lat.antiderivative(omega),hcorr=lat.antiderivative(homega),phase=Array.from(corr,(v,j)=>Math.PI/2+2*Math.PI*j/angles+v);
  const X=lat.antiderivative(phase.map((v,j)=>L[j]*Math.cos(v))),Y=lat.antiderivative(phase.map((v,j)=>L[j]*Math.sin(v)));
  const hX=lat.antiderivative(phase.map((v,j)=>hL[j]*Math.cos(v)-L[j]*Math.sin(v)*hcorr[j])),hY=lat.antiderivative(phase.map((v,j)=>hL[j]*Math.sin(v)+L[j]*Math.cos(v)*hcorr[j]));
- function angular(a,ha){const [d,hd]=lat.packed(a,ha,1,angles/2-1),[dd,hdd]=lat.packed(d,hd,1,angles/2-1);return {a,ha,d,hd,dd,hdd};}
+ function angular(a,ha){const z=new Float64Array(angles),d=lat.packed(a,z,1,angles/2-1)[0],hd=lat.packed(ha,z,1,angles/2-1)[0],dd=lat.packed(d,z,1,angles/2-1)[0],hdd=lat.packed(hd,z,1,angles/2-1)[0];return {a,ha,d,hd,dd,hdd};}
  const C=angular(corr,hcorr),A=angular(X,hX),B=angular(Y,hY);
  function at(q,j,kind){return [kind==="phase"?phase[j]:q.a[j]-q.a[angles/2]/2,q.d[j]+(kind==="phase"?1:0),q.dd[j],kind==="phase"?q.ha[j]:q.ha[j]-q.ha[angles/2]/2,q.hd[j],q.hdd[j]];}
  function velocity(v,phi){const cp=cosine(phi),sp=sine(phi);return [add(product(v.a,cp),product(v.b,sp)),sub(product(v.a,sp),product(v.b,cp))];}
