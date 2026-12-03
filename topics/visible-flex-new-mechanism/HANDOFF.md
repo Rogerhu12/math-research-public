@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-03 02:04:29 UTC / 7ef212215fa84ad8b695985af2f78512694cedcf**；QUEUE本会话2026-12-02进行中。
 root官读native47006599257/job143913280722真pull/01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4；科学0，下次≤2026-12-03 02:12:01 UTC。01:39重试失败x64 run47005028442/job143936574758；01:51新main直接native09dc818触发run47014992968，两者科学0待实际回执。原故障/全部art见archive/log。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force；根8只小UTF8 API发表。无附加电脑，科学只公开Actions。
-[本次压缩前完整态](notes/2026-12-03-state-before-consuming-the-actual-mixed-bridge-and-projector.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
+[本次压缩前完整态](notes/2026-12-03-state-before-the-signed-physical-height-obstruction.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
 
 ## 完成标准
 
@@ -30,12 +30,12 @@ d1c813完整mixed几何证明+8c9b纯Fraction首47004416413/b9d0bc6b已过：原
 ## 真负肩、整个正盘与全闭几何
 
 d8f593完整非线性负入口/周期monodromy与355574的c=.07真肩成立：t≤.5主曲率≤3.125；新73ea已证明整个真.5肩+腰全|d|<.32法管单射，达到入口真焦距，自身D<2.97。仅证明用旧p虚延.65，不可代实际mixed桥。a8a4真面积工作B(.43)−B0>.0119、B(.5)−B0>.0195，原>.80缺额未付清。e084的floor.30/width.04闭比较D<2.77、reach>.28、fullO3材>.848，远cap真g未匹。
-完整正盘Dirichlet/全rim与开弧唯一性/盘内两侧球已证；真a=.9斜spindle全盘±2/3管，两径向脉冲匹所有偶频L/M并独保n/均值，Codazzi精确，中环Gauss仍缺；原57035/1ee9/a0fa/cfc142详archive/open。
+完整正盘/开弧唯一性、真spindle全盘法管、全偶频双脉冲匹L/M并独保n/均值已证；中环Gauss仍缺，57035/1ee9/a0fa/cfc142详archive/open。
 旧静态397982/d28e05e1已真Gauss/位置/极失败，fine4601a2c6保留，不重狭腰升阶。
-真.5+mixed+spindle首47002297778/job143897931885官返90de27a2：末.5实际Gram尾5.3166e−5；桥全Gauss2.4337、单刚rim位置1.34007/框.79717、pole1.33492，disk位置Gram尾6147，未闭。末真实肩900a18/桥e0983/位置c209e0留；原p/σ=[−.021,.014,.64]不能只靠三迹匹配。下一强全Gauss/同一盘/真实D，先核盘参数高度必要式，不重复已排目标。新34928[同g越旧斜率门](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)：h_j=p′²+r_j⁻²合作输运，真.90前沿消最低圆区使β>b=.30；同p=1+.07t⁴真全圈可过t_b=(15/14)^(1/3)并更长。只从已保存.5态接新段，新增reach不借旧证。
-dbefd真极值前沿：r/s达R_k iff整[u−J_k,u+J_k]初态恒k；b=.17短.30肩消低圆区但旧薄帽未厚。新72bfb[闭厚短肩](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)：b=5e−7、H=3.125+.001cos、p″≤5e−12，真T=.30的J_b>1.31，原极圆弧全消。到.34按真2jet回柱，w_u主项aγ′不用a≈κ；固定高polar Jacobian余量>.00057−.00018，全signed.303单射。真凸core+.31球双帽跨区法管完整，标后D<2.93、全时reach>.30、材>1.04>.35D且δE>0。只是腰/标/两完整.30肩共g；远strip及cap共同g仍开，不把小系数当同g精化。
+真.5+mixed首47002297778/90de27a2：末肩Gram尾5.3166e−5、桥Gauss2.4337、单刚rim位1.34007/框.79717、pole1.33492，未闭；真肩900a18/桥e0983/位置c209e0留。新d59cf33[真实有向高度排除](results/R938-the-physical-pole-height-excludes-the-returned-spindle-from-the-global-thickness-target.md)：原W=.9/R=π/2−181/400/两镜+上下反射，即使全σ∈[0,.70]也不可能reach≥D/10；低轴两端signed角+a/−d迫过0，F(D)递减但F(3.2)>1.0025，腰焦距又迫D≤3.2。旧a91固定σ及仅freeσ不发，必须实际换p/W/R或形状类；先以两轴真位姿/共H可达界选新材。34928同g负肩h_j合作输运使.90后β>b=.30，可过旧t_b=(15/14)^(1/3)>1.02；仅从900a18的.5接新段，不借旧reach。
+dbefd真极值前沿、原薄帽禁例保留。72bfb[闭厚短肩](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)：b=5e−7/真.30肩消费全部极圆弧，到.34按2jet回柱，真实凸core+.31球全法管；五标后D<2.93、reach>.30、材>1.04>.35D且δE>0。只腰/标/两真肩共g，远strip/cap共同g仍开，小系数不能代精化；完整常数/证明见本文件及archive。
 
-新0bb0[实际闭球全reach判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)：真实C² X:S²→R³，内向S满足|S|≤1/r、水平v=a×n非零时kh>0且kh≥r|detS|、v0时S>0，则全部|d|<r有符号法图单射并reach≥r。Morse/Poincaré–Hopf给同两极，每一层单凸圈，固定高度/法角支持导数1/|N_h|≥1给所有偏距全局分离，含极点限值。只作用实际全局X，不能把数值二形或多份cap配准当输入；未解桥尚不适用。
+0bb0[实际闭球全reach判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)：真实C² X:S²→R³、内向S，|S|≤1/r，水平v=a×n非零时kh>0且kh≥r|detS|，v0时S>0，则所有|d|<r法图全局单射、reach≥r。实际偏距曲面两极/凸水平圈与支持导数≥1给跨区/跨偏距分离；未解桥的数值二形不能充输入。
 
 ## 全传递材料与R935
 
