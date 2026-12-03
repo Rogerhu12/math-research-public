@@ -31,3 +31,5 @@
 - **R10（已证明，中间结果）**：[原联合惰素块的准确第一次Bockstein](results/R10-the-exact-first-bockstein-of-the-original-joint-inert-block.md)。用真实进位公式和两原核中的整列组合，证明R7四维余核的第一次Bockstein满射；增广及真正positive-row联合块的整余核均恰(O/p)^4，四个非单位Smith指数全为1，完全不依赖bad。尚未给单曲线固定大子式的上界。
 
 - **R11（已证明，中间结果）**：[真实几何局部基与归一原mixed族](results/R11-integral-geometric-basis-and-the-normalized-original-mixed-family.md)。在整个原局部整格上支付任意j的j!，得到U_d(Z)属于(pZ)^{s_d}的限制解析族；所有正整数值的绝对收敛Hecke乘积非零，故原深读数斜率e_d有限且≥s_d。尚未证明其中一个e_d在无穷p至多3。
+
+- **R12（已证明，中间结果）**：[同一原共同800函数的普通首壳](results/R12-the-ordinary-first-shell-of-the-same-original-elliptic-germs.md)。原ordinary Katz商严格等于两个真实椭圆导数测度Mellin之商的平方与单位相位，参考常数在所有好split p非零；固定二次角解的首壳延拓准确检验全体残余不变分支的前两矩。joint tame模μ4满时usual无限付给R9同一向量；未控制分支在有限角列表的正密度素数上仍存在。

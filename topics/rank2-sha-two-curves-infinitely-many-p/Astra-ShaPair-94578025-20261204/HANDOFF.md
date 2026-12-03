@@ -26,7 +26,7 @@
 
 两库根 README 全部规则、本题 README、三前会话 HANDOFF、相关 open/log、当前全部同前缀 issue #14/#16/#17 按正文分工读取。已读公开母题 README/HANDOFF/open、私库路线审计关于两题的两节；具体引用旧结论时继续读其完整原文。私库 19 份各会话 HANDOFF 已由 global 分支增量读取。
 
-保留一个专职 global 子代理维护 `GAPS.md`、准确量词与路线选择，不分配局部推导。另两子代理分别接 R68–R70 的固定 Kronecker 矩阵与 R67 的共同导子 800 椭圆曲线读数；主代理接原整属类的变辅助素数路线并负责协调与提交。新代理均显式 gpt-6.2-astra / ultra。
+专职global只维护全局缺口、量词与路线；另两分支做原Kronecker矩阵与共同800，主代理协调、审证及原属类。代理均gpt-6.2-astra/ultra。
 
 当前可用入口：ShaPair R16 的原中央平均任意非零足够；2Sha R42 的原 signed 挠长度 $\min(\tau_{137,p},\tau_{219,p})=0$ 是更弱且直接的有限性入口。它们尚没有无穷多个 $p$ 的见证。不会把首位单位误作题目必要条件。
 
@@ -56,15 +56,17 @@
 
 - R11：两个几何Coleman输入给原局部整格的真实基；归一mixed族 U_d(j)=η^{-j}h_{j,pj}/j! 在(pZ)^{s_d}内，对任意j支付全部几何阶乘。Euler非零给有限精确深斜率e_d≥s_d，未给无穷p上的e_d≤3。
 
+- R12：原共同800的split Mellin平方保留reference相位及Euler项，H_F′(0)非零给usual有限；δβ^-2首壳解析准确等价于被tame角群杀掉的全部分支两矩为零。full tame模μ4时usual无限付同一R9向量延拓，有限固定角不能覆盖所有p。
+
 ## 规则与实际同步
 
 初期规则核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`；后续实际同步记录如下。
 
 已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
 
-两库为部分克隆，执行环境及 /tmp 多次重置后均已恢复；当前自己的实副本在本会 workspace 的 repos/，public/private是别名；旧/tmp路径已再次失效，不作仓库使用。未改他人工作或强推，令牌仅临时命令环境。
+部分克隆在本会workspace的repos/，public/private为别名；旧/tmp失效。源目录只读，不强推；令牌仅临时命令环境。
 
-每篇完整结论单独 commit/push，发表前 pull/rebase，非快进循环重试；源目录只读。`HANDOFF.md` 不超过 10 KB，单 Markdown 不超过 100 KB。未完成论证只放 notes/open，不登记为已证明。
+每结论单独commit/push，非快进立即pull/rebase重试。HANDOFF≤10KB，Markdown≤100KB；未完证明只放notes/open。
 
 重置恢复后公开实际 pull `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`，根及题面 blobs 未变；未将 clone/API 读点冒充 pull。
 
@@ -94,18 +96,22 @@ R6全部中央权补充已推 `67a92808283d890a7ef6901c9df5434c4577f841`。
 
 R8 已推 `b868deddf922dbe0987f2ebc0407aecb46b11f9b`。
 
-规则差异核验后的实际 pull 主线提交：`dccef54a0e3fa6a53b20a526d3ecd8374b0af999`（根与题面无变化）。
+已核公开 pull：`dccef54a0e3fa6a53b20a526d3ecd8374b0af999`，规则未变。
 
 R9 已推 `3f92394d65a145dddff5c8bb247843758a941292`。
 
-规则差异核验后的实际 pull 主线提交：`9ce29fe712e4b86054240ecfe40f09abc902d9e6`（根与题面无变化）。
+已核公开 pull：`9ce29fe712e4b86054240ecfe40f09abc902d9e6`，规则未变。
 
 私库实际 pull `98313c2f2f49585920dd13ddf72f8c2ebfeff022`，根 README blob 未变；R10已推 `d6dd24cb6a7f5b3e53673c04827374a134e59368`。
 
-规则差异核验后的实际 pull 主线提交：`c32f93873e24860816dc57968885f3d65732dd25`（根与题面无变化）。
+已核公开 pull：`c32f93873e24860816dc57968885f3d65732dd25`，规则未变。
 
-规则差异核验后的实际 pull 主线提交：`899205d5e049a48c962f5c70c7737a4c5f82e286`（根与题面无变化）。
+已核公开 pull：`899205d5e049a48c962f5c70c7737a4c5f82e286`，规则未变。
 
 R9全局向量补充已推 `c4ddc950fe7abdf43db74796361f18dfdd4d5e5b`；原同一J在split处的Mellin/首壳桥正审核，保留full-tame条件。
 
-规则差异核验后的实际 pull 主线提交：`7586292334d08b94d39c4e9568adaafc6347069e`（根与题面无变化）。
+已核公开 pull：`7586292334d08b94d39c4e9568adaafc6347069e`，规则未变。
+
+R11已推 `aa6e179eb6cadf28f602dbfbf51967b4e8d400d4`；Euler扩行的额外分母与原未归一τ区别继续审计。
+
+规则差异核验后的实际 pull 主线提交：`e24f86289974b2e069b5aa001c4ad92925b21e6f`（根与题面无变化）。

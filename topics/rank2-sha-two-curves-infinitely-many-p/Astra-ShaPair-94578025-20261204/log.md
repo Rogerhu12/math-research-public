@@ -31,3 +31,5 @@
 - 2026-12-04（台北）：R10推d6dd24c；私库实际pull98313c2f，根规则未变。R9补充根核每completion的同一全深局部解、有限支持CRT和Minkowski代表、DP逆坐标与全素界；逐权分母乘积/Cauchy–Binet免除重复分母，Boolean齐次扰动固定真实后段非零。用原PF Wronskian在Banach代数直接构造小角盘，未以未刊Lo定理替代证明。仍欠同一子式移动p及split factorial账。
 
 - 2026-12-04（台北）：R9补充推c4ddc95。R11经根与global双审：通过原有限Taylor行构造几何Coleman基，核KS对一般sum-zero除子的整性、H0完整相位、外部eω投影；Θ展开使整个原格支付j!，真usual finite-line再给一阶。原Hecke Euler乘积只证有限精确深斜率，不冒充其横向上界。ordinary同一A800 Mellin/first-shell桥仍审核，尤其有限角的非满tame失支。
+
+- 2026-12-04（台北）：R11推aa6e179。R12根读原R49/R50、ordinary Katz(3)和common800全权校准，核q^p有限自由分解、Gauss Fourier非零、二次除差分的误差估价；保留全部tame不变分支并给Chebotarev失支。真参考的两个水平CM点相位在μ4，Hasse界证明其常数非零，无须其为单位或限定full ray。后续全单位盘和D²扩行尚未登记。
