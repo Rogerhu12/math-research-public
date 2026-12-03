@@ -40,7 +40,12 @@ class LoadedControl:
         self.soft=parameters.gap=='compliant';self.stiffness=parameters.finger_stiffness if self.soft else None
         check(parameters.gap in ('fixed','compliant') and parameters.end in ('free','sync'),'Unknown loaded fixture')
         self.A=experiment.constraint_rows
-        self.rows=self.A/np.linalg.norm(self.A,axis=1)[:,None]
+        self.row_norms=np.linalg.norm(self.A,axis=1)
+        self.rows=self.A/self.row_norms[:,None]
+        self.lower_reference=None
+        if parameters.end=='sync':
+            w,ref=experiment.pose_weights[-1]
+            self.lower_reference=float(np.sum(w*(ref[...,0]**2+ref[...,1]**2)))
         check(self.A.shape[1]==W.shape[0] and W.shape[1]==W.shape[0]-len(self.A)
               and max(abs(self.rows@W).ravel())<1.e-7,'Incomplete or different held tangent')
         key=json.dumps(dict(signed_model=contract_sha,theta_radians=float(theta).hex(),W=raw(W),A=raw(self.A),
@@ -61,16 +66,21 @@ class LoadedControl:
         gx=self.W.T@(gs+gc)
         g=np.r_[gx,gd+self.stiffness*d] if self.soft else gx
         C,S=self.shell.natural_observables+self.shell.observables@x
+        pose=self.ex.pose_branch(x,self.p.end=='sync')
+        lower=0.
+        if self.lower_reference is not None:
+            lam=np.linalg.lstsq(self.rows.T,gs+gc,rcond=None)[0]/self.row_norms
+            lower=float(lam[-1]*self.lower_reference*pose['lower_yaw_correlation']/1000)
         r=dict(fields)
         r.update(source_rule=rule.name,x_sha256=raw(x),d_sha256=raw(d),
               total_potential_J=(u+ec+e_spring)/1000.,contact_J=ec/1000.,finger_J=e_spring/1000.,
-              drive_torque_Nm=mo/1000.,finger_N=(-gd).tolist(),finger_travel_mm=d.tolist(),
+              drive_torque_Nm=mo/1000.,upper_drive_torque_Nm=mo/1000.-lower,lower_drive_torque_Nm=lower,finger_N=(-gd).tolist(),finger_travel_mm=d.tolist(),
               finger_area_mm2=[f['active_area_mm2'] for f in stats['fingers']],
-              C_over_C0=float(C/self.shell.natural_C),projected_S_mm=float(S),
+              C_over_C0=float(C/self.shell.natural_C),projected_C_mm=float(C),projected_S_mm=float(S),
               amplitude_ratio=float(np.hypot(C,S)/abs(self.shell.natural_C)),
               projected_inf=float(max(abs(g))),projected_l2=float(np.linalg.norm(g)),
               constraint_residual=float(max(abs(self.rows@x))),operator_identity=self.operator_identity,
-              **self.ex.pose_branch(x,self.p.end=='sync'))
+              **pose)
         return u+ec+e_spring,g,r
 
     def allowed(self,r):
