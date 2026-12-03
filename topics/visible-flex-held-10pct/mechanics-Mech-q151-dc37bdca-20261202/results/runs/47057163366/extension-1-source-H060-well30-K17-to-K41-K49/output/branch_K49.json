@@ -1,0 +1,302 @@
+{
+  "contract_sha256": "5e881c9b73eb907466fc39d24b161f7b0f360e4e121f9e754d3e546d7ccf281e",
+  "status": "evaluated",
+  "coarse": {
+    "membrane_J": 0.0012406420737668229,
+    "bending_J": 0.033367588192817495,
+    "total_J": 0.034608230266584314,
+    "quadrature_mid_abs": 0.0006872660855843734,
+    "quadrature_exterior_abs": 0.004513545254866322,
+    "quadrature_interior_abs": 0.004253363371299751,
+    "min_area_ratio": 0.999451541533288,
+    "projected_inf": 4.009141139488248e-07,
+    "projected_l2": 4.403235668542207e-07,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 4.3517450889802936,
+    "S_mm": -8.881784197001252e-16,
+    "C_over_C0": 0.4847432803256825,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 8.881784197001252e-16,
+    "pose_error": 2.1316282072803006e-14,
+    "constraint_pose_pass": true,
+    "C_reaction_N": null,
+    "torque_Nm": 0.07062144141074575,
+    "S_constraint_reaction_N": 8.114151905355953,
+    "canonical_two_reactions_N": null,
+    "registration_min_eigen_mm2": 1897.8464940764404
+  },
+  "history": [
+    {
+      "i": 0,
+      "projected_inf": 0.1503217275132828,
+      "free_S_tangent_inf": 0.1503217275132828,
+      "total_J": 0.034699603997871475,
+      "C_mm": 4.355546536844055,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 1,
+      "projected_inf": 0.0005908245075881696,
+      "free_S_tangent_inf": 0.0005908245075881696,
+      "total_J": 0.03460823107539877,
+      "C_mm": 4.352142782602303,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 2,
+      "projected_inf": 5.79868594086097e-06,
+      "free_S_tangent_inf": 5.79868594086097e-06,
+      "total_J": 0.03460823026675361,
+      "C_mm": 4.3517484590653455,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 3,
+      "projected_inf": 4.009141139488248e-07,
+      "free_S_tangent_inf": 4.009141139488248e-07,
+      "total_J": 0.03460823026658427,
+      "C_mm": 4.3517450889802936
+    }
+  ],
+  "compact_preconditioner_range": [
+    0.012884855472414481,
+    41.85507995702352
+  ],
+  "checkpoint_sha256": "726b0e8505e5cf78ba37470706ef3de5ee79b993285c29e4e0eca4e19d0866e5",
+  "x_sha256": "15f91f539a14ce4f8ca78557cc9b358623666ede257ed717f84e63508d4f1a4e",
+  "transfer": {
+    "nodes": 176,
+    "old_K": 41,
+    "new_K": 49,
+    "old_x_sha256": "00e632faf96c871a82c71e927ce6301f49ad7a20d25f788999bc58fdefc06813",
+    "embed_x_sha256": "64a5bc6fe7e3d5369082c49bb3747a03a71b691af6edc04f767bb717f884f3a6",
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material_C_S_mm": [
+      4.355546536844055,
+      8.881784197001252e-16
+    ],
+    "ring_delta_mm": 0.0,
+    "frame_delta": 0.0,
+    "ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "level": {
+    "K": 49,
+    "M": 5,
+    "n_coeff": 1632,
+    "tangent_dimension": 1625,
+    "x_sha256": "15f91f539a14ce4f8ca78557cc9b358623666ede257ed717f84e63508d4f1a4e",
+    "parent_x_sha256": "00e632faf96c871a82c71e927ce6301f49ad7a20d25f788999bc58fdefc06813",
+    "checkpoint_sha256": "726b0e8505e5cf78ba37470706ef3de5ee79b993285c29e4e0eca4e19d0866e5",
+    "contract_sha256": "5e881c9b73eb907466fc39d24b161f7b0f360e4e121f9e754d3e546d7ccf281e",
+    "exact_embedding": {
+      "nodes": 176,
+      "old_K": 41,
+      "new_K": 49,
+      "old_x_sha256": "00e632faf96c871a82c71e927ce6301f49ad7a20d25f788999bc58fdefc06813",
+      "embed_x_sha256": "64a5bc6fe7e3d5369082c49bb3747a03a71b691af6edc04f767bb717f884f3a6",
+      "six_jet_absolute": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "material_C_S_mm": [
+        4.355546536844055,
+        8.881784197001252e-16
+      ],
+      "ring_delta_mm": 0.0,
+      "frame_delta": 0.0,
+      "ring_q": [
+        0.0027717919587358225,
+        0.0027717919587358225
+      ]
+    },
+    "coarse": {
+      "membrane_J": 0.0012406420737668229,
+      "bending_J": 0.033367588192817495,
+      "total_J": 0.034608230266584314,
+      "quadrature_mid_abs": 0.0006872660855843734,
+      "quadrature_exterior_abs": 0.004513545254866322,
+      "quadrature_interior_abs": 0.004253363371299751,
+      "min_area_ratio": 0.999451541533288,
+      "projected_inf": 4.009141139488248e-07,
+      "projected_l2": 4.403235668542207e-07,
+      "stationarity_gate": 2e-05,
+      "stationarity_pass": true,
+      "C_mm": 4.3517450889802936,
+      "S_mm": -8.881784197001252e-16,
+      "C_over_C0": 0.4847432803256825,
+      "active_C_nonnegative": false,
+      "boundary_reaction_N": null,
+      "constraint_error_mm": 8.881784197001252e-16,
+      "pose_error": 2.1316282072803006e-14,
+      "constraint_pose_pass": true,
+      "C_reaction_N": null,
+      "torque_Nm": 0.07062144141074575,
+      "S_constraint_reaction_N": 8.114151905355953,
+      "canonical_two_reactions_N": null,
+      "registration_min_eigen_mm2": 1897.8464940764404
+    },
+    "fine": {
+      "membrane_J": 0.0012406420736576225,
+      "bending_J": 0.03336758821284172,
+      "total_J": 0.03460823028649934,
+      "quadrature_mid_abs": 0.0006872611370308072,
+      "quadrature_exterior_abs": 0.004513550378714679,
+      "quadrature_interior_abs": 0.004253366167349623,
+      "min_area_ratio": 0.999451528978607,
+      "projected_inf": 3.987420579693035e-07,
+      "projected_l2": 4.376116481064657e-07,
+      "stationarity_gate": 2e-05,
+      "stationarity_pass": true,
+      "C_mm": 4.3517450889802936,
+      "S_mm": -8.881784197001252e-16,
+      "C_over_C0": 0.4847432803256825,
+      "active_C_nonnegative": false,
+      "boundary_reaction_N": null,
+      "constraint_error_mm": 8.881784197001252e-16,
+      "pose_error": 2.1316282072803006e-14,
+      "constraint_pose_pass": true,
+      "C_reaction_N": null,
+      "torque_Nm": 0.07062144147344211,
+      "S_constraint_reaction_N": 8.114151912559548,
+      "canonical_two_reactions_N": null,
+      "registration_min_eigen_mm2": 1897.8464940764404
+    },
+    "adjacent_2pct": {
+      "membrane_J": {
+        "coarse": 0.0012406420737668229,
+        "fine": 0.0012406420736576225,
+        "absolute_difference": 1.0920040913187101e-13,
+        "relative_to_abs_fine": 8.801926957863823e-11,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 8.801926957089083e-11
+      },
+      "bending_J": {
+        "coarse": 0.033367588192817495,
+        "fine": 0.03336758821284172,
+        "absolute_difference": 2.002422533342596e-11,
+        "relative_to_abs_fine": 6.001100590698225e-10,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 6.001100590698225e-10
+      },
+      "total_J": {
+        "coarse": 0.034608230266584314,
+        "fine": 0.03460823028649934,
+        "absolute_difference": 1.9915027960060172e-11,
+        "relative_to_abs_fine": 5.754419626544446e-10,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 5.754419626544446e-10
+      },
+      "quadrature_mid_abs": {
+        "coarse": 0.0006872660855843734,
+        "fine": 0.0006872611370308072,
+        "absolute_difference": 4.948553566268624e-09,
+        "relative_to_abs_fine": 7.200397781326605e-06,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 7.200345935971702e-06
+      },
+      "quadrature_exterior_abs": {
+        "coarse": 0.004513545254866322,
+        "fine": 0.004513550378714679,
+        "absolute_difference": 5.1238483568874504e-09,
+        "relative_to_abs_fine": 1.135214615317214e-06,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 1.135214615317214e-06
+      },
+      "quadrature_interior_abs": {
+        "coarse": 0.004253363371299751,
+        "fine": 0.004253366167349623,
+        "absolute_difference": 2.796049871668649e-09,
+        "relative_to_abs_fine": 6.573734218163814e-07,
+        "passes_fine_2pct": true,
+        "zero_fine_denominator": false,
+        "legacy_symmetric_difference": 6.573734218163814e-07
+      }
+    },
+    "all_six_quadrature_metrics_2pct": true,
+    "native_nodal_max_position_change_mm": 0.004556170648401782,
+    "native_area_RMS_position_change_mm": 0.0016597732381225326,
+    "history": [
+      {
+        "i": 0,
+        "projected_inf": 0.1503217275132828,
+        "free_S_tangent_inf": 0.1503217275132828,
+        "total_J": 0.034699603997871475,
+        "C_mm": 4.355546536844055,
+        "accepted_step": 1.0
+      },
+      {
+        "i": 1,
+        "projected_inf": 0.0005908245075881696,
+        "free_S_tangent_inf": 0.0005908245075881696,
+        "total_J": 0.03460823107539877,
+        "C_mm": 4.352142782602303,
+        "accepted_step": 1.0
+      },
+      {
+        "i": 2,
+        "projected_inf": 5.79868594086097e-06,
+        "free_S_tangent_inf": 5.79868594086097e-06,
+        "total_J": 0.03460823026675361,
+        "C_mm": 4.3517484590653455,
+        "accepted_step": 1.0
+      },
+      {
+        "i": 3,
+        "projected_inf": 4.009141139488248e-07,
+        "free_S_tangent_inf": 4.009141139488248e-07,
+        "total_J": 0.03460823026658427,
+        "C_mm": 4.3517450889802936
+      }
+    ],
+    "compact_preconditioner_range": [
+      0.012884855472414481,
+      41.85507995702352
+    ],
+    "radial_observable_absolute_difference": {
+      "C_mm": 0.0,
+      "S_mm": 0.0,
+      "C_over_C0": 0.0,
+      "C_reaction_N": null,
+      "torque_Nm": 6.269636199096595e-11,
+      "S_constraint_reaction_N": 7.203594165616778e-09
+    },
+    "radial_pass": true
+  }
+}

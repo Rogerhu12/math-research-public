@@ -1,0 +1,42 @@
+{
+  "contract": "5e881c9b73eb907466fc39d24b161f7b0f360e4e121f9e754d3e546d7ccf281e",
+  "iteration": 3,
+  "total_J": 0.03460823026658427,
+  "projected_inf": 4.009141139488248e-07,
+  "state_name": "K49_step003.npz",
+  "checkpoint_sha256": "726b0e8505e5cf78ba37470706ef3de5ee79b993285c29e4e0eca4e19d0866e5",
+  "x_sha256": "15f91f539a14ce4f8ca78557cc9b358623666ede257ed717f84e63508d4f1a4e",
+  "history": [
+    {
+      "i": 0,
+      "projected_inf": 0.1503217275132828,
+      "free_S_tangent_inf": 0.1503217275132828,
+      "total_J": 0.034699603997871475,
+      "C_mm": 4.355546536844055,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 1,
+      "projected_inf": 0.0005908245075881696,
+      "free_S_tangent_inf": 0.0005908245075881696,
+      "total_J": 0.03460823107539877,
+      "C_mm": 4.352142782602303,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 2,
+      "projected_inf": 5.79868594086097e-06,
+      "free_S_tangent_inf": 5.79868594086097e-06,
+      "total_J": 0.03460823026675361,
+      "C_mm": 4.3517484590653455,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 3,
+      "projected_inf": 4.009141139488248e-07,
+      "free_S_tangent_inf": 4.009141139488248e-07,
+      "total_J": 0.03460823026658427,
+      "C_mm": 4.3517450889802936
+    }
+  ]
+}
