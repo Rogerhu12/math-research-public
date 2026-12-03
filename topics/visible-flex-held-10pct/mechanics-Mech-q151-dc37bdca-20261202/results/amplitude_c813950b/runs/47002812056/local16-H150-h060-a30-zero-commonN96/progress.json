@@ -1,0 +1,16 @@
+{
+  "run_id": "47002812056",
+  "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+  "case": "H150",
+  "level": "P-F24-local16",
+  "mode": "fixed",
+  "label": "local16-H150-h060-a30-zero-commonN96",
+  "at_utc": "2026-12-03T00:32:59.073324+00:00",
+  "elapsed_s": 180.80986859499998,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "{\"stage\": \"verified_G4_G6_common_N96_axes\", \"elapsed_s\": 0.00043911000000207423}"
+  ],
+  "status": "progress only; not acceptance"
+}

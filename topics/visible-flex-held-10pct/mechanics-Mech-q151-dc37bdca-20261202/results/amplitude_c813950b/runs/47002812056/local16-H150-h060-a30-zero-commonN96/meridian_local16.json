@@ -1,0 +1,44 @@
+{
+  "numerical_source": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
+  "run": "47002812056",
+  "backend": "github_actions",
+  "parameter_sha256": "eba1f083a01036fe94560d8e1d8e377c79e81629359ae1a4d337354cf52f0f8e",
+  "source_state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+  "source_artifact_zip_sha256": "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1",
+  "source_input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "script_sha256": {
+    "run_meridian_local16_c813950b.py": "afbace9ceb7145cb7fc9b748adf6ab7cea3440719443497c59d37dbc1cb7684b",
+    "amplitude_meridian_common96_c813950b.py": "c54bdb1f69811934219c0bddc3306414f15f006fc7b70c38552e09e39b08fd9e",
+    "amplitude_meridian_insert_c813950b.py": "956b2b96a9ecaeff8d7fa7e29f1b8e430351162565aabef5a67fe99eb96cc01e",
+    "amplitude_free_spline.py": "9913d95eec772c09077ef9cb888ecbcb3d3e8ce25f4c30c4760b9b427170db62",
+    "amplitude_native_polish.py": "034988cab89a414c74f4573922ef24f719bcef24d884252d4e5a120969cfdcad",
+    "amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+    "amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+    "amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+    "amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+    "amplitude_native_reference_c813950b.py": "0f8bf5450462d99ed2a5f2b2d85ef70bbc68ede4b5a207d01d4cf7e40d9cf709",
+    "amplitude_l48_direction_c813950b.py": "60d89165aa587e2f78a71fc13be6ea9c2cd421e78d187a11cd3d6963a5f488de",
+    "q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+  },
+  "native_grids": {
+    "G4_peak512": {
+      "integration_sha256": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1",
+      "peak_rule_sha256": "95c1983cc451fb6740fe1ae1c0501d6bbc3f86606271b61ff7e5639b227214ba"
+    },
+    "G6_peak512": {
+      "integration_sha256": "1bf856cd43686a35ae0cd9250a1ec5574d9b5a14c6dd9c251f57c296f66c6427",
+      "peak_rule_sha256": "e37d941e3051a6b2acccccd9bcf97748bee91fca0d1f5b1e36c962c895967e97"
+    },
+    "G4_peak1024": {
+      "integration_sha256": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1",
+      "peak_rule_sha256": "fe6bf0406ee8331e0864893a616794789baf0055a84c5a155376e727a887f262"
+    }
+  },
+  "levels": {},
+  "stage": "verified_G4_G6_common_N96_axes",
+  "elapsed_s": 0.00043911000000207423
+}
