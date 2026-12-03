@@ -1,0 +1,11 @@
+{
+  "first_variation_plan": "parameters/fold_actual_a90_common_h010_K65_angular128_256_4f20805d.json",
+  "first_variation_plan_sha256": "6bc1036f3acef109e42b8afbc0b475cb98d3d6116600bf6574135ff8069800df",
+  "angular_result": "results/runs/47191054342/extension-1-escape-a90-original64-K65-h010-held-pair-odd128/output/common_wall_angular_readback.json",
+  "angular_result_sha256": "617f616c9a8aee1fe1b5ad943209ce3e882f4f1d1acbba855a55c680faca0f25",
+  "source": {
+    "scripts/fold_actual_wall_angular_first_variation_4f20805d.py": "680dadf732344c8678da81a5c1a06f85e80fd847a762127ceb3a8e553a01d1a7",
+    "scripts/amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py": "2b5f4631fd6f38d4d0ae13abc5f6ac7a7ddcf7443e788fb6b7f4d8e6e758aa2a"
+  },
+  "scope": "Actual .010 K65 midplane peak odd nodes of 512, preserving the two qualifying 256 first variations and known material peak samples."
+}
