@@ -91,27 +91,10 @@ jobs:
           sp=out/'summary.json'
           if sp.exists():
               raw=sp.read_bytes();d=json.loads(raw);doc.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
-              for k in ('status','error','traceback','inner_ns','state','prior_five_grid','on_new_reference','final','rims','profile',
-                        'ball_certificate','old_solve_or_disk_development','parent_state','scope'):
+              for k in ('status','exception','traceback','inner_ns','old_registered_state','physical_left','physical_right_rotated','rational_curve_radius','independent_endpoint_residual','field','arc_position_quadrature_difference','raw_vs_three_trace_fourier_errors','complete','scope','hard_positive_replay_difference','turn_fit'):
                   if k in d:doc[k]=d[k]
-              if 'endpoint_geometry' in d:
-                  g=d['endpoint_geometry'];doc['actual_ports']={k:v for k,v in g.items() if k!='spans'}
-                  doc['number_of_length_candidates']=len(g['spans'])
-                  doc['both_mirrors_strict']=sum(v['strict_axes']==2 for v in g['spans'])
-                  doc['both_mirrors_and_chords']=sum(v['strict_axes']==2 and v['label_deficit']<=1.e-7 for v in g['spans'])
-                  doc['native_span']=min(g['spans'],key=lambda v:abs(v['length']-g['original_span']))
-              doc['stages']=[]
-              for z in d.get('stages',[]):
-                  info={k:v for k,v in z.items() if k!='trials'}
-                  info['trials']=[]
-                  for t in z['trials']:
-                      item={k:v for k,v in t.items() if k!='actual'}
-                      if 'actual' in t:
-                          item['actual']={k:v for k,v in t['actual'].items() if k not in ('regional_maxima','files')}
-                      info['trials'].append(item)
-                  doc['stages'].append(info)
           (out/'receipt.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
-          print('RETURNED_SAFE_MERIDIAN_AND_BOTH_SIGNED_BALLS '+json.dumps(doc,allow_nan=False),flush=True)
+          print('RETURNED_REAL_QUARTER_TURNED_SPHERE '+json.dumps(doc,allow_nan=False),flush=True)
           sys.exit(code)
           PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
