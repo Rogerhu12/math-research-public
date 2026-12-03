@@ -1,0 +1,108 @@
+name: Repair the two underrelaxed saved 60-degree fold stencil points
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_fold60_stencil_repair_launch_c813950b.json
+permissions:
+  actions: read
+  contents: write
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  LABEL: fold-H150-a60-P-F24-L24x32-strict-stencil
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  terminal-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the terminal job, exact numerical baseline, two-file overlay and 56-state ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HELD10_GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$RUNNER_TEMP/repair"; mkdir -p "$tmp/frozen" "$tmp/overlay" "$tmp/output" "$tmp/states"
+          cp "$TASK_DIR/parameters/amplitude_fold60_stencil_repair_launch_c813950b.json" "$tmp/request.json"
+          original=afad9d25816e1c064f73c6166780c1a23c99e35b
+          patch=cf46f86616c08d6ea5e2e0874388121c7468f7f3
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$original"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$patch"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          ref="$TASK_DIR/results/amplitude_c813950b/runs/46932471762/H150-h010-P-F24-L24x32-a30/H150-h010_P-F24-L24x32_a30_from_B.json"
+          git archive "$original" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" "$ref" topics/visible-flex-held-10pct/scripts | tar -x -C "$tmp/frozen"
+          fx="$tmp/frozen/$TASK_DIR"
+          for script in repair_fold_stencil_c813950b.py amplitude_critical_c813950b.py; do
+            git show "$patch:$TASK_DIR/scripts/$script" > "$fx/scripts/$script"
+          done
+          par="$tmp/stencil-parameters.json"
+          git show "$patch:$TASK_DIR/parameters/amplitude_fold60_stencil_repair_c813950b.json" > "$par"
+          gh api "repos/$GITHUB_REPOSITORY/actions/jobs/143946515386" > "$tmp/terminal-job.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15683467443" > "$tmp/asset.json"
+          python - "$tmp" "$fx" "$patch" "$original" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          t,f=map(Path,sys.argv[1:3]);patch,original=sys.argv[3:]
+          read=lambda p:json.loads(p.read_bytes());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          j=read(t/'terminal-job.json');a=read(t/'asset.json');r=read(t/'request.json');p=read(t/'stencil-parameters.json')
+          assert r['controller_source']==patch and r['numerical_baseline']==p['source_numerical_commit']==original
+          assert r['parameters_sha256']==sha(t/'stencil-parameters.json')
+          for k,v in r['overlay_sha256'].items():
+              assert k in ('amplitude_critical_c813950b.py','repair_fold_stencil_c813950b.py') and sha(f/'scripts'/k)==v
+          assert len(r['overlay_sha256'])==2
+          assert j['id']==p['source_job'] and j['run_id']==p['source_run'] and j['status']=='completed' and j['conclusion']=='failure'
+          assert a['id']==p['source_artifact_id'] and a['workflow_run']['id']==p['source_run'] and not a['expired']
+          assert a['name']=='q151-recovered-fold-c813950b-143646939411-47001639212' and a['digest']=='sha256:'+p['source_zip_sha256']
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15683467443/zip" > "$tmp/source.zip"
+          echo "a4f8516017ca3bda1a1f987f5fbbe43a41ea30247e8bf6ebafce713d4f26b686  $tmp/source.zip" | sha256sum --check
+          echo "3dbc283db928e9aabe8e54f4c50ec54a9151b999a53260036c09b5a1ef608f63  $tmp/frozen/$ref" | sha256sum --check
+          python -m pip install -r "$fx/requirements.txt"
+          python "$fx/scripts/recover_inputs.py" --cache "$tmp/cache" --archived-basis
+          python -m py_compile "$fx/scripts/amplitude_critical_c813950b.py" "$fx/scripts/repair_fold_stencil_c813950b.py"
+          python "$fx/scripts/repair_fold_stencil_c813950b.py" --preflight-only --archive "$tmp/source.zip" --parameters "$par" --cache "$tmp/cache" --out "$tmp/output" --states "$tmp/states"
+          rules="$(git rev-parse "$GITHUB_SHA:README.md")"
+          git fetch --depth=1 --filter=blob:none --no-tags origin main
+          pubmain="$(git rev-parse FETCH_HEAD)"
+          test "$rules" = "$(git rev-parse "$pubmain:README.md")"
+          git switch --detach "$pubmain"
+          printf 'TMP_REPAIR=%s\nFROZEN=%s\nCONTROLLER=%s\nDONOR=%s\nREFERENCE=%s\n' "$tmp" "$fx" "$patch" "$tmp/frozen/$donor" "$tmp/frozen/$ref" >> "$GITHUB_ENV"
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level P-F24-L24x32 --mode fold --label "$LABEL" --out "$tmp/output" --states "$tmp/states"
+      - name: Requalify the original stencil and continue the same local event test
+        run: |
+          set -euo pipefail
+          tmp="$TMP_REPAIR"
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" \
+            --case H150 --level P-F24-L24x32 --mode fold --label "$LABEL" --out "$tmp/output" --states "$tmp/states" -- \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$CONTROLLER" python "$FROZEN/scripts/amplitude_exact_axes_bridge_c813950b.py" \
+            --frozen "$FROZEN" --cache "$tmp/cache" --parameters "$FROZEN/parameters/amplitude_batch_c813950b.json" \
+            --expected-receipt "$REFERENCE" --donor "$DONOR" --donor-sha256 024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a \
+            --witness-dir "$tmp/witness" -- "$FROZEN/scripts/repair_fold_stencil_c813950b.py" --archive "$tmp/source.zip" \
+            --parameters "$tmp/stencil-parameters.json" --cache "$tmp/cache" --out "$tmp/output" --states "$tmp/states" --minutes 270
+      - name: Publish the original and derived section receipts
+        if: ${{ always() && env.TMP_REPAIR != '' }}
+        run: |
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level P-F24-L24x32 --mode fold --label "$LABEL" --out "$TMP_REPAIR/output" --states "$TMP_REPAIR/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-60-resolved-stencil-c813950b-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/repair/output
+            ${{ runner.temp }}/repair/states
+            ${{ runner.temp }}/repair/witness
+          retention-days: 7

@@ -1,0 +1,182 @@
+{
+  "schema": "q151-terminal-stencil-repair-v1",
+  "source_numerical_commit": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "source_run": 47001639212,
+  "source_job": 143946515386,
+  "source_artifact_id": 15683467443,
+  "source_zip_sha256": "a4f8516017ca3bda1a1f987f5fbbe43a41ea30247e8bf6ebafce713d4f26b686",
+  "source_seed_sha256": "91a2be444e3c3b39b2dc1178922d14ab95ddc4e4cd468c18fa0fb9932dc8a8be",
+  "source_sections_sha256": "a311f3d96a216865cab216915a34be7b07d4a05362321a25af53a7760597b0f5",
+  "source_event_sha256": "c91c90f4da70b435d117b82060e26d275a49e7f7f0d875414b60bb1f50dcf5cb",
+  "source_section_count": 56,
+  "original_C_window_mm": [
+    6.7,
+    8.5
+  ],
+  "original_h_window_mm": [
+    0.01,
+    0.035
+  ],
+  "href_mm": 0.02500275056861249,
+  "alpha_deg": 60,
+  "size": "H150",
+  "mesh": {
+    "name": "P-F24-L24x32",
+    "order": 2,
+    "n_meridian": 24,
+    "n_angular": 32,
+    "quad": 4,
+    "source_stride": 4,
+    "family_order": 24,
+    "frame": "polar_caps",
+    "gauge_n_angle": 1024,
+    "control_n_angle": 1024
+  },
+  "common_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "common_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "strict_stencil_dual_max": 1e-9,
+  "source_failed_comparison": [
+    0.0000019248710331468923,
+    0.02548651675428756,
+    0.010104294985797251
+  ],
+  "source_status": "candidate_directional_jacobian_or_equilibrated_difference_unresolved",
+  "style": "Requalify two saved states and retain the observed seven more accurate stencil states. Use the same positive controls for the original two-sided radial event verification.",
+  "stencil": [
+    {
+      "name": "center",
+      "source_index": 47,
+      "C_mm": 7.572279303549857,
+      "h_mm": 0.01966366572821005,
+      "state": {
+        "file": "section_047.npy",
+        "sha256": "e8473660d31205384105b567e1b60161f50d8cb028d954a39761734c0f7f51e9",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013949063054619663,
+      "measured_native_dual": 4.681559812163162e-7,
+      "measured_compact_dual": 4.6814972272012646e-7,
+      "action": "repolish"
+    },
+    {
+      "name": "C_minus",
+      "source_index": 48,
+      "C_mm": 7.568679303549858,
+      "h_mm": 0.01966366572821005,
+      "state": {
+        "file": "section_048.npy",
+        "sha256": "f37ffee3c13be747c9f6fbe336c08e72276e67d248ef3647e1aeb14031580bd5",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013949063054619663,
+      "measured_native_dual": 2.5991708043284246e-10,
+      "measured_compact_dual": 2.6085181181416754e-10,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "C_plus",
+      "source_index": 49,
+      "C_mm": 7.575879303549857,
+      "h_mm": 0.01966366572821005,
+      "state": {
+        "file": "section_049.npy",
+        "sha256": "60520f3ed0f786a51a803531cee8102e1b13860295a70b15b830936bb6c54ce5",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013949063054619663,
+      "measured_native_dual": 2.7523542547698684e-10,
+      "measured_compact_dual": 2.762626079043822e-10,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "h_minus",
+      "source_index": 50,
+      "C_mm": 7.572279303549857,
+      "h_mm": 0.01961366572821005,
+      "state": {
+        "file": "section_050.npy",
+        "sha256": "8a44184f62cde921258f4ff1133a129b51715e60afb0dfe4d109572991446e23",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013895893192234203,
+      "measured_native_dual": 7.824196713193162e-10,
+      "measured_compact_dual": 7.822682484645233e-10,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "h_plus",
+      "source_index": 51,
+      "C_mm": 7.572279303549857,
+      "h_mm": 0.019713665728210053,
+      "state": {
+        "file": "section_051.npy",
+        "sha256": "23d28c516c88f292450395f88cc2addfd45aaf274d159ed2776fa17292ba2618",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.000001400230055917322,
+      "measured_native_dual": 5.236454587066083e-10,
+      "measured_compact_dual": 5.236769876881739e-10,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "C_minus_half",
+      "source_index": 52,
+      "C_mm": 7.570479303549857,
+      "h_mm": 0.01966366572821005,
+      "state": {
+        "file": "section_052.npy",
+        "sha256": "6bf68f12c2810c623f752bd378618b4e1d72fffb00e15b9e5a40e491ccbcf25d",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013949063054619663,
+      "measured_native_dual": 6.578133690934355e-11,
+      "measured_compact_dual": 6.610694715767248e-11,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "C_plus_half",
+      "source_index": 53,
+      "C_mm": 7.5740793035498575,
+      "h_mm": 0.01966366572821005,
+      "state": {
+        "file": "section_053.npy",
+        "sha256": "3feb9d2b20983b69b40176b7f1a28e4e15a7a5164b97a77db8cebe949785737e",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013949063054619663,
+      "measured_native_dual": 6.584665139128746e-11,
+      "measured_compact_dual": 6.617256520264106e-11,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "h_minus_half",
+      "source_index": 54,
+      "C_mm": 7.572279303549857,
+      "h_mm": 0.01963866572821005,
+      "state": {
+        "file": "section_054.npy",
+        "sha256": "d601fe51e2f41bbd9563af1905028fa5c61d837b9b4060d207ecbdd938a8ac61",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013922469662778417,
+      "measured_native_dual": 4.4706556091591244e-10,
+      "measured_compact_dual": 4.469513470907026e-10,
+      "action": "retain_by_measured_duals"
+    },
+    {
+      "name": "h_plus_half",
+      "source_index": 55,
+      "C_mm": 7.572279303549857,
+      "h_mm": 0.019688665728210052,
+      "state": {
+        "file": "section_055.npy",
+        "sha256": "e8473660d31205384105b567e1b60161f50d8cb028d954a39761734c0f7f51e9",
+        "coefficients": 2254
+      },
+      "original_stopping_tolerance": 0.0000013975673356997805,
+      "measured_native_dual": 8.413570679094361e-7,
+      "measured_compact_dual": 8.413455987831626e-7,
+      "action": "repolish"
+    }
+  ]
+}
