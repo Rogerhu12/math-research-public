@@ -1,0 +1,197 @@
+{
+  "parent": {
+    "producer": "47110704060/1/fold-source-a90-actual-K49-to-K65-G3-G5/15730061081/b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+    "receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+    "document_sha256": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56",
+    "rule_pair_sha256": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d",
+    "state_member": "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz",
+    "npz_sha256": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+    "x_sha256": "20e1a132bbcf0341e8281ad865f7c83046b77aeb3dbdb58442aa1cb6bfe2e25e",
+    "K": 65,
+    "order": 5,
+    "h_mm": 0.014742302733978568,
+    "C_mm": 8.364759635903773
+  },
+  "source_proof": {
+    "run": "47110704060",
+    "attempt": "1",
+    "case": "fold-source-a90-actual-K49-to-K65-G3-G5",
+    "artifact": "15730061081",
+    "ZIP_SHA256": "b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+    "receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+    "members": {
+      "G5/progress.json": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56",
+      "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+      "rule_pair.json": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d",
+      "G5/states/blocks/full_section/index.json": "a53eaab5bd8919a8be0b946a8d1b171b4e00123aabe4238a49eb32b684e0d19d",
+      "G5/states/blocks/full_section/036de696e6862b87da501237a78276b60eb9a3505447fded001b85ea693e028e.npz": "036de696e6862b87da501237a78276b60eb9a3505447fded001b85ea693e028e",
+      "G5/states/blocks/full_section/05736e9ab8c5cfa3111c5a1009cdbd75171332242a22106bef0f477134b5f251.npz": "05736e9ab8c5cfa3111c5a1009cdbd75171332242a22106bef0f477134b5f251",
+      "G5/states/blocks/full_section/075807d73af4c62ccedfe27276940d5ed5ef0cc19c0f6dfc50b193a3ba4306a9.npz": "075807d73af4c62ccedfe27276940d5ed5ef0cc19c0f6dfc50b193a3ba4306a9",
+      "G5/states/blocks/full_section/0834c9d745c2ab86753792115d5054020b0d648bc62f223eb97f0b716fd82c48.npz": "0834c9d745c2ab86753792115d5054020b0d648bc62f223eb97f0b716fd82c48",
+      "G5/states/blocks/full_section/092e258be521b0744bcbe0c7f4f3d49fefbb4afe36ceb7767d9a1ac5f7359c31.npz": "092e258be521b0744bcbe0c7f4f3d49fefbb4afe36ceb7767d9a1ac5f7359c31",
+      "G5/states/blocks/full_section/0a5ea050f9964c5b63c69d12ba27d5cf612204e7265951f4584666832900a7c0.npz": "0a5ea050f9964c5b63c69d12ba27d5cf612204e7265951f4584666832900a7c0",
+      "G5/states/blocks/full_section/0d888b898c85ec61edd019770f24ad9c4aba357711956d0958330aec93c72cec.npz": "0d888b898c85ec61edd019770f24ad9c4aba357711956d0958330aec93c72cec",
+      "G5/states/blocks/full_section/0fcd817f7defff90f7b05776616d8540178dc43142a314d1eca9510fcf064fea.npz": "0fcd817f7defff90f7b05776616d8540178dc43142a314d1eca9510fcf064fea",
+      "G5/states/blocks/full_section/117429d0e2bbe1c570a24bf8df4591cc9d1d87e8cd2ac57e8d0b75cfd2b119d6.npz": "117429d0e2bbe1c570a24bf8df4591cc9d1d87e8cd2ac57e8d0b75cfd2b119d6",
+      "G5/states/blocks/full_section/11f5bcdddc72a4e257251e0a1443acd4a1d54478d6627dedd4eb3e7c98b9377c.npz": "11f5bcdddc72a4e257251e0a1443acd4a1d54478d6627dedd4eb3e7c98b9377c",
+      "G5/states/blocks/full_section/1328c8c585857a572fc78c7ef5b40f0d9754b0ef46ffba7fc4acf6700474d698.npz": "1328c8c585857a572fc78c7ef5b40f0d9754b0ef46ffba7fc4acf6700474d698",
+      "G5/states/blocks/full_section/1431d74f596fa8e696a083054ba4a801a7542291b4f92254a3611ba6c0bd6868.npz": "1431d74f596fa8e696a083054ba4a801a7542291b4f92254a3611ba6c0bd6868",
+      "G5/states/blocks/full_section/1648fc0c4bae67d7340a2d1712f77b4fa283a309d2e7e8819b15a091dfd48de6.npz": "1648fc0c4bae67d7340a2d1712f77b4fa283a309d2e7e8819b15a091dfd48de6",
+      "G5/states/blocks/full_section/17b43d0ac377296624078342a411d69ea49d0eb087d76622f30038b083fa675b.npz": "17b43d0ac377296624078342a411d69ea49d0eb087d76622f30038b083fa675b",
+      "G5/states/blocks/full_section/1dfe2a20ee3b8f2ce252380d2d3d9867ea659804b56dfd3923765b6c63c3f39b.npz": "1dfe2a20ee3b8f2ce252380d2d3d9867ea659804b56dfd3923765b6c63c3f39b",
+      "G5/states/blocks/full_section/25ca1aebd63a77013a687267bf212196a7257d252d7c44d31d4f3f14bc37c41e.npz": "25ca1aebd63a77013a687267bf212196a7257d252d7c44d31d4f3f14bc37c41e",
+      "G5/states/blocks/full_section/2f146a6c535164fd993bc7d5456a86b405d85000eb15bea1f04c4193adb24303.npz": "2f146a6c535164fd993bc7d5456a86b405d85000eb15bea1f04c4193adb24303",
+      "G5/states/blocks/full_section/37e4803f2ea0ff4f97370ab8e4b387bce80fac11c78169962caa1cb4c2866a63.npz": "37e4803f2ea0ff4f97370ab8e4b387bce80fac11c78169962caa1cb4c2866a63",
+      "G5/states/blocks/full_section/381bab1a10a2ac05ec05fb53a10dfb5a076ff44a79936e634e1f5de5eeed2925.npz": "381bab1a10a2ac05ec05fb53a10dfb5a076ff44a79936e634e1f5de5eeed2925",
+      "G5/states/blocks/full_section/3a9a666b90bcc78c234018fa6d38ba3adcd326d9ff85054c7f0d58ae2a97f918.npz": "3a9a666b90bcc78c234018fa6d38ba3adcd326d9ff85054c7f0d58ae2a97f918",
+      "G5/states/blocks/full_section/464b8b67bcd378220827766bf34ba20e3d34da64326f84d1ae44ffa9e73542ff.npz": "464b8b67bcd378220827766bf34ba20e3d34da64326f84d1ae44ffa9e73542ff",
+      "G5/states/blocks/full_section/474985242161856417ac086202a6b4252a5cef414546d8a8dd54719c8c12b1fd.npz": "474985242161856417ac086202a6b4252a5cef414546d8a8dd54719c8c12b1fd",
+      "G5/states/blocks/full_section/4be66aaa8944be2726a8304a6d8e63bbb0cda9d35aefede9afd22006977d53c1.npz": "4be66aaa8944be2726a8304a6d8e63bbb0cda9d35aefede9afd22006977d53c1",
+      "G5/states/blocks/full_section/51a41729a68ac64686d04a31e925d738c4b50d68649bd58a35177a8b3c1aaa59.npz": "51a41729a68ac64686d04a31e925d738c4b50d68649bd58a35177a8b3c1aaa59",
+      "G5/states/blocks/full_section/5337b5c74960f5e3aeb613a85623906a9a135ad55b3499c7fccb329bcd99b1f1.npz": "5337b5c74960f5e3aeb613a85623906a9a135ad55b3499c7fccb329bcd99b1f1",
+      "G5/states/blocks/full_section/54863b0079d89bc5058e2a48f92cb6bf726bc0515e88977b512e286a72e41072.npz": "54863b0079d89bc5058e2a48f92cb6bf726bc0515e88977b512e286a72e41072",
+      "G5/states/blocks/full_section/57474d9881473a30a175baebc3ab3e8383f85e40a506f79e548b078b2e09bf75.npz": "57474d9881473a30a175baebc3ab3e8383f85e40a506f79e548b078b2e09bf75",
+      "G5/states/blocks/full_section/583af279b94e2250dbdcde4d2d0b15e25bd606f055349c2c5b59d36f440a5556.npz": "583af279b94e2250dbdcde4d2d0b15e25bd606f055349c2c5b59d36f440a5556",
+      "G5/states/blocks/full_section/61e3cc567d7e2086d004daed7b043cdb42c68a071b9cb05aa97b40487f087f7d.npz": "61e3cc567d7e2086d004daed7b043cdb42c68a071b9cb05aa97b40487f087f7d",
+      "G5/states/blocks/full_section/760e648059aab01eeb9d54ea74bf464f207b3226cb67b7b20e71bbad77774dac.npz": "760e648059aab01eeb9d54ea74bf464f207b3226cb67b7b20e71bbad77774dac",
+      "G5/states/blocks/full_section/848deff598f1996907c753bf521b4edcd92a2996117168ffedac4bd17fb4f9d5.npz": "848deff598f1996907c753bf521b4edcd92a2996117168ffedac4bd17fb4f9d5",
+      "G5/states/blocks/full_section/84d9a8860539c3ec755553b803491db4c38ebcab8c3c27871725e5ba9dd3f182.npz": "84d9a8860539c3ec755553b803491db4c38ebcab8c3c27871725e5ba9dd3f182",
+      "G5/states/blocks/full_section/86d02f3798974bf131e74a9e60fb35627efc64d2f0db1a629af4a17eecdd67b6.npz": "86d02f3798974bf131e74a9e60fb35627efc64d2f0db1a629af4a17eecdd67b6",
+      "G5/states/blocks/full_section/8c81934edb27941423c2e55ad689dfcab6de6752248ec619e303a67e4c7dbd1d.npz": "8c81934edb27941423c2e55ad689dfcab6de6752248ec619e303a67e4c7dbd1d",
+      "G5/states/blocks/full_section/8da425488176dd8137d68771ef01c0fb1ac7556252733cd0c5b34be3fa6fca4f.npz": "8da425488176dd8137d68771ef01c0fb1ac7556252733cd0c5b34be3fa6fca4f",
+      "G5/states/blocks/full_section/8f97eef1c9572eeab1f457ddf37fbf88e91dd1328ee83f43f25a2f08614a5a77.npz": "8f97eef1c9572eeab1f457ddf37fbf88e91dd1328ee83f43f25a2f08614a5a77",
+      "G5/states/blocks/full_section/91fd8ac3dca30e2c89ff7104d7b450b46a1b4120915390ddff2485c4d36ca5fd.npz": "91fd8ac3dca30e2c89ff7104d7b450b46a1b4120915390ddff2485c4d36ca5fd",
+      "G5/states/blocks/full_section/929bedfc4c45241d66556c326d1baeb470dc990785ca60fcdc3ae32780b069db.npz": "929bedfc4c45241d66556c326d1baeb470dc990785ca60fcdc3ae32780b069db",
+      "G5/states/blocks/full_section/93352b314f9b653ca33c4ab935f991ff3efc81703355677544662afb8d527700.npz": "93352b314f9b653ca33c4ab935f991ff3efc81703355677544662afb8d527700",
+      "G5/states/blocks/full_section/97a18c0a5a1751de11b8601ec21f4d965a331c11494b742c52ecb218b102b15a.npz": "97a18c0a5a1751de11b8601ec21f4d965a331c11494b742c52ecb218b102b15a",
+      "G5/states/blocks/full_section/9e452be67c5a9284515a2eba089454485bbcdd0c1a46799f167d911ef3282d63.npz": "9e452be67c5a9284515a2eba089454485bbcdd0c1a46799f167d911ef3282d63",
+      "G5/states/blocks/full_section/a15994e4c8795c445ed77caa53034fed294732a64a95df8651f5d1bc997ac4c2.npz": "a15994e4c8795c445ed77caa53034fed294732a64a95df8651f5d1bc997ac4c2",
+      "G5/states/blocks/full_section/a7a352709e4814394d51cc62f0b07eb5b3ce466d9c228ea08c42ef676090b8f7.npz": "a7a352709e4814394d51cc62f0b07eb5b3ce466d9c228ea08c42ef676090b8f7",
+      "G5/states/blocks/full_section/a866bc091b4af5b5a2f5da105dc675e5d9b8ba8d79611128a5561257a6c2ec67.npz": "a866bc091b4af5b5a2f5da105dc675e5d9b8ba8d79611128a5561257a6c2ec67",
+      "G5/states/blocks/full_section/ae6fe7fe67f5675b6ffcb8e00fd5621775de9510d8aa3682dd7cd61a8dfe33cf.npz": "ae6fe7fe67f5675b6ffcb8e00fd5621775de9510d8aa3682dd7cd61a8dfe33cf",
+      "G5/states/blocks/full_section/b1265965bf2e6e9988e6768f65a94bfa62a1bc8bae93368defb47bb9a275b73f.npz": "b1265965bf2e6e9988e6768f65a94bfa62a1bc8bae93368defb47bb9a275b73f",
+      "G5/states/blocks/full_section/b12eccc182d76c03cc32b833626a863a675f6798060730720860df3136a0328e.npz": "b12eccc182d76c03cc32b833626a863a675f6798060730720860df3136a0328e",
+      "G5/states/blocks/full_section/b2dcb0751e619bc24d2208e64af64856033a3f2b71e564428557630972fa9794.npz": "b2dcb0751e619bc24d2208e64af64856033a3f2b71e564428557630972fa9794",
+      "G5/states/blocks/full_section/b482002f7fd37bf5833a238d3719a3b366c947fd484d77dbc26395a9e115914c.npz": "b482002f7fd37bf5833a238d3719a3b366c947fd484d77dbc26395a9e115914c",
+      "G5/states/blocks/full_section/b5e4e819937a74323f0e6107fd20ea5d6875ed7640a638ef1be7df73586a5c16.npz": "b5e4e819937a74323f0e6107fd20ea5d6875ed7640a638ef1be7df73586a5c16",
+      "G5/states/blocks/full_section/b9e3446cdfacdaea8eea25d4b59861d2513eb63804bd4f2766803f72473ffd42.npz": "b9e3446cdfacdaea8eea25d4b59861d2513eb63804bd4f2766803f72473ffd42",
+      "G5/states/blocks/full_section/c6406cc24130aa72a2c720349e940b7dbb6e087540e64dda1bc13af8d677c2db.npz": "c6406cc24130aa72a2c720349e940b7dbb6e087540e64dda1bc13af8d677c2db",
+      "G5/states/blocks/full_section/c8edf137ec7e3eaee84f7e1e79d8add9d8d897b7206a1291e7415e2595fd3fb9.npz": "c8edf137ec7e3eaee84f7e1e79d8add9d8d897b7206a1291e7415e2595fd3fb9",
+      "G5/states/blocks/full_section/c95aad6fba2310ccbc47440483d5e7cedf1d48d77ff80501a291db19af564ede.npz": "c95aad6fba2310ccbc47440483d5e7cedf1d48d77ff80501a291db19af564ede",
+      "G5/states/blocks/full_section/c9a2dedccbaea951c47762441b4a42e2e8be6c68fee117b9f37878338e74541e.npz": "c9a2dedccbaea951c47762441b4a42e2e8be6c68fee117b9f37878338e74541e",
+      "G5/states/blocks/full_section/ce4fc8eabaea1cf6b95f1dc0b0559297fea64cb318724e14dcdf96d047d474a3.npz": "ce4fc8eabaea1cf6b95f1dc0b0559297fea64cb318724e14dcdf96d047d474a3",
+      "G5/states/blocks/full_section/d0416264f604c0b2aa90d0272231684375ffd191c272f2153a64e308d6d4a66d.npz": "d0416264f604c0b2aa90d0272231684375ffd191c272f2153a64e308d6d4a66d",
+      "G5/states/blocks/full_section/d1f20c3988c9f76631487c64d836a58dbd8f97720cd717eac1274e36113ce6c0.npz": "d1f20c3988c9f76631487c64d836a58dbd8f97720cd717eac1274e36113ce6c0",
+      "G5/states/blocks/full_section/dc359a8357437876e139389166a2a6bebd62e613aa8e87dd2fbb7377a1bf28f1.npz": "dc359a8357437876e139389166a2a6bebd62e613aa8e87dd2fbb7377a1bf28f1",
+      "G5/states/blocks/full_section/dd92899e1d738d7bebd0771cbce8346d39ab298610047781018348b1b51d0c35.npz": "dd92899e1d738d7bebd0771cbce8346d39ab298610047781018348b1b51d0c35",
+      "G5/states/blocks/full_section/ddd35ad8b531c46f7a5d73e66d976b9a3c30608b57266821b18bc72b59b72f97.npz": "ddd35ad8b531c46f7a5d73e66d976b9a3c30608b57266821b18bc72b59b72f97",
+      "G5/states/blocks/full_section/de633631b41b9bec23586046c93792e31e442e1603c6f97febf2a4edcf29ed90.npz": "de633631b41b9bec23586046c93792e31e442e1603c6f97febf2a4edcf29ed90",
+      "G5/states/blocks/full_section/de7fa5424e0a3b77100d645aebc4f59d74bbb2f68737236e5a279a1a1fed0c17.npz": "de7fa5424e0a3b77100d645aebc4f59d74bbb2f68737236e5a279a1a1fed0c17",
+      "G5/states/blocks/full_section/def5ecacad318850a8d2aa0865500cc1d70239e935c69ba5019c253d8d85860b.npz": "def5ecacad318850a8d2aa0865500cc1d70239e935c69ba5019c253d8d85860b",
+      "G5/states/blocks/full_section/e0de9464f1d8d860b75a4d21facd088b24f8a2e0dcf1b950a09ffaa28544c269.npz": "e0de9464f1d8d860b75a4d21facd088b24f8a2e0dcf1b950a09ffaa28544c269",
+      "G5/states/blocks/full_section/e42beacee7a8dc3300b4e3c1fa267e775f2f622b63e92c09e23949964f932f71.npz": "e42beacee7a8dc3300b4e3c1fa267e775f2f622b63e92c09e23949964f932f71",
+      "G5/states/blocks/full_section/e6733f0b8458f139959621cec71923188c700ade3ee4c6f3df66db03521e380a.npz": "e6733f0b8458f139959621cec71923188c700ade3ee4c6f3df66db03521e380a",
+      "G5/states/blocks/full_section/ebaa2e20cc37a25761ec179b89adcce53b978e777c1fa1a6db5693c0d9b06615.npz": "ebaa2e20cc37a25761ec179b89adcce53b978e777c1fa1a6db5693c0d9b06615",
+      "G5/states/blocks/full_section/eeafb56e76583feccecd39e75d712030765d60e842c9fb453de9912a18206a2c.npz": "eeafb56e76583feccecd39e75d712030765d60e842c9fb453de9912a18206a2c",
+      "G5/states/blocks/full_section/f09c7d3a8d8dbd0df5761e2e9e90bb043b9b62cdffe94d9549582b94ee67f1b4.npz": "f09c7d3a8d8dbd0df5761e2e9e90bb043b9b62cdffe94d9549582b94ee67f1b4",
+      "G5/states/blocks/full_section/fa7d1ef0c5f0ebf710b35db68108e5286a9a9c91b133d2716178db3ca7e31a8a.npz": "fa7d1ef0c5f0ebf710b35db68108e5286a9a9c91b133d2716178db3ca7e31a8a",
+      "G5/states/blocks/full_section/fadc9238936e86e3fd05578477d439b4cc0af360426fc39576b9995bfa61e0dc.npz": "fadc9238936e86e3fd05578477d439b4cc0af360426fc39576b9995bfa61e0dc",
+      "G5/states/blocks/full_section/fcb2681e6f3a8b49bc3ff21a4bd4e6cc8706a1924d9866cf9a7935e84a692dfd.npz": "fcb2681e6f3a8b49bc3ff21a4bd4e6cc8706a1924d9866cf9a7935e84a692dfd"
+    }
+  },
+  "complete_blocks": 556,
+  "physical_dimension": 2160,
+  "reduced_dimension": 2152,
+  "matrix_sha256": "eddae24bc4cd31360d0f13bc9b7ec5122b517a53c3719c5de6ef45cef4e09e16",
+  "radial_direction_sha256": "9679090be0a39d8f5cb038a6728fda88ca2772d49733e1bd53abe818e22ed9c5",
+  "wall_direction_sha256": "158c8b172dcdca0599e2d9d03b1c0cc3d53efb9e574b97e952e13858ece3cf72",
+  "full_H_reassembled": false,
+  "new_equilibrium": false,
+  "replayed_observables": {
+    "energy_J": {
+      "value": 2.4505351955217638e-06,
+      "stored": 2.4505351955217638e-06,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 2.450535195521764e-13
+    },
+    "membrane_J": {
+      "value": 1.1865623775399441e-07,
+      "stored": 1.1865623775399441e-07,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 1.186562377539944e-14
+    },
+    "bending_J": {
+      "value": 2.3318789577677696e-06,
+      "stored": 2.3318789577677696e-06,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 2.3318789577677697e-13
+    },
+    "mid_abs": {
+      "value": 8.272058877956264e-05,
+      "stored": 8.272058877956264e-05,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 8.272058877956264e-12
+    },
+    "exterior_abs": {
+      "value": 0.00024297725165430434,
+      "stored": 0.00024297725165430434,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 2.4297725165430434e-11
+    },
+    "interior_abs": {
+      "value": 0.0002508032620557576,
+      "stored": 0.0002508032620557576,
+      "absolute_difference": 0.0,
+      "allowed_replay_difference": 2.508032620557576e-11
+    },
+    "projected_inf": {
+      "value": 3.38704678054873e-10,
+      "stored": 3.387046780522507e-10,
+      "absolute_difference": 2.6223176381579514e-21,
+      "allowed_replay_difference": 1e-09
+    },
+    "force_N": {
+      "value": 1.4656342127215741e-09,
+      "stored": 1.4656342127192195e-09,
+      "absolute_difference": 2.3545696136321933e-21,
+      "allowed_replay_difference": 1e-09
+    },
+    "relaxed_radial_force_N": {
+      "value": 6.582023581308928e-11,
+      "stored": 6.582023581305567e-11,
+      "absolute_difference": 3.360421238496675e-23,
+      "allowed_replay_difference": 1e-09
+    },
+    "k_N_per_mm": {
+      "value": 1.1796557385265905e-10,
+      "stored": 1.1797005335475197e-10,
+      "absolute_difference": 4.4795020929261974e-15,
+      "allowed_replay_difference": 1e-09
+    },
+    "dr_dh_N_per_mm": {
+      "value": 0.03653876327737471,
+      "stored": 0.03653876327741374,
+      "absolute_difference": 3.903127820947816e-14,
+      "allowed_replay_difference": 3.6538763277413736e-09
+    },
+    "fixed_section_lambda_min": {
+      "value": 0.0020681429014946344,
+      "stored": 0.0020681429014938646,
+      "absolute_difference": 7.697835424647081e-16,
+      "allowed_replay_difference": 2.0681429014938646e-10
+    },
+    "fixed_section_lambda_max": {
+      "value": 186.03906632468141,
+      "stored": 186.0390663155994,
+      "absolute_difference": 9.082015139938449e-09,
+      "allowed_replay_difference": 1.860390663155994e-05
+    }
+  },
+  "original_reference_K": 65,
+  "original_reference_h_mm": 0.024,
+  "radial_tangent_C_S": [
+    0.9999999999999984,
+    1.2486286043727083e-16
+  ],
+  "fixed_section_tangent_residual": 2.2272721861282818e-13
+}
