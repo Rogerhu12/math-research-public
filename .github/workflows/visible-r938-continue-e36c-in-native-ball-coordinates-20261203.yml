@@ -1,0 +1,170 @@
+name: Continue four measured cap displacements in regular native ball coordinates
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-continue-e36c-in-native-ball-coordinates-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/continue-e36c-with-uniform-native-ball-room-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/continue-e36c-with-uniform-native-ball-room-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_e36c_sphere_in_regular_native_ball_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_hard_ball_wide_sphere_in_the_entire_Cartesian_position_space.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_actual_hard_diameter_sphere_on_ordered_heights_and_registered_spatial_shells.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enforce_a_whole_sphere_diameter_by_a_physical_radial_map_and_fit_its_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r938_balance_the_six_actual_Cartesian_ball_proposals_with_real_phase_and_curvature_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_continuous_origin_ball_of_a_registered_Cartesian_Hermite_Fourier_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_free_polar_cap_with_a_whole_origin_ball_and_physical_thickness.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_sparse_full_Cartesian_metric_and_polar_shape_of_the_actual_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_the_two_real_axis_peaks_and_take_one_clamped_physical_Hermite_step.py
+            /topics/visible-flex-new-mechanism/computations/continue-e36c-with-uniform-native-ball-room-20261203.json
+      - name: Match the official complete-position artifact digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          for name in ('parent','previous','cuts','hard','flow','ball'):
+              p=cfg[name];m=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}"]))
+              assert m['id']==p['artifact'] and m['workflow_run']['id']==p['run'] and not m['expired']
+              assert m['size_in_bytes']==p['archive_bytes'] and m['digest']=='sha256:'+p['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: clamped-physical-wide-and-free-carts-47062752065-1
+          path: parent
+          run-id: 47062752065
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: sparse-global-Cartesian-polar-wide-cap-47083452041-1
+          path: normal
+          run-id: 47083452041
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: six-paid-wide-cap-physical-cuts-47092574678-1
+          path: cuts
+          run-id: 47092574678
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: hard-radial-physical-wide-cap-47096316259-1
+          path: hard
+          run-id: 47096316259
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: ordered-heights-true-shells-wide-cap-47099167784-1
+          path: flow
+          run-id: 47099167784
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: full-ball-Cartesian-whole-cap-47101084032-1
+          path: ball
+          run-id: 47101084032
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the same fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Fit the complete Cartesian sphere with an exact global diameter budget
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,time,subprocess
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);config=base/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          for p,sha,digest in cfg['sources']:
+              raw=(base/p).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha and hashlib.sha256(raw).hexdigest()==digest
+              compile(raw,str(base/p),'exec')
+          out=Path('readings');out.mkdir()
+          tick=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(base/cfg['source_path']),'--config',str(config),'--parent','parent','--normal','normal','--cuts','cuts','--hard','hard','--flow','flow','--ball','ball','--out',str(out)])
+          report=dict(outer_actual_subprocess_ns=time.perf_counter_ns()-tick,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+              source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),returncode=code)
+          if (out/'summary.json').is_file():
+              raw=(out/'summary.json').read_bytes();s=json.loads(raw)
+              def item(v):
+                  fields=('common','phase','focal','k','chord','flow','free_flow','fixed_flow','flow_tag','D_lower','D_mathematical_upper','min_area','r','worst_k','worst_common','pole','pk','file','change_from_e36c','sample_contact','sampled_min_h','certified_global_h')
+                  return {k:v[k] for k in fields if k in v}
+              def step(q):
+                  return dict(index=q['index'],accepted=q.get('accepted'),score_before=q['score_before'],score_after=q.get('score_after'),
+                      lin=q['linearization'],proposal=q.get('proposal'),central=q.get('central'),sparse_six_error=q.get('sparse_six_error'),
+                      trials=[{k:s[k] for k in ('f','score','error','eta','room','max_physical_six','minimum_sampled_h') if k in s} for s in q['trials']])
+              report.update(status=s['status'],error=s.get('error'),traceback=s.get('traceback'),contained_ns=s['contained_ns'],
+                  state=s.get('state'),r=s.get('r'),axial_lambda=s.get('axial_lambda'),global_room=s.get('certified_global_room'),initial_room=s.get('initial_room'),old_fits=s['old_fits'],old_PDE=s['old_PDE'],
+                  working=s.get('working_sites'),n=s.get('basis_variables'),initial=[item(v) for v in s.get('initial',[])],
+                  accepted=s.get('accepted'),steps=[step(q) for q in s['steps']],held=[item(z) for z in s['held']],
+                  independent_positions=s.get('independent_position_derivatives'),D_upper=s.get('D_upper'),
+                  summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest())
+          (out/'receipt.json').write_text(json.dumps(report,allow_nan=False)+'\n')
+          print('REGULAR_NATIVE_BALL_WIDE_SPHERE '+json.dumps(report,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - name: Download the existing independent J12 collar receipt
+        if: always()
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: 15717090411
+          path: existing-J12-collar
+          run-id: 47102913066
+          github-token: ${{ github.token }}
+      - name: Read only the saved inlet and four directed collar records
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          p=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/15717090411"]))
+          assert p['id']==15717090411 and p['workflow_run']['id']==47102913066
+          assert p['size_in_bytes']==3710531 and p['digest']=='sha256:bd5dae98f625e5ba54dd8f35b2f1855d72a7ed4184e456b57b16a048d9041476'
+          base=Path('existing-J12-collar')
+          def read(name,size,sha):
+              assert Path(name).name==name
+              (path,)=base.rglob(name)
+              data=path.read_bytes()
+              assert len(data)==size and hashlib.sha256(data).hexdigest()==sha
+              return data
+          d=json.loads(read('summary.json',2531,'bfcc46bea6253b2f0ad7d8789e9846402bc54641079bd419e4d0a59a75657659'))
+          rec=d['directed_cells'];rows=read(rec['name'],rec['bytes'],rec['sha256']).decode().splitlines()
+          print('RETURNED_COLLAR_INLET',json.dumps(d['inlet']),json.dumps(rec),flush=True)
+          for i in sorted({0,1,len(rows)//2,len(rows)-1}):
+              print('RETURNED_COLLAR_RAW',i,rows[i],flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: regular-native-ball-wide-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: readings/
+          if-no-files-found: warn
+          retention-days: 7
