@@ -252,3 +252,8 @@
 ### 完整扩张盘法管可由真实 rim 法向条带控制
 
 [真实边界条带判据](results/R938-injectivity-of-the-rim-normal-strip-controls-all-signed-parallels-of-the-expanding-disk.md)：已有整盘同中心正支持下，若每个有符号偏移的 rim 是一次经度图，且 rim 的正常柱单射，则整个闭盘×偏移区间单射。固定经度曲线的 Jordan 最高点定序覆盖纬高反复转向和不连通可达集。rim 曲率 `<2.503/P` 已控制所有短弦；远 rim 对只需证真实有序法弦商>.30P（或距离>.60P），无需全盘点对×双offset。实际闭桥跨件和全闭族仍另核。
+
+
+### 任意非负极盘末层的唯一真实射击参数与显式括区间
+
+[完整射击定理](results/R938-a-unique-positive-shoot-and-explicit-brackets-for-every-expanding-harmonic-polar-rim.md)以 `x=−s w_s,J=s²sinhw` 的合作系统证明固定τ≥0时 `b(W,τ)` 严格递增；Pohozaev给0<b<4，并对每个目标B∈(0,4)给有限显式严格上下括。因此任意P>0、−1<V<1、τ≥0在指定k=2族有唯一W，不必任意截一条近似盘代替真末斜率。正τ给逆根条件数下界；V<0浅盘不自动继承V≥0的共同中心>.305P估计。
