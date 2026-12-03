@@ -2,13 +2,15 @@
 
 ## 新增结论
 
+- [R289](results/R289-common-lobatto-quintic-original-full-half-returns.md)：同一高层共同方向全/半步原双方真实返回，716全步肩位置峰5.743187e−11、帽外7.056414e−14；帽外DN/平均旋转反升及角导预测偏差完整保留。残余法向主要>96原模，自己的全域肩与双桥仍待。
+
 - [R288](results/R288-posterior-cartesian-frame-support-and-radius.md)：完整Cartesian位置/正交帧12分子及有号真赤道初值球，后验无指数位置/帧误差控制实际曲面的半径与支持函数；384精确等式/单位圆/非恒warp缩步核验，原整肩空间证待执行。
 
 - [R287](results/R287-the-bf82-continuous-cap-and-its-own-spatial-bridges.md)：bf82自己的全626环、90领、真Frenet端、全空间双桥、深模板及四标齐全；整张C²嵌入帽metric<6.980715e−10、support>1.1823950898、radius<1.277921970、标后K<3.3264，不代整个闭族。
 
 - [R283](results/R283-original-lobatto-full-cartesian-response.md)：bf82自身L48/290完整72列原Lobatto stage/dense及1024射线六Cartesian jet响应实返，原线性内行≤4.771e−18；原字恢复与全部偏差明记，生成大阵仅工件。
 
-- [R285](results/R285-signed-full-cell-transport-for-the-same-5d3a-spatial-annulus.md)：同5d3a全626有号传播、一阶分母及自己的全空间双桥；整环<9.204583e−13、整帽<1.113341e−10，标后K<3.3264。同图界收紧不计新精化层，中心接口消费继续。
+- [R285](results/R285-signed-full-cell-transport-for-the-same-5d3a-spatial-annulus.md)：同5d3a全626有号传播、一阶分母及自己的全空间双桥；整环<9.204583e−13、中心化接口与新选宽桥后整帽<1.033764e−10，标后K<3.3264。同图界收紧与新桥分记，未计完整闭族精化。
 
 - [R284](results/R284-full-quintic-jacobian-at-the-new-common-input.md)：bf82自身完整78列五次原Jacobian及全Cartan六jet实际完成；基值原字守卫齐全，未投影残差与角二阶精化差照录，有限模型不冒连续导数证或接缝成功。
 
