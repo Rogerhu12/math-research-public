@@ -1,0 +1,91 @@
+name: Read the frozen complete oval maps and their true metric directions
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-read-two-actual-closed-oval-maps-and-latitude-diagnostics-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-read-two-actual-closed-oval-maps-and-latitude-diagnostics-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  resume:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 20
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-read-two-actual-closed-oval-maps-and-latitude-diagnostics-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_two_frozen_complete_oval_maps_and_their_latitude_geometry.py
+            /topics/visible-flex-new-mechanism/scripts/r938_a_genuine_oval_outlet_and_one_closed_cartesian_cap_on_a_shared_signed_metric.py
+            /topics/visible-flex-new-mechanism/computations/run-read-two-actual-closed-oval-maps-and-latitude-diagnostics-20261203.json
+      - name: Match the official parent artifact metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/actions/artifacts/15690963883" > parent-artifact.json
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())['parent']
+          meta=json.loads(Path('parent-artifact.json').read_bytes())
+          assert not meta['expired'] and meta['id']==cfg['artifact'] and meta['workflow_run']['id']==cfg['run']
+          assert meta['size_in_bytes']==cfg['archive_bytes'] and meta['digest']=='sha256:'+cfg['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: resumed-closed-oval-47048922707-1
+          path: incoming
+          run-id: 47048922707
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the fixed numerical dependencies
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Read both stored maps and locate the actual peak and curvature witness
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          for p,h,b in [(cfg['source_path'],cfg['source_sha256'],cfg['source_blob']),
+                        (cfg['core_source_path'],cfg['core_sha256'],cfg['core_blob'])]:
+              raw=(root/p).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==h and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==b
+          out=Path('post-oval-output');out.mkdir()
+          tick=time.perf_counter_ns()
+          status=subprocess.call([sys.executable,str(root/cfg['source_path']),'--config',str(config),'--parent','incoming','--out',str(out)])
+          receipt=dict(actual_entry_imports_and_output_ns=time.perf_counter_ns()-tick,source_commit=os.environ['GITHUB_SHA'],
+              source_sha256=cfg['source_sha256'],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),
+              run=os.environ['GITHUB_RUN_ID'],returncode=status,timing_scope='science subprocess and I/O, exclusive of setup; internal clock contained')
+          summary=out/'summary.json'
+          if summary.is_file():
+              raw=summary.read_bytes();d=json.loads(raw)
+              receipt.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  reported_internal_ns=d['elapsed_ns'],status=d['status'],error=d.get('error'),
+                  repeated_PDE=d['old_PDE_steps'],new_PDE=d['new_PDE_steps'],repeated_fits=d['old_fits'],new_fits=d['new_fits'],levels=d['levels'])
+          (out/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('FROZEN_LATITUDE_GEOMETRY '+json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(status)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: read-closed-oval-${{ github.run_id }}-${{ github.run_attempt }}
+          path: post-oval-output/
+          if-no-files-found: warn
+          retention-days: 7
