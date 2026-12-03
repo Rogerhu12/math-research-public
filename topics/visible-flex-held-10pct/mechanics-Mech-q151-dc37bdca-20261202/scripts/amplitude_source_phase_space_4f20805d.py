@@ -28,10 +28,12 @@ def inherited(a,tmp,doc,row,origin):
     case=r['original_inputs']
     old=r['levels'][-1]
     pair=r['adjacent_space_comparisons'][-1]
-    require(old['K']==a.K and old['M']==5 and old['radial_pass'] and v2.material_gates(old) and
-            pair and pair['to_K']==a.K and pair['six_and_relevant_pass'] and
-            (row['target_mm'] is not None or pair['phase_C_torque_S_force_all_2pct']),
-            'Parent lacks the required fixed-control radial and adjacent-K checks')
+    require(old['K']==a.K and old['M']==5 and old['radial_pass'] and v2.material_gates(old),
+            'Parent lacks the required source-rule stationarity and radial checks')
+    parent_K_qualified=bool(pair and pair['to_K']==a.K and pair['six_and_relevant_pass'] and
+            (row['target_mm'] is not None or pair['phase_C_torque_S_force_all_2pct']))
+    require(parent_K_qualified or a.parent_scope=='single-K-diagnostic',
+            'Parent lacks adjacent-K comparison; use explicit single-K diagnostic for conditional angular comparison')
     same=case['original']
     require(same['npz_sha256']==origin['npz_sha256'] and same['x_sha256']==origin['x_sha256']
             and case['h_mm']==doc['h_mm'] and case['scale']==doc['scale'] and
@@ -44,7 +46,7 @@ def inherited(a,tmp,doc,row,origin):
     folder,identity=spectrum.fetch_members(a,a.producer,[member],tmp)
     require(manifest['outputs'][member]['sha256']==old['checkpoint_sha256']==identity['members'][member],
             'Different parent coefficient file')
-    return old,nested.checked_x(folder/member,old['x_sha256'],old['contract_sha256']),case,proof
+    return old,nested.checked_x(folder/member,old['x_sha256'],old['contract_sha256']),case,proof,parent_K_qualified
 
 
 def transferred(old,new,row,x):
@@ -165,7 +167,7 @@ def resume(a,tmp,sig):
 
 def run(a,tmp):
     doc,row,_,_,origin=branches.inputs(a,tmp)
-    level,x,case,proof=inherited(a,tmp,doc,row,origin)
+    level,x,case,proof,parent_K_qualified=inherited(a,tmp,doc,row,origin)
     base=v1.FreeShell(a.cache,48,128,17,5,doc['h_mm'],angles=doc['raw_angles_deg'],
                       scale=doc['scale'],grid_dir=a.grid_dir)
     base._geom=v1.Q151Geometry.from_cache(a.cache)
@@ -180,7 +182,7 @@ def run(a,tmp):
             and abs(new.natural_C-case['C0_mm'])<=1e-9,'Original native material ring or source rules differ')
     y,T,transfer=transferred(old,new,row,x)
     sig=nested.signature(dict(source=proof,source_x=level['x_sha256'],plan=a.plan_sha,K=a.K,
-                  axis=a.axis,M=angular,spacing=spacing,embedding=transfer['full_embedding_sha256'],
+                  axis=a.axis,parent_scope=a.parent_scope,M=angular,spacing=spacing,embedding=transfer['full_embedding_sha256'],
                   script=v1.sha(Path(__file__)),rules=case['rules']))
     target=a.out/'angular_space.json'
     recovered=resume(a,tmp,sig)
@@ -188,6 +190,8 @@ def run(a,tmp):
         return
     result=dict(schema=SCHEMA,producer=proof,source_checkpoint_sha256=level['checkpoint_sha256'],
                 source_x_sha256=level['x_sha256'],contract_sha256=sig,axis=a.axis,K=a.K,previous_M=5,M=angular,
+                parent_scope=a.parent_scope,parent_adjacent_K_qualified=parent_K_qualified,
+                angular_comparison_conditional_on_K=not parent_K_qualified,
                 previous_snapshot_degrees=15.,new_snapshot_degrees=spacing,plan_sha256=a.plan_sha,
                 h_mm=doc['h_mm'],alpha_deg=row['degree'],prescribed_C_mm=row['target_mm'],ring_q=case['ring_q'],
                 exact_transfer=transfer,status='verifying_embedded_field',old_level=level)
@@ -255,6 +259,7 @@ def main():
     p.add_argument('--plan-sha',required=True)
     p.add_argument('--producer',required=True,help='Actual branch source run/attempt/case/artifact/SHA')
     p.add_argument('--K',required=True,type=int)
+    p.add_argument('--parent-scope',choices=('adjacent-K-checked','single-K-diagnostic'),default='adjacent-K-checked')
     p.add_argument('--axis',choices=('phase_snapshots','azimuthal_M'),default='phase_snapshots')
     p.add_argument('--archive',type=Path)
     p.add_argument('--resume')

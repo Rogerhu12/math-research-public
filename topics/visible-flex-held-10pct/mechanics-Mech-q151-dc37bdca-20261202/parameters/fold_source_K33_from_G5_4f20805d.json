@@ -1,0 +1,26 @@
+{
+  "schema": "q151-K25G5-to-K33G3-a90-fixed-ring-v1",
+  "parent": {
+    "run": 47054153314,
+    "artifact_id": 15693737703,
+    "numerical_state_sha256": "54a571886ecdfe3d1e348d4d31b8c83e02b42c78095b641a860bd10e2ace7395",
+    "x_sha256": "4d6d60b56e05ae36652b84e134d6a087d7579de1b2cd80b9ea2d0e5142334316"
+  },
+  "script_sha256": "7b58ac9f179c202a4a1fc66be4b37f68edeee89e9a5bf03401ab9d6e4d0a5aa8",
+  "jobs": [
+    {
+      "name": "fold-source-a90-K25-G5-to-K33-G3-center",
+      "script": "fold_source_K33_from_G5_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "250"
+      ]
+    }
+  ]
+}

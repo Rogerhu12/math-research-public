@@ -6,4 +6,4 @@
 
 新的相位富集依然没有 5° 本身的快照。程序在相同 G3 和 G5、两肩两帽上直接积分原解析相位族，极区标记保留材料坐标，并检验原 48 环的 C、S、配准及正面积。仅当同一控制下的真实见证在两级上均低于已松弛场且超过两级能差时，记录这个有限的低能竞争者。它不独立确立全局极小。若将来从 7.5° 再加精确 5°，需要保留原 7.5° 全部快照；直接换成均匀 5° 会丢失部分旧生成元。
 
-参数文件 `parameters/amplitude_branch_source_H010_phase5_4f20805d.json`冻结实际原始 NPZ 与整份运行回执。先用 `amplitude_branch_source_levels_4f20805d.py` 在原 15° 快照上获得同一截面的真实相邻 K 结果。只有 K、源积分、C、扭矩及 S 反力均通过门限后才用 `amplitude_source_phase_space_4f20805d.py --producer RUN/ATTEMPT/CASE/ARTIFACT/SHA --K K --axis phase_snapshots` 接入。两个脚本均须指定相同的 `--plan`、`--plan-sha` 及常规缓存与输出参数。此说明尚无上述新高阶场的运行结果。
+参数文件 `parameters/amplitude_branch_source_H010_phase5_4f20805d.json`冻结实际原始 NPZ 与整份运行回执。先用 `amplitude_branch_source_levels_4f20805d.py` 在原 15° 快照上获得同一截面的真实相邻 K 结果。标准接续要求 K、源积分、C、扭矩及 S 反力均通过门限，再用 `amplitude_source_phase_space_4f20805d.py --producer RUN/ATTEMPT/CASE/ARTIFACT/SHA --K K --axis phase_snapshots` 接入。为先辨别已知的相位富集缺口，可用空间入口先做单个 K41/F15 的源规则驻点，再用角空间入口的 `--parent-scope single-K-diagnostic` 在同 K 比 F7.5；结果保留 `parent_adjacent_K_qualified=false` 和 `angular_comparison_conditional_on_K=true`，后续 K49 仍须单独验证。两个脚本均须指定相同的 `--plan`、`--plan-sha` 及常规缓存与输出参数。此说明尚无上述新高阶场的运行结果。
