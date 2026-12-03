@@ -13,15 +13,16 @@ native22为47090535734/job144678695393：公先23:15:07，私23:15:15；23:15:18
 ## 完成标准与旧记录
 
 同闭连通M，全τ C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D。同一固定g全M×τ相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干整面mesh各<5MB。准确标数值/严格差距；全过后.5D/最大比例。**当前无合格完整闭族。**
-[本次前完整H](notes/2026-12-03-state-before-the-actual-wide-cap-and-two-coordinate-runs.md)串接1865024d、4cc89b25/4948cbe/bcf7472a/e13e94b3全部旧科学、成本和失败。active log-2026-12-03-2.md；GAPS37主5022f767。归档不撤结论；已付运算不重做。
+[本次前完整H](notes/2026-12-03-state-before-the-actual-wide-cap-and-two-coordinate-runs.md)串接1865024d、4cc89b25/4948cbe/bcf7472a/e13e94b3全部旧科学、成本和失败。active log-2026-12-03-2.md；GAPS38主aa8101c2。归档不撤结论；已付运算不重做。
 
-## 当前实际对象与紧接（23:17 UTC）
+## 当前实际对象与紧接（23:41 UTC）
 
-1. **宽盘已完成，下一用p=.55真实口**：[五口及首宽桥实返](results/R938-five-registered-rims-of-the-ruled-spindle-and-the-first-complete-bridge-to-its-widest-rim.md)main56bca771。run47224463106/job144674968415，6新seed/3LP/6trial，接受1/32，但.75桥独立g .7678/κ20.21及负内球仍失败。.75短轴Δy=.385912大于B4上窗.101808、B5/H上窗.121595，排该数值端的向上镜桥；.55两镜通过必要窗。只消费同一128/256实际taper/母线盘和已付32k肩，下一原函数整桥改用.55，不重任一端。fine宽盘1481403/a10f6b84db2237ced21ecb075d021717e626a3274bed848cc482321c41bda5f9，art15783447518/5161803；外254534484322含253798841940ns。完整源/配置/7成员/hash见note。
-2. **双坐标两步已付，先补完整参考再接实态**：[824真新纬实返](notes/2026-12-03-47224526104-two-accepted-spatial-and-material-steps-on-824-common-latitudes.md)maineae2992e。run47224526104/job144675195370有6LP/18试幅，接受.2/.5；末state3388/1aec9b74608bb1d34c99a89eebe4f8f51e883e602ff1c73374e160118f2089ec，g .362554/phase1.026707/κ5.608509，峰t=.3397在自由场.368之前。两向法球仍失败；内穿还稍坏，下一须释放该真左峰并同时约束两向球。新atlas相2a4c的零态X差.0001331/Xtt差.92495，不冒原图。art15783511209/85856842；外83741740960含83251020666ns。
-其参考2f338c13的非极λ,p已由一张正样条固定，但极盘Parseval不自动给p'(0)=1。cap的0LP reader将取r≤.012真圆极p=sin(ωr)/ω、.012–.028 C²混到Parseval，直接从已存盘系数封全极Gram；另以固定双极弦作D下界，严格读参考K=−(p''λ−p'λ')/(λ³p)。若K先天超(10/D)^2，换明确合曲率预算的完整参考再走，不重复旧6LP/18trial。超K排精确实现/趋零厚度序列，不能无定量证冒有限1e−6排除。运动支撑.368–1.413不交新极领。修正是新完整g，不把旧表称为已证正规全极g。
+1. **原双坐标参考已严格排除，空间实态保留。** [0LP精确读数](notes/2026-12-03-47226567500-a-rational-curvature-obstruction-to-the-frozen-metric-and-a-complete-small-pole-certificate.md)mainae9bfa0f，run47226567500/job144682305399：2f338c13在精确二进t=.324处119.17<K<119.18，固定双极弦要求|K|<13；排精确实现及有界二形的趋零厚度序列，不冒有限1e−6定量排除。真实圆极g在0≤r≤.02877145的11完整Fourier–Bernstein格相对Gram≤1.143079521313718e−7，含极点及真实有限二阶谐波正规检查。全桥仍g .362554/κ5.608509/负两向法球。art15784117122/27765；外1315294631含1083948612ns。旧6LP/18trial不再跑。
+2. **新参考及全空间后继已推。** trigger f2289eea0c3c08a5ac3c254ba2a222212550288e，workflow visible-r938-common-reachable-reference-and-both-signed-normal-balls-on-the-wide-sphere-20261203.yml。只读1aec五图、原cut68负肩和513f8413盘，先真同u两端弦/切向/共同长门；无合L则0新空间LP。有合L则选一次|K|<8、真极完整目标：有理λ及其原函数严格给共同L，p含端区间包络和degree11修正。两镜几何长度不冒同K实现。冻结后释放.301315–1.4435整桥，含旧κ峰.3397，同时约束两侧实际法球/全相位/Gram；每末LP真分离、所有试幅真位置重读。源port6b04dbab/shape d3fbcb2d/cone7502a7e2/entry6d85ab7e；cfg5a9418ef。实际回执与两轴更强相容门继续。
+3. **同一宽盘改接.55，旧.75全桥已付。** [五口及完整实返](results/R938-five-registered-rims-of-the-ruled-spindle-and-the-first-complete-bridge-to-its-widest-rim.md)main56bca771/run47224463106：6seed/3LP/6trial接受1/32，持出g .7678、κ20.21和内球失败；.75短轴上行曲率窗失败。.55两实镜可取共同L=.885、b3.95，但只保证两独立曲线，未保证同K。原五次p虽过|K|<7.53，镜轴K符号转折可能另行排除，先便宜严格读门，不付其原整桥拟合。exact正将p与两条真实镜轴联合求解，再冻结同g接单原函数整桥；已审2bff9f82等7件未触发。128/256盘及32k肩不重算。
+4. **整体另一路继续。** global的新两卷平极盘提供完整厚几何与全部donor近对必要门，改R=.46/H1.035后整壳D<3.102、reach≥.312、材料幅>.938；共圆作用度量仍缺，正改中环和下盘姿态。不能把静态厚几何/通过所有端对当完成。
 
-必须读取实际回执、失败及接受态后继续；有限LP最优/线性预测不冒真实锥，拒步不冒全局不可行。
+最近完整旧H已归档[23:17状态](notes/2026-12-03-state-after-native22-and-before-the-new-curvature-compatible-references.md)，含本段替换前全部hash、成本和输入身份。必须读实际回执后继续；有限最优或拒步均不冒整体结论。
 
 ## 新负肩、宽正盘与单静态路线
 
@@ -35,11 +36,9 @@ field200211732/c1b66f1666114cf1fc118cfdf03653d1e7f45a03058dfea81edf98ac049ad098�
 [真实宽正盘全证明](results/R938-the-actual-nonrotational-spindle-disk-extends-isometrically-to-a-wide-ruled-rim-with-its-full-normal-tube.md)main29d5d3a/blob3ef95eec：h=.94,S=.35,P0=.21,H1.218；固定δ=2^-38，实时间解析条带GC过渡到K=0；Wiener Galerkin给明确共同寿命/误差预算，不要求K′有界。真实母线Y=γ+σ(T−βe)，按开发平面恢复同一(s,u)，可达p=.75。完整原盘/过渡/平环等距、B1.25、自身全部有号管>.25，与负肩及下盘管严格分离。弯曲只剩真肩约.82到选定新宽口的中桥，需其全g及全部跨片法球。
 正盘真实自由度为一整角剪切M，完整正则盘Robin支L=Λ(M)；近解析M共享材料/过渡。逆向新迹须实际正盘兼容，不能独设rim两二形。Nishida原文实时间假设已核，主引用在证明。δ用于当前解析盘；别把有限taper自动当精确GC。
 
-## 两个完整旧桥，全部运算已付
+## 已付旧桥与输入
 
-[首整桥](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)main5250cf93：run47219606984/job144658070583的6seed/12LP/28trial，仅原分支首1/16接受；独立Gram1.084/1.115、κ40.28/37.75。局部化同H/L初形κ8.03/8.46而Gram1.149，后续已走该真分支。
-[全局部化两步](results/R938-the-complete-localized-bridge-after-two-material-arclength-steps-on-the-small-spindle-rim.md)mainfe9b9df6：run47222398624/job144667775985，12新seed、8LP、12两网实trial，接受¼/⅛。末持出g .934713594/.935328497、κ7.92192455/8.99647889、内球−.021726/−.021729，实际D≥2.44。原角反解<1e−13，6缝迹差0；最终有限upper锥仍−.15833/−.19072。径/混项主导，改用新宽口，不重这两步。
-state36605/7a310bbdb7bb207418c1080d9fcf8760b976161a6125dbea2c6196c4ea9a64d2；art15780903999（完整成员及hash见note）。外99125791150含98407406861ns。
+首整桥47219606984有6seed/12LP/28trial，末持出g1.084/1.115、κ40.28/37.75；后局部化47222398624有12seed/8LP/12trial，接受¼/⅛，末g .9347/.9353、κ7.922/8.996、负内球。全部定义/成员/hash/成本见前H及各note，不再重复。宽盘fine1481403/a10f6b84db2237ced21ecb075d021717e626a3274bed848cc482321c41bda5f9、art15783447518；五口/全部6seed和试幅见56bca771。新整桥只能消费这些实际端迹。
 
 ## 另一真实闭面与有限联合锥
 
