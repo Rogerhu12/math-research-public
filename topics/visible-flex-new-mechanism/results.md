@@ -557,3 +557,7 @@
 ### 纯熵外领与真法曲率的全二维高度变分（2026-12-03）
 
 [完整证明](results/the-pure-entropy-outer-collar-and-the-physical-rayleigh-derivative-of-an-actual-ruling-height.md)。0f507在整个|u|≤.11、|z|≤.045上给|V(P)|<.012134、V_N>.289，因此纯外根|h_E|<.0421，饱和保持真实外领；全角A守卫沿用，不能只认384站A=1。给包含法向变动与第一形分母的完整Rayleigh导数及±II的Schur横向区间。047a/644b/8e4c首次从d47/1102/05c2恢复真实全肩，换新纯熵donor后在19392地址对两主根做有限tensor minimax；保全部旧实际输入，采样通过仍须新结间、错角与连续全谱/法管。
+
+
+- [9ce未改非负尾的全C²浸入排除](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md)：真实入口正二形通过整个平锥；辅助凸锥封闭后整体凸性及指定内在等距的刚性强制两真实镜面，凸平截面转角与短轴到极点的位移矛盾。无需预设镜像、嵌入或reach。只排该固定真口与未改非负尾；新负区仍开。
+- [真镜子午必要负转](results/R938-the-two-true-mirror-meridians-force-a-finite-negative-turn-after-the-reset.md)：指定双镜完成若reach≥D/10，短轴从出口到极必须积累负n转向>.17；不是全帽存在结论。
