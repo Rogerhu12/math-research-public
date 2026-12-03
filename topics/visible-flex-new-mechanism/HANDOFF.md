@@ -46,7 +46,7 @@ root独审/官返/main/小时pull；global整体职责与单扫片球，cap真�
 **固定当前初腰+当前两极已严格不可能厚**：κ0=(π/2−.50375)/.2725>3.91，H0=1.310973使Dκ0>10。任何桥不得同时保此姿态；新初态H0必须≤5/κ0<1.278。
 
 [自由帽完整DtN投影](results/R938-one-Dirichlet-to-Neumann-mismatch-measures-both-complete-polar-rim-shape-traces-and-the-registered-spatial-seam.md)已根/双peer核、CNS主文核，mainfa1e57e1：辅助凸盘detD²U=(1+|x|²)^−2，标量d给Δell=d/P、Δm=−d′/(Pc)；改ell+λ,m−λ′/c保持同一个Dirichlet盘且d→d−Pλ。两径向函数在全环精确保Codazzi并付三个末形算子迹，内部Gauss残量明确未付。给C²必要性、Hölder局部充分性及任意有限维真非全等厚盘邻域，不能当整球完成。
-exact正在新正密度j(v,α)>0、全|Y|<1和真两端数据的全场初形，结合自由Dirichlet盘/真实H硬门解全T及全圈位置；不再固定坏极位，也不再用另造Cartesian fallback冒充Gauss发展。
+[正密度全场](results/R938-a-positive-latitude-density-for-every-slope-of-a-fixed-meridian-with-both-noncircular-end-jets.md)已根/双peer核：以v=−p′构造全j>0、|Y|<1及真两端j/As，适于非单调v；同v复访差异由零末矩D释放。固定η必须解析；真H只消全圈一个竖平移并硬封初态。exact接自由Dirichlet盘+此正图解全T/全圈位置，不固定坏极位或另图冒充Gauss解。
 
 ## 仍保留的整族几何
 
