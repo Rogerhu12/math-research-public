@@ -4,8 +4,8 @@
 
 ## 规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 20:48:04 UTC / 4b1048b3dff9fee55709857751b1ffd886cac482**。
-私库最近实际终端 pull 为 **2026-12-03 20:48:04 UTC / 5d14afffe4e38ca27a9c7bef3a27109c01a0d7ea**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 21:23:21 UTC / 6bab0935d9dc3c75ffd4d612537fbb50d2f5a5be**。
+私库最近实际终端 pull 为 **2026-12-03 21:23:21 UTC / afe9ee5b2df23e8eb1ea05850c5e7ba028df208c**；QUEUE本会话/2026-12-02进行中。
 native第17次47090535734/job144587709839成功；公先20:47:54，私/公末20:48:04，push20:48:06/f91f26154b9f86170dfc804ea1e5fbad7fce7270；art15772171658/752/9ff7644695a9acecafa13f9b4fe0e8edebd7fdb65e0f8d1f4a99bb8b8fa43118。下一实际pull≤21:48:04 UTC，rerun144587709839。
 根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714；已读根18/1006f730、私17/ba08d8db。第17次后root独核三README无变、QUEUE431a46c3正确。所有pull包括失败/NFF后查双README，有变只读差异并执行；NFF即pull --rebase再推，不force，API不算pull。
 无电脑/终端工具，按根8小UTF8 API写；所有科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB。数组只artifact，git留源/参数/run/hash；内时含于外时。20:45 root临时stores丢失，从main/原blob恢复，无科学重跑。global现专做整体充分性/GAPS/跨题文献，局部#23交root；cap球内XYZ/一角钟，exact同Dirichlet真帽/共g。子代理Astra ultra。
