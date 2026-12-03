@@ -1,0 +1,73 @@
+{
+  "contract": "9eadcddafb974b689622fe0396eb176eeccca31777e6349dd4f440428e329481",
+  "request_sha256": "1dab9e29360f9f23ac7523c401917a22f0f59453ac51047db79d66cd509ee37f",
+  "source": {
+    "producer": "47161130215/1/H060-true-L2-decreasing-phase-actual180-to135/15754744312/cedbc43ef25159336601f8c092cd1e9615187746dd913ec342629b9e8ca239f1",
+    "manifest_sha256": "4a21fb0c9c1a534e343f35bdc75318fc9e0a8f55d8582a2619f39b236b2a2582",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "script_sha256": "1271fddd077050ff95e75a5d79744b71c8d0bf46a00409c43c3ef5177c48a0ec",
+    "summary_sha256": "706cd05d92fcab43aaa9941ecc2c69c629d3063eba5a518681c29507505f397e",
+    "point": "points/return_a135/return_point.json",
+    "point_sha256": "42dff118f354691c94fdf30e94159a34a80de3fe3ef6e739fe4d007ebd2b8245",
+    "field": {
+      "member": "points/return_a135/states/364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98.npz",
+      "x_sha256": "364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98",
+      "npz_sha256": "d07c8f7c4cea4f832d47f58e2a2c14173a5f773904defbb3d762c93643f990c6",
+      "iteration": 36
+    },
+    "G3_force": {
+      "contract": "5a6e75562c426b6b2c0f1f84813d9b8dbe2c9f05b25f110554737723565f203b",
+      "x_sha256": "364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98",
+      "member": "points/return_a135/G3_force.npz",
+      "npz_sha256": "fdd2c13f3364b08914aa40a10b44f00839868236bd0c70205949cdb64040cc12",
+      "g_payload_sha256": "c95bd8cf95efdb5319b6cdd9f9e8ca91665f3579621139bd8c07febb71640c1d"
+    },
+    "G5_force": {
+      "member": "points/return_a135/G5_force.npz",
+      "npz_sha256": "fdc2bc174b5f36d9522ba308546d557b1c210c08ae04db6e270d7782b64abbff",
+      "g_payload_sha256": "29c6acadc851379a07a9994647e264c5ea8aaae8913ed2d17b4da85dd87c0c5c"
+    },
+    "job": 144448674155,
+    "archive_bytes": 988102,
+    "actual180_to_A_sha256": "d65e7a91fa74e4ec60e6b5edf4f0bac94664ecc1dd9882cbc97847e6b631e967"
+  },
+  "signed_180": {
+    "member": "points/forward_a180/states/b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a.npz",
+    "x_sha256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+    "npz_sha256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+    "iteration": 12
+  },
+  "starting_degree": 135,
+  "decreasing_degrees": [
+    130,
+    125,
+    120,
+    115,
+    110,
+    105,
+    100,
+    95,
+    90,
+    85,
+    80,
+    75,
+    70,
+    65,
+    60,
+    55,
+    50,
+    45,
+    40,
+    35,
+    30,
+    25,
+    20,
+    15,
+    10,
+    5,
+    0
+  ],
+  "retained_metric": "55e35aef5d2503911ff4cec21e2f4ef3d115b2e9db9ffb7ed498623d5ba7e35b",
+  "returning_135_stationary": true,
+  "returning_135_relative_observables": true
+}

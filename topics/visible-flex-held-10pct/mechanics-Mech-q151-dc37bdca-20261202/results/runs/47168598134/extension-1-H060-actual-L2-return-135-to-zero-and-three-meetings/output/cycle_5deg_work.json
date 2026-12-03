@@ -1,0 +1,34 @@
+{
+  "G5_table_sha256": "bcb077626093264e4fdc4dcbce3c75cb5e66ba268c360b6aa9c3369b794b7b00",
+  "unique_angles_per_direction": 37,
+  "signed_trapezoid_in_radians_by_direction": {
+    "returning": {
+      "trapezoidal_work_J": -5.473710295192431e-08,
+      "last_minus_first_potential_J": 3.350335651823424e-24,
+      "work_minus_potential_J": -5.4737102951924315e-08
+    },
+    "outgoing": {
+      "trapezoidal_work_J": 1.1186101656952994e-08,
+      "last_minus_first_potential_J": 1.6632107118817211e-15,
+      "work_minus_potential_J": 1.1186099993742282e-08
+    }
+  },
+  "complete_cycle_work_J": -4.355100129497132e-08,
+  "final_minus_initial_potential_J": 1.6632107152320568e-15,
+  "complete_sampled_work_path": true,
+  "additional_outgoing_30_if_unjoined": null,
+  "full_cycle_work_minus_final_minus_initial_J": -4.355100295818203e-08,
+  "maximum_same_angle_absolute_differences": {
+    "C_mm": 1.096786689025464e-06,
+    "S_mm": 8.881784197001252e-15,
+    "total_J": 7.400330348517059e-14,
+    "membrane_J": 2.3756121932897584e-09,
+    "bending_J": 2.3755381897694328e-09,
+    "torque_Nm": 4.550282480808576e-07,
+    "quadrature_mid_abs": 2.874173134735647e-09,
+    "quadrature_exterior_abs": 2.110193769288421e-09,
+    "quadrature_interior_abs": 1.8046009784156852e-09
+  },
+  "measured_three_outgoing_meetings": true,
+  "all_deformed_stabilities_or_azimuth_step_convergence_verified": false
+}
