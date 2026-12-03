@@ -490,3 +490,7 @@
 ### 2026-12-03：共同正时钟可线性控制两条真实Gauss镜轴的全部位置矩
 
 [完整构造](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)。选β、两正增益g_j，写dt=λdx，则p_t=sinβ、θ_j′=g_jβ′、ℓ_j=cosβ/(pg_j)、n_j=−g_jβ_x/λ，精确同满足ℓ_j n_j=−p_tt/p；两角端约束之外，双轴四位置/p/时长六矩对λ线性。内支撑六光滑bump给显式精确校正，正性/曲率/包络球严格裕量有扰动界，满秩条件局部稠密；不保证指定目标在正锥内。真flat ℓ径向高jet由实际m_u传入。另新腰R=.31,b=.21严格A−B>.93=3R；厚闭面若实现即有材比>.3。纬线/经线两端曲率支持不等式用于真实必要筛查，非全曲面存在结论。
+
+### 2026-12-03：完整周向精确后，另两强度量等价于两点态曲率速度行
+
+[完整证明及全Gram界](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)：令k为真实纬曲线曲率、V=Ct⊥，H=pV·k+p′、J=|V|²−1。精确消去Ctq后B_q=aH/p，注册镜轴B=0，故H=J=0等价全等距，均匀H/J界直接控制全相对Gram及rank。κ>|p′/p|时V=[−(p′/p)k±√(κ²−(p′/p)²)τ×k]/κ²；ℓ=0原两行仍定义，显式速度支退化。固定p′/p时主符号秩一幂零，不能借局部式宣称径向显式法稳定。所需仅原连续混合导数，未借竞争曲面C³。
