@@ -1,0 +1,94 @@
+name: Tighten bf82's own paid cap interfaces
+on:
+  push:
+    paths:
+      - .github/workflows/held10-bf82-centered-cap.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-centered-cap
+  cancel-in-progress: false
+jobs:
+  existing-field-and-centers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-full-space-r256/
+      - name: Pull main and verify the current rules
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-bf82-tight"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-bf82-tight/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD | tee "$RUNNER_TEMP/held10-bf82-tight/source.txt"
+          sha256sum "$SRC/certify_bf82_annular_geometry.cjs" "$SRC/common_bf82_centered_interfaces.cjs" "$SRC/certify_5d3a_annular_geometry.cjs" "$SRC/common_5d3a_centered_signed_interface.cjs" >> "$RUNNER_TEMP/held10-bf82-tight/source.txt"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47033962556
+          name: held10-bf82-own-cap-bridges-47033962556-1
+          path: ${{ runner.temp }}/held10-bf82-tight/previous
+      - name: Install the exact runtime and check the paid field
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus/quintic.json" | cut -d ' ' -f 1)" = 56271fdcf9b93dd0d9c0db6d94ceae01506d0c8d0e5b4860ed74f04945af85eb
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus/outer-bridge.json" | cut -d ' ' -f 1)" = ae59fbf6e8c40deb7b888a1f39ad4b52a2dd3242789a0fd6c31c3eedac300a68
+      - name: Pay this field's complete annular second form and geometry
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/certify_bf82_annular_geometry.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus" \
+            "$RUNNER_TEMP/held10-bf82-tight/continuous-geometry.json"
+      - name: Consume the same signed centers and price the same outer bridge
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_bf82_centered_interfaces.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus" \
+            "$RUNNER_TEMP/held10-bf82-tight/previous/collar" \
+            "$RUNNER_TEMP/held10-bf82-tight"
+      - name: Record all actual complete receipts without resolving any field
+        shell: bash
+        run: |
+          "$HELD10_DENO" eval '
+          const dir=Deno.env.get("RUNNER_TEMP")+"/held10-bf82-tight",read=p=>JSON.parse(Deno.readTextFileSync(p));
+          const ann=dir+"/previous/paid/annulus",signed=read(ann+"/signed-transport.json"),inner=read(ann+"/inner-interface.json"),bridge=read(ann+"/inner-bridge.json");
+          const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!["records","base","exact","normal_rate","first_factor"].includes(k)));
+          const report={signed:strip(signed),core:inner.core,inner_bridge:strip(bridge),annular_geometry:read(dir+"/continuous-geometry.json"),outer_centered_bridge:strip(read(dir+"/outer-centered-bridge.json"))};
+          Deno.writeTextFileSync(dir+"/complete-summary.json",JSON.stringify(report)+"\n");
+          console.log(JSON.stringify({stage:"own_bf82_complete_summary",...report}));
+          '
+          sha256sum "$RUNNER_TEMP/held10-bf82-tight/continuous-geometry.json" "$RUNNER_TEMP/held10-bf82-tight/outer-centered-interface.json" "$RUNNER_TEMP/held10-bf82-tight/outer-centered-bridge.json" "$RUNNER_TEMP/held10-bf82-tight/complete-summary.json" "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus/signed-transport.json" "$RUNNER_TEMP/held10-bf82-tight/previous/paid/annulus/signed-transport.json.state.json" "$RUNNER_TEMP/held10-bf82-tight/previous/collar/receipt.json" "$RUNNER_TEMP/held10-bf82-tight/previous/collar/lift.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-centered-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82-tight
+          if-no-files-found: error
+          retention-days: 60
