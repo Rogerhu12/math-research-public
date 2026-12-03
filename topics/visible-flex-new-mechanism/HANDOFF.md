@@ -31,7 +31,7 @@ d8f593证明p=1+ct⁴完整真腰的全非线性C²负入口，singular阻尼H4�
 355574把c=.07真肩推到t=.5，全主曲率≤3.125；t≤.43全±.28法管单射。a8a4真实有限面积工作进一步给B(.43)−B0>.0119，B(.5)−B0>.0195，原圆盘缺额>.80尚未付完。不把入口小o当有限区间值。
 57035完整球盘→严格凸Monge–Ampère Dirichlet（CNS原文root核），尚须全rim法导与环Gauss；实际面积工作恒等保留。1ee9全rim M局部决定唯一正盘（π类无平移核）且maxκ在rim。
 a0fa真盘双切球已main：完整rim法线长<2π及正球测地曲率给全Gauss球凸单片、真实嵌入、所有盘内两侧半径1/maxrimκ切球；帽外弦仍独需。
-[cfc142开弧唯一性与完整控制](results/R938-open-arc-uniqueness-and-two-exact-annular-controls-for-the-whole-nonround-polar-rim.md)三方核：C²正盘某开rim的(L,M)决定全盘，常对只准单位球（Alessandrini原文Thm1.1 root核）。真a=.9斜spindle完整盘有±2/3正常管。球缝前两个径向脉冲对所有偶频完整匹配L,M，另保n/均值，Codazzi全程精确；仍须解中环唯一非线性Gauss及全闭几何。exact正在首个完整真负肩+此mixed环+真盘输入；不单独为出口另跑。
+[cfc142开弧唯一性与完整控制](results/R938-open-arc-uniqueness-and-two-exact-annular-controls-for-the-whole-nonround-polar-rim.md)三方核：C²正盘某开rim的(L,M)决定全盘，常对只准单位球（Alessandrini原文Thm1.1 root核）。真a=.9斜spindle完整盘有±2/3正常管。球缝前两个径向脉冲对所有偶频完整匹配L,M，另保n/均值，Codazzi全程精确；仍须解中环唯一非线性Gauss及全闭几何。首个完整真负肩+mixed环+真盘d9975/8c94/855c/7781已root+cap全文核并发；512初设计p/σ、1024固定p/σ拟合桥、1536全系数冻结独读。完整XYZ对比真实三迹/单刚对接/极spread；不单独为出口另跑。
 
 ## 其他保真机制
 
