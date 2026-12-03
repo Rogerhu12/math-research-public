@@ -442,3 +442,5 @@
 - **2026-12-03 / 已证明**：[实际混合闭球的全局 reach 判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)。内向|S|≤1/r、kh>0和kh≥r|detS|及水平退化标签S>0，推出全闭嵌入、整个signed法管单射和reach≥r。全两极、所有跨区与不同法距均覆盖；对象须为真正完整浸入，不省未解mixed桥。
 
 - **2026-12-03 / 已证明，远端共同度量仍开**：[消尽原极值圆弧的真实闭厚短肩载体](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)。两完整.30真肩保持共同g，整个封闭几何signed法管.303，五标后D<2.93/reach>.30/全O3材料差>1.04>.35D/δE>0。精确前沿与实际法向导数界完整，所有cap跨区覆盖；远strip/cap等距方程未付，不算同族完成。
+
+- **2026-12-03 / 已证明**：[真实非圆负肩越过原最低入口曲率斜率](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)。h_r=p′²+r⁻²、h_s=p′²+s⁻²的合作输运和真前沿给.90处β>.30；原同p=1+.07t⁴的真实全圈场跨过t_b=(15/14)^(1/3)且延更远。新增部分的全厚/帽闭合仍开，可从现有.5档接算，毋须重前段。
