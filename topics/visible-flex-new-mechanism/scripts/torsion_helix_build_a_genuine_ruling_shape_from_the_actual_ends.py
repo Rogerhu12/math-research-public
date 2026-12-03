@@ -263,7 +263,7 @@ def main():
     if not (0<a.budget<16 and .00005<=a.rounding<=.006
             and 8<=a.quadrature<=48 and .003<a.collar_width<end.LENGTH/2 and 1<=a.log_width<=12
             and min(a.time_buffer,a.height_buffer)>0):raise ValueError("Unsupported physical profile settings")
-    report=dict(source_sha256=sha(__file__),full_Frenet_integrations=0,entropy_surface_projections=0,
+    report=dict(source_sha256=sha(__file__),full_Frenet_integrations=0,old_exterior_vertex_projections_repeated=0,
                 old_harmonic_solves=0,new_harmonic_solves=0,status="started",candidates=[])
     def save():
         report["science_ns"]=time.perf_counter_ns()-tick
