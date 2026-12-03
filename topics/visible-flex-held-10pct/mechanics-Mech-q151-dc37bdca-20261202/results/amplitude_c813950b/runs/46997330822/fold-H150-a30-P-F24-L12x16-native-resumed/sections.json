@@ -349,6 +349,60 @@
         "coefficients": 574
       },
       "requires_current_native_recheck": true
+    },
+    {
+      "C_mm": 7.104208291306706,
+      "h_mm": 0.12605746495497536,
+      "force_N": -5.6558181031080994e-06,
+      "U_J": 0.00044259775115291936,
+      "initializer": "archived_native_field_for_current_physics_check",
+      "projected_residual": 1.264112256811568e-06,
+      "constraint_inf": 1.7763568394002505e-15,
+      "Um_J": 5.748985029660199e-05,
+      "Ub_J": 0.0003851079008563172,
+      "native_stationarity_pass": true,
+      "native_tolerance": 2e-06,
+      "native_newton_directions": 0,
+      "energy_and_tangent": "original_span",
+      "final_peak_search": false,
+      "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "native_reference_audit": {
+        "dual": 1.0070015983013097e-06,
+        "bordered_relative_residual": 1.8930737205308655e-15,
+        "metric_id": "213ac3f9c9c13b7d51fe02702e2e84fa4ea82788b9ccf0ea89b7c94cdc0d3399",
+        "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "h_mm": 0.12605746495497536,
+        "state_sha256": "eed4a9c047bd5f4968ac5e4d48a5dc99ecf5fe66ff1f5ae9ba232c500df046ae"
+      },
+      "section_inertia": {
+        "negative": 0,
+        "near_zero": 0,
+        "positive": 566,
+        "method": "sparse_core_and_pivoted_border",
+        "full_inertia_checked": true
+      },
+      "k_N_per_mm": 1.8438588882089012e-05,
+      "native_tangent_state_sha256": "eed4a9c047bd5f4968ac5e4d48a5dc99ecf5fe66ff1f5ae9ba232c500df046ae",
+      "native_tangent_sha256": "7c6790730715b0ebedfa20584e0eeb84ffcd91ace72ec6b7662d8c09ddae64dc",
+      "native_tangent_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "archived_native_recheck": {
+        "archive_state": {
+          "file": "section_010.npy",
+          "sha256": "b8b7b7cb5f1303c84895fe02b590a5fea356926b16ee11935ea36559e36b7ffa",
+          "coefficients": 574
+        },
+        "delta_U_J": 1.6263032587282567e-19,
+        "delta_force_N": 5.1661956539160534e-14,
+        "delta_k_N_per_mm": -6.667914511553422e-15
+      },
+      "continuation_stage": "radial_corrector",
+      "pinned_entry_displacement_RMS_mm": 1.040147729589912e-15,
+      "attempt": 0,
+      "state": {
+        "file": "section_013.npy",
+        "sha256": "eed4a9c047bd5f4968ac5e4d48a5dc99ecf5fe66ff1f5ae9ba232c500df046ae",
+        "coefficients": 574
+      }
     }
   ]
 }
