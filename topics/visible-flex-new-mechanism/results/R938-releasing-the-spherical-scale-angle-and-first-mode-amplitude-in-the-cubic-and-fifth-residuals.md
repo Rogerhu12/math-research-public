@@ -42,13 +42,19 @@ Let $M=\lambda(0)E$, with blocks $M_C,M_I$ in output order. $M_C$ is lower trian
 \]
 The geometric scalars are independent of the waist correction. When all the unit-frequency transfer moments vanish, (1) pairs to zero and (3) agrees with the fixed-transfer derivative. For completely free variations on an open interval the two derivatives have rank two precisely when the two scalar distributions $(2w+\partial_s/2)(P_I-M_I M_C^{-1}P_C)$ there are independent, by testing against arbitrary compactly supported smooth $g$. This criterion supplies neither measured rank nor a finite common zero.
 
+The normalization can move appreciably. For the actual matched lower and conventionally continued fifth polar fields $R_{32}=-I_3/a_e$ and $R_{52}=-I_5/a_e$, by their respective Wronskian identities. The physical derivative therefore includes
+\[
+ Da_e[g]=-2a_e\int_0^Sg,\qquad DR_{j2}[g]=-DI_j[g]/a_e+(I_j/a_e^2)Da_e[g],\qquad j=3,5.
+\]
+A finite reference-selection step can require a simultaneous fractional decrease of all four magnitudes and of the physical weak-window violation below. This prevents an apparent joint decrease obtained solely by shrinking the first-mode polar amplitude. The two fifth quantities have the same conditional meaning off the cubic zero locus. The fifteen-state initial vector is $(1,0,1,0,0,c_{24},0,0,0,c_{36},0,0,c_{44},0,0)$ in the state order of the cited source. It has no $d$ partial at fixed waist variables. Thus no additional initial $d$ term enters (2).
+
 ## Physical geometry and the terminal waist move with the same control
 
 For cylindrical halfheight $h$ the actual meridian is $p=1/Y,\ z=h+\chi U/Y$, and its signed principal coefficients are
 \[
  l_0=\chi Y/(d+V^2)^{1/2},\qquad n_0=\chi qY^3/(d+V^2)^{3/2}.
 \]
-The pole height is $h+\chi U_e/Y_e+(1-V_e/Y_e)/\chi$. The actual diameter is twice the maximum centered radius on the core, waist and pole: on the spherical tail the squared centered radius is affine in the cosine of latitude. The maximum absolute curvature includes both core coefficients, the belt and the sphere. The signed-normal argument gives the actual initial reach as the reciprocal of that maximum. [Whole-surface argument](R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)
+The pole height is $h+\chi U_e/Y_e+(1-V_e/Y_e)/\chi$. The actual diameter is twice the maximum centered radius on the core, waist and pole: on the spherical tail the squared centered radius is affine in the cosine of latitude. The maximum absolute curvature includes both core coefficients, the belt and the sphere. The signed-normal argument gives the actual initial reach as the reciprocal of that maximum. Equivalently, on the rotational reference the circumferential horizontal curvature is $l_0>0$ and $l_0\ge r|l_0n_0|$ for $r$ the reciprocal maximum. Its two spherical poles are positive definite. The whole-sphere horizontal-curvature criterion therefore supplies the same global lower bound, and a normal curvature at its maximizer gives the reverse inequality. [Whole-surface argument](R938-compact-inverse-shoulder-changes-preserve-the-entire-exterior-diameter-and-reach.md)
 
 If the original planar terminal waist is sought, start the following integrals at zero at the end of the unchanged flat inlet:
 \[
