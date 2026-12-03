@@ -57,7 +57,7 @@ def placement(cm,cap,B):
     wp=ws[:,2]>1e-10;wm=ws[:,2]<-1e-10;w0=abs(ws[:,2])<1e-10
     lo,hi=-np.inf,np.inf;horizontal=-np.inf;bad=-np.inf
     for j in range(len(u)):
-        bound=limits(t0[j]/np.linalg.norm(t0[j]),t1[j]/speed[j],cm.L,B)
+        bound=limits(t0[j]/np.linalg.norm(t0[j]),t1[j]/speed[j],cm.L,B,ws)
         avail=bound-ws@(x1[j]-x0[j])
         if (li:=float(np.max(avail[wm]/ws[wm,2])))>lo:
             lo=li;lower_tag=float(u[j])
