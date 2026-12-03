@@ -1,0 +1,63 @@
+{
+  "schema": "q151-h080-small-result-root-consistency-v1",
+  "source_checkpoint": "4f75c9e64cb9982ed4044782137d6d4e8d47713e",
+  "counts": {
+    "amplitude": {
+      "n": 250,
+      "fine": 2,
+      "global": 250,
+      "regional": 242,
+      "fineRows": [
+        {
+          "ordinal": 0,
+          "branch": "from-full",
+          "alpha": 0,
+          "U": 3.001471465987751e-34
+        },
+        {
+          "ordinal": 49,
+          "branch": "from-revolution",
+          "alpha": 0,
+          "U": 1.0343678920438015e-26
+        }
+      ]
+    },
+    "cycle": {
+      "n": 74,
+      "fine": 4,
+      "global": 74,
+      "regional": 66,
+      "fineRows": [
+        {
+          "ordinal": 0,
+          "branch": "forward",
+          "alpha": 0,
+          "U": 3.001471465987751e-34
+        },
+        {
+          "ordinal": 36,
+          "branch": "forward",
+          "alpha": 180,
+          "U": 2.161229499815686e-22
+        },
+        {
+          "ordinal": 37,
+          "branch": "return",
+          "alpha": 180,
+          "U": 2.1612334026175123e-22
+        },
+        {
+          "ordinal": 73,
+          "branch": "return",
+          "alpha": 0,
+          "U": 2.161258772337931e-22
+        }
+      ]
+    }
+  },
+  "scalar_matches": 356,
+  "endpoint_finite_pairs": 99,
+  "max_energy_addition_error_J": 5.551115123125783e-17,
+  "independent_binary_audit": false,
+  "scope": "CSV and small summary consistency only; large source and NPZ were not reread by root."
+}

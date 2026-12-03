@@ -765,3 +765,19 @@ python scripts/amplitude_feasible_source_spans_4f20805d.py --levels G3-n128,G5-n
 此处只提交准备代码，未激活云请求、未执行Python自测，也没有新的源积分结果。四个预定积分规则及后续256角节点的独立比较、实际恢复命令见[说明](notes/F90_source_span_path_4f20805d.md)。现有近零膜量和首连接未决仍保留；给定连续路径的有限积分上界不能替代Emin(C)或逃逸垒。
 
 另收录已完成的K25单位幅值差自然态二次量：48×128、96×128、96×256、192×256四级；只是同两个真实场的分布读场，无新平衡。两个原局部NPZ的严格摘要、自然控制回放、12行小表及限制见[说明](notes/FOLD_K25_SECANT_SUPPORT_4f20805d.md)和[参数](parameters/fold_K25_secant_source_4f20805d.json)。384×256部分未完成，不据此改临界厚度验收。
+
+### 11.27 H150 0.8 mm的已返回原生路径（4f20805d）
+
+原run46931697963、job143649483014、工件15686826846，物理源为fa0a95e4e175de96e00964c071820d20b799863f。新增250+74态只读汇总；[冻结参数](parameters/free_shell_H150_h080_K17_summary_4f20805d.json)列正式ZIP大小、SHA、九个非状态成员、全部状态清单位置与三个预期输出SHA。该参数同时如实记录此前超出API小文件限制的读取，后续只接收小文本；大源件应由终端或CI取得。
+
+```bash
+python scripts/free_paths_recover_returned_case_4f20805d.py \
+  --archive "$Q151_CACHE/official_artifact_15686826846.zip" \
+  --receipt results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json \
+  --parameters parameters/free_shell_H150_h080_K17_summary_4f20805d.json \
+  --out "$Q151_OUT/h080-audit"
+```
+
+入口先核整ZIP、333成员、324 NPZ、972数值载荷及父链，再调用冻结的两份JS汇总器重建JSON/CSV与严格门小回执。现有三小结果通过同一实际输入的JS内存重放；正式Python/Node/ZIP全程尚未运行，独立数组复核计数仍为零。非零有限量用细级分母；零分母为未定义并列绝对尺度。九个指标名称和残量有限性强校验，区域门仅沿用原压缩读场标记，不能冒充区域数值重新判门。
+
+新表分别列原生驻点、细积分驻点及严格全局/原区域组合；自然形舍入能量的相对门失败不改变其零能极小性质。物理空间、相位角步及平衡余力仍待收敛。[数值及限制](notes/AMPLITUDE_H150_H080_K17_RETURNED_4f20805d.md) · [root小表一致性](results/free_shell_H150_h080_K17_root_consistency_4f20805d.json)。没有重复求解已保存状态。

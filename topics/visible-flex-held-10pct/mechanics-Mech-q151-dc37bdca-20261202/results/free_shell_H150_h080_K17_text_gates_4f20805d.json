@@ -1,0 +1,625 @@
+{
+  "schema": "q151-returned-text-gates-v1",
+  "case": "free-all-H150-h080-K17",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "workflow_run": "46931697963",
+  "archive": {
+    "id": 15686826846,
+    "advertised_sha256": "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+  },
+  "verified_text_files_sha256": {
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": "d472e7eda49521b2ea24e7eb5d9e49210990695faee38394fde7e87e7c7c33f9",
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.json": "b54cf7976c9b00a352eeb5ca45715c00afc2e7f12d7612e748c0607671ade12b",
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz": "536f10897182d0d3b4a6ac4530f00f52e2e2bb685267cefc0b215677bf08a50a",
+    "run": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4"
+  },
+  "byte_verification": {
+    "whole_zip_reread": false,
+    "state_npz_reread": 0,
+    "npy_payloads_rehashed": 0
+  },
+  "paths": {
+    "amplitude": {
+      "kind": "amplitude",
+      "states": 250,
+      "material_size": "H150",
+      "h_mm": 0.8,
+      "scale": 1,
+      "native_grid": [
+        48,
+        128,
+        17,
+        5
+      ],
+      "readback_grids": [
+        [
+          48,
+          128
+        ],
+        [
+          96,
+          256
+        ]
+      ],
+      "producer_checkpoint_signature": "1b7f71314eb5ab3ffa4fa2f8823d4a76d015e274a9f5fd12bee5243d71879b4b",
+      "stationarity_gate": 0.00002,
+      "matched_state_manifest_entries": 250,
+      "matched_text_parent_links": 250,
+      "independent_chains": 10,
+      "counts": {
+        "native": 250,
+        "fine": 2,
+        "producer_global": 250,
+        "producer_regional": 242,
+        "producer_three": 2,
+        "strict_global": 248,
+        "strict_global_failed": 2,
+        "strict_global_undefined": 0,
+        "strict_three": 0
+      },
+      "combinations": {
+        "producer": {
+          "100": 0,
+          "101": 0,
+          "110": 0,
+          "111": 2,
+          "000": 0,
+          "001": 0,
+          "010": 8,
+          "011": 240
+        },
+        "strict": {
+          "100": 0,
+          "101": 2,
+          "110": 0,
+          "111": 0,
+          "000": 0,
+          "001": 0,
+          "010": 8,
+          "011": 240
+        }
+      },
+      "zero_fine_values": [],
+      "strict_failed_metrics": {
+        "membrane_J": 1,
+        "bending_J": 1,
+        "shell_J": 1,
+        "exterior_min": 1,
+        "interior_min": 1,
+        "middle_min": 1
+      },
+      "endpoints": [
+        {
+          "role": "full",
+          "degree": 0,
+          "ordinal": 0,
+          "C_mm": 8.977422205948898,
+          "C_over_C0": 1,
+          "x_sha256": "788f83e9052cead23f77bc17c43b78e7910a495b8f8e817be00b6db247e14b29",
+          "native": {
+            "membrane_J": 2.783471124137274e-34,
+            "bending_J": 2.180003418504768e-35,
+            "shell_J": 3.001471465987751e-34,
+            "mid_abs": 6.379412852954944e-18,
+            "surface_abs": 6.379412852954944e-18
+          },
+          "coarse": {
+            "membrane_J": 3.855421113501839e-34,
+            "bending_J": 2.0768661383184883e-36,
+            "shell_J": 3.876189774885024e-34,
+            "exterior_max": 6.383555005198467e-18,
+            "exterior_min": -6.383555005217628e-18,
+            "interior_max": 6.383555005198467e-18,
+            "interior_min": -6.383555005217628e-18,
+            "middle_max": 6.383555005198467e-18,
+            "middle_min": -6.383555005217628e-18
+          },
+          "fine": {
+            "membrane_J": 1.696880874410682e-34,
+            "bending_J": 3.186702661296069e-36,
+            "shell_J": 1.7287479010236426e-34,
+            "exterior_max": 6.388585443242819e-18,
+            "exterior_min": -6.388585443455129e-18,
+            "interior_max": 6.388585443242819e-18,
+            "interior_min": -6.388585443455129e-18,
+            "middle_max": 6.388585443242819e-18,
+            "middle_min": -6.388585443455129e-18
+          },
+          "native_projected_gradient": 1.1976730636419393e-17,
+          "fine_projected_gradient": 1.7291361841914358e-17
+        },
+        {
+          "role": "zero",
+          "degree": 0,
+          "ordinal": 24,
+          "C_mm": 1.7763568394002505e-15,
+          "C_over_C0": 1.9786936591031062e-16,
+          "x_sha256": "6fd84f5217f11ea36a92d866fef5d328bdc8206a174943f1571bcc7bdd0ecce5",
+          "native": {
+            "membrane_J": 0.0017583154777396093,
+            "bending_J": 0.10801182855762144,
+            "shell_J": 0.10977014403536106,
+            "mid_abs": 0.0005955952507212016,
+            "surface_abs": 0.007068556626397977
+          },
+          "coarse": {
+            "membrane_J": 0.001758315477736341,
+            "bending_J": 0.10801182855761941,
+            "shell_J": 0.10977014403535576,
+            "exterior_max": 0.006630336375582246,
+            "exterior_min": -0.006196934380517882,
+            "interior_max": 0.006155246241038908,
+            "interior_min": -0.007091181084313838,
+            "middle_max": 0.0004443526578952391,
+            "middle_min": -0.000598294955158141
+          },
+          "fine": {
+            "membrane_J": 0.0017582586010150075,
+            "bending_J": 0.1081565950355087,
+            "shell_J": 0.10991485363652372,
+            "exterior_max": 0.006632371258008992,
+            "exterior_min": -0.0061975252170776984,
+            "interior_max": 0.006160025604951365,
+            "interior_min": -0.007128417845564191,
+            "middle_max": 0.0004443704032713114,
+            "middle_min": -0.0005998162557609111
+          },
+          "native_projected_gradient": 3.39225672389631e-7,
+          "fine_projected_gradient": 0.007164012690651103
+        },
+        {
+          "role": "full",
+          "degree": 30,
+          "ordinal": 50,
+          "C_mm": 8.977422205948898,
+          "C_over_C0": 1,
+          "x_sha256": "0b0786ac4daef5db3d8c50c4af6916730f248f78513fb01b3307a17974cfff8a",
+          "native": {
+            "membrane_J": 0.0023752979905382623,
+            "bending_J": 0.116698351685013,
+            "shell_J": 0.11907364967555126,
+            "mid_abs": 0.0006522496361752193,
+            "surface_abs": 0.006815904141569603
+          },
+          "coarse": {
+            "membrane_J": 0.0023752979905385984,
+            "bending_J": 0.11669835168498165,
+            "shell_J": 0.11907364967552024,
+            "exterior_max": 0.006819270941868566,
+            "exterior_min": -0.00678356702647646,
+            "interior_max": 0.006750041698717964,
+            "interior_min": -0.006737865793257953,
+            "middle_max": 0.000639472252633866,
+            "middle_min": -0.0006522496361752851
+          },
+          "fine": {
+            "membrane_J": 0.0023752381731491504,
+            "bending_J": 0.11683709254198651,
+            "shell_J": 0.11921233071513566,
+            "exterior_max": 0.006819230131038851,
+            "exterior_min": -0.006783673829776372,
+            "interior_max": 0.006780610949992657,
+            "interior_min": -0.006764067877370678,
+            "middle_max": 0.0006393265953388121,
+            "middle_min": -0.000651953500537757
+          },
+          "native_projected_gradient": 1.3676665931975068e-7,
+          "fine_projected_gradient": 0.006120182677787742
+        },
+        {
+          "role": "zero",
+          "degree": 30,
+          "ordinal": 74,
+          "C_mm": -1.7763568394002505e-15,
+          "C_over_C0": -1.9786936591031062e-16,
+          "x_sha256": "5267251295d3dd277128f6f186892a03e206c0d4ccbb212eb20c969bb43079a2",
+          "native": {
+            "membrane_J": 0.001758315295917084,
+            "bending_J": 0.10801182873944395,
+            "shell_J": 0.10977014403536105,
+            "mid_abs": 0.0005955951933007231,
+            "surface_abs": 0.007068556560563894
+          },
+          "coarse": {
+            "membrane_J": 0.0017583152959138168,
+            "bending_J": 0.10801182873944197,
+            "shell_J": 0.10977014403535579,
+            "exterior_max": 0.006630336462675992,
+            "exterior_min": -0.0061969343044656145,
+            "interior_max": 0.006155246214263199,
+            "interior_min": -0.007091181021666568,
+            "middle_max": 0.00044435263837932994,
+            "middle_min": -0.0005982949016892192
+          },
+          "fine": {
+            "membrane_J": 0.0017582584192007613,
+            "bending_J": 0.10815659521807093,
+            "shell_J": 0.10991485363727169,
+            "exterior_max": 0.006632371342085544,
+            "exterior_min": -0.006197525140161955,
+            "interior_max": 0.00616002557019275,
+            "interior_min": -0.007128417782747257,
+            "middle_max": 0.00044437038370634657,
+            "middle_min": -0.0005998161995553761
+          },
+          "native_projected_gradient": 7.065854796317524e-8,
+          "fine_projected_gradient": 0.0071639876255540835
+        },
+        {
+          "role": "full",
+          "degree": 45,
+          "ordinal": 100,
+          "C_mm": 8.977422205948898,
+          "C_over_C0": 1,
+          "x_sha256": "7996cfe0933203d279ea777686ed5f08899f0488ace0f9d87baa330718aefaa2",
+          "native": {
+            "membrane_J": 0.003945763982128293,
+            "bending_J": 0.21605229745687513,
+            "shell_J": 0.2199980614390034,
+            "mid_abs": 0.0007339096834533071,
+            "surface_abs": 0.009413586537220199
+          },
+          "coarse": {
+            "membrane_J": 0.00394576398213006,
+            "bending_J": 0.21605229745690377,
+            "shell_J": 0.21999806143903383,
+            "exterior_max": 0.009207805642628734,
+            "exterior_min": -0.009158980445434358,
+            "interior_max": 0.009413586537220311,
+            "interior_min": -0.00936724864661692,
+            "middle_max": 0.0007340420292032271,
+            "middle_min": -0.0007305059260296514
+          },
+          "fine": {
+            "membrane_J": 0.003945642631090549,
+            "bending_J": 0.21632313357347718,
+            "shell_J": 0.22026877620456772,
+            "exterior_max": 0.009207791463350863,
+            "exterior_min": -0.009159121779829929,
+            "interior_max": 0.009447312505860322,
+            "interior_min": -0.009404951843971218,
+            "middle_max": 0.0007339764332263299,
+            "middle_min": -0.0007322494237993505
+          },
+          "native_projected_gradient": 3.603981855448968e-7,
+          "fine_projected_gradient": 0.008603593513944244
+        },
+        {
+          "role": "zero",
+          "degree": 45,
+          "ordinal": 124,
+          "C_mm": 4.3494574122002356e-17,
+          "C_over_C0": 4.844884547501914e-18,
+          "x_sha256": "affef0422520a7efec2d5d8ab2209c9ab0c1aa37b8224bf55562df22ce770bb2",
+          "native": {
+            "membrane_J": 0.0017583153097349257,
+            "bending_J": 0.10801182872562606,
+            "shell_J": 0.10977014403536099,
+            "mid_abs": 0.0005955951364997648,
+            "surface_abs": 0.007068556527350304
+          },
+          "coarse": {
+            "membrane_J": 0.0017583153097316616,
+            "bending_J": 0.10801182872562407,
+            "shell_J": 0.10977014403535573,
+            "exterior_max": 0.00663033649116265,
+            "exterior_min": -0.006196934354196931,
+            "interior_max": 0.006155246245522807,
+            "interior_min": -0.007091180984832736,
+            "middle_max": 0.0004443526176153087,
+            "middle_min": -0.0005982948436249164
+          },
+          "fine": {
+            "membrane_J": 0.0017582584330162092,
+            "bending_J": 0.10815659520391994,
+            "shell_J": 0.10991485363693615,
+            "exterior_max": 0.006632371376200468,
+            "exterior_min": -0.006197525188922279,
+            "interior_max": 0.006160025608420577,
+            "interior_min": -0.007128417745834775,
+            "middle_max": 0.0004443703629733346,
+            "middle_min": -0.0005998161421729873
+          },
+          "native_projected_gradient": 2.801086399313318e-7,
+          "fine_projected_gradient": 0.007163989606298772
+        },
+        {
+          "role": "full",
+          "degree": 60,
+          "ordinal": 150,
+          "C_mm": 8.977422205948896,
+          "C_over_C0": 0.9999999999999998,
+          "x_sha256": "d80019fff4fa9357f5cd392744cc4e4f3624f0f57f569d94ec5c82f023ec1126",
+          "native": {
+            "membrane_J": 0.005207532505160422,
+            "bending_J": 0.3048199988618228,
+            "shell_J": 0.31002753136698324,
+            "mid_abs": 0.0008542929560732899,
+            "surface_abs": 0.011308738569311208
+          },
+          "coarse": {
+            "membrane_J": 0.005207532505165099,
+            "bending_J": 0.30481999886177874,
+            "shell_J": 0.31002753136694383,
+            "exterior_max": 0.010930856723746326,
+            "exterior_min": -0.010711087288320683,
+            "interior_max": 0.011308738569311173,
+            "interior_min": -0.011218128884760377,
+            "middle_max": 0.0008558594005645292,
+            "middle_min": -0.0007324138540006026
+          },
+          "fine": {
+            "membrane_J": 0.005207351216133127,
+            "bending_J": 0.30521852241213715,
+            "shell_J": 0.3104258736282703,
+            "exterior_max": 0.010931041710554139,
+            "exterior_min": -0.010711360159290624,
+            "interior_max": 0.011341292408493235,
+            "interior_min": -0.011278964087424362,
+            "middle_max": 0.0008571321127558508,
+            "middle_min": -0.0007323752865300397
+          },
+          "native_projected_gradient": 4.3219383430873736e-7,
+          "fine_projected_gradient": 0.010102175934970512
+        },
+        {
+          "role": "zero",
+          "degree": 60,
+          "ordinal": 174,
+          "C_mm": 0,
+          "C_over_C0": 0,
+          "x_sha256": "12141f39e685b3c04ada1340449afecd7428a798dc1193be65230bebb62acfb8",
+          "native": {
+            "membrane_J": 0.001758315253783188,
+            "bending_J": 0.10801182878157783,
+            "shell_J": 0.10977014403536103,
+            "mid_abs": 0.0005955951187806719,
+            "surface_abs": 0.00706855655656998
+          },
+          "coarse": {
+            "membrane_J": 0.001758315253779925,
+            "bending_J": 0.10801182878157578,
+            "shell_J": 0.1097701440353557,
+            "exterior_max": 0.006630336483716302,
+            "exterior_min": -0.006196934390988957,
+            "interior_max": 0.006155246266206909,
+            "interior_min": -0.007091181012739746,
+            "middle_max": 0.0004443525972665517,
+            "middle_min": -0.0005982948275753969
+          },
+          "fine": {
+            "membrane_J": 0.0017582583770654578,
+            "bending_J": 0.10815659526004553,
+            "shell_J": 0.109914853637111,
+            "exterior_max": 0.0066323713697282235,
+            "exterior_min": -0.006197525226576833,
+            "interior_max": 0.006160025629990747,
+            "interior_min": -0.0071284177734541095,
+            "middle_max": 0.00044437034270546977,
+            "middle_min": -0.000599816124592412
+          },
+          "native_projected_gradient": 2.59257934922558e-7,
+          "fine_projected_gradient": 0.007163984371646977
+        },
+        {
+          "role": "full",
+          "degree": 90,
+          "ordinal": 200,
+          "C_mm": 8.977422205948898,
+          "C_over_C0": 1,
+          "x_sha256": "8cad24f7bc8e38032272d054bfbc3248bbecd1b770328d971a2fa43fb4e4c250",
+          "native": {
+            "membrane_J": 0.006336911342531913,
+            "bending_J": 0.3859513048232593,
+            "shell_J": 0.3922882161657912,
+            "mid_abs": 0.0010726014153561716,
+            "surface_abs": 0.012379094212498925
+          },
+          "coarse": {
+            "membrane_J": 0.00633691134254092,
+            "bending_J": 0.38595130482330003,
+            "shell_J": 0.392288216165841,
+            "exterior_max": 0.012379094212498548,
+            "exterior_min": -0.011966664423672719,
+            "interior_max": 0.012107636070662349,
+            "interior_min": -0.012099494992061584,
+            "middle_max": 0.0010726014153556193,
+            "middle_min": -0.0007497126372681429
+          },
+          "fine": {
+            "membrane_J": 0.006336675862266922,
+            "bending_J": 0.38647449404321743,
+            "shell_J": 0.39281116990548437,
+            "exterior_max": 0.012378831769725892,
+            "exterior_min": -0.011966661123428307,
+            "interior_max": 0.012101476925001606,
+            "interior_min": -0.012126319092389978,
+            "middle_max": 0.0010749296433632681,
+            "middle_min": -0.0007496079444470817
+          },
+          "native_projected_gradient": 2.4206477799439233e-7,
+          "fine_projected_gradient": 0.013426205674285313
+        },
+        {
+          "role": "zero",
+          "degree": 90,
+          "ordinal": 224,
+          "C_mm": -3.552713678800501e-15,
+          "C_over_C0": -3.9573873182062123e-16,
+          "x_sha256": "2219f2743ba5d69ca209708ad52ebb4d13273b082bd879c3197ce4b9a8349a22",
+          "native": {
+            "membrane_J": 0.0017583152528233765,
+            "bending_J": 0.10801182878253762,
+            "shell_J": 0.109770144035361,
+            "mid_abs": 0.0005955950130450041,
+            "surface_abs": 0.007068556434613811
+          },
+          "coarse": {
+            "membrane_J": 0.001758315252820109,
+            "bending_J": 0.10801182878253558,
+            "shell_J": 0.10977014403535569,
+            "exterior_max": 0.006630336579427689,
+            "exterior_min": -0.006196934362020711,
+            "interior_max": 0.0061552462371480985,
+            "interior_min": -0.007091180891227314,
+            "middle_max": 0.00044435259285094636,
+            "middle_min": -0.0005982947226185078
+          },
+          "fine": {
+            "membrane_J": 0.0017582583761046322,
+            "bending_J": 0.108156595260694,
+            "shell_J": 0.10991485363679863,
+            "exterior_max": 0.006632371465573666,
+            "exterior_min": -0.006197525197599864,
+            "interior_max": 0.006160025602139272,
+            "interior_min": -0.007128417651992862,
+            "middle_max": 0.0004443703382453428,
+            "middle_min": -0.0005998160191384418
+          },
+          "native_projected_gradient": 9.554656701417363e-8,
+          "fine_projected_gradient": 0.007163951760007582
+        }
+      ]
+    },
+    "cycle": {
+      "kind": "cycle",
+      "states": 74,
+      "material_size": "H150",
+      "h_mm": 0.8,
+      "scale": 1,
+      "native_grid": [
+        48,
+        128,
+        17,
+        5
+      ],
+      "readback_grids": [
+        [
+          48,
+          128
+        ],
+        [
+          96,
+          256
+        ]
+      ],
+      "producer_checkpoint_signature": "37c04b0d552851a4c0f877b0fb97a7ec3557c4ec5bbd4b08c4757b4ded63d444",
+      "stationarity_gate": 0.00002,
+      "matched_state_manifest_entries": 74,
+      "matched_text_parent_links": 74,
+      "independent_chains": 1,
+      "counts": {
+        "native": 74,
+        "fine": 4,
+        "producer_global": 74,
+        "producer_regional": 66,
+        "producer_three": 4,
+        "strict_global": 70,
+        "strict_global_failed": 4,
+        "strict_global_undefined": 0,
+        "strict_three": 0
+      },
+      "combinations": {
+        "producer": {
+          "100": 0,
+          "101": 0,
+          "110": 0,
+          "111": 4,
+          "000": 0,
+          "001": 0,
+          "010": 8,
+          "011": 62
+        },
+        "strict": {
+          "100": 0,
+          "101": 4,
+          "110": 0,
+          "111": 0,
+          "000": 0,
+          "001": 0,
+          "010": 8,
+          "011": 62
+        }
+      },
+      "zero_fine_values": [],
+      "strict_failed_metrics": {
+        "membrane_J": 1,
+        "bending_J": 1,
+        "shell_J": 1,
+        "interior_max": 3
+      },
+      "endpoints": [
+        {
+          "role": "well",
+          "degree": 30,
+          "ordinal": 6,
+          "C_mm": 4.384057180274824,
+          "C_over_C0": 0.488342541957058,
+          "x_sha256": "a86802b2131cbacfae50961c0e9830902ca43e49146f0ee085ccd5f1c1c818ad",
+          "native": {
+            "membrane_J": 0.0015279376888974786,
+            "bending_J": 0.08389502590325304,
+            "shell_J": 0.08542296359215053,
+            "mid_abs": 0.0005891710669543762,
+            "surface_abs": 0.006192166685235092
+          },
+          "coarse": {
+            "membrane_J": 0.0015279376888955095,
+            "bending_J": 0.08389502590325144,
+            "shell_J": 0.08542296359214695,
+            "exterior_max": 0.005699978531588112,
+            "exterior_min": -0.005735851871731482,
+            "interior_max": 0.005508992485293204,
+            "interior_min": -0.0062206351691947975,
+            "middle_max": 0.00042527567609510874,
+            "middle_min": -0.0005897679374328134
+          },
+          "fine": {
+            "membrane_J": 0.001527894147205514,
+            "bending_J": 0.08400362052288102,
+            "shell_J": 0.08553151467008653,
+            "exterior_max": 0.005700128910237377,
+            "exterior_min": -0.0057370836268391704,
+            "interior_max": 0.005509610620980342,
+            "interior_min": -0.00625105763814782,
+            "middle_max": 0.00042570785332753905,
+            "middle_min": -0.000592223446655678
+          },
+          "native_projected_gradient": 5.8789835464960786e-8,
+          "fine_projected_gradient": 0.005405759873307106
+        }
+      ]
+    }
+  },
+  "thirty_degree_zero_minus_well_J": {
+    "membrane_J": {
+      "native": 0.0002303776070196053,
+      "coarse": 0.0002303776070183073,
+      "fine": 0.00023036427199524733,
+      "abs_change": 1.3335023059954723e-8,
+      "relative_to_abs_fine": 0.000057886680709888204
+    },
+    "bending_J": {
+      "native": 0.024116802836190915,
+      "coarse": 0.024116802836190526,
+      "fine": 0.024152974695189913,
+      "abs_change": 0.00003617185899938702,
+      "relative_to_abs_fine": 0.0014976150745767427
+    },
+    "shell_J": {
+      "native": 0.02434718044321052,
+      "coarse": 0.02434718044320884,
+      "fine": 0.024383338967185156,
+      "abs_change": 0.00003615852397631514,
+      "relative_to_abs_fine": 0.0014829193009610745
+    }
+  },
+  "combination_order": [
+    "fine_stationarity",
+    "global",
+    "producer_regional"
+  ],
+  "rule": "Each of nine global quantities uses abs(coarse-fine)/abs(fine). A zero fine value has an absolute and path-peak diagnostic; relative status is undefined. Compact readbacks preserve regional flags and failed names only.",
+  "interpretation": "These are actual fixed-field readbacks and native equilibria. Independent stationarity, displacement-space, angle-step and physical convergence remain separate."
+}

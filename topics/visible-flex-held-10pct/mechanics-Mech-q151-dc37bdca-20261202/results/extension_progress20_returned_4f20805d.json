@@ -1,0 +1,119 @@
+{
+  "schema": "q151-extension-progress20-returned-h080-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "parent_main": "4fe7dc896d220f7c8457610113a4812f477edb8b",
+  "checkpoint": "4f75c9e64cb9982ed4044782137d6d4e8d47713e",
+  "official": {
+    "run": "46931697963",
+    "job": "143649483014",
+    "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "artifact_id": 15686826846,
+    "artifact_bytes": 2491379,
+    "artifact_sha256": "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39",
+    "created_utc": "2026-12-03T04:45:48Z"
+  },
+  "verified_scope": {
+    "text_provenance": true,
+    "small_result_consistency": "results/free_shell_H150_h080_K17_root_consistency_4f20805d.json",
+    "independent_binary_audit": false,
+    "physical_case_converged": false
+  },
+  "report_derived": {
+    "h_mm": 0.8,
+    "zero_state_source": "text_gates.paths.amplitude.endpoints[degree=0,role=zero].fine",
+    "zero_Um_over_h_J_per_mm": 0.002197823251268759,
+    "zero_Ub_over_h3_J_per_mm3": 0.21124334967872788,
+    "zero30_minus_well30_J": 0.024383338967185156,
+    "prescribed_barrier_reused_J": 0.39998843553705,
+    "energy_gap_over_prescribed": 0.060960109845292224,
+    "scope": "Fixed-field gap, not a converged escape barrier."
+  },
+  "earlier_log_move": {
+    "sha256": "057253b66496835a79603c5e9eb410912cb7b5dfc48975af14b058b8d3a1296f",
+    "bytes": 20552,
+    "start": 25551,
+    "end": 36150
+  },
+  "actual_transfer_limit_error": {
+    "mode": "GitHub API during terminal outage",
+    "over_100000_bytes": [
+      {
+        "name": "run.json",
+        "bytes": 178653
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.csv",
+        "bytes": 175790
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+        "bytes": 164523
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json",
+        "bytes": 321696
+      }
+    ],
+    "compressed_readbacks_transferred": [
+      "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+      "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz"
+    ],
+    "limitation": "These transfers exceeded the repository's text-only, <100000-byte API fallback. No further large or binary source transfer or chunking was used after identifying the error. No individual state NPZ was transferred by API."
+  },
+  "new_equilibrium_solves": 0,
+  "new_jobs": 0,
+  "active_request_unchanged_sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea",
+  "files": {
+    "results/free_shell_H150_h080_K17_summary_4f20805d.json": {
+      "sha256": "8d80db03d67fa462fa244740c7866323ae1bd3499a321720789282779e196d48",
+      "bytes": 29018
+    },
+    "results/free_shell_H150_h080_K17_states_4f20805d.csv": {
+      "sha256": "f227373fc1464b507e997b99dbb0f3afdc2db50779f885b191491a2aed7d07fe",
+      "bytes": 84533
+    },
+    "results/free_shell_H150_h080_K17_text_gates_4f20805d.json": {
+      "sha256": "e2176ead95c70e459833022d9948abd53cf039f428364ebf1792ba0cae075f40",
+      "bytes": 22979
+    },
+    "scripts/free_paths_recover_returned_case_4f20805d.py": {
+      "sha256": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+      "bytes": 15229
+    },
+    "scripts/free_paths_returned_text_gates_4f20805d.mjs": {
+      "sha256": "adcd5e9ebfb5da4faaf732a630070ae62cfe692b91368c916bb8f07fb94f48cf",
+      "bytes": 9837
+    },
+    "parameters/free_shell_H150_h080_K17_summary_4f20805d.json": {
+      "sha256": "ac66089d809fb8446b76cebaaf149d0b03590ffdb8db473fd303b4175b0b4694",
+      "bytes": 7817
+    },
+    "notes/AMPLITUDE_H150_H080_K17_RETURNED_4f20805d.md": {
+      "sha256": "45f511f5756798f897c3e2db97a171f11025cc40990f9918dfaf1ab68b9411a7",
+      "bytes": 5669
+    },
+    "notes/AMPLITUDE_FOLD_REPORT_DETAIL_4f20805d.md": {
+      "sha256": "767d59b4ea68544d79290324eb15305bccaf8c470c82ccb4fec4231cfbec42e1",
+      "bytes": 1180
+    },
+    "results/free_shell_H150_h080_K17_root_consistency_4f20805d.json": {
+      "sha256": "a35bd45d6bf445e65faf67138fa4305951ab16e241240391851a1cf5b97bd162",
+      "bytes": 1476
+    },
+    "notes/RUN_LOG_4f20805d_20261203_early.md": {
+      "sha256": "12502b2060c3ca4726d4d8d63258f38bb0efd86ffaaf52555a9115e1f65d0e65",
+      "bytes": 20850
+    }
+  },
+  "source_manifest_pending_merge": {
+    "extension_4f20805d": {
+      "H150_h080_K17": {
+        "parameter": "parameters/free_shell_H150_h080_K17_summary_4f20805d.json",
+        "summary": "results/free_shell_H150_h080_K17_summary_4f20805d.json",
+        "text_gates": "results/free_shell_H150_h080_K17_text_gates_4f20805d.json",
+        "archive_independently_read": false,
+        "physical_case_converged": false
+      }
+    }
+  }
+}
