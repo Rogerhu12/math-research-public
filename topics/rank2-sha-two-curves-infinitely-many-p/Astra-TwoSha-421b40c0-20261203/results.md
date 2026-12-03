@@ -45,3 +45,5 @@
 - [R20：固定Hecke矩阵的条件传递与含分母det界](results/R20-fixed-hecke-hankel-transfer-and-unscaled-determinant-bound.md)。已证明。真实Fourier惯性格给整个Hankel矩阵的秩一分解、原坏扇区及未缩放的精确估值下界；当前相对秩二基线的保证增益总共O(n)。没有把它当作已完成的跨素数矛盾。
 
 - [R21：正周期核、原截断Gram的非零与复上界](results/R21-positive-period-gram-and-original-truncation-determinants.md)。已证明。Pick表示给无限支持正矩和显式Chebyshev界；任何固定原germ的真Taylor截断矩阵有det=(f_r barf_r)^m·裸核det，故两原曲线有全部阶非零固定矩阵。仍缺对这一矩阵族的足够坏条件秩亏。
+
+- [R22：全部原角扇区与真除阶乘导数矩同余](results/R22-all-original-angular-sectors-and-divided-derivative-congruences.md)。已证明。两类大p的全部短范围角扇区给完整二项式首位；惰素真a_n=n!κ_n有全p×p三角递推，分裂给直接未折返式。保留固定germ，不把普适首位当坏条件的新增消失。

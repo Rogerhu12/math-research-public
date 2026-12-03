@@ -138,3 +138,6 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [R21](results/R21-positive-period-gram-and-original-truncation-determinants.md)在同一超几何BU核上证明g(z)=1−1/(BU)为Pick函数，其正矩测度有无限支持且总质量23/54。因此所有裸Hankel都严格正，有D_m≤(23/54)^m4^{−(m−1)²}。更具体，对任何固定原标记germ F首项f_rt^r，取P_i为真实截断至r+i，则固定系数矩阵−[t^{i+j+2r+2}]P_i·barP_j/(BU)的det**精确**等于(f_r barf_r)^m倍的同一对称裸核det；高Taylor系数由三角基变换完全消去。原两germ的r=1非零已登记，故此族非零与复界均已支付。欠缺的是将两坏块传入这些精确截断条目，并控制丢掉的尾项；不能把R20另一份矩阵的局部界挪来直接使用。
+
+
+[R22](results/R22-all-original-angular-sectors-and-divided-derivative-congruences.md)不再只取中央角：同一真实整Hecke投影逐个r给p^jκ_{jM+r}首位，惰素为c^j·binom(r+j,j)κ_r，分裂为(−c)^j·binom(r,j)κ_r，0≤r<M、j<p。惰素a_n=n!κ_n在n=jp+s的全p×p范围给明确下三角公式，s<j为零；普通未折返区域也有直接公式。这支付了原其他角扇区的真实背景关系。目标坏条件的额外p位只在r=0另给，尚需将其传给可获足够增益的同一固定det；首位全角关系本身对任意整germ成立。
