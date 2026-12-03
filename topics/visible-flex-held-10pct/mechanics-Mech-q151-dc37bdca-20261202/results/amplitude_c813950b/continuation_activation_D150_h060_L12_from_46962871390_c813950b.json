@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 03:42:48 UTC",
+  "status": "activation_prepared_no_new_equilibrium",
+  "request_path": "parameters/amplitude_native_cycle_D150h060_L12_from_46962871390_same_source_c813950b.json",
+  "request_git_blob_sha": "2e2fcf4675cadf2bfd0be4d91249f074cff3f82f",
+  "request_sha256": "b2c69cb018536c8d9c5affe665b9c83888bd56e8ebb17cde64805423f5690989",
+  "request_source_commit": "e13ad97883a2b46a7ab3205086e3ebc4cc223f38",
+  "numerical_source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+  "resume_run_id": "46962871390",
+  "parent_artifact_id": 15679352410,
+  "parent_artifact_sha256": "d1c28e8fdb00a27d033d612fef95a661f90ca18a21e787d8873cfeb3a68775ff",
+  "parent_segment_sha256": "96609909db04c044880f5bdd2e9a32ae8d41cf7dbdbc5f9256177127e2255c08",
+  "local_second_zip_read_performed": true,
+  "physical_gates": "All existing stationary, true-Hessian, material-axis and continuation-prefix checks remain required.",
+  "outage_context": {
+    "terminal_available": false,
+    "transport": "README section 8 small UTF-8 file fallback",
+    "public_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "private_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+    "last_successful_private_pull_utc": "2026-12-03T02:30:43.083505Z",
+    "later_private_pull_attempts": "03:25 ENOSPC; 03:28 replacement partial clone exited 247; no successful pull after these attempts",
+    "api_observation_is_not_git_pull": true
+  }
+}
