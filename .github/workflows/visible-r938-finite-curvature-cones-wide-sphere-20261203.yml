@@ -1,0 +1,170 @@
+name: Continue the physical wide sphere in finite curvature cones
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-finite-curvature-cones-wide-sphere-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/continue-the-true-wide-sphere-in-finite-curvature-cones-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  physical:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 165
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/continue-the-true-wide-sphere-in-finite-curvature-cones-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_reduce_the_true_phase_and_curvature_of_the_returned_sphere_with_finite_position_cones.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_signed_affine_ellipsoid_position_with_full_ordered_matrix_separation.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_spatially_varying_convex_family_of_complete_wide_cap_positions.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_e36c_sphere_in_regular_native_ball_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_actual_hard_ball_wide_sphere_in_the_entire_Cartesian_position_space.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_actual_hard_diameter_sphere_on_ordered_heights_and_registered_spatial_shells.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enforce_a_whole_sphere_diameter_by_a_physical_radial_map_and_fit_its_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r938_balance_the_six_actual_Cartesian_ball_proposals_with_real_phase_and_curvature_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_free_polar_cap_with_a_whole_origin_ball_and_physical_thickness.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_continuous_origin_ball_of_a_registered_Cartesian_Hermite_Fourier_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_sparse_full_Cartesian_metric_and_polar_shape_of_the_actual_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_the_two_real_axis_peaks_and_take_one_clamped_physical_Hermite_step.py
+            /topics/visible-flex-new-mechanism/computations/continue-the-true-wide-sphere-in-finite-curvature-cones-20261203.json
+      - name: Check the official input archive identities
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          for key in ('parent','previous','hard','cuts','paid','returned','convex','signed'):
+              v=cfg[key]
+              a=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{v['artifact']}"]))
+              assert a['id']==v['artifact'] and a['workflow_run']['id']==v['run'] and not a['expired']
+              assert a['size_in_bytes']==v['archive_bytes'] and a['digest']=='sha256:'+v['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: clamped-physical-wide-and-free-carts-47062752065-1
+          path: parent
+          run-id: 47062752065
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: sparse-global-Cartesian-polar-wide-cap-47083452041-1
+          path: normal
+          run-id: 47083452041
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: six-paid-wide-cap-physical-cuts-47092574678-1
+          path: cuts
+          run-id: 47092574678
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: hard-radial-physical-wide-cap-47096316259-1
+          path: hard
+          run-id: 47096316259
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: resumed-physical-Schur-wide-cap-47109523159-1
+          path: returned
+          run-id: 47109523159
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: complete-convex-wide-sphere-47113710996-1
+          path: convex
+          run-id: 47113710996
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: signed-affine-wide-sphere-47117178709-1
+          path: signed
+          run-id: 47117178709
+          github-token: ${{ github.token }}
+      - name: Verify the original ZIP bytes and recover the exact first finite directions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          p=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())['paid']
+          zip_path=Path('verified-physical-plans.zip')
+          with zip_path.open('wb') as stream:
+              subprocess.run(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}/zip"],stdout=stream,check=True)
+          raw=zip_path.read_bytes()
+          assert len(raw)==p['archive_bytes'] and hashlib.sha256(raw).hexdigest()==p['archive_sha256']
+          folder=Path('paid');folder.mkdir()
+          with zipfile.ZipFile(zip_path) as z:
+              for name in [p['plans_name'],p['state']['name'],p['factor']['name'],p['summary']['name']]:
+                  members=[f for f in z.namelist() if Path(f).name==name]
+                  assert len(members)==1
+                  data=z.read(members[0]);(folder/name).write_bytes(data)
+                  print('PAID_SCHUR_FILE',name,len(data),hashlib.sha256(data).hexdigest())
+          PY
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the fixed scientific libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Solve finite all-direction conditions and measure the frozen physical spheres
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfgpath=base/os.environ['CFG'];cfg=json.loads(cfgpath.read_bytes())
+          for p,blob,h in cfg['sources']:
+              raw=(base/p).read_bytes()
+              assert hashlib.sha256(raw).hexdigest()==h
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==blob
+              compile(raw,str(base/p),'exec')
+          out=Path('readings');out.mkdir()
+          tick=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(base/cfg['source_path']),'--config',str(cfgpath),'--parent','parent','--normal','normal','--cuts','cuts','--hard','hard','--paid','paid','--returned','returned','--convex','convex','--signed','signed','--out',str(out)])
+          r=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],returncode=code,outer_ns=time.perf_counter_ns()-tick,source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(cfgpath.read_bytes()).hexdigest())
+          def view(v):
+              keys=('common','layout_common','mean_common','phase','k','focal','flow','D_sample_lower','room','min_area','worst_common','worst_curvature','file','motion','chord')
+              return {k:v[k] for k in keys if k in v}
+          if (out/'summary.json').exists():
+              raw=(out/'summary.json').read_bytes();s=json.loads(raw)
+              r.update(status=s['status'],contained_ns=s['contained_ns'],error=s.get('error'),traceback=s.get('traceback'),
+                  source=s.get('source'),accepted=s['accepted'],state=s.get('state'),room=s.get('room'),
+                  geometry_coefficients=s.get('geometry_coefficients'),layouts=s.get('complete_layouts'),
+                  baseline=s.get('initial_budgets'),final_budgets=s.get('final_budgets'),joint_held=s.get('joint_held'),
+                  joint_clock_file=s.get('joint_clock_file'),held=[view(v) for v in s.get('held',[])],checks=s.get('checks',[]),
+                  reproduction=s.get('parent_map_reproduction'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  steps=[dict(index=q['index'],before=q['before'],accepted=q.get('accepted'),after=q.get('after'),stop=q.get('stop'),
+                      plan=q.get('plan'),fraction=q.get('fraction'),actual_gain=q.get('actual_common_gain'),cone_gain=q.get('cone_common_gain'),
+                      proposals=q.get('proposals'),exchange=[(v['index'],v['requested_reward'],v['attained_reward_lower_on_work'],
+                          v['largest_secular_upper_minus_ray'],v['minimum_curvature_whitening'],v.get('lp',{}).get('status'))
+                          for v in q.get('exchange',[])],
+                      trials=[(t['plan'],t['fraction'],t.get('cone_common_gain'),t.get('actual_common_gain'),t.get('error'))
+                          for t in q.get('trials',[])]) for q in s.get('steps',[])])
+          (out/'receipt.json').write_text(json.dumps(r,allow_nan=False)+'\n')
+          print('FINITE_CURVATURE_CONES '+json.dumps(r,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: finite-curvature-cones-wide-sphere-${{ github.run_id }}-${{ github.run_attempt }}
+          path: readings/
+          if-no-files-found: warn
+          retention-days: 7
