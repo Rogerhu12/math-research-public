@@ -24,6 +24,8 @@
 
 - [R9：真实亏格三曲线上的固定单位路径及二步Selmer局部满射](results/R9-a-fixed-geometric-path-realizing-the-real-quadratic-unit.md)：显式Pell单位 ε² 实现唯一混合中心；每个原通常一层Selmer类均可升举，中央单位线填满局部自由度，因此此商不能给Sha维数上界。
 
+- [R10：同一第二类核与原算术二、三阶矩](results/R10-one-universal-second-kind-logarithm-for-the-original-two-arithmetic-moments.md)：在真实极限中消掉标记纤维修正，核为固定 Q、dQ=−xω；已刊晶体单位分解进一步换为 L_E(t(P)^p)。保留原H权，尚无联合非消失。
+
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。上述结果均为中间进展，尚未证明无穷多个研究素数的结论。

@@ -75,3 +75,7 @@ $[U^2]M_{J,p}=[U^3]M_{J,p}=0\quad\text{于特征零。}$
 ## 最新实际迹接口
 
 本会话 [R8](results/R8-original-low-mellin-coefficients-as-division-traces-on-the-universal-vector-extension.md) 将原单一 Mellin 的二、三系数表示为同一通用向量扩张上固定 H/W 在 p 幂扭点的归一化对数迹极限，误差估价随深度增长。对每个惰素 p，已证 Tr_[p] H=-pH 和 Tr_[p](HW)=-HW；目标迹增量的首项是明确的有理加权方差。其余命题仍是：无穷多个 p 上两个极限不能同时为零。该改写保留原比较对象，尚未缩短非消失量词。
+
+## 实际几何单位与第二类核
+
+[R9](results/R9-a-fixed-geometric-path-realizing-the-real-quadratic-unit.md) 在固定亏格三曲线上实现实二次单位的真实二步路径；这个二步商的全局Selmer到两原通常一层及局部晶体集合均满射，故单位非零没有压低通常Sha维数。[R10](results/R10-one-universal-second-kind-logarithm-for-the-original-two-arithmetic-moments.md) 以积分迹估计把 R8 的核 W 换为固定 Q（dQ=−xω），再用已刊 BKY2017 晶体分解换成 L_E(t(P)^p)。已付核的正规化，未付原 H 加权 log²/log³ 迹的跨素数非消失。固定横向单位在线性分解中非零，但从二阶原矩中恰好缩放掉。
