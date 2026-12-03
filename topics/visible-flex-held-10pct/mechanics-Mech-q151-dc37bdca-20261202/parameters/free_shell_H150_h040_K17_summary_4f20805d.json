@@ -1,0 +1,41 @@
+{
+  "schema": "q151-case-summary-args-v2",
+  "runtime": "node>=18; only built-in modules are used",
+  "script": "scripts/amplitude_case_summary_4f20805d.mjs",
+  "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+  "argv": [
+    "results/runs/46931697963/extension-1-free-all-H150-h040-K17/run.json",
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "results/free_shell_H150_h040_K17_summary_4f20805d.json",
+    "results/free_shell_H150_h040_K17_states_4f20805d.csv",
+    "15676207705",
+    "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+  ],
+  "output_sha256": {
+    "summary": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051",
+    "states_csv": "7435beca9cc90a97885e284827eb440bf66ccbc3860dabb38e817adc6bb9c76c"
+  },
+  "physical_solves": 0,
+  "artifact_sha256": "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e",
+  "artifact_bytes": 2490263,
+  "artifact_id": 15676207705,
+  "job_id": "143649483033",
+  "artifact_created_utc": "2026-12-03T01:51:09Z",
+  "run": "46931697963",
+  "case": "free-all-H150-h040-K17",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "receipt_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+  "receipt_git_blob": "ca2e46b6244988a39164f14e2960cb9d21634459",
+  "audit_script": "scripts/free_paths_archive_fine_gate_4f20805d.py",
+  "audit_script_sha256": "3cbda417b8c9061507e8688231e310bd7399fe9b123cf0c68102eea20ba65be6",
+  "audit_argv": [
+    "--archive",
+    "{artifact_zip}",
+    "--receipt",
+    "results/runs/46931697963/extension-1-free-all-H150-h040-K17/run.json",
+    "--parameters",
+    "parameters/free_shell_H150_h040_K17_summary_4f20805d.json",
+    "--out",
+    "results"
+  ]
+}
