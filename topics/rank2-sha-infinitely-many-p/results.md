@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1119（已证明）**：[相对类群的深度界定原完整角色上端的模p损失](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)。同一R1093真Hall单位，令s=length_B TC_F，b为最大π块长，n=max(0,p−1−s)，r为所有p地方的真实Kummer轨长；则n−r≤min(b,p−1)，故r≥max(0,p−1−s−b)。norm-one与ℓ处底单位p整除使全局strict Kummer kernel杀extended/ramified ideals，双对偶落在TC_F的共轭块。Hall首导零使该整个模p轨只在真实upper坐标；全upper零迫同一Cl(F)_χ的p-rank≥(p−1)/2。尚未给无穷p上小s，坏Sha仅迫末端零，不能套全轨零的下界。
+
 - **R1118（已证明）**：[原忠实Hall类的精确相对点格指数](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)。在原解析秩一的degree-p环类域族，真实Oz_H=π^{d_eta}M₀，d_eta=e′_eta+length_O whole Sha′_eta；忠实变簇的全部通常群由Zhang有限，未假设原基域有限。JLK单角色系数主猜想适用此p，非归一化迹和ℓ局部H²的各一π精确抵消，实际对偶different格统一运输。真D模p非零 iff d=0，真J模p非零 iff d≤1；后者由R1091使原E137/Q whole Sha[p∞]=0（split/inert）。惰p另有min(d,p−1)=min(s_ℓ,p−1)。研究p无界已知，但指数小于等于1在无穷p上未付。
 
 - **R1117（已证明）**：[原Hall单位的两局部对数坐标在代数数上联合线性独立](results/R1117-both-original-hall-unit-logarithmic-coordinates-are-linearly-independent-over-algebraic-numbers.md)。任意允许p∥ℓ+1及P∈Q[C_p]、P(ζ_p)≠0，真实B、C=(A^σ−(1+p)B)/p²的前p−1个ray转移共2(p−1)个值在Qbar上线性独立。原full conductor Fourier与Brumer只在全局units⊗Qbar上用；σ同时作用Teich系数使A^σ与B来自不同Δ角色。真D、二阶J及两balanced产品均保。故指定上端整坐标特征0非零、C/B超越，但缺模p或可用深度的估值界。

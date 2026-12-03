@@ -40,4 +40,6 @@
 
 - 2026-12-03 21:43:45 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1117，usual代理独核原local lattice (2)、F/Q分解群及σ(w₀)=w₀。σ同时对Teich和δ作用，reindex保eω；B来自eωᵖ，全局单位空间的两字符直和后才用Brumer，绝未用Qp系数Leopoldt单射。直接读Rousseau的Brumer定理全文及原Brumer论文入口；R1093 full-conductor证明不依赖先前density处方。D、J在ζ_p的实际值与balanced双投影已核；有限估值尚不付可用p精度。补记R1116全部非快进重拉读点，后续发布逐次将真实pull SHA写入H。21:37执行器中断，确认R1117尚未到远端后从完整稿恢复；两库重新partial clone、恢复index，私库真实pull恢复，研究未停。
 
-- 2026-12-03 21:52 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1118整个忠实点格论证及最新actual dual different段；直接读JLK Def3.5、Lemma3.7完整非平均trace公式和Th5.2/Cor5.3（允许order-p单角色，非equivariant μ假设），Zhang ThA，及本库R1091 B=b=1。θ的primitive invariant Q给π，ℓ处H²给π，两者抵消；local有限点线非零用未分歧局部域与Φp不可约逐式。基域rank2只杀底类，未假设base Sha有限；inert首分点Kummer保同一z_H与原Hall单位及cyclic长度。H到限前原位逐字归档至R1117，保全部读点链。R1117远端bb10d589已确认。主目标仍未完成，继续真实d的跨p上界。
+- 2026-12-03 21:50:24 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1118整个忠实点格论证及最新actual dual different段；直接读JLK Def3.5、Lemma3.7完整非平均trace公式和Th5.2/Cor5.3（允许order-p单角色，非equivariant μ假设），Zhang ThA，及本库R1091 B=b=1。θ的primitive invariant Q给π，ℓ处H²给π，两者抵消；local有限点线非零用未分歧局部域与Φp不可约逐式。基域rank2只杀底类，未假设base Sha有限；inert首分点Kummer保同一z_H与原Hall单位及cyclic长度。H到限前原位逐字归档至R1117，保全部读点链。R1117远端bb10d589已确认。主目标仍未完成，继续真实d的跨p上界。
+
+- 2026-12-03 21:52:28 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1119，同读R1082实际两log整格和R1093(7)–(10)的原底单位指数、ambiguous-class生成。global unit norm的Kummer corestriction与Artin transfer逐式相同，所有ℓ地方p幂残余及p地方定义杀类；full Fp空间后才延k，避免虚拟k根扩张。TC的Frobenius共轭块限cyclic strict kernel；U2的j≥2确只使B模p零，余为原upper。修正上一日志时间为R1118实际pull/push时间21:50:24。新Heisenberg/Cheb小s构造仍双审，未入结论。

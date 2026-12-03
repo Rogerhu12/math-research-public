@@ -13,6 +13,8 @@
 
 5. **实际解析秩一忠实点格的新门。** [R1118](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)把原Hall权一z_H的真实O指数精确写成d_eta=e′_eta+length whole Sha′_eta。R1082解析秩一族有无界p，且各d有限；须证无穷这些p有d≤1，即原二阶矩J模p非零，由R1091给whole基域Sha[p∞]=0。两处各一π已精确抵消，不把主猜想的归一化迹除以p。惰p的原division单位s满足min(d,p−1)=min(s,p−1)，可寻同一个单位的模p本原输入。解析族与R1093额外Artin测试的相交、以及任何跨p的d上界均未声称。
 
+6. **同一完整角色的实际upper轨已有定量损失界。** [R1119](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)给n−r≤min(b,p−1)，n=max(0,p−1−s)，其中s=length TC_F、b最大块、r原Hall在全部p地方的模p轨长。首导零令所有r均在真实upper坐标。须在同一允许辅助族压小s、b；全upper零才迫Cl(F)的p-rank≥(p−1)/2，原坏p的terminal D/J零不足以触发该下界。固定p的Heisenberg governing-fields选择尚未核完，不记为已证。
+
 以下旧分支仍按原未解状态保留；完整旧说明与新证明链接均在上述归档，不重做已登记结论。
 
 ## 原超奇异低阶候选已排除
