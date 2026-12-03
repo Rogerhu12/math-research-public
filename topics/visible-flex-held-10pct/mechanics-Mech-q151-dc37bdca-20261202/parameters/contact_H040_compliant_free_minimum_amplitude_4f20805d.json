@@ -1,0 +1,79 @@
+{
+  "schema": "q151-thin-compliant-free-historical-branch-sources-v1",
+  "thickness_mm": 0.4,
+  "original": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+    "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+    "artifact_id": 15700952625,
+    "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+    "zip_bytes": 1373598
+  },
+  "received_summary": "results/contact_h040_compliant_free_full_cycle_received_4f20805d.json",
+  "received_summary_sha256": "3a8cf9778bc7bb3961a8da9ae012c3405c0eca745dc5ce38be9c1883506e63b7",
+  "compact_curve_sha256": "87c54b9083244a0511da9edd5a3e2a04f160e8ed8b6cb4e62f71bf7683be8266",
+  "original_members": {
+    "cycle.json": "99b9714852e29b2d95d5c3b394276d40eaef8272b1b22a77fe42a54c0277b489",
+    "states.npz": "ab1246c7e0c38cbe7dd13e96051357a169b9804957eed5328f437b04bd5401d7",
+    "readback.json.gz": "a5d782f91104181bb9da0499c5260f8dfabff5ed566d78a94b4cc1b994d5f9ba"
+  },
+  "states": {
+    "minimum_amplitude": {
+      "index": 54,
+      "theta_deg": 270,
+      "direction": "increasing",
+      "x_sha256": "910b690a219859ddb9a759a60a6a9a698fe74329ccfafc2f4b946c27aeff55a6",
+      "finger_travel_mm": [
+        2.2620667285675813,
+        2.262055554428818
+      ],
+      "finger_force_N": [
+        2.2620671489888253,
+        2.262054031135038
+      ],
+      "amplitude_ratio": 0.7520918071343443,
+      "total_potential_J": 0.044139633591375474,
+      "torque_Nm": 1.1667200340453877e-7
+    },
+    "force_candidate": {
+      "index": 59,
+      "theta_deg": 295,
+      "direction": "increasing",
+      "x_sha256": "bcd7139d702a68550994c417cf537c2dcaa949815d28306b0df7271e9973e792",
+      "finger_travel_mm": [
+        2.533480745149766,
+        2.5335065249071094
+      ],
+      "finger_force_N": [
+        2.5334795536089127,
+        2.5335090535112306
+      ],
+      "amplitude_ratio": 1.177824747555822,
+      "total_potential_J": 0.0277191938454575,
+      "torque_Nm": -0.07312564202589511
+    },
+    "surface_candidate": {
+      "index": 89,
+      "theta_deg": 275,
+      "direction": "decreasing",
+      "x_sha256": "e3bea8eb111117271f95f41542c1212a73b077ff49c94d6be0ef3a29a89c993c",
+      "finger_travel_mm": [
+        2.2555183559103877,
+        2.255523150983311
+      ],
+      "finger_force_N": [
+        2.2555165260980785,
+        2.2555265107993714
+      ],
+      "amplitude_ratio": 0.8024149293629984,
+      "total_potential_J": 0.043208696906935296,
+      "torque_Nm": -0.018983513349827896
+    }
+  },
+  "correct": [
+    "minimum_amplitude"
+  ],
+  "scope": "Correct the signed original minimum of the two-component lobe amplitude. Read the signed native minus-finger maximum and independently sampled surface maximum as separate historical fields, with no substitution of their controls."
+}
