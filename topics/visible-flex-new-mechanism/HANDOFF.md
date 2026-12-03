@@ -26,7 +26,7 @@ R=.31/宽.15，固定腰半弦差>.9323；原6fd6保护到cut68/A=.3013154110224
 [四步全Cartesian](notes/R938-four-new-physical-cartesian-ball-steps-and-the-measured-loss-of-radial-room.md)47101084032：fine common.07078876/phase.13054427/κ3.66728032；state58184/e36c8eed，art15715548082/38579973/f82a28e7。D下浮读贴球壁，不是真严密下界。
 [root原生球坐标](results/R938-a-Cartesian-ball-chart-without-boundary-division-and-with-a-quantified-interior-reserve.md)：更新值无1/h，D_zF=LQ、Q=(1+|x|²)I−2xxᵀ；全材料|z|≤η推h新≥h旧/(√(1+η²)+η)²。所有C²Cartesian方向仍自由；改变L须重付r≥L/5。
 [九步actual](notes/R938-nine-regular-native-ball-steps-with-a-global-room-bound-on-the-wide-cap.md)47104392148/job144246191676：源17ea59ad、配置c101b11b、trigger7192bb53，从e36c新9步全部接受；0旧fit/PDE。r=.306，严格h>.009863320376，D<3.044871723625，材料比>.30618695；fine common.066772111/phase.123278662/κ3.493555967，rκ1.069028126、法弦1.005288827，.23流+.114299839。仍未过度量/厚度。state185648/8e526fa0，summary223112/7a58ec02，art15716449038/38833689/d1960472；外334437046162ns含333708373278ns。三完整图e71e0454/d6191195/209536ef。
-九次LSMR均245/flag7，非线性极小证明。真实Xtt差分.00167555/.00082951/.00040636比约2；C²跨三阶跳可一阶，不能凭此称Jac错。cap下一：8e52新冻结场分块正规核+Schur极端相位/共同谱/两曲率/六导trust小对偶，原A校梯度，不重旧245LSMR。
+九次LSMR均245/flag7，非线性极小证明。真实Xtt差分.00167555/.00082951/.00040636比约2；C²跨三阶跳可一阶，不能凭此称Jac错。cap新be6f9cab/28d16f2b/d9cca461已主干：8e52分块正规核+Schur相位/共同谱/两曲率/六导trust，原A校梯度；3新阶段待实返，0旧245LSMR。
 
 ## J12：真原材料肩、接口误差与全桥
 
