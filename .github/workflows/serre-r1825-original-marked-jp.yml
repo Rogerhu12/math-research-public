@@ -1,0 +1,22 @@
+name: Serre R1825 original marked Jp
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evaluate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/serre-uniformity/scripts/R1825_original_Jp_real_fibre.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install integer multiplication accelerator
+        run: python -m pip install gmpy2==2.2.1
+      - name: Check the four original marks
+        run: python topics/serre-uniformity/scripts/R1825_original_Jp_real_fibre.py --prime 983
+
