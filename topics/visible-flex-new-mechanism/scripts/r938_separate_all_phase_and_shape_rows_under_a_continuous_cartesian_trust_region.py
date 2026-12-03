@@ -252,7 +252,14 @@ def main():
             obs,cuts,keys=separate(d,P,der,c,r,bas)
             ob,ch,ck=chord_cuts(cloud,c,r,float(cbase['chord']))
             obs['ordered_chord']=ob
-            b=(trust@abs(c)).max(axis=(0,1))
+            # Enclose also every positive binary64 product and sum used when
+            # applying the rational cell envelope to this frozen finite vector.
+            acc=np.zeros(trust.shape[:-1])
+            for j,weight in enumerate(abs(c)):
+                if weight:
+                    prod=np.nextafter(trust[...,j]*weight,np.inf)
+                    acc=np.nextafter(acc+prod,np.inf)
+            b=acc.max(axis=(0,1))
             return obs,cuts+ch,keys+ck,b
         oldrho=float(z['LP']['optimal_fraction'])*(1-1e-7)
         obs,cuts,keys,oldb=split(proposal,oldrho)
@@ -268,7 +275,7 @@ def main():
         zero=np.zeros(len(modes));doc['new_plan']=cutfile(zero,0.);save()
         passed=False;c=zero;rho=0.
         for it in range(24):
-            c,rho=solve_saved(J,start,budget,trust,LIMITS,cuts)
+            c,rho=solve_saved(J,start,budget,trust,LIMITS*(1-1e-7),cuts)
             obs,new,indices,cb=split(c,rho)
             retained=float(np.max(start+J@c-budget*(1-rho)))
             peak=max(max(obs.values()),retained,float((cb-LIMITS).max()))
@@ -276,7 +283,7 @@ def main():
                        violation=obs,retained_peak=retained,new_rows=len(new),six_increment_bounds=cb.tolist()))
             cuts.extend(new);keys.extend(indices)
             doc['new_plan']=cutfile(c,rho);save()
-            if peak<=2e-8:
+            if peak<=2e-8 and np.all(cb<=LIMITS):
                 passed=True;break
         doc['all_training_tensor_and_ordered_pair_rows_pass']=passed
         # A cut iteration cap is reported honestly. Exact nonlinear measurements
