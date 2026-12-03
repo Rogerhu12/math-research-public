@@ -1,5 +1,7 @@
 # Global reach of a mixed sphere from the horizontal normal curvature of its true immersion
 
+**可信度：已证明。** 假设必须作用于同一真实完整浸入；数值二形拟合不代替此前提。
+
 Let $X:S^2\to\mathbb R^3$ be a $C^2$ immersion. Choose a continuous unit normal $n$ and use the shape operator $S$ with $dn=-S\,dX$, viewed on the Euclidean tangent plane. The choice will be the **inward** normal for the embedded sphere supplied by the theorem. Fix a unit vector $a$ and a radius $r>0$. Define $K=\det S$ and $v=a\times n$. Wherever $v\ne0$, $k_h=\langle Sv,v\rangle/|v|^2$ is the normal curvature in the horizontal direction perpendicular to the given axis.
 
 Assume the following pointwise conditions on the actual immersion:
