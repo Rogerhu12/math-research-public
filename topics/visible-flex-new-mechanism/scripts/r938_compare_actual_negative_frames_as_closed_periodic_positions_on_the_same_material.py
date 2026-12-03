@@ -136,6 +136,8 @@ def compact(rows):
     worst=moment("true_Gram_op")
     return dict(max_relative_Gram=[float(max(r["Gram"][j] for r in rows)) for j in range(3)],
         true_Gram_op=worst["true_Gram_op"],worst_Gram_t=worst["t"],
+        worst_Gram_angle=worst["worst_Gram_angle"],worst_Gram_position=worst["worst_Gram_position"],
+        signed_entries_at_worst_Gram=worst["signed_entries_at_worst_Gram"],
         velocity_error=moment("velocity_error")["velocity_error"],
         min_singular=min(r["smallest_singular_value"] for r in rows),
         min_normalized_area=min(r["normalized_area_min"] for r in rows),
@@ -152,6 +154,16 @@ def measure(ang,reading,samples,dest):
     ids=np.arange(0,count,count//samples);native_ids=np.arange(0,count,count//ang.n)
     points,weights=leggauss(reading["radial_quadrature"]);cuts=np.linspace(0.,1.,reading["subintervals"]+1)
     rows=[];rings=[];jets={k:[] for k in JET_NAMES};center=.01
+    def read_at(j,z,height):
+        xyz,row=ang.field(j,z,height)
+        F=xyz[1];E=xyz[2]/ang.prof.at(row["t"])[0]
+        a=np.einsum("ij,ij->i",F,F)-1;b=np.einsum("ij,ij->i",F,E)
+        c=np.einsum("ij,ij->i",E,E)-1
+        i=int(np.argmax((abs(a)+np.hypot(a,2*b))/2))
+        row["worst_Gram_angle"]=float(ang.bg.u[i])
+        row["worst_Gram_position"]=xyz[0][i].tolist()
+        row["signed_entries_at_worst_Gram"]=[float(a[i]),float(b[i]),float(c[i])]
+        return xyz,row
     def retain(j,xyz,row):
         row["free_common_height_test"]=height_test(xyz,ang.prof.at(ang.t[j])[0])
         for k,v in zip(JET_NAMES,xyz,strict=True):jets[k].append(v[ids].copy())
@@ -160,12 +172,12 @@ def measure(ang,reading,samples,dest):
         rings.append(dict(row))
     for j,(t0,t1) in enumerate(zip(ang.t[:-1],ang.t[1:],strict=True)):
         for k,(a,b) in enumerate(zip(cuts[:-1],cuts[1:],strict=True)):
-            xyz,record=ang.field(j,a,center);rows.append(record)
+            xyz,record=read_at(j,a,center);rows.append(record)
             if k==0:retain(j,xyz,record)
             q=(a+b)/2+(b-a)*points/2
             h=np.array([np.mean(ang.frame(j,z)[4][:,2]) for z in q])
             center+=(t1-t0)*(b-a)*(weights@h)/2
-    xyz,record=ang.field(len(ang.t)-2,1.,center);rows.append(record)
+    xyz,record=read_at(len(ang.t)-2,1.,center);rows.append(record)
     retain(len(ang.t)-1,xyz,record)
     table={k:np.asarray(x) for k,x in jets.items()}
     table.update(t=ang.t,u=ang.bg.u[ids],outer_u=ang.bg.u,outer_t=np.array(ang.t[-1]))
