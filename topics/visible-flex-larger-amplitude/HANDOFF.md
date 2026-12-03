@@ -43,3 +43,5 @@ signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世�
 [实际曲率矩阵约束](notes/2026-12-04-bbc97128-curvature-constrained.md)已接完整freecap/design26原图，以当前正交框的κg±II含法向变分，先实测Jac再解受限QP/密审真实试步；半径/材料/支撑同付。只3次新结构步，不重跑旧纯度量loss。API规则基准950f2ff324800f0d107f2d7799bfdfe8e8d3720d，无README变化。
 
 容量：最新曲率CI核topic199943859B；把两份已结束的retention38/40重复行政说明改为固定完整原文入口，原机器账本、完整源/参数/科学结果与全部历史保持，恢复步骤在原路径明示。并未再次执行原退存删除集合。API规则读d9e8668d72d924766da046011b899b7d33d6aa37。
+
+[固定g换真腰](notes/2026-12-04-bbc97128-fixed-metric-with-a-new-geodesic-waist.md)：保旧wide真实整体参考，换有理13谐波腰，严格13/25轴差；真实周长由单调标量根定圆修正，Gauss二jet非多项式差直接lifting入完整六jet。首次全肩95步另读原帽口K线性项512/2048/8192角积分及距离-半径三阶交叉核；该新输入未获实返前不作存在/精化声明。API核e83176c6c1b6e59b902c9a5221d21b9c5863c786两README无变。
