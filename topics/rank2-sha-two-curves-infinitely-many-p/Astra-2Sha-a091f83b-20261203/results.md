@@ -47,3 +47,5 @@
 - [R18：四个原CM因子的真实尖点对角类](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)：在密度1/8的普通素上给真实balanced类的调节子平方分解，补齐2处测试及所有移动导子因子；主问题所需的无穷低阶非消失仍未证明。
 
 - [R19：第二真CM分支上的原普通Selmer不升举](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)：在密度1/4普通素上整族Shapiro识别原两分量，核对通常局部条件及完整高度比较；原四个MW点的非零Qbar系数组合不能一阶升举，未给Sha上界。
+
+- [R20：两个原Robert单位的联合局部Iwasawa–Tate配对](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)：完整原函数等同、两种真实CM扭曲和通常Kummer正交性给配对阶数至少s137+s219−1；同时无限时至少七阶。给保留全部角色和下降因子的有限Hilbert公式，尚无六阶以内系数的无穷非消失。

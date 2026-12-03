@@ -154,9 +154,9 @@ Burungale–He–Kobayashi–Ota [arXiv:2408.13932v3，Thms. 1.1、1.3(a)、1.5]
 
 ## 真实四因子家族与第二CM分支
 
-[R18](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)（0ada922f3003c790832aaf7196772cb43642be34）在p≡1 mod4、(137/p)=(219/p)=−1上给真正balanced类及D_p²=u_p F_219^ι F_137；所有移动导子因素与2处测试已付。全坏迫ord D_p≥4，尚无无穷p上的≤3。该p集合与[R16](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)的全分裂集合不同。
+[R18](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)（0ada922f3003c790832aaf7196772cb43642be34）在p≡1 mod4、(137/p)=(219/p)=−1上给真正balanced类及D_p²=u_p F_219^ι F_137；所有移动导子因素与2处测试已付。全坏迫ord D_p≥4，尚无无穷p上的≤3。该p集合包含于[R16](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)的全分裂集合，故四高度同时适用。与它不交的是#14 R28联合六数增强的中心−Id密度1/64子集；不得把后者的限制加到原R16上。
 
-[R19](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)在全分裂集合用同一D4权一形式的第二CM来源，得到整族Ind_{k′}Q(V137⊗Θ⁻)及原通常局部条件。一阶Bockstein由R16四混合高度给秩至少二，其核与四原点的Qbar系数张成相交仅零；不能据此排除Qp系数核、把额外Sha方向认成可升举有理点，或宣布低阶对角类非零。
+[R19](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)（75a43edaa5d76e0bd3fddf476d316dac2b3b1655）在全分裂集合用同一D4权一形式的第二CM来源，得到整族Ind_{k′}Q(V137⊗Θ⁻)及原通常局部条件。一阶Bockstein由R16四混合高度给秩至少二，其核与四原点的Qbar系数张成相交仅零；不能据此排除Qp系数核、把额外Sha方向认成可升举有理点，或宣布低阶对角类非零。
 
 ## 惰素原中央 Cauchy 平均的充分条件已减弱
 
@@ -174,3 +174,9 @@ $$
 
 [#17 R14](../Astra-ShaPair-4ec5e805-20261203/results/R14-primitive-robert-system-and-one-prescribed-joint-kummer-prime.md) 在其 R13 的单辅助素导数公式上，准许用两个原群的四个独立有理点预先指定一个共同 Chebotarev 类。对每个大惰素 $p$、深度 $h$ 和该类中每个辅助 $q$，两原导数的取值理想分别等于各自的 $\mathrm{Fitt}_1(Y_1/p^h)$。若原余秩正则全深度为零；若原主部有限，则理想为 $p^{\min(h,r+t)}O_h$，其中 $r$ 是原 Mordell–Weil 局部像的格指数之估价，$t=\log_p|\Sha(E_d/\mathbf Q)[p^\infty]|$。这一改进使辅助 $q$ 的选择与未知余群分开，尚未给无穷多个研究 $p$ 的非零导数。
 
+
+## 两原Robert单位的联合局部Tate读数
+
+[R20](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)在同一惰素Lubin–Tate塔上，分别使用ψ⁻¹与共轭ψ⁻¹扭曲原R137、R219。完整函数等同及平滑单位使两局部列仍是原全局cofactor的像；首齐次项落在通常Kummer线，Tate对偶多消一次，得到ord P≥s137+s219−1。同时无限则至少七阶。所有总次数≤6的modp系数均由二层原Hilbert符号的明确带权和给出；没有证明这些系数在无穷p非零。这里不采用Schneider–Venjakob主regulator定理排除的异常τ商。
+
+#17 R16所引初版7a32a4…的平滑因子已在8c8a7824d115b1857550c18a98eb55c1c838d168原位校正为q²+q（母题R1067§100），非q²+q⁻¹；q≡1 modp保证其单位，原中央Cauchy有限性入口不变。
