@@ -42,7 +42,7 @@ jobs:
           from pathlib import Path
           cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob(raw)=='caeb2ffc3f057eaa9bff13a35a1b9b9188d46178'
+          assert blob(raw)=='983c76c49f8a1af4d899700f170574b6cbbdb780'
           for src in doc['sources']:
               path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
               compile(data,str(path),'exec')
@@ -82,6 +82,7 @@ jobs:
           if (out/'summary.json').is_file():
               d=json.loads((out/'summary.json').read_bytes())
               record.update(status=d.get('status'),inner_ns=d.get('inner_ns'),excluded=d.get('excluded_by_certified_sector_curvature'),exception=d.get('error'),traceback=d.get('traceback'))
+              print('CIRCULAR_FAN_START',json.dumps(d.get('last_physical_origin_check'),allow_nan=False),flush=True)
               for row in d.get('levels',[]):
                   print('CIRCULAR_FAN_LEVEL',json.dumps(row,allow_nan=False),flush=True)
           (out/'receipt.json').write_text(json.dumps(record,allow_nan=False)+'\n')
