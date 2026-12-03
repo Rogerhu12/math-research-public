@@ -37,3 +37,5 @@
 - **R18（已证明）**：[原两条权二形式的经典 Beilinson–Flach 交叉](results/R18-original-beilinson-flach-intersection-and-cross-unit.md)。指定 Siegel-unit 高 Chow 元与 Hecke 图交叉，经固定正规化恰为 qU，q∈Q×显式；保留唯一 dyadic 删因子及全部周期，给 qβ 的真来源。标准普通大 BF 在 R18 素集合的两个稳定化因子皆零，尚无原低 jet 到该经典类的整提升。
 
 - **R19（已证明）**：[原圆分法向读数的单一 Hasse 块](results/R19-one-hasse-block-for-the-original-cyclotomic-normal-reader.md)。R23 原总次数≤6读数的 j 和 i 求和各只剩一项，再经真 Cartier 与完整 Δ 迹准确化为两个指定 tame packet；大尾和 Frobenius 修正 K 全消，仍需这些 p-dependent 原系数的无穷非零。
+
+- **R20（已证明）**：[两原 CM Hida 族的本原反向变权 BF 提升](results/R20-the-original-opposite-weight-beilinson-flach-lift.md)。在 Gaussian ordinary、χ_D(p)=−1 处，两最小新向量的真实 BF 投影母点是固定 q₀U 乘完整四 Euler 因子；一个密度1/8子集上系数为单位。显式 Artin–Tate 格的 H¹ 自由秩一、H²=0，实际类在特征零局部环为基；未将比较格无分母或通常原 Selmer 上界夹带进去。
