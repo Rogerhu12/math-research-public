@@ -32,7 +32,8 @@ function run(rawPath,geoPath,controlPath,quinticPath,responsePath,out,indices=nu
   if(!(solved.relative<1e-8&&solved.max_projected_linear_residual<1e-11))throw Error("Unresolved original full quintic linear column");
   if(typeof globalThis.gc==="function")globalThis.gc();
  }
- const result={identity,columns:selected,variations:results,axis_baseline_extra:ax.axis,axis_quadrature_difference:ax.axis.map((x,k)=>x-ax8.axis[k]),scope:"Every node and both original radial Gauss points, full angular coefficients; angular means only precondition the true Jacobian."};save(path.join(out,"response.json"),result);return result;
+ const edge=require("./common_cap_quintic_trial.cjs").boundary(w),actual={inner:{signed:edge.inner_slope_difference},outer:{signed:edge.outer_slope_difference}},definitions=selected.map(j=>j<base.polar_units.length?{column:j,label:base.variations[j].label,type:"polar",index:j,unit:base.polar_units[j]}:{column:j,label:base.variations[j].label,type:"shape",raw_column:base.columns[j-base.polar_units.length],unit:base.units[j-base.polar_units.length]});
+ const result={identity,columns:selected,definitions,actual,variations:results,axis_baseline_extra:ax.axis,axis_quadrature_difference:ax.axis.map((x,k)=>x-ax8.axis[k]),scope:"Every node and both original radial Gauss points, full angular coefficients; angular means only precondition the true Jacobian."};save(path.join(out,"response.json"),result);return result;
 }
 if(require.main===module){const [raw,geo,control,w,response,out,which,jetCache]=process.argv.slice(2);run(raw,geo,control,w,response,out,which&&which!=="all"?which.split(",").map(Number):null,jetCache||null);}
 module.exports={axisObserver,run};
