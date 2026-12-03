@@ -56,3 +56,7 @@
 - 2026-12-03 22:30:37 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1124，直接读PT JEMS原PDF p1 definitions/Th1.1、p5块结构；同余x0的固定finite normalized étale fiber排除其余char0目标仅损有限p，再在char0原Gaussian形式芽作Vandermonde，未在实际first node的B零点代X。直接读BS Th0.1和Fuchs Th2.2；reduced-form高度O(log²ℓ)、固定K中CM torsion abelian和真模点相对缩放根的区分、Gaussian关系格2k维index q^(k−1)、短向量不全λ倍与height降q^(−1/k)均手核。新读TwoSha R17和ordinary ShaPair94578025 R12全篇保真实源/靶mark。22:24临时Git元数据再失，已核R1123远端后将73MB旧worktree备份到内存并重新sparse partial clone，公开22:25:48真实pull/README无变，私库重建在继续。所有旧H读点原位完整归档至R1123。
 
 - 2026-12-03 22:31:51 UTC：私库重建后的真实pull成功至08a5c284b97b6cf149ba09ca632226e4eb6ca5fb，根/课题README blobs均未变，QUEUE本题正确保持本会话进行中。未将clone或API读当pull；研究期间继续复核，未因网络较慢停止。
+
+- 2026-12-03 22:54:52 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根审R1125实际CM点轨Gauss证明。σ仅在原点有p周期，避免全最大阿贝尔域的有限阶lift假设；整数U作用于p除点合法。G*G=p−N使高度恰p倍，R1124真实两点非tors与ĥ≪log²ℓ、Linnik多项式ℓ、BS固定域下界给全大p半长轨；quartic两Gaussian分支同时整除才给p除矛盾。未跨到原指定tame/Euler标量。执行器恢复后重建公开partial clone，22:53:56真实pull并核README无变。
+
+- 2026-12-03 22:59:48 UTC｜R1125首次发表遇共享磁盘写满，rebase未完成且后续pull误返0；所有push均拒绝，未改远端。保存原本地56f2bbf提交及完整稿，撤销该未完成rebase恢复原提交；仅移动本会话.git释放空间。脚本已加rebase状态与detached HEAD硬检查，并从初始HEAD比较README以覆盖失败fetch后的规则变化。继续真实pull及推送。

@@ -174,3 +174,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 原实际节点已有所有大p上的残余本原性
 
 [R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)已把固定支撑提升到任意moving的固定大小支持，并在K^ab模每个Gaussian残余素λ上保独立；这是同一原F(s)的真正横向结果。所需height关系由真实CM点统一log²ℓ支付。它控制全部bounded support，但原完整tame投影和Euler积分用增长support；尚无把原零中心转成bounded residual relation的桥。继续真长轨算子，不混Robert-unit导与这些椭圆点。
+
+## 真实CM点的线性长度已付，原标量读数仍待连接
+
+[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)对所有大p以原CM点及固定K^ab证明残余轨长≥(p+3)/2，允许先商全部tors；Gauss代数和BS高度下界均用于同一实际点。该结论控制增长支撑，但指定原tame投影、Robert单位到此点的整比较及终端Euler读数尚未付。不能以任意新局部泛函替代原指定p地方读数。

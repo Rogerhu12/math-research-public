@@ -32,7 +32,7 @@ R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中�
 
 [R1123](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)现已排除原两行任何固定有限Gaussian群环关系，并在所有大height的真实节点得到固定双行支撑的End(A)/log独立。允许每点关系系数变化，但支撑固定；继续实际moving节点和增长支撑，不将该结论误用于完整中心积分。
 
-[R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)进一步给每固定k的所有moving节点支持，在每大λ下于同一K^ab模λ独立（允许先商tors），条件log²ℓ=o((Nλ)^(1/k))；ℓ=p或多项式辅助ℓ均涵盖。原整体residual relation最小支撑趋∞。当前继续用真实C_p环类轨道的Gaussian/二次Gauss和算子控制随p线性增长的支撑，核其有限域作用、饱和与高度；仍须连到完整原平均及Euler积分。
+[R1124](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)进一步给每固定k的所有moving节点支持，在每大λ下于同一K^ab模λ独立（允许先商tors），条件log²ℓ=o((Nλ)^(1/k))；ℓ=p或多项式辅助ℓ均涵盖。原整体residual relation最小支撑趋∞。[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)已把真实点轨推进到每个大p至少(p+3)/2的长度。完整Gauss算子只在椭圆点的canonical height上给p倍范数；仍须付指定tame投影的非零和小高度，再连到完整原平均及Euler积分，不能把乘法单位的对数高度当二次配对。
 
 ## 五、原其它分支保持开启
 

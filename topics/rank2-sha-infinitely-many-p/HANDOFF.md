@@ -19,6 +19,8 @@
 
 ## 最新证明与复核
 
+- [R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)。完整Gauss群环恒等、cyclotomic整除、任意Galois lift及BS高度矛盾已根审；全大p的真实p轨由Linnik和CM Cartan有界指数落实，原标记与μ₄分离保留。惰p整Fp²块长≥(p+3)/2，split有四次Gauss互补界。尚未付全tame/Euler中心，继续真实contraction。
+
 - [R1124：原moving CM节点在固定最大阿贝尔域中的跨p本原性](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)。PT有限exemplary→固定special块→同约化finite étale branch→Gaussian center形式恒等→Vandermonde，给每固定k所有moving支持独立。一个固定K容纳实际模点及其F值；不要求t_C的缩放根也在K^ab。ĥ≤O(log²ℓ)，Gaussian λ关系格index(Nλ)^{k−1}的2k维短向量、BS统一高度下界给模λ独立。根直接读PT、BS、Fuchs完整定理及R17/R12真first-shell两种标记；未在B(t_C)=0处代X。完整长平均仍欠。
 
 - [R1123：原两分子的有限Gaussian差分自由性及固定支撑点独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。根全文复核R67原始supplement的真实test tensor、component、torsion center、μ₄和eventual4|m支持；单行用Vandermonde，未额外依赖KMN/Raynaud。Jacobian高度Gram给所有大height点上允许任意系数的固定双行独立，原CM first nodes高度发散已直接付。增长支撑仍欠，正在核moving节点及BS跨p本原桥。已推fe1440e164f4a4318de0e823aec5638b47bb71f7。
@@ -31,10 +33,10 @@
 
 两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-22:25执行器再次清空/dev/shm，已核R1122/R1123均远端成功后重建部分克隆。公开scratch/rank2-public现链接/dev/shm/rank2-e59f2d70/public-clone-222520，原73MB工作树备份在同目录public-saved-222520并释放scratch空间；R1123正文逐字核对远端一致。真实pull与两README差异检查已完成。私库现链接/dev/shm/rank2-e59f2d70/private-clone-222553，22:31:51真实pull成功，QUEUE本题本会话进行中已核；四README无变，已读blob见下。历次重置与磁盘恢复见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
+22:37–22:52执行器HTTP502后再次清空本会话/dev/shm克隆；R1124已确认远端。完整待审稿保于scratch和会话文本。22:53已重建公开部分克隆于scratch/rank2-public真实目录，真实pull成功且两README无变；私库部分克隆已重建，首轮pull因pack错误待重试。22:56公开rebase因短暂磁盘满中断；其后pull虽返回0，仍留rebase状态，未有任何成功推送。已保存原提交、撤销未完成rebase并恢复原R1125提交；只把本会话两.git移到/dev/shm/rank2-e59f2d70/recovery-2259，证明工作树仍在scratch。发表脚本新增未完成rebase/游离HEAD检查。此前各次恢复及空间处理见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：7402458aa606ebc2b6f6ec6e0802e18cd7b00bd8；真实 pull：2026-12-03 22:32:29 UTC。
+公开已读：d4db15d12af9360c667f8286e097dd990ee3592a；真实 pull：2026-12-03 23:00:43 UTC。
 私库已读：08a5c284b97b6cf149ba09ca632226e4eb6ca5fb；真实 pull：2026-12-03 22:31:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
@@ -43,4 +45,8 @@
 - 2026-12-03 22:31:51 UTC：私库重新partial clone后真实pull成功，两个README无变，QUEUE正确；已读08a5c284b97b6cf149ba09ca632226e4eb6ca5fb。
 
 - 2026-12-03 22:32:29 UTC：公开真实pull并核两README无变，已读7402458aa606ebc2b6f6ec6e0802e18cd7b00bd8。
+- 2026-12-03 22:53:56 UTC：公开重建部分克隆后真实pull，两README无变，已读a3b5d70fbb64da78ee81d45c9f6803108f11fba5。
+- 2026-12-03 22:56:12 UTC：pull返回0但此前磁盘中断留下未完成rebase；已核两README无变至5f60dd3a6e4d31969539acb1805104a4faf6fe55。该轮未成功推送，22:59已恢复原本地提交再重拉。
+
+- 2026-12-03 23:00:43 UTC：公开真实pull并核两README无变，已读d4db15d12af9360c667f8286e097dd990ee3592a。
 <!-- RULE_RECEIPTS_END -->
