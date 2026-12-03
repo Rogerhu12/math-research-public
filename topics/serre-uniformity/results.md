@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1865：原权2p的整Hecke环、CM深度及两Hodge型的精确整体交**：[R1865](results/R1865-original-high-weight-crystalline-ring-and-exact-two-weight-intersection.md)：在原完整CM因子上，真正通常算子 $X=T_p/p$ 整生成 $T_h=W[X]/(XG(X^2))$，非零特征值互异；高权局部晶体环为一维光滑盘，与原低型闭特殊纤维相同，全球最小 $R=T_h$。CM余切等于真实有限Selmer，长度为 $v_pG(0)$。两权在同一不加本位条件的整体环中精确交于 $A_l/p^2$；原LT指定迹的第 $p^2$ 位为单位。全负格另给 $G\equiv H_l\pmod{p^2}$；浅三次给六个坏Hecke斜率的完整二分。该单位尚不是指定 $N_y+\delta D$ 的不合。
+
 - **全部真Cartan主极化族在任意固定真代数子集外比例趋一（已证明）**：[R1864](results/R1864-original-Hecke-escape-of-complete-Cartan-polarization-packets.md)：真实Gaussian同包Hecke步、CT固定曲线界及André/MVW全覆盖不可约性，使任意L份平移最终两两不交。对所有E,K统一，去掉R1861固定迹前提；仍未排整个三维。
 
 - **同一真有理曲面的全部几何主极化、NS及显式Q形式（已证明）**：[R1863](results/R1863-original-common-Q-surface-all-polarizations-and-NS-lattice.md)：全部图在K上忘极化同构并有Q模型；所有几何主极化恰(p−(−1/p))/4个，均有(K,−1)下降障碍。NS判别式2p²、原始椭圆整除度p；(p−1)/2个显式Q形式的Hom、恰p阶Ext与全部有理极化次数均给出。
