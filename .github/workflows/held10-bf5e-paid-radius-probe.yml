@@ -1,0 +1,98 @@
+name: Held10 same-trial peak radius boxes and exact diameter witnesses
+'on':
+  push:
+    paths: [.github/workflows/held10-bf5e-paid-radius-probe.yml]
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-paid-radius-probe
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: b5d81fcc88d8cc6c717d95a1d6e536e108ed0c63
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Check the immutable complete original frame parent
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const run_id=47052684562,artifact_id=15697753376,head='5606d903b6019353d2ac9dc2dde30b088c255911',digest='eb339de011025e2a7b3f3f53a62d60b33ec8f3b49c915cfe5e0dfd14cb0954ef';
+          const {data:r}=await github.rest.actions.getWorkflowRun({...context.repo,run_id});
+          const {data:a}=await github.rest.actions.getArtifact({...context.repo,artifact_id});
+          if(r.status!=='completed'||r.conclusion!=='success'||r.run_attempt!==1||r.head_sha!==head||a.expired||a.workflow_run.id!==run_id||a.digest!=='sha256:'+digest)throw Error('Different complete original frame parent');
+          core.info(JSON.stringify({run_id,head,artifact_id,digest}));
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47052684562
+        artifact-ids: 15697753376
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-frame
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/radius-probe"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/radius-probe-rules" HEAD
+        git -C "$RUNNER_TEMP/radius-probe-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/radius-probe-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/radius-probe-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/radius-probe-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git -C "$RUNNER_TEMP/radius-probe-rules" rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git -C "$RUNNER_TEMP/radius-probe-rules" rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git -C "$RUNNER_TEMP/radius-probe-rules" rev-parse HEAD | tee "$P/rules-start.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-start-time.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Locate the exact paid frame and check the point and box arithmetic
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/radius-probe"
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        temp=pathlib.Path(os.environ["RUNNER_TEMP"])
+        candidates=[p for p in (temp/"paid-frame").rglob("frame-manifest.json") if hashlib.sha256(p.read_bytes()).hexdigest()=="8a9d30b2b2524e855a9e62d5bc4c89e4ae1c5265fa77edd5a80439842cbd7deb"]
+        assert len(candidates)==1
+        with open(os.environ["GITHUB_ENV"],"a") as f:f.write("PAID_FRAME_DIR="+str(candidates[0].parent)+"\n")
+        source=pathlib.Path(os.environ["GITHUB_WORKSPACE"])/os.environ["TOPIC"]/"scripts/resume_980f70e5"
+        pins={"probe_paid_cartesian_radius.cjs":"b000836cc30aa783d57ea9a33ec22353ea76fb3d22d91e8c77002966d64c8c44","verify_paid_cartesian_radius_probe.cjs":"c6db939c80ac41d78d61e66ef12375453d31b793c889ae969ae84646c1c580b7"}
+        for name,want in pins.items():assert hashlib.sha256((source/name).read_bytes()).hexdigest()==want,name
+        (temp/"radius-probe"/"sources.json").write_text(json.dumps(pins,indent=2)+"\n")
+        PY
+        node --check "$S/probe_paid_cartesian_radius.cjs"
+        node "$S/verify_paid_cartesian_radius_probe.cjs" | tee "$P/independent-checks.json"
+    - name: Pay three original closed cells and their exact reflected point distances
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/radius-probe"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/radius-probe-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=3072 "$S/probe_paid_cartesian_radius.cjs" "$PAID_FRAME_DIR" "$P" 128
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        P=pathlib.Path(os.environ["RUNNER_TEMP"])/"radius-probe"
+        outputs={x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in P.iterdir() if x.is_file() and x.name!="outputs.json"}
+        (P/"outputs.json").write_text(json.dumps(outputs,indent=2)+"\n")
+        print(json.dumps(outputs))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-paid-radius-probe-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/radius-probe
+        retention-days: 90
+        if-no-files-found: error
