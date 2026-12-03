@@ -1,92 +1,26 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only the remaining independent axes from actual archived fields: fine-contact kp256 outgoing80 K12 to K16; H060 full90 true L2 to a nested broad-shoulder L3; K33 same-field absolute strain peaks from 256 to 512 azimuths using only the new odd global samples; the actual h020 fixed/synchronous 130-state prefix and read-only completed h040 compliant/synchronous archive.",
+  "purpose": "Resume only the actual h020 fixed/synchronous 130-state prefix using a byte-identical frozen copy of its original three-case ancestor manifest. The successful h040 compliant/synchronous original archive reception is not repeated. K49 source continuation files are prepared for independent review only and are not requested here.",
   "source_parameters": [
-    "parameters/contact_F15_outgoing80_actual_kp256_K12_to_K16_4f20805d.json",
-    "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
-    "parameters/fold_actual_K33_theta512_peaks_4f20805d.json",
-    "parameters/contact_H020_fixed_sync_after130_4f20805d.json",
-    "parameters/contact_h040_compliant_sync_returned_archive_4f20805d.json"
+    "parameters/contact_H020_fixed_sync_after130_frozen_original_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-outgoing80-kp256-K12-to-K16",
-      "script": "contact_F15_80_fine_penalty_ritz_4f20805d.py",
+      "name": "contact-h020-fixed-sync-from130-signed-ancestor",
+      "script": "contact_resume_second_measured_4f20805d.py",
       "args": [
+        "--case",
+        "contact-h020-fixed-sync-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_outgoing80_actual_kp256_K12_to_K16_4f20805d.json",
-        "--parent-plan-sha256",
-        "25c6f27bdecacfcedfdb3080391a0806bf10faa420cf1509cc07d21028e2f834",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "source-H060-real-full90-L2-to-broad-shoulder-L3",
-      "script": "amplitude_real_L2_to_broad_L3_full90_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
-        "--request-sha",
-        "d2116b691a53f732a7390f5094aed898e39d13cda5617ebce0cbbce7e963fe22",
-        "--max-steps",
-        "65",
-        "--minutes",
-        "255"
-      ]
-    },
-    {
-      "name": "fold-a90-K33-G5-same-field-strain-peaks-256-to-512",
-      "script": "fold_saved_K33_theta512_peaks_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_actual_K33_theta512_peaks_4f20805d.json",
-        "--request-sha",
-        "87d5eacd5b1318e7d8de1d1c9bdb8c1ba839b3ae0a29041f2006d9b032a74e40",
-        "--minutes",
-        "240"
-      ]
-    },
-    {
-      "name": "contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive",
-      "script": "contact_h020_second_and_H040_received_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--received-plan",
-        "{task}/parameters/contact_h040_compliant_sync_returned_archive_4f20805d.json",
-        "--received-plan-sha256",
-        "d49652b657826034368c8f6f917daa8b8c458a1417e99e9619adef6e362e3379",
-        "--second-plan",
-        "{task}/parameters/contact_H020_fixed_sync_after130_4f20805d.json",
-        "--second-plan-sha256",
-        "f57ca6144e899e41ef454def55cb69231753a366453b1ba183e40a87dd4d9663"
+        "--parent-manifest",
+        "{task}/parameters/contact_H020_fixed_sync_after130_frozen_original_4f20805d.json",
+        "--parent-manifest-sha256",
+        "0ca3487534a519294eac26c0a92a37b6a2afe6eabc2a9963625523ed61c42643"
       ]
     }
   ]

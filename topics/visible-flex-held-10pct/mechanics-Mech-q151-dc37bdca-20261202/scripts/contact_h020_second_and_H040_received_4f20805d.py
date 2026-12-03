@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parent
 READER = ('contact_held_physical_readback_received_4f20805d.py',
           'e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb')
 CONTINUATION = ('contact_resume_second_measured_4f20805d.py',
-                '236a1d357c196fcdf78449e3c06cd5db7df7152456f05e1bcf11176f3d489b26')
+                '08c2d8384a1eab12041417716643c0aa2cd285f47f6c4caeb3ed22786b75b68c')
 
 
 def sha(path):
