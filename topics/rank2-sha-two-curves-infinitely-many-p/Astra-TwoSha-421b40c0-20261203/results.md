@@ -295,3 +295,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R56：原普通测度的全theta群柱质量
 
 [R56完整证明](results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md)。同一固定Ψ=σ^mR给真代数有理f_n=Ψ(barπⁿZ)/Ψ(πⁿZ)；两pullback automorphy和刚化完全相同。connected/étale两个theta群以完整1/pⁿ Fourier idempotents给实际S_a(O)=ν̂(a+pⁿZ_p)，且S_a=barπ^-n T_{h_a}[πⁿ]*s。所有非零残基质量在全部充分大全ray p和全部深度均代数非零；复范数≤C/p^(n/2)。每一真实有限log截断由Baker–Brumer非零，但误差≥n允许极限为零。另代数第一digit E_{p,1}=Σ[a]^-1S′_a(O)保原frame，v(E)=1 iff原K′单位；bad迫p²|E，未证无穷p不整除。
+
+
+### R56补充：真实整刚化与两原测度的同时单位柱
+
+[完整证明](results/R56-supplement-integral-theta-transfer-and-simultaneous-unit-masses.md)。i_γ两pullback的实际reduced同构在原代数刚化处值1，所有γ^m因子精确抵消，故在每好DVR整延拓，逐n不增例外。原质量估价等于固定theta零除子的交数；若n−v_p(a)≥固定Galois定义域的剩余度f_p，则该非零柱必为单位。统一深度[k:Q]已涵所有unit柱；在固定正密度完全分裂素集，两原行所有n、所有非零残基同时为单位。它控制实际质量，不排除其原对数矩抵消。

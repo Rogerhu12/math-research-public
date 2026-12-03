@@ -36,7 +36,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R46/R55 | 原Hα+c/B复超越；另真实非零oldvector在同π且解超越，却两种中央读数全零，故须定标原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
-| R56 | 全theta群给原每柱质量代数非零及精确Chern范数；每层log和非零但极限可零，真第一digit E保全部刚化 |
+| R56及补充 | 全theta群给原每柱代数非零/精确Chern范数；统一深度皆单位，正密度两行全深非零柱同为单位；原log极限仍可零 |
 | R54 | 原普通Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂；ν̂来自同一固定非零正Gaussian theta截面，原Igusa框保留 |
 | R53 | 全部充分大4倍指标κ_m非零；A^(m+1)m!κ_m整，大素正质量≤3n²log n/32+O(n²)，小素负质量超二次；>Bn仍占全部分母主项，却与两原曲线残余惯性不匹配 |
 | R51及补充 | 原两步迹及全偶壳切向值；同一relative divisor有两原E的固定非挠椭圆商，测试微分不同，尚无原I*比较 |
@@ -59,12 +59,11 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 18:31执行端恢复重新partial clone。最后成功实际 public pull：ae240be29466d31949ae82aac73b19de3e654f9c；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次pull后核根/题差异，至少每小时一次；私库19:32实际pull根blob未变，20:32重试native仍无环境；恢复即补pull，API规则检查继续。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：00e97cd6010bea63df78c5ae91714312bf6a5705；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 20:11终端再次中断；按根8/17继续API小文本，恢复后重取远端。API读点不冒充实际pull；此前18:31已取回旧API进度，未发表847dc85不是成功提交。native副本/tmp/rank2-two-421b40c0-{public,private}。
+- 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
 最近API public规则回读：a3dadd39c89c6a793cb92f659579a0bfef5da8d0。
 
-20:32 private API读点9f660281f5a4e8293c9899f2994229069d228caa，根blob未变；终端pull尝试仍明确无可用环境，此非实际pull。

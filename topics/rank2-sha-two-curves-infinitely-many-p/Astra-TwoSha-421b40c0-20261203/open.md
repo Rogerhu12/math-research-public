@@ -130,3 +130,6 @@ R55真实oldvector反例已付。下一步核完整tame toric投影的增广定�
 
 
 R56实际全柱及有限log测试已付；优先推进一般split p的有限tame相位、所有共轭与opposite Gaussian位的精确Gauss估价，再比较两曲线共同bad。单层BB非零与Chern复上界不提供无限层p-adic下界。
+
+
+R56真实整刚化与全深单位柱已付。终端20:49恢复，已重新部分clone/pull两库并核三规则；接着核一般ordinary ray相位及opposite Gauss，并寻找原特定截面除全柱单位外的额外约束。

@@ -343,3 +343,6 @@ R51椭圆商补充已给同一原两步relative divisor在两原E上的固定非
 ## R56：全层质量非零尚不等于其原对数矩非零
 
 [R56](results/R56-fixed-theta-group-transfer-of-every-original-ordinary-cylinder.md)给每个非零残基的实际代数theta群值及每层有限log和非零，原K′仍是这些和的p-adic极限。其v(error)≥n仅说明bad时每个非零截断可有v≥n。另第一digit E_{p,1}有明确点导数公式和所选位p²条件；换到另一Gaussian位时G/H会互换，需保Gauss因子，不能把两位都当同一connected判据。真实所有共轭/乘积公式估价正在核。
+
+
+R56整刚化补充证明固定共同正密度上两原theta测度所有非零残基全深同时为p单位，全部允许p的unit柱在固定统一深度后也为单位。此结论没有对weighted log sum施加非抵消；将其与原usual二维cofactors比较仍须逐项原对象映射。

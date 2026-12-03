@@ -281,3 +281,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 20:47 台北：R56实际theta群与有限精度
 
 根全审6f0f1f769aa6ca907b6c765376520c982fe38edb：核σ quasi-period、奇norm division polynomial的sign、两pullback完全相同j、真实G/H descent及Weil commutator、完整1/N正交投影、torsion处实际Amice继续、刚化标量及零除子。重算全复Chern范数、Baker–Brumer单个大素系数、log截断误差、原dZ点导数E及modp²式。补明hat s在全盘指真实有界继续，不能把log torsion代回外层Taylor。R55实际fa9b7367b7f4f51f46081ac872fd7bbb4d543b3d，未改变任何原Selmer条件。
+
+
+## 2026-12-03 20:54 台北：R56整刚化补充及native恢复
+
+根全文核128612d8ac681c89da91cd721a6691846c478786：复核原σ/w刚化的γ^m精确抵消、generic同构vertical divisor与O值1、真实theta descent整纤维、1/pⁿ投影已由精确(3)吸收、étale降阶保留及Hasse/全2-torsion的p^f不整除。20:49执行端恢复，旧/tmp副本已不在；两库重新tree:0/depth1/sparse clone并实际pull，public542720455c73c752f774864b436457f708c6b47f、private7259763fc879579ea30bca6cdc9a595ec2b386e2，三个规则blob未变。新native发表器每次push（包括首次）先实际pull --rebase并核规则，非快进循环重试。R55评论7378913103，R56评论7378913485。
