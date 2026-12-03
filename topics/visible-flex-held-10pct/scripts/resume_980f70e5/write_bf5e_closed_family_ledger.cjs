@@ -56,6 +56,10 @@ const INPUTS={
   "mean_placement": {
     "sha256": "40ee03e36dea42f4282424252a55f7092b968eb231047cb6df34b43ce668d414",
     "result_id": "R294"
+  },
+  "original_terminal_packet": {
+    "sha256": "7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc",
+    "result_id": "R295"
   }
 };
 const CERTIFICATE_ID="R295-bf5e-segmented-bridge-72a84764";
@@ -136,7 +140,8 @@ function deriveBounds(review){
  if(review.identity?.field!==IDS.shoulder||review.identity?.curve!==IDS.curve||
     review.continuous_partition_cells!==120||review.all_exact_row_aggregates_verified!==true||
     review.metric_goal_met!==false)throw Error("Different paid exact bridge review");
- if(review.inputs?.["directional-mean-terminal.json"]!==INPUTS.directional_terminal_receipt.sha256||
+ if(review.identity?.packet_sha256!==INPUTS.original_terminal_packet.sha256||
+    review.inputs?.["directional-mean-terminal.json"]!==INPUTS.directional_terminal_receipt.sha256||
     review.inputs?.["directional-cone-bridge.json"]!==INPUTS.shoulder_cone_bridge_certificate.sha256||
     review.identity?.sources?.["segmented_cone_bridge.cjs"]!==SEAM_PARAMETERS.kernel_source_sha256)throw Error("Different original bridge binding");
  const wanted=Object.keys(WIDTHS).map(k=>({s_derivative:Number(k[1]),type:k.slice(3),width:WIDTHS[k],kernel:SEAM_PARAMETERS.kernels[k]}));
