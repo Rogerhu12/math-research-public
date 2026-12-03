@@ -362,3 +362,11 @@
 ### 周期带真实关负出口及更强宏观位移
 
 [同一Gauss闭合文的新增两节](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)将原ε>0整周期负K出口按共同H_ss=εjχ²/H真正关至flat，Lagrange对称双曲系统的χ′/χ项逐阶耗散，完整原物料与两端物理jets保留。接真实直母线至|v|≤.49仍D带<2.49、法管.25。完整腰的新对径材料点给δmat>.828，允许全闭D≤2.50、reach≥.25；这些空间帽尚未实现。
+
+
+### 真固定g改善、最小标记片与全纬两标量
+
+[第一Green实际方向](notes/the-first-fixed-metric-Green-shape-step-improves-the-raw-sphere-but-the-two-rim-correction-is-still-large.md)有48新强迫、±真实JVP核及4几何可行减幅；.4同g fine q幅.39692→.36567，raw Gram1.21175→1.07779。保护后仍不合格。
+[唯一极盘差替换](notes/2026-12-03-47159232099-the-same-accepted-wide-bridge-with-the-refined-polar-trace.md)使原43保common/phase并换入完整高阶盘；无拟合/ODE。Frenet读无连续误差证。
+[四轴与单运输真片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)证明只需一个完整phase轨迹内圆柱开片给4标δE，材料幅由真四轴保持；完整肩/极盘不是题面硬条件。
+[全纬S,b判据](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)完整支付2π归一、两端phase和仅C²的等弧二jet；真实空间目标可用这两量及变分，几何与pole仍另核。
