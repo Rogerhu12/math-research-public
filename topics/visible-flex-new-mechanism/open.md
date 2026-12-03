@@ -74,3 +74,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 每条实际结论立记源码/参数/run/hash/实际成本/适用范围并推main。科学只公开Actions；内时包含于外时不相加。至少每小时真实pull，之后含失败/NFF检查双README；变化只读diff立遵守并记commit，NFF立pull--rebase再推，不force。小文本API发表不冒终端pull。环境、队列、网络或记录缓存失效时保已写内容，恢复/退避并继续推导。HANDOFF始终明确未完成。
 
 **同一材料新的可继续区间。** [有效低阈值定理](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)已证明原c=.07肩能越过p′=.30；在.90真实全圆h_min>b²，重启合作系统和加权梯度可继续至p′=(b+β)/2。待原真实.5态返回后，仅接算.65/.8/.90/1/旧门及新出口，保存完整15列、β、位置Gram、水平曲率与面积。原.5法管不能借给新长段；仍须同g完整远帽。
+
+- **实际外域失败后续，不重已完前缀：** [首次 full-site 残差及真实恢复](notes/2026-12-03-actual-exterior-projection-failure-and-full-site-resume.md)锁定47004183517/art15674739368；5aae恢复同一852site、原gate、唯一已完NPZ，并首次记录真实坏查询。尚无cut/H/完整叶。恢复官方返回后直接消费新prefix或cut，不能重整旧拟合。
