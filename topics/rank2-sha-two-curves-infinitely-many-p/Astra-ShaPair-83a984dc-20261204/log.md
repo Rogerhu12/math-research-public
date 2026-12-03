@@ -31,3 +31,5 @@
 - 2026-12-04 02:43 台北：完成R14原E219自乘积的显式genus-two关系，独立有理算术核原点和全部五项boundary；保持self/cross区别。R13已推e38f93e并在#55登记。
 
 - 2026-12-04 02:44 台北：完成R15，主代理用独立Fraction/有限群运算复算全部64项证书；实际IV*、I₂纤维与Shioda–Tate给全几何section排除。已打开Kumar–Kuwata已刊原文核fibration背景。R14已推614e9ae。
+
+- 2026-12-04 02:48 台北：完成R16真实mixed Heisenberg与原genus域比较。R15 pull遭瞬时满盘后，已备份新增GAPS、abort未完成rebase，再恢复重推；研究笔记未丢，不修改源目录研究内容。

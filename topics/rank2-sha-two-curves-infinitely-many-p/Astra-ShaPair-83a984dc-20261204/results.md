@@ -61,3 +61,7 @@
 ## R15 — the complete section group of the crossed cubic pencil misses the original pairs
 
 [Full proof](results/R15-all-sections-of-the-actual-crossed-cubic-pencil-miss-the-marked-pairs.md). For all four original point pairs and their 64 rational two-torsion translates, exact finite-field certificates make the marked point independent of the two torsion-grid sections. Computing the two IV* and four I₂ fibers on the actual Kummer equation bounds the full geometric section rank by two. Therefore every marked pair is outside the saturation of the specialization of all geometric sections of this pencil. The claim excludes that precise source of a rational relation; other multisections and fibrations remain available.
+
+## R16 — a canonical mixed commutator and its separation from the genus fields
+
+[Full proof](results/R16-canonical-mixed-commutator-and-the-original-genus-fields.md). Over the full CM torsion field the four actual rational points give a surjective finite Heisenberg extension with center of order n¹⁶. The central character on the absolute commutator group is independent of every primitive choice. All actual original genus-derivative division fields are already abelian over that base, so adjoining them preserves this entire center; their classes evaluate to zero on its commutators. Thus this nonabelian construction alone does not force a genus seed or the marked local compact value.
