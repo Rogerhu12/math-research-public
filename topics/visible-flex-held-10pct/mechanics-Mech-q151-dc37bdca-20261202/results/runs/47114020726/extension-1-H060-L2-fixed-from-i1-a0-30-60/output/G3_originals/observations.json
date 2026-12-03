@@ -1,0 +1,35 @@
+{
+  "schema": "q151-signed-multiple-field-source-readback-v1",
+  "contract": "0097344555e1febe7ed6ba94130459e1893707d36c7d8f989424eb51af573bee",
+  "order": 3,
+  "complete": true,
+  "completed_blocks": 328,
+  "total_blocks": 328,
+  "restored_blocks": 0,
+  "integration_geometry_preparations_this_invocation": 328,
+  "calibration_geometry_preparations_this_invocation": 1,
+  "first_block_validation": {
+    "contract": "0097344555e1febe7ed6ba94130459e1893707d36c7d8f989424eb51af573bee",
+    "passed": true,
+    "first_signed_rule_block": [
+      {
+        "x_sha256": "03b5cb72af752f680cbfefb10803a5690cfbed36d5c56138e4b520adf9f5ea07",
+        "h_mm": 0.6,
+        "energy_abs_J": 1.0842021724855044e-19,
+        "strain_abs": 0.0,
+        "gradient_inf_abs": 2.1316282072803006e-14,
+        "passed": true
+      }
+    ]
+  },
+  "distinct_x": 30,
+  "distinct_x_and_thickness": 30,
+  "controls_requested": 30,
+  "wall_times_this_invocation": {
+    "preparing_blocks_s": 69.92721648299994,
+    "field_assembly_s": 53.30256753700007,
+    "persistence_s": 0.8717008490000353
+  },
+  "no_equilibrium_solves": true,
+  "stationarity_and_energy_must_be_assessed_per_field": true
+}
