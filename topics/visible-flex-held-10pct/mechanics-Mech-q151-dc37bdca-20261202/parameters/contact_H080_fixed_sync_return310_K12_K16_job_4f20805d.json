@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-fixed-sync-return310-K12-to-K16",
+  "script": "contact_fixed_sync_branch_K12_K16_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_fixed_sync_return310_K12_K16_4f20805d.json",
+    "--plan-sha256",
+    "93d2abd322c4d64aa28dc7001772d091fb1fc45992cf042e2e733dbe3815c5f2",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
