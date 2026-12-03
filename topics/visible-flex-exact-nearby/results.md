@@ -580,3 +580,5 @@
 - [Complete physical low-head inverse and recalibrated high and mean rows](results/R338-complete-physical-head-inverse-and-recalibrated-high-and-mean-rows.md)：同一141格/物理伴随/根与余源全收，R230真实强投影与弱全腰分别给A_L误差<.353855、逆<1.547638、M<.143895，各mean校正<.523466。原坐标+free消低<.504864，6/7轴补<.320156。
 
 - [真双特征Langer折叠的全负段角导和物质导数](results/R332-global-angular-and-material-bounds-for-the-true-two-label-Langer-fold.md)：全3073格含动根的真双label定量：ωφ/ω<.284442，Tφ/T<.189628，ρ/(−T)<.627815；沿同一d流抵消G的一阶1/ρ，完整w0前二角导及一阶物质导数均已收。
+
+- [R340. bf5e 增强标记族的真实握持 Hausdorff 变化与固定握区](results/R340-bf5e-held-Hausdorff-and-fixed-grip-transfer.md)：同一已证近似族的原轴差落在真实全局法管内，故 held/D>.10060355；显式固定两小盘 H 有 diamH/D>.79，reach/D>.1022、δE>0 保持。仅精确度量仍未证明，不把材料位移充当像集距离。

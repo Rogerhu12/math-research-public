@@ -5,8 +5,8 @@
 
 ## 同步与规则
 
-- 公开仓库部分克隆并实际 pull；根与本题 README 已读提交：`f41765d45e2820299ab6b0c7e0351e41de1c176e`。根 blob b9484a599d60e395cafa7258690df32bca330fc2，本题 blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
-- 私库初次无深度限制的 blob:none 部分克隆 90 秒未完成；改为 depth64/blob:none、只检出 README/QUEUE 后实际 pull 成功。根 README blob f91824ac60d4bc6180e9920d249caacfde83f714，已核至 `7ff709f9`；QUEUE 的新会话认领在本地完成，远端高频并发导致非快进，正在 pull --rebase / push 循环，尚不冒称认领已推。
+- 公开仓库部分克隆并实际 pull；根与本题 README 已读提交：`e125fd164c064c08a3a1ea22999c24421b8ccb3c`。根 blob b9484a599d60e395cafa7258690df32bca330fc2，本题 blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
+- 私库初次无深度限制的 blob:none 部分克隆 90 秒未完成；改为 depth64/blob:none、只检出 README/QUEUE 后实际 pull 成功。根 README blob f91824ac60d4bc6180e9920d249caacfde83f714，已核至 `a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed`；QUEUE 认领经反复非快进/rebase后已实际推送成功，提交同此 SHA。
 - 每次 pull 检查规则差异，至少每小时同步。令牌只在临时 CLI 环境内存，不入文件。
 - 根新增全局子代理规则已执行；global_route、full_operator、existence_route 均 gpt-6.2-astra/ultra。全局精确缺口见 [GAPS.md](GAPS.md)。本题明确标准优先；母题 12-01 改为材料位移并不取消本题 H/.03D。旧握持定义见 GAPS 的不可变历史链接。
 
@@ -27,6 +27,6 @@
 
 1. 完整物理逆：联合真实物理低头、Θ 的有限约束以及全正/负体，争取实际有限支点及尾估计。已有 trace-class/Fredholm 工具已登记，不重复包装。
 2. R332 后继：研究平均化 Langer 系数二阶物质导的真根消去与原分片接缝，保完整原始算子与双均值。
-3. 独立候选：held10 的 bf5e / R298–300 几何裕度大；正在把严格原几何证书转为本题的 H/held 指标。其 ~6×10⁻¹² 度量误差仍是近似，不授精确解。q120 旧平化有独立解析缺陷，不能由网格加密消去；该路线已有相关阻碍，不再重跑。
+3. 独立候选：R340 已将 held10 的 bf5e / R298–300 严格原几何证书转为本题 H/held 指标：held/D>.10060355、diamH/D>.79、reach/D>.1022。其 ~6×10⁻¹² 度量误差仍是近似，不授精确解。q120 旧平化有独立解析缺陷，不能由网格加密消去；该路线已有相关阻碍，不再重跑。
 
 最终仍须同解满足 ν/height/phase/normalizer/Robin、腰、两 mean、位置周期/标架以及两正则帽，再一次冻结 metric，消费原几何证书。研究继续；未用中间结论代替完成。
