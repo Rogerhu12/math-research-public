@@ -35,12 +35,17 @@ def read_ends(folder,cfg):
         for axis,k in enumerate(ix):
             J=port[:,:,k];rad=[axis,2];vel=J[1,0,rad];speed=np.linalg.norm(vel)
             n=np.array([vel[1],-vel[0]])/speed
-            d.append(dict(position=J[0,0,rad].tolist(),angle=float(np.arctan2(vel[0],vel[1])),
+            physical=np.cross(J[0,1],J[1,0]);physical/=np.linalg.norm(physical)
+            cosine=float(physical[rad]@n)
+            if abs(cosine)<.999999:raise ValueError('The recorded normal is not the signed mirror normal')
+            d.append(dict(normal_orientation_cosine=cosine,position=J[0,0,rad].tolist(),angle=float(np.arctan2(vel[0],vel[1])),
                           meridian_curvature=float(n@J[2,0,rad]/speed**2),
                           latitude_normal_curvature=float(n@J[0,2,rad]/(J[0,1]@J[0,1])),
                           tangent_rz_dyadic=vel.tolist(),radial_speed=float(speed),latitude_speed=float(np.linalg.norm(J[0,1]))))
         out.append(d)
-    return dict(ports=out,p0=float(p0),v0=float(v0),a0=float(acc),p1=.55,v1=v1,H=H)
+    signs=[int(np.sign(row['normal_orientation_cosine'])) for row in out[0]]
+    if signs!=[int(np.sign(row['normal_orientation_cosine'])) for row in out[1]]:raise ValueError('A hard meridian has inconsistent end coorientations')
+    return dict(ports=out,mirror_orientation_product=signs[0]*signs[1],p0=float(p0),v0=float(v0),a0=float(acc),p1=.55,v1=v1,H=H)
 
 
 def dot2(u,v):return sum(a*b for a,b in zip(u,v,strict=True))
@@ -79,7 +84,7 @@ def old_obstruction(D):
                 excluded_for_fixed_mirrors=bool(ref_ok and theta_ok and chord_ok and left<right and 10/(2*D['H'])<4.55))
 
 
-def weights(xs,offset,pattern,width):
+def weights(xs,pattern,width):
     # Interior transitions are linear. The resulting curvatures are continuous and the positions are C2.
     out=np.ones_like(xs);sign=1.
     for loc in pattern:
@@ -96,8 +101,11 @@ class ArcTable:
         for path in rule:
             for a in path:
                 h=width if a>2*width else .8*a;split.extend((a-h,a+h))
+        split.extend(a for seq in rule for a in seq)
         self.x=np.unique(np.clip(split,0,1));self.m=m=len(self.x);self.s=self.x*self.L
-        self.c=np.array([weights(self.x,0,seq,width) for seq in rule])
+        self.c=np.array([weights(self.x,seq,width) for seq in rule])
+        for i,seq in enumerate(rule):
+            for a in seq:self.c[i,self.x==a]=0.
         self.w=np.minimum(1.,(1-self.x)/.025)
         # Separate choices are continuous across knots, without introducing jumps in the recovered ell_i.
         q,w=np.polynomial.legendre.leggauss(n);yv=(q+1)*.5;wg=w*.5
@@ -144,6 +152,15 @@ class ArcTable:
             for sign in (-1,1):
                 R=np.zeros((m,self.num));R[:,:m]=sign*e;R[:,(i+1)*m:(i+2)*m]=-self.B*self.r*e
                 con.extend(R);bound.extend(np.zeros(m))
+        # On a positive-K latitude the whole second form is definite. Two measured cooriented
+        # mirror curvatures therefore cannot have opposite signs. Impose this on every entire span.
+        co=D['mirror_orientation_product'];affected=set()
+        for j in range(m-1):
+            if any(co*c0*c1<0 for c0 in self.c[0,j:j+2] for c1 in self.c[1,j:j+2]):
+                affected.update((j,j+1))
+        self.sign_limited=np.array(sorted(affected),dtype=int)
+        for j in self.sign_limited:
+            row=np.zeros(self.num);row[j]=co;con.append(row);bound.append(0.)
         self.ineq=np.array(con);self.ub=np.array(bound)
         self.lb=np.r_[np.full(m,-self.B**2*self.r),np.full(2*m,opt['amplitude_floor']),opt['height_min']-D['H']]
         self.hb=np.r_[np.full(m,self.B**2*self.r),np.full(2*m,self.B),opt['height_max']-D['H']]
@@ -221,10 +238,18 @@ def certify_radius(T,z,Bfinal):
             lo=min(lo,*P);hi=max(hi,*P);abs_acc=max(abs_acc,*map(abs,acc));vm=max(vm,*map(abs,V))
             if not only_ends and min(P)>0:bound=max(bound,max(map(abs,acc))/min(P))
         return p,v,lo,hi,abs_acc,bound,vm
+    # Leave coefficients constrained by whole-positive-latitude definiteness untouched in the exact two-column correction.
+    co=D['mirror_orientation_product']
+    for i in T.sign_limited:
+        if co*a[i]>0:a[i]=F(0)
+    if 0 in T.sign_limited and a[0]!=bits(D['a0']):raise ArithmeticError('The inlet signs exclude these carriers')
     p,v,*_=advance(a)
     # Pivot selection is numerical; both correction columns and the solve below are then exact.
     det=np.outer(T.pend,T.qend)-np.outer(T.qend,T.pend)
-    j,k=np.unravel_index(abs(det[1:-1,1:-1]).argmax(),(m-2,m-2));j,k=int(j+1),int(k+1)
+    free=[i for i in range(1,m-1) if i not in T.sign_limited]
+    if len(free)<2:raise ArithmeticError('No unconstrained exact endpoint pivots')
+    y,zcol=np.unravel_index(abs(det[np.ix_(free,free)]).argmax(),(len(free),len(free)))
+    j,k=free[y],free[zcol]
     q=[]
     for i in (j,k):
         vct=a.copy();vct[i]+=1;pj,vj,*_=advance(vct,only_ends=True);q.append((pj-p,vj-v))
@@ -237,8 +262,9 @@ def certify_radius(T,z,Bfinal):
     constant_bounds=all(abs(y)<=1 for row in (w,*c) for y in row)
     # L, p0, v0 and all break/weight values are exactly the saved dyadics. a lists two rational corrections.
     exact=dict(p0=str(p0),v0=str(v0),L=str(L),a=[str(val) for val in a],p1=str(p1),v1=str(v1))
-    passed=(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0 and lo>=floor and margin>0 and amp<B and bmin>0 and constant_bounds)
-    return dict(passed=bool(passed),radius_min=float(lo),radius_max=float(hi),maximum_velocity=float(vmax),
+    definite=all(co*a[j]<=0 for j in T.sign_limited)
+    passed=(definite and p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0 and lo>=floor and margin>0 and amp<B and bmin>0 and constant_bounds)
+    return dict(passed=bool(passed),whole_positive_latitude_axis_signs=bool(definite),sign_limited_nodes=T.sign_limited.tolist(),radius_min=float(lo),radius_max=float(hi),maximum_velocity=float(vmax),
                 maximum_abs_acceleration=float(max_acc),maximum_abs_intrinsic_K=(float(K) if lo>0 else None),
                 exact_endpoint_radius_twojets=bool(p==p1 and v==v1 and a[0]==bits(D['a0']) and w[-1]==0),width_margin=float(margin),
                 turn_amplitude_upper=float(amp),turn_amplitude_lower=float(bmin),
@@ -264,7 +290,10 @@ def main():
             case.update(index=i,sign_patterns=rule);doc['cases'].append(case)
             if z is not None:
                 H=ArcTable(D,rule,opt,opt['held_order']);result=H.diagnostics(z)
-                case['independent']=result;proof=certify_radius(T,z,opt['final_B'])
+                case['independent']=result
+                try:proof=certify_radius(T,z,opt['final_B'])
+                except (ValueError,ArithmeticError,ZeroDivisionError) as exc:
+                    case['continuous_polynomial_gate']=dict(passed=False,exception=repr(exc));save();continue
                 definition=proof.pop('definition');case['continuous_polynomial_gate']=proof
                 fit=max(result['max_position_error'],result['max_linear_equality_error'],result['max_linear_inequality_error'],
                         float(np.maximum(T.lb-z,z-T.hb).max()),0.)
