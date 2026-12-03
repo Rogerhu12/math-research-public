@@ -104,6 +104,7 @@ class Waist:
 class Evolution:
     """Local material derivative d/du=rho(theta)^(-1)d/dtheta; no moving angle or inversion."""
     def __init__(self,clock,wa,n):
+        if n<32 or n%4:raise ValueError("A fourfold-resolved angular grid is required")
         self.clock,self.wa,self.n=clock,wa,n
         self.theta=np.arange(n)*(2*pi/n);self.u,X=wa.evaluate(self.theta)
         self.rho,self.rhot=wa.radius(self.theta)
