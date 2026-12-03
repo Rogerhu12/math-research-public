@@ -1,0 +1,108 @@
+{
+  "schema": 2,
+  "kind": "explicit_native_phase_predictor_continuation",
+  "parent_run_id": "46949320372",
+  "parent_segment_sha256": "714433ca7967f31387dff253df7cea21679559bdc0e5e36e9fe45064202f55a7",
+  "parent_journal": "out/H150-h060_P-F24-L24x32_serial_s7.5_fa298d7ccadc_checkpoint.json",
+  "parent_journal_sha256": "3e6e83442ada7bd33f67ef11047e3727090d3e92bd8c38eca341258432b35561",
+  "prior_accepted": 8,
+  "prior_last_entry_sha256": "4439e2d1ea6d774d12be04cee02d944133ad0693aedad76cfc2e90661ea99917",
+  "prior_last_state_sha256": "40ce7666e3df071cb89631dce6defba1d189e01e51cfeb9cf040e8c55a20f9f5",
+  "old_source": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+  "new_source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+  "old_fingerprint": "fa298d7ccadc5cf436f89b9850b4d994197bb8aea2bfcf8ef38aa535364c62f1",
+  "new_fingerprint": "9c058b899f1a52fe82de4094902a04e03bd40184f3075cf20a91fd76fa4b94bc",
+  "changed_script_sha256": {
+    "scripts/amplitude_native_cycle_c813950b.py": {
+      "before": "18f1a042959b25f2580e09572e596c0fe42eee95d21d9cb515317df48a25a90b",
+      "after": "0488b278247e85338410697a6748c5bdcd5b43df49a2337b37af330a4ffea579"
+    },
+    "scripts/amplitude_phase_migration_c813950b.py": {
+      "before": null,
+      "after": "c84bf50d5fbb6d16db1e2090d2d91765e58e748ebe4ab346b81bc7d073ea1d48"
+    },
+    "scripts/amplitude_phase_predictor_c813950b.py": {
+      "before": null,
+      "after": "a26b9b72dc8a56bd0e267d70c0c76afb3092c60e20a409844e8aca9228ea6638"
+    },
+    "scripts/amplitude_strict_zero_alias_c813950b.py": {
+      "before": null,
+      "after": "5dccc1367f31f6a8af26ff2594021320717104eebbecabd6aa9ea97a0f1962b1"
+    },
+    "scripts/run_amplitude.py": {
+      "before": "f755bb878b0c3fe73380d607ac1e59be7120f9240a9ac3468bfbc541e6fc69b6",
+      "after": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506"
+    }
+  },
+  "original_grid": {
+    "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+    "peak_rule_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+    "positive_axis_sha256": {
+      "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+      "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+      "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+      "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+      "cap_q": "d5749e944e28b01342f93a943fa869bbbf079f4a2e5573a9b6e46de45a7ac5cb",
+      "cap_wq": "0851228ba198998bca2709b1259089c06e4861cf487c1d67ae888fbd5b6aea71"
+    },
+    "peak_axis_sha256": {
+      "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+      "cap_q": "f1e97f62bd2b382939d438be51fc6f8dc9b22313e3540c14bc4bdecf71e4fb17"
+    },
+    "rule": {
+      "angular_rule": "cell_gauss",
+      "angular_cells": 64,
+      "angular_order": 4,
+      "radial_common_n": 48,
+      "peak_n_angle": 512,
+      "radial_order": 4,
+      "peak_angular_rule": "uniform"
+    },
+    "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+  },
+  "phase_predictor": {
+    "method": "native_open_ray_phase_tangent",
+    "cross_segment": "refresh",
+    "radius_factor": 3.0,
+    "tangent_eigenvalue_floor": 1e-08,
+    "selection": "original-grid energy and KKT dual Pareto improvement"
+  },
+  "algorithmic_changes": {
+    "strict_zero_alias": {
+      "before": false,
+      "after": true
+    }
+  },
+  "reference_qa": {
+    "tested_kernel_source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+    "prior_software_checks": {
+      "native_phase_and_default": {
+        "path": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_c813950b.json",
+        "sha256": "f534bb993bdf61b5fc3a28c1c19e903784a55707ac75fbcc6f34e1c94ddf59f7"
+      },
+      "strict_zero_driver": {
+        "path": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_strict_c813950b.json",
+        "sha256": "be1e16d9f249fd31e625d6e58dde495df0b711e88e787b7a0ee8a59383c81f03"
+      }
+    },
+    "identical_kernel_sha256": {
+      "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+      "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+      "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+      "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+      "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+      "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+      "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+      "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+      "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+      "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+      "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+      "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+      "scripts/amplitude_native_cycle_c813950b.py": "0488b278247e85338410697a6748c5bdcd5b43df49a2337b37af330a4ffea579",
+      "scripts/amplitude_phase_predictor_c813950b.py": "a26b9b72dc8a56bd0e267d70c0c76afb3092c60e20a409844e8aca9228ea6638",
+      "scripts/amplitude_strict_zero_alias_c813950b.py": "5dccc1367f31f6a8af26ff2594021320717104eebbecabd6aa9ea97a0f1962b1"
+    },
+    "actual_migration_helper_sha256": "c84bf50d5fbb6d16db1e2090d2d91765e58e748ebe4ab346b81bc7d073ea1d48"
+  }
+}
