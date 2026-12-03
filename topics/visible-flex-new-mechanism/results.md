@@ -496,3 +496,5 @@
 [完整证明及全Gram界](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)：令k为真实纬曲线曲率、V=Ct⊥，H=pV·k+p′、J=|V|²−1。精确消去Ctq后B_q=aH/p，注册镜轴B=0，故H=J=0等价全等距，均匀H/J界直接控制全相对Gram及rank。κ>|p′/p|时V=[−(p′/p)k±√(κ²−(p′/p)²)τ×k]/κ²；ℓ=0原两行仍定义，显式速度支退化。固定p′/p时主符号秩一幂零，不能借局部式宣称径向显式法稳定。所需仅原连续混合导数，未借竞争曲面C³。
 
 - 2026-12-03：[同形共同改善实返](notes/2026-12-03-the-whole-complement-and-six-relocated-shoulder-curvatures-improve-on-one-shape.md)，47031033761/143995657720：完整补域J3.622561→3.595945与六真肩κ同降，0法弦行。新11ff/e03d直接续全修改区，仍无全厚/同g解。
+
+- 2026-12-03：[两独立物理镜轴与共同径向材料](results/R938-clamped-mirror-arcs-and-an-exact-two-moment-test-for-their-common-radial-metric.md)：有界单向转弯的精确弧锥，严格内部正钟构造、共享p的线性Volterra与两个矩、早晚容量必要/充分分界，端率两jet匹真实pℓ。完整角延拓和全厚仍待真实输入。
