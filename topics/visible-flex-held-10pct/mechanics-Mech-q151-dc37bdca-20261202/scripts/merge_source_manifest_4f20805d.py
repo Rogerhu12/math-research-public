@@ -69,6 +69,8 @@ RECEIPTS = (
      ("a45_own48_actual_K25_source_received", "H060_actual_L2_high_amplitude_first_intervals", "hand_actual_outgoing30_K24_received", "batch38_actual_hand_azimuth_and_peak_band_source_paths", "independent_signed_fold_figure_prepared", "batch37_four_actual_jobs_running",)),
     ("extension_progress45_actual80_K20_and_H080_original_4f20805d.json", "9c3e918045b59c9be68bfd44f179798ed94e6726bb89525b550580da295e3be8",
      ("hand_actual_fine80_K20_received", "H080_fixed_free_original_header_received", "batch39_actual80_K24_and_signed_original_H080_read", "batch38_actual_five_jobs_started", "executor_retry_1318_unavailable",)),
+    ("extension_progress46_actual_L4_phase_and_thickness_4f20805d.json", "490a614c011696137d9637092ac6222e75e8ef1ffc5f637bfeaa731459db2ec6",
+     ("free_H060_full90_L4_actual_received", "free_H010_actual_F1p875_phase_axis_received", "free_fold_a60_48ring_K33_received", "free_fold_a90_64ring_K65_received", "free_H060_actual_L2_middle_phase_received", "free_H060_L2_zero_arc_reuse", "H080_compliant_free_original_header_received", "H040_fixed_sync_original_return_observed", "batch40_actual_parent_followups", "rules_1335_executor_1350",)),
 )
 
 

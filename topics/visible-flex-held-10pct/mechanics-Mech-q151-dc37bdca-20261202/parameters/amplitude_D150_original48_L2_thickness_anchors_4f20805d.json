@@ -1,0 +1,42 @@
+{
+  "schema": "q151-common-material-L2-thickness-anchors-v1",
+  "basis_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "basis_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "geometry_parameters": "parameters/amplitude_4f20805d.json",
+  "geometry_parameters_sha256": "3090e7a503803362931bba433070dd0f72f27045a5be98dbd2f841f36054d844",
+  "source_geometry_and_controls": "Each original path has 48 native radial nodes and 128 azimuths. Use both original material control rings and six rigid gauges, K17/M5/F15 extended by the common K57/L1/L2 meridian directions. Use the 855 original shoulder spans G3/16 cap and independent G5/32 cap with 128 azimuths.",
+  "observed_controls": [
+    {
+      "kind": "amplitude",
+      "degree": 90,
+      "history": "from-full",
+      "ordinal": 224,
+      "target_mm": 0
+    },
+    {
+      "kind": "cycle",
+      "degree": 30,
+      "history": "forward",
+      "ordinal": 6,
+      "target_mm": null
+    }
+  ],
+  "scope": "G3 correction from each signed same-thickness, same-size original K17 field only as required by its own complete constrained residual. G5 and B registration are per corrected field. No previously accepted H150/.6 candidate or equilibrium at any other thickness is reused as a substitute. The common L2 meridian space is a test space for these cases. Its previous H150/.6 spatial results do not qualify the current material cases.",
+  "cases": [
+    {
+      "case_label": "D150_h060",
+      "size": "D150",
+      "h_mm": 0.6,
+      "scale": 0.8268001397202,
+      "summary": "results/free_shell_D150_h060_K17_summary_4f20805d.json",
+      "summary_sha256": "5cf038ad6aaea0f8928fc2f293efc722e370b3f728ce25a39c781bd156c4d7b5",
+      "original": [
+        "46931697963",
+        "free-all-D150-h060-K17",
+        15690242117,
+        "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6"
+      ],
+      "run_receipt_sha256": "ed0e5066b75fb5a2b49b24d88958e7a490ad505d7e2f79ec0c154d6ad66952e8"
+    }
+  ]
+}

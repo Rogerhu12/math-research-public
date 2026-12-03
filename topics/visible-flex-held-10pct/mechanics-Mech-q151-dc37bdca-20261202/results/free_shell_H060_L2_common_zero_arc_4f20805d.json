@@ -1,0 +1,210 @@
+{
+  "schema": "q151-H060-source-L2-common-zero-KKT-rays-v1",
+  "official_run": 47084885064,
+  "official_job": 144178267992,
+  "producer": "82df62de08d92ab3fc1b2841553cc521ac2cecdc",
+  "artifact_id": 15707879642,
+  "zip_sha256": "d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "official_run_receipt_sha256": "1150cb2156f3601efa4c2d73dea60d8c0ec3042103c9d16604552145fb85334b",
+  "signed_reception": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "reception_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "source_document": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+  "document_sha256": "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737",
+  "field": {
+    "member": "states/zero90/35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c.npz",
+    "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+    "npz_sha256": "57c2c9b93e26953f18b679c0b22469bb1c9e159097b9901ed8da3eaf2502e3bf",
+    "iteration": 15,
+    "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+  },
+  "original_grid": [
+    48,
+    128,
+    17,
+    5
+  ],
+  "source_displacement_coordinates": 2985,
+  "material_frame": "original material rings and six body-frame gauges",
+  "same_x_constant_zero_candidate_theta_deg": [
+    50,
+    130
+  ],
+  "covered_five_degree_angles": [
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130
+  ],
+  "rules": {
+    "G3": {
+      "canonical_force_N": [
+        -8.757327018352767,
+        2.663021189991268e-9
+      ],
+      "common_fixed_section_projected_l2": 0.000007530025831407217,
+      "KKT_projected_infinity_upper_bound_at_any_satisfied_active_ray": 0.000007530025831407217,
+      "source_stationarity_gate": 0.00002,
+      "controlled_harmonic_norm_mm": 1.7867925385657396e-15,
+      "stored_zero_at_90_C_S_mm": [
+        -1.7763568394002505e-15,
+        1.9283141598337198e-16
+      ],
+      "pose_inf": 5.5457157941802315e-14,
+      "source_minimum_area_ratio": 0.9993169105300244,
+      "registration_min_eigen_mm2": 1935.503253969386,
+      "total_J": 0.04388293048614035,
+      "membrane_J": 0.0014322429981570056,
+      "bending_J": 0.04245068748798334,
+      "mid_abs": 0.0009857323119406994,
+      "exterior_abs": 0.005223337250771541,
+      "interior_abs": 0.004532311171721536,
+      "tested_endpoints_and_all_interior_force_extrema": [
+        {
+          "angle_deg": 50,
+          "positive_amplitude_direction_force_N": 1.5206938805928942
+        },
+        {
+          "angle_deg": 89.99999999128845,
+          "positive_amplitude_direction_force_N": 8.757327018352767
+        },
+        {
+          "angle_deg": 130,
+          "positive_amplitude_direction_force_N": 1.5206938753477666
+        }
+      ],
+      "min_force_on_closed_arc_N": 1.5206938753477666,
+      "orientation_torque_at_exact_common_boundary_Nm": 0,
+      "numerical_torque_magnitude_upper_bound_Nm": 3.129505314834576e-17,
+      "representative_rays": [
+        {
+          "angle_deg": 0,
+          "force_N": -8.757327018352767,
+          "interpretation": "positive_C_has_negative_first_variation"
+        },
+        {
+          "angle_deg": 30,
+          "force_N": -4.37866350687014,
+          "interpretation": "positive_C_has_negative_first_variation"
+        },
+        {
+          "angle_deg": 45,
+          "force_N": 2.663020653759643e-9,
+          "interpretation": "near_zero_direction_unresolved"
+        },
+        {
+          "angle_deg": 60,
+          "force_N": 4.378663511482626,
+          "interpretation": "positive_C_has_positive_first_variation"
+        },
+        {
+          "angle_deg": 90,
+          "force_N": 8.757327018352767,
+          "interpretation": "positive_C_has_positive_first_variation"
+        },
+        {
+          "angle_deg": 135,
+          "force_N": -2.663019581296393e-9,
+          "interpretation": "near_zero_direction_unresolved"
+        }
+      ]
+    },
+    "G5": {
+      "canonical_force_N": [
+        -8.757327027754393,
+        2.6630329838067614e-9
+      ],
+      "common_fixed_section_projected_l2": 0.00000752927119097541,
+      "KKT_projected_infinity_upper_bound_at_any_satisfied_active_ray": 0.00000752927119097541,
+      "source_stationarity_gate": 0.00002,
+      "controlled_harmonic_norm_mm": 1.7867925385657396e-15,
+      "stored_zero_at_90_C_S_mm": [
+        -1.7763568394002505e-15,
+        1.9283141598337198e-16
+      ],
+      "pose_inf": 5.5457157941802315e-14,
+      "source_minimum_area_ratio": 0.9993168946302048,
+      "registration_min_eigen_mm2": 1935.503253969386,
+      "total_J": 0.04388293051674813,
+      "membrane_J": 0.001432242999000542,
+      "bending_J": 0.04245068751774759,
+      "mid_abs": 0.0009857700411460312,
+      "exterior_abs": 0.005223376322138523,
+      "interior_abs": 0.004535169753766575,
+      "tested_endpoints_and_all_interior_force_extrema": [
+        {
+          "angle_deg": 50,
+          "positive_amplitude_direction_force_N": 1.520693882225481
+        },
+        {
+          "angle_deg": 89.9999999912884,
+          "positive_amplitude_direction_force_N": 8.757327027754393
+        },
+        {
+          "angle_deg": 130,
+          "positive_amplitude_direction_force_N": 1.5206938769803302
+        }
+      ],
+      "min_force_on_closed_arc_N": 1.5206938769803302,
+      "orientation_torque_at_exact_common_boundary_Nm": 0,
+      "numerical_torque_magnitude_upper_bound_Nm": 3.1295053181943266e-17,
+      "representative_rays": [
+        {
+          "angle_deg": 0,
+          "force_N": -8.757327027754393,
+          "interpretation": "positive_C_has_negative_first_variation"
+        },
+        {
+          "angle_deg": 30,
+          "force_N": -4.378663511570943,
+          "interpretation": "positive_C_has_negative_first_variation"
+        },
+        {
+          "angle_deg": 45,
+          "force_N": 2.6630324475751358e-9,
+          "interpretation": "near_zero_direction_unresolved"
+        },
+        {
+          "angle_deg": 60,
+          "force_N": 4.378663516183448,
+          "interpretation": "positive_C_has_positive_first_variation"
+        },
+        {
+          "angle_deg": 90,
+          "force_N": 8.757327027754393,
+          "interpretation": "positive_C_has_positive_first_variation"
+        },
+        {
+          "angle_deg": 135,
+          "force_N": -2.6630313751118845e-9,
+          "interpretation": "near_zero_direction_unresolved"
+        }
+      ]
+    }
+  },
+  "minimum_two_rule_force_margin_N": 1.5206938753477666,
+  "reasoning": [
+    "The common zero fixes both signed material harmonics. Rotating the two rows preserves their null space. The Euclidean two-norm of its projected gradient bounds every component in every orthonormal basis of that space in the same natural metric.",
+    "In the phase-only chart at C=0, the additional feasible radial ray is the positive multiple of the two-control natural-metric lift of (cos(2 theta),sin(2 theta)). Its force is the displayed signed dot product. A strictly positive dot product suppresses the active radial component in the KKT residual.",
+    "The force on the interval is one sinusoid. Both endpoints and every interior stationary angle were evaluated. The exact common zero has vanishing angular control work."
+  ],
+  "local_minimum_or_stability_claimed": false,
+  "cycle_history_attached": false,
+  "physical_bridge_still_required": true,
+  "angular_space_convergence_claimed": false,
+  "new_equilibria": 0,
+  "new_integrations": 0,
+  "scope": "H150 0.6 mm, measured L2 source stationarity with fixed M5 and 15-degree carriers. The common state is a candidate for each queried azimuth. The data alone do not connect a forward or return trajectory or establish the complete reduced Hessian of this L2 field."
+}
