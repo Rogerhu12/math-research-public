@@ -79,6 +79,7 @@ RECEIPTS = (
      ("batch42_actual_started", "batch43_actual_independent_successors", "H060_two_low_L3_formal_reception", "H060_61_actual_L2_source_path_points", "fold60_actual48_K49_returned", "H080_compliant_sync_original_stage_received",)),
     ("extension_progress50_actual_phase_arc_and_junctions_4f20805d.json", "31d0eba7b8dcda38ca37972fc85e40e94437b14973074ef182092cd4cf64a1b3",
      ("batch43_actual_started", "batch44_actual_successors", "actual_phase45_reached_zero", "H060_actual_21_tail_source_points", "fold90_actual_K65_upper_side_received", "rules_1531_executor_1529",)),
+    ("extension_progress51_actual_hand_and_phase135_4f20805d.json", "52492e829cb8ad29990ff5a94c796052f7d273fbf97a0242e690a19e5206e874", ("progress51_actual_receptions", "batch45_actual_successors", "hand_actual_M16_M12_and_soft_H080", "H060_actual_M7_three_and_same_L2_table", "H060_actual_history_135_exit", "fold30_45_actual_K49", "rules_1531_executor_1615",)),
 )
 
 

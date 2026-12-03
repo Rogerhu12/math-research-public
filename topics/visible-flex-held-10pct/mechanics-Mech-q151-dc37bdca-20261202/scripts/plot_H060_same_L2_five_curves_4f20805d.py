@@ -1,0 +1,85 @@
+"""Plot the authenticated H060 five-angle table with actual-history interruptions."""
+import argparse
+import csv
+import hashlib
+import json
+from pathlib import Path
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    for key in ('table','summary','out'):
+        p.add_argument('--'+key,required=True,type=Path)
+    p.add_argument('--summary-sha',required=True)
+    a=p.parse_args()
+    data=json.loads(a.summary.read_bytes())
+    if sha(a.summary)!=a.summary_sha or sha(a.table)!=data['csv_sha256']:
+        raise ValueError('The five-curve table or its provenance changed')
+    with a.table.open(newline='') as f:
+        table=list(csv.DictReader(f))
+    if len(table)!=125:
+        raise ValueError('Expected exactly 125 fixed-amplitude rows')
+    fig,axes=plt.subplots(2,3,figsize=(11.7,6.7),layout='constrained',sharex=True)
+    style=[('total_J','Total','#202527','-',1.7),('membrane_J','Membrane','#aa4d08','-.',1.2),
+           ('bending_J','Bending','#167083','--',1.4)]
+    for ax,deg in zip(axes.flat[:5],(0,30,45,60,90),strict=True):
+        rows=[r for r in table if int(r['angle_deg'])==deg]
+        rows.sort(key=lambda e:int(e['i_from_full']))
+        if len(rows)!=25:
+            raise ValueError('Missing controls at '+str(deg))
+        for field,_,color,ls,lw in style:
+            groups=[]
+            for r in rows:
+                if not groups or r['parent_is_previous_i']=='0':
+                    groups.append([])
+                groups[-1].append(r)
+            for group in groups:
+                x=[float(r['C_over_C0']) for r in group]
+                y=[1000*float(r[field]) for r in group]
+                ax.plot(x,y,color=color,linestyle=ls if len(x)>1 else 'none',linewidth=lw,
+                        marker='o',markersize=2.2,markeredgewidth=0,zorder=3)
+        for gap in data['by_angle'][str(deg)]['unjoined_segments']:
+            if gap['i_after']!=24:
+                pp=1-(gap['i_before']+gap['i_after'])/48
+                ax.axvline(pp,color='#a8a7a3',linewidth=.7,linestyle=(0,(1.4,2.4)),zorder=0)
+        ax.set_title(f'{deg}°',loc='left',fontweight='bold',fontsize=12)
+        ax.grid(axis='y',linewidth=.45,color='#d6d8d5')
+        ax.spines[['top','right']].set_visible(False)
+        ax.set_xlim(-.035,1.035)
+        ax.set_ylim(bottom=0)
+        ax.tick_params(axis='both',labelsize=9)
+        ax.set_xlabel('Prescribed amplitude  C/C₀',fontsize=9)
+        ax.tick_params(labelbottom=True)
+    for ax in (axes[0,0],axes[1,0]):
+        ax.set_ylabel('Koiter energy (mJ)',fontsize=10)
+    legend=axes.flat[-1]
+    legend.axis('off')
+    handles=[Line2D([],[],label=label,color=color,ls=ls,lw=lw,marker='o',ms=3)
+             for _,label,color,ls,lw in style]
+    legend.legend(handles=handles,loc='upper left',bbox_to_anchor=(.02,.96),frameon=False,fontsize=10)
+    legend.text(.04,.48,'Lines follow signed predecessor fields.\nDotted guides mark independently seeded\nsegments. The shared zero-amplitude field\nis shown as an isolated point.',
+                transform=legend.transAxes,va='top',fontsize=9,linespacing=1.5)
+    fig.suptitle('Fixed-amplitude equilibria of the 0.6 mm H150 free shell\n'
+                 'L2 meridian space, M5, G5 source integration  •  C₀ = 8.97742 mm',
+                 fontsize=14,fontweight='semibold')
+    a.out.mkdir(parents=True,exist_ok=True)
+    file=a.out/'H060_L2_five_fixed_amplitude_energies.png'
+    fig.savefig(file,dpi=155,facecolor='white')
+    plt.close(fig)
+    (a.out/'H060_L2_figure_source.json').write_text(json.dumps(dict(
+        points=125,table_sha256=sha(a.table),summary_sha256=sha(a.summary),renderer_sha256=sha(Path(__file__)),
+        figure_sha256=sha(file),figure_bytes=file.stat().st_size,physical_solves=0,source_integrations=0,
+        independent_branches_joined_by_plot=False),indent=2)+'\n')
+
+
+if __name__=='__main__':
+    main()

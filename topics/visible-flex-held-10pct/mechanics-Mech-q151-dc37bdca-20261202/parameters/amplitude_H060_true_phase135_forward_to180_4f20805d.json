@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H060-actual-L2-release-from-verified135-v1",
+  "signed_parent_plan": "parameters/amplitude_H060_actual_active45_to_140_zero_arc_4f20805d.json",
+  "signed_parent_plan_sha256": "0bb4a82b312daf2781db593ba639a717196d44c0644f9445cbeb327112cedc6f",
+  "arc_document": "results/runs/47141520823/extension-1-H060-actual-active45-zero-arc-read-including-140/output/actual_zero_arc.json",
+  "arc_sha256": "d7ceea681e6025e03384b6217b3975d1ba365f46441089ba3f9b0e8612d6cc14",
+  "arc_manifest": "results/runs/47141520823/extension-1-H060-actual-active45-zero-arc-read-including-140/run.json",
+  "arc_manifest_sha256": "acbf3fb5edc9bb4d5cd5b3d88ca2a4e8736a0f5b08f94ba867cbb179f63446dd",
+  "arc_csv": "results/runs/47141520823/extension-1-H060-actual-active45-zero-arc-read-including-140/output/actual_same_field_phase.csv",
+  "arc_csv_sha256": "535d9d013d565166d5fad07840b65a54c92b65ed09f6c3ecd7c9178b326c195d",
+  "arc_producer": "47141520823/1/H060-actual-active45-zero-arc-read-including-140/15745202076/ed4583f250696b9fe0ce61e0409d3d3cf9667998d9f430e6cf07f32c3495ec32",
+  "starting_angle_deg": 135,
+  "actual_parent": {
+    "member": "points/active_fixed_zero/states/7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6.npz",
+    "x_sha256": "7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6",
+    "npz_sha256": "0cae5bdddc1c0d97db133f6faf5279258daa96a2685dd4356a0c5022162eeeeb",
+    "iteration": 12
+  },
+  "forward_degrees": [
+    140,
+    145,
+    150,
+    155,
+    160,
+    165,
+    170,
+    175,
+    180
+  ],
+  "G": 0.00002,
+  "fixed125_figure": {
+    "script": "scripts/plot_H060_same_L2_five_curves_4f20805d.py",
+    "table": "results/H060_L2_fixed_125_4f20805d.csv",
+    "summary": "results/H060_L2_fixed_125_summary_4f20805d.json",
+    "script_sha256": "3b4a92110ce06f17b362a896764da8069bc7546f416f984be9a29deb9bc9557f",
+    "table_sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
+    "summary_sha256": "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48"
+  }
+}
