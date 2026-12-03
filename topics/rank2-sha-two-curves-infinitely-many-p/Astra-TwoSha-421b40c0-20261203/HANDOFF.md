@@ -47,4 +47,10 @@ HANDOFF.md、GAPS.md、open.md、log.md、results.md、notes/LITERATURE-20261203
 
 R3：原alpha_q在辅助q的整个局部整商为零，形式逆唯一且满足原反射；已完整写入results。这排除所有q局部更深首位测试，仍研究全局素支持。恢复后私库实际pull为01ae810543d67dfe6eacc92aa2826ec486c7afcc，根blob f91824ac60d4bc6180e9920d249caacfde83f714未变，QUEUE行已复核。
 
-本轮最后成功实际 pull（根及题面 blob 已比对未变）：cd64ffcd8e2dba03efb674b9e8f06cb259123734。
+
+R4：实际Y*=L_sY保留各非平凡角及稳定子，O(log q)高度，且所有生成元有整二阶见证；整数群环模型连绝对有界高度和原反射都兼容零首类。精确norm界解释为何近中点的高度节省不能挪到首层。R3实际提交ea06557c57e5144bb1f51a340a39d9457b13c80a。
+
+已读#17 R3（42f36bc9e398705008683eb9579293ca2c53f692）的权p完整残余比较；#16全素共同系数的通常回收接口现已全部闭合，仍无无限非整除。
+
+
+本轮最后成功实际 pull（根及题面 blob 已比对未变）：27bf354d381a9986ede1fa76ac38539d2146dbf1。

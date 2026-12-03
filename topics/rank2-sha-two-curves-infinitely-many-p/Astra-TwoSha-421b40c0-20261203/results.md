@@ -9,3 +9,5 @@
 - [R2：完整除点合成域的全层类群商](results/R2-full-torsion-classgroup-quotient-at-every-depth.md)。已证明。保留两个真实通常有限层 Sha 群；四扭共同域给精确整系数 Hom，两对照分量余有限为零；目标分量的横向上界仍未证明。
 
 - [R3：原整属类在辅助q处的整个局部商为零](results/R3-original-genus-class-is-locally-zero-at-q.md)。已证明。原父属点整地为零；局部范数零商等于约化群，原类在其中为零；所有形式深度与原反射均可解。未证明全局原类为零。
+
+- [R4：有界高度、角支撑与首级整类的精确分界](results/R4-height-and-angular-inputs-do-not-detect-the-first-integral-class.md)。已证明。实际邻近点保留原谱、反射和高度量级却有全生成元整见证；另给绝对有界高度的整格模型及统一乘子节省界。它不决定原指定属类。
