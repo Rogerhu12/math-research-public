@@ -272,3 +272,9 @@ R44对普通原纯轴给单一ν_d∈H¹(Qp,T)，原D_h字面等于ε^{h+1}res(�
 R45把普通原loc的aX²+bXY+cY²精确接到完整高度pencil：a=c，det(J)c=det(M)ν⁻，ν⁻=a−b+c≠0恰等价通常主部有限。全原矩形上的B(ℓu−ℓv)及ℓuℓv权逐h读取ν⁻及b，不丢p整除的分解指数；pure为零时混合项仍可检测。ν⁻与#14 Kθ′仅比较零集，不混同独立周期。无穷p的非零尚未证明。
 
 完整证明见[本会R45](results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md)。母题R40 §3–4的同一c_p完整Selmer主项及#17 R9 §4对两曲线的迁移均已原文阅读。局部基底单位只改首齐次项的一个共同常数，故不能把不同方向各取独立常数。原rectangular norm保留全部局部completion；未通过除以可能含p的分解指数建立公式。
+
+## R46：一个固定有理函数的全精度 ordinary 门
+
+R46以固定f_d=Dlog R_d及共同f=f137/137+f219/219，给原ordinary纯/混合二次系数的逐h étale trace及Igusa Fourier式。CW坐标的整单位用显式theta平移商证明；primitive depletion为1−π⁻¹σ，混合ℓ(x)保留而不误换成D²log。χ137(p)≠χ219(p)的普通素集密度1/4，两个原ν⁻在互补Frob符号整线上，单个C_h在某h非零恰等价至少一个usual有限。原p²及全层扭点、归一帧、分母与全部权保留，水平非零未付。
+
+完整正文见[本会R46](results/R46-one-fixed-rational-function-and-the-ordinary-etale-fourier-test.md)。Wiles刊本pp.529–531 (4.11)–(4.12)已亲读；整CW单位非直接引自该引理，而在文内构造。全精度Fourier分母p^m在各residue-ball measure内消去，不能逐项丢掉分母。共同ray点的d⁻¹与inverse Tate frame分别记录，不混用两种基底。

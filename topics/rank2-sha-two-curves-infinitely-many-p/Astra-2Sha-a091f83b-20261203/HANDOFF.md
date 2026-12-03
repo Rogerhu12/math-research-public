@@ -18,10 +18,10 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R45已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R46已发表或随本次单篇提交。
 
-- R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反、整双Frobenius及低Mellin原标记算子已付；原指定系数跨p非零未付。低阶jet不等于完整p曲率或长截断整性。
-- R16–R19、R22、R25：四个实际mixed高度在适用p为Qbar线性独立；原交叉U=ε^−15360，完整卷积R_30003(Z+C)^4。真BSV/Katz测试、第二CM支和四中心全部零已付；共同除参晶格仍有二维缺口。R18素集是R16子集，不误称不交。
+- R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反及原标记算子已付；跨p非零未付，低阶jet不等于完整p曲率。
+- R16–R19、R22、R25：实际mixed高度的Qbar线性独立、U=ε^−15360和原R30003卷积、BSV及四中心零已付。R18素集是R16子集；共同晶格二维缺口未补。
 - R20–R23：原完整P的ord≥s137+s219−1，同时无限迫≥7；P整ac轴恒零，原Q=(P/C)|ac=B137·ιA219−A137·ιB219，同时坏迫ord Q≥6。完整Hilbert、单O留数及原LT读数保留所有角色，尚无前六系数无穷非零。
 - R24：所有大惰p及所有深度，固定个数独立原函数的除点值Kummer独立；非零tame角色数增长，但未选中原ω/ω^p，不能把全角色独立换成指定投影非零。
 - R26、R31：原C³是规范全局Massey/两圆分primitive之差，indeterminacy精确消去。η=+时U给Bockstein商基，Solomon导出p-unit给核；实际比例未算出。
@@ -40,17 +40,19 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R44（14bfe8b980a751b5a0bbde06458a95dec4b8e146）：普通原pure除Y²中心ν_d的全hKummer乘积、canonical-lift log G/p完整迹及Frob单位均精确。Sah保证全h单射；若v_pν有限，每mark的Swan=p^{h−v}−1。原étale[π]trace排除proper歧义，固定U仍被Frob投影杀；无穷非零未付。
 
-- R45（本次）：原普通loc=aX²+bXY+cY²有a=c；完整高度pencil给det(J)c=det(M)ν⁻，ν⁻=a−b+c非零⇔通常有限。ν⁻=2(1−χ/π)ν_pure−b；全原矩形的反对角二次权及分离一次×一次权逐h读取ν⁻、b。pure退化时保留混合检测；跨p非零未付。
+- R45（2ff0491f437d4edc8e24dbfdaad37cd571b989b3）：原普通loc=aX²+bXY+cY²有a=c；完整高度pencil给det(J)c=det(M)ν⁻，ν⁻=a−b+c非零⇔通常有限。ν⁻=2(1−χ/π)ν_pure−b；全原矩形的反对角二次权及分离一次×一次权逐h读取ν⁻、b。pure退化时保留混合检测；跨p非零未付。
+
+- R46（本次）：固定f=DlogR137/137+DlogR219/219给全h的原étale与Igusa Fourier读数，CW整单位在文内证明。density1/4 ordinary异Frob符号使两分量不相消；原C_h某h非零⇔至少一个usual有限。固定f不恒定未推出水平非零。
 
 ## 当前推进
 
-继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43全深惰性Witt类及R44普通全深公式均已付，未得跨p非零不当作完成。
+继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43–R46全深惰/普通公式已付；继续全深矩的固定函数实现及真正跨p约束。
 
 #17 R26的固定项数算子收缩已全文读，保留boundary与原外φ；#14 R52是anti Serre–Tate导数，R40是单barπ轴；R45现给精确pure/mixed桥及anti零集比较。#17 R16（7a32a4bb...，平滑校正8c8a7824...）已把原中央平均任意非零接到通常有限性，无须单位。
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 3623fec151d12020ea28f6b46f640fef6d569ba7（台北21:27:33）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 6d5f71e34dfd0e7b49346c8e218cbc2b608a19bc（台北21:31:32）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 

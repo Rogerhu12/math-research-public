@@ -96,3 +96,5 @@
 - [R44：全深普通原乘积与canonical lifts的精确分歧](results/R44-the-all-depth-ordinary-product-and-exact-canonical-lift-ramification.md)：原纯轴除Y²中心ν_d逐h给字面Kummer乘积。全曲线Frobenius值是同一原G的canonical-lift log/p与β_h的迹，明示单位不丢；Sah使restriction全h单射，Swan恰p^{h−v_pν}−1。étale trace保留proper线。ν的有限估价可检测，不需首位单位；无穷p仍未证明。
 
 - [R45：普通原反对角乘积与分离线性权](results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md)：R45把普通原loc的aX²+bXY+cY²精确接到完整高度pencil：a=c，det(J)c=det(M)ν⁻，ν⁻=a−b+c≠0恰等价通常主部有限。全原矩形上的B(ℓu−ℓv)及ℓuℓv权逐h读取ν⁻及b，不丢p整除的分解指数；pure为零时混合项仍可检测。ν⁻与#14 Kθ′仅比较零集，不混同独立周期。无穷p的非零尚未证明。
+
+- [R46：固定有理函数的原普通étale与Fourier检验](results/R46-one-fixed-rational-function-and-the-ordinary-etale-fourier-test.md)：R46以固定f_d=Dlog R_d及共同f=f137/137+f219/219，给原ordinary纯/混合二次系数的逐h étale trace及Igusa Fourier式。CW坐标的整单位用显式theta平移商证明；primitive depletion为1−π⁻¹σ，混合ℓ(x)保留而不误换成D²log。χ137(p)≠χ219(p)的普通素集密度1/4，两个原ν⁻在互补Frob符号整线上，单个C_h在某h非零恰等价至少一个usual有限。原p²及全层扭点、归一帧、分母与全部权保留，水平非零未付。
