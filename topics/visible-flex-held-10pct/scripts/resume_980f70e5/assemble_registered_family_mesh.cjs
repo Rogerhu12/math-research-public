@@ -7,6 +7,8 @@ function run(specPath,outDir){
  const hash=b=>crypto.createHash("sha256").update(b).digest("hex"),specBytes=fs.readFileSync(specPath),spec=JSON.parse(specBytes),base=path.dirname(path.resolve(specPath));
  const absolute=p=>path.resolve(base,p),read=p=>JSON.parse(fs.readFileSync(p)),out=path.resolve(outDir);
  if(spec.schema!=="HELD10-ACTUAL-FAMILY-ASSEMBLY-v1"||!spec.input_paths||!spec.preview_components||!spec.shoulder_cone_seam||!spec.placement)throw Error("Actual assembly inputs required");
+ const checkout=require("node:child_process").execFileSync("git",["-C",__dirname,"rev-parse","HEAD"],{encoding:"utf8"}).trim();
+ if(!/^[0-9a-f]{40}$/.test(spec.source_commit||"")||checkout!==spec.source_commit)throw Error("The actual frozen generator source commit is required");
  fs.mkdirSync(out,{recursive:true});
  const ref=p=>{const name=absolute(p);return{path:path.relative(out,name),sha256:hash(fs.readFileSync(name))};},inputs={},paths={};
  for(const [key,p]of Object.entries(spec.input_paths)){if(typeof p!=="string")throw Error("An original input must have a file path");inputs[key]=ref(p);paths[key]=absolute(p);}
@@ -31,7 +33,8 @@ function run(specPath,outDir){
   marked_definition:ref(spec.marked_definition),closure_certificate:ref(spec.closure_certificate),
   inputs,preview_components:c,coverage:spec.coverage,shoulder_cone_seam:spec.shoulder_cone_seam,placement:spec.placement,
   angular_count:planned.angular_count,north_rings:planned.north_rings,
-  assembly_source_sha256:hash(fs.readFileSync(__filename)),assembly_spec_sha256:hash(specBytes)};
+  source_repository:"Rogerhu12/math-research-public",source_commit:checkout,
+  assembly_source_sha256:hash(fs.readFileSync(__filename)),material_plan_source_sha256:hash(fs.readFileSync(require.resolve("./registered_family_material_plan.cjs"))),assembly_spec_sha256:hash(specBytes)};
  writer.registryShape(recipe);writer.verifyClosure(recipe,read(absolute(spec.closure_certificate)));
  family.validateMarkers(read(absolute(spec.marked_definition)));
  const recipeFile=path.join(out,"family-recipe.json");
