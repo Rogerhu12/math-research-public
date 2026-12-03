@@ -1,0 +1,174 @@
+{
+  "identity": "A single redesigned fixed material from the actual t=.10 mild shoulder, two certified planar joins and a true positive polar disk",
+  "source_script": "scripts/r938_direct_strong_gauss_on_one_short_polar_cap_with_two_true_axis_joins.py",
+  "source_git_blob": "becbb7cd9235336d116abc6a1eee710f33af49e3",
+  "dependency_blobs": {
+    "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
+    "scripts/r938_compact_true_axial_rims_for_the_new_polar_material.py": "4d1d662848e89e1bd71918cdc9e079f571fc68f4",
+    "scripts/r938_frozen_full_codazzi_potential_with_strong_gauss_and_common_spindle_rim.py": "a91d7dc39a49ff59160ccf40fa973bc4f69389b7"
+  },
+  "parent": {
+    "run": 47002297778,
+    "job": 143897931885,
+    "head": "6d0b3e6f31ea90083c5ca334f66c14e6c51a982b",
+    "artifact": 15676225836,
+    "zip_bytes": 21459593,
+    "zip_sha256": "e4166adc5104fc89e3b3ba226ea78b21254f80af1bbb998cb34b712e3da1cfec",
+    "summary_sha256": "90de27a2954046c6139ff49edc1382615427904b79d1073b2c2d82498379bfb6",
+    "summary_bytes": 70805,
+    "level": 2,
+    "lower_sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b",
+    "bridge_sha256": "e0983a7df108f5d66edc9a04553b6728c436d430bba236b0eaa863bb4e1f97a7",
+    "files": [
+      {
+        "name": "physical-shoulder-2.npz",
+        "bytes": 1874830,
+        "sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b"
+      },
+      {
+        "name": "matched-bridge-disk-2.npz",
+        "bytes": 146483,
+        "sha256": "e0983a7df108f5d66edc9a04553b6728c436d430bba236b0eaa863bb4e1f97a7"
+      }
+    ]
+  },
+  "radial_cells": 6,
+  "angular_top": 32,
+  "levels": [
+    {
+      "iterations": 8,
+      "fit": {
+        "radial": 34,
+        "angular": 80,
+        "seam_steps": 48,
+        "seam_angles": 32,
+        "seam_weight": 2,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.16,
+        "diameter_goal": 2.85,
+        "diameter_weight": 1.1,
+        "material_diameter_goal": 2.85,
+        "material_weight": 1.8,
+        "damping": [
+          0.0007,
+          0.017,
+          0.17
+        ]
+      },
+      "check": {
+        "radial": 48,
+        "angular": 112,
+        "seam_steps": 72,
+        "seam_angles": 48,
+        "seam_weight": 2,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.16,
+        "diameter_goal": 2.85,
+        "diameter_weight": 1.1,
+        "material_diameter_goal": 2.85,
+        "material_weight": 1.8,
+        "damping": [
+          0.0007,
+          0.017,
+          0.17
+        ]
+      },
+      "position": {
+        "position_angles": 144,
+        "position_timesteps": 100
+      }
+    },
+    {
+      "iterations": 6,
+      "fit": {
+        "radial": 50,
+        "angular": 128,
+        "seam_steps": 88,
+        "seam_angles": 48,
+        "seam_weight": 2,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.16,
+        "diameter_goal": 2.85,
+        "diameter_weight": 1.1,
+        "material_diameter_goal": 2.85,
+        "material_weight": 1.8,
+        "damping": [
+          0.0007,
+          0.017,
+          0.17
+        ]
+      },
+      "check": {
+        "radial": 66,
+        "angular": 168,
+        "seam_steps": 116,
+        "seam_angles": 64,
+        "seam_weight": 2,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.16,
+        "diameter_goal": 2.85,
+        "diameter_weight": 1.1,
+        "material_diameter_goal": 2.85,
+        "material_weight": 1.8,
+        "damping": [
+          0.0007,
+          0.017,
+          0.17
+        ]
+      },
+      "position": {
+        "position_angles": 240,
+        "position_timesteps": 152
+      }
+    },
+    {
+      "iterations": 0,
+      "check": {
+        "radial": 88,
+        "angular": 224,
+        "seam_steps": 152,
+        "seam_angles": 80,
+        "seam_weight": 2,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.16,
+        "diameter_goal": 2.85,
+        "diameter_weight": 1.1,
+        "material_diameter_goal": 2.85,
+        "material_weight": 1.8,
+        "damping": [
+          0.0007,
+          0.017,
+          0.17
+        ]
+      },
+      "position": {
+        "position_angles": 352,
+        "position_timesteps": 216
+      }
+    }
+  ],
+  "scope": "The entire lower shoulder through A=.1 comes directly from stored original physical labels, without reintegration. The new bridge and polar disk metric differ from the excluded .5/.9 design. One static p is frozen at every level. The true reference body, the two axial meridian constructions, other-angle reachability samples and the unconverged shaped body are recorded separately. Only extrinsic potentials, sigma and the common actual pole plane can change in the fit. The last level also freezes every extrinsic unknown. The 2.85 diameter goal represents a search objective for this new compact construction; finite sampled diameter, normal radius and O(3) witnesses do not certify a closed globally thick realization.",
+  "new_material": {
+    "A": ".1",
+    "W": "1.83",
+    "R": ".1",
+    "radius": "1",
+    "h": "10/11",
+    "pole": "1.155",
+    "curvature": "100/33",
+    "metric_proof": "792f0ffd2511d8c0121cbc5a34e4f6567dcbece1",
+    "waist_proof": "e084c2a7d2c90f4b14ee05964cf40344427f4a83",
+    "first_signed_height_exclusion": "d59cf33c7b5283f72a7d442e92ea827aff801b69"
+  },
+  "geometric_limits": [
+    [
+      0.19,
+      0.23
+    ],
+    [
+      1.14,
+      1.17
+    ]
+  ]
+}
