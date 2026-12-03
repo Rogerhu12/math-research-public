@@ -41,9 +41,9 @@ R9续：同一非零AJ在7/11满足四维角向张量的全部Bloch–Kato有限
 
 R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集合上，证明 v_(4/p²)(U)≥0，所有n次原t-jet的负估价≤floor(4n/p²)。因此该集合真实移动素数尾归一后为零；完整支付范数，没有逐p隐藏常数。普通Euler角列另由整数值多项式给精确移动费用，固定列数是O(n)。此结论只关于原旧代表；下一条改选代表支付 proper tame。
 
-R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程，在每个良p与 D^-2 Pi_full J 相差整t级数。原某一行余有限 usual-bad ⇒ 该固定标量 tau=0、rho有限；每个充分大普通p的两次log整除迫全盘延拓时原J=0，故无条件超越。其额外 factorial 分母成本O(√n)。尚须同一个标量的严格adelic统一化半径乘积>1；CRT正复半径不够。全向量正尾不被推翻。
+R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程，在每个良p与 D^-2 Pi_full J 相差整t级数。原某一行余有限 usual-bad ⇒ 该固定标量 tau=0、rho有限；每个充分大普通p的两次log整除迫全盘延拓时原J=0，故无条件超越。其额外 factorial 分母成本O(√n)。尚须同一个标量的严格adelic统一化半径乘积>1；CRT正复半径不够。全向量正尾不被推翻。补篇将全部小p/坏位设整、锚复系数设统一有界，得到半径积下界随L趋1；每个U_L超越但逐系数趋零，仍未越严格阈值。
 
-R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。
+R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。即使此值非零，#55 R4仅给∂rank非零，仍须原Selmer上界或原导数保阶比较。
 
 ## 同步、规则与环境
 
@@ -57,5 +57,5 @@ R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=�
 本目录 results.md 定位 R1–R12 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`；根与本题 README 差异均为空；检查时间 2026-12-04T04:00:32.479740+08:00。
+最近实际公库 pull/rebase：`b7ab81397f458b091f4be22868f6a5e7d78444aa`；根与本题 README 差异均为空；检查时间 2026-12-04T04:10:28.297317+08:00。
 <!-- LIVE_PULL_END -->

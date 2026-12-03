@@ -87,3 +87,13 @@ R67 的基变换列有两个因子。在同一标记上，反外系数向量 $f_
 ## R12：几何对应到原严格compact的真实连接已建立
 
 四个基点路径的 Lie extension 为各自Γ_AJ/2；固定原严格组合的compact杯积由完整式 (2) 表示。角向双finite Selmer消失给唯一finite G_f提升(d,k)，真正局部类是 [pr(l_v⊗y_v)+z_v−k_v]。因此“第三商如何接到原严格行”已付清；缺口变为这个具体差的p处值及其无穷研究素非零，不是无标记张量AJ是否非零。固定q有限域影并未计算全局k_p。
+
+
+在 R12 所给的同一行上，还须把实际紧支撑值的阶转为至少一条原曲线的通常 Selmer 上界。令 $S_d=H^1_f(\mathbf Q,V_pE_d)$，$s_d=\dim S_d$。对角向类的具名系数扩张 $X_z$，#55 R4 给出 $\partial_z:S_{137}\to S_{219}^*$ 与 $\dim H^1_f(\mathbf Q,X_z)=s_{137}+s_{219}-\operatorname{rank}\partial_z$。R12 的一个严格 Mordell–Weil 行非零只保证 $\operatorname{rank}\partial_z\ge1$；即使 $s_{137}=s_{219}=4$ 也容许这一情形。这一非零行本身不经过除去点格后的商。若要据此推出通常群有限，仍缺对整扩张或原两群的独立上界、或把同一行保阶比较到一个已能控制原通常群的具名导数。因而单算 $k_p$ 的局部非零与把其阶用于原群，分别需要证明。[#55 R4 实际正合列](../Astra-ShaPair-83a984dc-20261204/results/R4-kummer-preserving-angular-extension-and-original-strict-cup.md) · [本会 R12](results.md)
+
+#55 R25 的原 Robert 一、二二项矩 $CB_{d,\mathfrak l,k}$ 同时在特征零非零。对 $p\mid N\mathfrak l-1$ 的好普通素数，若对应严格剩余类群重数 $r_{d,p}\ge3$ 则两矩都被 $p$ 整除；当 $p\parallel N\mathfrak l-1$，各矩的有理整内容在该素数恰为一次。R26 的筛允许除去任意固定有限研究素数集 $S_0$，仍有 $\gg_{S_0}X/(\log X)^{3/2}$ 个分裂辅助素数 $\ell\le X$，使 $\ell-1$ 的奇部无平方因子且仅含所需普通素数。若原第一目标失败，对这些 $\ell$ 的任一高斯素因子 $\mathfrak l$、两条标记行，都在同一 $F(E[\mathfrak l])$ 的整数环中有 $(\sigma_{\mathfrak l}-1)^3 W_d=128C f_d(S_{\mathfrak l})$。右端是固定函数在移动扭点的值；左端的域、扭点和乘法生成元随 $\mathfrak l$ 变。同域保证两条实际整方程可同时比较。它们给加法的一阶对数读数，尚未给出跨不同 $\mathfrak l$ 的相容函数、固定 R17 交叉单位在 R1091 有标记多重约化中的乘法关系，或 R11 某一标量的共同复统一化。[#55 R25](../Astra-ShaPair-83a984dc-20261204/results/R25-two-original-binomial-moments-at-one-auxiliary-prime.md) · [#55 R26](../Astra-ShaPair-83a984dc-20261204/results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md)
+
+
+### R11 的有限例外和复系数优化
+
+对任意大截止L可重选全tame标量U_L：所有小p/固定坏位整，全部复系数统一有界；共坏假设下tau=0且归一半径积下界exp(−4Σ_(p≥L)logp/p²)趋近1。每个U_L仍真超越，但它们随L变；选零余类的零代表时，阶至少L²/4，逐系数趋零。严格超过1的余量尚未获得，不可由这一极限声称代数性。
