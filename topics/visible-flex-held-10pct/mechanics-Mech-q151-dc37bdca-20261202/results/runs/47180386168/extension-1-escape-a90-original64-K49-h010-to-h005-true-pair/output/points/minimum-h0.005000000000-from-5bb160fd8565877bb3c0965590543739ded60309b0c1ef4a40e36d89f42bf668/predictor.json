@@ -1,0 +1,34 @@
+{
+  "actual_parent": {
+    "producer": "47161130215/1/escape-a90-original64-K49-true-saddle-well-h0p010/15760828478/1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+    "role": "minimum",
+    "field": "points/minimum/G5/states/68c1717e3759243b9bd5b3d30d41a964628347b259dbb1ee7b476d73f0d50ea3.npz",
+    "x_sha256": "5bb160fd8565877bb3c0965590543739ded60309b0c1ef4a40e36d89f42bf668",
+    "npz_sha256": "68c1717e3759243b9bd5b3d30d41a964628347b259dbb1ee7b476d73f0d50ea3",
+    "full_H_index": "4a544f891afbe6f1c4affd28bd466c34f2c7aae3e4e2ae8c93049c4eac928bfc",
+    "manifest_sha256": "ec15d41f2326b7dd4068e8e963510f02cb18e591c65ef9f259ab8e09f4e5a098"
+  },
+  "old_h_mm": 0.01,
+  "new_h_mm": 0.005,
+  "dC_dh_mm_per_mm": -33.50857558755164,
+  "linearized_C_mm": 9.008143253393449,
+  "used_thickness_tangent": true,
+  "predictor_C_mm": 9.008143253393449,
+  "actual_start_sha256": "1d9ba8d02c8a0e4aadc54ec1b50fc4dbd0582033de42aafc0a8ffb1196210816",
+  "affine_projection_mm_in_coordinates": 1.4948325946638596e-14,
+  "source_tangent": {
+    "replay": {
+      "k_N_per_mm": 0.0005256858410127605,
+      "force_N": 1.2234854994439272e-08,
+      "relaxed_radial_force_N": 1.2234694888958435e-08,
+      "dr_dh_N_per_mm": 0.017614983738950048,
+      "projected_inf": 4.4651414579035836e-11,
+      "energy_J": 7.754897141001727e-07
+    },
+    "H_sha256": "c55406b3541c8dc3e792863774833cec1c074805b2dc2e3b64999df1fd3b2466",
+    "radial_tangent_sha256": "3d48ce610554e2b026bde1f078f615121d1dbe627f974beda8cbea5a70869b37",
+    "wall_tangent_sha256": "8b31587491739840dfcb61f25d4b5fcf6da5d9b4aedfa411c22d43e61389a087",
+    "original_full_tangent_reassembled": false
+  },
+  "initial_state_only": true
+}

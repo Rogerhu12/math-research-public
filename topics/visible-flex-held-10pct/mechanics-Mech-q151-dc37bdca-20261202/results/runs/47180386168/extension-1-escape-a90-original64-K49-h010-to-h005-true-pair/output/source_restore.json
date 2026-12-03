@@ -1,0 +1,82 @@
+{
+  "actual_roots": {
+    "saddle": {
+      "producer": "47161130215/1/escape-a90-original64-K49-true-saddle-well-h0p010/15760828478/1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+      "role": "saddle",
+      "field": "points/saddle/G5/states/cc00eb80b6913acc74a7a8ec32be06217bc7d97a53eed4c2c50b053756c66f50.npz",
+      "x_sha256": "4bfe5cae412df60f11050dee9e7804f6d950d9341eca7449988f971d02cda479",
+      "npz_sha256": "cc00eb80b6913acc74a7a8ec32be06217bc7d97a53eed4c2c50b053756c66f50",
+      "full_H_index": "541241cdf4b78d83c57913c0c7d8324f2070abf782966ce33a9923a6af81e854",
+      "manifest_sha256": "ec15d41f2326b7dd4068e8e963510f02cb18e591c65ef9f259ab8e09f4e5a098"
+    },
+    "minimum": {
+      "producer": "47161130215/1/escape-a90-original64-K49-true-saddle-well-h0p010/15760828478/1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+      "role": "minimum",
+      "field": "points/minimum/G5/states/68c1717e3759243b9bd5b3d30d41a964628347b259dbb1ee7b476d73f0d50ea3.npz",
+      "x_sha256": "5bb160fd8565877bb3c0965590543739ded60309b0c1ef4a40e36d89f42bf668",
+      "npz_sha256": "68c1717e3759243b9bd5b3d30d41a964628347b259dbb1ee7b476d73f0d50ea3",
+      "full_H_index": "4a544f891afbe6f1c4affd28bd466c34f2c7aae3e4e2ae8c93049c4eac928bfc",
+      "manifest_sha256": "ec15d41f2326b7dd4068e8e963510f02cb18e591c65ef9f259ab8e09f4e5a098"
+    }
+  },
+  "actual_root_witnesses": {
+    "saddle": {
+      "x_sha256": "4bfe5cae412df60f11050dee9e7804f6d950d9341eca7449988f971d02cda479",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 2.6645352591003757e-15,
+      "pose_inf": 8.076872504148014e-15
+    },
+    "minimum": {
+      "x_sha256": "5bb160fd8565877bb3c0965590543739ded60309b0c1ef4a40e36d89f42bf668",
+      "reference_actions_relative": 0.0,
+      "six_jet_relative": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "original_grid_raw_equal": true,
+      "changed_native_keys": [],
+      "control_error_mm": 3.552713678800501e-15,
+      "pose_inf": 7.66053886991358e-15
+    }
+  },
+  "metric": {
+    "producer": "47161130215/1/escape-a90-original64-K49-true-saddle-well-h0p010/15760828478/1d3fb4caca26e387c71c13450e38463f5bb01d783e2804ef295a8829670c93c6",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 132925,
+    "manifest_git_blob_sha1": "65ed0a4aa3872f822b53a681cbf67898eab9f2fb",
+    "identity": "14a67f068de3e68c5d5bc7645209ce89441e0b39d415de154208fb1c0587f4e4",
+    "matrix_sha256": "7e27d0f599ae692a299033a668c4b353163df277e5d8c7458a81a2906eb3548e",
+    "material_replay_sha256": "c82a704f231f91c77f53847d089c0c44a98935369fbab37071ced4cab1ae0286",
+    "index_sha256": "866737de5a2a93e9794334c677b05046625992a5db3938bb7924730a3849e6bd",
+    "verified_manifest_sha256": "ec15d41f2326b7dd4068e8e963510f02cb18e591c65ef9f259ab8e09f4e5a098",
+    "source_reference_replay_relative": 2.136763549724199e-15
+  },
+  "reference_thickness_mm": 0.024,
+  "native_reference_sha256": "7e27d0f599ae692a299033a668c4b353163df277e5d8c7458a81a2906eb3548e",
+  "source_axes": {
+    "3": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    },
+    "5": {
+      "original_nodes_and_weights": true,
+      "recovered_Gauss_scalars": false
+    }
+  },
+  "parent_equilibria_or_source_H_recomputed": false
+}
