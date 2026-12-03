@@ -1,0 +1,42 @@
+[
+  {
+    "name": "H060-L2-actual-five-fixed-high-amplitude-segments",
+    "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
+      "--plan-sha",
+      "f3ec7d7c4e1bc2625882290226019f9e1d684045343764249118acf46e347d18",
+      "--max-steps",
+      "60",
+      "--minutes",
+      "255"
+    ]
+  },
+  {
+    "name": "H060-L2-actual-amplitude-interiors-and-two-phase-segments",
+    "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json",
+      "--plan-sha",
+      "2ef2fa222aaf9798ff872094a62150d306ea24e8ab19c44623536c851c9d3cf0",
+      "--max-steps",
+      "60",
+      "--minutes",
+      "255"
+    ]
+  }
+]
