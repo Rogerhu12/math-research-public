@@ -1,0 +1,172 @@
+{
+  "schema": "q151-extension-progress18-prepared-inputs-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "prepared_utc": "2026-12-03 04:31:29 UTC",
+  "parent_main": "79c8b244fe88fc261e404797cad4d63c8980a6f5",
+  "public_root_rule_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "terminal_last_unavailable_utc": "2026-12-03 04:23:08 UTC",
+  "cloud_read_is_terminal_pull": false,
+  "source_checkpoints": [
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "scripts/fold_source_center_4f20805d.py",
+      "sha256": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "scripts/fold_source_derivatives_4f20805d.py",
+      "sha256": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "scripts/fold_source_blocks_4f20805d.py",
+      "sha256": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "scripts/fold_source_checkpoint_4f20805d.py",
+      "sha256": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "notes/AMPLITUDE_SOURCE_FOLD_ENTRY_4f20805d.md",
+      "sha256": "59f801658493b4671498bbf72cec2b357a54821d4e28c33233e8c0dbebac9c53"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "parameters/fold_source_first_job_4f20805d.json",
+      "sha256": "2bd74f46b637278b646d5bedaab628fcf13137a948b27ab82566178fa81ce551"
+    },
+    {
+      "commit": "77ebddcd42e7ed478a51f03ad4573d229940aa9c",
+      "path": "parameters/fold_source_center_4f20805d.json",
+      "sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8"
+    },
+    {
+      "commit": "bd16ae45e656b38deea4e33dfcfeb5e8353f1259",
+      "path": "scripts/contact_compact_backend_4f20805d.py",
+      "sha256": "4403dfbf903ee39d8c834662dc9e526a8b8b498329137be48eadb6f75fa75d46"
+    },
+    {
+      "commit": "bd16ae45e656b38deea4e33dfcfeb5e8353f1259",
+      "path": "scripts/contact_compact_backend_check_4f20805d.py",
+      "sha256": "9356fb2427da30203cefb8cbffb5bd1b593eed56ec59f09f008c7eff7c052dbc"
+    },
+    {
+      "commit": "bd16ae45e656b38deea4e33dfcfeb5e8353f1259",
+      "path": "scripts/contact_compact_mapped_4f20805d.py",
+      "sha256": "cb44fb61a3f51279b863a43f0a999b1a83166c5bfdd86d7ea7a2eb6d6c0b6ed8"
+    },
+    {
+      "commit": "bd16ae45e656b38deea4e33dfcfeb5e8353f1259",
+      "path": "parameters/contact_compact_backend_check_4f20805d.json",
+      "sha256": "66184a55b23ddfea1d72c21d112c31c8e199792ac40a68bf882bb34a0f288bf5"
+    },
+    {
+      "commit": "45107a5a2641b2b2964fea0c20606566b495e9bc",
+      "path": "scripts/contact_verify_sync_compact_4f20805d.py",
+      "sha256": "d52327cdd531c19c80bdf90b550e68e7f4290fffd1cacffd2de4cd913d91fa9a"
+    },
+    {
+      "commit": "45107a5a2641b2b2964fea0c20606566b495e9bc",
+      "path": "parameters/contact_verify_sync_compact_4f20805d.json",
+      "sha256": "52e183fed3451cae09e2d3f02b73d2a49c3798401742dfcf38ebfce4d114ee5b"
+    },
+    {
+      "commit": "2894a98ec5f9dd1b3de16e5a64a826a2676741f1",
+      "path": "scripts/contact_fixed_sync_binary_reaudit_4f20805d.py",
+      "sha256": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3"
+    }
+  ],
+  "software_validation_executed": false,
+  "new_physical_fold_executed": false,
+  "active_request_sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea",
+  "requested_jobs": [
+    "contact-sync-binary-and-compact-F5-no-solve",
+    "fold-source-a90-K25-G3-center"
+  ],
+  "new_equilibrium_job_count": 1,
+  "software_only_job_count": 1,
+  "prior_requests_duplicated": 0,
+  "scope": "One signed source-G3 alpha90 K25 center correction; no G5, higher K, lower/upper side or other angles are accepted or started by this request.",
+  "files": {
+    "scripts/fold_source_center_4f20805d.py": {
+      "bytes": 26056,
+      "sha256": "b01497553dac953e8d110e79e8a05e7f36099dc0ab5de1224d32d122743a9c4d"
+    },
+    "scripts/fold_source_derivatives_4f20805d.py": {
+      "bytes": 7474,
+      "sha256": "aa4c18e4505e8b9b794e85271240bf86b408e8be66b8cbd72020103dfc00a04a"
+    },
+    "scripts/fold_source_blocks_4f20805d.py": {
+      "bytes": 9694,
+      "sha256": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267"
+    },
+    "scripts/fold_source_checkpoint_4f20805d.py": {
+      "bytes": 5272,
+      "sha256": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+    },
+    "notes/AMPLITUDE_SOURCE_FOLD_ENTRY_4f20805d.md": {
+      "bytes": 12896,
+      "sha256": "59f801658493b4671498bbf72cec2b357a54821d4e28c33233e8c0dbebac9c53"
+    },
+    "parameters/fold_source_first_job_4f20805d.json": {
+      "bytes": 849,
+      "sha256": "2bd74f46b637278b646d5bedaab628fcf13137a948b27ab82566178fa81ce551"
+    },
+    "parameters/fold_source_center_4f20805d.json": {
+      "bytes": 6499,
+      "sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8"
+    },
+    "scripts/contact_compact_backend_4f20805d.py": {
+      "bytes": 20627,
+      "sha256": "4403dfbf903ee39d8c834662dc9e526a8b8b498329137be48eadb6f75fa75d46"
+    },
+    "scripts/contact_compact_backend_check_4f20805d.py": {
+      "bytes": 17450,
+      "sha256": "9356fb2427da30203cefb8cbffb5bd1b593eed56ec59f09f008c7eff7c052dbc"
+    },
+    "scripts/contact_compact_mapped_4f20805d.py": {
+      "bytes": 5641,
+      "sha256": "cb44fb61a3f51279b863a43f0a999b1a83166c5bfdd86d7ea7a2eb6d6c0b6ed8"
+    },
+    "parameters/contact_compact_backend_check_4f20805d.json": {
+      "bytes": 727,
+      "sha256": "66184a55b23ddfea1d72c21d112c31c8e199792ac40a68bf882bb34a0f288bf5"
+    },
+    "scripts/contact_verify_sync_compact_4f20805d.py": {
+      "bytes": 5779,
+      "sha256": "d52327cdd531c19c80bdf90b550e68e7f4290fffd1cacffd2de4cd913d91fa9a"
+    },
+    "parameters/contact_verify_sync_compact_4f20805d.json": {
+      "bytes": 346,
+      "sha256": "52e183fed3451cae09e2d3f02b73d2a49c3798401742dfcf38ebfce4d114ee5b"
+    },
+    "scripts/contact_fixed_sync_binary_reaudit_4f20805d.py": {
+      "bytes": 8614,
+      "sha256": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3"
+    },
+    "parameters/extension_jobs_4f20805d_fifteenth.json": {
+      "bytes": 1327,
+      "sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea"
+    },
+    "parameters/extension_jobs_4f20805d.json": {
+      "bytes": 1327,
+      "sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea"
+    },
+    "notes/CONTACT_COMPACT_BACKEND_4f20805d.md": {
+      "bytes": 3944,
+      "sha256": "82345c1f296003c17424dec09eb9846214350a132eb0ce71aa9913614af412c4"
+    }
+  },
+  "source_manifest_pending_merge": {
+    "extension_4f20805d": {
+      "batch15_source_fold_and_contact_implementation": {
+        "request": "parameters/extension_jobs_4f20805d_fifteenth.json",
+        "request_sha256": "e31a9e99de2119dc7f98edaa7f270718d9bf246cdeab4d4ccfd5769ff483e2ea",
+        "physical_results_pending": true,
+        "model_unchanged": true
+      }
+    }
+  }
+}

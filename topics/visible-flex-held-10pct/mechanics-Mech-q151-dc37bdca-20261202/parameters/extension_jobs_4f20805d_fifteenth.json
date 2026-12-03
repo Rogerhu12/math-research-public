@@ -1,0 +1,47 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Verify the already completed fixed-sync NPZ and the compact contact operator without new equilibria; then compute one source-integrated alpha=90 K25/M5 fold center from its signed original native center. Existing contact, thickness and other-angle jobs stay active and are not repeated.",
+  "source_parameters": [
+    "parameters/contact_verify_sync_compact_4f20805d.json",
+    "parameters/contact_compact_backend_check_4f20805d.json",
+    "parameters/fold_source_first_job_4f20805d.json",
+    "parameters/fold_source_center_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-sync-binary-and-compact-F5-no-solve",
+      "script": "contact_verify_sync_compact_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K25-G3-center",
+      "script": "fold_source_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--K",
+        "25",
+        "--order",
+        "3",
+        "--angle",
+        "90",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--minutes",
+        "255"
+      ]
+    }
+  ]
+}
