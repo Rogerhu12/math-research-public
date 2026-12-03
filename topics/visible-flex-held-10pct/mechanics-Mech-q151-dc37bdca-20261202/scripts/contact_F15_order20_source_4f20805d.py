@@ -33,11 +33,15 @@ def run(a):
     for path,h in K12['implementations'].items():
         check(digest(BASE/'scripts'/path)==h,'Wrong signed source implementation '+path)
     r=dict(schema='q151-held-F15-K16-K20-adjacent-v1',stage='signed-K16',parent=plan,
-           producer_sha256=digest(__file__),new_equilibria=0,updates=[])
+           producer_sha256=digest(__file__),new_equilibria=0,updates=[],timing_seconds={},
+           signed_K16_spectrum=older['spectrum_head'],original_K16_optimization_updates=older['prior_updates'],
+           original_K16_recorded_phase_seconds=older['prior_phase_seconds'],original_K16_archive_member_times=older['prior_output_times'])
     def flush():
         save(a.out/'order20_result.json',r)
         sm={k:r[k] for k in ('schema','stage','parent','producer_sha256','new_equilibria','frozen_frame','space','initial',
-            'final','endpoint','local_indentation','adjacent','face_adjacent','face_sampling','independent_source','spectrum_head','terminal_arrays') if k in r}
+            'final','endpoint','local_indentation','adjacent','face_adjacent','face_sampling','independent_source','spectrum_head','terminal_arrays','signed_K16_spectrum','K16_contact_probe_refinement',
+            'K20_contact_probe_refinement','original_K16_optimization_updates','original_K16_recorded_phase_seconds',
+            'original_K16_archive_member_times','timing_seconds','K20_predictor','K16_measured_hotspots') if k in r}
         sm['detailed_sha256']=digest(a.out/'order20_result.json');save(a.out/'order20_summary.json',sm)
     deadline=time.monotonic()+60*a.minutes
     def guard():
@@ -50,7 +54,8 @@ def run(a):
         from q151_geometry import Q151Geometry
         from q151_ritz import D,L
         from contact_parent_stream_rule_4f20805d import StreamedShell
-        from contact_loaded_tangent_4f20805d import full_loaded_spectrum
+        from contact_loaded_tangent_4f20805d import full_loaded_spectrum,assemble_loaded
+        from contact_source_switch_bound_4f20805d import refine
         from contact_F15_native_frame_replay_4f20805d import loaded_sources,preserve_arrays
         from contact_F15_ritz_source_correct_4f20805d import correct,stationary,compare_values
         from contact_F15_held_face_peaks_4f20805d import read_level,envelope,compare_envelopes
@@ -91,6 +96,7 @@ def run(a):
         ex=copy(ex0);ex.shell=sh20;ex.W=ex.Wrel=W;ex.constraint_rows=A20
         cp=Contact(sh20,p.contact_radial,p.contact_angular,p.radius)
         z0=embed(x,sh20.size,kept)
+        r['K16_measured_hotspots']=older.get('prior_peak_locations',{})
         r['contact_inclusion']=contact_inclusion(sh16,sh20,cp,x,z0,d,theta,p,kept)
         r['pose_inclusion']=pose_inclusion(sh16,sh20,ex0,ex,x,z0,kept);flush()
         ex.iso=None
@@ -100,35 +106,60 @@ def run(a):
         contract=dict(K16=K16,A_sha256=raw(A20),W_sha256=raw(W),nested_K=20,M=8,source='g5t512',added=204,
                       producer_sha256=digest(__file__))
         def cache_state(z,obs):
-            q=snapshot(a.out,z,d,origin,contract,'K20-g5t512',obs)
+            q=snapshot(a.out,z,d,origin,contract,'K20-'+obs['source_rule'],obs)
             r['last_accepted']={k:q[k] for k in ('state_sha256','file','x_sha256')};flush()
             return q
         def rule(nt,cap,order,mb):
-            return StreamedShell(sh20,SimpleNamespace(geometry=geo),None,'source',nt,None,cap,order,
+            item=StreamedShell(sh20,SimpleNamespace(geometry=geo),None,'source',nt,None,cap,order,
                                  a.grid_dir,mb,a.tile_rings,guard)
+            item.order20_label=f'g{order}t{nt}'
+            return item
         active_grads={}
         def fg(rule,z):
-            guard();u,gs,info=rule.evaluate(z)
+            guard();begin=time.monotonic();u,gs,info=rule.evaluate(z)
+            timing=r['timing_seconds'].setdefault('source_evaluate_by_rule',{})
+            key=rule.order20_label
+            row=timing.setdefault(key,dict(calls=0,seconds=0.))
+            row['calls']+=1;row['seconds']+=time.monotonic()-begin
             c,gc,gd,m,stats=cp.value(z,theta,d,p.penalty)
             C,S=sh20.natural_observables+sh20.observables@z
             g=W.T@(gs+gc);ob=dict(info)
-            ob.update(total_potential_J=(u+c)/1000,contact_J=c/1000,drive_torque_Nm=m/1000,
+            ob.update(source_rule=rule.order20_label,total_potential_J=(u+c)/1000,contact_J=c/1000,drive_torque_Nm=m/1000,
               finger_N=(-gd).tolist(),finger_area_mm2=[f['active_area_mm2'] for f in stats['fingers']],
               C_over_C0=float(C/sh20.natural_C),projected_S_mm=float(S),amplitude_ratio=float(np.hypot(C,S)/abs(sh20.natural_C)),
               projected_inf=float(max(abs(g))),retained_825_inf=float(max(abs(g[:825]))),appended_204_inf=float(max(abs(g[825:]))),
               constraint_residual=float(np.max(abs(norm@z))),x_sha256=raw(z),**ex.pose_branch(z,False))
-            active_grads[raw(z)]=(gs.copy(),gc.copy(),g.copy())
+            active_grads.clear();active_grads[raw(z)]=(gs.copy(),gc.copy(),g.copy())
             return u+c,g,ob
-        main=rule(512,32,5,a.kernel_cache_mib)
+        main=rule(512,32,5,.66*a.kernel_cache_mib)
+        mixed=rule(256,16,3,.34*a.kernel_cache_mib)
         try:
             r['physical_field_calibration']=main.check_actual_field(z0)
+            parent_W=embed(W16,sh20.size,kept)
+            bet=time.monotonic()
+            original=older['signed_full_spectrum']
+            constraint=refine(original,cp,z0,theta,d,p.penalty,parent_W,p.hessian_step,p.gtol,guard)
+            if constraint.get('reason','').startswith('The stored lowest probe also switched'):
+                first_shell,cal=main.tangent(z0,W)
+                hc=assemble_loaded(cp,z0,theta,d,p.penalty,parent_W,guard=guard)[0]
+                constraint=refine(original,cp,z0,theta,d,p.penalty,parent_W,p.hessian_step,p.gtol,guard,
+                                  full=first_shell[:825,:825]+hc)
+                constraint['reassembled_K20_initial_shell_HVP_error']=cal
+                # Use this exact K20 tangent once at the identical point below.
+                tangent_impl=main.tangent
+                def same_point_tangent(at,columns):
+                    if raw(at)==raw(z0) and raw(columns)==raw(W):return first_shell,cal
+                    return tangent_impl(at,columns)
+                main.tangent=same_point_tangent
+            r['K16_contact_probe_refinement']=constraint
+            r['timing_seconds']['parent_same_field_contact_probe']=time.monotonic()-bet;flush()
             start=fg(main,z0);old=older['final'];r['initial']=start[2]
             for k,rec in compare_values(old,start[2]).items():
                 check(rec['absolute']<=2.e-11+2.e-8*abs(rec['coarse']),'The embedded physical parent changed '+k)
             check(abs(old['projected_inf']-start[2]['retained_825_inf'])<=3.e-8+2.e-6*old['projected_inf'],
                   'The 825 old projected residual components do not reproduce their parent norm')
             r['stage']='K20-initialized';flush()
-            z=z0
+            parent_fine=start;z=z0;partial_kind=None
             if a.resume_artifact_id:
                 folder=a.grid_dir/'partial-K20';folder.mkdir(exist_ok=True)
                 arc=folder/(str(a.resume_artifact_id)+'.zip')
@@ -143,13 +174,29 @@ def run(a):
                 with np.load(BytesIO(data),allow_pickle=False) as f:
                     z=f['x'].copy();q=json.loads(f['metadata'].item())
                     check(raw(z)==q['x_sha256'] and raw(f['d'])==q['d_sha256']==raw(d) and q['origin']==origin
-                          and q['model_contract']==contract and q['rule']=='K20-g5t512','Different partial physical state')
+                          and q['model_contract']==contract and q['rule'] in ('K20-g5t512','K20-g3t256')
+                          and q['rule']=='K20-'+q['observed']['source_rule'],'Different partial physical state')
+                    partial_kind=q['rule']
                 start=fg(main,z)
-            if stationary(start[2],p.gtol):
+            if stationary(start[2],p.gtol) and (partial_kind!='K20-g3t256' or start[0]<=parent_fine[0]+1.e-10):
                 final=start[2]
             else:
                 r['new_equilibria']=1
-                z,final=correct(main,cp,z,d,theta,W,p,fg,start,cache_state,guard,r['updates'])
+                base=time.monotonic()
+                if partial_kind in (None,'K20-g3t256') and 'reassembled_K20_initial_shell_HVP_error' not in constraint:
+                    mstart=fg(mixed,z);trial,mp=correct(mixed,cp,z,d,theta,W,p,fg,mstart,cache_state,guard,r['updates'])
+                    r['timing_seconds']['mixed_predictor_correction']=time.monotonic()-base
+                    test=fg(main,trial)
+                    r['K20_predictor']=dict(mixed_final=mp,fine_at_mixed=test[2],old_fine_J=parent_fine[2]['total_potential_J'],
+                        trial_fine_J=test[2]['total_potential_J'],accepted=False)
+                    if test[2]['proper_pose'] and test[2]['constraint_residual']<1.e-7 and test[0]<=parent_fine[0]+1.e-10:
+                        z,start=trial,test;r['K20_predictor']['accepted']=True
+                    else:z=z0;start=fg(main,z)
+                    flush()
+                base=time.monotonic()
+                if stationary(start[2],p.gtol):final=start[2]
+                else:z,final=correct(main,cp,z,d,theta,W,p,fg,start,cache_state,guard,r['updates'])
+                r['timing_seconds']['final_fine_correction']=time.monotonic()-base
             r['final']=final;r['adjacent']=compare_values(old,final)
             sv=cache_state(z,final);dst=a.out/'completed'/Path(sv['file']).name;dst.parent.mkdir(exist_ok=True)
             shutil.copyfile(a.out/sv['file'],dst);check(digest(dst)==sv['state_sha256'],'Corrupt K20 endpoint')
@@ -159,6 +206,7 @@ def run(a):
             fit_stats=cp.value(z,theta,d,p.penalty)[4]
             fit=Isometry(sh20).evaluate(z,theta,fit_stats)
             r['local_indentation']=dict(fingers=fit_stats['fingers'],fitted_family=fit)
+            if raw(z) not in active_grads:fg(main,z)
             gs,gc,g=active_grads[raw(z)]
             parts=dict(shell_gradient=gs,contact_gradient=gc,projected_total=g,A=A20)
             for name,matrix in [('W',W),('H0',sh20.reference_stiffness())]:
@@ -167,6 +215,7 @@ def run(a):
                     parts[name+'_rows_'+str(first)]=matrix[first:first+256]
             r['terminal_arrays']=dict(x_sha256=raw(z),W_sha256=raw(W),H0_sha256=raw(sh20.reference_stiffness()),
                                       files=preserve_arrays(a.out,parts));active_grads.clear();flush()
+            peak_start=time.monotonic()
             if raw(z)==raw(z0):
                 r['face_sampling']=older['global_face_envelopes']['sampling']['K16']
                 field=older['global_face_envelopes']['K16']
@@ -178,6 +227,7 @@ def run(a):
                 field=envelope(levels[48,512])
                 r['face_sampling']=dict(radial=compare_envelopes(levels[24,512],levels[48,512]),
                                         angular=compare_envelopes(levels[48,256],levels[48,512]))
+            r['timing_seconds']['independent_hotspot_reads']=time.monotonic()-peak_start
             from contact_held_grid_from_terminal_4f20805d import difference
             r['face_adjacent']=difference(older['global_face_envelopes']['K16'],field)
             r['independent_source']={}
@@ -190,14 +240,20 @@ def run(a):
                 finally:
                     other.close()
                 flush()
+            base=time.monotonic()
             hs,checkH=main.tangent(z,W)
+            r['timing_seconds']['full_fine_shell_tangent']=time.monotonic()-base;base=time.monotonic()
             spc=full_loaded_spectrum(hs,lambda v:main.energy_gradient(v)[1],cp,z,theta,d,p.penalty,W,
                                      p.hessian_step,p.gtol,final['proper_pose'],guard=guard)
+            r['timing_seconds']['full_fine_contact_spectrum_and_directional_checks']=time.monotonic()-base
             r['spectrum']=spc;r['shell_HVP_check']=checkH
+            if spc['classification']=='inconclusive_active_set_switch_at_probe':
+                Hc=assemble_loaded(cp,z,theta,d,p.penalty,W,guard=guard)[0]
+                r['K20_contact_probe_refinement']=refine(spc,cp,z,theta,d,p.penalty,W,p.hessian_step,p.gtol,guard,full=hs+Hc)
             r['spectrum_head']={k:spc[k] for k in ('classification','dimension','active_side_lowest','tolerance','projected_inf')}
             r['stage']='complete';flush()
         finally:
-            main.close()
+            main.close();mixed.close()
     return 0
 
 

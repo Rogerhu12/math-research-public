@@ -53,6 +53,11 @@ def load(path,plan_sha,cache):
         check(all(sp[k]==s['spectrum_head'][k] for k in ('classification','dimension','active_side_lowest','tolerance','projected_inf')),
               'K16 complete matrix and summary disagree')
         s['signed_full_spectrum']=sp
+        s['prior_updates']=detail.get('updates',[])
+        s['prior_peak_locations']={k:detail.get(k,{}).get('extrema',{}) for k in ('detailed_48x512','K12_detailed_48x512')}
+        s['prior_phase_seconds']={k:v for k,v in detail.items() if 'seconds' in k or 'timing' in k}
+        s['prior_output_times']={i.filename:list(i.date_time) for i in z.infolist() if i.filename in
+                ('progress.json','summary.json','result.json') or i.filename.startswith('completed/')}
         ep=s['endpoint']
         check(ep==src['endpoint'] and run['outputs'][ep]['sha256']==src['endpoint_sha256'],'Different K16 endpoint')
         with np.load(BytesIO(member(z,run,ep)),allow_pickle=False) as npz:
