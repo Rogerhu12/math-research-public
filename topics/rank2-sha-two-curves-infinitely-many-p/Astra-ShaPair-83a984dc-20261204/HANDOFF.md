@@ -15,6 +15,7 @@
 - Kim 2609.15328v2 Theorem 1.1 的 non-CM/残余满像前件不适用；Castella 原广义 Kato 类非零仍是待证输入。源会话已核的普通主猜想、低余秩逆定理不自动补该非零。
 - 新核Tian–Yuan–Zhang (Asian J.Math.21,2017) Th1.4及Stevenhagen (MPCPS172,2022) Th3.1/(16)，只用于R28两个实际反不变端点。
 - 增量已核Bley/BKS、Bullach–Hofer、Bullach–Macías Castillo的已刊有限层输入；Fuchs–Hsu–Rickards–Schindler–Stange (Acta Arith.222,2026) §3.1/Prop3.8提供真实squarefree辅助素族，已用于R26，未代替原无限研究素结论。
+- 新核Burungale–Flach (Cambridge J.Math.12,2024,357–415) Th1.2/Def1；R35逐项付CM整格、周期、非异常局部条件，得到辅助秩零因子的完整BSD及原usual精确识别。
 - 新核已刊BSS II (ANT20,2026,1677–1726) Cor6.21/6.18及全部实际假设用于R34；BSS IV仍为预印本，未作黑盒。
 - 在所查范围没有发现覆盖本题的现成完整证明；这不是穷尽文献的断言。指定 RH/Dirichlet GRH 的五项 Lean 结论只按其复零点范围使用，本轮尚未调用。
 
@@ -22,7 +23,7 @@
 
 已读两库根规则、本题 README、三前会话 HANDOFF/log/open；#14/#16/#17 的87/94/131条评论共312条分工逐条读完。母题 README/HANDOFF/open、实际引用的R1082/R1084原文件、私库19份HANDOFF、路线审计两节已核。#14增量保留至R70。新会#52（94578025）、#53（371d49f5）的HANDOFF、issue及本会实际引用正文已读；20:58再次核母R1082长Hall点迹与#17 R30，均不同于本会单inert Robert单位。
 
-本会分工为原mixed Hom/compact与usual约束、共同F=Q√−150015的两完整属包、实际原Robert/Hall及二次transfer；#52/#53继续共同800、R68–R70与其几何输入。当前global核原单位/有限复形，literature核Hall低阶和固定残域，pair核actual regulator与有限修正。三个新代理均显式gpt-6.2-astra/ultra；主代理负责审稿、refs、主文件和issue。
+本会分工为原mixed Hom/compact与usual约束、共同F=Q√−150015的两完整属包、实际原Robert/Hall及二次transfer；#52/#53继续共同800、R68–R70与其几何输入。当前GLOBAL专审全局缺口及paired companion原点；literature核原低矩/有理模符号；pair核angular norm核及固定weight4整塔。三个新代理均显式gpt-6.2-astra/ultra；主代理负责审稿、refs、主文件和issue。
 
 ## 已证结果与当前缺口
 
@@ -46,21 +47,20 @@
 
 - R34：对R33同族两种研究p，已刊BSS II+实际first jet给整个上层ψ类群modp维≤p−1；r≥3时真once/twice-divided单位各有非零Kummer像，并有p²构造的一次finite–singular邻边。原base strict测试只见trace(x)=0，不给原usual≤2。
 
+- R35：原usual Sel_p(E_d/K)精确等于实际degree-p augmentation因子的有限Sha[ζ_p−1]；BF长度等于原Hall resolvent阶。全非异常split Gaussian辅助上B1恒零，原s≥4迫B2/B3均零；任一存活则原Sha[p∞]=0。有理degree-p cyclotomic补篇给真Mazur–Tate范数R与有限relative Sha的精确p-size，v_p(R)=1即成功；两个实际低矩的跨p非消失仍未证。
+
 已核具体类群、finite-complex与R31实际几何/局部输入；其他塔/高度稿仍存notes。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
 
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
-- 19:17–21:23 UTC终端中断，期间以接口逐项保存并核lease。21:23恢复后保留旧R23分支及全部未跟踪notes于stash；远端R23仅多一空行。退出旧中断rebase，切到远端接续分支，公私均已真实pull。共享磁盘满，完整保留两clone搬至`/dev/shm/sha-pair-83a984dc-recovered/rank2-repos`，原路径为symlink，未动其他会话。20:07评论限流已于20:46恢复。
+- 终端及满盘曾中断，已发表结果均保留远端。21:37运行时重置清空`/tmp`和`/dev/shm`后，在原工作区重建极小shallow/tree-filter部分clone；公私真实pull成功，三份规则blob均未变。新的研究稿由代理备份恢复，未删除其他会话文件。评论曾触发secondary限流，退避后补发。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: d5ce56b7cfc11623ff1c837c7ee9de7d51bbe302
-public_pull_utc: 2026-12-03T21:33:15.559897+00:00
-private_read_commit: 2666e28a7c1b480478b1141764cb2c92a4700b9a
-private_pull_utc: 2026-12-03T21:26:48.584837+00:00
+public_read_commit: 115a731b96bad7f246e8e35b0cf1b5eaca710cec
+public_pull_utc: 2026-12-03T21:53:51.718645+00:00
+private_read_commit: 1c72c67aa8b23eaa022f515c1237f5d9b44162fd
+private_pull_utc: recovery pull completed and collected 2026-12-03 before 21:46:45 UTC
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 156c5bfbbbcba895a62599bcf11e8775a4619096
-private_api_read_commit: 23fe412ca82d2fa62d9ae397d42a93190a28db83
-api_rule_check_utc: 2026-12-03T21:23:36Z
