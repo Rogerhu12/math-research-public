@@ -782,5 +782,16 @@
       ]
     }
   ],
-  "scope": "Six actual fields (K49 and K57 for each H150 h=.6 anchor) read on the identical G5 nodes. Each recorded peak is a sampled material-location maximum. Each physical face, their combined maximum and the middle surface are distinguished; the difference row is the largest absolute pointwise change in that measure."
+  "scope": "Six actual fields (K49 and K57 for each H150 h=.6 anchor) read on the identical G5 nodes. Each recorded peak is a sampled material-location maximum. Each physical face, their combined maximum and the middle surface are distinguished; the difference row is the largest absolute pointwise change in that measure.",
+  "reception_transfer": {
+    "channel": "GitHub contents connector",
+    "source_file": "meridian_hotspots.json",
+    "payload_bytes": 100344,
+    "session_conservative_single_file_bytes": 100000,
+    "bytes_exceeding_threshold": 344,
+    "source_read_count": 1,
+    "split_transfer": false,
+    "coefficient_or_NPZ_transfer": false,
+    "correction": "Do not fetch this original again. Use the authenticated smaller derived receipt or a CI-side reducer for any subsequent original document above 100000 bytes."
+  }
 }
