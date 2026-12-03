@@ -147,7 +147,7 @@ class Model:
 # independently from the whole labelled circle of the resulting world positions.
 class Jet:
     __array_priority__=2000
-    def __init__(self,x,d=0.,h=0.):self.x=np.asarray(x);self.d=d;self.h=h
+    def __init__(self,x,d=0.,h=0.):self.x=np.asarray(x,dtype=float);self.d=d;self.h=h
     def __add__(self,y):
         y=jet(y);return Jet(self.x+y.x,self.d+y.d,self.h+y.h)
     __radd__=__add__
@@ -311,6 +311,7 @@ def main():
     ap=argparse.ArgumentParser()
     for key in ('config','parent-summary','rim-summary','xyz','shoulder','disk-dir','pose-summary','new-disk-dir','out'):
         ap.add_argument('--'+key,type=Path,required=True)
+    ap.add_argument('--pose-checkpoint',type=Path)
     o=ap.parse_args();c=json.loads(o.config.read_bytes());o.out.mkdir(exist_ok=True,parents=True)
     t0=time.perf_counter_ns();A,B,D=old.waist()
     rep=dict(status='started',source_sha256=old.digest(Path(__file__)),config_sha256=old.digest(o.config),
@@ -323,6 +324,16 @@ def main():
         print('SPHERICAL_GRAPH_STAGE',stage,json.dumps(old.clean(short),allow_nan=False,separators=(',',':')),flush=True)
     try:
         Y,src,prefix,small,waist,tstar,prev=native_data(o,c)
+        prior=None
+        if 'restored_scalar_source' in c:
+            ref=c['restored_scalar_source']
+            if o.pose_checkpoint is None or old.digest(o.pose_checkpoint)!=ref['summary_sha256']:
+                raise ValueError('different completed continuous-pose checkpoint')
+            prior=json.loads(o.pose_checkpoint.read_bytes())
+            if prior['source_sha256']!=ref['source_sha256'] or len(prior['results'])!=len(prev['donors']):
+                raise ValueError('unexpected original pose receiver')
+            rep['repeated_continuous_pose_solves']=0
+            rep['restored_scalar_source']=ref
         for i,zold in enumerate(prev['donors']):
             row=dict(donor=i,checks=[],physical_trials=[]);rep['results'].append(row)
             loc=o.out/('donor-'+str(i));loc.mkdir(exist_ok=True)
@@ -340,11 +351,21 @@ def main():
                      (0,np.pi),(0,np.pi),(float(2*A)+.0002,float(D)-.0002)]
             selected=[]
             for j,fm in enumerate((True,False)):
-                params=search(coarse,bounds,fm,c['seed']+17*i+j,c)
-                checks=[fine.inspect(par,fm,True) for par in params]
-                checks.sort(key=lambda r:-r['finite_margin'])
-                best=checks[0];row['checks'].append(best)
-                row['checks'][-1]['first_coarse_margin']=coarse.inspect(params[0],fm)
+                if prior is None:
+                    params=search(coarse,bounds,fm,c['seed']+17*i+j,c)
+                    checks=[fine.inspect(par,fm,True) for par in params]
+                    checks.sort(key=lambda r:-r['finite_margin'])
+                    best=checks[0];best['first_coarse_margin']=coarse.inspect(params[0],fm)
+                else:
+                    parentrow=prior['results'][i]
+                    if (parentrow['donor']!=i or parentrow['donor_sha256']!=row['donor_sha256']
+                        or len(parentrow['checks'])!=2 or any('fine' in a or 'coarse' in a for a in parentrow['physical_trials'])):
+                        raise ValueError('incompatible or already completed actual physical donor')
+                    best=parentrow['checks'][j].copy()
+                    if best['fermi_checked']!=fm or best['finite_margin']<=0 or len(best['params'])!=6:
+                        raise ValueError('wrong signed scalar pose or chart degree')
+                    checks=[best]
+                row['checks'].append(best)
                 if i==2:
                     best['independently_certified_cap_tube_after_scaling']=.30*float(best['params'][0])
                     best['cap_certificate_vs_this_radius']=.30*float(best['params'][0])-.1*float(best['params'][-1])
@@ -368,7 +389,9 @@ def main():
                         seed['choices'].append(dict(degree=degree,selection='positive sampled chart',
                            source_chart=r,read=old.trim(meta),score=score))
                         trials.append((score,degree))
-                    except (ValueError,FloatingPointError) as e:
+                    except ValueError as e:
+                        allowed=('longitude strip closes','nonpositive endpoint derivative','smooth inward radial exit','positive Bernstein meridian density','boundary does not have')
+                        if not str(e).startswith(allowed): raise
                         seed['choices'].append(dict(degree=degree,selection='blocked',error=str(e)))
                 if not trials:continue
                 deg=min(trials)[1]
