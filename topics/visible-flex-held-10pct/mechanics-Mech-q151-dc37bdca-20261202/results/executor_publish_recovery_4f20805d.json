@@ -1,0 +1,307 @@
+{
+  "schema": "q151-executor-recovery-publish-4f20805d-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "metadata_recovery": {
+    "private_metadata_recovery_2350.json": {
+      "at_utc": "2026-12-02T23:51:09.547826+00:00",
+      "action": "Replace only this session read-only private clone metadata with verified depth64 partial clone and cone sparse index",
+      "previous_pull_head": "0e363e5073cd690ed2ba655e879949929588104e",
+      "new_actual_pull_head": "c37b55eaa0c6c14f99509ff89bac3a2b98319a30",
+      "root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
+      "removed_redundant_metadata_bytes": 315066620,
+      "private_worktree_clean": true
+    },
+    "promisor_cache_recovery_0009.json": {
+      "at_utc": "2026-12-03T00:09:01.223225+00:00",
+      "action": "Evict only remote promisor cache accidentally fetched while preparing a new checkpoint branch; preserve all local commits and prove object connectivity without lazy fetch. Enable push.negotiate before the next attempt.",
+      "evicted": [
+        {
+          "name": "pack-44839f9631793b7259cd2735e38170f166cca8c0.pack",
+          "bytes": 338215171
+        }
+      ]
+    },
+    "public_metadata_recovery_2358.json": {
+      "at_utc": "2026-12-03T00:04:48.928070+00:00",
+      "action": "Recreated only this session partial clone with depth64, cone sparse index, all three own commits applied and self-contained object verification before removing redundant old metadata",
+      "old_local_head": "797d6a1e7b80821b8efa49f91453507db2f4838a",
+      "new_local_head": "e07b5e12afbf2c5e0cda63de7b9cf20575dcad83",
+      "old_metadata_bytes": 470917189,
+      "new_metadata_bytes": 14942684,
+      "before_status": "?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/full_source_G4_u128-level0-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/full_source_G4_u128.json.lock\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32-level0-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32-level1-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32.json.lock\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/source-progress.log\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/uniform-progress.log\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_fold_checkpoint_audit_4f20805d.py\n",
+      "after_status": "?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/full_source_G4_u128-level0-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/full_source_G4_u128.json.lock\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32-level0-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32-level1-progress.json\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/independent_nr16_nr32.json.lock\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/source-progress.log\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/results/material_phase_recovered_4f20805d/uniform-progress.log\n?? topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_fold_checkpoint_audit_4f20805d.py\n",
+      "source_bytes_verified": [
+        "scripts/software_suite_4f20805d.py",
+        "scripts/contact_material_phase_4f20805d.py",
+        "results/material_phase_recovered_4f20805d/full_source_G4_u128.json",
+        "results/F90_fixed_path_4f20805d.json.gz"
+      ]
+    }
+  },
+  "actual_pull_records": [
+    {
+      "source_name": "q151-actual-pull-events-2339.json",
+      "source_sha256": "92961d738bf279055fc8979463cddf9ee6b93ed3f7f8ad14591e87edaca10828",
+      "events": [
+        {
+          "at_utc": "2026-12-02T23:40:40.763586+00:00",
+          "actual_rebase_head": "4992555ad3dc8e23c075b35929a5651d40cfcc48",
+          "origin_main": "4dc0e7bd318c8c4b5188dde395bdb96a68284dba",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:41:08.787288+00:00",
+          "actual_rebase_head": "3ec10e5aae2a8ede4c8852434b87e32c12a45f7c",
+          "origin_main": "052b55f9c65a1cfc0a102b5b358dc0614eded99d",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:41:29.575227+00:00",
+          "actual_rebase_head": "f66180d93652e88829fff7464806acc59f7bb613",
+          "origin_main": "30606a92b4d918383c54f513fe5ed18b71fe5913",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:41:50.168276+00:00",
+          "actual_rebase_head": "1aee5c4b91b34550c950674d804a7aff7ef7eec4",
+          "origin_main": "81f76ea33cbe25ce6ac78709157aef487d5e372b",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:42:04.843396+00:00",
+          "actual_rebase_head": "63ac3093a293dfa46d6dde23241035311f38e7a1",
+          "origin_main": "ab3c3c0c95724a7139ae263376132c38a9e1db8d",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:42:28.488731+00:00",
+          "actual_rebase_head": "158c90c74249314924c8be244d530cde4d77baec",
+          "origin_main": "95cdbdf04d46683b174b045a9a04c6e18c38b285",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:42:52.377080+00:00",
+          "actual_rebase_head": "024fc3a1afb97f781cc86a8df4926daa0d073250",
+          "origin_main": "3d1946e1d4fceaef1c0cd642aac4cf6cd4533d37",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:43:15.640216+00:00",
+          "actual_rebase_head": "0fde64a95384504deaa043948fa33e4749d0e13a",
+          "origin_main": "e009be99db56fd8db87cd20ca4146331f2423e6a",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:43:37.954947+00:00",
+          "actual_rebase_head": "e513da269eeb42e489348dec250f953f5e78460e",
+          "origin_main": "4c3f69faea0f731a76d384e2aa379c8812c4088c",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:44:02.102610+00:00",
+          "actual_rebase_head": "91fc2258d808169e402350abb3f22dbfcec74f2a",
+          "origin_main": "009e0c804a8ab6f622381f881dcecc3aafae7623",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:44:22.906161+00:00",
+          "actual_rebase_head": "545b62e305b3b6a5af1678dfacaa42ec52373210",
+          "origin_main": "5d7ec34bf7e707ff5aeacee1bde7f7ffb119d0a2",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:44:46.498747+00:00",
+          "actual_rebase_head": "d90c23408857cf76b9596ed0334207b8e9629ea5",
+          "origin_main": "1f289d009db3a7970d0bc49d25fb5fdb3066b0e9",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:45:09.735966+00:00",
+          "actual_rebase_head": "b94734b12dd203f23570198a5e87be13f713ab93",
+          "origin_main": "19fe4265610cdb82a0e16ff841150406bfa948e9",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:45:31.526798+00:00",
+          "actual_rebase_head": "766750691365904aafb5b6af30966a118c6ecfc0",
+          "origin_main": "f596a9f22a251217dc31c738119960fc39ff8f4e",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:45:52.789920+00:00",
+          "actual_rebase_head": "abbb47718f84420d66e102f2ddf904a872e7011a",
+          "origin_main": "6a6e03de72299f596fa110cd4375508df9b456d5",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:46:13.766796+00:00",
+          "actual_rebase_head": "36498fdee95a665eb17554457f10249018f1b0bd",
+          "origin_main": "7c2178a1b3b5f2e7ad98fc7e97514fcfed72936f",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:46:38.792097+00:00",
+          "actual_rebase_head": "a880dc9863d9c4e89031a2155ced5ac181187c7d",
+          "origin_main": "1d7afd91a9b7ed9c728047e675d7816afe6b6173",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        },
+        {
+          "at_utc": "2026-12-02T23:47:00.807422+00:00",
+          "actual_rebase_head": "94478533da585eee13f5a259416db5dabe16d6a9",
+          "origin_main": "2a75b86df87e6ab61949561ae831f9e871ea068e",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        }
+      ]
+    },
+    {
+      "source_name": "q151-actual-pull-events-0005.json",
+      "source_sha256": "4460e228795fd3fc5d75df4b99dd0120909f7d910ca60189b53cd7ecbfc3cfaa",
+      "events": [
+        {
+          "at_utc": "2026-12-03T00:05:48.203446+00:00",
+          "head": "a04bedfe5fe5dc2fa9c78c07fd29e488d740b734",
+          "origin_main": "0030a04648b20e75429dff774e17906b5823bae5",
+          "rule_blobs": {
+            "README.md": "7995ed481ede27c17bd5bc67b80604612403a328",
+            "topics/visible-flex-held-10pct/README.md": "97184886944bc839ebc52d95162523125f9608c8"
+          }
+        }
+      ]
+    },
+    {
+      "source_name": "q151-actual-pull-events-0010.json",
+      "source_sha256": "a766d1e95a99354d3af64be4e98a052051d7136670500eff0ef61327798be46b",
+      "events": [
+        {
+          "at_utc": "2026-12-03T00:10:11.313210+00:00",
+          "local_head": "a3fd6105ac331d89d81cdb49c76947cb31ada808",
+          "origin_main": "e03bc9730e71b3c64194197dc02ba580664a7492",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:10:55.009608+00:00",
+          "local_head": "944d5160d238da953a9d5956a39bce259691dc40",
+          "origin_main": "6156e4b308e597f68ed3318bdf007dd5247e6a78",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:11:22.644133+00:00",
+          "local_head": "2b023ae3d395dac5f9dfca93f2e0371e728d7346",
+          "origin_main": "26bff74912840df3d09e5e151267031b4f7ae2dc",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:11:48.722070+00:00",
+          "local_head": "fe5e075cbd8905a2a05bfb21856bba82d478e55f",
+          "origin_main": "e574b6d9b6a4e1d868dcc46a2aacffde266ab2bb",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:12:17.597467+00:00",
+          "local_head": "9e82a28dfd00b5034ece3032bc570853207f63ac",
+          "origin_main": "89f2fb071e25786eb75157f3b3979489d93b84b6",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:12:45.096425+00:00",
+          "local_head": "d28beae1d40d6f809ee83163415fe455f8f83d31",
+          "origin_main": "e94b4b334c1e499357c507da6ee505934c0147ac",
+          "rules_unchanged": true
+        },
+        {
+          "at_utc": "2026-12-03T00:13:12.231954+00:00",
+          "local_head": "4d2868c591e8231f09db273aadcdeb3aba4627fb",
+          "origin_main": "174fed6f26b987e95ddc21ce3e42f6bb0385ac86",
+          "rules_unchanged": true
+        }
+      ]
+    }
+  ],
+  "normal_main_push": {
+    "utc": "2026-12-03T00:13:27.391777+00:00",
+    "head": "4d2868c591e8231f09db273aadcdeb3aba4627fb",
+    "parent_remote_head": "174fed6f26b987e95ddc21ce3e42f6bb0385ac86",
+    "method": "terminal git push, ordinary fast-forward",
+    "force_push": false
+  },
+  "checkpoint_branch": {
+    "branch": "mech-q151-4f20805d-checkpoint-20261203T0005",
+    "head": "a3fd6105ac331d89d81cdb49c76947cb31ada808"
+  },
+  "temporary_PR": {
+    "number": 3,
+    "state": "closed",
+    "merged": false,
+    "closed_at_utc": "2026-12-03T00:17:03Z",
+    "reason": "The ordinary main push succeeded before server-side merge was needed."
+  },
+  "worktree_relocation": {
+    "utc": "2026-12-03T00:19:31.347080+00:00",
+    "source_path": "/workspace/scratch/438838bad3b7/math-research-public",
+    "actual_path": "/tmp/q151-public-worktree-4f20805d",
+    "verified_files": 1735,
+    "verified_bytes": 54832849,
+    "status_preserved": true,
+    "reason": "Shared workspace volume exhausted; move only this session public partial clone to available temporary storage. All running solvers use isolated sources and continue unchanged."
+  },
+  "rules": {
+    "public_root": "7995ed481ede27c17bd5bc67b80604612403a328",
+    "public_topic": "97184886944bc839ebc52d95162523125f9608c8",
+    "private_root": "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+  },
+  "scope": "Recovery and publication evidence only. No additional numerical convergence or mechanical validation is implied."
+}

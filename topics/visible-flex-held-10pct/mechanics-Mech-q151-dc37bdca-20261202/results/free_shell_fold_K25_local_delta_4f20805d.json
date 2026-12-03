@@ -1,0 +1,182 @@
+{
+  "cache_directory_signature": "e16c6686387666b29c45",
+  "local_total": 1272,
+  "original_archive_id": 15667028418,
+  "original_archive_sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+  "original_receipt_sha256": "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635",
+  "original_unchanged": 1261,
+  "restore_receipt_sha256": "078b2782aaf2b5d55b37a7889f3dbbd4b0164ee94354b1590f5c96eb25c60bc2",
+  "schema": "q151-original-K25-resume-append-only-4f20805d-v1",
+  "signed_local_delta": {
+    "states/e16c6686387666b29c45/00a8b0c307dc5ee9bb50988f.npz": {
+      "key": [
+        0.01856723826,
+        0.972715087582,
+        false
+      ],
+      "npz_sha256": "8eddadee859380008ce90b77125ebb9d975fc15010d9b8b7f5f200768956e4ee",
+      "order": 1265,
+      "raw_npy_payload_sha256": {
+        "key.npy": "5cf734eb9d0de5c66bb89694a7e4cc3a3bbb737e3c2d98342677bc48e29474f3",
+        "order.npy": "d453e0131c4c9f1674ec51f709f796e0dd20cc8a04145da85c44340dcfb4f3c3",
+        "record.npy": "77265614a2f9776333321b76b017583271f4205eccd27ec5f9eefaa999a28dad",
+        "x.npy": "1a4bd850cca399c87d834e956115c32d9b64f6ef039fe4e65a44a602f4e76f99"
+      }
+    },
+    "states/e16c6686387666b29c45/05ded43dde06a679a8459ebb.npz": {
+      "key": [
+        0.01856723826,
+        0.937311064665,
+        false
+      ],
+      "npz_sha256": "e9958ec7bb32fe74981d3a2b65882c63673c3d5089d21ac2616abfd1d1f37e08",
+      "order": 1264,
+      "raw_npy_payload_sha256": {
+        "key.npy": "e4276365b981f3d80a50c4a438343cec9d68c099b0c3f89fe2b3c5862f9b7e16",
+        "order.npy": "bb2b18abe397c26e50a80e2770fc154aba49c86f1e4e793fd513a1768f0594d5",
+        "record.npy": "a3982733e91c10a11a1781d1027f067f441af443e12afa363c0f72d3ec1a60a1",
+        "x.npy": "b9d8b0ea2c803ece747f91488b5a4692768d5bbdb9d772e9f3bf8293eecbff68"
+      }
+    },
+    "states/e16c6686387666b29c45/0dd81c8c3130fc0895ab0e8c.npz": {
+      "key": [
+        0.01856723826,
+        0.880026152247,
+        false
+      ],
+      "npz_sha256": "f23adfe468b480c64b08a7510e024e21fc7479f7322c3e93e5a4363c754c407a",
+      "order": 1263,
+      "raw_npy_payload_sha256": {
+        "key.npy": "673bbc6ca0ccaec808bb6e2daece4b765f71e518e04936dff7837a6337a4ce2b",
+        "order.npy": "2dbe655ebc912e9e47d62e02e833d08aea7011a39c23b3607cb44f01eccab3b9",
+        "record.npy": "5b26f424eb611be0956365fb30a6f91125bf10ccceae69bf78148fff37ce704b",
+        "x.npy": "d742a95b96b24015bb4bf9b805775a70d9a04dc021647ff30a0fcd6dea0af1b3"
+      }
+    },
+    "states/e16c6686387666b29c45/0eac04589bb8d4c5069d8e5d.npz": {
+      "key": [
+        0.01856723826,
+        0.916702314057,
+        false
+      ],
+      "npz_sha256": "3fd199a513682ab667314a3ad6ebeb37e9bf571453aef63f8a069e5d19e2bbc2",
+      "order": 1272,
+      "raw_npy_payload_sha256": {
+        "key.npy": "ce2950e8caf1e82774ece0aef4955f0fd30fffe05e0456c63ef8def25fd5c808",
+        "order.npy": "69c85c450d838bbef45ad2e40f843b96643c459cffc22b425fe07b6c3620db2e",
+        "record.npy": "5e6ade635de7347a42fc33b8508e4dfe0ac5d6eed2b973ac245711d2c666eee8",
+        "x.npy": "1aefb997371a84ab6352e8881eed88eb15e1087cd4207d1ea801858fc4cb61e2"
+      }
+    },
+    "states/e16c6686387666b29c45/19a3897fd181d4ac933720cf.npz": {
+      "key": [
+        0.01856723826,
+        0.916039154971,
+        false
+      ],
+      "npz_sha256": "53fe6709de9eb45507d21c58cc743a916cca5efd4ddf7c3deb114bfb46e9ff53",
+      "order": 1270,
+      "raw_npy_payload_sha256": {
+        "key.npy": "03e2ffe4e046cc1f04cb7a8902d0504f3087dc2d645216a45e07b27d2f759d46",
+        "order.npy": "8c7bca82e26af9fbc6e7f9fd62da2821a8c60d7f48c94fcfd44c2f454bb2e0d1",
+        "record.npy": "1600d335577491d35f8b8f789fc54ce6cb270694dbca846eb7c69b297c82349d",
+        "x.npy": "56d808191b2fb94cedd1ae9a7775600a52d22f69c255e10d47848d7e5ee086a0"
+      }
+    },
+    "states/e16c6686387666b29c45/450b69de5962e0cc86303648.npz": {
+      "key": [
+        0.01856723826,
+        0.912667474716,
+        false
+      ],
+      "npz_sha256": "563452a14b5da54232035f55c8d10f4243c27aa50c56a33db2ac1a90f7aa44fa",
+      "order": 1266,
+      "raw_npy_payload_sha256": {
+        "key.npy": "01da2ab39c0a137bee8adcf3b76530afc9a636081aced818ee42027e2a689396",
+        "order.npy": "19b0687a8ffa89253178babf7072436bdd3d0137b011bdd5aab5ab3f1f6093df",
+        "record.npy": "267fb8adc925567c98afd328af10fc363c9bb790a91e66d2630478b08610875a",
+        "x.npy": "3bf412f9643e9427f39376c31cd094197ee75fc5e58ade023b6fa0a1fa0b9df6"
+      }
+    },
+    "states/e16c6686387666b29c45/6f890e238f9c933e253ef130.npz": {
+      "key": [
+        0.01856723826,
+        0.916921096882,
+        false
+      ],
+      "npz_sha256": "d7bd2c18373015a2908a166b5a4df93652603cecfba015d041876b5e0adcf2f5",
+      "order": 1268,
+      "raw_npy_payload_sha256": {
+        "key.npy": "32741f93cffabf56450509afcaa4dad2ffbcfd5d9b64cf49a24384725b752d9c",
+        "order.npy": "200c592aa2c762536d95dbb4e243820bf7d042757781080dad5dccdcf0477111",
+        "record.npy": "02361bc50ac5bdcee709c9c52ccc02dc2356acdd6107edc8270b4704ffb4ca04",
+        "x.npy": "4850f22eea7b420034940aae81b432d9cf4bd287911cd70394b50d91828af107"
+      }
+    },
+    "states/e16c6686387666b29c45/775d6ce03247ae3498c7bc70.npz": {
+      "key": [
+        0.01856723826,
+        0.91682358938,
+        false
+      ],
+      "npz_sha256": "f20c4f63f4ef6e8880b2e65137d1457bab3ba45681fb0ecdfcbbca6ad3d1eb14",
+      "order": 1269,
+      "raw_npy_payload_sha256": {
+        "key.npy": "9a0e950c6451b5a374f2f733ea7765382a6df177c590e9c759348e3cd96257b7",
+        "order.npy": "074d29e96dc484c4b46cf33bc94396fbaa3e582b35c76d00fca3bad4783d3b87",
+        "record.npy": "b38079c7bf0bab8178d1d71220e56114ff760ebf269a53a79d15de4bcab82f71",
+        "x.npy": "337eee8989c4b52610cb08488a741570b25684575213ee802f3171da5787df77"
+      }
+    },
+    "states/e16c6686387666b29c45/90b1dc22eac5aca519d7af60.npz": {
+      "key": [
+        0.01856723826,
+        0.917337216912,
+        false
+      ],
+      "npz_sha256": "b6314b74e98097e3b782f7be31eb9871810824dd49a3483036895972e8d6fc8d",
+      "order": 1262,
+      "raw_npy_payload_sha256": {
+        "key.npy": "f40747fe78ea73086a2aba8362a98ac1dc4d02ad177b6438a2e50f3336b47092",
+        "order.npy": "fd5b9b155c7f4b0ecc5086534cfdb0e9b3f5c237971e2e46bec66487632c531f",
+        "record.npy": "871813dc9226c612afafe3cb0e8b25d7c4d880cffe4dd2394b04885abca73483",
+        "x.npy": "d1147910b7c71764426d0b0fe89fd4723625d088f8d2997589c06dc61d2a45c6"
+      }
+    },
+    "states/e16c6686387666b29c45/a8d672fcf36ad1019dd85abb.npz": {
+      "key": [
+        0.01856723826,
+        0.916523962098,
+        false
+      ],
+      "npz_sha256": "51ff2e871b58ade29bb70493e121f23728ed62dfbf93f4f60a6b0b7ea75cfa01",
+      "order": 1271,
+      "raw_npy_payload_sha256": {
+        "key.npy": "67657c0dd7b619743b221279d2e345fe12889460285fdc997ecd3fd7152a968a",
+        "order.npy": "551c0f5d415201eec79a1d611d299a346c44fe8c4033c3abbe06ec7a97369383",
+        "record.npy": "e7fa14ca2977a55abafe9d525749a0ffc27e6b7c13ec06549aa2ae5c5dc5de0b",
+        "x.npy": "d113da204e2867da99b205d86fd4d6c8849c07af8d72203b58ab28ca2e020ebe"
+      }
+    },
+    "states/e16c6686387666b29c45/c3071c4603bff6f9ac328042.npz": {
+      "key": [
+        0.01856723826,
+        0.914870259469,
+        false
+      ],
+      "npz_sha256": "c6aa1b2d5b1ed27ef90997a146da22ad321580df534d273260401a2809277a19",
+      "order": 1267,
+      "raw_npy_payload_sha256": {
+        "key.npy": "bbdb8305c2668db72310494ae33bcbaffa6527e965d8853e26c89baf266e6e7a",
+        "order.npy": "9f84b4269be66224fdd6f4b4f2eb51dbb1143202ed2477e6fe9daa21888f7b7a",
+        "record.npy": "6b73e79f362e28ef07d2fe08d0911a29b6ff17d2d5ce92aace94fa35fc061dc4",
+        "x.npy": "5261ab890aaf1512d7e36dfc17fdaa7ac898e7405a3a08ff1a02f804cf27ba48"
+      }
+    }
+  },
+  "source_invocation_sha256": "e76e753a3e8db5ba493572f95bb972cca86fb778dec5fd51d757def6efdc72f7",
+  "source_log_sha256": "20f60ea76fc6363e029f3b5c37a78cbaedd3ed99219c2d7225de1afd37a05fed",
+  "source_resources_sha256": "b37620de9245a051b5b5580e19699b037e9d708e3f2b1908b27bfa3d1c425c27",
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "terminal_status": "Original source process was killed by signal 9 after eleven additional stationary sections. Complete fold and side checks absent."
+}

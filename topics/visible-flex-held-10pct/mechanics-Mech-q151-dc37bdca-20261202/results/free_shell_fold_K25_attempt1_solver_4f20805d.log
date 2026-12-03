@@ -1,0 +1,11 @@
+Preparing worktree (detached HEAD fa0a95e4e1)
+restored 1261 fixed sections on (64, 128, 25, 5)
+fold alpha=90 grid=(64, 128, 25, 5) samples=1272 h=0.018567238 C/C0=0.91670231
+Traceback (most recent call last):
+  File "/tmp/q151-K25-resume-4f20805d/receipt-source/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_fold_resume_4f20805d.py", line 202, in <module>
+    main()
+  File "/tmp/q151-K25-resume-4f20805d/receipt-source/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_fold_resume_4f20805d.py", line 195, in main
+    subprocess.run([sys.executable,str(original/'scripts'/spec['script']),*args],cwd=original,check=True)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python', '/tmp/q151-fold-resume-y0grt3uw/pinned/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/amplitude_folds_4f20805d.py', '--cache', '/workspace/scratch/438838bad3b7/q151-cache', '--grid-dir', '/tmp/q151-K25-resume-4f20805d/grid', '--out', '/tmp/q151-K25-resume-4f20805d/resume/fold.json', '--checkpoint-dir', '/tmp/q151-K25-resume-4f20805d/resume/states', '--grid', '64,128,25,5', '--angle', '90', '--seed-h', '0.024', '--seed-c', '0.9', '--h-bounds', '.001,1.3']' died with <Signals.SIGKILL: 9>.

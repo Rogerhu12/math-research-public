@@ -690,7 +690,7 @@
       "inherited_H150_normal_tube_radius_lower_mm": 18.73251607837,
       "inherited_geometry_scope": "Reuse R152/R154 complete marked-surface normal-tube bound and exact strictly convex equator. No new reach calculation."
     },
-    "working_report_commit": "9647798ce5b88b40981592b61033432fc0da5651",
+    "working_report_commit": "4d2868c591e8231f09db273aadcdeb3aba4627fb",
     "smoke_receipt": "results/runs/46929352562/extension-1-free-paths-checkpoint-reader-smoke/output/free_paths_run.json",
     "provisional_plots": [
       "figures/q151_contact_loads_L1_4f20805d.png",
@@ -1034,7 +1034,12 @@
       "private_actual_pull_utc": "2026-12-02T23:29:25.618924Z",
       "private_main": "0e363e5073cd690ed2ba655e879949929588104e",
       "rule_blobs_unchanged": true,
-      "scope": "Private partial clone metadata in wiped temporary storage was reconstructed, then a missing shallow ancestor was recovered before successful pull. Public non-fast-forward pushes are rebased and retried; no force push."
+      "scope": "Private partial clone metadata in wiped temporary storage was reconstructed, then a missing shallow ancestor was recovered before successful pull. Public non-fast-forward pushes are rebased and retried; no force push.",
+      "publish_recovery": {
+        "path": "results/executor_publish_recovery_4f20805d.json",
+        "bytes": 16242,
+        "sha256": "1d2b900ae88727e13f4be1fea916067c2313afe069d24c982ea0f39c0bad2dc8"
+      }
     },
     "analytic_zero_yaw_branch": {
       "classification": "Analytical consequence of the accepted geometry and the specified zero-preload frictionless yaw-only model; not a numerical continuation or an empirical play test.",
@@ -1185,6 +1190,81 @@
       "new_equilibrium_solves": 0,
       "accepted_complete_physical_case": false,
       "scope": "Two finite-quadrature continuous-t no-rise comparisons to their own F90. Primary combined spatial membrane gate and strict comparison to the accepted reference remain false; same-fields reweighting is not per-thickness relaxation."
+    },
+    "observed_K25_original_recovery": {
+      "source_commit": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "run_id": 46931697963,
+      "job_id": 143649483041,
+      "artifact_id": 15667028418,
+      "original_preserved_sections": 1261,
+      "first_local_added_sections": 11,
+      "second_local_restored_total": 1272,
+      "native_grid": [
+        64,
+        128,
+        25,
+        5
+      ],
+      "accepted_hc": false,
+      "scope": "Interrupted original production restored without replacing source, geometry, packages or the state history. The current second continuation must still finish the actual side checks; no convergence acceptance is inferred from restored files.",
+      "note": "notes/AMPLITUDE_K25_RECOVERY_4f20805d.md",
+      "files": [
+        {
+          "path": "results/free_shell_fold_K25_attempt1_invocation_4f20805d.json",
+          "bytes": 933,
+          "sha256": "e76e753a3e8db5ba493572f95bb972cca86fb778dec5fd51d757def6efdc72f7"
+        },
+        {
+          "path": "results/free_shell_fold_K25_attempt1_resources_4f20805d.json",
+          "bytes": 94,
+          "sha256": "b37620de9245a051b5b5580e19699b037e9d708e3f2b1908b27bfa3d1c425c27"
+        },
+        {
+          "path": "results/free_shell_fold_K25_attempt2_invocation_4f20805d.json",
+          "bytes": 1110,
+          "sha256": "d602b2e7b4a332022634e30da96424f64931270993a700b638f962e6010d5bdb"
+        },
+        {
+          "path": "results/free_shell_fold_K25_interrupted_4f20805d.json",
+          "bytes": 6350,
+          "sha256": "3f79595138c595c572d5ee5b3957e36f1420dd572ec9780c382ca16dd605b729"
+        },
+        {
+          "path": "results/free_shell_fold_K25_launched_restore_4f20805d.json",
+          "bytes": 2479,
+          "sha256": "078b2782aaf2b5d55b37a7889f3dbbd4b0164ee94354b1590f5c96eb25c60bc2"
+        },
+        {
+          "path": "results/free_shell_fold_K25_local_delta_4f20805d.json",
+          "bytes": 8286,
+          "sha256": "ef19bb5e8bf69019c91a47e2e380fa265e199cda462313f32bc33935abf3119a"
+        },
+        {
+          "path": "results/free_shell_fold_K25_restore_audit_4f20805d.json",
+          "bytes": 2478,
+          "sha256": "8bfbe7803d2b09095016a6b720187bf2fdaea683aa045e3019bca008b9ee1a6b"
+        },
+        {
+          "path": "results/free_shell_fold_K25_attempt1_solver_4f20805d.log",
+          "bytes": 1507,
+          "sha256": "20f60ea76fc6363e029f3b5c37a78cbaedd3ed99219c2d7225de1afd37a05fed"
+        },
+        {
+          "path": "parameters/free_shell_fold_K25_delta_resume_4f20805d.json",
+          "bytes": 2951,
+          "sha256": "6151025408d38ff1b36e1845fbab19fb3469302db6539c62af0f8491388557e3"
+        },
+        {
+          "path": "parameters/free_shell_fold_K25_resume_4f20805d.json",
+          "bytes": 839,
+          "sha256": "b8f92b419d5427db395a04e9c7cd65f09c385c193866d963268f0cd604f50e04"
+        },
+        {
+          "path": "scripts/amplitude_fold_delta_resume_4f20805d.py",
+          "bytes": 5730,
+          "sha256": "91d070d0ad7bf2ca8f14e2da736d3b070f1f07adfd27b4b8f6cc1b58522aad6b"
+        }
+      ]
     }
   }
 }

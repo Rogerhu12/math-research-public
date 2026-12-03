@@ -748,3 +748,11 @@ python scripts/contact_material_phase_summary_4f20805d.py \
 第十一bbace8f9的Schur导数核验也已实际执行，耗时293.177秒、峰RSS409800KiB，零次截面求解。主要2%导数门通过；近零径向刚度仍保留点相对误差失败。[原JSON](results/free_shell_fold_K21_schur_readback_4f20805d.json) · [完整解释](notes/AMPLITUDE_K21_SCHUR_4f20805d.md)。随后用原31436b6a Newton入口开启同一48×128积分及同一材料环的K25/M5真实松弛，区别于原云端64×128 K25任务；新空间须实际平衡、括住谷/峰并作相邻核对，导数测试本身不是新临界厚度。
 
 0.6mm/F90的25个实际保存场另由本地修正版2089b5cb…计算连续分段能量上界，参数仍为原两积分级及16段内细分。它与冻结第十一批的原代码分别记来源，现已完成264.7856秒的实际读取；完整有限积分结果、近零膜能及参考比较失败门见[连续路径说明](notes/F90_FEASIBLE_PATH_4f20805d.md)。参考规定族能量只复用既有已验值。
+
+#### 原K25实际中断后的原源续算
+
+运行46931697963的64×128、K25/M5任务在310分钟后留下1261个真实截面，后续归档成功。恢复器54a317d9逐核原ZIP、1261个成员和5044个原数组载荷，不重算旧场。首次本地续算增加11态后中断，第二次由同一fa0a95e4求解器实际读入1272态继续；完整身份见 [恢复说明](notes/AMPLITUDE_K25_RECOVERY_4f20805d.md)。只读 `restore_only=true` 回执与实际启动回执分别保留。
+
+从公开工件开始按 `parameters/free_shell_fold_K25_resume_4f20805d.json` 调用 `scripts/amplitude_fold_resume_4f20805d.py`。若持有实际新增11份NPZ及其原启动文件，按 `parameters/free_shell_fold_K25_delta_resume_4f20805d.json` 调用 `scripts/amplitude_fold_delta_resume_4f20805d.py`；包装字节与已执行的replay_local_delta.py完全一致。没有这些本地数组时使用第一条公开原源路线，不能用空白占位或重命名数组绕过哈希。数组不入Git，其成员、原载荷和元数据SHA均在追加清单；原始退出与实际命令小回执保留。
+
+执行器恢复、部分克隆瘦身、磁盘满后的逐文件校验迁移，以及普通main推送成功的实际记录见 `results/executor_publish_recovery_4f20805d.json`。主分支已在2026-12-03 00:13:27 UTC接收三项恢复提交；临时PR随后关闭而未合并，没有改写公共历史。上述恢复不改变数值验收门。

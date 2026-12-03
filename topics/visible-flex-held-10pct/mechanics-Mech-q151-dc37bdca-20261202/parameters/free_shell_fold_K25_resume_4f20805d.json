@@ -1,0 +1,31 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "parent_run": 46931697963,
+  "parent_source": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "parent_job": 143649483041,
+  "verified_sections": 1261,
+  "original_cache_signature": "e16c6686387666b29c45",
+  "jobs": [
+    {
+      "name": "resume-original-fold-a90-K25",
+      "script": "amplitude_fold_resume_4f20805d.py",
+      "args": [
+        "--case",
+        "fold-a90-K25",
+        "--artifact-id",
+        "15667028418",
+        "--archive-sha256",
+        "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+        "--receipt-sha256",
+        "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--resume-solve"
+      ]
+    }
+  ]
+}
