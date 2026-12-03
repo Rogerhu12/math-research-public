@@ -41,5 +41,6 @@
   ],
   "primary_max_harmonic": 2,
   "sensitivity_max_harmonic": 4,
-  "scope": "Read the actual outer skin at each registered maximum-pressure material ring. Report remaining inward displacement after a material-angle least-squares background through harmonic two, with mean, onefold and twofold contributions stated separately. Compare a fit to the whole ring, a fit outside the actually touching material, and a higher-harmonic background through four. These are geometric decompositions of one physical field."
+  "scope": "Read the actual outer skin at each registered maximum-pressure material ring. Report remaining inward displacement after a material-angle least-squares background through harmonic two, with mean, onefold and twofold contributions stated separately. Compare a fit to the whole ring, a fit outside the actually touching material, and a higher-harmonic background through four. These are geometric decompositions of one physical field.",
+  "plotter_sha256": "709bdb22ad117caa114f88cd8626a9fc32231c347ddb3464210fcb4790eba7bb"
 }

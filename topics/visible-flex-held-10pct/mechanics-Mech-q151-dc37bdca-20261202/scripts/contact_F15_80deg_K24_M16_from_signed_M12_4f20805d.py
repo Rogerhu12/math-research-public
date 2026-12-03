@@ -331,7 +331,7 @@ def read_soft_ring(a):
     worker=BASE/'scripts/contact_H080_actual_outer_skin_ring_4f20805d.py';plan=BASE/'parameters/contact_H080_actual_outer_skin_ring_4f20805d.json'
     status=dict(new_equilibria=0)
     try:
-        check(digest(worker)=='2c47484f6226de8ecc5918928585c50ed2d456b96319e9f632bdc854be8521e6' and digest(plan)=='5a937b6bbb7dd3bc2fda7dcf41eae147862ad3f45bab188d537997114309520f',
+        check(digest(worker)=='ff836c8ad5dff3b7f781e894482aea15d5a395bddb1f54e4192c16624b1ab5cd' and digest(plan)=='b61853a742a1deb23ed49f6d476f3cf269aa19258535922c398154fd4e76d3d0',
               'Different independent material-ring reader')
         result=subprocess.run([sys.executable,str(worker),'--cache',str(a.cache),'--grid-dir',str(grid),'--out',str(dest),
                    '--plan',str(plan),'--plan-sha256',digest(plan)],check=False,timeout=450)

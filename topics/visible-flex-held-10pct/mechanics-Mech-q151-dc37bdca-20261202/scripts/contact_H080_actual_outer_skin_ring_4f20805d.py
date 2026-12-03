@@ -81,21 +81,21 @@ def run(a):
             real,_,_,_=skin(sh.sample(chart,np.array([ring]),angles,side).jets(x),sign,sh.h)
             w=np.sum((ref-real)*(sign*normal),axis=-1)[0]
             distances=np.linalg.norm(real[0,:,None,:]-centers[None,:,:],axis=-1)
-            return w,real[0],distances<cp.radius
+            return w,real[0],ref[0],distances<cp.radius
         cached={}
         fingers=summ['indentation_and_shape']['fingers']
         for i,(name,f) in enumerate(zip(('plus','minus'),fingers)):
             m=f['peak_material'];key=(m['chart'],m['side'],m['q']);up=m['u']
-            local,pos,active=profiles(*key,np.array([up]))
+            local,pos,_,active=profiles(*key,np.array([up]))
             check(active[0,i] and np.linalg.norm(pos[0]-f['current_skin_body_mm'])<1.e-7 and
                   abs(local[0]-f['inward_from_fitted_family_mm'])<1.e-7,'Archived pressure-peak material point or phase-family offset differs')
             offset=float(local[0]);levels={}
             for n in plan['sample_angular_nodes']:
                 if (key,n) not in cached:
                     u=2*np.pi*np.arange(n)/n
-                    w,_,touch=profiles(*key,u)
-                    cached[key,n]=(u,w,touch)
-                u,w,touch=cached[key,n];free=~np.any(touch,axis=1)
+                    w,current,reference,touch=profiles(*key,u)
+                    cached[key,n]=(u,w,touch,current,reference)
+                u,w,touch,_,_=cached[key,n];free=~np.any(touch,axis=1)
                 measures={}
                 for label,keep in [('all_ring',np.ones(n,dtype=bool)),('outside_both_active_pads',free)]:
                     for order in (plan['primary_max_harmonic'],plan['sensitivity_max_harmonic']):
@@ -114,6 +114,22 @@ def run(a):
     result.update(fitted_phase_deg=alpha,fitted_family_global_rms_mm=summ['indentation_and_shape']['fit']['fitted_family_rms_mm'],
           center_positions_body_mm=centers.tolist(),elapsed_seconds=time.monotonic()-started,
           interpretation='Positive residual is inward of the fitted low-harmonic background. It contains all remaining angular deformation at this material ring, including any distributed higher harmonics. The all-ring and contact-excluded backgrounds and m=4 sensitivity are reported alongside m=2.')
+    save(a.out/'material_ring_local_residual.json',result)
+    try:
+        from contact_H080_outer_skin_ring_plot_4f20805d import draw
+        check(digest(draw.__code__.co_filename)==plan['plotter_sha256'],'Different material-ring plotting source')
+        peak=fingers[0]['peak_material'];outer=(peak['chart'],peak['side'],peak['q'])
+        check(all((f['peak_material']['chart'],f['peak_material']['side'],f['peak_material']['q'])==outer for f in fingers),
+              'A single projected material ring is required for this plot')
+        n=plan['sample_angular_nodes'][-1]
+        u,w,touch,current,reference=cached[outer,n]
+        fit=result['readings']['plus']['ring_levels'][str(n)]['fits']['outside_both_active_pads_m2']
+        fig=a.out/'outer_skin_and_local_residual.png'
+        draw(fig,u,current,reference,centers,cp.radius,w,touch,fit,fingers)
+        result['plot']=dict(file=fig.name,sha256=digest(fig),bytes=fig.stat().st_size,displayed_angular_nodes=n,
+                            source=plan['plotter_sha256'],background_fit='outside_both_active_pads_m2')
+    except Exception as exc:
+        result['plot']=dict(complete=False,error=type(exc).__name__,message=str(exc)[:300])
     save(a.out/'material_ring_local_residual.json',result)
 
 
