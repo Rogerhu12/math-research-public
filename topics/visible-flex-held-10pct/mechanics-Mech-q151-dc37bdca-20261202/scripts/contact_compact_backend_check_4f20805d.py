@@ -153,7 +153,8 @@ def main():
         out['actual_W_dims']=[list(Wo.shape),list(W.shape)]
         out['actual_W_ranks']=[int(np.linalg.matrix_rank(Wo)),int(np.linalg.matrix_rank(W))]
         mask=((base.grid.d<=.1*D)&(base.grid.side>0))[:,None]
-        out['mean_pose_rows_relative']=relative(rich.frame(mask),A)
+        out['mean_pose_rows_relative']=max(base.compact_uncached_upper_relative,rich.compact_uncached_upper_relative)
+        out['cached_upper_rows_equal']=bool(np.array_equal(rich.frame(mask),A) and np.array_equal(base.frame(mask),A[:,:old.size]))
         out['old_reference_block_exact']=bool(np.array_equal(base.reference_stiffness(),h[:old.size,:old.size]))
         out['field']=field_tests(sp,en,rich)
         out['stage']='shell';model.save(a.out,out)
@@ -226,7 +227,7 @@ def main():
         out['full_reference_checks']=checks
         out['peak_rss_kib_linux']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
         fieldpass=all(max(s[k] for k in ('max_individual','random_field_relative','transpose_relative','work_relative'))<1.e-7 for s in out['field']['independent_chart_checks'])
-        out['passes_equivalence_checks']=bool(fieldpass and out['normal_experiment_entry']['allowed']==284 and out['normal_experiment_entry']['positive_upper_pose'] and
+        out['passes_equivalence_checks']=bool(fieldpass and out['cached_upper_rows_equal'] and out['normal_experiment_entry']['allowed']==284 and out['normal_experiment_entry']['positive_upper_pose'] and
             out['normal_experiment_entry']['upper_equations']<1.e-7 and out['seed']['matches_saved_physical_readback'] and out['field']['native_all_jet_virtual_work_relative']<1.e-7 and
             out['mean_pose_rows_relative']<1.e-7 and all(max(z[k] for k in ('shell_gradient_relative','contact_gradient_relative','projected_gradient_relative'))<1.e-7 and z['active_nodes']==z['full_active_nodes']
             and abs(z['potential_difference_J'])<1.e-9 and abs(z['torque_difference_Nm'])<1.e-8 and max(z['force_abs_difference_N'])<1.e-7 for z in checks))

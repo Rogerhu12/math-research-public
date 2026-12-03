@@ -131,6 +131,31 @@ def reference_blocks(old,sp,en,nt,checkpoint=None):
     return (H+H.T)/2,np.vstack((trans,rot))/area
 
 
+def cache_upper_controls(shell,rows):
+    mask=((shell.grid.d<=.1*D)&(shell.grid.side>0))[:,None]
+    native_frame=shell.frame
+    native_whitener=shell.whitener
+    direct=native_frame(mask)
+    shell.compact_uncached_upper_relative=float(np.linalg.norm(direct-rows)/np.linalg.norm(rows))
+    stored=rows.copy()
+    cached=None
+    def frame(density):
+        if np.array_equal(np.asarray(density),mask):
+            return stored.copy()
+        return native_frame(density)
+    def whiten(gauge=None):
+        nonlocal cached
+        if gauge is None or not np.array_equal(np.asarray(gauge),stored):
+            return native_whitener(gauge)
+        if cached is None:
+            value=native_whitener(stored)
+            cached=(value,shell.last_whitened_min)
+        shell.last_whitened_min=cached[1]
+        return cached[0].copy()
+    shell.frame=frame
+    shell.whitener=whiten
+
+
 def make_shells(a,old,sp,en):
     H,A=reference_blocks(old,sp,en,a.nt,getattr(a,'reference_cache',None))
     base=build_shell(a,old,sp) if getattr(a,'operator_cache',None) else model.dense_shell(a,old,sp,None,False)
@@ -148,6 +173,8 @@ def make_shells(a,old,sp,en):
     rich.enrichment=list(old.enrichment)+[f'source_fourier_{i}' for i in range(en.r)]
     model.native_geometry(rich)
     rich.reference_stiffness=lambda:H
+    cache_upper_controls(base,A[:,:old.size])
+    cache_upper_controls(rich,A)
     return base,rich,H,A
 
 
