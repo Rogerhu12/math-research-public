@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R292](results/R292-the-complete-original-64-290-shoulder-metric-certificate.md)：同988d原64/290实际肩全部1182闭格/六真带/全角连续度量≤5.6343416806069e−12；原全域曲率首界5.399有效但尚不足reach预算。完整锥缝、帽和全时闭族仍待。
+
+- [R290](results/R290-the-716-cap-and-fixed-input-angular-refinement.md)：同716/626/M96只角求值N256→512，24步原回代与自身连续/空间读回已付；F仍1.6393383e−11，外257节点X逐字同，其余五jet差≤2.289e−16。这一次未支持混叠解释，不冒整个连续图恒等或数值底。
+
 - [R289](results/R289-common-lobatto-quintic-original-full-half-returns.md)：同一高层共同方向全/半步原双方真实返回，716全步肩位置峰5.743187e−11、帽外7.056414e−14；帽外DN/平均旋转反升及角导预测偏差完整保留。残余法向主要>96原模，自己的全域肩与双桥仍待。
 
 - [R288](results/R288-posterior-cartesian-frame-support-and-radius.md)：完整Cartesian位置/正交帧12分子及有号真赤道初值球，后验无指数位置/帧误差控制实际曲面的半径与支持函数；384精确等式/单位圆/非恒warp缩步核验，原整肩空间证待执行。
