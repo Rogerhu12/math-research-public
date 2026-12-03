@@ -26,9 +26,14 @@ def read(root,parent):
     sm=root/'summary.json'
     if meta(sm)!=dict(name='summary.json',bytes=parent['summary_bytes'],sha256=parent['summary_sha256']):
         raise ValueError('Changed actual parent summary')
-    m,=parent['files'];path=root/m['name']
+    doc=json.loads(sm.read_bytes())
+    if parent.get('signed_member')=='directed_residual_file':
+        m=doc['directed_residual_file']
+        if m['name']!='J12-quartic-directed-mass-and-geometry.jsonl':raise ValueError('Wrong directed cell table')
+    else:m,=parent['files']
+    path=root/m['name']
     if meta(path)!=m:raise ValueError('Changed actual parent payload')
-    return json.loads(sm.read_bytes()),path,m
+    return doc,path,m
 
 
 def upper(y):
