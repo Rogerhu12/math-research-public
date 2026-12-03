@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1871：浅三次第三完整whole行的真实Fourier商与三支目标**：[R1871](results/R1871-true-Fourier-third-complete-whole-row.md)：固定原共同根和同一 $\delta$，构造原惰性好Hecke的 $G,V$，$HG=s_0w,HV=s_0G$；真实 $r=J(\mathfrak iG)/J(\mathfrak iV)$ 有指定单位分母。三支整除表给 $F_3\overline{(r-a)/p}$ 的完整GH/临界/全尾/正p目标；两初行支付 $\lambda$ 抵消、$\mu$ 消失。与R1857两行合为此原块的充要条件，仍需同δ并过其余因子，未宣称不合。
+
 - **R1870：完整中央Kronecker窗、原远端Hasse总迹与无权整返回抵消**：[R1870](results/R1870-original-central-Kronecker-window-and-remote-Hasse-traces.md)：给 $1\le A<p,0\le j\le A$ 同一原核的全积分Cartier公式，覆盖 $I_a,J_a$ 两翼及唯一 $q$ 边界。远端精确为 $[Y^q]P_{ss}^{a(p-1)}/(1-bY)$，所有几何Hasse根均在 $\mathbf F_{p^2}$，本标记只剩 $r_{b,q}$，其余外点总和完整保留。实际循环平方和的 $s^{p+2}=ps$ 回返经LT负部计算恰抵消；未排四个原整数。
 
 - **R1869：负属全格形状等分布及全部最小Humbert判别式极限律**：[R1869](results/R1869-complete-Rosati-lattice-shape-equidistribution.md)：以 $\alpha=3+4i$ 保实际负属，相关性在固定 $Y_0(25^j)$ 上恰为完整 $T_p$ 多重集。Eskin–Oh 每点Hecke等分布加二阶矩，推出全实际Rosati格形状的Haar概率极限；$d(A)/p$ 的CDF为 $\frac3\pi\int_{-1/2}^{1/2}\min\{x/2,(1-u^2)^{-1/2}\}\,du$，覆盖整个Hermite范围。统一于实际E；不把格形状当作A₂解析分布。
