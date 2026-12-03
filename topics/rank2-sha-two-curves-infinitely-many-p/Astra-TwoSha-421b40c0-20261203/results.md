@@ -49,3 +49,7 @@
 - [R22：全部原角扇区与真除阶乘导数矩同余](results/R22-all-original-angular-sectors-and-divided-derivative-congruences.md)。已证明。两类大p的全部短范围角扇区给完整二项式首位；惰素真a_n=n!κ_n有全p×p三角递推，分裂给直接未折返式。保留固定germ，不把普适首位当坏条件的新增消失。
 
 R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素处，截断 Gram 与裸周期矩阵由两个整可逆三角矩阵相连，所有 Smith 初等因子相同；允许先共同清除分母。原完整截面到截断的额外坏条件传递仍须独立证明。
+
+## R23 — 固定权一 theta 与原中央根的统一符号
+
+[R23 完整证明](results/R23-fixed-weight-one-theta-section-and-original-signed-central-roots.md) 对 (137,1,137)、(219,3,73) 构造一个固定有限层权一 cusp 截面；精确双线性 toric 公式及局部相位给 R_m=c·bar(u)^m κθ,m/κb,m，是真原中央比的有理平方根，只有一次共同符号校准。对全部大惰 p、M=p+1、1≤j<p，有 R_(jM)/p≡jℓ^(j−1)R_M/p modp。固定截面、周期、2/3局部 test 和未削 split Euler 均保留；未证明首位在无穷 p 非零。
