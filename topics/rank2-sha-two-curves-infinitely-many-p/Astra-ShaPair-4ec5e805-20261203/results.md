@@ -1,3 +1,3 @@
 # 新增结论
 
-当前尚无本会话新登记的完整证明。母题已证输入按具体原文件引用；文献状态核对放 HANDOFF 与 notes，不记作目标完成。
+- [R1：四个指定中央值的余有限非零](results/R1-greenberg-nonvanishing-of-the-four-fixed-central-values.md)：应用 Greenberg 已发表定理，完整核对导子与根数；移动素数的估值阈值仍未证明。

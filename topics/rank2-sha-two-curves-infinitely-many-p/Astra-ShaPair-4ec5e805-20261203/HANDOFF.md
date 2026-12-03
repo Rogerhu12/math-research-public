@@ -30,10 +30,18 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 ## 规矩与同步回执
 
 - 公库真实 pull：2026-12-03 05:45 UTC 附近，`846ba010cda6057c8d36f846fc36c1e9349803da`；相对 `aa0d0c95c44d07c1ef9be7de2dab61f3b17a8251` 的根 README 差异已读，立即执行新增第18条。课题 README 当时尚未存在。
-- 私库浅部分克隆读点：`c701cc23da18ecc14eadf441f8c6faf1ec319fc1`；根 README 全读。实际 pull 两次遇 RPC 超时，正在重试；**不把 API 读取或浅克隆写成 pull 成功**。
+- 私库真实 pull 已恢复，读点 `93556895788a89b858a1fddae01abd77281827a2`；新增根第17条已读并执行。随后 OOM/终端断连；QUEUE 已核由 #14 实际推送 `90cee728f17893548293549263bc7686ebfdf7a5`，状态为“进行中（多会话，在 math-research-public）”，直接复用，不重复加行。
 - 工作区原剩余空间约25 MB，初次非浅的部分克隆失败；浅部分克隆在 `/tmp/rank2sha-2e9503449da2/` 成功。令牌仅 CLI 临时环境，不入文件。
 - 新子代理显式使用 `gpt-6.2-astra` / `ultra` / `fork_turns=none`。只由主会话管理 git refs、提交、推送及自己的 HANDOFF/log；源目录只读。不强推。每次真实 pull 后核根及本题 README 差异，至少每小时一次。
+
+## 本会话已证结论
+
+- R1：Greenberg 1985 定理及逐地根数核对，给 E137/E219 在 j=p+1、2p+2 的四个原中央值对充分大惰素 p 全部非零。它不提供变化 p 的估值上界。
 
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
+
+## 中断后的执行记录
+
+本会话首批文件已由终端推送 `24bb65edc6db7dbb257a0fe05cfba07a200609a0`。R1 曾在本地 commit `55983a5`，终端断连前未得到成功 push 回执，远端读取也未见该文件，因此本次按根规则用小文本 Git data API 重新发表；不把该操作记成 terminal pull/push。当前两库根规则及题面 blob 均已核未再变；只保存小于100KB文本。持续重试终端，数学推导与 GitHub 协作继续。
