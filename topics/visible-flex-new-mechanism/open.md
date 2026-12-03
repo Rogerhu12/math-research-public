@@ -103,4 +103,4 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 新0a81完整单位置定义的实际6方向×6幅值均未接受，原件见[全原点球回执](notes/R938-the-actual-origin-envelope-and-all-six-trials-on-the-complete-0a81-sphere.md)。连续球公式可下降到1.50806132，其余门未过；保留6方向续用，不重复此前1824维初解。全角导数必须来自同一位置；旧六迹表的曲率读数不向新图转移。优先真实全形曲率—共同度量—直径—双序法弦联合预算。
 
 
-**2026-12-03 11:26 UTC：** 真J12全肩444有向盒和256同标出口已全过，具体精度见[真实出口结果](results/R938-the-true-marked-J12-quartic-shoulder-and-its-completely-enclosed-Cartesian-rim.md)。这项不再列为待证；桥仍需全角函数及其真导数、Gauss方程和闭合极盘。宽腰六个已付方向的三轮真实切面12步均被拒，保留所有方向与新3计划，见[实际记录](notes/R938-three-physical-cutting-planes-on-the-six-paid-whole-cap-directions.md)。下一步换成硬直径径映射和完整X·N支撑，而不是重复旧1824方向。
+**2026-12-03 11:25 UTC：** 真J12全肩444有向盒和256同标出口已全过，具体精度见[真实出口结果](results/R938-the-true-marked-J12-quartic-shoulder-and-its-completely-enclosed-Cartesian-rim.md)。这项不再列为待证；桥仍需全角函数及其真导数、Gauss方程和闭合极盘。宽腰六个已付方向的三轮真实切面12步均被拒，保留所有方向与新3计划，见[实际记录](notes/R938-three-physical-cutting-planes-on-the-six-paid-whole-cap-directions.md)。下一步换成硬直径径映射和完整X·N支撑，而不是重复旧1824方向。
