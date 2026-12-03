@@ -1,0 +1,171 @@
+"""Insert this q151 session's signed receipt entries into the current main manifest."""
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import tempfile
+
+SESSION = "Mech-q151-4f20805d-20261202"
+OWNER = "extension_4f20805d"
+RECEIPTS = (
+    ("extension_progress16_recovery_4f20805d.json", "7980888c3c37f0a106eb163a41199279f8b4f1a1a0104d105824523d1f44b2a7",
+     ("progress16_recovery",)),
+    ("extension_progress17_recovery_4f20805d.json", "03cc4d1b6935eee3de7d8cd36f454cc4f5e64979202d6ff999225769fd83e6a0",
+     ("contact_fixed_free_sync_completed",)),
+    ("extension_progress18_prepared_4f20805d.json", "2d08a8fa3ae7a2854d06d056506b7e4f1334130490eb4ee1fc39dd2f98ec94bc",
+     ("batch15_source_fold_and_contact_implementation",)),
+    ("extension_progress19_prepared_4f20805d.json", "d39e77837420e85972992df5d95d9a0d4eaa5bf4303384343a257eb1716e0c48",
+     ("f90_source_spans_preparation", "fold_K25_secant_support")),
+    ("extension_progress20_returned_4f20805d.json", "da69933476ef27991bad061859f45235acb310264fcb30abd6f072e62d7f43ae",
+     ("H150_h080_K17",)),
+    ("extension_progress21_source_4f20805d.json", "0d66f19878be55c1a696e6f3662f9a01d20bf53696311ef82d7bcb264ebc4533",
+     ("radial_zero90_source_equilibrium", "H020_compliant_free_L2_prefix94", "batch16_actual_prefix_and_radial_path")),
+)
+
+
+def sha(raw):
+    return hashlib.sha256(raw).hexdigest()
+
+
+def replace_bytes(path, raw):
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as f:
+        tmp = Path(f.name)
+        try:
+            f.write(raw)
+            f.flush()
+            os.fsync(f.fileno())
+        except BaseException:
+            tmp.unlink(missing_ok=True)
+            raise
+    try:
+        os.chmod(tmp, path.stat().st_mode & 0o777 if path.exists() else 0o644)
+        os.replace(tmp, path)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
+def wanted(task, status):
+    additions = {}
+    for n, expected, keys in RECEIPTS:
+        try:
+            raw = (task/"results"/n).read_bytes()
+            if sha(raw) != expected:
+                raise ValueError("Receipt SHA-256 differs")
+            receipt = json.loads(raw)
+            if receipt["session"] != SESSION:
+                raise ValueError("Session differs")
+            if keys == ("progress16_recovery",):
+                if receipt.get("source_manifest_increment_deferred_until_executor_recovery") is not True:
+                    raise ValueError("Missing explicit deferred progress16 marker")
+                patch = {keys[0]: {"receipt": "results/"+n, "receipt_sha256": expected,
+                                   "new_physical_equilibria": receipt["new_physical_equilibria"],
+                                   "new_physical_spectra": receipt["new_physical_spectra"],
+                                   "new_cloud_requests": receipt["new_cloud_requests"]}}
+            else:
+                fragment = receipt["source_manifest_pending_merge"]
+                if not isinstance(fragment, dict) or set(fragment) != {OWNER}:
+                    raise ValueError("Patch names another manifest namespace")
+                patch = fragment[OWNER]
+            if not isinstance(patch, dict) or set(patch)!=set(keys) or any(
+                    not isinstance(patch[k], dict) or k in additions for k in keys):
+                raise ValueError("Patch member names or values differ from the frozen increment")
+            additions.update(patch)
+            status["verified_receipt_sha256"][n] = expected
+        except (OSError, ValueError, TypeError, KeyError) as exc:
+            status["deferred_receipts"][n] = str(exc)
+    return additions
+
+
+def whitespace(s, i):
+    while i < len(s) and s[i] in " \t\r\n":
+        i += 1
+    return i
+
+
+def owner_start(s):
+    # Skip each complete root value using JSON grammar, including quoted braces.
+    decoder = json.JSONDecoder()
+    start = whitespace(s, 0)
+    if s[start:start+1] != "{":
+        raise ValueError("The source manifest must be an object")
+    i = whitespace(s, start+1)
+    found = None
+    while s[i:i+1] != "}":
+        key, i = decoder.raw_decode(s, i)
+        i = whitespace(s, i)
+        if not isinstance(key, str) or s[i:i+1] != ":":
+            raise ValueError("Invalid root member")
+        val_start = whitespace(s, i+1)
+        _, end = decoder.raw_decode(s, val_start)
+        if key == OWNER:
+            if found is not None or s[val_start:val_start+1] != "{":
+                raise ValueError("Ambiguous or non-object session namespace")
+            found = val_start
+        i = whitespace(s, end)
+        if s[i:i+1] == "}":
+            break
+        if s[i:i+1] != ",":
+            raise ValueError("Invalid root member separator")
+        i = whitespace(s, i+1)
+    return start, found
+
+
+def insert_owned(raw, proposed):
+    text = raw.decode("utf-8")
+    before = json.loads(text)
+    root, subgroup = owner_start(text)
+    existing = before.get(OWNER, {})
+    pending, identical, conflicting = {}, [], []
+    for k, value in proposed.items():
+        if k not in existing:
+            pending[k] = value
+        elif json.dumps(existing[k], sort_keys=True) == json.dumps(value, sort_keys=True):
+            identical.append(k)
+        else:
+            conflicting.append(k)
+    if not pending:
+        return raw, [], identical, conflicting
+    # Insert into the old text once. Every original character is retained verbatim.
+    at = (root if subgroup is None else subgroup) + 1
+    block = {OWNER: pending} if subgroup is None else pending
+    siblings = before if subgroup is None else existing
+    newline = "\r\n" if "\r\n" in text else "\n"
+    indent = "" if subgroup is None else "  "
+    lines = json.dumps(block, indent=2, ensure_ascii=False, allow_nan=False).split("\n")[1:-1]
+    insert = newline + newline.join(indent+line for line in lines) + ("," if siblings else newline+indent)
+    result = text[:at] + insert + text[at:]
+    expect = dict(before)
+    expect[OWNER] = {**existing, **pending}
+    if json.loads(result) != expect or result[:at]+result[at+len(insert):] != text:
+        raise ValueError("Manifest edit changed existing content")
+    return result.encode("utf-8"), list(pending), identical, conflicting
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--task", type=Path, required=True)
+    p.add_argument("--base-commit", required=True)
+    p.add_argument("--status", type=Path, required=True)
+    args = p.parse_args()
+    status = dict(schema="q151-owned-manifest-publication-v1", session=SESSION,
+                  parent_main=args.base_commit, helper_sha256=sha(Path(__file__).read_bytes()),
+                  verified_receipt_sha256={}, deferred_receipts={},
+                  added_keys=[], identical_keys=[], retained_different_keys=[])
+    try:
+        path = args.task/"SOURCE_MANIFEST.json"
+        raw = path.read_bytes()
+        status["original_manifest_sha256"] = sha(raw)
+        patched, added, same, conflicts = insert_owned(raw, wanted(args.task, status))
+        if patched != raw:
+            replace_bytes(path, patched)
+        status.update(result_manifest_sha256=sha(patched), added_keys=added, identical_keys=same,
+                      retained_different_keys=conflicts, publication="with_deferred_items"
+                      if conflicts or status["deferred_receipts"] else "synchronized")
+    except (OSError, ValueError, TypeError, KeyError, IndexError) as exc:
+        status.update(publication="deferred_error", error=str(exc))
+    replace_bytes(args.status, (json.dumps(status, indent=2, ensure_ascii=False)+"\n").encode("utf-8"))
+
+
+if __name__ == "__main__":
+    main()
