@@ -1,0 +1,25 @@
+{
+  "contract": "8e93afdfc33fe1fc947cc622d542643cfdb4b0af1d6884f46d7018b4b1a0dcac",
+  "request_sha256": "856a926dfb977699b3d50c2425dc752750cca43ea7d49acb6f39ce03fcb94531",
+  "source_script_sha256": "e26ceeda7b12dfc74c2fb524ea2ede755d7c0016ebe6c971b4bfba163921316c",
+  "original": {
+    "proof": {
+      "run": "47067350701",
+      "attempt": "1",
+      "case": "fold-source-a90-K33-G3-to-G5-actual-center",
+      "artifact": "15701110800",
+      "ZIP_SHA256": "9acdc8dde2ce51e1967dd518b6ef8bca6884688868fa785bebab411f651bcecc",
+      "receipt_sha256": "10414c10a8f2e6713f132164d86cde153b2fa3edda793ff9f576b88343389380",
+      "members": {
+        "progress.json": "9e5a3897819749d13263321e5e5ef2e045ef75d5aee5954abc76fb7540de4b85",
+        "states/cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127.npz": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127"
+      }
+    },
+    "original_state_sha256": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127",
+    "portable_state_sha256": "7e61bebd1f6a0ccf6d0cf81f6b3b84c2470cbbbd06c43a8aae519e0cdce57297",
+    "unchanged_original_x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4"
+  },
+  "target_K": 49,
+  "unchanged_native_material_ring": true,
+  "original_native_equilibria_recomputed": false
+}
