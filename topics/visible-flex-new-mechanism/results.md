@@ -482,3 +482,5 @@
 
 - [同固定材料的宏观物理腰与整常扇曲率筛选](results/R938-the-constant-low-sector-selects-a-macro-waist-for-the-actual-compact-meridian.md)：原R.32/b.16自然低扇κ>4.31排除；R=.299/b=.275保全部p/极端，真平滑δmat>.899>3R且若厚则D≤2.99。8个有理入口区间给常扇|κ|≤1/R，非全肩厚证。[基础四标签引理](results/R938-a-marked-quarter-turn-on-the-same-compact-metric-forces-macroscopic-motion-whenever-the-body-is-thick.md)保留并注明其旧物理肩已排。
 - [完整闭Hermite图的有向Gram真实失败点](notes/2026-12-03-the-fixed-width-closed-Hermite-spheres-and-their-directed-Gram-violation.md)：同形场的两XYZ离散定义都闭C²，但Arb真标签严格失败；完整状态ac9cd716被强XYZ新求解直接消费。
+
+- [完整compact镜腰到固定小盘的厚度目标不可能](results/R938-the-true-compact-mirror-waist-cannot-reach-its-small-spindle-with-the-original-long-negative-turn.md)：任意C²镜实现而非某条自然肩，负Gauss前缀迫真实向外转，剩余材料弧长在一个斜方向上的最优三维位移仍不够。需>1.413、允许<1.402。原.30/.32及新.275/.299均排，第一.10自由不救。真极端与局部宏引理不受影响，继续选择新完整输入。
