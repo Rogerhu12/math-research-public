@@ -8,9 +8,9 @@
 
 新形的另一个g、另一边界、有限点、独立六jet、弱矩、静态厚载体、缩带或极小振幅均不能代替此验收。位移、直径、厚度、异像和度量必须属于同一材料、同一族。完整位置图需要其真实导数，Gauss–Codazzi场还须实际发展、全缝、极点和单值。
 
-## 2. 宽腰：接真实11574327完整位置
+## 2. 宽腰：接真实8b40bc86完整位置
 
-保护6fd6原有限腰/双肩至cut68；其连续Gram和.3005正常条带仅用于保护部分。14cc→e36c→8e52→ff3417→11574327均有原态和费用，不能重做九步、首Schur核/21试、空间凸族8 LP/48试、c199八接受。最新[全物理回执](notes/R938-the-accepted-signed-affine-wide-sphere-and-its-joint-metric.md)给三网同纬联合一个H，最优共同误差.044960585、全有序相位.093995193；均值共同.067233702及实际κ3.553023169反升，.306κ1.08722509仍超预算。连续D≤219779186886816737/72057594037927936、材料比>.3056672，flow+.08749387只是有限读数。
+保护6fd6原有限腰/双肩至cut68；其连续Gram和.3005正常条带仅用于保护部分。14cc→e36c→8e52→ff3417→11574327→8b40bc86均有原态和费用，不能重做九步、首Schur核/21试、空间凸族8 LP/48试、c199八接受。最新[全物理回执](notes/R938-the-accepted-signed-affine-wide-sphere-and-its-joint-metric.md)给三网同纬联合一个H，最优共同误差.044960585、全有序相位.093995193；均值共同.067233702及实际κ3.553023169反升，.306κ1.08722509仍超预算。连续D≤219779186886816737/72057594037927936、材料比>.3056672，flow+.08749387只是有限读数。
 
 接此同一383系数的实体，应用[真实有限位移联合凸约束](results/R938-convex-constraints-that-control-the-actual-curvature-and-phase-metric-of-an-affine-position-change.md)，以旧连接的向量Hessian全方向范数控制新实际曲率；Gram真二次上界、线性下界与同H/所有有序相位同时约束，谱范数和支持SOC保护真法向场。每个新接受步须实际共同误差、相位差、曲率超额逐项下降，不能以一项付另一项。全部三原完整图作约束网，并由相同全位置重建各持出网；连续认证另付。若该有限空间不能推进，就改真正位置基底、材料注册或完整构造，不反复解同一首核。
 
@@ -53,3 +53,6 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 [唯一极盘射击](results/R938-a-unique-positive-shoot-and-explicit-brackets-for-every-expanding-harmonic-polar-rim.md)允许任意−1<V<1、τ≥0及P>0，选浅V<0不继承V≥0的>.305P共同中心界。global先将真实盘和真腰肩作全局直径/厚度/材料长度兼容摆位；若可行，以同一刚姿、两端全位置及二阶数据的Cartesian桥生成真正全位置。
 
 [真实负度脐点环](results/a-closed-analytic-umbilic-transition-ring-of-negative-degree-between-the-true-shoulder-and-an-even-polar-disk.md)已经实现J12到偶极盘所需的迹差绕数0→−1，例有半径.5正常领。尚须真实两侧接合、全p和全部非零Gauss或直接Gram方程。J12解析非圆盘不自动提供可刚性运输的标记开盘；δE和固定g精化仍须在同一个最终对象实现。
+
+
+[新四次真实同步下降](notes/R938-four-simultaneous-metric-phase-and-curvature-decreases-on-the-wide-sphere.md)已将joint common/phase/rκ−1降至.04466420424/.09338934986/.08665044915；所有十二次实际试验均改善三项，但更大四种步幅未真测。下一步直接从40已付方向中取末两方向，按原父位置补大步全图，不再受旧保守锥排序的三试上限。之后用[实际法向帽](results/R938-a-sharper-convex-curvature-bound-from-the-actual-range-of-the-normal.md)和新物理自由度继续。
