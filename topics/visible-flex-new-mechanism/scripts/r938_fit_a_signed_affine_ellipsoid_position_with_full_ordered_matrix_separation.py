@@ -370,6 +370,25 @@ def check_independent(ctx,opt,ts,nu,h,c):
     y=[xt,d1(ang(x),du),d2(ps,x,h),d1(ang(xt),du),d2(ang(x),x,du)]
     return dict(n=nu,h=h,t=ts,max_five=[float(NORM(a-b).max()) for a,b in zip(y,J[1:],strict=True)])
 
+def joint_clocks(series,read):
+    # Fit one diagonal metric to the union of ALL available material tags
+    # at each equal radius. The held files' separate optima remain useful
+    # as grid diagnostics. Unique radii already have their full input clock.
+    group={}
+    for k,(t,g,a,b,error) in enumerate(series):
+        for i,x in enumerate(t):group.setdefault(float(x),[]).append((k,i))
+    clock=[];worst=0.;location=None;count=0
+    for t,rows in sorted(group.items()):
+        k,i=rows[0];ab=[series[k][2][i],series[k][3][i]];err=series[k][4][i]
+        if len(rows)>1:
+            g=np.concatenate([series[k][1][i] for k,i in rows],axis=0)
+            z=cap.optimum(g[None]);ab=[z['a'][0],z['b'][0]];err=z['error'][0];count+=1
+        if err>worst:worst=float(err);location=t
+        clock.append((t,*ab))
+    return dict(common=max(worst,*[v['common'] for v in read]),worst_free_t=location,
+                joint_radii=count,free_angles_scope='union at equal working or held physical stations'),np.asarray(clock)
+
+
 def run(args,cfg,out,doc,save):
     pre,src,early=prev.read_inputs(args,cfg)
     hold=cfg['convex'];oldfit=json.loads(old.checked(args.convex,hold['summary']).read_bytes())
@@ -414,7 +433,13 @@ def run(args,cfg,out,doc,save):
     ne=fs[0].n;c=np.zeros(ne);coords=np.unique(np.concatenate([v.t for v in fs]));nc=len(coords)
     net=coefficient_bounds(fs[0],op)
     def measure(v):
-        return [donor.readings(f,v,r,pre)[0] for f in fs]
+        result=[];series=[]
+        for f in fs:
+            a,b=donor.readings(f,v,r,pre);result.append(a)
+            series.append((f.t,b[0]['g'],b[1]['a'],b[1]['b'],b[1]['error']))
+        joint,_=joint_clocks(series,result)
+        for a in result:a['layout_common']=a['common'];a['common']=joint['common']
+        return result
     def save_state():
         doc['state']=old.save_npz(out/'signed-affine-cap-state.npz',coefficients=c,
             parent=hold['state']['sha256'],L=L,radius=r,radial_breaks=op['radial_breaks'],
@@ -471,6 +496,7 @@ def run(args,cfg,out,doc,save):
         else:
             sc,c,z,frac=best;step.update(accepted=frac,after=sc);doc['accepted']+=1;retry=0;save_state()
     del models,fs
+    held_series=[]
     for i,d in enumerate(data):
         view=Affine(d,donor.pole_chart(d),L,op);v,D=donor.readings(view,c,r,pre);j,pt=view.six(c)
         q=donor.read_pole(pt);deep,_=native.evaluate(d,pre,j,pt,r,flow,True)
@@ -479,7 +505,12 @@ def run(args,cfg,out,doc,save):
                  X=j[0],Xt=j[1],Xu=j[2],Xtt=j[3],Xtu=j[4],Xuu=j[5],pole=q['pole'],
                  pole_shape=q['pk'],pole_cartesian_stretches=q['stretch'],
                  clock_squared=D[1]['a'],radius_squared=D[1]['b']*d['p']**2))
+        held_series.append((view.t,D[0]['g'],D[1]['a'],D[1]['b'],D[1]['error']))
         doc['held'].append(v);save();del view,D
+    doc['joint_held'],clock=joint_clocks(held_series,doc['held'])
+    doc['joint_clock_file']=old.save_npz(out/'one-common-metric-at-all-observed-latitudes.npz',
+        t=clock[:,0],clock_squared=clock[:,1],normalized_angular_entry=clock[:,2])
+    save()
     tt=np.array([A+.004,.32,.386,.4916905,.509508,.58,.62567104,.685,.9622193312,.97824544,1.18,1.4732,T-.05])
     for nu,h in op['independent']:
         doc['checks'].append(check_independent(context,op,tt,nu,h,c));save()
