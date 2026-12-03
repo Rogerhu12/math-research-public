@@ -1,0 +1,25 @@
+{
+  "contract": "81fd108e19806a00615f128fbad2a0ecb1390b1ac9649b56f34e1816f99f3f03",
+  "source_metric": {
+    "original_layout": "f40c13099083b593e6710be2a589c5e3f846d10f6031f7bf7fbd2c94e995f9d8",
+    "current_layout": "39d54228f7cd75ad03b14aa1cc53b44cd18ac9cfd5da8dabb9f0a8736e943e30",
+    "portable_HVP_relative": [
+      6.862892150324508e-16,
+      7.875508356422294e-16,
+      8.359897469969401e-16
+    ],
+    "source_matrix_sha256": "55e35aef5d2503911ff4cec21e2f4ef3d115b2e9db9ffb7ed498623d5ba7e35b",
+    "new_reference_matrices": 0
+  },
+  "common": {
+    "member": "states/zero90/35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c.npz",
+    "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+    "npz_sha256": "57c2c9b93e26953f18b679c0b22469bb1c9e159097b9901ed8da3eaf2502e3bf",
+    "iteration": 15,
+    "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+  },
+  "zero_G3_fields": "original two canonical multipliers and fixed-section residual norm; original raw G3 vector was not archived",
+  "zero_G5_gradient_sha256": "211d946ce439ba71869a4c5ab1035c892eefa1dcee1cea6c4873a8f056a6297c",
+  "new_common_zero_equilibrium_solves": 0,
+  "zero_target_equations": "same two material harmonics, canonical angle zero for the shared numerical section"
+}
