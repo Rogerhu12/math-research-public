@@ -120,7 +120,7 @@ def run(a):
     def flush():
         save(a.out/'peak_source_result.json',r)
         small={k:r[k] for k in ('schema','stage','selected','input_x_sha256','source_read','new_equilibria','initial','final',
-               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback','frame_identity','loaded_implementations','frame_recovery','primary_stationarity_bound','native_basis_projection_replay','native_physical_replay','physical_source_field_replay','original_frame_matrix_replay') if k in r}
+               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback','frame_identity','loaded_implementations','frame_recovery','primary_stationarity_bound','terminal_gradient_arrays','native_basis_projection_replay','native_physical_replay','physical_source_field_replay','original_frame_matrix_replay') if k in r}
         small['detailed_sha256']=digest(a.out/'peak_source_result.json')
         save(a.out/'peak_source_summary.json',small)
     if a.frame_recovery and a.held_read_plan is not None:
@@ -227,6 +227,7 @@ def run(a):
         contract=dict(original_source=ids['source'],theta_deg=row['theta_deg'],rule='g5t512',
                       original_phase_step_deg=15,original_allowed=621,actual_A_sha256=raw(A),actual_W_sha256=raw(W),
                       physical_metric_recovery=migrated,implementation=r['implementation_sha256'])
+        evaluated_gradients={}
         def collect(z,ue,gg,data):
             cp_u,cg,gd,mo,st=cp.value(z,theta,d,p.penalty)
             C,S=shell.natural_observables+shell.observables@z
@@ -237,6 +238,7 @@ def run(a):
                         constraint_residual=float(np.max(abs(scaled@z))),**ex.pose_branch(z,False),
                         projected_S_mm=float(S),C_over_C0=float(C/shell.natural_C),
                         amplitude_ratio=float(np.hypot(C,S)/abs(shell.natural_C)),x_sha256=raw(z))
+            evaluated_gradients[info['x_sha256']]=dict(shell_gradient=gg.copy(),contact_gradient=cg.copy(),projected_total=g.copy())
             return ue+cp_u,g,info
         def evaluate(rule,z):
             guard()
@@ -317,7 +319,16 @@ def run(a):
             r['primary_stationarity_bound']=dict(type='reference_whitened_L2_upper_bound' if migrated else 'original_projected_inf',
                                                bound=stationarity_bound(final),threshold=p.gtol,passed=accepted(final))
             check(np.isfinite(z).all(),'Non-finite returned state')
-            r['final']=final;s=checkpoint(z,final)
+            r['final']=final
+            check(raw(z) in evaluated_gradients,'The returned field has no actual recorded objective gradient')
+            recent=evaluated_gradients[raw(z)]
+            check(np.isclose(max(abs(recent['projected_total'])),final['projected_inf'],rtol=1.e-8,atol=1.e-12),
+                  'The terminal full residual is not the signed field gradient')
+            r['terminal_gradient_arrays']=dict(x_sha256=raw(z),d_sha256=raw(d),W_sha256=raw(W),
+                coordinates='original Cartesian coefficients; shell and contact gradients in N mm per coefficient; projected total in the specified W',
+                files=preserve_arrays(a.out,{k:recent[k] for k in ('shell_gradient','contact_gradient','projected_total')}))
+            evaluated_gradients.clear()
+            s=checkpoint(z,final)
             dest=a.out/'completed'/Path(s['file']).name;dest.parent.mkdir(exist_ok=True)
             shutil.copyfile(a.out/s['file'],dest);check(digest(dest)==s['state_sha256'],'Endpoint SHA changed')
             r['endpoint']=str(dest.relative_to(a.out))
