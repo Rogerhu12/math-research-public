@@ -19,7 +19,7 @@ root官读native47001498969/job143895097307：私00:17:31、公00:17:32真pull0�
 ce8/46969789619已接真实|u|≤.015带入闭C²torus；D≤9651569049619/4398046511104≈2.19451273，材下.65851641017。pre-graft reach≥.22390554614不能借接后。f224/0f507证明所有w∈[.06,.11]真闭C²宽肩与相同D；036b/8adf/2d41/4807为原实际输入，不重。
 6c029e6[全局真实材料流](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)已三方核：真实谐外域无临界叶接带，归一化叶角给C²全族。五标|u|=3/400避O3见证|u|=3/200，δmat>.3D、δE>0无流存在缺口；只某正reach，未过.1D。全时精确log-Gram=|ΔlogQ|+2asinh(A|ΔC|/2)，未过1e−6。
 0b32[自由真高图/叶](results/free-ruling-heights-and-material-foliations-inside-the-proved-closed-torus.md)给Y+vN+ψB全域图/D/2jet守卫，冻同g后才算精化。
-新8862465[整个补域的J与真形状伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)root/cap/exact全核：J=minℓ½∫WQ(logQ−ℓ(H))²，全补域J=0 iff保护带完整相位可延成真全局Killing；两rim通量匹配及C²调和坐标含任意横向period。k=-2vII的单Dirichlet伴随给真clamped形变导；真L²→sup必须独立W0/Kp/Kt。仅外中域、近零J或节点不能替代全族。
+新8862465[整个补域的J与真形状伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)root/cap/exact全核：J=minℓ½∫WQ(logQ−ℓ(H))²，全补域J=0 iff保护带完整相位可延成真全局Killing；两rim通量匹配及C²调和坐标含任意横向period。k=-2vII的单Dirichlet伴随给真clamped形变导；真L²→sup必须独立W0/Kp/Kt。仅外中域、近零J或节点不能替代全族。新4bf22单C²共轭图修双真缝：Ω=sup全叶osc logQ、d0=(5+2A)(exp(Ω/2)−1)<1时，全部相位log-Gram≤Ω+2log((1+d0)/(1−d0))+任意σ；全补域严格标量余量可直接接同一真族。仍未给候选的足够小Ω/厚度。
 edef28/61126/3fbc首真实全外域47004183517/job143904690793：原2e45阶30真Frenet定址±.11、native全顶点entropy KKT、完整有向link/cut环、FE H、21整叶全phase Q/AC及全正则PL标高容量。a93证明已main，逐阶段存态；PL与真曲面误差分开，0旧22fit。待官返后可直接接入整肩至±.015，真全补域另一个实际问题。
 
 ## 宽肩已返与严格排除
