@@ -1,0 +1,11 @@
+{
+  "schema": "q151-H060-three-real-L1-L2-redistribution-request-v1",
+  "L2_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "L2_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "L2_received": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "L2_received_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "L2_source": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "source_axes": "855 recorded shoulder spans and 32 cap spans, order 5, 128 azimuths, both hemispheres",
+  "new_states": 0,
+  "new_full_hessians": 0
+}
