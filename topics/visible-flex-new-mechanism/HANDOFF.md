@@ -4,8 +4,8 @@
 
 ## 规矩、真实同步、完整历史
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-02 23:26:04 UTC / 147c8723e35acfe95a9c06016be0755a67982c06**。
-私库最近实际终端 pull 为 **2026-12-02 23:26:02 UTC / 164d570da31dd5faf172347813c2be4df5ab5a9a**；QUEUE本会话2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 00:17:32 UTC / 34d6cf44016d40a0057d91777c792ae04571376e**。
+私库最近实际终端 pull 为 **2026-12-03 00:17:31 UTC / e102b86094f989a3ae178af7834da76aa01f7b86**；QUEUE本会话2026-12-02进行中。
 root官读native46987557376/job143845344283：双pull0，真push d9ae222c3e79011bef82ffd3e3597cceb26af4a8；科学0，art15664983841/786B ZIP82282d4d2d63668e24df3c3f88ec2002b428dedebabdf0c2a531eab772939f0b。下一actual≤2026-12-03 00:26:04 UTC。ARM native46998502206/job143890705971仍queued；00:13:34另用x64分支astra-4fe8b2c7-hourly-x64-20261203-0013、78db0d0发相同非科学workflow patch，避免两次应用冲突；均不能当实际pull。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规、记commit。不force，API根8仅小UTF8发表。无附加电脑，科学只公开Actions。
 [完整前态](notes/2026-12-03-state-before-the-full-rim-and-global-leaf-design.md)保留所有更早哈希、成本、结论与archive链；open全历史有效。新log为log-2026-12-03.md，旧三log冻结保留。内时包含于外时不相加；H<10KB/open<30KB/md<100KB/topic<200MB。所有原失败/边界不可丢。
