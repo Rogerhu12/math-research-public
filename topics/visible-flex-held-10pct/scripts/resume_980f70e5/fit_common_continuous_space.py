@@ -114,8 +114,10 @@ def build(cap, cap_space, shoulder, shoulder_space, manifest):
             nA = np.einsum("nc,nck->nk", normal, variation)
             add(name + "_jet" + str(jet) + "_tangent",
                 tb * weight[:, None], tA * weight[:, None, None], scales[jet][0])
+            groups[-1].update(point_weights=weight, point_channels=2)
             add(name + "_jet" + str(jet) + "_normal",
                 nb * weight, nA * weight[:, None], scales[jet][1])
+            groups[-1].update(point_weights=weight, point_channels=1)
 
     for side in ["inner", "outer"]:
         b = np.asarray(cap["actual"][side]["signed"], dtype=float)
@@ -181,6 +183,14 @@ def main():
             row = fit(groups, weights, radius)
             row["position_pressure"] = pressure
             x = np.asarray(row["coordinates"])
+            for g in groups:
+                if "point_weights" in g:
+                    widths = g["point_weights"][:, None]
+                    before = g["base"].reshape(-1, g["point_channels"]) / widths
+                    after = (g["base"] + g["matrix"] @ x).reshape(-1, g["point_channels"]) / widths
+                    row["groups"][g["name"]].update(
+                        physical_sample_peak_before=float(np.linalg.norm(before, axis=1).max()),
+                        physical_sample_peak_after=float(np.linalg.norm(after, axis=1).max()))
             row["observed_quintic_axis_extra"] = (
                 np.asarray(cap["axis_baseline_extra"]) +
                 np.asarray([v["observation"]["axis"] for v in cap["variations"]]).T @ x
