@@ -1,6 +1,7 @@
 """Evaluate all regular exterior flux variances and their physical shape response on the received harmonic mesh."""
 import argparse
 from hashlib import sha256
+from fractions import Fraction
 import heapq
 import json
 from pathlib import Path
@@ -74,7 +75,7 @@ def flux_sweep(H,faces,Q,area,phase,single):
     flux_integral=np.sum(d*(left[:,0]+right[:,0])/2)
     diag=dict(regular_intervals=int(valid.sum()),all_regular_height_logQ_osc=worst[0],worst_open_height_interval=[
               float(levels[h]),float(levels[h+1])],two_physical_faces=[f0,f1],logQ=[float(logQ[f0]),float(logQ[f1])],
-              shape_independent_angular_steps=nn,requested_Q_log_sup_upper=worst[0],
+              shape_independent_angular_steps=nn,finite_height_range=[float(levels[0]),float(levels[-1])],requested_Q_log_sup_upper=worst[0],
               requested_Q_log_sup_lower=worst[0]/nn if single else None,
               single_PL_leaf_at_all_regular_heights=bool(single),optimal_variance_Gauss8=je8,
               optimal_variance_Gauss16=je16,quadrature_difference=abs(je16-je8),minimum_computed_variance_density=min(neg8,neg16),
@@ -178,13 +179,17 @@ def clamped_field(G,H,force,res=9):
 
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
-    for k in ("parent","state","parent-source","output"):ap.add_argument("--"+k,required=True,type=Path)
+    for k in ("parent","state","parent-source","core","output"):ap.add_argument("--"+k,required=True,type=Path)
     ap.add_argument("--parent-sha",required=True);ap.add_argument("--state-sha",required=True)
-    ap.add_argument("--phase",type=float,required=True,help="Certified arclength phase divided by the physical core period")
+
     ap.add_argument("--step",type=float,default=5e-5);ap.add_argument("--degree",type=int,default=12)
     ap.add_argument("--order",type=int,default=4)
     arg=ap.parse_args();out=arg.output;out.mkdir(parents=True,exist_ok=True);start=time.perf_counter_ns()
-    if not 0<arg.phase<1 or not 0<arg.step<=1e-4 or not 3<=arg.degree<=20 or not 3<=arg.order<=7:
+    if digest(arg.core)!="58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad":
+        raise ValueError("Different certified arclength period")
+    quarter=Fraction(json.loads(arg.core.read_bytes())["quarter_length"])
+    fraction=Fraction(2351055684150053,2251799813685248)/(4*quarter);phase=float(fraction)
+    if not 0<fraction<1 or not 0<arg.step<=1e-4 or not 3<=arg.degree<=20 or not 3<=arg.order<=7:
         raise ValueError("Unsupported material or finite shape-trial parameters")
     raw=arg.parent_source.read_bytes()
     from hashlib import sha1
@@ -202,13 +207,13 @@ def main():
     res=dict(inputs=dict(parent=arg.parent_sha,state=arg.state_sha,parent_source_sha256=sha256(raw).hexdigest()),
        source_sha256=digest(Path(__file__)),restored_weak_residual=float(np.max(abs((G.K@H)[G.free]))),
        stored_gradient_difference=err,stored_face_normal_difference=normalerr,
-       requested_material_phase_fraction=arg.phase,base_Dirichlet_solved_again=False)
+       requested_material_phase_fraction=str(fraction),base_Dirichlet_solved_again=False)
     def save():
         res["science_ns"]=time.perf_counter_ns()-start
         tmp=out/"return.tmp";tmp.write_text(json.dumps(res,allow_nan=False,separators=(",",":"))+"\n");tmp.replace(out/"return.json")
     save()
     try:
-        dg,state=flux_sweep(H,f,dot(g,g),G.area,arg.phase,par["harmonic"]["all_regular_levels_single_cycle_by_PL_link_check"])
+        dg,state=flux_sweep(H,f,dot(g,g),G.area,phase,par["harmonic"]["all_regular_levels_single_cycle_by_PL_link_check"])
         res["complete_PL_sweep"]=dg
         fname=out/"all_height_flux_variance.npz";np.savez_compressed(fname,**state)
         res["all_level_state"]={"name":fname.name,"sha256":digest(fname)};save()
