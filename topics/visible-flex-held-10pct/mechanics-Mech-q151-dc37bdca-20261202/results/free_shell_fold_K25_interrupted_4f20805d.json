@@ -1,0 +1,169 @@
+{
+  "schema": "q151-original-K25-timeout-4f20805d-v1",
+  "status": "Interrupted before final center and both side checks were recorded.",
+  "physical_run": 46931697963,
+  "original_job": 143649483041,
+  "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "angle_deg": 90,
+  "cutoff": {
+    "source": "GitHub Actions numerical step 6 log for job 143649483041",
+    "timestamp_UTC": "2026-12-02T23:33:43.9706881Z",
+    "elapsed_limit_minutes": 310,
+    "numeric_step": "failure",
+    "archive_step": "success",
+    "hash_step": "success",
+    "commit_step": "success"
+  },
+  "artifact_id": 15667028418,
+  "archive_bytes": 10616260,
+  "archive_sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49",
+  "run_receipt_bytes": 720163,
+  "run_receipt_sha256": "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635",
+  "restore_adapter_commit": "54a317d9cef2bc794f034d27827a7c08e881df85",
+  "restore_receipt_sha256": "8bfbe7803d2b09095016a6b720187bf2fdaea683aa045e3019bca008b9ee1a6b",
+  "verified_sections": 1261,
+  "verified_raw_npy_payloads": 5044,
+  "order_range": [
+    1,
+    1261
+  ],
+  "cache_directory_signature": "e16c6686387666b29c45",
+  "verified_member_listing_sha256": "e40a03c747bf34ffbc9fedfdcb59a057cdfb17cade56538dad63e4cc8d7281b1",
+  "numerical_environment": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "saved_tangent_sections": [
+    {
+      "order": 607,
+      "key": [
+        0.019091293216,
+        0.917027698839,
+        true
+      ],
+      "member": "states/e16c6686387666b29c45/1ddbfa67a91a085a3cf0e17d.npz",
+      "member_sha256": "2cde68bfb96d7a10fcbd53c5e121268b8f3101ea09d341661d97862836f4594f",
+      "raw_x_sha256": "d1de4851a320ad9003bc57d2bc65bbdb2ac665edd11b73e00c3d1966cb967811",
+      "C_mm": 8.232547705714815,
+      "membrane_J": 3.031149092354379e-07,
+      "bending_J": 4.984557980622407e-06,
+      "total_J": 5.287672889857845e-06,
+      "radial_reaction_N": 2.0389772285113495e-05,
+      "radial_stiffness_N_per_mm": -1.0625408464193242e-06,
+      "projected_gradient": 2.7080406040346504e-08,
+      "transverse_hessian_min": 0.024338677525083452,
+      "negative_modes": 0
+    },
+    {
+      "order": 1235,
+      "key": [
+        0.019095527927,
+        0.917020423003,
+        true
+      ],
+      "member": "states/e16c6686387666b29c45/8e4d116bf21f84288bd98768.npz",
+      "member_sha256": "e7d627e7b4dd809389339b13c3f50310caf757da52c80a864f47b0f7727609bf",
+      "raw_x_sha256": "79f4fa5f5b6f71816829c13399f01703187a92e2d971b89d83e47f9e0de4a6e4",
+      "C_mm": 8.232482387438981,
+      "membrane_J": 3.0321915313410684e-07,
+      "bending_J": 4.98783729097964e-06,
+      "total_J": 5.291056444113746e-06,
+      "radial_reaction_N": 2.058433930131542e-05,
+      "radial_stiffness_N_per_mm": -1.124047997791422e-06,
+      "projected_gradient": 3.525297402415817e-08,
+      "transverse_hessian_min": 0.024344317074585935,
+      "negative_modes": 0
+    },
+    {
+      "order": 1236,
+      "key": [
+        0.019095527927,
+        0.917017997725,
+        true
+      ],
+      "member": "states/e16c6686387666b29c45/3b19dc1cdaf22a4195c9fb1f.npz",
+      "member_sha256": "8c4b68c7dc3379066ebd905f37199d7b6cd4e5d7b760647dd7d5ebd1ae390de1",
+      "raw_x_sha256": "c493cdf8ff5c52c0aa1e2b12bfc843e38523849a48f83e50b127e161a2378c27",
+      "C_mm": 8.232460614680374,
+      "membrane_J": 3.0323132462328303e-07,
+      "bending_J": 4.987824670434083e-06,
+      "total_J": 5.291055995057367e-06,
+      "radial_reaction_N": 2.0614828627724738e-05,
+      "radial_stiffness_N_per_mm": -1.1460113924499638e-06,
+      "projected_gradient": 1.1985595120769917e-07,
+      "transverse_hessian_min": 0.02434439318087818,
+      "negative_modes": 0
+    },
+    {
+      "order": 1248,
+      "key": [
+        0.018765363064,
+        0.91786096162,
+        true
+      ],
+      "member": "states/e16c6686387666b29c45/b10418c6639fa0b227dce041.npz",
+      "member_sha256": "87eeeab38c5ef4473f3a90c6a955afb398ff3192bd38b9264dae49429600a4d4",
+      "raw_x_sha256": "8080dc5681e9bd4fd4b86c0119eb8f756b1f7f802cdb02387b86a05ac62c6421",
+      "C_mm": 8.240028260118116,
+      "membrane_J": 2.9379199101189166e-07,
+      "bending_J": 4.737752386006939e-06,
+      "total_J": 5.031544377018831e-06,
+      "radial_reaction_N": 6.385026475788745e-07,
+      "radial_stiffness_N_per_mm": 6.2268638671980625e-06,
+      "projected_gradient": 2.107360966496809e-08,
+      "transverse_hessian_min": 0.02389653174805716,
+      "negative_modes": 0
+    },
+    {
+      "order": 1260,
+      "key": [
+        0.018754786121,
+        0.917337216912,
+        true
+      ],
+      "member": "states/e16c6686387666b29c45/3fd252d355977e81daef7131.npz",
+      "member_sha256": "bc55e3c2bc66c7e3776feb10d0b80971633db39dd464597e73a3d4a68bd77b8b",
+      "raw_x_sha256": "3bac162659ae804a79aabb4c4cb3fe3915bd927e29a25acc29ddb5e9dea7c74c",
+      "C_mm": 8.235326381105551,
+      "membrane_J": 2.96217172597347e-07,
+      "bending_J": 4.7271546700809775e-06,
+      "total_J": 5.0233718426783245e-06,
+      "radial_reaction_N": 7.860460592437987e-08,
+      "radial_stiffness_N_per_mm": 4.357553748945975e-07,
+      "projected_gradient": 5.428863334479718e-08,
+      "transverse_hessian_min": 0.0238992188577762,
+      "negative_modes": 0
+    }
+  ],
+  "last_nontangent_section": {
+    "order": 1261,
+    "key": [
+      0.018942333982,
+      0.917337216912,
+      false
+    ],
+    "member": "states/e16c6686387666b29c45/a6a03e8697d770cfef98e59b.npz",
+    "member_sha256": "3cf5ea31079bf9639fea411a12f5667a0447b7d4454d8a4c2962a852b00b04cb",
+    "raw_x_sha256": "1b055019fa5f4277936cfe812f178a403ce7bb7c086197b03298ff5d1f9082a3",
+    "C_mm": 8.235326381105551,
+    "membrane_J": 2.9919270215598983e-07,
+    "bending_J": 4.870378693091625e-06,
+    "total_J": 5.169571395247615e-06,
+    "radial_reaction_N": 1.121014585732828e-05,
+    "radial_stiffness_N_per_mm": null,
+    "projected_gradient": 1.9406386760550962e-08,
+    "transverse_hessian_min": null,
+    "negative_modes": null
+  },
+  "fold_json_in_source_receipt": false,
+  "bracket_verified": false,
+  "scope": "Saved fixed-amplitude stationary sections only. The final corrected branch and real roots at the two thicknesses still require exact original-source continuation."
+}

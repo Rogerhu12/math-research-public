@@ -1,0 +1,76 @@
+{
+  "schema": "q151-original-K25-local-append-replay-4f20805d-v1",
+  "case": "H150-alpha90-K25-original64",
+  "script": "scripts/amplitude_fold_delta_resume_4f20805d.py",
+  "script_sha256": "91d070d0ad7bf2ca8f14e2da736d3b070f1f07adfd27b4b8f6cc1b58522aad6b",
+  "source_actual_launched_name": "replay_local_delta.py",
+  "original_solver_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "original_action": 46931697963,
+  "original_job": 143649483041,
+  "native_grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "source_archive": {
+    "id": 15667028418,
+    "sha256": "7e0837b0c2b6a863ace8156a6c4ea8e82e61409a8b14496635e0019fa9bb4f49"
+  },
+  "original_run_sha256": "d8cb3f91b1f4eb47e669d4325003ec27eb0ba1e1fd79b382f8490d15db673635",
+  "restore_adapter_revision": "54a317d9cef2bc794f034d27827a7c08e881df85",
+  "original_single_thread_packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "cache_signature": "e16c6686387666b29c45",
+  "source_local_delta": "results/free_shell_fold_K25_local_delta_4f20805d.json",
+  "source_local_delta_sha256": "ef19bb5e8bf69019c91a47e2e380fa265e199cda462313f32bc33935abf3119a",
+  "inherited_sequence": {
+    "actions": [
+      1,
+      1261
+    ],
+    "local_append": [
+      1262,
+      1272
+    ],
+    "verified_total": 1272
+  },
+  "inputs": {
+    "base": "Engineering directory inside a Git checkout containing the signed original run.json.",
+    "cache": "Existing three SHA-verified original geometry files.",
+    "grid": "Scratch grid-cache directory.",
+    "original_archive": "Exact recovered ZIP 15667028418.",
+    "continuation_directory": "Existing original source state bank together with 11 documented new NPZs, fold_restore.json, local_invocation.json, local_resources.json and local_solver.log from the interrupted first local attempt."
+  },
+  "original_state_folder": "states/e16c6686387666b29c45",
+  "argv": [
+    "--base",
+    "{base}",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{continuation_directory}",
+    "--delta",
+    "{base}/results/free_shell_fold_K25_local_delta_4f20805d.json",
+    "--delta-sha256",
+    "ef19bb5e8bf69019c91a47e2e380fa265e199cda462313f32bc33935abf3119a",
+    "--archive",
+    "{original_archive}"
+  ],
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "GITHUB_RUN_ID": "local-4f20805d-original-K25-resume2-20261202"
+  },
+  "native_resume_log_observation": "restored 1272 fixed sections on (64, 128, 25, 5)",
+  "availability": "The local-append shortcut requires the actual 11 saved arrays. The original 1261-member Actions archive and free_shell_fold_K25_resume_4f20805d.json provide the independent original-source continuation route.",
+  "status": "Recorded original-source continuation from 1272 retained physical sections. Read the final fold and side checks separately."
+}
