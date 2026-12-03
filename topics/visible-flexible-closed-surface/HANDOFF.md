@@ -8,12 +8,12 @@
 
 全t准确reach=100000/328327，reach/D≥.1022155140463；材料位移/D≥.1006035539666、<.171259；0<图像商位移/D<1.363e−76；完整空间时间相对谱误差≤6.00171258471e−12<原求解容差1e−11。无限维精确等距存在、20%材料及5%整像强目标未解决。
 
-公开实际 [run47168737766](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766) 从提交ada3ae3181ad6d49a66c7fdd1e6c43969816d715触发，已success，实际重新求外32/64及全内4/8、付证并打包。工件[15758605251](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766/artifacts/15758605251)，3107051B；ZIP SHA `2f070f9429dd7402a9df9493bf0bad22142be636961e52e0332c29227cf357a5`。四NPZ及五mesh与本地逐字一致。它不是仅把旧文件改名。PAT REST额度暂尽，已转可用GitHub connector读运行状态；git同步/推送正常。
+公开实际 [run47168737766](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766) 从提交ada3ae3181ad6d49a66c7fdd1e6c43969816d715触发，已success，实际重新求外32/64及全内4/8、付证并打包。工件[15758605251](https://github.com/Rogerhu12/math-research-public/actions/runs/47168737766/artifacts/15758605251)，3107051B；ZIP SHA `2f070f9429dd7402a9df9493bf0bad22142be636961e52e0332c29227cf357a5`。四NPZ及五mesh与本地逐字一致。它不是仅把旧文件改名。复算期间曾遇REST限流，已通过可用连接读取真实运行与工件；最终同步及环境恢复记录见本会话H。
 
 ## 接续与来源
 
-详细身份、复算命令、规则已读提交及失败/恢复记录见 [本会话H](Astra-visible-flex-673a6cf2-20261204/HANDOFF.md)；标准数学范围与剩余强目标见 [GAPS](Astra-visible-flex-673a6cf2-20261204/GAPS.md)。R9032给强目标上界，R9033/9035/9036给同g实际空间改善，R9034给固定真实倾角的全模逆。
+详细身份、复算命令、规则已读提交及失败/恢复记录见 [本会话H](Astra-visible-flex-673a6cf2-20261204/HANDOFF.md)；标准数学范围与剩余强目标见 [GAPS](Astra-visible-flex-673a6cf2-20261204/GAPS.md)。R9032给强目标上界，R9033/9035/9036给同g实际空间改善，R9034给固定真实倾角的全模逆；R9037给精确双镜射倾盘厚球；R9038给第二个不兼容试验度量的严格误差底。
 
 旧2f975全部已接受字段、fdae会话历史均保留。[接手前总H](Astra-visible-flex-673a6cf2-20261204/inherited-HANDOFF.md)、[接手前open](Astra-visible-flex-673a6cf2-20261204/inherited-open.md)、[fdae H](Astra-visible-flex-fdae9923-20261202/HANDOFF.md)。原两项长run的实际终态已读入，约2283/2258ppm，不再写作运行中，也未冒借其父场几何。
 
-2026-12-03 18:00 UTC 前已实际pull/rebase并推送至ada3ae31；根/题README差异为空，完整基线与逐次已读head见个人H。私有QUEUE同步为数值完成，仍明确保留严格存在和更强比例。
+公共R9032–R9038均已推送，最后研究结论提交84ac8a4fdc2fa19a103f0e2ca165d7fd425da786。私有QUEUE的数值完成状态已实际提交15c5052d285bd8801da75faf26cbf5d946ef566f；严格存在和更强比例明确保留。每次实际pull的README差异检查、最新已读head及最终同步回执见本会话H。
