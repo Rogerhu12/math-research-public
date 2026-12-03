@@ -36,7 +36,7 @@ bff60d近stadium五标闭族已独立满足全部几何门，环上真实固定�
 f161弱窗通过而f8f自然C¹二形强负分支排除；9ce新.080001真负全口及全部重置窗已证，实际M不删。Fraction47044121238全33余量过。**14ae已严格排固定真口+未改非负尾的任何C²等距浸入**：平锥符号传递、辅助凸锥封闭、刚性迫镜、凸截面转角矛盾；无需预设镜像/reach/嵌入。新负区改变假设仍开。
 [首完整XYZ实返](notes/R938-the-refined-genuine-inlet-and-first-complete-cartesian-cap-return.md)47048922707/job144055576097：只新增2048/192，真入口Gram1.333e−11/跨层X3.209e−7原门过；两fit后冻结85d78b/1800，完整两读Gram.714724/κ约6，未等距。
 [存态真实后读](notes/R938-the-actual-cap-error-directions-latitude-obstruction-and-reference-reach-failure.md)47050712854/job144061642501：峰s=.38,u=π/2纯径，内部可改而非硬端；同纬圈任意共同径钟/角重标必要Schur缺陷约.3405，须改空间纬圈。真Fraction点κ²Dlower²/100>1.4136994，现严格排这一冻结参考初厚度；之前保守κ上界不算反证。两静态材料半弦比.30528不等于同g路径。
-**完整帽主路已转宽.15单静态初态。** 真腰A−B>.9323、圆弧R=.31；任何含它且全厚度过门的整面有D≤3.1，宏材料幅随之过.3D（微标另保余量）。cap直接构从同一真腰到上下真极的完整Cartesian位置，整圈六jets、三Gram、两极、全reach共同核。窄旧态仅作可转移输入，不追加.714拟合；窄作终态另欠整条同g路径。辅助凸体存在不自动匹配原全rim/normal/II，不得借不同p的fd53端。
+**完整帽主路已转宽.15单静态初态。** 真腰A−B>.9323、圆弧R=.31；任何含它且全厚度过门的整面有D≤3.1，宏材料幅随之过.3D（微标另保余量）。[同一完整宽腰位置](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)843513首发：归一切向保证全周Guu，188参数求余两Gram与曲率/法弦；强极φ₂=−aH sin2u/2−a²sin4u/4已含，2fit后同一冻结图3层。0旧PDE；整圈六jets、真两极、全reach仍须实际过。[一个刚性材料盘](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)足添异像，无须两刚区。窄旧态仅作可转移输入，不追加.714拟合；窄作终态另欠整条同g路径。辅助凸体存在不自动匹配原全rim/normal/II，不得借不同p的fd53端。
 
 ## D. 不重做的其他结果与分工
 
