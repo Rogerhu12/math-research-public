@@ -1,0 +1,47 @@
+{
+  "schema": "q151-original-H040-K25-and-A30-K21-reception-v1",
+  "run": "46931697963",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "reference": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+  "reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+  "reducers": {
+    "scripts/free_paths_recover_returned_case_4f20805d.py": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+    "scripts/amplitude_case_summary_4f20805d.mjs": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "scripts/free_paths_D150_first_reception_4f20805d.py": "827787d1290922b95055f45e03169e6f01e711e160619f6910e39eeb68eaad7d",
+    "scripts/free_paths_H150_K25_dual_reception_4f20805d.py": "e1314ab8fb7ae2febddafe1a4de5611bae98eebcdca0d070d7c5b58226c990c3"
+  },
+  "h040": {
+    "run": "46931697963",
+    "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "case": "free-all-H150-h040-K25",
+    "job_id": 143649483176,
+    "h_mm": 0.4,
+    "artifact_id": 15698030971,
+    "artifact_bytes": 3823658,
+    "artifact_sha256": "491a30a7021beac08fa31c5919d0b6670251c5665a1400cfe27ba827d5508879",
+    "artifact_created_utc": "2026-12-03T08:03:13Z",
+    "publication": "2b08d39e1ca60d9a8fe25c419687f20480aec9ea",
+    "receipt_path": "results/runs/46931697963/extension-1-free-all-H150-h040-K25/run.json",
+    "producer_status_sha256": "22024553fb043e6eebcdb1af15cd1048a2125712ffdaf8c8395f198ef4c26320",
+    "own_native_C0_check_mm": 8.977425345094577
+  },
+  "fold_a30": {
+    "run": "46931697963",
+    "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "case": "fold-a30-K21",
+    "job_id": 143649484461,
+    "artifact_id": 15697829547,
+    "artifact_bytes": 1889705,
+    "artifact_sha256": "b0949451eb405d9bd2484facd267b460f250a4d8a240d505c2eae12ed7f8ad13",
+    "artifact_created_utc": "2026-12-03T08:25:28Z",
+    "publication": "7ce5a1946811d51bb488a603bcb420e1732d8d2c",
+    "receipt_path": "results/runs/46931697963/extension-1-fold-a30-K21/run.json",
+    "fold_sha256": "290b82a94e122a988f10a202758ca77e8f7b6e29847bc1df9fbe0a6ec51ddc05"
+  }
+}
