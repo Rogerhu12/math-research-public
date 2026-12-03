@@ -3,14 +3,14 @@
   "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
   "label": "H150-h020-P-F24-L12x16-a30",
   "stage": "progress",
-  "at_utc": "2026-12-03T03:15:53.327757+00:00",
+  "at_utc": "2026-12-03T03:18:56.491783+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "H150-h020_P-F24-L12x16_a30_from_A.json": "dc84ad33e7f0a0afacfc9053a388a0883ed34e8b60f36528f3ba255892213ae0",
-    "H150-h020_P-F24-L12x16_a30_from_B.json": "723a82353795299127fc81ea990e715d0f608a6b5af81f641422bb5a3422bbd2",
+    "H150-h020_P-F24-L12x16_a30_from_B.json": "49cf906886f731ae528b903e0c98a5466a397a2dbb702b0d7056601a3768f654",
     "H150-h020_P-F24-L12x16_quadrature.json": "95d959d459bd2d345722ace9571278d7962c8cab6fdd3955d0bf002ff01ccfe7",
-    "progress.json": "77384956ecd45c2ff710f35eddb4cabace80b5255c2310650997a71de6a9f138",
+    "progress.json": "a555c2fc233aa08e88539864d6ec41794494e86bfc3c6276442b9957f65d3a24",
     "readback_algorithm_audit.json": "37ff51bb9ca8734f4ed91120ed39ff8f06b49f2357f8a909d4ba360c52d86f63",
     "states/H150-h020_P-F24-L12x16_a30_from_A_f1.00000000.npy": "8afc87ec4b14e62e281ba026c9750f35e396e094a2ac7049ac5826af505fa186",
     "states/H150-h020_P-F24-L12x16_a30_from_A_f0.95000000.npy": "fafedabb1435971fd32910bf900f91daa66469132f96973007124d9869f4f97d",
@@ -34,7 +34,10 @@
     "states/H150-h020_P-F24-L12x16_a30_from_B_f0.60000000.npy": "a277c22b77d8a5db3580a35239d38e55b7118bd381b360c66d450ad56d7f71ea",
     "states/H150-h020_P-F24-L12x16_a30_from_B_f0.70000000.npy": "6a4da5617250b0db7243c3ddcc4df269266e0d6843aa354ede0c327b48bb32ec",
     "states/H150-h020_P-F24-L12x16_a30_from_B_f0.80000000.npy": "e1111182d7958899636b00605ab29c97ac05c5b5ea249763402398fe8bce0918",
-    "states/H150-h020_P-F24-L12x16_a30_from_B_f0.85000000.npy": "a7c5ff477b44dbd08c97d64966338bcacdb58cd867035ae00e4ae8e9a09b273e"
+    "states/H150-h020_P-F24-L12x16_a30_from_B_f0.85000000.npy": "a7c5ff477b44dbd08c97d64966338bcacdb58cd867035ae00e4ae8e9a09b273e",
+    "states/H150-h020_P-F24-L12x16_a30_from_B_f0.90000000.npy": "e5aed4eb96eab26344b5fb78adcf98f10cf7a93b3d622578511d0b595a598f98",
+    "states/H150-h020_P-F24-L12x16_a30_from_B_f0.95000000.npy": "d693f83d5540933fb6a0ce5525ed9d94137594e4d6b013292990c7259c7b661e",
+    "states/H150-h020_P-F24-L12x16_a30_from_B_f1.00000000.npy": "dca78d15858f61cbee2ad41264528edc649d0d09e995ac1c1faac07380c49e4c"
   },
   "copied_small_files": [
     "H150-h020_P-F24-L12x16_a30_from_A.json",
