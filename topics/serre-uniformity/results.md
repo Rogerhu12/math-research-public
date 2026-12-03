@@ -1,5 +1,7 @@
 # 结论索引
 
+- **变化 Cartan 域的准确整 j 扭导子与全同余支撑界**：[R1815](results/R1815-original-variable-Cartan-field-and-exact-integral-twist-conductor.md)对任意整j、p≡1 mod12异常，以真实商域判别式D构造同一有理扭：D奇N=D²，D偶N=4D²；二处野导子逐字为2v₂(D)+2，实际v₂(D)2支已由R15排。Zywina完整Euler界给p≤2D及明确小D排除。另对任意整j、全部p同余类给p≤144√2∏_{q|R}√(q(q+1)/2)，R读取原j的立方及j−1728平方支撑；R1整族被已发表小导子覆盖排除。变化D、R的绝对控制仍缺。
+
 - **唯一低 Hecke 域的整分离与原非主粘合分类**：[R1814](results/R1814-original-low-Hecke-eigenfield-integral-splitting-and-gluing.md)在d₊2、余秩1且有正低斜率时，唯一t次全歧K的交格/投影像均为O_K分式理想；归一∧^t的整Fitting投影证两格相等，故K谱幂等元真在(I:I)。低K落非主处且投影非极大时只准t3/4，原局部序恰W+π²O_K；极大且t≥3时恰O_K×_κW，真周期及Γ₊/Γ₋阶均锁定，并有≤12p真实Hecke槽检测。保低域在主处、t2极大边界和无低值支；未付完整下一位非零。
 
 - **原成窗互补 Hilbert 角与四点浅比的无界基数**：[R1813](results/R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md)保原LT参数，以U−αX=G^p给双Cartier的完整原除子单极式。最短格留数、Appell统一极阶和整分母付全部8≤j≤κlogp/loglogp及k=p+1−j的两侧参考单位，全球Hilbert互反给准确O_j=O_k=0，不需互补角色类群消失。四原非挠点的高浅比由Kronecker留数与有限单位理想证不同剩余值数趋∞。两侧仍共用原H_*，深行的原q阶平移与q−(j−2)p−1卷积均保；未证深行不相容，仅限原四输入r=p。

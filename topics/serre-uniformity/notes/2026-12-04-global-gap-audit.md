@@ -78,7 +78,11 @@ $$
 
 可检验的 O6 充分命题为：对每个充分大的假想异常 $(j,p)$，存在 $q\ne p$，$q<p^2/4$，使 $T_q(j)$ 有定义且正，$q$ 在该例实际正规化子商域 $K$ 中未分歧且惰性。证明其充分性只需读同一局部处。外陪集每个元素为 $x\mapsto u x^p$，其平方为标量而其本身非标量，故在奇特征下迹为零。乘上二次扭标量后依然为零，所以 $p\mid a_q(E'_q)$。Hasse 界给 $0<T_q(j)\le2\sqrt q<p$，矛盾。尚缺的是在随 $j,p$ 变化的真实 $K$ 上统一找到这样一个 $q$。R6/R7 已给任意长窗口的 CM 迹模仿；只据抽象二次字符与有限个局部条件，不能得到该存在性。此处没有把一处局部好扭的新表述登记为新的非消失结果。
 
-## 6. 外部文献核查
+## 6. 已登记的整 j 导子结果
+
+完整证明移至 [R1815](../results/R1815-original-variable-Cartan-field-and-exact-integral-twist-conductor.md)。它在全部整j、所有p同余类给由j立方支撑和j−1728平方支撑决定的上界；在p≡1 mod12以实际Cartan域给一次有理扭N=D²或4D²及p≤2D。D和支撑无界时尚不能推出绝对界。R15已排的二进判别式指数2不重复登记。
+
+## 7. 外部文献核查
 
 * Furio–Lombardo 的 *On 7-adic Galois representations for elliptic curves over $\mathbf Q$*（2026）确定层 $49$ 的非 CM 点为空，导言仍陈述一般素数问题开放。该固定素数的结论不提供无界素数的空层。[期刊正文](https://doi.org/10.1112/plms.70193)
 * Love–Studnia–Vonk 的 *Arithmetic intersections on non-split Cartan modular curves*（2026 预印本）处理不同且互素的两个负基本判别式、水平素数在两域均惰性的 CM 除子，在所有有限素上的算术交数。它提供可与仓库局部高度比较的输入；一般未知非 CM 有理点不满足这两个 CM 输入条件。[作者预印本](https://arxiv.org/abs/2604.06963)

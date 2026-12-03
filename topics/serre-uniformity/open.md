@@ -12,6 +12,8 @@
 最近 R1809/R1810 改进的是限定分支内的计算，并未关闭上述全局量词。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1815](results/R1815-original-variable-Cartan-field-and-exact-integral-twist-conductor.md)给全部整j的支撑界；p≡1 mod12时实际Cartan域决定一次扭N=D²或4D²，并得p≤2D。旧v₂(D)2排除不重复，小D及R1子族已有界；变化D/R仍无绝对上界，下一接真正线性Cartan标记和变化域的CM参考。
+
 [R1814](results/R1814-original-low-Hecke-eigenfield-integral-splitting-and-gluing.md)将余一正低斜率域在原I中整地分离；低域位于非主处时非极大投影仅t3/4且序W+π²O_K，极大t≥3时序O_K×_κW。低域落主处、t2极大边界及全斜率≥1支仍保留。分类尚未与原指定Hecke谱矛盾，继续真实Hecke平移及完整第二位。
 
 [R1813](results/R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md)将原互补必要角扩为全部8≤j≤κlogp/loglogp，保同一H_*与双回返；四原点的互补浅比不同值数趋∞。尚缺的是式(10)真q阶平移、式(11)原高卷积与固定除子项的校准总和不相容；浅比并非要求彼此相同，不把无界基数当矛盾。只覆盖四固定r=p分支，独立r,p和变化全局数据继续开放。
