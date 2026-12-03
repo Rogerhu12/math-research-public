@@ -1,0 +1,14 @@
+{
+  "stage": {
+    "name": "verify-only-D150-K25-and-two-returned-native-folds",
+    "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+    "args": [
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/D150_K25_and_returned_native_folds_4f20805d.json",
+      "--plan-sha",
+      "7ee2812c67fc8e4879c1ed5540e204cf8a709a0a1257e83db85ba52ee1725c23"
+    ]
+  }
+}
