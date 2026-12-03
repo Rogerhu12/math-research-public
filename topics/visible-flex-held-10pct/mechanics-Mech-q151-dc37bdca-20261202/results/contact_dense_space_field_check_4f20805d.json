@@ -1,0 +1,316 @@
+{
+  "source": {
+    "run_id": "46935118573",
+    "case": "contact-h060-fixed-free-family5-probe",
+    "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+    "run_receipt": "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json",
+    "receipt_sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712",
+    "cycle_sha256": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f",
+    "states_npz_sha256": "f8fe4370882187353e4b5449c07c306c80bbb7647cac3ea689e7f578f48f3e32",
+    "inputs_sha256": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "artifact_id": 15659181387,
+    "advertised_zip_sha256": "f4bbafdb395d17e6565e891ad4706d0692bcbcce15481eee643c4d4350744490"
+  },
+  "parent_index": 3,
+  "source_x_sha256": "8ad53bd6aa3020daab240c3d36d110f8bef5cd7037cd6e21b7437e06478f33e2",
+  "scripts_sha256": {
+    "contact_dense_space_correction_4f20805d.py": "39b26f84c1f4709906520effb7b4dd6f2ca692330775dd76052b178644eb63e1",
+    "contact_phase_cap_spectrum_4f20805d.py": "56f3661a06c55b4bdf0ede9f97d1a89f7884b6bafdb620291839d979ba920ef9",
+    "contact_phase_source_subspace_stream_4f20805d.py": "801e67284878200e811e34b21e57066f7def80b81e9603b7320d6890d30b8b65",
+    "contact_dense_space_field_check_4f20805d.py": "0fefa89eff6a959e67c394c017c5a1850b634cee56178fffe7b1ca071759dc13"
+  },
+  "source_plan_sha256": "fab03392eb06c215f6f008ec77cdcf079ec139c5befd5571acdd9eca8e39ab95",
+  "physical_states_optimized": 0,
+  "frozen_contact": {
+    "replay": {
+      "contact_J": 0.0005389343083047187,
+      "drive_torque_Nm": 0.08923803249177126,
+      "force_N": [
+        5.453196652684479,
+        5.453196658061074
+      ]
+    },
+    "archived": {
+      "contact_J": 0.0005389343083024717,
+      "drive_torque_Nm": 0.08923803249168401,
+      "force_N": [
+        5.453196652675246,
+        5.45319665804078
+      ]
+    },
+    "absolute": {
+      "contact_J": 2.247009002476208e-15,
+      "drive_torque_Nm": 8.724965194772949e-14,
+      "force_N": [
+        9.233502851202502e-12,
+        2.029398871172816e-11
+      ]
+    }
+  },
+  "dense_sixjet_transfer": {
+    "all_native_sites": 24576,
+    "original_embedded_modes_equal": true,
+    "native_chart_each_normalized_mode_max": 1.4347041385458106e-11,
+    "sixjet_relative_by_component": [
+      2.7821376983787487e-13,
+      9.723940185928591e-14,
+      1.2201049550199351e-13,
+      4.2798931837126875e-14,
+      4.718538335973328e-14,
+      5.266364865325677e-14
+    ],
+    "sixjet_combined_relative": 6.40136321472428e-14,
+    "zero_mode_count": 0
+  },
+  "old": {
+    "raw_upper_mean_constraint": [
+      -1.0638659641914483e-17,
+      -1.3417544399573927e-17,
+      -2.2171965217265933e-15,
+      -8.844889787467444e-17,
+      1.263517059946896e-18,
+      4.32183508539198e-17
+    ],
+    "shell_energy_J": 0.013261513427831842
+  },
+  "dense": {
+    "raw_upper_mean_constraint": [
+      2.3646142765615333e-16,
+      3.294583049314687e-16,
+      -2.926917217845658e-15,
+      -4.1892991502784117e-16,
+      -4.457543960597338e-16,
+      -1.0153257791582038e-15
+    ],
+    "shell_energy_J": 0.013266072036546256
+  },
+  "training_area_ratio": 1.000000000001263,
+  "analytic_source_modes": [
+    {
+      "probe": 0,
+      "side": -1,
+      "q": [
+        0.0038349999999999994,
+        0.066965,
+        0.180835,
+        0.268745
+      ],
+      "u": [
+        0.071,
+        0.517,
+        1.901,
+        3.271,
+        5.922
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 26.10511376531425,
+      "closed_minus_full512_absolute": 8.445416508438285e-15,
+      "closed_minus_direct_absolute": 1.4740958919758837e-13,
+      "fft256_minus_direct_absolute": 1.9398367998181928e-13,
+      "normalization": {
+        "rank": 71,
+        "dimension": 71,
+        "cutoff": 4.2318498185668646e-14,
+        "smallest": 6.148334551483937e-12,
+        "largest": 0.5294043684996009,
+        "largest_error_column": 6.11612559635295e-09,
+        "maximum_target_column": 0.500982282908905,
+        "smallest_target_column": 1.956236749937832e-06,
+        "relative_to_largest_local_singular": 1.1862932071295875e-08,
+        "max_individual_column_relative": 1.0649204114930833e-05,
+        "relative_on_resolved_input_combinations": 530.2936695005197,
+        "absolute_on_unresolved_input_combinations": null
+      }
+    },
+    {
+      "probe": 0,
+      "side": 1,
+      "q": [
+        0.0038349999999999994,
+        0.066965,
+        0.180835,
+        0.268745
+      ],
+      "u": [
+        0.071,
+        0.517,
+        1.901,
+        3.271,
+        5.922
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 26.10511376531425,
+      "closed_minus_full512_absolute": 8.445416508438285e-15,
+      "closed_minus_direct_absolute": 1.4740958919758837e-13,
+      "fft256_minus_direct_absolute": 1.9398367998181928e-13,
+      "normalization": {
+        "rank": 71,
+        "dimension": 71,
+        "cutoff": 4.2318498185668646e-14,
+        "smallest": 6.148334551483937e-12,
+        "largest": 0.5294043684996009,
+        "largest_error_column": 6.11612559635295e-09,
+        "maximum_target_column": 0.500982282908905,
+        "smallest_target_column": 1.956236749937832e-06,
+        "relative_to_largest_local_singular": 1.1862932071295875e-08,
+        "max_individual_column_relative": 1.0649204114930833e-05,
+        "relative_on_resolved_input_combinations": 530.2936695005197,
+        "absolute_on_unresolved_input_combinations": null
+      }
+    },
+    {
+      "probe": 1,
+      "side": -1,
+      "q": [
+        0.008555,
+        0.052215,
+        0.12124499999999999,
+        0.21564499999999998,
+        0.28674
+      ],
+      "u": [
+        0.191,
+        0.741,
+        1.437,
+        2.399,
+        3.913,
+        4.821,
+        5.701
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 27.916112410914312,
+      "closed_minus_full512_absolute": 7.043807377071333e-15,
+      "closed_minus_direct_absolute": 1.9605376070658931e-13,
+      "fft256_minus_direct_absolute": 2.46121609606672e-13,
+      "normalization": {
+        "rank": 71,
+        "dimension": 71,
+        "cutoff": 1.0431077209225409e-13,
+        "smallest": 1.817751866773946e-10,
+        "largest": 0.7456729433736575,
+        "largest_error_column": 4.7846293679725995e-09,
+        "maximum_target_column": 0.7433560166077606,
+        "smallest_target_column": 1.0810047599149213e-05,
+        "relative_to_largest_local_singular": 6.580107442317368e-09,
+        "max_individual_column_relative": 9.627625434901893e-06,
+        "relative_on_resolved_input_combinations": 17.253272971856006,
+        "absolute_on_unresolved_input_combinations": null
+      }
+    },
+    {
+      "probe": 1,
+      "side": 1,
+      "q": [
+        0.008555,
+        0.052215,
+        0.12124499999999999,
+        0.21564499999999998,
+        0.28674
+      ],
+      "u": [
+        0.191,
+        0.741,
+        1.437,
+        2.399,
+        3.913,
+        4.821,
+        5.701
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 27.916112410914312,
+      "closed_minus_full512_absolute": 7.043807377071333e-15,
+      "closed_minus_direct_absolute": 1.9605376070658931e-13,
+      "fft256_minus_direct_absolute": 2.46121609606672e-13,
+      "normalization": {
+        "rank": 71,
+        "dimension": 71,
+        "cutoff": 1.0431077209225409e-13,
+        "smallest": 1.817751866773946e-10,
+        "largest": 0.7456729433736575,
+        "largest_error_column": 4.7846293679725995e-09,
+        "maximum_target_column": 0.7433560166077606,
+        "smallest_target_column": 1.0810047599149213e-05,
+        "relative_to_largest_local_singular": 6.580107442317368e-09,
+        "max_individual_column_relative": 9.627625434901893e-06,
+        "relative_on_resolved_input_combinations": 17.253272971856006,
+        "absolute_on_unresolved_input_combinations": null
+      }
+    },
+    {
+      "probe": 2,
+      "side": -1,
+      "q": [
+        2.7000000000000005e-10,
+        3.333333333333333e-10,
+        3.7e-10
+      ],
+      "u": [
+        0.0,
+        0.08,
+        0.2,
+        1.57,
+        3.14
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 0.0,
+      "closed_minus_full512_absolute": 0.0,
+      "closed_minus_direct_absolute": 0.0,
+      "fft256_minus_direct_absolute": 9.455759140319501e-14,
+      "normalization": {
+        "rank": 0,
+        "dimension": 71,
+        "cutoff": 0.0,
+        "smallest": 0.0,
+        "largest": 0.0,
+        "largest_error_column": 2.417960449141097e-09,
+        "maximum_target_column": 0.0,
+        "smallest_target_column": 0.0,
+        "relative_to_largest_local_singular": null,
+        "max_individual_column_relative": null,
+        "relative_on_resolved_input_combinations": null,
+        "absolute_on_unresolved_input_combinations": 3.914515343583336e-09
+      }
+    },
+    {
+      "probe": 2,
+      "side": 1,
+      "q": [
+        2.7000000000000005e-10,
+        3.333333333333333e-10,
+        3.7e-10
+      ],
+      "u": [
+        0.0,
+        0.08,
+        0.2,
+        1.57,
+        3.14
+      ],
+      "phase_count": 81,
+      "phase_max_direct_norm": 0.0,
+      "closed_minus_full512_absolute": 0.0,
+      "closed_minus_direct_absolute": 0.0,
+      "fft256_minus_direct_absolute": 9.455759140319501e-14,
+      "normalization": {
+        "rank": 0,
+        "dimension": 71,
+        "cutoff": 0.0,
+        "smallest": 0.0,
+        "largest": 0.0,
+        "largest_error_column": 2.417960449141097e-09,
+        "maximum_target_column": 0.0,
+        "smallest_target_column": 0.0,
+        "relative_to_largest_local_singular": null,
+        "max_individual_column_relative": null,
+        "relative_on_resolved_input_combinations": null,
+        "absolute_on_unresolved_input_combinations": 3.914515343583336e-09
+      }
+    }
+  ],
+  "peak_rss_kib_linux": 334364
+}
