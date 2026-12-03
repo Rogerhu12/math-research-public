@@ -761,3 +761,24 @@ K41从#23实际K33系数1104→1368无损嵌入，逐项检查176点六jet、同
 本批同时接收源90°完整25点双规则50行CSV、K33和K21/K25四份完整谱、两个手持30°源摘要、F90定向小回执。数表链接在REPORT第11节；未打开大NPZ的文本接收与正式工件验二进制分别标注。公共根README新规则要求保留一名专职全局成员，执行后的[缺口表](notes/global_4f20805d/GAPS.md)只放本工程notes。真实终端仍不可用，云端README差分核对不记作git pull。
 
 第24批同作业还实际返回0.2 mm弹性指距/同步端的完整145+8态。用 `node scripts/contact_h020_compliant_sync_completed_receive_4f20805d.mjs` 可从正式小JSON/CSV重核153行、所有释放父关联、原145加载三数组官方哈希、功积分与三重门，零次新平衡。文本接收不声称本地重新打开大NPZ。
+
+### 11.33 第二十一计算批：留手边界、完整分类与必要空间续算（4f20805d）
+
+主要手持工况是捏端手保持极片平均位置和倾角、只给平均轴角，片内自由；所需额外五反力表示手腕支承。纯轴角允许相对两腰指漂移的零力路径只作对照，不能替代留手工况的16组合收敛。接收脚本 `node scripts/free_shell_H150_K25_received_4f20805d.mjs` 从#25正式小表再生双K25紧凑回执；原ZIP/405成员/396状态/1188数组核验已在同一个CI读者完成。
+
+[本批不可变参数](parameters/extension_jobs_4f20805d_batch21.json)请求六项必要计算。恢复入口先在Actions本地读取旧失败job日志，只保存去敏的<10KB异常；原严格驱动的文件SHA、A/W/物理父核验不变。两父原本各0新规则/0新平衡，若前置检查仍失败即记录类型、文件和行号，不猜测成网格身份问题或放宽门。
+
+```bash
+python scripts/contact_F15_source_angular_recovery_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_HAND" --kernel-cache-mib 6500 --tile-rings 4
+python scripts/amplitude_full90_K49_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_K49"
+python scripts/fold_source_K33_from_G5_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_FOLD" --minutes 250
+python scripts/amplitude_branch_source_levels_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_WELL" --plan parameters/amplitude_branch_source_well30_4f20805d.json --plan-sha 76060a6f475fa99a3503b9f0c78a72f93a8b2e03a017d23f846db98df2d963f3 --levels 41 49
+python scripts/amplitude_branch_source_levels_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_ZERO" --plan parameters/amplitude_branch_source_zero90_4f20805d.json --plan-sha 8425f2344a5ee1b22f2e69cb3595637a9c62c1139386e202977ee05f3021ee37 --levels 41 49
+python scripts/amplitude_branch_source_levels_4f20805d.py --cache "$GEOMETRY" --grid-dir "$GRID" --out "$OUT_H010" --plan parameters/amplitude_branch_source_H010_phase5_4f20805d.json --plan-sha d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31 --levels 41
+```
+
+满幅K49仅接实际K41 NPZ并保持原48环/M5；K33折点仅接实际K25/G5原64环中心，先作G3实际松弛及二维折点方程，不预报相邻空间通过。30°谷和零幅分别从已接受的原K17源父直接无损嵌入K41，再以真实K41接K49；各自G3/G5及相邻物理量独立核验。谷若撞C=0则保存该边界，不继续冒称同一内点支。
+
+H010/5°先只在K41/F15生成真实源父，用于分辨相位载体误差；这个单层未作相邻K验收。后续 `amplitude_source_phase_space_4f20805d.py` 需该实际工件的完整 `--producer run/attempt/case/artifact/SHA`，并显式 `--parent-scope single-K-diagnostic --K 41 --axis phase_snapshots` 才可作F15→F7.5轴。当前只合代码，尚未请求该后续。保持M5、控制环及原父支；直接积分的真F5只作同控制竞争场，不能用插值或仅提高K替代相位空间核对。[设计与范围](notes/AMPLITUDE_PHASE_SPACE_H010_4f20805d.md)
+
+第25次运行已实得：K25/G3和G5折点中心、零/谷四完整切线及K41满幅场，本批只接收不重复求解。G5折点恢复时13原网格数组逐字相同，没有执行portable迁移，也没有新G3平衡。零幅完整释放余力非零，不分类为自由驻定鞍点；45°近零一阶保留容差和条件曲率。报告手持30°现同时列C分量和sqrt(C²+S²)/|C0|，其余全圈最小瓣幅本来即采用后者；两者不可混称。

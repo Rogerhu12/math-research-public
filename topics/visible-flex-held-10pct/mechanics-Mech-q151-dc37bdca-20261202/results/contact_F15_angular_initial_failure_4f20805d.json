@@ -1,0 +1,40 @@
+{
+  "schema": "q151-F15-angular-zero-new-rules-failure-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "run": 47054153314,
+  "job": 144073334529,
+  "source_sha": "d48bc62cd9963c9ff73cffdffbb738db8ef7d540",
+  "run_sha256": "5aaa70027726f0ce43b6c4dd2cead102c5e979f28c08d7ab77a6df2c5ce207a3",
+  "summary_sha256": "1d560cd6505de8a9d57262d28f84154201430126a4d17378eeaa7c5889108424",
+  "summary": {
+    "schema": "q151-F15-angular-512-two-physical-parents-v1",
+    "plan_sha256": "cf04a64a87a91a3135a8c28b30716fe82713ee06bdeae2b402da4532243c2cef",
+    "driver_sha256": "ae633dd7b7216a3240292434aaf3c99d03ca1496bc413712838170818eeb7bd3",
+    "states": {
+      "increasing": {
+        "exit_code": 1,
+        "summary_sha256": "35d5a51f25e8242362e8ffd3603fcbb1c0ebb2fda40bc71d8447d1f4ce1f083d",
+        "stage": "signed_parent",
+        "physical_equilibrium_attempts": 0,
+        "rules": {}
+      },
+      "decreasing": {
+        "exit_code": 1,
+        "summary_sha256": "e2c9b283ea276e497649a714231bf43ef8e121ed80b6f75913debc22dc2f8163",
+        "stage": "signed_parent",
+        "physical_equilibrium_attempts": 0,
+        "rules": {}
+      }
+    }
+  },
+  "artifact": {
+    "id": 15694900959,
+    "bytes": 8839,
+    "sha256": "9e080d0ab3a53db7c030500d1a9ecd4b4e3f513e76bc3d648afdc6c1927a6909"
+  },
+  "new_source_rules": 0,
+  "new_equilibria": 0,
+  "new_512_states": 0,
+  "exact_exception_pending": true,
+  "next": "Recover original stderr and capture strict original checks on Actions. No relaxed identity gate."
+}

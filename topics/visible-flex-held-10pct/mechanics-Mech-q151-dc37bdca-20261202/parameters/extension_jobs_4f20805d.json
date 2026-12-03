@@ -1,17 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only actual signed fields: two fixed-gap hand parents to angular 512; four full source tangents of existing zero90/well30 fields; receive the first two returned K25 archives without new equilibria; validate portable geometry identity and continue the zero-block G5 fold; continue the returned K33 field to K41. Do not rerun accepted source equilibria, prescribed-family results or the fixed F90 path.",
+  "purpose": "Continue actual returned fields only: strict recovery of the zero-rule hand angular failure, K41 to K49 at full amplitude, K25/G5 fold to K33/G3 on its original 64 ring, two independent zero/well anchors at K41/K49, and one H010 5-degree phase state at K41 to diagnose its separate phase-carrier error. The F7.5 code is prepared but waits for that actual parent.",
   "source_parameters": [
     "parameters/contact_F15_source_angular_4f20805d.json",
-    "parameters/amplitude_zero_well_tangent_4f20805d.json",
-    "parameters/free_shell_H150_K25_dual_reception_4f20805d.json",
-    "parameters/fold_source_portable_G5_4f20805d.json",
-    "parameters/amplitude_full90_K41_4f20805d.json"
+    "parameters/amplitude_full90_K49_4f20805d.json",
+    "parameters/fold_source_K33_from_G5_4f20805d.json",
+    "parameters/amplitude_branch_source_well30_4f20805d.json",
+    "parameters/amplitude_branch_source_zero90_4f20805d.json",
+    "parameters/amplitude_branch_source_H010_phase5_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-h060-30deg-source-angular-two-parents",
-      "script": "contact_F15_source_angular_4f20805d.py",
+      "name": "contact-F15-angular-strict-recovery-two-parents",
+      "script": "contact_F15_source_angular_recovery_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -26,8 +27,20 @@
       ]
     },
     {
-      "name": "source-H060-K17-zero90-well30-complete-tangents",
-      "script": "amplitude_zero_well_tangent_4f20805d.py",
+      "name": "source-H060-full90-K41-to-K49",
+      "script": "amplitude_full90_K49_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K25-G5-to-K33-G3-center",
+      "script": "fold_source_K33_from_G5_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -40,16 +53,8 @@
       ]
     },
     {
-      "name": "H150-K25-h010-h060-first-reception",
-      "script": "free_paths_H150_K25_dual_reception_4f20805d.py",
-      "args": [
-        "--out",
-        "{out}"
-      ]
-    },
-    {
-      "name": "fold-source-a90-K25-G5-portable-center",
-      "script": "fold_source_portable_G5_4f20805d.py",
+      "name": "source-H060-well30-K17-to-K41-K49",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -57,20 +62,50 @@
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "245"
+        "--plan",
+        "parameters/amplitude_branch_source_well30_4f20805d.json",
+        "--plan-sha",
+        "76060a6f475fa99a3503b9f0c78a72f93a8b2e03a017d23f846db98df2d963f3",
+        "--levels",
+        "41",
+        "49"
       ]
     },
     {
-      "name": "source-H060-full90-K33-to-K41",
-      "script": "amplitude_full90_K41_4f20805d.py",
+      "name": "source-H060-zero90-K17-to-K41-K49",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_zero90_4f20805d.json",
+        "--plan-sha",
+        "8425f2344a5ee1b22f2e69cb3595637a9c62c1139386e202977ee05f3021ee37",
+        "--levels",
+        "41",
+        "49"
+      ]
+    },
+    {
+      "name": "source-H010-phase5-K17-to-K41-F15",
+      "script": "amplitude_branch_source_levels_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "--plan-sha",
+        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
+        "--levels",
+        "41"
       ]
     }
   ]
