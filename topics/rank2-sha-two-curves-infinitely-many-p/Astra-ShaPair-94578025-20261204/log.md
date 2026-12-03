@@ -79,3 +79,5 @@
 - 2026-12-04（台北）：R29推5b7ed8d5c1878b90d5fffdd226080ebad423e77f。R30根核原Φ/H0的精确H^M、实际Frobenius两行、边界形式Gauss valuation及Laurent域归约；先验证ph_p+pB_M消去，再验证q=p²−1内喷射和全L/π₂^q有理还原。尾界及k=pj+p−1饱和所需p幂逐项核清。21:约38 UTC终端短时502后已恢复，评论继续退避。
 
 - 2026-12-04（台北）：R30推1f3b7dade66e642c7767edde8d75f014005f6eb1。R31根全文审原#55 R26/R32，核实际dyadic CRT、primitive Dirichlet/CM twist、Gauss逆单位、MT全部norm/functional equation及固定分母；只用Bullach–Honnor §2.1基础式，不误用其SL₂满像主定理。亏格一补核两primitive符号角色、−219同一短模型、全部缺Euler单位、绝对边界精确CRT零、两sign轴period及真实p挠点lift独立性。
+
+- 2026-12-04（台北）：R31推fa892bb24c3fd81c6d9affa4ed675932569758d3。R32根复读R6完整G_I标记下降和R12同一paired-basis测度；核χ137χ219(det gσ)与Weil pairing、E3中心二次扭消去，故c准确平方类。两个真实period因子仅在同一有限权比中消掉；再用σ(C)/C∈Zp×和逐Witt系数σ−1满射构造共同V_a，所有wild点/NP及t-角逆半径均保真，未引入tame-full额外假设来证明非消失。

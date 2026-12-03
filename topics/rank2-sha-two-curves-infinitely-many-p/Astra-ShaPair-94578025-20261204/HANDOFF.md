@@ -76,12 +76,6 @@
 
 已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-R20已推 `957cff9529a14548d549c122add8f7f3f48e7274`，R22已推 `7685d8dd1c9da13ed0f7feb1cd8a602fb98c0d5b`。20:36 UTC已以#52 comment 7391510435补发R19/R17/R14微分补/R20/R21/R22六项SHA。20:32–20:39终端502期间继续审证，恢复后补交。
-
-私库20:约18 UTC实际pull，20:24 UTC核读 `030de1de9f0e79dccda7a5f5913c495c7b656e0b`，根README差异空。
-
-R21已推 `8c136ae8cbbd68e501aa720f491013150ab8c936`；R22仍为原矩阵局部结构结论。
-
 21:12 UTC私库实际pull并核根差异空：`808df540405ae33ad5287a91c497cf99e5086c7d`。R24/R25在#52 comment7392455977登记。
 
 R26已推 `950f2ff324800f0d107f2d7799bfdfe8e8d3720d`，R27已推 `2e68c6d596fba483a0a473a071cae0542637e935`，#52 comment7392854146已登记。R28证明两条真中央行的全部大两列外积非零及固定Gaussian相位的消去上界；仍无无穷素数非消失。
@@ -92,4 +86,6 @@ R29已推 `5b7ed8d5c1878b90d5fffdd226080ebad423e77f`。R30给同一径向正则�
 
 R30已推 `1f3b7dade66e642c7767edde8d75f014005f6eb1`。R31完整原Hall↔MT及单一X₀(32)绝对类；该类非零推出一原usual主部为零，∞p非零仍缺。
 
-规则差异核验后的实际 pull 主线提交：`395d10a102bcaf7f7f957fffd7255e24969a8250`（根与题面无变化）。
+R31已推 `fa892bb24c3fd81c6d9affa4ed675932569758d3`。R32准确c平方类与Witt-Frobenius共同单位分解，使R6同一map在密度1/4普通族上全wild分支、原端点、NP及角逆半径无消取min；未证明原端点∞非零。
+
+规则差异核验后的实际 pull 主线提交：`b4092f0b93b6aa1dbd76f7d88d33faa5129a1cc0`（根与题面无变化）。
