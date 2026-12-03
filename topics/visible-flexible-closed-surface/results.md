@@ -89,3 +89,5 @@
 - [R9036：全活动深域自由加密的完整固定度量数值族](results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)：原1152微层/59窗/H全域实际XYZ改形；整深≤8.166582e−15，整个闭族≤6.00171258471e−12，全时reach/D≥.1022155140、材料/D≥.100603554、δE>0；五时full网格约3.15MB，run47168737766及工件15758605251已success，四NPZ/五mesh逐字复现，按README数值标准完成。
 
 - [R9037：厚闭球上的镜射真倾盘与材料弦放大](results/R9037-reflected-tilted-disks-in-a-thick-exact-common-metric-sphere.md)：每个c<4/5有单一精确g闭族、全时reach>.1D、δE>0及δmat/D>c|sinΘ|；Θ非零但无定量下界，未冒称5%或20%。
+
+- [R9038：第二个固定倾角度量有严格误差底](results/R9038-a-rigorous-error-floor-for-the-second-prescribed-angle-trial.md)：R1289端点弦不等式的容差版本给实际.148rad平滑试验 ε≥258489477457/30476841375000>.0084815；仅排该另一固定g，不影响R9036数值完成。
