@@ -43,3 +43,7 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 临界值的长度可改为生成元数
 
 [R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md) 把 $B_p=H_f^1(\mathbf Q(i),(\mathbf Q_{p^2}/\mathbf Z_{p^2})(\psi^p))$ 的全部 Smith 因子识别为原临界矩阵的因子。特别 $\dim_{\mathbf F_{p^2}}B_p/pB_p=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_{137}/\mathbf Q)$。故可允许 $v_p(c_p^+)>2$，只需在无穷惰性素数上证明 $B_p$ 恰有两个生成元。这等价原群为零，比只求原群有限强。该新描述尚未给跨素数上界；原曲线较高 $p^n$ 层不能由这个剩余特征相同的高权群直接替代。
+
+## 直接针对有限性的有限高权证书
+
+[R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md) 保留原 weight-one 分支，令 k_B=1+(p²−1)p^(B−1)，在该同一有限 Bloch–Kato 群 G_B 上取 $t_{p,B}=\operatorname{length}G_B[p^B]-\operatorname{length}G_B[p^{B-1}]$。固定 p 的原整个通常 Ш 有限当且仅当某 B 有 t_(p,B)=2；原群可以非零，成功后可完整恢复其不变因子。故此路线尚欠的准确命题是对任意 X，存在惰性 p>X 和某个有限 B，使 t_(p,B)=2。也可换成高权矩阵某个阶数少二的子式估值<B。此处无需统一 B，也无需所选二阶解析导数非零；它消除了前述强单位条件，但尚没有给出对无穷 p 的上界。

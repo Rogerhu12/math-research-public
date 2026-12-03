@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1088（已证明）**：[有限高权截断检测有限性并恢复原整个 usual 群](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)。同一 k_B 的 G_B[p^B] 与 G_B[p^(B−1)] 长度差为原余秩加仍未截完的有限因子数；某 B 时恰2 ⇔ 原 Ш[p∞] 有限。成功后删去两个顶层长度，逐一恢复原有限 p 群；另给阶数少二的真实高权子式估值<B 的等价存在证书。允许原有限群非零，亦不要求原解析二阶导数非零；未证明无穷素数上的成功精度。
+
 - **R1087（已证明）**：[weight-p Bloch–Kato 群的全部 Smith 因子](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)。逐 p^n 的有限 Poitou–Tate 对偶保留全局 H²，给该有限群的每个不变因子；非单位因子个数等于原 usual Sel_p 维数。恰两个因子即付原 Ш[p∞]=0，允许临界值估值大于2。SV 的 dual exponential 非单位 Euler 因子与原 primitive 整导数分开处理；BK 局部维数直接证明。未证明无穷 p 上生成元数恰2，也不把高阶因子当原 Ш。
 
 - **R1086（已证明）**：[全部惰性素数上的共同中央平方根首位](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md)。完整重标度周期与任意有限 Hecke 滤子给所有权重的首位生成式；Waldspurger 平方比迫使其二次多项式为同一个平方乘 j²。原真实两共振在全部充分大 p≡3 mod4 不相消，v(H)=2 ⇔ v(R_(p+1))=1 ⇔ v(R_(2p+2))=1，失败则 v(H)≥4。全部无进位高权读数同源；Greenberg 只给最终非零，频率仍欠。

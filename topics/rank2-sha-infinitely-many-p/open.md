@@ -178,3 +178,7 @@ mid j$，$R_{j(p+1)}$ 恰一位整除与原 $R_{p+1}$ 等价，不能靠增添�
 ### R1087 后的生成元条件（2026-12-04）
 
 [R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md) 允许用 $B_p=H_f^1(\mathbf Q(i),(\mathbf Q_{p^2}/\mathbf Z_{p^2})(\psi^p))$ 的生成元数代替单个临界值的最小估值：$\dim_{\mathbf F_{p^2}}B_p/pB_p=2$ 等价原 $\Sha(E_{137}/\mathbf Q)[p^\infty]=0$。这比只求原群有限强；未证明在无穷素数成立。后续可尝试非标量 Fitting 理想或原 weight-one 分支的逐层余秩，不能把 weight-p 高阶 Smith 因子直接视作原 usual 群的高阶因子。
+
+### R1088 的有限性精确条件（2026-12-04）
+
+[R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md) 对每个惰性 p、每个 B≥1，取同一权 k_B=1+(p²−1)p^(B−1) 的有限 BK 群 G_B，并定义 $t_{p,B}=\operatorname{length}G_B[p^B]-\operatorname{length}G_B[p^{B-1}]$。原整个 usual Ш[p∞] 有限当且仅当某 B 满足 t_(p,B)=2；届时可逐个恢复原有限群。这是主目标的精确弱条件，当前需证明任意 X 以上有 p 及有限 B 使该等式成立，或使原真实高权矩阵某个阶数少二的子式估值<B。B 可依赖 p，不需要统一。两项长度必须来自同一 G_B，不能混用不同高权。
