@@ -1,0 +1,53 @@
+{
+  "identity": "Check exact mixed double-normal separation for the three physical wider grafts",
+  "kind": "first-exact-wider-mixed-bottleneck-transfer",
+  "source_script": "scripts/torsion_helix_exact_wider_mixed_bottleneck_transfer.py",
+  "source_git_blob": "8c9b2160813ca455babae59983154992eece3238",
+  "dependency_blobs": {
+    "scripts/torsion_helix_near_minimum_acceleration_wide_shoulder.py": "937801ef37827af769e4bd28a66c8dc3250ae4d7"
+  },
+  "artifacts": {
+    "local": {
+      "run": 46964156517,
+      "job": 143760226452,
+      "artifact": 15650830881,
+      "bytes": 7399,
+      "sha256": "02f1da19855ae596178f5e541a0a76b06f152f5eac6ebc2cf7053203739b8956",
+      "summary_sha256": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "wide": {
+      "run": 46996961065,
+      "job": 143878863654,
+      "artifact": 15667623154,
+      "bytes": 1109660,
+      "sha256": "85181c36db84f873ddae392ceabb7b9c2ebcb001b6412f945aec050104f08d71",
+      "summary_sha256": "517004079aee15755037173ae70ce08dd0bf201e58ca57f0bf62c594d27c6c0e"
+    }
+  },
+  "input_sha256": {
+    "local": "036b25bb2157eba739bedc2d528cc5170d68a43de247a645a550f6e0838537ff",
+    "graft": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
+    "wide": "517004079aee15755037173ae70ce08dd0bf201e58ca57f0bf62c594d27c6c0e"
+  },
+  "argv": [
+    "--local",
+    "received/local.json",
+    "--graft",
+    "received/graft.json",
+    "--wide",
+    "received/wide.json",
+    "--new-source",
+    "topics/visible-flex-new-mechanism/scripts/torsion_helix_near_minimum_acceleration_wide_shoulder.py",
+    "--output",
+    "result"
+  ],
+  "scope": "Pure fractions on three received summaries. Prove the projection and mixed double-normal separation for the original 0.06 quintic and flat profiles and the 0.11 convolution profile. No root shooting, new sampling, or whole-surface reach claim."
+}
