@@ -373,3 +373,9 @@
 
 [完整真图定理](results/free-ruling-heights-and-material-foliations-inside-the-proved-closed-torus.md)0b32已root全文核：|z|<.045、内带零与真外rim二jet匹配给整个闭C²嵌入/同拓扑，双改点距离<2.05、改点到旧外域<1.965均保D≤2.194512728606014。真实形变化Y+vN+ψB以1+ψ_t>0和全高界控制；有限flat模态的绝对系数守卫对整个空间成立。全时leaf Q与AC只需存下的实际位置二jet，曲率约束是同一点真实Hessian的2×2矩阵区间。实际浮点frame不得代真Frenet证，全局reach仍另需。
 
+
+
+### 实际全κ/Codazzi静态输入仍未闭（2026-12-03）
+
+[官返完整记录](notes/2026-12-03-actual-nonfourier-static-cap-does-not-close.md)：397982首run46993792525两fit后的同系数精化Gauss max1.3159865、RMS.221058、极位置spread.876349；真实XYZ Gram数组末16020.0495，实际法弦样本1.68464e−6、材比.24689。三个完整NPZ均留，不能用指定二形或frame法向作真实位置证。下一真正不同输入采用新κ≥.30腰+已证非线性负肩+mixed环/完整正盘。
+
