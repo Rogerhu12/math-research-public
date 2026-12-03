@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "kind": "explicit_native_phase_predictor_continuation",
+  "parent_run_id": "46962845495",
+  "parent_segment_sha256": "9efb6a7502574948162ef5e017e8d4351a43fce6b5a50003536beaba3e35df14",
+  "parent_journal": "out/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_checkpoint.json",
+  "parent_journal_sha256": "0811275e13aef8a85a42110d9bc363e413d893031708e2f18674cf312443a664",
+  "prior_accepted": 6,
+  "prior_last_entry_sha256": "5842a840db77dcce67fcbd93654b339a0abbfb55ec8d4a916f7a7d8dc7ba6fed",
+  "prior_last_state_sha256": "8d9092aa74331659ce6559bbbe8f2d5a13afa48e5bfdb7e20e36369321b34a47",
+  "old_source": "f92840498a5bd4726cc983abe683612c1039e204",
+  "new_source": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+  "old_fingerprint": "6e163ce82b4572602d3022f6b7398132a02be2f53a56a042e012104665affd97",
+  "new_fingerprint": "eb03a1bda6fe3b11bca119266908d340808475ab72ca1942c47d259fcb9eb3cd",
+  "changed_script_sha256": {
+    "scripts/amplitude_native_cycle_c813950b.py": {
+      "before": "e979fda958a98490efba6d4d0b61f8963b3895662d0610725b341745cd120bb6",
+      "after": "0488b278247e85338410697a6748c5bdcd5b43df49a2337b37af330a4ffea579"
+    },
+    "scripts/amplitude_phase_migration_c813950b.py": {
+      "before": null,
+      "after": "c188c07fea0b4b77c07e0f0783463a9193380ae2a62feb2079c232ebab0208cb"
+    },
+    "scripts/amplitude_phase_predictor_c813950b.py": {
+      "before": null,
+      "after": "a26b9b72dc8a56bd0e267d70c0c76afb3092c60e20a409844e8aca9228ea6638"
+    }
+  },
+  "original_grid": {
+    "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+    "peak_rule_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+    "positive_axis_sha256": {
+      "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+      "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+      "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+      "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+      "cap_q": "d5749e944e28b01342f93a943fa869bbbf079f4a2e5573a9b6e46de45a7ac5cb",
+      "cap_wq": "0851228ba198998bca2709b1259089c06e4861cf487c1d67ae888fbd5b6aea71"
+    },
+    "peak_axis_sha256": {
+      "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+      "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+      "cap_q": "f1e97f62bd2b382939d438be51fc6f8dc9b22313e3540c14bc4bdecf71e4fb17"
+    },
+    "rule": {
+      "angular_rule": "cell_gauss",
+      "angular_cells": 64,
+      "angular_order": 4,
+      "radial_common_n": 48,
+      "peak_n_angle": 512,
+      "radial_order": 4,
+      "peak_angular_rule": "uniform"
+    },
+    "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+  },
+  "phase_predictor": {
+    "method": "native_open_ray_phase_tangent",
+    "cross_segment": "refresh",
+    "radius_factor": 3.0,
+    "tangent_eigenvalue_floor": 1e-08,
+    "selection": "original-grid energy and KKT dual Pareto improvement"
+  }
+}

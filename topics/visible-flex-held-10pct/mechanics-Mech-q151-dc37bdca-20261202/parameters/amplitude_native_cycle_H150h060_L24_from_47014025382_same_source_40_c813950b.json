@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-native-cycle-H150-h060-L24-from-47014025382-same-source-40",
+  "source_ref": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+  "case_id": "H150-h060",
+  "level": "P-F24-L24x32",
+  "step_deg": 7.5,
+  "options": {
+    "min_step": 0.46875,
+    "peak_search": false,
+    "phase_tangent": "refresh",
+    "strict_zero_alias": true
+  },
+  "max_new_steps_per_segment": 40,
+  "resume_run_id": "47014025382",
+  "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_c813950b.json",
+  "strict_zero_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_strict_c813950b.json",
+  "strict_epoch_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_b81f247f_strict_epoch_c813950b.json",
+  "strict_epoch_qa_sha256": "e5228f048ce155cafc6d42938b3d789d2c3475fb345cba868481ab3a33c80049",
+  "grid_donor": "results/amplitude_c813950b/native_cap_parameters_0fc_c813950b.json",
+  "grid_donor_sha256": "248218a66b2d0d33c771b4e83b6ce599d7018abfd5d47cb6fdecdde1e19388bf",
+  "parent_artifact_id": 15681400975,
+  "parent_artifact_sha256": "b4ee735dc38f2aab056879441fdf58fa2243dcb2bc68dc01e715710199830257",
+  "parent_fingerprint": "9c058b899f1a52fe82de4094902a04e03bd40184f3075cf20a91fd76fa4b94bc",
+  "parent_artifact_verification": {
+    "action_service_zip_sha256": "b4ee735dc38f2aab056879441fdf58fa2243dcb2bc68dc01e715710199830257",
+    "parent_publisher_receipt": "results/amplitude_c813950b/runs/47014025382/serial-H150-h060-P-F24-L24x32-47014025382/run.json",
+    "parent_segment_sha256": "b9ad0a1abf831ba01e7547648a93657e02f38206281edbc576beb82662c76d64",
+    "sealed_members_verified_on_parent_worker": 47,
+    "local_second_zip_read_performed": false,
+    "local_sealed_members_verified": 0,
+    "local_accepted_coefficient_arrays_reopened": 0,
+    "archived_last_accepted_state_sha256": "40ce7666e3df071cb89631dce6defba1d189e01e51cfeb9cf040e8c55a20f9f5",
+    "prior_last_entry_sha256": "9c2eeb2bda869313b958133000697f04e83a4a8dc772f5403e10e7a9a19b4c5f",
+    "original_grid": {
+      "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+      "peak_rule_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+      "positive_axis_sha256": {
+        "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+        "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+        "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+        "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+        "cap_q": "d5749e944e28b01342f93a943fa869bbbf079f4a2e5573a9b6e46de45a7ac5cb",
+        "cap_wq": "0851228ba198998bca2709b1259089c06e4861cf487c1d67ae888fbd5b6aea71"
+      },
+      "peak_axis_sha256": {
+        "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+        "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+        "cap_q": "f1e97f62bd2b382939d438be51fc6f8dc9b22313e3540c14bc4bdecf71e4fb17"
+      },
+      "rule": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512,
+        "radial_order": 4,
+        "peak_angular_rule": "uniform"
+      },
+      "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+    },
+    "inherited_historical_migration_sha256": "0c94dba619aed547f552227cff01840658fa57427be2a096d136f219d989ca8f",
+    "successor_requires_all_artifact_members_sha256_before_equilibrium": true
+  },
+  "scope": "Resume immediately after the eighteen accepted native equilibria on the same sealed numerical source. Count at most 40 new accepted complete steps in the segment, with the same 15000-second boundary check, angle schedule, original quadrature, and stability rules."
+}

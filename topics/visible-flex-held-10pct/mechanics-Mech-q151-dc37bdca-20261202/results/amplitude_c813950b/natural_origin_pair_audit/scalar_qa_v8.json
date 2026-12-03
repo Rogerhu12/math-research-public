@@ -1,0 +1,83 @@
+{
+  "schema": "q151.natural_origin.scalar_qa.v1",
+  "status": "passed",
+  "software_runtime": "JavaScript V8 isolated runtime, checked the actually published UTF-8 and scalar receipt identities. Python verification entrypoint provided separately; no local interpreter execution of that new script is claimed here.",
+  "test_timestamp_utc": "2026-12-03 03:49:39 UTC",
+  "readback_commit": "74f6ca48a624ee529cbe0ec903d6521a7977093d",
+  "data_commit": "f5270438da092eb69ec2e93de0881440eaa45400",
+  "natural_origin_records": 12,
+  "accepted_coefficient_native_polish_readback_and_sealed_inventory_hashes": 12,
+  "positive_reference_displacement_witnesses": 12,
+  "zero_native_Newton_histories": 12,
+  "raw_nonzero_energy_and_torque_records": 12,
+  "pairs": 6,
+  "nonzero_C_equal_relative_pairs": 6,
+  "relative_U_torque_numerically_small_denominator_entries": 12,
+  "U_torque_pairs_without_common_integration_grid": 1,
+  "usual_near_zero_grid_eligible_pairs": 5,
+  "mathematical_zero_reference_count": 12,
+  "edge_cases": [
+    {
+      "coarse": 0,
+      "fine": 0,
+      "floor": 1e-12,
+      "expected": "both_raw_zero_relative_undefined",
+      "raw_relative": null
+    },
+    {
+      "coarse": 1e-20,
+      "fine": 2e-20,
+      "floor": 1e-12,
+      "expected": "near_zero",
+      "raw_relative": null
+    },
+    {
+      "coarse": 4,
+      "fine": 4,
+      "floor": 1e-12,
+      "expected": "finite_relative",
+      "raw_relative": 0
+    },
+    {
+      "coarse": 2,
+      "fine": 1,
+      "floor": 1e-12,
+      "expected": "finite_relative",
+      "raw_relative": 1
+    }
+  ],
+  "published_file_integrity": {
+    "scripts/check_amplitude_natural_origin_c813950b.py": {
+      "blob": "9a8af5076d634b4ff1a658de84e2025c82f0fad3",
+      "sha256": "bf000d26319fccc067fda754c8d9e50d9bf989ecee84ee6145c34973a215196f",
+      "bytes": 6853
+    },
+    "results/amplitude_c813950b/natural_origin_pair_audit/sources.json": {
+      "blob": "99c734427e25881ad43a414f2128ac5c08b0679d",
+      "sha256": "b9aabd350d941f22d2a188ed090eb742a5f432067e33a022706f94b08ac6dc5c",
+      "bytes": 28903
+    },
+    "results/amplitude_c813950b/natural_origin_pair_audit/states.csv": {
+      "blob": "31d05e0b2b215680b8b4a6c4e0e6f8bed47a6d22",
+      "sha256": "70edc0f15f59d652c819acc4032b2f2ad44fff9df58319135c9214a66ef412e4",
+      "bytes": 8026
+    },
+    "results/amplitude_c813950b/natural_origin_pair_audit/pairs.csv": {
+      "blob": "794ffcac0d38cbc5d25d347931a1172a6bb895eb",
+      "sha256": "c070e609760a7ef61dd792d939233c08b463e9d4f331e0cd6acd38b9c6688ce0",
+      "bytes": 4601
+    },
+    "notes/AMPLITUDE_NATURAL_ORIGIN_c813950b.md": {
+      "blob": "b4fe44e6fdf9a63b3f886ed601a703f74ca6b5af",
+      "sha256": "fdfad98f504c04c28041fd4ad5864eff68acd7100bc606905e5086af3e5fd299",
+      "bytes": 3612
+    },
+    "results/amplitude_c813950b/qa/official_h010_alpha45_60_python_readback_20261203.json": {
+      "blob": "279a4d87f6acc4527380c42ef8511766251cac84",
+      "sha256": "a1fcf309290896f08272433fd561df5b7ebe87731829f4e59e59c046953c8abd",
+      "bytes": 3007
+    }
+  },
+  "new_equilibria": 0,
+  "coefficient_arrays_opened": 0
+}

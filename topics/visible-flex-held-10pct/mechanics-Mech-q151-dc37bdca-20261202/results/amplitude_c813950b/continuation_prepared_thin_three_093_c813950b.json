@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 03:51:23 UTC",
+  "prepared_commit": "ba945c4b7f9e13f7fd6e33f1b20d8e1a6742a9d4",
+  "requests": [
+    {
+      "request_id": "c813950b-native-cycle-H150-h010-L12-from-46962832362-phase-093",
+      "request_blob": "4a29aeab5955a39ce77fb987acf3a0be10a5e721",
+      "request_sha256": "dbd6337038b4d290e63a07189fb5140cd3b42756d8d598e8508f68ce90a8ae85",
+      "migration_sha256": "566c9a5385ac8589862dd78628b052c9229361088f23635a2ce253264f86055a",
+      "source_ref": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+      "resume_run_id": "46962832362",
+      "parent_artifact_id": 15681534921,
+      "parent_artifact_sha256": "45bfaf446567d2ec2fb60683336181fc485f628055786c8e813fd9a712861fb3",
+      "parent_segment_sha256": "bd0c7c63f5b156b1aa9d04ede2913443276f4f9117a86ba9f98c95a6ab88477c",
+      "local_second_zip_read_performed": false,
+      "status": "prepared_no_physical_successor_result"
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h020-L12-from-46962842766-phase-093",
+      "request_blob": "c8235d96529508119c2fc66deb2987bdabf91ac5",
+      "request_sha256": "e74628a60b8fd2422edbf6b1b1d672c7ecf3506bad36ebd8fd11e473cfd8bf4c",
+      "migration_sha256": "fcb98b6e484671ae0114c5f467933da7bc133212ccea71fa19edaf2ad1f967a4",
+      "source_ref": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+      "resume_run_id": "46962842766",
+      "parent_artifact_id": 15682972834,
+      "parent_artifact_sha256": "a28d9afc0ed2232aa8eac6a17b20edd904dea70612b2e0796f0251945f1a60eb",
+      "parent_segment_sha256": "f767bf78739892b51a07e6d133f66fa1dad5713aae277bc8a6210dd61f46df17",
+      "local_second_zip_read_performed": false,
+      "status": "prepared_no_physical_successor_result"
+    },
+    {
+      "request_id": "c813950b-native-cycle-H150-h020-L24-from-46962845495-phase-093",
+      "request_blob": "88912fbb8878d6b8506edeca0bc3c4f426b14314",
+      "request_sha256": "852048c70922e853757cc3baf13f2063ecec22374be8b559b8b2923b5fb1570c",
+      "migration_sha256": "eb17c09172897b4089ee82df59b62f15f81062daf7109177ffffc6d2abe1c16c",
+      "source_ref": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
+      "resume_run_id": "46962845495",
+      "parent_artifact_id": 15682911185,
+      "parent_artifact_sha256": "fa9e6b8a1b1169a4e7d0a5b1bc0e4c02bba18a666d918555f451df6247420a1a",
+      "parent_segment_sha256": "9efb6a7502574948162ef5e017e8d4351a43fce6b5a50003536beaba3e35df14",
+      "local_second_zip_read_performed": false,
+      "status": "prepared_no_physical_successor_result"
+    }
+  ],
+  "unchanged_requirements": "The accepted predecessor chain, original material axes, native stationary and true-Hessian checks, strict C>=0 rule and 15000-second complete-step boundary remain required. The changed frozen predictor is explicit in each migration.",
+  "execution_budget": "These three thin-case successors retain the default ten new accepted steps. The two prepared 40-step medium-thickness requests are not activated by this record.",
+  "transport_context": "Execution environment unavailable; README section 8 small UTF-8 fallback. These API observations are not git pulls."
+}

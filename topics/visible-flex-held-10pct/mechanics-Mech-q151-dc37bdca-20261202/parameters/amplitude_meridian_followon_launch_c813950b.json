@@ -1,0 +1,50 @@
+{
+  "schema": "q151-meridian-followon-launch-v1",
+  "source_run": 47002812056,
+  "numerical_source": "9bc4d82db553c93274156575666e5c6d2ba4300a",
+  "parameters_sha256": "6b56b802ad99804fc1ec85cddb2c8c00f0dbc71ce30efc6675118bade59f7bca",
+  "regional_receipt_sha256": "091ed5b0999eba461dc54eb43bf8f211dad5a51d9679703dd3edbf3a9d23fcbc",
+  "regional_run": 47021935977,
+  "regional_G6_receipt_sha256": "80c9ce276adaead926399f9eb0006419ffc5623a6945faded25b354454f89ea1",
+  "regional_G4_path": "results/amplitude_c813950b/runs/47021935977/local16-regional-readback-H150-h060-a30-zero/local16_regional_change_c813950b.json",
+  "regional_G6_path": "results/amplitude_c813950b/runs/47021935977/local16-regional-readback-H150-h060-a30-zero/local16_regional_change_G6_c813950b.json",
+  "matched_90_percent_span_indices": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40
+  ],
+  "pointwise_absolute_change_coverage": {
+    "G4": [
+      0.94177239775998,
+      0.9510014087501947,
+      0.9500141293492245
+    ],
+    "G6": [
+      0.9417711438562543,
+      0.9509997887791253,
+      0.9500111445101467
+    ],
+    "channels": [
+      "Um",
+      "Ub",
+      "U"
+    ]
+  },
+  "selection": "Refine every one of 18 consecutive source spans in |t| <= 0.1875, including both source and destination peak spans. All 15598 destination coefficients and the two cubic polar supports are free apart from the same eight fixed-section controls. Positive energy, KKT, inertia, peak and spatial criteria use the 12142/15598 N192 comparison.",
+  "workflow_sha256": "10362781fbaa876b8d425d49ca3bc5876f1c7286fe7f30e50c6e5224c94bdfdf"
+}
