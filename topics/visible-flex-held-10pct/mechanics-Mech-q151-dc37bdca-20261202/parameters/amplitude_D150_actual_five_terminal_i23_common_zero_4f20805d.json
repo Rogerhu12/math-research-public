@@ -1,0 +1,93 @@
+{
+  "case_label": "D150_h060",
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "positive_path_plan": "parameters/amplitude_D150_actual_secant_i3_to_i23_a0_a30_a45_4f20805d.json",
+  "positive_path_plan_sha256": "a5954f4c1db312fc9d6fc3c84b4fcefa5a83b28858cdf1b4f8a6b7e4b6904eaf",
+  "common": {
+    "summary_sha256": "d5b27a5df5f21113cc416c8be3d532239b6755227e16d13492b008ab96f79db2",
+    "point_sha256": "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0",
+    "cursor_sha256": "6800a97e23d2faee8627366012c6ee6a2561432cc2d480e889e937489dcd774e",
+    "accumulator_sha256": "d0347d7b90f25ef46d0a06de1afc8ff4d2a063e131e0f02b6fce1dc428b0c7f1"
+  },
+  "operators": {
+    "scripts/amplitude_original48_actual_i23_to_zero_4f20805d.py": "fa17f7a256527c5cb86231c9b89f5ba4fa2c498b6a24a7048325b4f49fa8ba75",
+    "scripts/amplitude_original48_common_zero_field_4f20805d.py": "514fad660f4fe43112cb3415c731e60e4ab10045abddf75f5d0c47fa687d939f",
+    "scripts/amplitude_stepwise_positive_fixed_curves_4f20805d.py": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "scripts/amplitude_H060_five_actual_i23_to_zero_4f20805d.py": "a7e2accf2fb6f0b3e08f7c105ecd076e4d3097c3a74b958f61e1039aff2dc3e6",
+    "scripts/amplitude_H060_fixed_zero_meeting_fields_4f20805d.py": "eebdc454fb5c73fb064048363d4a4dfa01e307e02680d92eb4b3e73f591ff6b2",
+    "scripts/amplitude_H060_phase45_actual_active_correction_4f20805d.py": "303fbc8872acc7528b77d373c9875143ea102cbbe737b0fb517a8ae77798c815",
+    "scripts/amplitude_multithickness_source_corrector_4f20805d.py": "7a9fe60e0c1b90b9495324a4910508e5b3b1a685ed32b8738757ccf4dc5e26c8",
+    "scripts/amplitude_multithickness_fixed_path_inputs_4f20805d.py": "57cb2e69727e11ddaf151e58d3eb8b4da220b660eacdb87dbb827a007b205e8f",
+    "scripts/amplitude_multithickness_source_geometry_4f20805d.py": "46b072cd95c1ec1ef1294e702757cdcd4e00cdec10bb73ce0775f244a2089990",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e"
+  },
+  "incoming": {
+    "D150_h060-a0-i23": {
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "manifest_sha256": "00ba12c9003bd1fb46490b69b9bc6e31fdd57c2a55ecb7f3bb6522a35f121fdb",
+      "document": "points/D150_h060-a0-i23/point_result.json",
+      "document_sha256": "ad57a05a577cc368f5f18b2a8733bbf14cad1d0cdc37b10f77b65bdee1cde40c",
+      "field": {
+        "member": "points/D150_h060-a0-i23/states/b6ece91c87d4ba9064c493812c7a422a517e992ee43a4e25541e6ba94d9ab7cf.npz",
+        "x_sha256": "b6ece91c87d4ba9064c493812c7a422a517e992ee43a4e25541e6ba94d9ab7cf",
+        "npz_sha256": "c98ac30cab8bf3482ec601cd22bb3044612180adacff745a868ee457a0361ab6",
+        "iteration": 30
+      }
+    },
+    "D150_h060-a30-i23": {
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "manifest_sha256": "00ba12c9003bd1fb46490b69b9bc6e31fdd57c2a55ecb7f3bb6522a35f121fdb",
+      "document": "points/D150_h060-a30-i23/point_result.json",
+      "document_sha256": "a7cdeb65c430958c18d15659a99f86f6605b025a6fa910b339cfe3277842bc94",
+      "field": {
+        "member": "points/D150_h060-a30-i23/states/572f58b2941a6cd3cfac86015504fce4c12b4a00b191e3ac49f9909444d2a269.npz",
+        "x_sha256": "572f58b2941a6cd3cfac86015504fce4c12b4a00b191e3ac49f9909444d2a269",
+        "npz_sha256": "e291a59cdafdb2f8ea061d29c5b56a2ff2f2fe16667979216c507c44cba0ff7a",
+        "iteration": 32
+      }
+    },
+    "D150_h060-a45-i23": {
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a0-a30-a45/15776630708/cc1e13e7895688ce872d29232113e8d2342bb23788e2006392dbfb887db7947a",
+      "manifest_sha256": "00ba12c9003bd1fb46490b69b9bc6e31fdd57c2a55ecb7f3bb6522a35f121fdb",
+      "document": "points/D150_h060-a45-i23/point_result.json",
+      "document_sha256": "3d0e80ea57bdabd21bee515bda911a93d8c9d21aa2048f9b95323e5136c0a1a9",
+      "field": {
+        "member": "points/D150_h060-a45-i23/states/6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76.npz",
+        "x_sha256": "6cb092ae37b7a26f7168a9d0d40fea72560838f3bdc6ed7609eabc904774be76",
+        "npz_sha256": "997f9bf7260530d61c20d3acf09d92d256626a4f9f4d137c7cde4af60b3b2501",
+        "iteration": 28
+      }
+    },
+    "D150_h060-a60-i23": {
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "manifest_sha256": "f29afe2dff9baa195d69390ca91eb1ce994f72224d4730dba5571501b2424187",
+      "document": "points/D150_h060-a60-i23/point_result.json",
+      "document_sha256": "edb875c73267227dd98574f4b74951457f66efd9bd2c1a67ae8878f65abb885a",
+      "field": {
+        "member": "points/D150_h060-a60-i23/states/3279e7af6a8a4f339de59ee8774969139fadfba249b1b49cd8662f317eb3e7c9.npz",
+        "x_sha256": "3279e7af6a8a4f339de59ee8774969139fadfba249b1b49cd8662f317eb3e7c9",
+        "npz_sha256": "deb612b26aff416a1b3c966c8329836639c96b7dd3f95ef92243158791ebb899",
+        "iteration": 32
+      }
+    },
+    "D150_h060-a90-i23": {
+      "producer": "47170403207/1/D150-L2-actual-positive-i4-to23-a60-a90/15778940489/5aac4f31910cfab4b4d9d6bb5c10c8d1451025b55a6f282901ea8294a0c847ce",
+      "manifest_sha256": "f29afe2dff9baa195d69390ca91eb1ce994f72224d4730dba5571501b2424187",
+      "document": "points/D150_h060-a90-i23/point_result.json",
+      "document_sha256": "7ade45cbc96cd62bb8e8338b968887f13f1cd37b1f3a2b2e1133f3012a2d58f9",
+      "field": {
+        "member": "points/D150_h060-a90-i23/states/316df8520d8cd2e89690d2d050443c4c042187049d9a0ba9fdc3fc906ad9b908.npz",
+        "x_sha256": "316df8520d8cd2e89690d2d050443c4c042187049d9a0ba9fdc3fc906ad9b908",
+        "npz_sha256": "ea9ad9cc1d3d514de161a0b138c77bb02c52408225c81170dd9bf9e89974d328",
+        "iteration": 31
+      }
+    }
+  },
+  "relative_to_magnitude_of_incoming_registered_step": 0.02
+}
