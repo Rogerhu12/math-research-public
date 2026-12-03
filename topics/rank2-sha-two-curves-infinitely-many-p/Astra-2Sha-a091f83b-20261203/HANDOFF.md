@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R18 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R19 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -29,7 +29,9 @@
 
 R7–R13（各完整提交见 results.md）已把真实分点包化为固定 H/W 的加权对数迹、固定第二类核 Q、两次互反后的原标记有限推前，并在原曲线上证明整算子 T=D^p/p、S=(T^p−D)/p 的精确降阶。R9 的真实二步路径给固定实二次单位，但原完整一层 Selmer 均可升举。所有原聚合值的无穷非消失及原点积分常数仍未控制。R14（2afe64a6f1f0837428e6f004f16ec44a98e93146）完整构造特征零固定函数F_a：每个原标记的全残数多项式、全原点纤维正则性及乘法迹本征条件唯一确定；其模p值正是原Cartier多项式，未丢掉全纯项。R15（7960e1df21d0e7d29a209c14bd70c368be4cdca6）将原Mellin二、三首位精确写为J^s Dnat^(p−1)F_s(e)，以低阶真消失消去竖直歧义；展开只到3p−1或4p−1的特定导数组合，不是完整p²-jet。R16（05d0ab56bb5fb8209d1620b80694aff12c076243）在p完全分裂于Q(i,√30003)的密度1/4集合，证明原两MW各两基点的四个真反圆分混合高度在Qbar上线性独立；完整核对局部CG对称、校正代数对数与固定半阿贝尔AST。它不证明高度行列式非零或通常Selmer上界。R17（ceeab22f64d731f11546d9f732c84b9f3a89e42f）完整证明两原Robert单位互评U=ε^(−15360)，由固定两原除子得到C_ab(Z)=R_30003(Z+C)^4及全阶F_s加权传播；primitive混合x^(−1)读数对全部好惰p非零，但不能据此推原两log²/log³行非零。总和的无穷素非消失仍未付。
 
-R18（results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md）构造p≡1 mod4且(137/p)=(219/p)=−1的密度1/8集合上的真正三尖点CM家族和balanced对角类，其调节子平方为单位乘原F_219的逆变量支与F_137。已完整付2处c₁=2测试、四Katz角色、变化Gauss/导子因子及周期相对比较。全坏迫其原点阶≥4；尚无无穷p上的阶≤3。此素数集与R16的全分裂集合不同。
+R18（0ada922f3003c790832aaf7196772cb43642be34）构造p≡1 mod4且(137/p)=(219/p)=−1的密度1/8集合上的真正三尖点CM家族和balanced对角类，其调节子平方为单位乘原F_219的逆变量支与F_137。已完整付2处c₁=2测试、四Katz角色、变化Gauss/导子因子及周期相对比较。全坏迫其原点阶≥4；尚无无穷p上的阶≤3。此素数集与R16的全分裂集合不同。
+
+R19（results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md）给同一权一D4形式的第二真CM家族，整条四维分量为Ind_{k′}Q(V137⊗Θ⁻)，f-dominant局部条件正好是通常普通条件。完整核Nekovář2006任意Zp扩张的五条件/符号、1993 universal norm与de Rham比较、Besser同全局对数比较；R16四高度使原四点的Qbar系数组合无非零一阶升举、Bockstein秩≥2。未扩张成一般Qp系数的断言或Sha上界。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -40,13 +42,13 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 共同固定函数 $G=G_{137}+(1+i)G_{219}$ 的系数在惰素精确读两原值估价之最小值；固定三位级数的全素扩展已见 R4。不能把固定函数非零、不同支撑或任意系数非零替代被指定的第 $p-1$ 位。
 
-源 R1082 的权 $p$ 临界值 $c_p^+$ 和权 $p^2$ 的 $h_{p^2}$ 是两个不同读数；相似阈值不使它们相同。源单曲线比较直接引用；#17 的 c80fb57f7d2b69bcb598e99595c49a762466a7ed 已付 E219 原全深度比较（首层权 p²），其 1ecbd4f50910fb11fa35e72883bd9c035053bb3e 已排除四个指定中央值的精确零。#14 的 f642e762b971e7a0a0263662598cb3d791df063e 已付 E219 固定权四值非零。这三项均不提供原变动素位上界。#17 的 42f36bc9e398705008683eb9579293ca2c53f692 又付了 E219 原本原实周期的惰素权 p 比较；根已全文核对。故 R4 对所有充分大有理素数均有通向原两通常群的比较，剩余纯属无穷研究素数上的非消失。#14 的 185a3a5cd988254f24f174cf1ccf40f1b4aaf7be 给联合全挠域的全阶真类群商；ea06557c57e5144bb1f51a340a39d9457b13c80a 证明原属类在移动 q 处整个局部商为零，全球素因子支持仍未付。
+源R1082权p的c_p^+与权p²的h_{p²}是不同读数，不互换。#17的c80fb57f7d2b69bcb598e99595c49a762466a7ed已付E219全深度；42f36bc9e398705008683eb9579293ca2c53f692又付其原周期惰素权p比较。因此R4在所有大有理素数已有通往原通常群的接口。#17新R16（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192）把#14R27中央Cauchy平均的任意非零接至通常有限性；无需先证明单位，但仍无无穷非零。
 
 专职全局代理维护 GAPS.md；notes/original-parameter-height-two-integrality-test.md（00e3d877c567974717fc9952be256978c395136b）已证明固定E1原t上完整p²整截断迫使幺幂连接平凡，并给t=w²亏格三覆盖的相反例；原坏标量到此前提的桥仍缺。当前重点是全素共同整除能否产生可用的固定全局关系，而不是继续增加有限素表。直接把 elliptic-log 图或非D-finite联合级数当固定代数群/线性连接的水平坐标存在具体障碍，未据此声称所有新构造不可行。
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 d2c146f919fefde0e8fee6a50a300f012429f8f0；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 09ed77d3017fb6e3ef32bf44cf98a7f229942340；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
 当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库17:40前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 

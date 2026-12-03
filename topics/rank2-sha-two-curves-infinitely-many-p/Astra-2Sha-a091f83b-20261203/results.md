@@ -45,3 +45,5 @@
 - [R17：两原Robert除子的精确Weil互评与全函数传播](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)：U=ε^(−15360)，完整原卷积函数为R_30003(Z+C)^4，给固定F_s的全阶加权传播及全部好惰p非零混合读数；未付原两Mellin坏条件到该混合值的消失推论。
 
 - [R18：四个原CM因子的真实尖点对角类](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)：在密度1/8的普通素上给真实balanced类的调节子平方分解，补齐2处测试及所有移动导子因子；主问题所需的无穷低阶非消失仍未证明。
+
+- [R19：第二真CM分支上的原普通Selmer不升举](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)：在密度1/4普通素上整族Shapiro识别原两分量，核对通常局部条件及完整高度比较；原四个MW点的非零Qbar系数组合不能一阶升举，未给Sha上界。

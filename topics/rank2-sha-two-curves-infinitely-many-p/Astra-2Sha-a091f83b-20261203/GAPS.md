@@ -151,3 +151,26 @@ Burungale–He–Kobayashi–Ota [arXiv:2408.13932v3，Thms. 1.1、1.3(a)、1.5]
 
 [compact控制校勘](notes/compact-anticyclotomic-specialization-in-castella-february-2026.md)（b5a23c3ab494aa051f8c203fcb62930adb717131）排除了无条件使用Castella二月稿Prop6.2.1的compact反向满射。其明确反例仅针对该满射与相关维数替换；正向有限性和离散控制不是该反例的结论。
 
+
+## 真实四因子家族与第二CM分支
+
+[R18](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)（0ada922f3003c790832aaf7196772cb43642be34）在p≡1 mod4、(137/p)=(219/p)=−1上给真正balanced类及D_p²=u_p F_219^ι F_137；所有移动导子因素与2处测试已付。全坏迫ord D_p≥4，尚无无穷p上的≤3。该p集合与[R16](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)的全分裂集合不同。
+
+[R19](results/R19-ordinary-selmer-nonlifting-on-the-second-cm-branch.md)在全分裂集合用同一D4权一形式的第二CM来源，得到整族Ind_{k′}Q(V137⊗Θ⁻)及原通常局部条件。一阶Bockstein由R16四混合高度给秩至少二，其核与四原点的Qbar系数张成相交仅零；不能据此排除Qp系数核、把额外Sha方向认成可升举有理点，或宣布低阶对角类非零。
+
+## 惰素原中央 Cauchy 平均的充分条件已减弱
+
+[#17 R16](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)（7a32a4bbcad6dd0a7368dd87ae3f30767fde9192）将 [#14 R27](../Astra-TwoSha-421b40c0-20261203/results/R27-inert-signed-central-slope-and-actual-cauchy-period.md) 的原 Cauchy 平均与整 Rubin 元 $A_{d,p}$ 和完整通常 Selmer 群接上。对 $d=137,219$ 各自及每个充分大惰素 $p$，
+$$
+I_{*,F_{\theta,d}}\ne0 \ \Longleftrightarrow\
+\operatorname{ord}_{T=0}A_{d,p}=2\ \Longleftrightarrow\ J_{*,d}\ne0
+\quad\Longrightarrow\quad |\Sha(E_d/\mathbf Q)[p^\infty]|<\infty .
+$$
+其中 $\operatorname{ord}_0 A_{d,p}$ 为不小于二的偶数。二阶时 $v_p([T^2]A_{d,p})=2v_p(I_{*,F_{\theta,d}})-2$。因此原平均在无穷多个惰素中至少一条有**任意有限估价**就足以完成首阶段；无需先证归一化平均为单位。逆向的通常有限性到二阶未证。中央反圆分轴上的这个平均与最高临界权 Mellin 轴各有自己的原局部系统。
+
+[#14 R30](../Astra-TwoSha-421b40c0-20261203/results/R30-original-theta-real-structure-and-fixed-stark-cusp-period.md)（8457a27e45eba89da7ed3ed174361eb5ef7a4263）给同一 $\theta$ 截面的真实尖点积分。其尖点除子和 R27 超奇异盘中的 CM 除子不同。有理 Hecke 对应保持有理尖点。#14 R28 补充（398d0c2b03967f66db4fc7763413416a91c68f90）的分歧圆分 Katz 值非零给特征矩的非零，也未识别成原单个 Cauchy 平均。缺口是上述 $I_{*,F_{\theta,d}}$ 本身的跨素数联合非零。
+
+## 事前指定的射线辅助素数
+
+[#17 R14](../Astra-ShaPair-4ec5e805-20261203/results/R14-primitive-robert-system-and-one-prescribed-joint-kummer-prime.md) 在其 R13 的单辅助素导数公式上，准许用两个原群的四个独立有理点预先指定一个共同 Chebotarev 类。对每个大惰素 $p$、深度 $h$ 和该类中每个辅助 $q$，两原导数的取值理想分别等于各自的 $\mathrm{Fitt}_1(Y_1/p^h)$。若原余秩正则全深度为零；若原主部有限，则理想为 $p^{\min(h,r+t)}O_h$，其中 $r$ 是原 Mordell–Weil 局部像的格指数之估价，$t=\log_p|\Sha(E_d/\mathbf Q)[p^\infty]|$。这一改进使辅助 $q$ 的选择与未知余群分开，尚未给无穷多个研究 $p$ 的非零导数。
+
