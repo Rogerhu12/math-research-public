@@ -361,3 +361,9 @@
 
 [全区证明](results/R938-finite-positive-round-disk-area-transport-on-the-actual-negative-shoulder.md)固定p=1+.07t⁴及新κ≥.30腰，root/exact/cap全文核：用各恒态自身传播速度保真高低扇区，合作线性导数系统给正确四象限单调；正卷积双差的全角非负与独立负剪切项上界给 B′>5.05p′ 到.43、后段>3.94p′。故有完整±.28法管的.43端实际B增>.0119，发展至.5增>.0195。原圆盘面积缺额>.80仍待真实mixed桥支付；没有把入口小o外推为有限时间结论。
 
+
+
+### 全真球盘嵌入与两侧法球仅需完整rim两检验（2026-12-03）
+
+[完整证明](results/R938-both-physical-tangent-balls-on-the-entire-positive-cap-from-its-true-rim.md)a0fa经root/cap/exact全文核。真实正盘的s∫√(L²+M²)<2π及c+(LM′−ML′)/(L²+M²)>0保证其物理Gauss rim在开半球且严格球凸；全盘Gauss面积2π(1−c)<2π排除下半球，gnomonic度数给全盘球凸单片。利用全部盘内主半径≥r*=1/maxrimκ沿真实短大圆积分，任意两真盘点躲两半径r*的开切球；并证明实际盘嵌入。没有将带边界面的reach或帽外远弦算作完成。
+
