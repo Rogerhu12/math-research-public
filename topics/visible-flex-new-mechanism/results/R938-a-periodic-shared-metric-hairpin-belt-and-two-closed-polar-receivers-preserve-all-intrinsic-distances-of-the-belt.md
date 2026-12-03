@@ -4,7 +4,7 @@ Start with the [long analytic hairpin material disk](R938-a-strongly-bending-who
 
 ## One closed Cauchy curve at every time
 
-Let $d=2.56$, let $x$ have period $2d$, and work first on the half-period $[-d/2,d/2]$. In $|x|\le1.005$ keep exactly the preceding curvature $k_\lambda(x)=(1-\lambda)/2+\lambda k_1(x)$, $0\le\lambda\le1$, with $k_1$ and the numbers $.002,3.9,2000,1.568$ given there. Extend the two endpoints of this parameter interpolation separately. Choose a fixed even smooth cutoff $\chi$ equal to one on $|x|\le1.005$ and zero on $|x|\ge1.01$, and taking values in $[0,1]$. For each of the two functions $k$ write
+Let $d=2.56$, let $x$ have period $2d$, and work first on the half-period $[-d/2,d/2]$. In $|x|\le1.005$ keep exactly the preceding curvature $k_\lambda(x)=(1-\lambda)/2+\lambda k_1(x)$, $0\le\lambda\le1$, with $k_1$ and the numbers $.002,3.9,2000,1.568$ given there. Extend the two endpoints of this parameter interpolation separately. Choose a fixed even Gevrey-2 cutoff $\chi$ equal to one on $|x|\le1.005$ and zero on $|x|\ge1.01$, and taking values in $[0,1]$. For each of the two functions $k$ write
 \[
  \widetilde k=\chi k+(1-\chi)a_k,\qquad
  a_k=\frac{\pi-\int_{-d/2}^{d/2}\chi k\,dx}
@@ -26,7 +26,7 @@ The fields are even in $v$. For $a_0=.0135$ in the analytic metric, uniformly wi
  H_{0,vv}/\varepsilon=20(x^2+v^2)-6a_0+O(\varepsilon),\quad
  H_{0,v}/\varepsilon=(20x^2-6a_0)v+(20/3)v^3+O(\varepsilon).
 \]
-This uses the true Cartesian material coordinates in the expression for $K$; they equal $(x,v)+O(\varepsilon)$ before substitution. Fix a second smooth even cutoff, one on $|x|\le1.015$ and zero on $|x|\ge1.03$, put $H$ equal to its convex interpolation between $H_0$ and $1+\varepsilon v^2$, and extend with period $d$. This defines the exact common metric on $|v|\le h=.13$ and a fixed open enlargement. On $|x|\ge .6$ measured modulo $d$ one has $H_{vv}/\varepsilon\ge c>0$ even through the cutoff. On the two exit circles the two **outward** derivatives of $H$ are uniformly strictly positive. In the central part the smallest first-order coefficient is at $x=0$ and equals $.13[(20/3)(.13)^2-.081]>0$. Both statements persist on a small open neighborhood of the specified compact sets.
+This uses the true Cartesian material coordinates in the expression for $K$; they equal $(x,v)+O(\varepsilon)$ before substitution. Fix a second Gevrey-2 even cutoff, one on $|x|\le1.015$ and zero on $|x|\ge1.03$, put $H$ equal to its convex interpolation between $H_0$ and $1+\varepsilon v^2$, and extend with period $d$. This defines the exact common metric on $|v|\le h=.13$ and a fixed open enlargement. On $|x|\ge .6$ measured modulo $d$ one has $H_{vv}/\varepsilon\ge c>0$ even through the cutoff. On the two exit circles the two **outward** derivatives of $H$ are uniformly strictly positive. In the central part the smallest first-order coefficient is at $x=0$ and equals $.13[(20/3)(.13)^2-.081]>0$. Both statements persist on a small open neighborhood of the specified compact sets.
 
 ## Exact continuation on the whole circumference
 
@@ -37,7 +37,7 @@ In these coordinates write $L=II_{xx}, M=II_{xv}, N=II_{vv}$. Set $\delta=\sqrt\
 \]
 At $v=0$ set $L=\widetilde k_\lambda,\ M=0$. The spatial normal is the one for which the bend of $\gamma_\lambda$ is positive. The original Cartesian solution gives precisely these two data on its retained part: its transverse unit tangent on the diameter is the constant world vector $e_y$, its mixed form vanishes, and the normal curvature of the diameter is $\widetilde k_\lambda$.
 
-To solve the remaining portion, take an *auxiliary* positive metric coefficient $\widehat H$ equal to $H$ for $|x|\ge .7$ modulo $d$. Where $|x|\le .6$ put $\widehat H=1+\varepsilon v^2$ and interpolate the two by a fixed smooth $x$ cutoff. Thus $\widehat P=-\widehat H\widehat H_{vv}/\varepsilon$ is strictly negative and bounded away from zero on the entire periodic strip. The coefficients $\widehat P,\widehat H$ and $(\widehat H-1)/\varepsilon$ have uniform smooth bounds independent of small $\varepsilon$. For this auxiliary equation the $x$-principal matrix multiplying $\delta$ is
+To solve the remaining portion, take an *auxiliary* positive metric coefficient $\widehat H$ equal to $H$ for $|x|\ge .7$ modulo $d$. Where $|x|\le .6$ put $\widehat H=1+\varepsilon v^2$ and interpolate the two by a fixed Gevrey-2 $x$ cutoff. Thus $\widehat P=-\widehat H\widehat H_{vv}/\varepsilon$ is strictly negative and bounded away from zero on the entire periodic strip. The coefficients $\widehat P,\widehat H$ and $(\widehat H-1)/\varepsilon$ have uniform smooth bounds independent of small $\varepsilon$. For this auxiliary equation the $x$-principal matrix multiplying $\delta$ is
 \[
  A=\begin{pmatrix}0&1\\-(b^2+\widehat P)/L^2&2b/L\end{pmatrix},
  \qquad \operatorname{spec} A=\{(b\pm\sqrt{-\widehat P})/L\}.
@@ -60,6 +60,20 @@ The full limiting cylindrical belt has diameter at most $\sqrt{2.275^2+.26^2}<2.
 \]
 Here $r_{\rm normal}$ includes the two surface-normal ordered inequalities for all belt pairs and injectivity of its normal fibers, with boundary. This implies no claim about cross-cap pairs.
 
+## The same world origin supplies strict physical margins on the whole solved belt
+
+Let $O_\lambda=(\gamma_\lambda(0)+\gamma_\lambda(d))/2$ in the plane of the waist. The limiting convex oval and its inner parallel at radius $r_0=1/4$ are centrally symmetric about $O_\lambda$. The inner parallel bounds a convex body containing this center. Since its outer $r_0$ parallel recovers the waist body, every plane support of that waist measured from $O_\lambda$ is at least $r_0$. Central symmetry also gives $\max_x|\gamma_\lambda(x)-O_\lambda|=D(\gamma_\lambda)/2$. Choose the outward normal in this paragraph. On the limiting belt $|v|\le .13$ these facts give
+\[
+ |X-O_\lambda|\le\sqrt{(2.275/2)^2+.13^2}<1.146,\qquad
+ (X-O_\lambda)\cdot\nu_{\rm out}\ge.25,\qquad \|S\|<3.96.
+\]
+They give the same strict margins, slightly reduced, on one open enlargement of this belt. Uniform $C^2$ convergence with the same centers gives for each sufficiently small fixed positive $\varepsilon$ and *all* $\lambda$ there
+\[
+ |X-O_\lambda|<1.15,\qquad
+ (X-O_\lambda)\cdot\nu_{\rm out}>.24,\qquad \|S\|<1/.24.
+\]
+Only the finite choice of one smaller $\varepsilon$ for these strict estimates is involved. A phase-dependent translation by $-O_\lambda$ is harmless to every chord and Gram tensor. It gives a single centered world coordinate system for the free cap at each phase.
+
 ## Two actual smooth polar material disks and absence of shortcuts
 
 Use $\sigma\ge0$ for outward meridional distance past either rim. Put $H_b(x)=H(x,h)$ and $R_b=(2\pi)^{-1}\int_0^{2d}H_b(x)\,dx$. Define the actual circle label $u_b(x)=R_b^{-1}\int_0^x H_b(a)\,da$ of period $2\pi$. The equal function on the bottom is obtained by the preceding reflection. Because the outward $H_v$ is strictly positive uniformly, there is a fixed $\eta>0$ with the smooth old extension satisfying
@@ -67,7 +81,16 @@ Use $\sigma\ge0$ for outward meridional distance past either rim. Put $H_b(x)=H(
  H(x,h+\sigma)\ \geq\ H_b(x)\cos(\sigma/R_b)
  \quad(0\leq\sigma\leq2\eta).
 \]
-Here $\varepsilon$ has already been fixed. In fact the positivity in the preceding $v$ neighborhood supplies a uniform choice for small $\varepsilon$. Leave the exact extension on $[0,\eta]$ unchanged, then smoothly interpolate the two sides of this inequality by a cutoff in $[\eta,2\eta]$. Beyond $2\eta$ the coefficient can equal $H_b(x)\cos(\sigma/R_b)$ all the way to $\sigma=\pi R_b/2$. More generally one may add a prescribed nonnegative smooth bump, supported strictly between $2\eta$ and the polar neighborhood, to this coefficient. Such an addition is a design choice frozen once for the whole family and can introduce a strictly negative Gaussian region of specified strength away from the small parameter. Take $2\eta<\pi R_b/2$. This gives a common smooth closed metric with both regular poles, since near either center it is precisely the round polar metric in $u_b$. There is already a physical solution of the common metric on a positive width beyond both original seams, by the preceding full-strip construction with $\eta$ chosen smaller than its spare width.
+Here $\varepsilon$ has already been fixed. In fact the positivity in the preceding $v$ neighborhood supplies a uniform choice for small $\varepsilon$. Leave the exact extension on $[0,\eta]$ unchanged, then interpolate by a Gevrey-2 cutoff between the two sides of this inequality in $[\eta,2\eta]$. Beyond $2\eta$ take $z=\sigma/R_b$ and the actual coefficient $H_b(x)(\cos z+B(z-2/3))$, with the following one fixed choice of $B$. Set $a=1/12$, and define on $|s|\le a$
+\[
+ B_0(s)=\frac{a^2}{2\pi^2}\bigl(1-\cos(2\pi s/a)\bigr),
+\]
+continuing by zero outside. Convolve on the line with the nonnegative even unit-mass kernel proportional to $\exp[-1/(1-(20s/a)^2)]$ on $|s|<a/20$, zero elsewhere. The output $B$ is nonnegative, smooth and Gevrey-2. Since $B_0,B'_0$ vanish at both ends, its weak second derivative is $2\cos(2\pi s/a)$ on the interior and zero outside. Thus $|B''|\le2$ and $B''(0)\ge2\cos(\pi/10)>1.90$. Take $\eta$ small enough that the entire added bump is outside $[0,2\eta]$ and is disjoint from the final polar neighborhood. The common metric on its support has
+\[
+ K(z)=\frac{\cos z-B''(z-2/3)}
+ {R_b^2[\cos z+B(z-2/3)]}.
+\]
+In particular it has a strictly negative open curvature region of strength bounded below independently of $\varepsilon$. For clarity, $R_b\to d/\pi\in(.81,.82)$, so take $.80<R_b<.83$. Throughout the bump $\cos z>.72$ and $|K|<7$. At its center $\cos(2/3)<.79$, $B\le a^2/\pi^2<.001$ and $K<-1$. Both material poles stay precisely round and regular in the coordinate $u_b$ in their open neighborhoods. There is already a physical solution of the common metric on a positive width beyond both original seams, by the preceding full-strip construction with $\eta$ chosen smaller than its spare width.
 
 The map to a hemisphere of radius $R_b$, in its equator-to-pole distance $\sigma$ and longitude $u_b(x)$, is 1-Lipschitz on this entire material cap: radial speeds agree and the source angular coefficient is at least $H_b(x)\cos(\sigma/R_b)$. At the rim it preserves arclength and covers the equator once. A path in this cap between two rim points consequently has length at least the shorter rim arclength between those same points. That shorter rim arc is available in the belt. Any excursion of a path out of the belt can therefore be replaced on its own boundary without increasing length. For a rectifiable path with countably many excursions, make these replacements on each complementary open time interval, traversing each replacement at constant speed in original arclength time. Their lengths are at most the respective available times, so the resulting continuous path is rectifiable, stays in the belt, and has no larger length. It follows that the entire closed material sphere induces on every pair of belt points exactly their intrinsic belt distance. This applies simultaneously to the full observed belt and every motion parameter; no single pair or group of sample directions substitutes for the argument.
 
@@ -76,4 +99,42 @@ One can record the actual boundary functions without a second geometric construc
  X_{vv}=N\nu,\qquad X_{vx}=H_v e+M\nu,\qquad
  X_{xx}=H_x e-HH_v f+L\nu .
 \]
-The genuine reflected six jets determine the lower seam. Thus one free physical cap, and its reflected copy, must solve this *fixed* common material problem over $0\le\lambda\le1$. Requiring its reflected closed outputs to satisfy $D\le2.31$ and reach at least $.231$ would suffice for the stated displacement and thickness ratios; evaluating the belt diameter alone cannot supply those global inequalities. A rigid-motion-independent method of identifying the marked core inside a full completed sphere is to keep its positive center curvature value as a unique local maximum of that value (or another explicitly preserved intrinsic signature) and use its differing principal curvatures. The regular cap interiors, their embedding and this global image distinction must still be established on a completion.
+The genuine reflected six jets determine the lower seam. The reflection relates the two physical Cauchy rims, so one free physical cap and its reflected copy remain.
+
+The bump has a geometric purpose. In the formal $\varepsilon=0$ matching of the flat cylinder directly to a round hemisphere, a realized cap bounded by this planar geodesic has perpendicular tangent planes on the rim. Along the rim the transverse tangent is the constant normal to the waist plane; the mixed principal term is zero. Reflecting across that plane gives a $C^2$ isometric realization of a round sphere (the pure normal second derivatives agree because the transverse direction reverses and the surface normal at the seam is in the waist plane). Classical rigidity of the complete positive round sphere forces a round sphere and hence a circular planar rim. The terminal hairpin rim is not circular. More generally a construction in which *all* its negative curvature approaches zero confronts a nonnegative-curvature closed limit if it has the requested compactness. The fixed negative region above excludes that particular nonnegative intrinsic limit. Its presence and the absence of shortcuts do not imply existence of an extrinsic cap.
+
+## Three smooth intrinsic marks distinguish the full images if a cap closes
+
+This last fixed choice can be made in one round open part of each free material cap, leaving the solved open collar, the negative region and the pole unchanged. Use the same choice at reflected points in the other hemisphere. Choose three noncollinear points in a small convex normal ball there, separated from both the pole and the bump support. Choose disjoint, smaller geodesic balls around them. With $r_i$ the local distance to the respective center in the original round metric, let
+\[
+ b_i(r_i)= \zeta_i(r_i)\exp(-r_i^{-\beta_i}),\qquad
+ \{\beta_1,\beta_2,\beta_3\}=\{1/4,1/2,3/4\}.
+\]
+Set $b_i(0)=0$. Take nonnegative compact Gevrey-2 radial cutoffs $\zeta_i$ equal to one near the centers. On the fixed cap multiply the metric by $\exp(2\mu\sum b_i)$, for a single small $\mu>0$. This positive conformal enlargement preserves the hemisphere's 1-Lipschitz projection and the preceding all-pairs equality. It is smooth and can be arbitrarily small in any specified finite $C^j$ norm. It is independent of the motion parameter. Take the upper cluster diameter less than one quarter its distance to the lower cluster, and take $\mu$ small to preserve this strict separation and the noncollinearity of the short geodesic initial directions between the three points. The cluster conditions hold already in the undisturbed round patch by taking the three points sufficiently close. This does not add external material labels to the congruence test.
+
+Here is an intrinsic check that the marks can be recovered from an arbitrary spatial image of the closed metric. At a point $Q$ set
+\[
+ a_Q(t)=\sup_{d_g(P,Q)\le t}|K(P)-K(Q)|.
+\]
+For a nonconstant germ with $a_Q(t)\to0$ use $\liminf_{t\downarrow0}\log[-\log a_Q(t)]/\log(1/t)$, with value $+\infty$ for a locally constant germ. Outside the six chosen centers the curvature and metric are locally Gevrey-2 in regular charts. Indeed the starting analytic charts, the reciprocal of positive $H$, integration, the fixed Gevrey-2 cutoffs and composition preserve this class. The radial exponential of the mark is analytic at positive radius before multiplication by its cutoff; around the pole take the original round Cartesian chart. At a nonflat curvature germ with first nonzero derivative of finite order, $a_Q(t)$ is comparable to a positive power of $t$, giving invariant zero. At any flat Gevrey-2 germ, Taylor's remainder bounds a deviation on a coordinate ball of radius $Ct$ by $A(Bt)^j j!$ for every $j$. Choosing $j$ proportional to $1/t$ gives $a_Q(t)\le A'e^{-c/t}$, hence invariant at least one. The smooth positive metric compares the coordinate and metric balls locally.
+
+At a marked center the original $K$ is constant. In round geodesic polar coordinates
+\[
+ \Delta b=b''+R_b^{-1}\cot(r/R_b)b'
+ =e^{-r^{-\beta}}\bigl[\beta^2r^{-2\beta-2}+O(r^{-\beta-2})\bigr]
+\]
+near zero. The conformal curvature formula $K_{\rm new}=e^{-2\mu b}(K_{\rm old}-\mu\Delta b)$ shows that the center has invariant exactly $\beta$. In its small radial neighborhood the actual radial distance is $\int_0^r e^{\mu b(s)}ds=r+o(r^m)$ for every $m$; a sufficiently small intrinsic ball stays in that neighborhood. The supremum has the same exponential rate, by monotonicity for small $r$ of each power times $e^{-r^{-\beta}}$, or upper and lower bounds at the endpoint radius. Consequently the set of points with invariant $\beta_i$ is exactly the pair of reflected mark centers of type $i$.
+
+Any isometry of the completed material sphere maps the upper three centers to one cluster by distance separation. If necessary compose with reflection in $v=0$. The resulting isometry fixes each upper center. At the first center its derivative therefore fixes two independent tangent directions, those of the unique short geodesics to the two other centers. An isometry of a connected smooth Riemannian manifold with a fixed point and identity differential is the identity by the exponential map and connected continuation. Thus the full intrinsic isometry group has just the identity and the original reflection. Both fix the material waist pointwise. If the completed endpoint embeddings were congruent under any translation and any element of $O(3)$, they would induce one of these intrinsic isometries. The differing chord between $x=-1$ and $x=1$ on the waist is therefore an obstruction to such a congruence. For compact endpoint sets the infimum of Hausdorff distance over rigid motions is attained: use compactness of $O(3)$ and bound the translations in any minimizing sequence by a pair of enclosing balls. Hence successful embeddings would have strictly positive extrinsic image separation. This uses an actual smooth property of the fixed metric and does not require adding moving exterior marks to the solved shoulder.
+
+## Physical data for one free cap
+
+With the center fixed as above the squared radius $w_\lambda=|X-O_\lambda|^2/2$ is already determined throughout the whole embedded belt. On its upper rim its three normal traces are
+\[
+ w=\tfrac12|X-O_\lambda|^2,\qquad
+ w_\sigma=(X-O_\lambda)\cdot f,\qquad
+ w_{\sigma\sigma}=1+(X-O_\lambda)\cdot X_{vv}.
+\]
+Tangential derivatives of these functions are at the actual periodic labels $x$. In particular $s^2=2w-|\nabla_g w|_g^2=[(X-O_\lambda)\cdot\nu_{\rm out}]^2>.24^2$ on the solved region. With the outward convention $S=d\nu$, the identity $\nabla^2 w=g-s\,II_{\rm out}$ supplies the second fundamental form. The two reflected data sets are identical after translating by $O_\lambda$ in the waist plane. These are genuine exact Cauchy clamps for the [squared-radius equation](an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md) and the [uniformization reconstruction](effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md). They do not presume that a solution on the remaining cap exists. The orientation of the spherical directional map is fixed by the actual outward normal on the belt.
+
+For the entire closed body the joint targets $|X-O_\lambda|\le1.155$ and reach at least $.231$ would give $D\le2.31$, reach at least $.1D$ and endpoint material displacement greater than $.3D$. Strict support and curvature bounds suitable for a global signed normal-map argument must hold on the new cap as well as the belt. The cap's metric equation over the whole motion and these global inequalities are the unresolved extrinsic requirements.
