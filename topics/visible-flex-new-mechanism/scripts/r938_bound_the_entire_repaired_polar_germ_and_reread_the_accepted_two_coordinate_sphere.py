@@ -159,6 +159,7 @@ def intrinsic(knots,C,blends,negative_controls,arc,disk_controls,rim,ext,width,p
         r=T-t;d=r-rim;x=np.clip((d-ext)/width,0,1)
         q=np.where(d>ext,rim+ext+width*(x-x**3+x**4/2),r)
         q1=np.where(d>ext,1-3*x*x+2*x**3,1);q2=np.where(d>ext,(-6*x+6*x*x)/width,0)
+        outside=(q<0)|(q>arc[-1]);q=np.clip(q,0,arc[-1]);q1=np.where(outside,0,q1);q2=np.where(outside,0,q2)
         A=disk(q);B=disk(q,nu=1)*q1[:,None,None];Z=disk(q,nu=2)*q1[:,None,None]**2+disk(q,nu=1)*q2[:,None,None]
         A,B,Z=(v*exponent[None,:,None] for v in (A,B,Z));dot=lambda X,Y:.5*np.sum((X.conj()*Y).real,axis=(1,2))
         p=np.sqrt(dot(A,A));dp=dot(A,B)/p;ddp=(dot(B,B)+dot(A,Z)-dp*dp)/p
@@ -190,7 +191,7 @@ def intrinsic(knots,C,blends,negative_controls,arc,disk_controls,rim,ext,width,p
         numerical.append(dict(region=name,largest_sample_abs_K=float(abs(vals[i])),signed_K=float(vals[i]),t=float(t[i]),samples=len(t)))
     return dict(fixed_pole_separation=str(pole_separation),necessary_maximum_abs_K=str(claim),pure_cubic_sample_peak=up(best[0]),
                 pure_cubic_extrema=extrema,strict_rational_witnesses=witnesses,exact_target_excluded_for_same_fixed_poles=bool(witnesses),
-                other_chart_samples=numerical,scope='A witness rules out exact isometric thickness and a limit with C2 convergence of the immersions and fixed poles. Sampled C0 metric error alone does not yield a Gauss-curvature comparison.')
+                other_chart_samples=numerical,scope='A rational witness excludes an exact thick isometry. Under the hypotheses of the closed-surface C0 metric and bounded-II compactness result, it excludes a refinement with error tending to zero and the same retained poles and thickness. It supplies no numerical error threshold for an individual approximate metric.')
 
 
 def main():
