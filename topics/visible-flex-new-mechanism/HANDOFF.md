@@ -14,7 +14,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 ## 完整目标与剩余缺口
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
-[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。所有当前完整体有平柱腰，其内在圆只能取z极轴；不得在原体重试x/y轴。
+[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。[所有当前完整体的完整平柱腰](results/a-complete-flat-waist-fixes-the-only-possible-circle-axis-on-a-three-mirror-sphere.md)使内在圆只能取z极轴；不得在原体重试x/y轴。
 
 ## 旧wide腰的完整Cartesian帽：主数值线
 
@@ -22,7 +22,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 [cut68真4步47071443584](notes/R938-the-four-actual-early-cut-acceleration-steps-on-the-single-wide-waist-cap.md)保原69圈至A=.30131541102249393，释放[A,C+.42]；三网common .181796/.182019/.183738，κD/10 1.23646/1.23832/1.24907。state c5b2fbc0、art15701542835；原连续Xuu缝差2.69517e−5仍未包。
 [实际法移47079392023](notes/R938-the-actual-registered-normal-step-and-the-remaining-latitude-obstruction-on-the-complete-wide-sphere.md)非零eta0后fine common .181734/phase .423732，κ4.20305、D真反足弦下读2.93336、κD/10 1.232905、Schur必要误差.163554；深帽support −.13118。state89080/2fa17086212d3f744bdd088e7ab9abb647526f478ff1db59156b0cb79992bd59；art15704838260/6650108/b3298afa6177d496b208359946202b4591200e1ef6b5f86b87abed9ded832185。
 **root实际whole Green47081988189/job144168016632已成功**：只读2fa三图＋原69圈，三个真整面新solve；Ω .350118/.362421/.362066、common .173292/.179253/.179081。每网97真闭level，细网最大原t跨度.050969；深极圈flux尚差1.30866，不作连续下界。summary100860/c66f721c、art15705938034/7064178/25c34a49。重标纬叶未消大缺陷。
-**新完整Cartesian+移动极点已触发**：源c96a9c84653d990e0969a9b2c075cef137169729，cfgd4f1880e2232fa26f7117331b23f06e4644dc49f，wf32f9432a7d8aa447c10c515dee0fd165e48de699；触发main3d50bc3d0c7aee8e3776f5e4cab4001fabd52fac。实际同2fa基底，28径knots/23角modes/三XYZ＋独立光滑极盘，5次LSMR真非线性步，正则极点/全phase/曲率/弦管/support同读。0旧PDE/旧fits；不能把训练残差或D下读当全体证。
+**新完整Cartesian+移动极点已触发**：源c96a9c84653d990e0969a9b2c075cef137169729，cfgd4f1880e2232fa26f7117331b23f06e4644dc49f，wf32f9432a7d8aa447c10c515dee0fd165e48de699；触发main3d50bc3d0c7aee8e3776f5e4cab4001fabd52fac。实际同2fa基底，28径knots/23角modes/三XYZ＋独立光滑极盘，5次LSMR真非线性步已实际成功run47083452041/job144173136399：接受.4/.4/.11/.4/.22，fine phase .133526、common .078646（新定义）、κD/10 1.133061、D真弦下读3.087372、有限弦管比.0979911、support −.0327669。新state8495/0a81e005、art15708095388/5561925/b120fc0a；继续同实体全帽，未过标。0旧PDE/旧fits；不能把训练残差或D下读当全体证。
 
 ## 新有限谱J12与温和四次真肩
 
@@ -38,7 +38,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 [原6fd6连续Gram](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)：47055245033全角×74段/151cells严格≤7.711594597450042e−7；cut68≤2.667713731486599e−7。fine921728/6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3，原47049343096 12位置均存，禁止重跑。有限proof加密不等于真同g精化。
 [同有限位置闭法条.3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：原47073687234连续BCD＋47079026721末缘512角A>.0101435，两门度数/代数增宽，含双肩/腰/异偏距；|κ|<2000/601。不转远帽或另一真Cauchy像。
 [真周期Cauchy延拓](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)由891盒有向比较严格到354680907115879/1125899906842624（>.31272）；真嵌入仍只证.18。
-正则C/Y＋SE3源/证明及3072全74场已有；原7104采样比较PASS末V .021368<Cmin.3104，**全时有向47078709083/job144156652612**实际68 V≤.178232、71≤.241480、末通过.285322；861盒充分bootstrap不足，非真爆炸。art15706360059/199799/919236ce；summary55337/89f0f103；全891系数711329/90255a12。exact新仅读两系数表分离forcing/transport等，0旧FFT/PDE，再有理由才局部细化。
+正则C/Y＋SE3源/证明及3072全74场已有；原7104采样比较PASS末V .021368<Cmin.3104，**全时有向47078709083/job144156652612**实际68 V≤.178232、71≤.241480、末通过.285322；861盒充分bootstrap不足，非真爆炸。art15706360059/199799/919236ce；summary55337/89f0f103；全891系数711329/90255a12。exact新仅读两系数表分离forcing/transport等，源d4dc057/cfg165b1eb/wf19a4aa7已main触发；0旧FFT/PDE，诊断混合量非证，再有理由才局部细化。
 
 ## 全局已证工具与分工
 
