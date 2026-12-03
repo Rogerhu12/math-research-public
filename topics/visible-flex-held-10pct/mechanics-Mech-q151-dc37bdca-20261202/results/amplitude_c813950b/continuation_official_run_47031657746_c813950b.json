@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "session": "Mech-q151-c813950b-20261202",
+  "recorded_at_utc": "2026-12-03 03:58:55 UTC",
+  "activation_commit": "0d97a50cbdf218b3c89f8cba3bf5bb94f9a4887c",
+  "official_run_id": 47031657746,
+  "workflow_id": 438698596,
+  "event": "push",
+  "status_at_observation": "queued",
+  "created_at": "2026-12-03T03:58:00Z",
+  "unique_matching_native_run_count": 1,
+  "request_path": "parameters/amplitude_native_cycle_H150h060_L24_from_47014025382_same_source_40_c813950b.json",
+  "request_sha256": "e500bb8454225762cc3e9d99ae88da15552f10e742a29602884bdaedf7a3d369",
+  "resume_run_id": 47014025382,
+  "execution_budget": {
+    "max_new_steps": 40,
+    "complete_step_seconds": 15000,
+    "actual_software_check_run": 47030411950
+  },
+  "observation_url": "https://api.github.com/repos/Rogerhu12/math-research-public/actions/runs?head_sha=0d97a50cbdf218b3c89f8cba3bf5bb94f9a4887c&per_page=30",
+  "scope": "Actual activation, not a new equilibrium or a convergence result."
+}
