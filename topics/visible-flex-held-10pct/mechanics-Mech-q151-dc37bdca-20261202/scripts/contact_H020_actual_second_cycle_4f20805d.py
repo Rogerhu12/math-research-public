@@ -166,7 +166,7 @@ def run(a):
     manifest=json.loads(m.read_bytes())
     for name,h in manifest['source_fields_sha256'].items():check(digest(a.cache/name)==h,'Different original material field')
     end=time.monotonic()+60*a.minutes
-    info=dict(scope='First-cycle native K12/M8/F15 displacement space, 16 by 128 material rule, original 5 degree step. Two successive stationary conditions with the same controls, resolved native Ritz curvature, indistinguishable full material fields and an intermediate stationary field identify a candidate history join on this discrete model only.',
+    info=dict(scope='First-cycle native K12/M8/F15 displacement space, 16 by 128 material rule, original 5 degree step. Two successive fields that meet the local native resolution estimate flag a candidate join; distinct coefficient or travel bytes continue along the actual second cycle. An identical state with the same control can reference the original deterministic continuation. The second terminal shape and pose are assessed numerically, independent of byte equality.',
               producer_sha256=digest(__file__),plan_sha256=a.plan_sha256,cases={})
     def flush():
         compact={k:v for k,v in info.items() if k!='cases'}
@@ -248,11 +248,12 @@ def run(a):
                 elif comp['exact_replay_eligible']:
                     state['done']=True;row.update(stage='identical measured first-cycle state and control, remaining path referenced',
                            remaining_same_control_reference_indices=list(range(index+1,145)))
-                elif len(row['rows'])>=2 and all(z['same_at_native_local_resolution'] for z in row['rows'][-2:]):
-                    state['done']=True;row.update(stage='joined measured first cycle at native resolution',
-                           remaining_same_control_reference_indices=list(range(index+1,145)))
                 elif index==144:
-                    state['done']=True;row['stage']='completed actual second cycle without an earlier resolved join'
+                    state['done']=True;row['stage']='completed actual second cycle'
+                if len(row['rows'])>=2 and all(z['same_at_native_local_resolution'] for z in row['rows'][-2:]):
+                    row.setdefault('first_two_consecutive_nearby_indices',[index-1,index])
+                if index==144:
+                    row['second_terminal_comparison_to_actual_initial_i144']=comp
                 flush()
             if all(s['done'] for s in contexts.values()):break
     info['stage']='completed native continuation observations';flush()

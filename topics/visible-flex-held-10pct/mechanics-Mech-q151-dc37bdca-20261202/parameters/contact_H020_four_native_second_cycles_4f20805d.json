@@ -1,5 +1,5 @@
 {
-  "scope": "Continue only the four measured first native cycles whose return-zero shape and contact set differ. Each path starts from its original degree-of-freedom and finger travel arrays at index 144. The second native loading uses the same prescribed schedule. Compute until a measured native same-control join, loss of equilibrium, second terminal state or budget interruption; no new source-space claim.",
+  "scope": "Four distinct measured H020 first-cycle terminal states seed their own native second loading/unloading histories. A numerically nearby join is registered and the actual sequence continues until an identical deterministic state, unresolved equilibrium, second return to zero, or signed time-budget partial. Assess repeatability of a second terminal state from measured fields and poses without requiring byte identity.",
   "closure_file": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
   "closure_sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
   "source_16_matrix_sha256": "bb6697fd2ab6aa76ef5379bf3dcb1453768f533516380e9c4df962918d79db52",
