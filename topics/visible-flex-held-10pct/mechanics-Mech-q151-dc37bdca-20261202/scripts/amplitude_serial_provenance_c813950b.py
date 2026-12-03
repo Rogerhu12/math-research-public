@@ -156,7 +156,7 @@ def read_seal(directory, manifest, origins):
         fields[state] = coefficient
         if tangent[0] is not None:
             tangents[(written,state)] = tangent
-        origin = (i == 0 and parent is None and not small["trajectory_anchor"] and raw["alpha_deg"]==0 and
+        origin = (i == 0 and parent is None and (small.get("trajectory_anchor") or {}).get("kind")=="natural_A" and raw["alpha_deg"]==0 and
                   (coefficient[1],state,small["case_id"],small["level"]) in origins)
         details[point] = dict(serial_host_run_id=host, serial_document_run_id=str(checkpoint["first_run_id"]),
             serial_raw_native_state_source_commit=raw.get("native_state_source_commit"),
