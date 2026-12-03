@@ -1,5 +1,7 @@
 # 结论索引
 
+- **整立方 j、全导子和任意有限 CM 窗口的准确边界**：[R1816](results/R1816-original-integral-cube-j-exact-conductor-and-arbitrary-local-CM-windows.md)对任意p>37、p1 mod12且在Q√−19惰、任意有限S和B，构造非CM满像F：j为整立方，真二挠符号域K_t虚且D_t>B，N_F=D_t²，S∪{2,3,p}的射影地方模p与同一CM参考一致，p处更有线性同构。CRT取t≡12+r modr²锁r|D_t；窗口外用真实Frob₅类的分裂异根和非零迹排Nns。它不是异常反例，说明上述局部与导子数据不能替代同一个真实全局Cartan标记。
+
 - **变化 Cartan 域的准确整 j 扭导子与全同余支撑界**：[R1815](results/R1815-original-variable-Cartan-field-and-exact-integral-twist-conductor.md)对任意整j、p≡1 mod12异常，以真实商域判别式D构造同一有理扭：D奇N=D²，D偶N=4D²；二处野导子逐字为2v₂(D)+2，实际v₂(D)2支已由R15排。Zywina完整Euler界给p≤2D及明确小D排除。另对任意整j、全部p同余类给p≤144√2∏_{q|R}√(q(q+1)/2)，R读取原j的立方及j−1728平方支撑；R1整族被已发表小导子覆盖排除。变化D、R的绝对控制仍缺。
 
 - **唯一低 Hecke 域的整分离与原非主粘合分类**：[R1814](results/R1814-original-low-Hecke-eigenfield-integral-splitting-and-gluing.md)在d₊2、余秩1且有正低斜率时，唯一t次全歧K的交格/投影像均为O_K分式理想；归一∧^t的整Fitting投影证两格相等，故K谱幂等元真在(I:I)。低K落非主处且投影非极大时只准t3/4，原局部序恰W+π²O_K；极大且t≥3时恰O_K×_κW，真周期及Γ₊/Γ₋阶均锁定，并有≤12p真实Hecke槽检测。保低域在主处、t2极大边界和无低值支；未付完整下一位非零。
