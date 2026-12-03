@@ -1,0 +1,85 @@
+{
+  "schema": "q151-H060-actual-L2-zero-well-to-same-broad-L3-v1",
+  "L2_diagnostic_plan": "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
+  "L2_diagnostic_plan_sha256": "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
+  "broad_plan": "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
+  "broad_plan_sha256": "d2116b691a53f732a7390f5094aed898e39d13cda5617ebce0cbbce7e963fe22",
+  "original_broad_progress": "results/runs/47096280639/extension-1-source-H060-real-full90-L2-to-broad-shoulder-L3/output/L3_progress.json",
+  "original_broad_progress_sha256": "2d3b1bbe98792def7d627b051aa2c466cec9b7efdfcd7df001828ed8c5d87489",
+  "original_natural_matrix_sha256": "cfaff66da389bb33dfa0582d8fa5e18b65b83960760b7953bf7b9c2313c811fe",
+  "original_natural_matrix_not_in_output_archive": true,
+  "source_rules": [
+    [
+      3,
+      128,
+      16
+    ],
+    [
+      5,
+      128,
+      32
+    ]
+  ],
+  "target_source_q": [
+    0.07665,
+    0.15968,
+    0.21717,
+    0.273,
+    0.34,
+    0.48,
+    0.7,
+    1,
+    1.31,
+    1.57,
+    1.83
+  ],
+  "stationarity_gate": 0.00002,
+  "physical_relative_gate": 0.02,
+  "cases": [
+    {
+      "name": "well30",
+      "degree": 30,
+      "target_mm": null,
+      "parent_result": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/well30_local_result.json",
+      "parent_result_sha256": "3030dba303d6f6851ec454e827d9373c45b9d64e03dbea7eebd4dd004e3aefdc",
+      "parent_field": {
+        "member": "states/well30/f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb.npz",
+        "x_sha256": "f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb",
+        "npz_sha256": "57da3db0d238adeab280c0bdeb3b382285d423ad2a48d4de86108f9e5e602b35",
+        "iteration": 18,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "parent_trace": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/well30_equator_material_ring_traces.json",
+      "parent_trace_sha256": "850283da43119307afb4d7e21888dc6616b72b6ba2b2f8f907797328f0d91737"
+    },
+    {
+      "name": "zero90",
+      "degree": 90,
+      "target_mm": 0,
+      "parent_result": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_local_result.json",
+      "parent_result_sha256": "36424a5299556c6e1a00dbd766bc6a81c96255de451397b8f8e06ea014881737",
+      "parent_field": {
+        "member": "states/zero90/35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c.npz",
+        "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+        "npz_sha256": "57c2c9b93e26953f18b679c0b22469bb1c9e159097b9901ed8da3eaf2502e3bf",
+        "iteration": 15,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "parent_trace": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/zero90_equator_material_ring_traces.json",
+      "parent_trace_sha256": "aa7b25399b86e8c409511302d717cc472a5c0dc854b83297f13da87e67182db1"
+    }
+  ],
+  "scope": "Only two actual H150 h0.6 L2 fields are newly corrected. The existing full90 equilibrium is not solved. The original broad L3 natural-metric array was not retained in the producing artifact; regenerate it once from the unchanged source operator, retain it in the new artifact, and share it between both control sections. Every physical direction and original material ring is retained. No deformed stability spectrum or continuum result is assumed.",
+  "original_broad_driver_sha256": "0097279a603b48a8520de19d0adfebed6ef998e3a1a11bf6851cd82fe4c79087",
+  "original_broad_source_contract": "23619088b18407c05104a87ce4a4428df7619f0e890dfb54c618511b950cacd0",
+  "independent_H080_compliant_free_archive": {
+    "script": "scripts/contact_held_physical_readback_received_4f20805d.py",
+    "script_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+    "plan": "parameters/contact_h080_compliant_free_returned_archive_4f20805d.json",
+    "plan_sha256": "0fe12df389f0e7092d59737fc753ef88b3328cb0d898db5cfb5a0826d4809b27",
+    "timeout_seconds": 600,
+    "output_subdir": "held_h080cf"
+  },
+  "known_single_anchor_failures_do_not_block_independent_anchor": true,
+  "G3_registration_saved_with_each_assessed_actual_field": true
+}

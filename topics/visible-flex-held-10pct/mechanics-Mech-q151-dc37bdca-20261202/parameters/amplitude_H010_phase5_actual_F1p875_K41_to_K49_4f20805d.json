@@ -1,0 +1,25 @@
+{
+  "schema": "q151-H010-actual-phase5-fixed-F1p875-meridian-K41-to-K49-v1",
+  "actual": {
+    "producer": "47110704060/1/H010-alpha5-K41-F1p875-extended-material-actual-parent/15726956570/6bfb7678365259dd3cde7acfa92da87894b13f6ba248d5eeea3100e89a7117f2",
+    "receipt_sha256": "3e438ca67ea9728f18907df5347c48218d7b2c962faca44b698aba81270a496d",
+    "document": "phase_F1p875.json",
+    "document_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+    "contract": "787782964cb3d4acda3e9f7de32ca95262beb3ca1b8a1eae921ec38401e28b67",
+    "member": "states/K41_corrected.npz",
+    "npz_sha256": "9450c8562d0d8b7d3404d8c4b85af97daefd68ba4f59cb82708559186c0e97c4",
+    "x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba"
+  },
+  "fixed_control": {
+    "h_mm": 0.1,
+    "angle_degree": 5,
+    "M": 5,
+    "native_material_grid": [
+      48,
+      128
+    ],
+    "phase_density_degree": 1.875,
+    "source_azimuth": 256
+  },
+  "comparison": "Retain all 1452 actual K41 directions and the signed free-phase equilibrium. Add 264 global meridian directions at the same M5, 48-ring controls and F1.875 dictionary. Measure G3, G5 and independent shifted G5; compare each observable with the signed K41/G5 on its own fine denominator."
+}

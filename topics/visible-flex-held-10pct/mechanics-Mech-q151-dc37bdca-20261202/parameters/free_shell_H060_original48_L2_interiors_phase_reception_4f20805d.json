@@ -1,0 +1,11 @@
+{
+  "run": "47106720222",
+  "job": 144254473305,
+  "case": "H060-L2-interiors-phase-source-bank-restored",
+  "producer": "bbcdbeb25cdf2901a58e8b906116fa2fedcd56ff",
+  "artifact_id": 15726146314,
+  "zip_bytes": 825092,
+  "archive_sha256": "e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+  "manifest_path": "results/runs/47106720222/extension-1-H060-L2-interiors-phase-source-bank-restored/run.json",
+  "manifest_sha256": "af2d53a575d196adfa006176e0461c0092ad82907c360520da16df7a605cb2ad"
+}
