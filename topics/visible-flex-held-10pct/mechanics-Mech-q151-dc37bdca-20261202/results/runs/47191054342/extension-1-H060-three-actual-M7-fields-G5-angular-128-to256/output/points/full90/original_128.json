@@ -1,0 +1,53 @@
+{
+  "x_sha256": "b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437",
+  "source_field": {
+    "member": "points/full90/states/b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437.npz",
+    "x_sha256": "b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437",
+    "npz_sha256": "09e85c037991e98c0bf83c6f7b56f3bee5408ef719aa00491ff103ee7f89b6e9",
+    "iteration": 65
+  },
+  "signed_full_gradient_sha256": "0313aa5cd97c6b609404c3ade08faba3a59136aabb3dc6de00cdf69168697ccf",
+  "original_reported": {
+    "projected_inf": 3.1307500153921104e-06,
+    "retained_M5_projected_inf": 3.1308665931457187e-06,
+    "retained_M5_affine_reactions_N": [
+      17.19886051959837,
+      1.0152445251163377e-06
+    ]
+  },
+  "current_principal_metric": {
+    "projected_inf": 3.131341194133325e-06,
+    "projected_l2": 1.252205469683104e-05,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 8.977422205948919,
+    "S_mm": 2.031758737227168e-15,
+    "C_over_C0": 1.0000000000000024,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 2.1316282072803006e-14,
+    "pose_error": 3.121496117142186e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 17.198860522155428,
+    "torque_Nm": 1.762671554132224e-08,
+    "retained_M5_projected_inf": 3.1314577716145815e-06,
+    "retained_M5_affine_reactions_N": [
+      17.19886051959834,
+      1.0152445238664765e-06
+    ],
+    "source_observables": {
+      "energy_J": 0.15629564963392778,
+      "membrane_J": 0.004732957525071642,
+      "bending_J": 0.15156269210885615,
+      "mid_abs": 0.0017770629361065066,
+      "exterior_abs": 0.009576185983918989,
+      "interior_abs": 0.009738643244685864,
+      "min_area_ratio": 0.9986908006072399,
+      "surface_abs": 0.009738643244685864
+    },
+    "complete_and_retained_stationary": true
+  },
+  "retained_metric_sha256": "a1009d7891d4d15d9e98da8987da00228365a06ae52e8897fc398190e1449c91",
+  "retained_metric_is_current_M7_angular_principal_submatrix": true,
+  "original_retained_metric_or_basis_bitwise_equality_claimed": false
+}

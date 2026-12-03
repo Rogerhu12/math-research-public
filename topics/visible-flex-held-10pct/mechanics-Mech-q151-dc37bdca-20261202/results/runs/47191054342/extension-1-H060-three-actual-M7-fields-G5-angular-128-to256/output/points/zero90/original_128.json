@@ -1,0 +1,53 @@
+{
+  "x_sha256": "5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1",
+  "source_field": {
+    "member": "points/zero90/states/5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1.npz",
+    "x_sha256": "5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1",
+    "npz_sha256": "057c0434695d38ab43680f96108bf575367dded1dc5c74679159e703da57a3c9",
+    "iteration": 26
+  },
+  "signed_full_gradient_sha256": "f282fc823ec14047940b60177d50a400ae19ee475dab1828d6b8fbe9a490a643",
+  "original_reported": {
+    "projected_inf": 1.6612255059419497e-06,
+    "retained_M5_projected_inf": 1.6612275218127508e-06,
+    "retained_M5_affine_reactions_N": [
+      8.740423543456368,
+      4.802101421344877e-08
+    ]
+  },
+  "current_principal_metric": {
+    "projected_inf": 1.6612253199687094e-06,
+    "projected_l2": 8.817651138407175e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 0.0,
+    "S_mm": 3.86699381028056e-18,
+    "C_over_C0": 0.0,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 3.86699381028056e-18,
+    "pose_error": 1.3184722411074823e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 8.740423464365842,
+    "torque_Nm": -6.759832687186736e-20,
+    "retained_M5_projected_inf": 1.6612273196384953e-06,
+    "retained_M5_affine_reactions_N": [
+      8.740423543456354,
+      4.802100686887578e-08
+    ],
+    "source_observables": {
+      "energy_J": 0.04377475747516679,
+      "membrane_J": 0.0014278199703791873,
+      "bending_J": 0.0423469375047876,
+      "mid_abs": 0.0009386478990041276,
+      "exterior_abs": 0.005187730429635288,
+      "interior_abs": 0.004442007193771061,
+      "min_area_ratio": 0.9992943737754244,
+      "surface_abs": 0.005187730429635288
+    },
+    "complete_and_retained_stationary": true
+  },
+  "retained_metric_sha256": "c6b718b44d3e77de919f3b60acdda2a95a8f485402fe035adf1ed3bc9207146e",
+  "retained_metric_is_current_M7_angular_principal_submatrix": true,
+  "original_retained_metric_or_basis_bitwise_equality_claimed": false
+}

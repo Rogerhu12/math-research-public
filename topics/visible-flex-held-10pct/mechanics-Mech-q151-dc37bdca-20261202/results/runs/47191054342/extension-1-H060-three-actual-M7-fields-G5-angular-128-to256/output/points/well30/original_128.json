@@ -1,0 +1,51 @@
+{
+  "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134",
+  "source_field": {
+    "member": "points/well30/states/4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134.npz",
+    "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134",
+    "npz_sha256": "fae627c9581d07e9666b48107069bb6f0b10641ebf88973c75d306e612bb9d8b",
+    "iteration": 35
+  },
+  "signed_full_gradient_sha256": "c26d1aa8565bf3897a04edd4f5476c7fadfbbbcd5d8286c105c16bc8ba5c520c",
+  "original_reported": {
+    "projected_inf": 1.1473753696902577e-06,
+    "retained_M5_projected_inf": 1.0121340164962569e-06,
+    "retained_M5_affine_reactions_N": [
+      7.99586136330604
+    ]
+  },
+  "current_principal_metric": {
+    "projected_inf": 1.147375337483684e-06,
+    "projected_l2": 7.264874494185804e-06,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 4.348111406381265,
+    "S_mm": 0.0,
+    "C_over_C0": 0.4843385224212786,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 0.0,
+    "pose_error": 2.553599692811659e-12,
+    "constraint_pose_pass": true,
+    "C_reaction_N": null,
+    "torque_Nm": 0.06953379203515517,
+    "retained_M5_projected_inf": 1.0121339858076742e-06,
+    "retained_M5_affine_reactions_N": [
+      7.995861363306057
+    ],
+    "source_observables": {
+      "energy_J": 0.03401977328948733,
+      "membrane_J": 0.0011380426908559017,
+      "bending_J": 0.032881730598631434,
+      "mid_abs": 0.0008684557499981725,
+      "exterior_abs": 0.004655323964571071,
+      "interior_abs": 0.004237401985884092,
+      "min_area_ratio": 0.9993438494239062,
+      "surface_abs": 0.004655323964571071
+    },
+    "complete_and_retained_stationary": true
+  },
+  "retained_metric_sha256": "c6b718b44d3e77de919f3b60acdda2a95a8f485402fe035adf1ed3bc9207146e",
+  "retained_metric_is_current_M7_angular_principal_submatrix": true,
+  "original_retained_metric_or_basis_bitwise_equality_claimed": false
+}

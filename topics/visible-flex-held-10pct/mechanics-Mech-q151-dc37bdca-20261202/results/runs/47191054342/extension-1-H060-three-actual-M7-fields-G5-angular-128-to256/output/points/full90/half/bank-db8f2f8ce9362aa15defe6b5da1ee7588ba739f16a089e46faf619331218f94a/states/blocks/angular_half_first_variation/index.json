@@ -1,0 +1,75 @@
+{
+  "completed": 556,
+  "contract_sha256": "27c12615de6ece2c2e26a5a109c247e24e807d93407e28d3c37a49d619f9ef83",
+  "members": {
+    "energy_Nmm": [
+      {
+        "file": "4059479588a740a5cb68f6f428f9ced341b8456d2d68bfb4fb9406ef0c6021e4.npz",
+        "sha256": "4059479588a740a5cb68f6f428f9ced341b8456d2d68bfb4fb9406ef0c6021e4",
+        "start": 0,
+        "stop": 3
+      }
+    ],
+    "gradient": [
+      {
+        "file": "b8e05bc4abe6e63cfe76a6f943c0609a2af532e8a6d99d478be18a8448d43318.npz",
+        "sha256": "b8e05bc4abe6e63cfe76a6f943c0609a2af532e8a6d99d478be18a8448d43318",
+        "start": 0,
+        "stop": 5055
+      }
+    ],
+    "min_area": [
+      {
+        "file": "2c18454d8223cacd6e06603ce03f5bbd7861fb3ff87f5129984349ca6dc6c129.npz",
+        "sha256": "2c18454d8223cacd6e06603ce03f5bbd7861fb3ff87f5129984349ca6dc6c129",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "peak_abs": [
+      {
+        "file": "47b3fc34fa1b47442caeab7bb49953460e339fb20c261a81d92080035fd3f121.npz",
+        "sha256": "47b3fc34fa1b47442caeab7bb49953460e339fb20c261a81d92080035fd3f121",
+        "start": 0,
+        "stop": 3
+      }
+    ]
+  },
+  "phase": "angular_half_first_variation",
+  "previous_members": {
+    "energy_Nmm": [
+      {
+        "file": "5fa92cdc4040a63c61e033aea76fe160b64126ffd9e8d92dbb609eb26fe7e04b.npz",
+        "sha256": "5fa92cdc4040a63c61e033aea76fe160b64126ffd9e8d92dbb609eb26fe7e04b",
+        "start": 0,
+        "stop": 3
+      }
+    ],
+    "gradient": [
+      {
+        "file": "c0a8ff48ad4da596ef9ccf7c40fb642a70ffb5869f05027b468039878632dad7.npz",
+        "sha256": "c0a8ff48ad4da596ef9ccf7c40fb642a70ffb5869f05027b468039878632dad7",
+        "start": 0,
+        "stop": 5055
+      }
+    ],
+    "min_area": [
+      {
+        "file": "2c18454d8223cacd6e06603ce03f5bbd7861fb3ff87f5129984349ca6dc6c129.npz",
+        "sha256": "2c18454d8223cacd6e06603ce03f5bbd7861fb3ff87f5129984349ca6dc6c129",
+        "start": 0,
+        "stop": 1
+      }
+    ],
+    "peak_abs": [
+      {
+        "file": "47b3fc34fa1b47442caeab7bb49953460e339fb20c261a81d92080035fd3f121.npz",
+        "sha256": "47b3fc34fa1b47442caeab7bb49953460e339fb20c261a81d92080035fd3f121",
+        "start": 0,
+        "stop": 3
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 556
+}
