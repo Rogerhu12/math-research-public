@@ -537,3 +537,8 @@
 ### 固定真实负出口、含原剪切的全重置窗与确切有理预算（2026-12-03）
 
 [.32有限参考](results/R938-a-finite-negative-entrance-and-a-thick-closed-reference-passing-every-mixed-waist-test.md)有完整D<2.38/reach≥.25及全部弱窗，但[强局部负门](results/R938-a-strong-negative-window-for-the-original-oval-before-the-first-characteristic-slope.md)在t=.064排其自然C¹二形分支，未扩大成任意C²排除。[固定.080001真入口](results/R938-a-fixed-true-negative-oval-outlet-and-the-complete-reset-angular-window.md)用Wiener估计给整个周期真实负段和嵌入，原出口M/L全部保留后正.96完整重置窗仍满足；还没有完整非轴帽。[正式Fraction回执](notes/2026-12-03-exact-rational-budgets-of-the-two-finite-entrance-references.md)47044121238/job144039538210给64/256整片及33严格余量全正。下一用真实同入口/同p的完整Cartesian帽解强三Gram和双主曲率。
+
+
+### 同一个冻结Codazzi势控制整个实际位置的度量和六jet（2026-12-03）
+
+[完整证明](results/R938-one-frozen-Codazzi-potential-bounds-the-full-physical-shoulder-Gram-and-recovers-its-six-jets.md)。冻结C¹ F后H/J由同F精确积分，两Codazzi恒等。真实Gauss缺陷w给角联络失配a=−∫wN，再给Δ=X_u−pe和整Gram算子界≤2d+d²，d为|w|的双径积分除p；不除L。另给a_u、Δ_u和完整有符号真实六jet，不能把规定二形当缺陷非零时的实际II。两宽腰真实archives可0PDE作此全域后验。
