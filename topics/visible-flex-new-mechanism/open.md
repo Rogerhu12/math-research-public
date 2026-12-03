@@ -138,3 +138,7 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 [固定双轴和固定端领的隐式长度图](results/R938-exact-circumferential-Gram-and-both-physical-mirror-axes-from-one-scalar-per-material-circle.md)已完整给出。每一纬线用弦图C=A+qd+Z及一个唯一正长度根λ，严格总长πp/2后按真弧长定义材料u，故Guu=p²逐点恒等；轴Y/Yu/Yuu以及两真径端二jet保留。需统一弦投影、短参考长度、非零Δ与Lλ余量，端领宽一次固定。构造不靠高频坏底或每t单独数表宣称C²。
 
 剩两强场B=Yt·Yu/p、V²−1=|Ct⊥|²−1。完整relative Gram=[[V²−1+B²,B],[B,0]]，谱范数及det有明确式。后继须在真新clock/两轴数据上解这两个全域场，并对同一隐式根/导数和同一p做有向精化；纬线自嵌不代整面/全法管。所有角圈与端含物理标签，不以shape代位置。
+
+### 2026-12-03：真实闭XYZ的镜轴区间失败与旧双侧桥的代码失败已回
+
+82eb/47026554237实际末两层是同一map f377f7f3，112bit真镜标签直接排1e−6（tt −.82194875、uu −.55277748）；[完整回报](notes/R938-the-direct-Cartesian-macro-waist-fit-fails-at-a-verified-physical-mirror-label.md)。93b22/47025970179在首次目标点云索引异常，0接受/0完整物理层；[回报及修复范围](notes/2026-12-03-the-first-shortened-middle-stopped-before-its-first-update.md)。886fc仅修索引供新g，不重跑原p已严格排除的厚目标。
