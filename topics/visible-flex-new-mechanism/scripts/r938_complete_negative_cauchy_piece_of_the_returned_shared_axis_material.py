@@ -152,13 +152,13 @@ def flow(y,profile,step,cfl):
     p,v,_=profile;n0=len(y)
     dense=resample(y[:,:2],3*n0//2,axis=0)
     if np.min(dense[:,0])<=0 or not np.isfinite(dense).all():
-        raise SmallerStep("Dense RK stage lost its positive L chart")
+        raise SmallerStep(f"Dense RK stage lost L positivity, minimum {np.min(dense[:,0])}")
     _,md,nd=fields(dense,profile)
     if profile[2]<-1e-10:
         raise ArithmeticError("Restored negative piece changed curvature sign")
     speed=float(np.max((abs(md)+np.sqrt(max(0.,profile[2])/p))/dense[:,0]))
     if speed*step*n0/(2*np.pi)>cfl:
-        raise SmallerStep("Dealiased characteristic speed exceeds this step budget")
+        raise SmallerStep(f"Dealiased speed {speed} gives CFL {speed*step*n0/(2*np.pi)} above {cfl}")
     n=resample(nd,n0)
     m=y[:,1]/p**2
     Y=np.empty_like(y)
@@ -225,7 +225,7 @@ def independent_outlet(hist,dt,profile,gamma,e0,ee0):
     return reads
 
 
-def develop(state, nangle, panels, order, cfl=.65):
+def develop(state, nangle, panels, order, cfl=.65, on_ring=None, on_reject=None):
     """Integrate one selected negative piece, returning every retained true circle."""
     if nangle%8 or nangle<128 or not 12<=panels<=512 or not 12<=order<=96 or not .1<=cfl<=1.:
         raise ValueError("Unsupported full-ring resolution")
@@ -249,6 +249,8 @@ def develop(state, nangle, panels, order, cfl=.65):
         diag=diagnostics(y,pr,gamma,e0,ee0)
         diag["t"]=float(t);reports.append(diag)
     snapshot(0.)
+    if on_ring is not None:
+        on_ring(0,knots[-1],reports[-1],u,gamma,e0,ee0,steps,discarded_stages)
     for left,right in pairwise(ts):
         # Each saved outlet has nine genuine constant-step samples in the
         # preceding panel. They give two independent radial step sizes.
@@ -272,6 +274,10 @@ def develop(state, nangle, panels, order, cfl=.65):
                 break
             except SmallerStep as exc:
                 discarded_stages+=calls
+                if on_reject is not None:
+                    on_reject(dict(panel_start=float(left),panel_end=float(right),stage_t=float(t),
+                                   attempted_uniform_substeps=count,discarded_stage_calls=calls,
+                                   total_discarded_stages=discarded_stages,reason=str(exc)))
                 if attempted>=10:
                     raise ArithmeticError("Full negative development cannot resolve this fixed interval") from exc
                 attempted+=1;count*=2
@@ -281,6 +287,8 @@ def develop(state, nangle, panels, order, cfl=.65):
         reports[-1]["maximum_dealiased_stage_speed"]=highest
         reports[-1]["maximum_observed_CFL"]=h*nangle*highest/(2*np.pi)
         reports[-1]["independent_position"]=independent_outlet(stack,h,prof.at(right),gamma,e0,ee0)
+        if on_ring is not None:
+            on_ring(len(knots)-1,knots[-1],reports[-1],u,gamma,e0,ee0,steps,discarded_stages)
     t,p,Z,e,T,N,S=map(np.asarray,zip(*knots,strict=True))
     X=gamma[None]+Z
     final=reports[-1];ids=[0,nangle//4];ar=np.arange(2)
@@ -307,3 +315,107 @@ def develop(state, nangle, panels, order, cfl=.65):
                 inherited_fixed_material_difference=identity,initial_full_waist_closure=closure,
                 initial_noncircular_CFL_guess=float(fixed),discarded_stage_evaluations=discarded_stages,all_rings=reports,whole_negative_accuracy_certified=False)
     return frames,status
+
+
+
+def main():
+    import argparse
+    import hashlib
+    import io
+    import json
+    from pathlib import Path
+    import time
+    import traceback
+    import zipfile
+
+    parser=argparse.ArgumentParser(description=__doc__)
+    for key in ("config","parent","out"):
+        parser.add_argument("--"+key,type=Path,required=True)
+    opt=parser.parse_args();cfg=json.loads(opt.config.read_bytes());out=opt.out
+    out.mkdir(exist_ok=True,parents=True);start=time.perf_counter_ns()
+    def digest(path):
+        return hashlib.sha256(path.read_bytes()).hexdigest()
+    def meta(path):
+        return dict(name=path.name,bytes=path.stat().st_size,sha256=digest(path))
+    doc=dict(status="entered",levels=[],source_sha256=digest(Path(__file__)),
+             old_negative_PDE_reintegrations=0,entire_fixed_g_closed_XYZ=False,
+             all_angle_spindle_join=False,whole_reach=False,distinct_unmarked_images=False)
+    def save():
+        doc["science_ns"]=time.perf_counter_ns()-start
+        file=out/"summary.tmp";file.write_text(json.dumps(doc,allow_nan=False)+"\n")
+        file.replace(out/"summary.json")
+    save()
+    try:
+        spec=cfg["parent"];sfile=opt.parent/"summary.json"
+        if digest(sfile)!=spec["summary_sha256"]:raise ValueError("Different shared-clock return")
+        parent=json.loads(sfile.read_bytes());row=parent["levels"][spec["source_level"]]
+        chosen=row["checkpoint"];file=opt.parent/chosen["name"]
+        if chosen!=spec["files"][0] or meta(file)!=chosen:raise ValueError("Different finalized shared-axis controls")
+        with np.load(file,allow_pickle=False) as src:state={k:src[k].copy() for k in src.files}
+        if not np.array_equal(state["controls"],np.array(row["controls"])):raise ValueError("Physical controls changed")
+        pars=parent["material_parameters"]
+        if (pars["waist_R"],pars["waist_b"],pars["waist_smoothing"],pars["waist_halfheight"])!=(R,B,EPS,.01):
+            raise ValueError("Different physical waist")
+        doc["inherited"]=dict(run=spec["run"],job=spec["job"],source_level=spec["source_level"],
+            controls=state["controls"].tolist(),fixed_T=float(state["controls"][0]),fixed_peak=float(state["controls"][1]),
+            prior_axis_constraints_pass=row["physical"]["sampled_axis_constraints_pass"],
+            prior_axis_target_error=row["physical"]["endpoint_angle_radial_radius_height_max"],
+            prior_front_coverage_margin=row["physical"]["negative_margins"]["fronts"])
+        previous=None
+        for index,settings in enumerate(cfg["levels"]):
+            rec=dict(level=index,settings=settings,completed_rings=0,accepted_steps=0,rejections=[])
+            doc["levels"].append(rec);save()
+            prefix=out/f"full-negative-{index}-live-prefix.zip"
+            rec["recoverable_prefix"]=prefix.name
+            def reject(info):
+                rec["rejections"].append(info);save()
+            def persist(j,ring,diagnostic,u,gamma,e0,ee0,steps,discarded):
+                t,pr,Z,e,T,N,sh=ring
+                # Append and close each ZIP central directory before publishing
+                # the completed count. All previous physical rings survive a
+                # failure in a later stage or during aggregate-file creation.
+                data=dict(t=np.array(t),p=np.array(pr),displacement=Z,e=e,T=T,N=N,shape=sh)
+                if j==0:
+                    data.update(u=u,true_waist=gamma,true_waist_u=e0,true_waist_uu=ee0,
+                                controls=state["controls"])
+                buf=io.BytesIO();np.savez_compressed(buf,**data)
+                with zipfile.ZipFile(prefix,"w" if j==0 else "a",compression=zipfile.ZIP_STORED) as arc:
+                    arc.writestr(f"ring-{j:04d}.npz",buf.getvalue())
+                rec.update(completed_rings=j+1,accepted_steps=steps,discarded_stage_evaluations=discarded,
+                           latest_completed_diagnostic=diagnostic)
+                rec["maximum_dealiased_stage_speed"]=max(rec.get("maximum_dealiased_stage_speed",0.),
+                    diagnostic.get("maximum_dealiased_stage_speed",0.))
+                save()
+            arrays,report=develop(state,settings["angular"],settings["radial_panels"],settings["waist_order"],
+                                 cfg.get("cfl",.65),persist,reject)
+            dest=out/f"full-negative-{index}.npz";tmp=out/f"full-negative-{index}.tmp.npz"
+            np.savez_compressed(tmp,**arrays);tmp.replace(dest)
+            rec.update(checkpoint=meta(dest),whole_negative=report,final=report["all_rings"][-1])
+            if previous is not None:
+                prior_at=previous["u"]
+                if len(arrays["u"])%len(prior_at):raise ValueError("Independent angles do not have nested physical labels")
+                stride=len(arrays["u"])//len(prior_at)
+                if np.max(abs(arrays["u"][::stride]-prior_at))>3e-14:raise ValueError("Physical label addresses changed")
+                rec["outlet_change_at_common_labels"]={k:float(np.max(np.linalg.norm(arrays[k][-1,::stride]-previous[k][-1],axis=-1)))
+                    for k in ("X","e","T","N","shape")}
+                rec["outlet_gain_jets_change"]=np.max(abs(arrays["negative_outlet_axis_gain"]-previous["negative_outlet_axis_gain"]),axis=1).tolist()
+            # All retained rings, waist, controls and independent readings now
+            # reside in the checked aggregate and summary; release the duplicate
+            # live archive only after the completed checkpoint is persisted.
+            rec["recoverable_prefix"]=None;save()
+            prefix.unlink()
+            previous=arrays
+            print("FULL_NEGATIVE_SHARED_AXES",json.dumps(dict(level=index,map=rec["checkpoint"],
+                      outlet=rec["final"],refinement=rec.get("outlet_change_at_common_labels"),
+                      gain_change=rec.get("outlet_gain_jets_change")),allow_nan=False),flush=True)
+        doc["status"]="returned complete new negative circles on two resolutions of the same material";save()
+    except Exception as exc:
+        doc.update(status="partial",error=repr(exc),traceback=traceback.format_exc())
+        for level in doc["levels"]:
+            path=level.get("recoverable_prefix")
+            if path and (out/path).exists():level["recoverable_prefix_state"]=meta(out/path)
+        save();raise
+
+
+if __name__=="__main__":
+    main()
