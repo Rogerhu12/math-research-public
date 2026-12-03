@@ -60,4 +60,29 @@ must be compatible with every other diameter upper bound. Here any bound $k\ge10
 
 The old design diameter $2.84$ is itself impossible under the target reach throughout $0\le\sigma\le.64$ on the same metric. Use (2) with the slightly stronger $z_A>.506$, and $h(1-\cos(R/h))\ge1-\sin(181/400)>.562$. For the two end angles use $a_0=.12$, $b_0=.4525$. With $k$ as in (4) their two linear upper bounds intersect in the interval and have common peak $\eta_k=(a_0+b_0+.9k)/2<\pi$. Thus the integrated vertical rise is at least $[2\sin\eta_k-\sin a_0-\sin b_0]/k$, with $\sin a_0+\sin b_0<.558$ (the alternating Taylor bounds at $.4525$ give $\sin b_0<.438$). Starting from $D>8/3$, successively take $k=3.75,3.55,3.46$. The corresponding values $\sin\eta_k$ exceed $.918,.950,.962$, respectively, by $\cos(\eta_k-\pi/2)\ge1-(\eta_k-\pi/2)^2/2$. With each $k$, (4) gives respectively $D>2.8176,\ D>2.892,\ D>2.92$, legitimizing each next upper bound on curvature. This diameter budget calls for a material witness exceeding $.876$ even at the smallest permitted diameter. The earlier measured lower reading $.85812$ is not an upper bound on the material displacement.
 
-The test applies within the imposed mirror sector and the physically reflected complete construction. Its proof does not constrain arbitrary nonsymmetric realizations of the fixed metric, and satisfaction of (4) alone supplies no solution of the mixed Gauss equation or a global normal tube.
+## The signed planar meridian excludes every spindle in the parent parameter interval
+
+The symmetry gives more than the spherical tangent bound in (3). At the short-axis label the whole meridian is in $x=0$. Write its oriented unit tangent as $(0,\sin\theta,\cos\theta)$, with a continuous real lift. The actual low circular fan has **positive** outward radial derivative $p'/b$ at $A$, so $\theta(A)=a=\arcsin(7/60)$. From (1), $\theta(B)=-d$, where $d=\pi/2-R/h$. For all $0\le\sigma\le.64$ one has $a<d\le d_0=181/400$. If $k=10/D$, then $8/3<D\le3.2$ implies $kW<3.375<2\pi-a-d$. Thus no extra complete turn in the final angle is possible. At some bridge parameter $\tau$ the angle is zero, and $a/k\le\tau\le W-d/k$.
+
+On the segment from angle $a$ to zero, the absolute angle is bounded above by $\min(a+ks,k(\tau-s))$. Integrating its cosine gives a vertical gain at least $[2\sin((k\tau+a)/2)-\sin a]/k$. From zero to $-d$ the corresponding expression is $[2\sin((k(W-\tau)+d)/2)-\sin d]/k$. All peaks occurring here are between zero and $\pi$. Their sum is concave in $\tau$, so its minimum is at one of the two allowed ends. The first end gives the smaller value. Indeed the numerator at $\tau=a/k$ minus the numerator at $\tau=W-d/k$ is
+$$
+ 4\sin((d-a)/2)\,[\cos(kW/2)-\cos((a+d)/2)]\le0 .
+$$
+The bridge's vertical gain is consequently bounded below by
+$$
+ \frac{2\sin((kW-a+d)/2)+\sin a-\sin d}{k}.                     \tag{5}
+$$
+Its derivative with respect to $d$ is $[\cos((kW-a+d)/2)-\cos d]/k\le0$, since $kW\ge a+d$ and both arguments are in $[0,\pi]$. Thus the smallest right-hand side in this interval is obtained at $d_0$. The disk rise is also smallest at $\sigma=0$. Applying these two bounds simultaneously gives the following requirement under the proposed global reach:
+$$
+ 1\ \ge F(D):=\frac{2(z_A+1-\sin d_0)}{D}
+       +\frac{2\sin(4.5/D+(d_0-a)/2)+\sin a-\sin d_0}{5}.       \tag{6}
+$$
+On $(8/3,3.2]$ its derivative is
+$$
+ -\frac{2(z_A+1-\sin d_0)+1.8\cos(4.5/D+(d_0-a)/2)}{D^2}<0,
+$$
+because even $2(.505+1-.438)>1.8$. At $D=3.2$, the sine argument differs from $\pi/2$ by less than $.006$ (use $.116<a<.118$). Hence its sine exceeds $.9999$. With $\sin a=7/60$, $\sin d_0<.438$ and $z_A>.505$, the resulting right-hand side exceeds $2(1.067)/3.2+(1.9998+7/60-.438)/5>1.0025$. This contradicts (6) even at its minimum.
+
+This argument, due to the independent signed-meridian check of the cap construction, excludes **all** $0\le\sigma\le.64$ with the prescribed $W=.9$, $R=\pi/2-181/400$, true outlet and reflections. The earlier unsigned bound also excludes $.64\le\sigma\le.70$ directly: throughout this interval $0<d<.14$ and the pole rise is at least its value at $.64$. Consequently releasing $\sigma$ alone cannot meet the target in the parent material and symmetry class. A different bridge length or intrinsic polar disk, a new outlet, or a broader shape class must supply actual geometric room before a new full Gauss solve on that candidate is justified.
+
+The test applies within the imposed mirror sector and the physically reflected complete construction. Its proof does not constrain arbitrary nonsymmetric realizations of the fixed metric, and satisfaction of any single necessary endpoint test alone supplies no solution of the mixed Gauss equation or a global normal tube.
