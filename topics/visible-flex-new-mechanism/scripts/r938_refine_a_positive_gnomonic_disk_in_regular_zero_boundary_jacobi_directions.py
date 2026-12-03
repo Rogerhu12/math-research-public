@@ -42,7 +42,8 @@ def hessian_columns(x,y,modes,degree,rim):
 
 def as_monomials(modes,degree,c):
     # Convert once for rapid radial transport and independent Hessian comparison.
-    a=np.zeros((degree+3,degree+3),dtype=float)
+    n=max(degree+2,max(modes))+1
+    a=np.zeros((n,n),dtype=float)
     def add(m,radial,weight):
         for l,co in enumerate(radial):
             for k in range(0,m+1,2):
@@ -73,7 +74,7 @@ def background(x,y,h):
 
 def lattice(rim,nr,nu,shift,include_edge):
     # Two unrelated positive quadrant grids for working and measurement.
-    t,w=roots_legendre(nr)
+    t,_=roots_legendre(nr)
     v=(1+t)/2
     if include_edge:v=np.r_[0.,v,1.]
     u=np.unique(np.r_[0.,(np.arange(nu)+shift)*np.pi/(2*nu),np.pi/2])
