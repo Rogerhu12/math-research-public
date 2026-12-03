@@ -1,0 +1,91 @@
+name: Enclose the four normal tests of the actual wide waist in six body vectors
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-enclose-the-four-normal-tests-of-the-actual-wide-waist-in-six-body-fields-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/enclose-the-four-signed-normal-tests-of-the-actual-wide-waist-in-its-body-frame-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/enclose-the-four-signed-normal-tests-of-the-actual-wide-waist-in-its-body-frame-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_actual_wide_waist_normal_strip_in_six_material_body_fields.py
+            /topics/visible-flex-new-mechanism/scripts/r938_directed_time_and_angular_models_for_the_combined_physical_Gauss_residual.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_continuous_curvature_budget_of_one_frozen_Codazzi_potential.py
+            /topics/visible-flex-new-mechanism/computations/enclose-the-four-signed-normal-tests-of-the-actual-wide-waist-in-its-body-frame-20261203.json
+      - name: Match the official complete-position artifact digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          for name in ('moment_parent',):
+              p=cfg[name];m=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}"]))
+              assert m['id']==p['artifact'] and m['workflow_run']['id']==p['run'] and not m['expired']
+              assert m['size_in_bytes']==p['archive_bytes'] and m['digest']=='sha256:'+p['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: physical-time-moment-positions-of-both-wide-waists-47049343096-1
+          path: moment
+          run-id: 47049343096
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the same fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Enclose all material cells and signed distances of the single physical annulus
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,time,subprocess
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);config=base/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          for p,sha,digest in cfg['sources']:
+              raw=(base/p).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha and hashlib.sha256(raw).hexdigest()==digest
+          out=Path('body-strip');out.mkdir()
+          tick=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(base/cfg['source_path']),'--config',str(config),'--moment','moment','--out',str(out)])
+          receipt=dict(outer_actual_subprocess_ns=time.perf_counter_ns()-tick,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                       source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),returncode=code)
+          if (out/'summary.json').is_file():
+              raw=(out/'summary.json').read_bytes();s=json.loads(raw)
+              q=s.get('reading',{});rings=q.get('rings',[])
+              receipt.update(status=s['status'],error=s.get('error'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  contained_ns=s['contained_ns'],old_PDE=s['old_PDE'],old_Gram_repeated=s['old_Gram_repeated'],rings_completed=len(rings),
+                  settings=q.get('settings'),last_fully_proved=q.get('success_through'),first_inconclusive=q.get('first_inconclusive'),
+                  cut68=q.get('cut68'),last=(rings[-1] if rings else None),whole=q.get('all_seventy_four'))
+          (out/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('WHOLE_BODY_NORMAL_CERTIFICATE '+json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: fixed-wide-body-normal-strip-${{ github.run_id }}-${{ github.run_attempt }}
+          path: body-strip/
+          if-no-files-found: warn
+          retention-days: 7
