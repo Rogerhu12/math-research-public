@@ -454,3 +454,5 @@
 - **2026-12-03 / 首真实混合桥官返，未闭合**：[真.5肩、完整桥和单一 spindle](notes/2026-12-03-actual-mild-shoulder-mixed-bridge-and-single-spindle-return.md)。肩位置Gram随层下降但末仍5.3166e−5；末端三迹小而桥Gauss2.4337、单刚rim位置1.34007、pole散1.33492，盘Gram尾6147。完整900a18/e0983/c209e0后态与全部成本保存，继续真正强Gauss/同一盘/自身D。
 
 - **已证明（有明确对称范围）：** [R938：真实两端有向切线与极点高度排除整个原spindle区间](results/R938-the-physical-pole-height-excludes-the-returned-spindle-from-the-global-thickness-target.md)。原真.5肩、桥长.9、固定圆盘开口、两镜/上下反射下，σ∈[0,.70]均不可能reach≥D/10；signed经线过零后积分界给F(3.2)>1.0025，与真实腰焦距矛盾。不排任意非对称实现，不算本题完成。
+
+- **已证明：** [R938：双真实rim的完整clamped标量Codazzi图与单一物理极盘闭合](results/R938-a-complete-clamped-scalar-Codazzi-chart-for-the-two-true-rims-of-the-mixed-bridge.md)。所有零端迹的镜对称π周期Codazzi差由唯一mean-free标量及独立均值给出；T=−∂u²+pp″−p′²在偶频可逆，不除l或p′；强Gauss连同真实下边界消monodromy并给同一SE3盘及完整C²接口。旧材料厚度已排，此图用于新输入，不把条件性浸入当闭嵌入。
