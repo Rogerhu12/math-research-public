@@ -65,3 +65,5 @@
 - 2026-12-03 21:06（台北）：登记R29固定分母的原两点相对K₂类；亲读Kahn–Yamazaki2013 Def5.1/Rem5.2，补proper étale localization直接证原全层Kummer杯积零。核奇部Pic张量及ordinary真轨道的恰p^m成本，明确Q/K的Artin域差别；继续原normal与低字非零。
 
 - 2026-12-03 21:11（台北）：登记R30补η(p)=−1原normal Hilbert测度；全文读#16R33/R35，核H的共同理性归一、两周期mark、lag反号、semilinear +1和真实unramified restriction 2，准确常数200。独立核首两层Teich carry及奇数项额外p^k；继续实际tame降层与无限非零。
+
+- 2026-12-03 21:21（台北）：登记R31原交叉圆分norm的整分解，亲核dyadic因子、Gaussian/Dirichlet Gauss比、根单位及2z₀规范；亲读Huber–Kings Def3.1.6/Cor3.2.7、Shiratani p59，逆Tate两Euler皆非零。全文核#16R42任意阶usual比较并更新GAPS，合入R37/38、R41/55/58与新index文献范围；继续原低字和原normal有限迹非零。

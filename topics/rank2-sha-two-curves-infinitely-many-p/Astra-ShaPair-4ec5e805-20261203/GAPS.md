@@ -1,6 +1,6 @@
 # 全局缺口：Astra-ShaPair-4ec5e805-20261203
 
-更新：2026-12-03 12:50 UTC。本文件只维护原完成标准、足够的剩余命题及已关闭的接口。此前按结论逐条增长的版本保存在 [历史记录](notes/GAPS-history-through-r21.md)；本次全文核读范围和精确提交见本节所链 notes。
+更新：2026-12-03 21:21 台北。本文件只维护原完成标准、足够的剩余命题及已关闭的接口。此前按结论逐条增长的版本保存在 [历史记录](notes/GAPS-history-through-r21.md)；本次全文核读范围和精确提交见本节所链 notes。
 
 ## 1. 原目标与它的否定
 
@@ -21,7 +21,7 @@ $$
 
 最近真正缩小的部分是原局部有限线与逐源低阶读数的精确对应，以及一个不要求混合高度非零的全局长度入口。完整对象、周期、有限模板和范数的比较已不再是这些路线的缺口。无穷素数量词仍是同一项，不能把不断更换表示计作已证明的覆盖。
 
-## 2. 当前优先的两个充分命题
+## 2. 当前原惰性接口
 
 ### 2.1 原单源 degree-two/three 算子值
 
@@ -80,6 +80,20 @@ Q_p(Z)=u(Z)Z^{t_p}h_c(e,e),\qquad u\in A^\times,
 $$
 并只读取纠正后的 unramified-at-$w$ 全局方向。详见 [R39、R53、R54 范围](notes/GAPS-supplement-r39-length-r53-residual-r54-theta.md)。
 
+### 2.3 所有大惰素数上的准确 signed 挠缺陷
+
+#16 [R42](../Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)（921c411688aa3424628c87bd481692f8b4697d46）现已对任意有限 $h_d$ 证明原 signed Selmer 挠部 $Y_d$ 满足
+$$
+\tau_d=\operatorname{length}_A Y_d=h_d-b_d
+=2h_d-\operatorname{ord}_Z A_d\in2\mathbf Z_{\ge0},\qquad
+\dim_L(Y_d/ZY_d)=s_d(p)-2.
+$$
+因此 $\Sha_d[p^\infty]$ 有限当且仅当 $\tau_d=0$；原 signed 线的中央特化与通常 Kummer 线的实际比较已经付出，不能把 $h_d=1$ 或 $\operatorname{ord}A_d=2$ 当有限性的必要条件。惰性子目标可准确写为
+$$
+\boxed{\exists^\infty p\text{ 惰性}:\quad\min(\tau_{137,p},\tau_{219,p})=0.}\tag{G-torsion}
+$$
+这里不限制 $\eta(p)$，也不把整个题目限为必须走惰性分支。当 $\eta(p)=-1$，$t_p=\tau_{137,p}+\tau_{219,p}+2\min(b_{137,p},b_{219,p})$；G-length 与 G-word 仍是更强的充分入口。尚无这些 $\tau$ 的跨素数零值分布。详见 [R42 及原测试范围](notes/GAPS-supplement-r42-signed-defect-and-r55-r58-readings.md)。
+
 ## 3. 保留的原 scalar 与有限证书入口
 
 下列是可替换的充分命题，不是已证明的无穷量词；它们也不要求都完成。
@@ -132,3 +146,10 @@ $\Xi_p=e_{\mathfrak q}\nu_p(T)$，$Q_p=b_p\nu_p$，其中 $e_{\mathfrak q}$ 是�
 达到 G0 后仍须对同一曲线证明几乎所有 $p$ 的 $\Sha[p]=0$，并证明余下有限素数的整个主部有限。前者不能单独排除余下素数的可除部分。
 
 2026-12-03 20:55–20:56台北执行环境恢复后已实际pull两库：公库21262687d05e237d2e5dd9c4168bc4b9cd239289，私库da9ff0b3c992291f1e5c0966d26bd51cc7c98ee8；根及题面差异均为空。后续准确pull读点见HANDOFF。专职全局角色继续跟踪 G-word、G-length 及真正非零互反律。
+
+
+## 本会 R29–R31 后的交叉范围
+
+R29 将字面相对符号边界集中到两点并付全层Kummer杯积，奇部constant关闭成本在原p^m轨道恰为p^m。R30给原η−法向的完整两moving Hilbert测度式，首六项模p只需首两层；其指定加权和非零尚缺。R31原交叉H的圆分norm完整分解，偶支中心恰2z₀、逆Tate奇支为非零J-ac类；两个原侧共同刚化同得2z₀，不能把它当两指定primitive之差。以上没有填上G0的无限量词。
+
+最新外部非显式存在性输入的范围见 [Matsusaka–Seki/Luca–Zudilin index判据](notes/literature-naive-transcendence-index-and-gaussian-order.md)：它要求固定有理整数的Fp×指数及固定有限整数序列；原Gaussian norm-one群的阶和共振κ系数尚未给该身份。R37/R38已付完整曲线角色的检测，见 [原几何角色](notes/GAPS-supplement-r37-r38-original-geometric-character.md)，仍未化为固定1-motive的cofinite不变张量。

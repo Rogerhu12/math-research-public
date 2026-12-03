@@ -59,3 +59,5 @@
 - **R29（已证明）**：[原Robert除子的相对两点K₂类](results/R29-relative-two-point-k2-class-for-the-original-robert-divisors.md)。用固定p单位分母将真符号边界精确集中于O、X，给全层原Kummer杯积零；偶部proper投影为零，奇部由base constants闭合的必要Pic张量在真ordinary p^m轨道上恰有p^m成本。保留额外Tate权及K上J反圆分边界，未识别原两primitive中心差。
 
 - **R30（已证明）**：[原规范法向的两moving Hilbert测度式](results/R30-canonical-original-normal-from-ramified-hilbert-measures.md)。在η(p)=−1的正密度进程，用固定有理H=2¹²/ψ5付两周期tame轨道、lag、完整semilinear符号及degree2下降；精确200|Δ|²bν为两测度总和，前六数模p只读真实首两层，奇数项深环带全消。尚无无穷p非零。
+
+- **R31（已证明）**：[原交叉圆分轨道的整因式分解](results/R31-integral-cyclotomic-factorization-of-the-original-cross-orbit.md)。完整Gaussian/Dirichlet Fourier与Gauss常数给真实两支整圆单位分解；η(p)=+1的原Solomon中心恰2z₀，逆Tate特化则为非零J-ac类，两个Euler乘积1−p⁻²。共同中心差仍未识别，未将交叉非零代替usual低阶非零。

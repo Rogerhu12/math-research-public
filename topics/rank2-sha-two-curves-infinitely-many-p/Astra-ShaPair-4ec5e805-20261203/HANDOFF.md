@@ -54,6 +54,8 @@
 
 - R30：η(p)=−1原normal恰由两ramified Hilbert测度读出，200因子、二周期lag和首两层式完整；未给无限非零。
 
+- R31：原交叉系统完整整圆分解；偶支Solomon中心恰2z₀，逆Tate奇支为非零J-ac，仍非原中心差。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -61,8 +63,8 @@
 
 ## 最新同步与当前工作
 
-public_read_commit: c55d4eba81aebd0685ad1cb41a3d16e2cb22f69c
-public_pull_time: 2026-12-03 21:11 台北；根及题面差异为空。
+public_read_commit: 8e317a9b0806ad21f590c59b5ff88f3df137d337
+public_pull_time: 2026-12-03 21:22 台北；根及题面差异为空。
 private_read_commit: da9ff0b3c992291f1e5c0966d26bd51cc7c98ee8
 private_pull_time: 2026-12-03 20:56 台北；根差异为空，QUEUE多会话登记未变。
 
@@ -72,8 +74,8 @@ private_pull_time: 2026-12-03 20:56 台北；根差异为空，QUEUE多会话登
 
 R26完整公式保留原φ、σ、κ及两源；R27/R28已付实际局部基、整有限线和逐项消元，无条件首三Taylor数各零。接着从固定marked Eisenstein–Kronecker数的跨权同余求实际degree2/3非零；任何辅助固定值非零须回到原除p与抵消后才可用。
 
-保边界交叉侧：原H圆分范数的完整cyclotomic因式分解、η(p)=−1的原normal ramified Hilbert测度以及相对两点K₂类正登记；所有边界、Tate权、J-Artin校正及两个moving primitives保留。H¹(Q,Lη)=0不能替代H¹(K,Lη)=0，后者有J反圆分线。原BF/Hom非零、固定logU非零均尚未给通常低阶共同核的排除。
+保边界交叉侧：R29–R31已给相对两点K₂类、η(p)=−1原normal Hilbert式及原H整圆分解；所有边界、Tate权、J-Artin校正及两个moving primitives保留。H¹(Q,Lη)=0不能替代H¹(K,Lη)=0，后者有J反圆分线。原BF/Hom非零、固定logU非零均尚未给通常低阶共同核的排除。
 
-#14R43已付13固定角tame生成，R46复超越、R47分母抵消待证；R53全部大支持κ精确非零已付，但大素正估价预算O(n²log n)不由二次分母主项矛盾。其residual-type补充排除高p低权的同残余转移桥。R49/R54原ordinary整测度与固定正theta线已付，仍缺原unit logarithmic moment非零。#16R33/R35原normal p-unit与两moving Hilbert测度已全文读；p11 cubic仅模11零。
+最新全局接口：#16R42适用所有大惰p，原signed挠部Y_d的长度τ_d=h_d−b_d=2h_d−ord A_d偶且非负，dim(Y_d/ZY_d)恰usual Sha余秩，故finite iff τ_d=0，允许h_d任意；还缺无穷p minτ=0。在η−支t=τ137+τ219+2min b。#14R53精确κ非零与阶乘分母、R54原log-moment、R58完整tame型均未付该无限量词，#16R41最高Swan首位仍是原h_p²/p²。详见GAPS新R42/R55/R58 note。
 
 文献首轮及增量覆盖arXiv、已刊本、Hexagon、Zenodo、作者代码和openai/math。新的2612.00182固定1-motive Ogus比较尚未接到原算子，且群生成稠密不推出指定sequential-period多项式非零；复用母题已登记边界，未使用未审新稿。准确缺口与调整见GAPS及其新R39/R53/R54、holonomy、Ogus notes。继续实际无限素数存在性，不停在判据。
