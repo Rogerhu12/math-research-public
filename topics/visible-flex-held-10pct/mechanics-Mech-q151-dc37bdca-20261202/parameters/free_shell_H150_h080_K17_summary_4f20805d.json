@@ -1,0 +1,150 @@
+{
+  "schema": "q151-returned-signed-case-args-v3",
+  "runtime": "Python 3.11+ with NumPy; Node 18+ for the text summaries",
+  "case": "free-all-H150-h080-K17",
+  "run": "46931697963",
+  "job_id": "143649483014",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "artifact_id": 15686826846,
+  "artifact_bytes": 2491379,
+  "artifact_sha256": "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39",
+  "artifact_created_utc": "2026-12-03T04:45:48Z",
+  "receipt_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+  "receipt_git_blob": "ba1861e373379f13926af430b5952aaea19cfb04",
+  "receipt_path": "results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json",
+  "manifest_counts": {
+    "outputs": 333,
+    "state_npz": 324,
+    "raw_payload_digests_listed": 972
+  },
+  "member_sha256_reference": "All 333 original member SHA-256 and byte lengths, and all 972 advertised raw NPY payload SHA-256, are in outputs in the exact run receipt identified above.",
+  "source_text_sha256": {
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": "4afcf78e6038f81b8b3fa693a8f2e339a25173700b8a18ff364018b1e8299305",
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.csv": "a301b1d115e74f65d64b301dbb8922302baa0f64fa70e1f7ad0900bc7d6afba0",
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.json": "b54cf7976c9b00a352eeb5ca45715c00afc2e7f12d7612e748c0607671ade12b",
+    "run": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+    "phase_reference": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+    "reader": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": "d472e7eda49521b2ea24e7eb5d9e49210990695faee38394fde7e87e7c7c33f9",
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz": "536f10897182d0d3b4a6ac4530f00f52e2e2bb685267cefc0b215677bf08a50a"
+  },
+  "official_nonstate_members": {
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.csv": {
+      "bytes": 175790,
+      "sha256": "4afcf78e6038f81b8b3fa693a8f2e339a25173700b8a18ff364018b1e8299305"
+    },
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz": {
+      "bytes": 164523,
+      "sha256": "d472e7eda49521b2ea24e7eb5d9e49210990695faee38394fde7e87e7c7c33f9"
+    },
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.csv": {
+      "bytes": 154487,
+      "sha256": "e50a32b5032b043090ade9578e7b87f187054f7df43cb2ae05e35fcb5190287f"
+    },
+    "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json": {
+      "bytes": 321696,
+      "sha256": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0"
+    },
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.csv": {
+      "bytes": 51203,
+      "sha256": "a301b1d115e74f65d64b301dbb8922302baa0f64fa70e1f7ad0900bc7d6afba0"
+    },
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz": {
+      "bytes": 45261,
+      "sha256": "536f10897182d0d3b4a6ac4530f00f52e2e2bb685267cefc0b215677bf08a50a"
+    },
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.csv": {
+      "bytes": 44945,
+      "sha256": "495b81d4d428b8f0e354371dd6cc1d1b465d4f2d705cee9225256c4c25f4eee5"
+    },
+    "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5.json": {
+      "bytes": 95290,
+      "sha256": "b54cf7976c9b00a352eeb5ca45715c00afc2e7f12d7612e748c0607671ade12b"
+    },
+    "free_paths_run.json": {
+      "bytes": 1303,
+      "sha256": "0d448c43f247585ebec1f83e861279089c878931f9c25744667ba8733e8f9c55"
+    }
+  },
+  "byte_verification_at_text_recovery": {
+    "native_documents_and_independent_readback_text_confirmed": true,
+    "matching_text_parent_links": 324,
+    "matching_state_manifest_entries": 324,
+    "original_zip_rehashed": false,
+    "individual_npz_bytes_independently_checked": 0,
+    "raw_npy_payloads_independently_checked": 0
+  },
+  "script": "scripts/amplitude_case_summary_4f20805d.mjs",
+  "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+  "text_gate_script": "scripts/free_paths_returned_text_gates_4f20805d.mjs",
+  "text_gate_script_sha256": "adcd5e9ebfb5da4faaf732a630070ae62cfe692b91368c916bb8f07fb94f48cf",
+  "audit_script": "scripts/free_paths_recover_returned_case_4f20805d.py",
+  "audit_script_sha256": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+  "summary_files": {
+    "summary": "free_shell_H150_h080_K17_summary_4f20805d.json",
+    "states_csv": "free_shell_H150_h080_K17_states_4f20805d.csv",
+    "text_gate": "free_shell_H150_h080_K17_text_gates_4f20805d.json"
+  },
+  "output_sha256": {
+    "summary": "8d80db03d67fa462fa244740c7866323ae1bd3499a321720789282779e196d48",
+    "states_csv": "f227373fc1464b507e997b99dbb0f3afdc2db50779f885b191491a2aed7d07fe",
+    "text_gate": "e2176ead95c70e459833022d9948abd53cf039f428364ebf1792ba0cae075f40"
+  },
+  "argv": [
+    "results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json",
+    "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+    "results/free_shell_H150_h080_K17_summary_4f20805d.json",
+    "results/free_shell_H150_h080_K17_states_4f20805d.csv",
+    "15686826846",
+    "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+  ],
+  "text_gate_argv": [
+    "results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json",
+    "parameters/free_shell_H150_h080_K17_summary_4f20805d.json",
+    "results/free_shell_H150_h080_K17_text_gates_4f20805d.json"
+  ],
+  "audit_argv": [
+    "--archive",
+    "{official_artifact_15686826846.zip}",
+    "--receipt",
+    "results/runs/46931697963/extension-1-free-all-H150-h080-K17/run.json",
+    "--parameters",
+    "parameters/free_shell_H150_h080_K17_summary_4f20805d.json",
+    "--out",
+    "results"
+  ],
+  "zip_reproduction_contract": "Full audit verifies ZIP size and SHA, all 333 contents, 324 coefficient archives, 972 raw NPY payloads, stored native records and parents, before performing the two text reductions and comparing their three digests.",
+  "new_equilibrium_solves": 0,
+  "actual_transfer": {
+    "mode": "GitHub API during terminal outage",
+    "over_100000_bytes": [
+      {
+        "name": "run.json",
+        "bytes": 178653
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.csv",
+        "bytes": 175790
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+        "bytes": 164523
+      },
+      {
+        "name": "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24.json",
+        "bytes": 321696
+      }
+    ],
+    "compressed_readbacks_transferred": [
+      "4f20805d-amplitude-H150-h0.8-s48u128k17m5-a0_30_45_60_90-n24-readback.json.gz",
+      "4f20805d-cycle-H150-h0.8-s48u128k17m5-step5-readback.json.gz"
+    ],
+    "limitation": "These transfers exceeded the repository's text-only, <100000-byte API fallback. No further large or binary source transfer or chunking was used after identifying the error. No individual state NPZ was transferred by API."
+  },
+  "text_reproducibility": {
+    "check": "The same JavaScript CLI calculation and source ordering were replayed with in-memory I/O over the stored source bytes, reproducing all three SHA-256 values. The outputs contain no clock or runtime-version fields.",
+    "native_python_node_zip_run": false,
+    "byte_identity_on_other_runtimes": "The listed SHA-256 values are the observed output identities. The terminal runner checks the hashes explicitly. Matching output bytes on that runner still await execution."
+  }
+}
