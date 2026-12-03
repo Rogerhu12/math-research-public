@@ -68,3 +68,5 @@
 - [R31：两条原单源圆分轴的全局primitive与原交叉单位的Solomon导数](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)：形式H²全深不变，两个原杯积的primitive中心差模全层范数线唯一；其Bockstein正是原纯三次项。固定U识别为同一圆分单位的960次幂，Solomon类给核线。跨p的非零中心差仍未证明。
 
 - [R29：原纯圆分三次项与两组signed二次系数](results/R29-the-original-cyclotomic-cubic-and-the-two-signed-quadratic-coefficients.md)：共同局部signed框及同一全局单位给真实外积估值等式；精确Manin公式与PR整控制证明两原曲线在7、11的通常Sha主部均零。跨p原外积非零仍待证明。
+
+- [R32：原平滑杯积的整两点Bloch分布](results/R32-integral-two-point-bloch-distribution-for-the-original-smoothed-cup.md)：固定有理三函数的完整边界含两个移动项；两个独立纤维的分布在原分点域整成立，分母界不随p或层数变。原两正轴除参后的相对中心差仍需比较。
