@@ -1,0 +1,57 @@
+{
+  "contract": "c06bcf2e317243150a9f4bb97ce0048272cfd975f1ff54803bf48e7c0857459c",
+  "original_45_field": {
+    "member": "points/active_fixed_zero/states/7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6.npz",
+    "x_sha256": "7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6",
+    "npz_sha256": "0cae5bdddc1c0d97db133f6faf5279258daa96a2685dd4356a0c5022162eeeeb",
+    "iteration": 12
+  },
+  "incoming_true_arc": [
+    45,
+    135
+  ],
+  "first_failed_angle": 140,
+  "original_arc_producer": "47141520823/1/H060-actual-active45-zero-arc-read-including-140/15745202076/ed4583f250696b9fe0ce61e0409d3d3cf9667998d9f430e6cf07f32c3495ec32",
+  "actual_gradient_forces": [
+    {
+      "degree": "140",
+      "rule": "G3",
+      "x_sha256": "7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6",
+      "C_mm": "-6.661338147750939e-16",
+      "S_mm": "-3.552713678800501e-15",
+      "torque_Nm": "6.846804460999804e-19",
+      "radial_reaction_N": "-1.5206932123134507",
+      "S_reaction_N": "-8.624284899325678",
+      "full_inf": "1.140498123227096",
+      "retained_inf": "1.118651330590005",
+      "KKT": "False",
+      "U_J": "0.043882930486138096",
+      "Um_J": "0.001432243557044886",
+      "Ub_J": "0.042450686929093207",
+      "mid_abs": "0.0009857325787171406",
+      "out_abs": "0.005223337957334693",
+      "in_abs": "0.004532311431311147"
+    },
+    {
+      "degree": "140",
+      "rule": "G5",
+      "x_sha256": "7c7d1ff38bc753d1d366087de663272520531069ca1934377d2451813c5a69f6",
+      "C_mm": "-6.661338147750939e-16",
+      "S_mm": "-3.552713678800501e-15",
+      "torque_Nm": "6.846804468352177e-19",
+      "radial_reaction_N": "-1.520693213945999",
+      "S_reaction_N": "-8.624284908584475",
+      "full_inf": "1.1404981244515084",
+      "retained_inf": "1.118651331765161",
+      "KKT": "False",
+      "U_J": "0.04388293051674589",
+      "Um_J": "0.0014322435578884255",
+      "Ub_J": "0.04245068695885747",
+      "mid_abs": "0.0009857703102869575",
+      "out_abs": "0.005223377030673363",
+      "in_abs": "0.00453517001698752"
+    }
+  ],
+  "retained_original_metric_SHA256": "55e35aef5d2503911ff4cec21e2f4ef3d115b2e9db9ffb7ed498623d5ba7e35b",
+  "natural_matrix_is_deformed_stability": false
+}

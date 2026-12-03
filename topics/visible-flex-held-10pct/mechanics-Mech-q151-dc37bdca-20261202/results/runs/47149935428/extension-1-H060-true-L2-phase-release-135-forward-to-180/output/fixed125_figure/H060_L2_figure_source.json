@@ -1,0 +1,11 @@
+{
+  "points": 125,
+  "table_sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
+  "summary_sha256": "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48",
+  "renderer_sha256": "3b4a92110ce06f17b362a896764da8069bc7546f416f984be9a29deb9bc9557f",
+  "figure_sha256": "ac5314d6041e9e24b8c5e2b5c2d27689f8272fb4cf1ad66ae69b83992e81f0e7",
+  "figure_bytes": 213426,
+  "physical_solves": 0,
+  "source_integrations": 0,
+  "independent_branches_joined_by_plot": false
+}

@@ -1,0 +1,7 @@
+{
+  "contract": "a900e124eef0fecb9c229b9289f3b52db09e94eade29e1275f83c128a374f439",
+  "x_sha256": "f9f32013b5d7d1b90495ce3affcc5cb122d5f7cdd47b2371cef99d8ad781551f",
+  "member": "points/forward_a150/G3_force.npz",
+  "npz_sha256": "8ff7268584557511a11c8dae9e2d19cc5615a1fccc45b82d16e95304178d04eb",
+  "g_payload_sha256": "457e3fae91f829931a0d31ae1c02cdc7aeef48d649b99ba9945199eb85355180"
+}
