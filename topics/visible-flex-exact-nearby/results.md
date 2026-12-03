@@ -646,3 +646,5 @@
 - [R371. 任意有限幅的完整正帽曲率边界图](results/R371-global-full-curvature-charts-on-positive-rotational-disks.md)：短帽PC全局唯一；过半帽一次旋转后的P≥4 C̃全局唯一，其mean/cos2是真输出。全有限幅闭性、根本边界最大值/shear界和全八次变号已付；未给耦合不动点或任意输入κ<2.8。
 
 - [R372. 真正正重叠区的完整相等判据及一个实际mean](results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md)：双C/混合差谱与C、过半帽P≥4 C̃与内PC的全tensor比较；最后一种仅余一个mean或轴值。正指标/边界零和轴符号全付，另以极slope选择满足范围的真实mean；未给projected不动点。
+
+- [R373. 实际帽边界位置紧性给完整C²根拼接](results/R373-actual-cap-position-compactness-yields-a-complete-C2-parabolic-join.md)：R371真帽在simple根的统一II界；实际rim集趋真Γ+一次conormal选支推出全frame，凸投影/正Lip距离系数付Le–Savin C²边界，再由Gauss补全二jet。所需零位置差候选序列仍未构造。

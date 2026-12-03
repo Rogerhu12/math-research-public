@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 22:17 UTC（台北 2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 22:19 UTC（台北 2026-12-04）。
 **未达完成标准，持续研究。** 目标：连通闭材料面、一个固定度量、C²连续的精确C²嵌入族；闭固定握区H有内部且diamH≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改成材料位移不取消本题标准。
 
 ## 同步、规则和状态
 
-- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`4cc89b25930cbc0455e266fbce5f5c21f922a24b`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
+- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`77b72cea10faa4527b93b3b4017c0512a43c9dc0`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
 - 私库21:28 UTC实际pull至`476cc0100d081c8311f51b200a8ab61bf481c398`，README差异空，blob f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍是进行中（本会话/2026-12-04），原认领提交a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。
 - 每次pull检查两README差异，至少每小时同步；每条结论先pull再push。令牌仅临时CLI环境，不入文件。私库tree:0/depth1/cone+sparse-index；公开库仍部分克隆。21:40读取稿件时执行器短暂断线，继续推导并重试后21:41恢复。20:49及22:15共享磁盘满，分别在tmpfs核全现有对象后无损重打包；最近公开319093/私库212317对象前后集合完全一致，git恢复；前次执行器中断及私库恢复经过保留在下列归档。
 - 三子代理均gpt-6.2-astra/ultra：full_operator推完整非线性匹配，existence_route推有限恒弧带/变K帽，global_route专做完成标准/全局缺口/外部路线。详细当前缺口见[GAPS](GAPS.md)。每次工具中断后检查代理是否interrupted，并用followup_task恢复。
@@ -42,5 +42,7 @@
 - R371给同一固定正metric上任意有限幅的完整曲率图：短帽PC；过半帽P≥4 C̃（mean/cos2真实输出）。全局唯一、全幅曲率先验界、闭性均付；未知phase不再阻止选单帽，但耦合自洽仍未付。
 
 - R372证明同metric真正重叠区：内PC/外P≥4 C̃自洽后只余一个内mean或外轴值；该scalar为零就强迫全tensor相同。另付短球帽slope选真实mean（目标mean<1/a）。不动点/实际过零还未构造。
+
+- R373给同正metric实际帽rim位置趋真Γ的紧性→C²根拼接判据；须uniform prescribed C²、cofactor上界及一次conormal选支。凸图/距离系数/Le–Savin所有假设已核，C²恢复不是缺口；实际零位置差序列尚无。
 
 **下一步**：全函数混合接缝；保有有限曲率/长度和H/.58门。不把冻结Gauss系数、辅助wave聚焦、只匹配谱/轴值或条件几何窗当真闭面。研究持续，未达完成标准。
