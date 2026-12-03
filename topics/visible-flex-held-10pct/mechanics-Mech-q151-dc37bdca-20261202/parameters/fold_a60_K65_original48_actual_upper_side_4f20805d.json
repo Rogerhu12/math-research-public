@@ -1,0 +1,36 @@
+{
+  "schema": "q151-real-original-material-fixed-wall-branch-v1",
+  "kind": "bracket",
+  "sources": {
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/fold_K65_actual_side_brackets_4f20805d.py": "e14de5e9559abc7ae8983f4ad132dc6e9d272a5556ac5f45c453a83dbf6f52b9",
+    "scripts/fold_native_angle_actual_successor_4f20805d.py": "e53a8139a0e6a053c418490a2fe0535a1c5f1c6823764d041e43ffe1fbf76720",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/fold_source_inner_relax_4f20805d.py": "8fb3ebff14ed01f80fd51896943c0d29ea70b0ad03122fb25428e9f1a572e076",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e"
+  },
+  "side": "upper",
+  "relative_wall_step": 0.01,
+  "model_plan": "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+  "model_plan_sha256": "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+  "target_K": 65,
+  "center": {
+    "label": "center",
+    "producer": "47141520823/1/fold-source-a60-original-48ring-K49-to-K65-G3-G5/15749463697/6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+    "report": "rule_pair.json",
+    "report_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9",
+    "receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+    "field": "G5/segment-000/states/9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153.npz",
+    "npz_sha256": "9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153",
+    "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+    "progress_sha256": "71059ea43904be4077d049aef7a300108f47a7576ff195c5d3aab6e9c0c61f92",
+    "full_section_index_sha256": "89a25ac235cd3bb2fcff4f26d31f73c5eebcd05b51d5528622becc1c80871bcb"
+  },
+  "G3_source_pointer": {
+    "member": "G3/segment-000/progress.json",
+    "sha256": "c5c3e1a8d2846078b0cc4c0d7bf21530c6215200c1792949100b1002fc166a54"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-source-a30-original-48ring-K65-to-K81-G3-G5",
+      "script": "fold_actual_48ring_K65_to_K81_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a30_actual_original48_K65_to_K81_4f20805d.json",
+        "--request-sha",
+        "f9b07b8c8447be683b7b95566e681e6f2ebb8a902c42672f244c4f6b71cfcb74",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}

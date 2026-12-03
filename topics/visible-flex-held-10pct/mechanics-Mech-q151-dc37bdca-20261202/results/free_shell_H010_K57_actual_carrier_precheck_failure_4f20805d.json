@@ -1,0 +1,53 @@
+{
+  "schema": "q151-h010-k57-physical-carrier-precheck-stop-v1",
+  "run": "47151843517",
+  "job": 144415217738,
+  "producer": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+  "script_sha256": "16d4d014f14c415ac41ef7766884ffe5f31f82f396e1f974ae6121142b907e2c",
+  "artifact": 15752012305,
+  "archive_sha256": "ef0dc7e8542f2e26c99358d1a4e8caf3fdf350af03913c481731c8cd34981306",
+  "archive_bytes": 413,
+  "official_manifest": "results/runs/47151843517/extension-1-H010-phase5-true-K49-to-K57-fixed-F1p875/run.json",
+  "manifest_sha256": "62db82568ca9a61c94fa04c913a8ed115227854c791971237d3919c7378febd2",
+  "failure_receipt": "results/runs/47151843517/extension-1-H010-phase5-true-K49-to-K57-fixed-F1p875/output/incomplete.json",
+  "failure_sha256": "1da57833b78da5c3a2e1145283a811a2c1e95a5d7bd3e1dc94edfa9c50d26e22",
+  "failure": {
+    "status": "failed",
+    "reason": "The actual signed carrier transform or registered ring changed; keep the nonzero physical coefficients intact",
+    "exception": "ValueError",
+    "frames": [
+      {
+        "module": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py",
+        "line": 285,
+        "method": "main"
+      },
+      {
+        "module": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py",
+        "line": 98,
+        "method": "run"
+      },
+      {
+        "module": "single_F5_material_direction_4f20805d.py",
+        "line": 17,
+        "method": "require"
+      }
+    ]
+  },
+  "actual_previous_K49": {
+    "producer": "47133821200/1/H010-phase5-F1p875-K41-to-K49-registered-transfer-probes/15745189950/033497e4537e26cb6b927abb1a126edc97f56b0650996c10f5b3a02c27907307",
+    "receipt_sha256": "156eb7124450b271759c9ba847f94dbbca084e4f49adcebf290e659c321e3139",
+    "document": "K49_result.json",
+    "document_sha256": "d4cfc5f9dadeb1aa1107d300088fd6b3c6fb458b2a31a739cb3f084bfe33e26a",
+    "contract": "e1bce8f2e034ca1a7b758bed0c686dec5d06f09e598d912aa9e0fc5b605041be",
+    "member": "states/K49_corrected.npz",
+    "npz_sha256": "3d04a2edea36109e4895303b7508d5e2c5795bf2508136173c744f83f99f633b",
+    "x_sha256": "0759d0b40a5244662a3ece5be2f7cbec7a1a439933bf98a30211f6cc4e40e167"
+  },
+  "target_K": 57,
+  "compound_test_did_not_log_disagreeing_subexpression": true,
+  "complete_new_states": 0,
+  "source_gradient_and_Hessian_evaluations_at_K57": 0,
+  "original_K41_and_K49_archive_coordinate_matrices_present": false,
+  "archive_inspection": "Original immutable K41 and K49 manifests contain state and two gradient/total accumulators. The full raw-to-normalized matrix and signed six-jet arrays of the corrected K49 field were not archived. The producer recorded matrix and frequency-mask digests.",
+  "scope": "A cross-runner basis check ended before the first K57 evaluation. The signed K49 equilibrium and all of its recorded physical observations are retained."
+}

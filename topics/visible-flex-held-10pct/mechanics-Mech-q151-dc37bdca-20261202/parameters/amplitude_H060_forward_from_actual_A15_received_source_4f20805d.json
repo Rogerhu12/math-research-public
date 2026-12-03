@@ -1,0 +1,11 @@
+{
+  "run": "47151843517",
+  "job": 144415217895,
+  "case": "H060-L2-real-A15-forward-to-20-25-30",
+  "producer": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+  "artifact_id": 15752221563,
+  "zip_bytes": 228934,
+  "archive_sha256": "7612e8b8896f3777c63440fd259ad749a4354855a94c53d7a48afc5a981cb6d0",
+  "manifest_path": "results/runs/47151843517/extension-1-H060-L2-real-A15-forward-to-20-25-30/run.json",
+  "manifest_sha256": "97df20d625d1fb18f8fb189d3bbc7e50369fbdfb5f570958656554a24af469b9"
+}
