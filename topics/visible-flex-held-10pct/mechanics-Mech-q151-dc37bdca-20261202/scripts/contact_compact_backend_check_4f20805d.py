@@ -1,0 +1,177 @@
+"""Verify the compact common-grid backend at actual and perturbed saved F5 fields without solving an equilibrium."""
+import argparse
+import json
+import resource
+import tempfile
+import time
+from pathlib import Path
+
+import contact_compact_backend_4f20805d as back
+from contact_dense_seed_residual_4f20805d import elastic,matrix,view_at
+from contact_phase_analytic_source_4f20805d import AnalyticCapSpectrum
+from contact_waist_4f20805d import Band,SIGNS,rotate_z
+import numpy as np
+
+model=back.model
+
+
+def relative(a,b):
+    return float(np.linalg.norm(a-b)/max(1.e-30,np.linalg.norm(b)))
+
+
+def field_tests(sp,en,shell):
+    rng=np.random.default_rng(151)
+    cases=[]
+    for chart,extent,side in (('shoulder',model.L,-1),('cap',model.R,1)):
+        q=extent*np.array([.177,.731])
+        u=np.arange(256)*2*np.pi/256
+        packed=back.FourierFields.rings(sp,en,chart,q,side,u)
+        explicit=sp.columns(sp.spectra(chart,q,side),u)@en.modes[:,:en.r]
+        x=rng.normal(size=en.r);load=rng.normal(size=(6,len(q),len(u),3))
+        y=packed.apply(x)
+        maxcol=0.
+        for j in range(en.r):
+            v=np.zeros(en.r);v[j]=1.
+            maxcol=max(maxcol,relative(packed.apply(v).ravel(),explicit[:,j]))
+        target=explicit.T@load.ravel()
+        left=float(np.vdot(y,load));right=float(x@packed.adj(load))
+        cases.append(dict(chart=chart,side=side,normalized_columns=en.r,max_individual=maxcol,
+            random_field_relative=relative(y.ravel(),explicit@x),transpose_relative=relative(packed.adj(load),target),
+            work_relative=abs(left-right)/max(1.,abs(left),abs(right))))
+    x=rng.normal(size=shell.size)
+    dy=shell.basis.apply(x)
+    F=rng.normal(size=dy.shape)
+    g=shell.jet_adjoint(F)
+    l=np.vdot(dy,F);r=x@g
+    return dict(independent_chart_checks=cases,native_all_jet_virtual_work_relative=float(abs(l-r)/max(1.,abs(l),abs(r))))
+
+
+def objective(sh,contact,x,theta,d,penalty):
+    t=time.perf_counter();ue,g=sh.energy_gradient(x);ts=time.perf_counter()-t
+    t=time.perf_counter();e,c,gd,m,stats=contact.value(x,theta,d,penalty);tc=time.perf_counter()-t
+    return dict(u=ue+e,g=g+c,shell_gradient=g,contact_gradient=c,m=m,ce=e,force=-gd,
+                active=[s['active_nodes'] for s in stats['fingers']],shell_s=ts,contact_s=tc)
+
+
+def full_reference(old,base,sp,en,contact,cases,p):
+    results=[]
+    for x,theta,d in cases:
+        results.append(dict(shell_gradient=np.zeros(len(x)),contact_gradient=np.zeros(len(x)),
+            shell_energy=np.zeros(2),contact_energy=0.,drive=0.,gd=np.zeros(2),
+            stats=dict(h_mm=old.h,fingers=[dict(active_area_mm2=0.,active_nodes=0,peak_overlap_mm=0.,
+                pressure_normal_force_N=0.) for _ in range(2)])))
+    for chart,side,idx in model.groups(old):
+        for j in idx:
+            f=view_at(old,sp,en,chart,old.grid.q[[j]],base.grid.u,side,j)
+            y=f.grid.y0;w=base.weights[j:j+1];row=matrix(f)
+            for r,(x,_,_) in zip(results,cases):
+                energy,grad=elastic(y,row,x,w,old.Cm,old.Cb)
+                r['shell_energy']+=energy;r['shell_gradient']+=grad
+    for scan in contact.scans:
+        for j,q in enumerate(scan.q):
+            embedded=None if scan.native is None else scan.native[j]
+            f=view_at(old,sp,en,scan.chart,np.array([q]),scan.u,scan.side,embedded)
+            b=Band(f,scan.sign,scan.weights[j:j+1])
+            for r,(x,theta,d) in zip(results,cases):
+                rot=rotate_z(np.eye(3),theta).T
+                centers=contact.rest_centers.copy();centers[:,1]+=SIGNS*d
+                e,g,c,m,_=b.contribution(x,rot,np.zeros(3),centers,p.radius,p.penalty,r['stats'])
+                r['contact_energy']+=e;r['contact_gradient']+=g;r['drive']+=m[2];r['gd']+=c
+    return results
+
+
+def main():
+    parse=argparse.ArgumentParser(description=__doc__)
+    for key in ('cache','grid-dir','archive','out','reference-result'):
+        parse.add_argument('--'+key,type=Path,required=True)
+    a=parse.parse_args();a.nt=256
+    ref=json.loads(a.reference_result.read_text())
+    planfile=model.BASE/'parameters/contact_phase_halfstep_plan_4f20805d.json'
+    plan=json.loads(planfile.read_text())
+    with tempfile.TemporaryDirectory() as temp:
+        p,row,x,d,parent=model.unpack_parent(a,plan,Path(temp))
+        out=dict(stage='source',source=parent,index=3,x_sha256=model.rawsha(x),d_sha256=model.rawsha(d),
+            scripts_sha256={k:model.sha(model.HERE/k) for k in (Path(__file__).name,'contact_compact_backend_4f20805d.py','contact_dense_seed_residual_4f20805d.py','contact_dense_space_correction_4f20805d.py','contact_phase_analytic_source_4f20805d.py')},
+            reference_result_sha256=model.sha(a.reference_result),physical_states_optimized=0)
+        model.save(a.out,out)
+        old=model.FreeShell(a.cache,8,64,6,4,.6,angles=model.phase_angles(5.),grid_dir=a.grid_dir)
+        sp=AnalyticCapSpectrum(model.Q151Geometry.from_cache(a.cache),model.components)
+        out.update(stage='old_loaded',rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        model.save(a.out,out)
+        compact,_=model.fit_factor(old,sp);n=len(old.basis.extra)
+        en=model.Completion(compact[:,:n],compact[:,n:],sp,24,plan['relative_tolerance'])
+        out.update(stage='source_fit',rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+        model.save(a.out,out)
+        t=time.perf_counter()
+        base,rich,h,A=back.make_shells(a,old,sp,en)
+        out['reference_blocks_and_shell_seconds']=time.perf_counter()-t
+        W=rich.whitener(A);Wo=base.whitener(A[:,:old.size])
+        out['actual_W_dims']=[list(Wo.shape),list(W.shape)]
+        mask=((base.grid.d<=.1*D)&(base.grid.side>0))[:,None]
+        out['mean_pose_rows_relative']=relative(rich.frame(mask),A)
+        out['old_reference_block_exact']=bool(np.array_equal(base.reference_stiffness(),h[:old.size,:old.size]))
+        out['field']=field_tests(sp,en,rich)
+        out['stage']='shell';model.save(a.out,out)
+        t=time.perf_counter();ct=back.DynamicContact(old,base,sp,en,p)
+        out['contact_setup_seconds']=time.perf_counter()-t
+        theta=np.deg2rad(30.)
+        xr=np.pad(x,(0,en.r))
+        rng=np.random.default_rng(15130)
+        z=rng.normal(size=W.shape[1]);z/=np.linalg.norm(z)
+        probe=xr+W@(.01*z)
+        cases=[(xr,theta,d),(probe,theta+np.deg2rad(5.),d)]
+        initial_assembly=objective(base,ct,x,theta,d,p.penalty)
+        actual=[];diags=[]
+        for trial,ang,finger in cases:
+            actual.append(objective(rich,ct,trial,ang,finger,p.penalty))
+            diags.append(ct.diagnostics())
+        stored=ref['common_analytic_candidate_at_saved_state']
+        seed=actual[0];norm=lambda y:float(np.linalg.norm(y,np.inf))
+        out['seed']=dict(potential_J=seed['u']/1000,torque_Nm=seed['m']/1000,
+            force_N=seed['force'].tolist(),contact_J=seed['ce']/1000,
+            old_g_inf=norm(Wo.T@initial_assembly['g']),rich_g_inf=norm(W.T@seed['g']),
+            old_g_l2=float(np.linalg.norm(Wo.T@initial_assembly['g'])),rich_g_l2=float(np.linalg.norm(W.T@seed['g'])),
+            reference_old_g_inf=stored['scaled_in_old_space']['g_scaled_inf'],
+            reference_rich_g_inf=stored['scaled_in_actual_space']['g_scaled_inf'],
+            old_upper_constraint=norm((A[:,:old.size]/np.linalg.norm(A[:,:old.size],axis=1)[:,None])@x),
+            rich_upper_constraint=norm((A/np.linalg.norm(A,axis=1)[:,None])@xr),
+            old_rich_common_energy_difference_J=float((initial_assembly['u']-seed['u'])/1000),
+            old_rich_common_gradient_relative=relative(initial_assembly['g'],seed['g'][:old.size]))
+        out['dynamic_screen_at_seed_and_changed_angle']=diags
+        out['stage']='seed';model.save(a.out,out)
+        # Warm timings include the exact all-node position scan and its actual derivative rows.
+        timings={}
+        for sh,v in ((base,x),(rich,xr)):
+            measured=[objective(sh,ct,v,theta,d,p.penalty) for _ in range(5)]
+            timings[str(sh.size)]=dict(shell_seconds=[w['shell_s'] for w in measured],
+                contact_seconds=[w['contact_s'] for w in measured],total_seconds=[w['shell_s']+w['contact_s'] for w in measured])
+        out['warm_evaluation_timings']=timings
+        out['stage']='timed';model.save(a.out,out)
+        t=time.perf_counter()
+        independent=full_reference(old,base,sp,en,ct,cases,p)
+        out['full_all_band_reference_seconds']=time.perf_counter()-t
+        checks=[]
+        for (v,ang,_),measure,r in zip(cases,actual,independent):
+            full=r['shell_gradient']+r['contact_gradient']
+            checks.append(dict(theta_deg=float(np.rad2deg(ang)),coordinate_l2=float(np.linalg.norm(v)),new_coordinate_l2=float(np.linalg.norm(v[old.size:])),
+                potential_difference_J=float((measure['u']-sum(r['shell_energy'])-r['contact_energy'])/1000),
+                contact_difference_J=float((measure['ce']-r['contact_energy'])/1000),torque_difference_Nm=float((measure['m']-r['drive'])/1000),
+                force_abs_difference_N=np.abs(measure['force']+r['gd']).tolist(),
+                shell_gradient_relative=relative(measure['shell_gradient'],r['shell_gradient']),
+                contact_gradient_relative=relative(measure['contact_gradient'],r['contact_gradient']),
+                projected_gradient_relative=relative(W.T@measure['g'],W.T@full),
+                projected_gradient_abs_inf=norm(W.T@(measure['g']-full)),active_nodes=measure['active'],
+                full_active_nodes=[v['active_nodes'] for v in r['stats']['fingers']]))
+        out['full_reference_checks']=checks
+        out['peak_rss_kib_linux']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        fieldpass=all(max(s[k] for k in ('max_individual','random_field_relative','transpose_relative','work_relative'))<1.e-7 for s in out['field']['independent_chart_checks'])
+        out['passes_equivalence_checks']=bool(fieldpass and out['field']['native_all_jet_virtual_work_relative']<1.e-7 and
+            out['mean_pose_rows_relative']<1.e-7 and all(max(z[k] for k in ('shell_gradient_relative','contact_gradient_relative','projected_gradient_relative'))<1.e-7 and z['active_nodes']==z['full_active_nodes']
+            and abs(z['potential_difference_J'])<1.e-9 and abs(z['torque_difference_Nm'])<1.e-8 and max(z['force_abs_difference_N'])<1.e-7 for z in checks))
+        out['stage']='complete';model.save(a.out,out)
+
+
+if __name__=='__main__':
+    from q151_ritz import D
+    main()
+
