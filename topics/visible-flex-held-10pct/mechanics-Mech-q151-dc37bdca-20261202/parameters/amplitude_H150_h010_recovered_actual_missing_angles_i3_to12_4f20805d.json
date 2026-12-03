@@ -1,0 +1,113 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h010"
+  ],
+  "indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "degrees": [
+    45,
+    60,
+    90
+  ],
+  "incoming": {
+    "H150_h010-a45-i02": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a45-i02/point_result.json",
+      "document_sha256": "46693fea3d5cde9157b4d62d86da3f98b066b820881532408a8ea8c794405338",
+      "field": {
+        "member": "points/H150_h010-a45-i02/states/72fc345b391cedd23324a64321278fec21ce7519e6fc797e3af567dbaf26a4b0.npz",
+        "x_sha256": "72fc345b391cedd23324a64321278fec21ce7519e6fc797e3af567dbaf26a4b0",
+        "npz_sha256": "acdde56b92e4945926c29a6246b9ce4cc14f5e4b7dbe9c1f256ae7df859eccf7",
+        "iteration": 85
+      }
+    },
+    "H150_h010-a60-i02": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a60-i02/point_result.json",
+      "document_sha256": "e714ed3773d7b5e1dcf9f48f6ed691de8ce97b7342a76c497285fed60c07976a",
+      "field": {
+        "member": "points/H150_h010-a60-i02/states/4cc54b80ab62637fc8329ef3b541010012d97a8363e27e963fe80e4f8fb94cfd.npz",
+        "x_sha256": "4cc54b80ab62637fc8329ef3b541010012d97a8363e27e963fe80e4f8fb94cfd",
+        "npz_sha256": "640631b7c5f3e32284ba1043f6478f1aad18af3ca7b3860ef15ddde59d588b12",
+        "iteration": 98
+      }
+    },
+    "H150_h010-a90-i02": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a90-i02/point_result.json",
+      "document_sha256": "041ef5c2fd0fc2accddb34d3d498fdb48f1c807cd623f50242d4395893bfae1e",
+      "field": {
+        "member": "points/H150_h010-a90-i02/states/c82d8e645d8cf677570ac2b8d9df6773f2d5f9ca8b5c160f9b89e1291ee670ab.npz",
+        "x_sha256": "c82d8e645d8cf677570ac2b8d9df6773f2d5f9ca8b5c160f9b89e1291ee670ab",
+        "npz_sha256": "286c700bdad1c3357bcc5d9c78b3d20e1b9eaeefd15572e2f956192f4fa40934",
+        "iteration": 101
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h010-a45-i01": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a45-i01/point_result.json",
+      "document_sha256": "21e4d65b30004850fe2004a9e135a69c770b2a617c69a621a8772295b51535ba",
+      "field": {
+        "member": "points/H150_h010-a45-i01/states/582426e40d60f0f21b7193a40884a828d9798887ecefc4965646e579c8d4bccb.npz",
+        "x_sha256": "582426e40d60f0f21b7193a40884a828d9798887ecefc4965646e579c8d4bccb",
+        "npz_sha256": "36bf4b5c7a093568f0a6b24fe44e4a7c97b33535e740d2411155fab639ea88cd",
+        "iteration": 99
+      }
+    },
+    "H150_h010-a60-i01": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a60-i01/point_result.json",
+      "document_sha256": "6f846bd0ce826781cf616179fc5a4ec979ca9dea6021b6e7afc372844bc98b93",
+      "field": {
+        "member": "points/H150_h010-a60-i01/states/b6d9a8a370b4454a524dba5fa5178cbe38ec5c7424de78a1845fbf4d0590f489.npz",
+        "x_sha256": "b6d9a8a370b4454a524dba5fa5178cbe38ec5c7424de78a1845fbf4d0590f489",
+        "npz_sha256": "e175345f5f9079c119b7be631e8764155853cf637e45700490fd00b3d476486f",
+        "iteration": 109
+      }
+    },
+    "H150_h010-a90-i01": {
+      "producer": "47191054342/1/H150-four-L2-actual-i1-budget-fields-to-i2/15775370922/6a7ea215ff54fc7b70de5f77d21f4659be1e48eba2aba76d97ac143a710d3e91",
+      "manifest_sha256": "40b2a16cad3f0dd9a4d8749b4c672e64eeac65cddef5fe4d95332c64215c7352",
+      "document": "points/H150_h010-a90-i01/point_result.json",
+      "document_sha256": "156985fe2c67f10ddac825fc09f2a202f0e0be61a910bcaf107f8762c6cbaaf0",
+      "field": {
+        "member": "points/H150_h010-a90-i01/states/fb8d576b61d8747ece2c6d34bb9d227e6e07c8209a1204eff909d18c76d147f5.npz",
+        "x_sha256": "fb8d576b61d8747ece2c6d34bb9d227e6e07c8209a1204eff909d18c76d147f5",
+        "npz_sha256": "c6795651ff55e396ada55b630a3bc3fa648e7f0f57c206346581e4525b7f0855",
+        "iteration": 107
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Only the previously missing original-angle routes, using both actual assessed i1/i2 fields from the restored four-thickness calculation. Each descendant needs its own source equilibrium."
+}
