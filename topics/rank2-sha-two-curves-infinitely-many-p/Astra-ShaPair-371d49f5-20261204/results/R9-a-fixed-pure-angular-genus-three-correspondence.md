@@ -8,6 +8,8 @@ Let $E_d:y^2=x^3-d^2x$. Take the non-torsion rational points
 \[
  P=(-3136/25,77112/125)\in E_{137},\qquad Q=(-144,1980)\in E_{219}.
 \]
+For completeness, both original curves have group orders 8 and 12 at the good primes 7 and 11: pairing $x$ and $-x$ makes the quadratic-character sum zero at either prime. Prime-to-residue-characteristic torsion injects under good reduction, so their rational torsion has order dividing 4; the four rational 2-torsion points exhaust it. The displayed points have nonzero $y$ and are therefore nontorsion.
+
 Put $A=x(P), B=x(Q), r=137/A=-3425/3136,\ s=219/B=-73/48$.
 The four numbers $r,-r,s,-s$ are distinct and $AB=(672/5)^2$.
 The smooth projective normalization $H$ with function field

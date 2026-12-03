@@ -31,3 +31,6 @@
 - R9已推 `d41bc0e8a4fae06ae38452eb8181ddb642788513` 并通知#53/#55。本次pull到 `4ba83d9ea032f9f3ba0de99c5593991736fcff40`，根/题README差异为空。
 - 03:17附近终端断连；仍通过GitHub读完母题R1091/R1092及#52 R13，以工具内独立JS完成167/263负角色影和Miller计算，未将读取当pull。03:25终端恢复，/tmp旧脚本消失而workspace保留；将独立JS重建为本会验证源并成功执行。`verify_R9_marked_pairings.js` SHA256 `b1000f1f180f61730366ac32ced3b8b28d692a30ae6c4ccfd967dcf31ba3f7b2`，精确输出生成元61+124δ及108+68δ；不是Actions运行。
 - 根核Niziol1997 Th3.2、Nekovar–Niziol ThA(5–7)及§5.2原文图与Remark5.10；7的单值cokernel排除pφ不动后给Hf。核local finite–singular twist下降、Kummer正线值及全局互反补偿，未声称其为原Kato/compact类。
+
+- R9三补篇已推 `46f97e77df9f086e7736a72b8347711b8b35340c` 并通知#53/#55；数次非快进立即rebase，最近公库基 `e1c9821a942250a6c4faffc3a9b89d5dae05fdf2`，根题README无差。私库实际pull到 `379ae962c5719be9fbd1b4a9d7b2c239982b4234`，根README无差，仍为f91824ac blob。
+- R10根全文核#52 R13与原#14 R18：g在M+1次恰p^-1、整tame线性化等距、M整倍数支持、两次缩盘积分，以同一U−U^p整误差给全移动Gauss单位界。Mahler补篇逐项核q^(1+u)真作用、有限差分、互异分母计数与同一子式。未加入需独立验证的proper tame非中央消失。R9补两原有理点非挠的简短良约化证明。

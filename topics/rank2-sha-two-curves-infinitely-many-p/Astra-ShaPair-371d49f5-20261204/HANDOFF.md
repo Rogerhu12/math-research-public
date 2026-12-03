@@ -46,17 +46,19 @@ R9：对一组真实原有理点构造属三V4曲线及第三椭圆商C，原cro
 
 R9续：同一非零AJ在7/11满足四维角向张量的全部Bloch–Kato有限条件，7的乘法约化单独付清N/φ。真正图在q=167/263有负二次角色，其影与指定D给相反Frobenius线的非零Weil配对；完整local finite–singular函子性已证，仍无原两曲线compact的识别。独立JS精确实现复算全部数据。
 
+R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集合上，证明 v_(4/p²)(U)≥0，所有n次原t-jet的负估价≤floor(4n/p²)。因此该集合真实移动素数尾归一后为零；完整支付范数，没有逐p隐藏常数。普通Euler角列另由整数值多项式给精确移动费用，固定列数是O(n)。proper tame和全素代数性仍欠。
+
 ## 同步、规则与环境
 
 - 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留，未删其他会话数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
-- 私库最新实际 pull `44d4f8180c56dfd59f40e94ee4ff451b537f2b4f`；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
+- 私库最新实际 pull `379ae962c5719be9fbd1b4a9d7b2c239982b4234`（03:31前实际pull完成）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R9 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R10 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`e1c9821a942250a6c4faffc3a9b89d5dae05fdf2`；根与本题 README 差异均为空；检查时间 2026-12-04T03:29:39.553255+08:00。
+最近实际公库 pull/rebase：`a66c9f0df4ea67dffc675038c0eddc58e55f7769`；根与本题 README 差异均为空；检查时间 2026-12-04T03:41:34.241054+08:00。
 <!-- LIVE_PULL_END -->
