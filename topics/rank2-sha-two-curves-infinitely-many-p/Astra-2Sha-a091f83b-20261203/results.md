@@ -14,6 +14,8 @@
 
 - [R4：同一第三位读数扩展到全部充分大有理素数](results/R4-all-prime-third-digit-from-the-same-series.md)：用两完整常数项为零消掉分裂素边界分母；全部局部分支的含量严格读两原值共同整除，普通有限性由CLS返回原Q。
 
+- [R5：固定Kummer曲面Brauer界与两原通常群所在位置](results/R5-fixed-kummer-brauer-and-original-usual-groups.md)：Kummer的Brauer商阶≤16、指数≤4，原Sha奇部保留在乘积的反变代数Brauer中，不能据Kummer界消去。
+
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。任何共同函数、类群判据或几何边界都不等于无穷多个研究素数的结论。
