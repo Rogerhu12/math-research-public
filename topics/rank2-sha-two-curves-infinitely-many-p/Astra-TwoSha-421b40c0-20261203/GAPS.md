@@ -370,3 +370,8 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ### 21:13同行更新
 
 已全文读#16至R44及#17至R30的HANDOFF、全部新评论。#16R39整个第三ac平面D(0,Z,H)=0，不能再要求该方向非零；其原strict t≤4是另一充分入口但无无限上界。#16R42允许任意h的usual⇔原signed torsion Y=0，τ=2h−ordA；不能将μ=0代作此长度界。#17R28真degree2/3单源字非零仍充分；R29/R30保完整K2/Hilbert moving边界。原文已交专职代理逐篇对接。
+
+
+### R60范数补充：现有product-formula缺口已量化
+
+[完整预算](results/R60-supplement-global-norm-budget-for-the-original-theta-digit.md)已付真实全部arch均值及非p分母，不再将它们列为未知。原方向平均≤3/2+o1，因此至少1/4−o1的变角色共轭v<2；这并不选中原central角色。所有原bad条件的平均额外贡献只是2/φ(p−1)，不能压过3/4量级缺口。固定Gauss归一化同时移动finite和arch预算，无增益。

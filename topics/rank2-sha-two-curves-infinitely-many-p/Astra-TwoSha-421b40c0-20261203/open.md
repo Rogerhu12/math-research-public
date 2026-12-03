@@ -145,3 +145,6 @@ R55正theta补充已给来自原s的真实两同源差分，说明R56全部全�
 
 
 R60全部ordinary p的原measure和第一digit相位已付；继续与同一Robert乘积比较。正密度代数E非零只用一个非central共轭，不是原central非零见证。#16R44现给原ordinary pure中心全hKummer公式，已指定代理核原文，保留目标所需任意精度非零而非强制首位unit。
+
+
+R60范数补充已付全部复共轭和固定坏位预算，原角色选择仍缺。转向同一原Robert乘积的全h比较及原fixed截面特有关系，不再重复一般Parseval或分母控制。

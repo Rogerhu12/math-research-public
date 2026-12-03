@@ -320,3 +320,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R60：全部ordinary p的真实ray传输与对置位Fourier
 
 [R60完整证明](results/R60-all-ordinary-gaussian-rays-and-the-opposite-place-fourier-transform.md)。原tame标记scalar κπ=θ(𝔭)barπ/barψ_b(𝔭)给两个实际Euler：x非unit用参考α_b，y非unit用目标α_d；同一固定正theta测度与第一digit不改，可与#16普通分支相交。点导数给纯代数division-function式。对置位交换connected/étale后E=(πc°/α_d)g(χ⁻¹,ζ)∫y[y]^j dν°，Gauss估价j/(p−1)；只有j≡±1 mod4是该数的真共轭，只有j=1和对置−1为原central。正密度上由固定非零u_r构造一个unit共轭，故E代数非零。完整对置平均及central bad增益2/φ(p−1)精确，尚不足以控制原选定位。
+
+
+### R60补充：全部共轭的实际范数预算
+
+[完整证明](results/R60-supplement-global-norm-budget-for-the-original-theta-digit.md)。原point derivatives的Chern范数≤固定C；实际torsion Galois只重排a，Parseval使E所有arch共轭几何均值≤C(p−1)/sqrt([k(μ_(p−1)):k])，无须cyclotomic/torsion互不相交。固定potential-good模型、原origin刚化及完整导数frame使非p分母预算O(1)，包括旧坏位。E≠0时两Gaussian位合平均≤1/2+o1；结合对置平均≥−1/2，原方向至少1/4−o1的共轭v(E)<2。原判据只选一个tame角色；要由该预算直接矛盾须超过3/4角色同时v≥2，尚无此输入。
