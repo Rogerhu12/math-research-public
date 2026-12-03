@@ -1,20 +1,46 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue three actual held-history tasks; finish six preserved complete M7 spectra by numerical coordinate recovery with no reassembly; independently refine the original 60-degree fold angular space; continue both actual 90-degree thin pairs to h=.005; refine only the failed h=.010 barrier quantities in the same physical thickness.",
+  "purpose": "Continue six actual held-history refinements; preserve four accepted M7 section records while finishing two JSON-scalar outputs; independently read the saved M7 and true thin-pair source angular axes; continue only the remaining actual H150 amplitude histories from their own signed fields.",
   "source_parameters": [
-    "parameters/contact_H040_soft_i54_K12_K16_4f20805d.json",
-    "parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
-    "parameters/contact_H020_fixed_return_zero_and_torque_sources_4f20805d.json",
-    "parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json",
-    "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
-    "parameters/fold_true_a90_K65_common_h0005_4f20805d.json",
-    "parameters/fold_true_a90_K49_common_h0005_4f20805d.json",
-    "parameters/fold_actual_a90_common_h010_K65_to_K81_4f20805d.json",
-    "parameters/fold_actual_a90_K65_measured_48_64_rings_4f20805d.json"
+    "parameters/contact_H020_fixed_free_measured_90_K16_K20_4f20805d.json",
+    "parameters/contact_H020_soft_out295_K12_K16_4f20805d.json",
+    "parameters/contact_H020_soft_return295_K12_K16_4f20805d.json",
+    "parameters/contact_H080_actual_K24_M8_to_M12_at_270_4f20805d.json",
+    "parameters/contact_H080_fixed_sync_310_paired_sources_4f20805d.json",
+    "parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+    "parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json",
+    "parameters/amplitude_H060_actual_M7_G5_angular_128_to256_4f20805d.json",
+    "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+    "parameters/amplitude_H150_h010_actual_positive_i3_to12_4f20805d.json",
+    "parameters/amplitude_H150_h020_actual_positive_i3_to12_4f20805d.json",
+    "parameters/amplitude_H150_h040_h080_actual_positive_i3_to8_4f20805d.json",
+    "parameters/fold_actual_a90_common_h010_K65_angular128_256_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H040-compliant-free-270-K12-to-K16",
+      "name": "contact-H020-fixed-free-90-K16-to-K20",
+      "script": "contact_thin_fixed_peak_K16_K20_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_free_measured_90_K16_K20_4f20805d.json",
+        "--plan-sha256",
+        "169bc0d8b7bfd8cc2a65207a791d87153cc614cf4040f80f64847c1a9ef7e1cf",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H020-compliant-free-out295-K12-to-K16",
       "script": "contact_thin_compliant_history_K12_K16_4f20805d.py",
       "args": [
         "--cache",
@@ -24,9 +50,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H040_soft_i54_K12_K16_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_out295_K12_K16_4f20805d.json",
         "--plan-sha256",
-        "97beb81ba12b8c82c2b091ad8d169dd83afe021608430d4a818d6aef077c14e9",
+        "db7ab13f4065a7acfaaa9f4213d969ebd571fd7848c86569cc8041eb78a4954d",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -36,8 +62,8 @@
       ]
     },
     {
-      "name": "contact-H040-compliant-free-actual-force59-surface89",
-      "script": "contact_thin_compliant_saved_source_extrema_4f20805d.py",
+      "name": "contact-H020-compliant-free-return295-K12-to-K16",
+      "script": "contact_thin_compliant_history_K12_K16_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -46,9 +72,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H040_compliant_force_surface_saved_sources_4f20805d.json",
+        "{task}/parameters/contact_H020_soft_return295_K12_K16_4f20805d.json",
         "--plan-sha256",
-        "41410b409e8ba87468bd610dc18686ca40485cdcafa7c15bfbe5058bcd69a10b",
+        "d5ab120d2095bd393834b669ee590324987c9bc8c497f82b61b6ccb7096b6818",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -58,8 +84,8 @@
       ]
     },
     {
-      "name": "contact-H020-fixed-return-zero-two-releases-and-torque90",
-      "script": "contact_fixed_return_source_and_releases_4f20805d.py",
+      "name": "contact-H080-compliant-free-270-K24-M8-to-M12",
+      "script": "contact_H080_compliant_K24_azimuthal_M8_M12_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -68,9 +94,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_fixed_return_zero_and_torque_sources_4f20805d.json",
+        "{task}/parameters/contact_H080_actual_K24_M8_to_M12_at_270_4f20805d.json",
         "--plan-sha256",
-        "656019e6a670d5a430efdef35088363266948925ff76dc7c83594f3a318becbb",
+        "372128b32b7de8585d3a3040e265a0fad61b7c07452b9fff27445649be00b91e",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -80,8 +106,8 @@
       ]
     },
     {
-      "name": "H060-M7-finish-six-saved-spectra-direct-coordinate-recovery",
-      "script": "amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.py",
+      "name": "contact-H080-fixed-sync-310-actual-force-torque-pair-and-surface",
+      "script": "contact_actual_fixed_sync_source_histories_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -90,16 +116,60 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.json",
+        "{task}/parameters/contact_H080_fixed_sync_310_paired_sources_4f20805d.json",
+        "--plan-sha256",
+        "9d07c2e0ffd804afc924938e8a6f42ababdec7fddfee5881092f6ebd649b1ecc",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-soft-270-K16-finer-pads",
+      "script": "contact_thin_soft_measured_fine_pad_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_soft_i54_K16_fine_pad_4f20805d.json",
+        "--plan-sha256",
+        "7d052fa6d0c01b2466f84cc20733588a4e6e5901624635a74afc7475195068d1",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-M7-finish-two-well-JSON-scalars-preserve-four-sections",
+      "script": "amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/amplitude_M7_finish_saved_spectra_JSON_scalars_4f20805d.json",
         "--plan-sha",
-        "020555fbfbd71659f3fae4e9954648e7d436efef05723f211a69569a6316904e",
+        "5605deda698ba094edf5c9cc42358d4aa1b2470ad2d6c0295574d74f835c8c91",
         "--minutes",
         "270"
       ]
     },
     {
-      "name": "fold-source-a60-actual-original48-K65-M5-to-M7",
-      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "name": "H060-three-actual-M7-fields-G5-angular-128-to256",
+      "script": "amplitude_actual_M7_source_angular_union_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -107,58 +177,104 @@
         "{grid}",
         "--out",
         "{out}",
-        "--request",
-        "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
-        "--request-sha",
-        "6a534aeb39a7e3f7a25331ef041eaad864b8bcdd43a8a88ce66e94882b504086",
+        "--plan",
+        "{task}/parameters/amplitude_H060_actual_M7_G5_angular_128_to256_4f20805d.json",
+        "--plan-sha",
+        "afa379c0742868ce46b37e3222fc7d5ad194c2eb4a58f823a966059d3075b710",
         "--minutes",
-        "278"
+        "270"
       ]
     },
     {
-      "name": "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
-      "script": "fold_true_common_wall_continuation_4f20805d.py",
       "args": [
-        "--request",
-        "parameters/fold_true_a90_K65_common_h0005_4f20805d.json",
-        "--request-sha",
-        "fb28487a3b7376b8d077ec1d913747f6e06b6d0370bd9f8c20ddccf06bc66dff",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+        "--plan-sha",
+        "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
         "--minutes",
-        "274"
+        "270",
+        "--max-steps",
+        "125",
+        "--resume",
+        "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da"
+      ],
+      "name": "H150-four-L2-actual-i1-budget-fields-to-i2",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py"
+    },
+    {
+      "name": "H150-h010-actual-L2-positive-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_actual_positive_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "72aefd05474d4eda3d47f0a8279c13e253e27d1f638decf1c12693362ba1570c",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "85"
       ]
     },
     {
-      "name": "escape-a90-original64-K49-h010-to-h005-true-pair",
-      "script": "fold_true_common_wall_continuation_4f20805d.py",
+      "name": "H150-h020-actual-L2-positive-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
       "args": [
-        "--request",
-        "parameters/fold_true_a90_K49_common_h0005_4f20805d.json",
-        "--request-sha",
-        "ffc50f2f75e5e1bff26a42926aa833331f70849eb5617204da2212a66629d1d8",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_actual_positive_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "b8d2b838d14337fd9d90782904e2f65c1d10154f429c8d81101a55a3ce2f0991",
         "--minutes",
-        "274"
+        "270",
+        "--max-steps",
+        "85"
       ]
     },
     {
-      "name": "escape-a90-original64-actual-h010-K65-to-K81",
-      "script": "fold_actual_common_wall_K65_to_K81_4f20805d.py",
+      "name": "H150-h040_h080-actual-L2-positive-i3-to8",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_h080_actual_positive_i3_to8_4f20805d.json",
+        "--plan-sha",
+        "31f3de660316f001b3363d2e676f538327eadbd90d5ccd322f7985880e365e18",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "85"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-K65-h010-held-pair-odd128",
+      "script": "fold_actual_wall_angular_first_variation_4f20805d.py",
       "args": [
         "--request",
-        "parameters/fold_actual_a90_common_h010_K65_to_K81_4f20805d.json",
+        "parameters/fold_actual_a90_common_h010_K65_angular128_256_4f20805d.json",
         "--request-sha",
-        "73a4ca0b20289bb2597cfff75dbf4432aec77402d52df7239aa03c5e1a63f5be",
+        "6bc1036f3acef109e42b8afbc0b475cb98d3d6116600bf6574135ff8069800df",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -166,7 +282,7 @@
         "--out",
         "{out}",
         "--minutes",
-        "274"
+        "268"
       ]
     }
   ]

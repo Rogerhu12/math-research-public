@@ -1,0 +1,86 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+        "--plan-sha",
+        "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "125",
+        "--resume",
+        "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da"
+      ],
+      "name": "H150-four-L2-actual-i1-budget-fields-to-i2",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py"
+    },
+    {
+      "name": "H150-h010-actual-L2-positive-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_actual_positive_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "72aefd05474d4eda3d47f0a8279c13e253e27d1f638decf1c12693362ba1570c",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "85"
+      ]
+    },
+    {
+      "name": "H150-h020-actual-L2-positive-i3-to12",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h020_actual_positive_i3_to12_4f20805d.json",
+        "--plan-sha",
+        "b8d2b838d14337fd9d90782904e2f65c1d10154f429c8d81101a55a3ce2f0991",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "85"
+      ]
+    },
+    {
+      "name": "H150-h040_h080-actual-L2-positive-i3-to8",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h040_h080_actual_positive_i3_to8_4f20805d.json",
+        "--plan-sha",
+        "31f3de660316f001b3363d2e676f538327eadbd90d5ccd322f7985880e365e18",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "85"
+      ]
+    }
+  ]
+}

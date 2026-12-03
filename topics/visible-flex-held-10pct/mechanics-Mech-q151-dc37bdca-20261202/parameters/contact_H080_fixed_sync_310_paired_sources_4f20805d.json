@@ -1,0 +1,86 @@
+{
+  "schema": "q151-actual-H080-fixed-synchronous-pair-310-source-v1",
+  "thickness_mm": 0.8,
+  "original": {
+    "run": "47149935428",
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-h080-fixed-sync-L2-actual88-resume/run.json",
+    "receipt_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "artifact_id": 15761737653,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+    "zip_bytes": 1424079
+  },
+  "received_summary": "results/contact_h080_fixed_sync_full_cycle_received_4f20805d.json",
+  "received_summary_sha256": "9a540c65b842e4841a2f417cb7268d0ebc8ae045417953ff2d672c85ef155012",
+  "compact_curve_sha256": "97bdbf9ce743e6e387540bbd76d2478ddf348d35bd74e540e913aa3fd0211e64",
+  "original_members": {
+    "cycle.json": "3bfe259ce048fe8797deb604f0b1f1806480065c82ad6270b0f79d34301e5116",
+    "states.npz": "9bce73c6cafee8d9d15e5d08004a5cfa583adb2ffe72fa53e6038f9b38bcde77",
+    "readback.json.gz": "014f34160734acd3c6f1ce419940d1e16d083a02ca04a1c6785eb00f055e4dab"
+  },
+  "states": {
+    "return310": {
+      "index": 82,
+      "theta_deg": 310,
+      "direction": "decreasing",
+      "x_sha256": "35d2e0a7d4727efde516bccfe0e6e3f2fdf759bcce935813114cc1b3a168db12",
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "finger_force_N": [
+        22.70904460039565,
+        22.709043854701488
+      ],
+      "amplitude_ratio": 1.380546206259446,
+      "total_potential_J": 0.13561052231567747,
+      "torque_Nm": -0.6514009974349717,
+      "upper_drive_torque_Nm": -0.29919715565701205,
+      "lower_drive_torque_Nm": -0.35220384177795966
+    },
+    "out310": {
+      "index": 62,
+      "theta_deg": 310,
+      "direction": "increasing",
+      "x_sha256": "f74ed3cd0917f7f4cbd7656b3b692773247f9bc0d97f0ad1ba55164dcc8310c1",
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "finger_force_N": [
+        17.322629537601415,
+        17.322622493607643
+      ],
+      "amplitude_ratio": 1.2639048857695439,
+      "total_potential_J": 0.1350836702193906,
+      "torque_Nm": -0.40054377019648485,
+      "upper_drive_torque_Nm": -0.20801825406861674,
+      "lower_drive_torque_Nm": -0.1925255161278681
+    },
+    "surface_candidate": {
+      "index": 128,
+      "theta_deg": 80,
+      "direction": "decreasing",
+      "x_sha256": "41ac4793b3fbd09d01d083d4f65f044a83bb25c1d39bd1bb20c773d8cee2f665",
+      "finger_travel_mm": [
+        0,
+        0
+      ],
+      "finger_force_N": [
+        21.878224376379528,
+        21.878231370105254
+      ],
+      "amplitude_ratio": 1.1149094753870885,
+      "total_potential_J": 0.3684619933351185,
+      "torque_Nm": 0.33954541112935965,
+      "upper_drive_torque_Nm": 0.17276586898609478,
+      "lower_drive_torque_Nm": 0.16677954214326488
+    }
+  },
+  "correct": [
+    "return310",
+    "out310"
+  ],
+  "scope": "Use the signed return-310 and outgoing-310 material and zero-travel histories. The return state realizes both largest sampled pad force and torque magnitude. Retain the measured return-80 surface maximum as a separate fine-rule field. Correct each of the two 310-degree histories only if required by source stationarity, with the same top mean pose, synchronous lower material yaw and full seven constraint rows."
+}

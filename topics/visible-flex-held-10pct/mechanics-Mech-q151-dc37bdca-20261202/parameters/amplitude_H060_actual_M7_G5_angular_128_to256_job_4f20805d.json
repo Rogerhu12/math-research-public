@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H060-three-actual-M7-fields-G5-angular-128-to256",
+      "script": "amplitude_actual_M7_source_angular_union_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/amplitude_H060_actual_M7_G5_angular_128_to256_4f20805d.json",
+        "--plan-sha",
+        "afa379c0742868ce46b37e3222fc7d5ad194c2eb4a58f823a966059d3075b710",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

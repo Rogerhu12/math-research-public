@@ -1,0 +1,88 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h010"
+  ],
+  "indices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "degrees": [
+    0,
+    30
+  ],
+  "incoming": {
+    "H150_h010-a0-i02": {
+      "producer": "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da",
+      "manifest_sha256": "8e10a8568360105b7d696869a125c1a39d1ecea9a4198d1aac4b387542af8ac0",
+      "document": "points/H150_h010-a0-i02/point_result.json",
+      "document_sha256": "2e86436e825e388aa26aade46003c9c035fe873f9716f21fd638b0c30dc7bbb4",
+      "field": {
+        "member": "points/H150_h010-a0-i02/states/d93654ae61b87e9147bc552956a2945d08e34dc054725de83e2672b300c7aaed.npz",
+        "x_sha256": "d93654ae61b87e9147bc552956a2945d08e34dc054725de83e2672b300c7aaed",
+        "npz_sha256": "debad24224ae6b89de7c83e321c84f860cce6f948de8022d08c30c2bb8e2ad69",
+        "iteration": 4
+      }
+    },
+    "H150_h010-a30-i02": {
+      "producer": "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da",
+      "manifest_sha256": "8e10a8568360105b7d696869a125c1a39d1ecea9a4198d1aac4b387542af8ac0",
+      "document": "points/H150_h010-a30-i02/point_result.json",
+      "document_sha256": "4a63dbd927860a6660c2633da3e14f78647626ef8b3e2d77e89aa78ba0923d71",
+      "field": {
+        "member": "points/H150_h010-a30-i02/states/dfa6fb2a1cb22a0aeff515d192a3f3d564f97dab17372077a251b691c92e683f.npz",
+        "x_sha256": "dfa6fb2a1cb22a0aeff515d192a3f3d564f97dab17372077a251b691c92e683f",
+        "npz_sha256": "78d50fd529863e48bfd16a7eaca3075cbca7d296e4f708ece5b4c77f7b95bba8",
+        "iteration": 49
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h010-a0-i01": {
+      "producer": "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da",
+      "manifest_sha256": "8e10a8568360105b7d696869a125c1a39d1ecea9a4198d1aac4b387542af8ac0",
+      "document": "points/H150_h010-a0-i01/point_result.json",
+      "document_sha256": "a0bbf29b823ab324416e3520f1716f3d19833a6722a6b96236964bfe41286568",
+      "field": {
+        "member": "points/H150_h010-a0-i01/states/aaf28212d8518d144fcf0b1e69c723f713201cecfb6b326a42dbf4c51e24516c.npz",
+        "x_sha256": "aaf28212d8518d144fcf0b1e69c723f713201cecfb6b326a42dbf4c51e24516c",
+        "npz_sha256": "7fc0a7134f73aa47d07245342d86093c84b970535865163dd902be54397f1318",
+        "iteration": 2
+      }
+    },
+    "H150_h010-a30-i01": {
+      "producer": "47156224346/1/H150-four-L2-actual-amplitude-five-angles-i1-to2/15763087221/a6dd1d3d72e2ec2c22fba21a66b0ab4bcddee12e15ace3e09b2977b2addd64da",
+      "manifest_sha256": "8e10a8568360105b7d696869a125c1a39d1ecea9a4198d1aac4b387542af8ac0",
+      "document": "points/H150_h010-a30-i01/point_result.json",
+      "document_sha256": "b67f981cdc66e2ac30414e061d87328e479c03aff12891007505073f84368ac0",
+      "field": {
+        "member": "points/H150_h010-a30-i01/states/543e8952fedfab1d099b13d0eaa2efa9334a040a72e7908d8a09abb5795395bd.npz",
+        "x_sha256": "543e8952fedfab1d099b13d0eaa2efa9334a040a72e7908d8a09abb5795395bd",
+        "npz_sha256": "c1dece28f06a943eea029477c5af4334c87f6cd94a988c4b24f9b1ea22e9aa82",
+        "iteration": 49
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Continue each signed same-wall, same-angle decreasing-amplitude path using its two accepted previous states. Both quadrature and both full and retained projections are reported for each corrected field."
+}

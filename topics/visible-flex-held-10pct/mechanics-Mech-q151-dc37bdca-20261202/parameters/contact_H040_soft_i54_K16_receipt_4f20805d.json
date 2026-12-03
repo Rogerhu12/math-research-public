@@ -1,0 +1,23 @@
+{
+  "registration": {
+    "run": 47180386168,
+    "case": "contact-H040-compliant-free-270-K12-to-K16",
+    "job": 144517788645,
+    "producer": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "script_sha256": "aa3d680e7dbf869a0746ac0c9eee187e658a2cc5fc31d0f15e5ffb1d26d20a9a",
+    "run_sha256": "b1d8166d01b4100de8e2ea733b1d67bcf62f9bb5105637486330740f6572f038"
+  },
+  "official_artifact": {
+    "id": 15764808791,
+    "name": "q151-extension-47180386168-1-contact-H040-compliant-free-270-K12-to-K16",
+    "size_in_bytes": 9715101,
+    "digest": "sha256:da829d85d247a0d6112fca39aad67542747b204ee68cca569df3d25daa08df00",
+    "workflow_run": {
+      "id": 47180386168,
+      "repository_id": 1457408986,
+      "head_repository_id": 1457408986,
+      "head_branch": "main",
+      "head_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384"
+    }
+  }
+}

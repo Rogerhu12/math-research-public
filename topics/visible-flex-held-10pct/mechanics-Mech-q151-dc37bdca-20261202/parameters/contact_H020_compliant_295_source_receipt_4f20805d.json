@@ -1,0 +1,22 @@
+{
+  "mode": "soft-source",
+  "run": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/run.json",
+  "plan": "parameters/contact_H020_compliant_free_295_two_histories_4f20805d.json",
+  "head": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/soft_history_summary.json",
+  "artifact": "parameters/contact_H020_compliant_295_actual_source_artifact_4f20805d.json",
+  "registration": {
+    "run": 47168598134,
+    "case": "contact-H020-compliant-free-295-two-real-histories",
+    "source": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "worker_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+    "job": 144475538748
+  },
+  "branches": {
+    "out295": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/out295/branch_summary.json",
+    "return295": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/return295/branch_summary.json"
+  },
+  "spectra": {
+    "out295": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/out295/spectrum.json",
+    "return295": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/output/branches/return295/spectrum.json"
+  }
+}
