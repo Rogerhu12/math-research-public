@@ -464,6 +464,69 @@ def held(pot,x,settings,par):
     return d
 
 
+def one_disk_picture(data,model,x,level):
+    """Keep the two physical rims distinct. Every point on this disk uses
+    exactly one pose, including its real pole. When the rims disagree the
+    collection is an open pair of pieces, with no inferred global surface tube.
+    """
+    from scipy.interpolate import CubicSpline
+    from scipy.spatial.distance import cdist
+    u=data["u"];tb=data["t"][data["t"]<=B+1e-12]
+    nt=level["position_timesteps"];td=np.linspace(B,B+model.parent.R,nt+1)
+    xb=data["X"][:len(tb)];fb=data["frames"][:len(tb)]
+    cap=[];cap_frames=[]
+    sigma,pole=x[-2:];off=np.array([0.,0.,pole-1/np.sqrt(1+sigma)])
+    for t in td:
+        X,E,_=old.spindle(max(0.,B+model.parent.R-t),u,sigma,True)
+        cap.append(X@O.T+off);cap_frames.append(O@E)
+    cap=np.stack(cap);cap_frames=np.stack(cap_frames)
+    Ebridge=fb[-1].reshape(len(u),3,3).transpose(0,2,1)
+    mismatch=xb[-1]-cap[0]
+    frame_mismatch=Ebridge-cap_frames[0]
+    dots=np.einsum("uij,uij->uj",Ebridge,cap_frames[0])
+    norms=np.linalg.norm(Ebridge,axis=1)
+    angles=np.arccos(np.clip(dots/np.maximum(norms,1e-15),-1.,1.))
+    du=np.stack([old.lower.derivative(q) for q in cap])
+    dt=CubicSpline(td,cap,axis=0)(td,1)
+    radius=np.sin(B+model.parent.R-td)
+    valid=radius>.002
+    p=radius[valid,None]
+    pin=[np.sum(dt[valid]**2,axis=2)-1,np.sum(dt[valid]*du[valid],axis=2)/p,
+         np.sum(du[valid]**2,axis=2)/p**2-1]
+    # Each cloud uses matching labels at every point. The two oriented limits
+    # at the rim are separate rows and remain separately visible in the archive.
+    bi=np.unique(np.r_[np.linspace(0,len(xb)-1,22).astype(int),np.searchsorted(tb,A)])
+    ci=np.unique(np.linspace(0,len(cap)-1,9).astype(int))
+    unit_ids=np.arange(len(u))[::max(1,len(u)//64)]
+    xy=np.concatenate((xb[bi],cap[ci]))
+    first=xy[:,unit_ids].reshape(-1,3)
+    phase=xy[:,(unit_ids+len(u)//4)%len(u)].reshape(-1,3)
+    plane=np.array([1.,1.,-1.]);first=np.vstack((first,first*plane));phase=np.vstack((phase,phase*plane))
+    diam=mat=0.
+    for j in range(0,len(first),64):
+        v=cdist(first[j:j+64],first);v1=cdist(phase[j:j+64],phase)
+        diam=max(diam,float(np.max(v)));mat=max(mat,float(np.max(abs(v-v1)))/2)
+    a=first-first.mean(axis=0);b=phase-phase.mean(axis=0);U,s,Vh=np.linalg.svd(a.T@b)
+    full_rms=float(np.sqrt(np.sum((b-a@(U@Vh))**2)/len(a)))
+    max_base=float(np.max(np.linalg.norm(first,axis=1)))
+    return dict(bridge_at_rim_X=xb[-1],bridge_at_rim_frame=Ebridge,
+                single_disk_X=cap,single_disk_frame=cap_frames,single_disk_t=td,
+                true_rim_position_difference=mismatch,true_rim_frame_difference=frame_mismatch,
+                true_rim_frame_angles=angles,physical_azimuths=u),dict(
+             one_rigid_polar_disk=True,retained_both_rim_limits=True,
+             seam_position_max=float(np.max(np.linalg.norm(mismatch,axis=1))),
+             seam_frame_max=float(np.max(abs(frame_mismatch))),
+             seam_three_frame_angle_max=np.max(angles,axis=0).tolist(),
+             disk_relative_position_Gram_away_from_pole=[float(np.max(abs(q))) for q in pin],
+             disk_true_analytic_principal_upper=float(np.sqrt(1+sigma/np.cos(model.parent.R)**2)),
+             disk_single_pole_spread=float(np.max(np.linalg.norm(cap[-1]-cap[-1,0],axis=1))),
+             disk_excluded_polar_latitudes=int(np.count_nonzero(~valid)),
+             combined_distinct_piece_sampled_D=diam,combined_pairwise_material_lower=mat,
+             combined_full_O3_RMS_lower=full_rms,pairwise_lower_over_sampled_D=mat/diam,
+             largest_sampled_distance_to_origin=max_base,
+             closed_surface_verified=False,whole_reach_verified=False)
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for arg in ("config","parent","out"):ap.add_argument("--"+arg,type=Path,required=True)
@@ -536,7 +599,11 @@ def main():
             rec["field_checkpoint"]=dict(name=name.name,bytes=name.stat().st_size,sha256=zero.digest(name));save()
             rec["held"]=held(pot,x,level["check"],par);save()
             X,measure=old.actual_position(pot.overlay(x),x,collar_used,level["position"])
-            rec["independent_development"]=measure
+            rec["meridian_wise_development"]=measure
+            disk_data,rec["single_rigid_disk_and_true_bridge"]=one_disk_picture(X,pot,x,level["position"])
+            disk_file=root/f"one-rigid-polar-disk-with-both-rim-limits-{i}.npz"
+            np.savez_compressed(disk_file,**disk_data)
+            rec["single_disk_checkpoint"]=dict(name=disk_file.name,bytes=disk_file.stat().st_size,sha256=zero.digest(disk_file))
             name=root/f"compact-material-real-positions-{i}.npz";np.savez_compressed(name,**X)
             rec["real_position_checkpoint"]=dict(name=name.name,bytes=name.stat().st_size,sha256=zero.digest(name))
             save();print("COMPACT_DIRECT_GAUSS_AND_TRUE_POSITION",json.dumps({k:v for k,v in rec.items()
