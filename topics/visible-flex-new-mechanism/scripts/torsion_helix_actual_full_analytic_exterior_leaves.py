@@ -17,6 +17,7 @@ from scipy.sparse.linalg import spsolve
 from scipy.spatial import cKDTree
 
 from torsion_helix_entropic_graft_shoulders import Frames,Soft
+from torsion_helix_certified_closed_frenet_ribbon import Integrator,TrueCurve,fold
 
 ADDR={
   "native":"63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805",
@@ -109,6 +110,16 @@ class Projector:
 class Collar:
     def __init__(self,fr,soft,rim,trueframe):
         self.fr=fr;self.soft=soft;self.trueframe=trueframe
+        # Cache the quarter propagators once for arbitrary newly chosen rim addresses.
+        self.integrator=Integrator(trueframe.data,30)
+        self.active_piece={};self.starts=[];M=self.integrator.eye
+        for piece in trueframe.data.pieces:
+            if piece not in self.active_piece:
+                polys,tail=self.integrator.increments(piece,trueframe.root,trueframe.ids,False)
+                self.active_piece[piece]=(polys[0],tail)
+            poly,tail=self.active_piece[piece];self.starts.append(M)
+            M=M*self.integrator.apply(poly,directed.aq(1),tail)
+        self.quarter_end=M
         self.grid=np.arange(4096)*fr.L/4096
         self.tree=cKDTree(fr.spl(self.grid)[:,0])
         self.zseed={}
@@ -143,12 +154,16 @@ class Collar:
         ps=[];ns=[];maxP=maxN=protected_control=0.
         for value,sign in zip(s,side,strict=True):
             t=(Frac.from_float(float(value))/self.trueframe.h)%4
-            gam,T,N,B,_,_=self.trueframe.frame(t,t)
+            _,q=fold(t)
+            j=min(self.trueframe.n-1,int(q*self.trueframe.n));piece=self.trueframe.data.pieces[j]
+            coeff,tail=self.active_piece[piece]
+            m=self.starts[j]*self.integrator.apply(coeff,directed.aq(q*self.trueframe.n-j),tail)
+            gam,T,N,B=TrueCurve(self.quarter_end,{q:m}).frame(t)
             p=directed.add(gam,directed.mul(directed.aq(int(sign)*Frac(11,100)),B))
             pm=directed.mid(p);nm=directed.mid(N);ps.append(pm);ns.append(nm)
             def radius(v):
-                return np.sqrt(sum(max(abs(float(directed.lo(k))-float(k.mid())),
-                                       abs(float(directed.hi(k))-float(k.mid())))**2 for k in v))
+                return float(sum(max(abs(directed.lo(k)-Frac.from_float(float(k.mid()))),
+                                     abs(directed.hi(k)-Frac.from_float(float(k.mid()))))**2 for k in v))**.5
             maxP=max(maxP,radius(p));maxN=max(maxN,radius(N))
             tv,nv,bv=(directed.mid(a) for a in (T,N,B))
             for v in (-.015,0.,.015):
@@ -170,7 +185,7 @@ class Collar:
         return y,normal_rows(g),dict(entropy_root_residual=float(np.max(abs(V))),
             maximum_directed_P_halfwidth_euclidean_display=float(maxP),maximum_directed_N_halfwidth_euclidean_display=float(maxN),
             true_Frenet_midpoint_protected_Gram_error=float(protected_control),true_protected_Gram_error_by_identity=0.,
-            geometry_scope="Rim stations are proposals from the stored native and cloud, followed by genuine Hermite/Frenet frame enclosures. Entropy roots and polygonal faces are floating.")
+            geometry_scope="Rim stations are proposals from the stored native and cloud, followed by direct order-30 interval Hermite propagation on the original certified closure box. Entropy roots and polygonal faces are floating.")
 
 
 def loops(edges):
