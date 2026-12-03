@@ -162,6 +162,146 @@ def pole_certificate(family):
         old_K_lower='21/50',strong_axis=strong,cylinder_k_exact=2,cylinder_height=H)
 
 
+from decimal import Decimal, localcontext
+
+
+class Enclosure:
+    """Closed decimal interval, with an extra outward ulp after every operation."""
+    def __init__(self,lo,hi=None):
+        self.lo=lo
+        self.hi=lo if hi is None else hi
+
+    @classmethod
+    def of(cls,x):
+        if isinstance(x,cls):return x
+        if isinstance(x,Fraction):
+            d=Decimal(x.numerator)/Decimal(x.denominator)
+            return cls(d.next_minus(),d.next_plus())
+        if isinstance(x,(np.floating,float)):return cls(Decimal.from_float(float(x)))
+        return cls(Decimal(x))
+
+    def __add__(self,other):
+        b=self.of(other)
+        return Enclosure((self.lo+b.lo).next_minus(),(self.hi+b.hi).next_plus())
+    __radd__=__add__
+
+    def __neg__(self):return Enclosure(self.hi.copy_negate(),self.lo.copy_negate())
+
+    def __sub__(self,other):return self+(-self.of(other))
+
+    def __rsub__(self,other):return self.of(other)+(-self)
+
+    def __mul__(self,other):
+        b=self.of(other);v=[i*j for i in (self.lo,self.hi) for j in (b.lo,b.hi)]
+        return Enclosure(min(v).next_minus(),max(v).next_plus())
+    __rmul__=__mul__
+
+    def __truediv__(self,other):
+        b=self.of(other)
+        if b.lo<=0<=b.hi:raise ValueError('interval divisor contains zero')
+        return self*Enclosure((Decimal(1)/b.hi).next_minus(),(Decimal(1)/b.lo).next_plus())
+
+    def __rtruediv__(self,other):return self.of(other)/self
+
+    def exp(self):return Enclosure(self.lo.exp().next_minus(),self.hi.exp().next_plus())
+
+    def log(self):return Enclosure(self.lo.ln().next_minus(),self.hi.ln().next_plus())
+
+    def magnitude(self):return max(self.lo.copy_abs(),self.hi.copy_abs())
+
+    def pair(self):return [str(self.lo),str(self.hi)]
+
+
+def metric_spline(knots,co):
+    fields=[];k=list(knots);v=list(co)
+    for degree in (3,2,1):
+        fields.append((degree,k,v))
+        if degree>1:
+            v=[degree*(v[i+1]-v[i])/(k[i+degree+1]-k[i+1]) for i in range(len(v)-1)]
+            k=k[1:-1]
+    return fields
+
+
+def metric_spline_read(fields,span,x,j):
+    d,k,c=fields[j];m=span-j
+    w=[Enclosure.of(c[m-d+i]) for i in range(d+1)]
+    for h in range(1,d+1):
+        for i in range(d,h-1,-1):
+            ix=m-d+i
+            alpha=(x-Enclosure.of(k[ix]))/(k[ix+d-h+1]-k[ix])
+            w[i]=w[i-1]+alpha*(w[i]-w[i-1])
+    return w[d]
+
+
+def intrinsic_screen(family,cert):
+    Q=Fraction.from_float;S=family.S;T=Q(float(S.T));left=Q(float(S.left))
+    right=Q(float(S.right));width=right-left
+    knots=[Q(float(t)) for t in S.knots]
+    a,b=S.split(family.z)[-2:]
+    spl=[metric_spline(knots,[Fraction(0)]*3+[Q(float(v)) for v in z]+[Fraction(0)]*3)
+         for z in (a,b)]
+    if any(len(v[0][2])!=len(knots)-4 for v in spl):raise ValueError('reference coefficient count')
+    with localcontext() as ctx:
+        ctx.prec=56
+        log0=Enclosure.of(float(S.pole)).log()
+        log_np=Decimal.from_float(float(np.log(S.pole)))
+        lg=Enclosure(min(log0.lo,log_np),max(log0.hi,log_np))
+        T0=Enclosure.of(T);sq=Enclosure.of(width)
+        # Both exact proposed poles have positions ±H*ez in every surviving carrier.
+        H=Q(float(cert['cylinder_height']))
+        B=Enclosure.of(5/H);B2=B*B
+        def values(x,m):
+            w=x*x*x*(10+x*(-15+6*x))
+            wd=30*x*x*(1-x)*(1-x)/sq
+            wdd=60*x*(1-x)*(1-2*x)/(sq*sq)
+            s=left+sq*x
+            h=1+w*(T0-s-1);hd=wd*(T0-s-1)-w;hdd=wdd*(T0-s-1)-2*wd
+            A=lg*w+metric_spline_read(spl[0],m,x,0)
+            Ad=lg*wd+metric_spline_read(spl[0],m,x,1)/sq
+            Z=lg*w+metric_spline_read(spl[1],m,x,0)
+            Zd=lg*wd+metric_spline_read(spl[1],m,x,1)/sq
+            Zdd=lg*wdd+metric_spline_read(spl[1],m,x,2)/(sq*sq)
+            f=(Z/2).exp();p=h*f;ps=f*(hd+h*Zd/2)
+            K=(-A).exp()*(-hdd/h-(Zd-Ad/2)*hd/h-Zdd/2-Zd*(Zd-Ad)/4)
+            return s,p,ps,K
+        TV=Enclosure.of(0);probes=[];cells=0;maxabs=Decimal(0)
+        bounds={'minimum':None,'maximum':None}
+        for m,(l,r) in enumerate(zip(knots[:-1],knots[1:])):
+            if l==r:continue
+            n=64
+            for j in range(n):
+                x0=l+(r-l)*j/n;x1=l+(r-l)*(j+1)/n
+                probe=(x0+x1)/2
+                box=Enclosure(Enclosure.of(x0).lo,Enclosure.of(x1).hi)
+                _,_,ps_all,k_all=values(box,m)
+                TV=TV+Enclosure.of(width*(x1-x0))*Enclosure(ps_all.magnitude())
+                maxabs=max(maxabs,k_all.magnitude())
+                s,p,_,K=values(Enclosure.of(probe),m)
+                point=dict(x=str(probe),s=s.pair(),K=K.pair(),p=p.pair(),total_variation_upper=str(TV.hi))
+                if bounds['minimum'] is None or K.hi<Decimal(bounds['minimum']['K'][1]):bounds['minimum']=point
+                if bounds['maximum'] is None or K.lo>Decimal(bounds['maximum']['K'][0]):bounds['maximum']=point
+                # J(waist)=1 for the actual unit-speed convex retained waist
+                # with exterior horizontal normal. Tag this sharper assumption
+                # separately from the radius-only Gaussian test.
+                absfail=K.lo>B2.hi or K.hi < -B2.hi
+                avgleft=p*K;avgright=B*(1+B*TV)
+                avgfail=K.lo>0 and avgleft.lo>avgright.hi
+                if absfail or avgfail:
+                    probes.append(dict(**point,pole_radius_only_exclusion=absfail,
+                        waist_mean_exclusion=avgfail,p_K=avgleft.pair(),mean_ceiling=avgright.pair()))
+                cells+=1
+        scope=('The radius-only test uses the two actual poles to bound D from below. '
+               'The optional Codazzi gate uses the signed unit-turning waist normal. '
+               'Finite point violations are directed. A lack of point violations does not prove existence.')
+        return dict(decided_radius_only=any(q['pole_radius_only_exclusion'] for q in probes),
+            signed_waist_mean_witnesses=sum(q['waist_mean_exclusion'] for q in probes),
+            D_lower_two_poles=str(2*H),B_upper=B.pair(),B_squared_upper=B2.pair(),
+            covered_active_cells=cells,extrema_points=bounds,whole_active_abs_K_upper=str(maxabs),
+            outside_active_K=0,total_variation_active_upper=str(TV.hi),witness_count=len(probes),
+            first_two_witnesses=probes[:2],first_radius_only=next((q for q in probes if q['pole_radius_only_exclusion']),None),
+            first_waist_mean=next((q for q in probes if q['waist_mean_exclusion']),None),scope=scope)
+
+
 def receiver(s,u,total,ref_scale,certificate):
     """The complete flat-metric cylinder disk and all its true material derivatives."""
     s,u=np.broadcast_arrays(s,u)
@@ -489,7 +629,17 @@ def main():
             normal_offset_open_radius=.5,support_lower=cert['cylinder_height']*np.cos(2*qrad),
             origin_radius_upper=np.hypot(cert['cylinder_height'],qrad),
             intrinsic_metric='Exactly dx^2+dy^2; both full polar disks, in the same frozen coordinates.')
+        sc=intrinsic_screen(family,cert)
+        rep['intrinsic_preflight']=sc
+        ra,rb=family.S.split(family.z)[-2:]
+        rep['frozen_reference_source']=base.old.record(out/'fixed-reference-for-directed-screen.npz',
+            knots=family.S.knots,coefficient_a=ra,coefficient_b=rb,active=[family.S.left,family.S.right],
+            meridian=T,polar_scale_squared=scale2,poles=[-cert['cylinder_height'],cert['cylinder_height']])
         save()
+        if sc['decided_radius_only'] or sc['signed_waist_mean_witnesses']:
+            rep.update(status='complete',outcome='fixed reference excluded before the nonrigid shape fits',
+                new_LP_solves=0,processed_cartesian_candidates=0)
+            save();print('NONRIGID_LATITUDE_RETURN',json.dumps(rep),flush=True);return
         if not space.lo>family.S.opt['t0']+2e-4:raise ValueError('new controls touch a protected waist collar')
         # At the new independent original-angle/radial layout restore the actual
         # donor functions and actual inverse label, without interpolating old XYZ.
