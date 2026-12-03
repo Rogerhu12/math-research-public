@@ -45,8 +45,8 @@ function run(rawPath,geoPath,controlPath,annulus,paidCartesian,out){
  }
  const diagnostic={identity:data.identity,field,paid_runtime:paid.identity.runtime,current_runtime:{node:process.version,v8:process.versions.v8},q,adapter_equals_unmodified:mismatches.every(x=>Object.is(x.adapter,x.unmodified)),paid_equal:!mismatches.some(x=>!Object.is(x.adapter,x.paid)),mismatches,
   actual_source_sha256:Object.fromEntries(["common_cap_cartan_full_jet.cjs","raw100_inward_height.cjs","joint_radial_development.cjs","common_cap_quintic_trial.cjs"].map(n=>[n,sha(fs.readFileSync(require.resolve("./"+n)))]))};
- fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out+".baseline-check.json",JSON.stringify(diagnostic)+"\\n");
- process.stdout.write(JSON.stringify({baseline_check:diagnostic,source_sha256:sha(fs.readFileSync(__filename))})+"\\n");
+ fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out+".baseline-check.json",JSON.stringify(diagnostic)+"\n");
+ process.stdout.write(JSON.stringify({baseline_check:diagnostic,source_sha256:sha(fs.readFileSync(__filename))})+"\n");
  if(!diagnostic.adapter_equals_unmodified||!diagnostic.paid_equal)throw Error("Changed paid original Cartesian endpoint bytes; exact differences preserved in baseline-check");
 
  const selected=[...new Set([0,...Array.from({length:Math.ceil((w.radial.length-1)/20)},(_,j)=>20*j),w.radial.length-1])].sort((a,b)=>a-b);
