@@ -364,11 +364,15 @@ def main():
                 maximum_frame_orthogonality_error=jets.maxgram,full_site_recovery=dict(whole.recovery.REPORT))
         save()
         nextt=int(initial["physical_mesh"]["unchanged_exterior_vertices"])
-        high=[];er=0.;ag=1.
+        high=[];er=0.;ag=1.;normal_before_gap=0.;normal_after_gap=0.
+        original_outer_normal=N0[:nextt].copy()
         for first in range(0,nextt,1024):
             ids=np.arange(first,min(first+1024,nextt))
             patch,res,cos=selected_exterior_jets(mp,graph.S,P0,N0,ids);er=max(er,res);ag=min(ag,cos)
             if np.max(var.length(patch["x"]-P[ids]))>5e-12 or cos<=0:raise ArithmeticError("Changed exterior patch mismatch")
+            normal_before_gap=max(normal_before_gap,float(var.length(N0[ids]-patch["normal_before"]).max()))
+            normal_after_gap=max(normal_after_gap,float(var.length(n[ids]-patch["normal"]).max()))
+            original_outer_normal[ids]=patch["normal_before"];n[ids]=patch["normal"]
             fname=out/("true_changed_exterior_%05d.npz"%first)
             report["new_exterior_blocks"].append(records(fname,**patch,changed_sha=np.array(EXACT["changed"])))
             high.extend((float(patch["kmax"][k]),int(patch["node"][k])) for k in range(len(ids)));save()
@@ -378,12 +382,13 @@ def main():
                 diverse.append((v,i))
                 if len(diverse)==12:break
         report["changed_exterior_at_saved_analytic_sites"]=dict(known_physical_nodes=nextt,maximum_abs_original_entropy_level=er,
-            minimum_stored_vs_full_analytic_normal_dot=ag,largest_diverse=[dict(kmax=v,index=i) for v,i in diverse],
+            minimum_stored_vs_full_analytic_normal_dot=ag,maximum_archived_vs_recomputed_normal_distance=normal_before_gap,
+            maximum_transported_archived_vs_recomputed_new_normal_distance=normal_after_gap,largest_diverse=[dict(kmax=v,index=i) for v,i in diverse],
             scope="No original vertex projection or harmonic solve. Hessians at returned numerical entropy points produce finite analytic-level readings.")
         save()
         region=np.r_[np.zeros(nextt,int),np.where(abs(data["u"])<=.015,2,np.sign(data["u"]).astype(int))]
         xx=np.vstack((P[:nextt],data["x"]));nn=np.vstack((n[:nextt],data["normal"]))
-        x0=np.vstack((P0[:nextt],data["x_before"]));nb=np.vstack((N0[:nextt],data["normal_before"]))
+        x0=np.vstack((P0[:nextt],data["x_before"]));nb=np.vstack((original_outer_normal,data["normal_before"]))
         weight=mp.active_weights(x0);pairs,moved=pair_bank(xx,nn,x0,nb,region,weight,float(DSTAR)/10)
         report["changed_all_domain_short_pairs"]=pairs
         report["full_pair_addresses"]=records(out/"joint_changed_short_chord_search_nodes.npz",p=xx,n=nn,p0=x0,n0=nb,
