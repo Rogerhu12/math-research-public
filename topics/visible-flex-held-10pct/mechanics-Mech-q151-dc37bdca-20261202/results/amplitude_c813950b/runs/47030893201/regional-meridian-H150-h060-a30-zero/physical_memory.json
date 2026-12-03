@@ -1,6 +1,6 @@
 {
   "stage": "central16_L64x64_G4_native_chunk",
-  "elapsed_s": 870.15,
+  "elapsed_s": 1050.17,
   "sampled_physical_pid_peak_RSS_KiB": 3683584,
   "maximum_sampled_RSS_KiB_by_last_published_stage": {
     "before_numerical_receipt": 288,

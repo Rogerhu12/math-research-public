@@ -3,14 +3,14 @@
   "source_commit": "9fc5654559675710c880304eb8de7e0cecbcd8b5",
   "label": "regional-meridian-H150-h060-a30-zero",
   "stage": "progress",
-  "at_utc": "2026-12-03T04:21:54.615045+00:00",
+  "at_utc": "2026-12-03T04:24:59.500303+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "meridian_followon_preflight.json": "1f5042d4f03d58a93fa71b510c7999d179d70f3200bf137751fb1db018bf9d1e",
     "meridian_local16.json": "58846ae5fb8c6a6e731da2326a9dce1ee48870d047d620d1dab0641819553ef2",
-    "physical_memory.json": "073831bc305e79d1ae3b0a0d334126e0c841c57f3e690e0efa7c8947c2392b6c",
-    "progress.json": "17720d2c601da66c686867a8e152c772ccf207eaafe91417c5aee56736775e87"
+    "physical_memory.json": "8b6c7804d985e0cdd1d0bb4872281371a30c642b464787c5e85455445d0bf700",
+    "progress.json": "b04fb1d3263021b239885dbe0f9a9598f2b70caa856a15abad2e0303c41fd993"
   },
   "copied_small_files": [
     "meridian_followon_preflight.json",
