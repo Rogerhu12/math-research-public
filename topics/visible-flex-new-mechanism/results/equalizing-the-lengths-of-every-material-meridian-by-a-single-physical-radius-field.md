@@ -32,6 +32,18 @@ $$
 
 These derivatives and the physical jets of $fY$ control the cost in $C^2$. Small $A$ alone need not preserve a curvature margin. In the special case where only two mirror arcs must be equalized, one may leave the longer arc untouched, choose the support near the shorter arc, and solve the single convex scalar equation with bound $(L_{\rm long}-L_{\rm short})/d_{\rm short}$. That assertion needs no positive response on the other meridians.
 
+### A star-shaped sphere admits the correction without a response hypothesis
+
+Assume the sphere is a positive radial graph about the origin and the direction map along each open meridian is regular. Suppose a band spanning all meridians lies entirely in the free region. Choose $f=\chi(t)\ge0$ supported there, with maximum one. Let $r_*=\min|Y|>0$, $L_{\max}=\max_u\mathcal L(u,0)$, and choose any $\Lambda>L_{\max}$. For each angle, the vector curve $V=\chi Y$ starts and ends at zero and attains magnitude at least $r_*$. Thus $\int|V_t|dt\ge2r_*$ and
+$
+\mathcal L(u,a)\ge 2ar_*-\mathcal L(u,0).
+$
+For $a\ge0$ the radial factor $1+a\chi$ stays positive and the meridian stays regular. Every angular equation has a positive root at most $A=(\Lambda+L_{\max})/(2r_*)$. At any such root convexity gives
+$\mathcal L_a\ge(\Lambda-\mathcal L(u,0))/a\ge(\Lambda-L_{\max})/A>0$.
+A positive root is consequently unique. The same implicit argument gives one $C^2$ function $a(u)$ and one embedded radial sphere agreeing with the old sphere outside the band. This unconditional geometric construction imposes equal meridian lengths; the size of the change and its two angular derivatives may cost the original reach or diameter reserve.
+
+There is also a useful sufficient condition for the smaller target $\Lambda=L_{\max}$ of the first construction. Suppose the upper pole is at positive height on the vertical axis, with horizontal tangent plane, and the height function of the embedded sphere has negative definite Hessian there. At that point $Y\cdot d\mathcal T/d\ell$ is the pole height times the second derivative of height along a unit tangent. This is uniformly negative over the tangent directions. By continuity it remains negative on a small full regular annulus approaching the pole, provided the meridian speeds at the pole are nonzero. A nonnegative cutoff in any free such annulus provides $d_*>0$. If that annulus was required to retain a given donor position, one must either release it or verify the response on a different free band.
+
 ### One metric component exact on the full angle
 
 On $Z$ set $s(t,u)=\Lambda^{-1}\int_0^t|Z_t|\,dt'$ and retain the same angular label. The partial-arc identity gives $s\in C^2$ and $s_t>0$. Both ends are levels. On the cylinder this is a single coordinate diffeomorphism; in its coordinates $|\partial_s Z|^2=\Lambda^2$ **at every longitude**. A common change of $s$ can replace this constant by one fixed positive function of the new latitude.
