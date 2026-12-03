@@ -209,6 +209,9 @@ class LatitudeMap:
         cv, cvv = S[:, :, V], S[:, :, VV]
         aq = dot(tau, cvv)
         self.tau, self.tau_t, self.a, self.ct = tau, tau_t, a, ct
+        self.cqq = cvv
+        self.curve_k = (cvv - times(aq, tau)) / a[:, :, None]**2
+        self.local_geometric = self.p * dot(ct, self.curve_k) + self.pt
         s = mesh.prefix(a); st = mesh.prefix(at); stt = mesh.prefix(att)
         u = s / self.p
         speed = self.pt * u - st
@@ -259,6 +262,9 @@ class LatitudeMap:
             minimum_relative_Gram_determinant=float(np.min(dot(self.perp, self.perp))),
             physical_determinant_identity_error=float(np.max(abs(area**2-dot(self.perp, self.perp)))),
             true_position_relative_Gram_max=[float(np.max(abs(v))) for v in (E-1, F, G-1)],
+            local_curvature_velocity_max=float(np.max(abs(self.local_geometric))),
+            quarter_cross_bound_from_sampled_local_field=float(Q * np.max(abs(self.local_geometric))),
+            local_bound_is_continuous=False,
             two_strong_rows_max=[float(np.max(abs(v))) for v in (self.strong_cross, self.strong_rank)],
             independent_Gram_identities_max=[float(np.max(abs(E-1-self.strong_rank-self.strong_cross**2))),
                                             float(np.max(abs(F-self.strong_cross)))],
@@ -312,3 +318,52 @@ class LatitudeMap:
               times(dl * self.lam * w / self.root_slope, tau))
         Dtq = times(self.lam, ctq) + times(multiplier * self.lam * w, tau)
         return D, Dt, Dq, Dtq
+
+
+    def geometric_forward(self, variation):
+        """Pointwise two-row variations H=p C_t.k+p_t, J=|C_t^perp|^2-1.
+
+        Order of trial jets: D,D_t,D_q,D_tq,D_qq. The common length
+        constraint still contributes its two whole-latitude scalar moments.
+        No indefinite angular integral or phi inversion enters these rows.
+        """
+        D, Dt, Dq, Dtq, Dqq = variation
+        mesh, M, tau = self.mesh, self.M, self.tau
+        dl = -self.lam * mesh.total(dot(tau, Dq))[:, None] / self.root_slope
+        dcq = times(self.lam, Dq) + times(dl, M[:, :, V])
+        dctq0 = times(self.lt, Dq) + times(self.lam, Dtq) + times(dl, M[:, :, TV])
+        dlt = -mesh.total(dot(self.tau_t, dcq) + dot(tau, dctq0))[:, None] / self.root_slope
+        dct = times(self.lam, Dt) + times(self.lt, D) + times(dl, M[:, :, T]) + times(dlt, M[:, :, I])
+        dcqq = times(self.lam, Dqq) + times(dl, M[:, :, VV])
+        da = dot(dcq, tau)
+        dtau = (dcq - times(da, tau)) / self.a[:, :, None]
+        # k = (I-tau tau^T) C_qq / a^2.
+        dpk = (dcqq - times(dot(tau, dcqq), tau) - times(dot(tau, self.cqq), dtau) -
+               times(dot(dtau, self.cqq), tau))
+        dk = dpk / self.a[:, :, None]**2 - times(2*da/self.a, self.curve_k)
+        dH = self.p * (dot(dct, self.curve_k) + dot(self.ct, dk))
+        dJ = 2 * dot(self.perp, dct) - 2 * self.tangent * dot(self.ct, dtau)
+        return np.stack((dH, dJ), axis=-1)
+
+    def geometric_transpose(self, dual):
+        h, r = np.moveaxis(dual, -1, 0)
+        mesh, M, tau = self.mesh, self.M, self.tau
+        h = self.p * h
+        ct = times(h, self.curve_k) + 2 * times(r, self.perp)
+        cqq = times(h/self.a**2, self.perp)
+        dtau = (-times(h/self.a**2, times(dot(tau,self.cqq), self.ct) + times(self.tangent, self.cqq)) -
+                2 * times(r * self.tangent, self.ct))
+        da = -2 * h * dot(self.ct, self.curve_k) / self.a
+        cq = times(da, tau) + (dtau - times(dot(tau,dtau),tau)) / self.a[:, :, None]
+        dl = np.sum(dot(ct,M[:, :, T]) + dot(cq,M[:, :, V]) + dot(cqq,M[:, :, VV]), axis=1)[:, None]
+        dlt = np.sum(dot(ct,M[:, :, I]), axis=1)[:, None]
+        multiplier = -dlt / self.root_slope
+        dl += multiplier * mesh.total(dot(self.tau_t,M[:, :, V]) + dot(tau,M[:, :, TV]))[:, None]
+        w = mesh.weights[None, :]
+        D = times(self.lt, ct)
+        Dt = times(self.lam, ct)
+        Dq = (times(self.lam, cq) + times(multiplier*w, times(self.lam,self.tau_t) + times(self.lt,tau)) -
+              times(dl*self.lam*w/self.root_slope, tau))
+        Dtq = times(multiplier*self.lam*w,tau)
+        Dqq = times(self.lam,cqq)
+        return D, Dt, Dq, Dtq, Dqq
