@@ -16,12 +16,15 @@ import numpy as np
 from amplitude_nested_equilibria_4f20805d import nested_shell,transfer
 from amplitude_paths_4f20805d import PathSolver
 from amplitude_radial_equilibrium_4f20805d import RadialRule,SplitQuadrature,digest,save,sha
+from fold_source_blocks_4f20805d import external_blocks,save_block_manifest,section_line,source_gradient
 from fold_source_derivatives_4f20805d import curvature_derivatives,full_section,wall
+from fold_source_checkpoint_4f20805d import (check_parent,geometry_evidence,grid_identity,load_state,
+                                              sampled_jets,save_state)
 from free_shell_4f20805d import FreeShell
 from q151_geometry import Q151Geometry
 
 
-SCHEMA='q151-source-K25-fold-continuation-v1'
+SCHEMA='q151-source-K25-fold-continuation-v2'
 PLAN_SHA='218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8'
 
 
@@ -63,29 +66,6 @@ def archived_center(a,plan):
         return native_state(state,info)
 
 
-def save_state(out,x,metadata):
-    out.mkdir(parents=True,exist_ok=True)
-    metadata=dict(metadata,x_sha256=digest(x))
-    path=out/'states'/'latest.npz'
-    path.parent.mkdir(exist_ok=True)
-    tmp=path.with_suffix('.tmp')
-    with tmp.open('wb') as stream:
-        np.savez_compressed(stream,x=x,metadata=json.dumps(metadata,allow_nan=False,sort_keys=True))
-    tmp.replace(path)
-    save(out/'progress.json',dict(metadata,checkpoint_sha256=sha(path)))
-    return path
-
-
-def load_state(path,checksum):
-    require(sha(path)==checksum,'Unexpected continuation-file SHA')
-    with np.load(path,allow_pickle=False) as f:
-        x=f['x'].copy()
-        m=json.loads(str(f['metadata']))
-    require(m['schema']==SCHEMA and m['plan_sha256']==PLAN_SHA and digest(x)==m['x_sha256'] and np.isfinite(x).all(),
-            'State count, payload or model differs')
-    return x,m
-
-
 def source_id(a,plan):
     root=a.base.resolve().parents[2]
     for name,want in plan['frozen_geometry_and_shell'].items():
@@ -97,25 +77,79 @@ def source_id(a,plan):
     require(Path(inspect.getfile(FreeShell)).resolve()==(a.base/'scripts/free_shell_4f20805d.py').resolve()
             and Path(inspect.getfile(Q151Geometry)).resolve()==(a.base/'scripts/q151_geometry.py').resolve(),
             'The imported shell or geometry differs from the verified source location')
-    files=(Path(__file__).name,'fold_source_derivatives_4f20805d.py','koiter_block_tangent_kernel_4f20805d.py',
+    files=(Path(__file__).name,'fold_source_blocks_4f20805d.py','fold_source_derivatives_4f20805d.py','fold_source_checkpoint_4f20805d.py','koiter_block_tangent_kernel_4f20805d.py',
            'amplitude_nested_equilibria_4f20805d.py','amplitude_radial_equilibrium_4f20805d.py',
            'amplitude_source_section_4f20805d.py')
     return {k:sha(Path(__file__).with_name(k)) for k in files}
 
 
+def trusted_parent(m):
+    rec=m.get('latest_observation') or {}
+    gate=m.get('solver_tolerances') or {}
+    required=('projected_inf','fixed_section_lambda_min','gauge_inf','registration_min_eigen_mm2',
+              'force_N','relaxed_radial_force_N','finite_section_force_correction_N','k_N_per_mm','direct_schur_N_per_mm')
+    require(m.get('status')=='solved' and all(np.isfinite(rec.get(k,float('nan'))) for k in required)
+            and rec.get('x_sha256')==m['x_sha256'],'Parent is not the evaluated and solved signed field')
+    require(0<gate['inner']<=2e-5 and 0<gate['force']<=1e-7 and 0<gate['curvature']<=3e-6 and
+            rec['projected_inf']<=gate['inner'] and rec['fixed_section_lambda_min']>1e-7
+            and rec.get('fixed_section_minimum_resolved') is True and rec['registration_min_eigen_mm2']>0 and rec['gauge_inf']<1e-8 and
+            np.max(abs(np.asarray(rec['actual_C_S_mm'])-[m['C_mm'],0.]))<1e-8,
+            'Parent failed its signed section stationarity, frame or control contract')
+    require(abs(rec['finite_section_force_correction_N'])<=gate['force'] and
+            abs(rec['k_N_per_mm']-rec['direct_schur_N_per_mm'])<=.1*gate['curvature'],
+            'Parent force or Schur complement is not resolved on its fixed section')
+    if m['mode'] in ('fold','reaction_root'):
+        require(max(abs(rec['force_N']),abs(rec['relaxed_radial_force_N']))<=gate['force'],
+                'Parent radial force was not resolved')
+    if m['mode'] in ('fold','reaction_minimum'):
+        require(abs(rec['k_N_per_mm'])<=gate['curvature'],'Parent curvature was not resolved')
+        details=rec['directional_condition']
+        require(details['transverse_dk_dC'] and (m['mode']!='fold' or details['fold_rank_resolved']),
+                'Parent directional derivatives do not resolve the claimed root type')
+        if m['mode']=='reaction_minimum':
+            require(rec['directional_hessian_derivatives']['richardson'][0]>0,'Parent force extremum is not a minimum')
+
+
+def directional_condition(rec,detail,h,C0):
+    coarse,half,fine=(np.asarray(detail[k]) for k in ('coarse','half','richardson'))
+    rh=rec['dr_dh_N_per_mm']
+    sec=np.asarray(detail['relaxed_dr_dh_secants'])
+    rherr=float(max(abs(sec-rh)))
+    dk=np.maximum(abs(half-coarse),abs(fine-half))
+    matrix=np.array([[rh,rec['k_N_per_mm']],[fine[1],fine[0]]])
+    dA=np.array([[rherr,abs(rec['k_N_per_mm']-rec['direct_schur_N_per_mm'])],[dk[1],dk[0]]])
+    # Both residual rows now have force units and both columns refer to a
+    # fractional wall/amplitude change. Elementwise errors bound the 2-norm
+    # of the observed step and half-step disagreement (Frobenius bound).
+    scale=np.array([[h,C0],[C0*h,C0*C0]])
+    A=matrix*scale
+    bounds=np.linalg.norm(dA*scale)+16*np.finfo(float).eps*np.linalg.norm(A)
+    ss=np.linalg.svd(A,compute_uv=False)
+    resolved_h=bool(np.all(np.sign(sec)==np.sign(rh)) and abs(rh)>rherr)
+    resolved_C=bool(np.sign(coarse[0])==np.sign(half[0])==np.sign(fine[0]) and abs(fine[0])>dk[0])
+    return dict(analytic_dr_dh=rh,dr_dh_secants=sec.tolist(),dr_dh_observed_error=rherr,
+         transverse_dr_dh=resolved_h,transverse_dk_dC=resolved_C,scaled_J_N=A.tolist(),
+         scaled_singular_values_N=ss.tolist(),scaled_condition=float(ss[0]/ss[-1]) if ss[-1]>0 else None,
+         scaled_observed_derivative_error_bound_N=float(bounds),
+         fold_rank_resolved=bool(resolved_h and resolved_C and ss[-1]>bounds))
+
+
 def prepare(a,plan):
     sources=source_id(a,plan)
-    model=FreeShell(a.cache,64,128,25,5,.024,grid_dir=a.grid_dir)
+    model=FreeShell(a.cache,64,128,25,5,.024,grid_dir=a.fresh_native_grid)
     require(len(model.enrichment)==15 and abs(model.natural_C-plan['C0_mm'])<1.e-10,
             'Native 64x128 normalization or enrichment differs')
     parent={}
+    raw_grid=grid_identity(model)
     if a.from_state:
-        x,m=load_state(a.from_state,a.from_sha)
+        x,m,prior_geometry=load_state(a.from_state,a.from_sha,SCHEMA,PLAN_SHA)
         old=m['K']
         require(m['source_sha256']==sources and m['M']==5 and
                 (a.K==old or (old,a.K) in ((25,33),(33,49))),'Unverified source or non-nested parent')
-        if a.K>old or a.order!=m['order'] or a.mode!=m['mode']:
-            require(m['status']=='solved','A new space, rule or mode needs a solved parent')
+        changed_controls=((a.h_mm is not None and a.h_mm!=m['h_mm']) or
+                          (a.c_fraction is not None and abs(a.c_fraction-m['C_over_C0'])>1e-14))
+        if a.K>old or a.order!=m['order'] or a.mode!=m['mode'] or changed_controls:
+            trusted_parent(m)
         if old!=25:
             model=nested_shell(model,old)
         h,C=m['h_mm'],m['C_mm']
@@ -139,6 +173,8 @@ def prepare(a,plan):
     wall(model,.024)
     solver=PathSolver(model,SimpleNamespace(maxiter=0,stationarity=2.e-5))
     off,rows,_,_,_,lift,D,_=solver.control(90.,True)
+    if a.from_state:
+        parent['original_physical_controls']=check_parent(model,x,off,rows,prior_geometry,m,raw_grid)
     require(max(abs(off+rows@x-[C,0.]))<1e-8 and max(abs(model.gauge@x))<1e-8,
             'Initial physical field or preserved material ring differs')
     model._geom=Q151Geometry.from_cache(a.cache)
@@ -146,6 +182,11 @@ def prepare(a,plan):
     rule=RadialRule(model._geom,a.order,spec['angular'],spec['cap_panels'])
     require(rule.meta['axes']['shoulder']['panels']==855,'Original shoulder partition differs')
     q=SplitQuadrature(model,rule,False)
+    q.fold_output=a.out
+    q.fold_external=external_blocks(a.from_block_index,a.from_block_sha)
+    q.fold_coverage={}
+    q.fold_source_contract=dict(manifest=PLAN_SHA,source=sources,K=a.K,M=5,physical_grid=raw_grid,
+                                fixed_section_D=digest(D),lift=digest(lift[:,0]))
     if a.h_mm is not None:
         h=a.h_mm
     if a.c_fraction is not None:
@@ -154,6 +195,11 @@ def prepare(a,plan):
     metadata=dict(schema=SCHEMA,K=a.K,M=5,order=a.order,mode=a.mode,source_sha256=sources,plan_sha256=PLAN_SHA,
          parent=parent,original_ring_q=model.grid.q[model.rings].tolist(),natural_C_mm=model.natural_C,
          fixed_section_D_sha256=digest(D),one_mm_radial_lift_sha256=digest(lift[:,0]),axes=rule.meta)
+    metadata.update(native_grid=raw_grid,solver_tolerances=dict(inner=a.inner_target,force=a.force_target_N,
+                    curvature=a.curvature_target),reference_seed_h_mm=.024)
+    selector=dict(K=a.K,order=a.order,mode=a.mode,origin=parent,requested_h=a.h_mm,requested_C_fraction=a.c_fraction,
+                  plan=PLAN_SHA,tolerances=metadata['solver_tolerances'],source=sources)
+    metadata['run_identity']=hashlib.sha256(json.dumps(selector,sort_keys=True).encode()).hexdigest()
     return model,q,off,rows,lift,D,x,float(h),float(C),metadata
 
 
@@ -163,13 +209,20 @@ def run(a,plan):
                 radial_rule_convergence_verified=False,displacement_space_convergence_verified=False)
     C0=model.natural_C
     log=[]
+    geometry=geometry_evidence(model,off,rows)
+    last_jet_hash=None
     def guard():
         if time.monotonic()>=a.deadline:
             raise TimeoutError('Time budget ended; continue from the last stored field')
     def snapshot(stage,observation=None):
         state=dict(meta,h_mm=float(h),C_mm=float(C),C_over_C0=float(C/C0),status=stage,
-                   trace=log,latest_observation=observation)
-        return save_state(a.out,x,state)
+                   trace=log,latest_observation=observation,source_block_coverage=dict(q.fold_coverage))
+        nonlocal last_jet_hash
+        x_hash=digest(x)
+        if last_jet_hash!=x_hash:
+            geometry['jets']=sampled_jets(model,x)
+            last_jet_hash=x_hash
+        return save_state(a.out,x,state,geometry)
     def valid():
         require(.001<=h<=1.3 and .38<=C/C0<=1.03,'Fold continuation left the original parameter bounds')
         require(max(abs(off+rows@x-[C,0.]))<1e-8 and max(abs(model.gauge@x))<1e-8,
@@ -189,21 +242,35 @@ def run(a,plan):
                        registration_min_eigen_mm2=float(model.strains(x)['registration_min_eigen_mm2']))
             log.append(rec)
             snapshot('assessed_source_section',rec)
-            if rec['projected_inf']<=a.inner_target:
+            force_resolved=(sens is None or abs(rec['finite_section_force_correction_N'])<=a.force_target_N)
+            schur_resolved=(sens is None or abs(rec['k_N_per_mm']-rec['direct_schur_N_per_mm'])<=.1*a.curvature_target)
+            if rec['projected_inf']<=a.inner_target and force_resolved and schur_resolved:
                 break
             require(inner<a.inner_steps,'Requested section Newton budget exhausted; use the saved field')
             steps=np.power(.5,np.arange(12))
-            energies,areas=q.line(x,dx,steps)
+            energies,areas=section_line(q,x,dx,steps,guard)
             accepted=None
             for j,t in enumerate(steps):
                 if np.isfinite(energies[j]) and areas[j]>0 and energies[j] < 1000*rec['energy_J']:
                     accepted=float(t)
                     break
+            if accepted is None:
+                # At an energy difference of order rounding, require an actual
+                # gradient reduction as in the frozen reference solver.
+                band=5e-12*max(1.,abs(1000*rec['energy_J']))
+                for j,t in enumerate(steps):
+                    if areas[j]<=0 or abs(energies[j]-1000*rec['energy_J'])>band:
+                        continue
+                    trial_g=source_gradient(q,x+t*dx,guard)
+                    if np.max(abs(D.T@trial_g))<rec['projected_inf']:
+                        accepted=float(t)
+                        rec['roundoff_band_gradient_verified']=True
+                        break
             require(accepted is not None,'Section descent failed; the last field and original inertia are preserved')
             rec['newton_step']=accepted
             x=x+accepted*dx
         if sens is None:
-            snapshot('nonpositive_fixed_section',rec)
+            snapshot('fixed_section_inertia_unresolved_or_nonpositive',rec)
             return
         w,vh=sens
         r,k=rec['force_N'],rec['k_N_per_mm']
@@ -213,19 +280,24 @@ def run(a,plan):
         if a.mode=='reaction_root':
             require(abs(k)>1e-13,'Radial root corrector is singular')
             dh,dc=0.,-r/k
-            hit=abs(r)<a.force_target_N
+            hit=max(abs(r),abs(rec['relaxed_radial_force_N']))<a.force_target_N
         else:
-            deriv,detail=curvature_derivatives(q,x,w,vh,.001*C0,.001*h,guard)
+            deriv,detail=curvature_derivatives(q,x,w,vh,lift[:,0],k,.001*C0,.001*h,guard)
             rec['directional_hessian_derivatives']=detail
+            condition=directional_condition(rec,detail,h,C0)
+            rec['directional_condition']=condition
             kc,kh=deriv
-            require(np.isfinite(deriv).all() and abs(kc)>1e-13,'Local radial curvature derivative is singular')
+            if not np.isfinite(deriv).all() or not condition['transverse_dk_dC'] or (
+                    a.mode=='fold' and not condition['fold_rank_resolved']):
+                snapshot('directional_rank_unresolved',rec)
+                return
             if a.mode=='reaction_minimum':
                 dh,dc=0.,-k/kc
                 hit=abs(k)<a.curvature_target
             else:
                 J=np.array([[rec['dr_dh_N_per_mm'],k],[kh,kc]])
                 dh,dc=np.linalg.solve(J,-np.array([r,k]))
-                hit=(abs(r)<a.force_target_N and abs(k)<a.curvature_target)
+                hit=(max(abs(r),abs(rec['relaxed_radial_force_N']))<a.force_target_N and abs(k)<a.curvature_target)
             half,coarse=np.asarray(detail['half']),np.asarray(detail['coarse'])
             # The directional truncation diagnostic is retained independently
             # of central-root convergence and the two-sided physical bracket.
@@ -276,6 +348,8 @@ def main():
     src.add_argument('--fetch-original',action='store_true')
     src.add_argument('--from-state',type=Path)
     p.add_argument('--from-sha')
+    p.add_argument('--from-block-index',type=Path)
+    p.add_argument('--from-block-sha')
     p.add_argument('--native-label',choices=('center','saddle','high_min'),default='center')
     p.add_argument('--h-mm',type=float)
     p.add_argument('--c-fraction',type=float)
@@ -286,7 +360,11 @@ def main():
     p.add_argument('--inner-steps',type=int,default=8)
     p.add_argument('--minutes',type=float,default=260.)
     a=p.parse_args()
-    if bool(a.from_state)!=bool(a.from_sha) or not 0<a.inner_target<=2e-5 or min(a.outer_steps,a.inner_steps)<0 or min(a.minutes,a.force_target_N,a.curvature_target)<=0:
+    numeric=[a.minutes,a.inner_target,a.force_target_N,a.curvature_target]+[v for v in (a.h_mm,a.c_fraction) if v is not None]
+    if (not np.isfinite(numeric).all() or bool(a.from_state)!=bool(a.from_sha)
+        or bool(a.from_block_index)!=bool(a.from_block_sha)
+        or not 0<a.inner_target<=2e-5 or not 0<a.force_target_N<=1e-7 or not 0<a.curvature_target<=3e-6
+        or min(a.outer_steps,a.inner_steps)<0 or a.minutes<=0):
         p.error('A continuation state requires its exact SHA; positive stationarity target and nonnegative limits are required')
     planpath=a.base/'parameters/fold_source_center_4f20805d.json'
     require(sha(planpath)==PLAN_SHA,'Source manifest differs')
@@ -294,7 +372,9 @@ def main():
     a.grid_dir.mkdir(parents=True,exist_ok=True)
     a.deadline=time.monotonic()+a.minutes*60
     try:
-        run(a,json.loads(planpath.read_bytes()))
+        with tempfile.TemporaryDirectory(prefix='new-source-verified-native-grid-',dir=a.grid_dir) as fresh:
+            a.fresh_native_grid=Path(fresh)
+            run(a,json.loads(planpath.read_bytes()))
     except TimeoutError as exc:
         save(a.out/'incomplete.json',dict(schema=SCHEMA,mode=a.mode,K=a.K,order=a.order,
              status='time_budget',message=str(exc)))
@@ -302,6 +382,8 @@ def main():
         save(a.out/'incomplete.json',dict(schema=SCHEMA,mode=a.mode,K=a.K,order=a.order,
              status='incomplete',exception=type(exc).__name__,message=str(exc)))
         raise
+    finally:
+        save_block_manifest(a.out)
 
 
 if __name__=='__main__':
