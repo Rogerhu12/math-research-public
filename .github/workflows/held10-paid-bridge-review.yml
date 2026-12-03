@@ -1,0 +1,81 @@
+name: Held10 paid bridge exact receipt review
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-paid-bridge-review.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-paid-bridge-review
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 5364541ecd216c7ff50e6ad48c2f66375acd72c5
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shoulder
+        persist-credentials: false
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47075967508
+        artifact-ids: 15702918801
+        path: ${{ runner.temp }}/paid-bridge
+        merge-multiple: true
+    - name: Actual pull and both rules comparison
+      run: |
+        set -euo pipefail
+        mkdir -p "$RUNNER_TEMP/bridge-review"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git rev-parse HEAD > "$RUNNER_TEMP/bridge-review/rules-start.txt"
+        date -u '+%Y-%m-%d %H:%M:%S UTC' > "$RUNNER_TEMP/bridge-review/rules-time.txt"
+        cat "$RUNNER_TEMP/bridge-review/rules-start.txt"
+        cat "$RUNNER_TEMP/bridge-review/rules-time.txt"
+    - name: Read exact selected widths and rationally verify compact global bounds
+      run: |
+        python3 - <<'PY'
+        import hashlib,json,os,pathlib
+        from fractions import Fraction as F
+        P=pathlib.Path(os.environ['RUNNER_TEMP'])/'paid-bridge'
+        O=pathlib.Path(os.environ['RUNNER_TEMP'])/'bridge-review'
+        expected={'directional-mean-terminal.json':'b3da4a3ff63dc3a32876d19a2b48bc53a2f8a55fdd8dd660185d9cff7f906cd9','directional-cone-bridge.json':'72a84764e8418817d79802964547b79dfcd95837a08a01386445de6d2f1d2df1'}
+        data={}
+        for name,digest in expected.items():
+            raw=(P/name).read_bytes();assert hashlib.sha256(raw).hexdigest()==digest,name;data[name]=json.loads(raw)
+        r=data['directional-mean-terminal.json'];b=data['directional-cone-bridge.json']
+        assert r['bridge_enclosure_sha256']==expected['directional-cone-bridge.json']
+        for k,v in r['identity'].items():assert b['identity'][k]==v,k
+        widths=[(0,'normal','1/100000'),(0,'tangent','8/25'),(1,'normal','1/100000000'),(1,'tangent','1/100000000'),(2,'normal','1/100000000'),(2,'tangent','1/100000000')]
+        assert [(v['s_derivative'],v['type'],v['width']) for v in b['widths']]==widths
+        assert b['widths'][1]['kernel']=='three-piece quartic layer 1/64'
+        assert all(v['kernel']=='quintic Hermite' for i,v in enumerate(b['widths']) if i!=1)
+        rows=b['rows'];assert len(rows)==120 and F(rows[0]['left'])==0 and F(rows[-1]['right'])==F(8,25)
+        assert all(F(x['right'])==F(y['left']) for x,y in zip(rows,rows[1:]))
+        upper={'metric':F(183497958648,10**22),'curvature':F(559861581921,10**12),'radius':F(1371174000006,10**12)}
+        lower={'support':F(123493458706,10**11)}
+        for key,v in upper.items():assert max(F(x[key]) for x in rows)==F(b['exact'][key])<=v,key
+        for key,v in lower.items():assert min(F(x[key]) for x in rows)==F(b['exact'][key])>=v,key
+        assert b['metric_budget_met'] is False and b['geometry_budget_met'] is True
+        result={'inputs':expected,'identity':r['identity'],'placement':r['placement'],'base':b['base'],'widths':b['widths'],'continuous_partition_cells':len(rows),'compact_upper':{k:str(v) for k,v in upper.items()},'compact_lower':{k:str(v) for k,v in lower.items()},'all_exact_row_aggregates_verified':True,'metric_goal_met':False,'complete_unmarked_c2_surface_not_assembled_here':True}
+        text=json.dumps(result,ensure_ascii=False,separators=(',',':'))+'\n';(O/'review.json').write_text(text);print(text,end='')
+        print(json.dumps({'review_sha256':hashlib.sha256(text.encode()).hexdigest()}))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-paid-bridge-review-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bridge-review
+        retention-days: 90
+        if-no-files-found: error
