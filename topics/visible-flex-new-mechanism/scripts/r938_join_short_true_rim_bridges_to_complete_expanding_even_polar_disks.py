@@ -83,6 +83,7 @@ def solve_radial(W,tau,rtol):
     return -s*ws,sol,s
 
 def select_disk(V,tau,rtol):
+    if not (0<=V<1 and tau>0):raise ValueError('this new experiment selects positive-level expanding donors')
     wanted=2*(1+V);lower=tau+1.e-5
     upper=max(1.,tau+1.)
     for W in [upper,2.,3.,4.,5.,6.,8.,10.,12.]:
@@ -163,17 +164,24 @@ def read_disk(cap,rings,path):
     # Same-label smooth angular derivatives for the disk parallel rims; their
     # signs and winding are diagnostics and do not alone certify all offsets.
     rim=[]
-    for delta in (-.34,-.30,0.,.30,.34):
+    offsets=np.unique(np.r_[np.linspace(-.30*rings['p'][-1],.30*rings['p'][-1],17),[-.34,-.30,0.,.30,.34]])
+    for delta in offsets:
         pp=rings['p'][-1];ell=rings['ell'][-1];mix=rings['m'][-1]
         E=F[-1,:,:,0];T=F[-1,:,:,1]
         Z=e[-1]+delta*outer[-1]
         Zu=pp*((1+delta*ell[:,None])*E+delta*mix[:,None]*T)
         horizontal=(Z[:,:2]**2).sum(axis=1)
         theta=(Z[:,0]*Zu[:,1]-Z[:,1]*Zu[:,0])/np.maximum(horizontal,1e-300)
+        nr=np.linalg.norm(Z,axis=1);ss=Z/nr[:,None];latitude=ss[:,2]
+        eta_u=(Zu[:,2]-latitude*(ss*Zu).sum(axis=1))/nr
+        eta_d=(outer[-1,:,2]-latitude*(ss*outer[-1]).sum(axis=1))/nr
+        phi_d=(Z[:,0]*outer[-1,:,1]-Z[:,1]*outer[-1,:,0])/np.maximum(horizontal,1e-300)
+        rate=(eta_d-eta_u*phi_d/theta) if theta.min()>1e-8 else None
         nextz=np.roll(Z,-1,axis=0)
         winding=np.arctan2(Z[:,0]*nextz[:,1]-Z[:,1]*nextz[:,0],(Z[:,:2]*nextz[:,:2]).sum(axis=1)).sum()/(2*np.pi)
         rim.append(dict(offset=delta,support_min=(support+delta).min(),XY_radius_min=np.sqrt(horizontal.min()),
-               azimuth_rate_range=[theta.min(),theta.max()],polygon_winding=winding))
+               azimuth_rate_range=[theta.min(),theta.max()],polygon_winding=winding,
+               latitude_offset_derivative_at_fixed_azimuth_range=(None if rate is None else [rate.min(),rate.max()])))
     # Finite surface-only ordered chords; skip the multiple coordinates
     # of the same smooth pole, and monitor every distinct positive separation.
     xx=np.concatenate([X[:1,:1].reshape(1,3),X[1::4,::8].reshape(-1,3)])
@@ -196,7 +204,7 @@ def read_disk(cap,rings,path):
                 support_center=O,c=cap.c,angle_sign=cap.sign)
     P=rings['p'][-1];V=rings['v'][-1];A=-K[-1]*P**2-V*V
     L0=P*cap.c;L2=cap.sign*L0*np.exp(-cap.tau)
-    B2=cap.sign*P*L2
+    B2=P*L2
     H2=V/P*B2-2*L2
     W=L0**2+V**2+.5*(L2**2-H2**2/(4+A)) if abs(4+A)>1e-9 else None
     return F,X,dict(file=prior.meta(state),s_rim=cap.s,center_w=cap.W,rim_w=cap.tau,c=cap.c,
