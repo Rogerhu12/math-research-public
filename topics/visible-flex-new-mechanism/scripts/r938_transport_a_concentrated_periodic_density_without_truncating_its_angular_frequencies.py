@@ -58,7 +58,7 @@ class MomentTree:
             self.levels.append((lo,hi,weights))
 
     def functions(self,z):
-        return np.stack((self.poly(z),1+self.dpoly(z),self.prim(z)),axis=-1)
+        return np.stack((self.poly(z),1+self.dpoly(z),self.prim(z)-z*self.drift/PER),axis=-1)
 
     def query(self,t,angle):
         """Return W-xi, W_t, J, Q, Q_xi, and the odd primitive of Q-t."""
@@ -163,6 +163,7 @@ class ReceiverData:
     def __init__(self,wa,bd):
         self.wa=wa;self.bd=bd;self.vb=float(bd.cap.v)
         self.trees={}
+        self.source_read={}
 
     def captraces(self,a):
         return tuple((np.sin(a[:,None]*self.bd.k+i*np.pi/2)*self.bd.k**i)@self.bd.c for i in range(3))
@@ -195,6 +196,14 @@ class ReceiverData:
             except ValueError as exc:
                 if 'Hermite density' not in str(exc) or count==1537:raise
                 continue
+            ah=(3*a[:-1]+a[1:])/4
+            u0,d0,d1=theta_values(wa,self.bd,ah,source)
+            p0,p1,p2=self.captraces(ah)
+            xh=ah+dq*p0[:,2];qh=1+dq*p1[:,2]
+            target=np.stack((u0-dq*p0[:,2],(1+d0)/qh-1,(d1*qh-(1+d0)*dq*p2[:,2])/qh**3))
+            actual=np.stack((tree.poly(xh),tree.dpoly(xh),tree.dpoly(xh,1)))
+            self.source_read[str(key)]=dict(cells=len(nodes)-1,density_bernstein_min=tree.minimum,
+                centered_primitive_drift=tree.drift,held_F_Fxi_Fxixi_errors=np.max(abs(actual-target),axis=1).tolist())
             self.trees[key]=tree;return tree
         raise ValueError('Could not build strictly increasing angular source')
 
