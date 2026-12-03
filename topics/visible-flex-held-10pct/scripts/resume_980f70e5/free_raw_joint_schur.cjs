@@ -1,6 +1,6 @@
 'use strict';
 // Full endpoint derivative after eliminating the collocated original interior equations.
-function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}, selectedModes=null, observe=null) {
+function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSolve,hex}, selectedModes=null, observe=null, rightDerivative=null) {
     const nx=grid.length,d=2*K+1;
     const base=read(y,endpoints(co),1,true);
     const interior=base.F.reduce((m,x)=>Math.max(m,Math.abs(x)),0);
@@ -25,6 +25,13 @@ function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSo
         return {B:[...Array(K+1).fill(0),...right.N.slice(1)],H:[...Array(K).fill(0),...right.M,right.N[0]]};
     }
     for(let i=0;i<columns.length;i++) {
+        if(rightDerivative){
+            const v=rightDerivative(raw,K,radius,columns[i]);
+            if(!v||v.M.length!==K||v.N.length!==K+1||![...v.M,...v.N].every(Number.isFinite))throw Error('Invalid analytic original-port derivative');
+            direct[i]=[...Array(K).fill(0),...v.M,v.N[0]];steps.push(null);
+            for(let j=0;j<K;j++)rhs[rhs.length-K+j][i]=v.N[j+1];
+            continue;
+        }
         const [type,mode]=columns[i];let delta=type==='p'?1e-10/(1+(mode/18)**4):1e-9/(1+(mode/10)**4);
         let plus,minus;
         for(let tries=0;tries<12;tries++){try{plus=boundary(type,mode,delta);minus=boundary(type,mode,-delta);break}catch(e){if(!String(e).includes('positive branch'))throw e;delta/=2}}
@@ -46,7 +53,9 @@ function endpointResponse({K,grid,y,co,eq,raw,radius,read,endpoints,ports,bandSo
     const gx=[.1834346424956498,.525532409916329,.7966664774136267,.9602898564975363],gw=[.362683783378362,.3137066458778873,.2223810344533745,.1012285362903763];
     for(let j=0;j<panels;j++)for(let k=0;k<4;k++)for(const sign of [-1,1]){const t=(j+.5+sign*gx[k]/2)*Math.PI/(2*panels),sf=Array.from({length:L},(_,i)=>i?Math.sin(2*i*t)/(2*i):0),phi=t-b.reduce((v,a,i)=>v+a*sf[i],0),weight=J.reduce((v,a,i)=>v+a*Math.cos(2*i*t),0)*gw[k]*Math.PI/(4*panels);G+=weight*(Math.sin(phi)-Math.cos(phi));const q=-weight*(Math.cos(phi)+Math.sin(phi));for(let i=1;i<L;i++)mult[i]+=q*sf[i]}
     const gapJac=columns.map((col,j)=>{let v=n.map((_,i)=>directions[K+i][j]);const db=product(v);return db.reduce((s,c,i)=>s+c*mult[i],0)});
-    return {steps,order:K,nodes:nx,interior,gap:G,gapJac,columns:columns.map(c=>c.join('')),base:base.H,J:jac};
+    const result={steps,order:K,nodes:nx,interior,gap:G,gapJac,columns:columns.map(c=>c.join('')),base:base.H,J:jac};
+    if(rightDerivative)result.derivative_method='analytic-original-port';
+    return result;
 }
 
 module.exports={endpointResponse};
