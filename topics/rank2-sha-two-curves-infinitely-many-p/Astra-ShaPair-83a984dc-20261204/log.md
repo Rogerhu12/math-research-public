@@ -19,3 +19,5 @@
 - 2026-12-04 02:01 台北：完成R8，主代理逐条核Kato14.16/14.21/14.22原文，专职global独立核finite propagation、CM格同似和15.23；保留逐p保格比较的单位歧义，不冒称任意固定有理标记为整生成元。R7已推fce3797；原compact杯积数值和原Selmer上界均未付。
 
 - 2026-12-04 02:06 台北：完成R9，全深absolute杯积的CM centralizer/Sah/Hasse与每处局部Kummer步骤经主代理复核；Milne I4.10(a)原文核为全体place可用。不把absolute消失搬到compact或restricted H²。R8已推2db0915。
+
+- 2026-12-04 02:08 台北：完成R10，亲核KLZ8.1.7、Hida p1337、Castella–Do3.4.1/(6.4)及前会R22。固定指定ordinary CM分支的原BF角投影全部形式阶消失，故继续对其角投影求导不会给R2类；无supersingular或critical-slope外推。

@@ -37,3 +37,7 @@
 ## R9 — vanishing of the absolute cup on the entire usual Selmer groups
 
 [Full proof](results/R9-absolute-usual-selmer-cup-vanishes-at-all-depths.md). Outside a fixed finite set and at every pʲ depth, the tensor cup of the two original usual Selmer groups is zero in absolute H²(Q,E₁₃₇[pʲ]⊗E₂₁₉[pʲ]). Over the fixed field Q(i,√30003), an explicit CM centralizer computation at every p-place, finite-coefficient Hasse principle, local Kummer self-orthogonality, and restriction/corestriction prove the claim. No assumption on the original Sha ranks enters. This does not calculate the compact cup of R4/R8 or its marked boundary.
+
+## R10 — the angular part of the ordinary BF family vanishes at every order
+
+[Full proof](results/R10-ordinary-bf-angular-component-vanishes-to-every-order.md). For the two specified ordinary CM branches at the original weight-two pair and the cyclotomic branch through j=1, the actual angular projection of the smoothed m=1 KLZ class vanishes in every finite quotient of the three-variable characteristic-zero completed local ring. The proof combines KLZ's negative-quotient vanishing with R1 and exact induction on coefficient powers. At fixed weights the real Artin part also vanishes; thus the whole original class admits the smoothing division already proved on its odd quadratic projection in predecessor #17 R22. It cannot supply R2's independent angular Kato class by higher derivatives on these branches.
