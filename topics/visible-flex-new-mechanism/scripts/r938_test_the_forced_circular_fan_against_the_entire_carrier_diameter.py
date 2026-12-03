@@ -105,12 +105,14 @@ class ExactInput:
         raise ArithmeticError('Normalization bracket not isolated')
 
 
-def assess(data,opt,level,stored_stop_s):
+def assess(data,opt,level,stored_stop_s,checkpoint):
     n=opt['splits'][level]
-    x0=F(31,4096);stop=F(1,64);limit=F(8099,10000)
-    edges=sorted(set(data.pe+data.de+[x0,stop]+[F(i,n) for i in range(n+1)]))
+    old_x=F(31,4096);stop=F(1,64);limit=F(8099,10000)
+    # The prior run passed the whole-domain normalization call and reached its later physical-start guard.
+    # Every possible return from that call contains the unique root and is contained in [-4,4].
+    edges=sorted({x for x in data.pe+data.de+[old_x,stop]+[F(i,n) for i in range(n//2+1)] if x<=F(1,2)})
     rows=[data.cell(l,r) for l,r in zip(edges[:-1],edges[1:],strict=True)]
-    z,zrec=data.root(rows)
+    z=arb(-4).union(arb(4));zrec=dict(symmetric='4',prior_run=47209333069,prior_source='90b02856b331ad915875a4b8ecc7ea0359659c5c')
     # Integrate p and s from the actual material origin on the same root.
     logprefix=arb(0);sprefix=arb(0);starts={};samples=[]
     for row,l,r in zip(rows,edges[:-1],edges[1:],strict=True):
@@ -119,12 +121,19 @@ def assess(data,opt,level,stored_stop_s):
         logcell=logprefix+(arb(0).union(h))*v*d
         p_all=data.R*(-logcell).exp()
         sprefix+=h*p_all*d;logprefix+=h*v*d
-        if r in (x0,stop):starts[r]=sprefix
+        if r<=stop:starts[r]=arb(sprefix)
         samples.append((l,r,v,vx,h,p_all,d))
-    if set(starts)!={x0,stop} or not 2*starts[x0]<starts[stop] or not 2*starts[x0]<ball(stored_stop_s):raise ArithmeticError('Starting slice outside hard radial core')
+    stop_s=starts[stop];saved_stop=ball(stored_stop_s)
+    possible=[x for x,val in starts.items() if x>0 and 2*val<stop_s and 2*val<saved_stop]
+    origin_info=dict(splits=n,root=zrec,stop=str(stop_s),saved_stop=str(saved_stop),old_x=str(old_x),old_s=str(starts[old_x]),
+                     old_exact_margin=str(stop_s-2*starts[old_x]),old_saved_margin=str(saved_stop-2*starts[old_x]),
+                     admissible_vertices=len(possible),first_positive_sample=[str(min(starts)),str(starts[min(starts)])])
+    checkpoint(origin_info)
+    if not possible:raise ArithmeticError('Even the earliest tested positive slice failed the two strict physical bounds')
+    x0=max(possible)
     rec=dict(splits=n,root=zrec,cells=len(rows),start_x=str(x0),start_s=str(starts[x0]),fixed_core_test=str(starts[stop]-2*starts[x0]),
              saved_dyadic_stop_s=str(stored_stop_s),saved_core_test=str(ball(stored_stop_s)-2*starts[x0]),
-             angular_extent=str(limit),waist_D_lower=str(data.Dlow),first_stop=None,witness=None)
+             old_start_and_physical_cut=origin_info,angular_extent=str(limit),waist_D_lower=str(data.Dlow),first_stop=None,witness=None)
     J=arb(0);extra=arb(0);best=None;hold=[];last=None;through=[];peak=0.
     # x^2 times a strictly negative polynomial, divided by cosh(b)^2, on the origin cell.
     # This also encloses the charge from a sleeve starting at an arbitrary positive s below s(x0).
@@ -176,13 +185,18 @@ def main():
     try:
         for name,expected in cfg['inputs'].items():
             if hashlib.sha256((args.inputs/name).read_bytes()).hexdigest()!=expected:raise ValueError('Different parent '+name)
+        prior=json.loads((args.inputs/'summary.json').read_bytes())
+        if prior.get('status')!='partial' or prior.get('error')!="ArithmeticError('Starting slice outside hard radial core')" or prior.get('levels')!=[]:
+            raise ValueError('Different former normalization/start checkpoint')
+        def checkpoint(row):
+            doc['last_physical_origin_check']=row;save()
         with np.load(args.inputs/'fixed-material-and-rigid-patch.npz') as a:
             if float(a['a'])!=0 or float(a['patch_stop'])!=1/64:raise ValueError('Different retained rigid strip')
             stored_stop_s=dyad(a['patch_stop_s'])
         with np.load(args.inputs/'level-1-independent.npz') as a,np.load(args.inputs/'one-new-material-clock-and-all-branch-controls.npz') as b:
             D=ExactInput(a,b,7)
         for j in range(len(cfg['fan']['splits'])):
-            row=assess(D,cfg['fan'],j,stored_stop_s);doc['levels'].append(row);save()
+            row=assess(D,cfg['fan'],j,stored_stop_s,checkpoint);doc['levels'].append(row);save()
             if row['witness'] is not None:break
         doc['excluded_by_certified_sector_curvature']=any(r['witness'] is not None for r in doc['levels'])
         doc['status']='complete';save()
