@@ -46,15 +46,15 @@ R14：同一common800两原向量与参考的真实Q邻居给整theta平方比�
 
 R15：在原CM整模型核Kato θ-unit的dual exp与BK p²格，得整angular类同深度原Robert根式。两原R的真实平移乘积C经dyadic 2D标记给该同一根域；除子、μ4倍数与smoothing 2−4i均逐项核。残余加法卷积把二权改写为双一权真实平移值，但增加的χa块不是原χb块，原cofactor不自动传过去。仍缺原两行的双线性约束，单个偏移非零非中央导数。
 
-R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。不能假定二阶点下降；一阶共轭两轴均秩一，单凭奇偶不使它零。同Q角向二阶有限–奇异式继续核对。
+R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。一阶共轭两轴均秩一，单凭奇偶不使它零；原二阶下降障碍由R17正规基补篇直接在上层消去。同Q角向二阶有限–奇异式继续核对。
 
-R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。已消去固定生成元的p-local非Wieferich要求，仍缺这些实际高层B模p非零。
+R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。其正规基补篇以同一G完整迹的p单位性证明E_(5d)(A)的真轨道整基，通常Sel控制更给Sha(E_(5d)/A)[p∞]=0。分子唯一为J_Q·G且aug J=0，所有非triv角色Glog可消，故坏时J首系数及真B被p^ceil(a/2)整除，无h_p损失；R16族还给J∈I³及两真binomial点全局p整除。仍缺原J的实际非零首系数。
 
 R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±κ12−j(κ1+κ2)，j是同Q真实spin。有限–奇异式及p²残值用精确Teich权付清。可独立选择两个不同Norm的split素，使两互Frobenius为0、κ12有限值非零，故真实二阶矩非零；该布局不是R14单Q图，未给原通常上界。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:40重连清空tmpfs后，已重建workspace浅部分克隆并实际pull，稳定链接保留；全部已登记结果与草稿保留，两库cone sparse index。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:40重连后重建两浅部分克隆；本次共享盘再次满，仅迁本会45MB克隆至空闲home并逐文件哈希核验，稳定链接保留。未推提交另以patch存context，草稿保留；两库cone sparse index。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `e40ce74863ffc6a6ca8df6fe3c71621f2d8ba5fc`（2026-12-04T05:42:04.758378+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
@@ -64,5 +64,5 @@ R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±�
 本目录 results.md 定位 R1–R18 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`b3b7af55dab3bbc098ea14f243e6a6b518f7ad76`；根与本题 README 差异均为空；检查时间 2026-12-04T06:04:00.492894+08:00。
+最近实际公库 pull/rebase：`b39a2694d910a2c76f64d9919f476bdfcea00ab8`；根与本题 README 差异均为空；检查时间 2026-12-04T06:21:30.382166+08:00。
 <!-- LIVE_PULL_END -->

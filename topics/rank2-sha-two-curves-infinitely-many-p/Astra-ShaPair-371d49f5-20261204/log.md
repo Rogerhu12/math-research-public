@@ -74,3 +74,10 @@ R16已推395d10a102bcaf7f7f957fffd7255e24969a8250。05:55补#55评论仍遭secon
 ## 2026-12-04 06:02 台北：同一配对的两个真实angular二阶矩
 
 R17已推b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e；实际pull到29679f4df57ba7f1dd694ebad974f793deae8a00，根/题无差。根全文读R18及不同Norm补篇，打开Ohshita已刊2.3/2.4、3.1、3.9与Rubin8.9/8.10及证明，核不需well-ordered互split；独立核双binomial群环符号。将R15函数身份加强到精确Teich系数，保p² residue精度，避免从modp商读取已消失的μp子群。Hilbert 90先取全局preimage再局部化，固定真实下降；同Q spin未被伪装成可任指定Chebotarev值。不同Norm可选择真实cross非零，但没有单Q图比较。
+
+
+## 2026-12-04 06:10 台北：实际参考轨道的整基与通常伴随Sha
+
+R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull/rebase重推；父b3b7af55dab3bbc098ea14f243e6a6b518f7ad76，根题无差。根独立重读R5和R14全部规范并逐段审两代理的参考轨道发现：G实际目标A_(5bd)、两horizontal旧相位、全Q−1迹均保留；e_Q的根仅±1。通常local-control逐处复核，Fp[P] socle维数比较给新辅助域上companion完整primary Sha=0。取消Glog只用于nontrivial χ，非零reference center的基点常数明确落norm理想，未擅自丢掉。R16族也逐项核t²=1、e_Q=±4、D_k的Hasse导数阶，得到两真点在上层p可除。未纳入尚无必要另审的characterwise Gross–Zagier推广。
+
+2026-12-04T06:15:38.587026+08:00：R17补篇本地96cba1a，pull已fetch到c6289c6后promisor取blob遭共享盘满，未当作push成功。检查仅两新增proof文件缺工作副本，提交对象完整；将未推commit导出36,028-byte patch并保存context，仅迁本会45MB两clone到空闲home，逐文件SHA256一致后保稳定链接，恢复HEAD文件。b3b7af55至已fetch origin/main的根/题README差异为空，继续实际pull/rebase和推送。

@@ -49,3 +49,6 @@ R14的[实际点与固定秩一下降](results/R14-supplement-the-actual-paired-
 
 
 - [R18](results/R18-two-angular-euler-zeros-and-both-actual-quadratic-moments.md)及[不同Norm的真实非零二阶矩](results/R18-supplement-a-nonzero-mixed-moment-at-two-distinct-norms.md)：同Q两angular Euler零给完整diagonal第一矩0，第二矩±κ12−j(κ1+κ2)及精确有限–奇异值，p²残值用整Teich原Robert乘积计算。不同Norm的两个split辅助可令互Frobenius皆零且cross非零，真正二阶矩于是非零。未将这个配置换成R14单Q轨道或原usual类。
+
+
+R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-orbit-is-an-integral-basis.md)及[通常Selmer控制与伴随Sha消失](results/R17-supplement-usual-selmer-control-and-zero-companion-sha-in-the-actual-ray.md)：同一真实G轨的完整迹是固定非挠基的p单位倍；两CM轴均为正规整基，逐处通常控制给Sha(E_(5d)/A)[p∞]=0。原分子唯一写作J_QG，增广零；在原权零式消G后，坏时J首系数及实际B有p^ceil(a/2)整除，不损局部log高度。R16族的J入I³，真一/二阶点都在上层全局p可除。未证明原J的指定系数非零。

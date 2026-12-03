@@ -104,6 +104,13 @@ R67 的基变换列有两个因子。在同一标记上，反外系数向量 $f_
 
 ## R13–R15：配对线性点与真实混合单位
 
-R13在两共轭split辅助的同一个ratio商保留原cofactor余秩；R14完成实际common800两行与参考的整theta平方比较及整个ordinary权盘。原r≥3迫真线性theta∈I²。其一阶轨道点无条件下降到已知rank1/finite Sha伴随E685/E1095上的基域MW类；新增I²条件使该类在两个p处strict。每p可选一个固定惰r忠实读取两类及所有Q。仍须证明同p的实际辅助类非零及其p-local读数非零，普通Hecke迹或全Q点非挠均未给这两项。#55 R32证明单inert Hall中心恒零，该族低矩条件自动成立，已更新R13补篇；不继续把它当有区分力的测试。
+R13在两共轭split辅助的同一个ratio商保留原cofactor余秩；R14完成实际common800两行与参考的整theta平方比较及整个ordinary权盘。原r≥3迫真线性theta∈I²。其一阶轨道点无条件下降到已知rank1/finite Sha伴随E685/E1095上的基域MW类；新增I²条件使该类在两个p处strict。每p可选一个固定惰r忠实读取两类及所有Q。当时还须真实辅助类和p-local读数非零；R17及其参考正规基补篇已消去后一损失，当前实际首系数缺口见下节。普通Hecke迹或全Q点非挠并未给这一系数。#55 R32证明单inert Hall中心恒零，该族低矩条件自动成立，已更新R13补篇；不继续把它当有区分力的测试。
 
 R15的真angular Kato类是原θ-unit的全深度根式，并由两原Robert函数带符号平移乘积C精确给出。新增primitive dyadic类在2D处，而非旧一权D的π³标记。残余加法卷积给其双一权物理表达，没有Fay余项；但新增旧角色及formal位移仍须保留。原χb-cofactor与新增χa-projection为不同直接块；后者的实际剩余生成元数在rank0/dual-angular finite Selmer控制下已是零，不能挪用原r_b≥3。当前缺口是这些具体平移类的真正双线性算术约束，及其返回原通常群的保阶比较。
+
+
+## R17–R18：真实参考整基后的指定系数
+
+在R17的非异常split Q族及R16的指定符号族，真实参考轨的完整迹为固定非挠G0的p单位倍。逐处通常Selmer控制、同一Fp[P]的socle比较证明Sha(E_(5d)/A)[p∞]=0，且E_(5d)(A)在两CM轴上由真G轨给正规整基。原分子Y_F唯一写作J_(d,Q,a)Y_G，J属于K[P]、两p位整、增广为零。原权零式可在全部nontrivial角色取消G的真实局部log，因参考轨的代数独立和unramified/cyclotomic不交已证明其不为零。原usual坏于是迫J的一次系数与真实B被p^ceil(a/2)整除；R16族还迫Jmodp在I³及两binomial点全局p可除。不再另需局部非Wieferich假设或第二点预先下降。
+
+所缺是对无穷不同p，在两原行之一的这个指定有理系数推翻整除。R18计算同Q角向单位的第一矩恒零、第二矩为±κ12−j(κ1+κ2)；different Norm的真二阶非零可用Chebotarev构造，但尚不属单Q toric point轨道，也未保阶接到上述J。参考整基、伴随Sha的消失、angular单位非零均已证明；它们单独仍不限制两条原秩二曲线的usual维数。
