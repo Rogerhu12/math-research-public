@@ -61,3 +61,6 @@
 
 
 - **已证明**：[R938 同一Cartesian六jet的四多项式全正常管判据](results/R938-a-pointwise-Cartesian-two-jet-test-for-the-global-normal-tube-of-the-wide-carrier.md)：消去正常偏移采样，以Gale–Nikaidô全局单射得到闭球reach；原腰r=.30有四严格余量。
+
+
+- **已证明**：[R938 真完整腰与四自然圆扇的半径 .31 双法球](results/R938-two-sided-normal-balls-for-the-whole-marked-waist-and-its-four-natural-circular-sectors.md)：全部有序点对、上下侧与两圆心；给整锥余点对的近路曲率/远母线精确二次式检验。
