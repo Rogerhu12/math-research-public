@@ -209,7 +209,7 @@ def solve(J,rows,station,t,u,y,opt,global_v,model,old,priority):
         if best is None or residual<best[0]:best=(residual,x.copy(),proposal[-3:].copy())
         if residual<3e-8:break
     if best is None:return None,dict(exchanges=records,witnesses=len(w),status='no LP direction')
-    summary=[dict(ratio=rat,labels=[[float(t[h]),float(u[h])] for h in ids],
+    summary=[dict(ratio=rat,work_indices=ids,labels=[[float(t[h]),float(u[h])] for h in ids],
                   seed_chord_lengths=[float(np.linalg.norm(X[ids[0]]-X[ids[1]])),float(np.linalg.norm(X[ids[2]]-X[ids[3]]))]) for rat,ids in w]
     return best[1],dict(exchanges=records,witnesses=summary,reference=ref,selected_linear_residual=best[0],
                         selected_rewards=best[2].tolist(),status='finite direction; trials recheck the complete physical fields')
