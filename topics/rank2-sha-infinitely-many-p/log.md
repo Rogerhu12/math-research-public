@@ -23,3 +23,5 @@
 - 2026-12-03 20:52:30 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核R1108角向量的非平凡仿射Fourier分量、全augmentation与dot annihilator；无全PGL半单假设。完整Mℓ determinant进度保同一端点函数，真q核可lift，末端同构只在测试约化。两惰边保个别方向，不把运输非零当原Artin平均。20:49共享磁盘满，仅移本会话clean .git至内存盘，公开证明树不动；R1106、R1107均确认已推。
 
 - 2026-12-03 20:56:08 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1109非回退主项/误差、入边排除比例1/r、同父异子及真实生成元乘积。独立代理核p处惯性−1与Sah/inflation下降，Fr_(ℓ)在P_d及T[p]皆1；canonical权ψ(r^dℓ)=(-r)^d，单层全[r]纤维给−r，初层剔除零给−r−1。保确切旧迹，未把固定塔的新支当原whole usual非零。
+
+- 2026-12-03 21:01:28 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1110 Legendre torsion height的固定度duplication/resultant、Φ_ℓ monic specialization与CM传递给logℓ。原Rubin Lem7.5的12次和Th7.6的[5]norm给c^24 c₅=1，真原常数非仅奇比已付。直接读Amoroso–Zannier Th1.1、Bröker–Sutherland Th1、Rubin原页、Linnik源；原full-conductor Fourier非零给Q独立，短子集积及共轭μ₄投影核完。仅登记实际横向非幂，不宣称完整ψ或D非零。
