@@ -83,3 +83,8 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 ### 同一完整J12输入的首次实际全度量
 
 [47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)真圆极凸核三层恢复Ω约3.272/3.222/3.216；几何厚度通过，内在同g缺口很大，不能直接套小残差IFT。新的凸芯外球界允许t0=.9且D<3.075/宏厚仍严格；先改变完整帽，后继必须同时释放原非圆平行ring。原wide双场3072已全段采样比较通过且初值全角有向；正常管原60圈全连续已过，68内BCD全正而A仅局部包络不足。以上仍属于不同对象的独立进展。
+
+
+## 2026-12-03：在实际 c5b2 完整帽上释放真实法向形状
+
+新入口 `scripts/r938_take_a_true_wide_cap_normal_shape_step_from_its_registered_latitude_Schur_complement.py` 只读取现成三幅 c5b2 实体位置。纬线单纯重标不能消除 $S=E-F^2/G$ 的角振荡；物理法向变化 $fN$ 对 $S$ 的一阶变化为 $-2f\,\mathrm{II}(\partial_t-(F/G)\partial_u,\partial_t-(F/G)\partial_u)$。入口由这一项、全度量、曲率、水平支持四种目标建立三个径向区域的实际 Cartesian C² 变化，并重新计算所有物理六导和坐标变化后的 Gram。全阶段数值检查尚不是连续闭球证书；固定尾部若形成不可消去的缺陷，就继续释放该尾部。
