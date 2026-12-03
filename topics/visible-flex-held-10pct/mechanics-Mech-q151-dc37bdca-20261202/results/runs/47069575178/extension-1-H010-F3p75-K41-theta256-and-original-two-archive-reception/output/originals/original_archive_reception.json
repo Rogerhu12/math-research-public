@@ -1,0 +1,16 @@
+{
+  "cases": {
+    "h040": {
+      "status": "verified",
+      "file": "h040/free_shell_H150_h040_K25_archive_audit_4f20805d.json",
+      "sha256": "893233f19cc1ef12a5f9bcd3a893f0606491648f101cd37585d0835fdc41f45e"
+    },
+    "fold_a30": {
+      "status": "verified",
+      "file": "fold_a30/fold_a30_K21_native_archive_received_4f20805d.json",
+      "sha256": "755793be24ee6b0939f156814cedc7e4d2e3cf57e583c5bf518f048a7a630ba7"
+    }
+  },
+  "new_equilibria": 0,
+  "new_field_integrations": 0
+}

@@ -755,6 +755,43 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H010_K41_F3p75_returned": {
+      "receipt": "results/free_shell_H010_K41_phase5_F3p75_received_4f20805d.json",
+      "receipt_sha256": "92c846250bfa7fa4b7732db87146d05c1db022503be3f534e093aff0c4666168",
+      "radial_pass": true,
+      "phase_space_all_primary_pass": false,
+      "angular_256_pending": true
+    },
+    "fold_a90_K33_two_source_centers_returned": {
+      "receipt": "results/fold_source_a90_K33_G3_G5_received_4f20805d.json",
+      "receipt_sha256": "bb67911905b425bdc244babc2994a9201085c8c905a5fde227f0333a8b669788",
+      "same_field_both_rules": true,
+      "source_center_qualified": true,
+      "spatial_qualified": false,
+      "source_sides_qualified": false
+    },
+    "H060_K49_K57_meridian_locations_returned": {
+      "receipt": "results/free_shell_H060_K57_meridian_locations_received_4f20805d.json",
+      "receipt_sha256": "c7d261a38c577291875ea040c2d4b62349a345bfdcc4a046a16e474243adf948",
+      "no_new_equilibria": true,
+      "continuous_peak_not_inferred": true
+    },
+    "hand_outgoing80_source_nonstationary": {
+      "source": "results/runs/47067350701/extension-1-contact-F15-outgoing80-true-surface-peak-source-read/output/physical_peaks_shared.json",
+      "source_sha256": "84c604673c20c38d4aafbb522898a0e317509eae383c314c006c179f708e83a0",
+      "source_residual": 0.08894714839801098,
+      "actual_A_W_H0_saved": true
+    },
+    "batch25_actual_physical_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch25.json",
+      "request_sha256": "44301e1a061b3da51e28c5a07056ac51748a7e1a897b37aabfa6149b4c735490",
+      "jobs": [
+        "contact-F15-outgoing80-source-correction-from-saved-frame",
+        "H010-F3p75-K41-theta256-and-original-two-archive-reception"
+      ],
+      "status": "prepared",
+      "native_archive_receptions_repeated": false
+    },
     "H060_K57_three_source_anchors_returned": {
       "receipt": "results/free_shell_H060_K57_three_anchors_received_4f20805d.json",
       "receipt_sha256": "7d5a45568e09ed35e3048f7d4bf91dded7e512eec9e65cb3c14a215d8ab35a5b",
