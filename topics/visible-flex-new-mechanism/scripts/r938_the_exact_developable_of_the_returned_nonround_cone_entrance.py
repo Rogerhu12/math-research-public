@@ -16,28 +16,59 @@ def positive(x):return bool(x>0) if isinstance(x,arb) else bool(np.all(x>0))
 def horizontal(a,b):return a[0]*b[1]-a[1]*b[0]
 
 
+def square(x):
+    # A repeated interval multiplication need not preserve nonnegativity.
+    if not isinstance(x,arb):return x*x
+    a=abs(x)
+    lo=a.lower().max(arb(0));hi=a.upper()
+    return bd.joined((lo*lo).lower(),(hi*hi).upper()).nonnegative_part()
+
+
+def squared_norm(x):
+    return sum((square(a) for a in x),0)
+
+
+def unit_sine(x):
+    # t/sqrt(1+t²) is strictly increasing. Its endpoints also give a
+    # useful range if the original interval contains both tangent signs.
+    if not isinstance(x,arb):return x/np.sqrt(1+x*x)
+    def endpoint(t):return t/sqrt(1+square(t))
+    return bd.joined(endpoint(x.lower()),endpoint(x.upper()))
+
+
+def require_finite(fields):
+    for name,val in fields.items():
+        for z in val if isinstance(val,tuple) else (val,):
+            if isinstance(z,arb) and not z.is_finite():
+                raise ArithmeticError("Nonfinite directed field: "+name)
+    return fields
+
+
 def darbou(x,v):
     P,P1,P2,P3=x
-    length2=dot(P,P)
+    length2=squared_norm(P)
     if not positive(length2):raise ArithmeticError("Unit tangent denominator unresolved")
     length=sqrt(length2);e=mul(P,1/length)
     r1=dot(e,P1);e1=mul(sub(P1,mul(e,r1)),1/length)
-    r2=(dot(P1,P1)+dot(P,P2)-r1*r1)/length
+    r2=(squared_norm(P1)+dot(P,P2)-square(r1))/length
     e2=mul(sub(sub(P2,mul(e1,2*r1)),mul(e,r2)),1/length)
     r3=(3*dot(P1,P2)+dot(P,P3)-3*r1*r2)/length
     e3=mul(sub(sub(sub(P3,mul(e2,3*r1)),mul(e1,3*r2)),mul(e,r3)),1/length)
-    a2=dot(e1,e1)
-    if not positive(a2-v*v):raise ArithmeticError("True spatial curvature does not resolve the tangent plane")
-    a=sqrt(a2);L=sqrt(a2-v*v);a1=dot(e1,e2)/a
-    a2der=(dot(e2,e2)+dot(e1,e3)-a1*a1)/a;L1=a*a1/L
+    a2=squared_norm(e1)
+    if not positive(a2-square(v)):raise ArithmeticError("True spatial curvature does not resolve the tangent plane")
+    a=sqrt(a2);L=sqrt(a2-square(v));a1=dot(e1,e2)/a
+    a2der=(squared_norm(e2)+dot(e1,e3)-square(a1))/a;L1=a*a1/L
     g=mul(e1,1/a);b=cross(e,g);T=add(mul(g,-v/a),mul(b,L/a));N=cross(T,e)
-    tor=dot(cross(e,e1),e2)/(a*a)
-    tor1=dot(cross(e,e1),e3)/(a*a)-2*a1*tor/a
+    tor=dot(cross(e,e1),e2)/a2
+    tor1=dot(cross(e,e1),e3)/a2-2*a1*tor/a
     fm=v*a1/(a*L)-tor
     fm1=v/(a*L)*(a2der-a1*(a1/a+L1/L))-tor1
-    den=L*L+fm*fm;root=sqrt(den)
-    c=L/root;s=-fm/root;theta1=(-fm1*L+fm*L1)/den;d=add(mul(T,c),mul(e,s))
-    return dict(e=e,T=T,N=N,d=d,L=L,c=c,s=s,w=v+theta1,a=a,norm=length)
+    den=square(L)+square(fm)
+    if not positive(den):raise ArithmeticError("Nonpositive Darboux square denominator")
+    ratio=-fm/L
+    c=1/sqrt(1+square(ratio));s=unit_sine(ratio)
+    theta1=(-fm1*L+fm*L1)/den;d=add(mul(T,c),mul(e,s))
+    return require_finite(dict(e=e,T=T,N=N,d=d,L=L,c=c,s=s,w=v+theta1,a=a,norm=length))
 
 
 def freeze(seed):
@@ -127,6 +158,24 @@ def cover_terms(definition,count,order):
     return alljets,l1
 
 
+def first_legacy_nonfinite(x,v,p0):
+    """Classify the former natural-interval expression on these same boxes at s=0."""
+    P,P1,P2,P3=x
+    length=sqrt(dot(P,P))
+    if not length.is_finite() or not length>0:return "tangent_norm"
+    e=mul(P,1/length);r1=dot(e,P1);e1=mul(sub(P1,mul(e,r1)),1/length)
+    r2=(dot(P1,P1)+dot(P,P2)-r1*r1)/length
+    e2=mul(sub(sub(P2,mul(e1,2*r1)),mul(e,r2)),1/length)
+    a2=dot(e1,e1);a=sqrt(a2);L=sqrt(a2-v*v)
+    if not a.is_finite() or not L.is_finite() or not L>0:return "angular_shape"
+    a1=dot(e1,e2)/a;tor=dot(cross(e,e1),e2)/(a*a)
+    fm=v*a1/(a*L)-tor;den=L*L+fm*fm;root=sqrt(den)
+    if not root.is_finite() or not root>0:return "signed_square_in_Darboux_denominator"
+    c=L/root;s=-fm/root;h=p0*s;rho=sqrt((p0-h)*(p0+h))
+    if not rho.is_finite():return "difference_of_radial_squares"
+    if not (rho+p0*c)>0:return "initial_ruling_length_denominator"
+    return None
+
 def encode_lower(v):
     # encode a rational lower as the negative of a rational upper for -v.
     ans=bd.encoded_upper(-v)
@@ -142,7 +191,7 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
         if not (p0>0 and v>0):raise ArithmeticError("Unresolved true material at cone entrance")
         rows,l1=cover_terms(definition,q,order)
         rad=arb.pi()/(4*q);dx=2*rad;z=bd.joined(-rad,rad)
-        g=[];pt=[];bad=[]
+        g=[];pt=[];bad=[];legacy={}
         for i in range(q+1):
             boxes=[];points=[]
             for j in range(4):
@@ -155,10 +204,13 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                         value=rows[a][j+k][i]/factorial(k)+z*value
                     comp.append(value+bd.joined(-last,last))
                 boxes.append(tuple(comp));points.append(tuple(cent))
+            why=first_legacy_nonfinite(boxes,v,p0)
+            if why:
+                stats=legacy.setdefault(why,dict(count=0,first_sector=i));stats["count"]+=1
             try:g.append(darbou(boxes,v));pt.append(darbou(points,v))
             except (ValueError,ArithmeticError) as exc:
                 bad.append(dict(index=i,error=str(exc)));g.append(None);pt.append(None)
-        if bad:return dict(all_cells_regular=False,unresolved_count=len(bad),first_data=bad[:8],quarter_count=q,bits=bits)
+        if bad:return dict(all_cells_regular=False,old_nonfinite_at_entrance=legacy,unresolved_count=len(bad),first_data=bad[:8],quarter_count=q,bits=bits)
         # Physical x-extent follows from the exact half-turn and mirror
         # primitive. End cells on the quarter have half the interior length.
         lengths=[(rad if j==0 or j==q else dx) for j in range(q+1)]
@@ -174,8 +226,16 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
             focal=[];thin=[]
             for i,(f,fc,(X,Y)) in enumerate(zip(g,pt,xy,strict=True)):
                 def at_end(f):
-                    h=p0*f["s"];rho0=p0*f["c"];rho=sqrt((p-h)*(p+h))
-                    lam=ds*(p+p0)/(rho+rho0);return lam,rho0+lam*f["w"]
+                    rho0=p0*f["c"]
+                    if not positive(rho0):raise ArithmeticError("Nonpositive entrance radial projection at sector "+str(i))
+                    # p(s)² - h² = (p0 cos(theta))² + vs(2p0+vs),
+                    # so the denominator remains positive on every true sector.
+                    progress=v*ds
+                    rho=sqrt(square(rho0)+progress*(2*p0+progress))
+                    if not positive(rho+rho0):raise ArithmeticError("Unresolved ruling length at sector "+str(i))
+                    lam=ds*(2*p0+progress)/(rho+rho0);endj=rho0+lam*f["w"]
+                    require_finite({"lambda":lam,"j":endj})
+                    return lam,endj
                 lam,j=at_end(f);_,jc=at_end(fc)
                 # Entire time strip by affine j(lambda), including t=0.
                 jt=bd.joined(p0*f["c"],j);rad_t=f["c"]*jt/f["L"]
@@ -193,6 +253,8 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                 height=(-Z[0]*f["N"][0]-Z[1]*f["N"][1]).lower()
                 angle=bd.joined((2*i-1)*rad,(2*i+1)*rad)
                 degree=(Z[0]*angle.cos()+Z[1]*angle.sin()).lower()
+                try:require_finite(dict(j=lj,radius=lr,star=star,height=height,degree=degree))
+                except ArithmeticError as error:raise ArithmeticError(f"width {dyadic}, sector {i}: {error}") from error
                 lo_star=star if lo_star is None else lo_star.min(star)
                 lo_height=height if lo_height is None else lo_height.min(height)
                 lo_degree=degree if lo_degree is None else lo_degree.min(degree)
@@ -204,7 +266,7 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                 azimuth_degree_lower=encode_lower(lo_degree),first_proved_focal_tag=(focal[0] if focal else None),
                 first_proved_too_thin_tag=(thin[0] if thin else None),sample_tag_denominator=4*q,
                 global_normal_tube_certified=False))
-        return dict(all_cells_regular=True,bits=bits,quarter_count=q,taylor_order=order,
+        return dict(all_cells_regular=True,old_nonfinite_at_entrance=legacy,bits=bits,quarter_count=q,taylor_order=order,
             p0=str(p0),v=str(v),entrance_chord_lower=encode_lower(Dlow),
             tangent_norm_lower=encode_lower(min(f["norm"].lower() for f in g)),cut_angular_curvature_lower=encode_lower(min(
                 f["a"].lower() for f in g)),analytic_inner_width_exists=True,inner_width_quantified=False,widths=out)
