@@ -170,13 +170,13 @@ Git数据API的update_ref两次返回GraphQL内部错误，读取main未见R34�
 
 R34证明55f101ddffe4b43374cc80b50cfc1f47767f48fd及元数据均已用REST Contents接口同步；三issue回执7377978186/7377978648/7377979212。R33两issue回执7378037096/7378037626。R35证明68e4bbe3cc40bcd1f180fc0a974f17a696c2a25e已单篇发表：根核H范数常数的special-fiber校准、测度cylinder兼容、第二moving项Norm(u)、600首项标度，以及σ反对称、k层p^(4k−3)和首Witt加法公式。未进行新的有限素数算例。GAPS纳入全局代理1929稿与R29、全普通R28、R32–R35的实际接口，明确所有原剩余非零。
 
-## 2026-12-03 台北20:31–21:00 — 原三变量、有限局部投影与整曲线惯性
+## 2026-12-03 台北20:31–20:46 — 原三变量、有限局部投影与整曲线惯性
 
 R36完整证明已单篇提交5c1e0f2da4cf59340411068a859b0c8d6c23dee5；R33有限local primitive加J-Artin投影补充6ce89d95dc32e17e298efc73ad187dc05b1abe45。根逐式读实际cofactor展开、Tate行分式的C估值及轴剩余整单位、两个Gaussian character共同核与λ_J(p)非零。三issue回执7378368507/7378369037/7378369481。
 
 R37全惰范围稿44237aa026b569df3ad56dbd3041969580203aee、R38真AS惯性5ca82a238c70a2908a2731ee1d7f15166c23e9cc已逐篇发表。根亲读Greenberg v6 Cor11.6–8、Prop14.10/Cor14.23及原稿：使用正Frob、周期标记、任意unram degree的第二参数norm，局部unit延伸真正Lang cover；AS系数、深层界与角权排除unram line均完整。两issue回执7378473027/7378473605。R33–R36的display分隔符单独修为成对$$，数学内容未变。
 
-20:38 exec重试仍明确环境不可用。API核公开3adbc89c700c871a05e642d8fab6d565e01e0b11、私库90807ea00bc1eb5ec5f178953c2f52b9d0a97e67；三README blob无变。未计作真实pull，恢复后仍须补pull；没创建伪pull回执。通过Contents API继续逐篇提交。
+本轮exec重试仍明确环境不可用。API核公开3adbc89c700c871a05e642d8fab6d565e01e0b11、私库90807ea00bc1eb5ec5f178953c2f52b9d0a97e67；三README blob无变。未计作真实pull，恢复后仍须补pull；没创建伪pull回执。通过Contents API继续逐篇提交。
 
 R39实际证明b18eefa48bbdb560918bc914ed163294487e9949已发。根亲读Nek6.3.4、6.7.6–7、7.8.4的完美对偶/transpose，核Ind_F^M的det=cycl、真实Lagrangian、坏处acyclic、1×1斜微分、整轴adjugate与w′定位。t_p精确式用两个局部目标列的submaximal minors与PT原像，不假设混合height非零。三issue回执7378731588/7378732037/7378732424。
 
