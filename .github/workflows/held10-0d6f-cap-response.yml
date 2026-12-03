@@ -1,4 +1,4 @@
-name: Recover the same 0d6f cap with 58 shape and six polar responses
+name: Recover the same 0d6f cap with 72 shape and six polar responses
 'on':
   push:
     branches: [main]
@@ -48,11 +48,15 @@ jobs:
         git -C "$RUNNER_TEMP/cap-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         PRIOR="${RESTORE_RUN:-}"
         if [[ -z "$PRIOR" && "$GITHUB_RUN_ATTEMPT" -gt 1 ]]; then PRIOR="$GITHUB_RUN_ID"; fi
+        if [[ -z "$PRIOR" ]]; then
+          PRIOR=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/held10-0d6f-cap-response.yml/runs?per_page=100" --jq ".workflow_runs | map(select(.id != $GITHUB_RUN_ID and .status == \"completed\")) | sort_by(.id) | last | .id // empty")
+        fi
         if [[ -n "$PRIOR" ]]; then
           ART=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR/artifacts" --jq '.artifacts | map(select(.expired==false and (.name | startswith("held10-0d6f-cap-")))) | sort_by(.id) | last | .id // empty')
-          test -n "$ART"
-          curl --fail --silent --show-error --location --retry 5 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART/zip" -o "$RUNNER_TEMP/cap-prior.zip"
-          unzip -oq "$RUNNER_TEMP/cap-prior.zip" -d "$P"
+          if [[ -n "$ART" ]]; then
+            curl --fail --silent --show-error --location --retry 5 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART/zip" -o "$RUNNER_TEMP/cap-prior.zip"
+            unzip -oq "$RUNNER_TEMP/cap-prior.zip" -d "$P"
+          fi
         fi
         git -C "$RUNNER_TEMP/cap-rules" rev-parse HEAD > "$P/rules-start-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.txt"
         git rev-parse HEAD > "$P/numerical-source-head.txt"
@@ -99,6 +103,21 @@ jobs:
       if: always()
       with:
         name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-1152
+        path: ${{ runner.temp }}/common-cap
+        retention-days: 90
+        if-no-files-found: warn
+    - name: Verify the original analytic Cauchy map and append the missing 14 cap columns
+      timeout-minutes: 50
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-cap"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-tangent.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/verify_common_cap_cauchy_tangent.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P/cauchy-tangent-check.json"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-extra.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/common_cap_additional_response.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P/response-1152-256.json" "$P/cache" "$P/extra"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-72
         path: ${{ runner.temp }}/common-cap
         retention-days: 90
         if-no-files-found: warn
