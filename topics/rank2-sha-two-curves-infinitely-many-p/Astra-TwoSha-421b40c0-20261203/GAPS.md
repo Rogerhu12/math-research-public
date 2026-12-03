@@ -54,7 +54,7 @@ $
 
 Jossen 的 1-motive Tate 定理为两个已给定的 1-motive 辨认 $\operatorname{Hom}\otimes\mathbb Z_p$ 与两个 Tate 模之间的 Galois 同态。原 Selmer 记录扩张 $0\to V_pE\to W\to\mathbb Q_p\to0$，$[\mathbb Z\to E]$ 给的扩张是有理点的 Kummer 类，张量后在完整 $H^1_f$ 中的余核正是 $V_p\Sha$。对任意这样的 $W$，在每个好且异于 $p$ 的素位 $v$，$\det(1-T\operatorname{Frob}_v\mid W)=(1-T)\det(1-T\operatorname{Frob}_v\mid V_pE)$。任意选取扩张均给相同的 Frobenius 特征多项式，所以通常相容性或纯 Tate 张量比较看不见这些扩张类。[Jossen，*On the arithmetic of 1-motives*，定理 6.0.1](https://www.jossenpeter.ch/PdfDvi/Dissertation.pdf)
 
-Andreatta–Barbieri-Viale–Bertapelle 的 Ogus 满忠实定理确实给出无限个好素数上的一个非零量。固定任一非挠 $P\in E_d(\mathbb Q)$，取 $M_P=[\mathbb Z\xrightarrow{P} E_d]$，再固定其 de Rham 投影到 $\mathbb Q$ 的一个有理线性截面 $s$。记 $s_p$ 为唯一的局部 Frobenius 截面。则 $s\otimes\mathbb Q_p\ne s_p$ 的好素数有无穷多个。否则同一 $s$ 与余有限处的 Frobenius 对易，Ogus 满忠实将它提升为一动机的有理截面，清分母后的交换图给 $NP=0$，与选择矛盾。这里不能指定这些素数惰性。要用于原题，还缺从两条通常群同时有正余秩到同一个预先规定的 $s$ Frobenius 不变，或从 $s\otimes\mathbb Q_p-s_p$ 到原算术 Mellin 二阶或三阶的互反关系。[Andreatta–Barbieri-Viale–Bertapelle，刊本引理 3.10、定理 3.14](https://www.sciencedirect.com/science/article/pii/S0021869317303368)；[预印本 v2，3.3.1、3.3.5](https://arxiv.org/abs/1610.04341v2)
+Andreatta–Barbieri-Viale–Bertapelle 的 Ogus 满忠实定理确实给出无限个好素数上的一个非零量。固定任一非挠 $P\in E_d(\mathbb Q)$，取 $M_P=[\mathbb Z\xrightarrow{P} E_d]$，再固定其 de Rham 投影到 $\mathbb Q$ 的一个有理线性截面 $s$。记 $s_p$ 为唯一的局部 Frobenius 截面。则 $s\otimes\mathbb Q_p\ne s_p$ 的好素数有无穷多个。否则同一 $s$ 与余有限处的 Frobenius 对易，Ogus 满忠实将它提升为一动机的有理截面，清分母后的交换图给 $NP=0$，与选择矛盾。单凭 Ogus 满忠实不能指定这些素数的类型；但在这里的非挠点情形，局部截面经过通用向量扩张到 E 的 Lie 投影正是 log_E,p(P)，而预定有理截面的投影代数。R7 所用解析子群定理已逐个好 p 排除相等，也包括每个好惰素。故此处 Ogus 推论是同一固定点对数事实的较弱复述，未增加原目标的水平非消失。要用于原题，还缺从两条通常群同时有正余秩到同一个预先规定的 $s$ Frobenius 不变，或从 $s\otimes\mathbb Q_p-s_p$ 到原算术 Mellin 二阶或三阶的互反关系。[Andreatta–Barbieri-Viale–Bertapelle，刊本引理 3.10、定理 3.14](https://www.sciencedirect.com/science/article/pii/S0021869317303368)；[预印本 v2，3.3.1、3.3.5](https://arxiv.org/abs/1610.04341v2)
 
 #17 R6 的 $R_*$ 在 $E_1$ 上的标记集 $T=\operatorname{supp}\operatorname{div}(R_*)$ 由有限扭点组成。相应开曲线的 Picard 一动机为 $[\operatorname{Div}^0_T(E_1)\to E_1]$，其映射送 $\sum n_t[t]$ 到 $\sum n_tt$。一个固定整数杀死整个像，所以此一动机在同源意义分裂；$\operatorname{div}(R_*)$ 自身的像整地为零。因此该标记的自然边界一动机没有产生上段所用非挠点扩张。更高次或相对动机仍须另证与算术权变量的比较。一般地 Chiarellotto–Mazzari 命题 3.2、注 3.6 已给 $\operatorname{Ext}^1_{\mathbf{FOg}(\mathbb Q)}(\mathbb Q,\mathbb Q(1))$ 不可数，而相应动机群 $\mathbb Q^\times\otimes\mathbb Q$ 可数，故单把局部扩张装进 Ogus 数据并无几何来源保证。[Barbieri-Viale–Srinivas，定义 4.2.1、注 4.2.2](https://www.numdam.org/item/10.24033/msmf.400.pdf) [Chiarellotto–Mazzari，命题 3.2、注 3.6](https://arxiv.org/pdf/1912.08091)
 
@@ -81,3 +81,6 @@ R9 还对 #17 R6 的实际 $R_*$ 区分出完整 Mellin 函数的有理来源。
 
 
 [R7](results/R7-four-fixed-point-logarithms.md) 的四点对数与1代数线性无关只控制固定点表达式；[R8](results/R8-no-polynomial-linear-recurrence-for-common-moments.md) 的两个非递推性结论不控制中央零阶。[R9完整证明](results/R9-isogeny-differences-and-original-mellin-primitivity.md)给上段的真正有理来源区分。主无限性缺口没有因这些限制而消失。
+
+
+[R10](results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)把一条完整标记、单一精确高斯湮没理想的来源线分类为一维，并给其所有prime-to-conductor升导的真实Mellin因子；这些因子在中央点非零，所以导子变化不解决最小源的未知阶。若混合两个共轭高斯理想，可保留纯加法阶和原Galois标签而逐惰素增阶，因此纯加法阶仍不足。两原函数在整数伸缩角色分式域上的线性独立控制完整函数，未控制同一中央点的两个低阶jet。缺口清单没有因此缩短为已知非消失命题。

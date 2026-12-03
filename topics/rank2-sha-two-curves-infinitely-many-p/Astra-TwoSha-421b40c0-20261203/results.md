@@ -21,3 +21,5 @@
 - [R8：共同有限权数列及其稀疏序列的非递推性](results/R8-no-polynomial-linear-recurrence-for-common-moments.md)。已证明。真实椭圆极点排除全部正整数权的P递推；原 m=p^a 的复双指数渐近排除 C_p(a,p^a) 系数的有限移位。未排除模p幂同余、非线性递推，也未给原Mellin低阶非零。
 
 - [R9：整数同源差分与原Mellin函数的有理来源原始性](results/R9-isogeny-differences-and-original-mellin-primitivity.md)。已证明。固定有理运算逐惰素精确增阶；原R*的纯阶548非零投影除子阻止任何整数差分来源，且解析商也不是任何同载体有理strict单位的原Mellin函数。未证明原二/三阶非零。
+
+- [R10：精确高斯标记轨道上的原Mellin分类](results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)。已证明。单一高斯理想的完整标记投影空间一维，升导因子精确保留原中央阶；混合共轭理想可在纯加法阶内逐惰素增阶。两原函数对整数伸缩角色分式域线性独立，仍不控制原低阶jet。
