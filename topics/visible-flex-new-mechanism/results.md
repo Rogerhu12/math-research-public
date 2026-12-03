@@ -415,3 +415,9 @@
 
 [完整实际记录](notes/2026-12-03-positive-metrics-and-the-actual-levi-civita-residual.md)：5fde首run46997806643两Bernstein/谐波设计经exact/Arb全域核0.5I<G<2I，各自冻结后真实LC在原空间节点给全时Gauss8.47997/Codazzi23.99976/full25.19006；ring主导，两个不同g设计几乎相同。旧Γ的metricity约2.30e13，不能当新G的连接。完整实际G00bc93d1、LC24630e5f留给下一真二形校准，没有新物理曲面或材比。
 
+
+
+### 实际形/叶联设计有改进，宽度本身未解闭族（2026-12-03）
+
+[两首返完整记录](notes/2026-12-03-actual-free-shoulder-leaves-and-the-wider-low-acceleration-profile.md)：49fefe真实半步把κ样9.215→7.032、phase log .6234→.3718，全步log .2971但κ7.909，均未过；精确coeff守卫仍保证闭高图/D。保护带浮控制7.687e−5明确要求后继真Frenet与插值误差账户。937801新.11返κ9.929/log .9644，真whole mixed排弦仍成立，但未核改区厚度。存NPZ028f7d51/cfcf91b9/58896e6等供真正全余环+自由几何后继，不重复单χ变宽。8c9b有向纯分数转运源已审并发，尚未运行，计划与下一完整外域输入一并执行。
+
