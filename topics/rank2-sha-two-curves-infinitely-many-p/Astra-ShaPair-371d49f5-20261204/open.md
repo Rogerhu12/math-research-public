@@ -64,4 +64,4 @@ R18已确定同Q角向单位的第一矩由两个Euler零自动消失，第二�
 R19现已解决同一实际ratio布局的angular供给：单Q二阶或双Q的(2,2)项必可非零，兼容R16的旧符号和Hilbert分裂。这个供给不再依赖self-spin。然而原R16族的J mod p已无条件在I²（原strict余秩r≥1），故一次点不是测试；共坏迫I³。须构造保四次首项及原标记的真正双源比较，或在R17一般族付清同样的原通常接口，不能直接将独立angular单位的非零算作原J非零。
 
 
-R20给非零angular BF首导；R21现已付清真Gaussian水平系统、整除cyclotomic平滑零与固定p的统一格。generic η(Q)=−1支可删Artin单位，R16强支η(Q)=+1不行。当前继续有限立方Kolyvagin首项比较及原common800双toric测试；尚须原J因式或原usual上界，不能把角向表示等同原曲线系数。
+R20给非零angular BF首导；R21现已付清真Gaussian水平系统、整除cyclotomic平滑零与固定p的统一格。generic η(Q)=−1支可删Artin单位，R16强支η(Q)=+1不行。R22已在generic支通过有限除子立方比较得到真BF单ratio二阶或双ratio(2,2)非零。当前须保原common800双toric测试，证明原J因式或原usual上界；强R16与generic支的Artin差仍须实际支付，不能把角向表示等同原曲线系数。

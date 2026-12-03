@@ -61,3 +61,6 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 
 
 - [R21](results/R21-integral-derived-beilinson-flach-on-the-actual-gaussian-ray-system.md)：把R20真权零BF接到完整Gaussian ray及cyclotomic塔；以LLZ整Hecke模块相容基和逐角色Kato有限性，在各ray真整数格唯一除平滑零。generic η(Q)=−1支的额外Artin因子为单位，可得真angular单因子Euler系统，基域比例只损固定p幂、不随辅助层增长。未给原J比较；R16强支的Artin零不能这样删除。
+
+
+- [R22](results/R22-nonzero-derived-beilinson-flach-leading-terms-on-the-actual-ratio-fields.md)：在R21的generic真Gaussian系统内，取高于固定比例p损失的辅助精度；在已选2或4支的有限除子立方用primitive base有限读数唯一确定Kolyvagin系统，恢复含pure-square的完整最低齐次项。真实单ratio二阶或双ratio(2,2)项于是非零，归一后等于R19物理Robert首项的固定非零标量。没有识别其与原两J的关系。

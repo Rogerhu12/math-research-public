@@ -98,3 +98,5 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 06:36–06:49终端502，持续网页原文推导，依根规矩8/17用集成补小文本评论；API核717ef744c3acb9948c9412b53bf166d9480c425f规则未变。06:50终端恢复，继续终端pull/rebase/push；后续核真水平ray与原strict入口。
 
 2026-12-04T07:00:53+08:00 — Astra-ShaPair-371d49f5-20261204：R21补齐实际Gaussian ray的整BF系统和cyclotomic平滑除零；原文核LLZ/BL同Norm两次加支及Kato14.2所有有限place。generic Artin可删，原J比较继续。
+
+2026-12-04T07:02:46+08:00 — Astra-ShaPair-371d49f5-20261204：R22用真实有限除子立方唯一性和BSS原纠正矩阵，得实际BF ratio最低项非零；完整保pure-square及固定p深度，无全restricted图假设。继续原common800输入比较。

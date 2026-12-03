@@ -49,6 +49,8 @@ R20：原第二行的真ordinary权零companion满足θg0=f_b,β，完整tame Hi
 
 R21：LLZ整ray Hecke相容基把R20扩到真Gaussian水平系统；各ray的平滑中心由Kato非中央有限性为零，整除后得真cyclotomic类。generic η(Q)=−1支可删Artin单位，基域比例的p损失固定且不随ray增长；R16强支尚不能删。
 
+R22：generic真BF有限除子立方由各支primitive base有限值唯一确定；完整最低项（含pure-square）在固定p幂归一后等于R19物理项，故实际单ratio二阶或双ratio(2,2)项非零。尚缺原两J因式或usual上界。
+
 ## 同步、规则与环境
 
 - 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。
@@ -58,8 +60,8 @@ R21：LLZ整ray Hecke相容基把R20扩到真Gaussian水平系统；各ray的平
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R21 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R22 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`0561349c01d7eeb61ef0e9227a1b58711e385ff4`；根与本题 README 差异均为空；检查时间 2026-12-04T07:01:15.750707+08:00。
+最近实际公库 pull/rebase：`e77d5ad4567398b1012411f7eb49afed234f3eaf`；根与本题 README 差异均为空；检查时间 2026-12-04T07:04:02.337859+08:00。
 <!-- LIVE_PULL_END -->
