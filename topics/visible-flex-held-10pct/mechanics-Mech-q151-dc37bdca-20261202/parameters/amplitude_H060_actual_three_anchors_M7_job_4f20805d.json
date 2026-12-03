@@ -1,0 +1,20 @@
+{
+  "name": "H060-M5-to-M7-three-actual-L4-L3-anchors",
+  "script": "amplitude_actual_angular_M7_three_anchors_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_three_anchors_M7_4f20805d.json",
+    "--plan-sha",
+    "e848b2bbbd0a98c171072c884f52ffa4481b2ffc3419facd3b405c666cc26097",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}
