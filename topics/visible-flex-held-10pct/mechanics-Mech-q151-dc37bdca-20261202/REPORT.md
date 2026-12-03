@@ -691,7 +691,7 @@ H150/0.6 mm的90°固定幅K17源路径25点已过本级G3/G5驻点与能量/节
 
 K17的30°谷与零幅固定两谐波截面已有完整正谱。零幅释放谐波后的余力5.12470，故不是自由壳驻点；正幅射线在0°/30°有下降方向，60°/90°为本截面单侧极小，45°一阶符号未分辨。完整数值和原空间限制保留在[验收原段](notes/FREE_SOURCE_HISTORY_before_batch34_4f20805d.md)及[切线回执](results/free_shell_H060_K17_zero_well_tangent_receipt_4f20805d.json)。谐波力不是手指力。
 
-已接受的完整算子和正有限维谱直接复用，不增设谱端值2%或连续两次空间通过的要求。达到原相邻门即停止该轴；数值证据不写成无限维证明。全部脚本、参数、输出与哈希见[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json)、[复现步骤](REPRODUCE.md#11-自由瓣幅与腰部滑动接触补算)及各回执，大数组只保留工件身份和生成代码。原手持前缀和三个实际源折点继续；最新批次推进两30°K24、80°K20及0.6 mm真实L2路径段，失败的输入接口已按原身份修复，数值门保持。[最新批次与失败/恢复来源](results/extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json)
+已接受的完整算子和正有限维谱直接复用，不增设谱端值2%或连续两次空间通过的要求。达到原相邻门即停止该轴；数值证据不写成无限维证明。全部脚本、参数、输出与哈希见[SOURCE_MANIFEST.json](SOURCE_MANIFEST.json)、[复现步骤](REPRODUCE.md#11-自由瓣幅与腰部滑动接触补算)及各回执，大数组只保留工件身份和生成代码。原手持前缀和三个实际源折点继续；最新批次推进两30°K24、80°K20及0.6 mm真实L2路径段，失败的输入接口已按原身份修复，数值门保持。[最新批次与失败/恢复来源](results/extension_progress41_actual80_and_sampler_peak_returns_4f20805d.json) · [请求名称修复](results/extension_batch36_case_names_repair_4f20805d.json)
 
 ### 11.7 极片整体规范下的幅值路径与方位响应（c813950b）
 

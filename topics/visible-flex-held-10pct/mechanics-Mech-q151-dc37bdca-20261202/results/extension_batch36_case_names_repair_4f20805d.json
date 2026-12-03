@@ -1,0 +1,40 @@
+{
+  "schema": "q151-existing-workflow-case-name-recovery-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "failed_run": 47105879060,
+  "failed_plan_job": 144251430306,
+  "skipped_matrix_job": 144251492390,
+  "source_commit": "9645c79d56bfe44ae2a8e5fe8322099db5ce61ba",
+  "merge_commit": "dd287f7f937908938e10f7fc0c45b365a0945135",
+  "failed_request_sha256": "b0b19801e8445ca14212d3941c692ad679fc47bb008ea56adb1c28215f573ac8",
+  "observed_plan_step": "Read requested numerical cases",
+  "observed_plan_conclusion": "failure",
+  "all_numerical_jobs_started": 0,
+  "new_equilibria": 0,
+  "workflow_path": ".github/workflows/mechanics-q151-extension-4f20805d.yml",
+  "workflow_blob": "7fd6b844dc147b5d2b49c741cde119d5522b2f83",
+  "workflow_sha256": "b0a307fb407e3f9760231de9beb2c2401f0141e9e058405060b29b744e50135c",
+  "workflow_bytes": 13962,
+  "unchanged_validator": "[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}",
+  "failure_localization": "The failed plan step and its exact source were read; applying its unchanged regex to the frozen request rejects the sole 81-character case name. No job log was needed to change physical code.",
+  "changes": [
+    {
+      "old": "H060-L2-actual-five-fixed-high-amplitude-segments-bank-interface-restored",
+      "old_length": 73,
+      "new": "H060-L2-high-amplitude-source-bank-restored",
+      "new_length": 43,
+      "script_and_arguments_unchanged": true
+    },
+    {
+      "old": "H060-L2-actual-amplitude-interiors-and-two-phase-segments-bank-interface-restored",
+      "old_length": 81,
+      "new": "H060-L2-interiors-phase-source-bank-restored",
+      "new_length": 44,
+      "script_and_arguments_unchanged": true
+    }
+  ],
+  "repaired_request": "parameters/extension_jobs_4f20805d_batch36_names_repaired.json",
+  "repaired_request_sha256": "1f93e6824d5f48db623ec58b12e7f2e5d0878e2cb3f69f2a6bc8303b7cd8b000",
+  "all_original_scripts_and_args_byte_equal": true,
+  "workflow_changed": false
+}
