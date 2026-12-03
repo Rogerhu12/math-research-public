@@ -83,7 +83,7 @@ def reports(groups,fields,m):
             for g,J in zip(groups,fields,strict=True)]
 
 
-def chart_trial(groups,fields,m,clock,c,muopt,v,doc,save):
+def chart_trial(groups,fields,m,clock,c,muopt,v,doc,save,out):
     raw,t,u,station,_=paid.direct.work(groups,fields,paid.Frozen(m),muopt,paid.prior.interest(v,m.a,m.b))
     profiles=ac.ring_profiles(groups,fields)
     detail=np.array([[t0,lo,hi,p,(hi**2-lo**2)/(hi**2+lo**2)] for t0,(lo,hi,p) in sorted(profiles.items())])
@@ -94,7 +94,11 @@ def chart_trial(groups,fields,m,clock,c,muopt,v,doc,save):
         sub=dict(target=target);doc['clock_cone_solves'].append(sub);save()
         try:
             sites=ac.conic_rows(clock,raw,t,u,profiles,target,muopt['strict_radial_margin'])
-            d,history=ac.angular_step(clock,sites,c,muopt)
+            def checkpoint(iteration,d,g,best,best_g,trace):
+                sub['last_cone_iterate']=old.record(out/f'angular-cone-{target}-{iteration}.npz',
+                    coefficients=d,scale_coefficients=g,best=best,best_scale=best_g)
+                sub['exchange']=list(trace);save()
+            d,history=ac.angular_step(clock,sites,c,muopt,checkpoint)
         except ValueError as err:
             sub['unavailable']=str(err);save();continue
         sub['exchange']=history;save()
@@ -241,7 +245,7 @@ def main():
         doc['restored_state']=state(out,'restored-selected-perspective-state',y,mu,c,clock,gates);save()
         doc['parent_circulation']=reports(groups,fields,m)
         doc['parent_separated_curvature']=signed_shapes(groups,fields,disks,clock,c,gates,mu,donor,y);save()
-        seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc,save)
+        seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc,save,out)
         chosen=None
         for target,frac,cc,cert in seeds:
             w,_=physical(clock,cc,gates,donor,y,mu,groups,disks,disk,cfg)
