@@ -40,7 +40,7 @@ jobs:
           cfg=Path(os.environ['CFG'])
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
           raw=cfg.read_bytes()
-          assert blob(raw)=='43318add51797650b243742d3c68bdd3a85b2194'
+          assert blob(raw)=='17215f85c4cee2ed4fa886248fce1887ed6b1ba0'
           doc=json.loads(raw)
           for entry in doc['sources']:
               path=cfg.parent.parent/entry['path'];data=path.read_bytes()
