@@ -1,0 +1,94 @@
+{
+  "schema": "q151-actual-M7-source-section-summary-v1",
+  "contract": "f0ad17311ad4237741e3801e82126b26698872ca97cbf831644337bd4a12f5cf",
+  "points": {
+    "zero90": {
+      "field": {
+        "member": "points/zero90/states/5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1.npz",
+        "x_sha256": "5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1",
+        "npz_sha256": "057c0434695d38ab43680f96108bf575367dded1dc5c74679159e703da57a3c9",
+        "iteration": 26
+      },
+      "control": {
+        "degree": 90,
+        "target_mm": 0
+      },
+      "rules": {
+        "G3": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        },
+        "G5": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        }
+      },
+      "complete": false,
+      "independent_membrane_peak_M_axis_still_separate": true
+    },
+    "well30": {
+      "field": {
+        "member": "points/well30/states/4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134.npz",
+        "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134",
+        "npz_sha256": "fae627c9581d07e9666b48107069bb6f0b10641ebf88973c75d306e612bb9d8b",
+        "iteration": 35
+      },
+      "control": {
+        "degree": 30,
+        "target_mm": null
+      },
+      "rules": {
+        "G3": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        },
+        "G5": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        }
+      },
+      "complete": false,
+      "independent_membrane_peak_M_axis_still_separate": true
+    },
+    "full90": {
+      "field": {
+        "member": "points/full90/states/b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437.npz",
+        "x_sha256": "b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437",
+        "npz_sha256": "09e85c037991e98c0bf83c6f7b56f3bee5408ef719aa00491ff103ee7f89b6e9",
+        "iteration": 65
+      },
+      "control": {
+        "degree": 90,
+        "target_mm": 8.977422205948898
+      },
+      "rules": {
+        "G3": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        },
+        "G5": {
+          "complete": false,
+          "status": "failed",
+          "exception": "ValueError",
+          "reason": "Saved physical vector left this section"
+        }
+      },
+      "complete": false,
+      "independent_membrane_peak_M_axis_still_separate": true
+    }
+  },
+  "complete": false,
+  "new_equilibria": 0,
+  "new_natural_matrix_integrations": 0,
+  "finite_precision_and_current_displacement_space_only": true
+}
