@@ -51,3 +51,6 @@
 
 - **已证明：[两块真实高圆扇与实际零曲率口两侧的全周期精确环带](results/R938-two-genuine-high-circular-sectors-and-one-smooth-periodic-annulus-through-the-actual-wide-waist-cutoff.md)**。支持函数保两扇绝对位置及全二jet，有限阶弱双曲反向流不用解析入口；余角到原腰、全帽和厚度仍缺。
 - **已证明：[光滑镜像球的法测地曲率角恒即给全局真腰圆作用](results/angularly-constant-curvature-along-the-waist-normal-geodesics-forces-a-global-circle-on-a-mirror-sphere.md)**。紧性/覆盖度与simple waist自动强迫双极及单层，不再额外要求无割完整扇面；适用于已经闭合的光滑候选。
+
+
+- **已证明：[三镜选择唯一候选内在圆作用并保持四个真实轴端](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)**。同一实际g的bipolar坐标使四轴点恰为1,i,−1,−i；精确作用当且仅当标量λ径向，全四分之一相位误差e^Ω−1、任意共同度量最优下确界tanh(Ω/2)。未给实际闭图径向性。
