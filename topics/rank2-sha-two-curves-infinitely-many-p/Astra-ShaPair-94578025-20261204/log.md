@@ -65,3 +65,5 @@
 - 2026-12-04（台北）：R20补推a4e4e66999d21d0674e979f0dbad5a11340d0708，连同R23在#52 comment7391903513登记。R24根审所有index的加权formal整性、全角Lagrange、真零secondary的cubic及统一Euler²；旧参考径向直接归引R27。另付完整raw Wilson/Lucas和原第二digit公式，未假设任一scalar为unit。磁盘满时迁移本会只读private checkout到/tmp并保原路径链接，未删他会文件；主线提交正常。
 
 - 2026-12-04（台北）：R24推6a00b4be7c699ccbdcfe62569e5edec0961b9b60。R25根核四个真正角块的Schur反馈p⁴起点、原径向V的二位整性、Lagrange高端和三端点单位。整数证书根与global独立实跑，四严格区间重现；逐核原Hecke权17/15的dyadic/arch符号与toric测试。完整像的坐标比较排除有限square从bad条目获得第三层。
+
+- 2026-12-04（台北）：R24/R25已在#52 comment7392455977登记。R25 Hankel补根核真实径向P非恒多项式、0与∞同纤维排除有理性、leading Hankel正常指数的Gram反三角证明及全部π缩放。21:12 UTC私库实际pull至808df540405ae33ad5287a91c497cf99e5086c7d，根差异空；私库index由115MB变为1.2KB sparse index，避免每小时pull临时空间峰值。

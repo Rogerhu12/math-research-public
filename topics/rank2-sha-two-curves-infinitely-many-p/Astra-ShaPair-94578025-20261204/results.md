@@ -65,3 +65,5 @@
 - **R24（已证明，中间结果）**：[全部原中央权、非中央角与第二个真实secondary digit](results/R24-all-original-weights-and-the-next-secondary-digit.md)。旧R27的Fuss–Catalan用于全部原numerator：无条件首层为D E，usual无限下下一层为D² E，全部carry由同一Lucas因子控制，完整raw阶乘已付。保真正2×2外积的两级界；首位为零时K/p³由原j_M/p²与j_(2M)/p精确读出。
 
 - **R25（已证明，中间结果）**：[两个原conductor-800数字矩阵的完整Smith形](results/R25-exact-smith-form-of-the-original-800-digit-matrices.md)。真实D_ab=(pa+b)!j_(pa+b)/(a!b!)各有p−4个单位和指数1,2,2,2；二真矩阵的联合像就是同一坐标子格。所有原中央条目可任改为p²倍数而该完整Smith形不变。原j₈的四个固定CM中心值有已实跑的严格整数区间证书。
+
+  [R25补充：原真实Hankel的无穷阶准确估值](results/R25-supplement-true-hankel-minors-at-the-first-frobenius-radius.md)。每个固定惰p，原中央序列有无穷n使det估值恰n t_p−n(n−1)，不要求bad时cubic scalar非零；固定全一变量Hankel也有无穷n达到(4n−n(n−1))/(p+1)。以真径向代数分支的非有理性及自足Gram论证证明，无须所有p共用这些n。

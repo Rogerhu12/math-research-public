@@ -34,19 +34,9 @@
 
 完整证明与逐篇索引见 `results.md`，全部为中间结果。
 
-- R1：原Kronecker首批独立列给同一非零子式，两边清极严格保值并有复/有限处界。
-- R2：原整测度双Vandermonde给同一子式的ordinary基线，保轴Euler因子。
-- R3：原共同800首权读数有固定特征零系数的任意精度公式；无横向非消失。
-- R4及补充：Wronskian给首列总缺陷O(n)，包括同一四倍数子式；好惰素及ordinary超额预算O(n²)。
-- R5及补充：原惰素p²块模p秩(p−1)²；原signed对角与任意深非中央四倍数关系逐值保留。
-- R6及补充：同一真实共同800映射在全部大惰素、二次端点及全部正中央权实现两原值的最小赋值。
-- R7：两原块共同余核模p准确四维，中央槽在共同像内，不能直接作障碍。
-- R8：整个原整局部格的Tsuji读数付s_d层及全部J≥p阶乘；匹配条目不等于完整Smith增益。
-- R9及补充：同一全局多角向量在全好位实现共同分母；逐权乘积额外O(n^(1+1/r))，保原首壳等价，仍欠moving-p账。
-- R10：真实joint块第一次Bockstein满射，完整余核恰(O/p)^4，与usual bad无关。
-- R11：真实Coleman整基使mixed族U_d(Z)∈(pZ)^{s_d}；深斜率e_d有限且≥s_d，尚缺无穷p的e≤3。
-- R12：原ordinary Mellin平方保参考Euler/相位；首壳检全tame不变分支前两矩，full tame时usual bad支付。
-- R13：固定Euler/角扩行解全好位n-jet由n!C_n清分母，log C_n=O(n/log n)，不可将此当raw τ=0。
+- R1–R4及补充：同一原非零Kronecker pivot、双Vandermonde、Wronskian线性列缺陷及O(N²)全局excess预算，包括四倍数子式。
+- R5–R11及补充：原整theta/完整p²块、两行四维共同余核、真signed与mixed读数、同一Gaussian避消映射。联合首Bockstein全为1，matched高除性未转成完整Δ增益。
+- R12–R13：原ordinary首壳与Euler/角扩行固定解。全素额外分母次线性不等于raw τ=0；后续R14/R15/R19保全这些区别。
 - R14及补充：原Euler扩行raw τ在U≠0时≥1，U=0时≥1/8；微分后非零Euler项仍给≥1/2，初阶>1（含μ4对称）给≥1。只有纯角微分另核。
 - R15：原ordinary全单位盘检闭角群商全部有限字符二阶零；真实水平两相位逐row保留，full tame不足以付principal支。
 - R16及补充：contact-a真实椭圆log的raw τ=1/(2a)；同一δ²商类任意高contact，但固定r角全有限轨道的ρ≳a^(1/r)，有同商族达到ρ≈T、τ≈T^(−r)，原jet指标aτ=1/2。
@@ -70,6 +60,8 @@
 
 - R25：原单变量digit矩阵完整Smith为0^(p−4),1,2,2,2；两个真像相同，任意p²中央替换都不变。j₈非零有严格定值证书，不向双变量Δ外推。
 
+- R25补：每固定p，原中央/全一变量Hankel均有无穷阶达到真实第一Frob半径估值，即使usual bad；不等同R4二变量pivot。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
@@ -89,3 +81,7 @@ R21已推 `8c136ae8cbbd68e501aa720f491013150ab8c936`；R22仍为原矩阵局部�
 规则差异核验后的实际 pull 主线提交：`46689eeb7e295018089d9eb1dd29be7d37cee325`（根与题面无变化）。
 
 规则差异核验后的实际 pull 主线提交：`7f4a2c71be480e6b199331cac7472f0fb08a256c`（根与题面无变化）。
+
+21:12 UTC私库实际pull并核根差异空：`808df540405ae33ad5287a91c497cf99e5086c7d`。R24/R25在#52 comment7392455977登记。
+
+规则差异核验后的实际 pull 主线提交：`0bff93164a1d61e6e657104a3db6d8660f9daa87`（根与题面无变化）。
