@@ -469,3 +469,5 @@
 - **已证明：** [R938 指定小非圆盘穿过整个正K过渡和长平环](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)：固定新g与σ=.21，解析Wiener控制给真实全过渡，精确锥展开给全部长平环；整紧图含边界reach>.36，两极片互距>2.02。中桥/全族仍开放。
 
 - **已证明：** [R938 固定宽真实二阶极缝及全材料Gram积分界](results/R938-a-fixed-width-physical-two-jet-polar-join-and-an-integrated-Gauss-bound-for-the-whole-material-Gram.md)：单一物理盘三真迹可固定宽闭C² map，正交传输给完整Gauss/Codazzi缺陷的角框和位置积分界，连同rim角导数控制全域Gram；另需嵌入/全管。指定正端文末已加实际拟合全参数盒统一reach>.26。
+
+- **数值证据：** [实际完整外域全高度方差与物理形状伴随](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)：47019034281复用原H，全部18614高度Ω6.336286/方差6.713611；两中心差验证实际导数，两个新形状真实下降，仍远离完整固定度量目标。
