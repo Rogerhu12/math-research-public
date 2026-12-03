@@ -163,3 +163,6 @@ R62首位原Robert接口已审完。正在完成同一反圆分原系统的全�
 
 
 R62全h精确比较完成，任意正估价均允许。复用#16R45/R46的original pure/mixed与joint fixed f，下一检验原首tame层j=1的真实全球p饱和指数；另继续R64原出生中心的relative Frobenius表达。
+
+
+R63原相对曲率及两行rank2已完整证明。R64的中心Cartier与两个cusp logarithm、relativeFrobenius低jet及fixed输出空间均已审，正逐条发表；继续把真实全U dividedFrobenius替换有限截断，并探索保原O的固定surface比较。

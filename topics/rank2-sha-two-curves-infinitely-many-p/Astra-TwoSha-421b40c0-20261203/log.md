@@ -336,3 +336,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:42 台北：R62全精度原反圆分乘积
 
 根全文审9df5d4579b4dc87c0ccd7052e7bdef239feeb047：核整Coleman及faithfully-flat除Y²、W_h二阶差分跨endpoint周期性、restriction-after-corestriction的全v^-1与原CRT/tame signs、H²和Sah全h注入，保留单位U(0)/3与精确2v。回读#16R44原文raw local格、全h乘积及canonical lift公式；21:42读#16H至R47/#17至R31差异和两issue新评论，前缀仍仅14/16/17。R62 native8b57b0d5e443aed246142da1907b99352f4ce755，pull7e3825635775b94845f07a2823fc2b3a81bcbe3a，#16评论7380222126，两规则未变。
+
+
+## 2026-12-03 21:47 台北：R63原GM/Hasse相对曲率
+
+根全文核393ccf2dfee15c8867edad609d549ba7d233e45d：核frame genericT极点的(p−1)阶导数、cusp logarithmic basis的N^p−N、Hasse三项系数及末项递推、简单根、固定cover的有界branch/divisor、D^p=0及两F的spreadout线性独立。未用全曲率替代原中心。21:42私库实际pull5864bc4c0bda5259df50d20282af464d9a43160f，根blob f91824ac60d4bc6180e9920d249caacfde83f714未变，下次不晚于22:42。R62allh native0acdb2f91dc09914754a538fbc1cf2ae6ca16da4，pull8b57b0d5e443aed246142da1907b99352f4ce755，首次成功，两public规则未变。全文回读#16R45/R46原文，复用其usual与fixed f精确接口。

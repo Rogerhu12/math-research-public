@@ -342,3 +342,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R62全精度：原反圆分Robert乘积与原signed斜率的精确深度](results/R62-all-precisions-of-the-original-anticyclotomic-robert-product.md)。已证明。对于m=h+1和N=p^h，原CRT乘积权为full v^-1 binom(ell_p(u)−ell_p(v)+2,2)。其局部p^h幂性恰当h≤2v_p(Kθ′(0))，首次检测必为奇深度2v+1；某深度非幂恰当原Kθ′非零。证明使用唯一基类B^ac=(loc Z/Y²)|0、精确3Col B=U(0)Kθ′²、有限差分norm恒等与全h Sah注入。不把#16pureν当同一基类；无穷检测未证。
+
+
+- [R63：原Gauss–Manin叶与真Hasse水平列的相对曲率](results/R63-original-gauss-manin-foliation-and-relative-hasse-curvature.md)。已证明。原Picard–Fuchs系统、normalized Wronskian、显式Hasse多项式及其所有简单根完全推导；raw additive primitive在frame bundle和去掉base曲率的真实Hasse水平列上都有非零relative p曲率。两行在共同fine cover的Hasse残数列对每个大惰p秩二。它说明全曲率与原中心平均是不同读数，不由原I*=0推出whole Hasse曲率零。
