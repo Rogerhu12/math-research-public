@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1866：固定一般型三维簇的弱Lang命题足以推出绝对Serre界**：[R1866](results/R1866-fixed-Siegel-threefold-and-weak-Lang-uniformity-gate.md)：令 $H_n=\{\operatorname{diag}(c,c)S^e\}$、$n=3^k$，真全包在 $Y_n=\mathcal A_2[n]/H_n$ 有相容有理粗点提升；任固定真闭集内比例趋零。层次数为 $1080\,3^{7(k-1)}$；Borisov定理使 $n=3^{16001}$ 的光滑射影模型一般型。只需此一个模型的弱Lang不稠密，即得主目标；其算术不稠密仍待。全部真提升位于下一层的单一type-II薄集中，每层仍含固定p=7的伪实有理曲线。
+
 - **R1865：原权2p的整Hecke环、CM深度及两Hodge型的精确整体交**：[R1865](results/R1865-original-high-weight-crystalline-ring-and-exact-two-weight-intersection.md)：在原完整CM因子上，真正通常算子 $X=T_p/p$ 整生成 $T_h=W[X]/(XG(X^2))$，非零特征值互异；高权局部晶体环为一维光滑盘，与原低型闭特殊纤维相同，全球最小 $R=T_h$。CM余切等于真实有限Selmer，长度为 $v_pG(0)$。两权在同一不加本位条件的整体环中精确交于 $A_l/p^2$；原LT指定迹的第 $p^2$ 位为单位。全负格另给 $G\equiv H_l\pmod{p^2}$；浅三次给六个坏Hecke斜率的完整二分。该单位尚不是指定 $N_y+\delta D$ 的不合。
 
 - **全部真Cartan主极化族在任意固定真代数子集外比例趋一（已证明）**：[R1864](results/R1864-original-Hecke-escape-of-complete-Cartan-polarization-packets.md)：真实Gaussian同包Hecke步、CT固定曲线界及André/MVW全覆盖不可约性，使任意L份平移最终两两不交。对所有E,K统一，去掉R1861固定迹前提；仍未排整个三维。
