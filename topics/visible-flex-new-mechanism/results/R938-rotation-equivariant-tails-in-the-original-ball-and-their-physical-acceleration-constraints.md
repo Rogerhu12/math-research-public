@@ -51,3 +51,18 @@ $$
 For $h=m=0$ the last term is zero. This is exactly the Schur complement, including its singular case. Intersect (3) for both signs and all material angles. With one independent weight the result is an interval, possibly empty or unbounded. With more weights it is a closed convex intersection of half-spaces in the accelerations. The common-clock and ordered-phase conditions at the same station are independent tests on $w,b$. The global curvature and support test must include the protected pieces and both true poles.
 
 A $C^2$ trajectory of the weights satisfying these conditions at every station, with compatible end jets, realizes (2) as one physical carrier. Curvature and strictly positive transverse support on the **complete regular closed sphere** then give the normal-tube conclusion under the hypotheses of [the transverse-flow theorem](R938-a-transverse-flow-certifies-the-entire-signed-normal-tube-of-a-closed-surface.md). A pointwise choice of accelerations without an integral trajectory is insufficient. Sampled clouds check only their sampled fibers. This construction supplies explicit distant tail positions and a lower-dimensional transition problem. It gives no existence assertion for that transition on a previously returned carrier.
+
+## An angular test before solving for the transition
+
+There is a cheap necessary constraint on all the curves in (2). Write $c=w_0$ and $R_a=\sum_{j>0}w_j r_j$. Then $Y=cX+R_a e+z_a k$. At a station with $c>0$ define $a=R_a/c$, $B(u)=X_u\cdot e_\theta(u)$ and $C(u)=|X_u|^2$, where $e_\theta=(-\sin u,\cos u,0)$. The angular Gram is exactly
+$$
+ g_{uu}(u)=c^2 Q_u(a),\qquad Q_u(a)=C(u)+2aB(u)+a^2.
+ \tag{4}
+$$
+For specified ordered-phase tolerance $p\ge0$, a necessary test is $Q_i(a)\le(1+p)Q_j(a)$ for every ordered pair of angles. The corresponding angular-only test for a common relative error $0\le e<1$ uses $1+p=(1+e)/(1-e)$. If the $Q$'s are positive, each test is sufficient for its angular diagonal component alone. Thus every observed pair excludes precisely the region where
+$$
+ C_i-(1+p)C_j+2a\big(B_i-(1+p)B_j\big)-p a^2>0 .
+$$
+For $p>0$ this is an open interval, the empty set being allowed. A single linear inequality suffices at $p=0$. Intersect the complements with $a\in(1-c)[\min_j r_j,\max_j r_j]/c$. The test uses no radial derivatives or curvature estimates, and remains necessary on any finite sample of angles. In the exact zero-error case all the points $(B_i,C_i)$ must lie on one straight line $C+2aB=\text{constant}$.
+
+In particular, suppose all donor radii stay strictly positive through a proposed transition that finishes at a nonpolar station. A path starting at $c=1$ and reaching $c=0$ at that station has a continuous $a$ from zero to arbitrarily large positive values before its first zero of $c$. If some fixed $a_*>0$ violates (4)'s ordered-pair test at every possible crossing station, no such fully rotational transition can finish there. Inferring an entire forbidden radial range from discrete stations needs a separate continuous enclosure. This argument does not exclude partial blending or a more general angular displacement.
