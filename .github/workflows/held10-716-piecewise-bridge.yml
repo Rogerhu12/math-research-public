@@ -97,13 +97,14 @@ jobs:
       - name: Export signed centers only if the actual coarse bridge still exceeds its target
         shell: bash
         run: |
-          if python3 - "$RUNNER_TEMP/held10-716-piecewise/result/outer-piecewise-bridge.json" <<'PY'
+          python3 - "$RUNNER_TEMP/held10-716-piecewise/result/outer-piecewise-bridge.json" "$RUNNER_TEMP/held10-716-piecewise/result/capture-needed.txt" <<'PY'
           import json, sys
           v=json.load(open(sys.argv[1])); p=v["exact"]["metric_spectral"]
           needed=int(p["hi"])*10**11>int(p["den"])
           print(json.dumps({"stage":"actual_piecewise_budget","signed_capture_needed":needed,"metric":v["metric_spectral"]}))
-          sys.exit(0 if needed else 1)
+          with open(sys.argv[2],"w") as flag: flag.write("yes\n" if needed else "no\n")
           PY
+          if test "$(cat "$RUNNER_TEMP/held10-716-piecewise/result/capture-needed.txt")" = yes
           then
             test "$(sha256sum "$SRC/export_common_cap_signed_delta_centers.cjs" | cut -d ' ' -f 1)" = 426640ce3e17c58c140b11d6cbad1961c4b87027697b4b8944742c4abd9c6754
             python3 - <<'PY'
