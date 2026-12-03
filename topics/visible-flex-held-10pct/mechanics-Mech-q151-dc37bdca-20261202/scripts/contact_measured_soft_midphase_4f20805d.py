@@ -32,11 +32,12 @@ def signed_parent(plan,root):
 
 
 def run(a):
+    from contact_material_marker_disk_4f20805d import marker_disk
     from contact_resume_4f20805d import freeze
     check(digest(a.plan)==a.plan_sha256,'Different signed phase-enrichment request')
     plan=json.loads(a.plan.read_bytes());q=plan['anchor']
     for fn,k in [(endpoint,'loader_sha256'),(fixed_angle_samples,'fixed_angle_worker_sha256'),
-                 (build,'direct_append_sha256')]:
+                 (build,'direct_append_sha256'),(marker_disk,'marker_disk_sha256')]:
         check(digest(fn.__code__.co_filename)==plan[k],'Different source algorithm '+k)
     a.grid_dir.mkdir(parents=True,exist_ok=True);a.out.mkdir(parents=True,exist_ok=True)
     signed=signed_parent(plan,a.grid_dir/'signed-phase-parent')
@@ -97,10 +98,15 @@ def run(a):
         receipt['normalization']=dict(native_original_threshold=rep['normalized_threshold'],native_relative_max=max(rep['normalized_native_column_relative']),
                independent_original_phase_max=largest,passed=rep['all_normalized_native_columns_pass'] and largest<=rep['normalized_threshold'])
         angle_file=a.out/'common_material_angles.json'
-        checks=fixed_angle_samples(orig,fine,small,a.grid_dir,progress);save(angle_file,checks)
+        checks=fixed_angle_samples(orig,fine,small,a.grid_dir,progress,actual_parent=x,out=a.out);save(angle_file,checks)
         receipt['fixed_material_angle_check']=dict(path=angle_file.name,sha256=digest(angle_file),cases=len(checks['source_field_samples']),
             worst_independent_nonzero_relative={key:max(z[key]['independent_relative'] for z in checks['source_field_samples']
                 if z[key]['independent_relative'] is not None) for key in ('F15','F7p5')})
+        receipt['literal_phase_labels']=checks['literal_registered_phases']
+        receipt['marked_disk']=dict(source_rules=checks['marker_disk']['source_rules'],
+              raw_old_labels_exceeding_recorded_absolute_1e_7=checks['marker_disk']['labels_with_legacy_marker_motion'],
+              actual_parent_local_sensitivity=checks['marker_disk']['actual_parent_nonlinear_marker_disk'],
+              source_table=checks['marker_disk']['polar_phase_banks'])
         receipt['timing_seconds']['source_design']=time.monotonic()-start
         if not receipt['normalization']['passed']:
             receipt['stage']='direct phase coordinate transfer inconclusive';flush();return 2

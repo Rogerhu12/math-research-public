@@ -32,7 +32,7 @@ def shared_shell(old):
     return fine
 
 
-def fixed_angle_samples(old,fine,geom,cache,progress):
+def fixed_angle_samples(old,fine,geom,cache,progress,actual_parent=None,out=None):
     from q151_ritz import L,R
     from q151_geometry import INNER
     g=fine.grid
@@ -53,8 +53,10 @@ def fixed_angle_samples(old,fine,geom,cache,progress):
         mat=np.stack([(col[:,r,sl]*wt).ravel() for col in fine.basis.extra])
         return wt,mat
     def direct(chart,q,u,side):
-        natural=np.asarray(geom.jets(chart,q,u,side=side,alpha=0.,markers=False))*fine.scale*150/geom.height
-        return np.column_stack([physical_delta(fine,geom,chart,q,u,side,angle,natural).ravel() for angle in angles])
+        scale=fine.scale*150/geom.height
+        natural=np.asarray(geom.jets(chart,q,u,side=side,alpha=0.,markers=True))*scale
+        return np.column_stack([(np.asarray(geom.jets(chart,q,u,side=side,alpha=np.deg2rad(a),markers=True))*scale-natural).ravel()
+                                for a in angles])
     with tempfile.TemporaryDirectory(prefix='common-material-phases-',dir=cache) as tmp:
         root=Path(tmp)
         for i,(chart,side,r,sl) in enumerate(jobs):
@@ -74,6 +76,8 @@ def fixed_angle_samples(old,fine,geom,cache,progress):
                 residual=source-mat[:n].T@co[k]
                 err[k]+=np.sum(residual**2,axis=0)
     osq=np.zeros(len(angles));off=np.zeros_like(err);largest=np.zeros_like(err)
+    literal_labels=[(i,label) for i,label in enumerate(fine.enrichment) if label.startswith('phase_')]
+    label_stats={s:dict(error_sq=0.,source_sq=0.,max_by_jet=np.zeros(6)) for _,s in literal_labels}
     probes=[('shoulder',L*np.array([.017,.221,.411,.593,.819,.971])),
             ('cap',np.unique(np.r_[R*np.array([1.e-6,.013,.203,.417,.643,.909,.999]),INNER*np.array([.131,1/3,.73,1.])]))]
     u=2*np.pi*(np.arange(32)+.371)/32
@@ -83,6 +87,14 @@ def fixed_angle_samples(old,fine,geom,cache,progress):
                 q=rows[i:i+2];view=fine.sample(chart,q,u,side)
                 mat=np.stack([c.ravel() for c in view.basis.extra]);src=direct(chart,q,u,side)
                 osq+=np.sum(src**2,axis=0)
+                for j,label in literal_labels:
+                    deg=float(label.split('_')[-1]);ai=int(round(deg/2.5))
+                    coeff=fine.enrichment_coeff[label]
+                    actual=mat[:j+1].T@coeff
+                    delta=(actual-src[:,ai]).reshape(6,len(q),len(u),3)
+                    reg=label_stats[label]
+                    reg['error_sq']+=float(np.sum(delta**2));reg['source_sq']+=float(np.sum(src[:,ai]**2))
+                    reg['max_by_jet']=np.maximum(reg['max_by_jet'],np.max(abs(delta),axis=(1,2,3)))
                 for k,n in enumerate(counts):
                     residual=src-mat[:n].T@co[k]
                     off[k]+=np.sum(residual**2,axis=0)
@@ -109,7 +121,19 @@ def fixed_angle_samples(old,fine,geom,cache,progress):
         e=float(v@action(v));dw=float(w@action(w))
         energy.append(dict(degrees=float(angle),original_source_natural_Koiter_quadratic=e,
              independent_part_natural_Koiter_quadratic=dw,ratio=dw/e if e>0 else None))
-    return dict(nonzero_physical_phase_candidates=71,native_material_tiles=len(jobs),actual_target_angles_degrees=angles.tolist(),
+    local=None;literal=None
+    if actual_parent is not None:
+        from contact_F15_30deg_fine_4f20805d import digest,save
+        from contact_material_marker_disk_4f20805d import marker_disk
+        dest=out/'actual_fixed_phase_label_checks.json'
+        rows={name:dict(label=name,previously_in_F15=name in old.enrichment,independent_absolute=float(np.sqrt(z['error_sq'])),
+                        independent_relative=float(np.sqrt(z['error_sq']/z['source_sq'])) if z['source_sq'] else None,
+                        sixjet_max_abs=z['max_by_jet'].tolist()) for name,z in label_stats.items()}
+        save(dest,rows);literal=dict(path=dest.name,sha256=digest(dest),count=len(rows),
+                  max_old_independent_relative=max(z['independent_relative'] for z in rows.values() if z['previously_in_F15']),
+                  max_appended_independent_relative=max(z['independent_relative'] for z in rows.values() if not z['previously_in_F15']))
+        local=marker_disk(old,fine,geom,angles,co,actual_parent,out,progress)
+    return dict(literal_registered_phases=literal,marker_disk=local,nonzero_physical_phase_candidates=71,native_material_tiles=len(jobs),actual_target_angles_degrees=angles.tolist(),
           gram_condition={tag:float(np.linalg.cond(gram[:n,:n])) for tag,n in zip(('F15','F7p5'),counts)},
           independent_q={key:q.tolist() for key,q in probes},independent_u=u.tolist(),source_field_samples=records,
           natural_Koiter_quadratic_Nmm=energy,trial_spaces=dict(F15=15,F7p5=27),
