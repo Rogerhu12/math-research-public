@@ -5,12 +5,11 @@
   "level": "P-F24-local16",
   "mode": "fixed",
   "label": "local16-H150-h060-a30-zero-commonN96",
-  "at_utc": "2026-12-03T00:39:06.950119+00:00",
-  "elapsed_s": 548.686660419,
+  "at_utc": "2026-12-03T00:43:35.769629+00:00",
+  "elapsed_s": 817.5061670279999,
   "process_returncode": null,
-  "output_lines": 58,
+  "output_lines": 59,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 344, \"states\": 1, \"elapsed_s\": 37.371193647384644}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 344, \"states\": 1, \"elapsed_s\": 39.457589626312256}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3584, \"states\": 1, \"elapsed_s\": 39.63980722427368}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3584, \"states\": 1, \"elapsed_s\": 41.97634482383728}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3584, \"states\": 1, \"elapsed_s\": 70.13596224784851}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3520, \"total\": 3584, \"states\": 1, \"elapsed_s\": 73.76552867889404}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 344, \"states\": 1, \"elapsed_s\": 74.41501498222351}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 344, \"states\": 1, \"elapsed_s\": 76.56216812133789}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 344, \"states\": 1, \"elapsed_s\": 76.56216812133789}",
+    "{\"stage\": \"uniform_L48x64_G4_native_chunk\", \"elapsed_s\": 807.723408348}"
   ],
   "status": "progress only; not acceptance"
 }

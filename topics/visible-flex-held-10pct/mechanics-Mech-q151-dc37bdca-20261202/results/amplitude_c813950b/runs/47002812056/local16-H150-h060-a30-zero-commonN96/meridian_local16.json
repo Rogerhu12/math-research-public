@@ -74,7 +74,27 @@
             "control_signature": "polar_caps/cap1024/ring1024",
             "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1"
           },
-          "chunks": [],
+          "chunks": [
+            {
+              "state": {
+                "file": "uniform_L48x64_G4_00.npy",
+                "sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+                "coefficients": 9070
+              },
+              "U_J": 0.044366173347393345,
+              "compact_dual": 3.17714827235583e-07,
+              "original_reference": {
+                "dual": 3.179954180295711e-07,
+                "bordered_relative_residual": 4.881168335260356e-12,
+                "metric_id": "15f1b9ff42833b9a4f6ccb82dd683b895f81b21a7d0c0f97a1b25d005487d5af",
+                "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1",
+                "h_mm": 0.6,
+                "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50"
+              },
+              "history": [],
+              "stationarity_pass": true
+            }
+          ],
           "N48_to_N96_initial_energy_change_J": {
             "U_J": 2.0816681711721685e-17,
             "Um_J": 3.469446951953614e-18,
@@ -84,6 +104,6 @@
       }
     }
   },
-  "stage": "uniform_L48x64_G4_initial_duals",
-  "elapsed_s": 438.617676503
+  "stage": "uniform_L48x64_G4_native_chunk",
+  "elapsed_s": 807.723408348
 }
