@@ -13,7 +13,6 @@
 | 工作 | 官方run / job | 直接输入及下一检查 |
 | --- | --- | --- |
 | 实际全解析外域 | 47004183517 / 143904690793 | edef28源码；2e45真架、旧degree+native与58896e6真.11缝。读投影/cut/H/整叶状态；未决就接checkpoint，不能重旧22fit。 |
-| 同一有限叶的完整f″预算 | 47004333229 / 143905226932 | 5de627；真实7d842叶。读五矩/原对偶/独立求积，再取有物理余量的新方向。 |
 | 三原宽肩mixed分数证 | 47004416413 / 143905527527 | 8c9b只读原摘要与937801定义；核精确有限区间，不重采样。 |
 | 真.5肩+mixed环+整spindle | 47002297778 / 143897931885 | d9975/8c94。512设计p/σ、1024冻g拟桥、1536全系数冻读；整rim单刚匹配、实际XYZ Gram与极位置分别检查。 |
 | 固定正G的真实二形 | 47004863786 / 143907123128 | 18472；00bc93d1 G及24630e5f LC。先Gauss校准，96幅度/51弱矩/四弦，末冻系数全时节点及实际XYZ。 |
@@ -54,7 +53,7 @@
 
 [首有限SL2叶步](results/R938-one-actual-finite-step-on-the-five-window-full-transfer-leaf.md)给真实7d842材料；两paired精度均降I3/I5，但只约1e−8/1e−6，仍远。直接I5相减误差同阶，不能充额外精验；新κD样不借旧严格初管。不要串接微步。
 
-[全肩连续f″预算](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)的五弱核、两clamp+三SL2矩、L¹商空间maximin及C∞精确矩修复均已证明。首32/64/112分片原对偶测量正在跑。数值五矩尚未严格连续修复，求积双值不是有向证，B=2只约束log控制的二导。下一需要实际有限方向的曲率/直径/外部守恒余量和两真实障碍共同归零。
+[全肩连续f″预算](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)的五弱核、两clamp+三SL2矩、L¹商空间maximin及C∞精确矩修复均已证明。[首全肩预算已实际返回](notes/2026-12-03-full-shoulder-budget-on-the-actual-finite-material.md)：43/75/123实际格的B=2共同相对收益仅2.117e−7/2.150e−7/2.156e−7，末高阶独读dual为2.278e−7；三份真实控制已保存，0新材料fit。不再链原微步或单升分片，改实际材料/外传递约束后重匹真出口。数值五矩尚未严格连续修复，求积双值不是有向证，B=2只约束log控制的二导。下一需要实际有限方向的曲率/直径/外部守恒余量和两真实障碍共同归零。
 
 [有界转弯首方向](notes/2026-12-03-the-bounded-turn-direction-stops-before-cubic-closure.md)已官返：小幅I3≈519290，大幅仍正346962且κD/10样1.27370失败。无cubic crossing/R32/I5。真实973eb5/2bdd99等态留，仅换受几何预算约束的新方向；不重复原首根或此单方向。
 
