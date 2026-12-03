@@ -53,3 +53,7 @@
 ## R1306 — 真卷帽平弧上的正线性 K 排除原冻结 g 的所有 C² 延拓
 
 [完整证明](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)：原wide真实旋转参考g*在真帽外缘的高斯斜率经112bit/128胞有向核为.34344<C<.56126，实run47208394294。C²移动标架的弱Codazzi给平开弧上∫χn=O(sε)，正K≥cs与Gauss定号给相反下界cs/ε，故无C²外延。只需保该g*与该真实帽，腰和全肩可任意改变；不是R731的有限解析限制。必须换帽端g或真实端第二基本形式，不能再对该原g只换腰。
+
+## R1307 — 共同无限平权遗漏平方距离势的法向响应
+
+[完整证明](results/R1307-one-flat-weight-misses-the-required-potential-response.md)：当真平弧外r−rc=A h具有有限非零起阶，而P−Pc=A H且H有界C²时，det(g−Hess P)/(K W²)→0，故不能满足精确势方程；统一C²界下也不能全邻域残差趋零。仅排该表达类，不排一般C²解。平扇区局部模型给x√A响应，支持在固定g上增加独立慢势层；不登记为完成。

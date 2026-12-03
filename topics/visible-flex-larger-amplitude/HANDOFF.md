@@ -6,7 +6,7 @@
 
 同一连通闭面的强C²连续嵌入族；D为整个初始像直径，全部E(3)含反射的δmat≥.2D、δE>0，全时reach≥.1D。同一固定g、物理参数和时间区间，全域Gram≤1e−6且真加密趋至机器/原求解容差；多时刻完整材料网格各<5MB。数值与精确存在缺口分列。材料滑移允许，无握持区要求。
 
-已部分克隆、pull并完整读规则/题目/H/log/open/notes。最近确认完成的真实pull及README差异核：abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC恢复后）；相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README无变。之后单次pull的末输出未保留，不虚记成功。终端再次无执行环境，依根8/17继续小文本API与公开Actions。恢复即pull/rebase并核差异；每小时至少尝试真pull。最新API规则核：c44eb5a1cd9ec18b0ac25e1f08c8f43e29589f72。根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。
+已部分克隆、pull并完整读规则/题目/H/log/open/notes。最近确认完成的真实pull及README差异核：abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC恢复后）；相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README无变。之后单次pull的末输出未保留，不虚记成功。终端再次无执行环境，依根8/17继续小文本API与公开Actions。恢复即pull/rebase并核差异；每小时至少尝试真pull。最新API规则核：30a5efcaf60a70fb5cf0a013e6139c19a2f22621。根/topic blob仍b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e。
 
 自动审核已拒绝缺认证且遇ENOSPC的无限git发布脚本，已停止，不再运行。改为核对具体文件后单次、有界发布；普通期望head的快进，拒绝后重新读head逐次处理，不force。未推C∞源码由global保留的完整diff精确恢复，Git blob88bb7e1ca170baaba22ee08b53753e52985f274e匹配原工作树对象。原本地未推重复提交恢复后先比对，不得重复覆盖新进展。
 
@@ -18,6 +18,7 @@
 
 [R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)：原wide固定g加原平面测地腰，112bit/4096胞证κmaxD>24.466、reach/D<.040874。
 **[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)：原g加原真帽无任何C²外延，与腰无关。** 真帽平开弧II=0，原g帽口K'∈(.34344,.56126)，弱Codazzi/Gauss矛盾。run47208394294/job144618853204/artifact15776702368，interval SHA3a6234612c88db7abac679f86bffcb4b62ed756706efed8037500942bcf93f95。原fixed-g各支关闭，新工作必须明确换g。
+[R1307](results/R1307-one-flat-weight-misses-the-required-potential-response.md)：真平弧外r−rc=A h有有限非零起阶时，P−Pc=A H的统一有界C²类遗漏响应；det项比KW²指数更小。只排这一表达，不排一般C²；已准备在同一g上增加零初始慢势层。
 
 Run159/163失败；R9032原bf5e全部幅比<.171259；R343对数帽无真正共同g；R731只排特定有限解析平圆端；R351/R520/R1236无宏幅区间；R1252静图不能借别人材料钟；R1028关节厚度不可忽略。强.64图谱.01367；负帽全桥.17至3.4；五标鞍.05271/κD23.27；原单柱腰.02813/κD13.12；自由支撑腰.01908/κD33.86/pair上界/D .04364均失败。原fixed-g .01416→.01171不再续。
 
@@ -31,7 +32,7 @@ P=|X|²/2，g=L²dt²+r²du²。R1234闭发展和R1182/邻题R342全法管判据
 
 [真平领启动](notes/2026-12-04-bbc97128-true-flat-onset.md)：以d=L(1−t)、固定物理宽w0/w1，C∞权A共同混合P与r到真柱Pcyl、ρ+d；保原σ网与宽度进g身份。probe run47215309716/job144643154883/artifact15779727916；ZIP8d77140aa9d7b6dc9ed6db529147a446efe0e8c44a27c7377d611bf6c83fc110。六候选只有旧7a69的(.04,.12)满足非伪启动且可用世界初场：真实121×160谱.05011571、W.25310123、κ4.80273645、帽六jet.04787660。helper全Jac≤7.6e−9。其余宽度终谱.20—.45或负W²；新0b816的最窄领仍在原线性段，不当目标启动。
 
-本次整合State原始σ/有效r、原始P/混合P、全参数链和序列化；恢复NPZ必须全部六P/三r一致。固定模式拒绝改宽度。正式90步从旧7a69、J30K22、(.04,.12)接；初始signed world与终frame门禁，独立201×256世界与同网transport。整领P/r恰为真柱仍不自动保证由腰发展的世界图帽缝为零。47221142513/job144663396735在优化前p导检查退出：随机方向阶梯已过，差仅在名义曲率块。现保持3e−5容差并要求p方向连续两级收敛，记录未截断κ/六P导数和最差点以定位折点或链错。真world support/II/κ及全Jac模块已发布，与两份实际独立世界和加密图比较，再接真实几何目标。
+本次整合State原始σ/有效r、原始P/混合P、全参数链和序列化；恢复NPZ必须全部六P/三r一致。固定模式拒绝改宽度。正式90步从旧7a69、J30K22、(.04,.12)接；初始signed world与终frame门禁，独立201×256世界与同网transport。整领P/r恰为真柱仍不自动保证由腰发展的世界图帽缝为零。47221142513首次p导退出；同3e−5双级门禁的47221910235已实际90步：world.03284583、帽缝.02389539、W.2538481、κ3.9229432。solved8cb83da7…/artifact15781319188；完整SHA在[真实几何接续](notes/2026-12-04-bbc97128-actual-shape-and-slow-potential.md)。p差由.00326缩至1.55e−9/5.36e−9；真world support/II/κ全Jac独核47221910363亦通过，接慢势与真实几何目标。
 
 ## 完整原角世界图
 
