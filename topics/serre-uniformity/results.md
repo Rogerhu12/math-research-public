@@ -1,5 +1,7 @@
 # 结论索引
 
+- **实际射影域的一个 Stark 范数与指定类群块的双向幂判据**：[R1827](results/R1827-original-projective-Stark-unit-and-exact-class-group-power-criterion.md)对R1724的实际M/K，取其真实导子、根单位湮灭元a²−Art((a))和一次γ−1，得到真单位U。忠实χ部的完整椭圆单位格由U生成；核OV与Rubin原条件，不要求H_K⊂M也不在p进域反除w_f/h_K。整数幂投影V为全局p次幂，当且仅当Cl(M)/p有原W满商。S_n为空（含整j）迫该幂条件；U^(p²−1)在唯一p位的第一单位槽若非零即排除。尚未证明这些实际U在变化K/M上统一非幂。
+
 - **固定四次的一次除 p Cartier 与全部倍数槽**：[R1826](results/R1826-original-divided-Cartier-periods-and-real-branch-polynomial-test.md)把全列h_(pm−1)/p化为(α+βY²)H dY+d(γYH−βY³H)，由真实LT第q槽证明βh_(p−3)=−1。原U的所有p倍数槽只需固定z=∫H、u=∫Y²H及这三个共同量；其余由真有理函数R_p=M_pH^p给出。R_p加法差的唯一p次根落在十二条固定纤维的简单极空间。还核实全部非平凡实支对应的首一无重根因子次数(p−7)/4；是否整除R1825的J_p仍待，不能由二者次数单独判定。
 
 - **原换标 Cartier 的共同偶余项、第二位消元与固定分歧点留数**：[R1825](results/R1825-original-nonlinear-marked-Cartier-elimination-and-four-branch-residues.md)用真X−P=X^qA^p得到X(V_b−V°)=G_b(X^pA)，G_b次数≤p−1；角窗内第三位仅剩同一偶V°。原O2/O3/O4消真实t_b及e₂后给K₄−bK₃/2+(3−2b²)K₂/4=0，全部由固定H的模p²系数给D_p(b)=b²(b²−1)J_p(b²)，度J≤(p−5)/2。首角另计κ末槽并由原Δ₁消去；权(S/Y)^(2q)/P₀^(q²)保持原点留数且消尽其余活动根，四次Cartier只余四分歧与真标记、五个指定高槽。未证四指定J_p值非零，不另算新独立全局行。
