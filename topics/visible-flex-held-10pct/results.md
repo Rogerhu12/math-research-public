@@ -2,6 +2,14 @@
 
 ## 新增结论
 
+- [R276](results/R276-common72-full-half-original-returns-and-cap-direction-bias.md)：原同72方向全fb81/半2dcb双方实际回代，帽混导反升故拒共同全项改善；旧58列Cauchy FD一阶偏差定位并全部换解析后，同DN预测余量恢复二阶缩放。
+
+- [R275](results/R275-the-1252-cell-annulus-and-two-actual-cartesian-bridge-witnesses.md)：同988d真1252环Gram<1.252903e−12、K<.56932085；完整帽<3.152738e−9，两张具体外桥各有严格真实点差超过1e−11。不是任意后续场的障碍。
+
+- [R274](results/R274-original-cauchy-rk4-analytic-shape-derivative.md)：原Cauchy全初值/材料角/速度及RK4各stage完整解析微分，保持原primal词与原方程；实际14缺模及后补58列全部返回。
+
+- [R273](results/R273-two-complete-spatial-bridges-on-the-same-988d-cap.md)：988d真极点到原Frenet外缘完整C²嵌入帽；两个全空间桥、深核和四标齐全，metric<3.477748e−9，标后K≤3.3264；原肩另一端仍未闭。
+
 - [R272](results/R272-original-raw-cone-and-cauchy-analytic-directions.md)：原raw Frenet、μ/材料角/J、完整锥空间二jet及原Cauchy初值的解析方向导；原F/J与默认求解不变。三旧FD列误差及独立Richardson核对明确列出，有限方向导不冒闭族。
 
 - [R271](results/R271-constructive-c2-refinement-of-the-same-zero-period-annulus.md)：同988d固定g/真实两高度迹、内常数由零周期方程确定的可终止有理搜索；真上下解及第三导约束证空间C²收敛与全Gram<50·2^(−n−60)。未执行任意精度搜索，实体外坡缝保留。

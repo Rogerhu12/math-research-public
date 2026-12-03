@@ -6,11 +6,12 @@
 
 已读根/题/授权/母题/H/log/open/notes。根blob **7995ed481ede27c17bd5bc67b80604612403a328**，题 **97184886944bc839ebc52d95162523125f9608c8**，私根 **ed9da425aff9f33396e31bb43abfdf086c20f3f7**。
 
-本轮实际pull规则读头：**2d417c4d63c6a5048ec1d7dc19a3a4dfd64008a4**。此前01时实际公开pull：af0e37d4527dd5e6b33732c4d97a31b573627dd5、07e9768caca84464d9c47e775efd3d6ceda656c8；每次双README差为空。旧全记录见[709344的H](https://github.com/Rogerhu12/math-research-public/blob/709344e3e72eace49d8c62767f458b7a72f644fa/topics/visible-flex-held-10pct/HANDOFF.md)、[912d的H](https://github.com/Rogerhu12/math-research-public/blob/912d4be2fe623a6b2b80cc043db1f9523350ce48/topics/visible-flex-held-10pct/HANDOFF.md)及本题log/notes，不重做旧结论。
+本轮实际pull规则读头：**cefc23d1b63297edcc9ff1cbea787640d16eb6b6**。02时恢复后实际pull先至1a0a2d8b461a020f89274119e9d3134b92e8b31b，再至本头；双README差均空。此前01时多次非快进均真实rebase后终端推送44d4cb18；记录在该提交与本题log。旧全记录见[709344的H](https://github.com/Rogerhu12/math-research-public/blob/709344e3e72eace49d8c62767f458b7a72f644fa/topics/visible-flex-held-10pct/HANDOFF.md)、[912d的H](https://github.com/Rogerhu12/math-research-public/blob/912d4be2fe623a6b2b80cc043db1f9523350ce48/topics/visible-flex-held-10pct/HANDOFF.md)及本题log/notes，不重做旧结论。
 
-终端已恢复；根部分clone `/tmp/held10-public-0120`，持久检查点 `/workspace/scratch/4d0141167f63/held10-work`。根新场/读回在`lobatto-native-0130`，原云工件在`paid-988d-cloud64`，三个代理在`geometry-v4/history-v4/runs-v4`。V8内存数组此前重置丢失，不能冒已存场；新层先落盘。私库原本已为本会话进行中，日期刷新真git重推中；新部分clone `/tmp/held10-private-0148`。旧私clone因`--depth=1`增量试验缺父提交而保留，禁止把该失败当成功pull。
+02:08宿主重置清空/tmp，检查点保留。根新部分clone `/workspace/scratch/4d0141167f63/held10-public-active`；后续git元数据不放/tmp。持久检查点 `held10-work` 下原云场`paid-988d-cloud64`、新原场`lobatto-native-0130`和三个v4代理均在。私库QUEUE已远端核验blob e79e7f448b3832f57f5e4c7a843a188ee1858205，状态为本会话进行中/会话起日2026-12-02；此前日期刷新失败不冒成功，也无待完成的私库推送。
 
 本地repack回收约2.4GB重复promisor包，未删研究成果。各worktree只检出自身源/证明；增量pull改blob:none，避免tree:0逐对象fetch反复追main导致非快进。R272、R268已由终端成功推送。每小时至少真pull，每次立即查双规，有变只读差执行；拒推立即真pull --rebase再推。终端认证可用就用git push，不以non-FF改用API。H<10KB、MD<100KB、题<200MB；生成数组/网格/证书只Actions工件，git/Release仅源、必要控制、run/SHA。token仅CLI/env。后续子代理显式gpt-6.2-astra/ultra。
+本轮0238发布实际pull头（双规空差）：cefc23d1b63297edcc9ff1cbea787640d16eb6b6。
 
 ## 固定g与最好完整闭族
 
@@ -26,7 +27,7 @@ R212固定g* **8cbc474e6fba2c4b536974621eb27e6bc9c84af78ed846acba1cc7548ad78991*
 
 R269对该同1024真实末圈证明任意E(3)材料半弦失配>1.26988697335e−9，任意共同竖移的切向位置差>1.83235784842e−9；有限端不变量，不冒任意变形的metric障碍。不能只补法向坡而漏切向缝。
 
-**R272（ec1fc94e，已全文读§1–7）** 给原Frenet/μ/弧长/材料角/J/完整空间二jet及Cauchy初值的解析方向导，原F/J和默认路径不改；旧FD三列误差及独立Richardson收敛照录。§8后续6e782dfa的58列实算待读差。runs同0d6f原K32恢复F2.00361e−16，完整场d496d715c2e3259de5fad6612daa01d2f9cb2da41cce8752c2e5f439405e36f3；以已付988d仅warm start，不记新阶。解析58+5与帽58+6已完整返回，有限共同模型改善不足，现补50..62缺14方向，随后原双方真正回代；预测不是结果。
+**R272/R274全文含后补已读**：原Frenet/μ/材料角/空间二jet及原Cauchy每个RK4 stage完整解析导；原F/J与primal不变。原0d6f K32恢复场d496d715、58+14肩及72+6帽响应均已完整返回。R276真实全fb81/半2dcb两侧回代失败保留：帽外混导反升，非共同全项改善。旧58帽FD边界存在一阶偏差；全解析替换后同方向DN预测误差全/半1.105e−11/2.761e−12，恢复二阶缩放。新共同候选5d3a两侧已有实际返回，R278刚推，根待读全文后登记；全空间位置/径导仍须联解。
 
 ## 正K环、整个外领/锥与完整帽接口
 
@@ -34,9 +35,7 @@ R257988d的准确零周期环是[.018,1283/5000]，真外Neumann在(7.6336e−8,
 
 R260同988d90有限C²跨全领metric<1.89538e−13；R263支付真正无限Frenet外二jet修补后metric<8.88698e−13、K<.636179；R264整个恒斜率外锥K<.40088650、J>.76887523、support>1.23494102、radius<1.37116903，真r(s_m)∈(.6156127417091887414,.6156127417091895398)。真内环1283/5000不能混fl(.2566)。
 
-**R268补齐整626曲率（89e250f2，已读）**：同场完整径/角Hess界<.579088915，实际空间K<.58109485、nz>.99675631、support>1.18677008、radius<1.27792200。原六极宏核K<.493499、深g<5.220e−12。geometry已实际算完整内桥metric<6.082972e−12/K<.694629，外桥<3.477748e−9/K<.864290；后者切向位移/径导仍须付，R273完整证明正在写，未先冒已证全帽。
-
-同字1252原场已实返、jet cca2eedd0b9fb53a7df4981121497ea516e5945e3df9f3aed52bc45cb2447566，原全Gram1.252903e−12；geometry继续自己真实双端，不冒外桥已达1e−11。
+**R268/R273/R275已全文读**：988d原626整环K<.58109485、nz>.99675631、support>1.18677008、radius<1.27792200；完整双桥补齐真极点到R，整帽metric<3.477748e−9，未标K<3.283267、标后≤3.3264。1252自己真加密jet cca2eedd0b9fb53a7df4981121497ea516e5945e3df9f3aed52bc45cb2447566，环Gram<1.252903e−12/K<.56932085，整帽<3.152738e−9。两张具体外桥在r=1353/5000、θ=0的rr/E真差分别>8.755281e−10、>1.2049548e−9，不是任意后续场的障碍。须降低真实切向位置缝，不能只加密原Dirichlet环。
 
 **R271（a1b1c795，已全文读）** 给同g/两固定非恒边界/整个外高、内常数作为零周期方程未知量的可终止有理搜索。真上下解+原残差/角导+第三导数界绑定高度误差，证实际C²/空间C²收敛，全Gram<50·2^(−n−60)。没有冻结旧binary64内均值，也未执行无穷搜索；同一非零外坡缝保留，所以不冒整帽或闭族。
 
@@ -48,10 +47,10 @@ R241/R250完整六体有号运输在原ξ图保全部对流，乘Jr²N²是有�
 
 **根云47003584090/job143902549897已成功支付16→64全原肩**，source2903730d，最终artifact15673420540，ZIP d03ecde334c21c80f40f7e8a86cce0f464e22fd33a9eb068229712464212f9f6；云00:44:24真pull规则头26dabc9b059e277590784f1f71cf374cbb74c08b。取回后全部15 field/check/edge SHA已核，不再重求。16/24/32/48/64的512角有号采样Gram依次 **4.62618e−8/6.94373e−9/1.68614e−9/2.89727e−10/9.61495e−11**；64整空间二jet仍峰3.51439e−5，未闭。
 
-新同988d原Lobatto24/145→290→580真F4.24e−15/1.96e−16/1.28e−14，有号Gram **1.06047e−10→1.03753e−10→1.03631e−10**；32/145→290真F约2e−16，Gram **1.10447e−10→3.20040e−11**。保存完整原场及边界六jet。详[note/完整SHA与复现](notes/2026-12-03-0148-signed-shoulder-refinement.md)。原16/48网格末点差1ulp，新reader明确在同绑定cut截取/延长原末多项式并报告差，不移动g。新workflow只做未付48/64六阶两径层，复用指定旧工件并双精度读回；返回前不计完成。R270留真实连续肩证。
+新同988d原Lobatto24/145→290→580真F4.24e−15/1.96e−16/1.28e−14，有号Gram **1.06047e−10→1.03753e−10→1.03631e−10**；32/145→290真F约2e−16，Gram **1.10447e−10→3.20040e−11**。保存完整原场及边界六jet。详[note/完整SHA与复现](notes/2026-12-03-0148-signed-shoulder-refinement.md)。原16/48网格末点差1ulp，新reader明确在同绑定cut截取/延长原末多项式并报告差，不移动g。新workflow47015539114/job143943967951只做未付48/64六阶两径层，复用指定旧工件并双档读回；02:30仍queued，返回前不计完成。R270留真实连续肩证。
 
 ## 继续顺序
 
-根先支付同输入肩六阶/角细化的有号整格连续证，再整肩曲率/支撑/全时几何；geometry完成R273双桥并优化真实外桥；runs/history补原共同曲线14列，做72形状+6极核联解并真正双方回代，R274留Cauchy/RK4解析切向。只有完整C²闭族同g真正下降到门槛且全时geometry全付，才更新R222并收尾。
+根已完成2^-240有向Laurent/径Bernstein算术及800次独立有理核查（见0238 note），不冒实际肩证；接R277原子午线14/13/12阶真余项，逐格支付R250。geometry转新共同5d3a帽与真实双桥；runs/history扩完整空间端口响应并真正双方回代。只有完整C²闭族同g真正下降到门槛且全时geometry全付，才更新R222并收尾。
 
 旧9ce R234、e293 R235、R229–239核证、511九端界、四RK矩阵、旧M48/L2失败都保原范围及源/run；旧root冷free46997017207失败，不再重复。每完成结论立即终端推；子题完接整个固定闭族缺口，不等回复。
