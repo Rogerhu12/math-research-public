@@ -1,0 +1,96 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "First continue both actual 30-degree hand branches from their own complete K20 endpoints to K24; in parallel compute genuine H060 fixed-amplitude and phase segments from signed original and L2 fields. Previously completed equilibria and source checks are reused, and each physical convergence axis remains separate.",
+  "source_parameters": [
+    "parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_4f20805d.json",
+    "parameters/contact_F15_30deg_increasing_actual_K20_to_K24_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-F15-30deg-increasing-K20-to-K24",
+      "script": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_30deg_increasing_actual_K20_to_K24_4f20805d.json",
+        "--parent-plan-sha256",
+        "0f0dfe6e909fd706743e9d52eacc1cbb47b0c7481753f9c19d58ebcbca9c6f31",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-F15-30deg-decreasing-K20-to-K24",
+      "script": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_30deg_decreasing_actual_K20_to_K24_4f20805d.json",
+        "--parent-plan-sha256",
+        "f2ecef918fb3d35a8df101ac682260e1a9edc2da8ebd9daa43f4d2777115ad06",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-L2-actual-five-fixed-high-amplitude-segments",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_high_amplitude_intervals_4f20805d.json",
+        "--plan-sha",
+        "f3ec7d7c4e1bc2625882290226019f9e1d684045343764249118acf46e347d18",
+        "--max-steps",
+        "60",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "H060-L2-actual-amplitude-interiors-and-two-phase-segments",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_interior_and_phase_segments_4f20805d.json",
+        "--plan-sha",
+        "2ef2fa222aaf9798ff872094a62150d306ea24e8ab19c44623536c851c9d3cf0",
+        "--max-steps",
+        "60",
+        "--minutes",
+        "255"
+      ]
+    }
+  ]
+}
