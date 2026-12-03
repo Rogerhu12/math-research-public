@@ -28,7 +28,7 @@ To see the first identity, variation of the tangential spin connection gives $d\
 
 ## An explicit angle equation with genuine spatial periods
 
-In a ring use Fermi metric $ds^2+H(s,x)^2dx^2$ with orientation $dx\wedge ds$. Choose a fixed upward vector and an oriented horizontal basis. Write $Y=N\cdot e_{\rm up}$, let $\alpha$ be the longitude about this axis, and put $r=(1-Y^2)^{1/2}$. In the formulas here $|Y|<1$ and $\alpha$ increases once around the material circle. Denote the unit longitude and increasing-height tangents of the sphere by $e_\alpha,e_Y$, oriented so $e_\alpha\times e_Y=N$. Then
+In a ring use Fermi metric $ds^2+H(s,x)^2dx^2$ with orientation $dx\wedge ds$. Choose $e_{\rm up}$ to point from the waist into this half, and an oriented horizontal basis with that upward cross product. Orient the periodic material label so the waist is traversed counterclockwise in that horizontal basis; this may mean using the explicit reversal $x\mapsto-x$ of the original labels. All comparisons use the same reversal and translate back to the same marked points. Then the outward normal is $e\times f$ and its longitude increases along the original oval in the selected orientation. Write $Y=N\cdot e_{\rm up}$, let $\alpha$ be the longitude about this axis, and put $r=(1-Y^2)^{1/2}$. In the formulas here $|Y|<1$ and $\alpha$ increases once around the material circle. Denote the unit longitude and increasing-height tangents of the sphere by $e_\alpha,e_Y$, oriented so $e_\alpha\times e_Y=N$. Then
 \[
  dN=r\,e_\alpha\,d\alpha+r^{-1}e_Y\,dY,\qquad
  \langle de_\alpha,e_Y\rangle=Y\,d\alpha.
