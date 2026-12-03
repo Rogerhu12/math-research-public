@@ -19,7 +19,7 @@
 | 全物理材料连续两次真实返回 | 47014082535 / 47024171312 | 原3步后11fb又13试/5接受，末78a0125c；I3=500.56、条件I5=−552.36、W+.01185仍未过，接同条真实异号线。 |
 | 固定正G的真实二形：已返失败 | 47004863786 / 143907123128 | summary69db7111，节点Gauss小但Codazzi75403/真实Gram~3e11、极不闭；末da88d74a供强LC后继，禁只重弱窗。 |
 
-全部实际结果以本节和后续带官run回执为准；不把queued当结果。最新实际公pull为03:08:13 UTC，首次03:08:04较小时期限迟3m32；每轮含NFF后均核双README，读过commit和下一期限见[HANDOFF](HANDOFF.md)。当前全部题标仍未通过。
+全部实际结果以本节和后续带官run回执为准；不把queued当结果。最新actual公pull03:55:15 UTC（NFF后立即rebase），私pull03:55:10；两根与题README均未变。此前03:08首轮迟3m32仍保留；读过commit/回执及下一≤04:55:15期限见[HANDOFF](HANDOFF.md)。当前全部题标仍未通过。
 
 ## 3. 真闭torus：求完整补域的一个实际好形状
 
@@ -156,3 +156,7 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 [整个补域官返](notes/2026-12-03-actual-whole-protected-complement-harmonic-field-and-shape-adjoint.md)保存mesh f9dc6dde/H d3c81df8/force44a7c97d；最坏叶跨度覆盖旧外域与新肩，Ω4.571018、J3.622561，两rim流不均。3a226+a73c/fb057/61c12首joint只消费该真实H/force，28依赖逐个核main、全U/C/master/对偶已保存接口，不重旧H或旧外域伴随。
 
 [11fb五步官返](notes/2026-12-03-five-real-material-steps-cross-the-conditional-fifth-projection-and-leave-a-positive-waist-window.md)末I3=500.55950、条件I5=−552.35933、W+.01184866；原13试不重。真实同iteration3的trial9/10条件第五异号，从保存节点与字段定位其辅助零叶并压真W/I3；第五仍条件量，不能当三阶已零、正式五阶族或宏闭面。
+
+### 2026-12-03：首共同clock已回，低扇覆盖失证须换成真实全角出口
+
+[实际回报](notes/2026-12-03-the-first-common-clock-moves-the-old-obstruction-but-misses-the-true-entrance.md)：末控制5b23a29e，T=.3311158363/peak=.97288837；旧斜向余+.1066，但端差.0187956、曲率限负余与低扇覆盖−.195585仍未过。首次完整负Cauchy计算只消费该新T/peak、保存实际全环和逐段prefix；不得将自然圆扇公式失证的轴当合格边界或仅加原拟合预算。正片959455/988b保持原物理输入，随后依据真实全环重配中段。
