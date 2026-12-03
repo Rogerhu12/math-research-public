@@ -23,3 +23,5 @@
 - [R9：整数同源差分与原Mellin函数的有理来源原始性](results/R9-isogeny-differences-and-original-mellin-primitivity.md)。已证明。固定有理运算逐惰素精确增阶；原R*的纯阶548非零投影除子阻止任何整数差分来源，且解析商也不是任何同载体有理strict单位的原Mellin函数。未证明原二/三阶非零。
 
 - [R10：精确高斯标记轨道上的原Mellin分类](results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)。已证明。单一高斯理想的完整标记投影空间一维，升导因子精确保留原中央阶；混合共轭理想可在纯加法阶内逐惰素增阶。两原函数对整数伸缩角色分式域线性独立，仍不控制原低阶jet。
+
+- [R11：原惰素权方向及真正二、三阶系数](results/R11-original-inert-direction-and-true-hesse-coefficients.md)。已证明。沿同一(1,i)切向精确展开原全局minor列和原局部Mellin行；保留所有单位和导数。两扭曲不提供不同切向，纯轴非退化不足给原e≤3。

@@ -84,3 +84,6 @@ R9 还对 #17 R6 的实际 $R_*$ 区分出完整 Mellin 函数的有理来源。
 
 
 [R10](results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)把一条完整标记、单一精确高斯湮没理想的来源线分类为一维，并给其所有prime-to-conductor升导的真实Mellin因子；这些因子在中央点非零，所以导子变化不解决最小源的未知阶。若混合两个共轭高斯理想，可保留纯加法阶和原Galois标签而逐惰素增阶，因此纯加法阶仍不足。两原函数在整数伸缩角色分式域上的线性独立控制完整函数，未控制同一中央点的两个低阶jet。缺口清单没有因此缩短为已知非消失命题。
+
+
+[R11](results/R11-original-inert-direction-and-true-hesse-coefficients.md)把同一原全局minor列L与局部行R保持在等式 pM_g(U)=R(U)L(aU,iaU)，a=p(p²−1)。C2与C3各含全局列和局部行的导数，不能删掉后者。两个原扭曲在共同principal-unit群上有同一(1,i)切向，不能当成两个独立方向。整对称标量F=e^t+e^(-t)+e^s+e^(-s)−4的轴Hessian均为单位而沿(1,±i)均恰四阶，故轴非退化本身不能给原小阶；这一模型未替换原单位。
