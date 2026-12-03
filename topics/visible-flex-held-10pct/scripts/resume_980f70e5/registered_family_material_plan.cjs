@@ -3,6 +3,25 @@
    and exact physical cut are never changed by this finite mesh plan. */
 "use strict";
 const CUT="7182982917234425/4503599627370496";
+
+function coalesceFiniteRings(northRings,protectedRadii=[]){
+ const f=require("./registered_closed_family.cjs"),protectedSet=new Set(protectedRadii.map(x=>f.word(...f.rational(x))));
+ protectedSet.add("1/"+String(4n*10n**36n));
+ const key=x=>f.word(...f.rational(x.coordinate_exact)),priority=x=>(x.chart==="ell"&&f.same(x.coordinate_exact,CUT))||(x.chart==="r"&&protectedSet.has(key(x)))?1:0;
+ const groups=[];
+ for(const ring of northRings){const group=groups.at(-1),first=group?.[0],a=first?f.number(first.coordinate_exact):0,b=f.number(ring.coordinate_exact);
+  if(first&&first.chart===ring.chart&&Math.abs(a-b)<=32*Number.EPSILON*Math.max(Math.abs(a),Math.abs(b)))group.push(ring);
+  else groups.push([ring]);
+ }
+ const kept=[],removed=[];
+ for(const group of groups){
+  const chosen=group.reduce((a,b)=>priority(a)>priority(b)?a:b);
+  kept.push(chosen);
+  for(const old of group)if(old!==chosen)removed.push({omitted:old,retained:chosen,numerical_gap:Math.abs(f.number(old.coordinate_exact)-f.number(chosen.coordinate_exact)),reason:"Adjacent finite plotting radii or arclength labels within 32 relative binary64 ulps; exact branch definitions and geometry are not changed."});
+ }
+ return {north_rings:kept,removed,relative_threshold:32*Number.EPSILON};
+}
+
 function plan(component,shoulder,definition,raw,angularCount=64){
  const f=require("./registered_closed_family.cjs"),writer=require("./registered_family_mesh.cjs"),Q=require("./sample_registered_shoulder_trial.cjs").rationalHelpers();
  if(component.schema!=="HELD10-REGISTERED-CAP-COMPONENT-PREVIEW-v1"||component.identity.canonical!==writer.EXPECTED.canonical_curve||
@@ -57,11 +76,11 @@ function plan(component,shoulder,definition,raw,angularCount=64){
   const q=Q.rat(ring.ell_exact);if(Q.cmp(q,zero)<0||Q.cmp(q,cut)>0)throw Error("Another paid shoulder domain");
   if(Q.cmp(q,zero)>0)emap.set(String(Q.num(q)),q);
  }
- const arcs=[...emap.values()].sort((a,b)=>Q.cmp(b,a)),north_rings=radial.map(q=>({chart:"r",coordinate_exact:Q.word(q)})).concat(arcs.map(q=>({chart:"ell",coordinate_exact:Q.word(q)})));
+ const arcs=[...emap.values()].sort((a,b)=>Q.cmp(b,a)),rawRings=radial.map(q=>({chart:"r",coordinate_exact:Q.word(q)})).concat(arcs.map(q=>({chart:"ell",coordinate_exact:Q.word(q)}))),sampling=coalesceFiniteRings(rawRings,[Q.word(R)]),north_rings=sampling.north_rings;
  const layout=f.materialLabels(north_rings,angularCount);
  return {schema:"HELD10-REGISTERED-MATERIAL-PLAN-v1",canonical_curve:writer.EXPECTED.canonical_curve,shoulder_field_sha256:writer.EXPECTED.shoulder_field_sha256,
   exact_cut_s:CUT,adopted_seam_certificate:definition.certificate_id,angular_count:angularCount,north_rings,
-  expected_vertices:layout.labels.length,expected_triangles:layout.faces.length,cone_sample_provenance:samples,adopted_widths:widthRecords,
+  expected_vertices:layout.labels.length,expected_triangles:layout.faces.length,cone_sample_provenance:samples,adopted_widths:widthRecords,finite_ring_coalescing:sampling.removed,
   scope:"Only a finite material point plan. The original physical cut and actual bridge widths are unchanged; dyadic interior sample labels do not assert a rational bridge width. No complete surface or total floating vertex-error certificate is created."};
 }
 function run(componentPath,shoulderPath,definitionPath,rawPath,out,angles="64"){
@@ -71,4 +90,4 @@ function run(componentPath,shoulderPath,definitionPath,rawPath,out,angles="64"){
  fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(q,null,2)+"\n");
  console.log(JSON.stringify({canonical:q.canonical_curve,north_rings:q.north_rings.length,vertices:q.expected_vertices,triangles:q.expected_triangles,sha256:sha(out)}));return q;
 }
-module.exports={CUT,plan,run};if(require.main===module)run(...process.argv.slice(2));
+module.exports={CUT,coalesceFiniteRings,plan,run};if(require.main===module)run(...process.argv.slice(2));
