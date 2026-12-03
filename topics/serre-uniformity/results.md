@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原四挠分歧点唯一确定完整平方 Frobenius 第二位**：[R1830](results/R1830-original-four-torsion-branch-jets-and-square-Frobenius-polynomial.md)原四点被[−p]固定、剩余在Fp²，S(r)=rT、T=−q_p(3)/4，并给真实Ψ(r)。以原LT平移证明Φ(r+t)−r模(p²,t^((q+1)/2))为零；四份展开总长度2q+2大于degS，严格恢复S=S₀+TY^q，S₀是明确有限对数在Fp[Y]/F^((q+1)/2)的唯一余式。普通/首角的T项皆由原校准消去；还精确分类四点是否p重根。未判原实支的J_p指定取值。
+
 - **原 CM 低域的四次排除与指定 Abel 单位测试**：[R1829](results/R1829-original-CM-monogenic-low-field-exclusion-and-calibrated-Abel-tests.md)由原负前驱w_*和真实J∞=qT∞得G(w_*,J∞)=−6m²，P3下J₂也单位，固定实际全CM行平面在J,MJ上的子式必非零。r_M=n时完整CM负序W[M]的单生成性与W+π²O_K四次情形的二维切空间矛盾，实排该支。非极大三次和极大投影t≥3的CM支均迫Abel行生成二维尾，故A_y(MJ∞)及P3 A_y(MJ₂)非零；η深度分别2、1+v_p(b_M)。完整N_y、非CM/主处/t2继续保留。
 
 - **原负 CM 前驱在全六级七同源球上的增长非零支撑**：[R1828](results/R1828-original-marked-seven-isogeny-support-of-negative-CM-predecessor.md)对v_p(η)>0的真实P_A，even-Hecke和q负块单射给真七邻本征方程。半径R内若4·7^(4R)<p，所有标记碰撞的整四元数两两交换，选共同轴外六支得到至少6·7^(floor(R/2)−1)个非零标记点。每内参数36升点，故P_A及原Z_CM至少c p^(1/8)个非零内节点，deg gcd(P,P_A)≤n−c p^(1/8)。保持全六权与各边单位，未指定某一节点，也未由此断完整N_y非零。
