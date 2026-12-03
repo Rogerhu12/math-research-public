@@ -310,3 +310,6 @@
 
 
 [十二个连续整盘摆位与零物理场首返](notes/twelve-positive-world-placements-of-six-complete-polar-donors-and-the-missing-physical-fields.md)：47134550846/job144352962558六原盘的有/无Fermi各组均得到正有限门；全部36物理分支在整数负幂处异常，0位置场。已保存全部参数并单独恢复，不把Actions success当曲率/度量验证。
+
+
+[六摆位的真实物理恢复](notes/the-six-recovered-polar-placements-have-positive-angular-charts-and-fail-the-physical-curvature-and-metric-tests.md)：47138838952/job144368398720全36采样角图正、六选择双层共12六jet位置档；曲率峰271.70至1708.07，固定公共度量必要下读均>.988，原点支撑均局部负。这六实际桥不达目标；近重复坐标的微小法弦不可冒作连续reach=0。完整原十二pose和旧盘/肩均0重解。
