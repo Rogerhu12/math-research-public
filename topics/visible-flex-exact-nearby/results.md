@@ -628,3 +628,5 @@
 - [R362. 同一有限强度真负带的固定握区与大法球](results/R362-finite-exact-negative-belt-with-a-fixed-open-grip-and-large-normal-balls.md)：κ=.30、w=.70恒弧卵腰的真实全非线性带，闭H含内部且diam>1.978，偏心半弧度相位的whole-set held≥.55；crop|s|≤10/3全材料对双侧面法球.40，靠延拓s±5与严格凸水平切片的全签法偏移嵌套闭证。仍缺真实闭帽/转肩接合及跨帽全体tube/D。
 
 - [R363. 有限真负带的精确sine–Gordon及两条材料接缝](results/R363-exact-finite-negative-sine-Gordon-and-both-material-seam-traces.md)：两质量特征均值恰为物质θ，τ_YY−τ_θθ=−κ²sinτcosτ；真实非解析腰允许，全标签Duhamel值/特征导误差有界，完整正交和raw二形行显式恢复。另给μ(t)混合散度势，仅在实际hodograph非退化处使用；未授正帽焊接。
+
+- [R364. 有限真负带H>2.74、held≥.58及完整闭体tube窗口](results/R364-finite-belt-improved-grip-and-held-with-a-complete-closed-tube-window.md)：改进同一恒弧带的真实闭握区/全像见证，显式微扰去掉其他圆弧；若实际肩帽满足L<11.4、全主曲率与|K/k_h|≤2.80及高度条件，凸水平切片的全部有向偏移层证明完整嵌入/reach≥.35，包含跨帽点对。接肩和全二形接缝仍待。
