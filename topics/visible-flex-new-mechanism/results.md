@@ -402,3 +402,11 @@
 - 已证明：[一份真实半径场使全部材料经线等长的凸根、C²正则与几何容量](results/equalizing-the-lengths-of-every-material-meridian-by-a-single-physical-radius-field.md)。给短轴增长/长轴缩短的量化条件及全正常管充分预算；经线等长只消E一项，F与G全角共同性另需解。
 
 - 已证明：[两硬纬圈及多纬圈差约束回路给真正非零共同度量误差下界](results/R938-a-near-chord-and-a-distant-meridian-between-two-hard-latitudes-bound-the-common-metric-error.md)，只需真实位置/厚度与同一完整g；给C²短证、任意相位配准及有限正宽位置证方式，旧数组自动包真母图未假定。
+
+
+## 完整正帽边界与第十九张实际空间图
+
+- **已证明（条件定理）：** [自由帽一个DtN差同时量化两个形算子迹与全空间缝](results/R938-one-Dirichlet-to-Neumann-mismatch-measures-both-complete-polar-rim-shape-traces-and-the-registered-spatial-seam.md)。同一Dirichlet盘上可一次精确投影全角两迹；两径向函数保整个Codazzi并补第三迹，内部Gauss仍待解。辅助凸盘不是世界位置。存在任意有限维、真非全等且各盘局部厚的接收边界。
+- **已证明（条件构造）：** [任意非单调共同经向坡度的正密度正常场](results/R938-a-positive-latitude-density-for-every-slope-of-a-fixed-meridian-with-both-noncircular-end-jets.md)。三个点值积分给全域$j>0$、$|Y|<1$和两真实端数据；全T、位置、闭面厚度另付。
+- **数值证据；未完成：** [三个真非圆帽的两轮六轴、三全角和三闭位置](notes/R938-actual-three-spindle-caps-on-one-meridian-and-the-returned-closed-Cartesian-maps.md)，run47179132925。全角均退化，另造闭图的Gram/曲率失败。另以精确初腰和两个实际极点证明保此姿态的所有新桥也不满足厚度；必须释放极高。
+- **数值证据；未完成：** [第19两条真实镜子午的等长容量](notes/the-nineteenth-physical-sphere-equalizes-two-meridians-but-the-changed-states-exceed-the-curvature-budget.md)，run47180039432。四射线达到有限等长但几何失败；另一工作态把两轴度量下界降至.057568而五网曲率预算+.023508、原g误差3.848，故仍保第18作几何输入。
