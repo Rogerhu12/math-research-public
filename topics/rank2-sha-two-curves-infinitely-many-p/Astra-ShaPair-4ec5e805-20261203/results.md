@@ -13,3 +13,5 @@
 - [R6：单一固定实际 Coleman 单位和原 Mellin 最小零阶](results/R6-one-fixed-rational-coleman-unit-and-minimum-mellin-order.md)：构造真正有理函数 R*，保留完整两标记，给严格范数恒等、全部原深层矩及首项最小估值；允许二或三阶非零的较弱有限性入口。
 
 - [R7：全范数及中央平方类仍不控制低阶零点](results/R7-norm-and-squareclass-data-do-not-bound-mellin-order.md)：成对非实73-isogeny差分保留上述数据但提高零阶二；准确标出其改变的原始除子与非单位Iwasawa因子，不把对照替换为原目标。
+
+- **R8（已证明）**：[原 tame 全投影的最小代数群维数](results/R8-minimum-algebraic-group-dimension-of-the-full-tame-function.md)。最小维数 φ(p²−1)/2；只约束完整函数的指定群模型，不排除原有限 jet 的固定曲面迹极限。
