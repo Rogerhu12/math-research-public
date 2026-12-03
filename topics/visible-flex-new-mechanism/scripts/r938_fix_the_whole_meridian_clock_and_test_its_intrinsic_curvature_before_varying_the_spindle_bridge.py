@@ -3,7 +3,6 @@ from fractions import Fraction as F
 from math import comb
 import numpy as np
 from scipy.interpolate import BSpline
-from scipy.optimize import lsq_linear
 
 
 def dyadic(value):
@@ -82,24 +81,18 @@ def exact_curvature(p,knots,c,L,diam,depth=8):
 
 
 class Reference:
-    def __init__(self,template,x,meanE,diam):
+    def __init__(self,template,diam):
         self.model=template
         col=template.p_ends;L=dyadic(template.L)
         (p,v,a),(P,V,A)=[list(map(dyadic,row)) for row in col]
         self.pcontrols=[p,p+L*v/5,p+2*L*v/5+L**2*a/20,P-2*L*V/5+L**2*A/20,P-L*V/5,P]
-        B=template.basis(x)
-        # Only the interior clock coefficients move; all three endpoint coefficients are fixed to one.
-        obj=lsq_linear(B,np.asarray(meanE)-1,bounds=(-.65,2.),lsq_solver='exact',tol=1.e-12)
-        if not obj.success:raise ArithmeticError('Unable to choose the meridian clock')
-        self.proposals=[]
-        for f in (1.,.75,.5,.25,0.):
-            c=np.r_[np.ones(3),1+f*obj.x,np.ones(3)]
-            audit=exact_curvature(self.pcontrols,template.knots,c,template.L,diam)
-            self.proposals.append(dict(clock_fraction=f,assessment=audit))
-            if audit['status']=='pass':break
-        if audit['status']!='pass':raise ArithmeticError('No curvature-compatible reference on this span')
+        # The two physical mirror paths have unit speed and exactly the same prescribed length.
+        # Keep that very arclength coordinate on the entire reference.
+        c=np.ones(len(template.knots)-4)
+        audit=exact_curvature(self.pcontrols,template.knots,c,template.L,diam)
+        self.proposals=[dict(speed_squared=1,assessment=audit)]
+        if audit['status']!='pass':raise ArithmeticError('The prescribed fixed arclength reference failed its curvature screen')
         self.coeff=c;self.spline=BSpline(template.knots,c,3)
-        self.fraction=f
 
     def values(self,x):
         W=self.spline(x);Wx=self.spline(x,nu=1)/self.model.L
@@ -111,4 +104,4 @@ class Reference:
         W,p,K=self.values(x)
         return dict(speed_squared_cubic=self.coeff.tolist(),knots=self.model.knots.tolist(),length=self.model.L,
                     radius_bernstein_exact=[str(v) for v in self.pcontrols],exact_curvature_checks=self.proposals,
-                    chosen_clock_fraction=self.fraction,sampled_K_min=float(K.min()),sampled_K_max=float(K.max()))
+                    meridional_arclength=self.model.L,sampled_K_min=float(K.min()),sampled_K_max=float(K.max()))
