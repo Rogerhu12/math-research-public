@@ -69,6 +69,7 @@ def profile_rows(m,g,dc,targets,weights,keep,limits):
         yield val,(val-grad@dc,grad,[],[],0.,'positive tangent map')
     violation=paid.dual_top(-zeta[...,None,None]*S,b/2)
     m.tilt_upper=float(violation.max())
+    m.tilt_scaled_upper=float(np.max(violation/np.maximum(zeta,.001)))
     angle=np.arange(144)*2*np.pi/144
     ring=np.column_stack((np.cos(angle),np.sin(angle)))
     for i,u in aff.picks(violation,keep)[:keep]:
@@ -113,11 +114,13 @@ def profile_rows(m,g,dc,targets,weights,keep,limits):
     def pole_row(j,k,v):
         co=np.zeros((6,3));co[j,k]=v;return f.polar_row(co)
     for axis in (0,1):
-        other=1-axis;de=pole_row(1+axis,axis,2*(q[axis]+dq[axis]));dl=pole_row(1+other,other,2*q[other])
-        for name,multA,multB,scale in [('pole metric',1-targets[0],1+targets[0],weights[0]*sum(q*q)),
-                                      ('pole phase',1,1+targets[1],weights[1]*q[other]**2)]:
-            gap=multA*end[axis]-multB*val[other];grad=multA*de-multB*dl
-            yield gap/scale,(gap-grad@dc,grad,[],[],scale,name)
+        de=pole_row(1+axis,axis,2*(q[axis]+dq[axis]))
+        for other in (0,1):
+            dl=pole_row(1+other,other,2*q[other])
+            for name,multA,multB,scale in [('pole metric',1-targets[0],1+targets[0],weights[0]*sum(q*q)),
+                                          ('pole phase',1,1+targets[1],weights[1]*q[other]**2)]:
+                gap=multA*end[axis]-multB*val[other];grad=multA*de-multB*dl
+                yield gap/scale,(gap-grad@dc,grad,[],[],scale,name)
         for sg in (-1,1):
             k=3+2*axis;gap=sg*(m.pt[k,0,0,2]+g['pole'][k,0,0,2])-targets[2]*val[axis]
             grad=sg*pole_row(k,2,1)-targets[2]*pole_row(1+axis,axis,2*q[axis]);scale=weights[2]*q[axis]**2
@@ -135,11 +138,12 @@ def evaluate(models,dc,targets,weights,opt):
     per=[]
     for m,v in zip(models,g,strict=True):
         allrows.extend(profile_rows(m,v,dc,targets,weights,keep,opt['jet_trust']))
-        per.append([m.capped_lower/weights[2],m.capped_upper/weights[2],m.tilt_upper])
+        per.append([m.capped_lower/weights[2],m.capped_upper/weights[2],m.tilt_upper,m.tilt_scaled_upper])
     worst={}
     for val,row in allrows:
         w=row[-1];worst[w]=max(worst.get(w,-np.inf),val)
     worst['common metric']=metricmax;worst['normal curvature']=max(v[1] for v in per)
+    worst['normal tilt']=max(v[3] for v in per)
     scores=[w for w in worst if any(z in w for z in ('metric','phase','curvature'))]
     return allrows,dict(worst=worst,soft=max(worst[w] for w in scores),
                         hard=max(worst[w] for w in worst if w not in scores),
