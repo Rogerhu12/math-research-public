@@ -49,7 +49,7 @@ class ExactInput:
         cs=[F(0)]*3+[dyad(v) for v in src['controls'][1:1+nb]]+[F(0)]*3
         knots=[F(0)]*5+[dyad(x) for x in np.linspace(0,1,nb+2)]+[F(1)]*5
         self.pe=sorted(set(knots+[F(1,10),F(21,25),F(43,50),F(49,50)]))
-        self.blocks=[]
+        self.blocks=[];self.initial_bx_over_x2=None
         pulse=scale([0,0,0,64,-192,192,-64],z)
         for l,r in zip(self.pe[:-1],self.pe[1:],strict=True):
             m=(l+r)/2
@@ -70,6 +70,10 @@ class ExactInput:
             a,b=shift(a,l),shift(b,l)
             aa,bb=list(map(ball,a)),list(map(ball,b))
             self.blocks.append((aa,bb,list(map(ball,deriv(a))),list(map(ball,deriv(b)))))
+            if not l:
+                bx=deriv(a)
+                if any(b) or any(bx[:2]):raise ValueError('Unexpected initial clamping')
+                self.initial_bx_over_x2=list(map(ball,bx[2:]))
         xx=clock['normalized_old_x'];ds=clock['full_new_d'];sel=(xx>0)&(xx<1)
         self.de=[F(0)]+[dyad(n) for n in xx[sel]]+[F(1)]
         self.ld=[(ball(self.L)/self.R).log()]+[ball(dyad(d)).log() for d in ds[sel]]+[(ball(self.L)/self.P).log()]
@@ -103,7 +107,7 @@ class ExactInput:
 
 def assess(data,opt,level):
     n=opt['splits'][level]
-    x0=F(1,256);stop=F(1,64);limit=F(8099,10000)
+    x0=F(31,4096);stop=F(1,64);limit=F(8099,10000)
     edges=sorted(set(data.pe+data.de+[x0,stop]+[F(i,n) for i in range(n+1)]))
     rows=[data.cell(l,r) for l,r in zip(edges[:-1],edges[1:],strict=True)]
     z,zrec=data.root(rows)
@@ -120,7 +124,16 @@ def assess(data,opt,level):
     if set(starts)!={x0,stop} or not 2*starts[x0]<starts[stop]:raise ArithmeticError('Starting slice outside hard radial core')
     rec=dict(splits=n,root=zrec,cells=len(rows),start_x=str(x0),start_s=str(starts[x0]),fixed_core_test=str(starts[stop]-2*starts[x0]),
              angular_extent=str(limit),waist_D_lower=str(data.Dlow),first_stop=None,witness=None)
-    J=arb(0);best=None;hold=[];last=None
+    J=arb(0);extra=arb(0);best=None;hold=[];last=None;through=[];peak=0.
+    # x^2 times a strictly negative polynomial, divided by cosh(b)^2, on the origin cell.
+    # This also encloses the charge from a sleeve starting at an arbitrary positive s below s(x0).
+    for l,r,v,vx,h,p,d in samples:
+        if l>=x0:break
+        u=ball(l).union(ball(r));bx2=horner(data.initial_bx_over_x2,u)
+        gap=data.k**2-v**2
+        if not bx2<0 or not gap>0:raise ArithmeticError('Unresolved initial strictly negative curvature')
+        extra+=h*ball(r)*(-bx2*d/gap).sqrt()
+    rec['charge_from_zero_upper']=bounds(extra)[1]
     for l,r,v,vx,h,p,d in samples:
         if l<x0:continue
         gap=data.k**2-v**2
@@ -131,14 +144,20 @@ def assess(data,opt,level):
         if not J.is_finite() or not prod.is_finite():raise ArithmeticError('Nonfinite fan cell')
         info=dict(x=[str(l),str(r)],J=bounds(J),rate=bounds(curv),product=bounds(prod),
                   diameter_product=str(prod),angular_remaining=str(ball(limit)-J))
+        info['from_zero_J_upper']=bounds(J+extra)[1]
+        peak=max(peak,info['product'][1])
+        if not through or (l*64).__floor__()>(F(through[-1]['x'][0])*64).__floor__():through.append(info)
         if J<ball(limit):
             last=info
             if best is None or info['product'][0]>best['product'][0]:best=info
-            if prod>10:rec['witness']=info;break
+            if prod>10:
+                info['from_arbitrarily_short_hard_sleeve_halfwidth_08099']=bool(J+extra<ball(limit))
+                info['full_quarter_sweep_from_arbitrarily_short_sleeve']=bool(J+extra<arb.pi()/4)
+                rec['witness']=info;break
         elif J.lower()>ball(limit):
             rec['first_stop']=dict(reason='conservative_angular_width_exhausted',x=str(r),J=str(J));break
         else:hold.append(info)
-    rec.update(best_proved_cell=best,last_assured=last,ambiguous_tail_count=len(hold),
+    rec.update(sampled_proof_profile=through,largest_enclosed_product_upper_through_stop=peak,best_proved_cell=best,last_assured=last,ambiguous_tail_count=len(hold),
                ambiguous_max_upper=max((row['product'][1] for row in hold),default=None))
     return rec
 
