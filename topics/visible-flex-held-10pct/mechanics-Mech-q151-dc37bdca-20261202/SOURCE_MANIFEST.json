@@ -755,6 +755,105 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch40_started_and_phase_interface_failure": {
+      "source": "96eb4fb604cf5883e3fcc224fead61cd41172ef0",
+      "producer": "aa3a8472cd7ed0a8da9dd622c07c809a09a427b9",
+      "PR": 44,
+      "run": 47122671430,
+      "run_number": 46,
+      "observed_running_UTC": "2026-12-03 14:08 UTC",
+      "jobs": {
+        "H060_two_L3": 144310667960,
+        "H150_other_L2": 144310667961,
+        "a60_K49": 144310668018,
+        "H010_F1_K49": 144310668192,
+        "D150_L2": 144310668029
+      },
+      "phase_K49_later_status": "2026-12-03 14:13 UTC: failure; Unknown material coordinate before a new equilibrium",
+      "old_K41_F_density_qualification_preserved": true
+    },
+    "batch41_same_K65_actual_sides": {
+      "request": "parameters/extension_jobs_4f20805d_batch41.json",
+      "request_sha256": "16b58cd26416b0a135863797ecd0b144dc1e2ac297cacda0a59383db5cfeb148",
+      "parent_run": 47110704060,
+      "parent_artifact": 15730061081,
+      "parent_zip_sha256": "b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+      "parent_h_mm": 0.014742302733978568,
+      "relative_offsets": [
+        -0.01,
+        0.01
+      ],
+      "new_points_each_side": 3,
+      "rules": [
+        3,
+        5
+      ],
+      "fixed_section_dimension": 2152,
+      "old_completed_H_blocks_recovered": 556,
+      "old_center_new_H_or_equilibria": 0,
+      "source_same_K_and_M": true,
+      "barrier_quantity_gate_separate_from_hc_and_side_signs": true,
+      "source_side_result_not_yet_claimed": true,
+      "reviewed_checkpoint": "2bf23a546a350eb9d74262d026f921253f7b9616"
+    },
+    "batch41_real_L2_fixed_tail_points": {
+      "request": "parameters/extension_jobs_4f20805d_batch41.json",
+      "request_sha256": "16b58cd26416b0a135863797ecd0b144dc1e2ac297cacda0a59383db5cfeb148",
+      "parent_run": 47106720222,
+      "parent_job": 144254473305,
+      "count": 43,
+      "paths": [
+        {
+          "degree": 0,
+          "parent_index": 12,
+          "indices": [
+            13,
+            23
+          ]
+        },
+        {
+          "degree": 30,
+          "parent_index": 13,
+          "indices": [
+            14,
+            23
+          ]
+        },
+        {
+          "degree": 60,
+          "parent_index": 12,
+          "indices": [
+            13,
+            23
+          ]
+        },
+        {
+          "degree": 90,
+          "parent_index": 12,
+          "indices": [
+            13,
+            23
+          ]
+        }
+      ],
+      "old_zero_and_parent_equilibria_repeated": false,
+      "actual_segment_junctions_still_required": true,
+      "new_points_not_yet_claimed": true
+    },
+    "existing_H060_full_amplitude_descent_necessary_condition": {
+      "source_receipts": [
+        "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.csv",
+        "results/free_shell_H060_full90_L3_L4_actual_received_4f20805d.json"
+      ],
+      "actual_full_amplitude_reactions_N": {
+        "a30": 6.3605429496,
+        "a45": 10.8040454402,
+        "a60": 14.353359482,
+        "a90_L4": 17.33186052853595
+      },
+      "meaning": "At these actual finite-space full-amplitude fields the original affine negative-C direction preserves S and all rigid gauges and gives negative first variation. This rules out a local minimum at each listed endpoint, not another lower-amplitude minimum or a barrier on the whole path.",
+      "new_equilibria": 0
+    },
     "hand_actual_fine80_K20_received": {
       "receipt": "results/contact_F15_80deg_K16_K20_received_4f20805d.json",
       "receipt_sha256": "f7e1a763e005999e41ba70ba00d79e3aa790755e223da4587db9f5ad36d1d12b",

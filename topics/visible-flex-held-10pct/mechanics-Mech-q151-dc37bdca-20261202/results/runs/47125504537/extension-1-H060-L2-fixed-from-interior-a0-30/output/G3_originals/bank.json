@@ -1,0 +1,12 @@
+{
+  "contract": "ae4b599282580852a41142785ee8e7a19ae3f5bcef7333e0ce9be575d11e8bf7",
+  "completed_blocks": 328,
+  "shards": [
+    {
+      "file": "block328_part0.npz",
+      "start": 0,
+      "stop": 21,
+      "sha256": "579ea2c0adc533f84048d341afd41a7c89f023ecc7577bce5648a814f917bd57"
+    }
+  ]
+}

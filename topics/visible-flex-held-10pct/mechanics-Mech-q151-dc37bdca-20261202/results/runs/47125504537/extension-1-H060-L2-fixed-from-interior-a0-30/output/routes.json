@@ -1,0 +1,37 @@
+{
+  "fixed-a0-13-to-23": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a0_down_i12",
+    "points": [
+      "fixed_a0_down_i13",
+      "fixed_a0_down_i14",
+      "fixed_a0_down_i15",
+      "fixed_a0_down_i16",
+      "fixed_a0_down_i17",
+      "fixed_a0_down_i18",
+      "fixed_a0_down_i19",
+      "fixed_a0_down_i20",
+      "fixed_a0_down_i21",
+      "fixed_a0_down_i22",
+      "fixed_a0_down_i23"
+    ],
+    "complete": true
+  },
+  "fixed-a30-14-to-23": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a30_down_i13",
+    "points": [
+      "fixed_a30_down_i14",
+      "fixed_a30_down_i15",
+      "fixed_a30_down_i16",
+      "fixed_a30_down_i17",
+      "fixed_a30_down_i18",
+      "fixed_a30_down_i19",
+      "fixed_a30_down_i20",
+      "fixed_a30_down_i21",
+      "fixed_a30_down_i22",
+      "fixed_a30_down_i23"
+    ],
+    "complete": true
+  }
+}
