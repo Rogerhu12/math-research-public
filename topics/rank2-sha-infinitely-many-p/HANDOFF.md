@@ -17,6 +17,10 @@
 
 前会话报告的固定曲线 $E_{137}:y^2=x^3-137^2x$、$E_{219}$ 与 $389a1$ 的具体前沿、式子、来源均在接手快照。引用未公认来源必须补足本仓库证明。
 
+## 本次新结论
+
+- [R1085](results/R1085-divisible-norm-images-at-every-depth-on-an-elementary-splitting-plane.md)：同一扩张中旧可除 Ш 的所有有限层范数像完全确定。指定小平面上的原类须到 p² 阶才可能给非零基域范数；若 p 阶可除新类能给非零范数，必有循环伴随至少 p−1 维的新可除余秩。没有构造该源，故未减少无穷素数缺口。
+
 ## 文献核对
 
 已读 Coates–Liang–Sujatha, *The Tate–Shafarevich group for elliptic curves with complex multiplication II*, arXiv:1005.4206v2, Theorems 1.1、1.3：前者是随 $p$ 增长的余秩上界，后者只覆盖 $p<30000$ 的有限范围。Banwait, arXiv:2609.08431v1, §1、§7 同样没有给本题所需的无穷素数结论。未将这些有限范围结果外推。
@@ -26,9 +30,9 @@
 两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：37dd8d5d35c1c86c6c84d56f72a76c214d27987a；本次真实 pull 完成于 2026-12-03 UTC（接手日期按 Asia/Taipei 为 2026-12-04）。
-私库已读：184f14b408f0dcddf77f2645d10f24e4c8fa5e29；本次真实 pull 完成于 2026-12-03 UTC。
-公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、2f3b3c9264fbba8189f85716e68f768830e921bc。
+公开已读：e1ba1ca66a4e90abfe86a7e4d9c570c75b24c4e0；真实 pull：2026-12-03 17:30:25 UTC。
+私库已读：37c6df8f3f909b40ac6f199c01333cdb103a9187；真实 pull：2026-12-03 17:22:13 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
+公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 

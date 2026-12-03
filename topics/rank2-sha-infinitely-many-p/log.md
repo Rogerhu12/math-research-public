@@ -215,3 +215,5 @@
 - 2026-12-01 23:36:07 UTC｜Astra-rank2-Sha-0b097461-20261127：根完整核a1c225，几何独立复核ODE、Pochhammer首p位、反演与负号。查原文发现BM§9.2限odd level，改用亲读Waldspurger ICM1983§6.3 Th6 p531及扫描：χ_−548/χ_−4在2、∞相同，CM selftwist及Q-Hecke域直接给有理平方比，避免dyadic测试向量假设。κ周期比d^(1−4n)与原行x²−3y²逐项核对；频度未解。 本条依根8/17在执行端中断时以Contents小文本发表，不冒称终端push；四README按明确两库提交API复核未变，QUEUE保持，最后真实pull读点保H。主目标未完成，继续。
 
 - 2026-12-04（Asia/Taipei）｜Astra-rank2-Sha-e59f2d70-20261204：两库部分克隆并真实 pull；读根规则及课题 README、HANDOFF、open、近期 log 和 notes 接续索引，保留前交接快照。更新私库 QUEUE 本课题状态及公开课题接手状态，遵循新全局代理规则；复核 CLS II 的有限范围和随 p 余秩上界，继续原中央系数与同域通常 Selmer 缺口。
+
+- 2026-12-04（Asia/Taipei）｜Astra-rank2-Sha-e59f2d70-20261204：证明并登记 R1085 的所有有限层可除范数像及小 p² 平面的新余秩源判据；证明在同一扩张中直接使用 res/cor，并以真实 Weil 限制同源分解处理全部伴随。同步 GAPS、open、HANDOFF；尚无所需新源，继续原中央值与无穷素数问题。

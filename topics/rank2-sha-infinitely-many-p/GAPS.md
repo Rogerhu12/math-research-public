@@ -1,17 +1,41 @@
-# 当前数学缺口
+# 剩余缺口与其他会话的结果
 
-会话：Astra-rank2-Sha-e59f2d70-20261204。目标未完成。本文件把目标与各路线的充分条件分开；某一更强的充分条件失败不等于目标失败。
+Astra-rank2-Sha-e59f2d70-20261204，2026-12-04（Asia/Taipei）。主目标未解。
 
-## 目标
+## 准确的目标
 
-存在一条固定椭圆曲线 $E/\mathbf Q$，代数秩 $r\ge2$，使
-$$\#\{p:\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/\mathbf Q)=r\}=\infty.$$
-对任何单个 $p$，余秩等式等价于通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。
+令 $r(E)=\operatorname{rank}E(\mathbf Q)$，$s_p(E)=\operatorname{corank}_{\mathbf Z_p}\operatorname{Sel}_{p^\infty}(E/\mathbf Q)$，各地方条件取 Kummer 像。通常的 Kummer 正合列给
+$$
+s_p(E)-r(E)=\operatorname{corank}_{\mathbf Z_p}\Sha(E/\mathbf Q)[p^\infty].
+$$
+右侧的群是余有限生成的 $p$ 初级群，所以余秩为零当且仅当该群有限。仍待证明的命题是存在一个有限非空的固定集合 $\mathcal E$，其成员皆有 $r(E)\ge2$，使对任意 $X$ 都有素数 $p>X$ 满足 $\min_{E\in\mathcal E}(s_p(E)-r(E))=0$。有限鸽巢原理说明这与题面完全等价。不同于一次计算所涉及的有限多个素数，这里的 $\mathcal E$ 必须先于 $X$ 固定。原课题已证明 $E_{137}$、$E_{219}$ 均恰为秩二。
 
-## 已有路线真正需要的新输入
+## 一条只依赖发表文献的充分命题
 
-- **无穷素数的算术非零。** 固定 $E_{137}$ 的已定义中央系数或相应 $p$-adic $L$ 函数二阶系数，需要在无穷多个不同 $p$ 上非零；单位条件只是某些路线的更强充分条件。高权值非零、有限深计算、一个固定 $p$ 的整个函数非零均不能代替这个命题。
-- **同域的通常群比较。** 辅助域 $L/K$ 上的范数源、被限制映射杀死的类以及配对必须来自同一 $L$。辅助阿贝尔簇的通常 $\Sha[p^\infty]$ 有限本身不排除基域原椭圆曲线的可除 $\Sha$；要给出能排除此可除部分的额外算术关系。
-- **可复用的完整证明。** 前会话的充分判据需沿其实际算术定义使用。任何首次发现的缺失比较或不适用的引用单独注明，不能因已有结果标签而略过。
+可取另一条完全固定的曲线 $E_*:y^2=x^3+39x$。它是 Coates–Liang–Sujatha II 的第五条秩二曲线。令 $\psi$ 为其 Gaussian CM Hecke 特征，$\Omega_\infty^+$ 为 CLS I 的实周期，定义其非零有理数 $c_p^+=(\Omega_\infty^+)^{-p}L(\bar\psi^p,p)$。一个足够的命题是
+$$
+\forall X\quad \exists\ p>X,\quad p\equiv1\pmod4,\quad v_p(c_p^+)\le3 .
+$$
+可删除固定有限多个素数。CLS I 定理 2.2 要求良约化、分裂、$p\nmid w\alpha(E)$ 以及解析秩与代数秩同奇偶。此曲线具根数 $+1$，是 CLS II 定理 1.3 的同一输入。在这些条件下，$v_p(c_p^+)<2+2$ 保证 CM 域上 $p$ 初级群有限，再由二次扩张的限制及余限制得有理数域上的结论。这里估值三已经足够。CLS II 定理 1.1 给所有充分大普通素数的上界 $(1/2+\epsilon)p-r(E)$，定理 1.3 给 $p<30000$ 的有限性。两条定理都不足以推出上式。Banwait 的定理 A 对另一归一化二阶系数给单位判据；其 §1.2 的结果仍逐素数适用。文献的精确陈述见 [CLS I, 定理 2.2](https://arxiv.org/pdf/0901.3832)、[CLS II, 定理 1.1, 1.3](https://arxiv.org/pdf/1005.4206)、[Banwait, §1 与定理 3.8](https://arxiv.org/html/2609.08431v1)。
 
-本次接手尚未缩小目标中的素数集合缺口。新的有限层排除应注明是否改变上述两个实质问题；全局代理持续补充准确命题和来源。
+## E137 与 E219 的两个选项
+
+1. 对 $d\in\{137,219\}$，取 $p\equiv3\pmod4$，记 $A_{d,p}(T)$ 为同一曲线的整反圆分 Rubin 元，取其原中心 $T=0$。相邻课题 ShaPair 的 R16 给 $s_p(E_d)\le\operatorname{ord}_{T=0} A_{d,p}$，并将零阶二等价地表示为该曲线指定中央 Cauchy 平均 $I_{d,p}\ne0$。因此足够证明对任意 $X$ 有一个 $p>X$ 使 $I_{137,p}\ne0$ 或 $I_{219,p}\ne0$。只需在特征零中非零，允许任意有限 $p$ 估值。这个推论没有给出上述无限素集，也没有反向断言群有限必使系数非零。[ShaPair R16 §§5–7，提交 8c8a7824](https://github.com/Rogerhu12/math-research-public/blob/8c8a7824d115b1857550c18a98eb55c1c838d168/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
+2. 在相邻课题 2Sha R42 的适用范围内，令 $Y_{d,p}$ 为特征零反圆分增广处的带符号 Selmer 复形二次上同调的挠子模，$\tau_{d,p}$ 为其在离散赋值环上的长度。该文得 $s_p(E_d)-2=\dim_L(Y_{d,p}/ZY_{d,p})$。因此在该惰素数路线中，$\min(\tau_{137,p},\tau_{219,p})=0$ 在无穷多个 $p$ 处成立是等价命题。与平均值路线相比，这一判据允许更高的解析零阶。它也未给出长度在素数间的分布。[2Sha R42](https://github.com/Rogerhu12/math-research-public/blob/2ff0491f43/topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)
+
+## 改用辅助素数上的阶
+
+对 $E_{137}$，原课题 R1082 已在固定 $D=\mathbf Q(\sqrt{-959})$ 上构造同一整属类 $\alpha_q$。若允许的 $q$ 与除固定有限例外外的 $p$ 满足 $p^j\Vert q+1$、$p^b\Vert\operatorname{ord}(\alpha_q)$ 和 $b>0$，该定理给 $p^{j-b}\Sha(E_{137}/\mathbf Q)[p^\infty]=0$。因此只需证明
+$$
+\bigcup_{q\text{ 允许}}\{p:p\mid\operatorname{ord}(\alpha_q)\}
+\quad\text{是无穷集}.
+$$
+这将研究素数的选择交给点阶。原论证已能从假定右侧有限推出一整条同余类上 $4Y_q=(\sigma-1)Z_q$ 有整点解；未证明在满足任给有限组避除同余条件的某个 $q$ 上该整方程无解。这些是随 $q$ 取不同环类域的指定属类，目前未有把它们当作同一固定代数点模 $q$ 约化的一致比较。[R1082 阶与指数](https://github.com/Rogerhu12/math-research-public/blob/main/topics/rank2-sha-infinitely-many-p/results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)
+
+## 最近工作究竟缩短了哪一项
+
+在 $p\equiv7\pmod{12}$ 的超奇异路线，原课题最新 Waldspurger 平方类比较排除了两个最低估值项相互抵消的可能。仍需有无穷多个这样的 $p$ 满足至少一项的指定有理平方根恰可被 $p$ 整除一次。在 $p$ 可变时，固定 $p$ 处任意多的权值、非零辅助类或高导子点均不能推出这个频率命题。第一项或第二项可逐 $p$ 改选，但仍是同一条 $E_{137}$ 的两个读数。相邻 R16 确实降低了足够估值条件，R42 确实识别有限性的代数充要条件，四个相邻会话的交接都仍将无限性列为未解决。若新推导仅增加同一 $p$ 的可选层数，应检查它是否实际给出了在任意 $X$ 以上选取 $p$ 的理由。[Waldspurger 平方类比较](https://github.com/Rogerhu12/math-research-public/blob/main/topics/rank2-sha-infinitely-many-p/results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)
+
+## 本次通常群范数进展
+
+R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像。在指定 p² 平面上，旧可除 p 类的基域范数恒零，原被杀类的非零基域范数至少需要 p² 阶源。若在同一平面上构造一个有非零基域范数的可除 p 类，则某循环伴随必须新增至少 p−1 的可除余秩。目前既没有该新源，也没有足以产生矛盾的伴随余秩上界；这是对缺口的精确定位，没有完成素数无限性。

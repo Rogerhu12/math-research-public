@@ -165,3 +165,7 @@ b=2同域inverse-z已可放预指mixed D；所cap各向同性subspace与该norm�
 stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该norm正交。不同fullsocle-cap pencil上的受annihilator禁止head仍未构造。 [完整证明](results/R1082-the-stationary-mixed-inverse-norm-for-arbitrary-original-even-block-lengths.md)。
 
 两项中央共振在p≡7 mod12不能互相抵消；仍须证明至少一个有理中央平方根R_(p+1)、R_(2p+2)的p估价恰1在无穷多p发生。二者同被p²整除的可能性未排除。 [完整证明](results/R1082-waldspurger-squareclasses-exclude-cancellation-of-the-two-central-resonances-at-half-the-inert-primes.md)。
+
+## 本次接手的同域范数问题
+
+[R1085](results/R1085-divisible-norm-images-at-every-depth-on-an-elementary-splitting-plane.md) 已计算所有旧可除类的逐层基域范数。在同一指定 p² 平面上，寻找一个真正可除的 p 阶通常 Ш 类，其对原基域的范数非零；或者改用另一种能排除原基域可除部分的算术输入。必须同时控制所有相关真实循环伴随，不能把到中间域的范数当作到基域的范数。
