@@ -19,6 +19,8 @@ python scripts/contact_parent_correct_4f20805d.py \
   --select u24t256,u48t256,u48t512 --correct-rule u24t256
 ```
 
+在现有 Actions 直接给出 `--parent-artifact-id <实际ID>` 可代替本地 `--parent-archive`，仍须同时给出官方 ZIP SHA 和仓库内签收文件及其 SHA。后续若从另一实际 Actions 的状态继续，可用 `--continuation-artifact-id` 和 `--continuation-zip-sha` 代替 `--from-state`；`--from-sha` 精确选择已签名的 `states/<SHA>.npz`。这两种输入仅在终端或 CI 恢复和打开大数组。
+
 已获有效软件核验时用 `--backend-receipt` 和 `--backend-sha` 提供其摘要与 SHA。当没有该回执时，入口以同一个已存物理场核对原全节点接触与显式 Cartesian 壳算子的能量及全梯度。该核对没有平衡求解。改变空间时使用独立的参考缓存文件；原 201 列的映射表可共用。
 
 真实延拓读取 `progress.json` 指向的 `states/<SHA>.npz`，分别以 `--from-state`、`--from-sha` 绑定；另选新输出目录。每个检查点携带 SHA、原始身份、原场和当前场在解析源空间的物理 Fourier 幅值，以及正解的系数和手指行程。首次 290 维导入时，原归档只有坐标，无 89 个方向的单独签名，故必须重建原配方并回放能量、六面应变极值、力矩、两指力、上极片及完整投影余力。随后如源坐标换号或旋转，则按已携带的原场及当前物理幅值重新表达，核对不同材料点全部六组位移导数。单纯比较新旧坐标的无穷范数不能说明余力改善。

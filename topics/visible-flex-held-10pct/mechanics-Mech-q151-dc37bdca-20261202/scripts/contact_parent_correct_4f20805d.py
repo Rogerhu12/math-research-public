@@ -6,6 +6,8 @@ from io import BytesIO
 import json
 from pathlib import Path
 import os
+import subprocess
+import sys
 import tempfile
 import time
 from types import SimpleNamespace
@@ -41,6 +43,16 @@ def hbytes(data):
 def same_number(a,b,rtol,atol,label):
     model.check(np.isfinite(a).all() and np.isfinite(b).all() and np.allclose(a,b,rtol=rtol,atol=atol),
                 'Parent physical replay differs: '+label)
+
+
+def recovered_archive(folder,artifact_id,sha256):
+    folder.mkdir(parents=True,exist_ok=True)
+    archive=folder/(str(artifact_id)+'.zip')
+    if not archive.is_file():
+        subprocess.run([sys.executable,str(model.BASE.parent/'scripts'/'resume_a1252693'/'recover_artifacts.py'),
+                        '--out',str(folder),str(artifact_id)],check=True)
+    model.check(model.sha(archive)==sha256,'Recovered Actions artifact digest differs')
+    return archive
 
 
 def read_parent(a):
@@ -202,6 +214,18 @@ def spectrum(shell,contact,ex,x,d,p,row,guard):
 def run(a):
     a.out.mkdir(parents=True,exist_ok=True)
     a.grid_dir.mkdir(parents=True,exist_ok=True)
+    a.reference_cache.parent.mkdir(parents=True,exist_ok=True)
+    if a.parent_artifact_id is not None:
+        a.parent_archive=recovered_archive(a.grid_dir/'held-parent-inputs',a.parent_artifact_id,a.parent_zip_sha)
+    if a.continuation_artifact_id is not None:
+        archive=recovered_archive(a.grid_dir/'held-parent-inputs',a.continuation_artifact_id,a.continuation_zip_sha)
+        name='states/'+a.from_sha+'.npz'
+        with ZipFile(archive) as z:
+            model.check(z.namelist().count(name)==1,'The continuation archive lacks the single requested physical field')
+            payload=z.read(name)
+        model.check(hbytes(payload)==a.from_sha,'Continuation artifact member digest differs')
+        a.from_state=a.grid_dir/'held-parent-inputs'/(a.from_sha+'.npz')
+        a.from_state.write_bytes(payload)
     a.nt=256
     deadline=time.monotonic()+60*a.minutes
     def guard():
@@ -456,11 +480,15 @@ def run(a):
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    for k in ('cache','grid-dir','out','parent-receipt','parent-archive','rules','operator-cache','reference-cache'):
+    for k in ('cache','grid-dir','out','parent-receipt','rules','operator-cache','reference-cache'):
         p.add_argument('--'+k,type=Path,required=True)
+    source=p.add_mutually_exclusive_group(required=True)
+    source.add_argument('--parent-archive',type=Path);source.add_argument('--parent-artifact-id',type=int)
     p.add_argument('--parent-receipt-sha',required=True);p.add_argument('--parent-zip-sha',required=True)
     p.add_argument('--space',choices=('old','rich'),required=True);p.add_argument('--f5-archive',type=Path)
-    p.add_argument('--from-state',type=Path);p.add_argument('--from-sha')
+    continuation=p.add_mutually_exclusive_group()
+    continuation.add_argument('--from-state',type=Path);continuation.add_argument('--continuation-artifact-id',type=int)
+    p.add_argument('--continuation-zip-sha');p.add_argument('--from-sha')
     p.add_argument('--backend-receipt',type=Path);p.add_argument('--backend-sha')
     p.add_argument('--select',help='Comma-separated rule IDs, in actual evaluation order; defaults to the three independent uniform axes')
     p.add_argument('--correct-rule');p.add_argument('--spectrum',action='store_true')
@@ -472,10 +500,16 @@ def main():
     p.add_argument('--minutes',type=float,default=250.);p.add_argument('--tile-rings',type=int,default=2)
     p.add_argument('--kernel-cache-mib',type=float,default=4096.)
     a=p.parse_args()
-    if bool(a.from_state)!=bool(a.from_sha) or bool(a.backend_receipt)!=bool(a.backend_sha) or a.spectrum and not a.correct_rule:
+    if (bool(a.from_state or a.continuation_artifact_id)!=bool(a.from_sha) or
+        bool(a.continuation_artifact_id)!=bool(a.continuation_zip_sha) or bool(a.backend_receipt)!=bool(a.backend_sha) or
+        a.spectrum and not a.correct_rule):
         p.error('A continuation or software receipt requires its matching SHA; a spectrum requires an actual correction rule')
     if not np.isfinite([a.minutes,a.kernel_cache_mib]).all() or a.minutes<=0 or a.kernel_cache_mib<0 or a.tile_rings<1:
         p.error('Invalid time or cache budget')
+    supplied=[a.parent_receipt_sha,a.parent_zip_sha,a.from_sha,a.continuation_zip_sha,a.backend_sha]
+    if (any(x is not None and (len(x)!=64 or any(c not in '0123456789abcdef' for c in x)) for x in supplied) or
+        any(x is not None and x<=0 for x in (a.parent_artifact_id,a.continuation_artifact_id))):
+        p.error('Invalid archive identifier or SHA256')
     if ((a.waist_radial is not None and a.waist_radial<1) or
         (a.waist_angular is not None and (a.waist_angular<256 or a.waist_angular%64)) or
         (a.penalty is not None and (not np.isfinite(a.penalty) or a.penalty<=0))):
