@@ -158,7 +158,10 @@ def read_anchor(a,entry,shared,native0,rules,sig,bands):
         interval=[max(0.,total/(1+e)-part/(1-eold)-tau),max(0.,total/(1-e)-part/(1+eold)+tau)]
         radial.save(seed_proof,dict(contract=sig,**entry['transfer'],M5_same_field_G3_relative=delta,
             added_dimension=D.shape[1]-Dold.shape[1],complete_and_retained_linear_dual_l2=[np.sqrt(total),np.sqrt(part)],
-            added_orthogonal_linear_dual_l2_interval=np.sqrt(interval).tolist(),
+            added_linear_dual_l2_estimate_range=np.sqrt(interval).tolist(),
+            estimate_uses_each_levels_measured_whitening_defect=True,
+            common_metric_restriction_error_bounded_in_whitened_norm=False,
+            estimate_used_for_stationarity_or_acceptance=False,
             free_C_linear_tangent_interior=bool(not fixed and expanded['C_mm']>1e-7),
             retained=retained_values,expanded=expanded,complete_feasible_dimension=D.shape[1],
             raw_extra_dual_inf=float(np.max(abs(g[missing]))),M7_allowed_space_gates_include_new_directions=True))
