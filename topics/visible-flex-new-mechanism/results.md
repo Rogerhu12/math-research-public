@@ -335,3 +335,10 @@
 
 - [Cartesian同g全盘跨过p′=1的强弯](results/R938-a-strongly-bending-whole-material-disk-crosses-a-unit-slope-circle-for-one-fixed-analytic-metric.md)：带明确固定盒majorant的Gauss–Codazzi解、真实直径Cauchy弦、全两法球。原k=2.5/3圆卷虽有盘法管，依闭reach与同材外延测地线严格不可达目标。新的狭椭圆hairpin保整真特征圈、宏差>.695及.24盘法管，真正闭合时仍须同g实现整补盘。
 - [真实非旋转浅盘的完整加权全流与原点球界](results/R938-a-complete-nonrotational-polar-donor-with-the-flow-and-origin-radius-margins-of-the-wide-sphere.md)：V=−.95,τ=.14,P=.37,H1.41，真整盘|κ|<1/.3108、n>.31，N·diag(1,1,.23)(X−.306N)>.0316，连外领|X|<1.496。其有限3502963 Hermite实例须另作二阶误差/实际读数，不能直接继承这些真盘界。
+
+
+## 全物理返回和直接全闭误差算子（2026-12-03）
+
+[全盘硬端九真幅](notes/2026-12-03-wide-sphere-whole-nonrotational-disk-and-nine-physical-bridge-trials.md)和[首平台Darboux桥](notes/the-first-plateau-squared-radius-bridge-and-three-geometry-feasible-stored-alternatives.md)逐项保存真实失败与独立样本；固定盘的有限误差与全桥误差分开，输入改变不计同g精化。
+[单Green与真实伴随](results/one-mirror-Green-solve-measures-the-whole-squared-radius-position-and-removes-the-conformal-kernel.md)在同一正定h上给真正全球q，Gram误恰|e²q−1|；三镜偶扇区去掉l1核，缩放算子等同圆球Lap−2，L²逆范数≤1/2。旧Green结果不转借新h。
+[加权法管的单本征函数条件](results/R938-one-intrinsic-hemisphere-eigenfunction-certifies-the-weighted-normal-tube-after-uniformization.md)用半球首Dirichletφ恢复实际高度和竖法分量，允许径支持小于目标管半径而全加权横截仍正；仅条件定理，尚无新全域数值证书。
