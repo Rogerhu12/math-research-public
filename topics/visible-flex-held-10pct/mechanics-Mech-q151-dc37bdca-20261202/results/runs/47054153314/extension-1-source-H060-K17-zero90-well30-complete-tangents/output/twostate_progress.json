@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "zero90-G3",
+    "zero90-G5",
+    "well30-G3",
+    "well30-G5"
+  ],
+  "latest_stage": "well30-G5",
+  "latest_status": "assembled",
+  "equilibrium_solves": 0
+}
