@@ -13,8 +13,6 @@
 - Banwait 2609.08431v1 的 Theorems A/B 是逐个好分裂素数的归一二阶系数单位判据；第三个分析等价未完全形式化，Lean 的 ClassicalInputs 不能代替算术实例。没有无限研究素数定理。
 - Coates–Liang–Sujatha I/II、Stein–Wuthrich、Chang–Xiao 2611.38422 的已核结果仍为单素比较、增长界或有限素数范围。Chang–Xiao 对另一曲线 $y^2=x^3+39x$、$p<30000$；不替换本题曲线和量词。
 - Kim 2609.15328v2 Theorem 1.1 的 non-CM/残余满像前件不适用；Castella 原广义 Kato 类非零仍是待证输入。源会话已核的普通主猜想、低余秩逆定理不自动补该非零。
-- 新核 Marannino（RMS 13,70,2026）的非 CM/大像条件；Jia（Acta Arith.224,2026）及 Li–Xu（JNT,2026）的变化反圆分角色/固定 $p$ 高层秩增量，均不控制这两条固定曲线的平凡角色通常主部。
-- 新核 Newton–Thorne（JEMS 25,2023）Theorem 5.5(2) 包含 CM 曲线，适用于本题真实 mixed Hom 的另一个问题；其全局有限局部条件与原两条曲线的 Selmer 群必须区分。
 - 新核Tian–Yuan–Zhang (Asian J.Math.21,2017) Th1.4及Stevenhagen (MPCPS172,2022) Th3.1/(16)，只用于R28两个实际反不变端点。
 - 增量已核Bley/BKS、Bullach–Hofer、Bullach–Macías Castillo的已刊有限层输入；Fuchs–Hsu–Rickards–Schindler–Stange (Acta Arith.222,2026) §3.1/Prop3.8提供真实squarefree辅助素族，已用于R26，未代替原无限研究素结论。
 - 在所查范围没有发现覆盖本题的现成完整证明；这不是穷尽文献的断言。指定 RH/Dirichlet GRH 的五项 Lean 结论只按其复零点范围使用，本轮尚未调用。
@@ -45,14 +43,16 @@
 - R25：同一实际辅助q的原binomial Robert矩B1、B2受usual维数控制；真finite determinant、原first jet和全部投影已二审。p∥q+1时两content各恰一层p，第二矩只添独立剩余类约束。
 - R26：约束扩到任意Gaussian辅助。已刊squarefree筛给≫X/log^(3/2)X个split ℓ，其ℓ−1奇部仅含避任有限集的普通素数。若原目标失败，同一整数环两行均有(σ−1)^3W_d=128C f_d(Sℓ)，W_d整；尚未证明这些真三差整原像不可能同时存在。
 
-主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无无穷多个研究素数的见证。**
+- R30：原函数的固定5-torsion迹一标记与留数给D_d/λ=c_d barλ−b_ray，c_d≠0经两prime field完整精确证书。筛族有无限同一ordinary p、同一素位使两原相关同时非零；μ4平均另有更强固定ray公式D_d⁴/λ=c_d⁴(barλ+1)，对每个充分大ordinary p给无穷真实双admissible辅助且所有p上位同时unit。剩余Hall平凡投影、原B1/B2仍未付，不能认作usual成功素数。
+
+主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
 
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
 - 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
-- 20:07 UTC GitHub评论写入403（二级限流），退避后20:26树/提交/fast-forward成功R27，但评论仍403，评论重试再延后至20:45。期间独立核证明/精确算术并保留待交正文。20:23终端仍无可用环境；API规则三blob未变，真实pull回执保留。
+- 20:07 UTC GitHub评论写入403（二级限流），退避后20:26树/提交/fast-forward成功R27，但评论仍403，评论重试再延后至20:45。期间独立核证明/精确算术并保留待交正文。20:45终端重试仍无可用环境；API规则三blob未变，真实pull回执保留。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
@@ -61,6 +61,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 86d4a9ff882a31f7592fbfdc4b1c444bfa5d61fa
+public_api_read_commit: 8fe82c50dcdac7acd0cf79b991753da808ba1fea
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T20:39:36Z
+api_rule_check_utc: 2026-12-03T20:45:34Z

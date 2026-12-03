@@ -61,3 +61,5 @@
 - 2026-12-04 04:34 台北：完成R28，根亲读TYZ Th1.4与Stevenhagen3.1/(16)，独立BigInt从原两点重新插值并算全部四anti twist坐标，核平方因子/全部素因子/二套Rédei算法与所有partition，606项全通过。两actual219 twists全Sha有限，但各在不同χ。R27已远端 b8751f65；评论仍遭403，退避至20:45后补回执，不改issue正文绕过评论限流。
 
 - 2026-12-04 04:39 台北：完成R29。独立核F∩G=F[n]=G[n]、73/137标量惯性排全部n≠2、四个Q-isogeny模型的完备性、双cover的V4分支下降及Q(i)/Q√2两型，后者系数精确回R24四个局部障碍。已刊Bruin–Doerksen Lem2.6/Prop2.8逐项读过；不调用不带Q点的torsor归一化。引用#53已登记属三曲线，新增最小genus3结论。R28已推3b43c5f；评论回执待限流退避后补。
+
+- 2026-12-04 04:45 台北：完成R30。根逐式核simple h marker、原f的residue与Z代数化、固定域trace-one两矩等价、ray-affine式及O(sqrt X)条带计数；37项BigInt certificate独立通过，包含原dyadic和两5轴全部phases及mu4。另核lambda≡−1 mod两d、dyadic primary的精确b=−c：原five-kernel norm使marker poles消掉，gh留数消余项；得到每个大ordinary p的真实双admissible ray两行unit。没有将该mark的非零反推原低矩或Hall平凡部分。20:45终端再试仍无可用环境；R29已推5b6d0e72，评论限流仍按20:45之后补发。
