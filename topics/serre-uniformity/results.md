@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原换标 Cartier 的共同偶余项、第二位消元与固定分歧点留数**：[R1825](results/R1825-original-nonlinear-marked-Cartier-elimination-and-four-branch-residues.md)用真X−P=X^qA^p得到X(V_b−V°)=G_b(X^pA)，G_b次数≤p−1；角窗内第三位仅剩同一偶V°。原O2/O3/O4消真实t_b及e₂后给K₄−bK₃/2+(3−2b²)K₂/4=0，全部由固定H的模p²系数给D_p(b)=b²(b²−1)J_p(b²)，度J≤(p−5)/2。首角另计κ末槽并由原Δ₁消去；权(S/Y)^(2q)/P₀^(q²)保持原点留数且消尽其余活动根，四次Cartier只余四分歧与真标记、五个指定高槽。未证四指定J_p值非零，不另算新独立全局行。
+
 - **全部异常指数的真 CM 椭圆参考与有界相对扩张**：[R1824](results/R1824-original-all-prime-Hilbert-CM-elliptic-reference-and-separating-places.md)对每个变化K在p前构造B_K/H_K，满O_K-CM且二外好；一般域用一个分裂奇素的二次Hecke符号和Hilbert主理想化扭，两个特殊域给显式模型。原λ¹²主理想式使E[p]|G_H与B_K[p]只差阶|gcd(12,p+1)的角色，故相对循环度≤12后线性同构，或度≤6后取真正CM曲线扭。分裂有理素上H位范数≥D/4；原E好且q<p²/4的惰性位在任意后继扩域整迹仍相同。未给变化D或分辨位绝对界。
 
 - **实际 Hecke 平移的固定长度检验与唯一简单候选**：[R1823](results/R1823-original-actual-Hecke-translate-fixed-window-and-simple-candidate.md)在r_M=n、d₊2的所有主/非主支，用R1768长度二除子分离给绝对固定高单项窗。共同根迫真实h*L进入span(L,A_y)；若h*L全局不比例于L而窗内比例则全排，否则窗内三阶子式在非零参数上的gcd只能为1或平方自由一次式，候选在Fp。只读实际h_j=A₁L(hT_j)，不虚算增长的A(hT_j;y)。共同本征L支及真Hecke值保留，旧47/59/83探针不重做。
