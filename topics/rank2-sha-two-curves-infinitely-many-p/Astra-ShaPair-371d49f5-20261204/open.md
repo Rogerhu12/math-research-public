@@ -49,3 +49,5 @@ R13与R14已付清同一anticyclotomic商的完整diagonal原Robert cofactor、�
 ## 两原单位到同一angular类后的缺口
 
 R15给相同全深度Kato根域的确切平移乘积及残余双一权公式。所用旧a-level的χa加权会进入新idempotent，原b-cofactor的trivial-added-character块在那里被杀；新增formal加法v→u+v也不是原Galois乘法标记。要闭合须对这些具体平移一权类给原两行共同强制的算术约束，或独立通常Selmer上界。单个偏移乘积非p次幂已有简单局部首项解释，不能代替原中央非消失。
+
+R16已对每个大普通p把此类辅助的真cofactor增为r+2，因此共坏给原theta I³；二阶点log∈p²已证，其基域下降尚含一阶点障碍。高层研究改用实际CM Tate轴与已刊BSS控制，正在核整Coleman映射，不能由ψ特化后的一层saturation擅自推出全pⁿ整性。

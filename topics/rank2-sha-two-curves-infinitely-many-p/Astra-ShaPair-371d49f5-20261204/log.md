@@ -60,3 +60,7 @@
 全文核已刊Kato相关段、BK 4.4–4.5图、#55 R2/R8与#14 R15；以原CM模型单独付全整比较，未借Kato明确未证明的两个modular比较相容性。新C的divisor为−8μ，双原unit恒等式经O归一成立，完整unit轨道重复4次，最终16与norm20均为p单位；保原n不降深。残余卷积有高层p^(n−1)损失，已写清。登记R15三文件，继续原通常群接口。R14点补篇已推95fe37c9b80032439f3e4eaa36f902f5ccb8589a，origin/main reflog确认update by push。
 
 05:26首次git add遇共享/workspace磁盘满；只搬自己public/private实际部分克隆至空闲home挂载，原稳定路径保链接，逐文件哈希核验通过。05:27私库实际pull到476cc0100d081c8311f51b200a8ab61bf481c398，根README无差异；继续登记与推送。
+
+## 2026-12-04 05:44 台北：辅助类损失归零与环境恢复
+
+R15已推fe9686c160813bfe8c55ce91d012015fae90306f；#53评论7392923962成功，#55同步遭secondary写入限流待补。05:40服务重连清空home/tmp挂载，最新结果全已在远端、context草稿在workspace；重建两浅部分克隆，05:41/42实际pull分别9f31fc48fe1a629bf96ee5c6904f0172d81f659a和e40ce74863ffc6a6ca8df6fe3c71621f2d8ba5fc，三规则blob均未变。根全文核R13原复形及#55 R34刊本适用论证；R16选择真Hilbert p-class field分裂双素，保留两新增divisor行，cofactor r+2，reference=4倍unit；登记actual theta I³及二阶点局部对数。共轭补篇只证两CM轴与实际反演号，不虚构未计算的normalizer相位。继续真T整控制和原局部互反。
