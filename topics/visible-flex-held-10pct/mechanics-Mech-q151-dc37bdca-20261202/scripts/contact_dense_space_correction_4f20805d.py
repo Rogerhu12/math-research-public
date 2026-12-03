@@ -18,6 +18,7 @@ import numpy as np
 from scipy.linalg import eigh
 from contact_phase_source_subspace_stream_4f20805d import Completion,Spectrum,fit_factor,groups,material_check,native_check,relative_operator,save,sha
 from contact_phase_cap_spectrum_4f20805d import audit_cap_phase
+from contact_phase_analytic_source_4f20805d import AnalyticCapSpectrum,audit_source
 from contact_cycle_4f20805d import Experiment
 from contact_waist_4f20805d import Contact
 from contact_readback_4f20805d import audit_level,compare,regions
@@ -389,7 +390,7 @@ def main():
         p,row,x,d,parent=unpack_parent(a,plan,Path(scratch))
         p.stability='all'
         old=FreeShell(a.cache,8,64,6,4,.6,angles=phase_angles(5.),grid_dir=a.grid_dir)
-        geom=Q151Geometry.from_cache(a.cache); sp=Spectrum(geom,components)
+        geom=Q151Geometry.from_cache(a.cache); sp=AnalyticCapSpectrum(geom,components)
         check(old.size==201 and sampler_audit(old)['passed'],'Original F5 basis failed reconstruction')
         cp=Contact(old,p.contact_radial,p.contact_angular,p.radius)
         e,_=old.energy_gradient(x);ce,_,_,m,_=cp.value(x,np.deg2rad(30.),d,p.penalty)
@@ -398,7 +399,9 @@ def main():
         del cp
         gc.collect()
         out=dict(stage='source_replayed',script_sha256=sha(__file__),source_space_driver_sha256=sha(HERE/'contact_phase_source_subspace_stream_4f20805d.py'),
-                 source_artifact=parent,source_index=3,source_row=row,source_x_sha256=rawsha(x),source_d_sha256=rawsha(d),
+                 analytic_candidate_driver_sha256=sha(HERE/'contact_phase_analytic_source_4f20805d.py'),
+                 packed_cap_helper_sha256=sha(HERE/'contact_phase_cap_spectrum_4f20805d.py'),
+                 candidate_name='frozen F5 plus analytic-polar source enrichment',source_artifact=parent,source_index=3,source_row=row,source_x_sha256=rawsha(x),source_d_sha256=rawsha(d),
                  native_parent_replay_J=(e+ce)/1000,native_parent_replay_torque_Nm=m/1000,
                  planned_common_native_angular=a.nt,selected_physics=dict(h=.6,end='free',gap='fixed',radius_mm=10.,
                  penalty_N_mm3=8.,radial_contact=24,angular_contact=768,gtol=2e-5),
@@ -413,7 +416,7 @@ def main():
         compact,area=fit_factor(old,sp);nold=len(old.basis.extra)
         en=Completion(compact[:,:nold],compact[:,nold:],sp,24,plan['relative_tolerance'])
         validation=[material_check(old,en,plan,L,R,b) for b in (False,True)]
-        cap_audit=audit_cap_phase(geom,sp,en,plan,R,relative_operator)
+        cap_audit=audit_source(sp,plan,R)
         level=native_check(old,en,ORD,a.nt//64)
         out.update(stage='space_checked',analytic_cap_crosscheck=cap_audit,
                    all_single_chart_unit_operators_pass=all(w['relative_operator_norm'] is not None and w['relative_operator_norm']<plan['relative_tolerance'] for v in validation for w in v['single_charts']),
@@ -421,10 +424,12 @@ def main():
                    retained_source_count=en.r,source_training=en.train_error)
         save(a.out/'physical_comparison.json',out)
         tol=plan['relative_tolerance']
-        ok=(level['rank_full'] and level['new_normalized_native_to_independent_max']<tol and
+        ok=(all(v['passed'] for v in cap_audit) and level['rank_full'] and level['new_normalized_native_to_independent_max']<tol and
             level['source_unit_span']['relative_operator_norm']<tol and all(v['old_zero_padding_exact'] and
             max(v[k] for k in ('source_71_max_relative','ten_heldout_max_relative','adjoint_max_relative'))<tol and
             v['joint']['relative_operator_norm']<tol for v in validation))
+        out['complete_source_representation_gate']=bool(ok and out['all_single_chart_unit_operators_pass'])
+        save(a.out/'physical_comparison.json',out)
         if not ok:
             out.update(stage='old_solved_richer_space_unresolved',physically_corrected_states=1)
             save(a.out/'physical_comparison.json',out)
