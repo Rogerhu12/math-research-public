@@ -1,0 +1,23 @@
+{
+  "contract": "5c26a1f60891ddf00f2a02b780df563384c8ae08a81e2553d901fa06c741f422",
+  "requested": 1,
+  "states": {
+    "D150_h060_first5_F5": {
+      "result": "points/D150_h060_first5_F5/point_result.json",
+      "result_sha256": "6c489eac6707a2e2dde61ea68c590eeaa856c25d873e29f536362efed3fc3ffc",
+      "source_stationarity_both": true,
+      "field": {
+        "member": "points/D150_h060_first5_F5/states/dc44868f8e17dbc7b96cf283fdbcab77504149ed038a4115c3446affe65cf86e.npz",
+        "x_sha256": "dc44868f8e17dbc7b96cf283fdbcab77504149ed038a4115c3446affe65cf86e",
+        "npz_sha256": "ed1a82527116cc9216852001d13346d5403bb3dbb26c283a07f0f05ebb426de3",
+        "iteration": 8
+      }
+    }
+  },
+  "errors": {},
+  "complete": true,
+  "complete_means_source_stationarity_only": true,
+  "per_point_physical_quadrature_gates_recorded_separately": true,
+  "full_phase_histories_complete": false,
+  "new_phase_density_axis_converged": false
+}

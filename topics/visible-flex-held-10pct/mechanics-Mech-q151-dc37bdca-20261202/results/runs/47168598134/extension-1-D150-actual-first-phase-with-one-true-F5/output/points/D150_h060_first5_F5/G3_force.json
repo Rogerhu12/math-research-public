@@ -1,0 +1,7 @@
+{
+  "member": "points/D150_h060_first5_F5/G3_force.npz",
+  "npz_sha256": "3dba4e6b94207e67c7545697d28a3dbe2d06a68e9218dfeb3ea53747bde05241",
+  "g_payload_sha256": "01481b1c80812195ae8525a62a12b062606e3cfc365d73175b6e8df28f815b57",
+  "x_sha256": "dc44868f8e17dbc7b96cf283fdbcab77504149ed038a4115c3446affe65cf86e",
+  "contract": "305d520d97ae1dd68b90c4d72d218b2dbe63ca08861bdc639b4812597150bbaf"
+}

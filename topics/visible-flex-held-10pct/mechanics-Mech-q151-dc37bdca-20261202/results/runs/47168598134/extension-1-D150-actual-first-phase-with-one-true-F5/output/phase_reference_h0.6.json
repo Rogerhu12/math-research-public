@@ -1,0 +1,71 @@
+{
+  "native_relaxed_stiffness": 0.4497905255126734,
+  "bordered_matrix_value": 0.44979052545812537,
+  "bordered_direct_gap": 5.4548032757395504e-11,
+  "old_stationarity_inf": 8.607383463295185e-11,
+  "prior_metric_min_eigen": 0.9999999983495544,
+  "old_projected_l2": 1.1144507032499453e-10,
+  "roundoff_scale": 2.2514671611961084e-13,
+  "gauge_inf": 2.789487391074985e-13,
+  "actual_direction_sha256": "6a54eb3218e67892cc399a9446b8143d9a253ec6e3801404ef91a6b3cd515238",
+  "single_HVP_border": true,
+  "identified": true,
+  "maximum_entry_whitening_error": 1.7978096789050824e-10,
+  "actual_physical_rule": {
+    "order": 3,
+    "nt": 128,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 16,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 2565,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "0142b97180b1ecfbe26314ed598d76e5c823ddf0ef4bf7e1e4913569c0f8072d",
+        "weights_sha256": "c31a24d396f35a0fa13a472201249d98883b2749d181071e157b0e137ac53023",
+        "q_first": 0.0003599334840320824,
+        "q_last": 1.9161652940499445
+      },
+      "cap": {
+        "panels": 16,
+        "nodes": 48,
+        "edges_sha256": "6034cbe33f1ba3f41ab08ba10547c4bd936e80b637a92085213799d8c026c3db",
+        "q_sha256": "e6bd76e61dfc189a255202b5298f264098afbec1f62317a42baad9e6cffced44",
+        "weights_sha256": "135c08547a942e3b9944f02454e1043495da842193720e8f26edb0942c4a6115",
+        "q_first": 0.0020779369554300747,
+        "q_last": 0.2929220630445699
+      }
+    },
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+  },
+  "complete_source_HVPs": [
+    {
+      "contract": "e928dd601e1dd371a2d63790e2b9e163f6ce79837f5ca560a9b936b91075717c",
+      "source_blocks": 328,
+      "resumed_source_blocks": 0,
+      "vector_sha256": "908392acd5d18f6e0ddf3ef0ab6c61febe805272bd43feca779bbdccd3c28d68",
+      "result_sha256": "465110aabc9021db01ab696b252682610bd0910d6d522bbb2a4870b9a472e4c5",
+      "stored_member": "phase_reference_actions/e928dd601e1dd371a2d63790e2b9e163f6ce79837f5ca560a9b936b91075717c/source_block_328.npz",
+      "stored_npz_sha256": "efef020c02f4e276ac9be1ccc07ae19d4e9843506600878405bdabfeee781c44"
+    },
+    {
+      "contract": "0d450d15a62bd67c5a311ce0002ff11d6503ed8c2762f8acb18a3d8c15e78dd6",
+      "source_blocks": 328,
+      "resumed_source_blocks": 0,
+      "vector_sha256": "6a54eb3218e67892cc399a9446b8143d9a253ec6e3801404ef91a6b3cd515238",
+      "result_sha256": "6f170ac213f76df31f78ff1e349f25606559b29854632d083b28353e0ae9487b",
+      "stored_member": "phase_reference_actions/0d450d15a62bd67c5a311ce0002ff11d6503ed8c2762f8acb18a3d8c15e78dd6/source_block_328.npz",
+      "stored_npz_sha256": "54d72f1b500d11cc9ee438a087dd7918095084cd0ae9546a4a6a0667917381db"
+    }
+  ],
+  "previous_L2_matrix_reassembled": false,
+  "new_natural_columns": 1,
+  "original_algorithm_native_named_fields_evaluated_on_source_G3": true,
+  "actual_relaxed_direction_sha256": "6a54eb3218e67892cc399a9446b8143d9a253ec6e3801404ef91a6b3cd515238",
+  "border_member": "phase_reference_h0.6.npz",
+  "border_sha256": "889fe2bba717f0d07f451adab50d8284f2d77c986ae920cc67f91fa040a8ba18",
+  "complete_reference_sha256": "d0d35fd21c9ef965e6e8fc831f6d23e6f75ff25760f9e1c7c43817110d17858f"
+}
