@@ -1,7 +1,7 @@
 {
   "identity": "One released radial clock, two physical mirror axes and the restored single spindle end",
   "source_script": "scripts/r938_one_new_radial_material_from_two_physical_mirror_axes_and_the_registered_spindle.py",
-  "source_git_blob": "2299f716bdd267ff137c3657f8b8eafac1933248",
+  "source_git_blob": "5c26639851cc9d9ae4600a96f079391a4b608cfa",
   "dependency_blobs": {},
   "parents": {
     "positive": {

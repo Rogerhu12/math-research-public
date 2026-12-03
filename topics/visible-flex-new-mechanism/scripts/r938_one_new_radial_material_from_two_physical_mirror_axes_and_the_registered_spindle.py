@@ -217,7 +217,7 @@ def signed_to_disk(neg,inside,T,peak,H,target,old_outer_time):
 class Axes:
     def __init__(self,target,panels,order,ndirs):
         self.target=target;self.ndirs=ndirs;self.dirs=directions(ndirs)
-        fixed=np.r_[BREAK,np.linspace(0,1,L_BASIS-2),np.linspace(0,1,G_BASIS-2)]
+        fixed=np.r_[BREAK,.055,.945,np.linspace(0,1,L_BASIS-2),np.linspace(0,1,G_BASIS-2)]
         self.grid=Grid(np.r_[np.linspace(0,1,panels+1),fixed],order)
         self.neg=Grid(np.r_[[0,.045,.09,.91,1],np.linspace(0,1,max(12,panels//2)+1)],order)
         self.nb=negative_base(self.neg)
@@ -252,7 +252,8 @@ class Axes:
         z=neg["z"][nn]+gr.int(speed[:,None]*cs)
         refz=neg["refz"][nn]+gr.int(speed*cv)
         safe=np.maximum(p,.07)
-        ell=cv[:,None]/(safe[:,None]*g)
+        g_safe=np.where(abs(g)<1e-7,np.where(g<0,-1e-7,1e-7),g)
+        ell=cv[:,None]/(safe[:,None]*g_safe)
         n=-g*bx[:,None]/speed[:,None]
         refn=-bx/speed;refell=cv/safe
         targetZ=tar["z"]+H-tar["oldH"]
@@ -264,7 +265,7 @@ class Axes:
                 enclosing=.5*DIAM-np.sqrt(radius[I]**2+height[I]**2).max(axis=1),
                 positive_radius=np.min(radius[I],axis=1))
         margins=shared(rad,z,safe,v,gid);negm=shared(neg["rad"],neg["z"],neg["p"],neg["v"],ngid)
-        margins.update(p=p[gid]-.07,shape=LIMIT-np.maximum(np.max(abs(n[gid]),axis=1),np.max(ell[gid],axis=1)),
+        margins.update(p=p[gid]-.07,gain=np.min(g[gid],axis=1)-.04,shape=LIMIT-np.maximum(np.max(abs(n[gid]),axis=1),np.max(abs(ell[gid]),axis=1)),
             reference_shape=LIMIT-np.maximum(abs(refn[gid]),refell[gid]),reference_ball=.5*DIAM-np.hypot(p[gid],refz[gid]))
         negm.update(shape=LIMIT-np.maximum(np.max(abs(neg["n"][ngid]),axis=1),np.max(neg["ell"][ngid],axis=1)),
                     reference_ball=.5*DIAM-np.hypot(neg["p"][ngid],neg["refz"][ngid]),
@@ -359,7 +360,9 @@ def polish_clock(model,par):
                     bounds=[(.13-q,5.-q) for q in old]+[(0,None)],method="highs")
         if not fix.success:return par,dict(status="uncorrected tangent: "+fix.message)
         gs[1:-1,i]+=fix.x[:GI];updated[4+i*GI:4+(i+1)*GI]=gs[1:-1,i];changes.append(float(fix.fun))
-    G=model.BG@gs+model.gain_add;theta=neg["angle"][j]+gr.int(G*bx[:,None])
+    G=model.BG@gs+model.gain_add
+    if np.min(G)<=.04:return par,dict(status="corrected axis gain reaches the prescribed positive floor",tangent_proposed=changes)
+    theta=neg["angle"][j]+gr.int(G*bx[:,None])
     BL=model.BL
     factors=(v,np.sin(theta[:,0]),np.sin(theta[:,1]),np.cos(theta[:,0]),np.cos(theta[:,1]))
     mats=[gr.int(BL*f[:,None]) for f in factors]
