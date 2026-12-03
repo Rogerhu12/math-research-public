@@ -1,0 +1,48 @@
+{
+  "source": "scripts/r938_fit_the_full_broad_hairpin_pulses_with_a_true_flat_ruling_and_one_round_pole.py",
+  "sources": [
+    {
+      "path": "scripts/r938_fit_the_full_broad_hairpin_pulses_with_a_true_flat_ruling_and_one_round_pole.py",
+      "blob": "b0d845dcf838d15102554c01317e41daf9c88842"
+    },
+    {
+      "path": "scripts/r938_the_fixed_broad_hairpin_receiver_and_its_exact_flat_ruling.py",
+      "blob": "498db5aaf5112ce0abf617823e94314f341c3f21"
+    }
+  ],
+  "material_proof_blob": "1b335cd83957ee412fc3eda4dd023fc7297c2378",
+  "phases": [
+    0,
+    0.5,
+    1
+  ],
+  "levels": [
+    {
+      "radial_modes": 5,
+      "modes": 3,
+      "rad_step": 0.075,
+      "angles": 54,
+      "quad": 3,
+      "angle_quad": 2,
+      "iterations": 5,
+      "cart_angles": 384,
+      "cart_rad_step": 0.03,
+      "cart_quad": 5,
+      "held_angles": 193
+    },
+    {
+      "radial_modes": 7,
+      "modes": 6,
+      "rad_step": 0.045,
+      "angles": 82,
+      "quad": 4,
+      "angle_quad": 2,
+      "iterations": 6,
+      "cart_angles": 768,
+      "cart_rad_step": 0.019,
+      "cart_quad": 7,
+      "held_angles": 389
+    }
+  ],
+  "status_scope": "First joint three-phase diagnostic, with the same continuum meridian and same full waist curve at both resolutions. The optimization can fail. Samples do not certify global rank, reach or all phases."
+}
