@@ -1,0 +1,168 @@
+{
+  "case": "H150-h040",
+  "data_ref": "b2ee394d4b8d3db07712161924db1c37bb749e0d",
+  "actual_accepted_forward": [
+    10,
+    8
+  ],
+  "common_observed_angles_deg": [
+    0.0,
+    7.5,
+    15.0,
+    22.5,
+    26.25,
+    30.0,
+    37.5,
+    45.0
+  ],
+  "coarse_only_angles_deg": [
+    18.75,
+    45.46875
+  ],
+  "native_scheme": "Previously accepted native state as predecessor, C>=0. Coarse reaches the first strictly active edge at 45.46875 deg; the final fine 45-deg state is still free in C. No return or angular-step refinement has been read in this packet.",
+  "spatial_rule": {
+    "U_and_torque": 0.01,
+    "other_observables": 0.02,
+    "dual_residual_sqrt_Nmm": 2e-05,
+    "near_zero": "64 machine eps times physical scale; unresolved, no automatic pass"
+  },
+  "primary_gate_counts": {
+    "above_tolerance": 7,
+    "incomplete_or_near_zero": 1,
+    "observables_pass": 0
+  },
+  "relative_columns": "Dimensionless abs(coarse-fine)/abs(fine). Near-zero proportions remain empty.",
+  "source_receipts": [
+    {
+      "level": "P-F24-L12x16",
+      "published_directory": "results/amplitude_c813950b/runs/46962850721/serial-H150-h040-P-F24-L12x16-46962850721",
+      "run_id": 46962850721,
+      "source_commit": "f92840498a5bd4726cc983abe683612c1039e204",
+      "workflow_commit": "c39c60cd3c32c7b40fa3fef3d7b00242b4fe5972",
+      "fingerprint": "1f1ab84c77eb0f2fcaa5aaf33946d9a50689c42b1ddc97b51466af99963015b1",
+      "artifact_id": 15677767251,
+      "github_zip_sha256": "721868f8dd9c82ad0be96263f917cabd54073c938372e35af827aa93f657a2fd",
+      "accepted": 10,
+      "accepted_this_segment": 10,
+      "run_receipt_sha256": "ebcf1f5a9762167228921238b136aa409e57104ef1da4c8ede4ea69b76ca27ff",
+      "seal_sha256": "8eb6f9b498453d0fcef07e73ece1e24b13f907eeaa5ddbeee9e15d119a66961a",
+      "final_scalar_view_sha256": "425b2cc86a495108839fcce9600394a306392c99e494bbdd8a569a32311dcffd",
+      "source_files_sha256": {
+        "H150-h040_P-F24-L12x16_serial_s7.5_1f1ab84c77eb_checkpoint.json": "0117a5fac36da15231a86373ce681778ddca0bbe3c1ae4ad3cb8330894bd532d",
+        "H150-h040_P-F24-L12x16_serial_s7.5_1f1ab84c77eb_forward.json": "37174ee0f97d8f44e2a2803467c51e3ca46eedf001bfaca178ed5ec65adc7784"
+      },
+      "numerical_scripts_sha256": {
+        "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+        "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+        "scripts/amplitude_native_cycle_c813950b.py": "e979fda958a98490efba6d4d0b61f8963b3895662d0610725b341745cd120bb6",
+        "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+        "scripts/amplitude_strict_zero_alias_c813950b.py": "5dccc1367f31f6a8af26ff2594021320717104eebbecabd6aa9ea97a0f1962b1"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "native_axes": {
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477": {
+          "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+          "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+          "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+          "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+          "cap_q": "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+          "cap_wq": "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88"
+        }
+      },
+      "configured_peak_axes": {
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3": {
+          "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+          "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+          "cap_q": "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+        }
+      }
+    },
+    {
+      "level": "P-F24-L24x32",
+      "published_directory": "results/amplitude_c813950b/runs/46962852901/serial-H150-h040-P-F24-L24x32-46962852901",
+      "run_id": 46962852901,
+      "source_commit": "f92840498a5bd4726cc983abe683612c1039e204",
+      "workflow_commit": "46b07527fd790fa9cf7ec4b0b4fa399b9127e985",
+      "fingerprint": "31e363fe403613dc62711b6a9fe46c42ec2ee959ee235800c024e9c06da1f310",
+      "artifact_id": 15678987124,
+      "github_zip_sha256": "19b7080966ed8ce7fea601a7563b7247dd3ab70391cd955f90eed8fd9ee2e047",
+      "accepted": 8,
+      "accepted_this_segment": 8,
+      "run_receipt_sha256": "836497e81014d8039291f2191de1edddf5ef9d1e45c74bfe39d87a4fabe495f9",
+      "seal_sha256": "78a01b25ae413e97e271700d9adbae75156af9e328ff9b5ea4b56f5b6da83b2a",
+      "final_scalar_view_sha256": "91cfc9ca0d17ac0b7fbb1464706af86ff8445f63e18634d748ab63a525674d66",
+      "source_files_sha256": {
+        "H150-h040_P-F24-L24x32_serial_s7.5_31e363fe4036_checkpoint.json": "bae8107fb6ce0f012fc8c6cae84286d12d50305b52e5bc1110d32bf48efe78f5",
+        "H150-h040_P-F24-L24x32_serial_s7.5_31e363fe4036_forward.json": "bac31098b5b20e88f739c969f364e6678245420426a71a56f3d162ab5d633b43"
+      },
+      "numerical_scripts_sha256": {
+        "scripts/run_amplitude.py": "179c8a4c02275576c44d4356d301d581d7138babb0e6b987f4fd5cec00962506",
+        "scripts/amplitude_free_spline.py": "823290e69da04d85319f8d027939eb4cfb7d656f30a33b44837a61e65b825e89",
+        "scripts/amplitude_orientation.py": "0fa1f58029a984ca7b771efbb6a1e37400e783d3c26bfde196a039386f244ec2",
+        "scripts/amplitude_stability.py": "028bb1ff0bc22e0d166c73f9c049ffa7d1c44c6e528bbbe4d82cc9f1bfafd561",
+        "scripts/amplitude_readback.py": "2a33276fcb609e67a6e755447b47a42b07011b2f6132f3060981060f1c5f5956",
+        "scripts/amplitude_native_polish.py": "9d71c178ca32331339b5e76f694840b86f522967c701083efab3df0c79c00911",
+        "scripts/amplitude_native_tangent.py": "0a7f8fa526fdd4909379d47a980944b786963ae6fd185f2e0d7101d604bb1d2c",
+        "scripts/amplitude_native_quadrature.py": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5",
+        "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+        "scripts/koiter.py": "a059669909425aeea84c04817e9f8cad3637bf1c87ed582dca7fe2663a49c1da",
+        "scripts/amplitude_native_cycle_c813950b.py": "e979fda958a98490efba6d4d0b61f8963b3895662d0610725b341745cd120bb6",
+        "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+        "scripts/phase_mechanics.py": "3cb1c1ebdf4b4d379d9861f0e9e528ec1f06f1dab817401e65086f466f3f2418",
+        "scripts/amplitude_strict_zero_alias_c813950b.py": "5dccc1367f31f6a8af26ff2594021320717104eebbecabd6aa9ea97a0f1962b1"
+      },
+      "input_sha256": {
+        "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+        "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+        "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+      },
+      "parameter_sha256": {
+        "amplitude_batch_c813950b.json": "d1c8ab93da5bb4459a33e6c3ca5de60cdb4e5e8cd46a39841dcd05e67e6e9257"
+      },
+      "native_axes": {
+        "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477": {
+          "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+          "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+          "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+          "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+          "cap_q": "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+          "cap_wq": "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88"
+        }
+      },
+      "configured_peak_axes": {
+        "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3": {
+          "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+          "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+          "cap_q": "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+        }
+      }
+    }
+  ],
+  "collector_path": "scripts/amplitude_collect.py",
+  "collector_sha256": "29264587f3320d43e6b9bf23a0b49248c2c2acaf5bf8a9f662dbde972d7b165d",
+  "reference_sha256": "bd5123389889c722ca37694724ac67b42d1f0e711e832304791ebdaadc06b71f",
+  "canonical_scalar_processor": "Python 3 stdlib, canonical KKT/H/readback triad, original NPY inventory hashes and journal predecessor replay. Existing collector generated comparisons on the two frozen canonical forward files with --frame polar_caps --cycle-continuation native_predecessor.",
+  "output_sha256": {
+    "points.csv": "a0f3425da5298097915c9f8ef47872f9e533261a5796069fa21d67af030ffe1d",
+    "adjacent.csv": "d0f52e2f32a4f24b334d44868262c7a94c0f2b3d0efb8e76e25300124ecc3659"
+  },
+  "new_equilibria": 0,
+  "arrays_read": 0,
+  "independent_peak_search": false
+}
