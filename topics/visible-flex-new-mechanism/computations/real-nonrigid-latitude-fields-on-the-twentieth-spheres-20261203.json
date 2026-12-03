@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_fit_full_nonrigid_physical_latitudes_to_the_same_fixed_sphere_metric.py",
-  "source_git_blob": "9ba944c0cc11b6ee8ba6e036b548ad1a9b1effcf",
+  "source_git_blob": "0e2c17e1bf89f17bc7b53b570c756d92bb44dee3",
   "dependency_blobs": {
     "scripts/r938_recover_an_actual_closed_material_sphere_from_the_squared_radius_on_the_plateau_shoulder_and_shallow_disk.py": "c980a5683cb2f564cc6ba370ca95572239f29d96",
     "computations/true-plateau-shoulder-disk-squared-radius-Darboux-bridge-20261203.json": "6652348c5a38b532011900b4a0dfc2e95567b295",
@@ -223,5 +223,5 @@
     ],
     "restoration_metric_allowance": 0.065
   },
-  "scope": "New globally defined additive Cartesian positions, with frozen reference, original angular labels, the archived 0 and 1/4 actual geometries, and the noncongruent single swept waist patch. Five-grid cone generation is separated from nonlinear acceptance and a new material evaluation. All geometric reads are finite. Both new pole disks are explicit complete curved isometries of the original fixed flat cap reference. Their analytic radius scales and physical principal axes are preserved. The discarded positive polar jet is checked directly in the stored scalar Bernstein and constant Green pole coefficients. Geometry restoration permits a reported finite increase in metric error when no initial measured receiver passes its guards."
+  "scope": "New globally defined additive Cartesian positions, with frozen reference, original angular labels, the archived 0 and 1/4 actual geometries, and the noncongruent single swept waist patch. Five-grid cone generation is separated from nonlinear acceptance and a new material evaluation. All geometric reads are finite. Both new pole disks are explicit complete curved isometries of the original fixed flat cap reference. Their analytic radius scales and physical principal axes are preserved. The discarded positive polar jet is checked directly in the stored scalar Bernstein and constant Green pole coefficients. Geometry restoration permits a reported finite increase in metric error when no initial measured receiver passes its guards. The true fixed meridian is screened by directed decimal arithmetic for |K| and the signed waist Codazzi bound with D≥2H from the two actual poles. A verified violation stops before every new surface fit."
 }
