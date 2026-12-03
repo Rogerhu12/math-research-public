@@ -33,11 +33,15 @@ def run(a):
           and method['stationarity']==2.e-5 and method['adjacent_relative_to_fine']==.02,
           'Unexpected source rule or physical acceptance')
     registered=start['kind'] in ('registered-angular-peak','registered-radial-peak')
+    loader='contact_source_path_measured_space_4f20805d.py'
     if registered:
-        from contact_source_path_measured_space_4f20805d import native_archive,endpoint
+        if plan.get('registered_high_angular_terminal',False):
+            from contact_source_higher_angular_terminal_4f20805d import endpoint,native_archive,operator_sources
+            loader='contact_source_higher_angular_terminal_4f20805d.py'
+        else:
+            from contact_source_path_measured_space_4f20805d import endpoint,native_archive,operator_sources
         check(digest(endpoint.__code__.co_filename)==plan['source_loader_sha256'],'Different measured chart loader')
         native,nx,nd,native_id=native_archive(plan['native_registration'],a.grid_dir/'parent-archives')
-        from contact_source_path_measured_space_4f20805d import operator_sources
         helper_audit,helper_match=operator_sources(plan['producer_operator_files'],start['source_sha'])
     else:
         native,nx,nd,native_id=native_fields(plan,a.grid_dir/'parent-archives')
@@ -96,7 +100,7 @@ def run(a):
             return ob
         sh12=make(12);ex12=Experiment(sh12,None,p)
         if signed_terminal:
-            check(p.end=='free' and target['K'] in (16,20,24) and target['M'] in (8,12,16,20,24)
+            check(p.end=='free' and target['K'] in (16,20,24) and target['M'] in (8,12,16,20,24,28)
                   and v['physics']['geometry']==orig['source_fields_sha256'],'Wrong signed held chart or material surface')
             if not registered:
                 check(p.h==.6 and p.gap=='fixed' and target['M']==8,'Wrong historical terminal schema')
@@ -218,7 +222,7 @@ def run(a):
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
                     path_implementation_sha256={name:digest(Path(__file__).parent/name) for name in (
-                      Path(__file__).name,'contact_source_path_measured_space_4f20805d.py','contact_source_path_measured_reads_4f20805d.py',
+                      Path(__file__).name,loader,'contact_source_path_measured_reads_4f20805d.py',
                       'contact_source_path_material_fields_4f20805d.py','contact_source_path_history_4f20805d.py',
                       'contact_source_face_axes_4f20805d.py','contact_source_path_select_4f20805d.py','contact_source_predict_correct_4f20805d.py',
                       'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
