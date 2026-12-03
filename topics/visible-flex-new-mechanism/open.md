@@ -95,3 +95,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 47083452041的五个真有限步已将同定义ordered phase .42373降至.13353；几何尚差κD/10=1.13306、有限正常弦比.09799、support负，D下读3.08737逼近宏上限。继续同0a81真实闭态补完整公共g/厚度/真实D上包，0旧拟合。新有限法图整环相容是备用等价方程，不把局部解视作整球。
 
 891有向系数与原7105节点档的六组因果分解已触发；只凭诊断不能把sample强迫替换进定向比较。
+
+
+原wide真周期Cauchy现已严格到全部t*=5882007452315891/18014398509481984，见[全肩证明](results/R938-the-original-broadened-waist-has-an-exact-periodic-development-through-the-entire-returned-negative-shoulder.md)。删去‘精确解只到.3150’作为当前缺口；全肩真实嵌入、真六jet向新外帽传播、混合reach及整球共同g仍开放。旧有限6fd6证书各有其适用对象。
