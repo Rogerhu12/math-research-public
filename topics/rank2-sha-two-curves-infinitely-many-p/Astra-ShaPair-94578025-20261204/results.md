@@ -23,3 +23,5 @@
 - **R7（已证明，中间结果）**：[两个原惰素块的四维共同余核](results/R7-original-pair-of-inert-blocks-with-four-dimensional-cokernel.md)。原权四 CM 临界值的已刊不等式给两二次切锥无共同直线；两原 p² 块的联合模 p 余核准确为四维，保留删去补行的秩变化。原 signed 中央位置落在其联合像内，不能把这些位置的高除性直接当成余核障碍。
 
 - **R8（已证明，中间结果）**：[原局部整单位的真实 mixed 读数](results/R8-integral-mixed-readouts-of-the-original-local-units.md)。在完整原整局部格上构造带准确特征的Tsuji零截面算子，原有限Kummer线再给一层p，含J≥p。因而四个匹配位置的原raw系数有至少s_d层，通常无限时整条数字交换置换均有p⁴整除。未把这些单格当成联合余核投影。
+
+- **R9（已证明，中间结果）**：[固定Gaussian差分方程与共同惰素分母](results/R9-fixed-gaussian-equations-with-joint-inert-divisors.md)。原二次读数为零等价于真实角差分理想平方中的解析像；多个固定独立角的全prime-power共同因子lcm为O(n^(1+1/r))。一个固定标量方程在全部联合满阶惰素保留此等价，并把共同gcd上界付给同一个全局formal解；分裂素成本及无穷非消失另待处理。

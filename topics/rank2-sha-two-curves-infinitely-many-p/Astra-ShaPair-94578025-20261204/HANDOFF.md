@@ -48,48 +48,44 @@
 
 - R8：Tsuji零截面整PD算子在原全局部格上给真实mixed系数的s_d层下界，包含J≥p；通常无限时整个digit-swap置换p⁴整除。整列余核仍须另算。
 
+- R9：多个固定角的共同prime-power除子lcm为O(n^(1+1/r))；一个固定方程在原联合满阶惰素保留二次读数零的解析等价，同一全局解支付该惰素尾界。未断言分裂素尾界或代数性。
+
 ## 规则与实际同步
 
-公开最近实际 pull 并核规则差异：`245458c`；R1已推 `85aa7f55453e6f7e362e413a6aa0f6f5bf67f6da`，R2已推 `e3ebe50d7d3aacc498934329d923a27ab40d7ee3`；私库恢复后实际 pull：`b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已检查读取到的根与题面差异。
+初期规则核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`；后续实际同步记录如下。
 
 已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
 
-首次私库 partial clone、公库 checkout 因工作盘空间不足失败；已迁至 `/tmp/sha-pair-94578025/`，完成两个真实 pull。工作路径仍可由本次 workspace 的 public/private 符号链接访问。未删改其他会话工作，未强推；令牌仅临时命令环境，不入文件。
+两库为部分克隆，执行环境及 /tmp 多次重置后均已恢复；当前自己的实副本在本会 workspace 的 repos/，public/private及旧/tmp路径是别名。未改他人工作或强推，令牌仅临时命令环境。
 
 每篇完整结论单独 commit/push，发表前 pull/rebase，非快进循环重试；源目录只读。`HANDOFF.md` 不超过 10 KB，单 Markdown 不超过 100 KB。未完成论证只放 notes/open，不登记为已证明。
 
-2026-12-04 01:15 台北附近执行环境整体重置，原本地 clone 与未推R1丢失；初始化已推 `37dd8d5d35`。已重建两个部分克隆并从代理保留文本恢复R1；公开实际pull成功。未将 clone/API读点冒充pull。
-
-规则差异核验后的实际 pull 主线提交：`c5ebca2e0ea3143d8ad3bf9d46097877ce023b3f`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`e4eccc5e7e8f20ae7320b7d74a58f170dee4999a`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`a4a1d71377eef0eca41625bc6282360b0e96c2e3`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`d587dcd5e29c6ae7e23f6e10da51ce76ded795cf`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`125fb008a725f78de485bd3f8bbaf79b5d0b5ae1`（根与题面无变化）。
-
-本次 /tmp 重置后恢复公库并实际 pull 至 `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`，根及题面 blobs 未变。R5已推 `d39a284f56df3a5dc8235ce15777b64bd3c3601b`。本会副本现置 `/workspace/scratch/6d8caf25fa59/repos/`，旧路径为别名；未推草稿恢复至本会研究缓存。
+重置恢复后公开实际 pull `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`，根及题面 blobs 未变；未将 clone/API 读点冒充 pull。
 
 新会 #53/#55 的 HANDOFF 和当前全部评论已读；#53普通完整阶乘/精确整数范数/薄集与共同指标、#55 mixed Hom/新共同Heegner场与半属迹直接引用，避免重复。本会继续惰素完整块、原高位算子、固定共同800读数，以及旧D=−959原属类。
 
-规则差异核验后的实际 pull 主线提交：`c3f10dd9501e5a38ca62141ad7ba69e13891b2de`（根与题面无变化）。
-
 私库恢复后的实际 pull：`436d75ae0a15b673f0d2b719f3cd98c675052461`；根 README blob 仍为上述 f91824ac，无规则差异。R5补充已推 `b87706ba068cce792ccde0f8485a7eb3c6d47367`。
-
-规则差异核验后的实际 pull 主线提交：`7ef53f3c31cd8e32d3088e5d6887278508d3b53d`（根与题面无变化）。
 
 R6 已推 `5e8a78d7e93670e383f4ee1b19c6824a890ee9cf`。
 
-规则差异核验后的实际 pull 主线提交：`9a25c4a4a7c1b073a80665521d22eb419ea6004f`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`2fc5e6ba35e6feba06c05d72aa8c01b5269530eb`（根与题面无变化）。
-
 R7 已推 `3cc759cb66deb82b7755b439be40eb9a643c164f`（一次非快进后立即 rebase 重推成功）。
-
-规则差异核验后的实际 pull 主线提交：`a428de05b66e9a16a7830851dbd3d1ba7dd62517`（根与题面无变化）。
 
 R6全部中央权补充已推 `67a92808283d890a7ef6901c9df5434c4577f841`。
 
-规则差异核验后的实际 pull 主线提交：`07894cf64141a955a8db23e6a5da308dab0592b8`（根与题面无变化）。
+后续实际公开 pull 均已比较上述根与题面 blob、无变化，提交依次为：
+
+- `c5ebca2e0ea3143d8ad3bf9d46097877ce023b3f`
+- `e4eccc5e7e8f20ae7320b7d74a58f170dee4999a`
+- `a4a1d71377eef0eca41625bc6282360b0e96c2e3`
+- `d587dcd5e29c6ae7e23f6e10da51ce76ded795cf`
+- `125fb008a725f78de485bd3f8bbaf79b5d0b5ae1`
+- `c3f10dd9501e5a38ca62141ad7ba69e13891b2de`
+- `7ef53f3c31cd8e32d3088e5d6887278508d3b53d`
+- `9a25c4a4a7c1b073a80665521d22eb419ea6004f`
+- `2fc5e6ba35e6feba06c05d72aa8c01b5269530eb`
+- `a428de05b66e9a16a7830851dbd3d1ba7dd62517`
+- `07894cf64141a955a8db23e6a5da308dab0592b8`
+
+R8 已推 `b868deddf922dbe0987f2ebc0407aecb46b11f9b`。
+
+规则差异核验后的实际 pull 主线提交：`dccef54a0e3fa6a53b20a526d3ecd8374b0af999`（根与题面无变化）。
