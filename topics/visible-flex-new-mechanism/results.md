@@ -323,3 +323,9 @@
 - [Darboux二jet凸全厚约束、C²全球重建及右真盘校正](results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md)：E=det(I−Hess_g w)−K_g(2w−|dw|²)，全S²分布平坦连接、正支持径投影与全偏距单覆盖；经典公式据原文，新增本课题的全厚/硬端恢复。固定g的可行E→0序列仍欠。
 - [四个实际orbit尾与两个有符号加速度LP](notes/2026-12-03-wide-waist-orbit-tail-four-position-and-two-acceleration-return.md)：run47143350341四新提案全失败；signed LP只是放松有限门，因原权w=w′=0须w″≥0而不具simplex轨道。当前实体仍73947af3。
 - [两个真实浅盘摆位的全物理桥](notes/two-genuine-shallow-polar-placements-and-their-full-material-radial-bridges.md)：run47141500731只新解一个盘，两个完整实桥曲率/共同度量均失败，源、父输入、二层位置、实际时间/ZIP身份已锁。
+
+
+## 小残差到实际全闭位置的有效恢复（2026-12-03）
+
+[统一化恢复完整厚材料球](results/effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md)把平方半径式化成同材料h=(g−dR²)/R²上的K_h=1−(R/s)^4E。Klainerman–Szeftel的全近圆统一化加球面Poisson估计只用sup(E)，就控制q,dq；实际X=Rω的g_X=g+(e^{2q}−1)(g−dR²)，其真形算子和全管由同样误差控制。真供体内领6,-8,3延拓保整块到末rim，强C²逼近处理合法拼接，弱C¹,¹极限与精确C²要求分开。未找到所需固定g可行序列，不报完成。
+[平台肩首个两层真实发展](notes/two-independent-plateau-waist-shoulders-in-their-own-original-material-labels.md)正式记录47144130590：Gram下降至8.486e−8但二导跨网最大.0335，非线性残差亦不单调；有限读数不作真连续证书。
