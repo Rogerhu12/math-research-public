@@ -55,3 +55,5 @@
 - 2026-12-04 03:53 台北：完成R25及原标记补篇，根与global分别核已刊Bley4.2/4.3、BKS(24)/5.14/7.5、Bullach–Macías Castillo2.3、Bullach–Hofer2.3(c)；另亲核Ohshita3.9/5.6的literal N=1。保留去∞行、q类损失、modp jet的饱和与injective延拓；独立重算全部wrap恒等式及精确一层估价上界。继续全部Gaussian辅助与squarefree筛族，不把二矩零误作p²整除。
 
 - 2026-12-04 03:58 台北：完成R26，根亲核FHRS已刊记录及作者§3.1/Prop3.8，squarefree条件和AP两互素条件均逐项支付。全部Gaussian辅助的e行抵消、16C二阶迹零primitive与8倍加法Hilbert90分别核清；合为同一H中的128C三差整性，只是原目标失败的必要后果。终端再试仍无可用环境；私库main接口到4518d4bb940b96a67492075679910de72ef2d70d，根blob未变，真实pull时间保留。
+
+- 2026-12-04 04:26 台北：完成R27，根用独立BigInt有理数/Q√D脚本复算20项：插值、exact division、disc、原曲线投影、torsion translate、anti点及trace。四函数divisor逐项相加核为2z；给完整一般式和具体原pair，不消掉转移余项。GitHub二级限流后已暂停约19分钟，恢复时仅根串行写入；终端仍不可用，API规则与真实pull分开记录。

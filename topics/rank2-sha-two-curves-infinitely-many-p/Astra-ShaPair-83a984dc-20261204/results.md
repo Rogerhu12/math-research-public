@@ -105,3 +105,7 @@
 ## R26 — all Gaussian auxiliaries and simultaneous integral third differences
 
 [Full proof](results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md). The R25 determinant works for every Gaussian auxiliary ideal, whether or not it splits in the study-prime division field: the possible loss of an auxiliary class-group generator cancels its divisor row. A published squarefree shifted-form sieve supplies many split auxiliary primes ell for which ell−1=2^a M, a≤3, and M is squarefree with ordinary prime factors outside any prescribed finite set. If the original infinitude assertion fails, the two genuine Robert values simultaneously satisfy (sigma−1)^3 W_d=128 C f_d(S_ell) with W_d integral in the same marked field, on this entire sifted family. This is a necessary consequence; its impossibility has not been proved.
+
+## R27 — an actual quadratic transfer of an original mixed symbol
+
+[Proof](results/R27-an-actual-quadratic-transfer-of-an-original-mixed-symbol.md). Cubic interpolation on the R24 genus-two curve produces a specified quadratic point with traces −2P and −2Q. Four explicit functions give 2z(U,V)=0 upstairs and the integral original relation 4z(P,Q)=−2Tr z(U+P,V+Q). The two anti-invariant points are explicitly fixed, including signs; an independent 20-assertion BigInt certificate checks all coordinates, factors and traces. The transferred mixed symbol remains an actual correction, not a proved zero or an original Sha bound.
