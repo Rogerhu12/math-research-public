@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 14:52 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 15:34 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -51,6 +51,8 @@
 
 在旧有限入口上，完整覆盖 560 径跨的状态虽有两端三迹误差 $<2.38\times10^{-13}$，独立桥 Gauss 峰仍为 $1.39091$、径权 RMS $.458824$。第五次真正改变七个开放经向窗和四个完整正盘边值后，四步都接受；Gauss 峰/RMS 降为 $1.34828/.426642$，$j=1,2,3,4$ 占径权平方误差约 87%。新正盘 MA 峰 $2.20\times10^{-5}$，而桥的有号均值缺陷功反升到 $.219522$，两路空间发展位置差 $.65042$、极点散布 $.37729$，整尾未闭。旧 129 模入口已有同标 $\ell$ 真误差严格下界 $.0064779$，不能固定该接口做趋零结论。现在四次延长领的 96 个真时间格均已认证，在 $t_*+.028$ 取得新的 1025 项原材料单边角系数；$\ell,m,n$ 三个多项式对真形的全周误差分别小于 $9.540079\times10^{-7}$、$4.261498\times10^{-8}$、$6.752212\times10^{-9}$，同口 256 个原标的空间六 jet 亦有真区间。同一1025项还已有整圈原u一阶界 $(.001069277,5.459729\times10^{-5},1.049411\times10^{-5})$ 和二阶界 $(1.10480646,.065278201,.015290507)$。这些是真端输入预算，其点值或导数误差不等于整桥解或全局闭合误差。[局部真口](results/R938-the-local-original-material-certificate-for-the-released-J12-rim.md) · [两阶真导](results/R938-two-certified-original-material-derivatives-of-the-same-J12-bridge-inlet.md)三项核销标准仍需在同一闭族取得。[$129$ 模真差](https://github.com/Rogerhu12/math-research-public/actions/runs/47105559764) · [整桥第五次真实分频/改形](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md) · [新 1025 项同标真口](https://github.com/Rogerhu12/math-research-public/actions/runs/47108500588)
 
+**同一宽球新取第二角峰后，实体仍停在原位。** 在固定 `73947af3` 的 21 个径站加读 768 个角，读得 $\max |\kappa|=3.55760247$，共同单钟及全相读数仍为 $.04430259,.09200796$。七个工作 LP 都有解；选两个方向、各五个真实非线性步长，零步接受。没有把新读到的峰或工作空间的下降当作新同度量解。[全部工作方向与实步](notes/R938-the-second-angular-peak-and-seven-working-directions-on-the-same-wide-sphere.md)
+
 ## 两种不要求从旋转参考连续变到新初态的整体机制
 
 **静态极限。** 固定同一标记环面、含宏幅见证的真带、材料圆作用 $P_h$（$h\in\mathbb R/\mathbb Z$），使其在带上给出所需相移。设存在嵌入 $X_n$，在统一材料图和刚体规范下有 $C^2$ 收敛子列（例如统一 $C^{2,\alpha}$ 界），最小切向奇异值统一正。要求真带和至少一个全程随刚体搬运的标记开盘保留，宏幅及 $\operatorname{reach}(X_n)-0.1D_n$ 有统一正余量，其中 $D_n=\operatorname{diam}X_n(M)$。若各 $g_n=X_n^*e$ 精确保持 $P_{1/n}$，则对任意 $h$ 取 $k_n/n\to h$，由 $P_{k_n/n}^*g_n=g_n$ 得 $P_h^*g=g$，$g=X^*e$。近似版也成立：若 $(1-\varepsilon_n)g_n\le P_{1/n}^*g_n\le(1+\varepsilon_n)g_n$ 且 $n\varepsilon_n\to0$，迭代至多 $n$ 次的两边因子均趋于一。对于单个载体，精确保持一个固定无理相位已因稠密性给出全部相位等距。小的一步误差自身不能保证这一结论。
@@ -91,3 +93,9 @@
 **第 4 张非旋转正盘的厚度已经核销到一个具体实际参数。** 对第八次的正相位盘 \(V=.145,\tau=.29\)（按归档二进制定值），run 47128856828、job 144332686608 证明每个 \(s,u\) 的全盘及全部 \(|d|\le.30P\) 的有向法纤维单射。512×80 个真实边界格覆盖两变量，\(\phi_u>.5165115\)，固定方位的径向偏移导数 \(>.8421127\)。任一共同刚体下保留此管，同似变换按实际 \(P\) 改变管宽。盘内连续等距和这张真盘自身的正常管均已有，所缺的是与同一宏观腰之间完整桥的真实度量、全空间位置和跨片正常管；这三项不能借另一实体的读数。[真实整盘法管回执](results/R938-the-true-fourth-expanding-positive-polar-disk-and-its-complete-signed-normal-strip.md)
 
 **第九次直接形成同一个世界位置场，已定位独立的摆位缺口。** 复用三个既有极盘并新发展三张 \(V<0\) 盘，六盘各两种固定弧长。每组实际读 3072 个摆位，12 组均未通过联合必要门。24 个已存单一世界位置场的有限曲率峰最小为 23.7111，已读有序法弦商的最佳值为 .0422896，相位不变共同相对 Gram 的方向性必要下读最小仍为 .878254。连续尺度、长度、中心与所有摆位并未被穷尽。新目标是在同一空间姿态上找到可嵌入、可容纳于宏观直径上限的真实桥，然后在其余可动形状上同时落实共同度量与全正常管。单靠候选的腰和非旋转极盘，尚不能确立全时同 \(g\) 的非全等运动；若用同像圆作用滑动，仍需真实的刚体运输开盘或其他分离整像的机制。J12 有限谐波腰没有已证的开圆弧平台，另一种明确具有平台的转角质量腰可以提供该标记条件，两腰的实体必须分别闭合。[完整第九次实返](notes/six-whole-polar-donors-and-twenty-four-world-position-bridges-at-both-true-rims.md) · [单一世界位置的二端注册](results/whole-polar-placement-and-a-single-world-position-bridge-matching-the-two-registered-rim-jets.md)
+
+**第十次已把“找得到真实摆位”和“该桥的度量与厚度合格”分开。** 六个原盘同时释放尺度、长度、中心、相位、刚体偏航和设计直径，12 次选择都找到采样严格正余量。首轮 36 次位置求值发生同一整数负幂异常。只复用原 12 组姿态后，36 张新工作图经向采样均正，六座桥各在两层保存完整物理六导。细层 $\max|\kappa|$ 在 271.70 至 1708.07 之间，相位共同度量的方向必要下读均 $>.988$，原点支撑全部在某处为负。这个实返已经解决了原先两种固定长度未检出有限可行摆位的问题；继续拟合这六个插值种子不足以证明题目的厚度或共同度量。[十二个摆位与首轮故障](notes/twelve-positive-world-placements-of-six-complete-polar-donors-and-the-missing-physical-fields.md) · [零重搜索恢复的所有实体](notes/the-six-recovered-polar-placements-have-positive-angular-charts-and-fail-the-physical-curvature-and-metric-tests.md)
+
+**同一真实 J12 肩可以和整个真实非旋转正盘一起闭合。** 对精确浅盘 $V=-19/20,\tau=7/50$，第 I、II 个布置分别取 $(P,z_{\rm pole})=(2/3,5/4),(.37,1.41)$。各自保留原腰、直到 $t_*+.028$ 的双肩、完整小盘及两边二阶迹，有 $C^2$ 嵌入的整个球面、$D<2.94$ 和原腰材料四分之一相移下界 $>.93$。布置 II 还可使整个闭球面的真实原点支撑 $X\cdot\nu>.30$；该构造留下完整自由桥的双侧主曲率界。前述性质没有预设这张球上的角平移是等距。[两个完整静态闭球](results/a-genuine-embedded-sphere-joining-the-full-J12-shoulder-to-a-shallow-positive-polar-disk.md) · [布置 II 的整球严格支撑](results/the-free-spherical-bridge-can-preserve-the-strict-origin-support-on-the-entire-J12-sphere.md)
+
+**第三个构造把相同 J12 真肩与整张更浅的真盘放在同一张厚球面上。** 新盘取 $P=1/50, V=-999999/1000000,\tau=7/50,z_{\rm pole}=67/50$。在完整保留区以外用可控水平截面停成竖柱，内缩凸集和正盘真实法向支撑决定上帽，恢复两端开领的平滑给同一整个静态球面 $D<2.98$、$X\cdot\nu>.30$、$|\kappa_i|<1/.30$、$\operatorname{reach}\ge.30$。其腰的同一个标记弦给 $>.93>.3D$。因此对这条路径，**保持真实两端、闭合与厚度之间的相容性已证**。产生整个闭球上与腰相移一致的连续内在等距作用，或给同一 $g$ 的另一宏观连续变形，是剩余主要实质问题。单纯把上述静态面重标号仍保持其整像。若在新凸帽中额外保留一条完整真实旋转纬带，并实现全局圆作用，则前述刚体运输开盘的微小标记构造可给 $\delta_{\rm E}>0$；此条件独立于是否解出整球共同度量。[同一实体的全法管与严格直径](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)
