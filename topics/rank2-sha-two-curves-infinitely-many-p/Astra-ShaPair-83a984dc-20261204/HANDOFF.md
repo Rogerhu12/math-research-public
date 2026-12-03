@@ -31,7 +31,7 @@
 
 ## 已证结果与当前缺口
 
-本会新结果索引见 results.md；当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
+本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。这不直接控制任一原 Sha。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
 
 ## 同步与环境
 
@@ -41,5 +41,5 @@
 - 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前工作副本 /tmp/rank2-shapair-83a984dc/{public,private}。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: e3ebe50d7d3aacc498934329d923a27ab40d7ee3
-public_pull_utc: 2026-12-03T17:25:48.318298+00:00
+public_read_commit: 7ddcb0865b760e6e4ecd3c5764c492978582641d
+public_pull_utc: 2026-12-03T17:32:24.441254+00:00
