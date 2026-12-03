@@ -427,3 +427,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R65：两原 first-tame Robert 单位格与指定 ordinary 角色
 
 原 j=1 是真实 finite-tame 单位格中的一条指定角色线；两 usual 无限时这两线的全局指数各至少 p³。已证平均上界与许多其他 primitive 角色不排除 j=1 同时落在例外集，仍须保留指定角色的全球约束。
+
+
+### R66：同一固定 coherent 上同调上的两原中央矩阵项
+
+原 κ 两行已落在同一有限维固定 coherent 空间及两个固定 covectors，但 A_p 乘子来自实际相对 Frobenius 且随 p 变。其 Hasse moving 零处 Kummer 惯性随 p 增长，不能把同一 rank-one map gauge 成固定开集上的可逆 absolute Frobenius。

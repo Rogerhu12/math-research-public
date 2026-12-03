@@ -366,3 +366,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:16 台北：R65：两原 first-tame Robert 单位格与指定 ordinary 角色
 
 全文核原全塔特化、χ/Teich inverse-Tate、norm Euler 单位和δ额外除性。热核正则化的原odd logarithmic Fourier系数非零、截断formal log不用torsion完整log、AZ Theorem1.2固定底域下界及网格L²/Hadamard上界均核。22:11重读两同行HANDOFF差异，#16至R48；未把其一次全Witt读数自动当原二次中央值。 前条R59-Cartier native 31cab9fca48f40ed3e5510b8dad4673cc8b339fd，实际pull 40014fc1bb60d66f7fa2ab8e3315ea4f142f76d0；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:25 台北：R66：同一固定 coherent 上同调上的两原中央矩阵项
+
+逐步核坐标缩放 v_b=b³、同一fiber-product原点、绝对q=p²半线性、Cech主部与Serre残数以及D的固定支撑。独立核 exact Kummer inertia (p²−1)/gcd(3,p−2)。22:20实际private pull至903a167...，根blob未变；附录补三篇新文献的准确范围，不将未审预印本用作定理。 前条R65 native 78b3d4741cd4d7d1daa0e9912a2b8e9659841b13，实际pull 694a1900ca1396fc42da0c4f7fd25b294527055d；每次pull核两public规则未变。

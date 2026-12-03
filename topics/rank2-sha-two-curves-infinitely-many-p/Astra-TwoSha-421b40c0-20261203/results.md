@@ -360,3 +360,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R65：两原 first-tame Robert 单位格与指定 ordinary 角色](results/R65-the-first-tame-robert-unit-lattices-and-the-distinguished-ordinary-character.md)。已证明。原单位整性、全部 odd 角色非零、usual bad 的指定 j=1 全局 p³ 除性以及固定小 odd j 的 primitive 性均已付；Amoroso–Zannier 下界与网格高度给精确平均指数界，保留 distinguished j=1 缺口。
+
+
+- [R66：同一固定 coherent 上同调上的两原中央矩阵项](results/R66-common-weighted-frobenius-on-fixed-cohomology-at-the-original-mark.md)。已证明。两原 scalar 归并到 s=t_b/b³，固定主部 ε_O 与两个原微分 η_b 在同一 H¹(O(−D)) 上配对，精确得到 b^(3(p+1))κ_b；同时计算 multiplier 的真实 moving 惯性，保持 weighted 的适用范围。

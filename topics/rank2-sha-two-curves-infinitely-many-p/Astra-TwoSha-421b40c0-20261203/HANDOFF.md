@@ -4,7 +4,7 @@
 
 固定 E137、E219，证明无穷多个 p 处至少一条的通常 Sha[p∞] 有限；随后对同一条证明几乎所有 p 的 Sha[p]=0 和整个 Sha 有限。**主目标未完成，持续进行中。** 所有已列结论均为中间结果；完整证明及提交见 results.md，未付接口见 GAPS.md。
 
-协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定两库来源。21:42再查同前缀仍仅三issue；读两同行最新HANDOFF差异及新评论，#16至R47、#17至R31。#16侧重原Robert/Kummer及混合高度，#17侧重原通常整比较与Taylor模板。本会话做原theta、全marked CM盘、固定Gaussian输入和真实全球边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。
+协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定两库来源。21:42再查同前缀仍仅三issue；22:11读同行HANDOFF差异，22:16读新评论，#16至R49、#17至R31。#16侧重原Robert/Kummer及混合高度，#17侧重原通常整比较与Taylor模板。本会话做原theta、全marked CM盘、固定Gaussian输入和真实全球边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。
 
 ## 首件工作：文献现状
 
@@ -17,6 +17,8 @@
 - RH/GRH的特定CM theta读回稿不覆盖原Gaussian中央角，未采用。TomasOrtega/RH指定a6ac91a…若使用仍须核Lean主定理及公理。
 - 新核Halberstam–Richert下界线性筛/B–V、Cohen §4.1、Baker–Wüstholz、Stewart刊本Th1.1、Di Vizio7.1.1、Bost–Chambert-Loir §§3/6、Tang §3.1和6.2.2、Pilloni Prop3.1/Th3.2/Prop4.3/6.2及Katz Serre–Tate2.1。固定角供给、复超越、算术大小与真Hida框分别保留其准确范围。
 
+- 新核Calonge 2611.09192的H5/H6、Agboola 2026的D/E前提，以及Adachi–Katagiri–Shii 2609.35626高度差公式；均未补原无限非零。完整范围见notes/LITERATURE-20261203-leading-term-addendum.md。
+
 ## 已证接口和当前前沿
 
 R1–R32的固定横向输入、原类群商、饱和范围、真实theta来源、整角坐标、全marked Hecke迹和原native分布见results.md，未证明目标。核心记号：M=p+1，T=tU，X=T/B，F为R23原theta；
@@ -26,6 +28,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
 | 结果 | 已付内容 |
 |---|---|
+| R66 | 同一固定X、V=H¹(O(−D))、原主部ε和两固定η_b；实际weighted Frob²的两矩阵项精确给b^(3(p+1))κ_b。moving Hasse处Kummer惯性显式，未冒充固定absolute motive |
 | R33/R37/R40 | 原signed整元逐权为原中央平方；全marked盘、完整moving迹=M I*、W(0)=−I*和δ²可解性准确保留。usual无限使参考非零时v_p R_(jM)≥2(1+v_pj) |
 | R38/R51/R57 | 原全even壳log跨层独立；同一relative divisor有两原E的非挠椭圆商，2处K(4)/K(8)与flat sign已核，但测试微分不同 |
 | R39/R41/R42 | 真权二测试、crossed p-new微分和geometric Cartan相对lift已付；smooth核及原端点差异仍保留 |
@@ -50,7 +53,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：694a1900ca1396fc42da0c4f7fd25b294527055d；private pull：5864bc4c0bda5259df50d20282af464d9a43160f（21:42）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于22:42。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：e3286147ebc1d317709a713900c5bd3a3ed2c42e；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
