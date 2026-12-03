@@ -59,3 +59,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 同一射线的二阶矩与指定射线类
 
 [R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 用原 usual p-parity 与有限 CT 的配对因子给四个方向，控制一、二素 squarefree 导数，再从原单位直接比较重复二项式权的局部读数。其实际二阶矩的阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0；明确 x_ℓ=[𝔟/(m)] 的 p 主部同样给原群指数。因而无穷素数问题可针对这个指定射线理想，不能只找任意非平凡 ray class。失败迫两个连续 norm-one 差分，并迫 R 的根在所有 ℓ 处同步同余；尚未证明这个更强的实际可除性在任意避除有限素集后必有例外。
+
+[R1092](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md) 表明两条实际单位及其明确整数、射线理想字面共轭，证书只须一个；全部允许奇约数上的原类严格兼容，无需保留 ℓ+1 的完整 p 部分。可固定 K_m 让辅助 ℓ 变化，但 Hilbert–90 和的指定理想 𝔟_ℓ 仍随 ℓ 变化，尚未比较到固定可控素理想。

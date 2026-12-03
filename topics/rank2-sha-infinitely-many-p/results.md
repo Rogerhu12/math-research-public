@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1092（已证明）**：[全部允许奇约数上的一个原单位与一个射线理想](results/R1092-one-physical-unit-and-ray-ideal-work-compatibly-at-every-divisor-of-the-inert-degree.md)。完整纤维与整数群环分拆给 K_(ℓ,m) mod d=K_(ℓ,d)，不要求 d 与 m/d 互素；单位开根用未分歧与全分歧比较，故可截去部分 p 次幂。两坐标 A、U、Y、R、𝔟 及射线类逐项字面共轭，所有证书只需一个。可以固定 K_m 改变 ℓ；指定类的横向非零仍待证明。
+
 - **R1091（已证明）**：[同一射线的二阶二项式矩与指定射线理想类](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md)。原 raw J_λ c_λ 在精度 p^B 有阶 p^b>1 即给 p^(B−⌈b/2⌉)Ш[p∞]=0；先用 parity/CT 的四个方向杀一、二素 squarefree 类，再在真实单位上作 repeated-weight finite–singular 比较。全 m 的两个矩为幂恰是 A∈(σ−1)²V；明确的 x_ℓ=[𝔟/(m)]∈Cl_ℓ(Q(i)(E[m]))[m] 的 p 部分阶 p^a 给同一指数界。其非零素支撑无界仍待证明。
 
 - **R1090（已证明）**：[一个真实复合除点类与两个明确的基域代数整数](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md)。在一次选定的 m|ℓ+1 上取完整除点纤维及一个整 D_m，逐素投影恰为原一素导数，无外来 Euler 因子；非零分量给整个 usual Ш 的指数，亦包括分裂研究素数。两单位的幂阶精确等于 norm-one 增广商的阶，再由显式 Hilbert–90 和降到 Q(i)(E[m]) 的两个整数 R_(ℓ,t) 读取；其理想是指定 capitulation 理想的 m 次幂。尚未证明阶的素支撑无界。
