@@ -230,9 +230,16 @@ def main():
         for i,priority in enumerate(opt['joint_priorities']):
             fields=gates.maps(donor,y,mu,groups,disks)
             raw,t,u,station,rows=joint.core_rows(groups,fields,disks,gates,m,donor,y,mu,opt,v)
-            delta,info=joint.finite_shape_step(raw,t,u,station,rows,clock,c,mu,y,v,opt,priority)
-            row=dict(priority=priority,linear=info,trials=[],previous=v)
+            row=dict(priority=priority,trials=[],previous=v)
             doc['coupled'].append(row);save()
+            def checkpoint(x,epigraph,info0):
+                dx,dm,dc=np.split(x,[donor.n,donor.n+gates.n])
+                row['primary_direction']=old.record(out/f'primary-three-block-direction-{i}.npz',
+                    absolute_spatial=y,absolute_step=donor.increment(dx),collar_parent=mu,collar_step=dm,
+                    clock_parent=c,clock_step=dc,centered_cartesian=dx,epigraph=epigraph)
+                row['primary_linear']=dict(info0);save()
+            delta,info=joint.finite_shape_step(raw,t,u,station,rows,clock,c,mu,y,v,opt,priority,checkpoint)
+            row['linear']=info;save()
             if delta is None:continue
             dx,dm,dc=delta;dy=donor.increment(dx)
             row['actual_direction']=old.record(out/f'new-three-block-direction-{i}.npz',absolute_spatial=y,absolute_step=dy,
