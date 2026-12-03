@@ -65,7 +65,7 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 
 - **R1291–96。** 原完整证明与限定见[索引](results/INDEX-after-R874.md)：1291一次初截圈修正，6jet/三world矩、reach≥.317、初g差<1.87e−5；比较场终Gram>1.8非共同g。1292同G rule双负肩真q SE3/小相位整法管；1293十波包络内整闭同g、reach>.30/δE>0，但位移<2.2e−6。1294正窗有限缩标对<2.015、±.317整法管/双正肩；1295固定内标条带[-π/4,1]真q/±.30；1296固定整正肩越外标、真q/±.316、距²≤2.8²−8τ。1292/94/95/96完整横返及宏幅皆未付，1295/96仍小τ。
 
-<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull 382fea4020e8ef30be164b8381fc7491075cad72
+<!--run165-closed-laurent-sections-->165 [original full budget](notes/run165-closed-laurent-sections-46708577809.json) actual dual-README pull 183544c11049fdbb47ec8a93f1b80f925c627ebf
 
 - **最新发布。** 220–225实际main/全件核齐；223 RET116直接净29530B，224 RET99/128合69368B；225真46732652907七普通提交，84/94/142直接合95180B，末R1300 a579e927…20:14:12。各批不重计；220–225全job log待metadata整读。
 
