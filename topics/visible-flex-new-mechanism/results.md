@@ -82,3 +82,6 @@
 
 
 - **已证明**：[极限后重插真平腰柱而全局reach不下降](results/a-flat-waist-of-vanishing-width-can-be-reinserted-after-the-limit-without-decreasing-reach.md)：保柱二jet即可C²拼接，全部有序法球直接继承、D至多加2ε，精确circle/新刚盘保留；不再要求整阶可行列有统一正宽buffer。
+
+
+- **已证明**：[R938 同真腰同g的无q除法双质量场及强残差](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)：C/Y守恒、真实物料标号重建与EC±EY/(p²q)；初零曲率相容与后续Jordan限制明确。
