@@ -5,7 +5,7 @@
   "stage": "progress",
   "at_utc": "2026-12-03T05:44:05.708315+00:00",
   "status": "running",
-  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "root_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
   "hashes": {
     "H150-h020_P-F24-L12x16_serial_s7.5_c5dcbc19b6ad_checkpoint.json": "ac44724d4c4a5603d2495cebbcc292a192c3850197bcdf903240ef52ff3c0fda",
     "H150-h020_P-F24-L12x16_serial_s7.5_c5dcbc19b6ad_forward.json": "22742015f548198710b4c2488ab082b15f603983f4df779737a768375f46db63",
@@ -26,5 +26,7 @@
     "progress.json",
     "serial_native_accepted_small.json",
     "verified_parent_archive_46962842766.json"
-  ]
+  ],
+  "root_rules_changed": true,
+  "previous_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328"
 }
