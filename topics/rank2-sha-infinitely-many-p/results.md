@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1087（已证明）**：[weight-p Bloch–Kato 群的全部 Smith 因子](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)。逐 p^n 的有限 Poitou–Tate 对偶保留全局 H²，给该有限群的每个不变因子；非单位因子个数等于原 usual Sel_p 维数。恰两个因子即付原 Ш[p∞]=0，允许临界值估值大于2。SV 的 dual exponential 非单位 Euler 因子与原 primitive 整导数分开处理；BK 局部维数直接证明。未证明无穷 p 上生成元数恰2，也不把高阶因子当原 Ш。
+
 - **R1086（已证明）**：[全部惰性素数上的共同中央平方根首位](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md)。完整重标度周期与任意有限 Hecke 滤子给所有权重的首位生成式；Waldspurger 平方比迫使其二次多项式为同一个平方乘 j²。原真实两共振在全部充分大 p≡3 mod4 不相消，v(H)=2 ⇔ v(R_(p+1))=1 ⇔ v(R_(2p+2))=1，失败则 v(H)≥4。全部无进位高权读数同源；Greenberg 只给最终非零，频率仍欠。
 
 - **R1085（已证明）**：[同一有限扩张上可除 Ш 的逐层精确范数像](results/R1085-divisible-norm-images-at-every-depth-on-an-elementary-splitting-plane.md)。对 $[U:K]=p^a$，以 $H=\ker(\operatorname{res}|D_K)$ 精确给出所有 $p^n$ 层的 $\operatorname{cor}$ 像。指定 $p^2$ 平面若限制核被 $p$ 杀死，则旧可除 $p$ 类的基域范数为零、$p^2$ 类的范数像为 $H$；新的可除 $p$ 类若有非零基域范数，则某真实循环伴随的 Ш 余秩至少为 $p-1$。尚未构造此新类。

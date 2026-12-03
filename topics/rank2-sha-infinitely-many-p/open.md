@@ -174,3 +174,7 @@ stationary mixed inverse现覆盖nonuniform blocks，但cap subspace仍与该nor
 
 [R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md) 已把 E137 的两共振条件合为全部充分大惰性素数上的 $v_p(R_{p+1})=1$，并排除真实行估值3。对任意 $X$ 找到满足该式的 $p>X$ 仍未证明。无进位的 $j$ 若 $p
 mid j$，$R_{j(p+1)}$ 恰一位整除与原 $R_{p+1}$ 等价，不能靠增添权重提高成功机会。固定导子复中央值最终非零只排除数本身为零；不得替代其变素数整除频率。
+
+### R1087 后的生成元条件（2026-12-04）
+
+[R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md) 允许用 $B_p=H_f^1(\mathbf Q(i),(\mathbf Q_{p^2}/\mathbf Z_{p^2})(\psi^p))$ 的生成元数代替单个临界值的最小估值：$\dim_{\mathbf F_{p^2}}B_p/pB_p=2$ 等价原 $\Sha(E_{137}/\mathbf Q)[p^\infty]=0$。这比只求原群有限强；未证明在无穷素数成立。后续可尝试非标量 Fitting 理想或原 weight-one 分支的逐层余秩，不能把 weight-p 高阶 Smith 因子直接视作原 usual 群的高阶因子。

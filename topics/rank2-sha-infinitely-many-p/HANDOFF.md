@@ -19,6 +19,7 @@
 
 ## 本次新结论
 
+- [R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)：weight-p 的有限 Bloch–Kato 群逐个 Smith 因子等于真实临界矩阵，生成元数恰为原 usual Sel_p 的维数。仅两个生成元就给原 Ш[p∞]=0，不要求临界值估值恰2。较高 Smith 因子没有转移为原 Ш 的结构；无穷素数上的两生成元上界仍欠。局部论证已绕开 Dee arXiv 版维数错字，直接用 BK 正合列证明。
 - [R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md)：全部充分大惰性 p 的真实行满足 v(H)=2 当且仅当 v(R_(p+1))=1，且不取估值3。所有无进位高权平方根的归一化首位平方均为同一个平方乘 j²，故多权不能作独立试验。Greenberg 的固定导子定理给这些中央值最终非零，但不控制所需 p 估值；无穷素数仍未证。
 - [R1085](results/R1085-divisible-norm-images-at-every-depth-on-an-elementary-splitting-plane.md)：同一扩张中旧可除 Ш 的所有有限层范数像完全确定。指定小平面上的原类须到 p² 阶才可能给非零基域范数；若 p 阶可除新类能给非零范数，必有循环伴随至少 p−1 维的新可除余秩。没有构造该源，故未减少无穷素数缺口。
 
@@ -31,7 +32,7 @@
 两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：e4eccc5e7e8f20ae7320b7d74a58f170dee4999a；真实 pull：2026-12-03 17:39:31 UTC。
+公开已读：df686075fdc173207f4e6d3afc0e96f481d85746；真实 pull：2026-12-03 17:41:37 UTC。
 私库已读：37c6df8f3f909b40ac6f199c01333cdb103a9187；真实 pull：2026-12-03 17:22:13 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
