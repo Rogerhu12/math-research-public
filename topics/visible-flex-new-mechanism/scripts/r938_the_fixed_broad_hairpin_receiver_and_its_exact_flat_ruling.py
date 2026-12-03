@@ -137,12 +137,12 @@ class Radial:
         def rhs(t,y):
             x=np.array([t]);v,vp=prof(x)
             return np.r_[-v[0],vp[0]*self.columns(x)[0][0]]
-        dim=2*n+2
+        dim=4*n+2
         self.ode=solve_ivp(rhs,(0,END),np.r_[R,np.zeros(dim)],method='DOP853',rtol=5e-12,
                             atol=1e-14,max_step=.002,dense_output=True)
         if not self.ode.success:raise ValueError('Radial quadrature')
         self.Pleft=self.ode.sol(LEFT)[1:]
-        self.Pleft[0]=0.;self.Pleft[-1]=0.
+        self.Pleft[0]=0.;self.Pleft[1+2*n:]=0.
 
     @staticmethod
     def bump(s,a,b):
@@ -179,7 +179,14 @@ class Radial:
 
     def columns(self,s):
         b,d=self.after_left(s);a,da=self.bump(s,RIGHT,RIGHT+.08)
-        return b-a[:,None]*self.final,d-da[:,None]*self.final
+        b=b-a[:,None]*self.final;d=d-da[:,None]*self.final
+        l,dl=self.bump(s,.32,.40)
+        q=l/self.left_den-a/self.right_den;dq=dl/self.left_den-da/self.right_den
+        lm=self.left_mom[1:-1]
+        # Extra columns keep the entire non-Fourier waist movable, with no undifferentiated
+        # waist contribution in the ruling angle or its two angular derivatives.
+        return (np.column_stack((b[:,:-1],b[:,1:-1]-q[:,None]*lm,b[:,-1])),
+                np.column_stack((d[:,:-1],d[:,1:-1]-dq[:,None]*lm,d[:,-1])))
 
     def fields(self,s):
         s=np.asarray(s);v,vp=prof(s);arch=self.ode.sol(s)
