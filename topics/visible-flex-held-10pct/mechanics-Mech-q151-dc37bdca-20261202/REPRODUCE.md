@@ -798,3 +798,15 @@ H010/5°先只在K41/F15生成真实源父，用于分辨相位载体误差；�
 零幅整弧由node scripts/amplitude_zero_arc_4f20805d.mjs仅读原四切线小输出、检内部三角极值生成，不能替代轨迹实际进入/退出平台。原F5/解析帽的两场接收由node scripts/contact_F5_201_290_30deg_returned_4f20805d.mjs生成，保留其源积分/细读失败，不作为主F15物理父。
 
 本批将REPORT原11.4与11.6完整移入notes/AMPLITUDE_ACCEPTANCE_HISTORY_0745_4f20805d.md，保留原段SHA；前十节及c813950b的11.7原文不变。SOURCE_MANIFEST继续由同一CI发布者只追加本会话固定回执。执行器尚不可用，云端只读根README哈希核对不记作成功git pull。
+
+### 11.35 第二十三计算批：真实手持峰的源校正与相邻相位空间（4f20805d）
+
+[本批完整参数](parameters/extension_jobs_4f20805d_batch23.json)请求三个实际续算：返程120°、去程90°的源校正，以及H010/K41的F7.5→F3.75。
+
+contact_F15_physical_peak_correct入口只读取第27次运行实得的两场、完整627维源梯度与能量向量。原source检查已经显著失败；通过原源门的状态会被入口拒绝重求。物理控制、kp128、K12/M8/F15、接触48×1536保持不变；起点G5×512不再重积分，随后实际松弛并作原621方向谱、独立源径向/角向余力和逐面读场。相邻空间、罚参数和加载路径仍是各自的未完成轴。
+
+返120°作业的附加contact_held_physical_readback_received只取已完三组（h.2弹性同步、h.6固定自由、h.6固定同步）实际档案；两独立读网、原生到细读分别按每面max(abs(min),abs(max))与全域张压归约后再比，保留原六符号和区域诊断。零分母留绝对量，不制造通过。它不重新积分，副步骤失败也不挡主要物理校正。
+
+amplitude_phase_spacing_successor专门读取真实angular_space.json及其NPZ，保持K41、h.1、5°材料控制、原48环和G3/G5，从7.5°载体零嵌至3.75°。它不是把原branch_levels读者冒用于另一格式。已有同规则真F5竞争者的能量与可行性直接复用，不重算；本轴仍不宣称相邻K已过。
+
+另合入两个尚未触发物理任务的省算部件。amplitude_source_field_bank按相同几何/材料环/位移基分组，一份源几何块同时读取多个真实场；完整数组只进NPZ工件，Git仅保小物量与身份。fold_source_inner_relax先用原源梯度在固定幅截面作预条件松弛，最终仍须原完整H/Schur/稳定性与两侧根；当前K33运行不改。代码准备不记成物理运行或收敛结果。[源块组说明](notes/AMPLITUDE_SOURCE_FIELD_BANK_4f20805d.md) · [可选快松弛范围](notes/FOLD_INNER_PRE_RELAX_4f20805d.md)
