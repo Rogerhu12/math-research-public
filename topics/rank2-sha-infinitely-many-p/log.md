@@ -47,3 +47,6 @@
 - 2026-12-03 21:54:34 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1120，直接从Nesterenko原publisher landing点击有效英文PDF读Th1（旧hash重定向未当读完）；手核E6′(i)、dτ/dZ及C的准确尺度。isogeny两投影在fine cover内点étale保代数formal parameter；L最高C^e项与微分杀常数排每个正次系数全代数，periodic rational cusp contradiction闭合。多中心Th2.8算术假设保留；Gaussian差分和balanced CRT不在排除范围，继续实际净容量。
 
 - 2026-12-03 21:58:21 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根与usual独立全审R1121：TC_F深块→实际两层M满商，Sah杀inflation H¹/H²，p处满tame Δ杀unram Frobenius而使Z全层strict；ℓ底inertia由原unit-residue测试排、ambiguous prime杀Frob。全局z1 cup b−η cup u的局部式、extra radical cyclotomic-isotype分离、commutator保持两Artin测试及精确p深度均付。平方Frob的实skew增量与h−1×h矩阵det每变量次数≤2给所有h，不偷假u有c奇偶。根直接读R1082指定central-twist(8)(9)及终段、R1093(10)，确认density-one和liminf量词；旧Heisenberg是D4/Kato，非本原Hall类群。精度一J双向证书已付但跨p成功未付。
+
+
+- 2026-12-03 22:15:17 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全审R1122并由cm独审整数后三节。原z_H→nonaveraged θ在任意O-free rank的injectivity、JLK cofactor先于rank特化、complex conjugation strict dual均核；旧uniform R1082(3)实际是所有大惰p h<p。Kato原15.10/15.12.1/15.16.1与标准Robert函数、Betti+非零仅作char0比较；再次直接读BKO Appendix B.1–B.3、ThA.6与证明，全部GL2-type good nonordinary范围不含正文(rt)。Y_eta[π]的actual dual inverse-different框、ℓ Frobenius kernel、Φ=[i](s−s⁻¹)真正积分Q同构和PS Cor6一般symmetric pairing逐项通过。另独立核T²L⊂pL的strict格及负估价特征值反证；原upper轨余一格经实际θ两端和c对偶精确付为1−ε，未把Φ的非单位系数当unit。HANDOFF/open至R1121逐字原位归档并保全部读点/旧open链。主固定曲线目标仍未完成，继续。

@@ -4,35 +4,33 @@
 
 ## 目标与完整记录
 
-固定 E/Q 的 rank≥2，须对无穷不同 p 证明整个通常 Sha[p∞] 有限。固定有限族可；有限样本、变曲线、条件非零、只读可除商都不算完成。
+固定 E/Q 的 rank≥2，须对无穷不同 p 证明整个通常 Sha[p∞] 有限。固定有限族可；变曲线、有限样本、条件非零、只读可除商均不完成。
 
-[至R1117完整交接](HANDOFF-before-R1118-20261204.md)逐字保留全部此前结果、来源、运行恢复和README读点；其中链接接续接手记录及R1095、R1104、R1112归档。[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给完整原始门与最新证明。归档不代复核，不重做已登记结论。
+[至R1121完整交接](HANDOFF-before-R1122-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
 
 ## 当前真正前沿
 
-1. **原通常群的精确读取。** R1089原一射线非零等价whole usual有限；R1102所有两点筛射线由同一个a_p控制，R1103有限时v(a_p)=e_p+log_p|Sha_Q[p∞]|。R1104全部n/B阶谱恢复whole usual的可除余秩与有限成对块。R1105–R1106同一full-m两单位给相容标量理想与带符号严格adelic点，未成固定有理来源。仍需无穷p的一射线非零。
-2. **新增真实相对点格。** R1118在R1082已证解析秩一的原degree-p环类域族，把原权一z_H放进饱和忠实Mordell–Weil格M₀=O·P。精确 Oz_H=π^{d_eta}M₀，d_eta=e′_eta+length_O whole Sha′_eta（实际对偶忠实因子）。未假设基域Sha有限。非归一化迹与ℓ局部H²各贡献一π而抵消；不同理想格用同一分式格同构运输，不偷除指数。真D模p非零 iff d=0，真J模p非零 iff d≤1；后一条件由R1091直接使原E137/Q整个Sha[p∞]=0，split/inert皆可。已证p无界，但d有限不等于无穷p上d≤1。惰p与原division Hall单位指数s有min(d,p−1)=min(s,p−1)，尚未把解析族与R1093额外Artin测试强行相交。
-3. **原Hall单位的横向输入。** R1110原scalar-line小高度及I^ab下界给每大惰p真非幂；R1111保同一指定小H_m角色，不能合并成fullω。R1112半维筛给无穷双惰p,ℓ，p∥ℓ+1，真Hall高度o(p)及许多全阶Δ长ray，尚不指定ω。R1116原未Hall fullψ首局部值在1−O(1/p)原lines非零，但所有odd Hall coset首导特征0为零。R1117同一Hall的B、C=(A^σ−(1+p)B)/p²共2(p−1)个转移在Qbar上线性独立，真D/J亦保；未给可用精度内估值界。R1119已付相同F的反射下界：n−r≤min(b,p−1)，n=max(0,p−1−s)，b为TC_F最大块；r全在真实upper坐标，全upper零迫Cl(F)_χ p-rank≥(p−1)/2。R1121已三方核完Heisenberg/Cheb：每个大惰p的原辅助族有正密度s=h−1、T²C_F=0。于是h≥2时p−h−1≤r≤p−h，h=1时r=p−1；密度一p有r≥(7/8−o)p，子序列r/p→1。whole Sha[p∞]=0 iff某原J模p非零（成功时正密度），仍欠无穷p的h≤2。正在审与原解析秩一忠实点格的真正接合，不用概率交集。
-4. **原方向及全局固定函数。** R1100普通惰Hecke总和0；R1101原packet非恒，R1107精确Gaussian四元数壳读数，R1108真同源环运输原角非零，R1109固定r=11塔新支但旧迹仍是原κ乘单位。均未付原角相关。专职全局代理仍保conductor800原J_F137/J_F219：R1113固定Gaussian双逆的普通盘整性等价全部原共振角色/低根二重零，生成且非Wieferich才只剩指定中心；R1114全准许branch μ=0，R1115每wild深度每小球测度独立、modp超越及所有divided derivative μ=0，指定中心总质量仍可抵消。full-tame CRT容量精确degree0；R1120已排同一Euler primitive搬第二Gaussian中心的算术性：任意积分常数仍有正次系数超越。继续balanced CRT或真正多角差分的净增益，不能改原参数或忽略局部主要项。
-5. **旧分支继续保留。** E389任意p^m原反向轴与完整整点格、范数已R1096–R1097；变簇通常WC核未给原baseDiv源。D4/proper、原纯轴、全部旧open见当前open及逐字归档，不换标当原分量。
+1. **固定基域whole usual的精确读取。** R1089原权一κ非零恰whole usual有限；R1102同一个紧交替形式a_p给所有两点筛射线读数。R1103有限时v(a_p)=e_p+log_p|Sha_Q[p∞]|；R1104全部n/B阶谱恢复整个群。R1105–R1106两条真实full-m单位给相容标量理想及带符号strict adelic点，但坐标比为原两点椭圆log比、超越，未成固定代数来源。跨p非零仍欠。
+2. **同一原辅助族已完全接入忠实点格。** R1118给Oz_H=π^{d_eta}M₀及d_eta=e′_eta+length whole faithful Sha；原θ的π与ℓ局部H²的π抵消。R1121的固定Heisenberg域在每个大惰p的原正密度族给T²C_F=0、TC_F=k^{h−1}、s=h−1。R1122已证明**同一族**所有忠实ψ137η解析秩一，d_eta=h−1，Y_eta=k^{h−1}，e′_eta=1−ε，整个Sha(B∨/I)[p∞]=k^d、Sha(B₀∨/Q)[p∞]=(Z/p)^d；d=dim_Fp Sha(E137/Q)[p]，h=2+d−ε，ε∈{0,1}。原旧统一界给所有充分大惰p h<p，非仅density-one。B₀是实际degree-p非Galois子域的trace kernel；[i](s−s⁻¹)给真正Q-symmetric对偶同构。基域可除部分仍可贡献d；这些变簇有限群不完成主目标。
+3. **原单位的长upper轨与末端。** R1119在同一完整角色给n−r≤min(b,p−1)，n=max(0,p−1−s)，r全部落在真实upper坐标C=(A^σ−(1+p)B)/p²。R1122在实际global/local两端同时付θ的π、用c对应dual，进一步精确r=p−h−1+ε；density-one p有r≥(7/8−o)p，子序列r/p→1。whole基域Sha[p∞]=0 iff某条原J模p非零，成功时辅助正密度；仍须无穷p的h≤2，或允许非零有限基域群的原κ特征0证书。R1117两个物理log坐标的所有转移Qbar独立，不能代有限精度估值界。
+4. **真正横向与原方向。** R1110–R1112已有小高度、指定增长H_m、无穷双惰p/ℓ的真Hall非p幂及多长full阶角色；尚未隔离完整指定ω的末端。R1116未Hall fullψ首局部值在1−O(1/p)原lines非零，但所有odd Hall coset首导特征0零。R1100惰Hecke总和0、R1101包非恒、R1107真实Gaussian四元数壳、R1108真同源运输角、R1109固定11塔新角色均保留；原入射全平均与旧基域迹未由它们闭合。
+5. **专职全局线保持原conductor800两函数。** R1113固定Gaussian双逆的整个ordinary盘整性须全部原共振角色低根二重零；joint生成且非Wieferich才只剩指定中心。R1114–R1115已付全准许μ=0、全部wild深度每小球独立、modp超越和divided derivative μ=0，指定中心总质量仍可抵消。R1120同一Euler primitive在每个第二Gaussian中心必有正次系数超越，不封Gaussian差分逆。full-tame实际CRT仍净degree0；继续实际非齐次主要项覆盖及原CM节点关系，不凭自由短syzygy冒充允许分母的覆盖。
+6. **旧open不撤销。** E389全p^m整点格与真实反向轴已R1096–R1097，变簇WC核未成固定base Div源。E137 proper、D4/两圈、纯轴、K=−7及全部原同域norm/cap问题见open逐字归档，禁止移换target field或不同角色。
 
-## 最新完成入口
+## 最新证明与复核
 
-- [R1121：真实原相对类群的最小长度可由固定Heisenberg域达到](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)。底strict/relaxed、全部地方及惰平方Frob矩阵已根与usual双审；不限制h小，不推出原目标完成。
-- [R1120：原Euler原函数的第二CM中心超越障碍](results/R1120-the-original-euler-primitives-lose-arithmeticity-at-every-second-gaussian-center.md)。Nesterenko Th1原页和真实period scale已核；不把差分逆与Euler逆混同。已推29679f4df57ba7f1dd694ebad974f793deae8a00。
-- [R1119：原完整角色upper轨的反射损失界](results/R1119-relative-class-ramification-bounds-the-actual-upper-hall-unit-loss.md)。norm/transfer和ℓ底单位整除杀全部ambiguous ideals；TC_F共轭块限strict Kummer kernel。尚无小s跨p输入。已推115a731b96bad7f246e8e35b0cf1b5eaca710cec。
-- [R1118：原忠实Hall类的精确相对点格指数](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)。根核JLK Def3.5/Lem3.7非归一化迹及Th5.2/Cor5.3角色系数范围、Zhang ThA全部通常群、实际对偶different运输、R1091 B=b=1；新缺口是无穷p上d≤1。已推9751d0b49ad70d09bd6bdbadfc86529a5baf35eb。
-- [R1117：两个物理整log坐标的代数线性独立](results/R1117-both-original-hall-unit-logarithmic-coordinates-are-linearly-independent-over-algebraic-numbers.md)，已推bb10d589d6839bdf670fe23e56c1ba483a6a4042；只用units⊗Qbar的Brumer，非Qp系数Leopoldt。
-- R1113–R1116全部全文与已核来源见[当前索引](results.md)及至R1117交接，不重做。
+- [R1122：同一governing射线的解析秩一及完整忠实通常群](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)。原z_H modp来自同一Hall单位；非平均θ在任意O-free模块逐summand单射，JLK cofactor特化直接给H²有理零。Kato15.10/15.12/15.16.1的任意CM导子比较仅用非零标量，实际Robert十二次及[5]-norm校准；Betti+投影非零。根直接读BKO Appendix B.3完整GL2-type一般范围，未套正文(rt)。cm独审Y[π]注入、实际different框、Φ积分同构和PS Cor6；根亦全审。附T²L⊂pL的独立strict消失证明。整数指数只用已付R1118/R1093。
+- [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md) 已推ce955e14b66e194a35a43da182fea7ea3f730959。完整全部地方、extra radical角色分离、惰平方Frob实skew矩阵均三方核；不假h小。
+- R1117–R1120全文、SHA和已核一手来源见至R1121交接及results。未完成原主目标，继续真正跨p门。
 
-## 规矩与工作树
+## 规则与运行
 
-两库部分克隆；私库仅本题QUEUE改本会话进行中，研究只写公开库。根/课题README授权及规矩已读，每小时且发表前真实pull，每次核两README差异；变化只读差异即执行。每条结论单独commit/push，非快进立刻pull --rebase再推，禁止force。三代理均Astra ultra，专职全局代理不接局部碎片。数学计算只公开Actions；令牌仅命令行临时环境，不入文件/提交/日志。
+两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-历次执行器重置、磁盘满及重建详情见至R1117交接。当前公开工作树仍scratch/rank2-public，.git链接到/dev/shm/rank2-e59f2d70/public-git-2140；私库链接到同内存目录的rank2-private，root-only cone sparse-index。21:40重建no-checkout clone的index已恢复，两树clean，未删他人文件。四README blobs未变，QUEUE正确；R1117已确认远端，非未推状态。
+公开scratch/rank2-public的.git链接/dev/shm/rank2-e59f2d70/public-git-2140；私库链接同目录rank2-private。21:40重建index已恢复，四README blobs未变；QUEUE已确认正确。历次重置与磁盘恢复见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：28e3e768a8e09bbcd170f00020e49bc70634a8f7；真实 pull：2026-12-03 21:58:39 UTC。
+公开已读：414b01e512b05376db311c23579683d84180eff0；真实 pull：2026-12-03 22:16:27 UTC。
 私库已读：efee04b7072b8d90314d99a9901c212e56ce8473；真实 pull：2026-12-03 21:42:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
@@ -49,6 +47,12 @@
 - 2026-12-03 21:54:46 UTC：公开真实pull并核两README无变，已读3c8f64fd2e558af9306d6c8fb7275f43bb142fba。
 
 - 2026-12-03 21:58:39 UTC：公开真实pull并核两README无变，已读28e3e768a8e09bbcd170f00020e49bc70634a8f7。
-<!-- RULE_RECEIPTS_END -->
 
-Actions run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p=11精确两权平方比通过，p=23 exit137未完成；完整source/script/report hash见[计算记录](notes/2026-12-04-r1086-exact-central-modsym.md)。不重跑已付有限验证。
+- 2026-12-03 22:15:39 UTC：公开真实pull并核两README无变，已读133669502dd792d9edd141d8b17d563231d78015。
+
+- 2026-12-03 22:15:50 UTC：公开真实pull并核两README无变，已读93494a96fc4100e1d5ea743c0b6b670d2e84134a。
+
+- 2026-12-03 22:16:00 UTC：公开真实pull并核两README无变，已读844c7554130cd74eb6092c80987454e3674e1d95。
+
+- 2026-12-03 22:16:27 UTC：公开真实pull并核两README无变，已读414b01e512b05376db311c23579683d84180eff0。
+<!-- RULE_RECEIPTS_END -->

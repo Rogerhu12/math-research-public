@@ -159,3 +159,8 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 真实类群长度已压到允许的最小值
 
 [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)用固定p的底cochain Heisenberg域，证明原R1093真辅助族有正密度使s=h−1、最大块b≤1。这已支付R1119所需的小块选择，并给原指定完整角色的长upper轨。R1093 h≤2 iff whole Sha[p∞]=0与J判据于是成为精度一的双向证书（成立时正密度）。真正剩余的是无穷p上h≤2或别的whole有限性输入；长轨p−o(p)本身允许每个p都h≥3，不能宣称目标已近乎完成或用任意角色非零替代。
+
+
+## 同一辅助族的解析秩一与whole faithful Sha已无条件接合
+
+[R1122](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)已在每个充分大惰p的原governing辅助族证明全部faithful L函数解析秩一，消除R1118时保留的相交问题。精确whole faithful群为k^d，Q下降为(Z/p)^d，d是原base Sha[p]的完整维数；局部指数e′=1−ε由实际对称对偶同构确定。它实现、而未排除base的未知残余维数，尤其允许可除部分。当前更强目标仍是无穷p的d=0；主README只要求有限，可以改证原κ特征0非零而允许有限非零Sha。两门均未闭，继续真实跨p算术输入。
