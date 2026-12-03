@@ -1,0 +1,15 @@
+{
+  "h_mm": 0.01,
+  "sources": [
+    {
+      "path": "results/free_shell_fold_a90_K49_common_h010_pair_received_4f20805d.json",
+      "K": 49,
+      "sha256": "ec9a585fb36904641562f537507da649c0d363f3313d48a0595be41f8319157d"
+    },
+    {
+      "path": "results/free_shell_fold_a90_K65_common_h010_pair_received_4f20805d.json",
+      "K": 65,
+      "sha256": "4f71cacffbbd2a7faebeb55810094ef83bde6beea0414150dcb17a1b7293b40a"
+    }
+  ]
+}
