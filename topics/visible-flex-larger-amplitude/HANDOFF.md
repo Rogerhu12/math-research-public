@@ -6,7 +6,7 @@
 
 构造同一个连通闭曲面上的强C²连续嵌入族，以同一个固定度量精化到求解容差；同时满足全刚体群（含反射）取商的材料变化量 δmat≥0.2D、整像变化 δE>0、全时间 reach≥0.1D。D 是初始整面直径。材料滑移计入；握持区已从标准删除。提供生成脚本、多个整面网格、全域误差与全时间嵌入/reach检查；数值证据和严格存在性分别报告。
 
-公开库已真实部分克隆并 pull main，完整读根README和课题README，读过提交 `b756b7def254886c189957b4a06632b6310dbed6`。私库亦已部分克隆并 pull main、完整读根README，读过提交 `859f1e709f053f52a063d048bb7fa66acd156cb5`。每次pull立即检查规则差异，至少每小时一次。根第18条已实施：专职全局子代理 global_review；其缺口清单将放 `GAPS-Astra-larger-bbc97128-20261204.md`。全部子代理为 gpt-6.2-astra / ultra。
+公开库已真实部分克隆并 pull main，完整读根README和课题README，读过提交 `030288b32a01dc2f0fef97083b3277094d446044`。私库亦已部分克隆并 pull main、完整读根README，读过提交 `859f1e709f053f52a063d048bb7fa66acd156cb5`。每次pull立即检查规则差异，至少每小时一次。根第18条已实施：专职全局子代理 global_review；其缺口清单将放 `GAPS-Astra-larger-bbc97128-20261204.md`。全部子代理为 gpt-6.2-astra / ultra。
 
 ## 前会话原始记录与不重复边界
 
