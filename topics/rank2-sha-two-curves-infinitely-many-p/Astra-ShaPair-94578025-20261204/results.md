@@ -54,10 +54,12 @@
 
 - **R20（已证明，中间结果）**：[两原digit的同一显式亏格三Cartier矩阵](results/R20-both-original-digits-in-one-explicit-genus-three-cartier-matrix.md)。实际有限global jets给整多项式Q_(p,d)，同一D:v²=1+20u⁸上的Cartier第一行正是原T/(p²x_*²)，第二行为C_p[Z^(2M)]J_d²/2。两输入在全部大惰素独立；两usual坏迫一个非零真exact differential。保二挠inversion和基点搬移的区别，不把第二行平方值当自动为零。
 
+  [R20补充：原Hasse重构与同一读数的固定cusp转移](results/R20-supplement-hasse-reconstruction-and-fixed-cusp-transfer.md)。原projective Frobenius的两Witt位给l₁∈p²与全DP列统一首字公式；用Hasse、Witt加法和两真reduced maps重构原两行，真RR/residue把同一读数转到一个固定cusp的O(p) Fourier范围。直接原分子推论为K/(p²x_*²)≡j_(2p+2)/2；first-node首位/Fuss–Catalan归引旧R27。
+
 - **R21（已证明，中间结果）**：[同一原Kronecker子式的真实椭圆平移](results/R21-the-same-original-kronecker-pivot-under-elliptic-translation.md)。原完整列的竖直降低关系使外幂fiber次数仅O(N)；全部平移系数保ordinary双Vandermonde，惰素总分母O(m log(2+min(N,m)))，同一非零系数仍付二次预算。单moving row精确保原Δ为非零首斜率；原secondary为零只给局部functional的线性N高除性，未把它等同固定全局系数。
 
 - **R22（已证明，中间结果）**：[原mixed子式的准确平移和各投影的尖锐惰素半径](results/R22-original-mixed-minor-translates-and-sharp-projected-radii.md)。一个整限制族同时恢复整个真矩形及其全部有限Smith层；每条偶matching直线、每个非零tame投影和固定外幂的真实Lie半径均恰p^(−p/(p²−1))，无论usual bad与否。在同一R4大方阵内明确嵌入密度约1/p的模p²真block副本，保缺列损失；不把子矩阵整除推给完整行列式。
 
 - **R23（已证明，中间结果）**：[原signed中央对角的准确绝对斜率](results/R23-exact-absolute-slope-of-the-original-signed-central-diagonal.md)。j=p^h、m=(p+1)j时，真正rank-zero参考估值恰2v_p(j!)；两条原中央条目恰2v_p(j!)+r_(d,p)h+c_(d,p)。全精度双shift保真阶乘、原signed及全部Euler标记；usual无限也只改变此序列的对数修正。未推完整Δ估值上界。
 
-  [R20补充：原Hasse重构与同一读数的固定cusp转移](results/R20-supplement-hasse-reconstruction-and-fixed-cusp-transfer.md)。原projective Frobenius的两Witt位给l₁∈p²与全DP列统一首字公式；用Hasse、Witt加法和两真reduced maps重构原两行，真RR/residue把同一读数转到一个固定cusp的O(p) Fourier范围。直接原分子推论为K/(p²x_*²)≡j_(2p+2)/2；first-node首位/Fuss–Catalan归引旧R27。
+- **R24（已证明，中间结果）**：[全部原中央权、非中央角与第二个真实secondary digit](results/R24-all-original-weights-and-the-next-secondary-digit.md)。旧R27的Fuss–Catalan用于全部原numerator：无条件首层为D E，usual无限下下一层为D² E，全部carry由同一Lucas因子控制，完整raw阶乘已付。保真正2×2外积的两级界；首位为零时K/p³由原j_M/p²与j_(2M)/p精确读出。
