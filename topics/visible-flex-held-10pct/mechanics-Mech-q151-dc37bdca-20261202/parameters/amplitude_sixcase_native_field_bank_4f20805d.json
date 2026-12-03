@@ -1,0 +1,108 @@
+{
+  "schema": "q151-six-original-48-material-ring-source-inputs-v1",
+  "native_space": {
+    "nr": 48,
+    "nt": 128,
+    "K": 17,
+    "M": 5,
+    "snapshot_spacing_deg": 15
+  },
+  "cases": [
+    {
+      "geometry": "H150",
+      "h_mm": 0.1,
+      "case": "free-all-H150-h010-K17",
+      "source": [
+        "46931697963",
+        "free-all-H150-h010-K17",
+        15660233200,
+        "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+      ],
+      "receipt_sha256": "6b377cf163d4e9765970fc6402ca8146ef779105a37eb4f319ada8d4c44bb653",
+      "documents": {
+        "amplitude": "74fbeb2f87fc9cd0a7cf616d6ec9b11e7f2b88a1e386c750b216c3f44344e80f",
+        "cycle": "364ca789c772c38ba4e88bc81b194152021f1bdcf7e94c6c4e06b4ce58a35d78"
+      }
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.2,
+      "case": "free-all-H150-h020-K17",
+      "source": [
+        "46931697963",
+        "free-all-H150-h020-K17",
+        15671016193,
+        "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+      ],
+      "receipt_sha256": "1ebdfd894c394de5a302b014a0abea2fa1683f2f9d04ccd5ce5ea6f511c87a1c",
+      "documents": {
+        "amplitude": "4bfcafe9e9b6cb4e37769ad0bbe7a15834302d59f07185909087462f7a55e1b8",
+        "cycle": "cd63f1f531499929b2e26f076f00438b05363cf27c9cf6c34752e75c617d81b6"
+      }
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.4,
+      "case": "free-all-H150-h040-K17",
+      "source": [
+        "46931697963",
+        "free-all-H150-h040-K17",
+        15676207705,
+        "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+      ],
+      "receipt_sha256": "8dc4a32ff2bb37dc2bfba78c2de22054ddd3742851ae10fb7caa55f53400e750",
+      "documents": {
+        "amplitude": "359e0783ae0f363164e21100e8043edf50bfc827c7221863f27a084dc3d86572",
+        "cycle": "b644177b87f78d14bc0ea2b7d608a1378ce4c1c92375b761bc70753960b0fb81"
+      }
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.6,
+      "case": "free-all-H150-h060-K17",
+      "source": [
+        "46931697963",
+        "free-all-H150-h060-K17",
+        15645460880,
+        "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+      ],
+      "receipt_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+      "documents": {
+        "amplitude": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+        "cycle": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7"
+      }
+    },
+    {
+      "geometry": "H150",
+      "h_mm": 0.8,
+      "case": "free-all-H150-h080-K17",
+      "source": [
+        "46931697963",
+        "free-all-H150-h080-K17",
+        15686826846,
+        "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+      ],
+      "receipt_sha256": "73a7deabb850bb53a5820803516f852ad3efa15d324ae42109d4d282cdf3c7f4",
+      "documents": {
+        "amplitude": "cf62f96912723a0df4c8abac0d355896c1e35715fb789e3b651eb536530e96e0",
+        "cycle": "b54cf7976c9b00a352eeb5ca45715c00afc2e7f12d7612e748c0607671ade12b"
+      }
+    },
+    {
+      "geometry": "D150",
+      "h_mm": 0.6,
+      "case": "free-all-D150-h060-K17",
+      "source": [
+        "46931697963",
+        "free-all-D150-h060-K17",
+        15690242117,
+        "65379f6dabb44337fb9cd93aba85b99a36dec10db7b7039d329ccd84986c4be6"
+      ],
+      "receipt_sha256": "ed0e5066b75fb5a2b49b24d88958e7a490ad505d7e2f79ec0c154d6ad66952e8",
+      "documents": {
+        "amplitude": "199890f21ae54a8577f4f286fb38e76f18df3ecc674c0cd4ff37888cda8e4a73",
+        "cycle": "35cb642e4369c9cdb6fa0730fbecb9ef86d54ba6c38abe92f5ce7f7d5cc965d4"
+      }
+    }
+  ]
+}
