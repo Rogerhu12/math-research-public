@@ -1,7 +1,7 @@
 {
   "identity": "A single redesigned fixed material from the actual t=.10 mild shoulder, two certified planar joins and a true positive polar disk",
   "source_script": "scripts/r938_direct_strong_gauss_on_one_short_polar_cap_with_two_true_axis_joins.py",
-  "source_git_blob": "becbb7cd9235336d116abc6a1eee710f33af49e3",
+  "source_git_blob": "244103989ff180b5031eb0c1f108d78df767b0c7",
   "dependency_blobs": {
     "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
     "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
