@@ -145,7 +145,7 @@ def optimize(U,C,anchors,budget):
     return acts,mix,history,(np.stack(values,axis=1)@weights).tolist()
 
 
-def mixed_design(P,B,grid,used,cloud,indices,acts,mix,h):
+def mixed_design(P,B,grid,cloud,indices,acts,mix,h):
     n=len(grid);mass=np.zeros(n);weighted=np.zeros((n,3));dist=Q(0);D=int(h*cloud.scale);md=0
     design=[];rounderr=Q(0)
     for ident,fraction in mix:
@@ -162,7 +162,7 @@ def mixed_design(P,B,grid,used,cloud,indices,acts,mix,h):
     tick=(Q(4,5)/K)*(1<<34);eps=Q(tick.numerator//tick.denominator,1<<34)
     if not (eps>0 and eps*K<1):raise ArithmeticError("Exact complete-space Lipschitz budget failed")
     V=B@weighted-(B@mass)[:,None]*P
-    anchor_error=cloud.error+cloud.rounderr+rounderr*R
+    anchor_error=(1+rounderr)*(cloud.error+cloud.rounderr)+rounderr*R
     info=dict(exact_step_cap=str(eps),global_true_diameter_upper=str(hull.D0),true_all_space_co_Lipschitz_lower=str(1-eps*K),
               exact_open_ribbon_clearance=str(hull.ETA),true_position_error_due_to_anchor_and_mixture_representations=str(eps*anchor_error),
               total_nonempty_oracle_assignments=md,nonzero_controls=int(np.sum(mass>0)),true_enclosing_Dstar=str(R))
@@ -232,7 +232,7 @@ def main():
         for h in (Q(1,64),Q(1,32),Q(1,16)):
             B,grid,U,C,kind=make_rows(P,F,val["finite_energy"],cloud,data,curv,pairs,h)
             acts,mix,trace,gains=optimize(U,C,cloud.display[indices],a.oracle_budget)
-            chosen=mixed_design(P,B,grid,None,cloud,indices,acts,mix,h)
+            chosen=mixed_design(P,B,grid,cloud,indices,acts,mix,h)
             line=dict(spacing=str(h),protected_lattice_cubes=len(grid),addressed_tests=kind,finite_oracle=trace,
                       final_displayed_improvements=gains,restricted_minimum=min(gains),genuine_geometry_selection=chosen is not None)
             report["scales"].append(line)
