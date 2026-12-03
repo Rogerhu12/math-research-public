@@ -76,6 +76,15 @@ def metrics(a,model,q,hs,sig):
     return gm,gb,audit
 
 
+def make_solvers(prototype,h,cm,cb):
+    model=geo.material(prototype,h)
+    model._reference=cm if cb is None else h*cm+h**3*cb
+    lower=model.parent
+    lower._reference=model._reference[np.ix_(model.parent_indices,model.parent_indices)].copy()
+    opts=SimpleNamespace(stationarity=radial.GATE,maxiter=0)
+    return model,radial.PathSolver(model,opts),radial.PathSolver(lower,opts)
+
+
 def row_status(model,coarse_solver,solver,item,z,stage):
     raw=stage['observables']
     g=stage['gradient']
@@ -121,19 +130,12 @@ def work(a,p,tmp):
     cm,cb,metric=metrics(a,prototype,shared,hs,contract)
     radial.save(a.out/'natural_metric.json',metric)
     initial=sweeps.raw_read(a.out/'G3_originals',contract+':G3_originals',shared,points,a.deadline)
-    stores={}
     evaluated={}
-    opts=SimpleNamespace(stationarity=radial.GATE,maxiter=0)
     for h in hs:
-        model=geo.material(prototype,h)
-        model._reference=cm if cb is None else h*cm+h**3*cb
-        lower=model.parent
-        lower._reference=model._reference[np.ix_(model.parent_indices,model.parent_indices)].copy()
-        solver,retained=radial.PathSolver(model,opts),radial.PathSolver(lower,opts)
+        model,solver,retained=make_solvers(prototype,h,cm,cb)
         q=sweeps.MaterialRule(shared,model)
         native=cartesian_tangent(model,np.zeros(model.size))
         native=(native+native.T)/2
-        stores[h]=model,solver,retained
         for name,item in points.items():
             if item['h']!=h:
                 continue
@@ -160,15 +162,23 @@ def work(a,p,tmp):
                 rec['G3'].update(rr)
                 radial.save(folder/'progress.json',rec)
             evaluated[name]=dict(x=z,h=h,rec=rec,row=row)
-        del native,q
-    del shared,cm,cb
+        del native,q,model,solver,retained
+        gc.collect()
+    del shared
     gc.collect()
     sq=radial.SplitQuadrature(prototype,rules[1],False)
     fine_sig=nested.signature(dict(contract=contract,rule='G5',fields={n:radial.digest(v['x']) for n,v in evaluated.items()}))
     final=sweeps.raw_read(a.out/'G5_fields',fine_sig,sq,evaluated,a.deadline)
     small={}
-    for name,v in evaluated.items():
-        model,solver,retained=stores[v['h']]
+    current=None
+    # Only one pair of material-normalized tangent bases is resident at a time.
+    for name,v in sorted(evaluated.items(),key=lambda item:item[1]['h']):
+        if v['h']!=current:
+            if current is not None:
+                del model,solver,retained
+                gc.collect()
+            current=v['h']
+            model,solver,retained=make_solvers(prototype,current,cm,cb)
         hi,valid=row_status(model,retained,solver,v,v['x'],final[name])
         rec=v['rec']
         lo=rec['G3']
