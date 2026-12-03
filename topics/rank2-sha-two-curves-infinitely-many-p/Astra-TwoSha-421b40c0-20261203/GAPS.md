@@ -356,3 +356,8 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ## R57：dyadic型已精确，但两类微分读数尚未认同
 
 [R57](results/R57-minimal-dyadic-type-level-eight-unit-and-original-relative-divisor.md)补正原theta K(4)与目标E K(8)之间的实际type障碍。原flat系数积分和两非零椭圆log现在作用于同一带标记signed divisor；u_T的代数gauge满足(d−½dlogU)(u_T I)=u_T dI。普通d(u_T I)还含I du_T，不能删去。原even壳无限极点乘unit仍保留，仍需真实全局/相对边界比较。原137固定经典weight2空间的Tp可逆不能用于未证明属于该空间的原primitive。
+
+
+### R55正theta补充：单位柱与有限非零测试本身仍不充分
+
+[补充](results/R55-supplement-original-section-two-isogeny-difference.md)在同一原几何上给非零正线截面s♭，保R56 Euler和全部柱性质，同时每个好p的unit log矩为零。新degree和theta pairing标签均重算，未套原s的零除子。故跨p论证还必须用原s独有的算术信息，不能只用非零截面、正度、全部有限log和非零或全深单位柱。

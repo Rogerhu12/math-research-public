@@ -293,6 +293,11 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 根全审1e90cd9fd65d9273d8ea20d90946799358d48df1：核nonsplit B\T的实际dimension1、2处ramified uniformizer、split twist后K1生成及每深旧型支撑三角、全局分式理想与所有单位、p处sphere、arch Gaussian phase、Greenberg Vandermonde、真正fine-mark CRT枝的整性/严格盘一致收敛与节点置换。Schmidt作者刊稿Theorem1.2.1(ii)、2.4(50)–(53)已核。R56units已native推4c5853ab1470f11d84717b5e6332b6265ca68cb8，实际pull00e97cd6010bea63df78c5ae91714312bf6a5705，两规则未变，#17评论7379104320。
 
 
-## 2026-12-03 21:14 台北：R57最小dyadic型与带系数除子
+## 2026-12-03 21:09 台北补记：R57最小dyadic型与带系数除子
 
 根全文核fb12f51ada22bdedf38f1c6e88ade54bb6055cb9：独立重算Gaussian 2导子5及所有det twist、K(8)六维的三nilpotent角色、Vélu unit非消失及几何monodromy、flat系数[-p]返回、τ/4真正cyclic32 level、BP同一m两非挠像、各component常数M-torsion和hZ的−pMΦ(ho)。Miyauchi–Yamauchi Th1.1/1.2/Cor4.8、BP Th2.1及Serre刊本§7.2 Th15/Cor2全部原文已核。未声明原I*非零。R58 native推1b5d92f344734c498b98e0f7f12511c24415980c，实际pull78ae5fccbd03bbf57c2f189f9315270a53322158，#14评论7379320471；三次非快进均立即rebase重推。
+
+
+## 2026-12-03 21:09 台北：R55正theta差分补充
+
+根全文核b9a0a17d8e6af424fbe80725379c4f5d0ec9a8c4：核两pullback同线刚化、Taylor非零、测度乘法pushforward及unit mass0、各层Euler、degree mq的新Weil pairing和h_a♭、固定新零除子、Baker–Brumer及Chebotarev单位柱。R57 native推5f460e9ab16fdc5e2bf367b937ff14e4475b2347，实际pull3d8515a0e144339fbb36bd901b76314409d2822d，两规则未变；#17评论7379405764。修正上条手填时间为当前核对补记时间。

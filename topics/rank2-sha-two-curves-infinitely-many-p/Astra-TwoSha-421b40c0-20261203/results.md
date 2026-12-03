@@ -310,3 +310,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R57：真实dyadic型、level-eight unit及带系数的原相对除子
 
 [R57完整证明](results/R57-minimal-dyadic-type-level-eight-unit-and-original-relative-divisor.md)。两原E的2处twist-minimal conductor均5，K(4)无不变向量；K(8)恰三非零rank-one nilpotent角色各重2。显式Vélu unit u_T平方下降level4，局部flat角色使原signed两步积分仍为pM I*；同一signed divisor在两原E的固定模参数化下精确为−pM P_d，P_d非挠。保全部determinant组件及[-p]真返回，未把ordinary pullback当非平凡type。原137的固定level4·137平凡中心weight2空间无CM，Tp除零密度外可逆；这是该固定空间事实，仍未提供原ω到非零椭圆log的比较。
+
+
+### R55补充：原正theta截面的两同源差分
+
+[完整证明](results/R55-supplement-original-section-two-isogeny-difference.md)。从原s构造固定s♭(Z)=s(βZ)−s(barβZ)，在同一刚化L^q上代数非零。其实际测度是两Gaussian pushforward之差，保原全ray Euler分布和unit总质量0，却在每个好p有unit log矩0。以新度mq和新Weil标签h_a♭重做精确theta群，所有非零柱全深非零、有限log测试均非零，且固定正密度上两行全深全柱同时为单位。严格区分新的截面和原signed测试；这些性质本身仍不足以推出原导数非零。

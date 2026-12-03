@@ -33,7 +33,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R39/R41/R42 | 真权二测试、crossed p-new微分及geometric Cartan相对lift已付；各与原log端点的不同及smooth核完整保留 |
 | R44 | 固定数域germ Hα=B⁻¹Σκ_m X^m/(γ^m−1)的整moving迹=−pM I*/(L_p T_source log_pγ)，无原根假设 |
 | R43 | 固定13个Gaussian α的tame原根惰素并集每dyadic区间≫x/log²x，某一固定输入Σlogp/p发散；具体13个素性证书已复算 |
-| R46/R55 | 原Hα+c/B复超越；另真实非零oldvector在同π且解超越，却两种中央读数全零，故须定标原向量 |
+| R46/R55 | 原Hα+c/B复超越；另真实非零oldvector和原正theta两同源差分的中央读数全零，后者仍有全深单位柱与有限log非零；须保原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
 | R57 | 原theta在2处K(4)不含两目标型；K(8)的三nilpotent角色各重2，显式unit局部系统保原两步读数，同一signed divisor有两原非零椭圆log，微分比较仍待证 |
@@ -47,9 +47,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R49 | 原普通ST测度的unit Mellin给整个原Katz商的规范signed平方根，原K′非零即usual有限 |
 | R47 | p>n的真实系数分母由κ_m与γ^m−1逐位精确给出；原forcing在对角X中没有有限秩有理q-difference系统 |
 
-R40完整signed形式平方与逐次δ可解已付，仅小权盘已证收敛。R44在tame满阶且I*=0时去首奇极；R43未给wild生成。无bad也已有该圈亚纯延拓，故不能直接增加André允许亚纯的半径；R46复超越尚未配上算术代数化前提。
-
-R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。R47补充给大素分母精确主项3 log(Nα)n²/(16π²)，固定k角同s的gcd总质量O(n^(1+1/k))，有限表lcm主项相加。R47复补充又给所有复位统一亚纯uniformization半径≥b³Γ(1/4)^4/(6√3π²)>1；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
+R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允许亚纯的半径；R46复超越仍需真实算术代数化。R47的大素分母二次主项和统一复半径已付，但R53的原factorial小素分母阻止把Weil高度当O(m)。R45两棵marked树的三边界精确恢复I*，边界本身的非零仍待证。
 
 R49已完成普通split原theta的ST有界测度及其完整signed平方；R50已付固定Hα的普通full moving Hecke迹；R52/R54已把真单CM支tangent连到同一固定非零正theta截面的原Mellin导数；导数非零待证。两曲线joint边界必须保留weight1商G/F_i及实际相对端点；不能把weight2 cusp投影当全部原读数。
 
@@ -61,7 +59,7 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：3d8515a0e144339fbb36bd901b76314409d2822d；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：14bfe8b980a751b5a0bbde06458a95dec4b8e146；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
