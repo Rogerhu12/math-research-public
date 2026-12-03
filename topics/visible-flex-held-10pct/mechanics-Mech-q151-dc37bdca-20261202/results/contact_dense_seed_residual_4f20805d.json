@@ -1,0 +1,151 @@
+{
+  "source": {
+    "run_id": "46935118573",
+    "case": "contact-h060-fixed-free-family5-probe",
+    "source_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+    "run_receipt": "results/runs/46935118573/extension-1-contact-h060-fixed-free-family5-probe/run.json",
+    "receipt_sha256": "c8f4df94109d7d7cf8ae5b62021e58716fe0034cdba8a7c8892efe69f52cb712",
+    "cycle_sha256": "ee12eec39a738d48eccfea7e7ce2aecf3143e36bd9bc001681f154aba647387f",
+    "states_npz_sha256": "f8fe4370882187353e4b5449c07c306c80bbb7647cac3ea689e7f578f48f3e32",
+    "inputs_sha256": {
+      "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+      "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+      "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+      "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+    },
+    "artifact_id": 15659181387,
+    "advertised_zip_sha256": "f4bbafdb395d17e6565e891ad4706d0692bcbcce15481eee643c4d4350744490"
+  },
+  "source_index": 3,
+  "source_x_sha256": "8ad53bd6aa3020daab240c3d36d110f8bef5cd7037cd6e21b7437e06478f33e2",
+  "source_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "archived_g_scaled_inf": 4.007739052108525e-06,
+  "archived_potential_J": 0.013800447736134336,
+  "archived_torque_Nm": 0.08923803249168401,
+  "physical_states_optimized": 0,
+  "scripts_sha256": {
+    "contact_dense_seed_residual_4f20805d.py": "ccb9b740e6f4ada1faddae153bc59a541632ebd4ec195c0ed8e07d940e1ce05f",
+    "contact_dense_space_correction_4f20805d.py": "f431a46bf320792ccb9fa3a76bda09d1b7384f0e2ed7b9ec862a709262807292",
+    "contact_phase_source_koiter_norm_4f20805d.py": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce",
+    "contact_phase_analytic_source_4f20805d.py": "3e6b42640159891ae3fbbc9d44bf6624967bfa88457b364a16d665ab4c4186d0",
+    "contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e"
+  },
+  "original_native": {
+    "shell_native": [
+      8,
+      64
+    ],
+    "near_rule": [
+      24,
+      768
+    ],
+    "coordinates": 201,
+    "membrane_J": 0.0037901202014174423,
+    "bending_J": 0.009471393226414401,
+    "contact_J": 0.0005389343083026646,
+    "potential_J": 0.013800447736134508,
+    "drive_torque_Nm": 0.08923803249165924,
+    "force_N": [
+      5.453196652672601,
+      5.4531966580445435
+    ],
+    "active_contact_nodes": [
+      47,
+      47
+    ],
+    "scaled_in_old_space": {
+      "allowed": 195,
+      "constraint_rank": 6,
+      "raw_coefficient_gradient_l2": 2.5387825294931408,
+      "constraint_resid_inf": 2.1894409339184446e-15,
+      "tangent_cutoff_Nmm": 2.4037638323548346e-09,
+      "native_whitener_clipped": 0,
+      "g_scaled_inf": 4.007739324363249e-06,
+      "g_scaled_l2": 6.698133996773061e-06,
+      "basis_independent_linf_lower_bound": 4.796633383398384e-07,
+      "stationary_in_this_discretization": true
+    },
+    "scaled_in_actual_space": {
+      "allowed": 195,
+      "constraint_rank": 6,
+      "raw_coefficient_gradient_l2": 2.5387825294931408,
+      "constraint_resid_inf": 2.1894409339184446e-15,
+      "tangent_cutoff_Nmm": 2.4037638323548346e-09,
+      "native_whitener_clipped": 0,
+      "g_scaled_inf": 4.007739324363249e-06,
+      "g_scaled_l2": 6.698133996773061e-06,
+      "basis_independent_linf_lower_bound": 4.796633383398384e-07,
+      "stationary_in_this_discretization": true
+    },
+    "directional_derivative_Nmm": -0.06433632872806382,
+    "finite_difference": {
+      "0.0001": -0.06433638510827677,
+      "5e-05": -0.06433634261782117
+    },
+    "relative_finite_difference": {
+      "0.0001": 8.763355645443599e-07,
+      "5e-05": 2.1589291202602542e-07
+    }
+  },
+  "common_analytic_candidate_at_saved_state": {
+    "shell_native": [
+      8,
+      256
+    ],
+    "near_rule": [
+      24,
+      768
+    ],
+    "coordinates": 290,
+    "membrane_J": 0.0037944578452724868,
+    "bending_J": 0.009471614191275308,
+    "contact_J": 0.0005389343083026644,
+    "potential_J": 0.013805006344850459,
+    "drive_torque_Nm": 0.08923803249165921,
+    "force_N": [
+      5.453196652672601,
+      5.453196658044542
+    ],
+    "active_contact_nodes": [
+      47,
+      47
+    ],
+    "scaled_in_old_space": {
+      "allowed": 195,
+      "constraint_rank": 6,
+      "raw_coefficient_gradient_l2": 2.5506799702502674,
+      "constraint_resid_inf": 3.1208815589754133e-15,
+      "tangent_cutoff_Nmm": 2.4037638323673995e-09,
+      "native_whitener_clipped": 0,
+      "g_scaled_inf": 0.06710999904682062,
+      "g_scaled_l2": 0.0940123924401871,
+      "basis_independent_linf_lower_bound": 0.0067323672570450315,
+      "stationary_in_this_discretization": false
+    },
+    "scaled_in_actual_space": {
+      "allowed": 284,
+      "constraint_rank": 6,
+      "raw_coefficient_gradient_l2": 2.55839370656649,
+      "constraint_resid_inf": 3.1086244689504383e-15,
+      "tangent_cutoff_Nmm": 2.4037638323673995e-09,
+      "native_whitener_clipped": 24,
+      "g_scaled_inf": 0.05587408152879634,
+      "g_scaled_l2": 0.12927397699732013,
+      "basis_independent_linf_lower_bound": 0.007670999239109681,
+      "stationary_in_this_discretization": false
+    },
+    "directional_derivative_Nmm": -0.0563376069937902,
+    "finite_difference": {
+      "0.0001": -0.05633764360801763,
+      "5e-05": -0.05633761622547695
+    },
+    "relative_finite_difference": {
+      "0.0001": 6.499073954591198e-07,
+      "5e-05": 1.6386366480557793e-07
+    },
+    "new_coordinates_before_constraint_projection_l2": 0.19851963923782687
+  },
+  "peak_rss_kib_linux": 214296
+}
