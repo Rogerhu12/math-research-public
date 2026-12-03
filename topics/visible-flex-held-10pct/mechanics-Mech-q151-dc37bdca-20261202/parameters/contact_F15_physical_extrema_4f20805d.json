@@ -1,0 +1,29 @@
+{
+  "schema": "q151-physical-hand-force-and-energy-peak-parents-v1",
+  "run": 46979218720,
+  "case": "resume-contact-h060-fixed-free-L2",
+  "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+  "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+  "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+  "artifact_id": 15670344876,
+  "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+  "case_summary_sha256": "1e997f1312772b08143bd3053d0fb5a5b4be2aec1feded77f8bd80490a2f60b3",
+  "quantities_receipt_sha256": "d31cb50c32f05edbeb96c95fd3253dca79544c1e79ff42a45ddd0f021d9ad0f1",
+  "states": {
+    "return_120": {
+      "index": 120,
+      "direction": "decreasing",
+      "theta_deg": 120,
+      "x_sha256": "2331ecf5b8d9a56c166c4d78980822285f77ec0f2a2786a63fe852fb43c006ab",
+      "source_selection": "native maximum absolute total torque, plus finger force, membrane energy and surface strain"
+    },
+    "outgoing_90": {
+      "index": 18,
+      "direction": "increasing",
+      "theta_deg": 90,
+      "x_sha256": "921f070ef086b199424297b1c3cd79766bf986545830c2277c18443d9532dc24",
+      "source_selection": "native maximum total potential"
+    }
+  },
+  "material_and_controls": "H150 h0.6 fixed gap / free lower pole. Original K12 M8, 15-degree phase-family space. Native 16x128 six-row fixture and original 48x1536 contact kp128."
+}
