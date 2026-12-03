@@ -13,7 +13,7 @@
         "--plan",
         "parameters/amplitude_H010_phase5_K57_actual_local_meridian_4f20805d.json",
         "--plan-sha",
-        "82986e22f8eeada135c50ef8ef56d2c1541afdfb42e8f80302baec126b6daf25",
+        "8d114664b5d1f6912278c0f2bb935b4dda9c506a3086b31cb4bec127c2016f26",
         "--minutes",
         "260",
         "--max-steps",

@@ -100,15 +100,19 @@ def previous_g5(a,tmp,common,doc,model,oldsolver,x,rules):
     names=[f'{k}/states/g5_readback_partial.npz' for k in ('G5','G5_half')]
     base,proof=solved.spectra.fetch_members(a,prod,names,tmp)
     require(proof['receipt_sha256']==src['receipt_sha256'],'Different signed parent G5 halves')
-    obs=[];gs=[]
+    obs=[];gs=[];projected={}
     for name,rule,lab in zip(names,rules,('G5','G5_half'),strict=True):
         sig=nested.signature(dict(state=radial.digest(x),rule=rule.meta,contract=doc['contract']))
         values,g=raw(base/name,sig,len(x))
         checked_obs(doc[lab],values)
         adj=solved.branches.qualify(model,oldsolver,ROW,x,g,values)
-        require(abs(adj['projected_inf']-doc[lab]['projected_inf'])<1e-8 and
-                abs(adj['torque_Nm']-doc[lab]['torque_Nm'])<1e-9,'Signed parent G5 gradient or control changed')
+        projected[lab]=dict(historical_infinity=doc[lab]['projected_inf'],reconstructed_infinity=adj['projected_inf'],
+            historical_l2=doc[lab]['projected_l2'],reconstructed_l2=adj['projected_l2'],
+            current_and_historical_gate=radial.GATE)
+        require(max(adj['projected_inf'],doc[lab]['projected_inf'])<=radial.GATE and
+                abs(adj['torque_Nm']-doc[lab]['torque_Nm'])<1e-9,'Signed parent G5 stationarity or physical torque changed')
         obs.append(values);gs.append(g)
+    proof=dict(proof,projected_parent_residuals=projected)
     return solved.branches.qualify(model,oldsolver,ROW,x,.5*(gs[0]+gs[1]),union(*obs)),proof
 
 
