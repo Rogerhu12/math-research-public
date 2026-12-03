@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 import tempfile
+import time
 
 import numpy as np
 
@@ -34,6 +35,8 @@ def spans(rule):
 
 def tiles(q,phase,x,vectors,acc,guard,update):
     """At most 32 completed blocks are repeated after a hard interruption."""
+    begun=time.monotonic()
+    geometry_seconds=operator_seconds=checkpoint_seconds=0.
     terms=spans(q.rule)
     contract=dict(source=q.fold_source_contract,material=q.rule.meta,h_mm=q.shell.h,x_sha256=digest(x),
                   directions=[digest(v) for v in vectors],phase=phase,blocks=len(terms))
@@ -53,6 +56,8 @@ def tiles(q,phase,x,vectors,acc,guard,update):
     for record in records:
         saved=json.loads(record.read_bytes())
         if saved.get('contract_sha256')!=sig:
+            q.fold_skipped_indices.append(dict(phase=phase,available_contract=saved.get('contract_sha256'),
+                   requested_contract=sig,requested_field=digest(x),processed=saved.get('completed')))
             continue
         index=int(saved['completed'])
         check(0<=index<=len(terms),'Invalid completed tile count')
@@ -78,7 +83,24 @@ def tiles(q,phase,x,vectors,acc,guard,update):
         acc.update(recovered)
         first=index
         origin=record
+    restored_seconds=time.monotonic()-begun
+    def timing(done,status):
+        return dict(phase=phase,field_sha256=contract['x_sha256'],contract_sha256=sig,status=status,
+            total_blocks=len(terms),restored_blocks=first,new_completed_blocks=done-first,
+            elapsed_wall_seconds=time.monotonic()-begun,restore_and_setup_seconds=restored_seconds,
+            new_block_geometry_seconds=geometry_seconds,new_block_operator_seconds=operator_seconds,
+            checkpoint_seconds=checkpoint_seconds)
+    def save_timing(done,status):
+        sample=timing(done,status)
+        if status=='in_progress':
+            active=sample
+        else:
+            q.fold_cost_log.append(sample)
+            active=None
+        atomic_json(q.fold_output/'source_phase_times.json',dict(completed=q.fold_cost_log,active=active))
     def persist(done):
+        nonlocal checkpoint_seconds
+        checkpoint_start=time.monotonic()
         members={}
         # Shards remain private numerical artifacts. Every shard is below
         # 1.3 MB before compression at K25, K33 and K49.
@@ -107,6 +129,7 @@ def tiles(q,phase,x,vectors,acc,guard,update):
         previous_members=(prior or {}).get('members',{})
         atomic_json(pointer,dict(schema='q151-source-fold-blocks-v1',contract_sha256=sig,phase=phase,
                     completed=done,total=len(terms),members=members,previous_members=previous_members))
+        save_block_manifest(q.fold_output)
         # Only files owned by the prior two decoded manifests are eligible.
         # The immediately prior complete generation is kept after each switch.
         older=(prior or {}).get('previous_members',{})
@@ -116,6 +139,8 @@ def tiles(q,phase,x,vectors,acc,guard,update):
                 candidate=shard(folder,row)
                 if candidate.name not in keep and candidate.is_file() and sha(candidate)==row['sha256']:
                     candidate.unlink()
+        checkpoint_seconds+=time.monotonic()-checkpoint_start
+        save_timing(done,'in_progress')
     if first and origin is not None and origin.resolve()!=pointer.resolve():
         persist(first)
     for i in range(first,len(terms)):
@@ -124,13 +149,19 @@ def tiles(q,phase,x,vectors,acc,guard,update):
         except TimeoutError:
             if i>first:
                 persist(i)
+            save_timing(i,'time_budget')
             raise
         chart,side,part=terms[i]
+        started=time.monotonic()
         q1=SplitQuadrature(q.shell,ChartBlock(q.rule,chart,side,part),False)
         (block,j0,sign),=list(q1.blocks())
+        geometry_seconds+=time.monotonic()-started
+        started=time.monotonic()
         update(acc,block,j0,sign,i)
+        operator_seconds+=time.monotonic()-started
         if (i+1)%32==0 or i+1==len(terms):
             persist(i+1)
+    save_timing(len(terms),'complete')
     q.fold_coverage[phase]=dict(contract_sha256=sig,resumed_blocks=first,completed_blocks=len(terms),
                                 index_sha256=sha(pointer) if pointer.is_file() else None)
     return acc,len(terms)

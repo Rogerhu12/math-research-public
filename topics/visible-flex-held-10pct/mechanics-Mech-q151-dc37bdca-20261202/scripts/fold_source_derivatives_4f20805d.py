@@ -102,11 +102,15 @@ def full_section(quadrature,x,D,lift,guard):
     if not audit['fixed_section_minimum_resolved']:
         return audit,dx,None
     inv=lambda z:V@((V.T@z)/vals)
-    w=lift-D@inv(D.T@(H@lift))
+    Hlift=H@lift
+    coupling=D.T@Hlift
+    response=inv(coupling)
+    w=lift-D@response
+    Hw=H@w
     vh=-D@inv(D.T@gh)
-    audit['k_N_per_mm']=float(w@(H@w))
-    audit['direct_schur_N_per_mm']=float(lift@(H@lift)-(D.T@(H@lift))@inv(D.T@(H@lift)))
-    audit['relaxed_lift_projected_H_inf']=float(np.max(abs(D.T@(H@w))))
+    audit['k_N_per_mm']=float(w@Hw)
+    audit['direct_schur_N_per_mm']=float(lift@Hlift-coupling@response)
+    audit['relaxed_lift_projected_H_inf']=float(np.max(abs(D.T@Hw)))
     audit['relaxed_radial_force_N']=float(w@force)
     audit['finite_section_force_correction_N']=float((w-lift)@force)
     audit['dr_dh_N_per_mm']=float(w@gh)

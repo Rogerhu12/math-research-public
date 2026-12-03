@@ -1,0 +1,31 @@
+{
+  "schema": "q151-first-source-fold-job-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "input_manifest_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "origin": "Original 64x128 K25/M5 native fold center 1260, run 46931697963 artifact 15667028418. One new source-G3 center at 90 degrees; reuse returned state for later independent rules and nested spaces.",
+  "jobs": [
+    {
+      "name": "fold-source-a90-K25-G3-center",
+      "script": "fold_source_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--K",
+        "25",
+        "--order",
+        "3",
+        "--angle",
+        "90",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--minutes",
+        "255"
+      ]
+    }
+  ]
+}
