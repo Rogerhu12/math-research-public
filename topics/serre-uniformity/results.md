@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1845：完整 K₂、K₃、K₄ 的逐根核与两组三次权**：[R1845](results/R1845-original-complete-three-row-root-kernel-and-collisions.md) 原换标余项恰为非零根的 $m_\alpha\alpha/(Y-\alpha)L_p(1/(b\alpha))^{1/p}$ 之和，无剩余全纯项；各高留数由同一根的两阶以内真实导数给出。一般 $\nu Y^q$ 可同时避开原四标记与参考碰撞而保纯 $K_i$，对称 $\nu=-T$ 则付四个 p 重分歧根与标记碰撞的实际补项。原三行组合的换标项只需两个明确三次核，互反仅重排原根和。各 c 独立的 $J_p(c^2)=0$ 仍待逐列全素数排除。
+
 - **R1844：实标记平移的 q+p−1 端点与二挠偶差**：[R1844](results/R1844-original-real-marked-Frobenius-translation-and-final-slot.md) 原全局 $P,W,Z$ 都下降到 $E_0$。对同一真实 $Q\in E_0(\mathbf F_p)$，由有理弦核得精确加法差 $P(Q+T)-P(Q)-P(T)=u_Q(T)^p/B$；低对数和唯一实际 $\kappa_QX^q$ 给全窗至 $q+p-1$，未凭微分指定该末位。相反平移的末位严格消去，偶差成为 $g(Q)$ 倍原二挠平移点的有限对数之 $p$ 次幂。全部保持实际整数 c、Teich 位及原首角的参考项。
 
 - **R1843：恰一个七幂导子的完整下降恒等及非零项的真实抵消**：[R1843](results/R1843-original-single-conductor-descent-and-exact-CM-cancellation.md) 区分非循环核中心 $1$ 与 Hecke 递推中心 $7$，按真实 CM 链的初始水平长度分解，取 $L=p^2(p+1)$。完整偶 CM companion 的 $L$ 次幂模 $p^2$ 为 $[7]$，故恰导子 $7^L$ 的所有严格下降核之和在原两臂等于 $[7](1-1/7)$ 倍输入，单位模 $p$ 为 $6$。在另一个真正整可达深前驱上，可选单素的单导子使下降迹除 $p$ 非零；补齐全部其它路径后该值精确消去，只留两倍原完整行。未知完整单导子值仍明列。
