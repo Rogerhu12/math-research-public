@@ -72,11 +72,14 @@ function composeFinite(modes,coefficients,sine,phase,options={}){
   N++;power=nextPower;factorial=nextFactorial;
   if(N>512)throw Error("Unresolved finite-band composition");
  }
- let answer=polynomial(modes,c,sine),phasePower=ONE,fac=1n;
- for(let j=1;j<=N;j++){
-  phasePower=phasePower.mul(phase);fac*=BigInt(j);
-  answer=answer.add(phasePower.mul(polynomial(modes,c,sine,j)).scale(q(1,fac)));
- }
+ // Horner form of the SAME finite Taylor polynomial. Divide the original
+ // rational derivative coefficients by j! BEFORE fixed-point conversion.
+ // Forming phase^j first would round tiny powers to the 2^-150 quantum and
+ // then amplify that valid but useless absolute error by high derivatives.
+ let fac=1n;for(let j=2;j<=N;j++)fac*=BigInt(j);
+ const coefficient=j=>polynomial(modes,c.map(x=>x.div(q(fac))),sine,j);
+ let answer=coefficient(N);
+ for(let j=N-1;j>=0;j--){fac/=BigInt(j+1);answer=phase.mul(answer).add(coefficient(j));}
  return {value:withTail(answer,tail),degree:N,tail:tail.toString(),maximum_input_frequency:m,exact_finite_norm:fNorm.toString()};
 }
 function terminalSeries(raw,radius,options={}){
