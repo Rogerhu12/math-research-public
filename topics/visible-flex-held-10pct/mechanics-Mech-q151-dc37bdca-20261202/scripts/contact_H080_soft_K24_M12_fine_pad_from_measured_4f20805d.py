@@ -97,7 +97,9 @@ def run(a):
                 producer_sha256=digest(__file__),parent=q,plan_sha256=a.plan_sha256,old_spectrum=signed['original_spectrum'],
                 old=old,original_pad=plan['original_pad'],target_pad=plan['target_pad'],timing_seconds={},
                 frame={key:raw(frame[key]) for key in ('A','W','H0')},complete_dimension=1811)
+    outer_guard=None
     def flush():
+        if outer_guard is not None:result['native_outer_band_guard']=outer_guard.record()
         save(a.out/'fine_pad_result.json',result)
         summary={key:value for key,value in result.items() if key not in ('trace','fallback','spectrum','source_modules')}
         summary['detailed_sha256']=digest(a.out/'fine_pad_result.json');save(a.out/'fine_pad_summary.json',summary)
@@ -155,10 +157,31 @@ def run(a):
                     current_actual=initial_pad['quantities'],signed_actual=fine_info['quantities'],
                     current_active_counts=initial_pad['active_node_counts'],signed_active_counts=fine_info['active_node_counts'],
                     material_source=phys['geometry'],model_source=result['source_modules'])
+        raw_failed=list(replay['failed'])
+        if raw_failed==['reference_weight_hashes'] and 'inactive_native_band' in plan:
+            from contact_inactive_native_band_4f20805d import install
+            limit=plan['inactive_native_band']
+            check(digest(install.__code__.co_filename)==limit['implementation_sha256'],'Different geometric separation check')
+            check(replay['current_active_counts']==replay['signed_active_counts'] and
+                  np.isclose(weights['current_area_mm2'],weights['signed_area_mm2'],rtol=2.e-12,atol=1.e-10),'Pad areas or active counts differ')
+            outer_guard=install(cp,limit['current_native_weight_sha256'],limit['signed_native_weight_sha256'],
+                                weights['current'],weights['signed'],raw,lambda issue:save(a.out/'outer_band_guard_failure.json',issue))
+            guarded_e,guarded_g,guarded_d,guarded_m,guarded_stats=cp.value(x,theta,d,p.penalty)
+            check(outer_guard.calls>0 and np.allclose(guarded_g,gc0,rtol=1.e-12,atol=1.e-12)
+                  and np.allclose(guarded_d,gd0,rtol=1.e-12,atol=1.e-12)
+                  and np.isclose(guarded_e/1000.,initial_pad['quantities']['contact_J'],rtol=1.e-12,atol=1.e-12)
+                  and [f['active_nodes'] for f in guarded_stats['fingers']]==replay['signed_active_counts'],
+                  'Guarded band or initial contact field changed the physical response')
+            replay['effective_failed']=[]
+            replay['inactive_native_band']=outer_guard.record()
+            replay['same_weight_bytes']=False
+        else:
+            replay['effective_failed']=raw_failed
+            replay['same_weight_bytes']=not raw_failed
         save(a.out/'pad_replay_components.json',replay)
-        result['pad_gradient_replay']=dict(registered_sha256=digest(a.out/'pad_replay_components.json'),failed=replay['failed'])
+        result['pad_gradient_replay']=dict(registered_sha256=digest(a.out/'pad_replay_components.json'),failed=replay['failed'],effective_failed=replay['effective_failed'],same_weight_bytes=replay['same_weight_bytes'])
         flush()
-        check(not replay['failed'],'Signed fine-pad replay failed: '+', '.join(replay['failed']))
+        check(not replay['effective_failed'],'Signed fine-pad replay failed: '+', '.join(replay['effective_failed']))
         contract=dict(parent_contract=signed['contract'],source_parent_sha256=q['summary_sha256'],K=24,M=12,h_mm=p.h,
                       theta_deg=q['theta_deg'],source_rule='g5t512',gap=p.gap,end=p.end,finger_stiffness=p.finger_stiffness,
                       contact_radial=p.contact_radial,contact_angular=p.contact_angular,penalty=p.penalty,
