@@ -26,7 +26,7 @@ R=.31/宽.15，固定腰半弦差>.9323；原6fd6保护到cut68/A=.3013154110224
 [四步全Cartesian](notes/R938-four-new-physical-cartesian-ball-steps-and-the-measured-loss-of-radial-room.md)47101084032：fine common.07078876/phase.13054427/κ3.66728032；state58184/e36c8eed，art15715548082/38579973/f82a28e7。D下浮读贴球壁，不是真严密下界。
 [root原生球坐标](results/R938-a-Cartesian-ball-chart-without-boundary-division-and-with-a-quantified-interior-reserve.md)：更新值无1/h，D_zF=LQ、Q=(1+|x|²)I−2xxᵀ；全材料|z|≤η推h新≥h旧/(√(1+η²)+η)²。所有C²Cartesian方向仍自由；改变L须重付r≥L/5。
 [九步actual](notes/R938-nine-regular-native-ball-steps-with-a-global-room-bound-on-the-wide-cap.md)47104392148/job144246191676：源17ea59ad、配置c101b11b、trigger7192bb53，从e36c新9步全部接受；0旧fit/PDE。r=.306，严格h>.009863320376，D<3.044871723625，材料比>.30618695；fine common.066772111/phase.123278662/κ3.493555967，rκ1.069028126、法弦1.005288827，.23流+.114299839。仍未过度量/厚度。state185648/8e526fa0，summary223112/7a58ec02，art15716449038/38833689/d1960472；外334437046162ns含333708373278ns。三完整图e71e0454/d6191195/209536ef。
-九次LSMR均245/flag7，非线性极小证明。真实Xtt差分.00167555/.00082951/.00040636比约2；C²跨三阶跳可一阶，不能凭此称Jac错。cap新be6f9cab/28d16f2b/d9cca461已主干：8e52分块正规核+Schur相位/共同谱/两曲率/六导trust，原A校梯度；3新阶段待实返，0旧245LSMR。
+九次LSMR均245/flag7，非线性极小证明。真实Xtt差分.00167555/.00082951/.00040636比约2；C²跨三阶跳可一阶，不能凭此称Jac错。cap新be6f9cab/28d16f2b/d9cca461已主干：8e52分块正规核+Schur相位/共同谱/两曲率/六导trust，原A校梯度；首47107812973/job144258186315在physical-plans写出后JSON int64失败，0实试；art15718753352/9738790/f997a23a，summary3973/cc127231。首分解/三方向保留，cap恢复直接实试并付新原A核验，0旧首解/LSMR。
 
 ## J12：真原材料肩、接口误差与全桥
 
@@ -39,7 +39,7 @@ rho=.36+.64J12，角频44，材料半差>.94。p=1+t⁴/64，真肩到t*=5882007
 [全部560跨修复](notes/R938-J12-all-radial-spans-remove-the-hidden-spike-and-leave-a-global-bridge-defect.md)47103206684/job144242045588：12局部回撤均劣零，保旧collar/盘。新8步第三网Gauss1.39090868/径RMS.45882436/κ6.243174，三缝~1e−13，Gauss有号功.19336628，径纬位置差.59959/极散.342；仍未闭。state111089/a0a7c0da，audit35060642/73b9723e，art15717196770/54615087/9626104a。
 [真实新领首次证书](notes/R938-first-continuous-comparison-to-the-real-returned-J12-quartic-bridge-collar-20261203.md)47102913066：全部380盒/98×256真六jet，终形界56.574/3.093/.339太宽；art15717090411/3710531/bd5dae98。精确B积分与Hermite参考分列，源78e0dc18勿重。
 [同标消差actual](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)47105559764/job144250312638：源12f528d0，同u直接r/s消差，入口上界2.68410降.03762151；更有严格真下界ell>.00647792、m>.0003208479、n>.00000712248，r/s各>.03644585（不同材料点）。旧129接口固定时不能任意精化三迹。复用全部旧forcing/增长，领全形界2.07997/.121839/.015977；末六jet见note，仍非小缝。summary3787/4ae640cd，art15719335163/72054/99f12535；外6485904639ns含5893158028ns。exact新2f9c9d21/88038903/be1d4e0c已发：从已付mass384端只向前新.028，两层384/512+细96盒，1025列整周原标三形及256真六jet；0旧74/444。
-global源8080932b/配置46946b1/wfbb529189已三方审：从a0a7整桥一次放开7个C4 logp控制与正盘真实2/4/6/8 Dirichlet，保14282全模，非零边值才新MA校正，独验全560跨/正盘。现旧129只作候选方向探索，终闭同g精化必须换真口。主干三件已发，待实际官返；后续考虑真n驱动Volterra共同p和两Codazzi/平均Gauss的全局重述，不把均值消掉当完整Gauss闭合。
+[联合p/盘actual](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md)47107359887/job144256597888：4joint皆接受，fineGauss1.348278/RMS.426642/κ6.119605；mean功反升.219522，j1–4平方能.157839，径纬位置差.650420/极散.377291，仍未闭。state113239/0e0b964c，audit35519370/4fc1c018，summary40367/1c7a6c48，art15720077858/54620213/afc69186；外49229180883ns含48652851830ns。0旧solve，不重四步。新Volterra由整n解p,v,M,Q,L，两Codazzi与平均Gauss恒满足，余零均值Gauss；全实际P,V自选R/α。小剪切Robin正盘可跨赤道，未给当前口定量邻域。两全局定理已入results，global据新真口/已存n继续，不把局部定理当闭合。
 
 ## 分工与继续
 
