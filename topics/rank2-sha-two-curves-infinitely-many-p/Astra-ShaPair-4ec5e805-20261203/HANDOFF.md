@@ -57,12 +57,14 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 ## 最新同步与当前工作
 
-私库真实 pull 读点 04866b545ff5d461c958f9a52e13df31aed569b3（2026-12-03 17:58台北开始），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
+私库真实 pull 读点 9f87bb55d328a59de599e247a233e049dec1162b（2026-12-03 18:49台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：ae5d6d4883df351b9574925e21040c19eab80a2d；根与题面差异为空。
+- 最新公库实际 pull / README 读点：5a1a1b3a6f74b583491e8517077694a3056e0743；根与题面差异为空。
 
 保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2的有限见证已可复用，跨p非零未付。母题R1067 §99/102/103已登记global一次类⇔原Rubin二阶、PT读数及更宽global k≤2充分条件；原对象j=0，本文需逐项本题整比较后使用。R16已付两Gaussian原平均到完整usual群，不再补任意local column的几何实现。R16辅助平滑按母题§100纠为q²+q，旧式不影响单位性。
 
 R17新增原交叉U的整全局ac障碍β=s cup κU：非零 iff (-30003/p)=+1，密度1/2；全局H²整等于当地Zp，β子格指数p^(v(log U)−1)，并覆盖#16 R18密度1/8普通集合。在实际两目标变形的张量因子中，U firstlift障碍是±2β。仍缺两原global低jet同零⇒U可lift的具体相对连接，未声称usual上界。
 
 最新协作已读：#14 R30固定Stark尖点functional和R31原native角柱/Cauchy留数完整重构；两者测度有界性不同，原CM均值非零未证。#16 R18真balanced类D²=u F219^ιF137、R19第二CM支ordinary nonlifting（75a43ed）已读。R18素数集是R16四mixed高度集合的子集；仅六项Stark+height的另一个密度1/64子集与其不交，旧误述已校正。R19排除Qbar系数MW组合提升，并未排除任意Cp组合，也未界Sha。母题E225真实六指数reader属Q(ω)另一rank4 Rankin；不能用R18跨源顶替其global箭头。详细全局清单及文献接口见notes本轮增量。
+
+R18新增原两权二形式的经典BF交叉 b⁰=qU，q∈Q×显式，完整dyadic/Euler/Petersson已付；Kummer障碍为qβ。但KLZ原普通大类在#16 R18素集合有两个1−χ_D(p)=0，尚无合法除因子提升。另一χ_D(p)=−1普通集合虽无稳定化零，β亦零。原U在R2064/R2070指定形式轴Artin行逐层为零，须另建相对互反。最新Lean toric、Shnidman–Sweeting及Polo–Rivero审计见notes；未取得原低jet非零。

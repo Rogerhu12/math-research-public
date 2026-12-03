@@ -33,3 +33,5 @@
 - **R16（已证明）**：[原中央 Cauchy 平均与完整通常 Selmer](results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)。两对原导子、signed整基及Kato混合权全部因子明确；原平均任意非零即足够通常主部有限，且与Rubin恰二阶等价。剩余是无穷p至少一平均非零。
 
 - **R17（已证明）**：[原交叉单位的整全局反圆分障碍](results/R17-the-global-anticyclotomic-obstruction-of-the-original-cross-unit.md)。准确非零集为Q(√−30003)分裂素，密度1/2；完整全局整格及其子格指数已算。实际两目标变形张量内的U提升障碍为±2β，覆盖R18普通素集合；未证明原两低jet同零会给该提升。
+
+- **R18（已证明）**：[原两条权二形式的经典 Beilinson–Flach 交叉](results/R18-original-beilinson-flach-intersection-and-cross-unit.md)。指定 Siegel-unit 高 Chow 元与 Hecke 图交叉，经固定正规化恰为 qU，q∈Q×显式；保留唯一 dyadic 删因子及全部周期，给 qβ 的真来源。标准普通大 BF 在 R18 素集合的两个稳定化因子皆零，尚无原低 jet 到该经典类的整提升。
