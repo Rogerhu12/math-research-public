@@ -62,7 +62,11 @@ def inlet(model):
     T=np.zeros_like(e);T[:,2]=1
     R=np.stack((e,T,np.cross(T,e)),axis=-1)
     q=np.zeros((model.n,4));q[:,0]=1
-    return state,R,(q,pos),dict(physical_radius_density_coefficients={str(j):str(c[j]) for j in range(23)},
+    axis_x=sum(c[j]/(1+2*j) for j in c)
+    axis_y=sum((-1 if j%2 else 1)*c[j]/(1+2*j) for j in c)
+    return state,R,(q,pos),dict(true_waist_long_half_chord=str(axis_x),
+        true_waist_short_half_chord=str(axis_y),true_quarter_phase_full_O3_lower=str(abs(axis_x-axis_y)),
+        physical_radius_density_coefficients={str(j):str(c[j]) for j in range(23)},
         exact_waist_density_error_upper=str(quantum),exact_initial_U_bound=str(2*quantum),
         exact_initial_V_bound=str(quantum),exact_logmass=0,exact_label_error_upper=str(udiff),
         numerical_label_inversion_max=float(abs(ut-target).max()),body_inlet_height=.01)
@@ -162,6 +166,7 @@ def physical(model,R,body,t,jet):
         maximum_true_relative_Gram=float(gram.max()),worst_Gram_mass_angle=float(phi[np.argmax(gram)]),
         normalized_Gram_entries=[float(abs(v).max()) for v in (A-1,B,D-1)],minimum_normalized_area=float((area/p).min()),
         maximum_true_position_principal_curvature=float(kmax.max()),worst_curvature_mass_angle=float(phi[np.argmax(kmax)]),
+        largest_radius_mass_angle=float(phi[np.argmax(radial)]),largest_radius_original_label=float(u[np.argmax(radial)]),
         two_reflected_shoulders_sampled_diameter_lower=float(2*radial.max()),
         worst_Gram_material_label=float(u[np.argmax(gram)]),minimum_chosen_upper_height=float(pos[:,2].min()))
     return report,np.stack((pos,T,P,TT,TP,PP)),u
@@ -188,36 +193,42 @@ def run_level(model,settings,native,controls,ref,out,rec,save):
              metric_controls=controls,physical_input_reference_sha256=ref,body_inlet_height=.01)
         rec['mass_definition']=meta(p);save()
     archive()
-    for i,(tl,tr) in enumerate(zip(native[:-1],native[1:],strict=True)):
-        cuts=model.profile.T*model.profile.edges
-        grid=np.unique(np.r_[np.linspace(tl,tr,settings['time_parts']+1),cuts[(cuts>tl)&(cuts<tr)]])
-        rows=[]
-        for l,r in zip(grid[:-1],grid[1:],strict=True):
-            st,count,no,sp=model.step(float(l),state,float(r),settings['maximum_step'],settings['cfl'])
-            jet=model.timejet(float(r),st);poly=mass.polynomial(jets[-1],jet,r-l)
-            body=step_body(model,R,body,poly,float(l),float(r),1)
-            body_fine=step_body(model,R,body_fine,poly,float(l),float(r),2)
-            held=[first]
-            for z in (.25,.5,.75):
-                f,d=mass.evaluate(poly,z,r-l);held.append(mass.measure(model,float(l+z*(r-l)),f,d))
-            last=mass.measure(model,float(r),st,jet[1]);held.append(last);rows.extend(held)
-            for left,right in zip(held[:-1],held[1:],strict=True):
-                if failure is None:
-                    ne,bad=mass.compare(err,[left,right],right['t']-left['t'])
-                    if bad is None:err=ne
-                    else:failure=dict(left=left['t'],right=right['t'],detail=bad)
-            first=last;state=st;jets.append(jet);knots.append(float(r));total+=count;reject+=no
-        ra,g,u=physical(model,R,body_fine,float(tr),jet)
-        rb,gg,_=physical(model,R,body,float(tr),jet)
-        rec['rings'].append(dict(index=i+1,physical=ra,
-           double_frame_sixjet_difference=np.max(np.linalg.norm(g-gg,axis=-1),axis=-1).tolist(),
-           coarser_frame_Gram=rb['maximum_true_relative_Gram'],min_C=min(s['minimum_C'] for s in rows),
-           max_residual=max(s['sup_E'] for s in rows),max_mean_residual=max(s['mean_E'] for s in rows),
-           sampled_U_V_logmass=err.tolist(),sampled_comparison_still_active=failure is None,
-           steps_total=total,reject_total=reject))
-        rec['first_inconclusive_comparison']=failure;rings.append(float(tr));six.append(g);mat.append(u)
-        if i+1 in (10,30,55,68,72,74):archive()
-        else:save()
+    try:
+        for i,(tl,tr) in enumerate(zip(native[:-1],native[1:],strict=True)):
+            cuts=model.profile.T*model.profile.edges
+            grid=np.unique(np.r_[np.linspace(tl,tr,settings['time_parts']+1),cuts[(cuts>tl)&(cuts<tr)]])
+            rows=[]
+            for l,r in zip(grid[:-1],grid[1:],strict=True):
+                st,count,no,sp=model.step(float(l),state,float(r),settings['maximum_step'],settings['cfl'])
+                jet=model.timejet(float(r),st);poly=mass.polynomial(jets[-1],jet,r-l)
+                body=step_body(model,R,body,poly,float(l),float(r),1)
+                body_fine=step_body(model,R,body_fine,poly,float(l),float(r),2)
+                held=[first]
+                for z in (.25,.5,.75):
+                    f,d=mass.evaluate(poly,z,r-l);held.append(mass.measure(model,float(l+z*(r-l)),f,d))
+                last=mass.measure(model,float(r),st,jet[1]);held.append(last);rows.extend(held)
+                for left,right in zip(held[:-1],held[1:],strict=True):
+                    if failure is None:
+                        ne,bad=mass.compare(err,[left,right],right['t']-left['t'])
+                        if bad is None:err=ne
+                        else:failure=dict(left=left['t'],right=right['t'],detail=bad)
+                first=last;state=st;jets.append(jet);knots.append(float(r));total+=count;reject+=no
+            ra,g,u=physical(model,R,body_fine,float(tr),jet)
+            rb,gg,_=physical(model,R,body,float(tr),jet)
+            rec['rings'].append(dict(index=i+1,physical=ra,
+               double_frame_sixjet_difference=np.max(np.linalg.norm(g-gg,axis=-1),axis=-1).tolist(),
+               coarser_frame_Gram=rb['maximum_true_relative_Gram'],min_C=min(s['minimum_C'] for s in rows),
+               max_residual=max(s['sup_E'] for s in rows),max_mean_residual=max(s['mean_E'] for s in rows),
+               sampled_U_V_logmass=err.tolist(),sampled_comparison_still_active=failure is None,
+               steps_total=total,reject_total=reject))
+            rec['first_inconclusive_comparison']=failure;rings.append(float(tr));six.append(g);mat.append(u)
+            if i+1 in (10,30,55,68,72,74):archive()
+            else:save()
+    except Exception:
+        # A field can advance beyond its last positively registered ring.
+        # Preserve each distinct valid prefix with its own final time.
+        rec['last_stored_field_time']=float(knots[-1]);rec['last_stored_position_time']=float(rings[-1])
+        archive();raise
     archive()
     return np.array(mat),np.array(six)
 
@@ -261,7 +272,15 @@ def main():
             except Exception as exc:
                 rec.update(status='partial',error=repr(exc),traceback=traceback.format_exc());outputs.append(None)
             save()
-            if rec['rings']:print('J12_REGISTERED_POSITION',opt,rec['rings'][-1],rec.get('error'),flush=True)
+            if rec['rings']:
+                valid=[rec['initial_position'],*[r['physical'] for r in rec['rings']]]
+                kap=max(valid,key=lambda r:r['maximum_true_position_principal_curvature'])
+                dia=max(valid,key=lambda r:r['two_reflected_shoulders_sampled_diameter_lower'])
+                rec['sampled_thickness_necessary_product']=dict(
+                    curvature_t=kap['t'],curvature_mass_angle=kap['worst_curvature_mass_angle'],
+                    diameter_t=dia['t'],diameter_mass_angle=dia['largest_radius_mass_angle'],
+                    product=kap['maximum_true_position_principal_curvature']*dia['two_reflected_shoulders_sampled_diameter_lower'])
+                save();print('J12_REGISTERED_POSITION',opt,rec['rings'][-1],rec.get('error'),flush=True)
         if all(z is not None for z in outputs):
             doc['same_material_sixjet_refinement']=common_labels(*outputs)
         doc['status']='two new J12-Cauchy readings attempted';save()
