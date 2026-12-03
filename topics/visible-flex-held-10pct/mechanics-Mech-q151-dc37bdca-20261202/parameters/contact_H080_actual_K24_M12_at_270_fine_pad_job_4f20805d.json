@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-soft-270-K24-M12-measured-finer-pads",
+  "script": "contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_actual_K24_M12_at_270_fine_pad_4f20805d.json",
+    "--plan-sha256",
+    "cac4f228b17df9d485e36f3c8d6852f27b9fe162169228f654c72e7eae6e105b",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
