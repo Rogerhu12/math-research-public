@@ -48,6 +48,8 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 [真腰四扇双法球](results/R938-two-sided-normal-balls-for-the-whole-marked-waist-and-its-four-natural-circular-sectors.md)：半径.31覆盖全部腰/四真高扇所有有序点对，含跨上下扇/腰—扇双向/异圆心；仅缺其余片及新增交叉点对，另给整锥近短路与远母线二次式化简。
 
+[真实全腰精确到.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：实际gate负log变差J<.097，.022<r,s<6.06与加权梯度线性续接；全角法足单调/定足高度>.6保证上下肩＋真腰整体嵌入。全.3265八侧后验屏障尚待验，不把6fd6有限位置等同精确解。
+
 ## 分工
 
 constructive_global_route永久全局：GAPS、整体路线/文献/邻题issue18/19；cap完整wide XYZ及全帽；exact唯一fine位置连续证/严格平锥；root整体审定、发布实际结果和小时native。子问题完继续open；不发阶段收尾。
