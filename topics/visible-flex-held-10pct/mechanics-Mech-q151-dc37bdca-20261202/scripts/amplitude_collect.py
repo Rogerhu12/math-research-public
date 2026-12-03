@@ -91,7 +91,9 @@ def mixed_native_source(doc, rec):
                 native_state_parent_sha256=parent)
 
 
-def load_runs(files, selected_frame=None, selected_cycle=None):
+def load_runs(files, selected_frame=None, selected_cycle=None, serial_leaf_runs=()):
+    from amplitude_serial_provenance_c813950b import select_sealed
+    files, sealed_paths = select_sealed(files, serial_leaf_runs)
     frames = set()
     cycle_protocols = set()
     serial_trajectories = {}
@@ -101,6 +103,7 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
     expected_sha = {Path(k).name: v["sha256"] for k,v in sources.items()
                     if Path(k).name in ("tensor.npz", "cap-field.npz", "cartesian-cap-basis.npz")}
     for p in sorted(files):
+        sealed = sealed_paths.get(p.resolve())
         doc = json.loads(p.read_text())
         if p.name.endswith("_native_polish.json") and doc.get("status") in ("native_correction_in_progress","native_correction_finished") and "records" not in doc:
             continue
@@ -160,7 +163,8 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
         original_scope = doc.get("support", "")
         if "six" not in original_scope.lower() or "no pointwise" not in original_scope.lower():
             raise ValueError(f"Unrecognized support in {p}: {original_scope!r}")
-        rid = f"{doc['run_id']}/{p.name}"
+        source_host_id = sealed["host"] if sealed is not None else doc["run_id"]
+        rid = f"{source_host_id}/{p.name}"
         if rid in receipts:
             raise ValueError(f"Duplicate receipt {rid}")
         raw_sha = digest(p)
@@ -169,7 +173,7 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
         archive_hashes = {}
         if archive.is_file() and archive != p:
             manifest = json.loads(archive.read_text())
-            if manifest.get("stage") in ("finish","progress") and manifest.get("run_id")==src["run_id"]:
+            if manifest.get("stage") in ("finish","progress") and str(manifest.get("run_id"))==str(source_host_id):
                 if manifest["hashes"].get(p.name) != raw_sha:
                     raise ValueError(f"Cloud archive hash mismatch in {p}")
                 archive_sha = digest(archive)
@@ -177,11 +181,21 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
         receipts[rid] = dict(src, file=p.name, sha256=raw_sha, run_manifest_sha256=archive_sha, mesh=doc.get("mesh"),
                              support=original_scope, frame=frame, family_order=family_order, status=doc.get("status"),
                              cycle_continuation=protocol)
+        if serial:
+            receipts[rid]["serial_document_run_id"] = str(doc["run_id"])
+            receipts[rid]["serial_host_run_id"] = sealed["host"] if sealed is not None else None
+            receipts[rid]["serial_provenance_status"] = ("verified_sealed_leaf" if sealed is not None else
+                                                       "unverified_or_unsealed_receipt")
+            if sealed is not None:
+                receipts[rid].update(serial_segment_sha256=sealed["seal_sha"],
+                    serial_prior_accepted=sealed["seal"].get("prior_accepted",0),
+                    serial_accepted_in_host_segment=sealed["seal"]["accepted_this_segment"])
         for extra in ("predecessor_receipts","compact_seed_source_commit","compact_seed_script_sha256",
                       "native_execution_source","native_part_sources","anchor","trajectory_fingerprint",
                       "requested_direction","nominal_target_angles_deg","minimum_refined_step_deg",
                       "per_row_native_sources","parent_original_run_id","parent_original_source","parent_original_sha256",
-                      "parent_receipt_sha256","request_sha256","retry_manifest_sha256","new_execution_scope"):
+                      "parent_receipt_sha256","request_sha256","retry_manifest_sha256","new_execution_scope",
+                      "numerical_source_transitions"):
             if extra in doc:
                 receipts[rid][extra] = doc[extra]
         last_native_sha = None
@@ -194,6 +208,11 @@ def load_runs(files, selected_frame=None, selected_cycle=None):
             r.update(receipt_id=rid, run_id=doc["run_id"], frame=frame, family_order=family_order, cycle_continuation=protocol,
                      direction=doc.get("continuation_direction", ""), angle_step_deg=doc.get("angle_step_deg"))
             if serial:
+                r["serial_provenance_status"] = receipts[rid]["serial_provenance_status"]
+                r["serial_document_run_id"] = str(doc["run_id"])
+                r["serial_raw_native_state_source_commit"] = rec.get("native_state_source_commit")
+                if sealed is not None:
+                    r.update(sealed["details"][(doc["branch"],rec["alpha_deg"])])
                 r.update(trajectory_fingerprint=trajectory, requested_cycle_direction=doc.get("requested_direction"),
                          all_nominal_targets_present=targets_complete, cycle_status=doc.get("status"))
                 step_detail = r.get("step_selection",{})
@@ -667,10 +686,13 @@ def main():
     p.add_argument("--frame",help="Only collect this physical body frame, e.g. polar_caps or area_eckart")
     p.add_argument("--cycle-continuation",choices=("compact_predecessor","native_predecessor"),
                    help="Select one method if both serial-native and compact-predecessor cycles are present")
+    p.add_argument("--serial-leaf-run", action="append", default=[],
+                   help="Choose a sealed native host run when the supplied case has multiple terminal branches; "
+                        "repeat for other ambiguous cases")
     a = p.parse_args()
     reference = ROOT/"results/engineering_summary.json"
     ref = json.loads(reference.read_text())["fine"]["models"]["q151"]["bending_max_J"]
-    rows, receipts = load_runs(a.runs,a.frame,a.cycle_continuation)
+    rows, receipts = load_runs(a.runs,a.frame,a.cycle_continuation,a.serial_leaf_run)
     gates = compare(rows, ref)
     select_candidates(rows)
     curves,cycles = curve_summary(rows,ref),cycle_summary(rows)
