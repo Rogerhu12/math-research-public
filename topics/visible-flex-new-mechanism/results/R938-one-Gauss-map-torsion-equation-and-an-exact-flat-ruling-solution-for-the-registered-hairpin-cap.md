@@ -123,6 +123,25 @@ Apply (4) to these exact data for the following flat sleeve out to the fixed abs
 \]
 Indeed its limiting cylinder has diameter at most $\sqrt{2.275^2+.36^2}<2.304$, maximal radius half of that about $O_\lambda$, both ordered surface-normal balls of radius $.25$, and absolute curvature below $3.96$. Apply the compact all-pairs argument of the preceding periodic-belt result on a fixed small enlargement. This whole extension pays the original metric on the retained belt, the same new $(x,s)$-dependent metric at every phase thereafter, and the full two physical jets at both exits. It still leaves one genuine free cap beyond the two reflected exits. In particular the width of this exact flat piece does not constitute the order-one projected curvature payment excluded for the narrow polar receiver.
 
+## The opposite material tips of the new full oval give more room for the free cap
+
+The original disk could observe only the points $x=\pm1$. The **periodic** solution also contains the two actual opposite horizontal tips $x=\pm d/2=\pm1.28$ on the original waist. Evenness and the half-period integral $\pi$ give the same vertical coordinate there and horizontal coordinates $\pm C_\lambda$, where
+\[
+       C_\lambda=\int_0^{d/2}\cos\theta_\lambda(x)\,dx .
+\]
+Reversing the angular convention of the normal formulas leaves this pair unchanged. The initial tangent angle is $x/2$ to $1.005$. Through $1.01$ it is at most $.5025+.005\cdot3.96<.523$. On $[1.01,1.28]$ use $\theta'\le3.96$ and integrate $(\sin\theta)'$ up to $\theta(1.28)=\pi/2$ to obtain
+\[
+ C_0\ \ge\ 2\sin(.5025)+.005\cos(.523)
+              +\frac{1-\sin(.523)}{3.96}>1.093 .
+\]
+The numerical lower bound follows already using $\sin(.5025)\ge .5025-.5025^3/6$, $\cos(.523)\ge 1-.523^2/2$, and $\sin(.523)\le .523-.523^3/6+.523^5/120$. The terminal half chord at $x=1$ is $<.263$ while $\theta_1(1)>1.567$ and $\theta_1$ increases to $\pi/2$. Thus $C_1<.263+.28\cos(1.567)<.265$. Subtracting the two true chords and dividing by two gives
+\[
+                  \delta_{\rm mat}\ge C_0-C_1>.828
+\]
+for every extension of these material waist points, including after optimizing over the full Euclidean group. This is a stronger conclusion than the older observed pair. In particular, an initial diameter $D\le2.50$ and an all-phase normal radius at least $.25$ would now suffice.
+
+These stronger budgets hold on a longer actual solved strip if that geometry is wanted. In the limiting cylindrical family the inward parallel body may be taken at radius $.251<1/3.96$ uniformly in phase. Its circumference gives $D(\gamma)\le d-(\pi-2)(.251)<2.274$. Thus on the two cylinders through $|v|\le .49$, both ordered surface-normal balls and the signed normal map have a strict margin at $.25$, and the actual geometric diameter is bounded in the limit by $\sqrt{2.274^2+.98^2}<2.478$. About the same center the maximal radius is at most half this bound and the greatest support minimum is bounded below by $.251$. The true periodic shutdown followed by formula (4) on this fixed larger flat interval converges in $C^2$ on a slight enlargement to those cylinders, for all phases, after one sufficiently small choice of the same positive $\varepsilon$. Hence the **actual** solved interval $|v|\le .49$ has $D_{\rm solved}<2.49$, $|X-O_\lambda|<1.245$, positive support $>.25$, and full signed normal radius at least $.25$ with all belt points included. The transported genuine original waist and both exact exit jets are kept. One may instead retain its earlier $.18$ rim to leave more area and radial travel for a new free cap. The larger allowed whole diameter follows from the fixed waist labels and does not depend on retaining a longer sleeve.
+
 ## The complete area budget and a global shape residual
 
 There is an inexpensive independent limit on the allowed size of any new receiver. In a closed sphere of area $\mathcal A$ and reach at least $\rho$, its embedded open normal tube out to distance $r<\rho$ has volume
@@ -130,6 +149,6 @@ There is an inexpensive independent limit on the allowed size of any new receive
  2r\,\mathcal A+(2/3)r^3\int_M K\,dA
        =2r\,\mathcal A+\frac{8\pi r^3}{3}.
 \]
-This follows by the normal Jacobian $(1+t\kappa_1)(1+t\kappa_2)$ and Gauss–Bonnet. At the initial time its diameter is at most $D+2r$, so the Euclidean isodiametric inequality bounds that volume by $\pi(D+2r)^3/6$. On taking $r\uparrow D/10$ one obtains $\mathcal A\le(107\pi/75)D^2$. At $D\le2.31$ this is below $24$, hence less than $12$ for each mirrored half. An arbitrarily long annulus with finite angular radius can violate this bound even if it formally pays the signed area moment.
+This follows by the normal Jacobian $(1+t\kappa_1)(1+t\kappa_2)$ and Gauss–Bonnet. At the initial time its diameter is at most $D+2r$, so the Euclidean isodiametric inequality bounds that volume by $\pi(D+2r)^3/6$. On taking $r\uparrow D/10$ one obtains $\mathcal A\le(107\pi/75)D^2$. At $D\le2.31$ this is below $24$. At the newly allowed $D\le2.50$ it is below $28.02$, hence less than $14.01$ per reflected half. An arbitrarily long annulus with finite angular radius can violate this bound even if it formally pays the signed area moment.
 
 A direct cap design should check four separate quantities on the same objects: (i) $N^*\omega=K_gdA$ including end data, (ii) the scalar above giving spatial integrability and all periods, (iii) $\|dN\|_g$ and the diameter and global normal fibers of the developed map, and (iv) the Steiner projected-area coefficients of that map. As a consistency check, at every physical intermediate rim the derivative of the projected area of its Gaussian image equals $\int K_gY H\,dx$ in the outward increasing orientation, while that of its physical projected area equals $\int YH\,dx$ with the same sign. Where $K_g$ is independent of $x$ these two derivatives are in the ratio $K_g$. Orientation reversal reverses both signs. The three global moments for the upper half are those already proved in the periodic belt result. Neither a formal angular redistribution on a flat cone nor an area-preserving spherical diffeomorphism on its own supplies (3).
