@@ -19,7 +19,7 @@
       "archive_sha256": "caeb8374193b014e8937d519fd6687615fd3eaaf0beacfe72697689760190735"
     }
   },
-  "metric_relative_bound_source_R153": 5.590867e-7,
+  "metric_relative_bound_source_R153": 5.590867e-07,
   "source_is_finite_numeric_geometry": true,
   "first_mechanics_source_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
   "first_mechanics_run": 46709564962,
@@ -419,23 +419,27 @@
       "detailed_session_manifest": {
         "path": "results/amplitude_c813950b/SOURCE_MANIFEST_c813950b.json",
         "initial_commit": "59cd2237758a1abe656c65e2764c5c4532b4550e",
-        "git_blob": "4445cc320ece3a7ac22b9aa63c4cb1ada06fbdfa",
-        "updated_utc": "2026-12-02T22:47:50Z",
-        "contents": "Complete session control, every run/source, actual numerical gates, failed attempts, software receipts, source transfers and artifact hashes.",
-        "latest_commit": "9e2c151374fca7d2d1bde55a386ac239d78fd659"
+        "previous_commit": "9e2c151374fca7d2d1bde55a386ac239d78fd659",
+        "git_blob": "cfcd476de1ff9a3b6117a66e937e1ec1675a10c8",
+        "sha256": "657780653bf77fcc699dbd6d9305d1eb83223fadda032ed1083c8f41fa7f4cb4",
+        "updated_utc": "2026-12-03T00:27:57Z",
+        "revision_selection": "Read at the same Git revision as this index; blob and SHA identify exact content.",
+        "contents": "Complete run/source/gate and recovery provenance, including actual restored-executor pulls, terminal ZIP verification, L48 result, native seal, and new independent continuation requests."
       },
       "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
-      "public_latest_actual_pull": "d77ca93a80529a21db8cb850d4a5e5e1d9deb883",
-      "public_latest_actual_pull_utc": "2026-12-02T19:00:18Z",
-      "private_latest_actual_pull": "199e5cb57b0efd930e2d160f17522f927e17b40e",
-      "private_latest_actual_pull_utc": "2026-12-02T19:00:39Z",
+      "public_latest_actual_pull": "41ed0f4046bc9576f861493ebcbc280b77704424",
+      "public_latest_actual_pull_utc": "2026-12-03T00:25:13Z",
+      "private_latest_actual_pull": "8b8bd1ca65d3f701c01e5dd34e2e112f963192be",
+      "private_latest_actual_pull_utc": "2026-12-03T00:22:56Z",
       "rule_observation": {
-        "utc": "2026-12-02T22:42:49Z",
+        "utc": "2026-12-03T00:25:13Z",
         "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
         "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-        "actual_local_pull": false
+        "topic_root_blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "actual_local_pull": true,
+        "private_actual_pull_utc": "2026-12-03T00:22:56Z"
       },
-      "executor_status": "At 2026-12-02T22:42:49Z the local /bin/sh execution probe still had no usable environment. Public/private root README API observations were unchanged; they are not actual local pulls. Cloud publishers continue actual pull/rebase and rule checks.",
+      "executor_status": "Local executor restored at 2026-12-02T23:17Z. A new filtered public clone and isolated worktrees are usable; authenticated CLI pull/rebase/push and artifact downloads have resumed. The earlier outage observations remain historical.",
       "final_control": {
         "body_frame": "polar_caps",
         "gauge_n_angle": 1024,
@@ -454,7 +458,7 @@
         "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
         "parameters": "parameters/amplitude_batch_c813950b.json",
         "physical_jobs": 72,
-        "status": "H150/.6 alpha30 both original spaces, H150/.1 alpha30 L24 and H150/.6 alpha90 L24 completed; no entire new physical case has passed all convergence gates."
+        "status": "Additional completed fixed-amplitude profiles are summarized in the immutable 182-state figure packet and the subsequent H150/.1 alpha0 both-level table. Initial native failures were corrected only where needed; no entire new physical case has passed all required spatial/path gates."
       },
       "native_serial_cycles": {
         "first_segment_manifest": "results/amplitude_c813950b/native_serial_launches_c813950b.json",
@@ -464,9 +468,10 @@
         ],
         "confirmed_first_segment_runs": 12,
         "protocol": "Each accepted predecessor is native stationary and stable for the orientation ray, with exact saved-state parent hashes and a shared 180-degree turning state.",
-        "status": "Partial actual native histories: H150/.6 L12 through 37.5 degrees and L24 through 22.5 degrees. Full cycles, spatial, angular and peak convergence remain unresolved.",
+        "status": "Partial native histories only. H150/.6 coarse first segment is sealed at 45.46875 degrees, fine prefix is recorded through 37.5 degrees. No full forward/reverse cycle, spatial, angular-step or strain-peak acceptance.",
         "next_segment_source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
-        "status_note": "Next-segment algorithm has completed software checks, but no physical successor has been launched. Original first-segment numerical sources are unchanged."
+        "status_note": "Actual eight-entry coarse sealed predecessor passes b81 migration checks. Its unique main-only launch request is in the active integration push loop. Fine successor still waits for its own sealed first segment; no duplicate launch.",
+        "sealed_first_run": 46948623547
       },
       "L48_zero_field": {
         "first_run": 46961473814,
@@ -474,8 +479,9 @@
         "repair_run": 46973500651,
         "physical_source": "b12c86175c1abcac29da3103269ece02bc61310f",
         "wrapper_source": "0ab4425a2fcc0d7e9489e94eb380d4f6b076b1a1",
-        "status": "Original-grid repair is running. Exact original grid and six-jet transfer passed; destination relaxation has begun. No stationary L48 result or spatial acceptance yet.",
-        "repair_directory": "results/amplitude_c813950b/runs/46973500651/L48-zero-H150-h060-P-F24-a30-exact-axes/"
+        "status": "repaired run completed native fixed-q equilibrium, true-H inertia, same-field G4/G6 and angular peak checks; L24-to-L48 spatial comparison fails",
+        "repair_directory": "results/amplitude_c813950b/runs/46973500651/L48-zero-H150-h060-P-F24-a30-exact-axes/",
+        "final_receipt_sha256": "478fc804d6751fcbee013a2651dfae28659542491bd639a1df5bc11d4f5785f2"
       },
       "native_peak_readback": {
         "compact_run": 46957811584,
@@ -484,23 +490,56 @@
         "status": "Original native field readback complete/success at 46973166624; all nine axes match, scalar reproduced exactly. No new equilibrium.",
         "native_receipt_sha256": "d58a4def393844400abf12d678de1a1e1ba3b56da252d5b25f4803897cc3cb24"
       },
-      "latest_report_update": "e5e78cc33f2b58e0087dcc5b337cb311b1b1d1e1",
+      "latest_report_update": "c6f308e113446663e0aaf5753a3e1a8889bae3ba",
       "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
       "report_detail_archive": {
         "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
         "commit": "4a9c633bfd58867add4dde6bbf69a459f9977fce",
-        "scope": "Prior own section 11.7 values preserved, relative links adjusted. Main REPORT with two actual new figures was 98,746 UTF-8 bytes at commit 595684cba47a6fba1880ae963e4cd69419dc055c."
+        "scope": "Only this session section 11.7 was replaced; its previous complete text was archived with relative links corrected. Report content before 11.7 preserved byte-for-byte in this revision; accepted old numerical values unchanged.",
+        "latest_commit": "ffe9a47b52d9452f4238f13485b89985c2f23936",
+        "latest_file": {
+          "path": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
+          "bytes": 12060,
+          "sha256": "f410bbc114ca123b398615d108dcb18bebaff5f9dc8369041900672030bed1b1",
+          "git_blob": "be72e17b0f9207cea494308de25fb5621bf55c1c"
+        }
       },
       "curve_figures": {
-        "publication_commit": "d78e9f9cf7a23b3180fb5353e67c09315b9cbce8",
-        "manifest": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_manifest.json",
-        "status": "Two actual PNGs, three CSVs and provenance published; spatial and full-cycle gates remain unresolved."
+        "publication_commit": "7a488461793fb4e3959c13fbab77e363dbb09646",
+        "manifest": {
+          "path": "results/amplitude_c813950b/snapshot_20261202T2355Z/figure_sources.json",
+          "bytes": 44768,
+          "sha256": "d9bf5c4005a0f5484d5c65b5174ef401c9be9ca4e00e67bce8b8eed09034124c",
+          "git_blob": "d9cc249dc2fc6b92c320e34372293893bf11a103"
+        },
+        "status": "Two PNGs actually generated and visually inspected; 182 fixed-C states and 46 native-prefix points; unpassed spatial/full-cycle gates explicitly shown."
       },
       "native_retry": {
         "run_id": 46960908826,
-        "from_B_status": "13 native states pass: 6 corrected and 7 reused. 0/13 complete spatial gates pass.",
-        "from_A_status": "in_progress at last observation",
-        "comparison_commit": "422bc4d31fd0d696bdb84826eb5d833e78c644ca"
+        "status": "completed: all 26 states pass native stationarity and fixed-q true-H inertia; 12 prior failures corrected and 14 already-qualified native states reused byte-for-byte. Complete spatial gates pass 0/26.",
+        "qualified_pairs": 26,
+        "complete_spatial_pass_pairs": 0,
+        "complete_gate": {
+          "path": "results/amplitude_c813950b/retry_h060_alpha30_complete_spatial_gate.json",
+          "bytes": 9379,
+          "sha256": "a04fa2dfc49fbe9009ea7bc71bb6fb77e60315ed3635aa8c77126458596d76fb",
+          "git_blob": "1d7d561fa521d4f62925a1302052ef0d3f21acc0"
+        }
+      },
+      "latest_report_file": {
+        "path": "REPORT.md",
+        "bytes": 99161,
+        "sha256": "c33afaed87da507365c52ac86c2d26a85f74abe69f74c76c6a2e7015d70c988a",
+        "git_blob": "062646f7f18ba3abe3ff8655fade8e7256bc67b1"
+      },
+      "active_refinements": {
+        "fold_successor_runs": [
+          46997330822,
+          47001639212,
+          47002812090
+        ],
+        "meridian_local16_run": 47002812056,
+        "scope": "Distinct requests, immutable numerical sources and exact parent artifacts. No new critical thickness accepted."
       }
     },
     {
@@ -662,7 +701,7 @@
     "session": "Mech-q151-4f20805d-20261202",
     "report_section": 11,
     "source_recovery": "notes/SOURCE_RECOVERY_4f20805d.md",
-    "stationarity_gate": 0.00002,
+    "stationarity_gate": 2e-05,
     "adjacent_relative_gate": 0.02,
     "hand_model": {
       "geometry": "fixed spatial spherical pads; unilateral normal and frictionless tangential contact",
@@ -703,7 +742,7 @@
     "phase_trial_space_audit": "results/phase_basis_sampler_4f20805d.json",
     "phase_window_audit": "results/phase_window_h020_4f20805d.json",
     "rejected_raw_snapshot_spacing_deg": 2.5,
-    "independent_extra_transfer_relative_gate": 1e-7,
+    "independent_extra_transfer_relative_gate": 1e-07,
     "selected_contact_readback": "results/contact_footprint_selected_4f20805d.json.gz",
     "coarse_release_countercheck": "results/contact_release_stagger_L1_4f20805d.json",
     "next_request": "parameters/extension_jobs_4f20805d_eleventh.json",

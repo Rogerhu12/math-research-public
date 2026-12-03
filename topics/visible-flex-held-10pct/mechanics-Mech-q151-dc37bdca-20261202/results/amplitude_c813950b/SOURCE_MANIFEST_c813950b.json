@@ -4,13 +4,13 @@
   "public_initial_actual_pull": "2ef63c9cb0634c793b4352370a33ad6138fce24a",
   "public_root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "scope": "Free-shell amplitude and thickness paths, orientation-only continuation and stability; accepted hard-fixture results reused",
-  "executor_status": "At 2026-12-02T22:42:49Z the local /bin/sh execution probe still had no usable environment. Public/private root README API observations were unchanged; they are not actual local pulls. Cloud publishers continue actual pull/rebase and rule checks.",
+  "executor_status": "Local executor restored at 2026-12-02T23:17Z. A new filtered public clone and isolated worktrees are usable; authenticated CLI pull/rebase/push and artifact downloads have resumed. The earlier outage observations remain historical.",
   "private_clone": "blob:none retry using tree:0; read only, no edits",
   "accepted_new_results": [],
   "status": "in progress; no new complete physical case accepted before all applicable stationarity, stability, integration, spatial and path gates",
-  "private_latest_actual_pull": "199e5cb57b0efd930e2d160f17522f927e17b40e",
-  "public_latest_actual_pull": "d77ca93a80529a21db8cb850d4a5e5e1d9deb883",
-  "root_readme_checked_utc": "2026-12-02T22:42:49Z",
+  "private_latest_actual_pull": "8b8bd1ca65d3f701c01e5dd34e2e112f963192be",
+  "public_latest_actual_pull": "41ed0f4046bc9576f861493ebcbc280b77704424",
+  "root_readme_checked_utc": "2026-12-03T00:25:13Z",
   "final_control": {
     "body_frame": "polar_caps",
     "gauge_n_angle": 1024,
@@ -29,7 +29,7 @@
     "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
     "parameters": "parameters/amplitude_batch_c813950b.json",
     "physical_jobs": 72,
-    "status": "H150/.6/30 paths completed on both original spaces; the existing fourteen qualified pairs already fail spatial convergence. Other frozen jobs continue. Final solver success is not physical acceptance.",
+    "status": "Additional completed fixed-amplitude profiles are summarized in the immutable 182-state figure packet and the subsequent H150/.1 alpha0 both-level table. Initial native failures were corrected only where needed; no entire new physical case has passed all required spatial/path gates.",
     "completed_example": {
       "case": "H150-h060",
       "alpha_deg": 30,
@@ -72,13 +72,13 @@
       "full_amplitude": {
         "C_fraction": 1,
         "U_J": 0.00023774880018058285,
-        "Um_J": 2.391458255864821e-7,
+        "Um_J": 2.391458255864821e-07,
         "Ub_J": 0.00023750965435499625,
         "dU_dC_N": 0.032185362423249174
       },
       "zero_amplitude": {
         "U_J": 0.0002182986399066423,
-        "Um_J": 1.770153387436008e-7,
+        "Um_J": 1.770153387436008e-07,
         "Ub_J": 0.0002181216245678988,
         "state_sha256": "7ef8ce41df4a1bf67c5f61c92983fdc9824cc9a190249efeb1e1023f14538ef0"
       },
@@ -123,6 +123,23 @@
       },
       "shared_zero_state_sha256": "f4d4802b0c00c5909e61b5a8ae12c1c1063d5f6e9caf110157d60403258bded1",
       "scope": "Thirteen samples per history have positive radial force and descending energy toward zero. Both histories qualified on the original native grid. Adjacent-space and amplitude-step gates remain pending. Zero from_B is byte-identical to the alpha30 zero field; distinct ray reactions are not distinct zero fields."
+    },
+    "current_profile_summary": {
+      "main_packet": {
+        "path": "results/amplitude_c813950b/snapshot_20261202T2355Z/figure_sources.json",
+        "bytes": 44768,
+        "sha256": "d9bf5c4005a0f5484d5c65b5174ef401c9be9ca4e00e67bce8b8eed09034124c",
+        "git_blob": "d9cc249dc2fc6b92c320e34372293893bf11a103"
+      },
+      "subsequent_zero_orientation_table": {
+        "path": "results/amplitude_c813950b/official_h010_alpha0_both_native_levels.csv",
+        "bytes": 44255,
+        "sha256": "4f55cd04c617cba692761cdef8795108752327fd00c19eeff075104abdc864dd",
+        "git_blob": "ca0d05d64ffe55910c8243a6d713067456354e0f"
+      },
+      "H150_h010_a30": "26 native-qualified same-grid coarse/fine pairs; all complete spatial comparisons fail. Coarse force has three sign changes, fine has one; no barrier or critical thickness is accepted from those samples.",
+      "H150_h010_a0": "Both directions and spaces are individually native-qualified; all sampled energies increase toward C=0. The two spaces have different actual quadrature-axis identities, so no formal common-axis spatial acceptance.",
+      "H150_h060_a90": "Both original levels are individually native-qualified. Fine samples descend with decreasing C. The actual coarse/fine quadrature axes differ; common-axis spatial convergence is unresolved."
     }
   },
   "radial_folds": {
@@ -130,7 +147,7 @@
     "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
     "parameters": "parameters/amplitude_fold_launch_c813950b.json",
     "physical_jobs": 8,
-    "status": "All eight physical jobs remain in progress. No finite positive-thickness fold has passed the full gates. A small residual caused only by h approaching zero is not accepted as a finite fold.",
+    "status": "All eight original physical jobs terminated at their budgets. Their official ZIPs and all 187 native sections plus 24 original seeds were verified locally. No finite critical thickness passes the full fold, connection, integration and spatial gates yet.",
     "incremental_array_preservation": {
       "activation_commit": "a98378eaa560dcd1a0a4c208e9ffdafbc96fe215",
       "script": "scripts/amplitude_fold_log_checkpoint_c813950b.py",
@@ -147,8 +164,94 @@
       "real_field_qa": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_c55f7b66_recovery_c813950b.json",
       "real_field_qa_sha256": "4b2ecfeccdd2b3b6225de93ed309a1c802535c25a571960ff198c4140a725d2e",
       "scope": "Two isolated worker-local recovery paths each reproduced the same 13 actual NPY files byte-for-byte. Original job artifacts or logs have not yet been recovered after termination; never read encoded arrays through MCP.",
-      "status": "Prepared only; no original physical job cancelled and no successor launched while its predecessor remains active."
-    }
+      "status": "Original terminal artifact recovery now completed; historical intermediate snapshots retained. Three disjoint successor groups launched only after their respective parents had terminated."
+    },
+    "terminal_archive_checks": [
+      {
+        "path": "results/amplitude_c813950b/terminal_fold_recovery_01_c813950b.json",
+        "bytes": 3878,
+        "sha256": "423ef2da2e78528a9d19da7337686d34abf3263cfd43e41ef2ac6dc11343c006",
+        "git_blob": "7759eb17c12a4a0a9728b77eed8dc5cb9bbd62d0"
+      },
+      {
+        "path": "results/amplitude_c813950b/terminal_fold_recovery_02_c813950b.json",
+        "bytes": 2609,
+        "sha256": "460ce8e06ac1301e86cc939363bd5fad0fa84d8ce18dabafb5cb6e582b9be8f6",
+        "git_blob": "8ec5055c4617c82499f9764c6448057a87ca1b6d"
+      },
+      {
+        "path": "results/amplitude_c813950b/terminal_fold_recovery_03_c813950b.json",
+        "bytes": 3855,
+        "sha256": "119329995a61dbbbdc0f1c51dbb3d0908b90f8b0abe3b97e813f70ffb56cc016",
+        "git_blob": "287a4ae45087cb571d35d4b1d696b3896fc38d21"
+      }
+    ],
+    "native_sections_verified": 187,
+    "seed_states_verified": 24,
+    "total_saved_fields_verified": 211,
+    "successor_groups": [
+      {
+        "group": 1,
+        "run_id": 46997330822,
+        "launch_commit": "d2ec5664f2f7098690efbcc4b11d5681698bc415",
+        "numerical_source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+        "status": "select completed; three physical workers queued at last observation",
+        "request": {
+          "path": "parameters/amplitude_recovered_fold_branch_01_c813950b.json",
+          "bytes": 828,
+          "sha256": "9531c7d7f090a1641f23995a9fb96e3391ddae024e4d4e86f7766b35129d45b3",
+          "git_blob": "61e6c469f5a66a6bc31b60920bad53339a32fa93"
+        },
+        "terminal_manifest": {
+          "path": "parameters/amplitude_fold_recovery_terminal_01_c813950b.json",
+          "bytes": 5300,
+          "sha256": "96bd28aa567563010c788af657a6b545ea88e08a49ad1ee63bea804926a04dab",
+          "git_blob": "0e7ddbecdf30b27b350718f6c6de121b3b5694c9"
+        },
+        "protocol": "Whole official ZIP SHA, final table byte hashes/counts and every recovered NPY must pass before native positive-window continuation. Both compact and actual native-H0 residual gates apply inside every correction. No root inferred only because h or residual approaches zero."
+      },
+      {
+        "group": 2,
+        "run_id": 47001639212,
+        "launch_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
+        "numerical_source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+        "status": "queued at last observation",
+        "request": {
+          "path": "parameters/amplitude_recovered_fold_branch_02_c813950b.json",
+          "bytes": 642,
+          "sha256": "2d44a5b6cf7107859040b13accd01e99595a44a389b7631e1c8509afa9655b69",
+          "git_blob": "44880579730d42f7f3bde3482ee9911b38ca7094"
+        },
+        "terminal_manifest": {
+          "path": "parameters/amplitude_fold_recovery_terminal_02_c813950b.json",
+          "bytes": 4023,
+          "sha256": "dd6e53f15a22fcd961d6565a566393cffab6de68ef0d636fd7dce9dea3d05b0c",
+          "git_blob": "be085eeb1b09e6b8db2496b070183029b63cd965"
+        },
+        "protocol": "Whole official ZIP SHA, final table byte hashes/counts and every recovered NPY must pass before native positive-window continuation. Both compact and actual native-H0 residual gates apply inside every correction. No root inferred only because h or residual approaches zero."
+      },
+      {
+        "group": 3,
+        "run_id": 47002812090,
+        "launch_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+        "numerical_source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+        "status": "queued at last observation",
+        "request": {
+          "path": "parameters/amplitude_recovered_fold_branch_03_c813950b.json",
+          "bytes": 828,
+          "sha256": "98763875526eba1981959664ebbfbfd8768c08ff112c0fc05f72d505988950c5",
+          "git_blob": "ff93d7f427e3457918a0fc93662c4429ecdf7835"
+        },
+        "terminal_manifest": {
+          "path": "parameters/amplitude_fold_recovery_terminal_03_c813950b.json",
+          "bytes": 5710,
+          "sha256": "51fc7a0fd1952ffad9c484b1d8b6d5a2449642fa1cc9b4562378e1e61f42a8b9",
+          "git_blob": "e6eb2899949f03a11194153c49669b3a061f8234"
+        },
+        "protocol": "Whole official ZIP SHA, final table byte hashes/counts and every recovered NPY must pass before native positive-window continuation. Both compact and actual native-H0 residual gates apply inside every correction. No root inferred only because h or residual approaches zero."
+      }
+    ],
+    "publisher_isolation": "Groups 02/03 and local16 freeze their numerical source first, then switch the publication checkout to main. Original group01 retains its immutable launch implementation; main integration preserves individual source patch identities."
   },
   "method_audits": {
     "polar_frame_run": 46930026060,
@@ -175,7 +278,7 @@
       "U_J": 0.047045313122165186,
       "Um_J": 0.00014104948256641356,
       "Ub_J": 0.04690426363959876,
-      "native_projected_dual": 0.000009205822730641834,
+      "native_projected_dual": 9.205822730641834e-06,
       "critical_inertia": {
         "positive": 566,
         "negative": 0,
@@ -189,7 +292,7 @@
       "receipt": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery-G4G6/first_G4_G6.json",
       "same_state_sha256": "25c6df9172d083430b6c85e5f1ede83d4fd02aebf38e7cddd029b1de23cf30d4",
       "total_energy_relative_difference": 1.6027108429563865e-10,
-      "membrane_energy_relative_difference": 2.7291029261690793e-9,
+      "membrane_energy_relative_difference": 2.7291029261690793e-09,
       "bending_energy_relative_difference": 1.5254548213759593e-10,
       "radial_force_relative_difference": 1.7972937350047105e-10,
       "scope": "Same-field positive integration refinement passes; this is not spatial or independent peak-search convergence."
@@ -215,8 +318,8 @@
     "status": "Both actual cloud checks passed with exit code zero at the bounded existing host; source acc8 is eligible for native-cycle launches.",
     "receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/software_selfcheck_acc8_c813950b.json"
   },
-  "private_latest_actual_pull_utc": "2026-12-02T19:00:39Z",
-  "public_latest_actual_pull_utc": "2026-12-02T19:00:18Z",
+  "private_latest_actual_pull_utc": "2026-12-03T00:22:56Z",
+  "public_latest_actual_pull_utc": "2026-12-03T00:25:13Z",
   "public_subsequent_actual_pull_checks": [
     {
       "utc": "2026-12-02T19:04:40Z",
@@ -232,6 +335,20 @@
       "root_readme_changed": false,
       "reason": "Immediate pull/rebase after a remote ref-lock/non-fast-forward race",
       "subsequent_successful_push": "35d09a8d730818043f149199180749458065579e"
+    },
+    {
+      "utc": "2026-12-02T23:20:00Z",
+      "time_precision": "minute",
+      "head": "08a26c2c2e9f0c49728602b14f584dc7020d5424",
+      "root_readme_changed": false,
+      "scope": "Restored filtered public clone and actual main pull."
+    },
+    {
+      "utc": "2026-12-03T00:25:13Z",
+      "head": "41ed0f4046bc9576f861493ebcbc280b77704424",
+      "root_readme_changed": false,
+      "topic_readme_changed": false,
+      "scope": "Actual integration pull/rebase; main push retried immediately after non-fast-forward."
     }
   ],
   "saved_field_readback": {
@@ -258,7 +375,7 @@
         "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
         "launch_commit": "b5ab982d9558f1fef90572a835f8dc1360963cc0",
         "run_id": 46948623547,
-        "observed_status": "in_progress"
+        "observed_status": "completed; eight-entry first segment sealed"
       },
       {
         "request_id": "c813950b-native-cycle-H150-h060-L24-s075-first",
@@ -267,7 +384,7 @@
         "source_ref": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
         "launch_commit": "35d09a8d730818043f149199180749458065579e",
         "run_id": 46949320372,
-        "observed_status": "in_progress"
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred"
       },
       {
         "request_id": "c813950b-native-cycle-H150-h010-L12-s075-strict-first",
@@ -276,7 +393,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "153eb76a9717cdf0bf3d66592793ef4999da0f44",
         "run_id": 46962832362,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -286,7 +403,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "7a808f6ee05c112e054afef4b816675f2542c39c",
         "run_id": 46962837848,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -296,7 +413,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "b0ad64277482452ed95421db1f2d5d9bb28163da",
         "run_id": 46962842766,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -306,7 +423,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "8cd403cb93e90a33e373dee4123678e6165e552a",
         "run_id": 46962845495,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -316,7 +433,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "c39c60cd3c32c7b40fa3fef3d7b00242b4fe5972",
         "run_id": 46962850721,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -326,7 +443,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "46b07527fd790fa9cf7ec4b0b4fa399b9127e985",
         "run_id": 46962852901,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -336,7 +453,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "524e4ec8f45398a4448c9172e5c078ec886ac16b",
         "run_id": 46962853848,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -346,7 +463,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "8d48aaee0d4291748ee6c0671d20a0b9e08660ff",
         "run_id": 46962860347,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -356,7 +473,7 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "3187739a1aedd4c0b277ca218dfdab673f79b34a",
         "run_id": 46962871390,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       },
       {
@@ -366,71 +483,19 @@
         "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
         "launch_commit": "5112da6e06658f824e25cdbd27ea31e5ea512a7f",
         "run_id": 46962873926,
-        "observed_status": "queued",
+        "observed_status": "actual native prefix observed in the frozen 46-point packet; completion not inferred",
         "workflow_id": 438698596
       }
     ],
     "dated_fallback_removed_commit": "40dd47173311d947c2d3da38f8a55fced8cd8ddb",
-    "physical_acceptance": "Partial actual native histories: H150/.6 L12 through 37.5 degrees and L24 through 22.5 degrees. Full cycles, spatial, angular and peak convergence remain unresolved.",
+    "physical_acceptance": "Partial native histories only. H150/.6 coarse first segment is sealed at 45.46875 degrees, fine prefix is recorded through 37.5 degrees. No full forward/reverse cycle, spatial, angular-step or strain-peak acceptance.",
     "source_commits": [
       "acc8b37ef68a63144b8880ae27609d954f0f36a9",
       "f92840498a5bd4726cc983abe683612c1039e204"
     ],
     "first_segment_manifest": "results/amplitude_c813950b/native_serial_launches_c813950b.json",
     "confirmed_distinct_first_segment_runs": 12,
-    "segment_grid_guard_note": "The first H150/.6 L12 native serial run actually generated integration 0fc668e2... and peak 69eda69f..., while original fixed-C paths used f9cf5654.../87a973e4.... Serial continuation must preserve and verify the previous native grid as well as the frozen source and trajectory fingerprint. Exact axis-witness bridge is being prepared before any cross-worker continuation.",
-    "partial_latest": [
-      {
-        "run_id": "46948623547",
-        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
-        "level": "P-F24-L12x16",
-        "accepted_steps": 6,
-        "table_git_blob": "509aaaa62ad1555f439b5889b4d0318b10a713d8",
-        "alpha_deg": 37.5,
-        "C_mm": 2.168632893311404,
-        "U_J": 0.04443616821759003,
-        "Um_J": 0.0002697391970676049,
-        "Ub_J": 0.04416642902052243,
-        "torque_Nmm": 39.44307610966622,
-        "native_ray_dual": 1.9819807011490567e-8,
-        "state_sha256": "4246e40d8fa4801dd1f905de43797ded8cf3c4bc15fdf7733e88aa040709f96f",
-        "parent_sha256": "71e2858f0e7b4abf3dc68a139d30779be8dc3f92c5e20a982263e074d37c0bc9",
-        "inertia": {
-          "positive": 567,
-          "negative": 0,
-          "near_zero": 0,
-          "full_checked": true
-        },
-        "integration": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
-        "configured_peak": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
-        "actual_peak_search": false
-      },
-      {
-        "run_id": "46949320372",
-        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
-        "level": "P-F24-L24x32",
-        "accepted_steps": 4,
-        "table_git_blob": "43a8d71171c7425d2ead1dba71796eea6452eefe",
-        "alpha_deg": 22.5,
-        "C_mm": 6.197481825670835,
-        "U_J": 0.024949979951688375,
-        "Um_J": 0.0005871684419331739,
-        "Ub_J": 0.02436281150975517,
-        "torque_Nmm": 90.62007509659271,
-        "native_ray_dual": 5.697851281075573e-8,
-        "state_sha256": "eaef31069757ead3897d092499cd2cc268db49486dc24a05d2d6e5cebe828920",
-        "parent_sha256": "b53996df2be232abaaa0f2907a1cf4200c5611ed8895f6e72788c873162f6816",
-        "inertia": {
-          "positive": 2247,
-          "negative": 0,
-          "near_zero": 0,
-          "full_checked": true
-        },
-        "integration": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
-        "configured_peak": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
-        "actual_peak_search": false
-      }
-    ],
+    "segment_grid_guard_note": "Exact original-grid continuation is implemented and the actual coarse segment ZIP, all 24 sealed members, eight accepted entries and nine axes were verified before preparing the b81 successor. Grid changes are never hidden by a common rule name.",
     "partial_spatial_at_15deg": {
       "formula": "100*abs(fine-coarse)/abs(fine)",
       "relative_pct": {
@@ -464,11 +529,18 @@
       "status": "Only amplitude passes 2%; total energy/torque fail 1% and both components fail 2%."
     },
     "sealed_bundle_publication": {
-      "commit": "b96e96090e04fb8b471b147da5e5c742be50bdd1",
-      "script_git_blob": "beb2833c952eff075ffaab907f4f7464806bf08b",
+      "commit": "480b89f4717db752dc435d0a9597e05d7366d96c",
+      "script_git_blob": "8e5d7e7e3692d1ca4c381e149c64f020496ed046",
       "protocol": "Only progress may update bundle scalar tables. Finish verifies the exact sealed manifest and every member, generates final scalar views from temporary JSON copies, and publishes the original segment.json and post_seal views directly to the Git receipt directory.",
-      "status": "Updated publisher loaded successfully for ordinary progress. First actual finish/segment publication has not occurred yet.",
-      "scope": "Current implementation admits schema-1 first-segment bundles; later schema-2 bundles require their own explicit member-set support."
+      "status": "Actual first coarse finish succeeded without changing the sealed original files; seven synthetic publication contract checks passed locally at 23:23:40 UTC.",
+      "scope": "Schema 1 and schema 2; explicit/inherited source epochs and axis witnesses checked. Derived views are written only outside the sealed bundle.",
+      "script_sha256": "5fbd3603629f76c971c27738e94f17582eb42030a6a9b41cac95762d8810039a",
+      "software_qa": {
+        "path": "results/amplitude_c813950b/software/sealed_cycle_publication_20261202_c813950b.json",
+        "bytes": 904,
+        "sha256": "1e93dba74a16f801978edb4ff4bb8bc6917512052206b3b35492713208834fbf",
+        "git_blob": "973715d4d2feabac1f1cfd86fc1d2f9e6971f980"
+      }
     },
     "next_segment_algorithm": {
       "numerical_source": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
@@ -485,12 +557,149 @@
       },
       "kernel_reference": "093b3bdce9144e775fbf868f15e6754bb9cdf166",
       "unchanged_previously_tested_kernel_files": 15,
-      "status": "Ready for explicit continuation only after the respective first segment closes; no successor physical segment has been launched."
+      "status": "Actual eight-entry coarse sealed predecessor passes b81 migration checks. Its unique main-only launch request is in the active integration push loop. Fine successor still waits for its own sealed first segment; no duplicate launch.",
+      "coarse_migration_sha256": "674c3cb374e084e246ca803c54abe505a9c258cd86804ef1af0c8b80a0747f78",
+      "coarse_prepared_request_commit": "a5d82aae6daf38c482e75251c47eaeb6752b7d88"
+    },
+    "latest_prefix_packet": {
+      "path": "results/amplitude_c813950b/snapshot_20261202T2355Z/serial_angle_points.csv",
+      "bytes": 44395,
+      "sha256": "9825707f429bee1e60d853b85cdeb0526add6bfb8cc1f870c9c99ba250db251e",
+      "git_blob": "097e64a65c49c14f8443a6d8e8ab5bb02e34b8b6"
+    },
+    "partial_latest_previous": [
+      {
+        "run_id": "46948623547",
+        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "level": "P-F24-L12x16",
+        "accepted_steps": 6,
+        "table_git_blob": "509aaaa62ad1555f439b5889b4d0318b10a713d8",
+        "alpha_deg": 37.5,
+        "C_mm": 2.168632893311404,
+        "U_J": 0.04443616821759003,
+        "Um_J": 0.0002697391970676049,
+        "Ub_J": 0.04416642902052243,
+        "torque_Nmm": 39.44307610966622,
+        "native_ray_dual": 1.9819807011490567e-08,
+        "state_sha256": "4246e40d8fa4801dd1f905de43797ded8cf3c4bc15fdf7733e88aa040709f96f",
+        "parent_sha256": "71e2858f0e7b4abf3dc68a139d30779be8dc3f92c5e20a982263e074d37c0bc9",
+        "inertia": {
+          "positive": 567,
+          "negative": 0,
+          "near_zero": 0,
+          "full_checked": true
+        },
+        "integration": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+        "configured_peak": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+        "actual_peak_search": false
+      },
+      {
+        "run_id": "46949320372",
+        "source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "level": "P-F24-L24x32",
+        "accepted_steps": 4,
+        "table_git_blob": "43a8d71171c7425d2ead1dba71796eea6452eefe",
+        "alpha_deg": 22.5,
+        "C_mm": 6.197481825670835,
+        "U_J": 0.024949979951688375,
+        "Um_J": 0.0005871684419331739,
+        "Ub_J": 0.02436281150975517,
+        "torque_Nmm": 90.62007509659271,
+        "native_ray_dual": 5.697851281075573e-08,
+        "state_sha256": "eaef31069757ead3897d092499cd2cc268db49486dc24a05d2d6e5cebe828920",
+        "parent_sha256": "b53996df2be232abaaa0f2907a1cf4200c5611ed8895f6e72788c873162f6816",
+        "inertia": {
+          "positive": 2247,
+          "negative": 0,
+          "near_zero": 0,
+          "full_checked": true
+        },
+        "integration": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+        "configured_peak": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+        "actual_peak_search": false
+      }
+    ],
+    "partial_latest": [
+      {
+        "level": "P-F24-L12x16",
+        "alpha_deg": 45.46875,
+        "C_mm": 5.114819521302748e-19,
+        "U_J": 0.04704531312210311,
+        "Um_J": 0.00014104948310233423,
+        "Ub_J": 0.046904263639000875,
+        "torque_Nmm": 9.49183888030794e-18,
+        "radial_force_N": 0.15183694329230316,
+        "orientation_kkt_dual_sqrt_Nmm": 2.191078745240018e-09,
+        "state_sha256": "1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9",
+        "parent_state_sha256": "098edbfd176207a3c633913cad9f2fa20f15be60a705254f675b6c97300227cf",
+        "state_source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "state_source_run_id": "46948623547",
+        "receipt_sha256": "f2ff81dead54ad598db2ff3833a2f892db576d8e70beba6104a81afe1eb5434c",
+        "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+        "configured_peak_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+        "peak_search_performed": "False",
+        "active_zero": "True",
+        "critical_positive": "566",
+        "critical_negative": "0",
+        "critical_near_zero": "0"
+      },
+      {
+        "level": "P-F24-L24x32",
+        "alpha_deg": 37.5,
+        "C_mm": 2.2535066312724426,
+        "U_J": 0.04341550750239273,
+        "Um_J": 0.0008951965031472984,
+        "Ub_J": 0.04252031099924542,
+        "torque_Nmm": 40.34707226307944,
+        "radial_force_N": 1.4445319163058912e-08,
+        "orientation_kkt_dual_sqrt_Nmm": 1.2246524110072948e-08,
+        "state_sha256": "f5434bff7e9b5e6d0392a712eed675a3d9db8b28b6eec9dd990fc420f86a774d",
+        "parent_state_sha256": "8653ae6badffaa6fdd71152be200d402b427212bd76e5bb8a99c836b011fb312",
+        "state_source_commit": "acc8b37ef68a63144b8880ae27609d954f0f36a9",
+        "state_source_run_id": "46949320372",
+        "receipt_sha256": "9d91fb075c60549b57bee6104037086cc9160886d605424f402a620ad2566070",
+        "integration_sha256": "0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01",
+        "configured_peak_sha256": "69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750",
+        "peak_search_performed": "False",
+        "active_zero": "False",
+        "critical_positive": "2247",
+        "critical_negative": "0",
+        "critical_near_zero": "0"
+      }
+    ],
+    "first_sealed_segment": {
+      "run_id": 46948623547,
+      "artifact_id": 15668627884,
+      "zip_bytes": 109150,
+      "zip_sha256": "bd5c7e5b8cc2697b84f8df7d6b47128645ec6f49077b4ff1f86d095b5fa69152",
+      "segment_sha256": "18ba400b0777b8105a5930990e279ebed77c3d2c734bf214c0f3c4419f98abbf",
+      "checkpoint_sha256": "2456852a4dd2ea3f18280e0b20035c349a3e229a2671fd12991df78558b666d0",
+      "accepted_entries": 8,
+      "sealed_members": 24,
+      "last_entry_sha256": "12b9b6b672491402f0e4550d3ec299cbf507f543695e79f5bb4594e2c1dfaddb",
+      "last_state_sha256": "1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9",
+      "last_alpha_deg": 45.46875,
+      "last_C_mm": 0,
+      "strict_zero_complementarity": true,
+      "post_seal_table_sha256": "f2ff81dead54ad598db2ff3833a2f892db576d8e70beba6104a81afe1eb5434c",
+      "status": "actual official ZIP and all members verified; actual finish publication succeeded; failed angular refinements retained as unaccepted attempts"
+    },
+    "partial_spatial_at_37p5deg": {
+      "formula": "100*abs(fine-coarse)/abs(fine)",
+      "relative_pct": {
+        "C_mm": 3.7662963482434715,
+        "U_J": 2.3509127818926125,
+        "Um_J": 69.86815787156608,
+        "Ub_J": 3.8713687237758503,
+        "torque_Nmm": 2.240549568302731
+      },
+      "status": "C fails 2%; U and torque fail 1%; full trajectory convergence unresolved.",
+      "same_actual_axis_identity": true
     }
   },
-  "private_root_readme_checked_utc": "2026-12-02T22:42:49Z",
+  "private_root_readme_checked_utc": "2026-12-03T00:22:56Z",
   "private_root_readme_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7",
-  "public_latest_actual_pull_head_note": "This is the last directly recorded pull HEAD; later successful actual pull/rebase timestamps and pushed commits are listed separately.",
+  "public_latest_actual_pull_head_note": "Recorded actual successful pull/rebase with immediately checked root/topic README. The ongoing integration loop checks them again after every later pull; later integration receipts may supersede this observation.",
   "original_failed_state_recovery": {
     "run_id": 46960908826,
     "launch_commit": "cda48547c6f8f353420872f9ed9ebda1b8c3316e",
@@ -499,7 +708,7 @@
     "request_sha256": "7b83230fe55a9137aa7aa27635e07d083e50791ff58f85e848a111d23793378b",
     "corrected_state_count": 12,
     "reused_original_native_state_count": 14,
-    "status": "Both from_A and from_B lanes in progress at 21:56 UTC; no recovered physical result accepted yet.",
+    "status": "completed: all 26 states pass native stationarity and fixed-q true-H inertia; 12 prior failures corrected and 14 already-qualified native states reused byte-for-byte. Complete spatial gates pass 0/26.",
     "provenance": "Per-row native run, commit, scripts and parent hashes are distinct from the packaging run.",
     "from_B": {
       "status": "completed; all thirteen native states pass stationarity and fixed-q true-H checks; no spatial acceptance",
@@ -518,7 +727,60 @@
       ],
       "scope": "Per-row original producer and retry producer remain distinct; the original failed records are preserved."
     },
-    "from_A_status": "Still running at last observation; not declared complete."
+    "from_A_status": "completed; all thirteen native states pass, with original accepted fields retained",
+    "from_A": {
+      "receipt": "results/amplitude_c813950b/runs/46960908826/retry-H150h060-L12-a30-from_A/H150-h060_P-F24-L12x16_a30_from_A.json",
+      "receipt_git_blob": "5db5a64a3df2d0394c98c6064885ca838760bfe1",
+      "receipt_sha256": "dd2dd8934ae7e955408df14980c50c923f3c7d7fa2c44a69a156eb8addd6e74e",
+      "comparison_commit": "50a02def68f6220496f3cc4e93f59538a41863d5",
+      "qualified_pairs": 13,
+      "all_required_observables_pass_pairs": 0
+    },
+    "complete_spatial_gate": {
+      "path": "results/amplitude_c813950b/retry_h060_alpha30_complete_spatial_gate.json",
+      "bytes": 9379,
+      "sha256": "a04fa2dfc49fbe9009ea7bc71bb6fb77e60315ed3635aa8c77126458596d76fb",
+      "git_blob": "1d7d561fa521d4f62925a1302052ef0d3f21acc0"
+    },
+    "combined_counts": {
+      "qualified_native_pairs": 26,
+      "all_required_observables_pass_pairs": 0,
+      "actual_python_against_saved_V8_comparisons": 258,
+      "maximum_native_dual_sqrt_Nmm": 1.940036e-05
+    },
+    "spatial_relative_pct_ranges": {
+      "U": [
+        2.055,
+        3.1143
+      ],
+      "Um": [
+        31.009,
+        84.85
+      ],
+      "Ub": [
+        3.8464,
+        4.141
+      ],
+      "membrane_peak": [
+        18.961,
+        76.62
+      ],
+      "inner_face_peak": [
+        4.306,
+        11.422
+      ],
+      "nonzero_torque": [
+        1.61736,
+        2.00857
+      ]
+    },
+    "same_fraction_lane_agreement": {
+      "max_abs_U_J": 2.78e-17,
+      "max_abs_membrane_peak_percentage_points": 1.17e-13,
+      "max_abs_radial_force_N": 2.8e-12,
+      "max_abs_torque_Nmm": 8.41e-11,
+      "scope": "Scalar agreement of both relaxed fixed-amplitude directions; not a proof of coefficient equality, a global minimum, or a native orientation-cycle hysteresis result."
+    }
   },
   "continuation_software_gates": [
     {
@@ -649,6 +911,16 @@
         }
       ],
       "scope": "Software/source-preservation check; no new shell equilibrium or physical convergence claim."
+    },
+    {
+      "commit": "ac5e67a1a953c78959f5f574acb0108319a1ad58",
+      "receipt": {
+        "path": "results/amplitude_c813950b/software/sealed_cycle_publication_20261202_c813950b.json",
+        "bytes": 904,
+        "sha256": "1e93dba74a16f801978edb4ff4bb8bc6917512052206b3b35492713208834fbf",
+        "git_blob": "973715d4d2feabac1f1cfd86fc1d2f9e6971f980"
+      },
+      "status": "seven actual passed publication-contract checks; no physical model construction or solve"
     }
   ],
   "L48_zero_field": {
@@ -659,7 +931,7 @@
     "parent_state_sha256": "88ef75de37ce12d4b6825600922c4a4d1fc48b0040088f868a8835834182cd98",
     "coefficients": 9070,
     "compact_stride": 16,
-    "status": "Original-grid repair is running. Exact original grid and six-jet transfer passed; destination relaxation has begun. No stationary L48 result or spatial acceptance yet.",
+    "status": "repaired run completed native fixed-q equilibrium, true-H inertia, same-field G4/G6 and angular peak checks; L24-to-L48 spatial comparison fails",
     "scope": "One fixed-q zero field. Source evaluated through a light view; six jets and energy replay distinguish approximate transfer from independent destination equilibration. No exact nested-space claim.",
     "failed_attempt": {
       "dimension": 9070,
@@ -673,9 +945,9 @@
         4.16e-17
       ],
       "manufactured_pole_mode_max_six_jet_errors": [
-        5.78e-8,
-        0.00000177,
-        0.00000367,
+        5.78e-08,
+        1.77e-06,
+        3.67e-06,
         0.000104,
         0.000113,
         0.000357
@@ -694,7 +966,7 @@
       "wrapper_source": "0ab4425a2fcc0d7e9489e94eb380d4f6b076b1a1",
       "physical_source": "b12c86175c1abcac29da3103269ece02bc61310f",
       "donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
-      "status": "in_progress; actual worker entered frozen physical driver 2026-12-02T22:32:08Z",
+      "status": "completed_G4_G6_and_angular_peak_check; no spatial acceptance",
       "scope": "Unique repaired restart, original failure preserved. Direct 20-parameter original G4 before same-partition independent G6.",
       "directory": "results/amplitude_c813950b/runs/46973500651/L48-zero-H150-h060-P-F24-a30-exact-axes/",
       "transfer_receipt": "results/amplitude_c813950b/runs/46973500651/L48-zero-H150-h060-P-F24-a30-exact-axes/transfer.json",
@@ -744,7 +1016,241 @@
         "after_compact_reference_dual": 0.16136247765278153,
         "direction_tangent": "compact",
         "status": "accepted original-span energy descent, not a stationary result or a true-H stability certificate"
-      }
+      },
+      "final_receipt": {
+        "path": "results/amplitude_c813950b/runs/46973500651/L48-zero-H150-h060-P-F24-a30-exact-axes/pilot.json",
+        "publication_commit": "5d77b470b875334d11efae7bd48ba92b05be2797",
+        "git_blob": "e90c3cc6345ecd6b6d548f054f4a221808157d3e",
+        "sha256": "478fc804d6751fcbee013a2651dfae28659542491bd639a1df5bc11d4f5785f2"
+      },
+      "official_artifact": {
+        "id": 15666035590,
+        "bytes": 188767,
+        "zip_sha256": "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1",
+        "status": "actual local ZIP SHA verified and final JSON read"
+      },
+      "final_G4": {
+        "state": {
+          "file": "destination_native_00.npy",
+          "sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+          "coefficients": 9070
+        },
+        "original_hessian_sha256": "f4f3ab3bce1d058b51f704776ee414a55a209c095e42974fe87ef519982d61a4",
+        "inertia": {
+          "negative": 0,
+          "near_zero": 0,
+          "positive": 9062,
+          "method": "sparse_core_and_pivoted_border",
+          "full_inertia_checked": true
+        },
+        "native_dual": {
+          "dual": 3.1799554101338104e-07,
+          "KKT_relative_residual": 4.180553467284798e-12,
+          "natural_Hessian_sha256": "a8330b1849059d44bf0eb880a3dbe8fa790e632f1900f4ee5c8d212ad2210dae"
+        },
+        "frame": {
+          "polar_cap_midpoint_mm": [
+            -4.876476703485286e-16,
+            -1.3657747526621914e-16,
+            0.0
+          ],
+          "polar_chord_z_mm": 150.3810461115746,
+          "polar_chord_xy_mm": [
+            1.4152492537588816e-20,
+            -4.757243568941045e-20
+          ],
+          "polar_circumferential_mean_mm": -6.905217960362285e-19,
+          "polar_radial_mean_mm": 11.97305065021105,
+          "rigid_orbit_rank": 6,
+          "rigid_orbit_singular_values": [
+            2.4700948296359866,
+            2.470094829635986,
+            1.0000000000000002,
+            1.0,
+            1.0,
+            0.19666421580890833
+          ],
+          "frame_proper": true
+        },
+        "rays": [
+          {
+            "alpha_deg": 0.0,
+            "force_N": -8.847004676563987,
+            "curvature_N_per_mm": 0.7673219547143324
+          },
+          {
+            "alpha_deg": 30.0,
+            "force_N": -4.4235023382819945,
+            "curvature_N_per_mm": 0.9519908899460168
+          },
+          {
+            "alpha_deg": 45.0,
+            "force_N": -3.116290958358271e-16,
+            "curvature_N_per_mm": 1.0135472016900071
+          },
+          {
+            "alpha_deg": 60.0,
+            "force_N": 4.423502338281992,
+            "curvature_N_per_mm": 0.95199088994616
+          },
+          {
+            "alpha_deg": 90.0,
+            "force_N": 8.847004676563987,
+            "curvature_N_per_mm": 0.7673219547143324
+          }
+        ],
+        "q_hessian_N_per_mm": [
+          [
+            0.7673219547143324,
+            -8.273593688550582e-14
+          ],
+          [
+            -8.273593688550582e-14,
+            1.0135472016900071
+          ]
+        ],
+        "change_from_archived_L24": {
+          "U_J": {
+            "coarse": 0.046097984150018805,
+            "fine": 0.044366173347393324,
+            "absolute": 0.0017318108026254803,
+            "relative": 0.03903448668121905
+          },
+          "Um_J": {
+            "coarse": 0.0009310231754725346,
+            "fine": 0.0016038853725708097,
+            "absolute": 0.0006728621970982751,
+            "relative": 0.4195201281870715
+          },
+          "Ub_J": {
+            "coarse": 0.04516696097454626,
+            "fine": 0.04276228797482249,
+            "absolute": 0.0024046729997237726,
+            "relative": 0.05623349716786885
+          },
+          "dU_dqx_N": {
+            "coarse": -9.133704484225158,
+            "fine": -8.847004676563987,
+            "absolute": 0.2866998076611704,
+            "relative": 0.032406426597766796
+          },
+          "mid_peak_pct": {
+            "coarse": 0.0655984127088935,
+            "fine": 0.0849285234143405,
+            "absolute": 0.019330110705447004,
+            "relative": 0.2276044599426421
+          },
+          "inner_peak_pct": {
+            "coarse": 0.49108607249978337,
+            "fine": 0.48638764997702266,
+            "absolute": 0.0046984225227607035,
+            "relative": 0.009659831048306141
+          },
+          "outer_peak_pct": {
+            "coarse": 0.5376704176685336,
+            "fine": 0.4924994869728478,
+            "absolute": 0.04517093069568584,
+            "relative": 0.09171772131851211
+          },
+          "face_peak_pct": {
+            "coarse": 0.5376704176685336,
+            "fine": 0.4924994869728478,
+            "absolute": 0.04517093069568584,
+            "relative": 0.09171772131851211
+          }
+        },
+        "total_energy_change_within_1pct": false,
+        "observables": {
+          "U_J": 0.044366173347393324,
+          "Um_J": 0.0016038853725708097,
+          "Ub_J": 0.04276228797482249,
+          "mid_peak_pct": 0.0849285234143405,
+          "inner_peak_pct": 0.48638764997702266,
+          "outer_peak_pct": 0.4924994869728478,
+          "face_peak_pct": 0.4924994869728478,
+          "B_registered_rms_mm": 0.03322658154989147,
+          "gauge_only_dual_residual": 7.209311436254871,
+          "gauge_only_stationary_at_tolerance": false,
+          "min_area_ratio": 0.9991815964481688,
+          "projected_gradient_dual_norm": 3.1771495657629987e-07,
+          "dU_dqx_N": -8.847004676563987,
+          "dU_dqy_N": 2.3009370212396054e-16
+        }
+      },
+      "G6_same_field": {
+        "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+        "changes": {
+          "U_J": {
+            "coarse": 0.044366173347393324,
+            "fine": 0.04436617331444046,
+            "absolute": 3.295286266080666e-11,
+            "relative": 7.427474627405164e-10
+          },
+          "Um_J": {
+            "coarse": 0.0016038853725708097,
+            "fine": 0.0016038853449903852,
+            "absolute": 2.7580424489387356e-11,
+            "relative": 1.7196007542267736e-08
+          },
+          "Ub_J": {
+            "coarse": 0.04276228797482249,
+            "fine": 0.042762287969450134,
+            "absolute": 5.372355338373325e-12,
+            "relative": 1.256330190332986e-10
+          },
+          "dU_dqx_N": {
+            "coarse": -8.847004676563987,
+            "fine": -8.84700465345009,
+            "absolute": 2.311389657450036e-08,
+            "relative": 2.6126239874290753e-09
+          }
+        },
+        "total_energy_change_within_1pct": true,
+        "native_G4_reference_on_G6_gradient": {
+          "dual": 1.9202761888653196e-06,
+          "KKT_relative_residual": 1.609433758325159e-12,
+          "natural_Hessian_sha256": "a8330b1849059d44bf0eb880a3dbe8fa790e632f1900f4ee5c8d212ad2210dae"
+        },
+        "native_G4_reference_dual_pass": true,
+        "observations_within_2pct": true,
+        "transverse_force_absolute_change_N": 1.4744160963701926e-14,
+        "compact_reference_dual_pass": true,
+        "scope": "positive G6 on unchanged G4 coefficients, measured in existing reference metrics; independent G6 Hessian and G6 equilibrium not computed"
+      },
+      "angular_peak_check": {
+        "state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+        "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+        "native_peak_grid_identity": "5383a0fc946ae9b75e311b3988b2718218708d23d79e111f92ee7bcbd73375a9",
+        "changes": {
+          "mid_peak_pct": {
+            "coarse": 0.0849285234143405,
+            "fine": 0.0849285234143405,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "inner_peak_pct": {
+            "coarse": 0.48638764997702266,
+            "fine": 0.48638764997702266,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "outer_peak_pct": {
+            "coarse": 0.4924994869728478,
+            "fine": 0.4924994869728478,
+            "absolute": 0.0,
+            "relative": 0.0
+          },
+          "face_peak_pct": {
+            "coarse": 0.4924994869728478,
+            "fine": 0.4924994869728478,
+            "absolute": 0.0,
+            "relative": 0.0
+          }
+        },
+        "observations_within_2pct": true,
+        "scope": "same positive G4 integration and radial peak nodes; union of the original 512 and additional odd azimuths"
+      },
+      "elapsed_s": 2151.5389326789996
     }
   },
   "fine_zero_peak_location": {
@@ -839,9 +1345,9 @@
     },
     "independent_summary_comparison": "50 summary items agree between actual V8 and actual Python calculation within 1e-10."
   },
-  "latest_report_update": "e5e78cc33f2b58e0087dcc5b337cb311b1b1d1e1",
+  "latest_report_update": "c6f308e113446663e0aaf5753a3e1a8889bae3ba",
   "latest_reproduction_update": "5d5fb1bbd40389c4b696161afba896d9a3e9568e",
-  "root_rule_observation_time_scope": "Clock timestamp of the batched API observations.",
+  "root_rule_observation_time_scope": "Actual local pulls since executor restoration, separate from outage-era API observations. Public root 7995ed48..., private root ed9da425..., topic README 97184886... are unchanged.",
   "original_cap_rule_portability": {
     "helper_commit": "cfeb4f8f840d78ddf96a64fa329e892b600c1cb5",
     "helper_git_blob": "f4bbe52278fd4f45f5a5afaab146c7abbb0659dd",
@@ -880,7 +1386,14 @@
   "report_detail_archive": {
     "file": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
     "commit": "4a9c633bfd58867add4dde6bbf69a459f9977fce",
-    "scope": "Prior own section 11.7 values preserved, relative links adjusted. Main REPORT with two actual new figures was 98,746 UTF-8 bytes at commit 595684cba47a6fba1880ae963e4cd69419dc055c."
+    "scope": "Only this session section 11.7 was replaced; its previous complete text was archived with relative links corrected. Report content before 11.7 preserved byte-for-byte in this revision; accepted old numerical values unchanged.",
+    "latest_commit": "ffe9a47b52d9452f4238f13485b89985c2f23936",
+    "latest_file": {
+      "path": "notes/AMPLITUDE_POLAR_READBACK_c813950b.md",
+      "bytes": 12060,
+      "sha256": "f410bbc114ca123b398615d108dcb18bebaff5f9dc8369041900672030bed1b1",
+      "git_blob": "be72e17b0f9207cea494308de25fb5621bf55c1c"
+    }
   },
   "frozen_curve_snapshot": {
     "helper_commit": "c2390470e71a41758c31d90cd29c28f8aa007e29",
@@ -889,7 +1402,7 @@
     "plot_source": "89a4b944f890942d66738a4abcf43741c8813217",
     "request_sha256": "4d432e084c1142ae0eb664ee280b59f00c3218f3294d3a984eb9795bb691f516",
     "host_run": 46933018738,
-    "status": "completed and published; no physical solve, not visually inspected yet",
+    "status": "completed and published; actually visually inspected after executor restoration. Historical 104+8 packet retained unchanged; current larger packet listed separately.",
     "scope": "104 fixed-C states and 8 native-history prefix points from immutable small receipts; two PNGs and scalar CSVs, no field arrays or physical solves.",
     "publication_commit": "d78e9f9cf7a23b3180fb5353e67c09315b9cbce8",
     "manifest": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/curve_snapshot_2150_c813950b_manifest.json",
@@ -930,6 +1443,133 @@
   },
   "manifest_schema": "q151.engineering-session.v1",
   "paths_relative_to": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202",
-  "updated_utc": "2026-12-02T22:47:50Z",
-  "parent_manifest": "SOURCE_MANIFEST.json"
+  "updated_utc": "2026-12-03T00:27:57Z",
+  "parent_manifest": "SOURCE_MANIFEST.json",
+  "git_delivery": {
+    "checkpoint_branch": "Mech-q151-c813950b-20261202-checkpoint01",
+    "latest_confirmed_push": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+    "source_policy": "Single-writer fast-forward checkpoint branch; never rebased or forced. Its own branch-only requests are distinct from the main-only cycle launch request.",
+    "main_software_gate_push": "ac5e67a1a953c78959f5f574acb0108319a1ad58",
+    "main_integration_status": "The collected numerical code, reports, tables, plots and native coarse-cycle successor request are in one actual pull/rebase/push loop. Repeated remote non-fast-forward responses are followed by immediate pull/rebase; not yet marked delivered here."
+  },
+  "api_recovery": {
+    "exhausted_core_quota": 5000,
+    "official_reset_utc": "2026-12-03T00:19:08Z",
+    "status": "Backoff completed; official cycle and fold ZIP downloads succeeded after reset. No encoded arrays read via MCP.",
+    "local_zip_verified_count_since_reset": 6
+  },
+  "meridian_direction_readback": {
+    "path": "results/amplitude_c813950b/l48_directional_readback_c813950b.json",
+    "bytes": 18197,
+    "sha256": "6d521b8b25c4c612914ab5b50f5f3783249170857b7aec1ab5fddb2390c108fe",
+    "git_blob": "b345180b08a9d9e24cb8043a62d9043a626a6846",
+    "scope": "Position-constrained projections of saved fields, not independent equilibria. Meridian coarsening accounts for much larger energy sensitivity than angular coarsening. The band sum is the sum of absolute signed band-integrated energy changes."
+  },
+  "meridian_local16": {
+    "run_id": 47002812056,
+    "launch_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+    "source_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
+    "status": "unique queued Actions run observed 2026-12-03T00:23:12Z; no physical result yet",
+    "request": {
+      "path": "parameters/amplitude_meridian_local16_branch_c813950b.json",
+      "bytes": 458,
+      "sha256": "247d2f8f9b148505785ccbb406beea6bde078d16b5506147625eafc865f1b071",
+      "git_blob": "d770814fc23f6cab8ae6a2f8550d5fc741aa16ae"
+    },
+    "parameters": {
+      "path": "parameters/amplitude_meridian_local16_c813950b.json",
+      "bytes": 4323,
+      "sha256": "eba1f083a01036fe94560d8e1d8e377c79e81629359ae1a4d337354cf52f0f8e",
+      "git_blob": "e1f433089cbda6f129aabca9312ad36aefed3af3"
+    },
+    "driver": {
+      "path": "scripts/run_meridian_local16_c813950b.py",
+      "bytes": 19371,
+      "sha256": "afbace9ceb7145cb7fc9b748adf6ab7cea3440719443497c59d37dbc1cb7684b",
+      "git_blob": "9d204c0351e3fc46949c2f942a734ac152de276d"
+    },
+    "core": {
+      "path": "scripts/amplitude_free_spline.py",
+      "bytes": 37182,
+      "sha256": "9913d95eec772c09077ef9cb888ecbcb3d3e8ce25f4c30c4760b9b427170db62",
+      "git_blob": "d5a7af91b3c1a92a37fb279e39b9f87017fe986b"
+    },
+    "actual_saved_field_insertion_qa": {
+      "path": "results/amplitude_c813950b/meridian_insert_l48_actual_qa_c813950b.json",
+      "bytes": 1578,
+      "sha256": "cff1c3ff75aad4842c04d69e75e4871c34e80cebe81a5f8e55cff8e07c5b3d94",
+      "git_blob": "a60353e02c9d7b7b33c8b268ac09e27e720fccd4"
+    },
+    "parent_state_sha256": "ba21b59412de4077ad2a9f282625347316578a2225bec5278262a0b24e30ec50",
+    "source_coefficients": 9070,
+    "refined_coefficients": 12142,
+    "central_old_span_indices": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31
+    ],
+    "protocol": "On common N96 quadrature independently equilibrate and check the original L48 space for G4/G6, then exact Boehm-insert the central sixteen meridian spans, verify all six jets and controls/energy, and equilibrate/check the refined space. True-H inertia and native-H0 residual gates apply to each space/rule; peak angular and spatial gates remain explicit.",
+    "runtime_choice": "Actions runner selected because local available RAM was about 3.8 GiB while the pilot was estimated at 4-5.5 GiB RSS plus local temporary storage. Local resumable driver exists but no duplicate local physical run was started."
+  },
+  "latest_curve_snapshot": {
+    "analysis_run": "local-c813950b-20261203T000203Z-curves2355",
+    "source_ref": "2cd2a4688909b7be04a9e60ba7fb806ff87b35d1",
+    "data_ref": "7adf174b51663279a26d59e76d51b4996bb598ba",
+    "helper_sha256": "cc52f77230084861ee6d64b1c2209d58f34ef8af1d3d524e2245065de98e0d09",
+    "request_sha256": "907dc1ded0eafcf5185f0807b9279a6e20368712fa73720de53bbb45eb864d3d",
+    "fixed_rows": 182,
+    "serial_rows": 46,
+    "physical_solves": 0,
+    "arrays_opened": 0,
+    "files": {
+      "fixed_amplitude_energy_profiles.png": {
+        "bytes": 268866,
+        "sha256": "18b36264d5c755f28157c6d56e55322c0c1a2362ecb62170641c4f9c79030860"
+      },
+      "fixed_profile_points.csv": {
+        "bytes": 97262,
+        "sha256": "7ef17c3ba6a3b3ef1e0ea4f968976136c54c01c66128593700c0bf456744eb49"
+      },
+      "fixed_spatial_comparisons.csv": {
+        "bytes": 64198,
+        "sha256": "2df9223c8fe6eb07c517f50c2dce623782f6d97134583b6537000f42fac83447"
+      },
+      "native_orientation_response.png": {
+        "bytes": 333868,
+        "sha256": "9994cd758e2a84c70c943b350f76e5cf54ad5f55c06f9cb3fc00510075ec9abf"
+      },
+      "serial_angle_points.csv": {
+        "bytes": 44395,
+        "sha256": "9825707f429bee1e60d853b85cdeb0526add6bfb8cc1f870c9c99ba250db251e"
+      }
+    },
+    "directory": "results/amplitude_c813950b/snapshot_20261202T2355Z/",
+    "manifest": {
+      "path": "results/amplitude_c813950b/snapshot_20261202T2355Z/figure_sources.json",
+      "bytes": 44768,
+      "sha256": "d9bf5c4005a0f5484d5c65b5174ef401c9be9ca4e00e67bce8b8eed09034124c",
+      "git_blob": "d9cc249dc2fc6b92c320e34372293893bf11a103"
+    },
+    "publication_commit": "7a488461793fb4e3959c13fbab77e363dbb09646",
+    "status": "Two PNGs actually generated and visually inspected; 182 fixed-C states and 46 native-prefix points; unpassed spatial/full-cycle gates explicitly shown."
+  },
+  "latest_report_file": {
+    "path": "REPORT.md",
+    "bytes": 99161,
+    "sha256": "c33afaed87da507365c52ac86c2d26a85f74abe69f74c76c6a2e7015d70c988a",
+    "git_blob": "062646f7f18ba3abe3ff8655fade8e7256bc67b1"
+  }
 }
