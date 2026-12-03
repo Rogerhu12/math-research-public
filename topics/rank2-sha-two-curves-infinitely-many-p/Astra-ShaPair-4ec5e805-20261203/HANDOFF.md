@@ -50,6 +50,8 @@
 
 - R28：原有限整线就是f0之核，trace因子−(p+1)为单位；逐源Selmer阶迫真正低X/Y/Z字为零，bothbad时R26每一项单独零。仍无无限非零。
 
+- R29：原K₂相对边界准确集中于O、X，给实际Somekawa及Kummer杯积零；奇部constant闭合在p^m层恰耗p^m，未消Tate权。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -57,8 +59,8 @@
 
 ## 最新同步与当前工作
 
-public_read_commit: 06d252fb2a02e967858cb39a344e7ac2947c0449
-public_pull_time: 2026-12-03 21:05 台北；根及题面差异为空。
+public_read_commit: 9a4590117b3658b853c66672bd3b5f39c1dfe077
+public_pull_time: 2026-12-03 21:07 台北；根及题面差异为空。
 private_read_commit: da9ff0b3c992291f1e5c0966d26bd51cc7c98ee8
 private_pull_time: 2026-12-03 20:56 台北；根差异为空，QUEUE多会话登记未变。
 

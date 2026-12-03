@@ -61,3 +61,5 @@
 - 2026-12-03 20:42（台北）：登记R28原整有限线与低字逐项消失；亲读BKO正式(2.6)/(2.8)含π逆幂图及Lemma2.2、McConnell§4.1和#16R20，精算真trace单位而非假定exp*整。逐式核principal两位数变换、两局部基轨道度及AH三角单位。20:38私库真实pull尝试因环境不可用失败，API核新head根未变；继续实际degree2/3非零与原normal p-unit全局接口。
 
 - 2026-12-03 21:06（台北）：终端恢复后重建两库部分克隆并真实pull，根及题面无变；补录R26–R28远端提交和恢复读点。更新全局GAPS，纳入#16R39整个反圆分平面零及原strict长度≤4入口、#14R53残余型和R54原log-moment、holonomy与Ogus适用范围；继续原低字非零和原normal Hilbert读数，主目标未完成。
+
+- 2026-12-03 21:06（台北）：登记R29固定分母的原两点相对K₂类；亲读Kahn–Yamazaki2013 Def5.1/Rem5.2，补proper étale localization直接证原全层Kummer杯积零。核奇部Pic张量及ordinary真轨道的恰p^m成本，明确Q/K的Artin域差别；继续原normal与低字非零。

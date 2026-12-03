@@ -96,3 +96,7 @@ R21 的原六法向系数现已彻底去掉未知共同截面常数和移动 LT 
 ## R28 后的单源低字入口
 
 原有限线整归一化已付，通常无限迫每个真实 A_word(r,h)、B_word(r,h) 在 r+h≤3 为零，A^-_r亦然。于是无需靠两源最后交换或行间抵消，R26各乘积已逐项消失。一个degree2或3原字非零就足以该曲线usual primary有限；所需无限素数见证仍未付。无条件rank2已使R27三个Taylor数各自为零，不再将它们列为可非零候选。辅助局部基上的非零数不代表原global源上的非零。
+
+## R29 后的真实相对边界
+
+固定分母的相对K₂类及其全层Kummer杯积已付；偶部没有h¹，奇部用baseconstant symbols关闭在原ordinary p^m层需恰p^m，不能伪装成统一整proper类。inverse Tate twist后K上Artin边界仍有J反圆分线；尚须把真实相对类、全部边界及规范化接到#16R31/R33两个指定moving primitives的差。未得无穷p通常上界。
