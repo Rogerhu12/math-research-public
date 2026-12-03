@@ -1,0 +1,48 @@
+{
+  "schema": "q151-M16-to-M20-at-signed-K24-outgoing30-v1",
+  "fixed_K": 24,
+  "target_M": 20,
+  "anchor": {
+    "kind": "K24-M16-terminal-30",
+    "direction": "increasing",
+    "index": 6,
+    "registered_parent_x_sha256": "83c31e1586be04893408d7910421038fb03bd02611500a5becf3d2345d962302",
+    "run": "47136847566",
+    "case": "contact-F15-outgoing30-K24-M12-to-M16",
+    "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+    "producer_sha256": "4f74efb353b9d9c1cb5fd8ac7536b388a0de8d244e500a200979e4b0fc243332",
+    "receipt_path": "results/runs/47136847566/extension-1-contact-F15-outgoing30-K24-M12-to-M16/run.json",
+    "receipt_sha256": "5739c912ba72caf559d903fcde6ef4eabb335d7d2679b2f4f88aeed6e9a4e9ca",
+    "artifact_id": 15745669192,
+    "zip_bytes": 70947149,
+    "zip_sha256": "7798a614a36a18739d6fef0732e561e35b810317a0c5453e28a2031ea7f67197",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "0bd90c91738cbf9d0e488dd76fd5db324c35b3c88f600e07b5a5336702a475ae",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "ecd54d8c6577171403aac69ad413def327747df08384e34dc66fa8742de31536",
+    "endpoint": "completed/41abac157d98812f7fb491924f5b47226875d4984511ff8e4dc192271764142b.npz",
+    "endpoint_sha256": "41abac157d98812f7fb491924f5b47226875d4984511ff8e4dc192271764142b",
+    "x_sha256": "439110aeb7e320c0e5c68791ea0651366d6872fb41bbb85c860a83952cc19f04",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.03928995715698827,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 16,
+      "theta_deg": 29.999999999999996,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "bca7225f10eb5cebe4d49a66df3cae9266752aab572f612f1e5240f8e5a8b46d",
+      "W_sha256": "da207a1c4f406b2db1e63bfea5b32820def40e5fc7c44a0ca1f0769af5dc83b8"
+    }
+  },
+  "terminal_loader_sha256": "140c1624ab0c4a09ca41a7255a58221f52a4738d8952a20b291cd0bd04e98e52",
+  "order_map_sha256": "468be7e0ff56e905da8a68d18b9567f7198b8b9d083650b03d556fd7664b47a4",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "scope": "Retain the entire signed 2385-dimensional equilibrium space; add 576 directions in harmonics 17 through 20 at fixed K24 and the original 30-degree finite-pad fixture. Check the force, torque, energy and global strain quantities on the forward branch. The target frame is saved in 128-row chunks so each uncompressed double block is smaller than five megabytes."
+}

@@ -1,0 +1,50 @@
+{
+  "center": {
+    "path": "results/runs/47110704060/extension-1-fold-source-a90-actual-K49-to-K65-G3-G5/output/rule_pair.json",
+    "sha": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d"
+  },
+  "upper": {
+    "path": "results/free_shell_fold_a90_actual_K65_upper_side_received_4f20805d.json",
+    "sha": "9d549bb04eedc54928d5abc3d3d69b4c846705099efd5c2a3ea177b351688205"
+  },
+  "lower": {
+    "path": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/source_side.json",
+    "sha": "70ce3d85cbc2d8e8f3f65934a3d51ba6f74875bf212afc13c913a503fc98975d",
+    "contract_path": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/side_contract.json",
+    "contract_sha": "d8c268e25161456ba4fd9c442bcbe2e96a4a7dc83c931c12faaa3fc7192f7fe8",
+    "recovered_center_path": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/saved_K65_center.json",
+    "recovered_center_sha": "b4ff415c0ac0d7d31edb6603b9938752cf40db76586c58ad9b0de118de25700e",
+    "manifest_metadata": {
+      "bytes": 220356,
+      "git_blob": "7863bdeb2cc5368a233c8e7fc75745da594aec98"
+    },
+    "run": 47125504537,
+    "job": 144320752196,
+    "art": 15748130120,
+    "ZIP": "10c25eac87a7df6f40097d9d8fc3db7c7ec40195501d5b8f17c1ec5b6cdc4551",
+    "ZIP_bytes": 429300718
+  },
+  "seams": {
+    "path": "results/runs/47141520823/extension-1-H060-five-independent-segments-two-sided-meetings",
+    "manifest_sha": "afcb40da8b55aca4238a5f1fe5ecdf93bcb5f542f67651d35e048b59a7d987f2",
+    "run": 47141520823,
+    "job": 144378122864,
+    "art": 15747541854,
+    "ZIP": "4439f7c682d81da2ca675f30500a5d920876608fb6c189a2f577f1f9b7dbc3bf",
+    "original_table": "results/H060_L2_fixed_125_4f20805d.csv",
+    "original_table_sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c"
+  },
+  "full": {
+    "path": "results/runs/47136847566/extension-1-D150-L2-actual-fixed-full-a30-45-60-90",
+    "manifest_sha": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+    "run": 47136847566,
+    "job": 144361235141,
+    "art": 15747771504,
+    "ZIP": "0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf"
+  },
+  "output_names": [
+    "free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json",
+    "amplitude_H060_L2_five_actual_interior_path_meetings_received_4f20805d.json",
+    "amplitude_D150_h060_four_actual_L2_full_anchors_received_4f20805d.json"
+  ]
+}
