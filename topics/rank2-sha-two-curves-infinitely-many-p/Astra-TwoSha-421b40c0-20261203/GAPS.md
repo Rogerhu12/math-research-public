@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 16:35 台北核查，随后合入本会 R23/R24。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 18:26 台北更新至 R36。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -210,3 +210,10 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 同一未tame扭的primitive Φ⁻_(+1)在真实p+1商的明确Tate基上，HT坐标为(a±i)/p和±pi。角投影e_(−1)把全部误差提高到p^(p−1)；R34同一period标度与de Shalit II.4.12/4.14的integral Katz measure相消。λ(𝔭)=1使固定四次Stark域在所选p位局部Qp；全局单位Norm(U^(p−1)−1)给vlogU=O(p/logp)，所以所需首层HT和严格非零，误差比值≥p−vlogU。此处不需非Wieferich假设。
 
 必须保留功能区别：同Gaussian矩阵同时换全部Tate基而固定μ，原比值近1变成近p；两者底层商曲线与R27 GM primitive不变。真实Hecke比较应同时变cusp divisors、系数分布、Hodge-line权，并传R30的η(det)支撑及R27的完整Frob marking。当前研究R26完整移动纤维的primitive常数是否有可计算的同源cusp cocycle表达；不能把R35误差用于尚未比较的GH积分。
+
+
+## R36：全Hecke/cusp/line协变的原函数常数
+
+真实球面扩展Sα的两个clopen chart保留原Φα，且TpSα=0；不假设两α的sphere lifts相同。对固定对称a reps，完整Cauchy式为ΣC_(D_a)((z−a)/p)+pηC_(D₀)(pz)=0，规范primitive式为ΣS(D_a)L_((z−a)/p,i)+(η/p)S(D₀)L_(pz,i)=K。用实际minus符号的奇偶消去piecewise rational log修正，精确K=S(D*)[log((v₂−iv₁)/(v₂+iv₁))/(2v₁)]，D*=ΣD_a+(η/p)D₀。这个常数可由两chart及原D₀折回，但其特定值尚无非零证明；也未把它认作R27的GH常数。
+
+权一ES核查见专门note。Howe刊本Lemma4.2.1(2)的裸cup在classic θ上严格0。Pan刊本5.3.18给log(x/x_n)的secondary Čech提升，x_n须真实有限层光滑近似；N₁歧义和原相对CM端点尚未被筛除。CHJ系数层Cauchy映射并非单D₀的点值识别，其小斜率在weight1普通点为0<0，不适用。KrizTate-frame CM点值也不是GH路径。当前原全壳留数及double-index边界给另一准确匹配对象，正在计算真实中介，而不因这些范围限制停工。

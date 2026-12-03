@@ -99,6 +99,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R32 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
 | R34 | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
 | R33 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
+| R35 | a9d023e97bffcb9ac740a79b44e8add12211466c |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -155,3 +156,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R35 — 真实第一商的原 HT 角 Cauchy 和非零
 
 [R35 完整证明](results/R35-nonzero-hodge-tate-cauchy-trace-on-the-actual-quotients.md) 对每个充分大的p惰I、(ℓ/p)=−1，在同一原未tame扭minus α=+1测度上，使用明确的真Tate基得到全部HT商点(a±i)/p和±pi。e_(−1)核使内点近x⁻¹、外点近0，误差均p^(p−1)。de Shalit的同一Katz整测度及R34周期比较消去任意p依赖标度；固定Stark单位在λ(𝔭)=1的局部域为Qp，范数给vlogU=O(p/logp)。因此原HT和相对主质量近1，误差估值≥p−vlogU，特别非零。正文另算同时Gaussian换基而测度不变时比值近p，明确裸trace不能直接下降为R27的GH primitive。共同素集密度1/8，但尚未得到所需原Iθ*的非零。
+
+
+## R36 — 真正球面 Hecke 原函数及 Gaussian torus-log 常数
+
+[R36 完整证明](results/R36-spherical-cuspidal-primitive-and-gaussian-torus-logarithm.md) 将实际ordinary D_(−1)符号扩至P¹两chart，Sα=v+α⁻¹v|W真实球面且Tp=0，U chart仍是原符号。全部Hecke项同时移动cusp divisor、HT极点和line权；确切log primitive之和为常数，进一步算成S(D*)[log((v₂−iv₁)/(v₂+iv₁))/(2v₁)]。两chart折返式和全部V矩都由同一D₀数据读出，α=+1时V常数=−μ(x⁻¹)/2非零。没有因此断言该特定torus-log常数非零或它等于R27。另存[权一ES与CM端点的原文核验](notes/weight-one-eichler-shimura-and-relative-cm-primitive.md)：Howe裸cup为零、Pan log提升的真实核和CHJ/RC小斜率范围均保留。

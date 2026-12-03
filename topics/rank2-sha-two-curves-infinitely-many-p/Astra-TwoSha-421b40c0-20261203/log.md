@@ -98,3 +98,8 @@
 ## 2026-12-03 18:11 台北时间：R35
 
 根审全部HT目标Tate基、投影Cauchy核、原Katz整测度、同period标度抵消、局部f=1及固定单位Norm上界；另读de Shalit II.4.12、4.16(49)、5.2原文确认积分规范。发表R35原未tame扭首商HT和非零及严格误差；加入Gaussian同时换基时裸trace近p的精确式，防止把未比较功能当原GH积分。专职全局代理继续查Kriz局部CM period及权一ES适用，局部代理推完整Hecke/line/端点协变；没有停止在此中间结论。
+
+
+## 2026-12-03 18:26 台北时间：R36 与权一比较来源核验
+
+根逐式审核R36的W两chart、p+1 cosets、真实sphere trace、Tp0、L原函数恒等、固定对称rep下奇偶消校正、D*单torus-log、两chart折返及ν矩。发表R36和权一ES核验札记；根另读Howe刊本4.2.1、Pan刊本5.3.18、CHJ4.11，保留裸cup消零与log lift歧义。全局代理继续专职来源/全局接口，局部代理继续原真实边界与单cusp功能的比较。主目标未完成。
