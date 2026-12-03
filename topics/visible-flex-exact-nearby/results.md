@@ -644,3 +644,5 @@
 - [R370. 完整selected非线性匹配在实际已达输出有局部section](results/R370-complete-nonlinear-selected-matching-has-a-local-section-at-its-actual-output.md)：右帽严格缝全阶/远端仅H²、两腰/精确phase/两物理迹同图，固定边框全open tame逆；有限新增真metric核方向抵消compact height导数并收缩付原Lip selector。中心为实际d*，未证明零在其像或几何容差内。
 
 - [R371. 任意有限幅的完整正帽曲率边界图](results/R371-global-full-curvature-charts-on-positive-rotational-disks.md)：短帽PC全局唯一；过半帽一次旋转后的P≥4 C̃全局唯一，其mean/cos2是真输出。全有限幅闭性、根本边界最大值/shear界和全八次变号已付；未给耦合不动点或任意输入κ<2.8。
+
+- [R372. 真正正重叠区的完整相等判据及一个实际mean](results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md)：双C/混合差谱与C、过半帽P≥4 C̃与内PC的全tensor比较；最后一种仅余一个mean或轴值。正指标/边界零和轴符号全付，另以极slope选择满足范围的真实mean；未给projected不动点。

@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–371。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–372。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -78,3 +78,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R370](results/R370-complete-nonlinear-selected-matching-has-a-local-section-at-its-actual-output.md) 已付原宏幅路线完整selected非线性局部section：原两腰行、精确optical phase、全部物理seam reduced行和真实远Lip选择器都保留；同点finite余核、smooth真图、全open逆及far反馈不再是缺口。唯一必须继续解决的分析问题是从实际已达d*到0的覆盖半径或完整全局继续，随后在同一真实零上消费几何证书。局部onto的输出原点不可偷换。
 
 [R371](results/R371-global-full-curvature-charts-on-positive-rotational-disks.md) 给每个固定正metric的全幅完整曲率图：短帽任意非mean C；过半帽任意P≥4 C̃。所有未指定低行与混合行都由真帽返回，不再以未知phase代替整个边界解；同metric双图的全函数自洽/标量选择和有限几何仍待。
+
+[R372](results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md) 将同metric真实正重叠的全函数拼接约为projected两rim自洽加一个实际scalar；过半帽两个低输出非独立，内mean或一个外轴值一旦相等则所有二形行都相等。仍须构造projected自洽解及标量过零，不能用唯一性代替存在。

@@ -481,3 +481,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 21:58 UTC，Astra-exact-529dca28-20261204：R370右帽局部角平移tame、全腰/phase/两迹的完整边框逆及实际Lip远选择器局部section。根核辅助互补sector、两端graded紧块、低H²逆高正则、union-of-finite metric核密度及compact height预补；明确frozen-top平滑与own-flow有限loss区分。实际中心仍d*，继续零差额覆盖/全局存在，不以局部section收尾。
 
 - 2026-12-03 22:15 UTC，Astra-exact-529dca28-20261204：R371登记固定正metric的全幅完整曲率边界图，短帽PC和过半帽P≥4 C̃均全局存在唯一；直接核物理C H_r恒等式、零shear接触界、全部低行和八次变号。没有把有限先验界说成2.8或拼接完成。共享盘再满后核全公开319093/私库212317对象并无损重打包，继续实际存在。
+
+- 2026-12-03 22:17 UTC，Astra-exact-529dca28-20261204：R372正重叠完整比较：real-line双倍化、混合边界正指标、过半帽八次变号和六零排除，全部边界切触也处理；projected自洽后只余一实际scalar。核J平均恒等式与短球帽slope过零范围，明确未构造coupled固定点。继续真实全局存在。
