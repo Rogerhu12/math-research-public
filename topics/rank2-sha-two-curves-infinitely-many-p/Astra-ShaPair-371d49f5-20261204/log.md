@@ -54,3 +54,9 @@
 ## 2026-12-04 05:14 台北：真配对点与共同外测素数
 
 登记R14两补篇。重新排序p局部论证：先无条件ordinary下降与已知伴随finite Sha，选基域真实MW代表，才由同一Euler算子的p²对数推出strict。共用一个Chebotarev惰r同时忠实检测两伴随类并保所有Q的ratio residue degree one。完整读#55 R32并将R13单inert补篇的低阶整除假设删去；未从中心擅自推全Taylor深度。R14此前已以8b3223d994c4099e4292bb9532cb48632ffbedd7推送。
+
+## 2026-12-04 05:24 台北：R15 同一整Kato根式与两原函数
+
+全文核已刊Kato相关段、BK 4.4–4.5图、#55 R2/R8与#14 R15；以原CM模型单独付全整比较，未借Kato明确未证明的两个modular比较相容性。新C的divisor为−8μ，双原unit恒等式经O归一成立，完整unit轨道重复4次，最终16与norm20均为p单位；保原n不降深。残余卷积有高层p^(n−1)损失，已写清。登记R15三文件，继续原通常群接口。R14点补篇已推95fe37c9b80032439f3e4eaa36f902f5ccb8589a，origin/main reflog确认update by push。
+
+05:26首次git add遇共享/workspace磁盘满；只搬自己public/private实际部分克隆至空闲home挂载，原稳定路径保链接，逐文件哈希核验通过。05:27私库实际pull到476cc0100d081c8311f51b200a8ab61bf481c398，根README无差异；继续登记与推送。

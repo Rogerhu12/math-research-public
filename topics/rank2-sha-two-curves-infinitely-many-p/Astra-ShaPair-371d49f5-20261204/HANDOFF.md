@@ -26,8 +26,7 @@
 
 R4 在共同导子800曲线上分离两行原始首壳的 Mordell–Weil 空间；R5 校准四次下降，直接扭入原 E_d 后仍带固定 χ5，消去特征的目标是伴随 E_(5d)。没有把辅助点作原通常群见证。
 
-R6 已逐项核对 CH Prop3.8/Th3.9、BDP Th4.6、同一 Hall lift 的角相位与 Frobenius 搬运：在 #55 的 F=Q(√−150015) 上，原两个完整 Hall 点同一批 q、同一 ℓ>x^0.67 同时非挠，真实增广深度均为偶，且小于 (ℓ−1)/2−ℓ^η0（η0<1/134）。首存活导数给两原 usual Selmer 非零类，在 q 严格。补篇研究素数正下对数密度，每 ℓ 可有至少 ℓ^δ 个共同辅助圆。未排两行 r≥2，第一增广非零仍欠；不能把此进展称完成。来源母题的非消失/筛/短乘子/首存活类都按准确文件名读取并引用。主代理已全文读 #55 R3、R5；最新 R7 的 b≤e 不能反用。
-
+R6 已核 CH/BDP 和同一Hall相位：在#55的F=Q(√−150015)上，两原全Hall点在共同q及大研究ℓ同时非挠，真实深度为偶且有半深度幂次间隙；首存活原usual类在q严格。研究素数有正下对数密度、每ℓ有幂次数量辅助圆。原文件付全定量界；仍未排两行深度同时至少2，不重复母题已登记非消失与筛。
 
 R7、R8 给原对角有限惰素终止阶及同一实际 pivot 的两变量整除基线；后者必须从预算扣除，尚无剩余二阶预算闭合。完整公式和分母在 results.md 指向的原文件。
 
@@ -45,17 +44,19 @@ R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS�
 
 R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。补篇证明其真实一阶轨道点在固定E685/E1095上的基域类是strict；每p可选同一惰r忠实检测两类及所有Q。先无条件ordinary下降再取基域MW代表，以p²对数和基域非anomaly证strict，不用残余μ4猜测。尚须真实辅助类及p-local两项非零。双原Robert平移乘积正在审核。#55 R32已完整读：单inert Hall中心恒零，R13补篇该段低阶整除改为无条件；paired split主体保留。
 
+R15：在原CM整模型核Kato θ-unit的dual exp与BK p²格，得整angular类同深度原Robert根式。两原R的真实平移乘积C经dyadic 2D标记给该同一根域；除子、μ4倍数与smoothing 2−4i均逐项核。残余加法卷积把二权改写为双一权真实平移值，但增加的χa块不是原χb块，原cofactor不自动传过去。继续求原两行的双线性约束，不能把单个偏移值非零当作中央导数。
+
 ## 同步、规则与环境
 
-- 当前稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；后者04:50盘满时移到`/tmp/sha371-checkout-private4`并保留链接。工作区public/private亦为链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留。03:39磁盘满时只缩自己的私库；04:40附近改为所需BSD课题及路线报告的cone sparse index，索引从120MB降到1.8MB以恢复被signal9中断的pull。未删其他会话数据。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:26共享磁盘满后仅将自己的两部分克隆搬到 `/home/agent/sha371-worktrees/` 并保留链接；逐文件核自己的内容哈希不变。两库均使用cone sparse index；未改他人文件。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
-- 私库最新实际 pull `74f3196becf14135b9add0951020ab24abbe3b72`（2026-12-04T04:40:20.069342+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
+- 私库最新实际 pull `476cc0100d081c8311f51b200a8ab61bf481c398`（2026-12-04T05:27:24.564097+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R14 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R15 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`1a76c813ca425836dfb05c476942fe53dc4c9b0e`；根与本题 README 差异均为空；检查时间 2026-12-04T05:15:18.652644+08:00。
+最近实际公库 pull/rebase：`36a33bfa8749f33b8f38ff345bf2b8b4ca5ccf06`；根与本题 README 差异均为空；检查时间 2026-12-04T05:28:34.869724+08:00。
 <!-- LIVE_PULL_END -->
