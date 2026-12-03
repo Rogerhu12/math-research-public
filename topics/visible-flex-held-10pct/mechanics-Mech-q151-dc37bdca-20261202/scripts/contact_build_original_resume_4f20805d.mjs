@@ -43,9 +43,10 @@ export function build(templateText,runText,wrapperText,artifact,relativeReceipt)
     individual_large_members_verified_here:false,
     raw_x_payload_sha256_from_original_manifest:run.outputs['states.npz'].npy_raw_payload_sha256['x.npy'],
     next_control_source:'Derived from the signed five-degree 0–360–0 load schedule; the resume checks the original vector, diagnostics and every prefix bit on the worker.'};
+  if (artifact.job_id!==undefined) { assert.ok(Number.isSafeInteger(artifact.job_id) && artifact.job_id>0); parent.source_job_id=artifact.job_id; }
   return {schema:'q151-original-held-prefix-resume-v1',run_id:base.run_id,attempt:base.attempt,
     source_commit:base.source_commit,source_files_sha256:base.source_files_sha256,
-    source_fields_sha256:base.source_fields_sha256,parents:{[id]:parent},verification:["The original run receipt and its small contact_run.json wrapper were read. The wrapper byte count and SHA-256 match the official member entry. Its saved count, release count, original solver parameters, and timeout stage agree with this case.","The original trace.csv, cycle.json, and states.npz were identified by their signed member sizes and hashes. Their contents were not read for this registration. Before continuation the runner verifies the ZIP, all original member hashes and raw NPY payload hashes, and checks every retained coefficient and field against the declared trajectory."],
+    source_fields_sha256:base.source_fields_sha256,parents:{[id]:parent},verification:[...(parent.source_job_id ? ["The case and job ID were verified with the workflow jobs endpoint: "+id+", "+parent.source_job_id+"."] : []),"The original run receipt and its small contact_run.json wrapper were read. The wrapper byte count and SHA-256 match the official member entry. Its saved count, release count, original solver parameters, and timeout stage agree with this case.","The original trace.csv, cycle.json, and states.npz were identified by their signed member sizes and hashes. Their contents were not read for this registration. Before continuation the runner verifies the ZIP, all original member hashes and raw NPY payload hashes, and checks every retained coefficient and field against the declared trajectory."],
     prefix_preservation:base.prefix_preservation};
 }
 

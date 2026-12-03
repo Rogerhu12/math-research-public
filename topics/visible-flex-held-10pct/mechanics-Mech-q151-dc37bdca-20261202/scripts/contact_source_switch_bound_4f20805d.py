@@ -49,7 +49,7 @@ def local_bound(cp, x, theta, d, penalty, W, keys, guard):
                         center_near_zero_band_mm=near_mm,max_participating_abs_gap_mm=max_gap,
                         minimum_material_abs_gap_mm=base['min_abs_overlap_among_screened_candidates_mm'],
                         removable_normal_PSD_operator_norm=max(0.,loss),pressure_curvature_operator_allowance=geometry,
-                        scope='At this fixed geometry for the listed ambiguous nodes. Positive normal stiffness can be omitted. Pressure curvature remains within the stated matrix norm.')
+                        scope='Numerical lower estimate for the marked center nodes on this one discrete double-precision geometry. The 1e-8 mm near-node selection and measured absolute gaps are numerical diagnostics. The calculation supplies no enclosure of a continuum geometry error or of a finite displacement neighborhood.')
     return None,dict(all_measured_switched_nodes_located=False,missing_count=len(keys-found))
 
 
@@ -70,6 +70,7 @@ def refine(prior, cp, x, theta, d, penalty, W, step, gtol, guard, full=None):
           'The actual parent contact field, admissible map, or energy disagrees')
     result['actual_contact']={k:asm[k] for k in ('active_material_nodes','active_set_sha256',
         'min_abs_overlap_among_screened_candidates_mm','nodes_within_contact_boundary_band','boundary_switch_operator_scale')}
+    result['numerical_scope']='One measured double-precision discrete state and its saved full admissible matrix; no validated geometry error or finite neighborhood bound.'
     result['original_contact_probes']=[dict(name=row['direction'],unchanged=row['active_set_unchanged_at_both_steps'],
         per_step=[dict(step=z['step'],plus_added=z['plus']['added_relative_to_center'],plus_removed=z['plus']['removed_relative_to_center'],
                        minus_added=z['minus']['added_relative_to_center'],minus_removed=z['minus']['removed_relative_to_center'])
@@ -86,6 +87,9 @@ def refine(prior, cp, x, theta, d, penalty, W, step, gtol, guard, full=None):
         eigen,V=np.linalg.eigh((full+full.T)/2)
         check(abs(eigen[0]-base_lambda)<=1.e-8+1.e-7*abs(base_lambda),'The replayed full active-side eigenvalue differs')
         directions.append(('lowest_total_mode',V[:,0]))
+    result['material_ID_probes']=[name for name,_ in directions]
+    result['material_ID_probe_count']=len(directions)
+    result['original_lowest_active_history_used_without_retesting']=lowest['active_set_unchanged_at_both_steps']
     keys=set()
     for _,v in directions:
         dx=W@(v/np.linalg.norm(v))
@@ -110,7 +114,9 @@ def refine(prior, cp, x, theta, d, penalty, W, step, gtol, guard, full=None):
     for exponent in range(1,8):
         h=step/2**exponent
         test=validate_loaded(cp,x,theta,d,penalty,W,hc,g,active,asm,h,directions=extra,guard=guard)
-        trials.append(dict(step=h,half=h/2,all_original_gradient_checks=test['all_probed_HVPs_consistent'],
+        trials.append(dict(step=h,half=h/2,probed_directions=[a['direction'] for a in test['probes']],
+                      probed_count=len(test['probes']),includes_lowest_total_mode=any(a['direction']=='lowest_total_mode' for a in test['probes']),
+                      all_tested_gradient_checks=test['all_probed_HVPs_consistent'],
                       active_sets_fixed=test['all_probed_active_sets_unchanged'],
                       probes=[dict(name=a['direction'],unchanged=a['active_set_unchanged_at_both_steps'],
                                consistent=a['half_step_consistent'],half_absolute_HVP_error=a['tests'][1]['centered_error_l2'],

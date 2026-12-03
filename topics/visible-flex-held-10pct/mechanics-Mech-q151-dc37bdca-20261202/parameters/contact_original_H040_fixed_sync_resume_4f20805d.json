@@ -223,10 +223,12 @@
       "releases_saved": 0,
       "individual_large_members_verified_here": false,
       "raw_x_payload_sha256_from_original_manifest": "a82606ed64bff5923e8d5ffbf9ff882923537e86e7b920ebf4fbd52b7e6d4223",
-      "next_control_source": "Derived from the signed five-degree 0–360–0 load schedule; the resume checks the original vector, diagnostics and every prefix bit on the worker."
+      "next_control_source": "Derived from the signed five-degree 0–360–0 load schedule; the resume checks the original vector, diagnostics and every prefix bit on the worker.",
+      "source_job_id": 143624525639
     }
   },
   "verification": [
+    "The case and job ID were verified with the workflow jobs endpoint: contact-h040-fixed-sync-L2, 143624525639.",
     "The original run receipt and its small contact_run.json wrapper were read. The wrapper byte count and SHA-256 match the official member entry. Its saved count, release count, original solver parameters, and timeout stage agree with this case.",
     "The original trace.csv, cycle.json, and states.npz were identified by their signed member sizes and hashes. Their contents were not read for this registration. Before continuation the runner verifies the ZIP, all original member hashes and raw NPY payload hashes, and checks every retained coefficient and field against the declared trajectory."
   ],
