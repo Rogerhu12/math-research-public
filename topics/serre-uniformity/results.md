@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1861：任意固定曲线的真p有限与条件性A₂稠密**：[R1861](results/R1861-original-fixed-curve-bound-and-density-of-Cartan-graphs.md) 固定精细3级给有界次数提升；CT的GLP一致开像、Faltings与Q代数专化单射处理泛End跳跃，泛M₂(Q)分支由固定椭圆极化度处理。因此任一固定曲线上全部真图的p有界，涵盖H₅备用t曲线。若固定t²+4在无界真p列非剩余，奇幂迹产生无限不同原始H_d并迫全图A₂稠密；不假此序列存在。无条件排固定有限Humbert/曲线并覆盖整个约p/4图族。
+
 - **R1860：真六点代数K⊗L_E与五线L_E加二次因子**：[R1860](results/R1860-original-six-point-algebra-and-five-line-Galois-decomposition.md) 不假属二曲线有Q模型，由全部奇二次型直接求六Weierstrass点代数K⊗L_E，精确像(ε_K,ρ_E,2)、符号ε_K。迹一O₅的五个实际最大各向同性平面给L_E×Q(√δ(j−1728))；K分歧q≥5处二点不分歧、三点为换位。同E的L_E固定，K仍可随p变化。
 
 - **R1859：固定H5的真整End、恢复p与未标记Mestre范数**：[R1859](results/R1859-original-trace-one-Humbert-five-and-Mestre-norm.md) 对(5/p)=−1，真迹一图有O₅作用，End的整矩阵同余及Rosati判别式给第二独立最小判别式4(p²+1)/5；最小椭圆度p恢复p与j。全模图与QM6例外已核，Mestre类精确等于(K,−1)，主图30G+4是Q(√5δ)范数；明确通过实处却在11处失败的候选。备用t图范数恒成立，保留为未排分支。
