@@ -49,3 +49,35 @@ Let $h_v\in H_{J_0}^{G_v}$ be the unique marked lift of $d$ in R11, and push $h_
    \right)_{v\in S_f}.                                             \tag{4}
 \]
 Each difference has a unique antecedent in $H^1(\mathbf Q_v,T)$, since the local invariants of the elliptic coefficient over the finite extensions splitting the markings vanish. Apply the cochain identity R11 (3) after the angular pushout to obtain (4), with its sign convention. Only the term involving $g_i$ vanishes unconditionally away from $p$; the other terms at the bad places stay in the formula. At $p$ the two normalized lines just constructed give canonical global finite corrections. Their slopes relative to any chosen local crystalline section still need to be computed. Formula (4) constructs a lift for the original angular marked residue from actual mixed chains. It does not determine a numerical compact value or a bound on either original usual Selmer group.
+
+## A second description of the local correction using an actual lift of the same Kato class
+
+First note that the finite-lifting argument for (2) applies equally to each original rational marked line. Consequently an abstract globally finite angular lift over the original markings exists already from R1. The contribution of (1)–(4) is the expression of an original marked lift through actual mixed chains with independently specified corrections. The difference between the globally finite lift and $h_p\otimes y_p$ need not vanish: both are locally finite and their difference can be a class on the line $H_f^1(\mathbf Q_p,T)$, on which the R4 compact boundary is injective.
+
+Put $W_i=V_b\chi_i$, which is Tate self-dual. For the $S$ above,
+\[
+ H^2(G_{\mathbf Q,S},W_i)=0,\qquad
+ H^1(G_{\mathbf Q,S},W_i)=H_f^1(\mathbf Q,W_i)=\mathbf Q_p v_i.            \tag{5}
+\]
+Indeed at every finite place the local $H^2$ vanishes by duality and absence of local Tate-module invariants. The global strict $H^1$ of the dual vanishes because a class trivial at all places belongs to the usual Selmer line, whose localization at $p$ is injective. The locally trivial $H^2$ is dual to this strict group by Poitou–Tate, proving the first equality. At $\ell\ne p$, local $H^1(W_i)$ vanishes by the local Euler characteristic and vanishing of $H^0,H^2$. At $p$ the local finite line of $W_i$ is self-annihilating. Global reciprocity against $v_i$, whose localization spans this line, implies every global class lies in it locally, as asserted.
+
+Dualizing the extension defining $L_i$ gives
+\[
+       0\longrightarrow W_i\longrightarrow L_i^\vee(1)
+                       \longrightarrow B\longrightarrow0 .
+\]
+By (5), the particular angular Kato class $z\in H^1(G_{\mathbf Q,S},B)$ lifts to $\widetilde z_i\in H^1(G_{\mathbf Q,S},L_i^\vee(1))$. Any two such lifts differ by a class in the image of $\mathbf Q_p v_i$. The following description of the correction is independent of that choice:
+\[
+ \operatorname{loc}_p H_f^1(\mathbf Q,L_i)
+    =\ker\!\left[
+      H_f^1(\mathbf Q_p,L_i)
+       \xrightarrow{\,u\mapsto\langle u,\operatorname{loc}_p\widetilde z_i\rangle_p\,}
+       \mathbf Q_p\right].                                               \tag{6}
+\]
+The inclusion follows by global reciprocity since the finite global classes of $L_i$ vanish locally away from $p$. On the embedded finite line for $T$, the functional is pairing with $\operatorname{loc}_p z$, by functoriality of the local Tate pairing. It is nonzero by R2 and R4(6). The ambient finite group has dimension two, while the left side is a line by (2) and the proven rank one of the actual second twist. This proves equality. Changing the global lift of $z$ adds a local class pairing only with the image in $H^1_f(\mathbf Q_p,W_i)$, where it pairs to zero by self-annihilation. In particular, for any local finite lift $a_i$ of $\operatorname{loc}_p v_i$ and any nonzero $w\in H_f^1(\mathbf Q_p,T)$,
+\[
+ \operatorname{loc}_p g_i
+ =a_i-\frac{\langle a_i,\operatorname{loc}_p\widetilde z_i\rangle_p}
+                {\langle w,\operatorname{loc}_p z\rangle_p}\,w.             \tag{7}
+\]
+Thus the actual Kato class has two unrestricted lifts to the fixed dual mixed extensions, with their point coordinates controlled by the two rank-one endpoint curves. Formula (7) identifies exactly which singular local coordinates of those lifts enter (4). A geometric or explicit-reciprocity evaluation of these lifted Kato classes is an additional arithmetic input. A lift in (5) is rational over $\mathbf Q_p$; integral primitivity across varying $p$ is not used.
