@@ -1,16 +1,78 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Complete the next independent source axes from actual signed fold fields: alpha45 and alpha60 original 48-ring K21 native centers each receive their own G3/G5 corrections, preserving reference thickness .034 and .028 mm; alpha90 holds the actual K33/G5 physical field fixed and complements its accepted 128 even azimuths with 128 new odd azimuths, then assembles the genuine 256-point complete spectrum and Schur complement. No original native solve or accepted even-node full tangent is repeated. A fourth read-only diagnostic uses the three actual L1/L2 pairs to locate signed membrane/bending redistribution and the additional/retained six-jet contributions across the local-support edge; it performs no new equilibrium or full Hessian.",
+  "purpose": "Actual up/down 30-degree K16 parents continue only the displacement-space axis to K20 with all 825 old directions retained; the original h040 fixed/sync 90-state prefix resumes its remaining 55 loading states and releases. Independently diagnose the failed normalized F1.875 representation and authenticate the completed original M7 and a45 K25 archives with zero new equilibria or full Hessians.",
   "source_parameters": [
-    "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
-    "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
-    "parameters/fold_actual_K33_theta256_4f20805d.json",
-    "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json"
+    "parameters/contact_F15_30deg_increasing_actual_K16_to_K20_4f20805d.json",
+    "parameters/contact_F15_30deg_decreasing_actual_K16_to_K20_4f20805d.json",
+    "parameters/contact_original_H040_fixed_sync_resume_4f20805d.json",
+    "parameters/phase_density_probe_and_original_M7_fold_archives_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "fold-source-a45-K21-actual-native-G3-G5",
-      "script": "fold_source_native_angle_4f20805d.py",
+      "name": "contact-F15-30deg-increasing-K16-to-K20",
+      "script": "contact_F15_order20_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_30deg_increasing_actual_K16_to_K20_4f20805d.json",
+        "--parent-plan-sha256",
+        "84a06da6facce64ed5c8a96814c660aaf3b9c37fd23bc7536e78d0c0b13783be",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-F15-30deg-decreasing-K16-to-K20",
+      "script": "contact_F15_order20_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_30deg_decreasing_actual_K16_to_K20_4f20805d.json",
+        "--parent-plan-sha256",
+        "f1409485b13d8defcced84bba02d12819a7e93f28af249c74b8fd8907f1a898d",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-h040-fixed-sync-L2-actual90-resume",
+      "script": "contact_resume_measured_original_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--case",
+        "contact-h040-fixed-sync-L2",
+        "--parent-manifest",
+        "{task}/parameters/contact_original_H040_fixed_sync_resume_4f20805d.json",
+        "--parent-manifest-sha256",
+        "3384630e8ab6ac7646a07df11ef33fcf9fbcf7414261d2320dd84e9c8c53ed90"
+      ]
+    },
+    {
+      "name": "H010-F1p875-precision-and-original-M7-a45K25-archive-receipts",
+      "script": "phase_density_probe_and_original_M7_fold_archives_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -19,77 +81,9 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
+        "parameters/phase_density_probe_and_original_M7_fold_archives_4f20805d.json",
         "--plan-sha",
-        "68bf82ccbab54d7428032c572040a47574832d91055728ac5cc102f92adc5357",
-        "--order",
-        "3",
-        "--mode",
-        "fold",
-        "--fetch-original",
-        "--pair-rules",
-        "--minutes",
-        "255"
-      ]
-    },
-    {
-      "name": "fold-source-a60-K21-actual-native-G3-G5",
-      "script": "fold_source_native_angle_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
-        "--plan-sha",
-        "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
-        "--order",
-        "3",
-        "--mode",
-        "fold",
-        "--fetch-original",
-        "--pair-rules",
-        "--minutes",
-        "255"
-      ]
-    },
-    {
-      "name": "fold-a90-K33-G5-same-field-angular-128-to-256",
-      "script": "fold_saved_K33_theta256_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_actual_K33_theta256_4f20805d.json",
-        "--request-sha",
-        "33d17ad1bc72473e17dc8485a3e0091fe6df216927af7b95794d188c29541f28",
-        "--minutes",
-        "245"
-      ]
-    },
-    {
-      "name": "source-H060-three-L1-L2-complete-meridian-differences",
-      "script": "amplitude_real_L1_L2_distribution_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
-        "--request-sha",
-        "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
-        "--minutes",
-        "230"
+        "1e87778b6424173aba443b405b974ee63023799a60871c2145be8c697396c765"
       ]
     }
   ]

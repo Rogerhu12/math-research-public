@@ -1,0 +1,100 @@
+{
+  "schema": "q151-actual-native-angle-K21-source-G3-G5-receipt-v1",
+  "producer": "47088786322/1/fold-source-a60-K21-actual-native-G3-G5/15710279091/37cfcf5b3d91baacb829434e0223d43e8c2eef9ee75b5ac17d0bdd0b75010582",
+  "source_sha": "600ef623783d12af4b734a2213745723b0aa1862",
+  "source_script_sha256": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+  "receipt_sha256": "a24415126854f5a06063f56aa5d7e47af6054f27057238be0c556301ac2127b5",
+  "pair_document_sha256": "4d429b6773baebd637130fa94918e3b3b9b4d6d6193e71e415af57826a873ca7",
+  "source_plan_sha256": "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+  "original_control_grid": [
+    48,
+    128,
+    21,
+    5
+  ],
+  "native_reference_h_mm": 0.028,
+  "angle_deg": 60,
+  "h_mm": 0.02339677209913578,
+  "C_mm": 8.1577022264492,
+  "C_over_C0": 0.9086909403730048,
+  "actual_natural_C_mm": 8.977422205948898,
+  "same_source_field": true,
+  "centers": {
+    "G3": {
+      "status": "solved",
+      "x_sha256": "5589c5644302f4d73d26fc84c23a38a9e24eea153f8613b9661685cfe2739ddf",
+      "checkpoint_file": "G3/states/fca3d074dce147e3c1ee8926b50d5f6c5fcaf186dde655daa1d0eefdc785c07f.npz",
+      "checkpoint_sha256": "fca3d074dce147e3c1ee8926b50d5f6c5fcaf186dde655daa1d0eefdc785c07f",
+      "progress_sha256": "389148a0d67b599db7ceaf29a6c5c5f2e9abf133decf32f218869dbe7998ce3a",
+      "projected_inf": 1.676730970241085e-9,
+      "force_N": 6.178062147342523e-9,
+      "relaxed_radial_force_N": 8.887134417784809e-10,
+      "curvature_N_per_mm": 7.521793349142857e-10,
+      "fixed_section_dimension": 700,
+      "physical_dimension": 708,
+      "lambda_min": 0.05506369387442774,
+      "lambda_max": 13.191160278081025,
+      "positive_fixed_section": true,
+      "dr_dh": 0.07350036034821188,
+      "dk_dC": 0.001520327180010261,
+      "fold_rank_resolved": true
+    },
+    "G5": {
+      "status": "solved",
+      "x_sha256": "5589c5644302f4d73d26fc84c23a38a9e24eea153f8613b9661685cfe2739ddf",
+      "checkpoint_file": "G5/states/0271c46503888ae5a940a3e8db5ebdfd5e83f6dd1960f957eaaf2a6045d4adff.npz",
+      "checkpoint_sha256": "0271c46503888ae5a940a3e8db5ebdfd5e83f6dd1960f957eaaf2a6045d4adff",
+      "progress_sha256": "fac3f4e7f1df05d8ed9c05ddae23872f2a7640c73849bae4a3fc46f771c7ca7f",
+      "projected_inf": 1.655807081695282e-9,
+      "force_N": 6.177438664577541e-9,
+      "relaxed_radial_force_N": 8.890241106621082e-10,
+      "curvature_N_per_mm": 7.522810765048137e-10,
+      "fixed_section_dimension": 700,
+      "physical_dimension": 708,
+      "lambda_min": 0.05506369387121774,
+      "lambda_max": 13.19116027807724,
+      "positive_fixed_section": true,
+      "dr_dh": 0.07350036039222267,
+      "dk_dC": 0.0015203271796812197,
+      "fold_rank_resolved": true
+    }
+  },
+  "G3_G5_comparisons": {
+    "energy_J": {
+      "G3": 0.000007686750885768083,
+      "G5": 0.000007686750888191603,
+      "relative_to_G5": 3.1528542287114476e-10
+    },
+    "membrane_J": {
+      "G3": 5.178600293014599e-7,
+      "G5": 5.178600288797816e-7,
+      "relative_to_G5": 8.14270812066054e-10
+    },
+    "bending_J": {
+      "G3": 0.000007168890856466622,
+      "G5": 0.000007168890859311822,
+      "relative_to_G5": 3.9688144502262903e-10
+    },
+    "mid_abs": {
+      "G3": 0.00010558987645180797,
+      "G5": 0.00010558998270494079,
+      "relative_to_G5": 0.0000010062804263186266
+    },
+    "exterior_abs": {
+      "G3": 0.00034916661198847973,
+      "G5": 0.00034918388005876684,
+      "relative_to_G5": 0.000049452655959364124
+    },
+    "interior_abs": {
+      "G3": 0.00032291557563780197,
+      "G5": 0.00032291642173353766,
+      "relative_to_G5": 0.0000026201694269395376
+    }
+  },
+  "maximum_primary_radial_relative": 0.000049452655959364124,
+  "independent_source_rule_center_qualified": true,
+  "original_native_field_recomputed": false,
+  "displacement_space_convergence_verified": false,
+  "source_side_brackets_verified": false,
+  "scope": "Actual original-48-ring K21 source-rule fold center. Native K25 uses 64 rings and is not its same-control spatial successor. This receipt does not supply a converged critical thickness or source side brackets."
+}

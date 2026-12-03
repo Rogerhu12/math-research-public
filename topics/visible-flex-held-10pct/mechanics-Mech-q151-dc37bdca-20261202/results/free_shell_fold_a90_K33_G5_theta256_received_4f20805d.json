@@ -1,0 +1,130 @@
+{
+  "schema": "q151-received-a90-K33-G5-fixed-field-angular-union-v1",
+  "run": 47088786322,
+  "case": "fold-a90-K33-G5-same-field-angular-128-to-256",
+  "source": "600ef623783d12af4b734a2213745723b0aa1862",
+  "zip_id": 15708614312,
+  "zip_sha256": "4b668d850cd5d3081e06b44f86467f9e70818f63a6fd81c3525fdf5385fb558f",
+  "zip_bytes": 27686281,
+  "run_receipt_sha256": "544cb5b76efcafd0e7ce163d4716793e4a005d23d2dcc0e1c66dff0574a8cfa8",
+  "source_record_sha256": "25360050ac02195b29a2d8edc6c90c17a919f8746817cfe183ee3b280f3e5592",
+  "paired_axes_sha256": "8b556c6b2bd8b5e65b47b5bdd17c5abdcb69e694d5fa3458cdc527d298f3e397",
+  "all_combined_physical_arrays_sha256": "d1012cf986dd637c64a7a40a6b777bb14c0537715a27277ca1dacc6f1c992ecb",
+  "recorded_shard_hashes_match_official_run": true,
+  "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+  "h_mm": 0.015847406463374427,
+  "C_mm": 8.329933189429706,
+  "C_over_C0": 0.9278755176707016,
+  "actual_q_weights": {
+    "radial": {
+      "shoulder": {
+        "current_already_identical": true,
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "w_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      },
+      "cap": {
+        "current_already_identical": true,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "w_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      }
+    },
+    "even_u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "odd_u_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+    "all_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+    "both_radial_rules_exact": true
+  },
+  "source_hessian_128_reassembled": false,
+  "stationarity_N": 3.275018351446675e-9,
+  "white_fixed_subspace_gradient_inf": 6.778607292018165e-10,
+  "fixed_section_spectrum": {
+    "dimension": 1096,
+    "positive": 1096,
+    "near_zero": 0,
+    "negative": 0,
+    "min": 0.013255849464807682,
+    "max": 34.265012688852984,
+    "spectrum_sha256": "d457e70c7b3baa5565a7c06fd495bb9ff6bca293e0bff81840ac9a027650e081"
+  },
+  "relaxed_r_N": 1.472244079349848e-10,
+  "relaxed_k_N_per_mm": 2.641821937889785e-10,
+  "direct_schur_N_per_mm": 2.6418689458296285e-10,
+  "old_w_projected_H_inf": 1.5265697595411462e-13,
+  "compared_128_to_256": {
+    "energy_J": {
+      "old": 0.0000030411353846670325,
+      "new": 0.0000030411353846632687,
+      "absolute_difference": 3.7637909011244836e-18,
+      "relative_to_abs_fine": 1.2376268811002741e-12,
+      "pass_2pct": true
+    },
+    "membrane_J": {
+      "old": 1.554122670666732e-7,
+      "new": 1.5541226706344878e-7,
+      "absolute_difference": 3.224416202180706e-18,
+      "relative_to_abs_fine": 2.0747501230802472e-11,
+      "pass_2pct": true
+    },
+    "bending_J": {
+      "old": 0.0000028857231176003592,
+      "new": 0.0000028857231175998197,
+      "absolute_difference": 5.395599874009893e-19,
+      "relative_to_abs_fine": 1.869756610085879e-13,
+      "pass_2pct": true
+    },
+    "mid_abs": {
+      "old": 0.00008759032868056179,
+      "new": 0.0000902158336179922,
+      "absolute_difference": 0.0000026255049374304055,
+      "relative_to_abs_fine": 0.029102484920194627,
+      "pass_2pct": false
+    },
+    "exterior_abs": {
+      "old": 0.0002569164312523101,
+      "new": 0.00025697361575500105,
+      "absolute_difference": 5.7184502690933205e-8,
+      "relative_to_abs_fine": 0.00022253063810820554,
+      "pass_2pct": true
+    },
+    "interior_abs": {
+      "old": 0.0002786854967722777,
+      "new": 0.0002786854967722777,
+      "absolute_difference": 0,
+      "relative_to_abs_fine": 0,
+      "pass_2pct": true
+    },
+    "maximum_surface_abs": {
+      "old": 0.0002786854967722777,
+      "new": 0.0002786854967722777,
+      "absolute_difference": 0,
+      "relative_to_abs_fine": 0,
+      "pass_2pct": true
+    },
+    "fixed_section_lambda_min": {
+      "old": 0.013255849464719851,
+      "new": 0.013255849464807682,
+      "absolute_difference": 8.783078431218172e-14,
+      "relative_to_abs_fine": 6.625813347183781e-12,
+      "pass_2pct": true
+    },
+    "fixed_section_lambda_max": {
+      "old": 34.265012681151866,
+      "new": 34.265012688852984,
+      "absolute_difference": 7.70111796555284e-9,
+      "relative_to_abs_fine": 2.247516449354227e-10,
+      "pass_2pct": true
+    }
+  },
+  "operator_gates": {
+    "complete_matrix_fd": [
+      1.5736119479944744e-8,
+      8.771140574873328e-9
+    ],
+    "constrained_skew": 7.300189998415863e-14,
+    "maximum_block_hvp_error": 1.9529529546047398e-14,
+    "minimum_area_ratio": 0.9999108751466073,
+    "operator_pass": true
+  },
+  "signed_same_field_center_and_section_gates": true,
+  "theta256_driver_transversality_and_sides_assessed": false,
+  "scope": "The full assembled 256-point constrained tangent is positive and the original same-field fold equations pass. The 2.91025% middle-surface peak change requires another angular peak readback. The small Schur work reflects cancellation; the ideal projected-residual bound does not include floating work evaluation error."
+}
