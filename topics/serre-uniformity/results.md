@@ -1,5 +1,7 @@
 # 结论索引
 
+- **有理首根处负 Abel 截断赋值与唯一低域的下降**：[R1822](results/R1822-original-negative-Abel-truncated-valuation-and-eigenfield-descent.md)保原αe=ue和完美周期型，先在完整R核σϑ(r)=ϑ(u²α_A r)，再由原负首行的物理Frobenius得到α_AΓ₋≡cΓ₋ modpA、c为实际单位。故每个算术轨上的min(1,v_p)相同；余一唯一低域α稳定，下降为Qp上同次数全歧域。υ、u均先在完整环再投活跃商，未声称Γ₋本身属于下降域或模p²有理。
+
 - **原全部深角的同一有理留数及真实 Frobenius 精度**：[R1821](results/R1821-original-deep-angle-rational-residue-and-exact-Frobenius-precision.md)以真实S̃=(Y^q−Φ)/p证明原F与S̃/Y的双精度，给A=Ψ_S/S^p至q−1并保首角边界。每个L_{q+i−1}+T_i是同一有理微分在Y0的留数，只需原Φ模p³；S和Ψ_S真为多项式，deg S=2q−1、deg Ψ_S≤3pq。参考w1与S零点碰撞必须合算；四临界点之外至少(p−5)/2个单根，不能擅删其留数或据临界点数声称全支撑有界。原校准总和仍待排零。
 
 - **实际 CM 系数次数、整数迹与 Hilbert 真椭圆参考**：[R1820](results/R1820-original-CM-coefficient-degrees-integer-traces-and-Hilbert-elliptic-reference.md)把低层角色还原后，对类阶r的每个分裂q证明r/gcd(r,m)整除系数次数且次数≤r，并以原实际局部好迹给非主q的p<4q^(mr/2)。m1时实系数域次数准确h_K；p∤h_K时p分解型是类群角色ξ↦ξ^(−p)，度一位数|Cl(K)[p+1]|。Yang原定理及显式满序升同源给每变化K的预固定B_K/H_K，真实扭后A[p]与B_K[p]在H_K同构；Nw<p²/16的共同好位整迹相等。H_K、D及分离位仍变化，不误把p进有理性当全局有理性。
