@@ -1,14 +1,60 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Locate the actual K33/G5 thin-fold field and its recovered physical critical radial direction, using the previously saved complete source Hessian. No fold equilibrium or complete tangent is reassembled. Read the newly returned original a60/K21 archive as an independent companion.",
+  "purpose": "Advance four remaining independent axes from actual signed states: the primary 80-degree hand penalty from kp128 to256 on the already checked fine contact grid; the three H060 L1 fields into a strictly nested local L2 space; the alpha30 source center from K21 toK25 with its original 48-ring control; and the H010 phase5 density from F3.75 toF1.875 at the same K41/M5 and theta256. No accepted native paths or existing source centers are recomputed.",
   "source_parameters": [
-    "parameters/fold_actual_K33_meridian_4f20805d.json",
-    "parameters/fold_a60_K21_original_archive_only_4f20805d.json"
+    "parameters/contact_F15_outgoing80_fine_grid_penalty_parent_4f20805d.json",
+    "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+    "parameters/fold_source_a30_actual_K21_to_K25_4f20805d.json",
+    "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "fold-source-a90-K33-actual-meridian-and-critical-direction",
-      "script": "fold_actual_K33_meridian_4f20805d.py",
+      "name": "contact-F15-outgoing80-fine-finger-kp128-to-256",
+      "script": "contact_F15_peak_penalty_axis_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-plan",
+        "{task}/parameters/contact_F15_outgoing80_fine_grid_penalty_parent_4f20805d.json",
+        "--parent-plan-sha256",
+        "909fefb87613519062d8724b94e8d434ba7cd103004a8f9fb0e77ff5ebc5a4a3",
+        "--penalty",
+        "256",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "source-H060-three-real-L1-parents-to-local-meridian-L2",
+      "script": "amplitude_real_L1_to_L2_three_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+        "--plan-sha",
+        "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
+      ]
+    },
+    {
+      "name": "fold-source-a30-actual-48ring-K21-to-K25-G3-G5",
+      "script": "fold_native_angle_actual_successor_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -17,15 +63,31 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_actual_K33_meridian_4f20805d.json",
+        "parameters/fold_source_a30_actual_K21_to_K25_4f20805d.json",
         "--request-sha",
-        "3d96532e32e0fb749fb4cee5052d441baa570a0d2d13d1e9c7ac336441dadec1",
+        "9e1c2a16b8413438f398747b21d60d5ff4248dae341a04882a066297dbd23b97",
         "--minutes",
-        "240",
-        "--returned-plan",
-        "parameters/fold_a60_K21_original_archive_only_4f20805d.json",
-        "--returned-plan-sha",
-        "673afba888e7e933d4b79b8f5cf2d5d2632097f1a2e6eab8d9e7466e66f32679"
+        "255"
+      ]
+    },
+    {
+      "name": "H010-alpha5-K41-F3p75-to-F1p875-theta256",
+      "script": "amplitude_phase_density_F1p875_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
+        "--plan-sha",
+        "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
       ]
     }
   ]

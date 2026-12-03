@@ -43,8 +43,10 @@ RECEIPTS = (
      ("three_held_source_peaks_equilibrated", "H010_F3p75_theta256_returned", "H040_K25_and_a30_K21_archives_authenticated", "H020_compliant_free_true_cycle_received", "batch26_actual_parent_continuations",)),
     ("extension_progress32_single_direction_and_actual_prefix_4f20805d.json", "08efdceae1af23815806ea7e7b49565b0936e85f190f181853ad2055bcf5ad57",
      ("H020_fixed_free_original_complete", "batch27_single_true_F5_and_real_h040_prefix", "hourly_rules_0935_unchanged",)),
-    ("extension_progress33_local_anchor_and_native_angle_source_4f20805d.json", "8b22a543cb819e6e9f2010580993d54d6c3e7d7b6ea68cb06b7ca76c3e147b6e",
+    ("extension_progress33_local_anchor_and_native_angle_source_4f20805d.json", "97438b13ae8348522846894da1b5d8e507e9f8368d6e3032f6d428cce28a9725",
      ("H060_local_L1_three_actual_equilibria", "a30_K21_actual_source_pair", "actual_K33_thin_fold_location_request",)),
+    ("extension_progress34_contact_grid_and_actual_successors_4f20805d.json", "62996aaf227ed39f9085922bc29c295b464abf9280f58001d612e87dca516135",
+     ("held80_actual_fine_contact_axis", "three_new_original_complete_held_cycles", "actual_K33_mode_location_received", "H010_one_true_direction_and_D150_archives_received", "batch29_four_actual_parent_axes",)),
 )
 
 
