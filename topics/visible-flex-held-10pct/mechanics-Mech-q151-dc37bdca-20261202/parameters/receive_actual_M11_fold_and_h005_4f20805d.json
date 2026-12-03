@@ -1,0 +1,87 @@
+{
+  "M11": {
+    "origin": {
+      "folder": "results/runs/47205864405/extension-1-H060-two-actual-M11-low-fields-G5-angular-128-to256",
+      "run_id": 47205864405,
+      "case": "H060-two-actual-M11-low-fields-G5-angular-128-to256",
+      "production_source": "213de2bc21412e6ea82751054290292b191b3ab4",
+      "artifact_id": 15779097474,
+      "ZIP_sha256": "b2953a13fc0a32cd0a7652272a1456278046ced07a4fcee8b7e2d204040cddae",
+      "manifest_bytes": 10913,
+      "manifest_git_blob_sha1": "336149cae67a9d2a112dfc6010ba98600ecc1a0e"
+    },
+    "members": {
+      "summary": {
+        "member": "summary.json",
+        "path": "results/runs/47205864405/extension-1-H060-two-actual-M11-low-fields-G5-angular-128-to256/output/summary.json",
+        "sha256": "71175482c7904589a1d6d1df3a68376d5e1925895c7da7bb608905821fc05e15"
+      },
+      "well30": {
+        "member": "points/well30/result.json",
+        "path": "results/runs/47205864405/extension-1-H060-two-actual-M11-low-fields-G5-angular-128-to256/output/points/well30/result.json",
+        "sha256": "263de60c4d3a5e1e3f7b50c19e48eb4fa3ad45554924fe1b02b288f3f3ca9fd4"
+      },
+      "zero90": {
+        "member": "points/zero90/result.json",
+        "path": "results/runs/47205864405/extension-1-H060-two-actual-M11-low-fields-G5-angular-128-to256/output/points/zero90/result.json",
+        "sha256": "ba1c4acc5ec15667d8edfce82011c74e7bc11def023a6ed40c7b6e2f68189a56"
+      }
+    },
+    "filename": "free_shell_H060_actual_M11_low_angular_received_4f20805d.json"
+  },
+  "fold": {
+    "origin": {
+      "folder": "results/runs/47213375578/extension-1-fold-a60-original48-K65-M7-continue-actual-G3-budget",
+      "run_id": 47213375578,
+      "case": "fold-a60-original48-K65-M7-continue-actual-G3-budget",
+      "production_source": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+      "artifact_id": 15779388696,
+      "ZIP_sha256": "d4ddd6223d5f2ed8d7617350697607e840ebc27a47dbd93699d6ba7c10c80dc8",
+      "manifest_bytes": 187147,
+      "manifest_git_blob_sha1": "676fe8a06426b989375f372e1ce6a2f6f0f1a3da"
+    },
+    "members": {
+      "center": {
+        "member": "rule_pair.json",
+        "path": "results/runs/47213375578/extension-1-fold-a60-original48-K65-M7-continue-actual-G3-budget/output/rule_pair.json",
+        "sha256": "8847371b07172e622eeb9d4d029edabd980c35045d41299d9e436ba45fa5ce02"
+      }
+    },
+    "filename": "fold_a60_original48_K65_actual_M7_center_received_4f20805d.json"
+  },
+  "wall": {
+    "members": {
+      "K49": {
+        "member": "wall_results.json",
+        "path": "results/runs/47180386168/extension-1-escape-a90-original64-K49-h010-to-h005-true-pair/output/wall_results.json",
+        "sha256": "d47d63ab27ce4a81f3788939793fc18ea2fe26bdf7f7b198b5d95212204f17e9",
+        "origin": {
+          "folder": "results/runs/47180386168/extension-1-escape-a90-original64-K49-h010-to-h005-true-pair",
+          "run_id": 47180386168,
+          "case": "escape-a90-original64-K49-h010-to-h005-true-pair",
+          "production_source": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+          "artifact_id": 15782395643,
+          "ZIP_sha256": "f14f641cd5a6b2d862c38ba2d2d4870f7109e16e7e2411953761739762769e0b",
+          "manifest_bytes": 146384,
+          "manifest_git_blob_sha1": "0d8ac758f8d96374790ab3136a724f46a46bbbf6"
+        }
+      },
+      "K65": {
+        "member": "wall_results.json",
+        "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation/output/wall_results.json",
+        "sha256": "6826e12a0de9ada3583326b8bedd94b2681105c3952946300e2046023d856719",
+        "origin": {
+          "folder": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+          "run_id": 47180386168,
+          "case": "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+          "production_source": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+          "artifact_id": 15772454005,
+          "ZIP_sha256": "445d67c252db3f14466b8bede235e9698a0f264714ac69d95109a4b0b993a91f",
+          "manifest_bytes": 198512,
+          "manifest_git_blob_sha1": "46b894dbf037a848f890dbd03c7fd9851c220003"
+        }
+      }
+    },
+    "filename": "fold_a90_common_h005_K49_K65_actual_pair_received_4f20805d.json"
+  }
+}
