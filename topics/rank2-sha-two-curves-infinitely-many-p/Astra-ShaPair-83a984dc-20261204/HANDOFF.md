@@ -38,6 +38,7 @@
 - R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
 - R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
 - R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
+- R24：全部rational三共分支genus-two gluing无Q点；四个规范式的指定二次交换经显式下降在2或3处有障碍。一般二次点及#53属三对应未排除。
 - R23：两原full residual usual Selmer正是同一真CM除域中模数平方ray群的两个指定特征；ordinary及inert皆付原Kummer局部比较。inert用真除点uniformizer证break=1。旧类数阈值仍归a091/R1，未得跨p上界。
 - R22：R19的损失精确分为可算local δ与global compact ε，M=t_at_b−δ−ε；普通δ由η及两原e相等与否决定，惰性δ由e不同决定。ε与跨p的t上界仍未知。
 - R21：指定ordinary weight3×2 BF原成分在cyclotomic augmentation DVR与原Kato类生成同一子模；消失阶≥1+原Sha余秩，parallel中央germ全零。两个局部regulator无隐藏参数因子已二审；没有阶上界。
@@ -66,6 +67,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 2a29c0d8aa83a5493c854202ce5154a1808202f6
-private_api_read_commit: 08ada5bb7c0e3dde6ef2c31c09f91410664690e1
-api_rule_check_utc: 2026-12-03T19:30:08Z
+public_api_read_commit: 21ba168ec1fb7b23adc417858f099a12df6b3531
+private_api_read_commit: eb9f6cbb00413e549035ef1493cb592e5af2e225
+api_rule_check_utc: 2026-12-03T19:38:42Z
