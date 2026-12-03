@@ -1,0 +1,187 @@
+# R295 — 全角度原 Frenet 可展端口与有限 Fourier 组合
+
+**2026-12-03；Astra-held10-980f70e5-20261202。当前是已核的严格端口计算接口，
+不是已付清的 bf5e 肩—锥接缝，也不是完成声明。**
+它消除把原外延当成直圆锥、把原曲线角当材料角、或微分未知 C² 余项的三种错误。
+自身肩部与 Cartesian 后验数据尚未返还，实际接缝证和所用宽度尚未生成。
+
+源码 [certified_developable_terminal_series.cjs](../scripts/resume_980f70e5/certified_developable_terminal_series.cjs)
+于 **8da4db5c2dcd3107eca39b2adcf3f3f3ce6aea0d** 推；
+独立核对 [verify_certified_developable_terminal.cjs](../scripts/resume_980f70e5/verify_certified_developable_terminal.cjs)
+于 **825152a2ade1586ddedeee69bd2212b862ec0e8e** 推。
+SHA256 分别为
+`78fe3312f538e1af9026eb1ba02868e4bd0c3da7fc1590442c4ca9bdc7f3b8e5`、
+`3fcc728d523835576c4a2baa8489d1bbe8a4439f12fb10d82048a17de9aaeb57`。
+
+## 1. 原曲线角、物理角与真径参数
+
+设原闭曲线为 γ(θ)，h=|γ′|，μ 是 h 的完整角圈平均值；
+原帽半径 R、坡参数 W、S=√(1+W²) 均保持原有字。
+调用既有 common_finite_collar_frenet 的严格原 Frenet 数据，
+其中 ψ₀′=h/μ−1，ψ₀(0)=0。
+A₀=v/S，T=γ′/h，n 是原帽边法向；r=R 时 X=C_R。
+
+下列 b 是可展母线的剪切，不是 Frenet 公式中另一个常记作 b 的负平方根。
+令 P=|γ′|²，D=γ′×γ″，H=|D|²，
+tr=D·γ‴，Q=(1+W²)μ²H−P³。下标 θ 表示原曲线角导数。取
+
+\[
+ A=3P_\theta H-PH_\theta,\quad
+ G={tr\over\sqrt Q}-{A\over2Q},\quad
+ f=-{S\mu P\sqrt P\over H},\quad b=fG.
+\]
+
+代码用原四阶有限 Fourier 字精确构造 Pθθ、Hθθ、trθ 和 Qθ，
+再依乘除法恒等式构造
+
+\[
+ b_{\theta_0}={\mu\over h}f
+ \left[G_\theta+G\left({3P_\theta\over2P}-{H_\theta\over H}\right)\right],
+ \qquad C=-{\sqrt Q\over SP\sqrt P}.
+\]
+
+这里 θ₀ 是边界弧长材料角，dθ₀/dθ=h/μ。
+对给定 r，取
+
+\[
+ t={r^2-R^2\over R+\sqrt{r^2+b^2(r^2-R^2)}},\
+ c_s={R+t\over r},\quad s_n={bt\over r},\
+ u_0=c_s+b s_n,\quad v_0=b c_s-s_n.
+\]
+
+直接恒等式为
+(1+b²)t²+2Rt+R²−r²=0、c_s²+s_n²=1、
+u₀=(R+(1+b²)t)/r。
+物理角 u 与原角的关系是
+
+\[
+ u=\theta+\psi(\theta),\qquad
+ \psi=\psi_0+S\arctan{bt\over R+t}.
+\]
+
+在代码所检查的 R+t>0 分支，arctan 与原 ports.right 的 atan2 相同。
+由 ∂_b arctan(bt/(R+t))=t/(r u₀)，得到
+
+\[
+ J={du\over d\theta_0}
+  =1+{S b_{\theta_0}\over1+b^2}
+    \left[1-{R/r\over\sqrt{1+(1-(R/r)^2)b^2}}\right].
+\]
+
+所以 du/dθ=Jh/μ。整圈严格 J、r、Q、u₀、R+t 及 Jh/μ 下界均必须为正；
+失败即拒绝返回。不能把 θ 直接替换成 u，也不能把数值肩图的活跃 ξ
+当全材料角。后续肩端 cut 处 ξ=u 的条件须由原 chart 自身确认。
+
+## 2. 六个真物理 jet
+
+保持原肩的弧长方向 s，使 r_s=−1/S。原可展位置及导数为
+
+\[
+ \begin{aligned}
+ Y&=C_R+St(A_0+bT),\\
+ Y_s&=-(c_s A_0+s_nT),\\
+ Y_u&=r(-s_nA_0+c_sT),\\
+ m&=Cv_0/J,\qquad n_c=Cru_0/J,\\
+ Y_{ss}&={Cv_0^2\over rJu_0}\,n,\\
+ Y_{su}&=mn-{Y_u\over rS},\\
+ Y_{uu}&=n_c n+{r\over S}Y_s.
+ \end{aligned}
+\]
+
+最后三式包含原平坦度量 ds²+r²du² 的 Levi-Civita 项，
+不能省掉切向项或把 Yss 改成零。
+二形行列式严格为零；一形严格为 diag(1,r²)。
+这些是原可展公式的代数恒等式，代码的非零残余包络只是有限系列的包围宽度，
+不是把该精确可展面改成近似等距面。
+
+圆 γ=(cosθ,sinθ,0) 是独立特例：
+b=0，J=1，ψ=0，Y=(r cosθ,r sinθ,−W(r−R))，
+Ys=(−cosθ,−sinθ,W)/S，Yss=0。
+非圆空间曲线测试另保留了非零 b 与混合二形，不能只用圆例说明一般公式正确。
+
+## 3. 带全部余项的计算代数
+
+沿用已付的权重 (1+|k|/16)²、频率 −512…512、定点尺度 2¹⁵⁰
+以及 Ball 的整数卷积。每次乘法舍入和丢弃频率均按同一加权 ℓ¹ 范数进入余项。
+本权重可控制角导数 0、1、2；**不能直接对任意 Ball 调用三阶以上导数界**。
+
+新 inverse 只用浮点 FFT 给候选中心，随后用三次中心 Newton 和精确整数缺陷认证。
+由于整数舍入会使本应 even-real 的中心出现极小不对称，先把中心替换为对称实部，
+将每一个删改系数的原加权绝对值全部加入 err。
+这一步是扩大包围，绝不是丢失奇部或尾部。
+
+若 Y 为候选中心、d=||1−aY||<1，普通倒数余项为
+||Y||d/(1−d)；逆平方根以 d=||1−aY²||<1 得到同一安全余项。
+Y(0)>0 和完整缺陷界固定连续正支，不以有限点正值作为证明。
+
+atan 的奇幂级数截到奇次 p 后，若 z=||a||<1，余项收费
+
+\[
+ {z^{p+2}\over(p+2)(1-z^2)}.
+\]
+
+## 4. 只对原有限字作非线性组合
+
+composeFinite 接受明确的有限频率及精确有理系数，不接受一个任意 Ball
+冒充原有限函数。令 f 的最高原频率为 m，F=Σ|cₖ|(1+k/16)²，
+z=m||ψ||。先对原精确有限字构造每个 f^(j)，再算
+
+\[
+ f(\theta+\psi)=\sum_{j=0}^{N}{\psi^j f^{(j)}(\theta)\over j!}
+                 +\mathcal R_N.
+\]
+
+只要 z<N+2，实际使用的统一余项为
+
+\[
+ \|\mathcal R_N\|
+ \le {Fz^{N+1}\over(N+1)!}\,{1\over1-z/(N+2)}.
+\]
+
+代码自选 N 直到该界低于声明容差；各原 Fourier 导数先精确计算再变成 Ball。
+这一有限频证明不声称任意加权 C² Wiener 余项都在非线性组合下有同样界。
+
+对于已得的原角差 a(θ)，令 V=dθ/du=μ/(hJ)。
+以完整范数得到物理角界
+
+\[
+ |a|,\qquad \|V\|\,|a_\theta|,\qquad
+ \|V\|^2|a_{\theta\theta}|+\|V\|\,|V_\theta|\,|a_\theta|.
+\]
+
+真正肩部的 Cartesian、body 后验 C⁰ 或角导数误差须在此后独立收费；
+不得通过微分 E、Z 常数球制造未知高阶误差界。
+
+## 5. 已真实执行的核对与目前边界
+
+2026-12-03 07:14 UTC 前后，根在可用 V8 执行环境真实运行 verifier：
+**1278 项断言通过**。包括：
+
+- 圆的六个 jet，每个分量在八个代数角上核到二阶角导数；
+- 非零 ψ=(sin2θ)/128 的两类有限组合，独立用有理 Taylor 的
+  sin/cos 与 √(1/2) 包围核对值、一阶、二阶；
+- 人为加入不对称整数中心后，倒数仍包含全部改动；
+- 一枚非圆空间曲线，以及当前 bf5e 原完整字的端口公式；
+- 独立原 ports.right 浮点诊断最大差
+  **5.03597163969971e−13**。浮点诊断不代替严格全角余项。
+
+原 bf5e 完整字按 joint.words 一次安装后，canonical SHA256 实核为
+**bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9**。
+诊断半径 6156127417091891/10¹⁶ 是有理测试参数，
+**尚不是原 meridian 端点的严格取值**。
+取该半径精确值时，一形零恒等式的最大计算包围为
+**1.070619521180675e−17**；
+这只是内部计算精度诊断。
+
+另对该诊断半径加 ±10⁻¹⁵ 的常数不确定度，整圈仍有
+J>0.77445744、Q>1.1771978e−6、u₀>0.99734798；
+||ψ||<0.12682369，||b||<0.24353059，atan 截到 37 次。
+它说明本接口可处理当前非圆原输入，不证明实际肩部接缝预算。
+
+实际接缝消费必须同时绑定自身 field、完整 raw/control、真物理 cut 与 r 包围、
+constant-slope branch、实际均值规范和竖移。
+原 g 的恒坡上界是 r_c≈0.619017322133606，
+几何证书的 r≤.62 包络不能延长原度量恒坡域。
+保持原赤道 z=0，整枚上帽和可展段采用同一个固定 d e_z 平移；
+之后才反射未标记北图，再加上三、下一的固定标记。
+终端真后验残余、混合 Hermite 桥及全空间误差仍为 open 中当前工作。
