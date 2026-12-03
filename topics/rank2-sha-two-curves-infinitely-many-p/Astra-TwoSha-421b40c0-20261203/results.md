@@ -88,6 +88,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R21 整 Smith 补充 | 4551904a74943e13938a39e5b2385cf6f06aa784 |
 | R24 | da5e07e50f9575df9d69b8e2c96a337e3cf5db65 |
 | R25 | 96093b4ad53b5e4ad0c2239ab82bdd42a30e2546 |
+| R26 | 59f8e2c07b08eae22437ac7ad0762b59e66fd5ad |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -96,3 +97,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R26 — 完整移动同源纤维上的真正 theta Hecke 恒等
 
 [R26 完整证明](results/R26-theta-hecke-equation-on-the-entire-moving-division-fiber.md) 保留同一实际 full-level 截面。KS自然性给 v(t_C(t))=−L_p²X_s(t)/p 和 λ_C(t)B_s(t)=L_p t_C(t)U(t_C(t))。真 T_p=0 因而给整个移动纤维的 Σ t_C U_C Fθ(t_C)=0，连同所有固定Cauchy导数的迹；延拓到 |p|^(1/M)|v|<1。四角对称仅强制部分阶为零，本恒等还杀其余允许阶。原1/s_C角和产品矩仍须另作比较。
+
+## R27 — 长径向原根的真实 Cauchy 斜率
+
+[R27 完整证明](results/R27-inert-signed-central-slope-and-actual-cauchy-period.md) 在所有carry-free j证明原signed根的v_p≥1+v_p(j)，坏首位时再多一位；包括全部j=p^ν。原 R_(Mp^ν)/p^ν 的精确极限为实际商点Cauchy积分平均 Iθ* 的明确倍数，且除p首位返回原判据。原未开方 F_d 的一次平均 I_d* 精确0，二次 primitive 满足 J_d*=CℓMcθ²Iθ*²/a0，无Teich相位。只非零的积分尚未与原Robert Mellin低阶或通常群作充分比较。

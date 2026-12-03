@@ -123,7 +123,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 ## 协作状态
 
-#14 已发表 R1–R26，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
+#14 已发表 R1–R27，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
 
 ## R23：原中央平方根现在有同一固定截面来源
 
@@ -146,3 +146,9 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 同一固定cuspidal theta在所有好惰p有真实T_p=0。source/target canonical charts的精确isogeny/KS计算给 v(t_C(t))=−L_p²X_s(t)/p、λ_C(t)B_s(t)=L_p t_C(t)U(t_C(t))，故Σ_C S(τ_C(v))=0，S=tUFθ。这在整个 |p|^(1/M)|v|<1 纤维成立，所有 D^jS 真迹皆零，D=−(1−z)t²U²∂t。四角对称仅排除j≢3 mod4；零Hecke还约束剩余阶，已有真整解析test显示后者不由对称自动得出。
 
 这里是完整无角权的迹，并非原1/s_C傅里叶行。把其无限微分闭包送到原坏角或固定全局产品矩，仍需真算术比较。所有fixed coefficients/CM marks一起共轭时零Hecke保持，单独移动标记则在同一adelic截面的正确det-p分量上计算。
+
+## R27：真实长径向斜率已成为原Cauchy积分
+
+令I_F^raw(t)=∫₀ᵗ F(t')dt'/((1−z)t'U)，I_F*=M⁻¹Σ_C I_F^raw(t_C)。对θ同一signed根，所有carry-free j有v_p R_jM≥1+v_p j，原坏首位时≥2+v_p j；reference分母由完整Fuss–Catalan modp恒等保证非零。特别 limν R_(Mp^ν)/p^ν=−M cθ[bar u^M]Iθ*/a0。此斜率/p的模p值恰为原R_M/p，故单位性足以给usual主部为零；尚未证明非零性本身就给usual主部有限。
+
+对原未开方截面，一次平均I_d*=0精确成立。第二radial primitive给J_d*=CℓMcθ²Iθ*²/a0，所有Teich相位完全抵消；这是中央权族的二阶项，未擅自等同Robert单位的原Mellin二阶。R26使θ的Iraw在整个移动纤维的迹为常数。复formal kernel为Fθ^per(τ)dτ/(k0(τ−i))，是weight1 Cauchy积分，不是固定Jacobian Abel积分。实际p节点B(t_C)=0属于p进period坐标，不能把它未经比较当作complex上半平面的同一period分支。

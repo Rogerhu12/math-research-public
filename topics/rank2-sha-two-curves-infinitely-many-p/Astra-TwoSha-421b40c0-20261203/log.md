@@ -64,3 +64,5 @@
 - 2026-12-03 16:57 台北：R25 发表。根独立完整执行同一纯整数V8校验器，四个严格有理区间均通过，保存精确整数输出；逐项复核Mellin分割、primitive系数/导子/正根数、尾界、π夹界及舍入费用。又读Waldspurger ICM §6.3 Th6原文，核所有4|m的有理平方。两θ零阶恰4，付全Hadamard恒等与异角单位块；无限径向非零仍待证。
 
 - 2026-12-03 16:59 台北：R26 全文核毕并发表。实际两marked图的互素同源方块、KS配对的degree-p因子、原微分权及Hecke的det-p full-level分量逐项保留；对所有代数共轭也核零Hecke稳定。完整纤维trace非仅四角对称，仍不直接检出原中央角。继续R27的真实长径向p进极限与Cauchy积分。
+
+- 2026-12-03 17:05 台北：R27 发表原signed长径向p进极限与真Cauchy平均、原unsigned一次平均精确0及无Teich二次平方式。根核radial residue的M因子、首盘primitive不损首位、两次/三次parts的统一Gauss界与实际全标记共轭。17:00再次真实终端重试仍无可用环境；两根和题面API blob均未变，未记作pull。继续same Cauchy功能的非零及原usual群比较。
