@@ -35,7 +35,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install interval and archive libraries
-        run: python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 python-flint==0.8.0
+        run: >-
+          python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 python-flint==0.8.0
       - name: Authenticate and recover the original proposal for the positive polar disk
         env:
           GH_TOKEN: ${{ github.token }}
