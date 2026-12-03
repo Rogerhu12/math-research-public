@@ -1,0 +1,127 @@
+name: Consume paid bf82 high responses and fit the common continuous seams
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf82-common-consumer.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-paid-common-consumer-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  consume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - name: Pull and read the current rule differences
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf82-common-consumer"
+        mkdir -p "$P"
+        HELD10_READ_BEFORE=$(git rev-parse HEAD)
+        git pull --rebase origin main
+        git diff "$HELD10_READ_BEFORE" HEAD -- README.md "$TOPIC/README.md" > "$P/readme-diff.txt"
+        test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD > "$P/source-head.txt"
+        git rev-parse HEAD
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - name: Parse the complete common-response consumers
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -m py_compile "$S/summarize_bf82_high_response.py" "$S/fit_common_continuous_space.py" "$S/compare_common_continuous_return.py"
+        node --check "$S/read_common_quintic_cartesian.cjs"
+        python -m pip install numpy scipy
+    - name: Download the complete paid original Lobatto response
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47032660357'
+        artifact-ids: '15685232279'
+        path: ${{ runner.temp }}/bf82-high-paid
+        merge-multiple: true
+    - name: Extract the actual complete shoulder receipts and compact reusable files
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -u "$S/summarize_bf82_high_response.py" --paid "$RUNNER_TEMP/bf82-high-paid" --out "$RUNNER_TEMP/bf82-common-consumer/shoulder"
+    - name: Download the paid original 78-column quintic Jacobian
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47030474327'
+        artifact-ids: '15683932919'
+        path: ${{ runner.temp }}/bf82-cap-jacobian
+        merge-multiple: true
+    - name: Download the complete own Cartan spatial response
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47032152031'
+        artifact-ids: '15684998782'
+        path: ${{ runner.temp }}/bf82-cap-spatial
+        merge-multiple: true
+    - name: Fit identical complete raw words with both original full spatial responses
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf82-common-consumer"
+        python -u "$S/fit_common_continuous_space.py" \
+          --cap "$RUNNER_TEMP/bf82-cap-jacobian/response/response.json" \
+          --cap-space "$RUNNER_TEMP/bf82-cap-spatial/response.json" \
+          --shoulder "$RUNNER_TEMP/bf82-high-paid/response/response.json" \
+          --shoulder-space "$RUNNER_TEMP/bf82-high-paid/response/cartesian-response.npz" \
+          --out "$P/common-model.json"
+    - name: Preserve the paid cap seeds and print unweighted predicted seam peaks
+      run: |
+        set -euo pipefail
+        python - "$RUNNER_TEMP" <<'PY'
+        import gzip, hashlib, json, pathlib, sys
+        root=pathlib.Path(sys.argv[1]);out=root/"bf82-common-consumer";cap=root/"bf82-cap-jacobian";space=root/"bf82-cap-spatial"
+        files={cap/"response/response.json":out/"cap/quintic-response.json",space/"response.json":out/"cap/spatial-response.json"}
+        for name in ["quintic.json","height-edge.json","cartesian-edge-0.json","cartesian-edge-1.json","cartesian-edge-2.json"]:
+            files[cap/"annulus"/name]=out/"cap/annulus"/name
+        manifest={}
+        for src,dst in files.items():
+            data=src.read_bytes();compressed=len(data)>1000000
+            if compressed:dst=dst.with_name(dst.name+".gz")
+            dst.parent.mkdir(parents=True,exist_ok=True)
+            dst.write_bytes(gzip.compress(data,mtime=0) if compressed else data)
+            manifest[str(dst.relative_to(out))]={"original_sha256":hashlib.sha256(data).hexdigest(),"stored_sha256":hashlib.sha256(dst.read_bytes()).hexdigest(),"gzip":compressed}
+        (out/"cap/consumer-files.json").write_text(json.dumps(manifest,indent=2)+"\n")
+        model=json.loads((out/"common-model.json").read_bytes())
+        summary={"raw":model["raw"],"model_sha256":hashlib.sha256((out/"common-model.json").read_bytes()).hexdigest(),"candidates":[]}
+        for i,row in enumerate(model["candidates"]):
+            selected={name:value for name,value in row["groups"].items() if "_jet0_" in name or name in ["cap_inner_dn","cap_outer_dn","shoulder_jet1_tangent","material_gap_change"]}
+            summary["candidates"].append({"index":i,"norm":row["norm"],"radius":row["radius"],"pressure":row["position_pressure"],"weighted_norm":row["weighted_norm"],"groups":selected})
+        (out/"common-model-summary.json").write_text(json.dumps(summary,indent=2)+"\n")
+        print(json.dumps(summary,indent=2))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf82-paid-common-consumer-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf82-common-consumer
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: error
