@@ -50,9 +50,9 @@ def freeze(parent,record):
 
 
 class Field:
-    def __init__(self,definition,size,waist_order):
+    def __init__(self,definition,size,waist_order,profile=None):
         self.t=definition["t"];self.mode=definition["mode"]
-        self.profile=old.NegativeMaterial(definition["controls"],order=waist_order)
+        self.profile=old.NegativeMaterial(definition["controls"],order=waist_order) if profile is None else profile
         if (not np.array_equal(definition["waist_parameters"],[.31,.21,.15,.01])
             or self.mode[-1]>=size//2 or self.mode[0]!=0 or np.any(np.diff(self.mode)!=2)):
             raise ValueError("Different potential, waist or work grid")
@@ -62,12 +62,23 @@ class Field:
         F=definition["F"];Q=definition["Q"]
         jump=F[1:]-F[:-1];q0=dt*Q[:-1];q1=dt*Q[1:]
         self.cell=np.stack((F[:-1],q0,3*jump-2*q0-q1,-2*jump+q0+q1),axis=1)
+        self.bubbles=definition.get("bubble_coefficients")
+        if self.bubbles is not None:
+            if self.bubbles.ndim!=3 or self.bubbles.shape[::2]!=(len(self.t)-1,len(self.mode)):
+                raise ValueError("Wrong clamped interior time controls")
 
     def material(self,j,z):
         h=self.t[j+1]-self.t[j]
         p=self.profile.at(self.t[j]+z*h)
         c0,c1,c2,c3=self.cell[j]
         F=c0+z*(c1+z*(c2+z*c3));Q=(c1+z*(2*c2+3*z*c3))/h
+        if self.bubbles is not None:
+            c=self.bubbles[j]
+            val=c[-1].copy();der=np.zeros_like(val)
+            for row in c[-2::-1]:
+                der=der*z+val;val=val*z+row
+            a=z*(1-z);F=F+a*a*val
+            Q=Q+(2*a*(1-2*z)*val+a*a*der)/h
         return F,Q,p
 
     def sample(self,rows):
@@ -122,14 +133,14 @@ class Field:
         return jets,read,np.column_stack((L/p,m,n)),w,wu
 
 
-def recover(definition,size,waist_order,substeps,on_ring=None):
+def recover(definition,size,waist_order,substeps,on_ring=None,*,profile=None):
     """Integrate only ordinary material meridians and time-only coefficients.
 
     Call twice with different quadrature/work grids on the same definition.
     No evolution of F, no fit, no new metric, and no artificial center motion.
     """
     if substeps<2:raise ValueError("Need an independent radial accuracy")
-    fld=Field(definition,size,waist_order)
+    fld=Field(definition,size,waist_order,profile=profile)
     hj=np.zeros((2,len(fld.mode)))
     state=np.zeros((size,26));state[:,:12]=np.column_stack((fld.bg.e0,fld.bg.z,fld.bg.N0,fld.bg.X0))
     reads=[]
