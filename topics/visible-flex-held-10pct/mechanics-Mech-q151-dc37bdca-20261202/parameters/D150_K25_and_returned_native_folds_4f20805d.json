@@ -1,0 +1,84 @@
+{
+  "schema": "q151-three-new-original-D150-and-native-fold-archives-v1",
+  "run": "46931697963",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "reference": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+  "reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+  "reducers": {
+    "scripts/free_paths_recover_returned_case_4f20805d.py": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+    "scripts/amplitude_case_summary_4f20805d.mjs": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "scripts/free_paths_D150_first_reception_4f20805d.py": "827787d1290922b95055f45e03169e6f01e711e160619f6910e39eeb68eaad7d",
+    "scripts/free_paths_H150_K25_dual_reception_4f20805d.py": "e1314ab8fb7ae2febddafe1a4de5611bae98eebcdca0d070d7c5b58226c990c3",
+    "scripts/returned_H040_K25_and_A30_K21_4f20805d.py": "4117c4ae2cf055ab67e998d3a260b6401db2e15cee7919d94bb0446d97a5b4e3"
+  },
+  "cases": [
+    {
+      "kind": "paths",
+      "case": "free-all-D150-h060-K25",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "publication": "d6081ad7598f03e125cfac1a7546496ded2aa7a5",
+      "receipt_path": "results/runs/46931697963/extension-1-free-all-D150-h060-K25/run.json",
+      "job_id": 143649484502,
+      "artifact_id": 15703311106,
+      "artifact_bytes": 3816171,
+      "artifact_sha256": "fa862502bea924f317c511102a91a48e1f149e5108375ffa02ee60e8c112c0dc",
+      "artifact_created_utc": "2026-12-03T09:15:26Z",
+      "size": "D150",
+      "h_mm": 0.6,
+      "scale": 0.8268001397202,
+      "producer_status_sha256": "d272204c0bab23483f5e0367dac8135c97d15bc7ec0bd2d824c44a2d9d72fe2a",
+      "own_native_C0_check_mm": 7.42253652965186
+    },
+    {
+      "kind": "fold",
+      "case": "fold-a30-K25",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "publication": "2a9069d83c88398c3936c594077f6578a8e734f9",
+      "receipt_path": "results/runs/46931697963/extension-1-fold-a30-K25/run.json",
+      "job_id": 143649484581,
+      "artifact_id": 15702330297,
+      "artifact_bytes": 2225494,
+      "artifact_sha256": "e6556ca01f22ce722522de6ec624e492479de5386ca087c56e02b36f579a1129",
+      "artifact_created_utc": "2026-12-03T08:58:10Z",
+      "degree": 30,
+      "grid": [
+        64,
+        128,
+        25,
+        5
+      ],
+      "samples": 264,
+      "fold_sha256": "24cea82ac722055b19e00f9c36c3795e586eeb6e5ee46fce95a04ab04d656c58"
+    },
+    {
+      "kind": "fold",
+      "case": "fold-a45-K21",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "publication": "6674e5ecf9c160d0d8feae2684782eb881f6bc0c",
+      "receipt_path": "results/runs/46931697963/extension-1-fold-a45-K21/run.json",
+      "job_id": 143649484543,
+      "artifact_id": 15703259747,
+      "artifact_bytes": 2067628,
+      "artifact_sha256": "89aece3b44319d56acf4fd29f14bbc8bbafda8173f55e0ba308363399049b68d",
+      "artifact_created_utc": "2026-12-03T09:23:30Z",
+      "degree": 45,
+      "grid": [
+        48,
+        128,
+        21,
+        5
+      ],
+      "samples": 279,
+      "fold_sha256": "7431c426c5bbc339357736816b6f0ce21f1bd1dadf18c27495c3dda9818d794e"
+    }
+  ]
+}
