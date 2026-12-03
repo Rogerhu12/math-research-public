@@ -32,7 +32,7 @@ ce8真闭torus含2e45 Frenet带，D≤9651569049619/4398046511104、全O3材下.
 8862465：全补域J=0 iff完整规定相位可延Killing，含双rim通量/横period/C²。4bf全phase误差非同g精化。aefa/a87a真γ凸包改形保开放带/D不增，合选J/κ/法弦；重复特征值需全矩阵。90c475曲元/871ace全site误差保留。
 
 **[首次整个保护补域官返](notes/2026-12-03-actual-whole-protected-complement-harmonic-field-and-shape-adjoint.md)** 47019050952/job143955823958，9baa/597e/74a：复用def0外域，新真肩至±.015。24577顶/48770面全link与方向过，24,194全正则高度单叶；容量5.61888，两rim归一弱流.216–2.065。全叶Ω4.571018/指定窗必要log下1.523673，J3.622561；shape −.69327444与中心差合，+5e−5真降3.46684e−5仍远。summarye514d0c1/art15682293379/7623239/ZIP16236dc9；mesh f9dc6dde/H d3c81df8/force44a7c97d/全高1bf37fd9/改形f3b0914e。原外域H0重解，旧Ω6.336/J6.713是不同外域，不能混比。
-**[首同形联合实返](notes/2026-12-03-the-whole-complement-and-six-relocated-shoulder-curvatures-improve-on-one-shape.md)** 47031033761/job143995657720，3a226+a73c/fb057/61c12：h1/32真环境全步17407871/8589934592使J3.622561→3.595944578、六真曲率最大9.929432→9.851386且六者全降。7行=J+6κ，**0有序法弦行**；全管/全κ仍未过，目标约4.56。保原开放带与D不增；summary5e60c5db/art15683977675/18476333/ZIP9f05cec，outer11670618773ns含inner10822638631。新全步11ff6651/完整真场e03d7d1a可直接恢复；constructive只消费新H，核全部改区真二jet/短弦/新adjoint与rim行。8cee9恢复guard已检测原whole完成，0科学。旧外域def0/3e53/9a3442dd回执保留。
+**[首同形联合实返](notes/2026-12-03-the-whole-complement-and-six-relocated-shoulder-curvatures-improve-on-one-shape.md)** 47031033761/job143995657720，3a226+a73c/fb057/61c12：h1/32真环境全步17407871/8589934592使J3.622561→3.595944578、六真曲率最大9.929432→9.851386且六者全降。7行=J+6κ，**0有序法弦行**；全管/全κ仍未过，目标约4.56。保原开放带与D不增；summary5e60c5db/art15683977675/18476333/ZIP9f05cec，outer11670618773ns含inner10822638631。新全步11ff6651/完整真场e03d7d1a可直接恢复；8fba/689f/5b431后态已首发：只读新H，新全肩/全外点真二jet、全非零有向短弦、新adjoint/16真rim RHS；使用同轮真实法向。8cee9恢复guard已检测原whole完成，0科学。旧外域def0/3e53/9a3442dd回执保留。
 
 ## 全物理材料与正G
 
