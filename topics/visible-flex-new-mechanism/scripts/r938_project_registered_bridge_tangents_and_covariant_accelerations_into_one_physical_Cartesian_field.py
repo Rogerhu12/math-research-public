@@ -7,16 +7,25 @@ orders=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
 
 class Tensor:
     """Derivative tables of a single physical displacement; all two-jets vanish at both rims."""
-    def __init__(self,x,u,L,nr,nu):
+    def __init__(self,x,u,L,nr,nu,bumps=()):
         knots=np.r_[np.zeros(3),np.linspace(0,1,nr+4),np.ones(3)]
         spline=BSpline(knots,np.eye(nr+6)[:,3:-3],3)
         self.R=[spline(x,nu=i)/L**i for i in range(3)]
-        self.n=nr*nu
+        self.n=nr*(nu+len(bumps))
         self.U=[]
         for a in range(3):
             k=2*np.arange(nu)+(a!=2)
             fun=np.sin if a==1 else np.cos
-            self.U.append([fun(u[:,None]*k+j*np.pi/2)*k**j for j in range(3)])
+            columns=[fun(u[:,None]*k+j*np.pi/2)*k**j for j in range(3)]
+            yy=np.sin(u)**2;yp=np.sin(2*u);ypp=2*np.cos(2*u)
+            par=[np.ones_like(u),np.zeros_like(u),np.zeros_like(u)] if a==2 else [fun(u+j*np.pi/2) for j in range(3)]
+            for center,width in bumps:
+                z=(yy-center)/width;e=np.maximum(0.,1-z*z)
+                f=e**3;fy=-6*z*e**2/width;fyy=-6*e*(1-5*z*z)/width**2
+                vals=[par[0]*f,par[1]*f+par[0]*fy*yp,
+                      par[2]*f+2*par[1]*fy*yp+par[0]*(fyy*yp**2+fy*ypp)]
+                columns=[np.column_stack((m,c)) for m,c in zip(columns,vals,strict=True)]
+            self.U.append(columns)
 
     def state(self,c):
         return np.array([np.stack([self.R[i]@c[a]@self.U[a][j].T for a in range(3)],axis=-1) for i,j in orders])
@@ -70,7 +79,7 @@ def local(W,p,v,vx,d,B):
     return wanted-present,np.max(abs(val-1),axis=-1)
 
 
-def linear_step(geometry0,basis,W,p,v,vx,d,opt,stage):
+def linear_step(basis,W,p,v,vx,d,opt,stage):
     diff,gram=local(W,p,v,vx,d,opt['B'])
     ids=np.indices(gram.shape).reshape(2,-1);ids=tuple(ids)
     ip=1/p[ids[0],None];speed=v[ids[0],None]
