@@ -39,6 +39,8 @@
 
 - R30：原函数的固定5-torsion迹一标记与留数给D_d/λ=c_d barλ−b_ray，c_d≠0经两prime field完整精确证书。筛族有无限同一ordinary p、同一素位使两原相关同时非零；μ4平均另有更强固定ray公式D_d⁴/λ=c_d⁴(barλ+1)，对每个充分大ordinary p给无穷真实双admissible辅助且所有p上位同时unit。剩余Hall平凡投影、原B1/B2仍未付，不能认作usual成功素数。
 
+- R33：split λ、p|Nλ−1、p>(Nλ)^0.67的真全部Hall平均，两行在同p同位为unit，且任一普通轴/惰性位的辅助Frob均非1；已付峰值、Gaussian短积计数、范数、固定+1素族。p的分裂型未预定，原B1/B2和I阶≤2未证。
+
 主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
@@ -55,6 +57,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 6a00b4be7c699ccbdcfe62569e5edec0961b9b60
+public_api_read_commit: 8b3223d994c4099e4292bb9532cb48632ffbedd7
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T21:01:48Z
+api_rule_check_utc: 2026-12-03T21:07:45Z
