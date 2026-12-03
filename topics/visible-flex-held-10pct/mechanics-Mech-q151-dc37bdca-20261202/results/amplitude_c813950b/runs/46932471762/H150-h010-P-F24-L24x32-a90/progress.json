@@ -5,15 +5,18 @@
   "level": "P-F24-L24x32",
   "mode": "fixed",
   "label": "H150-h010-P-F24-L24x32-a90",
-  "at_utc": "2026-12-03T01:59:48.973527+00:00",
-  "elapsed_s": 364.817402945,
+  "at_utc": "2026-12-03T02:02:53.016996+00:00",
+  "elapsed_s": 548.860871519,
   "process_returncode": null,
-  "output_lines": 4,
+  "output_lines": 7,
   "last_output": [
     "{\"event\": \"model\", \"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 54.446497678756714}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.0007806028544764264, \"residual\": 2.9168867777435782e-08, \"converged\": true}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.95, \"direction\": \"from_A\", \"U_J\": 0.0007420359162731748, \"residual\": 2.33285755419518e-09, \"converged\": true}",
-    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.9, \"direction\": \"from_A\", \"U_J\": 0.0007055375791210293, \"residual\": 1.6622798988707108e-09, \"converged\": true}"
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.9, \"direction\": \"from_A\", \"U_J\": 0.0007055375791210293, \"residual\": 1.6622798988707108e-09, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.85, \"direction\": \"from_A\", \"U_J\": 0.0006706791065912096, \"residual\": 1.234918002409193e-09, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.8, \"direction\": \"from_A\", \"U_J\": 0.0006371509775676992, \"residual\": 9.477148037335741e-10, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L24x32\", \"alpha\": 90.0, \"fraction\": 0.7, \"direction\": \"from_A\", \"U_J\": 0.0005732799919051958, \"residual\": 3.7400441442920796e-07, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
