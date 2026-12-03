@@ -1,0 +1,46 @@
+{
+  "schema": "q151-f1p875-actual-K57-archived-phase-map-or-independent-zero-tail-seed",
+  "actual": {
+    "producer": "47133821200/1/H010-phase5-F1p875-K41-to-K49-registered-transfer-probes/15745189950/033497e4537e26cb6b927abb1a126edc97f56b0650996c10f5b3a02c27907307",
+    "receipt_sha256": "156eb7124450b271759c9ba847f94dbbca084e4f49adcebf290e659c321e3139",
+    "document": "K49_result.json",
+    "document_sha256": "d4cfc5f9dadeb1aa1107d300088fd6b3c6fb458b2a31a739cb3f084bfe33e26a",
+    "contract": "e1bce8f2e034ca1a7b758bed0c686dec5d06f09e598d912aa9e0fc5b605041be",
+    "member": "states/K49_corrected.npz",
+    "npz_sha256": "3d04a2edea36109e4895303b7508d5e2c5795bf2508136173c744f83f99f633b",
+    "x_sha256": "0759d0b40a5244662a3ece5be2f7cbec7a1a439933bf98a30211f6cc4e40e167"
+  },
+  "phase_carrier": {
+    "path": "results/runs/47110704060/extension-1-H010-alpha5-K41-F1p875-extended-material-actual-parent/output/phase_F1p875.json",
+    "sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+    "contract": "787782964cb3d4acda3e9f7de32ca95262beb3ca1b8a1eae921ec38401e28b67"
+  },
+  "fixed_control": {
+    "h_mm": 0.1,
+    "angle_degree": 5,
+    "M": 5,
+    "native_material_grid": [
+      48,
+      128
+    ],
+    "phase_density_degree": 1.875,
+    "source_azimuth": 256
+  },
+  "reason": "Same physical M5 F1.875 phase branch. K41 to K49 failed only membrane energy and midsurface peak; compare the full K57 result against the signed K49 values.",
+  "actual_zero_tail_K41": {
+    "producer": "47110704060/1/H010-alpha5-K41-F1p875-extended-material-actual-parent/15726956570/6bfb7678365259dd3cde7acfa92da87894b13f6ba248d5eeea3100e89a7117f2",
+    "receipt_sha256": "3e438ca67ea9728f18907df5347c48218d7b2c962faca44b698aba81270a496d",
+    "document": "phase_F1p875.json",
+    "document_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051",
+    "contract": "787782964cb3d4acda3e9f7de32ca95262beb3ca1b8a1eae921ec38401e28b67",
+    "member": "states/K41_corrected.npz",
+    "npz_sha256": "9450c8562d0d8b7d3404d8c4b85af97daefd68ba4f59cb82708559186c0e97c4",
+    "x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba"
+  },
+  "original_K57_request": "parameters/amplitude_H010_phase5_actual_F1p875_K49_to_K57_4f20805d.json",
+  "original_K57_request_sha256": "9e2ec14c8d286f0f6a22adc01c222df79b5c51ef2cabee789c2ab8f34229cc56",
+  "prior_identity_failure": "results/free_shell_H010_K57_actual_carrier_precheck_failure_4f20805d.json",
+  "prior_identity_failure_sha256": "aee7aa528ffd3d3f6071b4b2a9fecb533abbd0bed9a74394cd0066e6bf429d6f",
+  "carrier_reader_sha256": "1b8c071f4f10ebfbe3c9eb40dd3b4529dec47165f12fd81bbef03fc64e44178f",
+  "scope": "Restore the exact historical K49 phase chart when it can be reproduced, retaining its numerical matrix as a signed binary artifact. If it cannot be recovered, use only the real zero-tail K41 predecessor for a separately identified K57 solve. The original K49 field is not re-solved. The reported K49-K57 observables at fixed control are separate from a verified direct branch connection."
+}
