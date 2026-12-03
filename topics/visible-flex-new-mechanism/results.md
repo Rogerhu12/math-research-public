@@ -284,3 +284,8 @@
 [十四个全场新步](notes/R938-fourteen-previously-unmeasured-physical-steps-on-two-returned-sphere-directions.md)中12个三项改善，选原末轮j8×.37，8b40→73947af3；没有重解LP/旧PDE。共同误差.04430258849、phase.09200795698、.306κ−1=.08514564926，连续D<3.050381156，尚不合验收。旧共同钟选择引起主要锥高估。[四射线消元](results/R938-projecting-the-common-latitude-metric-into-four-physical-Rayleigh-rays.md)给任一同材料径全部角/全部网共同对角H的严格一维凸最小化、四真实Rayleigh射线的有效几何cut与显式二分误差，使用固定目标ε，连续共同g另需正则性。
 
 [真极盘全形Fourier定理](results/R938-the-whole-registered-expanding-polar-disk-from-scalar-radial-Fourier-equations-and-one-boundary-frame.md)和[球环双端真jet桥](results/an-embedded-world-bridge-with-two-prescribed-rim-jets-in-a-spherical-annulus.md)均已根/双线独审。前者不冒充未计算低模，后者要求端点方位导处处正、整个肩/盘投影域另核，单桥嵌入不给reach。
+
+
+## 具有宽法管和真实球图接头的浅正极盘
+
+[新的参数充分定理](results/R938-shallow-positive-polar-disks-with-two-normal-balls-and-a-registered-spherical-attachment.md)在A₀=√coth(τ/2)acos(−V)<π/2时，给唯一浅Smyth盘的全两侧切球、完整有向法管，以及整个水平星形高度图、每个纬圈的正方位导和球图入向横截。真有理参数V=−19/20、τ=7/50下，整个闭盘×[-.84P,.84P]材料法映射满秩单射，盘自身D≤40P/19。该盘可为球环桥提供已证接盘侧，不需要靠离散圆圈猜全盘嵌入；与真肩连接及整体Gram/异像未因此完成。
