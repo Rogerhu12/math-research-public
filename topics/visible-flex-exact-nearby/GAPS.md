@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–373。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–374。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -82,3 +82,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R372](results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md) 将同metric真实正重叠的全函数拼接约为projected两rim自洽加一个实际scalar；过半帽两个低输出非独立，内mean或一个外轴值一旦相等则所有二形行都相等。仍须构造projected自洽解及标量过零，不能用唯一性代替存在。
 
 [R373](results/R373-actual-cap-position-compactness-yields-a-complete-C2-parabolic-join.md) 给另一完整存在判据：同正metric的R371实际帽序列，规定数据C²有界且真实rim位置趋目标根曲线，再选对一次conormal，极限就是完整C²拼接。退化根处正则性已用原文Le–Savin定理并核全部局部几何假设，不再是假设；真正零位置缺口的候选序列仍需构造。
+
+[R374](results/R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md) 新独立闭旋转reference的完整物理Jacobi算子恰为oscillator，n=8j+2共振及恒弧一阶输入、极端C²和全和已付；另去n2变体二阶非mean全消。未证明有限非线性immersion，更未证明自己的可见幅度。后续必须解真正非线性余核与全极端，而非重复小幅形式jet。

@@ -648,3 +648,5 @@
 - [R372. 真正正重叠区的完整相等判据及一个实际mean](results/R372-global-positive-overlap-comparison-and-one-actual-scalar-mean.md)：双C/混合差谱与C、过半帽P≥4 C̃与内PC的全tensor比较；最后一种仅余一个mean或轴值。正指标/边界零和轴符号全付，另以极slope选择满足范围的真实mean；未给projected不动点。
 
 - [R373. 实际帽边界位置紧性给完整C²根拼接](results/R373-actual-cap-position-compactness-yields-a-complete-C2-parabolic-join.md)：R371真帽在simple根的统一II界；实际rim集趋真Γ+一次conormal选支推出全frame，凸投影/正Lip距离系数付Le–Savin C²边界，再由Gauss补全二jet。所需零位置差候选序列仍未构造。
+
+- [R374. 真闭C² oscillator reference及全部共振jet](results/R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md)：实际r=1/w、y′=w⁻²给完整W″+n²(.5−t²)W；n=8j+2全共振，含n2的真C²极端及恒弧无限和。另去n2变体给全频二阶radial metric jet；均未给有限精确等距。
