@@ -47,7 +47,7 @@ def read_material(o,ac,settings):
 
 
 def grid_data(clock,cm,mesh):
-    x=np.unique(np.r_[0.,1.,(np.arange(mesh['stations'])+mesh['shift'])/mesh['stations']])
+    x=np.unique(np.r_[0.,1.,mesh.get('recorded_x',[]),(np.arange(mesh['stations'])+mesh['shift'])/mesh['stations']])
     u=np.unique(np.r_[(np.arange(mesh['angles'])+mesh['angle_shift'])*np.pi/(2*mesh['angles']),
            0.,np.pi/2,np.asarray(cm.wa.cuts)/joint.old.design_radius(cm.wa)])
     _,_,p,_,s=clock(x)
@@ -79,8 +79,22 @@ def observations(cm,clock,y,opt):
 
 
 def disk_data(cap,H,opt):
-    return recover.restored_disk_geometry(cap,(np.arange(47)+.31)*cap.r/47,
-                                         (np.arange(157)+.13)*2*np.pi/157)
+    r=np.unique(np.r_[(np.arange(47)+.31)*cap.r/47,cap.r]);u=(np.arange(157)+.13)*2*np.pi/157
+    result=recover.restored_disk_geometry(cap,r,u)
+    X,Dr,Du=cap.six(r,u)[:3]
+    X=X.copy();X[...,2]+=H
+    N=np.cross(Dr,Du);N/=np.maximum(1e-100,np.linalg.norm(N,axis=-1))[...,None]
+    result.update(antipodal_D_lower=2*max(float(np.linalg.norm(X,axis=-1).max()),H),
+                  min_origin_support=min(float(polar.dot(X,N).min()),H))
+    return result
+
+
+def waist_data(wa,stem):
+    u=np.unique(np.r_[np.linspace(0.,np.pi/2,321),np.asarray(wa.cuts)/old.design_radius(wa)])
+    a,xy,k=wa.material(u)
+    radial=np.stack((np.cos(a),np.sin(a)),axis=-1)
+    return dict(antipodal_D_lower=2*float(np.sqrt(np.max(polar.dot(xy,xy))+stem**2)),
+                maximum_curvature=float(np.max(abs(k))),min_origin_support=float(polar.dot(xy,radial).min()))
 
 
 def exact_fit_state(cm,clock,idx,opt,out,doc,save):
@@ -94,7 +108,7 @@ def exact_fit_state(cm,clock,idx,opt,out,doc,save):
         candidates.append((max(scores),y))
     y=min(candidates,key=lambda q:q[0])[1]
     report=dict(phase=cm.wa.phase,seeds=seeds,starting_source_mix=float(y[0]),accepted=[],final=None,
-        frozen_disk=disk_data(cm.cap,cm.H,opt))
+        frozen_disk=disk_data(cm.cap,cm.H,opt),retained_waist=waist_data(cm.wa,cm.stem))
     doc['active'].append(report);save()
     for it in range(opt['iterations']):
         source=G[it%len(G)]
@@ -119,7 +133,7 @@ def exact_fit_state(cm,clock,idx,opt,out,doc,save):
     np.savez_compressed(fp,y=y,length=cm.L,registered_pole=cm.H+y[1],radial=opt['radial'],
                         angular=opt['angular'],phase=cm.wa.phase)
     report['final']=dict(controls=design.identity(fp),held=observations(cm,clock,y,opt),
-                         registered_pole=cm.H+y[1],source_mix=float(y[0]));save()
+                         registered_pole=cm.H+y[1],source_mix=float(y[0]),disk_at_final_height=disk_data(cm.cap,cm.H+y[1],opt));save()
     return y
 
 
@@ -172,7 +186,7 @@ def intermediate(q,parents,controls,clock,initial,module,ac,opt):
             W+=wi*(G.state(y)-G.donor-y[1]*G.height)
         g=SimpleNamespace(x=t,u=u,p=p)
         reads.append(physical_report(W,g,opt))
-    return dict(phase=q,weights=w.tolist(),physical_pole=H,bridge=reads,disk=disk_data(cap,H,opt))
+    return dict(phase=q,weights=w.tolist(),physical_pole=H,bridge=reads,disk=disk_data(cap,H,opt),waist=waist_data(center.wa,center.stem))
 
 
 def main():
