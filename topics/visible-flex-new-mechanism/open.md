@@ -80,3 +80,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 - **已严格排除原完整桥材料中的全部盘参数：** [真实有向高度证明](results/R938-the-physical-pole-height-excludes-the-returned-spindle-from-the-global-thickness-target.md)排除真.5肩、W=.9、R=π/2−181/400、两镜及上下反射下全σ∈[0,.70]达到reach≥D/10；与Gauss残差无关。停止未发a91固定σ和仅放σ后继。新输入须实际改变桥长/极盘固有半径/出口或对称类，并先用两真实轴位姿与共H可达约束消除新空目标。
 
 - **真负肩继续输入已首发：** fd75d54（scripts/r938_resume_the_true_negative_shoulder_across_its_minimum_curvature_slope.py）配4f0c77c与a8f98a0，只恢复47002297778实际1536角/900a18的完整t=.5状态，向.65/.80/.90/旧t_b/1.05新增区段；独立双径导测真实XYZ Gram/两曲率/水平曲率门/输运β/面积工作，逐出口保存。单角网不声明空间收敛或新段全reach。输入ZIP e4166adc、summary90de27a锁定，无旧入口积分。
+
+- 新完整Codazzi图见[e3e64证明](results/R938-a-complete-clamped-scalar-Codazzi-chart-for-the-two-true-rims-of-the-mixed-bridge.md)：新桥可同时使用所有固定端迹偶频和均值，需实际强Gauss解及单盘全rim位置/框匹配。原W=.9模板严格排除，不能发旧a91或仅σ后继；选新g之后固定同g做精化。
