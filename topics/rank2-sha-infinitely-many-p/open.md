@@ -8,7 +8,7 @@
 
 ## 原权一的一素导数与横向非零
 
-[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 给每个充分大惰性 p 的有限性充要条件：存在某 B、允许辅助 λ，使原全椭圆单位 κ_(λ,B) 非零；阶 p^b 给 p^(B−b)Ш[p∞]=0。仍须证明对任意 X 可取 p>X 有这个实际导数。已有限的固定 p 可在任意充分大 B 找正密度辅助素，此条件结论不提供新的研究 p。当前换成全 m 除点纤维的共同 Kummer 类，保留每个投影的实际 Euler 关系；尚未证明阶的不同素因子数无界。
+[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 给每个充分大惰性 p 的有限性充要条件：存在某 B、允许辅助 λ，使原全椭圆单位 κ_(λ,B) 非零；阶 p^b 给 p^(B−b)Ш[p∞]=0。仍须证明对任意 X 可取 p>X 有这个实际导数。已有限的固定 p 可在任意充分大 B 找正密度辅助素，此条件结论不提供新的研究 p。[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 已把 full-m 完整纤维做成单一真实 K_ℓ，精确去掉外来 Euler 因子，并用 Q(i)(E[m]) 的两个明确代数整数 R_(ℓ,t) 的 m 次幂阶读取。每个 split 或 inert 非零分量都给原指数；尚未证明其不同素因子无界。现可针对指定 norm-one 单位的增广可除性及其真实 capitulation 理想求非零，不能用任意非零理想类替代。
 
 ## 原超奇异低阶候选已排除
 

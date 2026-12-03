@@ -19,6 +19,8 @@
 
 ## 本次新结论
 
+- [R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md)：原一素导数统一为先于研究 p 定义的 full-m 除点纤维类 K_ℓ；非零分量给 whole usual 指数，split p 的正向亦已证明。两实际单位、norm-one 增广商及低一整层的两个明确整数 R_(ℓ,t) 给同一个整数阶。未证明其不同素因子无界；当前继续原单位的两次增广可除性和指定 capitulation 向量。
+
 - [R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)：原 weight-one 全椭圆单位的一素导数在某有限精度非零 ⇔ 原 whole usual Ш[p∞] 有限；给其完整指数界及有限时任意深度的辅助素正密度。Rubin 原稿修正 Euler 类与 raw 导数逐项比对；没有将辅助素密度误作研究 p 的无穷性。正在将各 p 分量合为一个真实复合除点导数，并寻找阶的素支撑无界。
 
 - [R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)：在权 k_B=1+(p²−1)p^(B−1) 的同一个有限 BK 群取两相邻截断；长度差 t_B=2 当且仅当该精度已证原整个 usual Ш[p∞] 有限。成功后删去两个顶层 Smith 长度即可恢复整个原有限群。另给一枚阶数少二的真实高权子式的有限充分证书；不要求原 Ш 为零或某二阶导数非零，无穷 p 上存在成功精度仍欠。
@@ -35,7 +37,7 @@
 两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：cea709f3874ee97a68da4fb6545d1d79c700ce1c；真实 pull：2026-12-03 18:15:57 UTC。
+公开已读：3e683c9f1677f23f3b411e5c75c43a7c48f86046；真实 pull：2026-12-03 18:26:47 UTC。
 私库已读：c169fb45455a2976296f6b3a75f7b83a148b1d81；真实 pull：2026-12-03 18:11:39 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

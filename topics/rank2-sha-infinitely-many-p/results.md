@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1090（已证明）**：[一个真实复合除点类与两个明确的基域代数整数](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md)。在一次选定的 m|ℓ+1 上取完整除点纤维及一个整 D_m，逐素投影恰为原一素导数，无外来 Euler 因子；非零分量给整个 usual Ш 的指数，亦包括分裂研究素数。两单位的幂阶精确等于 norm-one 增广商的阶，再由显式 Hilbert–90 和降到 Q(i)(E[m]) 的两个整数 R_(ℓ,t) 读取；其理想是指定 capitulation 理想的 m 次幂。尚未证明阶的素支撑无界。
+
 - **R1089（已证明）**：[原权一椭圆单位的一素导数检测整个通常初级群有限](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)。对每个充分大惰性 p，原 Ш[p∞] 有限当且仅当某有限精度 B、某允许辅助素 λ 的真实一素导数非零；其阶 p^b 给指数界 p^(B−b)。反向用同一全局矩阵高权邻近及严格 Selmer 的有限层互反，不假定原群为零。有限时任意充分大 B 有正密度辅助素给阶至少 p^(B−c)；研究素数的无穷性仍欠。
 
 - **R1088（已证明）**：[有限高权截断检测有限性并恢复原整个 usual 群](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)。同一 k_B 的 G_B[p^B] 与 G_B[p^(B−1)] 长度差为原余秩加仍未截完的有限因子数；某 B 时恰2 ⇔ 原 Ш[p∞] 有限。成功后删去两个顶层长度，逐一恢复原有限 p 群；另给阶数少二的真实高权子式估值<B 的等价存在证书。允许原有限群非零，亦不要求原解析二阶导数非零；未证明无穷素数上的成功精度。
