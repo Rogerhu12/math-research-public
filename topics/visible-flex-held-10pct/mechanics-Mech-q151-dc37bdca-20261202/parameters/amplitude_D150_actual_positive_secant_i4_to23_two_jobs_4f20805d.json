@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "D150-L2-actual-positive-i4-to23-a0-a30-a45",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_secant_i3_to_i23_a0_a30_a45_4f20805d.json",
+        "--plan-sha",
+        "a5954f4c1db312fc9d6fc3c84b4fcefa5a83b28858cdf1b4f8a6b7e4b6904eaf",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "D150-L2-actual-positive-i4-to23-a60-a90",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_secant_i3_to_i23_a60_a90_4f20805d.json",
+        "--plan-sha",
+        "6c744615db3d8166ce646bf2c5d7f67f11580652682ee8cd36dcdbdd1789da06",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

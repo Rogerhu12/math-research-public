@@ -1,0 +1,131 @@
+{
+  "schema": "q151-fixed-azimuth-local-barrier-thickness-slope-v1",
+  "H_mm": 150,
+  "angle_deg": 90,
+  "K": 65,
+  "M": 5,
+  "material_rings": [
+    64,
+    128
+  ],
+  "h_mm": 0.014594879706638782,
+  "alpha_constraints": "S=0 in the rotated material harmonics and a fixed rigid-body frame; C is free at the tested saddle and high-amplitude minimum.",
+  "difference_order": "saddle minus high-amplitude local minimum",
+  "calculation": "Koiter Um=h*m(x), Ub=h^3*b(x); B(h)=B_ref*(h/0.6)^3. For smooth stationary branches at this wall, d(delta U)/dh=(delta Um+3*delta Ub)/h and d(delta U/B)/dh=-2*delta Um/(h*B). Evaluations use the signed reported binary64 fields at their achieved residuals.",
+  "results": {
+    "G3": {
+      "fields": {
+        "saddle": {
+          "C_mm": 8.252656827245394,
+          "x_sha256": "ed8de0d6d19350566faaa98f1c4a50abacc18695f81a532827fa8e1475d3e24b",
+          "archive_member": "points/saddle/G3/segment-00001/states/0c62f297a2ed2ba5121f0b80e5c8c0edec5ae9efc5b5414c16ed62485113fb81.npz",
+          "npz_sha256": "0c62f297a2ed2ba5121f0b80e5c8c0edec5ae9efc5b5414c16ed62485113fb81",
+          "membrane_J": 1.4698365859227473e-7,
+          "bending_J": 0.000002233496164197267,
+          "total_J": 0.0000023804798227895416,
+          "C_reaction_N": 8.229092135122352e-9,
+          "relaxed_C_reaction_N": 8.227875168828841e-9,
+          "projected_inf": 2.478874824453705e-13
+        },
+        "minimum": {
+          "C_mm": 8.46837418362138,
+          "x_sha256": "4d0e3f8c6c331072eb7a4b12e2a2ad8ba5e3319e3b4afaac2b0846a4d936ca15",
+          "archive_member": "points/minimum/G3/segment-00001/states/0cbb1c9b0c68bdec98c9447809d3e9404f76be97b8304e21913d2e486c673bdf.npz",
+          "npz_sha256": "0cbb1c9b0c68bdec98c9447809d3e9404f76be97b8304e21913d2e486c673bdf",
+          "membrane_J": 8.98678162925006e-8,
+          "bending_J": 0.0000022898506172038294,
+          "total_J": 0.0000023797184334963297,
+          "C_reaction_N": 1.285110546969656e-8,
+          "relaxed_C_reaction_N": 1.285004545572428e-8,
+          "projected_inf": 2.1325528071845582e-13
+        }
+      },
+      "delta_membrane_J": 5.7115842299774134e-8,
+      "delta_bending_J": -5.6354453006562234e-8,
+      "delta_total_J": 7.613892932119667e-10,
+      "delta_sum_check_abs_J": 6.617444900424221e-23,
+      "prescribed_barrier_J": 0.000002428728861068043,
+      "barrier_ratio": 0.0003134929161574432,
+      "delta_energy_partial_slope_J_per_mm": -0.000007670328154125925,
+      "barrier_ratio_partial_slope_per_mm": -3.222604639553279
+    },
+    "G5": {
+      "fields": {
+        "saddle": {
+          "C_mm": 8.252656827245394,
+          "x_sha256": "ed8de0d6d19350566faaa98f1c4a50abacc18695f81a532827fa8e1475d3e24b",
+          "archive_member": "points/saddle/G5/segment-00001/states/d9710f9b9112c92d55a7263f10efcb9344c5d56138d247f39143c3eca2beef0b.npz",
+          "npz_sha256": "d9710f9b9112c92d55a7263f10efcb9344c5d56138d247f39143c3eca2beef0b",
+          "membrane_J": 1.469836583393421e-7,
+          "bending_J": 0.0000022334961651226447,
+          "total_J": 0.000002380479823461987,
+          "C_reaction_N": 8.228259228881368e-9,
+          "relaxed_C_reaction_N": 8.22792135140056e-9,
+          "projected_inf": 1.5868997486591807e-10
+        },
+        "minimum": {
+          "C_mm": 8.46837418362138,
+          "x_sha256": "4d0e3f8c6c331072eb7a4b12e2a2ad8ba5e3319e3b4afaac2b0846a4d936ca15",
+          "archive_member": "points/minimum/G5/segment-00001/states/28e7afee49eae614544c67eff46113909c4e1786cde4289117db4d6cb92c2211.npz",
+          "npz_sha256": "28e7afee49eae614544c67eff46113909c4e1786cde4289117db4d6cb92c2211",
+          "membrane_J": 8.986781601647833e-8,
+          "bending_J": 0.000002289850618159672,
+          "total_J": 0.0000023797184341761507,
+          "C_reaction_N": 1.2850378919469052e-8,
+          "relaxed_C_reaction_N": 1.2850067203147949e-8,
+          "projected_inf": 1.6238036322748878e-10
+        }
+      },
+      "delta_membrane_J": 5.711584232286376e-8,
+      "delta_bending_J": -5.635445303702747e-8,
+      "delta_total_J": 7.613892858364273e-10,
+      "delta_sum_check_abs_J": 1.3234889800848443e-22,
+      "prescribed_barrier_J": 0.000002428728861068043,
+      "barrier_ratio": 0.00031349291312065327,
+      "delta_energy_partial_slope_J_per_mm": -0.000007670328158806064,
+      "barrier_ratio_partial_slope_per_mm": -3.222604640856048
+    }
+  },
+  "source": {
+    "lower_saddle_and_well": {
+      "run": 47125504537,
+      "job": 144320752196,
+      "artifact": 15748130120,
+      "ZIP_sha256": "10c25eac87a7df6f40097d9d8fc3db7c7ec40195501d5b8f17c1ec5b6cdc4551",
+      "producer_commit": "adb672e833a100ee6672804b694cc7bc2d9abcb7",
+      "signed_member": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/source_side.json",
+      "member_sha256": "70ce3d85cbc2d8e8f3f65934a3d51ba6f74875bf212afc13c913a503fc98975d",
+      "member_bytes": 19573,
+      "source_contract_path": "results/runs/47125504537/extension-1-fold-source-a90-K65-actual-lower-one-percent-side/output/side_contract.json",
+      "source_contract_sha256": "d8c268e25161456ba4fd9c442bcbe2e96a4a7dc83c931c12faaa3fc7192f7fe8",
+      "physics_script": "scripts/fold_K65_actual_side_brackets_4f20805d.py",
+      "physics_script_sha256": "e14de5e9559abc7ae8983f4ad132dc6e9d272a5556ac5f45c453a83dbf6f52b9",
+      "physics_plan": "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+      "physics_plan_sha256": "126a157b190977b01d1066fcf66c7cd46fbb9613ff5d4b7a20cc4c6a8e8521b2"
+    },
+    "prescribed_isometric_family": {
+      "run": 46709564962,
+      "producer_commit": "330d45e32dd5148665a903919da37d2f45266dbc",
+      "native_angular_points": 512,
+      "gauss_order": 4,
+      "accepted_summary": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+      "summary_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+      "reference_thickness_mm": 0.6,
+      "field": "models.q151.bending_max_J",
+      "value_J": 0.168745121242193
+    },
+    "signed_center_and_side_reception": {
+      "path": "results/free_shell_fold_a90_K65_actual_two_sides_and_local_hc_4f20805d.json",
+      "sha256": "c81497f1bc186b671c73b462fe5669dbe9d940d073bd494cf6623002ad5b1466",
+      "reception_commit": "d97d2eaf17e1f32c5b954887cb5d1697ea4ba945"
+    }
+  },
+  "scope": {
+    "new_integrals": 0,
+    "new_equilibria": 0,
+    "additional_acceptance_gate": false,
+    "certified_derivative_error_bound": false,
+    "common_h_adjacent_displacement_barrier_verified": false,
+    "thin_limit_power_law_measured": false
+  }
+}

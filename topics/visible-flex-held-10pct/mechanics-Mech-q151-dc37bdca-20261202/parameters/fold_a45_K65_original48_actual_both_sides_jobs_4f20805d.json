@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "fold-a45-original48-actual-K65-lower-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_K65_original48_actual_lower_side_4f20805d.json",
+        "--request-sha",
+        "ba8931edba14656622b16b3f449bc7d591f9c82bb63cb03dbe430054311a1f75",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "fold-a45-original48-actual-K65-upper-one-percent",
+      "script": "fold_original_ring_fixed_wall_branches_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a45_K65_original48_actual_upper_side_4f20805d.json",
+        "--request-sha",
+        "78841652f801c310a5bdf11321998f2d8c213f19460c35a2a9a4faa50a62e5de",
+        "--minutes",
+        "270"
+      ]
+    }
+  ]
+}

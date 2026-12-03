@@ -1,0 +1,48 @@
+{
+  "schema": "q151-M20-to-M24-at-signed-K24-outgoing30-v1",
+  "fixed_K": 24,
+  "target_M": 24,
+  "anchor": {
+    "kind": "K24-M20-terminal-30",
+    "direction": "increasing",
+    "index": 6,
+    "registered_parent_x_sha256": "439110aeb7e320c0e5c68791ea0651366d6872fb41bbb85c860a83952cc19f04",
+    "run": "47151843517",
+    "case": "contact-F15-outgoing30-K24-M16-to-M20",
+    "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+    "producer_sha256": "b888439e4fc431e95efe87cbe4a044bd6bf81ea4fa40d3818f154467496ea16d",
+    "receipt_path": "results/runs/47151843517/extension-1-contact-F15-outgoing30-K24-M16-to-M20/run.json",
+    "receipt_sha256": "0e525b50ca755865a2fe0a22f811e7ded9e0144c4885d7a32657ba495bcc1def",
+    "artifact_id": 15755491846,
+    "zip_bytes": 108259569,
+    "zip_sha256": "6244e9ecd2c6ccd2c2737e7aa8795f59b8507f53dc1b579711ea1b4d22e697a1",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "be91fb549fe6bbc7b83905e42e13cd2de87749a20f7e5b837534fbefc1713371",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "af78861290a91516a2222c0b414bc5de8178c9eddf00b2497bb218f73b5d9899",
+    "endpoint": "completed/be1426da5caea90cecf384447a18ef65b670eac52b79b2d336aa4476e416685c.npz",
+    "endpoint_sha256": "be1426da5caea90cecf384447a18ef65b670eac52b79b2d336aa4476e416685c",
+    "x_sha256": "9be5198216e7bd15157bbd50f402b4d6618c0691543a2b947709274a3f24926c",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.03960751081284815,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 20,
+      "theta_deg": 29.999999999999996,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "cd123155a632ede37763f88ba2aedf426122330b6f7d39793a54d91a3b6f4170",
+      "W_sha256": "afda93939f1793fb1bb0597553d163458dd3d079a6ad9eddf836a6bdac6c5ec1"
+    }
+  },
+  "terminal_loader_sha256": "190dcb2da6f1106dd70ce6f79e1409bfd56bbda3adb5d0d1f291c0cc781d6a45",
+  "order_map_sha256": "c39075cce3e4ccabe55f95cc56b671ec512dd7981730a9cbfbb870a0eb71dc91",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "scope": "The actual K24/M20 and M16 force, torque, bending and total energy, lobe amplitude and phase-family indentation differences satisfy 2%. The membrane energy differs by 7.564% and the five absolute or envelope strain quantities by 2.592% to 4.858%. Add only material displacement harmonics 21 to 24 on the unchanged 30-degree branch, pad quadrature/penalty, source rule and signed controls. Recompute the current complete 3537 spectrum and compare each physical quantity on this one branch."
+}

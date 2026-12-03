@@ -1,0 +1,28 @@
+{
+  "schema": "q151-H080-free-source-to-synchronous-lower-pole-field-read-v1",
+  "free_source_plan": "parameters/contact_H080_compliant_K16_K20_at_270_4f20805d.json",
+  "free_source_plan_sha256": "05a2646c2ed154555112fa315de95984a7b4427318509ba25ad6971f0fd18bf4",
+  "free_source_loader_sha256": "02b7bec080396b9489c4c4aa0cdbe2117b4f0504ea831b3f1ab0f3cd3b4595be",
+  "free_source_summary_sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0",
+  "free_native_x_sha256": "7e7d42485cfcb7a5923ac853de9ff0c8bb454b6bb89b02f4351381ca7f4a9280",
+  "sync_received": "results/contact_h080_compliant_sync_full_cycle_received_4f20805d.json",
+  "sync_received_sha256": "04049e7721fb33ded0237d58fe2cafd377d01342395f9650d9771d61bd3d7587",
+  "sync_archive": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+    "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+    "artifact_id": 15734418475,
+    "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c",
+    "zip_bytes": 1349631
+  },
+  "sync_row_source_csv_sha256": "5a9246ba74b492157d6b2ecfaf905f5e3c0bb69ba4e1575499f9d26b0c0cf18b",
+  "sync_native_x_sha256": "2f82c7d25f89b4b3c51fb3992d31fdbaad16916e043040da5d237ff1d0d0e11f",
+  "sync_native_amplitude": 0.11408835732470045,
+  "sync_native_travels_mm": [
+    10.021542117403065,
+    10.021541108283365
+  ],
+  "scope": "Same actual H.8 free-lower G5 source coefficients at 270 degrees under one extra lower-pole mean-yaw row. The original synchronous i54 and original free i54 are obtained separately from both signed full cycles. This read performs no new source shell quadrature and cannot assign a branch to the other source history."
+}

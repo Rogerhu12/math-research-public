@@ -1,0 +1,44 @@
+{
+  "jobs": [
+    {
+      "name": "D150-L2-actual-positive-i4-to23-a0-a30-a45",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_i3_to_i23_a0_a30_a45_4f20805d.json",
+        "--plan-sha",
+        "55bd67a0e45895d963e4b07d10f7bfaf4a44b881b188695e3896405f147e90f4",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "D150-L2-actual-positive-i4-to23-a60-a90",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_i3_to_i23_a60_a90_4f20805d.json",
+        "--plan-sha",
+        "69aa52b91ebbd7015e3faac8d5b7086ee8c2d2813412aa9393f6286edc55207a",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

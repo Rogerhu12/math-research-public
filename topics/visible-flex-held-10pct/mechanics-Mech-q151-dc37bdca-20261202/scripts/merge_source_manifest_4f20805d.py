@@ -86,6 +86,8 @@ RECEIPTS = (
      ("progress54_actual_receptions", "batch48_actual_successors", "contact_H080_actual_K16", "H060_actual_A15_to30_and_return", "a30_actual_K65", "actual_fold_sides_and_common_h_request", "H010_K57_actual_representation_stop", "rules_and_execution_at_batch48",)),
     ("extension_progress55_actual_sources_and_phase_return_4f20805d.json", "e76c4da0068aa351baf9567e0adf734b86d53d83145e2eec119ddc1f4d887ded",
      ("progress55_actual_receptions", "batch49_actual_successors", "batch49_rules_and_execution",)),
+    ("extension_progress56_actual_hand_D150_and_fold_sides_4f20805d.json", "db343ea18f6cb8636f5b9cb48ebdefefef5d26563edbbe49c7831d1b3fab2338",
+     ("progress56_actual_receptions", "batch50_actual_successors", "Q4_local_barrier_thickness_slope", "batch50_rules_and_execution",)),
 )
 
 
