@@ -634,11 +634,13 @@ def main():
     p.add_argument('--max-groups',type=int,default=0)
     p.add_argument('--minutes',type=float,default=0.)
     args=p.parse_args()
+    if args.max_groups<0 or not math.isfinite(args.minutes) or args.minutes<0:
+        p.error('Interruption limits must be finite and nonnegative')
     if args.self_test:
         self_test()
         return
-    if args.work is None or args.max_groups<0 or not math.isfinite(args.minutes) or args.minutes<0:
-        p.error('Provide a persistent --work directory and finite, nonnegative interruption limits')
+    if args.work is None:
+        p.error('Provide a persistent --work directory')
     plan=json.loads(args.plan.read_bytes())
     if plan['schema']!='q151-prescribed-F90-frozen-source-span-path-plan-v1':
         p.error('Unknown plan schema')
