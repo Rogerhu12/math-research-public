@@ -1,0 +1,104 @@
+name: Restore the exact 5d3a field and certify signed Cartan transport
+on:
+  push:
+    paths:
+      - .github/workflows/held10-5d3a-signed-transport.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/common_annular_signed_transport.cjs
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  restore-and-enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common72-analytic-r256/
+      - name: Check the current rules and bind the source
+        shell: bash
+        run: |
+          git fetch --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/held10-5d3a/paid" "$RUNNER_TEMP/held10-5d3a/annulus" "$RUNNER_TEMP/held10-5d3a/collar"
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-5d3a/source.txt"
+          sha256sum "$SRC/common_annular_signed_transport.cjs" "$SRC/common_cap_trial.cjs" "$SRC/certified_signed_polynomial.cjs" >> "$RUNNER_TEMP/held10-5d3a/source.txt"
+          test "$(sha256sum "$SRC/common_annular_signed_transport.cjs" | cut -d ' ' -f 1)" = 794fa6edd4ed707d1b18b4e4656247453bec5e8e34e90b2082a82744199cf834
+          test "$(sha256sum "$SRC/common_cap_trial.cjs" | cut -d ' ' -f 1)" = e193c5bb7582acb13e395087cea1d4a21c35de4ea4d4725172c6af6862af58a5
+      - name: Install the actual original Deno runtime
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+      - name: Recover the paid 5d3a finite-difference field
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_cap_trial.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common72-analytic-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-5d3a/paid" 1152 256
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a/paid/field.json" | cut -d ' ' -f 1)" = 2d7b1dd842a546ea3db22cb90012c4861e0eaf1e0be5bb63f6150f07a48e9946
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a/paid/trial.json" | cut -d ' ' -f 1)" = 96f578d78a712b29c92d3b41b2c35982c26a749dc06148ad396cede5fd213737
+      - name: Recover the exact stored 626-cell quintic field
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_spatial_annulus.cjs" seed "$RUNNER_TEMP/held10-5d3a/paid" "$RUNNER_TEMP/held10-5d3a/annulus" 2
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_5d3a_spatial_annulus.cjs" return "$RUNNER_TEMP/held10-5d3a/paid" "$RUNNER_TEMP/held10-5d3a/annulus"
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a/annulus/quintic.json" | cut -d ' ' -f 1)" = 8726381086a2d3ae0562d4516ac80efee455aa80dbc87863305fb779cdd5c003
+      - name: Recover the actual complete angular spin packet
+        shell: bash
+        run: |
+          "$HELD10_DENO" eval --allow-all --v8-flags=--max-old-space-size=256 '
+          import {createRequire} from "node:module";const require=createRequire(import.meta.url);
+          const fs=require("node:fs"),path=require("node:path"),src=path.resolve(Deno.env.get("SRC"));
+          const read=p=>JSON.parse(fs.readFileSync(p)),out=path.join(Deno.env.get("RUNNER_TEMP"),"held10-5d3a/annulus");
+          const w=read(path.join(out,"quintic.json")),raw=read(path.join(src,"parameters/keep-shared-cap/raw-100.json")),geo=read(path.join(src,"parameters/null-original-returns/keep/annulus-final.json"));
+          const g=require(path.join(src,"joint_positive_annulus_guard.cjs")),kernel=require(path.join(src,"raw100_inward_height.cjs"));
+          const spins=g.endTurns(w.jets,w.radial,raw,geo,kernel.hex,[[0,"0"],[626,"0"]]);
+          fs.writeFileSync(path.join(out,"continuous-spins.json"),JSON.stringify(spins)+"\n");
+          '
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a/annulus/continuous-spins.json" | cut -d ' ' -f 1)" = 34d22b112c3f57fe5076e9be062ebb62347e621b6c5283af2e92522b42131599
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-5d3a-restored-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-5d3a
+          if-no-files-found: error
+          retention-days: 60
+      - name: Integrate all 626 signed cells with exact checkpoints
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=256,--max-semi-space-size=4,--expose-gc \
+            "$SRC/common_annular_signed_transport.cjs" \
+            "$RUNNER_TEMP/held10-5d3a/annulus/quintic.json" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-5d3a/annulus/continuous-spins.json" \
+            "$RUNNER_TEMP/held10-5d3a/annulus/signed-transport.json"
+          python -c 'import json,os; p=os.path.join(os.environ["RUNNER_TEMP"],"held10-5d3a/annulus/signed-transport.json"); q=json.load(open(p)); assert q["complete"] and q["completed_cells"]==626; print({k:v for k,v in q.items() if k!="records"})'
+      - name: Recover this same finite collar for the actual spatial interfaces
+        shell: bash
+        run: |
+          for action in build verify lift; do
+            "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/replay_5d3a_finite_collar.cjs" "$action" "$RUNNER_TEMP/held10-5d3a/paid" "$RUNNER_TEMP/held10-5d3a/collar"
+          done
+          test "$(sha256sum "$RUNNER_TEMP/held10-5d3a/collar/collar.json" | cut -d ' ' -f 1)" = 61415eb7f9b3630c3060640f8e7584bafd9402fcd2520df769a3c0c56e12cfa1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-5d3a-signed-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-5d3a
+          if-no-files-found: error
+          retention-days: 60
