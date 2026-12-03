@@ -1,0 +1,102 @@
+name: Predict from exact current bf5e observations and unchanged paid bf82 matrices
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf5e-observation-quasi-newton.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-observation-quasi-newton-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 397defed7a2e746830aa95f03933b200019c52b3
+  FROZEN_CONTROLLER: a03fd0a57ac3ba1fa6eb32feee507849e017dc78
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  current_rhs_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Freeze the observation consumer and retain a separate current rules checkout
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-observation-model"
+        Q="$RUNNER_TEMP/bf5e-observation-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_CONTROLLER"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_CONTROLLER"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_CONTROLLER"
+        S="$Q/$TOPIC/scripts/resume_980f70e5"
+        node --check "$S/read_paid_common_control_observations.cjs"
+        python -m py_compile "$S/fit_current_observations_old_response.py"
+        python -m pip install numpy scipy
+        git rev-parse HEAD > "$P/initial-checkout.txt"
+        printf '%s\n' "$FROZEN_CONTROLLER" > "$P/frozen-controller.txt"
+    - name: Download only the completed merged 134-column original matrices
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47041922198'
+        artifact-ids: '15689302298'
+        path: ${{ runner.temp }}/bf82-paid-134
+        merge-multiple: true
+    - name: Download only the completed current bf5e original return
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e-paid-current
+        merge-multiple: true
+    - name: Download only the completed accurate same-field physical six jets
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47048073357'
+        artifact-ids: '15691496363'
+        path: ${{ runner.temp }}/bf5e-paid-direct
+        merge-multiple: true
+    - name: Actually pull and read any current rule differences
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD > "$RUNNER_TEMP/bf5e-observation-model/rules-start.txt"
+    - name: Assemble complete current RHS and predict without a nonlinear solve
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/bf5e-observation-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-observation-model"
+        python -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          python -u "$S/fit_current_observations_old_response.py" --scripts "$S" \
+          --paid "$RUNNER_TEMP/bf82-paid-134" --current "$RUNNER_TEMP/bf5e-paid-current" \
+          --direct "$RUNNER_TEMP/bf5e-paid-direct" --out "$P"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-current-observation-model-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-observation-model
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
