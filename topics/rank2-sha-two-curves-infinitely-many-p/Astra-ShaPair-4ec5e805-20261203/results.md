@@ -39,3 +39,5 @@
 - **R19（已证明）**：[原圆分法向读数的单一 Hasse 块](results/R19-one-hasse-block-for-the-original-cyclotomic-normal-reader.md)。R23 原总次数≤6读数的 j 和 i 求和各只剩一项，再经真 Cartier 与完整 Δ 迹准确化为两个指定 tame packet；大尾和 Frobenius 修正 K 全消，仍需这些 p-dependent 原系数的无穷非零。
 
 - **R20（已证明）**：[两原 CM Hida 族的本原反向变权 BF 提升](results/R20-the-original-opposite-weight-beilinson-flach-lift.md)。在 Gaussian ordinary、χ_D(p)=−1 处，两最小新向量的真实 BF 投影母点是固定 q₀U 乘完整四 Euler 因子；一个密度1/8子集上系数为单位。显式 Artin–Tate 格的 H¹ 自由秩一、H²=0，实际类在特征零局部环为基；未将比较格无分母或通常原 Selmer 上界夹带进去。
+
+- **R21（已证明）**：[原法向系数的固定有理权 Taylor 模板](results/R21-fixed-rational-template-for-the-original-normal-coefficients.md)。原 strict LT 法 mod第二变量p² 精算为第一 Witt carry，完整消去R19 Hasse运算；得到项数统一有界、权独立于p的两原Taylor列双线性式，并保留χ_D(p)=±1的准确交换符号。尚待这些原模板在无穷p非零。

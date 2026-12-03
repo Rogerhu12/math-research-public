@@ -54,7 +54,7 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 私库真实 pull 读点 9f87bb55d328a59de599e247a233e049dec1162b（2026-12-03 18:49台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：13a187c526181dbc7b52696a344c0c4a8b0a4716；根与题面差异为空。
+- 最新公库实际 pull / README 读点：3e33e2533b97d21cf4ed3edd620ad0409a37fac2；根与题面差异为空。
 
 保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2的有限见证已可复用，跨p非零未付。母题R1067 §99/102/103已登记global一次类⇔原Rubin二阶、PT读数及更宽global k≤2充分条件；原对象j=0，本文需逐项本题整比较后使用。R16已付两Gaussian原平均到完整usual群，不再补任意local column的几何实现。R16辅助平滑按母题§100纠为q²+q，旧式不影响单位性。
 
@@ -67,3 +67,5 @@ R18新增原两权二形式的经典BF交叉 b⁰=qU，q∈Q×显式，完整dya
 R19把#16 R23原圆分法向Q的r≤5系数逐项压到j=p−u、i=0与两指定full tame packet，真K和大尾消去。两原usual∞⇒六值全零仍成立；现只差这些p-dependent原系数的无穷非零，继续二维Cartier降阶。新GAPS记录R33所有中央j、R24非指定角色支持及R37原外边界，均未代替该非零。
 
 R20已付非例外普通支的真正最小level BF类与全深显式提升；还需把它与原单源Robert/广义Kato低阶连接。最新#16R25的coherent共同除法、#14R38原外边界均仍未付；Waldschmidt/Lean复周期定理不替代p-adic原高度或法向非零。
+
+R21已彻底消去R19的Hasse/LT组律运算：六个原法向值为数量有界、p无关有理权的两原Taylor列模板，χ_D(p)正负分支的交换符号已付。尚需该原模板无穷非零；其索引和strict系数仍依p。#16R26原纯C³ Massey也已指定并去indeterminacy，但其对非零基的比例未算。

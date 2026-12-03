@@ -216,3 +216,7 @@ R17给原U在真实Artin–Tate整格中的ac Bockstein，非零素集准确为(
 ## R19 最新原系数入口
 
 #16 R23 的法向 Q 在两原 usually bad 时属于 Z^6。本会 R19 对 r≤5 的真实 mod-p 系数完成单一 j、单一 i 和两个 full tame packet 的严格化简；尚无无穷 p 非零。更新文献/其他会话量词与 HT/GH 相对接口见 notes/GAPS-supplement-r33-r36-r23-r24-bf-audit.md 和 notes/literature-r35-r36-relative-period-interface.md。已付的原 I 深层延拓不再列作缺口；原外边界及指定加权非零仍在。
+
+## R21 与原纯圆分三次项
+
+R21已将R19真法向六值压成固定有理权、数量统一有界的两原Taylor列；Hasse/LT组律运算不再是该公式的剩余门。仍需原p-dependent Taylor模板非零。#16R26支付了实际纯C³ Massey对象和indeterminacy，但没有比例scalar非零；其两prime支详见notes/GAPS-supplement-r26-original-cubic-massey.md。
