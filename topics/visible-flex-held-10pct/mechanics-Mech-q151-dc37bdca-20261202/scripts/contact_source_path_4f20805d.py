@@ -33,8 +33,11 @@ def run(a):
     native,nx,nd,native_id=native_fields(plan,a.grid_dir/'parent-archives')
     x,d,initial,spectrum,target,frame,gs=anchor(start,a.grid_dir/'parent-archives')
     i0=start['index'];indices=plan['indices']
+    start_mode=plan.get('sequence_start','registered_endpoint')
+    check(start_mode in ('registered_endpoint','verified_natural_zero'), 'Unknown path start')
+    previous_index=-1 if start_mode=='verified_natural_zero' else i0
     check(indices and len(set(indices))==len(indices) and all(0<=i<145 for i in [i0,*indices])
-          and all(b==a0+1 for a0,b in zip([i0,*indices],indices))
+          and all(b==a0+1 for a0,b in zip([previous_index,*indices],indices))
           and native['states'][i0]['theta_deg']==target['theta_deg'],'Expected forward continuation along the saved 0–360–0 sequence')
     reg=json.loads(DEFAULT.read_bytes());manifest=BASE/reg['frozen_model_manifest']
     check(digest(manifest)==reg['frozen_model_manifest_sha256'],'Wrong original model manifest')
@@ -133,7 +136,20 @@ def run(a):
                     source_anchor=start['receipt_sha256'],x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
             actual=dict(actual=start_eval,theta_deg=target['theta_deg'],endpoint='archived:'+start['endpoint_sha256'],
                         sampled_stationary_chain_from_declared_anchor=True,sampled_positive_chain_from_declared_anchor=True)
-            receipt['anchor_replay']=dict(physical=start_eval,source_shell_traversals=high.traversals,
+            signed_x=x.copy();signed_d=d.copy();signed_load=dict(start_eval)
+            if start_mode=='verified_natural_zero':
+                # This path genuinely starts from the original relaxed model at zero rotation.
+                # The signed nonzero-angle parent fixes this model and is an independently saved comparison point.
+                x=np.zeros_like(signed_x);d=np.zeros_like(signed_d)
+                zero=ctrl(0.);start_eval=zero.read(high,x,d)[2]
+                check(zero.allowed(start_eval) and abs(start_eval['total_potential_J'])<=2.e-12 and
+                      max(abs(np.asarray(start_eval['finger_N'])))<=2.e-8 and native['states'][0]['theta_deg']==0.,
+                      'Natural zero-angle source state is not force-free and independently stationary')
+                actual=dict(actual=start_eval,theta_deg=0.,endpoint='natural:'+raw(x)+':'+raw(d),
+                            sampled_stationary_chain_from_declared_anchor=True,
+                            sampled_positive_chain_from_declared_anchor=True)
+                receipt['natural_zero']=dict(actual=start_eval,physical_model=physical,role='Directly checked starting coefficients; stability is computed at node zero.')
+            receipt['anchor_replay']=dict(physical=signed_load,source_shell_traversals=high.traversals,
                   spectrum_eligible_for_exact_replay=replay_spectrum,claimed_historical_spectrum=spectrum)
             flush()
             # Restore per-candidate completed spectra from the immutable partial archive.
@@ -165,6 +181,13 @@ def run(a):
                         put(a.out/('source_unresolved_'+str(i).zfill(3)+'.json'),encoded(record))
                         receipt.update(stage='unresolved-fine-stationarity',unresolved_index=i,
                            last_actual=record['actual'],retry_source='retained final iterates from both actual candidates');flush();return 2
+                    if i==i0 and start_mode=='verified_natural_zero':
+                        from contact_F15_ritz_source_correct_4f20805d import compare_values
+                        record['same_index_archive_anchor']=dict(archived_x=raw(signed_x),selected_x=raw(x),
+                               archived_fingers=raw(signed_d),selected_fingers=raw(d),registered_receipt=start['receipt_sha256'],
+                               observables=compare_values(signed_load,record['actual']),
+                               shell_coefficient_distance_l2=float(np.linalg.norm(x-signed_x)),
+                               finger_distance_mm=float(np.linalg.norm(d-signed_d)))
                     actual=hs.node(record)
                 receipt['completed'].append(dict(index=i,theta_deg=actual['theta_deg'],endpoint=actual['endpoint'],
                           projected_inf=actual['actual']['projected_inf'],stationary=actual['stationary_on_fine_rule'],
@@ -182,6 +205,16 @@ def run(a):
             receipt['discrete_segment_work']=dict(trapezoid_J=sum(y['trapezoidal_control_work_J'] for y in work),
                   delta_energy_J=actual['actual']['total_potential_J']-start_eval['total_potential_J'],
                   scope='Signed work on this sampled segment; candidate restarts and branch ambiguities remain in the node evidence.')
+            if plan.get('actual_source_releases',False):
+                from contact_source_releases_4f20805d import process
+                receipt['stage']='actual releases from source fields';flush()
+                info=process(hs,sh,ex,cp,p,physical,low,high,probe,guard)
+                receipt['source_release_selection']=info['release_selection']
+                receipt['completed_source_releases']=sum(h['complete'] for h in info['states'])
+                receipt['available_source_releases']=len(info['states'])
+                receipt['source_release_cycle_final_extrema_known']=info['all_145_actual_loading_points_available']
+                if any(not h['complete'] for h in info['states']):
+                    receipt['stage']='unresolved release';flush();return 2
             receipt['stage']='complete';flush()
         finally:
             low.stream.close();high.stream.close()
