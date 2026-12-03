@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1847：内图真实整序充要条件、迹一二次型与外图唯一标签**：[R1847](results/R1847-original-Cartan-graph-ramified-reduction-converses.md) 在真实分歧超奇异 $j=1728$ 位，选原正商号 $\pi_0$ 后，分解等价于 $4k(p-k)-t^2=qf^2$、原迹同余及 $(t+f\pi_0)/2$ 的真实整性；奇奇支须保原二挠作用。迹一给至多 $7\sqrt p$ 个候选及交集根积 $\le6(4p)^{7\sqrt p}$。对 $p\equiv1\bmod4$，外图以 $\alpha=ab i$ 覆盖各实际分歧位；普通或 $q>p^2$ 时仅唯一符号标签，其域一般随位而变。
+
 - **R1846：原极化图的小度唯一性、真实 Weil 下降与分解交集**：[R1846](results/R1846-original-polarized-Cartan-graphs-and-decomposable-reduction.md) 对实际范数−1的非标量 Cartan 图，用 Kani 判据和 $4k(p-k)<p^2$ 得真正整自同态的唯一性，故全 Weil 作用按原商号精确为 $\alpha$ 或 $\alpha^\vee$。真实分歧且同图分解的 $q\ne p$ 必整除负判别式，$q<p^2$；若 $(5/p)=-1$ 取迹一图则 $q<4p$，普通分歧位不在该分解集合。任意完整二水平的模域包含 $\mathbf Q(E[2])$；二挠不可约时至少三个无穷位，不能一般套已刊 $|S|<3$ Runge 条款。
 
 - **R1845：完整 K₂、K₃、K₄ 的逐根核与两组三次权**：[R1845](results/R1845-original-complete-three-row-root-kernel-and-collisions.md) 原换标余项恰为非零根的 $m_\alpha\alpha/(Y-\alpha)L_p(1/(b\alpha))^{1/p}$ 之和，无剩余全纯项；各高留数由同一根的两阶以内真实导数给出。一般 $\nu Y^q$ 可同时避开原四标记与参考碰撞而保纯 $K_i$，对称 $\nu=-T$ 则付四个 p 重分歧根与标记碰撞的实际补项。原三行组合的换标项只需两个明确三次核，互反仅重排原根和。各 c 独立的 $J_p(c^2)=0$ 仍待逐列全素数排除。
