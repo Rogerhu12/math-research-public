@@ -18,7 +18,7 @@ native21为47090535734/job144655670269，公先22:35:26/末22:35:36，push22:35:
 ## 当前两个实际作业（23:10 UTC）
 
 1. **真宽盘及新的整中桥**：run47224463106/job144674968415运行，trigger5651f170f1a264b2302dadc6c0ac985338367fb4。只读已付32k肩；新增128/256角、32/72步的正→平δ=2^-38实际过渡及真母线宽盘，固定H1.218/P.75；同时输出P=.36/.45/.55/.65/.75原材料两镜端迹与曲率预算下的竖向转弯容量。之后6新完整初形、1新方向×3交换、6物理试幅及2独立完整持出。源f8f2acfb/6a4da335/8bb4039d；cfg9e044f291df753465e73298094ff9f7fa48e4e1f，wf5be5f427。文件 computations/one-actual-wide-spindle-at-a-fixed-taper-and-a-registered-32768-angle-shoulder-20261203.json。先保留全部真宽盘输出；宽口可截短，不因.75某初形失败弃整个范围。
-2. **双材料坐标真实闭面续算**：run47224526104/job144675195370运行，triggera409d197ff22f51a395fb1711156dd0a0089958c。从2a4c五图/共享profile定义一张全内区C² Hermite–Fourier位置、同原图重叠回拼和球内压缩；选择并固定正λ,p后，同时变XYZ、径标签和角标签。新纬圈用全2D反解及一张位置的6真导，首零态差与原图分列。源b4889b8f/88f6cea7/a5349b10/e2672632，cfg6ce72e71/wf2d97dc24；2新阶段×3交换×3分数。文件 computations/actual-two-material-coordinates-and-one-fixed-metric-from-the-finite-cone-sphere-20261203.json。
+2. **双材料坐标真实闭面续算**：run47224526104/job144675195370成功（6LP/18试，接受.2/.5；末1aec9b74，g .362554/phase1.026707/κ5.608509，峰t=.3397须释放；两法球仍失败），triggera409d197ff22f51a395fb1711156dd0a0089958c。从2a4c五图/共享profile定义一张全内区C² Hermite–Fourier位置、同原图重叠回拼和球内压缩；选择并固定正λ,p后，同时变XYZ、径标签和角标签。新纬圈用全2D反解及一张位置的6真导，首零态差与原图分列。源b4889b8f/88f6cea7/a5349b10/e2672632，cfg6ce72e71/wf2d97dc24；2新阶段×3交换×3分数。文件 computations/actual-two-material-coordinates-and-one-fixed-metric-from-the-finite-cone-sphere-20261203.json。
 **该次参考极点另有待修项**：有限盘Parseval周长不自动证明p'(0)=1；不能称此首发已给完整正规极g。cap已准备真极r≤.012置p=sin(ωr)/ω、.012–.028 C²混接原Parseval、λ=1；其余同g不变。勿因这项补定义重复本次LP。只消费返回实态再读这个新的真极领；旧首发对象与后继完整g分开登记。运动支撑.368–1.413远离极领。
 
 必须读取实际回执、失败及接受态后继续；有限LP最优/线性预测不冒真实锥，拒步不冒全局不可行。
