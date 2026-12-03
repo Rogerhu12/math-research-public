@@ -4,14 +4,14 @@
 
 ## 规则、读取与恢复
 
-根新blob **b9484a599d60e395cafa7258690df32bca330fc2**，题 **97184886944bc839ebc52d95162523125f9608c8**。在 **b2947a6742646ac46942b348e3e79d5567b3ab11** 只读新增第18条，题无差，立即将 **history_v4专职global**，不分局部工作；[GAPS](notes/Astra-held10-980f70e5-GAPS.md)已推605c8369，[issue19](https://github.com/Rogerhu12/math-research-public/issues/19)跨会话互通。geometry管桥/frame恢复，runs管原返，根管完整证。
-根/题README、授权、母题及H/log/open/notes已初始全文读。以后至少每小时真pull，每次只读双README差、立即遵从、记头；nonFF真pull --rebase再推至成功。每结论即推；H<10KB、各MD<100KB、题<200MB；数组/网格/逐格证仅Actions工件。token仅CLI/env。新代理gpt-6.2-astra/ultra。
+根新blob **b9484a599d60e395cafa7258690df32bca330fc2**，题 **97184886944bc839ebc52d95162523125f9608c8**。在 **b2947a6742646ac46942b348e3e79d5567b3ab11** 只读新增第18条，题无差，立即将 **history_v4专职global**，不分局部工作；[GAPS](notes/Astra-held10-980f70e5-GAPS.md)已更新46319e87，[issue19](https://github.com/Rogerhu12/math-research-public/issues/19)跨会话互通。geometry管frame，runs管原返，根管完整证。
+根/题/授权/母题/H/log/open/notes已全文读。至少每小时真pull、逐次只读双规差记头，nonFF真rebase至推成功。每结论即推；H<10KB、MD<100KB、题<200MB；数组只Actions。token仅CLI/env，新代理gpt-6.2-astra/ultra。
 私QUEUE **e79e7f448b3832f57f5e4c7a843a188ee1858205**仍本会话/12-02进行中。
 
 03:30–05:50终端不可用，后真实恢复；旧盘pull因ENOSPC失败。根在 **/home/agent/held10-root-active** 新建tree:0部分clone，**真pull --rebase成功 d08133634f238b47ae6c7371eba579a8c8b7ff24**，与b2947双规空差，新jet源码实际Node核验通过。提交前宿主再次unavailable，当前按原授权非force API保文本。
 旧 **/workspace/scratch/4d0141167f63/held10-public-active** 未推HEAD **1f264dd63c21949732975896ba61ab294cffdb6d**已保recovery-held10-0553-1f264dd63c分支及/home/agent/held10-root-recovery的patch/bundle。其verify/0318新增已在远端，R250仅标点差，H/log/index由接口更完整记录承接；未reset。恢复先保对象、对照已保存文件再真rebase。/home为可失缓存，源及原工件SHA可恢复，/tmp不放git。
 
-新真pull头：runs f559ebf012a714fcfdf2d40599936d14c4442fb0、a4fa3c93ca7d48fe44a22fc1c1fb2c7d744dc6c3、00f235e113d98cd26e4f666ced19392b34f82a87@06:03:36；geometry 54cfbccd11bf4c16951cfa57676a75d5f1f548b9、9f71b55db72b1e5ed63bd2b4468ff3c31daedded；global 29f7476f4ebd1316fe96895ed71516d9884b1e2b；均新双blob空差。
+新真pull头（均双规空差）：direct **a6c29d4a9d32635149c509a85b3af1d20b8bfa34**@06:11:09；cap **0d15e6e1cd99f1dadbc91c86d5f7df249f6304c2**@06:06:00；runs f559ebf012a714fcfdf2d40599936d14c4442fb0、a4fa3c93ca7d48fe44a22fc1c1fb2c7d744dc6c3、00f235e113d98cd26e4f666ced19392b34f82a87@06:03:36；geometry 54cfbccd11bf4c16951cfa57676a75d5f1f548b9、9f71b55db72b1e5ed63bd2b4468ff3c31daedded；global 29f7476f4ebd1316fe96895ed71516d9884b1e2b。
 R291云09a91c1f4a5700ba541e2ffa15a872efdc1a7133@05:39:52，发布pull1702f24c29db072693260884097f0dbfc86e295c@05:45:01发现第18条，数学全成功、发布guard停。旧历次读头和详细恢复见[旧H](https://github.com/Rogerhu12/math-research-public/blob/dbb77e6929b5403edbe0b175199528ed6d1c0726/topics/visible-flex-held-10pct/HANDOFF.md)及各R，不冒API读为pull。
 
 ## 固定目标和最好完整闭族
@@ -35,10 +35,7 @@ J≥.5203152005697477、−N≥.02084513897570975、r≥.61561274170918905。
 run **47034166041/job144006090301**成功05:05:59UTC，checkout e11fcd09。
 artifact **15687037829**，56.5MB，
 ZIP **62baa9735fa215f83ad38897dde4025e20678ff2cf29ea2c3dd01ae324854a1d**。
-trial **ee4239736b29f5e21c95dddfa1a4e8e5e63106bb7a11eb5c87ceedab3e8cb539**；
-truepartition **77aa158f9d8c51b08b88e341474cf4426fbf4f5120d51c5eee5042ffbc41720d**；
-metricrows cdf8fc1d、geometryrows f211ec91，完整SHA见R292/manifest。
-云1356+224+160+512项核验通过；日志/上传与元数据摘要一致，未本机另解压。
+trial ee423973、truepartition77aa158f、metricrows cdf8fc1d、geometryrows f211ec91；完整SHA与1356+224+160+512核验见R292。
 
 同盒曲率381bcfd3/driver2aa168f7，冻结446/30c不变；1155双侧PSD+512收缩通过。新规后 **47045279377** 正跑128全角闭盒及准确2×2谱界，只消费已付原分子。保原全局归一化ε、四状态全圆传播，C0球不微分，见0504 note。
 
@@ -62,19 +59,22 @@ shared d9c88bfc、capcontrol a3f0ee77、storedjet505fe70f、rowwords223203ed（J
 旧sub6肩X峰1.532e−12、帽外X5.0721e−14/外DN9.08163e−12，帽自己626环Gram≤2.56237e−12。半步df64肩X约7.281e−9/帽DN3.298e−9，故选全步有实返依据；平均spin约−4.83e−13、θθ反升和预测偏差照录。
 同6955只加密空间sub6→12→24，切平面位置峰1.525e−12→2.775e−13→2.002e−13，但法向峰1.626e−13→9.641e−13→1.032e−12反升。X层差约15.37倍，θθ约3.28e−8仍未收敛；旧sub6有利法向数不能作最终真位置。art15690504215/ZIP0b7d2dc6。
 
-根自己的连续肩已由 **6d1b33fe**（held10-bf5e-signed-certificate.yml）触发；直接六jet两档由 **7601c8f2**（held10-bf5e-direct-terminal.yml）触发。两者同6955/准确共同词，不借R292的988d数值。
-直接入口e99ffadf、wrapper **085dc221**、verifier53ec26ab及[说明](notes/analytic-physical-terminal-jets.md)已推：小六体一次角导+Cartesian帧值、全频/Nyquist，无world X微分；226解析曲面/137全谱/端词已V8和真实Node通过。normal、angular_tangent、radial_tangent、二维full_tangent分列，只有末项同R291切平面定义。实际原场直接回包尚待，有限读回不代连续端差。
+同6955全肩证 **47048069684**（workflow6d1b33fe）正跑，不借988d数。
+直接六jet **47048073357**已成功；1024角，sub12/.0005和24/.00025，原场不变；源e99ffadf/wrapper085dc221/verifier53ec26ab，226解析+137全谱核验已实际通过。[完整note §4](notes/analytic-physical-terminal-jets.md)推 **3f0ce1af**。
+细档6峰[1.05734e−12,1.39530e−10,3.88470e−12,1.65771e−9,9.83582e−9,1.33979e−10]；N峰1.03527e−12，二维T峰2.32044e−13，dz=−.000004567419627697633。新直接θθ改善，非连续界；N确认旧sub24，不借旧sub6有利数。art **15691496363**/ZIP **d31019b1bb1d4b01fdf79df2f37d8440c6811f3c766bbecb907c9d2eaeddd51e**，两档节点/目标逐字同，完整字和误差在工件。
 
 ## 当前完整帽及同输入精化
 
-bf5e唯一完整帽 **47047430486** 已运行，workflow0d15e6e1；仅复用47297/自己rows/spins/四边，付自己的collar、全有号环、两桥和深标。geometry后继 **73a39555** 只收该run成功，先付同一H0全桥；准确metric>1e−11才导完整同相位中心/付三Gram。命题见notes/signed-cartesian-bridge-gram.md；几何只能沿用同核/宽度原已付桥。根预留R293记录新整帽/闭合，尚未冒完成。
+bf5e完整帽 **47047430486**已全成功06:21:56，workflow0d15e6e1，只用47297自身全字。art **15690814917**/ZIP **11017903ddb9a23c524b2e7946b1c28f3add4552ee89a7b7813f49d99ae5dab4**。
+自己全626有号Gram≤5.094305e−14，内桥≤1.436226e−15，原外桥≤1.510409e−12（中心桥3.288382e−12），真Frenet领≤9.822363e−13；环K<.581096452，外桥K<.697920946/support>1.18239519493，环radius<1.277921979。准确core及原1152深/59窗/四标回执已存，根只读回合账，不重算；预留 **R293**，未冒整闭族。H0后继47049478543实返3.207694e−12，signed_capture_needed=false，未再付新候选；geometry转必要frame。
+
 旧716 **47040196468** 初始规则即失败，数学全部skipped，不再重启旧对象。
 
-同bf5e固定输入精化47047089245/art **15691151493**/ZIPab0d5980已返：626/M96/N512文件3fd4c3ea但storedjet505fe/rowwords223203与原场逐字同。1252/M128/N512真新field **4818682c2e09e178c9f7b4d2321898b4a5be0ea093122ca917678aab9e7f0ad4**，自己环Gram约1.21481433e−12、spin约−3.31e−14、外DN4.7342e−12；F却8.1578e−11、内DN/rr反升。新层完整帽另付，不混626桥；F阈值不额外加作题面门，全部反升仍保留。
+同bf5e固定输入精化（真pull **397defed7a2e746830aa95f03933b200019c52b3**@06:03:29双规空差）47047089245/art **15691151493**/ZIPab0d5980已返：626/M96/N512文件3fd4c3ea但storedjet505fe/rowwords223203与原场逐字同。1252/M128/N512真新field **4818682c2e09e178c9f7b4d2321898b4a5be0ea093122ca917678aab9e7f0ad4**，自己环Gram约1.21481433e−12、spin约−3.31e−14、外DN4.7342e−12；F却8.1578e−11、内DN/rr反升。新层完整帽另付，不混626桥；F不新增题面门。runs只在已付481868上续完整Jac Newton，保原残差/正支/边字和线搜。
 
 旧R285自身5d3a整帽<1.033764e−10、R287自身bf82整帽<6.980715e−10，标后K各<3.3264，全文各至§10；不借bf5e。R290的716/N512诊断全文已读，仅排除该具体角求值疑点。
 
 ## 旧已付恢复索引
 
 原15件恢复及全部SHA见0318 note；原高4层art15685041453的20SHA见0418 note。bf82旧完整模型compact15684029991复用，不重取233MB大件。
-旧L32/290至少170/1182格检查点仍保held10-work/signed-polynomial-0240及旧逐SHA清单，不混新64。其余恢复细节在旧H原提交，已有结论不重做。继续同bf5e真实闭合，终门全齐才收尾。
+旧L32至少170/1182格检查点及其余恢复在旧H，不混新64。根06:25实测仍unavailable；按已授权接口保文本，恢复后真pull。继续同bf5e完整闭合，终门全齐才收尾。
