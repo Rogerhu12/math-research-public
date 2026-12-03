@@ -576,3 +576,105 @@ $B_m$ 的水平 $LB_m$ 费用仍约 $1.42\times10^{-12}$；
 双 README 相对已读基线均未变化。此次未重求原场、未重跑 1182 格，
 也未重做原 30 次坐标组合；所有原肩、帽及几何证书保持。
 本条仅为真实终端后验收紧，完整肩锥桥和闭族完成标志仍为 false。
+
+
+## 12. 真径向单位 Gram 与角切向的空间方向费用
+
+新接口 certify_terminal_tangent_skew.cjs（SHA256
+1e8ae29172b96986b1cd6f99d308458914ed7a85ec74024c35589676f56d9f1b）
+只在冻结第 10 节源码中加入一个只读 capture 点；移除此点必须逐字恢复
+原源码，重新形成的标量回执也必须与第 11 节逐字段完全相同。
+它不修改原核、原图、原组合或原有限验证框架。
+
+设当前有限验证框架的前两列为 $\widehat A,\widehat T$，并令
+$V=\widehat A\times\widehat T$。第 10 节对任意体向量的准确变换给出
+
+$$
+A-\widehat A=w\times\widehat A+\eta_A,\qquad
+|\eta_A|\leq C_A
+ :=\frac{Wg+(g+E^2)/2}{1-E}.
+$$
+
+因而
+
+$$
+\widehat T\cdot(A-\widehat A)
+=K\cdot V+(w-K)\cdot V+\widehat T\cdot\eta_A.
+$$
+
+已知 $K\cdot V$ 先按完整有向 Laurent 多项式相乘再取上界，不将其当成
+未知强迫。设 $v_h\geq|V_{xy}|$、$v_z\geq|V_z|$，第 10.2 节在
+$t=u/\ell$ 的同时分量包围给出
+
+$$
+|(w-K)\cdot V|
+\leq Lb\left[
+ v_h\sqrt{t^2+(1-t)^2}+2t(1-t)v_z
+ \right].
+$$
+
+写 $x=2t(1-t)\in[0,1/2]$。若 $2v_z^2\geq v_h^2$，函数
+$v_h\sqrt{1-x}+v_zx$ 在该区间单调不减，因此统一上界为
+
+$$
+\mathcal E=v_h/\sqrt2+v_z/2.
+$$
+
+否则使用仍有效的 $v_h+v_z/2$。所有平方根都准确向上取整；程序没有
+用角采样证明这一步。于是当前有限切向作用界为
+
+$$
+J=\|K\cdot V\|_\infty+Lb\mathcal E
+   +\|\widehat T\|_\infty C_A.
+$$
+
+令 $R_A,R_T$ 是返回原 packet 完整 256 频 $A,T$ 的全部删除费用，
+$E_A$ 为当前验证框架中 $A$ 的有效误差，可用第 11 节 operator 界。
+对任一精确单位目标锥角切向 $t_C$，若已有纯有限界
+
+$$
+\tau\geq\|t_C-\widehat T_{\rm original\,256}\|_\infty,
+$$
+
+则
+
+$$
+|t_C\cdot(A-\widehat A_{\rm original\,256})|
+\leq C_{\rm ang}+\tau E_A,\qquad
+C_{\rm ang}=J+R_TE_A+R_A.
+$$
+
+新报告输出 $C_{\rm ang}$、$E_A$ 及原 $A$ 的向量误差 $E_A+R_A$；
+$\tau$ 的实际目标消费须另由原目标锥与已付有限组合给出，本接口不假定
+它为零，也不预先声称已付这个目标差。
+
+真正肩图的 $X_\ell=A$ 是单位向量。R295 的原精确锥度量给
+$|C_\ell|=1$ 且 $C_\ell\perp t_C$。故
+
+$$
+C_\ell\cdot(A-C_\ell)=-\frac12|A-C_\ell|^2.
+$$
+
+若 $\beta\geq|t_C\cdot(\widehat A_{\rm original\,256}-C_\ell)|$、
+$a\geq|\widehat A_{\rm original\,256}-C_\ell|$，便有实际两维切向界
+
+$$
+\left|\Pi_{T_C}(A-C_\ell)\right|
+\leq
+\sqrt{
+ \left[\frac12(a+E_A+R_A)^2\right]^2+
+ \left[\beta+C_{\rm ang}+\tau E_A\right]^2
+}.
+$$
+
+这只改善零阶角导的径向一 jet；它没有把单位 Gram 恒等式冒充
+$\partial_u$ 或 $\partial_u^2$ 的未知误差界。其他 jet 继续使用各自
+已付公式。
+
+verify_terminal_tangent_skew.cjs（SHA256
+87f63d3d8ad346eef8a591322de1042d21592029bd39c0bc7ca21674990754bc）
+的 140 项独立准确核验已通过：有限非单位切向扰动、真实角向作用、
+17 个有理单位圆点的不同单位锥径向 Gram 恒等式、128 返回原 256 的
+删除费、准确方向包围多项式和只读回执身份拒绝。
+实际 bf5e 的目标 $\tau,\beta,a$ 及肩锥桥仍须由其自身数据消费；
+本条不宣称完整闭族已完成。
