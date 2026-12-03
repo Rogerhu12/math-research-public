@@ -1,0 +1,110 @@
+name: Fit the hard-diameter closed wide cap with its true spatial radial support
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-hard-diameter-and-true-spatial-support-on-the-closed-wide-cap-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/whole-radial-diameter-and-signed-spatial-support-for-the-single-wide-cap-20261203.json'
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  measure:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 80
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/whole-radial-diameter-and-signed-spatial-support-for-the-single-wide-cap-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_enforce_a_whole_sphere_diameter_by_a_physical_radial_map_and_fit_its_shape.py
+            /topics/visible-flex-new-mechanism/scripts/r938_balance_the_six_actual_Cartesian_ball_proposals_with_real_phase_and_curvature_cuts.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_continuous_origin_ball_of_a_registered_Cartesian_Hermite_Fourier_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_complete_free_polar_cap_with_a_whole_origin_ball_and_physical_thickness.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_the_sparse_full_Cartesian_metric_and_polar_shape_of_the_actual_wide_sphere.py
+            /topics/visible-flex-new-mechanism/scripts/r938_separate_the_two_real_axis_peaks_and_take_one_clamped_physical_Hermite_step.py
+            /topics/visible-flex-new-mechanism/computations/whole-radial-diameter-and-signed-spatial-support-for-the-single-wide-cap-20261203.json
+      - name: Match the official complete-position artifact digest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json,os,subprocess
+          from pathlib import Path
+          cfg=json.loads((Path(os.environ['PROJECT'])/os.environ['CFG']).read_bytes())
+          for name in ('parent','previous','cuts'):
+              p=cfg[name];m=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/{p['artifact']}"]))
+              assert m['id']==p['artifact'] and m['workflow_run']['id']==p['run'] and not m['expired']
+              assert m['size_in_bytes']==p['archive_bytes'] and m['digest']=='sha256:'+p['archive_sha256']
+          PY
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: clamped-physical-wide-and-free-carts-47062752065-1
+          path: parent
+          run-id: 47062752065
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: sparse-global-Cartesian-polar-wide-cap-47083452041-1
+          path: normal
+          run-id: 47083452041
+          github-token: ${{ github.token }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          name: six-paid-wide-cap-physical-cuts-47092574678-1
+          path: cuts
+          run-id: 47092574678
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the same fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+      - name: Read the paid Jacobian and evolve a radius-limited single Cartesian position
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,time,subprocess
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);config=base/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          for p,sha,digest in cfg['sources']:
+              raw=(base/p).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest()==sha and hashlib.sha256(raw).hexdigest()==digest
+          out=Path('full-Cartesian');out.mkdir()
+          tick=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(base/cfg['source_path']),'--config',str(config),'--parent','parent','--normal','normal','--cuts','cuts','--out',str(out)])
+          receipt=dict(outer_actual_subprocess_ns=time.perf_counter_ns()-tick,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                       source_sha256=cfg['sources'][0][2],config_sha256=hashlib.sha256(config.read_bytes()).hexdigest(),returncode=code)
+          if (out/'summary.json').is_file():
+              raw=(out/'summary.json').read_bytes();s=json.loads(raw)
+              keep=('score','common','phase','D_lower','D_mathematical_upper','k','focal','focal_at_lower_D','chord','radial_support_min','radial_support_margin','free_radial_support_margin','protected_radial_support_margin','pole_radial_support_margin','free_radial_support_at','support','worst_support','worst_k','worst_common','pole','pk','stretch','min_area','r','map','smallest_possible_common_on_all_observed_labels','movement_from_parent','all_four_normal_gates')
+              def pick(v):return {k:v[k] for k in keep if k in v}
+              def stage(z):return dict(index=z['index'],rows=z['rows'],columns=z['columns'],accepted=z.get('accepted'),base_score=z['initial_working_score'],
+                  residual=z['residual_norm'],linear=z['linear_residual_norm'],plan=z.get('plan'),trials=[{k:v[k] for k in ('f','score','r','common','phase','k','focal','chord','radial_support_margin','support','error') if k in v} for v in z.get('trials',[])])
+              receipt.update(status=s['status'],error=s.get('error'),traceback=s.get('traceback'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
+                  contained_ns=s['contained_ns'],old_PDE=s['old_PDE'],old_GN=s['old_GN'],old_LP=s['old_LP'],parent=s.get('parent'),
+                  old_Jacobian=s.get('independent_prior_Jacobian'),initial=pick(s.get('original_working_geometry',{})),compressed_first=pick(s.get('compressed_first',{})),
+                  controls=s.get('controls'),state=s.get('state'),training=s.get('training_labels'),accepted=s.get('accepted_count'),stages=[stage(z) for z in s['stages']],
+                  held=[pick(v) for v in s['held']],exact_upper=s.get('exact_upper_on_mathematical_clamped_sphere'),derivative_audit=s.get('finite_differences_from_one_X'))
+          (out/'receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('HARD_DIAMETER_TRUE_RADIAL_SUPPORT_CAP '+json.dumps(receipt,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: hard-radial-physical-wide-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: full-Cartesian/
+          if-no-files-found: warn
+          retention-days: 7
