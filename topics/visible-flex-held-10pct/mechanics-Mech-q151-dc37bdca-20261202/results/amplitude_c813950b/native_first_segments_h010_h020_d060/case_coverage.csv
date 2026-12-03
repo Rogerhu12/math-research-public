@@ -1,0 +1,4 @@
+case,coarse_count,fine_count,common_angle_count,coarse_only_deg,fine_only_deg,last_coarse_deg,last_fine_deg,last_coarse_amplitude_mm,last_fine_amplitude_mm,last_coarse_active_zero,last_fine_active_zero,observables_pass,above_tolerance,incomplete_or_near_zero,physical_return_points,complete_loop
+H150-h010,7,7,3,18.75|22.5|24.375|25.78125,11.25|13.125|16.875|18.28125,25.78125,18.28125,8.483549756847955,7.398112645213749,false,false,0,2,1,0,false
+H150-h020,7,6,5,20.625|23.4375,24.375,23.4375,24.375,6.969530998866571,5.783407672647152,false,false,0,4,1,0,false
+D150-h060,10,8,8,52.5|60,,60,45.46875,4.43283301396188e-16,-1.1729904368137804e-17,true,true,0,7,1,0,false
