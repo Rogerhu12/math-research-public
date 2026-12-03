@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 18:38 台北更新至 R36 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 18:44 台北更新至 R37 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -218,3 +218,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 真实球面扩展Sα的两个clopen chart保留原Φα，且TpSα=0；不假设两α的sphere lifts相同。对固定对称a reps，完整Cauchy式为ΣC_(D_a)((z−a)/p)+pηC_(D₀)(pz)=0，规范primitive式为ΣS(D_a)L_((z−a)/p,i)+(η/p)S(D₀)L_(pz,i)=K。用实际minus符号的奇偶消去piecewise rational log修正，精确K=S(D*)[log((v₂−iv₁)/(v₂+iv₁))/(2v₁)]，D*=ΣD_a+(η/p)D₀。这个常数可由两chart及原D₀折回，但其特定值尚无非零证明；也未把它认作R27的GH常数。
 
 权一ES核查见专门note。Howe刊本Lemma4.2.1(2)的裸cup在classic θ上严格0。Pan刊本5.3.18给log(x/x_n)的secondary Čech提升，x_n须真实有限层光滑近似；N₁歧义和原相对CM端点尚未被筛除。CHJ系数层Cauchy映射并非单D₀的点值识别，其小斜率在weight1普通点为0<0，不适用。KrizTate-frame CM点值也不是GH路径。当前原全壳留数及double-index边界给另一准确匹配对象，正在计算真实中介，而不因这些范围限制停工。
+
+
+## R37：已付原全盘与所有真实边界
+
+[R37](results/R37-original-central-annular-residues-and-theta-logarithmic-pairing.md) 证明B/U全部Newton polygon，各零点都是原实际奇/偶CM商。原中央jet在第H外环的Laurent留数=(−p)^Hκ_m；theta原primitive在全disk去掉even poles后有兼容log延拓，其完整p邻居迹恒MIθ*。首环double-index恰MIθ*，第H深环则为M(Σ_{j≤H}p^(2j))Iθ*−Σ_{even v}r_v logλ_v，保留原相对HT标量。此式没有边缘极限或boundedness前提。实际边界质量在每个开球无界，不能等同R36的bounded cusp符号。继续处理这些原深边界校正与全局次级类；R38的Δ-unit精确换框和全部校正非零正独立核查。

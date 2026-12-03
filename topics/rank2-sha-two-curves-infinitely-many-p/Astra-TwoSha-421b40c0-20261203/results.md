@@ -101,6 +101,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R33 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
 | R35 | a9d023e97bffcb9ac740a79b44e8add12211466c |
 | R36 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
+| R33 全指标补充 | e62dfb91022674f4de33a2a5db954394bc4bdd8c |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -167,3 +168,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R33 补充 — usual无限时全部原惰素中央指标的强整除
 
 [完整证明](results/R33-all-inert-central-weights-under-usual-infinity.md)：同一几何signed整元阶至少四，在每个原参考非零的m=j(p+1)上给v_pR_m≥2(1+v_pj)。与#17 R9合成两类素数的全指标必要条件；不对零参考作除法，仍无跨p上界。
+
+
+## R37 — 原中央jet的全环带留数与theta的真正对数配对
+
+[完整证明](results/R37-original-central-annular-residues-and-theta-logarithmic-pairing.md) 逐digit证明B/U的整个Newton polygon并穷尽实际奇偶CM商；原Ω_m在每第H偶壳外环留数=(−p)^Hκ_m，全部逐球留数给order1边界分布。实际theta primitive以唯一规范的log加analytic式延拓到全开disk，整个移动p邻居的trace=MIθ*；首环double-index正好MIθ*，深环明确保留真实Σr_v logλ_v及同一HT乘子。复侧亦给两个同cusp端点、绕CM点不同的路径差。没有将原CM端点换成bounded符号，未证Iθ*非零。

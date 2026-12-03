@@ -116,3 +116,10 @@ R33补充直接从同一整signed元素的四阶消失推出所有原参考非�
 本条native push非快进后立即pull --rebase到77d556a38e38762dbf764b156687ca9e6df9b904；根与题面blob未变，继续推送。
 
 本条native push非快进后立即pull --rebase到6e1b4ed2f8f94fbd6b798478e8e5feb3cb7a8aad；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 18:44 台北：R37全盘primitive与原双指标
+
+独立核对joint提供的c28457f28b76b8935f99a7a73431585ae3b97888：B/U全digit归纳、真实节点数及simple根、两步标记[-p]、所有even留数与逐球质量、closed-disk trace-log-norm延拓、double-index局部求和和同一HT自然性均已逐式检查。Besser–de Jeu刊本§7 Def7.1原文复核符号；实际式子另给完整部分分式证明。复侧Cayley变元及Gaussian标量亦重算一致。R37仅发表已付恒等，不加Iθ*非零结论。R33全指标supplement实际native发布e62dfb91022674f4de33a2a5db954394bc4bdd8c并在#17评论7375624396协调。
+
+R37 native push非快进后立即pull --rebase到7ff8827b1c5911c6f83a5fdbcb097cbba238ac87；根与题面blob未变，继续推送。
