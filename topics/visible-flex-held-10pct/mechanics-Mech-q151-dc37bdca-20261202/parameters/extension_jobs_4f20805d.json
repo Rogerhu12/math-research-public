@@ -1,16 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Actual up/down 30-degree K16 parents continue only the displacement-space axis to K20 with all 825 old directions retained; the original h040 fixed/sync 90-state prefix resumes its remaining 55 loading states and releases. Independently diagnose the failed normalized F1.875 representation and authenticate the completed original M7 and a45 K25 archives with zero new equilibria or full Hessians.",
+  "purpose": "Continue only the remaining independent axes from actual archived fields: fine-contact kp256 outgoing80 K12 to K16; H060 full90 true L2 to a nested broad-shoulder L3; K33 same-field absolute strain peaks from 256 to 512 azimuths using only the new odd global samples; the actual h020 fixed/synchronous 130-state prefix and read-only completed h040 compliant/synchronous archive.",
   "source_parameters": [
-    "parameters/contact_F15_30deg_increasing_actual_K16_to_K20_4f20805d.json",
-    "parameters/contact_F15_30deg_decreasing_actual_K16_to_K20_4f20805d.json",
-    "parameters/contact_original_H040_fixed_sync_resume_4f20805d.json",
-    "parameters/phase_density_probe_and_original_M7_fold_archives_4f20805d.json"
+    "parameters/contact_F15_outgoing80_actual_kp256_K12_to_K16_4f20805d.json",
+    "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
+    "parameters/fold_actual_K33_theta512_peaks_4f20805d.json",
+    "parameters/contact_H020_fixed_sync_after130_4f20805d.json",
+    "parameters/contact_h040_compliant_sync_returned_archive_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-30deg-increasing-K16-to-K20",
-      "script": "contact_F15_order20_source_4f20805d.py",
+      "name": "contact-F15-outgoing80-kp256-K12-to-K16",
+      "script": "contact_F15_80_fine_penalty_ritz_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -19,9 +20,9 @@
         "--out",
         "{out}",
         "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_increasing_actual_K16_to_K20_4f20805d.json",
+        "{task}/parameters/contact_F15_outgoing80_actual_kp256_K12_to_K16_4f20805d.json",
         "--parent-plan-sha256",
-        "84a06da6facce64ed5c8a96814c660aaf3b9c37fd23bc7536e78d0c0b13783be",
+        "25c6f27bdecacfcedfdb3080391a0806bf10faa420cf1509cc07d21028e2f834",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -31,8 +32,8 @@
       ]
     },
     {
-      "name": "contact-F15-30deg-decreasing-K16-to-K20",
-      "script": "contact_F15_order20_source_4f20805d.py",
+      "name": "source-H060-real-full90-L2-to-broad-shoulder-L3",
+      "script": "amplitude_real_L2_to_broad_L3_full90_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -40,21 +41,19 @@
         "{grid}",
         "--out",
         "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_decreasing_actual_K16_to_K20_4f20805d.json",
-        "--parent-plan-sha256",
-        "f1409485b13d8defcced84bba02d12819a7e93f28af249c74b8fd8907f1a898d",
+        "--request",
+        "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
+        "--request-sha",
+        "d2116b691a53f732a7390f5094aed898e39d13cda5617ebce0cbbce7e963fe22",
+        "--max-steps",
+        "65",
         "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
+        "255"
       ]
     },
     {
-      "name": "contact-h040-fixed-sync-L2-actual90-resume",
-      "script": "contact_resume_measured_original_4f20805d.py",
+      "name": "fold-a90-K33-G5-same-field-strain-peaks-256-to-512",
+      "script": "fold_saved_K33_theta512_peaks_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -62,17 +61,17 @@
         "{grid}",
         "--out",
         "{out}",
-        "--case",
-        "contact-h040-fixed-sync-L2",
-        "--parent-manifest",
-        "{task}/parameters/contact_original_H040_fixed_sync_resume_4f20805d.json",
-        "--parent-manifest-sha256",
-        "3384630e8ab6ac7646a07df11ef33fcf9fbcf7414261d2320dd84e9c8c53ed90"
+        "--request",
+        "parameters/fold_actual_K33_theta512_peaks_4f20805d.json",
+        "--request-sha",
+        "87d5eacd5b1318e7d8de1d1c9bdb8c1ba839b3ae0a29041f2006d9b032a74e40",
+        "--minutes",
+        "240"
       ]
     },
     {
-      "name": "H010-F1p875-precision-and-original-M7-a45K25-archive-receipts",
-      "script": "phase_density_probe_and_original_M7_fold_archives_4f20805d.py",
+      "name": "contact-h020-fixed-sync-after130-and-h040-compliant-sync-archive",
+      "script": "contact_h020_second_and_H040_received_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -80,10 +79,14 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/phase_density_probe_and_original_M7_fold_archives_4f20805d.json",
-        "--plan-sha",
-        "1e87778b6424173aba443b405b974ee63023799a60871c2145be8c697396c765"
+        "--received-plan",
+        "{task}/parameters/contact_h040_compliant_sync_returned_archive_4f20805d.json",
+        "--received-plan-sha256",
+        "d49652b657826034368c8f6f917daa8b8c458a1417e99e9619adef6e362e3379",
+        "--second-plan",
+        "{task}/parameters/contact_H020_fixed_sync_after130_4f20805d.json",
+        "--second-plan-sha256",
+        "f57ca6144e899e41ef454def55cb69231753a366453b1ba183e40a87dd4d9663"
       ]
     }
   ]

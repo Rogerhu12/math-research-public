@@ -1,0 +1,47 @@
+{
+  "schema": "q151-real-H060-full90-broad-L3-shoulder-v1",
+  "L1_L2_diagnostic_plan": "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
+  "L1_L2_diagnostic_plan_sha256": "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
+  "L1_L2_distribution_receipt": "results/free_shell_H060_L1_L2_energy_distribution_received_4f20805d.json",
+  "L1_L2_distribution_receipt_sha256": "4c9a0bff000797b469e5b9539b47b8d9835e15a37b9fe0b101f3c4a52ec5b3f5",
+  "full_L2_result_path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/full90_local_result.json",
+  "full_L2_result_sha256": "4935539e5e725d394f93026e9d9f4c55a1310c5543a3e1db07a93ee840e1adc5",
+  "full_L2_trace_path": "results/runs/47084885064/extension-1-source-H060-three-real-L1-parents-to-local-meridian-L2/output/full90_equator_material_ring_traces.json",
+  "full_L2_trace_sha256": "28f45b16f66077b0bb497006be3d7ad66233fb89450f97be0fe32191966de80c",
+  "full_L2_x_sha256": "8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4",
+  "zero_L1_x_sha256": "3d041b589bf550bf45218533644ddaa50a3dd811adf2b1380f2541b2c641c0cb",
+  "zero_L2_x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+  "target_source_q": [
+    0.07665,
+    0.15968,
+    0.21717,
+    0.273,
+    0.34,
+    0.48,
+    0.7,
+    1,
+    1.31,
+    1.57,
+    1.83
+  ],
+  "source_grid": [
+    48,
+    128,
+    57,
+    5
+  ],
+  "quadratures": [
+    [
+      3,
+      128,
+      16
+    ],
+    [
+      5,
+      128,
+      32
+    ]
+  ],
+  "full90_fixed_degree": 90,
+  "zero_only_read_registration": true
+}

@@ -51,6 +51,8 @@ RECEIPTS = (
      ("H060_local_L2_three_actual_equilibria", "H010_F1p875_original_sampler_rejection", "batch30_independent_fold_source_axes", "hourly_rules_1035_unchanged",)),
     ("extension_progress36_actual_hand_space_and_source_receipts_4f20805d.json", "51128f07031f856465bb2880ede22a92a876c1ea778a9530aab169af2625daf2",
      ("hand_30deg_K16_actual_up_down", "hand_80deg_kp256_actual_fine_grid", "fold_a45_a60_original48_K21_source_pairs", "fold_a90_K33_actual_theta256", "H060_L1_L2_actual_full_distribution", "batch31_actual_hand_successors_and_archives",)),
+    ("extension_progress37_actual_space_and_peak_followups_4f20805d.json", "7bc9abba21f55d310182e8cc6041ddb94b3e606e05e62ebfed9e58d4d621738f",
+     ("hand_H020_fixed_sync_second_actual_prefix", "hand_H040_compliant_sync_original_completed_wrapper", "batch32_actual_space_peak_and_prefix_requests",)),
 )
 
 
