@@ -5,7 +5,7 @@
 
 ## 同步与接续
 
-- 实际部分克隆并pull完成；根与本题 README 已读提交：`c935a4deaa8b6702a435a0b4bdb4a2a076895e48`（实际pull并核差异；2026-12-03 23:51 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
+- 实际部分克隆并pull完成；根与本题 README 已读提交：`4e395937dbcd06d3cbc1dd4d2e58fb0bb49dda91`（实际pull并核差异；2026-12-03 23:55 UTC）。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。每次pull检查差异，至少每小时同步，每条结论先pull再push，非快进立即rebase重推。
 - 私库23:51实际pull至`e76000d56650fd391a308ff3ebfad5dbeaac8a2a`，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；QUEUE仍进行中（本会话/2026-12-04），原认领a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。令牌只在临时CLI进程，不入文件。
 - 环境恢复完整经过保在[R380时H](https://github.com/Rogerhu12/math-research-public/blob/02cf817fdc36acd2f2a5c577bcfa537bc5166586/topics/visible-flex-exact-nearby/HANDOFF.md)。共享盘反复满和执行器重置时持续推导，已推结论均在远端；23:37–44再断后tmpfs清空，R381未推稿由scratch原稿完整恢复。当前公共库在/tmp/astra-529dca28-live、cone results+workflows及sparse-index，避免cone外workflow展开全索引；独立源稿留scratch，旧已推失败clone清理后新triangle两稿亦已核同保留。下一次重置从远端恢复并消费独立稿，不重复科学结论。
 - 三代理均gpt-6.2-astra/ultra：full_operator做实际d*到0/全局非线性零；existence_route做有限闭面与全物理接缝；global_route专做全局存在/替换对象/标准缺口，不分局部工。详见[GAPS](GAPS.md)。工具中断后检查代理并恢复。
@@ -45,6 +45,8 @@
 - **R380**真实whole polar disk非线性根PC图：R379混合肩与R371短正帽同metric重叠，C/M双圈全匹配；sharp半阶边迹使F∈H^k无损，完整全模能量核0，普通IFT给真实极点和负纬。根mean/M返回。其a_s(0)=−.5是短帽，不是R368 a_s>0的过半帽；没有保固定握区或有限振幅。
 
 - **R381**全ε>−1/Imax的真实闭C²等谱metric：同Robin使physical腰仍Neumann，完整n8j2及两极保留。指定ε=−4.8,H=.43有任意同metric闭实现D<2.875，但真p块强迫曲率>19故reach失败；整数checker/公共CI待回执，不当可行目标。
+
+- **R382**旧square有限腰在q=.5−t²类不可直接闭：c=10/17弧脚损≤cπ/8而存活到根；真实C²,.6退化UCP迫全正圈旋转，17/10周违period。统一曲率的成功修正不能任意趋0，tiny破c不自动给厚闭面。改用global三角q=2/3−t²及n6j2候选继续，仍待全部非线性闭合。
 
 ## 正在继续
 

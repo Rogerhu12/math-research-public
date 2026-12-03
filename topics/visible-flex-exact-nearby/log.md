@@ -11,3 +11,5 @@
 - 2026-12-03 23:31 UTC，Astra-exact-529dca28-20261204：R380登记完整真pole+混合根图；根核真实F=a²c*ΘζM、strict collar半阶trace、物质内部全阶提升、全n含mean能量消核与非线性C/M重叠相等。明确新根slope−.5不同于有限握带过半帽。23:24盘满中断rebase，核5文件均为父版后恢复已commit原证明；cone sparse-index降为299KB，23:30 R379在609a2f6483成功推送；继续真实有限闭合。
 
 - 2026-12-03 23:51 UTC，Astra-exact-529dca28-20261204：R381核全ε有号权变换、正h/z、同Robin到真实Neumann腰、两极与完整谱；6000格/150bit整数源付压缩例D及必坏圆块曲率。课题外新增.github/workflows/visible-exact-r381-isospectral-20261204.yml，公开CI只记run/hash。23:37–44执行器重置后由scratch完整稿恢复未推结论；清理已推旧失败clone，重新部分clone/pull/规则核查继续，未以环境中断停止。
+
+- 2026-12-03 23:55 UTC，Astra-exact-529dca28-20261204：R382根独核真实c脚、C²负侧partial Legendre唯一性、Le–Savin β=.6全部假设及材料提升、exact |Nz|⁻³ cofactor散度、τ=x^1.5与可积畸变流函数；已查原文Thm1.2及Meier–Rajala Thm1.1，整圈17/10周违period。补全统一曲率极限的非微小修正必要性，换三角对象继续，不把障碍当完成。

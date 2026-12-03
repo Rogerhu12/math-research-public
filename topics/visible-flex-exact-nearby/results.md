@@ -83,3 +83,5 @@
 - [R380. 带真正光滑极点的完整非线性根图](results/R380-a-complete-nonlinear-parabolic-root-chart-with-a-genuine-regular-pole.md)：同metric真混合肩与完整短正帽以C/M两圈物理迹接合，F∈H^k的半阶边迹、全低高Fredholm核及所有pole/period已付；根PC任意充分小输入，mean/M真实返回。新短帽参考不同于R368过半帽，尚未保宏幅握区/双端闭合。
 
 - [R381. 真闭oscillator metric的有限全谱精确变形](results/R381-a-finite-exact-isospectral-family-of-closed-physical-oscillator-metrics.md)：有号权norming变换在整个ε>−1/Imax保全真实腰、n8j2和C²两极。ε=−24/5,H=.43给同metric任意闭实现D<2.875，却在真p圆块强迫曲率>19，排除此参数的reach；整数源/公开CI已提交，非有限非轴对称解。
+
+- [R382. 幸存圆弧在simple正根强迫全圈旋转](results/R382-surviving-circular-sectors-and-uniqueness-through-a-simple-positive-root.md)：旧q=.5−t²族的真c脚损≤cπ/8<.232，c恒弧存活；Le–Savin C²,.6与ρ=|τ|^(1/3)可积畸变UCP使整个正圈旋转，1/c=17/10违周期。仅打破c恒弧不授闭合；统一曲率类也不能让修改量任意趋0。
