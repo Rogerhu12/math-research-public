@@ -94,6 +94,7 @@ class Model:
             self.H[s]=full_profiles[float(t[ii[0]])]
         self.K=max(1/self.donor.net.radius,stage[0]*v['k'][0])
         self.error=max(.000001,stage[1]*v['common'][0])
+        if not 0<self.error<1:raise ValueError('Frozen common metric tolerance outside (0,1)')
         self.a=np.sqrt(1-self.error);self.b=np.sqrt(1+self.error)
         self.phase=np.sqrt(1+stage[2]*v['phase'][0])
         self.v0=np.zeros(self.np)
