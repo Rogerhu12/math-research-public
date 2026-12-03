@@ -48,3 +48,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R34 已付同一P(t)在权一的非零特化；#17 R16已付原Iθ*任意非零⇒usual有限。当前唯一需要补的这条非消失路线是将真实HT单个测试/首商trace与原GH积分作同源比较。R33整理真实angular行穿过twisted cyclotomic quotient后的精确原平方插值，作为#17估价比较的增强。
 
 - R33 已将原signed几何元与中央平方作精确值比较，二次项精确给Iθ*²；odd角质量精确零，R31重构可逐偶层只用unit质量。继续将该原signed元/半支与同一theta的真实cuspidal functional相连，必须同时传determinant component、Frobenius标记、Hodge-line因素。
+
+- R35 已付原未tame扭的真实HT第一商角Cauchy和在共同密度1/8集的非零，误差≥p−O(p/logp)。现核R26原移动fiber primitive常数与完整T_p/cusp cocycle的真实比较：全p-level改变时系数与Hodge-line不可冻结，η(det)component及Frob tame标记必须同时走。此处才是到原Iθ*的尚缺箭头。

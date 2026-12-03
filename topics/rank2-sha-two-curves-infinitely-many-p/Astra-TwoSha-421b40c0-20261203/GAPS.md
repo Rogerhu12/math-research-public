@@ -203,3 +203,10 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R33：逐权估价加强为同一原几何signed元的精确值
 
 对物理列任意u，finite angular行满足L_C([γ]u)=γL_(γC)(u)，故逐行杀[ a ]−a（a∈1+pZp）的twisted cyclotomic理想。两实际Robert截面的Γ作用在偶层匹配R31，积分系数和整幂级数边缘零点唯一性给原signed正线关系的完整central coefficient恒等。不为任意local列假设modular germ。复用#17 R16整参考基后，得到精确A_geom(ϑ^m)=C√ℓ ℓ^(−m)R_m²及二次系数的实际Iθ*²；不只是赋值相等。原完整dyadic单位角色在2m+1≡−1 mod8时共轭诱导相同而arch sign翻转，故odd angular谱整段零；全部even留数可直接用原unit质量。此为原功能的精确插值，尚无跨p低阶非零。
+
+
+## R35：真实商点HT功能的无限非零已付，原GH功能尚未接上
+
+同一未tame扭的primitive Φ⁻_(+1)在真实p+1商的明确Tate基上，HT坐标为(a±i)/p和±pi。角投影e_(−1)把全部误差提高到p^(p−1)；R34同一period标度与de Shalit II.4.12/4.14的integral Katz measure相消。λ(𝔭)=1使固定四次Stark域在所选p位局部Qp；全局单位Norm(U^(p−1)−1)给vlogU=O(p/logp)，所以所需首层HT和严格非零，误差比值≥p−vlogU。此处不需非Wieferich假设。
+
+必须保留功能区别：同Gaussian矩阵同时换全部Tate基而固定μ，原比值近1变成近p；两者底层商曲线与R27 GM primitive不变。真实Hecke比较应同时变cusp divisors、系数分布、Hodge-line权，并传R30的η(det)支撑及R27的完整Frob marking。当前研究R26完整移动纤维的primitive常数是否有可计算的同源cusp cocycle表达；不能把R35误差用于尚未比较的GH积分。

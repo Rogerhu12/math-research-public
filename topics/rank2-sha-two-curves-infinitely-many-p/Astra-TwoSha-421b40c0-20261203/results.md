@@ -98,6 +98,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R31 | 3059237920d7a0832aea938f1595ce6466b6329f |
 | R32 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
 | R34 | da9e07ff535cccfa13b5576af631e6ec75e54d46 |
+| R33 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -149,3 +150,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R33 — 原中央平方的精确 signed 群环插值与真实留数奇偶
 
 [R33 完整证明](results/R33-exact-original-central-square-interpolation-and-residue-parity.md) 复用#17 R16已付的通常群判据和signed正线整基，新增同一几何归一的精确恒等。所有finite angular行都杀twisted cyclotomic quotient理想；真Γ协变及R31偶层值唯一性使两原几何列的关系给A_geom(ϑ^m)=C√ℓ·ℓ^(−m)(R_mθ)²，保留完整平滑、框和无除法系数式。其m²系数严格为Ccθ²√ℓ·Iθ*²/F_b(0)²，归一后全m系数下降Q_p。完整dyadic inverse induction与arch根号给奇层μ₀(L_n)=0，所以偶层原Cauchy留数直接等于单位角质量的明确倍数。仍未证明其二次项在无穷p非零。
+
+
+## R35 — 真实第一商的原 HT 角 Cauchy 和非零
+
+[R35 完整证明](results/R35-nonzero-hodge-tate-cauchy-trace-on-the-actual-quotients.md) 对每个充分大的p惰I、(ℓ/p)=−1，在同一原未tame扭minus α=+1测度上，使用明确的真Tate基得到全部HT商点(a±i)/p和±pi。e_(−1)核使内点近x⁻¹、外点近0，误差均p^(p−1)。de Shalit的同一Katz整测度及R34周期比较消去任意p依赖标度；固定Stark单位在λ(𝔭)=1的局部域为Qp，范数给vlogU=O(p/logp)。因此原HT和相对主质量近1，误差估值≥p−vlogU，特别非零。正文另算同时Gaussian换基而测度不变时比值近p，明确裸trace不能直接下降为R27的GH primitive。共同素集密度1/8，但尚未得到所需原Iθ*的非零。

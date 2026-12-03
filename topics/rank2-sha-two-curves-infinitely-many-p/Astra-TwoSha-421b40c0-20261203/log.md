@@ -93,3 +93,8 @@
 ## 2026-12-03 18:07 台北时间：R33 与规则回读
 
 发表R33的精确几何signed系数、Γ协变、twisted quotient核、二次项和奇偶质量证明。usual非零判据直接引用#17 R16，未重复登记。18:06原终端重试仍No usable execution environment；API两根及题面blob均未变，记录为API回读而非实际pull；沿既有根8/17安全文本发表。主目标未完成，继续真实period-frame和原端点比较。
+
+
+## 2026-12-03 18:11 台北时间：R35
+
+根审全部HT目标Tate基、投影Cauchy核、原Katz整测度、同period标度抵消、局部f=1及固定单位Norm上界；另读de Shalit II.4.12、4.16(49)、5.2原文确认积分规范。发表R35原未tame扭首商HT和非零及严格误差；加入Gaussian同时换基时裸trace近p的精确式，防止把未比较功能当原GH积分。专职全局代理继续查Kriz局部CM period及权一ES适用，局部代理推完整Hecke/line/端点协变；没有停止在此中间结论。
