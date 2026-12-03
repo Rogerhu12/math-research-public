@@ -1,0 +1,108 @@
+name: Held10 bf5e direct physical terminal jets
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-bf5e-direct-terminal.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-direct-terminal
+  cancel-in-progress: true
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  direct:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47043968524
+        artifact-ids: 15690460574
+        path: ${{ runner.temp }}/paid-common
+        merge-multiple: true
+    - name: Actual pull and original rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-direct-terminal"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/certificate-rules" HEAD
+        git -C "$RUNNER_TEMP/certificate-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/certificate-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/certificate-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/certificate-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git -C "$RUNNER_TEMP/certificate-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Restore the same actual bf5e shoulder and whole shared control
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import os,json,gzip,hashlib,shutil
+        from pathlib import Path
+        root=Path(os.environ["RUNNER_TEMP"])
+        paid=root/"paid-common"; out=root/"bf5e-input"; out.mkdir()
+        table=json.loads((paid/"compressed-files.json").read_text())
+        key="full/shoulder/field.json"; entry=table[key]
+        packed=(paid/(key+".gz")).read_bytes()
+        assert hashlib.sha256(packed).hexdigest()==entry["gzip_sha256"]=="e6dabdc1bebe8415a85edcf3dee26474652543353da034d148291382a731be87"
+        data=gzip.decompress(packed)
+        assert len(data)==entry["bytes"] and hashlib.sha256(data).hexdigest()==entry["sha256"]=="6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac"
+        joint=paid/"full/parameters/keep-shared-shoulder/joint-full72-axis-return.json"
+        assert hashlib.sha256(joint.read_bytes()).hexdigest()=="d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28"
+        assert json.loads(joint.read_text())["canonical_sha256"]=="bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9"
+        assert json.loads(data)["binding"]["raw"]==json.loads(joint.read_text())["canonical_sha256"]
+        (out/"field.json").write_bytes(data);shutil.copyfile(joint,out/"joint.json")
+        (out/"parent.json").write_text(json.dumps(dict(run=47043968524,artifact=15690460574,zip_sha256="a267ccfaa733d5b8ec7433fdc47398e8b7054d97cf567335e6de7d9f566c457f",field_sha256=entry["sha256"],shared_sha256=hashlib.sha256(joint.read_bytes()).hexdigest()))+"\n")
+        print((out/"parent.json").read_text())
+        PY
+    - name: Read all six physical jets with two complete finite reconstructions
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-direct-terminal"
+        node "$S/verify_analytic_shoulder_terminal_jets.cjs" > "$P/independent-checks.json"
+        for HELD10_SUB in 12 24; do
+          if [ "$HELD10_SUB" = 12 ]; then HELD10_STEP=.0005; else HELD10_STEP=.00025; fi
+          python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/certificate-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-sub-$HELD10_SUB.json" -- node --max-old-space-size=1024 --max-semi-space-size=4 "$S/read_analytic_shoulder_terminal_jets.cjs" --field "$RUNNER_TEMP/bf5e-input/field.json" --field-sha256 6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac --support "$S/parameters/keep-shared-shoulder/equator-support.json" --raw "$S/parameters/keep-shared-cap/raw-100.json" --fixed "$S/parameters/keep-shoulder/fixed-target.json" --physical "$S/parameters/keep-shoulder/physical.json" --joint "$RUNNER_TEMP/bf5e-input/joint.json" --rays 1024 --step "$HELD10_STEP" --sub "$HELD10_SUB" --out "$P/direct-$HELD10_SUB.json" --jets-out "$P/jets-$HELD10_SUB.json"
+        done
+        python3 - <<'PY'
+        import os,json,math,hashlib,shutil,gzip
+        from pathlib import Path
+        p=Path(os.environ["RUNNER_TEMP"])/"bf5e-direct-terminal"
+        a=json.loads((p/"jets-12.json").read_text());b=json.loads((p/"jets-24.json").read_text())
+        for key in ("field_sha256","curve","inputs","u","target"):
+            assert a[key]==b[key],key
+        peaks=[0.]*6;squares=[0.]*6
+        for x,y in zip(a["final"],b["final"]):
+            for j in range(6):
+                d=[x[j][k]-y[j][k]-((a["dz"]-b["dz"]) if j==0 and k==2 else 0) for k in range(3)]
+                v=math.hypot(*d);peaks[j]=max(peaks[j],v);squares[j]+=v*v
+        report=dict(field_sha256=a["field_sha256"],curve=a["curve"],step_difference_peak=peaks,step_difference_rms=[math.sqrt(x/len(a["u"])) for x in squares],coarse=a["translated_six"],fine=b["translated_six"],coarse_position=a["signed_position"],fine_position=b["signed_position"],continuous_certificate=False)
+        (p/"comparison.json").write_text(json.dumps(report,indent=2)+"\n")
+        inp=Path(os.environ["RUNNER_TEMP"])/"bf5e-input"
+        shutil.copyfile(inp/"parent.json",p/"parent.json");shutil.copyfile(inp/"joint.json",p/"joint.json")
+        (p/"field.json.gz").write_bytes(gzip.compress((inp/"field.json").read_bytes(),mtime=0))
+        print(json.dumps(report))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-direct-terminal-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-direct-terminal
+        retention-days: 90
+        if-no-files-found: warn
