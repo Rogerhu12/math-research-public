@@ -1,0 +1,76 @@
+name: Restore original fixed polar primitive for registered mesh preview
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-original-polar-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-original-polar-preview-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: fe5bab2de0e9556cc28ad1d446789dd7c02d51fb
+  RULES_READ: fe5bab2de0e9556cc28ad1d446789dd7c02d51fb
+  PYTHONUNBUFFERED: '1'
+jobs:
+  original_primitive_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Freeze only the primitive reader and original deep certificate
+      run: |
+        set -euo pipefail
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        P="$RUNNER_TEMP/original-polar-preview"
+        S="$P/source"
+        mkdir -p "$S"
+        BASE="$TOPIC/scripts/resume_980f70e5"
+        git show "$FROZEN_SOURCE:$BASE/read_original_polar_primitive.py" > "$S/read_original_polar_primitive.py"
+        git show "$FROZEN_SOURCE:$BASE/parameters/keep-cap/continuous.json" > "$S/original-deep.json"
+        python -m py_compile "$S/read_original_polar_primitive.py"
+        python -m pip install mpmath==1.3.0
+        sha256sum "$S/read_original_polar_primitive.py" "$S/original-deep.json" > "$P/source-sha256.txt"
+    - name: Restore the already paid original physical input artifact
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '46877970582'
+        artifact-ids: '15604015282'
+        path: ${{ runner.temp }}/paid-original-keep
+        merge-multiple: true
+    - name: Actually pull and inspect both current rule differences
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/original-polar-preview/rules-read.txt"
+    - name: Read only authenticated JSON and evaluate the unchanged original primitive
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/original-polar-preview"
+        python -u "$P/source/read_original_polar_primitive.py" \
+          --artifact-root "$RUNNER_TEMP/paid-original-keep" \
+          --deep "$P/source/original-deep.json" --out "$P/data"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-original-polar-primitive-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/original-polar-preview
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
