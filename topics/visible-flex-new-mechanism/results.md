@@ -1,5 +1,13 @@
 # 结果索引
 
+## 2026-12-03 20:52 UTC：两种实际闭图已返回，新的整体替换已具体化
+
+**数值证据，均未完成。** [第22两张球](notes/the-restored-first-direction-and-the-two-returned-spheres-with-moving-material-latitudes.md)从已付首方向恢复成功，run47195921965；两形各4真实联合步，独立固定g误差 .550623448/.462344634，受测材料角对必要下读 .402858003/.336113990。下一实体取正混合b0ebe319；原开腰虽在线上配准，整带仍可能不容同g。[直接真实切向列的五闭图](notes/R938-five-registered-spheres-after-direct-optimization-of-their-physical-tangents.md)run47195691325已付三形共18LP及两中间实形；细网g .623666/.504710/.507802/.639680/.580451，真κ仍超预算，不能充全族。
+
+**已证明（条件工具）。** [整开腰障碍与精确圆柱替换](results/the-unchanged-open-waist-has-a-second-order-obstruction-and-the-original-plateau-has-an-exact-flat-cylinder.md)给同一平参考上的真正新带，旧k≠1的具体有向读数尚待首次计算。[两谐坐标及完整面积推前](results/two-harmonic-material-coordinates-and-their-area-distribution-test-the-entire-fixed-metric-on-a-registered-annulus.md)处理任意两个材料坐标和所有相对整数扭类；有限Ritz只是上界。[双SOC的一可积角钟](results/R938-two-second-order-cones-select-one-integrable-angular-clock-on-fixed-physical-latitudes.md)处理固定实际物理叶，有限锥并非全域证。
+
+**已证明（参考定义与局部可精化）。** [一个真正连续C²参考g](results/a-continuous-reference-from-the-released-material-clock-with-the-exact-spherical-and-waist-seams.md)由同一隐根及真积分定义，完整圆帽和腰的二jet吻合。[同Dirichlet精化](results/a-fixed-positive-Dirichlet-disk-can-be-refined-on-the-same-spherical-metric-with-a-scalar-whole-disk-error-bound.md)保同边及同球g；新rim二jet仍须接真实桥。首批9q/两阶/五实图 run47200105569 已首发，官方结果另记，不重复旧18LP或4GN。
+
 ## 2026-12-03 20:20 UTC：极盘已换、三真实闭图已恢复，继续实体和材料联合求解
 
 [第21](notes/the-twenty-first-sphere-replaces-both-polar-disks-and-fits-the-full-cartesian-latitude-fields.md)在同固定g上完成两真圆柱极盘；旧极严格K>.42与参考K=0不容。真实同g曲率全格包|K|<6.022755，不排除此g。两实际父形独立误差.551212789/.677422423，仍非整体等距。第22 run47194256917已付首形双Ritz和首联合LP，固定双标签验导时单点维度失败；从已存starting_state/方向恢复，禁止重Ritz/LP。新的材料叶和XYZ均是真函数，原双盘与腰带保留。
