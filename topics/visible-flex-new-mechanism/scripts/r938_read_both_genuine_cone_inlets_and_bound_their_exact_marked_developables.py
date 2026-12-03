@@ -67,7 +67,7 @@ def read(q,lev,f0,old,folder,out,row,save):
                             record["actual_"+name+"_mismatch"]=np.max(np.linalg.norm(jets-fixed,axis=-1),axis=1).tolist()
                     if fac==q["positive_angle_multipliers"][-1] and jj in q["keep_full_width_indices"]:
                         record["position"]=packed(out/f"exact-ruled-physical-six-jets-{lev}-{jj}.npz",field)
-                    latest[jj]=(y.copy(),jets.copy())
+                    if fac==q["positive_angle_multipliers"][-1]:latest[jj]=(y.copy(),jets.copy())
                 rows.append(record)
             previous=this
             row["numerical_readings"].append(dict(multiplier=fac,widths=rows));save()
