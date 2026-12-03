@@ -162,3 +162,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R29：原完整Robert源在整个移动族的零迹
 
 固定完整除子的 [-p] pushforward 在全标记family仍等于自身，故其原 dlog 的 p² 点和为 −p 倍中心值；逐线正规范数给整个 source/target full-level 的零Hecke迹。R26 的真实period/frame比较及 R27 的一次平均0随之给整个首纤维 ΣI_raw,d(τ_C(w))=0。这封闭了靠该无权trace在离开中心后出现新非零的路径；原theta平均及Robert完整双变量核的方向比较仍须研究。
+
+### R28 的联合加强与范围
+
+两D4正规域的交仅I，两个Stark四次域的交Q，所以U137,U73乘性独立、两p对数在Qbar上线性独立。中央Frob(−Id,−Id)及(3/p)=1的密度1/64普通集同时容纳第16会R16四个原混合高度，借无torus商的同一半阿贝尔群与Gm²没有共同商，六个值联合线性独立。根已全文读该会R16（05d0ab56bb5fb8209d1620b80694aff12c076243）。它仍是特征零线性约束，不排除混合高度二次det为零，也不把辅助Katz值当原Cauchy量。

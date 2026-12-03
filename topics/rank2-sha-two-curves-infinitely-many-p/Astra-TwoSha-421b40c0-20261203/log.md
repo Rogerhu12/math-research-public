@@ -70,3 +70,5 @@
 - 2026-12-03 17:12 台北：R28 发表另一CM诱导的固定Katz横向非零。根逐项核Ferrara Prop2.7/Lem2.9/Def2.10/Th2.11/Th5.5/Cor5.11原文与第24页公式图，保留无限位|·|_v规范；又读Burungale–Hsieh的(ord)和真实插值锥。新结论没有把辅助域Artin值或非零log当原usual Sha结论。
 
 - 2026-12-03 17:21 台北：R29 全文核毕，完整原除子/平滑在 [-p] 下的置换与 whole-family norm 导数逐项保留，真实商微分因子给全部 moving Hecke/Cauchy 零迹。17:19 终端重试仍 unavailable；本次两根/topic API blobs 均未变，API 不记作实际 pull。继续原双变量源及同一 theta 截面的全局积分比较。
+
+- 2026-12-03 17:25 台北：补R28两个固定单位及Katz值的联合独立性，并全文复读第16会R16后核公共普通密度1/64与六方向AST。明确只得线性独立；未对重复Up根点调用模符号周期比较。

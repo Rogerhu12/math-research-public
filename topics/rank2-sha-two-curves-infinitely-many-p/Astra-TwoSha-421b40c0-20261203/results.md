@@ -91,6 +91,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R26 | 59f8e2c07b08eae22437ac7ad0762b59e66fd5ad |
 | R27 | 3cc56221eb01f7c497d05bf8110c1a9f614b57b9 |
 | R28 | 29d1ce738f6f3946fcb3e6b127e0e5c79afcabd1 |
+| R29 | 4bc4c6b6d286ff97f2a9f8f8fbe20423629f8291 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -111,3 +112,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R29 — 整个原 Robert 族的零 Hecke 迹
 
 [R29 完整证明](results/R29-original-robert-divisor-and-zero-moving-hecke-trace.md) 在完整标记族上证明 [-p]_*D_t=D_t，保留原 ray 符号、平滑和商的 det-p 层分量。原范数恒等给 Σ_{E[p]}b(P)=−p b(O)，继而全部真 p 线的 Σλ_C F_d(t_C)=0。R26/R27 于是给整个移动首纤维的 Σt_CU_CF_d(t_C)=0 和 ΣI_raw,d(t_C)=0。它不控制 theta Cauchy 平均的非零或原 usual 群上界。
+
+## R28 补充 — 两个真正 Katz 值的联合独立性
+
+[补充完整证明](results/R28-joint-independence-of-alternate-katz-values.md) 利用两 D₄ 正规域的交恰 Q(i)，证明两固定非正规四次域的交为 Q，故两个原 Stark 商单位乘性独立；p 进 AST 给两日志及相应实际 Katz 值在 Qbar 上线性独立。另取中央 Frobenius (−Id,−Id) 并要求(3/p)=1，得共同密度1/64普通集：两 Katz 值还与第16会R16的四个真实混合高度联合代数线性独立。只用 Katz 特殊值公式，未对 p-irregular 点调用 Ferrara 模符号比较；线性独立不给高度二次det或原模p单位。
