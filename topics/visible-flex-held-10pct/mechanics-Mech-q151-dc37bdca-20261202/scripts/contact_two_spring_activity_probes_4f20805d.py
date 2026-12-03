@@ -49,8 +49,9 @@ def refine(prior, cp, x, theta, d, penalty, W, stiffness, step, gtol, guard):
                floating_floor_by_step=[j['floating_floor'] for j in p['tests']],
                error_tolerance=p['comparison_tolerance']) for p in v['probes']]))
         if resolved and v['all_probed_HVPs_consistent'] and v['all_probed_active_sets_unchanged']:
-            result['final_classification']='resolved_positive_at_refined_same_field_probes'
-            result['lower_bound']=prior['active_side_lowest']
+            result['final_classification']='resolved_positive_at_measured_two_spring_same_field_probes'
+            result['measured_active_side_lowest']=prior['active_side_lowest']
+            result['active_side_lowest_minus_original_tolerance']=prior['active_side_lowest']-prior['tolerance']
             result['numerical_basis']='No centered node within the original 1e-8 mm band. The complete active-branch matrix and lowest-vector checks are those already measured at this x,d. The four recalibrated directions keep the same active nodes after step refinement.'
             break
     return result
