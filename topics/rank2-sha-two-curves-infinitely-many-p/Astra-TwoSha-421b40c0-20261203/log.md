@@ -356,3 +356,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:06 台北：R64 补充：全局 divided Frobenius 伴列与原中央 Wronskian
 
 全文核 Lauder 相对矩阵、Kedlaya Lemma 2 的精确 log_p 分母损失及特殊纤维到基底的统一整性。独立复算 A N A^-1、det M、两 cusp Cartier 常数和节点 Hasse 值，得到 λ=−H_p′(0)²；明确不从非零全局伴列倒推原 O 读数。 前条R64-relative native 8e5aed41117411a05f0c9a489eb1efa03b9cf13a，实际pull aa3a8472cd7ed0a8da9dd622c07c809a09a427b9；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:08 台北：R59 补充：固定椭圆投影在原中央 Cartier 泛函内的精确分解
+
+全文核 rational primitive dG=ω、Cartier 半线性和所有取值都在原参数。复算 Lucas 四 jet 规则及原 Gaussian a(V) 定标；固定 Gaussian 平移、多项式消 jet、球面 trace 系数及通用 H 的内点极点论证已逐项核对。未把任意非挠投影或投影 quotient 充作原Π中的已知非零向量。 前条R64-global native b914bc3124eb6a4ffb14af72f1b695c3191c0f3f，实际pull 8e5aed41117411a05f0c9a489eb1efa03b9cf13a；每次pull核两public规则未变。
