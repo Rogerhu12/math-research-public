@@ -1,0 +1,21 @@
+{
+  "contract": "18000dafe11cb0d07103d23d1ce5034e0c25e2825c6da4be83a4e0f7bf757e3e",
+  "points": {
+    "full90": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "points/full90/states/a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288.npz",
+        "x_sha256": "a8badb592d4a572b37933f433af28d97f98eae4d33855b86cde7da9f345fe288",
+        "npz_sha256": "c5d909dec756348b4e322dc5034afed7343e00fe99211210cd4f38e1e248d00b",
+        "iteration": 72
+      },
+      "G3_source_pass": true,
+      "G5_source_pass": true,
+      "complete": true,
+      "checked_quantities_pass": true,
+      "result_sha256": "cb657019cd36251f51fc2ca2679bd63acaea89f68cb5021d5e14d1595f3ddeda"
+    }
+  },
+  "complete": true,
+  "complete_deformed_spectrum_computed": false
+}
