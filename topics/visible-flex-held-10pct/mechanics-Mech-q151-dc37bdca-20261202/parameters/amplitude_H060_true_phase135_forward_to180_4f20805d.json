@@ -27,5 +27,13 @@
     175,
     180
   ],
-  "G": 0.00002
+  "G": 0.00002,
+  "fixed125_figure": {
+    "script": "scripts/plot_H060_same_L2_five_curves_4f20805d.py",
+    "table": "results/H060_L2_fixed_125_4f20805d.csv",
+    "summary": "results/H060_L2_fixed_125_summary_4f20805d.json",
+    "script_sha256": "3b4a92110ce06f17b362a896764da8069bc7546f416f984be9a29deb9bc9557f",
+    "table_sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
+    "summary_sha256": "dd6b9bf2898c152de0e84beb783df05fc3f99d1244ebf353f35ea1506f3a7e48"
+  }
 }
