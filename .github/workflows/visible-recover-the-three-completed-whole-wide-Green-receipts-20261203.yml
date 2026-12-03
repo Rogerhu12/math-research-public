@@ -1,0 +1,70 @@
+name: Recover the three completed whole-wide Green receipts without solving again
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-recover-the-three-completed-whole-wide-Green-receipts-20261203.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  recover:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_three_saved_wide_metrics_in_bipolar_Green_coordinates.py
+      - name: Read only the original completed summary and verify all three saved fields
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o completed-green.zip "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/15697492975/zip"
+          python - <<'PY'
+          import hashlib,json,os,time,zipfile
+          from pathlib import Path
+          started=time.perf_counter_ns()
+          raw=Path('completed-green.zip').read_bytes()
+          assert len(raw)==2009486 and hashlib.sha256(raw).hexdigest()=='ca771f5508fba670bdf08a636e92c652a97363bb4e1b18d36843014ad82a830d'
+          def bad(x):raise ValueError('nonfinite JSON '+x)
+          with zipfile.ZipFile('completed-green.zip') as z:
+              found=[p for p in z.namelist() if Path(p).name=='summary.json']
+              assert len(found)==1
+              raw=z.read(found[0]);s=json.loads(raw,parse_constant=bad)
+              assert s['status']=='three already saved whole metrics measured in their new bipolar Green coordinates'
+              assert len(s['readings'])==s['new_scalar_Green_systems']==3
+              assert s['old_physical_PDE_steps']==s['old_position_reads']==s['old_fits']==0
+              for a in s['readings']:
+                  m=a['fields'];names=[p for p in z.namelist() if Path(p).name==m['name']]
+                  assert len(names)==1
+                  data=z.read(names[0])
+                  assert len(data)==m['bytes'] and hashlib.sha256(data).hexdigest()==m['sha256']
+          source=Path('topics/visible-flex-new-mechanism/scripts/r938_read_the_three_saved_wide_metrics_in_bipolar_Green_coordinates.py').read_bytes()
+          assert hashlib.sha1(b'blob '+str(len(source)).encode()+b'\0'+source).hexdigest()=='c366930a552726217eb3e7060f6c16fa9a2b5b4f'
+          receipt=dict(original_run=47061338130,original_job=144097304370,
+              original_trigger='b52a8e3b66cfda402ab7bac1f196e7fc6e31c9e6',
+              original_source_sha256=hashlib.sha256(source).hexdigest(),
+              original_summary_bytes=len(raw),original_summary_sha256=hashlib.sha256(raw).hexdigest(),
+              original_inner_ns=s['contained_ns'],original_outer_perf_counter_not_returned=True,
+              original_failure="receipt wrapper used GITHUB_47061338130 instead of GITHUB_RUN_ID after all three solves were saved",
+              recovery_run=os.environ['GITHUB_RUN_ID'],recovery_commit=os.environ['GITHUB_SHA'],
+              repeated_Green_solves=0,new_Green_solves=0,old_physical_PDE_steps=0,old_position_developments=0,old_fits=0,
+              readings=s['readings'],receipt_recovery_ns=time.perf_counter_ns()-started)
+          Path('receipt-result').mkdir()
+          Path('receipt-result/recovered-green-receipt.json').write_text(json.dumps(receipt,allow_nan=False)+'\n')
+          print('RECOVERED_THREE_WHOLE_GREEN_RECEIPT '+json.dumps(receipt,allow_nan=False),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: whole-wide-Green-receipt-recovery-${{ github.run_id }}-${{ github.run_attempt }}
+          path: receipt-result/
+          if-no-files-found: warn
+          retention-days: 7
