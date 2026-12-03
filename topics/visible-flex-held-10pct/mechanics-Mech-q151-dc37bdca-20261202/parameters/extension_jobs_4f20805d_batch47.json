@@ -1,0 +1,134 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Prioritize each thin-shell actual hand-force/surface peak, classify the signed M7 free-shell states with complete deformed source tangents using the archived natural metric, continue genuine fixed-amplitude paths from other thickness/size full endpoints, and independently test the actual 90-degree same64-ring K65 fold in M7 without reopening the accepted meridian hc axis.",
+  "source_parameters": [
+    "parameters/contact_H020_fixed_free_source_force_surface_4f20805d.json",
+    "parameters/contact_H040_fixed_free_source_force_surface_4f20805d.json",
+    "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+    "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+    "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+    "parameters/fold_actual_K65_M5_to_M7_original64_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H020-fixed-free-90-force-and-surface-source",
+      "script": "contact_thin_fixed_peak_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_fixed_free_source_force_surface_4f20805d.json",
+        "--plan-sha256",
+        "1287075b57787844ab41c2dcfdabb26a306a3c8cea51e03c34147f987976a288",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "contact-H040-fixed-free-75-force-and-surface-source",
+      "script": "contact_thin_fixed_peak_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H040_fixed_free_source_force_surface_4f20805d.json",
+        "--plan-sha256",
+        "370d0320916833dbfa18100bfdedc745998441b651258f7746e6d0e0f41bfa3c",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "H060-actual-M7-three-complete-deformed-source-sections",
+      "script": "amplitude_actual_M7_deformed_sections_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+        "--plan-sha",
+        "15197c8a8f0fa9f18d83ceaa0f61ad069eb63595cb3a82be4a7bf043bcb3cc87",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "D150-L2-actual-amplitude-five-angles-i1-to3",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+        "--plan-sha",
+        "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "H150-four-L2-actual-amplitude-five-angles-i1-to2",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+        "--plan-sha",
+        "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    },
+    {
+      "name": "fold-source-a90-actual-K65-M5-to-M7-G3-G5",
+      "script": "fold_K65_source_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K65_M5_to_M7_original64_4f20805d.json",
+        "--request-sha",
+        "d6275828a4acf569a17c1f1b1b02b75d82f839de0abf1cf92c50b7497f1fcd77",
+        "--minutes",
+        "278"
+      ]
+    }
+  ]
+}

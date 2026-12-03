@@ -1,0 +1,63 @@
+{
+  "schema": "q151-original-thin-fixed-free-source-force-surface-peak-v1",
+  "thickness_mm": 0.4,
+  "original": {
+    "run": "47078461543",
+    "case": "resume-contact-h040-fixed-free-L2-from-130",
+    "source_sha": "72a1df5a8fea168acf1d06ada3df0836a41d0a26",
+    "receipt_path": "results/runs/47078461543/extension-1-resume-contact-h040-fixed-free-L2-from-130/run.json",
+    "receipt_sha256": "640824145ebf703f6944ac4e763b7e322934a70229de9ef88b1be78f795ee4ea",
+    "artifact_id": 15706988709,
+    "zip_sha256": "4c642bd59568b6caf59309a39ab7e7a425372c8afab471fcf4c1f7bc22d1c591",
+    "zip_bytes": 1417701
+  },
+  "received_summary": "results/contact_h040_fixed_free_full_cycle_received_4f20805d.json",
+  "received_summary_sha256": "16d6633ee774dfb950da50181410aba15cc2aaf1098c53db14e653cbab72a71e",
+  "native_summary_csv_sha256": "df6b76cafffef1f0417b73e45f602555aa3c06fd2061f3751641f64c78eada5d",
+  "states": {
+    "peak": {
+      "index": 15,
+      "theta_deg": 75,
+      "direction": "increasing",
+      "x_sha256": "4aa04fa0a18dd5d130d8542556942a2106e6624b0a7b9d30c69d8103a4ab56b9",
+      "plus_force_N": 5.053443415913529,
+      "minus_force_N": 5.053445949879668,
+      "amplitude_ratio": 1.3086504101894285,
+      "total_potential_J": 0.04728999281771624,
+      "control_torque_Nm": 0.12802258870306438,
+      "independent_surface_abs": 0.00762639517085374
+    },
+    "maximum_potential": {
+      "index": 53,
+      "theta_deg": 265,
+      "direction": "increasing",
+      "x_sha256": "f7d9cc8a5ce32c3f40710a06f9e5176138a6aa9454f010e20b12b29f81d7cb25",
+      "plus_force_N": 3.8829858647837914,
+      "minus_force_N": 3.882970197506813,
+      "amplitude_ratio": 1.1894509425254933,
+      "total_potential_J": 0.05224742619667017,
+      "control_torque_Nm": 0.07503487152994724
+    }
+  },
+  "source_rules": {
+    "predictor": "G3t256",
+    "final": "G5t512",
+    "radial_blind": "G3t512",
+    "angular_blind": "G5t256",
+    "surface_levels": [
+      [
+        24,
+        512
+      ],
+      [
+        48,
+        256
+      ],
+      [
+        48,
+        512
+      ]
+    ]
+  },
+  "scope": "Only the signed peak field is corrected when its measured G5t512 source residual requires it. The other registered historical fields retain their full source derivatives; they are not treated as new equilibria. All fields retain the original K12/M8 F15 trial space, both fixed pad displacements, upper mean pose, free lower pole and original pad integration and penalty."
+}

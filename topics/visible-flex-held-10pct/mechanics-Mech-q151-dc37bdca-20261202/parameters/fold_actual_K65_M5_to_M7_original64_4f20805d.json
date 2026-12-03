@@ -1,0 +1,56 @@
+{
+  "schema": "q151-true-angular-continuation-of-signed-K65-fold-v1",
+  "fold_plan": "parameters/fold_source_center_4f20805d.json",
+  "fold_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "original_ring": [
+    64,
+    128
+  ],
+  "K": 65,
+  "M": [
+    5,
+    7
+  ],
+  "parent": {
+    "producer": "47110704060/1/fold-source-a90-actual-K49-to-K65-G3-G5/15730061081/b7e53c5890eac8edf2a29ef2f5e1a4a2e789c334c82835bd96cc2569e0133b3c",
+    "receipt_sha256": "9783af004df566c96ad2fcb7d5f795d4ce37669b08f34399c9d4939bddb67911",
+    "document_sha256": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56",
+    "rule_pair_sha256": "98e3b97363882dacc0f5bbaa8a51f8dec0602d529a452599959dccebe3efff2d",
+    "state_member": "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz",
+    "npz_sha256": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+    "x_sha256": "20e1a132bbcf0341e8281ad865f7c83046b77aeb3dbdb58442aa1cb6bfe2e25e",
+    "K": 65,
+    "order": 5,
+    "h_mm": 0.014742302733978568,
+    "C_mm": 8.364759635903773
+  },
+  "stages": {
+    "G3": {
+      "field": "G3/states/34a9ffa0917be8529aa70c6ac57be97306b93afcaac8fae9e50da73bc2c4d904.npz",
+      "npz_sha256": "34a9ffa0917be8529aa70c6ac57be97306b93afcaac8fae9e50da73bc2c4d904",
+      "index": "G3/states/blocks/full_section/index.json",
+      "index_sha256": "b89b1e90d55ed003f9743a3c926e4ad458a9723504a63270125427b68e1a9db1",
+      "progress_sha256": "c4d50f1a3f0075199bf27a731ae36c1e7bfad52b7175e07d12c64028275683a3"
+    },
+    "G5": {
+      "field": "G5/states/8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc.npz",
+      "npz_sha256": "8f68e8cab13a9063308f0da0aab6e43c90a7448d1907cb548fb2f2788e984ccc",
+      "index": "G5/states/blocks/full_section/index.json",
+      "index_sha256": "a53eaab5bd8919a8be0b946a8d1b171b4e00123aabe4238a49eb32b684e0d19d",
+      "progress_sha256": "b74c34a49aefd62169f536f937ed6a9cb44c8a4743cc67ff7fc1ea0029aa8e56"
+    }
+  },
+  "additional_source": {
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_angular_M9_reference_border_4f20805d.py": "9fb83097542959a153ac8daf192e8788701b0f4e6eba10c4ca2137126869f6d9",
+    "scripts/fold_actual_K49_to_K65_source_4f20805d.py": "50ffcaaca22d2dbc04891aa8422aa753080d59ff86ab52fe8c516e984ee04cd6",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_source_portable_G5_4f20805d.py": "b8675f7cff781a3190704daa08187c4bec274fa2216a9de6cdf6165231150461",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "875a742f199b87a8911ffcbfb8bd353db839631ed3aeb747c3626ec35480570c"
+  },
+  "scope": "Original 90 degree material section, fixed K65 and markers. Look for the fold in the enlarged M7 space on both signed source quadratures. Use the archived M5 physical derivative block only at the identical x and h and with bit-identical source q and weights. Symmetric positive fixed-section tests and nondegeneracy are part of each solve; upper and lower M7 sides require separate physical points. Compare the critical thicknesses directly on the angular axis."
+}

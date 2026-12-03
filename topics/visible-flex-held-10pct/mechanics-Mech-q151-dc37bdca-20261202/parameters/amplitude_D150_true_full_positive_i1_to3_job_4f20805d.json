@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "D150-L2-actual-amplitude-five-angles-i1-to3",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+        "--plan-sha",
+        "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

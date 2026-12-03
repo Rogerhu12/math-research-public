@@ -1,0 +1,81 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "216c415c0cb7a53bc66c9fe11eee403066a596f7eea8ae924a42de4aa4b8f9a5",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/D150-h060-actual-zero-well-L2-source/15730624534/d2c9ea9f0fb9df29a12e3b70018326c9ababf0503d4c12f0dc8ec2bf5c4918e1",
+    "manifest_sha256": "df130f2fee277b91d362b79a10318923cf64d0842b86e47e1a1e6bed236709f7",
+    "identity": "e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203",
+    "documents": {
+      "source.json": "e5b1da12423d63e449ba49272116771c48d780035183dcd1ad27e73064e731b2",
+      "natural_metric.json": "1be6777d3f50ba005b550dcdd9b341e13e9df9a1c1f00e573851ed65cbf20516",
+      "reference_matrices/e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203/index.json": "d79d86573b9851fc2274f15fbf8e9cf873aa545245b471db3968d6157e7f38bf"
+    }
+  },
+  "case_labels": [
+    "D150_h060"
+  ],
+  "indices": [
+    1,
+    2,
+    3
+  ],
+  "degrees": [
+    0,
+    30,
+    45,
+    60,
+    90
+  ],
+  "incoming": {
+    "D150_h060-a30-i00": {
+      "producer": "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "document": "points/D150_h060-a30-i00/point_result.json",
+      "document_sha256": "b5f46afff70c79bf99f477083fed4610c31135ba84cf3821c9ddffa5de08e56c",
+      "field": {
+        "member": "points/D150_h060-a30-i00/states/41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793.npz",
+        "x_sha256": "41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793",
+        "npz_sha256": "6951695b4e9eb21944619410f7fddc5d5776d64abf070b30377a5b2006e7a7dd",
+        "iteration": 35
+      }
+    },
+    "D150_h060-a45-i00": {
+      "producer": "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "document": "points/D150_h060-a45-i00/point_result.json",
+      "document_sha256": "e0d18deebba90d951d8bd61acb8febcb2dc5a3396374a58f8b97c8c83bd55c63",
+      "field": {
+        "member": "points/D150_h060-a45-i00/states/ff9efea8f9973c3cbec9fd2533e9da979217ce4d2aa6d70d748ba5d83f132cf6.npz",
+        "x_sha256": "ff9efea8f9973c3cbec9fd2533e9da979217ce4d2aa6d70d748ba5d83f132cf6",
+        "npz_sha256": "6842dd2ea8cc6943b5ea068be01ce27aea6351621b597f3957855fece7356f2c",
+        "iteration": 44
+      }
+    },
+    "D150_h060-a60-i00": {
+      "producer": "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "document": "points/D150_h060-a60-i00/point_result.json",
+      "document_sha256": "3f2906e681acc6ce2a3cc8f801c800aadd62519caec0cd6f3d83c9350d740c9e",
+      "field": {
+        "member": "points/D150_h060-a60-i00/states/657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024.npz",
+        "x_sha256": "657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024",
+        "npz_sha256": "25304753fcafd5a090869d0e3d5a1e4336913cf63eae3eeb4047261720670266",
+        "iteration": 49
+      }
+    },
+    "D150_h060-a90-i00": {
+      "producer": "47136847566/1/D150-L2-actual-fixed-full-a30-45-60-90/15747771504/0b49abe846fee6b32bf842a99cb10b2ec8220b366c28787fd4ebaece46febeaf",
+      "manifest_sha256": "035782fa177c5c61b51de581a79b2d1240ac8328ef3af93274aa8e215b48af73",
+      "document": "points/D150_h060-a90-i00/point_result.json",
+      "document_sha256": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+      "field": {
+        "member": "points/D150_h060-a90-i00/states/a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df.npz",
+        "x_sha256": "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+        "npz_sha256": "5ce40ec6082a44f3ca68ca0806d4a18f25933b07e5b23ebddff17110448cbd63",
+        "iteration": 57
+      }
+    }
+  },
+  "scope": "Continue the D150/.6 body on its five original positive-amplitude paths, indices 1 through 3 of 24. At index 0 use the four signed source equilibria or the analytic undeformed A. For every subsequent step the actual previous state must satisfy G3/G5 on the same material section. Report the source-rule observables and each physical face separately. This stage does not assess adjacent displacement spaces or stability."
+}

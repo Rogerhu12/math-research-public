@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H150-four-L2-actual-amplitude-five-angles-i1-to2",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+        "--plan-sha",
+        "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

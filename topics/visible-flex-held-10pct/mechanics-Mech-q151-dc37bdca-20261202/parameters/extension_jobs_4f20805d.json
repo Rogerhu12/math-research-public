@@ -1,40 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Advance only still-unresolved physical axes: outgoing30 full-shell M16-to-M20, actual soft-finger H080 K12-to-K16, actual M7-to-M9 membrane peaks, five actual fixed-amplitude zero-end junctions, actual natural-forward phase15-to30 history, and H010 fixed-F1.875 K49-to57. Accepted parents, peaks, fixed reference submatrices, and source controls are reused.",
+  "purpose": "Prioritize each thin-shell actual hand-force/surface peak, classify the signed M7 free-shell states with complete deformed source tangents using the archived natural metric, continue genuine fixed-amplitude paths from other thickness/size full endpoints, and independently test the actual 90-degree same64-ring K65 fold in M7 without reopening the accepted meridian hc axis.",
   "source_parameters": [
-    "parameters/contact_F15_30deg_K24_M16_M20_4f20805d.json",
-    "parameters/contact_H080_compliant_K12_K16_at_270_4f20805d.json",
-    "parameters/amplitude_H060_actual_three_anchors_M7_to_M9_4f20805d.json",
-    "parameters/amplitude_H060_five_actual_i23_to_zero_4f20805d.json",
-    "parameters/amplitude_H060_original_A15_forward_to30_4f20805d.json",
-    "parameters/amplitude_H010_phase5_actual_F1p875_K49_to_K57_4f20805d.json"
+    "parameters/contact_H020_fixed_free_source_force_surface_4f20805d.json",
+    "parameters/contact_H040_fixed_free_source_force_surface_4f20805d.json",
+    "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+    "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+    "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
+    "parameters/fold_actual_K65_M5_to_M7_original64_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-outgoing30-K24-M16-to-M20",
-      "script": "contact_F15_K24_M20_from_signed_M16_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--parent-plan",
-        "{task}/parameters/contact_F15_30deg_K24_M16_M20_4f20805d.json",
-        "--parent-plan-sha256",
-        "518422209db950e436cf50e0d8f799ffc0e899c5642081fe87c8a5df2c98d630",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "contact-H080-compliant-free-270-K12-to-K16",
-      "script": "contact_H080_compliant_source_K12_K16_4f20805d.py",
+      "name": "contact-H020-fixed-free-90-force-and-surface-source",
+      "script": "contact_thin_fixed_peak_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -43,9 +21,9 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H080_compliant_K12_K16_at_270_4f20805d.json",
+        "{task}/parameters/contact_H020_fixed_free_source_force_surface_4f20805d.json",
         "--plan-sha256",
-        "e44bd9869282ce8108b312d9e0a60e4b8255a16f7558de301e5c3f443b42d99e",
+        "1287075b57787844ab41c2dcfdabb26a306a3c8cea51e03c34147f987976a288",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -55,6 +33,8 @@
       ]
     },
     {
+      "name": "contact-H040-fixed-free-75-force-and-surface-source",
+      "script": "contact_thin_fixed_peak_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -63,31 +43,49 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_three_anchors_M7_to_M9_4f20805d.json",
-        "--plan-sha",
-        "32ea21af06060052df909a7709b8373a72940fbafe67f589102503038f9ee3b3",
+        "{task}/parameters/contact_H040_fixed_free_source_force_surface_4f20805d.json",
+        "--plan-sha256",
+        "370d0320916833dbfa18100bfdedc745998441b651258f7746e6d0e0f41bfa3c",
         "--minutes",
         "270",
-        "--max-steps",
-        "65"
-      ],
-      "name": "H060-three-actual-M7-anchors-to-M9-membrane-peak",
-      "script": "amplitude_actual_angular_M9_three_anchors_4f20805d.py"
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
     },
     {
-      "name": "H060-five-real-i23-path-ends-to-accepted-zero-section",
-      "script": "amplitude_H060_five_actual_i23_to_zero_4f20805d.py",
+      "name": "H060-actual-M7-three-complete-deformed-source-sections",
+      "script": "amplitude_actual_M7_deformed_sections_4f20805d.py",
       "args": [
-        "--plan",
-        "parameters/amplitude_H060_five_actual_i23_to_zero_4f20805d.json",
-        "--plan-sha",
-        "3ea3a48f2216d4b8e4a55483dc4c08d5d9773009f90552c57f9c5715120a520a",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+        "--plan-sha",
+        "15197c8a8f0fa9f18d83ceaa0f61ad069eb63595cb3a82be4a7bf043bcb3cc87",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "D150-L2-actual-amplitude-five-angles-i1-to3",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+        "--plan-sha",
+        "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
         "--minutes",
         "270",
         "--max-steps",
@@ -95,6 +93,8 @@
       ]
     },
     {
+      "name": "H150-four-L2-actual-amplitude-five-angles-i1-to2",
+      "script": "amplitude_stepwise_positive_fixed_curves_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -103,18 +103,18 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_original_A15_forward_to30_4f20805d.json",
+        "parameters/amplitude_H150_four_thickness_true_full_positive_i1_to2_4f20805d.json",
         "--plan-sha",
-        "86f1ed54a5fe102a50b6a34c579a63847ea3b11911563892aaa9294c7cec325c",
+        "9ef30574a80f46887992dee873a89b906712713e5169696033799cff7da16aab",
         "--minutes",
-        "265",
+        "270",
         "--max-steps",
         "65"
-      ],
-      "name": "H060-L2-real-A15-forward-to-20-25-30",
-      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py"
+      ]
     },
     {
+      "name": "fold-source-a90-actual-K65-M5-to-M7-G3-G5",
+      "script": "fold_K65_source_M5_to_M7_center_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -122,17 +122,13 @@
         "{grid}",
         "--out",
         "{out}",
-        "--plan",
-        "parameters/amplitude_H010_phase5_actual_F1p875_K49_to_K57_4f20805d.json",
-        "--plan-sha",
-        "9e2ec14c8d286f0f6a22adc01c222df79b5c51ef2cabee789c2ab8f34229cc56",
+        "--request",
+        "parameters/fold_actual_K65_M5_to_M7_original64_4f20805d.json",
+        "--request-sha",
+        "d6275828a4acf569a17c1f1b1b02b75d82f839de0abf1cf92c50b7497f1fcd77",
         "--minutes",
-        "275",
-        "--max-steps",
-        "65"
-      ],
-      "name": "H010-phase5-true-K49-to-K57-fixed-F1p875",
-      "script": "amplitude_actual_F1p875_registered_K49_to_K57_4f20805d.py"
+        "278"
+      ]
     }
   ]
 }

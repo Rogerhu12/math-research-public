@@ -1,0 +1,43 @@
+{
+  "zeroends": {
+    "path": "results/runs/47151843517/extension-1-H060-five-real-i23-path-ends-to-accepted-zero-section",
+    "run": "47151843517",
+    "job": 144415217871,
+    "case": "H060-five-real-i23-path-ends-to-accepted-zero-section",
+    "artifact": 15750466495,
+    "archive_bytes": 454193,
+    "archive_sha256": "fb8695883a9d02e72dced772c1c5a7e9858984cc6d1e7a192c1bb47450073b49",
+    "manifest_sha256": "b6540874b25ce1ecd474850fb7783bd4a337e43783cf9261543ca51ff77bfc36",
+    "report": "five_zero_connections.json",
+    "report_sha256": "11e432fb41d4b802b9c91bfedb26861d2885edca26c5fb76acdd957ec2d3e62f"
+  },
+  "r135": {
+    "path": "results/runs/47149935428/extension-1-H060-true-L2-phase-release-135-forward-to-180",
+    "run": "47149935428",
+    "job": 144408446689,
+    "case": "H060-true-L2-phase-release-135-forward-to-180",
+    "artifact": 15751400796,
+    "archive_bytes": 1189614,
+    "archive_sha256": "031dcaf105e9b9c7d5c86745b8d4b3dd2856b6fc53c3cca77b5ecc5883be66b0",
+    "manifest_sha256": "aad75bdb6b34932f696229b6f27a15eca9edfd51f4281778a9fe4edce2da76d8",
+    "report": "phase_summary.json",
+    "report_sha256": "3760478cf3939198098905225f9faa9e8bb793aa4b1467d9a84d32863d982492"
+  },
+  "a60": {
+    "path": "results/runs/47141520823/extension-1-fold-source-a60-original-48ring-K49-to-K65-G3-G5",
+    "run": "47141520823",
+    "job": 144378122619,
+    "case": "fold-source-a60-original-48ring-K49-to-K65-G3-G5",
+    "artifact": 15749463697,
+    "archive_bytes": 140355598,
+    "archive_sha256": "6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+    "manifest_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+    "report": "rule_pair.json",
+    "report_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9"
+  },
+  "output_names": [
+    "free_shell_fold_a60_original48_actual_K65_received_4f20805d.json",
+    "free_shell_H060_L2_true_phase135_forward_to180_received_4f20805d.json",
+    "free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json"
+  ]
+}
