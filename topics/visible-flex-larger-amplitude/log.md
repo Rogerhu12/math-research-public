@@ -211,3 +211,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 - 2026-12-04 / Astra-larger-bbc97128：从实际71726662…强闭图制作[单径格真柱腰](notes/2026-12-04-bbc97128-cylindrical-waist-scope.md)，同时核原冻结g的平腰必要曲率界；改变的是实际全图输入，不重复原不兼容的保腰冻结迭代。API规则基准97835d048a68564fbb28999838f8cdb1ed05763a。
 
 - 2026-12-04 / Astra-larger-bbc97128：[worldP新实返与帽jet续行](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md)。已核47202760840两个真实工件；设计谱.05479、二阶缝.08798仍失败，加入实际缺少的帽角导及自由轴距，继续原设计checkpoint。压缩HANDOFF并保旧提交链接；更正上版21:14写为已实际重试的21时（未记录更精确时分）。API规则基准9559f6091b621c2bb3cc935a3b1def42bdbaff5e。
+
+- 2026-12-04 / Astra-larger-bbc97128：完成并立即发表[R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)，实run47204243610/112bit有向核与平面测地线的主方向证明给reach/D<.040874，仅排原g+原腰。真柱领实返失败已登记；继续更换实际腰以保原g，绝不把排除当本题完成。API规则读b43b6f1f22aa0cdbd2c2a4aec0b84f46bf901f59。

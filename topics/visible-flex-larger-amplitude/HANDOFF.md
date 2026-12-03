@@ -37,3 +37,5 @@ signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世�
 [本次回执与接续](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md)：只从实际design solved.npz（artifact15771054765，SHA65115f64a3180a9f7a72f26641b1f21fa9eedceec2737dbd703382127ca8a541）同J30/K14续行，加入末帽H¹角jet及自由真轴距p，精确p链和硬幅/period链均独核。打印分组成本、实际六jet、K0/平腰κ。保原权，数据只留工件；fixed旧g平台不重复。
 
 所有Dsample是下界、pair半径是reach上界；支撑/κ样本不是全域证。唯一总缺口仍为真正完整闭族的全部20%/10%及同g整域精化；按实际输出更换输入继续，不以本H收尾。
+
+[R1305严格排除](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)已登记：真实Arb+完整局部证明，不复做同一原g/原平面腰的厚度搜索。下一固定g输入改用有曲率余量的新真实腰，实际全肩与真帽继续。API规则基准b43b6f1f22aa0cdbd2c2a4aec0b84f46bf901f59，两README无变化。

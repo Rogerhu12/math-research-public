@@ -69,3 +69,7 @@ wholeP第一次的实际world坏峰已用独立signed transport重现，整Jac�
 ## 2026-12-04：世界目标的实际下降与二阶帽缝
 
 [47202760840实返](notes/2026-12-04-bbc97128-world-cap-jet-continuation.md) fixed/design实际Gram .08830/.05479，真二阶帽缝 .07795/.08798；设计还在下降，但未闭且厚度未过。从真实design checkpoint续行同空间，加入末frame的角H¹行并开放真实极盘轴距p，全部Jac链与独立develop检查保留。MA读数不再替代world读数。
+
+## 2026-12-04：R1305 给出真实输入必须变化的原因
+
+[R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)确证原固定g加原平面测地腰的reach/D<.040874。不能保此两者只提高采样/阶数；本次选择移动腰的几何形状而继续保同一个参考g。新腰的实际曲率、真实角周长和Gauss二jet必须逐项付清；全域闭合和固定g下降仍待实际返回。
