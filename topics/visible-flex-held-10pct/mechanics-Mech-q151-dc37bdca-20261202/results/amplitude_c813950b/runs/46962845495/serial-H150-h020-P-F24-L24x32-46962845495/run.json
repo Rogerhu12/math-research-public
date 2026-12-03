@@ -2,25 +2,48 @@
   "run_id": "46962845495",
   "source_commit": "8cd403cb93e90a33e373dee4123678e6165e552a",
   "label": "serial-H150-h020-P-F24-L24x32-46962845495",
-  "stage": "progress",
-  "at_utc": "2026-12-03T03:28:33.648194+00:00",
-  "status": "running",
+  "stage": "finish",
+  "at_utc": "2026-12-03T03:30:06.103369+00:00",
+  "status": "read each numerical receipt; no automatic acceptance",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_checkpoint.json": "8ce3410cafa2e0b6ea37e100215b962493629a1e182e2ebf3ecf58d02fb83101",
-    "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_forward.json": "b4a2305bd789eea75ed86e39ace81bd9b8e6b0b6d7d2e85692c233034ef61d2c",
-    "progress.json": "84e316d53b7f8859d2712ae6d63bb3ecd8400566bae5a2d1af794d26d0319eff",
+    "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_checkpoint.json": "0811275e13aef8a85a42110d9bc363e413d893031708e2f18674cf312443a664",
+    "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_forward.json": "dc2f77567182e3b17834712a89c3fd05b0f0d8b5421ae60f8d4a98d372fa75b8",
+    "progress.json": "bcd7f500136fa0a4028e396e526437df5ab30a8d29b03fad8cc1d05fb757ff1f",
     "serial_native_accepted_small.json": "e6fd6119ebb30e06cb51a9441945843cd262992b13fdcab60dbefb0e7bc29150",
     "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0000_forward_a0.0000000000.npy": "8bd66d1ce21cfc7fab1dbe436f5fe3df4a5fe38effffaca63271397727346a95",
     "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0001_forward_a7.5000000000.npy": "f3bd2c140ce678b0b45b88412b1fa159b3fce4dafb4aede6df5a05276ce00b62",
     "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0002_forward_a15.0000000000.npy": "e72e28fbeb657b90a09490c3581325d321aa58992cef69c04468cdb46af5726b",
     "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0003_forward_a18.7500000000.npy": "4d9f23fcc5ed38e585054df761a29dbc5e26628249d10d4f72e4db42e9534352",
-    "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0004_forward_a22.5000000000.npy": "d4ce7ce086a5b976aeb439ccd054c06708fb63708494ac2214753bf531cdf923"
+    "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0004_forward_a22.5000000000.npy": "d4ce7ce086a5b976aeb439ccd054c06708fb63708494ac2214753bf531cdf923",
+    "states/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_0005_forward_a24.3750000000.npy": "8d9092aa74331659ce6559bbbe8f2d5a13afa48e5bfdb7e20e36369321b34a47",
+    "segment.json": "9efb6a7502574948162ef5e017e8d4351a43fce6b5a50003536beaba3e35df14",
+    "post_seal/serial_native_accepted_small.json": "8cc1f465a963df8e51b1c4cedf5e080bb61b1593523571dd17b448f56dca303e"
   },
   "copied_small_files": [
     "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_checkpoint.json",
     "H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_forward.json",
     "progress.json",
-    "serial_native_accepted_small.json"
-  ]
+    "serial_native_accepted_small.json",
+    "segment.json",
+    "post_seal/serial_native_accepted_small.json"
+  ],
+  "serial_sealed_segment": {
+    "status": "sealed_bundle_verified_and_read_only",
+    "segment_schema": 1,
+    "segment_sha256": "9efb6a7502574948162ef5e017e8d4351a43fce6b5a50003536beaba3e35df14",
+    "numerical_source": "f92840498a5bd4726cc983abe683612c1039e204",
+    "fingerprint": "6e163ce82b4572602d3022f6b7398132a02be2f53a56a042e012104665affd97",
+    "accepted_entries": 6,
+    "sealed_members_verified": 19,
+    "scalar_reader_sha256": "2d5e1ad16e7cd4cf2a86514bf06ea4d7ec2e3d9788f696e66883ddde59c61cda",
+    "derived_files_sha256": {
+      "post_seal/serial_native_accepted_small.json": "8cc1f465a963df8e51b1c4cedf5e080bb61b1593523571dd17b448f56dca303e"
+    },
+    "source_files_sha256": {
+      "out/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_checkpoint.json": "0811275e13aef8a85a42110d9bc363e413d893031708e2f18674cf312443a664",
+      "out/H150-h020_P-F24-L24x32_serial_s7.5_6e163ce82b45_forward.json": "dc2f77567182e3b17834712a89c3fd05b0f0d8b5421ae60f8d4a98d372fa75b8"
+    },
+    "note": "Original sealed out tables remain unchanged; final derived views are in post_seal."
+  }
 }
