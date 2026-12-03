@@ -1,0 +1,46 @@
+{
+  "contract": "0e1724555dce1f302acdcec1b8391a4828142d9610dd6d008bf57766cffda37d",
+  "iteration": 5,
+  "total_J": 0.15986983062319537,
+  "projected_inf": 2.1740578952226565e-07,
+  "state_name": "K33_step005.npz",
+  "checkpoint_sha256": "76f7de1043b7cbd6d06e56116479d89d0b7087801fac432b90473555a4469b7a",
+  "x_sha256": "8de1c937bbd46f2353ef737b1e571de494b27687feb805cb8d1702da171560ec",
+  "history": [
+    {
+      "i": 0,
+      "projected_inf": 0.5174828997293608,
+      "total_J": 0.16146000829614585,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 1,
+      "projected_inf": 0.044087645865301964,
+      "total_J": 0.15987188467488037,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 2,
+      "projected_inf": 0.0026865384920119035,
+      "total_J": 0.15986984822679243,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 3,
+      "projected_inf": 0.00015280709062381892,
+      "total_J": 0.15986983065634705,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 4,
+      "projected_inf": 6.805427562704778e-06,
+      "total_J": 0.15986983062329618,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 5,
+      "projected_inf": 2.1740578952226565e-07,
+      "total_J": 0.15986983062319537
+    }
+  ]
+}
