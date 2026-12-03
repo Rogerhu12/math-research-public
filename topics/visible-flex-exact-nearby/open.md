@@ -5,7 +5,7 @@
 
 ## 当前直接存在路线
 
-[R347](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md) 已将R276/R282的同一真实正侧连到整负核心与实际周期腰，取消R345斜率数值门；原整线性逆并不是这项真半面存在的前提。R349已给非平真腰的实际径向metric下降；接着证明受控C2代价的收敛或适当紧类达到 $m=-a(0)$，或完全配对两张不同真半面，之后仍需同一闭面的握持/可见/厚度移交。R346独立真极盘已有固定肩宽与全半面法球余量，其全部高模闭腰和宏幅仍待。下列旧路线、成功记录、条件和未付接口继续保留；已完成的新范围以当前HANDOFF/GAPS及各证明为准。
+[R347](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md) 已把原宏幅候选的真实正侧连到整负周期腰；R349给非平真腰实际径向metric下降，仍须付受控C2收敛/紧极小与几何移交。[R351](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md) 则已在独立固定小非零q对象消尽整个奇接缝，得到真闭C2精确共同metric族、固定H、全时reach≥.143且D<4.7、含反射δE>0；对这个对象只剩有效held≥.05D。正在把全函数控制用于宏幅构造。各路线对象不可混用；旧条件/成功/未付接口完整保留，当前范围见HANDOFF/GAPS。
 
 ## 1. 总验收与同一个对象
 

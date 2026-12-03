@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–350。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–351。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -32,3 +32,9 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R349](results/R349-actual-radial-metric-descent-at-every-nonplanar-periodic-waist.md) 为每个R347非平真腰给出了保持正侧和根不动的实际径向metric下降。材料角中 $q=1/c<0,U=h/c$，腰均值伴随的首两个观测jet为 $E_0=2d\langle Uq_\theta\rangle$、$E_1=2e\langle Uq_\theta\rangle+4d\langle qU_\theta^2\rangle$；$d=a^{\prime\prime}(0)>0$。若前者为零，后者对非平腰严格负。尚待控制状态相关支撑宽度、累计C2费用、非退化极限及同一闭面几何；此方向扩大了R347固定metric类，不能直接宣布其已有极小值为平腰。
 
 [R350](results/R350-thick-exact-polar-disks-with-simultaneous-second-and-fourth-height-cancellation.md) 给出F2=F4=0的厚精确极盘，完整余高度为O(q³)于C2，半盘D<3R、曲率<5/R、双侧法球.14R。有限幂环和参考缩放先固定，再取足够小的非零q；全模闭腰和宏幅仍未解决，不得以q随截断趋零的序列替代本题。
+
+## 当前已闭合的新对象与唯一剩余数值门
+
+[R351](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md) 用最终舍去正锥的完整函数源，先获得全部实际入射频率和径向二模控制的逆，再经两端无源椭圆领圈把真Hu分支的低阶tame连续性提升为固定Sobolev空间中的全算子范连续性。归一化接缝 $(v-T_\alpha(\mathfrak u))/q$ 在同一范数中收缩，$q$ 固定非零，全部高模及独立标量实际消失；真周期极盘与平腰肩缝合并反射成为闭嵌入。安装四个主曲率峰6.2、6.3、6.4、6.5的固定微标后，最终同一族有 $D<4.7$、固定有内点闭握区直径 $>1.5$、全时reach $\ge .143>.03D$、含反射 $\delta_E>0$。其未配准像集位移已证明严格正，但尚无 $.05D$ 下界。
+
+对这一新对象，**全函数闭腰、完整闭嵌入、精确共同metric、固定握区、厚度和严格非同余已不再是缺口**；只剩在同一对象取得有效宏幅，或把全接合方法用到已有宏幅对象。旧R346/R348/R350段记录各自单篇结果当时的范围；它们的闭合任务现由R351完成。原flat17/R347及bf5e另支的义务仍按上文各自保留，不能把R351的小参数与其宏幅混成一个解。

@@ -602,3 +602,5 @@
 - [R349. 每个非平周期腰都有真实径向度量下降](results/R349-actual-radial-metric-descent-at-every-nonplanar-periodic-waist.md)：严格负区紧支变形a(s)、保持全正侧/根/周期，特殊伴随首二腰jet排除非平腰对全部控制驻定；实际小步使λ和m下降。独立三阶符号核差均0；全程收敛、受控C2代价与闭面几何仍待。
 
 - [R350. 厚精确极盘上的二/四真实高度同时消除](results/R350-thick-exact-polar-disks-with-simultaneous-second-and-fourth-height-cancellation.md)：完整二阶Gram与幂环二择给有限参数真零盒，固定.4R肩保符号；F2=F4=0、余高模O(q³)于C2，全半盘D<3R、|κ|<5/R、法球.14R。尚无全模闭合或宏幅。
+
+- [R351. 舍弃侧函数源与完整非线性平腰闭合](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md)：源只在最终舍去正锥，真极盘的全部奇接缝以同一有限Sobolev范数收缩到零；固定非零q得到真闭C2球和精确共同metric族。四固定峰6.2–6.5后D<4.7、Hdiam>1.5、全时reach≥.143、含反射δE>0；held仅严格正，.05门仍待。
