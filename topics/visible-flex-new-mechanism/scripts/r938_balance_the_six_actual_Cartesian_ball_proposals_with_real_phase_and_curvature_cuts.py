@@ -175,12 +175,14 @@ def chord(i,j,cloudinfo,J):
         return q@(dn if normal else j[0])
     der=row(j,pv,False)-row(i,pv,False)+row(i,2*np.sign(cos)*delta/sq,True)
     return v,der
+def trust_fields(delta,d):
+    p=d['p'][:,None,None];dp=d['native_dp'][:,None,None];den=np.maximum(p,.12)
+    return [delta[0],delta[1],delta[2]/den,delta[3],(delta[4]-(dp/den)*delta[2])/den,
+            (delta[5]+p*dp*delta[1])/den**2]
+TRUST_LIMITS=(.060,.20,.20,1.25,.75,1.25)
 def trust_rows(b,delta,d):
-    """Finite candidates for exact linear inequalities on a Cartesian update."""
-    p=d['p'][:,None,None];tt=d['t'];dp=d['native_dp'][:,None,None];den=np.maximum(p,.12)
-    cov=[delta[0],delta[1],delta[2]/den,delta[3],(delta[4]-(dp/den)*delta[2])/den,
-         (delta[5]+p*dp*delta[1])/den**2]
-    lim=(.060,.20,.20,1.25,.75,1.25);tags=[]
+    """Finite candidates for linear inequalities on a Cartesian update."""
+    cov=trust_fields(delta,d);lim=TRUST_LIMITS;tags=[]
     for slot,(v,mx) in enumerate(zip(cov,lim,strict=True)):
         z=NORM(v);take=np.unique(np.r_[np.argpartition(z.ravel(),-18)[-18:],
                   np.arange(len(z))[::13]*z.shape[1]+z[::13].argmax(axis=1)])
@@ -219,6 +221,14 @@ def active(tags,P,d,pre,base,b,c,H,vr,r,ball,cache,scl):
         if cat=='curvature':emit(cat,r*val-1,r*der,rd)
         elif cat=='support':emit(cat,val+r*rd,der[0]+r*der[1],rd)
         else:emit(cat,val,der,rd)
+    # The protected physical sites remain fixed as the proposed radius moves.
+    # Separate the worst affine profile at the two ends and the current
+    # radius. Each nonlinear trial evaluates every available native site.
+    for probe in (RLOW,r,RHIGH):
+        violation=probe*pre['nh2']-pre['support0']
+        i,j=np.unravel_index(violation.argmax(),violation.shape)
+        emit('support',r*pre['nh2'][i,j]-pre['support0'][i,j],0.,pre['nh2'][i,j])
+    emit('curvature',r*pre['sampled_k']-1,0.,pre['sampled_k'])
     bu,brows=cache['br']
     for ub,der in brows:
         q=der@H
@@ -260,6 +270,12 @@ def assess(d,b,c,pre,base,r):
     v,P=prev.evaluate(d,b,c,pre,base,True)
     N=P['N'];X=P['X'];h=DOT(X[...,:2],N[...,:2])-r*DOT(N[...,:2],N[...,:2]);v['signed_support_min']=float(h.min())
     i,j=np.unravel_index(h.argmin(),h.shape);v['support_at']=[float(d['t'][i]),float(d['u'][j])]
+    v['free_support_min']=v['signed_support_min']
+    ph=pre['support0']-r*pre['nh2'];ip,jp=np.unravel_index(ph.argmin(),ph.shape)
+    v['protected_support_at_r']=float(ph[ip,jp]);v['protected_support_at']=[float(pre['t'][ip]),float(pre['u'][jp])]
+    if v['protected_support_at_r']<v['free_support_min']:
+        v['signed_support_min']=v['protected_support_at_r'];v['support_at']=v['protected_support_at']
+    v['protected_focal_at_r']=r*pre['sampled_k']
     v['r_used']=r;v['focal_with_r']=r*v['k'];v['chord_with_r']=r/v['normal_ball_radius']
     return v,P
 
@@ -329,12 +345,16 @@ def main():
                 if x is None:break
                 delta=H@x;row['plan']=old.save_npz(out/f'paid-radius-balanced-plan-{stage}-{split}.npz',start=c,step=delta,radius=r,dr=dr,
                                                     reduced_step=x,paid_source=np.array(z['state']['sha256']))
+                unit_max=np.array([NORM(w).max() for w in trust_fields(b.calc(delta),d)])
+                row['working_grid_true_max_six_derivative_update']=unit_max.tolist()
                 save();extra=[];nonlinearOK=False
                 for f in cfg['settings']['fractions']:
                     try:
                         cc=c+f*delta;rr=r+f*dr;v1,Q=assess(d,b,cc,pre,base,rr);bb=ball.read(cc,384)['free_radius_upper_formula']
                         sc,raw=actual_score(v1,bb,rr,scl);small=prev.compact(v1)
-                        item=dict(f=f,score=sc,r=rr,free_radius_upper_formula=bb,actual_excess=raw.tolist(),**small)
+                        item=dict(f=f,score=sc,r=rr,free_radius_upper_formula=bb,actual_excess=raw.tolist(),**small,
+                                  protected_support_at_r=v1['protected_support_at_r'],free_support_min=v1['free_support_min'],
+                                  protected_focal_at_r=v1['protected_focal_at_r'],finite_update_over_trust=(f*unit_max/TRUST_LIMITS).tolist())
                         ok=not v1['duplicate'] and v1['pole'][2]>rr and bb<=max(b0,5*RHIGH)+.00012
                         if ok and sc<best[0]-5e-6:best=(sc,delta.copy(),dr,f,item)
                         if fallback is None or sc<fallback[0]:fallback=(sc,cc.copy(),rr)
