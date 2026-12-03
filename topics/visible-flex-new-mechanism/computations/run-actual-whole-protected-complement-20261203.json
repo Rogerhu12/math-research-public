@@ -1,0 +1,128 @@
+{
+  "identity": "One genuine protected complement with both shoulders and the passed exterior",
+  "source_script": "scripts/torsion_helix_true_whole_protected_complement_from_restored_mesh.py",
+  "source_git_blob": "9baaed5b2987d177f8c05f8aa3884c3334476f24",
+  "dependency_blobs": {
+    "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
+    "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
+    "scripts/torsion_full_torus_periodic_fit.py": "ed895b5293a8f6656d1730a497e3718d5a38a685",
+    "scripts/torsion_guarded_racetrack_torus.py": "299acbb23e1d04b8bd19907b22209572aa857c45",
+    "scripts/torsion_helix_certified_closed_frenet_ribbon.py": "5a91c02210e09cc19ccdb6b12eab5cbdef540684",
+    "scripts/torsion_helix_rolling_center_whole_bvp.py": "68e5ae99f0d8f50ecc9483f07ee15b7181a15ee2",
+    "scripts/torsion_helix_skin_active_orbit_bundle.py": "b9d017cc243c9007806a81fcbfc74a16d27af259",
+    "scripts/torsion_helix_skin_actual_state.py": "5a6755c408d9156d1eb6f874c39a5d13a39e3fee",
+    "scripts/torsion_helix_skin_exact_finite_certificate.py": "601d59ae38c127af74b42856d61521f16330983e",
+    "scripts/torsion_helix_skin_hull_dual_cut.py": "23ed8e7be166f1af48273fdd4ff4effb17f62a9f",
+    "scripts/torsion_helix_true_band_minimax.py": "c1fb76cbad599eec44c326f839d4cd22bfa38b72",
+    "scripts/torsion_helix_true_continuous_support.py": "1287d49be8256ab5d5d58a24f4762f3fb0bc18d6",
+    "scripts/torsion_helix_true_local_skin_graph.py": "948712890b8ee4aad899a80d86cb266887c47752",
+    "scripts/torsion_helix_whitney_constrained_center_repair.py": "d6daf24e7762258184f54b93e60e3eac29643c69",
+    "scripts/torsion_helix_whitney_global_skin.py": "deac58021217e49e67550fd69959184dbc1a7049",
+    "scripts/torsion_helix_whitney_weighted_lifts.py": "c3dc84099ef671fd04e2c26bbe304b1c114e4f35",
+    "scripts/torsion_hodge_material_flow.py": "57d58c460e5bef05e8957bcd69c88c3d61dcace7",
+    "scripts/torsion_long_rail_scalar_closure_scan.py": "ca435e6c44f0d6992424eb0f8fc99ff850f04eed",
+    "scripts/torsion_helix_entropic_graft_shoulders.py": "d961eae38ec6045721aa1213b37a42277bb904ea",
+    "scripts/torsion_helix_true_graft_directed_shoulder_curvature.py": "5e9268d04d85eaba3a64d3be90f32b3a1f4c4457",
+    "scripts/torsion_helix_actual_full_analytic_exterior_leaves.py": "edef28abacf8a9b6bc4bfd6d8f91deff039e150b",
+    "scripts/torsion_helix_near_minimum_acceleration_wide_shoulder.py": "937801ef37827af769e4bd28a66c8dc3250ae4d7",
+    "scripts/torsion_helix_whole_exterior_harmonic_variance_adjoint.py": "b4ca8c1952822d5f4b79b05abe9eaea39d71abc2",
+    "scripts/torsion_helix_resume_true_exterior_projection_full_site.py": "5aae9aab1e87f084f35c8c94c579e75afa5f47d2",
+    "scripts/torsion_helix_actual_rim_killing_jet.py": "7d38368005c4c9a4f345634f654a12b5308223ab",
+    "scripts/torsion_helix_actual_free_leaf_shoulders.py": "49fefe275384dc90ce4000b840c340ec0966469d"
+  },
+  "artifacts": {
+    "core": {
+      "run": 46918772533,
+      "job": 143594043439,
+      "artifact": 15626755746,
+      "bytes": 10073,
+      "sha256": "df180ac28abec2fac47bba5635792c28bd044fecb28fdeb531430b74a656c30d",
+      "summary_sha256": "58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad"
+    },
+    "support": {
+      "run": 46921962104,
+      "job": 143605769090,
+      "artifact": 15629370732,
+      "bytes": 1021880,
+      "sha256": "de1b481c83c5e0f7370ad8a4b6fcbf28b81b81152e0218b0228f554386b7722e",
+      "summary_sha256": "e7b1aaf2105f0bcdb2a03880d95921366310849f3ef70af6a398471a2d41628f"
+    },
+    "skin": {
+      "run": 46915610070,
+      "job": 143582609112,
+      "artifact": 15623464766,
+      "bytes": 90920,
+      "sha256": "7df64c2f30a6d72efe853d14c8cc63bc33c4321cd50d19ca75c79af02fff4cad",
+      "summary_sha256": "2e4e6348e122bb2f5c9622954c62d0d1bd42a93daaeb7ef24a475202b47a52c9"
+    },
+    "graft": {
+      "run": 46969789619,
+      "job": 143780865492,
+      "artifact": 15659068449,
+      "bytes": 38819,
+      "sha256": "524aed669a251c788f4857f5206d45deb81a9c24371264b58826f8cee8ee3b01",
+      "summary_sha256": "8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8"
+    },
+    "exterior": {
+      "run": 47016611888,
+      "job": 143947536688,
+      "artifact": 15677479500,
+      "bytes": 4876590,
+      "sha256": "bb1139efc34d81e871443712ac14d4047a6185eb7aedf782f1fcb48d5939d8f4",
+      "summary_sha256": "9fb308a2e4be7d4ed0436436b2a022b4c4ddb730d1d4a5fe350426db9ee8db57"
+    }
+  },
+  "saved_states": {
+    "core": {
+      "name": "true_hermite.npz",
+      "sha256": "2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8"
+    },
+    "support": {
+      "name": "true_generators.npz",
+      "sha256": "2d41d7d918d4fde56076d3cf0e2777ba607b1da60c10bd403883f9b371706732"
+    },
+    "skin": {
+      "name": "exact_finite.npz",
+      "sha256": "b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f"
+    },
+    "graft": {
+      "name": "corrected_entropy_regular_state.npz",
+      "sha256": "4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce"
+    },
+    "exterior": {
+      "name": "actual_analytic_exterior_mesh.npz",
+      "sha256": "def0f24b944ab0c0c66d021c85c50d6b5d4a901e29fb88d3fffee918031110c5"
+    }
+  },
+  "argv": [
+    "--parent",
+    "received/exterior.json",
+    "--mesh",
+    "received/exterior-states/actual_analytic_exterior_mesh.npz",
+    "--parent-sha",
+    "9fb308a2e4be7d4ed0436436b2a022b4c4ddb730d1d4a5fe350426db9ee8db57",
+    "--mesh-sha",
+    "def0f24b944ab0c0c66d021c85c50d6b5d4a901e29fb88d3fffee918031110c5",
+    "--core",
+    "received/core.json",
+    "--spec",
+    "received/core-states/true_hermite.npz",
+    "--cloud",
+    "received/support-states/true_generators.npz",
+    "--finite",
+    "received/skin-states/exact_finite.npz",
+    "--regular",
+    "received/graft-states/corrected_entropy_regular_state.npz",
+    "--graft",
+    "received/graft.json",
+    "--stations",
+    "192",
+    "--layers",
+    "12",
+    "--step",
+    ".00005",
+    "--output",
+    "result"
+  ],
+  "scope": "Retain the complete actual recovered exterior without projecting its native vertices again or solving the original exterior Dirichlet problem. Solve the new protected-rim to protected-rim complement and distinct changed finite shapes only after the actual stitching and orientation gates. New shoulder queries preserve the original entropy model and use full-site recovery."
+}
