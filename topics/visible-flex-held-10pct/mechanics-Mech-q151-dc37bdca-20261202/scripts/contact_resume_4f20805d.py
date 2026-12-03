@@ -368,6 +368,8 @@ def main():
                   audit['final']['saved_releases']==audit['final']['planned_release_count'],
                   'A successful wrapper did not finish all original states/readbacks')
             audit['readback'] = readbacks(out,child,audit['final'])
+            from contact_complete_small_4f20805d import summarize
+            audit['compact_completed_results']=summarize(out)
         save(audit_file,audit)
         return result.returncode
 
