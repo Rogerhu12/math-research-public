@@ -169,13 +169,13 @@ class Metric:
         et=gap*qt+c*pt;eu=gap*qu+c*pu;l=1-eta**2
         self.sphere=(et*et/l+l*pt*pt,et*eu/l+l*pt*pu,eu*eu/l+l*pu*pu)
     def forms(self,z,want=False):
-        par=np.r_[1,z];f=np.clip(self.BF@par,.05,1.545);a=self.bt@par;b=self.bu@par
+        par=np.r_[1,z];ff=self.BF@par;f=np.clip(ff,.05,1.545);a=self.bt@par;b=self.bu@par
         ta=np.tan(f);R2=(r/np.cos(f))**2;out=[];dout=[]
         for h,one,t,z1,z2 in zip(self.sphere,(a,a,b),(a,b,b),(self.bt,self.bt,self.bu),
                         (self.bt,self.bu,self.bu),strict=True):
             g=R2*(h+ta*ta*one*t);out.append(g)
             if want:
-                cf=2*ta*g+2*R2*ta*(1+ta*ta)*one*t
+                cf=(2*ta*g+2*R2*ta*(1+ta*ta)*one*t)*((ff>.05)&(ff<1.545))
                 dout.append(cf[...,None]*self.BF[...,1:]+(R2*ta*ta)[...,None]*(t[...,None]*z1[...,1:]+one[...,None]*z2[...,1:]))
         return out,dout
     def residual(self,z,jac=False):
@@ -198,7 +198,7 @@ class Metric:
             ep=(val.max(1)-val.min(1))/np.maximum(1e-30,val.max(1)+val.min(1))
             lower=max(lower,float(ep.max()))
         return dict(common_mean_gram_max=rel.max(),common_mean_gram_rms=np.sqrt(np.mean(rel**2)),
-                    all_phase_common_necessary_lower=lower,sampled_min_gram_determinant=v.min(),
+                    all_phase_common_necessary_lower=lower,sampled_min_gram_determinant_ratio_to_ring_mean=v.min(),
                     mean_metric_components=[A[:,0],B[:,0],C[:,0]])
 
 def evaluated(shape,z,clock):
@@ -237,7 +237,7 @@ def seal(shape,z,L,n,nt,pre,path,c):
                         radial_degree=len(shape.polys)-1)
     return dict(material_chart=gauge,world=old.trim(rr),endpoint_sixjet_errors=errors,whole_point_read=cloud,
                 min_shoulder_disk_vertical_gap=np.min(shape.a*d['position'][:,:,2]+shape.h)-.365,
-                physical_state=old.prev.prior.meta(save))
+                physical_state=old.prev.prior.meta(save),point_bank_scope='Archived original shoulder to t*, both clamp ends, new bridge and donor; not all of the last genuine .028 shoulder interior or the central waist cylinder. Separate analytic retained-piece estimates apply to those materials.')
 
 def grid(nr,nu,offset=False):
     y=np.linspace(0,1,nr)
