@@ -1,0 +1,37 @@
+# An embedded world bridge with two prescribed rim jets in a spherical annulus
+
+Let the upper and lower halves of the intended surface be related by reflection in \(z=0\), with a waist band already present. A rigid yaw, horizontal reflection, axial translation, material phase, or positive homothety of an independently developed upper polar disk may be selected before this construction. These are continuous design parameters. Under a spatial homothety of factor \(a>0\), both arc length and the normal radius multiply by \(a\), and the principal curvatures divide by \(a\). A specific disk certified up to \(0.30P\) therefore carries this certificate only up to \(0.30aP\) in its new pose. The bridge below gives a sufficient geometric construction for full-position trials. Its thickness and metric conditions are separate.
+
+Take \(O=(0,0,z_c)\) in the open convex set \(U=\{z>0,\ |X|<D_*/2\}\), and set \(\phi=\arg (X_1+iX_2)\), \(\eta=(X-O)_3/|X-O|\), \(R=|X-O|\). Suppose the two actual registered boundary curves have strictly increasing lifted longitudes of degree one, are away from the axis, and have disjoint latitude graphs \(\eta_0(\phi)<\eta_1(\phi)\). Their physical endpoint two-jets use a common increasing meridian variable \(t\in[0,L]\), with \(t\) increasing from the retained shoulder into the polar disk. The boundary positions lie strictly inside \(U\). All data may be smooth for the first statement. The construction for finitely differentiable data below uses the indicated trace derivatives, or actual collars.
+
+On the spherical strip put
+\[
+ q=\frac{\eta-\eta_0(\phi)}{\eta_1(\phi)-\eta_0(\phi)} .
+\]
+Compute its two normal-coordinate derivatives from the given world jets at each end, keeping the material label \(u\) fixed. Assume \(a_i(u)=q_t(iL,u)>0\), \(i=0,1\). This condition concerns the physical projection of the end data. It is independent of the finite pose quadrature previously used to test unit-speed Fermi meridians.
+
+**Claim.** There is a single regular embedded annulus in \(U\) whose complete two-jets in the prescribed material variables agree on both ends, and whose radial projection from \(O\) is a diffeomorphism onto the strip. When the two retained upper pieces project injectively onto the complementary adjacent regions with disjoint interiors and the same boundary parametrizations, their union with the annulus is embedded. The statement also holds if disjointness and absence of overlap with the new strip are proved separately in world space. A collar ending at the plane \(z=0\) remains in its own part of the upper half. When the two upper pieces stay in the half-ball and meet that plane only along their prescribed lower seam, the original reflection closes a surface inside \(\{|X|\le D_*/2\}\). Interior strict margins for all three pieces and the existing waist provide the strict diameter inequality used with a material witness.
+
+Here is a construction preserving both derivatives. Let \(b_i=q_{tt}(iL,\cdot)\). Choose nonnegative smooth disjoint end cutoffs \(\chi_i\), identically one near the respective end, with support of width \(\epsilon\). Put
+\[
+ d(t,u)=\sum_i\chi_i(t)a_i(u)\exp\!\left((t-iL)b_i(u)/a_i(u)\right)
+             +(1-\chi_0-\chi_1)c(u).
+\]
+Choose \(c(u)\) so that \(\int_0^L d(t,u)\,dt=1\). The numerator for \(c\) tends uniformly to 1 as \(\epsilon\downarrow0\), and the denominator tends to \(L\). Hence \(d>0\). The primitive from \(0\) to \(t\) gives \(q\) with both end two-jets, and \((t,u)\mapsto(q,u)\) is a diffeomorphism. The construction respects the \(2\pi\) period and the \(\pi\)-half-turn symmetry when present.
+
+Write \(\phi_i(u)\) for compatible degree-one lifts. In the variables \((q,u)\), prescribe
+\[
+ F_i=\phi_{t,i}/a_i,\qquad H_i=(\phi_{tt,i}-F_i b_i)/a_i^2 .
+\]
+Take a convex combination of the two lifts with a smooth increasing weight in \(q\) constant near both ends. Its \(u\)-derivative has a uniform positive lower bound. At each end \(q=i\) add a cutoff times
+\((q-i)F_i+(q-i)^2 H_i/2\), with cutoff supported near \(i\) and equal to one near it. The effect on the \(u\)-derivative tends uniformly to zero. Thus \(\Phi_u>0\), and \((q,u)\mapsto(q,\Phi(q,u))\) covers the whole strip once. Recover \(\eta=\eta_0(\Phi)+q(\eta_1(\Phi)-\eta_0(\Phi))\).
+
+The radial exit length \(l(\omega)>0\) of a ray from \(O\) in direction \(\omega\) from \(U\) is continuous, including directions parallel to the plane. Relative to the upper hemisphere origin it is the minimum of the positive ball exit and, in downward directions only, the plane exit. On the compact strip choose a positive smooth \(l_*(\omega)<l(\omega)\) uniformly close enough that \(R_i<l_*(\omega_i)\) at the endpoints. Smooth minorants exist by uniform approximation and a small downward shift. One can take these functions rotation invariant around the axial line. The scalar
+\[
+ W=\log\frac{R}{l_*(\omega)-R}
+\]
+has no constraints in its target coordinate. Convert its \(t\)-jets to \(q\)-jets by the same two formulas as for \(\phi\). Interpolate its two boundary values by a convex combination and add the two compactly supported endpoint jet corrections just used for \(\Phi\). Then \(R=l_*(\omega)/(1+e^{-W})\) always belongs to \((0,l(\omega))\). The map \(X=O+R\omega\) is a single regular world surface. Its projected Jacobian is \(d\,\Phi_u(\eta_1-\eta_0)>0\) in the \((\eta,\phi)\) order. Compactness and the degree-one lifts give global injectivity on the closed annulus. Along each end \(X,X_t,X_{tt}\) are the prescribed functions of \(u\); the remaining trace derivatives \(X_u,X_{uu},X_{tu}\) follow by differentiating the first two functions in \(u\).
+
+The explicit polynomial corrections in this proof are simplest for smooth endpoint traces. True \(C^2\) one-sided collars admitting \(C^2\) extensions give the same conclusion without differentiating their second normal traces in \(u\). Use the positive derivative of their actual \(q\)-coordinate on tiny collars in the density formula. In \((q,u)\), apply a cutoff to the difference between the actual collar lift and its boundary value; this difference and its \(u\)-derivative tend uniformly to zero. Perform the same operation for \(W\). A scalar/vector \(C^2\) collar can be extended through its straightened boundary by the usual three reflected values with coefficients chosen so that \(\sum c_j(-j)^m=1\), \(m=0,1,2\). To avoid differentiating its first \(q\)-derivative twice in \(u\) when integrating the density, integrate by parts in the cutoff term: \(\int_0^t \chi(v)\partial_v q_i(v,u)\,dv=[\chi q_i]_0^t-\int_0^t\chi'(v)q_i(v,u)\,dv\). This uses only the actual \(C^2\) collar. All coordinate changes here have nonzero Jacobian on the respective collars.
+
+For a smooth retained polar disk with positive radial support at a regular pole, positive oriented support on the entire disk and a once-covered Jordan radial rim suffice for this disk part of the projection premise. One can attach the complementary target disk along the Jordan rim and apply the positive local degree or covering argument. The retained shoulder requires its own projection verification. The optional auxiliary center need not give monotonic spherical latitude on individual material curves inside either retained part. On a complete assembly, the material-phase defect, second form, collisions between normal offsets, and unmarked image change remain subject to their original requirements. A finite grid giving positive projection signs has only the scope of that grid.
