@@ -2,6 +2,9 @@
 import argparse
 from collections import defaultdict
 from hashlib import sha256
+from fractions import Fraction as Frac
+from flint import ctx
+import torsion_helix_true_graft_directed_shoulder_curvature as directed
 import json
 from pathlib import Path
 import time
@@ -18,6 +21,8 @@ from torsion_helix_entropic_graft_shoulders import Frames,Soft
 ADDR={
   "native":"63fb66a6ddd80c87c0278410c06f50479080c3b4a83658ce23691d270733a805",
   "degree":"cdea18d05fc83f36fc88a6fac2ff43c45a0b46ec37e90a2fa4bc75e653da187a",
+  "core":"58e42bef4b9727835b7eabe0c9f78967de39a24ecfcdd227b35b7e9a4a7b40ad",
+  "spec":"2e45ef2cb0f618e8687ef64b8564db770aafea385fed7637030f722f5182aab8",
   "finite":"b1da22b8cc8747063059ee777dc1387c3908cb785eaa23c1fdc400abe695556f",
   "regular":"4807f06b0eaa938c264ebba95f75776b66cfd30c7a47562384fa3c04ff93abce",
   "graft":"8adf343032fc4a71349952752478d94bcb91944b8d55abb6cadeb169d57a55c8",
@@ -102,8 +107,8 @@ class Projector:
 
 
 class Collar:
-    def __init__(self,fr,soft,rim):
-        self.fr=fr;self.soft=soft
+    def __init__(self,fr,soft,rim,trueframe):
+        self.fr=fr;self.soft=soft;self.trueframe=trueframe
         self.grid=np.arange(4096)*fr.L/4096
         self.tree=cKDTree(fr.spl(self.grid)[:,0])
         self.zseed={}
@@ -133,8 +138,24 @@ class Collar:
         value[~near]=np.maximum(dist[~near]-.12,.01)
         return value,s,u,z,aerr
     def true_rim(self,s,side):
-        gam,B,N=np.moveaxis(self.fr.spl(s),1,0)
-        P=gam+side[:,None]*W*B;h=np.empty(len(s))
+        # The cloud spline selects stations. These final physical rim addresses use the
+        # certified Hermite root and its local Frenet Taylor enclosures at those actual stations.
+        ps=[];ns=[];maxP=maxN=protected_control=0.
+        for value,sign in zip(s,side,strict=True):
+            t=(Frac.from_float(float(value))/self.trueframe.h)%4
+            gam,T,N,B,_,_=self.trueframe.frame(t,t)
+            p=directed.add(gam,directed.mul(directed.aq(int(sign)*Frac(11,100)),B))
+            pm=directed.mid(p);nm=directed.mid(N);ps.append(pm);ns.append(nm)
+            def radius(v):
+                return np.sqrt(sum(max(abs(float(directed.lo(k))-float(k.mid())),
+                                       abs(float(directed.hi(k))-float(k.mid())))**2 for k in v))
+            maxP=max(maxP,radius(p));maxN=max(maxN,radius(N))
+            tv,nv,bv=(directed.mid(a) for a in (T,N,B))
+            for v in (-.015,0.,.015):
+                tangent=tv-v*nv
+                protected_control=max(protected_control,abs(np.dot(tangent,tangent)-(1+v*v)),
+                                      abs(np.dot(tangent,bv)),abs(np.dot(bv,bv)-1))
+        P=np.asarray(ps);N=np.asarray(ns);h=np.empty(len(s))
         for e in (-1,1):
             take=side==e;s0,func=self.zseed[e];h[take]=func((s[take]-s0)%self.fr.L+s0)
         y=P+h[:,None]*N;dual=y+.27*N
@@ -146,7 +167,7 @@ class Collar:
             h-=V/den;y=P+h[:,None]*N
         else:raise ArithmeticError("Unresolved exact-target physical rim")
         if np.max(abs(h))>=DEPTH:raise ArithmeticError("Outer geometry outside the known normal tube")
-        return y,normal_rows(g),float(np.max(abs(V)))
+        return y,normal_rows(g),dict(entropy_root_residual=float(np.max(abs(V))),\n            maximum_directed_P_halfwidth_euclidean_display=float(maxP),maximum_directed_N_halfwidth_euclidean_display=float(maxN),\n            true_Frenet_midpoint_protected_Gram_error=float(protected_control),true_protected_Gram_error_by_identity=0.,\n            geometry_scope="Rim stations are proposals from the stored native and cloud, followed by genuine Hermite/Frenet frame enclosures. Entropy roots and polygonal faces are floating.")
 
 
 def loops(edges):
@@ -212,7 +233,7 @@ def cut_world(y,n,f,collar):
     tri_centers=y[f[allsame]].mean(axis=1);v0=phi[f[allsame,0]]>=0
     other=collar.coordinates(tri_centers)[0]>=0;center_defects=int(np.sum(v0!=other))
     diag=dict(raw_vertices=len(y),exterior_vertices=len(P),exterior_faces=len(fs),physical_rim_sizes=[len(k) for k in boundary],
-       projected_chord_to_analytic_rim_max=float(np.max(length(yr-proposal))),outer_root_residual=err,
+       projected_chord_to_analytic_rim_max=float(np.max(length(yr-proposal))),outer_rim_error_account=err,
        maximum_frenet_coordinate_residual=float(e.max()),rim_oriented_degrees=wind,
        minimum_rim_arclength_increment=minstep,maximum_rim_arclength_increment=maxstep,nonmonotone_rim_edges=negative,
        same_sign_centroid_discrepancies=center_defects)
@@ -377,7 +398,10 @@ def main():
     with np.load(a.regular,allow_pickle=False) as z:
         if str(z["finite_parent_sha256"])!=ADDR["finite"]:raise ValueError("Power sites do not match the certified analytic body")
         radii=z["squared_radii"]
-    fr=Frames(a.cloud);soft=Soft(centers,radii,1e-8);proj=Projector(soft);col=Collar(fr,soft,a.rim)
+    ctx.prec=152
+    actual_frame=directed.Frame({"hermite-spec":a.spec,"core-return":a.core,"cloud":a.cloud,
+                                 "finite-archive":a.finite},json.loads(a.core.read_bytes()))
+    fr=Frames(a.cloud);soft=Soft(centers,radii,1e-8);proj=Projector(soft);col=Collar(fr,soft,a.rim,actual_frame)
     log=dict(inputs=ADDR,status="entered",cut_stages=[],source_sha256=digest(Path(__file__)))
     def save(update=None):
         if update:log.update(update)
