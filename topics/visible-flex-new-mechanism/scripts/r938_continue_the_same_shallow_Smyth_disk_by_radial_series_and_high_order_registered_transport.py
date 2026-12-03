@@ -44,7 +44,7 @@ def radius_clip(jets,start,limit):
 
 
 class RefinedDisk(archived.ShallowDisk):
-    def __init__(self,path,sha,P,height,L,n,panels,degree,rtol):
+    def __init__(self,path,sha,P,height,L,n,panels,degree,rtol,*,clip_start):
         path=Path(path)
         if hashlib.sha256(path.read_bytes()).hexdigest()!=sha:raise ValueError('Changed registered disk')
         with np.load(path,allow_pickle=False) as f:
@@ -55,7 +55,8 @@ class RefinedDisk(archived.ShallowDisk):
         if not (.18<self.w0<.20 and .57<self.c<.60 and 1.08<self.qrim<1.11 and self.sign==1):
             raise ValueError('Unexpected frozen pole data')
         self.P=P;self.height=height;self.L=L;self.degree=degree
-        self.clip_start=1.465
+        self.clip_start=float(clip_start)
+        if not (0<self.clip_start<self.L):raise ValueError('Invalid radial contraction threshold')
         self.extension_linear=.21;self.extension_width=.08
         self.extra=self.extension_linear+self.extension_width/2
         self.arc=np.r_[np.linspace(0,self.rim,panels+1),self.rim+np.linspace(0,self.extra,panels//2+1)[1:]]
