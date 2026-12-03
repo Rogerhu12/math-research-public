@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "request_id": "c813950b-native-cycle-H150-h080-L24-from-46962860347-same-source",
+  "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
+  "case_id": "H150-h080",
+  "level": "P-F24-L24x32",
+  "step_deg": 7.5,
+  "options": {
+    "min_step": 0.46875,
+    "peak_search": false,
+    "strict_zero_alias": true
+  },
+  "resume_run_id": "46962860347",
+  "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_f9284049_c813950b.json",
+  "grid_donor": "results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json",
+  "grid_donor_sha256": "024c75d9c807127d7f3f875a2eb4cef5c1845a73d8ba7239aefa327f113b218a",
+  "parent_artifact_id": 15677536022,
+  "parent_artifact_sha256": "0c1d99ad02c765151b99f1fb2d9618cab0faca706fac87b62b1507f230b519aa",
+  "parent_fingerprint": "0fc773f9a16d85deebeae9b033a45307f89a5fa45b3d3d2519406e2fc42f734e",
+  "parent_artifact_verification": {
+    "action_service_zip_sha256": "0c1d99ad02c765151b99f1fb2d9618cab0faca706fac87b62b1507f230b519aa",
+    "parent_publisher_receipt": "results/amplitude_c813950b/runs/46962860347/serial-H150-h080-P-F24-L24x32-46962860347/run.json",
+    "parent_segment_sha256": "5b0218be5758b879a0794890f4392e607cd1628fb091fe4fab60701236af5f75",
+    "sealed_members_verified_on_parent_worker": 28,
+    "local_second_zip_read_performed": false,
+    "local_sealed_members_verified": 0,
+    "local_accepted_coefficient_arrays_reopened": 0,
+    "local_last_accepted_state_sha256": null,
+    "prior_last_entry_sha256": "df470d3f81d6330e3d15823c1dfe570c779093b145ce8087ab073f9ef27df56f",
+    "original_grid": {
+      "integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+      "peak_rule_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+      "positive_axis_sha256": {
+        "u": "f2bf22fa1451cc97eaa9825a586717a51d3067eb1bcb151f9f8dd573cb450934",
+        "wu": "1a39f4c865a713854c99bbfd05e6b8b8b349b75b09b99209c1a2e3580dd9935d",
+        "shoulder_q": "e737cae1d09bd23ab06dca8e1c706808672b649e9d3a26e5a584fc4bc0b96772",
+        "shoulder_wq": "29033c15762463d68905a65a338e750d0505db64cb2b091b990b119f23fd7379",
+        "cap_q": "9a193c4ef6b4eaff2f7c5197b6f73ebd7cc3c8f7500ab2f89845b89ac6f46819",
+        "cap_wq": "12b1bf0012936b267e98aa4136c76c8fa9314e51ede94f5099303460f95a2c88"
+      },
+      "peak_axis_sha256": {
+        "u": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+        "shoulder_q": "476ef56388c96321f1395094f4f0b784f7cad96b8d68355ba14676cdcd539631",
+        "cap_q": "eeb78388222ac475efd31edd2503558641340861ca24b1019b97f2ce576f7076"
+      },
+      "rule": {
+        "angular_rule": "cell_gauss",
+        "angular_cells": 64,
+        "angular_order": 4,
+        "radial_common_n": 48,
+        "peak_n_angle": 512,
+        "radial_order": 4,
+        "peak_angular_rule": "uniform"
+      },
+      "source_sha256": "bb5fba2d4dcad8f8cac2ca7fc04e98ec798e17a0f8c0c225f0519663823889f5"
+    },
+    "successor_requires_all_artifact_members_sha256_before_equilibrium": true
+  },
+  "scope": "Resume the next complete native step on the original numerical source, orientation path, proper frame, material grid and saved predecessor. The segment accepts at most ten new steps and checks its 15000-second budget at complete step boundaries."
+}
