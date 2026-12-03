@@ -1,0 +1,66 @@
+name: Held10 original terminal finite C0 refinement
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-terminal-uniform-refinement.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-terminal-uniform-refinement
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  consume:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 23e753023312ff409c7c0d0cfecf323d8722c3ad
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47063193927
+        artifact-ids: 15698861674
+        path: ${{ runner.temp }}/original-terminal
+        merge-multiple: true
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/uniform-terminal"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/uniform-rules" HEAD
+        git -C "$RUNNER_TEMP/uniform-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/uniform-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/uniform-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/uniform-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/uniform-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Reuse every original input and all 18 paid weighted compositions
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/uniform-terminal"
+        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); assert hashlib.sha256(p.read_bytes()).hexdigest()=="9643a2f09508f59192e47fc38ed83d42c55212117a63aa173c0fdf917e11c01c"' "$S/refine_paid_shoulder_terminal_uniform.cjs"
+        node --check "$S/refine_paid_shoulder_terminal_uniform.cjs"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/uniform-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 "$S/refine_paid_shoulder_terminal_uniform.cjs" "$RUNNER_TEMP/original-terminal" "$P"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-terminal-uniform-refinement-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/uniform-terminal
+        retention-days: 90
+        if-no-files-found: warn
