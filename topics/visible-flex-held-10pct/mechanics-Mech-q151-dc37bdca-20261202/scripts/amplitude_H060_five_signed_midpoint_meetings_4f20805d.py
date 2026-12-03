@@ -95,8 +95,9 @@ def run(a,p,tmp):
                 continue
             folder=a.out/'points'/name/side
             folder.mkdir(parents=True,exist_ok=True)
-            initial=active.nested.signature(dict(node=node,side=side,actual_parent=ep['field'],seed=radial.digest(seed)))
-            rec=dict(contract=initial,original=ep['field'],actual_previous_parent=ep['field'],history=[])
+            initial=active.nested.signature(dict(node=node,side=side,actual_parent=ep['field'],target_C_mm=midpoint))
+            rec=dict(contract=initial,original=ep['field'],actual_previous_parent=ep['field'],history=[],
+                     actual_new_seed_sha256=radial.digest(seed))
             zs[side],rc[side]=active.corrector.correct(a,folder,rec,seed,row,solver,retained,q,zero,None)
         report=dict(node=node,degree=degree,target_C_mm=midpoint,common_scope='same 48 material rows and same L2 M5 source',
                     parent_producers=[p['source_groups'][e['group']]['producer'] for e in (left,right)],

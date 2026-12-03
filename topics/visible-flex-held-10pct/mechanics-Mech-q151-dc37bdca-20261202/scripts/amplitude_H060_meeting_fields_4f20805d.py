@@ -32,6 +32,7 @@ def source(a,p,tmp,model):
                     m['outputs'][entry['member']]['npy_raw_payload_sha256']['x.npy']==entry['x_sha256'] and
                     d['field']==entry and d['node_contract']==r['node_contract'] and d['L2_source_qualified'] and
                     d['degree']==r['degree'] and d['target_mm']==r['C_mm'] and
+                    d['G5']['total_J']==r['snapshot_current_G5_J'] and d['G5']['C_reaction_N']==r['snapshot_C_reaction_N'] and
                     d['material_ring_q']==model.grid.q[model.rings].tolist() and
                     d['actual_previous_parent']['x_sha256']==r['actual_parent'],'Wrong amplitude, field or ancestry')
             x=active.nested.checked_x(folder/entry['member'],entry['x_sha256'],r['node_contract'])
@@ -89,10 +90,10 @@ def fine(a,model,rule,pairs,contract):
     states={}
     outputs={}
     for name,group in pairs.items():
-        files=a.out/'fine'/name
-        files.mkdir(parents=True,exist_ok=True)
         fields=[group[k] for k in ('L','R','ZL','ZR')]
         sig=active.nested.signature(dict(source=contract,name=name,fields=list(map(radial.digest,fields)),rule=rule.meta))
+        files=a.out/'fine'/name/sig
+        files.mkdir(parents=True,exist_ok=True)
         state=dict(sums=np.zeros((2,2)),peaks=np.zeros((2,3)),area=np.full(2,np.inf),
                    grad=np.zeros((2,model.size)),mom=[registration.new_moments() for i in range(6)],maxima=np.zeros(6))
         pointer=files/'cursor.json'
