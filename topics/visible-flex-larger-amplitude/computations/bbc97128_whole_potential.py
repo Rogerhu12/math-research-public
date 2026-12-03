@@ -1,0 +1,378 @@
+"""Whole three-mirror sphere from a radial squared-distance potential.
+
+A scalar Monge--Ampere experiment with an actual cylindrical polar disk.
+The fixed mode retains the serialized radial metric. Design mode changes it.
+Small scalar residuals are not world-coordinate or reach certificates.
+"""
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+os.environ["OMP_NUM_THREADS"]="1"
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import numpy as np
+from scipy.interpolate import BSpline,CubicSpline
+from scipy.integrate import cumulative_simpson,simpson,solve_ivp
+from scipy.linalg import qr,solve
+from bbc97128_weak_cylindrical import Cap,CurvedRaw,SLOTS
+from bbc97128_arclength_clock import clock
+
+def digest(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+def primitive(v):
+    c=np.fft.rfft(v,axis=-1);k=np.arange(c.shape[-1]);f=np.zeros(len(k),complex)
+    f[1:]=1/(1j*k[1:])
+    if v.shape[-1]%2==0:f[-1]=0
+    return np.fft.irfft(c*f,n=v.shape[-1],axis=-1)
+
+def knots(J):
+    return np.r_[np.zeros(6),np.arange(1,J)/J,np.ones(6)]
+
+class Radial:
+    def __init__(self,J):
+        self.J=J;self.n=J+5;self.sp=BSpline(knots(J),np.eye(self.n),5)
+        C=np.array([self.sp(0,1),self.sp(0,3),self.sp(1,0),self.sp(1,1),self.sp(1,2)])
+        self.scale=np.max(abs(C),axis=1);C=C/self.scale[:,None]
+        piv=qr(C,mode="economic",pivoting=True)[2][:5]
+        self.free=np.setdiff1d(np.arange(self.n),piv)
+        self.T=np.zeros((self.n,len(self.free)));self.T[self.free,np.arange(len(self.free))]=1
+        self.T[piv]=-np.linalg.solve(C[:,piv],C[:,self.free])
+        self.right=np.zeros((self.n,5));self.right[piv]=np.linalg.inv(C[:,piv])/self.scale[None,:]
+    def particular(self,end):
+        return self.right@np.r_[0.,0.,end]
+
+def polar_lift(cap,p,L,t,u):
+    """All derivatives are in t and the true end material angle u."""
+    t=np.atleast_1d(t);u=np.atleast_1d(u);r=cap.rho+L*(1-t)
+    rr=np.broadcast_to(r[:,None],(len(t),len(u)));sn=np.sin(u)[None,:];cs=np.cos(u)[None,:]
+    Z=np.zeros_like(rr)
+    flat=np.array([
+        np.stack((Z+p,-rr*sn,rr*cs)),
+        np.stack((Z,L*np.broadcast_to(sn,rr.shape),-L*np.broadcast_to(cs,rr.shape))),
+        np.stack((Z,-rr*cs,-rr*sn)),
+        np.zeros((3,*rr.shape)),
+        np.stack((Z,L*np.broadcast_to(cs,rr.shape),L*np.broadcast_to(sn,rr.shape))),
+        np.stack((Z,rr*sn,-rr*cs))])
+    J=cap.jets(t,u,L)
+    for i,(a,b) in enumerate(SLOTS):J[i]*=L**a
+    dot=lambda a,b:np.sum(a*b,axis=0)
+    X=flat[0]+J[0]
+    out=[
+        dot(flat[0],J[0])+.5*dot(J[0],J[0]),
+        dot(flat[1],J[0])+dot(X,J[1]),
+        dot(flat[2],J[0])+dot(X,J[2]),
+        2*dot(flat[1],J[1])+dot(J[1],J[1])+dot(X,J[3]),
+        dot(flat[4],J[0])+dot(flat[1],J[2])+dot(flat[2],J[1])+dot(J[1],J[2])+dot(X,J[4]),
+        dot(flat[5],J[0])+2*dot(flat[2],J[2])+dot(J[2],J[2])+dot(X,J[5])]
+    return np.array(out).reshape(6,-1)
+
+class State:
+    def __init__(self,path=None,**kw):
+        if path is not None:
+            q=np.load(path,allow_pickle=False)
+            self.J=int(q["J"]);self.K=int(q["K"]);self.L=float(q["L"])
+            self.pc=q["pc"];self.rj=int(q["rj"]);self.rc=q["rc"];self.p=float(q["p"])
+            self.cap=Cap(**json.loads(str(q["cap"])));self.origin=str(q["origin"])
+            self.metric_id=str(q["metric_id"]) if "metric_id" in q else ""
+        else:
+            self.__dict__.update(kw)
+        self.ps=BSpline(knots(self.J),self.pc,5)
+        self.rs=BSpline(knots(self.rj),self.rc,5)
+    def fields(self,t,u):
+        t=np.atleast_1d(t);u=np.atleast_1d(u);m=2*np.arange(self.K+1)
+        out=[]
+        for a,b in SLOTS:
+            tr=m[:,None]**b*np.cos(m[:,None]*u+b*np.pi/2)
+            out.append(self.ps(t,a)@tr)
+        return np.array(out).reshape(6,-1)+polar_lift(self.cap,self.p,self.L,t,u)
+    def save(self,path):
+        ident=hashlib.sha256(np.asarray([self.L],dtype="<f8").tobytes()+np.asarray(self.rc,dtype="<f8").tobytes()+str(self.rj).encode()).hexdigest()
+        self.metric_id=ident
+        np.savez_compressed(path,J=self.J,K=self.K,L=self.L,pc=self.pc,rj=self.rj,rc=self.rc,p=self.p,
+                            cap=json.dumps(dict(rho=self.cap.rho,**self.cap.description()),sort_keys=True),
+                            origin=self.origin,metric_id=ident)
+
+class Model:
+    def __init__(self,state,J,K,free_metric,nt,nu,args):
+        self.old=state;self.cap=state.cap;self.p=state.p;self.J=J;self.K=K
+        self.free_metric=free_metric;self.args=args;self.rad=Radial(J);self.np=J*(K+1)
+        self.t=np.unique(np.r_[np.linspace(0,1,nt),1-np.linspace(0,state.cap.width,25)/state.L])
+        self.t=self.t[(self.t>=0)&(self.t<=1)]
+        self.u=np.linspace(0,np.pi/2,nu);self.nt=len(self.t);self.nu=nu
+        self.nr=self.nt*nu;self.m=self.np+(J+1 if free_metric else 0)
+        self.D=[];self.B=[]
+        k=2*np.arange(K+1)
+        for a,b in SLOTS:
+            B=self.rad.sp(self.t,a);tr=k[:,None]**b*np.cos(k[:,None]*self.u+b*np.pi/2)
+            self.B.append(B)
+            self.D.append(np.einsum("ti,ku->tuik",B@self.rad.T,tr).reshape(self.nr,self.np))
+        self.RB=[self.rad.sp(self.t,d) for d in range(3)]
+        self.targetL=state.L
+        self.fixedr=[np.repeat(state.rs(self.t,d),nu) for d in range(3)]
+        self.cacheL=None;self.cacheBase=None
+    def parts(self,L):
+        pc=self.rad.particular([.5*(self.p*self.p+self.cap.rho**2),-L*self.cap.rho,L*L])
+        rc=self.rad.particular([self.cap.rho,-L,0.])
+        return pc,rc
+    def base(self,L):
+        if self.cacheL==L:return self.cacheBase
+        pc,rc=self.parts(L);base=polar_lift(self.cap,self.p,L,self.t,self.u)
+        for i,(a,b) in enumerate(SLOTS):
+            if b==0:base[i]+=np.repeat(self.B[i]@pc,self.nu)
+        self.cacheL=L;self.cacheBase=(base,rc)
+        return self.cacheBase
+    def initial(self):
+        if self.old.J==self.J and self.old.K==self.K and (not self.free_metric or self.old.rj==self.J):
+            z=self.old.pc[self.rad.free,:].ravel().copy()
+            if self.free_metric:z=np.r_[z,self.old.rc[self.rad.free],np.log(self.old.L)]
+            return z
+        t=np.linspace(0,1,12*self.J+1);u=np.arange(max(128,8*self.K))*2*np.pi/max(128,8*self.K)
+        L=self.old.L;pc,rc=self.parts(L);B=self.rad.sp(t);A=B@self.rad.T
+        raw=self.old.fields(t,u)[0].reshape(len(t),len(u))-polar_lift(self.cap,self.p,L,t,u)[0].reshape(len(t),len(u))
+        cc=2*np.fft.rfft(raw,axis=1).real/len(u);cc[:,0]*=.5
+        coeff=[]
+        for k in range(self.K+1):
+            y=cc[:,2*k] if 2*k<cc.shape[1] else np.zeros(len(t))
+            if k==0:y=y-B@pc
+            coeff.append(np.linalg.lstsq(A,y,rcond=1e-12)[0])
+        z=np.column_stack(coeff).ravel()
+        if self.free_metric:
+            rz=np.linalg.lstsq(A,self.old.rs(t)-B@rc,rcond=1e-12)[0]
+            z=np.r_[z,rz,np.log(L)]
+        return z
+    def fields(self,z,jac=False):
+        L=np.exp(z[-1]) if self.free_metric else self.old.L
+        base,rc=self.base(L);P=base+np.array([D@z[:self.np] for D in self.D])
+        if self.free_metric:
+            rcoef=rc+self.rad.T@z[self.np:-1]
+            r=[np.repeat(B@rcoef,self.nu) for B in self.RB]
+        else:r=self.fixedr
+        if not jac:return P,r,L
+        dP=np.zeros((6,self.nr,self.m))
+        for i in range(6):dP[i,:,:self.np]=self.D[i]
+        dr=np.zeros((3,self.nr,self.m));dL=np.zeros(self.m)
+        if self.free_metric:
+            for i in range(3):dr[i,:,self.np:-1]=np.repeat(self.RB[i]@self.rad.T,self.nu,axis=0)
+            ep=2e-6;plus,rcp=self.base(L*np.exp(ep));minus,rcm=self.base(L*np.exp(-ep))
+            dP[:,:,-1]=(plus-minus)/(2*ep)
+            for i in range(3):dr[i,:,-1]=np.repeat(self.RB[i]@(rcp-rcm)/(2*ep),self.nu)
+            dL[-1]=L
+        return P,r,L,dP,dr,dL
+    def quantities(self,z,jac=False):
+        val=self.fields(z,jac);P,(r,rt,rtt),L=val[:3]
+        p,pt,pu,ptt,ptu,puu=P
+        if L<.5 or L>4 or min(r)<=.025 or min(p)<=.01:return None
+        W2=2*p-pt*pt/L**2-pu*pu/r**2
+        if min(W2)<=.0004:return None
+        W=np.sqrt(W2);R=np.sqrt(2*p)
+        A=1-ptt/L**2;B=(-ptu+rt*pu/r)/(L*r);C=1-puu/r**2-rt*pt/(L**2*r)
+        K=-rtt/(L**2*r);MA=A*C-B*B-K*W2
+        root=np.hypot((A-C)/2,B);num=abs(A+C)/2+root;kappa=num/W
+        ans=dict(P=P,r=r,rt=rt,rtt=rtt,L=L,W=W,R=R,A=A,B=B,C=C,K=K,MA=MA,kappa=kappa)
+        if not jac:return ans
+        dP,dr,dL=val[3:];dp,dpt,dpu,dptt,dptu,dpuu=dP;dr0,drt,drtt=dr
+        dl=dL[None,:];rv=r[:,None];pv=pt[:,None];uv=pu[:,None]
+        dA=-dptt/L**2+2*ptt[:,None]*dl/L**3
+        dB=(-dptu+((drt/rv-rt[:,None]*dr0/rv**2)*uv+rt[:,None]*dpu/rv))/(L*rv)-B[:,None]*(dl/L+dr0/rv)
+        term=rt*pt/(L**2*r)
+        dC=-dpuu/rv**2+2*puu[:,None]*dr0/rv**3-(drt*pv+rt[:,None]*dpt)/(L**2*rv)+term[:,None]*(2*dl/L+dr0/rv)
+        dW2=2*dp-2*pv*dpt/L**2+2*pv**2*dl/L**3-2*uv*dpu/rv**2+2*uv**2*dr0/rv**3
+        dK=-drtt/(L**2*rv)-K[:,None]*(2*dl/L+dr0/rv)
+        dMA=dA*C[:,None]+A[:,None]*dC-2*B[:,None]*dB-dK*W2[:,None]-K[:,None]*dW2
+        dW=dW2/(2*W[:,None]);dR=dp/R[:,None]
+        dk=(np.sign(A+C)[:,None]*(dA+dC)/2+((A-C)[:,None]*(dA-dC)/4+B[:,None]*dB)/np.maximum(root[:,None],1e-14))/W[:,None]-num[:,None]*dW/W[:,None]**2
+        ans.update(dP=dP,dr=dr,dMA=dMA,dW=dW,dR=dR,dk=dk)
+        return ans
+    def energy(self,z,jac=False):
+        q=self.quantities(z,jac)
+        if q is None:return None
+        a=self.args;ma=q["MA"];R=q["R"];W=q["W"];kp=q["kappa"]
+        wt=np.ones(self.nr);wt.reshape(self.nt,self.nu)[:,[0,-1]]=np.sqrt(.5)
+        fac=np.sqrt(1+(ma/a.peak)**2) if a.peak>0 else np.ones(self.nr)
+        rm=ma*fac
+        rawR=R-a.radius;rawW=a.support-W;rawk=kp-a.curvature
+        i,j=0,self.nu-1;gap=R[i]-R[j];sg=1 if gap>=0 else -1
+        amp=max(0,a.amplitude-abs(gap))
+        p=q["P"][0,:self.nu];pu=q["P"][2,:self.nu];r=q["r"][:self.nu];S=2*p
+        c=np.sqrt(r*r/S-pu*pu/S**2)
+        close=float(simpson(c,x=self.u)-np.pi/2)
+        res=np.r_[wt*rm,wt*a.geometry*np.maximum(rawR,0),wt*a.geometry*np.maximum(rawW,0),
+                  wt*a.curve_weight*np.maximum(rawk,0),a.anchor_weight*amp,a.closure_weight*close]
+        if not jac:return res
+        dm=q["dMA"]*((1+2*(ma/a.peak)**2)/fac)[:,None] if a.peak>0 else q["dMA"]
+        rows=[wt[:,None]*dm,wt[:,None]*a.geometry*(rawR>0)[:,None]*q["dR"],
+              -wt[:,None]*a.geometry*(rawW>0)[:,None]*q["dW"],
+              wt[:,None]*a.curve_weight*(rawk>0)[:,None]*q["dk"]]
+        da=-a.anchor_weight*sg*(q["dR"][i]-q["dR"][j]) if amp else np.zeros(self.m)
+        dp=q["dP"][0,:self.nu];dpu=q["dP"][2,:self.nu];dr=q["dr"][0,:self.nu]
+        dc=(2*r[:,None]*dr/S[:,None]-2*r[:,None]**2*dp/S[:,None]**2-2*pu[:,None]*dpu/S[:,None]**2+4*pu[:,None]**2*dp/S[:,None]**3)/(2*c[:,None])
+        dz=a.closure_weight*simpson(dc,x=self.u,axis=0)
+        return np.vstack([*rows,da,dz])
+    def state(self,z):
+        L=np.exp(z[-1]) if self.free_metric else self.old.L
+        pc,rc=self.parts(L);pc=pc[:,None]*np.eye(1,self.K+1)+self.rad.T@z[:self.np].reshape(self.J,self.K+1)
+        if self.free_metric:rj=self.J;rc=rc+self.rad.T@z[self.np:-1]
+        else:rj=self.old.rj;rc=self.old.rc.copy()
+        return State(J=self.J,K=self.K,L=L,pc=pc,rj=rj,rc=rc,p=self.p,cap=self.cap,origin=self.old.origin,metric_id=self.old.metric_id)
+
+def prepare(path,out,J,K):
+    raw=CurvedRaw(path);nt=601;nu=768;t=np.linspace(0,1,nt);u=np.arange(nu)*2*np.pi/nu
+    X=raw.at(t,u);S=raw.at(t,u,1)/raw.l;V=raw.at(t,u,0,1);SV=raw.at(t,u,1,1)/raw.l
+    _,_,eb,rb=clock(S.reshape(3,-1),V.reshape(3,-1),SV.reshape(3,-1),nt,nu)
+    e=eb.reshape(nt,nu)[:,0];r=rb.reshape(nt,nu)[:,0]
+    ss=CubicSpline(t,raw.l*np.sqrt(e)).antiderivative();L=float(ss(1)-ss(0));newt=(ss(t)-ss(0))/L
+    w=np.linalg.norm(V,axis=0);wt=np.sum(V*SV,axis=0)/w
+    I=primitive(w);h=(primitive(wt)-wt.mean(1)[:,None]/r[:,None]*I)/w
+    phi=u[None,:]+I/r[:,None];phi-=phi[:,:1]
+    nf=max(128,8*K);v=np.arange(nf)*2*np.pi/nf
+    vals=[];dvals=[]
+    P=.5*np.sum(X*X,axis=0);Pd=np.sum(X*(S-h[None,:,:]*V),axis=0)*L/np.sqrt(e)[:,None]
+    for i in range(nt):
+        xx=np.r_[phi[i],2*np.pi]
+        vals.append(CubicSpline(xx,np.r_[P[i],P[i,0]],bc_type="periodic")(v))
+        dvals.append(CubicSpline(xx,np.r_[Pd[i],Pd[i,0]],bc_type="periodic")(v))
+    tt=np.linspace(0,1,12*J+1);rad=Radial(J);B=rad.sp(tt);Bd=rad.sp(tt,1);A=B@rad.T;Ad=Bd@rad.T
+    p=float(raw.p);cap=raw.endcap;lift=polar_lift(cap,p,L,tt,v)
+    y=CubicSpline(newt,np.array(vals),axis=0)(tt)-lift[0].reshape(len(tt),nf)
+    dy=CubicSpline(newt,np.array(dvals),axis=0)(tt)-lift[1].reshape(len(tt),nf)
+    yy=2*np.fft.rfft(y,axis=1).real/nf;yy[:,0]*=.5
+    ddy=2*np.fft.rfft(dy,axis=1).real/nf;ddy[:,0]*=.5
+    pc0=rad.particular([.5*(p*p+cap.rho**2),-L*cap.rho,L*L]);pc=np.zeros((J+5,K+1))
+    mat=np.vstack((A,.012*Ad))
+    for k in range(K+1):
+        target=yy[:,2*k]-(B@pc0 if k==0 else 0)
+        deriv=ddy[:,2*k]-(Bd@pc0 if k==0 else 0)
+        co=np.linalg.lstsq(mat,np.r_[target,.012*deriv],rcond=1e-12)[0]
+        pc[:,k]=rad.T@co+(pc0 if k==0 else 0)
+    rbase=rad.particular([cap.rho,-L,0.])
+    ri=CubicSpline(newt,r);co=np.linalg.lstsq(mat,np.r_[ri(tt)-B@rbase,.012*(ri(tt,1)-Bd@rbase)],rcond=1e-12)[0]
+    rc=rbase+rad.T@co
+    state=State(J=J,K=K,L=L,pc=pc,rj=J,rc=rc,p=p,cap=cap,origin=digest(path),metric_id="")
+    state.save(out)
+    print(json.dumps(dict(stage="prepared",source_sha256=state.origin,metric_id=state.metric_id,L=L,
+                          source_L=raw.l,radial_metric_fit_max=float(abs(ri(tt)-BSpline(knots(J),rc,5)(tt)).max()),
+                          scope="The fitted radial metric is explicitly chosen here; it is not the exact original angular integral.")),flush=True)
+
+def report(state,per=7,nu=128):
+    # nu here denotes the number of subintervals in a material quadrant.
+    args=argparse.Namespace(peak=0.,radius=1.285,support=.257,curvature=3.88,geometry=2.,curve_weight=.08,amplitude=.52,anchor_weight=40.,closure_weight=8.)
+    b=Model(state,state.J,state.K,False,per*state.J+1,nu+1,args)
+    z=b.initial();q=b.quantities(z)
+    if q is None:return dict(valid_star_chart=False)
+    W,R,ma=q["W"],q["R"],q["MA"];P=q["P"];r=q["r"]
+    c=np.sqrt(r[:b.nu]**2/(2*P[0,:b.nu])-P[2,:b.nu]**2/(4*P[0,:b.nu]**2))
+    rad=np.linspace(0,state.cap.rho,41);u=np.linspace(0,2*np.pi,513)
+    cap,n,k=state.cap.polar(state.p,rad,u);capR=np.linalg.norm(cap,axis=0);capW=np.sum(cap*n,axis=0)
+    Rmax=float(max(R.max(),capR.max()));Wmin=float(min(W.min(),capW.min()));kp=float(max(q["kappa"].max(),abs(k).max()))
+    dens=(state.L*r*W/R**3).reshape(b.nt,b.nu)
+    area=float(simpson(simpson(dens,x=b.u,axis=1),x=b.t))
+    # Exact polar metric on the real disk; the first angular quadrant suffices.
+    ur=np.linspace(0,np.pi/2,257);rr=np.linspace(0,state.cap.rho,81);cx,cn,_=state.cap.polar(state.p,rr,ur)
+    cr=np.linalg.norm(cx,axis=0);cw=np.sum(cx*cn,axis=0)
+    area+=float(simpson(simpson(rr[:,None]*cw/cr**3,x=ur,axis=1),x=rr))
+    point=np.unravel_index(abs(ma).argmax(),(b.nt,b.nu))
+    return dict(valid_star_chart=True,J=state.J,K=state.K,L=state.L,metric_id=state.metric_id,
+                MA_sample_max=float(abs(ma).max()),round_curvature_defect_sample_max=float((abs(ma)*(R/W)**4).max()),
+                MA_peak=[float(b.t[point[0]]),float(b.u[point[1]])],sample_Rmax=Rmax,sample_Wmin=Wmin,
+                sample_curvature=kp,sample_curvature_D=2*Rmax*kp,sample_support_over_D=Wmin/(2*Rmax),
+                candidate_waist_chord_lower=float(abs(R[0]-R[b.nu-1])),
+                candidate_waist_over_D=float(abs(R[0]-R[b.nu-1])/(2*Rmax)),
+                quadrant_round_length=float(simpson(c,x=b.u)),octant_round_area=area,octant_area_defect=area-np.pi/2,
+                radial_K_range=[float(q["K"].min()),float(q["K"].max())],
+                scope="Scalar residual and local differential invariants; develop and verify the actual world surface independently.")
+
+def jacobian_check(b,z):
+    rng=np.random.default_rng(413);d=rng.normal(size=len(z));d/=np.linalg.norm(d)
+    h=2e-7;J=b.energy(z,True);f=b.energy(z+h*d);g=b.energy(z-h*d)
+    if J is None or f is None or g is None:return None
+    fd=(f-g)/(2*h);an=J@d;err=float(np.linalg.norm(fd-an)/max(1,np.linalg.norm(fd)))
+    if err>3e-4:raise ArithmeticError("scalar derivative mismatch "+str(err))
+    return err
+
+def solve_model(state,out,args):
+    b=Model(state,args.J,args.K,args.mode=="design",3*args.J+1,4*args.K+1,args);z=b.initial()
+    res=b.energy(z)
+    if res is None:raise ValueError("initial scalar star chart is invalid")
+    print(json.dumps(dict(stage="initial",jacobian_relative_check=jacobian_check(b,z),parameters=len(z),cost=float(res@res/2))),flush=True)
+    mu=1e-3;cost=float(res@res/2)
+    for it in range(args.steps):
+        jac=b.energy(z,True);H=jac.T@jac;grad=jac.T@res;diag=np.maximum(H.diagonal(),1e-8)
+        accepted=False
+        for retry in range(12):
+            dz=solve(H+np.diag(mu*diag),-grad,assume_a="pos")
+            new=b.energy(z+dz)
+            if new is not None and np.isfinite(new).all() and new@new/2<cost:
+                previous=cost;z+=dz;res=new;cost=float(new@new/2);mu=max(1e-11,mu*.4);accepted=True;break
+            mu*=5
+        if it%10==0 or it==args.steps-1 or not accepted:
+            current=b.state(z);current.save(out)
+            print(json.dumps(dict(stage="iterate",iteration=it,cost=cost,damping=mu,accepted=accepted,
+                                  local_MA_max=float(abs(b.quantities(z)["MA"]).max()))),flush=True)
+        if not accepted or previous-cost<1e-15*max(1,cost):break
+    current=b.state(z);current.save(out);print(json.dumps(dict(stage="final",**report(current))),flush=True)
+
+def coframe(state,t,u):
+    P=state.fields([t],u);p,pt,pu,ptt,ptu,puu=P;S=2*p;L=state.L;r=state.rs(t);rt=state.rs(t,1)
+    E=L*L/S-pt*pt/S**2;F=-pt*pu/S**2;G=r*r/S-pu*pu/S**2
+    Et=-2*L*L*pt/S**2-2*pt*ptt/S**2+4*pt**3/S**3
+    Eu=-2*L*L*pu/S**2-2*pt*ptu/S**2+4*pt*pt*pu/S**3
+    Ft=-(ptt*pu+pt*ptu)/S**2+4*pt*pt*pu/S**3
+    Gt=2*r*rt/S-2*r*r*pt/S**2-2*pu*ptu/S**2+4*pu*pu*pt/S**3
+    a=np.sqrt(E);at=Et/(2*a);au=Eu/(2*a);bb=F/a;bt=Ft/a-F*at/a**2
+    c=np.sqrt(G-bb*bb);ct=(Gt-2*bb*bt)/(2*c)
+    om=(au-bt)/c
+    return a,bb,c,om,P
+
+def develop(state,out,nt,nu):
+    u=np.arange(nu)*2*np.pi/nu;ue=np.linspace(0,2*np.pi,nu+1)
+    a,b,c,om,P=coframe(state,0.,ue)
+    theta=cumulative_simpson(c,x=ue,initial=0.);closure=float(theta[-1]-2*np.pi)
+    theta*=2*np.pi/theta[-1]
+    th=theta[:-1];M=np.zeros((nu,3,3));M[:,:,0]=np.column_stack((0*th,np.sin(th),np.cos(th)))
+    M[:,:,1]=np.array([1.,0.,0.]);M[:,:,2]=np.column_stack((0*th,np.cos(th),-np.sin(th)))
+    def ode(t,y):
+        a,b,c,w,P=coframe(state,t,u);frame=y.reshape(nu,3,3);A=np.zeros((nu,3,3))
+        A[:,0,1]=-a;A[:,1,0]=a;A[:,1,2]=w;A[:,2,1]=-w
+        return np.einsum("nij,njk->nik",frame,A).ravel()
+    tt=np.linspace(0,1,nt);sol=solve_ivp(ode,(0,1),M.ravel(),t_eval=tt,rtol=2e-10,atol=2e-12)
+    if not sol.success:raise RuntimeError(sol.message)
+    frame=sol.y.T.reshape(nt,nu,3,3);P=state.fields(tt,u).reshape(6,nt,nu);R=np.sqrt(2*P[0])
+    X=R[:,:,None]*frame[:,:,:,0];Xt=np.empty_like(X)
+    for i,t in enumerate(tt):
+        a,_,_,_,_=coframe(state,t,u)
+        Xt[i]=P[1,i,:,None]/R[i,:,None]*frame[i,:,:,0]+R[i,:,None]*a[:,None]*frame[i,:,:,1]
+    f=np.fft.rfft(X,axis=1);freq=np.arange(f.shape[1],dtype=float);freq[-1]=0 if nu%2==0 else freq[-1]
+    Xu=np.fft.irfft(f*(1j*freq[None,:,None]),n=nu,axis=1)
+    rr=state.rs(tt)[:,None]
+    A=np.sum(Xt*Xt,axis=2)/state.L**2-1;B=np.sum(Xt*Xu,axis=2)/(state.L*rr);C=np.sum(Xu*Xu,axis=2)/rr**2-1
+    spec=abs((A+C)/2)+np.hypot((A-C)/2,B)
+    cap=state.cap.polar(state.p,np.array([state.cap.rho]),u)[0][:,0].T
+    U,ss,V=np.linalg.svd(cap.T@X[-1]);Q=U@V
+    seam=float(abs(cap@Q-X[-1]).max())
+    orth=float(abs(np.einsum("ntji,ntjk->ntik",frame,frame)-np.eye(3)).max())
+    np.savez_compressed(out,t=tt,u=u,X=X,Xt=Xt,Xu=Xu,metric_r=rr,L=state.L,cap_rotation=Q,metric_id=state.metric_id)
+    print(json.dumps(dict(stage="development",metric_id=state.metric_id,grid=[nt,nu],
+         world_Gram_sample_max=float(spec.max()),world_components=[float(abs(v).max()) for v in (A,B,C)],
+         equator_round_length_defect=closure,frame_orthogonality_error=orth,
+         actual_cap_position_seam=seam,ode_evaluations=sol.nfev,
+         scope="Actual periodic world integration. Nonzero cap seam must still be closed and audited; this is not a completed closed embedding.")),flush=True)
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument("mode",choices=["prepare","design","fixed","audit","develop"])
+    p.add_argument("source");p.add_argument("out",nargs="?")
+    p.add_argument("--J",type=int,default=30);p.add_argument("--K",type=int,default=14);p.add_argument("--steps",type=int,default=55)
+    p.add_argument("--peak",type=float,default=.01);p.add_argument("--radius",type=float,default=1.285)
+    p.add_argument("--support",type=float,default=.257);p.add_argument("--curvature",type=float,default=3.88)
+    p.add_argument("--amplitude",type=float,default=.520);p.add_argument("--geometry",type=float,default=2.)
+    p.add_argument("--curve-weight",type=float,default=.08);p.add_argument("--anchor-weight",type=float,default=40.)
+    p.add_argument("--closure-weight",type=float,default=8.);p.add_argument("--nt",type=int,default=161);p.add_argument("--nu",type=int,default=192)
+    a=p.parse_args()
+    if a.mode=="prepare":
+        prepare(a.source,a.out,a.J,a.K);print(json.dumps(report(State(a.out))),flush=True);return
+    state=State(a.source)
+    if a.mode in ("design","fixed"):solve_model(state,a.out,a)
+    elif a.mode=="audit":print(json.dumps(report(state,9,a.nu)),flush=True)
+    else:develop(state,a.out,a.nt,a.nu)
+if __name__=="__main__":main()

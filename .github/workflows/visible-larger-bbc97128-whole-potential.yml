@@ -1,0 +1,85 @@
+name: Visible larger bbc97128 whole radial potential
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-whole-potential.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_whole_potential.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [fixed, design]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Retrieve the same actual strong whole-surface input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          path=Path('input/wide.zip')
+          expected='386a00f3f1c2d5854b7a6b4832f360c2006893d8008ae9123628a0d7fef6e21d'
+          for attempt in range(6):
+              with path.open('wb') as f:
+                  q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15767778908/zip'],stdout=f)
+              if q.returncode==0 and hashlib.file_digest(path.open('rb'),'sha256').hexdigest()==expected:break
+              time.sleep(min(5*2**attempt,45))
+          else:raise RuntimeError('the exact strong wide input is unavailable')
+          zipfile.ZipFile(path).extractall('input/wide')
+          sha=hashlib.file_digest(Path('input/wide/wide.json').open('rb'),'sha256').hexdigest()
+          if sha!='7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd':raise RuntimeError('wrong reference bytes')
+          print(json.dumps(dict(run=47194161338,artifact=15767778908,zip_sha256=expected,reference_sha256=sha)))
+          PY
+      - name: Solve the complete potential and develop its actual spatial map
+        shell: bash
+        env:
+          ARM: ${{ matrix.arm }}
+        run: |
+          set -euo pipefail
+          script=topics/visible-flex-larger-amplitude/computations/bbc97128_whole_potential.py
+          python "$script" prepare input/wide/wide.json output/initial.npz --J 30 --K 14 | tee output/prepare.jsonl
+          python "$script" "$ARM" output/initial.npz output/solved.npz --J 30 --K 14 --steps 45 --peak .01 | tee output/solve.jsonl
+          python "$script" audit output/solved.npz --nu 128 | tee output/scalar-audit.json
+          python "$script" develop output/solved.npz output/developed.npz --nt 161 --nu 192 | tee output/world-audit.json
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Scalar-potential calculations. The fixed arm retains its serialized radial metric; design changes it. Actual world development is checked separately.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-whole-potential-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
