@@ -1,6 +1,6 @@
 'use strict';
 // R241. All derivatives in the six transport equations hold physical azimuth fixed.
-function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub, meanShift=0}) {
+function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub, meanShift=0, dense=null}) {
     const rays = u.length;
     const states = new Float64Array(6*rays);
     const initial = chartBasis(0,u);
@@ -19,6 +19,10 @@ function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub, meanShift=0}) {
         const chart=chartBasis(l,u);
         const z=y[i].map((v,j)=>(1-t)**2*(1+2*t)*v+t*(1-t)**2*h*fy[i][j]+t*t*(3-2*t)*y[i+1][j]+t*t*(t-1)*h*fy[i+1][j]);
         const dz=y[i].map((v,j)=>6*t*(t-1)*(v-y[i+1][j])/h+(1-4*t+3*t*t)*fy[i][j]+(3*t*t-2*t)*fy[i+1][j]);
+        if(dense)for(let k=0;k<z.length;k++){
+            const a=dense[i][0][k],b=dense[i][1][k],p=t*t*(1-t)**2,dp=2*t*(1-t)*(1-2*t);
+            z[k]+=p*(a+t*b);dz[k]+=(dp*(a+t*b)+p*b)/h;
+        }
         for(let a=0;a<rays;a++) {
             const [sin,cos,J=1,vel=0]=chart[a];
             let M=0,N=z[K],Mu=0,Nu=0,Ml=0,Nl=dz[K];
@@ -74,4 +78,5 @@ function signedBody({K, g, y, u, rho, chartBasis, pr, fy, sub, meanShift=0}) {
     }
     return {fullGram,distance,tangentD,frameError,measuredC:maxForcing,rays,nodes:g.length};
 }
+signedBody.supportsDense=true;
 module.exports={signedBody};

@@ -200,10 +200,10 @@ function bandSolve(cells,K,bcs,rhss){
     return rhs
 }
 // Only the N rows listed in the theorem are imposed; both M traces and the final N mean are evaluated.
-function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null,equatorBuilder=null,linearSolver=bandSolve){
+function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=null,equatorBuilder=null,linearSolver=bandSolve,radialRule=null){
     let end=1.5949426040405668,pr=makeProfile(meta),grid=[...new Set([...Array.from({
         length:n+1
-    },(_,j)=>j*end/n),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
+    },(_,j)=>j*end/n),...(radialRule?[.8]:[]),...pr.knots.filter(x=>x>0&&x<end)])].sort((a,b)=>a-b);
     let pa=t=>[...pr.at(t),t],pp=grid.map(pa),pm=grid.slice(0,-1).map((x,i)=>pa((x+grid[i+1])/2)),p=ports(eq,raw,K,pp.at(-1)[0]),d=2*K+1,ng=12*K+32,nx=grid.length;
     let S=Array.from({
         length:ng
@@ -311,7 +311,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
     for(let j=0;j<K;j++)co[j]=fixedC[j]||0;
     let norm=(a)=>a.reduce((s,v)=>s+v*v,0),peak=a=>Math.max(...a.map(Math.abs));
     function read(y,edge,alpha,jac){
-        let F=[],H=[],cells=[],node=y.map((v,i)=>fun(v,pp[i],jac)),neg=1e9;
+        let F=[],H=[],cells=[],dense=[],node=y.map((v,i)=>fun(v,pp[i],jac)),neg=1e9;
         if(meanRow) {
             for(let k=0;k<K;k++) F.push(y[0][k]);
             F.push(1+meanRow.reduce((v,w,j)=>v+w*y[0][K+j],0));
@@ -319,6 +319,15 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
             for(let k=0;k<=K;k++) F.push(y[0][K+k]-(alpha*edge.B[k]-(k===0?1-alpha:0)));
         }
         for(let j=0;j<nx-1;j++){
+            if(radialRule) {
+                const cell=radialRule({y0:y[j],y1:y[j+1],t0:grid[j],t1:grid[j+1],
+                    evaluate:(z,t,wantJac)=>fun(z,pa(t),wantJac),left:node[j],right:node[j+1],jacobian:jac});
+                F.push(...cell.F);
+                neg=Math.min(neg,cell.negative_margin,node[j].neg,node[j+1].neg);
+                if(jac)cells.push([cell.lo,cell.hi]);
+                dense.push(cell.bubble.map(row=>Array.from(row)));
+                continue;
+            }
             let h=grid[j+1]-grid[j],a=node[j],b=node[j+1],mid=y[j].map((v,i)=>(v+y[j+1][i])/2+h*(a.f[i]-b.f[i])/8),m=fun(mid,pm[j],jac);
             neg=Math.min(neg,a.neg,b.neg,m.neg);
             let lo=jac?new Float64Array(d*d):null,hi=jac?new Float64Array(d*d):null;
@@ -340,7 +349,7 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
         let hv=[...y[0].slice(0,K),...y.at(-1).slice(0,K),y.at(-1)[K]];
         H=hv.map((v,i)=>v-edge.H[i]);
         return {
-            F,H,cells,neg
+            F,H,cells,neg,...(radialRule?{dense,node_derivatives:node.map(z=>Array.from(z.f))}:{})
         }
     }
     if(derivative) {
@@ -379,14 +388,15 @@ function originalFull(eq,raw,meta,K,n,fixedC,prior=null,onStep=null,derivative=n
     }
     const final = read(y,target,1,false);
     return {
-        K,grid,y,c:co.slice(0,K),z:co.slice(K),history,final:{
+        K,grid,y,c:co.slice(0,K),z:co.slice(K),history,
+        ...(radialRule?{radial_rule:'lobatto6',dense:final.dense,node_derivatives:final.node_derivatives}:{}),final:{
             f:peak(final.F),left:final.H.slice(0,K),right:final.H.slice(K,2*K),
             mean:final.H.at(-1),neg:final.neg,gap:equatorBuilder?equatorBuilder(eq,y[0],[],hex).G:target.l.gap,coneJ:target.r.Jmin
         }
     };
 }
 // Develop the full Cartesian frame at fixed physical azimuth, then differentiate the developed map on an independent grid.
-function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=null){
+function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=null,edgeReader=null){
     let K=sol.K,g=sol.grid,y=sol.y,d=2*K+1,pr=makeProfile(meta),p=ports(eq,raw,K,pr.at(g.at(-1))[0],nang),ll=p.left(sol.c),rr=p.right(sol.z),u=rr.values.map(r=>r[0]),jac=rr.values.map(r=>r[3]);
     let c=eq.core_coefficients_hex.map((v,i)=>hex(v)+(sol.c[i]||0)),freq=eq.core_frequencies;
     let v=Array.from({
@@ -498,8 +508,12 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=nul
         }
         return f
     }
-    let fy=g.map((t,i)=>fun(y[i],t)),maxF=0,maxH=0,minN=1e9,gram=0,compat=0,Kpeak=0,sup=1e9,rad=0,area=1e9;
-    if (bodyReader) return bodyReader({K,g,y,u,rho,chartBasis,pr,fy,sub,meanShift});
+    if(sol.radial_rule==='lobatto6'&&(!sol.dense||!sol.node_derivatives||sol.dense.length!==g.length-1))
+        throw Error('The actual sixth-order field requires its original dense words.');
+    let fy=sol.node_derivatives||g.map((t,i)=>fun(y[i],t)),maxF=0,maxH=0,minN=1e9,gram=0,compat=0,Kpeak=0,sup=1e9,rad=0,area=1e9;
+    if(bodyReader&&sol.dense&&bodyReader.supportsDense!==true)
+        throw Error('This reader does not reconstruct the actual sixth-order dense field.');
+    if(bodyReader)return bodyReader({K,g,y,u,rho,chartBasis,pr,fy,sub,meanShift,dense:sol.dense||null});
     let end=[...ll.values,...rr.values].length;
     let trace=[ll,rr].map((arr,j)=>{
         let out=[0,0],b=chartBasis(j?g.at(-1):0,arr.values.map(v=>v[0])),zx=j?y.at(-1):y[0];
@@ -571,10 +585,12 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=nul
     for(let i=0;i<g.length-1;i++){
         let h=g[i+1]-g[i],n=Math.max(sub,Math.ceil(h/.001)),mlo=buf(),mhi=buf(),mm=buf();
         function coeff(t){
-            return y[i].map((v,j)=>(1-t)**2*(1+2*t)*v+t*(1-t)**2*h*fy[i][j]+t*t*(3-2*t)*y[i+1][j]+t*t*(t-1)*h*fy[i+1][j])
+            return y[i].map((v,j)=>(1-t)**2*(1+2*t)*v+t*(1-t)**2*h*fy[i][j]+t*t*(3-2*t)*y[i+1][j]+t*t*(t-1)*h*fy[i+1][j]+(sol.dense?t*t*(1-t)**2*(sol.dense[i][0][j]+t*sol.dense[i][1][j]):0))
         }
         function vals(t,box,audit=false){
             let co=coeff(t),[r,rp,rpp]=pr.at(g[i]+t*h),ds=audit?y[i].map((v,j)=>6*t*(t-1)*(v-y[i+1][j])/h+(1-4*t+3*t*t)*fy[i][j]+(3*t*t-2*t)*fy[i+1][j]):null;
+            if(ds&&sol.dense)for(let j=0;j<ds.length;j++)
+                ds[j]+=(2*t*(1-t)*(1-2*t)*(sol.dense[i][0][j]+t*sol.dense[i][1][j])+t*t*(1-t)**2*sol.dense[i][1][j])/h;
             let bchart=chartBasis(g[i]+t*h,u);
             for(let j=0;j<nang;j++){
                 let S=bchart[j][0],C=bchart[j][1],J=bchart[j][2]||1,vel=bchart[j][3]||0,M=0,N=co[K],Mu=0,Nu=0;
@@ -624,6 +640,10 @@ function audit(sol,eq,raw,meta,nang=512,sub=5,bodyReader=null,equatorBuilder=nul
     }
     let target=rr.values.map(z=>z.slice(4)),dz=final.reduce((s,v,j)=>s+v[0][2]-target[j][0][2],0)/nang,ej=Array(6).fill(0);
     for(let j=0;j<nang;j++)for(let a=0;a<6;a++)ej[a]=Math.max(ej[a],Math.hypot(...final[j][a].map((x,k)=>x-target[j][a][k]-(a===0&&k===2?dz:0))));
+    if(edgeReader) {
+        const [r,r_s,r_ss]=pr.at(g.at(-1));
+        edgeReader({K,s_m:g.at(-1),r,r_s,r_ss,u:Array.from(u),final,target,dz});
+    }
     return {
         ...(free?{actual_equator:{x0:free.x0,y0:free.y0,G:free.G,exact_mean_shift:free.exact_mean_shift}}:{}),K,nang,full_rows:[maxF,maxH],minimum_minus_N:minN,full_edge:trace,gram,compat,curvature:Kpeak,area,support:sup,radius:rad,height:dz,translated_six:ej
     }
@@ -634,7 +654,7 @@ const crypto = require('node:crypto');
 const path = require('node:path');
 
 function run(args) {
-    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator','--linear-solver','--raw-modes'];
+    const known = ['--support','--raw','--fixed','--physical','--parameters','--case','--order','--radial','--rays','--sub','--out','--field','--joint','--seed','--checkpoint','--warm-field','--jacobian','--support-max-mode','--equator','--linear-solver','--raw-modes','--radial-rule','--edge-jets'];
     const opt = {};
     for (let i=0; i<args.length; i+=2) {
         if (!known.includes(args[i]) || !args[i+1]) throw Error('Unknown or unpaired option: '+args[i]);
@@ -686,11 +706,15 @@ function run(args) {
     const solverKind=opt['linear-solver']||'band';
     if(!['band','structured'].includes(solverKind)) throw Error('Unknown original linear system solver.');
     const linearSolver=solverKind==='structured'?require('./structured_shoulder_linear.cjs').structuredSolve:bandSolve;
+    const radialName=opt['radial-rule']||'hermite-simpson';
+    if(!['hermite-simpson','lobatto6'].includes(radialName))throw Error('Unknown original radial rule.');
+    const radialRule=radialName==='lobatto6'?require('./lobatto6_shoulder_cell.cjs').lobatto6Cell:null;
     const mode=opt.equator||'fixed';
     if(!['fixed','free'].includes(mode)) throw Error('Unknown equator boundary condition.');
     const equatorBuilder=mode==='free'?require('./free_equator_geometry.cjs').freeGeometry:null;
     const binding = {inputs:params.inputs,raw:rawSHA,support:supportSHA,cut:params.cut_hex,chart:params.chart_falloff_hex};
-    if(equatorBuilder) binding.equator=mode;
+    if(equatorBuilder)binding.equator=mode;
+    if(radialRule)binding.radial_rule=radialName;
     const write = (to,data) => {
         fs.writeFileSync(to+'.partial',JSON.stringify(data)+'\n');
         fs.renameSync(to+'.partial',to);
@@ -720,14 +744,15 @@ function run(args) {
         const response=mode==='free' ? require('./free_raw_joint_schur.cjs').endpointResponse : require('./raw_joint_schur.cjs').endpointResponse;
         if(opt['raw-modes'] && mode!=='free') throw Error('Mode selection requires a reconstructed equator.');
         const control=mode==='free' ? (opt['raw-modes']?opt['raw-modes'].split(',').map(Number):null) : Number(opt['support-max-mode']||16);
-        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,control),equatorBuilder,linearSolver);
+        const actual=originalFull(support,raw,fixed,order,radial,changes,prior,null,data=>response(data,control),equatorBuilder,linearSolver,radialRule);
         write(opt.jacobian,{binding,...actual});
         return;
     }
     const checkpoint = opt.checkpoint ? field=>write(opt.checkpoint,{binding,field}) : null;
-    const field = originalFull(support, raw, fixed, order, radial, changes,prior,checkpoint,null,equatorBuilder,linearSolver);
+    const field = originalFull(support, raw, fixed, order, radial, changes,prior,checkpoint,null,equatorBuilder,linearSolver,radialRule);
     if (checkpoint) checkpoint({...field,alpha:1});
-    const frame = audit(field,support,raw,fixed,rays,sub,null,equatorBuilder);
+    const edgeReader = opt['edge-jets'] ? jets=>write(opt['edge-jets'],{binding,field_sha256:digest(JSON.stringify({binding,field})+'\n'),order,radial,rays,...jets}) : null;
+    const frame = audit(field,support,raw,fixed,rays,sub,null,equatorBuilder,edgeReader);
     const out = {binding, input_sha256: params.inputs, case:name, order, radial, actual_nodes: field.grid.length,
         retained_angle_count:12*order+32, frame_rays:rays, minimum_RK4_substeps:sub, history:field.history,
         endpoint:field.final, endpoint_l2:Math.hypot(...field.final.left,...field.final.right,field.final.mean), frame};

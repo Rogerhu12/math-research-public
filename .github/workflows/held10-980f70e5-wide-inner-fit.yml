@@ -1,4 +1,4 @@
-name: Held10 free equator and fixed 988d shared curve through order 64
+name: Held10 fixed-to-free bootstrap on shared 988d through order 64
 'on':
   push:
     branches:
@@ -19,7 +19,7 @@ concurrency:
   cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: a09f72151ef775a4ecc9ffaff149d7209c6765d4
+  RULES_READ: 46f95ea53961098640118337c82658b1c2f4460c
 jobs:
   shoulder:
     runs-on: ubuntu-24.04
@@ -50,6 +50,10 @@ jobs:
         git -C "$RUNNER_TEMP/shared-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
         node --version
         python3 --version
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python3 -m py_compile "$S/cloud_shared_shoulder.py"
+        node "$S/verify_lobatto6.cjs" > "$P/lobatto6-method-check.json"
+        node "$S/verify_dense_body.cjs" > "$P/dense-body-check.json"
         PRIOR="${RESTORE_RUN:-}"
         if [[ -z "$PRIOR" && "$GITHUB_RUN_ATTEMPT" -gt 1 ]]; then PRIOR="$GITHUB_RUN_ID"; fi
         if [[ -n "$PRIOR" ]]; then
@@ -62,7 +66,7 @@ jobs:
         git rev-parse HEAD > "$P/numerical-source-head.txt"
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         sha256sum "$S/shared_raw_shoulder.cjs" "$S/cloud_shared_shoulder.py" "$S/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json" > "$P/inputs.sha256"
-    - name: Original orders 16 and 24, free equator and physical Cartesian readback
+    - name: Original fixed-equator bootstrap, then free orders 16 and 24 with full edge jets
       timeout-minutes: 80
       run: |
         set -euo pipefail

@@ -46,7 +46,7 @@ function fixedChartBody(eq,options={}) {
         const x=Math.max(0,Math.min(1,l/chartEnd));
         return [1-x*x*x*(10-15*x+6*x*x),-30*x*x*(1-x)**2/chartEnd];
     }
-    return function fixedBody({K,g,y,pr,fy,sub=3,meanShift=0}) {
+    const reader=function fixedBody({K,g,y,pr,fy,sub=3,meanShift=0,dense=null}) {
         if(4*K>=n)throw Error('Reference angle count must resolve the input.');
         if(y[0].slice(0,K).some(v=>v!==0))
             throw Error('This zero-initial-error reader requires the actual free equator M=0.');
@@ -73,6 +73,10 @@ function fixedChartBody(eq,options={}) {
             for(let k=0;k<z.length;k++){
                 z[k]=(1-t)**2*(1+2*t)*y[i][k]+t*(1-t)**2*h*fy[i][k]+t*t*(3-2*t)*y[i+1][k]+t*t*(t-1)*h*fy[i+1][k];
                 dz[k]=6*t*(t-1)*(y[i][k]-y[i+1][k])/h+(1-4*t+3*t*t)*fy[i][k]+(3*t*t-2*t)*fy[i+1][k];
+                if(dense){
+                    const a=dense[i][0][k],b=dense[i][1][k],p=t*t*(1-t)**2,dp=2*t*(1-t)*(1-2*t);
+                    z[k]+=p*(a+t*b);dz[k]+=(dp*(a+t*b)+p*b)/h;
+                }
             }
             for(let j=0;j<n;j++){
                 const J=1+w*qp[j],V=wp*q[j],adv=V/J;
@@ -138,5 +142,7 @@ function fixedChartBody(eq,options={}) {
         return {kind:'finite fixed-reference-angle trial, not a continuous certificate',rays:n,nodes:g.length,steps,
             fullGram:maxGram,distance:maxDistance,tangentD:maxTangent,frameError:maxFrame,measuredC:maxForcing,minJ,minAbsN,meanShift};
     };
+    reader.supportsDense=true;
+    return reader;
 }
 module.exports={fixedChartBody};

@@ -111,7 +111,7 @@ function lobatto6Cell({y0,y1,t0,t1,evaluate,left,right,jacobian=true,guess=null}
         const a=(y[0][k]-H1[k])/(c[1]*c[1]*(1-c[1])**2),b=(y[1][k]-H2[k])/(c[2]*c[2]*(1-c[2])**2);
         bubble[1][k]=(b-a)/(c[2]-c[1]);bubble[0][k]=a-c[1]*bubble[1][k];
     }
-    return {F,lo,hi,bubble,stage_y:y,stage_residual:final.peak,iterations};
+    return {F,lo,hi,bubble,stage_y:y,stage_residual:final.peak,iterations,negative_margin:Math.min(...final.f.map(v=>v.neg===undefined?Infinity:v.neg))};
 }
 function denseBubble(bubble,t,h,derivative=0) {
     const p=t*t*(1-t)**2,dp=2*t*(1-t)*(1-2*t);

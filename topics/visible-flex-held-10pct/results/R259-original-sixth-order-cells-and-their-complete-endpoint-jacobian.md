@@ -83,3 +83,17 @@ node verify_lobatto6.cjs
 ~~~
 
 [原单元与完整消元](../scripts/resume_980f70e5/lobatto6_shoulder_cell.cjs) · [确切代数和独立检验](../scripts/resume_980f70e5/verify_lobatto6.cjs) · [原完整空间残差](R250-complete-signed-body-residuals-in-the-original-angular-chart.md)
+
+
+## 接入原肩及双坐标同场核对
+
+原入口 `shared_raw_shoulder.cjs` 新增可选 `--radial-rule lobatto6`；省略时仍执行原来的 Hermite–Simpson。新方法的场明确保存每格两个 bubble 系数及共同原节点导数；audit、固定参考角六体和独立物理角六体读回同一个 quintic 场及其真实径导。不支持 dense 场的读回器直接拒绝，不能默默按旧三次场解释。新径网显式含原经线全部分段点及图退出点 .8。跨方法只允许显式 warm start 后重解原非线性方程；绑定相异的方法检查点不能冒原方法继续。
+
+独立检查 `verify_dense_body.cjs` 取非零变化角图 $q(\xi)=-.12\sin(2\xi)$，实际变化 $\eta(\ell)$、非零两组内部 bubble、128个角。相同最大步长 .001、实际801个步，在两个不同角坐标直接发展全部六个原有号体，得到原Gram峰
+$6.694856572199344\,10^{-7}$ 与
+$6.694856572197097\,10^{-7}$，差
+$2.2467548925920316\,10^{-19}$。
+这检验两种读回使用同一真实 dense 场及全部对流；它仍是独立制造输入，**不是原肩返回或全域误差证明**。
+
+原 audit 还新增末端只读回调及可选 `--edge-jets` 工件，记录同物理角的
+$(X,X_\ell,X_u,X_{\ell\ell},X_{\ell u},X_{uu})$、原锥对应六jet、唯一实际均值竖移与场SHA。它不更改原方程、原端行、发展或默认返回；用于后续真实空间接缝，不把六jet范数压缩为一条坡行。
