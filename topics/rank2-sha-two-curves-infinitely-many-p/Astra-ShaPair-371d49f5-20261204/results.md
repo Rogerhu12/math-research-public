@@ -35,3 +35,5 @@ R12的[局部支撑与完整通常Selmer投影补篇](results/R12-supplement-loc
 R11的[真实高层迹补篇](results/R11-supplement-eventual-nonzero-original-high-shell-traces.md)：每个充分大普通p的原Π_p J在所有充分深的每一个本原p幂节点均非零，证明来自有界导数测度的逐层有限Fourier反演，未给随p一致的起始深度。任何全投影锚的D²U在这些实际节点必须取同样非零值。
 
 - [R13](results/R13-paired-split-auxiliaries-and-original-robert-depth.md) 及 [首正ordinary权补篇](results/R13-supplement-ordinary-positive-auxiliary-jets.md)：两共轭辅助素同时入原Bley/BKS复形，完整diagonal真迹在anticyclotomic商保原cofactor余秩；逐kernel norm与完整ST根纤维给两个实际Euler作用，把中心深度送到第一正中央权p−1。仅此阶的阶乘是单位，未外推所有正Taylor系数。
+
+- [R14](results/R14-paired-split-auxiliaries-and-linear-heegner-elements.md) 及 [完整普通权盘补篇](results/R14-supplement-the-full-ordinary-central-weight-disk.md)：在两个原 common800 向量的真实非水平 Q-邻居上，逐项核 split 局部 Gauss 因子、相反 Fourier 标记及未归一轨道平方，给整群环的同一 theta 平方比较；原 cofactor 余秩至少3迫原线性元素落入 I²。还给模 norm 元素的整个有界普通权盘恒等式；参考行是单位。没有证明线性增广条件对无穷研究素数失败。

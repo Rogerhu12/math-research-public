@@ -29,15 +29,11 @@ R4 在共同导子800曲线上分离两行原始首壳的 Mordell–Weil 空间�
 R6 已逐项核对 CH Prop3.8/Th3.9、BDP Th4.6、同一 Hall lift 的角相位与 Frobenius 搬运：在 #55 的 F=Q(√−150015) 上，原两个完整 Hall 点同一批 q、同一 ℓ>x^0.67 同时非挠，真实增广深度均为偶，且小于 (ℓ−1)/2−ℓ^η0（η0<1/134）。首存活导数给两原 usual Selmer 非零类，在 q 严格。补篇研究素数正下对数密度，每 ℓ 可有至少 ℓ^δ 个共同辅助圆。未排两行 r≥2，第一增广非零仍欠；不能把此进展称完成。来源母题的非消失/筛/短乘子/首存活类都按准确文件名读取并引用。主代理已全文读 #55 R3、R5；最新 R7 的 b≤e 不能反用。
 
 
-R7：原单对角 S_(4t,4t,d) 在惰p模p恰截到 t=(p²−4p−1)/4 且端项为单位；同号首Hankel阶+1子式为p单位。这既给显式非零首子式，也精确排除按全部p,n一致的惯性n²/p基线。没有把其有限尺度结论当固定p的渐近斜率。
+R7、R8 给原对角有限惰素终止阶及同一实际 pivot 的两变量整除基线；后者必须从预算扣除，尚无剩余二阶预算闭合。完整公式和分母在 results.md 指向的原文件。
 
-R8：原固定 sigma 及所有原标记在 v(e)=p/(p²−1) 的同一两变量缩放整化，给 v(hkl)≥v(k!l!)−floor(p(k+l+1)/(p²−1))。同一最早列非零子式的固定惰p斜率至少4/(p²−1)，必须从R2整数中扣除。补篇计算实际整因子的总二阶常数及原清极复上界；剩余导子型项仍未闭。#52 R9/R10 与 #55 R13 已读：原联合first Bockstein无条件全指数1；一导数全深属于MW的profinite二次外幂，但未证明其无穷分量非零。
+R9 的固定属三纯角向对应 Γ 在7/11的整与有理AJ均非零、全部有限条件已付清；q=167/263的指定D与负角色影给相反Frobenius线非零配对。精确脚本及独立JS核过坐标、群阶；Γ非挠不等于指定原cross的compact值，尚无通常Sha结论。
 
-R9：对一组真实原有理点构造属三V4曲线及第三椭圆商C，原cross cycle是指定D经同一纯角向Γ的像。q=47/79真实graph-Frobenius影分别给非零7/11部，独立精确脚本核过全部坐标、原点修正和群阶；H0(V/T)=0付清整AJ到有理AJ，故Γ几何上非挠。尚未得到原cross的零链、原compact值或无穷研究素数。#52普通桥R12 `6c7ea6b`已完整读取，与本会草稿重复，直接引用、不另登记。
-
-新增文献核对：Sgobba 2026-12-01已刊Artin型平均定理的尾条件不能用于本题满tame指标；Hexagon 2611.01069所假定的一般Kummer复合域Dedekind GRH不由指定Lean的Dirichlet主定理给出，未使用该未公认论证。Ellenberg–Logan–Srinivasan 2412.02015的标准shadow函子性已核原文§2；R9直接写明本对应的HS与specialization证明，不套其大单值群假设。
-
-R9续：同一非零AJ在7/11满足四维角向张量的全部Bloch–Kato有限条件，7的乘法约化单独付清N/φ。真正图在q=167/263有负二次角色，其影与指定D给相反Frobenius线的非零Weil配对；完整local finite–singular函子性已证，仍无原两曲线compact的识别。独立JS精确实现复算全部数据。
+补充文献：Sgobba已刊Artin型平均定理的尾条件不覆盖本题满tame指标；Hexagon 2611.01069所用一般Kummer域GRH不由指定Lean的Dirichlet定理给出。Ellenberg–Logan–Srinivasan 2412.02015 §2的shadow函子性已核，R9另付本对应的HS与specialization，不套大单值群假设。
 
 R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集合上，证明 v_(4/p²)(U)≥0，所有n次原t-jet的负估价≤floor(4n/p²)。因此该集合真实移动素数尾归一后为零；完整支付范数，没有逐p隐藏常数。普通Euler角列另由整数值多项式给精确移动费用，固定列数是O(n)。此结论只关于原旧代表；下一条改选代表支付 proper tame。
 
@@ -45,7 +41,9 @@ R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程�
 
 R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。补篇证明四路径的v≠p中央项全部为零；同一几何U的通常非阿贝尔Selmer集投影到三个完整通常阿贝尔Selmer空间是双射，故lift-existence本身不约束原Sha。即使p处值非零，#55 R4仍只给∂rank非零，须原Selmer上界或原导数保阶比较。
 
-R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗；仍缺与原线性周期的整群环比较及无穷失败。
+R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗。
+
+R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。尚无此条件的无穷失败；真实点下降与双原Robert平移乘积正在审核。
 
 ## 同步、规则与环境
 
@@ -56,8 +54,8 @@ R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS�
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R13 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R14 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`fe7c45b483b8a58deae5e823f6f71a8172376cf0`；根与本题 README 差异均为空；检查时间 2026-12-04T04:57:33.595144+08:00。
+最近实际公库 pull/rebase：`f9758e6c25ec71ad75eb90f6bb15c43f55a4ef65`；根与本题 README 差异均为空；检查时间 2026-12-04T05:07:23.544422+08:00。
 <!-- LIVE_PULL_END -->

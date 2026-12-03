@@ -40,6 +40,8 @@ R11 已改变固定方程的代表：对每一原具名行有一个固定 U，�
 
 R12补篇进一步证明同一真实二步商的通常非阿贝尔Selmer集投影为双射，覆盖全部通常阿贝尔Selmer类。因而对路径的几何可提升性再作存在论证不能缩小原Selmer空间；所缺须是独立的全局数量控制或保阶的Euler系统比较。
 
-## 配对辅助的线性接口
+## 配对辅助的实际非消失缺口
 
-R13已付双split辅助同一anticyclotomic商的完整diagonal原Robert cofactor及第一正权p−1；需要保标记、整分母的common800 theta平方比较，再将低阶增广约束转成同批研究p的实际失败。全特征零角色恒等的trivial-character差、q−1分母和高权阶乘均须保留。
+R13与R14已付清同一anticyclotomic商的完整diagonal原Robert cofactor、第一正权p−1、真正common800 theta平方及完整普通权盘。r_{d,p}≥3迫同一原线性群环元素在I²，参考行是单位；trivial-character差是norm元素，未除以p部分的轨道度。
+
+还须证明该线性增广条件对同批无穷研究p的真实辅助失败，或给独立原通常Selmer上界。真点的固定伴随E685/E1095下降可把低阶读数放入固定rank1 MW类，但其p-local非消失以及同p的辅助类非零都须证明；不能从全Q-orbit非挠或无权Hecke迹替代。正在核双原Robert真实平移乘积，需保其新增旧角色与权，不能将不同角色的cofactor秩混同。
