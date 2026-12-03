@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 06:46 UTC。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 07:30 UTC。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -87,3 +87,22 @@ R9 还对 #17 R6 的实际 $R_*$ 区分出完整 Mellin 函数的有理来源。
 
 
 [R11](results/R11-original-inert-direction-and-true-hesse-coefficients.md)把同一原全局minor列L与局部行R保持在等式 pM_g(U)=R(U)L(aU,iaU)，a=p(p²−1)。C2与C3各含全局列和局部行的导数，不能删掉后者。两个原扭曲在共同principal-unit群上有同一(1,i)切向，不能当成两个独立方向。整对称标量F=e^t+e^(-t)+e^s+e^(-s)−4的轴Hessian均为单位而沿(1,±i)均恰四阶，故轴非退化本身不能给原小阶；这一模型未替换原单位。
+
+## 原第三位的整 Frobenius 截断与全局来源
+
+R12 在固定四步代数系统上得到真正的整提升问题。在所有充分大的有理素数，次数 $p$ 的矩阵 $pI-N_4$ 的 Smith 因子为 $1,1,1,p^4$；唯一阻碍 $S_0+pS_1+p^2S_2+p^3S_3\bmod p^4$ 恰检测两原权 $p$ 量的共同整除。在惰素，它等价于原叶 $Y^{p+1}=0$ 截断上八维系统的规范整水平 Frobenius 提升，预先指定两分次块上的映射为 $\operatorname{diag}(p^3,p^2,p,1)$ 和 $I_4$。在全部充分大的有理素数，最低方程到次数 $3p$ 已有非零模 $p$ 障碍，来自原 $c_3(d)$；与次数 $p$ 同一模四类的 $5p$ 也有障碍，来自原 $c_5(d)$。这一后续失败不决定次数 $p$ 的 Smith 类，却排除用原规范化延长到整条水平叶。惰素的普通泛点 $p$ 曲率也已直接查到非零分量。[R12完整证明](results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md)
+
+Gros–Le Stum–Quirós，定义 3.5、命题 3.6 的 $p^m$ 曲率在特征 $p$ 上把切向生成元送到次数 $p^{m+1}$ 的除幂微分算子；定理 4.13 的除 Frobenius 还需强提升并作用于完整算子层。二者未估计固定次数 $p$ 处的 $p^4$ Smith 类。Lam–Litt 预印本定义 2.2.5 的整性要求每个相关素处从初项至 $g(p)$ 的所有次数都整，且 $g(p)/p\to\infty$。上述实际 $3p$ 阻碍已使同一叶不满足此前提，即便只选保留原模四类的次数也会碰到 $5p$。 [Gros–Le Stum–Quirós](https://ems.press/content/serial-article-files/41095) [Lam–Litt](https://arxiv.org/pdf/2501.13175)
+
+Borger–Buium 的算术 jet 由系数方向的 Fermat 商构造，几何变量的 Hasse–Schmidt jet 另有定义；多素版本预先选定有限素数集。Borger–Saha 定理 1.2、1.3 在固定剩余特征上给椭圆群的原始 $\delta$ 特征（按群 Frobenius 能否提升，阶为一或二）及其到 de Rham 正合列的比较。Buium–Poonen 定理 3.5 确实把允许开集内典范提升 CM 点的整数加权像在 $A(R)_{\rm tors}+pA(R)$ 中的成员关系，化为该素处互反函数的加权值为零。定理没有计算指定一整圈的该值，局部 $p$ 可除性尚未与原整属类或原 $p^4$ Smith 类相等。 [Borger–Buium，注 1.3、§7](https://doi.org/10.1007/s00029-010-0054-7) [Borger–Saha](https://maths-people.anu.edu.au/~borger/papers/_all/IsocrystalsAssociatedToArithmeticJetSpaces.pdf) [Buium–Poonen，定理 3.5](https://math.mit.edu/~poonen/papers/local.pdf)
+
+Kazalicki–Scholl 定理 2.1 给一种真的跨素数模 $p^4$ 比较。若整全纯权五模形式的尖点 Fourier 系数为 $a(n)$，其类属于由 $X^2-A_pX+\varepsilon_p p^4$ 消去的纯二维分量，$\varepsilon_p$ 为单位，则原定理在 $n=p$ 给 $\varepsilon_p a(p)\equiv A_p a(1)\pmod{p^4}$。纯权四使 Frobenius 迹的复绝对值至多 $2p^2$。这是一个比反复检查有限层更具体的可能联系。应用必须给原读数到真正的、带 Frobenius 的模曲线 de Rham 类的保精度比较，并有非零初系数；原权一中央量恰为零，原来的几何 Taylor 坐标也并非尖点的 Fourier 坐标。已有 R12 的单长度截断没有给该鉴定。 [Kazalicki–Scholl，§2、定理 2.1、5.1](https://web.math.pmf.unizg.hr/~mkazal/reprints/rham.pdf)
+
+兄弟会话 [#16 R7](../Astra-2Sha-a091f83b-20261203/results/R7-fixed-dual-functions-for-every-original-additive-division-packet.md) 已证明原各个加法 Fourier 分点包的非零、精确分母与归一化高度界；中央二、三阶的乘法对数矩仍可抵消。[#17 R7](../Astra-ShaPair-4ec5e805-20261203/results/R7-norm-and-squareclass-data-do-not-bound-mellin-order.md) 用范数 73 的一对共轭同源差分保留全范数恒等、匹配平方类和固定横向单位，且对充分大惰素把阶提高二，其除子在 73 处已改变。R9/R10 所刻画的最小有理源与这些对照有真实区别；仍缺把这个区别传给无限多个研究素数上原低阶系数的定理。
+
+[#16 R8](../Astra-2Sha-a091f83b-20261203/results/R8-original-low-mellin-coefficients-as-division-traces-on-the-universal-vector-extension.md) 在同一通用向量扩张 $E_1^\natural$ 上给出固定函数 $H,W$，以原始分点的归一化加权 $\log_p^2 W,\log_p^3 W$ 迹的极限读原二阶系数与二阶为零时的原三阶系数。每个固定惰素的误差估价至少 $n-O_p(1)$。这些迹含 $p$ 进对数、需取深度极限；现有等式未认同纯动机的有界代数整数 Frobenius 迹。[#16 R9](../Astra-2Sha-a091f83b-20261203/results/R9-a-fixed-geometric-path-realizing-the-real-quadratic-unit.md) 在固定亏格三曲线上以两有理点之间的路径给实二次单位 $\epsilon^2$，其局部 Kummer 类每个 $p$ 都非零。对所有合适的 $p$，这个实际二步商的全局 Selmer 集合投影到两曲线完整的一层通常 Selmer 空间满射，也投到完整局部晶体集合满射。全局单位线恰填满混合中心。由此已知一次真正的全素非零现象，却没有削减原两群的余秩。
+
+Matsusaka 2026 年 11 月 26 日预印本的定理 1.1 处理与本题量词相同的另一对数。它证明至少一个 $B_{p-3},B_{p-5}$ 模 $p$ 在无限个素数非零。其引理 2.1、命题 2.3 首先用低权有限多重 $\zeta$ 值之间的关系，将两值同时为零传到全部权至六的值，再用对偶恒等式将固定有理矩阵 $K_m$ 的有关项约化为有限 $p$ 点上的乘积和矩阵。后一个矩阵秩至多 $p$，所获跨素整除下界最终与非零行列式的复估计矛盾。这个论证指出若采用行列式法，需在目标椭圆数据上实际证明的步骤：同时坏时的多个矩之间的恒等式以及一份素数无关有理矩阵的比较。R12 的单次 Smith 类和 #16 R8 的逐 $p$ 对数迹仍未给出这些条件。本文没有调用该预印本证明椭圆曲线上的新定理。 [Matsusaka，定理 1.1、引理 2.1、命题 2.3及第 3–4 节](https://arxiv.org/pdf/2611.36287)
+
+
+行列式方向已有较单个jet更强的实际输入：#17 R5的(1)(2)使目标反例在每个大惰p强迫两d的全部1≤j≤p−1有 R_{j(p+1)}(d)/p≡0 modp。它是稀疏移动权的一整块真实等式；现尝试用它构造固定有理矩阵的全条目传递及有限分点的秩上界。没有把Matsusaka的有限MZV定理当作椭圆版定理。

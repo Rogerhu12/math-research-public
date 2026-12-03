@@ -25,3 +25,5 @@
 - [R10：精确高斯标记轨道上的原Mellin分类](results/R10-exact-gaussian-torsion-orbits-and-native-mellin.md)。已证明。单一高斯理想的完整标记投影空间一维，升导因子精确保留原中央阶；混合共轭理想可在纯加法阶内逐惰素增阶。两原函数对整数伸缩角色分式域线性独立，仍不控制原低阶jet。
 
 - [R11：原惰素权方向及真正二、三阶系数](results/R11-original-inert-direction-and-true-hesse-coefficients.md)。已证明。沿同一(1,i)切向精确展开原全局minor列和原局部Mellin行；保留所有单位和导数。两扭曲不提供不同切向，纯轴非退化不足给原e≤3。
+
+- [R12：原四重整除的共振jet与真实Frobenius截断](results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md)。已证明。固定四步系统在p阶有唯一Smith因子p⁴；惰素处等价规范八维水平Frobenius同源的p阶整提升。实际曲率及3p/5p障碍均已精确计算，不把该单条件当作全叶整性。
