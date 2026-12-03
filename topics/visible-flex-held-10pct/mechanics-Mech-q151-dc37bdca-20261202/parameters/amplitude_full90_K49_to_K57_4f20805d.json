@@ -1,0 +1,34 @@
+{
+  "schema": "q151-source-H060-full-amplitude-real-K49-to-K57-v1",
+  "script_sha256": "cfe1f6f5588034fe92cf19c166a100f9b279e423b5f616ccc74d221f226ab56e",
+  "jobs": [
+    {
+      "name": "source-H060-full90-K49-to-K57",
+      "script": "amplitude_full90_saved_space_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--parent-K",
+        "49",
+        "--K",
+        "57",
+        "--producer",
+        "47057163366/1/source-H060-full90-K41-to-K49/15696057063/014370287dec0fc23291f0ea3f96940302c893d2b29b1209c79cc8c4a7bbe99e",
+        "--receipt-sha",
+        "172df1750edcdad2906088e515dabc92fd47ec3ebd33864e3cd60c52846ef8de",
+        "--document-sha",
+        "831c91310578394416e026d9479da01bff2ee187526d33cff74504f50bd0990b",
+        "--npz-sha",
+        "094fca182d7f6168a0f84406d9567203b6c82d0792a6b087f003577563b0d1de",
+        "--field-sha",
+        "e241a8998e2af44dac7d403e7fb334f0d7af84a7b9d2fc373eaaba6e45e254e8",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}
