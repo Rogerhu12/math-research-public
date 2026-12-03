@@ -30,7 +30,7 @@ cap完整宽腰位置；exact真场/数学互核；global永久负责GAPS、全�
 第八47122188327五桥/3深盘、第九47128916710六盘/24世界桥全失败且已登记。第4真盘47128856828/job144332686608经2360径格及512×80角偏距格，全部真±.30P法管/支持/单覆盖证，summary2177/eb23a968/art15735001143/32299fff；不是跨桥闭面全管。全Fourier场重建fa896c72只有公式及尾界，低模尚未新算。
 [真实两张完整球](results/a-genuine-embedded-sphere-joining-the-full-J12-shoulder-to-a-shallow-positive-polar-disk.md)1c115212：有理V=−.95、τ=.14，P=2/3,pole1.25与P=.37,pole1.41，真肩/整盘投影域分隔+两端C²世界桥，D<2.94、材>.93；只是静态球及原像相移。
 [整个球面支持>.30](results/the-free-spherical-bridge-can-preserve-the-strict-origin-support-on-the-entire-J12-sphere.md)7f60b7a0：分支II f=acos(.30/R)，真双边各全域严格Lip、跨圈.437/.44，保真端领扩展/平滑给全球支持；桥Hess/曲率不随之自动得。
-[浅盘Gauss凸与滚动球凸补](results/R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md)1e08cff9：p′>2e^−τ/(1+e^−τ)，全Gauss像测地凸，S⁻¹球弧积分给两点支持，内移凸包+r球保整盘；闭凸补仅C1,1，无负肩。新第三对象P=.02/V=−.999999+真肩停到竖柱、凸内核补与小平滑可付全厚及真移动标记，最终稿正在根/同伴互核，未冒充本两分支数值。
+[浅盘Gauss凸与滚动球凸补](results/R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md)1e08cff9：p′>2e^−τ/(1+e^−τ)，全Gauss像测地凸，S⁻¹球弧积分给两点支持，内移凸包+r球保整盘；闭凸补仅C1,1，无负肩。[第三条真实全时厚族](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)已根及两路完整互核发表：P=.02/V=−.999999，真肩仅自由段继续到水平s=.425，经.365→.485停成竖柱；三个凸内核+r0=.305保真盘、柱和偏轴旋转带，保端C²平滑给D<2.98、reach≥.30。两唯一非C²,¹点绕±b轴刚运，其间距平方变化8bR*>0，排全部E(3)，全时δmat>.93>.3D且δE>0。真肩/盘/标记各自固定g；自由帽桥全共同g与同参精化仍欠。此是第三同一真实族，不转借I/II或数值帽的指标。
 
 ## 第十连续摆位与恢复；随后新浅盘实体
 
