@@ -15,13 +15,13 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
 主候选真腰R=.31、宽.15、半弦差>.9323；同完整体若D≤3.1、reach≥.1D则有宏余量。已有[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。
-root新输入拟用有限谱真腰rho=.36+.64 J12(2theta−pi)（Fejér平方核，最高44）；初C=rho/Y=0/J=1无角尾。正卷积stadium+同gauge帽可给宏/厚几何余量；全Green/同g仍待新实际，绝不借旧bff数值。
+[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；首次三网全Green已启动。原ring仍需改变，全同g未得。
 
 ## 当前真实整帽：cut68后释放六区间
 
 [原8bf夹紧定义](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保6fd6全75圈到C=.326517005228893，真实单XYZ三迹Hermite+自由XYZ/极。原47062752065三网common .229534/.235838/.237566、全phase .53335/.54943/.54859、κD/10 1.316623。冻结8bf5d50bfcc8b64ee660d814d68e37fa4b8ee55795d27946c3ac228facffa8aa。
 首60列47064954150因新曲率峰拒零；[补全全phase/形状行47068223515](notes/R938-the-all-phase-separated-cap-direction-and-its-actual-thickness-budget.md)满步改善common .233299/phase .546018/κD1.314535；原逐项Pareto因非主动弦比略降仍选0，不能判60维无益。保存新plan60444f可读，不重原LP。
-**新47071443584/job144131619122已success**：源6cb1d614，实际保原69圈至A=.30131541102249393，释放[A,C+.42]；真68/74完整3840三迹及新右3840圈，整桥+Jacobi加速度两零矩。4步真接受1/8,1,1/2,1；同系数三网common .181796/.182019/.183738、全phase .423524/.428666/.430392、κD/10 1.23646/1.23832/1.24907；fine D2.937683、有限rpair/D .085000，仍未过厚度。实际优化固定R=.30/D≤3预算，不等于每态精确D预算；两者均记录。
+[新47071443584/job144131619122实际](notes/R938-the-four-actual-early-cut-acceleration-steps-on-the-single-wide-waist-cap.md)：源6cb1d614，实际保原69圈至A=.30131541102249393，释放[A,C+.42]；真68/74完整3840三迹及新右3840圈，整桥+Jacobi加速度两零矩。4步真接受1/8,1,1/2,1；同系数三网common .181796/.182019/.183738、全phase .423524/.428666/.430392、κD/10 1.23646/1.23832/1.24907；fine D2.937683、有限rpair/D .085000，仍未过厚度。实际优化固定R=.30/D≤3预算，不等于每态精确D预算；两者均记录。
 新frozen2342/c5b2fbc0ef01f96139166b09965f49601dd87ba3ced7fd8389f843d0d32c6f5c，summary22723/5ed7ed9a，art15701542835/7846009/c6cb0b18。真右rim474518/58ba078b。左三主迹~1e−15但连续Xuu缝差2.69517e−5未包；独立480→960角导alias仍大，不能称全六jet通过。下一纯读新终态门峰/角能量/固定尾floor，扩真正全域自由，不重旧4步。
 原69圈r=.30四正常管门全已存标签positive，mins .022190/.146387/.032258/.022616，连续证待做；整新帽不能从此借reach。
 
