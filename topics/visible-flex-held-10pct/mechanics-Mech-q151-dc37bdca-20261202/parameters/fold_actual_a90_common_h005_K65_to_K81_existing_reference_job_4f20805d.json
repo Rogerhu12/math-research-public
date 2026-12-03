@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-h005-actual-K65-to-K81-stored-reference",
+      "script": "fold_actual_h005_K65_to_K81_existing_reference_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_common_h005_K65_to_K81_existing_reference_4f20805d.json",
+        "--request-sha",
+        "3d66b1851e3cd9f80a15ac61ca96cbfa360a9cc18989dd2c9813902881a3f4c6",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
