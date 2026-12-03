@@ -17,3 +17,7 @@
 ## R4 — an actual connecting map on the two usual Selmer spaces
 
 [Full proof](results/R4-kummer-preserving-angular-extension-and-original-strict-cup.md). The pure angular Hom extensions preserve the original finite local Kummer spaces, although the middle representation is not assumed de Rham. A nonzero odd Artin component instead kills every nonzero finite lift at p. The angular extension yields the genuine global connecting map ∂_z:S₁₃₇→S₂₁₉*, where both endpoint groups have their usual conditions. Its value on the strict line of the original Mordell–Weil group is the compact angular cup evaluated by R2's Kato generator. The compact cup, and hence the rank of ∂_z, has not been shown nonzero.
+
+## R5 — one actual half-genus trace for the joint odd prime support
+
+[Full proof](results/R5-half-genus-trace-on-the-original-fricke-flag.md). The true lattice/32-flag Fricke identity gives, in the same integral coinvariant group, α₁₃₇,q=4(1+τ)U_q, α₂₁₉,q=4(1−τ)U_q and their sum 8U_q. For every odd p, v_p(ord U_q)=max_d v_p(ord α_d,q). The proof cancels the actual cusp translation before passing to the quotient and keeps the exact Artin convention. The original joint support question is now the support question for this particular half-genus trace; no infinitude is asserted.

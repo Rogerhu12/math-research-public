@@ -1,0 +1,25 @@
+# The half-genus point on the true 32-flag and the Atkin–Lehner involution
+
+Use [the original common construction](R3-two-original-integral-genus-classes-in-one-ring-class-tower.md) over $F=\mathbf Q(\sqrt{-150015})$ and denote its coinvariant group by $\mathcal A_q=K/(\sigma-1)K$. The two original elements satisfy the following equalities **integrally in this group**:
+$$
+\alpha_{137,q}=4(1+\tau)U,\qquad \alpha_{219,q}=4(1-\tau)U,\qquad
+\alpha_{137,q}+\alpha_{219,q}=8U,\qquad (1-c\tau)U=2U .
+$$
+Here $\tau$ is the Artin class of the chosen norm-$32$ ideal in $\Gamma=\operatorname{Pic}\mathcal O_F$ and $U$ is the half-genus sum below. Consequently the union of their odd prime supports at any $q$ is exactly the odd prime support of $\operatorname{ord}U$. This statement keeps every original flag before passing to the specified quotient.
+
+Let $\mathfrak n$ be the fifth power of the chosen prime above 2 and $\mathfrak n_q=\mathfrak n\cap\mathcal O_q$. For an invertible fractional $\mathcal O_q$-ideal $\mathfrak a$, the CM point labelled by the **lattice** $\mathfrak a$ is
+$$x_{\mathfrak a}^{\mathfrak n_q}
+=(\mathbf C/\mathfrak a,\ \mathfrak n_q^{-1}\mathfrak a/\mathfrak a).$$
+Complex conjugation gives $x_{\overline{\mathfrak a}}^{\overline{\mathfrak n_q}}$. The Fricke involution changes the underlying lattice of $x_\mathfrak t^{\mathfrak n_q}$ to $\mathfrak n_q^{-1}\mathfrak t$, with new flag given by the over-lattice $32^{-1}\mathfrak t=\overline{\mathfrak n_q}^{-1}\mathfrak n_q^{-1}\mathfrak t$. Thus
+$$c x_{\mathfrak a}^{\mathfrak n_q}=w_{32}x_{\mathfrak n_q\overline{\mathfrak a}}^{\mathfrak n_q}.$$
+On the right the **original** flag ideal $\mathfrak n_q$ is used before $w_{32}$; the equality includes its transported cyclic subgroup. On the genus-one curve with origin $\infty$, $w_{32}(P)=w_{32}(\infty)-P$. Indeed this nonidentity automorphism of order two has a fixed point (the upper-half-plane point $i/\sqrt{32}$); it cannot be a translation. Its linear part is a nonidentity involution of a complex elliptic curve and so equals $[-1]$.
+
+Use the Artin convention in which $b$ sends the lattice $\mathfrak a$ to $b^{-1}\mathfrak a$. Write $x_g$ for the translate of $x_{\mathcal O_q}^{\mathfrak n_q}$ indexed by $g\in A=\operatorname{Pic}\mathcal O_q$, in pointed coordinates. Since $\overline{\mathfrak a}$ represents the inverse of $\mathfrak a$ (one may choose representatives prime to $q$), the point identity gives
+$$c x_g=w_{32}(\infty)-x_{t^{-1}g^{-1}},\qquad t=[\mathfrak n_q]\in A.$$
+It is an equality on $X$ before applying a genus weight. Each $x_g$ has norm zero, so replacing $g$ by any other lift of its image in $\Gamma$ changes that point by an element of $\delta K$. This follows by telescoping a $\sigma$-shift inside $K$. Hence $\Gamma$ acts on $\mathcal A_q$, $t$ acts there by $\tau=[\mathfrak n]$, and all the following sums are independent of the lifts in $A$. We will cancel the cusp in the group of points *before* using the quotient.
+
+Put $J=\ker(\chi_5|_\Gamma)$ and $\eta=\gamma_{137}|_J=\gamma_{-219}|_J$. The equality follows from $\gamma_{137}\gamma_{-219}=\chi_5|_\Gamma$. The characters of $137$ and $5$ are independent over $F$: none of the three rational squareclasses $137,5,685$ is trivial or the squareclass of $-150015$. Their quadratic extensions are in $H$ by genus theory, so $\eta$ is nontrivial. For one lift $\tilde a$ of each $a\in J$ put $U=[\sum_{a\in J}\eta(a)x_{\tilde a}]\in\mathcal A_q$. This sum has zero norm term by term. In its conjugate, the total cusp contribution is identically zero in $X(H_q)$ because $\sum_{a\in J}\eta(a)=0$. The flag identity, inversion of $J$ and the lift calculation then give
+$$cU=-\tau^{-1}U.$$
+By reindexing $J$ one has $aU=\eta(a)U$ for every $a\in J$. Since $\gamma_{137},\gamma_{-219}$ are the restrictions of rational characters and $\mathrm N\mathfrak n=32$, the values at $\tau$ are $(137/2)^5=+1$ and $(-219/2)^5=-1$. Thus $\tau\notin J$, $\tau^2\in J$ and $\eta(\tau^2)=1$. In particular $\tau^{-1}U=\tau U$. Conjugation inverts $\Gamma$ on this quotient; therefore $c\tau U=\tau^{-1}cU=-U$. These computations give the same answer if one uses the reciprocal convention for Artin symbols.
+
+The complete $\gamma_{137}$ trace on the actual children is represented in $\mathcal A_q$ by $(1+\tau)U$, and the complete $\gamma_{-219}$ trace by $(1-\tau)U$, by $\Gamma=J\sqcup\tau J$. The first trace has $c$-sign minus and the second plus by the identities just proved. The original normalized factors $2(1-c)$ and $2(1+c)$ consequently yield the two formulas in the introduction. At each odd $p$ the order of the ordered pair equals the order of $U$ on the $p$-part: the two components are multiples under group endomorphisms of $U$, and their sum is $8U$. If $q$ is chosen so that $(q+1)_S=4$ for a prescribed finite $S$ containing all exceptions, either both original orders are supported on $2$ or $U$ has a prime divisor outside $S$. Establishing such a divisor for some $q$ on every such progression remains open.

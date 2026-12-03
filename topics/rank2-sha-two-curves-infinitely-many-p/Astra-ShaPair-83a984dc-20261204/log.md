@@ -9,3 +9,5 @@
 - 2026-12-04 01:36 台北：核完R3，与母题完整阶和partial-order原证明逐项比对；对新共同场和两真实属包补全全旗/奇延拓/局部比较。R2已推6f1f954。私库重建锥稀疏索引后实际pull至74178505，根README未变。
 
 - 2026-12-04 01:47 台北：完成R4，作者、主代理及专职global分别核非deRham period-ring有限条件和端点对偶；得到原usual Selmer真实连接箭头及strict MW行的compact cup表达，未声称该杯积非零。R3经历/tmp空间满导致rebase中断后已恢复并推88b7f20；本会副本迁移workspace，旧路径symlink可用。
+
+- 2026-12-04 01:49 台北：完成R5原32旗Fricke/半属迹整等式；R4已推0fc1171并在#55说明actual usual connecting及未算compact杯积，在#52协调与其共同800输入的可能连接。继续跨p非零，不把半属迹等价当目标完成。
