@@ -755,6 +755,29 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H060_local_L1_three_actual_equilibria": {
+      "receipt": "results/free_shell_H060_three_L1_anchor_equilibria_received_4f20805d.json",
+      "receipt_sha256": "b8dc19998ac5d08c22fbeed4f06921096b1df8dcebe86109902468d20614ee4c",
+      "source_rule_pass_all_three": true,
+      "adjacent_space_pass_all_three": false,
+      "stability_spectrum_in_this_level": false
+    },
+    "a30_K21_actual_source_pair": {
+      "receipt": "results/fold_source_a30_K21_G3_G5_received_4f20805d.json",
+      "receipt_sha256": "6b1ffccb983ac05c540ee12ca0175165fd0817afaefa3fef8aebc04699a6a0f9",
+      "source_center_qualified": true,
+      "displacement_space_qualified": false,
+      "source_side_brackets_qualified": false
+    },
+    "actual_K33_thin_fold_location_request": {
+      "request": "parameters/extension_jobs_4f20805d_batch28.json",
+      "request_sha256": "9ae666687a2b774714c40f4f1ce4e0dbe4bb854d958215548edc010192a490c0",
+      "status": "prepared",
+      "new_equilibrium": false,
+      "complete_source_H_reassembled": false,
+      "old_H_and_true_w_recovered": true,
+      "original_a60_archive_companion_only": true
+    },
     "H020_fixed_free_original_complete": {
       "receipt": "results/contact_h020_fixed_free_completed_4f20805d.json",
       "receipt_sha256": "b1e25ae6ad88876a3ef7a4ea0ba309c0486ee40689a9cb67c3c1a59f791a8425",

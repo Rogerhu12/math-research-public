@@ -1,0 +1,11 @@
+{
+  "cases": {
+    "fold-a60-K21": {
+      "verified": true,
+      "receipt": "fold-a60-K21/fold_a60_K21_native_archive_received_4f20805d.json",
+      "sha256": "ac0794a6fd73b847155399b30e5383f431f99e9891d4994cb2ebcb165b260a1b"
+    }
+  },
+  "new_field_integrations": 0,
+  "new_equilibria": 0
+}
