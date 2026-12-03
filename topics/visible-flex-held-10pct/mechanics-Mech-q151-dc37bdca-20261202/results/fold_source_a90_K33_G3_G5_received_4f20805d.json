@@ -1,0 +1,126 @@
+{
+  "schema": "q151-actual-K33-G3-G5-fold-center-receipt-v1",
+  "producer": "47067350701/1/fold-source-a90-K33-G3-to-G5-actual-center/15701110800/9acdc8dde2ce51e1967dd518b6ef8bca6884688868fa785bebab411f651bcecc",
+  "sha256_progress": "9e5a3897819749d13263321e5e5ef2e045ef75d5aee5954abc76fb7540de4b85",
+  "sha256_run": "10414c10a8f2e6713f132164d86cde153b2fa3edda793ff9f576b88343389380",
+  "parent_progress_SHA256": "15587f50b407b74fcf2cf765bf68c7ffd6d0cb49c67f5dca93b0148caf15545c",
+  "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+  "checkpoint_sha256": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127",
+  "source_h_mm": 0.015847406463374427,
+  "C_mm": 8.329933189429706,
+  "K": 33,
+  "grid_rule": {
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+    "axes": {
+      "cap": {
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "nodes": 160,
+        "panels": 32,
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      },
+      "shoulder": {
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "nodes": 4275,
+        "panels": 855,
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588,
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      }
+    },
+    "cap_panels": 32,
+    "nt": 128,
+    "order": 5,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "source_aligned": true,
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743"
+  },
+  "physical_ring_q": [
+    0.002078843969051865,
+    0.002078843969051865
+  ],
+  "same_field_both_rules": true,
+  "same_h_C_both_rules": true,
+  "G3_vs_G5": {
+    "fixed_section_lambda_min": {
+      "G3": 0.013255849465881642,
+      "G5": 0.013255849464719851,
+      "absolute_change": 1.161791149395519e-12
+    },
+    "fixed_section_lambda_max": {
+      "G3": 34.26501268142582,
+      "G5": 34.265012681151866,
+      "absolute_change": 2.7395685719966423e-10
+    },
+    "energy_J": {
+      "G3": 0.000003041135383727894,
+      "G5": 0.0000030411353846670325,
+      "absolute_change": 9.391384629057857e-16
+    },
+    "membrane_J": {
+      "G3": 1.5541226732169706e-7,
+      "G5": 1.554122670666732e-7,
+      "absolute_change": 2.550238591961571e-16
+    },
+    "bending_J": {
+      "G3": 0.000002885723116406197,
+      "G5": 0.0000028857231176003592,
+      "absolute_change": 1.1941622956321632e-15
+    },
+    "mid_abs": {
+      "G3": 0.00008759024007428464,
+      "G5": 0.00008759032868056179,
+      "absolute_change": 8.860627715486652e-11
+    },
+    "exterior_abs": {
+      "G3": 0.0002569164312523101,
+      "G5": 0.0002569164312523101,
+      "absolute_change": 0
+    },
+    "interior_abs": {
+      "G3": 0.0002786661946631347,
+      "G5": 0.0002786854967722777,
+      "absolute_change": 1.9302109143014626e-8
+    },
+    "projected_inf": {
+      "G3": 6.627005106027917e-10,
+      "G5": 6.778728330440928e-10,
+      "absolute_change": 1.517232244130111e-11
+    },
+    "force_N": {
+      "G3": 3.276042952440506e-9,
+      "G5": 3.2750317367978212e-9,
+      "absolute_change": 1.0112156426849193e-12
+    },
+    "relaxed_radial_force_N": {
+      "G3": 1.4725573182130444e-10,
+      "G5": 1.4721735211806484e-10,
+      "absolute_change": 3.8379703239600274e-14
+    },
+    "k_N_per_mm": {
+      "G3": 2.641396454549103e-10,
+      "G5": 2.6419083638897965e-10,
+      "absolute_change": 5.119093406934802e-14
+    },
+    "dr_dh_N_per_mm": {
+      "G3": 0.04217350524333741,
+      "G5": 0.042173505263995686,
+      "absolute_change": 2.0658273702789387e-11
+    }
+  },
+  "G5_transversality": {
+    "coarse_dk_dC_N_per_mm2": 0.0010134570327842006,
+    "dk_dC_N_per_mm2": 0.0010134570333852901,
+    "dr_dh_N_per_mm": 0.042173505263995686,
+    "half_dk_dC_N_per_mm2": 0.0010134570332350178
+  },
+  "final_fixed_section_dimension": 1096,
+  "independent_radial_center_qualified": true,
+  "adjacent_K_h_qualified": false,
+  "real_source_side_brackets_qualified": false,
+  "scope": "This G3/G5 center is the 64-ring alpha-90 K33 result. K25 versus K33 changed thickness by 18.314% on the same G3 rule. K33 does not certify spatial convergence or the two physical side branches."
+}
