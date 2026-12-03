@@ -240,6 +240,26 @@ def assemble_system(work):
     return M,np.concatenate(res)
 
 
+def check_linear_action(work,M):
+    n=M.shape[1];ids=np.arange(n);v=np.cos((ids+.4)*.711)*np.sin((ids+1.)*.109)/np.sqrt(n)
+    expected=M@v
+    def frozen(g,anchor,step):
+        w=Grid(g.t,g.u,g.moved(step*v),g.b)
+        q=sector(w);S=q['q']['S'];b=q['q']['b'];k=q['k'];r=np.arange(len(k))
+        vals=[(S-q['sbar'])/q['sbar'],(b-b.mean(1,keepdims=True))*q['p']/q['dbar'],
+              np.maximum(0.,hard.R*abs(q['kap'][...,0])-1),np.maximum(0.,hard.R*abs(q['kap'][...,1])-1),
+              np.maximum(0.,(.035-q['flow'])/.16)]
+        spread=np.maximum(0.,(k[r,anchor['im']]**2-k[r,anchor['il']]**2)*hard.R**2-.96)
+        return np.r_[(anchor['w']*np.stack(vals)).ravel(),anchor['sw']*spread]
+    anchors=[sector(g) for g in work];stats=[]
+    for h in (1e-6,3e-7):
+        obs=np.concatenate([(frozen(g,a,h)-frozen(g,a,-h))/(2*h) for g,a in zip(work,anchors,strict=True)])
+        delta=obs-expected;i=int(np.argmax(abs(delta)))
+        stats.append(dict(h=h,relative_l2=float(np.linalg.norm(delta)/max(1e-20,np.linalg.norm(expected))),
+                          max_absolute=float(abs(delta[i])),index=i,observed=float(obs[i]),predicted=float(expected[i])))
+    return stats
+
+
 def evaluate(groups,clock,c,protected,pole,save_as=None):
     common=[protected['common'],None];phase=[protected['phase'],None]
     k=[max(protected['k'],float(max(abs(pole)))),None];flow=[.23*(1.41-hard.R),None]
@@ -349,6 +369,8 @@ def run(cfg,root,out,doc,save):
                 damping=mu,scale_to_uniform_box=damp_scale,linear_residual_before=float(np.linalg.norm(f)),
                 linear_residual_after=float(np.linalg.norm(M@c+f)),plan=plan,trials=[],accepted=None)
         doc['stages'].append(ev);save()
+        if stage==0:
+            ev['physical_central_differences']=check_linear_action(work,M);save()
         gains=[];full=[Grid(t,u,J,b) for t,u,J in groups]
         for j,frac in enumerate(cfg['fractions']):
             proposal=c*frac;newgroups=[(q.t,q.u,q.moved(proposal)) for q in full]
