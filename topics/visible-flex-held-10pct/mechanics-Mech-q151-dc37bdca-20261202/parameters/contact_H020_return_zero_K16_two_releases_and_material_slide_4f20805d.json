@@ -1,0 +1,61 @@
+{
+  "schema": "q151-held-return-zero-release-space-and-material-slide-v1",
+  "anchor": {
+    "run": "47180386168",
+    "case": "contact-H020-fixed-return-zero-two-releases-and-torque90",
+    "job": 144517788689,
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "worker_sha256": "886185582c95c4d806f26caf53572a5b813f2b4b10aae84c7017866ae07b37e3",
+    "receipt_path": "results/runs/47180386168/extension-1-contact-H020-fixed-return-zero-two-releases-and-torque90/run.json",
+    "receipt_sha256": "2eff5484fbd4b3d366eaf96441f7cfc5f820ef9ade96907aa20e8aa0dea6b264",
+    "artifact_id": 15778643756,
+    "zip_sha256": "47b9b1f0292b45b7a2b620ed8565b603ec10282264765c4b4274df976b21490d",
+    "zip_bytes": 6236953,
+    "kind": "measured-return-zero-K12-source",
+    "h_mm": 0.2,
+    "theta_deg": 0,
+    "index": 144,
+    "direction": "decreasing",
+    "branch": "return_zero",
+    "producer_sha256": "886185582c95c4d806f26caf53572a5b813f2b4b10aae84c7017866ae07b37e3",
+    "summary_sha256": "81dfafe54492dfef7dfb5d51dc645523787ee995d104ae31f4c00015d20f9b83",
+    "branch_summary_sha256": "3fc3c847d5b86b18736fcaf9ddd69450e52f150fb05a6d8033fd2cb9c25330ea",
+    "endpoint": "branches/return_zero/states/20b2f3448d45761bcbe2b27ee5697b5fd3330906d2e48dc07274fd080e1816dc.npz",
+    "endpoint_sha256": "20b2f3448d45761bcbe2b27ee5697b5fd3330906d2e48dc07274fd080e1816dc",
+    "x_sha256": "c764ae0ff3808e1b4ba7a5fcd09518f39a1b6732337daa634c69d36b735b6610",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "native_x_sha256": "d8ba13c686d15e8c04a4945371123b2e3dfffb94cccca4662360552564a48bf2",
+    "declared_spectrum": {
+      "dimension": 621,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.004530129002040606,
+      "tolerance": 0.0002,
+      "projected_inf": 1.6715664817590348e-08
+    },
+    "spectrum_sha256": "b83ec7479cdccc23c206c9ee3a9856e3513bcdaf3f6b85c5d92fc542e046385b",
+    "effective_classification": "resolved_positive"
+  },
+  "old_K": 12,
+  "target_K": 16,
+  "fixed_M": 8,
+  "old_full_allowed": 621,
+  "target_full_allowed": 825,
+  "primary_rule": "g5t512",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "loader_sha256": "3c110ef7fd034a728d7888eabfe2ff172041ecbd75d1942d08bf289c53c4c590",
+  "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "grouped_tangent_sha256": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
+  "scope": "At the signed return-zero history, compare the measured K12 and strictly nested K16 held and independently released equilibria. On both actual polar-released fields test a separate material slide on the complete periodic shell and fixed spherical pads; the material phase is independent of a world rigid-pose orbit.",
+  "new_helpers_sha256": {
+    "contact_nested_terminal_releases_4f20805d.py": "aabe344d12fbe30439cd10bdfaa5df8f912e8319a9922cfe4882a7c086e5fb99",
+    "contact_released_material_phase_4f20805d.py": "f1bd2d94854cd66d308f691ad89859b7059a14a6b2b913c4fb1d7405da40be23",
+    "contact_source_releases_measured_4f20805d.py": "3562847915e29f1de764cf894dd5791da460af4c01eb37de585c4aff5f1bd1ae",
+    "contact_source_release_measured_control_4f20805d.py": "81d7ba1421d3936244e082db5cc852ba9afda9a773391c6adde5216c6186b281",
+    "contact_released_pose_tangent_4f20805d.py": "d0d17e709d2c539d7b64f9ffe8df581f717a8a3751533223810783c1f1879900",
+    "contact_source_face_axes_4f20805d.py": "e1256ea2a12e5b0ee163685b134ba0cdbf7031475a995c6727b1c1552e4a5806"
+  }
+}
