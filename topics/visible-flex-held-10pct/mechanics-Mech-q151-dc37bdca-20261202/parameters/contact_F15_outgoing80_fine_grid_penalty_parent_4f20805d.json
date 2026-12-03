@@ -1,0 +1,31 @@
+{
+  "schema": "q151-actual-H060-F15-fine-contact-80deg-kp128-to-256-v1",
+  "run": "47077499725",
+  "source_sha": "2f6fb6bec5d938f3380b56bcc32af9e35b1cb0c9",
+  "case": "contact-F15-outgoing80-finer-finger-quadrature",
+  "producer_sha256": "b441d5f2d38553afa7bea3312f30a9f570c6f14f203ce3b42a090203e2d50c63",
+  "receipt_path": "results/runs/47077499725/extension-1-contact-F15-outgoing80-finer-finger-quadrature/run.json",
+  "receipt_sha256": "98b4c5f097dc73003d2642b02bce070e8eed0a148713f0ef919e3af1a4f9ea2b",
+  "artifact_id": 15706861251,
+  "zip_bytes": 6077052,
+  "zip_sha256": "03ef592ada2a0268c0374ef67965ba5c71fa260fa473b450563e7641017d5465",
+  "summary_sha256": "67ecdd9d783c98f12db38c25e16f66252ef87f3141d193bc976563dc289e506a",
+  "endpoint": "completed/5885def6ff4d874e57cc27c1db403f5660b57eba2322ec44a253a2b7f476e7d0.npz",
+  "endpoint_sha256": "5885def6ff4d874e57cc27c1db403f5660b57eba2322ec44a253a2b7f476e7d0",
+  "x_sha256": "a8922157e81b26237ed2ee84385978942a620f8352d657fefab5d736f2c9d2f9",
+  "W_sha256": "d12542811b033438f8ecee3c6a7ffc1a59207d192ead65766cb3b9f49299a093",
+  "raw_terminal_gradient_sha256": {
+    "shell_gradient": "f45af062ad163c027e9b0ea291ae6d1e8dce7713377c5f175b1513f9ddd5ce05",
+    "contact_gradient": "c768213a4490c5e7b849d375c12da8a1177249f9847f33f5d928773cb6d62fcf",
+    "projected_total": "2a11d6d3e3556a8b12978bd7733bda38deb0a440370e196e87db51ae1ea74170"
+  },
+  "fixed_material_grid": [
+    96,
+    3072
+  ],
+  "penalties": [
+    128,
+    256
+  ],
+  "observed_doubled_penalty_residual": 10.068601571169351
+}
