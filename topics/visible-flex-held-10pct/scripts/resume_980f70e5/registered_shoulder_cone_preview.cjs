@@ -23,15 +23,16 @@ function createSeam({definition,recipe,paths,closure,cap,shoulder}){
  const fs=require("node:fs"),crypto=require("node:crypto"),hash=b=>crypto.createHash("sha256").update(b).digest("hex"),
   family=require("./registered_closed_family.cjs"),writer=require("./registered_family_mesh.cjs"),
   {rationalHelpers}=require("./sample_registered_shoulder_trial.cjs"),Q=rationalHelpers(),P=require("./registered_cap_preview_evaluator.cjs"),kernel=require("./raw100_inward_height.cjs");
+ const placement=require("./registered_family_vertical_placement.cjs").bind(recipe.placement,recipe,paths,closure),samePlacement=definition.placement?JSON.stringify(definition.placement)===JSON.stringify(recipe.placement):(placement.kind==="fixed_rational"&&family.same(definition.exterior_z_shift_exact,placement.exact_value));
  if(definition.schema!=="HELD10-REGISTERED-SHOULDER-CONE-DEFINITION-v1"||definition.canonical_curve!==writer.EXPECTED.canonical_curve||definition.shoulder_field_sha256!==writer.EXPECTED.shoulder_field_sha256||
-    definition.certificate_id!==recipe.shoulder_cone_seam.certificate_id||definition.coordinate!=="s"||!family.same(definition.cut_s_exact,CUT)||!family.same(definition.exterior_z_shift_exact,SHIFT)||
+    definition.certificate_id!==recipe.shoulder_cone_seam.certificate_id||definition.coordinate!=="s"||!family.same(definition.cut_s_exact,CUT)||!samePlacement||
     definition.W_hex!==cap.data.raw.W_hex||JSON.stringify(definition.widths_exact)!==JSON.stringify(recipe.shoulder_cone_seam.widths_exact)||JSON.stringify(Object.keys(definition.widths_exact).sort())!==JSON.stringify(KEYS))throw Error("Different original s-coordinate bridge definition");
  const radius=definition.original_radius_at_cut;
  if(!radius||!Array.isArray(radius.bounds)||radius.bounds.length!==2||!recipe.inputs[radius.proof_input]||recipe.inputs[radius.proof_input].sha256!==radius.proof_sha256||
     !closure.proof_files.some(p=>p.input===radius.proof_input&&p.sha256===radius.proof_sha256))throw Error("The original exact-cut radius requires its actual proof input");
  const low=Q.rat(radius.bounds[0]),high=Q.rat(radius.bounds[1]),R=Q.hex(cap.data.raw.R_hex),W=Q.hex(cap.data.raw.W_hex),E=Q.add([1n,1n],Q.mul(W,W)),distance=Q.sub(low,R);
  if(Q.cmp(high,low)<0||Q.cmp(distance,[0n,1n])<=0)throw Error("No certified original cone domain beyond the fixed cut");
- const sn=Math.sqrt(Q.num(E)),zshift=family.number(SHIFT),center=Q.div(Q.add(low,high),[2n,1n]),rcenter=Q.num(center),widths=[];
+ const sn=Math.sqrt(Q.num(E)),zshift=placement.finite_preview_value,center=Q.div(Q.add(low,high),[2n,1n]),rcenter=Q.num(center),widths=[];
  for(let j=0;j<3;j++){const row={};for(const type of["normal","tangent"]){
   const exact=definition.widths_exact["j"+j+"_"+type];if(!writer.positiveExactArcWidth(exact,{W_hex:definition.W_hex}))throw Error("Nonpositive actual s-width");
   if(typeof exact==="string"){
@@ -65,9 +66,9 @@ function createSeam({definition,recipe,paths,closure,cap,shoulder}){
   const delta=Q.num(ds),r=rcenter-delta/sn,base=cap.coneAt(r,u)[0],q=correction(delta,u);return base.map((x,k)=>x+q[k]);
  }
  return {schema:"HELD10-ACTUAL-SHOULDER-CONE-PREVIEW-v1",canonical:writer.EXPECTED.canonical_curve,shoulder_field_sha256:writer.EXPECTED.shoulder_field_sha256,
-  certificate_id:definition.certificate_id,exact_cut_s:CUT,widths_exact:definition.widths_exact,exterior_shift_application:"assembler_once",exterior_shift_exact:SHIFT,
+  certificate_id:definition.certificate_id,exact_cut_s:CUT,widths_exact:definition.widths_exact,exterior_shift_application:"assembler_once",exterior_shift_definition:recipe.placement,exterior_shift_exact:placement.exact_value,
   delta_definition:"actual_shoulder_s_jets_minus_original_cone_s_jets_and_registered_position_shift",pointFromRadius,pointFromArc,
-  previewErrorLedger(){return {original_radius_at_cut:radius,finite_radius_evaluation_center:Q.word(center),old_finite_terminal_radius:edge.r,terminal_sha256:TERMINAL,
+  previewErrorLedger(){return {vertical_placement:placement,legacy_reference_shift_exact:SHIFT,original_radius_at_cut:radius,finite_radius_evaluation_center:Q.word(center),old_finite_terminal_radius:edge.r,terminal_sha256:TERMINAL,
    original_terminal_angular_nodes:actual.angular_nodes,retained_finite_interpolation_order:actual.retained_angular_order,maximum_finite_material_inverse_residual:actual.maximumResidual(),
    total_floating_vertex_error_bound:null,scope:"The physical cut is the original exact s, with the same certified r(s). The radius interval midpoint is used only to evaluate finite preview coordinates, not to define a new cut. The paid finite endpoint and all resolved interpolation modes are retained; the actual continuous bridge certificate is supplied separately."};}};
 }
