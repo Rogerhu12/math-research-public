@@ -1,0 +1,77 @@
+{
+  "actual_K49_parent": {
+    "proof": {
+      "run": "47102319913",
+      "attempt": "1",
+      "case": "fold-source-a90-actual-K33-to-K49-G3-G5",
+      "artifact": "15720691611",
+      "ZIP_SHA256": "2cb0fc2ae31dd581353354e6c1582905d86847abcac900283e578a22718b3d66",
+      "receipt_sha256": "3848a986cccf4b336f4fc2ce33eaa87dee49af659f7f784c5439707f95fa1579",
+      "members": {
+        "G5/progress.json": "4acb06c2259478a9beaa722bda829ee85ada32522925d1cc17357beb35472a49",
+        "rule_pair.json": "c646810be002d0773f53c5b5fba33af538f15dc59d101717857f620b4ab98ecb",
+        "G5/states/dfcb9cc89f7a4ed3a33620484fbd5a406dafbc6b074256703c52b9ab3351056c.npz": "dfcb9cc89f7a4ed3a33620484fbd5a406dafbc6b074256703c52b9ab3351056c"
+      }
+    },
+    "original_state_sha256": "dfcb9cc89f7a4ed3a33620484fbd5a406dafbc6b074256703c52b9ab3351056c",
+    "portable_state_sha256": "e4492af26e7a41bb8236cf4e6936f9658483a8160f633981d8a7d513b1e9e815",
+    "unchanged_original_x_sha256": "387ef1b2e9e6ced0a8884a502cdd3bbafe3f85a2244db1c3a48c003a203be3ce"
+  },
+  "physical_nesting": {
+    "nodes": 176,
+    "old_K": 49,
+    "new_K": 65,
+    "old_x_sha256": "387ef1b2e9e6ced0a8884a502cdd3bbafe3f85a2244db1c3a48c003a203be3ce",
+    "embed_x_sha256": "4ebd6f6970db9e930d4828c0011685651a1d9d4f4827505dc986253c72240b80",
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material_C_S_mm": [
+      8.358199208527287,
+      -1.027226874555944e-15
+    ],
+    "ring_delta_mm": 2.1883665986168037e-17,
+    "frame_delta": 1.5490453084520784e-19,
+    "ring_q": [
+      0.002078843969051865,
+      0.002078843969051865
+    ]
+  },
+  "retained_exact_coefficients": 1632,
+  "added_zero_coefficients": 528,
+  "old_frame_allowed_projector_error": 7.78890082998901e-16,
+  "old_gauge_rows_relative": 6.333959804374064e-16,
+  "old_ring_rows_relative": 3.122502256758253e-17,
+  "old_ring_offset_abs_mm": 1.7763568394002505e-15,
+  "old_six_jet_evidence_relative": [
+    3.7850785452797847e-16,
+    2.918358277769575e-16,
+    7.229916819957828e-16,
+    4.3145295951951656e-16,
+    2.353093425170482e-16,
+    8.609224769807386e-16
+  ],
+  "old_natural_three_HVP_relative": 2.136763549724199e-15,
+  "control_error_mm": 1.027226874555944e-15,
+  "gauge_inf": 5.911782701598113e-15,
+  "h_mm": 0.014941683861767852,
+  "C_mm": 8.358199208527287,
+  "embedded_x_sha256": "4ebd6f6970db9e930d4828c0011685651a1d9d4f4827505dc986253c72240b80",
+  "embedded_npz_sha256": "f64150c821e79af82dd1c70e5c3aba17aa7b3fcd3f7b9e9fa4073483d3c015f7",
+  "target_seed_stationarity_claimed": false,
+  "source_equilibria_recomputed": 0,
+  "source_Hessian_assemblies": 0
+}
