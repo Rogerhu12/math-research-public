@@ -1,0 +1,25 @@
+{
+  "jobs": [
+    {
+      "name": "D150-original48-five-actual-i23-meet-common-zero",
+      "script": "amplitude_original48_actual_i23_to_zero_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_five_terminal_i23_common_zero_4f20805d.json",
+        "--plan-sha",
+        "76aa14d7af050d1f2000ae79a67a051fe418011ee75762ab396eeda609fea148",
+        "--minutes",
+        "266",
+        "--max-steps",
+        "110",
+        "--stream"
+      ]
+    }
+  ]
+}

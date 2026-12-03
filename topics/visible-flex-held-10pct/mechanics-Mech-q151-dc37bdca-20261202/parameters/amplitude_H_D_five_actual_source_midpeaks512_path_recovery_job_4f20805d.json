@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H-D-five-actual-midpeaks512-signed-path-reader",
+      "script": "amplitude_measured_fixed_path_membrane_peaks_512_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H_D_five_actual_source_midpeaks_512_4f20805d.json",
+        "--plan-sha",
+        "c24cfcb0d1171bb5451b2d8af11b6472c0b1c0f437cfb0d83c55fe2dec2f510f",
+        "--minutes",
+        "258"
+      ]
+    }
+  ]
+}

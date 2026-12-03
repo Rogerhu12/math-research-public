@@ -1,0 +1,22 @@
+{
+  "name": "contact-H060-out30-M28-finer-pads-source-roles",
+  "script": "contact_H060_30_M28_fixed_fine_pad_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_free_out30_M28_source_roles_finer_pad_4f20805d.json",
+    "--plan-sha256",
+    "c7153ee99b306297c2124d2e7084cd74ba96cc68577ee2dade2410f7e1deae23",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

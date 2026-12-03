@@ -1,0 +1,17 @@
+{
+  "original_plan": "parameters/amplitude_H010_phase5_K57_actual_local_meridian_4f20805d.json",
+  "original_plan_sha256": "8d114664b5d1f6912278c0f2bb935b4dda9c506a3086b31cb4bec127c2016f26",
+  "original_entry_sha256": "8a38bbb1145a3895e87a11300bed493753b97e5646ff51ebdca8c98c642e6040",
+  "predecessor_failure": "results/runs/47213375578/extension-1-H010-actual-phase5-K57-F1p875-free-local-meridian/output/incomplete.json",
+  "predecessor_failure_sha256": "88d48dd5552a35fe51eb79cc996fa16d379bdfdbf42c6c13ee74343b5cafe355",
+  "predecessor": {
+    "run": 47213375578,
+    "job": 144636412173,
+    "artifact": 15777657001,
+    "zip_sha256": "84c5742493e0ac18b73b1dd52950a9d8eda374c7f5402b7a25d249d295bb6c8b",
+    "before_new_equilibrium": true,
+    "matched_native_charts_in_prior_failure": null
+  },
+  "carrier": "results/runs/47110704060/extension-1-H010-alpha5-K41-F1p875-extended-material-actual-parent/output/phase_F1p875.json",
+  "carrier_sha256": "ecb8ae7201a81a332ec82c5cc145a0944379121ac620ef974c86333511db3051"
+}

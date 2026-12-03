@@ -102,6 +102,8 @@ RECEIPTS = (
      ('batch56_four_returned_hand_sources', 'batch56_four_hand_successors', 'batch56_common_h005_a90_real_barrier', 'batch56_thin_actual_H010_meridian_successor', 'batch56_three_fold_M_successors', 'batch56_forty_H_first_nodes_and_sixty_D_inner_nodes', 'batch56_canonical_material_F5_geometry_only', 'batch56_execution_and_rules')),
     ('extension_progress63_hand_history_and_anchor_angular_checks_4f20805d.json', '632119ca49c3d1f10f16119b9ad01c34037b4346c4de3be37186bec826365f3a',
      ('batch57_held_H040_actual_fine_pad', 'batch57_five_held_successors', 'batch57_free_H060_actual_full_M13', 'batch57_K65_common_h010_angular_barrier', 'batch57_sixty_D_eight_H_source_angular', 'batch57_H010_two_true_segments', 'batch57_execution_and_scope')),
+    ('extension_progress64_actual_hand_and_D150_histories_and_M7_well_4f20805d.json', '15229aa117f33545c4361bc6576cf56358e5c48b34eb762fda83cdb2da20c83b',
+     ('batch58_H020_two_true_held_neighbors', 'batch58_two_held_source_recoveries', 'batch58_D150_remaining_forty_and_five_zero_meetings', 'batch58_thin_native_and_five_peak_recoveries', 'batch58_common_h005_source_angular', 'batch58_M7_saved_complete_spectra_and_canonical_reference', 'batch58_execution_and_scope')),
 )
 
 

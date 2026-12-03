@@ -15,7 +15,7 @@ radial,path,require=previous.radial,previous.path,previous.require
 
 def signed(base,name,sha):
     f=base/name
-    require(radial.sha(f)==sha,'Changed signed input '+name)
+    require(radial.sha(f)==sha,'Changed signed input '+str(name))
     return json.loads(f.read_bytes())
 
 

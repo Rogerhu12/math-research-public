@@ -1,0 +1,87 @@
+{
+  "schema": "q151-M7-saved-JSON-reception-inputs-v1",
+  "original_manifest": {
+    "path": "results/runs/47180386168/extension-1-H060-M7-finish-six-saved-spectra-direct-coordinate-recovery/run.json",
+    "bytes": 598213,
+    "sha256": "f499b7534d2e6a52853e7ae38d06da82f8f83a7254887edc2f22ce08cfc33515"
+  },
+  "recovered_manifest": {
+    "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/run.json",
+    "bytes": 597451,
+    "sha256": "1cae48c8b5f36238455c9bda2bb79f205a29d01c6e78e7d9ab3f4e2abb1f6d0b"
+  },
+  "original_source_commit": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+  "recovery_source_commit": "213de2bc21412e6ea82751054290292b191b3ab4",
+  "recovery_entry_sha256": "66480268bfbd56f712a18b8cb6e8c0a2e410c24c6a9ee92841401d42369dea6a",
+  "recovery_plan_sha256": "e097803cd05f75fef0aaaf4b36934c25e0d498b17080e551390f82107f4dbea2",
+  "physical_contract": "f0ad17311ad4237741e3801e82126b26698872ca97cbf831644337bd4a12f5cf",
+  "actual_x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134",
+  "changed_text_members": [
+    "original_failure_receipts/tangents/well30/G3/failure.json",
+    "original_failure_receipts/tangents/well30/G5/failure.json",
+    "recovery.json",
+    "source.json",
+    "summary.json",
+    "tangents/well30/G3/source_phase_times.json",
+    "tangents/well30/G3/tangent.json",
+    "tangents/well30/G5/source_phase_times.json",
+    "tangents/well30/G5/tangent.json"
+  ],
+  "removed_text_members": [
+    "incomplete.json",
+    "tangents/well30/G3/failure.json",
+    "tangents/well30/G3/tmpxxt5lnkp.tmp",
+    "tangents/well30/G5/failure.json",
+    "tangents/well30/G5/tmpe2pxii45.tmp"
+  ],
+  "documents": {
+    "recovery": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/recovery.json",
+      "bytes": 1607,
+      "sha256": "7b95a4555059a6e927ec9bec07a0191895576f636e62558f9c3e93299848f54a",
+      "member": "recovery.json"
+    },
+    "summary": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/summary.json",
+      "bytes": 28325,
+      "sha256": "966d5056f49060272370d111c1c124f2c89bc3ff6e893637fc9218e067e676ea",
+      "member": "summary.json"
+    },
+    "G3_tangent": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G3/tangent.json",
+      "bytes": 7578,
+      "sha256": "6ec02a4be539e03e00df18b6bfec2be7ce61c6b0224e80bda48057d9c8a4a82c",
+      "member": "tangents/well30/G3/tangent.json"
+    },
+    "G3_times": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G3/source_phase_times.json",
+      "bytes": 606,
+      "sha256": "8d6253590cceba38833c892be7a82ba8535e6f260750654898f975266d21b683",
+      "member": "tangents/well30/G3/source_phase_times.json"
+    },
+    "G3_spectrum": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G3/complete_spectrum.json",
+      "bytes": 738,
+      "sha256": "ce3b08334a99484d2e395543466f831e102f23e37116b985e177b274995a9a0e",
+      "member": "tangents/well30/G3/complete_spectrum.json"
+    },
+    "G5_tangent": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G5/tangent.json",
+      "bytes": 7644,
+      "sha256": "24a05c54252cb7c932d929c9282e624e07a3fb334269a6c001255e31114b9210",
+      "member": "tangents/well30/G5/tangent.json"
+    },
+    "G5_times": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G5/source_phase_times.json",
+      "bytes": 606,
+      "sha256": "ecfb37514096a6bef182889184aa7f7206f8a90d57419479bb77c41fae53aa4d",
+      "member": "tangents/well30/G5/source_phase_times.json"
+    },
+    "G5_spectrum": {
+      "path": "results/runs/47205864405/extension-1-H060-M7-finish-two-well-JSON-ignore-signed-temporary-files/output/tangents/well30/G5/complete_spectrum.json",
+      "bytes": 738,
+      "sha256": "8ecaf926d4b98e08ad1722946707f05bfc9d43cbc8219ff2ea3637a8ddfa4ef0",
+      "member": "tangents/well30/G5/complete_spectrum.json"
+    }
+  }
+}
