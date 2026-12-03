@@ -49,6 +49,8 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [新窄全σ强肩/混K参考](results/R938-a-finite-short-axis-turn-on-a-true-thin-oval-shoulder-with-a-thick-mixed-reference.md)已证θshort>.182、κ<4.143，完整参考D0<2.32/reach≥.30；非圆闭帽仍缺，保留一次作为可转移输入，不取代wide主线。
 [完整凸正尾实现](results/R938-realizing-the-entire-positive-tail-of-a-marked-oval-by-a-closed-convex-metric.md)已证抽象闭凸metric及收敛；真rim距离函数、姿态/normal/II仍是匹配条件，不能把凸存在当原帽。fd53真正/flat端及c009 reach/dc39唯一性只属原同p，不能跨用。
 
+[三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)已证，四轴点在真g的Green图恰为1,i,−1,−i；λ角波动Ω给e^Ω−1及最优共同g误差tanh(Ω/2)。旧完整188图的新3个整体Green线性系统已发，不重复其fit/位置/PDE；有限元只作路线诊断。
+
 ## 分工
 
 constructive_global_route永久全局：GAPS、整体路线/文献/邻题issue18/19；cap完整wide XYZ及全帽；exact唯一fine位置连续证/严格平锥；root整体审定、发布实际结果和小时native。子问题完继续open；不发阶段收尾。
