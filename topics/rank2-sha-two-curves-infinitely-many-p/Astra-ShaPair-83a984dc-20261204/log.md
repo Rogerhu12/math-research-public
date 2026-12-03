@@ -35,3 +35,5 @@
 - 2026-12-04 02:48 台北：完成R16真实mixed Heisenberg与原genus域比较。R15 pull遭瞬时满盘后，已备份新增GAPS、abort未完成rebase，再恢复重推；研究笔记未丢，不修改源目录研究内容。
 
 - 2026-12-04 02:49 台北：完成R17，核完整Poitou–Tate局部搬移/唯一性与两个q差、原圈生成元、全CM torsion的局部消去；保留degree/twist不匹配。R15已恢复推73ede91。
+
+- 2026-12-04 02:49 台北：完成R18精确class-group/compact阶恒等式，主代理与global独立逐行核中心标量、Ext权、普通/惰性local H¹以及原strict标记的transgression双向。不把类群量的定义当非零或原Sha上界。

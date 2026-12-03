@@ -69,3 +69,7 @@
 ## R17 — one original double-inert tame place realizes the marked compact value
 
 [Full proof](results/R17-one-original-tame-prime-realizes-the-marked-compact-cup.md). Joint Chebotarev tests prescribe the six original/companion point readings independently of the actual angular Kato reading. A unique relative primitive, preserving every original old-place marking, realizes the compact cup as a tame character on the same genuine ring-class circle at q. Its exact order equals the compact order, and two choices of auxiliary prime differ by a uniquely normalized angular class. The original one-prime elliptic class has zero q-localization; no identification with that class or Sha upper bound is inferred.
+
+## R18 — an exact marked compact-cup/class-group identity
+
+[Full proof](results/R18-exact-angular-class-group-order-of-two-original-division-points.md). At every depth, the fixed field cut out by one original normalized strict point and one original opposite-curve point has a cyclic equivariant angular S-class-group character group. Its size times the exact order of the original compact cup equals pᵏ. The proof calculates H² of the actual finite affine Galois group, verifies local H¹ injectivity at p and all old places, and identifies transgression with the full compact marking. This gives a concrete finite arithmetic quantity, without asserting its size or either original Sha bound.
