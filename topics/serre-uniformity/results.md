@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1859：固定H5的真整End、恢复p与未标记Mestre范数**：[R1859](results/R1859-original-trace-one-Humbert-five-and-Mestre-norm.md) 对(5/p)=−1，真迹一图有O₅作用，End的整矩阵同余及Rosati判别式给第二独立最小判别式4(p²+1)/5；最小椭圆度p恢复p与j。全模图与QM6例外已核，Mestre类精确等于(K,−1)，主图30G+4是Q(√5δ)范数；明确通过实处却在11处失败的候选。备用t图范数恒成立，保留为未排分支。
+
 - **R1858：全分歧 H4 约化、真实下降障碍及非零 Igusa 值**：[R1858](results/R1858-original-Humbert-four-reduction-and-nonzero-Igusa-pullback.md) 每个非标量范数−1真图在全部K分歧q≥5落H₄，非中心内惯性另给H₁。非CM特零Aut=±1且避开两除子，粗点有理但下降类为(K,−1)、无实模型。整Δ₃₅拉回在外椭圆点横截，U=Φ⁶/Δ³⁵粗阶恰3、每尖极阶35p−30，全部分母与正规局部整性给3A_D+(30/p)log b≤35h+210log p+O(1)。常数阶不能替代R1851的大除子。
 
 - **R1857：浅三次原 H_v、w₂ 单位及前八具名输入的完整目标**：[R1857](results/R1857-original-shallow-cubic-named-inputs-and-complete-bare-targets.md) 在全部三种实际周期阶2/3/4中，用原R1672/74向量算出指定 $F_3=f(\mathfrak i w_2)$ 单位、$H_v$ 的准确值及整whole三基。原固定点分离子式在阶2支必为单位。全部两裸完整参考的必要值由 $b_0,\ldots,b_7,F_2,\ldots,F_5$ 和同一δ指定为(10)，原物理尺度、正补及第三槽均保留；未宣称这些值不合。
