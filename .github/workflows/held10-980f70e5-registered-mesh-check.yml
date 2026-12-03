@@ -1,0 +1,71 @@
+name: Check registered material family and finite mesh file roundtrip
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-registered-mesh-check.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: held10-registered-mesh-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 3d65c324f8b7350ec22261bff4fe9940719c14a9
+  RULES_READ: 3d65c324f8b7350ec22261bff4fe9940719c14a9
+jobs:
+  exact_material_and_synthetic_io:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - name: Freeze only the generator and original metric definition
+      run: |
+        set -euo pipefail
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        P="$RUNNER_TEMP/registered-mesh-check"
+        S="$P/source"
+        mkdir -p "$S"
+        BASE="$TOPIC/scripts/resume_980f70e5"
+        for f in registered_closed_family.cjs verify_registered_closed_family.cjs registered_family_mesh.cjs verify_registered_family_mesh.cjs check_registered_mesh_io.cjs
+        do
+          git show "$FROZEN_SOURCE:$BASE/$f" > "$S/$f"
+          node --check "$S/$f"
+        done
+        git show "$FROZEN_SOURCE:$BASE/parameters/keep-fixed-marked-metric/definition.json" > "$S/definition.json"
+        sha256sum "$S"/* > "$P/source-sha256.txt"
+        git rev-parse HEAD > "$P/initial-checkout.txt"
+    - name: Actually pull current rules before the real checks
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD > "$RUNNER_TEMP/registered-mesh-check/rules-read.txt"
+    - name: Check original fixed graphs and write then read synthetic finite meshes
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/registered-mesh-check"
+        S="$P/source"
+        node "$S/verify_registered_closed_family.cjs" "$S/definition.json" "$P/core-check.json"
+        node "$S/check_registered_mesh_io.cjs" "$S/definition.json" "$P/synthetic-only"
+        node "$S/verify_registered_family_mesh.cjs" "$P/synthetic-only" "$S/definition.json"
+        printf '%s\n' 'Only synthetic unmarked provider I/O was tested. No bf5e field was solved or declared complete.' > "$P/SCOPE.txt"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-registered-material-mesh-check-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/registered-mesh-check
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
