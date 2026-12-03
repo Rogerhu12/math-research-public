@@ -27,3 +27,11 @@
 ## 本题使用界线
 
 RH/Dirichlet GRH的指定五项Lean主定理不能改名为CM变权值的p进估值或原调节子非零。本会目前未以这些主定理作为新结果依赖。后续外部结果只按准确前件使用；未公认外部论证若要使用，须在本题补完整证明或核匹配且无额外公理的Lean主定理。
+
+
+## 19:57 UTC 增量：有限层原矩与真实筛族
+
+- [Ohshita II, arXiv:1710.04568](https://arxiv.org/pdf/1710.04568)，根核3.9、5.6、5.1及(6)：有限–奇异关系在literal N=1可用；直接由逆极限高Fitting等式降到任意N=1需另证，R25补篇提供独立双角色Chebotarev/互反证明。
+- [Bley, Doc.Math.11 (2006), Th4.2/Cor4.3](https://ftp.gwdg.de/pub/EMIS/journals/DMJDMV/vol-11/04.pdf)；[BKS, Doc.Math.21 (2016), (24)/Th5.14/Th7.5](https://ems.press/content/serial-article-files/26320?nt=1)；[Bullach–Macías Castillo, MPCPS179 (2025), Lem2.3](https://doi.org/10.1017/S0305004125000283)；[Bullach–Hofer, Doc.Math.28 (2023), Ex2.3(c)](https://ems.press/content/serial-article-files/28566?nt=1)。逐项核CM split条件、真实Robert单位、finite complex与derived下降；root/global分别核用于R25的实际标记和剩余类jet。
+- Fuchs–Hsu–Rickards–Schindler–Stange, *Primes represented by shifted quadratic forms: on primitivity and congruence classes*, Acta Arith.222 (2026),371–391，[刊本记录](https://doi.org/10.4064/aa250502-24-10)、[作者原文](https://arxiv.org/pdf/2504.20289)。根核§3.1定义及Prop3.8，其下界确计squarefree（除2、3）的primitive shifted values。取A=1,B=4,f=x²+y²与任意固定相容AP，给R26所用实际辅助族；没有用未公认GRH推广。
+- 新检索复见Banwait/Chang–Xiao的逐素与有限表，未见覆盖本题的定理。Wills 2509.13641的固定p扩域定理有p整除约化群阶前件；Ramakrishnan 2407.20468的ordinary global symbol结果是absolute层。这些不替代原compact或无限研究素量词，未作为R25/R26证明输入。

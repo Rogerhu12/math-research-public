@@ -15,6 +15,7 @@
 - Kim 2609.15328v2 Theorem 1.1 的 non-CM/残余满像前件不适用；Castella 原广义 Kato 类非零仍是待证输入。源会话已核的普通主猜想、低余秩逆定理不自动补该非零。
 - 新核 Marannino（RMS 13,70,2026）的非 CM/大像条件；Jia（Acta Arith.224,2026）及 Li–Xu（JNT,2026）的变化反圆分角色/固定 $p$ 高层秩增量，均不控制这两条固定曲线的平凡角色通常主部。
 - 新核 Newton–Thorne（JEMS 25,2023）Theorem 5.5(2) 包含 CM 曲线，适用于本题真实 mixed Hom 的另一个问题；其全局有限局部条件与原两条曲线的 Selmer 群必须区分。
+- 增量已核Bley/BKS、Bullach–Hofer、Bullach–Macías Castillo的已刊有限层输入；Fuchs–Hsu–Rickards–Schindler–Stange (Acta Arith.222,2026) §3.1/Prop3.8提供真实squarefree辅助素族，已用于R26，未代替原无限研究素结论。
 - 在所查范围没有发现覆盖本题的现成完整证明；这不是穷尽文献的断言。指定 RH/Dirichlet GRH 的五项 Lean 结论只按其复零点范围使用，本轮尚未调用。
 
 ## 已读接续与分工
@@ -31,29 +32,19 @@
 
 ## 已证结果与当前缺口
 
-已证完整文件和精确范围见 results.md；以下仅列接口。
+完整证明和精确范围见 results.md；以下只列继续工作的接口。
 
-- R1–R2：完整 mixed Hom 的有限 Selmer 为零；p 松弛有奇 Artin 与角向两线，重量三 Kato 类实际生成角向线。
-- R3、R5：共同 F=Q√−150015 的原32旗给两完整属类；任何正p阶给原通常Sha指数界，且 α137=4(1+τ)U、α219=4(1−τ)U。
-- R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
-- R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
-- R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
-- R25：同一实际辅助q的前两binomial Robert矩受原usual维数控制；Bley/BKS真finite complex与原first jet逐项已核，第二矩只添模p约束而非更深p幂。跨p非零仍缺。
-- R24：全部rational三共分支genus-two gluing无Q点；四个规范式的指定二次交换经显式下降在2或3处有障碍。一般二次点及#53属三对应未排除。
-- R23：两原full residual usual Selmer正是同一真CM除域中模数平方ray群的两个指定特征；ordinary及inert皆付原Kummer局部比较。inert用真除点uniformizer证break=1。旧类数阈值仍归a091/R1，未得跨p上界。
-- R22：R19的损失精确分为可算local δ与global compact ε，M=t_at_b−δ−ε；普通δ由η及两原e相等与否决定，惰性δ由e不同决定。ε与跨p的t上界仍未知。
-- R21：指定ordinary weight3×2 BF原成分在cyclotomic augmentation DVR与原Kato类生成同一子模；消失阶≥1+原Sha余秩，parallel中央germ全零。两个局部regulator无隐藏参数因子已二审；没有阶上界。
-- R20：角向乘原曲线/补曲线的两个真CM成分、quartic符号与额外Euler因子已核；从Q或Q(i)阿贝尔场直接res/trace到原环类圈的奇主导数为零，不能据此否定其它几何构造。
-- R19：显式两层ray域角向重数M满足t_at_b−2≤M≤t_at_b，原usual s_d=2floor(t_d/2)。M≤13可使至少一条整个p主部为零，但跨p上界完全待付；这不是Kato现有上界。
-- R18：原strict点与原对面点的实际除点域，角向S类群等变Hom的大小乘compact阶精确等于p^k；HS、所有局部注入和原标记已二审。
-- R17：保持全部旧局部标记，把未知compact值唯一移到一个真实double-inert q的环类tame圈，保精确阶；这不是原一次类的q局部值。
-- R16：四原点在全CM torsion底域给规范Heisenberg交换子；所有真实原genus导数域在同一底域已阿贝尔，不能用交换子满性强迫其非零。
-- R15：原cross cubic的64个标点均不在全几何section特化的饱和像；精确余群证书及实际奇异纤维已核，不能外推到其它fibration/multisection。
-- R14：显式genus-two五链零化原E219两基点的self-product符号，几何与坐标已核；不同二次本征空间阻止它直接成为原cross关系。
-- R11：cross rational equivalence若给定，真实relative regulator减去指定局部lift恰给原compact cup；原cross cycle未构造。
-- R12–R13：深层测试完整有限Selmer群，消去统一p幂后，所有原一次导出类无条件都是原有理点Kummer；整导数在各好主部给唯一有理点剩余，汇成profinite交替双向量。尚未证明其非零分量有无穷多个，也没有把它与一个非零有理双向量比较。
+- R1/R2/R4/R8：完整mixed Hom有限Selmer为零，原weight-three Kato类给角向松弛线；实际扩张保持原usual条件，逐深保格检测compact cup。compact值及连接箭头对额外Sha方向的核仍未知。
+- R3/R5/R6/R7/R12/R13：同一F=Q√−150015内两原32旗属包及半属迹，所有原一次导数无条件落原MW Kummer；全好主部给profinite交替双向量。补点局部阶不反推原类阶，联合无限素支撑未证。
+- R9/R10：全usual Selmer的absolute tensor cup全深消失；指定ordinary CM分支原BF角投影全形式阶消失。不能分别外推到compact或惯性/critical-slope分支。
+- R11/R14/R15/R24：真实relative regulator保留原local lift；219自乘积有显式五链，原cross cubic全部section特化及全部rational三共分支genus-two点均排除。指定二次交换有2/3处障碍，一般二次trace仍开放；#53属三Γ_*D=2z是对应而非零链。
+- R16/R17：四原点的规范Heisenberg交换子在全CM torsion底域仍满，但全部原genus导数域已阿贝尔；原compact标记可唯一搬到真double-inert q的tame圈，其值不是原一次类q局部值。
+- R18/R19/R22/R23：原compact阶与实际除点域角向S类群阶精确相乘；two-layer ray重数M=t_at_b−δ−ε，usual s_d=2floor(t_d/2)。两原usual residual群正是同一真CM域conductor-two ray的指定分量，惰位用真均匀化参数证明break=1。local δ已算，ε及跨p上界未算；旧类数阈值归a091/R1。
+- R20/R21：原angular×elliptic的两个真CM成分与Euler因子已核；直接Q或Gaussian阿贝尔res/trace不能给原奇主导数。指定ordinary weight3×2 BF原投影与原Kato类同子模，其消失阶≥1+Sha余秩，是下界。
+- R25：同一实际辅助q的原binomial Robert矩B1、B2受usual维数控制；真finite determinant、原first jet和全部投影已二审。p∥q+1时两content各恰一层p，第二矩只添独立剩余类约束。
+- R26：约束扩到任意Gaussian辅助。已刊squarefree筛给≫X/log^(3/2)X个split ℓ，其ℓ−1奇部仅含避任有限集的普通素数。若原目标失败，同一整数环两行均有(σ−1)^3W_d=128C f_d(Sℓ)，W_d整；尚未证明这些真三差整原像不可能同时存在。
 
-专职global与主代理独立复核具体类群/transgression输入；尚未审完者仅存notes，不认领为结论。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 min τ=0 和 #17 R16 的原中央平均非零入口直接复用。#52/#53当前共同800输入的最新失败点也已纳入GAPS。**尚无无穷多个研究素数的见证。**
+主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无无穷多个研究素数的见证。**
 
 ## 同步与环境
 
@@ -68,6 +59,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 71bedd730181b79434149057be69eba178da2234
-private_api_read_commit: eb9f6cbb00413e549035ef1493cb592e5af2e225
-api_rule_check_utc: 2026-12-03T19:53:48Z
+public_api_read_commit: 622667be8dc95f47153057a20a970081837ca4d2
+private_api_read_commit: 4518d4bb940b96a67492075679910de72ef2d70d
+api_rule_check_utc: 2026-12-03T19:58:03Z
