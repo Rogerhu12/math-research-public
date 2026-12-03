@@ -35,3 +35,5 @@
 - **R12（已证明，中间结果）**：[同一原共同800函数的普通首壳](results/R12-the-ordinary-first-shell-of-the-same-original-elliptic-germs.md)。原ordinary Katz商严格等于两个真实椭圆导数测度Mellin之商的平方与单位相位，参考常数在所有好split p非零；固定二次角解的首壳延拓准确检验全体残余不变分支的前两矩。joint tame模μ4满时usual无限付给R9同一向量；未控制分支在有限角列表的正密度素数上仍存在。
 
 - **R13（已证明，中间结果）**：[固定Euler与Gaussian扩行及次线性额外分母](results/R13-one-fixed-euler-and-gaussian-equation-with-sublinear-extra-denominators.md)。D²U+Σδ_iδ_jV_ij=J有同一固定全局向量，保原两类素数的首壳条件；全好位的原t喷射由n!C_n清分母，log C_n=O(n/log n)，固定坏位另为O(n)。这是额外于n!的界，不证明原τ为零或主目标。
+
+- **R14（已证明，中间结果）**：[原Euler方程的正raw算术尾](results/R14-the-original-euler-equation-forces-a-positive-raw-arithmetic-tail.md)。同一原坐标下任意固定扩行向量的joint André τ在U非零时至少1、U为零时至少1/8；这排除由R13额外o(n)直接套用τ=0，不限定某一个分量必须付出该全部成本。

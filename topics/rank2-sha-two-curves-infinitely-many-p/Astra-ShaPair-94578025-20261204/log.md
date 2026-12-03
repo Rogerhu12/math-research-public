@@ -35,3 +35,5 @@
 - 2026-12-04（台北）：R11推aa6e179。R12根读原R49/R50、ordinary Katz(3)和common800全权校准，核q^p有限自由分解、Gauss Fourier非零、二次除差分的误差估价；保留全部tame不变分支并给Chebotarev失支。真参考的两个水平CM点相位在μ4，Hasse界证明其常数非零，无须其为单位或限定full ray。后续全单位盘和D²扩行尚未登记。
 
 - 2026-12-04（台北）：R12推6c7ea6b。R13根核真实tame闭作用、非trivial块Neumann逆、D²整误差、全好位DP坐标与同一CRT向量；joint residual order s_p≥c logp，使额外负分母仅p s_p≤n，从而归一额外O(n/log n)。原τ另审，未将p>n无支撑误当零大素尾。已读#53新R7原Hankel精确末位及R8评论，#55 R13–R19评论用于避重。
+
+- 2026-12-04（台北）：R13推8948b65。R14用split目标formal log的首分母及inert PF周期的首分母，逐位证明固定Euler扩行方程的joint raw τ正下界；严格按先固定L后n趋∞求和。19:30 UTC终端恢复，两库实际pull并核规则未变；继续原带权minor/全普通壳/真正同商代表，主目标未证。

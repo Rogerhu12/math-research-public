@@ -60,6 +60,8 @@
 
 - R13：同一固定Euler D²与角差分平方的扩行向量保留原首壳条件；全好位t喷射由n!C_n清分母，log C_n=O(n/log n)。此o(n)在阶乘之后，原τ不能据此视为零。
 
+- R14：任何原Euler/角扩行解的joint raw τ在U≠0时≥1，在U=0时≥1/8；每大素数的早期负系数给出原坐标下界，不能以额外o(n)冒充τ=0。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
@@ -89,10 +91,14 @@
 
 部分克隆在本会workspace的repos/，public/private为别名；旧/tmp失效。源目录只读，不强推；令牌仅临时命令环境。每结论单独commit/push，非快进立即pull/rebase重试。HANDOFF≤10KB，Markdown≤100KB；未完证明只放notes/open。逐篇发布SHA和细节在log/results与#52相应评论。
 
-已读新会#53/#55的HANDOFF及增量issue评论，已核#53原Hankel R7，R8新惰素无条件基线待细读；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
+已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-最近已推R11 `aa6e179eb6cadf28f602dbfbf51967b4e8d400d4`、R12 `6c7ea6b61dae27381d07bc0d79af87630ee72e52`；后续Euler扩行与原raw τ分别核算。
+已推R13 `8948b658f651c0322729c55dc51c2375d0896745`，详见results/log。#53四固定角的ordinary joint-tame供给直接归引其#52评论，不重复登记。
 
 规则差异核验后的实际 pull 主线提交：`1c59bbded83428a65d3907fa67f01cb4e391426c`（根与题面无变化）。
 
 规则差异核验后的实际 pull 主线提交：`eae94b1e0efa9d640494a2b5979ffbc221e81c8e`（根与题面无变化）。
+
+19:17–19:30 UTC终端中断，期间用GitHub文本接口续核；恢复后实际pull公开 `af53deeaef2f1155a3fcb3c604e9222d32d7dfc6`、私库 `a7d9c4ec60bae3a49e19230d36560948cefd227b`，根/题面差异均空。未挂分支API草稿不冒充提交。
+
+规则差异核验后的实际 pull 主线提交：`cbb47aa1005d8e670464c0d38ce702903f6ea5b7`（根与题面无变化）。
