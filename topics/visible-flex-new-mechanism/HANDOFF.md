@@ -20,7 +20,7 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 
 [夹紧定义](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保6fd6全75圈到t*=.326517005228893；外区以旧188图固定3840角Cartesian位置加三主迹Hermite及自由XYZ/正则极，全部六jet来自同一位置。真角尾修正有公式但尚未量化，finite seam Xuu差2.6952e−5不自动等于C²连续证。
 [首实际47062752065](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md)：两新12-eval fit都取半步，三持出共同g误差.229534/.235838/.237566；实际g0全phase .53335/.54943/.54859。κ=4.471180764在t*=+.018低轴；Dsample2.944688故κD/10=1.316623。法球有限quotient约.255非reach下界。冻结新8bf5d50bfcc8b64ee660d814d68e37fa4b8ee55795d27946c3ac228facffa8aa/5895；summary40325/27bd12af，art15698565278/11659164/aba182ff。旧PDE/旧fit/旧12位置读均0，不重此两新fit。
-[首实体Hermite47064954150](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)：真实低轴径/周曲率−4.20155/−4.47118；远高轴E1.70130，径/周−.22457/−2.79413。60列/9280行局部LP线性降.396177，却六非零真实试步全因新空间曲率峰拒；.5公共.1897但κD/10=47.0063，1/32仍3.0024，冻结零。保存plan1018788/9c30967a；summary44659/efce2158，art15697853210/5439444/10f41c1b。新7900789源/2c56cfg/139wf已从原plan加全样点两Loewner/所有有序phase/全有限法弦违反行及Bernstein连续Cartesian增量信域，不重原矩阵/LP；独立三布局真门待actual，必要时改早cut宽支撑。
+[首60列实体Hermite47064954150](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)六非零因新空间曲率峰拒，冻结零；随后47068223515从9c309原plan补全phase/曲率/法弦及C²信域，满步metric/phase/主导曲率项均改善但次主动弦比略差，原逐门Pareto仍选0。不是60维无益的排除；下一采用真正总厚度预算、较早cut68及宽空间函数。
 同次新几何读：保护6fd6全75圈、r=.30四正常管多项式全已存材料标签为正，最小.022190/.146387/.032258/.022616；径/角连续包络仍待证。整新帽四门有负值。
 
 ## 同一wide肩：连续近似与真实精确分开
@@ -28,6 +28,8 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 [连续全宽腰Gram已过1e−6](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)：47055245033/job144076837869在同6fd6定义全部角×全74间隔/151Taylorcells到.326517005，严格≤7.711594597450042e−7，cut68≤2.667713731486599e−7；同一C²浸入。fine定义moment-time-1-physical_shape_moment.npz921728/6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3；原47049343096的12位置读已全部存，禁止重跑。proof加密不等于固定g真实解趋零。
 [真全腰精确到.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：真gate负log变差J<.097，.022<r,s<6.06、加权梯度线性续接；法足角单调、定足高度速度>.6给上下真肩＋腰整体嵌入。全.3265八侧屏障尚待验。
 [转角质量后验比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：速度±q/a−B𝒫(rs)，U/V/logmass三标量；尖梯度只乘速度误差，反应指数不含它。四镜primitive常数π/2，真实dyadic Ftt(0)舍入已纳入。[新mass实际47065501016](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)：3072×6/6144×12均越cut68，至.317319/.318469才正性比较界不足；末L仍>.2606而w_u52.75/E∞2324，非真解爆炸。summary75636/0d79a29d，art15699488199/527307/2c05afe0；完整74系数已存。先把cut68全域比较定向，末端需利用导数源消差/换输入，不盲加密旧两读；0科学cut摘要47066776227已返：细cut68 U=.00246416,V=.14284668,d=7.37706e−5，minsum=.62082829，余量可用。
+
+[新双质量场](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)源e95b235/cfgcfdb3/wf4f8已由c8ae487c触发：同原p/真腰在固定质量角生成768/1536两参考、冻结五次时间jets，保全部3K未投影残差/移位初误差。后续q=0仍需Jordan良定另证。另有[体坐标管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)，原F的反对称ODE残差给全六jet，不重旧Gram。
 
 ## 可直接用于同一整体的已证明工具
 
@@ -42,7 +44,7 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 
 ## 已排与保留的其他整体
 
-旧188整图47055779241/47058176406的phase约.51、公共约.203、κ约7，已被8bf保肩图替换，不重旧fit。[旧图三Green](notes/R938-the-three-returned-bipolar-metric-readings-of-the-same-complete-wide-position.md)47061338130三解已成：Ω读.3781/.3828/.3832、最佳common必要读约.189。47063058443纯0solve恢复summary16412/42bef7e9，原内2717191966ns、原外未返回不造；3场art15697492975，恢复art15698860289。有限元/极区未证连续，不借换标声称修复。
+[旧188与Green](notes/R938-the-three-returned-bipolar-metric-readings-of-the-same-complete-wide-position.md)：原相位约.51/共同.203/κ7；Green读Ω.3781/.3828/.3832，已纯读取补回原收据。属于旧188，不能转给8bf。
 原熵852解析皮真实Ω∈(−15916,−15915)已排保任一原开片的circle；完整有限内在群则任真同g非刚路径自动δE>0。旧窄9ce初厚度失败，正尾真实rim排除；所有旧读/短锥1/65536/旧供体路线见档案，不重复。
 邻题R296给自己的bf5e全肩5.2375e−12，不能转给本6fd6或借作完整帽。
 
