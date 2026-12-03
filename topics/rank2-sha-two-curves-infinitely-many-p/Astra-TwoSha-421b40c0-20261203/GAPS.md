@@ -166,3 +166,13 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ### R28 的联合加强与范围
 
 两D4正规域的交仅I，两个Stark四次域的交Q，所以U137,U73乘性独立、两p对数在Qbar上线性独立。中央Frob(−Id,−Id)及(3/p)=1的密度1/64普通集同时容纳第16会R16四个原混合高度，借无torus商的同一半阿贝尔群与Gm²没有共同商，六个值联合线性独立。根已全文读该会R16（05d0ab56bb5fb8209d1620b80694aff12c076243）。它仍是特征零线性约束，不排除混合高度二次det为零，也不把辅助Katz值当原Cauchy量。
+
+## R30：同截面尖点功能已固定，原CM端点仍缺比较
+
+已证明 Fθ* = C Fθ|ι(u)，C固定代数单位模数，且实际adelic向量满足η(det)φ=φ。全部tame translate都可由该Fθ的有理slash及原unit-torus角色实现；K₁(4ℓ²)有限平均给其newvector并明确固定尖点Cauchy组合。物理period-one值Fper与代数q展开Fᵀ满足Fper=2πi Fᵀ，完整(4)保留这个因子；Tate归一的组合严格等于同一R28单位的−log|Uℓ|_v/eℓ。
+
+在好惰p，原ℓ-isogeny的Iwahori重投影矩阵有对角(p−1)/(2p)、非对角(p+1)/(2p)，不能只保留一个ordinary refinement。Ferrara真实D_{−1}符号的Cauchy变换按(7)系数等变；minus分支在±i值相同，原x^-1 Teich角多出x^(p−1)/(1+x^(p−1))测试。证明其ordinary符号是bounded measure后，全部原Stark矩比可恢复此额外测试，但非零字符矩不使任意测试值非零。R27来自CM首商，不能只用保尖点的有理Hecke将端点换过去。
+
+### 补查 RH 读回材料（未作为证明输入）
+
+2026-12-03 又查 [O’Desky 的 thetaLaws_unit_period 陈述](https://andrewodesky.com/rh/lean/GlobalTheory.MomOne.GenusOne.thetaLaws_unit_period/) 和 [grh-compact CM theta jets 读回稿](https://nasqret.github.io/riemann-rev/writeup/browse/notes/cm-theta-jets.pdf)，核其Theorems A–F及Parameters定义。前者要求CM域Q(√−d)、d≡7 mod16及所选split素数；后者要求18480|N₀、d≡N₀/2−1 modN₀，研究完整椭圆theta产品、多变量Schur jets与其共轭，不是本题固定Gaussian模形式的那个中央傅里叶角。读回稿注明所读commit72fead10，不能替代用户指定a6ac91a…的Lean主定理/公理核对。没有将此二材料的未审外部论证或scope外估值用于任何本题结论。

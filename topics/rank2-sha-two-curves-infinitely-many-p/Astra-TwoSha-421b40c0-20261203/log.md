@@ -72,3 +72,5 @@
 - 2026-12-03 17:21 台北：R29 全文核毕，完整原除子/平滑在 [-p] 下的置换与 whole-family norm 导数逐项保留，真实商微分因子给全部 moving Hecke/Cauchy 零迹。17:19 终端重试仍 unavailable；本次两根/topic API blobs 均未变，API 不记作实际 pull。继续原双变量源及同一 theta 截面的全局积分比较。
 
 - 2026-12-03 17:25 台北：补R28两个固定单位及Katz值的联合独立性，并全文复读第16会R16后核公共普通密度1/64与六方向AST。明确只得线性独立；未对重复Up根点调用模符号周期比较。
+
+- 2026-12-03 17:37 台北：R30 根全文核毕；发现并付清period-one dz与Tate dq/q之间2πi，逐项核有理slash路径分母、newvector有限平均及Iwahori矩阵。Ferrara locally analytic系数定义及普通Up有界性另核。补记RH theta-jet读回材料的精确scope，未采用其未审结论。继续同一原Cauchy功能；17:27终端仍unavailable。

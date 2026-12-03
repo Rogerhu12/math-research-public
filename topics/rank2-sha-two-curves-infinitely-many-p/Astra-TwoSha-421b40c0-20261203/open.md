@@ -38,3 +38,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R28已有同一Artin表示另CM域的固定非零Katz/单位log输入，但原toric族换域后θ抵消且无穷型不落ordinary cone。需要真正Hecke-equivariant功能比较；单靠同一表示或一个非零cusp值不能推出CM packet值非零。
 
 - R29 已付两原Robert函数在全marked family的零Hecke迹，且其一次Cauchy零迹沿整个首纤维保持。继续原双变量Kronecker核、theta同截面尖点Cauchy值与固定Stark单位的精确比较；不能仅将辅助ordinary measure搬到原惰素方向。
+
+- R30 已付同一theta的固定Stark尖点功能、实际2πi归一、两refinement混合与真正minus符号的±i相等。继续同一原CM除点功能的比较；用全部非零Stark矩重构时，仍须证明所需单个Cauchy测试不发生抵消。

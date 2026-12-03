@@ -92,6 +92,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R27 | 3cc56221eb01f7c497d05bf8110c1a9f614b57b9 |
 | R28 | 29d1ce738f6f3946fcb3e6b127e0e5c79afcabd1 |
 | R29 | 4bc4c6b6d286ff97f2a9f8f8fbe20423629f8291 |
+| R28 联合独立补充 | 422b5feb9875e937b71caf8d981a0b316affdff9 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -116,3 +117,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R28 补充 — 两个真正 Katz 值的联合独立性
 
 [补充完整证明](results/R28-joint-independence-of-alternate-katz-values.md) 利用两 D₄ 正规域的交恰 Q(i)，证明两固定非正规四次域的交为 Q，故两个原 Stark 商单位乘性独立；p 进 AST 给两日志及相应实际 Katz 值在 Qbar 上线性独立。另取中央 Frobenius (−Id,−Id) 并要求(3/p)=1，得共同密度1/64普通集：两 Katz 值还与第16会R16的四个真实混合高度联合代数线性独立。只用 Katz 特殊值公式，未对 p-irregular 点调用 Ferrara 模符号比较；线性独立不给高度二次det或原模p单位。
+
+## R30 — 同一 theta 截面的真实共轭与固定 Stark 尖点周期
+
+[R30 完整证明](results/R30-original-theta-real-structure-and-fixed-stark-cusp-period.md) 给 F* = C F|ι(u) 的单一固定有理同源式，并由实际有限向量的 determinant 支撑、K₁新向量有限平均明确构造同一 F 的尖点 Cauchy 组合，Tate 归一后精确为 −log|Uℓ|_v/eℓ。完整保留物理微分 dz 到 Tate 微分的2πi、全部 cusp 权重和端点。p-Iwahori重投影混合两个普通refinement；Ferrara真实minus符号在+i、−i的Cauchy值相等。普通符号的bounded measure与全部Stark矩给谱重构，未断言某一个Cauchy读数非零，也未将尖点换成R27的CM端点。
