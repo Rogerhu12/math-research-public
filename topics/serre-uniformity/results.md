@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原成窗互补 Hilbert 角与四点浅比的无界基数**：[R1813](results/R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md)保原LT参数，以U−αX=G^p给双Cartier的完整原除子单极式。最短格留数、Appell统一极阶和整分母付全部8≤j≤κlogp/loglogp及k=p+1−j的两侧参考单位，全球Hilbert互反给准确O_j=O_k=0，不需互补角色类群消失。四原非挠点的高浅比由Kronecker留数与有限单位理想证不同剩余值数趋∞。两侧仍共用原H_*，深行的原q阶平移与q−(j−2)p−1卷积均保；未证深行不相容，仅限原四输入r=p。
+
 - **非主剩余头的算术轨道与两条实际 Hecke 特征线**：[R1812](results/R1812-original-arithmetic-orbits-of-nonprincipal-Hecke-heads.md)从原饱和whole的真实半线性下降及对偶相容性，证非主剩余次数f_j、轨长s须满足gcd(f_j,f/s)=1；原ζ₃使f偶，d₊2因此排除唯一二次剩余域非主处。r_M=n且两处一次非主时，原I/pI各分成x循环部与z的单头，Γ₋和真负period的实际乘子张满两处socle特征线（除固定有限p）。不把裸x,z宣为算术固定，不从两线独立断指定下一位非零。
 
 - **非主周期头的实际秩扣减与指定 Hecke 斜率预算**：[R1811](results/R1811-original-nonprincipal-period-head-rank-defect-and-Hecke-slope-budget.md)在原 I=(x,z) 格上由共同首根迫每个非主局部头的两个实际乘子同时入极大理想，得 rank(Γ₋|I/pI)≤d₊−Σf_j；指定泛特征值满足 Σ(1−v_pλ)₊≤该余秩。d₊2的余一支仅准一个共同低斜率1−1/t，余零支给Γ₋∈p(I:I)及两个完整周期乘积分别整除。非主两生成元读出同一δ的两条完整下一位，秩2f_j时对该局部因子充要。全GH、critical、双上尾和正p补保留，未证指定总值非零，主I支不外推。

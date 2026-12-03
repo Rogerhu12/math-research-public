@@ -12,6 +12,8 @@
 最近 R1809/R1810 改进的是限定分支内的计算，并未关闭上述全局量词。接续时先核新的论证真正减少哪项缺口。
 
 
+[R1813](results/R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md)将原互补必要角扩为全部8≤j≤κlogp/loglogp，保同一H_*与双回返；四原点的互补浅比不同值数趋∞。尚缺的是式(10)真q阶平移、式(11)原高卷积与固定除子项的校准总和不相容；浅比并非要求彼此相同，不把无界基数当矛盾。只覆盖四固定r=p分支，独立r,p和变化全局数据继续开放。
+
 [R1812](results/R1812-original-arithmetic-orbits-of-nonprincipal-Hecke-heads.md)由真实算术下降排d₊2下唯一二次剩余域的非主处。余零的两处一次因子保留：r_M=n时两个真实负乘子张满两处socle特征线，但这与共同首根仍相容，尚须原同一δ的完整下一位；不把首层独立当新非零值。
 
 [R1811](results/R1811-original-nonprincipal-period-head-rank-defect-and-Hecke-slope-budget.md)将共同首根在真实I/pI上的秩界扣去每个非主头的剩余次数；余一时全部小于1的特征值赋值只能同为1−1/t，余零时完整两周期乘积各自可除p。非主头须同时满足同一δ的两个完整读数；尚缺原指定Hecke谱或下一位的不相容性，主I支、全部G★与正p补仍保。
