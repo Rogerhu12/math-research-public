@@ -432,3 +432,5 @@
 - [消去原圆弧区的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)：完整极值前沿充要条件给新.30真负肩，水平凸片给嵌入及自身闭载体D<3.14/材>.946；远帽共同度量与定量reach仍开放。
 
 - [真.5肩达到入口焦距的法管](results/R938-the-full-half-length-true-shoulder-has-a-signed-tube-to-its-first-focal-distance.md)：两整个肩及腰的全signed半径.32管单射和自身D<2.97已证明，突破旧.43/.28界；真实混合桥和远帽仍独需检验。
+
+- [全部相位共用一个真双缝修复图](results/one-clamped-harmonic-cylinder-chart-repairs-both-true-rims-for-every-material-phase.md)：全补域叶内logQ振幅给明确全时Gram上界；固定C²共轭避免逐相接缝，严格标量余量足够即可成同一闭族。当前Ω与厚度未过，条件紧序列也未构造。
