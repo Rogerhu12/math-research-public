@@ -63,6 +63,9 @@ class Model:
         self.y=Y[self.ids,0];self.t0=old.unit(Y[self.ids,1])
         self.src=cloud[0];self.srcn=cloud[1]
         self.sdot=dot(self.src,self.srcn);self.szn=self.srcn[:,2]
+        nz=self.szn!=0
+        if np.min(self.src[:,2])<0:raise ValueError('archived upper shoulder descends below the waist plane')
+        self.mirror_radius=float(np.min(self.src[nz,2]/np.abs(self.szn[nz]))) if nz.any() else None
         self.left_phi=np.arctan2(self.y[:,1],self.y[:,0]);self.r0=norm(self.y[:,:2])
         self.rv=self.ww(self.left_phi)
         self.e0=Y[self.ids,2]
@@ -97,7 +100,7 @@ class Model:
                'disk_diameter':float((np.sqrt(np.maximum(0,(diam/2)**2-rr**2))-hz).min())}
         lower['angular_strip_order']=float((self.y[:,2]+a*chi-(chi+er[:,1])*self.r0/rR+sep).max())
         independent={'disk_horizontal_ball':diam/2-rr.max(),'fixed_shoulder_diameter':diam/2-self.smax,
-                     'fixed_shoulder_mirror_ball':np.min(self.src[:,2]-r*np.abs(self.szn)),
+                     'fixed_shoulder_mirror_radius':(self.mirror_radius-r if self.mirror_radius is not None else diam),
                      'disk_positive_radial_support':float(a*np.min(self.dsum+chi*n[:,2])-sep),
                      'disk_curvature_radius':a/self.kmax-r,
                      'shoulder_rim_longitude':self.left_phi_rate.min(),'disk_rim_longitude':self.rphi.min()}
@@ -126,7 +129,9 @@ class Model:
                     h_window=[lo,hi],finite_margin=g,lower_heights=lower,upper_heights=upper,
                     independent_margins=independent,active_lower=max(lower,key=lower.get),
                     active_upper=min(upper,key=upper.get),retained_shoulder_samples=len(self.src),
-                    retained_disk_samples=len(self.x),material_rim_samples=len(self.ids),fermi_checked=fermi)
+                    retained_disk_samples=len(self.x),material_rim_samples=len(self.ids),fermi_checked=fermi,
+                    fixed_shoulder_mirror_radius=self.mirror_radius,raw_shoulder_mirror_margin=np.min(self.src[:,2]-r*abs(self.szn)),
+                    fixed_shoulder_z_range=extrema(self.src[:,2]),fixed_shoulder_same_waist_zeros=int(np.count_nonzero((self.src[:,2]==0)&(self.szn==0))))
 
 # A two-jet in the physical meridian coordinate. Angular derivatives are evaluated
 # independently from the whole labelled circle of the resulting world positions.
@@ -241,9 +246,15 @@ def make_map(model,select,nrad,ns,limit,grid=1):
     fixed=interp(qgrid,*F,ns).x-u
     dl=1+old.angular(fixed[:,:,None],1)[:,:,0]
     if not np.isfinite(Xuu).all() or not np.isfinite(dl).all():raise ValueError('nonfinite sampled bridge')
+    E=cyclic(d['frame'][-1,:,:,0])(u+phase)@R.T; Nin=cyclic(d['frame'][-1,:,:,2])(u+phase)@R.T
+    m=cyclic(d['m'][-1])(u+phase);ell=cyclic(d['ell'][-1])(u+phase);V=d['v'][-1]
+    ref=[P*E,V*E+model.P*m[:,None]*Nin,P*(-V*T+model.P*ell[:,None]*Nin)]
+    tangential=[]
+    for value,left,right in zip((Xu,Xtu,Xuu),(Y[:,2],Y[:,4],Y[:,5]),ref,strict=True):
+        tangential.append([norm(value[0]-left).max(),norm(value[-1]-right).max()])
     mask=(slice(None),slice(None,None,grid))
     ans=(L*x,X[mask],TN[mask],Xu[mask],TTN[mask],Xtu[mask],Xuu[mask])
-    return ans,dict(bernstein_degree=n,meridian_positive_floor=floor,longitude_at_fixed_q_min=dl.min(),
+    return ans,dict(endpoint_Xu_Xtu_Xuu_errors_left_right=tangential,sampled_positive_longitude=bool(dl.min()>0),bernstein_degree=n,meridian_positive_floor=floor,longitude_at_fixed_q_min=dl.min(),
            endpoint_q_derivative=[extrema(v.d) for v in Q],soft_radial_order=k,
            endpoint_position_errors=[norm(X[0]-Y[:,0]).max(),norm(X[-1]-xx).max()],
            endpoint_tangent_errors=[norm(TN[0]-Y[:,1]).max(),norm(TN[-1]-T).max()],
@@ -361,7 +372,8 @@ def main():
                                     correction_order=deg,original_source_time=tstar,gtt=meta['mean_common_radial'],
                                     gtu=meta['mean_common_cross'],guu=meta['mean_common_p_squared'])
                     seed[label]=dict(source_chart=shape,physical=old.trim(meta),assembled=x,field=old.prev.prior.meta(out))
-                    save('constructed world chart',dict(i=i,fermi=fm,level=label,read=seed[label]))
+                    seed[label]['status']=('positive sampled spherical bridge' if shape['sampled_positive_longitude'] else 'archived field with failed independent longitude gate')
+                    save('physical world field',dict(i=i,fermi=fm,level=label,read=seed[label]))
             row['status']='all prescribed new scalar and graph readings completed'
             save('finished donor',dict(i=i,physical_trials=len(selected)))
         rep['status']='completed new scalar poses, separate whole-piece projection gates, and admitted physical bridges'
