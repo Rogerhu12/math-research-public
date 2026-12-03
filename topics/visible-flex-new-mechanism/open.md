@@ -44,3 +44,12 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 ## 第七次完整实返之后
 
 [六种硬双迹尺寸](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)已全读，5个有限正分支均未满足非零Gauss、单值闭合与厚度；最短最小盘的首18提议全径节点未过，未检查者仍未判定。停止重复这六案。下一正向输入为[有全盘法球预算的偶单谐精确极盘](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)，再改变实际全桥曲率和三迹连接；圆极参数与整物理端必须一同冻结，完整标记/异像条件仍不可省。
+
+
+## 5. 新完整盘与真实脐点中间环的全局接合
+
+[第八次五个真实短桥](notes/2026-12-03-five-short-bridges-with-independent-complete-expanding-physical-polar-donors.md)已返，完整独立盘保存为72ed982f/03353919/正负中盘/6d614dad/d985bbf3，不能重做旧5拟合。盘的方位和固定方位球径导有正的有限余量；exact以第4实际P归一盘做一条径和一条rim的有向覆盖，用[整盘支持](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md)及边界判据升级，未承诺全闭图。
+
+[唯一极盘射击](results/R938-a-unique-positive-shoot-and-explicit-brackets-for-every-expanding-harmonic-polar-rim.md)允许任意−1<V<1、τ≥0及P>0，选浅V<0不继承V≥0的>.305P共同中心界。global先将真实盘和真腰肩作全局直径/厚度/材料长度兼容摆位；若可行，以同一刚姿、两端全位置及二阶数据的Cartesian桥生成真正全位置。
+
+[真实负度脐点环](results/a-closed-analytic-umbilic-transition-ring-of-negative-degree-between-the-true-shoulder-and-an-even-polar-disk.md)已经实现J12到偶极盘所需的迹差绕数0→−1，例有半径.5正常领。尚须真实两侧接合、全p和全部非零Gauss或直接Gram方程。J12解析非圆盘不自动提供可刚性运输的标记开盘；δE和固定g精化仍须在同一个最终对象实现。
