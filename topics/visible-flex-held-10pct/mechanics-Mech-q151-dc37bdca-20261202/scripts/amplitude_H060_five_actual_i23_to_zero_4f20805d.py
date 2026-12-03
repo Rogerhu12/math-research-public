@@ -124,7 +124,9 @@ def run(a,p,tmp):
             predictor_native_shape=source.shape(zero_native,model.jets(y)[0],model.s.weights),
             actual_i23_native_shape=source.shape(zero_native,model.jets(x23)[0],model.s.weights))
         if seed==zero_sha and not (folder/'progress.json').exists():
-            item.update(x=zero,field=doc['field'],coarse=common_data[theta][0],g3_ok=True,method='actual predictor equals accepted field')
+            item.update(x=zero,field=doc['field'],coarse=common_data[theta][0],g3_ok=True,
+                        storage_contract=doc['field']['contract'],storage_producer=params['zero']['producer'],
+                        original_G3_status='signed common field reused',source_G3_steps=0,method='actual predictor equals accepted field')
         else:
             if seed in seeds and not (folder/'progress.json').exists():
                 other=seeds[seed]
@@ -146,10 +148,13 @@ def run(a,p,tmp):
                 method='continued from actual i23'
             coarse,ok=active.observed(model,solver,old,row,x,g,r['G3'])
             item.update(x=x,field=r['field'],coarse=coarse,g3_ok=bool(r['G3_valid'] and ok),method=method,
-                        original_G3_status=r['status'],source_G3_steps=r['field']['iteration'])
+                        original_G3_status=r['status'],source_G3_steps=r['field']['iteration'],
+                        storage_contract=r['contract'],storage_producer='current signed run artifact')
         states[theta]=item
         radial.save(folder/'incoming.json',dict(degree=theta,parent=original,projected_seed_sha256=seed,
-            corrected=item['field'],canonical_corrector=item['method'],G3_valid=item['g3_ok'],
+            corrected=item['field'],actual_state_storage_contract=item['storage_contract'],
+            actual_state_producer=item['storage_producer'],source_G3_status=item['original_G3_status'],
+            source_G3_steps=item['source_G3_steps'],canonical_corrector=item['method'],G3_valid=item['g3_ok'],
             native_predictor_to_common=item['predictor_native_shape'],actual_i23_native_to_common=item['actual_i23_native_shape']))
     del native,q,q3
     gc.collect()
@@ -176,7 +181,9 @@ def run(a,p,tmp):
         own_gates=bool(order['energy_force_amplitude_2pct'] and order['membrane_and_cross_surface_peak_2pct'] and
                        all(bool(ok) for ok in order['each_physical_face_2pct'].values()))
         joined=spatial_meeting and own_gates
-        result=dict(degree=theta,source_contract=v['node'],original_i23=v['previous'],predictor_sha256=v['projected_seed_sha256'],
+        result=dict(degree=theta,incoming_history_node=v['node'],state_storage_contract=v['storage_contract'],
+            state_storage_producer=v['storage_producer'],source_G3_status=v['original_G3_status'],
+            source_G3_steps=v['source_G3_steps'],original_i23=v['previous'],predictor_sha256=v['projected_seed_sha256'],
             actual_corrected_state=v['field'],method=v['method'],dual_source_stationarity=dual,source_G3=v['coarse'],source_G5=high,
             source_G3_G5=order,accepted_common=doc['field'],accepted_common_G3=zco,accepted_common_G5=zhi,
             G5_differences_from_common=changes,G5_common_to_corrected=shape,G5_common_to_i23=incoming,
@@ -187,7 +194,8 @@ def run(a,p,tmp):
         file=v['folder']/'connection.json'
         radial.save(file,result)
         summary[theta]=dict(file=str(file.relative_to(a.out)),sha256=radial.sha(file),dual_source_stationarity=dual,
-            exact_same_x=exact,sampled_meeting=joined,registered_RMS_mm=rm,ratio_to_incoming=ratio,
+            exact_same_x=exact,sampled_meeting=joined,source_G3_status=v['original_G3_status'],
+            source_G3_steps=v['source_G3_steps'],state_storage_contract=v['storage_contract'],state_storage_producer=v['storage_producer'],registered_RMS_mm=rm,ratio_to_incoming=ratio,
             G5_physical_observables_match_common=values_ok,source_energy_reaction_within_2pct=order['energy_force_amplitude_2pct'])
     radial.save(a.out/'five_zero_connections.json',dict(contract=sig,degrees=list(states),cases=summary,
         common_zero_resolved_again=False,full_branch_uniqueness_claimed=False))
