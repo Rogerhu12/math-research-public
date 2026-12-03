@@ -1,0 +1,58 @@
+name: Compare the actual spatial two-jets of the 988d shared interface
+on:
+  workflow_run:
+    workflows: ["Restore the physical 988d annulus and solve its next marked grid"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      parent_run:
+        required: true
+        type: string
+      parent_attempt:
+        default: "1"
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+      - name: Read current research rules
+        shell: bash
+        run: |
+          git fetch --depth=1 --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+      - name: Restore both actual fields without solving either BVP again
+        uses: actions/download-artifact@v4
+        with:
+          name: held10-988d-spatial-${{ github.event.workflow_run.id || inputs.parent_run }}-${{ github.event.workflow_run.run_attempt || inputs.parent_attempt }}
+          run-id: ${{ github.event.workflow_run.id || inputs.parent_run }}
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/988d
+      - name: Reconstruct the same two jets and enclose their differences over all angles
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          node "$d/joint_spatial_interface.cjs" "$RUNNER_TEMP/988d" "$d/parameters/keep-shared-cap/raw-100.json" "$d/parameters/null-original-returns/keep/annulus-final.json" "$RUNNER_TEMP/full-interface.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-988d-spatial-interface-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/full-interface.json
+          if-no-files-found: warn
+          retention-days: 60
