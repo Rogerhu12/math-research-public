@@ -337,7 +337,7 @@ class Layout:
         need=(a[0]<1)&(t<right)
         angular,res=inverse_comp(E,P,t,eta,self.E0,right,need)
         theta=angular+mul(a,beta-angular)
-        newR=root(2*(self.w+mul(mu,self.correction)))
+        newR=root(2*(self.w+self.correction))
         W=self.make(eta,theta,newR)
         phys,fields=base.world_forms(*W,self.p);first=fields['first'];second=fields['second']
         jac=eta[1]*theta[2]-eta[2]*theta[1]
@@ -346,6 +346,7 @@ class Layout:
         phases=phase_read(first)
         r2=base.dot(W[0],W[0])
         waist_err=curve_patch_metric(W,t,u,self.xyz,.36+.64*np.pi/.21,hard,left)
+        raw_required=curve_patch_metric(self.raw,t,u,self.xyz,.36+.64*np.pi/.21,hard,left)
         change=[float(np.linalg.norm(new-old,axis=-1).max()) for new,old in zip(W,self.raw,strict=True)]
         area=np.linalg.norm(np.cross(W[2],W[1]),axis=-1)
         N=np.cross(W[2],W[1])/np.maximum(area,1e-40)[...,None]
@@ -361,7 +362,7 @@ class Layout:
                   inverse_residual=res,angular_change_from_raw=np.max(abs(theta[0]-self.P0[0])),
                   minimum_latitude_speed=float(eta[1].min()),minimum_chart_jacobian=float(jac[idx]),
                   jacobian_worst=[float(t[idx[0],0]),float(u[idx[1]])],
-                  observed_all_phase=phases,rigid_patch=waist_err,delta_sixjet_max=change,
+                  observed_all_phase=phases,rigid_patch=waist_err,raw_necessary_patch_correction=raw_required,delta_sixjet_max=change,
                   maximum_curvature_and_t_u=extremum(kp,np.argmax),minimum_support_and_t_u=extremum(sup,np.argmin),
                   maximum_radius_and_t_u=extremum(np.sqrt(r2),np.argmax))
         arrays=dict(t=t[:,0],u=u,physical_jets=W,first=first,second=second,curvature=kp,support=sup,
@@ -435,6 +436,13 @@ def main():
             for j in ids:
                 result,arrays=lay.measure(opts[j]);result['id']=j
                 if arrays is not None:
+                    if angular_shift==0:
+                        ir=int(np.argmin(abs(t)))
+                        if t[ir]==0 and nu%4==0:
+                            ax=arrays['physical_jets'][0,ir,np.arange(4)*(nu//4)]
+                            expected=np.array([[ww.A,0,0],[0,ww.B,0],[-ww.A,0,0],[0,-ww.B,0]])
+                            result['four_waist_axes']=dict(positions=ax,position_error=base.normmax(ax-expected),
+                                material_floor=.5*(np.linalg.norm(ax[2]-ax[0])-np.linalg.norm(ax[3]-ax[1])))
                     result['field']=base.archive(out/('map-%d-%d.npz'%(index,j)),**arrays)
                 rows.append(result);rep['independent' if index else 'candidates'].append(result);save()
             if not index:
