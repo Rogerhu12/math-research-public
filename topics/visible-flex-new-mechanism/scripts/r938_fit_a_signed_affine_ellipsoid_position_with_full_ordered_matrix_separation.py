@@ -436,7 +436,20 @@ def run(args,cfg,out,doc,save):
             mod=Working(f,c,r,norm,op['goal_fraction'],2*ii+ne)
             mod.clock_ids=np.stack((2*ii,2*ii+1),axis=-1).ravel()
             models.append(mod)
-        step=dict(index=it,before=donor.loss(z,norm),trials=[]);doc['steps'].append(step);save()
+        # Every repeated physical station uses one identical reference G and
+        # one pair of corrections across ALL three working layouts. Include
+        # every available angle sample when minimizing the shared aspect.
+        groups={}
+        for m in models:
+            for i,key in enumerate(m.f.t):groups.setdefault(float(key),[]).append((m,i))
+        shared=0
+        for group in groups.values():
+            if len(group)>1:
+                gg=np.concatenate([m.P['g'][i] for m,i in group],axis=0)
+                fitted=cap.optimum(gg[None]);ab=[float(fitted['a'][0]),float(fitted['b'][0])]
+                for m,i in group:m.H[i]=ab
+                shared+=1
+        step=dict(index=it,before=donor.loss(z,norm),trials=[],joint_stations=shared);doc['steps'].append(step);save()
         direction,report,defect=exchange(models,c,coords,op,net,.55**retry)
         step.update(exchange=report,all_site_linear_max_violation=defect);save()
         if direction is None:break
