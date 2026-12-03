@@ -17,8 +17,8 @@ function validate(p){
     d.shoulder_field_sha256!==id.shoulder_field_sha256||!f.same(d.cut_s_exact,CUT)||d.mean_measure!=="du/(2*pi)"||
     d.integrand!=="original_shoulder_X_z_minus_unshifted_original_cone_C_z"||
     typeof d.proof_input!=="string"||!/^[0-9a-f]{64}$/.test(d.proof_sha256||"")||
-    d.interval_format!=="rational_pair"||!Array.isArray(d.interval_path)||!d.interval_path.length||
-    d.interval_path.some(x=>typeof x!=="string"&&!Number.isInteger(x)))throw Error("An own-field true physical-mean definition is required");
+    !/^[0-9a-f]{64}$/.test(d.original_packet_sha256||"")||!/^[0-9a-f]{64}$/.test(d.mean_consumer_source_sha256||"")||
+    d.interval_format!=="rational_pair"||[d.interval_path,d.packet_identity_path,d.source_identity_path].some(p=>!Array.isArray(p)||!p.length||p.some(x=>typeof x!=="string"&&!Number.isInteger(x))))throw Error("An own-field true physical-mean definition is required");
  return {kind:d.kind,descriptor:d};
 }
 function intervalValue(bounds){
@@ -36,9 +36,10 @@ function bind(placement,recipe,paths,closure){
  if(!ref||ref.sha256!==d.proof_sha256||!paths[d.proof_input]||!closure.proof_files.some(p=>p.input===d.proof_input&&p.sha256===d.proof_sha256))throw Error("The true translation requires its actual own-field proof input");
  const fs=require("node:fs"),crypto=require("node:crypto"),bytes=fs.readFileSync(paths[d.proof_input]);
  if(crypto.createHash("sha256").update(bytes).digest("hex")!==d.proof_sha256)throw Error("Changed mean-shift receipt bytes");
- let value=JSON.parse(bytes);
- for(const key of d.interval_path){if(value===null||typeof value!=="object"||!Object.hasOwn(value,key))throw Error("Missing actual physical mean-shift interval");value=value[key];}
- return {kind:d.kind,exact_value:null,definition:placement,proof_input:d.proof_input,proof_sha256:d.proof_sha256,...intervalValue(value),
+ const receipt=JSON.parse(bytes),at=keys=>{let v=receipt;for(const k of keys){if(v===null||typeof v!=="object"||!Object.hasOwn(v,k))throw Error("Missing actual physical-mean receipt field");v=v[k];}return v;};
+ if(at(d.packet_identity_path)!==d.original_packet_sha256||at(d.source_identity_path)!==d.mean_consumer_source_sha256)throw Error("The actual mean receipt belongs to another packet or source");
+ const value=at(d.interval_path);
+ return {kind:d.kind,exact_value:null,definition:placement,proof_input:d.proof_input,proof_sha256:d.proof_sha256,original_packet_sha256:d.original_packet_sha256,mean_consumer_source_sha256:d.mean_consumer_source_sha256,...intervalValue(value),
   scope:"The exact parameter is the full physical-u mean of the original shoulder height minus the unshifted original cone height at the same exact cut. The interval midpoint is only a finite mesh display value; centered endpoint errors are never assigned to the historical fixed-rational translation."};
 }
 module.exports={CONVENTION,LEGACY_SHIFT,CUT,validate,intervalValue,bind};
