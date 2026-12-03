@@ -72,3 +72,48 @@ $$
  |n_u-\bar n_u|\le 2p''(z_1+gE_0/c).
 $$
 这是供真实桥使用的整圈初端导数，数值宽度须按实际归档的每一时间格核实。例如 $(p\ell)_t=m_u+p'n$ 中，原 $m_u$ 不能由两个 $C^0$ 误差直接相减求出。本式不借用另一条宽腰的有向证书，不假设下游正曲率盘能匹配，也不需要重算一次物理场。
+
+## 保持真实非轴初迹时的第二角导
+
+若桥的自由函数直接包含 $\chi(t)n_0(u)$，第一条积分所得 $m$ 含 $n_{0,u}$，第二条积分所得 $\ell$ 还含 $n_{0,uu}$。这一个额外导数也能用同一已存残差核实。置 $\mathcal D=S\partial_u$。对任意光滑标量，
+$$
+ [D_r,\mathcal D]=[D_s,\mathcal D]=B rs\mathcal D .
+$$
+这是因为上述 $D_rS-qS s_u=D_sS+qS r_u=B rsS$。令 $W=\mathcal D^2r$, $Z_2=\mathcal D^2s$，得
+$$
+ D_rW=(4Brs-D/2)W+(D/2+Br^2)Z_2+B(3sP^2+5rPQ).
+$$
+另一式把 $r,s$ 与 $P,Q$、$W,Z_2$ 成对交换即可。对有限参考令 $\epsilon=(e_r+e_s)/\bar S$，其交换子另加 $\epsilon\bar{\mathcal D}$。有限 $\bar W$ 方程的附加项是
+$$
+ 2\epsilon\bar W+(\bar{\mathcal D}\epsilon)\bar P+\bar{\mathcal D}^2e_r .
+$$
+在转角 $x$ 下，$\bar{\mathcal D}=2\bar J\partial_x$。以下用 $e$、$e_c$、$e_d$ 的同一已证空间上界，$k$ 仍表示参考本身的角频率，$\omega=3k$。参考的 $\bar r_u,\bar s_u$ 及它们的一、二 $x$ 导由
+$$
+ a_0=J_1G/c,\quad a_1=J_1(kG/c+G^2/c^2),\quad
+ a_2=J_1(k^2G/c+3kG^2/c^2+2G^3/c^3)
+$$
+盖住。由 $(d_0)_x=(E_C-\bar C\langle E_C\rangle/\bar J)/\bar J$，可取 $d_x=(e_c+C_1e_d)/j$、$d_{xx}=(\omega e_c+G e_d)/j$，此处 $C_1$ 盖住 $\bar C$。于是
+$$
+ F_0=e+d_*a_0,\qquad F_1=\omega e+d_x a_0+d_*a_1,\qquad
+ F_2=\omega^2e+d_{xx}a_0+2d_xa_1+d_*a_2
+$$
+盖住两条原标物理残差及其一、二 $x$ 导。取 $K_1=2J_1G$, $K_2=4J_1^2kG$, $K_3=4J_1^3k^2G/c$，分别控制参考一阶加权场、二阶加权场和二阶加权场的一次原材料导数。参考附加项绝对值由
+$$
+ R_2=2F_0K_2/c+2J_1(F_1/c+F_0G/c^2)K_1+4J_1^2 F_2
+$$
+盖住。记 $z$ 为 (1) 在当前整格上的一阶加权误差上界，$H=K_1+z$。对 $w=\max(\|W-\bar W\|_\infty,\|Z_2-\bar Z_2\|_\infty)$，有
+$$
+ w'\le 5BM^2w+10BME_0K_2 +8B(E_0H^2+2MH z)+qE_0K_3+R_2.\tag{2}
+$$
+例如 $|sP^2-\bar s\bar P^2|\le E_0 H^2+2MH z$，$rPQ$ 同界，速度差由 $qE_0$ 控制。仍在 $[\delta,T]$ 估计后过腰；奇漂移 $D/2$ 不放大最大差。初端 $W_0=Z_{2,0}=4\rho_{xx}$，因此 $w(0)\le4(e_2+A_3x_0)$，其中 $e_2=2\sum(2i)^2|d_i|$、$A_3=2\sum(2i)^3|b_i|$，和都取 $i\ge1$。这两个新误差界只作标量步进。
+
+在指定的原 $u$ 或一整角区间，依次包住 $r,s$、$P,Q$、$W,Z_2$（参考同标读数分别扩张 $E_0,z,w$）。以已证物理正下界保持 $S\ge2c$，由
+$$
+ r_u=P/S,\quad r_{uu}=W/S^2-P(P+Q)/S^3
+$$
+及 $s$ 对称式，精确得到
+$$
+ n_{uu}=-p''\left({2(s^2r_{uu}+r^2s_{uu})\over S^2}
+                   -{4(s r_u-r s_u)^2\over S^3}\right).
+$$
+三次残差的频率界放大在这里是显式的。能否把其产生的误差用于目标帽的闭合，只由具体有向区间宽度及下游可达余量决定。
