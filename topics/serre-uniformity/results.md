@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1840：指定真实 CM 前驱的完整下降迹差确非零**：[R1840](results/R1840-original-CM-predecessor-and-complete-descending-difference.md) 在 $h_\chi>\dim e_\chi U$ 的真实支上，原标定 $w_*$ 确属 whole。以 $a_s=2+6s+\sqrt{-3}$ 与 $a_s+6p$ 的两条实际射线选真分裂素度；所有共轭角组成的子群和原全纯低行保证某个指定 $s$ 的水平差 $E_s(w_*)\ne0$。两整 Hecke 像之差在 $p\mathcal M$，故两组全部下降分支差除 $p$ 恰为 $-E_s(w_*)$，保全正 $p$ 补。完整返回的 $N_y$ 仍为零，未知是前驱本身的完整下一行。
+
 - **R1839：实际 CM 行可见性的两次回返与唯一简单候选**：[R1839](results/R1839-original-CM-row-plane-and-fixed-predecessor-window.md) 在真实 $r_M=n,d_+=2$ 的负行平面中，CM 可见迫指定前驱 $w_*$ 属该平面，并有 $M^2L=\lambda ML$、$M^2A_y=\lambda MA_y$，$\lambda\in\mathbf F_p$。两个实际固定周期输入的二阶子式非零即可统一排此情形；若 $ML=0$ 则保共同 CM 本征支。再给 $w_*$ 的全部真实节点多项式，把可见性化为固定长度窗中的单位或唯一简单有理候选，保留 $w_*\parallel L$ 的全局比例例外。真实惰性三次返回可到正母，但未代完整 $N_y$。
 
 - **R1838：全部真实 Cartan 深度的整周期界与整 j 的有界高层**：[R1838](results/R1838-original-period-lattice-and-integral-Cartan-depth-bounds.md) 在实际商域合成 $H_T$ 上构造 $E^2/\operatorname{Graph}(g)$，以未分歧二次代数的单位范数、CRT 及 $\mathrm{SL}_2(\mathbf Z)$ 提升逐个支付所有复嵌入的整周期基。已刊 Le Fourn 命题遂给 $P_T\le\sqrt{10^7}[H_T:\mathbf Q](\max\{h_F(E),985\}+4\log[H_T:\mathbf Q])$。配已刊 Bajolet–Sha 界，整 $j$ 时充分大 $p$ 有 $b_p\le6d+5$（$d\ge3\mid(p-1)/2$），并约束全部 $\ell\ge p$ 的深度之和；特别两同余子族得 23、29。没有排除深度一，也未依赖未刊层分类。
