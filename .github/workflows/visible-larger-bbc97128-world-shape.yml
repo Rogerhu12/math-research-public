@@ -1,0 +1,101 @@
+name: Visible larger bbc97128 actual world support and curvatures
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-world-shape.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_potential_transport.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_world_shape.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  two-independent-worlds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Restore both independently developed complete potential inputs
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          receipts=[]
+          for label,run,artifact,zipsha,sha in [
+            ('pole',47205394941,15773499917,'6190acf74918286c4c41fe4e77a7ce3a003f17c773539e014c1329bf07855d2d','7a69a37c1c3affffb0a27abdbd6a973f387f594368d1ecbe132b8ba3ca266a9e'),
+            ('flat',47213221723,15777931501,'fd7270e45a6bf61df546eb61f1d7b67a51b4f83d2d920a6fd59e2fcf01828325','0b8160017bb2d8e7da70b290cebb607ab2c1dee568da190e06464200cd834ab9')]:
+              path=Path('input/'+label+'.zip')
+              for attempt in range(6):
+                  with path.open('wb') as f:q=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{artifact}/zip'],stdout=f)
+                  if q.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==zipsha:break
+                  time.sleep(min(5*2**attempt,40))
+              else:raise RuntimeError('actual checkpoint unavailable')
+              with zipfile.ZipFile(path) as z:
+                  matches=[n for n in z.namelist() if Path(n).name=='solved.npz']
+                  if len(matches)!=1:raise RuntimeError('ambiguous potential')
+                  raw=z.read(matches[0])
+                  worlds=[n for n in z.namelist() if Path(n).name=='developed.npz']
+                  if len(worlds)!=1:raise RuntimeError('ambiguous independent world')
+                  wrld=z.read(worlds[0])
+                  Path('input/'+label+'-world.npz').write_bytes(wrld)
+              if hashlib.sha256(raw).hexdigest()!=sha:raise RuntimeError('wrong scalar input')
+              Path('input/'+label+'.npz').write_bytes(raw)
+              receipts.append(dict(label=label,run=run,artifact=artifact,zip_sha256=zipsha,sha256=sha,archived_developed_sha256=hashlib.sha256(wrld).hexdigest()))
+          Path('output/inputs.json').write_text(json.dumps(receipts,indent=2)+'\n')
+          print(json.dumps(receipts))
+          PY
+      - name: Compare transported actual shapes to archived and finer world developments
+        run: |
+          set -euo pipefail
+          D=topics/visible-flex-larger-amplitude/computations
+          for input in pole flat; do
+            python "$D/bbc97128_world_shape.py" "input/$input.npz" "input/$input-world.npz" --jac-check | tee "output/$input-archived.json"
+            read -r nt nu < <(python -c 'import numpy as np,sys;w=np.load(sys.argv[1],allow_pickle=False);print(len(w["t"]),2*len(w["u"]))' "input/$input-world.npz")
+            python "$D/bbc97128_whole_potential.py" develop "input/$input.npz" "input/$input-fine.npz" --nt "$nt" --nu "$nu" | tee "output/$input-fine-world.json"
+            python "$D/bbc97128_world_shape.py" "input/$input.npz" "input/$input-fine.npz" | tee "output/$input-fine-comparison.json"
+          done
+      - name: Record actual output identity
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          root=Path('output');root.mkdir(exist_ok=True)
+          rows=[dict(path=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(root.glob('*')) if p.is_file()]
+          data=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows)
+          (root/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-world-shape-${{ github.run_id }}
+          path: output/
+          retention-days: 30

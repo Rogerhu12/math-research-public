@@ -469,13 +469,33 @@ def jacobian_check(b,z):
         if passed>=2:break
     details=dict(stage="model_jacobian",random_relative=err,scales=records)
     if b.free_pole:
-        h=2e-7;direction=np.zeros(len(z));direction[b.pindex]=1.
-        plus=b.energy(z+h*direction);minus=b.energy(z-h*direction)
-        if plus is None or minus is None:raise ArithmeticError("pole test leaves regular chart")
-        polefd=(plus-minus)/(2*h);polean=J[:,b.pindex]
-        details["pole_relative"]=float(np.linalg.norm(polefd-polean)/max(1,np.linalg.norm(polefd)))
-        details["pole_block_absolute"]={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,polefd-polean).items()}
-        if details["pole_relative"]>3e-5:raise ArithmeticError("pole derivative mismatch "+str(details))
+        direction=np.zeros(len(z));direction[b.pindex]=1.
+        polean=J[:,b.pindex];pole_records=[];pole_passed=0
+        center=b.quantities(z,True)
+        for h in (2e-7,6e-8,2e-8,6e-9,2e-9):
+            plus=b.energy(z+h*direction);minus=b.energy(z-h*direction)
+            if plus is None or minus is None:raise ArithmeticError("pole test leaves regular chart")
+            polefd=(plus-minus)/(2*h)
+            pe=float(np.linalg.norm(polefd-polean)/max(1,np.linalg.norm(polefd)))
+            qp=b.quantities(z+h*direction);qm=b.quantities(z-h*direction)
+            kfd=(qp["kappa"]-qm["kappa"])/(2*h);kd=center["dk"][:,b.pindex]
+            bad=int(np.argmax(abs(kfd-kd)))
+            pf=(qp["P"]-qm["P"])/(2*h);pa=center["dP"][:,:,b.pindex]
+            rec=dict(h=h,relative=pe,finite_difference_norm=float(np.linalg.norm(polefd)),
+                     block_absolute={k:float(np.sqrt(2*v)) for k,v in objective_costs(b,polefd-polean).items()},
+                     six_potential_derivative_relative=[float(np.linalg.norm(x-y)/max(1,np.linalg.norm(x))) for x,y in zip(pf,pa)],
+                     unhinged_curvature_relative=float(np.linalg.norm(kfd-kd)/max(1,np.linalg.norm(kfd))),
+                     curvature_worst=dict(t=float(b.t[bad//b.nu]),u=float(b.u[bad%b.nu]),
+                        center=float(center["kappa"][bad]),minus=float(qm["kappa"][bad]),plus=float(qp["kappa"][bad]),
+                        finite_difference=float(kfd[bad]),analytic=float(kd[bad]),
+                        hinge_distance=float(center["kappa"][bad]-b.args.curvature),
+                        half_trace=float((center["A"][bad]+center["C"][bad])/2),
+                        eigenvalue_split=float(np.hypot((center["A"][bad]-center["C"][bad])/2,center["B"][bad]))))
+            pole_records.append(rec);print(json.dumps(dict(stage="pole_jacobian_scale",**rec)),flush=True)
+            pole_passed=pole_passed+1 if pe<=3e-5 else 0
+            if pole_passed>=2:break
+        details["pole_relative"]=pe;details["pole_scales"]=pole_records
+        if pole_passed<2:raise ArithmeticError("pole derivative did not converge "+str(details))
     print(json.dumps(details),flush=True)
     if passed<2:raise ArithmeticError("directional derivative did not converge "+str(details))
     return err

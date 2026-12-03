@@ -106,13 +106,14 @@ def _world_rows(v, co):
     return kxy * z, kyy * (2 * b * z - 2 * c * y + y * y + z * z)
 
 
-def transport(t, u, P, radial, L, dP=None, dr=None, dL=None, *, return_end=False):
+def transport(t, u, P, radial, L, dP=None, dr=None, dL=None, *, return_end=False, return_path=False):
     """Return B,C,dB,dC on endpoint stations. B,C are dimensionless.
 
     Integrates the actual angular frame defect with RK4. Exact continuum
     initial conditions use the period-normalized equatorial development.
     With return_end=True, append v_end=(nu,3) and dv_end=(nu,3,m) or None.
     A vanishing v_end matches the true cap frame up to one orthogonal map.
+    With return_path=True, append v,dv on every endpoint, with axes (t,u,3[,m]).
     Radial and angular quadratures remain numerical and must be refined.
     """
     t, u = np.asarray(t, dtype=float), np.asarray(u, dtype=float)
@@ -160,7 +161,13 @@ def transport(t, u, P, radial, L, dP=None, dr=None, dL=None, *, return_end=False
     rows = [[], []]
     derivatives = [[], []]
 
+    saved_v, saved_dv = [], []
+
     def record(v, co):
+        if return_path:
+            saved_v.append(np.stack([item.v if jac else item for item in v], axis=1))
+            if jac:
+                saved_dv.append(np.stack([item.d for item in v], axis=1))
         for j, item in enumerate(_world_rows(v, co)):
             rows[j].append(item.v if jac else item)
             if jac:
@@ -180,11 +187,14 @@ def transport(t, u, P, radial, L, dP=None, dr=None, dL=None, *, return_end=False
         record(v, co)
     B, C = (np.stack(items) for items in rows)
     dB, dC = (np.stack(items) for items in derivatives) if jac else (None, None)
+    result = (B, C, dB, dC)
     if return_end:
         end_v = np.stack([item.v if jac else item for item in v], axis=1)
         end_d = np.stack([item.d for item in v], axis=1) if jac else None
-        return B, C, dB, dC, end_v, end_d
-    return B, C, dB, dC
+        result += (end_v, end_d)
+    if return_path:
+        result += (np.stack(saved_v), np.stack(saved_dv) if jac else None)
+    return result
 
 
 def midpoint_grid(endpoints):
