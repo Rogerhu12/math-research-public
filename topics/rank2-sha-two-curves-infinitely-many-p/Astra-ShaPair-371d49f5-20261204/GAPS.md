@@ -117,3 +117,6 @@ R15的真angular Kato类是原θ-unit的全深度根式，并由两原Robert函�
 
 
 R19进一步把angular非零供给放在真实ratio场：每大普通p，或者一个Q的二阶系数非零，或者两个相互split的Q给全四Gaussian/双diagonal迹的非零(2,2)系数。其BKS contraction有可指定的 downstairs 非零valuation。原R16族中r≥1无条件迫J mod p∈I²，故其第一矩全局p可除本来成立；共坏增强为I³。当前精确缺口是同一单/双Q标记上的angular首项与两原J的保阶比较；已经不缺可共同选择的angular辅助素数。
+
+
+R20补足此前ordinary BF在原权二母点角向全零的问题：更换为原第二行的真实ordinary权零companion，KLZ在j=0的angular平滑类恰一次零，导出类在#55 R8全局一维线中非零。这个类确来自双源几何族，但中心比例未给ray整比例，张量系数也不含任一原E_d。原usual维数上界仍需真实带标记的原系数入口；不使用不适用于CM⊗CM的big-image上界。

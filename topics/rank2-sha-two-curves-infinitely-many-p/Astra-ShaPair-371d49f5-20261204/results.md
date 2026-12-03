@@ -55,3 +55,6 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 
 
 - [R19](results/R19-nonzero-leading-angular-coefficients-on-one-or-two-actual-ratio-fields.md)：每个充分大普通p，真实单Q ratio的二阶项非零，或可选第二Q使双ratio全norm的(2,2)项非零。Bley–BKS的真分解群乘积理想保留全部四Euler零，无除轨道度；用两Kummer角色和一个不同ray-class角色独立破行关系，不假设self-spin非零。可在R16同一强符号/Hilbert分裂族实现；未认定该angular项等于原两J的双线性值。
+
+
+- [R20](results/R20-ordinary-weight-zero-companion-and-the-derived-angular-beilinson-flach-class.md)：在η(p)=−1的普通支，原第二行的真ordinary权零CM companion满足θg0=f_b,β；完整tame测试给L_H(f_a,g0,1)=−L_H(f_a,f_b,2)≠0。KLZ全族angular投影在j=0恰一次零，唯一除真实smoothing后为#55 R8真Kato线的非零类。原文2023更正已纳入。仅中心Qp比例，未给ray整比例或原usual上界。

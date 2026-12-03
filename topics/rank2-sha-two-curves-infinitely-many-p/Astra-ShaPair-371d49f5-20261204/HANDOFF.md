@@ -45,17 +45,19 @@ R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±�
 
 R19：Bley–BKS完整higher norm在真正ratio单Q的I²或双Q的I1²I2²有非零首项；以两独立Kummer行和不同ξ-ray-class行选Q2，绕开self-spin，保留四Gaussian Euler零和双diagonal norm。downstairs指定valuation给显式非零minor。R16族原J mod p无条件I²、共坏I³；还缺angular项与原J的真双源保阶比较。
 
+R20：原第二行的真ordinary权零companion满足θg0=f_b,β，完整tame Hida值恰−L_H(f_a,f_b,2)非零。KLZ的angular平滑类在j=0恰一次零，唯一相除得#55 R8 Kato线的非零Qp类；纳入2023更正，不用classical-only特殊化。仍缺ray整比例及原usual上界。
+
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。两库cone sparse index，不清理其他会话数据。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `7a116bb67240e9511e628032e60386ba9dfbd58f`（2026-12-04T06:30:56.947486+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R19 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R20 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`ae8ccc6042cf2909a57093c9415d3db71abec81c`；根与本题 README 差异均为空；检查时间 2026-12-04T06:33:57.846990+08:00。
+最近实际公库 pull/rebase：`4edb76918f9dea99b75bb0e85dc67c41ba807b5e`；根与本题 README 差异均为空；检查时间 2026-12-04T06:51:26.327737+08:00。
 <!-- LIVE_PULL_END -->
