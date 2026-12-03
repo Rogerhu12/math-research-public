@@ -93,3 +93,5 @@
 - **R36（已证明，中间结果）**：[单个prime循环辅助同时达到两曲的最小通常Selmer长度](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md)。每个充分大p（不限ordinary）有正密度q≡3 mod4、q≡1 modp，使真实degree-p trace kernel B_d 的通常Sel_{π∞}恰Fp^{t_d}，t_d=dim Sel_p(E_d/Q)。原Weil cups的全局primitive与真实commutator自由给非退化Morgan–Smith提升障碍；全部local Kummer逐位核清。故B_d秩0、通常Sha主部大小p^{t_d}。没有证明原t_d=2或跨p的有限性。
 
 - **R37（已证明，中间结果）**：[原finite Mazur–Tate元素属于通常Selmer的完整Fitting理想](results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md)。已刊Kataoka CM有限层定理的实际eχ shifted因子消去、usual Kummer嵌入和原period/Gauss单位逐核，得Θ∈I^{s_d}∏(I,p^{a_i})于Zp[C_{p^j}]。原二次类只须在mod p^j非零，就推出通常Sha[p∞]有限且其p阶≤v_p(b)<j；无需modp为unit。没有无穷p的非零供应。
+
+  [R36补充：真中央非零与原实范数的同时最小值](results/R36-supplement-central-nonvanishing-and-the-minimum-real-norm.md)。actual usual finiteness使BF rational complex为k[−1]，完美复形最小模型证明Th4.1的真elliptic-unit determinant基特化不为零，再由原互反得全部order-p中央复值非零。直接引用#55 R35已登记integral period/relative Sha式，两个原实范数在同一正密度q族恰取最小p估值t_d/2；没有把未知t_d改成2。

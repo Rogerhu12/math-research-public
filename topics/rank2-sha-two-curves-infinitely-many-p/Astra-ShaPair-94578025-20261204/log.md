@@ -93,3 +93,5 @@
 - 2026-12-04（台北）：R35磁盘不足恢复后实际pull/rebase推844c7554130cd74eb6092c80987454e3674e1d95；规则不变。R36由root完成，elliptic独立全文审查Morgan–Smith原文及构造通过：以相容(p/πⁿ) tensor式补全same-coordinate usual Kummer，用原a₅两迹和CM normalizers证明所有大p的两残余simple型；Chebotarev选exact Frob、原Heisenberg对称中心、ε=−χ∪b及q处local invariant全核。明确仅固定p辅助q的结论，未知t_d保留。
 
 - 2026-12-04（台北）：R36推77b72cea10faa4527b93b3b4017c0512a43c9dc0。R37根全文审global来源稿，并独读Kataoka Th1.4/Def2.6/2.14/6.5与deShalit II§4.2–4.3/4.11–4.12原文；核移位Fitt在真实非trivial残余χ上的消失，实际通常π-Kummer到放宽S的包含、Q→K→KM限制、所有角色的原Gauss和p Euler单位、固定Néron period pair。明确primary s与residual t，给有限torsion因子及原mod p^j二次类的大小界；不误用non-CM、μ=0或外加非消失。
+
+- 2026-12-04（台北）：R37推60454e3a451f70a49f35fa6e8a300770edc0231e。22:约26 UTC #52评论7394204955已补齐R28–R37全部SHA，#55评论7394211543协调原governing matrix与CM Fitt接口。R36补由root全文读BF §2.1/Th4.1/§4.3/Prop3.1并证minimal perfect complex反向，elliptic独立核finite χ、实际smoothed class与generic/cohomology对齐通过；#55 R35全文及有理范数补已读并直接引用，不重做period证明。GAPS更新为原mod p^j绝对类的充分素因子命题，未宣称necessity。

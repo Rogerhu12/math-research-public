@@ -14,3 +14,7 @@
 4. **全局解析与算术尾。** R14排除Euler全向量raw τ=0的误用，R19保留pure-angle ordinary proper-tame/wild费用。#53的标量full-tame CRT anchor是另一个对象，可复用其确证性质；strict亚纯容量仍须对同一代表证明，不能用Taylor半径或令cutoff趋∞代替。
 
 每个新公式均需保留真正标记、尺度、全部Euler因子、固定与变动量词；完整证明登记在results，未完论证留notes。当前主目标和后续“同一曲线几乎所有p的Sha[p]=0”均未完成。
+
+## R36–R37后的当前原命题
+
+每固定大p已有同一正密度辅助q使两个trace kernel通常Sel长度恰t_d，并有原实范数最小值t_d/2；这不界原t_d。对所有大ordinary p，原Θ∈I^{s_d}∏(I,p^{a_i})。下一条足够完成首目标的精确命题是：原单一绝对类C_q的阶有无穷多个普通素因子，允许mod p^j非零但mod p为零。完整定义、固定例外与量词在GAPS。尚未证该命题，也未证它是原有限性必要条件。

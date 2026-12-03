@@ -7,22 +7,27 @@
 1. **未解决。** 对每个有限素数集 $S$，存在 $p\notin S$ 使 $\min_d s_d(p)=2$。容许 $d$ 随 $p$ 在这两个取值中变动。由有限并集的性质，这等价于其中一个固定的 $d$ 对无穷多个 $p$ 成立。
 2. **未解决。** 对同一条固定曲线证明存在有限集 $T$，使每个 $p\notin T$ 有 $\Sha(E_d/\mathbf Q)[p]=0$，并证明每个 $p\in T$ 的整个 $p$ 主群有限。这两项合起来才使整个扭群有限。第 1 项所得的无限集合本身不决定 $T$。
 
-## 当前可检验的同一通常群命题（至 R32）
+## 当前可检验的同一通常群命题（至 R37）
 
-设 $t_d(p)=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。在固定有限例外外，$t_d(p)=2+\dim_{\mathbf F_p}\Sha(E_d/\mathbf Q)[p]$。因此 $t_d(p)=2$ 给出比 $s_d(p)=2$ 更强的结论。一次固定辅助域上相对主群的总长度可以测量 $t_d(p)$，两种维数仍须分别记账。
+设 $t_d(p)=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。在固定有限例外外，$t_d(p)=2+\dim_{\mathbf F_p}\Sha(E_d/\mathbf Q)[p]$。对每个固定的充分大 $p$，[R36](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md) 给出正密度的辅助素数 $q\equiv3\pmod4$、$q\equiv1\pmod p$，可为两条曲线取同一个 $q$。令 $M$ 为 $\mathbf Q(\mu_q)$ 的 $p$ 次子域，$B_d=\ker(\operatorname{Tr}:\operatorname{Res}_{M/\mathbf Q}E_d\to E_d)$，$\pi=\zeta_p-1$。这些 $q$ 的通常 $\operatorname{Sel}_{\pi^\infty}(B_d/\mathbf Q)$ 被 $\pi$ 杀死，恰为 $\mathbf F_p^{t_d(p)}$，并有 $\#\Sha(B_d/\mathbf Q)[p^\infty]=p^{t_d(p)}$。这个长度读出底域残余维数；正密度是固定 $p$ 后对 $q$ 而言。原底域主群有限只需 $s_d(p)=2$。
 
-一个充分的跨素数命题已有完全明确的单一几何对象。取 $A=137\cdot219$、$D_1=137,D_2=-219$、$\eta_i=(D_i/\cdot)$。对充分大 $p\equiv1\pmod4$ 及 $q\equiv3\pmod4$、$p\mid q-1$、$q\nmid 2A$，在 $\mathbf F_q^\times$ 中选生成元并将其指标 $\operatorname{ind}_q$ 投到 $\mathbf F_p$。定义
+[R37](results/R37-original-finite-mazur-tate-and-the-usual-selmer-fitting-ideal.md) 对每个充分大普通 $p\equiv1\pmod4$ 及每个好惰辅助 $q\equiv3\pmod4$、$p^j\Vert q-1$、$j\ge1$，将原 Mazur–Tate 元素控制到全部 $p^j$ 精度。记 $I\subset\mathbf Z_p[C_{p^j}]$ 为增广理想，$X_d=\mathrm{Sel}_{p^\infty}(E_d/\mathbf Q)^\vee\simeq\mathbf Z_p^{s_d(p)}\oplus\bigoplus_i\mathbf Z/p^{a_{d,i}}$。则
 $$
- C_{q,p}=\sum_{a\in(\mathbf Z/Aq)^\times}
- (\eta_1(a)+\eta_2(a))\binom{\operatorname{ind}_q(a)}2
- \{\infty,a/(Aq)\}\in H_1(X_0(32)(\mathbf C),\mathbf F_p).
+ \Theta_{d,q}\in I^{s_d(p)}\prod_i(I,p^{a_{d,i}}).
 $$
-R31 及其补篇已经证明 $C_{q,p}$ 是绝对同调类，其两个复共轭符号投影分别检出两条原曲线的二阶 Hall 矩。特别地，$C_{q,p}\ne0$ 推出 $\min_d t_d(p)=2$。待证的充分命题是
+因此若其真二次类 $b_{d,q,p}=[\Theta_{d,q}]\in I^2/I^3\simeq\mathbf Z/p^j$ 非零，则 $s_d(p)=2$，且 $v_p(\#\Sha(E_d/\mathbf Q)[p^\infty])\le v_p(b_{d,q,p})<j$。$j>1$ 时，容许 $b_{d,q,p}$ 被 $p$ 整除；若它是单位，R31 的消失结论仍成立。
+
+可以先选 $q$，再从同一个绝对类的阶取研究素数。设 $A=137\cdot219$、$D_1=137,D_2=-219$、$\eta_i=(D_i/\cdot)$。对每个 $q\nmid 2A$、$q\equiv3\pmod4$，令 $n_q=(q-1)/2$，它是奇数。选 $\mathbf F_q^\times/\{\pm1\}$ 的生成元，记 $\operatorname{ind}_q$ 为取值 $\mathbf Z/n_q$ 的指标。定义
 $$
- \forall S\subset\{\text{素数}\}\text{ 有限},\quad
- \exists\ p\notin S,\ q\text{ 满足上述条件},\quad C_{q,p}\ne0 .
+ C_q=\sum_{a\in(\mathbf Z/Aq)^\times}(\eta_1(a)+\eta_2(a))
+  \binom{\operatorname{ind}_q(a)}2\{\infty,a/(Aq)\}
+ \in H_1(X_0(32)(\mathbf C),\mathbf Z/n_q).
 $$
-对原目标只须在一种素集上成功。也可直接证明 $\min_d s_d(p)=2$，容许每个被选中的 $p$ 留下非零的有限主群。得出一个固定 $d$ 后，后续目标另需 $\{p:t_d(p)>2\}$ 有限及有限个例外的主群有限。
+取整指标的不同提升所得二项式模 $n_q$ 相同。各 $q$ 剩余类内旧导子的角色和为零，故边界消失。[R31 绝对类补篇 (3)](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) 是特征零群环恒等式。在固定周期、Euler 常数、等源次数和已列坏素数的有限例外外，它在每个普通 $p^j\Vert n_q$ 上把两个共轭符号分量的二次坐标与原 $b_{d,q,p}$ 逐一相差单位。因此 $p\mid\operatorname{ord}(C_q)$ 时，至少一条原曲线满足 R37 的主群有限判据。降到模 $p$ 得 R31 的 $C_{q,p}$；在全深度上一个非零分量可能降为零。
+
+**未证的充分命题。** 对每个含上述固定例外素数的有限集合 $S$，存在 $q\nmid2A$、$q\equiv3\pmod4$ 及普通 $p\equiv1\pmod4$，使得 $p\notin S$ 且 $p\mid\operatorname{ord}(C_q)$。证明这条素因子断言即可完成第一个目标。原通常主群有限本身是否必有这样的辅助见证仍未证明。
+
+[#55 R26 的筛选结论](../Astra-ShaPair-83a984dc-20261204/results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md) 对任给有限例外集合给出大量**分裂**有理辅助 $\ell\equiv1\pmod4$，其 $\ell-1$ 的奇部为平方自由数，素因子全是集合外的普通素数。这一供给已对原单个 Gaussian 素理想的 Robert 系统使用。R37 已登记的 $q$ 惰于 $\mathbf Q(i)$；筛选定理没有给上述绝对二次类或分裂辅助的对应类非零。
 
 | 结果 | 在无穷性论证中已完成的步骤 | 同一对象的待证步骤 |
 |---|---|---|
@@ -30,14 +35,14 @@ $$
 | [R28](results/R28-all-true-central-two-column-minors-and-bounded-cancellation.md) | 同一未平方中央两行的实际两列外积在特征零非零，消去上界适用于这个外积。 | 排除相应模 $p$ 归一化在余有限惰 $p$ 的共同消失。特征零非零本身允许 R28(3) 的下界。 |
 | [R29](results/R29-one-global-sign-for-the-original-elliptic-and-theta-roots.md) | 每一颜色在全部真中央权与各惰素分支上只需一个固定相对符号。 | 得到无穷多个研究素数的实际未平方端点非零。 |
 | [R30](results/R30-the-original-regular-miller-unit-at-the-second-shell.md) | 计算原径向 Miller 正则单位第二壳，给出统一对数系数界。 | 检出作用于该单位的原 secondary 函数值；单位自身的系数不依赖通常主群是否无限。 |
-| [R31](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md) 与[绝对类](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) | $p\mid q-1$ 的完整原 Robert 投影、Mazur–Tate 元素与上述绝对类之间的标记、Euler 因子和周期已核。 | 证明上式 $\forall S\ \exists(p,q)$；容许 $q=q(p)$。 |
+| [R31](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md) 与[绝对类](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) | $p\mid q-1$ 的完整原 Robert 投影、Mazur–Tate 元素与上述绝对类之间的标记、Euler 因子和周期已核。 | 证明整绝对类的阶有无穷多个普通素因子，或实现更强的模 $p$ 非零。 |
 | [R32](results/R32-the-same-original-map-on-a-positive-density-ordinary-ray.md) | 同一个固定映射在全部好惰素及密度 $1/4$ 的普通族上分别无消去地读取相应两行的最小赋值。 | 在该族上对某一原端点给出无穷多个有限赋值；族的密度是读数适用范围。 |
 
 ### 同期接口的最新归属
 
 - [#53 R11](../Astra-ShaPair-371d49f5-20261204/results/R11-a-full-tame-representative-and-genuine-scalar-transcendence.md) 的全素 $\tau=0$ 作用于选出的单一 CRT 标量。每个固定标量所需的严格 adelic 容量 $>1$ 仍未证明。[#53 R15](../Astra-ShaPair-371d49f5-20261204/results/R15-the-physical-robert-radical-of-the-integral-angular-kato-class.md) 已识别同深度角类的原 Robert 根式。[#53 R16](../Astra-ShaPair-371d49f5-20261204/results/R16-two-actual-auxiliary-divisor-rows-with-zero-class-loss.md) 在每个大分裂 $p$ 可共同选无两行类群损失的辅助 $Q$，使共坏蕴含真正 theta 元素落 $I^3$。二阶系数是否在无穷多个 $p$ 避开这一约束仍未证。
 - [#55 R32](../Astra-ShaPair-83a984dc-20261204/results/R32-single-inert-auxiliary-hall-projection-vanishes.md) 对应 $p\mid q+1$ 的反圆分投影，其中心恒零。本会 R31 用 $p\mid q-1$。[#55 R33](../Astra-ShaPair-83a984dc-20261204/results/R33-common-primitivity-of-actual-prime-to-p-hall-traces.md) 与 [R34](../Astra-ShaPair-83a984dc-20261204/results/R34-published-euler-system-control-and-genuine-divided-hall-units.md) 给两行共同的本原 Hall 迹与上层类群维数 $\le p-1$。真正二、三阶余矩及底域的 usual 维数上界仍需另证。
-- #55 正在独立处理 $M\subset\mathbf Q(\mu_q)$ 的 $p$ 次层、$B=\ker(\mathrm{Tr}:\operatorname{Res}_{M/\mathbf Q}E_d\to E_d)$ 与其有限相对主群的精确范数公式。此项按该会话发布状态引用。本会 R31 的已登记证明独立使用原 Robert 投影及两条同调符号轴。即便取得相对主群的有限性，也须对通常底域 $t_d(p)$ 或 $s_d(p)$ 给出上述跨 $p$ 上界。
+- [#55 R35](../Astra-ShaPair-83a984dc-20261204/results/R35-finite-augmentation-sha-and-the-original-cubic-hall-test.md) 及其[有理范数补篇](../Astra-ShaPair-83a984dc-20261204/results/R35-supplement-rational-modular-symbols-and-finite-relative-sha.md) 已给 $p$ 次增广因子有限主群与实 Mazur–Tate 范数的比较。本会 R36 构造同时对两条原曲线达到最小相对长度的辅助 $q$；R37 则允许用 $p^j$ 深度处的正赋值二次类直接控制原底域通常主群。
 
 ## 可任选的无穷性证书
 
