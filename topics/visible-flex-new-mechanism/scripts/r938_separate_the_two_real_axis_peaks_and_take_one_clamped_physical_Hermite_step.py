@@ -49,12 +49,13 @@ def original(file):
         return dict(j=j,t=z['t'].copy(),u=z['u'].copy(),p=z['p'][0].copy(),
                     clock=z['clock_squared'].copy(),radius=z['radius_squared'].copy(),pole=z['pole'].copy())
 
-def physical(data,j):
+def physical(data,j,protected=False):
     X,T,U,TT,TU,UU=j;p=data['p'][:,None,None];e=U/p
     E=DOT(T,T);F=DOT(T,e);G=DOT(e,e);n=len(data['u'])
-    if n%48:raise ValueError('Missing the fixed common 48-material quadrature')
-    ids=np.arange(0,n,n//48)
+    if not protected and n%48:raise ValueError('Missing the fixed common 48-material quadrature')
+    ids=np.arange(n) if protected else np.arange(0,n,n//48)
     b=data['j'];m=smooth((data['t']-C)/.14)*smooth((TOTAL-data['t'])/.18)
+    if protected:m=np.zeros_like(m)
     Eold=DOT(b[1],b[1]);Gold=DOT(b[2]/p,b[2]/p)
     la=data['clock']+m*np.mean((E-Eold)[:,ids],axis=1)
     rad=data['radius']/data['p']**2+m*np.mean((G-Gold)[:,ids],axis=1)
@@ -296,19 +297,18 @@ def reading(data,pre,P,deep):
     pc,N,_=cloud(pre,data,P,48 if deep else 32,32 if deep else 26)
     _,rr,ij,dup=pairs(pc,N,1)
     D=2*max(float(NORM(data['pole'])),float(NORM(pre['j'][0]).max()),float(NORM(P['X']).max()))
-    k=max(float(P['k'].max()),3.2624412354143457)
+    k=max(float(P['k'].max()),pre['sampled_k'])
     i,j=np.unravel_index(P['k'].argmax(),P['k'].shape)
     im,jm=np.unravel_index(P['op'].argmax(),P['op'].shape)
     out=dict(metric=float(P['op'].max()),actual_k=k,D_sample=D,curvature_product=k*D/10.,
              radius_ratio=rr/D,radius=rr,pair=ij,duplicate=dup,
              metric_witness=witness(data,P,im,jm),curvature_witness=witness(data,P,i,j))
-    if deep:
-        z,loc,lb=true_pair(P['g']);out.update(all_ordered_phase=z,phase_index=loc,necessary_common_lower=lb,
-                                       continuous_global_reach=False,polynomial_gates=spatial_gates(P,D/10))
+    z,loc,lb=true_pair(P['g']);out.update(all_ordered_phase=z,phase_index=loc,necessary_common_lower=lb)
+    if deep:out.update(continuous_global_reach=False,polynomial_gates=spatial_gates(P,D/10))
     return out
 
 def gate(ref,d):
-    return bool(d['metric']<=ref['metric']+1e-9 and d['D_sample']<=max(DPLAN,ref['D_sample'])+1e-9
+    return bool(d['metric']<=ref['metric']+1e-9 and d['all_ordered_phase']<=ref['all_ordered_phase']+1e-9 and d['D_sample']<=max(DPLAN,ref['D_sample'])+1e-9
              and d['curvature_product']<=max(1.,ref['curvature_product'])+1e-9
              and d['radius_ratio']+1e-9>=min(.1,ref['radius_ratio']) and not d['duplicate'])
 def main():
@@ -328,6 +328,10 @@ def main():
         if hist['frozen']!=par['frozen'] or hist['source_identity']['definition']['sha256']!=par['moment_sha256']:
             raise ValueError('Changed static material or frozen state')
         pre=original(checked(arg.parent,hist['prefix_native_fields']))
+        frozen_pre=physical(pre,pre['j'],protected=True)
+        pre['sampled_k']=float(frozen_pre['k'].max())
+        doc['protected_reading']=dict(sampled_Gram=float(frozen_pre['op'].max()),actual_k=pre['sampled_k'],
+            rectangular_normal_gates_at_point_three=spatial_gates(frozen_pre,.30))
         layouts=[]
         for h,meta in zip(hist['held'],par['maps'],strict=True):
             if h['free_data']!=meta:raise ValueError('Different held cap')
