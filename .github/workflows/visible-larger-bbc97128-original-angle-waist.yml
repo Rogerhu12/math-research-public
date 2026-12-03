@@ -1,0 +1,102 @@
+name: Visible larger bbc97128 original angle waist
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-original-angle-waist.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_original_angle_waist.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  fit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [support-waist]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      ARM: ${{ matrix.arm }}
+      TOPIC_CODE: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy osqp
+      - name: Verify tracked topic byte budget
+        run: |
+          python - <<'PY'
+          import json,subprocess
+          tree=subprocess.check_output(['git','rev-parse','HEAD:topics/visible-flex-larger-amplitude'],text=True).strip()
+          d=json.loads(subprocess.check_output(['gh','api','repos/Rogerhu12/math-research-public/git/trees/'+tree+'?recursive=1'],text=True))
+          if d.get('truncated'):raise RuntimeError('incomplete topic tree')
+          total=sum(x.get('size',0) for x in d['tree'] if x['type']=='blob')
+          print(json.dumps(dict(topic_tree=tree,tracked_topic_bytes=total,limit=200000000)))
+          if total>=200000000:raise RuntimeError('topic byte budget exceeded')
+          PY
+      - name: Recover the complete world input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p warm output
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          data={
+              'support-waist':(47206025779,144610298046,15776480436,'step3.json','b78181b442c1a05abd01cff243126df806e3c4ea1d2309b1956f5deefe1174cd','2286d5e9dfd3081c49b362f468b9321b6dede173c3cad763441ed7627ec2fc9d')}
+          run,job,artifact,name,za,fa=data[os.environ['ARM']]
+          archive=Path('warm/zip');source=Path('warm/source.json')
+          for it in range(6):
+              with archive.open('wb') as f:res=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{artifact}/zip'],stdout=f)
+              with archive.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+              if res.returncode==0 and h==za:break
+              time.sleep(min(4*2**it,40))
+          else:raise RuntimeError('wrong or missing input archive')
+          with zipfile.ZipFile(archive) as z:
+              names=[n for n in z.namelist() if Path(n).name==name]
+              if len(names)!=1:raise RuntimeError('wrong input member')
+              source.write_bytes(z.read(names[0]))
+          if hashlib.sha256(source.read_bytes()).hexdigest()!=fa:raise RuntimeError('wrong input geometry')
+          Path('warm/sha').write_text(fa)
+          receipt=dict(run=run,job=job,artifact=artifact,zip_sha256=za,member=names[0],sha256=fa,bytes=source.stat().st_size)
+          Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
+          print(json.dumps(receipt))
+          PY
+      - name: Fit the exact local waist lift with physical curvature constraints
+        run: |
+          set -euo pipefail
+          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" | tee output/local-waist.jsonl
+      - name: Hash numeric records and complete candidate maps
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy,osqp
+          root=Path('output');root.mkdir(exist_ok=True)
+          files=[]
+          for p in sorted(root.rglob('*')):
+              if p.is_file():
+                  with p.open('rb') as f:h=hashlib.file_digest(f,'sha256').hexdigest()
+                  files.append(dict(path=str(p.relative_to(root)),bytes=p.stat().st_size,sha256=h))
+          info=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],
+                    arm=os.environ['ARM'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,osqp=osqp.__version__,files=files)
+          (root/'manifest.json').write_text(json.dumps(info,indent=2)+'\n');print(json.dumps(info))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-original-angle-waist-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
