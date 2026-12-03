@@ -1,0 +1,39 @@
+{
+  "schema": "q151-H060-full90-fixed-material-nested-ritz-4f20805d-v1",
+  "source": {
+    "corrected_K17_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+    "reference_source_run": "46931697963",
+    "reference_artifact_id": 15645460880
+  },
+  "K": [
+    17,
+    21,
+    25
+  ],
+  "M": 5,
+  "native_grid": [
+    48,
+    128
+  ],
+  "coarse_and_fine": "same 855 source shoulder spans, G3 at 128 angular samples and 16 cap panels; independent G5 at 128 and 32 cap panels",
+  "policy": "Accept only an exact recovered K17 coefficient payload. Continue from each actual newly corrected previous level. Treat integration-node strain maxima and spatial DOF convergence separately; full Hessian readback follows the coefficient artifact.",
+  "jobs": [
+    {
+      "name": "source-H060-full90-K17-K21-K25",
+      "script": "amplitude_nested_equilibria_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--recover-missing",
+        "--to-K",
+        "25",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}

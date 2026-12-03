@@ -1,0 +1,30 @@
+{
+  "index": 87,
+  "theta_deg": 285.0,
+  "direction": "decreasing",
+  "x_sha256": "890ba94677dde908a9d4cc638062659983bfeb823239263c565ed88bf2343920",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "evaluated": {
+    "membrane_J": 0.002220554632116811,
+    "bending_J": 0.005377140694134594,
+    "contact_J": 1.979219970949955e-05,
+    "finger_J": 0.0,
+    "total_potential_J": 0.007617487525960905,
+    "drive_torque_Nm": -0.03929772882775109
+  },
+  "value_differences": {
+    "membrane_J": 0.0,
+    "bending_J": 0.0,
+    "contact_J": -1.6940658945086007e-20,
+    "finger_J": 0.0,
+    "total_potential_J": 0.0,
+    "drive_torque_Nm": 9.71445146547012e-17
+  },
+  "grad_inf_scaled": 3.820633319398887e-06,
+  "stored_grad_inf_scaled": 3.8206333132652614e-06,
+  "normalized_fixture_residual": 3.963323776429961e-16,
+  "stored_spectrum": {
+    "converged": false
+  },
+  "new_optimization_performed": false
+}

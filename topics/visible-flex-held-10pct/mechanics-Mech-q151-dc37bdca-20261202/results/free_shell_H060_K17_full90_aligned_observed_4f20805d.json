@@ -1,0 +1,91 @@
+{
+  "schema": "q151-K17-90deg-source-aligned-compact-observation-4f20805d-v1",
+  "scope": "Recovered compact record of the completed local physical calculation. The 16146-byte original output has its own SHA-256 below. Numerical values are read from that output; no new equilibrium or integration was run to create this compact record.",
+  "source": {
+    "run_id": "46931697963",
+    "artifact_id": 15645460880,
+    "zip_sha256": "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+    "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "ordinal": 200,
+    "branch": "from-full",
+    "parent_x_sha256": "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+    "parent_npz_sha256": "e2d165d5756cc8e93a7f71de6936ab61b05d0e803bb084234d6f755237a183f0"
+  },
+  "material": {
+    "H_mm": 150,
+    "h_mm": 0.6,
+    "E_MPa": 1300,
+    "nu": 0.38,
+    "K": 17,
+    "M": 5,
+    "n_coeff": 576,
+    "native_angular_fft_count": 256,
+    "original_ring_q": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ],
+    "fixed_C_mm": 8.977422205948898,
+    "alpha_deg": 90
+  },
+  "correction": {
+    "initial_G3_energy_J": 0.16690339233165724,
+    "initial_G3_projected_inf": 0.005826840200135741,
+    "corrected_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+    "corrected_npz_sha256": "7fb09334b2b84d85e5699de0b25a314a334a1f6161663ec80193be6115a141f0",
+    "iterations": 1,
+    "first_variation_Richardson_abs_error": 8.284958248963581e-10,
+    "old_native_projected_inf_at_corrected_x": 0.005826681174884135
+  },
+  "G3": {
+    "source_spans": 855,
+    "order": 3,
+    "angular_points": 128,
+    "cap_panels": 16,
+    "projected_inf": 3.8124572196082673e-7,
+    "total_J": 0.16690336933046457,
+    "membrane_J": 0.0016769507560241523,
+    "bending_J": 0.1652264185744404,
+    "quadrature_mid_abs": 0.0006201086162783999,
+    "quadrature_exterior_abs": 0.00923546027114018,
+    "quadrature_interior_abs": 0.009297188026509052,
+    "min_area_ratio": 0.9993421409601368,
+    "C_reaction_N": 19.067531694090686
+  },
+  "G5": {
+    "source_spans": 855,
+    "order": 5,
+    "angular_points": 128,
+    "cap_panels": 32,
+    "projected_inf": 3.80738561518712e-7,
+    "projected_l2": 5.856369101856827e-7,
+    "total_J": 0.1669033693970388,
+    "membrane_J": 0.001676950756110248,
+    "bending_J": 0.16522641864092855,
+    "quadrature_mid_abs": 0.0006201061279592394,
+    "quadrature_exterior_abs": 0.009235469177192233,
+    "quadrature_interior_abs": 0.009297786346755772,
+    "min_area_ratio": 0.999342127911563,
+    "C_mm": 8.977422205948898,
+    "S_mm": 5.937814504153829e-17,
+    "C_reaction_N": 19.067531699466805,
+    "torque_Nm": 1.0372931258178738e-15
+  },
+  "stationarity_gate": 0.00002,
+  "adjacent_difference_convention": "abs(G3-G5)/abs(G5)",
+  "total_energy_relative_difference": 3.9887881593298086e-10,
+  "largest_of_six_relative_differences": 0.00006435082764936788,
+  "all_six_pass": true,
+  "radial_stationarity_pass": true,
+  "recovery": {
+    "interruption_exit": 137,
+    "completed_G5_chunks": 1110,
+    "total_G5_chunks": 1110,
+    "radial_stations_per_chunk": 8,
+    "partial_v2_JSON_sha256": "3b3c268b5014651fa67e03ae40c42f58e55535624f14c0d1d4643d8c17a37494",
+    "original_full_JSON_sha256": "167f10e6114f24753b23943e7b8e92c0c28f910604ac0c983202622bf1173d35",
+    "original_full_JSON_size": 16146,
+    "recovery_script_sha256": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "v2_sha256": "a4e12b7f1db02282c60248d03c173e58d9e4b5fedd22fab4aa9bc559fa5928f4",
+    "v1_sha256": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6"
+  }
+}

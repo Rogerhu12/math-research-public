@@ -1419,6 +1419,78 @@
       "contact_step_preflight": "results/contact_local_angle_archive_preflight_4f20805d.json",
       "source_sampling_check": "results/contact_phase_source_sampling_4f20805d.json",
       "newly_accepted_complete_physical_cases": 0
+    },
+    "returned_and_radial_20261203_0230": {
+      "source_aligned_full90": {
+        "parent_run_id": 46931697963,
+        "parent_artifact_id": 15645460880,
+        "parent_source": "fa0a95e4e175de96e00964c071820d20b799863f",
+        "parent_x_sha256": "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+        "corrected_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+        "original_complete_JSON_sha256": "167f10e6114f24753b23943e7b8e92c0c28f910604ac0c983202622bf1173d35",
+        "compact_recovered_record": "results/free_shell_H060_K17_full90_aligned_observed_4f20805d.json",
+        "compact_record_is_byte_identical_to_original": false,
+        "radial_stationarity_and_six_metrics_pass": true,
+        "displacement_space_converged": false,
+        "complete_physical_case_accepted": false
+      },
+      "h040": {
+        "run_id": 46931697963,
+        "artifact_id": 15676207705,
+        "states": 324,
+        "archive_audit": "results/free_shell_H150_h040_K17_archive_audit_4f20805d.json",
+        "archive_audit_sha256": "ec8fd721c7293a2900c9cf55a56a4585761857baaf1874ae8775cb380c176f02",
+        "summary_sha256": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051",
+        "complete_physical_case_accepted": false,
+        "plot_receipt": "results/free_paths_h040_returned_figures_4f20805d.json",
+        "plotted_four_thickness_records": 1296
+      },
+      "h020_contact": {
+        "run_id": 46926975423,
+        "job_id": 143624525686,
+        "artifact_id": 15675139739,
+        "original_budget_minutes": 300,
+        "original_exit": 124,
+        "saved_loaded_states": 88,
+        "remaining_loaded_states": 57,
+        "release_states_at_parent": 0,
+        "independent_readback_at_parent": 0,
+        "complete_physical_case_accepted": false
+      },
+      "actual_rule_pull": {
+        "public": "8298ebe2fe2d34f2bd27ad57364a7dfb62852cd0",
+        "private_read_only": "ce4a33f438a302e4b7aaff27b2f91b45c5f4db1a",
+        "public_root_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+        "topic_blob": "97184886944bc839ebc52d95162523125f9608c8",
+        "private_root_blob": "ed9da425aff9f33396e31bb43abfdf086c20f3f7"
+      }
+    },
+    "batch14": {
+      "request": "parameters/extension_jobs_4f20805d_fourteenth.json",
+      "receipt": "results/extension_progress_batch14_4f20805d.json",
+      "jobs": [
+        "contact-h060-F5-vs-analytic-cap-30deg-common-n8t256",
+        "resume-contact-h020-fixed-free-L2",
+        "source-H060-full90-native-seed-K21-K25"
+      ],
+      "contact_representation": "results/contact_dense_space_preflight_4f20805d.json",
+      "contact_representation_native_rank": [
+        290,
+        290
+      ],
+      "contact_representation_new_equilibria": 0,
+      "h020_archive_recovery": "results/contact_h020_fixed_free_archive_recovery_4f20805d.json",
+      "h020_native_terminal_replay_completed": true,
+      "root_failed_checkpoint_fetch": "interrupted after invalid index-pack output; only three completed-failure tmp_pack caches totaling111285912 bytes removed; source files imported with exact Git blob checks",
+      "complete_physical_cases_newly_accepted": 0,
+      "h020_native_terminal_replay": "results/contact_h020_fixed_free_parent_replay_4f20805d.json",
+      "h020_first_local_native_replay_exit": 137,
+      "contact_source_full_representation_accepted": false,
+      "contact_local_cap_failure": "results/contact_dense_space_field_check_4f20805d.json",
+      "native_seed_amplitude_local_attempts": "results/free_shell_H060_full90_local_space_attempts_4f20805d.json",
+      "native_seed_amplitude_new_K21_equilibria_before_cloud": 0,
+      "contact_analytic_polar_candidate": "results/contact_phase_analytic_cap_candidate_4f20805d.json",
+      "contact_analytic_polar_candidate_is_complete_F25": false
     }
   }
 }

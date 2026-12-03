@@ -1,0 +1,37 @@
+{
+  "schema": "q151-source-space-local-attempts-4f20805d-v1",
+  "native_start_driver_sha256": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3",
+  "accepted_K17_source_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+  "independent_K21_start": {
+    "method": "independent K21 solve from original signed native K17 seed",
+    "initial_x_sha256": "57df18c098ee30b2013e31bc0860f21a3babd7bcecd58ae25cec353a4da1ef8c",
+    "accepted_K17_comparison_x_sha256": "e97626f2f3952b154ffc98b588e7140360017875fa9c1f33eb70548214da09d9",
+    "physical_branch_identity": "unresolved across the different K17 initial fields"
+  },
+  "native_start_partial_bytes": 7648,
+  "native_start_partial_SHA256": "de66fc678c1954b8e9e2f36de6bd04a7b5858c82e554ecb721b7cfcf77f49787",
+  "observed_native_start_levels": [
+    17
+  ],
+  "native_start_complete": false,
+  "attempts": [
+    {
+      "mode": "exact K17 single-step recovery",
+      "status": "OSError 28 creating workspace states/ after passing the exact x digest check; state was not saved"
+    },
+    {
+      "mode": "exact K17 single-step recovery in tmp",
+      "status": "exit 137 before durable recovered payload",
+      "count": 2
+    },
+    {
+      "mode": "checkpointed exact K17 payload recovery",
+      "status": "exit 137 before first saved radial block"
+    },
+    {
+      "mode": "independent K21 from original native K17 state; K25 planned from new K21",
+      "status": "exit 137 after source receipt and initial native seed were saved; neither K21 nor K25 completed"
+    }
+  ],
+  "submitted_to_cloud_by_this_process": false
+}

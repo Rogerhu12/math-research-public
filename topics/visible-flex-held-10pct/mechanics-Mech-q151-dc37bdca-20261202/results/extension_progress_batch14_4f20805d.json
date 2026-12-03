@@ -1,0 +1,278 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "source_main_before_integration": "8298ebe2fe2d34f2bd27ad57364a7dfb62852cd0",
+  "checkpoint_sources": {
+    "radial": "6768814878948340d590257ddf9dcf6ca4acdcf4",
+    "contact": "18f9d1ab787c3b935437966941eadfb819ffbf79",
+    "h040": "357d65948759b4bbeff0edcb50e20ae42347fe8c",
+    "h020_verified_replay": "43674828311680b3017fc2d98e1846628cfa92fa"
+  },
+  "files": {
+    "REPORT.md": {
+      "bytes": 98519,
+      "sha256": "5841afc406e8952bf88cf9b67fbabd116f2293076d854c6ed37c799fdaf3cd79"
+    },
+    "REPRODUCE.md": {
+      "bytes": 99658,
+      "sha256": "010303b9679ef59b68e53a20950d9715d8a4b796526555fc2d5faafa28d5e0c2"
+    },
+    "RUN_LOG.md": {
+      "bytes": 89587,
+      "sha256": "6fa630e7347480442408b85f4b792b58024bdc9902f872b1a6dc518594ac1498"
+    },
+    "SOURCE_MANIFEST.json": {
+      "bytes": 98014,
+      "sha256": "9c7cf25a725531e36cd3967434d9836553f31d96ed1890f1734a8cedce9f9424"
+    },
+    "figures/q151_amplitude_H150_h040_K17_4f20805d.png": {
+      "bytes": 181661,
+      "sha256": "08616dcc4c036d6b60334e5df4b262bcc9ea417b907b7ddd69a078af908d9846"
+    },
+    "figures/q151_phase_only_H150_h010_h020_h040_h060_K17_4f20805d.png": {
+      "bytes": 133608,
+      "sha256": "f7dc0193c568a96875c0a0be18654ab80bc5b846c4c831fee638f39c2ee5d548"
+    },
+    "notes/AMPLITUDE_H150_H040_K17_RETURNED_4f20805d.md": {
+      "bytes": 5451,
+      "sha256": "941422cdcd7f5eaaf4130b12bff68991d0019a9868b79496e34c8a5e429028fa"
+    },
+    "notes/AMPLITUDE_K25_PAIR_QUADRATURE_V2_4f20805d.md": {
+      "bytes": 4743,
+      "sha256": "8b395404fc2877717cb7911cfaa45c1ed2be297a6417f6a7185ba11993ec74e7"
+    },
+    "notes/AMPLITUDE_NATIVE_K17_HISTORY_4f20805d.md": {
+      "bytes": 3833,
+      "sha256": "29b7c48b3b610b0d42caa3185f6b005d5a345581bd3446a6e08c882b1d0e61d0"
+    },
+    "notes/CONTACT_DENSE_FROZEN_AND_LOCAL_CAP_4f20805d.md": {
+      "bytes": 2331,
+      "sha256": "e18c95fb6700faf1ef937ab059981ba1f24955fd550f5af24bdba18c7a533501"
+    },
+    "notes/CONTACT_SOURCE_SUBSPACE_CHECKPOINT_4f20805d.md": {
+      "bytes": 2909,
+      "sha256": "0cf23dc969c731305bbc5068ab91a5e9d12374c582753c6f1bbfc584795b6c56"
+    },
+    "notes/CONTACT_T256_REPRESENTATION_RESULT_4f20805d.md": {
+      "bytes": 2480,
+      "sha256": "611149f6aa82e220e4aaaa84ec6e0a2cd6dd132651512ed822ded0ebe4b1874e"
+    },
+    "notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md": {
+      "bytes": 5329,
+      "sha256": "9e549a5ae41aee91c47de2c4540b804adef78ff33a775f1c2642d72e0cd7d145"
+    },
+    "parameters/contact_dense_space_comparison_4f20805d.json": {
+      "bytes": 710,
+      "sha256": "98f69a94f0aac1778ee5472e98f9e047120353eba5467001df8572901af97bc9"
+    },
+    "parameters/contact_resume_h020_parent_4f20805d.json": {
+      "bytes": 9507,
+      "sha256": "ebe8746387d3ac4b013efc5cb309bf865b250e390f4780c9795ec3cb1d182984"
+    },
+    "parameters/extension_contact_source_subspace_job_4f20805d.json": {
+      "bytes": 700,
+      "sha256": "a87b5551a895ba57ea595ac84e6dfefba0c39fea5784f4f946f87247366f29e3"
+    },
+    "parameters/extension_jobs_4f20805d.json": {
+      "bytes": 1716,
+      "sha256": "ab9ca87b0217958961febe12900b31e24edaefad85c08df33221fea7fef5a4d8"
+    },
+    "parameters/extension_jobs_4f20805d_fourteenth.json": {
+      "bytes": 1716,
+      "sha256": "ab9ca87b0217958961febe12900b31e24edaefad85c08df33221fea7fef5a4d8"
+    },
+    "parameters/free_shell_H060_full90_native_seed_4f20805d.json": {
+      "bytes": 1161,
+      "sha256": "71e7db4f8d8053cecf48e2b7a1085c02921bc8c8e793111410b5c8e4020dca87"
+    },
+    "parameters/free_shell_H060_full90_nested_4f20805d.json": {
+      "bytes": 1134,
+      "sha256": "56f0867d9fe55c072886830e7b9f937ca8e8aeb8710fa277f0f41e724e12d106"
+    },
+    "parameters/free_shell_H150_h040_K17_summary_4f20805d.json": {
+      "bytes": 1768,
+      "sha256": "6d0ef8dc56685c328b2e9a6a3c2667806b28251b198246948c6a172ef53f7cb0"
+    },
+    "results/contact_dense_space_field_check_4f20805d.json": {
+      "bytes": 10222,
+      "sha256": "e85aab9690eefe405ef2dcbd5c7468e1f0d982d2a19ceaba510199b95abec606"
+    },
+    "results/contact_dense_space_preflight_4f20805d.json": {
+      "bytes": 11721,
+      "sha256": "da85016eebf2e25a1d588b9cffde255c4faa816553ad9076851b62bcd0d6f3e0"
+    },
+    "results/contact_h020_fixed_free_archive_recovery_4f20805d.json": {
+      "bytes": 32140,
+      "sha256": "69f339a3991870283415d31a0436c6838041d95cb9c090ee4a28850c894fc2c3"
+    },
+    "results/contact_h020_fixed_free_parent_replay_4f20805d.json": {
+      "bytes": 940,
+      "sha256": "c0c7a71e72869da84db42b20df905540c62062ce31f264d626643dc2bb053c8a"
+    },
+    "results/contact_h020_fixed_free_parent_verify_4f20805d.json": {
+      "bytes": 6132,
+      "sha256": "b8a0741f3af530f113aca9b1bb7ecd912025dc470c73201f3d0ea7c61fe7c69e"
+    },
+    "results/contact_phase_source_subspace_recovery_4f20805d.json": {
+      "bytes": 3832,
+      "sha256": "e0d0e0330b5109f3700916ce3f5ca05d42fc96d4f0cca1f26c38a301e6ef8a7e"
+    },
+    "results/free_paths_h040_returned_figures_4f20805d.json": {
+      "bytes": 5741,
+      "sha256": "8b76e6cd243570acf4cc1ccc5179f2a023f70c28a2c39d4bcbd2fe77c61254ad"
+    },
+    "results/free_shell_H060_K17_full90_aligned_observed_4f20805d.json": {
+      "bytes": 3663,
+      "sha256": "68496103a26b99887c68417777dc38044d6e8e4a3924ce322e99a1d67f226482"
+    },
+    "results/free_shell_H060_full90_local_space_attempts_4f20805d.json": {
+      "bytes": 1617,
+      "sha256": "057edb846f0b30f6d961f5bef86e671bdead140eb4b82ce52ff170711014bed2"
+    },
+    "results/free_shell_H150_h040_K17_archive_audit_4f20805d.csv": {
+      "bytes": 48228,
+      "sha256": "e75ab2c8d71dc414fd98a40e278c83da5d2a3c56bb6d0b5d76a3f359380aa237"
+    },
+    "results/free_shell_H150_h040_K17_archive_audit_4f20805d.json": {
+      "bytes": 31189,
+      "sha256": "ec8fd721c7293a2900c9cf55a56a4585761857baaf1874ae8775cb380c176f02"
+    },
+    "results/free_shell_H150_h040_K17_states_4f20805d.csv": {
+      "bytes": 86460,
+      "sha256": "7435beca9cc90a97885e284827eb440bf66ccbc3860dabb38e817adc6bb9c76c"
+    },
+    "results/free_shell_H150_h040_K17_summary_4f20805d.json": {
+      "bytes": 29297,
+      "sha256": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051"
+    },
+    "scripts/amplitude_nested_equilibria_4f20805d.py": {
+      "bytes": 16397,
+      "sha256": "4e1adfb51c1e688f02683badf9ce9b838127f27a893b271f059a2e51127cbbb3"
+    },
+    "scripts/amplitude_nested_spectrum_4f20805d.py": {
+      "bytes": 15591,
+      "sha256": "875a742f199b87a8911ffcbfb8bd353db839631ed3aeb747c3626ec35480570c"
+    },
+    "scripts/amplitude_radial_finish_4f20805d.py": {
+      "bytes": 8128,
+      "sha256": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463"
+    },
+    "scripts/contact_dense_space_correction_4f20805d.py": {
+      "bytes": 25065,
+      "sha256": "f431a46bf320792ccb9fa3a76bda09d1b7384f0e2ed7b9ec862a709262807292"
+    },
+    "scripts/contact_dense_space_field_check_4f20805d.py": {
+      "bytes": 7627,
+      "sha256": "0fefa89eff6a959e67c394c017c5a1850b634cee56178fffe7b1ca071759dc13"
+    },
+    "scripts/contact_local_work_refinement_4f20805d.py": {
+      "bytes": 5569,
+      "sha256": "36c5148fe7afabd3cd3e7f2de0632cb3fcf33edc9eceb258b2076e8f91cb1fef"
+    },
+    "scripts/contact_phase_cap_spectrum_4f20805d.py": {
+      "bytes": 4690,
+      "sha256": "56f3661a06c55b4bdf0ede9f97d1a89f7884b6bafdb620291839d979ba920ef9"
+    },
+    "scripts/contact_phase_source_subspace_stream_4f20805d.py": {
+      "bytes": 14357,
+      "sha256": "801e67284878200e811e34b21e57066f7def80b81e9603b7320d6890d30b8b65"
+    },
+    "scripts/contact_resume_h020_4f20805d.py": {
+      "bytes": 319,
+      "sha256": "7fb8c4bbd541d0dfd3d7e5a111a0d619e2d068a06a2d5ff48bee7bfe67f38401"
+    },
+    "scripts/free_paths_archive_fine_gate_4f20805d.py": {
+      "bytes": 13549,
+      "sha256": "3cbda417b8c9061507e8688231e310bd7399fe9b123cf0c68102eea20ba65be6"
+    },
+    "scripts/free_paths_h040_returned_figures_4f20805d.py": {
+      "bytes": 5866,
+      "sha256": "12da454d7dfba69cb04487026c631de49d529f9ab6b250446b84ca7a6aaaa989"
+    },
+    "notes/CONTACT_ANALYTIC_POLAR_CANDIDATE_4f20805d.md": {
+      "bytes": 3377,
+      "sha256": "8dde6669e8513d573a7fdeae416232949744ff428cfac0df5cfaeb1d69b85afc"
+    },
+    "notes/CONTACT_SOURCE_KOITER_NORM_4f20805d.md": {
+      "bytes": 2364,
+      "sha256": "829678c5192f0d3e31be120992b23711e1a976c5bd0884423ff43bfad4e618a1"
+    },
+    "results/contact_phase_analytic_cap_candidate_4f20805d.json": {
+      "bytes": 9363,
+      "sha256": "053c355b2c04eab545654857502d871b9f8446a832f9556f20a59275574d24e9"
+    },
+    "results/contact_phase_source_koiter_norm_4f20805d.json": {
+      "bytes": 11644,
+      "sha256": "d86ce53b6d7648b837a29c7360e1c62ff1f997c9f8188e07c310523697b4b6cc"
+    },
+    "scripts/contact_phase_analytic_cap_candidate_4f20805d.py": {
+      "bytes": 2325,
+      "sha256": "1b7cbabf45b57f3d09d2d822d7774f576d9f87cbe58784d0442a1bfae890111c"
+    },
+    "scripts/contact_phase_analytic_source_4f20805d.py": {
+      "bytes": 3070,
+      "sha256": "3e6b42640159891ae3fbbc9d44bf6624967bfa88457b364a16d665ab4c4186d0"
+    },
+    "scripts/contact_phase_source_koiter_norm_4f20805d.py": {
+      "bytes": 6457,
+      "sha256": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce"
+    }
+  },
+  "request": {
+    "session": "Mech-q151-4f20805d-20261202",
+    "purpose": "Compute the actual 30-degree contact equilibrium in the old F5 space and a nested analytic-polar enrichment on one common native quadrature, keeping the unresolved full-source representation diagnostic explicit; continue the 57 missing h020 fixed-gap/free-end L2 controls and releases/readback; independently solve K21 from the official native K17 parent and continue to K25. Completed plotting and the lost-payload reconstruction are excluded.",
+    "source_parameters": [
+      "parameters/contact_dense_space_comparison_4f20805d.json",
+      "parameters/contact_resume_h020_parent_4f20805d.json",
+      "parameters/free_shell_H060_full90_native_seed_4f20805d.json"
+    ],
+    "jobs": [
+      {
+        "name": "contact-h060-F5-vs-analytic-cap-30deg-common-n8t256",
+        "script": "contact_dense_space_correction_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--nt",
+          "256"
+        ]
+      },
+      {
+        "name": "resume-contact-h020-fixed-free-L2",
+        "script": "contact_resume_h020_4f20805d.py",
+        "args": [
+          "--case",
+          "contact-h020-fixed-free-L2",
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}"
+        ]
+      },
+      {
+        "name": "source-H060-full90-native-seed-K21-K25",
+        "script": "amplitude_nested_equilibria_4f20805d.py",
+        "args": [
+          "--cache",
+          "{cache}",
+          "--grid-dir",
+          "{grid}",
+          "--out",
+          "{out}",
+          "--native-start",
+          "--to-K",
+          "25",
+          "--max-steps",
+          "50"
+        ]
+      }
+    ]
+  },
+  "scope": "Actual returned states, source-resolved K17 integration, representation checks and two pending physical jobs. Zero newly accepted complete cases. Small compact recovered records retain a separate original-output hash; no arrays are committed.",
+  "rebased_onto": "d25e6ba2dfdfe778ccfdcfe0327804f29a45370f"
+}

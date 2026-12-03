@@ -1,0 +1,99 @@
+{
+  "identity": {
+    "manifest_sha256": "ebe8746387d3ac4b013efc5cb309bf865b250e390f4780c9795ec3cb1d182984",
+    "source_run": "46926975423",
+    "case": "contact-h020-fixed-free-L2",
+    "frozen_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "parent_receipt_sha256": "961e2f03566e630e725ab515d270ff4ffb67bcd076f9017e4c092baa7b2c94a0",
+    "artifact_id": 15675139739,
+    "zip_sha256": "a23575dfbd231fc9b27a7feea36baf6bea82a6284bfd4a5c0c07d5ba30966012",
+    "parent_npz_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
+    "adapter_sha256": "c41404b8dc336aadc58c379d97af8223b1d05b4aa3d63c31ea73e651a8a4a710"
+  },
+  "stage": "parent replay passed",
+  "initial": {
+    "original_rows_unchanged": 88,
+    "saved_rows": 88,
+    "saved_releases": 0,
+    "verified_json_mirror": false,
+    "continued_parent_links": [],
+    "release_parent_links": [],
+    "original_inconclusive_spectrum_indices": [
+      15,
+      51,
+      87
+    ],
+    "appended_inconclusive_spectrum_indices": [],
+    "parent_last_index": 87,
+    "parent_last_x_sha256": "890ba94677dde908a9d4cc638062659983bfeb823239263c565ed88bf2343920",
+    "parent_last_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "first_resumed_index": 88,
+    "first_resumed_theta_deg": 280.0,
+    "prefix_verified": true
+  },
+  "parent_replay_sha256": "c0c7a71e72869da84db42b20df905540c62062ce31f264d626643dc2bb053c8a",
+  "original_outputs": {
+    "contact_run.json": {
+      "bytes": 1953,
+      "sha256": "16607896ad375dfd0d10f950fcbbf20aec0371afa4849da2ff2273b77c1ed590"
+    },
+    "cycle.json": {
+      "bytes": 333535,
+      "sha256": "eb6dd5d4b3bec3e06e6fc5f32c12442e46827285d5ddc6eb66031041ef2495b3"
+    },
+    "states.npz": {
+      "bytes": 510526,
+      "npy_raw_payload_sha256": {
+        "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+        "d.npy": "bffeeb2d12ba6108806a508082dee2f5ce23d1edeaf81acd4feb8c0d08038978",
+        "metadata.npy": "c2060ad1dcc3836a7fc66f80a3554ec846c8e71c9a9fd35ef93df70081e8d3c2",
+        "release_d.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_from_index.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_hand.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_rotvec_rad.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_shift_mm.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "release_x.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "theta_deg.npy": "3ba16e521384f2a38c6199700f366032a08f30677a2ea43204769f3f6327fc9b",
+        "x.npy": "1eb89013dba79fbca7a488b6c87e9c68059c77f70132e11921de3c51ea5a420d"
+      },
+      "sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464"
+    },
+    "trace.csv": {
+      "bytes": 94715,
+      "sha256": "9cea83b35ad8c0a3f2610aff658876af14d93e0212876d3a62751a472f5ce32e"
+    }
+  },
+  "source_files_sha256": {
+    "scripts/contact_cycle_4f20805d.py": "4a8eab023c890f57165ce35e29347bc617463904ab60dd99d0b820155c91fcf9",
+    "scripts/contact_waist_4f20805d.py": "f7b5d40bbe19e7ff86875152440b1d808caafa28d5771caff0cbc8519e0ec8c5",
+    "scripts/free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd",
+    "scripts/q151_ritz.py": "9d46ca7605d3bedaad7f45886dca3c4fa9500a250f7b30827ad0a7c8099ccf5e",
+    "scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+    "scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f",
+    "scripts/contact_run_4f20805d.py": "59c7c8500a48c4163c43ad2674773e3bb74fa02c3fe87f5875ed5b7fa06f2b5a",
+    "scripts/contact_readback_4f20805d.py": "9771ed1506e45c5f731bb152a5b293baf389689e0eebe931f00b1fdd3f0a4821",
+    "parameters/extension_jobs_4f20805d.json": "503fddf60ab00159cc73a3b911b640168b7414bbf298eefb11543072771d6959"
+  },
+  "upstream_import_sha256": {
+    "smallcut_c2_representative.py": "8b2a452ff74bb685bf0b264bce1f40d598e47d36f26a3bdc269ecac2b50aac5e",
+    "smallcut_center_lift.py": "fa748d2b9459db8e66f708d4dabbf813519faa296354585d32f8aa411fcc93c3",
+    "resume_a1252693/geometry/phase_mesh.py": "de7b1da10738453b1d788d6cbfe2381fc60d339ff11b13b8a379a47f4d0242c1",
+    "resume_605683e0/q20/regular_closed_mesh.py": "bf7ad8ac40efeeb3b6c6f643c1e99034b7950b352dfb612f2bc692801de3157a",
+    "resume_605683e0/q20/regular_tensor_cap.py": "4116ef78872abbfc728497c11d2e67888a44ef05bec6c7257ef5d7e635699ac6",
+    "resume_605683e0/q20/regular_tensor_certificate.py": "8142ea166aabd611ae57c533e88b3ffe77ce4416c1c5b80a1c63b514a94a9fda",
+    "resume_605683e0/q20/regular_cap_certify.py": "8e004b1d6c066446eb245e97ce514ad2b64804f3941f88e446f6fedc1e3abd7b",
+    "resume_605683e0/q20/regular_cap_darboux.py": "8c27c52795663b56f2e6c737bb551dbf81c1b40d4ca63e3fb99f2a8c0493f0a6",
+    "resume_605683e0/q20/new_metric_cut.py": "74b026fdbfb0e7697c4aaf5f8b2b828ee00c7dbaecdf170599b86991d2af338b",
+    "resume_605683e0/q20/new_metric_dn.py": "76a7265e3d942f542b659504be66bada933b2c539d5c8118b1989f3331deac57",
+    "resume_605683e0/q20/resume.py": "732b1cc170e1a0932c059984b3fdfd43c3613c1e1cfeeb0f47ebd78e0126d54a",
+    "resume_605683e0/q20/metric_384.py": "3f26033f1e44126d06f23ba869e1160322a2e4ac119738feb825fac53532c666",
+    "geometry_605683e0_cone/full_branch.py": "684abcf138448ace0f93830fa9d95aa525303ff964ea1877206584264c914c22",
+    "geometry_605683e0_cone/physical_worker.py": "59668f4318fb3048db63095e5517bf1cdd7a02da362cef9891de9f92c89d8435"
+  },
+  "verified_cached_fields": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  }
+}
