@@ -120,3 +120,8 @@ R19进一步把angular非零供给放在真实ratio场：每大普通p，或者�
 
 
 R20补足此前ordinary BF在原权二母点角向全零的问题：更换为原第二行的真实ordinary权零companion，KLZ在j=0的angular平滑类恰一次零，导出类在#55 R8全局一维线中非零。这个类确来自双源几何族，但中心比例未给ray整比例，张量系数也不含任一原E_d。原usual维数上界仍需真实带标记的原系数入口；不使用不适用于CM⊗CM的big-image上界。
+
+
+### R21：已支付真正水平系统的整数格
+
+真两源ordinary权零BF在Gaussian全ray上有一个统一格。逐ray的平滑中心理性消失、H1无p挠，故在实际Iwasawa代数整除简单零；generic η(Q)=−1的Artin因子可删为单位。剩余比较必须保有限立方全首项及实际原J。R16强支Artin因子增广为0，不能默认为已由本结果覆盖。
