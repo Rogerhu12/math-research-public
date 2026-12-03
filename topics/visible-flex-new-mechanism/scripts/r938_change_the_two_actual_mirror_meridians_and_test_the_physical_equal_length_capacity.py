@@ -24,6 +24,7 @@ class PhysicalFamily:
     """Cartesian horizontal/vertical multipliers, all affine in the chosen coefficients."""
     def __init__(self,S,z,opt):
         self.S,self.z,self.n=S,z,opt['radial_modes']
+        self.required_radius=.2*opt['origin_limit']
         self.left=max(S.left,S.opt['t0'],opt['left'])
         self.right=opt['right_fraction']*S.T
         self.knots=np.r_[np.zeros(3),np.linspace(0,1,self.n+4),np.ones(3)]
@@ -85,7 +86,7 @@ def panels(S,family,order):
 
 class Lengths:
     def __init__(self,model,order):
-        t,self.w=panels(model.S,model,order);self.t=t
+        t,self.w=panels(model.S,model,order);self.t=t;self.required_radius=model.required_radius
         u=np.array([0.,np.pi/2])
         grid=parent.actual_grid(model.S,t,u)
         y=model.original_shape(grid.W,t[:,None],u[None,:])
@@ -103,7 +104,21 @@ class Lengths:
 
 def report_lengths(v,c):
     l,j=v.read(c)
+    tangent=v.tangent+np.einsum('tukj,k->tuj',v.d,c,optimize=True)
+    # In the two mirror planes the outward horizontal coordinates are +x and +y.
+    radial=np.stack((tangent[:,0,0],tangent[:,1,1]),axis=1)
+    vertical=tangent[...,2]
+    waist=-(v.w@radial);rise=v.w@vertical
+    outward=v.w@np.maximum(radial,0.);down=v.w@np.maximum(-vertical,0.)
+    rho=v.required_radius;H0,H1=rise
+    lower=np.hypot(waist[0]-rho,H0-rho)+np.pi*rho/2
+    upper=waist[1]+H1+2*(outward[1]+down[1])-rho*(2-np.pi/2)
     return dict(lengths=l.tolist(),gap=float(l[0]-l[1]),tolerance=float(abs(l[0]**2-l[1]**2)/(l@l)),
+        endpoint_displacements=dict(waist_radii=waist.tolist(),vertical_rise=rise.tolist()),
+        outward_horizontal_travel=outward.tolist(),downward_travel=down.tolist(),
+        under_target_curvature_assumption=dict(radius=rho,long_length_lower=float(lower),short_length_upper=float(upper),
+            required_short_backtracking_for_equal_lengths=float(max(0.,(lower-waist[1]-H1+rho*(2-np.pi/2))/2)),
+            actual_short_backtracking=float(outward[1]+down[1])),
         minmax_directional_derivatives=[float(j.min()),float(j.max())])
 
 
@@ -255,7 +270,7 @@ def evaluate_layout(model,c,layout,bounds=False,field=None):
     t,u,W=layout
     tt=t if t.ndim==2 else t[:,None]
     grid,g=model.material(W,tt,u[None,:],c)
-    # Grid accepts one-dimensional source u so old phase diagnostics see the full circle.
+    # The source row lists a complete set of angular labels on each archived circle.
     row=parent.read(grid,model.z,g)
     base=model.original_shape(W,tt,u[None,:])
     row['relative_to_original_eighteenth_position']=float(np.max(np.linalg.norm(g['original_jets'][0]-base[0],axis=-1)))
