@@ -29,3 +29,7 @@
 
 
 - [两个真实平口的精确直纹实际返回](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：新定义/完整六jets已返，整带包围非有限未过；独立指定点严格排宽1/128厚度与1/64无焦点延伸，保留更短和改形后续。
+
+
+- [有限内在等距群使宏观材料运动自动成为真正异像](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)：局部Ω满秩、全闭C²正则已足够；紧群离散及刚体商中连续有限值路径证明δmat>0⇒δE>0。另补两极可动球面的固定开盘C⁰缺口。
+- [真实窄oval的整路径强负肩与厚混K参考](results/R938-a-finite-short-axis-turn-on-a-true-thin-oval-shoulder-with-a-thick-mixed-reference.md)：同p的全σ完整肩，短轴真转角>.182、κ<4.143；其自身完整参考D0<2.32/reach≥.30，非圆帽及全时正常管仍缺，无新数值。
