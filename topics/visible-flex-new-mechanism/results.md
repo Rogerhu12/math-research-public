@@ -85,3 +85,6 @@
 
 
 - **已证明**：[R938 同真腰同g的无q除法双质量场及强残差](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)：C/Y守恒、真实物料标号重建与EC±EY/(p²q)；初零曲率相容与后续Jordan限制明确。
+
+
+- **已证明**：[R938 同一6fd6位置的移动正交框全正常管证算子](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)：18个体坐标量直接给真六jet/四P门；反对称ODE三角误差无指数、无需重Gauss密度与旧Gram。
