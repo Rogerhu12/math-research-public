@@ -1,0 +1,80 @@
+{
+  "schema": "q151-thin-compliant-correct-outstanding-signed-native-G5-fields-v1",
+  "thickness_mm": 0.4,
+  "original": {
+    "run": "46926975423",
+    "case": "contact-h040-compliant-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+    "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+    "artifact_id": 15700952625,
+    "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7",
+    "zip_bytes": 1373598
+  },
+  "source_producer_plan": "parameters/contact_H040_compliant_free_minimum_amplitude_4f20805d.json",
+  "source_producer_plan_sha256": "c911e61af4dbbbbfc40c6cbf13d1af53f65761b63e075faec490528cdab1fd81",
+  "source_corrector_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+  "archive_reader_sha256": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+  "source_read_producer": {
+    "run": "47168598134",
+    "case": "contact-H040-compliant-free-270-actual-amplitude-minimum",
+    "source_sha": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "receipt_path": "results/runs/47168598134/extension-1-contact-H040-compliant-free-270-actual-amplitude-minimum/run.json",
+    "receipt_sha256": "1564a71d6eb374948b4a2dfe87a32164f5da38fc5184267813df3fda449cb8bc",
+    "artifact_id": 15760580172,
+    "zip_bytes": 6141032,
+    "zip_sha256": "8ecf47d1fd852b05613d87ba12882173c0556b9c35a7a3ffed24655f0607cdc8",
+    "producer_solver_step": "success",
+    "worker_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+    "summary_sha256": "c691e26f7b9d0779bfac6f9949cfeefccbec2ed56aab3fba0faba0444b8f9ba1"
+  },
+  "correct": [
+    "force_candidate",
+    "surface_candidate"
+  ],
+  "states": {
+    "force_candidate": {
+      "index": 59,
+      "theta_deg": 295,
+      "direction": "increasing",
+      "x_sha256": "bcd7139d702a68550994c417cf537c2dcaa949815d28306b0df7271e9973e792",
+      "finger_travel_mm": [
+        2.533480745149766,
+        2.5335065249071094
+      ],
+      "finger_force_N": [
+        2.5334795536089127,
+        2.5335090535112306
+      ],
+      "amplitude_ratio": 1.177824747555822,
+      "total_potential_J": 0.0277191938454575,
+      "torque_Nm": -0.07312564202589511
+    },
+    "surface_candidate": {
+      "index": 89,
+      "theta_deg": 275,
+      "direction": "decreasing",
+      "x_sha256": "e3bea8eb111117271f95f41542c1212a73b077ff49c94d6be0ef3a29a89c993c",
+      "finger_travel_mm": [
+        2.2555183559103877,
+        2.255523150983311
+      ],
+      "finger_force_N": [
+        2.2555165260980785,
+        2.2555265107993714
+      ],
+      "amplitude_ratio": 0.8024149293629984,
+      "total_potential_J": 0.043208696906935296,
+      "torque_Nm": -0.018983513349827896
+    }
+  },
+  "material_gradient_sha256": {
+    "force_candidate": "cec4ce1251dba3408c39eaef2fed7655e67e35ee255fcf1afe292a7a5ecf463e",
+    "surface_candidate": "99758317a961e43137ca23c8f3e6403cabb645c64c5dc7f3e1f8cbc570fdecbb"
+  },
+  "measured_original_full_projected_inf": {
+    "force_candidate": 0.037925100442891234,
+    "surface_candidate": 0.05409961902386777
+  },
+  "scope": "Correct the two sampled extrema candidates whose original fields failed independent source stationarity. Each uses its own measured traveling fingers and source gradient. The already corrected i54 branch is omitted from this correction."
+}
