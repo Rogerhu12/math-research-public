@@ -114,3 +114,9 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 [fd53实返](notes/2026-12-03-the-actual-small-polar-end-reaches-the-new-middle-ring.md)已在三个角/径分辨率得到同σ=.19/H=1.17的整个正端和flat外圈。新边界在$t=1.471508820159193$，真X变化4.23e−15；原桥在同标签上仍差约.187。旧二阶导对半网不稳定，不能据其所有数字推严格曲率。该固定物理盘的[C²唯一性](results/R938-the-single-positioned-spindle-forces-the-full-rim-of-the-shortened-middle.md)已用二维弱椭圆唯一延拓和真实直母线证到新rim，不能另选任意rim绕过匹配。
 
 93b22d首发只改[.10,1.47150882]；恢复900a18、0fd96f5a及95945586/988b9030；完整Codazzi lift锁两端三场，双侧独立位置发展匹配中圈。报告真位置Gram/六jet/曲率/法弦，不能把shape Gauss小单独当闭合。整补域联合源码3a2265另保存已求master的完整有限行与行动，等9baa真H/force，不重旧外域。
+
+### 从实际闭图直接修完整XYZ；新物理腰已先过必要几何预算
+
+[aaf/e45实际闭图](notes/2026-12-03-the-fixed-width-closed-Hermite-spheres-and-their-directed-Gram-violation.md)两档均在真实材料点经Arb严格违反1e−6：细档周向残差−.1870185014732939±3.88e−17，finite definition ac9cd716。二jet相接只给闭C² map；样κ331731及极小rank不是厚嵌入。接82eb1c强XYZ以该实状态起步，在完整0<t<B释放笛卡尔场，真腰与单盘三径迹锁住，固定.45宽/同g；独立位置、相对Gram、矩阵导/伴随、曲率和末同系数区间核完整记录。
+
+[f9c新真实腰筛选](results/R938-the-constant-low-sector-selects-a-macro-waist-for-the-actual-compact-meridian.md)明确排R.32/b.16自然低扇的κ>4.31；选R=.299/b=.275，仅外腰变、全部内在p与σ.19/H1.17端不变。真平滑四标签使δmat>.899>3R，若整body厚则D≤2.99而宏幅必过。入口8个精确有理段都过v²+R²q²<b²，仍须真实角过渡/完整中片与全法弦，不能迁旧.10入腰数据。首发只对新合预算输入做5+6次XYZ更新后同场加密；旧.16不发算。
