@@ -29,3 +29,5 @@
 - [R12：原四重整除的共振jet与真实Frobenius截断](results/R12-original-fourth-divisibility-as-an-integral-resonant-jet.md)。已证明。固定四步系统在p阶有唯一Smith因子p⁴；惰素处等价规范八维水平Frobenius同源的p阶整提升。实际曲率及3p/5p障碍均已精确计算，不把该单条件当作全叶整性。
 
 - [R13：兼容Fourier核与整个有理权盘的最小估价](results/R13-compatible-fourier-kernels-on-the-whole-weight-disk.md)。已证明。全函数比较保留原周期、导子和平滑；归一化商下降到Frac(Q_p〈U〉)，每个Z_p权点皆无二项相消。允许中央点共同四阶，故不是目标完成。
+
+- [R14：原最小单位的dyadic对称与单一5分点平移](results/R14-dyadic-involution-and-one-five-division-translate.md)。已证明。F_d(4/Y)=F_d(Y)；一个双投影5分点平移的整个Mellin函数乘原解析单位，精确保阶；两原模四行分子均有固定因子Y⁸−32Y⁴+1280。未给无限中央非零。

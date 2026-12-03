@@ -109,3 +109,6 @@ Matsusaka 2026 年 11 月 26 日预印本的定理 1.1 处理与本题量词相�
 
 
 [R13](results/R13-compatible-fourier-kernels-on-the-whole-weight-disk.md)通过同一真实形式群同构同步primitive dual生成元，给全部U的精确比较 M_d=−6λ√d·S_d·M_Rd。两个最小标记函数除以√d后的商在Frac(Q_p〈U〉)中；Frobenius相位排除所有U∈Z_p的二项相消。因此联合函数在每个这样的点都取原两函数的最小零阶和估价。这控制完整函数的比较，却仍允许在U=0两函数都落入U⁴；没有新增无穷素数非零。
+
+
+[R14](results/R14-dyadic-involution-and-one-five-division-translate.md)在两原最小标记单位上给固定dyadic对称、完整5分点范数及单一双投影平移的精确Mellin因子。该因子在原权盘上是单位；相同关系给原模四输入行的固定零因子Y⁸−32Y⁴+1280。它们约束同一有理函数，仍未给中央二、三阶的非零。普通分裂方向的新[#17 R9](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)已全文读，提供整Katz比值及有理中央平方；若两原Sha同时无限，则所有充分大的有理p，t_p=p−χ_{−4}(p)，两d的1≤j≤p−1均有p²|R_{d,jt_p}，分裂处更有v_p R_{d,j(p−1)}≥2(1+v_pj)。它恢复全体素数的输入，尚未给径向数据到固定有理Gram矩阵的传递。
