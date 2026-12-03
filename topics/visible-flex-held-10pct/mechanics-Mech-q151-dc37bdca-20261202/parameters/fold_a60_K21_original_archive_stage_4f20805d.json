@@ -1,0 +1,14 @@
+{
+  "stage": {
+    "name": "verify-only-previously-unreceived-60-degree-K21-native-fold",
+    "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+    "args": [
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/fold_a60_K21_original_archive_only_4f20805d.json",
+      "--plan-sha",
+      "673afba888e7e933d4b79b8f5cf2d5d2632097f1a2e6eab8d9e7466e66f32679"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Locate the actual K33/G5 thin-fold field and its recovered physical critical radial direction, using the previously saved complete source Hessian. No fold equilibrium or complete tangent is reassembled. Read the newly returned original a60/K21 archive as an independent companion.",
+  "source_parameters": [
+    "parameters/fold_actual_K33_meridian_4f20805d.json",
+    "parameters/fold_a60_K21_original_archive_only_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a90-K33-actual-meridian-and-critical-direction",
+      "script": "fold_actual_K33_meridian_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K33_meridian_4f20805d.json",
+        "--request-sha",
+        "3d96532e32e0fb749fb4cee5052d441baa570a0d2d13d1e9c7ac336441dadec1",
+        "--minutes",
+        "240",
+        "--returned-plan",
+        "parameters/fold_a60_K21_original_archive_only_4f20805d.json",
+        "--returned-plan-sha",
+        "673afba888e7e933d4b79b8f5cf2d5d2632097f1a2e6eab8d9e7466e66f32679"
+      ]
+    }
+  ]
+}
