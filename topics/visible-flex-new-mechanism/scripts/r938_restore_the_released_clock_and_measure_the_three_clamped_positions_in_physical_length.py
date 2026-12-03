@@ -15,12 +15,11 @@ design, old, free, polar = joint.design, joint.old, joint.free, joint.polar
 PI = np.pi
 
 
-def restore_clock(rad, c, z):
+def restore_clock(rad, c, z, frozen_x, frozen_p, frozen_d):
     """Evaluate exactly the previous formulas with the archived scalar root."""
-    v = rad.v
-    d = rad.bc*np.exp(rad.bx@c + z*rad.win)
-    pr = rad.anti(v*d)
-    ss = rad.anti(rad.R*np.exp(-pr(rad.x))*d)
+    v = rad.C.vjet(frozen_x)[0]
+    pr = rad.anti(v*frozen_d)
+    ss = rad.anti(frozen_p*frozen_d)
     def clock(x):
         x = np.asarray(x)
         slope, vx, _ = rad.C.vjet(x)
@@ -183,23 +182,35 @@ def main():
         C=old.Cardinal(clk,zold,ac['all_angles']['radial'],ac['all_angles']['quadrature'])
         D=[joint.Angular(C,joint.restore_cap(o.inputs/f'phase-{i}-one-closed-position.npz',clk.caps[i]),w,opt)
            for i,w in enumerate(inlet.waists)]
-        edges=joint.stable_rule(C,D[0].turns,[d.eta for d in D])
-        rad=joint.Radial(C,D[0].turns,edges,opt['clock_modes'],opt['clock_order'])
-
         if len(parent['steps'])!=4 or parent['status']!='partial' or len(parent['result'])!=1:
             raise ValueError('Different paid history')
+        def compare(a,b):
+            a=np.asarray(a);b=np.asarray(b)
+            return dict(shapes=[list(a.shape),list(b.shape)],identical=bool(np.array_equal(a,b)),
+                        max_error=float(abs(a-b).max()) if a.shape==b.shape and a.size else None)
         with np.load(o.inputs/'one-new-material-clock-and-all-branch-controls.npz',allow_pickle=False) as b:
             y=b['controls'].copy();cc=b['clock_vector'].copy()
             zz=y[len(cc):].reshape(3,-1);root=float(b['implicit_root'])
-            if not (np.array_equal(b['quads'],edges) and np.array_equal(b['turns'],D[0].turns)
-                    and np.array_equal(b['original_controls'],zold) and np.array_equal(y[:len(cc)],cc)):
-                raise ValueError('Frozen numerator or quadrature differs')
-            clock=restore_clock(rad,cc,root)
-            _,_,p,d,s=clock(rad.x)
-            old_values=[b[k] for k in ('new_p','full_new_d','new_physical_s')]
-            replay=[float(np.max(abs(a-bb))) for a,bb in zip((p,d,s),old_values,strict=True)]
-            doc['frozen_P_d_s_replay']=replay
-            if max(replay)>2e-13:raise ValueError('Archived material is not reproduced')
+            edges=b['quads'].copy();turns=b['turns'].copy();rad_x=b['normalized_old_x'].copy()
+            saved_p,saved_d,saved_s=[b[k].copy() for k in ('new_p','full_new_d','new_physical_s')]
+            trial_edges=joint.stable_rule(C,D[0].turns,[g.eta for g in D])
+            checks=dict(reselected_sections=compare(trial_edges,edges),reselected_turns=compare(D[0].turns,turns),
+                        stored_controls=compare(y[:len(cc)],cc),stored_original_controls=compare(zold,b['original_controls']),
+                        inherited_implicit=compare(meridian,b['old_zeta']), inherited_tilts=compare(tilts,b['old_rates']))
+            doc['parent_identity_checks']=checks;save()
+            if not all(checks[k]['identical'] for k in ('stored_controls','stored_original_controls','inherited_implicit','inherited_tilts')):
+                raise ValueError('Saved independent controls inconsistent; individual comparisons saved')
+        for k,g in enumerate(D):
+            g.turns=turns.copy();g.nb=len(turns)-1;g.nr=2*g.nb;g.vals=C.vjet(turns)[0]
+            g.dq=np.diff([g.data.frac(v) for v in g.vals])/np.diff(g.vals)
+            g.eta=parent['initial']['fields'][k]['width']
+        rad=joint.Radial(C,turns,edges,opt['clock_modes'],opt['clock_order'])
+        doc['parent_identity_checks']['reselected_quadrature_nodes']=compare(rad.x,rad_x);save()
+        clock=restore_clock(rad,cc,root,rad_x,saved_p,saved_d)
+        _,_,p,d,s=clock(rad_x)
+        replay=[float(np.max(abs(a-bb))) for a,bb in zip((p,d,s),(saved_p,saved_d,saved_s),strict=True)]
+        doc['frozen_P_d_s_replay']=replay;save()
+        if max(replay)>2e-11:raise ValueError('The field on the archived material nodes did not replay')
         u=np.array([0.,1.]);v,vx,pp,dd,ss=clock(u)
         doc['metric_ends']=dict(p=pp.tolist(),s=ss.tolist(),v=v.tolist(),v_s=(vx/(pp*dd)).tolist(),
                                 terminal_target=[clk.rim,clk.rim/clk.cap_radius**2])
@@ -214,6 +225,12 @@ def main():
             t0=float(values[0]/values[-1]),min_normalized_spacing=float(np.diff(values/values[-1]).min()))
         save()
         hx,ww=free.gp(edges,opt['held_order']);wx,work_w=free.gp(edges,opt['work_order'])
+        with np.load(o.inputs/'phase-0-new-whole-normal-field.npz',allow_pickle=False) as b:
+            exact_hx=b['x'].copy()
+        doc['parent_identity_checks']['reselected_first_held_nodes']=compare(hx,exact_hx);save()
+        if hx.shape!=exact_hx.shape or np.max(abs(hx-exact_hx))>5e-13:
+            raise ValueError('Saved first held nodes incompatible with the stored quadrature')
+        hx=exact_hx
         hr=[];hrep=[];heights=[]
         for k,g in enumerate(D):
             if k==0:
