@@ -52,7 +52,7 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 [C²正则性已补](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：三镜唯一circle/四轴结论适用C²嵌入的C¹度量；Ω=0的真实等距相位由低正则Myers–Steenrod＋联络公式在强C²连续，非零Ω一般共形比较不自动C²。
 
-[转角质量比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：真速度±q/a−B𝒫(rs)，以U/V/logmass三个标量控制全角误差；尖梯度仅乘速度误差，反应指数不含它；镜对称primitive常数π/2，首Ftt非零舍入已纳入。新同6fd6强迫全域两层读待启动。
+[转角质量比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：真速度±q/a−B𝒫(rs)，以U/V/logmass三个标量控制全角误差；尖梯度仅乘速度误差，反应指数不含它；镜对称primitive常数π/2，首Ftt非零舍入已纳入。新源06f438b/cfg9931b98/wfb21bb93已启动同6fd6强迫3072×6/6144×12全域两层；失败后仍存余下全域系数，采样不冒充有向存在证。
 
 ## 分工
 
