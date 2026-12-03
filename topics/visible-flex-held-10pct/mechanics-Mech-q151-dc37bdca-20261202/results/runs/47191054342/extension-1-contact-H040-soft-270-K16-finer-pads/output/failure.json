@@ -1,0 +1,5 @@
+{
+  "error": "ValueError",
+  "message": "Pad quadrature or spring and shell derivatives differ at the signed parent",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_thin_soft_measured_fine_pad_4f20805d.py\", line 246, in main\n    try:return run(a)\n               ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_thin_soft_measured_fine_pad_4f20805d.py\", line 132, in run\n    check(matches(gc0,fine_grad['contact_gradient']) and matches(gd0,fine_grad['contact_travel_gradient'])\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_F15_30deg_fine_4f20805d.py\", line 28, in check\n    raise ValueError(message)\nValueError: Pad quadrature or spring and shell derivatives differ at the signed parent\n"
+}

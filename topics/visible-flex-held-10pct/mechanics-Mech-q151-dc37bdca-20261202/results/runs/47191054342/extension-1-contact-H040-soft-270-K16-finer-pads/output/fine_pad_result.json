@@ -1,0 +1,118 @@
+{
+  "schema": "q151-held-soft-finer-pad-at-fixed-K16-and-two-travels-v1",
+  "stage": "signed parent",
+  "producer_sha256": "a56db63bfc2c880e1da3c1c60935297c398dbde69f3e7e2c149e196a0e1fbe6f",
+  "parent": {
+    "run": "47180386168",
+    "case": "contact-H040-compliant-free-270-K12-to-K16",
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "receipt_path": "results/runs/47180386168/extension-1-contact-H040-compliant-free-270-K12-to-K16/run.json",
+    "receipt_sha256": "b1d8166d01b4100de8e2ea733b1d67bcf62f9bb5105637486330740f6572f038",
+    "artifact_id": 15764808791,
+    "zip_bytes": 9715101,
+    "zip_sha256": "da829d85d247a0d6112fca39aad67542747b204ee68cca569df3d25daa08df00",
+    "kind": "registered-radial-peak",
+    "index": 54,
+    "direction": "increasing",
+    "theta_deg": 270,
+    "h_mm": 0.4,
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "f8e66d89f0a1310120b10a7e10bf44a32e59cc50315cf43e40105e1dd575ec00",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "bd8908780d2e0ba6b57dfc5945b1e8a388ab2f7173921c094cb1066faa3afaba",
+    "endpoint": "completed/b45cbf3ac952052232c664d0fda7f4779ffebae3e5373d15ef15550589dd31cd.npz",
+    "endpoint_sha256": "b45cbf3ac952052232c664d0fda7f4779ffebae3e5373d15ef15550589dd31cd",
+    "producer_sha256": "aa3d680e7dbf869a0746ac0c9eee187e658a2cc5fc31d0f15e5ffb1d26d20a9a",
+    "x_sha256": "0acb898c633d643f62a77bf249d02f7adeff71cf313d3bed84c1f6c608f3dcc1",
+    "d_sha256": "adbbfa72a786cbe565dd794b59204348f6fce1ca7d21594033ad52d343737bea",
+    "registered_parent_x_sha256": "c607a547db1c4dc06c81145c2c33bd19693e2a1b0f292ad4c52f3bb898b984c9",
+    "registered_control": {
+      "K": 16,
+      "M": 8,
+      "theta_deg": 270,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "W_sha256": "d10cc50f8a98dc3c85534bef152a3e4284d4099b3ac0708fb2457355351cb05f",
+      "A_sha256": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50"
+    },
+    "declared_spectrum": {
+      "dimension": 827,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0007965073188426538,
+      "tolerance": 0.0002,
+      "projected_inf": 5.306575623365006e-09
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 256
+  },
+  "plan_sha256": "7d052fa6d0c01b2466f84cc20733588a4e6e5901624635a74afc7475195068d1",
+  "old_spectrum": {
+    "dimension": 827,
+    "classification": "resolved_positive",
+    "active_side_lowest": 0.0007965073188426538,
+    "tolerance": 0.0002,
+    "projected_inf": 5.306575623365006e-09
+  },
+  "old": {
+    "membrane_J": 0.0002102781250290077,
+    "bending_J": 0.03817773614177053,
+    "shell_J": 0.03838801426679954,
+    "min_area_ratio": 0.9998192430065096,
+    "quadrature_strain_extrema": {
+      "middle_min": -0.00022255305206888507,
+      "middle_max": 0.00022312721419477373,
+      "exterior_min": -0.0053723992137661054,
+      "exterior_max": 0.005472422513466949,
+      "interior_min": -0.005508322788300298,
+      "interior_max": 0.005263370328073676
+    },
+    "source_rule": "g5t512",
+    "x_sha256": "0acb898c633d643f62a77bf249d02f7adeff71cf313d3bed84c1f6c608f3dcc1",
+    "d_sha256": "adbbfa72a786cbe565dd794b59204348f6fce1ca7d21594033ad52d343737bea",
+    "total_potential_J": 0.04357804930947764,
+    "contact_J": 3.5515118995262545e-05,
+    "finger_J": 0.005154519923682842,
+    "drive_torque_Nm": 1.339650612663945e-15,
+    "upper_drive_torque_Nm": 1.339650612663945e-15,
+    "lower_drive_torque_Nm": 0.0,
+    "finger_N": [
+      2.2703567819976627,
+      2.270356781999771
+    ],
+    "finger_travel_mm": [
+      2.270356783345484,
+      2.270356783345479
+    ],
+    "finger_area_mm2": [
+      1.5068833670241168,
+      1.506883367024117
+    ],
+    "C_over_C0": -0.7507596171708849,
+    "projected_C_mm": -6.739780068965919,
+    "projected_S_mm": -2.0736884431826752e-14,
+    "amplitude_ratio": 0.7507596171708849,
+    "projected_inf": 5.30657585185892e-09,
+    "projected_l2": 8.674335693808965e-09,
+    "constraint_residual": 1.691355389077387e-15,
+    "operator_identity": "f58b81f245764d1882802bb3a2519c49dfa370308efb165f72934f6ada279b78",
+    "upper_pose_min_correlation": 0.9996098550252448,
+    "lower_yaw_correlation": 1.0000550701743025,
+    "proper_pose": true
+  },
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "timing_seconds": {},
+  "frame": {
+    "A": "8c5408997faafad6036038f4a9cce55cb32a64b809287b6156621d29575edd50",
+    "W": "d10cc50f8a98dc3c85534bef152a3e4284d4099b3ac0708fb2457355351cb05f",
+    "H0": "43710cee8825509d517a1d13ca5774f7bd8d61e243e756daf7dc83cef79377b8"
+  },
+  "complete_dimension": 827
+}
