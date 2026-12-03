@@ -1,0 +1,95 @@
+{
+  "schema": "q151-H060-actual-M9-to-M11-three-membrane-peaks-v1",
+  "G": 0.00002,
+  "relative": 0.02,
+  "rules": [
+    [
+      3,
+      128,
+      16
+    ],
+    [
+      5,
+      128,
+      32
+    ]
+  ],
+  "geometry": {
+    "L2": [
+      "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+      "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f"
+    ],
+    "L3": [
+      "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
+      "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851"
+    ],
+    "L4": [
+      "parameters/amplitude_H060_full90_actual_L3_to_L4_peak_bands_4f20805d.json",
+      "e0c26ade4582c7c09a6a7553a7a60a2d200959081daeec31eec5e551c8af84b0"
+    ]
+  },
+  "source": {
+    "producer": "47151843517/1/H060-three-actual-M7-anchors-to-M9-membrane-peak/15754570013/d7bf99b5067ca54452ca1b9b4e56e5738b34d3603e2bcdf6ad630559412b94fe",
+    "manifest_sha256": "22739661913960ddc493a722868c631f05e35fea1e2ff9d4a338100df6d13a78",
+    "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+    "script_sha256": "db67342806c4fb9ba447814e60bd74887d100481465b8dedc566607cc2661167",
+    "contract": "53edaf503f86972e7c611be61019c3f5a76b6100dcff773cbb99d6fe14e41e44",
+    "source_doc_sha256": "8a04b9d223a86b3b932c841c8a1f04e41ca2aa374f6d4a122ee1bcf596a103bf",
+    "summary_sha256": "ebc02c2c506607a0680599138abf042e8a19855a0db744c1850ff75071be6060",
+    "natural_metric_sha256": "f3861533dc4f962d4850230b509dc8b1dccf7a493eeb133a99318d3a6efb4247"
+  },
+  "cases": [
+    {
+      "name": "full90",
+      "level": "L4",
+      "degree": 90,
+      "target_mm": 8.977422205948898,
+      "field": {
+        "member": "points/full90/states/b3caf7d5915b1a0f38337696125e4ca20e1543cad5943041a5cb4b341e9b64b2.npz",
+        "x_sha256": "b3caf7d5915b1a0f38337696125e4ca20e1543cad5943041a5cb4b341e9b64b2",
+        "npz_sha256": "1719a2fc9a2a7ed5ff6c54ea3ae8df87b7533366fee7df6498be7f1bbf312971",
+        "iteration": 65
+      },
+      "contract": "53edaf503f86972e7c611be61019c3f5a76b6100dcff773cbb99d6fe14e41e44",
+      "result": "points/full90/result.json",
+      "result_sha256": "330a4b96dc415613d43d3272ea8f2f4f1f507114eb928764f70c3ac82f1dcc90",
+      "peaks": "points/full90/peaks.json",
+      "peaks_sha256": "fd758231e18861104abfd03a8942a99d0e6a0ecc04e0f0ed205f70ed0416e085"
+    },
+    {
+      "name": "well30",
+      "level": "L3",
+      "degree": 30,
+      "target_mm": null,
+      "field": {
+        "member": "points/well30/states/a85bdcd3fcf21c63afd69e32e3b5082dfc8c67b5795ca1d3a776f64f8c600d02.npz",
+        "x_sha256": "a85bdcd3fcf21c63afd69e32e3b5082dfc8c67b5795ca1d3a776f64f8c600d02",
+        "npz_sha256": "c0cfa0b8b91296599250989e5ec7903e1be883ca6acfabedcdfb07403380fda5",
+        "iteration": 34
+      },
+      "contract": "53edaf503f86972e7c611be61019c3f5a76b6100dcff773cbb99d6fe14e41e44",
+      "result": "points/well30/result.json",
+      "result_sha256": "e80920048e1e6fc7d3500afdda4b1e2640b67ae44033baac5cb6fdc0650d6b58",
+      "peaks": "points/well30/peaks.json",
+      "peaks_sha256": "b9264ab4cecc8371836770582dfd03582759508615a2053f402168e96be1c68f"
+    },
+    {
+      "name": "zero90",
+      "level": "L3",
+      "degree": 90,
+      "target_mm": 0,
+      "field": {
+        "member": "points/zero90/states/837d55a2afe624d2a1e010a80d700c02a3b5fc2c1e9a6562f389ee313cb91f2a.npz",
+        "x_sha256": "837d55a2afe624d2a1e010a80d700c02a3b5fc2c1e9a6562f389ee313cb91f2a",
+        "npz_sha256": "e163b358781eadc55a113a5b2eea5edae4770c02805be8d9004605af16231f22",
+        "iteration": 36
+      },
+      "contract": "53edaf503f86972e7c611be61019c3f5a76b6100dcff773cbb99d6fe14e41e44",
+      "result": "points/zero90/result.json",
+      "result_sha256": "6b530ab787e9441c0e17a2f55ab6a3f49df10636fd0e29b9682ee4a933bfec9a",
+      "peaks": "points/zero90/peaks.json",
+      "peaks_sha256": "72356e30b89f39d494ae738bd1cdacdbe806179718d4d008d1e6867a83622fca"
+    }
+  ],
+  "scope": "The three real M9 fields passed the full and retained source residuals, the measured energies, reactions and both physical surface maxima. Only their peak midsurface membrane strain failed the preceding M7/M9 angular-space test. Retain the complete M9 spaces and original material sections, add orders ten and eleven, and evaluate the new equilibria on both source rules with their full and retained residuals. Reuse the exact signed 6399-coordinate natural reference block and all parent observations. No deformation spectrum is claimed."
+}
