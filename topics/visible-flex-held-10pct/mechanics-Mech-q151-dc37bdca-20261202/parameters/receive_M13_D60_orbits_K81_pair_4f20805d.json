@@ -1,0 +1,34 @@
+{
+  "K81": {
+    "producer": "47180386168/1/escape-a90-original64-actual-h010-K65-to-K81/15782467046/c6e15b98f79e6ff17956c104665b14e9324b31e25e6d1d1be206ec55e0b71c92",
+    "source_commit": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "script_sha256": "494490eeaf8c7494a3e17f3451b9a6e47cdf06225a8bbda4762c371665192fdc",
+    "manifest_sha256": "917767829f9019a6582983103f03001fb48383994c8fdcd1ec7dcbaa8ed5b0db",
+    "members": {
+      "K81_natural_reference.json": "b06bf21c72296e9db814313385f602706f8ca745f76acb29f0faebdce066b64a",
+      "wall_results.json": "6213683f9ec9a278309fcb3a974b70d464155b4b3eba83eee3fd7c90596d6a90"
+    },
+    "filename": "fold_a90_K81_h010_actual_pair_received_4f20805d.json"
+  },
+  "D60": {
+    "producer": "47214967981/1/D150-60-actual-positive-i4-to23-odd-source-orbits/15781935449/f37bb77c3b83ee61dd8c4c05a463e38003a60b9a7c7eff67033944e698195eaa",
+    "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+    "script_sha256": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "manifest_sha256": "b782581808316d04a6274bc3ec8caec0573f5fa8091fb80cc34acbd936a72045",
+    "members": {
+      "angular_path_summary.json": "7a872ae704b858c6b4599d938c0fb4aeb3da6e9eedb8a6eef7d6d25d4a08a1fe",
+      "angular_path_fields.csv": "6503907fcbe3b595604769301fb2363102b869688058b7c1c1639615d2f7cb74"
+    },
+    "filename": "free_shell_D150_actual_a0_a30_a45_sixty_orbits_received_4f20805d.json"
+  },
+  "M13": {
+    "producer": "47214967981/1/H060-full90-actual-M13-G5-angular-128-to256/15780389484/814d722cce4ad148f433bc0891a27304e2600373c4141769eca508435e65ff79",
+    "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+    "script_sha256": "7e1842506d8bb3266641f331d8f38f90f62ecab5798c788b359cf10b72ce8a72",
+    "manifest_sha256": "d806577006dfbd46e859c7acc60bf8d16646d0884586b581aa4adb97dbce73fc",
+    "members": {
+      "angular_result.json": "6fa96d2435f4b8a550a70f449667a0df1e035aebb76617a86be0faca548ea54c"
+    },
+    "filename": "free_shell_H060_actual_full90_M13_source_orbit_received_4f20805d.json"
+  }
+}

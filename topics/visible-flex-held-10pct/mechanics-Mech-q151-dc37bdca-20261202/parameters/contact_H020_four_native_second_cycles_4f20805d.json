@@ -1,0 +1,104 @@
+{
+  "scope": "Four distinct measured H020 first-cycle terminal states seed their own native second loading/unloading histories. A numerically nearby join is registered and the actual sequence continues until an identical deterministic state, unresolved equilibrium, second return to zero, or signed time-budget partial. Assess repeatability of a second terminal state from measured fields and poses without requiring byte identity.",
+  "closure_file": "results/contact_16_native_endpoint_closure_received_4f20805d.json",
+  "closure_sha256": "48bdd26e1c92e649a2eca8b282bd73f3aea699e85763649da734f05d328eeaa8",
+  "source_16_matrix_sha256": "bb6697fd2ab6aa76ef5379bf3dcb1453768f533516380e9c4df962918d79db52",
+  "cases": {
+    "h020-compliant-free": {
+      "p": "results/contact_held_h020_compliant_free_physical_readback_4f20805d.json",
+      "r": {
+        "run": "47044728558",
+        "case": "resume-contact-h020-compliant-free-L2",
+        "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+        "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+        "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+        "artifact_id": 15699112427,
+        "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+        "zip_bytes": 1402318
+      },
+      "h": {
+        "cycle.json": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d",
+        "states.npz": "6bbc7bc4349f7ee90a3572d5e90a98ce6faa6046859716d98cbf2436e5e193ed",
+        "readback.json.gz": "25f6ff2e131e53ea678fca08d0d9269efd8ff1d92503706d2789c0d24fa27b55"
+      },
+      "id": "h020-compliant-free",
+      "fixture": [
+        0.2,
+        "compliant",
+        "free"
+      ]
+    },
+    "h020-compliant-sync": {
+      "p": "results/contact_held_h020_compliant_sync_physical_readback_4f20805d.json",
+      "r": {
+        "run": "47050351115",
+        "case": "resume-contact-h020-compliant-sync-L2-releases",
+        "source_sha": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+        "receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+        "receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+        "artifact_id": 15693880404,
+        "zip_sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d",
+        "zip_bytes": 1429460
+      },
+      "h": {
+        "cycle.json": "3b2a5dca7bce4cd80116035e58b0fe384f8170b4164aee9ce2c48426dae25937",
+        "states.npz": "bd3f22bba35392232b6483f37abd15d8a5962af665dbb5a259e3c6a5e5a4a396",
+        "readback.json.gz": "99954b5a9fcb439b356c341319b181df762dd25d90ee1d5c16cafd364e79ab4d"
+      },
+      "id": "h020-compliant-sync",
+      "fixture": [
+        0.2,
+        "compliant",
+        "sync"
+      ]
+    },
+    "h020-fixed-free": {
+      "p": "results/contact_h020_fixed_free_full_cycle_received_4f20805d.json",
+      "r": {
+        "run": "47024586442",
+        "case": "resume-contact-h020-fixed-free-L2",
+        "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+        "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+        "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+        "artifact_id": 15702469732,
+        "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+        "zip_bytes": 1362568
+      },
+      "h": {
+        "cycle.json": "314372c5d7df4c222f84b0dcbe76e27866f01b3a152cabf4b2e98546f0797e7c",
+        "states.npz": "76943eddc086f2ac9df20f2b067f4471129f454aecb3685eb0218c62815940e5",
+        "readback.json.gz": "f34c7c8a8ba6fe43d4411d21fc8dc89994f0d2f7d515b1c7c90d996c04c001e9"
+      },
+      "id": "h020-fixed-free",
+      "fixture": [
+        0.2,
+        "fixed",
+        "free"
+      ]
+    },
+    "h020-fixed-sync": {
+      "p": "results/contact_h020_fixed_sync_full_cycle_received_4f20805d.json",
+      "r": {
+        "run": "47098040898",
+        "case": "contact-h020-fixed-sync-from130-signed-ancestor",
+        "source_sha": "99cad8dae2df24408aae9ab5fab83855809a6964",
+        "receipt_path": "results/runs/47098040898/extension-1-contact-h020-fixed-sync-from130-signed-ancestor/run.json",
+        "receipt_sha256": "d0144c827b3d7d9e4944d92317831dc66003f6c9634bbcfc99d876de7d25e733",
+        "artifact_id": 15720130586,
+        "zip_sha256": "775631c84cc44beb0b3583851e3b28ea7db6ea2cb68d152afabef159ff977ab5",
+        "zip_bytes": 1430611
+      },
+      "h": {
+        "cycle.json": "6fb194289e0cf861b71882aa1d7751cec4190d413b470e8500f22a27d0ce464e",
+        "states.npz": "a8dc4f57d1f21ce82180b93fca8ff77d97cdc0d7c3ff4e35732b62f2cd61787b",
+        "readback.json.gz": "02e505b702d19181b20bc02e8418ba08fd7d0524442d56b519946c1e7a1b732c"
+      },
+      "id": "h020-fixed-sync",
+      "fixture": [
+        0.2,
+        "fixed",
+        "sync"
+      ]
+    }
+  }
+}

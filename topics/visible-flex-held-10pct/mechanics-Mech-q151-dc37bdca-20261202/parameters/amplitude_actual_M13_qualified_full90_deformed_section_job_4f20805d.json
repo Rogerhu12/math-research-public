@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H060-full90-actual-M13-complete-G5-256-and-G3-fixed-section",
+      "script": "amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.json",
+        "--plan-sha",
+        "3c602bb794b02b225b79d9a09b4bde591354f1088a4f6594fbc36102beeffe0a",
+        "--minutes",
+        "267"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+  "script": "contact_H020_actual_return_zero_K16_and_release_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+    "--plan-sha256",
+    "71e60cbd076d8126a8a4e5acdb633f6f86bf3dc47fcb86aa0c09f31ab4a9fafc",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

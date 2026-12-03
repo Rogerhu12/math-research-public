@@ -1,0 +1,179 @@
+{
+  "source": {
+    "producer": "47214967981/1/D150-60-actual-positive-i4-to23-odd-source-orbits/15781935449/f37bb77c3b83ee61dd8c4c05a463e38003a60b9a7c7eff67033944e698195eaa",
+    "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+    "script_sha256": "2666ee37c3b30864638c8e30438ca3b2047ed30152761d303d8cd10e910c9df9",
+    "manifest_sha256": "b782581808316d04a6274bc3ec8caec0573f5fa8091fb80cc34acbd936a72045",
+    "members": {
+      "angular_path_summary.json": "7a872ae704b858c6b4599d938c0fb4aeb3da6e9eedb8a6eef7d6d25d4a08a1fe",
+      "angular_path_fields.csv": "6503907fcbe3b595604769301fb2363102b869688058b7c1c1639615d2f7cb74"
+    },
+    "filename": "free_shell_D150_actual_a0_a30_a45_sixty_orbits_received_4f20805d.json"
+  },
+  "observation": {
+    "source_contract": "b82c85da83d0cacf6a9669c26bd6e5a86af10171f61b32436879de07910dc0d3",
+    "registered_cases": [
+      0,
+      30,
+      45
+    ],
+    "indices": [
+      4,
+      23
+    ],
+    "points": 60,
+    "combined_stationary": 60,
+    "metrics": {
+      "total_J": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 2.202372034908144e-12,
+        "exceptions": []
+      },
+      "membrane_J": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 2.2060724083832823e-12,
+        "exceptions": []
+      },
+      "bending_J": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 2.2019693787746806e-12,
+        "exceptions": []
+      },
+      "C_reaction_N": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 2.8104120803373358e-11,
+        "exceptions": []
+      },
+      "torque_Nm": {
+        "passing_2pct": 53,
+        "maximum_relative_to_abs_256": 1.0644697385164783,
+        "exceptions": [
+          {
+            "alpha_deg": 0,
+            "index": 4,
+            "x_sha256": "57034daa10d995766e67591201c83f8faaa8a42cd344c313fda7f2ec8c530bd3",
+            "original_128": -5.358480463700155e-17,
+            "combined_256": -1.6363549085153687e-16,
+            "absolute_difference": 1.1005068621453532e-16,
+            "relative_to_abs_256": 0.6725355584039043
+          },
+          {
+            "alpha_deg": 0,
+            "index": 5,
+            "x_sha256": "b7becd47ed20d6f699f5bbb4ec291e57f83bbe23c2eeb2c900e286234f30182e",
+            "original_128": -8.010429204717893e-17,
+            "combined_256": -2.1427760581342585e-16,
+            "absolute_difference": 1.3417331376624692e-16,
+            "relative_to_abs_256": 0.6261658247342622
+          },
+          {
+            "alpha_deg": 0,
+            "index": 6,
+            "x_sha256": "836e3a3c53234062519bcd120021ff1e0509923fdf790c19edca864fb1ba892b",
+            "original_128": -1.3316868585085072e-16,
+            "combined_256": -4.105688432254687e-16,
+            "absolute_difference": 2.7740015737461796e-16,
+            "relative_to_abs_256": 0.6756483399844357
+          },
+          {
+            "alpha_deg": 0,
+            "index": 7,
+            "x_sha256": "bdaced6147ac74b90c6630d28222b14b421f99d84bc664c344659630525d9b6c",
+            "original_128": 2.2081783302030164e-17,
+            "combined_256": -3.4251392684625445e-16,
+            "absolute_difference": 3.6459571014828463e-16,
+            "relative_to_abs_256": 1.0644697385164783
+          },
+          {
+            "alpha_deg": 0,
+            "index": 8,
+            "x_sha256": "09527551d50831972f9ad5c8f16ddaabb52d376a901ac4b7dc24ac1df8bc4bd4",
+            "original_128": -1.8664360028538062e-17,
+            "combined_256": -3.8788742992287105e-16,
+            "absolute_difference": 3.6922306989433297e-16,
+            "relative_to_abs_256": 0.9518820188830317
+          },
+          {
+            "alpha_deg": 0,
+            "index": 9,
+            "x_sha256": "ac74461865c783b27da8e788fe091ce966d843e67e9292eb4d1590faecd78999",
+            "original_128": -8.634538427820036e-17,
+            "combined_256": -4.475812288713561e-16,
+            "absolute_difference": 3.6123584459315577e-16,
+            "relative_to_abs_256": 0.8070844380674022
+          },
+          {
+            "alpha_deg": 0,
+            "index": 10,
+            "x_sha256": "157b2a87304b36b3c433389e64e269e768c80fbb415db8fec5f904e69fe63f4e",
+            "original_128": 1.959586431868523e-15,
+            "combined_256": 1.6080680427441237e-15,
+            "absolute_difference": 3.5151838912439924e-16,
+            "relative_to_abs_256": 0.2185967134354233
+          }
+        ]
+      },
+      "C_mm": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 0.0,
+        "exceptions": []
+      },
+      "quadrature_mid_abs": {
+        "passing_2pct": 57,
+        "maximum_relative_to_abs_256": 0.03081520178587386,
+        "exceptions": [
+          {
+            "alpha_deg": 0,
+            "index": 4,
+            "x_sha256": "57034daa10d995766e67591201c83f8faaa8a42cd344c313fda7f2ec8c530bd3",
+            "original_128": 0.0002881055512972271,
+            "combined_256": 0.0002961813659019282,
+            "absolute_difference": 8.075814604701097e-06,
+            "relative_to_abs_256": 0.027266450676627533
+          },
+          {
+            "alpha_deg": 0,
+            "index": 5,
+            "x_sha256": "b7becd47ed20d6f699f5bbb4ec291e57f83bbe23c2eeb2c900e286234f30182e",
+            "original_128": 0.0003317337167828235,
+            "combined_256": 0.000342281180425131,
+            "absolute_difference": 1.0547463642307509e-05,
+            "relative_to_abs_256": 0.03081520178587386
+          },
+          {
+            "alpha_deg": 0,
+            "index": 6,
+            "x_sha256": "836e3a3c53234062519bcd120021ff1e0509923fdf790c19edca864fb1ba892b",
+            "original_128": 0.0003733244949475533,
+            "combined_256": 0.00038222377485775186,
+            "absolute_difference": 8.899279910198573e-06,
+            "relative_to_abs_256": 0.02328290518691707
+          }
+        ]
+      },
+      "quadrature_exterior_abs": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 0.007161389272390446,
+        "exceptions": []
+      },
+      "quadrature_interior_abs": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 0.004549770448966098,
+        "exceptions": []
+      },
+      "maximum_surface_abs": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 0.007161389272390446,
+        "exceptions": []
+      },
+      "B_registered_rms_mm": {
+        "passing_2pct": 60,
+        "maximum_relative_to_abs_256": 4.10179838470157e-14,
+        "exceptions": []
+      }
+    },
+    "fields_csv_sha256": "6503907fcbe3b595604769301fb2363102b869688058b7c1c1639615d2f7cb74",
+    "new_equilibria": 0,
+    "radial_displacement_space_tested": false
+  }
+}

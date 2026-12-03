@@ -1,0 +1,27 @@
+{
+  "run_id": "47214967981",
+  "attempt": 1,
+  "job_id": 144642050290,
+  "case": "H150-8-resolved-positive-i1-i2-odd-source-orbits",
+  "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+  "old_entry_sha256": "ce3877de487287ad0f17a2b06b4c5b72f4f0fb8ac9505c425750b6af1198cca8",
+  "old_plan_sha256": "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
+  "run_manifest_sha256": "35127abc0091ca9fe61ec20fb6c5d47cfd88d647586638c93f358e1022bc20aa",
+  "workflow_log": {
+    "bytes": 60360,
+    "sha256": "c9c7f0474861cd6f13481c163980926af81d516241bb1dd0a71d56ef2a198026",
+    "error_time": "2026-12-03T22:40:20.4875513Z",
+    "exception": "TypeError: bound() got multiple values for argument 'original'"
+  },
+  "code_location": "amplitude_previously_unread_path_angles_4f20805d.py:43",
+  "actual_failure_phase": "binding the private runner before entering the numerical main function",
+  "artifact_output_count": 0,
+  "new_equilibria": 0,
+  "new_odd_orbit_integrations": 0,
+  "corrected_entry": {
+    "path": "scripts/amplitude_eight_unmeasured_orbits_fixed_binding_4f20805d.py",
+    "sha256": "0a3d0681f39d26b2661d4d7602f25bf3ccdb856a742f27a81077fae89f169319",
+    "repaired_scope": "Existing 40-field inventory, 32 previously measured, eight previously unmeasured fields",
+    "physical_input_plan_unchanged": true
+  }
+}

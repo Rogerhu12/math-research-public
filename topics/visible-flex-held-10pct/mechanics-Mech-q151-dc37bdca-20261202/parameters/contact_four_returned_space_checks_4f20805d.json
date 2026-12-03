@@ -1,0 +1,99 @@
+{
+  "records": [
+    {
+      "run": 47213375578,
+      "job": 144636412252,
+      "case": "contact-H060-fixed-free-80-K24-M24-to-M28",
+      "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+      "artifact_id": 15782136398,
+      "zip_bytes": 206056958,
+      "zip_sha256": "f076ca7fef406d695929384cfdc9d381041bc844fd859188468bad127a650c6a",
+      "run_sha256": "1b05d9a033ff966df7f71aebcbcc8cb52994eeddbc94243d70b750be3fd9b72f",
+      "index": 16,
+      "direction": "increasing",
+      "grid": [
+        96,
+        512
+      ],
+      "contact": [
+        96,
+        3072,
+        256.0
+      ],
+      "finger_coordinates": 0,
+      "output": "contact_H060_fixed_80_K24_M28_matched_physical_received_4f20805d.json"
+    },
+    {
+      "run": 47214967981,
+      "job": 144642050219,
+      "case": "contact-H080-fixed-sync-return310-K12-to-K16",
+      "source_sha": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+      "artifact_id": 15780313484,
+      "zip_bytes": 9666482,
+      "zip_sha256": "313e8c570138538c9e490ffffd6690f1ba6328056ac63b16a2902052b3d1e304",
+      "run_sha256": "50eb2f763013430b597589d6eb9512cac41478e330caaac4873410b9b9a3002b",
+      "index": 82,
+      "direction": "decreasing",
+      "grid": [
+        96,
+        512
+      ],
+      "contact": [
+        48,
+        1536,
+        128.0
+      ],
+      "finger_coordinates": 0,
+      "output": "contact_H080_fixed_sync_return310_K16_matched_physical_received_4f20805d.json",
+      "spectral_member": "current_fixed_spectrum.json"
+    },
+    {
+      "run": 47214967981,
+      "job": 144642050126,
+      "case": "contact-H040-soft-270-K16-to-K20-on-fine-pads",
+      "source_sha": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+      "artifact_id": 15780487185,
+      "zip_bytes": 14233177,
+      "zip_sha256": "262d5d4611c3d4a4605e654f902e219f14b472dc71bc5b53a02cdf376e508e18",
+      "run_sha256": "7d5c2ac2f71990de29a1c4f9655c655cd8e7b6554fb4b29d381f05b5884a8626",
+      "index": 54,
+      "direction": "increasing",
+      "grid": [
+        48,
+        512
+      ],
+      "contact": [
+        96,
+        3072,
+        128.0
+      ],
+      "finger_coordinates": 2,
+      "output": "contact_H040_soft_270_fine_pad_K20_matched_physical_received_4f20805d.json",
+      "spectral_member": "current_soft_spectrum.json"
+    },
+    {
+      "run": 47213375578,
+      "job": 144636412314,
+      "case": "contact-H040-fixed-free-75-K20-to-K24",
+      "source_sha": "7c4c1360fe5800b57f072cd615f4410c2ccdc658",
+      "artifact_id": 15780822120,
+      "zip_bytes": 19709296,
+      "zip_sha256": "eee9b1021ed6b2b8d734a790ea4cecda9f4cf0fe9a1f306f2901d800e2cce8f4",
+      "run_sha256": "7b29590edbbdcc38a8ddf690100801c368274b719a95269ef74234b83219460a",
+      "index": 15,
+      "direction": "increasing",
+      "grid": [
+        48,
+        512
+      ],
+      "contact": [
+        48,
+        1536,
+        128.0
+      ],
+      "finger_coordinates": 0,
+      "output": "contact_H040_fixed_75_K24_matched_physical_received_4f20805d.json",
+      "spectral_member": "current_fixed_spectrum.json"
+    }
+  ]
+}

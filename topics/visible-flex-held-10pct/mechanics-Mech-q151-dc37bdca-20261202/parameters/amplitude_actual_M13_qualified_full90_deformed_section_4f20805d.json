@@ -1,0 +1,33 @@
+{
+  "actual_angular_plan": [
+    "parameters/amplitude_H060_full90_M13_actual_source_angular_4f20805d.json",
+    "6bd73d40106662933d8537279b132201c595b59e3e8d0d28465f593abf415429"
+  ],
+  "sources": {
+    "scripts/amplitude_active_meridian_deformed_tangent_4f20805d.py": "dcc4d5be9d1cefc3f9afa5f72fe136279ab4ea076bdf8f5b900184d36c422568",
+    "scripts/amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.py": "faf648180edebfc0624580575ed3ffa0be3735241d86933ea71e394841828a81",
+    "scripts/amplitude_actual_M11_low_anchor_angular_inputs_4f20805d.py": "96b84a3a6b51a855d0f2de0118071493cb287fb9f90290ca3bd933663d765471",
+    "scripts/amplitude_actual_M11_low_source_angular_union_4f20805d.py": "543164f8709228b4e050336d85b455d4134b64463a1a7a255c2d5b68a7c45bbe",
+    "scripts/amplitude_actual_H060_full90_M11_to_M13_4f20805d.py": "c6d7d13c87b8e40df196a875ab3a03ced2dc1f961f9af5aa5bdb09f500e0eb33",
+    "scripts/amplitude_actual_full90_angular_M13_inputs_4f20805d.py": "e19e04361665731b5eb56766afb97efe5d45aa1bd0b0fc0048a657b1cf5ade79",
+    "scripts/amplitude_fixed_angular_source_corrector_4f20805d.py": "23105dd15a2299cc0c45e1f6af1872dadc895f1fbd5d553fc11c4fa977bb3877",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_actual_M11_qualified_deformed_sections_4f20805d.py": "990d43455880b176c8201185b0f346d64093d5dfeb6d503353ae4a32d5d47d0d",
+    "scripts/amplitude_full90_actual_M13_source_angular_4f20805d.py": "7e1842506d8bb3266641f331d8f38f90f62ecab5798c788b359cf10b72ce8a72"
+  },
+  "qualified_angular": {
+    "producer": "47214967981/1/H060-full90-actual-M13-G5-angular-128-to256/15780389484/814d722cce4ad148f433bc0891a27304e2600373c4141769eca508435e65ff79",
+    "source_commit": "c6289c6d7242979f34085e3ef1c8398ae184ae24",
+    "manifest_sha256": "d806577006dfbd46e859c7acc60bf8d16646d0884586b581aa4adb97dbce73fc",
+    "contract": "603a42203e359eac2cb7edecf54af098e50f9030c2b18c62f87f05dad02fbbb8",
+    "members": {
+      "angular_result.json": "6fa96d2435f4b8a550a70f449667a0df1e035aebb76617a86be0faca548ea54c",
+      "same_field.npz": "75334a3ce0cd4d1a288a2ed9ece23304f8012e36a77ae20a876e631e50ffaaea"
+    }
+  }
+}

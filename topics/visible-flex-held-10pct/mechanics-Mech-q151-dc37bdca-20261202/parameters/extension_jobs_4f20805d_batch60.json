@@ -1,0 +1,126 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Measured H150 h0.2 held second cycles and two releases after the actual returned zero, the complete M13 full-amplitude section after angular qualification, common h0.005 true escape barrier at K81, and only the previously unread H eight and D forty odd angular fields.",
+  "source_parameters": [
+    "parameters/contact_H020_four_native_second_cycles_4f20805d.json",
+    "parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+    "parameters/amplitude_D150_actual_a60_a90_forty_half_angles_4f20805d.json",
+    "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+    "parameters/amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.json",
+    "parameters/fold_actual_a90_common_h005_K65_to_K81_existing_reference_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-H020-four-actual-return-zero-second-cycle-branches",
+      "script": "contact_H020_actual_second_cycle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_four_native_second_cycles_4f20805d.json",
+        "--plan-sha256",
+        "eec61512e5f6525d4a094a58b4d8a9e136a89def9378ad267451227677a0418a",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+      "script": "contact_H020_actual_return_zero_K16_and_release_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+        "--plan-sha256",
+        "71e60cbd076d8126a8a4e5acdb633f6f86bf3dc47fcb86aa0c09f31ab4a9fafc",
+        "--minutes",
+        "270",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4"
+      ]
+    },
+    {
+      "name": "D150-forty-actual-a60-a90-i4-to23-odd-source-orbits",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_a60_a90_forty_half_angles_4f20805d.json",
+        "--plan-sha",
+        "00d7f8b38dda9ec0152ca77e18e0de8732f851f7b139ea2182a46d78d09bab05",
+        "--minutes",
+        "263"
+      ]
+    },
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+        "--plan-sha",
+        "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
+        "--minutes",
+        "263"
+      ],
+      "name": "H150-eight-actual-positive-i1-i2-odd-source-corrected-loader",
+      "script": "amplitude_eight_unmeasured_orbits_fixed_binding_4f20805d.py"
+    },
+    {
+      "name": "H060-full90-actual-M13-complete-G5-256-and-G3-fixed-section",
+      "script": "amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.json",
+        "--plan-sha",
+        "3c602bb794b02b225b79d9a09b4bde591354f1088a4f6594fbc36102beeffe0a",
+        "--minutes",
+        "267"
+      ]
+    },
+    {
+      "name": "escape-a90-original64-h005-actual-K65-to-K81-stored-reference",
+      "script": "fold_actual_h005_K65_to_K81_existing_reference_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_a90_common_h005_K65_to_K81_existing_reference_4f20805d.json",
+        "--request-sha",
+        "3d66b1851e3cd9f80a15ac61ca96cbfa360a9cc18989dd2c9813902881a3f4c6",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
