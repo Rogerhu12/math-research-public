@@ -254,3 +254,184 @@ def validate_loaded(contact,x,theta,d,penalty,W,H,g,active,assembly,step,*,
                     all(row['half_step_consistent'] for row in details)),
                 all_probed_active_sets_unchanged=all(row['active_set_unchanged_at_both_steps'] for row in details),
                 calibration_seconds=time.monotonic()-start)
+
+def full_loaded_spectrum(shell_allowed,shell_gradient,contact,x,theta,d,penalty,W,step,gtol,proper,
+                         *,spring_stiffness=None,guard=None):
+    """Combine the current complete shell tangent in W with loaded contact and optional finger springs."""
+    if shell_allowed.shape!=(W.shape[1],W.shape[1]):
+        raise ValueError('Full shell tangent must be expressed in all constrained shell directions')
+    local_model_check=single_band_calibration()
+    H,contact_g,active,assembled=assemble_loaded(contact,x,theta,d,penalty,W,
+                          spring_stiffness=spring_stiffness,guard=guard)
+    total=H.copy()
+    n=W.shape[1]
+    total[:n,:n]+=shell_allowed
+    symmetric=(total+total.T)/2
+    eigen,vec=np.linalg.eigh(symmetric)
+    v=vec[:,0]
+    checked=validate_loaded(contact,x,theta,d,penalty,W,H,contact_g,active,assembled,step,
+              spring_stiffness=spring_stiffness,directions=[('lowest_total_mode',v)],guard=guard)
+    def actual(xv,dv):
+        if guard:
+            guard()
+        _,g,_=native_gradient(contact,xv,theta,dv,penalty,W,spring_stiffness)
+        g[:n]+=W.T@shell_gradient(xv)
+        return g
+    g0=actual(x,d)
+    projected_inf=float(np.max(abs(g0)))
+    dx=W@v[:n]
+    dd=v[n:] if spring_stiffness is not None else np.zeros(2)
+    fd=[]
+    for h in (step,step/2):
+        fwd=(actual(x+h*dx,d+h*dd)-g0)/h
+        back=(g0-actual(x-h*dx,d-h*dd))/h
+        centered=(fwd+back)/2
+        fd.append(dict(step=h,central_error_l2=float(np.linalg.norm(centered-eigen[0]*v)),
+                       forward_error_l2=float(np.linalg.norm(fwd-eigen[0]*v)),
+                       backward_error_l2=float(np.linalg.norm(back-eigen[0]*v)),
+                       centered_rayleigh=float(v@centered)))
+    skew=float(np.linalg.norm(total-total.T,2)/2)
+    residual=float(np.linalg.norm(total@v-eigen[0]*v))
+    edge=assembled['boundary_switch_operator_scale']
+    cut=max(2.e-4,5*skew,5*residual,5*max(item['central_error_l2'] for item in fd),edge)
+    if not proper or projected_inf>gtol:
+        classification='inconclusive_nonstationary_or_improper'
+    elif not checked['all_probed_HVPs_consistent']:
+        classification='inconclusive_contact_tangent_calibration'
+    elif not checked['all_probed_active_sets_unchanged']:
+        classification='inconclusive_active_set_switch_at_probe'
+    elif eigen[0]<-cut:
+        classification='resolved_negative'
+    elif eigen[0]>cut:
+        classification='resolved_positive'
+    else:
+        classification='unresolved'
+    return dict(method='analytic offset-surface loaded-state Hessian; current active side at unilateral boundaries',
+                dimension=len(eigen),sorted_eigenvalues=eigen.tolist(),projected_inf=projected_inf,proper_pose=bool(proper),
+                tolerance=cut,classification=classification,active_side_lowest=float(eigen[0]),half_skew_norm=skew,
+                lowest_unsymmetrized_eigen_residual=residual,weakest_original_full_gradient=fd,
+                original_single_band_calibration=local_model_check,contact_assembly=assembled,original_contact_gradient_validation=checked,
+                scope='Direct full matrix at this finite model. Finite-difference probes test selected directions only.')
+
+def single_band_calibration():
+    """Check every analytic column against the unchanged producer Band on two signed, rotated elements."""
+    from types import SimpleNamespace
+    from contact_waist_4f20805d import Band,Contact
+    results=[]
+    for sign,angle,finger in ((-1,.37,0),(1,-.81,1)):
+        ref=np.zeros((6,1,1,3))
+        ref[:3,0,0]=[[.52,-1.37,2.41],[.67,2.1,-.95],[-1.7,.44,2.2]]
+        extra=[]
+        for i in range(6):
+            v=np.zeros_like(ref)
+            v[1+i//3,0,0,i%3]=1.
+            extra.append(v)
+        field=SimpleNamespace(size=9,basis=SimpleNamespace(shape=(1,1,3),size=3,
+            B=[np.ones((1,1,1)),np.zeros((1,1,1))],H=[np.ones((1,1)),np.zeros((1,1))],extra=extra),
+            grid=SimpleNamespace(y0=ref,q=np.array([.21]),u=np.array([.39]),side=np.array([1]),dq=np.array([-1])))
+        band=Band(field,sign,np.array([[.078]]))
+        cp=Contact.__new__(Contact)
+        cp.bands=[band];cp.shell=SimpleNamespace(h=.6);cp.radius=10.
+        cp.rest_centers=np.full((2,3),50.)
+        cp.rest_centers[finger]=[2.19,2.13,-2.04]
+        x=np.array([.06,-.04,.09,.14,-.22,.11,-.08,.19,.12])
+        d=np.array([.17,.13])
+        W=np.linalg.qr(np.random.default_rng(151).normal(size=(9,9)))[0]
+        H,g,active,info=assemble_loaded(cp,x,angle,d,8.,W,spring_stiffness=.73)
+        expected=[0,0];expected[finger]=1
+        checked=validate_loaded(cp,x,angle,d,8.,W,H,g,active,info,2.e-5,spring_stiffness=.73,
+                                directions=[('coordinate_'+str(j),v) for j,v in enumerate(np.eye(11))])
+        # One node is active, so embedding into the physical tangent is tested
+        # across the full nine local jets and both independent spring coordinates.
+        passed=(checked['original_active_counts']==expected and checked['all_probed_HVPs_consistent']
+                  and checked['all_probed_active_sets_unchanged'] and info['full_unsymmetrized_skew_norm']<1.e-10)
+        results.append(dict(exterior_sign=sign,angle_rad=angle,finger=finger,passed=bool(passed),
+            original_active_counts=checked['original_active_counts'],gradient_l2_error=checked['original_gradient_l2_difference'],
+            energy_abs_error=checked['original_potential_abs_difference_Nmm'],skew=info['full_unsymmetrized_skew_norm'],
+            max_column_halfstep_error=max(v['tests'][1]['centered_error_l2'] for v in checked['probes'])))
+    # A node exactly at first touch contributes zero to the open active-side
+    # matrix; along its closing displacement the one-sided tangent has finite stiffness.
+    ref[:3,0,0]=[[0,0,0],[1,0,0],[0,1,0]]
+    cp.shell.h=.6;cp.rest_centers=np.array([[0.,10.,.3],[50.,50.,50.]])
+    cp.bands=[Band(field,1.,np.array([[.078]]))]
+    H,_,active,info=assemble_loaded(cp,np.zeros(9),0.,np.zeros(2),8.,np.eye(9))
+    close=1.e-5
+    direction=np.zeros(9);direction[1]=1.
+    _,positive,_=native_gradient(cp,close*direction,0.,np.zeros(2),8.,np.eye(9),None)
+    _,negative,_=native_gradient(cp,-close*direction,0.,np.zeros(2),8.,np.eye(9),None)
+    exact=8.*.078
+    passed=(not active and np.max(abs(H))==0. and info['nodes_within_contact_boundary_band']==1 and
+            info['boundary_switch_operator_scale']>=exact*(1-1.e-10) and
+            abs(positive[1]/close-exact)<1.e-7 and abs(negative[1]/close)<1.e-12)
+    results.append(dict(exact_touch=True,passed=bool(passed),active_side_stiffness=float(H[1,1]),
+                        closing_stiffness=float(positive[1]/close),opening_stiffness=float(-negative[1]/close),
+                        boundary_switch_operator_scale=info['boundary_switch_operator_scale']))
+    if not all(row['passed'] for row in results):
+        raise ValueError('Single-band loaded contact calibration failed: '+repr(results))
+    return results
+
+def native_shell_allowed(shell,x,W,*,tile_rings=4,guard=None):
+    """Exact native Koiter tangent for the original Cartesian/harmonic FreeShell and all its enrichment fields."""
+    from copy import copy
+    from types import SimpleNamespace
+    from q151_ritz import Basis
+    from koiter_block_tangent_kernel_4f20805d import cartesian_tangent
+    if not isinstance(shell.basis,Basis) or tile_rings<1 or W.shape[0]!=shell.size:
+        raise ValueError('Use the stream-rule tangent for compact Fourier bases; native path expects the original Basis')
+    start=time.monotonic()
+    raw=np.zeros((shell.size,shell.size))
+    direction=np.random.default_rng(151022).standard_normal(W.shape[1]);direction/=np.linalg.norm(direction)
+    witness=W@direction
+    direct=np.zeros(W.shape[1]);worst=0.
+    for first in range(0,len(shell.grid.q),tile_rings):
+        if guard:
+            guard()
+        chosen=slice(first,first+tile_rings)
+        part=copy(shell)
+        part.grid=SimpleNamespace(y0=shell.grid.y0[:,chosen],q=shell.grid.q[chosen],u=shell.grid.u)
+        b=Basis.__new__(Basis)
+        b.shape,b.size=shell.basis.shape,shell.basis.size
+        b.B=[m[chosen] for m in shell.basis.B]
+        b.H=shell.basis.H
+        b.extra=[field[:,chosen] for field in shell.basis.extra]
+        part.basis=b
+        part.s=copy(shell.s)
+        part.s.basis=b
+        for name in ('a','b','ai'):
+            setattr(part.s,name,[v[chosen] for v in getattr(shell.s,name)])
+        part.s.detai=shell.s.detai[chosen]
+        part.s.weights=shell.s.weights[chosen]
+        matrix=cartesian_tangent(part,x)
+        action=part.hessian_action(x)(witness)
+        delta=np.linalg.norm(matrix@witness-action)
+        error=float(delta/max(np.linalg.norm(action),1.e-30))
+        if not np.isfinite(error) or (error>2.e-8 and delta>1.e-10):
+            raise ValueError('Native shell tangent block fails its independent analytic HVP')
+        worst=max(worst,error)
+        raw+=matrix
+        direct+=W.T@action
+    H=W.T@raw@W
+    delta=np.linalg.norm(H@direction-direct)
+    check=float(delta/max(np.linalg.norm(direct),1.e-30))
+    if not np.isfinite(check) or (check>2.e-8 and delta>1.e-10):
+        raise ValueError('Complete native allowed shell tangent fails its independent HVP')
+    return H,dict(native_radial_rings=len(shell.grid.q),tile_rings=tile_rings,max_block_HVP_relative=worst,
+                  summed_allowed_HVP_relative=check,seconds=time.monotonic()-start)
+
+
+def original_loaded_spectrum(ex,x,theta,d,*,tile_rings=4,guard=None):
+    """Native free/sync and fixed/compliant controls of a genuine original loaded state."""
+    p=ex.args
+    if p.gap not in ('fixed','compliant') or p.end not in ('free','sync'):
+        raise ValueError('Unsupported loaded controls')
+    if p.gap=='fixed' and np.any(d!=0):
+        raise ValueError('Fixed finger travels must be zero')
+    A=ex.constraint_rows
+    pose=float(max(abs((A/np.linalg.norm(A,axis=1)[:,None])@x)))
+    proper=pose<1.e-7 and ex.pose_branch(x,p.end=='sync')['proper_pose']
+    H,check=native_shell_allowed(ex.shell,x,ex.W,tile_rings=tile_rings,guard=guard)
+    report=full_loaded_spectrum(H,lambda z:ex.shell.energy_gradient(z)[1],ex.contact,x,theta,d,p.penalty,
+        ex.W,p.hessian_step,p.gtol,proper,spring_stiffness=p.finger_stiffness if p.gap=='compliant' else None,guard=guard)
+    report.update(native_material_check=check,normalized_fixture_residual=pose,
+                  model_controls=dict(h_mm=p.h,gap=p.gap,end=p.end,theta_rad=theta,kp_N_mm3=p.penalty))
+    return report

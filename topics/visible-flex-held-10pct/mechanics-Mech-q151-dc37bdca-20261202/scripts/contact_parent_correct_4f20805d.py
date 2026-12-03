@@ -32,7 +32,7 @@ SOURCE='61d215769cadac16357d101d06b05bf7d8a561ed'
 SCRIPTS=('contact_parent_correct_4f20805d.py','contact_parent_stream_rule_4f20805d.py',
          'contact_compact_backend_4f20805d.py','contact_compact_mapped_4f20805d.py',
          'contact_compact_backend_check_4f20805d.py','koiter_block_tangent_kernel_4f20805d.py',
-         'amplitude_radial_equilibrium_4f20805d.py','contact_readback_4f20805d.py',
+         'amplitude_radial_equilibrium_4f20805d.py','contact_readback_4f20805d.py','contact_loaded_tangent_4f20805d.py',
          'contact_dense_space_correction_4f20805d.py','contact_dense_seed_residual_4f20805d.py')
 
 
@@ -174,9 +174,16 @@ def expressed_field(x,rho,old_modes_sha,sp,en):
     return np.r_[x[:201],weights]
 
 
-def spectrum(shell,contact,ex,x,d,p,row,guard):
+def spectrum(shell,contact,ex,x,d,p,row,guard,analytic_contact=False):
     W=ex.W
     hs,probe=shell.tangent(x,W)
+    if analytic_contact:
+        from contact_loaded_tangent_4f20805d import full_loaded_spectrum
+        result=full_loaded_spectrum(hs,lambda z:shell.energy_gradient(z)[1],contact,x,np.deg2rad(30.),d,
+                                    p.penalty,W,p.hessian_step,p.gtol,
+                                    row['proper_pose'] and row['normalized_constraint_residual']<1.e-7,guard=guard)
+        result['max_shell_native_HVP_relative']=probe
+        return result
     values=[]
     eye=np.eye(W.shape[1]);th=np.deg2rad(30.)
     for step in (p.hessian_step,p.hessian_step/2):
@@ -467,7 +474,7 @@ def run(a):
                 entry['corrected_uniform_hotspot_readback']=dict(rule=audit[0],fields=audit[1][0])
                 model.save(a.out/'result.json',result)
             if a.spectrum and valid:
-                entry['full_constrained_spectrum']=spectrum(shell,cp,ex,zbest,d,p,state,guard)
+                entry['full_constrained_spectrum']=spectrum(shell,cp,ex,zbest,d,p,state,guard,a.analytic_contact_tangent)
         finally:
             entry=result['rules'].setdefault(rid,{})
             entry.update(full_rule_evaluations=shell.calls,full_rule_evaluation_seconds=shell.total_seconds,
@@ -492,6 +499,7 @@ def main():
     p.add_argument('--backend-receipt',type=Path);p.add_argument('--backend-sha')
     p.add_argument('--select',help='Comma-separated rule IDs, in actual evaluation order; defaults to the three independent uniform axes')
     p.add_argument('--correct-rule');p.add_argument('--spectrum',action='store_true')
+    p.add_argument('--analytic-contact-tangent',action='store_true',help='Assemble and calibrate the loaded unilateral contact tangent on this actual field')
     axis=p.add_mutually_exclusive_group()
     axis.add_argument('--bulk-angular',type=int,choices=(256,512))
     axis.add_argument('--waist-radial',type=int)
@@ -502,7 +510,7 @@ def main():
     a=p.parse_args()
     if (bool(a.from_state or a.continuation_artifact_id)!=bool(a.from_sha) or
         bool(a.continuation_artifact_id)!=bool(a.continuation_zip_sha) or bool(a.backend_receipt)!=bool(a.backend_sha) or
-        a.spectrum and not a.correct_rule):
+        a.spectrum and not a.correct_rule or a.analytic_contact_tangent and not a.spectrum):
         p.error('A continuation or software receipt requires its matching SHA; a spectrum requires an actual correction rule')
     if not np.isfinite([a.minutes,a.kernel_cache_mib]).all() or a.minutes<=0 or a.kernel_cache_mib<0 or a.tile_rings<1:
         p.error('Invalid time or cache budget')

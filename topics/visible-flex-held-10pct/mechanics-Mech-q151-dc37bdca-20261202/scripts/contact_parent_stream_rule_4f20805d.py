@@ -18,7 +18,8 @@ from q151_ritz import Basis,forms,L,R
 
 class StreamedShell:
     def __init__(self,old,sp,en,rule,angular,radial,cap,order,folder,cache_mib=0,tile_rings=2,guard=None):
-        if angular<256 or angular%old.grid.nt or min(order,tile_rings)<1 or cache_mib<0:
+        if (angular<old.grid.nt or angular%old.grid.nt or (en is not None and angular<256) or
+                min(order,tile_rings)<1 or cache_mib<0):
             raise ValueError('Invalid independent angular lattice, tile size or cache budget')
         self.old,self.sp,self.en=old,sp,en
         self.size=old.size+(0 if en is None else en.r)
