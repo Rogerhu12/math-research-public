@@ -112,6 +112,11 @@ def joined(models,c,cfg,out=None):
             e=old.dot(T,T);f=old.dot(T,U);g=old.dot(U,U)
             Btu=old.dot(normal,TU);Buu=old.dot(normal,UU)
             col=np.sqrt((g*Btu**2-2*f*Btu*Buu+e*Buu**2)/(g*y['area']**2))
+            item['actual_prior_peak_station_shapes']=[]
+            for t0 in cfg['old_peak_stations']:
+                for ir in np.flatnonzero(abs(m.t-t0)<1e-11):
+                    item['actual_prior_peak_station_shapes'].append(dict(t=m.t[ir],max_k=y['k'][ir].max(),
+                          best_after_only_normal_Xtt=col[ir].max(),min_flow=y['flow'][ir].min()))
             q,j=np.unravel_index(col.argmax(),col.shape)
             if col[q,j]>kernel[0]:kernel=(float(col[q,j]),[i,float(m.t[q]),float(tags[q,j])])
             item['file']=old.record(out/('refined-cap-position-'+str(i)+'.npz'),t=m.t,source_u=m.u,
@@ -119,7 +124,7 @@ def joined(models,c,cfg,out=None):
                     best_curvature_by_only_normal_Xtt=col,pole=[0.,0.,b.disk.height],
                     pole_cartesian_stretches=[1.,1.],pole_shape=pole_k)
         parts.append(item)
-    clocks=[]
+    clocks=[];peaks=[]
     for t,group in sorted(rows.items()):
         e,f,g,u=[np.concatenate(a) for a in zip(*group,strict=True)]
         scale=float(np.sqrt(g.mean()));f=f/scale;g=g/scale**2
@@ -127,8 +132,11 @@ def joined(models,c,cfg,out=None):
         if err>CM[0]:CM=(err,[t])
         if phase>PH[0]:PH=(phase,[t,float(u[j]),float(u[l])])
         clocks.append([t,a,v*scale**2])
+        if out is not None and any(abs(t-w)<1e-11 for w in cfg['old_peak_stations']):
+            peaks.append(dict(t=t,common=err,phase=phase,phase_angles=[u[j],u[l]]))
     if out is not None:
-        saved=dict(clocks=old.record(out/'common-clock.npz',rows=clocks),best_curvature_by_only_normal_Xtt=kernel)
+        saved=dict(clocks=old.record(out/'common-clock.npz',rows=clocks),best_curvature_by_only_normal_Xtt=kernel,
+                   actual_prior_peak_station_metrics=peaks)
     return dict(common=CM[0],common_at=CM[1],phase=PH[0],phase_at=PH[1],k=k[0],k_at=k[1],
        focal=hard.R*k[0]-1,free_flow=flow[0],flow_at=flow[1],D_sample_lower=D[0],D_at=D[1],
        min_area=area,min_angular_jacobian=chartmin,layouts=parts,**saved)
