@@ -63,3 +63,6 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 [十四个未付大步实返](notes/R938-fourteen-previously-unmeasured-physical-steps-on-two-returned-sphere-directions.md)取得完整73947af3；真common/phase/rκ−1=.04430258849/.09200795698/.08514564926。原有限锥主要高估来自共同钟，现用[固定目标下四物理射线消元](results/R938-projecting-the-common-latitude-metric-into-four-physical-Rayleigh-rays.md)，在真峰附近扩实际位置基底；旧40LP与14实试不再重复。
 
 [第4盘连续全正常管](results/R938-the-true-fourth-expanding-positive-polar-disk-and-its-complete-signed-normal-strip.md)已完整通过；[标量Fourier恢复](results/R938-the-whole-registered-expanding-polar-disk-from-scalar-radial-Fourier-equations-and-one-boundary-frame.md)可付新低模后控制全盘配准。第九全部24世界桥不合，后继使用[双真jet球环嵌入桥](results/an-embedded-world-bridge-with-two-prescribed-rim-jets-in-a-spherical-annulus.md)，先核所有片的球投影图条件，再新建无折桥。全closed reach、一个g全族及δE仍未核销。
+
+
+第三输入现已真正完成全时C²闭嵌入、D<2.98、reach≥.30、全O3材料位移>.93及δE>0，见[R938真实厚族](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)。继续只针对同一自由帽桥的共同g与严格同参精化；两真肩、整非旋转盘、刚运mark已各自冻结度量。已有R927传播唯一性要求精确圆作用在有限分段解析p、|p_s|<1区贯穿全部曲率符号；不能把加入负K或局部旋转带当同g解锁。查已付R731/R925后构造真正特征圈/非解析接续，同时推进直接完整位置求解。
