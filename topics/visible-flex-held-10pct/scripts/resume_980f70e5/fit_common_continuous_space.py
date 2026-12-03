@@ -7,8 +7,10 @@ import argparse
 import hashlib
 import json
 from pathlib import Path
+import sys
 
 import numpy as np
+import scipy
 
 from joint_full_shape_axis_model import fit
 
@@ -33,8 +35,11 @@ def build(cap, cap_space, shoulder, shoulder_space, manifest):
             "Different complete raw curves")
     require(cap["identity"]["control"] == cap_space["identity"]["control"] and
             cap["identity"]["quintic"] == cap_space["identity"]["field"] and
-            cap["identity"]["stored_jet"] == cap_space["identity"]["stored_jet"],
+            cap["identity"]["stored_jet"] == cap_space["identity"]["stored_jet"] and
+            cap["identity"]["cauchy_response"] == cap_space["identity"]["boundary"],
             "Different original continuous cap fields")
+    require(cap_space["identity"]["shared"] == shoulder["joint_sha256"],
+            "Different complete shared raw/support controls")
     require(shoulder["field_sha256"] == manifest["identity"]["field_sha256"] and
             shoulder["joint_sha256"] == manifest["identity"]["joint_sha256"] and
             shoulder["edge_sha256"] == manifest["identity"]["edge_sha256"],
@@ -214,6 +219,7 @@ def main():
             for side in ["inner", "outer"]},
         group_scales={g["name"]: g["scale"] for g in groups},
         source=sha(Path(__file__)),
+        runtime=dict(python=sys.version, numpy=np.__version__, scipy=scipy.__version__),
         method="Original same-raw Lobatto and full-quintic Cartesian seams; frozen orthonormal frames",
         warning="Finite trial selection only; all predicted quantities require original nonlinear returns and continuous bridge costs",
         candidates=candidates)
