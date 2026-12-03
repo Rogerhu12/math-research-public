@@ -53,3 +53,36 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R23 — 固定权一 theta 与原中央根的统一符号
 
 [R23 完整证明](results/R23-fixed-weight-one-theta-section-and-original-signed-central-roots.md) 对 (137,1,137)、(219,3,73) 构造一个固定有限层权一 cusp 截面；精确双线性 toric 公式及局部相位给 R_m=c·bar(u)^m κθ,m/κb,m，是真原中央比的有理平方根，只有一次共同符号校准。对全部大惰 p、M=p+1、1≤j<p，有 R_(jM)/p≡jℓ^(j−1)R_M/p modp。固定截面、周期、2/3局部 test 和未削 split Euler 均保留；未证明首位在无穷 p 非零。
+
+## R24 — 原整角与全部线的乘法矩阵
+
+[R24 完整证明](results/R24-exact-integral-angular-coordinates-and-original-multiplication-matrix.md) 由实际 CM Hecke 迭代的 p进极限构造整 μ_(p+1) 作用，并同时线性化参数和权框。在真节点上两个归一化比值为未分歧单位；原坏条件使完整中央平均在首盘整除 p⁴，因而实际全部 p+1 条线的共轭平均乘法矩阵为 p⁴ 整矩阵。另给 λ_C/s_C≡−B_<M(t_C) modp 的原框精确一位。矩阵与平均群依赖 p，未给跨素数固定矩阵的额外秩亏。
+
+## 已发表提交索引
+
+| 结论 | 提交 |
+|---|---|
+| R1 | f642e762b971e7a0a0263662598cb3d791df063e |
+| R2 | 185a3a5cd988254f24f174cf1ccf40f1b4aaf7be |
+| R3 | ea06557c57e5144bb1f51a340a39d9457b13c80a |
+| R4 | 85b9c754e5aa5a19d81fb1493bbb1736eb84709a |
+| R5 | 0a9c38b4b6ad5cfab73d30b995d8a6153b501489 |
+| R6 | 478bef3c9e3b904c4379715bcce82a44abd1a228 |
+| R7 | 530b73fb858ac417c7ef473efc730cb4fd41f9c0 |
+| R8 | e8dc05adb1a398dce71b970b986d43e32ce8c4b2 |
+| R9 | 2bd8a3197d00d0b8dc123080ab8c08ba831c84fe |
+| R10 | 6e22493f041d4b92f63096848d016f98ebbb1ce2 |
+| R11 | b2a2862435318f462a73e418256a0537e6221fa2 |
+| R12 | 90a7885e5a27b5618e3439bce102b107648c9b5d |
+| R13 | 3ad418fd6d8d6107d60e5ea3c665b40ef49b15e5 |
+| R14 | 679112b9f93aaeb929de13e15252a65040f9d2b2 |
+| R15 | 8bf9fabcb2f8be6b812ed42542deb028981aac12 |
+| R16 | 8ab744e31d091aa5a6549361879680f10da63020 |
+| R17 | 116f087ce99659395db16e7ac50f6afaf34464c7 |
+| R18 | c29cc9b394fb15db450f47d233c70d79cea608de |
+| R19 | 3a8516974dfa8fe924b9b69b59a810609d41f5ac |
+| R20 | b6ad9cf621f83f87e5b23650e46cfde1edf930fd |
+| R21 | f30a0a3186bfb09c35de78cd1f56e127eb9d0ba0 |
+| R22 | b35b1f50ae37e5aa469218546fb9e365e36c1949 |
+| R23 | 60c47f64f85292a9122212888a009a92c5aecff4 |
+| R21 整 Smith 补充 | 4551904a74943e13938a39e5b2385cf6f06aa784 |
