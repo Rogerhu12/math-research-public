@@ -313,3 +313,6 @@
 
 
 [六摆位的真实物理恢复](notes/the-six-recovered-polar-placements-have-positive-angular-charts-and-fail-the-physical-curvature-and-metric-tests.md)：47138838952/job144368398720全36采样角图正、六选择双层共12六jet位置档；曲率峰271.70至1708.07，固定公共度量必要下读均>.988，原点支撑均局部负。这六实际桥不达目标；近重复坐标的微小法弦不可冒作连续reach=0。完整原十二pose和旧盘/肩均0重解。
+
+
+[平台腰的同一全时厚族，极桥无须完整旋转圈](results/the-plateau-waist-realizes-a-thick-closed-marked-family-with-the-entire-polar-bridge-free-of-prescribed-rotation-rings.md)：对原明确平顶转角密度，自己的真quartic肩使用已证统一界，两个凸内核保完整非旋转正盘；真实圆弧长度>π/2，四个不同Hölder小标记均可腰内刚运。全时D<2.98、reach≥.30、材>.942、δE>0同属于这一不同对象；保留片各自固定g，完整自由帽不预设刚转带。其全桥共同g与同参精化仍欠。
