@@ -1,0 +1,12 @@
+{
+  "schema": "q151-registered-F1p875-phase-density-same-parent-v1",
+  "original_density_plan": "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
+  "original_density_plan_sha256": "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+  "verified_precision_result": "results/runs/47094511658/extension-1-H010-F1p875-precision-and-original-M7-a45K25-archive-receipts/output/phase_sampler/F1p875_source_sampler_diagnosis.json",
+  "verified_precision_sha256": "42a176857dd3da9afe709f7a6c432c3cd6d3f989edefa27ba0acfa5eafa8fbe8",
+  "native_source_exact_required": true,
+  "independent_source_G3_G5_required": true,
+  "normalized_sixjet_tolerance": 1e-7,
+  "existing_stationarity_tolerance": 0.00002,
+  "scope": "The registered source applies only to the 48 newly proposed normalized phase directions. All original F3.75 coordinates and the signed alpha5 parent stay in the original material space."
+}
