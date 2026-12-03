@@ -41,7 +41,52 @@
       "peak_rule_sha256": "c81eca12acb947b2489e767edd34a1d6ad0df23dc1bb6ea3a7f2aa6d08a209b8"
     }
   },
-  "levels": {},
+  "levels": {
+    "central16_L64x64": {
+      "coefficients": 12142,
+      "basis_signature": "polar-cubic-v1/64x64/cyl-even-through-24-v1/t-sha256-c39a2c62bd7c407b5a2d5b7df99ee6c24f3f592dbac06d030ee72558cd0af45a/polar-caps-v1",
+      "compact": {
+        "csr_sha256": "6c140bcfc6d6995a8a1f47f0edbaf6d41616924e8b866dfc3fa8adb0bebb77c3",
+        "csr_nbytes": 1403043844,
+        "compressed_bytes": 574416937,
+        "stored_as": "compact-J-6c140bcfc6d6995a8a1f47f0edbaf6d41616924e8b866dfc3fa8adb0bebb77c3.npz"
+      },
+      "rules": {
+        "G4": {
+          "initial_state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+          "initial": {
+            "U_J": 0.043757721697289774,
+            "Um_J": 0.001440160846545077,
+            "Ub_J": 0.04231756085074459,
+            "dU_dqx_N": -8.740886304905903,
+            "dU_dqy_N": -2.048885620048359e-14,
+            "projected_gradient_dual_norm": 3.990355300856954e-08
+          },
+          "initial_true_reference": {
+            "dual": 3.989410447117436e-08,
+            "bordered_relative_residual": 2.6997265439358027e-12,
+            "metric_id": "749098aff148077b236af3af32703fed3694ff43a0aa9357fa242b187c7874cb",
+            "native_quadrature_identity": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e",
+            "h_mm": 0.6,
+            "state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2"
+          },
+          "original_reference": {
+            "id": "749098aff148077b236af3af32703fed3694ff43a0aa9357fa242b187c7874cb",
+            "basis_signature": "polar-cubic-v1/64x64/cyl-even-through-24-v1/t-sha256-c39a2c62bd7c407b5a2d5b7df99ee6c24f3f592dbac06d030ee72558cd0af45a/polar-caps-v1",
+            "h_mm": 0.6,
+            "control_signature": "polar_caps/cap1024/ring1024",
+            "native_quadrature_identity": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e"
+          },
+          "chunks": [],
+          "N96_to_N192_initial_energy_change_J": {
+            "U_J": -2.7755575615628914e-17,
+            "Um_J": -5.421010862427522e-18,
+            "Ub_J": -2.0816681711721685e-17
+          }
+        }
+      }
+    }
+  },
   "parent_run": 47002812056,
   "parent_source_commit": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
   "parent_receipt_sha256": "b07208b65a1537c3e0478490bc0464816f265b25d437141f3d1526b3d4587920",
@@ -231,6 +276,6 @@
     0.9583333333333333,
     1.0
   ],
-  "stage": "verified_G4_G6_common_N192_axes",
-  "elapsed_s": 0.0005632869999914192
+  "stage": "central16_L64x64_G4_initial_duals",
+  "elapsed_s": 435.35950309099997
 }
