@@ -28,7 +28,7 @@ Fermi41e04/b75d真实DtN仍有效。7d38/46993032180首固定缝候选得inner�
 ## 单静态全腰、精确负肩与真球盘
 
 旧bff60的真smooth waist floor1e−4/width1e−5、厚闭比较D<3.05/reach≥.34/材>1.0009，但ring Gram>.0135，未过共g。旧c890有限三角trial被d2cd严格排正K（e>.23），从未run。
-397982/cd13/6ec9首run46993792525/job143867576603：全非Fourier实际κ、整Codazzi、π逆球盘、两极三迹；两fit后冻结系数独立网格/quad/XYZ验证，尚待返回。不把prescribed frame normal作实际XYZ法向。
+397982/cd13/6ec9首run46993792525已官返：全κ/Codazzi后冻结Gauss max1.3159865、真实XYZ Gram尾16020.05、极spread.876349、材比.24689，未闭。summaryd28e05e1/fine NPZ4601a2c6/art15668830785；不再重旧输入升阶，不把frame当XYZ法向。
 [全非线性负入口](results/R938-an-exact-negative-entrance-for-the-full-marked-near-stadium-waist.md)d8f593已root+cap核：对每固定T、充分小c，p=1+ct⁴整周期真腰有C²等距肩，奇异阻尼H4能量闭合、闭腰monodromy传播、两真实圆弧保有限宽刚性扇区。远端尚开。
 新floor.30/width.04腰及有效c=1e−10双.10真负肩e084已root+exact核：实际闭比较全D<2.77、reach>.28、全O3材>.848与五标δE>0；只腰/两肩/标记共g，远cap实际闭位置的g仍待匹配。新静态p_ext有真极盘，不能移比较reach给未来解。355574新c=.07的全t≤.5真等距肩已证主曲率≤3.125；t≤.43的全部±.28正常管单射，远帽/D仍开。[真实有限面积工作](results/R938-finite-positive-round-disk-area-transport-on-the-actual-negative-shoulder.md)a8a4把合作导数、恒态自身特征速、整象限单调和全卷积用于同一肩，严格支付B(.43)−B0>.0119、B(.5)−B0>.0195，原总缺额>.80尚未付完。
 57035真球盘化为正Monge–Ampère Dirichlet（CNS原文已root核），完整极盘可解；剩一个完整rim Neumann函数及环上Gauss。全环面积恒等要求真实混剪工作支付非圆腰严格面积缺额，不能靠只匹配球缝少数矩。1ee9真Robin核仅线性，在π类每个SPD盘附近完整M自由可解；L唯一，球极全域最大曲率在rim。[全真盘双切球](results/R938-both-physical-tangent-balls-on-the-entire-positive-cap-from-its-true-rim.md)a0fa再以真实rim法曲线长<2π及正球测地曲率给全Gauss图球凸单片、实际盘嵌入和全部盘内双侧半径1/maxrimκ切球；盘与其它区域的弦仍独需。
