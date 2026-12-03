@@ -1,0 +1,74 @@
+{
+  "contract": "202a8c9cf466527d48778bdc3f30a2adfe9919c431453c26f2137360fdfa9b08",
+  "iteration": 7,
+  "total_J": 3.092282769194118e-05,
+  "projected_inf": 4.573454759392373e-08,
+  "state_name": "K41_step007.npz",
+  "checkpoint_sha256": "a8ab9f8edf133beab99cb85162d7955448fadddf1ef8e3e25557eb07f8f0ebf2",
+  "x_sha256": "e0f611917fababfdb767a63702355dc5fd8981c3b0e94c8740a25a535ceb328f",
+  "history": [
+    {
+      "i": 0,
+      "projected_inf": 0.06728727357828165,
+      "free_S_tangent_inf": 0.06728727357828165,
+      "total_J": 3.9788203028364126e-05,
+      "C_mm": 6.951532083867465,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 1,
+      "projected_inf": 0.018837430257380217,
+      "free_S_tangent_inf": 0.018837430257380217,
+      "total_J": 3.09264979346627e-05,
+      "C_mm": 6.8999138001104985,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 2,
+      "projected_inf": 0.004368014315093428,
+      "free_S_tangent_inf": 0.004368014315093428,
+      "total_J": 3.092311174331556e-05,
+      "C_mm": 6.893921595862456,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 3,
+      "projected_inf": 0.0016512766340698167,
+      "free_S_tangent_inf": 0.0016512766340698167,
+      "total_J": 3.0922835211065144e-05,
+      "C_mm": 6.889671487867475,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 4,
+      "projected_inf": 0.0004867562148291012,
+      "free_S_tangent_inf": 0.0004867562148291012,
+      "total_J": 3.092282852671247e-05,
+      "C_mm": 6.889944834782985,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 5,
+      "projected_inf": 5.074663922276842e-06,
+      "free_S_tangent_inf": 5.074663922276842e-06,
+      "total_J": 3.0922827704556695e-05,
+      "C_mm": 6.889808329358484,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 6,
+      "projected_inf": 5.025574196934439e-06,
+      "free_S_tangent_inf": 5.025574196934439e-06,
+      "total_J": 3.092282769220123e-05,
+      "C_mm": 6.889811629119203,
+      "accepted_step": 1.0
+    },
+    {
+      "i": 7,
+      "projected_inf": 4.573454759392373e-08,
+      "free_S_tangent_inf": 4.573454759392373e-08,
+      "total_J": 3.092282769194118e-05,
+      "C_mm": 6.889811011829526
+    }
+  ]
+}
