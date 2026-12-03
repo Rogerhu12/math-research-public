@@ -103,7 +103,88 @@ def derivative_data(a,state,report):
             maximum_abs_q_ss=read["maximum_abs_q_ss"],Hessian_reconstruction_difference=read["Hessian_reconstruction_difference"]))
     report["new_fixed_position_third_derivatives"]=checks
     report["full_site_rescue"]=dict(whole.recovery.REPORT)
-    return kp,q2
+    return kp,q2,soft,float(frame.r)
+
+
+
+class StoredFrame:
+    def __init__(self,E,kp,r):
+        self.E=E
+        self.kp=kp
+        self.r=r
+
+    def data(self,s,u):
+        E=self.E
+        q=np.searchsorted(E["s"],s)
+        if np.any(q>=len(E["s"])) or not np.array_equal(E["s"][q],s):
+            raise ValueError("A supplemental probe did not use the addressed material frame")
+        T,N,B,g=(E[key][q] for key in ("T","N","B","gamma"))
+        k=E["signed_kappa"][q,None]
+        u=u[:,None]
+        ns=-k*T+B
+        nss=-self.kp[q,None]*T-(1+k*k)*N
+        return g+u*B,T-u*N,B,k*N-u*ns,-N,np.zeros_like(N),N,ns,nss
+
+
+def supplement(profile,E,initial,si0,old0,kp,q2,soft,r,a):
+    """Evaluate genuinely new material labels in the log collars and moving turn buffers."""
+    addresses=[]
+    for sign,name in ((-1,"negative"),(1,"positive")):
+        for j in range(len(E["s"])):
+            b=E[name+"_q"][j]
+            params=[b,E[name+"_q_s"][j],q2[name][j]]+[E[name+"_"+key][j] for key in ("Z","Z_s","Z_ss")]
+            gate=op.endpoint_gate(profile,*params,time_width=a.time_buffer,height_width=a.height_buffer)
+            old_t=sign*initial["u"][(si0==j)&(sign*initial["u"]>=end.INNER-1e-12)]-end.INNER
+            extra=[]
+            def add(t,kind,level):
+                if t<=0 or t>=end.LENGTH or np.min(abs(old_t-t))<1e-12:
+                    return
+                for row in extra:
+                    if abs(row[0]-t)<1e-12:
+                        row[1]|=kind
+                        if level>=0:row[2]=level
+                        return
+                extra.append([t,kind,level])
+            for ell_idx,x in enumerate(np.linspace(0.,1.,9)):
+                ell=a.collar_width*np.exp(-a.log_width*x)
+                add(ell,1,ell_idx);add(end.LENGTH-ell,2,ell_idx)
+            for center in ((end.LENGTH-b/profile.k)/2,(end.LENGTH+b/profile.k)/2):
+                for offset in (-profile.eta,0.,profile.eta):add(center+offset,4,-1)
+            for t,kind,level in extra:
+                # The original surface is mathematically absent from this formula when
+                # A=1 except on the outer log collar; no unnecessary root is queried.
+                donor=gate[0]<1 or end.LENGTH-t<=a.collar_width+2e-13
+                addresses.append((j,sign*(end.INNER+t),kind,level,donor))
+    starts=len(si0)
+    si=np.r_[si0,np.asarray([a[0] for a in addresses],int)]
+    u=np.r_[initial["u"],[a[1] for a in addresses]]
+    kind=np.r_[np.zeros(starts,dtype=np.uint8),np.array([a[2] for a in addresses],np.uint8)]
+    level=np.r_[np.full(starts,-1,dtype=np.int8),np.array([a[3] for a in addresses],np.int8)]
+    mask=np.r_[np.zeros(starts,bool),[a[4] for a in addresses]].astype(bool)
+    old={k:np.r_[v,np.zeros(len(addresses))] for k,v in old0.items()}
+    pos=np.vstack((initial["x_before"],np.full((len(addresses),3),np.nan)))
+    principal=np.r_[initial["k_before"],np.full(len(addresses),np.nan)]
+    graph=whole.wide.NewGraph(StoredFrame(E,kp,r),soft,end.INNER,end.WIDTH,0.)
+    ids=np.flatnonzero(mask)
+    worstroot=0.
+    for slab in range(0,len(ids),80):
+        ij=ids[slab:slab+80];js=si[ij];us=u[ij];sign=np.sign(us)
+        d=graph.shape(E["s"][js],us)
+        n=E["N"][js];k=E["signed_kappa"][js]
+        z=d["z"];old["z"][ij]=z
+        old["zs"][ij]=end.dot(d["Xs"],n)+us
+        old["zt"][ij]=sign*end.dot(d["Xu"],n)
+        old["zss"][ij]=end.dot(d["Xss"],n)-k+z*(1+k*k)
+        old["zst"][ij]=sign*(end.dot(d["Xsu"],n)+1)
+        old["ztt"][ij]=end.dot(d["Xuu"],n)
+        pos[ij]=d["x"];principal[ij]=d["kmax"]
+        worstroot=max(worstroot,float(np.max(d["fullzero"])))
+    arr=dict(s=E["s"][si],u=u,x_before=pos,k_before=principal,probe_kind=kind,
+        log_layer=level,prior_observed=np.isfinite(principal))
+    return arr,si,old,dict(archived_material_count=starts,added_distinct_material_count=len(addresses),
+        new_old_donor_vertical_roots=len(ids),maximum_new_old_donor_equation_residual=worstroot,
+        new_inner_log=int(np.sum((kind&1)!=0)),new_outer_log=int(np.sum((kind&2)!=0)),
+        new_moving_turn=int(np.sum((kind&4)!=0)),full_site_rescue=dict(whole.recovery.REPORT))
 
 
 def construct(profile,E,arrays,si,old,kp,q2,a,material):
@@ -124,8 +205,9 @@ def construct(profile,E,arrays,si,old,kp,q2,a,material):
             if candidate is None:raise ArithmeticError("Positive analytic cutoff without an interior root")
             minmargin=min(minmargin,info["minimum_height_margin"]);maxres=max(maxres,abs(info["endpoint_residual"]))
             base={k:v[ids] for k,v in old.items()}
-            combined=op.angular_blend(base,op.bounded_height(candidate),gate)
-            combined=op.open_collar(base,combined,ts,end.LENGTH,a.collar_width,a.log_width)
+            donor={k:np.where(ts<=end.LENGTH/2,0.,val) for k,val in base.items()}
+            joined=op.open_collar(donor,op.bounded_height(candidate),ts,end.LENGTH,a.collar_width,a.log_width)
+            combined=op.angular_blend(base,joined,gate)
             for k in z:z[k][ids]=combined[k]
             changed+=1;switches+=int(gate[0]<1)
             stats.append([j,info["lambda_value"],info["lambda_s"],info["lambda_ss"],gate[0]])
@@ -133,20 +215,38 @@ def construct(profile,E,arrays,si,old,kp,q2,a,material):
     direct=dict(z=z["z"],zs=z["zs"],zu=sg*z["zt"],zss=z["zss"],zsu=sg*z["zst"],zuu=z["ztt"])
     raw=mesh_jets(*(E[k][si] for k in ("gamma","T","N","B","signed_kappa")),kp[si],arrays["s"],u,direct)
     peak=int(np.argmax(raw["kmax"]));oldpk=arrays["k_before"]
+    raw.update(probe_kind=arrays["probe_kind"],log_layer=arrays["log_layer"],prior_observed=arrays["prior_observed"],**direct)
+    prior=arrays["prior_observed"];kind=raw["probe_kind"]
+    archived=kind==0
     oldcheck=np.flatnonzero(abs(u)<=end.INNER+1e-12)
     near=np.minimum(np.maximum(0,abs(u)-end.INNER),end.WIDTH-abs(u))
     trans=(abs(u)>=end.INNER-1e-12)&(near>0)&(near<a.collar_width)
     sample=dict(planar_budget=profile.k,turn_rounding=profile.eta,full_stations=changed-switches,angular_transition_stations=switches,
         unchanged_stations=miss,min_active_smoothed_height_margin=float(minmargin) if np.isfinite(minmargin) else None,
         maximum_lambda_height_residual=maxres,physical_ribbon_points=len(u),retained_original_exterior_peak=material,
-        original_physical_ribbon_peak=float(np.max(oldpk)),new_physical_ribbon_peak=float(raw["kmax"][peak]),
+        original_archived_ribbon_peak=float(np.max(oldpk[archived])),original_observed_comparison_peak=float(np.max(oldpk[prior])),new_physical_ribbon_peak=float(raw["kmax"][peak]),
         new_union_peak=float(max(raw["kmax"][peak],material)),worst=dict(index=peak,s=float(raw["s"][peak]),u=float(u[peak]),
-        principal=raw["kvals"][peak].tolist(),old_peak=float(oldpk[peak])),
+        principal=raw["kvals"][peak].tolist(),old_peak=float(oldpk[peak]) if prior[peak] else None,probe_kind=int(kind[peak]),log_layer=int(raw["log_layer"][peak])),
         maximum_stored_site_height=float(np.max(abs(z["z"]))),minimum_area=float(np.min(raw["area"])),
         log_transition_sampled_points=int(np.sum(trans)),sampled_log_transition_peak=float(np.max(raw["kmax"][trans])) if np.any(trans) else None,
         maximum_genuine_protected_point_change=float(np.max(end.norm(raw["x"][oldcheck]-arrays["x_before"][oldcheck]))),
         above_full_principal_target=int(np.sum(raw["kmax"]>end.BUDGET)),
-        distinct_changed_positions=int(np.sum(end.norm(raw["x"]-arrays["x_before"])>1e-11)))
+        distinct_changed_positions_on_observed_parent=int(np.sum(end.norm(raw["x"][prior]-arrays["x_before"][prior])>1e-11)))
+    sample["actual_global_gate_S_derivative_max"]=[float(x) for x in np.max(abs(gates),axis=(0,1))]
+    selected=(abs(u)>=end.INNER-1e-12)
+    actual_A=np.zeros(len(u));actual_A[selected]=gates[(sg[selected]>0).astype(int),si[selected],0]
+    groups={"archived_10176":archived,"added_turns":(kind&4)!=0,"unchanged_sectors":selected&(actual_A==0),
+        "angular_transition":selected&(actual_A>0)&(actual_A<1),"fully_replaced_angular_sectors":selected&(actual_A==1)}
+    for bit,side in ((1,"inner"),(2,"outer")):
+        for jj in range(9):groups["log_%s_%d"%(side,jj)]=((kind&bit)!=0)&(raw["log_layer"]==jj)
+    sample["physical_subsets"]={}
+    for name,mask in groups.items():
+        ii=np.flatnonzero(mask)
+        if len(ii)==0:sample["physical_subsets"][name]={"count":0};continue
+        p=int(ii[np.argmax(raw["kmax"][ii])]);sample["physical_subsets"][name]=dict(count=len(ii),
+            peak=float(raw["kmax"][p]),worst_s=float(raw["s"][p]),worst_u=float(u[p]),
+            two_principal=raw["kvals"][p].tolist(),above_target=int(np.sum(raw["kmax"][ii]>end.BUDGET)),
+            max_zss_zsu_zuu=[float(np.max(abs(direct[x][ii]))) for x in ("zss","zsu","zuu")])
     return raw,gates,sectors,sample
 
 
@@ -154,13 +254,13 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     for k in ("manifest","ends","state","post","parts","design","cloud","finite","regular","core","spec","graft","output"):
         ap.add_argument("--"+k,type=Path,required=True)
-    ap.add_argument("--budgets",nargs="+",type=float,required=True)
-    ap.add_argument("--rounding",type=float,default=.0012)
+    ap.add_argument("--budget",type=float,required=True)
+    ap.add_argument("--rounding",type=float,default=.004)
     ap.add_argument("--time-buffer",type=float,default=.00008);ap.add_argument("--height-buffer",type=float,default=.000012)
     ap.add_argument("--collar-width",type=float,default=.024);ap.add_argument("--log-width",type=float,default=3.)
-    ap.add_argument("--quadrature",type=int,default=16)
+    ap.add_argument("--quadrature",type=int,default=24)
     a=ap.parse_args();out=a.output;out.mkdir(parents=True,exist_ok=True);tick=time.perf_counter_ns()
-    if not (1<=len(a.budgets)<=3 and min(a.budgets)>0 and max(a.budgets)<16 and .00005<=a.rounding<=.006
+    if not (0<a.budget<16 and .00005<=a.rounding<=.006
             and 8<=a.quadrature<=48 and .003<a.collar_width<end.LENGTH/2 and 1<=a.log_width<=12
             and min(a.time_buffer,a.height_buffer)>0):raise ValueError("Unsupported physical profile settings")
     report=dict(source_sha256=sha(__file__),full_Frenet_integrations=0,entropy_surface_projections=0,
@@ -179,20 +279,22 @@ def main():
         if str(E["parent_sha256"])!=end.PARENT or str(E["map_sha256"])!=post.EXACT["design"]:raise ValueError("Wrong material labels")
         pre=float(first["whole_original_exterior_and_first_map"]["original_max"])
         report["parents"]=dict(end_summary=sha(a.ends),end_state=sha(a.state),first_full_geometry=end.PARENT)
-        kp,q2=derivative_data(a,E,report);save()
+        kp,q2,soft,r=derivative_data(a,E,report);save()
         report["new_endpoint_derivative_state"]=post.records(out/"original_endpoint_angular_second_slopes.npz",
             s=E["s"],negative_q_ss=q2["negative"],positive_q_ss=q2["positive"],kappa_s=kp,end_state=np.array(sha(a.state)))
-        save();arr,si,old=restore_old(a,E)
-        for j,k in enumerate(a.budgets):
-            profile=op.Profile(end.LENGTH,k,a.rounding,a.quadrature)
-            raw,gates,sector,info=construct(profile,E,arr,si,old,kp,q2,a,pre)
-            info["actual_new_ruling_second_jets"]=post.records(out/("candidate_%d_all_ruling_jets.npz"%j),**raw,
-                sector_gate=gates,old_quarter_ref=np.array(sha(a.state)),curvature_budget=np.array(k))
-            info["nonzero_angular_pick"]=post.records(out/("candidate_%d_scalar_geometry.npz"%j),
-                negative=np.asarray(sector[0]).reshape(-1,5),positive=np.asarray(sector[1]).reshape(-1,5))
-            report["candidates"].append(info);save()
+        save();ini,si0,base=restore_old(a,E)
+        j=0;k=a.budget
+        profile=op.Profile(end.LENGTH,k,a.rounding,a.quadrature)
+        arr,si,old,supp=supplement(profile,E,ini,si0,base,kp,q2,soft,r,a)
+        report["new_material_probes"]=supp;save()
+        raw,gates,sector,info=construct(profile,E,arr,si,old,kp,q2,a,pre)
+        info["actual_new_ruling_second_jets"]=post.records(out/("candidate_%d_all_ruling_jets.npz"%j),**raw,
+            sector_gate=gates,old_quarter_ref=np.array(sha(a.state)),curvature_budget=np.array(k))
+        info["nonzero_angular_pick"]=post.records(out/("candidate_%d_scalar_geometry.npz"%j),
+            negative=np.asarray(sector[0]).reshape(-1,5),positive=np.asarray(sector[1]).reshape(-1,5))
+        report["candidates"].append(info);save()
         report["status"]="completed finite true-material ruling profiles; original entropy exterior and exact protected band retained"
-        report["scope"]="The globally defined endpoint cutoff and height saturation produce a closed C2 candidate. These finite derivatives sample only 192 material angles and 53 ruling rows; no continuum principal-curvature, normal-chord, or common-g conclusion."
+        report["scope"]="The globally defined endpoint cutoff and height saturation produce a closed C2 candidate. These finite derivatives sample 192 angles, archived transverse stations, 9 new logarithmic levels per collar and the moving rounded tent switches; no continuum principal-curvature, normal-chord, or common-g conclusion."
         save();print("PHYSICAL_NEW_RULING_RETURN "+json.dumps(report,separators=(",",":"),allow_nan=False))
     except Exception as exc:
         report["status"]="partial";report["error"]=repr(exc);save();raise
