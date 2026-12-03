@@ -106,4 +106,13 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 **2026-12-03 11:25 UTC：** 真J12全肩444有向盒和256同标出口已全过，具体精度见[真实出口结果](results/R938-the-true-marked-J12-quartic-shoulder-and-its-completely-enclosed-Cartesian-rim.md)。这项不再列为待证；桥仍需全角函数及其真导数、Gauss方程和闭合极盘。宽腰六个已付方向的三轮真实切面12步均被拒，保留所有方向与新3计划，见[实际记录](notes/R938-three-physical-cutting-planes-on-the-six-paid-whole-cap-directions.md)。下一步换成硬直径径映射和完整X·N支撑，而不是重复旧1824方向。
 
 
-**2026-12-03 11:31 UTC，完整帽实际新状态：** [同一J12正盘与双端硬缝](notes/R938-the-restored-J12-cap-matches-both-full-rims-and-the-polar-disk-but-retains-bridge-curvature-defect.md)已把三缝降至约1e−13、盘MA降至2.1e−5；桥Gauss峰2.83156集中入口后.00474，仍无闭合实体。保存4bfdbe4e/c826c3b4，不重33/24已付迭代，先据实际角谱增加正确Gauss入口导及局部高模自由方向。[真原材料一、二导已完成](notes/R938-J12-quartic-true-second-form-derivatives-at-the-registered-bridge-inlet-20261203.md)，下一消费者只求真正Wiener误差与有限桥输入的全周差。
+**2026-12-03 11:31 UTC，完整帽实际新状态：** [同一J12正盘与双端硬缝](notes/R938-the-restored-J12-cap-matches-both-full-rims-and-the-polar-disk-but-retains-bridge-curvature-defect.md)已把三缝降至约1e−13、盘MA降至2.1e−5；桥Gauss峰2.83156集中入口后.00474，仍无闭合实体。保存4bfdbe4e/c826c3b4，不重33/24已付迭代，先据实际角谱增加正确Gauss入口导及局部高模自由方向。[真原材料一、二导已完成](notes/R938-J12-quartic-true-second-form-derivatives-at-the-registered-bridge-inlet-20261203.md)，整周Wiener及旧固定桥高模传递已完成（下列新状态），不再重算这项。
+
+
+## 2026-12-03 12:01 UTC：当前真正未解项
+
+宽腰同一14cc球已有严格完整D<3.042307，三网轴向横截流窗正；实际κ和共同度量仍未过。原点σ门在保护肩固定失败，替换为已证的一般横截流条件。球内回缩保D且保全部Cartesian一阶自由；47101084032正从已付14cc继续全1824位置方向，同时检查两位置工作网、真相位、真实两主值、同一.23流及三持出。单改径律无法清所测共同剪切，旧拟合/六方向不重做。
+
+J12真实四次领已解析延到t*+.028并保.30全管；新有限Cauchy后段Gauss约4.9e−7，整桥7步则在.1985357–.2真实Hermite跨漏控、held峰28346.4。见[实际回执](notes/R938-continued-J12-quartic-collar-is-resolved-before-a-missed-radial-spline-span.md)。下一消费者直接恢复已存PPoly/x/newcollar，对每个真实径跨布置独立非线性守卫并继续修同一完整桥；不能把训练下降算成完整实体。
+
+[全周真实Wiener](results/R938-measured-summable-Fourier-errors-of-all-three-true-J12-inlet-traces.md)与[旧p高频响应](notes/R938-actual-high-frequency-trace-transfer-on-the-returned-J12-bridge-20261203.md)已完成；后者只用于旧cf29，不向新领/新p移植。exact下一项为新领同标强Codazzi残差的真误差包围，global继续全桥闭合，cap继续完整宽腰空间形变。完成一个即接下一个，完整README验收仍未满足。
