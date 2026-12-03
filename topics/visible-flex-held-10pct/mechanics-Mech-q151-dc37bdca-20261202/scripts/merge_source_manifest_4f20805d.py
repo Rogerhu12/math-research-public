@@ -67,6 +67,8 @@ RECEIPTS = (
      ("H020_fixed_sync_actual_original_cycle_complete", "a90_same64_actual_K49_source_received", "a60_same48_actual_K25_source_received", "critical_thickness_scope_clarified", "batch37_actual_source_and_extended_new_direction_requests", "hourly_rules_1235_unchanged",)),
     ("extension_progress44_actual_hand_azimuth_and_amplitude_paths_4f20805d.json", "ce6c06f0e9d495fad50071090ca3d9ad95f6685e3556600930a29737b5e48ca7",
      ("a45_own48_actual_K25_source_received", "H060_actual_L2_high_amplitude_first_intervals", "hand_actual_outgoing30_K24_received", "batch38_actual_hand_azimuth_and_peak_band_source_paths", "independent_signed_fold_figure_prepared", "batch37_four_actual_jobs_running",)),
+    ("extension_progress45_actual80_K20_and_H080_original_4f20805d.json", "9c3e918045b59c9be68bfd44f179798ed94e6726bb89525b550580da295e3be8",
+     ("hand_actual_fine80_K20_received", "H080_fixed_free_original_header_received", "batch39_actual80_K24_and_signed_original_H080_read", "batch38_actual_five_jobs_started", "executor_retry_1318_unavailable",)),
 )
 
 
