@@ -1,0 +1,12 @@
+{
+  "stage": "verified_G4_G6_common_N192_axes",
+  "elapsed_s": 180.01,
+  "sampled_physical_pid_peak_RSS_KiB": 3683584,
+  "maximum_sampled_RSS_KiB_by_last_published_stage": {
+    "before_numerical_receipt": 288,
+    "verified_G4_G6_common_N192_axes": 1965208
+  },
+  "sample_interval_s": 15,
+  "process_returncode": null,
+  "source": "Linux /proc for the one numerical child. Stage labels follow its last written receipt."
+}

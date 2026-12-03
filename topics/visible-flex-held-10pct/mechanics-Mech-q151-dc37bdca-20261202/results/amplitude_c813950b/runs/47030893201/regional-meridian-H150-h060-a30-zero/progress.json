@@ -1,0 +1,16 @@
+{
+  "run_id": "47030893201",
+  "source_commit": "9fc5654559675710c880304eb8de7e0cecbcd8b5",
+  "case": "H150",
+  "level": "P-F24-meridian",
+  "mode": "fixed",
+  "label": "regional-meridian-H150-h060-a30-zero",
+  "at_utc": "2026-12-03T04:10:20.591904+00:00",
+  "elapsed_s": 180.735358765,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "{\"stage\": \"verified_G4_G6_common_N192_axes\", \"elapsed_s\": 0.0005632869999914192}"
+  ],
+  "status": "progress only; not acceptance"
+}
