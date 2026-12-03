@@ -26,7 +26,7 @@ def read_taper_and_rule(c,R,u,radii):
     for t in (0.,.125,.25,.5,.75,.875,1.):
         W,defect=wide.taper_six(c,R,t,u);W[[1,4]]*=-1
         taper.append(W);peak=max(peak,defect)
-        dx=c.bpoly(t);p=c.p0+c.delta*np.interp(t,c.times,c.clocks[:,0])
+        p=c.p0+c.delta*np.interp(t,c.times,c.clocks[:,0])
         transition.append(dict(tau=t,p=float(p),**geom.measures(W[:,None],.25,np.array([p]))))
     first,_=R.jet(0.,u,arrival=True)
     seams=[np.max(np.linalg.norm(taper[0]-six(g),axis=-1),axis=-1).tolist(),
@@ -63,6 +63,25 @@ def space(middle,low,cap_parts,options,basis,spec,kind,linear):
     S.donor_k=max(geom.measures(y,.25)['curvature_peak'] for y in S.pieces)
     S.donor_k=max(S.donor_k,1/(middle.cap.h*middle.cap.S),middle.cap.h/middle.cap.S)
     return S
+
+
+def upward_mirror_capacity(left,right,H):
+    out=[];ids=(0,left.shape[-2]//4)
+    for j,axis in zip(ids,(0,1),strict=True):
+        a=left[0,0,j];b=right[0,0,j];lt=left[1,0,j];rt=right[1,0,j]
+        w0=lt[axis]/np.linalg.norm(lt);w1=rt[axis]/np.linalg.norm(rt)
+        dz=float(b[2]-a[2]);dr=float(b[axis]-a[axis]);rows=[]
+        for bound in (4.,5/H):
+            hi=(bound*dz+w0+w1)/2;lo=(w0+w1-bound*dz)/2
+            root=lambda w: np.sqrt(max(0.,1-w*w))
+            valid=dz>0 and lt[2]>0 and rt[2]>0 and abs(w1-w0)<=bound*dz
+            upper=(root(w0)+root(w1)-2*root(hi))/bound if valid and hi<1 else None
+            lower=(2*root(lo)-root(w0)-root(w1))/bound if valid and lo> -1 else None
+            rows.append(dict(B=bound,slope_transfer_possible=bool(valid),lower=lower,upper=upper,
+                travel_possible_for_upward_plane_curve=bool(valid and (lower is None or dr>=lower) and (upper is None or dr<=upper))))
+        out.append(dict(axis=axis,delta_height=dz,radial_displacement=dr,initial_radial_speed=w0,
+                        final_radial_speed=w1,bounds=rows))
+    return out
 
 
 def coverage(c,rule,p,n,radial=14):
@@ -119,6 +138,7 @@ def main():
             save();prevY=Yall
         # One registered world pose and one finite approximation of the previously proved large receiver.
         Xl=left[0,0];Xr=Y[0,0];gap=np.linalg.norm(Xr-Xl,axis=1)
+        doc['mirror_capacity_at_all_used_radii']=[dict(p=pr,rows=upward_mirror_capacity(left,y,H)) for pr,y in zip(radius_labels,Yall,strict=True)]
         doc['two_wide_ends']=dict(full_rim=store,known_cap_and_shoulder_six_object='spatial derivatives through radial and angular order two',
             longest_same_label_chord=float(max(gap)),max_label=float(u[np.argmax(gap)]),
             two_mirror_chords=gap[[0,len(gap)//4]].tolist(),tip_difference=(Xr-Xl)[[0,len(gap)//4]].tolist(),
