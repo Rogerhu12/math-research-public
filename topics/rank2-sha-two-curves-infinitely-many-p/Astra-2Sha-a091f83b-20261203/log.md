@@ -181,3 +181,11 @@ R37全惰范围稿44237aa026b569df3ad56dbd3041969580203aee、R38真AS惯性5ca82
 R39实际证明b18eefa48bbdb560918bc914ed163294487e9949已发。根亲读Nek6.3.4、6.7.6–7、7.8.4的完美对偶/transpose，核Ind_F^M的det=cycl、真实Lagrangian、坏处acyclic、1×1斜微分、整轴adjugate与w′定位。t_p精确式用两个局部目标列的submaximal minors与PT原像，不假设混合height非零。三issue回执7378731588/7378732037/7378732424。
 
 R40原普通Lang9e4183f6a1ea04fdc37caaf5b1ed0c90815a5660已发。根逐式核local determinant的额外零、真实degree-p norm socle、base unram T的H¹、Herbrand ψ(1)=p−1、Frobenius对μp与原D的不同特征、完整AS函数及étale trace在proper几何线上的a_p作用。无新有限素数测试；后续全h式与Swan首位剥离仍在进行。已读#17 R26全文137ab01c08f59996b66bdae9ba27e36b229c236e，EH的p-section消元保留boundary和原外φ，不重做。
+
+## 2026-12-03 台北21:09:18 — 恢复真实pull及R41–R44
+
+终端恢复后公开真实pull542720455c73c752f774864b436457f708c6b47f（12:51:24UTC）、私库043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（12:51:46UTC），三README blob未变。旧重复R34本地提交保留于原分支，未重复推；无活git进程后清理私库遗留index.lock并改cone sparse index，未改私库文件。未部署先前拟定的Actions同步workflow。
+
+R41推06d252fb2a02e967858cb39a344e7ac2947c0449，初次pull超时后再pull成功，读规则1b5d92f344734c498b98e0f7f12511c24415980c；根已全文读母题weight-p²首位R1082并核两个原source的单位transport。R42 API推921c411688aa3424628c87bd481692f8b4697d46，完整PT的原signed线零homotopy、usual中心与奇kernel均已读。三issue回执7379361019/7379361708/7379362053。
+
+R43推c05b380a37ab80eb6e7085ee5b70f2db2d172b49，真实pull读37ee3fea16faf00dc031eb5ee3b85eecde798617，规则无变。根逐式核全h exponent factor、正规闭包upper bound、ψ_n转换、真正等特征截断、LT norm及tame下降。R44根全文读并核原rectangular Euler、Y²W=Norm、Sah和canonical étale lifts；已亲读Katz wittchar25.pdf Lemma1.1及§3完整证明，不用直觉替Swan等式。主目标仍未解决，继续完整反轴与分离一次权及rank0块的实际全局消元。

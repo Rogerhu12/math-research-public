@@ -18,7 +18,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R43已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R44已发表或随本次单篇提交。
 
 - R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反、整双Frobenius及低Mellin原标记算子已付；原指定系数跨p非零未付。低阶jet不等于完整p曲率或长截断整性。
 - R16–R19、R22、R25：四个实际mixed高度在适用p为Qbar线性独立；原交叉U=ε^−15360，完整卷积R_30003(Z+C)^4。真BSV/Katz测试、第二CM支和四中心全部零已付；共同除参晶格仍有二维缺口。R18素集是R16子集，不误称不交。
@@ -36,17 +36,19 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 - R41（06d252fb2a02e967858cb39a344e7ac2947c0449）：真实Swan为有限双packet；x²最高假候选被原rank2低同余消去，下一M=(p+1)(p²−1)+p的系数恰原weight-p²临界值/p²首位。零时仍可低Swan或高精度非零。
 - R42（921c411688aa3424628c87bd481692f8b4697d46）：每条大惰p原signed torsion Y满足τ=h−b=2h−ord A、dim(Y/ZY)=通常Sha余秩。因此通常有限⇔Y=0⇔ord A=2h，允许任意有限h；旧AH产品及母题简单零点范围直接引用。
 
-- R43（本次）：各h原D_{n,h}按范数为基本层的restriction；高层导子<(绝对e_n)后在真等特征环给同一A¹上的兼容Z_p Witt字符。零惯性⇔原D_{h+1,h}为p^h幂，全部零⇔原整X_d∈I³。任何精度非零可证通常有限；跨p非零未付。
+- R43（c05b380a37ab80eb6e7085ee5b70f2db2d172b49）：各h原D_{n,h}按范数为基本层的restriction；高层导子<(绝对e_n)后在真等特征环给同一A¹上的兼容Z_p Witt字符。零惯性⇔原D_{h+1,h}为p^h幂，全部零⇔原整X_d∈I³。任何精度非零可证通常有限；跨p非零未付。
+
+- R44（本次）：普通原pure除Y²中心ν_d的全hKummer乘积、canonical-lift log G/p完整迹及Frob单位均精确。Sah保证全h单射；若v_pν有限，每mark的Swan=p^{h−v}−1。原étale[π]trace排除proper歧义，固定U仍被Frob投影杀；无穷非零未付。
 
 ## 当前推进
 
-继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43全深惰性Witt类已付，R44普通全深正文正在处理，未得跨p非零不当作完成。
+继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43全深惰性Witt类及R44普通全深公式均已付，未得跨p非零不当作完成。
 
 #17 R26的固定项数算子收缩已全文读，保留boundary与原外φ；#14 R52是anti Serre–Tate导数，R40是单barπ轴，不在未证明的比较下混用。#17 R16（7a32a4bb...，平滑校正8c8a7824...）已把原中央平均任意非零接到通常有限性，无须单位。
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 37ee3fea16faf00dc031eb5ee3b85eecde798617（台北21:05:41）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 5f460e9ab16fdc5e2bf367b937ff14e4475b2347（台北21:10:09）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 

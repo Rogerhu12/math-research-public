@@ -86,3 +86,11 @@
 - [R39：自对偶反圆分平面及原双源挠长度](results/R39-the-self-dual-anticyclotomic-plane-and-the-original-two-source-torsion-length.md)（b18eefa48bbdb560918bc914ed163294487e9949）：真实M上symplectic诱导及Lagrangian使D(0,Z,H)恒零。实际t_p为偶、t_p≥s137+s219−2，且t_p=h137+h219−|b137−b219|、Q=unit·Z^{t_p}h_c。无须h_c非零，t_p≤4即至少一条通常有限；未证无穷p的界。
 
 - [R40：原普通整曲线字符及étale同源特征条件](results/R40-the-ordinary-whole-curve-robert-character-and-its-etale-isogeny-eigencondition.md)（9e4183f6a1ea04fdc37caaf5b1ed0c90815a5660）：原纯轴loc多一阶零，使真实二次乘积来自base局部一维类；唯一可能Swan为p−1。原Frobenius descent排除unramified Kummer线，完整曲线AS式与真实étale [π] trace保留ordinary几何一维；非零即整个通常主部零。尚无无穷p非零。
+
+- [R41：实际Swan多项式与二次权首个存活位](results/R41-the-actual-swan-polynomial-and-the-quadratic-weight-break.md)（06d252fb2a02e967858cb39a344e7ac2947c0449）：有限原双packet与精确角权给真AS多项式；最高假位由原rank2同余消去。下一高break与原h_{p²}/p²首位相同，该位零仍可低break或高精度非零。
+
+- [R42：原通常余秩与rank-one signed挠部](results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md)（921c411688aa3424628c87bd481692f8b4697d46）：τ=h−b=2h−ord A，dim(Y/ZY)=原通常Sha余秩，故通常有限⇔ord A=2h，允许任意h。旧AH产品直接引用，未给跨p τ消失。
+
+- [R43：全精度原Robert检验的兼容Witt惯性](results/R43-the-all-depth-original-robert-tests-as-compatible-witt-inertia-classes.md)（c05b380a37ab80eb6e7085ee5b70f2db2d172b49）：深层等特征环、真范数过渡和角权下降给同一A¹上的兼容Witt字符；零惯性⇔基本层原乘积为p^h幂，全部零⇔原整X_d∈I³。任意精度非零足够，仍未给无穷非零。
+
+- [R44：全深普通原乘积与canonical lifts的精确分歧](results/R44-the-all-depth-ordinary-product-and-exact-canonical-lift-ramification.md)：原纯轴除Y²中心ν_d逐h给字面Kummer乘积。全曲线Frobenius值是同一原G的canonical-lift log/p与β_h的迹，明示单位不丢；Sah使restriction全h单射，Swan恰p^{h−v_pν}−1。étale trace保留proper线。ν的有限估价可检测，不需首位单位；无穷p仍未证明。
