@@ -1,0 +1,101 @@
+name: Pay the piecewise zero-jet bridge on the complete 716 cap
+on:
+  workflow_run:
+    workflows:
+      - Pay the new 716 common cap on its own complete continuous field
+    types:
+      - completed
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  piecewise-outer-bridge:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47040196468 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+      - name: Read current rules and pin the new exact kernel
+        shell: bash
+        run: |
+          git fetch --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/held10-716-piecewise/result"
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
+          sha256sum "$SRC/common_piecewise_spatial_bridge.cjs" "$SRC/verify_piecewise_spatial_bridge.cjs" "$SRC/common_5d3a_interface_bridge.cjs" >> "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
+          cat "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
+          test "$(sha256sum "$SRC/common_piecewise_spatial_bridge.cjs" | cut -d ' ' -f 1)" = ebcd3d3716a907dd867237db1c4d5babbd41db9dcab61df672f973effd19b488
+          test "$(sha256sum "$SRC/verify_piecewise_spatial_bridge.cjs" | cut -d ' ' -f 1)" = 3fd6ffb56b4dc2ccc394259d8fbb86537e5b24b29eb0103bf0b5419ce14d0a06
+          test "$(sha256sum "$SRC/common_5d3a_interface_bridge.cjs" | cut -d ' ' -f 1)" = c1048d4d1663fbfb0b29141794758b6b4c560b174398996c1b43c0d6327ce2c3
+      - uses: actions/download-artifact@v4
+        with:
+          name: held10-716-complete-own-cap-47040196468-1
+          run-id: 47040196468
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: ${{ runner.temp }}/held10-716-piecewise/paid
+      - name: Bind the same complete field and preserve the preceding bridge
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import gzip, hashlib, json, os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"held10-716-piecewise"
+          paid=root/"paid"; out=root/"result"
+          def data(path):
+              if path.exists(): return path.read_bytes()
+              return gzip.decompress(path.with_suffix(path.suffix+".gz").read_bytes())
+          def sha(b): return hashlib.sha256(b).hexdigest()
+          canonical="716ce4a25a791a191bdcb99a5f1249b1c9f064f83ac14303d07a879c927ff859"
+          jet="1ce2fe069e84cf7e6d5ba81f877e023ea33f15a632eafa5ab3549266e310313e"
+          field="3977a0f7e8b4157369b5817fe79ea6c432c0f36578f6f126422f01324436ee40"
+          assert sha(data(paid/"annulus/quintic.json"))==field
+          ib=data(paid/"outer-centered-interface.json")
+          bb=data(paid/"outer-centered-bridge.json")
+          i=json.loads(ib); b=json.loads(bb)
+          assert i["canonical"]==canonical and i["field"]==jet
+          assert b["canonical"]==canonical and b["stored_jet"]==jet
+          assert b["inputs"]["interface_sha256"]==sha(ib)
+          assert b["bridge_kernel_source"]=="c1048d4d1663fbfb0b29141794758b6b4c560b174398996c1b43c0d6327ce2c3"
+          assert i["sources"]["centered_kernel"]=="2b1a01f27ea62fbe01aca61c805f297bc9686a4e593efb7a58c00510d25603b7"
+          (out/"outer-centered-interface.json").write_bytes(ib)
+          (out/"outer-centered-bridge.json").write_bytes(bb)
+          binding={"canonical":canonical,"stored_jet":jet,"interface_file_sha256":sha(ib),"baseline_bridge_file_sha256":sha(bb),"layer":[1,64],
+                   "upstream_run":47040196468,"upstream_artifact":"held10-716-complete-own-cap-47040196468-1","quintic_file_sha256":field}
+          (out/"binding.json").write_text(json.dumps(binding,separators=(",",":"))+"\n")
+          print(json.dumps(binding))
+          for rel in ["complete-summary.json","continuous-geometry.json","annulus/inner-bridge.json"]:
+              (out/Path(rel).name).write_bytes(data(paid/rel))
+          PY
+      - name: Verify the independent exact kernel identities
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-piecewise-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-piecewise-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-piecewise-deno/node_modules/deno/deno" run --allow-all "$SRC/verify_piecewise_spatial_bridge.cjs"
+      - name: Consume the actual full interface and charge all geometric effects
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024 "$SRC/common_piecewise_spatial_bridge.cjs" \
+            "$RUNNER_TEMP/held10-716-piecewise/result/outer-centered-interface.json" \
+            "$RUNNER_TEMP/held10-716-piecewise/result/outer-centered-bridge.json" \
+            "$RUNNER_TEMP/held10-716-piecewise/result/binding.json" \
+            "$RUNNER_TEMP/held10-716-piecewise/result/outer-piecewise-bridge.json"
+          sha256sum "$RUNNER_TEMP/held10-716-piecewise/result/"*.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-716-piecewise-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-716-piecewise/result
+          if-no-files-found: error
+          retention-days: 60
