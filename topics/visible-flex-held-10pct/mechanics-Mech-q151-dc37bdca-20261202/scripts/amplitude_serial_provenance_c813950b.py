@@ -170,7 +170,34 @@ def read_seal(directory, manifest, origins):
         prior_readback,prior_tangent = readback,tangent
     return dict(directory=directory,host=host,seal=seal,seal_sha=seal_sha,checkpoint=checkpoint,
                 checkpoint_sha=checkpoint_sha,docs={leg:directory/file for leg,(file,_) in docs.items()},
-                details=details,small=small)
+                details=details,small=small,manifest_hashes=manifest["hashes"])
+
+def verify_parent_binding(child, ancestor):
+    """Match a seal's inline digest, or its certified parent ZIP receipt for a same-source continuation."""
+    seal = child["seal"]
+    if "parent_segment_sha256" in seal:
+        return seal["parent_segment_sha256"] == ancestor["seal_sha"]
+    if (seal["fingerprint"] != ancestor["seal"]["fingerprint"]
+            or seal["numerical_source"] != ancestor["seal"]["numerical_source"]):
+        return False
+    name = "verified_parent_archive_" + ancestor["host"] + ".json"
+    digest = seal["files_sha256"].get("out/" + name)
+    if not digest or child["manifest_hashes"].get(name) != digest:
+        return False
+    receipt = verified_json(child["directory"] / name, digest)
+    original = ancestor["seal"]
+    last = ancestor["checkpoint"]["steps"][-1]
+    return (receipt["status"] == "verified_original_parent_zip_before_native_step"
+            and str(receipt["run_id"]) == ancestor["host"]
+            and str(receipt["resuming_worker_run_id"]) == child["host"]
+            and receipt["segment_sha256"] == ancestor["seal_sha"]
+            and receipt["fingerprint"] == original["fingerprint"]
+            and receipt["numerical_source"] == original["numerical_source"]
+            and receipt["accepted_entries"] == original["accepted_entries"]
+            and receipt["verified_members"] == len(original["files_sha256"])
+            and receipt["last_entry_sha256"] == last["entry_sha256"]
+            and receipt["last_state_sha256"] == last["record"]["state"]["sha256"])
+
 
 def select_sealed(files, chosen_hosts=()):
     """Return requested canonical legs at the newest verified tip in each supplied lineage."""
@@ -221,7 +248,7 @@ def select_sealed(files, chosen_hosts=()):
             ancestor = bundle(parent,directory)
             n = this["seal"]["prior_accepted"]
             prior_steps = ancestor["checkpoint"]["steps"]
-            if (this["seal"].get("parent_segment_sha256") != ancestor["seal_sha"]
+            if (not verify_parent_binding(this, ancestor)
                     or this["seal"].get("parent_fingerprint")!=ancestor["seal"]["fingerprint"]
                     or n!=len(prior_steps) or this["checkpoint"]["steps"][:n]!=prior_steps
                     or this["seal"]["accepted_this_segment"]!=len(this["checkpoint"]["steps"])-n
