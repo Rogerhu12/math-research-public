@@ -547,3 +547,8 @@
 ### 保留原解析外皮的自由圆作用须通过曲率盘检验（2026-12-03）
 
 [准确障碍与解析认证条件](results/a-gaussian-curvature-disk-tests-whether-the-original-exterior-can-remain-in-a-free-circle-carrier.md)：闭环面自由等距S1的轨道不可缩，故闭盘内点的±K不能严格高于整边界。给真正熵零图存在、原外域间隔与K的有向公式。d883/e0be/e5b3首次只读既有19969谱、wholemesh和真γ定位有限候选盘；顶点gap和浮点投影winding只作候选，不把它当解析障碍或其他flex排除。
+
+
+### 真宽腰两完整或部分返回，以及旧窄腰误差归因（2026-12-03）
+
+[47043785996宽腰](notes/R938-broadened-waist-one-flux-complete-coarse-and-partial-fine-physical-return.md)：960到T但角Gram3.43e−5，1920最后完整圈.326517、后来步长失败未到T；稳定环68角Gram1.617e−10而径积2.925e−5，denseGauss1.05e−6。数值坐标失败不是几何排除，单环不能代表连续区域或跨层收敛。[47042443457原通量](notes/R938-the-actual-Codazzi-flux-cancellation-and-the-terminal-frame-moment-of-both-narrow-waists.md)只读已存圈，细通量累计差对真实GW矩相关.037137；不能把失败全归分拆抵消。全部真前缀和有符号六jet保存，后续0PDE冻结势连续后验，另从68圈C²续新的p″关断。
