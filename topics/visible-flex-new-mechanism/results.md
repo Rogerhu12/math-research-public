@@ -292,3 +292,6 @@
 
 
 [同真 J12 肩与完整浅正盘的两张真实闭嵌入球](results/a-genuine-embedded-sphere-joining-the-full-J12-shoulder-to-a-shallow-positive-polar-disk.md)：有理V=−19/20、τ=7/50，P=2/3与.37分别放于极高1.25与1.41；真肩的正径投影与浅盘真星图在球面方向上严格分离，开球内的真实端二jet桥给完整C²嵌入S²、D<2.94和旧真腰全O3材料位移>.93>.3D。保留片均支撑>.30且κ<10/3，桥曲率/整g/δE尚欠；不把原像重标记当图像变化。
+
+
+[整张真 J12 球面的严格原点支撑](results/the-free-spherical-bridge-can-preserve-the-strict-origin-support-on-the-entire-J12-sphere.md)：分支II以f=acos(.30/R)把支持>.30化为球面|∇f|<1；两真实边值各有全域严格Lipschitz延拓，跨圈值差<.437、距离>.44，保真C²端领的延拓/平滑给整面支持及D<2.94。真实材料端二jet保留。自由环的Hessian/双侧曲率与固定circle g仍未由此解决。
