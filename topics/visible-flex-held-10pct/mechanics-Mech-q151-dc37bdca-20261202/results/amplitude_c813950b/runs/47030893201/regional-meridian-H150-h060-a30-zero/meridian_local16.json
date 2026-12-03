@@ -277,6 +277,38 @@
             },
             "pass_2pct": true
           }
+        },
+        "G6": {
+          "initial_state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+          "initial": {
+            "U_J": 0.04375772167051485,
+            "Um_J": 0.001440160823479391,
+            "Ub_J": 0.042317560847035474,
+            "dU_dqx_N": -8.740886283116435,
+            "dU_dqy_N": 1.2194856728637427e-14,
+            "projected_gradient_dual_norm": 1.8536507543361145e-06
+          },
+          "initial_true_reference": {
+            "dual": 1.8544490502855683e-06,
+            "bordered_relative_residual": 4.712328750072574e-12,
+            "metric_id": "87b0fbf24c9944349fb11acfdb9e9c0a2568b9a94dc7c4d60b6ab338f496ac5e",
+            "native_quadrature_identity": "2ac53265d24530a2932a7aa8e608be79a0bde582b2596c86f371f91f7a0cb8c6",
+            "h_mm": 0.6,
+            "state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2"
+          },
+          "original_reference": {
+            "id": "87b0fbf24c9944349fb11acfdb9e9c0a2568b9a94dc7c4d60b6ab338f496ac5e",
+            "basis_signature": "polar-cubic-v1/64x64/cyl-even-through-24-v1/t-sha256-c39a2c62bd7c407b5a2d5b7df99ee6c24f3f592dbac06d030ee72558cd0af45a/polar-caps-v1",
+            "h_mm": 0.6,
+            "control_signature": "polar_caps/cap1024/ring1024",
+            "native_quadrature_identity": "2ac53265d24530a2932a7aa8e608be79a0bde582b2596c86f371f91f7a0cb8c6"
+          },
+          "chunks": [],
+          "N96_to_N192_initial_energy_change_J": {
+            "U_J": -1.3877787807814457e-17,
+            "Um_J": 8.673617379884035e-19,
+            "Ub_J": 1.3877787807814457e-17
+          }
         }
       }
     }
@@ -470,6 +502,6 @@
     0.9583333333333333,
     1.0
   ],
-  "stage": "central16_L64x64_G4_stationary",
-  "elapsed_s": 1193.5674305960001
+  "stage": "central16_L64x64_G6_initial_duals",
+  "elapsed_s": 1950.1627256010001
 }

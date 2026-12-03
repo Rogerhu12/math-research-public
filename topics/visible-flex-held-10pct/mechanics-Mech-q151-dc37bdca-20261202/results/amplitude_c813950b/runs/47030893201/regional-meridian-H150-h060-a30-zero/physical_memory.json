@@ -1,13 +1,14 @@
 {
-  "stage": "central16_L64x64_G4_stationary",
-  "elapsed_s": 1815.28,
+  "stage": "central16_L64x64_G6_initial_duals",
+  "elapsed_s": 2070.3,
   "sampled_physical_pid_peak_RSS_KiB": 3683584,
   "maximum_sampled_RSS_KiB_by_last_published_stage": {
     "before_numerical_receipt": 288,
     "verified_G4_G6_common_N192_axes": 2061004,
     "central16_L64x64_G4_initial_duals": 1486480,
     "central16_L64x64_G4_native_chunk": 1063848,
-    "central16_L64x64_G4_stationary": 1012540
+    "central16_L64x64_G4_stationary": 1020732,
+    "central16_L64x64_G6_initial_duals": 1443964
   },
   "sample_interval_s": 15,
   "process_returncode": null,
