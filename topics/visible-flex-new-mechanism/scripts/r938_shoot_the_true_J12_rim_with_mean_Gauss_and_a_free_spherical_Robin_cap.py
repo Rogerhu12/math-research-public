@@ -197,7 +197,7 @@ def band_read(field,count):
     accum[1:]/=(t[1:]-t[0])[:,None];accum[0]=power[0]
     return dict(power_prefix=accum,rms_prefix=np.sqrt(accum.sum(axis=1)),
                 gauss_peak_prefix=np.maximum.accumulate(peaks),kappa_prefix=np.maximum.accumulate(focal),area_ratio=area_ratio(field),
-                max_abs_angular_mean=np.max(abs(means)),circle_peak=peaks)
+                max_abs_angular_mean=np.max(np.abs(means)),circle_peak=peaks)
 
 
 def sample(co,count,shift):
@@ -478,12 +478,12 @@ def run(o,cfg,rep,push):
         end=f0['t'][-1];coarse=coarse[coarse<=end];fine=fine[fine<=end]
         ids=ids[:len(f0['t'])]
     rep['initial_mean_metric_second_jet_difference']=float(f0['acc'][0]-3*bank.tstar**2/16)
+    rep['baseline_file']=save_shape(o,bank,f0,ctrl,'true-rim-mean-Gauss-physical-shoot')
     rd=band_read(f0,cfg['output_angles']);rows,allrows=rank_caps(bank,f0,rd,cfg,cfg['initial_caps'])
     rep['baseline_shoot']=dict(t_end=f0['t'][-1],p_end=f0['p'][-1],v_end=f0['v'][-1],
         min_p=f0['p'].min(),v_range=[f0['v'].min(),f0['v'].max()],full_length_rms=rd['rms_prefix'][-1],
         full_length_peak=rd['gauss_peak_prefix'][-1],full_angular_mean=rd['max_abs_angular_mean'],area_screen=area_summary(f0['t'],rd['area_ratio']),
         full_energy=rd['power_prefix'][-1],eligible_cuts=len(allrows),selected_map=rows)
-    rep['baseline_file']=save_shape(o,bank,f0,ctrl,'true-rim-mean-Gauss-physical-shoot')
     push('restored-and-shot',rep['baseline_shoot'])
     if not rows:
         rep['status']='completed new mean-Gauss shoot; no eligible positive outlet';return
