@@ -1,0 +1,7 @@
+{
+  "plan_sha256": "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+  "driver_sha256": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+  "original_native_replayed_only": true,
+  "optional_gradient_pre_relax_steps": 24,
+  "original_full_source_tangent_required": true
+}
