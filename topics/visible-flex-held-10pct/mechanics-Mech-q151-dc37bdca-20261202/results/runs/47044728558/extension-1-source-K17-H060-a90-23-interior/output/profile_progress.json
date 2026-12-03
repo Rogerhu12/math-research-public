@@ -1,0 +1,92 @@
+{
+  "schema": "q151-h060-source-90-from-full-interior-v1",
+  "contract": "dd2ac0fd8408e84ef68efc02337262b04ace40cce5edf65536dd1b6278e29cc9",
+  "covered_original_ordinals": [
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224
+  ],
+  "incomplete_ordinals": [],
+  "failed_ordinals": [],
+  "all_25_fixed_radial_sections_passed": true,
+  "csv_sha256": "5d911bceb877b8b1efc54c9f7b53e124b144c42acb3f56e3877be9866f358a96",
+  "reused_accepted_endpoints": [
+    200,
+    224
+  ],
+  "new_interior_requested": [
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223
+  ],
+  "sampled_observations": {
+    "G3": {
+      "sampled_max_above_full_J": 0.0,
+      "energy_increases_on_descending_intervals": [],
+      "sampled_secant_force_range_N": [
+        9.316325585154429,
+        18.71953519803883
+      ],
+      "observed_endpoint_force_range_N": [
+        9.167770649646622,
+        19.067531694090686
+      ]
+    },
+    "G5": {
+      "sampled_max_above_full_J": 0.0,
+      "energy_increases_on_descending_intervals": [],
+      "sampled_secant_force_range_N": [
+        9.316325587880147,
+        18.719535207886196
+      ],
+      "observed_endpoint_force_range_N": [
+        9.167770663115231,
+        19.067531699466805
+      ]
+    }
+  },
+  "full_curve_physical_acceptance": false,
+  "scope": "One descending sampled branch, with fixed two-harmonic amplitude and six body-frame constraints. A blind G5 first variation, three energies and three integration-node peaks qualify each G3 field. Complete corrected Hessians, trial-space convergence, the ascending branch, unsampled extrema and continuous barriers are separate."
+}
