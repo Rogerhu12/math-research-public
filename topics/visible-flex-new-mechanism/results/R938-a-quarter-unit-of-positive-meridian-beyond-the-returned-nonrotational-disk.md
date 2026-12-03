@@ -50,3 +50,17 @@ The sign of the mixed entry refers to that chosen inward/outward frame conventio
 
 The old complete Cartesian disk and the three-step hard bridge have distinct finite definitions. Refining the IVP permits a same-label comparison of all six position jets on the old disk and on its new exterior. An ambient radial contraction used to bound the whole diameter preserves the positive-disk conclusion only where it is the identity. If active elsewhere its changed physical shape must be measured. Matching both physical jets on the remaining bridge, a common material metric there and the global signed-normal tube across that join are additional conditions.
 
+
+## Origin radius of this entire extended smooth donor
+
+Place its pole at $H e_z$, $H=1.41$. Write $\nu$ for the outward unit normal, so $\nu(0)=e_z$. Along each outward unit-speed material meridian $X''=-n\nu$, where $n=(c/P)(1-e^{-w}\cos 2u)>0$. Put $k=3.172$. The normal traverses spherical length at most $ks$, hence $\nu_z(s)\ge\cos(ks)$ throughout the stated arc. Write $s_*=\pi/(2k)>.495$. If $s_1<s_2$, then $n(s_2)\le2n(s_1)$: for $\cos2u\ge0$ the function $n$ decreases, and otherwise it lies between $c/P$ and $2c/P$. It follows that $Z'\le0$ on $[0,.627]$. In fact $-Z'(a)=\int_0^a n(s)\nu_z(s)\,ds$ is nonnegative up to $s_*$. Beyond $s_*$ the first part is at least $n(s_*)/(2k)$, whereas the possible negative part is at most $n(s_*)k(a-s_*)^2$, using $|\min(0,\nu_z(s))|\le k(s-s_*)$. The first part dominates. In particular $0<H-a\le Z\le H$ and $|X_h|\le a$. These two inequalities give $|X|<1.522$ for $a\le.57$.
+
+For $.57\le a\le.627$, we quantify the vertical drop. Since $q'\le 2c/P<k$, the previous lower bound on $w(q)$ gives $n\ge.21$ on $[0,.32]$ and $n\ge.26$ on $[0,.16]$. For instance use $w\ge .1941-(ks)^2(.1955)/4$, $c/P>.5865/.37001$ and the alternating exponential series for $1-e^{-w}$. Set
+$$
+ J(b)= .57b-b^2/2-\frac{k^2}{2}\big(.57 b^3/3-b^4/4\big).
+$$
+Twice integrating $Z''=-n\nu_z$, using $\nu_z\ge1-k^2s^2/2$ on these two initial intervals and the same bound on its negative part beyond $s_*$, yields
+$$
+ H-Z(a)\ge .21J(.32)+.05J(.16)-\frac{k^2}{6}(.627-.495)^3>.023 .
+$$
+Here the third term bounds $\int_{s_*}^a(a-s)n|\min(\nu_z,0)|ds$ using $n\le k$. Therefore $|X|^2\le(1.41-.023)^2+.627^2<1.523^2$. This is a bound for the true immersion in its fixed physical pose over the *whole* exterior. It is strictly inside the radius $6868847718148713/4503599627370496$. A finite Hermite and Fourier disk and any particular compression starting below $1.523$ have separate position definitions and require their own check.
