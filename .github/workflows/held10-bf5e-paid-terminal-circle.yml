@@ -1,0 +1,103 @@
+name: Held10 bf5e paid physical terminal circle
+'on':
+  workflow_run:
+    workflows: [Held10 bf5e independent actual Cartesian frame]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-paid-terminal-circle
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  terminal:
+    if: ${{ github.event_name == 'workflow_dispatch' || (github.event.workflow_run.id == 47052684562 && github.event.workflow_run.conclusion == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: 852fdea8b2cef6350b1ad731e4a26219fedd25ff
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Verify exact completed original parent runs
+      env:
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/paid-terminal"
+        mkdir -p "$P"
+        gh api repos/Rogerhu12/math-research-public/actions/runs/47048069684 > "$P/metric-parent-run.json"
+        gh api repos/Rogerhu12/math-research-public/actions/runs/47052684562 > "$P/frame-parent-run.json"
+        gh api repos/Rogerhu12/math-research-public/actions/runs/47052684562/artifacts > "$P/frame-parent-artifacts.json"
+        python3 - <<'PY'
+        import json,os
+        from pathlib import Path
+        p=Path(os.environ["RUNNER_TEMP"])/"paid-terminal"
+        for name,ident,source in [("metric",47048069684,"6d1b33fe789a9a60cfa55a3626e50718f1865b12"),("frame",47052684562,"5606d903b6019353d2ac9dc2dde30b088c255911")]:
+            r=json.loads((p/(name+"-parent-run.json")).read_text())
+            assert r["id"]==ident and r["status"]=="completed" and r["conclusion"]=="success"
+            assert r["run_attempt"]==1 and r["head_sha"]==source
+        arts=json.loads((p/"frame-parent-artifacts.json").read_text())["artifacts"]
+        selected=[a for a in arts if a["name"]=="held10-bf5e-cartesian-frame-47052684562-1"]
+        assert len(selected)==1 and not selected[0]["expired"]
+        (p/"original-frame-artifact.json").write_text(json.dumps(selected[0],indent=2)+"\n")
+        print(json.dumps({"original_frame_artifact":selected[0]["id"],"original_frame_digest":selected[0].get("digest")}))
+        PY
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        path: ${{ runner.temp }}/paid-metric
+        merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47052684562
+        name: held10-bf5e-cartesian-frame-47052684562-1
+        path: ${{ runner.temp }}/paid-frame
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/paid-terminal"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/terminal-rules" HEAD
+        git -C "$RUNNER_TEMP/terminal-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/terminal-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/terminal-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/terminal-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/terminal-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Extract exact physical cut words and both paid posterior states
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/paid-terminal"
+        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); expected={"extract_paid_shoulder_terminal_packet.cjs":"b8415fdf94b401886306970a83862622c5872e752b2b4d5139ddc6b05ee06463","certify_paid_shoulder_terminal.cjs":"2d2eae456244f747c6d41324f9b5db3d4e25217984f4cbee68020fd351ff759e"}; assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==v for n,v in expected.items())' "$S"
+        node --check "$S/extract_paid_shoulder_terminal_packet.cjs"
+        node --check "$S/certify_paid_shoulder_terminal.cjs"
+        node --max-old-space-size=1024 "$S/extract_paid_shoulder_terminal_packet.cjs" "$RUNNER_TEMP/paid-metric" "$RUNNER_TEMP/paid-frame" "$S" "$P/terminal-packet.json"
+    - name: Certify all terminal functions using explicit C0 posterior jets
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/paid-terminal"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/terminal-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 "$S/certify_paid_shoulder_terminal.cjs" "$P/terminal-packet.json" "$P"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-paid-terminal-circle-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/paid-terminal
+        retention-days: 90
+        if-no-files-found: warn
