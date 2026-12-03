@@ -1,0 +1,38 @@
+{
+  "scope": "Actual M11/L3 one-field complete deformed sections at source G3/128 and G5/256 with the original 48 control ring. No equilibrium or natural matrix recomputation.",
+  "actual_plan": {
+    "path": "parameters/amplitude_H060_two_actual_M11_low_angular_inputs_4f20805d.json",
+    "sha256": "bf423f4cedb9892bb27eceb38afe4eb5e30a91ae35ecfdaade670409e225b67b"
+  },
+  "sources": {
+    "scripts/amplitude_active_meridian_deformed_tangent_4f20805d.py": "dcc4d5be9d1cefc3f9afa5f72fe136279ab4ea076bdf8f5b900184d36c422568",
+    "scripts/amplitude_actual_deformed_section_4f20805d.py": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+    "scripts/koiter_block_tangent_kernel_4f20805d.py": "87f356c6adda9b91bfed0dc83296b46f41cb19ec9b61dd8c01baad9e5c477c1b",
+    "scripts/amplitude_saved_section_coordinates_4f20805d.py": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/amplitude_M7_complete_spectra_coordinate_recovery_4f20805d.py": "faf648180edebfc0624580575ed3ffa0be3735241d86933ea71e394841828a81",
+    "scripts/amplitude_actual_M11_low_anchor_angular_inputs_4f20805d.py": "96b84a3a6b51a855d0f2de0118071493cb287fb9f90290ca3bd933663d765471",
+    "scripts/amplitude_actual_M11_low_source_angular_union_4f20805d.py": "543164f8709228b4e050336d85b455d4134b64463a1a7a255c2d5b68a7c45bbe"
+  },
+  "angular_observation": {
+    "producer": "47205864405/1/H060-two-actual-M11-low-fields-G5-angular-128-to256/15779097474/b2953a13fc0a32cd0a7652272a1456278046ced07a4fcee8b7e2d204040cddae",
+    "source_commit": "213de2bc21412e6ea82751054290292b191b3ab4",
+    "entry_sha256": "543164f8709228b4e050336d85b455d4134b64463a1a7a255c2d5b68a7c45bbe",
+    "manifest_sha256": "f1f04bbbebd4b885f21fd1dad96235685334d4d84862a7f410225753fc558fab",
+    "summary_sha256": "71175482c7904589a1d6d1df3a68376d5e1925895c7da7bb608905821fc05e15",
+    "contract": "fa56f16c17a33654c45812e6e50185fe6ac9f9ecb17dde949b38aaf0debbfb6c",
+    "points": {
+      "well30": {
+        "x_sha256": "882d4ab037de1aa0b9687e6e01f51b99e2264c1595f79f03d85388daff0f9f8f",
+        "arrays_sha256": "21d2eccda90e4fc9905374c1e08f5b760acb290db8a3150397b6e855140a07d2",
+        "document_sha256": "263de60c4d3a5e1e3f7b50c19e48eb4fa3ad45554924fe1b02b288f3f3ca9fd4"
+      },
+      "zero90": {
+        "x_sha256": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+        "arrays_sha256": "8fc6028fd7922d69853342b0bd063f0e6b353871d317b114923f588032fa28a2",
+        "document_sha256": "ba1c4acc5ec15667d8edfce82011c74e7bc11def023a6ed40c7b6e2f68189a56"
+      }
+    }
+  }
+}
