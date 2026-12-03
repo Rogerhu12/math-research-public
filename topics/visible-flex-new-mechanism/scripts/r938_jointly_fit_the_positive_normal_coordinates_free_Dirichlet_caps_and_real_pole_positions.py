@@ -178,13 +178,19 @@ def boundary_audit(A,b,z):
     value=polar.dot(Z,xi)/cr
     normal=polar.dot(Z,er)
     sha=np.column_stack((ell,mix,radial,ka,-kru,kr))
+    _,Dr,Du,Drr,Dru,Duu=cap.six(np.array([cap.r]),u)[:,0]
+    N=np.cross(Dr,Du);N/=np.linalg.norm(N,axis=-1)[:,None]
+    physical=np.column_stack((-polar.dot(N,Duu)/p**2,polar.dot(N,Dru)/(cap.S*p),
+                              -polar.dot(N,Drr)/cap.S**2))
     return dict(rim_grid=u,matched_material_shape_columns=sha,
                 gauge_aligned_Dirichlet_difference=value,radial_Neumann_difference=normal,
-                full_density_j=j,full_normal_Y=Y),dict(
-       shape_differences=np.max(abs(sha[:,:3]-sha[:,3:]),axis=0).tolist(),
+                full_density_j=j,full_normal_Y=Y,Cartesian_cap_second_form_in_target_frame=physical),dict(
+       annulus_minus_auxiliary_spatial_shape=np.max(abs(sha[:,:3]-sha[:,3:]),axis=0).tolist(),
+       Cartesian_cap_minus_auxiliary_shape=np.max(abs(physical-sha[:,3:]),axis=0).tolist(),
+       annulus_minus_Cartesian_cap_shape=np.max(abs(physical-sha[:,:3]),axis=0).tolist(),
        auxiliary_Dirichlet_difference=float(abs(value).max()),auxiliary_Neumann_difference=float(abs(normal).max()),
        normal_shear_difference=float(abs((-kru-mix)).max()),
-       scope='Same original longitude, numerical spatial cap and annulus. A nonzero Dirichlet mismatch is recorded before using any equal-boundary DtN projection identity.')
+       scope='Same original longitude; auxiliary potential tensor, and independently the Cartesian disk second form in the prescribed metric frame. A nonzero Dirichlet mismatch is recorded before using any equal-boundary DtN identity.')
 
 
 def equal_angle(points,U,uq):
