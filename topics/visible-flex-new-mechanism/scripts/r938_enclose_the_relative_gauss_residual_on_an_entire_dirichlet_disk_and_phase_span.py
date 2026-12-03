@@ -5,7 +5,6 @@ evaluated in IEEE binary64 with an explicit forward-error charge. Matrix product
 are plain finite dot products; no approximate science is read as an enclosure.
 """
 from math import comb
-from fractions import Fraction
 import numpy as np
 from flint import arb, fmpq, ctx
 
@@ -136,6 +135,7 @@ class Validator:
         jets=[[list(map(ar,v)) for v in jet[k]] for k in (i,i+1)]
         b=[[ar(y) for y in v] for v in bound]
         worstA,worstC=0.,0.
+        diagmax=0.;offmax=0.
         for batch in range(0,len(self.phase_nodes),8):
             ctr=[];rad=[];hh=[];he=[]
             for t in self.phase_nodes[batch:batch+8]:
@@ -159,6 +159,8 @@ class Validator:
                 uncertainty=up(2*(abs(v)@er+e@(abs(co)+er)+(4*nc*2.**-53)*(abs(v)@abs(co)))+1e-265)
                 J.append(Ball(down(center-uncertainty),up(center+uncertainty)))
             xx,xy,yy=J
+            diagmax=max(diagmax,float(np.max(xx.magnitude())),float(np.max(yy.magnitude())))
+            offmax=max(offmax,float(np.max(xy.magnitude())))
             expand=lambda b:Ball(b.lo[:,None],b.hi[:,None])
             E,D,Eta,XiY=map(expand,(self.E,self.D,self.Y,self.xy))
             G=E+(1-h*h)*.5625*Eta
@@ -171,6 +173,12 @@ class Validator:
             if not np.isfinite(ac+cv):raise ArithmeticError('Nonfinite full-grid enclosure')
             worstA=max(worstA,ac);worstC=max(worstC,cv)
         bound=(self.p_factor*(ar(worstA)+ar(worstC)*self.tail)+self.c_factor*ar(worstC)*self.tail)/hmin
-        return dict(q=[float(l),float(r)],sample_A_plus_CQ=worstA,sample_C=worstC,
+        jfac=trig_factor(self.degree//2+1,len(self.x)-1)**2*trig_factor(5,self.nphase)
+        # sqrt(xi*eta)<=1/2 on the simplex. The nonpositive rank-one term of H0
+        # can be discarded for the upper bound; c A <= 1/(.84*.8).
+        lam=1/(arb(fmpq(84,100))*arb(fmpq(4,5)))+jfac*(ar(diagmax)+ar(offmax)/2)
+        detfloor=(1-bound)*(arb(16)/25)**2
+        return dict(hessian_upper=upper(lam),conditional_positive_hessian_lower=-upper(-detfloor/lam),
+            q=[float(l),float(r)],sample_A_plus_CQ=worstA,sample_C=worstC,
             uniform_relative_MA=upper(bound),upper_text=str(bound.upper()),polynomial_factor=upper(self.p_factor),
             determinant_factor=upper(self.c_factor),Q_tail=upper(self.tail))
