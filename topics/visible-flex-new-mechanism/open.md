@@ -88,3 +88,5 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 - **首次完整外域官返成功，未达等距：** [47016611888完整记录](notes/2026-12-03-actual-complete-exterior-and-its-full-harmonic-leaf-return.md)：5376旧点保留、全22228投影，19969/38582外域及双真实rim，H/全部18614正则PL高度单圈、21整叶；H=.1请求log-Gram7.9577，仍大。真正接续def0网格到±.015形成全补域，或直接从3e53旧H取方差/adjoint；旧外H/投影0重做。新材料计算与negative-shoulder run仍在列，完成标准未过。
 
 - **完整实域的两条无重复接续已main首发：** b4ca/923c/c9df在ARM读取3e53旧H，全部高度方差、一个物理adjoint、四个新±5e−5/±2.5e−5形；9baa/597e/74a在ARM恢复def0旧mesh，追加真实两肩到±.015，过完整link/方向后只解这个新Dirichlet域，再两个新±5e−5形。两者不重旧外H或投影。9baa新的肩查询用已成功5aae全site解，锁9fb实际恢复源/model身份。
+
+- **新唯一完整极桥输入已首发：** [792f0真材与双轴建设性余量](results/R938-a-small-round-polar-metric-with-a-physical-two-axis-bridge-of-common-length.md)。A=.10/W=1.83/单位盘R=.10/h10/11/极高1.155，从900a18真实t100000两representation恢复；p按一组固定C⁴分段给出，完整π周期Codazzi势上求强Gauss和同一物理O/极高单盘。244103 solver、4d1d定向几何、24df配置、cd56 ARM工作流；末0迭代只加密，另存桥/盘两个rim，旧逐经线盘仅独立诊断。双轴曲线不是全g解，参考D/reach不借新形；若失败消费新态继续。
