@@ -145,7 +145,7 @@ $$
 
 它要求原物理 $g$ 的材料作用 $P_\alpha$、真平 cuff、固定四标；不能对任意新 family 自动套用。对保留这些前提的同一完整图，全时嵌入/几何用原共轭和标记证明实例化即可。
 
-几何预算也不应变成固定对象的定义：$3.33$ 是当前 reach 证法的充分阈值，不是题面要求。若同一图的直接法管证明更短，可以改用；若能严格控制它与 R222 的全域 $C^2$ 差，也可用已付的严格几何余量传递，但必须真实支付全域差，不能从有限点“很接近”推出。该建议交由主代理选择，不由 global 另开局部计算。
+几何预算也不应变成固定对象的定义：$3.33$ 是当前 reach 证法的充分阈值，不是题面要求。真正的 reach 条件仍约束实际局部曲率半径：reach$\ge.1D$ 要求 $|\kappa_i|\le10/D$。避免把粗界误作障碍，不表示可以绕过真实曲率；[R200](../results/R200-keep-closed-family-curvature-reach-and-fixed-markers.md) 的正支撑法向层证明提供一条可复用的充分路径。若同一图的直接法管证明更短，可以改用；若能严格控制它与 R222 的全域 $C^2$ 差，也可用已付的严格几何余量传递，但必须真实支付全域差，不能从有限点“很接近”推出。该建议交由主代理选择，不由 global 另开局部计算。
 
 四标非同余论证还应与 reach 的预算分开：R212 使用四个可识别且互异的正高斯曲率峰，
 因此若某个未标记部件的主曲率粗界较大，可以直接验证它的高斯曲率仍低于最小标记峰，
@@ -170,6 +170,11 @@ $$
 - 通过 issue #19 与 new-mechanism 的 global 交换了[旧 q151 的 R154](../results/R154-q151-whole-material-and-image-distance.md)：该**同一原完整图**已有 $.10123706<\delta_{\rm mat}/D<.10124461$。其旋转配准后的整圈位置直径和 $\pi$ 周期使上界覆盖全相位；因此仅延长旧 q151 的相位不能达到相邻题的30%。R222 keep 不能移借该数。本轮完整读的 R199/R205/R212/R222 没有给 keep 同类上界；这不等于已排除仓库其余文件。交流记录：[7369406160](https://github.com/Rogerhu12/math-research-public/issues/19#issuecomment-7369406160)。
 - Ghomi–Spruck, *Rigidity of Nonnegatively Curved Surfaces Relative to a Curve*, IMRN 2020(17), 5387–5400, Theorem 1.1、Note 1.2、Theorem 5.1：[作者原文](https://ghomi.math.gatech.edu/Papers/rigidity.pdf)。正曲率处的曲线相合可给刚性，但定理要求 $C^{2,1}$、曲线位于正曲率域等前提；非负曲率扩展还要求零曲率集的完整性、内部性和正曲率域连通等。真实平 cuff 上的曲线不满足“曲线位于正曲率域”；故该定理不能把本题已解除的额外旋转开核心重新强加回来。[R227](../results/R227-a-fixed-rotational-open-core-cannot-extend-the-normalized-keep-collar.md) 对额外正曲率开核心的已有排除保持原范围。
 
+- 相邻 global 已明确指出另一份真正的全高模定理：[R935 — High angular spectral gaps on one analytic metric preserving finitely many meridian conditions](../../visible-flex-new-mechanism/results/R935-high-angular-spectral-gaps-preserving-finitely-many-meridian-conditions.md)，已全文读 commit `dda7be1013b26a157d4d4749c10bc272fdb72140`、blob `63dc1d86df39976e1dd8f073ecfa99e1525ae54d`。在有限约束满足文中内密度独立/强椭圆尾满秩假设时，它另选任意近的**一张解析参考度量**，使两个赤道奇偶的所有充分大角频算子距零至少 $[\log(2+m)]^{-2}$。这比指定有限模非共振更强，但没有有效首频、原先固定 keep 的结论、非轴迭代态的一致逆或有限余核方程。它可列为换对象时的工具，不能直接关闭 E。
+- 这一解析参考类也不能直接容纳当前真平开 cuff：在连通解析域上，解析高斯曲率若于非空开集恒零便恒零。当前保有非平区域的固定材料不是这个全局解析类；原真平开领不能仅以有限条件塞入其假设。若采用该选择定理，应重新支付完整构造与标记/幅度，而非继承 keep 的数值。交流见 [issue #18](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7369694283)，相邻[全局清单](../../visible-flex-new-mechanism/GAPS.md) 的有限与全频范围均保留。
+- Marcus A. Khuri, *Boundary value problems for mixed type equations and applications*, Nonlinear Analysis 74 (2011), 6405–6415，[作者原文](https://www.math.stonybrook.edu/~khuri/Khuri_NonlinearAnalysis.pdf)，Theorems 1.1–1.2：混型局部存在允许某些无限阶变号，但要核向量场对曲率的单调条件；文中线性逆有特定柱面 Dirichlet/斜导边值及小参数条件。其局部 $C^m$ 解域还可能随 $m$ 缩小。它没有替当前整个指定边值问题支付逆或接合，不能只因“混型 Darboux”相同就套用。
+- Wentao Cao、Jonas Hirsch、Dominik Inauen，*Isometric Immersions and Weak Solutions to the Darboux Equation*, arXiv:2508.05230v1 (2025)，[Theorem 1.1](https://arxiv.org/html/2508.05230v1)：在单连通有界域及 $|du|_g<1$ 下建立 $C^{1,\theta}$、$\theta>1/2$ 的弱 Darboux 解与等距浸入对应。它不是本文所缺的闭 $C^2$ 族存在/正则化定理，也不提供 reach。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -178,6 +183,6 @@ $$
 根 blob b9484a599d60e395cafa7258690df32bca330fc2，题 blob 97184886944bc839ebc52d95162523125f9608c8。
 独立窄部分 clone 已实际 git pull 成功到 **29f7476f4ebd1316fe96895ed71516d9884b1e2b**；随即真实读取两 README 的 blob，均与上述已读值相同，故无新差异。此前中断/空索引失败的 pull 不计成功。其后终端再次断连，exec 恢复等待45秒失败；未执行 commit/push，06:02 UTC 按根第8、17条以小文本接口发布本文件。API 未冒本机 pull。独立 clone 位于 /home，未改主代理索引或分支。
 
-第二、三次全局更新已完整读 R291 §8–10；§10 的正式提交为 `7185ed481e0d7d1c127cc9744b1f5170f53b6fb6`。§8–9 已读版本（blob `1a0bcc959942d540490ac992d39a3666df6c982d`），并核 R265/R278 的同一固定物理问题陈述。本次终端恢复探测仍返回无可用执行环境；06:11 UTC 只读接口 main 为 `a6c29d4a9d32635149c509a85b3af1d20b8bfa34`，双 README 仍为上述原 blob。本次只更新本独立小文本，实际 pull 基线仍是 29f7476f，不把接口读头改称 pull。没有新增局部数值任务，主要命题数仍为1。
+第二、三次全局更新已完整读 R291 §8–10；§10 的正式提交为 `7185ed481e0d7d1c127cc9744b1f5170f53b6fb6`。§8–9 已读版本（blob `1a0bcc959942d540490ac992d39a3666df6c982d`），并核 R265/R278 的同一固定物理问题陈述。本次终端恢复探测仍返回无可用执行环境；06:11 UTC 只读接口 main 为 `a6c29d4a9d32635149c509a85b3af1d20b8bfa34`，双 README 仍为上述原 blob。本次只更新本独立小文本，实际 pull 基线仍是 29f7476f，不把接口读头改称 pull。06:22 UTC 再次终端探测仍无可用环境；随后完成相邻全高模定理及两份 Darboux 原文的适用性核查。没有新增局部数值任务，主要命题数仍为1。
 
 每次新完整层、规则变化、其他会话给可直接使用的定理、或出现使固定对象不能完成的准确证据时，更新本表。下一次重点检查：主代理所选后继134真实输入是否同时完成 G.a–b，以及它的径向/角频精化是否真正形成同一完整闭族链。
