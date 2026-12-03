@@ -75,6 +75,24 @@ $$
 $$
 The ordinary chain rule applied to $C$ gives all second position derivatives. For external label displacement away from the waist one must use the corresponding *material* quarter shift in $u$ and the inverse $q(t,u)$.
 
+There is also a local form of the cross equation. Put $k=(I-\tau\tau^T)C_{qq}/a^2$ and $V=C_t^\perp$. Differentiating $B$ in $q$, the terms $\tau\cdot C_{tq}$ and $a_t$ cancel:
+$
+ B_q=a(C_t\cdot k+p'/p),\qquad B(t,0)=0 .
+$
+Thus $H=pV\cdot k+p'=0$ and $J=|V|^2-1=0$ are equivalent to exact isometry. Uniform directed bounds $|H|\le h,\ |J|\le j$ give $|B|\le Qh$, $||Y_t|^2-1|\le j+Q^2h^2$. In the orthonormal material basis the Gram defect has the exact spectral norm
+$
+ \tfrac12\big(|J+B^2|+\sqrt{(J+B^2)^2+4B^2}\big),\qquad
+ \det\big((dY)^TdY\big)_{\rm relative}=1+J .
+$
+To test a *part* of a latitude, the local-to-cross bound requires the entire path from its registered axis to the test interval.
+
+When $\kappa=|k|>|p'/p|$, write $J_\tau v=\tau\times v$. The two possible exact transverse velocities are
+$
+ V=\frac{-(p'/p)k+\ell J_\tau k}{\kappa^2},\qquad
+ \ell=\pm\sqrt{\kappa^2-(p'/p)^2}.
+$
+Indeed the material normal is $V\times\tau$, so $k=-(p'/p)V-\ell J_\tau V$. The full chord-coordinate velocity is $C_t=V+c\tau$, where differentiating $Z\cdot d=0$ fixes $c=(A'_0\cdot d+q d'\cdot d-Z\cdot d'-V\cdot d)/(\tau\cdot d)$. Such motion preserves the prescribed length: the first variation of length gives $L'=[C_t\cdot\tau]_0^1-\int V\cdot k\,ds=(p'/p)L$, since both boundary terms vanish. This converts the residual into a physical velocity mismatch. The signed square root degenerates at $\ell=0$; the original $H,J$ remain defined there. Advancing this curve in $t$ is not automatically a stable initial-value solver. In fact for fixed $p'/p$ the principal derivative of $V$ with respect to curvature variation in the normal plane is $\delta V=-(J_\tau V)(V\cdot\delta k)/(k\cdot J_\tau V)$. Its square is zero. The global boundary-value formulation can retain both original scalar equations.
+
 For a variation of the trial at fixed material, comparison and axes, write $D=\delta Z_1$. At fixed $q$ its actual position response is
 $$
  \delta C=\lambda\left[D-\Delta\frac{\int_0^1\tau\cdot D_q\,dq}{L_\lambda}\right],\qquad
