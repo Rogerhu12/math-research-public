@@ -1,0 +1,33 @@
+{
+  "contract": "df7c87ffa072f7988771a90c3d6e1860ba29e3269a4f20ff8b8e30abe91e74cb",
+  "states": {
+    "well30": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "states/well30/2468daf77dcc51fd27b33eb12dc9b4aa78ebd94697892cab3b0f24b9140131df.npz",
+        "x_sha256": "2468daf77dcc51fd27b33eb12dc9b4aa78ebd94697892cab3b0f24b9140131df",
+        "npz_sha256": "c4018d437ab6583e4ce5d0542e30b69960dc9a9ffb268422c69862b9dfb391c3",
+        "iteration": 22,
+        "contract": "df7c87ffa072f7988771a90c3d6e1860ba29e3269a4f20ff8b8e30abe91e74cb"
+      },
+      "complete": true,
+      "result_file": "well30_L3_result.json",
+      "result_sha256": "141555ca6a4db6ab26d1ac14693c695cc64a736204b127e2a38867254680394a"
+    },
+    "zero90": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "states/zero90/dbff12348a432c9b6d558946bcba463c6b0734c5fa82230861802b09ea293eae.npz",
+        "x_sha256": "dbff12348a432c9b6d558946bcba463c6b0734c5fa82230861802b09ea293eae",
+        "npz_sha256": "6842b77dfe669a96f12b95671eafabc8183a8464efcf73a3f25a61f2a93dd47a",
+        "iteration": 18,
+        "contract": "df7c87ffa072f7988771a90c3d6e1860ba29e3269a4f20ff8b8e30abe91e74cb"
+      },
+      "complete": true,
+      "result_file": "zero90_L3_result.json",
+      "result_sha256": "51c0a5e03be6edb79ea6e91ca426818c305342136a63447ba1a5366e2f44b471"
+    }
+  },
+  "complete": true,
+  "all_six_user_questions_complete": false
+}
