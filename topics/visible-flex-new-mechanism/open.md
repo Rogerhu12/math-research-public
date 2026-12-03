@@ -75,3 +75,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 - **2026-12-03 08:20 UTC，实际47064954150**：[首60局部Hermite](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)线性降.396但六非零步都被新曲率峰拒，冻结0；从保存plan分离全空间两Loewner违反行/控制真实C²，不重原LP。保护6fd6全部75圈r=.30四门采样均正，新连续包络可推进整个肩的reach。
+
+
+- **2026-12-03 08:25 UTC，实际全肩比较**：[47065501016两层mass](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)都越原cut68，在.3173/.31847才充分标量界不足；全部末端forcing已存，L未失正。将至cut68的连续系数/超解定向；末段用反号源消差或换输入，不重原两读。完整新帽允许选择较早同一真实纬线。
