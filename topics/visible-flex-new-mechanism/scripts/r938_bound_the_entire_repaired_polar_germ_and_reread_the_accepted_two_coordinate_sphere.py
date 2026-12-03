@@ -116,6 +116,83 @@ def get(root,p):
     return f
 
 
+def spline_derivative(knots,values,degree):
+    return knots[1:-1],[[degree*(v-u)/(knots[i+degree+1]-knots[i+1]) for u,v in zip(x,y,strict=True)]
+                        for i,(x,y) in enumerate(zip(values[:-1],values[1:],strict=True))],degree-1
+
+
+def de_boor(knots,values,degree,t):
+    from bisect import bisect_right
+    m=len(values);j=min(m-1,bisect_right(knots,t)-1)
+    work=[list(values[i]) for i in range(j-degree,j+1)]
+    for r in range(1,degree+1):
+        for k in range(degree,r-1,-1):
+            i=j-degree+k;alpha=(t-knots[i])/(knots[i+degree-r+1]-knots[i])
+            work[k]=[(1-alpha)*x+alpha*y for x,y in zip(work[k-1],work[k],strict=True)]
+    return work[-1]
+
+
+def intrinsic(knots,C,blends,negative_controls,arc,disk_controls,rim,ext,width,polar_radii,T,K,pole_separation):
+    """Obstruction for every exact thick realization keeping the two fixed antipodal poles."""
+    from scipy.interpolate import BSpline,BPoly
+    import r938_make_one_position_and_one_fixed_rotational_metric_for_two_moving_material_coordinates as atlas
+    xs=[exact(x) for x in knots];coeff=[[exact(v) for v in row] for row in C]
+    v=(xs,coeff,3);dv=spline_derivative(*v);ddv=spline_derivative(*dv)
+    lo,hi=exact(blends[1]),exact(blends[2]);cuts=sorted(set([lo,hi]+[s for s in xs if lo<s<hi]))
+    claim=100/pole_separation**2;best=None;extrema=[];witnesses=[]
+    for a,b in zip(cuts[:-1],cuts[1:],strict=True):
+        row=[]
+        for j in range(17):
+            t=a+(b-a)*j/16;lam,p=de_boor(*v,t);dl,dp=de_boor(*dv,t);_,d2p=de_boor(*ddv,t)
+            if min(lam,p)<=0:raise ArithmeticError('Nonpositive frozen metric')
+            kk=-(d2p*lam-dp*dl)/(lam**3*p);row.append((abs(kk),t,kk,lam,p,dl,dp,d2p))
+        one=max(row)
+        if best is None or one>best:best=one
+        extrema.append(dict(a=str(a),b=str(b),largest_sample_abs_K=up(one[0]),t=str(one[1])))
+        if one[0]>claim:
+            witnesses.append(dict(t=str(one[1]),K=str(one[2]),lambda_value=str(one[3]),p=str(one[4]),
+                                  lambda_prime=str(one[5]),p_prime=str(one[6]),p_second=str(one[7]),strict_excess=str(one[0]-claim)))
+    # Other charts supply numerical localization only. The strict conclusion above uses pure rational rows.
+    spline=BSpline(knots,C,3);disk=BPoly(np.moveaxis(disk_controls,1,0),arc,extrapolate=False)
+    neg=atlas.NegativeRadius(*negative_controls);hard=atlas.step;exponent=np.arange(disk_controls.shape[-2])
+    def right_radius(t):
+        r=T-t;d=r-rim;x=np.clip((d-ext)/width,0,1)
+        q=np.where(d>ext,rim+ext+width*(x-x**3+x**4/2),r)
+        q1=np.where(d>ext,1-3*x*x+2*x**3,1);q2=np.where(d>ext,(-6*x+6*x*x)/width,0)
+        A=disk(q);B=disk(q,nu=1)*q1[:,None,None];Z=disk(q,nu=2)*q1[:,None,None]**2+disk(q,nu=1)*q2[:,None,None]
+        A,B,Z=(v*exponent[None,:,None] for v in (A,B,Z));dot=lambda X,Y:.5*np.sum((X.conj()*Y).real,axis=(1,2))
+        p=np.sqrt(dot(A,A));dp=dot(A,B)/p;ddp=(dot(B,B)+dot(A,Z)-dp*dp)/p
+        w=np.sqrt(float(Fraction(str(K))));S=np.array([np.sin(w*r)/w,np.cos(w*r),-w*np.sin(w*r)])
+        p,dp,ddp=mix(S,np.array([p,dp,ddp]),hard(r,*polar_radii))
+        return np.array([p,-dp,ddp])
+    def left_radius(t):
+        a=neg.at(t);b=np.empty_like(t);c=np.empty_like(t)
+        for m,s in enumerate(t):
+            w=s/neg.T;j=min(np.searchsorted(neg.edges[1:],w,side='right'),3);z=(w-neg.edges[j])/neg.dx[j]
+            g=neg.gate[j](z);gy=neg.gate[j].deriv()(z)/(neg.T*neg.dx[j])
+            y=neg.peak*(neg.sum[j]+neg.dx[j]*neg.integr[j](z))/neg.sum[-1]
+            yp=neg.peak*neg.law[j](z)/(neg.T*neg.sum[-1])
+            b[m]=neg.vel(j,z);c[m]=.21*(yp*(1-g+g*np.cos(y))+gy*(np.sin(y)-y))
+        return np.array([a,b,c])
+    def mix(A,B,w):
+        f,df,ddf=w;D=B-A
+        return np.array([A[0]+f*D[0],A[1]+f*D[1]+df*D[0],A[2]+f*D[2]+2*df*D[1]+ddf*D[0]])
+    numerical=[]
+    for name,left,right in [('original negative shoulder',0.,blends[0]),('left quintic mixture',blends[0],blends[1]),
+                            ('right quintic mixture',blends[2],blends[3]),('finite disk and regular pole',blends[3],T-1.e-5)]:
+        t=np.unique(np.r_[np.linspace(left,right,257),T-arc[(T-arc>=left)&(T-arc<=right)]])
+        V=np.array([spline(t,nu=i) for i in range(3)]);I=np.array([np.ones_like(t),0*t,0*t])
+        if left==0:lam=I;p=left_radius(t)
+        elif name.startswith('left'):q=hard(t,blends[0],blends[1]);lam=mix(I,V[:,:,0],q);p=mix(left_radius(t),V[:,:,1],q)
+        elif name.startswith('right'):q=hard(t,blends[2],blends[3]);lam=mix(V[:,:,0],I,q);p=mix(V[:,:,1],right_radius(t),q)
+        else:lam=I;p=right_radius(t)
+        vals=-(p[2]*lam[0]-p[1]*lam[1])/(lam[0]**3*p[0]);i=int(np.argmax(abs(vals)))
+        numerical.append(dict(region=name,largest_sample_abs_K=float(abs(vals[i])),signed_K=float(vals[i]),t=float(t[i]),samples=len(t)))
+    return dict(fixed_pole_separation=str(pole_separation),necessary_maximum_abs_K=str(claim),pure_cubic_sample_peak=up(best[0]),
+                pure_cubic_extrema=extrema,strict_rational_witnesses=witnesses,exact_target_excluded_for_same_fixed_poles=bool(witnesses),
+                other_chart_samples=numerical,scope='A witness rules out exact isometric thickness and a limit with C2 convergence of the immersions and fixed poles. Sampled C0 metric error alone does not yield a Gauss-curvature comparison.')
+
+
 def main():
     pa=argparse.ArgumentParser()
     for k in ('config','input','out'):pa.add_argument('--'+k,required=True,type=Path)
@@ -129,10 +206,14 @@ def main():
     try:
         par=cfg['parent'];di=cfg['disk'];rr=cfg['polar_radii'];T=cfg['pole_time']
         parent=json.loads(get(root/'parent',par['summary']).read_bytes());get(root/'parent',par['state'])
+        with np.load(get(root/'parent',par['profile']),allow_pickle=False) as profile:
+            knots=profile['knots'].copy();coeff=profile['cubic_coefficients'].copy();blends=profile['reference_blends'].copy()
+            negative=profile['negative_controls'].copy()
         if parent['state']!=par['state'] or parent['final']['files']!=par['maps']:
             raise ValueError('A different accepted geometric state reached the polar read')
         with np.load(get(root/'disk',di['field']),allow_pickle=False) as d:
             arc=d['arc'].copy();C=d['coefficients'].copy();polar=d['polar'].reshape(-1).copy()
+            rim,ext,width=(float(d[k]) for k in ('rim','ext_linear','ext_width'));height=float(d['height'])
         if not (len(polar)==2 and arc[0]==0 and np.all(np.diff(arc)>0) and arc[-1]>rr[1]>rr[0]>0):
             raise ValueError('Invalid fixed pole')
         K=exact(np.prod(polar));cut=np.searchsorted(arc,rr[1])
@@ -144,6 +225,7 @@ def main():
                     C[:-1,0]+2*h*C[:-1,1]/5+h*h*C[:-1,2]/20,
                     C[1:,0]-2*h*C[1:,1]/5+h*h*C[1:,2]/20,
                     C[1:,0]-h*C[1:,1]/5,C[1:,0]],axis=1)
+        doc['intrinsic']=intrinsic(knots,coeff,blends,negative,arc,B,rim,ext,width,rr,T,K,2*exact(height));save()
         c0=B[0,0];v0=[[(fourier(B[0,1,:,z])[i]-fourier(c0[:,z])[i])*(5/exact(arc[1])) for i in (0,1)] for z in range(3)]
         m=C.shape[2]-1
         pos_center=bool(np.all(c0[1:]==0))
