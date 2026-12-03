@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–356。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–357。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -48,3 +48,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R355](results/R355-finite-control-through-the-whole-negative-body-to-a-true-positive-seam.md) 已将R354的预给有限观察推进到原宏体的真正严格正cut，包含整个负侧、实际过根、物质角变换和完整仿射空间周期。选定cut可比旧b_*更近根；实际C2 metric准备保外侧原metric。仍须冻结动力folded相位、建立可用的完整左侧函数空间/余核及与R353右图交点；有限submersion仍只给自己基点邻域，不消既有外帽误差。
 
 [R356](results/R356-exact-folded-rotation-and-independent-finite-physical-seam-control.md) 已消去R355的动力相位未冻项：真实有限频径向metric脉冲使普通state与有限一导任意小，而平方根光学平均给独立严格有号的真实translated相位柱。完整有限N解同时落原Ω15并保所有所选有限读数满秩。完整左侧Sobolev图/有限余核、有效非线性接合和同一闭体几何仍开；有限观测局部像不能代替预先给定的外帽误差。
+
+[R357](results/R357-true-short-positive-Jacobi-inverse-and-finite-loss-negative-reception.md) 已付宏平腰真实Jacobi在短严格正领圈的两端逆和根回负侧有限损失，保全独立mean、ordinary双源及实际共同流。此为构建完整左图提供真实局部逆，不能把任意正缝双迹当独立自由输入。剩下实际腰返回/有限余核、与右帽的全非线性接合和同一闭面的宏幅几何。

@@ -614,3 +614,5 @@
 - [R355. 宏平腰有限控制穿过整负体到真严格正缝](results/R355-finite-control-through-the-whole-negative-body-to-a-true-positive-seam.md)：物理quarter mean与两仿射反射保全frame/位置周期，真特征解析带往返及短raw过根给完整material有限观测满秩；e=0缩放的有限亚纯行正规化全部付。正缝可近根，不冒领旧b_*，未冻folded相位/未给纠错半径或完整左图。
 
 - [R356. 真folded目标相位与有限物理缝观测独立控制](results/R356-exact-folded-rotation-and-independent-finite-physical-seam-control.md)：严格负窗的N⁻²快metric源使全普通state/有限一导收敛原支，双腿光学平方根平均给严格有号相位柱；先冻结有限逆再取有限N，完整非线性压缩同时精确保原Ω及全部预给有限读数。保空间period与正侧metric，未消费旧匹配差或给整闭面。
+
+- [R357. 宏幅真Jacobi短正两端逆及负侧有限损失接收](results/R357-true-short-positive-Jacobi-inverse-and-finite-loss-negative-reception.md)：真共同流上全二行/独立mean精确消元，根横向相对误差<.27，零Dirichlet模型全频Neumann逆；根回负侧用有利q′/q阻尼得有限角导损失。保全源/端数据，尚非整个腰—帽边值问题或非线性零。
