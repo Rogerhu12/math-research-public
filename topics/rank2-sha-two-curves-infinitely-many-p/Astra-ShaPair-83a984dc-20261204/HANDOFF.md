@@ -32,7 +32,7 @@
 - R1/R2/R4/R8：完整mixed Hom有限Selmer为零，原weight-three Kato类给角向松弛线；实际扩张保持原usual条件，逐深保格检测compact cup。compact值及连接箭头对额外Sha方向的核仍未知。
 - R3/R5/R6/R7/R12/R13：同一F=Q√−150015内两原32旗属包及半属迹，所有原一次导数无条件落原MW Kummer；全好主部给profinite交替双向量。补点局部阶不反推原类阶，联合无限素支撑未证。
 - R9/R10：全usual Selmer的absolute tensor cup全深消失；指定ordinary CM分支原BF角投影全形式阶消失。不能分别外推到compact或惯性/critical-slope分支。
-- R11/R14/R15/R24/R27–R29：relative regulator保留原local lift；219自乘积五链已核，原cross cubic指定sections已排除；R29排除所有带Q点、任意正度映两原曲线的genus-two曲线（含全部Q-isogenous models），与#53既有构造合得最小genus=3。R27给实际二次点四函数链及整恒等式4z(P,Q)=−2Tr z(U′,V′)，R28把两个独立原rows送到两个已证analytic rank1、full Sha有限的219扭曲；不同二次特征的anti余项保留，#53属三Γ_*D=2z仍是对应。
+- R11/R14/R15/R24/R27–R29：relative regulator保留原local lift；所有有Q点的genus-two桥（含任意度和全部Q-isogeny模型）已排除，最小genus=3。R27给原二次trace四链4z(P,Q)=−2Tr z(U′,V′)；R28两独立rows的actual anti-219端点analytic rank1/full Sha有限，不同χ的真实修正仍须保留。
 - R16/R17：四原点的规范Heisenberg交换子在全CM torsion底域仍满，但全部原genus导数域已阿贝尔；原compact标记可唯一搬到真double-inert q的tame圈，其值不是原一次类q局部值。
 - R18/R19/R22/R23：原compact阶与实际除点域角向S类群阶精确相乘；two-layer ray重数M=t_at_b−δ−ε，usual s_d=2floor(t_d/2)。两原usual residual群正是同一真CM域conductor-two ray的指定分量，惰位用真均匀化参数证明break=1。local δ已算，ε及跨p上界未算；旧类数阈值归a091/R1。
 - R20/R21：原angular×elliptic的两个真CM成分与Euler因子已核；直接Q或Gaussian阿贝尔res/trace不能给原奇主导数。指定ordinary weight3×2 BF原投影与原Kato类同子模，其消失阶≥1+Sha余秩，是下界。
@@ -49,6 +49,8 @@
 
 - R35：原usual Sel_p(E_d/K)精确等于实际degree-p augmentation因子的有限Sha[ζ_p−1]；BF长度等于原Hall resolvent阶。全非异常split Gaussian辅助上B1恒零，原s≥4迫B2/B3均零；任一存活则原Sha[p∞]=0。有理degree-p cyclotomic补篇给真Mazur–Tate范数R与有限relative Sha的精确p-size，v_p(R)=1即成功；两个实际低矩的跨p非消失仍未证。
 
+- R36：配对split ratio的实际reference G经同一quartic下降到E685/E1095；真Hecke norm为单位倍固定rank1生成元。通常Selmer整控制与modp socle直接证每个p^e层MW各CM轴由该G生成、原层通常Sha[p∞]=0；已刊BT4.4再给各primitive简单零及全Sha有限。原F仍有待算的I/I²坐标，未推出两原成功。
+
 已核具体类群、finite-complex与R31实际几何/局部输入；其他塔/高度稿仍存notes。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
@@ -58,8 +60,8 @@
 - 终端及满盘曾中断，已发表结果均保留远端。21:37运行时重置清空`/tmp`和`/dev/shm`后，在原工作区重建极小shallow/tree-filter部分clone；公私真实pull成功，三份规则blob均未变。新的研究稿由代理备份恢复，未删除其他会话文件。评论曾触发secondary限流，退避后补发。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 115a731b96bad7f246e8e35b0cf1b5eaca710cec
-public_pull_utc: 2026-12-03T21:53:51.718645+00:00
+public_read_commit: 12cbccd9b35fb547891f5dbac094e0f6450ea347
+public_pull_utc: 2026-12-03T22:00:29.728443+00:00
 private_read_commit: 1c72c67aa8b23eaa022f515c1237f5d9b44162fd
 private_pull_utc: recovery pull completed and collected 2026-12-03 before 21:46:45 UTC
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
