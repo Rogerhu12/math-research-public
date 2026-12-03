@@ -78,6 +78,63 @@ def figure(base,planfile,expected,out):
     (out/'fold_figure_receipt.json').write_text(json.dumps(res,indent=2)+'\n')
 
 
+PATH_SHA='2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482'
+
+
+def resume_physical_driver(arguments):
+    """Preserve both wrapper/physical identities and restore the original physical field contract."""
+    from shutil import copy2
+    import amplitude_H060_signed_L2_path_segments_4f20805d as physical
+    from amplitude_nested_spectrum_4f20805d import fetch_members
+    original=physical.restore
+    if sha(Path(physical.__file__))!=PATH_SHA:
+        raise ValueError('Different actual physical path driver')
+    def authenticated(a,plan,contract,tmp):
+        if not a.resume:
+            raise ValueError('No signed producer on the wrapper-specific restore path')
+        run,attempt,case,number,signature=a.resume.split('/')
+        mf=json.loads((a.base/'results'/'runs'/run/f'extension-{attempt}-{case}'/'run.json').read_bytes())
+        if mf['script_sha256']==PATH_SHA:
+            return original(a,plan,contract,tmp)
+        if (mf['script_sha256']!=sha(Path(__file__)) or mf['job']['script']!=Path(__file__).name or
+            mf['case']!=case or str(mf['run_id'])!=run):
+            raise ValueError('Unknown outer workflow producer for path resume')
+        argv=mf['job']['args']
+        if '--plan-sha' not in argv or argv[argv.index('--plan-sha')+1]!=a.plan_sha:
+            raise ValueError('Different physical path plan under wrapper')
+        entries=mf['outputs']
+        small=[n for n in entries if n.startswith('points/') and n.endswith('/progress.json')]
+        for folder in ('G3_originals','G5_corrected'):
+            small.extend(n for n in (folder+'/first_block_validation.json',folder+'/bank.json') if n in entries)
+        small.append('path_source.json')
+        part,proof=fetch_members(a,a.resume,small,tmp)
+        meta=json.loads((part/'path_source.json').read_bytes())
+        if meta['contract']!=contract:
+            raise ValueError('Signed material, physical code or field chain no longer reproduces')
+        targets=set(small)
+        for n in small:
+            raw=json.loads((part/n).read_bytes())
+            if n.endswith('/progress.json'):
+                targets.add(raw['field']['member'])
+            elif n.endswith('/bank.json'):
+                targets.update(str(Path(n).parent/v['file']) for v in raw['shards'])
+        for n in targets:
+            if Path(n).is_absolute() or '..' in Path(n).parts:
+                raise ValueError('Invalid path member')
+        part,proof=fetch_members(a,a.resume,sorted(targets),tmp)
+        for n in targets:
+            dst=a.out/n
+            dst.parent.mkdir(parents=True,exist_ok=True)
+            copy2(part/n,dst)
+        audit=dict(actual_workflow_wrapper_sha256=mf['script_sha256'],physical_driver_sha256=PATH_SHA,
+                   physical_contract=contract,original_receipt_sha256=proof['receipt_sha256'],
+                   restored_signed_members=len(targets),original_partial_status_preserved=True)
+        (a.out/'physical_wrapper_resume.json').write_text(json.dumps(audit,indent=2)+'\n')
+    physical.restore=authenticated
+    sys.argv=[str(physical.__file__),*arguments]
+    physical.main()
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--figure-plan',type=Path,required=True)
@@ -88,11 +145,13 @@ def main():
     out=Path(rest[rest.index('--out')+1])
     base=Path(__file__).resolve().parents[1]
     entry=base/'scripts/amplitude_H060_signed_L2_path_segments_4f20805d.py'
-    expected='2d2d4020f157fd693806053a36bd6be63f3007dea48c8078d4c75bb5110a9482'
+    expected=PATH_SHA
     if sha(entry)!=expected:
         raise ValueError('The physical continuation driver differs')
     start=time.monotonic()
-    run=subprocess.run([sys.executable,str(entry),*rest],check=False)
+    command=([sys.executable,str(Path(__file__)), '--resume-physical-stage',*rest] if '--resume' in rest else
+             [sys.executable,str(entry),*rest])
+    run=subprocess.run(command,check=False)
     record=dict(path_driver_sha256=expected,path_exit_code=run.returncode,path_seconds=time.monotonic()-start)
     out.mkdir(parents=True,exist_ok=True)
     try:
@@ -105,4 +164,7 @@ def main():
 
 
 if __name__=='__main__':
-    main()
+    if sys.argv[1:2]==['--resume-physical-stage']:
+        resume_physical_driver(sys.argv[2:])
+    else:
+        main()
