@@ -24,7 +24,7 @@
 
 首全外域用原闭合盒的实际Hermite传播、真entropy KKT和完整有向annulus验证，保存实际投影/切网/Dirichlet H/叶态。其全正则PL容量与有限整叶全相位是离散诊断，不能代光滑曲面的全域误差。若已有切网，直接用真实rim标签接入整宽肩至±.015，得到**整个补域**的新Dirichlet问题；不能只优化外中环而遗留两肩。
 
-[全补域J和一次形状伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)已证明J=0等价于保护带完整相位能延为全局等距流，含双rim通量、C²及横向period。下一消费实际H计算全标高方差/最坏叶，并用保持双缝全部2jet的真实法速度，核新物理网格的有限差和伴随。法速度大步必须重新控制真实D和全几何，不借肩部旧包络。
+[全补域J和一次形状伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)已证明J=0等价于保护带完整相位能延为全局等距流，含双rim通量、C²及横向period。下一消费实际H计算全标高方差/最坏叶，并用保持双缝全部2jet的真实法速度，核新物理网格的有限差和伴随。法速度大步必须重新控制真实D和全几何，不借肩部旧包络。[全空间凸包变形](results/clamped-convex-combinations-preserve-the-true-diameter-during-whole-complement-shape-search.md)现用真γ锚、非负B样条和开放保护领，严格保D不增并给ε(1+6D*/h)<1的嵌入预算；消费收到的真实shape力可直接挑新方向。真锚与dyadic云、binary64显示三层误差分开，新增reach和精确J零门仍独立。
 
 [单一C²图修双缝](results/one-clamped-harmonic-cylinder-chart-repairs-both-true-rims-for-every-material-phase.md)给Ω及A的明确**全部相位**误差上界。现候选未有足够小的全域Ω，只有部分PL读数。L²→sup另需独立连续W0/Kp/Kt；最后同g条件不能由这个近似上界单独推出。条件性的C²α真嵌入紧序列/J→0定理也尚未提供序列。五标仅用于原两螺旋plateau覆盖的规定相位区间。
 
