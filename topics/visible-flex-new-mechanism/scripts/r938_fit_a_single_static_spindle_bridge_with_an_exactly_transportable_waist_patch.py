@@ -99,6 +99,17 @@ def cap_sites(cap,H):
     return np.vstack((X.reshape(-1,3),[0,0,H])),np.vstack((N.reshape(-1,3),[0,0,1]))
 
 
+def parent_disk_read(cap,H,opt):
+    row=prev.disk_data(cap,H,opt)
+    r=np.linspace(cap.r/48,cap.r,48);u=(np.arange(101)+.17)*2*np.pi/101
+    A=polar.angular(cap.data(r),u)
+    B=polar.angular(cap.data(r),u+np.pi)
+    A[...,2]+=H;B[...,2]+=H
+    row.pop('antipodal_D_lower')
+    row['actual_upper_lower_sampled_diameter_lower']=max(2*H,float(np.linalg.norm(A-B*np.array([1,1,-1]),axis=-1).max()))
+    return row
+
+
 def signed_chords(cm,S,W):
     # Quarter-domain bridge mirrors and complete disk include both hemispheres.
     X,T,U=W[:3];N=np.cross(U,T);N/=np.maximum(np.linalg.norm(N,axis=-1),1e-15)[...,None]
@@ -124,7 +135,7 @@ def selection(clock,patch,wa,caps,controls,opt):
     for i,(q,cap) in enumerate(zip(np.linspace(0,1,5),caps,strict=True)):
         c=SimpleNamespace(wa=wa,cap=cap,stem=0.,s0=0.,L=clock.L,H=1.)
         window=family.placement(c,cap,B)
-        parent_metrics=prev.disk_data(cap.parent,c.H,opt)
+        parent_metrics=parent_disk_read(cap.parent,c.H,opt)
         projected_metrics=prev.disk_data(cap,c.H,opt)
         lower=max(opt['height_floor'],window['H_lower']);upper=min(opt['height_ceiling'],window['H_upper'])
         trial=[];row=dict(phase=float(q),directional_window=window,allowed=[lower,upper],trials=trial,reference_H=c.H,real_parent=parent_metrics,\n                 projected_disk=projected_metrics,physical_sixjet_projection_envelope=cap.projection_delta)
@@ -223,7 +234,7 @@ def main():
             row=dict(index=j,chosen_alpha=pick['alpha'],model=info,trials=trials,definition=persist(f'static-step-{j}.npz'))
             doc['steps'].append(row);save()
         doc['final_all_meshes']=[summary(g) for g in grids]
-        doc['disk']=prev.disk_data(cm.cap,H,opt);doc['parent_disk_at_selected_height']=prev.disk_data(cm.cap.parent,H,opt);doc['waist']=prev.waist_data(wa,0.)
+        doc['disk']=prev.disk_data(cm.cap,H,opt);doc['parent_disk_at_selected_height']=parent_disk_read(cm.cap.parent,H,opt);doc['waist']=prev.waist_data(wa,0.)
         doc['pairs']=signed_chords(cm,grids[-1],grids[-1].state(c,amount))
         doc['definition']=persist('selected-static-sphere.npz')
         doc['status']='complete';save()
