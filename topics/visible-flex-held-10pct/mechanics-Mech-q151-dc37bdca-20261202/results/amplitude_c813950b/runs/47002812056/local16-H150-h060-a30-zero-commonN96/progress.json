@@ -5,12 +5,21 @@
   "level": "P-F24-local16",
   "mode": "fixed",
   "label": "local16-H150-h060-a30-zero-commonN96",
-  "at_utc": "2026-12-03T00:32:59.073324+00:00",
-  "elapsed_s": 180.80986859499998,
+  "at_utc": "2026-12-03T00:36:02.985164+00:00",
+  "elapsed_s": 364.721706327,
   "process_returncode": null,
-  "output_lines": 1,
+  "output_lines": 10,
   "last_output": [
-    "{\"stage\": \"verified_G4_G6_common_N96_axes\", \"elapsed_s\": 0.00043911000000207423}"
+    "{\"stage\": \"verified_G4_G6_common_N96_axes\", \"elapsed_s\": 0.00043911000000207423}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3584, \"states\": 1, \"elapsed_s\": 2.899662971496582}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3584, \"states\": 1, \"elapsed_s\": 5.240249156951904}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3584, \"states\": 1, \"elapsed_s\": 7.5337443351745605}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 960, \"total\": 3584, \"states\": 1, \"elapsed_s\": 9.812817573547363}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1280, \"total\": 3584, \"states\": 1, \"elapsed_s\": 12.078631162643433}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1600, \"total\": 3584, \"states\": 1, \"elapsed_s\": 15.103528022766113}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1920, \"total\": 3584, \"states\": 1, \"elapsed_s\": 18.687122106552124}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2240, \"total\": 3584, \"states\": 1, \"elapsed_s\": 22.268280029296875}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2560, \"total\": 3584, \"states\": 1, \"elapsed_s\": 25.85316824913025}"
   ],
   "status": "progress only; not acceptance"
 }

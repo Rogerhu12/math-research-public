@@ -3,12 +3,12 @@
   "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
   "label": "local16-H150-h060-a30-zero-commonN96",
   "stage": "progress",
-  "at_utc": "2026-12-03T00:32:59.105854+00:00",
+  "at_utc": "2026-12-03T00:36:03.018140+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
     "meridian_local16.json": "c6a2a4299ac4710990e3cbb20e49c56cc69d8a538d0ad9fec6cff759f6720382",
-    "progress.json": "d6cd41461c9099fcced6ac5dc38972638725cde0e5f99145e47d6d8c44da85f3"
+    "progress.json": "b2aa20ec3e005b1b7f090feecb7c3d4ffdaf8c18a4b9f2f3b7f149710964c9bb"
   },
   "copied_small_files": [
     "meridian_local16.json",
