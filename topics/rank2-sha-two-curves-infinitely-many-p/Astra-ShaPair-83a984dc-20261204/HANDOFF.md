@@ -15,6 +15,7 @@
 - Kim 2609.15328v2 Theorem 1.1 的 non-CM/残余满像前件不适用；Castella 原广义 Kato 类非零仍是待证输入。源会话已核的普通主猜想、低余秩逆定理不自动补该非零。
 - 新核Tian–Yuan–Zhang (Asian J.Math.21,2017) Th1.4及Stevenhagen (MPCPS172,2022) Th3.1/(16)，只用于R28两个实际反不变端点。
 - 增量已核Bley/BKS、Bullach–Hofer、Bullach–Macías Castillo的已刊有限层输入；Fuchs–Hsu–Rickards–Schindler–Stange (Acta Arith.222,2026) §3.1/Prop3.8提供真实squarefree辅助素族，已用于R26，未代替原无限研究素结论。
+- 新核已刊BSS II (ANT20,2026,1677–1726) Cor6.21/6.18及全部实际假设用于R34；BSS IV仍为预印本，未作黑盒。
 - 在所查范围没有发现覆盖本题的现成完整证明；这不是穷尽文献的断言。指定 RH/Dirichlet GRH 的五项 Lean 结论只按其复零点范围使用，本轮尚未调用。
 
 ## 已读接续与分工
@@ -41,6 +42,8 @@
 
 - R33：split λ、p|Nλ−1、p>(Nλ)^0.67的真全部Hall平均，两行在同p同位为unit，且任一普通轴/惰性位的辅助Frob均非1；已付峰值、Gaussian短积计数、范数、固定+1素族。p的分裂型未预定，原B1/B2和I阶≤2未证。
 
+- R34：对R33同族两种研究p，已刊BSS II+实际first jet给整个上层ψ类群modp维≤p−1；r≥3时真once/twice-divided单位各有非零Kummer像，并有p²构造的一次finite–singular邻边。原base strict测试只见trace(x)=0，不给原usual≤2。
+
 主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
@@ -48,7 +51,7 @@
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
 - 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
-- 20:07 UTC评论403后二级限流退避，20:26恢复树/提交，20:46评论恢复，#55已补R27–R30提交号并向#52/#53同步。20:56再次尝试终端仍无可用环境。20:54–20:59接口补存Hall/BSS和实际regulator全文notes；逐次lease拒绝均重新读当前树，无force。
+- 20:07 UTC评论403后二级限流退避，20:26恢复树/提交，20:46评论恢复，#55已补R27–R30提交号并向#52/#53同步。20:56及21:10尝试终端仍无可用环境。20:54–20:59接口补存Hall/BSS和实际regulator全文notes；逐次lease拒绝均重新读当前树，无force。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
@@ -57,6 +60,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 8b3223d994c4099e4292bb9532cb48632ffbedd7
+public_api_read_commit: 156c5bfbbbcba895a62599bcf11e8775a4619096
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T21:07:45Z
+api_rule_check_utc: 2026-12-03T21:14:25Z

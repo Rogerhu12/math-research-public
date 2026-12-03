@@ -75,3 +75,8 @@ Comments recovered at20:46 UTC: #55 receipt7391766923 carries R27–R30; #53 rec
 ## 2026-12-03T21:07:45Z — R33 true full Hall primitivity
 
 Independently checked the original dyadic pole, short Gaussian-product count and all norm inequalities in the actual full prime-to-p projection. Opened published KPS (3.7), Lemmas3.2–3.3 and its0.49999 integration, plus Xi Lemma3.2 and4.1 verifying fixed residue+1; the progression proof retains modulus4. Both original Hall values have a common p-unit place, and the auxiliary non-anomaly holds on every study axis by the exact Gaussian norm contradiction. The study prime's ordinary/inert type remains unrestricted. R32 was confirmed on main at8a547e8d0799650fad3f62568299603b53958a92 with issue55 receipt7392199322 and issue53 receipt7392199721. Main/rules reread at becc36176f5289d9de63112de9c0ebf7f76c91f9; no actual terminal pull occurred.
+
+
+## 2026-12-03T21:14:25Z — R34 published finite Euler-system application
+
+Root and global audit independently read the accepted BSS II text and verified Hypotheses4.2,4.7,6.4,6.14, Corollaries6.21(i)/6.18(ii) and Theorem6.15 against the actual character and local data. The proof supplies a real core vertex, saturated ambient, exact original inert/ordinary first jet, genuine p and p² unit divisions, full upstairs residual class dimension<p, and a cohomological first neighbor. It retains the zero trace against original restricted strict classes. No BSS IV preprint black box or unstated ETNC is used. R33 was confirmed at3e066b6fc61ed317ac4f926c7b729b8ed188294d (issue55 receipt7392338757, issue52 receipt7392339218). At21:10 the terminal still had no usable environment. Rules unchanged at156c5bfbbbcba895a62599bcf11e8775a4619096; API receipt is not a real pull.
