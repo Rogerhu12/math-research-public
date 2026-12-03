@@ -1,0 +1,26 @@
+{
+  "type": "ValueError",
+  "message": "Different control, complete dimension or original spectrum classification",
+  "frames": [
+    {
+      "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "line": 219,
+      "function": "main"
+    },
+    {
+      "file": "contact_F15_K20_K24_from_terminal_4f20805d.py",
+      "line": 30,
+      "function": "run"
+    },
+    {
+      "file": "contact_held_signed_terminal_4f20805d.py",
+      "line": 53,
+      "function": "terminal"
+    },
+    {
+      "file": "contact_F15_30deg_fine_4f20805d.py",
+      "line": 28,
+      "function": "check"
+    }
+  ]
+}
