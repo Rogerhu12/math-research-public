@@ -325,6 +325,25 @@ def read_K24_pair(a):
     except OSError as exc:print('K24 auxiliary receipt could not be written:',type(exc).__name__,flush=True)
 
 
+def read_H080_sync_archive(a):
+    """Reduce the independent native 0.8-mm synchronous artifact in its own directory."""
+    dest=a.out/'held_h080cs';dest.mkdir(exist_ok=True,parents=True)
+    grid=a.grid_dir/'received-H080-sync';grid.mkdir(exist_ok=True,parents=True)
+    worker=BASE/'scripts/contact_held_physical_readback_received_4f20805d.py'
+    plan=BASE/'parameters/contact_h080_compliant_sync_independent_archive_4f20805d.json'
+    start=time.monotonic();status=dict(new_equilibria=0,original_artifact_id=15734418475)
+    try:
+        check(digest(worker)=='e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb' and
+              digest(plan)=='63f1adf331f4b75f161325f6ee6e39c0962e0aa86ecf963c3f411fbb7b8d2694','Different signed native 0.8-mm synchronous reader')
+        proc=subprocess.run([sys.executable,str(worker),'--out',str(dest),'--grid-dir',str(grid),'--plan',str(plan),
+                 '--plan-sha256',digest(plan),'--include-original-compact'],check=False,timeout=600)
+        status.update(exit_code=proc.returncode,completed=proc.returncode==0)
+    except Exception as exc:
+        status.update(completed=False,error=type(exc).__name__,message=str(exc)[:350])
+    status['seconds']=time.monotonic()-start
+    save(dest/'independent_stage.json',status)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     for key in ('cache','out','grid-dir','plan'):p.add_argument('--'+key,type=Path,required=True)
@@ -332,6 +351,7 @@ def main():
     p.add_argument('--kernel-cache-mib',type=float,default=6500.);p.add_argument('--tile-rings',type=int,default=4)
     p.add_argument('--resume-artifact-id',type=int);p.add_argument('--resume-zip-sha256')
     p.add_argument('--read-two-K24-fields',action='store_true')
+    p.add_argument('--read-H080-compliant-sync-archive',dest='read_sync_archive',action='store_true')
     a=p.parse_args()
     if bool(a.resume_artifact_id)!=bool(a.resume_zip_sha256) or min(a.minutes,a.tile_rings)<=0 or a.kernel_cache_mib<0:
         p.error('Invalid source or resume parameters')
@@ -341,9 +361,18 @@ def main():
                  frames=[dict(file=Path(f.filename).name,line=f.lineno,function=f.name) for f in traceback.extract_tb(err.__traceback__)[-6:]]))
         raise
     finally:
-        if a.read_two_K24_fields:
-            try:read_K24_pair(a)
-            except Exception as exc:print('K24 auxiliary stage:',type(exc).__name__,str(exc)[:200],flush=True)
+        stages=[]
+        if a.read_two_K24_fields:stages.append(read_K24_pair)
+        if a.read_sync_archive:stages.append(read_H080_sync_archive)
+        if stages:
+            try:
+                from concurrent.futures import ThreadPoolExecutor
+                with ThreadPoolExecutor(max_workers=len(stages)) as pool:
+                    pending=[(stage.__name__,pool.submit(stage,a)) for stage in stages]
+                    for name,future in pending:
+                        try:future.result()
+                        except Exception as exc:print(name,type(exc).__name__,str(exc)[:200],flush=True)
+            except Exception as exc:print('Independent archive stages:',type(exc).__name__,str(exc)[:200],flush=True)
 
 
 if __name__=='__main__':sys.exit(main())
