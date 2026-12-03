@@ -1,0 +1,121 @@
+{
+  "schema": "q151-signed-multithickness-fixed-path-v1",
+  "contract": "d7b73c0b67dbc060d6ea66cc0b32bdaa008e6f5e17dd4d56142907981b514473",
+  "points": {
+    "D150_h060-a30-i00": {
+      "result": "points/D150_h060-a30-i00/point_result.json",
+      "result_sha256": "b5f46afff70c79bf99f477083fed4610c31135ba84cf3821c9ddffa5de08e56c",
+      "field": {
+        "member": "points/D150_h060-a30-i00/states/41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793.npz",
+        "x_sha256": "41bf5a272d0128114e7ef6573cfb5fde2abce78fe6b3a68090a9f283a5027793",
+        "npz_sha256": "6951695b4e9eb21944619410f7fddc5d5776d64abf070b30377a5b2006e7a7dd",
+        "iteration": 35
+      },
+      "G3_status": "G3_assessed",
+      "source_stationarity_both": true,
+      "chain_source_qualified": true,
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "D150_h060-a45-i00": {
+      "result": "points/D150_h060-a45-i00/point_result.json",
+      "result_sha256": "e0d18deebba90d951d8bd61acb8febcb2dc5a3396374a58f8b97c8c83bd55c63",
+      "field": {
+        "member": "points/D150_h060-a45-i00/states/ff9efea8f9973c3cbec9fd2533e9da979217ce4d2aa6d70d748ba5d83f132cf6.npz",
+        "x_sha256": "ff9efea8f9973c3cbec9fd2533e9da979217ce4d2aa6d70d748ba5d83f132cf6",
+        "npz_sha256": "6842dd2ea8cc6943b5ea068be01ce27aea6351621b597f3957855fece7356f2c",
+        "iteration": 44
+      },
+      "G3_status": "G3_assessed",
+      "source_stationarity_both": true,
+      "chain_source_qualified": true,
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "D150_h060-a60-i00": {
+      "result": "points/D150_h060-a60-i00/point_result.json",
+      "result_sha256": "3f2906e681acc6ce2a3cc8f801c800aadd62519caec0cd6f3d83c9350d740c9e",
+      "field": {
+        "member": "points/D150_h060-a60-i00/states/657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024.npz",
+        "x_sha256": "657e84e1cc0fcf5c6638d778e1862753adef98b67bb5a7d512685825ff773024",
+        "npz_sha256": "25304753fcafd5a090869d0e3d5a1e4336913cf63eae3eeb4047261720670266",
+        "iteration": 49
+      },
+      "G3_status": "G3_assessed",
+      "source_stationarity_both": true,
+      "chain_source_qualified": true,
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    },
+    "D150_h060-a90-i00": {
+      "result": "points/D150_h060-a90-i00/point_result.json",
+      "result_sha256": "bbd8fbd2f626cf93ffc95aedb23e6de754288f80c03e79745c4da57201bb6f3e",
+      "field": {
+        "member": "points/D150_h060-a90-i00/states/a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df.npz",
+        "x_sha256": "a819e8d8cd744789b4f8f27cd5c5a2477cd5f1d43b5eecbfc5a2d4a9be7b91df",
+        "npz_sha256": "5ce40ec6082a44f3ca68ca0806d4a18f25933b07e5b23ebddff17110448cbd63",
+        "iteration": 57
+      },
+      "G3_status": "G3_assessed",
+      "source_stationarity_both": true,
+      "chain_source_qualified": true,
+      "rule_2pct": true,
+      "mid_and_both_2pct": true,
+      "each_surface_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      }
+    }
+  },
+  "full_amplitude_observations": {
+    "D150_h060": {
+      "30": {
+        "actual_full_amplitude_mm": 7.4225339342057755,
+        "G3_reaction_N": 7.558733389916881,
+        "G5_reaction_N": 7.558733390505704,
+        "G5_U_J": 0.047121755706473506,
+        "stationary_both": true
+      },
+      "45": {
+        "actual_full_amplitude_mm": 7.422533934205773,
+        "G3_reaction_N": 12.859067467723102,
+        "G5_reaction_N": 12.859067470130858,
+        "G5_U_J": 0.08697148642258803,
+        "stationary_both": true
+      },
+      "60": {
+        "actual_full_amplitude_mm": 7.422533934205769,
+        "G3_reaction_N": 17.09288587170974,
+        "G5_reaction_N": 17.09288587645598,
+        "G5_U_J": 0.12247079237655716,
+        "stationary_both": true
+      },
+      "90": {
+        "actual_full_amplitude_mm": 7.422533934205772,
+        "G3_reaction_N": 20.687974883421987,
+        "G5_reaction_N": 20.687974890927013,
+        "G5_U_J": 0.15492474044738835,
+        "stationary_both": true
+      }
+    }
+  },
+  "requested": 4,
+  "actual_assessed": 4,
+  "budget_states": [],
+  "unresolved": [],
+  "all_requested_states_source_qualified": true,
+  "new_equilibria_at_H150_h060_or_alpha0": 0,
+  "complete_five_curves_or_displacement_space_verified": false
+}
