@@ -1,0 +1,27 @@
+{
+  "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+  "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+  "document_sha256": {
+    "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+    "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+    "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+  },
+  "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+  "square_matrix_sha256": {
+    "membrane": "657322f80b397493ff246d742c299f3a09b2aa6ce0ce977ab944e3366a30f489",
+    "bending": "033f611cb8ea9cd59d45e3b8e44242d0145eb4aa161011cdcd2743ed3f701416"
+  },
+  "original_numerical_axes": [
+    "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+    "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+  ],
+  "current_numerical_axes": [
+    "cf76c630c8c652b695f12abe1590ac34cee68a00afda440c1e9728da29515901",
+    "ec5bbb912676e3bfe76a84e7cf035376b5cf259f70e18aaf701d0713546426dc"
+  ],
+  "exact_original_G3_layout": true,
+  "portable_complete_natural_HVP_relative": {},
+  "recovered_source_blocks": 328,
+  "new_complete_natural_matrices_assembled": 0,
+  "only_used_as_coordinate_metric": true
+}
