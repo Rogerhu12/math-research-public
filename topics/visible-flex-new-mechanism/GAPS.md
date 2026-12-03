@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 12:54 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 13:39 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -49,7 +49,7 @@
 
 整帽现在有两种全域表述。原表述把共同经向 $p$、全部二形及正盘的真实 Dirichlet 函数同时作为未知量，盘内服从凸 Monge–Ampère。另一表述以整桥的经向二形为输入，从同一真肩沿子午积分 Volterra 系统，令两条 Codazzi 和 Gauss 的全角平均在每个半径成立，剩下全角零均值 Gauss 函数。末口若 $P=p(d)>0$ 且 $|V|=|p'(d)|<1$，选择球半径 $R=P/\sqrt{1-V^2}$、极距角 $\alpha=\arccos(-V)$ 就能付掉首度量一阶接缝。小剪切的正盘 Robin 解可跨赤道，允许还在扩张的出口；仍须满足整圈切向二形与一个真正的经向二阶条件。只有准确的方程和同一物理左圈能给平连接、单值位置与正则极点。两种表述都不自动证明全闭嵌入、reach 或异像。[自由经向定理](results/a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md) · [跨赤道完整盘](results/positive-round-material-caps-with-small-shear-extend-across-the-equator-and-fit-expanding-outlets.md)
 
-在旧有限入口上，完整覆盖 560 径跨的状态虽有两端三迹误差 $<2.38\times10^{-13}$，独立桥 Gauss 峰仍为 $1.39091$、径权 RMS $.458824$。第五次真正改变七个开放经向窗和四个完整正盘边值后，四步都接受；Gauss 峰/RMS 降为 $1.34828/.426642$，$j=1,2,3,4$ 占径权平方误差约 87%。新正盘 MA 峰 $2.20\times10^{-5}$，而桥的有号均值缺陷功反升到 $.219522$，两路空间发展位置差 $.65042$、极点散布 $.37729$，整尾未闭。旧 129 模入口已有同标 $\ell$ 真误差严格下界 $.0064779$，不能固定该接口做趋零结论。现在四次延长领的 96 个真时间格均已认证，在 $t_*+.028$ 取得新的 1025 项原材料单边角系数；$\ell,m,n$ 三个多项式对真形的全周误差分别小于 $8.343\times10^{-5}$、$3.232\times10^{-6}$、$2.504\times10^{-7}$，同口 256 个原标的空间六 jet 亦有真区间。该口可以接新的自由经向与可变正盘；其点值误差不等于整桥解或全局闭合误差。三项核销标准仍需在同一闭族取得。[$129$ 模真差](https://github.com/Rogerhu12/math-research-public/actions/runs/47105559764) · [整桥第五次真实分频/改形](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md) · [新 1025 项同标真口](https://github.com/Rogerhu12/math-research-public/actions/runs/47108500588)
+在旧有限入口上，完整覆盖 560 径跨的状态虽有两端三迹误差 $<2.38\times10^{-13}$，独立桥 Gauss 峰仍为 $1.39091$、径权 RMS $.458824$。第五次真正改变七个开放经向窗和四个完整正盘边值后，四步都接受；Gauss 峰/RMS 降为 $1.34828/.426642$，$j=1,2,3,4$ 占径权平方误差约 87%。新正盘 MA 峰 $2.20\times10^{-5}$，而桥的有号均值缺陷功反升到 $.219522$，两路空间发展位置差 $.65042$、极点散布 $.37729$，整尾未闭。旧 129 模入口已有同标 $\ell$ 真误差严格下界 $.0064779$，不能固定该接口做趋零结论。现在四次延长领的 96 个真时间格均已认证，在 $t_*+.028$ 取得新的 1025 项原材料单边角系数；$\ell,m,n$ 三个多项式对真形的全周误差分别小于 $9.540079\times10^{-7}$、$4.261498\times10^{-8}$、$6.752212\times10^{-9}$，同口 256 个原标的空间六 jet 亦有真区间。同一1025项还已有整圈原u一阶界 $(.001069277,5.459729\times10^{-5},1.049411\times10^{-5})$ 和二阶界 $(1.10480646,.065278201,.015290507)$。这些是真端输入预算，其点值或导数误差不等于整桥解或全局闭合误差。[局部真口](results/R938-the-local-original-material-certificate-for-the-released-J12-rim.md) · [两阶真导](results/R938-two-certified-original-material-derivatives-of-the-same-J12-bridge-inlet.md)三项核销标准仍需在同一闭族取得。[$129$ 模真差](https://github.com/Rogerhu12/math-research-public/actions/runs/47105559764) · [整桥第五次真实分频/改形](notes/R938-releasing-the-actual-meridian-and-disk-changes-the-J12-bridge-but-does-not-close-it.md) · [新 1025 项同标真口](https://github.com/Rogerhu12/math-research-public/actions/runs/47108500588)
 
 ## 两种不要求从旋转参考连续变到新初态的整体机制
 
@@ -74,4 +74,15 @@
 
 ## 当前 J12 有限接口的已证实际误差
 
-同一原材料标号的有向比较 47105559764 给旧129系数入口的严格正差：某点 $|\Delta\ell|>0.00647792$，另有点 $|\Delta m|>0.0003208479$；不能靠继续拟合固定该接口的桥使三形任意精确匹配。真实肩的全部444盒仍有效。下一参考从已存的384质量真端向前延伸新增的 $.028$，给出整周高分辨原标接口。公共 $p$/正盘 Dirichlet 的现候选探索能检验大尺度 Gauss 缺陷的改进，但最终同一固定度量的精化必须换用相容的真端。[同标实际下界及传播](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)
+同一原材料标号的有向比较 47105559764 给旧129系数入口的严格正差：某点 $|\Delta\ell|>0.00647792$，另有点 $|\Delta m|>0.0003208479$；不能靠继续拟合固定该接口的桥使三形任意精确匹配。真实肩的全部444盒仍有效。新增的 $.028$ 真领和1025项全原材料接口现已完成，仍使用同一0cdc6f21多项式，见上文三形和两阶导数预算。公共 $p$/正盘 Dirichlet 的现候选探索能检验大尺度 Gauss 缺陷的改进，但最终同一固定度量的精化必须换用相容的真端。[同标实际下界及传播](notes/R938-the-resolved-material-discrepancy-at-the-129-coefficient-J12-bridge-inlet.md)
+
+
+## 当前两条完整路线的实际读数
+
+宽腰从8e52的同一完整位置继续，新的空间可变凸组合在8次LP/48次真实试验中接受3步；完整细图的最优共同度量误差为.056381708（均值共同为.065379333），全相位.119484158，曲率3.485655572，.306乘曲率仍大于1。连续位置构造保直径<3.047240、腰见证比例>.305949；有限正横截余量仍须升为全域证。现接新ff3417完整位置和有精确球域的双向仿射Cartesian坐标，继续处理真实度量与曲率，不能把已有球界当reach。[三步完整实返](notes/R938-the-three-accepted-spatial-convex-updates-of-the-complete-wide-sphere.md) · [仿射位置空间](results/R938-signed-affine-Cartesian-variations-inside-a-single-global-ball.md)
+
+第六、七次真口射击已将每圈均值 Gauss 和全双端非恒二形落实到完整有限候选。第七次六个真实尺寸的五个在 15785 个积分节点有正根号分支，原长方案 Gauss 峰 2.075、曲率 6.336、空间径纬差 .453；缩小后最紧的一组虽读到选点直径 3.0984，Gauss 峰升到 24.403。完整旧帽/桥尺寸相容性仍不能从端迹倒推。[第七次硬双迹实返](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md) · [固定 $p$ 的完整剩余方程](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)。
+
+**正帽本身已有可独立发展的新选择。** [短正盘参数箱](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)已证全盘嵌入和盘内全部有序法球。[可接扩张纬线的完整极盘](results/a-complete-even-polar-disk-can-receive-any-expanding-rim-and-both-small-curvature-signs.md)允许更一般的真实端半径、斜率和曲率，含穿过最大纬圈的情形。对于 $V\ge0,\tau\ge0$ 的这组盘，存在同一中心使全盘支撑 $>.305P$、$|\kappa|<2.294/P$，所有 $|d|\le.30P$ 的平行面在中心球投影下均局部正则；全盘、全偏移的单射可由单条真实空间边界的连续条件验证。[全盘统一支撑](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md) · [跨偏移的侧带判据](results/R938-injectivity-of-the-rim-normal-strip-controls-all-signed-parallels-of-the-expanding-disk.md)。
+
+**第八次同一物料空间实返缩小了接合位置误差，仍留下三项主缺口。** 五种新短桥用了三个不同的正 $\tau$ 整盘，三个的已测偏移方位导与固定方位球径导均正，整段连续边界证仍待核。三座桥解出有限全径均值 Gauss 根，另两座改用两端均值 Codazzi 的替代位置。最佳单刚体整圈差 .0535975 对应 $L=.95,V=.145,\tau=.29$，该对象全 Gauss 峰 2.08045，桥曲率 6.41971，径纬位置差 .243912，保留两镜后的选定点对距离已达 5.41327。另一座试验选点直径 2.88590，但其均值 Gauss 失败。三个盘的末口 $\mathcal W$ 分别为 1.07059、1.04493、1.02701，均高于同标左口有限表示的 1.00674；新桥的有号预算与旧短盘箱不同。后续首先用受限的真实极盘整姿态核相同 $D$ 下的空间余量，再改变全曲率分布。左口的 $A=(\ell-n)+2im$ 在半周期上绕数零，新偶极盘为 $-1$，真实桥必穿脐点；已构造能完成这个绕数变化的真闭解析中间环，仍需将其全位姿和形迹分别接到两侧。没有把盘内成功、两端逼近和另一对象的腰见证合算。[第八次五实体完整实返](notes/2026-12-03-five-short-bridges-with-independent-complete-expanding-physical-polar-donors.md) · [有号全腰至极预算](results/R938-a-signed-curvature-gradient-balance-for-a-complete-waist-to-pole-annulus.md) · [物理脐点过渡](results/a-closed-analytic-umbilic-transition-ring-of-negative-degree-between-the-true-shoulder-and-an-even-polar-disk.md)。
