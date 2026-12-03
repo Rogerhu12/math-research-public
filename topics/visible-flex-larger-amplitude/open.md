@@ -4,7 +4,7 @@
 
 ## 规则与完整历史
 
-根 README Git7995ed481ede27c17bd5bc67b80604612403a328、本题Gitae89a2f979b9505f32f3c8fe44a30b97d63e249e；作者5188aa23第17条实际差异已读并执行。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE实际e8b9eb05进行中。
+根README与本题README均已完整读；根第18条专职全局审视已执行，当前缺口见[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)。最新根真实partial clone/pull、立即双README检查及读过提交见[HANDOFF](HANDOFF.md)，至少每小时一次；API快照不是pull。每完整结论独立普通CLI commit/push，NFF立即真实pull --rebase后循环重推。私库QUEUE的当前会话登记提交见HANDOFF。
 
 [本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 
@@ -13,6 +13,10 @@
 ## 必须同时兑现的完成目标
 
 同一连通闭C²曲面M、全t强C²嵌入族F、一个固定SPD g；D=diam整F0。含反射的全部E(3)商后δmat≥.2D、δE>0、全相位reach≥.1D、全点/全t relative Gram≤1e−6；同g/参数/全部时间真正精化至原solver/机器容差，多个完整mesh各<5MB。材料滑移计入；作者已删H/δhold。局部、有限样本、平均/L²、小参数IFT、C¹,¹极限、人为floor或改输入重算均不替代。达到标准后仍按README推进更强目标并报告各最大比例。
+
+## 本次主线：强静态闭面
+
+R1304已给两个有完整准确界的强赤道输入，cos16轴差>.6204259566573、曲率≤3.046077。新固定肩在|ℓ|≤.4的K64/96/128保存站误差4.26e−7/6.57e−9/1.14e−10；闭帽/全域证书尚欠，[实算范围](notes/2026-12-04-bbc97128-amplitude-transfer.md)。从真实旧肩数据出发的整闭BVP放开腰角函数、经线度量及帽姿态，优先同时支付强材料差与厚度；空间腰的扭率输入另行检验。母题R9032已给原bf5e整族δmat/D<.171259，不再尝试仅用重配准、初相位或加密把原图说成20%。
 
 ## 当前数学主线：完整共同 g 与闭合
 
@@ -38,10 +42,10 @@ R1298两整mixed各由一整函数正端height给全域非线性响应，负端�
 
 - **Run159。** 原自由帽完整设计、冻结、F1/F2/F3及终审均已返回；run47014332190/artifact15680955828，密网Gram=.09486008117，真实失败。其三层并不单调，材料/厚度抽样亦未通过。[终态来源与SHA](notes/2026-12-04-bbc97128-original159-163-final-audits.md)。
 - **Run161。** 159真实F3已失败，不再等待，全部源码/参数保留可恢复。改进输入前不对同一坏图继续后验精化。
-- **Run160。** 原S/A2/O及root46608349857保；真unit10/46735761010/PID3834自20:20:04。父unit9 raw15535311828/31332235B、ledger3260416B，C1累计2560评/256split、1595负/709未决；完整C1–3仍未完。[完整producer](notes/run160-continuous-certificate-46608349857.json)。
+- **Run160。** 原unit29/run47041513264在根规则更新处停机，不是科学失败；unit28/run47024210902/artifact15687929321保存7,827,456B ledger。它分类的固定Run158已经有Gram>.56实测违例，继续遍历不会成为ppm解。保原源参/断点，将证书算法用于未来合格输入。[原报告实核](notes/2026-12-04-bbc97128-original160-164-165-checkpoints.md)。
 - **Run163。** 十二设计、冻结和三层及原终审均已返回；run46976271532/artifact15658503625，密网Gram=4.93631320897，材料下界虽足，度量及厚度抽样失败。原11个父与恢复00的真实历史保留，不再次首派。[终态来源与SHA](notes/2026-12-04-bbc97128-original159-163-final-audits.md)。
-- **Run164。** 唯一46688370893/原S3c82e6c4…A0e3a44e3…；20:25全producer：00/01/03/04/06/09/10/11 D1 64/96，其余32/96，十二设计均未完/rc null，无freeze；main首启INACTIVE，原预算保。[producer](notes/run164-rank-one-torus-46688370893.json)。
-- **Run165。** 原S2d1ef93e…/A3d7c6d82…，唯一46708577809；bootstrap46708501803整21999B log已读，唯一真CLI首派与intent15520511815/receipt15519667261保。19:18全producer十二D1微状态，完整非线性迭代仍0，04/08 Krylov1、其余0；完整raw/六数组身份和全部12D1–3/原freeze/F/audit/五mesh预算保。main首启INACTIVE。[producer](notes/run165-closed-laurent-sections-46708577809.json)。
+- **Run164。** 末波run46980373151的十二种子已真实完成各96步D1及128步D2；D2独立holdout Gram∈[.9406009886,.9563525888]，最大主曲率∈[7.5387407,8.2890624]，并未接近共同度量。部分D3在规则更新处停机，保持全部源参和断点可恢复，不原样再启十二种子。[24件实核与重取方式](notes/2026-12-04-bbc97128-original160-164-165-checkpoints.md)。
+- **Run165。** 末波run47036348179的十二原包中仅01/04/07各完成一个D1非线性步，其他九个为零；内部Krylov数不计接受的非线性进展。四标与闭截面的独立结构保留，原全部断点可恢复。规则停机本身不排除这条路线；在改善离散化前把算力给新的静态整闭面。[同上](notes/2026-12-04-bbc97128-original160-164-165-checkpoints.md)。
 
 ## 失败、未知、原件读取及实际发布责任
 
