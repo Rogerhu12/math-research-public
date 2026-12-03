@@ -1,0 +1,63 @@
+{
+  "fixed-a30-12-to-13": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a30_down_i12",
+      "fixed_a30_down_i13"
+    ],
+    "complete": true
+  },
+  "fixed-a45-23-to-23": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a45_down_i23"
+    ],
+    "complete": true
+  },
+  "fixed-a90-12-to-12": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a90_down_i12"
+    ],
+    "complete": true
+  },
+  "fixed-a0-12-to-12": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a0_down_i12"
+    ],
+    "complete": true
+  },
+  "fixed-a60-12-to-12": {
+    "original_history": "from-full",
+    "initial": "own_original_K17",
+    "points": [
+      "fixed_a60_down_i12"
+    ],
+    "complete": true
+  },
+  "phase-from-actual-30-increasing": {
+    "original_history": "forward",
+    "initial": "well30",
+    "points": [
+      "phase_from30_increasing_a35",
+      "phase_from30_increasing_a40",
+      "phase_from30_increasing_a45"
+    ],
+    "complete": false,
+    "unresolved_point": "phase_from30_increasing_a45"
+  },
+  "phase-from-actual-30-decreasing": {
+    "original_history": "return",
+    "initial": "well30",
+    "points": [
+      "phase_from30_decreasing_a25",
+      "phase_from30_decreasing_a20"
+    ],
+    "complete": true
+  }
+}

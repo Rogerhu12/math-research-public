@@ -1,0 +1,14 @@
+{
+  "contract": "a5b2e50404c59d4acc9181abfdae32d061611fa021edddb615f6b678453b7c75",
+  "passed": true,
+  "first_signed_rule_block": [
+    {
+      "x_sha256": "08cbf295702c51fa4161f5c625ee2351872824c6b8f6ec859eda6bd0ed5a3332",
+      "h_mm": 0.6,
+      "energy_abs_J": 5.421010862427522e-20,
+      "strain_abs": 0.0,
+      "gradient_inf_abs": 2.842170943040401e-14,
+      "passed": true
+    }
+  ]
+}
