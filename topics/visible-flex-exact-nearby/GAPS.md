@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–354。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–355。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -44,3 +44,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R353](results/R353-complete-outer-cap-chart-at-every-actual-strict-positive-cut.md) 已在原R276真实宽域正帽的每个严格正cut取得完整局部Cauchy图，包括原split远端、独立Robin/mean和两metric选择；定高图光滑，选定有限正体与height图局部Lipschitz。远端Z稠密仅用于预消远反馈，不能声称内端任意双迹可调。与R150已有平腰/精确rotation真左体的完整两迹交点仍未取得；左侧正cut的真正函数空间、完整周期行和全非线性接合是当前问题。
 
 [R354](results/R354-generic-finite-observations-of-the-true-macroscopic-planar-waist.md) 已付原宏幅平腰短领圈中任意预先指定有限独立非mean观测的真实局部可达性：只需任意小的径向metric与解析偶腰形准备。全角频密度经矩唯一性证明，不靠有限截断。此结果尚未跨整负体到正缝，未冻结真实folded相位，未给任何数值像半径；不能将后选的移动余核或既有接缝误差直接代入。下一项仍是左右完整Cauchy图的真实接合。
+
+[R355](results/R355-finite-control-through-the-whole-negative-body-to-a-true-positive-seam.md) 已将R354的预给有限观察推进到原宏体的真正严格正cut，包含整个负侧、实际过根、物质角变换和完整仿射空间周期。选定cut可比旧b_*更近根；实际C2 metric准备保外侧原metric。仍须冻结动力folded相位、建立可用的完整左侧函数空间/余核及与R353右图交点；有限submersion仍只给自己基点邻域，不消既有外帽误差。

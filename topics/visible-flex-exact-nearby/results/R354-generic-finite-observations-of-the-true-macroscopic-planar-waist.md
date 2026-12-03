@@ -61,7 +61,7 @@ $$
 $$
 The analytic function $\sum_n a_n\kappa(\kappa-1)\cosh(nz)$ on a positive complex strip $|\Re z|<\rho$ has every Taylor coefficient at zero equal to zero. Restriction to the imaginary axis and Fourier uniqueness now give $a_n\kappa(\kappa-1)=0$ at every index. Here $n$ is a positive multiple of four, so $\kappa=n^2$ never equals zero or one. Since the seed coefficients are nonzero, the annihilator is zero. This is angular density of the pair in this regular scaling limit, not an assertion of a bounded inverse there.
 
-## Finite physical observations at genuine positive curvature scale
+## Finite physical observations at a genuine nonzero scale
 
 For any fixed finite independent list of continuous real observations of the nonmean pair, first write each as the sum of its even and odd functionals and take bases of the two finite component spans separately. The resulting separate list is independent. Density supplies finitely many actual trigonometric shape and compact radial directions giving a nonsingular square response for that list at $e=0$ in $(V,Y)$. With these same finite directions, the response determinant is holomorphic in $e$ on the connected small-slab parameter domain of (1). It is nonzero at $e=0$; its real zeros are isolated. Thus there are $e>0$ arbitrarily close to $1$, with the full square nonsingular. The physical endpoint $(v,u)$ differs from $(V,Y)$ by the nonzero factors $A(\ell),e/A(\ell)$ on the individual components, unchanged for the compact radial pulses. Therefore these same physical controls reach all the original prescribed finite independent linear readouts differentially. The finite-dimensional inverse function theorem gives a neighborhood of their attained values on true nonlinear planar-waist pieces.
 

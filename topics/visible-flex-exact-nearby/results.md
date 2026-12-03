@@ -610,3 +610,5 @@
 - [R353. 原真实正帽在任意严格正切口的完整局部Cauchy图](results/R353-complete-outer-cap-chart-at-every-actual-strict-positive-cut.md)：物理双迹/独立mean的Fredholm问题、伴随开集延拓和终端Z稠密给真实定高光滑图；有限秩预消后原split far为H8真压缩，所选有限正体/height图局部Lipschitz。保全远帽及两metric，不套旧窄body门；与平腰真左体两迹相交仍待。
 
 - [R354. 原宏幅真平腰的任意预给有限独立观测可控](results/R354-generic-finite-observations-of-the-true-macroscopic-planar-waist.md)：精确缩放在零尺度给全角模Sturm响应；径向应力jet的完整矩唯一性给稠密像，解析参数行列式使任意近原腰的真非线性支上有限读出满秩。保全空间周期/腰mean，未冻结folded相位，未声称完整右逆或旧误差落在局部像。
+
+- [R355. 宏平腰有限控制穿过整负体到真严格正缝](results/R355-finite-control-through-the-whole-negative-body-to-a-true-positive-seam.md)：物理quarter mean与两仿射反射保全frame/位置周期，真特征解析带往返及短raw过根给完整material有限观测满秩；e=0缩放的有限亚纯行正规化全部付。正缝可近根，不冒领旧b_*，未冻folded相位/未给纠错半径或完整左图。
