@@ -96,6 +96,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R30 | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 | R28 全圆分扭曲补充 | 398d0c2b03967f66db4fc7763413416a91c68f90 |
 | R31 | 3059237920d7a0832aea938f1595ce6466b6329f |
+| R32 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -137,3 +138,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R32 — 真正 tame Fricke、相反符号及完整扭曲测度
 
 [R32 完整证明](results/R32-tame-fricke-and-opposite-sign-cuspidal-measure.md) 从实际矩阵 W₀、所有 unit residue disks 得 ν=−η(p)N⁻¹ J_*(y⁻¹μ)，J(y)=−1/(Ny)，同时精确交换 α 与 −α、minus 与 plus。同一相对归一保留全部tame Dirichlet扭曲的χ、m、N常数、全质量与unit质量的Euler项。另完整证明辅助二次twist平方=κ(−1)rD_r和球面trace e_rD_r=1−r⁻²，故所需twist特化非零。它给同一符号线上真实功能比较，不把尖点测度与R27的CM端点等同。
+
+
+## R34 — 同一 signed Katz/符号周期在权一的非零特化
+
+[R34 完整证明](results/R34-nonzero-specialization-of-the-signed-katz-symbol-period.md) 对两sign及两ordinary refinement证明同一比较因子P(t)在weight1解析且非零。原符号bounded总质量的残余class非边界，Kramer–Miller的n=0检测配合R32辅助twist给一个tame测试，其总质量与精确Euler因子在1均非零，故Katz/符号方向的P无极点；R28真实分歧Katz值再排除P(1)=0。密集权比较保留固定CM周期对、primitive Gauss、ψ(−1)和cyclotomic因子。原minus符号x⁻¹矩在α=+1非零，在α=−1因确切Euler为零。尚未将该cuspidal功能等同原GH积分。

@@ -29,7 +29,8 @@
 | R29 | 两原完整Robert除子在整个marked family给零Hecke迹，原一次Cauchy迹在整个移动首纤维为0 | 4bc4c6b6d286ff97f2a9f8f8fbe20423629f8291 |
 | R30 | 同一theta截面的真实共轭/同源式、固定Stark单位尖点Cauchy组合及p符号两极点奇偶；保留2πi | 8457a27e45eba89da7ed3ed174361eb5ef7a4263 |
 | R31 | 原native全层角质量=偶层Cauchy留数，整插值有控重构原二次端点 | 3059237920d7a0832aea938f1595ce6466b6329f |
-| R32 | 真实tame Fricke精确交换两refinement/sign的unit测度，含完整tame扭曲与辅助twist非零引理 | 本次提交 |
+| R32 | 真实tame Fricke精确交换两refinement/sign的unit测度，含完整tame扭曲与辅助twist非零引理 | f2ca16456b37fcd3e6f4f304bbf3d5b142697eb6 |
+| R34 | 同一signed Katz/普通符号period在权一为解析单位；保留两sign和两refinement | 本次提交 |
 
 ## 正在研究的准确缺口
 
@@ -37,9 +38,9 @@
 
 当前原反例在全部大素p强迫两曲线的整块中央平方根被p²整除。R17–R22已给同一BU核、真节点、固定Hecke/Gram矩阵及角首位；坏假设尚仅加强一个中央角，固定全球额外估值仅O(n)。R23–R26已付统一signed theta来源、实际整角坐标、精确零阶4和完整移动纤维的T_p=0，详见索引。
 
-R27的长径向signed斜率是原CM首商Cauchy均值Iθ*；原unsigned二次端点为其平方。R31又把同一端点以有误差界的整插值接回原native全层角质量。#17已通知其R16（7a32a4bb…，校勘8c8a7824…）付Iθ*非零到通常群有限，全文接读中；不重做已付判据。我们继续真实Γ协变、完整几何列关系与奇偶层质量。
+R27的长径向signed斜率是原CM首商Cauchy均值Iθ*；原unsigned二次端点为其平方。R31又把同一端点以有误差界的整插值接回原native全层角质量。#17 R16已全文读（校勘提交8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443）：Iθ*任意非零即通常群有限；直接引用，不重做。我们继续真实Γ协变、完整几何列关系与奇偶层质量。
 
-R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独立和全部非平凡p幂导子Dirichlet扭曲Katz绝对非零；Ferrara v2的符号/Gauss保留。R30付同一theta的固定尖点Cauchy组合、2πi及两refinement混合。R32现精确给相反refinement/sign的tame Fricke单位测度与完整tame twists，并证明辅助二次twist非零。正在核同一Katz/符号特化周期非零与真实HT商点的单个测试；HT和R27的GH周期图不同，尚需真实端点比较，不能凭同一表示代入。
+R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独立和全部非平凡p幂导子Dirichlet扭曲Katz绝对非零；Ferrara v2的符号/Gauss保留。R30付同一theta的固定尖点Cauchy组合、2πi及两refinement混合。R32现精确给相反refinement/sign的tame Fricke单位测度与完整tame twists，并证明辅助二次twist非零。R34已付同一Katz/符号period在权一解析且非零（倒p后的local-ring单位，不声称p单位），现在核真实HT商点的单个测试；HT和R27的GH周期图不同，尚需真实端点比较，不能凭同一表示代入。
 
 原整属类路线保留：ord(alpha_q) 的素因子之并若无穷即可完成母题。R3 排除 q 局部深度；R5 只证小包饱和；R6 排除普适首层高度收缩。最小标记来源、固定高权非零及 generic 曲率均未证明所需低中央 jet 的无穷非零。
 
@@ -55,4 +56,4 @@ R28及两补充给同一Artin表示另CM域的固定Stark单位log、联合独�
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R32 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R32、R34 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

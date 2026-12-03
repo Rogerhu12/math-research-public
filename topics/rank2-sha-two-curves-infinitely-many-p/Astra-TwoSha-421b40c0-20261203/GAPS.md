@@ -191,3 +191,10 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R32：相反符号的完整Fricke接口已付
 
 在N=4ℓ²、p惰Q(i)的同一weight-one packet上，真实tame Fricke W₀把minus α变为plus −α；unit测度精确满足ν=−η(p)N⁻¹J_*(y⁻¹μ)。完整prime-to-Np twists的常数为−η(p)χ(−N)/(Nmη(m))，反演点−1/(Nm²y)。全文逐盘证明，保留被删p盘的质量Euler项及一般nebentype，不独立选择第二周期。辅助r惰Q(i)的二次twist经twice-twist卷积和真实r²球面trace得到非零，r≡1 modp时不假装其trace系数是p单位。这些可用于同一P(t)特化检测；仍不把rational cusp的Cauchy测试认作原GH首商primitive。
+
+
+## R34：特化周期缺口已付，GH端点比较仍待付
+
+在p惰I且(ℓ/p)=−1的p-regular支，BD étale/Ferrara给原signed analytic eigensymbol。它的有界测度规范成primitive后，总质量的modϖ符号非零；中心Frob−Id与h≡1modtame·p给Hecke−2，排除所有边界的2。用KM §§3.1的n=0矩阵/角色检测（正文自证不需primitive diamond），负根得到Euler非零tame测试，正根先用R32的非零辅助twist。由同一CM周期对在密集k≥3比较，Katz/(Euler·mass)定义的P在1无极点；R28全分歧非零通过精确二变量式排除P(1)=0。结论只为倒p后的解析单位。原minus α=+1的x⁻¹矩严格非零，α=−1严格为零。接下来将原未tame扭测度配真实HT首层点，利用固定单位范数上界付单个测试非零；但HT位置和R27 GH primitive仍是不同功能，必须另证比较。
+
+#17校勘后的R16已全文读并引用：原Iθ*任意非零⇒原usual Sha[p∞]有限，等价原Rubin元恰二阶。其实际正号整线及rank-zero参考基已经付，不再把这一已知桥列为本会未完成任务。
