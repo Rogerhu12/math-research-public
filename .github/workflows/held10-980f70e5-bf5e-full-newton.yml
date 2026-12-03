@@ -1,0 +1,100 @@
+name: Continue the paid bf5e cap with the complete original Jacobian
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-bf5e-full-newton.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-full-newton-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 397defed7a2e746830aa95f03933b200019c52b3
+  FROZEN_PHYSICS: 397defed7a2e746830aa95f03933b200019c52b3
+  CONTROLLER: b4284d476ae06f796a91aa38f9f83d8081fb8532
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  complete_original_newton:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Freeze the paid physical sources and add only the identified continuation driver
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-full-newton"
+        Q="$RUNNER_TEMP/bf5e-frozen-physics"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_PHYSICS"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$CONTROLLER"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_PHYSICS"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_PHYSICS"
+        for f in continue_original_cap_full_newton.cjs continue_paid_common_cap_newton.py; do
+          git show "$CONTROLLER:$TOPIC/scripts/resume_980f70e5/$f" > "$Q/$TOPIC/scripts/resume_980f70e5/$f"
+        done
+        git rev-parse HEAD > "$P/controller-checkout.txt"
+        printf '%s\n' "$FROZEN_PHYSICS" > "$P/frozen-physics.txt"
+        printf '%s\n' "$CONTROLLER" > "$P/continuation-controller.txt"
+        node --check "$Q/$TOPIC/scripts/resume_980f70e5/continue_original_cap_full_newton.cjs"
+        python -m py_compile "$Q/$TOPIC/scripts/resume_980f70e5/continue_paid_common_cap_newton.py"
+        npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+        "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+    - name: Download the completed original common return only
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47043968524'
+        artifact-ids: '15690460574'
+        path: ${{ runner.temp }}/bf5e-original-return
+        merge-multiple: true
+    - name: Download the completed fixed-input cap layers only
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47047089245'
+        artifact-ids: '15691151493'
+        path: ${{ runner.temp }}/bf5e-refined-cap
+        merge-multiple: true
+    - name: Actually pull current main and read the two rule differences
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD > "$RUNNER_TEMP/bf5e-full-newton/rules-start.txt"
+    - name: Continue with the full original Jacobian and verify every actually changed field
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/bf5e-frozen-physics/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-full-newton"
+        python -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          python -u "$S/continue_paid_common_cap_newton.py" --scripts "$S" \
+          --original "$RUNNER_TEMP/bf5e-original-return" --refined "$RUNNER_TEMP/bf5e-refined-cap" \
+          --out "$P" --deno "$RUNNER_TEMP/held10-deno/node_modules/deno/deno"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-full-newton-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-full-newton
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: error
