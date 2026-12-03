@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-actual-L2-return-135-to-zero-and-three-meetings",
+      "script": "amplitude_H060_true_decreasing_from_135_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_actual_decreasing_135_to_zero_4f20805d.json",
+        "--plan-sha",
+        "1dab9e29360f9f23ac7523c401917a22f0f59453ac51047db79d66cd509ee37f",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}

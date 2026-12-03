@@ -1,0 +1,196 @@
+{
+  "schema": "q151-H060-continue-the-actual-decreasing-135-through-zero-v1",
+  "G": 0.00002,
+  "signed_180": {
+    "member": "points/forward_a180/states/b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a.npz",
+    "x_sha256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+    "npz_sha256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+    "iteration": 12
+  },
+  "return_parent": {
+    "producer": "47161130215/1/H060-true-L2-decreasing-phase-actual180-to135/15754744312/cedbc43ef25159336601f8c092cd1e9615187746dd913ec342629b9e8ca239f1",
+    "manifest_sha256": "4a21fb0c9c1a534e343f35bdc75318fc9e0a8f55d8582a2619f39b236b2a2582",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "script_sha256": "1271fddd077050ff95e75a5d79744b71c8d0bf46a00409c43c3ef5177c48a0ec",
+    "summary_sha256": "706cd05d92fcab43aaa9941ecc2c69c629d3063eba5a518681c29507505f397e",
+    "point": "points/return_a135/return_point.json",
+    "point_sha256": "42dff118f354691c94fdf30e94159a34a80de3fe3ef6e739fe4d007ebd2b8245",
+    "field": {
+      "member": "points/return_a135/states/364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98.npz",
+      "x_sha256": "364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98",
+      "npz_sha256": "d07c8f7c4cea4f832d47f58e2a2c14173a5f773904defbb3d762c93643f990c6",
+      "iteration": 36
+    },
+    "G3_force": {
+      "contract": "5a6e75562c426b6b2c0f1f84813d9b8dbe2c9f05b25f110554737723565f203b",
+      "x_sha256": "364b736e76b183a79225e1e4487afa1f3ab1aa42efd8b64a3944279af2156e98",
+      "member": "points/return_a135/G3_force.npz",
+      "npz_sha256": "fdd2c13f3364b08914aa40a10b44f00839868236bd0c70205949cdb64040cc12",
+      "g_payload_sha256": "c95bd8cf95efdb5319b6cdd9f9e8ca91665f3579621139bd8c07febb71640c1d"
+    },
+    "G5_force": {
+      "member": "points/return_a135/G5_force.npz",
+      "npz_sha256": "fdc2bc174b5f36d9522ba308546d557b1c210c08ae04db6e270d7782b64abbff",
+      "g_payload_sha256": "29c6acadc851379a07a9994647e264c5ea8aaae8913ed2d17b4da85dd87c0c5c"
+    },
+    "job": 144448674155,
+    "archive_bytes": 988102,
+    "actual180_to_A_sha256": "d65e7a91fa74e4ec60e6b5edf4f0bac94664ecc1dd9882cbc97847e6b631e967"
+  },
+  "decreasing_degrees": [
+    130,
+    125,
+    120,
+    115,
+    110,
+    105,
+    100,
+    95,
+    90,
+    85,
+    80,
+    75,
+    70,
+    65,
+    60,
+    55,
+    50,
+    45,
+    40,
+    35,
+    30,
+    25,
+    20,
+    15,
+    10,
+    5,
+    0
+  ],
+  "opposite_sources": [
+    {
+      "producer": "47151843517/1/H060-L2-real-A15-forward-to-20-25-30/15752221563/7612e8b8896f3777c63440fd259ad749a4354855a94c53d7a48afc5a981cb6d0",
+      "manifest_sha256": "97df20d625d1fb18f8fb189d3bbc7e50369fbdfb5f570958656554a24af469b9",
+      "states": [
+        {
+          "degree": 20,
+          "document": "points/phase_forward_from_A_a20/source_result.json",
+          "sha256": "ffb3a3ccdd4a1bac93b18c82f1b08804bcc7584493bc91baeb168bab409f3c9b",
+          "field": {
+            "member": "points/phase_forward_from_A_a20/states/8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35.npz",
+            "x_sha256": "8931b046bf6ea60d4f3f357c88f073ea885029dce7e9e0117f1e3f70e449fc35",
+            "npz_sha256": "85c411de47afa0bb682d3b065594f36e02a9bbef916f254e203c48c3bca0088d",
+            "iteration": 29
+          },
+          "node": "0f2daabcf203f6fca0b0469b66a35b6f707392e3142ec07d407204774a55415f"
+        },
+        {
+          "degree": 25,
+          "document": "points/phase_forward_from_A_a25/source_result.json",
+          "sha256": "c5083fc86bd688dca3b3b131d9510460de5dd8f5e4460fc4ece479bb8f9faa58",
+          "field": {
+            "member": "points/phase_forward_from_A_a25/states/2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be.npz",
+            "x_sha256": "2301e611fdb01f69c92d149faeee5cc3d8f58dcd3e01a2ff83a55bf99d7f50be",
+            "npz_sha256": "0735c372849475ac59205554521a68ad363e1a4c79501761f33b38e03276b720",
+            "iteration": 38
+          },
+          "node": "c5e104ba975ecb0e4ae3da2a81abd9f886bcd334f6332c0304f54f7ac5464d9d"
+        },
+        {
+          "degree": 30,
+          "document": "points/phase_forward_from_A_a30/source_result.json",
+          "sha256": "6bc6bec0d5c33680405a7fa944b9e0dc499b7730445921959a24cf3fc18db0ff",
+          "field": {
+            "member": "points/phase_forward_from_A_a30/states/4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7.npz",
+            "x_sha256": "4d75b61ac284a216fa56c73da37d36c172d0fba9578b070431e1bdd3f1ffcdd7",
+            "npz_sha256": "0f2a47686774525393f2318a960bd3d6bb9e629eff7f3d12ce2375e0efc3cc35",
+            "iteration": 41
+          },
+          "node": "8d7f126996a14204647ba2b3072942a8bb1b1770260999865793999f394dee13"
+        }
+      ]
+    },
+    {
+      "producer": "47133821200/1/H060-L2-true-A-forward-phase-5-10-15/15745493884/f6d5f0bdcbfe2c7413de18d8db55790ab762dc096f9ad3e19443ab78fabc5617",
+      "manifest_sha256": "64a3b891054498a86fb9eddd3492186cc162d60496012f0f3201a4aeb10a9cec",
+      "states": [
+        {
+          "degree": 5,
+          "document": "points/phase_forward_from_A_a5/source_result.json",
+          "sha256": "4fa5bf3ed17c50b99b0ebde5ac0b79d795ee11fd014640c4527629b1099df1f1",
+          "field": {
+            "member": "points/phase_forward_from_A_a5/states/acd80affdd8b9fbee3d78342b1db63d4603bbf560cd1be8da77a85ce322c442e.npz",
+            "x_sha256": "acd80affdd8b9fbee3d78342b1db63d4603bbf560cd1be8da77a85ce322c442e",
+            "npz_sha256": "fec28306f762cccddf494daf3ea83e784000db49d3b6712a2038d192dff3ef33",
+            "iteration": 8
+          },
+          "node": "2ff3f6a72ce11f129b5243d6d0c660702850eba3736d3df8d9efe75a108cebb9"
+        },
+        {
+          "degree": 10,
+          "document": "points/phase_forward_from_A_a10/source_result.json",
+          "sha256": "e1f1cf91724cdcdc108ba79f2d7936a178aea60989a28b7a7b237adc3f66d4b3",
+          "field": {
+            "member": "points/phase_forward_from_A_a10/states/c335ae63b69d50eed730a211c1dccca0eb22ca6b138b6690d980796d27bf6942.npz",
+            "x_sha256": "c335ae63b69d50eed730a211c1dccca0eb22ca6b138b6690d980796d27bf6942",
+            "npz_sha256": "363988edf0ff537c1b522258d6eebd46810f91bf0780fa2c554b5b6795d37e39",
+            "iteration": 13
+          },
+          "node": "6f5738357edd4a65aa187828aaa37c946952be176da2dad5741daa9cc78b483c"
+        },
+        {
+          "degree": 15,
+          "document": "points/phase_forward_from_A_a15/source_result.json",
+          "sha256": "9d662e5ddb93c7bfb6cf183d6c7803d4e43be1154d4ae930e2e825912de9a214",
+          "field": {
+            "member": "points/phase_forward_from_A_a15/states/82d75ac5d01a85bb1d3c4473fb34fdf3c3e51313b324f0eef40480b75a38658d.npz",
+            "x_sha256": "82d75ac5d01a85bb1d3c4473fb34fdf3c3e51313b324f0eef40480b75a38658d",
+            "npz_sha256": "a4123d5777e39fc4ca5cd9c6d9db274a873b2c6dc4aad33331e5d7cfc1e98c82",
+            "iteration": 19
+          },
+          "node": "cfe11456bda97bb398ad9422145628c3263ec606377642015da64f7e16fdbc14"
+        }
+      ]
+    },
+    {
+      "producer": "47106720222/1/H060-L2-interiors-phase-source-bank-restored/15726146314/e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+      "manifest_sha256": "af2d53a575d196adfa006176e0461c0092ad82907c360520da16df7a605cb2ad",
+      "states": [
+        {
+          "degree": 35,
+          "document": "points/phase_from30_increasing_a35/source_result.json",
+          "sha256": "906b690cafb597c906ec08fdec5d94b395864d838cd6d15592792fe7669e1abf",
+          "field": {
+            "member": "points/phase_from30_increasing_a35/states/307bdc51abc3056743777fcb9eae884aa7bd586befb272a4da37153bb26a319a.npz",
+            "x_sha256": "307bdc51abc3056743777fcb9eae884aa7bd586befb272a4da37153bb26a319a",
+            "npz_sha256": "0e300762fe03a8a6e1603e710dcfd2400be43ec88984f130241f1d9d173c2ea4",
+            "iteration": 40
+          },
+          "node": "52822ced2be9d4557df08661fdb85491b9874e7df3ea86add6165a4bdd59bd68"
+        },
+        {
+          "degree": 40,
+          "document": "points/phase_from30_increasing_a40/source_result.json",
+          "sha256": "41935b813290a51b7e58522298a714dc0dfef3e9f74663011aab71e8f05cd8b8",
+          "field": {
+            "member": "points/phase_from30_increasing_a40/states/5baa318ef3aa00c107948c68f1fd4bcb4e28a204da2b68c2b38b39487d19cc6d.npz",
+            "x_sha256": "5baa318ef3aa00c107948c68f1fd4bcb4e28a204da2b68c2b38b39487d19cc6d",
+            "npz_sha256": "18e112e29614cbe3dd73fce3f522b0576defa886392c66bdd7e27c065a6f7a1b",
+            "iteration": 43
+          },
+          "node": "961f3a2904071b6bafb98718873281d6a54fef6c2751c62ec2d8383791f52a74"
+        }
+      ]
+    }
+  ],
+  "signed_arc_plan": "parameters/amplitude_H060_actual_active45_to_140_zero_arc_4f20805d.json",
+  "signed_arc_plan_sha256": "0bb4a82b312daf2781db593ba639a717196d44c0644f9445cbeb327112cedc6f",
+  "verified_arc": "results/runs/47141520823/extension-1-H060-actual-active45-zero-arc-read-including-140/output/actual_zero_arc.json",
+  "verified_arc_sha256": "d7ceea681e6025e03384b6217b3975d1ba365f46441089ba3f9b0e8612d6cc14",
+  "meeting_plan": "parameters/amplitude_H060_true_A_and_low_branch_phase_meetings_4f20805d.json",
+  "meeting_plan_sha256": "37b18f507b42b8929fe0f387e16f29bcb1efeda9192f0df4e959b2536977a454",
+  "scope": "Continue the signed returning 135 state at original h=.6, measured 48x128 ring, M5, L2. Reuse its full physical gradients on the feasible active arc. Follow the actual current state at every five-degree release. G3/G5 and relative engineering quantities have different cumulative prefixes. Compare material shapes with original outgoing fields and the three measured branch meetings; no natural-A substitution or deformed-spectrum claim.",
+  "outward_180": {
+    "path": "results/runs/47149935428/extension-1-H060-true-L2-phase-release-135-forward-to-180/output/points/forward_a180/source_result.json",
+    "sha256": "bbb2e9e27e94e93f056b92e20f7e51538328d8db1e63059bec5a68e83e729d11"
+  }
+}
