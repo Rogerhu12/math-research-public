@@ -342,3 +342,10 @@
 [全盘硬端九真幅](notes/2026-12-03-wide-sphere-whole-nonrotational-disk-and-nine-physical-bridge-trials.md)和[首平台Darboux桥](notes/the-first-plateau-squared-radius-bridge-and-three-geometry-feasible-stored-alternatives.md)逐项保存真实失败与独立样本；固定盘的有限误差与全桥误差分开，输入改变不计同g精化。
 [单Green与真实伴随](results/one-mirror-Green-solve-measures-the-whole-squared-radius-position-and-removes-the-conformal-kernel.md)在同一正定h上给真正全球q，Gram误恰|e²q−1|；三镜偶扇区去掉l1核，缩放算子等同圆球Lap−2，L²逆范数≤1/2。旧Green结果不转借新h。
 [加权法管的单本征函数条件](results/R938-one-intrinsic-hemisphere-eigenfunction-certifies-the-weighted-normal-tube-after-uniformization.md)用半球首Dirichletφ恢复实际高度和竖法分量，允许径支持小于目标管半径而全加权横截仍正；仅条件定理，尚无新全域数值证书。
+
+
+### 真周期hairpin整带、指定接帽的全局排除与真极盘外延
+
+[R938周期共g整带](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)构造实际闭合空间带并完整保留原强弯椭圆；两极材料不缩短任何带内距离，三种固有曲率衰减认出等距群。指定a=1/12负K帽虽有非消失负曲率，却被全半帽投影Steiner的面积矩严格排除：所需>1.30，允许<.148。空间帽仍欠。
+[R938固定极IVP外+.25](results/R938-a-quarter-unit-of-positive-meridian-beyond-the-returned-nonrotational-disk.md)以同dyadic W,c真级数控制整个非旋转盘，0<κ<3.172、半径<1.523。有限图/拼接/全管另核。
+[非恒半径叶比较定理](results/a-noncircular-radius-leaf-forces-the-target-metric-for-every-common-phase-comparison.md)给任意共同材料比较阵的量化必要误差；真实Green图在非恒R纬圈的精确整phase共同度量迫q=0。
