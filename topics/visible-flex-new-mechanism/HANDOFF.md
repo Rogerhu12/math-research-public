@@ -35,5 +35,5 @@ cap完整宽腰位置；exact真场/数学互核；global永久负责GAPS、全�
 ## 第十连续摆位与恢复；随后新浅盘实体
 
 47134550846/job144352962558 source8e1d311c/cfg5fea9ad6/wf0ea4c775/trigger3e515e3e；6原盘×有无Fermi共12连续摆位全有限门正，Fermi六组.10526/.11479/.12145/.16752/.16752/.16752。36物理分支均在整数负幂错误处阻断，0完整场，绿色不是科学成功。summary39439/288973e3/art15739086724/35256/c3b169d1；外12201891174ns含11622728755。
-恢复sourcebaa01637/cfgd434ec5f/wf338be881/triggerfae34ba1：Jet真float、严锁原summary复用全部12pose，不重任何搜索/旧盘/肩；意外错误真正raise。47138838952/job144368398720已返回，根待读官日志；不要因工具success预称厚度/metric已过。
+恢复sourcebaa01637/cfgd434ec5f/wf338be881/triggerfae34ba1：Jet真float、严锁原summary复用全部12pose，不重任何搜索/旧盘/肩；意外错误真正raise。[恢复实际](notes/the-six-recovered-polar-placements-have-positive-angular-charts-and-fail-the-physical-curvature-and-metric-tests.md)47138838952/job144368398720：36图均有限正方位导，6选择×2全物理网已存；真κ271.70..1708.07、common必要下读>.988、support全有负。近重复点的1e−16法弦不作连续反例。summary110459/11e1e7f8，art15744450188/85375628/59683fab；外8724813038ns含8111763085，0重复12搜索。
 新真浅盘source8c2460cb/cfg065b5cc4/wf3466b07e根及两路全审后首发；只付一个归一新盘供两真实分支，不重旧6盘/12pose；真全环图用f的球面Hess、原u材料二jet、有限42控制及独立held世界网。已改clip导数/非法截断拒选/相对det字段/点云缺.028内部说明。全g、连续全法管及严密精化仍在推进。
