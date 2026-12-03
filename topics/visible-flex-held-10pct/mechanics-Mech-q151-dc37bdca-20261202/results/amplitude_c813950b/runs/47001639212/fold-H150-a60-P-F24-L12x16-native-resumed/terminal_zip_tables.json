@@ -1,0 +1,37 @@
+{
+  "terminal_artifact": {
+    "id": 15668191987,
+    "sha256": "953c2e70aee7267b2ba9c7862d642097cb46e09742c9697d2c67fdf949275d7e"
+  },
+  "prior_job": 143646939421,
+  "prior_run": 46933018738,
+  "verifier_sha256": "af2de4a5831788b6abad2bdd6f644905d8954c5751036d725446d9966e9c7392",
+  "label": "fold-H150-a60-P-F24-L12x16",
+  "tables": {
+    "sections.json": {
+      "expected_sha256": "39a6e247dd35dc52823d66126ca608a21e779bd54b23271defb308778740029e",
+      "actual_sha256": "39a6e247dd35dc52823d66126ca608a21e779bd54b23271defb308778740029e",
+      "expected_count": 11,
+      "actual_count": 11,
+      "matches_snapshot": true,
+      "last_field": {
+        "C_mm": 7.563391680844406,
+        "h_mm": 0.07044590112897797,
+        "state_sha256": "2ad7e0add2e637b28764f0bdc4932cc66174d74c45f479d0692c1fcf3637b73a"
+      }
+    },
+    "seed_from_A.json": {
+      "expected_sha256": "991d25b84805350b77323b702143b1d3f84823b49ff1af8c70a747e89c629407",
+      "actual_sha256": "991d25b84805350b77323b702143b1d3f84823b49ff1af8c70a747e89c629407",
+      "expected_count": 3,
+      "actual_count": 3,
+      "matches_snapshot": true,
+      "last_field": {
+        "C_mm": 7.605639889598741,
+        "h_mm": 0.06404847012707343,
+        "state_sha256": "e28a4753e3c815a0c93a6a2aa411b5cbe74193e8942fcfd8df2802846b781e3d"
+      }
+    }
+  },
+  "status": "terminal_tables_match_frozen_snapshot"
+}

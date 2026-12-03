@@ -1,0 +1,21 @@
+{
+  "status": "recovered_all_declared_original_fields",
+  "label": "fold-H150-a60-P-F24-L12x16",
+  "run": "46933018738",
+  "job_id": 143646939421,
+  "snapshot_commit": "543d041d8cfebffe767b8a88e78ca1a69ac7a1af",
+  "original_numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "parameters_sha256": "dd6e53f15a22fcd961d6565a566393cffab6de68ef0d636fd7dce9dea3d05b0c",
+  "seed_sha256": "991d25b84805350b77323b702143b1d3f84823b49ff1af8c70a747e89c629407",
+  "sections_sha256": "39a6e247dd35dc52823d66126ca608a21e779bd54b23271defb308778740029e",
+  "fields_verified": 14,
+  "entry": {
+    "C_mm": 7.563391680844406,
+    "h_mm": 0.07044590112897797,
+    "state_sha256": "2ad7e0add2e637b28764f0bdc4932cc66174d74c45f479d0692c1fcf3637b73a"
+  },
+  "input_kind": "historical_artifact_zip",
+  "input_sha256": "953c2e70aee7267b2ba9c7862d642097cb46e09742c9697d2c67fdf949275d7e",
+  "decoder_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+  "recovery_source_sha256": "18157d088dcd5eff51291be8824213ccb40ad2fc4dfeb43c60a900a09a3b67c2"
+}
