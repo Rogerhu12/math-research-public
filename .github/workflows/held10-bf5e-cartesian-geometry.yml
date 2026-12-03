@@ -1,0 +1,138 @@
+name: Held10 bf5e actual Cartesian shoulder support and radius
+'on':
+  workflow_run:
+    workflows:
+    - Held10 bf5e full signed metric and actual curvature
+    - Held10 bf5e independent actual Cartesian frame
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-cartesian-geometry
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  completed_inputs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      ready: ${{ steps.inputs.outputs.ready }}
+      metric_attempt: ${{ steps.inputs.outputs.metric_attempt }}
+      frame_attempt: ${{ steps.inputs.outputs.frame_attempt }}
+    steps:
+    - id: inputs
+      uses: actions/github-script@v7
+      with:
+        script: |
+          const expected = [
+            {id:47048069684, key:'metric_attempt', head:'6d1b33fe789a9a60cfa55a3626e50718f1865b12'},
+            {id:47052684562, key:'frame_attempt', head:'5606d903b6019353d2ac9dc2dde30b088c255911'}
+          ];
+          let ready = context.eventName !== 'workflow_run' || expected.some(x => x.id === context.payload.workflow_run.id);
+          const completed = [];
+          for (const wanted of expected) {
+            const {data} = await github.rest.actions.getWorkflowRun({...context.repo, run_id:wanted.id});
+            if (data.head_sha !== wanted.head) throw new Error('Changed own bf5e source: '+wanted.id);
+            core.setOutput(wanted.key, String(data.run_attempt));
+            core.info(JSON.stringify({run_id:wanted.id, head:data.head_sha, status:data.status, conclusion:data.conclusion, attempt:data.run_attempt}));
+            const good = data.status === 'completed' && data.conclusion === 'success';
+            ready = ready && good;
+            if (good) {
+              const jobs = await github.paginate(github.rest.actions.listJobsForWorkflowRun, {...context.repo, run_id:wanted.id, filter:'latest', per_page:100});
+              const times = jobs.filter(x => x.status === 'completed' && x.completed_at).map(x => Date.parse(x.completed_at));
+              if (!times.length) throw new Error('Missing actual upstream completion time');
+              completed.push({id:wanted.id, time:Math.max(...times), attempt:data.run_attempt});
+            }
+          }
+          if (ready && context.eventName === 'workflow_run') {
+            completed.sort((a,b) => a.time-b.time || a.id-b.id);
+            const last = completed.at(-1);
+            ready = context.payload.workflow_run.id === last.id && context.payload.workflow_run.run_attempt === last.attempt;
+            core.info(JSON.stringify({only_actual_last_completion:last, eligible_event:ready}));
+          }
+          core.setOutput('ready', String(ready));
+  geometry:
+    needs: completed_inputs
+    if: ${{ needs.completed_inputs.outputs.ready == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        name: held10-bf5e-signed-certificate-47048069684-${{ needs.completed_inputs.outputs.metric_attempt }}
+        path: ${{ runner.temp }}/paid-certificate
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47052684562
+        name: held10-bf5e-cartesian-frame-47052684562-${{ needs.completed_inputs.outputs.frame_attempt }}
+        path: ${{ runner.temp }}/paid-frame
+    - name: Actual pull and current rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-cartesian-certificate"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf5e-cartesian-rules" HEAD
+        git -C "$RUNNER_TEMP/bf5e-cartesian-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf5e-cartesian-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf5e-cartesian-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf5e-cartesian-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/bf5e-cartesian-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+    - name: Bind both paid certificates to the same bf5e field and joint word
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import hashlib,json,os
+        from pathlib import Path
+        root=Path(os.environ["RUNNER_TEMP"])
+        scripts=Path(os.environ["GITHUB_WORKSPACE"])/os.environ["TOPIC"]/"scripts/resume_980f70e5"
+        source=scripts/"combine_cartesian_shoulder_geometry.cjs"
+        assert hashlib.sha256(source.read_bytes()).hexdigest()=="f6cd2ece3219641493c1657be0f510718751636dacb8ca83af911f5eafb796a2"
+        field="6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac"
+        curve="bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9"
+        joint="d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28"
+        books={}
+        for directory,name,flag in [("paid-certificate","certificate-manifest.json","complete_original_shoulder"),("paid-frame","frame-manifest.json","complete_original_frame")]:
+            base=root/directory; raw=(base/name).read_bytes(); book=json.loads(raw)
+            assert book[flag] is True
+            assert book["identity"]["field_sha256"]==field and book["identity"]["original_curve"]==curve
+            assert book["identity"]["inputs"]["joint"]==joint
+            assert hashlib.sha256((base/"original-field.json").read_bytes()).hexdigest()==field
+            books[directory]=dict(manifest_sha256=hashlib.sha256(raw).hexdigest(),identity=book["identity"])
+        record=dict(metric_run=47048069684,frame_run=47052684562,original_return_run=47043968524,original_return_artifact=15690460574,field_sha256=field,canonical_sha256=curve,shared_sha256=joint,certificates=books)
+        (root/"bf5e-cartesian-certificate"/"own-inputs.json").write_text(json.dumps(record,indent=2)+"\n")
+        print(json.dumps(record))
+        PY
+    - name: Join the same complete physical cells and pay the actual normal support
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-cartesian-certificate"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/bf5e-cartesian-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- node --max-old-space-size=1024 --max-semi-space-size=4 "$S/combine_cartesian_shoulder_geometry.cjs" --paid "$RUNNER_TEMP/paid-certificate" --frame "$RUNNER_TEMP/paid-frame" --support "$S/parameters/keep-shared-shoulder/equator-support.json" --out "$P/geometry.json"
+        python3 -c 'import hashlib,json,pathlib,sys; p=pathlib.Path(sys.argv[1]); print(json.dumps({x.name:hashlib.sha256(x.read_bytes()).hexdigest() for x in p.iterdir() if x.is_file() and x.name!="outputs.json"}))' "$P" > "$P/outputs.json"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-cartesian-geometry-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-cartesian-certificate
+        retention-days: 90
+        if-no-files-found: warn
