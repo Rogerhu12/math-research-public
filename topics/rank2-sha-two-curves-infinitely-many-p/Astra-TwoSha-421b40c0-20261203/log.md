@@ -396,3 +396,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:51 台北：R68补充：原双 Euler 因子与完整二维除性网格
 
 全文逐项复核原λ_p、formal p-depletion的πv重排、exact-depth层的收敛几何比、全augmentation单项作用及l=0/k=0边界。源接口直接引用已登记#16 R40/R46/R49，未添加反常局部条件。 前条R68 native cd1da06ef9a652bdd8a47ef3f0f91a814433009c，实际pull e21dd648237f28b372252b34989ccc0cca14d940；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:53 台北：R67补充：固定法函数与原惰性读数的椭圆范数
+
+完整核验 actual section、φ²位移整性、J 的四倍角支持、y/X 比较精度、有限平坦 elliptic norm 的下降和四角差、下一位的所需估价蕴含方向；加入同 special fiber 不同 W₂ lift 的精确变标。原文核 Buium Th2.5、Borger–Saha Th9.6–9.7 的范围。 前条R68-full-grid native 015ffa133470760c001c51f2bc912781f6bf30cc，实际pull 4e7c3f3399dcad87c31ef8cb14ab87282c439d03；每次pull核两public规则未变。

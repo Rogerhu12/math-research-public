@@ -199,3 +199,6 @@ R68：继续利用固定数组的跨 p 关系约束原 C_h；与 #16 R51 pure �
 
 
 R68-full-grid：用完整固定数组及跨 p 参考归一研究实际估值上界；重点核对固定生成式是否保留两个原中央角，避免把 k−1,l+1 等不同角的项也当成已受 I^(2+δ) 控制。
+
+
+R67-normal：保留原 W₂ Gauss–Manin 坐标和实际 norm，研究其与固定全球 elliptic map/Miller divisor 的联系；不能用任意 primitive 或仅 special-fiber Frobenius 替代 j_(p+1)/p。

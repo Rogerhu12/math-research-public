@@ -457,3 +457,8 @@ R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠�
 ### R68补充：原双 Euler 因子与完整二维除性网格
 
 这是原 Katz/Robert 代数矩的精确固定留数实现及更强全网格必要条件。两 usual 无限时每项 p^(4h) 仍未被统一上界或同一中央角的非零关系排除；非中央角的递推项不能擅自用原除性控制。
+
+
+### R67补充：固定法函数与原惰性读数的椭圆范数
+
+原下一位已实现为实际 elliptic norm 的 divided tangent，但其 degree-p 输入依赖原相对 Frobenius 坐标到模 p²。保持整个 special fiber 而改变 lift 能任意改变该下一位，故裸 rank-two Dieudonné module 不足。无穷非零仍待证明。

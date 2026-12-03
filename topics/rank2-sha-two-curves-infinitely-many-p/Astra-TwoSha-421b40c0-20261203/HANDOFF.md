@@ -19,6 +19,8 @@
 
 - 新核Calonge 2611.09192的H5/H6、Agboola 2026的D/E前提，以及Adachi–Katagiri–Shii 2609.35626高度差公式；均未补原无限非零。完整范围见notes/LITERATURE-20261203-leading-term-addendum.md。
 
+新核 Buium 1308.5194 Th2.5 与 Borger–Saha 1712.09346v3 Th9.6–9.7：前者解释实际算术法函数，后者的 Frob 不等于 usual crystalline；均不提供原下一位的跨p非零，见 R67 normal 补充。
+
 ## 已证接口和当前前沿
 
 R1–R32的固定横向输入、原类群商、饱和范围、真实theta来源、整角坐标、全marked Hecke迹和原native分布见results.md，未证明目标。核心记号：M=p+1，T=tU，X=T/B，F为R23原theta；
@@ -55,7 +57,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：4e7c3f3399dcad87c31ef8cb14ab87282c439d03；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：a8e5a7167ddd40dc4ae4345a1eca2a1e9b2e812c；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。

@@ -378,3 +378,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R68补充：原双 Euler 因子与完整二维除性网格](results/R68-supplement-original-two-euler-factors-and-full-divisibility-grid.md)。已证明。真实 Cartier-dual frame 给唯一 λ_p；formal omission 和整个 étale 核的 exact-depth 分层精确给原两个 Euler，原全 I^(2+δ) 类使每个指定 k,l 系数含 p^((2+δ)h)。l=0 轴保留其 Euler，k=0 列单独算为零，不误用几何级数。
+
+
+- [R67补充：固定法函数与原惰性读数的椭圆范数](results/R67-supplement-fixed-normal-function-and-divided-elliptic-norm.md)。已证明。固定实际映射的 Frobenius 位移 [p]P+φ²P 给整 L_p；原 Gauss–Manin 坐标 y 的真实 degree-p elliptic norm 四角差为 d₀p(p+1)j_(p+1)，原下一位 j_(p+1)/p 非零足以推出 usual 有限。精确模 p² 变标说明必须保留原 lift。
