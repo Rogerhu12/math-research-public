@@ -82,6 +82,9 @@ def prepare(root):
     transition=None
     reqfile=os.environ.get("Q151_LAUNCH_PARAMETER_PATH")
     req=json.loads(Path(reqfile).read_text()) if reqfile else {}
+    step_budget=req.get("max_new_steps_per_segment",10)
+    if type(step_budget) is not int or step_budget<1:
+        raise ValueError("max_new_steps_per_segment must be a positive integer")
     transition_file=req.get("phase_migration_path")
     transition_hash=req.get("phase_migration_sha256")
     if transition_file or transition_hash:
@@ -129,6 +132,8 @@ def prepare(root):
     job=dict(settings=cfg,numerical_source=source,parent_run_id=parent or None,
              parent_fingerprint=previous["fingerprint"] if previous else None,
              prior_accepted=previous["accepted_entries"] if previous else 0)
+    if "max_new_steps_per_segment" in req:
+        job["max_new_steps_per_segment"]=step_budget
     if transition:
         job.update(phase_migration_sha256=transition_hash,
                    destination_fingerprint=transition["new_fingerprint"],parent_segment_sha256=transition["parent_segment_sha256"])
@@ -143,7 +148,7 @@ def command(root,frozen,cache):
     result=[str(frozen/"scripts"/"amplitude_native_cycle_c813950b.py"),"--cache",str(cache),
         "--parameters",str(frozen/"parameters"/cfg["parameters"]),"--case",cfg["case"],"--level",cfg["level"],
         "--out",str(root/"out"),"--states",str(root/"states"),"--step",str(cfg["step"]),
-        "--min-step",str(cfg["min_step"]),"--max-new-steps","10","--max-seconds","15000"]
+        "--min-step",str(cfg["min_step"]),"--max-new-steps",str(info.get("max_new_steps_per_segment",10)),"--max-seconds","15000"]
     if cfg.get("strict_zero_alias"):
         result.append("--strict-zero-alias")
     if cfg["peak_search"]:

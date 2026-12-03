@@ -1,0 +1,87 @@
+name: Mechanics q151 native continuation resource audit c813950b
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_cycle_resource_audit_launch_c813950b.json'
+
+permissions:
+  actions: read
+  contents: write
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TASK: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      OPENBLAS_NUM_THREADS: 1
+      OMP_NUM_THREADS: 1
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - id: pins
+        name: Read the software and original-state request
+        run: |
+          python - <<'PY'
+          import json,os,re
+          from pathlib import Path
+          p=Path(os.environ["TASK"])/"parameters/amplitude_cycle_resource_audit_launch_c813950b.json"
+          cfg=json.loads(p.read_text())
+          assert cfg["request_id"]=="c813950b-resource-budget-ff7-parent-46962837848" and cfg["parent_run_id"]==46962837848
+          assert cfg["numerical_source"]=="093b3bdce9144e775fbf868f15e6754bb9cdf166"
+          assert re.fullmatch("[0-9a-f]{40}",cfg["reviewed_code"])
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              print("code="+cfg["reviewed_code"],file=out)
+              print("source="+cfg["numerical_source"],file=out)
+          PY
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.pins.outputs.code }}
+          path: reviewed
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ steps.pins.outputs.source }}
+          path: numerical
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters
+            topics/visible-flex-held-10pct/scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore the original seven states and compare segment budgets
+        env:
+          Q151_AUDIT_REF: ${{ steps.pins.outputs.code }}
+          Q151_ARTIFACT_TOKEN: ${{ github.token }}
+        run: |
+          python -m pip install -r "reviewed/$TASK/requirements.txt"
+          dest="$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/resource-budget"
+          python "reviewed/$TASK/scripts/run_cycle_resource_audit_c813950b.py" \
+            --project "reviewed/$TASK" --frozen "numerical/$TASK" --work "$RUNNER_TEMP/q151-native-budget" \
+            --parameters "$TASK/parameters/amplitude_cycle_resource_audit_launch_c813950b.json" --out "$dest"
+      - name: Preserve the two small checks and their source hashes
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: q151-native-resource-audit-${{ github.run_id }}
+          path: ${{ env.TASK }}/results/amplitude_stability_c813950b/runs/${{ github.run_id }}/resource-budget/*.json
+          if-no-files-found: warn
+      - name: Publish the passed read-only audit under its run reference
+        run: |
+          set -euo pipefail
+          dir="$TASK/results/amplitude_stability_c813950b/runs/$GITHUB_RUN_ID/resource-budget"
+          test -s "$dir/audit.json"
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$dir/phase_parent.json" "$dir/execution_budget.json" "$dir/audit.json"
+          git commit -m "Verify native parent fields and step budget for Actions run $GITHUB_RUN_ID"
+          git push origin "HEAD:refs/heads/Mech-q151-c813950b-budget-result-$GITHUB_RUN_ID"
