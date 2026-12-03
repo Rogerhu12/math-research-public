@@ -1,0 +1,20 @@
+{
+  "name": "H060-five-independent-segments-two-sided-meetings",
+  "script": "amplitude_H060_five_signed_midpoint_meetings_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_five_signed_midpoint_meetings_4f20805d.json",
+    "--plan-sha",
+    "c6c86f6bcd8442225cafdba8bda68ae4b7c8ccb8401550e64d6b0abda7cbfe55",
+    "--minutes",
+    "270",
+    "--max-steps",
+    "65"
+  ]
+}
