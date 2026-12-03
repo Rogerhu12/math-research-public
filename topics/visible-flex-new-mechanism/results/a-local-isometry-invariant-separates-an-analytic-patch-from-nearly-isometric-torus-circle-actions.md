@@ -1,0 +1,35 @@
+# A positive uniform metric gap for free circle actions that retain one analytic surface patch
+
+Let $(S,g)$ be a connected real analytic Riemannian surface and set
+\[
+I=(K,J),\qquad J=|\nabla^g K|_g^2,\qquad \Omega=dK\wedge dJ .
+\]
+Suppose $\Omega$ is nonzero at one point of $S$. Fix any nonempty open set $U$ in $S$. The following statement concerns the *same marked patch* in every candidate. It does not require an identification of their complements.
+
+**Proposition.** For every such $U$ there exists a number $c(g,U)>0$ with the following property. Take an arbitrary smooth closed torus $T$, an identification of $U$ with an embedded open subset of $T$ (it suffices to identify a fixed relatively compact coordinate disk in $U$), a continuous positive definite metric $h$ on $T$, and a $C^1$ free circle action $\Phi_\theta$ on $T$. Suppose that, as quadratic forms,
+\[
+ (1-\delta)g\le h|_U\le(1+\delta)g,\qquad
+ (1-\epsilon)h\le\Phi_\theta^*h\le(1+\epsilon)h
+ \quad\text{on }T,\quad \theta\in\mathbb R/\mathbb Z .
+\]
+Then $\max(\delta,\epsilon)\ge c(g,U)$. Here and below an identification of a disk is understood as a smooth embedding in the material surface. The constant for that disk may be taken as the constant for $U$.
+
+**Choice of the point and the phases.** The analytic identity theorem for the two-form $\Omega$ implies that each nonempty open subset contains a point $p$ with $\Omega(p)\ne0$. By the inverse function theorem choose local coordinates centred at $p$ in which $I$ is injective on a neighborhood of the closed Euclidean disk $\overline B_R(p)\subset U$. Smooth local distance isometries preserve each entry of $I$, also when they reverse orientation. This is the necessity half of the differential-invariant test. A calculation on a smooth immersion can obtain $\Omega$ from its jets through order four by using the Gauss equation. Analyticity is used to pass from one point to arbitrary $U$. [Kruglikov, §3](https://doi.org/10.1016/j.geomphys.2008.03.005)
+
+Assume towards a contradiction there is a sequence with $\delta_j,\epsilon_j\to0$. A free circle action on a torus is a principal $S^1$ bundle over a connected compact one-manifold without boundary, hence over a circle. In the homotopy sequence the fiber inclusion is injective on $\pi_1$ because the base has $\pi_2=0$. The whole orbit of $p$ consequently cannot stay inside a coordinate disk in $T_j$. Fix $0<d<R/8$. Continuity of that orbit supplies a phase with $q_j=\Phi^j_{\theta_j}p$ on the fixed Euclidean circle of radius $d$. After passage to a subsequence $q_j\to q$, where $|q-p|=d$. Write $f_j=\Phi^j_{\theta_j}$ and $k_j=f_j^{-1}$.
+
+**Confinement using only the marked disk.** Choose $m,M>0$ independent of $j$ such that $m|v|\le |v|_{h_j}\le M|v|$ throughout $B_R(p)$ for sufficiently large $j$. The bounds for *all* phases show both $f_j$ and $k_j$ multiply the $h_j$-length of any curve by at most $2$. Set $L=\max(1,2M/m)$ and $\eta=R/(64L)$. Discard finitely many $j$ so that $|q_j-q|<\eta$.
+
+For $x\in\overline B_{4\eta}(p)$ apply $f_j$ to the coordinate segment $[p,x]$. The image starts at $q_j$ and has $h_j$-length at most $8M\eta$. A first exit from $B_R(p)$ would cost at least $m(R-d)$ before the exit. Since $4L\eta\le R/16$, the image stays in $B_R(p)$ and its Euclidean length is at most $4L\eta$. It lies, in particular, in $B_{R/2}(p)$. For $y\in\overline B_{4\eta}(q)$ use $k_j$ on $[q_j,y]$, of Euclidean length at most $5\eta$. Its image starts at $p$, and the same first-exit comparison, now with $5L\eta<R/2$, proves that it too stays in $B_{R/2}(p)$. No length estimate at an unmarked point of $T_j$ entered either argument.
+
+Straight segments inside each of the two source disks now give a uniform Euclidean Lipschitz constant $L$ for $f_j$ and $k_j$ there. Arzelà–Ascoli gives simultaneous uniform limits $f,k$ on the respective closed disks. They satisfy $f(p)=q$ and $k(q)=p$. For $x$ sufficiently near $p$, the points $f_j(x)$ are uniformly in $B_{2\eta}(q)$, so the identity $k_j(f_j(x))=x$ passes to the limit. For $y$ sufficiently near $q$ the same reasoning gives $f(k(y))=y$. Thus $f$ and $k$ are inverse germs on open neighborhoods. To see surjectivity explicitly, take a source neighborhood of $p$ on which $kf$ is the identity and shrink a target neighborhood of $q$ until $k$ sends it inside the source neighborhood and $fk$ is the identity on it. The inverse image of this target neighborhood inside the source maps onto it.
+
+**The limiting germ preserves the old metric.** For every piecewise smooth source curve in either small disk, the curve and all its images lie in $U$. For $f_j$ the comparison of their $g$-lengths has factor at most
+\[
+ c_j=\left(\frac{(1+\epsilon_j)(1+\delta_j)}{1-\delta_j}\right)^{1/2}\longrightarrow1 .
+\]
+The same estimate holds for $k_j$, which is another phase. Lower semicontinuity of the length under uniform convergence gives $\operatorname{len}_g(f\gamma)\le\operatorname{len}_g(\gamma)$ and the analogous inequality for $k$. Take points near $p$ and minimize between them in a small strongly convex $g$-neighborhood contained in the source germ. Their images lie in a small strongly convex $g$-neighborhood of $q$ contained in the inverse germ. Applying the two length inequalities to those short geodesics gives equality of the local $g$-distances. This comparison uses geodesics of the original metric inside the two charts. A possible shortcut through a varying complement of $T_j$ has no effect.
+
+A local distance isometry of smooth Riemannian manifolds is smooth and preserves the metric tensor. One direct local proof uses squared distances to two nearby landmarks as smooth coordinates, first on the target and then on the source with the corresponding landmarks, shrinking the normal neighborhoods as needed. Hence $I(p)=I(f(p))=I(q)$. This contradicts injectivity of $I$ on $B_R(p)$ and $|q-p|=d$. If the asserted positive infimum failed, the sequence just excluded would exist. [Myers–Steenrod, 1939](https://doi.org/10.2307/1968928)
+
+**Scope for the closed-carrier problem.** Exact retention of the marked patch allows $\delta=0$. The obstruction also applies to changing patches with $\delta_j\to0$, with no derivative bounds on $h_j$ and no geometric control on the complement. If the distortion is specified only on a fixed phase interval $[0,H]$ with $H>0$, a global circle action gives the same vanishing-defect conclusion by composing at most $\lceil1/H\rceil$ such phases. In that case use the corresponding finite powers of $1\pm\epsilon_j$ in the full-circle bounds. A fixed nonzero defect is excluded only after comparison with a quantitative bound for $c(g,U)$. This proposition supplies no numerical comparison with $10^{-6}$. Its estimate is per *fixed* nonempty material patch. A sequence retaining disks of shrinking size, or a true path of isometric embeddings with different images and no underlying circle action, requires a separate argument. Application to a particular analytic entropy torus requires a verified nonzero $\Omega$ on that torus. [Project completion criteria](../GAPS.md)
