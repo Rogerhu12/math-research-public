@@ -77,3 +77,9 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 ## 2026-12-03 全闭恢复之后的真实入口
 
 已登记宽腰全盘硬端43c557与平方半径首回，两者都未过全验收。前者下一仅从已存盘W,c作高阶真实发展/外延，修固定有限盘2.5357e−6门并保持旧新两端类分开；后者冻结标量全正，另三已付参数在持出几何门有裕量，下一才首次在完整h上解Green并读q/dq/实际曲率。单Green/三镜伴随和半球本征函数加权全管已成条件定理；没有找到同一固定g下全域误差趋零的场。exact继续周期真带及两整帽空间同g实现，不能把无intrinsicshortcut材料当空间完成。
+
+
+### 新周期带与两种实际全桥入口（16:46 UTC真实同步后）
+
+[周期hairpin完整共g带与接帽排除](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)已支付真周期GC/空间单值性、无捷径两帽metric及固有标记；其指定窄负K帽被投影面积与reach曲率预算严格排除。exact改用满足面积矩的受体并继续真正torsion/闭合。
+[真极IVP外延](results/R938-a-quarter-unit-of-positive-meridian-beyond-the-returned-nonrotational-disk.md)给整个旧盘外+.25曲率/半径界；新run47154827256从43c557位形继续，不重旧shoot/fit。四冻结全h Green 47154425490已返，正核真实全位置与修正；下一只恢复选定G作新线性化。[非恒半径叶硬门](results/a-noncircular-radius-leaf-forces-the-target-metric-for-every-common-phase-comparison.md)排除靠更换比较g隐藏q。所有README完成门仍必须同族支付。
