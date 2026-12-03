@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H010-5deg-K49-K57-actual-source-membrane-location-no-solve",
+      "script": "amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.json",
+        "--plan-sha",
+        "479cda4014919a64325d187e3baaba05c85712753417fa3830f0c8409cd73c43",
+        "--minutes",
+        "260"
+      ]
+    }
+  ]
+}

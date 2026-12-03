@@ -1,0 +1,18 @@
+{
+  "K57_receipt": "results/free_shell_H010_phase5_F1875_K57_actual_received_4f20805d.json",
+  "K57_receipt_sha256": "44f5bdcd8a71877571fb8e6fed1b558b7db5f2c09c004044982a304719a76055",
+  "K57_plan": "parameters/amplitude_H010_phase5_actual_K57_portable_carrier_4f20805d.json",
+  "K57_plan_sha256": "998f7a4656d0dd6ff18708eb081bc561878eac2950f943f22b6fc53929dca3ba",
+  "producer_revision": "5079bb469903838e9ebf074cf86feff94d666b07",
+  "K57_zip_sha256": "85b1893ce23f60cd2e2a2dda969114f717f3c077e4423b2abde530bcd0d53e40",
+  "selection_sha256": "735d1908a41d12a1374851283455175d5cab52649ea44f209c62a85bca7397d2",
+  "sources": {
+    "scripts/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.py": "3c34db1404ac836f39b930227fb1251b02a8e95a5d0dd2ee9fab37826eb880a8",
+    "scripts/amplitude_K57_recovered_or_zero_tail_carrier_4f20805d.py": "3fbce60b7a0fa22a637a42b7b77826ce572aa61502cf0b3ae1d242ebbc66a753",
+    "scripts/phase_carrier_archive_and_chart_4f20805d.py": "1b8c071f4f10ebfbe3c9eb40dd3b4529dec47165f12fd81bbef03fc64e44178f",
+    "scripts/phase_density_extended_production_4f20805d.py": "322ab516d2c27ab33c25233853355c74a1dace5707cc281345676ed5bf51d729",
+    "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3",
+    "scripts/amplitude_real_L1_L2_distribution_4f20805d.py": "64b32ed0633211ee8d2aa17a8e2c14579453e17c239645ec3ddd6bbcb590f443",
+    "scripts/amplitude_full90_L2_L3_global_surface_peaks_4f20805d.py": "01238f9c3820a6e38a610ce13b56a38ed75ccfbf3d75b8f5c73e527f27f2590b"
+  }
+}
