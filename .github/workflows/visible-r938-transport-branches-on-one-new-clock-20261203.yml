@@ -50,7 +50,7 @@ jobs:
           from pathlib import Path
           cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob(raw)=='cd3a08b3e9600d662c114d81d39181ed3452eb50'
+          assert blob(raw)=='e6802f4e27b88cd5e583c6d2da516200850f6838'
           assert blob((root/doc['axis_config']).read_bytes())==doc['axis_config_blob']
           for src in doc['sources']:
               path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
@@ -91,7 +91,7 @@ jobs:
           if (out/'summary.json').is_file():
               d=json.loads((out/'summary.json').read_bytes())
               record.update(status=d.get('status'),inner_ns=d.get('inner_ns'),exception=d.get('exception'),traceback=d.get('traceback'))
-              for name in ('initial','steps','metric_ends','final_clock_projection','held_radial_log_moment_error','held_meridian_length_difference'):
+              for name in ('initial','steps','metric_ends','final_clock_projection','held_radial_log_moment_error','held_meridian_length_difference','held_piecewise_clock_derivative_errors'):
                   print('BRANCH_TRANSPORT_BLOCK',name,json.dumps(d.get(name),allow_nan=False),flush=True)
               for phase in d.get('result',[]):
                   print('BRANCH_TRANSPORT_POSITION',json.dumps(phase,allow_nan=False),flush=True)
