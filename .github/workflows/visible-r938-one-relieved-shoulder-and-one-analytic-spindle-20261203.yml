@@ -1,0 +1,85 @@
+name: Develop and register the full relieved negative shoulder and analytic spindle
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-one-relieved-shoulder-and-one-analytic-spindle-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/one-relieved-turning-waist-full-negative-shoulder-and-two-true-spindle-outlets-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete-two-material-ends:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 45
+    env:
+      CFG: topics/visible-flex-new-mechanism/computations/one-relieved-turning-waist-full-negative-shoulder-and-two-true-spindle-outlets-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/computations/one-relieved-turning-waist-full-negative-shoulder-and-two-true-spindle-outlets-20261203.json
+            /topics/visible-flex-new-mechanism/scripts/r938_design_one_hairpin_receiver_with_distinct_isometric_spindle_caps.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_the_full_torsion_and_register_a_single_closed_position_to_each_true_spindle_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_the_full_relief_waist_in_fixed_turning_labels_and_a_rising_negative_curvature.py
+            /topics/visible-flex-new-mechanism/scripts/r938_read_a_registered_negative_shoulder_and_positive_spindle_as_one_closed_trial_position.py
+            /topics/visible-flex-new-mechanism/scripts/r938_develop_one_full_negative_entrance_and_register_both_rims_of_the_single_spindle_bridge.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Verify the complete fixed source and the new material
+        run: |
+          python - <<'PY'
+          import hashlib,json,os
+          from pathlib import Path
+          p=Path(os.environ['CFG']);raw=p.read_bytes();d=json.loads(raw);base=p.parent.parent
+          def blob(b):return hashlib.sha1(b'blob '+str(len(b)).encode()+bytes([0])+b).hexdigest()
+          assert blob(raw)=='4a365668c1a986812aaeab9603518525739ba955'
+          for src in d['sources']:
+              path=base/src['path'];b=path.read_bytes();assert blob(b)==src['blob'],path
+              compile(b,str(path),'exec')
+              print('RELIEVED_SHOULDER_SOURCE',src['blob'],hashlib.sha256(b).hexdigest(),path)
+          PY
+      - name: Install the fixed numerical runtime
+        run: python -m pip install --only-binary=:all: --disable-pip-version-check numpy==2.3.5 scipy==1.16.3
+      - name: Develop both new resolutions and register the complete spatial outlets
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          cp=Path(os.environ['CFG']);d=json.loads(cp.read_bytes());out=Path('result');out.mkdir()
+          t=time.perf_counter_ns()
+          proc=subprocess.run([sys.executable,str(cp.parent.parent/d['source']),'--config',str(cp),'--out',str(out)])
+          rc=dict(run=os.environ['GITHUB_RUN_ID'],head=os.environ['GITHUB_SHA'],returncode=proc.returncode,
+                  outer_ns=time.perf_counter_ns()-t,config_sha256=hashlib.sha256(cp.read_bytes()).hexdigest(),objects=[])
+          for f in sorted(out.glob('*')):
+              if f.is_file():
+                  with f.open('rb') as fd:rc['objects'].append(dict(name=f.name,bytes=f.stat().st_size,sha256=hashlib.file_digest(fd,'sha256').hexdigest()))
+          if (out/'summary.json').exists():
+              w=json.loads((out/'summary.json').read_bytes());rc.update({k:w.get(k) for k in ('status','inner_ns','exception','traceback','boundary_object')})
+              for g in w.get('levels',[]):
+                  info={k:v for k,v in g.items() if k!='rings'}
+                  info['completed_rings']=len(g['rings']);info['final']=g['rings'][-1] if g['rings'] else None
+                  print('RELIEVED_SHOULDER_LEVEL',json.dumps(info,allow_nan=False),flush=True)
+              z=w.get('registered_refinement',{});print('BOTH_INDEPENDENT_MATERIAL_FIELDS',json.dumps({k:v for k,v in z.items() if k!='each_ring'},allow_nan=False))
+              for y in w.get('trial',[]):
+                  print('SINGLE_RELIEVED_CLOSED_TRIAL',json.dumps({k:v for k,v in y.items() if k!='meridian_radii_for_sampled_angular_gram_only'},allow_nan=False))
+          (out/'receipt.json').write_text(json.dumps(rc,allow_nan=False)+chr(10))
+          print('TWO_REGISTERED_MATERIAL_ENDS_RECEIPT',json.dumps(rc,allow_nan=False),flush=True)
+          sys.exit(proc.returncode)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: relieved-negative-shoulder-and-positive-spindle-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
