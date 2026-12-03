@@ -43,7 +43,12 @@ function plan(component,shoulder,definition,raw,angularCount=64){
   }else{
    const q=Q.rat(value.factor_exact);if(Q.cmp(q,dr)>0)throw Error("Adopted S-times-rational width leaves original cone");width=sn*Q.num(q);
   }
-  widthRecords.push({name:key,actual_exact_width:value});
+  widthRecords.push({name:key,actual_exact_width:value,kernel:definition.kernels?.[key]||"quintic Hermite"});
+  if(typeof value==="string"){
+   const w=Q.rat(value);arc(Q.add(cut,w),key+"_actual_boundary");
+   if(definition.kernels?.[key]==="three-piece quartic layer 1/64")
+    for(const ratio of["1/64","63/64"])arc(Q.add(cut,Q.mul(w,Q.rat(ratio))),key+"_actual_kernel_knot_"+ratio);
+  }
   // Dyadic interior samples are genuine fixed s-labels.  They need not be an
   // endpoint of the bridge and do not redefine an irrational adopted width.
   for(const fraction of[1/4,1/2,3/4])arc(Q.add(cut,Q.binary(width*fraction)),key+"_interior");
