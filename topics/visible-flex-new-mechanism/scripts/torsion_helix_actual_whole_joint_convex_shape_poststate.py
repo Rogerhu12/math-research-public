@@ -97,9 +97,12 @@ def make_rows(P,force,J,cloud,data,cs,pairs,h):
     support={j:jet(y,grid,float(h)) for j,y in enumerate(x)}
     for j in cs:
         k,ts,n=principal(data,j);a=int(np.argmax(abs(k)));v=float(k[a]);t=ts[:,a]
-        if abs(k[1]-k[0])<1e-6*max(1,abs(v)):
-            kind.append(dict(type="sampled_normal_curvature_at_near_multiple_eigenvalue",index=j,k=v))
-        else:kind.append(dict(type="principal_log_curvature_decrease",index=j,k=v))
+        eig_gap=float(abs(k[1]-k[0]));radius_gap=float(abs(abs(k[1])-abs(k[0])))
+        kind.append(dict(type="selected_signed_principal_log_curvature_decrease",index=j,k=v,
+            signed_principal_values=k.tolist(),selected_signed_index=a,absolute_spectral_gap=radius_gap,
+            nearly_multiple_signed_eigenvalue=eig_gap<1e-6*max(1,abs(v)),
+            nearly_tied_spectral_radius=radius_gap<1e-6*max(1,abs(v)),
+            first_order_scope="One selected signed direction; the nonlinear trial tests the maximum absolute principal curvature."))
         b,grad,hes=support[j];bt=grad@t;bn=grad@n;btt=np.einsum("i,nij,j->n",t,hes,t)
         U0=(btt+v*bn)[:,None]*n-2*v*bt[:,None]*t
         U.append(-U0/v);C.append(U0@x[j]/v-b)
