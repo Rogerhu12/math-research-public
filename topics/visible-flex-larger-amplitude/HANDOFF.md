@@ -24,7 +24,7 @@ root于2026-12-01T20:31:24.164269+00:00在公共Actions临时partial sparse clon
 
 - **Run160。** 真unit10/46735761010/PID3834自20:20:04续原预算；父unit9 raw15535311828/ledger3260416B保。C1累计2560评/256split、1595负/709未决，完整证书未完。[producer](notes/run160-continuous-certificate-46608349857.json)。
 
-<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 2d717837ca9e45e024c73bec6ab91bc07ff25fd6
+<!--run160-continuous-certificate-->160 [continuous certificate original full budget](notes/run160-continuous-certificate-46608349857.json) actual dual-README pull 2e76d5a14d4744e77d797bb86d73ff823f498545
 
 - **Run162完整失败。** 原3×33+65+17/五整mesh全付；科学3330 rc0、dense约.56176/floor=false。原raw15472967036/父15465355615保，不重跑。[结论](notes/2026-12-01-run162-original-complete-audit-failure-and-retained-full-state.md)。
 
