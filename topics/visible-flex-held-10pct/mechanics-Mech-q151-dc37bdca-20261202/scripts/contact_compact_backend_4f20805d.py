@@ -136,6 +136,9 @@ def cache_upper_controls(shell,rows):
     native_frame=shell.frame
     native_whitener=shell.whitener
     direct=native_frame(mask)
+    norms=np.linalg.norm(rows,axis=1)
+    model.check(np.all(np.isfinite(norms)) and np.all(norms>0),'A common upper constraint has zero norm')
+    shell.compact_upper_row_errors=np.linalg.norm(direct-rows,axis=1)/norms
     shell.compact_uncached_upper_relative=float(np.linalg.norm(direct-rows)/np.linalg.norm(rows))
     stored=rows.copy()
     cached=None

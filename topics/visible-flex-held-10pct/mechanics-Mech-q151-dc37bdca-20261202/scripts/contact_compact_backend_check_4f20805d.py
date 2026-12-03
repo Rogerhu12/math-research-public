@@ -5,6 +5,7 @@ import resource
 import tempfile
 import time
 from pathlib import Path
+from scipy.spatial.transform import Rotation
 
 import contact_compact_backend_4f20805d as back
 from contact_dense_seed_residual_4f20805d import elastic,matrix,view_at
@@ -47,10 +48,11 @@ def field_tests(sp,en,shell):
     return dict(independent_chart_checks=cases,native_all_jet_virtual_work_relative=float(abs(l-r)/max(1.,abs(l),abs(r))))
 
 
-def objective(sh,contact,x,theta,d,penalty):
+def objective(sh,contact,x,theta,d,penalty,pose=None,shift=None):
     t=time.perf_counter();ue,g=sh.energy_gradient(x);ts=time.perf_counter()-t
-    t=time.perf_counter();e,c,gd,m,stats=contact.value(x,theta,d,penalty);tc=time.perf_counter()-t
+    t=time.perf_counter();e,c,gd,m,stats=contact.value(x,theta,d,penalty,pose,shift);tc=time.perf_counter()-t
     return dict(u=ue+e,g=g+c,shell_gradient=g,contact_gradient=c,m=m,ce=e,force=-gd,
+                lab_force=np.asarray(stats['pose_force_N']),lab_moment=np.asarray(stats['pose_moment_Nmm']),
                 active=[s['active_nodes'] for s in stats['fingers']],shell_s=ts,contact_s=tc)
 
 
@@ -58,9 +60,9 @@ def full_reference(old,sp,en,cases,p,nt):
     # Independent quadrature, original fixed pad centers and an all-node Band.
     # No dynamic-backend scan, cached activity, weights or centers are used.
     results=[]
-    for x,theta,d in cases:
+    for x,theta,d,pose,shift in cases:
         results.append(dict(shell_gradient=np.zeros(len(x)),contact_gradient=np.zeros(len(x)),
-            shell_energy=np.zeros(2),contact_energy=0.,drive=0.,gd=np.zeros(2),
+            shell_energy=np.zeros(2),contact_energy=0.,gd=np.zeros(2),lab_force=np.zeros(3),lab_moment=np.zeros(3),
             stats=dict(h_mm=old.h,fingers=[dict(active_area_mm2=0.,active_nodes=0,peak_overlap_mm=0.,
                 pressure_normal_force_N=0.) for _ in range(2)])))
     eq=old.sample('shoulder',[0.],[np.pi/2,3*np.pi/2],1)
@@ -68,12 +70,13 @@ def full_reference(old,sp,en,cases,p,nt):
     centers[:,1]+=SIGNS*p.radius
     def add_band(field,sign,w):
         band=Band(field,sign,w)
-        for r,(x,theta,d) in zip(results,cases):
-            rotation=rotate_z(np.eye(3),theta).T
+        for r,(x,theta,d,pose,shift) in zip(results,cases):
+            rotation=pose@rotate_z(np.eye(3),theta).T
             pads=centers.copy()
             pads[:,1]+=SIGNS*d
-            e,g,c,m,_=band.contribution(x,rotation,np.zeros(3),pads,p.radius,p.penalty,r['stats'])
-            r['contact_energy']+=e;r['contact_gradient']+=g;r['drive']+=m[2];r['gd']+=c
+            e,g,c,m,f=band.contribution(x,rotation,shift,pads,p.radius,p.penalty,r['stats'])
+            r['contact_energy']+=e;r['contact_gradient']+=g;r['gd']+=c
+            r['lab_force']+=f;r['lab_moment']+=m
     g=old.grid
     u=np.arange(nt)*2*np.pi/nt
     qmax=min(model.L,np.ceil(.30*g.nr/model.L)*model.L/g.nr)
@@ -83,7 +86,7 @@ def full_reference(old,sp,en,cases,p,nt):
             y=field.grid.y0
             w=np.linalg.norm(np.cross(y[1],y[2]),axis=-1)*g.w[j]*(2*np.pi/nt)
             row=matrix(field)
-            for r,(x,_,_) in zip(results,cases):
+            for r,(x,*_) in zip(results,cases):
                 energy,grad=elastic(y,row,x,w,old.Cm,old.Cb)
                 r['shell_energy']+=energy;r['shell_gradient']+=grad
             if chart!='shoulder' or g.q[j]>=qmax:
@@ -154,6 +157,7 @@ def main():
         out['actual_W_ranks']=[int(np.linalg.matrix_rank(Wo)),int(np.linalg.matrix_rank(W))]
         mask=((base.grid.d<=.1*D)&(base.grid.side>0))[:,None]
         out['mean_pose_rows_relative']=max(base.compact_uncached_upper_relative,rich.compact_uncached_upper_relative)
+        out['normalized_upper_row_errors']=[sh.compact_upper_row_errors.tolist() for sh in (base,rich)]
         out['cached_upper_rows_equal']=bool(np.array_equal(rich.frame(mask),A) and np.array_equal(base.frame(mask),A[:,:old.size]))
         out['old_reference_block_exact']=bool(np.array_equal(base.reference_stiffness(),h[:old.size,:old.size]))
         out['field']=field_tests(sp,en,rich)
@@ -165,7 +169,11 @@ def main():
         rng=np.random.default_rng(15130)
         z=rng.normal(size=W.shape[1]);z/=np.linalg.norm(z)
         probe=xr+W@(.01*z)
-        cases=[(xr,theta,d),(probe,theta+np.deg2rad(5.),d)]
+        # The second software trial exercises left-composed lab pose and distinct finger coordinates.
+        # Its thickness, penalty, nodes and allowed shell coordinates remain those of the signed case.
+        changed_rotation=Rotation.from_rotvec([.0015,-.001,.00075]).as_matrix()
+        cases=[(xr,theta,d,np.eye(3),np.zeros(3)),
+               (probe,theta+np.deg2rad(5.),d+np.array([.015,-.010]),changed_rotation,np.array([.03,-.02,.01]))]
         experiment=model.Experiment(rich,ct,p)
         out['normal_experiment_entry']=dict(allowed=int(experiment.W.shape[1]),
             upper_equations=relative(experiment.constraint_rows,A),
@@ -174,8 +182,8 @@ def main():
         del experiment
         initial_assembly=objective(base,ct,x,theta,d,p.penalty)
         actual=[];diags=[]
-        for trial,ang,finger in cases:
-            actual.append(objective(rich,ct,trial,ang,finger,p.penalty))
+        for trial,ang,finger,pose,shift in cases:
+            actual.append(objective(rich,ct,trial,ang,finger,p.penalty,pose,shift))
             diags.append(ct.diagnostics())
         stored=ref['common_analytic_candidate_at_saved_state']
         seed=actual[0];norm=lambda y:float(np.linalg.norm(y,np.inf))
@@ -213,11 +221,15 @@ def main():
         independent=full_reference(old,sp,en,cases,p,a.nt)
         out['full_all_band_reference_seconds']=time.perf_counter()-t
         checks=[]
-        for (v,ang,_),measure,r in zip(cases,actual,independent):
+        for (v,ang,finger,pose,shift),measure,r in zip(cases,actual,independent):
             full=r['shell_gradient']+r['contact_gradient']
             checks.append(dict(theta_deg=float(np.rad2deg(ang)),coordinate_l2=float(np.linalg.norm(v)),new_coordinate_l2=float(np.linalg.norm(v[old.size:])),
                 potential_difference_J=float((measure['u']-sum(r['shell_energy'])-r['contact_energy'])/1000),
-                contact_difference_J=float((measure['ce']-r['contact_energy'])/1000),torque_difference_Nm=float((measure['m']-r['drive'])/1000),
+                center_travel_mm=finger.tolist(),translation_mm=shift.tolist(),rotation_matrix=pose.tolist(),
+                contact_difference_J=float((measure['ce']-r['contact_energy'])/1000),
+                torque_difference_Nm=float((measure['m']-r['lab_moment'][2])/1000),
+                lab_resultant_abs_inf_N=norm(measure['lab_force']-r['lab_force']),
+                lab_moment_abs_inf_Nm=norm(measure['lab_moment']-r['lab_moment'])/1000,
                 force_abs_difference_N=np.abs(measure['force']+r['gd']).tolist(),
                 shell_gradient_relative=relative(measure['shell_gradient'],r['shell_gradient']),
                 contact_gradient_relative=relative(measure['contact_gradient'],r['contact_gradient']),
@@ -227,12 +239,19 @@ def main():
         out['full_reference_checks']=checks
         out['peak_rss_kib_linux']=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
         fieldpass=all(max(s[k] for k in ('max_individual','random_field_relative','transpose_relative','work_relative'))<1.e-7 for s in out['field']['independent_chart_checks'])
-        out['passes_equivalence_checks']=bool(fieldpass and out['cached_upper_rows_equal'] and out['normal_experiment_entry']['allowed']==284 and out['normal_experiment_entry']['positive_upper_pose'] and
+        out['passes_equivalence_checks']=bool(fieldpass and out['cached_upper_rows_equal'] and
+            np.max(out['normalized_upper_row_errors'])<1.e-7 and out['actual_W_ranks']==[195,284] and
+            out['old_reference_block_exact'] and out['seed']['old_rich_common_gradient_relative']<1.e-7 and
+            out['normal_experiment_entry']['allowed']==284 and out['normal_experiment_entry']['positive_upper_pose'] and
             out['normal_experiment_entry']['upper_equations']<1.e-7 and out['seed']['matches_saved_physical_readback'] and out['field']['native_all_jet_virtual_work_relative']<1.e-7 and
             out['mean_pose_rows_relative']<1.e-7 and all(max(z[k] for k in ('shell_gradient_relative','contact_gradient_relative','projected_gradient_relative'))<1.e-7 and z['active_nodes']==z['full_active_nodes']
-            and abs(z['potential_difference_J'])<1.e-9 and abs(z['torque_difference_Nm'])<1.e-8 and max(z['force_abs_difference_N'])<1.e-7 for z in checks))
+            and abs(z['potential_difference_J'])<1.e-9 and abs(z['torque_difference_Nm'])<1.e-8
+            and z['lab_resultant_abs_inf_N']<1.e-7 and z['lab_moment_abs_inf_Nm']<1.e-8
+            and max(z['force_abs_difference_N'])<1.e-7 for z in checks))
         out['within_600_MiB_through_equivalence']=bool(out['peak_rss_kib_linux']<=600*1024)
         out['stage']='complete';model.save(a.out,out)
+        if not out['passes_equivalence_checks']:
+            raise SystemExit('The compact operator differs from its independent full-grid reference. See the saved receipt.')
 
 
 if __name__=='__main__':
