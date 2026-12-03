@@ -446,3 +446,5 @@
 - **2026-12-03 / 已证明**：[真实非圆负肩越过原最低入口曲率斜率](results/R938-the-actual-noncircular-negative-shoulder-crosses-its-original-minimum-curvature-slope.md)。h_r=p′²+r⁻²、h_s=p′²+s⁻²的合作输运和真前沿给.90处β>.30；原同p=1+.07t⁴的真实全圈场跨过t_b=(15/14)^(1/3)且延更远。新增部分的全厚/帽闭合仍开，可从现有.5档接算，毋须重前段。
 
 - **2026-12-03 / 已证明**：[固定真保护带并保持直径不增的全空间凸组合](results/clamped-convex-combinations-preserve-the-true-diameter-during-whole-complement-shape-search.md)。真γ锚、非负张量B样条使T(M)在conv M内，整数box核保护开放领，ε(1+6D*/h)<1保全空间C²微分同胚。真实锚/整数云/浮显示误差分列，允许不消耗材/D余量的新形状方向；还须全reach与同g精确解。
+
+- **2026-12-03 / 完整变分已证明，首次新实际输入已提交**：[释放球尺度、极角和真实首幅](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)。全势变化的d/x端核、15态积分d项、极端角及waist Schur全包含；R_j=−I_j/a_e防虚假幅缩。新全六段15节点实验同时控制四物理残量、旧终腰weak窗和自身D/κ，有限状态与冻结复读单列；不推出有限等距族。
