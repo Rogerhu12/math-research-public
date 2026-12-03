@@ -109,6 +109,7 @@ $$
 | R292 及 §7 | 988d 自己的64/290整肩、1182物理格 | 连续全角全径 metric $\le5.6343416806069\times10^{-12}$；同场128角盒曲率 $\le3.049392768862271$。这是完整组件及同场包围收紧，不迁给 bf5e。 |
 | [R293](../results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md) | 当前 bf5e 自己的626场、完整帽/双桥/真深域 | 整帽 $<5.21965\times10^{-12}$，自己的嵌入与全域几何齐全。这实际关闭同 bf5e 的帽组件义务；还不是整闭族层。 |
 | [R291 §8–9](../results/R291-original-high-mode-common-response.md) | bf5e 原共同128形状+6极控的实际全/半返回；同一原肩场 sub6→12→24 | 全步自身626环 Gram≤$2.562369790437588\times10^{-12}$、外DN RMS约$9.08163\times10^{-12}$，原全角方程峰仍约$1.74138\times10^{-11}$。位置等明显改善，但只有组件和有限端口，未形成完整层。 |
+| [R291 §12](../results/R291-original-high-mode-common-response.md) | bf5e 当前直接六jet右端与bf82旧134列的明确准Newton预测 | 12个有限拟合，没有新词/新场。预测法向余量小于当前两档求值差，帽内DN和外二径导有退项；只提供必要时检验的方向，不删G或废弃R293。 |
 
 R291 全步的完整 canonical 为
 `bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9`，
@@ -211,6 +212,15 @@ $$
 
 几何预算也不应变成固定对象的定义：$3.33$ 是当前 reach 证法的充分阈值，不是题面要求。真正的 reach 条件仍约束实际局部曲率半径：reach$\ge.1D$ 要求 $|\kappa_i|\le10/D$。避免把粗界误作障碍，不表示可以绕过真实曲率；[R200](../results/R200-keep-closed-family-curvature-reach-and-fixed-markers.md) 的正支撑法向层证明提供一条可复用的充分路径。若同一图的直接法管证明更短，可以改用；若能严格控制它与 R222 的全域 $C^2$ 差，也可用已付的严格几何余量传递，但必须真实支付全域差，不能从有限点“很接近”推出。该建议交由主代理选择，不由 global 另开局部计算。
 
+这里的全局reach工具已经够用。[R23 §7](../results/R23-shared-jets-closed-c2-geometry.md)
+对同一闭 $S^2$ 图证明：若 $X\cdot n\ge\sigma>0$、$|\kappa_i|\le K$，
+则 $\operatorname{reach}\ge\min(\sigma,1/K)$。它通过每个正常偏移层的正则性、
+正支撑、一层径向覆盖及层间严格径向次序排除全局法向碰撞；
+不是仅控制局部焦距。因此自身肩、桥、帽的共同原点支撑与曲率合齐后，
+无需再增加独立的全点对采样门。实际竖向放置仍须给支撑减去 $|\Delta z|$、
+半径加上 $|\Delta z|$，不能用未放置的数字。R23 §8 对空间 $C^2$ 图的平移连续性
+也已给 $C^2$ 拓扑的全时连续，不要求另加空间三阶光滑。
+
 四标非同余论证还应与 reach 的预算分开：R212 使用四个可识别且互异的正高斯曲率峰，
 因此若某个未标记部件的主曲率粗界较大，可以直接验证它的高斯曲率仍低于最小标记峰，
 不必机械要求每个 $|\kappa_i|$ 都低于标记的主曲率值。此处是对既有证明假设的路线建议，
@@ -239,6 +249,8 @@ $$
 - Marcus A. Khuri, *Boundary value problems for mixed type equations and applications*, Nonlinear Analysis 74 (2011), 6405–6415，[作者原文](https://www.math.stonybrook.edu/~khuri/Khuri_NonlinearAnalysis.pdf)，Theorems 1.1–1.2：混型局部存在允许某些无限阶变号，但要核向量场对曲率的单调条件；文中线性逆有特定柱面 Dirichlet/斜导边值及小参数条件。其局部 $C^m$ 解域还可能随 $m$ 缩小。它没有替当前整个指定边值问题支付逆或接合，不能只因“混型 Darboux”相同就套用。
 - Wentao Cao、Jonas Hirsch、Dominik Inauen，*Isometric Immersions and Weak Solutions to the Darboux Equation*, arXiv:2508.05230v1 (2025)，[Theorem 1.1](https://arxiv.org/html/2508.05230v1)：在单连通有界域及 $|du|_g<1$ 下建立 $C^{1,\theta}$、$\theta>1/2$ 的弱 Darboux 解与等距浸入对应。它不是本文所缺的闭 $C^2$ 族存在/正则化定理，也不提供 reach。
 
+- 相邻课题新[R938 — fixed true oval outlet / unchanged positive tail](../../visible-flex-new-mechanism/results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md)已全文核读（blob `3ef0e7d9b7bb3c27985478aae340f65ab60b9711`）。它从其固定9ce负口的完整位置/二jet、后段全非负曲率和真实极点，通过辅助凸面迫出镜像，再用 $A>1.428$、$B<.283$、$1.64<S<1.70$ 等真实长度不等式排除那个固定尾。结论比预设镜像类排除强，但这些数据和材料并非keep；没有给当前bf5e增加一个“所有非负帽都不可能”的障碍。相邻GAPS仍未给可转移的完整宏幅同度量解。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -252,3 +264,5 @@ $$
 每次新完整层、规则变化、其他会话给可直接使用的定理、或出现使固定对象不能完成的准确证据时，更新本表。下一次重点检查：当前bf5e自己的整肩、真实肩锥桥及全局几何能否与R293合成完整终层；按§5.1已有层身份判断到容差，不再预设1252门。
 
 06:43 UTC 又以只读接口核双README原blob；本机终端探测仍无可用环境。全文读R205/R213/R214/R222的真实层定义、R259/R282的原场区别及R291 §11新差，登记§5.1。最新实际本机pull仍为29f7476f，未把API读头冒作pull。
+
+06:49 UTC 终端仍无可用环境。又全文核R23的全局法向层/全时C²命题、相邻R938固定9ce非负尾排除，并只读R291 §12（db69e1ff）的新差；G仍一项，未把准Newton预测计为新场。issue19的7370229179已同步R293与真实层身份，不移借相邻题数值。
