@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H020_soft_return295_K16_fine_pad_4f20805d.json",
+    "--plan-sha256",
+    "29131bf8a157dc53243c6e78bd3d403718651cb429b347b0d6bcf516e1737ca5",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H020-soft-return295-K16-from-signed-finer-pad",
+  "script": "contact_thin_soft_measured_fine_pad_replay_4f20805d.py"
+}

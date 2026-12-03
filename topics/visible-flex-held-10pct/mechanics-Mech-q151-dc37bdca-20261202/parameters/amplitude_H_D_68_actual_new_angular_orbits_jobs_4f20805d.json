@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "D150-60-actual-positive-i4-to23-odd-source-orbits",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_sixty_actual_i4_to23_source_angular_4f20805d.json",
+        "--plan-sha",
+        "2065485dc98680993aff61a82b34f96ced17a1cb821abb69d35fa8c4716c59ab",
+        "--minutes",
+        "263"
+      ]
+    },
+    {
+      "name": "H150-8-resolved-positive-i1-i2-odd-source-orbits",
+      "script": "amplitude_previously_unread_path_angles_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+        "--plan-sha",
+        "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
+        "--minutes",
+        "263"
+      ]
+    }
+  ]
+}

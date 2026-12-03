@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-original-a0-a30-from-i12-to-i23",
+      "script": "amplitude_stepwise_two_parent_predictor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_actual_a0_a30_i13_to23_4f20805d.json",
+        "--plan-sha",
+        "32d4532fee98c288848738ece6a007d3166ea4246a2d1a556538e6102c6410d5",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "110"
+      ]
+    }
+  ]
+}
