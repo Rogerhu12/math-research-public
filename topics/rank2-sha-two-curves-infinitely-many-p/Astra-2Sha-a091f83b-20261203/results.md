@@ -43,3 +43,5 @@
 - [R16：原两Mordell–Weil群的四个独立混合CM高度](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)：对完全分裂于固定双二次域的充分大p，四个真实高度在Qbar上线性独立；使用固定半阿贝尔群和局部高度互反，未给通常Selmer维数界。
 
 - [R17：两原Robert除子的精确Weil互评与全函数传播](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)：U=ε^(−15360)，完整原卷积函数为R_30003(Z+C)^4，给固定F_s的全阶加权传播及全部好惰p非零混合读数；未付原两Mellin坏条件到该混合值的消失推论。
+
+- [R18：四个原CM因子的真实尖点对角类](results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md)：在密度1/8的普通素上给真实balanced类的调节子平方分解，补齐2处测试及所有移动导子因子；主问题所需的无穷低阶非消失仍未证明。

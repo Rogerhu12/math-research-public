@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R17 已逐条发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R18 已逐条整理发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -21,13 +21,15 @@
 - Hexagon的秩零循环扩域稿、Zenodo保留开放环节的条目、openai/math的完整Selmer余秩≤1输入均不覆盖目标；未取得附件不作为证据。
 - 新检得已刊 De–Majumdar–Mondal, JPAA 230(4) (2026), 108222，arXiv:2412.13022v1 Thms2.3/2.4：有限层Selmer维数与原除点域指定类群分量相差至多1。它无跨素数上界；本会话证明两曲同场及全深扩展。
 
-- Tajima II，Research in Number Theory 11,79 (2025)，DOI 10.1007/s40993-025-00662-6：两原新形式在全部大惰素的 BGK 规范 mock 校正常数为单位。notes/fixed-mock-modular-constants-and-elliptic-polylogarithm-traces.md 核对原 H 加权二、三矩、BKY 第二类分解、BKT signed syntomic 坐标与此非零坐标的不同接口；仍无从原两矩零推出该常数零的等式。旧 W 的横向极点障碍不排除 R14 的新 F_a。
+- Tajima II，Research in Number Theory 11,79 (2025)，DOI 10.1007/s40993-025-00662-6：两原新形式在全部大惰素的 BGK 规范 mock 校正常数为单位。notes/fixed-mock-modular-constants-and-elliptic-polylogarithm-traces.md（ef04a8f378aa17fb1fd66c6d4066283c2d3b717b）核对原 H 加权二、三矩、BKY 第二类分解、BKT signed syntomic 坐标与此非零坐标的不同接口；仍无从原两矩零推出该常数零的等式。旧 W 的横向极点障碍不排除 R14 的新 F_a。
 
 ## 实际证明与剩余门
 
 索引及完整证明见 results.md。R1–R6 已证明：共同除点域两符号、全层通常Sha比较、固定联合临界值级数及全素第三位、固定乘积Brauer位置、真实挠子共同除子的精确最小亏格。核心全层比较R2提交f3dad4f59682178f17b5ad2efb04a83cd70aa904；各结论均未证明无穷研究素数上界。
 
 R7–R13（各完整提交见 results.md）已把真实分点包化为固定 H/W 的加权对数迹、固定第二类核 Q、两次互反后的原标记有限推前，并在原曲线上证明整算子 T=D^p/p、S=(T^p−D)/p 的精确降阶。R9 的真实二步路径给固定实二次单位，但原完整一层 Selmer 均可升举。所有原聚合值的无穷非消失及原点积分常数仍未控制。R14（2afe64a6f1f0837428e6f004f16ec44a98e93146）完整构造特征零固定函数F_a：每个原标记的全残数多项式、全原点纤维正则性及乘法迹本征条件唯一确定；其模p值正是原Cartier多项式，未丢掉全纯项。R15（7960e1df21d0e7d29a209c14bd70c368be4cdca6）将原Mellin二、三首位精确写为J^s Dnat^(p−1)F_s(e)，以低阶真消失消去竖直歧义；展开只到3p−1或4p−1的特定导数组合，不是完整p²-jet。R16（05d0ab56bb5fb8209d1620b80694aff12c076243）在p完全分裂于Q(i,√30003)的密度1/4集合，证明原两MW各两基点的四个真反圆分混合高度在Qbar上线性独立；完整核对局部CG对称、校正代数对数与固定半阿贝尔AST。它不证明高度行列式非零或通常Selmer上界。R17（ceeab22f64d731f11546d9f732c84b9f3a89e42f）完整证明两原Robert单位互评U=ε^(−15360)，由固定两原除子得到C_ab(Z)=R_30003(Z+C)^4及全阶F_s加权传播；primitive混合x^(−1)读数对全部好惰p非零，但不能据此推原两log²/log³行非零。总和的无穷素非消失仍未付。
+
+R18（results/R18-four-cuspidal-cm-factors-and-an-actual-balanced-class.md）构造p≡1 mod4且(137/p)=(219/p)=−1的密度1/8集合上的真正三尖点CM家族和balanced对角类，其调节子平方为单位乘原F_219的逆变量支与F_137。已完整付2处c₁=2测试、四Katz角色、变化Gauss/导子因子及周期相对比较。全坏迫其原点阶≥4；尚无无穷p上的阶≤3。此素数集与R16的全分裂集合不同。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -44,10 +46,8 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 ## 规则与执行回执
 
-最近成功真实 pull：公开 7287a34288618bc7da588349a440a5e1a5f6bca5；私库 72e1313f8dadf965e7c85b3e60ff8e3432e22f4d。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
+最近成功真实 pull：公开 d2c146f919fefde0e8fee6a50a300f012429f8f0；私库 21dc8d4d5aedcd4ad0ca7d812cd2ae854bfd2dce。公根18/私根17已读，保持gpt-6.2-astra/ultra专职全局代理。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b未变。API核对不计作pull。
 
-当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。台北14–16时多次环境重置和网络中断；已恢复真实pull，QUEUE仍正确。R7–R11在终端不可用阶段用获授权的小文本API，以当前main为父和expected_sha更新，不强推。R11终端推送四次非快进逐次rebase，随后CONNECT403及pull超时；API发表后验证正文完全相同，保留本地旧提交在recovery分支，再快进拉取main。细节见log。
-
-已发表笔记：固定局部分裂群cdfc974dac9fee98632079c39a64e181ac6cb471；MW精确交a4ae93cc8f；原级数单值/部分连接06f28b8b99b4f31808d22c6397478558374850bb。早先批量notes被自动审批中止，所述理由是怀疑私有内容和范围；逐篇核只含公开来源及新推导，现按单篇明确范围处理，未重复批量动作。未确认推送的旧3e908a8b不当作已发表。
+当前tree:0/depth1/sparse副本：/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。早期环境故障、API恢复和批量notes自动审批中止的完整记录见log；现只逐篇核查并单独推送公开来源及本题新推导，未重复批量动作。私库17:40前真实pull成功，root blob f91824ac60d4bc6180e9920d249caacfde83f714未变。
 
 来源目录只读；每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。HANDOFF<10KB、单MD<100KB，令牌不入文件。
