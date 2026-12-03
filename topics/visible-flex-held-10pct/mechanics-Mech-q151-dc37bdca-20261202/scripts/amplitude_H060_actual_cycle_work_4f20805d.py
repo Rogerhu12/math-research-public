@@ -44,26 +44,40 @@ def emit(a,p,earlier,outward,currents,meeting,complete):
         require(radial.sha(path)==r['sha256'],'Different current return sample')
         o=json.loads(path.read_bytes())
         put('returning',r['degree'],o['field'],o['G5'])
-    arrays={}
+    joined=bool(meeting['all_three_sampled_meetings'])
+    arrays={direction:[curve[direction,i] for i in angles] for direction,angles in
+            [('outgoing',range(0,181,5)),('returning',range(180,-1,-5))]}
+    parts={'returning':arrays['returning']}
+    alternative=None
+    if joined:
+        parts['outgoing']=arrays['outgoing']
+    else:
+        witness=meeting['actual_source_points']['30']
+        v=witness['available_source_values']['G5']
+        alternative=dict(direction='outgoing_from_independent_well',degree=30,
+           x_sha256=witness['independent_low_field']['x_sha256'],**{k:v[k]['from_low_well'] for k in v})
+        alternative['maximum_surface_abs']=max(alternative['quadrature_exterior_abs'],alternative['quadrature_interior_abs'])
+        parts['outgoing_from_A_to_30']=[r for r in arrays['outgoing'] if r['degree']<=30]
+        parts['outgoing_from_low_30_to_180']=[alternative]+[r for r in arrays['outgoing'] if r['degree']>30]
     summary={}
-    for direction,angles in [('outgoing',range(0,181,5)),('returning',range(180,-1,-5))]:
-        arrays[direction]=rows=[curve[direction,i] for i in angles]
+    for name,rows in parts.items():
         work=math.fsum(.5*(l['torque_Nm']+h['torque_Nm'])*math.radians(h['degree']-l['degree']) for l,h in zip(rows,rows[1:]))
         du=rows[-1]['total_J']-rows[0]['total_J']
-        summary[direction]=dict(trapezoidal_work_J=work,last_minus_first_potential_J=du,
-                                work_minus_potential_J=work-du)
+        summary[name]=dict(trapezoidal_work_J=work,last_minus_first_potential_J=du,
+                           work_minus_potential_J=work-du)
     path=a.out/'actual_phase_cycle_5deg.csv'
     with path.open('w',newline='') as dest:
         writer=csv.DictWriter(dest,fieldnames=list(arrays['outgoing'][0]))
         writer.writeheader()
         for vals in arrays.values():
             writer.writerows(vals)
-    w=summary['outgoing']['trapezoidal_work_J']+summary['returning']['trapezoidal_work_J']
+    w=summary['outgoing']['trapezoidal_work_J']+summary['returning']['trapezoidal_work_J'] if joined else None
     dr=arrays['returning'][-1]['total_J']-arrays['outgoing'][0]['total_J']
     comparison={k:max(abs(curve['outgoing',i][k]-curve['returning',i][k]) for i in range(0,181,5)) for k in KEYS}
     radial.save(a.out/'cycle_5deg_work.json',dict(G5_table_sha256=radial.sha(path),unique_angles_per_direction=37,
         signed_trapezoid_in_radians_by_direction=summary,complete_cycle_work_J=w,final_minus_initial_potential_J=dr,
-        full_cycle_work_minus_final_minus_initial_J=w-dr,maximum_same_angle_absolute_differences=comparison,
+        complete_sampled_work_path=joined,additional_outgoing_30_if_unjoined=alternative,
+        full_cycle_work_minus_final_minus_initial_J=w-dr if joined else None,maximum_same_angle_absolute_differences=comparison,
         measured_three_outgoing_meetings=meeting['all_three_sampled_meetings'],
         all_deformed_stabilities_or_azimuth_step_convergence_verified=False))
     try:
@@ -73,9 +87,9 @@ def emit(a,p,earlier,outward,currents,meeting,complete):
         fig,axes=plt.subplots(2,2,figsize=(9,6.4),layout='constrained',sharex=True)
         for key,ax,ylabel in zip(('C_mm','torque_Nm','total_J','maximum_surface_abs'),axes.ravel(),
                 ('Lobe amplitude C (mm)','Torque (N m)','Potential energy (J)','Maximum surface strain')):
-            for direction,style in [('outgoing','-'),('returning','--')]:
-                vals=arrays[direction]
-                ax.plot([r['degree'] for r in vals],[r[key] for r in vals],style,label=direction)
+            for name,vals in parts.items():
+                style='--' if name=='returning' else '-'
+                ax.plot([r['degree'] for r in vals],[r[key] for r in vals],style,label=name.replace('_',' '))
             ax.set_ylabel(ylabel);ax.grid(alpha=.25);ax.set_xticks((0,45,90,135,180))
         for ax in axes[-1]:
             ax.set_xlabel('Azimuth (degrees)')
