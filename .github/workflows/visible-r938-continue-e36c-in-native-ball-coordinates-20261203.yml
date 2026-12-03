@@ -127,6 +127,40 @@ jobs:
           print('REGULAR_NATIVE_BALL_WIDE_SPHERE '+json.dumps(report,allow_nan=False),flush=True)
           sys.exit(code)
           PY
+      - name: Download the existing independent J12 collar receipt
+        if: always()
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093
+        with:
+          artifact-ids: 15717090411
+          path: existing-J12-collar
+          run-id: 47102913066
+          github-token: ${{ github.token }}
+      - name: Read only the saved inlet and four directed collar records
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          p=json.loads(subprocess.check_output(['gh','api',f"repos/{os.environ['GITHUB_REPOSITORY']}/actions/artifacts/15717090411"]))
+          assert p['id']==15717090411 and p['workflow_run']['id']==47102913066
+          assert p['size_in_bytes']==3710531 and p['digest']=='sha256:bd5dae98f625e5ba54dd8f35b2f1855d72a7ed4184e456b57b16a048d9041476'
+          base=Path('existing-J12-collar')
+          def read(name,size,sha):
+              assert Path(name).name==name
+              (path,)=base.rglob(name)
+              data=path.read_bytes()
+              assert len(data)==size and hashlib.sha256(data).hexdigest()==sha
+              return data
+          d=json.loads(read('summary.json',2531,'bfcc46bea6253b2f0ad7d8789e9846402bc54641079bd419e4d0a59a75657659'))
+          rec=d['directed_cells'];rows=read(rec['name'],rec['bytes'],rec['sha256']).decode().splitlines()
+          print('RETURNED_COLLAR_INLET',json.dumps(d['inlet']),json.dumps(rec),flush=True)
+          for i in sorted({0,1,len(rows)//2,len(rows)-1}):
+              print('RETURNED_COLLAR_RAW',i,rows[i],flush=True)
+          PY
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         if: always()
         with:
