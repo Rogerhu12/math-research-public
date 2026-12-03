@@ -37,7 +37,10 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [新关断47048948420](notes/R938-the-actual-two-fixed-curvature-shutdowns-and-their-first-flat-rings.md)：保0..68，1/128关p″后开锥，真实B=.309127911。两层仅22/23新圈后失稳，不再硬推。原粗/细zip40e530ce/35918559、3ea659c6/73013417全存。
 [新精确曲线回执47053493381](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：从B真切向有限coeff归一化定义闭C及T*。fine定义a7c6bd78/13215；B与旧角T差7.65e−7、Xtt.001451、Xtu.000514，未C²接回原场；新1/1024六jets8ac49fb3/1292460。
 [正根式恢复47054985434](notes/R938-the-restored-positive-radicands-and-an-exact-short-conical-width.md)fb7d/50830：修signed平方与径平方差，2048/8192×144/176bit全有有限结果，0PDE/0旧六jets重复。原直接盒仅width0 j正，正width仍宽界；真正指定点1/128过薄、1/64焦点继续成立。
-[严格width1/65536整圈嵌入平锥](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)由同次fine8192记录仿射λ推得j>.0249及三几何门，真Gram恰等于ds²+p²du²。左CK有真负小环但宽度未定；仍未追回原腰、未整帽、无全正常管。联合角Taylor入口22342d/71fbd2已推：同一Laurent不变量G,J,D先合再包j和主半径，4096/8192角×4/5阶覆盖0..1/256；0PDE/0旧六jet/旧Darboux盒重复。工作流顺便0科学读取既成7.7116e−7 summary核所有finite/有理前缀，不重算480s。
+[严格width1/65536整圈嵌入平锥](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)由同次fine8192记录仿射λ推得j>.0249及三几何门，真Gram恰等于ds²+p²du²。左CK有真负小环但宽度未定；仍未追回原腰、未整帽、无全正常管。联合Taylor47058460600两层全finite却余项严重宽，未增宽度/主半径，0旧科学重算；旧1/65536仍成立。同job纯读既成Gram的745有向记录全finite、74有理前缀全部<1e−6。
+
+[真实高圆扇与新光滑全圈](results/R938-two-genuine-high-circular-sectors-and-one-smooth-periodic-annulus-through-the-actual-wide-waist-cutoff.md)已证：原高扇侵蚀<.072仍保|u|<.18；旧全解析归一圈不能恰接自然原肩。新支持函数圈保两扇绝对位置/框/全二jet，q=s³a弱双曲反向存在给全周期跨B的真C²环带，局部宽未量化，其余角块到腰/极/厚度仍开。
+[全局Jacobi条件](results/angularly-constant-curvature-along-the-waist-normal-geodesics-forces-a-global-circle-on-a-mirror-sphere.md)：光滑完整镜像球上，从真腰发射的高斯曲率每站角恒即自动两极/无割/单层真圆作用；实际尚未构造满足条件的闭图。
 
 ## 其他可转移输入与已排对象
 
