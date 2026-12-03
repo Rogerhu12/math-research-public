@@ -84,8 +84,8 @@ def taper_six(c,ruler,tau,u):
     X,T,N,A,B=tap.original(c.cap,u,c.H,2)
     dg=c.delta
     def field(y,i,j):return tap.eval_series(c.bpoly.derivative(i)(y),u,j)[j]*math.factorial(j)
-    left_d=-((A/c.cap.S**2)+tap.mul(tap.mul(B,B),tap.inv(A)))
-    inner=-np.stack([tap.mul(-left_d,N[...,k]) for k in range(3)],axis=-1)
+    inward_acceleration=-A/c.cap.S**2-tap.mul(tap.mul(B,B),tap.inv(A))
+    inner=np.stack([tap.mul(inward_acceleration,N[...,k]) for k in range(3)],axis=-1)
     # The radial second trace on the far side is computed from the very same marked ruled map.
     exact,_=ruler.jet(0.,u);defect=[]
     for j in range(3):
