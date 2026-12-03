@@ -1,0 +1,147 @@
+{
+  "contract": "53edaf503f86972e7c611be61019c3f5a76b6100dcff773cbb99d6fe14e41e44",
+  "field": "a85bdcd3fcf21c63afd69e32e3b5082dfc8c67b5795ca1d3a776f64f8c600d02",
+  "target": {
+    "peaks": {
+      "mid": {
+        "value": 0.0008424611023673022,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.0,
+        "azimuth_radian": 4.516039439535327,
+        "azimuth_deg": 258.75,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "exterior": {
+        "value": 0.004630416247809725,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.0,
+        "azimuth_radian": 6.258641614573416,
+        "azimuth_deg": 358.59375,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "interior": {
+        "value": 0.004221269094319451,
+        "side": -1,
+        "chart": "shoulder",
+        "q": 0.17550279357223145,
+        "azimuth_radian": 3.215223731408304,
+        "azimuth_deg": 184.21875,
+        "sampling": "L4_new_odd_to_256"
+      },
+      "surface": {
+        "value": 0.004630416247809725,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.0,
+        "azimuth_radian": 6.258641614573416,
+        "azimuth_deg": 358.59375,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      }
+    },
+    "angular_points": 256,
+    "adjacent": {
+      "mid": {
+        "coarse": 0.0008424611023673022,
+        "fine": 0.0008424611023673022,
+        "absolute_difference": 0.0,
+        "relative_to_fine": 0.0,
+        "passes_2pct": true
+      },
+      "exterior": {
+        "coarse": 0.0046072624592013445,
+        "fine": 0.004630416247809725,
+        "absolute_difference": 2.315378860838057e-05,
+        "relative_to_fine": 0.005000368729125109,
+        "passes_2pct": true
+      },
+      "interior": {
+        "coarse": 0.004211596609058731,
+        "fine": 0.004221269094319451,
+        "absolute_difference": 9.672485260720128e-06,
+        "relative_to_fine": 0.0022913690277969628,
+        "passes_2pct": true
+      },
+      "surface": {
+        "coarse": 0.0046072624592013445,
+        "fine": 0.004630416247809725,
+        "absolute_difference": 2.315378860838057e-05,
+        "relative_to_fine": 0.005000368729125109,
+        "passes_2pct": true
+      }
+    },
+    "passed": true,
+    "extra_shoulder_bands": [],
+    "whole_G5": true,
+    "exact_q0_and_control_ring": true
+  },
+  "source": {
+    "mid": {
+      "value": 0.0008684626213663613,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.0,
+      "azimuth_radian": 1.325359400733194,
+      "azimuth_deg": 75.9375,
+      "sampling": "original_ring_q0_and_peak_band_midpoints"
+    },
+    "exterior": {
+      "value": 0.004680358149946229,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.0,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "original_ring_q0_and_peak_band_midpoints"
+    },
+    "interior": {
+      "value": 0.0042510270959253815,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.17550279357223145,
+      "azimuth_radian": 0.07363107781851078,
+      "azimuth_deg": 4.21875,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "surface": {
+      "value": 0.004680358149946229,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.0,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "original_ring_q0_and_peak_band_midpoints"
+    }
+  },
+  "M7_M9": {
+    "mid": {
+      "coarse": 0.0008684626213663613,
+      "fine": 0.0008424611023673022,
+      "absolute_difference": 2.6001518999059113e-05,
+      "relative_to_fine": 0.030863762049067024,
+      "passes_2pct": false
+    },
+    "exterior": {
+      "coarse": 0.004680358149946229,
+      "fine": 0.004630416247809725,
+      "absolute_difference": 4.9941902136503916e-05,
+      "relative_to_fine": 0.010785618282185189,
+      "passes_2pct": true
+    },
+    "interior": {
+      "coarse": 0.0042510270959253815,
+      "fine": 0.004221269094319451,
+      "absolute_difference": 2.9758001605930187e-05,
+      "relative_to_fine": 0.007049539117507443,
+      "passes_2pct": true
+    },
+    "surface": {
+      "coarse": 0.004680358149946229,
+      "fine": 0.004630416247809725,
+      "absolute_difference": 4.9941902136503916e-05,
+      "relative_to_fine": 0.010785618282185189,
+      "passes_2pct": true
+    }
+  }
+}

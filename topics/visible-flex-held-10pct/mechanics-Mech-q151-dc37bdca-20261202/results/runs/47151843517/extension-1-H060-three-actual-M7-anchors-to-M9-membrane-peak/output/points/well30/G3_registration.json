@@ -1,0 +1,10 @@
+{
+  "x_sha256": "a85bdcd3fcf21c63afd69e32e3b5082dfc8c67b5795ca1d3a776f64f8c600d02",
+  "moments": {
+    "B_registered_rms_mm": 1.7340056389769538,
+    "B_rms_roundoff_scale_mm": 5.294348494901007e-06,
+    "B_unregistered_rms_mm": 1.7340056389769594,
+    "B_alignment_rotation_det": 1.0000000000000004,
+    "B_registration_area_A_mm2": 85842.5235607425
+  }
+}
