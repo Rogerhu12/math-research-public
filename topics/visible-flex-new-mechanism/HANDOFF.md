@@ -6,37 +6,36 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 16:09:09 UTC / 5e38e143d2e6d01b325d081abfee56c3d98d99b5**。
 私库最近实际终端 pull 为 **2026-12-03 16:09:09 UTC / 4ca4cc9666f63b9fe1923136bf785de14f560f84**；QUEUE本会话/2026-12-02进行中。
-第八次native47090535734/job144366918306成功，push5ff55310647469aa681bcfa09668e484fba2e159，art15740183241/752/f22be05f。公开先pull15:25:57，再私/公15:26:10，均查README；下一真实pull≤16:26:10 UTC，rerun144366918306。上两固定句格式不变。
+第九次native47090535734/job144397976074成功，push8906724df9e3840f8fceb0ec4fe4af74af29c504，art15748455583/752/c00cadcf。公先pull16:08:58，再私/公16:09:09，3README未变/QUEUE正确；下一真实pull≤17:09:09 UTC，rerun144397976074。上两固定句格式不变。
 根blob b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变；已读根18/1006f730、私17/ba08d8db差异。每次pull含失败/NFF查README，有变只读差异；NFF即pull --rebase再推直到成功，无force；API不算pull。
 无附加电脑；根8授权小UTF8 API写，科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只临时artifact，git留源/参数/run/hash；内费用已含外，数学用美元。已付结论/科学不重做。
 [本轮前完整态](notes/2026-12-03-state-before-the-two-genuine-spheres-and-the-first-two-peak-return.md)原样保存H，串接此前全部归档/身份/费用/已付方向。active log-2026-12-03-2.md。
 
 ## 全验收与职责
 
-同一闭连通M全时C²连续嵌入；D=diamF0，全O3+平移δmat≥.3D且δE>0；全时reach≥.1D；同一个g在全M×[0,1]相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干整面mesh各<5MB、明确剩余严密差距。全过后接.5D及最大比例。当前仍无全过闭族。
-cap完整宽腰位置；exact真场/数学互核；global永久负责GAPS、全局帽桥/替代路线/issue18；root独审/官实际/main/小时pull。邻bf5e R298/R300原全族已证δmat/D<.265125，原参数不达30%，不重做。旧J12正盘不自动给可搬圆标记；新第三真实几何对象在另稿审，勿混用旧数据。
+同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移δmat≥.3D且δE>0；全时reach≥.1D；一个固定g在全M×时间相对Gram≤1e−6，再同g/参数/时间精化至机器/solver容差；若干完整mesh各<5MB与严密缺口。全部过后再接.5D/最大比。尚未全过。
+root独审/官实际/main/小时pull；cap永久宽腰实体，exact真场/替代整闭机制，global永久全g/GAPS/README18。GAPS v23 main9021a00d/96cf343e。邻bf5e原族全phase<.265125，不重复。
+[本次前完整状态](notes/2026-12-03-state-before-the-new-plateau-shoulder-and-squared-radius-reconstruction.md)保留全部谱、真迹、旧run/源/费用、之前归档及失败方向；active log-2026-12-03-2.md。所有已付结果只恢复，不重跑。
 
-## 宽腰：物理位置仍73947af3，已有更密新角峰
+## 当前宽腰真实位置：73947af3，四个orbit新提案全未接受
 
-保护6fd6至cut68/A=.30131541102249393；真891盒属不同实体。宽腰半弦>.9323、原球D连续界保留，所有8bf/840/六切/14cc/e36c/九native/Schur21/c199八步/有限锥四步均已付，见归档。
-[十四个未测真幅](notes/R938-fourteen-previously-unmeasured-physical-steps-on-two-returned-sphere-directions.md)：47129992866/job144336753773，sourcec45762f5/cfg9c8b411d/wf1b9e5d08，原阶段3父+第8方向×.37得到state5054/73947af36ef87f614784f2f73447f572255318638184da34e8d9d74481a655dd。14试12三项下降；0新LP。D≤6868847718148713/2251799813685248<3.050381156，macro>.30563393635，h>.00627694527。三全图444cf061/38db1097/46f5970a。
-[七新方向/十真步](notes/R938-the-second-angular-peak-and-seven-working-directions-on-the-same-wide-sphere.md)：47135920300/job144357856152，source458e3724/operatorb44beb63/cfga3811757/wf1d0d8462，trigger972786ea。1127真实几何列、0公共钟列，21×768新整圈与旧网同点六jet差≤2.88e−14。κ真新峰3.557602469785在(.3783524,4.6551203643)，.306κ−1=.088626355754（旧三网仅.08514564926）。共同误差.044302588493612、全有序phase.092007956982088，峰t=.528015695929。
-七LP工作行77→667虽然负slack，完整材料法帽违反7.53..19.26、导数信赖4.64..5.88；四Rayleigh钟原对偶差<4e−9。两新方向×5幅均失败，0接受，旧三整图字节不变；热点图1734433/8081cb83，零增量图状态1821/055e6942。summary20802/bda89428，art15740228062/40415344/453e0cf6；外162586119065ns含161839745049。禁止重七LP/十幅；新圈未证连续全域。
-[真正orbit尾及加速度/弧长条件](results/R938-rotation-equivariant-tails-in-the-original-ball-and-their-physical-acceleration-constraints.md)868fe22f：同一返回图镜轨均值，原球内非负权；权值/一导决定Gram与两条II，二导满足全2×2半空间；真弧长更标给Y_t·k与横向速S各圈常数的线性/二次一导条件，需实际积分，不能逐点挑加速度。cap新source d242a5de/cfg24a8325c/wff9bb3637已根全审首发：唯一47135920300官档、7旋转donor及4个正材料角模、开端保护，真θ_u≥.54。接受门改为max(2common,phase,focal)下降且focal不增，三真指标分列，不再称三项单调。圆尾精确同g是否需ℓ=0特征过渡正在与旧登记结果核对。
+保护6fd6至A=.30131541102249393；真891盒属另一位置。十四个未测幅run47129992866/job144336753773用第8方向×.37得到state5054B/73947af36ef87f614784f2f73447f572255318638184da34e8d9d74481a655dd。D≤6868847718148713/2251799813685248<3.050381156，材差/D>.30563393635；三真图444cf061/38db1097/46f5970a。所有旧8bf/840/六切/14cc/e36c/九native/Schur21/c199/四锥/十四幅/七LP十幅已登记。
+七方向run47135920300付21×768新角峰κ=3.557602469785，.306κ−1=.088626355754。common=.044302588493612、ordered phase=.092007956982088、flow=.083849062955；当前所有指标必须用新峰，不借旧三网3.54623。1127真实几何列/0钟列，7LP/10实际步全失败。hot图1734433B/8081cb83。
+[四新orbit位置与两圈加速度实际](notes/2026-12-03-wide-waist-orbit-tail-four-position-and-two-acceleration-return.md)：47143350341/job144384566610，srcd242a5de/cfg24a8325c/wf2be77853，triggere81b8cff。4新全场无接受，仍73947af3；最佳不同实体common .09656009/phase .21179162/κ5.04177947。summary24372/cdb22c5e/art15743923934/89902022/78657615；外48916273913含48241490487ns。旧YAML47142014258为0job/0science。
+新有向周向κ第三图442圈同圈变号，范围[−3.47275121,3.34480766]，有限样本不是精确解。两圈768角signed Schur LP二导.16456657/.17010077可解放松门，但baseline非负权w=w′=0强迫w″≥0，返回有负项，不能作simplex局部轨道。全部旧实际试探禁止重跑。
+下一真实入口是唯一已付浅盘3502963的同一C²位置，P=.37/H1.41，硬接整个末盘；释放三Cartesian方向和两峰局部函数。源在审，尚未发生新科学。原凸球/正常条带不能自动转借给新离散盘。
 
-## 真J12、整盘和两张已证球
+## 真J12、整盘、全厚族和剩余共同度量
 
-真rho=.36+.64J12，p=1+t⁴/64，T=5882007452315891/18014398509481984；同肩至T+.028<.355已证.30正常条带、κ<2.79。真入口47108500588：谱0cdc6f21/28946B、Cartesian六jet40b594f2/87875B、art15718963682/e65c70f2。C0小但C2(.1量级至1.1048)不可抹；旧129有严格正差，固定旧口不能趋真零。
-第八47122188327五桥/3深盘、第九47128916710六盘/24世界桥全失败且已登记。第4真盘47128856828/job144332686608经2360径格及512×80角偏距格，全部真±.30P法管/支持/单覆盖证，summary2177/eb23a968/art15735001143/32299fff；不是跨桥闭面全管。全Fourier场重建fa896c72只有公式及尾界，低模尚未新算。
-[真实两张完整球](results/a-genuine-embedded-sphere-joining-the-full-J12-shoulder-to-a-shallow-positive-polar-disk.md)1c115212：有理V=−.95、τ=.14，P=2/3,pole1.25与P=.37,pole1.41，真肩/整盘投影域分隔+两端C²世界桥，D<2.94、材>.93；只是静态球及原像相移。
-[整个球面支持>.30](results/the-free-spherical-bridge-can-preserve-the-strict-origin-support-on-the-entire-J12-sphere.md)7f60b7a0：分支II f=acos(.30/R)，真双边各全域严格Lip、跨圈.437/.44，保真端领扩展/平滑给全球支持；桥Hess/曲率不随之自动得。
-[浅盘Gauss凸与滚动球凸补](results/R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md)1e08cff9：p′>2e^−τ/(1+e^−τ)，全Gauss像测地凸，S⁻¹球弧积分给两点支持，内移凸包+r球保整盘；闭凸补仅C1,1，无负肩。[第三条真实全时厚族](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)已根及两路完整互核发表：P=.02/V=−.999999，真肩仅自由段继续到水平s=.425，经.365→.485停成竖柱；三个凸内核+r0=.305保真盘、柱和偏轴旋转带，保端C²平滑给D<2.98、reach≥.30。两唯一非C²,¹点绕±b轴刚运，其间距平方变化8bR*>0，排全部E(3)，全时δmat>.93>.3D且δE>0。真肩/盘/标记各自固定g；自由帽桥全共同g与同参精化仍欠。此是第三同一真实族，不转借I/II或数值帽的指标。
+真ρ=.36+.64J12，p=1+t⁴/64；T=5882007452315891/18014398509481984，真肩至T+.028<.355。入口47108500588：谱28946B/0cdc6f21、原标六jet87875B/40b594f2。真肩.30法管及κ<2.79已证；C2输入误差不是C0量级。旧129严格正差不能在固定旧输入消失。
+第八五桥/3深盘、第九六盘/24桥、第十12连续摆位+36恢复分支均已实际登记且失败，见上归档和各note；不重搜。第4真盘47128856828全±.30P正常条带已证，只属该盘。
+[第十一两张浅盘实桥](notes/two-genuine-shallow-polar-placements-and-their-full-material-radial-bridges.md)：47141500731/job144377948498，src8c2460cb/cfg065b5cc4/wf3466b07e，1个新归一真参数盘V=−19/20,τ=7/50的有限发展；盘3470299B/3502963f9a78950ff8b9d167bb15ef02ad7dc8a57cf448179af48d45bc9d5a05，独立圈位置/架误.00013869/.00019300。两世界摆位P2/3,H1.25与P.37,H1.41，各42自由控制、21材料图、3新步；细图κ5.216915/4.246508，common必要下读.912436/.791595，均失败。summary82968/cae9dd28/art15743178667/25969656/ef726a1b；外8693389998含8078950855ns。真解析盘定理与该有限场必须区分。
+[全厚J12闭族](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)fe14ac44/8a84335a：真肩自由延至.42、水平停至竖柱、P=.02真正盘、三凸内核+.305球及保端平滑，同一全族D<2.98/reach≥.30/材差>.93；偏轴全旋带两唯一C²非C²,¹点间距改变，δE>0。所有几何同时成立；自由帽全g仍未付。不要把此族和P=.37数图混称。
+[平台腰全厚闭族](results/the-plateau-waist-realizes-a-thick-closed-marked-family-with-the-entire-polar-bridge-free-of-prescribed-rotation-rings.md)f328c05e/a22342c1：自己的ρ=.36+.64q/(.21/π)、.09平台/.03过渡、真四次肩和全P=.02盘，K0/K1闭合；腰短圆弧四个不同Hölder标记刚运，δE>0、材差>.942。全几何同达；帽无需完整刚转圆，全部自由环可重新求g。不能借J12 NPZ。
 
-## 第十连续摆位与恢复；随后新浅盘实体
+## 新平台肩实际与全闭标量路线
 
-47134550846/job144352962558 source8e1d311c/cfg5fea9ad6/wf0ea4c775/trigger3e515e3e；6原盘×有无Fermi共12连续摆位全有限门正，Fermi六组.10526/.11479/.12145/.16752/.16752/.16752。36物理分支均在整数负幂错误处阻断，0完整场，绿色不是科学成功。summary39439/288973e3/art15739086724/35256/c3b169d1；外12201891174ns含11622728755。
-恢复sourcebaa01637/cfgd434ec5f/wf338be881/triggerfae34ba1：Jet真float、严锁原summary复用全部12pose，不重任何搜索/旧盘/肩；意外错误真正raise。[恢复实际](notes/the-six-recovered-polar-placements-have-positive-angular-charts-and-fail-the-physical-curvature-and-metric-tests.md)47138838952/job144368398720：36图均有限正方位导，6选择×2全物理网已存；真κ271.70..1708.07、common必要下读>.988、support全有负。近重复点的1e−16法弦不作连续反例。summary110459/11e1e7f8，art15744450188/85375628/59683fab；外8724813038ns含8111763085，0重复12搜索。
-新真浅盘source8c2460cb/cfg065b5cc4/wf3466b07e根及两路全审后首发；只付一个归一新盘供两真实分支，不重旧6盘/12pose；真全环图用f的球面Hess、原u材料二jet、有限42控制及独立held世界网。已改clip导数/非法截断拒选/相对det字段/点云缺.028内部说明。全g、连续全法管及严密精化仍在推进。
-
-
-新[平台腰全厚闭族](results/the-plateau-waist-realizes-a-thick-closed-marked-family-with-the-entire-polar-bridge-free-of-prescribed-rotation-rings.md)已证：同一光滑ρ=.36+.64q/(.21/π)、.09平台/.03过渡，自己的四次双肩及真P=.02正盘，用K0/K1即可闭D<2.98、reach≥.30、δmat>.942；腰真短圆弧用四个不同Hölder标记刚运，四点强迫偏轴旋转后 equator质心排全E3，δE>0。帽无需任何全圆刚转带，全部自由环可另设计同g；不得用J12 NPZ代该ρ的真迹。
+θ首run47144130590/job144387349715成功，srcd0caf8ee/cfg573a8496/wfe1a8ab4e，trigger69b6af53。原始u下独立512/1024半频Cauchy及真位置发展，0旧J12场。fine物理8632153B/c4fed6be4a9f747beaef313c8d62116e9abef43c10cc81e856f0aaee9290c70f，mass4655546B/950a2d75。fine保存圈Gram8.486e−8/κ2.77853329；两网X差3.8233e−7而Xtt/Xtu/Xuu差.00892321/.01736123/.03349750，入口ρ误.003517→.000102075；不可称C²精化达标。summary147595B/a26836cc/art15746031342/23683601/0629248e，外18317394717含17537651888ns。只恢复此新输入，不重肩积分。
+[平方半径Darboux全闭恢复](results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md)：固定g，s²=2w−|dw|²，A=g−Hessw，E=det(g⁻¹A)−Ks²。真全S²的E=0、s>0给C²嵌入；半径/支持/|κ|约束是w二jet凸条件，全法管由所有偏面径投影单覆盖得到。C0分布平坦连接恢复可证，经典Darboux公式有原文引用。有限E仅在同一真位置及显式右领修正后给Gram估计，不自动给曲率。统一C²,α且E→0可取真C²极限；这条序列尚未找到。
+global新标量源将锁自己的θ肩+c4fed6be和3502963盘，释放w与自由径向p，所有硬端原标六量、同一明确C²位置真六导独读；源尚在审未运行。新的uniformization误差恢复在互核，不能替代找出低残差可行场。
+R927径metric有限片解析、p>0、sqrt(1−p_s²)>0和全旋Cauchy迹仍严格挡住原类；仅增加负K不能绕。R925/R731/R1222/R1235已读不重证。Cartesian强弯盘可换入口但整闭短弦/滚球另有限制；不把盘法管冒充闭面reach。
