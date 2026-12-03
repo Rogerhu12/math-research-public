@@ -532,3 +532,8 @@
 ### 第一张完整实体圆化肩：真实全二形改善但仍失厚（2026-12-03）
 
 [实际回执](notes/actual-single-rounded-ruling-shoulder-on-the-original-entropy-exterior.md)，47041755698/job144031562495。原皮19969真点峰4.458716保留；新19392肩点峰6.234949，2588超标；同旧10176点由9.202217降至5.861638。最坏外log6及独立动转折5.89155说明下一须纯原熵外donor加全二维修正。真实q_ss/λ态/六jet均已保存，0旧顶点重投影/Frenet/H；3996新donor根独计。闭C²/D*已有证明，未证reach或同g。
+
+
+### 固定真实负出口、含原剪切的全重置窗与确切有理预算（2026-12-03）
+
+[.32有限参考](results/R938-a-finite-negative-entrance-and-a-thick-closed-reference-passing-every-mixed-waist-test.md)有完整D<2.38/reach≥.25及全部弱窗，但[强局部负门](results/R938-a-strong-negative-window-for-the-original-oval-before-the-first-characteristic-slope.md)在t=.064排其自然C¹二形分支，未扩大成任意C²排除。[固定.080001真入口](results/R938-a-fixed-true-negative-oval-outlet-and-the-complete-reset-angular-window.md)用Wiener估计给整个周期真实负段和嵌入，原出口M/L全部保留后正.96完整重置窗仍满足；还没有完整非轴帽。[正式Fraction回执](notes/2026-12-03-exact-rational-budgets-of-the-two-finite-entrance-references.md)47044121238/job144039538210给64/256整片及33严格余量全正。下一用真实同入口/同p的完整Cartesian帽解强三Gram和双主曲率。
