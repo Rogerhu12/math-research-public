@@ -440,3 +440,5 @@
 - **2026-12-03 / 首次精确有限核通过**：[三种原宽肩的 mixed 双法弦分数回执](notes/2026-12-03-exact-wider-mixed-bottleneck-transfer-return.md)。47004416413纯Fraction复现原.06两形及.11的全局法图/mixed排除；.11位移与两侧滚球余量精确严格。仍缺改区全曲率及双方改区双法弦，不外借free变形，不重采样。
 
 - **2026-12-03 / 已证明**：[实际混合闭球的全局 reach 判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)。内向|S|≤1/r、kh>0和kh≥r|detS|及水平退化标签S>0，推出全闭嵌入、整个signed法管单射和reach≥r。全两极、所有跨区与不同法距均覆盖；对象须为真正完整浸入，不省未解mixed桥。
+
+- **2026-12-03 / 已证明，远端共同度量仍开**：[消尽原极值圆弧的真实闭厚短肩载体](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)。两完整.30真肩保持共同g，整个封闭几何signed法管.303，五标后D<2.93/reach>.30/全O3材料差>1.04>.35D/δE>0。精确前沿与实际法向导数界完整，所有cap跨区覆盖；远strip/cap等距方程未付，不算同族完成。
