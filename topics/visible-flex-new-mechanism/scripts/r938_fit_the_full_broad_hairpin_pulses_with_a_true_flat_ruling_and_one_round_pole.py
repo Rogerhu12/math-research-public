@@ -202,7 +202,7 @@ def raw_cloud(sheet,x,cuts,n,order):
     base=np.column_stack((xy,np.full(len(a),.18)))
     pos=base[None]+np.concatenate((np.zeros_like(base)[None],np.cumsum(increments,axis=0)))
     orig=a[None]+sheet.fields(x,sheet.rad.fields(cuts),aa)['A']
-    if not np.all(np.diff(orig,axis=1)>0):raise ValueError('Full output normal chart folds')
+    if not np.all(np.isfinite(pos)) or not np.all(np.diff(orig,axis=1)>0):raise ValueError('Full output normal chart folds')
     height=float(np.trapezoid(pos[-1,:,2],a)*2/np.pi)
     target=np.column_stack((R*np.cos(a),R*np.sin(a),np.full(len(a),height)))
     gap=pos[-1]-target
@@ -348,7 +348,7 @@ def inspect_closed(model,cfg):
     return dict(gram=extreme(gram,np.argmax),smallest_relative_metric_eigenvalue=extreme(rank,np.argmin),
        actual_principal_peak=extreme(curv,np.argmax),two_mirror_diameter_lower=float(whole_D),
        sampled_ordered_tangent_ball_ratio=sampled_ball(cloud,normals),true_cap_curvature_max=polar_k,clamped_physical_sixjet_errors=errors,
-       tube_radius_upper_from_curvature=float(1/max(curv.max(),polar_k,max(3.9,w.outer))),true_round_pole_z=model.height+pole_rise(),
+       tube_radius_upper_from_curvature=float(1/max(curv.max(),polar_k,max(w.curv(0.)[0],w.outer))),true_round_pole_z=model.height+pole_rise(),
        physical_center_and_round_end_twist=float(np.max(np.linalg.norm(model.gap,axis=1))),
        complete_spatial_sphere='one C2 finite position, waist and polar two-jets clamped; rank/injectivity and reach need separate proof')
 
@@ -364,6 +364,10 @@ def main():
         tmp=out/'summary.tmp';tmp.write_text(json.dumps(doc,allow_nan=False)+'\n');tmp.replace(out/'summary.json')
     save()
     try:
+        files={}
+        for source in (Path(__file__),Path(mat.__file__),args.config):
+            buff=source.read_bytes();files[source.name]={'bytes':len(buff),'sha256':hashlib.sha256(buff).hexdigest()}
+        doc['input_files']=files;save()
         for phase in cfg['phases']:
             wa=mat.Waist(phase);row=dict(phase=phase,levels=[],waist=[wa.x0,wa.y1,wa.outer,wa.area])
             doc['cases'].append(row);save();previous=None
@@ -371,8 +375,10 @@ def main():
                 rad=mat.Radial(cc['radial_modes']);sh=Sheet(rad,wa,cc['modes']);work=Work(sh,cc)
                 x=np.zeros(sh.nc)
                 if previous is not None:
-                    oldx=previous.reshape(2*rad.n,-1)
-                    x.reshape(2*rad.n,-1)[:,:oldx.shape[1]]=oldx
+                    oldx,pr,pm=previous
+                    gr=np.array([np.mean(rad.bs.t[i+1:i+4]) for i in range(rad.n)])
+                    lift=np.linalg.solve(rad.bs(gr),pr.bs(gr))
+                    x.reshape(2,rad.n,-1)[:,:,:pm+1]=np.einsum('ij,hjk->hik',lift,oldx.reshape(2,pr.n,pm+1))
                 tag=f'phase-{phase:g}-level-{j}'
                 z=dict(status='entered',controls=len(x));row['levels'].append(z);save()
                 def checkpoint(y,hist):
@@ -380,6 +386,8 @@ def main():
                     z['accepted_iterations']=len(hist);save()
                 x,fit=optimise(work,x,cc['iterations'],checkpoint)
                 z['fit']=fit;checkpoint(x,fit['steps'])
+                z['radial_endpoint_moment_quadrature_residual']=float(np.max(abs(rad.ode.sol(END)[1:])))
+                z['regular_exact_flat_ruling_required']=True
                 ck=dict(cc,angles=cc['angles']*2,quad=cc['quad']+2,angle_quad=cc['angle_quad']+1,
                         rad_step=cc['rad_step']/1.6)
                 try:z['independent']=Work(sh,ck).evaluate(x,True)
@@ -393,7 +401,7 @@ def main():
                 np.savez_compressed(out/(tag+'-closed-position.npz'),s=model.s,u=model.u,coeff=model.Z,
                       controls=x,height=model.height,waist_phase=phase,terminal_gap=model.gap,
                       normal_angle=model.gap_angles,quantity='Cartesian residual, clamped quintic radial interpolant, one-sided real Fourier')
-                z['status']='complete';previous=x;save()
+                z['status']='complete';previous=(x,rad,sh.m);save()
                 print('BROAD_HAIRPIN_CASE',phase,j,z['independent'],z['closed'],flush=True)
         doc['status']='complete' if all(z['status']=='complete' for row in doc['cases'] for z in row['levels']) else 'completed with named held failures';save()
     except Exception as e:
