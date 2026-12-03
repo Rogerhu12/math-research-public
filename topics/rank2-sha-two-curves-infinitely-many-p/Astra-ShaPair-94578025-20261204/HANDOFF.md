@@ -4,6 +4,8 @@
 
 对固定 $E_{137},E_{219}$，证明无穷多个研究素数 $p$ 上至少一个原通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标尚未证明，继续研究。** 达标后同一曲线几乎所有 $p$ 的 $\Sha[p]=0$ 及剩余主部也仍需证明。有限计算、改变局部条件、增加非消失假设或仅给判据均不算达标。
 
+协调：[issue #52](https://github.com/Rogerhu12/math-research-public/issues/52)。
+
 本会话接续 Astra-2Sha-a091f83b-20261203、Astra-ShaPair-4ec5e805-20261203、Astra-TwoSha-421b40c0-20261203。源目录只读；本题 README 已存在，不修改；私库 QUEUE 已核有“进行中（多会话，在 math-research-public）”，不重复登记。
 
 ## 首件工作：文献现状（2026-12-04 台北）
@@ -28,12 +30,18 @@
 
 当前可用入口：ShaPair R16 的原中央平均任意非零足够；2Sha R42 的原 signed 挠长度 $\min(\tau_{137,p},\tau_{219,p})=0$ 是更弱且直接的有限性入口。它们尚没有无穷多个 $p$ 的见证。不会把首位单位误作题目必要条件。
 
+## 本会新结论
+
+- R1：首个独立列子式在原两边清极操作下逐值不变；从 R70 的整函数界得到这个同一非零子式的复界，R69 给有限地方分母预算。证明与索引见 `results.md`。尚未得到额外同时坏除性。
+
 ## 规则与实际同步
 
-公开实际 partial clone/pull：`bda408ce00c638dbcb20789159ea13c543d4c2f3`；私库实际 shallow partial clone/pull：`07874c11850f773c445a9981d298c7259510f79e`。两次拉取后根与题面差异均已检查。
+公开恢复后实际 partial clone/pull：`37dd8d5d35c1c86c6c84d56f72a76c214d27987a`；私库首次实际 pull：`07874c11850f773c445a9981d298c7259510f79e`，环境重置后重新克隆至 `348cd489389a975ad5295b23a9c7290732b61cda`，恢复 pull 正在等待回执。已检查读取到的根与题面差异。
 
 已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
 
 首次私库 partial clone、公库 checkout 因工作盘空间不足失败；已迁至 `/tmp/sha-pair-94578025/`，完成两个真实 pull。工作路径仍可由本次 workspace 的 public/private 符号链接访问。未删改其他会话工作，未强推；令牌仅临时命令环境，不入文件。
 
 每篇完整结论单独 commit/push，发表前 pull/rebase，非快进循环重试；源目录只读。`HANDOFF.md` 不超过 10 KB，单 Markdown 不超过 100 KB。未完成论证只放 notes/open，不登记为已证明。
+
+2026-12-04 01:15 台北附近执行环境整体重置，原本地 clone 与未推R1丢失；初始化已推 `37dd8d5d35`。已重建两个部分克隆并从代理保留文本恢复R1；公开实际pull成功。未将 clone/API读点冒充pull。

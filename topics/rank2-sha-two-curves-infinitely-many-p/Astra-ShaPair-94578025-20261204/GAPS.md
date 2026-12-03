@@ -1,0 +1,26 @@
+# 完成标准及仍待证明的命题
+
+## 通常主群的两个目标
+
+令 $s_d(p)=\operatorname{corank}_{\mathbf Z_p}\mathrm{Sel}_{p^\infty}(E_d/\mathbf Q)$，$d\in\{137,219\}$，各处均取通常 Kummer 条件。两个有理秩都是二。Kummer 正合列给 $s_d(p)=2+\operatorname{corank}_{\mathbf Z_p}\Sha(E_d/\mathbf Q)[p^\infty]$。主群的对偶为有限生成 $\mathbf Z_p$ 模，故主群有限恰等价于 $s_d(p)=2$。
+
+1. **未解决。** 对每个有限素数集 $S$，存在 $p\notin S$ 使 $\min_d s_d(p)=2$。容许 $d$ 随 $p$ 在这两个取值中变动。由有限并集的性质，这等价于其中一个固定的 $d$ 对无穷多个 $p$ 成立。
+2. **未解决。** 对同一条固定曲线证明存在有限集 $T$，使每个 $p\notin T$ 有 $\Sha(E_d/\mathbf Q)[p]=0$，并证明每个 $p\in T$ 的整个 $p$ 主群有限。这两项合起来才使整个扭群有限。第 1 项所得的无限集合本身不决定 $T$。
+
+## 可任选的无穷性证书
+
+| 路径 | 现成的通常群比较 | 仍须证明的算术命题 |
+|---|---|---|
+| 惰素数的 signed Selmer 模 | 对所有充分大惰素数，令 $Y_{d,p}$、$\tau_d(p)$ 取 #16 R42 的原模和局部长度。$\tau_d(p)=0$ 当且仅当原通常主群有限。这个比较容许原特征级数有任意有限增广阶。 | $\forall S$ 有好惰素 $p\notin S$ 使 $\min_d\tau_d(p)=0$。#17 R16 的原中央 Cauchy 平均对某个 $d$ 非零是充分证书，其赋值可为正。 |
+| 普通素数的原始读数 | #16 R45–46 给原反圆分系数与 usual 条件的比较，并在指定的普通素集上用固定有理函数表达两个读数。 | 在该素集上对每个有限 $S$ 找 $p\notin S$、某个深度 $h\ge1$，使指定的 $C_{p,h}\ne0$。深度可依赖 $p$。 |
+| 整属类的阶，研究素数事后选取 | 取 $D=\mathbf Q(\sqrt{-959})$、$X=X_0(32)$、$H=H_D$、允许的环类导子素数 $q$，$C=\operatorname{Gal}(H_q/H)=\langle\sigma\rangle$、$N=\sum_{j=0}^q\sigma^j$。取实际全属迹 $Y_q$，令 $\alpha_q=Y_q\bmod(\sigma-1)\ker N$。若 $p^j\Vert q+1$ 且 $b=v_p(\operatorname{ord}\alpha_q)>0$，排除母题的固定例外，则 $p^{j-b}\Sha(E_{137}/\mathbf Q)[p^\infty]=0$。 | 对每个有限 $S$ 找一个允许的 $q$ 使 $\operatorname{ord}(\alpha_q)$ 有 $S$ 外素因子。这里容许只检出 $p$ 部分的某一级，也无须两曲线同时使用。 |
+
+[#16 R42](../Astra-2Sha-a091f83b-20261203/results/R42-the-original-usual-primary-corank-from-the-rank-one-signed-torsion.md) · [#16 结果索引](../Astra-2Sha-a091f83b-20261203/results.md) · [#17 结果索引](../Astra-ShaPair-4ec5e805-20261203/results.md) · [母题整属类](../../rank2-sha-infinitely-many-p/results/R1082-one-integral-order-for-all-primes-of-the-original-elliptic-derivative.md) · [母题任意正阶的 usual 指数界](../../rank2-sha-infinitely-many-p/results/R1082-partial-integral-order-bounds-the-usual-sha-exponent.md)
+
+## 本轮的具体选择
+
+**整属类。** 固定研究素数 $p$，可先选 $\ell\ne p$ 在 $D$ 与 $\mathbf Q(i)$ 中均惰，且 $p\mid\ell+1$，再变 $q\ne\ell$。理想 $(\ell)$ 由有理数生成，故在每个相应 $H_q/D$ 中完全分裂；$X(\mathbf F_{\ell^2})=X[\ell+1]$。模 $p$ 的原导数对应 $W_q=\sum_{j=0}^q j\sigma^jY_q$。若这个原和在某个 $\ell$ 上的约化不在 $pX(\mathbf F_{\ell^2})$，则已给一个非零见证。尚待在无穷多个 $p$ 实现这样的带权和，或者直接检出 $\alpha_q$ 的部分整阶。母题已经能由非零 global 类反选检出它的 $\ell$。现在要控制先给定 $\ell$ 时的 $q$ 分布。#14 R3 证明导子处 $q$ 的局部像在所有深度为零，#14 R4 给出了具有相同特征零角支撑却整类为零的实际相邻点。[#14 R3](../Astra-TwoSha-421b40c0-20261203/results/R3-original-genus-class-is-locally-zero-at-q.md) · [#14 R4](../Astra-TwoSha-421b40c0-20261203/results/R4-height-and-angular-inputs-do-not-detect-the-first-integral-class.md)
+
+**普通素数的固定矩阵。** #14 R69–70 已有所有好有限处整性、指定连续方子式的复上界及矩形截断满行秩。本会 R1 用逐列首个增秩指标，把复上界与有限处整性落实到同一个确实非零的子式 $D_{n,d}$。原证明中选子式的一项缺口关闭。现在要从“两原 usual 余秩在余有限素数同时为正”推出这些同一子式在有限处的总整除超过其阿基米德高度及坏素分母的预算。若预算中没有主项增益，则增加局部矩或算出更多有限素数并不缩短无穷性命题。[#14 R70](../Astra-TwoSha-421b40c0-20261203/results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md)
+
+**外部及其他课题。** Kriz–Nordentoft 的 horizontal $p$-adic $L$-functions 以固定 $p$ 研究不同导子的 Dirichlet 扭中央值。这里还须原环类属迹带权一阶导数。私库 19 个同题会话交接使用的曲线、角色和主群在各自交接中指定。最近的 literal Miller ideal columns（a9286a80bedc）在 $y^2=x^3-1156x$ 的惰素除点域上给已知两点的确切理想及 Kummer 坐标，没有给忠实类群的关系上界，也没有传到两条目标曲线。这些比较目前并未扩大已证明的研究素数集合。[Kriz–Nordentoft, *Horizontal $p$-adic $L$-functions*](https://arxiv.org/abs/2310.20678)
