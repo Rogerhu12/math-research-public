@@ -19,8 +19,7 @@ function reduceCycle(cfg, inputs) {
     cycle.states.length===74&&rb.length===74&&csv.length===74,'Incomplete producer or cycle');
   const counts={native_stationary:0,fine_stationary:0,producer_global:0,producer_regional:0,producer_three:0};
   const hist=Object.fromEntries([...Array(8)].map((_,i)=>[i.toString(2).padStart(3,'0'),0]));
-  const cols=['branch','degree','C_mm','C_over_C0','membrane_J','bending_J','total_J','torque_Nm',
-    'fine_membrane_J','fine_bending_J','fine_total_J','native_projected_inf','fine_projected_inf'];
+  const cols=['branch','degree','C_over_C0','native_total_J','torque_Nm'];
   const rows=[],paired={C_mm:0,total_J:0,torque_Nm:0};
   let closure=0, peak, finer=0, larger=0;
   const g=cycle.stationarity_gate;
@@ -40,8 +39,8 @@ function reduceCycle(cfg, inputs) {
     require(ng===s.stationary,'Native stationarity mismatch');
     counts.native_stationary+=+ng;counts.fine_stationary+=+fg;counts.producer_global+=+old;
     counts.producer_regional+=+region;counts.producer_three+=+(fg&&old&&region);hist[[fg,old,region].map(Number).join('')]++;
-    const fine=['membrane_J','bending_J','shell_J'].map(k=>{require(r[k]!==''&&Number.isFinite(+r[k]),'Missing fine energy');return +r[k];});
-    rows.push([s.branch,s.degree,s.C_mm,s.C_over_C0,s.membrane_J,s.bending_J,s.total_J,s.torque_Nm,...fine,n,f]);
+    for(const k of ['membrane_J','bending_J','shell_J'])require(r[k]!==''&&Number.isFinite(+r[k]),'Missing fine energy');
+    rows.push([s.branch,s.degree,s.C_over_C0,s.total_J,s.torque_Nm]);
     closure=Math.max(closure,Math.abs(s.total_J-s.bending_J-s.membrane_J));
     larger=Math.max(larger,n);finer=Math.max(finer,f);
     if(!peak||Math.abs(s.torque_Nm)>Math.abs(peak.torque_Nm))peak=s;
