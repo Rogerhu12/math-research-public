@@ -1,0 +1,23 @@
+{
+  "schema": "q151-receive-original-100-native-M7-states-and-read-common-M5-fields-v1",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "previous_M5_parameter_path": "parameters/free_shell_H150_K25_dual_reception_4f20805d.json",
+  "previous_M5_parameter_sha256": "80ecc80b2395c9d471c5f3f15d434152b9e4b6c802ce228c15caf84cc7750159",
+  "M7": {
+    "kind": "paths",
+    "run": "46931697963",
+    "case": "free-angular-h010-a45-a90-K25M7",
+    "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+    "publication": "97dcad3c57c7934275df7f62e63f96db6280ed68",
+    "receipt_path": "results/runs/46931697963/extension-1-free-angular-h010-a45-a90-K25M7/run.json",
+    "receipt_bytes": 56441,
+    "receipt_sha256": "5192a71a8602442f52d7c372a082f44ffd8ef88f9ba71f4d21cc1a688dba6bba",
+    "job_id": 143649485764,
+    "artifact_id": 15710318154,
+    "artifact_bytes": 1217032,
+    "artifact_sha256": "79fd0246b20890fe417380c6af2e909bb164c0d346643dfdc09a49b069e2e08b",
+    "producer_status_sha256": "d7064be4b41c90a31741cb258f6d263e2f668a253551143fc49b2dc0797f89b7"
+  },
+  "new_equilibria": 0,
+  "new_field_integrations": 0
+}

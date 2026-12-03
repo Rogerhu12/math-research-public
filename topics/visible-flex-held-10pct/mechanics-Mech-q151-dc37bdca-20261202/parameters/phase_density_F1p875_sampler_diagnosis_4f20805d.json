@@ -1,0 +1,10 @@
+{
+  "schema": "q151-real-H010-F1p875-batch-scaling-Fourier-diagnostic-v1",
+  "original_density_plan": "parameters/amplitude_H010_phase5_F1p875_from_real_F3p75_4f20805d.json",
+  "original_density_plan_sha256": "aa4909151f14d81771a9935ebd4eab6a6585a7518c301a51ca455c6606a2bcfb",
+  "failed_density_result": "results/runs/47084885064/extension-1-H010-alpha5-K41-F3p75-to-F1p875-theta256/output/phase_F1p875.json",
+  "failed_density_result_sha256": "07ac6af50822cdc5d6c79afe521649b96f734ee7f66c8f60bf069ebad7feefa9",
+  "original_limit": 1e-7,
+  "new_equilibria": 0,
+  "new_hessians": 0
+}

@@ -1,0 +1,16 @@
+{
+  "name": "H010-F1p875-precision-and-original-M7-a45K25-archive-receipts",
+  "script": "phase_density_probe_and_original_M7_fold_archives_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/phase_density_probe_and_original_M7_fold_archives_4f20805d.json",
+    "--plan-sha",
+    "1e87778b6424173aba443b405b974ee63023799a60871c2145be8c697396c765"
+  ]
+}
