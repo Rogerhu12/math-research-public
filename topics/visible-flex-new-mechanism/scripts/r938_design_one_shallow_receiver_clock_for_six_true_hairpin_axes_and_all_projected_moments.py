@@ -315,15 +315,39 @@ class Clock:
         add("axis_above_center",hinge(.12-f["radial"]),2)
         add("true_pole_ball",hinge(f["hpair"]+self.rise-self.opt["origin_ball"]),12)
         add("full_half_area",hinge(f["area_half"]-self.opt["half_area_budget"]),1)
-        add("no_waist_shortcut",hinge(self.R*np.cos(np.minimum((self.stem+L.real*x)/self.R,np.pi/2))
-             -p),4)
-        # When differentiated, the nonconstant positive cosine has derivative
-        # -sin((stem+L*x)/R)*x. Include its complex tangent for the work Jacobian.
-        if np.iscomplexobj(L):
-            s=(self.stem+L*x)/self.R
-            bound=np.where(s.real<np.pi/2,self.R*np.cos(s),0*s)
-            rows[-1]=4*hinge(bound-p)
-        add("total_cut_distance",hinge(np.pi*self.R/2-self.stem-L-self.cap_radius*np.arccos(self.vend)),6)
+        # Quarter-latitude data already constrain a whole material arc before
+        # a two-dimensional Gauss field is chosen. Its endpoint tangents
+        # are +ey and -ex in the two fixed meridian planes.
+        rs=f["radial"].reshape(len(x),self.phase_count,2)
+        zs=f["height"].reshape(len(x),self.phase_count,2)
+        ts=f["theta"].reshape(len(x),self.phase_count,2)
+        chord=np.sqrt(rs[:,:,0]**2+rs[:,:,1]**2+(zs[:,:,0]-zs[:,:,1])**2)
+        length=(np.pi/2)*p[:,None]
+        curve_k=np.sqrt(B*B+(f["v"]/f["safe_p"])**2)[:,None]
+        def arc_cos(a):
+            a=np.where(a.real>1-1e-14,0*a+1-1e-14,a)
+            return np.arccos(np.where(a.real< -1+1e-14,0*a-1+1e-14,a))
+        excess=0*chord
+        for cosine in (rs[:,:,0]/chord,rs[:,:,1]/chord):
+            angle=arc_cos(cosine)
+            rem=hinge(angle-curve_k*length/2)
+            excess+=(angle-rem-np.sin(angle)+np.sin(rem))/curve_k
+        add("quarter_arc_with_both_true_tangents",hinge(chord+excess-length),8)
+        lower_chord=2*np.sin(curve_k*length/2)/curve_k
+        add("quarter_arc_lower_chord",hinge(np.where((curve_k*length).real<=2*np.pi,lower_chord,0*length)-chord),8)
+        angle=arc_cos(np.sin(ts[:,:,0])*np.sin(ts[:,:,1]))
+        add("quarter_normal_gauss_distance",hinge(angle-B*length),3)
+        # The actual collar, including its rim, is protected: measure from
+        # the end of the cylinder, not from its centre.
+        seam_distance=L*x/self.R
+        bound=np.where(seam_distance.real<np.pi/2,self.R*np.cos(seam_distance),0*seam_distance)
+        add("no_cylinder_shortcut",hinge(bound-p),4)
+        sphere_arc=np.linspace(0,self.cap_radius*np.arccos(self.vend),33)
+        cap_distance=(L+sphere_arc)/self.R
+        cap_p=self.cap_radius*np.cos(self.beta_end+sphere_arc/self.cap_radius)
+        cap_floor=np.where(cap_distance.real<np.pi/2,self.R*np.cos(cap_distance),0*cap_distance)
+        add("no_cylinder_shortcut_on_cap",hinge(cap_floor-cap_p),4)
+        add("total_cut_distance",hinge(np.pi*self.R/2-L-self.cap_radius*np.arccos(self.vend)),6)
         add("positiveK_mean_left",hinge(vp/B-f["Jleft"]),2)
         add("positiveK_mean_right",hinge(vp/B-f["Jright"]),2)
         add("positiveK_trace_left",hinge(vp/B-f["lt"]),2)
@@ -404,7 +428,7 @@ def physical_sites(clock,f,j):
 
 def pair_report(clock,fields,phase,r):
     X,N,tags=physical_sites(clock,fields,phase)
-    peak=-1.;worst=10.;pair=None;diam=None
+    peak=-1.;worst=10.;pair=None;diam=None;near=0;near_min=np.inf
     for start in range(0,len(X),32):
         delta=X[None,:,:]-X[start:start+32,None,:]
         sq=np.einsum("ijk,ijk->ij",delta,delta)
@@ -414,11 +438,15 @@ def pair_report(clock,fields,phase,r):
             peak=float(sq[ij]);diam=[int(start+ij[0]),int(ij[1])]
         # Distinct pieces at a mismatched seam remain separate. Ignore only
         # exact/roundoff-identical coordinates to avoid an artificial 0/0.
+        off=(sq>0)&(sq<=1e-20)
+        near+=int(np.count_nonzero(off))
+        if np.any(off):near_min=min(near_min,float(np.min(sq[off])))
         ratio=np.where(sq>1e-20,1-2*r*dotn/np.maximum(1e-30,sq),np.inf)
         ij=np.unravel_index(np.argmin(ratio),ratio.shape)
         if ratio[ij]<worst:
             worst=float(ratio[ij]);pair=[int(start+ij[0]),int(ij[1])]
     return dict(count=len(X),diameter_lower=peak**.5,diameter_pair=diam,
+                positive_near_duplicate_pairs=near,smallest_excluded_chord=(near_min**.5 if near else None),
                 normalized_ordered_ball_slack_min=worst,ball_pair=pair,
                 ball_piece=[tags[k] for k in pair],ball_X=X[pair].tolist(),ball_N=N[pair].tolist())
 
