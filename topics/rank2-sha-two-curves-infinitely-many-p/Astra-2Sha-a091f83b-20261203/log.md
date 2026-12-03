@@ -214,3 +214,8 @@ R48一次pull超时后成功发表a6551c33bee794f7c9b2706cb7c4369acd3f3774，真
 ## R50：两个固定闭点的整对偶基
 
 R50以两个固定闭点给真整Tate对偶基；所有局部单位而非仅norm-coherent子群上的A,H读数证明独立。z=1与ζ5足够检测原类的全部I阶及全部p深度，但没有原测试值的水平非零。
+
+
+## R53可复现检查准备
+
+加入纯标准库脚本check-common-dyadic-twist.py及workflow_dispatch单job：验证E274的两Tunnell计数和E438至2000的带分母前缀下界。只保存程序与参数；结果在公开Actions日志核验，并在数学结论中登记run和输出SHA。查得当前公开11个活跃job，私库0；新增job设10分钟上限。

@@ -1,0 +1,31 @@
+name: Check the fixed common dyadic twist reference
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rank2-two-sha-a091-dyadic-reference
+  cancel-in-progress: false
+
+jobs:
+  integer-reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          filter: blob:none
+          sparse-checkout: |
+            topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts
+      - name: Exact finite sums and output digest
+        shell: bash
+        run: |
+          set -euo pipefail
+          python topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/check-common-dyadic-twist.py > "$RUNNER_TEMP/common-dyadic-reference.out"
+          cat "$RUNNER_TEMP/common-dyadic-reference.out"
+          sha256sum "$RUNNER_TEMP/common-dyadic-reference.out"
+
