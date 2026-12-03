@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1853：全部实际整层同一曲线、全 R 与尖点分数极阶**：[R1853](results/R1853-original-all-Cartan-levels-and-full-bad-support-height.md) 对 $M=\prod p^{d_p}$ 精确计指标、所有尖宽和粗椭圆点；原有理点的一个完整小整系同时控制分母、四阶及三阶实际坏位。全轨道首一式在包括坏水平素数的所有分母处给 $s\,v_q(b)/M$ 整除。得 $\log R\ll h(j)(\log\log(3M))^5/M+\mu\log(2M)$，保全部实际深度且不要求同一K。单层内型支撑另得p²斜率，但不可当全D。
+
 - **R1852：真实 Hasse 反元、模尖 p-depletion 与全部 L+E 的同一 SS 迹**：[R1852](results/R1852-original-Hasse-Lame-inverse-and-complete-three-row-SS-trace.md) 真实 CM 标记的 $H=xyh(x^3)$ 满足 $D^2H=-xH/4$，全部零简单，$C(\omega/H^2)=\omega$。$P_{\rm ss}=-D^{p-2}H^{-2}$ 的模尖公式严格支付原窗及唯一 $Y^{p^2}$ 平移。两次同一 $p$-基常数投影把全部高项、一次投影把全部有限对数低项合并为(23)：至多 $p-1$ 个真正 Hasse 点、每点至多 $p+1$ 阶极部，无活动根余迹或全纯常数。总值未证非零。
 
 - **R1851：全 D 的真实外型除子、整小基与反向高度**：[R1851](results/R1851-original-full-Cartan-discriminant-and-outer-elliptic-divisor-height.md) 在 $X_{\rm ns}^+(p)$ 的外型四阶固定除子上取 $s\asymp p$，Riemann–Roch 无基点性支付每个实际非 CM 点的非零截面。权一 Eisenstein 整生成元、CM jet 与有理 Cramer 子式给 $O(p^3\log p)$ 系数高度；逐位正规整性覆盖全部 $q\ge5\mid D$，得到 $s\sum v_q(j-1728)\log q\le h(j)+Cp^3\log p$，从而 $\log D\ll h(j)/p+p^2\log p$。非图分解交集；无绝对上界。
