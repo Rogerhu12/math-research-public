@@ -83,3 +83,8 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 
 [周期hairpin完整共g带与接帽排除](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)已支付真周期GC/空间单值性、无捷径两帽metric及固有标记；其指定窄负K帽被投影面积与reach曲率预算严格排除。exact改用满足面积矩的受体并继续真正torsion/闭合。
 [真极IVP外延](results/R938-a-quarter-unit-of-positive-meridian-beyond-the-returned-nonrotational-disk.md)给整个旧盘外+.25曲率/半径界；新run47154827256从43c557位形继续，不重旧shoot/fit。四冻结全h Green 47154425490已返，正核真实全位置与修正；下一只恢复选定G作新线性化。[非恒半径叶硬门](results/a-noncircular-radius-leaf-forces-the-target-metric-for-every-common-phase-comparison.md)排除靠更换比较g隐藏q。所有README完成门仍必须同族支付。
+
+
+### 两项完整实返之后的具体输入
+
+47154425490和47154827256均已根全文读并入[Green正式记](notes/four-complete-Green-reconstructions-of-the-archived-plateau-radius-metrics.md)与[高阶盘正式记](notes/2026-12-03-47154827256-refined-true-polar-exterior-and-the-retained-wide-bridge.md)。下一全g固定第三旧Green，47156786848仅解新半径变分/真步，48新方向已预存，待官全文核；全冠强制修复可释放，只保标记真phase轨迹所需平台圆柱开片。宽腰保留43c557，下一唯一新旧盘差lift及实际整纬门，0旧fit。exact以[真实Gauss与空间扭率](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)接新全帽，不重窄帽。
