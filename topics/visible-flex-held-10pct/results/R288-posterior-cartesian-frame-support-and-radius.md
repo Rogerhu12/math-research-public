@@ -195,3 +195,41 @@ $3.0809244044860407\,10^{-11}$，
 | verify_cartesian_shoulder_geometry.cjs | 51e2148fc57cb1bbe99a226f555a3ad1c9fef3b00700c835c3b43a3f676f215f |
 | certify_paid_cartesian_geometry.py | f60dcee7d8c350e923b82cd295adb35c0d682631194bd805ebad5a8b95c97ec0 |
 | read_signed_shoulder_body.cjs（仅增加显式可选readerFactory入口，默认算法保持） | 273152b25b08d18433d380b82880871cf4f99edd0af7cd92a5676991aa6ba3d0 |
+
+
+## 8. 独立框架计算与同物理闭格合并
+
+原R250六体度量证已由R292完整返回。为让框架部分可与后续自己的
+度量任务并行，本次新增独立消费者：它只用同一个原field、准确初始赤道
+和R277真子午线，先完整支付上文的E/Z、半径及相对真实框架n的支持界。
+此阶段不把框架n称为实际曲面法向。
+
+它使用自己的Cartesian trial和真实分割，文件头明确标识12分量及
+完整exp(iξ)基；不会把Cartesian文件伪装成6体trial。
+分割仍取同一原格/两子格、14阶真剖面、1/512最大宽度和全部真knot带。
+框架证最后保存的每行含原格、子格、准确左右端点、E/Z、有限radius和
+frame-support及全部源/输入/分割SHA。
+
+合并器只接受两份各自complete的真实证书，先核field、canonical、
+全部原输入和准确均值修正，再逐行核原格、子格、真实左右端点及240位尺度。
+它消费已付六体试场Q/S和对应B，原式给出
+$W_*>0$、$\eta=2S^*/W_*$，
+将已付frame-support再减 $(R+Z)\eta$。
+原六分子和12框架分子都不重复计算。角图、实际X或物理域没有改变。
+
+| 新源 | SHA256 |
+|---|---|
+| certify_cartesian_frame.cjs | `bd8d5e27f1137c95b555affcf0f2f6d449ed70ff6ea225d94f1fc09bee866393` |
+| partition_cartesian_polynomial_trial.py | `f019349144b057c41f5fd8d4fe4743d2c31d5571c462cc9a895ff638fc8419c5` |
+| certify_paid_cartesian_frame.py | `abc3c76ed7c55be884cac3b03d9ad10a85ccf70b4e84ebd603318777649817a7` |
+| combine_cartesian_shoulder_geometry.cjs | `f6cd2ece3219641493c1657be0f510718751636dacb8ca83af911f5eafb796a2` |
+
+独立frame run为47041736351，源workflow93962d96。
+旧串行47040086371在job明确queued、steps=null时被本任务同组替换，
+随后已收cancelled回执；没有中断或丢弃已支付的空间数组。
+唯一后续合并workflow1ae693c9只在frame与原metric两个完整任务都成功后运行。
+实际frame/空间数值尚未返回，仍不更新完整闭族。
+
+最后如采用原共同接口确定的竖移dz配准肩部，必须在该坐标的半径上界加
+$|dz|$，支持下界减$|dz|$；metric与曲率对该平移不变。
+未平移原X的几何界不直接冒作已配准闭面的界。
