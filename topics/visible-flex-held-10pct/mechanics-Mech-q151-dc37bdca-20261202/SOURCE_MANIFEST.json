@@ -755,6 +755,78 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "progress53_actual_receptions": {
+      "batch": 47,
+      "new_equilibria_in_reception": 0,
+      "H150_other_full_anchors": 16,
+      "full_amplitude_cases_with_actual_descent_direction": 24,
+      "interpretation": "Positive actual C force excludes a local minimum at that full-amplitude endpoint when C is released; it does not exclude a nearby smaller-C well or establish a barrier-free whole path."
+    },
+    "batch47_actual_successors": {
+      "request": "parameters/extension_jobs_4f20805d_batch47.json",
+      "request_sha256": "192a42065ef681376037962ba4027e6de6d69063e3ebea40d44969d571f3a227",
+      "jobs": [
+        "contact-H020-fixed-free-90-force-and-surface-source",
+        "contact-H040-fixed-free-75-force-and-surface-source",
+        "H060-actual-M7-three-complete-deformed-source-sections",
+        "D150-L2-actual-amplitude-five-angles-i1-to3",
+        "H150-four-L2-actual-amplitude-five-angles-i1-to2",
+        "fold-source-a90-actual-K65-M5-to-M7-G3-G5"
+      ],
+      "actual_M7_deformed_spectra": "prepared, not yet returned",
+      "no_24_endpoint_spectrum_gate_added": true
+    },
+    "fold60_actual_K65": {
+      "source_receipt": "results/free_shell_fold_a60_original48_actual_K65_received_4f20805d.json",
+      "material_ring": 48,
+      "M": 5,
+      "K": 65,
+      "h_mm": 0.016299967013871635,
+      "h_K49_K65_relative": 0.01605241783,
+      "source_and_full_fixed_section_pass": true,
+      "meridian_h_axis_pass": true,
+      "actual_source_sides_and_independent_M_pass": false
+    },
+    "H060_actual_phase180_and_terminal_connections": {
+      "phase_receipt": "results/free_shell_H060_L2_true_phase135_forward_to180_received_4f20805d.json",
+      "terminal_receipt": "results/free_shell_H060_L2_five_actual_terminal_zero_connections_4f20805d.json",
+      "actual_phase135_to180_new_points": 9,
+      "source_and_observables_pass": true,
+      "return_history_verified": false,
+      "actual180_x_SHA256": "b97f4f375807d4d759b213dc34fd498f0f3881ecc95c5abf4ed92bf993c4032a",
+      "actual180_npz_SHA256": "7ae5e02f3e4b794bcfc4d21d0c9cb67ef5d8a4fb24f02837ab24de3428e93ee9",
+      "terminal_connections": 5,
+      "interior_connections": 5,
+      "source_fixed_amplitude_controls": 125,
+      "spatial_convergence_or_continuous_global_uniqueness_claimed": false
+    },
+    "H060_source_curve_PNG": {
+      "path": "results/runs/47149935428/extension-1-H060-true-L2-phase-release-135-forward-to-180/output/fixed125_figure/H060_L2_five_fixed_amplitude_energies.png",
+      "git_blob": "88b05d4e0a9bf698a40c9b319d22d44d70c2e617",
+      "bytes": 213426,
+      "recorded_SHA256": "ac5314d6041e9e24b8c5e2b5c2d27689f8272fb4cf1ad66ae69b83992e81f0e7",
+      "signature_receipt": "results/runs/47149935428/extension-1-H060-true-L2-phase-release-135-forward-to-180/output/fixed125_figure/H060_L2_figure_source.json",
+      "signature_receipt_SHA256": "55b334f330a58992281e1d9f37af6e804f1fb4b3cea031f5dbf353585d7c140e",
+      "binary_opened_via_API": false,
+      "source_and_renderer_declared_by_actual_CI": true,
+      "figure_precedes_junction_reception": true
+    },
+    "released_polar_hand_pose_symmetry": {
+      "note": "notes/HAND_RELEASED_POSE_CENTER_LINE_4f20805d.md",
+      "kind": "analytic invariance of the exact two-sphere frictionless contact model under rotation around both actual centers at fixed finger travel",
+      "numerical_negative_modes_removed": false,
+      "unique_absolute_pose_claimed": false
+    },
+    "rules_1628_executor_1648": {
+      "README_checked_UTC": "2026-12-03 16:28:27",
+      "public_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "executor_retry_UTC": "2026-12-03 16:48:11",
+      "executor_available": false,
+      "next_executor_retry_UTC": "2026-12-03 17:18",
+      "next_README_check_UTC": "2026-12-03 17:28",
+      "API_is_git_pull": false
+    },
     "progress51_actual_receptions": {
       "batch": 45,
       "receipts": [
