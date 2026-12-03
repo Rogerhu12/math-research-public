@@ -37,3 +37,5 @@
 - **R13（已证明，中间结果）**：[固定Euler与Gaussian扩行及次线性额外分母](results/R13-one-fixed-euler-and-gaussian-equation-with-sublinear-extra-denominators.md)。D²U+Σδ_iδ_jV_ij=J有同一固定全局向量，保原两类素数的首壳条件；全好位的原t喷射由n!C_n清分母，log C_n=O(n/log n)，固定坏位另为O(n)。这是额外于n!的界，不证明原τ为零或主目标。
 
 - **R14（已证明，中间结果）**：[原Euler方程的正raw算术尾](results/R14-the-original-euler-equation-forces-a-positive-raw-arithmetic-tail.md)。同一原坐标下任意固定扩行向量的joint André τ在U非零时至少1、U为零时至少1/8；这排除由R13额外o(n)直接套用τ=0，不限定某一个分量必须付出该全部成本。
+
+- **R15（已证明，中间结果）**：[原ordinary全部挠壳与两个实际标记字符](results/R15-all-ordinary-torsion-shells-with-the-actual-marking-characters.md)。δβ^(−d)J在整个开单位盘解析恰当且仅当闭角群商的每个有限字符Mellin至少d阶零；保留两真实CM水平相位，适用于每个大split p。usual无限只给主分支二阶零，principal未生成时额外tests仍必须保留。

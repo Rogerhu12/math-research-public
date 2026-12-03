@@ -37,3 +37,5 @@
 - 2026-12-04（台北）：R12推6c7ea6b。R13根核真实tame闭作用、非trivial块Neumann逆、D²整误差、全好位DP坐标与同一CRT向量；joint residual order s_p≥c logp，使额外负分母仅p s_p≤n，从而归一额外O(n/log n)。原τ另审，未将p>n无支撑误当零大素尾。已读#53新R7原Hankel精确末位及R8评论，#55 R13–R19评论用于避重。
 
 - 2026-12-04（台北）：R13推8948b65。R14用split目标formal log的首分母及inert PF周期的首分母，逐位证明固定Euler扩行方程的joint raw τ正下界；严格按先固定L后n趋∞求和。19:30 UTC终端恢复，两库实际pull并核规则未变；继续原带权minor/全普通壳/真正同商代表，主目标未证。
+
+- 2026-12-04（台北）：R14推5257ca1。R15根核全部primitive torsion轨道、真实weight2 Hecke递推、q^(p^c)有限自由Fourier极限与正确阶乘；保留actual compact-unit两相位并逐row传播，未把不同character的组合冒充单scalar Hecke方程。全盘仍需完整有限商字符tests。既往同步列表移入notes/readme-sync-history保持H<10KB。

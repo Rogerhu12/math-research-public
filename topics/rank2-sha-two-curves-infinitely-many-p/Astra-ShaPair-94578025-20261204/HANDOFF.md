@@ -62,32 +62,13 @@
 
 - R14：任何原Euler/角扩行解的joint raw τ在U≠0时≥1，在U=0时≥1/8；每大素数的早期负系数给出原坐标下界，不能以额外o(n)冒充τ=0。
 
+- R15：同一原ordinary J的δβ^(−d)在全单位盘解析，等价于角闭群商全部有限字符Mellin在中心至少d阶零；保留两个真实标记μ4相位，适用全部大split p。usual bad只直接支付主分支，full tame不自动支付principal支。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
 
-公开实际pull核点：
-
-- `2f78e3e4bca53f6ee17a6fd65e9f7fcb2351331b`
-- `c5ebca2e0ea3143d8ad3bf9d46097877ce023b3f`
-- `e4eccc5e7e8f20ae7320b7d74a58f170dee4999a`
-- `a4a1d71377eef0eca41625bc6282360b0e96c2e3`
-- `d587dcd5e29c6ae7e23f6e10da51ce76ded795cf`
-- `125fb008a725f78de485bd3f8bbaf79b5d0b5ae1`
-- `c3f10dd9501e5a38ca62141ad7ba69e13891b2de`
-- `7ef53f3c31cd8e32d3088e5d6887278508d3b53d`
-- `9a25c4a4a7c1b073a80665521d22eb419ea6004f`
-- `2fc5e6ba35e6feba06c05d72aa8c01b5269530eb`
-- `a428de05b66e9a16a7830851dbd3d1ba7dd62517`
-- `07894cf64141a955a8db23e6a5da308dab0592b8`
-- `dccef54a0e3fa6a53b20a526d3ecd8374b0af999`
-- `9ce29fe712e4b86054240ecfe40f09abc902d9e6`
-- `c32f93873e24860816dc57968885f3d65732dd25`
-- `899205d5e049a48c962f5c70c7737a4c5f82e286`
-- `7586292334d08b94d39c4e9568adaafc6347069e`
-- `e24f86289974b2e069b5aa001c4ad92925b21e6f`
-
-私库后续实际pull：`436d75ae0a15b673f0d2b719f3cd98c675052461`、`98313c2f2f49585920dd13ddf72f8c2ebfeff022`（18:40 UTC）；根blob未变。没有把API读点冒充pull。
+较早实际pull核点见 `notes/readme-sync-history.md`。最近两库核点见本文末尾；每次push前仍实际pull并比较规则blob。
 
 部分克隆在本会workspace的repos/，public/private为别名；旧/tmp失效。源目录只读，不强推；令牌仅临时命令环境。每结论单独commit/push，非快进立即pull/rebase重试。HANDOFF≤10KB，Markdown≤100KB；未完证明只放notes/open。逐篇发布SHA和细节在log/results与#52相应评论。
 
@@ -102,3 +83,7 @@
 19:17–19:30 UTC终端中断，期间用GitHub文本接口续核；恢复后实际pull公开 `af53deeaef2f1155a3fcb3c604e9222d32d7dfc6`、私库 `a7d9c4ec60bae3a49e19230d36560948cefd227b`，根/题面差异均空。未挂分支API草稿不冒充提交。
 
 规则差异核验后的实际 pull 主线提交：`cbb47aa1005d8e670464c0d38ce702903f6ea5b7`（根与题面无变化）。
+
+R14已推 `5257ca1f0c74afe0511aae97ffedc061e1a4227c`。R15把首壳推广到全部挠壳，继续真正带权minor/同商几何代表。
+
+规则差异核验后的实际 pull 主线提交：`67d4ae8c2281a38a8ca8cdb017427dbccedefbab`（根与题面无变化）。
