@@ -29,7 +29,7 @@ R1–R32 完整范围和提交见 results.md：固定横向输入、原类群商
 | R37 | B/U 全 Newton polygon、全盘 primitive 迹及真实深环带边界 | 50ffecb6f4c4de764de2480733f6f8d500af29e5 |
 | R38 | 原 Δ-unit 全角 log 满秩；全部偶壳校正跨层代数线性独立 | 436047110cbff131b1b3d9d25d5fb42216ed0833 |
 | R39 | 对 BFθ 的原边界恰等固定 weight2 Hecke 值，整格和偶递推 | 5d8ae52d185ccbb4f0111e9b254637bdaacec087 |
-| R40 | 唯一全盘角反差分 W(0)=−I*；解析模块短正合及二次可解性 | 本次提交 |
+| R40 | 唯一全盘角反差分 W(0)=−I*；解析模块短正合及二次可解性 | 91b011bbe17064b91f0aa86f24f91c6bc5de938d |
 
 #17 R16 的校勘版已全文读：8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443。**原 I* 任意非零即通常 Sha[p∞] 有限**，无需再付这座桥。R33 精确二次系数为原 I*² 的已定标倍数；与 #17 分裂比较合用，两坏反设对全部大素 p、全部定义的原中央权都强迫强整除，横向矛盾仍缺。
 
@@ -37,7 +37,7 @@ R28/R32/R34 的固定 Stark/Katz 值非零及完整符号、twist、周期比较
 
 R37 给深边界 O_H=MΣ_{j≤H}p^(2j)I*−Σ r_v logλ_v；R38 用 B̃ 将校正换为 L_{2h}/12，所有 L_{2h} 非零且跨层 Qbar 独立。R39 的 BFθ 测试没有 odd 极点，因而无 I* 项，不能用其固定有限维性替换 log B̃。真实 Hida 权导数、相对 BGG lift 和 p-new crossed theta 微分正在核；有限 shell 点值可被 smooth coboundary 插值，不能直接下降到绝对 Čech 类。
 
-R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨道，Volkenborn 极限给唯一 W；它满足原 moving T_p=0 且 W(0)=−I*。同一解析空间 H 有短正合列 0→H —δ→ H —ev₀→ C_p→0，H/δⁿH 为单 Jordan 块。I*=0 恰等原投影 Fθ⁰ 存在二阶全盘角反差分；固定有限维代数截面空间容不下 W。尚无无穷 p 的二阶不可解性。完整形式平方补充、固定 Gaussian 差分解及有限13输入的筛法正分别审稿。
+R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨道，Volkenborn 极限给唯一 W；它满足原 moving T_p=0 且 W(0)=−I*。同一解析空间 H 有短正合列 0→H —δ→ H —ev₀→ C_p→0，H/δⁿH 为单 Jordan 块。I*=0 恰等原投影 Fθ⁰ 存在二阶全盘角反差分；固定有限维代数截面空间容不下 W。尚无无穷 p 的二阶不可解性。完整形式平方补充已付：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²，其中 Rθ 是原 H 的 δ-adic 坐标。ord A=2 ord Rθ；ord A≥2r 恰等 Fθ⁰∈δʳH。固定 Gaussian 差分解及有限13输入的筛法正分别审稿。
 
 保留另一充分路径：母题原整属类 α_q 的阶之素因子并集若无穷即可完成；R3/R5/R6 已排除局部浅层/小包/普适高度收缩的假接口，完整圈整商仍未非零。全部未付接口详见 GAPS.md。
 
@@ -45,7 +45,7 @@ R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨�
 
 - 两库均部分克隆并真实 pull。私库 QUEUE 唯一登记提交90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题 README 已由 #17 在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建；三节原文保持不改。来源目录只读。
-- 18:31 执行端恢复后重新部分克隆。最后成功实际 public pull：c50b16750e38973e643f2228ccb064f8b7987505；private pull：55e9b3ce4455d9b55a5b790d7c1fb927e859ede9。每次实际 pull 后核根/题差异，至少每小时一次；私库18:38已核。
+- 18:31 执行端恢复后重新部分克隆。最后成功实际 public pull：6a4a59db7a61a5a999d30e2e7651f158784be836；private pull：55e9b3ce4455d9b55a5b790d7c1fb927e859ede9。每次实际 pull 后核根/题差异，至少每小时一次；私库18:38已核。
 - 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、topic 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API 核验不记作 pull。
 - native push 非快进立即 pull --rebase 并查规矩，循环到成功，不强推。公开读用无认证；写及私库用授权临时环境凭据，不落盘。首次公开只读附认证被自动审查拒绝后改无认证成功，未绕过拒绝。
 - 两次执行端中断按根8/17改小文本 API 发表，18:31后已从远端取回。旧未发表847dc85不是成功提交，不覆盖其后结果。当前副本 /tmp/rank2-two-421b40c0-{public,private}。

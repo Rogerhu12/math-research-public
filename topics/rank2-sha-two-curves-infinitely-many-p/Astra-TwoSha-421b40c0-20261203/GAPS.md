@@ -238,3 +238,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R40：原端点已变成唯一全盘解析反差分的常数
 
 [R40](results/R40-unique-whole-disk-angular-antiderivative-and-original-slope.md) 已证明完整 marked 角平均在每个闭盘的 log 极精确抵消，唯一 W_γ 满足 δ_γ W_γ=logγ·Fθ⁰、W_γ(0)=−I*，并保留实际源共轭的 moving Hecke 迹。对全盘零 Hecke 迹空间 H，δ 为单射，cokernel 恰 ev₀；所有有限阶商为同一 Jordan 块。于是 I*=0 等价 δ²Z=(logγ)²Fθ⁰ 的全盘解析可解性。这个具体可解性与原 usual 无限相容，尚未证明其在无穷 p 不可能。有限维固定代数 germ 空间不能容纳 W；绝对 Čech 类还受真实 smooth coboundary 歧义。下一条全球研究是固定 α 而非随 p 的 γ：其固定特征零差分解具有真正 p-adic 整条 Hecke 迹约束，但各 p 商点均离开原 formal center，不能未经比较把该迹当一个 Qbar[[t]] 算子。
+
+
+## R40 形式平方：已付全部阶的原接口
+
+[补充](results/R40-supplement-full-formal-square-of-the-original-angular-antiderivatives.md) 不只给 I*² 的二次项：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)² 完整成立。证明把任何全盘 analytic G 的 Laurent 原函数限制在第一环带稍大的盘，得到 uniformly bounded 的余项；每次 δ 除法再用同一估计。故 ord A≥2r 恰等 Fθ⁰∈δʳH。形式平方已是同一原 Rubin 元，缺口是从真实全局输入排除第二阶解析可解，而非还缺插值同一性。
