@@ -73,6 +73,8 @@ RECEIPTS = (
      ("free_H060_full90_L4_actual_received", "free_H010_actual_F1p875_phase_axis_received", "free_fold_a60_48ring_K33_received", "free_fold_a90_64ring_K65_received", "free_H060_actual_L2_middle_phase_received", "free_H060_L2_zero_arc_reuse", "H080_compliant_free_original_header_received", "H040_fixed_sync_original_return_observed", "batch40_actual_parent_followups", "rules_1335_executor_1350",)),
     ("extension_progress47_actual_fold_sides_and_L2_tails_4f20805d.json", "0f7a1d26bfc2b7ea856c1c4a1924004ab0ae86cdcda93ff1672bce4a94c829a8",
      ("batch40_started_and_phase_interface_failure", "batch41_same_K65_actual_sides", "batch41_real_L2_fixed_tail_points", "existing_H060_full_amplitude_descent_necessary_condition",)),
+    ("extension_progress48_actual_M_and_thickness_4f20805d.json", "ff68d502aeaa006b5eb37069b3d56d2265ded44dcb82216b061b879290097ed9",
+     ("batch42_actual_followups", "hand_actual_30_M12_and_return_K24", "H060_two_actual_low_L3_returned", "other_thickness_actual_L2_source_anchors", "fold30_45_K33_actual_received", "h080_free_native_loops_actual_received", "rules_1435_executor_1455",)),
 )
 
 

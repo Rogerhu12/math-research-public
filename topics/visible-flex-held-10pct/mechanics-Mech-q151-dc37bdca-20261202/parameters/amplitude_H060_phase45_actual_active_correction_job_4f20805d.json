@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "H060-L2-actual-stalled-phase45-active-section",
+      "script": "amplitude_H060_phase45_actual_active_correction_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_phase45_actual_active_correction_4f20805d.json",
+        "--plan-sha",
+        "0757c8dbb2f945aa3c1e5cb908ca9abdf8d31fe2655f28928723d985fbf00321",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "70"
+      ]
+    }
+  ]
+}
