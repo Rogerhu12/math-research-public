@@ -289,3 +289,6 @@
 ## 具有宽法管和真实球图接头的浅正极盘
 
 [新的参数充分定理](results/R938-shallow-positive-polar-disks-with-two-normal-balls-and-a-registered-spherical-attachment.md)在A₀=√coth(τ/2)acos(−V)<π/2时，给唯一浅Smyth盘的全两侧切球、完整有向法管，以及整个水平星形高度图、每个纬圈的正方位导和球图入向横截。真有理参数V=−19/20、τ=7/50下，整个闭盘×[-.84P,.84P]材料法映射满秩单射，盘自身D≤40P/19。该盘可为球环桥提供已证接盘侧，不需要靠离散圆圈猜全盘嵌入；与真肩连接及整体Gram/异像未因此完成。
+
+
+[同真 J12 肩与完整浅正盘的两张真实闭嵌入球](results/a-genuine-embedded-sphere-joining-the-full-J12-shoulder-to-a-shallow-positive-polar-disk.md)：有理V=−19/20、τ=7/50，P=2/3与.37分别放于极高1.25与1.41；真肩的正径投影与浅盘真星图在球面方向上严格分离，开球内的真实端二jet桥给完整C²嵌入S²、D<2.94和旧真腰全O3材料位移>.93>.3D。保留片均支撑>.30且κ<10/3，桥曲率/整g/δE尚欠；不把原像重标记当图像变化。
