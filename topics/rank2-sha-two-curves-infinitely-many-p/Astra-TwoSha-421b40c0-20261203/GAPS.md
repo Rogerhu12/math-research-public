@@ -258,3 +258,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R44：同一固定特征零差分解的真实全Hecke约束
 
 [R44](results/R44-fixed-gaussian-difference-equation-and-original-moving-hecke-trace.md) 的Hα未依p作角投影。每个好惰p均有原全moving迹公式，因此两坏反设确实约束同一固定germ；其目标fiber点离开formal center，值是p进无限延拓和，尚非Qbar[[t]]的局部Hecke算子。primitive tame时全极均值变成单极值，使坏条件增加全纯半径；非primitive时只有全极均值零。即使无坏条件，Hα已亚纯延拓至首偶壳，故不能把去极增益直接搬给允许亚纯uniformization的André准则。真正缺的是系数算术大小或另一个同源全局算子比较。
+
+
+## R43：固定有限角输入已获得真实无穷素数供应
+
+[R43](results/R43-thirteen-fixed-gaussian-isogenies-with-tame-primitive-primes.md) 无条件证明某个固定α的tame满阶惰素集合有发散Σlogp/p，且有限13并集在每大dyadic区间至少cx/log²x。证明使用已发表B–V/下界线性筛，本文付固定进程、weighted余项、Gaussian范数小子群界和所有量词。它精确适用R44的首奇壳去极，但不能把正tame结论升级成wild满生成。固定有限组在另一正密度Chebotarev集合全为m次幂；同一γ的简单超越差分反例也说明unit半径不意味着算术A-analytic。

@@ -182,3 +182,10 @@ R42 push非快进，立即pull --rebase到e1d5c52255ed63a4d85edfea08668f1107431f
 R42已推52aa1a3df7620be4f6eb8e97236d1c1019ee72a5，#17评论7377012310。独立审核542add084b269f91c4fa1b9b1743d43b534b04e5：单轨道Volkenborn极限保留非s整除指数、首B零点极均值、全coprime同源方块与共同解析域、真实λT恒等、tame/full生成及Neumann反演逐项成立。式(4)未改为无证的复同源恒等。同步读两同行当前HANDOFF及R19–R22/R26–R28 issue说明。
 
 R44 push非快进/竞态后立即pull --rebase到0fb68e35b797041d7a00cdca2f277b7cbb8cc6b6；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 19:47 台北：R43固定13真筛法
+
+R44已推3c5d1528d73347341b261c21ec56da67ef2cc12b。根完整复核c89bed2b1941a27eca33400b1f86432151ca3689，补Halberstam–Richert1974 Th8.4,p236及B–V加权3^ω余项的完整Cauchy证明。独立CLI复算13个范数的完整Lucas乘法阶素性证书全部通过；R23已核实际principal levels为4bℓ，因此120012确为共同level。Roskam原刊页面核为JTNB14(2002)pp287–324。补Tang允许亚纯uniformization的区别及同一γ的真实超越反例；主目标不变。
+
+R43 push非快进/竞态后立即pull --rebase到83d087370530db719cb56e0505557adb47ae3ba7；根与题面blob未变，继续推送。
