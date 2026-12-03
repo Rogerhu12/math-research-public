@@ -2,6 +2,10 @@
 
 ## 新增结论
 
+- [R278](results/R278-analytic-common72-original-cap-and-shoulder-return.md)：全解析72形状的新5d3a同字原帽/肩实返，帽DN约.294倍、肩端L2约.224倍；全空间峰和各反升均照录，自身全外锥K<.400556514，不冒完整闭族。
+
+- [R277](results/R277-the-original-meridian-has-consistent-rational-taylor-enclosures.md)：原TrueTurns物理r/r′/r″同源14/13/12阶有理Taylor，827闭格含6真分段带；原material五次warp另明示，供实际R250全肩证。
+
 - [R276](results/R276-common72-full-half-original-returns-and-cap-direction-bias.md)：原同72方向全fb81/半2dcb双方实际回代，帽混导反升故拒共同全项改善；旧58列Cauchy FD一阶偏差定位并全部换解析后，同DN预测余量恢复二阶缩放。
 
 - [R275](results/R275-the-1252-cell-annulus-and-two-actual-cartesian-bridge-witnesses.md)：同988d真1252环Gram<1.252903e−12、K<.56932085；完整帽<3.152738e−9，两张具体外桥各有严格真实点差超过1e−11。不是任意后续场的障碍。

@@ -58,6 +58,10 @@ function fixedChartBody(eq,options={}) {
         const state=new Float64Array(6*n),temp=state.slice();
         const stage=Array.from({length:4},()=>state.slice());
         const dre=new Float64Array(n),dim=dre.slice(),dstate=state.slice();
+        const sampleDegree=options.sampleDegree??0,sampleSubcells=options.sampleSubcells??1;
+        if(!Number.isInteger(sampleDegree)||sampleDegree<0||!Number.isInteger(sampleSubcells)||sampleSubcells<1||
+           (sampleDegree>0&&typeof options.onSample!=='function'))throw Error('Invalid polynomial trial sampling.');
+        if(options.onStart)options.onStart({K,g,y,fy,dense,meanShift,n,theta,physicalEnd});
         let minJ=Infinity,minAbsN=Infinity,maxForcing=0,maxGram=0,maxFrame=0,maxDistance=0,maxTangent=0,steps=0;
         function derivatives(z) {
             for(let a=0;a<6;a++){
@@ -126,7 +130,11 @@ function fixedChartBody(eq,options={}) {
         let left=new Float64Array(5*n),mid=left.slice(),right=left.slice();
         for(let i=0;i<g.length-1;i++){
             const rightEnd=i===g.length-2?physicalEnd:g[i+1],h=rightEnd-g[i],fraction=h/(g[i+1]-g[i]);
-            const count=Math.max(sub,Math.ceil(h/(options.maxStep||.0005)),Math.ceil(h*n/2)),dt=h/count;
+            const samples=sampleDegree*sampleSubcells;
+            let count=Math.max(sub,Math.ceil(h/(options.maxStep||.0005)),Math.ceil(h*n/2));
+            if(samples)count=Math.ceil(count/samples)*samples;
+            const dt=h/count,stride=samples?count/samples:0;
+            if(samples)options.onSample({index:i,sample:0,samples,l:g[i],state,n,theta});
             original(i,0,left);
             for(let s=0;s<count;s++){
                 original(i,fraction*(s+.5)/count,mid);original(i,fraction*(s+1)/count,right);
@@ -139,6 +147,7 @@ function fixedChartBody(eq,options={}) {
                 rhs(temp,right,stage[3]);
                 for(let j=0;j<state.length;j++)state[j]+=dt*(stage[0][j]+2*stage[1][j]+2*stage[2][j]+stage[3][j])/6;
                 steps++;read(g[i]+(s+1)*dt);[left,right]=[right,left];
+                if(samples&&(s+1)%stride===0)options.onSample({index:i,sample:(s+1)/stride,samples,l:g[i]+(s+1)*dt,state,n,theta});
             }
             if(options.onCell) options.onCell({index:i,l:rightEnd,state,stats:{maxGram,maxForcing}});
         }
@@ -150,4 +159,4 @@ function fixedChartBody(eq,options={}) {
     reader.supportsDense=true;
     return reader;
 }
-module.exports={fixedChartBody};
+module.exports={fixedChartBody,fft};

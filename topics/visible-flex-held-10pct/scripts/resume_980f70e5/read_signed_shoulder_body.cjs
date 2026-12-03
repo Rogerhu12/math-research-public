@@ -6,7 +6,7 @@ const core=require('./shared_raw_shoulder.cjs');
 const {freeGeometry}=require('./free_equator_geometry.cjs');
 const {fixedChartBody}=require('./fixed_chart_signed_body.cjs');
 const digest=x=>crypto.createHash('sha256').update(x).digest('hex');
-function run(args){
+function run(args,hooks={}){
  const known=new Set(['field','support','raw','fixed','physical','joint','rays','step','sub','out','terminal-state','field-sha256']);
  const opt={};
  for(let i=0;i<args.length;i+=2){
@@ -46,8 +46,12 @@ function run(args){
  if((saved.field.radial_rule||'hermite-simpson')!==(saved.binding.radial_rule||'hermite-simpson'))throw Error('Field reconstruction differs from its binding');
  const rays=Number(opt.rays||512),step=Number(opt.step||.0005),sub=Number(opt.sub||3);
  if(!(step>0)||!Number.isInteger(sub)||sub<1)throw Error('Invalid readback resolution');
+ const bodyOptions=hooks.bodyOptions||{};
+ for(const key of Object.keys(bodyOptions))if(!['sampleDegree','sampleSubcells','onStart','onSample'].includes(key))
+  throw Error('Unknown optional finite-trial hook: '+key);
+ if(hooks.onValidated)hooks.onValidated({fieldSHA,saved,parameters,inputs,hashes,curve,rays,step,sub});
  let terminal=null;
- const reader=fixedChartBody(support,{hex:core.hex,rays,maxStep:step,physicalEnd,onFinish:opt['terminal-state']?z=>{terminal={rays:z.n,theta:Array.from(z.theta),state:Array.from(z.state)};}:undefined});
+ const reader=fixedChartBody(support,{...bodyOptions,hex:core.hex,rays,maxStep:step,physicalEnd,onFinish:opt['terminal-state']?z=>{terminal={rays:z.n,theta:Array.from(z.theta),state:Array.from(z.state)};}:undefined});
  const numerical=core.audit(saved.field,support,raw,fixed,rays,sub,reader,freeGeometry);
  const report={field_sha256:fieldSHA,curve,inputs:hashes,source_sha256:Object.fromEntries(['shared_raw_shoulder.cjs','free_equator_geometry.cjs','fixed_chart_signed_body.cjs','read_signed_shoulder_body.cjs'].map(name=>[name,digest(fs.readFileSync(path.join(__dirname,name)))])),radial_rule:saved.field.radial_rule||'hermite-simpson',order:saved.field.K,maximum_step:step,minimum_substeps:sub,continuous_certificate:false,closed_surface_complete:false,numerical};
  if(terminal)fs.writeFileSync(opt['terminal-state'],JSON.stringify({field_sha256:fieldSHA,...terminal})+'\n');
