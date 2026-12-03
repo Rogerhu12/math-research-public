@@ -17,7 +17,13 @@ orders=prev.orders
 
 class Labels:
     """Two compact C² potentials in the old (s,theta), with both mirrors."""
-    def __init__(self,T,opt):
+    def __init__(self,T,opt,family):
+        S=family.S
+        old=np.pad(S.split(family.z)[2],((3,3),(0,0)))
+        ids=np.arange(len(old)-1)
+        dc=3*(old[1:]-old[:-1])/((S.right-S.left)*(S.knots[ids+4]-S.knots[ids+1]))[:,None]
+        # Original theta=u+q(s,u); each sine coefficient of q is divided by k.
+        self.old_qs=float(np.max(np.sum(abs(dc)/S.k,axis=1)))+2e-12
         self.lo=opt['support_left'];self.hi=opt['support_right_fraction']*T
         self.nr=opt['label_radial_modes'];self.nt=opt['label_angular_modes']
         self.n=self.nr*self.nt
@@ -64,7 +70,10 @@ class Labels:
         sa,su=bounds[0];bs,bu=bounds[1]
         aa=1+sa[0];bb=1+bu[0]
         low=aa*bb-max(abs(x*y) for x in su for y in bs) if min(aa,bb)>0 else -1.
-        return dict(radial_derivative=aa,angular_derivative=bb,det_lower=float(low),component_bounds=bounds)
+        ray=aa-max(abs(x) for x in su)*self.old_qs
+        return dict(radial_derivative=aa,angular_derivative=bb,det_lower=float(low),component_bounds=bounds,
+                    original_qs_abs_bound=self.old_qs,original_ray_radial_derivative_lower=ray,
+                    acceptance_lower=min(float(low),ray))
 
 
 class FrozenMetric:
@@ -80,7 +89,7 @@ class FrozenMetric:
         h=1+w*(S.T-s-1);dh=dw*(S.T-s-1)-w
         B=S.basis(s,1)
         dA=A*(np.log(S.pole)*dw+B@self.a)
-        dG=G*(np.log(S.pole)*dw+B@self.b+2*dh/h)
+        dG=G*(np.log(S.pole)*dw+B@self.b)+2*np.exp(np.log(S.pole)*w+S.basis(s,0)@self.b)*h*dh
         return A,G,dA,dG
 
 
@@ -166,7 +175,7 @@ def ritz(labels,metric,s,u,W,opt):
             before=value(zc);best=before;choice=0.
             for f in opt['fractions']:
                 c=z.copy();c[j*labels.n:(j+1)*labels.n]+=f*d
-                if labels.global_chart(c)['det_lower']<opt['det_min']:continue
+                if labels.global_chart(c)['acceptance_lower']<opt['det_min']:continue
                 after=value(c[j*labels.n:(j+1)*labels.n])
                 if after<best:best,choice=after,f
             reads.append(dict(component=j,step=it,before=before,after=best,fraction=choice,regularizer=reg))
@@ -388,7 +397,7 @@ def main():
         if rep0['status']!='complete' or len(rep0['families'])!=2:raise ValueError('Incomplete source position')
         family,orig,donors=prev.load_charts(o,cfg)
         T=family.S.T;metric=FrozenMetric(family);cert=rep0['old_and_new_exact_polar_data']
-        old_space=prev.Space(T,old);shape=prev.Space(T,opt);labels=Labels(T,opt)
+        old_space=prev.Space(T,old);shape=prev.Space(T,opt);labels=Labels(T,opt,family)
         zero_c=np.zeros(shape.size);zero_z=np.zeros(2*labels.n)
         if shape.lo!=labels.lo or shape.hi!=labels.hi or abs(shape.hi-family.S.right)>1e-12:
             raise ValueError('New spaces must preserve the actual waist and both cylinder disks')
@@ -438,7 +447,7 @@ def main():
             best=merit(v0,h0)
             for f in opt['fractions']:
                 zz=f*zritz;chart=labels.global_chart(zz)
-                if chart['det_lower']<opt['det_min']:continue
+                if chart['acceptance_lower']<opt['det_min']:continue
                 v=prob.summary(c,zz);ph=prob.level(c,zz,grid)[0];score=merit(v,ph)
                 st['chart_trials'].append(dict(fraction=f,five=v,phase=ph,merit=score))
                 if score<best:best=score;z=zz
@@ -466,7 +475,7 @@ def main():
                 for f in opt['fractions']:
                     cc,zz=c+f*dc,z+f*dz;chart=labels.global_chart(zz)
                     tr=dict(fraction=f,chart=chart);rec['trials'].append(tr)
-                    if chart['det_lower']<opt['det_min']:continue
+                    if chart['acceptance_lower']<opt['det_min']:continue
                     v=prob.summary(cc,zz);tr['five']=v
                     if v['geometry']>0 or v['metric']>g['metric']+opt['metric_trade']:continue
                     h=prob.level(cc,zz,grid)[0];score=merit(v,h)
