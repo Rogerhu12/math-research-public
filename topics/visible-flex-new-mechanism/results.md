@@ -427,3 +427,6 @@
 - [同一真实有限材料的完整二阶导数预算](results/R938-the-continuum-acceleration-budget-for-simultaneous-cubic-and-fifth-descent.md)：以五真实弱核得连续极值的L¹商空间精确公式，C∞紧支精确约束同sup，并给|f|≤BL²/16、|f′|≤BL/2。首次全肩原对偶测量已发；数值求积、真实新曲率与非线性零点不互相替代。
 
 - [有界转弯材料的实际下降及局部几何停点](notes/2026-12-03-the-bounded-turn-direction-stops-before-cubic-closure.md)：完整新伴随方向经有限小步核实，较大步在三阶仍正时违反采样曲率必要条件；保留实际态，未运行二次根与第五障碍，不当完成。
+
+- [全补域的形状目标与一次真实伴随](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)：完整补域J=0与保护带相位的全局等距延拓双向等价；全通量、C²双缝、横向period、形状导和有条件L²→sup均已证明，实际J及厚度未达标。
+- [消去原圆弧区的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)：完整极值前沿充要条件给新.30真负肩，水平凸片给嵌入及自身闭载体D<3.14/材>.946；远帽共同度量与定量reach仍开放。
