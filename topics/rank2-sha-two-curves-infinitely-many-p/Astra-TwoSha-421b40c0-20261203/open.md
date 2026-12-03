@@ -118,3 +118,6 @@ R53已核原κ全部充分大支持指标非零及真实factorial分母。固定
 
 
 R54已付同一固定非零正Gaussian theta线、原点formal germ及实际ordinary unit Mellin比较。当前优先核theta群下全柱质量代数化及与原对数矩的有效误差，保留p依赖Igusa单位；不在torsion处非法令logζ=0，也不以逐层非零替代极限非零。
+
+
+R53残余角色补充已付。优先寻找不要求原残余Galois类型相同的真实全球传递，或转向R54固定theta测度；p>Bn主质量处连projective类型相同都失败。

@@ -275,3 +275,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R54：同一固定正theta截面与原普通导数
 
 [R54完整证明](results/R54-fixed-positive-gaussian-theta-section-and-original-ordinary-derivative.md)。原tame向量可选同degree有限同源和，给固定Gaussian椭圆曲线上的真正正次数theta截面Ψ，规范椭圆formal Taylor系数均在一个数域；活截面非零通过实际局部test及Greenberg证明。原点每个投影向量为零，故R52权导数中的half-det可在该点去掉。RV一般binary lattice测度实现Amice=Ψ(c₀⁻¹log(1+S))的原点formal式，完整普通解析延拓由测度给出；原Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂。原Igusa因子及Gaussian Euler均保留，空间截面非零尚不推出这个Mellin权导数非零。
+
+
+### R53补充：大素分母的真实残余角色
+
+[完整证明](results/R53-supplement-high-prime-cyclotomic-mass-and-residual-cm-types.md)。中心归一η_{d,m}=ψ_d^(2m+1)N^-m保固定det；与任一原曲线的p惯性相同只可m≡0,−1 modM，4倍支持仅第一类。projective额外半M对应随p分歧的二次cyclotomic扭，不由另条固定曲线提供。p>Bn仍保R47全部二次主项，B可任意固定、甚至o(log n)；当B>2主质量指标连projective原残余类型也不同。因此需要残余表示相同的转移不能覆盖这批真实分母，但未排除其他算术传递。

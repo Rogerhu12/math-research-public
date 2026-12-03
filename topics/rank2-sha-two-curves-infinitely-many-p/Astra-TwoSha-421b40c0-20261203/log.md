@@ -257,3 +257,12 @@ R52 API lease被拒；立即重读main、核两规则与自有基线，按新par
 根全审52eeacf902cd43b887e6d9a63a69f0163b54f0fe：重算同degree轨、index-two限制、完整theta平移phase/cocycle、Tate/Néron周期、split局部有理test函数及其X→1非零、所有finite Euler和Igusa规范。读Rodriguez Villegas一般Th4.1 pp9–10全文与Hsieh Prop2.1/3.3/Lem3.4/Prop3.5原刊；没有使用仅五其他曲线的factorization。补明formal/初始盘式与Amice继续不同，torsion不可直接代logζ。20:32 native实际pull尝试返回无可用环境，private API main9f660281f5a4e8293c9899f2994229069d228caa与根blob未变，未记录成成功pull。R53实际9405f3804c122664981778c287709e128b248533，#14评论7378423801。
 
 R54 API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。
+
+
+## 2026-12-03 20:35 台北：R53残余角色补充
+
+根全审8663bfc14312f77a148d2604edb0f8a9e8710e70，独立重算split {m+1,−m}与inert {1−(p−1)m,p+(p−1)m}、projective半M及其全局cyclotomic二次扭；核>Bn筛掉的索引数O(Bn/logn)与每索引O(n)mass。未将必要惯性条件说成全局同构充分条件（除正文单独证明的半M扭式）。R54实际2cc228ae9ca3e1187bbd9c6c9bb487d7a8d6dda4，#17评论7378481711。
+
+R53-residual API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。
+
+R53-residual API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。

@@ -327,3 +327,6 @@ R50完整普通迹已付；它的全p-root正则化不逐项赋值于log极。�
 ## R54：固定正theta线已实现，原权导数非零仍待证
 
 [R54](results/R54-fixed-positive-gaussian-theta-section-and-original-ordinary-derivative.md)将原普通signed导数精确写成同一固定非零正theta截面的单位对数矩，全部原tame test、Igusa和Euler因素已付。正在研究该固定线的真实theta群与全层柱质量。即使逐层质量或有限log和非零，也必须另控极限的精确消失；正线次数、Ψ非零、空间Taylor非零均不直接提供这个控制。
+
+
+R53残余补充进一步表明：对任意固定B>2，p>Bn仍保R47全部二次主质量，但其0<m≤n支持指标与两原曲线的p残余惯性连projective也不匹配。半M例外是随p分歧的cyclotomic二次扭。不能把原central整除借‘同一残余类’直接送到此主质量；这不否定另行证明的非残余传递。
