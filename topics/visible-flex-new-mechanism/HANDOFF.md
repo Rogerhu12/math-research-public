@@ -29,8 +29,8 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 
 原016176宽.15腰同p/T=.3311158363，960到T，1920到.326517后CFL失败；真实cut68 A=.301315411角Gram1.617e−10不属于径积分位置。
 [冻结单F基线](notes/R938-the-actual-continuous-positions-and-budgets-of-both-frozen-wide-potentials.md)47046435046：粗/细全位置Gram2.19e−5/1.65e−5；只首连续短段≤1.11e−7已证。
-[新物理矩](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)47049343096：三定义×两父×两读全完成，fine单Z cut5.2443e−8/全已存圈2.9341684e−7；粗不达1e−6。唯一新fine定义6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3/921728。只是样圈，非连续全域；细旧Arb非有限导致保存后报错，全部12次科学均有归档，禁止重跑。
-[组合Gauss/W,I,J后验](results/R938-a-whole-circle-signed-Gram-estimate-for-the-returned-physical-shape-moment.md)已证。首47053936108在poly/arb除法失败0圈，预算费用照记；仅改乘倒数bc749后 **47055245033/job144076837869运行**。固定fine定义，3072/quarter、12阶径Taylor、152bit、真κ4/6/8尾和双Bernstein，全历史不重置；0PDE/0位置重读。若充分界大不作反证。cap建议全finite守卫，exact将交增量，不取消正在跑的原候选。
+[新物理矩](notes/R938-the-actual-three-physical-time-moment-reconstructions.md)47049343096：三定义×两父×两读全完成；fine单Z样圈cut5.2443e−8/全2.9341684e−7，粗不达标。唯一fine定义6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3/921728；原12读全存，禁止重跑。
+**[连续全宽腰已过1e−6](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)**：47055245033/job144076837869全74间隔/151Taylorcells、全部角×t到.326517005228893，严格Gram≤7.711594597450042e−7，cut68≤2.667713731486599e−7。固定6fd6b36e同一C²浸入，signed W/I/J全历史+3072角/quarter、12阶、152bit，0PDE/0矩拟合/0旧位置重读。summary137260/7d7a6551；art15695288341/22013/40c63493。外480376777940ns含内480203423314ns。只是环带；证明加密不等于实际固定g解误差趋零。
 
 ## 真平口与精确短锥
 
