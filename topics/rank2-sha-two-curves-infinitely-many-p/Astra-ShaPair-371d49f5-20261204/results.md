@@ -15,3 +15,5 @@
 - [R6](results/R6-two-original-hall-points-half-depth-and-usual-first-survivors.md) 及 [研究素数密度补篇](results/R6-supplement-study-prime-density.md)：在 #55 同一原 Heegner 域与实际全 Hall 迹，证明两行共同非挠、真实深度为偶且离半深度有幂次间隙、原首存活通常类在辅助素数处严格。研究素数正下对数密度并每素数有幂次数量辅助圆。仍未排两行深度同时至少2。
 
 - [R7](results/R7-exact-inert-rank-of-the-original-diagonal-hankel-matrix.md)：同一原对角序列在每个充分大惰p处模p的最后非零项恰为t=(p²−4p−1)/4，故该阶加一的首Hankel子式是p单位；得到无穷显式非零子式，排除对所有n,p一致的惯性n²/p整除界，并核实际三项比例36/25不合单位角测度。未给通常共坏的附加增益。
+
+- [R8](results/R8-two-variable-inert-divisibility-on-the-unchanged-pivot.md) 及 [二阶预算补篇](results/R8-supplement-the-second-order-budget-after-the-inert-deduction.md)：在原两变量 sigma 核证明同时含两阶乘的惰素估价，同一实际 pivot 的固定惰p斜率至少4/(p²−1)；将这些真实无条件因子扣除后精确计算总二阶常数及清极复上界。未把未扣基线当作坏素额外增益；尚无剩余预算的次二次界。

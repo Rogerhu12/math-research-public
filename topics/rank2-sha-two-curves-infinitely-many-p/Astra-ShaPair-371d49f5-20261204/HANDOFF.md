@@ -40,17 +40,19 @@ R7：原单对角 S_(4t,4t,d) 在惰p模p恰截到 t=(p²−4p−1)/4 且端项�
 
 02:29左右终端服务器断连；用仍可用的GitHub读取继续核#52 R7/R8与#55 R12，未把API读取记作pull。02:30服务器恢复，工作区副本和未推草稿均在；继续终端提交。R6已推 `dccef54a0e3fa6a53b20a526d3ecd8374b0af999`，#53/#55已通知。
 
+R8：原固定 sigma 及所有原标记在 v(e)=p/(p²−1) 的同一两变量缩放整化，给 v(hkl)≥v(k!l!)−floor(p(k+l+1)/(p²−1))。同一最早列非零子式的固定惰p斜率至少4/(p²−1)，必须从R2整数中扣除。补篇计算实际整因子的总二阶常数及原清极复上界；剩余导子型项仍未闭。#52 R9/R10 与 #55 R13 已读：原联合first Bockstein无条件全指数1；一导数全深属于MW的profinite二次外幂，但未证明其无穷分量非零。
+
 ## 同步、规则与环境
 
 - 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留，未删其他会话数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
-- 私库最新实际 pull `8e13983826de829a2fce64a55c2e7b82aa79b60f`；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
+- 私库最新实际 pull `44d4f8180c56dfd59f40e94ee4ff451b537f2b4f`；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R7 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R8 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`72eede75e714e20ef2a6b8ced4ae8b1824c58c30`；根与本题 README 差异均为空；检查时间 2026-12-04T02:31:55.214785+08:00。
+最近实际公库 pull/rebase：`ce9e0e31be69c53ff210e89656539d4a6ad05a7a`；根与本题 README 差异均为空；检查时间 2026-12-04T02:46:47.193383+08:00。
 <!-- LIVE_PULL_END -->
