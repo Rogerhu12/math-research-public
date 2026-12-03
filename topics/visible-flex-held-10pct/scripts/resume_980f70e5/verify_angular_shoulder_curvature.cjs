@@ -13,7 +13,15 @@ const q=(n,d=1)=>new Q(n,d),zero=q(0),one=q(1),poly=x=>p.rational(x.n,x.d),S=p.S
 const plus=(a,b)=>a.map((v,j)=>v.add(b[j])),scale=(v,a)=>v.map(x=>x.mul(a));
 const dot=(a,b)=>a.reduce((s,x,j)=>s.add(x.mul(b[j])),zero);
 const abs=x=>x.n<0n?x.neg():x;
-let checks=0;
+let checks=0,spectralChecks=0;
+function exactPSD(U,a,b,c){
+ const u=new Q(U,S);
+ for(const sign of [one,one.neg()]){
+  const d1=u.sub(a.mul(sign)),d2=u.sub(c.mul(sign));
+  if(d1.cmp(zero)<0||d2.cmp(zero)<0||d1.mul(d2).sub(b.mul(b)).cmp(zero)<0)throw Error('Exact signed spectral PSD check failed');
+ }
+ spectralChecks++;
+}
 function upper(a,b){if(new Q(a,S).cmp(b)<0)throw Error('Curvature upper bound failed');checks++;}
 function lower(a,b){if(new Q(a,S).cmp(b)>0)throw Error('Transverse lower bound failed');checks++;}
 function run(){
@@ -34,7 +42,7 @@ function run(){
   const k12=su.sub(actualP.mul(ss)).div(h),k22=uu.sub(q(2).mul(actualP).mul(su)).add(actualP.mul(actualP).mul(ss)).div(h.mul(h));
   const constants=g.originalConstants({r:poly(r),rpp:poly(rpp),M:poly(M),N:poly(N),Mx:p.integer(0),Nx:p.integer(0),J:poly(J),Jx:p.integer(0),ee:0n,ev:0n,frequency:0});
   const result=g.curvatureUpper({r:poly(r),rp:poly(rp),M:poly(M),N:poly(N),e:e.map(poly),v:v.map(poly),vx:vx.map(poly),A,B,Bu,constants});
-  upper(result.k11,abs(ss));upper(result.k12,abs(k12));upper(result.k22,abs(k22));lower(result.hmin,h);
+  upper(result.k11,abs(ss));upper(result.k12,abs(k12));upper(result.k22,abs(k22));lower(result.hmin,h);exactPSD(result.principal_curvature_upper,ss,k12,k22);
  }
  const unit={r:p.integer(1),rpp:p.integer(-1),M:p.integer(0),N:p.integer(-1),Mx:p.integer(0),Nx:p.integer(0),J:p.integer(1),Jx:p.integer(0),ee:0n,ev:0n,frequency:0};
  const constants=g.originalConstants(unit),result=g.curvatureUpper({...unit,rp:p.integer(0),e:[0,0,0].map(p.integer),v:[0,0,0].map(p.integer),vx:[0,0,0].map(p.integer),A:0n,B:0n,Bu:0n,constants});
@@ -52,7 +60,15 @@ function run(){
   nonconstant.push({boxes,negative_N_upper:-Number(constants.nmin)/Number(S),J_lower:Number(constants.jmin)/Number(S),principal_curvature_exactly_five:true,physical_derivative_covers_exact_value_two:true});
  }
 
- const report={exact_upper_and_lower_checks:checks,unit_sphere_bound_exactly_one:true,nonconstant,actual_original_shoulder_certificate:false};
+ const rationalBound=x=>p.ceil(p.abs(x.n)*S,x.d);
+ const matrices=[[zero,zero,zero],[q(1,3),zero,q(-5,7)],[zero,q(7,11),zero]];
+ for(let i=1;i<=1024;i++)matrices.push([q(i%2?-i:i,17+i%13),q((i*37)%509-254,23+i%11),q(i%3?i+7:-i-7,29+i%17)]);
+ for(const [a,b,c] of matrices){
+  const A=rationalBound(a),B=rationalBound(b),C=rationalBound(c),U=g.symmetricSpectralUpper(A,B,C);
+  exactPSD(U,a,b,c);
+  if(U>(A>C?A:C)+B)throw Error('Spectral bound exceeded the former row bound');
+ }
+ const report={exact_upper_and_lower_checks:checks,exact_two_sided_spectral_PSD_checks:spectralChecks,unit_sphere_bound_exactly_one:true,nonconstant,actual_original_shoulder_certificate:false};
  process.stdout.write(JSON.stringify(report)+'\n');return report;
 }
 if(require.main===module)run();
