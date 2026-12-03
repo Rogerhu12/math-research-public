@@ -404,3 +404,5 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 - **已证明，R67原Miller第二读数的首个除p位**：[原analytic unit修正含p³，K*/p² modp精确等于−x* j_M/p及x*²[Z^(2M)]J](results/R67-supplement-first-divided-digit-on-the-elliptic-miller-divisor.md)。
 
 - **已证明，R67共同800曲线上的原四阶接触**：[以纯整数区间证书证明L685(3)、L1095(3)正，原两numerator maps共享A且均恰四阶接触](results/R67-supplement-fourth-contact-on-the-common-conductor-800-curve.md)。
+
+- **已证明，R68固定有理权及Euler坐标**：[两固定秩零参考给有理t_n、b_n，逐h恢复原Igusa周期及π逆，保留七项/q²整精度](results/R68-supplement-fixed-rational-weight-and-euler-coordinates.md)。

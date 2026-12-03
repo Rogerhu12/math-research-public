@@ -60,7 +60,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 - 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：281a09e32bd133ae930fec7258b6e5a67c8a0993；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 20:11–20:49及23:18起执行端中断，按根8/17用API逐篇发表小文本；保留最新main父节点、拒绝非快进，不冒称pull。最新API读取main：ca73ecf9ed6b6980a441d049e0a88474c5eb1275。恢复后取回并实际pull。
+- 20:11–20:49及23:18起执行端中断，按根8/17用API逐篇发表小文本；保留最新main父节点、拒绝非快进，不冒称pull。最新API读取main：b2e066f456f5d3e6ec3fc2de9569ad1bb490888b。恢复后取回并实际pull。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
 
