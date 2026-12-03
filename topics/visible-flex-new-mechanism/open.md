@@ -220,3 +220,6 @@ bounded-turn首方向官返46996977084/job143878924615、summaryc1515f461d75d8f8
 
 
 [整个真实半长肩的首次焦距法管](results/R938-the-full-half-length-true-shoulder-has-a-signed-tube-to-its-first-focal-distance.md)73ea2deccfb6efca19fdf4df23e9cd6405d8aec1已root/cap全核：同c=.07/.30floor实际输入，t≤.5两真肩+腰全|d|<.32法管全点/全signed d单射、真局部焦点在−.32；自身D<2.97。将同旧p只为证明虚延到.65以覆盖公共高度，水平偏距曲率正与定高/外法角support对d导数≥1给所有层严格嵌套。这不借给实际mixed桥及未来正帽。下一闭球整体判据拟用完整点态横曲率条件覆盖跨块法弦。
+
+
+[一个固定C²图修两真缝与整个相位](results/one-clamped-harmonic-cylinder-chart-repairs-both-true-rims-for-every-material-phase.md)4bf22已root全文核：在真正包括双肩的补域令Ω=sup_t osc_leaf logQ，d0=(5+2A)(exp(Ω/2)−1)。d0<1时一个固定共轭图给所有相位log-Gram≤Ω+2log((1+d0)/(1−d0))+σ。完整真材料边界导kI、角修与窄strip匹全部2jet、两边各角常数、Dy不跨缝、Q模连续只在补域内均明确。五标只用既有plateau覆盖的规定相位区间；周期全h指未标作用。真实尚未证明Ω小/全reach，不能用部分外域或PL候选冒门。另有C²α真嵌入紧序列/J→0的同一极限g充分条件，尚无该序列。
