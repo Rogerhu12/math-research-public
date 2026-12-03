@@ -5,7 +5,7 @@
 
 ## 当前直接存在路线
 
-[R347](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md) 已把原宏幅候选的真实正侧连到整负周期腰；R349给非平真腰实际径向metric下降，R352给同一根/整腰的正角解析带宽；仍须付真可达控制或受控C2收敛及几何移交。[R351](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md) 则已在独立固定小非零q对象消尽整个奇接缝，得到真闭C2精确共同metric族、固定H、全时reach≥.143且D<4.7、含反射δE>0；对这个对象只剩有效held≥.05D。正在把全函数控制用于宏幅构造。各路线对象不可混用；旧条件/成功/未付接口完整保留，当前范围见HANDOFF/GAPS。
+[R347](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md) 已把原宏幅候选的真实正侧连到整负周期腰；R349给非平真腰实际径向metric下降，R352给同一根/整腰的正角解析带宽；仍须付真可达控制或受控C2收敛及几何移交。[R351](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md) 则已在独立固定小非零q对象消尽整个奇接缝，得到真闭C2精确共同metric族、固定H、全时reach≥.143且D<4.7、含反射δE>0；对这个对象只剩有效held≥.05D。R353已给原宏体严格正cut的真正帽局部图，仍须与平腰左体整迹相配。各路线对象不可混用；旧条件/成功/未付接口完整保留，当前范围见HANDOFF/GAPS。
 
 ## 1. 总验收与同一个对象
 

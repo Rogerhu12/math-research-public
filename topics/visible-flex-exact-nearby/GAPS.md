@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–352。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–353。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -40,3 +40,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 对这一新对象，**全函数闭腰、完整闭嵌入、精确共同metric、固定握区、厚度和严格非同余已不再是缺口**；只剩在同一对象取得有效宏幅，或把全接合方法用到已有宏幅对象。旧R346/R348/R350段记录各自单篇结果当时的范围；它们的闭合任务现由R351完成。原flat17/R347及bf5e另支的义务仍按上文各自保留，不能把R351的小参数与其宏幅混成一个解。
 
 [R352](results/R352-angular-analyticity-of-the-genuine-turning-trace-and-whole-periodic-waist.md) 已给同一原R347零偏移真解在变号圆和整周期腰的正角解析带宽；真实角钟、全部频率与独立零模均保留，不能再把该对象仅有有限角正则性列为缺口。尚无带宽数值下界，故不能直接消费会损失固定指数带宽的矩逆；全奇腰的可达控制、累计metric代价与最终宏幅几何仍须证明。
+
+[R353](results/R353-complete-outer-cap-chart-at-every-actual-strict-positive-cut.md) 已在原R276真实宽域正帽的每个严格正cut取得完整局部Cauchy图，包括原split远端、独立Robin/mean和两metric选择；定高图光滑，选定有限正体与height图局部Lipschitz。远端Z稠密仅用于预消远反馈，不能声称内端任意双迹可调。与R150已有平腰/精确rotation真左体的完整两迹交点仍未取得；左侧正cut的真正函数空间、完整周期行和全非线性接合是当前问题。
