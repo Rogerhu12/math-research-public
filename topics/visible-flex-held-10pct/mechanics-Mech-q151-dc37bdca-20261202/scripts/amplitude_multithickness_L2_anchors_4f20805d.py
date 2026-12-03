@@ -10,7 +10,7 @@ from types import SimpleNamespace
 
 import numpy as np
 
-import amplitude_H060_L2_path_corrector_4f20805d as corrector
+import amplitude_multithickness_source_corrector_4f20805d as corrector
 import amplitude_H060_signed_L2_path_segments_4f20805d as paths
 import amplitude_multithickness_source_geometry_4f20805d as geo
 import amplitude_multithickness_registered_sweeps_4f20805d as sweeps
@@ -33,7 +33,7 @@ def resume(a,contract,tmp):
     outputs=mf['outputs']
     names={n for n in outputs if n=='source.json' or n.endswith('/cursor.json') or
            n.endswith('/first_block_validation.json') or n.endswith('/progress.json') or
-           n.endswith('/point_result.json')}
+           n.endswith('/point_result.json') or (n.startswith('reference_matrices/') and n.endswith('/index.json'))}
     require('source.json' in names,'No signed thickness parent inputs in archive')
     base,proof=spectrum.fetch_members(a,a.resume,sorted(names),tmp)
     require(json.loads((base/'source.json').read_bytes())['contract']==contract,'Different thickness continuation')
@@ -44,6 +44,11 @@ def resume(a,contract,tmp):
             more.add(str(Path(n).parent/doc['file']))
         if n.endswith('/progress.json'):
             more.add(doc['field']['member'])
+            more.add(doc['sample_witness']['file'])
+        if n.startswith('reference_matrices/') and n.endswith('/index.json'):
+            for entry in doc['matrices'].values():
+                for shard in entry['upper_parts']:
+                    more.add(str(Path(n).parent/shard['file']))
     if more:
         base,_=spectrum.fetch_members(a,a.resume,sorted(more),tmp)
     for n in names|more:
@@ -55,24 +60,19 @@ def resume(a,contract,tmp):
 
 
 def metrics(a,model,q,hs,sig):
-    # Numeric references remain outside Git. The restart reuses an existing
-    # matching local cache; the original nonlinear equilibria never repeat.
-    cache=a.grid_dir/(sig+'-two-hessians.npz')
-    if cache.is_file():
-        with np.load(cache,allow_pickle=False) as z:
-            audit=json.loads(str(z['audit']))
-            gm,gb=z['membrane'],z['bending']
-        require(audit['contract']==sig and gm.shape==gb.shape==(model.size,model.size) and
-                [radial.digest(gm),radial.digest(gb)]==audit['component_sha256'],
-                'Wrong saved separated material metric')
-        return gm,gb,audit
+    saved=sweeps.take_metric(a.out,sig,model.size)
+    if saved:
+        matrices,audit=saved
+        if len(hs)==1:
+            return matrices['direct'],None,audit
+        return matrices['membrane'],matrices['bending'],audit
     if len(hs)==1:
-        h=hs[0]
-        # One actual target material needs only one complete source natural matrix.
         H,audit=local.natural_reference(q,model,a.grid_dir,sig)
-        return H,None,dict(contract=sig,one_direct_thickness_mm=h,**audit)
+        audit=dict(contract=sig,one_direct_thickness_mm=hs[0],**audit)
+        sweeps.retain_metric(a.out,sig,{'direct':H},audit)
+        return H,None,audit
     gm,gb,audit=geo.natural_components(a,model,q,hs,sig)
-    sweeps.write_npz(cache,membrane=gm,bending=gb,audit=json.dumps(audit))
+    sweeps.retain_metric(a.out,sig,{'membrane':gm,'bending':gb},audit)
     return gm,gb,audit
 
 
@@ -117,19 +117,33 @@ def work(a,p,tmp):
             y,transfer=nested.transfer(native,prototype,x,row)
             points[name]=dict(x=y,h=h,row=row,source=source,transfer=transfer,
                 original_replay=reproduction,case=case['case_label'],control=label)
-    modules=(geo,sweeps,sweeps.bank,sweeps.registration,corrector,paths,local,local.mer,local.deeper,radial,nested)
+    modules=(geo,sweeps,sweeps.bank,sweeps.registration,corrector,corrector.base,paths,local,local.mer,local.deeper,radial,nested)
     operators={Path(v.__file__).name:radial.sha(Path(v.__file__)) for v in modules}
+    structure={k:basis[k] for k in ('original_globally_free_radial_K','retained_meridian_columns',
+        'new_meridian_columns','retained_local_splines','inserted_shoulder_knot_indices','appended_complement_indices')}
+    structure['parent_coefficient_indices']=prototype.parent_indices.tolist()
+    rule_structure=[dict(order=r.meta['order'],nt=r.meta['nt'],cap_panels=r.meta['cap_panels'],
+        original_knots=r.meta['original_shoulder_knots_sha256'],
+        edges={k:v['edges_sha256'] for k,v in r.meta['axes'].items()}) for r in rules]
+    numeric_layout=sweeps.bank.layout(prototype)
+    numeric=[nested.signature(dict(layout=numeric_layout,physical_rule=r.meta,structure=structure)) for r in rules]
     contract=nested.signature(dict(entry=radial.sha(Path(__file__)),plan=a.plan_sha,operators=operators,
-        material_scale=old.scale,baselayout=basis,rules=[r.meta for r in rules],
+        material_scale=old.scale,baselayout=structure,rules=rule_structure,
         states={n:v['source'] for n,v in points.items()}))
     resume(a,contract,tmp)
     radial.save(a.out/'source.json',dict(contract=contract,plan_sha256=a.plan_sha,operators=operators,
         basis=basis,scale=old.scale,material_ring_q=old.grid.q[old.rings].tolist(),
+        numerical_axes=numeric,physical_rule_structure=rule_structure,
         original={n:dict(source=v['source'],replay=v['original_replay'],transfer=v['transfer']) for n,v in points.items()}))
     shared=radial.SplitQuadrature(prototype,rules[0],not a.stream)
-    cm,cb,metric=metrics(a,prototype,shared,hs,contract)
+    metric_sig=nested.signature(dict(numeric_layout=numeric[0],operators=operators,
+        material_components=['direct',hs[0]] if len(hs)==1 else ['membrane','bending']))
+    cm,cb,metric=metrics(a,prototype,shared,hs,metric_sig)
     radial.save(a.out/'natural_metric.json',metric)
-    initial=sweeps.raw_read(a.out/'G3_originals',contract+':G3_originals',shared,points,a.deadline)
+    initial_sig=nested.signature(dict(physics=contract,axes=numeric[0],
+        raw_fields={n:radial.digest(v['x']) for n,v in points.items()}))
+    initial=sweeps.raw_read(a.out/'G3_originals'/initial_sig,initial_sig,shared,points,a.deadline)
+    a.current_G3_layout=numeric[0]
     evaluated={}
     for h in hs:
         model,solver,retained=make_solvers(prototype,h,cm,cb)
@@ -148,6 +162,7 @@ def work(a,p,tmp):
                                        embedded=radial.digest(item['x']),start=radial.digest(y),row=row))
             before,initial_valid=row_status(model,retained,solver,item,item['x'],initial[name])
             rec=dict(contract=cs,original=item['source'],actual_previous_parent=origin,history=[],
+                     G3_numeric_layout=numeric[0],
                      initial_G3=before,initial_source_stationarity=initial_valid)
             z,rec=corrector.correct(a,folder,rec,y,row,solver,retained,q,native,initial[name])
             if 'B_registered_rms_mm' not in rec['G3']:
@@ -167,52 +182,77 @@ def work(a,p,tmp):
     del shared
     gc.collect()
     sq=radial.SplitQuadrature(prototype,rules[1],False)
-    fine_sig=nested.signature(dict(contract=contract,rule='G5',fields={n:radial.digest(v['x']) for n,v in evaluated.items()}))
-    final=sweeps.raw_read(a.out/'G5_fields',fine_sig,sq,evaluated,a.deadline)
+    existing={}
+    pending={}
+    for name,v in evaluated.items():
+        path=a.out/'points'/name/'point_result.json'
+        if path.is_file():
+            previous=json.loads(path.read_bytes())
+            require(previous['contract']==contract and previous['node_contract']==v['rec']['contract'],
+                    'Different signed current material checkpoint')
+            if (previous['field']==v['rec']['field'] and previous['G5_numeric_layout']==numeric[1]
+                    and previous['G3']==v['rec']['G3']):
+                existing[name]=previous
+                continue
+        pending[name]=v
+    fine_sig=nested.signature(dict(contract=contract,source_G5=numeric[1],
+        fields={n:radial.digest(v['x']) for n,v in pending.items()}))
+    final=sweeps.raw_read(a.out/'G5_fields'/fine_sig,fine_sig,sq,pending,a.deadline) if pending else {}
     small={}
+    documents={}
     current=None
-    # Only one pair of material-normalized tangent bases is resident at a time.
     for name,v in sorted(evaluated.items(),key=lambda item:item[1]['h']):
-        if v['h']!=current:
-            if current is not None:
-                del model,solver,retained
-                gc.collect()
-            current=v['h']
-            model,solver,retained=make_solvers(prototype,current,cm,cb)
-        hi,valid=row_status(model,retained,solver,v,v['x'],final[name])
         rec=v['rec']
-        lo=rec['G3']
-        diff=paths.separate(lo,hi,v['row'])
-        den=abs(hi['B_registered_rms_mm'])
-        delta=abs(hi['B_registered_rms_mm']-lo['B_registered_rms_mm'])
-        result=dict(schema='q151-multithickness-L2-source-anchor-v1',contract=contract,node_contract=rec['contract'],
-            label=name,h_mm=v['h'],size=p['cases'][0]['size'],scale=model.scale,C0_mm=model.natural_C,
-            n_coeff=model.size,material_ring_q=model.grid.q[model.rings].tolist(),control=v['row'],
-            actual_original=rec['original'],actual_previous_parent=rec['actual_previous_parent'],field=rec['field'],
-            accepted_correction_steps=sum('accepted_step' in e for e in rec['history']),
-            initial_G3=rec['initial_G3'],G3=lo,G5=hi,
-            source_stationarity_both=bool(rec['G3_valid'] and valid),quadrature=diff,
-            registered_B_G3_G5=dict(absolute_mm=delta,relative_to_fine=delta/den if den else None),
-            adjacent_displacement_space_verified=False,constrained_spectrum_checked=False)
         dest=a.out/'points'/name/'point_result.json'
-        radial.save(dest,result)
+        if name in existing:
+            result=existing[name]
+        else:
+            if v['h']!=current:
+                if current is not None:
+                    del model,solver,retained
+                    gc.collect()
+                current=v['h']
+                model,solver,retained=make_solvers(prototype,current,cm,cb)
+            hi,valid=row_status(model,retained,solver,v,v['x'],final[name])
+            lo=rec['G3']
+            diff=paths.separate(lo,hi,v['row'])
+            den=abs(hi['B_registered_rms_mm'])
+            delta=abs(hi['B_registered_rms_mm']-lo['B_registered_rms_mm'])
+            result=dict(schema='q151-multithickness-L2-source-anchor-v1',contract=contract,node_contract=rec['contract'],
+                label=name,h_mm=v['h'],size=p['cases'][0]['size'],scale=model.scale,C0_mm=model.natural_C,
+                n_coeff=model.size,material_ring_q=model.grid.q[model.rings].tolist(),control=v['row'],
+                actual_original=rec['original'],actual_previous_parent=rec['actual_previous_parent'],field=rec['field'],
+                G3_status=rec['status'],G3_numeric_layout=rec['G3_numeric_layout'],G5_numeric_layout=numeric[1],
+                accepted_correction_steps=sum('accepted_step' in e for e in rec['history']),
+                initial_G3=rec['initial_G3'],G3=lo,G5=hi,
+                source_stationarity_both=bool(rec['G3_valid'] and valid),quadrature=diff,
+                registered_B_G3_G5=dict(absolute_mm=delta,relative_to_fine=delta/den if den else None),
+                adjacent_displacement_space_verified=False,constrained_spectrum_checked=False)
+            radial.save(dest,result)
+        diff=result['quadrature']
+        documents[name]=result
         small[name]=dict(result=str(dest.relative_to(a.out)),sha256=radial.sha(dest),field=rec['field'],
+            G3_status=result['G3_status'],same_field_G5_reused=name in existing,
             source_stationarity_both=result['source_stationarity_both'],
+            G3_G5_each_physical_face_2pct=diff['each_physical_face_2pct'],
             G3_G5_energy_and_force_2pct=diff['energy_force_amplitude_2pct'],
-            G3_G5_membrane_and_surface_peaks_2pct=diff['membrane_and_cross_surface_peak_2pct'])
+            G3_G5_membrane_and_cross_surface_peak_2pct=diff['membrane_and_cross_surface_peak_2pct'])
     pairs={}
     for c in p['cases']:
         prefix=c['case_label']
         names=[prefix+'-'+k for k in ('zero90','well30')]
         pair={}
         for rule in ('G3','G5'):
-            U=[(evaluated[n]['rec']['G3'] if rule=='G3' else final[n]['observables'])['total_J'] for n in names]
+            U=[documents[n][rule]['total_J'] for n in names]
             pair[rule+'_well_to_zero_energy_J']=float(U[0]-U[1])
         pair['two_actual_source_stationarity_gates']=all(small[n]['source_stationarity_both'] for n in names)
         pairs[prefix]=pair
     radial.save(a.out/'anchor_summary.json',dict(schema='q151-signed-thickness-L2-anchors-v1',
         contract=contract,points=small,zero_and_30_degree_phase_well=pairs,
-        whole_paths_or_thickness_convergence_inferred=False,new_equilibrium_attempts=len(points)))
+        eligible_for_numerical_continuation=[n for n,v in small.items() if v['G3_status']=='G3_iteration_budget'],
+        unresolved_numerical_or_physical_states=[n for n,v in small.items() if not v['source_stationarity_both']],
+        complete_source_stationarity_all=all(v['source_stationarity_both'] for v in small.values()),
+        whole_paths_or_thickness_convergence_inferred=False,requested_equilibrium_candidates=len(points)))
 
 
 def main():

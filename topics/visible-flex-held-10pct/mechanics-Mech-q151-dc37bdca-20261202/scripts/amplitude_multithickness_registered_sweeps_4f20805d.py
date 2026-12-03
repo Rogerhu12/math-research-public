@@ -130,3 +130,53 @@ class MaterialRule(radial.SplitQuadrature):
             return obs,g,hv
         finally:
             self.tracking=None
+
+
+def retain_metric(out,identity,matrices,audit):
+    """Store symmetric source reference components as official numerical members only."""
+    root=out/'reference_matrices'/identity
+    root.mkdir(parents=True,exist_ok=True)
+    records={}
+    for name,H in matrices.items():
+        parts=[]
+        for first in range(0,len(H),32):
+            last=min(first+32,len(H))
+            data=np.concatenate([H[i,i:] for i in range(first,last)])
+            part=root/(name+f'-{first}.npz')
+            write_npz(part,upper=data)
+            parts.append(dict(first=first,last=last,file=part.name,sha256=radial.sha(part)))
+        records[name]=dict(dimension=len(H),matrix_sha256=radial.digest(H),upper_parts=parts)
+    radial.save(root/'index.json',dict(identity=identity,matrices=records,audit=audit))
+
+
+def take_metric(out,identity,n):
+    root=out/'reference_matrices'/identity
+    index=root/'index.json'
+    if not index.exists():
+        return None
+    doc=json.loads(index.read_bytes())
+    require(doc['identity']==identity,'Wrong physical reference identity')
+    output={}
+    for name,entry in doc['matrices'].items():
+        require(entry['dimension']==n,'Wrong reference dimension')
+        H=np.empty((n,n))
+        first=0
+        for part in entry['upper_parts']:
+            last=part['last']
+            require(part['first']==first and first<last<=n and last-first<=32 and
+                    part['file']==name+f'-{first}.npz','Different reference partition')
+            path=root/part['file']
+            require(radial.sha(path)==part['sha256'],'Reference partition differs from signed pointer')
+            with np.load(path,allow_pickle=False) as z:
+                data=z['upper']
+            require(data.dtype==np.dtype('float64') and np.isfinite(data).all(),'Invalid reference values')
+            k=0
+            for i in range(first,last):
+                H[i,i:]=data[k:k+n-i]
+                H[i:,i]=H[i,i:]
+                k+=n-i
+            require(k==len(data),'Truncated reference triangle')
+            first=last
+        require(first==n and radial.digest(H)==entry['matrix_sha256'],'Reference physical matrix changed')
+        output[name]=H
+    return output,doc['audit']
