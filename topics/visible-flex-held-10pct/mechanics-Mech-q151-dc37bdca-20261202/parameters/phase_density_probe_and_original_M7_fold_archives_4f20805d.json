@@ -1,0 +1,51 @@
+{
+  "schema": "q151-three-independent-no-solve-stages-v1",
+  "stages": [
+    {
+      "name": "original_M7",
+      "script": "receive_H010_angular_M7_original_4f20805d.py",
+      "script_sha256": "849df0fd227a4eb70f301b8bf1bd66ca0e761db2bb08eb180d2096f8494736ab",
+      "args": [
+        "--plan",
+        "parameters/free_shell_H010_real_K25_M7_original_4f20805d.json",
+        "--plan-sha",
+        "ed12eeb19b48a342dea8e769a6caaf0d07e63bf4f2f086c2eed4a2974c915437",
+        "--out",
+        "{out}"
+      ],
+      "receipt": "M5_M7_original_angular_comparison.json"
+    },
+    {
+      "name": "original_a45_K25",
+      "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+      "script_sha256": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa",
+      "args": [
+        "--plan",
+        "parameters/free_shell_original_K25_a45_received_4f20805d.json",
+        "--plan-sha",
+        "e3bb6a33b1d592bf610b31207a316a7fc32f6c06b0e18d8d68c23e934a25ba8f",
+        "--out",
+        "{out}"
+      ],
+      "receipt": "selected_new_returns.json"
+    },
+    {
+      "name": "phase_sampler",
+      "script": "phase_density_sampler_precision_4f20805d.py",
+      "script_sha256": "45c7e7a1787b5e87640c32a447cce9c6c20b435430aa4de077d0714627a49aba",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/phase_density_F1p875_sampler_diagnosis_4f20805d.json",
+        "--request-sha",
+        "4e84819cc0a63704b731c9af94bc1b559bbff24a7c969453e30a7410c505ec5c"
+      ],
+      "receipt": "F1p875_source_sampler_diagnosis.json"
+    }
+  ]
+}
