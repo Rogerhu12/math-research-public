@@ -21,7 +21,7 @@ ce8/46969789619真闭C²torus含2e45 Frenet带|u|≤.015；D≤9651569049619/439
 原.03固定缝严失厚/静态∂vK跳排除；.06自由36d6811及.11 c7a1a4a6/58896e6仍远未过κ/log。d1c813+47004416413/b9d0bc6b严排原宽肩一端未改短双法弦，仍需改区κ及双方改区弦；free形不继承。不重旧22fit/frontier。
 [完整外域47016611888官返](notes/2026-12-03-actual-complete-exterior-and-its-full-harmonic-leaf-return.md)：5aae从5376续至22228点，19969顶/38582面、rim683/673、整link/方向通过；H容量7.78725、18614全PL高度单圈。summary9fb308a2/art15677479500/ZIPbb1139ef，mesh def0/H3e53/叶22039。871ace全site gap=½res²、native首±1/8法足余量>.00075，梯度源59ae真corridor。
 **[首完整外域伴随实返](notes/2026-12-03-the-complete-exterior-variance-and-its-actual-shape-adjoint.md)**：b4ca/47019034281/job143955766906只消费3e53、0重解旧H。全18614高度Ω=6.336286081961797，相位窗必要Q-log下2.112095360653932；全高方差6.71361122，finite J6.71361802。真clamped预测−.7146303988，两中心差误1.00e−8/−2.92e−10；新+5e−5降J3.574e−5，仍远。summary25f366e4/art15679985871/ZIP80465343，force9a3442dd/allheightbb3b39e6/改形f2d92d72及69fd4d46。内1.824302268s⊂外2.303507124s。
-**整个保护补域仍在算**：9baa/597e/74a run47019050952/job143955823958恢复def0、两真肩接至±.015，只解新域H+完整rim通量/全高度/shape；使用5aae全site肩查询。后继2141b8脚本已main，只消费9baa真正H+force，真保护/凸包D不增联合J/κ/弦；保存有限对偶λ，不以外中环微降替代全域。
+**整个保护补域仍在算**：9baa/597e/74a run47019050952/job143955823958恢复def0、两真肩接至±.015，只解新域H+完整rim通量/全高度/shape；使用5aae全site肩查询。后继66c5ae脚本已main，只消费9baa真正H+force，真保护/凸包D不增联合J/κ/弦；保存有限对偶λ，不以外中环微降替代全域。
 
 ## 实际球形闭合
 
