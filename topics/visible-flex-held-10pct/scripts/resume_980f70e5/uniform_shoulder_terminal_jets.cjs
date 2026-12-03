@@ -74,6 +74,8 @@ function composeTrace(input,phase,order=0){
 function posteriorSixJetBundles(input,target,options={}){
  if(input.chart_inactive!==true||input.rpp_exact_zero!==true)throw Error("The true constant-slope and inactive material chart must be paid");
  const compose=options.composeTrace||composeTrace;
+ const composeUniform=options.composeUniformTrace||((trace,phase,order=0)=>fromWeighted(compose(trace,phase,order)));
+ const uniform=(trace,order=0)=>{const value=composeUniform(trace,target.phase,order);if(!(value instanceof Uniform))throw Error("A body trace must retain explicit C0 semantics");return value;};
  const state=input.posterior;
  for(const key of ["frame","position","A","B","Au","Bu"])if(parse(state[key]).n<0n)throw Error("Negative posterior bound");
  const r=dev.intervalScalar(input.radius_center,input.radius_error),ri=dev.inverse(r),rp=dev.intervalScalar(input.radial_slope_center,input.radial_slope_error);
@@ -87,7 +89,7 @@ function posteriorSixJetBundles(input,target,options={}){
  const finite=input.cartesian.map(x=>compose(x,target.phase));
  const X=finite.slice(0,3).map(x=>fromWeighted(x).addSup(state.position));
  const A=finite.slice(3,6).map(x=>fromWeighted(x).addSup(state.frame)),T=finite.slice(6,9).map(x=>fromWeighted(x).addSup(state.frame)),normal=finite.slice(9,12).map(x=>fromWeighted(x).addSup(state.frame));
- const body=input.body.map(x=>fromWeighted(compose(x,target.phase))),bodyU=input.body.map(x=>fromWeighted(compose(x,target.phase,1)));
+ const body=input.body.map(x=>uniform(x)),bodyU=input.body.map(x=>uniform(x,1));
  const e=body.slice(0,3).map(x=>x.addSup(state.A)),v=body.slice(3).map(x=>x.addSup(state.B));
  const eu=bodyU.slice(0,3).map(x=>x.addSup(state.Au)),vu=bodyU.slice(3).map(x=>x.addSup(state.Bu));
  const [a,b,c]=e,[P,Qb,Sb]=v,[au,bu,cu]=eu,[Pu,Qu,Su]=vu;
