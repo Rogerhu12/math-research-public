@@ -52,6 +52,8 @@ class Clock:
         c=np.fft.rfft(jet,axis=-1,norm='forward')[...,:modes+1]
         full=c.copy();c=c.copy()
         c[...,::2]=1j*c[...,::2].imag;c[...,1::2]=0;c[...,0]=0
+        if t[0]!=0 or t[-1]!=L or not np.all(np.diff(t)>0) or np.any(c[[0,1,-2,-1]]!=0):
+            raise ValueError('Clock requires two zero jet stations at each physical boundary for exact open collars')
         o=cls(t,c)
         n=certificate_angles
         if not n>4*modes or not W.shape[2]>2*modes:raise ValueError('Insufficient angular comparison resolution')
@@ -62,9 +64,7 @@ class Clock:
         loss=(2*np.pi/n)**2/8*(2*np.sum(abs(bern)*k**3,axis=-1))
         low=float(np.min(vv.min(axis=-1)-loss))
         o.scale=min(1.,(1-lower)/max(-low,1e-30))
-        try:
-            sampling=t[np.max(abs(c),axis=(1,2))==0].tolist()
-        except ValueError:sampling=[]
+        sampling=t[np.max(abs(c),axis=(1,2))==0].tolist()
         return o,dict(unscaled_minimum_slope_estimate=1+low,scale=o.scale,
             final_minimum_slope_estimate=1+o.scale*low,minimum_angular_speed=float(np.min(np.linalg.norm(W[2],axis=-1))),
             forbidden_coefficient_l1=float(np.max(np.sum(abs(full-c),axis=-1))),zero_knot_samples=sampling,
