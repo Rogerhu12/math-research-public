@@ -1,0 +1,84 @@
+{
+  "source": {
+    "producer": "47156224346/1/D150-L2-actual-amplitude-five-angles-i1-to3/15757740124/7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+    "job": 144430973896,
+    "archive_bytes": 1321547,
+    "source_sha": "4f883b27cfd0105c336eed6419096eb7dc3181c7",
+    "script_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+    "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+    "summary_sha256": "c016c609cac46f80808ab73497dcf39ad965d5ab6d895225d383e45406de6d01",
+    "physical_plan": "parameters/amplitude_D150_true_full_positive_i1_to3_4f20805d.json",
+    "physical_plan_sha256": "84ad1cddde2b7cc602bbcd4c309ab14d6c37011c3adc211956835e634740cd1d",
+    "result_basename": "free_shell_D150_actual_L2_five_positive_i1_to3_received_4f20805d"
+  },
+  "requested": 15,
+  "actual_states": 15,
+  "source_stationary": 15,
+  "all_listed_G3_G5_comparisons_passed": 15,
+  "routes": [
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 0,
+      "first": 1,
+      "states_seen": 3,
+      "stationarity_prefix_last_index": 3,
+      "source_quantities_prefix_last_index": 3,
+      "last_received_x_sha256": "ef79a22fbcdcd635c8e88c5b3d54ee678b44c19a78e5663d3ecdb400d2c657b8",
+      "minimum_sampled_G5_C_reaction_N": -1.8564144317438211,
+      "maximum_sampled_G5_C_reaction_N": -0.6575202989942739
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 30,
+      "first": 1,
+      "states_seen": 3,
+      "stationarity_prefix_last_index": 3,
+      "source_quantities_prefix_last_index": 3,
+      "last_received_x_sha256": "18d807c1abea1607a831baebca13b7f797d785f777c40268adb6fa182de043d2",
+      "minimum_sampled_G5_C_reaction_N": 5.393098201512641,
+      "maximum_sampled_G5_C_reaction_N": 6.800336162330109
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 45,
+      "first": 1,
+      "states_seen": 3,
+      "stationarity_prefix_last_index": 3,
+      "source_quantities_prefix_last_index": 3,
+      "last_received_x_sha256": "c3c0d5c748b8334ff92c22b832b7e4b590ed029daad0ea415e114ad118aff368",
+      "minimum_sampled_G5_C_reaction_N": 10.751003073696198,
+      "maximum_sampled_G5_C_reaction_N": 12.122172590627848
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 60,
+      "first": 1,
+      "states_seen": 3,
+      "stationarity_prefix_last_index": 3,
+      "source_quantities_prefix_last_index": 3,
+      "last_received_x_sha256": "3ce0024fc9dbfcecb04b10f1b3db11ebd47fc16b113e3712267a22c084afe9af",
+      "minimum_sampled_G5_C_reaction_N": 15.13700139147945,
+      "maximum_sampled_G5_C_reaction_N": 16.407630189302523
+    },
+    {
+      "size": "D150",
+      "h_mm": 0.6,
+      "degree": 90,
+      "first": 1,
+      "states_seen": 3,
+      "stationarity_prefix_last_index": 3,
+      "source_quantities_prefix_last_index": 3,
+      "last_received_x_sha256": "91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333",
+      "minimum_sampled_G5_C_reaction_N": 18.91329940203771,
+      "maximum_sampled_G5_C_reaction_N": 20.0632232599761
+    }
+  ],
+  "actual_source_table_sha256": "8d0f2deec8f719832296b15273e465346ed252be6406814afe9f1177a6675fbd",
+  "source_job_complete": true,
+  "displacement_or_complete_spectrum_verified": false,
+  "reopened_binary_fields": false
+}

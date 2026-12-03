@@ -1,0 +1,71 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "216c415c0cb7a53bc66c9fe11eee403066a596f7eea8ae924a42de4aa4b8f9a5",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/D150-h060-actual-zero-well-L2-source/15730624534/d2c9ea9f0fb9df29a12e3b70018326c9ababf0503d4c12f0dc8ec2bf5c4918e1",
+    "manifest_sha256": "df130f2fee277b91d362b79a10318923cf64d0842b86e47e1a1e6bed236709f7",
+    "identity": "e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203",
+    "documents": {
+      "source.json": "e5b1da12423d63e449ba49272116771c48d780035183dcd1ad27e73064e731b2",
+      "natural_metric.json": "1be6777d3f50ba005b550dcdd9b341e13e9df9a1c1f00e573851ed65cbf20516",
+      "reference_matrices/e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203/index.json": "d79d86573b9851fc2274f15fbf8e9cf873aa545245b471db3968d6157e7f38bf"
+    }
+  },
+  "case_labels": [
+    "D150_h060"
+  ],
+  "indices": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "degrees": [
+    60,
+    90
+  ],
+  "incoming": {
+    "D150_h060-a60-i03": {
+      "producer": "47156224346/1/D150-L2-actual-amplitude-five-angles-i1-to3/15757740124/7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+      "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+      "document": "points/D150_h060-a60-i03/point_result.json",
+      "document_sha256": "1dc81661a365aa734f45c91fb0bb901ad0871dbb609f5cad0d13437b04b2ca87",
+      "field": {
+        "member": "points/D150_h060-a60-i03/states/3ce0024fc9dbfcecb04b10f1b3db11ebd47fc16b113e3712267a22c084afe9af.npz",
+        "x_sha256": "3ce0024fc9dbfcecb04b10f1b3db11ebd47fc16b113e3712267a22c084afe9af",
+        "npz_sha256": "ea1befab2fa9584789d345dea180b7a352e726422a4f25ea460ed3a38a04e469",
+        "iteration": 50
+      }
+    },
+    "D150_h060-a90-i03": {
+      "producer": "47156224346/1/D150-L2-actual-amplitude-five-angles-i1-to3/15757740124/7f6f863b5891af111c19bd707af271f520f0a427a703192ce6c0668dba6fc307",
+      "manifest_sha256": "9291c19b7b70be4badc8c3198f87b2dd9c77c7c188430e020ecfd31c4df867a7",
+      "document": "points/D150_h060-a90-i03/point_result.json",
+      "document_sha256": "5e4f1cc08b406d616fed98f62d168776aab24a2b79aea23e98b1da06145f8ce3",
+      "field": {
+        "member": "points/D150_h060-a90-i03/states/91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333.npz",
+        "x_sha256": "91a8e8c9ac33b8fa66af392db259efe2eea9e18608420da4efb91d67b104c333",
+        "npz_sha256": "63853d93ce1ceb78b54beb8889253e11d4a395a72359fc1168abc95b67f1a010",
+        "iteration": 59
+      }
+    }
+  },
+  "scope": "Follow each signed own i3 outward-to-inward fixed-amplitude equilibrium at its next original positive controls through i23. Preserve the original D/0.6 48-ring L2 source and both projection gates; no earlier point, whole trajectory stability or other shell is recomputed or assumed."
+}
