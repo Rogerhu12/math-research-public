@@ -470,7 +470,7 @@ def run(a):
                     receipt['release_pending']='The actual held outgoing 45-degree branch has no fine-rule equilibrium yet.';flush()
             receipt['stage']='complete' if all(done) else 'one or more source equilibria unresolved';flush()
             return 0 if all(done) else 2
-        finally:fine.stream.close();mixed.stream.close()
+        finally:high.stream.close();mixed.stream.close()
 
 
 def main():
