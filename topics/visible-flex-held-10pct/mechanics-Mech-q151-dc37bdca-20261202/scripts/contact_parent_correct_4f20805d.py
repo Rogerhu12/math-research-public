@@ -11,6 +11,10 @@ import time
 from types import SimpleNamespace
 from zipfile import ZipFile
 
+# Match the original common-grid worker before NumPy loads BLAS.
+for name in ('OPENBLAS_NUM_THREADS','OMP_NUM_THREADS','MKL_NUM_THREADS','BLIS_NUM_THREADS'):
+    os.environ[name]='1'
+
 import numpy as np
 from scipy.linalg import eigh
 from scipy.optimize import minimize
@@ -19,7 +23,6 @@ import contact_compact_backend_4f20805d as back
 from contact_compact_backend_check_4f20805d import REFERENCE_RECEIPT_SHA256,SOURCE_PLAN_SHA256,full_reference
 from contact_parent_stream_rule_4f20805d import StreamedShell
 from contact_phase_analytic_source_4f20805d import AnalyticCapSpectrum
-from q151_ritz import D
 
 model=back.model
 CASE='contact-h060-F5-vs-analytic-cap-30deg-common-n8t256'
@@ -88,47 +91,75 @@ def objective(shell,contact,x,d,p,W):
     return u+e,scaled,info
 
 
-def save_state(out,x,d,en,meta):
+def save_state(out,x,d,en,origin_rho,meta):
     rho=np.empty(0) if en is None else en.modes[:,:en.r]@x[201:]
-    meta=dict(meta,x_sha256=model.rawsha(x),d_sha256=model.rawsha(d),packed_source_sha256=model.rawsha(rho))
+    meta=dict(meta,x_sha256=model.rawsha(x),d_sha256=model.rawsha(d),packed_source_sha256=model.rawsha(rho),
+              origin_packed_source_sha256=model.rawsha(origin_rho))
     dest=out/'states'
     dest.mkdir(exist_ok=True)
+    pointer=out/'progress.json'
+    last=json.loads(pointer.read_bytes()) if pointer.is_file() else {}
+    if last:
+        model.check(last['origin']==meta['origin'] and last['model_contract']==meta['model_contract'],
+                    'Output directory contains a different physical continuation')
     with tempfile.NamedTemporaryFile(dir=dest,suffix='.tmp',delete=False) as f:
         tmp=Path(f.name)
-        np.savez_compressed(f,x=x,d=d,source_fourier=rho,metadata=json.dumps(meta,allow_nan=False,sort_keys=True))
+        np.savez_compressed(f,x=x,d=d,source_fourier=rho,origin_source_fourier=origin_rho,metadata=json.dumps(meta,allow_nan=False,sort_keys=True))
         f.flush()
         os.fsync(f.fileno())
     sha=model.sha(tmp)
     path=dest/(sha+'.npz')
     os.replace(tmp,path)
-    point=dict(meta,file=str(path.relative_to(out)),state_npz_sha256=sha)
-    model.save(out/'progress.json',point)
+    point=dict(meta,file=str(path.relative_to(out)),state_npz_sha256=sha,
+               previous_npz_sha256=last.get('state_npz_sha256'))
+    model.save(pointer,point)
+    older=last.get('previous_npz_sha256')
+    if isinstance(older,str) and len(older)==64 and all(c in '0123456789abcdef' for c in older) and older not in (sha,last.get('state_npz_sha256')):
+        stale=dest/(older+'.npz')
+        if stale.is_file() and model.sha(stale)==older:
+            stale.unlink()
     return point
 
 
-def restore_fine(a,x,d,en,identity,contract):
+def portable_state(a,origin,d):
     if a.from_state is None:
-        return x
+        return None
     model.check(model.sha(a.from_state)==a.from_sha,'Fine continuation file SHA differs')
     with np.load(a.from_state,allow_pickle=False) as z:
-        oldx=z['x'].copy();oldd=z['d'].copy();rho=z['source_fourier'].copy()
+        state={k:z[k].copy() for k in ('x','d','source_fourier','origin_source_fourier')}
         m=json.loads(str(z['metadata']))
-    model.check(m['origin']==identity and m['model_contract']==contract and m['x_sha256']==model.rawsha(oldx) and
-                m['d_sha256']==model.rawsha(oldd) and np.array_equal(d,oldd) and m['packed_source_sha256']==model.rawsha(rho) and
-                np.isfinite(oldx).all() and oldx.shape==x.shape,'Fine continuation origin, controls or coefficients differ')
-    if en is not None:
-        Q=en.modes[:,:en.r]
-        if model.rawsha(Q)!=m['source_modes_sha256']:
-            weights,_,rank,_=np.linalg.lstsq(Q,rho,rcond=None)
-            model.check(rank==en.r,'The resumed Fourier coordinate map is singular')
-            same_number(Q@weights,rho,1.e-8,1.e-10,'carried physical Fourier coefficients')
-            oldx=np.r_[oldx[:201],weights]
-        else:
-            model.check(np.array_equal(Q@oldx[201:],rho) or np.allclose(Q@oldx[201:],rho,rtol=1.e-11,atol=1.e-12),
-                        'The signed rich state and carried Fourier field differ')
-    else:
-        model.check(rho.size==0,'An old-space state contains added directions')
-    return oldx
+    model.check(m['origin']==origin and m['x_sha256']==model.rawsha(state['x']) and
+                m['d_sha256']==model.rawsha(state['d']) and np.array_equal(state['d'],d) and
+                m['packed_source_sha256']==model.rawsha(state['source_fourier']) and
+                m['origin_packed_source_sha256']==model.rawsha(state['origin_source_fourier']) and
+                all(np.isfinite(v).all() for v in state.values()),'Continued material payload or parent differs')
+    state['metadata']=m
+    return state
+
+
+def expressed_field(x,rho,old_modes_sha,sp,en):
+    if en is None:
+        model.check(rho.size==0 and x.shape==(201,),'An old-space checkpoint carries additional fields')
+        return x
+    Q=en.modes[:,:en.r]
+    model.check(x.shape==(201+en.r,) and rho.shape==(sp.ncol,),'Incorrect physical Fourier payload dimensions')
+    if model.rawsha(Q)==old_modes_sha:
+        same_number(Q@x[201:],rho,1.e-11,1.e-12,'signed physical Fourier field')
+        return x
+    weights,_,rank,_=np.linalg.lstsq(Q,rho,rcond=None)
+    model.check(rank==en.r,'The new coordinates cannot represent the portable source field')
+    difference=Q@weights-rho
+    for chart,length in (('shoulder',model.L),('cap',model.R)):
+        for side in (1,-1):
+            q=length*np.array([.071,.433,.887])
+            u=np.array([.113,.947,2.701,4.991])
+            phi=sp.columns(sp.spectra(chart,q,side),u)
+            actual=(phi@rho).reshape(6,-1)
+            errors=(phi@difference).reshape(6,-1)
+            relative=np.linalg.norm(errors,axis=1)/np.maximum(np.linalg.norm(actual,axis=1),1.e-30)
+            model.check(np.all((relative<1.e-7)|(np.max(abs(errors),axis=1)<1.e-11)),
+                        'The remapped coefficients change the carried source field on independent material points')
+    return np.r_[x[:201],weights]
 
 
 def spectrum(shell,contact,ex,x,d,p,row,guard):
@@ -177,6 +208,7 @@ def run(a):
         if time.monotonic()>=deadline:
             raise TimeoutError('Time budget exhausted; the latest accepted physical field is recorded')
     cfg=json.loads(a.rules.read_bytes())
+    model.check(cfg['origin_case']==CASE and cfg['origin_run']==47024586442,'The selected rules belong to another physical origin')
     choices=a.select.split(',') if a.select else cfg['initial']
     known={r['id']:r for r in cfg['rules']}
     model.check(len(known)==len(cfg['rules']) and len(set(choices))==len(choices) and all(k in known for k in choices) and
@@ -187,6 +219,14 @@ def run(a):
     planfile=model.BASE/'parameters/contact_phase_halfstep_plan_4f20805d.json'
     model.check(model.sha(baseline)==REFERENCE_RECEIPT_SHA256 and model.sha(planfile)==SOURCE_PLAN_SHA256,'Frozen F5 source differs')
     plan=json.loads(planfile.read_bytes())
+    for folder,required in ((model.HERE,plan['script_sha256']),(model.HERE.parents[1]/'scripts',plan['upstream_geometry_imports_sha256']),
+                            (a.cache,plan['input_sha256'])):
+        for name,want in required.items():
+            model.check(model.sha(folder/name)==want,'Original common-grid source or geometry differs: '+name)
+    for key,name in (('source_space_driver_sha256','contact_phase_source_subspace_stream_4f20805d.py'),
+                     ('analytic_candidate_driver_sha256','contact_phase_analytic_source_4f20805d.py'),
+                     ('packed_cap_helper_sha256','contact_phase_cap_spectrum_4f20805d.py')):
+        model.check(summary[key]==model.sha(model.HERE/name),'The parent source trial basis differs: '+name)
     with tempfile.TemporaryDirectory() as t:
         p,_,_,_,frozen=model.unpack_parent(SimpleNamespace(cache=a.cache,archive=a.f5_archive),plan,Path(t))
     model.check(frozen==summary['source_artifact'] and summary['script_sha256']==model.sha(model.HERE/'contact_dense_space_correction_4f20805d.py'),
@@ -194,6 +234,8 @@ def run(a):
     old=model.FreeShell(a.cache,8,64,6,4,.6,angles=model.phase_angles(5.),grid_dir=a.grid_dir)
     sp=AnalyticCapSpectrum(model.Q151Geometry.from_cache(a.cache),model.components)
     old._geom=sp.geometry
+    model.save(a.out/'source.json',dict(stage='authentic_physical_parent_loaded',origin=origin,
+               original_source=frozen,physical_equilibrium_solves=0))
     en=None
     if a.space=='rich':
         compact,_=model.fit_factor(old,sp)
@@ -214,6 +256,10 @@ def run(a):
         sh=base
     cp=back.DynamicContact(old,base,sp,active,p)
     ex=model.Experiment(sh,cp,p)
+    carried=portable_state(a,origin,d)
+    if carried is not None:
+        x=expressed_field(x,carried['origin_source_fourier'],carried['metadata']['source_modes_sha256'],sp,en)
+    origin_rho=np.empty(0) if en is None else en.modes[:,:en.r]@x[201:]
     W=ex.W
     normal=A/np.linalg.norm(A,axis=1)[:,None]
     model.check(W.shape==(len(x),len(x)-6) and np.linalg.matrix_rank(W)==len(x)-6,'Wrong allowed tangent')
@@ -232,14 +278,18 @@ def run(a):
     model.check(ginf<=p.gtol if parent['stationary'] else np.isclose(ginf,parent['grad_inf_scaled'],rtol=1.e-4,atol=2.e-7),
                 'Returned physical state differs in allowed first variation')
     model.check(ex.pose_branch(x,False)['proper_pose'] and max(abs(normal@x))<1.e-7,'Returned physical pose differs')
+    same_number(sh.natural_observables+sh.observables@x,[parent['projected_C_mm'],parent['projected_S_mm']],2.e-7,2.e-8,'original C and S')
+    original_contact=dict(bulk_angular=256,waist_radial=p.contact_radial,waist_angular=p.contact_angular,penalty=p.penalty)
     source_modes=None if en is None else model.rawsha(en.modes[:,:en.r])
     contract=dict(geometry=plan['input_sha256'],original_trial_degree=[6,4],space=a.space,
-                  upper_pose='original common 8x256 top patch fixed mean position and orientation',upper_allowed_count=len(x)-6,qmax=float(np.ceil(.30*8/model.L)*model.L/8),
+                  upper_pose='original common 8x256 top patch fixed mean position and orientation',upper_allowed_count=len(x)-6,qmax=float(min(model.L,np.ceil(.30*8/model.L)*model.L/8)),
                   contact_radial=p.contact_radial,contact_angular=p.contact_angular,penalty=p.penalty,
                   theta_deg=30.,physical_sources={name:model.sha(model.HERE/name) for name in SCRIPTS})
-    result=dict(schema='q151-held-corrected-parent-rule-v1',origin=origin,model_contract=contract,
+    result=dict(schema='q151-held-corrected-parent-rule-v1',stage='evaluating_rules',origin=origin,model_contract=contract,
                 original_control_replay=checks,source_modes_sha256=source_modes,actual_upper_matrix_sha256=model.rawsha(A),
                 parent_native_stationary=parent['stationary'],parent_curve_result_stage=parent_result['stage'],
+                parent_mode_transfer=('original 201 material coefficients' if en is None else
+                    'Original archive stores 290 coefficients without their Fourier mode matrix. First import reconstructs the signed recipe and checks the native physical response. Continued files also store the origin and current 128 packed physical source amplitudes.'),
                 integration_rule_file_sha256=model.sha(a.rules),rules={},physical_solves=0,all_angles_certified=False)
     previous=parent_result.get('independent_shell',{})
     if previous.get('outputs'):
@@ -261,6 +311,7 @@ def run(a):
         model.check(model.sha(a.backend_receipt)==a.backend_sha,'Compact software receipt digest differs')
         cert=json.loads(a.backend_receipt.read_bytes())
         model.check(cert['passes_equivalence_checks'] is True and cert['physical_states_optimized']==0 and
+                    cert['actual_W_ranks']==[195,284] and cert['source']==frozen and cert['index']==3 and
                     cert['reference_result_sha256']==REFERENCE_RECEIPT_SHA256 and
                     all(cert['scripts_sha256'][n]==model.sha(model.HERE/n) for n in
                         ('contact_compact_backend_4f20805d.py','contact_compact_backend_check_4f20805d.py','contact_compact_mapped_4f20805d.py')),
@@ -280,8 +331,36 @@ def run(a):
                     'Original and compact contact active quadrature counts differ')
         result['inline_parent_operator_check']=dict(source='all-node original Band and explicit Cartesian matrices',
                     projected_difference_inf=float(max(abs(W.T@(g+gc-greference)))))
-    x=restore_fine(a,x,d,en,origin,contract)
+    if carried is not None:
+        model.check(carried['metadata']['model_contract']==contract,'The fine continuation model contract differs')
+        x=expressed_field(carried['x'],carried['source_fourier'],carried['metadata']['source_modes_sha256'],sp,en)
     model.check(ex.pose_branch(x,False)['proper_pose'] and max(abs(normal@x))<1.e-7,'Continued Fourier field violates the frozen upper control')
+    # A continuation may change exactly one contact axis at fixed shell rule.
+    # All upper controls and the whitening chart continue to come from the original 8x256 shell.
+    incoming=original_contact if carried is None else carried['metadata']['active_contact']
+    model.check(set(incoming)==set(original_contact),'Invalid continued contact-rule metadata')
+    target=incoming.copy()
+    for prop in target:
+        requested=getattr(a,prop,None)
+        if requested is not None:
+            target[prop]=requested
+    if target!=incoming:
+        model.check(carried is not None and len(selected)==1 and selected[0]==carried['metadata']['rule'],
+                    'Contact refinement requires a signed previous field at the identical shell rule')
+        before=carried['metadata']['observed']
+        model.check(before['proper_pose'] and before['normalized_constraint_residual']<1.e-7 and before['projected_inf']<=p.gtol,
+                    'Stationarize the physical predecessor before changing its contact axis')
+    if target!=original_contact:
+        contact_base=base if target['bulk_angular']==256 else back.build_shell(
+            SimpleNamespace(nt=target['bulk_angular'],operator_cache=a.operator_cache),old,sp)
+        contact_base=copy(contact_base)
+        contact_base.operator_cache=a.operator_cache/('contact-r%d-t%d'%(target['waist_radial'],target['waist_angular']))
+        p=copy(p)
+        p.contact_radial=target['waist_radial'];p.contact_angular=target['waist_angular'];p.penalty=target['penalty']
+        cp=back.DynamicContact(old,contact_base,sp,active,p)
+        ex.contact=cp
+    result.update(incoming_contact=incoming,active_contact=target,
+                  input_checkpoint_sha256=a.from_sha if carried is not None else None)
     x_start=x.copy()
     model.save(a.out/'result.json',result)
     def geom(row,z):
@@ -307,8 +386,8 @@ def run(a):
             state=entry['initial']
             reps=0
             def save_accepted(z,info):
-                return save_state(a.out,z,d,en,dict(origin=origin,model_contract=contract,rule=r,
-                    source_modes_sha256=source_modes,observed=info,restart=reps))
+                return save_state(a.out,z,d,en,origin_rho,dict(origin=origin,model_contract=contract,rule=r,
+                    source_modes_sha256=source_modes,active_contact=target,observed=info,restart=reps))
             entry['latest_accepted']=save_accepted(zbest,state)
             for reps in range(p.restarts+1):
                 if state['projected_inf']<=p.gtol:
@@ -336,6 +415,23 @@ def run(a):
                 entry.setdefault('optimizer_exits',[]).append(dict(iterations=int(ans.nit),message=str(ans.message)))
             valid=bool(state['projected_inf']<=p.gtol and state['proper_pose'] and state['normalized_constraint_residual']<1.e-7)
             entry.update(final=state,stationary_and_proper=valid)
+            if carried is not None:
+                prior=carried['metadata']['observed']
+                def observables(f):
+                    pairs={k:float(f[k]) for k in ('membrane_J','bending_J','shell_J','contact_J','total_potential_J',
+                               'drive_torque_Nm','projected_C_mm','projected_S_mm','projected_amplitude_ratio')}
+                    for k in ('finger_force_N','pressure_N','area_mm2','peak_overlap_mm'):
+                        for j,value in enumerate(f[k]):
+                            pairs[k+'_'+str(j)]=float(value)
+                    pairs.update({'quadrature_'+k:v for k,v in f['quadrature_strain_extrema'].items()})
+                    return pairs
+                left=observables(prior);right=observables(state)
+                entry['physical_predecessor_comparison']=dict(predecessor_rule=carried['metadata']['rule'],predecessor_contact=incoming,
+                    same_physical_coefficients=model.rawsha(zbest)==model.rawsha(carried['x']),
+                    predecessor_stationary_and_proper=bool(prior['projected_inf']<=p.gtol and prior['proper_pose'] and
+                                                          prior['normalized_constraint_residual']<1.e-7),
+                    current_stationary_and_proper=valid,changes={k:model.fine_change(v,right[k]) for k,v in left.items()},
+                    interpretation='Differences use the current fine absolute denominator; a zero denominator has no relative result. The six quadrature-node extrema do not replace the independent boundary and hotspot readback.')
             model.save(a.out/'result.json',result)
             if valid and model.rawsha(zbest)!=origin['x_sha256']:
                 # Corrected coefficients describe a new field. Re-read its actual material surfaces.
@@ -368,6 +464,11 @@ def main():
     p.add_argument('--backend-receipt',type=Path);p.add_argument('--backend-sha')
     p.add_argument('--select',help='Comma-separated rule IDs, in actual evaluation order; defaults to the three independent uniform axes')
     p.add_argument('--correct-rule');p.add_argument('--spectrum',action='store_true')
+    axis=p.add_mutually_exclusive_group()
+    axis.add_argument('--bulk-angular',type=int,choices=(256,512))
+    axis.add_argument('--waist-radial',type=int)
+    axis.add_argument('--waist-angular',type=int)
+    axis.add_argument('--penalty',type=float)
     p.add_argument('--minutes',type=float,default=250.);p.add_argument('--tile-rings',type=int,default=2)
     p.add_argument('--kernel-cache-mib',type=float,default=4096.)
     a=p.parse_args()
@@ -375,6 +476,10 @@ def main():
         p.error('A continuation or software receipt requires its matching SHA; a spectrum requires an actual correction rule')
     if not np.isfinite([a.minutes,a.kernel_cache_mib]).all() or a.minutes<=0 or a.kernel_cache_mib<0 or a.tile_rings<1:
         p.error('Invalid time or cache budget')
+    if ((a.waist_radial is not None and a.waist_radial<1) or
+        (a.waist_angular is not None and (a.waist_angular<256 or a.waist_angular%64)) or
+        (a.penalty is not None and (not np.isfinite(a.penalty) or a.penalty<=0))):
+        p.error('Invalid physical contact integration or penalty control')
     try:
         run(a)
     except TimeoutError as e:

@@ -29,6 +29,8 @@ class StreamedShell:
             if radial is not None or cap is None:
                 raise ValueError('A source rule uses the complete signed shoulder partition and explicit cap panels')
             material=RadialRule(sp.geometry,order,angular,cap)
+            if not material.meta['source_aligned'] or material.meta['original_shoulder_knots']!=856:
+                raise ValueError('Expected the complete signed 855-span material shoulder')
             axes=material.axes
             self.rule=dict(kind=rule,**material.meta)
         elif rule=='uniform':
