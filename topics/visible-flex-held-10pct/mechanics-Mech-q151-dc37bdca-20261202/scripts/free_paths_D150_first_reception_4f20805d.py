@@ -139,6 +139,13 @@ def recovered_tables(cfg,out,staged,receipt_sha,manifest,checked,rows):
         audit.require((n["native_stationary"],n["fine_stationary"],n["strict_fine_global_pass"],
                        n["strict_global_and_producer_region_and_fine"])==(d["native"],d["fine"],d["strict_global"],d["strict_three"]),
                       "Independent archive and small-text gate counts disagree")
+    old_cycle_path=BASE/cfg["preliminary_summary"]
+    audit.require(digest(old_cycle_path)==cfg["preliminary_sha256"],"The earlier four-source receipt changed")
+    old_cycle=json.loads(old_cycle_path.read_bytes())
+    c=checked["cycle"]["counts"]
+    audit.require(old_cycle["cycle_gate_counts"]==dict(native_stationary=c["native_stationary"],fine_stationary=c["fine_stationary"],
+                  producer_global=c["producer_global"],producer_regional=c["producer_regional"],producer_three=c["producer_all_three"]),
+                  "Recovered phase gates disagree with previously read small sources")
     write(results/(STEM+"archive_audit_4f20805d.json"),dict(schema="q151-first-verified-K17-archive-v1",case=cfg["case"],
           receipt_sha256=receipt_sha,archive_sha256=cfg["artifact_sha256"],verified_members=len(manifest),verified_npz=324,
           raw_payloads=972,verified_parents=324,source_revision=cfg["revision"],paths=checked,
@@ -147,7 +154,9 @@ def recovered_tables(cfg,out,staged,receipt_sha,manifest,checked,rows):
     return spec,results
 
 
-def render(spec,results,tmp,out):
+def render(spec,results,tmp,out,cfg):
+    audit.require(digest(PLOT)==cfg["plot_script_sha256"] and digest(PLOT_PLAN)==cfg["plot_sources_sha256"],
+                  "Previously signed five-thickness plot reader or source plan changed")
     # Use an isolated plotting project. Existing H150 tables are linked, and only the D150 tables are added.
     plot_project=tmp/"plot_project"
     (plot_project/"scripts").mkdir(parents=True)
@@ -178,8 +187,7 @@ def main():
     a.out=a.out.resolve()
     a.out.mkdir(parents=True,exist_ok=True)
     cfg=json.loads(PLAN.read_bytes())
-    audit.require(digest(PLOT)==cfg["plot_script_sha256"] and digest(PLOT_PLAN)==cfg["plot_sources_sha256"],
-                  "Previously signed five-thickness plot reader or source plan changed")
+    audit.require(digest(Path(__file__))==cfg["first_reception_script_sha256"],"First-reception code differs")
     audit.require(digest(Path(audit.__file__))==cfg["case_archive_audit_script_sha256"],"Original archive verifier changed")
     status={"run":cfg["run"],"new_equilibria":0,"new_integrations":0,"D150_archive":"pending",
             "D150_figures":"pending","H150_h080_archive":"pending" if (a.also_audit_h080 or a.h080_archive) else "not_requested"}
@@ -198,7 +206,7 @@ def main():
         write(receipt,status)
         if status["D150_archive"]=="complete":
             try:
-                render(spec,results,tmp,a.out)
+                render(spec,results,tmp,a.out,cfg)
                 status["D150_figures"]="complete"
             except Exception as exc:
                 status.update(D150_figures="failed",D150_plot_error=str(exc))
