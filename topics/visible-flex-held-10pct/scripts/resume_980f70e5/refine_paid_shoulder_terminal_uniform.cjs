@@ -26,7 +26,7 @@ function run(parentDir,outDir){
  const target=saved.targetFrom(targetData.target);
  if(hash(encode(saved.ballJSON(target.phase)))!==book.phase_sha256)throw Error("Complete original phase changed");
  fs.mkdirSync(outDir,{recursive:true});fs.mkdirSync(path.join(outDir,"body-compositions"),{recursive:true});
- const identity={parent_packet_sha256:PACKET,parent_receipt_sha256:RECEIPT,field:FIELD,curve:CURVE,phase_sha256:book.phase_sha256,weighted_parent_identity:original.identity,sources:{...pins,"refine_paid_shoulder_terminal_uniform.cjs":hash(fs.readFileSync(__filename))},cutoff:96,node:process.version,v8:process.versions.v8};
+ const identity={parent_packet_sha256:PACKET,parent_receipt_sha256:RECEIPT,field:FIELD,curve:CURVE,phase_sha256:book.phase_sha256,weighted_parent_identity:original.identity,sources:{...pins,"refine_paid_shoulder_terminal_uniform.cjs":hash(fs.readFileSync(__filename))},cutoff_policy:{levels:[96,128,160,192,224,256],high_C0_target:"1/100000000000000000000"},node:process.version,v8:process.versions.v8};
  const bindingHash=hash(encode(identity)),manifestFile=path.join(outDir,"uniform-terminal-cache.json");
  let manifest=fs.existsSync(manifestFile)?read(manifestFile):{identity,body_entries:{},complete:false};
  if(JSON.stringify(manifest.identity)!==JSON.stringify(identity))throw Error("Uniform recovery identity changed");
@@ -43,21 +43,27 @@ function run(parentDir,outDir){
   if(z.binding.identity_sha256!==hash(JSON.stringify(original.identity))||z.binding.phase_sha256!==book.phase_sha256||JSON.stringify(z.binding.descriptor)!==JSON.stringify(descriptor))throw Error("Different original weighted finite trace");
   const value=saved.ballFrom(z.value);inMemory.set(key,value);return value;
  }
+ function selectCutoff(trace,order){
+  const ladder=[96,128,160,192,224,256].map(cutoff=>({cutoff,tail:C.splitFinite(trace,order,cutoff).tail}));
+  const goal=fr.q(1n,10n**20n),chosen=ladder.find(row=>row.tail.cmp(goal)<=0)||ladder.at(-1);
+  return {cutoff:chosen.cutoff,ladder:ladder.map(row=>({cutoff:row.cutoff,tail_exact:row.tail.toString()}))};
+ }
  function body(trace,phase,order=0){
   bodyCalls++;if(hash(encode(saved.ballJSON(phase)))!==book.phase_sha256)throw Error("Changed complete physical angle");
-  const descriptor={trace,order,cutoff:96},key=hash(encode(descriptor)),file=path.join(outDir,"body-compositions",key+".json");
+  const selection=selectCutoff(trace,order),cutoff=selection.cutoff;
+  const descriptor={trace,order,cutoff},key=hash(encode(descriptor)),file=path.join(outDir,"body-compositions",key+".json");
   if(bodyMemory.has(key))return bodyMemory.get(key);
   let z;
   if(manifest.body_entries[key]){
    z=JSON.parse(requireHash(file,manifest.body_entries[key]));if(z.binding_sha256!==bindingHash||JSON.stringify(z.descriptor)!==JSON.stringify(descriptor)||z.semantics!=="uniform_c0")throw Error("Different saved original C0 trace");
   }else{
    if(fs.existsSync(file))throw Error("An unregistered body composition requires explicit recovery");
-   const result=C.composeUniform(trace,phase,order,{cutoff:96,real_physical_angle:true});
+   const result=C.composeUniform(trace,phase,order,{cutoff,real_physical_angle:true});
    z={binding_sha256:bindingHash,descriptor,semantics:"uniform_c0",value:saved.ballJSON(result.value.value),tail_exact:result.tail_exact,low_weighted_error:result.low_weighted_error,high_original_modes:result.high_original_modes};
    atomic(file,z);manifest.body_entries[key]=hash(fs.readFileSync(file));atomic(manifestFile,manifest);
   }
   const value=new u.Uniform(saved.ballFrom(z.value));bodyMemory.set(key,value);
-  const row={key,derivative:order,cutoff:96,high_original_modes:z.high_original_modes.length,tail_exact:z.tail_exact,low_weighted_error:z.low_weighted_error,total_C0_error:value.error().toString()};
+  const row={key,derivative:order,cutoff,finite_tail_selection:selection.ladder,high_original_modes:z.high_original_modes.length,tail_exact:z.tail_exact,low_weighted_error:z.low_weighted_error,total_C0_error:value.error().toString()};
   tailRows.push(row);console.log(JSON.stringify({stage:"original_finite_body_C0",...row,tail_display:u.parse(row.tail_exact).num(),total_C0_error_display:value.error().num()}));
   return value;
  }
