@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1843：恰一个七幂导子的完整下降恒等及非零项的真实抵消**：[R1843](results/R1843-original-single-conductor-descent-and-exact-CM-cancellation.md) 区分非循环核中心 $1$ 与 Hecke 递推中心 $7$，按真实 CM 链的初始水平长度分解，取 $L=p^2(p+1)$。完整偶 CM companion 的 $L$ 次幂模 $p^2$ 为 $[7]$，故恰导子 $7^L$ 的所有严格下降核之和在原两臂等于 $[7](1-1/7)$ 倍输入，单位模 $p$ 为 $6$。在另一个真正整可达深前驱上，可选单素的单导子使下降迹除 $p$ 非零；补齐全部其它路径后该值精确消去，只留两倍原完整行。未知完整单导子值仍明列。
+
 - **R1842：完整 CM 整增广基及两水平全消的单位返回**：[R1842](results/R1842-original-integral-CM-ray-basis-and-unit-descending-return.md) 在原完整偶环保最高 $M^{h_\chi}$，以同射线真实素差居中得到 $(M)$ 的 $W$ 基。角向改变生成元给明确的中心首 $p$ 位；沿有理倍数 $b=7$ 改射线，则权 $2p+2$ 的两条水平读数逐臂全消模 $p^2$，实际 CM 特征差为单位。消掉全部增广后可整地归一成完整 CM 恒等算子，故其所有下降分支之和就是原 $\mathcal J$。指定 $MJ_\infty$ 下降迹为单位，whole 前驱的完整下一位仍保留。
 
 - **R1841：固定完整射线仍能张满真实 CM 增广理想**：[R1841](results/R1841-original-fixed-ray-commutators-and-prescribed-CM-return.md) 原 $R=\mathbb T$ 变形的剩余核具有两个实际不共线非对角方向；逐次交换子在所有 $K_0$ 阿贝尔扩张上恒等，却依次读出 $q^{2j}$。Chebotarev 遂在同一 $6p^2$ 生成元射线选真分裂素度，差算子张满 $(M)\subset\kappa[M]/M^{h_\chi}$，两水平臂整同余至 $p^2$。真实整 Hecke 组合可指定任一 CM 返回；链长足够时精确返回原 $w_*$，全部下降差等于其完整 $G_\star-N_y$。尚未求出该非零返回的最终值。
