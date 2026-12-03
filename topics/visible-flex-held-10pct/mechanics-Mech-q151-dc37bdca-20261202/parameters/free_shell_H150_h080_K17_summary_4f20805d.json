@@ -78,7 +78,7 @@
   "script": "scripts/amplitude_case_summary_4f20805d.mjs",
   "script_sha256": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
   "text_gate_script": "scripts/free_paths_returned_text_gates_4f20805d.mjs",
-  "text_gate_script_sha256": "267507e67293ea91c59b01c8f179b97bae531d52ffe250d83bdcc806afb9d945",
+  "text_gate_script_sha256": "adcd5e9ebfb5da4faaf732a630070ae62cfe692b91368c916bb8f07fb94f48cf",
   "audit_script": "scripts/free_paths_recover_returned_case_4f20805d.py",
   "audit_script_sha256": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
   "summary_files": {
