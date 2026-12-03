@@ -101,10 +101,11 @@ def compare(ex,p,old,new,theta,index,factor,scales):
     same_contact=row['contact']['exact_symmetric_difference']==0
     feasible=max(np.max(abs(ex.constraint_rows@q)/np.linalg.norm(ex.constraint_rows,axis=1)) for q in (xo,xn))<1.e-7
     stable=positive and stationary and same_contact and feasible and ro['proper_pose'] and rn['proper_pose']
-    nearby=stable and (raw_equal or (np.linalg.norm(full)<=sum(radii)+64*np.finfo(float).eps and
-             all(row['on_first_cycle_excursion_scale']['within_two_percent'])))
+    exact=bool(raw_equal and stationary and feasible and ro['proper_pose'] and rn['proper_pose'])
+    nearby=exact or (stable and np.linalg.norm(full)<=sum(radii)+64*np.finfo(float).eps and
+             all(row['on_first_cycle_excursion_scale']['within_two_percent']))
     midpoint=None
-    if nearby:
+    if nearby and not exact:
         mx=(xo+xn)/2;md=(do+dn)/2
         _,gs=sh.energy_gradient(mx);_,gc,gd,_,_=ex.contact.value(mx,theta,md,p.penalty)
         grad=ex.W.T@(gs+gc)
@@ -116,7 +117,7 @@ def compare(ex,p,old,new,theta,index,factor,scales):
     row.update(positive_native_lowest_ritz_at_both=positive,both_stationary=stationary,
                both_measured_projected_inf=[float(np.max(abs(g))) for g in gradients],both_admissible=bool(feasible),
                original_global_pose_sha256=raw(ex.constraint_rows),conditional_same_history=bool(nearby),
-               exact_state=raw_equal,midpoint=midpoint)
+               exact_state=raw_equal,exact_replay_eligible=exact,midpoint=midpoint)
     return row
 
 
@@ -244,6 +245,9 @@ def run(a):
                 row['rows'].append(leaf)
                 if not res['stationary'] or res['stability_status']=='resolved_negative':
                     state['done']=True;row['stage']='unresolved computed second-cycle transition'
+                elif comp['exact_replay_eligible']:
+                    state['done']=True;row.update(stage='identical measured first-cycle state and control, remaining path referenced',
+                           remaining_same_control_reference_indices=list(range(index+1,145)))
                 elif len(row['rows'])>=2 and all(z['same_at_native_local_resolution'] for z in row['rows'][-2:]):
                     state['done']=True;row.update(stage='joined measured first cycle at native resolution',
                            remaining_same_control_reference_indices=list(range(index+1,145)))
