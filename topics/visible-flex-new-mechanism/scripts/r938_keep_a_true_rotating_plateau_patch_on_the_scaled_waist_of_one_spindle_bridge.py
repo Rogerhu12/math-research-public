@@ -24,7 +24,7 @@ class Plateau:
         self.A,self.B=self.prefix[-1,1:]
         # The last cut really is a quarter circumference, as required by endpoint_tables.
         ut=self.integrals(np.linspace(self.breaks[1],self.breaks[2],19))[:,0]
-        self.cuts=self.R*np.unique(np.r_[0,ut,half-.86,half-.81,half]);self.cuts[-1]=self.R*half
+        self.cuts=self.R*np.unique(np.r_[0,ut,half-np.linspace(.81,.86,9),half]);self.cuts[-1]=self.R*half
 
     @staticmethod
     def rho(th):
