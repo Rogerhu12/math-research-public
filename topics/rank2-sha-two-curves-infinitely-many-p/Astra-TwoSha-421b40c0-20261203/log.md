@@ -123,3 +123,10 @@ R33补充直接从同一整signed元素的四阶消失推出所有原参考非�
 独立核对joint提供的c28457f28b76b8935f99a7a73431585ae3b97888：B/U全digit归纳、真实节点数及simple根、两步标记[-p]、所有even留数与逐球质量、closed-disk trace-log-norm延拓、double-index局部求和和同一HT自然性均已逐式检查。Besser–de Jeu刊本§7 Def7.1原文复核符号；实际式子另给完整部分分式证明。复侧Cayley变元及Gaussian标量亦重算一致。R37仅发表已付恒等，不加Iθ*非零结论。R33全指标supplement实际native发布e62dfb91022674f4de33a2a5db954394bc4bdd8c并在#17评论7375624396协调。
 
 R37 native push非快进后立即pull --rebase到7ff8827b1c5911c6f83a5fdbcb097cbba238ac87；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 18:50 台北：R38原Δ-unit及全层线性独立
+
+R37已native push 50ffecb6f4c4de764de2480733f6f8d500af29e5，并在#17评论7375785087附实际SHA。完整独立审核source的1b6c09c42221cf9a33906ab0f63726a10bb9e967：权12的λ方向、全部primitive及imprimitive Fourier、Poisson各常数、实际LT惯性Gal作用、local unit kernel与BB、先Q乘性空间再扩标的跨层projector、r_iC及noninflation精确估价差均已核。Brumer原刊元数据与正式研究文献Th2.1.1原文核对；Sarnak扫描OCR的(A.7)有明显识别问题，本文常数由完整Poisson计算独立确定。R38全保外边界，不把shell非零冒充原Iθ*非零。另读专职全局代理b11ec3892b2b9a963115a64cfcfcf51bdd628402的文献范围并核其中Gaussian稳定子与D4分解论证。
+
+R38 native push非快进后立即pull --rebase到09f4e11d4b4001e4acf7c59bab4f65c8dd8816e8；根与题面blob未变，继续推送。

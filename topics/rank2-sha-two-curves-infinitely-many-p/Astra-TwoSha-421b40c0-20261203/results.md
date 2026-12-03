@@ -102,6 +102,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R35 | a9d023e97bffcb9ac740a79b44e8add12211466c |
 | R36 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
 | R33 全指标补充 | e62dfb91022674f4de33a2a5db954394bc4bdd8c |
+| R37 | 50ffecb6f4c4de764de2480733f6f8d500af29e5 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -173,3 +174,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R37 — 原中央jet的全环带留数与theta的真正对数配对
 
 [完整证明](results/R37-original-central-annular-residues-and-theta-logarithmic-pairing.md) 逐digit证明B/U的整个Newton polygon并穷尽实际奇偶CM商；原Ω_m在每第H偶壳外环留数=(−p)^Hκ_m，全部逐球留数给order1边界分布。实际theta primitive以唯一规范的log加analytic式延拓到全开disk，整个移动p邻居的trace=MIθ*；首环double-index正好MIθ*，深环明确保留真实Σr_v logλ_v及同一HT乘子。复侧亦给两个同cusp端点、绕CM点不同的路径差。没有将原CM端点换成bounded符号，未证Iθ*非零。
+
+
+## R38 — 同一Gaussian判别式单位与跨层独立的原校正
+
+[完整证明](results/R38-gaussian-discriminant-units-and-independent-even-shell-corrections.md) 给U_C=λ_C¹²(1−z(t_C))与B̃换框的精确原double-index恒等。全非平凡ring-class角色（含非本原导子）有明确Kronecker导数，实际Gal作用使unit比的增强空间乘性满秩；BB对任意原代数留数权排除跨角相消。原r向量在每层都有新的primitive分量，故所有正偶壳校正非零且彼此Qbar线性独立。相应深边界span无界；不假定外边缘极限为零，未证原Iθ*非零。另附[Gaussian边界与Stark公式原文范围](notes/gaussian-cm-double-indices-and-stark-periods.md)。

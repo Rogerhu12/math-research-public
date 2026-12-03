@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 18:44 台北更新至 R37 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 18:50 台北更新至 R38 与 R33全指标补充。原 Iθ* 任意非零⇒usual有限已由#17 R16付清；本会R33精确原群环插值、R34周期、R35真实HT非零、R36真实球面原函数均已发表，仍缺原Iθ*的无限非零。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -223,3 +223,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R37：已付原全盘与所有真实边界
 
 [R37](results/R37-original-central-annular-residues-and-theta-logarithmic-pairing.md) 证明B/U全部Newton polygon，各零点都是原实际奇/偶CM商。原中央jet在第H外环的Laurent留数=(−p)^Hκ_m；theta原primitive在全disk去掉even poles后有兼容log延拓，其完整p邻居迹恒MIθ*。首环double-index恰MIθ*，第H深环则为M(Σ_{j≤H}p^(2j))Iθ*−Σ_{even v}r_v logλ_v，保留原相对HT标量。此式没有边缘极限或boundedness前提。实际边界质量在每个开球无界，不能等同R36的bounded cusp符号。继续处理这些原深边界校正与全局次级类；R38的Δ-unit精确换框和全部校正非零正独立核查。
+
+
+## R38：原Gaussian单位已给全部有限壳校正非零
+
+[R38](results/R38-gaussian-discriminant-units-and-independent-even-shell-corrections.md) 在同一实际CM商取U_C=λ_C¹²(1−z(t_C))；改B̃=B(1−z)^(1/12)不改原I及首环MIθ*。深环O_H=M(Σ_{j≤H}p^(2j))Iθ*−(1/12)Σ_{h≤H}L_{2h}。每L_{2h}=Σr_C logU_C非零，全部层Qbar线性独立，证明保留真实r_C并以整组单位的BB处理所有跨角色相消。由此O_0,...,O_H的span至少H维；任意Iθ*=0仍允许该边界式。缺口是原外边界的另一个严格全球关系，不是有限壳或单一角色非消失。现继续原weight2/secondary比较；[文献范围](notes/gaussian-cm-double-indices-and-stark-periods.md)已排除直接套RM稳定子、adjoint取值或不存在的单一Robba外端。
