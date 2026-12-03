@@ -19,7 +19,7 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [完整位置方程](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：全周单位切向闭原函数，从真腰到真极同一XYZ，余两Gram；极强制φ₂=−aHsin2u/2−a²sin4u/4及K0=H²−a²。[一个刚性材料盘](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)就足在原全同g宏/厚严格余量下制造δE>0，无须两刚区/五标。
 **[首完整wide已验且不达标](notes/R938-the-actual-complete-wide-waist-and-all-quarter-phase-metric-errors.md)**：47055779241两fit存188controls b69ebc.../3531；47058176406/job144086724681零fit/PDE完成三持出与全角对。相位误差.50039/.51093/.51074，最优公共钟仍.20015/.20356/.20347；κmax约7在近腰t≈.0092，最大Gram约.44在t≈.56。D样点下界2.76322、半弦.935169不能代全D上界；有限法球非reach下界。summary28007/6983a0b0，art15696296657/7171606/403ce5fe。下一新位置保真腰并以E角变化/F为目标及厚度门；不再重复此候选fit/验证。
 
-**[新的完整夹紧帽](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)入口已推**：源5789910/SHA51921dd9、配置9cb0b39、wf0839893；保6fd6全75圈到t*=.326517005及原共同g，外区从188图的固定3840角Cartesian位置作三主迹Hermite续接，再拟真XYZ与正则极参数。全部角导由同一X/Xt/Xtt系数得出，真连续尾修正有明确公式但未量化，有限缝差单报。两新fit(25,480,48)/(39,768,96)，三持出加五布局独立导数；原PDE/12位置读/2旧fit均0。共同E/P的48固定标号不随验证改度量，曲率双Loewner锥、法弦及D=3门同时进目标；未预判成功。
+**[新的完整夹紧帽](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)入口已推**：首47061851687仅2数/全向量schema比较失败、0fit；修复源fad684c/SHA3a039403、配置4e1f69a、wf0839893；保6fd6全75圈到t*=.326517005及原共同g，外区从188图的固定3840角Cartesian位置作三主迹Hermite续接，再拟真XYZ与正则极参数。全部角导由同一X/Xt/Xtt系数得出，真连续尾修正有明确公式但未量化，有限缝差单报。两新fit(25,480,48)/(39,768,96)，三持出加五布局独立导数；原PDE/12位置读/2旧fit均0。共同E/P的48固定标号不随验证改度量，曲率双Loewner锥、法弦及D=3门同时进目标；未预判成功。
 
 ## 原熵皮路线已作决定
 
