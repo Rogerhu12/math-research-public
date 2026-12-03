@@ -755,6 +755,67 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_angular_two_parents_closed": {
+      "receipt": "results/contact_F15_angular_returned_4f20805d.json",
+      "run": 47057163366,
+      "source_angular_rule": "G5x256 to G5x512",
+      "new_equilibria": 0,
+      "independent_global_and_original_regions": true,
+      "space_qualified": false
+    },
+    "source_H060_K49_three_states_returned": {
+      "receipts": [
+        "results/free_shell_H060_full90_K49_source_receipt_4f20805d.json",
+        "results/free_shell_H060_well30_K41_K49_source_receipt_4f20805d.json",
+        "results/free_shell_H060_zero90_K41_K49_source_receipt_4f20805d.json"
+      ],
+      "run": 47057163366,
+      "radial_qualified": true,
+      "adjacent_space_qualified": false
+    },
+    "H010_phase5_K41_source_returned": {
+      "receipt": "results/free_shell_H010_phase5_K41_F15_source_receipt_4f20805d.json",
+      "run": 47057163366,
+      "radial_qualified": true,
+      "adjacent_K_qualified": false,
+      "phase_carrier_axis_qualified": false
+    },
+    "K17_zero_arc_existing_data": {
+      "receipt": "results/free_shell_H060_K17_zero_unilateral_arcs_4f20805d.json",
+      "new_integrations": 0,
+      "new_equilibria": 0,
+      "trajectory_arrival_required": true,
+      "adjacent_space_qualified": false
+    },
+    "old_F5_analytic_cap_returned": {
+      "receipt": "results/contact_F5_201_290_30deg_returned_4f20805d.json",
+      "run": 47024586442,
+      "source_stationarity_qualified": false,
+      "not_a_parent_of_main_F15": true
+    },
+    "batch22_actual_parent_space_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch22.json",
+      "request_sha256": "1158a58735296e7cea31b6a3227e2ef70ca0bc742673c377f6aa955378390f71",
+      "jobs": [
+        "contact-F15-30deg-increasing-K12-to-K16",
+        "contact-F15-30deg-decreasing-K12-to-K16",
+        "contact-F15-physical-two-extrema-source-G5t512",
+        "source-H010-phase5-K41-F15-to-F7p5",
+        "source-H060-full90-K49-to-K57",
+        "source-H060-well30-K49-to-K57",
+        "source-H060-zero90-K49-to-K57"
+      ],
+      "status": "prepared",
+      "global_gaps": "notes/global_4f20805d/GAPS.md",
+      "optional_held_support_readback_new_integrations": 0
+    },
+    "engineering_original_gate_scope": {
+      "source": "REPORT.md sections 9.1, 11.1 and 11.6",
+      "audit": "notes/global_4f20805d/GAPS.md",
+      "smaller_signed_extrema": "supplementary diagnostics",
+      "old_strict_joint_counts_preserved": true,
+      "finite_precision_not_proof": true
+    },
     "H150_K25_two_full_archives_received": {
       "receipt": "results/free_shell_H150_K25_two_cases_received_4f20805d.json",
       "run": 47054153314,
