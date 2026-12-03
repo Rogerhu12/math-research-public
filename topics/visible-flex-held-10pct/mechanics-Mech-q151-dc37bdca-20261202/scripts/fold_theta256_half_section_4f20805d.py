@@ -114,7 +114,7 @@ def spectrum(data,D,lift,w0,h,lowest_probe):
         res=np.linalg.norm(direct-lo*z[:,None],axis=0)
         error=float(max(np.max(abs(rv-lo)),np.max(res)))
         ambiguous=gap<=error
-        audit['lowest_specific_test']=dict(steps=[1e-4,5e-5],rayleigh=rv.tolist(),
+        audit['lowest_specific_test']=dict(column_labels=['analytic_HVP','centered_FD','centered_FD'],steps=[None,1e-4,5e-5],rayleigh=rv.tolist(),
             residual_l2=res.tolist(),observed_error=error,margin_resolved=not ambiguous)
     audit['fixed_section_minimum_resolved']=bool(lo>1e-7 and not ambiguous)
     absolute_gap=float(np.min(abs(values)))
