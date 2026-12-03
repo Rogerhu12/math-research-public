@@ -22,7 +22,7 @@ def circle_primitives(f):
     k=np.arange(n//2+1);spec=np.fft.rfft(f-m[...,None],axis=-1)
     out=np.zeros_like(spec);out[...,1:]=spec[...,1:]/(1j*k[1:])
     if n%2==0:out[...,-1]=0
-    p=np.fft.irfft(out,n=n,axis=-1);p-=p[...,:1]
+    p=np.fft.irfft(out,n=n,axis=-1);p-=p[...,:1].copy()
     u=2*np.pi*np.arange(n)/n
     return p+m[...,None]*u,m
 
@@ -61,7 +61,9 @@ def interval_cost(b,k):
         else:lo=mid
     i=int(np.argmax(b-lo*k));j=int(np.argmin(b+lo*k))
     gap=max(0.,float((b[i]-b[j])/(k[i]+k[j]))) if (k[i]+k[j])>0 else 0.
-    return gap,[i,j],[float(np.max(b-k*hi)),float(np.min(b+k*hi))]
+    return dict(attained_pair=gap, witnesses=[i,j], lower_bisection=lo,
+                upper_bisection=hi, width=hi-lo,
+                common_b_interval=[float(np.max(b-k*hi)),float(np.min(b+k*hi))])
 
 
 def arc_coordinates(jets,g,u):
