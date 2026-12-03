@@ -1,0 +1,164 @@
+name: Package the unchanged bf5e family and its terminal certificate
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-package-registered-family.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-package-registered-family-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: e11db68183f6a88fb42c8e26fbc28088e64da0e4
+  RULES_READ: e11db68183f6a88fb42c8e26fbc28088e64da0e4
+jobs:
+  exact_saved_mesh_and_proof_binding:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: |
+          topics/visible-flex-held-10pct/scripts/resume_980f70e5
+          topics/visible-flex-held-10pct/results
+        persist-credentials: false
+    - uses: denoland/setup-deno@v2
+      with:
+        deno-version: v2.9.6
+    - name: Freeze the consumer and both already proved mathematical versions
+      run: |
+        set -euo pipefail
+        Q="$RUNNER_TEMP/final-bf5e-package-source"
+        P="$RUNNER_TEMP/final-bf5e-package"
+        A="$RUNNER_TEMP/final-bf5e-paid-inputs"
+        mkdir -p "$P" "$A/frozen-proofs"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5" "$TOPIC/results"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+        git fetch --no-tags --depth=1 --filter=blob:none origin 9db44119fe1cb089993720e50e4006d217d866c0
+        git show 9db44119fe1cb089993720e50e4006d217d866c0:"$TOPIC/results/R298-the-complete-bf5e-marked-closed-family.md" > "$A/frozen-proofs/original-closure.md"
+        git fetch --no-tags --depth=1 --filter=blob:none origin 4bf992e8a5e81cc81bfc2f6f0b7d2eb9d2cc26ad
+        git show 4bf992e8a5e81cc81bfc2f6f0b7d2eb9d2cc26ad:"$TOPIC/results/R298-the-complete-bf5e-marked-closed-family.md" > "$A/frozen-proofs/terminal-tolerance.md"
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$P/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$P/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47086231780
+        artifact-ids: 15708997387
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/meshes
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47047430486
+        artifact-ids: 15690814917
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/cap-proof
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/shoulder-metric
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47064693166
+        artifact-ids: 15699286363
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/shoulder-geometry
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47072135879
+        artifact-ids: 15700534383
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/physical-mean
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47075967508
+        artifact-ids: 15702918801
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/old-bridge
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47077372052
+        artifact-ids: 15705235200
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/old-review
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47063193927
+        artifact-ids: 15698861674
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/original-packet
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47080837798
+        artifact-ids: 15706718722
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/complete-endpoint
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47084194820
+        artifact-ids: 15706374485
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/paid-moments
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47084596168
+        artifact-ids: 15706294917
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/new-bridge
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47085102824
+        artifact-ids: 15708366109
+        merge-multiple: true
+        path: ${{ runner.temp }}/final-bf5e-paid-inputs/new-review
+    - name: Check every saved face exactly and bind the complete original-tolerance ledger
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/final-bf5e-package-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/final-bf5e-package"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- deno run -A --v8-flags=--max-old-space-size=2048 "$S/package_bf5e_registered_family.cjs" "$RUNNER_TEMP/final-bf5e-paid-inputs" "$P/bundle"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-registered-family-delivery-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/final-bf5e-package
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
