@@ -5,12 +5,27 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "serial-H150-h080-P-F24-L24x32-47022767452",
-  "at_utc": "2026-12-03T04:06:59.034269+00:00",
-  "elapsed_s": 180.602770413,
+  "at_utc": "2026-12-03T04:10:26.304248+00:00",
+  "elapsed_s": 387.872741767,
   "process_returncode": null,
-  "output_lines": 1,
+  "output_lines": 24,
   "last_output": [
-    "native_grid_verified f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477 87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3 verified_original_cap_witness"
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 120.0, \"C_mm\": -2.3540923770942944e-17, \"native_U_J\": 0.10770139518633547, \"state\": \"d864ea0ccec0355ef0f54c2a8f3ceea69afa57d7a24c5a9e58b76fde8a0c806d\", \"predecessor\": \"d864ea0ccec0355ef0f54c2a8f3ceea69afa57d7a24c5a9e58b76fde8a0c806d\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 127.5, \"C_mm\": -2.625648871925693e-17, \"native_U_J\": 0.10770139518633547, \"state\": \"d864ea0ccec0355ef0f54c2a8f3ceea69afa57d7a24c5a9e58b76fde8a0c806d\", \"predecessor\": \"d864ea0ccec0355ef0f54c2a8f3ceea69afa57d7a24c5a9e58b76fde8a0c806d\"}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 3.2336833477020264}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 5.11269211769104}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3500, \"states\": 1, \"elapsed_s\": 6.910153865814209}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 960, \"total\": 3500, \"states\": 1, \"elapsed_s\": 8.697131633758545}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1280, \"total\": 3500, \"states\": 1, \"elapsed_s\": 10.49289059638977}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1600, \"total\": 3500, \"states\": 1, \"elapsed_s\": 13.381160497665405}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 1920, \"total\": 3500, \"states\": 1, \"elapsed_s\": 16.59193229675293}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2240, \"total\": 3500, \"states\": 1, \"elapsed_s\": 19.79875087738037}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2560, \"total\": 3500, \"states\": 1, \"elapsed_s\": 23.018893480300903}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 2880, \"total\": 3500, \"states\": 1, \"elapsed_s\": 26.223878860473633}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 3500, \"states\": 1, \"elapsed_s\": 29.428509950637817}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 0, \"total\": 332, \"states\": 1, \"elapsed_s\": 32.35376310348511}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"cap\", \"completed\": 320, \"total\": 332, \"states\": 1, \"elapsed_s\": 34.04857301712036}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 34.15011668205261}"
   ],
   "status": "progress only; not acceptance"
 }
