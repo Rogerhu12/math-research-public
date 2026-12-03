@@ -1,0 +1,19 @@
+{
+  "schema": "q151-actual-M11-low-fields-G5-angular-union-v1",
+  "scope": "Read the missing odd-128 G5 material orbit at the two actual M11/L3 well30 and zero90 fields. Preserve original even-128 arrays and original reported projections. Compare both angular rules in the same current complete and retained M9 physical spaces. No new equilibrium, natural matrix, deformed Hessian, spectrum, or stability classification.",
+  "actual_M11_plan": {
+    "path": "parameters/amplitude_H060_two_actual_M11_low_angular_inputs_4f20805d.json",
+    "sha256": "bf423f4cedb9892bb27eceb38afe4eb5e30a91ae35ecfdaade670409e225b67b"
+  },
+  "source_restorer_sha256": "96b84a3a6b51a855d0f2de0118071493cb287fb9f90290ca3bd933663d765471",
+  "half_orbit_core_sha256": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+  "cases": [
+    "well30",
+    "zero90"
+  ],
+  "thickness_mm": 0.6,
+  "source_stationarity_gate": 0.00002,
+  "adjacent_relative_gate": 0.02,
+  "retained_metric": "Current signed M11/L3 natural matrix restricted to the full 5943-coordinate M9/L3 physical space, with the original M9 reported norms retained separately.",
+  "original_even_source_reintegrated": false
+}
