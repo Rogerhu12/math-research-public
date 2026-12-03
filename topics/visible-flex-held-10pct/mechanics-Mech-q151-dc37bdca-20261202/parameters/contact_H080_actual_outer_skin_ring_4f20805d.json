@@ -1,0 +1,45 @@
+{
+  "schema": "q151-frozen-compliant-270-degree-outer-skin-ring-v1",
+  "source": {
+    "run": "47136847566",
+    "case": "contact-H080-compliant-free-270-source-and-actual-K24-pair",
+    "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+    "receipt_path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/run.json",
+    "receipt_sha256": "a1d5400633132ee6c32f34186e30b364ca35030a9656bc997f09309480aa6256",
+    "artifact_id": 15744614643,
+    "zip_bytes": 6158292,
+    "zip_sha256": "04e6040f4b4083ac7313ca1ca7fdb5efb10942086325977b3a1d7dc53bb8f8a6",
+    "worker_sha256": "d28013eaac8f7245eb03754dfc0b2b861646c8f9c198f1f81b941dbec483b97e",
+    "summary_member": "compliant_source_summary.json",
+    "summary_sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5",
+    "endpoint": "states/daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860.npz",
+    "endpoint_sha256": "daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860",
+    "x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "d_sha256": "33f7d64755598eff62432a8fa33bc108112955ab1a6518cb3c7d0cb1206cda16"
+  },
+  "native_control": {
+    "index": 54,
+    "theta_deg": 270,
+    "h_mm": 0.8,
+    "nr": 16,
+    "nt": 128,
+    "K": 12,
+    "M": 8,
+    "gap": "compliant",
+    "end": "free",
+    "finger_stiffness": 1,
+    "penalty": 128,
+    "contact": [
+      48,
+      1536
+    ]
+  },
+  "sample_angular_nodes": [
+    256,
+    512,
+    1024
+  ],
+  "primary_max_harmonic": 2,
+  "sensitivity_max_harmonic": 4,
+  "scope": "Read the actual outer skin at each registered maximum-pressure material ring. Report remaining inward displacement after a material-angle least-squares background through harmonic two, with mean, onefold and twofold contributions stated separately. Compare a fit to the whole ring, a fit outside the actually touching material, and a higher-harmonic background through four. These are geometric decompositions of one physical field."
+}

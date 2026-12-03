@@ -325,6 +325,22 @@ def run(a):
     return 0
 
 
+def read_soft_ring(a):
+    dest=a.out/'held_h080cf_ring';dest.mkdir(parents=True,exist_ok=True)
+    grid=a.grid_dir/'held-h080-ring';grid.mkdir(parents=True,exist_ok=True)
+    worker=BASE/'scripts/contact_H080_actual_outer_skin_ring_4f20805d.py';plan=BASE/'parameters/contact_H080_actual_outer_skin_ring_4f20805d.json'
+    status=dict(new_equilibria=0)
+    try:
+        check(digest(worker)=='2c47484f6226de8ecc5918928585c50ed2d456b96319e9f632bdc854be8521e6' and digest(plan)=='5a937b6bbb7dd3bc2fda7dcf41eae147862ad3f45bab188d537997114309520f',
+              'Different independent material-ring reader')
+        result=subprocess.run([sys.executable,str(worker),'--cache',str(a.cache),'--grid-dir',str(grid),'--out',str(dest),
+                   '--plan',str(plan),'--plan-sha256',digest(plan)],check=False,timeout=450)
+        status.update(completed=result.returncode==0,returncode=result.returncode)
+    except Exception as exc:
+        status.update(completed=False,error=type(exc).__name__,message=str(exc)[:400])
+    save(dest/'independent_stage.json',status)
+
+
 def main():
     pr=argparse.ArgumentParser(description=__doc__)
     for name in ('out','cache','grid-dir','parent-plan'):pr.add_argument('--'+name,type=Path,required=True)
@@ -332,6 +348,7 @@ def main():
     pr.add_argument('--kernel-cache-mib',type=float,default=6500.);pr.add_argument('--tile-rings',type=int,default=4)
     pr.add_argument('--screen-only',action='store_true',help='Read the complete enriched derivative and per-harmonic physical directions without relaxing')
     pr.add_argument('--resume-artifact-id',type=int);pr.add_argument('--resume-zip-sha256');pr.add_argument('--resume-sha256')
+    pr.add_argument('--read-H080-material-ring',dest='read_ring',action='store_true')
     a=pr.parse_args()
     if min(a.minutes,a.tile_rings)<=0 or not (bool(a.resume_artifact_id)==bool(a.resume_zip_sha256)==bool(a.resume_sha256)):
         pr.error('Invalid physical run budget or resume identity')
@@ -341,6 +358,10 @@ def main():
         save(a.out/'failure_small.json',dict(type=type(err).__name__,message=str(err)[:600],
              frames=[dict(file=Path(k.filename).name,line=k.lineno,function=k.name) for k in traceback.extract_tb(err.__traceback__)[-6:]]))
         raise
+    finally:
+        if a.read_ring:
+            try:read_soft_ring(a)
+            except Exception as exc:print('Independent compliant-ring reader:',type(exc).__name__,str(exc)[:300],flush=True)
 
 
 if __name__=='__main__':sys.exit(main())
