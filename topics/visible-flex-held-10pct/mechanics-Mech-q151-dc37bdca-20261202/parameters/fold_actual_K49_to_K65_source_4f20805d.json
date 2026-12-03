@@ -1,0 +1,30 @@
+{
+  "schema": "q151-actual-original64-K49-G5-to-K65-source-fold-v1",
+  "fold_plan": "parameters/fold_source_center_4f20805d.json",
+  "fold_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "previous_driver": "scripts/fold_actual_K33_to_K49_source_4f20805d.py",
+  "previous_driver_sha256": "e26ceeda7b12dfc74c2fb524ea2ede755d7c0016ebe6c971b4bfba163921316c",
+  "parent": {
+    "producer": "47102319913/1/fold-source-a90-actual-K33-to-K49-G3-G5/15720691611/2cb0fc2ae31dd581353354e6c1582905d86847abcac900283e578a22718b3d66",
+    "receipt_sha256": "3848a986cccf4b336f4fc2ce33eaa87dee49af659f7f784c5439707f95fa1579",
+    "document": "G5/progress.json",
+    "document_sha256": "4acb06c2259478a9beaa722bda829ee85ada32522925d1cc17357beb35472a49",
+    "rule_pair": "rule_pair.json",
+    "rule_pair_sha256": "c646810be002d0773f53c5b5fba33af538f15dc59d101717857f620b4ab98ecb",
+    "state_member": "G5/states/dfcb9cc89f7a4ed3a33620484fbd5a406dafbc6b074256703c52b9ab3351056c.npz",
+    "npz_sha256": "dfcb9cc89f7a4ed3a33620484fbd5a406dafbc6b074256703c52b9ab3351056c",
+    "x_sha256": "387ef1b2e9e6ced0a8884a502cdd3bbafe3f85a2244db1c3a48c003a203be3ce",
+    "K": 49,
+    "order": 5,
+    "h_mm": 0.014941683861767852,
+    "C_mm": 8.358199208527287
+  },
+  "target_K": 65,
+  "source_orders": [
+    3,
+    5
+  ],
+  "source_angular_points": 128,
+  "original_material_control_unchanged": true,
+  "scope": "Continue the authenticated K49/G5 fold on the same 64-ring H150 material controls, same 855 source spans and the 128-angle rule. The finer-level critical thickness is tested against K49 with a 2% fine-value denominator. Center energies and strain extrema are recorded separately across the two different thicknesses. Side branches and the angular peak axis retain their own evidence."
+}

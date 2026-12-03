@@ -1,0 +1,18 @@
+{
+  "name": "fold-source-a90-actual-K49-to-K65-G3-G5",
+  "script": "fold_actual_K49_to_K65_source_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_actual_K49_to_K65_source_4f20805d.json",
+    "--request-sha",
+    "6bf561c641dadddb3853dcb0025312eb40e01923ce9f54a94e99398d4cceb3be",
+    "--minutes",
+    "280"
+  ]
+}
