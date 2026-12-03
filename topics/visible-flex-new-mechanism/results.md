@@ -542,3 +542,8 @@
 ### 同一个冻结Codazzi势控制整个实际位置的度量和六jet（2026-12-03）
 
 [完整证明](results/R938-one-frozen-Codazzi-potential-bounds-the-full-physical-shoulder-Gram-and-recovers-its-six-jets.md)。冻结C¹ F后H/J由同F精确积分，两Codazzi恒等。真实Gauss缺陷w给角联络失配a=−∫wN，再给Δ=X_u−pe和整Gram算子界≤2d+d²，d为|w|的双径积分除p；不除L。另给a_u、Δ_u和完整有符号真实六jet，不能把规定二形当缺陷非零时的实际II。两宽腰真实archives可0PDE作此全域后验。
+
+
+### 保留原解析外皮的自由圆作用须通过曲率盘检验（2026-12-03）
+
+[准确障碍与解析认证条件](results/a-gaussian-curvature-disk-tests-whether-the-original-exterior-can-remain-in-a-free-circle-carrier.md)：闭环面自由等距S1的轨道不可缩，故闭盘内点的±K不能严格高于整边界。给真正熵零图存在、原外域间隔与K的有向公式。d883/e0be/e5b3首次只读既有19969谱、wholemesh和真γ定位有限候选盘；顶点gap和浮点投影winding只作候选，不把它当解析障碍或其他flex排除。
