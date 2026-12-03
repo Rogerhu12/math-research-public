@@ -39,3 +39,5 @@
 - 2026-12-04 02:49 台北：完成R18精确class-group/compact阶恒等式，主代理与global独立逐行核中心标量、Ext权、普通/惰性local H¹以及原strict标记的transgression双向。不把类群量的定义当非零或原Sha上界。
 
 - 2026-12-04 02:52 台北：完成R19，从所有usual residual类而非仅四点得到类群乘积界；进一步独立ray域两侧夹和完整PT给t/s精确取整。保留e_d=0（原点modp局部可能全零）。跨p上界未获，GAPS同步记录此量不绕过原一次重数。
+
+- 2026-12-04 03:06 台北：完成R20，复核原quartic中心值登记、ACR §4/6.5的实际权重/特征/分裂条件；将直接转移障碍加强至所有Gaussian阿贝尔有限层。区分absolute cup消失与原degree-one类，未得新的研究素数。
