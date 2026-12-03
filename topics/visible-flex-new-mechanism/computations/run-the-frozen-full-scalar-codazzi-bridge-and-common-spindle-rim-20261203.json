@@ -1,0 +1,140 @@
+{
+  "identity": "Strong Gauss, one rigid physical spindle, and full two-sided physical diameter on the returned frozen Codazzi annulus",
+  "source_script": "scripts/r938_frozen_full_codazzi_potential_with_strong_gauss_and_common_spindle_rim.py",
+  "source_git_blob": "a91d7dc39a49ff59160ccf40fa973bc4f69389b7",
+  "dependency_blobs": {
+    "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "parent": {
+    "run": 47002297778,
+    "job": 143897931885,
+    "head": "6d0b3e6f31ea90083c5ca334f66c14e6c51a982b",
+    "artifact": 15676225836,
+    "zip_bytes": 21459593,
+    "zip_sha256": "e4166adc5104fc89e3b3ba226ea78b21254f80af1bbb998cb34b712e3da1cfec",
+    "summary_sha256": "90de27a2954046c6139ff49edc1382615427904b79d1073b2c2d82498379bfb6",
+    "summary_bytes": 70805,
+    "level": 2,
+    "lower_sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b",
+    "bridge_sha256": "e0983a7df108f5d66edc9a04553b6728c436d430bba236b0eaa863bb4e1f97a7",
+    "files": [
+      {
+        "name": "physical-shoulder-2.npz",
+        "bytes": 1874830,
+        "sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b"
+      },
+      {
+        "name": "matched-bridge-disk-2.npz",
+        "bytes": 146483,
+        "sha256": "e0983a7df108f5d66edc9a04553b6728c436d430bba236b0eaa863bb4e1f97a7"
+      }
+    ]
+  },
+  "radial_cells": 7,
+  "angular_top": 40,
+  "levels": [
+    {
+      "iterations": 8,
+      "fit": {
+        "radial": 37,
+        "angular": 96,
+        "seam_steps": 56,
+        "seam_angles": 32,
+        "seam_weight": 1.6,
+        "curvature_goal": 3.5,
+        "curvature_weight": 0.1,
+        "diameter_goal": 2.84,
+        "diameter_weight": 2.8,
+        "damping": [
+          0.00035,
+          0.012,
+          0.15
+        ]
+      },
+      "check": {
+        "radial": 52,
+        "angular": 136,
+        "seam_steps": 80,
+        "seam_angles": 48,
+        "seam_weight": 1.6,
+        "curvature_goal": 3.5,
+        "curvature_weight": 0.1,
+        "diameter_goal": 2.84,
+        "diameter_weight": 2.8,
+        "damping": [
+          0.00035,
+          0.012,
+          0.15
+        ]
+      },
+      "position": {
+        "position_angles": 160,
+        "position_timesteps": 100
+      }
+    },
+    {
+      "iterations": 7,
+      "fit": {
+        "radial": 52,
+        "angular": 136,
+        "seam_steps": 84,
+        "seam_angles": 48,
+        "seam_weight": 1.6,
+        "curvature_goal": 3.5,
+        "curvature_weight": 0.1,
+        "diameter_goal": 2.84,
+        "diameter_weight": 2.8,
+        "damping": [
+          0.00035,
+          0.012,
+          0.15
+        ]
+      },
+      "check": {
+        "radial": 68,
+        "angular": 176,
+        "seam_steps": 112,
+        "seam_angles": 64,
+        "seam_weight": 1.6,
+        "curvature_goal": 3.5,
+        "curvature_weight": 0.1,
+        "diameter_goal": 2.84,
+        "diameter_weight": 2.8,
+        "damping": [
+          0.00035,
+          0.012,
+          0.15
+        ]
+      },
+      "position": {
+        "position_angles": 256,
+        "position_timesteps": 160
+      }
+    },
+    {
+      "iterations": 0,
+      "check": {
+        "radial": 92,
+        "angular": 232,
+        "seam_steps": 152,
+        "seam_angles": 80,
+        "seam_weight": 1.6,
+        "curvature_goal": 3.5,
+        "curvature_weight": 0.1,
+        "diameter_goal": 2.84,
+        "diameter_weight": 2.8,
+        "damping": [
+          0.00035,
+          0.012,
+          0.15
+        ]
+      },
+      "position": {
+        "position_angles": 384,
+        "position_timesteps": 240
+      }
+    }
+  ],
+  "scope": "All levels retain the literal level-2 metric polynomial, spindle, true lower physical field, old terminal responses and coefficients. The final level holds every new scalar potential coefficient. Curvature and two-sided physical diameter thresholds guide fitting. Global reach, global diameter, single-valued physical pole, attainment of the material ratio and change of the unmarked image require additional evidence."
+}
