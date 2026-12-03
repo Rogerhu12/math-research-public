@@ -129,6 +129,7 @@ def prepare(C,A,opt):
     w0=min(.035,.24*minQ/max(1.,1+bounds[0,1]))
     wB=min(.025,.24*minQ/max(1.,1+bounds[1,1]),
            .2*(1+bounds[1,0])*vpB/max(1e-12,np.max(abs(bounds[2]))))
+    if 'fixed_widths' in opt:w0,wB=opt['fixed_widths']
     density=Density(vB,vpB,w0,wB)
     lower=min(1.,1+bounds[0,0],1+bounds[1,0]-wB*np.max(abs(bounds[2]))/vpB,
               *[1+min_scalar(c,bounds) for c in density.centers])
@@ -177,7 +178,9 @@ def radial_landmarks(C,density,local):
                 if abs(root.imag)<3e-7 and -1<root.real<1:
                     result.append(l+(r-l)*(1+root.real)/2)
     result=np.sort(np.clip(result,0,1))
-    return result[np.r_[True,np.diff(result)>2e-9]]
+    keep=result[np.r_[True,np.diff(result)>2e-9]]
+    keep[0]=0.;keep[-1]=1.
+    return keep
 
 
 class RegisteredField:
