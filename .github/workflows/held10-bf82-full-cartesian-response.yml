@@ -1,0 +1,99 @@
+name: Observe the complete bf82 Cartesian cap response
+on:
+  push:
+    paths:
+      - .github/workflows/held10-bf82-full-cartesian-response.yml
+  workflow_dispatch:
+    inputs:
+      jacobian_run:
+        description: Successful run with the complete bf82 quintic directions
+        type: string
+        default: "47030474327"
+        required: true
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf82-full-cartesian-response
+  cancel-in-progress: false
+jobs:
+  whole-cartan-response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+      JACOBIAN_RUN: ${{ inputs.jacobian_run || '47030474327' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-full-space-r256/
+      - name: Pull current main and read both rule identities
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-bf82-spatial"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-bf82-spatial/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-bf82-spatial/source.txt"
+          sha256sum "$SRC/common_cap_quintic_spatial_response.cjs" "$SRC/common_cap_cartan_full_jet.cjs" "$SRC/verify_common_cap_cartan_full_jet.cjs" >> "$RUNNER_TEMP/held10-bf82-spatial/source.txt"
+      - name: Select the already computed full Jacobian artifact
+        id: artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run_id = Number(process.env.JACOBIAN_RUN);
+            if (!Number.isSafeInteger(run_id) || run_id <= 0) throw new Error("Missing Jacobian run");
+            const artifacts = await github.paginate(github.rest.actions.listWorkflowRunArtifacts, {...context.repo, run_id, per_page: 100});
+            const artifact = artifacts.filter(a => !a.expired && a.name.startsWith("held10-bf82-full-quintic-jacobian-")).sort((a,b) => b.id-a.id)[0];
+            if (!artifact) throw new Error("Missing complete bf82 field and directions");
+            core.setOutput("name", artifact.name);
+            core.setOutput("run", String(run_id));
+            core.info(JSON.stringify({id:artifact.id,name:artifact.name,digest:artifact.digest,run_id}));
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ steps.artifact.outputs.run }}
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/held10-bf82-paid
+      - name: Install the actual original Deno version
+        shell: bash
+        run: |
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-paid/annulus/quintic.json" | cut -d ' ' -f 1)" = 56271fdcf9b93dd0d9c0db6d94ceae01506d0c8d0e5b4860ed74f04945af85eb
+          test "$(sha256sum "$RUNNER_TEMP/held10-bf82-paid/inputs/inputs.json" | cut -d ' ' -f 1)" = d888ca5a38be7d8cda94ee2353b12ac33480870b40bcec82444e233231444955
+      - name: Check complete angular and parameter jets against the original position program
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-read "$SRC/verify_common_cap_cartan_full_jet.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            > "$RUNNER_TEMP/held10-bf82-spatial/implementation-check.json"
+      - name: Observe all actual whole-chart Cartesian directions
+        shell: bash
+        run: |
+          "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$SRC/common_cap_quintic_spatial_response.cjs" \
+            "$SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$SRC/parameters/common-full-space-r256/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-bf82-paid" "$RUNNER_TEMP/held10-bf82-spatial" all 1024 2
+          sha256sum "$RUNNER_TEMP/held10-bf82-spatial/response.json" "$RUNNER_TEMP/held10-bf82-spatial/baseline.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-bf82-full-cartesian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-bf82-spatial
+          if-no-files-found: error
+          retention-days: 60
