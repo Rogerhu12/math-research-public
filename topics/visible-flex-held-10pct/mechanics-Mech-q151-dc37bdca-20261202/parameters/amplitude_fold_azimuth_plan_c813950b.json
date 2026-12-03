@@ -1,0 +1,33 @@
+{
+  "schema": "q151-saved-azimuth-fold-plan-v1",
+  "launch": false,
+  "mesh": "H150 P-F24-L24x32 polar_caps",
+  "source_build": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "source_overlay": [
+    "scripts/trace_fold_azimuth_c813950b.py",
+    "scripts/prepare_fold_L48_center_c813950b.py",
+    "scripts/amplitude_fold_coordinate_residual_c813950b.py"
+  ],
+  "steps_deg": [
+    45,
+    40,
+    35,
+    30
+  ],
+  "permitted_smaller_step_deg": "Any positive increment no greater than 5 degrees on the descending route. Use a fresh terminal-parent freeze for each completed hop.",
+  "required_parent": "Sealed actual connected large-lobe maximum/minimum pair and positive-thickness coordinate residual. The first parent must come from H150 alpha45 L24 run47002812090. A different terminal ancestor needs explicit provenance review.",
+  "frozen_fields": [
+    "official terminal run, job, artifact and SHA-256",
+    "numerical source commit and input geometry hashes",
+    "both measured parent stencil Jacobians and coordinate shifts",
+    "original href and strictly positive C,h windows containing source center"
+  ],
+  "positive_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "stationarity": "Both projected norms at most 1e-9, retaining any tighter thickness-scaled gate. Every reported center and same-h root requires genuine original-span Hessian and fixed-section positive inertia.",
+  "forward": "Compare one and two-half angular increments at the parent center controls, use the verified parent Jacobian for the initial (C,h) shift, require true nondegenerate target fold and independent high-amplitude connection.",
+  "reverse": "Return from the true target fold via two half angular increments and relaxed positive (C,h) controls to the original archived center. Measure weighted shape RMS, U, F, K.",
+  "cusp": "Stop for wrong nondegeneracy signs, failed sense/conditioning, changed branch, missed positive window or unresolved return. Refine angular step before classifying an angular termination.",
+  "spatial_gate": "Each accepted result is mesh local. Adjacent h_c and actual barrier difference, G4/G6 and high-amplitude connection remain independent gates.",
+  "software_qa": "Run the self-test subcommand and retain its JSON plus exact source version before launching a physical hop."
+}
