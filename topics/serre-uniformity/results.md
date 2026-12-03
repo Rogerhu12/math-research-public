@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1868：全包的Gaussian环类属、最小实乘分布及次线性基本判别式**：[R1868](results/R1868-Gaussian-ring-class-genus-and-moving-Humbert-discriminants.md)：真Rosati格 $L_t=\{(u,2b):u\equiv tb\bmod p\}$ 的最短平方就是最小原始Humbert判别式，且 $d(A)\le4p/\sqrt3$。全部pp对应 $\operatorname{Pic}(\mathbf Z+2pi\mathbf Z)$ 唯一负属的逆类对。$T<2p$ 时精确化为本原整数对计数；Burgess给 $N_p(T)\sim3T/(8\pi)$，统一于 $p^{1/2+\delta}\le T<2p$。每包另有最大实乘阶的基本判别式 $D\ll_\epsilon p^{1/(2\sqrt e)+\epsilon}$。尚无跨变化Humbert曲面的算术排除。
+
 - **R1867：高CM深度的指定七核精确值及原η二阶门的线性窗口**：[R1867](results/R1867-original-seven-kernel-high-CM-depth-and-linear-Gauss-window.md)：Tsuji互反律在原七类上取全 $E[p]^\times$ 迹；用全部真实 $(p+1)$ 挠点与Verschiebung唯一高极证明有限商的整分母。得 $t_h=v_p(c_{2p-2})<\infty$，其中 $c_n=[R^{(n+1)/3}]\mathcal R^nP$。首层下降至 $c_{p-3}$，且原Gauss窗给 $t_h=v_p(pA_0+A_1)$、$\min(2,v_p\eta)=\min(2,t_h)$。浅三次六谱分支因此有原线性窗的精确判据；全素非零与原完整总行仍未证。
 
 - **R1866：固定一般型三维簇的弱Lang命题足以推出绝对Serre界**：[R1866](results/R1866-fixed-Siegel-threefold-and-weak-Lang-uniformity-gate.md)：令 $H_n=\{\operatorname{diag}(c,c)S^e\}$、$n=3^k$，真全包在 $Y_n=\mathcal A_2[n]/H_n$ 有相容有理粗点提升；任固定真闭集内比例趋零。层次数为 $1080\,3^{7(k-1)}$；Borisov定理使 $n=3^{16001}$ 的光滑射影模型一般型。只需此一个模型的弱Lang不稠密，即得主目标；其算术不稠密仍待。全部真提升位于下一层的单一type-II薄集中，每层仍含固定p=7的伪实有理曲线。
