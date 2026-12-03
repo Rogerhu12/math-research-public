@@ -472,3 +472,8 @@ R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠�
 ### R65补充：双 Robert 刚化边界与原中心角色
 
 交叉 U⁴ 在 ordered tensor 中的非 p 除性不能移到实际 CH0 或 usual Tate cup；后两者在文内分别证明为零。原单中央角色仍含 O 的读数，双中央投影消掉其常数；没有由全局相对边界得到两原指数之和上界。
+
+
+### R67补充：固定 Gaussian 差分提升及其真实算术代价
+
+改用真实椭圆 J 后去掉旧 theta forcing 的 factorial 障碍，但 δ 逆的大素分母仍可被原 numerator 消去。R43 的 tame 满阶 primes 不落入 degree≤n<p 的这些 resonances，故其解析延拓改进尚不能控制该大素尾。多个固定 Gaussian 差分也不共享一个非零原函数。

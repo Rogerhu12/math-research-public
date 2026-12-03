@@ -411,3 +411,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 23:00 台北：R65补充：双 Robert 刚化边界与原中心角色
 
 完成全局双Robert相对Miller边界的符号、Galois角色和刚化核验，精确计算重定中心的Picard p代价，证明实际矩形与杯积消失，保留原首tame格指数作为尚未受控输入。 前条R67-common800 native 47adac30ba2eaa924a740072094e506bbb5ce2ba，实际pull a698d0d050abfbfaea24bcaf1e8d05c76ba8c76b；每次pull核两public规则未变。
+
+
+## 2026-12-03 23:02 台北：R67补充：固定 Gaussian 差分提升及其真实算术代价
+
+核实际原参数中的两次差分、Volkenborn首壳与K*比较、固定椭圆primitive的lcm分母及大/小素分别精确成本。23:00实际private pull到63c68416948583f191d94f9ed6b34da56ee01e54，根blob未变；继续保留原无限目标。 前条R65-double-boundary native 6c0a75575f85a703f7e8f1815e47f53817dca7cb，实际pull 47adac30ba2eaa924a740072094e506bbb5ce2ba；每次pull核两public规则未变。

@@ -58,7 +58,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：47adac30ba2eaa924a740072094e506bbb5ce2ba；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：75cafa93971605aa963b4b9a48f4ecf9376acaf7；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。

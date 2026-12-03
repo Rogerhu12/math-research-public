@@ -387,3 +387,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R65补充：双 Robert 刚化边界与原中心角色](results/R65-supplement-rigidified-double-robert-boundary-and-original-central-character.md)。已证明。构造真实相对 Miller 商 V，严格给 V(X)/V(−X)=R_b(X)^n_a/R_a(X)^n_b 及 χ_D 投影 H/4；单中央权保留 O，双权消常数。重定中心付精确 Picard p 因子；ordered tensor 非零与实际 CH0 矩形/原 local Tate cup 为零逐项分开证明。
+
+
+- [R67补充：固定 Gaussian 差分提升及其真实算术代价](results/R67-supplement-fixed-gaussian-difference-lifts-and-their-arithmetic-cost.md)。已证明。在原代数 t 坐标解 δU₁=J、δU₂=U₁；真 Volkenborn 轨道均值证明 U₂ 越过第一奇壳恰当原 K*=0。原椭圆 J jets 仅 lcm 分母；逐 p≤n 成本 O(n²/log n)，p>n 精确原 cokernel 保留，未把候选二次量当已获分母下界。

@@ -208,3 +208,6 @@ R67-common800：在同一A和同一fine source上寻找能约束两指定有限�
 
 
 R65-double-boundary：后续只接受保留原 O 值与实际双中央角色的全局配对。不得把 ordered tensor 的 U⁴ 当作 CH0 矩形或 usual 局部杯积的非零值；该捷径已经逐项排除。
+
+
+R67-difference：寻求固定 U₂ 的真实大素分母下界或另一全球代数化准则；需利用原 elliptic J 与 algebraic A 的实际关系，不能从Lucas分母候选高度直接得实际系数高度。
