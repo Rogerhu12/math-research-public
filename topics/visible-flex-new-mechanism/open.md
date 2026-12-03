@@ -129,3 +129,8 @@ b780 完整证明已核，固定有限空间的时间多项式不再继续加阶
 ## 2026-12-02：从真实宽接入和完整非线性肩继续
 
 .03 quintic已有actual严格失厚证；转.06新真实闭carrier，两新shape首物理状态后再定连续rim/固定缝/外域g。原.03固定seam小量有向见证仍完成，以排固定缝类。温和真腰floor.30让全负肩有明确c=1e−10和.10长度，闭比较已有宏幅/厚度/δE，但远cap同g仍要实际解。利用整球盘Dirichlet及全环面积收支，求真实全角Gauss与完整边界函数，不能以若干矩或另一g替代。共同Γ/G两候选已非SPD，下一设计必须全域保正，冻结后才做同g精化。
+
+
+### 2026-12-03：实际闭torus的全周期材料流已经成立
+
+新 results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md（原审稿8163efd，root修正五标避材证的来源措辞）已由root、cap、exact全核。全外域调和函数无临界点、与真肩横坐标拼接、按叶积分归一化给C²周期全流；不能用一般C¹场ODE代替混合正则性证明。真实五标在|u|=3/400、全部原O3材证在|u|=3/200，support半宽<3/400严格避证。闭族实际δmat>.3D且δE>0。现在继续真正几何/叶联合设计，以精确 logQ 差与AC差控制整个相位区间的固定g相对Gram，并另证全时reach≥.1D；不能把已证明的某正reach升级为数值厚度。
