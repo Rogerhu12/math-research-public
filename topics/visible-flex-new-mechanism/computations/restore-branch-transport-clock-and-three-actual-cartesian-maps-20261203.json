@@ -35,7 +35,7 @@
     },
     {
       "path": "scripts/r938_restore_the_released_clock_and_measure_the_three_clamped_positions_in_physical_length.py",
-      "blob": "77e738339b53ec61ea289edc57d3d609b1242104"
+      "blob": "aa9a4cdac692e9cc8c9fc6ab627240f3f92b6ee1"
     }
   ],
   "axis_config": "computations/hairpin-three-spindles-full-registered-torsion-20261203.json",
