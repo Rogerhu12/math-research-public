@@ -367,3 +367,9 @@
 
 [完整证明](results/R938-both-physical-tangent-balls-on-the-entire-positive-cap-from-its-true-rim.md)a0fa经root/cap/exact全文核。真实正盘的s∫√(L²+M²)<2π及c+(LM′−ML′)/(L²+M²)>0保证其物理Gauss rim在开半球且严格球凸；全盘Gauss面积2π(1−c)<2π排除下半球，gnomonic度数给全盘球凸单片。利用全部盘内主半径≥r*=1/maxrimκ沿真实短大圆积分，任意两真盘点躲两半径r*的开切球；并证明实际盘嵌入。没有将带边界面的reach或帽外远弦算作完成。
 
+
+
+### 真肩可独立改变高度与材料叶（2026-12-03）
+
+[完整真图定理](results/free-ruling-heights-and-material-foliations-inside-the-proved-closed-torus.md)0b32已root全文核：|z|<.045、内带零与真外rim二jet匹配给整个闭C²嵌入/同拓扑，双改点距离<2.05、改点到旧外域<1.965均保D≤2.194512728606014。真实形变化Y+vN+ψB以1+ψ_t>0和全高界控制；有限flat模态的绝对系数守卫对整个空间成立。全时leaf Q与AC只需存下的实际位置二jet，曲率约束是同一点真实Hessian的2×2矩阵区间。实际浮点frame不得代真Frenet证，全局reach仍另需。
+
