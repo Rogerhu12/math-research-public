@@ -301,3 +301,6 @@
 
 
 [同球内真正旋转尾与加速度约束](results/R938-rotation-equivariant-tails-in-the-original-ball-and-their-physical-acceleration-constraints.md)：镜轨有限均值给精确旋转位置，非负径权保持原球及真极C²。给定权及一导，完整双侧2×2曲率条件是二导的闭半空间交（含Schur零枢轴）；固定原角另有必要二次Q检验。若自由更标为真弧长，固定circle Gram恰需Y_t·k_c及横向速度平方S各圈恒定，分别对权一导线性/二次；C²更标用角分部不索三导。须实际积分出全径可行轨，尚无新实体接受。
+
+
+[两峰完整实返：七方向十真步均未接受](notes/R938-the-second-angular-peak-and-seven-working-directions-on-the-same-wide-sphere.md)：47135920300/job144357856152在同7394加21×768新圈，六jet重合差<2.88e−14，真κ峰升到3.55760246979、.306κ−1=.08862635575；共同误差/相位仍.04430258849/.09200795698。1127几何列、0钟列，七稀疏LP工作目标负但全角法帽及导数信赖严重超标，十实际分数均不三项改善；三整图字节不变。不得把新采样峰变化当曲面改变，也不得重复七LP。
