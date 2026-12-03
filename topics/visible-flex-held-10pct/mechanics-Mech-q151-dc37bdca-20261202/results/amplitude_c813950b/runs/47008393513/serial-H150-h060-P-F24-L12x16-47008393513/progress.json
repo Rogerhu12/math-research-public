@@ -5,12 +5,22 @@
   "level": "P-F24-L12x16",
   "mode": "cycle",
   "label": "serial-H150-h060-P-F24-L12x16-47008393513",
-  "at_utc": "2026-12-03T02:30:51.484922+00:00",
-  "elapsed_s": 180.67952138,
-  "process_returncode": null,
-  "output_lines": 1,
+  "at_utc": "2026-12-03T02:32:21.091861+00:00",
+  "elapsed_s": 270.286455432,
+  "process_returncode": 0,
+  "output_lines": 11,
   "last_output": [
-    "native_grid_verified 0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01 69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750 verified_original_cap_witness"
+    "native_grid_verified 0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01 69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750 verified_original_cap_witness",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 52.5, \"C_mm\": 7.035715470118431e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 60.0, \"C_mm\": 6.308049919661511e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 67.5, \"C_mm\": 5.150501191725041e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 75.0, \"C_mm\": 3.6419543191781697e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 82.5, \"C_mm\": 1.885214278393392e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 90.0, \"C_mm\": 8.920215399244848e-35, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 97.5, \"C_mm\": -1.8852142783933906e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 105.0, \"C_mm\": -3.641954319178171e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 112.5, \"C_mm\": -5.15050119172504e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 120.0, \"C_mm\": -6.308049919661508e-19, \"native_U_J\": 0.04704531312210311, \"state\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\", \"predecessor\": \"1da393c7e64b06d18a55215bb418ed77e4ffb4774cd34b6ded7ec3e6893176a9\"}"
   ],
   "status": "progress only; not acceptance"
 }
