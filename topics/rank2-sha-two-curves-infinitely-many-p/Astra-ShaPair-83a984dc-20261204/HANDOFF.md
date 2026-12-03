@@ -31,7 +31,17 @@
 
 ## 已证结果与当前缺口
 
-本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。R4 进一步证明纯角扩张保持两原通常Kummer条件，并得到真实∂_z:S137→S219*及原MW严格行的compact cup公式；中项非de Rham的period-ring步骤与端点Poitou–Tate已独立二审。∂的秩/杯积非零仍未付；即使单项非零，还需约束中间Selmer或连接秩与原Sha余秩的定理。R5由原Fricke全旗得到α137=4(1+τ)U、α219=4(1−τ)U，两者联合奇阶等于同一半属迹U的奇阶。R6算出两真实导数的联合除点群，在全CM torsion域上仍为两个实际阶的直积，未假定跨p Cartan无交。R7用固定秩一补点把已非零原类的通常Sha指数界加强为p^(e−b)，并给每一有限集合外的补点局部阶供应；反向b>0仍未证。R8进一步核Kato14.2/14.16/14.21/14.22与CM15.23，得除固定有限p外、所有深度同步的角向整Selmer零、局部奇异同构和compact检测；原椭圆格的比较逐p取保格，仅到当地单位。R9证明两原usual Selmer的absolute tensor cup除有限p外所有深度均零，保留compact局部标记不受此结论约束。R10核KLZ8.1.7及真实CM族，证明原ordinary BF角投影在两权和圆分的全部形式阶均零；固定两权后整份原类适用#17R22的除因子，但只有原奇二次方向。R11逐cochain给cross rational equivalence到原compact杯积的完整标记公式，并用唯一Frobenius-fixed局部lift固定减项；原cross cycle仍缺。R12将固定已播种p的所有深度原一次类写成同一个整交替双向量的收缩，给补点/原点约化阶的精确公式；不移除原种子假设。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
+已证完整文件和精确范围见 results.md；以下仅列接口。
+
+- R1–R2：完整 mixed Hom 的有限 Selmer 为零；p 松弛有奇 Artin 与角向两线，重量三 Kato 类实际生成角向线。
+- R3、R5：共同 F=Q√−150015 的原32旗给两完整属类；任何正p阶给原通常Sha指数界，且 α137=4(1+τ)U、α219=4(1−τ)U。
+- R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
+- R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
+- R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
+- R11：cross rational equivalence若给定，真实relative regulator减去指定局部lift恰给原compact cup；原cross cycle未构造。
+- R12–R13：深层测试完整有限Selmer群，消去统一p幂后，所有原一次导出类无条件都是原有理点Kummer；整导数在各好主部给唯一有理点剩余，汇成profinite交替双向量。尚未证明其非零分量有无穷多个，也没有把它与一个非零有理双向量比较。
+
+专职global与主代理独立复核具体类群/transgression输入；尚未审完者仅存notes，不认领为结论。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 min τ=0 和 #17 R16 的原中央平均非零入口直接复用。#52/#53当前共同800输入的最新失败点也已纳入GAPS。**尚无无穷多个研究素数的见证。**
 
 ## 同步与环境
 
@@ -41,8 +51,10 @@
 - 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 84ac8a4fdc2fa19a103f0e2ca165d7fd425da786
-public_pull_utc: 2026-12-03T18:14:36.059219+00:00
+public_read_commit: 8c6b4658264f2549dddd2d297eda387ef4adba09
+public_pull_utc: 2026-12-03T18:39:38.548416+00:00
 
-private_read_commit: 74178505af2e6fa84f59589382a42d08eb2fa0cf
+private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
+
+private_pull_utc: 2026-12-03T18:38:00+00:00

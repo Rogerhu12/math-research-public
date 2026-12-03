@@ -25,3 +25,5 @@
 - 2026-12-04 02:12 台北：完成R11逐cochain marked relative comparison，保留坏处所有local差；绝对零化不作compact零化。更新GAPS至R11及#52R6/R7、#53R5的真正量词，R9已推2fc5e6b、R10已推67d670a并在#17协调补全R22。
 
 - 2026-12-04 02:14 台北：完成R12，复核原conductor-one精确为零、所有一次类usual且本导子局部零、交替律的全深兼容、任意更高torsion精度联合Chebotarev与content=a+d；原种子假设保持显式。R11已推d993dda。
+
+- 2026-12-04 02:39 台北：完成R13，独立核有限非自由Selmer群的双重湮灭子测试、无缩放深层下降及原full circle的Hall生成元约定；所有原一次类落原MW像。私库真实pull至dd5d61e9，根README差异为空；记录私库读取提交。R12已推c99774d并在#55登记。

@@ -49,3 +49,7 @@
 ## R12 — the alternating law at a research prime with an original seed
 
 [Full proof](results/R12-alternating-law-for-the-original-derivatives-at-a-seeded-prime.md). Assume some genuine original α_q has positive p-order. Write a for the exponent valuation of the now finite usual Sha and d=min(j_q−b_q). After multiplying the usual one-prime classes by pᵃ, all depths are contractions of one integral bivector on the original rational point lattice, of content a+d. For every auxiliary q, max(0,b_q−a)=max(0,e_−(q)+e_+(q)−j_q−d−a); arbitrarily deep positive-density testing primes attain defect d. The actual two-prime reciprocity, full torsion-field independence and coefficient compatibility are proved. This propagates an existing seed and does not produce a new research prime.
+
+## R13 — the unscaled derivatives always descend to rational-point residues
+
+[Full proof](results/R13-unscaled-original-derivatives-are-rational-point-kummers.md). Finite Selmer duality, simultaneous CM Kummer tests and deep-prime reciprocity remove the uniform Sha exponent from R12. Every original one-prime class is unconditionally a rational Mordell–Weil Kummer; at a seeded p its bivector has content exactly the minimum defect. With the full circle generator fixed, CRT identifies each original integral derivative modulo its good primary part with a unique rational-point residue. The resulting profinite bivector is not shown to have infinite prime support.
