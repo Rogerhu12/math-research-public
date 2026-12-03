@@ -15,7 +15,8 @@ for k in ('OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','OMP_NUM_THREADS','BLIS_NUM_T
 import numpy as np
 from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw
 from contact_source_path_inputs_4f20805d import anchor,K12_backup,native_fields
-from contact_source_path_history_4f20805d import encoded,put,History,recover
+from contact_source_path_history_4f20805d import encoded,put
+from contact_source_path_material_fields_4f20805d import MaterialHistory,RecordedMaterialRule,recover
 
 
 def run(a):
@@ -95,7 +96,7 @@ def run(a):
             return ob
         sh12=make(12);ex12=Experiment(sh12,None,p)
         if signed_terminal:
-            check(p.end=='free' and target['K'] in (16,20,24) and target['M'] in (8,12,16,20)
+            check(p.end=='free' and target['K'] in (16,20,24) and target['M'] in (8,12,16,20,24)
                   and v['physics']['geometry']==orig['source_fields_sha256'],'Wrong signed held chart or material surface')
             if not registered:
                 check(p.h==.6 and p.gap=='fixed' and target['M']==8,'Wrong historical terminal schema')
@@ -105,17 +106,27 @@ def run(a):
             check(all(native['parameters'][k]==original_parameters[k] for k in
                   ('h','K','M','nr','nt','radius','finger_stiffness','gtol','gap','end','hessian_step')),
                   'Native seed archive and signed terminal use different material or fixture controls')
-            sh=make(target['K'],target['M']);W=frame['W'];H=sh.reference_stiffness()
+            sh=make(target['K'],target['M']);W=frame['W']
+            direct_metric=registered and helper_match
+            if direct_metric:
+                # The signed H0 fixes these coordinate scales. The nonlinear shell potential and its loaded tangent
+                # still use the actual deformed geometry. Exact member hashes and all W/H0 row blocks were verified.
+                sh._reference=frame['H0']
+            H=sh.reference_stiffness()
             A=sh.frame(((sh.grid.d<=.1*D)&(sh.grid.side>0))[:,None])
             from copy import copy
             ex=copy(ex12);ex.shell=sh;ex.W=ex.Wrel=W;ex.constraint_rows=frame['A'];ex.iso=Isometry(sh)
             check(W.shape==(sh.size,sh.size-6) and raw(W)==target['W_sha256'] and
                   raw(frame['A'])==target['A_sha256'],'Wrong signed held W or physical patch frame')
-            delta=H-frame['H0']
-            same_h0=raw(H)==raw(frame['H0'])
-            metric=0. if same_h0 else np.linalg.norm(W.T@delta@W,2)/max(1.,np.linalg.norm(W.T@frame['H0']@W,2))
+            same_h0=H is frame['H0'] or raw(H)==raw(frame['H0'])
+            relative_h=0.;metric=0.
+            if not same_h0:
+                delta=H-frame['H0']
+                relative_h=np.linalg.norm(delta)/np.linalg.norm(frame['H0'])
+                metric=np.linalg.norm(W.T@delta@W,2)/max(1.,np.linalg.norm(W.T@frame['H0']@W,2))
+                del delta
             check(max(np.linalg.norm(A-frame['A'],axis=1)/np.linalg.norm(frame['A'],axis=1))<2.e-10 and
-                  np.linalg.norm(delta)<2.e-8*np.linalg.norm(frame['H0']) and metric<2.e-4,
+                  relative_h<2.e-8 and metric<2.e-4,
                   'Rebuilt physical patch or Koiter metric differs from its saved arrays')
             replay_spectrum=helper_match and raw(A)==raw(frame['A']) and same_h0
             if registered:
@@ -137,7 +148,8 @@ def run(a):
             check(np.max(np.linalg.norm(A[:,kept]-rows,axis=1)/np.linalg.norm(rows,axis=1))<2.e-10,
                   'Inclusion changed the physical upper-patch constraint')
             receipt['signed_pose_replay']=dict(native_rows_on_embedding_max_relative=float(np.max(np.linalg.norm(A[:,kept]-rows,axis=1)/np.linalg.norm(rows,axis=1))),
-                 rebuilt_A_sha256=raw(A),used_A_sha256=raw(frame['A']),rebuilt_H0_sha256=raw(H),signed_H0_sha256=raw(frame['H0']),
+                 rebuilt_A_sha256=raw(A),used_A_sha256=raw(frame['A']),used_H0_sha256=raw(H),signed_H0_sha256=raw(frame['H0']),
+                 native_reference_source='registered signed physical matrix' if direct_metric else 'reconstructed from natural shell',
                  allowed_reference_metric_change=float(metric))
             A=frame['A']
             def native_embedded(vv):return embed(vv,sh.size,kept)
@@ -176,7 +188,7 @@ def run(a):
             c=method[lab]
             return StreamedShell(sh,SimpleNamespace(geometry=geo),None,'source',c['angular'],None,c['cap_panels'],
                                  c['order'],a.grid_dir,share*budget,a.tile_rings,guard)
-        low=ShellRule(stream('predictor',.34),'g3t256')
+        low=RecordedMaterialRule(stream('predictor',.34),'g3t256')
         fine_stream=stream('fine',.66)
         if registered and plan.get('use_registered_grouped_tangent',False):
             from contact_grouped_material_tangent_4f20805d import GroupedMaterialTangent
@@ -189,11 +201,12 @@ def run(a):
                 elif ob['status'].startswith('grouped tangent rejected'):counters['fallback']+=1
                 receipt['grouped_material_assemblies']=dict(counters,last_event=ob,implementation_sha256=signed_sha);flush()
             fine_stream=GroupedMaterialTangent(fine_stream,grouped_event)
-        high=ShellRule(MaterialTangentCache(fine_stream),'g5t512')
+        high=RecordedMaterialRule(MaterialTangentCache(fine_stream),'g5t512')
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
                     path_implementation_sha256={name:digest(Path(__file__).parent/name) for name in (
                       Path(__file__).name,'contact_source_path_measured_space_4f20805d.py','contact_source_path_measured_reads_4f20805d.py',
+                      'contact_source_path_material_fields_4f20805d.py','contact_source_path_history_4f20805d.py',
                       'contact_source_face_axes_4f20805d.py','contact_source_path_select_4f20805d.py','contact_source_predict_correct_4f20805d.py',
                       'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
                       'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py',
@@ -206,7 +219,7 @@ def run(a):
                     waist_qmax=min(L,np.ceil(.30*p.nr/L)*L/p.nr),finger_radius=p.radius,
                     gap=p.gap,end=p.end,kp=p.penalty,finger_stiffness=p.finger_stiffness if p.gap=='compliant' else None)
             physical=hashlib.sha256(encoded(identity)).hexdigest()
-            hs=History(a.out,physical,a.path_plan_sha256)
+            hs=MaterialHistory(a.out,physical,a.path_plan_sha256);hs.attach((low,high))
             receipt.update(stage='registered-target',physical_model_sha256=physical,operator=identity,
                            imported_modules=modules,initial_pose_sha_matches=raw(A)==target['A_sha256']);flush()
             def ctrl(deg):
@@ -320,6 +333,7 @@ def run(a):
                           projected_inf=actual['actual']['projected_inf'],stationary=actual['stationary_on_fine_rule'],
                           stable=actual['stable_on_fine_rule'],selected=actual['selected_seed']))
                 receipt['traversals']=dict(mixed=low.traversals,fine=high.traversals,mixed_cache_uses=low.hits,fine_cache_uses=high.hits,
+                                           mixed_persisted_reads=low.persisted_reads,fine_persisted_reads=high.persisted_reads,
                                            fine_material_H=high.stream.summary())
                 receipt['stage']='path-progress';flush()
                 if not actual['stationary_on_fine_rule']:

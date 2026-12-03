@@ -50,7 +50,7 @@ def old_model(contract,kind,theta,step):
         return dict(model=src['model'],geometry=src['physical_geometry'],parameters=src['parameters'])
     held_h=contract['h_mm']
     gap=contract['gap'];end=contract['end']
-    check(contract['K'] in (16,20) and end=='free','Unsupported original radial chart')
+    check(contract['K'] in (16,20,24) and end=='free','Unsupported original radial chart')
     for k in range(contract['K'],12,-4):
         check(root['K']==k and root['M']==8 and root['h_mm']==held_h and root['gap']==gap and root['end']==end
               and root['theta_deg']==theta and root['source_rule']=='g5t512'
@@ -90,10 +90,10 @@ def endpoint(q,native,identity,folder):
               'Different measured dimensions or pad displacement')
         if q['kind']=='registered-angular-peak':
             check(sm['schema']=='q151-held-fixed-radial-order-azimuthal-comparison-v1' and k==sm['fixed_K']==24
-                  and m==sm['target_M'] and sm['coarse_M']==m-4 and m in (12,16,20) and
+                  and m==sm['target_M'] and sm['coarse_M']==m-4 and m in (12,16,20,24) and
                   not soft and p['h']==.6,'Different fixed-finger angular enrichment')
         else:
-            check(k==sm['target_K'] and k in (16,20) and m==sm['fixed_M']==8 and sm['old_K']==k-4
+            check(k==sm['target_K'] and k in (16,20,24) and m==sm['fixed_M']==8 and sm['old_K']==k-4
                   and ((soft and sm['schema']=='q151-loaded-compliant-radial-Ritz-actual-source-v1') or
                        (not soft and k==16 and sm['schema']=='q151-thin-fixed-radial-Ritz-actual-source-v1'))
                   and model['h_mm']==p['h'] and model['gap']==p['gap'] and model['end']==p['end'],
