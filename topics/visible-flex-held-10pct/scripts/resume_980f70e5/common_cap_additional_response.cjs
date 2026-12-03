@@ -13,12 +13,19 @@ function calculate(rawPath,geoPath,controlPath,baselinePath,cacheDir,out,modes=[
  const nr=baseline.nr,nt=baseline.nt,maxOuter=old.unprojected.actual.maxOuter,count=Math.floor(maxOuter/2)+1,center=inner(c.polar_delta_hex.map(hex));
  if(curve!==c.complete_cartesian_words_sha256||baseline.identity.canonical_curve!==curve||baseline.identity.controls!==sha(controlPath)||baseline.identity.metric_windows!==sha(geoPath)||baseline.fineTheta!==4096)throw Error("Wrong already paid common field");
  const coreSources=Object.fromEntries(["raw100_inward_height.cjs","keep_positive_cap_dirichlet.cjs","keep_extended_taylor_port.cjs","common_cap_axial_variations.cjs"].map(f=>[f,sha(path.join(__dirname,f))]));
- for(const [f,id]of Object.entries(coreSources))if(baseline.identity.sources[f]!==id)throw Error("Changed original field or axis observer: "+f);
+ const sourceEquivalence=[];
+ for(const [f,id]of Object.entries(coreSources))if(baseline.identity.sources[f]!==id){
+  const previous=baseline.identity.sources[f],known=["a722715e43cefb428a058791a9861d93a58cef76573e0cfb6b721a2723836e48","e587e94ec825b4854a0b532637ffaa528337c08cedb691bcb0a22386fff750f5","c793cf9311d738efca7271a7e45b90641f880999881025f4e60c7c1b314151ad"];
+  if(f!=="keep_extended_taylor_port.cjs"||!known.includes(previous))throw Error("Changed original field or axis observer: "+f);
+  // This routine verifies the complete original module hash, not the appended certificates.
+  require("./common_cap_cartesian_development.cjs").capTerms(c.polar_delta_hex.map(hex));
+  sourceEquivalence.push({file:f,previous,current:id,verified_original_module:known[0]});
+ }
  const equation={curve:canonical(raw),metric:geo,inner:center,outer:{r:edge.r,height:edge.height.slice(0,count),radial:edge.radial.slice(0,count)},nr,nt,maxOuter,source:coreSources["keep_positive_cap_dirichlet.cjs"]};
  let saved;
  for(const f of fs.readdirSync(cacheDir).filter(f=>f.startsWith("base-field-")&&f.endsWith(".json"))){const q=read(path.join(cacheDir,f));if(encode(q.key.binding)!==encode(equation))continue;if(q.payload_sha256!==hash(encode(q.payload)))throw Error("Paid field digest mismatch");if(saved)throw Error("Ambiguous original field checkpoint");saved=q;}
  if(!saved||!(saved.payload.original_residual<5e-12))throw Error("No accepted original field to consume");
- const fieldID=hash(encode(saved.payload.material)),identity={canonical_curve:curve,controls:sha(controlPath),baseline:sha(baselinePath),field:fieldID,nr,nt,maxOuter,core_sources:coreSources,tangent_source:sha(require.resolve("./common_cap_cauchy_tangent.cjs")),initial_source:sha(require.resolve("./analytic_raw_cone_derivatives.cjs")),driver:sha(__filename),runtime:{node:process.version,v8:process.versions.v8,deno:globalThis.Deno?.version||null}};
+ const fieldID=hash(encode(saved.payload.material)),identity={canonical_curve:curve,controls:sha(controlPath),baseline:sha(baselinePath),field:fieldID,nr,nt,maxOuter,core_sources:coreSources,source_equivalence:sourceEquivalence,tangent_source:sha(require.resolve("./common_cap_cauchy_tangent.cjs")),initial_source:sha(require.resolve("./analytic_raw_cone_derivatives.cjs")),driver:sha(__filename),runtime:{node:process.version,v8:process.versions.v8,deno:globalThis.Deno?.version||null}};
  for(const k of ["node","v8","deno"])if(encode(identity.runtime[k])!==encode(saved.key.runtime[k]))throw Error("Different numerical runtime for paid field: "+k);
  fs.mkdirSync(out,{recursive:true});atomic(path.join(out,"identity.json"),identity);
  const columns=[...modes.map(m=>["z",m]),...modes.map(m=>["p",m])],units=columns.map(([type,m])=>old.units.find(x=>x.mode===m)?.[type]??(type==="z"?1e-11:1e-13));

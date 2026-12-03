@@ -29,9 +29,12 @@ function fourierTrace(q,t){const g=Array.from({length:6},()=>[0,0,0]);for(const 
  const [v,r,rr]=z.data.map(row=>row[i]);for(const [j,h]of [v*a,r*a,v*b,rr*a,r*b,-v*f*f*a].entries())g[j][l]+=h;}}return g;}
 
 function capTerms(scales){
- const path=require.resolve("./keep_extended_taylor_port.cjs"),p=require("node:fs").readFileSync(path,"utf8"),crypto=require("node:crypto");
- // The second source appends exactCartesianTrace; its original inner() prefix is byte-identical.
- if(!["a722715e43cefb428a058791a9861d93a58cef76573e0cfb6b721a2723836e48","e587e94ec825b4854a0b532637ffaa528337c08cedb691bcb0a22386fff750f5"].includes(crypto.createHash("sha256").update(p).digest("hex")))throw Error("Changed original exact Taylor polynomial");
+ const path=require.resolve("./keep_extended_taylor_port.cjs"),whole=require("node:fs").readFileSync(path,"utf8"),crypto=require("node:crypto");
+ // Appended certificate functions do not enter the original Taylor-map component.
+ // Reconstruct and compile only the complete, byte-identified original module.
+ const boundary="// Exact Cartesian trace of all three physical jets from the same six polar words.",end=whole.indexOf(boundary);
+ const p=end<0?whole:whole.slice(0,end)+'if(typeof module!=="undefined")module.exports={inner};\n';
+ if(crypto.createHash("sha256").update(p).digest("hex")!=="a722715e43cefb428a058791a9861d93a58cef76573e0cfb6b721a2723836e48")throw Error("Changed original exact Taylor polynomial");
  const marker="if(proof){const v=delta",start=p.indexOf(marker);if(start<0)throw Error("No exact Taylor map");
  const t=p.slice(0,start)+'if(proof==="terms")return X.map((p,j)=>Array.from(p,([k,c])=>[...two(k),c.num()]).concat(j===2?[[0,0,1.2312483391024878+dz.num()]]:[]));\n '+p.slice(start);
  return new Function("require","module",t+"\nreturn inner;")(require,{})(scales,"terms");

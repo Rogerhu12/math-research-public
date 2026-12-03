@@ -121,3 +121,18 @@ jobs:
         path: ${{ runner.temp }}/common-cap
         retention-days: 90
         if-no-files-found: warn
+    - name: Replace all inherited 58 shape secants by original analytic Cauchy columns
+      timeout-minutes: 60
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-cap"
+        MODES=2,4,6,8,10,12,14,16,18,20,22,24,26,28,30,32,34,36,38,40,42,44,46,48,64,66,68,70,72
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-analytic58.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/common_cap_additional_response.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P/response-1152-256.json" "$P/cache" "$P/analytic58" "$MODES"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-analytic72
+        path: ${{ runner.temp }}/common-cap
+        retention-days: 90
+        if-no-files-found: warn
