@@ -1,0 +1,16 @@
+{
+  "run_id": "47008393513",
+  "source_commit": "320e2a72ca511e84e40a4937e6781a2ad090e92e",
+  "case": "H150-h060",
+  "level": "P-F24-L12x16",
+  "mode": "cycle",
+  "label": "serial-H150-h060-P-F24-L12x16-47008393513",
+  "at_utc": "2026-12-03T02:30:51.484922+00:00",
+  "elapsed_s": 180.67952138,
+  "process_returncode": null,
+  "output_lines": 1,
+  "last_output": [
+    "native_grid_verified 0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01 69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750 verified_original_cap_witness"
+  ],
+  "status": "progress only; not acceptance"
+}
