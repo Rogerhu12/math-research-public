@@ -44,11 +44,11 @@ def compare_polar_fields(shell0,x0,shell1,x1,*,readers=None,rules=None,with_grad
     A rule tuple is (name, radial_edges, Gauss_order, n_theta). Only those explicit intervals are integrated.
     Each gradient belongs to its own original chart. The older and newer coefficient spaces may differ.
     """
-    from q151_geometry import INNER
     from q151_ritz import NU
     if (shell0.h,shell0.Cm,shell0.Cb)!=(shell1.h,shell1.Cm,shell1.Cb):raise ValueError('Different thickness or material')
     if readers is None:readers=(polar_field(shell0,x0),polar_field(shell1,x1))
     if rules is None:
+        from q151_geometry import INNER
         r=INNER/16.;d=INNER/3.;edges=np.array([0.,r,d-r,d,d+r,INNER])
         rules=[('coarse',edges,3,128),('fine',np.sort(np.r_[edges,(edges[1:]+edges[:-1])/2]),5,256)]
     summaries={};arrays={}
