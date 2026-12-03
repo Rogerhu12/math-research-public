@@ -36,6 +36,19 @@ function findChord(final,target){
  }
  return chordCertificate(final,target,...ids);
 }
+
+/* Two exact spatial meridians annihilate an arbitrary vertical translation. */
+function verticalCertificate(final,target,i,j){
+ const exact=(p,k)=>target[p][k].map(doubleNumerator);
+ const A=exact(i,1),B=exact(j,1),dis=p=>final[p][0].map((x,k)=>doubleNumerator(x)-doubleNumerator(target[p][0][k]));
+ const doti=(a,b)=>a.reduce((s,x,k)=>s+x*b[k],0n),abs=x=>x<0n?-x:x;
+ const n=abs(B[2]*doti(A,dis(i))-A[2]*doti(B,dis(j)));
+ const d=(1n<<1074n)*(abs(B[2])*sqrtUpper(doti(A,A))+abs(A[2])*sqrtUpper(doti(B,B)));
+ if(!d)return null;
+ return {indices:[i,j],lower_num:n.toString(),lower_den:d.toString(),
+   lower_decimal_truncated_1e25:Number(n*10n**25n/d)*1e-25};
+}
+
 function measure(edge){
  const {u,final,target,dz}=edge,N=u.length;
  if(N<4||final.length!==N||target.length!==N||!Number.isFinite(dz))throw Error("Unmatched material edges");
@@ -83,7 +96,7 @@ function measure(edge){
  return {rays:N,profile_radius_mean:radius,original_vertical_shift:dz,original_shift:report(0),
     best_tangent_vertical_shift:dz+opt,relative_vertical_change:opt,optimal_tangent:report(opt)[0],
     numerical_dual:dual,dual_witness:pair,horizontal_tangent_invariant:horizontal,horizontal_tangent_index:horizontalAt,
-    rigid_chord:findChord(final,target),original_seam_gram_relative:gram,original_seam_skew:skew};
+    rigid_chord:findChord(final,target),meridional_vertical:pair?verticalCertificate(final,target,pair[0],pair[1]):null,original_seam_gram_relative:gram,original_seam_skew:skew};
 }
 if(require.main===module){
  const fs=require("node:fs"),crypto=require("node:crypto"),[source,out]=process.argv.slice(2);
@@ -92,4 +105,4 @@ if(require.main===module){
  d.source_edge_sha256=crypto.createHash("sha256").update(b).digest("hex");d.binding=e.binding;d.field_sha256=e.field_sha256;
  fs.writeFileSync(out,JSON.stringify(d)+"\n");
 }
-module.exports={measure,chordCertificate};
+module.exports={measure,chordCertificate,verticalCertificate};
