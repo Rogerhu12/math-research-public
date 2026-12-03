@@ -34,7 +34,8 @@ jobs:
         with:
           python-version: '3.12.14'
       - name: Install fixed numerical packages
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Verify and recover only the completed full physical outlet
         env:
           GH_TOKEN: ${{ github.token }}
