@@ -1,0 +1,73 @@
+name: Enclose the paid signed primitive endpoints by angle boxes
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-body-primitive-angular.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-body-primitive-angular-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: e08adef15f73fc8defb88e06823e7c74df127851
+  RULES_READ: e08adef15f73fc8defb88e06823e7c74df127851
+jobs:
+  selected_primitive_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the already published read-only consumers
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-primitive-angular"
+        Q="$RUNNER_TEMP/body-primitive-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and check both current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/body-primitive-angular/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$RUNNER_TEMP/body-primitive-angular/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47077774434
+        artifact-ids: 15703973445
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-original-block
+    - name: Bound only the saved finite primitive endpoints on complete angle boxes
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/body-primitive-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/body-primitive-angular"
+        node --max-old-space-size=4096 "$S/inspect_paid_primitive_angular_endpoint.cjs" "$RUNNER_TEMP/paid-original-block" "$P/primitive" 512
+        cp "$S/inspect_paid_primitive_angular_endpoint.cjs" "$S/body_radial_primitive_budget.cjs" "$S/certified_signed_angular_boxes.cjs" "$S/certified_signed_polynomial.cjs" "$P/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-primitive-angular-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-primitive-angular
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
