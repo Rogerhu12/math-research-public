@@ -99,3 +99,5 @@
 - 2026-12-04（台北）：R38 root与elliptic独立全文核真新source digit、跨q界正成本、U^mQ实际列顺序、fiber [Y,X^p]=1与二重commutator、有限局部系数环Nakayama。原r-minor列保首r Smith、saturation商选真列基及三角逆成本逐核；结论仅N×3N和少列交换的真邻阵，不推原fixed Δ。后续转原九primitive条件和真低I-adic类的无穷非零，避免重复优化无条件矩形。
 
 - 2026-12-03 22:54 UTC — Astra-ShaPair-94578025-20261204：R39逐项核已刊筛定理，取得原惰q上全n_q只含S外ordinary primes，可指定固定高层B；全深度C_q比较给usual Sha数量上界。主非消失仍未证，继续原C_q与原CM-splitting传递。终端502已恢复、公开actual pull43aab73b规则无变，私库限时重试中；R36补/R38已在#52登记。
+
+- 2026-12-03 23:05 UTC — Astra-ShaPair-94578025-20261204：保存原C_q的48-Manin整数算法与五个有限参数/输出hash，root重跑251、443的全导子及Euler重建相符；不据p=5例外推Sha结论。R39追加可指定q在Q√−30003分裂的CRT；研究p型保持独立。私库22:59 actual pull51fd5fe4规则未变，满盘仅移本会可重取objects后恢复，继续原聚合非消失。

@@ -31,6 +31,12 @@ If an odd prime $p\equiv3\pmod4$ divides $x^2+y^2$, then $-1$ being a nonsquare 
 
 For $B=1$ this is an inert-auxiliary specialization of the same published sieve used, with a different scale, in [#55 R26](../../Astra-ShaPair-83a984dc-20261204/results/R26-sifted-gaussian-auxiliaries-and-simultaneous-integral-third-differences.md). It needs no extension of R37 to split auxiliary primes. The statement with arbitrary fixed $B$ permits prescribed ordinary prime powers while retaining the full actual depth $p^j\Vert q-1$. It neither asserts exact valuations prescribed by $B$ nor assumes squarefreeness.
 
+The same proof permits any fixed residue $l$ with $(l(l-1),m)=1$ in place of $-1$. The theorem's hypotheses remain true, and $q\not\equiv1\pmod r$ still excludes every odd $r\in S$ from $n_q$. For example require $q$ to split in $k=\mathbf Q(\sqrt{-30003})$ by choosing $l\equiv2\pmod3$, $l\equiv5\pmod {73}$, $l\equiv-1\pmod {137}$, and $l\equiv-1\pmod r$ for the remaining odd $r\in S$. CRT makes these conditions compatible; none is zero or one in its respective prime field. The discriminant factorization $-30003=(-3)\cdot73\cdot137$ gives
+
+$$\chi_{-30003}(q)=\left(\frac q3\right)\left(\frac q{73}\right)\left(\frac q{137}\right)=(-1)(-1)(1)=1,$$
+
+using $(5/73)=(3/5)=-1$. This variant remains inert in $\mathbf Q(i)$ by (2). In contrast, $l=-1$ makes $q$ inert in $k$. These choices concern the auxiliary $q$ only. They assert no extra splitting condition on a study prime dividing $n_q$, and do not identify cyclotomic and ring-class derivatives.
+
 ## 2. One integral cycle before choosing the study prime
 
 Put $A_0=137\cdot219$, $D_1=137$, $D_2=-219$, and let $\eta_i=(D_i/\cdot)$ be the primitive quadratic characters. Their signs are $+1$ and $-1$. Let $q$ be any good prime congruent to $3\pmod4$, and write $n=(q-1)/2$. Choose a generator of $\mathbf F_q^\times/\{\pm1\}$ and its index map $\operatorname{ind}_q$ to $\mathbf Z/n$. Define

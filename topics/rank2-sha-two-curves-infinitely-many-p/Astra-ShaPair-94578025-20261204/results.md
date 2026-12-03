@@ -99,3 +99,5 @@
 - **R38（已证明，中间结果）**：[单条原曲线的三段连续列与全部Smith长度](results/R38-three-original-column-blocks-and-every-single-curve-smith-length.md)。原N×3N矩形paired归约的三段确为Q、UQ、U²Q，真fiber二重commutator给单位满射；所有指数≤h+λ+2/(p+1)+2/(p²−1)。同一原R4方阵只换O(Np^(−3/2)+√N)列即可得所有指数≤2H的真实邻阵，附精确index成本。未将邻阵等同固定Δ，尚无原九条件的无限违反。
 
 - **R39（已证明，中间结果）**：[真正惰辅助的筛族与全奇模原循环](results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md)。已刊Th1.1的A=1、f=x²+y²特化给≳X/(logX)^(3/2)个q≡3 mod8，使n_q所有素因子ordinary且在任给S外；可预置固定B的高层。原C_q的p部order p^e>1给usual有限及Sha大小估值≤j−e。筛族内C_q非零仍未证。
+
+  R39 的[原Manin循环有限核算](notes/finite-check-of-the-original-sifted-full-odd-cycles.md)记录五个参数、完整整数算法及输出hash，排查筛族恒等消失和prime-power深度，未提供无穷性。

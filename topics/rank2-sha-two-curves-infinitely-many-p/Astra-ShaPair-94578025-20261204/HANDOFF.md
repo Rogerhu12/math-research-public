@@ -54,13 +54,7 @@ R36及补的同q实际CTP构造、复中央值非零和最小实范数已完成�
 
 已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-21:12 UTC私库实际pull并核根差异空：`808df540405ae33ad5287a91c497cf99e5086c7d`。R24/R25在#52 comment7392455977登记。
-
 R28–R32（全部中间）：真两列非零/消去界；全局未平方符号；原Miller第二壳；原Hall↔MT及固定X₀(32)绝对类；同一map普通全wild无消分离。R32推 `102d41e6a17aba7792d85865ff709789d5ab778d`。R33把完整原matching p⁴条件准确压成九个真实primitive系数，仍无∞非零。完整量词及路线变化见 [GAPS.md](GAPS.md)。
-
-21:54 UTC私库在workspace新部分克隆恢复后实际pull至 `dfb8e3213a32d8c5ad04b3e9bcc7e751939e31dc`；根blob仍f91824ac60d4bc6180e9920d249caacfde83f714，规则无变。repos/private别名已恢复；先前/tmp只读checkout已消失。21:54评论再次secondary限流，R28–R32登记待更长退避，已存原文。
-
-R33已推 `db61c32874858aff88c00e90409a5c0f5e2fe3a0`。R34将原两单曲的可能深方向比例压至O(p^(−3/2))，全部偶h及R4原选列有效；仍欠最大/总深度。R28以后issue补发继续退避，主目标未证。
 
 R35：真正连续两square拼接全部Smith深度≤h+λ+2/(p+1)，全matching删去仍成立；共同余核不能给二次增益。原两个单曲可各有不同深方向，主缺口保留。
 
@@ -72,11 +66,12 @@ R36补：已构造同q的全部order-p中央复值非零，原实范数准确同
 
 R38：每条原曲线N×3N真实矩形最大Smith为O(log_p N)；原R4仅替O(Np^(−3/2)+√N)列可成同界邻阵。固定Δ仍不受此上界，工作转原九primitive与完整二次类的跨p非零。
 
-
 R38已推 `beba400d20005009a35d4480f1ba21289a6daf5f`，R36补已推 `e872d1aacb1ca3289973f0e77619a3f70825b964`，均由#52 comment7394508422登记。
 
 R39：已刊Fuchs–Hsu–Rickards–Schindler–Stange Th1.1逐项特化给大量真正惰q=1+B(x²+y²)，gcd(x,y)=1，其n_q=(q−1)/2的每个素因子都ordinary且在任给S外；B可含预定高次幂。原绝对C_q全深度非零即可用R37取S外成功p，且order p^e给原Sha大小估值≤j−e。未证明这些筛族有C_q非零。详见R39；当前量词在GAPS。
 
-22:37–22:48 UTC执行端502中断，使用仍可用的文献/仓库接口继续。22:48终端恢复；22:53公开库实际pull至 `43aab73b52e51e27604d0974ff65fc894d0429b9`，根与题面差异为空。私库actual pull因网络停滞已取消并限时重试；API根README复核无变，最近成功actual pull仍21:54，恢复后补记，未将API读取写成pull。
+22:37–22:48 UTC执行端502中断，使用仍可用的文献/仓库接口继续。22:48终端恢复；22:53公开库实际pull至 `43aab73b52e51e27604d0974ff65fc894d0429b9`，根与题面差异为空。私库在22:59完成actual pull至 `51fd5fe455204493f49f4c9491ebf17b6a8f2f92`，根blob仍f91824ac60d4bc6180e9920d249caacfde83f714。满盘时仅移动本会只读私库clone的可重取objects到/tmp并保留symlink，不动他人文件。
 
-规则差异核验后的实际 pull 主线提交：`5f60dd3a6e4d31969539acb1805104a4faf6fe55`（根与题面无变化）。
+R39已推 `a2d40dc2c40a18ffce3fda648aa52b1720c0c538`，#52 comment7394905982。附同样筛定理的额外CRT可让q在Q√−30003分裂；不混同研究p的型。原全奇模Manin循环的五例计算、整基、Euler校核、脚本与输出hash在 notes/finite-check-of-the-original-sifted-full-odd-cycles.md；只作有限公式检验。
+
+规则差异核验后的实际 pull 主线提交：`03c0f7068709724d43fc32bc991c696be26430b9`（根与题面无变化）。
