@@ -33,3 +33,5 @@
 - **R11（已证明，中间结论）**：[原二、三阶分点迹的任意精度有理留数公式](results/R11-ordinary-residue-reciprocity-for-the-original-two-arithmetic-moments.md)。无需辅助选点或代数正规化常数；给出显式深度与截断界，保留全部固定标记、移动除点和原点留数。仍未证明该总和在无穷多个研究素数上非零。
 
 - **R12（已证明，中间结论）**：[两次互反与原标记上的有限推前](results/R12-double-reciprocity-on-the-original-fixed-markings.md)。先固定截断再增加层数，完整消去两次原点及移动互素阶群；最终每个原残数乘同一个通用核，保留全部相消问题。
+
+- **R13（已证明，中间结论）**：[原不变微分的整双Frobenius算子](results/R13-integral-double-frobenius-operators-on-the-original-derivation.md)。证明T=D^p/p、S=(T^p−D)/p的整性与确切标量，并对原log微分给完整降阶；没有从导数方程推出原点常数非零。
