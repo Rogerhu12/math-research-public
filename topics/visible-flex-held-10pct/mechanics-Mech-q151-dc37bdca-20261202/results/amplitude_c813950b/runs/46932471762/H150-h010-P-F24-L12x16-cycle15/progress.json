@@ -1,0 +1,18 @@
+{
+  "run_id": "46932471762",
+  "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "case": "H150-h010",
+  "level": "P-F24-L12x16",
+  "mode": "cycle",
+  "label": "H150-h010-P-F24-L12x16-cycle15",
+  "at_utc": "2026-12-03T01:57:58.644830+00:00",
+  "elapsed_s": 180.465798332,
+  "process_returncode": null,
+  "output_lines": 3,
+  "last_output": [
+    "{\"event\": \"model\", \"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"unknowns\": 574, \"quadrature_points\": 58880, \"elapsed_s\": 21.274144887924194}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 0.0, \"C_mm\": 8.977427635821453, \"U_J\": 5.5724036269765694e-30, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 15.0, \"C_mm\": 8.811295929442803, \"U_J\": 6.82993143360127e-05, \"converged\": true}"
+  ],
+  "status": "progress only; not acceptance"
+}
