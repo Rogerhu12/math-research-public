@@ -357,3 +357,8 @@
 [同极高阶盘及真实外弧](notes/2026-12-03-47154827256-refined-true-polar-exterior-and-the-retained-wide-bridge.md)盘内common8.21e−11，新整桥末common .149759/κ6.40120，劣于原43。
 [真实纬圈曲率预算](results/R938-the-space-curve-of-one-material-latitude-forces-a-whole-ring-curvature-budget.md)用2jet约束全部邻纬/径钟，3阶给单c双分支门。
 [Gauss注册与flat直母线](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)给固定g全S²一标量空间闭合充要式与flat段全周期真实积分；全球管另限总面积，未取得最终大帽。
+
+
+### 周期带真实关负出口及更强宏观位移
+
+[同一Gauss闭合文的新增两节](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)将原ε>0整周期负K出口按共同H_ss=εjχ²/H真正关至flat，Lagrange对称双曲系统的χ′/χ项逐阶耗散，完整原物料与两端物理jets保留。接真实直母线至|v|≤.49仍D带<2.49、法管.25。完整腰的新对径材料点给δmat>.828，允许全闭D≤2.50、reach≥.25；这些空间帽尚未实现。
