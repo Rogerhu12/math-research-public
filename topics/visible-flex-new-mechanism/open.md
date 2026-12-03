@@ -54,3 +54,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 ### 纯外皮供体与全双谱修正首次提交（2026-12-03）
 
 047a/644b/8e4c全源码已根核。重用384实际λ/端二导、19392原/增点；只对新的纯熵方程解新竖根，0旧donor/λ/Frenet/H。32周期纵样条×两侧19横自由系数的完整六导数Rayleigh行、LP工作集和所有真实新eig都实存，逐候选真最大主根下降接受。每步导数控只约束该步，不能误说累计整场|f_tt|≤4。全曲面定义保A守卫和两端开领；原皮|h_E|<.0421保证末饱和不改外皮。网外新细结间必须后验独查。
+
+
+- **已证路线调整（2026-12-03 06:51:21 UTC）**：[真实内在Ω](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)在原同一连通解析torus真点严格非零，保留任何原开片的自由S¹静态载体路线关闭；[固定开片C⁰正缺口](results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)也排除该路线趋真序列。仍须构造完整宽腰共同g封帽，或更换整个外皮/构造一般改变空间像的等距路径。无题目完成声明。
