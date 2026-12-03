@@ -10,6 +10,8 @@
 
 - [R2：普通及超奇异素的全深度通常主部比较](results/R2-two-signs-at-all-depths-detect-usual-sha.md)：两符号长度与 h+log_p|Sha[p^h]|相差有界；某h长度<3h恰当原主部有限，容许有限非零。
 
+- [R3：完整两扭曲除子的同一固定级数](results/R3-one-fixed-marked-function-for-two-critical-values.md)：在全部好惰素、所有奇权精确读两原临界值估价的最小值，并给固定第三位级数；无无限非消失。
+
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。任何共同函数、类群判据或几何边界都不等于无穷多个研究素数的结论。
