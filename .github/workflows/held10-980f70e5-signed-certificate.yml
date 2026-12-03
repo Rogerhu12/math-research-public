@@ -9,7 +9,7 @@ permissions:
   actions: read
 concurrency:
   group: held10-signed-certificate-980f70e5
-  cancel-in-progress: false
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
   RULES_READ: da8d1a3cbe37da83646e48eb45a8d0d54df006a6
@@ -30,8 +30,8 @@ jobs:
     - uses: actions/download-artifact@v4
       with:
         github-token: ${{ github.token }}
-        run-id: 47015539114
-        artifact-ids: 15679520606
+        run-id: 47030732315
+        artifact-ids: 15685041453
         path: ${{ runner.temp }}/paid-shoulder
         merge-multiple: true
     - name: Actual pull and original rules comparison
@@ -53,7 +53,7 @@ jobs:
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/signed-certificate"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/certificate-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_signed_shoulder.py" --scripts "$S" --field "$RUNNER_TEMP/paid-shoulder/lobatto48-r145-field.json" --field-sha256 4f64abbead180b9f7491244145dc0e90cc45500383201240adf383136a0cdf75 --out "$P" --heap 1024 --batch 32
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/certificate-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_signed_shoulder.py" --scripts "$S" --field "$RUNNER_TEMP/paid-shoulder/lobatto64-r290-field.json" --field-sha256 99f9dea8d2a7f9bd421b9ff4f01d541474358366adb5921474df913ae2da5f58 --out "$P" --heap 1024 --batch 32
     - uses: actions/upload-artifact@v4
       if: always()
       with:
