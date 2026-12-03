@@ -13,6 +13,7 @@ def fixed_points(groups,fields,model,disk,opt):
             choose=indices[np.unique(np.linspace(0,len(indices)-1,min(len(indices),opt['fixed_rings_each']),dtype=int))]
             angles=np.unique(np.arange(min(len(g.u),opt['fixed_angles']))*len(g.u)//min(len(g.u),opt['fixed_angles']))
             for i in choose:
+                if abs(g.t[i]-opt['pole_time'])<=2e-13:continue   # single regular Cartesian pole below
                 for j in angles:
                     key=(float(g.t[i]),float(g.th[i,j]%(2*np.pi)))
                     if key in labels:continue
@@ -28,8 +29,10 @@ class Pairs:
         self.X,self.T,self.U=np.concatenate((J[:3],fixed),axis=1)
         self.labels=np.vstack((np.column_stack((t,u)),tags))
         A=np.stack((self.T,self.U),axis=-1)
+        self.N=np.cross(self.U,self.T);areas=np.linalg.norm(self.N,axis=-1,keepdims=True)
+        if np.min(areas)<=1e-12:raise ValueError('A nonpolar working or retained tangent frame is singular')
+        self.minimum_area=float(np.min(areas));self.N/=areas
         self.pinv=np.linalg.solve(A.swapaxes(-1,-2)@A,A.swapaxes(-1,-2))
-        self.N=np.cross(self.U,self.T);self.N/=np.linalg.norm(self.N,axis=-1,keepdims=True)
         self.mirror=np.array([1.,1.,-1.])
 
     def separate(self,J,rtest):
@@ -81,7 +84,9 @@ class Pairs:
                 pooled.sort(key=lambda o:-o[0]);del pooled[cap:];seen+=len(i)
         info=dict(raw_reach_radius=self.r,physical_pairs_above_floor=globalval,physical_pairs_below_floor=worst_local,
             retained_to_retained_above_floor=fixedval,spatial_pairs_evaluated=seen,short_pairs_outside_cone=small,
-            unresolved_zero_chords=zero,coincident_material_labels_omitted=omitted_same_parameter,
+            unresolved_zero_chords=zero,same_time_and_angular_label_within_2e_12_omitted=omitted_same_parameter,
+            minimum_old_frame_area=self.minimum_area,minimum_retained_material_t=float(self.labels[self.n:,0].min()),
+            minimum_retained_z=float(self.X[self.n:,2].min()),mirrored_zero_chords_require_material_identification=True,
             retained_points=len(self.f[0]),working_upper_points=self.n,floor=floor,relaxed_radius_in_cone=rtest,
             max_work_cone_above_floor=pooled[0][0] if pooled else None)
         return pooled,info
