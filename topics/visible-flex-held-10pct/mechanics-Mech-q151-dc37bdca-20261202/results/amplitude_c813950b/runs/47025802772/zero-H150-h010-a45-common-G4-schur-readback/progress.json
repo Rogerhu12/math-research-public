@@ -5,8 +5,8 @@
   "level": "h010-saved-fields",
   "mode": "fixed",
   "label": "zero-H150-h010-a45-common-G4-schur-readback",
-  "at_utc": "2026-12-03T03:46:23.575526+00:00",
-  "elapsed_s": 378.16657581699997,
+  "at_utc": "2026-12-03T03:49:26.938792+00:00",
+  "elapsed_s": 561.529841056,
   "process_returncode": null,
   "output_lines": 5,
   "last_output": [
