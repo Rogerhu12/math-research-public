@@ -1,0 +1,83 @@
+name: Read the actual bf5e cap components for the registered family
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-cap-components-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-cap-components-preview-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 3e78d9c266bc3bc933ebaec6c733204834ff1b4e
+  RULES_READ: 3e78d9c266bc3bc933ebaec6c733204834ff1b4e
+jobs:
+  paid_components_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: denoland/setup-deno@v2
+      with:
+        deno-version: v2.9.6
+    - name: Freeze existing component evaluators
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/registered-cap-components"
+        Q="$RUNNER_TEMP/registered-cap-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Read the completed actual cap component pack
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47059904275'
+        artifact-ids: '15696292089'
+        path: ${{ runner.temp }}/paid-cap-preview
+        merge-multiple: true
+    - name: Read the already restored original polar primitive
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47057850863'
+        artifact-ids: '15694394588'
+        path: ${{ runner.temp }}/paid-polar-preview
+        merge-multiple: true
+    - name: Actually pull and check the current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/registered-cap-components/rules-read.txt"
+    - name: Read actual widths and evaluate existing components
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/registered-cap-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/registered-cap-components"
+        python -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          deno run -A --v8-flags=--max-old-space-size=1024 "$S/verify_registered_cap_preview.cjs" \
+          "$RUNNER_TEMP/paid-cap-preview/data" "$RUNNER_TEMP/paid-polar-preview/data" "$P/component-preview.json"
+        mkdir -p "$P/source"
+        cp "$S/registered_cap_preview_evaluator.cjs" "$S/verify_registered_cap_preview.cjs" "$S/sample_registered_shoulder_trial.cjs" "$P/source/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-registered-cap-components-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/registered-cap-components
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
