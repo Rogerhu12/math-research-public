@@ -1,0 +1,96 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Complete the next independent source axes from actual signed fold fields: alpha45 and alpha60 original 48-ring K21 native centers each receive their own G3/G5 corrections, preserving reference thickness .034 and .028 mm; alpha90 holds the actual K33/G5 physical field fixed and complements its accepted 128 even azimuths with 128 new odd azimuths, then assembles the genuine 256-point complete spectrum and Schur complement. No original native solve or accepted even-node full tangent is repeated. A fourth read-only diagnostic uses the three actual L1/L2 pairs to locate signed membrane/bending redistribution and the additional/retained six-jet contributions across the local-support edge; it performs no new equilibrium or full Hessian.",
+  "source_parameters": [
+    "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
+    "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+    "parameters/fold_actual_K33_theta256_4f20805d.json",
+    "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a45-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_source_a45_K21_actual_native_4f20805d.json",
+        "--plan-sha",
+        "68bf82ccbab54d7428032c572040a47574832d91055728ac5cc102f92adc5357",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--pair-rules",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "fold-source-a60-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+        "--plan-sha",
+        "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--pair-rules",
+        "--minutes",
+        "255"
+      ]
+    },
+    {
+      "name": "fold-a90-K33-G5-same-field-angular-128-to-256",
+      "script": "fold_saved_K33_theta256_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_actual_K33_theta256_4f20805d.json",
+        "--request-sha",
+        "33d17ad1bc72473e17dc8485a3e0091fe6df216927af7b95794d188c29541f28",
+        "--minutes",
+        "245"
+      ]
+    },
+    {
+      "name": "source-H060-three-L1-L2-complete-meridian-differences",
+      "script": "amplitude_real_L1_L2_distribution_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
+        "--request-sha",
+        "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
+        "--minutes",
+        "230"
+      ]
+    }
+  ]
+}

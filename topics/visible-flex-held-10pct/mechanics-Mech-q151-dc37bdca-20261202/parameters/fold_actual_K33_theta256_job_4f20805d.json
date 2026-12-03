@@ -1,0 +1,18 @@
+{
+  "name": "fold-a90-K33-G5-same-field-angular-128-to-256",
+  "script": "fold_saved_K33_theta256_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_actual_K33_theta256_4f20805d.json",
+    "--request-sha",
+    "33d17ad1bc72473e17dc8485a3e0091fe6df216927af7b95794d188c29541f28",
+    "--minutes",
+    "245"
+  ]
+}

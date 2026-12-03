@@ -1,0 +1,18 @@
+{
+  "name": "source-H060-three-L1-L2-complete-meridian-differences",
+  "script": "amplitude_real_L1_L2_distribution_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/amplitude_H060_three_L1_L2_distribution_4f20805d.json",
+    "--request-sha",
+    "f39ac9ae76386b3c6f04c3f15985d7b4d333a01d1fa2f6cb429dee350695c9c3",
+    "--minutes",
+    "230"
+  ]
+}
