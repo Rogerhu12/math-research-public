@@ -19,6 +19,7 @@ from scipy.optimize import brentq
 from bbc97128_weak_cylindrical import Cap,CurvedRaw,SLOTS
 from bbc97128_arclength_clock import clock
 from bbc97128_slow_collar import add_slow
+from bbc97128_fixed_quarter import FixedQuarter,clock_edges,independent,projection_audit
 
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
@@ -196,6 +197,8 @@ class Model:
         self.rpivot=int(np.argmax(abs(row)));self.rpivot_value=float(row[self.rpivot])
         wa=self.old.fields([0.],[0.,np.pi/2])[0]
         self.asign=1. if wa[0]>=wa[1] else -1.
+        self.fixed_quarter_active=not free_metric and bool(getattr(args,"hard_quarter",False))
+        self.fixed_quarter=FixedQuarter(self,polar_lift) if self.fixed_quarter_active else None
     def parts(self,L,p=None):
         p=self.p if p is None else p
         pc=self.rad.particular([.5*(p*p+self.cap.rho**2),-L*self.cap.rho,L*L])
@@ -253,6 +256,7 @@ class Model:
             desired=self.asign*d/2*np.sqrt(2*c-d*d/4)
             current=float((base[0,0]-base[0,self.nu-1])/2+self.odd@z[:self.np])
             z[self.apivot]+=(desired-current)/self.odd[self.apivot]
+        if self.fixed_quarter_active:self.fixed_quarter.project(z,base)
         if self.free_metric and getattr(self.args,"hard_quarter",False):
             pp=base[0,:self.nu]+self.D[0][:self.nu]@z[:self.np]
             pu=base[2,:self.nu]+self.D[2][:self.nu]@z[:self.np]
@@ -304,6 +308,7 @@ class Model:
             do=(dP[0,0]-dP[0,self.nu-1])/2
             correction=(derivative*dc-do)/self.odd[self.apivot]
             for i in range(6):dP[i]+=self.D[i][:,self.apivot,None]*correction
+        if self.fixed_quarter_active:self.fixed_quarter.derivative(P,dP,p)
         if self.free_metric and getattr(self.args,"hard_quarter",False):
             pp=P[0,:self.nu];pu=P[2,:self.nu];S=2*pp;r0=r[0][0]
             c=np.sqrt(r0*r0/S-pu*pu/S**2)
@@ -391,7 +396,7 @@ class Model:
         amp=max(0,a.amplitude-abs(gap))
         p=q["P"][0,:self.nu];pu=q["P"][2,:self.nu];r=q["r"][:self.nu];S=2*p
         c=np.sqrt(r*r/S-pu*pu/S**2)
-        close=float(simpson(c,x=self.u)-np.pi/2)
+        close=0. if self.fixed_quarter_active else float(simpson(c,x=self.u)-np.pi/2)
         res=np.r_[wt*rm,wt*a.geometry*np.maximum(rawR,0),wt*a.geometry*np.maximum(rawW,0),
                   wt*a.curve_weight*np.maximum(rawk,0),a.anchor_weight*amp,a.closure_weight*close]
         extra=[];extra_j=[]
@@ -432,7 +437,7 @@ class Model:
         da=-a.anchor_weight*sg*(q["dR"][i]-q["dR"][j]) if amp else np.zeros(self.m)
         dp=q["dP"][0,:self.nu];dpu=q["dP"][2,:self.nu];dr=q["dr"][0,:self.nu]
         dc=(2*r[:,None]*dr/S[:,None]-2*r[:,None]**2*dp/S[:,None]**2-2*pu[:,None]*dpu/S[:,None]**2+4*pu[:,None]**2*dp/S[:,None]**3)/(2*c[:,None])
-        dz=a.closure_weight*simpson(dc,x=self.u,axis=0)
+        dz=np.zeros(self.m) if self.fixed_quarter_active else a.closure_weight*simpson(dc,x=self.u,axis=0)
         return np.vstack([*extra_j,*rows,da,dz])
     def state(self,z):
         z=self.project(z)
@@ -508,7 +513,8 @@ def report(state,per=7,nu=128):
                 sample_curvature=kp,sample_curvature_D=2*Rmax*kp,sample_support_over_D=Wmin/(2*Rmax),
                 candidate_waist_chord_lower=float(abs(R[0]-R[b.nu-1])),
                 candidate_waist_over_D=float(abs(R[0]-R[b.nu-1])/(2*Rmax)),
-                quadrant_round_length=float(simpson(c,x=b.u)),octant_round_area=area,octant_area_defect=area-np.pi/2,
+                quadrant_round_length=float(simpson(c,x=b.u)),independent_waist_period=independent(state),
+                octant_round_area=area,octant_area_defect=area-np.pi/2,
                 radial_K_range=[float(q["K"].min()),float(q["K"].max())],
                 waist_Gauss=float(-state.rs(0.,2)/(state.L**2*state.rs(0.))),
                 cap_metric_derivatives_2_to_5=[float(state.rs(1.,d)) for d in range(2,6)],
@@ -584,6 +590,8 @@ def solve_model(state,out,args):
     if b.ns:
         from bbc97128_slow_collar import check_slow
         print(json.dumps(dict(stage="slow_layer_independent_jets",**check_slow())),flush=True)
+    if b.fixed_quarter_active:
+        print(json.dumps(dict(stage="fixed_metric_hard_quarter_projection",**projection_audit(b,z))),flush=True)
     res=b.energy(z)
     if res is None:raise ValueError("initial scalar star chart is invalid")
     if b.collar_width:
@@ -647,8 +655,10 @@ def coframe(state,t,u):
 def develop(state,out,nt,nu):
     u=np.arange(nu)*2*np.pi/nu;ue=np.linspace(0,2*np.pi,nu+1)
     a,b,c,om,P=coframe(state,0.,ue)
-    theta=cumulative_simpson(c,x=ue,initial=0.);closure=float(theta[-1]-2*np.pi)
-    theta*=2*np.pi/theta[-1]
+    sampled_closure=float(simpson(c,x=ue)-2*np.pi)
+    theta=clock_edges(state,ue);closure=float(theta[-1]-2*np.pi)
+    phase_scale=1. if abs(closure)<2.e-11 else 2*np.pi/theta[-1]
+    theta*=phase_scale
     th=theta[:-1];M=np.zeros((nu,3,3));M[:,:,0]=np.column_stack((0*th,np.sin(th),np.cos(th)))
     M[:,:,1]=np.array([1.,0.,0.]);M[:,:,2]=np.column_stack((0*th,np.cos(th),-np.sin(th)))
     def ode(t,y):
@@ -704,7 +714,7 @@ def develop(state,out,nt,nu):
          world_Gram_sample_max=float(spec.max()),world_components=[float(abs(v).max()) for v in (A,B,C)],
          world_sample_support=float(support.min()),world_nonpositive_support_count=int(np.count_nonzero(support<=0)),
          world_sample_curvature=float(kapp.max()),world_min_area_ratio=float((area/(state.L*rr)).min()),
-         equator_round_length_defect=closure,frame_orthogonality_error=orth,
+         equator_round_length_defect=closure,coarse_waist_length_defect=sampled_closure,waist_phase_scale=phase_scale,frame_orthogonality_error=orth,
          actual_cap_two_jet_seams=seams.tolist(),actual_cap_normal_seam=nseam,ode_evaluations=sol.nfev,
          waist_Gauss=K0,waist_signed_normal_curvature_range=[float(latitude.min()),float(latitude.max())],
          waist_min_abs_normal_curvature=float(abs(latitude[ix])),waist_weak_curvature_angle=float(u[ix]),

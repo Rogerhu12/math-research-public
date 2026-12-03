@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/visible-larger-bbc97128-whole-potential.yml'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_whole_potential.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_fixed_quarter.py'
 permissions:
   contents: read
   actions: read
@@ -15,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        arm: [fixed-slow]
+        arm: [fixed-closed-waist]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
@@ -51,9 +52,9 @@ jobs:
           python - <<'PY'
           import hashlib,json,subprocess,time,zipfile
           from pathlib import Path
-          path=Path('input/actual.zip');sha='732781486048e43a529f703151294c6063996f147f63020cc1f7261a688e2956'
+          path=Path('input/actual.zip');sha='131466db1edf712f0c6fc589310cea1eac46439ff64b0ce6083e2a5fee5d601d'
           for attempt in range(6):
-              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15781319188/zip'],stdout=f)
+              with path.open('wb') as f:q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15784123284/zip'],stdout=f)
               if q.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==sha:break
               time.sleep(min(5*2**attempt,45))
           else:raise RuntimeError('actual stored scalar input unavailable')
@@ -62,18 +63,18 @@ jobs:
               if len(names)!=1:raise RuntimeError('ambiguous initial state')
               data=z.read(names[0])
           digest=hashlib.sha256(data).hexdigest()
-          if digest!='8cb83da74203d21ef620c416b1d9cbd90b1348c093fa39a3415797be4f5ffa19':raise RuntimeError('different completed design')
+          if digest!='4e11a54646b3c87e9e7cc6b4ca70fd659848c4d080f8d4b2526234a3e06ba320':raise RuntimeError('different completed design')
           Path('input/initial.npz').write_bytes(data)
-          print(json.dumps(dict(run=47221910235,artifact=15781319188,zip_sha256=sha,source_sha256=digest)))
+          print(json.dumps(dict(run=47225481698,artifact=15784123284,zip_sha256=sha,source_sha256=digest)))
           PY
-      - name: Continue the same metric with an independent slow potential and actual world geometry
+      - name: Project only the actual fixed-metric waist to its true period and audit the whole surface
         shell: bash
         run: |
           set -euo pipefail
           D=topics/visible-flex-larger-amplitude/computations
           script="$D/bbc97128_whole_potential.py"
           python "$script" audit input/initial.npz --nu 128 | tee output/input-audit.json
-          python "$script" fixed input/initial.npz output/solved.npz --J 30 --K 22 --slow-degree 6 --steps 90 --peak .02 --world-metric --world-geometry --hard-amplitude --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
+          python "$script" fixed input/initial.npz output/solved.npz --J 30 --K 22 --slow-degree 6 --steps 0 --peak .02 --world-metric --world-geometry --hard-amplitude --hard-quarter --geometry 15 --curve-weight 1 --cap-frame-weight 10 --cap-jet-weight 3 --free-pole --scalar-weight .001 --closure-weight 30 | tee output/world-solve.jsonl
           python "$script" audit output/solved.npz --nu 160 | tee output/scalar-audit.json
           python "$script" develop output/solved.npz output/developed.npz --nt 201 --nu 256 | tee output/world-audit.json
           python "$D/bbc97128_potential_transport.py" output/solved.npz --world output/developed.npz --nt 201 --nu 256 --jac-check | tee output/transport-audit.json
@@ -87,7 +88,7 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Same serialized 8cb83 fixed metric, raw radial mesh and physical collar widths, with an independent zero-extended slow potential. Actual world support and PSD curvature constraints; physical pole position is an embedding variable. This is a first solve in the enlarged space, not yet a refinement convergence result.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Same actual 4e11 serialized potential and its frozen metric. Zero optimization steps: impose the true waist quarter period together with the fixed material gap, verify the complete implicit Jacobian and independently develop the actual whole surface. Record the projection change, not a claim of refinement convergence.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY

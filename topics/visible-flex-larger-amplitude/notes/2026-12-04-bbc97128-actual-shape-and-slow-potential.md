@@ -30,3 +30,21 @@ artifact15781319188；ZIP4369990B，SHA256 732781486048e43a529f703151294c6063996
 状态恢复核六P/三r、慢层系数和固定metric_id；独立非零扰动核系数、t/u、logL全部导数。物理帽位置p从固定g模式的人工限制中释放，改变空间嵌入而不改变L²dt²+r²du²。
 
 几何目标用完整signed transport发展后的W及真实正交形算子S。令h=tr(S)/(2k*)、j²=((S11−S22)/(2k*))²+(S12/k*)²，则|κi|≤k*等价于对两号τ=1±h都有τ≥0、τ²−j²≥0。四条违约量的C¹正部取φ(y)=[y]+²/([y]++ε)，ε=1e−4；支撑用同式ε=1e−5。φ为零的集合与原正部完全相同，几何阈值不变，避免把特征值重合或迹过零当作导数链错误。真实极值仍由独立三维发展及密角差分报告。此是固定g扩充空间的第一次实际求解，还没有多级收敛证据。
+
+## Actual fixed-g slow-layer outcome
+
+Run47225481698/job144678537656, commit6c3417aaf7761d3a80ed149b7a9f1ae30330a225; artifact15784123284, ZIP4370375 B, SHA256131466db1edf712f0c6fc589310cea1eac46439ff64b0ce6083e2a5fee5d601d. The solved.npz is10129 B,4e11a54646b3c87e9e7cc6b4ca70fd659848c4d080f8d4b2526234a3e06ba320. The actual developed.npz is4394592 B,a72348d49b7adc9c9445a6371094259d777fe4a3798e2c5a5a647185e01cac8b. world-solve JSONL2745d0a552780cea531eacdab224f871912c30088ff2d3dc1b0f8c672c66555b; actual-shape JSON7d0d7b14a5213f38c39fe6d2397749a075da01b459c6b120fb50eeebc341c911.
+
+All161 zero-added coefficients exactly preserve the original physical fields and frozen metric identity5cbc8582c466448fbb06927327865dc3b354b1a9a4928e3e4009cc584ba2e575. Independent slow coefficient, logL and spatial derivative checks are at most6.22e-12,7.87e-9 and2.49e-8. The actual model random-chain difference converges below the unchanged3e-5 gate on two consecutive steps; pole difference is3.23e-9. This validates the new parameter chain, not isometry.
+
+After90 steps the actual201-by-256 Gram maximum is.031824644927818446, cap six-jet maximum.021787738415956284, support minimum.2472281141733501. Coarse actual curvature4.1331675 misses a real radial peak: doubling the radial sampling finds6.834503581598499 at t=.9775,u=0, unchanged on angular doubling. The potential remains a failed candidate. Its sampled quarter length is1.5720308211039873, while independent world development reports the original full-waist period excess.004937977135146987.
+
+## Hard waist closure on that same metric
+
+The previous hard-quarter operation adjusted the radial metric only in design mode. Fixed-g continuation left this necessary period as a penalty. The new fixed operation eliminates a genuine constant-angular potential coefficient, while its odd pivot keeps the same material chord. It solves the complete waist integral
+\[
+\int_0^{\pi/2}\sqrt{r_0^2/(2P)-P_u^2/(2P)^2}\,du=\pi/2.
+\]
+The physical r coefficients, L and collar widths stay fixed. The actual cap lift is retained at every quadrature node, including its physical-p derivative; it is not replaced by a finite Fourier fit. After the amplitude projection the complete implicit derivative is dP_new=dP−dP_e(F_j/F_e), for all six fields.
+
+The first formal pass takes zero optimization steps from the recorded4e11 state. It verifies exact initial recovery, reports the actual six-jet change made by the projection, checks the period using both8193-point Simpson and a separate composite Gauss rule, checks the full model Jacobian, and independently develops the full spatial surface. The material clock is now integrated by Gauss quadrature on each actual angular interval; when the true period closes within the stated numerical tolerance it receives no additional rescaling. This is a necessary closure correction and diagnostic, not a new convergence claim.
