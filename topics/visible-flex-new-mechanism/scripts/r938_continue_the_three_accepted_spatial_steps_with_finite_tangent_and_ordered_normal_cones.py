@@ -134,7 +134,7 @@ def main():
                         trial['failure']=repr(e);save();continue
                     sc,bu=grade(ww,ps,ee[0],m)
                     trial.update(metrics=ww,frozen_common=ee,ordered_normals=ps,merit=sc,thickness_budget=bu);save()
-                    if ps['unresolved_zero_chords'] or ww['flow'][0]<=0:continue
+                    if ps['unresolved_zero_chords']>origin_pairs['unresolved_zero_chords'] or ww['flow'][0]<=0:continue
                     if bu>budget+2e-7 or sc>=score-1e-7:continue
                     if best is None or sc<best[0]:best=sc,yy,ww,ff,sp,ex,frac,frac*dh,xx
             if best is not None:
