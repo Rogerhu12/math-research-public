@@ -141,3 +141,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [R22](results/R22-all-original-angular-sectors-and-divided-derivative-congruences.md)不再只取中央角：同一真实整Hecke投影逐个r给p^jκ_{jM+r}首位，惰素为c^j·binom(r+j,j)κ_r，分裂为(−c)^j·binom(r,j)κ_r，0≤r<M、j<p。惰素a_n=n!κ_n在n=jp+s的全p×p范围给明确下三角公式，s<j为零；普通未折返区域也有直接公式。这支付了原其他角扇区的真实背景关系。目标坏条件的额外p位只在r=0另给，尚需将其传给可获足够增益的同一固定det；首位全角关系本身对任意整germ成立。
+
+## R21 的整初等因子限制（已证补充）
+
+原截断 Gram = C·裸周期 Gram·bar(C)^t，好素处 C、bar(C) 都是整可逆矩阵（原首横向系数为单位）。因此不只是 det 的高系数消去，全部 Smith 初等因子都完全相同，分数矩阵先共同缩放亦然。若原坏条件能在这族矩阵上给额外秩亏，它必同时给裸核一个算术约束；仍须从完整原截面付出真实尾项或条目恒等式，不能由换基/正性直接得出。

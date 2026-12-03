@@ -144,3 +144,23 @@ All Taylor coefficients above \(f_r\) cancel from the determinant; this is an ex
 For either original weight-one marked section the registered transverse result gives \(r=1\) and a nonzero algebraic \(f_1\), a unit away from fixed exceptions. Thus (10) genuinely supplies fixed, everywhere nonzero characteristic-zero determinants built from those original truncations, and keeps the prescribed conjugate germ. The trace formula of R18 applies to each of their polynomial numerators in its stated range.
 
 What is not proved is a transfer of the simultaneous bad central conditions to a sufficient extra rank loss of these particular truncated matrices. Substituting truncations for the complete original section in a Fourier identity requires an estimate for each omitted tail in that identity. Neither positivity nor (10) supplies that arithmetic estimate.
+
+
+## Integral Smith invariance of the original truncation matrix
+
+There is an integral consequence of (10) that must be retained in any arithmetic use. Let \(L\) be a number field containing all coefficients and their complex conjugates, and let \(\mathfrak p\) be a finite prime of \(L\). Assume
+\[
+ F,\overline F\in\mathcal O_{L,\mathfrak p}[[t]],\qquad
+ f_r,\overline f_r\in\mathcal O_{L,\mathfrak p}^{\times}.
+\]
+For each \(m\), let \(C_m\) be the triangular coefficient matrix of the polynomials \(Q_i\) in the ordered monomial basis \(1,y,\ldots,y^{m-1}\). Its diagonal is \(f_r\), and hence
+\[
+ C_m,\overline C_m\in\mathrm{GL}_m(\mathcal O_{L,\mathfrak p}),
+ \qquad
+ \mathcal K^F_m=C_m(b_{i+j})_{0\le i,j<m}\overline C_m^{\,t}.
+\]
+Both matrices therefore have exactly the same Smith elementary divisors at \(\mathfrak p\), not merely determinants of equal valuation. If the bare moments are not integral, multiply both matrices by a common uniformizer power first; integral row and column equivalence then gives the assertion after shifting every elementary-divisor valuation back by that power. This argument works for every \(m\).
+
+For the two original algebraic marked sections, the good fine model makes their entire raw power series and conjugates integral outside a fixed finite set, independently of \(m\). Their first transverse coefficients are nonzero algebraic numbers, so enlarging that fixed set makes them units. Thus the preceding Smith statement applies simultaneously to all the original truncations at every remaining prime.
+
+In particular, an additional rank or valuation consequence of the bad central hypothesis for this matrix would also be a consequence for the bare period matrix. It cannot be obtained simply by replacing the complete section in an angular projection with its truncation. Such an implication still needs a precise identity or tail bound for the very entries under consideration.

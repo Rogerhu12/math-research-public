@@ -47,3 +47,5 @@
 - [R21：正周期核、原截断Gram的非零与复上界](results/R21-positive-period-gram-and-original-truncation-determinants.md)。已证明。Pick表示给无限支持正矩和显式Chebyshev界；任何固定原germ的真Taylor截断矩阵有det=(f_r barf_r)^m·裸核det，故两原曲线有全部阶非零固定矩阵。仍缺对这一矩阵族的足够坏条件秩亏。
 
 - [R22：全部原角扇区与真除阶乘导数矩同余](results/R22-all-original-angular-sectors-and-divided-derivative-congruences.md)。已证明。两类大p的全部短范围角扇区给完整二项式首位；惰素真a_n=n!κ_n有全p×p三角递推，分裂给直接未折返式。保留固定germ，不把普适首位当坏条件的新增消失。
+
+R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素处，截断 Gram 与裸周期矩阵由两个整可逆三角矩阵相连，所有 Smith 初等因子相同；允许先共同清除分母。原完整截面到截断的额外坏条件传递仍须独立证明。
