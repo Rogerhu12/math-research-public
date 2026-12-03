@@ -38,6 +38,7 @@
 - R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
 - R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
 - R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
+- R23：两原full residual usual Selmer正是同一真CM除域中模数平方ray群的两个指定特征；ordinary及inert皆付原Kummer局部比较。inert用真除点uniformizer证break=1。旧类数阈值仍归a091/R1，未得跨p上界。
 - R22：R19的损失精确分为可算local δ与global compact ε，M=t_at_b−δ−ε；普通δ由η及两原e相等与否决定，惰性δ由e不同决定。ε与跨p的t上界仍未知。
 - R21：指定ordinary weight3×2 BF原成分在cyclotomic augmentation DVR与原Kato类生成同一子模；消失阶≥1+原Sha余秩，parallel中央germ全零。两个局部regulator无隐藏参数因子已二审；没有阶上界。
 - R20：角向乘原曲线/补曲线的两个真CM成分、quartic符号与额外Euler因子已核；从Q或Q(i)阿贝尔场直接res/trace到原环类圈的奇主导数为零，不能据此否定其它几何构造。
@@ -56,7 +57,7 @@
 
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
-- 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 的本地提交 1cf131b 尚未出现于远端。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
+- 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
@@ -65,6 +66,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: bd1542c8f042cee49caa33fbea950bccea133617
+public_api_read_commit: 2a29c0d8aa83a5493c854202ce5154a1808202f6
 private_api_read_commit: 08ada5bb7c0e3dde6ef2c31c09f91410664690e1
-api_rule_check_utc: 2026-12-03T19:26:00+00:00
+api_rule_check_utc: 2026-12-03T19:30:08Z

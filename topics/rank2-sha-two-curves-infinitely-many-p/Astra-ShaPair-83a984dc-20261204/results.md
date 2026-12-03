@@ -89,3 +89,7 @@
 ## R22 — the exact local and compact parts of the class-group defect
 
 [Full proof](results/R22-local-and-compact-parts-of-the-angular-class-group-defect.md). The R19 multiplicity satisfies M_p=t_at_b−δ_p−ε_p, with ε_p the dimension (zero or one) of a canonical compact-support image. The finite-group local defect δ_p is one precisely when p splits in Q(i), η(p)=−1 and e_a=e_b, or when p is inert and e_a≠e_b. The two local Kummer axes and the finite torsion-field translation images determine this term without any Sha assumption. The remaining global bit and the first-layer sizes are not evaluated.
+
+## R23 — both original usual groups in one explicit shallow ray class group
+
+[Full proof](results/R23-usual-kummer-conditions-as-exact-conductor-two-ray-components.md). For ordinary and supersingular p, both full original residual usual Selmer groups are identified separately with the two specified character components of the common actual CM torsion-field ray class group, with exponent exactly two at the relevant p-primes. The supersingular Kummer extension has one ramification break, equal to one, proved with its actual division-point uniformizer. The ray sequence retains the global-unit correction and the exact one-dimensional ordinary-class discrepancy. The earlier ordinary class-number thresholds are explicitly credited to a091/R1; no infinite-prime bound follows from the present comparison alone.
