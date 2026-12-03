@@ -1,0 +1,11 @@
+{
+  "physical_cut": {
+    "radius": 0.295,
+    "backgroundSlope": 0.06395095586840946
+  },
+  "frozen_peak": 0.28,
+  "turn_caps": [
+    1.95,
+    1.3
+  ]
+}
