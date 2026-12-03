@@ -1,5 +1,7 @@
 # 结论索引
 
+- **全部异常素数的低权与判别式线性层 CM 比较**：[R1819](results/R1819-original-all-prime-low-weight-linear-level-CM-comparison.md)对任意j及全部p>37取m=gcd(12,p+1)/2=1,3,2,6；真实λ^m经有理符号与δ^m修正后仅在2,p分歧。获得权2/4/3/7、层≤16D的固定有限CM参考，与原Sym^m E[p]的纯幂二维分量准确比较。偶m且v₂(D)≠2时层D，v₂(D)2有D/4D两轨；p3 mod8或K=Q(i)强迫非平凡轨。m偶的辅助扭不冒作原曲线扭的m次幂。所有局部型与全局单位已付，仍缺变化D或分离素位的绝对控制。
+
 - **实际线性射线标记、固定二处符号与低导子 CM 参考**：[R1818](results/R1818-original-linear-ray-class-marking-and-prescribed-dyadic-CM-reference.md)对p1 mod12、任意有理j，以真实Cartan字符和δ扭得λ′；精确分裂Cl_K(8p)→Cl_K(8)，保p²−1完整惯性和同一dyadic符号。转移锁η|Z₂×=χ₋₄，一次有理±1/±2扭可预定全部容许二处型；最小导子范数为4/16。每个变化K可在p前固定至多h_K个CM权二参考，准确层4D/16D、nebε_Kχ₋₄，在Q(i)上以明确四次角色与原F[p]比较。参考系数未假定有理，D仍无绝对界。
 
 - **原平方 Frobenius 的完整 Dwork–Cartier 余项及同一算术位**：[R1817](results/R1817-original-square-Frobenius-Dwork-Cartier-remainder-and-arithmetic-digit.md)保真实LT坐标及真实[−p]，得全形式盘X−P=X^q A^p，P仅在四分歧点有极。双Cartier的全纯常数u_b由原多项式欧除精确支付，原各角成为t_b f′_i+Δ_i{L_{q+i−1}+T_i}；首角保T_p−T_1与q(p+1)末槽。真正H_*与Ξ_C逐点合并，不自由选整数提升。未收缩A的统一有界线性微分方程被排，但此结论不传给Cartier输出或总和；四点共同零仍未排。
