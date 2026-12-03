@@ -56,6 +56,8 @@
 
 - R19：R15全部有限字符tests等价于原δβ^(−j)J的导数有整Amice测度；真两相位Hecke把单位壳整逆传到全壳，R9同一微分向量全阶整。p>n的精确共同分母仍保留，proper tame/wild费用未付。
 
+- R20：两原首digit是同一D:v²=1+20u⁸上真实2×2 Cartier矩阵第一行；原Q两输入全大p独立，第二行准确是C_p[Z^(2M)]J_d²/2。两bad迫非零exact differential，未证第一行无穷非零。
+
 ## 规则与实际同步
 
 初期核读公开 `245458c`、私库 `b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。至少每小时实际pull，每次比较规则差异；下面各核点根/题面均未变。
@@ -80,14 +82,10 @@ R16多角补充已推 `20c4baa0370dffd16e848517759f16e6359665c3`。R18仅约束�
 
 R18已推 `622667be8dc95f47153057a20a970081837ca4d2`。R19的全ordinary整性仍要求原全部字符tests，不把full tame当full principal。
 
-规则差异核验后的实际 pull 主线提交：`7389474bcedcef7619bbe046ea00677d54f89764`（根与题面无变化）。
-
 R19已推 `9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`。19:59后GitHub评论遇secondary rate limit，已保留待退避补发；终端提交继续。R17保同一原尺度、原target及全部标记。
-
-规则差异核验后的实际 pull 主线提交：`b1c47705e434325bcc67e01dbbd1cd025cc8a252`（根与题面无变化）。
 
 R17已推 `b7ab81397f458b091f4be22868f6a5e7d78444aa`。R14微分补充用实际Lie导数逐位计费，不把dJ整性误推广到Euler项。
 
-规则差异核验后的实际 pull 主线提交：`3f1166031278da23b6f03468ebfd5bcd32d74ca6`（根与题面无变化）。
+R14微分补充已推 `92845cdd5b40efaf76a6e6e23301c68a41732997`。评论限流二次退避中，R19/R17/本补及R20的SHA评论排队补发。
 
-规则差异核验后的实际 pull 主线提交：`6d37f79bf401d77c80d69a97a9d9a5d7e08f65be`（根与题面无变化）。
+规则差异核验后的实际 pull 主线提交：`6608503e41ffc8e0ca8b031010867bb1f7193f4f`（根与题面无变化）。
