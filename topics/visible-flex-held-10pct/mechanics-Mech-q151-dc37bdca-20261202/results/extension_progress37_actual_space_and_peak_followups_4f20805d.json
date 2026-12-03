@@ -124,8 +124,8 @@
       "file_checkpoint": "04af50cefa102867863e003af2ce9a799da6bf18"
     },
     "scripts/fold_saved_K33_theta512_peaks_4f20805d.py": {
-      "sha256": "207505ea25a3ee949a41e153c01993359c015bc4d48a77984593ab909829f2ac",
-      "bytes": 13960,
+      "sha256": "1ef0cead21df791bb14d1336661fcadeb22d208b3f83470d0d877a840154bf68",
+      "bytes": 14286,
       "prepared_in_this_commit": true
     },
     "parameters/fold_actual_K33_theta512_peaks_4f20805d.json": {
@@ -145,5 +145,11 @@
     "PR": 34,
     "run": 47094511658,
     "request_sha256": "1b62ceac73d30d44ea99605a5c50d63eb2ed3a1e04b9f3b93daa08980b499b75"
+  },
+  "peak_reader_static_review": {
+    "issue": "OriginalSpans uses 2048 // angular_points radial points per work block. The new odd-256 rule has 1110 work blocks, not the old odd-128 rule's 556.",
+    "resolution": "Derive total from each actual rule.integration chart and side, and use the same dynamic total for contracts, resume validation, final checkpoint persistence and complete-coverage gate.",
+    "reviewer": "global-only pair_finish",
+    "source_scope": "No additional physical convergence criterion or old-state solve."
   }
 }

@@ -113,15 +113,22 @@ def run(a,request,tmp):
     odd.meta=dict(original.meta,nt=256,u_sha256=radial.digest(odd.u),
         angular_weights_sha256=radial.digest(odd.wu),peak_only_subset='odd_of_512',
         corresponding_even_256_sha256=radial.digest(u256),full_512_sha256=radial.digest(u512))
+    total=0
+    for side in (1,-1):
+        for chart in ('shoulder','cap'):
+            q,weights,u,wu=odd.integration(chart,side)
+            count=max(1,2048//len(u))
+            total+=(len(q)+count-1)//count
+    require(total>0,'Empty source peak rule')
     operators={Path(v.__file__).name:radial.sha(Path(v.__file__)) for v in (profiles,radial,fold,cp,axes)}
     contract=nested.signature(dict(request=a.request_sha,script=radial.sha(Path(__file__)),
-        source=m['source_sha256'],operators=operators,field=m['x_sha256'],rule=odd.meta,
+        source=m['source_sha256'],operators=operators,field=m['x_sha256'],rule=odd.meta,source_work_blocks=total,
         original_radial_nodes=exact,baseline=request['baseline_256']))
     load_partial(a,tmp,contract)
     path=a.out/'odd256_peak_progress.json'
     if path.exists():
         rec=json.loads(path.read_bytes())
-        require(rec['contract']==contract and 0<=rec['completed_blocks']<=556,
+        require(rec['contract']==contract and rec['total_blocks']==total and 0<=rec['completed_blocks']<=total,
                 'Different saved peak-only progress')
         if rec.get('complete'):
             require(radial.sha(a.out/'fold_theta512_peaks.json')==rec['result_sha256'],
@@ -129,7 +136,7 @@ def run(a,request,tmp):
             return
     else:
         rec=dict(schema='q151-thin-K33-odd256-peak-progress-v1',contract=contract,
-            completed_blocks=0,total_blocks=556,peak={name:dict(value=0.,location=None) for name in NAMES},
+            completed_blocks=0,total_blocks=total,peak={name:dict(value=0.,location=None) for name in NAMES},
             minimum_area_ratio=None,chart_sides=[],complete=False)
         radial.save(path,rec)
     require(set(rec['peak'])==set(NAMES) and all(np.isfinite(v['value']) and v['value']>=0
@@ -163,8 +170,8 @@ def run(a,request,tmp):
                     source_q=float(block.grid.q[iq]),azimuth_deg=float(np.rad2deg(block.grid.u[iu])),
                     source_block=done,subset='odd_of_512'))
         done+=1
-        if done%32==0 or done==556:persist()
-    require(done==556 and chart_sides=={(c,s) for c in ('shoulder','cap') for s in (-1,1)},
+        if done%32==0 or done==total:persist()
+    require(done==total and chart_sides=={(c,s) for c in ('shoulder','cap') for s in (-1,1)},
             'Incomplete signed G5 physical coverage')
     # Four traces are small independent reads. No old full-grid energy, gradient or tangent is repeated.
     newtr=physical_trace(model,x,512)
@@ -190,7 +197,7 @@ def run(a,request,tmp):
             source_only_relative_to_fine=err/abs(new) if new else None,
             combined_absolute_difference=delta,
             combined_relative_to_fine=delta/abs(full_new) if full_new else None,
-            passes_adjacent_2pct=bool(delta<=.02*abs(full_new)) if full_new else delta==0.)
+            passes_adjacent_2pct=bool(delta<=.02*abs(full_new)) if full_new else None)
     result=dict(schema='q151-K33-G5-same-field-256-to-512-absolute-strain-peaks-v1',complete=True,
         source_contract=contract,parent=request['parent'],baseline=request['baseline_256'],
         baseline_proof=oldproof,exact_original_axes=exact,
@@ -201,7 +208,7 @@ def run(a,request,tmp):
         minimum_area_ratio=min(area,oldvalues['min_area_ratio']),
         comparisons=joined,new_equator_and_original_ring_512=newtr,
         maximum_surface_abs=max(joined[k]['combined_512_with_traces'] for k in ('exterior_abs','interior_abs')),
-        all_required_absolute_peaks_adjacent_pass=all(v['passes_adjacent_2pct'] for v in joined.values()),
+        all_required_absolute_peaks_adjacent_pass=all(v['passes_adjacent_2pct'] is True for v in joined.values()),
         new_equilibria=0,new_deformed_Hessians=0,target_512_energy_integrals=0,target_512_gradient_integrals=0,
         portability_replay_may_read_original_first_order=True,
         accepted_256_center_and_section_unchanged=True,
