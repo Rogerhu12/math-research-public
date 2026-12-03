@@ -2,7 +2,7 @@
 
 Take the original marked wide waist $(R,b,\epsilon,h)=(.31,.21,.15,.01)$ and the fixed fine single-moment potential `6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3`. Write $C=.326517005228893$ to displayed precision for its **last original material station**. It is the rational binary time in the [continuous annular theorem](R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md). Its actual position $Y^-$ on $[0,C]$ is defined by the meridian Cartesian ODE from the true waist and the specified potential. The earlier shutdown entrance $B=.30912791102249393$ belongs to the separate seed used by the [old closed position](R938-the-entire-quarter-phase-metric-of-a-single-fixed-wide-waist-position.md). The old seed, the finite angular interpolant of our new boundary and $Y^-$ are distinct objects.
 
-**Conclusion.** The construction below gives a $C^2$ closed position with the *entire* map $Y^-$ as its protected upper annulus, its horizontal reflection as the lower annulus and the original cylinder between them. The outer cap can change all three coordinates of a latitude. Its first form is tested against one common material that equals $dt^2+p(t)^2du^2$ throughout the protected annulus. For the continuum version the two-jet matches identically at $C$. For the finite implementation the boundary correction is the interpolant of three position functions. The error incurred by omitting the continuum remainder has the explicit bounds below. Neither small error on the new cap nor immersion or reach of the entire surface is asserted.
+**Conclusion.** The construction below gives a $C^2$ closed position with the *entire* map $Y^-$ as its protected upper annulus, its horizontal reflection as the lower annulus and the original cylinder between them. The outer cap can change all three coordinates of a latitude. Its first form is tested against one common material that equals $dt^2+p(t)^2du^2$ throughout the protected annulus. For the continuum version the two-jet matches identically at $C$. For the finite implementation the boundary correction interpolates the archived numerical evaluations of three position functions. The error incurred by omitting the continuum remainder has the explicit bounds below. Neither small error on the new cap nor immersion or reach of the entire surface is asserted.
 
 ## Why the position has to change
 
@@ -14,7 +14,7 @@ The new protected map is a different position on the real waist. The continuous 
 
 Let $U_k(u)=\partial_t^k Y^-(C,u)$ for $k=0,1,2$. These are smooth periodic vector functions of $u$ from one position, with the true material registration. Smoothness in $u$ follows by differentiating the linear meridian ordinary differential equations and the smooth initial waist; the one-sided terminal value of $\partial_t^2Y^-=nN$ suffices. Choose a fixed smooth-in-angle exterior base $V(t,u)$ on $[C,T]$ with the two mirror symmetries and a regular physical Cartesian pole. In the finite experiment its angular representation is fixed once for every $t$ by interpolating the actual old Cartesian position on 3840 labels; radial derivatives commute with this fixed interpolation. The old position's pole has an ordinary regular Cartesian two-jet. The leading linear and quadratic Cartesian terms at the pole have angular frequencies at most two, hence this fixed angular interpolation preserves them and their radial derivatives. The smooth higher angular remainders of the transition functions in the old chart vanish to third order or higher in the pole radius. Taking the same finite angular interpolation therefore also preserves the $C^2$ pole. All fields are evaluated in one fixed ambient frame.
 
-Let $I_n$ be real trigonometric interpolation at the complete stored terminal labels (use the real cosine convention at the even Nyquist frequency). For a mode $m$ define $L_{km}(s)=d_{km}^k P_k(s/d_{km})$ on $0\le s\le d_{km}$ and zero beyond, with
+Let $U_k^h$ be the real trigonometric interpolant of the **archived floating Cartesian values** at the complete stored terminal labels (use the real cosine convention at the even Nyquist frequency). The error $U_k-U_k^h$ includes the radial evaluation error at the nodes as well as the angular interpolation error between them. For a mode $m$ define $L_{km}(s)=d_{km}^k P_k(s/d_{km})$ on $0\le s\le d_{km}$ and zero beyond, with
 \[
 \begin{split}
  P_0(x)&=1-10x^3+15x^4-6x^5,\\
@@ -23,7 +23,7 @@ Let $I_n$ be real trigonometric interpolation at the complete stored terminal la
  d_{km}=\min(d_k,(3+2k)/(1+|m|)),\quad d=(.53,.32,.18).
 \end{split}
 \]
-For $j=0,1,2$ one has $L_{km}^{(j)}(0)=\delta_{jk}$ and $L_{km}^{(j)}(d_{km})=0$. Apply these scalar multipliers to each Fourier coefficient of the three discrepancies $I_nU_k-\partial_t^kV(C,\cdot)$ and sum over $k$. Here $\partial_t^kV$ is already in its own fixed finite angular representation. Add the resulting vector $D(s,u)$ to $V$ at $s=t-C$. The physical numerical exterior is
+For $j=0,1,2$ one has $L_{km}^{(j)}(0)=\delta_{jk}$ and $L_{km}^{(j)}(d_{km})=0$. Apply these scalar multipliers to each Fourier coefficient of the three discrepancies $U_k^h-\partial_t^kV(C,\cdot)$ and sum over $k$. Here $\partial_t^kV$ is already in its own fixed finite angular representation. Add the resulting vector $D(s,u)$ to $V$ at $s=t-C$. The physical numerical exterior is
 \[
  Y^{\rm fin}=V+D+\sum_{j,\ell} a_{j\ell}B_j(t)H_\ell(u)+Z_{\rm pole}(t,u).
 \]
@@ -32,7 +32,7 @@ Each $B_j$ is a compactly clamped radial spline, zero to second order at $C$ and
 There is a simple **exact continuum clamp**. Choose widths $0<w_k<T-C$, for example $(.14,.10,.06)$, put $A_k(s)=w_k^k P_k(s/w_k)$ on $[0,w_k]$ and zero beyond, and set
 \[
  Y^+(t,u)=Y^{\rm fin}(t,u)+
-      \sum_{k=0}^2 A_k(t-C)\,(U_k-I_n U_k)(u).
+      \sum_{k=0}^2 A_k(t-C)\,(U_k-U_k^h)(u).
 \]
 Then $\partial_t^kY^+(C,u)=U_k(u)$ for every material label. Differentiating these identities in $u$ gives all six required Cartesian traces $X,X_t,X_u,X_{tt},X_{tu},X_{uu}$. The correction vanishes before the pole and has the same two mirrors. Consequently the upper annulus and $Y^+$ form one $C^2$ position. Reflect the entire joined cap in the cylinder midplane. The original annulus is issued from the real planar waist with $X_t=e_z$, $X_{tu}=X_{tt}=0$ at the upper seam. Reflection at the lower seam gives its corresponding true cylinder two-jet. This proves the asserted closure, including both polar coordinate singularities. It is a statement about a parametrized position, and can hold even where a candidate loses rank.
 
@@ -49,7 +49,7 @@ For $a+b\le2$ and $s\ge0$ the difference $D_*=Y^+-Y^{\rm fin}$ satisfies
 \[
  |\partial_t^a\partial_u^bD_*|
  \le \sum_{k=0}^2 w_k^{k-a}\|P_k^{(a)}\|_{\infty,[0,1]}
-                \|\partial_u^b(U_k-I_nU_k)\|_\infty .
+                \|\partial_u^b(U_k-U_k^h)\|_\infty .
 \]
 In particular write $J=DY^{\rm fin}\operatorname{diag}(\lambda^{-1},P^{-1})$ and let $\eta$ be an upper bound for the operator norm of $DD_*\operatorname{diag}(\lambda^{-1},P^{-1})$, obtainable from the two first-derivative estimates by their Euclidean sum of squares. Expanding the two Gram matrices shows their difference has operator norm $\le 2\|J\|_{\rm op}\eta+\eta^2$. If $\eta<\sigma_{\min}(J)$, rank is preserved there. Bounds on the second derivatives above are separately needed for shape comparisons. A small first-form error alone does not control normal chords.
 
