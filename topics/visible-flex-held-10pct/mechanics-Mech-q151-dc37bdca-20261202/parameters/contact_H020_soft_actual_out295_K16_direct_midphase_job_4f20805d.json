@@ -11,7 +11,7 @@
     "--plan",
     "{task}/parameters/contact_H020_soft_actual_out295_K16_direct_midphase_4f20805d.json",
     "--plan-sha256",
-    "b26a2f7d00fac6bad42954fdb8fb30ce9cf3681ba37dda74ff70dd70be41ebfc",
+    "3be665e732a5f18639cd0570f7dbfd0261357d5ebd026dfa3c588176d2f2bf2b",
     "--minutes",
     "270",
     "--tile-rings",

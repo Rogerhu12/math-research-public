@@ -21,7 +21,7 @@ import numpy as np
 from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save,snapshot
 from contact_source_path_inputs_4f20805d import archive,member
 from contact_source_path_measured_space_4f20805d import endpoint
-from contact_F15_append_direct_midphases_4f20805d import build,representation,complete_allowed,same_material_contact
+from contact_F15_append_direct_midphases_4f20805d import build,representation,complete_allowed,same_material_contact,normalized_source_probes
 from contact_common_phase_carrier_fields_4f20805d import fixed_angle_samples,shared_shell,TiledGeometry
 
 
@@ -97,6 +97,12 @@ def run(a):
         largest=max(v['full_relative'] for angle in rep['independent_offgrid'].values() for v in angle.values())
         receipt['normalization']=dict(native_original_threshold=rep['normalized_threshold'],native_relative_max=max(rep['normalized_native_column_relative']),
                independent_original_phase_max=largest,passed=rep['all_normalized_native_columns_pass'] and largest<=rep['normalized_threshold'])
+        probes=normalized_source_probes(orig,fine,small)
+        probe_file=a.out/'normalized_source_column_samples.json'
+        save(probe_file,probes)
+        receipt['normalization']['separate_source_nodes_and_halfsteps']=dict(file=probe_file.name,sha256=digest(probe_file),
+                threshold=probes['threshold'],passed=probes['passed'],precision_bits=probes['extended_precision_bits'],columns=probes['columns'])
+        receipt['normalization']['passed']=receipt['normalization']['passed'] and probes['passed']
         angle_file=a.out/'common_material_angles.json'
         checks=fixed_angle_samples(orig,fine,small,a.grid_dir,progress,actual_parent=x,out=a.out);save(angle_file,checks)
         receipt['fixed_material_angle_check']=dict(path=angle_file.name,sha256=digest(angle_file),cases=len(checks['source_field_samples']),

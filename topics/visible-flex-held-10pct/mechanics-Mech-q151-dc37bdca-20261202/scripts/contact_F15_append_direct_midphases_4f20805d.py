@@ -84,6 +84,59 @@ def build(old,fine,geom,progress=None):
                 old_size=old.size,fine_size=fine.size,all_previous_coefficients_are_exact_prefix=True)
 
 
+def normalized_source_probes(old,fine,geom):
+    """Evaluate each new unit column independently on actual source nodes and halfway angular points."""
+    from amplitude_radial_equilibrium_4f20805d import RadialRule
+    geometry=getattr(geom,'source',geom)
+    old_count=len(old.enrichment)
+    names=fine.enrichment[old_count:]
+    detailed=[]
+    global_squares=np.zeros((len(names),2),dtype=np.longdouble)
+    samples=[]
+    for order,nt,cap in ((3,256,16),(5,512,32)):
+        rule=RadialRule(geometry,order,nt,cap)
+        for chart in ('shoulder','cap'):
+            axis=rule.axes[chart][0]
+            rows=np.unique(np.linspace(0,len(axis)-1,9,dtype=int))
+            at=np.unique(np.linspace(0,nt-1,19,dtype=int))
+            for offset in (0.,.5):
+                u=(at+offset)*(2*np.pi/nt)
+                for side in (1,-1):
+                    sq=np.zeros_like(global_squares)
+                    largest=np.zeros((len(names),6))
+                    for q in np.array_split(axis[rows],3):
+                        previous=old.sample(chart,q,u,side)
+                        current=fine.sample(chart,q,u,side)
+                        ref0=np.asarray(geom.jets(chart,q,u,alpha=0.,side=side,markers=True),dtype=np.longdouble)
+                        columns=[np.asarray(z,dtype=np.longdouble) for z in previous.basis.extra]
+                        for i,label in enumerate(names):
+                            phase=float(label.split('_')[1])
+                            direct=np.asarray(geom.jets(chart,q,u,alpha=np.deg2rad(phase),side=side,markers=True),dtype=np.longdouble)
+                            value=(direct-ref0)*(np.longdouble(fine.scale)*150/np.longdouble(geom.height))
+                            coeff=np.asarray(fine.enrichment_coeff[label],dtype=np.longdouble)
+                            # The registered native triangle determines one normalized column uniquely.
+                            # Use the independently reconstructed predecessors, never a production new column.
+                            for c,col in zip(coeff[:-1],columns):value-=c*col
+                            value/=coeff[-1]
+                            columns.append(value)
+                            delta=current.basis.extra[old_count+i]-value
+                            sq[i]+=np.sum(delta**2),np.sum(value**2)
+                            largest[i]=np.maximum(largest[i],np.max(np.abs(delta),axis=(1,2,3)))
+                    global_squares+=sq
+                    samples.append(dict(order=order,angular=nt,chart=chart,side=side,angular_offset=offset,
+                                        radial=axis[rows].tolist(),angular_indices=at.tolist(),
+                                        per_column=[dict(label=name,absolute_L2=float(np.sqrt(sq[i,0])),
+                                            reference_L2=float(np.sqrt(sq[i,1])),max_absolute_by_jet=largest[i].tolist())
+                                            for i,name in enumerate(names)]))
+    for i,label in enumerate(names):
+        numerator,denominator=global_squares[i]
+        detailed.append(dict(label=label,absolute_L2=float(np.sqrt(numerator)),reference_L2=float(np.sqrt(denominator)),
+                             relative_L2=float(np.sqrt(numerator/denominator)) if denominator>0 else None))
+    return dict(source_precision='signed binary64 geometric values; independent extended-precision normalization',
+                extended_precision_bits=int(np.finfo(np.longdouble).nmant),samples=samples,columns=detailed,
+                threshold=1.e-7,passed=all(d['relative_L2'] is not None and d['relative_L2']<=1.e-7 for d in detailed))
+
+
 def representation(old,fine,geom):
     from q151_ritz import L,R
     from q151_geometry import INNER

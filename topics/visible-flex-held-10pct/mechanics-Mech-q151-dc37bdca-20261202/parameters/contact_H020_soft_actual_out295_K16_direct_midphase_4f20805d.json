@@ -70,8 +70,8 @@
   "target_allowed_total": 839,
   "loader_sha256": "4c58a387150b5fd47d6a0306e20feffc833364fa9bb5b7dbf952713f398d020f",
   "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
-  "direct_append_sha256": "95dd52beca5d7555d5020602e60d30ec50bb53c88444be843ef826ddf540ff9e",
+  "direct_append_sha256": "5f67dafa80a576746212e409a0d7d229c95bc10148c53f347c85912bd908d1c4",
   "fixed_angle_worker_sha256": "0ed47fd24da0de712c694d1a3823393b3d35912147988fc12b00877e48c6c5ae",
   "marker_disk_sha256": "01aadd491cb6da29455b5f5d0ab9af0d8b1c4d0785691647bbec8bd2371ae5d6",
-  "scope": "Use one literal nested candidate at all 72 native 5-degree loading angles. Keep all old K16/F15 coefficients and append the twelve canonical direct half-step snapshots, with physical material-fixed pole markers. Measure each old unmodified FFT label and the actual parent field separately in each marker disk. No marker-only near-intersection is introduced as a new coordinate."
+  "scope": "Use one literal nested candidate for all controls; independently sample the 72 material phases 0 to 177.5 degrees in increments of 2.5 degrees. Keep all old K16/F15 coefficients and append the twelve canonical direct half-step snapshots, with physical material-fixed pole markers. Measure each old unmodified FFT label and the actual parent field separately in each marker disk. No marker-only near-intersection is introduced as a new coordinate."
 }
