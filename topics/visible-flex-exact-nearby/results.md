@@ -582,3 +582,5 @@
 - [真双特征Langer折叠的全负段角导和物质导数](results/R332-global-angular-and-material-bounds-for-the-true-two-label-Langer-fold.md)：全3073格含动根的真双label定量：ωφ/ω<.284442，Tφ/T<.189628，ρ/(−T)<.627815；沿同一d流抵消G的一阶1/ρ，完整w0前二角导及一阶物质导数均已收。
 
 - [R340. bf5e 增强标记族的真实握持 Hausdorff 变化与固定握区](results/R340-bf5e-held-Hausdorff-and-fixed-grip-transfer.md)：同一已证近似族的原轴差落在真实全局法管内，故 held/D>.10060355；显式固定两小盘 H 有 diamH/D>.79，reach/D>.1022、δE>0 保持。仅精确度量仍未证明，不把材料位移充当像集距离。
+
+- [R341. 同时消去真实物理低头与运输约束后的完整稀疏高逆](results/R341-simultaneous-physical-and-constraint-pivots-and-complete-sparse-inverse.md)：两个真实96维支点给同一原算子的精确消元；全正负体、额外CG与约束回返均付，保留少于2^773个原实频方向后完整余块距恒等<.036、逆<1.038。保留有符号方块及所有其他行仍待解。
