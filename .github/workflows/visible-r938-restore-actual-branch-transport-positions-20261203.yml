@@ -51,7 +51,7 @@ jobs:
           from pathlib import Path
           cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob(raw)=='1638ff87a47db3f7b8cb61db03b964734ca37f45'
+          assert blob(raw)=='7d4449d881fb363c31da7b341c3df0cd238683e6'
           assert blob((root/doc['axis_config']).read_bytes())==doc['axis_config_blob']
           for src in doc['sources']:
               path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
