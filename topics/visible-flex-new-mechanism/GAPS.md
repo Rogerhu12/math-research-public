@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 15:36 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 16:21 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -101,4 +101,9 @@
 **第三个构造把相同 J12 真肩与整张更浅的真盘放在同一张厚球面上。** 新盘取 $P=1/50, V=-999999/1000000,\tau=7/50,z_{\rm pole}=67/50$。在完整保留区以外用可控水平截面停成竖柱，内缩凸集和正盘真实法向支撑决定上帽，恢复两端开领的平滑给同一整个静态球面 $D<2.98$、$X\cdot\nu>.30$、$|\kappa_i|<1/.30$、$\operatorname{reach}\ge.30$。其腰的同一个标记弦给 $>.93>.3D$。上、下自由帽各保一条绕不同竖轴的真实旋转纬带。两处 $C^2$ 标记的中心是整像中仅有的非 $C^{2,1}$ 点；它们的距离平方在相移 $0$ 和 $\pi/2$ 相差 $8bR_*>0$。同一双标闭族已给全时 $\operatorname{reach}\ge .30$、$\max_aD_a<2.98$、$\delta_{\rm mat}>.93$、$\delta_{\rm E}>0$；同一相移在真腰、四次肩、正盘和标记带上都是等距。**该 J12 路径已把三个核心缺口中的第 1 项落实于有完整真实两端的这条族。第 2 项只余同一自由桥和保留片之间整个公共度量的实现。** 固定任一近似公共度量后仍须全域精化并交付同族网格。[同一实体的全法管与严格直径](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)
 
 
-**精确圆作用的已知传播约束仍有效。** [R927](results/R927-propagation-across-all-curvature-layers-of-the-two-rim-frozen-material.md)在有限分段单侧解析材料轮廓、$|p_s|<1$ 下将完整旋转圈的同标数据贯穿全部正、负、零曲率层；新负曲率本身不解锁。第三厚族上的旋转标带若保留，须处理真正特征圈或不在该定理覆盖类中的输入。另一条已有平台腰只需 proper subarc 的刚运标记，可以释放所有自由帽上的完整旋转带；该不同输入自己的真肩和共同度量不能转借J12数值。
+**精确圆作用的已知传播约束仍有效。** [R927](results/R927-propagation-across-all-curvature-layers-of-the-two-rim-frozen-material.md)在有限分段单侧解析材料轮廓、$|p_s|<1$ 下将完整旋转圈的同标数据贯穿全部正、负、零曲率层；新负曲率本身不解锁。第三厚族上的旋转标带若保留，须处理真正特征圈或不在该定理覆盖类中的输入。另一条已严格构造的 θ 平台腰在一个开弧的刚性运动上容纳全部标记。它自己的四次负肩和整张非旋转正盘可同时留在一族 $D<2.98$、全时 reach $\ge.30$、材料位移 $>.942$ 且 $\delta_E>0$ 的闭球中，释放了自由帽上所有预设完整旋转带。其共同度量仍须在这个物体本身上实现。[θ 平台全厚闭族](results/the-plateau-waist-realizes-a-thick-closed-marked-family-with-the-entire-polar-bridge-free-of-prescribed-rotation-rings.md)
+
+
+**2026-12-03 的全域判断。** 在同一 θ 平台材料上，真腰与肩已从自身密度独立发展到 $t_*+.028$，两层细读的原生圈 Gram 峰从 $2.8813\,10^{-6}$ 降到 $8.4860\,10^{-8}$，而共同物料 $X_{uu}$ 的跨层差仍为 .03350。已得到接桥的实际有限端迹，连续误差待证。J12 上两个不同浅盘桥也已完整实算，其两层冻结物理图的细网曲率达 5.2169 与 4.2465、相位必要下读 .91244 与 .79159。[平台原物料肩](notes/two-independent-plateau-waist-shoulders-in-their-own-original-material-labels.md) · [两张 J12 浅盘桥](notes/two-genuine-shallow-polar-placements-and-their-full-material-radial-bridges.md)
+
+对一个**固定**的目标旋转度量 $g$，球上的平方半径标量 $w$、正支撑 $s$ 和方程 $E=\det(I-g^{-1}\nabla^2 w)-K_gs^2=0$ 给出整体实现接口；严格点态半径、支撑、曲率余量可推出整个法管。有效统一化还把小的一致残差转为完整嵌入和实际度量误差。**未取得的是同一真肩与盘匹配、同一固定 $g$ 下能精化到零的全桥残差或等效的统一化因子**，并须在同一解复核厚度及标记。首个平台数算的两新拟合均未过持出门。冻结解正根最小平方约 .16382，径向输运实形 Gram 峰 135.42；三组另存初参数在错角持出网有正标量几何余量，仍各有 $E$ 峰大于 5.68。恢复定理减少了闭合与厚度的额外求解义务；它和这些有限输入均未核销第 2 项。第 3 项仍待同一合格族。[全局标量与厚度](results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md) · [固定全部供体的有效统一化](results/effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md) · [首个真实全桥](notes/the-first-plateau-squared-radius-bridge-and-three-geometry-feasible-stored-alternatives.md)
