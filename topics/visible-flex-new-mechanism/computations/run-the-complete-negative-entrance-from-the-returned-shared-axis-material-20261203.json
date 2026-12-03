@@ -1,0 +1,38 @@
+{
+  "source_script": "scripts/r938_complete_negative_cauchy_piece_of_the_returned_shared_axis_material.py",
+  "source_git_blob": "a888c67b8b79b4fa714dfcb36bb9e39f398d0051",
+  "dependency_blobs": {
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "parent": {
+    "run": 47030226461,
+    "job": 143992975211,
+    "artifact": 15683074971,
+    "zip_bytes": 198869,
+    "zip_sha256": "f392661cb0c0b2e3332b8b77b3161434e0991cea605e4e3e4456953797d26586",
+    "summary_bytes": 13156,
+    "summary_sha256": "c211d592d07dc5ef38510c7b7c1b3db3447c2d80dca8235043950c3c7681922f",
+    "source_level": 2,
+    "files": [
+      {
+        "name": "one-shared-axis-material-2.npz",
+        "bytes": 86695,
+        "sha256": "5b23a29ebe8ccca611930c0113da841aaa4583f9c7f675152ff286a0e50bc41b"
+      }
+    ]
+  },
+  "cfl": 0.65,
+  "levels": [
+    {
+      "angular": 768,
+      "radial_panels": 36,
+      "waist_order": 24
+    },
+    {
+      "angular": 1536,
+      "radial_panels": 60,
+      "waist_order": 32
+    }
+  ],
+  "scope": "This is the first full negative-Cauchy development for this fixed new waist and p. The preceding two-axis design did not solve the complete ring and failed simultaneous end and curvature bounds. Its constant low-sector coverage was insufficient. No successful whole bridge or global thickness is assumed."
+}
