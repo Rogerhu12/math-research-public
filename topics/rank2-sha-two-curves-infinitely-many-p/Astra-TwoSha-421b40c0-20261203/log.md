@@ -223,3 +223,8 @@ R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19d
 ## 2026-12-03 20:15 台北：R49原普通测度与规范平方
 
 根全文审核06f9021f1fae10cfb5b4d19acd22443123e1d278，并读取#17R9完整当前原文及Katz Serre–Tate2.1(2),(4)。核B所有prefix整性、X=C log q、两个frame及factorial、参考K_b单位、有限权Euler后取极限、规范根Q_p系数下降与usual零阶。20:11执行端中断后仍按根8/17用API小文本发表；R47复补充实际8d0e6803d42213f834cde7c7ea38bc30cfe8b148，未虚记实际pull。
+
+
+## 2026-12-03 20:18 台北：R50完整普通移动迹
+
+根全文核0b3611a0bd379ee672678cc60da6a96fac0a2187，修R44链接。复核首μ_p完整log空间、Banach Volkenborn收敛、norm去log后的branch独立、有限free power-map与D^m算子极限、真Katz source/target Tate基、全p个étale侧frame恒等、finite Euler及水平四阶估价。全局代理四项准确缺口已置顶GAPS，最近桥缩短与仍扩同一对象的部分明确区分。原目标未完成，继续真正单Hida支及固定theta线。

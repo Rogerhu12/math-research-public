@@ -100,3 +100,6 @@ R47的复uniformization常数已精确核出；后续代数化须直接付全fin
 
 
 R49已给普通split的原Kθ′精确usual判据及全盘signed根；继续同一原log-Θ算子的真Hida单支表达和固定Jacobi几何。
+
+
+R50已使普通原K′等于固定Hα的完整moving迹；原水平两项不能自行消去。GAPS顶部已按全局代理更新四个准确剩余命题及其量词，仍无无限非零证明。
