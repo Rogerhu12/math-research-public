@@ -1,0 +1,5 @@
+{
+  "error": "ValueError",
+  "message": "Signed fine-pad replay failed: reference_weight_hashes",
+  "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py\", line 271, in main\n    try:return run(a)\n               ^^^^^^\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_H080_soft_K24_M12_fine_pad_from_measured_4f20805d.py\", line 161, in run\n    check(not replay['failed'],'Signed fine-pad replay failed: '+', '.join(replay['failed']))\n  File \"/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_F15_30deg_fine_4f20805d.py\", line 28, in check\n    raise ValueError(message)\nValueError: Signed fine-pad replay failed: reference_weight_hashes\n"
+}
