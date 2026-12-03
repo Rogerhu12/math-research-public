@@ -50,3 +50,5 @@ R13支付固定Euler扩行向量的n!以外o(n)分母，但R14证明任何这样
 R15把同一原ordinary函数的首壳桥推进至全单位盘，准确条件是闭角群H的所有有限商字符Bχ至少二阶零。usual bad只支付trivial χ；若H=Zp×则足够，只有joint tame满仍可能欠wild字符。#53四角ordinary下筛只给残余满群及发散Σlogp/p，不自动给主单位满群；两种量词不得混同。
 
 R16允许在同一原二次角差分商类中取任意高contact的真实椭圆代表，尾的下确界为零。但每个固定非零代表τ=1/(2a)>0，且固定坏处ρ增长；保持原椭圆n-jet需要an阶，aτ=1/2。必须支付这些同一对象的代价，不能交换“每个固定代表”与“令代表随阶数变化”的量词。
+
+R18将单曲线原p²块的第二Smith层维数压到O(√p)，并定位非例外edge bands；这仍是无条件几何信息。R11/matching的bad额外除性在首Bockstein中被原image/kernel滤过消去，须给真正higher-Smith或同一增长minor的系统增益，不能把该O(√p)直接比较Selmer余秩。

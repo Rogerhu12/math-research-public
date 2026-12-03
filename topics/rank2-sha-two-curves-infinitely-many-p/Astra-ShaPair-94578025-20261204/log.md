@@ -43,3 +43,5 @@
 - 2026-12-04（台北）：R15推21ba168。R16根核同一真正quasi-map、普通首分母与height2整性、所有好素的准确尾1/(2a)、有限Gaussian商类代表及固定坏位测度最小壳半径。inf τ=0不误作存在τ=0，Taylor半径不冒充André亚纯uniformization。
 
 - 2026-12-04（台北）：R16主篇推d55d228。补充根读原R67/R53的全部大中央权非零输入，核乘法测度每tame分量无零因子、独立角的两坏位极层不抵消及Vandermonde构造Q=2B−B²。全有限轨道ρ/contact下界与同商族上界相合；绝不把ρ界作André亚纯半径界。
+
+- 2026-12-04（台北）：R16补充推20c4baa。R18根审R70完整transpose相位、真实两carry、分支输入的低阶滤过及det指数多项式双零计数；精确有理脚本实际通过两middle区间，给r+s≠0；Dickson有理根论排固定edge bands。未从首层上界推higher长度或usual有限性。
