@@ -755,6 +755,100 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H150_h080_and_D150_archive_verified": {
+      "run": 47047599804,
+      "artifact": 15691735458,
+      "archive_sha256": "27ef595ab359645b0b35a7c3c4266f2a6b387a593f6831219fc603b52d7ac0e2",
+      "receipt": {
+        "path": "results/D150_H080_archive_returned_4f20805d.json",
+        "sha256": "c22447c820f095ebb51fe711b7584e507a3a8f2ff03577d1a7c5d137ceb5f151"
+      },
+      "verified_case_count": 2,
+      "per_case": {
+        "members": 333,
+        "npz": 324,
+        "raw_arrays": 972,
+        "parent_records": 324
+      },
+      "new_equilibria": 0,
+      "new_integrations": 0,
+      "physical_cases_converged": 0
+    },
+    "F90_G3_G5_fixed_path_returned": {
+      "run": 47044728558,
+      "artifact": 15689928838,
+      "archive_sha256": "7e6aadd7f2f8401e3cb0aa827042c170868c1baa380208b142fc04422a21b30a",
+      "receipt": {
+        "path": "results/F90_source_span_returned_4f20805d.json",
+        "sha256": "321539cfc6a1665f8699892e3284eed6a4774c93c6fc0cc10533c832be6af5e3"
+      },
+      "completed_blocks": [
+        436,
+        742
+      ],
+      "radial_total_energy_points_passed": 425,
+      "radial_bending_energy_points_passed": 425,
+      "first_link_unresolved_interval": [
+        0.9375,
+        1
+      ],
+      "angular_256_checked": false,
+      "minimum_energy_path_established": false,
+      "new_equilibria": 0
+    },
+    "source_K25_G3_fold_returned": {
+      "run": 47036070638,
+      "artifact": 15690587643,
+      "archive_sha256": "c2b4ddab27c9660e8de52dbbf93d9a25dceb1b8a6321f247973b27f6c8041ffd",
+      "receipt": {
+        "path": "results/free_shell_fold90_K25_source_G3_center_4f20805d.json",
+        "sha256": "908170b56624f43579dabd103cb31dd884e07d2223cee63e978382b4122f7565"
+      },
+      "h_mm": 0.01874972286169935,
+      "C_over_C0": 0.9172942716111679,
+      "full_fixed_section_dimension": 832,
+      "radial_G5_verified": false,
+      "displacement_space_verified": false
+    },
+    "source_full90_K21_K25_returned": {
+      "run": 47024586442,
+      "artifact": 15690975048,
+      "archive_sha256": "db8abccf2d10fa1b76b17165cc451292c42c4b3ed7da165eeed6e599b8fd3b22",
+      "receipt": {
+        "path": "results/free_shell_H060_full90_K21_K25_source_4f20805d.json",
+        "sha256": "6892ae133ca0a7b338bd66fa1c051c612338494055d5a67e0de6f262e1648776"
+      },
+      "both_radial_pass": true,
+      "spatial_six_metric_gate": false,
+      "spatial_amplitude_reaction_gate": false,
+      "complete_spectrum_available_at_preparation": false
+    },
+    "batch18_actual_parent_followups": {
+      "request": {
+        "path": "parameters/extension_jobs_4f20805d_eighteenth.json",
+        "sha256": "663c5204db9a639de0dc4c011cb616df2e762b1129047ddd7d0c56ee834b9921"
+      },
+      "jobs": [
+        "contact-F15-h060-30deg-increasing-source",
+        "contact-F15-h060-30deg-decreasing-source",
+        "fold-source-a90-K25-G5-center",
+        "source-H060-full90-K25-to-K33",
+        "source-H060-full90-K21-K25-tangents"
+      ],
+      "new_job_count": 5,
+      "hand_rule_choices": [
+        "g3t256",
+        "g5t256"
+      ],
+      "frozen_hand_physical_coefficients": 627,
+      "frozen_hand_allowed_tangent": 621,
+      "hand_final_same_field_check": "radial",
+      "physical_acceptance": "not_yet_run",
+      "software_formula_receipt": {
+        "path": "results/contact_loaded_tangent_formula_4f20805d.json",
+        "sha256": "86b1512309ff88e9f7b45ddfdfac41dd1155da2d2334c4beca629d3448e0cdcc"
+      }
+    },
     "H020_fixed_sync_L2_prefix85": {
       "state": "original_time_budget_prefix_and_unique_continuation_prepared",
       "run": 46926975423,

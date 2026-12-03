@@ -1,0 +1,19 @@
+{
+  "producer": {
+    "run": "47036070638",
+    "attempt": "1",
+    "case": "fold-source-a90-K25-G3-center",
+    "artifact": "15690587643",
+    "ZIP_SHA256": "c2b4ddab27c9660e8de52dbbf93d9a25dceb1b8a6321f247973b27f6c8041ffd",
+    "receipt_sha256": "1a396710fde2401afe338cc6f9ec29d5eb8e6b93c7bbb9616ecdadef13eb4ee8",
+    "members": {
+      "progress.json": "fbfd1318949968064329a4db26a8e1b9abd3669825e15227e7ab23582dba12a2",
+      "states/abcd611456b015aa0e0439eb629cacf8cfe69b713b8b6bb6f859669a4e5b5bf2.npz": "abcd611456b015aa0e0439eb629cacf8cfe69b713b8b6bb6f859669a4e5b5bf2"
+    }
+  },
+  "state_sha256": "abcd611456b015aa0e0439eb629cacf8cfe69b713b8b6bb6f859669a4e5b5bf2",
+  "x_sha256": "4d6d60b56e05ae36652b84e134d6a087d7579de1b2cd80b9ea2d0e5142334316",
+  "h_mm": 0.01874972286169935,
+  "C_mm": 8.234940842872168,
+  "order": 3
+}
