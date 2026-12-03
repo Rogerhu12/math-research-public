@@ -34,7 +34,9 @@ $$
 T_a^{-(2m+1)}(m+1),\qquad
  \mathbf u_a\otimes b_a^{\otimes(2m+1)}\otimes\zeta^{\otimes m}.
 $$
-其角色是 $\chi_{\rm cyc}^{m+1}\psi_a^{-(2m+1)}=\chi_{\rm cyc}\eta_m^{-1}$。norm、上述 residue prime-to-$p$ 投影、twist、局部化与特化都作用于此同一系统。若由平滑的原 Robert 单位实现，照母题 R50 的逆特征约定选辅助惰性素数 $q\equiv1\bmod p$，避开 $2\cdot3\cdot137\cdot219$。Dirichlet 定理可同时取 $q\equiv3\bmod4$。各原角色在 $(q)$ 都取 $-q$，而反圆分角在该理想取一，所以该分支的辅助算子为 $q^2+q^{-1}\equiv2\bmod p$。它在同一 Iwasawa 整分支是单位；odd 投影的二也可逆。此处只在已经指定的分支合法去掉辅助算子，不声称一般 Euler 因子均可逆。最终使用的是 BKO (3.14) 各自 primitive 导子的精确 $\xi_a$。
+其角色是 $\chi_{\rm cyc}^{m+1}\psi_a^{-(2m+1)}=\chi_{\rm cyc}\eta_m^{-1}$。norm、上述 residue prime-to-$p$ 投影、twist、局部化与特化都作用于此同一系统。若由平滑的原 Robert 单位实现，按原目标角色 $\chi_{\rm cyc}\psi^{-1}$ 选辅助惰性素数 $q\equiv1\bmod p$，避开 $2\cdot3\cdot137\cdot219$。Dirichlet 定理可同时取 $q\equiv3\bmod4$。各原角色在 $(q)$ 都取 $-q$，而反圆分角在该理想取一，所以该分支的辅助算子为 $q^2+q\equiv2\bmod p$。它在同一 Iwasawa 整分支是单位；odd 投影的二也可逆。此处只在已经指定的分支合法去掉辅助算子，不声称一般 Euler 因子均可逆。最终使用的是 BKO (3.14) 各自 primitive 导子的精确 $\xi_a$。
+
+**辅助因子校勘。** 首次版本沿用 R50 的旧式 $q^2+q^{-1}$。母题 [R1067 §100](../../../rank2-sha-infinitely-many-p/results/R1067-original-global-derived-classes-and-exact-tate-readers.md) 已明确更正：原群环特化是 $[g]\mapsto\chi_{\rm cyc}(g)\rho_{\rm targ}(g)^{-1}$，在原中央目标上于 $(q)$ 取 $-q$，故实际 $N(q)-[(q)]$ 给 $q^2+q$。上文现采用这个准确因子；由于 $q\equiv1\bmod p$，两式均模 $p$ 为二，本证明的整可逆性、逐权相对赋值和通常群结论不受影响。根已读取该节原位更正，未修改只读母题文件。
 
 若为了写共同的射线图而先把参考模数增大到 $f_d$，norm 关系必须保留原参考在 $\ell$ 的两个 Euler 因子。记 $\beta=\psi_b(\mathfrak l)$、$\beta\bar\beta=\ell$，所增因子准确为
 $$

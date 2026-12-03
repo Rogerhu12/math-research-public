@@ -59,7 +59,7 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 多次中断后，显式 /tmp 工作目录已恢复。两库重新浅部分克隆，恢复终端提交；R7曾按根8/17以小文本API发表，其余已发表结果均在远端。私库真实pull读点6140572eaf2286001b933f4c4d34798c60fa9f8b（2026-12-03 17:10台北开始的本轮pull），根blob f91824ac60d4bc6180e9920d249caacfde83f714 未变。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：5364541ecd216c7ff50e6ad48c2f66375acd72c5；根与题面差异为空。
+- 最新公库实际 pull / README 读点：cf142f1f5d31d2116dc0f668f3057f3062ef9129；根与题面差异为空。
 
 后续集中三项替代入口：(a) cofinite全深度失败的全球矛盾；(b) 原迹或rank0辅助B的whole λ核增长上界，惰素原范数费用已由私库R2025付成floor(h/2)；(c) 原signed低jet的非零固定点互反律。#16已付固定曲面原迹，#14 R12已证generic曲率非零，故不再把这两处列成待补接口。原single-disk负权积分与完整正权beta尾已由R12付清；当前核原单辅助素数Robert导数的跨p非零，普通支核真实Kato类在(S)处原始性；不能将已知MW非退化块当作全Selmer上界。
 
@@ -70,3 +70,5 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 本轮文献增量：Sano相关四篇2026预印本的范围和BSS II正式出版状态，详见 notes/literature-sano-20261203.md；未将新插值等式或全系统原始性当作指定低阶分量非零。
 
 最新协作输入：R16已将#14 R27的原中央Cauchy平均接到整个通常Selmer；参考整线和全部周期抵消已付，当前须证明两平均在无穷惰p不同时零。#16 R17（ceeab22f）独立给同一原交叉U=ε^(−15360)，类数40、8；其全函数传播仍不把乘积角色换成原低jet。#14 R28的另一CM型Katz非零未识别为原I。新稿WXX/FW的适用与母题先例详见 notes/literature-central-mixed-weight-bridge-audit.md。
+
+R16辅助平滑因子已按母题R1067 §100更正为q²+q；旧q²+q^(−1)同为模p的2，结论不变。该文件§99/102/103的原global前两jet和PT身份已读，k≤2亦足够通常有限，作为比Iθ非零更宽的已登记入口保留。
