@@ -46,8 +46,8 @@ def product(a,b):
 def ramp(t,a,b):
     z=np.clip((t-a)/(b-a),0.,1.);h=b-a
     return z**3*(10+z*(-15+6*z)),30*z*z*(1-z)**2/h,60*z*(1-z)*(1-2*z)/h**2
-def bump(t,cen,w):
-    z=(t-cen)/w;f=np.maximum(1-z*z,0.)
+def bump(t,cen,w,starts_at_A=False):
+    z=(t-A)/w-1. if starts_at_A else (t-cen)/w;f=np.maximum(1-z*z,0.)
     return f**3,-6*z*f*f/w,(-6*f*f+24*z*z*f)/w**2
 def scalar_constant(shape):
     a=np.zeros((6,)+tuple(shape));a[0]=1
@@ -61,7 +61,7 @@ class Correction:
         for (cen,w) in ((A+.035,.035),(.386,.075),(.51,.17),(.735,.25),(1.04,.29),(1.36,.28),(1.58,.17),(None,None)):
             pole=cen is None
             if pole:r=ramp(t,1.26,1.52)
-            else:r=tuple(np.where(t>A,y,0.) for y in bump(t,cen,w))
+            else:r=tuple(np.where(t>A,y,0.) for y in bump(t,cen,w,cen==A+.035))
             rr=np.zeros_like(one);rr[0]=r[0][:,None];rr[1]=r[1][:,None];rr[3]=r[2][:,None]
             if pole:
                 # These scalar fields are smooth in the actual Cartesian polar
@@ -121,7 +121,7 @@ def geom(d,j,pre,pole,pk,sl,r,deep=False):
     _,nr,ab,duplicate=old.pairs(x,n,1);i,u=np.unravel_index(h.argmin(),h.shape)
     def loc(a):
         i,k=np.unravel_index(a.argmax(),a.shape);return [float(d['t'][i]),float(d['u'][k])]
-    out=dict(common=float(common),phase=float(max(phase,(sl.max()/sl.min())**2-1)),D_lower=float(D),D_mathematical_upper=10*r,
+    out=dict(common=float(common),phase=float(max(phase,(sl.max()/sl.min())**2-1)),D_lower=float(D),D_mathematical_upper=float(np.nextafter(10*r,np.inf)),
              k=float(k),focal=float(r*k),focal_at_lower_D=float(k*D/10),chord=float(r/nr),sample_ball=float(nr),sample_contact=ab,
              radial_support_min=float(sigmin+r),radial_support_margin=sigmin,free_radial_support_margin=float(sr.min()),
              protected_radial_support_margin=float(pre['sigma_min']-r),pole_radial_support_margin=float(pole[2]-r),
@@ -129,7 +129,7 @@ def geom(d,j,pre,pole,pk,sl,r,deep=False):
              support=float(min(ph.min(),h.min())),free_support=float(h.min()),protected_support=float(ph.min()),
              worst_support=[float(d['t'][i]),float(d['u'][u])],worst_k=loc(P['k']),worst_common=loc(P['op']),pair=ij,
              pole=pole.tolist(),pk=pk.tolist(),stretch=sl.tolist(),min_area=float(P['area'].min()),duplicate=bool(duplicate),
-             material_half_chord_ratio_lower=float(.9323/(10*r)),r=float(r))
+             material_half_chord_ratio_lower=float(np.nextafter(np.nextafter(.9323,-np.inf)/np.nextafter(10*r,np.inf),-np.inf)),r=float(r))
     if deep:
         z=cap.optimum(P['g']);out['smallest_possible_common_on_all_observed_labels']=float(z['error'].max())
         out['all_four_normal_gates']=old.spatial_gates(P,r)
@@ -326,7 +326,7 @@ def main():
                            clock_squared=P['la'],radius_squared=P['rad']*d['p']**2,
                            X=j[0],Xt=j[1],Xu=j[2],Xtt=j[3],Xtu=j[4],Xuu=j[5]);save();del model
         res['finite_differences_from_one_X']=[independent(bast,original_c,C,r,1536,2e-4),independent(bast,original_c,C,r,3072,1e-4)]
-        res['exact_upper_on_mathematical_clamped_sphere']=10*r
+        res['exact_upper_on_mathematical_clamped_sphere']=float(np.nextafter(10*r,np.inf))
         res['exact_reach_or_common_metric']=False;res['status']='complete';save()
     except Exception as e:
         res.update(status='partial',error=repr(e),traceback=traceback.format_exc());save();raise
