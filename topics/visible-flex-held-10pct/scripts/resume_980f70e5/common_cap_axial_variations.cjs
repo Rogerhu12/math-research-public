@@ -21,10 +21,10 @@ function endpointAxisChange(r,E,height,slope,dh,ds,lattice,N=4096){
 const {calculate}=require("./joint_cap_fine_response.cjs");
 const {polynomialTrace,capTerms}=require("./common_cap_cartesian_development.cjs");
 const {hex,radial,lattice}=require("./raw100_inward_height.cjs");
-function measure(curve,geo,c,measured,modes,nt=256,modelReader=null){
+function measure(curve,geo,c,measured,modes,nt=256,modelReader=null,options={}){
  const nr=measured.nr;if(measured.nt!==nt||nr%2)throw Error("Different original grid");
  const co=geo.coefficients_hex.map(hex),E=radial(.2566,hex(curve.R_hex),hex(curve.W_hex),co)[0],step=c.polar_delta_hex.map(hex),sc=[2e-5,5e-5,5e-5,5e-5,5e-5,1e-8];let inputs,edge;
- const model=calculate(curve,geo,c,modes,{nr,nt,observeVariation:d=>axisJacobian(d.base,d.radial,d.radii,d.nr,d.nt,d.metric),collectBoundaryData:(v,r)=>{inputs=v;edge=r;}});
+ const model=calculate(curve,geo,c,modes,{...options,nr,nt,observeVariation:d=>axisJacobian(d.base,d.radial,d.radii,d.nr,d.nt,d.metric),collectBoundaryData:(v,r)=>{inputs=v;edge=r;}});
  const variables=model.actual.variations;if(variables.some(v=>!Array.isArray(v.observation)))throw Error("Original radial tangent observer is required");
  const rawRows=variables.map((state,j)=>{
     if(j<6){const h=step.slice(),l=step.slice();h[j]+=.0625*sc[j];l[j]-=.0625*sc[j];const hi=capTerms(h),lo=capTerms(l);

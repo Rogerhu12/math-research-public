@@ -15,6 +15,7 @@ function guards({model,inputs,edge,measured,E,lattice}){
  const quarter=[measured.results.outer.quarterAngleError,...gradients.slice(6)].map((x,j)=>
    x+comp[j].reduce((s,c,h)=>s+c*gradients[h],0));
  return {outer_slope_after_polar:outerAfter,outer_turn_after_polar:quarter,
+    outer_turn_unprojected:[measured.results.outer.quarterAngleError,...gradients],
     outer_angular_derivative_rms_after_polar:outerAfter.map(row=>Math.hypot(...row.map((x,k)=>2*k*x/Math.SQRT2))),
     original_residual:a.original_residual,inner_max_at_nodes:a.inner.maximum,outer_max_at_nodes:a.outer.maximum,
     labels:model.columns_reported,inner_nyquist:a.inner.nyquist,outer_nyquist:a.outer.nyquist};

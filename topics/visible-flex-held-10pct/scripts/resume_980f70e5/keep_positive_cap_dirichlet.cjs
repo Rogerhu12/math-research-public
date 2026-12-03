@@ -151,8 +151,10 @@ function dirichlet(raw,geo,inner,outer,options={}){
    return {maximum:max,signed,nyquist,sine_symmetry_roundoff:sine_leak};
  }
  const extra={};
- if(options.field){
-   extra.material={radial:Array.from(r),theta:Array.from({length:nt},(_,k)=>pi*k/nt),relative_height:Array.from(z),base};
+ if(options.field||options.observeField){
+   const material={radial:Array.from(r),theta:Array.from({length:nt},(_,k)=>pi*k/nt),relative_height:Array.from(z),base};
+   if(options.field)extra.material=material;
+   if(options.observeField)options.observeField({material,original_residual:maxabs(J.F),minimum_concavity:J.definite,minimum_vertical:J.vertical});
  }
  if(options.variations){
    const prec=prepare(J.coeff),solvePort=rhs=>{
@@ -169,7 +171,7 @@ function dirichlet(raw,geo,inner,outer,options={}){
        ...(options.observeVariation ? {observation:options.observeVariation({base:J.jets.der,radial:d,radii:r,nr,nt,metric,label:rhs.label})} : {}),
        inner:port(0,rhs.inner_radial,d),outer:port(nr,rhs.outer_radial,d)};
    };
-   extra.variations=options.variations.map(solvePort);
+   extra.variations=options.variations.map(rhs=>options.variationProvider ? options.variationProvider(rhs,()=>solvePort(rhs)) : solvePort(rhs));
  }
  return {...extra,nr,nt,maxOuter,inner_offset:offset,original_residual:maxabs(J.F),minimum_concavity:J.definite,minimum_vertical:J.vertical,
          inner:port(0,inner[1]),outer:port(nr,outer.radial.slice(0,Math.floor(maxOuter/2)+1)),history:hist};

@@ -30,7 +30,8 @@ function fourierTrace(q,t){const g=Array.from({length:6},()=>[0,0,0]);for(const 
 
 function capTerms(scales){
  const path=require.resolve("./keep_extended_taylor_port.cjs"),p=require("node:fs").readFileSync(path,"utf8"),crypto=require("node:crypto");
- if(crypto.createHash("sha256").update(p).digest("hex")!=="a722715e43cefb428a058791a9861d93a58cef76573e0cfb6b721a2723836e48")throw Error("Changed original exact Taylor polynomial");
+ // The second source appends exactCartesianTrace; its original inner() prefix is byte-identical.
+ if(!["a722715e43cefb428a058791a9861d93a58cef76573e0cfb6b721a2723836e48","e587e94ec825b4854a0b532637ffaa528337c08cedb691bcb0a22386fff750f5"].includes(crypto.createHash("sha256").update(p).digest("hex")))throw Error("Changed original exact Taylor polynomial");
  const marker="if(proof){const v=delta",start=p.indexOf(marker);if(start<0)throw Error("No exact Taylor map");
  const t=p.slice(0,start)+'if(proof==="terms")return X.map((p,j)=>Array.from(p,([k,c])=>[...two(k),c.num()]).concat(j===2?[[0,0,1.2312483391024878+dz.num()]]:[]));\n '+p.slice(start);
  return new Function("require","module",t+"\nreturn inner;")(require,{})(scales,"terms");
@@ -50,11 +51,11 @@ function radialData(field,geom,curve){
   }
  }return {axis:atlasAxis.map(x=>x*(r[nr]-r[0])/(3*nr)),second};
 }
-function calculate(curve,geo,c,nr,nt,fineTheta=4096){
+function calculate(curve,geo,c,nr,nt,fineTheta=4096,options={}){
  const {hex,radial,lattice,solve}=require("./raw100_inward_height.cjs"),{inner}=require("./keep_extended_taylor_port.cjs"),{dirichlet}=require("./keep_positive_cap_dirichlet.cjs"),XYZ=require("./common_cap_cartesian_cauchy.cjs").solve;
  const co=geo.coefficients_hex.map(hex),R=hex(curve.R_hex),W=hex(curve.W_hex),scales=c.polar_delta_hex.map(hex),a=.018,b=.2566,terms=capTerms(scales),A=inner(scales);
- const opts={nodes:1024,modes:224,step:.000035,stop:b,orders:224},ed=solve(curve,geo,opts).records.at(-1),faces=[0,1,2].map(axis=>XYZ(curve,geo,{...opts,axis}).records.at(-1));
- const v=dirichlet(curve,geo,A,ed,{nr,nt,field:true,maxOuter:192}),s=radialData(v.material,geo,curve);delete v.material;
+ const opts={nodes:1024,modes:224,step:.000035,stop:b,orders:224},ed=options.edgeProvider ? options.edgeProvider(curve,geo,opts) : solve(curve,geo,opts).records.at(-1),faces=[0,1,2].map(axis=>options.cartesianProvider ? options.cartesianProvider(curve,geo,{...opts,axis}) : XYZ(curve,geo,{...opts,axis}).records.at(-1));
+ const v=(options.dirichletProvider||dirichlet)(curve,geo,A,ed,{nr,nt,field:true,maxOuter:192}),s=radialData(v.material,geo,curve);delete v.material;
  const ax=polynomialTrace(terms,a,0)[0][0],ay=polynomialTrace(terms,a,Math.PI/2)[0][1],out={};
  for(const [side,r,target,edge,x,y]of [["inner",a,t=>polynomialTrace(terms,a,t),A,ax,ay],["outer",b,t=>fourierTrace(faces,t),[ed.height.slice(0,97),ed.radial.slice(0,97)],ax+b-a+s.axis[0],ay+b-a+s.axis[1]]]){
   const [E,,d]=radial(r,R,W,co);out[side]=evaluateDevelopment(r,E,d,target,x,y,edge,v[side],s.second[side],lattice,fineTheta);

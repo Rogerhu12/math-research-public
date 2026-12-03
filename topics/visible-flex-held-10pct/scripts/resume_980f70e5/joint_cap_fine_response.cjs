@@ -9,7 +9,7 @@ const {install,canonical,polarTangents}=require("./joint_cap_extended_dirichlet.
 const {project}=require("./joint_cap_signed_response.cjs");
 function calculate(raw,geo,control,modes,options={}){
  const {nr=288,nt=256,shapeOrder=224,maxOuter=192,step=.000035}=options,polar=control.polar_delta_hex.map(hex),center=inner(polar);
- const edge=curve=>solve(curve,geo,{nodes:1024,modes:shapeOrder,step,stop:.2566,orders:maxOuter}).records.at(-1);
+ const edge=curve=>options.edgeProvider ? options.edgeProvider(curve,geo,{nodes:1024,modes:shapeOrder,step,stop:.2566,orders:maxOuter}) : solve(curve,geo,{nodes:1024,modes:shapeOrder,step,stop:.2566,orders:maxOuter}).records.at(-1);
  const right=edge(raw),variations=polarTangents(inner,polar);
  for(const [family,unit,change] of [["vertical",1e-9,changedRaw],["horizontal",1e-11,changedPlanar]])for(const m of modes){
    const physicalUnit=m<64?unit:(family==="vertical"?1e-13:1e-14);
@@ -19,7 +19,7 @@ function calculate(raw,geo,control,modes,options={}){
  const solveOptions={nr,nt,maxOuter,variations};
  if(options.observeVariation)solveOptions.observeVariation=options.observeVariation;
  if(options.collectBoundaryData)options.collectBoundaryData(variations,right);
- const actual=dirichlet(raw,geo,center,right,solveOptions);
+ const actual=(options.dirichletProvider||dirichlet)(raw,geo,center,right,solveOptions);
  function columns(items){
   const rows=[],res=[];
   for(const name of ["inner","outer"])for(let j=0;j<nt/2;j++){

@@ -1,0 +1,104 @@
+name: Recover the same 0d6f cap with 58 shape and six polar responses
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-0d6f-cap-response.yml]
+  workflow_dispatch:
+    inputs:
+      prior_run:
+        description: Optional same-source partial run whose paid fields should be restored
+        type: string
+        required: false
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-0d6f-original-cap-response
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 76b69bc793a800d0db924d065f0b579f5052d948
+jobs:
+  cap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Read current rules and restore any complete paid checkpoints
+      env:
+        RESTORE_RUN: ${{ inputs.prior_run }}
+        GH_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/common-cap"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/cap-rules" HEAD
+        git -C "$RUNNER_TEMP/cap-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/cap-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/cap-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/cap-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        PRIOR="${RESTORE_RUN:-}"
+        if [[ -z "$PRIOR" && "$GITHUB_RUN_ATTEMPT" -gt 1 ]]; then PRIOR="$GITHUB_RUN_ID"; fi
+        if [[ -n "$PRIOR" ]]; then
+          ART=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/$PRIOR/artifacts" --jq '.artifacts | map(select(.expired==false and (.name | startswith("held10-0d6f-cap-")))) | sort_by(.id) | last | .id // empty')
+          test -n "$ART"
+          curl --fail --silent --show-error --location --retry 5 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -H 'Accept: application/vnd.github+json' "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$ART/zip" -o "$RUNNER_TEMP/cap-prior.zip"
+          unzip -oq "$RUNNER_TEMP/cap-prior.zip" -d "$P"
+        fi
+        git -C "$RUNNER_TEMP/cap-rules" rev-parse HEAD > "$P/rules-start-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT.txt"
+        git rev-parse HEAD > "$P/numerical-source-head.txt"
+        npx --yes --package=deno@2.9.6 -- deno --version > "$P/runtime-version.txt"
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read "$S/port_runtime_identity.cjs" full > "$P/original-runtime.json"
+        python3 -c 'import json,sys; q=json.load(open(sys.argv[1])); assert all(q["math_match"]) and all(q["physics_match"]) and q["full_edge_match"]' "$P/original-runtime.json"
+    - name: Recover the exact Cauchy edge for every selected physical column
+      timeout-minutes: 100
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-cap"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-edges.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/cloud_common_cap_response.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P" prepare
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-edges
+        path: ${{ runner.temp }}/common-cap
+        retention-days: 90
+        if-no-files-found: warn
+    - name: Original 576 by 256 cap and both material axes
+      timeout-minutes: 100
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-cap"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-576.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/cloud_common_cap_response.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P" solve 576 256
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-576
+        path: ${{ runner.temp }}/common-cap
+        retention-days: 90
+        if-no-files-found: warn
+    - name: Original 1152 by 256 cap on the identical 58 shape columns
+      timeout-minutes: 130
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-cap"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/cap-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-1152.json" -- npx --yes --package=deno@2.9.6 -- deno run --v8-flags=--max-old-space-size=1024 --allow-read --allow-write --allow-env "$S/cloud_common_cap_response.cjs" "$S/parameters/keep-shared-cap/raw-100.json" "$S/parameters/null-original-returns/keep/annulus-final.json" "$S/parameters/keep-shared-cap/joint-0d6f-high-mode-guards-cap.json" "$P" solve 1152 256
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-0d6f-cap-${{ github.run_id }}-${{ github.run_attempt }}-1152
+        path: ${{ runner.temp }}/common-cap
+        retention-days: 90
+        if-no-files-found: warn
