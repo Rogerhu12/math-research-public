@@ -1,0 +1,109 @@
+name: Resolve the actual flow seam and solve for its physical log-radius
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-direct-physical-height-radius-and-restored-seam-curvature-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/physical-log-radius-and-two-material-charts-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  hard-cap:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 135
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/physical-log-radius-and-two-material-charts-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_actual_flow_seam_and_fit_the_surface_in_physical_height_and_azimuth.py
+            /topics/visible-flex-new-mechanism/scripts/r938_construct_a_physical_log_radius_graph_over_the_true_invariant_height_interval.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_the_retained_wide_body_to_the_extended_positive_disk_in_transverse_flow_coordinates.py
+            /topics/visible-flex-new-mechanism/scripts/r938_build_a_hard_ended_bridge_as_a_single_graph_of_the_actual_thickness_flow.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_spatial_bridge_by_complete_latitude_velocity_and_curvature_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_velocity_and_curvature_of_a_complete_physical_latitude_in_equal_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_complete_wide_sphere_with_the_full_positive_disk_clamped_at_its_physical_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_positive_nonrotational_polar_disk_as_one_bounded_Cartesian_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_a_circle_orbit_tail_to_the_actual_wide_sphere_and_solve_its_physical_acceleration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_upgrade_only_the_accepted_disk_trace_and_test_every_returned_spatial_latitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_same_shallow_Smyth_disk_by_radial_series_and_high_order_registered_transport.py
+            /topics/visible-flex-new-mechanism/scripts/r938_verify_a_latitude_shape_obstruction_on_positive_width_cartesian_twojet_boxes.py
+            /topics/visible-flex-new-mechanism/scripts/r938_exclude_signed_conormal_pairs_on_a_fixed_material_latitude_using_only_two_jets.py
+            /topics/visible-flex-new-mechanism/computations/physical-log-radius-and-two-material-charts-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Authenticate both previous full Cartesian maps and the registered polar donor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import hashlib,json,os,subprocess,zipfile
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              bb=(root/ref['path']).read_bytes()
+              assert sha(bb)==ref['sha256'] and hashlib.sha1(b'blob '+str(len(bb)).encode()+b'\0'+bb).hexdigest()==ref['blob']
+              compile(bb,ref['path'],'exec')
+          out=Path('returned');out.mkdir()
+          for name in ('flow','spatial','disk'):
+              pin=cfg[name];folder=out/name;folder.mkdir();zp=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'], os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with zp.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              assert zp.stat().st_size==pin['zip_bytes'] and sha(zp.read_bytes())==pin['zip_sha256']
+              with zipfile.ZipFile(zp) as zz:
+                  refs=[pin['summary'],pin['field']] if name=='disk' else [pin['summary'],pin['state'],*pin['maps']]
+                  for ref in refs:
+                      matches=[f for f in zz.infolist() if Path(f.filename).name==ref['name'] and f.file_size==ref['bytes']]
+                      assert len(matches)==1
+                      bb=zz.read(matches[0]);assert sha(bb)==ref['sha256']
+                      (folder/ref['name']).write_bytes(bb)
+              print('READ_PAID_PHYSICAL_CHART',name,pin['run'],refs,flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3
+      - name: Decompose the actual old curvature and fit shape in physical azimuth and invariant height
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);p=root/os.environ['CFG'];cfg=json.loads(p.read_bytes())
+          out=Path('physical-results');out.mkdir();tic=time.perf_counter_ns()
+          rc=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(p),'--input','returned','--out',str(out)])
+          d=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
+                 rc=rc,outer_ns=time.perf_counter_ns()-tic,config_sha256=hashlib.sha256(p.read_bytes()).hexdigest(),sources=cfg['sources'])
+          p=out/'summary.json'
+          if p.exists():
+              bb=p.read_bytes();s=json.loads(bb);d.update(summary_bytes=len(bb),summary_sha256=hashlib.sha256(bb).hexdigest())
+              d.update({k:v for k,v in s.items() if k!='stages'})
+              def slim(v):
+                  return {k:v.get(k) for k in ('common','phase','k','flow','D_sample_lower','whole_free_score','physical_and_material_score','independent_physical_graph','files','witness')}
+              d['seeds']=[{**{k:v for k,v in row.items() if k!='metrics'},'metrics':slim(row.get('metrics',{}))} for row in s.get('seeds',[])]
+              d['stages']=[{**{k:v for k,v in row.items() if k!='trials'},'trials':[
+                   {**{k:v for k,v in z.items() if k!='metrics'},'metrics':slim(z.get('metrics',{}))} for z in row.get('trials',[])]} for row in s.get('stages',[])]
+          (out/'receipt.json').write_text(json.dumps(d,allow_nan=False)+'\n')
+          print('WHOLE_PHYSICAL_HEIGHT_SHAPE_RETURN '+json.dumps(d,allow_nan=False),flush=True);sys.exit(rc)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: physical-height-surface-and-actual-seam-${{ github.run_id }}-${{ github.run_attempt }}
+          path: physical-results/
+          if-no-files-found: warn
+          retention-days: 7
