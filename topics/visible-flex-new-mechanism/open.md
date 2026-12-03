@@ -13,7 +13,6 @@
 | 工作 | 官方run / job | 直接输入及下一检查 |
 | --- | --- | --- |
 | 实际全解析外域 | 47004183517 / 143904690793 | edef28源码；2e45真架、旧degree+native与58896e6真.11缝。读投影/cut/H/整叶状态；未决就接checkpoint，不能重旧22fit。 |
-| 真.5肩+mixed环+整spindle | 47002297778 / 143897931885 | d9975/8c94。512设计p/σ、1024冻g拟桥、1536全系数冻读；整rim单刚匹配、实际XYZ Gram与极位置分别检查。 |
 | 固定正G的真实二形 | 47004863786 / 143907123128 | 18472；00bc93d1 G及24630e5f LC。先Gauss校准，96幅度/51弱矩/四弦，末冻系数全时节点及实际XYZ。 |
 
 以上只是已提交的首次新问题，状态从官方返回更新；排队不冒成功。x64 native47005028442的私pull120s后124且核私README；新ARM47006599257已于01:12:01 UTC完成公库实际pull/双README核并成功push，私库队列仍当前会话进行中，科学0。下次实际pull最迟02:12:01 UTC；详HANDOFF。
@@ -42,7 +41,7 @@
 
 完整正极盘的Monge–Ampère Dirichlet、全rim M唯一性/曲率max在rim、开弧(L,M)唯一性和盘内双切球均已证。实际a=.9斜spindle完整盘给明确非恒目标，两紧支径向脉冲对所有偶频完整匹L/M并独保n/均值，使Codazzi精确。**仍须解中环标量Gauss、真全rim位置/frame、两极regularity与闭合**。不能把每条经线各自配准当一枚物理盘；也不能把指定二形代替实际XYZ的形算子。
 
-新混合输入返回后，先用完整实际状态判别障碍；若失败就换真实入口/正盘/中环控制，保留原态，不重旧狭腰Fourier升阶。旧397982已实际Gauss1.316、极spread.8763、XYZ Gram尾16020.05失败。
+[新混合输入已实际返回](notes/2026-12-03-actual-mild-shoulder-mixed-bridge-and-single-spindle-return.md)：末真.5实际Gram尾5.3166e−5，桥Gauss2.4337、单一刚体rim位置1.34007/框.79717、pole散1.33492、disk Gram尾6147，未闭。900a18完整肩与e0983完整桥是下一真正输入；用强Gauss/全rim/实际D共同修正，先核固定σ的高度必要条件，已排参数不再求。换真实入口/正盘/中环控制时保原态，不重旧狭腰Fourier升阶。旧397982已实际Gauss1.316、极spread.8763、XYZ Gram尾16020.05失败。
 
 [新的短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)的完整极值前沿现用于[另一真实闭厚材料](results/R938-a-closed-thick-carrier-with-two-true-short-shoulders-consuming-the-circular-inlet.md)：b=5e−7、p″≤5e−12，两真.30肩全消原极值圆区，真2jet回柱+.31凸core双帽给完整signed.303法管，标后D<2.93/reach>.30/材>1.04>.35D/δE>0。远strip与远cap的共同g仍须求；只几何已闭厚，不把小p″或另一个g当精化。原b=.17薄帽比较仍在，非此材料。
 
