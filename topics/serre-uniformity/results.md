@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1833：真七同源的共轭移盘与指定整 whole 的完整第二行**：[R1833](results/R1833-original-seven-isogeny-horizontal-Abel-and-complete-second-row.md) 用 $\alpha=2+\sqrt{-3}$ 在同一满六标记定义水平取向 $(\nu,u)$，原权零迹给水平点周期 $-L$ 和 Abel 行 $\nu A_{y/u^3}+\nu^{-1}A_{yu^3}$。固定短窗可在真饱和 whole 中同时取 $L=A_y=\theta A_y=U_y=0$、水平 $1$，从而真实六下降分支合计 $-1$。整单位主列提升消掉校准进位及共同 $\delta D$，完整 $N_y=0$ 精确化为实际周期修正与已给 canonical 项的等式；该等式失配仍未证明。
+
 - **R1832：原全部 tame 首退的单位指定槽与实际 Stark 条件**：[R1832](results/R1832-original-tame-Cartan-exit-and-projective-unit-coefficient.md) 在所有 Tate 深度 $t_q>n$ 下，$\nu>n$ 直接给第一层射影域普通类群的指定 $W$ 商；$\nu=n$ 由精确混合特征 Honda 根得唯一跳 $k_B=(p^2-1)(1-\delta)-p+1$。全部 $p$ 位诱导模中 $\chi$ 只出现一次，配实际纯低项范数，迫每个真全局单位的 $k_B$ 系数为零。原 Stark 单位该槽非零遂排整 $j$，并迫非整支 $n=\min t_q$；尚无变化数据的一致非零。
 
 - **四个固定分歧点的两位整展开恢复全部 Dwork 分子**：[R1831](results/R1831-original-four-branch-integral-jets-and-complete-Dwork-digit.md)在真实LT分歧坐标中先算Φ模(p³,x^(2q))，交叉项由1+p l_q消去，得S̃(r+t)=((r+t)^q−r)/p−pW_r(t) mod(p²,t^q)，W_r为固定代数Puiseux积分的平方。四窗总长4q，真实S̃模p²代表次数≤3q，故唯一恢复整份Ψ，包括此前共同偶余项和首角终槽。全部L+T及T₁从规定固定积分截断给出，原t_b及增长抽系数仍须保留。
