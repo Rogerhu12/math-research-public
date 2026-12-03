@@ -38,6 +38,18 @@ class Correction:
                                data["c"].astype("<f8").tobytes()).hexdigest(),
                            modes=self.modes, log_interval=[float(self.knots[0]),
                                                           float(self.knots[-1])])
+        self.inner = None
+        if "inner_c" in data:
+            modes = int(data["inner_modes"])
+            c = data["inner_c"].reshape(3, -1, modes+1).transpose(1, 0, 2)
+            c = np.pad(c, ((3, 3), (0, 0), (0, 0)))
+            radius = 5314247560297185 / 18014398509481984
+            flat = -6651308478187641903 / 10**17 + np.log((radius-float(.245))/radius)
+            length = float(data["inner_upper_s"]) - flat
+            self.inner = (BSpline(data["inner_knots"], c, 5, extrapolate=False),
+                          modes, flat, length)
+            self.record["inner"] = dict(modes=modes, log_interval=[flat, flat+length],
+                coefficient_sha256=hashlib.sha256(data["inner_c"].astype("<f8").tobytes()).hexdigest())
 
     def value(self, radius, angle):
         s = np.log(radius / R0)
@@ -50,6 +62,16 @@ class Correction:
             basis = [np.cos((2*j+1)*u), np.sin((2*j+1)*u), np.cos(2*j*u)]
             for axis, power in enumerate([3, 3, 2]):
                 value[mask, axis] = radius[mask]**power * (c[:, axis]*basis[axis]).sum(axis=1)
+        if self.inner is not None:
+            spline, modes, flat, length = self.inner
+            y = (s-flat)/length
+            mask = (y > 0) & (y < 1)
+            if np.any(mask):
+                c = spline(y[mask]); u = angle[mask, None]
+                j = np.arange(modes+1)[None, :]
+                basis = [np.cos((2*j+1)*u), np.sin((2*j+1)*u), np.cos(2*j*u)]
+                for axis, power in enumerate([3, 3, 2]):
+                    value[mask, axis] += radius[mask]**power * (c[:, axis]*basis[axis]).sum(axis=1)
         return value
 
 

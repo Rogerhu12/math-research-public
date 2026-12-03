@@ -85,3 +85,5 @@
 - [R9034：固定实际倾角的全模全尾传输逆](results/R9034-an-all-mode-transmission-inverse-with-the-physical-angle-prescribed.md)：以幅度替换自由角度，Schur标量在真支非零；紧有限角区间除有限例外有两侧有界增广逆，仍须完成非线性匹配与几何估计。
 
 - [R9035：当前bf5e六极宏场的真升阶与闭球安装](results/R9035-the-actual-bf5e-polar-core-and-two-higher-closed-sphere-orders.md)：M6逐单项重合，M7/8固定度量全宏上界各严格低于前代真点；紧支撑安装保C²及整闭族所有几何界，真实空间次数可继续升。
+
+- [R9036：全活动深域自由加密的完整固定度量数值族](results/R9036-a-complete-fixed-metric-numerical-family-with-free-deep-refinement.md)：原1152微层/59窗/H全域实际XYZ改形；整深≤8.166582e−15，整个闭族≤6.00171258471e−12，全时reach/D≥.1022155140、材料/D≥.100603554、δE>0；五时full网格约3.15MB，公开复算交付继续。

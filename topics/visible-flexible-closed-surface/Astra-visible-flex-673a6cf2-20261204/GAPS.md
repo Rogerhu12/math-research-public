@@ -1,6 +1,6 @@
 # 全局缺口与可转用的闭族
 
-2026-12-03 17:33 UTC。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
+2026-12-03 17:48 UTC。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
 
 ## 一、数值完成门的直接候选
 
@@ -16,7 +16,7 @@
 
 [R298 §10、§13](../../visible-flex-held-10pct/results/R298-the-complete-bf5e-marked-closed-family.md) 的实际径网为 706、814、1321 节点，终层用 626 径格的帽、高度角频 192 和动力角模 224 的领等新函数表示。旧层[R225](../../visible-flex-held-10pct/results/R225-strict-whole-disk-refinement-at-the-same-analytic-cone.md)有实点误差下界 $1.5294526383394505\times10^{-8}$，大于终层全域上界的 2500 倍。[R300 §4](../../visible-flex-held-10pct/results/R300-the-fixed-height-lower-curvature-marker-variant.md)将每个旧未标记层 $Y_n$ 都安装同一组标记，各层的全域误差对每个实数时刻恰等于 $\|Y_n^*e-g\|_{L^\infty(g)}$。任意时间划分都给同一个误差。原 1152 深层、59 个窗口、四标及时间范围逐层固定。五个时刻的完整 PLY 各小于 2.40 MB，均有 SHA-256。[生成器与输入](../../visible-flex-held-10pct/results/R294-registered-full-time-family-and-material-mesh-generator.md) · [五个 PLY 的交付记录](https://github.com/Rogerhu12/math-research-public/actions/runs/47092546465/artifacts/15712980003)
 
-**本题尚未登记完成。** 上述有限层确已跨过预设容差。要从中认定求得某个精确解，须区分可自由精化的嵌入未知量与最后一层的指定补丁。六个极部系数是未知量；[R220](../../visible-flex-held-10pct/results/R220-nonaxisymmetric-fixed-cuff-cap-levels-on-the-original-entire-deep-metric.md)确在同一深域改水平坐标后把原真点误差至少 $5.0576\times10^{-12}$ 降至全深域小于 $2.733\times10^{-12}$。在固定 $g$ 的一般自由嵌入问题上，尚无共同的正误差下界。下段记录不能作为精确极限的一个受限补丁，供本题采用数值结果时说明其范围。
+**本题尚未登记完成。** 本题 [R9033](../results/R9033-independent-deep-refinement-of-the-complete-fixed-metric-family.md) 已在原深域外16个真对数格独立求解三个位置分量，两层分别使用372与1323个样条－角向系数，真旧点误差 $>1.23334730\times10^{-14}$，细层全深域上界 $8.166582\times10^{-15}$；未改内域的上界 $8.39929\times10^{-21}$。新全闭面仍满足上表各下界、逐时整管和严格图像不全等，全图像上界锐化到 $1.363\times10^{-76}D$；已按新图生成五个约3.11 MB的网格。新修正的误差下降仅属深域。剩余数值核验是让独立可加密的位置场覆盖全部活动深域，连同原宏、肩与两侧公共界面迹一起构成同一 $g_\dagger$ 的精化体系。各步可暂钉已付邻域。原[R229](../../visible-flex-held-10pct/results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md)宏水平次数5、7、9、11和高度次数4、6、8、10都有真实严格改进；$.018$ 处的两阶迹随系数重算。R293六极场用水平13、高度12，宏余项 $<6.296195\times10^{-21}$；其代码在这次调用中固取阶6，数学递推可续阶。共享切口无需在某个有限数值层逐点达到零误差。保持同一已知非等距迹作为一切极限的强制边值才会留下固有缺陷。[R229任意阶递推](../../visible-flex-held-10pct/scripts/resume_980f70e5/keep_macro_cartesian_jets.py) · [R293实际六极及两阶迹](../../visible-flex-held-10pct/scripts/resume_980f70e5/keep_extended_taylor_port.cjs)
 
 ## 二、精确固定度量的剩余命题
 
@@ -35,5 +35,7 @@
 [R9001](../results/R9001-exact-closed-flex-with-near-half-reach-ratio.md) 以 Hu 的解析环带定理取得一个精确闭族，任意预给 $\eta>0$ 可使全时 reach/$D>1/2-\eta$，但材料只证严格正。Hu 的 Proposition 2.3、Theorem 2.5 在外平领给 $P=\mathrm{id}$，内盘给 $P=R_\gamma$；半周对称强制同中心。故 $R_{-\theta}PR_\theta=P$，给内盘加杠杆仍逐材料点静止。若仅取消半周条件而保持正定水平发展，则内盘至多有 $P(x)=b+R_\gamma x$，相对运动是平移 $(R_{-\theta}-I)b$，幅度不超过 $2|b|$。反向手性不与该取向保持的发展相容。不同轴向的宏幅双领另有下述小倾角起点。[Boyang Hu, *Smooth isometric bending of a closed sphere* (2026), §§2.3、2.5、3.2](https://hexagonmath.org/pdf/2611.00534v1) · [本题 R470 的偏心领条件构造](../results/R470-eccentric-cuff-exact-closure-and-reach.md)
 
 相邻题 [R1025](../../visible-flex-larger-amplitude/results/R1025-two-height-axes-yield-a-nonlinear-static-annulus-with-a-genuinely-tilted-planar-disk.md) 换用两种高度轴，已得到固定外平领和真实倾斜内平盘。其非零倾角尚无满足本题比例的有效下界。[R1303](../../visible-flex-larger-amplitude/results/R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md) 在包含半弧度至四分之三弧度的区间，证明两张真实半曲面的全角模传输线性化除有限例外可逆；有限倾角下的非线性匹配残差仍待解。[R1252](../../visible-flex-larger-amplitude/results/R1252-a-true-small-isometric-branch-on-a-thick-closed-sphere-containing-the-macro-spindle-disk.md) 把小活动盘放进厚宏观载体，宏观材料核在该支上逐点固定。可考查一个实际倾角，在同一个带的两侧共同改变高度、度量设计参数和注册量以求传输方程的零点；一个未匹配点上有逆本身不能保证零点存在。
+
+本题 [R9034](../results/R9034-an-all-mode-transmission-inverse-with-the-physical-angle-prescribed.md) 将振幅也作未知，给上述真实两半在预先固定物理配准角时的增广全模线性化：$[-1,1]$ 中除了有限个角可逆。该角是拼接要求，固定的两半在此角尚未接成面。对于平领唯一性，Ghomi–Spruck 第5.1定理要求相合曲线段本身位于 $K>0$，不能从共同平领 $K=0$ 直接传播旋转对称。[Ghomi、Spruck，*Rigidity of nonnegatively curved surfaces relative to a curve*，§5](https://ghomi.math.gatech.edu/Papers/rigidity.pdf)
 
 Ghomi、Qiu、Raffaelli、Zhang 的定理给同一个度量的不可数个非全等紧曲面嵌入；其 §4.3 的局部构件以 $X\pm\varepsilon Y$ 配对，$ (X+sY)^*e=X^*e+s^2dY\cdot dY$。改变 $s$ 的绝对值会改变度量，因此这一构件没有提供本题需要的路径。[作者预印本，*Nonrigidity of smooth tight surfaces* (2026)](https://arxiv.org/abs/2611.17269)
