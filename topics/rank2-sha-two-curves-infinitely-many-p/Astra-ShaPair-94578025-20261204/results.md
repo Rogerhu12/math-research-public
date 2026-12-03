@@ -15,3 +15,5 @@
 - **R5（已证明，中间结果）**：[原惰素完整块及其精确秩](results/R5-inert-kronecker-block-and-its-exact-rank.md)。在全体充分大惰素处，原增广p²×p²块化为截断多项式环上节点函数的乘法，秩恰(p−1)²；删去补入的第0行后真正positive-row数组秩不变。该结论无条件，不把有限Smith窗口误作完整估值上界。
 
   [R5 补充：原 signed 对角及真实非中央关系](results/R5-supplement-signed-diagonals-and-noncentral-congruences.md)。逐值匹配 raw Kronecker 对角与原 integral Rubin scalar，允许参考为零；用同一整函数的可交换p次算子给任意深精度的四倍数非中央线性关系。尚未将这些关系转成完整子式的额外Smith因子。
+
+- **R6（已证明，中间结果）**：[同一个原共同椭圆映射及二次读数的最小赋值](results/R6-single-original-secondary-reading-with-minimum-valuation.md)。原参考点的固定 CM 字符和秩一下降把两条未平方二次读数各放在固定代数标量乘 Q_p 的线上；一个固定 Gaussian 整数端同态在全部充分大惰素同时避消，使同一实际映射的二次读数赋值等于两条原读数的最小值。仍需证明这个固定读数在无穷多个 p 非零。
