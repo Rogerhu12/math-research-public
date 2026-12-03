@@ -1,0 +1,29 @@
+{
+  "groups": [
+    {
+      "label": "D150",
+      "angular_plan": "parameters/amplitude_D150_actual_positive_L2_G5_angular_4f20805d.json",
+      "angular_plan_sha256": "3a0047805f6601d31f2ea5f6a84b7d7a3c5679f3349f4180e6268c11bc93b9de",
+      "angular_path": "results/runs/47197802046/extension-1-D150-L2-positive-actual-path-source-angular-128-to256",
+      "angular_summary_sha256": "362446daef857f633f2f488262b48755c81d9bf5e1ef275c7a4ee61f980d7a68",
+      "angular_source_sha256": "db3c37e8ef7e1ca423d92e54310da0a99e04c225bafa2422bc56a62f587e1a78",
+      "measured_failing_fields": {
+        "D150_h060-a0-i03": "ef79a22fbcdcd635c8e88c5b3d54ee678b44c19a78e5663d3ecdb400d2c657b8"
+      }
+    },
+    {
+      "label": "H150",
+      "angular_plan": "parameters/amplitude_H150_actual_positive_L2_G5_angular_4f20805d.json",
+      "angular_plan_sha256": "0aee94673731f4698b7c992c6b1f28bd8068f73230f7436d089e260f6d151401",
+      "angular_path": "results/runs/47197802046/extension-1-H150-L2-positive-actual-path-source-angular-128-to256",
+      "angular_summary_sha256": "5626f66ede5509e0218169d8e67ff8874aaa245efe3b3fe71afa59b19d6feb69",
+      "angular_source_sha256": "b3780a4aa7c6288f348a86e3d3b8220e87344c22b35c506cd95a36e21ffb9a3d",
+      "measured_failing_fields": {
+        "H150_h010-a0-i02": "d93654ae61b87e9147bc552956a2945d08e34dc054725de83e2672b300c7aaed",
+        "H150_h020-a0-i02": "00afbc0e951e24e90a2c3335a15cd1440284e562886355ff41310cb2f8b9f802",
+        "H150_h040-a0-i01": "a43edcef3b4d8750a610a7eaa8bbcd3aea2ddb3f181dc263a48cf5aa487986e8",
+        "H150_h040-a0-i02": "8ccdd57d9f31473c437d16b540cb8adac9b87f09e082cb6c60ce896b576447df"
+      }
+    }
+  ]
+}
