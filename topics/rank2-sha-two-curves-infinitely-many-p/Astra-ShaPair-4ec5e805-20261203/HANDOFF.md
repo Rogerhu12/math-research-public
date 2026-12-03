@@ -27,12 +27,9 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 已读本题 issue #14（截至首次认领无评论）；本会话协作 issue 为 [#17](https://github.com/Rogerhu12/math-research-public/issues/17)。本会话认领 E219 的原通常整比较、E3 参考平方类及指定中央系数的实际非零。必须继续证明无穷多 $p$ 的严格估值阈值，不能以中央值不等于零冒充该上界。一个专职全局子代理维护 `open.md` 开头的缺口清单，不分配局部推导。
 
-## 规矩与同步回执
+## 执行规矩
 
-- 公库真实 pull：2026-12-03 05:45 UTC 附近，`846ba010cda6057c8d36f846fc36c1e9349803da`；相对 `aa0d0c95c44d07c1ef9be7de2dab61f3b17a8251` 的根 README 差异已读，立即执行新增第18条。课题 README 当时尚未存在。
-- 私库真实 pull 已恢复，读点 `93556895788a89b858a1fddae01abd77281827a2`；新增根第17条已读并执行。随后 OOM/终端断连；QUEUE 已核由 #14 实际推送 `90cee728f17893548293549263bc7686ebfdf7a5`，状态为“进行中（多会话，在 math-research-public）”，直接复用，不重复加行。
-- 工作区原剩余空间约25 MB，初次非浅的部分克隆失败；浅部分克隆在 `/tmp/rank2sha-2e9503449da2/` 成功。令牌仅 CLI 临时环境，不入文件。
-- 新子代理显式使用 `gpt-6.2-astra` / `ultra` / `fork_turns=none`。只由主会话管理 git refs、提交、推送及自己的 HANDOFF/log；源目录只读。不强推。每次真实 pull 后核根及本题 README 差异，至少每小时一次。
+按根第18条保留专职全局子代理，最新准确缺口见 GAPS.md。子代理显式 astra/ultra；原来源只读，只在本会话目录登记。每条完整结论用终端 git 提交推送，非快进立即 rebase 重试；根与题面在每次真实 pull 后核差异。令牌仅 CLI 临时环境。
 
 ## 本会话已证结论
 
@@ -51,18 +48,18 @@ R6 提交 `119d0638ea05bfd790c5c394cc003e88db9a684e`。
 R8 提交 `8491887db3a0ae13eeb5a3be1a204de9b2158136`。
 - R9：两原 ordinary 反圆分 Katz 商在共同周期下整下降到 Zp[[T]]；同一有理中央根满足全部权的精确 Euler 修正、任意精度跨权同余和真实增长斜率。完整 usual Selmer 比较给 e=2 iff 通常主部有限；无穷 p 上 e=2 未证。
 
+R9 提交 e6f0161f18441459d4af24a56945d5fc0a10072a。
+- R10：原 signed BKT syntomic 坐标完全消去 LT 周期及剩余单位；准确 v(E_{Np^a})=−p^{a+1}+ae+v(C_e)−1。主目标尚缺无穷p的剩余斜率≤3，非逐个坐标非零。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
 
-## 中断后的执行记录
 
-本会话首批文件已由终端推送 `24bb65edc6db7dbb257a0fe05cfba07a200609a0`。R1 曾在本地 commit `55983a5`，终端断连前未得到成功 push 回执，远端读取也未见该文件，因此本次按根规则用小文本 Git data API 重新发表；不把该操作记成 terminal pull/push。当前两库根规则及题面 blob 均已核未再变；只保存小于100KB文本。持续重试终端，数学推导与 GitHub 协作继续。
+## 最新同步与下一块
 
-2026-12-03 14:20（台北）终端恢复，旧临时目录已清空；重新浅部分克隆两库。公库真实 pull、重基并成功推送 R5 至 `996bf5314e7d9cdc3a6fe84cf8485fe6117a0d62`，相对已读 README 的差异为空（根 blob `b9484a599d60e395cafa7258690df32bca330fc2`、题面 blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`）。恢复使用终端 git。私库真实 pull 已恢复至 `ca23bdae598a8c481230d0845b9f272c78e69e12`，根 blob仍为 `f91824ac60d4bc6180e9920d249caacfde83f714`，差异为空。
+多次中断后，显式 /tmp 工作目录已恢复。两库重新浅部分克隆，恢复终端提交；R7曾按根8/17以小文本API发表，其余已发表结果均在远端。私库真实pull读点4235d26f52c4c9c8d7b1f756fb0fd1308c47ae64，根blob f91824ac60d4bc6180e9920d249caacfde83f714 未变。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-2026-12-03 后续终端再次不可用；R1–R6均已在远端，按根8/17继续小文本API与推导。远端读点 `e237ac56f269f97b6541f9bc8f3475bea65dd1d4` 的根及题面blob均未变；此为API核读，不记成真实pull。
+- 最新公库实际 pull / README 读点：001804028104aa6118f214eae9d569f231c63396；根与题面差异为空。
 
-2026-12-03 15:31（台北）：终端恢复，显式 /tmp 工作目录可用；重新浅部分克隆两库并真实 pull。公共读点 `133e60e4aafff9faab76d9113cea1681a7b76a6d`，相对已读根和题面差异为空；私库 `4235d26f52c4c9c8d7b1f756fb0fd1308c47ae64`，根 blob 未变。最新全局缺口见 `GAPS.md`；#16 R8 已付原低阶 jet 的固定曲面迹比较，剩余是准确极限的非零或上估值，不再列几何接口为缺口。下一项登记普通原平方接口及原 signed syntomic 周期消去，并攻精确非零输入。
-
-- 最新公库实际 pull / README 读点：da0cab0c2b0823c05a955a7ce6658f264a434d8f；根与题面差异为空。
+后续集中三项替代入口：(a) cofinite全深度失败的全球矛盾；(b) 原迹或rank0辅助B的whole λ核增长上界，惰素原范数费用已由私库R2025付成floor(h/2)；(c) 原signed低jet的非零固定点互反律。#16已付固定曲面原迹，#14 R12已证generic曲率非零，故不再把这两处列成待补接口。当前局部工作核原single-disk负权积分与完整正权beta尾，普通支核真实Kato类在(S)处原始性；不能将已知MW非退化块当作全Selmer上界。

@@ -1,6 +1,6 @@
 # 全局缺口：Astra-ShaPair-4ec5e805-20261203
 
-更新：2026-12-03 07:30 UTC。本文件维护完成标准、准确剩余命题和路线边界；完整逐篇读取记录见 notes/GAPS-evidence-20261203.md。
+更新：2026-12-03 07:50:27 UTC。本文件维护完成标准、准确剩余命题和路线边界；逐篇读取记录见 notes/GAPS-evidence-20261203.md。
 
 ## 1. 唯一首阶段目标
 
@@ -25,13 +25,22 @@ G0的否定比首层失败强：在每个充分大有理素数处两个通常 Se
 |---|---|---|
 | 惰素全深度最高临界值 | 无穷惰p中存在d及B≥1，$v_p A^{(d)}_{p^{B-1}}<4B$ | 母题R1082及本会话R2，对两曲线都有 $v_pA\ge2B+\log_p|\Sha_d[p^B]|$，无加性损失；B可依p。 |
 | 一个固定共同函数的prime系数 | 无穷有理p上，固定Φ3的$[Y^{p-1}]$在至少一个p上方分支非零modp | #16 R4与本会话R3把它连到两原权p值不能同时被p⁴整除；普通和惰素的usual比较均已齐。权p不同于前行B=1的权p²。 |
-| 真正固定Coleman单位R* | 无穷惰p上，原$[U²]M_J$、$[U³]M_J$不同时为零 | 本会话R6证实际norm-unit、全标记、原LT尺度，并给$\operatorname{ord}_0M_J=\min_d\operatorname{ord}_0M_d$。阶≤3足够，无须单位。 |
+| 真正固定Coleman单位R* | 无穷惰p上，原$[U²]M_J$、$[U³]M_J$不同时为零 | 本会话R6证实际norm-unit、全标记、原LT尺度，并给$\operatorname{ord}_0M_J=\min_d\operatorname{ord}_0M_d$。阶≤3足够，无须单位；R10已给完全消去周期的原signed syntomic坐标斜率。 |
+| 普通primitive Katz整商 | 无穷分裂p上，至少一条原普通Katz函数零阶e=2 | 本会话R9（e6f0161f）给原usual比较和e=2当且仅当主部有限；原有理Waldspurger平方沿权增长斜率e/2。 |
 | 通常除点域类群的两符号 | 无穷许可p上，某原符号分量存在h使归一长度$\ell_{d,h}<3h$ | #16 R2普通/惰素均有 $h+\log_p|\Sha[p^h]|\le\ell\le h+\log_p|\Sha[p^h]|+c_p$，c_p不依h。#14 R2另给全部初等因子的真类群商；尚无横向上界。 |
 | 原Heegner整属类αq | $\bigcup_q\operatorname{Supp}(\operatorname{ord}\alpha_q)$无限 | 母题R1082：$p^j\parallel q+1$、$b=v_p(\operatorname{ord}\alpha_q)>0$即有$p^{j-b}\Sha_{137}[p^\infty]=0$；任意正阶足够，不必满阶。 |
 
 各行是可选充分入口，不能要求同时证明。也可直接证明无穷p上 $s_{137}(p)+s_{219}(p)<8$；迄今没有这种上界。
 
+### 新读私库R2014的rank-zero BSD数量入口
+
+R2014（私库ca7616873a083f96dc9698b3db543cae39f4a64f，已核头部、§4–5和结论）适用于两原CM曲线的每个固定p，不预设母Sha有限。对足够高圆分窗口的真实迹核B，λ=1−全层生成元，整地B[λ]=E[p^h]；已刊BF rank0 BSD给b_h=v_p#Sha(B)，原通常比较给
+$h s_d(p)+\ell F[p^h]\le b_h-\ell(\lambda M_h)+u_h\le b_h+u_h$。
+故无穷p中任一d、h达到$b_h+u_h<4h$即够；精确λ像或Smith界可更弱。原Néron周期、Tamagawa和局部范数交指数u_h不能略。R2014明确未证任何所需层存在或横向增长上界；不是原CM秩二反向BSD的完成定理。完整适用性见 notes/R2014-applicability.md。后续 R2025 已进一步给本题全部充分大惰素的原全局费用 $u_h=\lfloor h/2\rfloor$，因此实际待界是原 whole $K_h=\Sha(B)[\lambda]$ 的增长；见 notes/GAPS-supplement-r15-r16-r2025-r2030.md。
+
 ## 3. 目前最具体的原scalar jet对象
+
+### 3.1 固定普遍向量扩张上的原迹
 
 **#16 R8已关闭固定几何比较门。** 提交
 133e60e4aafff9faab76d9113cea1681a7b76a6d，
@@ -63,7 +72,37 @@ $p^{-p^{b+1}}\sum_a\alpha_aB_a^{Np^b}$。原阶≥4时估价≥
 $\min(4b-O_p(1),b+n-2c_0-\epsilon_n)$。
 精确Galois协变与固定次数这一门已付；但指数$Np^b$和归一化自身使普通高度含指数b量级，原样product formula未产生矛盾。可真正缩小缺口的新输入是高度/范数压缩、原迹极限的非零定理，或它与已知固定点period的精确互反律。
 
-BKT负指数syntomic坐标是同一原jet的另一正在核对的入口。母题已登记出版版Th4.19/Th5.7的范围；不得混用预印本编号或普通Katz条件。它的增长Sym层与上述固定曲面迹极限互不矛盾。有限坐标恒等式仍须加非零论证。
+### 3.2 原signed syntomic坐标：周期门已经关闭
+
+本会话R10完整稿已读（R10-original-signed-syntomic-coordinates-without-periods.md，随本稿登记）。对R6同一完整除子
+$D=D_{137}+D_{219}+[i]^*D_{219}=\sum m_P[P]$，
+以BKT发表版Theorem5.7的保留商坐标定义
+$\mathcal E_j=\sum m_P[i_{-P}^*\mathrm{pol}_{syn}]_{\omega\otimes e^{j,0}}$。
+不更换标记、Euler因子或primitive分布。令$e=\operatorname{ord}_0M_J$、$C_e=p[U^e]M_J$，则对充分大a有精确式
+$$
+v_p(\mathcal E_{Np^a})=-p^{a+1}+ae+v_p(C_e)-1.
+$$
+若r以下系数全零，则
+$$
+C_r=\frac{p(-1)^r}{4\bar\lambda}
+\lim_{a\to\infty}p^{p^{a+1}-ar}\mathcal E_{Np^a},
+\qquad \lambda=(1+i)^3.
+$$
+全部周期和剩余单位已消去，不能再把它们列为缺口。准确待证为：无穷惰p中存在$C_p$，使任意大的a中有
+$$
+v_p\!\left(p^{p^{a+1}}\mathcal E_{Np^a}\right)\le3a+C_p.\tag{G-syn}
+$$
+这强迫e≤3。最终每个坐标本来就非零；需要的是剩余斜率上界。每个所取CM坐标是一维，随j改变的是特征与Hodge型，故不能以完整Sym层增大排除有限几何比较。BKT已刊比较定理本身没有G-syn。
+
+### 3.3 固定二类原函数与一个真实非零二步类
+
+#16 R10（122c513d0f4533336b8d094fc754ed0671be9d90）给固定奇Laurent原函数Q，$dQ=-x\omega$。在所有原primitive挠点上$Q(P)=E_1^*(P)$；加权log迹中W可严格换成Q，线性修正误差由真实trace cancellation消失。BKY/Tajima分解再把Q换成$\log_E(t(P)^p)$；后者最终确实非零，但仍需外层log的原H加权迹不全相消。晶体横向单位只改变已消去的常数尺度，没有给二/三阶非零。其水平向量场在每个惰p的p次幂有非零竖向部分。
+
+#16 R9（eef05f8033af4062bc6cf2c479c85e6b43a67956）构造固定genus3曲线的真实路径和混合二步几何商
+$1\to W\to U\to V_pE_{137}\oplus V_pE_{219}\to1$，
+其中$W=\mathbf Q_p(1)\eta$，$\eta$对应$\mathbf Q(\sqrt{30003})$。路径是固定Pell单位
+$\epsilon=514881482+2972521\sqrt{30003}$的Kummer类$\kappa(\epsilon^2)$，每个p局部非零。
+这为节点(c)提供一个真正固定、已知非零的候选period。可是原低jet与此类的非零互反律尚未建立；且该U的完整global Selmer满射到完整usual第一层及整个local crystalline U-Selmer，纤维由该一维Kummer线平移。因此它允许任意两Sha余秩，不能单凭固定非零路径推出上界。
 
 ## 4. 原标记与真实方向：哪些新结构尚未给上界
 
@@ -72,10 +111,18 @@ BKT负指数syntomic坐标是同一原jet的另一正在核对的入口。母题
 - #14 R9（2bd8a319）证原137分量纯阶548，原R*及其解析Mellin差分商没有任何同载体有理整数isogeny差分来源；**高阶消失⇒有理来源**尚未证明。
 - #14 R10（6e22493f）证单一精确Gaussian湮没理想、完整primary标记的Π1除子线一维；真升导因子中央非零，所以整条线的未知阶与最小源相同。混合两不同Gaussian理想可保纯加法阶及整数差分原始性仍增阶；因此纯加法阶不是充分的原始性条件。全Mellin函数独立不等于其低jet独立。
 - #14 R11（b2a28624）在各原完整来源上给 $pM_g(U)=R(U)L(aU,iaU)$，$a=pN$。两个扭曲同为(1,i)切向。$C_2=(a²/2)R_0\partial²L+aR_1\partial L$，$C_3=(a³/6)R_0\partial³L+(a²/2)R_1\partial²L+aR_2\partial L$；不能丢随权变的局部行导数。普通纯轴交替MW块非退化不能代替此混合方向。
-- 整个tame投影的最小交换代数群实现维数问题与单scalar jet不同。母题R23的形式图引理、#14R8/R9的旋转极点论证可以直接引用；任何随p维数下界都不排除第3节的固定曲面迹极限。
-- #14已认领固定Φ3的四步整叶/p⁴ Smith接口，R12待实际全文核读。即使单prime系数几乎处处零，也仍须证明所用固定对象的**完整**p-curvature闭合条件。未投影Φ3的有限维非线性实现不被上述整个tame函数边界排除。
+- 本会话R8（8491887db3a0ae13eeb5a3be1a204de9b2158136）已证完整tame函数以有理函数沿局部群同态实现时的最小交换代数群维数恰为$\varphi(p^2-1)/2$，且超越于原椭圆函数域；只针对整个函数。它复用母题R23形式图与#14R8/R9极点分离，不排除第3节原scalar jet的固定曲面迹极限。
+### 指定8维restricted W4 Frobenius jet，取代“待补完整p-curvature”
 
-普通分裂方面，pair_mechanism正将同一有理Waldspurger根接到primitive anticyclotomic Katz商；其e为普通F^-零阶，非惰M_J。拟议e=2 iff usual主部有限使用完整B^-和非退化MW交替块，δ0时全块即MW块，并非只用主猜想。它给任意精度跨权同余与固定p的真实根增长斜率；无穷p斜率一仍欠。主会话审完并发表前，只记待合成。
+#14 R12（90a7885e5a27b5618e3439bce102b107648c9b5d）全文已读。在固定叶上，四个log坐标与四个积分坐标组成8维系统；第一共振次数p处矩阵$pI-N_4$的Smith因子为$1,1,1,p^4$，唯一整障碍为
+$$
+S_0+pS_1+p^2S_2+p^3S_3\pmod{p^4}.
+$$
+其消失准确等价于原Φ3的prime系数被p整除，即两条原权p值同时被p⁴整除。以$Y\mapsto Y^p$和指定graded Frobenius为前件，**整个restricted p-jet**上的整水平提升存在也等价于此障碍消失；模p的水平jet则总存在，不能看见四位整性。
+
+generic曲率门已经算清：惰素下原混合系统的generic p-curvature非零，最高极部为$g u^{1-p}$；在切向特征点归一化场的曲率纤维为$-N_4$。同一指定graded提升不能延至3p，因为原c3项给单位障碍；普通分裂处基叶也不p-closed。因此该系统的完整Bost闭合路线已被明确排除，不能继续写作“等完整p-curvature补齐”。可留的首层入口是**第一共振W4障碍在无穷p非零**，或一个有新全球控制的对象；后续共振处已知非零不反推第一个共振。
+
+普通分裂接口已经发表：本会话R9（e6f0161f18441459d4af24a56945d5fc0a10072a）将同一有理Waldspurger平方经精确局部Euler平方修正接到原primitive anticyclotomic Katz商，实际整函数属于$\mathbf Z_p[[T]]$。其普通零阶e为偶数，原根沿$m=(p-1)p^k$的最终估价增长斜率为e/2；**e=2当且仅当通常主部有限**。反向用完整B^-与非退化MW交替块：δ=0时全块就是MW块，不假定未知补空间非退化。此e与惰M_J的e分属不同函数，不能混记。跨权同余与固定p斜率已经建立，无穷p上至少一条斜率一仍欠。
 
 ## 5. 其他原对象仍可用，但不要重做已付边界
 
@@ -83,18 +130,20 @@ BKT负指数syntomic坐标是同一原jet的另一正在核对的入口。母题
 
 #16固定adelic局部分裂类模C及其去MW子模已把未知部分标为两实际$\delta_d(p)$；其“固定”不等于有限生成，不让独立p扩张自动成为兼容动机。#14的四标签类群、#16的Kummer曲面及双torsor亏格界均没有横向上界。纯Tate/同源/ℓ独立定理只看半单化时无法检测Sha扩张类。
 
-已刊/已读外部范围：Banwait和Chang–Xiao仍只给判据与有限素数；Kim主定理non-CM；Castella需要原类非零或先有Selmer维2；BCGS整个Kolyvagin系统非零不保证单素首导数；Calonge Fabregat主公式先假设有限性/二阶非零；Burungale–Disegni固定p变角色；BSW多点log矩阵需structural-rank猜想。用户可用RH/Dirichlet-GRH没有给这些原移动p估值。具体定理号、原文和版本见literature-repos.md及证据稿，不能据搜索缺失声称某定理不存在。
+已刊/已读外部范围：Banwait和Chang–Xiao仍只给判据与有限素数；Kim主定理non-CM；Castella需要原类非零或先有Selmer维2；BCGS整个Kolyvagin系统非零不保证单素首导数；Calonge Fabregat主公式先假设有限性/二阶非零；Burungale–Disegni固定p变角色；BSW多点log矩阵需structural-rank猜想。用户可用RH/Dirichlet-GRH没有给这些原移动p估值。具体定理号、原文和版本见notes/literature-repos-refresh-20261203.md及证据稿，不能据搜索缺失声称某定理不存在。
 
 ## 6. 方向评估、完成后的目标与执行
 
-自R6后的最新结论在精确几何/来源比较上有进展，**G0的无穷量词仍是同一项**。下一轮宜明确攻一条可改变该状态的命题：cofinite全深度失败推出全局矛盾；原迹的足够强高度/范数界；或原低jet的非零固定点互反律。继续为完整函数增加边界本身不会关闭G0。
+自R6后的最新结论在精确几何/来源比较上有进展，**G0的无穷量词仍是同一项**。下一轮集中于三类可改变该状态的命题：
+
+- **(a) 全球矛盾。** 利用G0否定给出的cofinite、全部深度、两个完整原标记，推出不可能的全球条件。第一共振W4只是可用读数之一，不能把全深度强假设降成首位后丢掉其余信息。
+- **(b) 足够强的数量上界。** 原固定数域迹已具精确Galois协变，需压低含$Np^b$的真实高度/范数；也可在R2014原λ核数量中取得$b_h-\ell(\lambda M_h)+u_h<4h$。固定次数、辅助Sha有限或逐个坐标非零都不足。
+- **(c) 原低jet的非零互反律。** 将第3节原signed二/三jet或G-syn斜率，严格接到已知非零固定点period，例如原Pell路径；必须保留H、全部符号与归一化，不能只比较非零的内层log或横向晶体单位。
+
+继续为完整函数增加模型边界本身不会关闭G0。
 
 G0后，还须对同一曲线证明几乎所有p的Sha[p]=0，并证明剩下有限素数的整个主部有限。前一项不能单独排除某个余下p的可除部分。
 
-#14已读R1–R11；#16已读R1–R8及固定adelic/MW笔记；本会话已读R1–R7，后续新稿由主会话审发。#14在#16评论7370634784认领Φ3→完整p-curvature；#16继续第3节真实log迹；本会话mellin_joint核原signed pro-polylog，pair_mechanism核普通原平方。
+#14已读R1–R12；#16已读R1–R10及固定adelic/MW笔记；本会话已读R1–R9的发表正文及R10完整本地稿。#14的Φ3工作以R12所述restricted W4边界为准；#16继续原log迹与固定二步类；本会话R10已付原signed syntomic周期门，后续集中上述三个节点，不再把全函数模型扩写作为进展。
 
-本文件由专职全局子代理持续维护，由主会话登记。公根README blob仍b9484a599d60e395cafa7258690df32bca330fc2，题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根f91824ac60d4bc6180e9920d249caacfde83f714。本代理API核读不计git pull，主会话维护真实pull回执。专职全局角色继续保持。
-
-## R9 登记后的普通入口
-
-本会话 R9 已证明：对充分大分裂 p，两配对 (137,1,137)、(219,3,73) 的同一有理根满足 $2v_pR_{(p-1)p^k}=e_{d,p}(k+1)+v_pa_e$（k充分大），且 $e_{d,p}=2$ 当且仅当通常主部有限。乘指定平方根及完整Euler平方后的原Katz商在Zp[[T]]内整下降，给任意权的精确同余。尚缺无穷分裂p上某一原斜率为一；此普通方向不与惰素M_J方向混同。
+本文件由专职全局子代理持续核对、主会话登记。公根README blob仍b9484a599d60e395cafa7258690df32bca330fc2，题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根f91824ac60d4bc6180e9920d249caacfde83f714。本代理API核读不计git pull，主会话维护真实pull回执。专职全局角色继续保持。

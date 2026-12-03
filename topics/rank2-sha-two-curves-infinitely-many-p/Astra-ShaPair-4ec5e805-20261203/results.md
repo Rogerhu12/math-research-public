@@ -17,3 +17,5 @@
 - **R8（已证明）**：[原 tame 全投影的最小代数群维数](results/R8-minimum-algebraic-group-dimension-of-the-full-tame-function.md)。最小维数 φ(p²−1)/2；只约束完整函数的指定群模型，不排除原有限 jet 的固定曲面迹极限。
 
 - **R9（已证明）**：[普通整 Katz 商与跨权中央平方](results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)。原理想导子、共同周期、Euler平方、整下降及完整usual Selmer零阶均明确；仍欠无穷p的斜率一。
+
+- **R10（已证明）**：[原 signed syntomic 坐标的周期全消](results/R10-original-signed-syntomic-coordinates-without-periods.md)。给原Mellin首项的无未知单位极限和准确估值斜率；不提供横向上估值。
