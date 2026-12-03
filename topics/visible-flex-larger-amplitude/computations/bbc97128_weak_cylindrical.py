@@ -19,9 +19,11 @@ def step(t):
     return t**3*(10-15*t+6*t*t)
 
 class Cap:
-    def __init__(self,rho,eta,ramp,curvature):
+    def __init__(self,rho,eta,ramp,curvature,width=None,radial_stop=None):
         if not (rho>eta+ramp and min(eta,ramp,curvature)>0): raise ValueError('invalid cylindrical polar disk')
         self.rho,self.eta,self.ramp,self.c=rho,eta,ramp,curvature
+        self.width=rho if width is None else width;self.stop=radial_stop
+        if self.width<=0 or (self.stop is not None and self.stop<=0):raise ValueError('invalid lifting collar')
     def values(self,z):
         q=abs(z);sign=np.sign(z);d=self.ramp;c=self.c
         v=np.clip(q-self.eta,0,d);outer=np.maximum(0,q-self.eta-d)
@@ -47,23 +49,30 @@ class Cap:
         return X,n,k
     def jets(self,t,u,L):
         # Physical l increases towards the pole, R_l=-1 on the collar.
-        t=np.atleast_1d(t);u=np.atleast_1d(u);s=L*(1-t);R=self.rho+s
+        t=np.atleast_1d(t);u=np.atleast_1d(u);s=L*(1-t);ds=np.ones_like(s);dss=np.zeros_like(s);q=s
+        if self.stop is not None:
+            start=self.rho/8;v=np.maximum(s-start,0)/self.stop;th=np.tanh(v)
+            q=np.minimum(s,start)+self.stop*th;ds=1-th*th;dss=-2*th*ds/self.stop
+        R=self.rho+q
         z=R[:,None]*np.cos(u);J,D,DD,_,_=self.values(z)
-        v=np.clip((s-self.rho/4)/(.75*self.rho),0,1);h=1-step(v)
-        hp=30*v*v*(1-v)**2/(.75*self.rho)
-        hpp=-60*v*(1-v)*(1-2*v)/(.75*self.rho)**2
+        v=np.clip((s-self.width/4)/(.75*self.width),0,1);h=1-step(v)
+        hp=30*v*v*(1-v)**2/(.75*self.width)
+        hpp=-60*v*(1-v)*(1-2*v)/(.75*self.width)**2
         h,hp,hpp=[a[:,None] for a in (h,hp,hpp)]
-        zu=-R[:,None]*np.sin(u);zl=-np.cos(u);zlu=np.sin(u)
+        zu=-R[:,None]*np.sin(u);zl=-ds[:,None]*np.cos(u);zlu=ds[:,None]*np.sin(u);zll=dss[:,None]*np.cos(u)
         return np.array([h*J,hp*J+h*D*zl,h*D*zu,
-                         hpp*J+2*hp*D*zl+h*DD*zl**2,
+                         hpp*J+2*hp*D*zl+h*(DD*zl**2+D*zll),
                          hp*D*zu+h*(DD*zl*zu+D*zlu),h*(DD*zu**2-D*z)])
-    def description(self):return dict(eta=self.eta,ramp=self.ramp,curvature=self.c)
+    def description(self):return dict(eta=self.eta,ramp=self.ramp,curvature=self.c,width=self.width,radial_stop=self.stop)
 
 class CurvedModel(Model):
     def __init__(self,K,J,L,tstar,angle,amp,nu,radial,settings,cap):
         self.endcap=cap
-        if L*(1-tstar)<=cap.rho:raise ValueError('place the eight-label ring outside the lifting collar')
+        if L*(1-tstar)<=cap.width:raise ValueError('place the eight-label ring outside the lifting collar')
         super().__init__(K,J,L,tstar,angle,amp,nu,radial,settings)
+        n=settings.get('collar_points',0)
+        if n:
+            self.grid=np.unique(np.r_[self.grid,1-np.linspace(0,cap.width,n+1)/L]);self.rings=None
         extra=np.zeros(self.next)
         for c,k,A,p0,ids in self.rows:
             if c==1 and k==1:extra[ids[-1]]=1
@@ -76,7 +85,7 @@ class CurvedModel(Model):
         tr[piv,:]=-np.linalg.solve(self.anchor[:,piv],self.anchor[:,kk]);self.T=tr.tocsr()
     def ring(self,t,settings):
         b,ids=super().ring(t,settings)
-        if self.l*(1-t)<self.endcap.rho:
+        if self.l*(1-t)<self.endcap.width:
             b.base+=self.endcap.jets([t],self.u,self.l)[:,:,0,:]
             b.basedisp=b.base[0]
         return b,ids
@@ -89,9 +98,9 @@ class CurvedModel(Model):
 class CurvedRaw(Raw):
     def __init__(self,file):
         super().__init__(file);d=self.d['cylindrical_cap']
-        self.endcap=Cap(self.rho,d['eta'],d['ramp'],d['curvature'])
+        self.endcap=Cap(self.rho,**d)
     def at(self,t,u,ds=0,du=0):
-        xx=super().at(t,u,ds,du);t=np.atleast_1d(t);mask=self.l*(1-t)<self.rho
+        xx=super().at(t,u,ds,du);t=np.atleast_1d(t);mask=self.l*(1-t)<self.endcap.width
         if mask.any():xx[:,mask]+=self.endcap.jets(t[mask],u,self.l)[SLOTS.index((ds,du))]*self.l**ds
         return xx
 
@@ -151,7 +160,7 @@ def fit(model,t,cc):
     return x[model.kept]
 
 def check(file,per,nu,pairs=False):
-    raw=CurvedRaw(file);t=np.linspace(0,1,per*raw.j+1);u=np.arange(nu)*2*np.pi/nu
+    raw=CurvedRaw(file);t=np.unique(np.r_[np.linspace(0,1,per*raw.j+1),1-np.linspace(0,raw.endcap.width,49)/raw.l]);u=np.arange(nu)*2*np.pi/nu
     fields=[raw.at(t,u,a,b).reshape(3,-1) for a,b in SLOTS];X,A,T,AA,AT,TT=fields
     nr=np.cross(T.T,A.T).T;area=np.linalg.norm(nr,axis=0);n=nr/area
     dot=lambda a,b:np.einsum('ij,ij->j',a,b)
@@ -160,7 +169,8 @@ def check(file,per,nu,pairs=False):
     ep,fp,_,_=clock(A,T,AT,len(t),nu);spec=abs(ep)/2+np.hypot(ep/2,fp)
     Xp,np0,k=raw.endcap.polar(raw.p,np.linspace(0,raw.rho,11),u)
     P=np.column_stack((X,Xp.reshape(3,-1)));N=np.column_stack((n,np0.reshape(3,-1)))
-    radius=np.linalg.norm(P,axis=0).max();cd=float(max((abs(H)+np.sqrt(np.maximum(0,H*H-K))).max(),abs(k).max()))
+    radius=np.linalg.norm(P,axis=0).max();curve=(abs(H)+np.sqrt(np.maximum(0,H*H-K))).reshape(-1,nu);cd=float(max(curve.max(),abs(k).max()))
+    kt,ku=np.unravel_index(curve.argmax(),curve.shape);gt,gu=np.unravel_index(spec.argmax(),(len(t),nu))
     # The exact non-polynomial cap is included at both poles by the two rigid reflections.
     rim_pos=raw.endcap.polar(raw.p,np.array([raw.rho]),u)[0][:,0]
     target=raw.endcap.jets([1.],u,raw.l)[:,:,0,:]
@@ -171,6 +181,8 @@ def check(file,per,nu,pairs=False):
     delta=float(np.sqrt(float(raw.witness2())));ans=dict(D_sample=2*radius,delta8=delta,delta8_over_Dsample=delta/(2*radius),
        arc_Gram=[float(abs(ep).max()),float(abs(fp).max()),0.0],arc_spectral=float(spec.max()),kappa_sample=cd,kappa_times_D=2*radius*cd,
        support_sample=float(dot(P,N).min()),min_area_shoulder=float(area.min()/raw.l),
+       kappa_station=[float(t[kt]),float(raw.l*(1-t[kt])),float(u[ku])],arc_station=[float(t[gt]),float(u[gu])],
+       curve_peak_outside_lifting=float(curve[raw.l*(1-t)>raw.endcap.width].max()),
        cap_2jet_errors=ja,rim_position_residual=float(np.max(abs(X[:,-nu:]-rim_pos))),cap_principal_bound=raw.endcap.c,cap_rim_x_spread=float(np.ptp(rim_pos[0])),true_flat_disk_radius=raw.endcap.eta,
        mirror_pair_radius=float(np.divide(abs(P),abs(N),out=np.full_like(P,np.inf),where=abs(N)>1e-9).min()))
     if pairs:
@@ -188,6 +200,9 @@ def main():
     a.add_argument('--cut',type=float,default=.10);a.add_argument('--scale',type=float,default=.85);a.add_argument('--curvature',type=float,default=.58)
     a.add_argument('--eta-ratio',type=float,default=.20);a.add_argument('--ramp-ratio',type=float,default=.35);a.add_argument('--tstar',type=float,default=0.)
     b=sub.add_parser('solve');b.add_argument('source');b.add_argument('out');b.add_argument('--amp',type=float,required=True)
+    b.add_argument('--width',type=float);b.add_argument('--stop',type=float);b.add_argument('--collar-points',type=int,default=16)
+    b.add_argument('--fair',type=float,default=.12);b.add_argument('--peak',type=float,default=.012)
+    b.add_argument('--rad',type=float,default=1.28);b.add_argument('--gauge',type=float,default=.005)
     b.add_argument('--steps',type=int,default=65);b.add_argument('--angle',type=float,default=np.pi/2)
     for pp in (a,b):
         pp.add_argument('--k',type=int,default=18);pp.add_argument('--j',type=int,default=24)
@@ -201,8 +216,11 @@ def main():
         t,v,L=weak_inputs(d.trial,d.mesh,d.cut,d.scale,cap)
         model=CurvedModel(d.k,d.j,L,d.tstar,np.pi/2,0.,4*d.k,3,opts,cap);z=fit(model,t,v);model.write(z,d.out)
     else:
-        raw=CurvedRaw(d.source);model=CurvedModel(d.k,d.j,raw.l,float(raw.tw),d.angle,d.amp,4*d.k,3,opts,raw.endcap)
-        # parent .initial reads the polynomial coefficients alone; the same fixed lifting is present on both spaces
+        raw=CurvedRaw(d.source);old=raw.endcap
+        cap=Cap(old.rho,old.eta,old.ramp,old.c,old.width if d.width is None else d.width,old.stop if d.stop is None else d.stop)
+        opts.update(collar_points=d.collar_points,arc_fair=d.fair,peak=d.peak,rb=d.rad,gauge=d.gauge)
+        model=CurvedModel(d.k,d.j,raw.l,float(raw.tw),d.angle,d.amp,4*d.k,3,opts,cap)
+        # Carry the old polynomial, with the explicit new lifting difference only inside the wider collar.
         optimize(model,model.initial(raw),d.steps,d.out)
     print(json.dumps(check(d.out,7,max(128,8*d.k))))
 if __name__=='__main__':main()

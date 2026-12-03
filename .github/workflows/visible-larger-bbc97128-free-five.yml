@@ -5,20 +5,23 @@ on:
     paths:
       - '.github/workflows/visible-larger-bbc97128-free-five.yml'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_free_five_sphere.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_weak_cylindrical.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_sparse_free.py'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_world_metric.py'
 permissions:
   contents: read
+  actions: read
 jobs:
-  free-five-sphere:
+  solve:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        start: [seed, baseline, strong]
     env:
       OPENBLAS_NUM_THREADS: '1'
       OMP_NUM_THREADS: '1'
       MALLOC_ARENA_MAX: '1'
       PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,17 +32,59 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy scipy
-      - name: Solve one free sphere with five actual material labels
+      - name: Retrieve the actual whole-body checkpoint
+        if: matrix.start != 'seed'
         shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          file=Path('input/whole-checkpoints.zip')
+          sha='3ff52ad8dbbe3f053554b61aa21071989e5560c2eda5daca858b54d16dfafe7c'
+          for attempt in range(6):
+              with file.open('wb') as stream:
+                  q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15768404408/zip'],stdout=stream)
+              if q.returncode==0 and hashlib.file_digest(file.open('rb'),'sha256').hexdigest()==sha:break
+              time.sleep(min(5*2**attempt,45))
+          else:raise RuntimeError('exact completed checkpoint artifact unavailable')
+          zipfile.ZipFile(file).extractall('input/old')
+          print(json.dumps(dict(original_run=47192585677,artifact=15768404408,zip_sha256=sha)))
+          PY
+      - name: Continue the free sphere with its actual five labels
+        shell: bash
+        env:
+          START: ${{ matrix.start }}
         run: |
           set -euo pipefail
           mkdir -p output
           script=topics/visible-flex-larger-amplitude/computations/bbc97128_free_five_sphere.py
-          python "$script" seed output/five00.json --k 14 --j 23 | tee output/seed-audit.json
-          python "$script" solve output/five00.json output/five01.json --k 14 --j 23 --amp .55 --steps 60 | tee output/first-solve.jsonl
-          python "$script" audit output/five01.json --per 8 --nu 160 --pairs | tee output/first-audit.json
-          python "$script" solve output/five01.json output/five02.json --k 18 --j 29 --amp .55 --steps 80 | tee output/second-solve.jsonl
-          python "$script" audit output/five02.json --per 8 --nu 192 --pairs | tee output/second-audit.json
+          if [ "$START" = seed ]; then
+            python "$script" seed output/start.json --k 14 --j 23 | tee output/seed-audit.json
+            source=output/start.json
+            for amp in .45 .55; do
+              python "$script" solve "$source" "output/amplitude$amp.json" --k 14 --j 23 --amp "$amp" --steps 65 | tee "output/amplitude$amp.jsonl"
+              source="output/amplitude$amp.json"
+            done
+            python "$script" solve "$source" output/final.json --k 18 --j 29 --amp .55 --steps 80 | tee output/final-solve.jsonl
+          else
+            if [ "$START" = baseline ]; then
+              old=input/old/00-baseline.json
+              amplitudes=".28 .36 .45 .55"
+            else
+              old=input/old/amplitude.42.json
+              amplitudes=".38 .45 .55"
+            fi
+            python "$script" transfer "$old" output/start.json --k 16 --j 40 | tee output/transfer-audit.json
+            source=output/start.json
+            for amp in $amplitudes; do
+              python "$script" solve "$source" "output/amplitude$amp.json" --k 16 --j 40 --amp "$amp" --steps 55 | tee "output/amplitude$amp.jsonl"
+              source="output/amplitude$amp.json"
+            done
+            python "$script" solve "$source" output/final.json --k 18 --j 48 --amp .55 --steps 65 | tee output/final-solve.jsonl
+          fi
+          python "$script" audit output/final.json --per 8 --nu 192 --pairs | tee output/final-audit.json
       - name: Record actual outputs
         if: always()
         run: |
@@ -49,14 +94,13 @@ jobs:
           import numpy,scipy
           out=Path('output');out.mkdir(exist_ok=True)
           rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
-          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Design calculations. A completed job is not a common-metric or reach certificate.')
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Design calculations with a changing metric. Completed jobs and finite reach upper bounds are not completion certificates.')
           (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
           print(json.dumps(data))
           PY
-
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: larger-free-five-${{ github.run_id }}-${{ github.run_attempt }}
+          name: larger-free-five-${{ matrix.start }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: output/
           retention-days: 30

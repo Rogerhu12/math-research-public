@@ -64,7 +64,7 @@ class Model:
                 mats[c][i].append(u[:,None]*R[a,active])
         b.b=[np.array([np.column_stack(x) for x in group]) for group in mats]
         b.nc=[len(i) for i in ids];b.ob=np.zeros(3);b.OM=[np.zeros(sz) for sz in b.nc];b.proj=[v[0] for v in b.b]
-        b.basedisp=b.base[0];return b,np.concatenate(ids)
+        b.basedisp=b.base[0];return b,np.concatenate([np.asarray(v,dtype=np.intp) for v in ids])
     def initial(self,raw):
         t=np.linspace(0,1,3*self.j+2);B=self.B(t);old=raw.sp(t);x=np.zeros(self.next)
         for c,k,A,p0,idx in self.rows:
