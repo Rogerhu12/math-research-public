@@ -7,12 +7,22 @@
   "K57_zip_sha256": "85b1893ce23f60cd2e2a2dda969114f717f3c077e4423b2abde530bcd0d53e40",
   "selection_sha256": "735d1908a41d12a1374851283455175d5cab52649ea44f209c62a85bca7397d2",
   "sources": {
-    "scripts/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.py": "3c34db1404ac836f39b930227fb1251b02a8e95a5d0dd2ee9fab37826eb880a8",
+    "scripts/amplitude_H010_phase5_actual_K49_K57_membrane_location_4f20805d.py": "903da363a58c698d66dcc65ead9886a3caa6434c2a22456afda1fca2bd3b2ffd",
     "scripts/amplitude_K57_recovered_or_zero_tail_carrier_4f20805d.py": "3fbce60b7a0fa22a637a42b7b77826ce572aa61502cf0b3ae1d242ebbc66a753",
     "scripts/phase_carrier_archive_and_chart_4f20805d.py": "1b8c071f4f10ebfbe3c9eb40dd3b4529dec47165f12fd81bbef03fc64e44178f",
     "scripts/phase_density_extended_production_4f20805d.py": "322ab516d2c27ab33c25233853355c74a1dace5707cc281345676ed5bf51d729",
     "scripts/amplitude_G5_meridian_profiles_4f20805d.py": "b7a2f118b59829bc71383bd44aae3e601e9af58300aa53602016e44ee4bd7cc3",
     "scripts/amplitude_real_L1_L2_distribution_4f20805d.py": "64b32ed0633211ee8d2aa17a8e2c14579453e17c239645ec3ddd6bbcb590f443",
     "scripts/amplitude_full90_L2_L3_global_surface_peaks_4f20805d.py": "01238f9c3820a6e38a610ce13b56a38ed75ccfbf3d75b8f5c73e527f27f2590b"
-  }
+  },
+  "signed_G5_progress": [
+    {
+      "path": "results/runs/47133821200/extension-1-H010-phase5-F1p875-K41-to-K49-registered-transfer-probes/output/G5/g5_readback_progress.json",
+      "sha256": "c453e6b29ff38ee3dead14d54513a7f1a6b3df05395a787c37400ea286baa58f"
+    },
+    {
+      "path": "results/runs/47168598134/extension-1-H010-phase5-real-K57-restore-phase-chart-or-true-K41-seed/output/G5/g5_readback_progress.json",
+      "sha256": "7b0dde375a846ea8d2965ee9c5fdfe81d223ce23aef5d6c0a05af3efeb816f29"
+    }
+  ]
 }

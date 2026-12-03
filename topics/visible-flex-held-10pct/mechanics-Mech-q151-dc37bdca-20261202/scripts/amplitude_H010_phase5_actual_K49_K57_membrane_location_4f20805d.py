@@ -1,7 +1,9 @@
 """Locate the membrane-energy and peak-strain changes between the archived H010 5-degree K49/K57 fields."""
 import argparse
 import json
-import math
+import os
+import subprocess
+import sys
 from pathlib import Path
 import tempfile
 import time
@@ -22,6 +24,42 @@ def signed_json(base,path,sha):
     path=base/path
     require(radial.sha(path)==sha,'Changed source document: '+str(path))
     return json.loads(path.read_bytes())
+
+
+def source_rules(model,seal,state,contract):
+    """Select a Gauss layout by the original field-and-rule signature before evaluating either field."""
+    default=[radial.RadialRule(model._geom,k,256,c) for k,_,c in radial.RULES]
+    proof=lambda rule:nested.signature(dict(state=state,rule=rule.meta,contract=contract))
+    attempts={}
+    for mode in solved.chart.modes():
+        if mode=='current':
+            trial=default
+        else:
+            # Recover only the small order-3/5 Legendre nodes and weights under this kernel.
+            code=("import numpy as n,json; print(json.dumps({str(k):[v.tolist() for v in "
+                  "n.polynomial.legendre.leggauss(k)] for k in (3,5)}))")
+            env=dict(os.environ,OPENBLAS_CORETYPE=mode,OPENBLAS_NUM_THREADS='1')
+            child=subprocess.run([sys.executable,'-c',code],capture_output=True,text=True,env=env,timeout=30)
+            if child.returncode:
+                attempts[mode]=dict(returncode=child.returncode)
+                continue
+            pairs=json.loads(child.stdout)
+            def gauss(edges,order):
+                t,w=np.asarray(pairs[str(order)])
+                widths=np.diff(edges)
+                require(np.all(widths>0),'Non-positive original source span')
+                return ((edges[:-1,None]+widths[:,None]*(1+t)/2).ravel(),(widths[:,None]*w/2).ravel())
+            init=solved.chart.bound(radial.RadialRule.__init__,gauss=gauss)
+            trial=[]
+            for k,_,c in radial.RULES:
+                rule=object.__new__(radial.RadialRule)
+                init(rule,model._geom,k,256,c)
+                trial.append(rule)
+        signature=proof(trial[1])
+        attempts[mode]=signature
+        if signature==seal['contract']:
+            return trial,dict(selected_mode=mode,K57_original_G5_signature=signature,tried=attempts)
+    raise ValueError('Cannot reproduce original G5/q/weights for K57: '+str(attempts))
 
 
 def restore_fields(a,plan,tmp):
@@ -50,7 +88,18 @@ def restore_fields(a,plan,tmp):
             doc['correction']==receipt['source_K57_correction'],'Broken direct K49 to K57 parent link')
     base=radial.FreeShell(a.cache,48,128,41,5,.1,angles=solved.previous.phase_angles(3.75),grid_dir=a.grid_dir)
     base._geom=radial.Q151Geometry.from_cache(a.cache)
-    rules=[radial.RadialRule(base._geom,k,256,nc) for k,_,nc in radial.RULES]
+    seals=[]
+    for record in plan['signed_G5_progress']:
+        ptr=signed_json(a.base,record['path'],record['sha256'])
+        require(ptr['completed_chunks']==ptr['total_chunks']==278,'Original physical source sweep was incomplete')
+        seals.append(ptr)
+    rules,layout=source_rules(base,seals[1],radial.digest(x57),doc['contract'])
+    for field,stored,pointer in zip((x49,x57),(d49,doc),seals,strict=True):
+        sig=nested.signature(dict(state=radial.digest(field),rule=rules[1].meta,contract=stored['contract']))
+        layout['K'+str(stored['target_K'])+'_original_grid_exact']=bool(sig==pointer['contract'])
+    # A K49 field can be sampled on the actual K57 grid even when its own historical
+    # weights have different floating bytes. Its own signed G5 scalars must still replay.
+    layout['pointwise_comparison_grid']='exact registered K57/G5/256 for both physical fields'
     family,representation=solved.chart.apply(base,rules,tmp/'actual_phase_chart',folder/receipt['actual_chart_file'],selection)
     require(representation['change_of_coordinates_sha256']==receipt['transform_sha256'] and
             representation['frequency_mask_sha256_complex']==receipt['raw_frequency_mask_sha256'] and
@@ -84,11 +133,14 @@ def restore_fields(a,plan,tmp):
             key=('shoulder',side,group)
             table.batches[key]=np.array([0.])
             table.lookup['shoulder',side,0.]=(key,0)
+    native_ok={k:v['original_sha256']==carrier['rebuilt_native_source'][k]['original_sha256'] for k,v in table.native_proof.items()}
+    require(len(native_ok)==4 and all(native_ok.values()),'Original four material-chart payloads could not be recovered')
+    require(table.axis_proof==doc['source_carrier_representation']['exact_material_q_groups'],
+            'Original natural and G3/G5 material registration batches could not be recovered')
     common=dict(K49=origin,K57=proof,K49_x_sha256=radial.digest(x49),K57_x_sha256=radial.digest(x57),
                 embedded_K49_x_sha256=radial.digest(y),K49_native_indices_sha256=radial.digest(ids),
                 six_material_jet_relative=errs,actual_phase_chart=representation['change_of_coordinates_sha256'],
-                native_chart_bytes_match_original={k:v['original_sha256']==carrier['rebuilt_native_source'][k]['original_sha256']
-                                                   for k,v in table.native_proof.items()},
+                numerical_source_layout=layout,native_chart_bytes_match_original=native_ok,
                 actual_registration=table.axis_proof,signed_registration=doc['source_carrier_representation']['exact_material_q_groups'])
     return target,[y,x57],[d49['G5'],doc['G5']],rules[1],common
 
