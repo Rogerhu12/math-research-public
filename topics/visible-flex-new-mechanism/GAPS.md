@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 06:05 UTC，尚无同一个闭族通过全部条件。** 已有精确同度量且可很厚的小幅闭族，也已有能实现宏观材料运动和整像改变的闭环面。当前缺的是把宏观运动、规定厚度和固定度量落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 06:15 UTC，尚无同一个闭族通过全部条件。** 已有精确同度量且可很厚的小幅闭族，也已有能实现宏观材料运动和整像改变的闭环面。当前缺的是把宏观运动、规定厚度和固定度量落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -20,11 +20,19 @@
 
 这一路的**一个充分目标**是找到一个带已证真开领、双螺旋标记走廊、宏幅和严格全局厚度余量的闭载体，使自由内在圆作用在真带上等于所需相移。只需一个这样的静态嵌入。对非分离中心圈切出的补环域，已有判据要求调和函数的 $Q=|\nabla H|^2$ 沿水平圈恒定、两个真实边圈的通量及标号匹配，并满足文中正则性与跨缝延拓条件；随后横向周期可按同一坐标粘合。若一个固定外皮开片本身排除这种圆作用，应放开该外片或换度量。顶点曲率峰和单网格的 $J>0$ 都不足以断定任何新载体无解。题面本身允许无圆作用的真正等距路径。[全补域判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
 
-**闭球面与完整帽。** 另一充分目标是把近跑道形的非轴对称真腰带闭成一个光滑到两极的嵌入球面，其固定度量具有纬向等距作用，并在这个完整非轴初态自身的 $D$ 下保足厚度和材料相移；五个标记可使整像改变。也可直接构造一族真实改变形状的同度量帽。现有真负段与重置积分窗缩短了到达合法帽入口的工作，仍须在同一个 $p$ 下完成全角匹配、极点正则、嵌入和全局正常管。原旋转参考的 $D$ 与 reach 只属于该参考。未改 9ce 镜帽已有新的平锥符号排除论证在复核，暂不将它列为可行出口；允许后段改变 $p''$ 符号的方案须重新冻结一个共同 $p$。这是更换候选，尚未核销完整帽。[单静态帽的充分目标](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) · [含两极的单态方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md) · [当前真实入口与限定](open.md)
+**闭球面与完整帽。** 另一充分目标是把近跑道形的非轴对称真腰带闭成一个光滑到两极的嵌入球面，其固定度量具有纬向等距作用，并在这个完整非轴初态自身的 $D$ 下保足厚度和材料相移；五个标记可使整像改变。也可直接构造一族真实改变形状的同度量帽。现有真负段与重置积分窗缩短了到达合法帽入口的工作，仍须在同一个 $p$ 下完成全角匹配、极点正则、嵌入和全局正常管。原旋转参考的 $D$ 与 reach 只属于该参考。在 9ce 已证真负口的实际位置和二阶导数固定后，原正转、缩锥、球尾续接现已排除一切 $C^2$ 等距浸入；证明无需预设镜像对称、嵌入或 reach。这删去了一个完整尾部候选。允许后段改变 $p''$ 符号的方案须重新冻结一个共同 $p$，尚未核销完整帽。[单静态帽的充分目标](results/R938-one-near-stadium-carrier-with-five-phase-marks-and-a-static-rotational-cap-equation.md) · [含两极的单态方程](results/R938-one-static-Gauss-equation-with-the-exact-near-stadium-waist-and-both-polar-disks.md) · [9ce 原尾的严格排除](results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md) · [当前真实入口与限定](open.md)
 
-**非显式存在也是出口。** 例如，若能在同一标记域上找到一列保真带、保严格几何余量、具有统一 $C^{2,\alpha}$ 界及统一浸入下界的闭载体，证明平移等规范化后的 $C^2$ 极限仍嵌入并保住余量、调和坐标不退化且边界迹收敛，同时证明完整补域残差（含两端通量与相位匹配）趋零，则可将判据用于一个极限载体，再在这个固定解上检验细化。这里最关键的存在命题是满足这些同一约束的残差下确界为零和极限可用；现有下降的有限元 $J$ 没有证明其中任何一项。直接在固定 $g$ 的闭嵌入路径空间求解，亦可避开保留原外皮或采用圆作用的限制。[全补域判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
+## 两种不要求从旋转参考连续变到新初态的整体机制
 
-一个可检索的替代机制只用**离散材料对称**。设同一度量 $g$ 的真实闭面路径 $B_s$，$0\le s\le1$，满足 $B_1=A\circ B_0\circ\phi$，其中 $A\in{\rm E}(3)$，$\phi$ 是 $g$ 的等距自同构。把第 $j$ 段定义为 $A^j\circ B_s\circ\phi^j$，便得到接缝逐材料完全吻合、关于时间 $C^2$ 拓扑连续的族。每一段的 reach 和未标记形变与首段相同，固定 $g$ 的相对 Gram 上界也相同。若首段出现非全等像，且某个 $\phi^k$ 在 $B_0$ 上的材料配准下界达到 $0.3D$，即得到所需宏幅。这里确切的缺口是一次真实的相对周期路径及其末端恒等式。普通闭回路取 $\phi={\rm id}$ 时不能累积位移；有限对称静态载体或彼此孤立的等距对也不给这条路径。
+**静态极限。** 固定同一标记环面、含宏幅见证的真带、材料圆作用 $P_h$（$h\in\mathbb R/\mathbb Z$），使其在带上给出所需相移。设存在嵌入 $X_n$，在统一材料图和刚体规范下有 $C^2$ 收敛子列（例如统一 $C^{2,\alpha}$ 界），最小切向奇异值统一正。要求真带和两道标记走廊保留，宏幅及 $\operatorname{reach}(X_n)-0.1D_n$ 有统一正余量，其中 $D_n=\operatorname{diam}X_n(M)$。若各 $g_n=X_n^*e$ 精确保持 $P_{1/n}$，则对任意 $h$ 取 $k_n/n\to h$，由 $P_{k_n/n}^*g_n=g_n$ 得 $P_h^*g=g$，$g=X^*e$。近似版也成立：若 $(1-\varepsilon_n)g_n\le P_{1/n}^*g_n\le(1+\varepsilon_n)g_n$ 且 $n\varepsilon_n\to0$，迭代至多 $n$ 次的两边因子均趋于一。对于单个载体，精确保持一个固定无理相位已因稠密性给出全部相位等距。小的一步误差自身不能保证这一结论。
+
+上述极限不另欠嵌入性引理。设 $X_n\to X$ 于 $C^2$，$dX$ 满秩，所有像的 reach $\ge\rho>0$。每个 $X_n$ 满足 $|\nu_n(p)\cdot(X_n(q)-X_n(p))|\le |X_n(q)-X_n(p)|^2/(2\rho)$。若不同 $p,q$ 在极限映到一点，将该式先沿 $n$ 取极限，再令 $q$ 沿任一切向微动，得到两处切平面相同。在 $p,q$ 的互不相交小邻域内，由逆函数定理，两张 $X_n$ 曲面片在这个共同平面上的投影都覆盖重合点的投影。取投影相同的两点，它们是相距 $d_n>0$ 的不同像点，$d_n\to0$，连线平行于公共法向 $\nu$。同一不等式给 $d_n\ge2\rho|\nu_n\cdot\nu|\to2\rho$，矛盾。故极限是嵌入，原不等式逐对传到极限，再用 Federer 判据得 reach $\ge\rho$。比值有统一余量时可在 $D_n\to D$ 后应用。五标使整像非全等可放在取极限之后，以免正幅度在极限消失。[Federer, *Curvature Measures*, Thm. 4.18](https://doi.org/10.1090/S0002-9947-1959-0110078-1) · [五标定理](results/five-transported-marks-on-two-screws-separate-moving-registered-images.md)
+
+同一紧性思想也可用于全补域泛函，须同时给出调和坐标不退化、真实边界通量和标号匹配，以及完整残差趋零。**现有结果没有构造满足上述统一约束的竞争列，也没有证明残差下确界为零。** 不同 $n$ 有不同 $g_n$ 只能用于证明一个极限解存在；题面的数值加密要在选定该解的固定度量后另做。直接在固定 $g$ 的真实嵌入路径空间求解同样可行。[全补域零判据](results/whole-complement-harmonic-log-density-variance-and-the-clamped-physical-shape-adjoint.md)
+
+**一次材料返回。** 设固定 $g$ 的真实闭面路径 $B_s$，$0\le s\le1$，满足 $B_1=A\circ B_0\circ\phi$，其中 $A\in{\rm E}(3)$，$\phi$ 是 $g$ 的等距自同构，可属于有限群。把第 $j$ 段定义为 $A^j\circ B_s\circ\phi^j$，各段逐材料完全吻合，关于时间在 $C^2$ 拓扑中连续。每一段的 reach、未标记形变以及固定 $g$ 的相对 Gram 上界都与首段相同。若首段已出现非全等像，且某个 $\phi^k$ 在 $B_0$ 上的材料配准下界达到 $0.3D$，即得到宏幅。这里仍缺一次确切返回及其末端恒等式；普通闭回路取 $\phi={\rm id}$ 时不累积。
+
+有一个在搜索前可检验的全局约束。沿一条精确等距且 $C^2$ 连续的嵌入路径，在任何 $K_g>0$ 的固定材料点，外法向二形始终定号，符号无法改变。返回中的环境等距把有界侧和外法向一起搬运，故 $\phi$ 必须保持这些点的二形符号。邻题 R1058 给了直接反例：一对同一 $g$ 的闭环面有宏观握持位移且整像非全等，但指定正曲率材料点的二形翻号，因而不能由这种路径相连。只把离散等距端点换成相反的凹凸凹痕，无法构造所需返回。[R1058 的两个确切端点与定号检验](../visible-flex-larger-amplitude/results/R1058-two-exact-noncongruent-macroscopic-ends-and-the-sharp-round-radial-interpolation-bound.md)
 
 ## 外部成果可转移到哪一步
 
