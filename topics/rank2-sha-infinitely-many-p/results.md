@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1109（已证明）**：[固定惰辅助塔中的原新角色及精确旧迹](results/R1109-a-fixed-tame-tower-has-new-original-ray-components-and-an-exact-zero-old-trace.md)。固定r=11的projective CM塔不随研究p变。完整非回退谱与同parent异child使每个充分深compatible层出现真实原单位的本原角色，F_(p²)轨道长≫_p r^(d−1)。真实canonical Z_d满足cor Z₁=(1+r⁻¹)κ_ℓ、cor Z_(d+1)=Z_d；原基域κ_ℓ若零，各层旧投影皆零。新角色的无界支撑未给固定曲线的不变分量。
+
 - **R1108（已证明）**：[原角向量在实际移标同源环后非零](results/R1108-the-original-angular-vector-is-nonzero-after-a-true-transported-isogeny-loop.md)。PGL₂轨道张全augmentation的证明只用prime-to-p仿射Fourier分解，保p整除ℓ+1的非半单情形。原packet异值迫某运输Cartan非零；完整Mℓ图把它实现为每个大split q的真同源环，或两条真惰同源边。端点原函数及全部值保持，未作入射角平均，故未付原基域单导非零。
 
 - **R1107（已证明）**：[原未旋转射线等于固定四元数格壳的 Gaussian 幂余测试](results/R1107-the-original-unrotated-ray-is-a-gaussian-residue-of-fixed-quaternion-shells.md)。固定真正t、m、全标M后，有限多个固定rank4格及mark coset的Nrd=d_vℓ壳与原ℓ邻点逐一对应。写dx=a_x+b_xπ_t，原核角由−u b_x/a_x给出；惰无权和杀相位，G_ℓ=∏(b_x bar(a_x))^{n_v}的m幂余阶恰实际原角读数阶。未转CM方向，所有ℓ用同一套测试格；尚欠这些真实Gaussian乘积的非幂频率。

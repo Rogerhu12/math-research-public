@@ -22,6 +22,8 @@
 
 [R1108](results/R1108-the-original-angular-vector-is-nonzero-after-a-true-transported-isogeny-loop.md) 已把某个非零运输角实现为实际split同源环或两条惰同源边；PGL₂角轨张全augmentation。此结论不含入射方向的完整Artin平均，仍未给原Cartan在基域非零。
 
+[R1109](results/R1109-a-fixed-tame-tower-has-new-original-ray-components-and-an-exact-zero-old-trace.md) 在固定r=11塔给全部深层真实本原角色，且canonical原类逐层norm相容、基域迹恒(1+r⁻¹)κ_ℓ。已付new characters的非零；原invariant仍恰旧门，不以无限变角色或塔层替代固定族。
+
 **当前要付：** 证明同一实际a_p在无穷研究p非零，或等价地原一射线非零阶的素支撑无界。继续实际单位、原角相关或固定全局解析方程的新算术输入；不把更高射线度、固定p辅助密度或形式adelic兼容当所需横向结论。
 
 ## 原超奇异低阶候选已排除
