@@ -122,7 +122,7 @@ class Angles:
         p0=np.asarray(self.waist.cuts)/design_radius(self.waist)
         u=np.unique(np.r_[a,p0,(p0[:,None]+np.linspace(-.004,.004,15)).ravel()])
         u=u[(u>=0)&(u<=np.pi/2)]
-        b=np.sort(np.r_[a,self.waist.material(u)[0]])
+        b=np.sort(np.clip(np.r_[a,self.waist.material(u)[0]],0.,np.pi/2))
         b=b[np.r_[True,np.diff(b)>2e-12]]
         b[0]=0.;b[-1]=np.pi/2
         return b
@@ -383,6 +383,14 @@ def closed_result(F,z,cap,nr,nu,root,name):
         cap_r=cap.r,pole=F.pole,stem=F.stem,correction_fraction=.25,
         torsion_controls=z)
     out['closed_definition']=design.identity(path)
+    seam_u=(np.arange(127)+.187)*2*np.pi/127
+    actual=C.values(np.array([0.,1.]),seam_u)
+    jj=((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))
+    out['true_registered_sixjet_error']=[]
+    for ii,tag in enumerate(('left','right')):
+        target=endpoint_tables(F.A.waist,cap,tag,seam_u,F.pole,F.stem)
+        out['true_registered_sixjet_error'].append([float(np.max(abs(actual[k,ii]-target[h,l])))
+                                                    for k,(h,l) in enumerate(jj)])
     maxg=0.;area_min=np.inf;curv=0.;rad=0.;support=np.inf;worst=None
     held_u=(np.arange(nu)+.371)*2*np.pi/nu
     cloud=[];normal=[];label=[]
@@ -464,7 +472,10 @@ def field_report(F,z):
     dNe_f=a['M']/(F.p[:,None]*sj)
     H=dNf_f+dNe_e
     trace=4*F.C.L*(F.w@(F.p[:,None]*H*Y*j)@F.wa)+F.A.cap.trace
-    return dict(sites=list(T.shape),registered_domain=bool(good.all()),min_j=float(j.min()),
+    vertical=[float(a['projected']),float(ga),float(trace)]
+    # Paired mirror images cancel the two horizontal integrals identically.
+    return dict(three_world_integrals_N_KN_traceN=[[0.,0.,v] for v in vertical],
+            sites=list(T.shape),registered_domain=bool(good.all()),min_j=float(j.min()),
             max_absY=float(abs(Y).max()),max_torsion=float(abs(T).max()),
             torsion_L2=float(np.linalg.norm(F.measure*T)),max_seam_position=float(np.linalg.norm(a['gap'],axis=-1).max()),
             area_difference=float(a['projected']-F.area),gauss_difference=float(ga-np.pi),
@@ -501,13 +512,37 @@ def main():
         C=Cardinal(mat,z,opt['radial'],opt['quadrature'])
         xt=np.unique(np.r_[np.linspace(0.,1.,opt['work_radial']),.01,.02,.04,.13,.82,.86,.98])
         for j,phase in enumerate(inlet.phases):
-            wa=old.Waist(phase);cap=mat.caps[j]
+            wa=inlet.waists[j];cap=mat.caps[j]
             A=Angles(wa,cap,opt['modes'])
             F=Field(C,A,xt,A.labels(opt['work_angular']),pole[j],wa.area,mat.stem)
             row=dict(phase=phase,pole=float(pole[j]),cap_h=cap.h)
             report['phases'].append(row);save()
             size=C.count*A.mode;z0=np.zeros(size)
             row['initial']=field_report(F,z0)
+            # Project the two axial normal/density traces into the new angular
+            # columns as a competing initial field for the same frozen clock.
+            context=mat.fields(z)
+            axes=slice(2*j,2*j+2)
+            headings=context['theta'][:,axes];gains=context['gain'][:,axes]
+            cbet=np.cos(context['beta'])[:,None]
+            yin=np.stack([np.interp(xt,mat.x,np.sin(q)) for q in headings.T],axis=1)
+            jin=np.stack([np.interp(xt,mat.x,q) for q in (gains*np.cos(headings)/cbet).T],axis=1)
+            d0=F.defn(z0)
+            mids=[0,len(F.a)-1];rhs=np.r_[(np.log(np.maximum(jin,.02))-np.log(np.maximum(d0[2][:,mids],.02))).ravel(),
+                                               (yin-d0[4][:,mids]).ravel()]
+            jac=[]
+            for h in range(C.count):
+                for k in range(A.mode):
+                    t=F.trig[1][k,mids]
+                    jac.append(np.r_[(F.ax[:,4+h,None]*t/np.maximum(d0[2][:,mids],.02)).ravel(),
+                                     (F.ix[:,4+h,None]*t).ravel()])
+            M=np.array(jac).T
+            seed=np.linalg.solve(M.T@M+.05*np.eye(size),M.T@rhs)
+            proposals=[z0,.25*seed,.5*seed,seed]
+            scores=[np.linalg.norm(F.residual(q)) for q in proposals]
+            sel=int(np.argmin(scores));z0=proposals[sel]
+            row['axial_projection']=dict(objectives=[float(t) for t in scores],selected=sel,
+                scope='Measured axis fields supply a proposal. Interior meridians remain free in the torsion solve.')
             direction=np.sin(.34+np.arange(size));direction/=np.linalg.norm(direction)
             fd=(F.residual(z0+3e-7*direction)-F.residual(z0-3e-7*direction))/(6e-7)
             row['initial_jacobian_direction_error']=float(abs(fd-F.jacobian(z0)@direction).max());save()
