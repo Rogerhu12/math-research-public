@@ -335,8 +335,9 @@ class Clock:
         add("quarter_arc_with_both_true_tangents",hinge(chord+excess-length),8)
         lower_chord=2*np.sin(curve_k*length/2)/curve_k
         add("quarter_arc_lower_chord",hinge(np.where((curve_k*length).real<=2*np.pi,lower_chord,0*length)-chord),8)
-        angle=arc_cos(np.sin(ts[:,:,0])*np.sin(ts[:,:,1]))
-        add("quarter_normal_gauss_distance",hinge(angle-B*length),3)
+        cos_sep=np.sin(ts[:,:,0])*np.sin(ts[:,:,1])
+        normal_gap=np.where((B*length).real<np.pi,np.cos(B*length)-cos_sep,0*cos_sep)
+        add("quarter_normal_gauss_cosine",hinge(normal_gap),3)
         # The actual collar, including its rim, is protected: measure from
         # the end of the cylinder, not from its centre.
         seam_distance=L*x/self.R
