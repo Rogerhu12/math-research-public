@@ -448,3 +448,5 @@
 - **2026-12-03 / 已证明**：[固定真保护带并保持直径不增的全空间凸组合](results/clamped-convex-combinations-preserve-the-true-diameter-during-whole-complement-shape-search.md)。真γ锚、非负张量B样条使T(M)在conv M内，整数box核保护开放领，ε(1+6D*/h)<1保全空间C²微分同胚。真实锚/整数云/浮显示误差分列，允许不消耗材/D余量的新形状方向；还须全reach与同g精确解。
 
 - **2026-12-03 / 完整变分已证明，首次新实际输入已提交**：[释放球尺度、极角和真实首幅](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)。全势变化的d/x端核、15态积分d项、极端角及waist Schur全包含；R_j=−I_j/a_e防虚假幅缩。新全六段15节点实验同时控制四物理残量、旧终腰weak窗和自身D/κ，有限状态与冻结复读单列；不推出有限等距族。
+
+- **2026-12-03 / 实际新计划及直接恢复**：[释放材料的首线性计划](notes/2026-12-03-released-material-first-plan-and-exact-resume.md)。47013205038首次共同线性分数.802318，四物理残量与真弱窗同约束；新probe因JSON字符串／内存整数谐波键不同而停止。dac95ec6全计划与失败成本已保，尚无实际finite改善，从后态续、不重LP。
