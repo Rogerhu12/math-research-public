@@ -164,6 +164,13 @@ def publish(out,result):
         status['source_final_same_field']={k:result['source_final_same_field'][k] for k in ('x_sha256','axis_changes')}
     if 'changed_field_independent' in result:
         status['final_field_readback']={k:gate(v) for k,v in result['changed_field_independent'].items()}
+    if 'angular_parent' in result:
+        status['angular_parent']=result['angular_parent']
+    if 'targeted_angular_readback' in result:
+        target=result['targeted_angular_readback']
+        status['targeted_angular_readback']=dict(
+            **{k:target[k] for k in ('reused_48x256','strict_global_2pct','equator_exterior_max','fine_extrema')},
+            **gate(target['measured']))
     save(out/'summary.json',status)
 
 
@@ -225,25 +232,41 @@ def run(a):
                 projected_inf=float(np.max(abs(scaled_g))),projected_l2=float(np.linalg.norm(scaled_g)),
                 constraint_residual=float(np.max(abs(scaled@z))),**ex.pose_branch(z,False),x_sha256=raw(z))
             return u+uc,scaled_g,info
-        ue,ge=sh.energy_gradient(x);uc,gc,gd,mt,stats=cp.value(x,theta,d,p.penalty)
-        ref=dict(total_potential_J=float((ue+uc)/1000),drive_torque_Nm=float(mt/1000),
-            grad_inf_scaled=float(max(abs(W.T@(ge+gc)))),constraint_residual=float(max(abs(scaled@x))),
-            finger_N=(-gd).tolist())
-        check(np.isclose(ref['total_potential_J'],parent['total_potential_J'],rtol=2.e-7,atol=2.e-10) and
-            np.isclose(ref['drive_torque_Nm'],parent['drive_torque_Nm'],rtol=2.e-7,atol=2.e-10) and
-            np.allclose(-gd,[f['outward_center_force_N'] for f in parent['fingers']],rtol=2.e-7,atol=2.e-8) and
-            ref['grad_inf_scaled']<=p.gtol and ref['constraint_residual']<1.e-7 and ex.pose_branch(x,False)['proper_pose'],
-            'Original native physical replay failed')
-        result.update(original_replay=ref,stage='native_replay_passed',actual_W_sha256=raw(W))
-        publish(a.out,result)
-        result['single_band_calibration']=single_band_calibration()
-        contact_H,contact_g,material,assembly=assemble_loaded(cp,x,theta,d,p.penalty,W,guard=guard)
-        calibration=validate_loaded(cp,x,theta,d,p.penalty,W,contact_H,contact_g,material,assembly,p.hessian_step,guard=guard)
-        result['original_parent_contact_tangent']=dict(assembly=assembly,independent_original_gradient=calibration)
-        calibrated=calibration['all_probed_HVPs_consistent'] and calibration['all_probed_active_sets_unchanged']
-        result['analytic_contact_usable_for_warm_correction']=calibrated
-        publish(a.out,result)
-        z=x.copy()
+        prior_detail=None
+        if a.authenticated_angular:
+            from contact_F15_source_angular_4f20805d import authenticated
+            signed,prior_detail,meta,z,incoming_d=authenticated(a)
+            check(meta['origin']==origin and meta['model_contract']==contract and np.array_equal(incoming_d,d)
+                  and np.isfinite(W).all(),'G5 parent and reconstructed native constraints differ')
+            result.update(angular_parent=dict(source=signed,prior_x_sha256=meta['x_sha256'],
+                          calibration_origin='authenticated original 30-degree receipt',W_raw_sha256=raw(W),
+                          prior_W_raw_sha256=prior_detail['actual_W_sha256'],
+                          prior_G5t256_spectrum=prior_detail['rules']['g5t256']['full_spectrum']['classification']),
+                          stage='continued_signed_G5t256',actual_W_sha256=raw(W))
+            check(raw(W)==prior_detail['actual_W_sha256'],'The allowed-coordinate basis differs from the G5 parent')
+            calibrated=prior_detail['analytic_contact_usable_for_warm_correction']
+            material=None
+            publish(a.out,result)
+        else:
+            ue,ge=sh.energy_gradient(x);uc,gc,gd,mt,stats=cp.value(x,theta,d,p.penalty)
+            ref=dict(total_potential_J=float((ue+uc)/1000),drive_torque_Nm=float(mt/1000),
+                grad_inf_scaled=float(max(abs(W.T@(ge+gc)))),constraint_residual=float(max(abs(scaled@x))),
+                finger_N=(-gd).tolist())
+            check(np.isclose(ref['total_potential_J'],parent['total_potential_J'],rtol=2.e-7,atol=2.e-10) and
+                np.isclose(ref['drive_torque_Nm'],parent['drive_torque_Nm'],rtol=2.e-7,atol=2.e-10) and
+                np.allclose(-gd,[f['outward_center_force_N'] for f in parent['fingers']],rtol=2.e-7,atol=2.e-8) and
+                ref['grad_inf_scaled']<=p.gtol and ref['constraint_residual']<1.e-7 and ex.pose_branch(x,False)['proper_pose'],
+                'Original native physical replay failed')
+            result.update(original_replay=ref,stage='native_replay_passed',actual_W_sha256=raw(W))
+            publish(a.out,result)
+            result['single_band_calibration']=single_band_calibration()
+            contact_H,contact_g,material,assembly=assemble_loaded(cp,x,theta,d,p.penalty,W,guard=guard)
+            calibration=validate_loaded(cp,x,theta,d,p.penalty,W,contact_H,contact_g,material,assembly,p.hessian_step,guard=guard)
+            result['original_parent_contact_tangent']=dict(assembly=assembly,independent_original_gradient=calibration)
+            calibrated=calibration['all_probed_HVPs_consistent'] and calibration['all_probed_active_sets_unchanged']
+            result['analytic_contact_usable_for_warm_correction']=calibrated
+            publish(a.out,result)
+            z=x.copy()
         if a.from_artifact_id is not None:
             area=a.grid_dir/'F15-prior';area.mkdir(exist_ok=True)
             prior_zip=area/(str(a.from_artifact_id)+'.zip')
@@ -266,7 +289,7 @@ def run(a):
                 z=prior['x'].copy()
         check(z.shape==(627,) and np.isfinite(z).all() and max(abs(scaled@z))<1.e-7 and ex.pose_branch(z,False)['proper_pose'],
               'Continued state violates the native upper-patch constraint')
-        previous=None
+        previous=meta['observed'] if a.authenticated_angular else None
         def stationary(obs):
             return obs['projected_inf']<=p.gtol and obs['proper_pose'] and obs['constraint_residual']<1.e-7
         for rule_id in rules:
@@ -376,14 +399,16 @@ def run(a):
                     result['stage']='incomplete_stationarity';publish(a.out,result)
                     return
                 if a.source_final_check!='none' and rule_id==rules[-1]:
-                    targets=['g3t256','g5t256']
+                    targets=['g5t256','g5t512'] if a.source_final_check=='angular' else ['g3t256','g5t256']
                     if a.source_final_check=='both':
                         targets.append('g5t512')
                     final_axes=result['source_final_same_field']={'x_sha256':raw(z),'rules':{},'axis_changes':{}}
                     for key in targets:
                         guard()
                         cached=result['rules'].get(key,{}).get('final')
-                        if cached is not None and cached['x_sha256']==raw(z):
+                        if (a.authenticated_angular and key=='g5t256' and meta['x_sha256']==raw(z)):
+                            final_axes['rules'][key]=dict(observed=meta['observed'],source='authenticated #23 same-field G5t256')
+                        elif cached is not None and cached['x_sha256']==raw(z):
                             final_axes['rules'][key]=dict(observed=cached,source='same signed endpoint on this rule')
                         else:
                             cfg=plan['rules'][key]
@@ -418,7 +443,10 @@ def run(a):
                 entry.update(elapsed_shell_seconds=shell.total_seconds,complete_shell_evaluations=shell.calls,
                              cached_bytes=shell.bytes,cache_hits=shell.hits)
                 publish(a.out,result);shell.close()
-        if raw(z)!=origin['x_sha256']:
+        if a.authenticated_angular:
+            from contact_F15_source_angular_4f20805d import target_read
+            result['targeted_angular_readback']=target_read(sh,cp,z,theta,d,p,prior_detail,raw(z)==meta['x_sha256'],guard)
+        elif raw(z)!=origin['x_sha256']:
             _,_,_,_,stats=cp.value(z,theta,d,p.penalty)
             rows=[('loaded',0,dict(fingers=stats['fingers']),z,d)]
             # Reuse the original frozen boundary/contact neighborhood searches. Only the field has changed.
@@ -447,7 +475,8 @@ def main():
     source.add_argument('--from-state',type=Path);source.add_argument('--from-artifact-id',type=int)
     p.add_argument('--from-sha');p.add_argument('--from-zip-sha')
     p.add_argument('--rules',default='u24t128,u48t128,u48t256');p.add_argument('--spectrum',action='store_true')
-    p.add_argument('--source-final-check',choices=('none','radial','both'),default='none')
+    p.add_argument('--source-final-check',choices=('none','radial','angular','both'),default='none')
+    p.add_argument('--authenticated-angular',action='store_true')
     p.add_argument('--newton-steps',type=int,default=2);p.add_argument('--minutes',type=float,default=270.)
     p.add_argument('--tile-rings',type=int,default=2);p.add_argument('--kernel-cache-mib',type=float,default=3000.)
     a=p.parse_args()
@@ -455,6 +484,8 @@ def main():
         any(v is not None and (len(v)!=64 or any(c not in '0123456789abcdef' for c in v)) for v in (a.from_sha,a.from_zip_sha)) or
         a.from_artifact_id is not None and a.from_artifact_id<=0 or min(a.minutes,a.tile_rings)<=0 or min(a.newton_steps,a.kernel_cache_mib)<0):
         p.error('Invalid continuation identity, count or budget')
+    if a.authenticated_angular and (a.rules!='g5t512' or a.source_final_check!='angular' or a.spectrum or a.from_sha):
+        p.error('The G5 angular continuation requires the exact two-parent plan and only the missing angular rule')
     if not np.isfinite([a.minutes,a.kernel_cache_mib]).all():
         p.error('Nonfinite time/cache budget')
     try:
