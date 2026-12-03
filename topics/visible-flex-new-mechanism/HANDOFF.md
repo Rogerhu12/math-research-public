@@ -8,8 +8,10 @@
 私库最近实际终端 pull 为 **2026-12-03 05:57:25 UTC / 2d315e10b2343fd98da002b67b3d0825a3f11444**；QUEUE本会话2026-12-02进行中。
 根README blobb9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。每actual pull含失败/NFF立比双README；变只读diff立从新规，记commit。NFF立即pull --rebase再推，禁止force。
 05:49已逐差读根README新增18，commit 1006f73068c9ed41dfcae933bf0b644e80345f44（原7995→b948），题README未变。constructive_global_route即改专职global，维护GAPS精确命题/缺口变化、检索他会话/他课题/主文献和题issue；不再派局部推导。root接肩/盘执行。两native实际私pull05:51:08/0d6c02d1与05:52:42/2162a277后发现私根17同条新增，均按守卫停于公pull前；已只读私commit ba08d8db8f52656d10e3e9404530e98ed3172807差异并遵从，双workflow现以公b948/私f918继续。
-最近成功native ARM47021485049 attempt4/job144023134098：私05:26:50/01b281ba；公05:26:51/a6a1f4d7、NFF后05:26:55/ef03ca16，05:26:57推a4d2c10e。主线x64备份47042050284/job144032560766实际私pull05:41:01开始、05:43:02超时124，私HEAD c701cc23da18ecc14eadf441f8c6faf1ec319fc1/私README未变；尚未公pull，不能算成功同步。art15689348382/572/ZIP1c3914eb；05:46:33已重试同job。0科学。下一成功公pull须≤06:26:55 UTC。
+最新双机native均成功：ARM47046345625/job144046942588，x6447046351074/job144046961458。ARM13次实际pull／rebase后每次检查双README，唯一冲突仅2同步字段；05:58:01推30c83bdf，x6405:57:35推4b4e3e7b。全轮次见[0557实际回执](notes/2026-12-03-0557-actual-partial-clone-pulls-and-rule-checks.md)。下一实际公pull≤06:57:59 UTC。
 [本次压缩前完整H](notes/2026-12-03-state-before-the-first-full-ruling-return.md)、[全部open](notes/2026-12-03-open-through-the-periodic-position-recovery.md)及更早archive链保留所有旧结论、失败和哈希，不重算。active log-2026-12-03.md，旧三log冻结。无附加电脑；根8允许小UTF8 API，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB。内计时已含外计时不可相加。
+
+[GAPS精确缺口和全局路线](GAPS.md)由专职global持续维护；本课题协调issue #18。
 
 ## 全部完成条件
 
@@ -35,7 +37,7 @@ summary768766/80f5212c只读job选择行；art15689913911/84053444/ZIP05cb27be�
 
 旧末5f493配旧oval已由cb618/47040810964两层112bit严格排：单站全窗下界.33557898>0；κD区间跨1不另称初厚度判定。summary58bc16f0/art15689400516。旧极根/材料微步不重。
 f161有限.32负+.60正参考D<2.38/reach≥.25，弱窗全过；f8f同原oval自然C¹二形分支在t=.064强负曲率>4.33而10/D<4.311，排该分支，不排全部C²。新9ce固定.080001真负口（.08四次+.000001关断）、Wiener完整全角、真实嵌入band；L∈(.028,4.15)、|m|<.020、|n|<.015，正.96全重置窗连同原M全过；闭旋转参考D<2.38/reach≥.25仅初态参考。未给完整非轴帽。
-47044121238/job144039538210以Fraction验证64/256整片与33个严格有理余量全过，0PDE/极/拟合；summary3461/505240b8，art15689947002/1959/ZIP7a97d21b；outer119475459含inner49687610。下一b7ded真正双级负全角+闭XYZ帽，在同p上双面三Gram、真实±II、极与入口C²全核；允许有限负转向，不只弱测试或镜轴。60913两真镜子午必要负转>.17尚待根核。
+47044121238/job144039538210以Fraction验证64/256整片与33个严格有理余量全过，0PDE/极/拟合；summary3461/505240b8，art15689947002/1959/ZIP7a97d21b；outer119475459含inner49687610。下一b7ded真正双级负全角+闭XYZ帽，在同p上双面三Gram、真实±II、极与入口C²全核；允许有限负转向，不只弱测试或镜轴。60913两真镜子午必要负转>.17已核并主线。14ae更强：9ce未改非负尾无任何C²等距浸入；平锥符号传递、辅助凸锥封口、闭凸面刚性迫镜面，凸平截面转角矛盾，不预设reach或嵌入。须真正增新负曲率区。
 旧18472正G仅节点Gauss小，实际Codazzi75403/Gram~3e11/极不闭，00bc93d1/24630e5f保留。原长双肩、旧A.1/W1.83镜类、大盘排除均有效不重算。
 
 ## D. 合法全端与其他未结任务
