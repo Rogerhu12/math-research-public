@@ -534,6 +534,125 @@
         "all_observations_pass": true,
         "transverse_force_absolute_N": 3.268371292912102e-14
       }
+    },
+    "refined_L82x64": {
+      "coefficients": 15598,
+      "basis_signature": "polar-cubic-v1/82x64/cyl-even-through-24-v1/t-sha256-9c5766f4d0f4deef9799d39587a4805578aee464852b3502c03ebe8e2966db25/polar-caps-v1",
+      "compact": {
+        "csr_sha256": "24a2a723c23d0e90d9161482854f977fb3d60d590b8f4d81b4d3e1304eed3742",
+        "csr_nbytes": 1546813444,
+        "compressed_bytes": 631833751,
+        "stored_as": "compact-J-24a2a723c23d0e90d9161482854f977fb3d60d590b8f4d81b4d3e1304eed3742.npz"
+      },
+      "rules": {
+        "G4": {
+          "initial_state_sha256": "102ec370c3b992afbf91c17840ae50cc24d998cd38f25359343730e817033ca4",
+          "initial": {
+            "U_J": 0.04375772169728981,
+            "Um_J": 0.0014401608465450762,
+            "Ub_J": 0.04231756085074462,
+            "dU_dqx_N": -8.733313982876211,
+            "dU_dqy_N": -9.092575250993983e-13,
+            "projected_gradient_dual_norm": 0.24649959755918652
+          },
+          "initial_true_reference": {
+            "dual": 0.24656105214472457,
+            "bordered_relative_residual": 1.896613445597215e-12,
+            "metric_id": "904da8b131f25e4af1b252e4ef7eb2b9af9b81416a6d188d7a4c117781c8e1f3",
+            "native_quadrature_identity": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e",
+            "h_mm": 0.6,
+            "state_sha256": "102ec370c3b992afbf91c17840ae50cc24d998cd38f25359343730e817033ca4"
+          },
+          "original_reference": {
+            "id": "904da8b131f25e4af1b252e4ef7eb2b9af9b81416a6d188d7a4c117781c8e1f3",
+            "basis_signature": "polar-cubic-v1/82x64/cyl-even-through-24-v1/t-sha256-9c5766f4d0f4deef9799d39587a4805578aee464852b3502c03ebe8e2966db25/polar-caps-v1",
+            "h_mm": 0.6,
+            "control_signature": "polar_caps/cap1024/ring1024",
+            "native_quadrature_identity": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e"
+          },
+          "chunks": []
+        }
+      },
+      "injection": {
+        "passed": true,
+        "source_local_rms": [
+          1.5586463361145277,
+          2.5637817062244506,
+          2.2111419377293555,
+          8.637170503645285,
+          3.878139186075505,
+          5.1916149497681685
+        ],
+        "error_rms": [
+          2.963004052080991e-16,
+          6.269792697039987e-15,
+          1.1652940999982398e-15,
+          4.3931549419819403e-13,
+          4.549667251248344e-14,
+          2.068586830116256e-14
+        ],
+        "scaled_error_rms": [
+          1.9010111424425616e-16,
+          2.445525171592393e-15,
+          5.270100847505485e-16,
+          5.0863357856925786e-14,
+          1.1731572883159962e-14,
+          3.984476603390297e-15
+        ],
+        "max_error": [
+          4.440892183215552e-15,
+          7.605029762442712e-14,
+          1.4099865200212931e-14,
+          6.360592376093656e-12,
+          5.506709143475562e-13,
+          3.26849906225103e-13
+        ],
+        "scaled_max_error": [
+          1.0756168326619607e-15,
+          1.186444897435219e-14,
+          2.123164344720233e-15,
+          1.4490684268720701e-13,
+          5.0267200762386105e-14,
+          1.672185117833549e-14
+        ],
+        "jet_order": [
+          "X",
+          "Xq",
+          "Xu",
+          "Xqq",
+          "Xqu",
+          "Xuu"
+        ],
+        "area_mm2": 85842.52356074266,
+        "points": 2109440,
+        "identical_global_coefficients": true,
+        "integration_sha256": "0f6881199fd61840859e1246966f6436ec121c9dbb92db4a67114d443f2f3b9e",
+        "source_state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+        "injected": {
+          "file": "Central16_exact_injection.npy",
+          "sha256": "102ec370c3b992afbf91c17840ae50cc24d998cd38f25359343730e817033ca4",
+          "coefficients": 15598
+        },
+        "energy_change_on_common_G4_J": {
+          "U_J": 3.469446951953614e-17,
+          "Um_J": -8.673617379884035e-19,
+          "Ub_J": 2.7755575615628914e-17
+        },
+        "controls": {
+          "rigid_gauge_mm": [
+            3.287250333906464e-20,
+            2.5756204550117762e-20,
+            -4.163336342344658e-17,
+            3.123403922884703e-20,
+            -6.449735712449456e-20,
+            2.3101943827997602e-20
+          ],
+          "q_xy_mm": [
+            0.0,
+            6.151511564786617e-17
+          ]
+        }
+      }
     }
   },
   "parent_run": 47002812056,
@@ -725,6 +844,6 @@
     0.9583333333333333,
     1.0
   ],
-  "stage": "central16_L64x64_both_rules_audited",
-  "elapsed_s": 3083.7424105749997
+  "stage": "refined_L82x64_G4_initial_duals",
+  "elapsed_s": 3559.0239196879998
 }
