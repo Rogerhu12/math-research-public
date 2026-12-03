@@ -1,0 +1,30 @@
+{
+  "recovery_plan_sha256": "e097803cd05f75fef0aaaf4b36934c25e0d498b17080e551390f82107f4dbea2",
+  "recovery_script_sha256": "66480268bfbd56f712a18b8cb6e8c0a2e410c24c6a9ee92841401d42369dea6a",
+  "recovery_module_sha256": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+  "physical_source_contract": "f0ad17311ad4237741e3801e82126b26698872ca97cbf831644337bd4a12f5cf",
+  "original_physical_code_unchanged": true,
+  "coordinate_map_and_JSON_scalar_types_recovered_only": true,
+  "numpy_scalars_converted_for_JSON_only": true,
+  "restoration": {
+    "producer": "47180386168/1/H060-M7-finish-six-saved-spectra-direct-coordinate-recovery/15764205383/4b5ab65bd37dc950c63b5fef80840b6fb0bd3268e5c0328106b527899f4a4e27",
+    "manifest_sha256": "f499b7534d2e6a52853e7ae38d06da82f8f83a7254887edc2f22ce08cfc33515",
+    "manifest_git_blob_sha1": "cda13a204bd40140a9e097ee67a591bbb9da39e3",
+    "archive_receipt_sha256": "f499b7534d2e6a52853e7ae38d06da82f8f83a7254887edc2f22ce08cfc33515",
+    "restored_members": 1633,
+    "copied_members": 53,
+    "hardlinked_immutable_arrays": 1580,
+    "omitted_atomic_JSON_temporary_members": {
+      "tangents/well30/G3/tmpxxt5lnkp.tmp": {
+        "bytes": 6646,
+        "sha256": "f72f157157dc18cfe8e2d5ff4f3000a3a5fd4381521bb666114097508343ac6d"
+      },
+      "tangents/well30/G5/tmpe2pxii45.tmp": {
+        "bytes": 6712,
+        "sha256": "b47dabbd716da4b7b7869157258acff33722faccffd169035b556f2eb381bb91"
+      }
+    },
+    "canonical_records_and_numerical_array_members_excluded": 0
+  },
+  "all_original_reconstruction_and_spectral_gates_retained": true
+}
