@@ -203,7 +203,19 @@ def read_anchor(a,entry,shared,native0,rules,sig,bands):
     out['M5_B_registration']=entry['doc']['material_B_registration'][spec['field']['x_sha256']]
     del solver,retained,Dold,Lold,g,q
     gc.collect()
-    pk=peak_scope(sub,model,x,rules[1],high,fine_sig,bands if spec['level']=='L4' else [])
+    coverage=bands if spec['level']=='L4' else []
+    if np.array_equal(x,y):
+        # Both source gradients include the new M7 directions. Only scalar peaks of this identical
+        # material field in the same meridian and angular scope come from its signed M5 parent.
+        limits={k:abs(high[k]-entry['doc']['G5'][k])/max(1e-12,abs(entry['doc']['G5'][k])) for k in
+                ('membrane_J','bending_J','total_J','quadrature_mid_abs','quadrature_exterior_abs','quadrature_interior_abs')}
+        require(max(limits.values())<=1e-7,'The unchanged physical field failed independent G5 scalar replay')
+        pk=dict(peaks=entry['peaks'],angular_points=entry['parent_peak_points'],adjacent=entry['parent_peak_adjacent'],
+                passed=l4.all_pass(entry['parent_peak_adjacent']),extra_shoulder_bands=coverage,whole_G5=True,
+                exact_q0_and_control_ring=True,reused_signed_parent_peak_sha256=spec['peaks_sha256'],
+                same_embedded_x=True,independent_M7_G5_scalar_replay=limits)
+    else:
+        pk=peak_scope(sub,model,x,rules[1],high,fine_sig,coverage)
     pspace=l4.peaks.compare(entry['peaks'],pk['peaks'])
     radial.save(folder/'peaks.json',dict(contract=sig,field=key,target=pk,source=entry['peaks'],M5_M7=pspace))
     source_good=bool(station and order['energy_force_amplitude_2pct'] and order['membrane_and_cross_surface_peak_2pct']

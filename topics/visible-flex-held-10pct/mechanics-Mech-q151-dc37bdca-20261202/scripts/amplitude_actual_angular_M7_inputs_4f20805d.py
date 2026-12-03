@@ -64,15 +64,18 @@ def restore_parents(a,p,tmp):
                 require(doc['complete'] and doc['adjacent_displacement_pass'] and doc['source_and_retained_gradient_pass']
                         and pk['target_angular_pass'] and pk['target_x_sha256']==record['x_sha256'],'L4 parent unresolved')
                 peaks=pk['peaks']['L4']
+                points,adjacent=pk['target_angular_points'],pk['target_angular_adjacent']
             else:
                 old,new=old3,small
                 require(doc['state_complete'] and doc['all_listed_source_and_space_physics_pass'] and
                         pk['target']['angular_pass'] and pk['target']['x_sha256']==record['x_sha256'],'L3 parent unresolved')
                 peaks=pk['target']['peaks']
+                points,adjacent=pk['target']['angular_points'],pk['target']['angular_adjacent']
             y,transfer=angular.embed(old,new,x,r['degree'])
             C,S=transfer['registered_C_S_mm']
             require(abs(S)<1e-8 and C>=-1e-8 and
                     (r['target_mm'] is None or abs(C-r['target_mm'])<1e-8),'Parent controls changed')
-            cases[r['name']]=dict(spec=r,old=old,new=new,y=y,transfer=transfer,doc=doc,peaks=peaks)
+            cases[r['name']]=dict(spec=r,old=old,new=new,y=y,transfer=transfer,doc=doc,peaks=peaks,
+                                 parent_peak_points=points,parent_peak_adjacent=adjacent)
     require(H3 is not None and len(cases)==3,'Missing an actual M5 parent or reference')
     return big,cases,H3,dict(producers=proofs,hierarchy=structure,new_six_jets=independent),lp['local_peak_read_bands']
