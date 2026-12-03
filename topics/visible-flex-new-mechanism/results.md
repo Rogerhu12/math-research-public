@@ -409,3 +409,9 @@
 
 [完整实际记录](results/R938-one-actual-finite-step-on-the-five-window-full-transfer-leaf.md)c49e经root官读并核：run47000151407第一试验完成，theta=1.13657068e−11，三SL2归一有限除差<8e−14，两真实paired容差下I3/I5均下降，真实改变量约−1.26e−8/−1.27e−6。完整材料新NPZ7d842保留；I3≈1155/I5≈104906仍未零。独立绝对相减第五量误差与变化同量级，未作有向符号证或额外高相对精度声称。新厚度仅样本，不继承旧母本。
 
+
+
+### 新G全域正定通过，真实LC仍未平坦（2026-12-03）
+
+[完整实际记录](notes/2026-12-03-positive-metrics-and-the-actual-levi-civita-residual.md)：5fde首run46997806643两Bernstein/谐波设计经exact/Arb全域核0.5I<G<2I，各自冻结后真实LC在原空间节点给全时Gauss8.47997/Codazzi23.99976/full25.19006；ring主导，两个不同g设计几乎相同。旧Γ的metricity约2.30e13，不能当新G的连接。完整实际G00bc93d1、LC24630e5f留给下一真二形校准，没有新物理曲面或材比。
+
