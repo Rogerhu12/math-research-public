@@ -5,6 +5,7 @@ from io import BytesIO
 import gzip
 import json
 import os
+import signal
 from pathlib import Path
 import shutil
 import subprocess
@@ -473,13 +474,55 @@ def run(a):
         finally:high.stream.close();mixed.stream.close()
 
 
+def receive_native_endpoints(args):
+    if args.native_endpoint_plan is None:return
+    stage=args.out/'native_endpoints'
+    stage.mkdir(parents=True,exist_ok=True)
+    receipt=dict(plan_sha256=args.native_endpoint_plan_sha256,reader_sha256=args.native_endpoint_reader_sha256,
+                 stage='starting independent original sixteen-cycle endpoint read',primary_result_unchanged=True)
+    try:
+        reader=BASE/'scripts'/'contact_actual_native_sixteen_endpoints_4f20805d.py'
+        check(digest(reader)==args.native_endpoint_reader_sha256 and digest(args.native_endpoint_plan)==args.native_endpoint_plan_sha256,
+              'Different independently signed endpoint reader or 16-case registration')
+        registered=json.loads(args.native_endpoint_plan.read_bytes())['cases']
+        dest=args.grid_dir/'held-native-archives';dest.mkdir(exist_ok=True,parents=True)
+        for c in registered:
+            leaf=str(c['r']['artifact_id'])+'.zip';src=args.grid_dir/'native-parents'/leaf
+            if src.is_file() and not (dest/leaf).exists() and digest(src)==c['r']['zip_sha256']:
+                try:os.link(src,dest/leaf)
+                except OSError:pass
+        command=[sys.executable,str(reader),'--cache',str(args.cache),'--grid-dir',str(args.grid_dir),'--out',str(stage),
+                 '--plan',str(args.native_endpoint_plan),'--plan-sha256',args.native_endpoint_plan_sha256]
+        if args.native_endpoint_resume_id:
+            command+=['--resume-artifact-id',str(args.native_endpoint_resume_id),'--resume-zip-sha256',args.native_endpoint_resume_zip]
+        child=subprocess.Popen(command,start_new_session=True)
+        try:
+            code=child.wait(timeout=1200.)
+        except subprocess.TimeoutExpired:
+            os.killpg(child.pid,signal.SIGKILL)
+            child.wait()
+            raise TimeoutError('Independent native endpoint read reached 1200 seconds')
+        receipt.update(exit_status=code,stage='completed independent reader' if code==0 else 'independent reader returned nonzero')
+    except Exception as exc:
+        receipt.update(stage='independent native endpoint read incomplete',type=type(exc).__name__,message=str(exc)[:420])
+    summary=stage/'native_endpoint_closure_summary.json'
+    if summary.is_file():receipt['partial_or_final_summary_sha256']=digest(summary)
+    save(args.out/'native_endpoint_reader_status.json',receipt)
+
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for key in ('cache','out','grid-dir','plan'):parser.add_argument('--'+key,type=Path,required=True)
     parser.add_argument('--plan-sha256',required=True);parser.add_argument('--minutes',type=float,default=270.)
     parser.add_argument('--kernel-cache-mib',type=float,default=6500.);parser.add_argument('--tile-rings',type=int,default=4)
     parser.add_argument('--resume-artifact-id',type=int);parser.add_argument('--resume-zip-sha256')
+    parser.add_argument('--native-endpoint-plan',type=Path)
+    parser.add_argument('--native-endpoint-plan-sha256');parser.add_argument('--native-endpoint-reader-sha256')
+    parser.add_argument('--native-endpoint-resume-id',type=int);parser.add_argument('--native-endpoint-resume-zip')
     a=parser.parse_args()
+    if not (bool(a.native_endpoint_plan)==bool(a.native_endpoint_plan_sha256)==bool(a.native_endpoint_reader_sha256)) or (
+            bool(a.native_endpoint_resume_id)!=bool(a.native_endpoint_resume_zip)):
+        parser.error('Incomplete independent endpoint registration or recovery')
     if bool(a.resume_artifact_id)!=bool(a.resume_zip_sha256) or min(a.minutes,a.tile_rings)<=0 or a.kernel_cache_mib<0:
         parser.error('Invalid signed partial or resource budget')
     try:return run(a)
@@ -488,6 +531,10 @@ def main():
         save(a.out/'failure_small.json',dict(type=type(exc).__name__,message=str(exc)[:450],
                 frames=[dict(file=Path(f.filename).name,line=f.lineno,function=f.name) for f in traceback.extract_tb(exc.__traceback__)[-6:]]))
         raise
+    finally:
+        try:receive_native_endpoints(a)
+        except Exception as exc:
+            print('Independent native endpoint reader did not publish its status:',type(exc).__name__,str(exc)[:200],file=sys.stderr)
 
 
 if __name__=='__main__':sys.exit(main())

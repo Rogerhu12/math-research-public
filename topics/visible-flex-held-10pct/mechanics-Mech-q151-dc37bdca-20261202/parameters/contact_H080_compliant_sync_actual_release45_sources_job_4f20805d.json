@@ -17,6 +17,12 @@
     "--kernel-cache-mib",
     "6500",
     "--tile-rings",
-    "4"
+    "4",
+    "--native-endpoint-plan",
+    "{task}/parameters/contact_actual_native_sixteen_endpoints_4f20805d.json",
+    "--native-endpoint-plan-sha256",
+    "bb6697fd2ab6aa76ef5379bf3dcb1453768f533516380e9c4df962918d79db52",
+    "--native-endpoint-reader-sha256",
+    "2553af052208a4bf78aad97ea94fce4c710d19defcdeaa0304992eb3da5832ad"
   ]
 }
