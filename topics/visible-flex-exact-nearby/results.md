@@ -77,3 +77,5 @@
 - [R377. 真实闭C²度量的全部归一化物理相位图](results/R377-a-C2-closed-metric-impedance-chart-for-all-normalized-physical-phases.md)：H¹阻抗给真实全meridian、闭平极与所有Wronskian/n的ℓ²解析满射；完整Dyson核、所有高低行和有限正窗补列已付。仍须将有限非轴对称immersion的真实非线性残差放入此图并解为零。
 
 - [R378. 有限材料曲率腰、真实开握区与整像偏心位移](results/R378-finite-material-curvature-waist-and-whole-image-center-displacement.md)：实际k=.3至1.7、β=.195给H直径>.58424；任意保水平半周对称的闭完成均有held>.15036，不会被帽部侵入抵消。精确有理Taylor界已付；D<2.92可过两比例，完整有限闭面及全reach仍待。
+
+- [R379. 真正全圈非线性混合肩及完整空间周期](results/R379-a-genuine-nonlinear-full-circle-mixed-shoulder-with-exact-period.md)：固定有限阶、任意有限负根数据附近，退化椭圆Dirichlet/flux收缩给真正肩，奇异权重1/(2τ)能量给真实反向负延拓；一真实标量修全frame/position period。两旧根迹可逼近，尚不精确保旧开grip或供应终端帽。

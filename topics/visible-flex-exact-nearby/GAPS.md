@@ -92,3 +92,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R377](results/R377-a-C2-closed-metric-impedance-chart-for-all-normalized-physical-phases.md)以H¹阻抗给真闭C²metric的全部normalized Jacobi phase解析满射，无额外slope门；未解决有限非轴对称解自身特征漂移产生的全非线性残差，不能将这一新谱图当作闭面存在。
 
 [R378](results/R378-finite-material-curvature-waist-and-whole-image-center-displacement.md)消除了新有限材料腰的整像见证风险：只需闭完成保水平π半转，即有H>.58424、held>.15036；帽不可能消去支持函数odd部。它未构造有限闭体，也未支付同解D<2.92/reach；三项必须在同一最终对象落实。
+
+[R379](results/R379-a-genuine-nonlinear-full-circle-mixed-shoulder-with-exact-period.md)以真正非线性全circle混合边值绕过任意光滑椭圆Cauchy的不适定：根C给定、外flux自由，根M返回；全period和反向负体均已证。它给旧完整根对的有限阶稠密可近似性，仍不精确保原waist/grip，不构造终端polar cap。
