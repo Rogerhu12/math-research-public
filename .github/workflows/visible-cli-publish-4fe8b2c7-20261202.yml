@@ -1,12 +1,15 @@
 name: visible-flex new mechanism native publication 4fe8b2c7
 on:
   push:
-    branches: ['astra-4fe8b2c7-*']
+    branches: ['main', 'astra-4fe8b2c7-*']
+    paths:
+      - '.github/workflows/visible-cli-publish-4fe8b2c7-20261202.yml'
   workflow_dispatch:
     inputs:
       staged_branch:
-        description: Topic continuation staging branch
-        required: true
+        description: Existing topic staging branch, or main for an actual hourly synchronization
+        required: false
+        default: main
         type: string
 permissions:
   contents: read
@@ -16,7 +19,7 @@ concurrency:
 jobs:
   publish:
     if: ${{ github.event_name == 'workflow_dispatch' || !github.event.created }}
-    runs-on: ${{ startsWith(github.ref_name, 'astra-4fe8b2c7-hourly-arm-') && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    runs-on: ${{ (github.ref_name == 'main' || startsWith(github.ref_name, 'astra-4fe8b2c7-hourly-arm-')) && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
     timeout-minutes: 20
     steps:
       - name: Publish topic continuation with actual terminal synchronization
@@ -35,7 +38,7 @@ jobs:
           def utc():return datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')
           base=Path(os.environ['RUNNER_TEMP'])/('visible-publish-'+os.environ['GITHUB_RUN_ID']);base.mkdir()
           stage=os.environ['STAGED_BRANCH']
-          if not re.fullmatch(r'astra-4fe8b2c7-[a-z0-9-]+',stage):raise ValueError('Unknown authorized staging branch')
+          if stage != 'main' and not re.fullmatch(r'astra-4fe8b2c7-[a-z0-9-]+',stage):raise ValueError('Unknown authorized staging branch')
           env=dict(os.environ)
           env.update(GIT_CONFIG_COUNT='2',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
            GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',GIT_TERMINAL_PROMPT='0')
@@ -173,4 +176,4 @@ jobs:
 
 # Native synchronization only. Timeout results still pass through the post-pull README checks.
 
-# Fresh-main hourly synchronization request 2026-12-03 00:39 UTC; no scientific rerun.
+# Main hourly synchronization request 2026-12-03 01:51 UTC; zero scientific evaluations.
