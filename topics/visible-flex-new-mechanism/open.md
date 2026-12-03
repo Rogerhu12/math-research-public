@@ -98,3 +98,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 原wide真周期Cauchy现已严格到全部t*=5882007452315891/18014398509481984，见[全肩证明](results/R938-the-original-broadened-waist-has-an-exact-periodic-development-through-the-entire-returned-negative-shoulder.md)。删去‘精确解只到.3150’作为当前缺口；全肩真实嵌入、真六jet向新外帽传播、混合reach及整球共同g仍开放。旧有限6fd6证书各有其适用对象。
+
+
+新0a81完整单位置定义的实际6方向×6幅值均未接受，原件见[全原点球回执](notes/R938-the-actual-origin-envelope-and-all-six-trials-on-the-complete-0a81-sphere.md)。连续球公式可下降到1.50806132，其余门未过；保留6方向续用，不重复此前1824维初解。全角导数必须来自同一位置；旧六迹表的曲率读数不向新图转移。优先真实全形曲率—共同度量—直径—双序法弦联合预算。
