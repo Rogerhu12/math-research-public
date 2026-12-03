@@ -27,8 +27,10 @@ def incoming(a):
     official=BASE/p['receipt_path']
     check(digest(official)==p['receipt_sha256'],'Wrong shared readback receipt')
     run=json.loads(official.read_bytes())
+    expected_driver=('20b29c237c11c0467a68edc2a95dea7ce789fd4b9e9365ebde5e7b1c01f28f95' if a.state=='outgoing_80'
+                     else '238c95acd1fee234ff50e5116e052a3209a73e93d9ffa611e0e3693d5d45abac')
     check(str(run['run_id'])==str(p['run']) and run['source_sha']==p['source_sha'] and run['case']==p['case']
-          and run['solver_step']=='success' and run['script_sha256']=='238c95acd1fee234ff50e5116e052a3209a73e93d9ffa611e0e3693d5d45abac',
+          and run['solver_step']=='success' and run['script_sha256']==expected_driver,
           'Different source-peak producer')
     root=a.grid_dir/'signed_peak_source';root.mkdir(parents=True,exist_ok=True)
     archive=root/(str(p['artifact_id'])+'.zip')
@@ -62,13 +64,35 @@ def incoming(a):
         j=ident['names'].index(a.state)
         E=ar['energy_Nmm'][j].copy();grad=ar['gradient'][j].copy()
     check(E.shape==(2,) and grad.shape==(627,) and np.isfinite(grad).all(),'Invalid stored terminal gradient')
-    return p,head,ident,E,grad
+    frame={}
+    if a.state=='outgoing_80':
+        signature=head['reference_frame_arrays']
+        check(set(signature)=={'A','W','H0'} and head['runtime_sources']['actual_files_match_signed'],'Missing signed true-peak frame')
+        with ZipFile(archive) as z:
+            for key,item in signature.items():
+                name=item['path'];signed=run['outputs'][name]
+                check(signed['sha256']==item['npz_sha256'] and signed['bytes']==z.getinfo(name).file_size,'Different frame member')
+                dest=root/(key+'.npz')
+                with z.open(name) as src,dest.open('wb') as dst:
+                    shutil.copyfileobj(src,dst)
+                check(digest(dest)==signed['sha256'],'The frame archive differs '+key)
+                with np.load(dest,allow_pickle=False) as ar:
+                    value=ar['values'].copy()
+                    check(raw(value)==item['raw_sha256'] and list(value.shape)==item['shape'],'Frame array differs '+key)
+                    if signed.get('npy_raw_payload_sha256') is not None:
+                        check(signed['npy_raw_payload_sha256']=={'values.npy':raw(value)},'Signed raw frame matrix differs')
+                    frame[key]=value
+        check(raw(frame['A'])==ident['source']['A_sha256'] and raw(frame['W'])==ident['source']['W_sha256'],
+              'The persisted allowed coordinates are from a different source read')
+    return p,head,ident,E,grad,frame
 
 
 def run(a):
     from contact_resume_4f20805d import freeze
     a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
-    psource,source,ids,En,gs=incoming(a)
+    psource,source,ids,En,gs,saved_frame=incoming(a)
+    if a.state=='outgoing_80':
+        a.observed_cycle_peak_plan=BASE/'parameters/contact_F15_h060_surface_peak80_4f20805d.json'
     original,cycle,states=parents(a)
     x,d,row=states[a.state]
     head=source['states'][a.state]
@@ -96,7 +120,7 @@ def run(a):
     def flush():
         save(a.out/'peak_source_result.json',r)
         small={k:r[k] for k in ('schema','stage','selected','input_x_sha256','source_read','new_equilibria','initial','final',
-               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback','frame_identity','loaded_implementations','frame_recovery','primary_stationarity_bound','native_basis_projection_replay','native_physical_replay','physical_source_field_replay') if k in r}
+               'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback','frame_identity','loaded_implementations','frame_recovery','primary_stationarity_bound','terminal_gradient_arrays','native_basis_projection_replay','native_physical_replay','physical_source_field_replay','original_frame_matrix_replay') if k in r}
         small['detailed_sha256']=digest(a.out/'peak_source_result.json')
         save(a.out/'peak_source_summary.json',small)
     if a.frame_recovery and a.held_read_plan is not None:
@@ -158,7 +182,33 @@ def run(a):
                       A_shape=list(A.shape),W_shape=list(W.shape))
         r['frame_identity']=equality;flush()
         check(A.shape==(6,627) and W.shape==(627,621),'Wrong physical chart dimensions')
-        migrated=not (equality['A_bytes_equal'] and equality['W_bytes_equal'])
+        on_original_columns=False
+        if saved_frame:
+            # The full source arrays exist for the 80-degree field. Keep the exact original W,
+            # verify it still spans the independently rebuilt physical constraint tangent, and
+            # measure changes of the raw stiffness on every original allowed direction.
+            oldA,oldW,oldH=(saved_frame[k] for k in ('A','W','H0'))
+            H=shell.reference_stiffness()
+            check(oldA.shape==A.shape and oldW.shape==W.shape and oldH.shape==H.shape,'Different archived coordinate dimension')
+            normalized=A/np.linalg.norm(A,axis=1)[:,None]
+            rows=np.linalg.norm(A-oldA,axis=1)/np.linalg.norm(oldA,axis=1)
+            replay=oldW.T@(H-oldH)@oldW
+            base=oldW.T@oldH@oldW
+            metric=float(np.linalg.norm(replay,2)/max(1.,np.linalg.norm(base,2)))
+            old_null=float(np.max(abs(normalized@oldW)))
+            rawH=float(np.linalg.norm(H-oldH)/np.linalg.norm(oldH))
+            r['original_frame_matrix_replay']=dict(signed_reference_sha=source['reference_frame_arrays'],current_A_sha256=raw(A),
+                     reconstructed_W_sha256=raw(W),signed_W_sha256=raw(oldW),current_H0_sha256=raw(H),
+                     A_row_relative=rows.tolist(),old_W_in_current_normalized_A_inf=old_null,
+                     raw_H0_relative=rawH,complete_621_H0_congruence_relative=metric)
+            flush()
+            check(max(rows)<2.e-10 and old_null<1.e-7 and rawH<2.e-8 and metric<2.e-4 and
+                  np.linalg.matrix_rank(oldW)==621,'The original physical frame or its full natural Koiter metric differs')
+            W=oldW;ex.W=oldW
+            equality['used_W_sha256']=raw(W)
+            equality['used_signed_original_columns']=True
+            on_original_columns=True
+        migrated=not on_original_columns and not (equality['A_bytes_equal'] and equality['W_bytes_equal'])
         check(not migrated or a.frame_recovery,'Changed native frame SHA; separate control and tangent hashes retained')
         if migrated:
             chart=reference_chart(shell,A,W,ids['source'],a.out)
@@ -177,6 +227,7 @@ def run(a):
         contract=dict(original_source=ids['source'],theta_deg=row['theta_deg'],rule='g5t512',
                       original_phase_step_deg=15,original_allowed=621,actual_A_sha256=raw(A),actual_W_sha256=raw(W),
                       physical_metric_recovery=migrated,implementation=r['implementation_sha256'])
+        evaluated_gradients={}
         def collect(z,ue,gg,data):
             cp_u,cg,gd,mo,st=cp.value(z,theta,d,p.penalty)
             C,S=shell.natural_observables+shell.observables@z
@@ -187,6 +238,7 @@ def run(a):
                         constraint_residual=float(np.max(abs(scaled@z))),**ex.pose_branch(z,False),
                         projected_S_mm=float(S),C_over_C0=float(C/shell.natural_C),
                         amplitude_ratio=float(np.hypot(C,S)/abs(shell.natural_C)),x_sha256=raw(z))
+            evaluated_gradients[info['x_sha256']]=dict(shell_gradient=gg.copy(),contact_gradient=cg.copy(),projected_total=g.copy())
             return ue+cp_u,g,info
         def evaluate(rule,z):
             guard()
@@ -267,7 +319,16 @@ def run(a):
             r['primary_stationarity_bound']=dict(type='reference_whitened_L2_upper_bound' if migrated else 'original_projected_inf',
                                                bound=stationarity_bound(final),threshold=p.gtol,passed=accepted(final))
             check(np.isfinite(z).all(),'Non-finite returned state')
-            r['final']=final;s=checkpoint(z,final)
+            r['final']=final
+            check(raw(z) in evaluated_gradients,'The returned field has no actual recorded objective gradient')
+            recent=evaluated_gradients[raw(z)]
+            check(np.isclose(max(abs(recent['projected_total'])),final['projected_inf'],rtol=1.e-8,atol=1.e-12),
+                  'The terminal full residual is not the signed field gradient')
+            r['terminal_gradient_arrays']=dict(x_sha256=raw(z),d_sha256=raw(d),W_sha256=raw(W),
+                coordinates='original Cartesian coefficients; shell and contact gradients in N mm per coefficient; projected total in the specified W',
+                files=preserve_arrays(a.out,{k:recent[k] for k in ('shell_gradient','contact_gradient','projected_total')}))
+            evaluated_gradients.clear()
+            s=checkpoint(z,final)
             dest=a.out/'completed'/Path(s['file']).name;dest.parent.mkdir(exist_ok=True)
             shutil.copyfile(a.out/s['file'],dest);check(digest(dest)==s['state_sha256'],'Endpoint SHA changed')
             r['endpoint']=str(dest.relative_to(a.out))
@@ -323,7 +384,7 @@ def main():
     p.add_argument('--frame-recovery',action='store_true')
     p.add_argument('--held-read-plan',type=Path)
     p.add_argument('--held-read-plan-sha256')
-    p.add_argument('--state',required=True,choices=('return_120','outgoing_90'))
+    p.add_argument('--state',required=True,choices=('return_120','outgoing_90','outgoing_80'))
     p.add_argument('--kernel-cache-mib',type=float,default=6500.)
     p.add_argument('--tile-rings',type=int,default=4)
     p.add_argument('--minutes',type=float,default=270.)

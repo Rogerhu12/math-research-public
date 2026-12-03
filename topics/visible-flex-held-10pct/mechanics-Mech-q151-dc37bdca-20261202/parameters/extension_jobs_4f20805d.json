@@ -1,16 +1,14 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Locate the remaining adjacent-space strain error in six actual G5 fields; validate the signed K33/G3 fold center by G5; resume only the failed return120 source correction with exact loaded-source checks and a documented physical-frame replay; read the independently identified outgoing80 surface maximum without repeating the prior two peaks.",
+  "purpose": "Correct the actual independently selected surface-peak field using its saved physical frame and source gradient. Check theta256 only on the actual F3.75 state, correcting only if nonstationary. The first H040/K25 and alpha30/K21 archive receptions are read-only companions.",
   "source_parameters": [
-    "parameters/contact_F15_nonstationary_extrema_G5_4f20805d.json",
-    "parameters/contact_h020_compliant_free_returned_archive_4f20805d.json",
-    "parameters/amplitude_K49_K57_G5_meridian_fields_4f20805d.json",
-    "parameters/fold_source_K33_G5_from_signed_G3_4f20805d.json",
-    "parameters/contact_F15_h060_surface_peak80_4f20805d.json"
+    "parameters/contact_F15_nonstationary_surface_peak80_G5_4f20805d.json",
+    "parameters/H010_F3p75_theta256_and_native_reception_job_4f20805d.json",
+    "parameters/H040_K25_A30_K21_first_reception_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-return120-strict-frame-source-recovery",
+      "name": "contact-F15-outgoing80-source-correction-from-saved-frame",
       "script": "contact_F15_physical_peak_correct_4f20805d.py",
       "args": [
         "--cache",
@@ -20,9 +18,9 @@
         "--out",
         "{out}",
         "--parent-plan",
-        "{task}/parameters/contact_F15_nonstationary_extrema_G5_4f20805d.json",
+        "{task}/parameters/contact_F15_nonstationary_surface_peak80_G5_4f20805d.json",
         "--parent-plan-sha256",
-        "08edca1f86a8b96bcced8b5052a1886e306fd096f65dd3f774b8b10462bb2c0d",
+        "6e6177b9b0d2dd936e79be714fc0e3c885ff9bf01450dbcef1c16225eea5d163",
         "--kernel-cache-mib",
         "6500",
         "--tile-rings",
@@ -30,17 +28,12 @@
         "--minutes",
         "270",
         "--state",
-        "return_120",
-        "--frame-recovery",
-        "--held-read-plan",
-        "{task}/parameters/contact_h020_compliant_free_returned_archive_4f20805d.json",
-        "--held-read-plan-sha256",
-        "16506a96c6f4d920bcadf35d160261135cea81a7d67ed83ba762be0b0bf8b32a"
+        "outgoing_80"
       ]
     },
     {
-      "name": "read-H060-K49-K57-G5-meridian-locations-three-anchors",
-      "script": "amplitude_G5_meridian_profiles_4f20805d.py",
+      "name": "H010-F3p75-K41-theta256-and-original-two-archive-reception",
+      "script": "amplitude_phase_F3p75_theta256_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -49,49 +42,13 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_K49_K57_G5_meridian_fields_4f20805d.json",
+        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
         "--plan-sha",
-        "6d781bfadb33ab56c2ef9b0b4cb1a22e860f550c324cb69265af6c3f9b969450"
-      ]
-    },
-    {
-      "name": "fold-source-a90-K33-G3-to-G5-actual-center",
-      "script": "fold_source_saved_center_step_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--request",
-        "parameters/fold_source_K33_G5_from_signed_G3_4f20805d.json",
-        "--request-sha",
-        "3b72e5ab1b8591771cc0394f18d2cd56711d787732ebdc920d67c3d6e46efc52",
-        "--minutes",
-        "250"
-      ]
-    },
-    {
-      "name": "contact-F15-outgoing80-true-surface-peak-source-read",
-      "script": "contact_F15_physical_extrema_source_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--observed-cycle-peak-plan",
-        "{task}/parameters/contact_F15_h060_surface_peak80_4f20805d.json",
-        "--rule",
-        "g5t512",
-        "--tile-rings",
-        "4",
-        "--save-every",
-        "64",
-        "--minutes",
-        "270"
+        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
+        "--reception-plan",
+        "parameters/H040_K25_A30_K21_first_reception_4f20805d.json",
+        "--reception-plan-sha",
+        "6bf33b7d014c447f7f8ef5a274bfe1cd699d78619438d77db1dd6df7de700819"
       ]
     }
   ]

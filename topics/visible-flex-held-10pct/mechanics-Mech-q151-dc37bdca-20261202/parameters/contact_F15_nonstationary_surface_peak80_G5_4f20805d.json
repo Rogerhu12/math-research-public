@@ -1,0 +1,26 @@
+{
+  "schema": "q151-source-nonstationary-physical-surface-peak-v1",
+  "run": "47067350701",
+  "case": "contact-F15-outgoing80-true-surface-peak-source-read",
+  "source_sha": "26e214359892b2eca348ad584aa619ffc2b0cdd8",
+  "receipt_path": "results/runs/47067350701/extension-1-contact-F15-outgoing80-true-surface-peak-source-read/run.json",
+  "receipt_sha256": "e64ea41c5bf02e4d57fc51cdbd156707453e2cccb783a3107015983db006deac",
+  "job_id": 144117707862,
+  "artifact_id": 15701095794,
+  "zip_bytes": 6025035,
+  "zip_sha256": "de39ebe80d669e5df6e3db3dc6121de3672a2619b9e1c26fb2ff3b2a6b9aca78",
+  "members": {
+    "partial_source_tiles.npz": "4d62f654c2fda1d54229373174c414afc2027ba8c4adc4ecf486dfe4195c0f91",
+    "physical_peaks_shared.json": "84c604673c20c38d4aafbb522898a0e317509eae383c314c006c179f708e83a0",
+    "reference_arrays/A.npz": "4b3ce63d9a6311d87df6725a05083ebd42e5f24b2a1e2491a0ebf22c338e8ef3",
+    "reference_arrays/H0.npz": "5dbd8734cbe1532b672fa6fbd99b5fa7fcb8a1d44be5822d64a9d206de231e95",
+    "reference_arrays/W.npz": "c7fec7fea0aa9e63a4db8fa1d825a50a85883f81c40691f7d0ad85376cafac64"
+  },
+  "source_fields": {
+    "outgoing_80": {
+      "x_sha256": "d7dca02e1b6330ca25a42262fe3660c0379ea957bb514d74aa01895f822e5729",
+      "source_projected_inf": 0.08894714839801098,
+      "stationary": false
+    }
+  }
+}

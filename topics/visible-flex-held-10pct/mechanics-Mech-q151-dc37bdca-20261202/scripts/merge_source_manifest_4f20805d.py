@@ -37,6 +37,8 @@ RECEIPTS = (
      ("held_physical_extrema_source_failed", "H010_phase5_K41_F7p5_returned", "batch23_actual_peak_and_phase_followups", "optional_source_efficiency_helpers_prepared")),
     ("extension_progress29_locations_and_extrema_4f20805d.json", "1e4be59f32967a8f3745d4b0503d5d1800a6ab84b1a648959f6b70aaf8fb0595",
      ("H060_K57_three_source_anchors_returned", "fold_a90_K33_G3_returned", "held_three_archives_physical_peaks_received", "hand_return120_frame_failure_recovery", "H020_compliant_free_L2_completed", "batch24_actual_locations_and_extrema",)),
+    ("extension_progress30_true_peak_and_angular_4f20805d.json", "4cd5871b4833cfd9182535914d16589a528420b78d0eb19b743175fd18efb249",
+     ("H010_K41_F3p75_returned", "fold_a90_K33_two_source_centers_returned", "H060_K49_K57_meridian_locations_returned", "hand_outgoing80_source_nonstationary", "batch25_actual_physical_followups",)),
 )
 
 

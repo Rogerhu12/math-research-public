@@ -1,0 +1,14 @@
+{
+  "stage": {
+    "name": "receive-original-H040-K25-and-A30-K21-no-solves",
+    "script": "returned_H040_K25_and_A30_K21_4f20805d.py",
+    "args": [
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/H040_K25_A30_K21_first_reception_4f20805d.json",
+      "--plan-sha",
+      "6bf33b7d014c447f7f8ef5a274bfe1cd699d78619438d77db1dd6df7de700819"
+    ]
+  }
+}
