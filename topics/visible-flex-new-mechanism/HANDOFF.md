@@ -27,7 +27,7 @@ edef28/61126/3fbc首真实全外域47004183517/job143904690793：原2e45阶30真
 原.03 quintic 5e926/46986258544严排曲率厚度；f37d/46996972455实际ecf7cba6，14点44有向Gibbs的两个固定缝同柱对排所有保位置/切面的C²插值，真∂vK跳又排当前静态完整纵移群。只此旧缝，不能排新宽肩/移动图。
 .06首46996961065/517004，κ样8.489/9.215；fixed缝半径样.263883。49fefe自由v/ψ首47000905195/36d6811：半步κ7.032/log.3718、全步κ7.909/log.2971，三个真NPZ留，仍远。cloud保护浮误差7.687e−5，近1e−6须真Frenet和误差。
 .11全flat低χ″937801首47001012597/c7a1a4a6/NPZ58896e6：κ9.929、log.9644、法半径样.10167，未过；χ″≤4.3264不代κ。
-d1c813[所有mixed短双法弦排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)：.11真d*<.00862、法对齐>.14，全nearest normal graph；一端未改的短双法弦全排，.06原两形也成立。整reach只余改区曲率/改区双方双法弦；free v/ψ须新核。纯Fraction8c9b/ccd3/bfb首run47004416413，未重采样，待返。
+d1c813[所有mixed短双法弦排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)：.11真d*<.00862、法对齐>.14，全nearest normal graph；一端未改的短双法弦全排，.06原两形也成立。整reach只余改区曲率/改区双方双法弦；free v/ψ须新核。纯Fraction8c9b首47004416413实返b9d0bc6b：.11 δ*=2351221/273600000，mixed余量740085919470043/2350206104371200000>0，三原肩全部degree1/mixed排除通过。改区全κ/改区双方弦仍待，无free继承。
 b6e92/46988275672完整44456面normal度+1证明旧native嵌入/图，旧float0更正保留；c456宽域只192过/305pending，已有transfer全证明，不重。20fab五标严det/不同screw成立；940db连续atlas双Lip，Fermi41e04/b75d完整DtN限制仍有效。
 
 ## 真负肩、整个正盘与新短入口
