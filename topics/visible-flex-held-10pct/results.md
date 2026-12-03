@@ -2,7 +2,7 @@
 
 ## 新增结论
 
-- [R293](results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md)：bf5e自己的626环、全空间双桥、90领/准确Frenet端、1152深域/59窗及四标完整齐全；整帽metric<5.21965e−12、support>1.1823951949、radius<1.277921979、标后K<3.3264。采用原未center外桥，不拼别桥最佳项；同场肩锥/整闭族仍待。
+- [R293](results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md)：bf5e自己的626环、全空间双桥、90领/准确Frenet端、1152深域/59窗及四标完整齐全；整帽metric<5.21965e−12、support>1.1823951949、radius<1.277921979、标后K≤3.3264。采用原未center外桥，不拼别桥最佳项；同场肩锥/整闭族仍待。
 
 - [R291](results/R291-original-high-mode-common-response.md)：bf82原134方向完整响应与全/半原回代齐全，选择bf5e全步；自己的626/M96→1252/M128组件精化真实返回，较小环Gram与F/内导反升并列。[直接物理六jet](notes/analytic-physical-terminal-jets.md)实际两档读回改善角二导，不冒连续端口或整族精化。
 
