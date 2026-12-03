@@ -362,6 +362,8 @@ $$
 
 - larger的[R1236完整厚小族](../../visible-flex-larger-amplitude/results/R1236-a-thick-closed-oscillator-sphere-with-a-prescribed-finite-waist-and-a-true-positive-radius-shape-changing-branch.md)已全文核（blob `a0997a0af7206a7c4c326eb694832d933169ca38`）：它确有每相位reach $>.80$、初态 $D<5.36$ 的精确闭小幅同度量族。其真实材料下界是 $4f|\sigma|$，但容许的 $\sigma$ 区间未给有效端点；若沿此弦见证证明本题10%，须实际推至 $|\sigma|\ge D/(40f)$；这不是对别的位移证明增加前提。不能仅因邻题未付20%而自行认定它已付10%。同文宏幅belt目标的实际帽/全管仍须匹配。另[R1252](../../visible-flex-larger-amplitude/results/R1252-a-true-small-isometric-branch-on-a-thick-closed-sphere-containing-the-macro-spindle-disk.md)（blob `d23044eca6ccc333da579dee20f2d000ad7b6e4b`）付另一张包含宏spindle核的厚闭精确小族，但该核在本族逐点静止，$\delta_{\rm mat}<2\epsilon$；旧比较电影的 $>.525$ 材料下界不能迁入。两篇是可复用的真小幅存在工具，均未直接消本题宏幅及固定问题义务。
 
+larger的[R1303全频有限角逆](../../visible-flex-larger-amplitude/results/R1303-finite-angle-transmission-has-a-full-all-mode-inverse-outside-a-discrete-exceptional-set.md)也已全文读（blob `9610ae9359f41f7d226cfbd17e405dcd30ffa603`）。它对一个已选小解的两张真实半面，只改变注册角；在保全部尾、返回方程及原metric-design控制的同一个graph上，得 $[-1,1]$ 内有限坏集外完整线性逆，且存在某个好角 $\theta\in[1/2,3/4]$。该角的原传输残差仍通常为 $O(\sin\theta/\epsilon_0)$，逆范数/非线性邻域未定量，允许的度量设计变量也没有删去。因此它不证明固定 $g_*$ 的shape-only逆，不证明大残差落入局部像，不给已接齐宏幅闭体；当前G不能用“存在一个好角”跳过真实匹配和几何。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -405,3 +407,5 @@ $$
 09:00–09:07 UTC 已读R295 §9–11完整新差（提交 `8facb4b770c27b31766dfeccf74b182d8b9463ec`，blob `c8ee0dc8e8896337f54a0b6644e50068fdca1478`）及R294 §13–14与顶部放置更新（提交 `a37fe1ef95066d83c0bd68a24614a6513176c855`，blob `4021e6e21df1e97b6fa32984392e7ab2dfcb5193`）。已把正式 $d_*$、其自身幅度区间及全时不变性写入§5.1，而旧 $d_0$ 仅留历史。两轴后验note新§8–9（blob `fdd585da46b5e612002d37c010dea4d0e672225d`）与精化job `144125066209` 的原JSON均已核；该云08:46:27真实pull为 `f93d340dc0cdf70caf3c66e848ffc14cb9d330fb`、双规空差。没有新原场、完整桥或完整精化层；G仍1。本机最后成功pull仍29f7476f，08:48:20启动前失败与API读头分记。
 
 09:08 UTC 已全文读new-mechanism更新HANDOFF（blob `5c430fec0e2ab83826537df602bf2c5bf3b7d5e4`）及上述C²圆判据、全域面积矩、零宽腰重插三篇；核一手Myers–Steenrod正则性原文。exact/larger的HANDOFF仍为ca30b795/04a8224f，issue18/19尚无新的外部回信。新全局工具均有明确未付前提，没有把当前固定问题拆成更多场或删除G。
+
+09:10 UTC 又全文核R1303所有九节及R295两轴note新增§10（blob `d97c64bae19fb28bcbffc14861091e18c3f473e4`）。后者的空间skew/Gram新公式仍严格使用同原packet、同姿态、同physical-$u$居中及完整删除费用，实际consumer待返；只记定义/量词，无新增局部计算或提前抵销真实桥。issue18评论 `7373260891` 已同步前述三篇全局工具的准确前提。
