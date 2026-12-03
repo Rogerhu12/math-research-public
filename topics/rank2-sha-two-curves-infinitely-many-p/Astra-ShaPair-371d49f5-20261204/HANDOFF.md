@@ -30,13 +30,13 @@ R6：CH/BDP给共同q两原全Hall点非挠、偶深度和半深度幂次间隙�
 
 R7、R8 给原对角有限惰素终止阶及同一实际 pivot 的两变量整除基线；后者必须从预算扣除，尚无剩余二阶预算闭合。完整公式和分母在 results.md 指向的原文件。
 
-R9 的固定属三纯角向对应 Γ 在7/11的整与有理AJ均非零、全部有限条件已付清；q=167/263的指定D与负角色影给相反Frobenius线非零配对。精确脚本及独立JS核过坐标、群阶；Γ非挠不等于指定原cross的compact值，尚无通常Sha结论。
+R9：固定属三纯角向Γ在7/11的整/有理AJ非零、全部finite条件已付；指定D在167/263有负角色非零配对，脚本和独立JS核过。Γ非挠不等于原cross compact值。
 
 补充文献：Sgobba已刊Artin型平均定理的尾条件不覆盖本题满tame指标；Hexagon 2611.01069所用一般Kummer域GRH不由指定Lean的Dirichlet定理给出。Ellenberg–Logan–Srinivasan 2412.02015 §2的shadow函子性已核，R9另付本对应的HS与specialization，不套大单值群假设。
 
-R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集合上，证明 v_(4/p²)(U)≥0，所有n次原t-jet的负估价≤floor(4n/p²)。因此该集合真实移动素数尾归一后为零；完整支付范数，没有逐p隐藏常数。普通Euler角列另由整数值多项式给精确移动费用，固定列数是O(n)。此结论只关于原旧代表；下一条改选代表支付 proper tame。
+R10：#52 R13同一anchor在原端点零且joint tame满处满足v_(4/p²)(U)≥0、n-jet负估价≤floor(4n/p²)，全移动尾归一为零；普通角列另付固定列数O(n)费用。proper tame由R11改代表处理。
 
-R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程，在每个良p与 D^-2 Pi_full J 相差整t级数。原某一行余有限 usual-bad ⇒ 该固定标量 tau=0、rho有限；每个充分大普通p的两次log整除迫全盘延拓时原J=0，故无条件超越。其额外 factorial 分母成本O(√n)。尚须同一个标量的严格adelic统一化半径乘积>1；CRT正复半径不够。全向量正尾不被推翻。补篇将全部小p/坏位设整、锚复系数设统一有界，得到半径积下界随L趋1；每个U_L超越但逐系数趋零，仍未越严格阈值。高层补篇证明每个普通p的真Π_pJ在所有充分深本原节点均非零，给候选D²U的真实全深插值约束，深度未对p统一。
+R11：同一有限Euler/Gaussian方程的full-tame标量U在每个良p与D^-2Pi_fullJ相差整级数。余有限usual-bad给tau=0、rho有限；两次log整除无条件证U超越，额外factorial费O(√n)。仍缺同一U的严格adelic半径积>1。补篇给下界随L趋1，但U_L逐系数趋零；高层补篇证明逐p的Π_pJ在所有充分深本原节点非零，起始深度未对p统一。
 
 R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。补篇证明四路径的v≠p中央项全部为零；同一几何U的通常非阿贝尔Selmer集投影到三个完整通常阿贝尔Selmer空间是双射，故lift-existence本身不约束原Sha。即使p处值非零，#55 R4仍只给∂rank非零，须原Selmer上界或原导数保阶比较。
 
@@ -50,6 +50,8 @@ R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 m
 
 R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。已消去固定生成元的p-local非Wieferich要求，仍缺这些实际高层B模p非零。
 
+R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±κ12−j(κ1+κ2)，j是同Q真实spin。有限–奇异式及p²残值用精确Teich权付清。可独立选择两个不同Norm的split素，使两互Frobenius为0、κ12有限值非零，故真实二阶矩非零；该布局不是R14单Q图，未给原通常上界。
+
 ## 同步、规则与环境
 
 - 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:40重连清空tmpfs后，已重建workspace浅部分克隆并实际pull，稳定链接保留；全部已登记结果与草稿保留，两库cone sparse index。
@@ -59,8 +61,8 @@ R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R17 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R18 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`29679f4df57ba7f1dd694ebad974f793deae8a00`；根与本题 README 差异均为空；检查时间 2026-12-04T05:56:04.695999+08:00。
+最近实际公库 pull/rebase：`b3b7af55dab3bbc098ea14f243e6a6b518f7ad76`；根与本题 README 差异均为空；检查时间 2026-12-04T06:04:00.492894+08:00。
 <!-- LIVE_PULL_END -->

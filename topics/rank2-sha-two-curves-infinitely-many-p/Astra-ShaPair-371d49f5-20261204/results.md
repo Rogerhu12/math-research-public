@@ -46,3 +46,6 @@ R14的[实际点与固定秩一下降](results/R14-supplement-the-actual-paired-
 
 
 - [R17](results/R17-integral-augmentation-and-arbitrarily-deep-actual-paired-points.md)：真CM Tate系数的BSS II给原weight-zero source在特征零I^r；原shifted theta与Flach互反律付清统一p整数格。对P=C_(p^a)，坏行迫实际第一点B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)，固定p下a任意高，故无需假设固定生成元局部非Wieferich。仍未证明这些高层实际点在模p下非零。
+
+
+- [R18](results/R18-two-angular-euler-zeros-and-both-actual-quadratic-moments.md)及[不同Norm的真实非零二阶矩](results/R18-supplement-a-nonzero-mixed-moment-at-two-distinct-norms.md)：同Q两angular Euler零给完整diagonal第一矩0，第二矩±κ12−j(κ1+κ2)及精确有限–奇异值，p²残值用整Teich原Robert乘积计算。不同Norm的两个split辅助可令互Frobenius皆零且cross非零，真正二阶矩于是非零。未将这个配置换成R14单Q轨道或原usual类。

@@ -66,6 +66,11 @@
 R15已推fe9686c160813bfe8c55ce91d012015fae90306f；#53评论7392923962成功，#55同步遭secondary写入限流待补。05:40服务重连清空home/tmp挂载，最新结果全已在远端、context草稿在workspace；重建两浅部分克隆，05:41/42实际pull分别9f31fc48fe1a629bf96ee5c6904f0172d81f659a和e40ce74863ffc6a6ca8df6fe3c71621f2d8ba5fc，三规则blob均未变。根全文核R13原复形及#55 R34刊本适用论证；R16选择真Hilbert p-class field分裂双素，保留两新增divisor行，cofactor r+2，reference=4倍unit；登记actual theta I³及二阶点局部对数。共轭补篇只证两CM轴与实际反演号，不虚构未计算的normalizer相位。继续真T整控制和原局部互反。
 
 
-## 2026-12-04 05:59 台北：真T的全辅助深度积分比较
+## 2026-12-04 05:56 台北：真T的全辅助深度积分比较
 
 R16已推395d10a102bcaf7f7f957fffd7255e24969a8250。05:55补#55评论仍遭secondary content-creation rate limit，R15/R16评论正文已保留，延长退避，不改凭证绕限。根逐段审R17并打开BSS II已刊Cor6.21及4.2/4.7、Flach Prop4.1/Lem4.4和a091R28(4)–(6)原文；独立核norm前三系数只给ceil(a/2)，非a。全局代理复核canonical dual在两p位严格、各非p位通常条件及真正Kummer下降；固定阵列代理复核物理smoothing无辅助度因子、两ordinary Euler均保留。登记R17：固定p可任意增辅助深度，从而付清固定生成元局部高度h_p；实际高层第一导数模p非零仍未证。私库476cc01→e40ce74三个变动HANDOFF已由全局代理核，指定route无变，未有本题完成结论。
+
+
+## 2026-12-04 06:02 台北：同一配对的两个真实angular二阶矩
+
+R17已推b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e；实际pull到29679f4df57ba7f1dd694ebad974f793deae8a00，根/题无差。根全文读R18及不同Norm补篇，打开Ohshita已刊2.3/2.4、3.1、3.9与Rubin8.9/8.10及证明，核不需well-ordered互split；独立核双binomial群环符号。将R15函数身份加强到精确Teich系数，保p² residue精度，避免从modp商读取已消失的μp子群。Hilbert 90先取全局preimage再局部化，固定真实下降；同Q spin未被伪装成可任指定Chebotarev值。不同Norm可选择真实cross非零，但没有单Q图比较。
