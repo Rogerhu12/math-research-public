@@ -50,7 +50,7 @@ jobs:
           from pathlib import Path
           cfg=Path(os.environ['CFG']);raw=cfg.read_bytes();doc=json.loads(raw);root=cfg.parent.parent
           def blob(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
-          assert blob(raw)=='4ded8549225cb1c6c0ff5d44eb1a8a6f722455d7'
+          assert blob(raw)=='2b31e4151c460a4b0dc29caf320afb98530a97dd'
           assert blob((root/doc['parent_config']).read_bytes())==doc['parent_config_blob']
           for src in doc['sources']:
               path=root/src['path'];data=path.read_bytes();assert blob(data)==src['blob'],path
