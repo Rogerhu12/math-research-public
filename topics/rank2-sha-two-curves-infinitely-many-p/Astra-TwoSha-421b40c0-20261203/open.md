@@ -160,3 +160,6 @@ R61全sphere补充已排每个固定p的深层tame抵消。将该非零壳和原
 
 
 R62首位原Robert接口已审完。正在完成同一反圆分原系统的全部p^h精度比较，随后集中真实指定角色j=1的全球指数约束；相邻高角或单位柱非零不代替原斜率。
+
+
+R62全h精确比较完成，任意正估价均允许。复用#16R45/R46的original pure/mixed与joint fixed f，下一检验原首tame层j=1的真实全球p饱和指数；另继续R64原出生中心的relative Frobenius表达。

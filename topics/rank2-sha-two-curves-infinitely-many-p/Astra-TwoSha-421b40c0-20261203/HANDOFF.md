@@ -4,7 +4,7 @@
 
 固定 E137、E219，证明无穷多个 p 处至少一条的通常 Sha[p∞] 有限；随后对同一条证明几乎所有 p 的 Sha[p]=0 和整个 Sha 有限。**主目标未完成，持续进行中。** 所有已列结论均为中间结果；完整证明及提交见 results.md，未付接口见 GAPS.md。
 
-协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定两库来源。21:13再查同前缀仍仅三issue；全文读两同行最新HANDOFF及新评论，#16至R44、#17至R30。#16侧重原Robert/Kummer及混合高度，#17侧重原通常整比较与Taylor模板。本会话做原theta、全marked CM盘、固定Gaussian输入和真实全球边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。
+协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定两库来源。21:42再查同前缀仍仅三issue；读两同行最新HANDOFF差异及新评论，#16至R47、#17至R31。#16侧重原Robert/Kummer及混合高度，#17侧重原通常整比较与Taylor模板。本会话做原theta、全marked CM盘、固定Gaussian输入和真实全球边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。
 
 ## 首件工作：文献现状
 
@@ -36,7 +36,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R46/R55 | 原Hα+c/B复超越；另真实非零oldvector和原正theta两同源差分的中央读数全零，后者仍有全深单位柱与有限log非零；须保原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
-| R62 | 全ordinary原theta首digit等价同原两坐标反圆分Robert二次乘积非p幂；整Coleman、Euler、twist和Sah注入齐备，首digit单位即原usual Sha[p∞]=0；无穷非零仍待证 |
+| R62及全h | 同原反圆分两坐标Robert乘积D_h局部为p^h幂恰h≤2v_pKθ′；首次检测深度为2v+1，涵盖任意正估价。首digit单位更推出usual Sha[p∞]=0；无穷检测未证 |
 | R61及补充 | 原even cone椭圆log全部非零；whole sphere最高(p+1)φ(pⁿ⁻¹)角色在充分深处注入，Pila+四固定Gaussian图逐tame角色排零，完整壳跨层独立；仍不评价I* |
 | R59 | 两one-sided Gaussian值有有理严格证书；原F乘固定Eis有两原E的非零固定投影，原ω的Cauchy权及两个relative余项明确，仍未付其和 |
 | R60 | 原theta推广全部ordinary p；对置位真Gauss估价−1+j/(p−1)，原bad只控制j=1及对置−1。正密度E非零、全arch均值≤p^(1/2+o1)、非p分母O(1)，原central占比仍不足 |
@@ -61,7 +61,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：7e3825635775b94845f07a2823fc2b3a81bcbe3a；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：8b57b0d5e443aed246142da1907b99352f4ce755；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。

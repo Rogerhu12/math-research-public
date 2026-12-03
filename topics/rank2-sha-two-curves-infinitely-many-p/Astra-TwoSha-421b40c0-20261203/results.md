@@ -339,3 +339,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R62：原ordinary theta首digit与原二坐标Robert二次Kummer乘积](results/R62-the-first-ordinary-theta-digit-and-a-local-quadratic-robert-kummer-product.md)。已证明。准确对齐AH/de Shalit/BDP的原Katz measure、period、Euler和Γ^- inversion，得到3 iota Col(loc Z_d^R)=F_d=U Kθ²，U为明确整单位。首层权v^-1 binom(q(u)−q(v)+2,2)的真实乘积局部非p幂恰当v_p(E_p,1)=1，且推出整个通常Sha[p∞]=0。残余ord Kθ≥ceil((1+s_d)/2)，s_d=dimSha[p]。此为原反圆分乘积；与#16单一formal轴有别，无穷非零未证。
+
+
+- [R62全精度：原反圆分Robert乘积与原signed斜率的精确深度](results/R62-all-precisions-of-the-original-anticyclotomic-robert-product.md)。已证明。对于m=h+1和N=p^h，原CRT乘积权为full v^-1 binom(ell_p(u)−ell_p(v)+2,2)。其局部p^h幂性恰当h≤2v_p(Kθ′(0))，首次检测必为奇深度2v+1；某深度非幂恰当原Kθ′非零。证明使用唯一基类B^ac=(loc Z/Y²)|0、精确3Col B=U(0)Kθ′²、有限差分norm恒等与全h Sah注入。不把#16pureν当同一基类；无穷检测未证。

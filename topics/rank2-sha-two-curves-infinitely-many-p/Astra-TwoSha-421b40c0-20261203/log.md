@@ -331,3 +331,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:39 台北：R62真实ordinary首digit
 
 根全文核f70e575ed6817f6b9ff1fb5660c1d693455248e9。逐项回读AH刊本Rmk2.1.2/2.1.3、Th2.2.1、Prop2.3.1及2.3.4最后整性句、Lemma2.3.3的有限层比较；已核BDP Th3.1的deShalit勘误和Prop3.5 selfdual Euler、Igusa(2-17)。读#16R28原CRT/tame sign归一并核two-variable cochain残余幂、group-ring二次权、Sah注入和usual parity。R61full native9e0f43199214660941fca500df80fc15079f8fd5，pull48779bd5d6fb9aec74ba153d8044dc394103d1ef，首次成功，两规则未变。
+
+
+## 2026-12-03 21:42 台北：R62全精度原反圆分乘积
+
+根全文审9df5d4579b4dc87c0ccd7052e7bdef239feeb047：核整Coleman及faithfully-flat除Y²、W_h二阶差分跨endpoint周期性、restriction-after-corestriction的全v^-1与原CRT/tame signs、H²和Sah全h注入，保留单位U(0)/3与精确2v。回读#16R44原文raw local格、全h乘积及canonical lift公式；21:42读#16H至R47/#17至R31差异和两issue新评论，前缀仍仅14/16/17。R62 native8b57b0d5e443aed246142da1907b99352f4ce755，pull7e3825635775b94845f07a2823fc2b3a81bcbe3a，#16评论7380222126，两规则未变。
