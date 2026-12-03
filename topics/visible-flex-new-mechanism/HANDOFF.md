@@ -6,15 +6,15 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 19:16:52 UTC / ab4b1484cf4e11b5f65085d162ddaeeb62396439**。
 私库最近实际终端 pull 为 **2026-12-03 19:16:51 UTC / b7dacaec1542c0b5ae261150d7fdf55608fe9ccc**；QUEUE本会话/2026-12-02进行中。
-第十三次native47090535734/job144506474816成功；公先pull18:45:02，再私/公18:45:14，pushc523cfaeef9b27e0ab1b690b2e1d54105cc25885；art15759873586/774/46dc6fd5。三README根独查未变/QUEUE正确；下一真实pull≤19:45:14 UTC，rerun144506474816。前两同步句格式保持。
+第十四次native47090535734/job144527753683成功：公先19:16:43，私19:16:51，公末19:16:52；push e52cb37ef0299b17aec6fe5cb48d4b618b2882e4。art15764031389/750/510c29ec。三README根独查未变，QUEUE正确；下一真实pull≤20:16:51 UTC，rerun144527753683。两同步句保持。
 根blob b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714；已读根18/1006f730、私17/ba08d8db差异。每次pull含失败/NFF查README，变化只读差异；NFF即pull --rebase再推直到成功，不force；API不算pull。
-无附加电脑，根8授权小UTF8 API写；全部科学仅公开Actions。旧store失效已按原身份恢复，0重科学。H<10KB/open<30KB/md<100KB/topic<200MB；数组只artifact，git留源/参数/run/hash；内成本已含外；数学用美元。已付结论与科学不重复。
+无附加电脑，根8授权小UTF8 API写；全部科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只artifact，git留源/参数/run/hash；内成本已含外；数学用美元。已付结论与科学不重复。
 
 ## 完成门和完整旧记录
 
 同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D；一个固定g全M×时间相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干完整mesh各<5MB，严格差距如实。全部过后接.5D/最大比例。当前全部候选仍未同时完成。
 [本轮前全文状态](notes/2026-12-03-state-before-the-first-full-spindle-receivers-and-free-cap-projection.md)保全并串接所有原HANDOFF、#13–18、49/43/7c8及README身份。active log-2026-12-03-2.md。GAPS v29原稿36121548，已根核；R9032全相<.171259，R9036的新10%族不能当30%，R9037无定量Θ不可借角。
-root独审/官返/main/小时pull；global整体职责与单扫片球，cap真空间宽桥，exact真非圆帽/正图/全T；所有路线继续，不以小子题替代整体完成。
+root独审/官返/main/小时pull；global整体职责与单扫片球，cap真空间宽桥，exact真非圆帽/正图/全T；
 
 ## 单真扫片球：第19已付，长度改进仍须厚度和全g
 
