@@ -152,7 +152,7 @@ jobs:
                   reproduction=s.get('parent_map_reproduction'),summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),
                   steps=[dict(index=q['index'],before=q['before'],accepted=q.get('accepted'),after=q.get('after'),stop=q.get('stop'),
                       plan=q.get('plan'),fraction=q.get('fraction'),actual_gain=q.get('actual_common_gain'),cone_gain=q.get('cone_common_gain'),
-                      proposals=q.get('proposals'),exchange=[(v['index'],v['requested_reward'],v['attained_reward_lower_on_work'],
+                      proposals=q.get('proposals'),exchange=[(v['index'],v['requested_reward'],v['exchange_reward_score'],
                           v['largest_secular_upper_minus_ray'],v['minimum_curvature_whitening'],v.get('lp',{}).get('status'))
                           for v in q.get('exchange',[])],
                       trials=[(t['plan'],t['fraction'],t.get('cone_common_gain'),t.get('actual_common_gain'),t.get('error'))
