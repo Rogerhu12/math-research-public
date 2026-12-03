@@ -68,3 +68,6 @@ R20给非零angular BF首导；R21现已付清真Gaussian水平系统、整除cy
 
 
 R24 已给两种准确而不同的读数：固定外测 r 上，以 central z0 配对两原轨道并除参考，恰为 J137^#⊗J219^#；R19 的 ramified zW 则可检测任意两个原 usual Selmer 线性泛函。z0 与 zW 的 Frobenius 值可独立变化，不能直接认同这两个读数。后者定义的真实扩张在所选辅助处有非零局部连接映射，连原 finite 条件的满射都不成立；缺少全局补偿时不能诉诸 Cassels–Tate 的可除根基。当前仍须有保原标记的几何比较或独立通常上界。
+
+
+R25已排除把原两toric测试直接送入任意对角Rankin读数：3处Whittaker乘积逐点零，包括χ3 Eisenstein。四条真实度3邻修正若保所有原标记，其新角色的全ratio轨被2处相反号消去；换dyadic号则源为E411而非E137。继续的对象须避开这一具体对角模型并支付原usual约束，当前核Shimizu–seesaw四原角色。

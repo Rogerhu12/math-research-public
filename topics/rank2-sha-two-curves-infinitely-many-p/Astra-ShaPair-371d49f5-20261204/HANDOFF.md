@@ -45,11 +45,13 @@
 - R23：共同800 quartic-five真输入保angular T、把强R16的额外Artin变成单位；primitive有界分式与函数方程付清dyadic零，故强族真BF首项非零。分别保原toric轨与J，未给乘积比较。
 - R24：固定惰r的central angular配对除reference恰读J137^#⊗J219^#；另用真ramified首项读全部原residual usual Selmer张量。两读数不可直接等同；后者扩张在辅助处不满射原finite条件，不能用Cassels–Tate可除根基。
 
-当前工作：原两toric向量在3处所有对角Rankin读数的局部零；真实相对位移/第四标记是否仍受原usual共坏约束。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
+- R25：两原toric向量的3处det奇偶支持不交，所有对角Rankin读数含χ3扭均零；相对度3修正被原dyadic号消去，改该号即变E411/E2055。
+
+当前工作：Shimizu–seesaw保两原toric测试的四角色构造；有真正原usual上界的固定Castella辅助三元组；(2,2,0)三重迹的全族dyadic零。R23的primitive有界性已由KLZ第一算术点分式理想与Dasgupta完整因式分解补齐。不得把新角向类或改变局部条件的群作为完成标准。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。07:07私库pull长时无输出，07:16重试100秒超时；未记成功，持续退避同步。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。07:07起私库pull反复超时，浅fetch后旧边界缺对象；未记成功。07:27清出本会中断fetch的144MB临时包，正在以新浅部分clone恢复；公库持续正常推送。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `7a116bb67240e9511e628032e60386ba9dfbd58f`（2026-12-04T06:30:56.947486+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
@@ -59,5 +61,5 @@
 本目录 results.md 定位已登记各编号的完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`ae9bfa0f941edb5224e2dfc484bfd6975532e598`；根与本题 README 差异均为空；检查时间 2026-12-04T07:26:49.387356+08:00。
+最近实际公库 pull/rebase：`02cf817fdc36acd2f2a5c577bcfa537bc5166586`；根与本题 README 差异均为空；检查时间 2026-12-04T07:32:00.803558+08:00。
 <!-- LIVE_PULL_END -->

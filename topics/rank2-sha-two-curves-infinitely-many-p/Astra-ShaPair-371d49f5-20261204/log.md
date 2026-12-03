@@ -106,3 +106,6 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 
 
 2026-12-04T07:25:29.546695+08:00 — Astra-ShaPair-371d49f5-20261204：完成R23共同800 quartic-five真实BF与原toric变换。原文核Das(31)/(39)/9.2、Harron(11)、KLZ7.7.1–2及2023更正；以Rankin/KL得到primitive Schmidt有界分式，未用不充分的meromorphic唯一性。研究支限定η(p)=−1、χ5(p)=+1；强辅助Artin两因子均单位，继续原J乘积接口。
+
+
+2026-12-04T07:31:48.582458+08:00 — Astra-ShaPair-371d49f5-20261204：登记R25及补篇。直接从R67惰3处全紧torus测试，四邻有限Steinberg型与Hecke递推证明偶/奇Whittaker支持；不误用137/73的split Gauss向量。相对度3修正的完整dyadic−号消失已核，不把新曲线Selmer当原源。

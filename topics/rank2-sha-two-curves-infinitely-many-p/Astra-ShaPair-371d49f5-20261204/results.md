@@ -69,3 +69,6 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 - [R23](results/R23-quartic-five-beilinson-flach-on-the-strong-actual-ratio-family.md)及[原toric轨道补篇](results/R23-supplement-the-quartic-five-pair-preserves-both-original-toric-orbits.md)：取共同导子800的quartic-five pair，angular T保持不变而额外Artin变ηχ5；在强R16辅助族为单位，从而R21/R22真整系统和非零ratio首项可用。primitive Schmidt非零由有界Rankin/KL分式、CM角色插值和primitive函数方程证明，明确支付dyadic删因子；分别保原两toric轨与J，不声称其乘积是Rankin读数。
 
 - [R24](results/R24-the-actual-supersingular-pairing-reads-both-original-coordinates.md)及[通常 Selmer 奇异读数补篇](results/R24-supplement-singular-readings-test-the-two-original-usual-selmer-spaces.md)：同一固定惰检测素数上的真 central angular 类给两条原参考坐标的乘积，参考配对可逆；另以 R19 真奇异首项和独立 Frobenius 指定读出全部原 residual Selmer 张量的对偶。后者的扩张在实际辅助处不满射到原 finite 局部条件，因此不能套用通常 Cassels–Tate 可除根基论证；尚无原 usual 上界。
+
+
+- [R25](results/R25-the-original-toric-whittaker-vectors-have-disjoint-support-at-three.md)及[dyadic修正补篇](results/R25-supplement-the-original-dyadic-mark-kills-the-relative-three-neighbor-correction.md)：两原共同800 toric测试在3处的Whittaker支持分别为det赋值偶/奇，故所有对角Rankin积分逐点为零，含χ3 Eisenstein。真相对度3修正虽可使局部积分非零，其完整原p-Hall轨又被2处相反号消去；改2处则换为E411/E2055，未保原usual入口。
