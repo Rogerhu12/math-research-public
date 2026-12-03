@@ -39,7 +39,7 @@ class WaistSpace(prev.Space):
     def speed(self,u):
         angles=np.asarray(u).reshape(-1);key=angles.tobytes()
         if key in self.speed_cache:return self.speed_cache[key]
-        E=donor.AngularSpline(self.state['r_nodes'],self.state['green_regular_nodes'],angles,'eta',self.T)
+        E=donor.AngularSpline(self.state['r_nodes'],self.state['green_regular_nodes'],angles,'eta',self.mat.total)
         rr=donor.root(donor.circle_constants(angles,self.waist)[0])
         mu=donor.angular_mask(angles,self.opt['hard_half_angle'],self.opt['outer_half_angle'])
         one=donor.J(np.ones((1,len(angles))))
@@ -297,7 +297,7 @@ def main():
         D=donor.base.Donors(args,dc);mat=donor.g.Complete(D,state['controls'],dc);waist=donor.OriginalWaist(96)
         with np.load(args.old_frozen,allow_pickle=False) as a:
             z=a['controls'];clock0=a['inherited_clock'];T=float(a['full_meridian'])
-            if T!=mat.total or float(a['pole_reference_factor'])!=cfg['metric_pole_scale_squared']:
+            if abs(T-mat.total)>1.e-13 or float(a['pole_reference_factor'])!=cfg['metric_pole_scale_squared']:
                 raise ValueError('Original meridian or polar factor differs')
         with np.load(args.coarse,allow_pickle=False) as a:clock=a['controls']
         with np.load(args.failed,allow_pickle=False) as a:failed=a['controls']
