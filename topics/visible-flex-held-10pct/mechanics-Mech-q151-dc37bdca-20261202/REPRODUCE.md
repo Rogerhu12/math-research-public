@@ -734,3 +734,21 @@ node scripts/contact_fixed_free_sync_completed_4f20805d.cjs . /tmp/q151-fixed-en
 ```
 
 所有六CSV和主JSON须逐字匹配提交版；脚本可在标准Node或纯JS运行器调用其两段纯函数，先前云端V8实执行已一致。root另独立从小CSV核145+145和8+10、41/145两组门、8个谱未决、三项峰值和弧度圈功，与主JSON一致。文件不替代新NPZ核验、位移空间/角步收敛，也不触发新物理作业。详见[完整范围与原值](notes/CONTACT_FIXED_ENDS_COMPLETED_4f20805d.md)。
+
+### 11.25 第十五批：接触算子核验与源分片折点（4f20805d）
+
+活动请求与 `parameters/extension_jobs_4f20805d_fifteenth.json` 同字节，只有两个作业。原第十二至十四批、各厚度循环和30/45/60°原生折点保持各自运行身份，本批不重新请求它们。
+
+1. `contact-sync-binary-and-compact-F5-no-solve` 顺序重读两个原同步ZIP和核对紧凑接触算子；总计零次平衡求解。入口冻结原计划和所有新脚本，分别记录子阶段真实退出码、实测时长和通过回执。紧凑核验强核旧F5父场与稠密参考，包含完整接触节点、全部新增列、两组实际/试探形及姿态变化。软件等价性不替代物理收敛。详见[接触算子说明](notes/CONTACT_COMPACT_BACKEND_4f20805d.md)。
+2. `fold-source-a90-K25-G3-center` 只取原run46931697963/artifact15667028418的order1260中心，核原64×128材料环、C0和h_seed=0.024的冻结白化，再作新G3源跨度的固定幅截面纠正及(r,k)=0解。h、h³分别作用于膜、弯，完整物理切线保留。G5、K33/K49、双侧实际极值与其他角尚未激活；源细积分和更高空间须续自真实返回场，不能把原生h_c当作已收敛值。
+
+本地或同源CI可按下列两条入口运行；云端由冻结请求给出同一argv：
+
+```bash
+python scripts/contact_verify_sync_compact_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/contact-verification"
+python scripts/fold_source_center_4f20805d.py --cache "$Q151_CACHE" --grid-dir "$Q151_GRID" --out "$Q151_OUT/fold-source" --K 25 --order 3 --angle 90 --mode fold --fetch-original --minutes 255
+```
+
+折点入口对原生保存场只读回放，不重求原折点。先核固定截面正定性与驻点，再核有限截面余力对径向反力的影响、两种Schur式、两步导数和带量纲缩放的局部Jacobian；未分辨就保存原始值，不冠以非退化折点。不可变状态NPZ及每32块积分检查点只留Actions工件，Git保留哈希和小回执；同一目标恢复不改已存x的单个ULP。正常超时可接续，硬中断的阶段索引可重建bank。完整命令和恢复合同见[源折点说明](notes/AMPLITUDE_SOURCE_FOLD_ENTRY_4f20805d.md)。
+
+本次提交前已完成两名执行者的静态复核与逐文件SHA核对；Python完整运行和真实源折点尚未执行，首次CI回件才据实记录，不能写成提前通过。源码检查点为77ebddcd（折点）、bd16ae45（紧凑算子）、2894a98e（同步数组读回）及45107a5a（顺序入口）。
