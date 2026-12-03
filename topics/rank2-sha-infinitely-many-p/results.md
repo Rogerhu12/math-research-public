@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1116（已证明）**：[原完整算术角色在几乎每条未取Hall迹的scalar-line上首局部值非零](results/R1116-the-full-arithmetic-character-has-a-nonzero-first-local-value-on-almost-every-original-scalar-line.md)。固定weight-one微分H的真实Tate cusp为12·56·χ(−ab)·136·B₁(1/4)≠0，所有原dyadic/137标记均保；其modp零点O(1)。原全标supersingular谱给1−O(1/p)条实际ℓ-lines的balanced乘积U₁/U₂非零，ℓ可取poly(p)。每个odd-order Hall coset的同一一阶值却在特征0精确为零，因原中心root sign−1；没有把未取迹的fullψ非零与R1112取迹后的多角色非零合并。
+
 - **R1115（已证明）**：[全部原普通分支在每个wild余类上的测度独立](results/R1115-all-wild-residue-measures-of-the-original-ordinary-branches-are-independent.md)。Howe的真实圆作用保每个单位球投影为整Katz函数，固定cusp系数及CM满Cartan/Chebotarev给每球modp非恒。Hida分离全部实际旋转，得e=p^t层全部e(p−1)/4条restricted measures在Fpbar上线性独立，且在每个更小球仍独立；点乘连续权精确保最小估值。各原H_a的Cartier层维e，故modp超越；所有divided derivative系列均μ=0。指定H′_0(0)仍可因总质量抵消而零。
 
 - **R1114（已证明）**：[每个原普通Mellin准许分支均有Iwasawa μ=0](results/R1114-every-original-ordinary-mellin-branch-has-iwasawa-mu-zero.md)。真实f=D_qJ是代数Igusa芽，固定首项使其在所有大p非恒。Hida Th3.20分离μ_(p−1)/μ₄的实际旋转，原Hecke环带递推把某分支全p整除传播成该非零芽的全p整除，矛盾。故每个4|a原H_a都有单位系数；φ(p^h)>λ_(p,a)时v(H_a(ξ−1))=λ_(p,a)/φ(p^h)。未给变p的λ上界或指定中心导数非零。

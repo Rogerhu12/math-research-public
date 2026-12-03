@@ -135,3 +135,7 @@ Hida独立性已适用于原固定代数Igusa芽，得每个准许原H_a有单�
 ### R1115：全小球独立不等于中心总质量非零
 
 Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际所有wild restrictions的联合独立，Cartier层维无界。原H′_0(T)确有单位系数，甚至每小球pointwise测度仍非零；H′_0(0)却是对全Zp的积分，局部非零不能排除该唯一积分抵消。下步只追原中心或固定全局容量的真实正增益。
+
+### R1116：完整角色与Hall迹必须作用在同一原类
+
+未Hall的实际scalar-line上，完整算术权的首local unit quotient在1−O(1/p)比例非零；原dyadic/137 cusp常数已支付。每个odd-order projective quotient的同一首导数却因精确root-number在特征0消失。R1112的Hall非幂因此只能从更深局部坐标或其它完整角色体现；这两条不同的存在结论不能合并为指定ω的terminal导非零。
