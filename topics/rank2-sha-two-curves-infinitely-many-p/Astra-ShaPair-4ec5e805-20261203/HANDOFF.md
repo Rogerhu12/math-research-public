@@ -52,6 +52,8 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 - R25：原整 X/Y/Z 分布及 κ 传输已付；首原函数无歧义地满足 ι(H1)=−K，非零相反标记迹尚非O处原读数。
 - R26：完整原 W 收缩中的所有移动 Artin–Hasse 数精确消去，内部 h+g=v 与唯一边界给固定有理权算子闭式；原六读数跨 p 非零仍缺。
 
+- R27：原残余局部模的两个 augmentation 坐标由 f0 和三 Taylor 数精确给出；两显式 norm-fixed 单位成为基，两原源逐个满足三数关系。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -61,11 +63,11 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 私库最近真实 pull：01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空；公库最近真实 pull / README 读点：bf8ac17a3cc256919e0d0aaa208bb355c726635f。公根 blob b9484a599d60e395cafa7258690df32bca330fc2，题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根 f91824ac60d4bc6180e9920d249caacfde83f714。
 
-2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 98c54e7f6148ef2883568929d19555fdb1c25aaf，根及题面 blob 均未变。API同步不冒充真实git pull；环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
+2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 2cc228ae9ca3e1187bbd9c6c9bb487d7a8d6dda4，根及题面 blob 均未变。API同步不冒充真实git pull；环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
 
 当前三入口：原低jet到固定非零量的准确互反、cofinite全深度失败的全球矛盾、真实whole Fitting数量上界。私库R2032的aug Fitt2有限见证及母题R1067 §99/102/103的原global一次类/PT比较可复用，尚无无限见证。
 
-本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。正在推原逐源augmentation读数的精确关系和完整低行消元，未审草稿不作已证输入。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
+本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。R27逐源augmentation两行及三数关系已证；继续核精确整有限线和原完整低行消元。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
 
 全局另一侧：R20/R24在χ_I=+1、χ_D=−1支给原BF整基，R22在j=1的真实不同tame支给非零Hom类和四mixed高度Qbar独立；未给任意Qp系数Selmer核或高度det非零。R17全分裂支β非零与该支不能拼接。真正相对K₂和交叉系统圆分分解正在核算，必须保全部边界及Tate权。
 

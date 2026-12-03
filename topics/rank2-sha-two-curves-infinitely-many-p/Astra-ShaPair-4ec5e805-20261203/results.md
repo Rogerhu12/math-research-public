@@ -51,3 +51,5 @@
 - **R25（已证明）**：[原整分布算子与准确 Frobenius 原函数](results/R25-integral-distributions-and-the-original-frobenius-primitive.md)。真正 Θ^p=𝒟 与整 Artin–Hasse 三因子在归约前消分母；原 κ 将第二除幂算子降一级。首原函数满足 ι(H_{d,1})=−K_d，极阶和固定 trace 消去全部歧义，并准确读 [w^(p³)]K。非零 opposite-divisor 迹仍不能替代O处的原完整法向值。
 
 - **R26（已证明）**：[全部原法向值的闭式分布公式](results/R26-closed-operator-formula-for-all-original-normal-coefficients.md)。对完整 W 收缩证明 Artin–Hasse p-section 的反向乘积为1至所需精度，所有移动 e_m 精确消去；内部只留 h+g=v，唯一边界单独保留。得到项数统一有界、权完全固定的两原 X/Y/Z 读数式，仍欠跨 p 非零。
+
+- **R27（已证明）**：[原局部模的两个准确 augmentation 坐标](results/R27-two-exact-augmentation-coordinates-for-the-original-local-module.md)。原 principal LT 作用在三个 Taylor 数上的变化精算并抵消，给整个自由秩二模的两行及显式基；两原曲线各自有 f_((p+1)q−2)=f_(q+p−2)+f_(2q−2)^p。未给高阶原数跨p非零。
