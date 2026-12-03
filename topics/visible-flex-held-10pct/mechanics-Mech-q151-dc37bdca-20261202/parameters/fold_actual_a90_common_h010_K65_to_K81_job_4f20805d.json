@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "escape-a90-original64-actual-h010-K65-to-K81",
+      "script": "fold_actual_common_wall_K65_to_K81_4f20805d.py",
+      "args": [
+        "--request",
+        "parameters/fold_actual_a90_common_h010_K65_to_K81_4f20805d.json",
+        "--request-sha",
+        "73a4ca0b20289bb2597cfff75dbf4432aec77402d52df7239aa03c5e1a63f5be",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "274"
+      ]
+    }
+  ]
+}
