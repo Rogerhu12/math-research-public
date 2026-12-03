@@ -21,3 +21,5 @@
 - 2026-12-03 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜保存完整笔记 notes/fixed-adelic-locally-split-class-module.md；只处理所述已证接口或路线限制，无穷研究素数结论仍未证明。
 
 - 2026-12-03 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜保存完整笔记 notes/fixed-locally-split-mordell-weil-intersection.md；只处理所述已证接口或路线限制，无穷研究素数结论仍未证明。
+
+- 2026-12-03 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜发表R7：从公开#17 R6的真正固定Robert单位，以完整有限Fourier/热核恒等式构造固定对偶函数；付清单包精确估价与一致Weil高。继续控制原对数矩的跨标签相消；本结论不含无穷研究素数非消失。
