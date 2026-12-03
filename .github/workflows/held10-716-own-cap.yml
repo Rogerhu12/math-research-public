@@ -1,0 +1,212 @@
+name: Pay the new 716 common cap on its own complete continuous field
+on:
+  push:
+    paths:
+      - .github/workflows/held10-716-own-cap.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-716-own-cap
+  cancel-in-progress: false
+jobs:
+  own-complete-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-lobatto48-r64-full/
+      - name: Pull and preserve the actual source and rule identities
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-716-cap"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-716-cap/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-716-cap/source.txt"
+          sha256sum "$SRC/common_bound_cap_domain.cjs" "$SRC/common_bound_cap_interfaces.cjs" "$SRC/common_bound_cap_centered_interfaces.cjs" "$SRC/certify_bound_cap_annular_geometry.cjs" "$SRC/common_bound_signed_transport.cjs" "$SRC/replay_common_candidate_collar.cjs" >> "$RUNNER_TEMP/held10-716-cap/source.txt"
+          mkdir -p "$RUNNER_TEMP/held10-716-src"
+          cp -a "$SRC/." "$RUNNER_TEMP/held10-716-src/"
+          echo "HELD10_SRC=$RUNNER_TEMP/held10-716-src" >> "$GITHUB_ENV"
+          cat > "$RUNNER_TEMP/held10-716-run-with-rules.sh" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          "$@" &
+          HELD10_CHILD=$!
+          trap 'kill "$HELD10_CHILD" 2>/dev/null || true' EXIT
+          HELD10_NEXT=$((SECONDS+1800))
+          while kill -0 "$HELD10_CHILD" 2>/dev/null; do
+            if (( SECONDS >= HELD10_NEXT )); then
+              HELD10_BEFORE=$(git rev-parse HEAD)
+              git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+              git diff "$HELD10_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md >> "$RUNNER_TEMP/held10-716-cap/readme-diff.txt"
+              test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+              test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+              git rev-parse HEAD >> "$RUNNER_TEMP/held10-716-cap/readme-pull-heads.txt"
+              HELD10_NEXT=$((SECONDS+1800))
+            fi
+            sleep 45
+          done
+          wait "$HELD10_CHILD"
+          trap - EXIT
+          SH
+          chmod +x "$RUNNER_TEMP/held10-716-run-with-rules.sh"
+      - name: Select the already returned full common candidate
+        id: artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run_id = 47037149669;
+            const artifacts = await github.paginate(github.rest.actions.listWorkflowRunArtifacts, {...context.repo, run_id, per_page: 100});
+            const a = artifacts.find(x => x.id === 15686427503 && !x.expired);
+            if (!a || a.digest !== "sha256:4ab9e8ebbfdb48fdc6b08b2f8b78164f79a4a00207bc161bfc689679725971df") throw new Error("Changed original full/half common return artifact");
+            core.setOutput("name", a.name);
+            core.info(JSON.stringify({id:a.id,name:a.name,digest:a.digest,run_id}));
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47037149669
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/held10-716-original
+      - name: Restore only this candidate's saved arrays with their original byte identities
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, json, hashlib, gzip, shutil
+          from pathlib import Path
+          base=Path(os.environ["RUNNER_TEMP"])
+          source=base/"held10-716-original"
+          manifest=json.loads((source/"compressed-files.json").read_text())
+          for name,item in manifest.items():
+              if not name.startswith("full/cap/"):
+                  continue
+              p=source/name
+              zipped=p.with_name(p.name+".gz").read_bytes()
+              assert hashlib.sha256(zipped).hexdigest()==item["gzip_sha256"]
+              data=gzip.decompress(zipped)
+              assert len(data)==item["bytes"] and hashlib.sha256(data).hexdigest()==item["sha256"]
+              p.write_bytes(data)
+          out=base/"held10-716-cap"
+          shutil.copytree(source/"full/cap",out/"annulus")
+          for p in (out/"annulus").glob("*.json.gz"):
+              if p.with_suffix("").exists():
+                  p.unlink()
+          shutil.copytree(source/"full/parameters",out/"parameters")
+          sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          assert sha(out/"annulus/quintic.json")=="3977a0f7e8b4157369b5817fe79ea6c432c0f36578f6f126422f01324436ee40"
+          assert sha(out/"parameters/keep-shared-cap/joint-full72-axis-return-cap.json")=="7a14beb07e49a7dd91a6160b8980ead818c848686b5507bc802f0a33e316686f"
+          assert sha(out/"parameters/keep-shared-shoulder/joint-full72-axis-return.json")=="8221bc0bc40d19c6d624ec3c5b6b57fa4ce20827fd4111681f2dcd55c4c409a0"
+          print(json.dumps({"restored_own_field":sha(out/"annulus/quintic.json"),"original_run":47037149669,"original_artifact":15686427503}))
+          PY
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+      - name: Pay this new raw's finite collar and complete true Frenet lift
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-716-cap/collar"
+          for action in build verify lift; do
+            "$RUNNER_TEMP/held10-716-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/replay_common_candidate_collar.cjs" "$action" \
+              "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$RUNNER_TEMP/held10-716-cap/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-716-cap/collar"
+          done
+      - name: Bind all already paid original field receipts to this exact candidate
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,json,hashlib
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"held10-716-cap"; ann=root/"annulus"
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          w=json.loads((ann/"quintic.json").read_text())
+          r=json.loads((ann/"continuous-spatial.json").read_text())
+          assert w["canonical"]=="716ce4a25a791a191bdcb99a5f1249b1c9f064f83ac14303d07a879c927ff859"
+          assert r["jet_sha256"]=="1ce2fe069e84cf7e6d5ba81f877e023ea33f15a632eafa5ab3549266e310313e"
+          assert r["row_sha256"]=="4e4e962e0ca76b72aacb6c52ba1989894e62f1024cc7d8e7bc788850dcfc3c28"
+          ids=dict(canonical=w["canonical"],control=w["control"],shared=w["shared"],jet=r["jet_sha256"],row_words=r["row_sha256"],collar=sha(root/"collar/collar.json"))
+          files={"quintic":"quintic.json","rows":"continuous-rows.json","spins":"continuous-spins.json","spatial":"continuous-spatial.json","height_edge":"height-edge.json",**{"cartesian_edge_"+str(j):"cartesian-edge-"+str(j)+".json" for j in range(3)}}
+          ids.update({key:sha(ann/file) for key,file in files.items()})
+          packet=dict(schema="own-common-cap-v1",ids=ids,original_artifact=dict(run=47037149669,id=15686427503,digest="sha256:4ab9e8ebbfdb48fdc6b08b2f8b78164f79a4a00207bc161bfc689679725971df",entry="full/cap"),scope="This saved candidate only; all geometry, signed transport and complete joins are paid anew.")
+          (ann/"own-binding.json").write_text(json.dumps(packet,separators=(",",":"))+"\n")
+          print(json.dumps({"stage":"bind_own_716_cap","binding":sha(ann/"own-binding.json"),"ids":ids}))
+          PY
+          "$HELD10_DENO" run --allow-all "$HELD10_SRC/common_bound_cap_domain.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-716-cap/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus"
+          "$RUNNER_TEMP/held10-716-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/certify_bound_cap_annular_geometry.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-716-cap/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus" "$RUNNER_TEMP/held10-716-cap/continuous-geometry.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-716-own-cap-collar-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-716-cap
+          if-no-files-found: error
+          retention-days: 60
+      - name: Pay the entire own signed spatial development on all 626 cells
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/held10-716-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--max-semi-space-size=4,--expose-gc "$HELD10_SRC/common_bound_signed_transport.cjs" \
+            "$RUNNER_TEMP/held10-716-cap/annulus/quintic.json" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus/continuous-spins.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus/signed-transport.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus/signed-binding.json"
+      - name: Pay both full spatial interfaces and the actual Hermite bridges
+        shell: bash
+        run: |
+          for side in inner outer; do
+            for action in interface bridge; do
+              "$RUNNER_TEMP/held10-716-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/common_bound_cap_interfaces.cjs" "$action" "$side" \
+                "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+                "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+                "$RUNNER_TEMP/held10-716-cap/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+                "$RUNNER_TEMP/held10-716-cap/annulus" "$RUNNER_TEMP/held10-716-cap/collar" \
+                "$RUNNER_TEMP/held10-716-cap/annulus/$side-$action.json"
+            done
+          done
+          "$RUNNER_TEMP/held10-716-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/common_bound_cap_centered_interfaces.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-716-cap/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-716-cap/annulus" "$RUNNER_TEMP/held10-716-cap/collar" "$RUNNER_TEMP/held10-716-cap"
+      - name: Preserve complete exact receipts and print only their readable bounds
+        shell: bash
+        run: |
+          "$HELD10_DENO" eval '
+          const dir=Deno.env.get("RUNNER_TEMP")+"/held10-716-cap",read=p=>JSON.parse(Deno.readTextFileSync(p)),ann=dir+"/annulus";
+          const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!["records","base","exact","normal_rate","first_factor"].includes(k)));
+          const report={signed:strip(read(ann+"/signed-transport.json")),core:read(ann+"/inner-interface.json").core,inner_bridge:strip(read(ann+"/inner-bridge.json")),annular_geometry:read(dir+"/continuous-geometry.json"),outer_centered_interface:read(dir+"/outer-centered-interface.json"),outer_centered_bridge:strip(read(dir+"/outer-centered-bridge.json")),collar:read(dir+"/collar/receipt.json"),lift:read(dir+"/collar/lift.json")};
+          Deno.writeTextFileSync(dir+"/complete-summary.json",JSON.stringify(report)+"\n");
+          console.log(JSON.stringify({stage:"own_716_complete_cap",signed:report.signed,inner_bridge:report.inner_bridge,annular_geometry:report.annular_geometry,outer_bridge:report.outer_centered_bridge,collar:report.collar.display,lift:report.lift.corrected.display,scope:"The exact core and all receipts are in the artifact; this is a complete own cap, not a full shoulder or closed family claim."}));
+          '
+          sha256sum "$RUNNER_TEMP/held10-716-cap/continuous-geometry.json" "$RUNNER_TEMP/held10-716-cap/outer-centered-interface.json" "$RUNNER_TEMP/held10-716-cap/outer-centered-bridge.json" "$RUNNER_TEMP/held10-716-cap/complete-summary.json" "$RUNNER_TEMP/held10-716-cap/annulus/signed-transport.json" "$RUNNER_TEMP/held10-716-cap/annulus/signed-transport.json.state.json" "$RUNNER_TEMP/held10-716-cap/collar/receipt.json" "$RUNNER_TEMP/held10-716-cap/collar/lift.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-716-complete-own-cap-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-716-cap
+          if-no-files-found: error
+          retention-days: 60
