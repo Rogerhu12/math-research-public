@@ -1,7 +1,7 @@
 {
   "identity": "First changed full complementary adjoint and marked conormal modes, all returned exterior nodes and new true shoulders with both-end short normal candidates",
   "source_script": "scripts/torsion_helix_changed_joint_carrier_full_geometry_and_rim.py",
-  "source_git_blob": "6625c18597ea1a16d35862fa2f6783c5a0070227",
+  "source_git_blob": "5a9001e19185dc83482ad5581e1eff00982e8b7f",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
@@ -145,5 +145,5 @@
     "--output",
     "result"
   ],
-  "scope": "Restore the successful full-step physical field and its saved H. Compute its new shape adjoint, sixteen nonconstant marked-rim harmonic responses, and new true angular/height jets; evaluate analytic curvature at already projected exterior points without reprojection. Short-pair incidence and directed quotients are separate finite readings. No original or changed baseline H solve, or repetition of the previous physical optimization."
+  "scope": "Restore the successful full-step physical field and its saved H. Compute its new shape adjoint, sixteen nonconstant marked-rim harmonic responses, and new true angular/height jets; evaluate analytic curvature at already projected exterior points without reprojection. Short-pair incidence and directed quotients are separate finite readings. No original or changed baseline H solve, or repetition of the previous physical optimization. Every nonzero indexed ordered Federer quotient under the target is included by the twice-target distance implication. Positive ambient control support and displayed position change are recorded separately."
 }
