@@ -83,6 +83,7 @@ def curvature_window(d,psi,b,accel,r):
     bad|=settled&van&((low>1e-10)|(high< -1e-10))
     undec|=settled&van&(np.minimum(abs(low),abs(high))<1e-10)
     bad|=settled&(low>high+tol)
+    bad&=~uncertain_basis
     valid=(~van)&settled
     ll=np.full(len(s),-np.inf,np.longdouble);hh=-ll.copy()
     q1=np.asarray(low[valid],np.longdouble)/np.asarray(dp[valid],np.longdouble)
