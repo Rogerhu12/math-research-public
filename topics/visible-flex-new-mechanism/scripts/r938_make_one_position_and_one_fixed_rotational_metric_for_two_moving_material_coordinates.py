@@ -169,7 +169,18 @@ class Reference:
         s,ds,dds=self.disk._arc_jets(ss)
         C=self.disk.poly(s);k=self.disk.harm
         # C is the single-sided amplitude of Re sum C_k exp(iku); true ring mean by Parseval.
-        return np.sqrt(.5*np.sum((k[None,:,None]*abs(C))**2,axis=(1,2))).reshape(shape)
+        measured=np.sqrt(.5*np.sum((k[None,:,None]*abs(C))**2,axis=(1,2)))
+        # A true geodesic polar origin needs p(0)=0, p'(0)=1 and a smooth odd germ.
+        # Fix its round metric independently of roundoff or small stretch in the spatial disk.
+        curv=np.asarray(self.disk.polar).reshape(-1)
+        K=float(np.prod(curv))
+        ra,rb=self.op['polar_open_and_blend_radii']
+        if len(curv)!=2 or not (K>0 and 0<ra<rb and rb*np.sqrt(K)<np.pi/2):
+            raise ValueError('Invalid specified positive polar germ')
+        omega=np.sqrt(K)
+        smooth=np.sin(omega*ss)/omega
+        wt=step(ss,ra,rb)[0]
+        return ((1-wt)*smooth+wt*measured).reshape(shape)
 
     def at(self,t):
         t=np.asarray(t);shape=t.shape;t=t.ravel();v0,v1,v2,v3=self.op['reference_blends']
