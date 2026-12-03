@@ -1,0 +1,22 @@
+{
+  "name": "contact-H080-compliant-sync-actual45-source-and-two-releases",
+  "script": "contact_actual_compliant_sync_release_sources_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H080_compliant_sync_actual_release45_sources_4f20805d.json",
+    "--plan-sha256",
+    "e575fdc9b528585e19ffa42ffdb0cc749717c4079348e2db294d63ca15667e21",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
