@@ -284,3 +284,9 @@ R46以固定f_d=Dlog R_d及共同f=f137/137+f219/219，给原ordinary纯/混合�
 R47证明两原rank2曲线的K1=g(p²+p−1)=a⁻¹φ([z^p]Jd,1)在每个大惰p恒为0。原一次折叠权精确下降为usual有限Kummer点，p-division扩张唯一break=1；其真实AS多项式至多线性，而x^p权的高项是非零单位乘K1^p，故强制零。相应固定特征零内临界L值由绝对收敛Euler积非零，只是其归一值被p整除，不是新的坏素判据。
 
 完整推导见[本会R47](results/R47-the-finite-kummer-line-forces-the-first-high-swan-coefficient-to-vanish.md)。群环差分保留inverse角作用及tame归一，得到整个原x^p测试来自finite Kummer线；M/L1的uniformizer t1/w(Q)每个非平凡平移差估值2，故break=1。L2/L1首break=p²−1不提高此break。原完整S模板的高位消除依赖g(1)=0与Cartier，未拿局部实验当证明。
+
+## R48：原一次全Witt族的真正共同线
+
+R48把每个原一次Witt系统在任闭点z、任h的值精确写成φ(β1·Tr βz⁻¹)乘同一个z=1值，乘数置于外λ内。βz为X↦X^{p²}−pX的真周期lift，Gz=∏(βz^{q^l}−w)是实际norm-fixed Coleman单位；保留全部trace次数和N²。registered weight-one CW的finite核、单位−1/β1及真正共轭第二支给全h等式，无未知周期。原一次族全零⇔原finite局部一次类零；无穷p非零未付。
+
+完整证明见[R48](results/R48-a-linear-coleman-test-for-the-full-first-order-witt-character.md)。母题R1082完整临界值界的整比较段已全文读；Dee原文§4.1–4.2、尤其Prop4.2.4的同一个β−w单位亦亲读。两branch的系数共轭是Galois系数半线性同构，不是把外λ拉出φ。当前仍需原first/second局部派生类的跨p非零。
