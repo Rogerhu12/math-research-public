@@ -259,6 +259,8 @@ $
 
 - 相邻课题新[R938 — fixed true oval outlet / unchanged positive tail](../../visible-flex-new-mechanism/results/R938-the-fixed-true-oval-outlet-forces-global-convex-cap-symmetry-and-rules-out-the-unchanged-positive-tail.md)已全文核读（blob `3ef0e7d9b7bb3c27985478aae340f65ab60b9711`）。它从其固定9ce负口的完整位置/二jet、后段全非负曲率和真实极点，通过辅助凸面迫出镜像，再用 $A>1.428$、$B<.283$、$1.64<S<1.70$ 等真实长度不等式排除那个固定尾。结论比预设镜像类排除强，但这些数据和材料并非keep；没有给当前bf5e增加一个“所有非负帽都不可能”的障碍。相邻GAPS仍未给可转移的完整宏幅同度量解。
 
+- 相邻全局工作又给出两项完整结果：[原解析熵皮的真实非零内在雅可比](../../visible-flex-new-mechanism/results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)（blob `6969f474dd0429b9720b95a3bf9ae51ff1d36863`）及[固定开盘对近等距自由圆作用的正缺口](../../visible-flex-new-mechanism/results/a-local-isometry-invariant-separates-an-analytic-patch-from-nearly-isometric-torus-circle-actions.md)（blob `c566078c13e36224dbc268cf898a3796927fd7c8`）。原熵环面真点满足 $-15916<\Omega_{12}<-15915$，$\Omega=dK\wedge d|\nabla K|^2$。自由环面轨道的非平凡性给固定盘内不消失的位移；全相位近等距的正反映射紧性迫出旧度量的非平凡局部等距，与局部不变量注入矛盾。因此每个固定旧开盘有一个定性 $C^0$ 正缺口，尚无与 $10^{-6}$ 的数值比较。它不适用于keep的当前任务：未标记目标 $g$ 本有准确角作用，空间图随层变化；真平cuff不满足该非零不变量假设，$g_*$ 的标记又按R212另行处理。已在[issue18](https://github.com/Rogerhu12/math-research-public/issues/18#issuecomment-7370390095)同步范围。
+
 未发现可直接删除 G 的新外部结论；这只是本次已核来源的范围，不宣称穷尽所有文献。持续通过 issue #19 接收其他 global 的准确命题和来源。
 
 ## 7. 同步与下次更新点
@@ -274,3 +276,5 @@ $
 06:43 UTC 又以只读接口核双README原blob；本机终端探测仍无可用环境。全文读R205/R213/R214/R222的真实层定义、R259/R282的原场区别及R291 §11新差，登记§5.1。最新实际本机pull仍为29f7476f，未把API读头冒作pull。
 
 06:49 UTC 终端仍无可用环境。又全文核R23的全局法向层/全时C²命题、相邻R938固定9ce非负尾排除，并只读R291 §12（db69e1ff）的新差；G仍一项，未把准Newton预测计为新场。issue19的7370229179已同步R293与真实层身份，不移借相邻题数值。
+
+06:56 UTC 尝试读取独立clone以准备小时pull，执行环境仍不可用；没有实际pull成功。同期读完相邻两个新不变量/正缺口完整证明，继续同一目标的全局依赖检查。
