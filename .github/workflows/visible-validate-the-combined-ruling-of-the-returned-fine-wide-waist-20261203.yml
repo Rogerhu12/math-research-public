@@ -1,0 +1,105 @@
+name: Certify the Jacobian and curvature radius of the fine registered conical patch in one angular variable
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-validate-the-combined-ruling-of-the-returned-fine-wide-waist-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 90
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_read_the_fine_marked_cone_with_joint_angular_ruling_invariants.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_combined_conical_ruling_jacobian_and_radius_in_one_angular_Taylor_model.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_exact_developable_of_the_returned_nonround_cone_entrance.py
+            /topics/visible-flex-new-mechanism/scripts/r938_enclose_the_continuous_curvature_budget_of_one_frozen_Codazzi_potential.py
+            /topics/visible-flex-new-mechanism/computations/validate-the-joint-angular-model-of-the-fine-marked-wide-waist-cone-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install pinned numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 python-flint==0.8.0
+      - name: Restore the fine generator definition and the matching original angular chart bounds
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          mkdir -p received/0 received/1
+          for lev in 0 1; do
+            id=$(jq -er ".parents[$lev].artifact" "$PROJECT/$CFG")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "received/$lev.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);cfg=json.loads((root/os.environ['CFG']).read_bytes())
+          for name,want in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              data=(root/name).read_bytes()
+              assert hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()==want,name
+              compile(data,str(root/name),'exec')
+          for i,p in enumerate(cfg['parents']):
+              folder=Path('received')/str(i);archive=folder.with_suffix('.zip')
+              assert archive.stat().st_size==p['zip_bytes'] and hashlib.sha256(archive.read_bytes()).hexdigest()==p['zip_sha256']
+              with zipfile.ZipFile(archive) as z:
+                  files=[dict(name='summary.json',bytes=p['summary_bytes'],sha256=p['summary_sha256']),*p['files']]
+                  for f in files:
+                      matches=[n for n in z.namelist() if Path(n).name==f['name']]
+                      assert len(matches)==1,matches
+                      payload=z.read(matches[0])
+                      assert len(payload)==f['bytes'] and hashlib.sha256(payload).hexdigest()==f['sha256']
+                      (folder/f['name']).write_bytes(payload)
+                      print('VERIFIED_PHYSICAL_PARENT',i,p['run'],p['job'],f,flush=True)
+          PY
+      - name: Enclose two combined Laurent-invariant functions on every continuous generatrix label
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);config=root/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          source=root/cfg['source_script'];sys.path.insert(0,str(root/'scripts'))
+          result=Path('result');result.mkdir(exist_ok=True)
+          sys.argv=[str(source),'--config',str(config),'--parents','received','--out',str(result)]
+          start=time.perf_counter_ns()
+          try:
+              runpy.run_path(str(source),run_name='__main__')
+          finally:
+              receipt=dict(entry_wall_ns_including_import=time.perf_counter_ns()-start,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                           commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'])
+              f=result/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();a=json.loads(data)
+                  receipt.update(contained_inner_ns=a.get('science_ns'),status=a.get('status'),error=a.get('error'),
+                                 summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest())
+                  for row in a.get('coverage',[]):
+                      result=row.get('result',{});passed=[x['width'] for x in result.get('widths',[]) if x['embedded']]
+                      print('SAVED_COMBINED_DARBOUX_WIDTHS',row.get('settings'),row.get('completed_angular_nodes'),passed,flush=True)
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_NUMERIC_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: combined-angular-model-of-the-fine-true-inlet-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          if-no-files-found: warn
+          retention-days: 7
