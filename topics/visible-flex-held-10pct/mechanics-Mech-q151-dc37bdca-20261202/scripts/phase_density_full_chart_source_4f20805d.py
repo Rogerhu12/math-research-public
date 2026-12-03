@@ -147,7 +147,9 @@ def independent_gauss(model,rules):
     guards=[]
     for angular,indices,offset,denominator in [('aligned',[2,17,41,75,113,176,214],0.,256),
                                               ('half',[2,17,41,75,113,176,214],.5,512)]:
-        u=(np.asarray(indices)+offset)*2*np.pi/256
+        full_u=rules[0].u if not offset else rules[0].u+np.pi/256
+        require(np.array_equal(rules[0].u,rules[1].u),'G3 and G5 angular axes differ')
+        u=full_u[indices]
         positions=np.asarray(indices)*(denominator//256)+int(2*offset)
         for order,rule in zip((3,5),rules,strict=True):
             # Aggregate per column and jet across both sides and both charts.
@@ -176,7 +178,6 @@ def independent_gauss(model,rules):
                     primary=table.sample(chart,q,u,side,True)
                     natural=table.sample(chart,q,u,side) if offset else independent_natural
                     # Use the exact production entry point for all 48 columns, on both angular lattices.
-                    full_u=rule.u if not offset else rule.u+np.pi/256
                     view=model.sample(chart,q,full_u,side)
                     require(len(view.basis.extra)==len(model.parent.basis.extra)+48,
                             'The full production angular grid omitted an added physical direction')
