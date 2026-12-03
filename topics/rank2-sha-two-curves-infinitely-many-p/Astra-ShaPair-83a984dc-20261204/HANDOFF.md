@@ -38,6 +38,7 @@
 - R4、R8：角向扩张保持两原通常Kummer条件；得到真实连接箭头、逐p保格的全深整compact检测。单项非零尚不等于原Sha上界。
 - R6–R7：两真实导数除点域在全CM torsion域上仍独立；补点约化阶e给原Sha指数界p^(e−b)，没有证明e>0⇒b>0。
 - R9–R10：全通常Selmer的absolute tensor cup全深为零；指定普通CM分支的原BF角投影全部形式阶为零。前者不计算compact标记，后者无惯性或critical-slope外推。
+- R21：指定ordinary weight3×2 BF原成分在cyclotomic augmentation DVR与原Kato类生成同一子模；消失阶≥1+原Sha余秩，parallel中央germ全零。两个局部regulator无隐藏参数因子已二审；没有阶上界。
 - R20：角向乘原曲线/补曲线的两个真CM成分、quartic符号与额外Euler因子已核；从Q或Q(i)阿贝尔场直接res/trace到原环类圈的奇主导数为零，不能据此否定其它几何构造。
 - R19：显式两层ray域角向重数M满足t_at_b−2≤M≤t_at_b，原usual s_d=2floor(t_d/2)。M≤13可使至少一条整个p主部为零，但跨p上界完全待付；这不是Kato现有上界。
 - R18：原strict点与原对面点的实际除点域，角向S类群等变Hom的大小乘compact阶精确等于p^k；HS、所有局部注入和原标记已二审。
@@ -58,8 +59,8 @@
 - 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: d92a17999a30be1226e385e67d3d870adc0d5aba
-public_pull_utc: 2026-12-03T19:07:33.371553+00:00
+public_read_commit: 4a7de3c45528dcd48200dbc0f1b2a39f878387d9
+public_pull_utc: 2026-12-03T19:10:33.229158+00:00
 
 private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714

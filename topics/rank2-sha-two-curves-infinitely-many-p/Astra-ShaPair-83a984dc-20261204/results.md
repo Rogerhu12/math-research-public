@@ -81,3 +81,7 @@
 ## R20 — central angular tensors and direct abelian transfer
 
 [Full proof](results/R20-central-angular-tensors-and-direct-abelian-transfer.md). The angular tensor with an original or companion elliptic representation has exactly an elliptic and a central weight-four CM constituent. The fixed original quartics have zero finite Selmer; both companion quartics have negative sign. The actual extra Euler factor is nonunit at the usual auxiliary primes. Direct restriction/trace from a field abelian over Q or Q(i) is fixed by the square of the true ring-class generator, so its odd-primary original derivative is zero. This excludes those specified transfers and does not exclude other geometric reciprocity constructions.
+
+## R21 — the actual weight-three-by-two BF projection is the original Kato line
+
+[Full proof](results/R21-weight-three-by-two-bf-and-the-original-kato-order.md). On the specified ordinary CM branches, the opposite-type projection of the actual smoothed weight3×2 KLZ class generates the same cyclic submodule as the original elliptic Kato class at the characteristic-zero cyclotomic augmentation DVR. The proof compares bounded measures with all omitted tame Euler factors, then compares the two regular ordinary regulators by a unit. Its finite order is at least 1+corank Sha(E_a)[p∞]; its central value, the quartic germ and the entire parallel-weight central germ vanish. This is a lower bound on the Iwasawa class order, not the upper bound needed to prove finiteness.
