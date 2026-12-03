@@ -1,6 +1,6 @@
 {
   "stage": "central16_L64x64_both_rules_audited",
-  "elapsed_s": 3210.44,
+  "elapsed_s": 3405.45,
   "sampled_physical_pid_peak_RSS_KiB": 4145252,
   "maximum_sampled_RSS_KiB_by_last_published_stage": {
     "before_numerical_receipt": 288,
