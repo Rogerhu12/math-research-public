@@ -167,6 +167,8 @@ def main():
             command(label + "-whole-cartan", drun + [
                 s / "read_common_quintic_cartesian.cjs", raw, geo, cap_control, annulus,
                 annulus / "cartesian.json", "1024", "2"])
+            command(label + "-own-cone", node + [
+                s / "certify_common_trial_cone.cjs", s, raw, cap_control, trial["raw"], folder / "cone-certificate.json"])
             command(label + "-compare-full-directions", [
                 sys.executable, s / "compare_common_continuous_return.py",
                 "--model", model_path, "--cap-space", cap_space,
@@ -183,6 +185,8 @@ def main():
                 signed_shoulder=load(shoulder / "signed-readback.json")["numerical"],
                 cap_edge=load(annulus / "edge.json")["difference_sizes"],
                 cap_continuous=load(annulus / "continuous-spatial.json"),
+                cone_certificate=sha(folder / "cone-certificate.json"),
+                cone_display=load(folder / "cone-certificate.json")["full"]["display"],
                 spatial_comparison=comparison)
             print(json.dumps(dict(trial=label, raw=trial["raw"], comparison=comparison)), flush=True)
         except Exception as error:
