@@ -13,6 +13,7 @@ import numpy as np
 
 import amplitude_actual_angular_M7_inputs_4f20805d as inputs
 import amplitude_angular_M7_corrector_4f20805d as correction
+import amplitude_angular_source_reference_4f20805d as reference
 import amplitude_H060_signed_L2_path_segments_4f20805d as paths
 import amplitude_multithickness_registered_sweeps_4f20805d as sweeps
 from koiter_block_tangent_kernel_4f20805d import cartesian_tangent
@@ -30,7 +31,7 @@ def resume(a,sig,tmp):
     mf=json.loads((a.base/'results'/'runs'/run/f'extension-{att}-{case}'/'run.json').read_bytes())
     require(mf['script_sha256']==radial.sha(Path(__file__)),'Different angular source runner')
     names=[name for name in mf['outputs'] if name=='source.json' or
-           name.startswith(('states/','points/','reference_matrices/')) or name=='summary.json']
+           name.startswith(('states/','points/','reference_matrices/','natural_partial/')) or name=='summary.json']
     folder,proof=inputs.spectra.fetch_members(a,a.resume,names,tmp)
     require(json.loads((folder/'source.json').read_bytes())['contract']==sig,'Different material, hierarchy, or actual parent')
     for name in names:
@@ -77,13 +78,7 @@ def rules_identity(rules):
 
 
 def get_reference(a,bank,big,cases,H3,sig):
-    saved=sweeps.take_metric(a.out,sig,big.size)
-    if saved is None:
-        H,audit=l4.previous.natural_reference(bank,big,a.grid_dir,sig)
-        sweeps.retain_metric(a.out,sig,{'direct':H},audit)
-    else:
-        matrices,audit=saved
-        H=matrices['direct']
+    H,audit=reference.accumulate(a,bank,big,sig)
     require(radial.digest(H)==audit['physical_matrix_sha256'] and audit['source_blocks']==328 and
             audit['maximum_native_HVP_relative']<=2e-8,'Incomplete M7 matrix or source HVP validation')
     small=big.parent
@@ -210,8 +205,10 @@ def read_anchor(a,entry,shared,native0,rules,sig,bands):
     radial.save(folder/'peaks.json',dict(contract=sig,field=key,target=pk,source=entry['peaks'],M5_M7=pspace))
     source_good=bool(station and order['energy_force_amplitude_2pct'] and order['membrane_and_cross_surface_peak_2pct']
                      and all(order['each_physical_face_2pct'].values()))
-    out.update(complete=True,angular_peak_2pct=pk['passed'],physical_peak_spatial_2pct=pspace,
-        physical_pass=bool(source_good and space['energy_force_amplitude_2pct'] and pk['passed'] and l4.all_pass(pspace)),
+    displacement_g5_samples=bool(space['membrane_and_cross_surface_peak_2pct'] and all(space['each_physical_face_2pct'].values()))
+    out.update(complete=True,displacement_G5_sampled_strain_2pct=displacement_g5_samples,angular_peak_2pct=pk['passed'],physical_peak_spatial_2pct=pspace,
+        engineering_peak_and_energy_force_pass=bool(source_good and space['energy_force_amplitude_2pct'] and pk['passed'] and l4.all_pass(pspace)),
+        physical_pass=bool(source_good and space['energy_force_amplitude_2pct'] and displacement_g5_samples and pk['passed'] and l4.all_pass(pspace)),
         peak_file_sha256=radial.sha(folder/'peaks.json'),M5_fields_resolved_again=0)
     radial.save(result,out)
     return out
@@ -224,7 +221,7 @@ def work(a,p,tmp):
     rules=[radial.RadialRule(big._geom,*t) for t in radial.RULES]
     axes=rules_identity(rules)
     ops={Path(m.__file__).name:radial.sha(Path(m.__file__)) for m in
-         (inputs,inputs.angular,correction,correction.parent,paths,l4,l4.reading,sweeps)}
+         (inputs,inputs.angular,correction,correction.parent,paths,l4,l4.reading,sweeps,reference)}
     sig=nested.signature(dict(request=a.plan_sha,script=radial.sha(Path(__file__)),operators=ops,
         inputs=[r['field'] for r in p['cases']],rules=axes,structure=source['hierarchy']))
     resume(a,sig,tmp)
