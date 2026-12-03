@@ -19,6 +19,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main
+          filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /README.md
@@ -29,11 +31,12 @@ jobs:
       - name: Read current rules and pin the new exact kernel
         shell: bash
         run: |
-          git fetch --filter=blob:none origin main
-          git checkout --detach FETCH_HEAD
+          mkdir -p "$RUNNER_TEMP/held10-716-piecewise/result"
+          HELD10_RULES_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_RULES_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-716-piecewise/result/readme-diff.txt"
           test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
           test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
-          mkdir -p "$RUNNER_TEMP/held10-716-piecewise/result"
           git rev-parse HEAD > "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
           sha256sum "$SRC/common_piecewise_spatial_bridge.cjs" "$SRC/verify_piecewise_spatial_bridge.cjs" "$SRC/common_5d3a_interface_bridge.cjs" >> "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
           cat "$RUNNER_TEMP/held10-716-piecewise/result/source-piecewise-bridge.txt"
