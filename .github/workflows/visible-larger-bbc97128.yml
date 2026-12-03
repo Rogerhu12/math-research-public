@@ -11,6 +11,9 @@ on:
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_constructive_static.json'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_intrinsic_curvature.py'
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_alternating_metric.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_free_polar_audit.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_arclength_clock.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_free_polar_fine14.json'
 
 permissions:
   contents: read
@@ -90,6 +93,12 @@ jobs:
           python "$task_dir/bbc97128_intrinsic_curvature.py" input/shoulder --radial 121 --angles 128 > output/intrinsic-121-128.json
           python "$task_dir/bbc97128_intrinsic_curvature.py" input/shoulder --radial 241 --angles 256 > output/intrinsic-241-256.json
           python "$task_dir/bbc97128_alternating_metric.py" input/shoulder --radial 65 --angles 128 --steps 160 --bending .00001 --output output/metric-projection.npz > output/metric-projection.jsonl
+      - name: Evaluate the frozen free polar comparison
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_dir=topics/visible-flex-larger-amplitude/computations
+          python "$task_dir/bbc97128_free_polar_audit.py" "$task_dir/bbc97128_free_polar_fine14.json" --n 6 --u 120 --pairs > output/free-polar-fine14.json
       - name: Record actual output hashes and runtime
         if: always()
         shell: bash

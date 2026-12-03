@@ -33,3 +33,10 @@ PYTHONDONTWRITEBYTECODE=1 python topics/visible-flex-larger-amplitude/computatio
 ```
 
 The local stdout is 3089B with SHA256 `cabe592d80255f765a473cfe6aaa2ff4fe761abc82fdd8f091878eba896a7a0e`. The public fixed-input workflow runs both diagnostics; its actual receipt will be recorded when returned. These failures do not exclude a different normal graph, another cap, or the topic's amplitude goal.
+
+
+## 实际公开运行回执（2026-12-04）
+
+[Actions 47178122435](https://github.com/Rogerhu12/math-research-public/actions/runs/47178122435)，源提交 `ed05101f146f777e73571e1608d656f24923db55`，attempt1、job144509537101，运行完成；程序成功不表示科学标准通过。工件15762370805实际取回2370325字节，ZIP SHA-256 `7ea9e951f8caaa34d7194c2ff16f756c7bbfc94f279de88a708a28921af7ebea`。Python3.12.16、NumPy2.5.5、SciPy1.18.1。
+
+两曲率输出121×128与241×256分别705/706字节，SHA为 `2556da73f3c60214741a241d1c8a75bb4a365fcff41233c98a9ea6f6e337e772`、`71c9bf006a91fac31ad22f7fdfa599510076bc9b9e9a43d134f5d63ce8082db3`。细网|∇K|²=48.285079385098285..159.48071063168496、ΔK=−38.814083293299255..23.969954483927328，结论不变。160步离散修正实际最大Gram0.014226318526474102、RMS0.002327720139564697、最大位置改变量0.0027433039779299066；stdout3096字节SHA `ace8f8f5a49b69942bd0f39b0714d3ebde430c4dcf69f3ed28547757887506d5`，派生npz204442字节SHA `941198cb074598f23dd27346249cbbee4bf1d159d18cfbea8c10112ee05d0206`。五份旧比较网格与首次运行逐字节相同。可重算输出留在Actions，不加入git。
