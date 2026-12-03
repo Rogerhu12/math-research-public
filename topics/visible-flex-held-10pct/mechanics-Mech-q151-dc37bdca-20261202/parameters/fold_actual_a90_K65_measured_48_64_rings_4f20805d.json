@@ -1,0 +1,37 @@
+{
+  "physical_64_source": {
+    "path": "parameters/fold_actual_K65_M5_to_M7_original64_signed_fetch_4f20805d.json",
+    "sha256": "3683e4ef111423b9164b5cefb64b65c2712c74f27e5e18f71ada94225b5a2422"
+  },
+  "other_original_measurement": {
+    "path": "results/runs/47149935428/extension-1-fold-source-a45-original-48ring-K49-to-K65-G3-G5/output/G5/segment-000/progress.json",
+    "sha256": "d60b71541fa04481c481886e15179d7a560e556c83aaa87a731f18bf74413f05"
+  },
+  "q48": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "q64": [
+    0.002078843969051865,
+    0.002078843969051865
+  ],
+  "existing_H0": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "identity": "59a601363c4c37b09471bff0404adc0a1b66ec5d5032eed30f3994984ed517fc",
+    "matrix_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+    "material_replay_sha256": "b3a0707876113b04dc3f0da9a601c4d972399679f4444f0ed2c28b37027c5951",
+    "index_sha256": "f203f0fafa5d7dcf61b91714a4e1a0e9f1787c49962d5845af0128c93286ad66"
+  },
+  "operators": {
+    "scripts/fold_a90_K65_same_field_ring_observations_4f20805d.py": "1c29687a83d2c2faeba4b9179015a812bd4746ecc6e91b7e9efdfd701465f1f1",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/fold_source_checkpoint_4f20805d.py": "6691ac5b29f085652d240e90c647dc194ba97d2d6d5709dd5580eab0b54169d9"
+  },
+  "scope": "Reproject stored center operators at the original K65/90 field and its single registered displacement space. Use only the two measured material latitude pairs. No source integration, independent 48-ring equilibrium, or claim about the critical thickness at other angles."
+}
