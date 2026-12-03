@@ -1,0 +1,18 @@
+{
+  "path": "results/runs/47161130215/extension-1-fold-a60-original48-actual-K65-upper-one-percent",
+  "run": 47161130215,
+  "job": 144448674244,
+  "artifact": 15758362600,
+  "archive_bytes": 434131723,
+  "archive_sha256": "dbea549f27acfd57f13e6c16f6aca5c5b6713aa382283de9299878d9643625c1",
+  "manifest_bytes": 245075,
+  "manifest_git_blob_sha1": "c877a1e98eac2d84fbb1df7c61ab3486dcadc1b1",
+  "producer": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+  "wall_results_sha256": "5f15b2dd312661b6d5fb403c28ef9b6472e9b9d91bc61b6fb4d360102a812434",
+  "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+  "degree": 60,
+  "K": 65,
+  "kind": "bracket",
+  "side": "upper",
+  "result_file": "free_shell_fold_a60_K65_actual_upper_side_received_4f20805d.json"
+}
