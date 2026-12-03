@@ -172,7 +172,13 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     for name in ["cap", "cap_space", "shoulder", "shoulder_space", "out"]:
         p.add_argument("--" + name.replace("_", "-"), dest=name, type=Path, required=True)
+    p.add_argument("--radii", default="16,64,256,1024")
+    p.add_argument("--position-pressures", default="1,4,16")
     a = p.parse_args()
+    radii = [float(x) for x in a.radii.split(",")]
+    pressures = [float(x) for x in a.position_pressures.split(",")]
+    require(radii and pressures and all(np.isfinite(x) and x > 0 for x in radii + pressures),
+            "Finite positive trust radii and position pressures are required")
     cap, cap_space, shoulder = load(a.cap), load(a.cap_space), load(a.shoulder)
     manifest = load(a.shoulder_space.with_suffix(".json"))
     require(sha(a.cap) == cap_space["identity"]["response"],
@@ -182,9 +188,9 @@ def main():
     with np.load(a.shoulder_space) as space:
         groups, units, polar_units = build(cap, cap_space, shoulder, space, manifest)
     candidates = []
-    for pressure in [1., 4., 16.]:
+    for pressure in pressures:
         weights = {g["name"]: pressure for g in groups if "_jet0_" in g["name"]}
-        for radius in [16., 64., 256., 1024.]:
+        for radius in radii:
             row = fit(groups, weights, radius)
             row["position_pressure"] = pressure
             x = np.asarray(row["coordinates"])
@@ -219,6 +225,7 @@ def main():
             for side in ["inner", "outer"]},
         group_scales={g["name"]: g["scale"] for g in groups},
         source=sha(Path(__file__)),
+        scan_configuration=dict(radii=radii, position_pressures=pressures),
         runtime=dict(python=sys.version, numpy=np.__version__, scipy=scipy.__version__),
         method="Original same-raw Lobatto and full-quintic Cartesian seams; frozen orthonormal frames",
         warning="Finite trial selection only; all predicted quantities require original nonlinear returns and continuous bridge costs",
