@@ -151,6 +151,41 @@ class Phase:
         return b,z
 
 
+def boundary_audit(A,b,z):
+    cap,bd,de,m,info,receipt=A.make(b)
+    # Full material-rim auxiliary shape pair. Opposite radial orientation
+    # at the cap accounts for the minus sign in the mixed curvature.
+    a=np.linspace(0.,np.pi/2,401)
+    F=A.field(b,np.array([1.]),a,np.ones(1));s=F.state(z)
+    u=F.uB;j=s['j'][0];Y=s['Y'][0];r=np.sqrt(1-Y*Y)
+    phi=F.v[0]*s['A'][0]-s['P'][0];co=np.cos(phi);sn=np.sin(phi)
+    L=r*co+s['ya'][0]*sn/r;M=-r*sn+s['ya'][0]*co/r
+    ell=L/(F.p[0]*j);mix=M/(F.p[0]*j)
+    radial=F.vp[0]*j*co/r-s['As'][0]*M/j
+    kr,kru,ka,_,_=A.disk.shape(cap.r,u,cap.coef);p=cap.P
+    er=np.column_stack((np.cos(u),np.sin(u),0*u))
+    et=np.column_stack((-np.sin(u),np.cos(u),0*u))
+    ez=np.array([0.,0.,1.]);cr=np.cos(cap.r);sr=np.sin(cap.r)
+    f=-cr*er+sr*ez;xi=sr*er+cr*ez
+    integrand=p*((ka-ell)[:,None]*et+(-kru-mix)[:,None]*f)
+    Z=design.primitive(integrand,u)
+    # Fix the allowed axis translation gauge: on a four-mirror extension a
+    # centered Cartesian Z has horizontal component zero on the opposite axis.
+    Z[:,0]-=Z[-1,0]; Z[:,1]-=Z[0,1]
+    value=polar.dot(Z,xi)/cr
+    Z[:,2]-=np.trapezoid(value,u)/(u[-1]-u[0])
+    value=polar.dot(Z,xi)/cr
+    normal=polar.dot(Z,er)
+    sha=np.column_stack((ell,mix,radial,ka,-kru,kr))
+    return dict(rim_grid=u,matched_material_shape_columns=sha,
+                gauge_aligned_Dirichlet_difference=value,radial_Neumann_difference=normal,
+                full_density_j=j,full_normal_Y=Y),dict(
+       shape_differences=np.max(abs(sha[:,:3]-sha[:,3:]),axis=0).tolist(),
+       auxiliary_Dirichlet_difference=float(abs(value).max()),auxiliary_Neumann_difference=float(abs(normal).max()),
+       normal_shear_difference=float(abs((-kru-mix)).max()),
+       scope='Same original longitude, numerical spatial cap and annulus. A nonzero Dirichlet mismatch is recorded before using any equal-boundary DtN projection identity.')
+
+
 def equal_angle(points,U,uq):
     U=U.copy();U[0]=0.;U[-1]=np.pi/2
     if np.min(np.diff(U))<=0:raise ValueError('True material longitude nodes collided')
@@ -273,10 +308,12 @@ def main():
     try:
         for name,pin in cfg['parents'].items():
             if design.identity(o.parent_dir/name)['sha256']!=pin:raise ValueError('Parent member mismatch '+name)
-        with np.load(o.parent_dir/'level-1-independent.npz',allow_pickle=False) as d:zshared=d['controls'];prior_H=d['hpair']
+        with np.load(o.parent_dir/'level-1-independent.npz',allow_pickle=False) as d:
+            zshared=d['controls'];prior_H=d['hpair'];meridian_root=float(d['zeta']);axis_roots=d['tilt'].copy()
         waist=design.load_module(o.parent_config.parent.parent/pc['inlet_source'])
         inlet=design.Inlet(waist,pc['physical_phases'],pc['angular_arc_widths'])
         clk=design.Clock(inlet,pc['design'],pc['levels'][-1]['held_sites'])
+        clk.last_real=zshared.copy();clk.root_height=meridian_root;clk.root_rates=axis_roots
         C=old.Cardinal(clk,zshared,pc['all_angles']['radial'],pc['all_angles']['quadrature'])
         for i,ph in enumerate(inlet.phases):
             stage='phase-'+str(i);wa=inlet.waists[i]
@@ -295,6 +332,9 @@ def main():
             doc['phases'].append(rep);save()
             b,z=A.fit(b0,z0,root,stage,rep,save)
             rep['held']=A.summary(b,z,True);save()
+            raw_rim,rep['full_rim_Dirichlet_to_Neumann_audit']=boundary_audit(A,b,z)
+            rname=root/(stage+'-complete-rim-identity.npz');np.savez_compressed(rname,**raw_rim)
+            rep['full_rim']=design.identity(rname);save()
             F=A.field(b,A.held_x,A.held_a,A.held_w);state=F.state(z)
             fn=root/(stage+'-physical-normal-field.npz')
             np.savez_compressed(fn,x=F.x,alpha=F.a,p=F.p,v=F.v,vp=F.vp,Gnormal=state['N'],torsion=state['T'],
