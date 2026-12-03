@@ -72,6 +72,64 @@ def restore(directory,parent):
     return a,summary
 
 
+def height_test(xyz,p,tolerance=1e-6):
+    """Test all common vertical speeds on these same finite angular labels.
+
+    An alternative height is a separate position candidate. The archived map
+    and its genuine jets below always retain their originally prescribed center.
+    All feasibility decisions in this function are numerical, not interval proofs.
+    """
+    _,xt,xu,*_=xyz
+    E=xu/p;h_current=float(np.mean(xt[:,2]))
+    V=xt.copy();V[:,2]-=h_current
+    v=V[:,2];z=E[:,2];b0=np.einsum("ij,ij->i",V,E)
+    a0=np.einsum("ij,ij->i",V,V)-1.
+    def op(h):
+        radial=a0+h*(2*v+h);mixed=b0+h*z
+        return float(np.max((abs(radial)+np.hypot(radial,2*mixed))/2))
+    target=-float(np.mean(a0))
+    hmean=np.sqrt(target) if target>=0 else None
+    read=dict(current=h_current,unit_mean_speed_square=target,tolerance=tolerance,
+              mean_positive_op=None if hmean is None else op(hmean),
+              mean_negative_op=None if hmean is None else op(-hmean),
+              numerical_sampled_speed=None)
+    if target+tolerance<0:return read
+    hmin=np.sqrt(max(0.,target-tolerance));hmax=np.sqrt(target+tolerance)
+    low=-hmax;high=hmax;holes=[(-hmin,hmin)] if hmin>0 else []
+    # Spectral norm <= eta for [[A,B],[B,0]] iff B^2 +/- eta*A <= eta^2.
+    # Positive leading coefficients intersect intervals; negative ones remove
+    # open holes. A double root is retained at a closed boundary.
+    for sign in (-1.,1.):
+        eta=sign*tolerance
+        a=z*z+eta;b=2*(b0*z+eta*v);c=b0*b0+eta*a0-tolerance*tolerance
+        zero=a==0
+        if np.any(zero & (b==0) & (c>0)):return read
+        down=zero & (b<0);up=zero & (b>0)
+        if np.any(down):low=max(low,float(np.max(-c[down]/b[down])))
+        if np.any(up):high=min(high,float(np.min(-c[up]/b[up])))
+        disc=b*b-4*a*c
+        if np.any((a>0) & (disc<0)):return read
+        mask=(~zero) & (disc>=0)
+        aa,bb,cc,dd=a[mask],b[mask],c[mask],disc[mask]
+        q=-.5*(bb+np.copysign(np.sqrt(dd),bb))
+        x=q/aa;y=np.divide(cc,q,out=-bb/(2*aa),where=q!=0)
+        left=np.minimum(x,y);right=np.maximum(x,y);convex=aa>0
+        if np.any(convex):
+            low=max(low,float(np.max(left[convex])))
+            high=min(high,float(np.min(right[convex])))
+        if low>high:return read
+        concave=(aa<0) & (dd>0) & (right>low) & (left<high)
+        holes.extend(zip(left[concave],right[concave],strict=True))
+    h=low
+    for a,b in sorted(holes):
+        if a>=h:break
+        if h<b:h=float(b)
+        if h>high:return read
+    read["numerical_sampled_speed"]=float(h)
+    read["witness_rechecked_op"]=op(h)
+    return read
+
+
 def compact(rows):
     moment=lambda key:max(rows,key=lambda r:r[key])
     curvs=[r for r in rows if r["sampled_curvature"] is not None]
@@ -95,6 +153,7 @@ def measure(ang,reading,samples,dest):
     points,weights=leggauss(reading["radial_quadrature"]);cuts=np.linspace(0.,1.,reading["subintervals"]+1)
     rows=[];rings=[];jets={k:[] for k in JET_NAMES};center=.01
     def retain(j,xyz,row):
+        row["free_common_height_test"]=height_test(xyz,ang.prof.at(ang.t[j])[0])
         for k,v in zip(JET_NAMES,xyz,strict=True):jets[k].append(v[ids].copy())
         row["native_X_discrepancy"]=float(np.max(norm(xyz[0][native_ids]-ang.raw_X[j])))
         row["native_T_discrepancy"]=float(np.max(norm(xyz[1][native_ids]-ang.raw_T[j])))
@@ -123,7 +182,9 @@ def measure(ang,reading,samples,dest):
     table["outer_actual_second_form_l_m_n_in_material_coordinates"]=mat
     path=save_npz(dest,table)
     return table,dict(settings=reading,sampled_full_strip=compact(rows),outer=dict(record),rings=rings,
-                     comparison_jets=path,sampled_space_time_locations=len(rows)*ang.size,
+                     comparison_jets=path,retained_rings_with_no_sampled_common_height_at_1eminus6=sum(
+                         r["free_common_height_test"]["numerical_sampled_speed"] is None for r in rings),
+                     sampled_space_time_locations=len(rows)*ang.size,
                      complete_circuit_per_read=True,whole_strip_uniform_error_certified=False)
 
 
