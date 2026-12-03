@@ -9,7 +9,7 @@
 根blob b9484a599d60e395cafa7258690df32bca330fc2，题54ea7190110fd3437ef032ea4d51363d401ac264，私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。根18/1006f73068c9ed41dfcae933bf0b644e80345f44、私17/ba08d8db8f52656d10e3e9404530e98ed3172807已读diff遵守。
 native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536c151f272b9c。下一真pull≤10:00:52 UTC，rerun144132788349。attempt7双pull也成功，但H固定句被压缩导致未推，已恢复上面两句；今后不得删改句式。每次pull含失败/NFF均查双README，NFF即pull --rebase再推，无force；API不算pull。
 无附加电脑；根8小UTF8 API写，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；可重算数据只临时artifact，git存源/参数/run/hash，不进Release。内计时包含于外，不相加。
-[本次压缩前完整态](notes/2026-12-03-state-before-the-earlier-cap-and-regular-mass-continuation.md)串接旧态。active log-2026-12-03.md，旧log冻结。永久global维护GAPS/issue18。
+[本次压缩前完整态](notes/2026-12-03-state-before-the-directed-space-time-and-single-rim-tests.md)串接旧态。active log-2026-12-03.md，旧log冻结；永久global维护GAPS/issue18。
 
 ## 同一完整对象的目标与真正缺口
 
@@ -19,20 +19,19 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 ## 当前真实整帽：cut68后释放六区间
 
-[原8bf夹紧定义](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保6fd6全75圈到C=.326517005228893，真实单XYZ三迹Hermite+自由XYZ/极。原47062752065三网common .229534/.235838/.237566、全phase .53335/.54943/.54859、κD/10 1.316623。冻结8bf5d50bfcc8b64ee660d814d68e37fa4b8ee55795d27946c3ac228facffa8aa。
-首60列47064954150因新曲率峰拒零；[补全全phase/形状行47068223515](notes/R938-the-all-phase-separated-cap-direction-and-its-actual-thickness-budget.md)满步改善common .233299/phase .546018/κD1.314535；原逐项Pareto因非主动弦比略降仍选0，不能判60维无益。保存新plan60444f可读，不重原LP。
+[原8bf完整帽](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保全75圈；actual47062752065中网common .235838/phase .54943/κD1.316623。[全phase补行47068223515](notes/R938-the-all-phase-separated-cap-direction-and-its-actual-thickness-budget.md)满步common .233299/phase .546018/κD1.314535；逐项Pareto因非主动弦比略降选0，不能判无益。8bf与新plan60444f及源均见档，不重旧LP。
 [新47071443584/job144131619122实际](notes/R938-the-four-actual-early-cut-acceleration-steps-on-the-single-wide-waist-cap.md)：源6cb1d614，实际保原69圈至A=.30131541102249393，释放[A,C+.42]；真68/74完整3840三迹及新右3840圈，整桥+Jacobi加速度两零矩。4步真接受1/8,1,1/2,1；同系数三网common .181796/.182019/.183738、全phase .423524/.428666/.430392、κD/10 1.23646/1.23832/1.24907；fine D2.937683、有限rpair/D .085000，仍未过厚度。实际优化固定R=.30/D≤3预算，不等于每态精确D预算；两者均记录。
 新frozen2342/c5b2fbc0ef01f96139166b09965f49601dd87ba3ced7fd8389f843d0d32c6f5c，summary22723/5ed7ed9a，art15701542835/7846009/c6cb0b18。真右rim474518/58ba078b。左三主迹~1e−15但连续Xuu缝差2.69517e−5未包；独立480→960角导alias仍大，不能称全六jet通过。下一纯读新终态门峰/角能量/固定尾floor，扩真正全域自由，不重旧4步。
-原69圈r=.30四正常管门全已存标签positive，mins .022190/.146387/.032258/.022616，连续证待做；整新帽不能从此借reach。
+原69圈四门抽样均正；新连续两门检验见下，不能将肩部法管移给远帽。
 
 ## 同一wide肩：连续有限位置、真实解、双质量场
 
 [原连续全肩Gram已过1e−6](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)：47055245033全部角×74间隔/151cells至.326517005，严格≤7.711594597450042e−7；cut68≤2.667713731486599e−7。fine定义921728/6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3。原47049343096 12位置读已全存，禁止重跑；proof加密不等于真实同g精化。
 [真全腰精确至.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)有全周期r,s严格上下界和梯度续接，真上下肩+腰嵌入。全.3265精确尚未证。
-[转角mass比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)用U/V/logmass，速度±q/a−B primitive(rs)，不把尖梯度塞反应指数。[旧F实际47065501016](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)两级比较至.317319/.318469；cut68 fine U=.00246416,V=.14284668,d=7.37706e−5；末w_u/E∞大，非真爆炸，不重两读。
+[转角mass比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)用U/V/logmass处理速度差；旧F47065501016仅至.318469、非真实爆炸，仅读不重跑。
 [正则双场及真实Euclidean开发](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)：C=1/L,Y=p²m/L,J=meanC，C_t+hC_x+JY_x/p²=ZC，Y_t+hY_x+Jpp″C_x=ZY。全部EC/EY给SE3旋/平移缺陷，无残差角导；正交传播后回真u，Gram≤2δ+δ²；真实初腰保持。q=0的Jordan仍需另证。
-[47070013748两级实际](notes/R938-two-new-regular-mass-fields-reach-the-last-material-time-with-a-comparison-through-point-3219.md)：768/1536均生成全74段，fine初V .000716657、cut68 V=.0826066、比较至.321918才不足，末Cmin .3102/E∞ .05286。未定向，非true到底证。summary78230/969de24a，art15701131936/30183984/a5b6d788；fine五次场22958662/66bacd02。[3072实际47073733555](notes/R938-the-3072-mode-mass-field-reaches-the-full-marked-meridian-in-the-sampled-comparison.md)全74段采样比较PASS；真初U≤4.414e−7/V≤3.162e−5重播末V=.021368<Cmin.3104。新全时空有向检验（core5fdd45/entry0e30d5/cfgd014b/wfbe3628）已推触发：只读68MB冻结2c259与已有初值证，888时间盒×32768全角，3K残差保全，全部标量比较按连续顺序保存；待实际，非已证到底。
-[原F体坐标正常管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)用反对称ODE残差给全六jet，需至Fuuu/Ftuu，不需旧w_u/Gram重跑。源55a82d/cfg96bff/wf5117已启动1024全角格×全151时间盒定向四门，r=.30；47073687234全连续至60；68全BCD正，仅A26格未决。新证明内域只需BD、AC仅rim，拟补68端A。
+[47070013748两级实际](notes/R938-two-new-regular-mass-fields-reach-the-last-material-time-with-a-comparison-through-point-3219.md)：768/1536均生成全74段，fine初V .000716657、cut68 V=.0826066、比较至.321918才不足，末Cmin .3102/E∞ .05286。未定向，非true到底证。summary78230/969de24a，art15701131936/30183984/a5b6d788；fine五次场22958662/66bacd02。[3072实际47073733555](notes/R938-the-3072-mode-mass-field-reaches-the-full-marked-meridian-in-the-sampled-comparison.md)全74段采样比较PASS；真初U≤4.414e−7/V≤3.162e−5重播末V=.021368<Cmin.3104。新全时空有向检验（core5fdd45/entry0e30d5/cfgd014b/wfbe3628）已推触发：只读68MB冻结2c259与已有初值证，888时间盒×32768全角，3K残差保全，全部标量比较按连续顺序保存；run47078709083进行中，非已证到底。
+[六体法管](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)的[实际47073687234](notes/R938-directed-normal-strip-of-the-fixed-wide-waist-through-the-sixtieth-source-ring.md)已证r=.30双侧完整条带至60；至68连续BCD均正，A26格未决。[新两门定理](results/R938-two-interior-normal-tests-suffice-with-rim-data-and-one-support-inequality-closes-the-sphere.md)内域只需BD、AC只需边缘。单68末圈A已触发（1551ee/bcfa5a/b84d69），仅未决角格自适应，不重复旧内部测试；尚待实返。新闭球条件为全体|κ|≤1/r及Xh·Nh≥r|Nh|²、两轴极与极距，未在远帽验证。
 
 ## 全局工具与其他对象
 
