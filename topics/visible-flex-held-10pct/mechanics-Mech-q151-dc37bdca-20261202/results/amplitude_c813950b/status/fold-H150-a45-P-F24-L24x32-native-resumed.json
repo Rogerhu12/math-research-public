@@ -1,0 +1,11 @@
+{
+  "run_id": "47002812090",
+  "source_commit": "2d5d80fcb432abc105be6acd59d3cd055f055bd7",
+  "label": "fold-H150-a45-P-F24-L24x32-native-resumed",
+  "stage": "start",
+  "at_utc": "2026-12-03T03:01:38.736459+00:00",
+  "status": "running",
+  "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
+  "hashes": {},
+  "copied_small_files": []
+}
