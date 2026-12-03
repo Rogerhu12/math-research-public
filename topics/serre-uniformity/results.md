@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1855：全部实际有理点在低高度窗的统一计数**：[R1855](results/R1855-original-all-actual-low-height-Cartan-point-count.md) 可变消失阶的真实约束矩阵仅 $O(ps)$ 行，逐次小截面总量为 $O((ps^2+p^2)\log p)$。结合完整R的算术下界及原周期给的线性高度下界，得 $H\le cp\log p$ 时实际非CM粗有理点至多 $Cp(1+H/\log p)$；特别 $H=o(p\log p)$ 时为 $o(p^2)$。公共零点、球体积及每个实际商域均保留，不能据此排孤点。
+
 - **R1854：小截面例外除子、全点导数高度与全族超额总量**：[R1854](results/R1854-original-small-sections-base-divisors-and-total-height-budget.md) 原有理核格的逐次极小给 $d-k$ 个小截面及次数至多 $2k$ 的公共基除子；其有理点总高度由正确的几何范数控制。首个非零 Serre 导数连同新增权数支付每个例外点，得 $\log D\ll h/p+\sqrt{ph\log p}+p\log p$。全族正超额之和至多 $Cp^3\log p$，不依赖固定曲线有理点有限性；仍未排变化p孤点。
 
 - **R1853：全部实际整层同一曲线、全 R 与尖点分数极阶**：[R1853](results/R1853-original-all-Cartan-levels-and-full-bad-support-height.md) 对 $M=\prod p^{d_p}$ 精确计指标、所有尖宽和粗椭圆点；原有理点的一个完整小整系同时控制分母、四阶及三阶实际坏位。全轨道首一式在包括坏水平素数的所有分母处给 $s\,v_q(b)/M$ 整除。得 $\log R\ll h(j)(\log\log(3M))^5/M+\mu\log(2M)$，保全部实际深度且不要求同一K。单层内型支撑另得p²斜率，但不可当全D。
