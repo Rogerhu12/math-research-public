@@ -1,0 +1,25 @@
+{
+  "source_script": "scripts/r938_position_witnesses_on_a_returned_full_negative_piece.py",
+  "source_git_blob": "1b322d9d51457324cf164c91032d54ccf9315579",
+  "dependency_blobs": {
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
+    "scripts/r938_complete_negative_cauchy_piece_of_the_returned_shared_axis_material.py": "a888c67b8b79b4fa714dfcb36bb9e39f398d0051"
+  },
+  "parent": {
+    "run": 47032910983,
+    "job": 144001888284,
+    "artifact": 15685072206,
+    "zip_bytes": 1966775,
+    "zip_sha256": "56e7762c1d2132b062d9c90153aa7dbb0630e284065f547e8e17340a0966a850",
+    "summary_bytes": 8471,
+    "summary_sha256": "6a9c7930858bc144411fd939fbd47d7de5c28faf478d39f768ff49f0761d226f",
+    "files": [
+      {
+        "name": "full-negative-0-live-prefix.zip",
+        "bytes": 2005209,
+        "sha256": "ead230bcf1b31fc7a98989347f5073951282050f90f50afd82ddcfb1c1b3d753"
+      }
+    ]
+  },
+  "scope": "Independent physical position, shape, and finite-label tests on the 38 genuine retained rings of the failed development. Zero new PDE stages. All curvature enclosures conditional on actual position errors."
+}
