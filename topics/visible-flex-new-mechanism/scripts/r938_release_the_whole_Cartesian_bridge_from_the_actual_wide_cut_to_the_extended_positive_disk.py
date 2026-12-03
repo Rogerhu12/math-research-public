@@ -37,13 +37,19 @@ def previous(cfg,root,doc):
         raise ValueError('Missing the paid first-circle witness')
     ds=cfg['disk']
     receipt=json.loads(old.checked(root/'disk',ds['summary']).read_bytes())
-    if not any(a['extent']>=cfg['design']['pole_time']-cfg['design']['right'] and a['proves_entire_hard_disk_unclipped']
-               for a in receipt['refinements'][1]['hard_extent_rational_bounds']):
-        raise ValueError('Original physical disk bound does not enclose this hard part')
     D=trace.restore_disk(old.checked(root/'disk',ds['field']))
     opt=cfg['design']
+    overlap_arc=opt['pole_time']-opt['right']+opt['hard_collar']
+    bounds=[rec for rec in receipt['refinements'][1]['hard_extent_rational_bounds']
+            if rec['covered_through_arc']>=overlap_arc and rec['proves_entire_hard_disk_unclipped']
+            and Fraction(rec['upper_radius'])<Fraction.from_float(opt['clip_start'])]
+    if not bounds:
+        raise ValueError('Original rational position bound does not enclose the complete hard overlap')
+    doc['authenticated_disk_bound']=min(bounds,key=lambda rec:rec['covered_through_arc'])
     if not opt['right']>=opt['pole_time']-.5 or not opt['pole_time']-opt['right']+opt['hard_collar']<=.5:
         raise ValueError('Actual hard overlap beyond studied polar arc')
+    if Fraction.from_float(opt['ball'])>5*Fraction.from_float(opt['reach']):
+        raise ValueError('Exact centered ball exceeds intended reach budget')
     if not Fraction.from_float(opt['clip_start'])>Fraction(cfg['old_D_upper'])/2:
         raise ValueError('New clip cuts old bounded body')
     out=[];errs=[]
@@ -127,7 +133,7 @@ def assess(groups,seeds,model,c,disk,cfg,save_as=None):
         shared_physical_times=len(unions),files=files,clocks=clrec)
 
 
-def work(groups,seeds,model,opt):
+def work(groups,seeds,model,opt,focus):
     times={}
     for idx,a in enumerate(groups):
         for j in np.flatnonzero(a.free):
@@ -135,16 +141,20 @@ def work(groups,seeds,model,opt):
     avail=sorted(times)
     x=np.asarray(opt['radial_breaks'])
     wants=list(model.a+model.width*np.r_[x,(x[:-1]+x[1:])/2])
-    wants+=list(np.linspace(model.a,model.b,opt['work_rings']))+opt['additional_work_latitudes']
+    wants+=list(np.linspace(model.a,model.b,opt['work_rings']))+opt['additional_work_latitudes']+list(focus)
     all_times=sorted(set(min(avail,key=lambda t:abs(t-q)) for q in wants if model.a<=q<=model.b))
     blocks=[];tv=[];th=[];ids=[]
     for i,t in enumerate(all_times):
         # Use an actual complementary angle source at duplicate physical radii as well.
-        choices=sorted(times[t],key=lambda v:-len(groups[v[0]].u))[:2]
+        choices=sorted(times[t],key=lambda v:-len(groups[v[0]].u))
+        if t not in focus:choices=choices[:2]
         for ix,j in choices:
             a=groups[ix];n=len(a.u)
             count=min(n,max(16,opt['working_angles']//len(choices)))
             pick=np.unique(np.floor((np.arange(count)+(.27 if len(choices)>1 and ix==choices[-1][0] else 0))*n/count).astype(int))
+            if t in focus:
+                extras=[int(np.argmin(abs(np.angle(np.exp(1j*(a.th[j]-ang)))))) for ang in focus[t]]
+                pick=np.unique(np.r_[pick,np.array(extras,dtype=int)])
             blocks.append(seeds[ix][:,j,pick]);tv.extend([t]*len(pick));ids.extend([i]*len(pick));th.extend(a.th[j,pick])
     base=np.concatenate(blocks,axis=1);t=np.asarray(tv);u=np.asarray(th)
     design=model.design(t,u)
@@ -157,11 +167,23 @@ def linear_position(design,c,model):
 
 
 def fit(groups,seeds,model,c,disk,cfg,out,doc,save):
-    opt=cfg['design'];base,t,u,ids,des=work(groups,seeds,model,opt)
-    doc['work']=dict(sites=len(t),radii=int(max(ids)+1),unknown_cartesian=model.n,
-        zero_donors_at=[model.a,model.b],rank_witness_times=sorted(set(t)))
+    opt=cfg['design'];tried={}
     oldvalue=assess(groups,seeds,model,c,disk,cfg)
     for tag,stage in enumerate(opt['stages']):
+        if stage in tried and np.array_equal(c,tried[stage]):
+            doc.setdefault('skipped_identical_linearizations',[]).append([tag,stage]);save();continue
+        tried[stage]=c.copy()
+        focus={}
+        for key in ('k','flow','phase','common'):
+            point=oldvalue[key][1]
+            if point is None or (isinstance(point,list) and isinstance(point[0],str)):continue
+            if key=='common':ti=float(point);angles=[]
+            elif key=='phase':ti,ang1,ang2=point;angles=[ang1,ang2]
+            else:_,ti,ang,_=point;angles=[ang]
+            if model.a<ti<model.b:focus.setdefault(ti,[]).extend(angles)
+        base,t,u,ids,des=work(groups,seeds,model,opt,focus)
+        doc['work']=dict(sites=len(t),radii=int(max(ids)+1),unknown_cartesian=model.n,
+            zero_donors_at=[model.a,model.b],rank_witness_times=sorted(set(t)),active_sites=focus)
         raw=base+linear_position(des,c,model)
         direction,info=cart.compute_step(raw,model,c,ids,t,u,des,opt,stage)
         # Measure the actual six-jet radius of this proposal before choosing an amplitude.
@@ -210,6 +232,7 @@ def fit(groups,seeds,model,c,disk,cfg,out,doc,save):
             save()
         if picks:
             _,row['accepted'],c,oldvalue=min(picks,key=lambda v:v[0]);doc['accepted_steps']+=1
+            doc['latest_accepted_member']=row['trials'][row['accepted']]['state']
         doc['last_completed_stage']=tag;save()
     return c
 
@@ -233,7 +256,10 @@ def main():
             got=assess(groups,seeds,model,c,disk,cfg)
             doc['seeds'].append(dict(decay=decay,rim=read,whole=got));save()
             if best is None or got['combined_score']<best[0]:best=(got['combined_score'],decay,lift,seeds)
-        _,decay,lift,seeds=best;doc['selected_decay']=decay;save()
+        _,decay,lift,seeds=best;doc['selected_decay']=decay
+        doc['selected_seed_definition']=old.record(out/'restored-spatial-seed-and-right-trace-correction.npz',
+            coefficients=c,decay=decay,left=model.a,right=model.b,**{f'right_trace_{k}':z for k,z in enumerate(lift.coeff)})
+        save()
         c=fit(groups,seeds,model,c,disk,cfg,out,doc,save)
         doc['state']=old.record(out/'free-Cartesian-bridge-from-cut68-to-the-actual-hard-polar-disk.npz',
             coefficients=c,normalized_radial_knots=model.knots,left=model.a,right=model.b,shared_derivative_orders=cart.ORDERS,
