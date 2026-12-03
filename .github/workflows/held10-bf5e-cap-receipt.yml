@@ -1,0 +1,63 @@
+name: Read the paid bf5e complete cap receipts
+on:
+  push:
+    paths:
+      - .github/workflows/held10-bf5e-cap-receipt.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  receipt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+      - name: Actual pull and current rules
+        shell: bash
+        run: |
+          HELD10_PREVIOUS=$(git rev-parse HEAD)
+          git -c gc.auto=0 pull --ff-only origin main
+          git rev-parse HEAD
+          git diff "$HELD10_PREVIOUS" HEAD -- README.md topics/visible-flex-held-10pct/README.md
+          test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+      - uses: actions/github-script@v7
+        id: paid
+        with:
+          script: |
+            const a = (await github.rest.actions.getArtifact({...context.repo, artifact_id:15690814917})).data;
+            if (a.expired || a.workflow_run.id!==47047430486 || a.workflow_run.head_sha!=="0d15e6e1cd99f1dadbc91c86d5f7df249f6304c2" || a.digest!=="sha256:11017903ddb9a23c524b2e7946b1c28f3add4552ee89a7b7813f49d99ae5dab4") throw new Error("Paid complete cap identity changed");
+            core.setOutput("name", a.name);
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47047430486
+          name: ${{ steps.paid.outputs.name }}
+          path: ${{ runner.temp }}/paid-cap
+      - name: Read existing complete core and exact totals without recomputation
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, json, hashlib
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"paid-cap"
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          wanted={"complete-summary.json":"44a1267758044959b551881dc7e4825ee14ec13a6f135e4763ceaf7bfc079b1d","annulus/inner-interface.json":"66a4b4c0b189cb9c66bbf68eb737c45b7bdbf53ed4dd31adf6ca0ae5e16e6ccb","outer-centered-bridge.json":"67b4e496e1dcfa48025269d695d7f11011997abdd281d184f174234d2b48d6e0"}
+          for p,s in wanted.items(): assert sha(root/p)==s, p
+          summary=json.loads((root/"complete-summary.json").read_text())
+          interface=json.loads((root/"annulus/inner-interface.json").read_text())
+          assert summary["core"]==interface["core"]
+          print(json.dumps({"stage":"paid_bf5e_core_receipt","core":summary["core"]},separators=(",",":")))
+          for name in ["annulus/inner-bridge.json","annulus/outer-bridge.json","outer-centered-bridge.json","collar/receipt.json","collar/lift.json"]:
+              value=json.loads((root/name).read_text())
+              print(json.dumps({"stage":"paid_bf5e_exact_receipt","file":name,"sha256":sha(root/name),"exact":value.get("exact"),"corrected":value.get("corrected"),"display":value.get("display")},separators=(",",":")))
+          print(json.dumps({"stage":"paid_bf5e_original_source","source":(root/"source.txt").read_text(),"additional_pull_heads":(root/"readme-pull-heads.txt").read_text() if (root/"readme-pull-heads.txt").exists() else "", "readme_diff":(root/"readme-diff.txt").read_text()},separators=(",",":")))
+          PY
