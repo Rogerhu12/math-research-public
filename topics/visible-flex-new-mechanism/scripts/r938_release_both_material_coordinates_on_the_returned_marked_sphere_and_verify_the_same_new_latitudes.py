@@ -58,12 +58,13 @@ def compact_groups(groups,which=False):
     return result
 
 
-def read(groups,bases,I,F,c,ref,disk,op,write=None):
+def read(groups,bases,I,F,c,ref,disk,op,write=None,parent_only=False):
     r=op['reach'];mx=[0.,None];kk=[max(float(max(abs(disk.polar))),op['prefix_shape']),None]
     fl=[.23*(disk.height-r),None];D=[max(op['prefix_D'],2*disk.height),None]
     rings={};points=[];normal=[];members=[];maxinverse=0.;minarea=1.e8;delta=[0.]*6
     for n,(g,B) in enumerate(zip(groups,bases,strict=True)):
-        src,J,err=w.source_and_fixed_latitude(g,B,I,F,c)
+        if parent_only:src,J,err=g['J'],g['J'],0.
+        else:src,J,err=w.source_and_fixed_latitude(g,B,I,F,c)
         maxinverse=max(maxinverse,err);t=g['t'];u=g['theta']
         H=ref.at(t);strain,G,e=w.metric(J,H[:,None,:])
         A,gs,N,area,k,_=w.geometry(src);minarea=min(minarea,float(area.min()))
@@ -148,6 +149,9 @@ def main():
         bases=[I.originals(g) for g in groups];small=compact_groups(groups)
         sliced=[B[:,g['ids']][:,:,g['cols']] for g,B in zip(small,bases,strict=True)]
         def review(x):return read(small,sliced,I,F,x,ref,disk,op)
+        doc['old_body_on_new_fixed_metric']=read(groups,bases,I,F,c,ref,disk,op,parent_only=True)
+        doc['full_atlas_zero']=read(groups,bases,I,F,c,ref,disk,op)
+        doc['reference_derivative_fractions']=ref.bound_fractions
         zero=review(c);doc['new_atlas_zero']=zero;current=zero;save()
         for stage,policy in enumerate(op['policies']):
             angles=[v[1][1 if len(v[1])>2 else 0] for v in (current['curvature'],current['fixed_common']) if v[1]]
