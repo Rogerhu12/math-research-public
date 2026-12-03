@@ -2,6 +2,14 @@
 
 ## 新增结论
 
+- [R282](results/R282-common-full-spatial-step-and-own-lobatto-return.md)：完整空间联解的新bf82原双方真实返回；自己626环全Gram<3.477287e−12、锥K<.400544243。肩32/cubic切向位置峰降至6.28381e−11，同词48/290六阶有号有限Gram1.973e−12，但真实切向位置反升；后继必须在高层自己线性化。
+
+- [R281](results/R281-the-5d3a-continuous-spatial-annulus-and-its-actual-period-defects.md)：5d3a自己626全环、整个领、准确Frenet端、真实深域及双桥齐全，整张C²嵌入帽metric<6.424557e−10、标后K<3.3264。外桥主项仍为保守绝对残差传播，不是误差下界。
+
+- [R280](results/R280-new-common-cap-local-response-and-turn-attribution.md)：同5d3a原帽72+6全解析方向及六空间jet，原primal字不变；独立原程序缩步核对通过。旧FD转角由其DN差主导，但连续场精化改变该读值，后续改用原quintic全Jac。
+
+- [R279](results/R279-original-full-cartesian-jet-shape-response.md)：同5d3a原肩1024射线×72方向×六完整空间端口解析响应；真全/半步的位置、径导、混导约四倍缩放，全频角导未同样达标，截频仅作诊断。
+
 - [R278](results/R278-analytic-common72-original-cap-and-shoulder-return.md)：全解析72形状的新5d3a同字原帽/肩实返，帽DN约.294倍、肩端L2约.224倍；全空间峰和各反升均照录，自身全外锥K<.400556514，不冒完整闭族。
 
 - [R277](results/R277-the-original-meridian-has-consistent-rational-taylor-enclosures.md)：原TrueTurns物理r/r′/r″同源14/13/12阶有理Taylor，827闭格含6真分段带；原material五次warp另明示，供实际R250全肩证。

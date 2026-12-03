@@ -100,7 +100,7 @@ $
 
 ## 固定参考角上的六变量试场入口
 
-[fixed_chart_signed_body.cjs](../scripts/resume_980f70e5/fixed_chart_signed_body.cjs) 给后验验证构造有限试场。它在固定均匀 $\xi$ 网格求角谱导，把六个左侧 $\mathcal D z$ 改写为 $z_\ell-(V/J)z_\xi$，因此推进时保留全部 $+(V/J)z_\xi$。原 $M,N$ 由传入节点及传入原径导数词作三次 Hermite，$r,r',r''$ 仍由原剖面入口给出。函数要求真实自由赤道的所有左 $M$ 字为零，并从零 $e,v$ 开始。它不调用内部逆角；原图 $q,q_\xi$ 直接从全部固定参考词求值。传入的全场均值修正一并用于 $N,L,f,k$。
+[fixed_chart_signed_body.cjs](../scripts/resume_980f70e5/fixed_chart_signed_body.cjs) 给后验验证构造有限试场。它在固定均匀 $\xi$ 网格求角谱导，把六个左侧 $\mathcal D z$ 改写为 $z_\ell-(V/J)z_\xi$，因此推进时保留全部 $+(V/J)z_\xi$。原 $M,N$ 由传入节点及传入原径导数词作三次 Hermite；若传入 R259 原六阶 dense 字，则全部原 bubble 同时保留，$r,r',r''$ 仍由原剖面入口给出。一般真自由赤道初值为 $e=(0,M(0),0),v=0$；入口保留所有原左 M 字，只有它们确实全零时才用零 e。它不调用内部逆角；原图 $q,q_\xi$ 直接从全部固定参考词求值。传入的全场均值修正一并用于 $N,L,f,k$。
 
 例如在原肩入口的 bodyReader 参数中传入 `fixedChartBody(eq,{hex,rays:512})`，另保留原 `freeGeometry` 参数。回传明写为有限试场，径步、角格和这些点上的 Gram 数不冒连续证。可用 `onCell` 保存自己试场以供上面的完整残差多项式检查；生成数组不入 git。
 
