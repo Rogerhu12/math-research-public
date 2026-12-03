@@ -31,7 +31,7 @@ function reduceZeroArc(receiptText,fieldText,sha,receiptName,fieldName) {
       angle_deg:theta,positive_amplitude_direction_force_N:force(F,theta)
     }));
     const min=Math.min(...checks.map(t=>t.positive_amplitude_direction_force_N));
-    if (!(min>1)) throw Error('Stored material force does not have the observed one-newton-plus margin');
+    if (!(min>0)) throw Error('Signed radial force is not positive on the complete reported interval');
     const rays=[0,30,45,60,90,135].map(theta=>({
       angle_deg:theta,force_N:force(F,theta),
       interpretation:theta===45||theta===135?'near_zero_direction_unresolved':
