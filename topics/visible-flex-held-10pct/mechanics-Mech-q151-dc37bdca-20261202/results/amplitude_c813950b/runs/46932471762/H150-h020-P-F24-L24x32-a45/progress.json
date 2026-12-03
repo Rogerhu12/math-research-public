@@ -5,12 +5,15 @@
   "level": "P-F24-L24x32",
   "mode": "fixed",
   "label": "H150-h020-P-F24-L24x32-a45",
-  "at_utc": "2026-12-03T04:35:27.384638+00:00",
-  "elapsed_s": 180.89464306300002,
+  "at_utc": "2026-12-03T04:38:32.041673+00:00",
+  "elapsed_s": 365.551676941,
   "process_returncode": null,
-  "output_lines": 1,
+  "output_lines": 4,
   "last_output": [
-    "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 49.452982664108276}"
+    "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 49.452982664108276}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.0034988011536641033, \"residual\": 2.030278714547878e-08, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.95, \"direction\": \"from_A\", \"U_J\": 0.0033108468689059148, \"residual\": 2.8860154042294325e-09, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 45.0, \"fraction\": 0.9, \"direction\": \"from_A\", \"U_J\": 0.003137532887496894, \"residual\": 1.9316884993854304e-09, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
