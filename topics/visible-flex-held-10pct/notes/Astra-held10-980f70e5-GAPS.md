@@ -289,7 +289,7 @@ $$
  \widehat\delta_z(\theta)(1+\psi_\theta(\theta))\,d\theta.
 $$
 
-完整零频组合、Jacobian、C⁰余量及算术/截取误差均需付费，不能用raw角平均替代，也不能假设C⁰误差本身均值为零。当前均值/centered联合实际消费者尚待运行；已经发表的公式和参数接线不冒作其回执。
+完整零频组合、Jacobian、C⁰余量及算术/截取误差均需付费，不能用raw角平均替代，也不能假设C⁰误差本身均值为零。同场联合消费者现已真实完成：[run `47072135879`](https://github.com/Rogerhu12/math-research-public/actions/runs/47072135879)、job `144133972580`，artifact `15700534383`，ZIP `e641712066560bfd7cf5254383f5cfd5f5855fccc23a2ace4229ca9fd9734ffc`。已亲读原job JSON：receipt `fc6ca1333d461c4e37e5340621fefc94d761ed2080dd041ec1fd175cc9aa4a38`，finite centered包 `6569109220c42abe0ca1e6f2f261eb2af59497a859120aa37587ee081573bdc0`；源 `574b341156b2adf2746b3809a0720af372a3d573dc7a42d4a9428efd605788c2` 与原packet `7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc`、同6955/bf5e/shared、准确cut均绑定。它复用已付18+12原组合和真实BVP，输出 $d_*$ 的准确有理区间、完整九jet及N/T分解的真实后验，未求新场。不能再把这项记为仅有公式或待执行；但输出的 `bridge_constructed` 和 `closed_surface_complete` 均为false，实际桥与全图仍待。
 
 这个 $d_*$ 在整个 $t\in[0,1]$ 中是**同一个常数**：R212把未标记图变为 $R_{\alpha}Y\circ P_{-\alpha}$，绕 $z$ 轴的 $R_\alpha$ 与 $d_*e_z$ 平移交换；完整physical-$u$平均在 $u\mapsto u-\alpha$ 下不变。cut远离四标，故不再逐时选位或引入一个新的时间未知量。下半面由已放置的未标记上半面镜像，放置符号随镜像，标记仍严格北三南一。
 
@@ -409,3 +409,5 @@ larger的[R1303全频有限角逆](../../visible-flex-larger-amplitude/results/R
 09:08 UTC 已全文读new-mechanism更新HANDOFF（blob `5c430fec0e2ab83826537df602bf2c5bf3b7d5e4`）及上述C²圆判据、全域面积矩、零宽腰重插三篇；核一手Myers–Steenrod正则性原文。exact/larger的HANDOFF仍为ca30b795/04a8224f，issue18/19尚无新的外部回信。新全局工具均有明确未付前提，没有把当前固定问题拆成更多场或删除G。
 
 09:10 UTC 又全文核R1303所有九节及R295两轴note新增§10（blob `d97c64bae19fb28bcbffc14861091e18c3f473e4`）。后者的空间skew/Gram新公式仍严格使用同原packet、同姿态、同physical-$u$居中及完整删除费用，实际consumer待返；只记定义/量词，无新增局部计算或提前抵销真实桥。issue18评论 `7373260891` 已同步前述三篇全局工具的准确前提。
+
+09:16 UTC 独立读combined消费者run47072135879的完整job原JSON及artifact元数据，已在§5.1登记正式真均值/九jet实际回执。其云09:02:56真实pull头为 `02be5ca20e5910328b3647b68469ac64c2c0cfac`，双规空差。09:15:29本机恢复探测仍在执行器启动前失败，没有实际git操作；最新成功pull基线不变。本题H当前 `a35e1aa3f55cc8ec24ec9b34b0c27114e3b6584d` 已全文核，已付帽/肩/几何与G范围一致；topic README原blob97184886无变。issue19评论 `7373358210` 先行同步了正式 $d_*$ 与全时量词。
