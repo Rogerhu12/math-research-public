@@ -54,10 +54,12 @@ def exact_or_portable(a,source,dest):
     dest.mkdir(parents=True,exist_ok=True)
     worker=copy(a)
     worker.out=dest
-    if m['status']=='solved':
+    solved=m['status']=='solved'
+    if solved:
         fold.trusted_parent(m)
-        return previous.portable(worker,a.fold_plan,source)
-    require(m['status'] in resumable,'Physical stop cannot be promoted to a numerical continuation')
+        if m['order']==5:
+            return previous.portable(worker,a.fold_plan,source)
+    require(solved or m['status'] in resumable,'Physical stop cannot be promoted to a numerical continuation')
     base=fold.FreeShell(a.cache,*a.fold_plan['original_grid'],a.fold_plan['seed_h_mm'],grid_dir=a.fresh_native_grid)
     shell=fold.nested_shell(base,m['K'])
     raw=cp.grid_identity(shell)
@@ -77,8 +79,39 @@ def exact_or_portable(a,source,dest):
             cp.max_relative(shell.gauge,e['gauge'])<=1e-9 and np.max(abs(shell.gauge@x))<1e-8 and
             abs(shell.natural_C-m['natural_C_mm'])<=1e-10 and
             np.max(abs(off+rows@x-[m['C_mm'],0.]))<1e-8,'The partial physical field or original ring moved')
-    new['portable_partial']=dict(archived_checkpoint=radial.sha(p),old_grid=old,physical_checks=proof,
-                                 mathematical_native_axes=axes,stationarity_claimed=False)
+    replay=None
+    if solved:
+        require(m['order']==3,'Unexpected solved stage selected for a portable G3 replay')
+        spec=next(r for r in a.fold_plan['rules'] if r['order']==m['order'])
+        shell._geom=fold.Q151Geometry.from_cache(a.cache)
+        fold.wall(shell,m['h_mm'])
+        rule=radial.RadialRule(shell._geom,m['order'],spec['angular'],spec['cap_panels'])
+        signed=m['axes']
+        require(rule.meta['order']==signed['order']==3 and rule.meta['cap_panels']==signed['cap_panels']==16 and
+                rule.meta['nt']==signed['nt']==128 and rule.meta['u_sha256']==signed['u_sha256'] and
+                rule.meta['original_shoulder_knots_sha256']==signed['original_shoulder_knots_sha256'] and all(
+                rule.meta['axes'][ch]['edges_sha256']==signed['axes'][ch]['edges_sha256'] and
+                rule.meta['axes'][ch]['nodes']==signed['axes'][ch]['nodes'] for ch in ('shoulder','cap')),
+                'The signed G3 spans or angular controls changed')
+        obs,g,_=radial.SplitQuadrature(shell,rule,False).evaluate(x)
+        _,_,_,_,_,lift,D,_=solver.control(a.angle,True)
+        projected=D.T@g
+        raw=dict(energy_J=obs['total_J'],membrane_J=obs['membrane_J'],bending_J=obs['bending_J'],
+             mid_abs=obs['quadrature_mid_abs'],exterior_abs=obs['quadrature_exterior_abs'],
+             interior_abs=obs['quadrature_interior_abs'],min_area_ratio=obs['min_area_ratio'],
+             registration_min_eigen_mm2=shell.strains(x)['registration_min_eigen_mm2'],
+             force_N=float(lift[:,0]@g),projected_inf=float(max(abs(projected))),projected_l2=float(np.linalg.norm(projected)))
+        observation=m['latest_observation']
+        replay={}
+        for k,v in raw.items():
+            tol=1e-9 if k in ('force_N','projected_inf','projected_l2') else 1e-7*max(abs(observation[k]),1e-12)
+            require(np.isfinite(v) and abs(v-observation[k])<=tol,'The saved G3 field failed replay on its own rule: '+k)
+            replay[k]=dict(current=v,signed=observation[k],absolute_difference=abs(v-observation[k]))
+        require(raw['projected_inf']<=m['solver_tolerances']['inner'] and abs(raw['force_N'])<=m['solver_tolerances']['force'],
+                'Original solved G3 field lost source stationarity')
+    new['portable_same_field']=dict(archived_checkpoint=radial.sha(p),old_grid=old,physical_checks=proof,
+                                 mathematical_native_axes=axes,source_order=m['order'],solved_same_rule_replay=replay,
+                                 partial_stationarity_claimed=False)
     newpath=cp.save_state(dest,x,new,e)
     restored,_,_=cp.load_state(newpath,radial.sha(newpath),fold.SCHEMA,a.plan_sha)
     require(np.array_equal(x,restored),'Portable recovery changed the partial Cartesian coefficients')
