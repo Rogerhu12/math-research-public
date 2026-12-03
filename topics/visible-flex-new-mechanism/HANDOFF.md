@@ -6,7 +6,7 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 04:34:28 UTC / baa36ff014b95be22b326971b0817dd742f30761**。
 私库最近实际终端 pull 为 **2026-12-03 04:34:25 UTC / 2e55ed58ae6e70324be4b9090f0ad5ddf4855b75**；QUEUE本会话2026-12-02进行中。
-native main ARM47021485049/144011977102在04:34:25实pull，NFF即rebase04:34:28复核双规，04:34:30推e902817a；art15686271300/965/ZIPe4d1c3d2。0科学/QUEUE进行中，下一≤05:34:28 UTC。旧x64 attempt4因staging范围不合于pull前退出，0实pull；旧失败与03:08迟3m32保archive/log。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
+native main ARM47021485049/144011977102在04:34:25实pull，NFF即rebase04:34:28复核双规，04:34:30推e902817a；art15686271300/965/ZIPe4d1c3d2。0科学/QUEUE进行中，下一≤05:34:28 UTC。04:59已请求main ARM attempt4/job144023134098但仍queued；2026-12-03 05:21:53 UTC另首发main-only x64实际同步，0科学，未把请求或API读取算pull。旧x64 attempt4因staging范围不合于pull前退出，0实pull；旧失败与03:08迟3m32保archive/log。根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force。根8小UTF8 API；无附加电脑，科学只公开Actions。
 [本次压缩前完整态](notes/2026-12-03-state-before-both-complete-negative-fields-and-original-ruling-ends.md)及其全部archive链保留旧哈希/失败/成本；open历史仍有效。active log-2026-12-03.md；旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含外时不相加。
 
 
