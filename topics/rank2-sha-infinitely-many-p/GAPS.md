@@ -139,3 +139,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ### R1116：完整角色与Hall迹必须作用在同一原类
 
 未Hall的实际scalar-line上，完整算术权的首local unit quotient在1−O(1/p)比例非零；原dyadic/137 cusp常数已支付。每个odd-order projective quotient的同一首导数却因精确root-number在特征0消失。R1112的Hall非幂因此只能从更深局部坐标或其它完整角色体现；这两条不同的存在结论不能合并为指定ω的terminal导非零。
+
+### R1117：真正上端整坐标非零仍须配可用精度
+
+同一原Hall单位的B、C及ray转移已在Qbar上独立，真terminal D后亦然；首CW原点消失和这个非零除点读数没有冲突。Brumer不给随p、ℓ变化的估值界。p∥ℓ+1时可用精度仅一，B、C均可被p整除；增大深度会改变辅助单位，不能将固定单位的有限估值直接沿用。

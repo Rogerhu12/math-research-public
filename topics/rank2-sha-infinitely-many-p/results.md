@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1117（已证明）**：[原Hall单位的两局部对数坐标在代数数上联合线性独立](results/R1117-both-original-hall-unit-logarithmic-coordinates-are-linearly-independent-over-algebraic-numbers.md)。任意允许p∥ℓ+1及P∈Q[C_p]、P(ζ_p)≠0，真实B、C=(A^σ−(1+p)B)/p²的前p−1个ray转移共2(p−1)个值在Qbar上线性独立。原full conductor Fourier与Brumer只在全局units⊗Qbar上用；σ同时作用Teich系数使A^σ与B来自不同Δ角色。真D、二阶J及两balanced产品均保。故指定上端整坐标特征0非零、C/B超越，但缺模p或可用深度的估值界。
+
 - **R1116（已证明）**：[原完整算术角色在几乎每条未取Hall迹的scalar-line上首局部值非零](results/R1116-the-full-arithmetic-character-has-a-nonzero-first-local-value-on-almost-every-original-scalar-line.md)。固定weight-one微分H的真实Tate cusp为12·56·χ(−ab)·136·B₁(1/4)≠0，所有原dyadic/137标记均保；其modp零点O(1)。原全标supersingular谱给1−O(1/p)条实际ℓ-lines的balanced乘积U₁/U₂非零，ℓ可取poly(p)。每个odd-order Hall coset的同一一阶值却在特征0精确为零，因原中心root sign−1；没有把未取迹的fullψ非零与R1112取迹后的多角色非零合并。
 
 - **R1115（已证明）**：[全部原普通分支在每个wild余类上的测度独立](results/R1115-all-wild-residue-measures-of-the-original-ordinary-branches-are-independent.md)。Howe的真实圆作用保每个单位球投影为整Katz函数，固定cusp系数及CM满Cartan/Chebotarev给每球modp非恒。Hida分离全部实际旋转，得e=p^t层全部e(p−1)/4条restricted measures在Fpbar上线性独立，且在每个更小球仍独立；点乘连续权精确保最小估值。各原H_a的Cartier层维e，故modp超越；所有divided derivative系列均μ=0。指定H′_0(0)仍可因总质量抵消而零。

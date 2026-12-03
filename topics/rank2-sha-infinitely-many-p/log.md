@@ -37,3 +37,5 @@
 - 2026-12-03 21:28:39 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1115，并由cm代理独核Howe的physical/dual基、所有Tate cusp的频率作用及有限Igusa层modp下降。直接读Lombardo Th6.6(i)完整Cartan条件、Hida Th3.20与Christol原文入口；det L与trace非零在同一G_K元素兼容。μ₄四项和、实际u^r旋转的复绝对值分离、Cartier三角基变换和有限系数域还原均核完。私库21:21:09真实pull至5845825c07fb00aae689b5a754f3765c6bfc623d，README无变、QUEUE正确；未以备用clone替代pull。主中心尚未闭。
 
 - 2026-12-03 21:32:30 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1116原全orbit的dyadic χ(xy)、Tate θ的12次及7floor(7y)−21、Bernoulli全sum和primitive cusp行。根再读R1082原divisor及完整weight-one Fourier计算；真实balanced Σb₁(a)a=−ε⁻¹/2、unit-filtration非幂和原full-level谱保同一个CM方向。ℓ≡p³−p²+p−1 modp³同时保vp(ℓ+1)=1和ℓ≫p²。原odd Hall coset的完整特征0首导零作为旧限制保留，不混作主目标进展。
+
+- 2026-12-03 21:43:45 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐核R1117，usual代理独核原local lattice (2)、F/Q分解群及σ(w₀)=w₀。σ同时对Teich和δ作用，reindex保eω；B来自eωᵖ，全局单位空间的两字符直和后才用Brumer，绝未用Qp系数Leopoldt单射。直接读Rousseau的Brumer定理全文及原Brumer论文入口；R1093 full-conductor证明不依赖先前density处方。D、J在ζ_p的实际值与balanced双投影已核；有限估值尚不付可用p精度。补记R1116全部非快进重拉读点，后续发布逐次将真实pull SHA写入H。21:37执行器中断，确认R1117尚未到远端后从完整稿恢复；两库重新partial clone、恢复index，私库真实pull恢复，研究未停。
