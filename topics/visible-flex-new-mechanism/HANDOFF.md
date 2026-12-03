@@ -7,7 +7,7 @@
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 14:01:55 UTC / 10a07f21217cd44d4315c48b426cfe8454218724**。
 私库最近实际终端 pull 为 **2026-12-03 14:01:55 UTC / 6a258ef15fa93a83b4d7dd093f138508089a601b**；QUEUE本会话/2026-12-02进行中。
 根blob b9484a599d60e395cafa7258690df32bca330fc2，题54ea7190110fd3437ef032ea4d51363d401ac264，私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。已读根18/1006f730及私17/ba08d8db差异。
-native47090535734/job144284280567第五次成功，push554355de717248c133f017d946345924ebde0a95，art15725985493/753/0ac7cbae。下一真正pull≤14:24:01 UTC，rerun144284280567；固定上两句格式勿变。每次pull含失败/NFF查双README，有变只读差异；NFF即pull --rebase再推，无force，API不算pull。
+native47090535734/job144308212730第六次成功，push30234499a82901aa505fb9edd7e8f662afa7ec6a，art15729472578/748/d17974b7。下一真正pull≤15:01:55 UTC，rerun144308212730；固定上两句格式勿变。每次pull含失败/NFF查双README，有变只读差异；NFF即pull --rebase再推，无force，API不算pull。
 无附加电脑；根8准小UTF8 API写，科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数据仅临时artifact，git存源/参数/run/hash；内计时已含于外。
 [此前完整态](notes/2026-12-03-state-before-the-signed-affine-return-and-expanding-cap-bridge.md)串接全部归档、已付方向及旧费用。active log-2026-12-03-2.md；旧log冻结。不重复已登记计算/结论，不拿旧近似点替新同标实体。
 
@@ -37,7 +37,7 @@ rho=.36+.64J12，角频44，材料半差>.94。p=1+t⁴/64，真实T=58820074523
 [第七硬双迹六案](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)47117006281/job144290569200：5案细15785点w正，硬非零迹/均值近机器误差，旧盘n均值缝仍1.723e−5–2.004e−5。冻结M/p与细网再闭分记，Jac≤6.27e−11。原长Gauss RMS.480949/峰2.075024/κ6.335987/Dpair3.829375，压缩更差；末案首18根失败非全空间排除。5场96ef63a6/9db6c126/b6835ead/291abea5/9631d358，summary65227/31ffb341，art15727192031/52634400/92392eea；外55349172162ns含54774473020，不重。
 [固定p硬迹均值空间](results/a-fixed-meridian-hard-trace-annulus-solves-every-angular-mean-gauss-equation-with-one-quadratic-scalar.md)及[W全模积分](results/R938-a-signed-curvature-gradient-balance-for-a-complete-waist-to-pole-annulus.md)仍用；节点w正非连续证。[真支付](results/R938-a-positive-curvature-gradient-payment-between-the-true-J12-shoulder-and-an-exact-even-harmonic-polar-disk.md)给真J12肩W−1>.0045、旧短盘箱W−1<.002、桥净∫p²K′||h||²>.0025；不能外推新超半球盘。
 [新的完整扩张极盘](results/a-complete-even-polar-disk-can-receive-any-expanding-rim-and-both-small-curvature-signs.md)固定任意P>0,−1<V<1及足够小正负K，真全盘k=2形，含独立极点，非仅端拟合。[整盘同中心](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md)对已取得的τ≥0,V≥0得κ<2.294/P、N·(X−O)>.305P，±.30P全平行盘局部径向；投影rim一次Jordan及跨d纬度/球径条件未实过。
-global新短桥+正τ全盘源046cf3d/cfgb2150fc3/wfb02d570f待根发：仅用0cdc6f21真1025+96ef63a旧全场作种，新L/V/τ五案，真正从极独立发展盘再同一刚姿共接，记录±.30P全17层、两向真实边界导、全Gauss/全实体/双发展；未沿用旧.945开度、未重六组压缩。GAPS当前4f8ee0bd。
+global新短桥+正τ全盘源b886bc3b/cfge578a49b/wfb02d570f已返47122188327/job144308834075：仅用0cdc6f21真1025+96ef63a旧全场作种，新L/V/τ五案，真正从极独立发展盘再同一刚姿共接，记录±.30P全17层、两向真实边界导、全Gauss/全实体/双发展；未沿用旧.945开度、未重六组压缩。GAPS当前4f8ee0bd。
 
 ## 分工与继续
 
