@@ -149,9 +149,7 @@ def read(level, doc, data, cap, model, diameter):
                     minimum_new_lambda_squared_minus_radius_prime_squared=float(min(lambda2-cp**2)),
                     sampled_angular_registration_only=True),
                 frozen_initial_reference=dict(sampled_max=float(rk.max()),physical_s=float(s[rk.argmax()]),
-                    polynomial_station_certificate=exact_reference_point(s[ki],c[model.k:],diameter)),
-                physical_corridor=dict(waist_half_pair_over_D_upper=doc["full_labeled_comparison"]["half_pair_distortion"]/
-                    doc["full_labeled_comparison"]["reference_sampleD"],sample_diameter_denominator_only=True))
+                    polynomial_station_certificate=exact_reference_point(s[ki],c[model.k:],diameter)))
 
 
 def main():
