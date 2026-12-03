@@ -64,3 +64,5 @@
 - 2026-12-03 23:03:21 UTC｜根全文核R1126：真实p^B射线的T²类群残余障碍、rational strict格的非整特征值、BT正式发表源与BKO一般附录；再核pure π²到π的原Heisenberg矩阵、完整trace的Smith与ℓ处(jP)除点、同一ordinary Selmer核、point determinant恰B、Q半线性下降及p^{⌈2B/3⌉}整指数下界。保存完整至R1125交接后压缩当前入口，不撤旧open。原主目标未闭，继续双方向整范数。
 
 - 2026-12-03 23:06:52 UTC｜执行器重置中断R1126提交，API确认R1125已推、R1126未有；完整正文23480B及索引从scratch取回，归档交接从0561349远端逐字补回。重建public部分clone、只保新.git在shm，真实pull至c967ef42921416020dbdf9f742f55bc29fcc506c且两README无变，恢复待发表稿。
+
+- 2026-12-03 23:17:46 UTC｜根全文核R1127：同一S/M gauge、实skew cochain的两个交换affine involutions、Morgan–Smith原Def3.2 local lift公式、实际different双格；adjacent differences整生成与两处local WC kernels由真实MW rows消去，推出whole norm满和每finite Smith+1。BT已正式发表的Th3.1给所有mixed中心非零。R1126已推f87d14aa2d075b4fc2eeffdc33045fba17e75447（两次nonFF后第三次成功）；私库23:10:57真实pull并核两README无变。新三稿公式统一根README要求的美元符号，无数学变更。

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1127（已证明）**：[R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)。在同一真C_p²平面，两原MW Frobenius行定同一gauge X≈base whole Sha[p]；实际Heisenberg cochains可令每mixed首阶CT非退化，故whole faithful Sha=k^d、rank0，正式BT rank-zero converse给中心非零。对每个同域L，res单、Div恰旧Div、norm满、p·Sha(E/L)=resA；真实adjacent difference像是D的对应CT正交，finite Smith每个指数恰+1，无新长度1因子。仍允许原Div非零，不把不同mixed正交像当同一范数。
+
 - **R1126（已证明）**：[R1126：任意深原射线的完整迹核精确读取base Sha](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)。对每个大惰p及任意B，同一真实degree-p^B环类射线的所有pure因子解析秩一且whole通常Sha=k^d、π杀；完整trace kernel的Sha[t]长度恰base Sha[p^B]长度，Q上的实际λ-isogeny亦同。若base可除W-corank c>0，完整固定群指数≥p^{B−⌊B/(c+1)⌋}，c偶故≥p^{⌈2B/3⌉}。纯因子的一致指数不控制整增广格；继续寻找在同一完整群上的独立上界。
 
 - **R1125（已证明）**：[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)。每个充分大研究p可取Linnik惰ℓ≪p^C、p∥ℓ+1，使每条原F的真实C_p点轨在固定K^ab/tors模p后的块长≥(p+3)/2。二次Gauss算子G*G=p−N及G=T^((p−1)/2)U+Φ_pV把短块化为高度ĥ(R)/p→0，与BS统一下界矛盾；仅要求σ在该点上周期p，不假全K^ab有p阶自同构。惰p保完整Fp²块；split给至少一Gaussian支，并有quartic的1/4与3/4互补加强。尚未给原完整tame/Euler中心或Robert终端导数。

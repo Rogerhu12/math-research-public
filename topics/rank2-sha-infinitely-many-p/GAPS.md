@@ -182,3 +182,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 任意深射线中的完整迹核
 
 [R1126](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)给实际W长度等式 length Sha(A_{p^B}/I)[s−1]=length Sha(E/I)[p^B]，以及真实Q-isogeny的同式。所有纯角whole群k^d不妨碍完整格中的高指数。若base Div非零，点格长度B与(W/p^B)^{c+1}的实际短正合列逼完整群指数≥p^{⌈2B/3⌉}；仍欠独立上界，不能以纯角已有限宣告base有限。
+
+## 两条射线的实际CT pencil与原whole群
+
+[R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)把mixed rank-zero faithful群和同域base-change通常Sha的所有finite Smith增长精确化，包含可除socle。其真实norm像是相应CT下D的正交；变角可改变pairing，不使这些正交像自动相等。继续整双trace kernel和same intermediate field的真实群作用；有限p源不自动成为可除p源。
