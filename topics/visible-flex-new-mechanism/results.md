@@ -527,3 +527,8 @@
 
 
 - [局部端可行区生成全闭真实肩](results/a-global-shoulder-from-regionwise-feasible-rounded-rulings-and-the-original-entropy-exterior.md)：全角C²守卫将不可行角区留回旧肩，保全部A_s/A_ss；固定高度饱和、双开领和既证单射管给真实闭嵌入、同D上界及保护带不动。若端饱和激活，不借需要公共一阶jet的O(1/M)界。
+
+
+### 第一张完整实体圆化肩：真实全二形改善但仍失厚（2026-12-03）
+
+[实际回执](notes/actual-single-rounded-ruling-shoulder-on-the-original-entropy-exterior.md)，47041755698/job144031562495。原皮19969真点峰4.458716保留；新19392肩点峰6.234949，2588超标；同旧10176点由9.202217降至5.861638。最坏外log6及独立动转折5.89155说明下一须纯原熵外donor加全二维修正。真实q_ss/λ态/六jet均已保存，0旧顶点重投影/Frenet/H；3996新donor根独计。闭C²/D*已有证明，未证reach或同g。
