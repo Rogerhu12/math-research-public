@@ -6,9 +6,9 @@
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 01:12:01 UTC / 8a3823e9e8a1acf04c3bc2e26a63e6dbfb857655**。
 私库最近实际终端 pull 为 **2026-12-03 01:11:59 UTC / 5251ea0d32913453ba481fdf213580c558d79062**；QUEUE本会话2026-12-02进行中。
-root官读native47006599257/job143913280722：私01:11:59、公01:12:01真pull0并查README；01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4。art15673308520/721B ZIP7d66a105c22a79da305e8e7795fffa32a1cdc035876b0d957113bafe0b4cca70，科学0，下次≤2026-12-03 02:12:01 UTC。x64 47005028442私pull120s后124，于01:11:34查私根未变；无公pull/无push，art15672728899/575B ZIPe0f1b014d66530a20c3ada6d70bc4f1abe91ddc60fd87293f5787b183df722d2。新ARM重试已恢复，记录缓存重置后从已推main接续，未重科学。
+root官读native47006599257/job143913280722真pull/01:12:03真push7ccaf53ecc234a9a8ed07edd9aaf9600623d6cd4；科学0，下次≤2026-12-03 02:12:01 UTC。此前x64私pull124后核私根，新ARM已恢复；完整两回执/art/hash与缓存恢复见下列全态archive及active log。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull含失败/NFF立查双README；变只读diff立从新规，记commit；NFF立pull--rebase再推。不force；根8只小UTF8 API发表。无附加电脑，科学只公开Actions。
-[本次压缩前完整态](notes/2026-12-03-state-before-the-whole-complement-variational-design.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
+[本次压缩前完整态](notes/2026-12-03-state-before-the-closed-thick-short-shoulder.md)及其中所有archive链保留全部旧哈希/成本/失败；open全历史有效。active log-2026-12-03.md，旧三log冻结。H<10KB/open<30KB/md<100KB/topic<200MB；内时包含于外时不相加。
 
 ## 完成标准
 
@@ -24,19 +24,18 @@ edef28/61126/3fbc首真实全外域47004183517/job143904690793：原2e45阶30真
 
 ## 宽肩已返与严格排除
 
-原.03 quintic 5e926/46986258544严排曲率厚度；f37d/46996972455实际ecf7cba6，14点44有向Gibbs的两个固定缝同柱对排所有保位置/切面的C²插值，真∂vK跳又排当前静态完整纵移群。只此旧缝，不能排新宽肩/移动图。
-.06首46996961065/517004，κ样8.489/9.215；fixed缝半径样.263883。49fefe自由v/ψ首47000905195/36d6811：半步κ7.032/log.3718、全步κ7.909/log.2971，三个真NPZ留，仍远。cloud保护浮误差7.687e−5，近1e−6须真Frenet和误差。
-.11全flat低χ″937801首47001012597/c7a1a4a6/NPZ58896e6：κ9.929、log.9644、法半径样.10167，未过；χ″≤4.3264不代κ。
-d1c813[所有mixed短双法弦排除](results/all-mixed-bottlenecks-are-excluded-for-the-actual-wider-entropy-shoulders.md)：.11真d*<.00862、法对齐>.14，全nearest normal graph；一端未改的短双法弦全排，.06原两形也成立。整reach只余改区曲率/改区双方双法弦；free v/ψ须新核。纯Fraction8c9b首47004416413实返b9d0bc6b：.11 δ*=2351221/273600000，mixed余量740085919470043/2350206104371200000>0，三原肩全部degree1/mixed排除通过。改区全κ/改区双方弦仍待，无free继承。
-b6e92/46988275672完整44456面normal度+1证明旧native嵌入/图，旧float0更正保留；c456宽域只192过/305pending，已有transfer全证明，不重。20fab五标严det/不同screw成立；940db连续atlas双Lip，Fermi41e04/b75d完整DtN限制仍有效。
+原.03固定缝全C²插值严失厚，旧静态完整纵移另被真∂vK跳排除，不再调旧cutoff。原.06两形κ样8.489/9.215；49fefe自由v/ψ实返36d6811，半步κ7.032/log.3718、全步κ7.909/log.2971，三个真态留，远未过。cloud保护误差7.687e−5，近门须原2e45真架。.11 937801首c7a1a4a6/NPZ58896e6 κ样9.929、log.9644、法半径.10167也失败。
+d1c813完整mixed几何证明+8c9b纯Fraction首47004416413/b9d0bc6b已过：原.06两形/原.11全nearest图，一端未改短双法弦全部排除；.11 δ*=2351221/273600000、严格mixed余量>0。只剩改区全κ/双方改区弦；free形不继承。[官返](notes/2026-12-03-exact-wider-mixed-bottleneck-transfer-return.md)存全区间/费用。旧44456面degree1、完整atlas、Fermi/DtN限制与五标均成立，不重旧frontier/22fit；完整地址在archive/open。
 
-## 真负肩、整个正盘与新短入口
+## 真负肩、整个正盘与全闭几何
 
 d8f593完整非线性负入口/周期monodromy与355574的c=.07真肩成立：t≤.5主曲率≤3.125；新73ea已证明整个真.5肩+腰全|d|<.32法管单射，达到入口真焦距，自身D<2.97。仅证明用旧p虚延.65，不可代实际mixed桥。a8a4真面积工作B(.43)−B0>.0119、B(.5)−B0>.0195，原>.80缺额未付清。e084的floor.30/width.04闭比较D<2.77、reach>.28、fullO3材>.848，远cap真g未匹。
 57035完整球盘SPD Monge–Ampère Dirichlet；1ee9全rim M局部唯一盘/κmax在rim；a0fa真实两侧切球给整个盘内嵌入和盘内双切球，外cap弦未证。cfc142开rim弧(L,M)决定C²正盘，常对只准单位球；真a=.9斜spindle全盘±2/3管，两个紧支径向脉冲对所有偶频完整匹L/M并独保n/均值，Codazzi精确，中环Gauss仍缺。
 旧静态397982/46993792525/d28e05e1：Gauss1.3159865、XYZ Gram尾16020.05、极spread.876349、材比.24689失败，fine4601a2c6留，不再狭腰升阶。
 真.5出口+mixed环+全spindle d9975/8c94/855c/7781，run47002297778/job143897931885：512设计p/σ、1024固定p/σ拟桥、1536全系数冻独读，三迹/单刚rim/XYZ Gram/极spread全读，待返。
 新dbefd[极值圆前沿与短真肩](results/R938-exact-extremal-fronts-and-a-short-physical-shoulder-that-consumes-the-circular-inlet.md)root/exact全核：任一r/s达R_k iff整[u−J_k,u+J_k]初态恒k；b=.17,H=3.125+.01cos经.04真平滑，p″升至.375，T=.30已全消低圆区且κ<3.135。延到.35以水平凸片给真嵌入，支函数2jet/薄凸gauge盘封闭得自身D<3.14、全O3材>.946>.3D、五标δE>0。仅两.30肩共g；薄远帽的g和reach未付，不能作完成。
+
+新0bb0[实际闭球全reach判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)：真实C² X:S²→R³，内向S满足|S|≤1/r、水平v=a×n非零时kh>0且kh≥r|detS|、v0时S>0，则全部|d|<r有符号法图单射并reach≥r。Morse/Poincaré–Hopf给同两极，每一层单凸圈，固定高度/法角支持导数1/|N_h|≥1给所有偏距全局分离，含极点限值。只作用实际全局X，不能把数值二形或多份cap配准当输入；未解桥尚不适用。
 
 ## 全传递材料与R935
 
