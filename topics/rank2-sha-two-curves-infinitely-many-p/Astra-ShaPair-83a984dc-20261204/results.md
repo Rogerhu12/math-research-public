@@ -41,3 +41,7 @@
 ## R10 — the angular part of the ordinary BF family vanishes at every order
 
 [Full proof](results/R10-ordinary-bf-angular-component-vanishes-to-every-order.md). For the two specified ordinary CM branches at the original weight-two pair and the cyclotomic branch through j=1, the actual angular projection of the smoothed m=1 KLZ class vanishes in every finite quotient of the three-variable characteristic-zero completed local ring. The proof combines KLZ's negative-quotient vanishing with R1 and exact induction on coefficient powers. At fixed weights the real Artin part also vanishes; thus the whole original class admits the smoothing division already proved on its odd quadratic projection in predecessor #17 R22. It cannot supply R2's independent angular Kato class by higher derivatives on these branches.
+
+## R11 — the precise local marking supplied by a relative regulator
+
+[Full proof](results/R11-marked-relative-regulator-and-the-original-compact-cup.md). For the first original curve punctured only at its two marked points and the origin, its Gysin extension realizes the actual point Kummer classes. The strict linear combination has a unique local invariant lift; at good p this is exactly the Frobenius-fixed lift in Fil⁰. A cochain calculation identifies its compact cup with the local regulator lift minus these prescribed local terms. A supplied cross rational equivalence gives that regulator lift through the Chow localization and Hochschild–Serre edge. No such original cross rational equivalence or nonzero compact value is asserted.
