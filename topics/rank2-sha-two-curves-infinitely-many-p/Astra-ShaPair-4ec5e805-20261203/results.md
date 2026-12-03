@@ -3,3 +3,5 @@
 - [R1：四个指定中央值的余有限非零](results/R1-greenberg-nonvanishing-of-the-four-fixed-central-values.md)：应用 Greenberg 已发表定理，完整核对导子与根数；移动素数的估值阈值仍未证明。
 
 - [R2：E219 全深度通常 Selmer 整比较](results/R2-e219-integral-usual-selmer-bound-at-every-depth.md)：逐处处理2、3、两个73素位，保留同一原周期，阈值仍为 v(A)<4B，无额外常数。
+
+- [R3：E219 权 p 的通常 Selmer 上界](results/R3-e219-weight-p-highest-critical-value-bounds-usual-selmer.md)：独立在 ψ^p 处评价原整方阵，不将权 p² 或仅模 p 的同行误作数值比较；补全固定 Φ3 的惰素数接口。
