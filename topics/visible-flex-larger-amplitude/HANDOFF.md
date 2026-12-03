@@ -38,3 +38,5 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 ## 宽图已返、固定g与不同输入续行
 
 [实际宽图与同g程序](notes/2026-12-04-bbc97128-wide-body-and-frozen-metric.md)：47194161338强artifact15767778908/wide.json已核SHA，真δ=.52、δ/Dsample=.20391981、κD9.92572、法弦上界/D≈.10078，但arc谱.01415744、support=.250149仍低于.1Dsample。旧曲率峰确在s=.0425的旧collar，改宽后已移至腰侧。新fixed-clock分支永用此同一文件定义g*（SHA71726662…），ABC三项与完整Jac，关闭gauge/fair、不随层更新g*；另独立自由设计/腰外鞍高支换输入。参平均g*可实现性未证。API核05b322f9a014d60751127b22b1237c3c4a64a0ae双README未变。
+
+同宽输入另启[多纬材料整面](notes/2026-12-04-bbc97128-orbit-pool-scope.md)：去指定腰幅等式，仅保真实端条件；每步在≥97条实际纬上取fullE3八标与包含真帽的整图样径比，ratio.2007/55步。是g自由设计，Dsample下界和法弦upper的方向不变。负帽joint47194892084已返仍失败（soft/moderate谱.17016/.18771），不重细化这两坏图。API核8c136ae8cbbd68e501aa720f491013150ab8c936规则无差异。

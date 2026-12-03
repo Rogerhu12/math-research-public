@@ -1,0 +1,97 @@
+name: Visible larger bbc97128 active material orbits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-orbit-pool.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_weak_orbit_pool.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  closed-surface:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+      TOPIC_CODE: topics/visible-flex-larger-amplitude/computations
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Read the checked complete input
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p warm output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          root=Path('warm');archive=root/'source.zip'
+          za='386a00f3f1c2d5854b7a6b4832f360c2006893d8008ae9123628a0d7fef6e21d'
+          fa='7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd'
+          def digest(p):
+              with p.open('rb') as f:
+                  return hashlib.file_digest(f,'sha256').hexdigest()
+          for it in range(6):
+              with archive.open('wb') as f:
+                  result=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15767778908/zip'],stdout=f)
+              if result.returncode==0 and digest(archive)==za:break
+              time.sleep(min(4*2**it,40))
+          else:raise RuntimeError('failed to recover the archived whole input')
+          with zipfile.ZipFile(archive) as z:
+              names=[name for name in z.namelist() if Path(name).name=='wide.json']
+              if len(names)!=1:raise RuntimeError('expected exactly one wide.json')
+              inp=root/'wide.json';inp.write_bytes(z.read(names[0]))
+          if digest(inp)!=fa:raise RuntimeError('wrong complete input')
+          info=dict(run=47194161338,job=144567480579,artifact=15767778908,zip_sha256=za,
+                    member=names[0],source_sha256=fa,source_bytes=inp.stat().st_size)
+          Path('output/input-receipt.json').write_text(json.dumps(info,indent=2)+'\n')
+          print(json.dumps(info))
+          PY
+      - name: Audit the input then release the waist constraint
+        shell: bash
+        run: |
+          set -euo pipefail
+          python "$TOPIC_CODE/bbc97128_material_orbits.py" warm/wide.json --nt 110 --nu 160 | tee output/input-orbits.jsonl
+          python "$TOPIC_CODE/bbc97128_weak_cylindrical.py" audit warm/wide.json --per 7 --nu 144 | tee output/input-geometry.jsonl
+          python "$TOPIC_CODE/bbc97128_weak_cylindrical.py" audit warm/wide.json --per 3 --nu 96 --pairs | tee output/input-pairs.jsonl
+          python "$TOPIC_CODE/bbc97128_weak_orbit_pool.py" warm/wide.json output/orbit.json --source-sha 7172666242cbf7cc4c3c5e029d1b0a74fb4d48bb66b0046eb042a5c005c75dcd --ratio .2007 --weight 45 --fair .025 --gauge 0 --support .2552 --steps 55 | tee output/fit.jsonl
+          python "$TOPIC_CODE/bbc97128_material_orbits.py" output/orbit.json --nt 110 --nu 160 | tee output/final-orbits.jsonl
+          python "$TOPIC_CODE/bbc97128_weak_cylindrical.py" audit output/orbit.json --per 7 --nu 144 | tee output/final-geometry.jsonl
+          python "$TOPIC_CODE/bbc97128_weak_cylindrical.py" audit output/orbit.json --per 3 --nu 96 --pairs | tee output/final-pairs.jsonl
+      - name: Hash the actual run files
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          files=[]
+          for p in sorted(out.rglob('*')):
+              if p.is_file():
+                  with p.open('rb') as f:sha=hashlib.file_digest(f,'sha256').hexdigest()
+                  files.append(dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=sha))
+          info=dict(commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],
+                    attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),
+                    numpy=numpy.__version__,scipy=scipy.__version__,files=files,
+                    scope='Free common-metric design with sampled diameter, curvature and pair checks.')
+          (out/'manifest.json').write_text(json.dumps(info,indent=2)+'\n');print(json.dumps(info))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-bbc97128-orbit-pool-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
