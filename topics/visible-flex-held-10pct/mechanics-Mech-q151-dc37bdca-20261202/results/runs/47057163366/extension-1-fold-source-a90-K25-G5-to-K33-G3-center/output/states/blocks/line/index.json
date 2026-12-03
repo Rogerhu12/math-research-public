@@ -1,0 +1,43 @@
+{
+  "completed": 328,
+  "contract_sha256": "2f09cdd54972365dd98fbb5f3a5a9e9f81c8ac6775a233f8b7f886cc0ab0d5e4",
+  "members": {
+    "energies": [
+      {
+        "file": "155d7170c756001c3c045dfde2ae6697c5688abefd3560e2efd290a94447865c.npz",
+        "sha256": "155d7170c756001c3c045dfde2ae6697c5688abefd3560e2efd290a94447865c",
+        "start": 0,
+        "stop": 12
+      }
+    ],
+    "minarea": [
+      {
+        "file": "8aec2a7c0df75219deffb7d4931d9131318da58e230501f309f18c9ccee37fd3.npz",
+        "sha256": "8aec2a7c0df75219deffb7d4931d9131318da58e230501f309f18c9ccee37fd3",
+        "start": 0,
+        "stop": 12
+      }
+    ]
+  },
+  "phase": "line",
+  "previous_members": {
+    "energies": [
+      {
+        "file": "3a1b77ea3f38e4d54f4e0564d0adb5e9c8a8aa50f7671fec8c61f173d48d548f.npz",
+        "sha256": "3a1b77ea3f38e4d54f4e0564d0adb5e9c8a8aa50f7671fec8c61f173d48d548f",
+        "start": 0,
+        "stop": 12
+      }
+    ],
+    "minarea": [
+      {
+        "file": "8aec2a7c0df75219deffb7d4931d9131318da58e230501f309f18c9ccee37fd3.npz",
+        "sha256": "8aec2a7c0df75219deffb7d4931d9131318da58e230501f309f18c9ccee37fd3",
+        "start": 0,
+        "stop": 12
+      }
+    ]
+  },
+  "schema": "q151-source-fold-blocks-v1",
+  "total": 328
+}
