@@ -20,9 +20,9 @@ native第18次47090535734/job144610306115成功，公先21:23:10，私/公末21:
 [充分条件](results/R938-a-single-thick-spindle-bridge-with-a-quarter-turn-hairpin-waist-suffices-at-every-phase.md)main5e3c6c11：旋转参考g上只要一张厚静态X，材料u→u+τπ/2将其静态全g误差原样转成全时间界，像/reach恒定。长圆弧腰内真刚动开片承载固定小标记，令δE>0；标记后的g′另冻结一次，需统一C²厚度稳定才用于整个精化列。
 [真负肩与正环周期障碍](results/R938-a-turning-plateau-can-move-rigidly-on-a-true-negative-shoulder-and-cannot-cross-a-positive-material-annulus.md)main0d8bcdb4：任全角K>0环遇真实刚转扇即迫1/ϱ为整数；不需正环伸至腰。尺度R=2.56/π的原θ平台材幅>.767、D≤2.50足三成，局部法管>.33R可取短正宽。真quartic负肩p=R+s⁴/(64R³)的全角Cauchy已可用，扇每边损<.0261，余宽>π/2。它与原新clock必须明确区别。
 
-新单静态包已main，首次trigger2bdfa45b4c88d7fb98dc3f3e169a086cf71e201a/run47206790398/job144613052251；exact接官返。
+[新单静态实返](notes/R938-the-first-single-static-spindle-bridge-with-an-exactly-transported-waist-patch.md)：trigger2bdfa45b4c88d7fb98dc3f3e169a086cf71e201a/run47206790398/job144613052251成功；真b3=−17830513848753653/844424930131968，原g未改。9新LS后持出g .3955543911、κ4.98685612、D下读2.225343435、support.13774261，负.25法球余−.0107271，当前形不合格。末定义5663/22d8780a951c921f463bbb10f61d30cba33eca5ebc24b360b3c363fe3caa2d4a；完整身份见note。下一先做同硬扇在负K区强制延伸的J/κ厚度有向门，失败就换整个缓负肩参考，不再重9步。
 core7b8ec33ddb0662a4b2d848e1dd565f09389927cc（极分解真两架/协变Hessian拟合）、7dec9b17f1c0ce0d1afb7843ba2cf9c12310f75d（真θ/保护转扇）；entry36ad7d87f732734738912a016df6503b242123da，cfg9a4c679482176ccb10c6774d8177f7062e584bf1，wf6d0ce75dbb6b890f22f9e8c1bba56af5cdd83e99。路径one-static-spindle-bridge-with-a-rotating-plateau-patch-20261203.json。
-先只读取实际dyadic knot的原b首Cox多项式系数。若正K首germ则明确新p：a=1/32，s≤a quartic，s≥2a保旧整p/球口；若负则保原g并验证保护扇全支持b′<0。五份已付20阶盘只screen，选一张与一个H；首9次新一位置架/Hessian LS，旧18LP及所有盘solve零重做。两镜投影整有限盘系数，raw与投影六导差另读；有限RK/BPoly同严格连续盘证不是一物，最终跨break C²需共享端jets重定义并界误差。
+首负核已真付，保护扇x≤1/64、内核s≤.01075613且角宽1.62；原p完整保留。五份付过20阶盘只screen，选q1/H1.082103894；0旧18LP/盘solve重做。两镜投影整有限盘系数，raw与投影六导差另读；有限RK/BPoly同严格连续盘证不是一物，最终跨break C²需共享端jets重定义并界误差。
 
 ## 已达标的整参数正盘，但全桥仍远
 
