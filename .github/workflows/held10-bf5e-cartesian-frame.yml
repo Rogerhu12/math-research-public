@@ -1,0 +1,88 @@
+name: Held10 bf5e independent actual Cartesian frame
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-bf5e-cartesian-frame.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-bf5e-cartesian-frame
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: b2947a6742646ac46942b348e3e79d5567b3ab11
+jobs:
+  frame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47043968524
+        artifact-ids: 15690460574
+        path: ${{ runner.temp }}/paid-common
+        merge-multiple: true
+    - name: Actual pull and original rules comparison
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/bf5e-cartesian-frame"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/bf5e-frame-rules" HEAD
+        git -C "$RUNNER_TEMP/bf5e-frame-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/bf5e-frame-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/bf5e-frame-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/bf5e-frame-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git -C "$RUNNER_TEMP/bf5e-frame-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git rev-parse HEAD > "$P/source-head.txt"
+        node --version > "$P/runtime.txt"
+    - name: Restore the same actual bf5e shoulder and whole shared control
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import os,json,gzip,hashlib,shutil
+        from pathlib import Path
+        root=Path(os.environ["RUNNER_TEMP"])
+        paid=root/"paid-common"; out=root/"bf5e-input"; out.mkdir()
+        table=json.loads((paid/"compressed-files.json").read_text())
+        key="full/shoulder/field.json"; entry=table[key]
+        packed=(paid/(key+".gz")).read_bytes()
+        assert hashlib.sha256(packed).hexdigest()==entry["gzip_sha256"]=="e6dabdc1bebe8415a85edcf3dee26474652543353da034d148291382a731be87"
+        data=gzip.decompress(packed)
+        assert len(data)==entry["bytes"] and hashlib.sha256(data).hexdigest()==entry["sha256"]=="6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac"
+        joint=paid/"full/parameters/keep-shared-shoulder/joint-full72-axis-return.json"
+        assert hashlib.sha256(joint.read_bytes()).hexdigest()=="d9c88bfcef4adaab04587444c735d307d2731e09f6ddf5343cbaba1340982d28"
+        assert json.loads(joint.read_text())["canonical_sha256"]=="bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9"
+        assert json.loads(data)["binding"]["raw"]==json.loads(joint.read_text())["canonical_sha256"]
+        (out/"field.json").write_bytes(data);shutil.copyfile(joint,out/"joint.json")
+        (out/"parent.json").write_text(json.dumps(dict(run=47043968524,artifact=15690460574,zip_sha256="a267ccfaa733d5b8ec7433fdc47398e8b7054d97cf567335e6de7d9f566c457f",field_sha256=entry["sha256"],shared_sha256=hashlib.sha256(joint.read_bytes()).hexdigest()))+"\n")
+        print((out/"parent.json").read_text())
+        PY
+    - name: Pay this same bf5e Cartesian frame, position, and support
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/bf5e-cartesian-frame"
+        cp "$RUNNER_TEMP/bf5e-input/parent.json" "$P/parent-return.json"
+        python3 -c 'import ast,hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); expected={"certify_cartesian_frame.cjs":"32c6e91cbf901ec602d8758cf0a31336117c77c7e0c2201acfd6cc6bfa4ee552","certify_paid_cartesian_frame.py":"2cee9da4048f60fa7227beaf3109456effe889e9c255a1ebcca3242297733dc5"}; assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==v for n,v in expected.items()); ast.parse((p/"certify_paid_cartesian_frame.py").read_text())' "$S"
+        node --check "$S/certify_cartesian_frame.cjs"
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/bf5e-frame-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/certify_paid_cartesian_frame.py" --scripts "$S" --field "$RUNNER_TEMP/bf5e-input/field.json" --field-sha256 6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac --joint "$RUNNER_TEMP/bf5e-input/joint.json" --out "$P" --heap 1024 --batch 32
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-bf5e-cartesian-frame-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/bf5e-cartesian-frame
+        retention-days: 90
+        if-no-files-found: warn
