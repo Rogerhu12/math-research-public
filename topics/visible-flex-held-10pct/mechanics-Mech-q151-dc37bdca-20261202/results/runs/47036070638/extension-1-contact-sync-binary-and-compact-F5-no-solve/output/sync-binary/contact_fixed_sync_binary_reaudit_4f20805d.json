@@ -1,0 +1,78 @@
+{
+  "schema": "q151-sync-binary-array-reaudit-v1",
+  "independently_read_new_sync_npz": true,
+  "source_sha256": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3",
+  "parent": {
+    "archive": 15656258014,
+    "archive_sha256": "e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+    "run_receipt_sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23",
+    "verified_zip_members": 4,
+    "verified_npz_sha256": "96f00c5869db7bf93a49680b2e535c5cd81183de4754f481e07b5d93d1da1ed0",
+    "verified_raw_payload_hashes": {
+      "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+      "metadata.npy": "3eb0d633dc290a5bd5b66e158c4007ff182a27342f18f88ee0b9afb1b7c911dd",
+      "x.npy": "cb7ad9284a2f6ea9ae32619390f123937e2bf56547981284a3626809d6947101",
+      "d.npy": "834b357d7d39eea0e0c10d11b2219f6830900756c8044936f5374c9e9490f05a",
+      "theta_deg.npy": "9a89a0f6ce680eeb831a0e27938a6f9fd263978dd85cc127b07e6de96882ff89",
+      "release_x.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_d.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_from_index.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_hand.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_rotvec_rad.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "release_shift_mm.npy": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "child": {
+    "archive": 15683447726,
+    "archive_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+    "run_receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d",
+    "verified_zip_members": 8,
+    "verified_npz_sha256": "5401357511b110867a601d9b5b682bbac5dd054ff40fb2837bc0f1a0331ea566",
+    "verified_raw_payload_hashes": {
+      "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+      "metadata.npy": "e77b124936f3903414dabacba0b490b1ec59711ef163a1be920ac2f99f4ce215",
+      "x.npy": "e6c7aec95d1b6c73ade8b5c00e6c224e80b3550937a7e2878f1f1a2a960f1577",
+      "d.npy": "270d7c32555268f578b5c79e665937b2bbe3eee44f88a39c5961c9ce3982a1eb",
+      "theta_deg.npy": "8f4e65af064d59b5375279fd4edffa2547dddbac2ec66aa8f5fdd93c23eb13a7",
+      "release_x.npy": "3d277b667dc947239ac7ebb79f7451cf4a78d10ddbbe90d636461c82df44d2e5",
+      "release_d.npy": "b393978842a0fa3d3e1470196f098f473f9678e72463cb65ec4ab5581856c2e4",
+      "release_from_index.npy": "562d9fc1c786a360fbfffa031445af8c3cc59ee8697922f84139e57223a17eef",
+      "release_hand.npy": "cfc68fb5c4a6bd954bb9131a69bf3074df547aecdb2eaec467dc3f85d5472660",
+      "release_rotvec_rad.npy": "b666c15bd3867fe92d545dc68f3bd77f0467ec3b541d8d2fe68477aa229b9dd9",
+      "release_shift_mm.npy": "d4a8accf5dd5760892467fdb749cb488d99ef9053afff93756e5de470bf9894c"
+    }
+  },
+  "array_checks": {
+    "unchanged_prefix": 87,
+    "rebuilt_continuation_links": 58,
+    "rebuilt_release_links": 10,
+    "decoded_groups": {
+      "loaded": {
+        "binary_states": 145,
+        "matched_independent_field_SHA": 145,
+        "passes": 41,
+        "fails": 104,
+        "matched_signed_curve_sha256": "db8bbf285de55e7e40041cd7dde871211a093b63c3cccb7731fb40c134c8d2ea"
+      },
+      "release": {
+        "binary_states": 10,
+        "matched_independent_field_SHA": 10,
+        "passes": 10,
+        "fails": 0,
+        "matched_signed_curve_sha256": "3da24578db3ad5a11466c6b8efdbf644f0abb62f9ae4176e81106239f9168f20"
+      }
+    },
+    "parent_replay_x_sha256": "5a121f4d876ee95277f770baea446991fc52fe90776ba8fab8c6ddb090ad9ed3",
+    "native_inconclusive_loaded_indices": [
+      15,
+      21,
+      51,
+      57,
+      87,
+      93,
+      123,
+      129
+    ]
+  },
+  "scope": "Direct binary and parent/readback integrity; no new equilibrium or convergence claim."
+}

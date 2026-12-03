@@ -1,0 +1,76 @@
+{
+  "schema": "q151-independent-contact-verifications-v1",
+  "source_sha256": "d52327cdd531c19c80bdf90b550e68e7f4290fffd1cacffd2de4cd913d91fa9a",
+  "stage_order": [
+    "sync-binary",
+    "compact"
+  ],
+  "stages": [
+    {
+      "name": "sync-binary",
+      "status": "passed",
+      "passed": true,
+      "argv": [
+        "/home/runner/work/_temp/q151-venv/bin/python",
+        "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_fixed_sync_binary_reaudit_4f20805d.py",
+        "--out",
+        "/home/runner/work/_temp/q151-output/sync-binary"
+      ],
+      "returncode": 0,
+      "source_sha256": {
+        "scripts/contact_fixed_sync_binary_reaudit_4f20805d.py": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3",
+        "parameters/contact_fixed_free_sync_completed_4f20805d.json": "abb9284bcf3e62a9bc810ba40132c7beab14240b99ddb1ee09acc9ae9ee9fc47"
+      },
+      "expected_result": "sync-binary/contact_fixed_sync_binary_reaudit_4f20805d.json",
+      "observed_result": {
+        "sha256": "61e6abdbe5caaaabf01ef8f5515cdf6d4884f88fc75e2d8ed8a4e8dc04b32eee",
+        "bytes": 4007,
+        "mtime_ns": 1796276916099792090,
+        "inode": 8283801
+      },
+      "child_result_pass": true,
+      "elapsed_seconds": 4.016686480000004
+    },
+    {
+      "name": "compact",
+      "status": "passed",
+      "passed": true,
+      "argv": [
+        "/home/runner/work/_temp/q151-venv/bin/python",
+        "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_compact_backend_check_4f20805d.py",
+        "--cache",
+        "/home/runner/work/_temp/q151-cache",
+        "--grid-dir",
+        "/home/runner/work/_temp/q151-grid",
+        "--out",
+        "/home/runner/work/_temp/q151-output/compact/compact-equivalence.json",
+        "--fit-cache",
+        "/home/runner/work/_temp/q151-grid/compact-source-fit.npz",
+        "--reference-cache",
+        "/home/runner/work/_temp/q151-grid/compact-reference.npz",
+        "--operator-cache",
+        "/home/runner/work/_temp/q151-grid/compact-operator-cache"
+      ],
+      "returncode": 0,
+      "source_sha256": {
+        "parameters/contact_compact_backend_check_4f20805d.json": "66184a55b23ddfea1d72c21d112c31c8e199792ac40a68bf882bb34a0f288bf5",
+        "scripts/contact_compact_backend_4f20805d.py": "4403dfbf903ee39d8c834662dc9e526a8b8b498329137be48eadb6f75fa75d46",
+        "scripts/contact_compact_backend_check_4f20805d.py": "9356fb2427da30203cefb8cbffb5bd1b593eed56ec59f09f008c7eff7c052dbc",
+        "scripts/contact_compact_mapped_4f20805d.py": "cb44fb61a3f51279b863a43f0a999b1a83166c5bfdd86d7ea7a2eb6d6c0b6ed8"
+      },
+      "expected_result": "compact/compact-equivalence.json",
+      "observed_result": {
+        "sha256": "25f2a7dd01c090a50a54b27a882c603d221c62d6ddf554642803f3c1cdd598c3",
+        "bytes": 16147,
+        "mtime_ns": 1796276994670358928,
+        "inode": 8291340
+      },
+      "child_result_pass": true,
+      "elapsed_seconds": 78.54161699900001
+    }
+  ],
+  "complete": true,
+  "all_passed": true,
+  "elapsed_seconds": 82.62397535,
+  "equilibrium_solves": 0
+}
