@@ -157,3 +157,11 @@ R28普通范围扩展推送c78ffd02f37989ad0b5a2bdd8782634534833016，规则实�
 ## 2026-12-03 台北20:00 — R33原二维primitive与唯一竖直目标
 
 R32推送0b16fcdd62185315f4bfec98a76cdf08dd53de92，规则实际读c78ffd02f37989ad0b5a2bdd8782634534833016无变。R33根核F/K的各坏处唯一素点、两真实S-unit、两Bockstein的交叉矩阵及Gross对数非零；二维极小复形和独立逐截断证明均给H²中心同构、H¹中心像零。整条ac基T上两个单源正盘有同一系数，原反对角参数的群律、代表变换和导数符号逐式一致。所得是唯一实际Kummer类及其J反p除子，仍未计算跨p低阶valuation。
+
+## 2026-12-03 — R34原整余子式与单轴后果
+
+R33推送4dee8404a47912f26576849d7231ea53d319b516，非快进立即rebase后成功；规则实际读51156004ab8fb08ccc76d3681a3fd16cdc791587无变。R28扩展#16/#17回执7377461375/7377461869；R32两issue回执7377653919/7377654422。R34根亲读AH Th2.4.7与Prop2.4.15完整PT式、Nek原书Prop4.2.9及其proof；原整minimal复形的两个fiber、所有处不变消失、余子式gcd与height-one整单位比较均付。单轴φ_tame、遗漏π核的exact norm和多项式Euler对角因子逐式处理；不用特征零除法断言整可除。已压缩HANDOFF旧结果以保持10KB限制。
+
+20:08后私库七次pull重试，出现空失败与index.lock；随后exec-server transport断开，环境标为unavailable。本地R34 commit3bdc070b5141尚未推送，API确认main无R34文件。已用仍可用的GitHub接口核两库main与三README，规则未变，准备把同一篇原证明重新建立在当前main上，以expected_sha且force=false更新。此API核对不假称pull，环境恢复后补真实pull；研究与各代理继续。
+
+Git数据API的update_ref两次返回GraphQL内部错误，读取main未见R34；改用Contents API，R34证明已单篇提交55f101ddffe4b43374cc80b50cfc1f47767f48fd。没有force更新或绕过审批；随后逐文件同步本会元数据。
