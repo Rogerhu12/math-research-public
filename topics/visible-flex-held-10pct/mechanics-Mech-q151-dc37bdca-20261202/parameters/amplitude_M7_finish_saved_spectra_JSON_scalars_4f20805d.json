@@ -1,0 +1,145 @@
+{
+  "schema": "q151-finish-two-M7-JSON-scalars-preserve-four-spectra-v1",
+  "scope": "Preserve four accepted section records byte-for-byte. Finish only the two free-amplitude well30 section outputs using the same sealed H/g and all-mode spectra, original coordinate and physical gates, and JSON normalization of NumPy scalar types. No new equilibrium, natural matrix, complete physical tangent or full spectrum.",
+  "original_plan": {
+    "path": "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+    "sha256": "15197c8a8f0fa9f18d83ceaa0f61ad069eb63595cb3a82be4a7bf043bcb3cc87"
+  },
+  "original_entry_sha256": "6fd81ed159692e2263a2a849c6fe1ae9df0ad4c33f57beb691954914f7c51de9",
+  "original_core_sha256": "a20d159cabc58226ff5bd4e6152de5744c4bd6fd4526ff555b17ca2ab6dc6496",
+  "coordinate_recovery_sha256": "6dc55ae88c78d029da3dccac57a47ce2aae829fe5f3354074e5e41ed00dd0b40",
+  "physical_source_contract": "f0ad17311ad4237741e3801e82126b26698872ca97cbf831644337bd4a12f5cf",
+  "completed_source": {
+    "producer": "47180386168/1/H060-M7-finish-six-saved-spectra-direct-coordinate-recovery/15764205383/4b5ab65bd37dc950c63b5fef80840b6fb0bd3268e5c0328106b527899f4a4e27",
+    "source_commit": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "entry_sha256": "faf648180edebfc0624580575ed3ffa0be3735241d86933ea71e394841828a81",
+    "manifest": {
+      "bytes": 598213,
+      "git_blob_sha1": "cda13a204bd40140a9e097ee67a591bbb9da39e3",
+      "metadata_only_received": true,
+      "full_SHA256_to_be_recorded_by_Actions_reader": true
+    },
+    "source_json_sha256": "a0ff81b115748797765d2412429b729a39f3276767a7556ed958488638f19204",
+    "summary_json_sha256": "fe41f3d24fbdf70dbb5f15d00d832fab48fffe7df2f098202379619c494ff6ce",
+    "failure": "well30/G3 and well30/G5: TypeError during JSON serialization of source_stationarity.active_C_nonnegative, a NumPy bool scalar."
+  },
+  "unchanged_gates": {
+    "source_stationarity": 0.00002,
+    "relative_physical_comparison": 0.02,
+    "spectral_sign": 1e-7,
+    "physical_reconstruction": "Euclidean or Frobenius norm <= 1e-9 * max(1, norm(saved physical vector or matrix))",
+    "eigenvalue_adjacent_2pct_gate_added": false
+  },
+  "sections": [
+    {
+      "case": "zero90",
+      "rule": "G3",
+      "binding": {
+        "H0_sha256": "82554dabf24ab2aefd3c3567e38dd9da700df9c47a54f7159c58b0b8b364534f",
+        "H_sha256": "4d94208d64684f5e16873f49ead07ade02296a836e7e5775209c4b9fe0beeec4",
+        "case": "zero90",
+        "dimension": 4687,
+        "identity": "d133092a601fd9ad2389d2072dd398fba07102f2aacf3a03f064d2e29e0abcad",
+        "x_sha256": "5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "41fcc02f12f91724da16b643a6c7996bb7d75fefbd1f46e0dc396c2b6ad5af25",
+        "source_block_receipts.json": "654f4d87c418b240c31db89c3f8a62032af4ee9e328e4d48e25d4eb049dc390c",
+        "source_phase_times.json": "b1d5b19292071510887ad43a539ad8487b5fee350a686a19c4c7cc345a981f15"
+      },
+      "accepted_tangent_sha256": "a7acb25f58803b62a2976e86071d75d79ef19bfa34089e6d070e98b326ea9992"
+    },
+    {
+      "case": "zero90",
+      "rule": "G5",
+      "binding": {
+        "H0_sha256": "82554dabf24ab2aefd3c3567e38dd9da700df9c47a54f7159c58b0b8b364534f",
+        "H_sha256": "890a8fe5342dcb15f7f10131fcd18b36ff6f05717b8ea1780dd1f4179711574b",
+        "case": "zero90",
+        "dimension": 4687,
+        "identity": "ed68422f5acfbbe37a671134c70c012d332802c0cec89f5e8a812ed4260a577c",
+        "x_sha256": "5ebcd77d43e7fb4da11881425e186d41cdc3b9026ab115555610af9dadffbad1"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "72477d3c90f5c214f7762f67594d279efe2b19a8fbda0a12173b0cf00b84fb12",
+        "source_block_receipts.json": "315a696110454237b936fe51fe16a137edeb178d046d188dbf8b2448f88e3759",
+        "source_phase_times.json": "823fecde4069f867f5016ad425e434174636cbc27ed474a24bc58f541d7dda93"
+      },
+      "accepted_tangent_sha256": "606678b20badf4613037e2631946efd1bfb6655f0402e48602a313114d935e13"
+    },
+    {
+      "case": "well30",
+      "rule": "G3",
+      "binding": {
+        "H0_sha256": "82554dabf24ab2aefd3c3567e38dd9da700df9c47a54f7159c58b0b8b364534f",
+        "H_sha256": "76f0b1f911f488e80b09eb06291b7f7d114994430eda56f46935ee62dadd4d5d",
+        "case": "well30",
+        "dimension": 4688,
+        "identity": "232e2ca2b2bdcee647acad37ef96fb303b75dc910dc4b9b55b685828330a03ea",
+        "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "ce3b08334a99484d2e395543466f831e102f23e37116b985e177b274995a9a0e",
+        "source_block_receipts.json": "a99ec47aafda6760f4c2058aa5a757b65b18ce61f7f8221c39916e24f6aa3c31",
+        "source_phase_times.json": "b5c79797061f5c42d443886db7c17721aa0c69f0a8b28002faad14e837d9d072",
+        "physical_coordinate_recovery.json": "1ed258ad262066fc65b3d2e129c57407296a7d472321f64c04772bb5ca43348c",
+        "failure.json": "7f3de52e54bbe92af7b9d0acd961a5f44602c771a17205871a85cce3c5b16a88"
+      }
+    },
+    {
+      "case": "well30",
+      "rule": "G5",
+      "binding": {
+        "H0_sha256": "82554dabf24ab2aefd3c3567e38dd9da700df9c47a54f7159c58b0b8b364534f",
+        "H_sha256": "a9cf2277dc57bde5f7ebcfd31bfecb429472372a7f09d3660539f0a7558e71f0",
+        "case": "well30",
+        "dimension": 4688,
+        "identity": "43bbf0dd2e6264d8570dfcdae8b1f053a6acc1e4d0f9e0824990b627573d788f",
+        "x_sha256": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "8ecaf926d4b98e08ad1722946707f05bfc9d43cbc8219ff2ea3637a8ddfa4ef0",
+        "source_block_receipts.json": "7557bfcbec4c5c0bca1b3df76423eefa0890de69a1d1e2f69241586bb7abfaab",
+        "source_phase_times.json": "8ceca4a1b40f31c1039b7abe31a394e5fd2dfac21096cba69c51fcc892067bb0",
+        "physical_coordinate_recovery.json": "f1c15980a59a81dcd2e030580ad0495729acb0ef9ef4fe0877b335b3902899d7",
+        "failure.json": "7f3de52e54bbe92af7b9d0acd961a5f44602c771a17205871a85cce3c5b16a88"
+      }
+    },
+    {
+      "case": "full90",
+      "rule": "G3",
+      "binding": {
+        "H0_sha256": "c33e59ed5ed0a84f2e69881a93fd70cceffc702504ed60c1f3ec14a222a28c43",
+        "H_sha256": "857f8d6e821a7f92d420aae54b257d769eca60644bc2ea36fe3b692c309a4691",
+        "case": "full90",
+        "dimension": 5047,
+        "identity": "24e24b26c03926fca75e518a2818454a6f8f5d4c4519934af0ecd25f694ca589",
+        "x_sha256": "b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "77c21333b5298d6b29abfdd7572464fcd640d98a60486412d0cd56c62b56e29f",
+        "source_block_receipts.json": "a9cfc3adbdac48674e3e6de880b67a5cadef0d78c9454225dcf3cf2395b5a9a3",
+        "source_phase_times.json": "1111a850950d65d666355051536b892ef2e9abe20dd84eaddc810a93eff4ddcf"
+      },
+      "accepted_tangent_sha256": "52621b33eb9f13a5ca0f8cdda18f3b04f4300e7488883bd96c5169e126ac3f31"
+    },
+    {
+      "case": "full90",
+      "rule": "G5",
+      "binding": {
+        "H0_sha256": "c33e59ed5ed0a84f2e69881a93fd70cceffc702504ed60c1f3ec14a222a28c43",
+        "H_sha256": "a807906251f7bae4c2a0983d922df823f27ac0acf3c7a6528e98870b94d0d4aa",
+        "case": "full90",
+        "dimension": 5047,
+        "identity": "4dded6e7fe221f1e274a0f0efe7ebe935b435b66c2aeed2d77a2223e933d6065",
+        "x_sha256": "b0b23690f5e468b574d41cdfbfd6c93ea5f0ee3c4019f36899b9e7174b3c0437"
+      },
+      "signed_documents": {
+        "complete_spectrum.json": "187ef86301b7138948dc9656fb7e3140ee62a4ad9f4985617d559e5b5df6e6f3",
+        "source_block_receipts.json": "3b6c60b69957337722cd333fb7b705600c2076edb6c78a6dd0038f57f9fcd76f",
+        "source_phase_times.json": "5ba2e064b89ae660ca75a78840552f0a45b196ea8f9feefad00234471bfedd00"
+      },
+      "accepted_tangent_sha256": "57fe37564293eb32c5ae14323ec07b881c02e9917a13c3c2afbf79cb4a03bf05"
+    }
+  ]
+}

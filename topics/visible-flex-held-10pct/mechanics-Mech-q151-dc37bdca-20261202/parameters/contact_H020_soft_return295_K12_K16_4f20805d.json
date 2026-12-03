@@ -1,0 +1,95 @@
+{
+  "schema": "q151-actual-thin-compliant-history-K12-K16-v1",
+  "anchor": {
+    "run": "47168598134",
+    "case": "contact-H020-compliant-free-295-two-real-histories",
+    "source_sha": "5079bb469903838e9ebf074cf86feff94d666b07",
+    "receipt_path": "results/runs/47168598134/extension-1-contact-H020-compliant-free-295-two-real-histories/run.json",
+    "receipt_sha256": "0cc20d8a8b0fced2c6942a8bc019297bb4544b203c7ebc95d41ef90236559589",
+    "artifact_id": 15761204403,
+    "zip_bytes": 6242359,
+    "zip_sha256": "3ea6d22d99e0182874a5fd2a704d4eee85f4ef7400e5969da644a4a79fab4329",
+    "producer_solver_step": "success",
+    "kind": "thin-compliant-history-source-K12",
+    "branch_name": "return295",
+    "h_mm": 0.2,
+    "index": 85,
+    "theta_deg": 295,
+    "direction": "decreasing",
+    "original_history": {
+      "index": 85,
+      "theta_deg": 295,
+      "direction": "decreasing",
+      "x_sha256": "f0daec7d12d88ca1d810331dffb6e0c112a150b5ff97309355116f214f68625d",
+      "finger_travel_mm": [
+        1.345424320134859,
+        1.3454366386600118
+      ],
+      "finger_force_N": [
+        1.3454270789668872,
+        1.3454394622330124
+      ],
+      "amplitude_ratio": 1.2925323626459018,
+      "total_potential_J": 0.0069316634006985805,
+      "torque_Nm": -0.03956937489942958
+    },
+    "original_source": {
+      "run": "47044728558",
+      "case": "resume-contact-h020-compliant-free-L2",
+      "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+      "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+      "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+      "artifact_id": 15699112427,
+      "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b",
+      "zip_bytes": 1402318
+    },
+    "worker_sha256": "3319659f2dfaf8168ab2f81424ba64748f2cff6a50a93831abbdbf73952d40f4",
+    "root_summary_sha256": "22c38871ccd82bc4359da13967e8261306c12dec7bc12f0faed6517a79eb4802",
+    "summary_member": "branches/return295/branch_summary.json",
+    "summary_sha256": "2a9d4723dcd06036ae56c118d60b18a599521d0ebc89c7e380504cdaa993837e",
+    "detailed_member": "branches/return295/branch_details.json",
+    "detailed_sha256": "3c7b274bfd7b0af52af3b1f4b5afbb6ca936df609f6218dca3678078960f9268",
+    "spectrum_member": "branches/return295/spectrum.json",
+    "spectrum_sha256": "5543dc9bf0e0f0c9db0d489529b7f907e202ce6263b896b88ea8fda0e753c98a",
+    "endpoint": "branches/return295/states/1f87721a512b02c0d9ef6b4c38d936a26835fb76080ff796f5221011a2e75595.npz",
+    "endpoint_sha256": "1f87721a512b02c0d9ef6b4c38d936a26835fb76080ff796f5221011a2e75595",
+    "x_sha256": "c8debd9bb9f22f609777b306ac4c02f9281f16cb4638f8a160151be9e7abaff9",
+    "d_sha256": "459740d4137aab794efaa1d485d9bfddc5665b14cc626b9873adf21694703589",
+    "physical_frame": {
+      "W_sha256": "1e6494192ea81b8cf93a7e695e266c98c0331e5172bcf369b5d1745039941629",
+      "A_sha256": "06292176e1179d78cb337977f3c3bc928a37000a1b27bd13ac270f38bc6150d9",
+      "H0_sha256": "3a23e824ad7537d3f15fa6beec4fc8e2ddebcae487deee5fa5659848deffbe15",
+      "shell_allowed": 621,
+      "free_fingers": 2,
+      "complete_allowed": 623
+    },
+    "declared_source_spectrum": {
+      "dimension": 623,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.006087846743466369,
+      "tolerance": 0.0002,
+      "projected_inf": 6.250945077113101e-7
+    }
+  },
+  "old_K": 12,
+  "target_K": 16,
+  "fixed_M": 8,
+  "old_full_allowed": 623,
+  "target_full_allowed": 827,
+  "primary_rule": "g5t512",
+  "frozen_contact_grid": [
+    48,
+    1536
+  ],
+  "penalty_N_per_mm3": 128,
+  "stiffness_N_per_mm": 1,
+  "loader_sha256": "f82cf417ae39dccaf3158b5480c3bb3c20b86eeef052ea4acbf086470531470e",
+  "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "terminal_material_method": "shoulder-trial-moments",
+  "shoulder_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "group_action_sha256": "5172811775928fb5e81e8afad8ae77defd81a506dfc06358870945a0a241e8f5",
+  "moving_pad_same_field": true,
+  "moving_pad_reader_sha256": "3e876314c5342d625a0bfe52e17de3fdcd8b004406c506f2dffb8a448d5a8d3d",
+  "scope": "Continue the actual decreasing 295-degree branch of the 0.2 mm compliant free fixture from its own signed equilibrium and two spring travels; compare K12 to K16 at unchanged M8 and retain separate history, pad, source and spectrum checks."
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "q151-actual-M7-G5-128-to256-angular-source-v1",
+  "scope": "Same-x energy and full first-variation angular quadrature check at the three signed actual M7 H150/.6 fields only. Reuse all original even-128 quantities and the natural metric; add one genuine odd-128 orbit. No new equilibrium, deformed Hessian or stability classification.",
+  "actual_M7_plan": {
+    "path": "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+    "sha256": "15197c8a8f0fa9f18d83ceaa0f61ad069eb63595cb3a82be4a7bf043bcb3cc87"
+  },
+  "source_restorer_sha256": "6fd81ed159692e2263a2a849c6fe1ae9df0ad4c33f57beb691954914f7c51de9",
+  "half_orbit_core_sha256": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+  "cases": [
+    "zero90",
+    "well30",
+    "full90"
+  ],
+  "thickness_mm": 0.6,
+  "source_stationarity_gate": 0.00002,
+  "adjacent_relative_gate": 0.02,
+  "original_128_G5_gradient_reused": true,
+  "complete_128_gradient_averaged_before_projection": true,
+  "retained_metric": "Current signed M7 natural matrix restricted by angular_parent_indices. This is the full retained M5 physical space; the historical L3 H3 and its whitening coordinates are not claimed bitwise identical.",
+  "old_accepted_source_audit_never_replaced": true,
+  "outer_inner_face_signs": "Original hemisphere sign and original physical exterior/interior convention."
+}

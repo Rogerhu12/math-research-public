@@ -1,0 +1,18 @@
+{
+  "path": "results/runs/47170403207/extension-1-fold-a45-original48-actual-K65-lower-one-percent",
+  "run": 47170403207,
+  "job": 144481966767,
+  "artifact": 15763234684,
+  "archive_bytes": 436066604,
+  "archive_sha256": "4a22d1b1fcd3f1f7df24679cab0529a941397b5856926708dd186731b8feaeed",
+  "manifest_bytes": 252628,
+  "manifest_git_blob_sha1": "7a1ff4a9dc723913711408a4d1f814916f631429",
+  "producer": "ba0329cd43eebf958ac91d6b2ce9a82e5edc0a5c",
+  "wall_results_sha256": "64e2c719e9f01ffd8305cdcd4e02ecfdfa57eecb335ac77507d8c921f73cdb35",
+  "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+  "degree": 45,
+  "K": 65,
+  "kind": "bracket",
+  "side": "lower",
+  "result_file": "free_shell_fold_a45_K65_actual_lower_side_received_4f20805d.json"
+}
