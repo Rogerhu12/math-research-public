@@ -99,6 +99,8 @@ def run(a):
                'endpoint','independent_source','native_to_relaxed','read_envelopes','spectrum_head','peak_checks','resume','held_archive_readback','frame_identity','loaded_implementations','frame_recovery','primary_stationarity_bound','native_basis_projection_replay','native_physical_replay','physical_source_field_replay') if k in r}
         small['detailed_sha256']=digest(a.out/'peak_source_result.json')
         save(a.out/'peak_source_summary.json',small)
+    if a.frame_recovery and a.held_read_plan is not None:
+        check(a.held_read_plan_sha256=='16506a96c6f4d920bcadf35d160261135cea81a7d67ed83ba762be0b0bf8b32a','Only the newly returned fourth cycle can accompany this recovery')
     if a.held_read_plan:
         helper=BASE/'scripts'/'contact_held_physical_readback_received_4f20805d.py'
         expected_sha='e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb'
@@ -108,6 +110,8 @@ def run(a):
             else:
                 args=[sys.executable,str(helper),'--plan',str(a.held_read_plan),'--plan-sha256',a.held_read_plan_sha256,
                       '--grid-dir',str(a.grid_dir),'--out',str(a.out/'held_archives')]
+                if a.frame_recovery and a.held_read_plan_sha256=='16506a96c6f4d920bcadf35d160261135cea81a7d67ed83ba762be0b0bf8b32a':
+                    args.append('--include-original-compact')
                 status=subprocess.run(args,check=False).returncode
                 r['held_archive_readback']=dict(exit_code=status,script_sha256=expected_sha,
                                                 plan_sha256=a.held_read_plan_sha256)
@@ -117,7 +121,8 @@ def run(a):
         previous=BASE/'results/runs/47063973325/extension-1-contact-F15-return120-source-correction'
         check(digest(previous/'run.json')=='1dae13ba84b89b961e6d6ecb88304b71dc20c5d48024c582e45929956ae27648' and
               digest(previous/'output/failure_small.json')=='e979e6f717253455ccbd617b39d6203436f0aabd2ae0f856639daadcf9ad34a3'
-              and a.state=='return_120' and a.held_read_plan is None,'Different failed physical source or repeated child readback')
+              and a.state=='return_120' and (a.held_read_plan is None or a.held_read_plan_sha256=='16506a96c6f4d920bcadf35d160261135cea81a7d67ed83ba762be0b0bf8b32a'),
+              'Different failed physical source or repeated child readback')
         r['frame_recovery']=dict(failed_run=47063973325,failed_job=144106169589,
                              original_error='combined upper-pose or allowed-coordinate identity; individual original failed bytes not recorded')
     flush()

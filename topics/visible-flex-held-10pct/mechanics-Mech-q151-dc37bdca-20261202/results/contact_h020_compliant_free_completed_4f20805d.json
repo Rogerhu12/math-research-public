@@ -1,0 +1,87 @@
+{
+  "schema": "q151-returned-h020-compliant-free-completion-before-engineering-envelope-v1",
+  "source": {
+    "run": "47044728558",
+    "case": "resume-contact-h020-compliant-free-L2",
+    "source_sha": "8818f0d8e861202ab70ad34aae5f37fdec0eedf9",
+    "receipt_path": "results/runs/47044728558/extension-1-resume-contact-h020-compliant-free-L2/run.json",
+    "receipt_sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34",
+    "artifact_id": 15699112427,
+    "zip_sha256": "0355674c0c168e572c9326adc383ac235e6749122246fcc7bc906287b61a531b"
+  },
+  "zip_bytes": 1402318,
+  "child_model_script_sha256": "7fb8c4bbd541d0dfd3d7e5a111a0d619e2d068a06a2d5ff48bee7bfe67f38401",
+  "small_bytes_sha256": {
+    "run.json": {
+      "bytes": 3466,
+      "sha256": "b0013d63cbdf7f9245988b58db512e5db54e9c991abc5f683f42dc4bc9f13f34"
+    },
+    "contact_resume.json": {
+      "bytes": 40934,
+      "sha256": "545cb0b366e1a0ae5a02e5f7d62ae57cb9178eb273b2495a374f2c5acceadcb3"
+    },
+    "contact_resume_parent_replay.json": {
+      "bytes": 1234,
+      "sha256": "b45926d6c3df5fc40fe6873b7c287bea107844ef8ceb6ac6cfe9fe7d169f6ac1"
+    },
+    "contact_run.json": {
+      "bytes": 1932,
+      "sha256": "11a7cc62c3af8b76dc94e15c6cfd70639e4fea143cc660c44b79337c93e61c65"
+    }
+  },
+  "original": {
+    "manifest_sha256": "10b9d8b96d4c457491144eb2a84289676034a0772a163df1c89f801fa1d92beb",
+    "source_run": "46926975423",
+    "case": "contact-h020-compliant-free-L2",
+    "frozen_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "parent_receipt_sha256": "5145a83cb227e4173d96607cfbf8636aa673b09a01c46a1938c6c60e12fec2f1",
+    "artifact_id": 15687678613,
+    "zip_sha256": "f409c060f93d20fa80453ae35c825429efda32c74689d5b56cfda5423df13d04",
+    "parent_npz_sha256": "901a099b55f6efb8cdc6a82299e8d2f5987c6dc8c4879263dd2903d98fa490e9",
+    "adapter_sha256": "68383d115fa4e6eb20cf3e1c698d19eb9bec00d5c719d4ba0f22c94dc09dc5de"
+  },
+  "retained": 94,
+  "loaded": 145,
+  "releases": 10,
+  "new_loaded": 51,
+  "new_releases": 10,
+  "prefix_verified": true,
+  "first_new_index": 94,
+  "first_new_theta_deg": 250,
+  "matched_readback": 155,
+  "original_producer_combined_2pct_pass": 63,
+  "original_inconclusive_indices": [
+    14,
+    50
+  ],
+  "appended_inconclusive_indices": [
+    122
+  ],
+  "parent_replay_original_scaled_residual": 0.0000034242518310620607,
+  "parent_replay_current_scaled_residual": 0.0000034242518310636954,
+  "raw_signed_members": {
+    "cycle.json": {
+      "bytes": 586577,
+      "sha256": "f818d163556ad62630000a5d60b9d5c2e6557f51f6f69652a53976813d8c249d"
+    },
+    "states.npz": {
+      "bytes": 904717,
+      "sha256": "6bbc7bc4349f7ee90a3572d5e90a98ce6faa6046859716d98cbf2436e5e193ed"
+    },
+    "readback.json.gz": {
+      "bytes": 296649,
+      "sha256": "25f6ff2e131e53ea678fca08d0d9269efd8ff1d92503706d2789c0d24fa27b55"
+    },
+    "readback.csv": {
+      "bytes": 102806,
+      "sha256": "531710aa189cb851bb7a40d087f8bb544199a2f03b8f6e83292ba1b256de5d39"
+    },
+    "trace.csv": {
+      "bytes": 171742,
+      "sha256": "396efb1d1a8bef7596115520ab8fdff3074db064bb500f637f652d91eb348195"
+    }
+  },
+  "native_state_mirror_verified": true,
+  "wrapper_status": "completed",
+  "scope": "Facts from the original small completion receipts and artifact metadata. Per-state engineering field envelopes and force extrema require the completed archive in CI."
+}
