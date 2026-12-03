@@ -24,3 +24,11 @@
 **普通素数的固定矩阵。** #14 R69–70 已有所有好有限处整性、指定连续方子式的复上界及矩形截断满行秩。本会 R1 用逐列首个增秩指标，把复上界与有限处整性落实到同一个确实非零的子式 $D_{n,d}$。原证明中选子式的一项缺口关闭。现在要从“两原 usual 余秩在余有限素数同时为正”推出这些同一子式在有限处的总整除超过其阿基米德高度及坏素分母的预算。若预算中没有主项增益，则增加局部矩或算出更多有限素数并不缩短无穷性命题。[#14 R70](../Astra-TwoSha-421b40c0-20261203/results/R70-actual-kronecker-kernel-and-nonzero-original-finite-moment-matrices.md)
 
 **外部及其他课题。** Kriz–Nordentoft 的 horizontal $p$-adic $L$-functions 以固定 $p$ 研究不同导子的 Dirichlet 扭中央值。这里还须原环类属迹带权一阶导数。私库 19 个同题会话交接使用的曲线、角色和主群在各自交接中指定。最近的 literal Miller ideal columns（a9286a80bedc）在 $y^2=x^3-1156x$ 的惰素除点域上给已知两点的确切理想及 Kummer 坐标，没有给忠实类群的关系上界，也没有传到两条目标曲线。这些比较目前并未扩大已证明的研究素数集合。[Kriz–Nordentoft, *Horizontal $p$-adic $L$-functions*](https://arxiv.org/abs/2310.20678)
+
+### 同一子式的普通素数估计
+
+本会 R2 对 R1 的同一 $D_{n,d}$ 在所选普通嵌入上证明
+$$
+\sum_{p\le n,\;p\equiv1\;(4)} v_{\bar\pi}(D_{n,d})\log p\ \ge\ 2n^2\log n-O_d(n^2)
+$$
+（略固定有限例外）。该下界无须关于 $\Sha$ 的假设。要用乘积公式排除余有限素数同时坏，需按同一数域各地方的标准权重归一化后，与实际首批独立列的下标给出的复上界相比。当前未得到由坏条件产生、能严格越过这个预算的整除增量。[本会 R1](results/R1-first-independent-minor-and-complex-height.md) · [本会 R2](results/R2-ordinary-valuation-of-the-same-nonzero-minor.md)

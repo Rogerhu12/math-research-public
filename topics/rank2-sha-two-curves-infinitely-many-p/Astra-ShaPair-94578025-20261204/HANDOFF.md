@@ -20,11 +20,11 @@
 - 先前 Hexagon/Zenodo/openai/math 命中限低余秩、变化曲线/域或保留未证输入。未检得覆盖结论不证明不存在。
 - 指定 RH/Dirichlet GRH 的五项 Lean 陈述控制复零点，不直接给本题变权 CM 值的 $p$ 进赋值。当前新推导尚未使用它们。
 
-本轮已增量搜索 rank-two Sha / infinitely many primes、Banwait 作者仓库及两目标曲线，当前检索仍只命中单素判据和有限范围工作；原作者仓库 `BarinderBanwait/rank2sha` 的现有说明亦明确 literature inputs。与 R67 有关的增量原文核对继续进行，未核实内容不作为证明输入。
+本轮已增量搜索 rank-two Sha / infinitely many primes、Banwait 作者仓库及两目标曲线，当前检索仍只命中单素判据和有限范围工作；原作者仓库 `BarinderBanwait/rank2sha` 的现有说明亦明确 literature inputs。本轮 R67 相关的作者原文与公开站点增量核查见 `notes/elliptic-literature-refresh.md`。另外已核 BCGS 的 Heegner Theorem A 无 non-CM 总假设（其 Kato Theorem C 才有）；它给某个平方自由指标的类非零，尚不提供本题所需的一个辅助素数指标非零。
 
 ## 已读输入与分工
 
-两库根 README 全部规则、本题 README、三前会话 HANDOFF、相关 open/log、当前全部同前缀 issue #14/#16/#17 按正文分工读取。已读公开母题 README/HANDOFF/open、私库路线审计关于两题的两节；具体引用旧结论时继续读其完整原文。私库各会话 HANDOFF 正在同步增量。
+两库根 README 全部规则、本题 README、三前会话 HANDOFF、相关 open/log、当前全部同前缀 issue #14/#16/#17 按正文分工读取。已读公开母题 README/HANDOFF/open、私库路线审计关于两题的两节；具体引用旧结论时继续读其完整原文。私库 19 份各会话 HANDOFF 已由 global 分支增量读取。
 
 保留一个专职 global 子代理维护 `GAPS.md`、准确量词与路线选择，不分配局部推导。另两子代理分别接 R68–R70 的固定 Kronecker 矩阵与 R67 的共同导子 800 椭圆曲线读数；主代理接原整属类的变辅助素数路线并负责协调与提交。新代理均显式 gpt-6.2-astra / ultra。
 
@@ -36,9 +36,11 @@
 
 - R2：同一非零子式的两个 Vandermonde 因子给普通素数总估值下界；首项由原整测度支付，保留轴上的 Euler 因子。
 
+- R3：同一实际椭圆图的首权系数有任意有限精度的固定特征零系数公式；参考调整保留原 usual 判据，但横向非消失仍未证。
+
 ## 规则与实际同步
 
-公开恢复后实际 partial clone/pull：`aa2a90f`（R1推送为 `85aa7f55453e6f7e362e413a6aa0f6f5bf67f6da`）；私库恢复后实际 pull：`b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已检查读取到的根与题面差异。
+公开最近实际 pull 并核规则差异：`245458c`；R1已推 `85aa7f55453e6f7e362e413a6aa0f6f5bf67f6da`，R2已推 `e3ebe50d7d3aacc498934329d923a27ab40d7ee3`；私库恢复后实际 pull：`b3d4431c1fc0b67c69d8678c466bdd86f9294b39`。已检查读取到的根与题面差异。
 
 已读 blob：公开根 `b9484a599d60e395cafa7258690df32bca330fc2`，本题 `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，私库根 `f91824ac60d4bc6180e9920d249caacfde83f714`。每次 pull 后继续比较，至少每小时实际 pull。
 
