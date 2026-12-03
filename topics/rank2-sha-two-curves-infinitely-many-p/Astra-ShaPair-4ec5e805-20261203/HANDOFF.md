@@ -43,7 +43,9 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 - R16：两原中央Cauchy平均任意非零 iff 原Rubin整系数恰二阶，且足够通常主部有限；首项赋值2v(I)−2。已付完整参考、周期与Euler账单。
 - R17–R18：原U的全球整ac障碍及精确支持/指数；原两权二形式的经典BF交叉经固定有理正规化等于qU。标准大BF在障碍非零普通支有两个稳定化零因子，整提升仍待证。
 - R19：原圆分法向Q的六个低阶系数严格化为单一Hasse块与两个原full tame packet；变量及全部Frobenius保留，尚待无穷p非零。
-- R20：原两最小新向量在反向CM Hida轴的BF母点是q₀U乘完整四因子；非例外普通支非零，密度1/8子集上系数单位。显式Artin–Tate H¹为Λ秩一、H²=0，实际类在Qp[[T]]为基；没有原usual Selmer上界。
+- R20：原两最小新向量反向CM Hida BF母点非零，显式Artin–Tate H¹为Λ秩一、H²=0；未给原usual上界。
+- R21：原六法向值成为项数有界、权独立于p的两原Taylor列模板；实际索引仍变p。
+- R22：原BF在j=1的ξ投影恰一次平滑零，除后为非零J反圆分Hom类；M/J惰的普通支上四原mixed高度Qbar独立，未得det或usual上界。
 
 ## 当前文件
 
@@ -54,18 +56,14 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 私库真实 pull 读点 9f87bb55d328a59de599e247a233e049dec1162b（2026-12-03 18:49台北），根差异为空，blob f91824ac60d4bc6180e9920d249caacfde83f714。公根blob b9484a599d60e395cafa7258690df32bca330fc2，题面blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b 未变。
 
-- 最新公库实际 pull / README 读点：3e33e2533b97d21cf4ed3edd620ad0409a37fac2；根与题面差异为空。
+- 最新公库实际 pull / README 读点：508b60ee3aeab576c2e1e5e9c61b565cd835e049；根与题面差异为空。
 
-保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2的有限见证已可复用，跨p非零未付。母题R1067 §99/102/103已登记global一次类⇔原Rubin二阶、PT读数及更宽global k≤2充分条件；原对象j=0，本文需逐项本题整比较后使用。R16已付两Gaussian原平均到完整usual群，不再补任意local column的几何实现。R16辅助平滑按母题§100纠为q²+q，旧式不影响单位性。
+保留三入口：cofinite全深度失败的全球矛盾、真实whole Fitting数量上界、原低jet到固定非零量的准确互反。私库R2032实际aug Fitt2有限见证与母题R1067 §99/102/103的global一次类/PT读数已可复用；跨p非零未付。R16已付两Gaussian原平均到完整usual群；辅助平滑沿母题§100为q²+q。
 
-R17新增原交叉U的整全局ac障碍β=s cup κU：非零 iff (-30003/p)=+1，密度1/2；全局H²整等于当地Zp，β子格指数p^(v(log U)−1)，并覆盖#16 R18密度1/8普通集合。在实际两目标变形的张量因子中，U firstlift障碍是±2β。仍缺两原global低jet同零⇒U可lift的具体相对连接，未声称usual上界。
+R17原U的全局ac障碍非零 iff (-30003/p)=+1，并给原张量firstlift的±2β。R18经典BF交叉qU非零，但在全分裂普通支标准大BF的两个稳定化因子为零；χ_D(p)=−1普通支则β=0。R20在后一支给真实反向Hida BF基，R22又用不同tame支的函数方程得到j=1非零Hom类。其四个原MW混合高度独立；尚缺对任意Qp系数Selmer核的限制，不能以Qbar线性独立代替二次det非零。
 
-最新协作已读：#14 R30固定Stark尖点functional和R31原native角柱/Cauchy留数完整重构；两者测度有界性不同，原CM均值非零未证。#16 R18真balanced类D²=u F219^ιF137、R19第二CM支ordinary nonlifting（75a43ed）已读。R18素数集是R16四mixed高度集合的子集；仅六项Stark+height的另一个密度1/64子集与其不交，旧误述已校正。R19排除Qbar系数MW组合提升，并未排除任意Cp组合，也未界Sha。母题E225真实六指数reader属Q(ω)另一rank4 Rankin；不能用R18跨源顶替其global箭头。详细全局清单及文献接口见notes本轮增量。
+R19/R21已将#16 R23原圆分法向Q的r≤5六值严格化为固定有理权有限Taylor模板，χ_D(p)=±1的交换符号和全部Frobenius保留；两原usual∞会迫使六值全零。现正在接#16 R14固定标记向量扩张的同一真实截面及两层Cartier，所需无穷p非零仍未付。
 
-R18新增原两权二形式的经典BF交叉 b⁰=qU，q∈Q×显式，完整dyadic/Euler/Petersson已付；Kummer障碍为qβ。但KLZ原普通大类在#16 R18素集合有两个1−χ_D(p)=0，尚无合法除因子提升。另一χ_D(p)=−1普通集合虽无稳定化零，β亦零。原U在R2064/R2070指定形式轴Artin行逐层为零，须另建相对互反。最新Lean toric、Shnidman–Sweeting及Polo–Rivero审计见notes；未取得原低jet非零。
+最新协作：#16R25原coherent四分支共同除法不能从逐支除法得到；R26原纯C³ Massey已规范且无indeterminacy，但在非零Artin–Tate基中的比例未算。#14R38原外边界保留未界项；R39对实际解析test给固定整Hecke模，但缺原log test的奇层极点，不能冒作原均值非零。#14R34共同Hida etale素集合须保持，详见notes增量。
 
-R19把#16 R23原圆分法向Q的r≤5系数逐项压到j=p−u、i=0与两指定full tame packet，真K和大尾消去。两原usual∞⇒六值全零仍成立；现只差这些p-dependent原系数的无穷非零，继续二维Cartier降阶。新GAPS记录R33所有中央j、R24非指定角色支持及R37原外边界，均未代替该非零。
-
-R20已付非例外普通支的真正最小level BF类与全深显式提升；还需把它与原单源Robert/广义Kato低阶连接。最新#16R25的coherent共同除法、#14R38原外边界均仍未付；Waldschmidt/Lean复周期定理不替代p-adic原高度或法向非零。
-
-R21已彻底消去R19的Hasse/LT组律运算：六个原法向值为数量有界、p无关有理权的两原Taylor列模板，χ_D(p)正负分支的交换符号已付。尚需该原模板无穷非零；其索引和strict系数仍依p。#16R26原纯C³ Massey也已指定并去indeterminacy，但其对非零基的比例未算。
+文献增量：已刊Ray–Sujatha细Selmer μ=0的残余Massey张成条件不指定本题cubic输入或长度。最新Hexagon2612.00109虽含CM仍始于rank0。Waldschmidt/Lean复周期、Mohajer B_dR和横向扭L值均未给原低阶非零；准确原文范围见notes。本轮没有使用未审外部论证作证明依赖。
