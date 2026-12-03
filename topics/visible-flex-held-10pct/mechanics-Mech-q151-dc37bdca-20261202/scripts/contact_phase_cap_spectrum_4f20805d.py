@@ -12,8 +12,9 @@ def analytic_cap_spectrum(geom,q,side,count):
     from q151_ritz import ORD
     q=np.ascontiguousarray(q,dtype=float)
     support=int(max(np.max(geom.cap_series[a][0]) for a in range(3)))
-    if support+1>=count//2:
-        raise ValueError('The analytic cap source exceeds this angular sampling bandwidth')
+    bound=max(int(max(geom.cap_series[0][0]))+1,int(max(geom.cap_series[1][0]))+1,int(max(geom.cap_series[2][0])))
+    if bound>=count//2:
+        raise ValueError('Choose enough slots to keep distinct analytic positive and negative modes')
     center=support+2
     cart=np.zeros((6,len(q),2*center+1,3),complex)
     v,d,dd=_cutoff(q)
@@ -46,26 +47,42 @@ def analytic_cap_spectrum(geom,q,side,count):
     return result*(150/geom.height)
 
 
+def full_phase_displacement(spectrum,u,angle,components):
+    n=spectrum.shape[2]
+    k=np.fft.fftfreq(n,1/n)
+    a=np.deg2rad(angle)
+    modal=(np.exp(-1j*k*a)-1)[:,None]*np.exp(1j*k[:,None]*u)
+    y=np.einsum('jrkc,ku->jruc',spectrum,modal,optimize=True)
+    return components(y.real,u,True).ravel()
+
+
 def audit_cap_phase(geom,sp,en,plan,R,relative_operator):
+    from q151_geometry import INNER
     report=[]
     phases=list(np.arange(2.5,180.,2.5))+plan['heldout_angles_deg']
-    for probe,(fractions,u) in enumerate(((plan['probe_q_fractions'],plan['probe_u_rad']),
-              ([.029,.177,.411,.731,.972],[.191,.741,1.437,2.399,3.913,4.821,5.701]))):
-        q=R*np.array(fractions);u=np.array(u)
+    for probe,(q,u) in enumerate(((R*np.array(plan['probe_q_fractions']),np.array(plan['probe_u_rad'])),
+              (R*np.array([.029,.177,.411,.731,.972]),np.array([.191,.741,1.437,2.399,3.913,4.821,5.701])),
+              (INNER*np.array([.27,1/3,.37]),np.array([0.,.08,.2,1.57,3.14])))):
         for side in (-1,1):
-            spec=analytic_cap_spectrum(geom,q,side,sp.count)
-            direct=sp.columns(spec,u)
+            spec=analytic_cap_spectrum(geom,q,side,512)
             sampled=sp.columns(sp.spectra('cap',q,side),u)
             natural=np.asarray(geom.jets('cap',q,u,side=side))*150/geom.height
-            max_abs=max_rel=0.
+            lo=hi=norm=fft_error=0.;bank=[]
             for a in phases:
-                source=(np.asarray(geom.jets('cap',q,u,alpha=np.deg2rad(a),side=side))*150/geom.height-natural).ravel()
-                delta=direct@sp.weights(a)-source
-                max_abs=max(max_abs,float(np.linalg.norm(delta)))
-                max_rel=max(max_rel,float(np.linalg.norm(delta)/np.linalg.norm(source)))
-            ideal=direct@en.unit
-            discrepancy=(sampled-direct)@en.unit
-            report.append(dict(probe=probe,side=side,phase_count=len(phases),analytic_to_direct_max_absolute_sixjet=max_abs,
-                analytic_to_direct_max_relative_sixjet=max_rel,analytic_mode_upper_bound=int(max(np.max(t[0]) for t in geom.cap_series))+1,
-                fft_against_analytic_unit_span=relative_operator(ideal,discrepancy)))
+                truth=(np.asarray(geom.jets('cap',q,u,alpha=np.deg2rad(a),side=side))*150/geom.height-natural).ravel()
+                ana=full_phase_displacement(spec,u,a,sp.components)
+                delta=float(np.linalg.norm(ana-truth));ref=float(np.linalg.norm(truth))
+                norm=max(norm,ref);lo=max(lo,delta)
+                if ref:hi=max(hi,delta/ref)
+                fft_error=max(fft_error,float(np.linalg.norm(sampled@sp.weights(a)-truth)))
+                bank.append(ana)
+            rec=dict(probe=probe,side=side,phase_count=len(phases),complete_analytic_slots=512,
+                input_axis_maxima=[int(max(t[0])) for t in geom.cap_series],q_model=q.tolist(),u_rad=u.tolist(),
+                direct_max_sixjet_norm=norm,analytic_to_direct_max_absolute=lo,
+                analytic_to_direct_max_relative=hi if norm else None,
+                fft256_to_direct_max_absolute=fft_error,zero_phase_analytic_norm=float(np.linalg.norm(full_phase_displacement(spec,u,0.,sp.components))))
+            if probe<2:
+                ideal=np.linalg.solve(en.sample_coeff.T,np.column_stack(bank[:71]).T).T
+                rec['fft256_against_analytic_unit_span']=relative_operator(ideal,sampled@en.unit-ideal)
+            report.append(rec)
     return report

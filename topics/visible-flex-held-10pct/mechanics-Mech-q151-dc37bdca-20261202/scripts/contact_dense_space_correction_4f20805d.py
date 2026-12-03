@@ -168,26 +168,72 @@ def collapsed_field(g,delta):
     return types.SimpleNamespace(grid=g,basis=b,size=4)
 
 
+def bulk_fixed(sh,old,sp,en,x,nt):
+    g=sh.grid
+    if nt==g.nt:
+        return g,sh.basis.apply(x),sh.weights
+    factor=nt//g.nt
+    check(factor*g.nt==nt,'Bulk contact audit angular nodes are not nested')
+    u=np.arange(nt)*2*np.pi/nt
+    full_shape=(6,len(g.q),nt,3)
+    y0=np.empty(full_shape);delta=np.empty(full_shape)
+    for chart,side,rows in groups(sh):
+        for idx in np.array_split(rows,max(1,(len(rows)+3)//4)):
+            view,jets=fixed_view(old,sp,en,x,chart,g.q[idx],u,side)
+            y0[:,idx]=view.y0;delta[:,idx]=jets
+    y0[:,:,::factor]=g.y0
+    delta[:,:,::factor]=sh.basis.apply(x)
+    dense=types.SimpleNamespace(q=g.q,u=u,side=g.side,dq=g.dq,d=g.d,nr=g.nr,nt=nt,y0=y0)
+    jac=np.linalg.norm(np.cross(y0[1],y0[2]),axis=-1)
+    return dense,delta,jac*g.w[:,None]*(2*np.pi/nt)
+
+
 def contact_readback(sh,old,sp,en,x,d,p,theta):
-    a=collapsed_field(sh.grid,sh.basis.apply(x))
-    a.h=sh.h;a.weights=sh.weights
-    def sample(chart,q,u,side):
-        g,delta=fixed_view(old,sp,en,x,chart,np.asarray(q),np.asarray(u),side)
-        return collapsed_field(g,delta)
-    a.sample=sample
     values=[]
-    for factor in (1,2):
-        contact=Contact(a,factor*p.contact_radial,factor*p.contact_angular,p.radius)
-        u,_,_,m,stats=contact.value(np.array([0.,0.,0.,1.]),theta,d,p.penalty)
-        values.append(dict(radial=factor*p.contact_radial,angular=factor*p.contact_angular,contact_J=float(u)/1000,
-              drive_torque_Nm=float(m)/1000,force_N=[h['outward_center_force_N'] for h in stats['fingers']],
-              area_mm2=[h['active_area_mm2'] for h in stats['fingers']],
-              peak_overlap_mm=[h['peak_overlap_mm'] for h in stats['fingers']]))
-        del contact
+    for bulk,rules in ((sh.grid.nt,[(p.contact_radial,p.contact_angular)]),
+                       (2*sh.grid.nt,[(p.contact_radial,p.contact_angular),
+                        (2*p.contact_radial,p.contact_angular),(2*p.contact_radial,2*p.contact_angular)])):
+        grid,delta,weight=bulk_fixed(sh,old,sp,en,x,bulk)
+        a=collapsed_field(grid,delta);a.h=sh.h;a.weights=weight
+        def sample(chart,q,u,side):
+            g,field=fixed_view(old,sp,en,x,chart,np.asarray(q),np.asarray(u),side)
+            return collapsed_field(g,field)
+        a.sample=sample
+        for nr,nu in rules:
+            contact=Contact(a,nr,nu,p.radius)
+            ue,_,_,m,stats=contact.value(np.array([0.,0.,0.,1.]),theta,d,p.penalty)
+            values.append(dict(bulk_angular=bulk,waist_radial=nr,waist_angular=nu,contact_J=float(ue)/1000,
+                  drive_torque_Nm=float(m)/1000,force_N=[h['outward_center_force_N'] for h in stats['fingers']],
+                  pressure_N=[h['pressure_normal_force_N'] for h in stats['fingers']],
+                  area_mm2=[h['active_area_mm2'] for h in stats['fingers']],
+                  peak_overlap_mm=[h['peak_overlap_mm'] for h in stats['fingers']]))
+            del contact
     return values
 
 
-def spectrum(ex,x,d,p,theta):
+def fine_change(l,r):
+    return dict(coarse=l,fine=r,absolute=abs(r-l),relative_to_fine=abs(r-l)/abs(r) if r else None)
+
+
+def compare_fields(low,high):
+    metrics=compare(low,high); regional=regions(low,high)
+    return dict(original_global_comparison=metrics,original_regional_comparison=regional,
+        fine_relative_energy_and_faces={k:fine_change(low[k],high[k]) for k in ('membrane_J','bending_J','shell_J')}|
+          {k:fine_change(low['extrema'][k]['strain'],high['extrema'][k]['strain']) for k in low['extrema']},
+        passes_existing_field_criterion=all(v['passes'] for v in metrics.values()) and all(v['passes'] for q in regional.values() for v in q.values()))
+
+
+def compare_contact_rules(values):
+    result={}
+    for label,i,j in [('shell_bulk_angular',0,1),('waist_radial',1,2),('waist_angular',2,3)]:
+        a,b=values[i],values[j]
+        rows={k:fine_change(a[k],b[k]) for k in ('drive_torque_Nm','contact_J')}
+        for k in ('force_N','pressure_N','area_mm2','peak_overlap_mm'):
+            rows[k]=[fine_change(q,w) for q,w in zip(a[k],b[k])]
+        result[label]=rows
+    return result
+
+def spectrum(ex,x,d,p,theta,row):
     W=ex.W;n=W.shape[1];t=p.hessian_step
     def gradient(z):
         step=x+W@z
@@ -195,20 +241,51 @@ def spectrum(ex,x,d,p,theta):
         _,cg,_,_,_=ex.contact.value(step,theta,d,p.penalty)
         return W.T@(g+cg)
     eye=np.eye(n)
-    cols=[]
-    for i,e in enumerate(eye):
-        cols.append((gradient(t*e)-gradient(-t*e))/(2*t))
-    h=np.column_stack(cols)
-    lam,v=eigh((h+h.T)/2)
-    least=v[:,0]
-    half=(gradient(t/2*least)-gradient(-t/2*least))/t
-    ray=float(least@half);res=float(np.linalg.norm(half-lam[0]*least))
-    tol=max(2e-4,5*res,5*abs(ray-lam[0]))
-    return dict(dimension=n,sorted_eigenvalues=lam.tolist(),half_step_rayleigh=ray,half_step_residual=res,tolerance=tol,
-        relative_skew=float(np.linalg.norm(h-h.T)/max(1.,np.linalg.norm(h))),
-        classification='resolved_negative' if lam[0]<-tol else 'resolved_positive' if lam[0]>tol else 'unresolved',
-        constraint_rank=int(np.linalg.matrix_rank(ex.constraint_rows)),max_abs_projected_gradient=float(max(abs(gradient(np.zeros(n))))))
+    matrices=[]
+    for step in (t,t/2):
+        matrices.append(np.column_stack([(gradient(step*e)-gradient(-step*e))/(2*step) for e in eye]))
+    coarse,half=matrices
+    sym1=(coarse+coarse.T)/2; sym2=(half+half.T)/2
+    lam1=eigh(sym1,eigvals_only=True);lam,v=eigh(sym2)
+    op_change=float(np.linalg.norm(sym1-sym2,ord=2))
+    skew=max(float(np.linalg.norm(m-m.T,ord=2)/2) for m in matrices)
+    vec=v[:,0]
+    residual=float(np.linalg.norm(half@vec-lam[0]*vec))
+    tol=max(2e-4,5*residual,5*op_change,5*skew)
+    ginf=float(max(abs(gradient(np.zeros(n)))))
+    allowed=bool(row['stationary'] and row['proper_pose'] and ginf<=p.gtol and row['normalized_constraint_residual']<1e-7)
+    classification=('inconclusive_nonstationary_or_improper' if not allowed else
+                    'resolved_negative' if lam[0]<-tol else 'resolved_positive' if lam[0]>tol else 'unresolved')
+    return dict(dimension=n,sorted_eigenvalues=lam.tolist(),coarse_eigenvalues=lam1.tolist(),
+        differencing_steps=[t,t/2],half_step_eigen_residual=residual,matrix_change_operator_norm=op_change,
+        max_skew_half_operator_norm=skew,tolerance=tol,classification=classification,
+        constraint_rank=int(np.linalg.matrix_rank(ex.constraint_rows)),max_abs_projected_gradient=ginf)
 
+
+def validate_transfer(sh,old,x):
+    g=sh.grid;b=sh.basis
+    factor=g.nt//old.grid.nt
+    full=sh.basis.apply(x)
+    err=np.zeros(len(b.extra));den=np.zeros(len(b.extra))
+    fnum=np.zeros(6);fden=np.zeros(6)
+    embedded=True
+    for chart,side,rows in groups(sh):
+        for idx in np.array_split(rows,max(1,(len(rows)+1)//2)):
+            view=sh.sample(chart,g.q[idx],g.u,side)
+            for j,f in enumerate(view.basis.extra):
+                native=b.extra[j][:,idx]
+                err[j]+=np.sum((native-f)**2);den[j]+=np.sum(native**2)
+                if j<len(old.basis.extra):
+                    embedded &= np.array_equal(native[:,:,::factor],old.basis.extra[j][:,idx])
+            direct=view.basis.apply(x)
+            diff=direct-full[:,idx]
+            fnum+=np.sum(diff**2,axis=(1,2,3));fden+=np.sum(direct**2,axis=(1,2,3))
+    modes=np.sqrt(err/np.maximum(den,1e-60))
+    field=np.sqrt(fnum/np.maximum(fden,1e-60))
+    return dict(all_native_sites=int(len(g.q)*g.nt),original_embedded_modes_equal=bool(embedded),
+                native_chart_each_normalized_mode_max=float(max(modes)),sixjet_relative_by_component=field.tolist(),
+                sixjet_combined_relative=float(np.sqrt(fnum.sum()/max(fden.sum(),1e-60))),
+                zero_mode_count=int(np.sum(den==0)))
 
 def run_one(a,old,sp,en,p,seed,d,rich,out):
     sh=dense_shell(a,old,sp,en,rich)
@@ -216,6 +293,14 @@ def run_one(a,old,sp,en,p,seed,d,rich,out):
     ex=Experiment(sh,cp,p)
     th=np.deg2rad(30.)
     A=ex.constraint_rows/np.linalg.norm(ex.constraint_rows,axis=1)[:,None]
+    from q151_ritz import D
+    top=old.frame(((old.grid.d<=.1*D)&(old.grid.side>0))[:,None])
+    oldA=top/np.linalg.norm(top,axis=1)[:,None]
+    check(oldA.shape==(6,old.size),'Unexpected original pose map')
+    transfer=validate_transfer(sh,old,seed)
+    check(transfer['original_embedded_modes_equal'] and transfer['native_chart_each_normalized_mode_max']<1e-7 and transfer['sixjet_combined_relative']<1e-7,'Dense native and chart representations of the field disagree')
+    er,_=sh.energy_gradient(seed)
+    cr,_,_,mr,_=cp.value(seed,th,d,p.penalty)
     residual=A@seed
     start=seed.copy()
     if not rich:
@@ -226,7 +311,11 @@ def run_one(a,old,sp,en,p,seed,d,rich,out):
     pos={}
     en0,_=sh.energy_gradient(start)
     ct0,cgrad,_,mo,_=cp.value(start,th,d,p.penalty)
-    pos.update(seed_x_sha256=rawsha(seed),projected_start_x_sha256=rawsha(start),
+    pos.update(native_state_transfer=transfer,raw_dense_energy_J=float((er+cr)/1000),raw_dense_drive_torque_Nm=float(mr/1000),
+        raw_old_pose_row_values=(oldA@seed[:old.size]).tolist(),raw_dense_pose_row_values=residual.tolist(),
+        old_vs_dense_pose_rows_relative=(np.linalg.norm(ex.constraint_rows[:,:old.size]/np.linalg.norm(ex.constraint_rows[:,:old.size],axis=1)[:,None]-oldA,axis=1)/np.linalg.norm(oldA,axis=1)).tolist(),
+        projection_interpretation='The old result is transferred as an initial field. An explicit minimum-coefficient correction imposes the dense discretization of the same physical mean-pose constraints before relaxation.',
+        seed_x_sha256=rawsha(seed),projected_start_x_sha256=rawsha(start),
         initial_constraint_residual=float(max(abs(residual))),projected_start_constraint_residual=float(max(abs(A@start))),
         start_correction_l2=float(np.linalg.norm(start-seed)),projected_start_energy_J=float((en0+ct0)/1000),
         projected_start_drive_torque_Nm=float(mo/1000),coordinate_count=sh.size)
@@ -235,7 +324,7 @@ def run_one(a,old,sp,en,p,seed,d,rich,out):
     np.savez_compressed(out/'equilibrium.npz',x=x,d=dn)
     pos.update(stage='optimized',state=row)
     save(out/'result.json',pos)
-    pos['full_constrained_spectrum']=spectrum(ex,x,dn,p,th)
+    pos['full_constrained_spectrum']=spectrum(ex,x,dn,p,th,row)
     save(out/'result.json',pos)
     del cp,ex,cgrad
     gc.collect()
@@ -251,19 +340,30 @@ def run_one(a,old,sp,en,p,seed,d,rich,out):
     check(max(checks)<1e-7,'Fixed-field compression differs from full production sampler')
     fixed=fixed_reader(sh,old,sp,en,x)
     state=[('loaded',0,row,x,dn)]
-    sections=[audit_level(fixed,state,m*24,m*128,4,False,2,m) for m in (1,2)]
-    low,high=[q[1][0] for q in sections]
-    mode=compare(low,high); region=regions(low,high)
-    pos.update(fixed_field_transfer=checks,independent_shell=dict(levels=[q[0] for q in sections],
-         outputs=[low,high],metric_comparisons=mode,region_comparisons=region,
-         passes=all(y['passes'] for y in mode.values()) and all(y['passes'] for z in region.values() for y in z.values())))
+    rules=[(24,128,1),(24,256,2),(48,256,2),(48,512,2)]
+    sections=[audit_level(fixed,state,nr,nt,4,False,2,search) for nr,nt,search in rules]
+    fields=[q[1][0] for q in sections]
+    pos.update(fixed_field_transfer=checks,independent_shell=dict(
+         quadrature_rules=rules,levels=[q[0] for q in sections],outputs=fields,
+         historical_mixed=compare_fields(fields[0],fields[2]),
+         radial_at_fixed_256=compare_fields(fields[1],fields[2]),
+         angular_at_fixed_48=compare_fields(fields[2],fields[3])))
     save(out/'result.json',pos)
     pc=contact_readback(sh,old,sp,en,x,dn,p,th)
     check(np.isclose(pc[0]['contact_J'],row['contact_J'],rtol=2e-7,atol=2e-10)
           and np.isclose(pc[0]['drive_torque_Nm'],row['drive_torque_Nm'],rtol=2e-7,atol=2e-10)
           and np.allclose(pc[0]['force_N'],[v['outward_center_force_N'] for v in row['fingers']],rtol=2e-7,atol=2e-8),
           'Collapsed scalar contact replay failed')
-    pos.update(stage='complete',independent_contact=pc,peak_rss_kib_linux=__import__('resource').getrusage(__import__('resource').RUSAGE_SELF).ru_maxrss)
+    totals=[]
+    for name,index,c in [('r24t256',1,0),('r48t256',2,0),('r48t512',3,1)]:
+        totals.append(dict(rule=name,shell_J=fields[index]['shell_J'],contact_J=pc[c]['contact_J'],
+            total_potential_J=fields[index]['shell_J']+pc[c]['contact_J'],membrane_J=fields[index]['membrane_J'],
+            bending_J=fields[index]['bending_J'],drive_torque_Nm=pc[c]['drive_torque_Nm'],
+            finger_force_N=pc[c]['force_N'],waist_rule=[p.contact_radial,p.contact_angular]))
+    pos.update(stage='complete',independent_contact=pc,independent_contact_axis_comparisons=compare_contact_rules(pc),
+               independent_total_at_original_waist_rule=totals,
+               total_radial_at_fixed_256=fine_change(totals[0]['total_potential_J'],totals[1]['total_potential_J']),
+               total_angular_at_fixed_48=fine_change(totals[1]['total_potential_J'],totals[2]['total_potential_J']),peak_rss_kib_linux=__import__('resource').getrusage(__import__('resource').RUSAGE_SELF).ru_maxrss)
     save(out/'result.json',pos)
     return x,dn,pos
 
@@ -279,7 +379,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('--cache',type=Path,required=True);p.add_argument('--grid-dir',type=Path,required=True)
     p.add_argument('--out',type=Path,required=True);p.add_argument('--archive',type=Path)
-    p.add_argument('--nt',type=int,choices=(128,256,512),default=256)
+    p.add_argument('--nt',type=int,choices=(256,),default=256)
     a=p.parse_args();a.out.mkdir(parents=True,exist_ok=True);a.grid_dir.mkdir(parents=True,exist_ok=True)
     config=BASE/'parameters'/'contact_phase_halfstep_plan_4f20805d.json'
     plan=json.loads(config.read_text())

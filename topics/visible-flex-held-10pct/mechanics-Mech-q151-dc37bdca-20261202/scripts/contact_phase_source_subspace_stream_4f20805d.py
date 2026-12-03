@@ -71,7 +71,7 @@ class Spectrum:
     def spectra(self,chart,q,side):
         rings=[]
         for z in q:
-            y=np.asarray(self.geometry.jets(chart,[z],self.source_angles,side=side))*150/self.geometry.height
+            y=np.asarray(self.geometry.jets(chart,[z],self.source_angles,side=side,markers=False))*150/self.geometry.height
             rings.append(np.fft.fft(self.components(y,self.source_angles),axis=2)/self.count)
         return np.concatenate(rings,axis=1)
 
