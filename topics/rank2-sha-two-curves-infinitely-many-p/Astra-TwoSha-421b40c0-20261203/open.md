@@ -124,3 +124,6 @@ R53残余角色补充已付。优先寻找不要求原残余Galois类型相同�
 
 
 R51补充已得同一relative divisor的真实两原曲线固定非挠商点。接着核dyadic level/type及可承载原积分的真实局部系统；无需再构造更多不同weight2非零读数，必须付回原ω。
+
+
+R55真实oldvector反例已付。下一步核完整tame toric投影的增广定标及一个真实非零读数；在sameπ任意向量上非零/超越本身不足。R56实际theta group及第一digit正根核，同时精算opposite Gaussian位，不把其étale Fourier测试当connected原判据。

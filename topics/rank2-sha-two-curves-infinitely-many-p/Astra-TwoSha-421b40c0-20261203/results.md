@@ -285,3 +285,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ### R51补充：同一真实相对除子的两原椭圆商
 
 [完整证明](results/R51-supplement-fixed-elliptic-quotients-of-the-original-two-step-divisor.md)。预先固定tame refinement与到两原E_d的模参数化Φ_d，用Buium–Poonen Th2.1选同一固定Gaussian CM中心的固定商点P_d同时非挠。原两步Z_{p,x}在各曲线的精确像为−p(p+1)P_d，所有允许惰p的椭圆log均非零；完整T_p常数在∞直接为零，无须未定torsion。可固定任意有限多个Z[i]独立读数。这是Φ_d*ω_d测试，原ω仍需另作严格比较，未得通常Sha或原I*非零。
+
+
+## R55：同一表示的真实非零向量可有全部中央零读数
+
+[R55完整证明](results/R55-genuine-tame-theta-vector-with-zero-gaussian-central-readings.md)。取另固定Gaussian β，真实oldvector F′=(Uβ−1)Fθ非零，κ′_m=(δ^m−1)κ_m且κ′₄≠0；完整fine mark/β-kernel及Frob均传递。它在每个大惰p有实际I*′=0，在每个大split p有实际signed Mellin K′_{F′}(0)=0；对不同辅助α，其固定Hα,F′+c/B仍由R46严格复超越，惰完整Hecke迹为零。此F′不是原曲线的指定signed根；反例排除只靠同一π、超越及全Hecke方程作非消失推断。

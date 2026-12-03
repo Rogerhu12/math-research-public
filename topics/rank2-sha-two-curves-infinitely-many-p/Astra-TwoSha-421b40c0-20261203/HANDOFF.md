@@ -35,7 +35,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R42 | 真geometric Cartan相对arrow lift，其even smooth Hecke defect恰为L₂h倍数；有限点值不能无刚化下降绝对Čech类 |
 | R44 | 固定数域germ Hα=B⁻¹Σκ_m X^m/(γ^m−1)的整moving迹=−pM I*/(L_p T_source log_pγ)，无原根假设 |
 | R43 | 固定13个Gaussian α的tame原根惰素并集每dyadic区间≫x/log²x，某一固定输入Σlogp/p发散；具体13个素性证书已复算 |
-| R46 | 每个Hα+c/B在C(t)上超越，真实cuspidal投影与Gaussian球面严格正谱排除代数性 |
+| R46/R55 | 原Hα+c/B复超越；另真实非零oldvector在同π且解超越，却两种中央读数全零，故须定标原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
 | R54 | 原普通Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂；ν̂来自同一固定非零正Gaussian theta截面，原Igusa框保留 |
@@ -66,6 +66,6 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 - 20:11终端再次中断；按根8/17继续API小文本，恢复后重取远端。API读点不冒充实际pull；此前18:31已取回旧API进度，未发表847dc85不是成功提交。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
-最近API public规则回读：3adbc89c700c871a05e642d8fab6d565e01e0b11。
+最近API public规则回读：21c45fb6522be6f1fc5b2e74e71f2b38e925e095。
 
 20:32 private API读点9f660281f5a4e8293c9899f2994229069d228caa，根blob未变；终端pull尝试仍明确无可用环境，此非实际pull。

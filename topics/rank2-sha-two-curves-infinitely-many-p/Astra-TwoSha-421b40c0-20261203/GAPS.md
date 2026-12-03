@@ -333,3 +333,8 @@ R53残余补充进一步表明：对任意固定B>2，p>Bn仍保R47全部二次�
 
 
 R51椭圆商补充已给同一原两步relative divisor在两原E上的固定非挠像，并能固定任意有限多个独立像。它们都满足同一个惰Hecke差分式，故这个式子并不选择原weight-one Cauchy primitive。原ω与Φ_d*ω_d之间的带基点/切向比较仍须证明；非零椭圆log不能单独代入原usual判据。
+
+
+## R55：同一表示和全部Hecke方程不足以选中原非零读数
+
+[R55](results/R55-genuine-tame-theta-vector-with-zero-gaussian-central-readings.md)给真实F′=(Uβ−1)Fθ，非零、κ′₄非零、完整惰Hecke方程和固定α解复超越都保留，而所有好惰I*′、好split K′_{F′}(0)均零。故需要原tame投影/augmentation定标，或同一functional在某个正确投影向量上的非零输入。反例只针对此不充分推断，未否定原曲线目标。

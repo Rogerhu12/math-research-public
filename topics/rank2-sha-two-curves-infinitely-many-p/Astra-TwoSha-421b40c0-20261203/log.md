@@ -271,3 +271,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 20:38 台北：R51椭圆商补充
 
 根全审ca4633a6d6d5469a2bae08fbfacd1b213133a66c，读Buium–Poonen刊本作者稿Th1.1/2.1，核[mi]精确level cyclic subgroup、固定共同m的非挠及独立选择、原两步全p返回标记、模参数化Tp在∞的常数0、有限p-adic域log核为torsion。区分同一divisor的不同微分，原I*非零未得。R53残余补充实际3302580981772c7c17c80580247a413b799f28a7。
+
+
+## 2026-12-03 20:43 台北：R55真向量反例
+
+根全审5a107ca13028b68267d179c74e1582efbe62669c，核Gaussian slash归一、扩大fine level、原首odd节点的真实β作用、ST测度pushforward、原Kθ(0)=0与不同α处球面严格正谱。F′非零与全部中央读数零同时成立，未把新的向量读数赋予原usual Selmer。R51椭圆商实际0a8914f82e4da3e7ada47b252aaccfd91b9e31bd，#17评论7378644529；R53残余评论7378644193。20:43终端再试仍无可用环境，继续API发表与推导。
