@@ -18,8 +18,8 @@ native 第21次 47090535734/job144655670269 成功：公先22:35:26，公末22:3
 ## 当前三个真实任务
 
 1. **同一负肩下一层**：run47219506625/job144657706542（trigger99e70b191739a9e204a5c58610b6b192d4e89891）运行中。只做新32768角、Gauss160、step.00004/CFL.28；由91旧站加中点到181，原512u不改；旧16k只读比较。入口743c0ce4e974932036f466a52d51d3c88041e635、cfg05f39d82dec8a885879bd764127af2acd08734c1、wfbf5a093a04f46448e769913c663a84de7567cfe3。配置路径 computations/one-new-32768-angle-refinement-of-the-fixed-relieved-shoulder-20261203.json。
-2. **16k真有限出口至同一解析盘的整桥**：run47219606984/job144658070583（trigger87ea57dec623f272bbdbb5f394d8ec9bbb29bc01）运行中。核心62dbda46、球初95e915a5、entry2eba0f72、cfg3fa11c5a/wf2f7c998e。6个新初形、4个新步，每步3次cut exchange；工作33×96/筛44×128、持出71×192/96×256，全部含两端。真同图全圈A/G均值双锥、两向有序法球含下反射和极盘平移，六项债务及κD实筛。不重解肩/盘/旧桥。
-3. **已接受2733闭面的有限锥续算**：run47219835820（trigger6c694700fc1392b93dd5a2d7efafd9ae030b8800）运行中。冻结Θ和两领μ，实际XYZ及共享λ,p同变；协变Hessian曲率内锥、双metric锥、全部工作方向/同纬ordered相位及实际法球。entry1294c0e2/corec9cae89a/pairs2cf3aae4、cfg2eeca365/wf78be080d；3新阶段×4交换，分数1/.52/.25/.11。已有镜腰零弦计数保留、新增未决拒试，短弦/未列点未获连续证。前3步/12trial不重跑。
+2. **首整桥已实际返回**：run47219606984/job144658070583成功；[完整note](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)main5250cf93。6seed/12LP/28trial全付；原形仅首1/16接受，持出Gram1.084/1.115、κ40.28/37.75，两向球负.10715/.02425。localized同H1.22/L1.5分支κ8.03/8.46而Gram1.14893（只增.00414）被原种子规则拒；下一从此已付不同实体做等弧/新步，不重旧12LP。末5096/dbc5a327，summary88037/bf773692；art15781301463/4875929/5f73563c954ce163a274b1d3fb28c43adb4b01fb048ca13bc39d5a9668a9eb61；外95038541155含94364430433ns。LP目标0不表示真有限锥可行。
+3. **已接受2733闭面的有限锥续算**：run47219835820/job144658839411（trigger6c694700fc1392b93dd5a2d7efafd9ae030b8800）运行中。冻结Θ和两领μ，实际XYZ及共享λ,p同变；协变Hessian曲率内锥、双metric锥、全部工作方向/同纬ordered相位及实际法球。entry1294c0e2/corec9cae89a/pairs2cf3aae4、cfg2eeca365/wf78be080d；3新阶段×4交换，分数1/.52/.25/.11。已有镜腰零弦计数保留、新增未决拒试，短弦/未列点未获连续证。前3步/12trial不重跑。
 
 所有输出必须读真实回执和实际接受态后继续；拒步或耗尽不是不可行证，不用满步线性预测冒实际结果。运行中换输入须开新明确任务，不热换锁定对象。
 
@@ -38,7 +38,7 @@ native 第21次 47090535734/job144655670269 成功：公先22:35:26，公末22:3
 实存field52790156/7432dea2657da9c63dc014f677ace3a4059ec88f16ac7a4b0b5d682ea12dad30；summary103418/69bb12e6ddcf991a491a831db2c0502767614a89f839db894383d5a381243b3e；art15777978849/52673396/81c6c543ddd5f4625f3ebcacabbd57744d5365f067c97cc5b118c81ad264ac6f；外188323010383含187417050835ns。旧PDE/旧桥0。整桥读此有限对象，不冒解析真肩。
 
 **仍缺唯一整环桥**：一次选正profile、真实同g位置，匹配两端全角物理2jets；完整闭球B1.25、reach>D/10含跨片。首寻可由同图A/G选p,s（main7a962853），选后冻结全部g/原标再精化；改目标不是收敛。最后固定marker/全族。
-[完整位置及全凸门](results/R938-one-centered-primitive-of-the-latitude-tangent-builds-the-whole-two-ended-spindle-bridge.md)main494c2aa8：零均值单位e的原函数X=c ez+pJ闭圈/G=p²；真Gram双锥与全有向对2r|D−DXξ|≤2D0·D−|D0|²。全对＋regular给reach/嵌入，近对须二阶稳定估计；有限仅工作集。真两领有星形嵌入X0及某ε0<1/r0>0初体，未达目标。已有C²弧长归一/有限类密度14f3dae3不重证；global补新近对锥余量的局部完备性。
+[完整位置及全凸门](results/R938-one-centered-primitive-of-the-latitude-tangent-builds-the-whole-two-ended-spindle-bridge.md)main494c2aa8：零均值单位e的原函数X=c ez+pJ闭圈/G=p²；真Gram双锥与全有向对2r|D−DXξ|≤2D0·D−|D0|²。全对＋regular给reach/嵌入，近对须二阶稳定估计；有限仅工作集。真两领有星形嵌入X0及某ε0<1/r0>0初体，未达目标。已有C²弧长归一/有限类密度14f3dae3不重证；全近对锥二次损失main d0f2c07a已证（真厚桥附近半径只损O(δ²)），不证明初体到目标路径。global继续真实非圆正供体外推。
 
 ## 次路线：同一实体、一Θ、可变真实领
 
