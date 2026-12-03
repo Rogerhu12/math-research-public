@@ -515,3 +515,9 @@
 [真实肩截面与对数开领](results/optimal-planar-ruling-curvature-and-a-logarithmic-open-collar-for-the-genuine-shoulders.md)给固定端值/斜率的平面曲率预算充要盒、严格余量下的完整周期光滑选择，及只加任意小谱余量的真C²开领拼接；横截面总曲率不能替代完整II、双弦或共同g。当前等待实际端数据的可达性。
 
 [由Hu双平领闭合的内在S1环面](results/a-smooth-embedded-torus-with-a-free-nonambient-isometric-circle-from-Hus-two-collars.md)在明确假定该预印本Theorem10.3/Proposition2.3下给紧光滑嵌入、自由S1等距作用、无非零连续空间对称的反例。根已直接核原文两命题；回程是新增构造。该例通量0，不能移作真实Frenet非零通量的闭合，也未给本题宏观幅度。
+
+### 完整正角测试的精确极小与真实首退化圈的同g延拓（2026-12-03）
+
+[全非负混号腰窗归约](results/R938-all-positive-mixed-waist-tests-reduce-to-one-physical-angle-on-the-terminal-oval.md)在真实旧oval上严格求出所有非负周期测试的最优值：常数或唯一真角根Q(ω)=4BΞ的三角，F=θ(ω)/ω；不再局限于显式上包络。固定斜率帐篷同时最小化曲率加权均值与二阶总变差，连续全类等价仅限这组Codazzi必要不等式，不等价于嵌入。可消费新实场后验，0旧pole拟合。
+
+[周期倾斜Cauchy时间](results/R938-a-periodic-tilted-Cauchy-time-continues-a-regular-first-vanishing-of-the-circular-second-form.md)若同g的真全圈二形C⁴到首个ℓ零、p″>0、m均值零，则ψ′=εp₀m₀给统一正时间系数；固定整个周期时间slab上局部残差小化、对称双曲能量及旧边非负出流给精确续解并保全部旧迹/Euclidean回转。该定理不从粗场的分母变小推得真光滑前提，也不给所需全厚度与完成宽度。
