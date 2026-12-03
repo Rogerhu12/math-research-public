@@ -556,3 +556,50 @@ artifact `15699991698`，ZIP **5077 字节**，SHA256
 原 raw 模板仍取
 `parameters/keep-shared-cap/raw-100.json`；
 不新建第二份参数树，不用生成的场替代这些原输入。
+
+## 13. 固定材料点表与实际闭图总装入口
+
+新增 `registered_family_material_plan.cjs` 保留 §10–11 的原帽环和原肩环，
+并按**采用的实际桥定义**选择锥段材料点。它不把旧材料坐标终点
+$L=4314921964400839/2251799813685248$ 直接当成物理弧长终点。
+R277 已给两者间固定单调映射 $\ell=h(s)$；原角图则为
+$u=\psi-e(s)\sin(2\psi)/2$。这些映射都与族参数 $t$ 无关，
+所以用 $(\ell,u)$ 标记同一批材料点不改变原度量或材料对齐。
+
+锥段点表只需要原准确 cut、原 $R,W$ 和真正的
+$r(\ell_{\rm cut})\in[r_-,r_+]$。
+令 $E=1+W^2$。对任何所选正有理 $q$，程序以整数有理运算检查
+
+$$
+q^2\le E(r_--R)^2.
+$$
+
+于是 $q\le\sqrt E\,(r(\ell_{\rm cut})-R)$，从而
+
+$$
+r(\ell_{\rm cut}+q)
+=r(\ell_{\rm cut})-q/\sqrt E\ge R.
+$$
+
+这证明每个所选弧长环仍在**原锥域**内，无需用包围中心定义几何。
+若实际宽为 $a\sqrt E$，程序可按其有限显示值选择若干 dyadic 内点，
+但每个点都重新通过上式准确检查；点标签的有理性不把实际宽度改成有理数。
+真 cut 单独保留，原肩环按弧长递减接向赤道；
+帽的最后径环仍是原准确 $r=R$。这些取样不作为新的径角精化层。
+
+新增 `assemble_registered_family_mesh.cjs` 从实际输入路径表、
+既有组件、采用的接缝定义及完整 closure ledger 写配方，
+然后调用原五时 PLY writer。它要求真正冻结的仓库提交，
+记录 source commit、组装源及材料点表源摘要。
+原四标、北帽与锥的一次共同 $d$、原赤道 $z=0$、
+每时刻相同的 `material_id` 和拓扑均保持原定义。
+每个实际输出仍由 writer 独立检查严格小于 $5$ MB。
+
+| 新接线源 | SHA256 |
+|---|---|
+| `registered_family_material_plan.cjs` | `c085c40c0ffdf1ca5decbd9a1ec9f8873d1c5ea062d3a2e0496ee5b51f8de8ea` |
+| `assemble_registered_family_mesh.cjs` | `abda04dc0955a5838c11763f5aa566d8f1efa7fa079c985afd97361402c878ed` |
+
+当前两源已保存并通过语法读取；尚未拿一份尚未完成的桥回执来运行最终总装，
+也没有创建带 `complete_unmarked_c2_surface:true` 的替代证明。
+实际运行只应在所用 R295 桥自身付清后登记其文件身份和五份网格。
