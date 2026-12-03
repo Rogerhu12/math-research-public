@@ -1,0 +1,153 @@
+{
+  "schema": "q151-returned-smalltables-plot-sources-v1",
+  "repository_revision": "8dbcd1de2c14f90a885fc107985116bedb36f4ad",
+  "source_physics_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "run": "46931697963",
+  "grid": [
+    48,
+    128,
+    17,
+    5
+  ],
+  "cases": [
+    {
+      "id": "H150-h010",
+      "summary": {
+        "name": "free_shell_H150_h010_K17_summary_4f20805d.json",
+        "size": 27104,
+        "git_blob_sha": "6c52937f974ea8edbeb43f85394678c2a62e6d91",
+        "sha256": "00278ee98163eba7b9a5e88c5836a881cdbc9f2e0665be096981eafbb9a4da53"
+      },
+      "states_csv": {
+        "name": "free_shell_H150_h010_K17_states_4f20805d.csv",
+        "size": 66421,
+        "git_blob_sha": "e5cee516b24d1be102ba5fc682bf2b50c5a703e9",
+        "sha256": "90629ea29395cbcf52b8c41a9d49eefd002ae5e9659c429e365171818629f609"
+      },
+      "archive": {
+        "id": 15660233200,
+        "sha256": "671979c89ee300d1e64c8f944f70d4f2356e48f472e5e7b74165a0f5a104a437"
+      },
+      "source_case": "free-all-H150-h010-K17",
+      "native_states": 324,
+      "observed_max_native_energy_residual_J": 9.000005601889072e-14,
+      "observed_max_amplitude_control_roundoff": 3.33333360913457e-11,
+      "recorded_csv_branch_field": "branch"
+    },
+    {
+      "id": "H150-h020",
+      "summary": {
+        "name": "free_shell_H150_h020_K17_summary_4f20805d.json",
+        "size": 29645,
+        "git_blob_sha": "15f2c71a5258bd183a2d8f36d20e441d748f8f6d",
+        "sha256": "422861ff483a559f852441137939afb20d8be2ddc27d2a1fbeef8ba196ce4dca"
+      },
+      "states_csv": {
+        "name": "free_shell_H150_h020_K17_states_4f20805d.csv",
+        "size": 88228,
+        "git_blob_sha": "70988a303bed2696f820dc4899c0659389a277e1",
+        "sha256": "5b5fb637defcad4bd200e8ee950ce8acf74e96cd006225d3ef4147d32c85a3ef"
+      },
+      "archive": {
+        "id": 15671016193,
+        "advertised_sha256": "9a43c8e9a0f233cc8dddb033e3d38f55df756f888dcaa9a3f31aa3984c7e6d34"
+      },
+      "source_case": "free-all-H150-h020-K17",
+      "native_states": 324,
+      "observed_max_native_energy_residual_J": 8.673617379884035e-19,
+      "observed_max_amplitude_control_roundoff": 6.661338147750939e-16,
+      "recorded_csv_branch_field": "branch"
+    },
+    {
+      "id": "H150-h040",
+      "summary": {
+        "name": "free_shell_H150_h040_K17_summary_4f20805d.json",
+        "size": 29297,
+        "git_blob_sha": "1b8560a3663758ca70931bfe4f07473473076102",
+        "sha256": "16faace18c4f4794504e3edc43de4a32b12e396d22cb3dc73269cfd2f5c6f051"
+      },
+      "states_csv": {
+        "name": "free_shell_H150_h040_K17_states_4f20805d.csv",
+        "size": 86460,
+        "git_blob_sha": "3b117ad799ae3851cb9d7062ceffceb3c9f29a78",
+        "sha256": "7435beca9cc90a97885e284827eb440bf66ccbc3860dabb38e817adc6bb9c76c"
+      },
+      "archive": {
+        "id": 15676207705,
+        "advertised_sha256": "3152cd582671c92ff7df24a460853900f415ad9db1b3cedd33ce07a932c8661e"
+      },
+      "source_case": "free-all-H150-h040-K17",
+      "native_states": 324,
+      "observed_max_native_energy_residual_J": 6.938893903907228e-18,
+      "observed_max_amplitude_control_roundoff": 6.661338147750939e-16,
+      "recorded_csv_branch_field": "branch"
+    },
+    {
+      "id": "H150-h060",
+      "summary": {
+        "name": "free_shell_H150_h060_K17_summary_4f20805d.json",
+        "size": 14294,
+        "git_blob_sha": "982e80fcf7b20f981b595459846b2d2cc8cfd974",
+        "sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f"
+      },
+      "states_csv": {
+        "name": "free_shell_H150_h060_K17_states_4f20805d.csv",
+        "size": 74928,
+        "git_blob_sha": "4863a196813ed3022ee592d9cdec23256a260028",
+        "sha256": "7196b345c3a609ad9d70eb47d58a512e5d8e30d80d72b0bed8b02137cb05eaf9"
+      },
+      "archive": {
+        "id": 15645460880,
+        "name": "q151-extension-46931697963-1-free-all-H150-h060-K17",
+        "digest": "sha256:a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac",
+        "bytes": 2489335
+      },
+      "source_case": "free-all-H150-h060-K17",
+      "native_states": 324,
+      "observed_max_native_energy_residual_J": 2.7755575615628914e-17,
+      "observed_max_amplitude_control_roundoff": 7.28583859910259e-16,
+      "recorded_csv_branch_field": "history"
+    },
+    {
+      "id": "H150-h080",
+      "summary": {
+        "name": "free_shell_H150_h080_K17_summary_4f20805d.json",
+        "size": 29018,
+        "git_blob_sha": "ea5e022952d0011702d88c4fba3b922357273c88",
+        "sha256": "8d80db03d67fa462fa244740c7866323ae1bd3499a321720789282779e196d48"
+      },
+      "states_csv": {
+        "name": "free_shell_H150_h080_K17_states_4f20805d.csv",
+        "size": 84533,
+        "git_blob_sha": "99d561a66f3258d22f2ffd1c9b1da53746bead25",
+        "sha256": "f227373fc1464b507e997b99dbb0f3afdc2db50779f885b191491a2aed7d07fe"
+      },
+      "archive": {
+        "id": 15686826846,
+        "advertised_sha256": "021cc4e12853bb4fb4f92cbfb4343b122fe202474e99f1d384ba78ef5e3c8c39"
+      },
+      "source_case": "free-all-H150-h080-K17",
+      "native_states": 324,
+      "observed_max_native_energy_residual_J": 5.551115123125783e-17,
+      "observed_max_amplitude_control_roundoff": 7.216449660063518e-16,
+      "recorded_csv_branch_field": "branch"
+    }
+  ],
+  "checked_in_memory": {
+    "case_count": 5,
+    "states": 1620,
+    "fixed_amplitude": 1250,
+    "phase_only": 370,
+    "new_equilibria": 0,
+    "new_integrations": 0
+  },
+  "rendering": {
+    "status": "plot data verified; PNG render with this entry pending",
+    "measurement": "native sampled records; independently read stationarity and space convergence remain unaccepted",
+    "compare_to_older_png": "New source uses published small tables at recorded precision. Existing four native plots stay signed by the earlier plot receipt."
+  },
+  "commands": {
+    "h150_only": "python scripts/free_paths_returned_small_plots_4f20805d.py --energy H150-h080 --out /tmp/q151-h150-five-plots",
+    "additional_D150_after_small_tables_are_signed": "python scripts/free_paths_returned_small_plots_4f20805d.py --extra-case-parameters parameters/free_shell_D150_h060_K17_summary_4f20805d.json --energy D150-h060 --out /tmp/q151-h150-d150-plots"
+  }
+}
