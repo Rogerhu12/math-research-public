@@ -363,3 +363,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R66：同一固定 coherent 上同调上的两原中央矩阵项](results/R66-common-weighted-frobenius-on-fixed-cohomology-at-the-original-mark.md)。已证明。两原 scalar 归并到 s=t_b/b³，固定主部 ε_O 与两个原微分 η_b 在同一 H¹(O(−D)) 上配对，精确得到 b^(3(p+1))κ_b；同时计算 multiplier 的真实 moving 惯性，保持 weighted 的适用范围。
+
+
+- [R66 补充：实际 projective Frobenius 的 tautological 比值和全上同调推前](results/R66-supplement-tautological-frobenius-ratio-and-projective-pushforward.md)。已证明。同一原 multiplier 是真实 divided Frobenius 图上拉回固定 hyperplane Frobenius 比值的 z^p 系数；固定曲面 H² 的整个算子推前等于 −A_p，moving divisor 的惯性 p+1 明示。

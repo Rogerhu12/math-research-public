@@ -371,3 +371,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:25 台北：R66：同一固定 coherent 上同调上的两原中央矩阵项
 
 逐步核坐标缩放 v_b=b³、同一fiber-product原点、绝对q=p²半线性、Cech主部与Serre残数以及D的固定支撑。独立核 exact Kummer inertia (p²−1)/gcd(3,p−2)。22:20实际private pull至903a167...，根blob未变；附录补三篇新文献的准确范围，不将未审预印本用作定理。 前条R65 native 78b3d4741cd4d7d1daa0e9912a2b8e9659841b13，实际pull 694a1900ca1396fc42da0c4f7fd25b294527055d；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:30 台北：R66 补充：实际 projective Frobenius 的 tautological 比值和全上同调推前
+
+全文核 projective matrix 的det单位、p-power fiber map、固定hyperplane的Frob比值、z^p系数和完整Cech/Serre双残数。Γ_p由z^p=−h/B_Fr给不可分次数p的prime divisor，精确惯性p+1；不称它为固定无权absolute Frobenius。 前条R66 native 29d6b6f8843effda06e7d1fa862424205f291917，实际pull e3286147ebc1d317709a713900c5bd3a3ed2c42e；每次pull核两public规则未变。

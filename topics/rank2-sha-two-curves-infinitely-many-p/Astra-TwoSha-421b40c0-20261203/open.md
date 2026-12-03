@@ -184,3 +184,6 @@ R65 给 first-tame 原单位格而非任意辅助单位。平均高度估价只�
 
 
 R66 已付共同固定空间和精确 scalar，没有把 weighted Frobenius 当固定 motive。当前并行探索 R67 的真椭圆 primitive 新输入、其 t 系数算术大小及原二阶端点非零。
+
+
+R66-surface 已给全 cohomology 推前和原两读数的共同负号。接续 R67 固定椭圆 primitive 及其 normal-function/Frobenius 比较，检验是否能真正控制原 marked 除p读数。

@@ -432,3 +432,8 @@ R62将原Kθ首导数是否为单位等价于原CRT两坐标Robert二次乘积�
 ### R66：同一固定 coherent 上同调上的两原中央矩阵项
 
 原 κ 两行已落在同一有限维固定 coherent 空间及两个固定 covectors，但 A_p 乘子来自实际相对 Frobenius 且随 p 变。其 Hasse moving 零处 Kummer 惯性随 p 增长，不能把同一 rank-one map gauge 成固定开集上的可逆 absolute Frobenius。
+
+
+### R66 补充：实际 projective Frobenius 的 tautological 比值和全上同调推前
+
+固定曲面与 tautological ratio 已真实构造，且推前恒等式对整个 H² 成立；但所用归一 divided Frobenius 图 Γ_p 仍随 p 变，沿其 multiplier 的 Kummer 惯性为 p+1。需把原标点两矩阵项接到可用的非消失输入。
