@@ -222,3 +222,8 @@
 ### 实际位移的曲率、共同度量与全有符号支持凸内约束
 
 [R938 有限 Cartesian 位移的真实约束](results/R938-convex-constraints-that-control-the-actual-curvature-and-phase-metric-of-an-affine-position-change.md)把新 Gram 写为 `P=L+DᵀD`，对共同 H 和全部有序相位给真实二次矩阵上界／仿射下界。冻结旧度量连接，`|∇⁰dY(v,v)|≤k L(v,v)` 对全部材料方向是凸锥，直接控制新真实法向的主曲率；其分离器是有全局最大性证明的二变量球面二次问题。再用差分微分的谱范数和支持 SOC 保证 `N_Y·A(Y−rN_Y)>0`。整连续材料上成立时可调用既有 transverse-flow 定理给整个半径 r 法管；有限网锥或内近似失败均不冒充连续证明。
+
+
+### 真 J12 肩部至有限参数箱完整极点盘的净曲率梯度支付
+
+[全模真输入的定量支付](results/R938-a-positive-curvature-gradient-payment-between-the-true-J12-shoulder-and-an-exact-even-harmonic-polar-disk.md)从实际 Fejér 腰三项整数系数得初始模范数 >.474，真 quartic 全肩保持 >.443，因此 `W(T_B)−1>.0045`。已登记短偶谐波盘参数箱内，包括所有统一缩放，`0≤W_rim−1<.002`。无活跃共振的角平均 Gauss 精确桥必须在全段支付 `∫p²K′||h_*||²>.0025`，并得到给定曲率上界的形状无关必要条件。只约束所述短盘箱；新超半球盘不继承此上界。
