@@ -1,6 +1,6 @@
 {
   "source_script": "scripts/r938_select_continuous_whole_disk_placements_and_construct_regular_spherical_annular_bridges.py",
-  "source_git_blob": "193cfbe5b61e61c59cc1a0546bcbe24c57467435",
+  "source_git_blob": "8e1d311cb020c98730aabee88299e3e02d31457c",
   "dependency_blobs": {
     "scripts/r938_place_whole_polar_donors_and_build_world_space_bridges_clamped_to_both_registered_rims.py": "07111bc03be1b82d02440a74d32ab11876d15d21",
     "scripts/r938_join_short_true_rim_bridges_to_complete_expanding_even_polar_disks.py": "b886bc3be4a9e26b72f536769054e6fd67ca3c2c",
@@ -144,5 +144,8 @@
   "rank_radial": 65,
   "shape_radial": 97,
   "held_radial": 161,
-  "scope": "Six formerly developed donors only, independently optimized physical homothety, yaw, phase, height, center, meridian length and diameter. Zero old PDE or angular development. A new single physical map is evaluated only if finite whole-piece and rim projection gates are positive. A distinct certified shallow disk with V=-19/20 is outside this run."
+  "scope": "Six formerly developed donors only, independently optimized physical homothety, yaw, phase, height, center, meridian length and diameter. Zero old PDE or angular development. A new single physical map is evaluated only if finite whole-piece and rim projection gates are positive. A distinct certified shallow disk with V=-19/20 is outside this run.",
+  "waist_mathematical_source_blob": "5e76dbccfccde3c2f19dee1872c25957e54725bb",
+  "waist_mathematical_source": "scripts/r938_evolve_the_exact_finite_J12_waist_and_develop_its_registered_position.py",
+  "waist_archive_geometry": "t=0 shoulder starts on z=.01, and the true cylinder extends to the same exact rational-trigonometric waist footprint on z=0."
 }
