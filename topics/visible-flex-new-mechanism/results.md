@@ -152,3 +152,10 @@
 
 
 [严格球预算内保留全部Cartesian一阶方向](results/R938-a-diameter-preserving-retraction-with-all-Cartesian-infinitesimal-directions.md)：显式球内复合映射对任意有限C²位移仍保持D<2L，零步对完整位置六jet的微分恒等；锁肩、真正极图与对称性均可保留。任一新实体的曲率、同g和法管另验。
+
+
+### R938：新四次领的真实延拓和硬直径整图的实测横截流
+
+[新 J12 四次领全管及残差定理](results/R938-the-actual-short-J12-quartic-collar-keeps-its-normal-strip-and-admits-a-physical-Cauchy-residual-test.md)将同一真实四次解延到原 t*+.028；双肩腰 .30 有符号法管、D<2.84。另给原标清分母 Codazzi 残差与真特征比较，有限 collar 尚待实际定量接续，.028 以后的改 p 不借用此定理。
+
+[硬直径实际整图的横截流与空间壳层](notes/R938-the-measured-axial-flow-interval-and-true-spatial-shells-of-the-hard-diameter-wide-sphere.md)47099167784 三网共有 λ 窗 (.06542585,.45347034)，固定 .23 可用于下一次全 Cartesian 形变。实际曲率峰仍在径压缩恒等区；同一空间壳层的径律角剪切窗口不能将原实体降到目标。全域连续支持、曲率、共同度量仍未过。
