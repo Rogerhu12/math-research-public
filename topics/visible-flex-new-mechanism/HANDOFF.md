@@ -13,7 +13,7 @@ native第17次47090535734/job144587709839成功；公先20:47:54，私/公末20:
 ## 完成标准与记录入口
 
 同一闭连通M，全时C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D。一个固定g全M×时间相对Gram≤1e−6；再同g/参数/时间精化至机器/solver容差。若干完整mesh各<5MB，准确说明严格差距。全过再接.5D/最大比例。当前无合格闭族；采样曲率/五帧/辅助法向均不充全族。
-[本次前完整状态](notes/2026-12-03-state-before-the-next-whole-waist-and-fixed-dirichlet-family.md)maine13e94b3串接全部旧H/输入/成本；不删不重算。active log-2026-12-03-2.md；GAPS v32 main9249290c，global更新v33中。
+[本次前完整状态](notes/2026-12-03-state-before-the-next-whole-waist-and-fixed-dirichlet-family.md)maine13e94b3串接全部旧H/输入/成本；不删不重算。active log-2026-12-03-2.md；GAPS v33 main37aa0a93。
 
 ## 同固定g的真实材料球：#22成功，改整个旧开腰
 
@@ -42,7 +42,8 @@ cap下一全源码/模板在cap-finite-green-2326-input-4fe8b2c7，head34750978�
 
 [一个真C²参考g](results/a-continuous-reference-from-the-released-material-clock-with-the-exact-spherical-and-waist-seams.md)main5b0157e0：用归档正d结点的log线性函数和唯一归一根定义p/s真积分；端二jet和圆帽/腰缝精确，两个求积阶只是求值同g。与旧有限clock差别实报，不能冒同g精化。
 [同Dirichlet正盘精化](results/a-fixed-positive-Dirichlet-disk-can-be-refined-on-the-same-spherical-metric-with-a-scalar-whole-disk-error-bound.md)main415cc52a：零边全阶多项式逼近正真解，完整detB残≤6.8e−6给连续发展Gram<1e−6，有限ODE/插值另证，新rim2jets必须接桥。
-首包core43b27c8a/7c00dbbd/entry24059349（不用旧d248缺ws版本）/cfgdecde770/wfae899d46根全读；trigger9b10ad979c78d67c7d009f24f49175ebababf9c1，run47200105569/job144589071154运行。9q保各自同一真实Dirichlet，次数12→20；8额外q测连续潜势；5真正新盘/真桥、一个新g、oldmix六jet、实际极高几何窗。旧18LP/4GN不重复。全q真盘IFT证明blob3e74aff5待root读，不当全桥解。
+[九同边盘与五真桥实返](notes/R938-nine-fixed-Dirichlet-data-on-one-continuous-meridian-and-five-reclamped-physical-spheres.md)maindd23e3ab。core43b27c8a/7c00dbbd/entry24059349/cfgdecde770/wfae899d46；trigger9b10ad979c78d67c7d009f24f49175ebababf9c1/run47200105569/job144589071154成功。9q同Dirichlet次数12→20，九站强MA≤2.688e−10；5细盘真实Gram6.40–8.26e−11，5真桥g .623659/.504662/.507819/.639478/.580270，仍失败。旧mix全去只改Gram<6e−5；末相端切向给浮点H≤1.23858979，旧1.24超，下一真降H而保初始D预算。
+8中点普通参数插值MA .000226–.003517，两阶无降，改求真实参数jets和必要的新站；不能只空间加密。全q真盘C²存在性/代数条件判据mainb2577ff3，整桥/tube仍开。细族定义27588/24e26d9d；summary43957/efe43d3801ba7c6da86c702561b1bc477ef9ff6e56356bf1761fd2a7aebc94ae；art15772815714/32026621/6b782e88e9a9b1875ec74ed936eb036ed1f6cf289f54c378c2cab24d5095d72a；外20932347922含20141106014ns。旧18LP/4GN/本18MA勿重跑。
 
 ## 已证整体工具与尚未闭合
 
