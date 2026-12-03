@@ -92,6 +92,9 @@ def joined(models,c,cfg,out=None):
     for i,m in enumerate(models):
         y=m.read(c,keep=out is not None);tags=y.get('theta',np.broadcast_to(m.u,y['k'].shape))
         item=dict(layout=[len(m.t),len(m.u)])
+        if isinstance(m,RealCollar):
+            item.update(raw_hard_sample_max_radius=m.raw_sample_radius,
+                        actual_hard_sample_clipped=m.actual_sampled_clip_count)
         for name,fn in [('k',np.argmax),('flow',np.argmin),('Dminus',np.argmax)]:
             a,j=np.unravel_index(fn(y[name]),y[name].shape)
             v=float(y[name][a,j]);where=[i,float(m.t[a]),float(m.u[j]),float(tags[a,j])]
@@ -151,7 +154,7 @@ class RealCollar:
         q=disk.arc[disk.arc<stop-1e-12];q=np.unique(np.r_[q,stop])
         s=np.unique(np.r_[q,(q[1:]+q[:-1])/2])[1:]
         self.t=hard.END-s;self.u=2*np.pi*np.arange(512)/512;self.p=s
-        yy=disk.eval(self.t,self.u,hard.END)
+        yy,self.raw_sample_radius,self.actual_sampled_clip_count=disk.evaluate(self.t,self.u,hard.END)
         self.fixed=hard.tensors(yy,s,True)
     def read(self,c,keep=False):return self.fixed
 
@@ -197,20 +200,34 @@ def run(args,cfg,doc,save):
     from r938_restore_the_positive_nonrotational_polar_disk_as_one_bounded_Cartesian_donor import ShallowDisk
     prior=ShallowDisk(path,pin['sha256'],cfg['P'],cfg['height'])
     for j,level in enumerate(cfg['levels']):
-        d=refined.RefinedDisk(path,pin['sha256'],cfg['P'],cfg['height'],L,*level)
+        d=refined.RefinedDisk(path,pin['sha256'],cfg['P'],cfg['height'],L,*level,clip_start=cfg['clip_start'])
         disks.append(d)
         jj=int(np.argmin(abs(d.arc-d.rim)))
         if abs(d.arc[jj]-d.rim)>3e-14:raise ValueError('Missing physical rim in refined expansion')
         # On the unchanged pole-to-original-rim portion get a genuine rational
         # continuous origin bound for the physical Hermite Fourier map before clipping.
         oldarc,oldco=d.arc,d.co;oldbound=d.boundary
+        cumulative=Fraction(0);hard_bounds=[];first=0
         try:
-            d.arc=d.arc[:jj+1];d.co=d.co[:jj+1];d.boundary=d.co[-1]
-            bound=d.origin_bound()['positive_disk_bound']
+            for extent,_ in sorted(cfg['physical_hard_extents_and_blend_widths']):
+                stop=d.rim+extent
+                # The complete last polynomial span encloses the requested cut.
+                last=int(np.searchsorted(oldarc,stop,side='left'))
+                if last>=len(oldarc):raise ValueError('Hard collar exceeds the available refined meridian')
+                if last>first:
+                    d.arc=oldarc[first:last+1];d.co=oldco[first:last+1];d.boundary=d.co[-1]
+                    portion=Fraction(d.origin_bound()['positive_disk_bound'])
+                    cumulative=max(cumulative,portion)
+                hard_bounds.append(dict(extent=extent,covered_through_arc=float(oldarc[last]),
+                      upper_radius=str(cumulative),clip_threshold=d.clip_start,
+                      proves_entire_hard_disk_unclipped=cumulative<=Fraction.from_float(d.clip_start)))
+                first=last
         finally:d.arc,d.co,d.boundary=oldarc,oldco,oldbound
+        bound=hard_bounds[0]['upper_radius']
         if Fraction(bound)>Fraction.from_float(d.clip_start):raise ValueError('Refined original donor might be clipped')
         doc['refinements'].append(dict(input=level,series=d.reconstruction,frame=d.frame_checks,
               true_GW=d.native_audit(),rigorous_finite_disk_radius_bound=bound,
+              hard_extent_rational_bounds=hard_bounds,
               state=old.record(args.out/f'refined-registered-disk-{j}.npz',arc=d.arc,q=d.q,w=d.w,series=d.series,
                   coefficients=d.co,rim=d.rim,c=d.c,W=d.w0,P=d.P,height=d.height,polar=d.polar_curvatures,
                   ext_linear=d.extension_linear,ext_width=d.extension_width,clip_start=d.clip_start,clip_limit=L)))
