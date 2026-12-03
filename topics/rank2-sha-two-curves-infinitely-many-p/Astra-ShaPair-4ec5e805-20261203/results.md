@@ -15,3 +15,5 @@
 - [R7：全范数及中央平方类仍不控制低阶零点](results/R7-norm-and-squareclass-data-do-not-bound-mellin-order.md)：成对非实73-isogeny差分保留上述数据但提高零阶二；准确标出其改变的原始除子与非单位Iwasawa因子，不把对照替换为原目标。
 
 - **R8（已证明）**：[原 tame 全投影的最小代数群维数](results/R8-minimum-algebraic-group-dimension-of-the-full-tame-function.md)。最小维数 φ(p²−1)/2；只约束完整函数的指定群模型，不排除原有限 jet 的固定曲面迹极限。
+
+- **R9（已证明）**：[普通整 Katz 商与跨权中央平方](results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)。原理想导子、共同周期、Euler平方、整下降及完整usual Selmer零阶均明确；仍欠无穷p的斜率一。
