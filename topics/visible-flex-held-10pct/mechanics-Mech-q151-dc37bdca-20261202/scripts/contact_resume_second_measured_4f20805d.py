@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import traceback
 from zipfile import ZipFile
 
 import numpy as np
@@ -104,6 +105,11 @@ def main():
     original.restore=restore_second
     try:
         return measured.main()
+    except Exception as exc:
+        out.mkdir(parents=True,exist_ok=True)
+        original.save(out/'contact_second_generation_failure.json',dict(type=type(exc).__name__,message=str(exc)[:500],
+            frames=[dict(file=Path(f.filename).name,line=f.lineno,function=f.name) for f in traceback.extract_tb(exc.__traceback__)[-6:]]))
+        raise
     finally:
         original.restore=restore_first
         if lineage:
