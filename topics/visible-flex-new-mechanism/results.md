@@ -412,3 +412,5 @@
 - **数值证据；未完成：** [第19两条真实镜子午的等长容量](notes/the-nineteenth-physical-sphere-equalizes-two-meridians-but-the-changed-states-exceed-the-curvature-budget.md)，run47180039432。四射线达到有限等长但几何失败；另一工作态把两轴度量下界降至.057568而五网曲率预算+.023508、原g误差3.848，故仍保第18作几何输入。
 
 - **条件整数证书与数值证据：** [三份完整位置的多纬宽度与8个早硬口](notes/2026-12-03-47181255791-the-three-returned-position-width-certificates-and-the-earlier-released-rim.md)，run47181255791。分别恢复cddff/7c8/cdcb并各付72证，0旧拟合；±.001/r=.28全身必要g误差分别≥.65782960/.04691650/.40601398。选择释放至cut68，完整新桥和母图包盒仍待做；补回先前未执行的五圈二jet盒，未排格如实列出。
+
+- **已证明（条件判据）：** [每一完整空间纬圈的真刚体运动容量](results/the-full-mixed-metric-capacity-of-rigid-latitude-motions-on-one-fixed-material-sphere.md)。按实际周长付G，F成为六列全角线性投影加一个角原点，E仍为真实横速度二次方程；完整SE3末姿态和全正常管仍须解。非恒实际角速使用带权七列及全部Gram矩阵，小奇异值截断不充排除。
