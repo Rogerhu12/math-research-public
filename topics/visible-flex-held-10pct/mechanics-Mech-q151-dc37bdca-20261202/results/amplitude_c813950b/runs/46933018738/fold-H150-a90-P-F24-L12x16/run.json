@@ -3,12 +3,12 @@
   "source_commit": "a5632ad25713a7e468e27670ed8d2e791af59671",
   "label": "fold-H150-a90-P-F24-L12x16",
   "stage": "progress",
-  "at_utc": "2026-12-03T00:08:16.374241+00:00",
+  "at_utc": "2026-12-03T00:11:32.147671+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "progress.json": "ca863c99e7384adf61fa072326c66c123096a63c03c8b64d3a0f99e36874eacf",
-    "sections.json": "f53c2f0e13f033a11b2df3ed1d46e90176e865b5e4811efced5bfffe05b7d1a1",
+    "progress.json": "0abe7c825b0c2d27732b6bb7b14e0fb2b58257be13d6823df632ad6b3a2184b1",
+    "sections.json": "3470c6c238c3da0ebd98e60189cd1f33cccaa585a4f5eb76b5e8129463c0822f",
     "seed_from_A.json": "acf4d914680c539121c5b1f4353daf42f4b1a1617f1f039e890f28238c01933c",
     "states/seed_0.npy": "a97da245c66d5c94f4dd1b444c202b39b8bdf268ec42fdcf40f9afac828cd7ad",
     "states/seed_1.npy": "aac660829bf14a0af1d04cce81f461e63696aed32c4b7b16632ccaadd95a64d2",
@@ -21,7 +21,7 @@
   ],
   "coefficient_log_backup": {
     "status": "verified_incremental_backup_completed",
-    "new_unique_fields": 0,
+    "new_unique_fields": 1,
     "tested_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a"
   }
 }
