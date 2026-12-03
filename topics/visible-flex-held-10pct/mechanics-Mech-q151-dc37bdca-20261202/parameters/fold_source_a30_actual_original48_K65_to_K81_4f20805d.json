@@ -1,0 +1,27 @@
+{
+  "schema": "q151-real-same48-K65-to-K81-fold-when-meridian-unresolved-v1",
+  "source_plan": "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+  "source_plan_sha256": "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+  "target_K": 81,
+  "extended_edge": [
+    65,
+    81
+  ],
+  "prior_test": {
+    "path": "results/runs/47149935428/extension-1-fold-source-a30-original-48ring-K49-to-K65-G3-G5/output/rule_pair.json",
+    "sha256": "00aecdd6beb53c1d5b142fbc3d8ae49c2f4fbb3a00e83b1c3bb7ab9b74dab77b"
+  },
+  "parent": {
+    "producer": "47149935428/1/fold-source-a30-original-48ring-K49-to-K65-G3-G5/15752691515/cb9692b4346bb610e5bb35ddc290c0ce4e49dacdf38dc5a70ee02a58469828fa",
+    "receipt_sha256": "3140a557a0b47790dc31a15c6a75fbc0539dddda0ee5c8aaab55acbcc0f7c760",
+    "document": "G5/segment-000/progress.json",
+    "document_sha256": "eae06ab3092bc4eb50b0fba527011f8a1bfa8be81be86ae83a4ce9e4ad3c2604",
+    "checkpoint_file": "G5/segment-000/states/a70ae1eb4edffe50f3bdc9b96cf372881023941de754be3c6753b5411d1dd902.npz",
+    "checkpoint_sha256": "a70ae1eb4edffe50f3bdc9b96cf372881023941de754be3c6753b5411d1dd902",
+    "x_sha256": "253bca236e6eb5682b95cc432c053e426195e6210e23b5d32575087c4184aba7",
+    "K": 65,
+    "order": 5,
+    "h_mm": 0.025538323809169462,
+    "C_mm": 8.297593861032594
+  }
+}
