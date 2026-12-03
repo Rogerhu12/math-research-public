@@ -1,0 +1,51 @@
+{
+  "source_script": "scripts/r938_balanced_negative_development_from_the_true_circular_sector_background.py",
+  "source_git_blob": "e61b137217d0fa1388aa6da1695e915b9f4d7be2",
+  "dependency_blobs": {
+    "scripts/r938_complete_negative_cauchy_piece_of_the_returned_shared_axis_material.py": "a888c67b8b79b4fa714dfcb36bb9e39f398d0051",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8"
+  },
+  "parent": {
+    "run": 47030226461,
+    "job": 143992975211,
+    "artifact": 15683074971,
+    "zip_bytes": 198869,
+    "zip_sha256": "f392661cb0c0b2e3332b8b77b3161434e0991cea605e4e3e4456953797d26586",
+    "summary_bytes": 13156,
+    "summary_sha256": "c211d592d07dc5ef38510c7b7c1b3db3447c2d80dca8235043950c3c7681922f",
+    "source_level": 2,
+    "files": [
+      {
+        "name": "one-shared-axis-material-2.npz",
+        "bytes": 86695,
+        "sha256": "5b23a29ebe8ccca611930c0113da841aaa4583f9c7f675152ff286a0e50bc41b"
+      }
+    ]
+  },
+  "coarse_failure": {
+    "run": 47032910983,
+    "job": 144001888284,
+    "archive_sha256": "56e7762c1d2132b062d9c90153aa7dbb0630e284065f547e8e17340a0966a850"
+  },
+  "diagnostic": {
+    "run": 47034626964,
+    "job": 144007615079,
+    "summary_sha256": "3b906d29f8326017402112eca665e283b1e36afea52acb54cf56fb669f6d6415"
+  },
+  "levels": [
+    {
+      "angular": 1536,
+      "radial_panels": 72,
+      "waist_order": 40
+    },
+    {
+      "angular": 3072,
+      "radial_panels": 72,
+      "waist_order": 48
+    }
+  ],
+  "cfl": 0.45,
+  "minimum_step_fraction": 2e-8,
+  "maximum_steps": 24000,
+  "scope": "Two independent first angle refinements of the same true fixed material: high/low circular sectors and their known angular jets treated analytically. The failed 768-field is not recomputed. Each independent job saves its full genuine prefix even if the other fails."
+}
