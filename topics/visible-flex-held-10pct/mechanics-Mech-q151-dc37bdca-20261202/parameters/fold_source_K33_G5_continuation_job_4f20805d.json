@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-source-a90-K33-G3-to-G5-actual-center",
+      "script": "fold_source_saved_center_step_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_K33_G5_from_signed_G3_4f20805d.json",
+        "--request-sha",
+        "3b72e5ab1b8591771cc0394f18d2cd56711d787732ebdc920d67c3d6e46efc52",
+        "--minutes",
+        "250"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "q151-authenticated-one-fold-center-successor-v1",
+  "parent": {
+    "producer": "47057163366/1/fold-source-a90-K25-G5-to-K33-G3-center/15698797491/350e41be40bdf04df47ec88a41f04aecc3559d88fd2dd50c42e8a9e41a94316b",
+    "receipt_sha256": "76b556f37d9dc2794bf5de24849f84370fc2d2d3841fb1c6fa92bf4c10cb8dd3",
+    "document_sha256": "15587f50b407b74fcf2cf765bf68c7ffd6d0cb49c67f5dca93b0148caf15545c",
+    "npz_sha256": "de4a2e631ac5fd53a605ed8b9b0b887d73c845814bbde27d76193dc53aa7c5e3",
+    "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+    "K": 33,
+    "order": 3,
+    "h_mm": 0.015847406463374427,
+    "C_mm": 8.329933189429706
+  },
+  "target_K": 33,
+  "target_order": 5
+}

@@ -1,0 +1,348 @@
+{
+  "schema": "q151-physical-held-same-field-global-v1",
+  "received": {
+    "run": "46979218720",
+    "case": "resume-contact-h060-fixed-free-L2",
+    "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+    "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+    "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+    "artifact_id": 15670344876,
+    "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7"
+  },
+  "script_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+  "archived_inputs": {
+    "cycle.json": "b78a263517d875fa2898917b5b5d097248374e7bdf3e3222c313501f5e894888",
+    "states.npz": "73470849b8b281d766ebed704789279f45092c7420f781d7b26c7d6df3efb52d",
+    "readback.json.gz": "5d20ea508186e0554b38ffdd759580e69fd61f22f81085650715f4d2e17014f4"
+  },
+  "table_sha256": {
+    "held_physical_loaded.csv": "ecc2c7a3b4a738b740826fdffb63f0506f0f9789d274ed4b398d468e74391904",
+    "held_physical_release.csv": "a39af893617f3310215a0a0861706fa663871513b1375582ae2dbe805848d1ea"
+  },
+  "counts": {
+    "loaded": {
+      "count": 145,
+      "physical_same_field_2pct": {
+        "undefined_zero_fine": 1,
+        "failed": 16,
+        "passed": 128
+      },
+      "physical_read_and_native_stationary_and_proper": 128,
+      "failures_by_quantity": {
+        "surface_max": 16,
+        "middle_abs": 8
+      },
+      "undefined_fine_by_quantity": {
+        "membrane_J": 1,
+        "bending_J": 1,
+        "shell_J": 1,
+        "middle_abs": 1,
+        "exterior_abs": 1,
+        "interior_abs": 1,
+        "surface_min": 1,
+        "surface_max": 1
+      },
+      "original_diagnostics": {
+        "producer_original_gate": 41,
+        "all_signed_global_undefined_zero_fine": 1,
+        "original_region_pass": 41,
+        "all_signed_global_failed": 16,
+        "all_signed_global_passed": 128
+      },
+      "changed_controlling_extreme": {
+        "exterior": 8
+      },
+      "independent_coarse_fine_worst": {
+        "membrane_J": {
+          "index": 107,
+          "coarser": 1.0738279887574758e-06,
+          "fine": 1.0724331441519442e-06,
+          "relative_to_fine": 0.0013006354877577195
+        },
+        "bending_J": {
+          "index": 5,
+          "coarser": 0.003272494054133911,
+          "fine": 0.0032802794157401503,
+          "relative_to_fine": 0.002373383672403657
+        },
+        "shell_J": {
+          "index": 90,
+          "coarser": 0.1664035295770755,
+          "fine": 0.16672179218028965,
+          "relative_to_fine": 0.0019089442300979826
+        },
+        "middle_abs": {
+          "index": 34,
+          "coarser": 0.00010706942870575108,
+          "fine": 0.0001117982340909854,
+          "relative_to_fine": 0.042297675125940265
+        },
+        "exterior_abs": {
+          "index": 90,
+          "coarser": 0.009454057134315763,
+          "fine": 0.009477566650930625,
+          "relative_to_fine": 0.0024805435277580694
+        },
+        "interior_abs": {
+          "index": 90,
+          "coarser": 0.009340781564504037,
+          "fine": 0.00937021011799642,
+          "relative_to_fine": 0.0031406503292666994
+        },
+        "surface_min": {
+          "index": 90,
+          "coarser": -0.009454057134315763,
+          "fine": -0.009477566650930625,
+          "relative_to_fine": 0.0024805435277580694
+        },
+        "surface_max": {
+          "index": 37,
+          "coarser": 7.027368542590567e-05,
+          "fine": 7.22151770549763e-05,
+          "relative_to_fine": 0.026884814359626887
+        }
+      },
+      "native_sampling_to_independent_fine": {
+        "status": {
+          "undefined_zero_fine": 1,
+          "failed": 116,
+          "passed": 28
+        },
+        "failures_by_quantity": {
+          "middle_abs": 72,
+          "surface_max": 88,
+          "interior_abs": 32,
+          "surface_min": 20,
+          "exterior_abs": 24
+        },
+        "worst": {
+          "membrane_J": {
+            "index": 107,
+            "coarser": 1.0609505004352008e-06,
+            "fine": 1.0724331441519442e-06,
+            "relative_to_fine": 0.010707095150274999
+          },
+          "bending_J": {
+            "index": 108,
+            "coarser": 2.3035688469518786e-17,
+            "fine": 2.2748234040870094e-17,
+            "relative_to_fine": 0.012636340391620893
+          },
+          "shell_J": {
+            "index": 90,
+            "coarser": 0.16806129143143475,
+            "fine": 0.16672179218028965,
+            "relative_to_fine": 0.008034338124776098
+          },
+          "middle_abs": {
+            "index": 107,
+            "coarser": 2.3432005013539194e-05,
+            "fine": 2.4863484228616042e-05,
+            "relative_to_fine": 0.05757355654238198
+          },
+          "exterior_abs": {
+            "index": 114,
+            "coarser": 0.003454219868678946,
+            "fine": 0.003537679263030725,
+            "relative_to_fine": 0.02359156615014309
+          },
+          "interior_abs": {
+            "index": 86,
+            "coarser": 0.0088986707639532,
+            "fine": 0.00915589160066059,
+            "relative_to_fine": 0.028093477721910946
+          },
+          "surface_min": {
+            "index": 28,
+            "coarser": -0.005858336159508053,
+            "fine": -0.006020115580870232,
+            "relative_to_fine": 0.026873142083227698
+          },
+          "surface_max": {
+            "index": 37,
+            "coarser": 6.654598888452076e-05,
+            "fine": 7.22151770549763e-05,
+            "relative_to_fine": 0.0785041095466632
+          }
+        }
+      }
+    },
+    "release": {
+      "count": 8,
+      "physical_same_field_2pct": {
+        "passed": 8
+      },
+      "physical_read_and_native_stationary_and_proper": 8,
+      "failures_by_quantity": {},
+      "undefined_fine_by_quantity": {},
+      "original_diagnostics": {
+        "producer_original_gate": 8,
+        "all_signed_global_passed": 8,
+        "original_region_pass": 8
+      },
+      "changed_controlling_extreme": {},
+      "independent_coarse_fine_worst": {
+        "membrane_J": {
+          "index": 2,
+          "coarser": 3.695344827869234e-14,
+          "fine": 3.694843324326024e-14,
+          "relative_to_fine": 0.00013573066546789013
+        },
+        "bending_J": {
+          "index": 4,
+          "coarser": 2.269402558147574e-17,
+          "fine": 2.274784939731735e-17,
+          "relative_to_fine": 0.0023661056876857147
+        },
+        "shell_J": {
+          "index": 6,
+          "coarser": 1.2281043907381445e-14,
+          "fine": 1.2279437247024208e-14,
+          "relative_to_fine": 0.00013084153002419178
+        },
+        "middle_abs": {
+          "index": 1,
+          "coarser": 1.8893656095344393e-09,
+          "fine": 1.889626924654069e-09,
+          "relative_to_fine": 0.00013828926557950787
+        },
+        "exterior_abs": {
+          "index": 3,
+          "coarser": 4.9609098196657955e-09,
+          "fine": 4.963227581409585e-09,
+          "relative_to_fine": 0.0004669867955422499
+        },
+        "interior_abs": {
+          "index": 2,
+          "coarser": 3.199733355773895e-09,
+          "fine": 3.2006966157888845e-09,
+          "relative_to_fine": 0.0003009532394409499
+        },
+        "surface_min": {
+          "index": 4,
+          "coarser": -1.298872952174605e-10,
+          "fine": -1.298121552805725e-10,
+          "relative_to_fine": 0.0005788359088992957
+        },
+        "surface_max": {
+          "index": 2,
+          "coarser": 3.2904972331844593e-09,
+          "fine": 3.2914709650507873e-09,
+          "relative_to_fine": 0.00029583486431058597
+        }
+      },
+      "native_sampling_to_independent_fine": {
+        "status": {
+          "passed": 5,
+          "failed": 3
+        },
+        "failures_by_quantity": {
+          "middle_abs": 1,
+          "exterior_abs": 1,
+          "interior_abs": 1,
+          "surface_max": 1,
+          "surface_min": 2
+        },
+        "worst": {
+          "membrane_J": {
+            "index": 6,
+            "coarser": 1.2017883915358967e-14,
+            "fine": 1.2027794090025837e-14,
+            "relative_to_fine": 0.0008239395015157294
+          },
+          "bending_J": {
+            "index": 4,
+            "coarser": 2.303529732347771e-17,
+            "fine": 2.274784939731735e-17,
+            "relative_to_fine": 0.01263626820890848
+          },
+          "shell_J": {
+            "index": 6,
+            "coarser": 1.226966055273168e-14,
+            "fine": 1.2279437247024208e-14,
+            "relative_to_fine": 0.0007961842302583102
+          },
+          "middle_abs": {
+            "index": 2,
+            "coarser": 3.118902192049778e-09,
+            "fine": 3.213976109678038e-09,
+            "relative_to_fine": 0.029581401474009127
+          },
+          "exterior_abs": {
+            "index": 2,
+            "coarser": 3.217553349428321e-09,
+            "fine": 3.2914709650507873e-09,
+            "relative_to_fine": 0.02245731966264682
+          },
+          "interior_abs": {
+            "index": 2,
+            "coarser": 3.109900820175593e-09,
+            "fine": 3.2006966157888845e-09,
+            "relative_to_fine": 0.028367510736693982
+          },
+          "surface_min": {
+            "index": 4,
+            "coarser": -1.27165001552645e-10,
+            "fine": -1.298121552805725e-10,
+            "relative_to_fine": 0.020392186865752473
+          },
+          "surface_max": {
+            "index": 2,
+            "coarser": 3.215655451262968e-09,
+            "fine": 3.2914709650507873e-09,
+            "relative_to_fine": 0.02303393060210371
+          }
+        }
+      }
+    }
+  },
+  "legacy_summarizer_sha256": "0c899e09f8cef8faf7a03f0e5415d86f6ed5446af239a9449974cd2c4ad43623",
+  "readback_levels": [
+    {
+      "nr": 24,
+      "nt": 128,
+      "gauss_order": 4,
+      "area_mm2": 85842.52430026472,
+      "charts": {
+        "shoulder": {
+          "panels": 24,
+          "gauss_stations": 96,
+          "sum_radial_weights": 1.9162102857354486,
+          "min_positive_quadrature_q": 0.0055435839174716416
+        },
+        "cap": {
+          "panels": 4,
+          "gauss_stations": 16,
+          "sum_radial_weights": 0.295,
+          "min_positive_quadrature_q": 0.005120598509969311
+        }
+      },
+      "hotspot_rounds": 2
+    },
+    {
+      "nr": 48,
+      "nt": 256,
+      "gauss_order": 4,
+      "area_mm2": 85842.52359730873,
+      "charts": {
+        "shoulder": {
+          "panels": 48,
+          "gauss_stations": 192,
+          "sum_radial_weights": 1.9162102857354484,
+          "min_positive_quadrature_q": 0.0027717919587358208
+        },
+        "cap": {
+          "panels": 7,
+          "gauss_stations": 28,
+          "sum_radial_weights": 0.295,
+          "min_positive_quadrature_q": 0.002926056291411035
+        }
+      },
+      "hotspot_rounds": 2
+    }
+  ],
+  "scope": "Two archived sampling levels evaluated at each identical coefficient field. Controls, penalty, Ritz-space, time stepping, and physical branch stability are separate checks. Von Mises was absent from these archived fields.",
+  "rules": "For each field and each sampling level, reduce the two signed principal extrema to each physical face absolute peak. Also retain the most compressive and most tensile values across both faces. Differences are divided by abs(fine); zero denominators are reported separately.",
+  "new_integrals": 0,
+  "new_equilibria": 0
+}
