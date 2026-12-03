@@ -53,6 +53,8 @@ RECEIPTS = (
      ("hand_30deg_K16_actual_up_down", "hand_80deg_kp256_actual_fine_grid", "fold_a45_a60_original48_K21_source_pairs", "fold_a90_K33_actual_theta256", "H060_L1_L2_actual_full_distribution", "batch31_actual_hand_successors_and_archives",)),
     ("extension_progress37_actual_space_and_peak_followups_4f20805d.json", "7bc9abba21f55d310182e8cc6041ddb94b3e606e05e62ebfed9e58d4d621738f",
      ("hand_H020_fixed_sync_second_actual_prefix", "hand_H040_compliant_sync_original_completed_wrapper", "batch32_actual_space_peak_and_prefix_requests",)),
+    ("extension_progress38_exact_ancestor_and_original_h040_sync_4f20805d.json", "568ca967256bf96eb801cb25e5d278daf8abd12c06178d23b8ce871ad3f8919d",
+     ("hand_H040_compliant_sync_complete_original_archive", "hand_H020_second_ancestor_identity_restored", "hourly_rules_1135_unchanged",)),
 )
 
 

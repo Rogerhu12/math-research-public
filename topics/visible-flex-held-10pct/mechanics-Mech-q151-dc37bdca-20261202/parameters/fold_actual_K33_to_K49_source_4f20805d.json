@@ -1,0 +1,24 @@
+{
+  "schema": "q151-actual-original64-K33-G5-to-K49-source-fold-v1",
+  "fold_plan": "parameters/fold_source_center_4f20805d.json",
+  "fold_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "parent": {
+    "producer": "47067350701/1/fold-source-a90-K33-G3-to-G5-actual-center/15701110800/9acdc8dde2ce51e1967dd518b6ef8bca6884688868fa785bebab411f651bcecc",
+    "receipt_sha256": "10414c10a8f2e6713f132164d86cde153b2fa3edda793ff9f576b88343389380",
+    "document_sha256": "9e5a3897819749d13263321e5e5ef2e045ef75d5aee5954abc76fb7540de4b85",
+    "npz_sha256": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127",
+    "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+    "K": 33,
+    "order": 5,
+    "h_mm": 0.015847406463374427,
+    "C_mm": 8.329933189429706
+  },
+  "target_K": 49,
+  "source_orders": [
+    3,
+    5
+  ],
+  "source_angular_points": 128,
+  "displacement_only_parent": "Original K33/G5 corrected center with its own accepted G3/G5 and later same-field 256-angle complete-section check. The target's higher-angle strain peaks and physical source side branches remain separate.",
+  "original_material_control_unchanged": true
+}
