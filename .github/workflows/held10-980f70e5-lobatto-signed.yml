@@ -9,13 +9,13 @@ permissions:
   actions: read
 concurrency:
   group: held10-lobatto-signed-980f70e5
-  cancel-in-progress: false
+  cancel-in-progress: true
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: 8b8bb7667a28f156b43ae3e515e0d1d5e07dc4ce
+  RULES_READ: 218dbf718f613097e2da98a11b9028b878a50998
 jobs:
   refinement:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
     - uses: actions/checkout@v4
