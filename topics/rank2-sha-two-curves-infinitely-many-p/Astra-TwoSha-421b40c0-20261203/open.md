@@ -142,3 +142,6 @@ R57已付真正dyadic最小型与显式level8局部系统；同一signed相对�
 
 
 R55正theta补充已给来自原s的真实两同源差分，说明R56全部全柱/单位/有限log性质可与恒零中央log矩共存。继续原s特有的Robert乘积或校准端点约束，不把新截面视为原曲线判据。
+
+
+R60全部ordinary p的原measure和第一digit相位已付；继续与同一Robert乘积比较。正密度代数E非零只用一个非central共轭，不是原central非零见证。#16R44现给原ordinary pure中心全hKummer公式，已指定代理核原文，保留目标所需任意精度非零而非强制首位unit。

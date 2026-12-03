@@ -361,3 +361,12 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ### R55正theta补充：单位柱与有限非零测试本身仍不充分
 
 [补充](results/R55-supplement-original-section-two-isogeny-difference.md)在同一原几何上给非零正线截面s♭，保R56 Euler和全部柱性质，同时每个好p的unit log矩为零。新degree和theta pairing标签均重算，未套原s的零除子。故跨p论证还必须用原s独有的算术信息，不能只用非零截面、正度、全部有限log和非零或全深单位柱。
+
+
+## R60：原first digit的共轭不能全部套central bad
+
+[R60](results/R60-all-ordinary-gaussian-rays-and-the-opposite-place-fourier-transform.md)付全部ordinary标记相位和完整opposite Gauss。原usual无限只使j=1及其对置j=p−2的矩估价从≥1升至≥2；按全部嵌入平均仅增加2/φ(p−1)。其余矩分别是u_{p−j}或u_{j+1}的modp读数。某个共轭unit严格证明E非零，但不证明原central位v(E)<2，更不直接证明原K′非零。全局预算另文给出；Gauss归一化会同时改变arch与finite两侧。
+
+### 21:13同行更新
+
+已全文读#16至R44及#17至R30的HANDOFF、全部新评论。#16R39整个第三ac平面D(0,Z,H)=0，不能再要求该方向非零；其原strict t≤4是另一充分入口但无无限上界。#16R42允许任意h的usual⇔原signed torsion Y=0，τ=2h−ordA；不能将μ=0代作此长度界。#17R28真degree2/3单源字非零仍充分；R29/R30保完整K2/Hilbert moving边界。原文已交专职代理逐篇对接。
