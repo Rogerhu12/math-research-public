@@ -41,3 +41,6 @@
 
 - [真实宽腰精确平锥的严格1/65536全圈嵌入宽度](results/R938-an-embedded-exact-fine-wide-waist-conical-collar-of-width-one-over-65536.md)：从同一次fine8192有向界、母线仿射关系推出j>.0249与全条三门；固定a7c6定义，0新运算，未接原腰/未证整闭正常管。
 - [整段正尾的标记凸实现及真实rim匹配](results/R938-realizing-the-entire-positive-tail-of-a-marked-oval-by-a-closed-convex-metric.md)：闭凸多面metric趋向完整凸曲面，实际全rim的anchor距离函数与方向决定C²匹配；抽象存在不自动实现原空间口。
+
+
+- **已证明（有向计算）：[固定 fine 单矩宽腰全连续Gram≤7.711594597450042e−7](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)**；全部74原间隔/151时间单元及整圈，cut68≤2.667713731486599e−7。run47055245033，0旧PDE/矩拟合/位置重读。带边环带，闭面与固定g实际精化仍缺。
