@@ -14,16 +14,27 @@ def scalar_times(s,v):
     return s[...,None]*v
 
 
-def circle_primitives(f):
-    """Full-ring means and primitives from the fixed real trigonometric samples.
-    The Nyquist sine primitive of the real Nyquist term is zero at these nodes.
-    """
+def origin_value(f, offset):
+    """Evaluate the same real interpolant at the fixed mirror longitude zero."""
+    n=f.shape[-1];spec=np.fft.rfft(f,axis=-1)/n;k=np.arange(spec.shape[-1])
+    weights=np.full(len(k),2.);weights[0]=1.
+    if n%2==0:weights[-1]=1.
+    return np.real(np.sum(spec*(weights*np.exp(-1j*k*offset)),axis=-1))
+
+
+def circle_primitives(f, offset=0.):
+    """Mean and primitive based at zero on a uniform, possibly shifted grid."""
     f=np.asarray(f);m=f.mean(axis=-1);n=f.shape[-1]
     k=np.arange(n//2+1);spec=np.fft.rfft(f-m[...,None],axis=-1)
     out=np.zeros_like(spec);out[...,1:]=spec[...,1:]/(1j*k[1:])
-    if n%2==0:out[...,-1]=0
-    p=np.fft.irfft(out,n=n,axis=-1);p-=p[...,:1].copy()
-    u=2*np.pi*np.arange(n)/n
+    weight=np.full(len(k),2.);weight[0]=0.
+    if n%2==0:weight[-1]=1.
+    # The Nyquist real cosine has a sine primitive. Its value at the
+    # original grid sites vanishes; its value at longitude zero may not.
+    at_zero=np.real(np.sum(out*(weight*np.exp(-1j*k*offset)),axis=-1))/n
+    if n%2==0:out[...,-1]=0.
+    p=np.fft.irfft(out,n=n,axis=-1)-at_zero[...,None]
+    u=offset+2*np.pi*np.arange(n)/n
     return p+m[...,None]*u,m
 
 
@@ -72,13 +83,13 @@ def arc_coordinates(jets,g,u):
     The integration by parts uses only the six derivatives of the same map.
     """
     X,T,U,TT,TU,UU=jets;n=len(u)
-    if not np.allclose(u,2*np.pi*np.arange(n)/n,rtol=0.,atol=2e-13):raise ValueError('Source angles must start at zero')
+    if not np.allclose(u,u[0]+2*np.pi*np.arange(n)/n,rtol=0.,atol=2e-13):raise ValueError('Expected one full uniform angular period')
     h,e=g['h'],g['e'];ht=dot(e,TU);hu=g['acc']
-    s,p=circle_primitives(h);st,pt=circle_primitives(ht)
+    s,p=circle_primitives(h,u[0]);st,pt=circle_primitives(ht,u[0])
     d=dot(e,TT);e_u=scalar_times(h,g['C'])
     f=-dot(e_u,TT)+(dot(TU,TU)-ht**2)/h
-    intf,ptt=circle_primitives(f)
-    stt=d-d[:,:1]+intf
+    intf,ptt=circle_primitives(f,u[0])
+    stt=d-origin_value(d,u[0])[:,None]+intf
     P=p[:,None];Pt=pt[:,None];Ptt=ptt[:,None]
     theta=s/P;rt=(st-theta*Pt)/P;ru=h/P
     return [theta,rt,ru,(stt-2*rt*Pt-theta*Ptt)/P,(ht-ru*Pt)/P,hu/P],p
