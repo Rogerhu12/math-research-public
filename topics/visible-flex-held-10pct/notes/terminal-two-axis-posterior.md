@@ -325,3 +325,208 @@ $d_*=\operatorname{mean}_u(X_z-C_z)$，
 原框架残差和其原函数没有重算，全部 384 频 body 字继续保留。原 1182 格肩几何、原帽证和原场身份均不变。实际 `git pull` 于 2026-12-03 08:46:27 UTC 读到
 `f93d340dc0cdf70caf3c66e848ffc14cb9d330fb`，
 双规则相对已读基线无变化。所有误差仍是 $C^0$ 或明确的 operator 范数界，完整闭族完成标志继续为 false。
+
+
+## 10. 空间反对称误差、两个真轴以及方向保持的位置传播
+
+本节新核 certify_terminal_spatial_skew.cjs 的 SHA256 为
+fb1c228afee6aca90d01627eb27e49329e9d162b4947c4a1338370c9fdd0bcb4。
+它消费原 packet 及第 7、9 节两份已付回执。下面的 $E$ 是第 9 节相对于当前有限验证框架的有效 operator 界，不是返回原完整迹后又重复收费的界。设 $E<1$、$H=1+E$、$\Delta=F-\widehat F$，定义
+
+$$
+D=F\widehat F^{\mathsf T},\qquad
+[w]_\times=\operatorname{skew}D,\qquad
+G=\widehat F\widehat F^{\mathsf T}-I.
+$$
+
+真实 $F$ 为正交框架，原定向为 $\det F=-1$。有限 $\widehat F$ 不必正交；下面始终保留其 Gram 缺陷。所有 body 仍保留到原 384 频，所有未知统一误差只使用 $C^0$ 语义。
+
+### 10.1 完整空间恒等式与有限轴缺陷
+
+写 $\Omega-\widehat\Omega=[\delta e]_\times$，则 $|\delta e|\leq A_m$。对原有限残差
+$\rho=\widehat F_u-\widehat F\widehat\Omega$，准确有
+
+$$
+D_u
+=\widehat F[\delta e]_\times\widehat F^{\mathsf T}
+ +\widehat F\rho^{\mathsf T}
+ +\Delta\bigl([\delta e]_\times\widehat F^{\mathsf T}
+                  +\rho^{\mathsf T}\bigr).
+$$
+
+第一项是反对称矩阵，且
+$B[v]_\times B^{\mathsf T}=[\operatorname{cof}(B)v]_\times$；
+因此该项的 axial 向量范数至多 $H^2A_m$。定义准确有限已知中心
+
+$$
+k=\operatorname{axial}
+       \operatorname{skew}(\widehat F\rho^{\mathsf T}).
+$$
+
+程序中的有向 Laurent 运算将其包为中心 $k_0$ 加统一向量余项
+$\varepsilon_k$。于是
+
+$$
+w_u=k_0+\xi,\qquad
+|\xi|\leq b
+ :=H^2A_m+E(HA_m+\|\rho\|_F)+\varepsilon_k.
+$$
+
+这里 $\varepsilon_k$ 已含准确半径区间及有限乘法全部余项；没有把这些余项微分。
+
+有限迹依原反射精确投影。于 $u=0$，
+真实 $T=e_y$ 而有限 $\widehat T=t_y e_y$，$t_y$ 不必等于 $1$；
+真实及有限 $A,n$ 都在 $xz$ 平面。故 $D$ 的第 $y$ 行、列都为
+$t_y e_y$，直接推出
+
+$$
+w_x(0)=w_z(0)=0.
+$$
+
+于 $\ell=\pi/2$，真实 $T=-e_x$、有限 $\widehat T=t_x e_x$，
+相应第 $x$ 行、列都为 $-t_x e_x$，故
+
+$$
+w_y(\ell)=w_z(\ell)=0.
+$$
+
+这四个准确条件没有假定有限轴向量单位化。实际输出另保
+$|t_y-1|$、$|t_x+1|$，其影响计入 $G$。真实曲面和真实框架均未旋转。
+
+### 10.2 零频相容性与不丢方向的四分圈界
+
+反射使 $w_x,w_y,w_z$ 分别具有奇频 sin、奇频 cos、偶频 sin 类型。
+于是 $k_{0,x},k_{0,y},k_{0,z}$ 分别是奇频 cos、奇频 sin、偶频 cos。
+对全部非零频准确积分，得到 $K$，其条件为
+
+$$
+K_x(0)=0,\qquad K_y(\ell)=0,\qquad
+K_z(0)=K_z(\ell)=0.
+$$
+
+$k_{0,z}$ 的零频不能无条件丢掉。设其值为 $a_0$，由两个真实端轴，
+
+$$
+a_0\ell+\int_0^\ell\xi_z\,du=0.
+$$
+
+因此 $|a_0|\leq b$，程序也显式核查。只有使用该准确相容式后，才有
+
+$$
+w_z(u)-K_z(u)
+=\int_0^u\xi_z\,dt-\frac u\ell\int_0^\ell\xi_z\,dt.
+$$
+
+令 $t=u/\ell$，逐分量得到
+
+$$
+|w_x-K_x|\leq t\ell b,\quad
+|w_y-K_y|\leq(1-t)\ell b,\quad
+|w_z-K_z|\leq2t(1-t)\ell b.
+$$
+
+准确多项式不等式
+$t^2+(1-t)^2+4t^2(1-t)^2\leq1$
+给出向量界 $|w-K|\leq\ell b\leq Lb$。故可取
+
+$$
+W=\|K\|_\infty+Lb.
+$$
+
+有限向量范数同时用逐分量上界及先合平方多项式的上界，取两者较小值。
+反射将这组界扩展到完整闭角圈。
+
+### 10.3 返回真实框架的准确对称部分
+
+利用真实 $FF^{\mathsf T}=I$，准确恒等式为
+
+$$
+\Delta\widehat F^{\mathsf T}
+=[w]_\times-\frac12(G+\Delta\Delta^{\mathsf T}).
+$$
+
+若 $g\geq\|G\|_{\rm op}$，则
+
+$$
+E_{\rm skew}
+=\frac{W+(g+E^2)/2}{1-E}
+$$
+
+是当前有限验证框架的新 operator 界。$g$ 在本核中由完整九分量
+Frobenius 上界给出。分母来自旧界给出的
+$\|\widehat F^{-1}\|_{\rm op}\leq(1-E)^{-1}$；
+二次项也只使用旧已付 $E$，不存在用尚待证明的新界反推自身。
+可与旧 $E$ 取最小值，再加入原 128 截取／反射投影的全部删除费用，
+返回原 packet 的完整 256 频框架。
+
+### 10.4 位置保留空间方向，竖直只减同一真物理均值
+
+令
+$\widehat v=(P,r+Q,S)$、$U=\widehat F\widehat v$，
+$\rho_X=\widehat X_u-U$。准确有
+$X_u=F(\widehat v+\delta v)$、$|\delta v|\leq B_m$。
+若 $V=\widehat F^{-\mathsf T}\widehat v$，则
+$V-U=-GV$。将上节恒等式代入得
+
+$$
+\Delta\widehat v=[w]_\times U+\eta,\qquad
+|\eta|
+ \leq C_g
+ :=\frac{Wg+(g+E^2)/2}{1-E}\|\widehat v\|_\infty.
+$$
+
+已知有限导数为 $h=K\times U-\rho_X$。全部非零频准确积分得到 $J_X$，
+选 $(J_X)_x(\ell)=0$、$(J_X)_y(0)=0$、
+$\operatorname{mean}_u(J_X)_z=0$；其有限运算余项记 $\varepsilon_h$。
+设 $V_{xy}\geq|U_{xy}|$、$V_z\geq|U_z|$，并令
+$R=B_m+C_g+\varepsilon_h$。
+
+对未知 $e=w-K$，前节分量界保留了方向。水平导数满足
+
+$$
+|(e\times U)_{xy}|
+ \leq b\left[2u(1-u/\ell)V_{xy}+\ell V_z\right].
+$$
+
+从相反轴分别积分 $x,y$，两分量合范数不超过此向量上界在整四分圈
+的积分，因此
+
+$$
+|(\Delta X)_{xy}|
+ \leq\|(J_X)_{xy}\|_\infty
+ +L^2b(V_{xy}/3+V_z)+LR.
+$$
+
+竖直导数满足
+$|(e\times U)_z|\leq\ell bV_{xy}$。同一真实物理角的零均值原函数
+至多收 $\ell/2$ 倍导数界，因此
+
+$$
+|\Delta X_z-\operatorname{mean}_u\Delta X_z|
+ \leq\|(J_X)_z\|_\infty
+ +\frac{L^2}2bV_{xy}+\frac L2R.
+$$
+
+有限 $J_X$ 的误差与未知强迫误差分别收费，未把有限空间 skew 近似当成
+真实 skew。上述位置界最后同样加原完整 packet 的删除费用。
+$\Delta X=X-\widehat X$；均值是两者之差的真物理 $u$ 均值。
+它可以供 $d_*=\operatorname{mean}_u(X_z-C_z)$ 放置使用，但不把
+$\operatorname{mean}_uX_z$ 本身误当成 $d_*$。
+
+### 10.5 独立准确核验及消费范围
+
+verify_terminal_spatial_skew.cjs 的 SHA256 为
+7f72db1ded857e8c2f1188ba9dfcc25886ab43c565e481eafc543e335358f338。
+345 项独立准确核验在 V8 完整通过，包括：
+
+- 真有理圆、非单位的两个有限轴切向量及有限 frame 扰动；
+- 17 个有理单位圆点上准确矩阵恒等式和六个有理单位向量的实际作用；
+- 非正交有理矩阵的 cofactor 恒等式，以及同时两轴分量包围式；
+- 三个具有已知位置原函数的非零频扰动、128 返回原完整迹的删除费；
+- 不同验证阶及原残差身份改变的拒绝。
+
+这些是对新数学公式及实现的独立核验，不是原 bf5e 字段的替代证书。
+实际消费将另绑定原 packet、第 7 节和第 9 节回执的完整 SHA，
+并逐字复核本次重建的有限 $\rho,\rho_X$ 上界仍等于已付值。
+原 1182 格、原字段、原 30 次组合均不重跑；只有终端有限多项式的
+空间 skew 和准确原函数新增运算。完整闭族标记仍为 false。
