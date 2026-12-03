@@ -1,0 +1,108 @@
+name: Match the true cap ends on the shortened middle annulus
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-strong-gauss-from-two-actual-sides-of-the-shortened-middle-cap-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/run-strong-gauss-from-two-actual-sides-of-the-shortened-middle-cap-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  solve:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 70
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/run-strong-gauss-from-two-actual-sides-of-the-shortened-middle-cap-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_two_sided_strong_gauss_on_the_actual_shortened_middle_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py
+            /topics/visible-flex-new-mechanism/scripts/r938_compact_true_axial_rims_for_the_new_polar_material.py
+            /topics/visible-flex-new-mechanism/scripts/r938_frozen_full_codazzi_potential_with_strong_gauss_and_common_spindle_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_direct_strong_gauss_on_one_short_polar_cap_with_two_true_axis_joins.py
+            /topics/visible-flex-new-mechanism/scripts/r938_recover_the_actual_fitted_spindle_and_flat_outlet_without_refitting.py
+            /topics/visible-flex-new-mechanism/computations/run-strong-gauss-from-two-actual-sides-of-the-shortened-middle-cap-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Install the pinned numerical packages
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.17.0 python-flint==0.8.0
+      - name: Restore the three authentic numerical archives and their six consumed states
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git rev-parse HEAD
+          mkdir -p received
+          cfg="$PROJECT/$CFG"
+          for key in lower compact positive; do
+            id=$(jq -er --arg key "$key" '.parents[$key].artifact' "$cfg")
+            curl -fLsS --retry 6 --retry-all-errors -H "Authorization: Bearer $GH_TOKEN" -o "received/$key.zip" "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip"
+          done
+          python - <<'PY'
+          import hashlib,json,os,zipfile
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);cfg=json.loads((project/os.environ['CFG']).read_bytes())
+          def digest(data):return hashlib.sha256(data).hexdigest()
+          def git(data):return hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+          for path,oid in {cfg['source_script']:cfg['source_git_blob'],**cfg['dependency_blobs']}.items():
+              raw=(project/path).read_bytes()
+              if git(raw)!=oid:raise ValueError(path)
+              compile(raw,path,'exec')
+              print('LOCKED_SOURCE',path,oid,digest(raw),flush=True)
+          for key,spec in cfg['parents'].items():
+              fn=Path('received',key+'.zip');archive=fn.read_bytes()
+              if len(archive)!=spec['bytes'] or digest(archive)!=spec['sha256']:raise ValueError(key+' ZIP')
+              dest=Path('received',key);dest.mkdir(exist_ok=True)
+              files=[dict(name='summary.json',bytes=spec['summary_bytes'],sha256=spec['summary_sha256']),*spec['files']]
+              with zipfile.ZipFile(fn) as pack:
+                  for row in files:
+                      name=row['name'];members=[p for p in pack.namelist() if Path(p).name==name]
+                      if len(members)!=1:raise ValueError('Expected a unique '+name)
+                      raw=pack.read(members[0])
+                      if len(raw)!=row['bytes'] or digest(raw)!=row['sha256']:raise ValueError(name)
+                      (dest/name).write_bytes(raw);print('ACTUAL_INPUT',key,name,len(raw),digest(raw),flush=True)
+          PY
+      - name: Solve the shortened middle from both physical sides
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          project=Path(os.environ['PROJECT']);config=project/os.environ['CFG'];cfg=json.loads(config.read_bytes())
+          source=project/cfg['source_script'];result=Path('result');result.mkdir(exist_ok=True)
+          raw=source.read_bytes();sys.path.insert(0,str(source.parent))
+          sys.argv=[str(source),'--config',str(config),'--data','received','--out',str(result)]
+          start=time.perf_counter_ns()
+          try:runpy.run_path(str(source),run_name='__main__')
+          finally:
+              cost=time.perf_counter_ns()-start
+              receipt=dict(actual_entry_and_imports_ns=cost,source_commit=os.environ['GITHUB_SHA'],source_sha256=hashlib.sha256(raw).hexdigest(),run=os.environ['GITHUB_RUN_ID'],old_shoulder_integrations=0,old_polar_end_integrations=0)
+              if (result/'summary.json').is_file():
+                  data=(result/'summary.json').read_bytes();doc=json.loads(data)
+                  receipt.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest(),status=doc.get('status'),error=doc.get('error'),contained_script_elapsed_ns=doc.get('elapsed_ns'),completed_physical_levels=[z.get('position_checkpoint',{}).get('name') for z in doc['levels']])
+              receipt['scope']='Outer entry includes imports and output. The contained scientific time is not added again.'
+              (result/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_NUMERIC_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-short-middle-two-sides-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
+          if-no-files-found: warn

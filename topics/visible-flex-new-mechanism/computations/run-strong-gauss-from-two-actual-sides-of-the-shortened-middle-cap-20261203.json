@@ -1,0 +1,149 @@
+{
+  "identity": "Two-sided reconstruction of the shortened annulus between the saved lower shoulder and the recovered full outer polar ring",
+  "source_script": "scripts/r938_two_sided_strong_gauss_on_the_actual_shortened_middle_cap.py",
+  "source_git_blob": "93b22d3311e06123f5b5511ba70a88a4c353c908",
+  "dependency_blobs": {
+    "scripts/r938_the_mild_physical_outlet_and_full_spindle_disk_with_matched_mixed_bridge.py": "d9975be11efd7acc672dd3a178bb564232429046",
+    "scripts/r938_true_mild_negative_shoulder_outlet_for_the_mixed_polar_cap.py": "8c94b0b6fb857e52322f890a9e8ffd8fe589a9c8",
+    "scripts/r938_compact_true_axial_rims_for_the_new_polar_material.py": "4d1d662848e89e1bd71918cdc9e079f571fc68f4",
+    "scripts/r938_frozen_full_codazzi_potential_with_strong_gauss_and_common_spindle_rim.py": "a91d7dc39a49ff59160ccf40fa973bc4f69389b7",
+    "scripts/r938_direct_strong_gauss_on_one_short_polar_cap_with_two_true_axis_joins.py": "244103989ff180b5031eb0c1f108d78df767b0c7",
+    "scripts/r938_recover_the_actual_fitted_spindle_and_flat_outlet_without_refitting.py": "fd53dd12724121886961398722e61e6510248047"
+  },
+  "parents": {
+    "lower": {
+      "run": 47002297778,
+      "job": 143897931885,
+      "artifact": 15676225836,
+      "bytes": 21459593,
+      "sha256": "e4166adc5104fc89e3b3ba226ea78b21254f80af1bbb998cb34b712e3da1cfec",
+      "summary_sha256": "90de27a2954046c6139ff49edc1382615427904b79d1073b2c2d82498379bfb6",
+      "summary_bytes": 70805,
+      "files": [
+        {
+          "name": "physical-shoulder-2.npz",
+          "bytes": 1874830,
+          "sha256": "900a18cbc68050572ecd7605ebdd2c69a1d50ae06ff7c22500ac4e3496f9559b"
+        },
+        {
+          "name": "matched-bridge-disk-2.npz",
+          "bytes": 146483,
+          "sha256": "e0983a7df108f5d66edc9a04553b6728c436d430bba236b0eaa863bb4e1f97a7"
+        }
+      ]
+    },
+    "compact": {
+      "run": 47019727451,
+      "job": 143958100994,
+      "artifact": 15680636170,
+      "bytes": 20239882,
+      "sha256": "d65a3b0f2eb7ea95b9d3ac446eadce95ccf4eb7c492ae979006817217c426ad7",
+      "summary_bytes": 40809,
+      "summary_sha256": "b32eeaed15ab9c7b73f0bdd58af3cfd8bfed566758bbf3fc153fdacc767eb17c",
+      "files": [
+        {
+          "name": "compact-material-field-2.npz",
+          "bytes": 15150,
+          "sha256": "0fd96f5ab74fb9e4fc150bfc03f658e7dd466485c9a75f03a300e9c0f837bc32"
+        },
+        {
+          "name": "one-rigid-polar-disk-with-both-rim-limits-2.npz",
+          "bytes": 3591176,
+          "sha256": "72ed34983139c2e9498f1440e0b778189889179b9022a1660e148b0e9ef92a55"
+        }
+      ]
+    },
+    "positive": {
+      "run": 47023562656,
+      "job": 143970915730,
+      "artifact": 15681495004,
+      "bytes": 5835305,
+      "sha256": "6030affddf379405391ebab5592ec860fda4baf241165db7eb3fd088004a0bce",
+      "summary_bytes": 11099,
+      "summary_sha256": "783229d9b39573edde5054f626c057f51ab910ddab68a4193b4554a44a569526",
+      "files": [
+        {
+          "name": "positive-ramp-256.npz",
+          "bytes": 3357158,
+          "sha256": "988b90308f9091515897a1b6dc228c87ce33065f9d13a08f162757156718f64a"
+        },
+        {
+          "name": "true-outer-rim-256.npz",
+          "bytes": 70812,
+          "sha256": "95945586be660eec4e4ec7cd258a2ae3e4d96d88915df8f0e53119ced66caac9"
+        }
+      ]
+    }
+  },
+  "highest_free_mode": 36,
+  "radial_cells": 8,
+  "levels": [
+    {
+      "steps": 8,
+      "fit": {
+        "radial": 34,
+        "angles": 80,
+        "pose_angles": 32,
+        "pose_steps": 36,
+        "pose_weight": 3.5,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.22
+      },
+      "held": {
+        "radial": 48,
+        "angles": 112,
+        "pose_angles": 48,
+        "pose_steps": 54,
+        "pose_weight": 3.5,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.22
+      },
+      "position": {
+        "radial": 64,
+        "angles": 112
+      }
+    },
+    {
+      "steps": 7,
+      "fit": {
+        "radial": 50,
+        "angles": 128,
+        "pose_angles": 48,
+        "pose_steps": 64,
+        "pose_weight": 3.5,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.22
+      },
+      "held": {
+        "radial": 66,
+        "angles": 160,
+        "pose_angles": 64,
+        "pose_steps": 80,
+        "pose_weight": 3.5,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.22
+      },
+      "position": {
+        "radial": 96,
+        "angles": 160
+      }
+    },
+    {
+      "steps": 0,
+      "held": {
+        "radial": 84,
+        "angles": 216,
+        "pose_angles": 80,
+        "pose_steps": 96,
+        "pose_weight": 3.5,
+        "curvature_goal": 3.16,
+        "curvature_weight": 0.22
+      },
+      "position": {
+        "radial": 136,
+        "angles": 224
+      }
+    }
+  ],
+  "scope": "Restore the actual lower shoulder, original compact field, true positive ramp and outer ring. Alter only the middle between t=.1 and t=1.471508820159193 on the same p, while holding sigma=.19 and H=1.17 fixed. The third level freezes all fitted coefficients. Full Codazzi lifts retain endpoint modes, with interpolation and quadrature errors reported. Two physical developments are kept separate at the middle. Actual six-jet gaps, position-derived Gram, curvatures, normal chords, diameter and all-O(3) witnesses remain finite measurements."
+}
