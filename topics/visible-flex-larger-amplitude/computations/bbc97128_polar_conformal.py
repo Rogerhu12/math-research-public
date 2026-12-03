@@ -54,6 +54,7 @@ class Polar:
         self.raw=raw;self.modes=2*np.arange(M+1)
         breaks=np.linspace(0,1,factor*raw.j+1)
         if hasattr(raw,'lift'):breaks=np.r_[breaks,raw.lift.width/raw.l]
+        if hasattr(raw,'conformal_breaks'):breaks=np.r_[breaks,raw.conformal_breaks]
         breaks=np.r_[breaks,1.-raw.endcap.width/raw.l,1.-raw.endcap.width/(4*raw.l)]
         # Lifts with decimal widths can nearly coincide with rational knots.
         unique=np.unique(np.clip(breaks,0.,1.));self.breaks=unique[np.r_[True,np.diff(unique)>1e-12]]

@@ -25,6 +25,7 @@ class Graph:
         ds=np.array([.018,.035,.055,.083,.12,.17,.24,.33,.44,.57,.72,.86])
         knots=np.r_[np.zeros(4),ds,np.ones(4)];nr=len(knots)-4
         self.sp=BSpline(knots,np.eye(nr),3);self.kk=2*np.arange(modes+1)
+        self.conformal_breaks=ds
         # Free meridian functions vanish with one derivative at the waist and two at the cap.
         self.na=nr-5
         self.dim=self.na*(modes+1)+max(0,modes-1)
@@ -231,6 +232,7 @@ def main():
     a=argparse.ArgumentParser(description=__doc__);a.add_argument('source');a.add_argument('out')
     a.add_argument('--source-sha',required=True);a.add_argument('--modes',type=int,default=6)
     a.add_argument('--harmonics',type=int,default=20);a.add_argument('--factor',type=int,default=2)
+    a.add_argument('--federer',action='store_true',help='use actual signed close chords and the peak oscillation')
     a.add_argument('--resume',help="previous radial-graph coefficient file for this same frozen source")
     a.add_argument('--steps',type=int,default=3);a.add_argument('--trust',type=float,default=.002)
     args=a.parse_args();file=Path(args.source);data=file.read_bytes()
@@ -240,14 +242,30 @@ def main():
     warm=None
     if args.resume:
         stored=json.loads(Path(args.resume).read_text())
-        if stored['source_sha256']!=args.source_sha or stored['modes']!=args.modes:
+        if stored['source_sha256']!=args.source_sha or stored['modes']>args.modes:
             raise ValueError("wrong resumed radial graph")
-        warm=stored['coefficients']
+        old=Graph(original,stored['modes'],stored['coefficients']);new=make(None);warm=new.z.copy()
+        i=old.na*(old.modes+1);j=new.na*(new.modes+1)
+        warm[:j].reshape(new.na,new.modes+1)[:,:old.modes+1]=old.z[:i].reshape(old.na,old.modes+1)
+        warm[j:j+len(old.z)-i]=old.z[i:]
+        check=make(warm);tt=np.linspace(0,1,21);uu=np.linspace(.016,1.55,23)
+        delta=[float(abs(old.at(tt,uu,*sl)-check.at(tt,uu,*sl)).max()) for sl in SLOTS]
+        if max(delta)>1e-10:raise ArithmeticError("refined angular graph changed the saved state")
+        print(json.dumps(dict(stage='true_graph_warm_refinement',old_modes=old.modes,new_modes=args.modes,six_jet_max=delta)),flush=True)
     g=make(warm);z=g.z.copy();geo=geom_rows(g,True)
+    if args.federer:
+        from bbc97128_federer_radial import screen,initial_pair_jac,constrained
+        geo.update(screen(g,geo['D_sample'],True))
+        for M,h in ((30,3),(36,4)):
+            basechart=Polar(g,M,h);basechart.solve()
+            print(json.dumps(dict(stage='warm_spline_knot_chart',M=M,factor=h,**basechart.audit())),flush=True)
+        print(json.dumps(dict(stage='signed_federer_derivative',**initial_pair_jac(g,make,.1*geo['D_sample'],geo['D_sample']))),flush=True)
     out=Path(args.out);out.mkdir(parents=True,exist_ok=True)
     for it in range(args.steps):
         p,lev,r,J=residual(g,args.harmonics,args.factor,True)
         met=summary(r);score=lambda m,h:m["conformal_peak"]+.35*m["angular_RMS"]+.025*max(0,h["kD"]-10)+1.2*max(0,.1-h["support_over_D"])
+        if args.federer:
+            score=lambda m,h:m['conformal_peak']+.25*m['angular_RMS']+.025*max(0.,h['kD']-10.)+.02*max(0.,-h['phi_normalized_min'])
         print(json.dumps(dict(stage="actual_source",iteration=it,**met,**geo)),flush=True)
         if it==0:
             rng=np.random.default_rng(70312);d=rng.normal(size=g.dim);d/=abs(d).max()
@@ -267,13 +285,14 @@ def main():
                                   radius_support_principal_relative=physical)),flush=True)
             if max(physical)>1.e-4:raise ArithmeticError("radial graph geometry derivative mismatch")
             if min(checks)>1.e-4:raise ArithmeticError("whole moving-level derivative mismatch")
-        direction,pred=world_step(g,r,J,args.trust,geo)
+        direction,pred=constrained(g,r,J,args.trust,geo,geom_rows) if args.federer else world_step(g,r,J,args.trust,geo)
         print(json.dumps(dict(stage="qp",**pred)),flush=True)
         if direction is None or np.max(abs(direction))>1.002*args.trust:break
         best=score(met,geo);choice=None;trials=[]
         for alpha in (.125,.35,.65,1.):
             zz=z+alpha*direction;obj=make(zz);res=residual(obj,args.harmonics,args.factor,False)[2]
             m=summary(res);h=geom_rows(obj,True)
+            if args.federer:h.update(screen(obj,h["D_sample"],True))
             trials.append(dict(alpha=alpha,**m,**h))
             v=score(m,h)
             if h['delta_over_D']>=.2 and m['conformal_peak']<met['conformal_peak'] and v<best-1.e-7:
@@ -284,9 +303,11 @@ def main():
         payload=dict(reader='Graph',source_sha256=args.source_sha,modes=args.modes,
                      coefficients=z.tolist(),meridian_internal_knots=g.sp.t[4:-4].tolist())
         (out/('shape%d.json'%(it+1))).write_text(json.dumps(payload,sort_keys=True)+'\n')
-    for M,h in ((args.harmonics,args.factor),(max(30,args.harmonics+6),max(3,args.factor))):
+    for M,h in ((args.harmonics,args.factor),(max(36 if args.federer else 30,args.harmonics+6),max(4 if args.federer else 3,args.factor))):
         p=Polar(g,M,h);p.solve()
-        print(json.dumps(dict(stage="independent_whole",M=M,factor=h,**p.audit(),**geom_rows(g,True))),flush=True)
+        last=geom_rows(g,True)
+        if args.federer:last.update(screen(g,last["D_sample"],True))
+        print(json.dumps(dict(stage="independent_whole",M=M,factor=h,**p.audit(),**last)),flush=True)
 
 
 if __name__=='__main__':main()

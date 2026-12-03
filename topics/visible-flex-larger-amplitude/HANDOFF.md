@@ -6,9 +6,9 @@
 
 同一连通闭面的强C²连续嵌入族；整个初像直径D，全部E(3)含反射的δmat≥.2D、δE>0，全时reach≥.1D。同一固定g/物理参数/时间区间，全域Gram≤1e−6并真加密趋机器或原求解容差；若干完整材料网格各<5MB。数值与精确存在缺口分列；允许材料滑移，无握持区要求。
 
-已部分克隆并读根/topic README、H/log/open/notes。最后**确认实际pull**及README差异核为abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC），相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README差异空。之后单次pull末输出遗失，不记成功；23:19 UTC重试仍无执行环境。恢复立即真实pull/rebase和差异核，每小时至少重试。最新API规则核：7227346b3522d044e231bb10587ffdf232145312。根/topic已读blob为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；每次发表前重核，变更只读差异并立即遵守。
+已部分克隆并读根/topic README、H/log/open/notes。最后**确认实际pull**及README差异核为abc7196016b99d67973c65b4c7ac8a4c6245ca7d（22:17 UTC），相对16eb9a99fb88454ad9db205e97258c4ddbf07ccb两README差异空。之后单次pull末输出遗失，不记成功；23:19 UTC重试仍无执行环境。恢复立即真实pull/rebase和差异核，每小时至少重试。最新API规则核：62c74df5680e84d51814adb2c8e6bcad26ece337。根/topic已读blob为b9484a599d60e395cafa7258690df32bca330fc2 / ae89a2f979b9505f32f3c8fe44a30b97d63e249e；每次发表前重核，变更只读差异并立即遵守。
 
-依根8/17用小文本API和公开Actions继续。自动审核已拒绝的无限git脚本已停用；只做单次、有界普通期望head快进，拒绝后重读/合并，不force。原本地重复C∞提交恢复后先比对，勿覆盖已发布成果。根13正式计算只公开Actions；根15派生数据只工件，git保源/参数/run/SHA。topic<200000000B，H<10000B，md<100KB；最近H作业实核199954429B（后续小提交另增）。只缩并已结束行政重述保固定全文，不删科学输入。始终留global顾问做全局审查。
+依根8/17用小文本API和公开Actions继续。自动审核已拒绝的无限git脚本已停用；只做单次、有界普通期望head快进，拒绝后重读/合并，不force。原本地重复C∞提交恢复后先比对，勿覆盖已发布成果。根13正式计算只公开Actions；根15派生数据只工件，git保源/参数/run/SHA。topic<200000000B，H<10000B，md<100KB；最近H作业实核199954429B（后续小提交另增）。只缩并已结束行政重述保固定全文，不删科学输入；本次将两旧domain行政审计的41231B重述转到0977992c固定全文，未重复其旧删除。始终留global顾问做全局审查。
 
 [上一完整H及逐次来源](https://github.com/Rogerhu12/math-research-public/blob/183d3276c238370357fbbc98508b7eb583f3396c/topics/visible-flex-larger-amplitude/HANDOFF.md)、[GAPS](GAPS-Astra-larger-bbc97128-20261204.md)、[open](open.md)、[log](log.md)保已登记内容；不重算旧结论。
 
@@ -39,7 +39,7 @@ P=|X|²/2，g=L²dt²+r²du²，MA与闭发展用R1234；实际reach充分判据
 
 [保角与形变全部SHA](notes/2026-12-04-bbc97128-conformal-radial.md)：两真图完整调和ξ/共轭角/真极盘DtN，47222733641最高层Ω²角差.01108554/.01215953。再82真实径向方向，47226602437各3步；design26 shape3为75927767a9189aa282907e2e2d5930791756e74beee9be3ae4aec64dd7bd384b（artifact15784282254），独立M30谱.00827098946、幅样比.20218096、κD10.0007974；support shape3为2e040a90…，谱.00874846、幅样比.20000124、κD10.01317。全Jac≤5e−8。共轭逆度量误差仍.00367/.00165。
 
-续design26真实shape3，精确加角阶、把真径样条节点并入保角网，加入Φ=|q−p|²−2ρ|n·(q−p)|近点约束替保守W门。每步重解整面坐标、密点对/实际II；设计g仍可变。有限点对仅给reach上界，未付连续法管。旧诊断workflow手动避免重复。
+本次正式续design26真实shape3，精确六角阶零填至九角阶（118方向），真径样条节点并入保角网；先M30/3与M36/4查同图坐标，再加入Φ=|q−p|²−2ρ|n·(q−p)|近点约束替保守W门。每个实际试步重解整面坐标与八镜/真双帽密近对/II，4步后独审；设计g仍可变。有限点对仅给reach上界，未付连续法管。旧诊断workflow手动避免重复。
 
 ## 新物理g、真实交叉帽与全H
 
