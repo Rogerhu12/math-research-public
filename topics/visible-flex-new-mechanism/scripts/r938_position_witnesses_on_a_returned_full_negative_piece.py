@@ -21,7 +21,10 @@ def read_negative_geometry(archive,level):
         ("u","t","p","X","displacement_from_true_waist","true_waist_u","true_waist_uu"))
     sh=np.asarray(archive["shape"],float)
     n=len(u);nr=len(t);du=2*np.pi/n
-    all_rings=level["whole_negative"]["all_rings"]
+    all_rings=level.get("whole_negative",{}).get("all_rings")
+    if all_rings is None:
+        all_rings=[{"t":float(a)} for a in t]
+        all_rings[-1]=level["latest_completed_diagnostic"]
     if (nr<16 or n%4 or X.shape!=(nr,n,3) or sh.shape!=X.shape or Z.shape!=X.shape or
             p.shape!=(nr,3) or e0.shape!=(n,3) or ee0.shape!=e0.shape or len(all_rings)!=nr or
             np.any(np.diff(t)<=0) or not np.array_equal(t,np.array([v["t"] for v in all_rings])) or
@@ -44,7 +47,7 @@ def read_negative_geometry(archive,level):
     prescribed=dict(max=float(kform[i,k]),label=address(i,k),matrix=sh[i,k].tolist())
     derivative=lower.old.derivative
     Xu=np.array([e0+derivative(z) for z in Z]);Xuu=np.array([ee0+lower.second_angular(z) for z in Z])
-    independent=[]
+    independent=[];ring_geometry=[dict(it=i,t=float(ti),independent=[]) for i,ti in enumerate(t)]
     for width in (5,7):
         best=None;worst=-np.inf;least=np.inf;largest_cond=0.;grammax=np.zeros(3)
         for i,ti in enumerate(t):
@@ -68,7 +71,9 @@ def read_negative_geometry(archive,level):
             H=(E[ok]*c-2*F[ok]*b+G[ok]*a)/(2*area[ok]**2)
             K=(a*c-b*b)/area[ok]**2
             pk=abs(H)+np.sqrt(np.maximum(0.,H*H-K))
-            j=np.argmax(pk)
+            j=np.argmax(pk);ix=int(ok[j])
+            ring_geometry[i]["independent"].append(dict(nodes=width,curvature=float(pk[j]),iu=ix,
+                Gram_max=[float(np.max(abs(E-1))),float(np.max(abs(F))),float(np.max(abs(G-1)))],rank=float(area.min())))
             if pk[j]>worst:
                 worst=float(pk[j]);l=int(ok[j])
                 best=dict(max=worst,label=address(i,l),Gram=[float(E[l]),float(F[l]),float(G[l])],
@@ -80,7 +85,7 @@ def read_negative_geometry(archive,level):
     for stride in (1,2):
         loc=[]
         for i,row in enumerate(all_rings[1:],1):
-            for q in row["independent_position"]:
+            for q in row.get("independent_position",[]):
                 if q["stride"]==stride and q["principal_peak"] is not None:loc.append((q["principal_peak"],i))
         if loc:
             peak,i=max(loc)
@@ -139,9 +144,87 @@ def read_negative_geometry(archive,level):
                 intrinsic=np.hypot(P*lower.B*uu**2,P*abs(acc)+2*lower.B*uu)
                 retain("radial" if J==0 else "oblique",i,((i0,-J),(i2,J)),dd,intrinsic,
                        1.+P**2*uu**2,4*(1/h0+1/h1)/(h0+h1),dict(angular_steps=J,radial_steps=jump_t))
-    return dict(diameter=diam,prescribed_shape_operator=prescribed,independent_position_curvature=independent,
+    e,T,N=[np.asarray(archive[key],float) for key in ("e","T","N")]
+    for i,row in enumerate(ring_geometry):
+        l,m,n=sh[i].T;L=p[i,0]*l
+        rad=m*m-p[i,2]/p[i,0];num=p[i,0]*rad
+        j=int(np.argmin(L));k0=int(np.argmax(kform[i]))
+        q=np.sqrt(max(0.,p[i,2]/p[i,0]))
+        v=(abs(m)+q)/np.maximum(1e-300,L)
+        def tail(x):
+            fft=np.fft.rfft(x,axis=0)/len(x)
+            return float(np.linalg.norm(fft[3*len(fft)//4:])/max(1e-300,np.linalg.norm(fft)))
+        z=Z[i];Xuframe=Xu[i]-p[i,0]*e[i]
+        row.update(p_jet=p[i].tolist(),position_diameter_lower=float(2*rs[i].max()),
+              minimum_L=float(L[j]),minimum_L_iu=j,m_and_n_at_min_L=[float(m[j]),float(n[j])],
+              gauss_numerator_at_min_L=float(num[j]),gauss_numerator_max=float(max(abs(num))),
+              largest_prescribed_curvature=float(kform[i,k0]),prescribed_iu=k0,prescribed_shape=sh[i,k0].tolist(),
+              largest_characteristic_speed_at_saved_nodes=float(max(v)),
+              most_singular_speed_iu=int(np.argmax(v)),maximum_Xu_minus_pe=float(np.max(np.linalg.norm(Xuframe,axis=1))),
+              relative_upper_fourier_quarter=[tail(a) for a in (L,m,n,z)],
+              largest_orthogonality_defect=float(np.max(abs(np.stack((e[i],T[i],N[i]),axis=1)@
+                                                np.stack((e[i],T[i],N[i]),axis=2)-np.eye(3)))))
+    return dict(each_recovered_ring=ring_geometry,diameter=diam,prescribed_shape_operator=prescribed,independent_position_curvature=independent,
                 independent_substep_curvature=fine_dt,finite_position_curvature_witness=winners,
                 positive_stencil_families=positive,most_robust_conditional_exclusion=robust,
                 waist_high_arc_exact_curvature="100/31",
                 numerical_sample_or_operator_is_continuous_proof=False,actual_position_error_certified=False,
                 scope="Positive thresholds specify how accurately the four physical positions must be enclosed, with directed arithmetic still required. A numerical crossing of ten alone does not prove a curvature obstruction.")
+
+
+def read_saved_prefix(path,level):
+    import io,zipfile
+    seq=[]
+    with zipfile.ZipFile(path) as z:
+        names=[f"ring-{i:04d}.npz" for i in range(level["completed_rings"])]
+        if z.namelist()!=names:raise ValueError("Lost, repeated, or extraneous negative circle")
+        datum={}
+        for j,name in enumerate(names):
+            with np.load(io.BytesIO(z.read(name)),allow_pickle=False) as r:
+                if j==0:
+                    datum={k:r[k].copy() for k in ("u","true_waist","true_waist_u","true_waist_uu","controls")}
+                seq.append(tuple(r[k].copy() for k in ("t","p","displacement","e","T","N","shape")))
+    t,p,Z,e,T,N,sh=map(np.asarray,zip(*seq,strict=True))
+    return dict(**datum,t=t,p=p,displacement_from_true_waist=Z,X=datum["true_waist"][None]+Z,
+                e=e,T=T,N=N,shape=sh)
+
+
+def main():
+    from pathlib import Path
+    import argparse,hashlib,json,time,traceback
+
+    ap=argparse.ArgumentParser(description=__doc__)
+    for key in ("parent","config","out"):ap.add_argument("--"+key,type=Path,required=True)
+    opt=ap.parse_args();start=time.perf_counter_ns();out=opt.out;out.mkdir(exist_ok=True,parents=True)
+    cfg=json.loads(opt.config.read_bytes());p=cfg["parent"]
+    digest=lambda file:hashlib.sha256(file.read_bytes()).hexdigest()
+    doc=dict(status="entered",pde_stage_evaluations=0,source_sha256=digest(Path(__file__)),parent=p)
+    def save():
+        doc["science_ns"]=time.perf_counter_ns()-start
+        q=out/"summary.tmp";q.write_text(json.dumps(doc,allow_nan=False)+"\n");q.replace(out/"summary.json")
+    save()
+    try:
+        source=opt.parent/"summary.json";meta=p["files"][0];path=opt.parent/meta["name"]
+        if digest(source)!=p["summary_sha256"] or digest(path)!=meta["sha256"] or path.stat().st_size!=meta["bytes"]:
+            raise ValueError("The retained physical archive does not match the failed development")
+        prior=json.loads(source.read_bytes());level=prior["levels"][0]
+        if level["recoverable_prefix_state"]!=meta or len(prior["levels"])!=1:
+            raise ValueError("Unexpected producer prefix semantics")
+        doc.update(original_status=prior["status"],original_error=prior["error"],rejections=level["rejections"],
+             original_contained_elapsed_ns=prior["science_ns"],original_live_diagnostic=level["latest_completed_diagnostic"],
+             complete_ring_count=level["completed_rings"],original_steps=level["accepted_steps"],
+             original_discarded_stages=level["discarded_stage_evaluations"]);save()
+        archive=read_saved_prefix(path,level)
+        geom=read_negative_geometry(archive,level)
+        doc["geometry"]=geom
+        doc["last_retained_t"]=float(archive["t"][-1]);doc["attempted_full_t"]=float(archive["controls"][0])
+        doc["status"]="read all retained physical circles; the final outlet did not return";save()
+        for row in geom["each_recovered_ring"]:print("RETAINED_PHYSICAL_RING",json.dumps(row),flush=True)
+        print("FAILED_PANEL_ATTEMPTS",json.dumps(doc["rejections"]),flush=True)
+        print("TRUE_NEGATIVE_SECTION",json.dumps({k:v for k,v in geom.items() if k!="each_recovered_ring"}),flush=True)
+    except Exception as exc:
+        doc.update(status="partial read",error=repr(exc),traceback=traceback.format_exc());save();raise
+
+
+if __name__=="__main__":
+    main()
