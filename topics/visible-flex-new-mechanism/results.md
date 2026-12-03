@@ -236,7 +236,7 @@
 
 ### 扩张 Smyth 整盘及 ±.30P 平行面的同一径向中心
 
-[整盘统一支撑](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md)对抛物末口、`0≤V<1` 的完整 k=2 盘证明 `κ_max<2.294/P`，并以同一实体中心 `O=X(0)−N(0)/c` 得全盘 `N·(X−O)>.305P`。因此全部 `|d|≤.30P` 平行面都为局部径向图。若每条投影 rim 是一次 Jordan 圈，整盘嵌入；再以固定经度下 rim 纬度随 d 单调，可排跨 d 的法纤交。边界条件尚未实过，正末曲率盘亦须独立传递余量。
+[整盘统一支撑](results/R938-a-common-radial-center-through-three-tenths-of-the-rim-radius-on-the-whole-expanding-Smyth-cap.md)对所有已取得的非负末层 τ、`0≤V<1` 完整 k=2 盘证明 `κ_max<2.294/P`，并以同一实体中心 `O=X(0)−N(0)/c` 得全盘 `N·(X−O)>.305P`。因此全部 `|d|≤.30P` 平行面都为局部径向图。若每条投影 rim 是一次 Jordan 圈，整盘嵌入；再以固定经度下 rim 纬度随 d 单调，可排跨 d 的法纤交。正末曲率盘也保持相同支撑常数；另给 rim 球径在固定经度下随 d 严格增的独立跨 d 判据，边界条件尚未实过。
 
 
 ### 八个真实有符号位置步：共同度量下降、曲率上升
