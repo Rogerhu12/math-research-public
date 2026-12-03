@@ -205,3 +205,6 @@ R67-normal：保留原 W₂ Gauss–Manin 坐标和实际 norm，研究其与固
 
 
 R67-common800：在同一A和同一fine source上寻找能约束两指定有限χ第二读数的真实关系。保留 split ℓ 的quadratic Gauss vector，不能换为 spherical 值或任意同target非零投影。
+
+
+R65-double-boundary：后续只接受保留原 O 值与实际双中央角色的全局配对。不得把 ordered tensor 的 U⁴ 当作 CH0 矩形或 usual 局部杯积的非零值；该捷径已经逐项排除。

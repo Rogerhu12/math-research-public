@@ -406,3 +406,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:57 台北：R67补充：两原第二周期在同一导子800椭圆曲线上
 
 全文核验同一adjacent product、所有finite导子/epsilon、split双ramified Gauss test、外系数收缩和marked Tp；运行纯integer AFE脚本，以2^60为单位所得E685区间[14846317637212913868,15011050335617448156]、E1095区间[8086543224456333540,8245725102032318968]严格为正。 前条R67-normal native b041912fdb322b4ed7c4c26b9ea81eff1f315476，实际pull a8e5a7167ddd40dc4ae4345a1eca2a1e9b2e812c；每次pull核两public规则未变。
+
+
+## 2026-12-03 23:00 台北：R65补充：双 Robert 刚化边界与原中心角色
+
+完成全局双Robert相对Miller边界的符号、Galois角色和刚化核验，精确计算重定中心的Picard p代价，证明实际矩形与杯积消失，保留原首tame格指数作为尚未受控输入。 前条R67-common800 native 47adac30ba2eaa924a740072094e506bbb5ce2ba，实际pull a698d0d050abfbfaea24bcaf1e8d05c76ba8c76b；每次pull核两public规则未变。

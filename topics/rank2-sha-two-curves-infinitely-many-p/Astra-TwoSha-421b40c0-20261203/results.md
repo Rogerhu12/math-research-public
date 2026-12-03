@@ -384,3 +384,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R67补充：两原第二周期在同一导子800椭圆曲线上](results/R67-supplement-both-original-secondary-periods-on-the-curve-of-conductor-800.md)。已证明。两个原 numerator 的 toric test 映到同一 A:y²=x³−5x，reference 曲线消去同一相邻 L_(5d)(m−1)。split ℓ 的双 Gauss test、有限相位及真正 contracted map 已付；E685/E1095 的 L′(1)>0 以有理区间证书给出。保留两不同有限角色。
+
+
+- [R65补充：双 Robert 刚化边界与原中心角色](results/R65-supplement-rigidified-double-robert-boundary-and-original-central-character.md)。已证明。构造真实相对 Miller 商 V，严格给 V(X)/V(−X)=R_b(X)^n_a/R_a(X)^n_b 及 χ_D 投影 H/4；单中央权保留 O，双权消常数。重定中心付精确 Picard p 因子；ordered tensor 非零与实际 CH0 矩形/原 local Tate cup 为零逐项分开证明。

@@ -467,3 +467,8 @@ R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠�
 ### R67补充：两原第二周期在同一导子800椭圆曲线上
 
 相同辅助 elliptic target 不消除 χ137 与 χ219 的不同有限投影。两个指定第二读数同时为零尚未排除；共同 A 的一条任意非挠 Heegner 点不能代替这两个指定 torsion 投影的第二值。
+
+
+### R65补充：双 Robert 刚化边界与原中心角色
+
+交叉 U⁴ 在 ordered tensor 中的非 p 除性不能移到实际 CH0 或 usual Tate cup；后两者在文内分别证明为零。原单中央角色仍含 O 的读数，双中央投影消掉其常数；没有由全局相对边界得到两原指数之和上界。

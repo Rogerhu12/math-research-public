@@ -46,7 +46,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R62及全h | 同原反圆分Robert乘积D_h局部为p^h幂恰h≤2v_pKθ′，首次检测2v+1；首digit单位推出usual主部零。无穷检测未证 |
 | R63 | 真Gauss–Manin与Hasse水平列上的relative p曲率非零，两原行全Hasse残数rank2；不能替代原中心取值 |
 | R64及补充 | 原κ_(p+1)是原O的Cartier读数；实际相对Frobenius列B_Fr全局整、固定极界O(p)，Wronskian常数−H_p′(0)²。双Cartier固定极界、两cusp log及I*/p定标已付 |
-| R65 | 两原first-tame Robert单位在所有odd角色非零；joint bad使两指定j=1全局单位线各含p³、local更深。固定较小odd j均primitive，平均index≤(1/2+o1)·rank，尚不控原j=1 |
+| R65及补充 | 两原first-tame单位odd角色全非零，joint bad使指定j=1各含p³；平均index不足控制该角色。真实双Miller边界保留O及Picard p代价，ordered U⁴非零但真CH₀矩形/原cup为零 |
 
 R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允许亚纯的半径；R46复超越仍需真实算术代数化。R47的大素分母二次主项和统一复半径已付，但R53的原factorial小素分母阻止把Weil高度当O(m)。R45两棵marked树的三边界精确恢复I*，边界本身的非零仍待证。
 
@@ -58,7 +58,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：a698d0d050abfbfaea24bcaf1e8d05c76ba8c76b；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：47adac30ba2eaa924a740072094e506bbb5ce2ba；private pull：903a167b4dc6d41c6be769c499a706c77d7c4055（22:20）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于23:20。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。
