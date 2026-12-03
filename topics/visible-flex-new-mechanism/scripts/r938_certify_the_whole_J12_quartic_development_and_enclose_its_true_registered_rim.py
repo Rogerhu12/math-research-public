@@ -118,7 +118,12 @@ def enclose(args,cfg,out,doc,save):
             if 'error' in record:
                 fp.write(json.dumps(record,allow_nan=False)+'\n');fp.flush()
                 raise ArithmeticError(record['traceback'])
-            row=record['row'];maxres=maxres.max(arb(float(row['sup_E'])))
+            # Preserve the returned mass certificate before any dependent
+            # geometric operation, including exceptions in its arithmetic.
+            row=record['row'];doc['residual_cells']=i+1
+            working=out/'last-verified-quartic-mass-row.json'
+            tmp=working.with_suffix('.tmp');tmp.write_text(json.dumps(record,allow_nan=False)+'\n');tmp.replace(working)
+            maxres=maxres.max(arb(float(row['sup_E'])))
             if failure is None:
                 yn,detail=cert.advance(y,row,b-a)
                 if detail is not None:
@@ -131,7 +136,12 @@ def enclose(args,cfg,out,doc,save):
                     J0,J1=mass_range(d,cell)
                     bnd=rim.constants(row,y,p,v,pp,q,angle,position,J0,J1)
                     six=[v.upper() for v in uniform_six(bnd,p,v,pp,q)]
-                    if not all(z.is_finite() for z in [*bnd.values(),*six]):raise ArithmeticError('Nonfinite physical error')
+                    measured={**bnd,**dict(zip(('X','T','Xu','Xtt','Xtu','Xuu'),six,strict=True)),
+                              'metric_p':p,'metric_v':v,'metric_pp':pp,'metric_q':q}
+                    bad_names=[k for k,value in measured.items() if not value.is_finite()]
+                    if bad_names:
+                        doc['failed_geometric_cell']=dict(number=i,fields=bad_names,values={k:str(x) for k,x in measured.items()})
+                        raise ArithmeticError('Nonfinite physical quantities: '+','.join(bad_names))
                     maxsix=[s.max(t).upper() for s,t in zip(maxsix,six,strict=True)]
                     record.update(physical_upper={k:rim.enc(z) for k,z in bnd.items() if k not in ('c','J0')},
                                   density_lower=rim.low(bnd['c']),J_lower=rim.low(J0),
