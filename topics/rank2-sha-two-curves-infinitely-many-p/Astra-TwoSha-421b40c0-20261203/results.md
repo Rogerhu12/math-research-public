@@ -220,3 +220,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R46 — 固定Gaussian差分germ的复超越
 
 [完整证明](results/R46-complex-transcendence-of-the-fixed-gaussian-difference-germ.md)：每个固定Gaussian素同源α的Hα+c/B均在C(t)上超越。Baker–Wüstholz给全上半平面收敛与多项式尖点增长；若代数则比值下降有限指标模曲线。通过与真正尖点形式的Petersson配对构造兼容所有有限覆盖及GL₂(Q)的cuspidal投影，再用原weight1 theta在α范数处的精确球面矩阵系数和严格正谱密度排除有界coboundary。允许假设产生非congruence子群，不错误假设h本身在L²。这是全球目标的一个严格障碍定理；还没有从usual无限推出所需代数性。
+
+
+## R45 — 真ordinary CM权导数与原始校正边界
+
+[完整证明](results/R45-ordinary-cm-weight-derivative-and-corrected-outer-boundaries.md)：在alternate CM域分裂的真实ordinary Hida家族上构造Hodge gauge不变的权1局部导数截面。区分同一未标记树的两个实际determinant分量；Pilloni torsor和深cone上HT刚化给真实U_p递推，第一cone中心值零消去a′项。全Igusa cover的trace/norm严格下降为analytic+log t/(p−1)。它逐层抵消R38全部even Δ-log，而保留原odd I*项，给Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p；三连续边界的明确组合消去A_p并恢复I*。不把未知边界极限或固定有限维序列当作非零证明。

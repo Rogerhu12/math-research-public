@@ -196,3 +196,8 @@ R43 push非快进/竞态后立即pull --rebase到83d087370530db719cb56e0505557ad
 R43实际推送01da64810a294fe6b27cf24ca07d9da44b222f74，#14评论7377363884。R46根独立审核9a01797765e4748d95b2d4651b73fea9a53d829d全文；复核Cayley帧、Baker小除子多项式界、有限指标含非congruence的模性、cuspidal投影trace兼容、Gaussian矩阵Smith型、球面递推及严格正Poisson谱密度。Baker–Wüstholz作者原文§5对数线性形式界已核，未把h本身放入L²。此结论不代替未证的算术代数化前提。
 
 R46 push非快进/竞态后立即pull --rebase到0b16fcdd62185315f4bfec98a76cdf08dd53de92；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 20:02 台北：R45真Hida修正
+
+R46实际推75219b9db128329557c1cb1c9917c63d3ae1d68a。根全审最新版R45 3b6acb916bd5fa4ba8e74d83086cafe514c9f283，核两marked树、canonical往返、深度HT torsor的Pilloni Prop3.1/Th3.2/Prop4.3/6.2、全trace/norm的log系数、每cone Z_A(0)=0及全框标量。公开刊本原文已逐段核，不在首层非法评价family。根补三连续boundary的精确I*恢复式，未补未知非零断言。

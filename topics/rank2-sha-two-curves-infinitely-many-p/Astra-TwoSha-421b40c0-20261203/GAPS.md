@@ -268,3 +268,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R46：同一固定germ的超越端已付
 
 R46对所有常数c证明Hα+c/B超越，且保留实际固定Gaussian算子和原theta。若能从两曲线的usual无限反设证明其一满足有效全球代数化条件，即产生矛盾。目前R43只给部分素数的全纯半径增益，R44给全Hecke迹；真正系数算术大小仍未付。
+
+
+## R45：真正Hida导数已消除even校正，原p²模式仍待评价
+
+R45校正测试含原log B̃与真Hida权导数除F。其在外环的额外log t项有确切系数1/(p−1)，原odd极点项不变。Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*；这是同一原斜率的有限边界恢复式。所有Q_H的p进收敛及三维线性span均兼容I*=0和非零，需要原global relative boundary的真实评价，不能删去even poles或Coleman branch常数。
