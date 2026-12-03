@@ -152,7 +152,6 @@ class Ring:
         q=np.asarray(q,float)
         if q.ndim!=1 or np.any(q<0) or np.any(q>1):raise ValueError("Invalid registered chord labels")
         lo=np.zeros_like(q);hi=np.full_like(q,Q);u=Q*q
-        dense=np.ones_like(q)
         for _ in range(48):
             f=self.values(u,1)
             residual=((f[0,0]-self.A[0])@self.h)/self.length-q
