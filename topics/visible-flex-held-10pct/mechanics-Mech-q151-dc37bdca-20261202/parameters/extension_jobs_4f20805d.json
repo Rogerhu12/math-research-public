@@ -1,58 +1,16 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the actual signed L2 zero/valley anchors in the unchanged L3 space, assess other original thicknesses in the common L2 source space, and refine only the remaining K axes of the actual 60-degree fold and phase-qualified H010 state. Independently archive the original H080 compliant/free loop in the anchor job finally stage.",
+  "purpose": "Evaluate actual same-K upper/lower sides of the source-qualified K65 fold, reusing its saved complete tangent, and continue only 43 previously uncomputed fixed-amplitude tail points from their own signed L2 parents.",
   "source_parameters": [
-    "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
-    "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
-    "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
-    "parameters/fold_source_a60_actual_K33_to_K49_4f20805d.json",
-    "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
-    "parameters/contact_h080_compliant_free_returned_archive_4f20805d.json"
+    "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+    "parameters/fold_a90_actual_K65_upper_source_bracket_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_interior_a0_30_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_interior_a60_90_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive",
-      "script": "amplitude_actual_L2_zero_well_to_L3_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_L2_zero_well_to_L3_4f20805d.json",
-        "--plan-sha",
-        "5ec6868ead8e90e3fb45429e9641e38c876cf43e731a7ed63214dd7ed062f851",
-        "--max-steps",
-        "65",
-        "--minutes",
-        "280"
-      ]
-    },
-    {
-      "name": "H150-four-thicknesses-actual-zero-well-L2-source",
-      "script": "amplitude_multithickness_L2_anchors_4f20805d.py",
-      "args": [
-        "--plan",
-        "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
-        "--plan-sha",
-        "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--minutes",
-        "275",
-        "--max-steps",
-        "70"
-      ]
-    },
-    {
-      "name": "fold-source-a60-actual-48ring-K33-to-K49-G3-G5",
-      "script": "fold_native_angle_actual_successor_4f20805d.py",
+      "name": "fold-source-a90-K65-actual-lower-one-percent-side",
+      "script": "fold_K65_actual_side_brackets_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -61,16 +19,34 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_source_a60_actual_K33_to_K49_4f20805d.json",
+        "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
         "--request-sha",
-        "3f3f8c9b29da41fd84a16bbd1fdda89ef74314fc7302cd9097ce35f3a7556183",
+        "126a157b190977b01d1066fcf66c7cd46fbb9613ff5d4b7a20cc4c6a8e8521b2",
         "--minutes",
-        "270"
+        "275"
       ]
     },
     {
-      "name": "H010-phase5-actual-F1p875-K41-to-K49",
-      "script": "amplitude_actual_F1p875_K41_to_K49_4f20805d.py",
+      "name": "fold-source-a90-K65-actual-upper-one-percent-side",
+      "script": "fold_K65_actual_side_brackets_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_actual_K65_upper_source_bracket_4f20805d.json",
+        "--request-sha",
+        "88f471a29c0dd5804441d921d824318561aba9252fb9452a1132fb77a35c5fbe",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "H060-L2-fixed-from-interior-a0-30",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -79,33 +55,33 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H010_phase5_actual_F1p875_K41_to_K49_4f20805d.json",
+        "parameters/amplitude_H060_L2_actual_from_interior_a0_30_4f20805d.json",
         "--plan-sha",
-        "1b81f74c14d084425b8adbb094536442ec420728f2659be5cf59c7c8025ed27a",
-        "--minutes",
-        "275",
+        "407ba34b2759488666ba2605245e0b560ed0930cb905bf500e75199b44aad957",
         "--max-steps",
-        "65"
+        "70",
+        "--minutes",
+        "275"
       ]
     },
     {
-      "name": "D150-h060-actual-zero-well-L2-source",
-      "script": "amplitude_multithickness_L2_anchors_4f20805d.py",
+      "name": "H060-L2-fixed-from-interior-a60-90",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
       "args": [
-        "--plan",
-        "parameters/amplitude_D150_original48_L2_thickness_anchors_4f20805d.json",
-        "--plan-sha",
-        "216c415c0cb7a53bc66c9fe11eee403066a596f7eea8ae924a42de4aa4b8f9a5",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "275",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_from_interior_a60_90_4f20805d.json",
+        "--plan-sha",
+        "20efa268b63ae20689a2a1637ca51d3ea88084416afe5f067af9468e02be2f58",
         "--max-steps",
-        "70"
+        "70",
+        "--minutes",
+        "275"
       ]
     }
   ]

@@ -1,0 +1,166 @@
+{
+  "schema": "q151-real-H060-K17-to-L2-source-segments-v1",
+  "original_native": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "native_manifest_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "native_path_summary": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
+  "native_path_summary_sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f",
+  "source90_receipt": "results/free_shell_H060_K17_a90_source_profile_receipt_4f20805d.json",
+  "source90_receipt_sha256": "94aafb83bfd4033cb0fae3eeb73cc865f65c2c30bb2f4b72dd4225dce040cf3c",
+  "L2_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "L2_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "L2_reception": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "L2_reception_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "L2_producer": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "additional_signed_parents": [
+    {
+      "name": "actual_fixed_a0_down_i12",
+      "producer": "47106720222/1/H060-L2-interiors-phase-source-bank-restored/15726146314/e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+      "receipt_sha256": "af2d53a575d196adfa006176e0461c0092ad82907c360520da16df7a605cb2ad",
+      "node_document": "points/fixed_a0_down_i12/source_result.json",
+      "document_sha256": "32e38968a254c394c9d1ae3892a9a91032dba2896ec01c223af91c5ce1b18c4c",
+      "field_member": "points/fixed_a0_down_i12/states/a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23.npz",
+      "npz_sha256": "26c298dcb984b999b20c0acd4cbfc4ac1848969140e89de4b1721c95d1d4942a",
+      "x_sha256": "a9e7b84b5592555cbf517ae65b183b862ff3b8a7c5ee45b7c7f6f30db7ec0c23"
+    },
+    {
+      "name": "actual_fixed_a30_down_i13",
+      "producer": "47106720222/1/H060-L2-interiors-phase-source-bank-restored/15726146314/e66081866fbe5b6d74ad514d3b63b136155a3f5bbd3d9c901ac8280b3558fc2e",
+      "receipt_sha256": "af2d53a575d196adfa006176e0461c0092ad82907c360520da16df7a605cb2ad",
+      "node_document": "points/fixed_a30_down_i13/source_result.json",
+      "document_sha256": "1ad7851106c059f181c92b0308243d2dbf1d80b0826d024c50e4b1b8259a4d13",
+      "field_member": "points/fixed_a30_down_i13/states/9e074f6b00e8c80c76b8cf6b5395c751c075ef9888c28577311d46f9aefa9d5c.npz",
+      "npz_sha256": "39e7edf4bbe3bb5ead73f41d414c346c0be0ce6c6381701304cad60123da07f5",
+      "x_sha256": "9e074f6b00e8c80c76b8cf6b5395c751c075ef9888c28577311d46f9aefa9d5c"
+    }
+  ],
+  "regional_or_whole_space_convergence_assumed": false,
+  "scope": "Continue only the signed independently initialized interior segment at each specified fixed angle through index 23 (one step before the shared zero amplitude). Adjacent high-amplitude segments from index 1 and the common fixed-zero branch still require physical field and continuous-route checks. No other angle, direction, section minimum, or displacement-space convergence is inferred.",
+  "routes": [
+    {
+      "name": "fixed-a0-13-to-23",
+      "kind": "amplitude",
+      "initial": "actual_fixed_a0_down_i12",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a0_down_i13",
+          "degree": 0,
+          "index": 13
+        },
+        {
+          "label": "fixed_a0_down_i14",
+          "degree": 0,
+          "index": 14
+        },
+        {
+          "label": "fixed_a0_down_i15",
+          "degree": 0,
+          "index": 15
+        },
+        {
+          "label": "fixed_a0_down_i16",
+          "degree": 0,
+          "index": 16
+        },
+        {
+          "label": "fixed_a0_down_i17",
+          "degree": 0,
+          "index": 17
+        },
+        {
+          "label": "fixed_a0_down_i18",
+          "degree": 0,
+          "index": 18
+        },
+        {
+          "label": "fixed_a0_down_i19",
+          "degree": 0,
+          "index": 19
+        },
+        {
+          "label": "fixed_a0_down_i20",
+          "degree": 0,
+          "index": 20
+        },
+        {
+          "label": "fixed_a0_down_i21",
+          "degree": 0,
+          "index": 21
+        },
+        {
+          "label": "fixed_a0_down_i22",
+          "degree": 0,
+          "index": 22
+        },
+        {
+          "label": "fixed_a0_down_i23",
+          "degree": 0,
+          "index": 23
+        }
+      ]
+    },
+    {
+      "name": "fixed-a30-14-to-23",
+      "kind": "amplitude",
+      "initial": "actual_fixed_a30_down_i13",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a30_down_i14",
+          "degree": 30,
+          "index": 14
+        },
+        {
+          "label": "fixed_a30_down_i15",
+          "degree": 30,
+          "index": 15
+        },
+        {
+          "label": "fixed_a30_down_i16",
+          "degree": 30,
+          "index": 16
+        },
+        {
+          "label": "fixed_a30_down_i17",
+          "degree": 30,
+          "index": 17
+        },
+        {
+          "label": "fixed_a30_down_i18",
+          "degree": 30,
+          "index": 18
+        },
+        {
+          "label": "fixed_a30_down_i19",
+          "degree": 30,
+          "index": 19
+        },
+        {
+          "label": "fixed_a30_down_i20",
+          "degree": 30,
+          "index": 20
+        },
+        {
+          "label": "fixed_a30_down_i21",
+          "degree": 30,
+          "index": 21
+        },
+        {
+          "label": "fixed_a30_down_i22",
+          "degree": 30,
+          "index": 22
+        },
+        {
+          "label": "fixed_a30_down_i23",
+          "degree": 30,
+          "index": 23
+        }
+      ]
+    }
+  ]
+}

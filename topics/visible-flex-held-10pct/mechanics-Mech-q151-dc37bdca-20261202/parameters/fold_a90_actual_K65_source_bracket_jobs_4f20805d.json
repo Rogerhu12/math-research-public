@@ -1,0 +1,38 @@
+[
+  {
+    "name": "fold-source-a90-K65-actual-lower-one-percent-side",
+    "script": "fold_K65_actual_side_brackets_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--request",
+      "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+      "--request-sha",
+      "126a157b190977b01d1066fcf66c7cd46fbb9613ff5d4b7a20cc4c6a8e8521b2",
+      "--minutes",
+      "275"
+    ]
+  },
+  {
+    "name": "fold-source-a90-K65-actual-upper-one-percent-side",
+    "script": "fold_K65_actual_side_brackets_4f20805d.py",
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--request",
+      "parameters/fold_a90_actual_K65_upper_source_bracket_4f20805d.json",
+      "--request-sha",
+      "88f471a29c0dd5804441d921d824318561aba9252fb9452a1132fb77a35c5fbe",
+      "--minutes",
+      "275"
+    ]
+  }
+]

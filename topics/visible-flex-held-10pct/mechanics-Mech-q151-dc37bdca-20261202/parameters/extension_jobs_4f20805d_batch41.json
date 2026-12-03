@@ -1,0 +1,88 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Evaluate actual same-K upper/lower sides of the source-qualified K65 fold, reusing its saved complete tangent, and continue only 43 previously uncomputed fixed-amplitude tail points from their own signed L2 parents.",
+  "source_parameters": [
+    "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+    "parameters/fold_a90_actual_K65_upper_source_bracket_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_interior_a0_30_4f20805d.json",
+    "parameters/amplitude_H060_L2_actual_from_interior_a60_90_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a90-K65-actual-lower-one-percent-side",
+      "script": "fold_K65_actual_side_brackets_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_actual_K65_lower_source_bracket_4f20805d.json",
+        "--request-sha",
+        "126a157b190977b01d1066fcf66c7cd46fbb9613ff5d4b7a20cc4c6a8e8521b2",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K65-actual-upper-one-percent-side",
+      "script": "fold_K65_actual_side_brackets_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_a90_actual_K65_upper_source_bracket_4f20805d.json",
+        "--request-sha",
+        "88f471a29c0dd5804441d921d824318561aba9252fb9452a1132fb77a35c5fbe",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "H060-L2-fixed-from-interior-a0-30",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_from_interior_a0_30_4f20805d.json",
+        "--plan-sha",
+        "407ba34b2759488666ba2605245e0b560ed0930cb905bf500e75199b44aad957",
+        "--max-steps",
+        "70",
+        "--minutes",
+        "275"
+      ]
+    },
+    {
+      "name": "H060-L2-fixed-from-interior-a60-90",
+      "script": "amplitude_H060_signed_L2_path_segments_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_L2_actual_from_interior_a60_90_4f20805d.json",
+        "--plan-sha",
+        "20efa268b63ae20689a2a1637ca51d3ea88084416afe5f067af9468e02be2f58",
+        "--max-steps",
+        "70",
+        "--minutes",
+        "275"
+      ]
+    }
+  ]
+}
