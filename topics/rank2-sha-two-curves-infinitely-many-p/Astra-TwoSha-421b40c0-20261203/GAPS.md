@@ -382,3 +382,8 @@ R56整刚化补充证明固定共同正密度上两原theta测度所有非零残
 ### R61：even cone椭圆log非零的准确范围
 
 R61已证明原每个even cone的加权椭圆log非零以及跨层独立；权是R37的原残数，并非任造系数。其最高角色来自随深度增长的原CM商点。原first-odd中央均值I*仍是另一个相对读数；even-pole非零没有给出原outer-boundary的值或它与其余项的非抵消。
+
+
+### R61补充：全sphere非零仍须中央比较
+
+全sphere的全部tame角已付，不再只知每cone。证明给每个固定p的充分深阈值，未给随p统一深度。真实augmentation-zero V=Fγ−F仍有全部深even-shell非零与独立，而其I*_V=0；要回传原F必须检测R58的规范a商，不能以任一非零shell替代。

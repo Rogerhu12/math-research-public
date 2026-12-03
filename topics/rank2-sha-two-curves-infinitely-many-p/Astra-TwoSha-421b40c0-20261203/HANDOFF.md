@@ -36,7 +36,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R46/R55 | 原Hα+c/B复超越；另真实非零oldvector和原正theta两同源差分的中央读数全零，后者仍有全深单位柱与有限log非零；须保原向量 |
 | R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
-| R61 | 原每even cone的真实椭圆log加权和皆非零且跨层独立：CM稳定高度给最高p角色注入，完整Fuchs–Pham端已付；与原I*仍不同 |
+| R61及补充 | 原even cone椭圆log全部非零；whole sphere最高(p+1)φ(pⁿ⁻¹)角色在充分深处注入，Pila+四固定Gaussian图逐tame角色排零，完整壳跨层独立；仍不评价I* |
 | R59 | 两one-sided Gaussian值有有理严格证书；原F乘固定Eis有两原E的非零固定投影，原ω的Cauchy权及两个relative余项明确，仍未付其和 |
 | R60 | 原theta推广全部ordinary p；对置位真Gauss估价−1+j/(p−1)，原bad只控制j=1及对置−1。正密度E非零、全arch均值≤p^(1/2+o1)、非p分母O(1)，原central占比仍不足 |
 | R57 | 原theta在2处K(4)不含两目标型；K(8)的三nilpotent角色各重2，显式unit局部系统保原两步读数，同一signed divisor有两原非零椭圆log，微分比较仍待证 |
@@ -60,7 +60,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 
 - 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
 - 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
-- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：01beb0f0a2c704a1afc1240bea653d488ee1eafa；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
+- 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：48779bd5d6fb9aec74ba153d8044dc394103d1ef；private pull：7259763fc879579ea30bca6cdc9a595ec2b386e2（20:52）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于21:52。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
 - 20:11–20:49中断期间按根8/17用API逐篇发表，20:49恢复后已由远端取回全部R48–R56进度；API不冒充pull。native副本/tmp/rank2-two-421b40c0-{public,private}。

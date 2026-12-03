@@ -333,3 +333,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R61：每个真实偶壳cone的原椭圆对数配对非零](results/R61-original-elliptic-logarithm-pairing-on-every-even-cone.md)。已证明。固定原marked CM点、R37原残数与R59两个固定原椭圆商；精确稳定Faltings高度差为(n/2−l_n)log p，统一比较点的规范高度，兄弟迹迫最高p角色注入。原残数在该角色上非零，Fuchs–Pham给所有大惰p、全部even深度及cone非零，固定cone跨深度Qbar独立。它是原primitive的even-pole贡献，尚不评价I*。
+
+
+- [R61补充：完整even sphere的最高角色注入与原椭圆log非零](results/R61-supplement-complete-even-shell-elliptic-logarithm-pairing.md)。已证明。对每个固定大惰p，在所有充分深偶数层，完整(p+1)φ(p^(n−1))维最高角色注入原CM商点群。以四Gaussian角的真实辅助m图独立、CM局部格排固定度同源、统一torsion和Pila André–Oort证明；阈值不均匀于p。原全壳加权log皆非零、跨层独立。末段明确同一Π内a(V)=0也可有这些非零全壳项，故不替代原I*。
