@@ -38,7 +38,9 @@ def maxnorm(a):
 def angular(values, count=1):
     n = len(values)
     k = np.fft.fftfreq(n)*n
-    if n % 2 == 0:
+    # The real even-grid Nyquist cosine has zero odd derivatives at these
+    # nodes. Its even derivatives retain the full frequency multiplier.
+    if n % 2 == 0 and count % 2 == 1:
         k[n//2] = 0.
     factors = ((1j*k)**count).reshape((n,)+(1,)*(values.ndim-1))
     return np.fft.ifft(np.fft.fft(values, axis=0)*factors, axis=0).real
