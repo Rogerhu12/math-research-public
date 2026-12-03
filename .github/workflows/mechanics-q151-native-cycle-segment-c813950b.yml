@@ -113,13 +113,26 @@ jobs:
           values=dict(CYCLE_CASE=request["case_id"],CYCLE_LEVEL=request["level"],
               CYCLE_STEP=str(request["step_deg"]),CYCLE_OPTIONS=json.dumps(request.get("options",{}),separators=(",",":")),
               RESUME_ID=resume,SOURCE_REF=source,Q151_LAUNCH_PARAMETER_PATH=str(request_path))
+          has_archive_pin=any(k in request for k in ("parent_artifact_id","parent_artifact_sha256","parent_artifact_verification"))
+          if has_archive_pin:
+              assert resume and type(request.get("parent_artifact_id")) is int
+              assert re.fullmatch("[0-9a-f]{64}",request.get("parent_artifact_sha256",""))
+              values["Q151_PINNED_PARENT"]="1"
           with open(os.environ["GITHUB_ENV"],"a") as stream:
               for key,value in values.items():
                   assert "\n" not in value and "\r" not in value
                   stream.write(key+"="+value+"\n")
           PYCODE
+      - name: Verify pinned original parent ZIP before continuing
+        if: env.Q151_PINNED_PARENT == '1'
+        env:
+          Q151_ARTIFACT_TOKEN: ${{ github.token }}
+        run: |
+          work="$RUNNER_TEMP/q151-segment"
+          python "$TASK/scripts/amplitude_cycle_parent_artifact_c813950b.py" --project "$TASK" \
+            --request "$Q151_LAUNCH_PARAMETER_PATH" --bundle "$work/bundle" --receipt "$work/verified_parent_archive.json"
       - uses: actions/download-artifact@v4
-        if: env.RESUME_ID != ''
+        if: env.RESUME_ID != '' && env.Q151_PINNED_PARENT != '1'
         with:
           github-token: ${{ github.token }}
           run-id: ${{ env.RESUME_ID }}
@@ -134,6 +147,9 @@ jobs:
           cp "$TASK/scripts/amplitude_cycle_segment_c813950b.py" "$work/segment.py"
           cp "$TASK/scripts/amplitude_exact_axes_bridge_c813950b.py" "$TASK/scripts/amplitude_restore_cap_axes_c813950b.py" "$work/"
           python "$work/segment.py" prepare --root "$work/bundle"
+          if [ -f "$work/verified_parent_archive.json" ]; then
+            cp "$work/verified_parent_archive.json" "$work/bundle/out/verified_parent_archive_${RESUME_ID}.json"
+          fi
           python - <<'PYCODE'
           import hashlib,json,os,re
           from pathlib import Path
