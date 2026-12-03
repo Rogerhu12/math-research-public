@@ -1,5 +1,12 @@
 # 结果索引
 
+## 2026-12-03 23:42 UTC：严格参考排除、完整小极证与两个新输入
+
+- [原2f338参考的有理曲率障碍及全小极证](notes/2026-12-03-47226567500-a-rational-curvature-obstruction-to-the-frozen-metric-and-a-complete-small-pole-certificate.md)：0LP，119.17<K<119.18与厚度要求|K|<13矛盾；修正后整小极Gram≤1.14308e−7，均不代替全桥。
+- [完整|K|<6新参考](results/a-complete-rotational-reference-with-curvature-below-six-for-the-actual-wide-shoulder-and-smyth-disk.md)；是否配得上真实端姿的共同长度另算。新[全空间实算](https://github.com/Rogerhu12/math-research-public/actions/runs/47229388240/job/144692141715)正先择一次可用完整参考，再修旧左峰及双侧法球。
+- [.55两独立镜曲线同长](results/R938-the-returned-wide-rim-admits-two-curvature-bounded-mirror-meridians-of-the-same-explicit-length.md)与[原五次参考的短镜严格排除](results/R938-a-single-early-curvature-switch-in-the-fixed-quintic-clock-excludes-the-returned-short-mirror-arc.md)须合读：前者不保证两镜同K，后者明确依端窗与保镜前提，原全桥未运行。
+- [两个卷平极盘的完整几何及改高输入](results/R938-two-rolled-flat-polar-disks-carry-the-registered-macro-motion-on-an-explicit-complete-thick-sphere.md)：旧配准被跨盘距离排除；新.46/1.035输入有D<3.102、reach≥.312、幅>.938和所有供体近对必要门，仍未给整面共g。
+
 ## 2026-12-03 23:13 UTC：32k肩、真实宽盘、两条已接受续算与双材料坐标
 
 - **同输入数值精化：** [32768角新负肩](notes/2026-12-03-47219506625-the-next-fixed-shoulder-refinement-at-32768-angles.md)，末全角Gram1.30264e−9、κ3.39110，跨层Xuu差.001916/移位.01717；仍无连续C²余项证。
