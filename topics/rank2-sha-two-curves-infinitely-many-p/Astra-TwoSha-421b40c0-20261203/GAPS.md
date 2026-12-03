@@ -45,3 +45,7 @@ Burungale–Disegni 固定 $p$ 后变化反圆分角色；Tanaka 2611.39345 Thm 
 Burungale–Castella–Grossi–Skinner 的 Theorem A 在其普通素、Heegner 及主猜想假设下给某个平方自由乘积 $n$ 的系统类非零。其 Corollary A 精确写出第一个非零指标所需的辅助素因子数为 $\max(r^+,r^-)-1$，其中 $r^\pm$ 是完整 Selmer 群两种共轭特征的余秩。指定的一次导数要求 $n$ 只含一个素因子；若某一余秩是 4，全系统仍可非零且先出现于至少三个。Theorem B 的整除指数另要求满射假设。因而一般 Kolyvagin 系统非零不能替代上面指定整属类的素支持结论。[作者论文，第 2–3 页 Theorem A、Corollary A、Theorem B](https://web.math.ucsb.edu/~castella/Kolyvagin.pdf)
 
 本清单以各会话已发表的完整证明为据。#14 负责整属类素支持及固定权横向输入，#16 负责共同全素系数与其横向上界，#17 已完成 E219 的两种原权接口。当前没有已发表结果把任意有限 $S$ 外的选择变为已知非消失。一个无限集还没有构造出来。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16 权重对账](https://github.com/Rogerhu12/math-research-public/issues/16#issuecomment-7369671202) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
+
+## R5的准确范围
+
+原有界CM包有真polylog饱和指数上界，含缓增样本；原全p圈仍可能在每个p−2子包均饱和时有指数p。零范数的未除Fourier和本来被π整除，除π后的首位才是原加权导数。一般特征零非挠或prime-to-p阶角色的mod p非消失未付此首位。

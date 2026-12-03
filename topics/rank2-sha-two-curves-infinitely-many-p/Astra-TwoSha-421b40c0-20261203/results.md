@@ -11,3 +11,5 @@
 - [R3：原整属类在辅助q处的整个局部商为零](results/R3-original-genus-class-is-locally-zero-at-q.md)。已证明。原父属点整地为零；局部范数零商等于约化群，原类在其中为零；所有形式深度与原反射均可解。未证明全局原类为零。
 
 - [R4：有界高度、角支撑与首级整类的精确分界](results/R4-height-and-angular-inputs-do-not-detect-the-first-integral-class.md)。已证明。实际邻近点保留原谱、反射和高度量级却有全生成元整见证；另给绝对有界高度的整格模型及统一乘子节省界。它不决定原指定属类。
+
+- [R5：实际有界CM属包的整饱和指数上界](results/R5-bounded-original-cm-packets-are-p-saturated.md)。已证明。秩r、点高≤H的样本指数≤v_r^(-1)(2√(H/c))^r，固定包为polylog q；另给全部p−2子样本都p饱和而全圈指数p的精确模型。原alpha_q非零仍未证明。
