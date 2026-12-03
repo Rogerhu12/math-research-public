@@ -269,6 +269,7 @@ def fine_read(a,rules,model,cases,xs,sig):
     state_sig=nested.signature(dict(source=sig,fields=[radial.digest(x) for x in xs]))
     totals=np.zeros((len(xs),2))
     peaks=np.zeros((len(xs),3))
+    where=np.zeros((len(xs),3,4))
     area=np.full(len(xs),np.inf)
     gradients=np.zeros((len(xs),model.size))
     done=0
@@ -276,7 +277,7 @@ def fine_read(a,rules,model,cases,xs,sig):
         with np.load(fp,allow_pickle=False) as z:
             require(str(z['contract'])==state_sig,'Different G5 fields')
             done=int(z['completed'])
-            for k,v in (('totals',totals),('peaks',peaks),('area',area),('gradients',gradients)):
+            for k,v in (('totals',totals),('peaks',peaks),('where',where),('area',area),('gradients',gradients)):
                 require(z[k].shape==v.shape and np.isfinite(z[k]).all(),'Corrupt G5 accumulator')
                 v[:]=z[k]
     require(0<=done<=556,'Invalid G5 checkpoint coverage')
@@ -297,14 +298,21 @@ def fine_read(a,rules,model,cases,xs,sig):
                 aa,b,c=v
                 mid=.5*(ref.ai[0]*aa+2*ref.ai[1]*b+ref.ai[2]*c)
                 rad=np.sqrt(np.maximum(0.,mid**2-ref.detai*(aa*c-b*b)))
-                peaks[i,im]=max(peaks[i,im],float(np.max(abs(mid)+rad)))
+                field=abs(mid)+rad
+                row,col=np.unravel_index(np.argmax(field),field.shape)
+                if field[row,col]>peaks[i,im]:
+                    peaks[i,im]=field[row,col]
+                    where[i,im]=[int(block.grid.dq[0]<0),block.grid.side[row],block.grid.q[row],block.grid.u[col]]
         done+=1
         if done%24==0 or done==556:
-            checkpoint(fp,contract=state_sig,completed=done,totals=totals,peaks=peaks,area=area,gradients=gradients)
+            checkpoint(fp,contract=state_sig,completed=done,totals=totals,peaks=peaks,where=where,area=area,gradients=gradients)
             radial.save(a.out/'fine_bank.json',dict(completed=done,total=556,sha256=radial.sha(fp),contract=state_sig))
     require(done==556,'Incomplete G5 coverage')
-    return [(dict(membrane_J=t[0],bending_J=t[1],total_J=t.sum(),min_area_ratio=j,**dict(zip(metrics.METRICS[3:],v))),g)
-            for t,v,j,g in zip(totals,peaks,area,gradients)]
+    def locations(w):
+        return {k:dict(chart='shoulder' if r[0] else 'cap',side=int(r[1]),source_q=float(r[2]),
+                       azimuth_deg=float(np.rad2deg(r[3]))) for k,r in zip(metrics.METRICS[3:],w)}
+    return [(dict(membrane_J=t[0],bending_J=t[1],total_J=t.sum(),min_area_ratio=j,G5_sampled_peak_locations=locations(w),
+                  **dict(zip(metrics.METRICS[3:],v))),g) for t,v,w,j,g in zip(totals,peaks,where,area,gradients)]
 
 
 def compares(lo,hi,row):
