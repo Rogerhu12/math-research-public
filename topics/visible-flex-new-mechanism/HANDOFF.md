@@ -15,7 +15,7 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 同闭连通M，全时间C²连续嵌入；D=diamF0，扣全O3/平移δmat≥.3D、δE>0；全时reach≥.1D；同固定g全空间×时间Gram≤1e−6且固定g/参数/时间真实精化到machine/solver容差；若干闭网格<5MB，明确严格存在差距。现无完整对象全部通过，三个总缺口未取消。
 主候选真腰R=.31、宽.15、半弦差>.9323；同完整体若D≤3.1、reach≥.1D则有宏余量。已有[一盘搬运标记](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)能把真实全同g宏/厚严格余量转δE>0，不能产生缺失的全同g体。
-[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；首次三网全Green已启动。原ring仍需改变，全同g未得。
+[新J12完整几何](results/a-finite-turning-angle-waist-for-a-thick-whole-sphere-with-a-rotational-polar-marker.md)已证rho=.36+.64 J12(2theta−pi)最高44，初C=rho/Y=0/J=1无角尾；完整双帽reach≥.34,D<3,材弦差>.93。root实际源95f771选a0=.05/c0=.1/eps=.001的真roundpole凸核（非flat版）；[首次全Green47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)已返：Ω3.27184/3.22175/3.21598，非小缺陷；严格新外球界容许core高.9且D<3.075，下一改完整高帽及ring，全同g未得。
 
 ## 当前真实整帽：cut68后释放六区间
 
@@ -31,8 +31,8 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 [真全腰精确至.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)有全周期r,s严格上下界和梯度续接，真上下肩+腰嵌入。全.3265精确尚未证。
 [转角mass比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)用U/V/logmass，速度±q/a−B primitive(rs)，不把尖梯度塞反应指数。[旧F实际47065501016](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)两级比较至.317319/.318469；cut68 fine U=.00246416,V=.14284668,d=7.37706e−5；末w_u/E∞大，非真爆炸，不重两读。
 [正则双场及真实Euclidean开发](results/R938-two-regularized-mass-fields-for-the-whole-registered-waist-and-their-strong-residual.md)：C=1/L,Y=p²m/L,J=meanC，C_t+hC_x+JY_x/p²=ZC，Y_t+hY_x+Jpp″C_x=ZY。全部EC/EY给SE3旋/平移缺陷，无残差角导；正交传播后回真u，Gram≤2δ+δ²；真实初腰保持。q=0的Jordan仍需另证。
-[47070013748两级实际](notes/R938-two-new-regular-mass-fields-reach-the-last-material-time-with-a-comparison-through-point-3219.md)：768/1536均生成全74段，fine初V .000716657、cut68 V=.0826066、比较至.321918才不足，末Cmin .3102/E∞ .05286。未定向，非true到底证。summary78230/969de24a，art15701131936/30183984/a5b6d788；fine五次场22958662/66bacd02。3072新一层已触发（991e250/3d192/cfgbf402），旧1536仅读取；49152/象限真初腰Arb四阶包络，保全3K残差。初有向不冒充全时有向。
-[原F体坐标正常管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)用反对称ODE残差给全六jet，需至Fuuu/Ftuu，不需旧w_u/Gram重跑。源55a82d/cfg96bff/wf5117已启动1024全角格×全151时间盒定向四门，r=.30；首不确定照实保留，不重旧Gram。
+[47070013748两级实际](notes/R938-two-new-regular-mass-fields-reach-the-last-material-time-with-a-comparison-through-point-3219.md)：768/1536均生成全74段，fine初V .000716657、cut68 V=.0826066、比较至.321918才不足，末Cmin .3102/E∞ .05286。未定向，非true到底证。summary78230/969de24a，art15701131936/30183984/a5b6d788；fine五次场22958662/66bacd02。3072新一层已触发（991e250/3d192/cfgbf402），旧1536仅读取；49152/象限真初腰Arb四阶包络，保全3K残差。47073733555实际全74段采样比较PASS，严格初U≤4.414e−7/V≤3.162e−5重播末V=.021368<Cmin.3104；尚缺全时有向。
+[原F体坐标正常管证](results/R938-a-moving-frame-certificate-for-the-entire-signed-normal-strip-of-the-fixed-wide-waist.md)用反对称ODE残差给全六jet，需至Fuuu/Ftuu，不需旧w_u/Gram重跑。源55a82d/cfg96bff/wf5117已启动1024全角格×全151时间盒定向四门，r=.30；47073687234全连续至60；68全BCD正，仅A26格未决。新证明内域只需BD、AC仅rim，拟补68端A。
 
 ## 全局工具与其他对象
 
