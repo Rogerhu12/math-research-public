@@ -143,7 +143,13 @@ def checkpoint_array(folder, file, end, shape, kind='cumulative'):
     if path.stat().st_size!=file['bytes']:
         raise ValueError('Checkpoint numeric size differs')
     verify_file(path,file['sha256'])
-    with np.load(path,allow_pickle=False) as bank:
+    return checked_arrays(path,file,shape)
+
+
+def checked_arrays(source,file,shape):
+    with np.load(source,allow_pickle=False) as bank:
+        if len(bank.files)!=len(shape) or any(bank[k].dtype.kind!='f' or bank[k].dtype.itemsize!=8 for k in bank.files):
+            raise ValueError('Unexpected native array member type or count')
         values=unpack({k:bank[k] for k in bank.files},shape)
     hashes={k:sha(np.ascontiguousarray(v,dtype='<f8').tobytes()) for k,v in values.items()}
     if hashes!=file['raw_float64_sha256']:
@@ -151,7 +157,7 @@ def checkpoint_array(folder, file, end, shape, kind='cumulative'):
     return values
 
 
-def restore_level(archive,folder,level,identity):
+def restore_level(archive,folder,level,identity,shape):
     """Import only a matching numerical level; ZIP member names never become destination paths."""
     with zipfile.ZipFile(archive) as z:
         roots=[PurePosixPath(k).parent for k in z.namelist()
@@ -177,26 +183,44 @@ def restore_level(archive,folder,level,identity):
             entries[name]=item
         # Bind each imported array to its small signed receipt before exposing any new prefix.
         signed_arrays=set()
+        redundant=set()
+        covered={}
+        for name in sorted(k for k in entries if k.startswith('prefix-')):
+            payload,_=verified(z.read(entries[name]),name)
+            first,last=payload['first_block'],payload['last_block']
+            chain=payload['block_receipt_sha256']
+            if payload['identity']!=identity or len(chain)!=last-first+1:
+                raise ValueError('Invalid archived group links')
+            for number,h in enumerate(chain,first):
+                if number in covered:
+                    raise ValueError('Overlapping archived numerical groups')
+                covered[number]=h
         for name,item in entries.items():
             if not name.endswith('.json'):
                 continue
-            payload,_=verified(z.read(item),name)
+            payload,leaf=verified(z.read(item),name)
             if payload['identity']!=identity:
                 raise ValueError(f'Archived {level}/{name} belongs to another identity')
             if name=='complete.json':
                 continue
             number=int(name.split('-')[1].split('.')[0])
             is_prefix=name.startswith('prefix-')
+            if not is_prefix and number in covered:
+                if covered[number]!=leaf:
+                    raise ValueError('Stale block contradicts the sealed group')
+                redundant.add(name)
+                continue
             tag='cumulative' if is_prefix else 'delta'
             field=payload[tag+'_npz']
             expected=f'{tag}-{number:06}.npz'
             if (field['name']!=expected or expected not in entries or
                     entries[expected].file_size!=field['bytes'] or sha(z.read(entries[expected]))!=field['sha256']):
                 raise ValueError(f'Missing or altered signed numeric member {expected}')
+            checked_arrays(io.BytesIO(z.read(entries[expected])),field,shape)
             signed_arrays.add(expected)
         priority={'cumulative':0,'delta':0,'block':1,'prefix':2,'complete.json':3}
         for name in sorted(entries,key=lambda k:(priority[k.split('-')[0]],k)):
-            if name.endswith('.npz') and name not in signed_arrays:
+            if name in redundant or (name.endswith('.npz') and name not in signed_arrays):
                 # A hard stop may occur between the numeric write and its JSON commit marker.
                 continue
             immutable(folder/name,z.read(entries[name]))
@@ -402,15 +426,20 @@ def integrate(args,plan,levels,old):
     with tempfile.TemporaryDirectory(prefix='q151-f90-fields-') as tmp:
         temp=Path(tmp)
         archive=resume_zip(args,temp)
+        found=set()
         if archive:
             with zipfile.ZipFile(archive) as z:
                 found={PurePosixPath(k).parts[-2] for k in z.namelist()
                        if len(PurePosixPath(k).parts)>=2 and PurePosixPath(k).name=='identity.json'}
-            if not found.intersection(levels):
-                raise ValueError('The resume archive contains none of the requested levels')
+            found.intersection_update(plan['levels'])
+            if not found:
+                raise ValueError('The previous artifact contains no recognized source-span level')
         shell,geom,xs,detail=source_fields(args,temp)
         began=time.monotonic()
-        for label in levels:
+        # Import another verified rule from the earlier job for angular/radial comparisons.
+        # A carried partial rule is never integrated unless explicitly requested.
+        order_labels=[k for k in plan['levels'] if k in found and k not in levels]+levels
+        for label in order_labels:
             folder=args.work/label
             folder.mkdir(parents=True,exist_ok=True)
             with writer(folder):
@@ -420,7 +449,12 @@ def integrate(args,plan,levels,old):
                 identity=source_identity(args,plan,detail,xs,geom,rule,desc,ts,label)
                 h=publish(folder/'identity.json',identity)
                 if archive and label in found:
-                    restore_level(archive,folder,label,h)
+                    restore_level(archive,folder,label,h,empty(25,len(ts)))
+                if label not in levels:
+                    sealed(folder,h,len(desc),identity['seal_each'],empty(25,len(ts)))
+                    if (folder/'complete.json').exists():
+                        complete(folder,plan['t_intervals'])
+                    continue
                 minutes_left=args.minutes-(time.monotonic()-began)/60 if args.minutes else 0
                 if args.minutes and minutes_left<=0:
                     return
@@ -435,8 +469,9 @@ def integrate(args,plan,levels,old):
                     groups_left-=used
                     if not groups_left and label!=levels[-1]:
                         return
-        if levels in plan['comparison_pairs']:
-            compare(args,plan,old,levels)
+        for pair in plan['comparison_pairs']:
+            if all((args.work/k/'complete.json').is_file() for k in pair):
+                compare(args,plan,old,pair)
 
 
 def complete(folder,n):
@@ -562,16 +597,16 @@ def self_test():
                 raw=good.read(name)
                 broken.writestr(name,raw+b'x' if name.endswith('cumulative-000004.npz') else raw)
         try:
-            restore_level(corrupt,moved,'A',identity)
+            restore_level(corrupt,moved,'A',identity,empty(2,3))
         except ValueError:
             pass
         else:
             raise AssertionError('Altered numerical archive member was accepted')
-        assert restore_level(archive,moved,'A',identity)
+        assert restore_level(archive,moved,'A',identity,empty(2,3))
         a,stop,_,_=journal(moved,identity,desc,empty(2,3),4,block)
         assert stop==10 and calls==list(range(1,11)) and np.all(a['sum']==55) and min(a['area_min'])==1
         before=list(calls)
-        assert restore_level(archive,moved,'A',identity)
+        assert restore_level(archive,moved,'A',identity,empty(2,3))
         journal(moved,identity,desc,empty(2,3),4,block)
         assert calls==before
         v=differences([0,1.02,1.0],[0,1.,0.])
