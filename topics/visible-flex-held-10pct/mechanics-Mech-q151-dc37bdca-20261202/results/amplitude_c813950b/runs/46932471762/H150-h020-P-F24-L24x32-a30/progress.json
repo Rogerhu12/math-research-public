@@ -1,0 +1,19 @@
+{
+  "run_id": "46932471762",
+  "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
+  "case": "H150-h020",
+  "level": "P-F24-L24x32",
+  "mode": "fixed",
+  "label": "H150-h020-P-F24-L24x32-a30",
+  "at_utc": "2026-12-03T03:15:35.234391+00:00",
+  "elapsed_s": 180.71453004699998,
+  "process_returncode": null,
+  "output_lines": 4,
+  "last_output": [
+    "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 36.44872426986694}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.0018967849151232303, \"residual\": 1.2125522741006837e-09, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.95, \"direction\": \"from_A\", \"U_J\": 0.0017897307454733777, \"residual\": 3.304006750553639e-09, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.9, \"direction\": \"from_A\", \"U_J\": 0.0016974193608176654, \"residual\": 2.0234041088461283e-09, \"converged\": true}"
+  ],
+  "status": "progress only; not acceptance"
+}
