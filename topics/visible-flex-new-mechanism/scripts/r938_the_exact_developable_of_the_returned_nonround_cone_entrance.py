@@ -16,28 +16,59 @@ def positive(x):return bool(x>0) if isinstance(x,arb) else bool(np.all(x>0))
 def horizontal(a,b):return a[0]*b[1]-a[1]*b[0]
 
 
+def square(x):
+    # A repeated interval multiplication need not preserve nonnegativity.
+    if not isinstance(x,arb):return x*x
+    a=abs(x)
+    lo=a.lower().max(arb(0));hi=a.upper()
+    return bd.joined((lo*lo).lower(),(hi*hi).upper()).nonnegative_part()
+
+
+def squared_norm(x):
+    return sum((square(a) for a in x),0)
+
+
+def unit_sine(x):
+    # t/sqrt(1+t²) is strictly increasing. Its endpoints also give a
+    # useful range if the original interval contains both tangent signs.
+    if not isinstance(x,arb):return x/np.sqrt(1+x*x)
+    def endpoint(t):return t/sqrt(1+square(t))
+    return bd.joined(endpoint(x.lower()),endpoint(x.upper()))
+
+
+def require_finite(fields):
+    for name,val in fields.items():
+        for z in val if isinstance(val,tuple) else (val,):
+            if isinstance(z,arb) and not z.is_finite():
+                raise ArithmeticError("Nonfinite directed field: "+name)
+    return fields
+
+
 def darbou(x,v):
     P,P1,P2,P3=x
-    length2=dot(P,P)
+    length2=squared_norm(P)
     if not positive(length2):raise ArithmeticError("Unit tangent denominator unresolved")
     length=sqrt(length2);e=mul(P,1/length)
     r1=dot(e,P1);e1=mul(sub(P1,mul(e,r1)),1/length)
-    r2=(dot(P1,P1)+dot(P,P2)-r1*r1)/length
+    r2=(squared_norm(P1)+dot(P,P2)-square(r1))/length
     e2=mul(sub(sub(P2,mul(e1,2*r1)),mul(e,r2)),1/length)
     r3=(3*dot(P1,P2)+dot(P,P3)-3*r1*r2)/length
     e3=mul(sub(sub(sub(P3,mul(e2,3*r1)),mul(e1,3*r2)),mul(e,r3)),1/length)
-    a2=dot(e1,e1)
-    if not positive(a2-v*v):raise ArithmeticError("True spatial curvature does not resolve the tangent plane")
-    a=sqrt(a2);L=sqrt(a2-v*v);a1=dot(e1,e2)/a
-    a2der=(dot(e2,e2)+dot(e1,e3)-a1*a1)/a;L1=a*a1/L
+    a2=squared_norm(e1)
+    if not positive(a2-square(v)):raise ArithmeticError("True spatial curvature does not resolve the tangent plane")
+    a=sqrt(a2);L=sqrt(a2-square(v));a1=dot(e1,e2)/a
+    a2der=(squared_norm(e2)+dot(e1,e3)-square(a1))/a;L1=a*a1/L
     g=mul(e1,1/a);b=cross(e,g);T=add(mul(g,-v/a),mul(b,L/a));N=cross(T,e)
-    tor=dot(cross(e,e1),e2)/(a*a)
-    tor1=dot(cross(e,e1),e3)/(a*a)-2*a1*tor/a
+    tor=dot(cross(e,e1),e2)/a2
+    tor1=dot(cross(e,e1),e3)/a2-2*a1*tor/a
     fm=v*a1/(a*L)-tor
     fm1=v/(a*L)*(a2der-a1*(a1/a+L1/L))-tor1
-    den=L*L+fm*fm;root=sqrt(den)
-    c=L/root;s=-fm/root;theta1=(-fm1*L+fm*L1)/den;d=add(mul(T,c),mul(e,s))
-    return dict(e=e,T=T,N=N,d=d,L=L,c=c,s=s,w=v+theta1,a=a,norm=length)
+    den=square(L)+square(fm)
+    if not positive(den):raise ArithmeticError("Nonpositive Darboux square denominator")
+    ratio=-fm/L
+    c=1/sqrt(1+square(ratio));s=unit_sine(ratio)
+    theta1=(-fm1*L+fm*L1)/den;d=add(mul(T,c),mul(e,s))
+    return require_finite(dict(e=e,T=T,N=N,d=d,L=L,c=c,s=s,w=v+theta1,a=a,norm=length))
 
 
 def freeze(seed):
@@ -174,8 +205,16 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
             focal=[];thin=[]
             for i,(f,fc,(X,Y)) in enumerate(zip(g,pt,xy,strict=True)):
                 def at_end(f):
-                    h=p0*f["s"];rho0=p0*f["c"];rho=sqrt((p-h)*(p+h))
-                    lam=ds*(p+p0)/(rho+rho0);return lam,rho0+lam*f["w"]
+                    rho0=p0*f["c"]
+                    if not positive(rho0):raise ArithmeticError("Nonpositive entrance radial projection at sector "+str(i))
+                    # p(s)² - h² = (p0 cos(theta))² + vs(2p0+vs),
+                    # so the denominator remains positive on every true sector.
+                    progress=v*ds
+                    rho=sqrt(square(rho0)+progress*(2*p0+progress))
+                    if not positive(rho+rho0):raise ArithmeticError("Unresolved ruling length at sector "+str(i))
+                    lam=ds*(2*p0+progress)/(rho+rho0);endj=rho0+lam*f["w"]
+                    require_finite({"lambda":lam,"j":endj})
+                    return lam,endj
                 lam,j=at_end(f);_,jc=at_end(fc)
                 # Entire time strip by affine j(lambda), including t=0.
                 jt=bd.joined(p0*f["c"],j);rad_t=f["c"]*jt/f["L"]
@@ -193,6 +232,8 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                 height=(-Z[0]*f["N"][0]-Z[1]*f["N"][1]).lower()
                 angle=bd.joined((2*i-1)*rad,(2*i+1)*rad)
                 degree=(Z[0]*angle.cos()+Z[1]*angle.sin()).lower()
+                try:require_finite(dict(j=lj,radius=lr,star=star,height=height,degree=degree))
+                except ArithmeticError as error:raise ArithmeticError(f"width {dyadic}, sector {i}: {error}") from error
                 lo_star=star if lo_star is None else lo_star.min(star)
                 lo_height=height if lo_height is None else lo_height.min(height)
                 lo_degree=degree if lo_degree is None else lo_degree.min(degree)
