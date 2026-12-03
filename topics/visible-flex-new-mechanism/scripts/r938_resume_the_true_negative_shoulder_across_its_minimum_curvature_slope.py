@@ -200,7 +200,7 @@ def main():
                 row["outlets"].append(rr);save()
                 print("TRUE_EFFECTIVE_SLOPE_OUTLET",json.dumps(rr,allow_nan=False),flush=True)
                 last=end
-        doc["status"]="completed actual continuation on the same metric beyond its former rotational threshold";save()
+        doc["status"]="completed the requested actual outlets on one fixed metric from the stored half-length state";save()
     except Exception as exc:
         doc.update(status="partial",error=repr(exc),traceback=traceback.format_exc());save();raise
 
