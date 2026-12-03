@@ -158,3 +158,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 原D4表示亦由Jℓ=Q(√−ℓ)的二次λℓ诱导，conductor norm=ℓ。固定Stark商Uℓ=u/σu是全局单位且非根单位。每个p惰Q(i)、(ℓ/p)=−1时，选λ(𝔭)=1、λ(bar𝔭)=−1的定向，Katz真实值为−(2/e)(1−1/p)log_p Uℓ≠0；两ℓ共同密度1/8。它是倒置p后也确切非零的固定Artin输入，无需假设Leopoldt，但未给log估值的统一上界。
 
 此处绝不能只凭同一π就代入R27：在B=IJℓ上，alternate有限character与原ξ_m的θ⁻¹恰抵消，原完整族为L_B(ρ_b^(2m+1)∘N)，不是λℓ的单独族。且p普通CM型来自Jℓ，Gaussian型在其两选定嵌入上权差相反，不落Katz ordinary critical cone。Ferrara的cusp符号、原CM端点及有限向量仍需完整比较。全Cauchy cocycle的注入性也不证明某一CM packet均值非零。
+
+## R29：原完整Robert源在整个移动族的零迹
+
+固定完整除子的 [-p] pushforward 在全标记family仍等于自身，故其原 dlog 的 p² 点和为 −p 倍中心值；逐线正规范数给整个 source/target full-level 的零Hecke迹。R26 的真实period/frame比较及 R27 的一次平均0随之给整个首纤维 ΣI_raw,d(τ_C(w))=0。这封闭了靠该无权trace在离开中心后出现新非零的路径；原theta平均及Robert完整双变量核的方向比较仍须研究。

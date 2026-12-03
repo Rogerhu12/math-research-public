@@ -36,3 +36,5 @@ R22已取得原全部角扇区的真实首位及惰素p×p导数矩三角递推�
 - R27已把长权signed斜率精确做成Iθ*，并证明原unsigned第一次平均为0、第二primitive是Iθ*²。优先证明同一Iθ*与原usual Selmer/Robert Mellin的完整比较，或直接取得Iθ*/p在无穷p为单位。另一个CM域的Artin Stark单位log只在建立同一功能映射后可用。
 
 - R28已有同一Artin表示另CM域的固定非零Katz/单位log输入，但原toric族换域后θ抵消且无穷型不落ordinary cone。需要真正Hecke-equivariant功能比较；单靠同一表示或一个非零cusp值不能推出CM packet值非零。
+
+- R29 已付两原Robert函数在全marked family的零Hecke迹，且其一次Cauchy零迹沿整个首纤维保持。继续原双变量Kronecker核、theta同截面尖点Cauchy值与固定Stark单位的精确比较；不能仅将辅助ordinary measure搬到原惰素方向。

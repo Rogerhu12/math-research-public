@@ -68,3 +68,5 @@
 - 2026-12-03 17:05 台北：R27 发表原signed长径向p进极限与真Cauchy平均、原unsigned一次平均精确0及无Teich二次平方式。根核radial residue的M因子、首盘primitive不损首位、两次/三次parts的统一Gauss界与实际全标记共轭。17:00再次真实终端重试仍无可用环境；两根和题面API blob均未变，未记作pull。继续same Cauchy功能的非零及原usual群比较。
 
 - 2026-12-03 17:12 台北：R28 发表另一CM诱导的固定Katz横向非零。根逐项核Ferrara Prop2.7/Lem2.9/Def2.10/Th2.11/Th5.5/Cor5.11原文与第24页公式图，保留无限位|·|_v规范；又读Burungale–Hsieh的(ord)和真实插值锥。新结论没有把辅助域Artin值或非零log当原usual Sha结论。
+
+- 2026-12-03 17:21 台北：R29 全文核毕，完整原除子/平滑在 [-p] 下的置换与 whole-family norm 导数逐项保留，真实商微分因子给全部 moving Hecke/Cauchy 零迹。17:19 终端重试仍 unavailable；本次两根/topic API blobs 均未变，API 不记作实际 pull。继续原双变量源及同一 theta 截面的全局积分比较。

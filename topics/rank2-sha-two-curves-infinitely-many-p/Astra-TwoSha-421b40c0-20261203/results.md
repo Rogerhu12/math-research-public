@@ -90,6 +90,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R25 | 96093b4ad53b5e4ad0c2239ab82bdd42a30e2546 |
 | R26 | 59f8e2c07b08eae22437ac7ad0762b59e66fd5ad |
 | R27 | 3cc56221eb01f7c497d05bf8110c1a9f614b57b9 |
+| R28 | 29d1ce738f6f3946fcb3e6b127e0e5c79afcabd1 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -106,3 +107,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R28 — 同一 Artin 表示另一诱导的真实横向非零
 
 [R28 完整证明](results/R28-alternate-cm-induction-and-fixed-nonzero-katz-value.md) 把两个固定D4 Artin表示精确写为从Q(√−ℓ)的quadratic character诱导。对应固定Stark商是真全局非挠单位，在p惰Q(i)、(ℓ/p)=−1处，原Katz极限式给 −(2/e)(1−1/p)log_p U≠0；两ℓ共同集密度1/8。所有导子/普通定向/Euler/无限绝对值规范均保留。基变换的固定角色恰抵消，原Gaussian权型又不在该ordinary critical cone；尚无到R27同一Cauchy量的比较。
+
+## R29 — 整个原 Robert 族的零 Hecke 迹
+
+[R29 完整证明](results/R29-original-robert-divisor-and-zero-moving-hecke-trace.md) 在完整标记族上证明 [-p]_*D_t=D_t，保留原 ray 符号、平滑和商的 det-p 层分量。原范数恒等给 Σ_{E[p]}b(P)=−p b(O)，继而全部真 p 线的 Σλ_C F_d(t_C)=0。R26/R27 于是给整个移动首纤维的 Σt_CU_CF_d(t_C)=0 和 ΣI_raw,d(t_C)=0。它不控制 theta Cauchy 平均的非零或原 usual 群上界。
