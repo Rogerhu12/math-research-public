@@ -87,3 +87,5 @@
 - 2026-12-04（台北）：R33推db61c32874858aff88c00e90409a5c0f5e2fe3a0。R34根与elliptic独立复审paired factorial符号、实际E′生成式、系数环自由性、low-top residue fiber及真one-carry矩阵，核每个边界degree和还原D′的两侧成本；所有偶h保留原两单曲矩阵。只界可能深的方向数，不冒充总长度或无穷非消失。
 
 - 2026-12-04（台北）：R34非快进后立即实际pull/rebase重推至84bc13ac43508e360eec6fe9fa58410d8d8bda7c，规则差异空。R31实范数补充根核odd循环群环Chebyshev整除、真实functional translation、唯一p处均匀化与Gauss对积；逐读Kriz–Nordentoft 5.11/5.13/5.14/5.16、Lee–Sun D/E及cubic论文Prop5.1，不以一般非零替代指定最小赋值。
+
+- 2026-12-04（台北）：R35根核真两Q的固定resultant及xy余类、四个homogeneous源输入的截断/one-carry精确输出、全度归纳、finite-local-ring Nakayama与真实矩形右逆。elliptic独立复核通过；修明R4结论只适用于两套earliest列的拼接。删完整matching的同界仅用R33无条件s_d≥2及全高阶ρ界，未引入usual bad或新target multiplier。

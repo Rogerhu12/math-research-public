@@ -87,3 +87,5 @@
 - **R34（已证明，中间结果）**：[每个偶位原方块的paired数字与真实非单位提升](results/R34-paired-digits-and-actual-nonunit-lifts-on-all-even-boxes.md)。改用原base-p²数字整格，完整paired kernel在有限局部系数环上自由，真fiber为R18同一one-carry算子。每条原曲线在N=p^h偶h中，超过h+λ+2/(p+1)的Smith方向至多(2√(8p)+5)N/p²，R4转换另损O(√N)。这些少数方向的最大深度/总长度未证，未推出usual有限性。
 
   [R31补充：原quadratic Hall测试的实整除与单个实范数](results/R31-supplement-real-integral-division-and-one-real-order-p-value.md)。在完整循环p群环中准确对称化后，真MT元素整除g+g^(−1)−2；原B₂非零恰等价一个order-p实值的有理范数p赋值恰1。其平方等于含真周期与Gauss因子的全部order-p复L值乘积，不用相对BSD。已核horizontal/模符号分布的原文，均未供应此最小估值。
+
+- **R35（已证明，中间结果）**：[两个原连续方块没有共同的深Smith方向](results/R35-no-deep-common-direction-in-the-two-original-consecutive-squares.md)。真paired fiber的两个二次节点连同其one-carry联合满射，所以全部偶h原拼接矩阵最大Smith深度≤h+λ+2/(p+1)，总长O_p(N log N)。删除完整matching分支后也成立，不要求usual bad。R4两套独立列拼接只损O(√N)方向；不控制任一单曲行列式的深方向。
