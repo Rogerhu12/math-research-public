@@ -215,3 +215,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R43 — 十三个固定Gaussian输入的tame原根素数
 
 [完整证明](results/R43-thirteen-fixed-gaussian-isogenies-with-tame-primitive-primes.md)：给任意固定tame level构造13个Gaussian素，各角比乘性独立。固定CRT进程使其均为norm-one群中的非平方；B–V及下界线性筛使(p+1)/4只有至多4个大素因子，4-of-13小子群范数估计排掉O(x^(35/36))个例外。因此每dyadic区间有至少cx/log²x个成功惰素，某个固定输入的Σlogp/p发散。N=120012另列13个可复核的完整乘法阶素性证书。既未证明正密度也未证明wild生成；R44去极的全纯半径不能代替Bost/André的算术大小或亚纯半径。
+
+
+## R46 — 固定Gaussian差分germ的复超越
+
+[完整证明](results/R46-complex-transcendence-of-the-fixed-gaussian-difference-germ.md)：每个固定Gaussian素同源α的Hα+c/B均在C(t)上超越。Baker–Wüstholz给全上半平面收敛与多项式尖点增长；若代数则比值下降有限指标模曲线。通过与真正尖点形式的Petersson配对构造兼容所有有限覆盖及GL₂(Q)的cuspidal投影，再用原weight1 theta在α范数处的精确球面矩阵系数和严格正谱密度排除有界coboundary。允许假设产生非congruence子群，不错误假设h本身在L²。这是全球目标的一个严格障碍定理；还没有从usual无限推出所需代数性。

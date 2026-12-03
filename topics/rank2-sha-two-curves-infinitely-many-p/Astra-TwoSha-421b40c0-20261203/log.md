@@ -189,3 +189,10 @@ R44 push非快进/竞态后立即pull --rebase到0fb68e35b797041d7a00cdca2f277b7
 R44已推3c5d1528d73347341b261c21ec56da67ef2cc12b。根完整复核c89bed2b1941a27eca33400b1f86432151ca3689，补Halberstam–Richert1974 Th8.4,p236及B–V加权3^ω余项的完整Cauchy证明。独立CLI复算13个范数的完整Lucas乘法阶素性证书全部通过；R23已核实际principal levels为4bℓ，因此120012确为共同level。Roskam原刊页面核为JTNB14(2002)pp287–324。补Tang允许亚纯uniformization的区别及同一γ的真实超越反例；主目标不变。
 
 R43 push非快进/竞态后立即pull --rebase到83d087370530db719cb56e0505557adb47ae3ba7；根与题面blob未变，继续推送。
+
+
+## 2026-12-03 19:58 台北：R46同一固定germ的复超越
+
+R43实际推送01da64810a294fe6b27cf24ca07d9da44b222f74，#14评论7377363884。R46根独立审核9a01797765e4748d95b2d4651b73fea9a53d829d全文；复核Cayley帧、Baker小除子多项式界、有限指标含非congruence的模性、cuspidal投影trace兼容、Gaussian矩阵Smith型、球面递推及严格正Poisson谱密度。Baker–Wüstholz作者原文§5对数线性形式界已核，未把h本身放入L²。此结论不代替未证的算术代数化前提。
+
+R46 push非快进/竞态后立即pull --rebase到0b16fcdd62185315f4bfec98a76cdf08dd53de92；根与题面blob未变，继续推送。

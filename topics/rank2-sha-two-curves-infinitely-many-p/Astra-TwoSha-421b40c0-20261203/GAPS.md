@@ -263,3 +263,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R43：固定有限角输入已获得真实无穷素数供应
 
 [R43](results/R43-thirteen-fixed-gaussian-isogenies-with-tame-primitive-primes.md) 无条件证明某个固定α的tame满阶惰素集合有发散Σlogp/p，且有限13并集在每大dyadic区间至少cx/log²x。证明使用已发表B–V/下界线性筛，本文付固定进程、weighted余项、Gaussian范数小子群界和所有量词。它精确适用R44的首奇壳去极，但不能把正tame结论升级成wild满生成。固定有限组在另一正密度Chebotarev集合全为m次幂；同一γ的简单超越差分反例也说明unit半径不意味着算术A-analytic。
+
+
+## R46：同一固定germ的超越端已付
+
+R46对所有常数c证明Hα+c/B超越，且保留实际固定Gaussian算子和原theta。若能从两曲线的usual无限反设证明其一满足有效全球代数化条件，即产生矛盾。目前R43只给部分素数的全纯半径增益，R44给全Hecke迹；真正系数算术大小仍未付。
