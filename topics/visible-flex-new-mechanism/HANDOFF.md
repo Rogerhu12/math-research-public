@@ -17,7 +17,7 @@ ARM47046345625最新job144079091470：真实partial clone及public/private pull�
 bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0135，不能借别的族补齐。真正要同一个整体。
 **主路宽.15的单静态完整上下帽**：真腰A−B>.9323、圆弧R=.31；若整面reach≥.1D则D≤3.1，材料宏幅随之过.3D。需严格余量才能添小标记。
 [完整位置方程](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：全周单位切向闭原函数，从真腰到真极同一XYZ，余两Gram；极强制φ₂=−aHsin2u/2−a²sin4u/4及K0=H²−a²。[一个刚性材料盘](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)就足在原全同g宏/厚严格余量下制造δE>0，无须两刚区/五标。
-**首完整wide run47055779241/job144078642254仍运行**：843513ee源/332d6011SHA，188参数，2fit后同一冻结图3层(56,512,64)/(96,768,96)/(144,1024,128)及独立位置导数。原两个0..80全圈只做初猜/对照，不重PDE；新整体位置不是旧负段直接续接。触发fe635e70ad81945a35fffd5a71164bb338ca5648，实际全域/厚度尚待返。不以有限pair半径当reach下界。
+**[首完整wide两fit已完成](notes/R938-the-first-complete-wide-waist-fit-and-its-frozen-output-recovery.md)**：47055779241/job144078642254实际RMS .26505→.051963、.063691→.046308；唯一188controls b69ebc1838ae1625e5b3363d910aa21c7faeb7f3d6bd1bad9f23f830fbf44c6c/3531已存。首持出save_npz(path,p=profile)参数冲突，0持出保存。恢复5b083f源/1d7fdc配置/c85f0a工作流已推：0fit/0PDE，完成原三持出并从其六jet检验全部实际g0相位。[真实相移与最优公共径钟公式](results/R938-the-entire-quarter-phase-metric-of-a-single-fixed-wide-waist-position.md)已证；有限相位/法球/直径不冒充连续reach。
 
 ## 原熵皮路线已作决定
 
