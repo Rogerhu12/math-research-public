@@ -33,10 +33,10 @@
 两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：fce379783446c7796898e9a3dcc8df00a6b9f936；真实 pull：2026-12-03 17:59:26 UTC。
-私库已读：37c6df8f3f909b40ac6f199c01333cdb103a9187；真实 pull：2026-12-03 17:22:13 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
+公开已读：d993ddab8c267841b94817b0b2fcd8e640ada1c1；真实 pull：2026-12-03 18:12:28 UTC。
+私库已读：c169fb45455a2976296f6b3a75f7b83a148b1d81；真实 pull：2026-12-03 18:11:39 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-令牌仅命令行临时环境，不入文件、提交或日志。数学计算沿原要求用公开 Actions；目前未启动新计算。不保存可重算大输出。
+令牌仅命令行临时环境，不入文件、提交或日志。数学计算沿原要求用公开 Actions。新增 `rank2-r1086-exact-central-modsym.yml`，一个 job 顺序检查 p=11、23 的两中央权有理模符号比及 R1086 首位平方关系；本次 push 触发，run 号待回执，见 notes/2026-12-04-r1086-exact-central-modsym.md。不保存可重算大输出。

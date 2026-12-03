@@ -1,0 +1,47 @@
+name: Rank2 R1086 exact central modular symbols
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/rank2-r1086-exact-central-modsym.yml'
+      - 'topics/rank2-sha-infinitely-many-p/scripts/check-r1086-exact-central-modsym.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rank2-r1086-exact-central-modsym
+  cancel-in-progress: false
+jobs:
+  exact-central-ratios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/rank2-sha-infinitely-many-p/README.md
+            /topics/rank2-sha-infinitely-many-p/scripts/check-r1086-exact-central-modsym.py
+          persist-credentials: false
+      - name: Exact rational CM central ratios at p 11 and 23 sequentially
+        shell: bash
+        run: |
+          set -euo pipefail
+          RANK2_IMAGE='sagemath/sagemath@sha256:19995db6194f4a4bab18ce9a88556fd15b9ed5e916b4504fefe618a7796ddbdb'
+          docker pull "$RANK2_IMAGE"
+          printf 'source=%s run=%s attempt=%s image=%s\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT" "$RANK2_IMAGE"
+          git rev-parse HEAD:README.md HEAD:topics/rank2-sha-infinitely-many-p/README.md
+          sha256sum topics/rank2-sha-infinitely-many-p/scripts/check-r1086-exact-central-modsym.py
+          for RANK2_PRIME in 11 23; do
+            timeout 9900 docker run --rm --network none --cpus=4 --memory=14g \
+              -e GITHUB_ACTIONS=true \
+              -e GITHUB_REPOSITORY="$GITHUB_REPOSITORY" \
+              -e PYTHONDONTWRITEBYTECODE=1 \
+              -e OMP_NUM_THREADS=4 \
+              -v "$GITHUB_WORKSPACE:/work:ro" -w /work \
+              --entrypoint /usr/bin/sage "$RANK2_IMAGE" -python \
+              topics/rank2-sha-infinitely-many-p/scripts/check-r1086-exact-central-modsym.py "$RANK2_PRIME"
+          done
