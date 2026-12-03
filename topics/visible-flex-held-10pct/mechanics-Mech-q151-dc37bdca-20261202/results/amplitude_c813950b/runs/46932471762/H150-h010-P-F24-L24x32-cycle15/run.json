@@ -3,13 +3,13 @@
   "source_commit": "dd670fab43ae540d38a6ab700c108bdb835ac27b",
   "label": "H150-h010-P-F24-L24x32-cycle15",
   "stage": "progress",
-  "at_utc": "2026-12-03T02:46:32.078683+00:00",
+  "at_utc": "2026-12-03T02:49:35.776872+00:00",
   "status": "running",
   "root_readme_blob": "7995ed481ede27c17bd5bc67b80604612403a328",
   "hashes": {
-    "H150-h010_P-F24-L24x32_forward.json": "8bdc950363abd0577fee69261bc8be9879416cbf25faddb98e3772922d3fbc89",
+    "H150-h010_P-F24-L24x32_forward.json": "0586b7e81646c283743489ada7c7d86d63aa55dd80b80b4721c230ebae3c98ad",
     "H150-h010_P-F24-L24x32_quadrature.json": "190da8782335e486c2bf58691d792daec3e5936796ad5b000d5105a0d7b1684a",
-    "progress.json": "5d76ccab9a7d13aa0762bba100c26b517e399e960ec6668e05595a07c8aabd14",
+    "progress.json": "08a39effbf586f1364af457bbaa2c533e23617ab2bdb1dab618c12ebe17dafa1",
     "readback_algorithm_audit.json": "b97f7ee29ad0b061241d22675222faff4c819d1efe6d87618cfd42b51e478cb7",
     "states/H150-h010_P-F24-L24x32_forward_a0.00000000.npy": "1df3aa73c9ab6a6dc2e127ddab6dda90a2d598e76215285fd4dda1b3f874b347",
     "states/H150-h010_P-F24-L24x32_forward_a15.00000000.npy": "a6dea084f6bf363ea5ba8da672a3ec3176251e7f12f30ec794320a2da9a0271b",
@@ -20,7 +20,8 @@
     "states/H150-h010_P-F24-L24x32_forward_a90.00000000.npy": "1f277ef2a896f428148e5cbe26d32adec1f2d88482459e7a4d2ba2cbe8cec383",
     "states/H150-h010_P-F24-L24x32_forward_a105.00000000.npy": "1ffffe5e03c27ffc4aa12deceefa7911dd9b059348010662888ffe3125f92e57",
     "states/H150-h010_P-F24-L24x32_forward_a120.00000000.npy": "a69689adca21248d348253c0992fdd12a882337a4412ae6a0b474e9829b10208",
-    "states/H150-h010_P-F24-L24x32_forward_a135.00000000.npy": "bb2fcc7d78fded095db2824d3e4d560aaef3fbaa784e9dc86b539a5bc3275b2f"
+    "states/H150-h010_P-F24-L24x32_forward_a135.00000000.npy": "bb2fcc7d78fded095db2824d3e4d560aaef3fbaa784e9dc86b539a5bc3275b2f",
+    "states/H150-h010_P-F24-L24x32_forward_a150.00000000.npy": "729d1f013ce6168cf7efe5fd07186bfbe303d4375599d44f811dcf3100ed197f"
   },
   "copied_small_files": [
     "H150-h010_P-F24-L24x32_forward.json",
