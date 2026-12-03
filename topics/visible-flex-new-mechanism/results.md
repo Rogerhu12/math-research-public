@@ -54,3 +54,7 @@
 
 
 - **已证明：[三镜选择唯一候选内在圆作用并保持四个真实轴端](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)**。同一实际g的bipolar坐标使四轴点恰为1,i,−1,−i；精确作用当且仅当标量λ径向，全四分之一相位误差e^Ω−1、任意共同度量最优下确界tanh(Ω/2)。未给实际闭图径向性。
+
+
+- **已证明：[保护整条连续宽腰的一张Cartesian闭帽及真尾误差公式](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)**。同一X三主迹给全C²真缝，有限插值/节点求值误差独立计；只证闭位置与可估修正，不预判正则、同g、全厚或精确极限。
+- 三镜圆作用定理已加强：真平腰使两个水平候选轴由Gauss–Bonnet排除，竖轴λ径向等价于该光滑镜球存在任一非平凡连通内在等距群，无隐藏换标circle。
