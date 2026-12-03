@@ -46,3 +46,5 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 [最新实返与续行](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)：47196206294 fixed谱.0526868（不收敛），design26谱.00909395但support.2370，saddle谱.05271/κD23.27；47196658352多纬最强仍腰，谱.013465/幅比.200475。47198806249 wholeP fixed/design实际world谱6.498/1.555、帽口.02775/.03978，皆失败。已启严格保原六jet嵌套、design26保像重标、orbit三真帽参数自由；P另用signed transport与这两份实际world逐点对照，核准后才把世界行放进LM。API核6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855根/topic规未变。
 
 P的[世界目标已实核后接入](notes/2026-12-04-bbc97128-world-potential-objective.md)：47200867999 signed transport与原真实world峰6.498/1.555吻合，链Jac≤1.26e-9。新LM主残差是实际B/C及末cap三向frame，撤额外C³腰锁、精确保.52弦，design精确period根；fixed和design共读同一原NPZ efa7caff…，不重新制g。独立develop另报真实曲率/support及六帽jet。API核8a547e8d0799650fad3f62568299603b53958a92规则未变。
+
+新增[完整图度量方向诊断](notes/2026-12-04-bbc97128-whole-metric-directions.md)，复用真实free-cap f943bb24…与design26 d2a6f0da…，每图只建一次纯度量Jac、两阻尼实际试步，并重审完整图/材料/κ/support/非局部弦；结果待返，L²预测不写成整域sup。终端21:14 UTC仍无可用环境，继续API；API核dc5dc65bd0b66791093ff28ceda3e1bcfdb26006双README无变。
