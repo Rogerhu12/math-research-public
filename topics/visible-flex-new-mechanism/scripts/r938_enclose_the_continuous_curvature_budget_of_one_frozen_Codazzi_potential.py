@@ -27,7 +27,9 @@ def cap1(x):
 
 
 def encoded_upper(v):
-    b=v.upper();m,r,e=b.mid_rad_10exp(38)
+    b=v.upper()
+    if not b.is_finite():return dict(finite=False,display_upper=None,raw=str(b))
+    m,r,e=b.mid_rad_10exp(38)
     return dict(numerator=str(int(m)+int(r)),power_of_ten=int(e),
                 display_upper=float(np.nextafter(float(b),np.inf)))
 
@@ -203,6 +205,7 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
         waist=Waist(density_panels)
         A=angles_per_quarter;delta=arb.pi()/(2*A)
         max_density=arb(0);max_d=arb(0);max_absolute_d=arb(0);completed=0
+        signed_fallback_cells=0
         native_max=[arb(0) for _ in range(len(definition["t"])-1)]
         for first in range(0,A,24):
             nr=min(24,A-first)
@@ -248,7 +251,12 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                         Ibox=Iw+part*w
                         IIbox=IIw+part*Iw+joined(arb(0),h*h/2)*w
                         m=vals[1]/(p*p);n=Ft/p
-                        angular_turn=(m**2+n**2).nonnegative_part().sqrt()
+                        # m,n are signed intervals. Square their nonnegative
+                        # upper magnitudes; using an interval square that
+                        # straddles zero as a sqrt argument may return nan.
+                        mu=abs(m).upper();nu=abs(n).upper()
+                        angular_turn=(mu*mu+nu*nu).sqrt()
+                        if not angular_turn.is_finite():angular_turn=mu+nu
                         velocity=abs(Ibox).upper()*angular_turn.upper()
                         double_turn_I+=h*turn_I+h*h*velocity/2
                         turn_I+=h*velocity
@@ -257,7 +265,10 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                         two=abs(IIbox).upper()+turn_II+double_turn_I
                         one=abs_I+double_turn_I
                         improved=one.min(two)/p.lower()
-                        cell_d=absolute_d.min(improved).upper()
+                        if improved.is_finite():
+                            cell_d=absolute_d.min(improved).upper()
+                        else:
+                            signed_fallback_cells+=1
                         IIw+=h*Iw+h*h*w/2
                         Iw+=h*w
                     max_d=max_d.max(cell_d);native_max[j]=native_max[j].max(cell_d)
@@ -274,7 +285,7 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
         return dict(whole_periodic_time_angle=True,angles_per_quarter=A,temporal_boxes=len(time),
             density_monotone_panels=density_panels,arb_bits=bits,all_density_upper=encoded_upper(max_density),
             native_prefixes=through,d_upper=encoded_upper(max_d),signed_history_integration=bool(signed_history),
-            original_absolute_d_upper=encoded_upper(max_absolute_d),whole_relative_Gram_operator_upper=encoded_upper(gram),
+            original_absolute_d_upper=encoded_upper(max_absolute_d),signed_fallback_cells=signed_fallback_cells,whole_relative_Gram_operator_upper=encoded_upper(gram),
             whole_strip_Gram_at_most_1e_6=bool(gram<=arb(1)/10**6),
             immersion_by_this_budget=bool(max_d<1),embedding_certified=False,
             whole_surface_reach_certified=False)
