@@ -130,8 +130,8 @@ jobs:
                   def brief(z):
                       geo=z.get('geometry',{})
                       return {**{k:z.get(k) for k in ('four','A2','d','x','H2','curvature','read_gap','pass_reference')},
-                              **{k:geo.get(k) for k in ('D','kappa','thickness_product','max_old_waist_weak_excess','max_excess_s','old_one_fifth_excess')}}
-                  print('RECENTER_STATUS',json.dumps({k:doc.get(k) for k in ('status','error','stop','old_strongest_curvature','old_Dcap','new_trial_Dcap','added_pulse_supports','former_weak_site','rejected_comparison')}),flush=True)
+                              **{k:geo.get(k) for k in ('D','kappa','thickness_product','max_old_waist_weak_excess','max_excess_s','old_one_fifth_excess','diameter_weak_max','diameter_weak_s','B_from_sample_D','optimized_triangle','optimized_at_old_worst')}}
+                  print('RECENTER_STATUS',json.dumps({k:doc.get(k) for k in ('status','error','stop','old_strongest_curvature','old_Dcap','new_trial_Dcap','added_pulse_supports','former_weak_site','optimized_weak_site','rejected_comparison')}),flush=True)
                   print('RESTORED_PHYSICAL_ORIGIN',json.dumps(brief(doc.get('initial_frozen_same_coefficients',{}))),flush=True)
                   for row in doc.get('iterations',[]):
                       print('REAL_NEW_TRANSVERSE',json.dumps({k:row.get(k) for k in ('iteration','transverse','plans','state')}),flush=True)

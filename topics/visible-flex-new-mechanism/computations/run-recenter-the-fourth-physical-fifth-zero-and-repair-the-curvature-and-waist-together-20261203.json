@@ -1,7 +1,7 @@
 {
   "identity": "Recenter the physical conditional fifth corrector at the fourth accepted state and jointly address the actual curvature overshoot and old waist window",
   "source_script": "scripts/r938_recenter_the_actual_fifth_corrector_and_spend_the_measured_waist_and_curvature_margins.py",
-  "source_git_blob": "f0b878b59c6dfa7fd487bcec0585f4a7ecb172e8",
+  "source_git_blob": "4534370f16d27624559996623c21700e4b8dcadb",
   "dependency_blobs": {
     "scripts/r938_true_rotational_mantle_rulings_and_full_material_bridge.py": "9dc7e01c84f244cc4a3977c97dbf20eb2b3169ac",
     "scripts/r938_true_two_sided_polar_cap_positions_and_geodesic_jets.py": "aa6033834770cd0f14709eb415748a109a2a3af8",
@@ -82,5 +82,5 @@
     "--steps",
     "4"
   ],
-  "scope": "Restore only the four-step terminal and the previously rejected curvature overshoot. No old root search or finite material fit. Locate both actual active curvature stations and the maximum weak window. Add compact physical rates there and recompute the endpoint fifth/cubic derivative. Re-solve finite pole fields. If the conditional zero leaves W positive, record one separate simultaneous finite comparison with a bounded nonzero fifth and strict nonpositive W. No continuous exclusion, finite fifth jet or solved closed motion is inferred."
+  "scope": "Restore only the four-step terminal and the previously rejected curvature overshoot. No old root search or finite material fit. Locate both actual active curvature stations and the maximum weak window. Add compact physical rates there and recompute the endpoint fifth/cubic derivative. Re-solve finite pole fields. If the conditional zero leaves W positive, record one separate simultaneous finite comparison with a bounded nonzero fifth and strict nonpositive W. No continuous exclusion, finite fifth jet or solved closed motion is inferred. Drive the new predictor and finite comparisons with the chord-normalized, width-optimized true-oval necessary test. Preserve the earlier B=5 projection as a directly comparable diagnostic. The physical shape and diameter remain sampled. At nonsmooth diameter ties the LP uses every chord majorant; all finite measurements reselect their own chord."
 }
