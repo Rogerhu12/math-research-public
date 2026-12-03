@@ -1,51 +1,54 @@
 # HANDOFF：大振幅新机制
 
-**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** 连续做至全部 README 标准；结论即推，不用阶段报告或时长收尾。
+**进行中、未完成；Astra-new-mechanism-4fe8b2c7-20261202。** 继续至全部README标准；结论即推，不能用阶段报告、时长或失败输入收尾。
 
 ## 规则与实际同步
 
 公开最近成功的终端 pull／双 README 检查为 **2026-12-03 22:35:36 UTC / 769e73f2da8dca4a441b2e77ceac110c797fffc9**。
 私库最近实际终端 pull 为 **2026-12-03 22:35:35 UTC / 9d92a8962df5f7d994a4d30450750b56d2412715**；QUEUE本会话/2026-12-02进行中。
-native 第21次 47090535734/job144655670269 成功：公先22:35:26，公末22:35:36，push22:35:38/22173cc9a073189fca29fcdcec5c5bfeb5de81d2；art15781175600/750/146c027b36d28e551a13fbc0519d8097d94eac82aac34f9716efb9fd74d7ae08。下一真实pull≤23:35:36 UTC，rerun144655670269；宜23:20启动。
-已读根/题至769e73f2da8dca4a441b2e77ceac110c797fffc9；第21次后独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均无变；QUEUE c684d418a8cdb981e1e00e8421995649bee55f25本会话正确。每次pull含NFF后均查双README，有变只读差异并执行。NFF立即pull --rebase再推循环；API不算pull。第19、20次已是API ref失败后立即真pull；无force。
-无电脑或终端工具，根8准小UTF8 API；所有科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只暂存artifact，git留源/参数/run/hash，内时含于外时。3子代理Astra ultra：global专整体GAPS/跨题，exact静态桥，cap全XYZ及一角钟；普通审读不新增强制等待门槛。#18协调issuecomment-7392827540。
+native21为47090535734/job144655670269，公先22:35:26/末22:35:36，push22:35:38/22173cc9；art15781175600/750/146c027b36d28e551a13fbc0519d8097d94eac82aac34f9716efb9fd74d7ae08。下一真实pull≤23:35:36 UTC，宜23:20 rerun144655670269。
+根/题已读至上述实际pull提交；独核根b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私f91824ac60d4bc6180e9920d249caacfde83f714均无变；QUEUE c684d418a8cdb981e1e00e8421995649bee55f25正确。每次pull含NFF后查双README，有变只读差异立即执行并记commit；NFF立即pull --rebase再推循环，无force。API不算pull。
+无电脑/终端，根§8准小UTF8 API；全部科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只artifact，git存源/配置/run/hash，内时含于外时。3子代理Astra ultra：global专整体/跨题，exact真静态桥，cap真实闭面。#18协调comment-7392827540。
 
-## 标准与历史入口
+## 完成标准与旧记录
 
-同闭连通M，全τ C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D。同一个固定g全M×τ相对Gram≤1e−6，再同g/参数/时间精化至机器/solver容差；若干整面mesh各<5MB，明确严格差距。全过后推进.5D/最大比例。**当前无合格完整闭族。**
-[本轮前完整状态](notes/2026-12-03-state-after-native21-before-the-three-new-actual-continuations.md)main1865024d，串接4cc89b25/4948cbe/bcf7472a/e13e94b3与全部旧源/成本；active log-2026-12-03-2.md；GAPS v36主1d3597ed。结论不撤销，已付科学不重跑。有限曲率/帧、局部盘和采样不能充完成。
+同闭连通M，全τ C²连续嵌入；D=diamF0，全O3+平移后δmat≥.3D、δE>0、全时reach≥.1D。同一固定g全M×τ相对Gram≤1e−6，再同g/参数/时间精化到机器/solver容差；若干整面mesh各<5MB。准确标数值/严格差距；全过后.5D/最大比例。**当前无合格完整闭族。**
+[本次前完整H](notes/2026-12-03-state-before-the-actual-wide-cap-and-two-coordinate-runs.md)串接1865024d、4cc89b25/4948cbe/bcf7472a/e13e94b3全部旧科学、成本和失败。active log-2026-12-03-2.md；GAPS37主5022f767。归档不撤结论；已付运算不重做。
 
-## 当前三个真实任务
+## 当前两个实际作业（23:10 UTC）
 
-1. **同一负肩下一层**：run47219506625/job144657706542（trigger99e70b191739a9e204a5c58610b6b192d4e89891）运行中。只做新32768角、Gauss160、step.00004/CFL.28；由91旧站加中点到181，原512u不改；旧16k只读比较。入口743c0ce4e974932036f466a52d51d3c88041e635、cfg05f39d82dec8a885879bd764127af2acd08734c1、wfbf5a093a04f46448e769913c663a84de7567cfe3。配置路径 computations/one-new-32768-angle-refinement-of-the-fixed-relieved-shoulder-20261203.json。
-2. **首整桥已实际返回**：run47219606984/job144658070583成功；[完整note](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)main5250cf93。6seed/12LP/28trial全付；原形仅首1/16接受，持出Gram1.084/1.115、κ40.28/37.75，两向球负.10715/.02425。localized同H1.22/L1.5分支κ8.03/8.46而Gram1.14893（只增.00414）被原种子规则拒；下一从此已付不同实体做等弧/新步，不重旧12LP。末5096/dbc5a327，summary88037/bf773692；art15781301463/4875929/5f73563c954ce163a274b1d3fb28c43adb4b01fb048ca13bc39d5a9668a9eb61；外95038541155含94364430433ns。LP目标0不表示真有限锥可行。
-3. **已接受2733闭面的有限锥续算**：run47219835820/job144658839411（trigger6c694700fc1392b93dd5a2d7efafd9ae030b8800）运行中。冻结Θ和两领μ，实际XYZ及共享λ,p同变；协变Hessian曲率内锥、双metric锥、全部工作方向/同纬ordered相位及实际法球。entry1294c0e2/corec9cae89a/pairs2cf3aae4、cfg2eeca365/wf78be080d；3新阶段×4交换，分数1/.52/.25/.11。已有镜腰零弦计数保留、新增未决拒试，短弦/未列点未获连续证。前3步/12trial不重跑。
+1. **真宽盘及新的整中桥**：run47224463106/job144674968415运行，trigger5651f170f1a264b2302dadc6c0ac985338367fb4。只读已付32k肩；新增128/256角、32/72步的正→平δ=2^-38实际过渡及真母线宽盘，固定H1.218/P.75；同时输出P=.36/.45/.55/.65/.75原材料两镜端迹与曲率预算下的竖向转弯容量。之后6新完整初形、1新方向×3交换、6物理试幅及2独立完整持出。源f8f2acfb/6a4da335/8bb4039d；cfg9e044f291df753465e73298094ff9f7fa48e4e1f，wf5be5f427。文件 computations/one-actual-wide-spindle-at-a-fixed-taper-and-a-registered-32768-angle-shoulder-20261203.json。先保留全部真宽盘输出；宽口可截短，不因.75某初形失败弃整个范围。
+2. **双材料坐标真实闭面续算**：run47224526104/job144675195370运行，triggera409d197ff22f51a395fb1711156dd0a0089958c。从2a4c五图/共享profile定义一张全内区C² Hermite–Fourier位置、同原图重叠回拼和球内压缩；选择并固定正λ,p后，同时变XYZ、径标签和角标签。新纬圈用全2D反解及一张位置的6真导，首零态差与原图分列。源b4889b8f/88f6cea7/a5349b10/e2672632，cfg6ce72e71/wf2d97dc24；2新阶段×3交换×3分数。文件 computations/actual-two-material-coordinates-and-one-fixed-metric-from-the-finite-cone-sphere-20261203.json。
+**该次参考极点另有待修项**：有限盘Parseval周长不自动证明p'(0)=1；不能称此首发已给完整正规极g。cap已准备真极r≤.012置p=sin(ωr)/ω、.012–.028 C²混接原Parseval、λ=1；其余同g不变。勿因这项补定义重复本次LP。只消费返回实态再读这个新的真极领；旧首发对象与后继完整g分开登记。运动支撑.368–1.413远离极领。
 
-所有输出必须读真实回执和实际接受态后继续；拒步或耗尽不是不可行证，不用满步线性预测冒实际结果。运行中换输入须开新明确任务，不热换锁定对象。
+必须读取实际回执、失败及接受态后继续；有限LP最优/线性预测不冒真实锥，拒步不冒全局不可行。
 
-## 主路线：完整缓负肩，只接一张静态桥
+## 新负肩、宽正盘与单静态路线
 
-[单静态充分条件](results/R938-a-single-thick-spindle-bridge-with-a-quarter-turn-hairpin-waist-suffices-at-every-phase.md)main5e3c6c11：旋转参考上只需一张静态厚X，u→u+τπ/2使全空间g误差变为同一全时间界，像/reach恒定。真刚动开片上固定小标记给δE>0；标记后g′再冻结一次，须统一C²厚度稳定覆盖精化列。
+[单静态充分条件](results/R938-a-single-thick-spindle-bridge-with-a-quarter-turn-hairpin-waist-suffices-at-every-phase.md)main5e3c6c11：一张厚静态X、固定旋转g及u→u+τπ/2给全τ同误差/同reach；真刚动开片上小固定标记给异像，标后g′再次一次冻结并统一精化。
+[原g硬扇排除](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)main58d09986：C²质量特征传播及已付Arb47210764951使整个区间Dκ>10.11913。只排同旧g/硬扇，不能排新材料。旧九LS47206790398与22d878不再拟合。
+[新完整肩](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)mainf25b3e66：α=.12、β=.004、p0=2.56/π、q从四次真腰于.005–.03切到.46，至s=.24；全角真实GC、κ<3.48、B1.209、上下全法管>.25、材料幅>.7518。硬扇在末前耗尽；不代表任意可接桥。
 
-[原硬扇/原g严格排除](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)main58d09986：C²质量坐标尖锐特征传播＋已付Arb run47210764951。x∈[249/4096,125/2048]每点κrad>4.57194036，腰D>2.21331230，乘积>10.1191318483；硬扇耗角<.11417976<π/4，故任何同硬片同旧g精确完成均不达reach/D≥.1。只排此输入，不排其他g或无稳定证有限近似。旧47206790398九LS已付、末g .39555/κ4.98686，不再拟合旧g。
+[32k新实际层](notes/2026-12-03-47219506625-the-next-fixed-shoulder-refinement-at-32768-angles.md)main d4db15d1/run47219506625/job144657706542成功。181s站/原512u；末fullθGram1.30264e−9、512u8.01254e−10、κ3.3910975，独立SE3帧/位闭合1.335e−13/9.113e−14。16→32k原站Xuu最大差.00191564，移位仍.0171711，尚非连续C²误差证。当前整桥是瓶颈，勿无理由再跑64k。
+field200211732/c1b66f1666114cf1fc118cfdf03653d1e7f45a03058dfea81edf98ac049ad098；art15781477823（完整summary/zip/hash见note）。外810670344740含809723849477ns。4/8/16k全部已付，旧field/hash见各note和前H。
 
-[新完整负肩与解析盘](results/R938-a-complete-thick-negative-shoulder-exhausts-the-marked-characteristic-sector-before-a-single-spindle-bridge.md)mainf25b3e66：只保目标长圆弧，原恒基区ρ提高>.21；宏幅>.7518。整肩0≤s≤.24真实全角GC存在、κ<3.48、B1.209、上下有号法管严格>.25；目标特征扇在肩末前耗尽，仍不推出桥可任意接。
-固定α=.12、β=.004；χ标准C∞阶跃于s=.005至.03；q=(1−χ)q_quartic+.46χ，之后.46至.24；p″=q²p，p0=2.56/π,p′0=0。正盘解析h=.94,S=.35,P=.21，极高H∈[.85,1.22]；κ<3.68、B1.241、.25法管与肩各自分离。两端全角ℓ,m及p-jets/真注册决定全2jet和同一SE3，双镜锁竖极轴。
+[真实宽正盘全证明](results/R938-the-actual-nonrotational-spindle-disk-extends-isometrically-to-a-wide-ruled-rim-with-its-full-normal-tube.md)main29d5d3a/blob3ef95eec：h=.94,S=.35,P0=.21,H1.218；固定δ=2^-38，实时间解析条带GC过渡到K=0；Wiener Galerkin给明确共同寿命/误差预算，不要求K′有界。真实母线Y=γ+σ(T−βe)，按开发平面恢复同一(s,u)，可达p=.75。完整原盘/过渡/平环等距、B1.25、自身全部有号管>.25，与负肩及下盘管严格分离。弯曲只剩真肩约.82到选定新宽口的中桥，需其全g及全部跨片法球。
+正盘真实自由度为一整角剪切M，完整正则盘Robin支L=Λ(M)；近解析M共享材料/过渡。逆向新迹须实际正盘兼容，不能独设rim两二形。Nishida原文实时间假设已核，主引用在证明。δ用于当前解析盘；别把有限taper自动当精确GC。
 
-[前两层和首闭图](notes/R938-first-two-registered-shoulders-and-the-closed-spindle-trial-20261203.md)main5331fc0e/run47214013855完成。8k末fullθGram5.1657e−5、κ3.42450；4kκ22.593，跨层Xuu差14.74475。首L1.5/H1.22全闭图κ44.667/g.871627/D下2.44，两向.25球负.100803/.020903，全部已付。
+## 两个完整旧桥，全部运算已付
 
-[新的16k实际层](notes/2026-12-03-47216830443-one-new-refinement-of-the-identical-relieved-shoulder.md)main55966a9f/run47216830443/job144648441757成功：91站，末fullθGram4.4630246e−7/512u2.0153736e−7、κ3.3912324，独立SE3帧闭合3.2564e−12/位置1.8825e−12。8k→16k旧站六迹差[1.0869e−7,1.1180e−6,2.9910e−5,9.5730e−5,.000311905,.7724924]；移位Xuu差1.297723，故未有C²连续余项证。
-实存field52790156/7432dea2657da9c63dc014f677ace3a4059ec88f16ac7a4b0b5d682ea12dad30；summary103418/69bb12e6ddcf991a491a831db2c0502767614a89f839db894383d5a381243b3e；art15777978849/52673396/81c6c543ddd5f4625f3ebcacabbd57744d5365f067c97cc5b118c81ad264ac6f；外188323010383含187417050835ns。旧PDE/旧桥0。整桥读此有限对象，不冒解析真肩。
+[首整桥](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)main5250cf93：run47219606984/job144658070583的6seed/12LP/28trial，仅原分支首1/16接受；独立Gram1.084/1.115、κ40.28/37.75。局部化同H/L初形κ8.03/8.46而Gram1.149，后续已走该真分支。
+[全局部化两步](results/R938-the-complete-localized-bridge-after-two-material-arclength-steps-on-the-small-spindle-rim.md)mainfe9b9df6：run47222398624/job144667775985，12新seed、8LP、12两网实trial，接受¼/⅛。末持出g .934713594/.935328497、κ7.92192455/8.99647889、内球−.021726/−.021729，实际D≥2.44。原角反解<1e−13，6缝迹差0；最终有限upper锥仍−.15833/−.19072。径/混项主导，改用新宽口，不重这两步。
+state36605/7a310bbdb7bb207418c1080d9fcf8760b976161a6125dbea2c6196c4ea9a64d2；art15780903999（完整成员及hash见note）。外99125791150含98407406861ns。
 
-**仍缺唯一整环桥**：一次选正profile、真实同g位置，匹配两端全角物理2jets；完整闭球B1.25、reach>D/10含跨片。首寻可由同图A/G选p,s（main7a962853），选后冻结全部g/原标再精化；改目标不是收敛。最后固定marker/全族。
-[完整位置及全凸门](results/R938-one-centered-primitive-of-the-latitude-tangent-builds-the-whole-two-ended-spindle-bridge.md)main494c2aa8：零均值单位e的原函数X=c ez+pJ闭圈/G=p²；真Gram双锥与全有向对2r|D−DXξ|≤2D0·D−|D0|²。全对＋regular给reach/嵌入，近对须二阶稳定估计；有限仅工作集。真两领有星形嵌入X0及某ε0<1/r0>0初体，未达目标。已有C²弧长归一/有限类密度14f3dae3不重证；全近对锥二次损失main d0f2c07a已证（真厚桥附近半径只损O(δ²)），不证明初体到目标路径。global继续真实非圆正供体外推。
+## 另一真实闭面与有限联合锥
 
-## 次路线：同一实体、一Θ、可变真实领
+[2a4c实际续算](notes/2026-12-03-47219835820-two-accepted-finite-metric-and-normal-ball-steps-from-the-three-step-sphere.md)mainc1e1be9d：run47219835820/job144658839411；12LP/48trial，接受stage0ex3/.25和stage2ex3/.11，中间无接受。冻结Θ/真实领μ；末同已选profile误差.36875916、再优化共同.35306653、phase1.09150799、κ5.65940123、D下2.94316689。连续D<3.050382；全角Θu>.93840462，球内控制证保留。实际r=.30505法球above/below chord-floor比1.60927/1.67781；零弦48/未决0不补全近对证。最终upper/lower/curve/phase有限锥均仍失败。
+state8416/2a4c986c3c2c8826859a4f3f3e55cc2ff9ac12589f19e76314c2e48e60229897；shared18022/dc0d7ae53519b4f55980841273d3047b0104202a7d407f0eefc8039a7920282d；art15782267690（五完整图/summary及hash见note）。外475648260602含475090648996ns。前3步2733/12试及更早seed4全付。
 
-[中断任务实存](notes/2026-12-03-47192228131-the-interrupted-perspective-sphere-selected-physical-seed-four.md)main28e3e768：47192228131选seed4，0完成阶段/0方向/0接受；95min中断不表不可行。纯读47210772060已验6文件。seed4真common.470508/phase1.777019/κ8.74090；D连续≤3.050382。
-[随后三实步](notes/2026-12-03-47212955128-three-joint-steps-on-the-returned-perspective-sphere.md)mainb930a2b9/run47212955128/job144634875364：.18/.065/.18，12trial全付；末state8212/2733eba49a4f471705270b2c6731a010ab74ff8bcecd39e199b620dc8f3cea80，common.3875066056/phase1.2653081886/κ5.96563696/D下2.94148418；全Θu>.93840462。曲率峰t=.43072自由区，另.71114负峰/右领5.69819。原满步κ32–35已付，因此新任务用有限锥。summary50682/d18e2384；art15777896304/100698611/8d330fe5543a6d65f0013617815a5baa061d8602927b111dc1a08ef0b0b097cf，外175072194831含174291447272ns。
-[全路径角钟充要](results/R938-directed-paths-decide-whether-the-fixed-physical-latitudes-admit-one-angular-clock.md)main53c6834a：固定叶/λ,p，全有向路径⇔单LipschitzΘ，严格余可C²/硬领及连续参数选取；有限路径仅必要。改标签不改像/reach。
+[双材料坐标有限凸门](results/a-finite-convex-metric-step-for-both-material-coordinates-of-one-registered-sphere.md)main03c0f706：固定目标(s,θ)g；工作Ψ变化不冒改g，精确C²逆恢复F。p的M1/M2控制仿射coframe二次余量，两SOC一阶准确；sym(DΨDΨ0^-1)>0加度一/硬领给全域diffeo。完整新纬圈必须在同新s反标后比较。
+已证全有向对冻结损失main d0f2c07a是O(C²距离²)，含任意小弦/全部跨片；仅真厚解附近局部完备，不保证初体可达。全位置原函数494c2aa8、C²等弧归一密度14f3dae3、有向路径角钟53c6834a、两切向有限SOCa2500718均不重证。
 
-## 其他已付边界
+## 其他已付整体边界
 
-全q全盘Gram mainfcde697a≤8.2248e−8，9+4盘及参数jets已付；物理rim/有限RK另计。#21–23真开腰/两极全部已付，#23末g .43991146仍未达标。双谐面积59cf3462、有限Ritz仅上界、双SOC98a11eef/闭路906e845d、C0同g＋统一II闭包55975dfa、真Gram1969017e均保留。旧J12/平台全时厚度和宏幅已付，唯一共同g仍缺；旧bf5e幅度≤.171259。全部对象、费用、旧失败/排除见归档链和GAPS；不重复科学，只推进完整未解构造。
+全q全正盘mainfcde697a的9+4盘/参数jets、#21–23、旧J12/平台与其他已证工具均见前H/各note，全部已付。邻题10%不冒本题30%；继续完整构造。
