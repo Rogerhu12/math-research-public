@@ -562,7 +562,58 @@
             "control_signature": "polar_caps/cap1024/ring1024",
             "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1"
           },
-          "chunks": []
+          "chunks": [
+            {
+              "state": {
+                "file": "central16_L64x64_G4_00.npy",
+                "sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2",
+                "coefficients": 12142
+              },
+              "U_J": 0.0437577216972898,
+              "compact_dual": 3.99035466759671e-08,
+              "original_reference": {
+                "dual": 3.9894090301220145e-08,
+                "bordered_relative_residual": 2.7370848701213116e-12,
+                "metric_id": "09c2353d4bb22153612ea0d6afedabb5b5c907136b969f6ad8bab29c20fa4d4d",
+                "native_quadrature_identity": "32623837a8814f85646e3bf53781c7a9428c9a31a0a51aed32ab035557a677e1",
+                "h_mm": 0.6,
+                "state_sha256": "71003e49a9c48367dbf910e0b9ee4fb17bb229fa64719087407f23c35cce42c2"
+              },
+              "history": [
+                {
+                  "iteration": 0,
+                  "step": 1.0,
+                  "before_J": 0.04436617334739334,
+                  "after_J": 0.043757788938792,
+                  "before_dual": 1.1698270336318186,
+                  "after_dual": 0.015291378942188093,
+                  "direction_tangent": "compact",
+                  "status": "accepted_original_span_descent"
+                },
+                {
+                  "iteration": 1,
+                  "step": 1.0,
+                  "before_J": 0.043757788938792,
+                  "after_J": 0.04375772169733789,
+                  "before_dual": 0.015291378942188093,
+                  "after_dual": 1.108922306952308e-05,
+                  "direction_tangent": "compact",
+                  "status": "accepted_original_span_descent"
+                },
+                {
+                  "iteration": 2,
+                  "step": 1.0,
+                  "before_J": 0.04375772169733789,
+                  "after_J": 0.0437577216972898,
+                  "before_dual": 1.108922306952308e-05,
+                  "after_dual": 3.99035466759671e-08,
+                  "direction_tangent": "compact",
+                  "status": "accepted_original_span_descent"
+                }
+              ],
+              "stationarity_pass": true
+            }
+          ]
         }
       },
       "injection": {
@@ -647,6 +698,6 @@
       }
     }
   },
-  "stage": "central16_L64x64_G4_initial_duals",
-  "elapsed_s": 3644.737565075
+  "stage": "central16_L64x64_G4_native_chunk",
+  "elapsed_s": 4334.935625808
 }
