@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 20:01 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 20:52 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -120,7 +120,11 @@
 
 第 21 次严格核销了原极的结构障碍。冻结参考在两个极开盘上平坦，原保留极点的两主曲率却分别 $>.21$、$>2$。换入精确等距的整圆柱盘后，两新盘的材料法管半径为 .5。冻结参考的 704 格有向上界为 $|K|<6.022755$，由两真极推得的必要上限约 15.74704，两项筛查都允许继续。两实体各付六轮非刚性纬圈形变，独立持出的固定度量误差为 .551213、.677422，全相位有限必要下读为 .459456、.448728，五网合并的曲率与支撑读数均有余量。两份可续实体定义均已保留。已删去原极的不相容，整面离缺口 2 仍远。[真圆柱极盘、两个非刚性全场和回执](notes/the-twenty-first-sphere-replaces-both-polar-disks-and-fits-the-full-cartesian-latitude-fields.md)
 
-宽腰另一路的有界 Cartesian 控制网给出整个闭面的连续直径上界 $D<3.050382$，五个新步骤的末态有限曲率 8.795839，共同误差 .585279、相位误差 2.822501。同一原材料至 cut68 的已证法管只到 .3005；单凭该直径上界，要以其十分之一作充分门需 .305039，且当前新帽的曲率也过大。弯折带三相的自由 Dirichlet 盘仍在倒走原斜率时产生很大的法向导数；改为区分不同经向分支后，新共同径钟的四个步骤全获接受，原严格零位比较在第一张空间位置恢复前中止。归档保存的共同钟和第一相持出场允许直接继续。仍须完成三张同一材料的空间位置，并检查相位间的共同度量与厚度。[有界网的连续直径与五步读数](notes/2026-12-03-47188618052-five-finite-steps-on-the-bounded-cartesian-control-net.md) · [三相原盘与倒走斜率](notes/R938-actual-free-Dirichlet-caps-on-the-returned-meridian-and-the-negative-slope-recrossing.md) · [新分支首回执](https://github.com/Rogerhu12/math-research-public/actions/runs/47190389901)
+第 22 次保持同一个 $g$，同时改变两张球的材料纬圈与空间位置。恢复运行保留首个已付联合方向，两张球各接受四步。正混合态的独立固定度量误差从 .677422 降到 .462345，受测材料角对给出的共同度量必要下界为 .336114，五图合并的曲率预算为 −.053214、支持余量为 +.009435。另一态相应误差 .550623、必要下界 .402858。这个改善来自真实换叶与改形，尚不能兑现第 2 项。原整腰上的三项 Gram 虽在腰线上达到机器精度，原开腰却满足 $|X(s,u)|^2=|\gamma(u)|^2+s^2/k(u)^2$。若任一处 $k\ne1$，同一完整向量位置与冻结的平领不可能精确等距。改为整个真圆柱 $(\gamma(u),s)$ 可支付该开领的精确度量、原标记扫片及开领材料法管；过渡和其余整面仍须在同一实体上验证。[两实形、独立整圈与全部恢复记录](notes/the-restored-first-direction-and-the-two-returned-spheres-with-moving-material-latitudes.md) · [旧开腰判据与兼容的完整圆柱领](results/the-unchanged-open-waist-has-a-second-order-obstruction-and-the-original-plateau-has-an-exact-flat-cylinder.md)
+
+宽腰另一路的有界 Cartesian 控制网给出整个闭面的连续直径上界 $D<3.050382$，五个新步骤的末态有限曲率 8.795839，共同误差 .585279、相位误差 2.822501。同一原材料至 cut68 的已证法管只到 .3005；单凭该直径上界，要以其十分之一作充分门需 .305039，且当前新帽的曲率也过大。[有界网的连续直径与五步读数](notes/2026-12-03-47188618052-five-finite-steps-on-the-bounded-cartesian-control-net.md)
+
+弯折带五个相位已生成与真腰、各自非圆正盘两端相接的整面空间位置，并用同一份连续 $C^2$ 参考度量重新读出。该参考由一次唯一积分根固定，腰和球口二阶完全匹配。新实返在九个真实相位的同边 Dirichlet 盘上将空间次数 12 提至 20；五张细盘按真实物理切向测得的局部相对 Gram 误差为 $6.40\times10^{-11}$ 至 $8.26\times10^{-11}$。八个相位中点的普通五次参数插值仍有 $2.26\times10^{-4}$ 至 $3.52\times10^{-3}$ 的相对行列式残量，须独立精化时间参数。五条空间桥的相对 Gram 峰依次为 .62366、.50466、.50782、.63948、.58027。最后相位在原初始直径下的端切向必要高度上读为 1.238590，原设置取 1.24。盘的同 $g$ 精化已有实际正向证据；当前决定整族成败的仍是同一位置的自由桥及它的完整相位与厚度。无需沿原三张盘重复拟合。[五个真实闭位置的首次直接读](notes/R938-five-registered-spheres-after-direct-optimization-of-their-physical-tangents.md) · [唯一连续参考钟与两端](results/a-continuous-reference-from-the-released-material-clock-with-the-exact-spherical-and-waist-seams.md) · [新两阶、九相及五张完整实体的正式回执](https://github.com/Rogerhu12/math-research-public/actions/runs/47200105569)
 
 另一路已给出固定光滑 $g$ 上、全程真正等距的整周弯折带，宏观材料位移 $>.695$、带自身法坐标半径至少 .24，且可用两个材料盘封闭并保留带上所有点对的内在距离。新材料内标使任何合格的全程闭嵌入自动改变整像。所需空间帽还要同时满足该固定 $g$、整圈物理二阶迹、全族厚度和直径。第一种窄负曲率接收帽已被真实投影面积恒等式排除：终端曲线要求曲率加权积分 $>1.30$，给定厚度下该帽只能提供 $<.148$。相反腰端的真实全材料弦现把材料下界提高到 $>.828$。同一真弯折带经变号曲率接入平段，可以保到 $|v|\le .49$，此带自身的全时有号法管半径至少 .25。可按 $D\le2.50$ 而全族 reach $\ge.25$ 设计极帽。缺口仍是两个真实二阶边圈到整极的同度量空间实现，以及实现后同一个闭族的厚度和直径。[全周带的关停、平延拓及真实两端材料弦](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md) · [整带、无内在捷径与该窄帽的排除](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)
 
