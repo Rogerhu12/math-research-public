@@ -31,7 +31,7 @@
 
 ## 已证结果与当前缺口
 
-本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。R4 进一步证明纯角扩张保持两原通常Kummer条件，并得到真实∂_z:S137→S219*及原MW严格行的compact cup公式；中项非de Rham的period-ring步骤与端点Poitou–Tate已独立二审。∂的秩/杯积非零仍未付；即使单项非零，还需约束中间Selmer或连接秩与原Sha余秩的定理。R5由原Fricke全旗得到α137=4(1+τ)U、α219=4(1−τ)U，两者联合奇阶等于同一半属迹U的奇阶。R6算出两真实导数的联合除点群，在全CM torsion域上仍为两个实际阶的直积，未假定跨p Cartan无交。R7用固定秩一补点把已非零原类的通常Sha指数界加强为p^(e−b)，并给每一有限集合外的补点局部阶供应；反向b>0仍未证。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
+本会 R1 已给完整四维 mixed Hom 有限 Selmer 消失、对偶 Tate tensor 恰为原交叉单位线，以及 p 处松弛空间的两条全局线；证明见 results.md。Newton–Thorne 5.5(2) 和 Bellaïche 2.2 原文已逐项核验。R2 又用同一个重量三 CM newform 的 Kato 类，在每个好 p 上明确生成其中角向线，固定有理归一的双指数非零且Euler分子为p单位；已亲核Kato12.5(1)、14.10。这不直接控制任一原 Sha。R3 将两原属类严格置于同一 F=Q√−150015 环类塔，并对任何正p阶给通常Sha指数界；新共同场的原旗与奇角色符号、全部通常局部条件已独立核准。R4 进一步证明纯角扩张保持两原通常Kummer条件，并得到真实∂_z:S137→S219*及原MW严格行的compact cup公式；中项非de Rham的period-ring步骤与端点Poitou–Tate已独立二审。∂的秩/杯积非零仍未付；即使单项非零，还需约束中间Selmer或连接秩与原Sha余秩的定理。R5由原Fricke全旗得到α137=4(1+τ)U、α219=4(1−τ)U，两者联合奇阶等于同一半属迹U的奇阶。R6算出两真实导数的联合除点群，在全CM torsion域上仍为两个实际阶的直积，未假定跨p Cartan无交。R7用固定秩一补点把已非零原类的通常Sha指数界加强为p^(e−b)，并给每一有限集合外的补点局部阶供应；反向b>0仍未证。R8进一步核Kato14.2/14.16/14.21/14.22与CM15.23，得除固定有限p外、所有深度同步的角向整Selmer零、局部奇异同构和compact检测；原椭圆格的比较逐p取保格，仅到当地单位。当前精确未证命题见 GAPS.md 与 open.md。已有 #16 R42 的 $\min_d\tau_d(p)=0$ 和 #17 R16 的原中央平均任意非零入口直接复用，不再重做原通常比较。尚无无穷多个研究素数的见证。
 
 ## 同步与环境
 
@@ -41,8 +41,8 @@
 - 首次工作盘仅余13MB导致部分克隆失败，转 /tmp 浅部分克隆成功；随后运行时重置丢失本地副本，已恢复公私副本并继续。未删除其他会话文件。当前副本实体已移到 /workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}，旧 /tmp/rank2-shapair-83a984dc 路径保留symlink。另一次/tmp空间满中断rebase，已从原本地提交恢复并abort/rebase成功推送；未丢研究文件。旧private只读可重算副本已清理。
 - 仅提交研究小文本/必要脚本；不存可重算数据。每篇完整结论单独推，非快进立即 pull --rebase 再推，不强推。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: 5079bb469903838e9ebf074cf86feff94d666b07
-public_pull_utc: 2026-12-03T17:59:11.009933+00:00
+public_read_commit: d276a155e125ae5fab8cfc136fe628270bf487c0
+public_pull_utc: 2026-12-03T18:01:35.984120+00:00
 
 private_read_commit: 74178505af2e6fa84f59589382a42d08eb2fa0cf
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714

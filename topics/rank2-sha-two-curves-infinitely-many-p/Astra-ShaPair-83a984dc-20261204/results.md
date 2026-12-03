@@ -29,3 +29,7 @@
 ## R7 — a companion point bounds the original exponent defect
 
 [Full proof](results/R7-companion-point-bounds-the-original-sha-exponent-defect.md). For a good double-inert q with pʲ∥q+1, let b be the p-order of the original genus class and e the p-order of a fixed primitive rank-one companion point on reduction. Then b≤e≤j, and b>0 implies p^(e−b)Sha(E_d/Q)[p∞]=0. A positive-density set of testing primes improves the earlier j−b bound to e−b. Each finite exceptional set can be avoided by the local prime support of both companion points, but no converse from e>0 to b>0 is proved.
+
+## R8 — an integral angular detector at every finite depth
+
+[Full proof](results/R8-integral-angular-kato-detector-and-original-compact-cups.md). For almost all p and all n simultaneously, the propagated finite Selmer groups of the actual angular lattice mod pⁿ and its Tate dual are zero, global singular localization is Z/pⁿ, and the p-supported compact boundary is its perfect dual. Kato's geometrically normalized class is primitive; a comparison preserving the actual elliptic lattice is chosen separately at each p, up to a local unit. It detects the exact order of the compatible compact cups of the two original Mordell–Weil point groups, whose orders are not computed here. The proof checks local invariants and finite propagation without an exceptional index varying with n.
