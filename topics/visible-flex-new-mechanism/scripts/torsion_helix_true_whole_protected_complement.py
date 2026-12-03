@@ -189,10 +189,13 @@ def ambient_shape(G,H,force,res=9):
     if not np.any(usable):raise ArithmeticError("No full-complement free world controls")
     coeff=-gradient/(mass+.2*np.median(mass[usable]))[...,None];mx=float(variance.length(coeff).max())
     if not mx>1e-15:raise ArithmeticError("No observable whole-complement ambient gradient")
-    coeff/=mx;V=np.zeros_like(P)
+    coeff/=(1.0000000001*mx)
+    max_sq=max(sum(Fraction.from_float(float(t))**2 for t in row) for row in coeff.reshape(-1,3))
+    if max_sq>1:raise ArithmeticError("The actual binary64 ambient coefficients exceeded unit norm")
+    V=np.zeros_like(P)
     for ind,w in entries():V+=w[:,None]*coeff[ind]
     return V,dict(coefficients=coeff,origin=origin,spacing=h,reference_chi=chi),dict(
-        active_vector_bumps=int(usable.sum()),predicted_energy_derivative=float(np.sum(force*V)),
+        active_vector_bumps=int(usable.sum()),exact_maximum_coefficient_squared=str(max_sq),predicted_energy_derivative=float(np.sum(force*V)),
         maximum_speed=float(variance.length(V).max()),protected_rim_speed=float(variance.length(V[G.tags!=0]).max()),
         bound="On the smooth surface use the true baseline H, with a zero neighborhood of both protected rims. Cubic tensor splines are nonnegative and sum to one. Ambient world-vector speed is at most one. No differentiated low-regularity normal is used.")
 
@@ -208,7 +211,7 @@ def main():
     if not 64<=a.stations<=384 or not 5<=a.layers<=24 or not 0<a.step<=1e-4:raise ValueError("Unsupported mesh or finite step")
     if sh(a.parent)!=a.parent_sha or sh(a.mesh)!=a.mesh_sha:raise ValueError("Unauthenticated received outer mesh")
     rec=json.loads(a.parent.read_bytes());cfg=rec["inputs"]
-    if rec["physical_exterior"]["sha256"]!=a.mesh_sha or cfg!=exterior.ADDR:raise ValueError("Different physical outer annulus")
+    if rec["source_sha256"]!=sh(exterior.__file__) or rec["physical_exterior"]["sha256"]!=a.mesh_sha or cfg!=exterior.ADDR:raise ValueError("Different physical outer annulus")
     if any(sh(getattr(a,k))!=cfg[k] for k in ("core","spec","cloud","finite","regular","graft")):
         raise ValueError("Changed genuine geometric parent")
     g=rec["cut_stages"][-1]
@@ -224,6 +227,11 @@ def main():
         q=z["squared_radii"]
     gr=json.loads(a.graft.read_bytes())
     if gr["new_weight_regular_geometry"]["state_sha256"]!=cfg["regular"]:raise ValueError("Wrong entropy potential")
+    base,=[v for v in gr["exact_true_ribbon_replacement"] if Fraction(v["shoulder_width"])==Fraction(3,50)]
+    D0=Fraction(9651569049619,4398046511104)
+    Dbase=Fraction(base["whole_grafted_torus_D_upper"]["exact"])
+    marked=Fraction(base["true_ribbon_material_over_all_graft_diameters_lower"]["exact"])*Dbase
+    if marked<=3*D0/10:raise ValueError("Missing strict genuine material reserve")
     ctx.prec=152
     geom=di.Frame({"hermite-spec":a.spec,"core-return":a.core,"cloud":a.cloud,"finite-archive":a.finite},json.loads(a.core.read_bytes()))
     jets=TrueJets(geom);obj=wide.NewGraph(jets,shoulder.Soft(c,q,float(Fraction(gr["whole_entropic_analytic_skin"]["tau"]))),
@@ -260,6 +268,9 @@ def main():
             h=trial.harmonic();val,coef=variance.profile(trial,h,12,4)
             rr=dict(step=d,profile=val,change=val["finite_energy"]-rows["finite_energy"],minimum_normal_alignment=agree,
                 read_scope="New entire complementary geometry, same original protected positions, no post-step whole reach claim.")
+            dnew=D0+2*abs(Fraction.from_float(float(d)))
+            rr.update(continuum_template_D_upper=str(dnew),genuine_marked_over_template_D_lower=str(marked/dnew),
+                      material_ratio_retained=marked/dnew>Fraction(3,10))
             if rr["change"]<0:
                 fn=out/("improved_whole_complement_"+str(d)+".npz")
                 exterior.atomic_npz(fn,p=pos,f=F,H=h,tags=t,profile=coef,rim_material_s=sl)
