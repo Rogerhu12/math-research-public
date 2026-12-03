@@ -111,10 +111,9 @@ class NegativeMaterial:
         v,vx=self.velocity(np.array([x]))
         return self.pbase[i]+self.T*self._integral(self.edges[i],x),float(v[0]),float(vx[0]/self.T)
 
-    def characteristic_speed_upper(self):
-        # 0<=v'<=(B*peak)/(T*unit). The nonpositive contribution of g_x
-        # can only decrease v'. The two propagated Riemann invariants are
-        # bounded above by 1/sqrt(B^2-v^2) on the true negative branch.
+    def initial_speed_estimate(self):
+        # Start from the circular low-sector scale only. Angular disturbances
+        # can change the actual speeds; every dealiased RK stage is checked.
         return np.sqrt(B*self.peak/(self.T*self.unit))/(B*np.cos(self.peak))
 
     def fixed_input_error(self, state):
@@ -138,10 +137,29 @@ def fields(y,profile):
     return L/p,m,(p*m*m-ddp)/L
 
 
-def flow(y,profile):
+class SmallerStep(ArithmeticError):
+    pass
+
+
+def second_angular(values):
+    n=len(values)
+    modes=-np.arange(n//2+1,dtype=float)**2
+    shape=(-1,)+(1,)*(values.ndim-1)
+    return np.fft.irfft(np.fft.rfft(values,axis=0)*modes.reshape(shape),n=n,axis=0)
+
+
+def flow(y,profile,step,cfl):
     p,v,_=profile;n0=len(y)
     dense=resample(y[:,:2],3*n0//2,axis=0)
-    n=resample(fields(dense,profile)[2],n0)
+    if np.min(dense[:,0])<=0 or not np.isfinite(dense).all():
+        raise SmallerStep("Dense RK stage lost its positive L chart")
+    _,md,nd=fields(dense,profile)
+    if profile[2]<-1e-10:
+        raise ArithmeticError("Restored negative piece changed curvature sign")
+    speed=float(np.max((abs(md)+np.sqrt(max(0.,profile[2])/p))/dense[:,0]))
+    if speed*step*n0/(2*np.pi)>cfl:
+        raise SmallerStep("Dealiased characteristic speed exceeds this step budget")
+    n=resample(nd,n0)
     m=y[:,1]/p**2
     Y=np.empty_like(y)
     Y[:,0]=old.derivative(m)+v*n
@@ -152,7 +170,7 @@ def flow(y,profile):
     Y[:,6:9]=n[:,None]*N
     Y[:,9:12]=-m[:,None]*e-n[:,None]*T
     Y[:,12:15]=T
-    return Y
+    return Y,speed
 
 
 def diagnostics(y,prof,gamma,e0,ee0):
@@ -160,7 +178,7 @@ def diagnostics(y,prof,gamma,e0,ee0):
     ell,m,n=fields(y,prof)
     e,T,N,Z=(y[:,j:j+3] for j in (3,6,9,12))
     Xu=e0+old.derivative(Z)
-    Xuu=ee0+old.derivative(old.derivative(Z))
+    Xuu=ee0+second_angular(Z)
     def nrm(a):
         return float(np.max(np.linalg.norm(a,axis=-1)))
     orth=np.stack((e,T,N),axis=2)
@@ -182,7 +200,7 @@ def diagnostics(y,prof,gamma,e0,ee0):
 
 def independent_outlet(hist,dt,profile,gamma,e0,ee0):
     p=profile[0]
-    X=hist[-1];Xu=e0+old.derivative(X);Xuu=ee0+old.derivative(old.derivative(X))
+    X=hist[-1];Xu=e0+old.derivative(X);Xuu=ee0+second_angular(X)
     reads=[]
     def dot(a,b):return np.sum(a*b,axis=-1)
     for stride in (1,2):
@@ -222,7 +240,7 @@ def develop(state, nangle, panels, order, cfl=.65):
     knots_x.update((Fraction(9,200),Fraction(9,100),Fraction(91,100)))
     xs=np.array(sorted(knots_x),float)
     ts=prof.T*xs
-    steps=0;fixed=prof.characteristic_speed_upper();knots=[];reports=[]
+    steps=0;discarded_stages=0;fixed=prof.initial_speed_estimate();knots=[];reports=[]
     def snapshot(t):
         pr=prof.at(t)
         ell,m,n=fields(y,pr)
@@ -235,15 +253,33 @@ def develop(state, nangle, panels, order, cfl=.65):
         # Each saved outlet has nine genuine constant-step samples in the
         # preceding panel. They give two independent radial step sizes.
         count=max(8,int(np.ceil((right-left)*nangle*fixed/(2*np.pi*cfl))))
-        h=(right-left)/count
-        stack=deque([y[:,12:15].copy()],maxlen=9)
-        for j in range(count):
-            t=left+j*h
-            p0,pm,p1=prof.at(t),prof.at(t+h/2),prof.at(t+h)
-            k1=flow(y,p0);k2=flow(y+h*k1/2,pm);k3=flow(y+h*k2/2,pm);k4=flow(y+h*k3,p1)
-            y=y+h*(k1+2*k2+2*k3+k4)/6
-            stack.append(y[:,12:15].copy())
+        attempted=0;start=y.copy()
+        while True:
+            h=(right-left)/count
+            y=start.copy();stack=deque([y[:,12:15].copy()],maxlen=9)
+            highest=0.;calls=0
+            try:
+                for j in range(count):
+                    t=left+j*h
+                    p0,pm,p1=prof.at(t),prof.at(t+h/2),prof.at(t+h)
+                    calls+=1;k1,v1=flow(y,p0,h,cfl)
+                    calls+=1;k2,v2=flow(y+h*k1/2,pm,h,cfl)
+                    calls+=1;k3,v3=flow(y+h*k2/2,pm,h,cfl)
+                    calls+=1;k4,v4=flow(y+h*k3,p1,h,cfl)
+                    highest=max(highest,v1,v2,v3,v4)
+                    y=y+h*(k1+2*k2+2*k3+k4)/6
+                    stack.append(y[:,12:15].copy())
+                break
+            except SmallerStep as exc:
+                discarded_stages+=calls
+                if attempted>=10:
+                    raise ArithmeticError("Full negative development cannot resolve this fixed interval") from exc
+                attempted+=1;count*=2
         steps+=count;snapshot(right)
+        reports[-1]["accepted_uniform_substeps"]=count
+        reports[-1]["rejected_panel_attempts"]=attempted
+        reports[-1]["maximum_dealiased_stage_speed"]=highest
+        reports[-1]["maximum_observed_CFL"]=h*nangle*highest/(2*np.pi)
         reports[-1]["independent_position"]=independent_outlet(stack,h,prof.at(right),gamma,e0,ee0)
     t,p,Z,e,T,N,S=map(np.asarray,zip(*knots,strict=True))
     X=gamma[None]+Z
@@ -255,10 +291,19 @@ def develop(state, nangle, panels, order, cfl=.65):
     final["registered_axes_shape_difference"]=[
         float(np.max(abs(S[-1,ids,0]-state["negative_ell"][-1]))),
         float(np.max(abs(S[-1,ids,2]-state["negative_n"][-1])))]
-    frames=dict(t=t,p=p,u=u,true_waist=gamma,true_waist_u=e0,true_waist_uu=ee0,
+    slope=p[-1,1];qrad=p[-1,0];m_u=old.derivative(S[-1,:,1])[ids]
+    a0=qrad*S[-1,ids,0]
+    gain=np.sqrt(1-slope*slope)/a0
+    gt=-np.sqrt(1-slope*slope)*m_u/a0**2
+    gtt=-2*slope*gt/qrad
+    final["actual_axis_radii"]=ax[ar,ar].tolist()
+    final["actual_axis_heights"]=ax[:,2].tolist()
+    final["actual_axis_angles"]=np.arctan2(T[-1,ids,ar],T[-1,ids,2]).tolist()
+    final["actual_axis_gain_value_t_tt"]=np.vstack((gain,gt,gtt)).tolist()
+    frames=dict(negative_outlet_axis_gain=np.vstack((gain,gt,gtt)),t=t,p=p,u=u,true_waist=gamma,true_waist_u=e0,true_waist_uu=ee0,
                 displacement_from_true_waist=Z,X=X,e=e,T=T,N=N,shape=S,
                 controls=np.asarray(state["controls"],float))
     status=dict(actual_steps=steps,angular=nangle,radial_panels=len(ts)-1,initial_quadrature=order,
                 inherited_fixed_material_difference=identity,initial_full_waist_closure=closure,
-                characteristic_speed_bound=float(fixed),all_rings=reports,whole_negative_accuracy_certified=False)
+                initial_noncircular_CFL_guess=float(fixed),discarded_stage_evaluations=discarded_stages,all_rings=reports,whole_negative_accuracy_certified=False)
     return frames,status
