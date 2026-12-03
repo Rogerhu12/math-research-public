@@ -438,3 +438,5 @@
 - **2026-12-03 / 全肩预算实际返回，数值证据**：[同一有限材料的完整二导预算](notes/2026-12-03-full-shoulder-budget-on-the-actual-finite-material.md)。43/75/123格及冻系数高阶求积给B=2共同相对下降约2.2e−7，整个肩仍不足以支持当前宏观下降策略；不作严格连续上界或全题排除。三真实后态、来源、成本全部保留，直接换材料/外部约束，不接微步链。
 
 - **2026-12-03 / 首次精确有限核通过**：[三种原宽肩的 mixed 双法弦分数回执](notes/2026-12-03-exact-wider-mixed-bottleneck-transfer-return.md)。47004416413纯Fraction复现原.06两形及.11的全局法图/mixed排除；.11位移与两侧滚球余量精确严格。仍缺改区全曲率及双方改区双法弦，不外借free变形，不重采样。
+
+- **2026-12-03 / 已证明**：[实际混合闭球的全局 reach 判据](results/R938-global-reach-of-a-mixed-sphere-from-the-horizontal-normal-curvature-of-its-true-immersion.md)。内向|S|≤1/r、kh>0和kh≥r|detS|及水平退化标签S>0，推出全闭嵌入、整个signed法管单射和reach≥r。全两极、所有跨区与不同法距均覆盖；对象须为真正完整浸入，不省未解mixed桥。
