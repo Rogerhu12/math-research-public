@@ -126,3 +126,6 @@
 
 
 [原宽腰精确周期等距浸入到全部原指定负肩出口](results/R938-the-original-broadened-waist-has-an-exact-periodic-development-through-the-entire-returned-negative-shoulder.md)：891个有向盒全部通过，真实末t*=.326517005228893；仅改进1D源增长，没有重算旧PDE或残差。
+
+
+[原6fd6物理肩的原点球与完整三迹夹口上界](results/R938-origin-balls-for-the-genuine-wide-shoulder-and-a-cap-clamped-to-its-actual-traces.md)：双积分直接包真帧ODE位置，Bernstein全角包外帽，显式Hermite三迹修正可保持真实C²缝。位置尺寸估计不冒充二阶误差或全管证；该物理肩与精确Gauss–Codazzi解分列。
