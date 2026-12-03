@@ -19,13 +19,7 @@
 
 ## 已读仓库输入与当前分工
 
-母题 `topics/rank2-sha-infinitely-many-p/README.md`、`HANDOFF.md`、`open.md` 已读；R1082/R1084 同一编号有大量不同文件，按具体文件名引用，不按编号笼统混用。两条 exact rank 2 和 $\Sha[2^\infty]=0$ 证书按母题登记复用。
-
-当前入口是 R1082 `one-complete-supersingular-critical-value-bounds-the-full-usual-selmer-group-at-every-prescribed-integral-depth`：对 E137，原值 $A_{p^{B-1}}$ 满足
-$$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
-某个 $B$ 上估值 $<4B$ 足以给整个主群有限。**这个单素数比较不是无穷素数非消失。**
-
-已读本题 issue #14（截至首次认领无评论）；本会话协作 issue 为 [#17](https://github.com/Rogerhu12/math-research-public/issues/17)。本会话认领 E219 的原通常整比较、E3 参考平方类及指定中央系数的实际非零。必须继续证明无穷多 $p$ 的严格估值阈值，不能以中央值不等于零冒充该上界。一个专职全局子代理维护 `open.md` 开头的缺口清单，不分配局部推导。
+母题 README/HANDOFF/open 及指定 R1082/R1084 具体文件、私库路线审计及各会话H已按notes复查；原exact rank 2及2-primary证书按母题登记复用。R1082同号数百文件按准确文件名引用。已读本题全部协作issue与其新结论，协作[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。本会负责两原全深度usual比较、原法向读数与保边界交叉；专职global子代理只维护GAPS和全局/文献审计。
 
 ## 执行规矩
 
@@ -54,6 +48,8 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 - R27：原残余局部模的两个 augmentation 坐标由 f0 和三 Taylor 数精确给出；两显式 norm-fixed 单位成为基，两原源逐个满足三数关系。
 
+- R28：原有限整线就是f0之核，trace因子−(p+1)为单位；逐源Selmer阶迫真正低X/Y/Z字为零，bothbad时R26每一项单独零。仍无无限非零。
+
 ## 当前文件
 
 本目录 `open.md`、`log.md`、`results.md`；后续完整证明逐份放 `results/`。协作 issue #17；每条完整结论发表后在该处附提交号。
@@ -63,14 +59,14 @@ $$v_p(A_{p^{B-1}})\ge2B+\log_p|\Sha[p^B]|.$$
 
 私库最近真实 pull：01c02fe1632a3cc71440ba67f904de9f3856e068（2026-12-03 19:38台北），根差异为空；公库最近真实 pull / README 读点：bf8ac17a3cc256919e0d0aaa208bb355c726635f。公根 blob b9484a599d60e395cafa7258690df32bca330fc2，题面 4efd0d91f756df1546b584bfcb5a0b57dd2a821b，私根 f91824ac60d4bc6180e9920d249caacfde83f714。
 
-2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 2cc228ae9ca3e1187bbd9c6c9bb487d7a8d6dda4，根及题面 blob 均未变。API同步不冒充真实git pull；环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
+2026-12-03 20:23台北终端明确返回 environment unavailable；按根8/17用GitHub集成提交小文本，继续推导。公库 API 读点 e7e2f5db1d6b6b2684f5c98c0fc9f47e9fcb350f，根及题面 blob 均未变。API同步不冒充真实git pull；20:38私库pull尝试仍因环境不可用失败，API私库读点5e78a908f0ef18fa3c5a1c58a119fd37d950d126，根blob未变。环境恢复须立即pull并核差异。R25已推 e9b529047b51c6ac3de1c36cff38d372b709baa5，#17/#16/#14评论均已发。
 
 当前三入口：原低jet到固定非零量的准确互反、cofinite全深度失败的全球矛盾、真实whole Fitting数量上界。私库R2032的aug Fitt2有限见证及母题R1067 §99/102/103的原global一次类/PT比较可复用，尚无无限见证。
 
-本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。R27逐源augmentation两行及三数关系已证；继续核精确整有限线和原完整低行消元。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
+本会R26完整公式保留原φ、σ、κ_p、e_uv；两列共同常数、LT参数及移动AH系数均已付。R27两augmentation行与R28整有限线/原逐项消元均已证；无条件首三原数各零。剩余须证同一曲线的实际degree2/3字无穷非零，或走另一充分入口。R25的首 primitive 为原K，但固定异源标记副本被tame平均杀掉，不能只保非零logU。
 
 全局另一侧：R20/R24在χ_I=+1、χ_D=−1支给原BF整基，R22在j=1的真实不同tame支给非零Hom类和四mixed高度Qbar独立；未给任意Qp系数Selmer核或高度det非零。R17全分裂支β非零与该支不能拼接。真正相对K₂和交叉系统圆分分解正在核算，必须保全部边界及Tate权。
 
-最新已读#16R29/R31/R32全文：7/11两原主部零仅是有限证据；p11 cubic只知模11为零，未证p-adic零。R31两指定positive轴global primitives及规范中心差Ξ已付，固定单位下降未付。R32真实两点Bloch分布保留两项moving H边界，不能将共同cross product当中心差。#14R43付13固定角tame生成，R46复超越，R47真实κ分母抵消未付；新R49 ordinary整全盘根仍缺原log-moment跨p非零。详见全球notes/GAPS。
+最新已读#16R29/R31/R32全文：7/11两原主部零仅是有限证据；p11 cubic只知模11为零，未证p-adic零。R31两指定positive轴global primitives及规范中心差Ξ已付，固定单位下降未付。R32真实两点Bloch分布保留两项moving H边界，不能将共同cross product当中心差。#14R43付13固定角tame生成，R46复超越，R47真实κ分母抵消未付；新R49 ordinary整全盘根仍缺原log-moment跨p非零；R53已付全部大支持κ精确非零，但大素分母抵消仍缺。#16R33/R35/R36原normal p-unit及第三轴已由global全文核读，指定值非零未付。详见全球notes/GAPS。
 
 文献首轮和增量覆盖arXiv、已刊本、Hexagon、Zenodo、作者公开代码与openai/math；未找到可直接覆盖完成标准的已核定理。复周期/局部Cartier形式化不能支付本题跨p低阶非零。下一步继续上述原对象，不停在判据或阶段总结。

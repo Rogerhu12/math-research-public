@@ -53,3 +53,5 @@
 - **R26（已证明）**：[全部原法向值的闭式分布公式](results/R26-closed-operator-formula-for-all-original-normal-coefficients.md)。对完整 W 收缩证明 Artin–Hasse p-section 的反向乘积为1至所需精度，所有移动 e_m 精确消去；内部只留 h+g=v，唯一边界单独保留。得到项数统一有界、权完全固定的两原 X/Y/Z 读数式，仍欠跨 p 非零。
 
 - **R27（已证明）**：[原局部模的两个准确 augmentation 坐标](results/R27-two-exact-augmentation-coordinates-for-the-original-local-module.md)。原 principal LT 作用在三个 Taylor 数上的变化精算并抵消，给整个自由秩二模的两行及显式基；两原曲线各自有 f_((p+1)q−2)=f_(q+p−2)+f_(2q−2)^p。未给高阶原数跨p非零。
+
+- **R28（已证明）**：[原整有限线与逐源低字消失](results/R28-exact-finite-line-and-termwise-original-low-word-vanishing.md)。以Coates–Wiles真trace的−(p+1)单位识别H_f=ker f0；原两显式局部基上的principal轨道度数给每曲低Taylor/算子字的逐项消失。bothbad使R26各乘积单独为零；单曲某degree≤3原字非零已足够，但无限见证仍欠。
