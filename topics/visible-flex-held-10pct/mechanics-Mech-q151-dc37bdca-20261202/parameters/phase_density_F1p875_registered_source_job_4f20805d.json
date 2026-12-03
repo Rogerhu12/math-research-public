@@ -1,0 +1,20 @@
+{
+  "name": "H010-alpha5-K41-F1p875-registered-source-actual-parent",
+  "script": "amplitude_phase_density_registered_F1p875_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/phase_density_F1p875_registered_source_and_correction_4f20805d.json",
+    "--plan-sha",
+    "db6009461c8c2a4c44f66a443e67a06943f9c99811a2a934260ce6bba8ce7641",
+    "--max-steps",
+    "55",
+    "--minutes",
+    "265"
+  ]
+}
