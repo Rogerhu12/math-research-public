@@ -74,6 +74,7 @@ def main():
     p=argparse.ArgumentParser()
     for k in ["scripts","current","cap-proof","out"]:
         p.add_argument("--"+k,type=Path,required=True)
+    p.add_argument("--runtime",choices=["deno"],default="deno")
     a=p.parse_args()
     s,current,proof,out=[getattr(a,k).resolve() for k in ["scripts","current","cap_proof","out"]]
     out.mkdir(parents=True,exist_ok=True)
@@ -89,7 +90,7 @@ def main():
     assert digest(raw.read_bytes())=="9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7"
     assert digest(geo.read_bytes())=="acbedf776090ca76109668a375cbb2d76dbae1fe3966e05c2ed452e8eb97b9f5"
     sample=out/"cartan-preview.json"
-    subprocess.run(["node","--max-old-space-size=1024",str(s/"sample_registered_cap_chart.cjs"),
+    subprocess.run([a.runtime,"run","-A","--v8-flags=--max-old-space-size=1024",str(s/"sample_registered_cap_chart.cjs"),
                     str(raw),str(geo),str(cap_control),str(full/"cap"),
                     str(full/"cap/cartesian.json"),str(sample)],check=True,cwd=s)
     sample_id=digest(sample.read_bytes())
