@@ -507,3 +507,11 @@
 
 - [真实D下见证与最优三角窗](results/R938-the-measured-diameter-and-the-optimal-triangle-on-the-true-terminal-oval.md)：以 B=10/d₀（d₀为初态真实弦下见证）代通用5，并精确消去0<ω<1.1的三角宽度，必要窗为 pK/B−BT−(P+C+√(P(P+2C)))/2≤0。它适用于真终oval及连续正分支，前肩可混号；D上界不能拿来替代这项必要门。旧21f755末态与被拒it2全步的存档浮点值已分别给新窗>.0138/.0121，须区间包围才作单态严排。
 - [宽平滑腰仍有宏观标签差](results/R938-a-wider-smooth-waist-keeps-the-macroscopic-axis-gap-and-controls-its-high-angular-modes.md)：R=.31/b=.21保持，ε=.15时以核矩m₂≤73/449严证A−B>.9323>.93，低圆弧仍长于π/2。初始高角模包络按(4/15)^(m−1)降低；这仅给可更换的真初腰，不代完整负肩、同g收敛或全闭管。当前先看原ε=.04两新角层，不同时盲开第二套整PDE。
+
+### 全圈真位置、整肩构造与紧环面刚性的实际区分（2026-12-03）
+
+[周期单位标架的真位置与全Gram门](results/R938-a-periodic-unit-angular-frame-gives-a-true-position-and-a-uniform-Gram-bound-on-the-negative-strip.md)把完整固定g误差化为明确的δ，并给同一有限Hermite/Fourier定义可收敛的整域区间检验；32609模块保非截断真腰、正确初二jet、实际位置全部二导与曲率，未运行有向包围。
+
+[真实肩截面与对数开领](results/optimal-planar-ruling-curvature-and-a-logarithmic-open-collar-for-the-genuine-shoulders.md)给固定端值/斜率的平面曲率预算充要盒、严格余量下的完整周期光滑选择，及只加任意小谱余量的真C²开领拼接；横截面总曲率不能替代完整II、双弦或共同g。当前等待实际端数据的可达性。
+
+[由Hu双平领闭合的内在S1环面](results/a-smooth-embedded-torus-with-a-free-nonambient-isometric-circle-from-Hus-two-collars.md)在明确假定该预印本Theorem10.3/Proposition2.3下给紧光滑嵌入、自由S1等距作用、无非零连续空间对称的反例。根已直接核原文两命题；回程是新增构造。该例通量0，不能移作真实Frenet非零通量的闭合，也未给本题宏观幅度。
