@@ -219,3 +219,8 @@ R50以两个固定闭点给真整Tate对偶基；所有局部单位而非仅norm
 ## R53可复现检查准备
 
 加入纯标准库脚本check-common-dyadic-twist.py及workflow_dispatch单job：验证E274的两Tunnell计数和E438至2000的带分母前缀下界。只保存程序与参数；结果在公开Actions日志核验，并在数学结论中登记run和输出SHA。查得当前公开11个活跃job，私库0；新增job设10分钟上限。
+
+
+## R51：固定有理trace和原ordinary首位
+
+固定原f及F1,F2给纯二次项的完整阶p公式；[π] trace在O的极点由原零矩消失，C2由Σr⁻²消去，第一矩再消log常数。式中保留原U扭点提升与M=pU、L=logU/log(1+p)，非零时经R34给原通常主部零，但尚未证明无穷非零。

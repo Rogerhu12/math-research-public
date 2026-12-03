@@ -106,3 +106,5 @@
 - [R49：固定E♮扭点坐标给原ordinary全深权](results/R49-the-original-ordinary-weights-from-universal-extension-torsion.md)：R49在固定代数Ga扩张E♮的唯一torsion lift上，用同一有理坐标U表达所有ordinary原log权。每个primitive étale π^m点都有v(U)=−m及U(rW)/U(W)≡r modp^m；真isogeny torsor与Weil配对还给p^mU(W∨)≡−Ωι⁻¹ modp^m。原I²消去两个常数后，R46的C_h成为全无标架、保完整Fourier的固定函数trace。首位可降到阶p étale点及≤2p−2 Igusa jet；外总和非零仍未证明。
 
 - [R50：两个固定闭点的整局部Tate对偶基](results/R50-two-fixed-closed-points-give-an-integral-local-tate-dual-basis.md)：在p≡7 mod20上，真周期Coleman单位G1、Gζ5的第二支构成完整局部Iwasawa模块的Λ基。对全单位的两残余整读数分别给(1,0)与第二值ζ^p(1−ζ⁻²)²≠0，Nakayama保留全深原类。未证明这些原读数无穷非零。
+
+- [R51：固定有理trace与原ordinary阶p首位](results/R51-fixed-rational-traces-and-the-original-ordinary-first-digit.md)：对真实uπ=Dlogψπ的0、1、2次trace给有限固定有理函数公式；原f(O)=0及偶性消全部O极点。纯二次项首位精确为(p−1)χ/(2π)Σ[fL²−2F1L/M+F2/M²]，只用阶p扭点，保留原所有权且不含待定周期。仍缺此和的无穷非零。

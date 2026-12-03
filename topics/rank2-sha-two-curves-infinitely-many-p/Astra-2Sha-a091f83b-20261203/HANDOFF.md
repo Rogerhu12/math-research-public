@@ -18,17 +18,14 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R50已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R51已发表或随本次单篇提交。
 
-- R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反及原标记算子已付；跨p非零未付，低阶jet不等于完整p曲率。
-- R16–R19、R22、R25：实际mixed高度的Qbar线性独立、U=ε^−15360和原R30003卷积、BSV及四中心零已付。R18素集是R16子集；共同晶格二维缺口未补。
-- R20–R23：原完整P的ord≥s137+s219−1，同时无限迫≥7；P整ac轴恒零，原Q=(P/C)|ac=B137·ιA219−A137·ιB219，同时坏迫ord Q≥6。完整Hilbert、单O留数及原LT读数保留所有角色，尚无前六系数无穷非零。
-- R24：所有大惰p及所有深度，固定个数独立原函数的除点值Kummer独立；非零tame角色数增长，但未选中原ω/ω^p，不能把全角色独立换成指定投影非零。
-- R26、R31：原C³是规范全局Massey/两圆分primitive之差，indeterminacy精确消去。η=+时U给Bockstein商基，Solomon导出p-unit给核；实际比例未算出。
-- R27、R29：原局部二阶有限商维数12，完整标记程序run47097178114的7、11两job成功。原P mod7首项C³、mod11首项C³Z+CZ³；两原正号二次系数均单位，PR整控制证四个通常主部均零。仅两素数；11的cubic仅知模11零，不是Qp值零。只保存脚本、参数、run与输出哈希。
-- R28、R34：全普通p的实际AH整塔类=原Robert整单位倍=global最大余子式。usual Sha[p]非零迫原残余二次矩全零；遗漏π的Euler可逆后，单barπ²上的指定原二次乘积为p幂。任一非幂证通常主部零。BSV正规化中心等价仍仅原regular密度1/8素类。
-- R32、R35：固定三函数Chow/Bloch类有整两点分布，分母统一但保留两moving项。原C³精确双Hilbert测度积分，经半线性反对称modp只余非Fp斜率level2差。U^600有vertical逆项抵消，不能独立充作非零。
-- R33：η=−惰支上两个Gaussian Bockstein独立，两原未除源的二维primitive中心差Xi(T)唯一；Q=b_p ord_q Xi，b_p是非零J=Q√−30003对数。§5（6ce89d95...）在B=(L[T]/T⁶)[c,z]/(c,z)²用两实际local primitive中心差d算locXi=d−κ(p)λ_J(d)/λ_J(p)。必须保留两个moving一阶。
+- R1–R19、R22、R25：共同除点域、通常Sha全深度比较、固定联合级数、原标记算子、四混合高度、U=ε^−15360与原R30003卷积、实际四CM对角类已付；无跨p非零。R18素集包含于R16，低jet不等于完整p曲率。
+- R20–R24：完整原P的ord≥s137+s219−1，同时无限迫≥7；整ac轴恒零，Q=(P/C)|ac=B137·ιA219−A137·ιB219，同时坏迫ord≥6。全部角色/下降/有限Hilbert与单O留数已付；固定个数原Robert值Kummer独立，但不选择原ω/ω^p。
+- R26/R31/R32/R35：原C³为规范全局Massey/两圆分primitive之差；η+时U给Bockstein商基，Solomon类给核。两点Bloch分布保留两个moving项；C³两Hilbert测度模p只余非Fp斜率level2，U交数竖直抵消未丢。跨p比例/中心差非零未付。
+- R27/R29：原有限二阶局部商维数12；完整标记run47097178114的7、11均成功。原P mod7首项C³、mod11首项C³Z+CZ³；真PR整控制给四个通常主部均零，仅两素数。11的cubic仅模11零。只保存程序/参数/run/输出哈希。
+- R28/R34：全普通p原Robert整塔类=AH整单位倍=global最大余子式；usual Sha[p]非零迫真实残余二次矩全零。π Euler可逆，单barπ²指定原二次乘积非p幂即整个通常主部零。BSV正规化中心比较范围仍是原regular密度1/8素类。
+- R33（§5补充6ce89d95）：η−惰支两Gaussian Bockstein独立，两个原未除源primitive中心差Xi唯一；Q=b_p ord_q Xi，b_p为J=Q√−30003非零对数。在B=(L[T]/T⁶)[c,z]/(c,z)²实际locXi=d−κ(p)λ_J(d)/λ_J(p)，必须保留两个moving一阶。
 - R36（5c1e0f2da4）：新增真J反圆分H，诱导到K为两原字符off-diagonal扩张。strict/full行列式D在Gaussian平面等于两原loc列det乘单位；Q=unit·∂C D，H−rC在w为非零unramified方向。不套J-ordinary/Katz主猜想。
 - R39（b18eefa48b）：真实symplectic/局部Lagrangian迫整个D(0,Z,H)=0。t_p=length H²_strict,tors为偶、≥s_a+s_b−2，t_p=h_a+h_b−|b_a−b_b|，Q=unit·Z^{t_p}h_c。t_p≤4即至少一条通常有限，不需h_c非零；跨p上界未付。
 - R42（921c411688）：每条大惰p原signed torsion Y满足τ=h−b=2h−ord A、dim(Y/ZY)=通常Sha余秩。因此通常有限⇔Y=0⇔ord A=2h，允许任意有限h；旧AH产品及母题简单零点范围直接引用。
@@ -49,9 +46,11 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R50（6eebf7bcd5）：p≡7 mod20 时 z=1 与 primitive ζ5 的真周期线性 Coleman 测试给完整第二 Tate 支的整 Λ 基。对全部局部单位的两个残余读数 A,H，G1 为(1,0)，Gζ 的第二值 ζ^p(1−ζ⁻²)²非零；不除 p 地检测所有原一次、二次项。尚无无穷原非零。
 
+- R51（本次）：固定f,F1,F2给原pure首位的阶p和Σ[fL²−2F1L/M+F2/M²]，精确系数(p−1)χ/(2π)。真实[π] trace在O无极点，唯一C2由Σr⁻²消去；原零、一阶矩消全部log常数。M=pU单位、L=log U/log(1+p)，外和无穷非零未付。
+
 ## 当前推进
 
-R53共同dyadic扭曲E274/E438参照的整数验证脚本及单job workflow已就绪，B=2000、scale=4096；等待公开Actions实跑后才登记相应计算结论。当前公开11个活跃job、私库0，新增一个10分钟上限job。
+R53验证脚本/workflow在694a1900ca发布（B=2000、scale=4096），Actions派发接口返回403；正用允许的仓库CI触发方式继续。实跑通过前不登记计算结论。
 
 继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43–R46全深惰/普通公式已付；继续全深矩的固定函数实现及真正跨p约束。
 
@@ -59,7 +58,7 @@ R53共同dyadic扭曲E274/E438参照的整数验证脚本及单job workflow已�
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 adb672e833a100ee6672804b694cc7bc2d9abcb7（台北22:20:51）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 29d6b6f8843effda06e7d1fa862424205f291917（台北22:29:27）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 
