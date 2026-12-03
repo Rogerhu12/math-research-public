@@ -83,3 +83,5 @@
 - [R9033：固定g独立深部加密并保持完整闭族几何](results/R9033-independent-deep-refinement-of-the-complete-fixed-metric-family.md)：旧深部真点≥1.23334730e−14，新完整深域≤8.166582e−15；同D、准确reach、材料界和全时谱误差保留，五时网格真实更新。全深自由表示仍在继续。
 
 - [R9034：固定实际倾角的全模全尾传输逆](results/R9034-an-all-mode-transmission-inverse-with-the-physical-angle-prescribed.md)：以幅度替换自由角度，Schur标量在真支非零；紧有限角区间除有限例外有两侧有界增广逆，仍须完成非线性匹配与几何估计。
+
+- [R9035：当前bf5e六极宏场的真升阶与闭球安装](results/R9035-the-actual-bf5e-polar-core-and-two-higher-closed-sphere-orders.md)：M6逐单项重合，M7/8固定度量全宏上界各严格低于前代真点；紧支撑安装保C²及整闭族所有几何界，真实空间次数可继续升。
