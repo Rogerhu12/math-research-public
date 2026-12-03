@@ -5,7 +5,7 @@ const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypt
 const sha=b=>crypto.createHash('sha256').update(b).digest('hex');
 const read=p=>JSON.parse(fs.readFileSync(p));
 function main(argv){
- const [sourceDir,jointFile,fieldFile,edgeFile,outDir,cacheDir]=argv;
+ const [sourceDir,jointFile,fieldFile,edgeFile,outDir,cacheDir,modeText=null]=argv;
  if(!outDir)throw Error('source-directory joint.json field.json original-edge.json output-directory');
  const src=path.resolve(sourceDir),get=f=>require(path.join(src,f)),out=path.resolve(outDir),cache=path.resolve(cacheDir||path.join(out,'local-matrices'));
  fs.mkdirSync(cache,{recursive:true});
@@ -24,9 +24,15 @@ function main(argv){
  const signature=[raw.R_hex,raw.W_hex,raw.z_mean_hex,raw.odd,raw.even,raw.x_odd_cos_hex,raw.y_odd_sin_hex,raw.z_even_cos_hex];
  const id=sha(JSON.stringify(signature)+'\n');
  if(id!==joint.canonical_sha256||binding.raw!==id||edge.binding.raw!==id||edge.field_sha256!==sha(fs.readFileSync(fieldFile))||binding.equator!=='free'||binding.radial_rule!=='lobatto6'||field.radial_rule!=='lobatto6'||!field.dense||!field.node_derivatives||field.final.f>2e-10||field.z.some(x=>x!==0))throw Error('Not the identical original free field');
- const K=field.K,d=2*K+1,modes=Array.from({length:36},(_,i)=>2*i+2),count=edge.rays,sub=edge.minimum_RK4_substeps||6;
+ const K=field.K,d=2*K+1,modes=modeText?modeText.split(',').map(Number):Array.from({length:36},(_,i)=>2*i+2),count=edge.rays,sub=edge.minimum_RK4_substeps||6;
+ if(!modes.length||new Set(modes).size!==modes.length||modes.some((m,i)=>!Number.isInteger(m)||m<2||m%2||(i&&m<=modes[i-1])||!raw.even.includes(m)||!raw.odd.includes(m-1)||!raw.odd.includes(m+1)))throw Error('Invalid explicit original raw mode list');
  if(count!==1024)throw Error('Require the paid 1024-ray original edge');
  const columns=[...modes.map(m=>['z',m]),...modes.map(m=>['p',m])];
+ const priorReport=path.join(out,'response.json');
+ if(fs.existsSync(priorReport)){
+  const old=read(priorReport);
+  if(old.field_sha256!==sha(fs.readFileSync(fieldFile))||JSON.stringify(old.columns)!==JSON.stringify(columns))throw Error('Use a distinct output package for another field or appended columns');
+ }
  const units=columns.map(([type,m])=>m>=64?(type==='z'?1e-13:1e-14):m>=50?(type==='z'?1e-11:1e-13):(type==='z'?1e-9:1e-11));
  const control=Array(K).fill(0);
  for(const [m,w]of Object.entries(joint.support_delta_hex)){const i=support.core_frequencies.indexOf(+m);if(i<0||i>=K)throw Error('Missing support');control[i]=shared.hex(w);}
@@ -64,7 +70,7 @@ function main(argv){
   }
   if(!tail.base){tail.base=cache.base;right=cache.right;}
   tail.M.push(cache.M);tail.N.push(cache.N);portData.set(cache.data,j*count*22);
-  process.stderr.write('original raw column '+(j+1)+'/72 checkpointed\n');
+  process.stderr.write('original raw column '+(j+1)+'/'+columns.length+' checkpointed\n');
   if(global.gc)global.gc();
  }
  fs.writeFileSync(path.join(out,'port-directions.f64.gz'),zlib.gzipSync(Buffer.from(portData.buffer)));
@@ -104,7 +110,7 @@ function main(argv){
   fs.writeFileSync(path.join(out,'directions.f64.gz'),zlib.gzipSync(binary));
  },provider),freeGeometry,structuredSolve,originalCell);
  if(cellIndex!==field.grid.length-1)throw Error('Incomplete original stage capture');
- const identity={binding,radial_rule:'lobatto6',dense_words_exact:true,field_sha256:sha(fs.readFileSync(fieldFile)),edge_sha256:sha(fs.readFileSync(edgeFile)),joint_sha256:sha(fs.readFileSync(jointFile)),count,sub,K,columns,units,source:sha(fs.readFileSync(__filename)),sources:Object.fromEntries(['shared_raw_shoulder.cjs','free_raw_joint_schur.cjs','free_equator_geometry.cjs','analytic_raw_cone_derivatives.cjs','lobatto6_shoulder_cell.cjs'].map(f=>[f,sha(fs.readFileSync(path.join(src,f)))]))};
+ const identity={binding,radial_rule:'lobatto6',dense_words_exact:true,field_sha256:sha(fs.readFileSync(fieldFile)),edge_sha256:sha(fs.readFileSync(edgeFile)),joint_sha256:sha(fs.readFileSync(jointFile)),count,sub,K,columns,units,selected_modes:modes,source:sha(fs.readFileSync(__filename)),sources:Object.fromEntries(['shared_raw_shoulder.cjs','free_raw_joint_schur.cjs','free_equator_geometry.cjs','analytic_raw_cone_derivatives.cjs','lobatto6_shoulder_cell.cjs'].map(f=>[f,sha(fs.readFileSync(path.join(src,f)))]))};
  const bundle={identity,dense:field.dense,stage_y:stageY,stage_matrices:stageFiles,stage_c:stageC,stage_profiles:field.grid.slice(0,-1).map((t,i)=>stageC.slice(1,3).map(c=>pr.at(t+c*(field.grid[i+1]-t)))),grid:field.grid,y:field.y,fy:body.fy.map(x=>Array.from(x)),u:body.u,meanShift:body.meanShift,free,projection,profileNodes:field.grid.map(t=>pr.at(t)),profiles,warp:{q0:Array.from(q0),q1:Array.from(q1),width:ww},equator:{frequencies:freq,coefficients:c},right,edge};
  fs.writeFileSync(path.join(out,'state.json.gz'),zlib.gzipSync(Buffer.from(JSON.stringify(bundle)+'\n')));
  fs.writeFileSync(path.join(out,'response.json'),JSON.stringify({...identity,endpoint,cone:tail})+'\n');
