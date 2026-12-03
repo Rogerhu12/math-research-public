@@ -7,11 +7,11 @@ name: Held10 bf82 paid field recovery and original high-layer spatial response
     inputs:
       paid_run_id:
         description: Run containing the paid original field or an interrupted response artifact
-        default: '47005103532'
+        default: '47031552223'
         required: false
       paid_artifact_id:
-        description: Artifact with the exact recorded 0d32 field or a saved bf82 recovery
-        default: '15679290012'
+        description: Artifact with saved recovery checkpoints and diagnostics
+        default: '15684172033'
         required: false
 permissions:
   contents: read
@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: 8b8bb7667a28f156b43ae3e515e0d1d5e07dc4ce
+  RULES_READ: 11358a4735a11dbf37d05cda82d6981b1a7d5ad1
   OPENBLAS_NUM_THREADS: '1'
   OMP_NUM_THREADS: '1'
   PYTHONUNBUFFERED: '1'
@@ -53,9 +53,17 @@ jobs:
     - uses: actions/download-artifact@v4
       with:
         github-token: ${{ github.token }}
-        run-id: ${{ inputs.paid_run_id || '47005103532' }}
-        artifact-ids: ${{ inputs.paid_artifact_id || '15679290012' }}
+        run-id: ${{ inputs.paid_run_id || '47031552223' }}
+        artifact-ids: ${{ inputs.paid_artifact_id || '15684172033' }}
         path: ${{ runner.temp }}/bf82-high-response
+        merge-multiple: true
+    - name: Consume the exact paid 988d K32 warm predecessor
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47003584090'
+        artifact-ids: '15673420540'
+        path: ${{ runner.temp }}/bf82-high-response/paid-988d
         merge-multiple: true
     - name: Read current original rules with a real pull
       run: |
