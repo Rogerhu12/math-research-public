@@ -60,3 +60,7 @@
 - 2026-12-03 22:54:52 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根审R1125实际CM点轨Gauss证明。σ仅在原点有p周期，避免全最大阿贝尔域的有限阶lift假设；整数U作用于p除点合法。G*G=p−N使高度恰p倍，R1124真实两点非tors与ĥ≪log²ℓ、Linnik多项式ℓ、BS固定域下界给全大p半长轨；quartic两Gaussian分支同时整除才给p除矛盾。未跨到原指定tame/Euler标量。执行器恢复后重建公开partial clone，22:53:56真实pull并核README无变。
 
 - 2026-12-03 22:59:48 UTC｜R1125首次发表遇共享磁盘写满，rebase未完成且后续pull误返0；所有push均拒绝，未改远端。保存原本地56f2bbf提交及完整稿，撤销该未完成rebase恢复原提交；仅移动本会话.git释放空间。脚本已加rebase状态与detached HEAD硬检查，并从初始HEAD比较README以覆盖失败fetch后的规则变化。继续真实pull及推送。
+
+- 2026-12-03 23:03:21 UTC｜根全文核R1126：真实p^B射线的T²类群残余障碍、rational strict格的非整特征值、BT正式发表源与BKO一般附录；再核pure π²到π的原Heisenberg矩阵、完整trace的Smith与ℓ处(jP)除点、同一ordinary Selmer核、point determinant恰B、Q半线性下降及p^{⌈2B/3⌉}整指数下界。保存完整至R1125交接后压缩当前入口，不撤旧open。原主目标未闭，继续双方向整范数。
+
+- 2026-12-03 23:06:52 UTC｜执行器重置中断R1126提交，API确认R1125已推、R1126未有；完整正文23480B及索引从scratch取回，归档交接从0561349远端逐字补回。重建public部分clone、只保新.git在shm，真实pull至c967ef42921416020dbdf9f742f55bc29fcc506c且两README无变，恢复待发表稿。

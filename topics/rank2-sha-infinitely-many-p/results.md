@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1126（已证明）**：[R1126：任意深原射线的完整迹核精确读取base Sha](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)。对每个大惰p及任意B，同一真实degree-p^B环类射线的所有pure因子解析秩一且whole通常Sha=k^d、π杀；完整trace kernel的Sha[t]长度恰base Sha[p^B]长度，Q上的实际λ-isogeny亦同。若base可除W-corank c>0，完整固定群指数≥p^{B−⌊B/(c+1)⌋}，c偶故≥p^{⌈2B/3⌉}。纯因子的一致指数不控制整增广格；继续寻找在同一完整群上的独立上界。
+
 - **R1125（已证明）**：[R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)。每个充分大研究p可取Linnik惰ℓ≪p^C、p∥ℓ+1，使每条原F的真实C_p点轨在固定K^ab/tors模p后的块长≥(p+3)/2。二次Gauss算子G*G=p−N及G=T^((p−1)/2)U+Φ_pV把短块化为高度ĥ(R)/p→0，与BS统一下界矛盾；仅要求σ在该点上周期p，不假全K^ab有p阶自同构。惰p保完整Fp²块；split给至少一Gaussian支，并有quartic的1/4与3/4互补加强。尚未给原完整tame/Euler中心或Robert终端导数。
 
 - **R1124（已证明）**：[任意固定数量的原moving CM节点在每大残余素数下本原](results/R1124-the-actual-moving-cm-node-images-are-primitive-at-every-large-residual-prime.md)。每条原F、任意固定k、所有充分大第一层ℓ，任何k个不同μ₄轨道的真实节点像End(A)独立，log Qbar独立。PT有限exemplary的真实étale分支落回Gaussian中心，保原标记。实际像全在同一K^ab且height≪log²ℓ；BS与index q^{k−1}的2k维Gaussian短向量给模λ本原（先商全部tors也成立），只需log²ℓ=o(q^{1/k})，q=Nλ。涵盖ℓ=p及ℓ≤p^C，split每个Gaussian因子和inert均可。整个轨道最小非零残余关系支撑趋∞，尚不替代完整tame/Euler中心。

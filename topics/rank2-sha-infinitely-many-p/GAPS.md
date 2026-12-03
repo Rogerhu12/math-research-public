@@ -178,3 +178,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 真实CM点的线性长度已付，原标量读数仍待连接
 
 [R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)对所有大p以原CM点及固定K^ab证明残余轨长≥(p+3)/2，允许先商全部tors；Gauss代数和BS高度下界均用于同一实际点。该结论控制增长支撑，但指定原tame投影、Robert单位到此点的整比较及终端Euler读数尚未付。不能以任意新局部泛函替代原指定p地方读数。
+
+## 任意深射线中的完整迹核
+
+[R1126](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)给实际W长度等式 length Sha(A_{p^B}/I)[s−1]=length Sha(E/I)[p^B]，以及真实Q-isogeny的同式。所有纯角whole群k^d不妨碍完整格中的高指数。若base Div非零，点格长度B与(W/p^B)^{c+1}的实际短正合列逼完整群指数≥p^{⌈2B/3⌉}；仍欠独立上界，不能以纯角已有限宣告base有限。

@@ -18,6 +18,8 @@ R1089：原权一一射线κ_ℓ≠0当且仅当整个usual Sha[p∞]有限。R1
 
 R1122已把原upper轨精确为r=p−h−1+ε，原先剩余的一格是1−ε。旧统一h<p/2+O(p/logp)对所有大惰p；指定central twist给density-one h≤(1/8+o)p及liminf h/p=0。长轨保完整指定角色，仍未达到terminal D/J。继续从这些实际点的global geometry或完整通常群间的真范数得到跨p限制。
 
+[R1126：任意深原射线的完整迹核精确读取base Sha](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)把同一governing条件升到任意B。全部pure的whole Sha仍仅k^d，但完整trace kernel Sha[t]精确读出base Sha[p^B]长度；bad可除corank c≥2时指数至少p^{⌈2B/3⌉}。须在**同一完整整迹核**给严格小于此斜率的独立指数上界，或真正新范数来源；纯因子投影的分母p^{B−1}不能省去。
+
 ## 三、真正横向小高度、原角与固定塔
 
 R1110每个大惰p有Linnik辅助ℓ的原scalar-line单位非p幂。R1111指定增长H_m角色有长轨，多个m不能合并为同一个fullΔ角色。R1112半维筛给无穷双惰p,ℓ、p∥ℓ+1、真Hall height o(p)和多个全阶Δ长轨，尚未指定完整ω末端。R1117两物理log坐标的2(p−1)个转移在Qbar独立，D/J特征0非零；需在可用射线精度内的估值界。R1116未Hall首导的非零密度不能搬进odd Hall迹，后者特征0首导全零。

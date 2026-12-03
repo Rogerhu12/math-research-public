@@ -6,7 +6,7 @@
 
 固定 E/Q 的 rank≥2，须对无穷不同 p 证明整个通常 Sha[p∞] 有限。固定有限族可；变曲线、有限样本、条件非零、只读可除商均不完成。
 
-[至R1123完整交接](HANDOFF-before-R1124-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
+[至R1125完整交接](HANDOFF-before-R1126-20261204.md)和[至R1121全部open](open-before-R1122-20261204.md)逐字保留此前结论、每个未解原输入、来源、执行器恢复及全部README读点，并接续R1117/R1112/R1104/R1095和最初接手归档。当前[results](results.md)、[open](open.md)、[GAPS](GAPS.md)给最新入口；不重做已登记结论。
 
 ## 当前真正前沿
 
@@ -18,6 +18,8 @@
 6. **旧open不撤销。** E389全p^m整点格与真实反向轴已R1096–R1097，变簇WC核未成固定base Div源。E137 proper、D4/两圈、纯轴、K=−7及全部原同域norm/cap问题见open逐字归档，禁止移换target field或不同角色。
 
 ## 最新证明与复核
+
+- [R1126：任意深原射线的完整迹核精确读取base Sha](results/R1126-arbitrary-cyclic-ray-depth-detects-the-whole-base-sha-in-the-full-trace-kernel.md)。每个B的同一真p^B射线全部pure解析秩1且whole Sha=k^d、π杀；完整A_{p^B}的Sha[t]长度等于base Sha[p^B]，Q-descended λ=[i](s−s⁻¹)保同一等式。由真实Sel_t含(W/p^B)^{c+1}且点群长度B，坏c≥2逼指数至少p^{⌈2B/3⌉}。未有独立上界。BT rational CM IMC正式Annals2026及DD parity官方源已根核，局部tuple/Smith/整数格全核。
 
 - [R1125：真实CM点的半长残余轨](results/R1125-quadratic-gauss-sums-force-half-length-orbits-of-the-actual-cm-point-images.md)。完整Gauss群环恒等、cyclotomic整除、任意Galois lift及BS高度矛盾已根审；全大p的真实p轨由Linnik和CM Cartan有界指数落实，原标记与μ₄分离保留。惰p整Fp²块长≥(p+3)/2，split有四次Gauss互补界。尚未付全tame/Euler中心，继续真实contraction。
 
@@ -33,20 +35,20 @@
 
 两库partial clone；私库仅本题QUEUE为本会话进行中，研究只写公开库。每小时且发表前真实pull，每次比较根/课题README；改变只读差异立刻执行。每条结论单独commit/push，nonFF立即pull --rebase再推，不force。三代理Astra ultra，专职全局代理不改派局部；数学计算只公开Actions；token只临时CLI不入文件/日志。
 
-22:37–22:52执行器HTTP502后再次清空本会话/dev/shm克隆；R1124已确认远端。完整待审稿保于scratch和会话文本。22:53已重建公开部分克隆于scratch/rank2-public真实目录，真实pull成功且两README无变；私库部分克隆已重建，首轮pull因pack错误待重试。22:56公开rebase因短暂磁盘满中断；其后pull虽返回0，仍留rebase状态，未有任何成功推送。已保存原提交、撤销未完成rebase并恢复原R1125提交；只把本会话两.git移到/dev/shm/rank2-e59f2d70/recovery-2259，证明工作树仍在scratch。发表脚本新增未完成rebase/游离HEAD检查。此前各次恢复及空间处理见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
+22:37执行器失效及22:56磁盘中断rebase已恢复，全部原稿、失败轮次和读点见至R1125交接。R1125已推0561349c01d7eeb61ef0e9227a1b58711e385ff4。两工作树在scratch/rank2-public和rank2-private，.git在/dev/shm/rank2-e59f2d70/recovery-2305（公开）。发表脚本已拒绝未完成rebase和游离HEAD；继续真实pull后按两README差异执行。私库最新重拉pack失败后进程被系统杀，正在减内存参数重试；最近成功pull仍22:31:51，QUEUE保持本会话进行中。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：d4db15d12af9360c667f8286e097dd990ee3592a；真实 pull：2026-12-03 23:00:43 UTC。
+公开已读：6c3417aaf7761d3a80ed149b7a9f1ae30330a225；真实 pull：2026-12-03 23:14:44 UTC。
 私库已读：08a5c284b97b6cf149ba09ca632226e4eb6ca5fb；真实 pull：2026-12-03 22:31:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 
-全部此前逐次pull读点已逐字保存在[至R1123交接](HANDOFF-before-R1124-20261204.md)，包括R1122四次nonFF重拉和22:25恢复pull。
-- 2026-12-03 22:31:51 UTC：私库重新partial clone后真实pull成功，两个README无变，QUEUE正确；已读08a5c284b97b6cf149ba09ca632226e4eb6ca5fb。
+全部此前逐次pull读点逐字保存在[至R1125交接](HANDOFF-before-R1126-20261204.md)，包括R1122四次重拉、执行器重建及R1125磁盘中断与恢复。
+- 2026-12-03 23:06:52 UTC：23:05执行器重置后恢复公开partial clone并真实pull，两README无变，已读c967ef42921416020dbdf9f742f55bc29fcc506c；R1126远端未有，已从完整草稿恢复，至R1125交接由远端已推0561349原文补回。
 
-- 2026-12-03 22:32:29 UTC：公开真实pull并核两README无变，已读7402458aa606ebc2b6f6ec6e0802e18cd7b00bd8。
-- 2026-12-03 22:53:56 UTC：公开重建部分克隆后真实pull，两README无变，已读a3b5d70fbb64da78ee81d45c9f6803108f11fba5。
-- 2026-12-03 22:56:12 UTC：pull返回0但此前磁盘中断留下未完成rebase；已核两README无变至5f60dd3a6e4d31969539acb1805104a4faf6fe55。该轮未成功推送，22:59已恢复原本地提交再重拉。
+- 2026-12-03 23:14:10 UTC：公开真实pull并核两README无变，已读3e3b13c4dbe7c84bcd777022f0fd57ea098b152c。
 
-- 2026-12-03 23:00:43 UTC：公开真实pull并核两README无变，已读d4db15d12af9360c667f8286e097dd990ee3592a。
+- 2026-12-03 23:14:19 UTC：公开真实pull并核两README无变，已读cf691b088b77c55497d619a4aeb7633691049a4a。
+
+- 2026-12-03 23:14:44 UTC：公开真实pull并核两README无变，已读6c3417aaf7761d3a80ed149b7a9f1ae30330a225。
 <!-- RULE_RECEIPTS_END -->
