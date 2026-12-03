@@ -30,7 +30,7 @@ jobs:
           PYTHONUNBUFFERED: '1'
         run: |
           python - <<'PY'
-          import datetime,json,os,re,signal,subprocess
+          import datetime,json,os,re,signal,subprocess,time
           from pathlib import Path
           TOPIC='topics/visible-flex-new-mechanism'
           EXPECTED={'README.md':'b9484a599d60e395cafa7258690df32bca330fc2',TOPIC+'/README.md':'54ea7190110fd3437ef032ea4d51363d401ac264'}
@@ -40,8 +40,10 @@ jobs:
           stage=os.environ['STAGED_BRANCH']
           if stage != 'main' and not re.fullmatch(r'astra-4fe8b2c7-[a-z0-9-]+',stage):raise ValueError('Unknown authorized staging branch')
           env=dict(os.environ)
-          env.update(GIT_CONFIG_COUNT='2',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
-           GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',GIT_TERMINAL_PROMPT='0')
+          env.update(GIT_CONFIG_COUNT='5',GIT_CONFIG_KEY_0='credential.helper',GIT_CONFIG_VALUE_0='',GIT_CONFIG_KEY_1='credential.helper',
+           GIT_CONFIG_VALUE_1='!f() { printf "%s\\n" "username=x-access-token" "password=$MR_TOKEN"; }; f',
+           GIT_CONFIG_KEY_2='gc.auto',GIT_CONFIG_VALUE_2='0',GIT_CONFIG_KEY_3='maintenance.auto',GIT_CONFIG_VALUE_3='false',
+           GIT_CONFIG_KEY_4='fetch.writeCommitGraph',GIT_CONFIG_VALUE_4='false',GIT_TERMINAL_PROMPT='0')
           def run(cwd,*args,check=True):
            visible=args[0] in ('clone','fetch','pull','push')
            if visible:print('GIT_BEGIN',args[0],utc(),flush=True)
@@ -80,14 +82,33 @@ jobs:
             # Keep the remote staging history; only synchronize this disposable clone from fetched main.
             report['content_identical_staging_base']=fork
             git(public,'switch','--detach','FETCH_HEAD')
-           git(base,'clone','--filter=blob:none','--depth=1','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
+           # Public synchronization is independent of availability of the private repository.
+           if stage=='main':
+            first=run(public,'pull','--rebase','--no-autostash','origin','main',check=False)
+            first_head=git(public,'rev-parse','HEAD')
+            first_blobs={p:git(public,'rev-parse','HEAD:'+p) for p in EXPECTED}
+            report['public_before_private']={'after_actual_pull':first_head,'public_utc':utc(),'returncode':first.returncode,'public_readme_blobs':first_blobs}
+            checkpoint();print('PUBLIC_PULL_BEFORE_PRIVATE '+json.dumps(report['public_before_private'],ensure_ascii=False,separators=(',',':')),flush=True)
+            if first_blobs!=EXPECTED:raise ValueError('Public README changed after the independent pull; read its diff')
+            if first.returncode and git(public,'diff','--name-only','--diff-filter=U'):
+             raise RuntimeError('The clean public synchronization requires a substantive rebase conflict review')
+           git(base,'clone','--filter=blob:none','--depth=64','--sparse','--branch','main','https://github.com/Rogerhu12/math-research.git',str(private))
            git(private,'sparse-checkout','set','--no-cone','/README.md','/QUEUE.md')
-           private_pull=run(private,'pull','--rebase','--no-autostash','origin','main',check=False)
-           phead=git(private,'rev-parse','HEAD');pblob=git(private,'rev-parse','HEAD:README.md');ptime=utc()
-           report['private_pull']={'private_after_actual_pull':phead,'private_utc':ptime,'private_root_blob':pblob}
-           checkpoint()
-           if pblob!=PRIVATE:raise ValueError('Private root README changed; read its actual private diff before publishing')
-           if private_pull.returncode:raise RuntimeError('Private pull failed after checking its README: '+private_pull.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:])
+           report['private_pull_attempts']=[]
+           for attempt in range(3):
+            private_pull=run(private,'pull','--rebase','--no-autostash','origin','main',check=False)
+            phead=git(private,'rev-parse','HEAD');pblob=git(private,'rev-parse','HEAD:README.md');ptime=utc()
+            row_private={'private_after_actual_pull':phead,'private_utc':ptime,'private_root_blob':pblob,'returncode':private_pull.returncode}
+            report['private_pull_attempts'].append(row_private);checkpoint()
+            print('PRIVATE_PULL_ATTEMPT '+json.dumps(row_private,separators=(',',':')),flush=True)
+            if pblob!=PRIVATE:raise ValueError('Private root README changed; read its actual private diff before publishing')
+            if not private_pull.returncode:
+             report['private_pull']={k:v for k,v in row_private.items() if k!='returncode'};break
+            report['private_last_stderr']=private_pull.stderr.replace(env.get('MR_TOKEN','unused-secret'),'<redacted>')[-2000:]
+            checkpoint()
+            if git(private,'diff','--name-only','--diff-filter=U'):raise RuntimeError('The clean private repository has a substantive rebase conflict')
+            if attempt<2:time.sleep(5*(attempt+1))
+           if private_pull.returncode:raise RuntimeError('Private pull retried after every README check: '+report['private_last_stderr'])
            rows=[l for l in (private/'QUEUE.md').read_text().splitlines() if l.lstrip().startswith('|') and 'visible-flex-new-mechanism' in l]
            if len(rows)!=1 or '进行中' not in rows[0] or 'Astra-new-mechanism-4fe8b2c7-20261202' not in rows[0]:raise ValueError('Queue no longer records this ongoing session')
            own_unpublished_sync_commit=False
@@ -177,3 +198,5 @@ jobs:
 # Native synchronization only. Timeout results still pass through the post-pull README checks.
 
 # Main hourly synchronization request 2026-12-03 02:39 UTC; zero scientific evaluations.
+
+# 2026-12-03: synchronize public main before private retries; disable automatic maintenance in disposable partial clones.
