@@ -97,7 +97,7 @@ def run(d,opt,save_ring):
             integral_error=[shape_error,E_I,E_J];node_errors=[node_error,N_I,N_J]
             site=[];maxima=[zero]*3
             for i in range(A+1):
-                P=native[0][i].derivative()(var)/dt
+                P=native[0][i].derivative()(var)*(1/dt)
                 U=native[1][i](var);U2=native[2][i](var)
                 zz=(aa*U2+bb*P).integral()*h+Z[i]
                 wp=(zz+kap[i])*cc*P-dd*U*U+ee
