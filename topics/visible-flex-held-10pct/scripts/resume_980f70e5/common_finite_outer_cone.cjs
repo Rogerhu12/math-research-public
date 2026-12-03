@@ -45,6 +45,20 @@ function boundaryFrame(raw){
     physical:[X,Vr,Vp,RR,RP,PP],shoulder:[X,Vr.map(x=>rs*x),Vp,RR.map((x,k)=>rs*rs*x+rss*Vr[k]),RP.map(x=>rs*x),PP]};
  };
 }
+
+/* The older fixed-profile enclosure for its meridian length is widened outwards in decimal. */
+function fixedSection(raw){
+ const {sd,q}=require("./common_finite_collar_frenet.cjs");
+ const R=sd(raw.R_hex),W=sd(raw.W_hex),E=q(1).add(W.pow(2));
+ const cut=sd("0x1.984e289359ef9p+0"),den=1n<<180n,n=(E.n*den*den+E.d-1n)/E.d;
+ let root=1n<<BigInt(Math.ceil(n.toString(2).length/2));
+ for(;;){const step=(root+n/root)/2n;if(step>=root)break;root=step;}
+ const upper=q(root*root<n?root+1n:root,den),lower=E.div(upper);
+ const meridianLo=q(19162102857354484n,10000000000000000n),meridianHi=q(19162102857354492n,10000000000000000n);
+ const rLo=R.add(meridianLo.sub(cut).div(upper)),rHi=R.add(meridianHi.sub(cut).div(lower));
+ return {r:[rLo.toString(),rHi.toString()],minus_r_s:[q(1).div(upper).toString(),q(1).div(lower).toString()],r_ss:"0/1"};
+}
+
 if(require.main===module){
  const fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
  const read=p=>JSON.parse(fs.readFileSync(p)),hash=s=>crypto.createHash("sha256").update(s).digest("hex");
@@ -55,7 +69,7 @@ if(require.main===module){
  const {install,canonical}=require("./joint_cap_extended_dirichlet.cjs"),raw=install(read(base),ctrl,read(signed)),id=hash(JSON.stringify(canonical(raw))+"\n");
  if(id!=="988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278")throw Error("Wrong shared curve");
  const r=rest.length?Number(rest[0]):.6156127417091892,rs=rest.length===3?Number(rest[1]):-.9979613885149055,rss=rest.length===3?Number(rest[2]):0;
- const point=boundaryFrame(raw),data={canonical_curve:id,full:bounds(raw),sample_qualification:"Floating centers of the analytic formulas. Default r and r_s reproduce the original shoulder profile quadrature.",sample:[0,Math.PI/4,Math.PI/2].map(a=>point(r,a,rs,rss))};
+ const point=boundaryFrame(raw),data={canonical_curve:id,full:bounds(raw),exact_fixed_section:fixedSection(raw),sample_qualification:"Floating centers of the analytic formulas. Default r and r_s reproduce the original shoulder profile quadrature.",sample:[0,Math.PI/4,Math.PI/2].map(a=>point(r,a,rs,rss))};
  fs.writeFileSync(out,JSON.stringify(data)+"\n");
 }
-module.exports={bounds,boundaryFrame};
+module.exports={bounds,boundaryFrame,fixedSection};
