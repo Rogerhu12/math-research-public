@@ -536,7 +536,7 @@ $$
 
 ### 11.2 手持循环、相位与松手的实际结果
 
-16条L1往返保留；L2已有14条原生完整圈，共2030加载态、128个去重释放，余两条0.8 mm同步端原圈仍继续。L2原壳空间(16,128,12,8)、接触(48,1536)、罚刚度128 N/mm³、5°角步。**完成原生整圈不等于通过源平衡与位移空间2%验收。** 原0.2/0.4各工况、释放、相位偏离和前级失败逐字保留在[本批前历史](notes/HAND_SOURCE_AND_LOOPS_HISTORY_before_batch42_4f20805d.md)，不重求这些已存原态。[逐工况缺口](notes/global_4f20805d/GAPS.md)
+16条L1往返保留；L2已有15条原生完整圈，共2175加载态、136个去重释放，只余0.8 mm固定指距／同步端原圈继续。最新弹指／同步端的145+8及153次读回已由原run与stage小件相互核对，其逐量合格数仍待工件内独立接收。[第15圈原实收](results/contact_h080_compliant_sync_original_native_stage_4f20805d.json)L2原壳空间(16,128,12,8)、接触(48,1536)、罚刚度128 N/mm³、5°角步。**完成原生整圈不等于通过源平衡与位移空间2%验收。** 原0.2/0.4各工况、释放、相位偏离和前级失败逐字保留在[本批前历史](notes/HAND_SOURCE_AND_LOOPS_HISTORY_before_batch42_4f20805d.md)，不重求这些已存原态。[逐工况缺口](notes/global_4f20805d/GAPS.md)
 
 | 厚度 / mm | 指距／下端 | 原生每指力峰 / N | 原生矩绝对峰 / N·m | 最小二维瓣幅比 |
 |---|---|---:|---:|---:|
@@ -605,14 +605,14 @@ $$
 | 0° | 自然A | +∞ | 不适用 | 零能自然态 | 非负Koiter能量 |
 | 30° | 48环，K33 | 0.02789152319 | 20.411866% | 1096 | [实收](results/free_shell_fold_a30_actual_48ring_K25_to_K33_source_received_4f20805d.json) |
 | 45° | 48环，K33 | 0.02061849911 | 18.839043% | 1096 | [实收](results/free_shell_fold_a45_actual_48ring_K25_to_K33_source_received_4f20805d.json) |
-| 60° | 48环，K33 | 0.01760400772 | 18.5330% | 1096 | [实收](results/free_shell_fold_a60_actual_48ring_K25_to_K33_source_received_4f20805d.json) |
+| 60° | 48环，K49 | 0.01656162089 | 6.293990% | 1624 | [实收](results/free_shell_fold_a60_actual_48ring_K33_to_K49_source_received_4f20805d.json) |
 | 90° | 64环，K65 | 0.01474230273 | 1.352442%，本K轴通过 | 2152 | [实收](results/free_shell_fold_a90_source64_actual_K65_center_received_4f20805d.json) |
 
-临界厚度的门比较h_c本身。两个临界中心的h不同，其能量差含真实厚度效应；未单独验收的中心能量/应变仅列为读数。固定h下E(C)、应变和能垒仍逐量保留2%门。原48环30°/45°已返回各自K33，和60°一样从自己的真实K33继续K49，64环90°停在已过门的K65，接着核本场实际上下侧；不把另一材料环的原生中心接成同一空间序列。新中心的角峰与实际上下侧各核自己的场，旧K33的512角峰不会冒作K49证据。[逐级数值、源方程及谱原记录](notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md)
+临界厚度的门比较h_c本身。两个临界中心的h不同，其能量差含真实厚度效应；未单独验收的中心能量/应变仅列为读数。固定h下E(C)、应变和能垒仍逐量保留2%门。原48环30°/45°从各自真实K33继续K49；60°已返回自己的K49，h轴未过，下一必要经向级为K65，64环90°停在已过门的K65，接着核本场实际上下侧；不把另一材料环的原生中心接成同一空间序列。新中心的角峰与实际上下侧各核自己的场，旧K33的512角峰不会冒作K49证据。[逐级数值、源方程及谱原记录](notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md)
 
 ![冻结原17个临界中心的原生与源积分空间序列](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/free_fold_original_and_source_ring_resolution_4f20805d.png)
 
-本图冻结17个已签名中心，原生/源积分分面，48/64材料环用不同标记，仅同方位、同环、同规则连线；新60°K33与90°K65值列上表，未混入旧图。作图没有新平衡或积分。[图与CSV哈希](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/fold_figure_receipt.json) · [旧23点图原来源](figures/figure_sources_4f20805d.json)。
+本图冻结17个已签名中心，原生/源积分分面，48/64材料环用不同标记，仅同方位、同环、同规则连线；最新30°/45°K33、60°K49与90°K65值列上表，未混入旧图。作图没有新平衡或积分。[图与CSV哈希](results/runs/47114020726/extension-1-H060-full90-actual-L3-to-L4-two-peak-bands/output/fold_figure/fold_figure_receipt.json) · [旧23点图原来源](figures/figure_sources_4f20805d.json)。
 
 ### 11.4 厚度缩放、方位循环与薄壳极限的判据
 
@@ -620,7 +620,7 @@ $$
 $
 U(X;h)=h\,\mathcal M(X)+h^3\mathcal B(X).
 $
-这里 $\mathcal M,\mathcal B$ 含已指定的 $E,\nu$ 与几何。重新最小化后 $X$ 随厚度改变，故最优场的两项能量不必各自仍服从一次、三次幂律。旧五厚度固定场重加权及能量指数保存在[厚度与验收旧段](notes/AMPLITUDE_ACCEPTANCE_HISTORY_0745_4f20805d.md)；它们不能把未通过独立驻点核对的端点能差升格为真实激活能垒。
+这里 $\mathcal M,\mathcal B$ 含已指定的 $E,\nu$ 与几何。重新最小化后 $X$ 随厚度改变，故最优场的两项能量不必各自仍服从一次、三次幂律。旧固定场重加权及五厚度原生读数、能量指数保存在[厚度与验收旧段](notes/AMPLITUDE_ACCEPTANCE_HISTORY_0745_4f20805d.md)；它们不能把未通过独立驻点核对的端点能差升格为真实激活能垒。
 
 规定等距族的已接受弯曲能垒直接按 $h^3$ 使用，没有重算：
 
@@ -634,7 +634,7 @@ $
 
 这些数源自run46709564962及[已存厚度后处理](results/thickness_scaling_reference_c813950b.json)。自然A处于B形状的参考能为 $0.04719183428(h/0.6\,\mathrm{mm})^3$ J，约为规定族能垒的0.2796634倍。这个比值不随厚度变：B是另一等距比较形状，不能据它较低的能量判断从满瓣幅能否无垒到达，更不能直接断言B是自由释放后的驻点。[原A/B能量](results/runs/46709564962/phase-fine/phase_summary_n512_g4.json)
 
-应检验的薄壳比值是实际高幅局部谷到相邻鞍点的激活能 $\Delta U_{\rm esc}(h,\alpha)$，除以上表规定族弯曲能垒。固定非等距中间形状的膜能占比随减薄按 $h^{-2}$ 相对增大；但路径可随厚度变化，不能以这一缩放代替实际鞍点。当前还没有通过完整空间核对的 $\Delta U_{\rm esc}$ 或各方位 $h_c$，因此不以“零幅减30°低谷”的端态能差填这个比值。当前四个非零角最新源中心的高幅折点候选约为0.01474–0.02789 mm，均显著低于0.6 mm，也低于本题最薄的0.1 mm。故所有这些离散样本均把0.6 mm放在高幅支折叠后的厚侧；物理阈值仍未过空间2%，也不能把30°失去满幅误写成必然塌到零。不同材料环的原生数不是纯K收敛序列。[各源及原生小件身份](notes/global_4f20805d/GAPS.md)
+应检验的薄壳比值是实际高幅局部谷到相邻鞍点的激活能 $\Delta U_{\rm esc}(h,\alpha)$，除以上表规定族弯曲能垒。固定非等距中间形状的膜能占比随减薄按 $h^{-2}$ 相对增大；但路径可随厚度变化，不能以这一缩放代替实际鞍点。当前还没有通过完整空间核对的 $\Delta U_{\rm esc}$ 或各方位 $h_c$，因此不以“零幅减30°低谷”的端态能差填这个比值。当前四个非零角最新源中心的高幅折点候选约为0.01474–0.02789 mm，均显著低于0.6 mm，也低于本题最薄的0.1 mm。故所有这些离散样本均把0.6 mm放在高幅支折叠后的厚侧；完整阈值尚待必要空间与实际两侧核对（90°经向K轴已过2%），也不能把30°失去满幅误写成必然塌到零。不同材料环的原生数不是纯K收敛序列。[各源及原生小件身份](notes/global_4f20805d/GAPS.md)
 
 α=0°的自然A以零能及非负总能单列；其余四角的实际最新源中心、相邻h差及未过项见第11.3表。原K21和各K25源方程、截面谱与两套材料环的历史分别保留，不混为一条收敛序列。[原记录](notes/FOLD_CENTER_HISTORY_before_batch38_4f20805d.md)
 
@@ -683,9 +683,13 @@ H150/0.1和0.6 mm原K25各250固定幅+146方位态及全部父链已正式接�
 | 30°自由幅原谷分支 | L3 | 0.03406582338 | 0.001125289203 | 0.03294053418 | 0.0008290589935 | 0.004710416486 |
 | 90°固定零幅 | L3 | 0.04379475890 | 0.001418758605 | 0.04237600029 | 0.0009810784769 | 0.005220235120 |
 
-满幅L4幅反力17.33186053 N不是手指力，至B自然面积配准RMS为3.61482962 mm。低幅30°的C=4.333550918 mm、C/C0=.482716622、力矩.06929389246 N·m、至B的RMS1.72786807 mm；固定零幅至B为.03472397018 mm，接近而不等于B，其两谐波反力(−8.741965559,+5.16e−9) N仍非零，故不是完全自由壳驻点。两低幅真x分别2468daf77dcc51fd27b33eb12dc9b4aa78ebd94697892cab3b0f24b9140131df、dbff12348a432c9b6d558946bcba463c6b0734c5fa82230861802b09ea293eae；未求变形完整谱前不把“原谷分支”升格为本级已证局部极小。[满幅L4正式回执](results/free_shell_H060_full90_L3_L4_actual_received_4f20805d.json) · [30°L3原结果](results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/well30_L3_result.json) · [零幅L3原结果](results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/zero90_L3_result.json)
+满幅L4幅反力17.33186053 N不是手指力，至B自然面积配准RMS为3.61482962 mm。低幅30°的C=4.333550918 mm、C/C0=.482716622、力矩.06929389246 N·m、至B的RMS1.72786807 mm；固定零幅至B为.03472397018 mm，接近而不等于B，其两谐波反力(−8.741965559,+5.16e−9) N仍非零，故不是完全自由壳驻点。两低幅真x及原NPZ的逐SHA、各自源余力与逐面差见[正式JSON](results/free_shell_H060_two_low_L2_L3_actual_received_4f20805d.json)和[四规则行CSV](results/free_shell_H060_two_low_L2_L3_actual_received_4f20805d.csv)；未求变形完整谱前不把“原谷分支”升格为本级已证局部极小。[满幅L4正式回执](results/free_shell_H060_full90_L3_L4_actual_received_4f20805d.json) · [30°L3原结果](results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/well30_L3_result.json) · [零幅L3原结果](results/runs/47122671430/extension-1-H060-actual-L2-zero-well-to-broad-L3-plus-H080-archive/output/zero90_L3_result.json)
 
 L2五条近满幅段8个新态已过本级双源驻点及物量门。后续11内段/方位点中10个双源驻定；30°谷向35°、40°和反向25°、20°已返回，真实45°近零场仍有4.768e−5余力。新补算直接对该失败x作C=S=0活动截面源校正并读相位单边KKT，不用另一个同能零场替换其历史；从自然A的前向5°/10°/15°单独续接，不能将旧30→25→20反向段冒充前向。[真实11点及失败场](results/free_shell_H060_original48_L2_interiors_phase_received_4f20805d.json) · [活动截面参数](parameters/amplitude_H060_phase45_actual_active_correction_4f20805d.json)
+
+另有五条高幅连续段的61个实际新点已返回：0°/30°/60°各i2…11，45°i2…22、90°i2…11。各自真i1父链、段内每条实际x和两套源驻点/物量已核，61点本级源门均过；全路径的位移空间、截面稳定性与独立中尾段连接尚未统一验收。0°这一段幅反力为负，30°/60°为正，只据实际采样和反力说明当前方向，不把有限采样说成点间严格单调的证明。[0/30/60三段JSON](results/free_shell_H060_original48_L2_from_i1_a0_a30_a60_received_4f20805d.json) · [45/90两段JSON](results/amplitude_H060_a45_90_actual_L2_from_i1_within_segment_4f20805d.json)
+
+三个锚下一步保持各自已过的经向层，独立增加M5→7：满幅L4从3711到5055笛卡尔坐标，低幅L3从3447到4695；六刚体规范与原幅/方位控制随后在该空间施加。最大自然H0仅装一次，低幅取精确主子空间，旧M5主子块核真实已存H3。新完整方向和旧子空间余力分别验；自然矩阵只作度量，未求变形谱不称局部极小。若实际x逐字等于旧场零嵌入且新源回放一致，直接沿用旧场已过的峰读取；场改变才新读全域峰。[真实三亲与参数](parameters/amplitude_H060_actual_three_anchors_M7_4f20805d.json)
 
 原L2零幅解析50°–130°的17射线候选及旧K17整弧证据原样保留；它们是对应原场的结论，不自动转给新L3。只有实际历史到达那个场且相应截面稳定性通过，才接入循环。45°一阶符号未分辨。[L2同场解析转换](results/free_shell_H060_L2_common_zero_arc_4f20805d.json) · [本次更新前的旧数与状态](notes/FREE_LOW_ANCHORS_HISTORY_before_batch42_4f20805d.md)
 

@@ -1,0 +1,48 @@
+{
+  "schema": "q151-M12-to-M16-at-signed-K24-outgoing30-v1",
+  "fixed_K": 24,
+  "target_M": 16,
+  "anchor": {
+    "kind": "K24-M12-terminal-30",
+    "direction": "increasing",
+    "index": 6,
+    "registered_parent_x_sha256": "b3391daff4e78b9c37498dfa5b7acad4150033d37f72805733479c90b6cb911c",
+    "run": "47114020726",
+    "case": "contact-F15-outgoing30-K24-M8-to-M12",
+    "source_sha": "901854f041e1de98959391078257000ba3806681",
+    "producer_sha256": "7393d6ca7d5355abea7a728edbe2db116ce4fc6fb13fea34e72c281484788e56",
+    "receipt_path": "results/runs/47114020726/extension-1-contact-F15-outgoing30-K24-M8-to-M12/run.json",
+    "receipt_sha256": "d0765486c67584af148ba9b5d6656626ff62e32afc694c7d722e4eb680f2cee2",
+    "artifact_id": 15734561978,
+    "zip_bytes": 41382455,
+    "zip_sha256": "bd1d62cf2f646b47d13f46a636c7ad76f148fa4d09e46908d340c32439796f6e",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "00b9da5cb56d43cd4c5b514bdb0a07d71f80089b122501d70a51ccd8db85ee89",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "33da773e3b6cbbc2f5254ce5517c73e4bbcb963e55abade5d102549e34928868",
+    "endpoint": "completed/6f09c03db365168fd6a37f10e47f8c953d3b0f854d5eb8b082907c9883d480c4.npz",
+    "endpoint_sha256": "6f09c03db365168fd6a37f10e47f8c953d3b0f854d5eb8b082907c9883d480c4",
+    "x_sha256": "83c31e1586be04893408d7910421038fb03bd02611500a5becf3d2345d962302",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.03509241200134659,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 12,
+      "theta_deg": 29.999999999999996,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "fe80c6279846e230313320fee4e835b11262c5b508a1d1b441b089324b289041",
+      "W_sha256": "7b54dbba639abf20035ee54fe61813ab48611301a41e9940b69b26b476bc73f0"
+    }
+  },
+  "terminal_loader_sha256": "caee57bec8d25d412e9a6c40594aac71401e9341ec3c7ba67d26596688f1e5e4",
+  "order_map_sha256": "3b09f93054a9022f1bfe2e76de1ad5fcad5d12482119639440ef775bf9dc4581",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "scope": "The signed K24/M12 field is kept without projection in the first 1809 columns. Only circumferential harmonics 13 through 16 are added (576 columns), with both real phases, each Cartesian component and all existing 24 radial modes. Compare the support, shell energy, two-component shape, indentation and globally resolved strain at the measured outgoing 30-degree hand. Current quadrature and stiffness are retained."
+}
