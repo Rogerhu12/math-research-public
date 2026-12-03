@@ -1,0 +1,73 @@
+{
+  "schema": "q151-two-independent-archive-receptions-and-one-analytic-F5-calculation-v1",
+  "stages": [
+    {
+      "name": "verify-only-D150-K25-and-two-returned-native-folds",
+      "script": "receive_D150_K25_and_new_native_folds_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/D150_K25_and_returned_native_folds_4f20805d.json",
+        "--plan-sha",
+        "7ee2812c67fc8e4879c1ed5540e204cf8a709a0a1257e83db85ba52ee1725c23"
+      ],
+      "kind": "receipt_only",
+      "subdirectory": "free_originals",
+      "script_sha256": "76387760a5d79278b3ee6b9582f2874c25e43d72d6151032785c43cadc0ae8aa",
+      "inputs_sha256": {
+        "parameters/D150_K25_and_returned_native_folds_4f20805d.json": "7ee2812c67fc8e4879c1ed5540e204cf8a709a0a1257e83db85ba52ee1725c23"
+      }
+    },
+    {
+      "name": "receive-h020-fixed-free-only",
+      "script": "contact_held_physical_readback_received_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/contact_h020_fixed_free_returned_archive_4f20805d.json",
+        "--plan-sha256",
+        "74ac64c0ea5e21abc325924bfd7271b8dbaacc883553c55b9aa4e4564e35e1b7",
+        "--include-original-compact",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ],
+      "kind": "receipt_only",
+      "subdirectory": "held_h020ff",
+      "script_sha256": "e94fbfd6ac1b73b0bead687f4db70a4a0737128657d5062e49fa5c4a2e23d1bb",
+      "inputs_sha256": {
+        "parameters/contact_h020_fixed_free_returned_archive_4f20805d.json": "74ac64c0ea5e21abc325924bfd7271b8dbaacc883553c55b9aa4e4564e35e1b7"
+      }
+    },
+    {
+      "name": "H010-K41-alpha5-single-true-F5-direction",
+      "script": "amplitude_one_true_F5_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_phase5_one_true_F5_4f20805d.json",
+        "--plan-sha",
+        "17878cb9e51edc1c0324ebd5efbf9d81f4925916f8ef36c9a72385beaf2ca2e9",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
+      ],
+      "kind": "physical",
+      "subdirectory": ".",
+      "script_sha256": "18937ceba7ee6ba57d56ca46cd799f8f0a44022187f514a7ca4740c9b3c37e8d",
+      "inputs_sha256": {
+        "parameters/amplitude_phase5_one_true_F5_4f20805d.json": "17878cb9e51edc1c0324ebd5efbf9d81f4925916f8ef36c9a72385beaf2ca2e9",
+        "scripts/single_F5_material_direction_4f20805d.py": "e2c4e15dd5093b2dc05ba639b81f02ab76ba9d91ff2cd06e9a7c07ebd6a00999",
+        "scripts/single_F5_natural_rank_4f20805d.py": "515c485830a6c3a0867c1efb44a40315526c2bd73ae8a1d0149d48962d559d89",
+        "scripts/phase_fixed_marker_bounds_4f20805d.py": "d0b0abec045d82297fb2c637ac279252356f3e17c5b91d75cc832c9b16baff6e"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "H010-K41-alpha5-single-true-F5-direction",
+  "script": "amplitude_one_true_F5_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_phase5_one_true_F5_4f20805d.json",
+    "--plan-sha",
+    "17878cb9e51edc1c0324ebd5efbf9d81f4925916f8ef36c9a72385beaf2ca2e9",
+    "--minutes",
+    "255",
+    "--max-steps",
+    "55"
+  ]
+}

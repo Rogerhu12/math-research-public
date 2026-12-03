@@ -1,0 +1,115 @@
+{
+  "schema": "q151-actual-h020-fixed-free-completed-producer-receipts-v1",
+  "run": "47024586442",
+  "case": "resume-contact-h020-fixed-free-L2",
+  "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+  "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+  "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+  "artifact_id": 15702469732,
+  "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+  "job_id": 144029934625,
+  "zip_bytes": 1362568,
+  "wrapper_sha256": "d7ef805d4e7588c0d28dfe68daa8c2a8bebc3e4af0ef4014621f6197ab96720d",
+  "resume_sha256": "030bae918d9403e263feba077de26b25057758219aa902bf3200e70bd168c5e6",
+  "raw_replay_sha256": "fbf60ba2de25965d459eb1c682bf665c7e2bf26dd7a3a6c6cf27a6085dd71c85",
+  "original_parent": {
+    "manifest_sha256": "ebe8746387d3ac4b013efc5cb309bf865b250e390f4780c9795ec3cb1d182984",
+    "source_run": "46926975423",
+    "case": "contact-h020-fixed-free-L2",
+    "frozen_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "parent_receipt_sha256": "961e2f03566e630e725ab515d270ff4ffb67bcd076f9017e4c092baa7b2c94a0",
+    "artifact_id": 15675139739,
+    "zip_sha256": "a23575dfbd231fc9b27a7feea36baf6bea82a6284bfd4a5c0c07d5ba30966012",
+    "parent_npz_sha256": "3309e31f9e99b86d33340f58c623c0694e52b91c8b745324eb32e4b030003464",
+    "adapter_sha256": "c41404b8dc336aadc58c379d97af8223b1d05b4aa3d63c31ea73e651a8a4a710"
+  },
+  "stages": {
+    "run": "done",
+    "adapter": "completed"
+  },
+  "physical_scope": {
+    "wall_mm": 0.2,
+    "gap": "fixed",
+    "lower_pole": "free",
+    "nr": 16,
+    "nt": 128,
+    "K": 12,
+    "M": 8,
+    "phase_step_degrees": 15,
+    "control_increment_degrees": 5,
+    "finger_rule": [
+      48,
+      1536
+    ],
+    "penalty_N_mm3": 128
+  },
+  "prefix_rows": 88,
+  "prefix_verified": true,
+  "original_last_index": 87,
+  "original_replay": {
+    "index": 87,
+    "theta_deg": 285,
+    "direction": "decreasing",
+    "x_sha256": "890ba94677dde908a9d4cc638062659983bfeb823239263c565ed88bf2343920",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "evaluated": {
+      "membrane_J": 0.002220554632116811,
+      "bending_J": 0.005377140694134594,
+      "contact_J": 0.00001979219970949955,
+      "finger_J": 0,
+      "total_potential_J": 0.007617487525960905,
+      "drive_torque_Nm": -0.03929772882775109
+    },
+    "value_differences": {
+      "membrane_J": 0,
+      "bending_J": 0,
+      "contact_J": -1.6940658945086007e-20,
+      "finger_J": 0,
+      "total_potential_J": 0,
+      "drive_torque_Nm": 9.71445146547012e-17
+    },
+    "grad_inf_scaled": 0.000003820633319832159,
+    "stored_grad_inf_scaled": 0.0000038206333132652614,
+    "normalized_fixture_residual": 3.963323776429961e-16,
+    "stored_spectrum": {
+      "converged": false
+    },
+    "new_optimization_performed": false
+  },
+  "first_resumed_index": 88,
+  "first_resumed_degrees": 280,
+  "new_loaded_count": 57,
+  "loaded_total": 145,
+  "released_total": 10,
+  "linked_releases": 10,
+  "independent_readbacks": 155,
+  "archived_original_producer_passed_2pct": 78,
+  "raw_unresolved_spectrum_indices": [
+    15,
+    51,
+    87,
+    123
+  ],
+  "cycle_member": {
+    "bytes": 575886,
+    "sha256": "314372c5d7df4c222f84b0dcbe76e27866f01b3a152cabf4b2e98546f0797e7c"
+  },
+  "state_member": {
+    "bytes": 883799,
+    "npy_raw_payload_sha256": {
+      "checkpoint_version.npy": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+      "d.npy": "270d7c32555268f578b5c79e665937b2bbe3eee44f88a39c5961c9ce3982a1eb",
+      "metadata.npy": "51844ea24f75b57b300403870b7137315be9d94e89ac0fcff2a5cd114a403a8a",
+      "release_d.npy": "b393978842a0fa3d3e1470196f098f473f9678e72463cb65ec4ab5581856c2e4",
+      "release_from_index.npy": "ac85512f9acf88f15e98101ccda91049e4299796c75195c1e13253c72091badd",
+      "release_hand.npy": "cfc68fb5c4a6bd954bb9131a69bf3074df547aecdb2eaec467dc3f85d5472660",
+      "release_rotvec_rad.npy": "f45311f7031ec546fccbcc1f9e41774205b995e2492147a525b40603a416d985",
+      "release_shift_mm.npy": "7af32c4c1c153573931d79faaac39669af2e370c834329771f2c858eeb572a3a",
+      "release_x.npy": "711c2c59c7e329511ddc5c6a560493feed5b3fbd82abc256b364768fa3f028b1",
+      "theta_deg.npy": "8f4e65af064d59b5375279fd4edffa2547dddbac2ec66aa8f5fdd93c23eb13a7",
+      "x.npy": "bc02e06316d294e996950fc8f0f746425ce6629ebfdc2743cfc547f0a368d588"
+    },
+    "sha256": "76943eddc086f2ac9df20f2b067f4471129f454aecb3685eb0218c62815940e5"
+  },
+  "scope": "Verified producer small receipts; the separately bound archived physical reader handles all large members, individual field envelopes, work, per-hand maxima and classified releases in the runner."
+}

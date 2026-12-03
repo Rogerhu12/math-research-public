@@ -1,0 +1,16 @@
+{
+  "name": "H010-alpha5-one-true-F5-plus-returned-originals",
+  "script": "amplitude_one_F5_with_returned_archives_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_one_F5_plus_three_archives_and_H020FF_4f20805d.json",
+    "--plan-sha",
+    "c6939bb2c03726d31d271d9611340c1b5c686c9d425802c8b2d73cd682f5e6a6"
+  ]
+}
