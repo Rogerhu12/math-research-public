@@ -105,7 +105,7 @@ class ExactInput:
         raise ArithmeticError('Normalization bracket not isolated')
 
 
-def assess(data,opt,level):
+def assess(data,opt,level,stored_stop_s):
     n=opt['splits'][level]
     x0=F(31,4096);stop=F(1,64);limit=F(8099,10000)
     edges=sorted(set(data.pe+data.de+[x0,stop]+[F(i,n) for i in range(n+1)]))
@@ -121,8 +121,9 @@ def assess(data,opt,level):
         sprefix+=h*p_all*d;logprefix+=h*v*d
         if r in (x0,stop):starts[r]=sprefix
         samples.append((l,r,v,vx,h,p_all,d))
-    if set(starts)!={x0,stop} or not 2*starts[x0]<starts[stop]:raise ArithmeticError('Starting slice outside hard radial core')
+    if set(starts)!={x0,stop} or not 2*starts[x0]<starts[stop] or not 2*starts[x0]<ball(stored_stop_s):raise ArithmeticError('Starting slice outside hard radial core')
     rec=dict(splits=n,root=zrec,cells=len(rows),start_x=str(x0),start_s=str(starts[x0]),fixed_core_test=str(starts[stop]-2*starts[x0]),
+             saved_dyadic_stop_s=str(stored_stop_s),saved_core_test=str(ball(stored_stop_s)-2*starts[x0]),
              angular_extent=str(limit),waist_D_lower=str(data.Dlow),first_stop=None,witness=None)
     J=arb(0);extra=arb(0);best=None;hold=[];last=None;through=[];peak=0.
     # x^2 times a strictly negative polynomial, divided by cosh(b)^2, on the origin cell.
@@ -177,10 +178,11 @@ def main():
             if hashlib.sha256((args.inputs/name).read_bytes()).hexdigest()!=expected:raise ValueError('Different parent '+name)
         with np.load(args.inputs/'fixed-material-and-rigid-patch.npz') as a:
             if float(a['a'])!=0 or float(a['patch_stop'])!=1/64:raise ValueError('Different retained rigid strip')
+            stored_stop_s=dyad(a['patch_stop_s'])
         with np.load(args.inputs/'level-1-independent.npz') as a,np.load(args.inputs/'one-new-material-clock-and-all-branch-controls.npz') as b:
             D=ExactInput(a,b,7)
         for j in range(len(cfg['fan']['splits'])):
-            row=assess(D,cfg['fan'],j);doc['levels'].append(row);save()
+            row=assess(D,cfg['fan'],j,stored_stop_s);doc['levels'].append(row);save()
             if row['witness'] is not None:break
         doc['excluded_by_certified_sector_curvature']=any(r['witness'] is not None for r in doc['levels'])
         doc['status']='complete';save()
