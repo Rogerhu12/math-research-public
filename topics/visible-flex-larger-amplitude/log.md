@@ -181,3 +181,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 2026-12-04 / Astra-larger-bbc97128-20261204：按根13在共享`.github/workflows/visible-larger-bbc97128.yml`新增本题固定输入运行，复算已提交三层肩与闭比较图/五网格，源参不改，输出只留Actions；更正open中对Actions安排的过宽表述。
 
 2026-12-04 / Astra-larger-bbc97128-20261204：原公开Actions47173564540完整返回，工件15759576146已取回核SHA；同输入三层肩与五完整网格真实重建，整闭比较图仍Gram=.01367261失败。终端18:26–18:31 UTC中断期间继续推导，现已恢复继续整图构造。
+
+2026-12-04 / Astra-larger-bbc97128-20261204：根15退去Run157已完终审/材料报告与Run159/163已完旧producer快照四件81308B，保全部科学源参、冻结输入、原SHA/Git恢复和失败结论，为新全图求解源腾出空间。
