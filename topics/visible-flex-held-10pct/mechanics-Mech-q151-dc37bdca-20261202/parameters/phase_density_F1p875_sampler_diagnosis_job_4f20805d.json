@@ -1,0 +1,16 @@
+{
+  "name": "H010-F1p875-real-carrier-batching-scaling-and-precision-only",
+  "script": "phase_density_sampler_precision_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/phase_density_F1p875_sampler_diagnosis_4f20805d.json",
+    "--request-sha",
+    "4e84819cc0a63704b731c9af94bc1b559bbff24a7c969453e30a7410c505ec5c"
+  ]
+}
