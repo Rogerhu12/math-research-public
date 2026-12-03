@@ -186,3 +186,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 两条射线的实际CT pencil与原whole群
 
 [R1127：两个原射线的真实mixed CT pencil与whole通常群增长](results/R1127-two-original-rays-prescribe-mixed-pairings-and-deepen-every-old-finite-sha-divisor.md)把mixed rank-zero faithful群和同域base-change通常Sha的所有finite Smith增长精确化，包含可除socle。其真实norm像是相应CT下D的正交；变角可改变pairing，不使这些正交像自动相等。继续整双trace kernel和same intermediate field的真实群作用；有限p源不自动成为可除p源。
+
+## 完整双迹核已为零，原Div仍在实际整群中
+
+[R1128：完整双迹核、任意深共范数与两素数轴的整个通常群](results/R1128-full-double-trace-kernels-and-all-depth-norms-of-the-original-usual-sha.md)排除了把pure有理分解与完整双augmentation混同的疑点；实际整cross已Sel=0。全深mixed共像仍是旧WC群，包含Div；两q轴whole trace Sha=(W/p^b)^d可实际达到指数p^b，故不能作为R1126所需小于2b/3的独立上界。接续的真实无分歧中间域和原点norm构造必须产生同一原base的可除p-source，有限p-source或换target不够。
