@@ -336,3 +336,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R61补充：完整even sphere的最高角色注入与原椭圆log非零](results/R61-supplement-complete-even-shell-elliptic-logarithm-pairing.md)。已证明。对每个固定大惰p，在所有充分深偶数层，完整(p+1)φ(p^(n−1))维最高角色注入原CM商点群。以四Gaussian角的真实辅助m图独立、CM局部格排固定度同源、统一torsion和Pila André–Oort证明；阈值不均匀于p。原全壳加权log皆非零、跨层独立。末段明确同一Π内a(V)=0也可有这些非零全壳项，故不替代原I*。
+
+
+- [R62：原ordinary theta首digit与原二坐标Robert二次Kummer乘积](results/R62-the-first-ordinary-theta-digit-and-a-local-quadratic-robert-kummer-product.md)。已证明。准确对齐AH/de Shalit/BDP的原Katz measure、period、Euler和Γ^- inversion，得到3 iota Col(loc Z_d^R)=F_d=U Kθ²，U为明确整单位。首层权v^-1 binom(q(u)−q(v)+2,2)的真实乘积局部非p幂恰当v_p(E_p,1)=1，且推出整个通常Sha[p∞]=0。残余ord Kθ≥ceil((1+s_d)/2)，s_d=dimSha[p]。此为原反圆分乘积；与#16单一formal轴有别，无穷非零未证。

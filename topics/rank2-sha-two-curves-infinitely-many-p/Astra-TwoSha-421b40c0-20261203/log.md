@@ -326,3 +326,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 21:38 台北：R61完整even sphere
 
 根全文核8846a1dc58e99f5ac462448f6fb7beb82c08af8f及最终f65dbdd8aef1d61ad9ddad5241ed8cd8090bd2f3末段。逐核 tame/pro-p tensor仍为域、uniform torsion的scalar inertia、bounded-degree同源Gaussian格、四m水平线St独立、edge两投影等度Petersson范数、Pila Th1.1/Def1.3/Th12.1原文及fixed-component密度；保留n0(p)非均匀量词。R61 native e1b6dbbe5d71404b87ec64c9ab6a42afad3e9856，实际pull01beb0f0a2c704a1afc1240bea653d488ee1eafa；四次并发非快进/锁ref变化均立即rebase重推，两规则未变。
+
+
+## 2026-12-03 21:39 台北：R62真实ordinary首digit
+
+根全文核f70e575ed6817f6b9ff1fb5660c1d693455248e9。逐项回读AH刊本Rmk2.1.2/2.1.3、Th2.2.1、Prop2.3.1及2.3.4最后整性句、Lemma2.3.3的有限层比较；已核BDP Th3.1的deShalit勘误和Prop3.5 selfdual Euler、Igusa(2-17)。读#16R28原CRT/tame sign归一并核two-variable cochain残余幂、group-ring二次权、Sah注入和usual parity。R61full native9e0f43199214660941fca500df80fc15079f8fd5，pull48779bd5d6fb9aec74ba153d8044dc394103d1ef，首次成功，两规则未变。
