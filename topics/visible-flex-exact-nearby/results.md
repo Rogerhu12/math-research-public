@@ -634,3 +634,5 @@
 - [R365. 过半球普通正帽的有限主曲率谱与完整相位图](results/R365-finite-principal-spectrum-and-ordered-full-phase-on-overhanging-spherical-caps.md)：任意正光滑rim半差谱及一点相位给真det=1正Codazzi帽；全幅连续法闭性、最大主曲率界、明确嵌入小谱域、无零支唯一与全边相位严格单调均付。恒K帽的负绕数障碍及真正全迹接肩仍保留。
 
 - [R366. 真非线性内体图、固定领圈全角阶及精确phase层](results/R366-genuine-nonlinear-inner-chart-and-an-exact-tame-folded-phase-level.md)：在自身共同漂移中用标量Grushin图直接Banach求真GC；完整J/mean、负体有限损失、单个固定h的translation tame均付。真实folded回返的quadratic-error逆给非解析输入的精确Ω及全共轭。腰/空间周期和两侧全接缝仍待，未授差额半径。
+
+- [R367. 变K正帽的有限差谱完整图与显式曲率预算](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md)：任意已知正参考S0上给任意正rim差半谱及一点phase的真同K帽，difference无零且唯一/phase严格序；固定metric齐次Beltrami启动。显式过半球多项式帽d≤.90时全κ<2.575、长度<2.713，绕数只约束S−S0；尚缺真实肩/完整phase匹配。

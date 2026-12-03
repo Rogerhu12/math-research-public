@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–366。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–367。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -68,3 +68,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R365](results/R365-finite-principal-spectrum-and-ordered-full-phase-on-overhanging-spherical-caps.md) 已给任意过半球圆metric帽的全有限正边谱真解，并证明无零支完整相位图唯一、锚相位在每个边点严格有序；普通帽自身不再只靠小扰动存在。但常K帽要求实际全局Hopf非负零指数，R362带的原极向绕0不能无脐直入；须真变曲率肩或变K帽，并匹配其整条相位。标量谱和一点phase不能代替两条物理Cauchy迹。
 
 [R366](results/R366-genuine-nonlinear-inner-chart-and-an-exact-tame-folded-phase-level.md) 已把“内体off-shell反演”改成真正非线性源自由解图：固定短正领圈的低阶Banach逆加全圆平移给同一h的全角阶tame，整个真负体及原dynamical phase亦tame并能精确固定。后续试探可直接取真GC内体，不能再把这一内部非线性适用性列为未付。仍需真实全物理匹配在此图上的可用逆、实际差额所在像半径或完整受控继续，以及同解几何移交。
+
+[R367](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md) 用同K凸参考的差谱替代actual Hopf谱，已消“实际绕0无法进入恒K帽”的路线限制：正变K帽的actual Hopf可保绕0，差系数才需global绕0。任意正差谱的全幅真帽图、唯一/phase序与具体κ<2.575/长度<2.713已付。剩余真实变量是整条phase函数和过K=0的同一实际肩，不是再证明一个独立帽存在。
