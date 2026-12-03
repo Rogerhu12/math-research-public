@@ -127,3 +127,7 @@ Linnik给所有大惰p的原ℓ，原单位高度O(logp)、非根1及I^ab的Bogo
 ### R1113：固定双逆的真实低角色障碍
 
 同一个固定Gaussian双逆的全盘整性可精确读为实际H_a在全部resonant tame/wild低根二重零。原usual-bad只支付a=0,ξ=1。任意ordinary marking的phase已付，不再缺整germ比较；有限固定角的Kummer缺口及其额外角色仍实在。
+
+### R1114：全部分支μ=0仍非指定导数非零
+
+Hida独立性已适用于原固定代数Igusa芽，得每个准许原H_a有单位系数。usual-bad若真则λ_(p,0)≥2，完全可与μ=0相容；每个p的有限Weierstrass次数及最终高根非零不提供无穷p的中心导数非零。

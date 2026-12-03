@@ -31,3 +31,5 @@
 - 2026-12-03 21:09:33 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1112：16d最大余类BV至X^(.5−δ/2)，半维f(1+t)~const√t原文已读；n=3mod4及z³>2X逼唯一惰因子。双素上筛uniformk的CRT remainder≤2^ν(d)，weighted split k部分求和保δ√logX。Hall范数精确原a_ℓ(a)/a_ℓ(−a)、norm1与height o(p)；Q_N仅损p^o(1)，Taylor-pigeonhole和两次packing给同一多长本原列，未标错指定ω。
 
 - 2026-12-03 21:16:13 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1113角measure B=γ[γ]−1、每annulus递推及总质量0的有界拼合；一般k指定多项式除法与有限Qχ-D^m反向界。再次读原R67全finite-vector、R12、R50，任意determinant分量以各自中心消平移，未用反收缩跨分量常值。H/open到上限前原位逐字归档至R1112并压缩入口，保所有旧未解分支。
+
+- 2026-12-03 21:17:54 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根直接读Hida Th3.20 pp98–99、(3.18) rational stabilizer和(4.5)后的KS/Katz标准化。核原dJ变weight2的modp algebraic Igusa芽、首项非恒及Gaussian根单位仅μ₄。原tame projector的η^(a−1)与x⁻¹ unit扭一致；annuli递推加total mass0覆盖含0 clopen。得R1114实际所有branch μ=0，保λ无统一界及原中心未闭。
