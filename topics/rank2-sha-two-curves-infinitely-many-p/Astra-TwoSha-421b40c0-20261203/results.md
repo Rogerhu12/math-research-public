@@ -400,3 +400,5 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 - **已证明，R69整性补充**：[原raw Kronecker数组在全部良素处整](results/R69-supplement-integrality-of-the-original-raw-kronecker-array-at-all-good-primes.md)。KS torsion class与BK展开给全部ordinary/inert良素整性；反对称使去平滑因子恒为单位，固定坏位只损O(k+l)，O(n)指标minor全球有限位代价O(n²)。不含额外Smith增益。
 
 - **已证明，R67四阶接触与实际Miller除子**：[相邻L5(3)、L15(3)的有理证书给两原elliptic germs恰四阶接触，首层像的真实Miller函数恢复原径向除子](results/R67-supplement-fourth-contact-and-actual-elliptic-miller-divisor.md)。
+
+- **已证明，R67原Miller第二读数的首个除p位**：[原analytic unit修正含p³，K*/p² modp精确等于−x* j_M/p及x*²[Z^(2M)]J](results/R67-supplement-first-divided-digit-on-the-elliptic-miller-divisor.md)。

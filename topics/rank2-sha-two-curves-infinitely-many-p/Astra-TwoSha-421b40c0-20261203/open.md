@@ -225,3 +225,7 @@ R70：直接使用固定sigma核和其全有限packet关系，研究跨非中央
 ### 2026-12-03 23:24 R67四阶接触与实际Miller除子
 
 原首层M个节点的像分成M/4个点，各计四次；其和为零，实际elliptic Miller函数及analytic unit精确恢复原Phi。K的单位修正尚需保留；此结果本身不提供K无穷非零。
+
+### 2026-12-03 23:24 R67原Miller第二读数的首个除p位
+
+支付真实Galois下降、mu_M平均坐标与全部高指标分母后，原Miller表达的unit与t/Z修正均在p³。K*/p²=−x* j_M/p=x*²[Z^(2M)]J modp。该同一digit对无穷p非零仍未证，未用特殊纤维近似替代W2 lift。

@@ -430,3 +430,5 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 - 2026-12-03 23:23 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：R69-integrality 原终端操作随环境失效未进入main，远端404已核；按根8/17以小文本API补交完整证明、更新三份规则未变。原raw S所有良素整，固定坏位代价O(n²)已付；目标未完成，继续真实跨角与原投影非消失。
 
 - 2026-12-03 23:24 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：相邻L5(3)、L15(3)的有理证书给两原elliptic germs恰四阶接触，首层像的真实Miller函数恢复原径向除子；完整证明见 results/R67-supplement-fourth-contact-and-actual-elliptic-miller-divisor.md。嵌入文内的纯Fraction证书在23:18环境中断前已实际运行通过；不保存可重算数表。继续原第二读数的除p首位。
+
+- 2026-12-03 23:24 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：原analytic unit修正含p³，K*/p² modp精确等于−x* j_M/p及x*²[Z^(2M)]J；完整证明见 results/R67-supplement-first-divided-digit-on-the-elliptic-miller-divisor.md。主目标仍未完成，继续原指定投影的无穷非消失。
