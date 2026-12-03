@@ -7,7 +7,7 @@
 1. **未解决。** 对每个有限素数集 $S$，存在 $p\notin S$ 使 $\min_d s_d(p)=2$。容许 $d$ 随 $p$ 在这两个取值中变动。由有限并集的性质，这等价于其中一个固定的 $d$ 对无穷多个 $p$ 成立。
 2. **未解决。** 对同一条固定曲线证明存在有限集 $T$，使每个 $p\notin T$ 有 $\Sha(E_d/\mathbf Q)[p]=0$，并证明每个 $p\in T$ 的整个 $p$ 主群有限。这两项合起来才使整个扭群有限。第 1 项所得的无限集合本身不决定 $T$。
 
-## 当前可检验的同一通常群命题（至 R39）
+## 当前可检验的同一通常群命题（至 R40）
 
 设 $t_d(p)=\dim_{\mathbf F_p}\operatorname{Sel}_p(E_d/\mathbf Q)$。在固定有限例外外，$t_d(p)=2+\dim_{\mathbf F_p}\Sha(E_d/\mathbf Q)[p]$。对每个固定的充分大 $p$，[R36](results/R36-prime-cyclic-auxiliary-and-the-actual-second-usual-selmer-layer.md) 给出正密度的辅助素数 $q\equiv3\pmod4$、$q\equiv1\pmod p$，可为两条曲线取同一个 $q$。令 $M$ 为 $\mathbf Q(\mu_q)$ 的 $p$ 次子域，$B_d=\ker(\operatorname{Tr}:\operatorname{Res}_{M/\mathbf Q}E_d\to E_d)$，$\pi=\zeta_p-1$。这些 $q$ 的通常 $\operatorname{Sel}_{\pi^\infty}(B_d/\mathbf Q)$ 被 $\pi$ 杀死，恰为 $\mathbf F_p^{t_d(p)}$，并有 $\#\Sha(B_d/\mathbf Q)[p^\infty]=p^{t_d(p)}$。这个长度读出底域残余维数；正密度是固定 $p$ 后对 $q$ 而言。原底域主群有限只需 $s_d(p)=2$。
 
@@ -41,6 +41,12 @@ $$
 | [R30](results/R30-the-original-regular-miller-unit-at-the-second-shell.md) | 计算原径向 Miller 正则单位第二壳，给出统一对数系数界。 | 检出作用于该单位的原 secondary 函数值；单位自身的系数不依赖通常主群是否无限。 |
 | [R31](results/R31-the-original-cyclotomic-robert-projection-and-mazur-tate.md)、[绝对类](results/R31-supplement-one-absolute-genus-one-cycle-for-both-hall-moments.md) 与 [R39](results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md) | $p\mid q-1$ 的完整原 Robert 投影、Mazur–Tate 元素与绝对类的标记、Euler 因子和周期已核；惰辅助筛已支付阶的普通素因子支撑。 | 对任给有限 $S$ 在上述筛族证明至少一个原 $C_q\ne0\bmod n_q$。 |
 | [R32](results/R32-the-same-original-map-on-a-positive-density-ordinary-ray.md) | 同一个固定映射在全部好惰素及密度 $1/4$ 的普通族上分别无消去地读取相应两行的最小赋值。 | 在该族上对某一原端点给出无穷多个有限赋值；族的密度是读数适用范围。 |
+
+### 原惰素数二次读数在固定 CM 标记处的表示
+
+对每个充分大好惰素数 $p$，取原公共导子 $800$ 映射给出的两个带标记权二形式 $f_d$、原 CM 分裂标架 $x_0$、几何 Ramanujan 导子 $R$ 和 $A=E_{p-1}$。[R40 (2)、(4)](results/R40-the-original-divided-ramanujan-value-and-exact-hecke-propagation.md) 给出全局 $p$ 整的 $G_{p,d}=(R^{p-1}f_d-A^2f_d)/p$，且 $(RG_{p,d})(x_0)\in pW$。R20 的原第一行恰为 $D_{p,d}=-\bar\lambda\bar\kappa^{p+1}\,\overline{(RG_{p,d})(x_0)/p}$，两个前因子都是单位。由此得到同一个充分命题的另一表示：对每个有限素集 $S$，存在好惰素 $p\notin S$ 和 $d\in\{137,219\}$，使 $(RG_{p,d})(x_0)\notin p^2W$。该非消失仍未证明。
+
+[固定挠点补篇 (6)](results/R40-supplement-fixed-torsion-sums-in-the-original-hecke-error.md) 将 $(T_\ell-\ell^p a_\ell)RG_{p,d}$ 在 $x_0$ 的模 $p$ 误差写为固定挠点横坐标和 $s_C$ 的 Frobenius 与原相邻值 $f_d(C)$ 的加权和，乘以非零因子。[同时非零补篇](results/R40-supplement-simultaneous-nonzero-original-propagation-errors.md) 为每个 $d$ 固定一个分裂素数 $\ell_d\equiv1\pmod{\mathrm{lcm}(N,4)}$，使标记留在原行列式分量；在同一正密度惰素集的指定嵌入，两误差同时非零。因原点 $(RG_{p,d})(x_0)$ 本已落入 $pW$，这个结论检测到 $(T_{\ell_d}RG_{p,d})(x_0)\bmod p$ 的相邻点迹。原点除 $p$ 后的下一位仍需独立控制，故这批正密度素数尚不能计入任何一条原通常主群已证有限的集合。
 
 ### 同期接口的最新归属
 

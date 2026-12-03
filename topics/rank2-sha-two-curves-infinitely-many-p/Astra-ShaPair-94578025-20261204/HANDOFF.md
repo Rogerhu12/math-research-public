@@ -54,8 +54,6 @@ R36及补的同q实际CTP构造、复中央值非零和最小实范数已完成�
 
 已读新会#53/#55的HANDOFF及增量issue评论，已全文核#53原Hankel R7及R8新惰素无条件基线；#55 R13–R19评论保留原一次Kummer种子与标记compact cup的区别。双方现行K₁互反与Hall导数工作不重复。本会继续原Kronecker、common800局部几何、原整mixed及相应全局预算。
 
-R28–R32（全部中间）：真两列非零/消去界；全局未平方符号；原Miller第二壳；原Hall↔MT及固定X₀(32)绝对类；同一map普通全wild无消分离。R32推 `102d41e6a17aba7792d85865ff709789d5ab778d`。R33把完整原matching p⁴条件准确压成九个真实primitive系数，仍无∞非零。完整量词及路线变化见 [GAPS.md](GAPS.md)。
-
 R35：真正连续两square拼接全部Smith深度≤h+λ+2/(p+1)，全matching删去仍成立；共同余核不能给二次增益。原两个单曲可各有不同深方向，主缺口保留。
 
 R36：每个充分大p都有正密度单prime循环辅助q，使两真实trace kernel的通常Sel_{π∞}恰Fp^{t_d}；原t_d=dim Sel_p仍未知，未完成跨p目标。证明含完整usual Kummer和实际CTP提升。
@@ -75,3 +73,7 @@ R39：已刊Fuchs–Hsu–Rickards–Schindler–Stange Th1.1逐项特化给大�
 R39已推 `a2d40dc2c40a18ffce3fda648aa52b1720c0c538`，#52 comment7394905982。附同样筛定理的额外CRT可让q在Q√−30003分裂；不混同研究p的型。原全奇模Manin循环的五例计算、整基、Euler校核、脚本与输出hash在 notes/finite-check-of-the-original-sifted-full-odd-cycles.md；只作有限公式检验。
 
 规则差异核验后的实际 pull 主线提交：`03c0f7068709724d43fc32bc991c696be26430b9`（根与题面无变化）。
+
+R39补/有限核算已推 `c967ef42921416020dbdf9f742f55bc29fcc506c`，#52 comment7395121117。R40把原首digit严格写成指定CM frame的RG(x0)/p；G为全局整除后Ramanujan形式。其真Hecke误差由固定ℓ-torsion横坐标和精确给出，两原误差可在同一正密度惰p非零；邻点迹非零仍不能代替原指定点的额外一层。Fonseca已刊整Rama框架及Tate规范已核，原R67全部finite marks保留。
+
+规则差异核验后的实际 pull 主线提交：`1ddab3474f600079c8fa42767c593e9bbcaa04d4`（根与题面无变化）。

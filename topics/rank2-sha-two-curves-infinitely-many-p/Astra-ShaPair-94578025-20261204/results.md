@@ -101,3 +101,5 @@
 - **R39（已证明，中间结果）**：[真正惰辅助的筛族与全奇模原循环](results/R39-sifted-inert-auxiliaries-and-the-full-odd-modulus-cycle.md)。已刊Th1.1的A=1、f=x²+y²特化给≳X/(logX)^(3/2)个q≡3 mod8，使n_q所有素因子ordinary且在任给S外；可预置固定B的高层。原C_q的p部order p^e>1给usual有限及Sha大小估值≤j−e。筛族内C_q非零仍未证。
 
   R39 的[原Manin循环有限核算](notes/finite-check-of-the-original-sifted-full-odd-cycles.md)记录五个参数、完整整数算法及输出hash，排查筛族恒等消失和prime-power深度，未提供无穷性。
+
+- **R40（已证明，中间结果）**：[原除后Ramanujan值及其准确Hecke传播](results/R40-the-original-divided-ramanujan-value-and-exact-hecke-propagation.md)，含[固定挠点和](results/R40-supplement-fixed-torsion-sums-in-the-original-hecke-error.md)与[同一正密度惰素的双误差非零](results/R40-supplement-simultaneous-nonzero-original-propagation-errors.md)。原首digit等于指定CM frame的RG/p乘准确单位；全局G整，真Hecke误差为固定代数s_C的Frob与原f_d(C)之和。保active component的固定split辅助使两误差同时非零，但原点再除p的值仍未证无穷非零。

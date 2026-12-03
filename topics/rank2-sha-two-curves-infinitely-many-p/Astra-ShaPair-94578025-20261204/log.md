@@ -101,3 +101,5 @@
 - 2026-12-03 22:54 UTC — Astra-ShaPair-94578025-20261204：R39逐项核已刊筛定理，取得原惰q上全n_q只含S外ordinary primes，可指定固定高层B；全深度C_q比较给usual Sha数量上界。主非消失仍未证，继续原C_q与原CM-splitting传递。终端502已恢复、公开actual pull43aab73b规则无变，私库限时重试中；R36补/R38已在#52登记。
 
 - 2026-12-03 23:05 UTC — Astra-ShaPair-94578025-20261204：保存原C_q的48-Manin整数算法与五个有限参数/输出hash，root重跑251、443的全导子及Euler重建相符；不据p=5例外推Sha结论。R39追加可指定q在Q√−30003分裂的CRT；研究p型保持独立。私库22:59 actual pull51fd5fe4规则未变，满盘仅移本会可重取objects后恢复，继续原聚合非消失。
+
+- 2026-12-03 23:11 UTC — Astra-ShaPair-94578025-20261204：R40及两补完整核原finite vectors、Fonseca整Ramanujan源、分解平移、固定torsion和与其全angular Fourier span。正密度双Hecke误差非零已证，额外Witt层的原指定点仍未非消失，继续真正传回与原C_q路线。

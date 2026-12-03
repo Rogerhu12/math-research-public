@@ -22,3 +22,7 @@
 ## R39后的筛族非消失
 
 R39给每个有限S大量q=1+x²+y²（gcd(x,y)=1）且q≡−1 modulo S中奇素的乘积；n_q的全部素因子自动ordinary且在S外。因此只须每个这样的筛族有一个**原C_q≠0 modulo n_q**，已无需另筛其order素支撑。固定B还可指定高层，但无uniform-in-B计数或非消失。证明仍须作用在这个quadratic discrete-log聚合，不能以任意单模符号、不同角类或自由cochain值代替。
+
+## R40的原指定点与邻点迹
+
+原首digit现在准确等于−λκ^(p+1)·RG_{p,d}(x0)/p modp。固定Hecke辅助的传播误差在正密度惰p可同时非零；这是TℓRG在邻CM导子点的迹，不是原RG(x0)/p。须由原usual坏得到能保tame角色、determinant component及额外Witt层的传回等式，或对原值独立证明非零。原坏不自动适用于邻导子的所有角角色。
