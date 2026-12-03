@@ -137,6 +137,9 @@ def coarse_stage(a, entries, shell, solver, rule, contract):
         record = read(result) if result.exists() else {}
         if record:
             check(record['contract_sha256']==sig, 'Wrong interior section contract')
+        if record.get('status') == 'coarse_iteration_budget':
+            check(state.is_file() and v1.sha(state)==record['checkpoint_sha256']
+                  and v1.digest(load_x(state,sig))==record['latest_x_sha256'],'Partial Newton checkpoint differs')
         if record.get('coarse_complete'):
             x = load_x(state,sig)
             check(v1.sha(state)==record['checkpoint_sha256'] and v1.digest(x)==record['corrected_x_sha256'],
@@ -163,13 +166,30 @@ def coarse_stage(a, entries, shell, solver, rule, contract):
             check(res['old_native_parent']['stationarity_pass'] and res['old_native_parent']['constraint_pose_pass'],
                   'Original native field failed its own stationarity or physical control')
             opt=SimpleNamespace(out=folder,resume=state if state.exists() else None,max_steps=14)
-            x, inner_state=v1.corrected(opt,shell,solver,bank,row,parent,res)
+            while True:
+                res['status']='coarse_correction'
+                x, inner_state=v1.corrected(opt,shell,solver,bank,row,parent,res)
+                if res['iteration_history'][-1]['stationarity_pass'] or res.get('stop_reason'):
+                    break
+                # An ordinary Newton chunk ended while actual descent remained available.
+                # Keep its exact iterate and continue under the original physical gate.
+                res.update(status='coarse_iteration_budget',checkpoint_sha256=v1.sha(inner_state),
+                           latest_x_sha256=v1.digest(x))
+                v1.save(result,res)
+                if time.monotonic()>=a.deadline:
+                    return fields,False
+                opt.resume=inner_state
             obs,g,_=bank.evaluate(x)
             res['coarse']=dict(**obs,**v1.assess(shell,solver,row,x,g))
             res['old_native_corrected']=v1.assess(shell,solver,row,x,shell.energy_gradient(x)[1])
             res.update(coarse_complete=True,status='coarse_complete',corrected_x_sha256=v1.digest(x),
                        checkpoint_sha256=v1.sha(inner_state),coefficient_step_l2=float(np.linalg.norm(x-parent)))
             fields[i]=x
+        except (OSError,MemoryError) as error:
+            # A temporary resource failure never closes this point or fixes a partial G5 field list.
+            res.update(status='coarse_interrupted',error_type=type(error).__name__,error=str(error),coarse_complete=False)
+            v1.save(result,res)
+            return fields,False
         except Exception as error:
             res.update(status='coarse_failed',error_type=type(error).__name__,error=str(error),coarse_complete=False)
         res['coarse_wall_seconds_this_invocation']=time.monotonic()-start
