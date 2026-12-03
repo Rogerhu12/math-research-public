@@ -450,3 +450,5 @@
 - **2026-12-03 / 完整变分已证明，首次新实际输入已提交**：[释放球尺度、极角和真实首幅](results/R938-releasing-the-spherical-scale-angle-and-first-mode-amplitude-in-the-cubic-and-fifth-residuals.md)。全势变化的d/x端核、15态积分d项、极端角及waist Schur全包含；R_j=−I_j/a_e防虚假幅缩。新全六段15节点实验同时控制四物理残量、旧终腰weak窗和自身D/κ，有限状态与冻结复读单列；不推出有限等距族。
 
 - **2026-12-03 / 实际新计划及直接恢复**：[释放材料的首线性计划](notes/2026-12-03-released-material-first-plan-and-exact-resume.md)。47013205038首次共同线性分数.802318，四物理残量与真弱窗同约束；新probe因JSON字符串／内存整数谐波键不同而停止。dac95ec6全计划与失败成本已保，尚无实际finite改善，从后态续、不重LP。
+
+- **2026-12-03 / 首真实混合桥官返，未闭合**：[真.5肩、完整桥和单一 spindle](notes/2026-12-03-actual-mild-shoulder-mixed-bridge-and-single-spindle-return.md)。肩位置Gram随层下降但末仍5.3166e−5；末端三迹小而桥Gauss2.4337、单刚rim位置1.34007、pole散1.33492，盘Gram尾6147。完整900a18/e0983/c209e0后态与全部成本保存，继续真正强Gauss/同一盘/自身D。
