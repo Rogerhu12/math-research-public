@@ -169,7 +169,7 @@ def time_polynomial_matrix(definition):
     return arb_mat([list(r) for r in zip(*cols,strict=True)])
 
 
-def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=2048,bits=120,on_block=None,*,meridian=None):
+def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=2048,bits=120,on_block=None,*,meridian=None,signed_history=False):
     """Enclose every t,u in this frozen definition, retaining a rational upper.
 
     Spatial first-order boxes and radial product ranges converge under joint
@@ -189,7 +189,7 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
         if k!=list(range(0,k[-1]+1,2)):raise ValueError("The material symmetry differs")
         waist=Waist(density_panels)
         A=angles_per_quarter;delta=arb.pi()/(2*A)
-        max_density=arb(0);max_d=arb(0);completed=0
+        max_density=arb(0);max_d=arb(0);max_absolute_d=arb(0);completed=0
         native_max=[arb(0) for _ in range(len(definition["t"])-1)]
         for first in range(0,A,24):
             nr=min(24,A-first)
@@ -206,6 +206,8 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
             for r in range(nr):
                 table=[m[r*matrix.ncols():(r+1)*matrix.ncols()] for m in table_rows]
                 Huu=arb(0);J=arb(0);slope=arb(0);budget=arb(0)
+                Iw=arb(0);IIw=arb(0);abs_I=arb(0);turn_II=arb(0)
+                turn_I=arb(0);double_turn_I=arb(0)
                 for j,z,dt,h,p,v,pp in time:
                     col=4*j
                     vals=[a[col]+z*(a[col+1]+z*(a[col+2]+z*a[col+3])) for a in table]
@@ -217,7 +219,30 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                     # Every intermediate time is bounded by the right endpoint
                     # of the increasing absolute convolution in this subcell.
                     budget+=h*slope+h*h*ww/2;slope+=h*ww
-                    cell_d=(budget/p.lower()).upper()
+                    absolute_d=(budget/p.lower()).upper()
+                    max_absolute_d=max_absolute_d.max(absolute_d)
+                    cell_d=absolute_d
+                    if signed_history:
+                        # At a fixed true u, I'=w, II'=I, (N x T)=e,
+                        # e_t=mN and |N_t|=hypot(m,n). Integration by parts
+                        # twice controls Delta by |II| + int|II m| +
+                        # int(t-s)|I N_t|. Include the one-primitive bound too.
+                        part=joined(arb(0),h)
+                        Ibox=Iw+part*w
+                        IIbox=IIw+part*Iw+joined(arb(0),h*h/2)*w
+                        m=vals[1]/(p*p);n=Ft/p
+                        angular_turn=(m**2+n**2).nonnegative_part().sqrt()
+                        velocity=abs(Ibox).upper()*angular_turn.upper()
+                        double_turn_I+=h*turn_I+h*h*velocity/2
+                        turn_I+=h*velocity
+                        abs_I+=h*abs(Ibox).upper()
+                        turn_II+=h*abs(IIbox).upper()*abs(m).upper()
+                        two=abs(IIbox).upper()+turn_II+double_turn_I
+                        one=abs_I+double_turn_I
+                        improved=one.min(two)/p.lower()
+                        cell_d=absolute_d.min(improved).upper()
+                        IIw+=h*Iw+h*h*w/2
+                        Iw+=h*w
                     max_d=max_d.max(cell_d);native_max[j]=native_max[j].max(cell_d)
                     max_density=max_density.max(ww)
                     Huu+=incH;J+=incJ
@@ -231,7 +256,8 @@ def certify(definition,angles_per_quarter=160,parts_per_cell=8,density_panels=20
                                 prefix_pass=bool(peak<=arb(1)/10**6)))
         return dict(whole_periodic_time_angle=True,angles_per_quarter=A,temporal_boxes=len(time),
             density_monotone_panels=density_panels,arb_bits=bits,all_density_upper=encoded_upper(max_density),
-            native_prefixes=through,d_upper=encoded_upper(max_d),whole_relative_Gram_operator_upper=encoded_upper(gram),
+            native_prefixes=through,d_upper=encoded_upper(max_d),signed_history_integration=bool(signed_history),
+            original_absolute_d_upper=encoded_upper(max_absolute_d),whole_relative_Gram_operator_upper=encoded_upper(gram),
             whole_strip_Gram_at_most_1e_6=bool(gram<=arb(1)/10**6),
             immersion_by_this_budget=bool(max_d<1),embedding_certified=False,
             whole_surface_reach_certified=False)
