@@ -158,6 +158,24 @@ def cover_terms(definition,count,order):
     return alljets,l1
 
 
+def first_legacy_nonfinite(x,v,p0):
+    """Classify the former natural-interval expression on these same boxes at s=0."""
+    P,P1,P2,P3=x
+    length=sqrt(dot(P,P))
+    if not length.is_finite() or not length>0:return "tangent_norm"
+    e=mul(P,1/length);r1=dot(e,P1);e1=mul(sub(P1,mul(e,r1)),1/length)
+    r2=(dot(P1,P1)+dot(P,P2)-r1*r1)/length
+    e2=mul(sub(sub(P2,mul(e1,2*r1)),mul(e,r2)),1/length)
+    a2=dot(e1,e1);a=sqrt(a2);L=sqrt(a2-v*v)
+    if not a.is_finite() or not L.is_finite() or not L>0:return "angular_shape"
+    a1=dot(e1,e2)/a;tor=dot(cross(e,e1),e2)/(a*a)
+    fm=v*a1/(a*L)-tor;den=L*L+fm*fm;root=sqrt(den)
+    if not root.is_finite() or not root>0:return "signed_square_in_Darboux_denominator"
+    c=L/root;s=-fm/root;h=p0*s;rho=sqrt((p0-h)*(p0+h))
+    if not rho.is_finite():return "difference_of_radial_squares"
+    if not (rho+p0*c)>0:return "initial_ruling_length_denominator"
+    return None
+
 def encode_lower(v):
     # encode a rational lower as the negative of a rational upper for -v.
     ans=bd.encoded_upper(-v)
@@ -173,7 +191,7 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
         if not (p0>0 and v>0):raise ArithmeticError("Unresolved true material at cone entrance")
         rows,l1=cover_terms(definition,q,order)
         rad=arb.pi()/(4*q);dx=2*rad;z=bd.joined(-rad,rad)
-        g=[];pt=[];bad=[]
+        g=[];pt=[];bad=[];legacy={}
         for i in range(q+1):
             boxes=[];points=[]
             for j in range(4):
@@ -186,10 +204,13 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                         value=rows[a][j+k][i]/factorial(k)+z*value
                     comp.append(value+bd.joined(-last,last))
                 boxes.append(tuple(comp));points.append(tuple(cent))
+            why=first_legacy_nonfinite(boxes,v,p0)
+            if why:
+                stats=legacy.setdefault(why,dict(count=0,first_sector=i));stats["count"]+=1
             try:g.append(darbou(boxes,v));pt.append(darbou(points,v))
             except (ValueError,ArithmeticError) as exc:
                 bad.append(dict(index=i,error=str(exc)));g.append(None);pt.append(None)
-        if bad:return dict(all_cells_regular=False,unresolved_count=len(bad),first_data=bad[:8],quarter_count=q,bits=bits)
+        if bad:return dict(all_cells_regular=False,old_nonfinite_at_entrance=legacy,unresolved_count=len(bad),first_data=bad[:8],quarter_count=q,bits=bits)
         # Physical x-extent follows from the exact half-turn and mirror
         # primitive. End cells on the quarter have half the interior length.
         lengths=[(rad if j==0 or j==q else dx) for j in range(q+1)]
@@ -245,7 +266,7 @@ def certify(definition,controls,counts,widths,bits=140,order=4):
                 azimuth_degree_lower=encode_lower(lo_degree),first_proved_focal_tag=(focal[0] if focal else None),
                 first_proved_too_thin_tag=(thin[0] if thin else None),sample_tag_denominator=4*q,
                 global_normal_tube_certified=False))
-        return dict(all_cells_regular=True,bits=bits,quarter_count=q,taylor_order=order,
+        return dict(all_cells_regular=True,old_nonfinite_at_entrance=legacy,bits=bits,quarter_count=q,taylor_order=order,
             p0=str(p0),v=str(v),entrance_chord_lower=encode_lower(Dlow),
             tangent_norm_lower=encode_lower(min(f["norm"].lower() for f in g)),cut_angular_curvature_lower=encode_lower(min(
                 f["a"].lower() for f in g)),analytic_inner_width_exists=True,inner_width_quantified=False,widths=out)
