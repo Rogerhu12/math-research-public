@@ -78,10 +78,10 @@ class Rays:
 
 
 class Model:
-    def __init__(self,J,t,u,st,rows,clock,c,y,v,opt,stage):
+    def __init__(self,J,t,u,st,rows,clock,c,y,v,opt,stage,full_profiles,pairs):
         self.J=J;self.t=t;self.u=u;self.st=st;self.rows=rows;self.donor=rows.donor;self.y=y
         self.n=self.donor.n;self.ns=int(st.max())+1;self.np=self.n+2*self.ns
-        self.opt=opt;self.stage=stage;self.q=clock.jet(c,t,u);self.ids=np.arange(len(t))
+        self.opt=opt;self.stage=stage;self.pairs=pairs;self.q=clock.jet(c,t,u);self.ids=np.arange(len(t))
         self.cache=[];self.seen={}
         self.oldA=self.A(J);self.G0=gram(self.oldA,self.oldA)
         self.Asrc=np.stack((J[1],J[2]),axis=-1);Gs=gram(self.Asrc,self.Asrc)
@@ -91,8 +91,7 @@ class Model:
         self.H=np.empty((self.ns,2));self.by=[]
         for s in range(self.ns):
             ii=np.flatnonzero(st==s);self.by.append(ii);G=self.G0[ii]
-            _,a,b=parent.paid.sep.shared_clock(G[:,0,0],G[:,0,1],G[:,1,1],parent.old)
-            self.H[s]=np.sqrt([a,b])
+            self.H[s]=full_profiles[float(t[ii[0]])]
         self.K=max(1/self.donor.net.radius,stage[0]*v['k'][0])
         self.error=max(.000001,stage[1]*v['common'][0])
         self.a=np.sqrt(1-self.error);self.b=np.sqrt(1+self.error)
@@ -213,15 +212,17 @@ class Model:
         J=self.action(x);A=self.A(J);H=self.target(x);r=self.poly(J,A,H)
         for k in ('upper','lower','phase'):self.add_angular(r,A,H,x,k)
         self.add_curve(r,J,x);self.balls(x)
-        return {k:dict(mesh_lower=v[0],evaluated_grid_min=v[1],minimum_support_eigenvalue=v[2],
-                       tested_sites_or_ordered_pairs=int(v[3])) for k,v in r.worst.items()}
+        info={k:dict(mesh_lower=v[0],evaluated_grid_min=v[1],minimum_support_eigenvalue=v[2],
+                     tested_sites_or_ordered_pairs=int(v[3])) for k,v in r.worst.items()}
+        info['ordered_normal_pairs']=self.pairs.cut(self,x,J)
+        return info
 
     def solve(self,save):
         n=self.np;D=sparse.diags(self.scale,format='csr')
         a=self.y[self.donor.nb:]
         lb=-np.ones(n);ub=-lb.copy();sel=slice(self.donor.nb,self.n)
         lb[sel]=np.maximum(lb[sel],-a/self.scale[sel]);ub[sel]=np.minimum(ub[sel],(1-a)/self.scale[sel])
-        bounds=list(zip(lb,ub,strict=True))+[(-.035,None)]*3+[(0.,1.)]
+        bounds=list(zip(lb,ub,strict=True))+[(-.035,None)]*4+[(0.,1.)]
         costs=np.r_[np.zeros(n),self.opt['penalties'],self.opt['trust_cost']]
         J0=self.J
         for gr,val,kind in cart.shape_rows(J0,self.donor.net):
@@ -232,10 +233,10 @@ class Model:
         for stage in range(self.opt['exchange_sweeps']):
             proof=self.separate(x);mat=[];rhs=[]
             for kind,B,br,hard in self.cache:
-                tail=np.zeros((B.shape[0],4))
+                tail=np.zeros((B.shape[0],5))
                 if not hard:tail[:,kind]=-1.
                 mat.append(sparse.hstack((B@D,tail),format='csr'));rhs.append(br)
-            eye=sparse.eye(n);zeros=sparse.csr_matrix((2*n,3))
+            eye=sparse.eye(n);zeros=sparse.csr_matrix((2*n,4))
             mat.append(sparse.hstack((sparse.vstack((eye,-eye)),zeros,-np.ones((2*n,1))),format='csr'));rhs.append(np.zeros(2*n))
             res=linprog(costs,A_ub=sparse.vstack(mat,format='csr'),b_ub=np.concatenate(rhs),bounds=bounds,
                         method='highs',options={'time_limit':self.opt['lp_seconds']})
@@ -245,7 +246,6 @@ class Model:
             if not res.success:
                 save(None,info);break
             x=res.x[:n]*self.scale
-            info.update(epigraph=res.x[n:n+3].tolist(),trust=float(res.x[-1]),value=float(res.fun))
+            info.update(epigraph=res.x[n:n+4].tolist(),trust=float(res.x[-1]),value=float(res.fun))
             save(x.copy(),info)
-        if np.any(x):return x,self.poly(self.action(x),self.A(self.action(x)),self.target(x)).worst
-        return None,None
+        return x if np.any(x) else None
