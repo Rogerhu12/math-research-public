@@ -21,7 +21,7 @@ native47046345625 attempt8/job144132788349成功推2930219c90947822de3aa1a4e8536
 
 [原8bf完整帽](results/R938-a-single-Cartesian-cap-clamped-to-the-complete-certified-wide-shoulder.md)保全75圈；actual47062752065中网common .235838/phase .54943/κD1.316623。[全phase补行47068223515](notes/R938-the-all-phase-separated-cap-direction-and-its-actual-thickness-budget.md)满步common .233299/phase .546018/κD1.314535；逐项Pareto因非主动弦比略降选0，不能判无益。8bf与新plan60444f及源均见档，不重旧LP。
 [新47071443584/job144131619122实际](notes/R938-the-four-actual-early-cut-acceleration-steps-on-the-single-wide-waist-cap.md)：源6cb1d614，实际保原69圈至A=.30131541102249393，释放[A,C+.42]；真68/74完整3840三迹及新右3840圈，整桥+Jacobi加速度两零矩。4步真接受1/8,1,1/2,1；同系数三网common .181796/.182019/.183738、全phase .423524/.428666/.430392、κD/10 1.23646/1.23832/1.24907；fine D2.937683、有限rpair/D .085000，仍未过厚度。实际优化固定R=.30/D≤3预算，不等于每态精确D预算；两者均记录。
-新frozen2342/c5b2fbc0ef01f96139166b09965f49601dd87ba3ced7fd8389f843d0d32c6f5c，summary22723/5ed7ed9a，art15701542835/7846009/c6cb0b18。真右rim474518/58ba078b。左三主迹~1e−15但连续Xuu缝差2.69517e−5未包；独立480→960角导alias仍大，不能称全六jet通过。下一纯读新终态门峰/角能量/固定尾floor，扩真正全域自由，不重旧4步。
+新frozen2342/c5b2fbc0ef01f96139166b09965f49601dd87ba3ced7fd8389f843d0d32c6f5c，summary22723/5ed7ed9a，art15701542835/7846009/c6cb0b18。真右rim474518/58ba078b。左三主迹~1e−15但连续Xuu缝差2.69517e−5未包；独立480→960角导alias仍大，不能称全六jet通过。新完整实体12列normal/Schur步骤已触发（197571/af2d09/4a8215）：仅读c5b2三图及8bf前缀，4种真实法向目标×3区，保留同一XYZ六jet、真phase/曲率/弦/支持与固定48标签角规范，0旧fit/PDE；即使选0也存最佳非零三图。
 原69圈四门抽样均正；新连续两门检验见下，不能将肩部法管移给远帽。
 
 ## 同一wide肩：连续有限位置、真实解、双质量场
