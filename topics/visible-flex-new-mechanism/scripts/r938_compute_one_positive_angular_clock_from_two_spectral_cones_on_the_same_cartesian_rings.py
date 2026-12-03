@@ -159,7 +159,7 @@ def cone_residuals(site,d,z):
     return (n-z,m-c/site['a']),((x/np.maximum(n,1e-100),y/np.maximum(n,1e-100)),(z/m,v/m))
 
 
-def angular_step(clock,site,start,opt):
+def angular_step(clock,site,start,opt,checkpoint=None):
     """Exchange cuts for one integrable clock and one positive reciprocal circumferential scale."""
     bern=np.asarray(bernstein_transform(clock.degree,clock.cells),float)
     orientations=-sparse.kron(sparse.eye(clock.model.nr),sparse.csr_matrix(bern),format='csr')
@@ -176,6 +176,7 @@ def angular_step(clock,site,start,opt):
         if score<best_loss:best=d.copy();best_g=g.copy();best_loss=score
         trace.append(dict(iteration=iteration,peak=score,peaks=[float(v.max()) for v in values],
                           scale_range=[float(z.min()),float(z.max())]))
+        if checkpoint is not None:checkpoint(iteration,d,g,best,best_g,trace)
         if iteration==opt['angle_exchanges']:break
         for k,(arr,(x,y)) in enumerate(zip(values,directions,strict=True)):
             count=min(opt['cone_cuts_each'],len(arr))
@@ -196,7 +197,8 @@ def angular_step(clock,site,start,opt):
         radius=opt['angle_coefficient_limit'];scale_limit=opt['reciprocal_scale_limit']
         if not 0<scale_limit<1:raise ValueError('Missing global positive reciprocal-scale guard')
         result=linprog(np.r_[np.zeros(clock.n+nr),1.],A_ub=A,b_ub=ub,
-                    bounds=[(v-radius,v+radius) for v in start]+[(-scale_limit,scale_limit)]*nr+[(-.35,None)],method='highs')
+                    bounds=[(v-radius,v+radius) for v in start]+[(-scale_limit,scale_limit)]*nr+[(-.35,None)],method='highs',
+                    options={'time_limit':float(opt.get('angle_lp_seconds',45.))})
         trace[-1]['lp']=result.message
         if not result.success:break
         d=result.x[:clock.n];g=result.x[clock.n:-1]
