@@ -113,7 +113,7 @@ def assemble(paths, out):
     equal_keys(s0, s1, ["binding", "field_sha256", "edge_sha256", "joint_sha256", "K",
                        "count", "sub", "sources", "radial_rule", "dense_words_exact"],
                "Same-point original shoulder")
-    equal_keys(s0["endpoint"], s1["endpoint"], ["base", "order"], "Changed original shoulder endpoint")
+    equal_keys(s0["endpoint"], s1["endpoint"], ["base", "order", "nodes", "gap", "interior"], "Changed original shoulder endpoint")
     require(s0["cone"]["base"] == s1["cone"]["base"], "Changed original cone ports")
     extension = inputs["extension"]
     require(logical_sha(paths["append_inputs"]) == c1["identity"]["cauchy_response"],
@@ -160,7 +160,7 @@ def assemble(paths, out):
     joined_shoulder = copy.deepcopy(s0)
     joined_shoulder.update(source=receipt["source"], assembly=receipt,
         columns=s0["columns"] + s1["columns"], units=s0["units"] + s1["units"])
-    for key in ["columns", "gapJac"]:
+    for key in ["columns", "gapJac", "steps"]:
         joined_shoulder["endpoint"][key] = s0["endpoint"][key] + s1["endpoint"][key]
     joined_shoulder["endpoint"]["J"] = np.concatenate(
         [np.asarray(s["endpoint"]["J"]) for s in shoulders], axis=1).tolist()
@@ -183,10 +183,13 @@ def assemble(paths, out):
         columns=joined_shoulder["columns"], units=joined_shoulder["units"])
     manifest.update(source=receipt["source"],
         response_sha256=sha(out / "shoulder/cartesian-response.npz"),
-        original_scaled_equation_packets=[m["original_scaled_equations"] for m in manifests],
+        original_scaled_equations=dict(kind="separate original packet checks", packets=[m["original_scaled_equations"] for m in manifests]),
+        original_replay_maximum_by_jet=np.maximum(*[np.asarray(m["original_replay_maximum_by_jet"]) for m in manifests]).tolist(),
+        stage_check_packets=[m["stage_checks_sha256"] for m in manifests],
         maximum_scaled_stage_row=max(m["maximum_scaled_stage_row"] for m in manifests),
         assembly=receipt,
         warning="Derived concatenation of original complete packets at one unchanged field")
+    manifest.pop("stage_checks_sha256", None)
     save(out / "shoulder/cartesian-response.json", manifest)
     outputs = ["cap/quintic-response.json", "cap/spatial-response.json",
                "shoulder/response.json", "shoulder/cartesian-response.json",
