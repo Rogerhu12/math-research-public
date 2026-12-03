@@ -209,3 +209,6 @@ d1c813已核新.11和原.06两形的全局nearest normal graph及全部mixed短�
 
 
 R935实际正定00bc93d1 G/24630e5f LC的首次二形修正已发：source18472fdb8326ade3753b958b5e9b8402f6be8ffc、cfgf542c3f11e8f48559568bcf00d76683021b93a66、wf8eb40ad825aa611c544b2a24bd45f4fef3d0bc36；root/cap全文独核。先以真Kg校准Gauss，再6det1幂零/96幅度拟51弱矩与四物理弦。最后系数冻结，加密弱积分与全时间节点多项式，实际全柱位置Gram/闭缝/极spread独验；四弦尺度非初D，51矩非全PDE，节点全时非连续空间。
+
+
+bounded-turn首方向官返46996977084/job143878924615、summaryc1515f461d75d8f804ca03df9d74da4192df2834959cdb3d2a369d03f7ee6509：[实际记录](notes/2026-12-03-the-bounded-turn-direction-stops-before-cubic-closure.md)。两精度同选.125/.12，dI3≈662897.71336；小幅−.000784147545实际I3≈519290.08650，较大−.3207841475仍正346962.25645且κD/10样1.27370。无cross/无R32/无I5，不能继续原单方向假称闭合。四完整态留，下一仅可换受几何预算限制的新方向。
