@@ -5,7 +5,7 @@
 const IDS={delivery:"dbd8f9b92a4e0ac87fd1d21c28ab76be10d3e88d6ceba2392afa482f5b58c7fb",
  recipe:"7ed28d6217fe73cb40310b6829e218a580010119df7ce3a168330e656c97f42f",
  ledger:"3114c111b083b12b0b76b5b6c0d4a821e1e43fdb97f419dcd3bd37a3a79605c3",
- variant_source:"5061d4bb6a536cd6feb84f4f3274b3410af08d6a608319dbc362921d9b0f25d8",
+ variant_source:"76cd97df0171cd756db7b110be3578f261e5ceee749e9b2c6aee652584e48da8",
  family_source:"869f000edaa0c57b502420da75fbcce136f42438504c5c01eb088cb42c56145e"};
 function run(parentRoot,outDir){
  const fs=require("node:fs"),path=require("node:path"),zlib=require("node:zlib"),crypto=require("node:crypto"),family=require("./registered_closed_family.cjs"),
@@ -31,6 +31,7 @@ function run(parentRoot,outDir){
   const inCuff=label.chart==="r"&&label.side!=="equator"&&family.compare(label.coordinate_exact,variant.CUFF)<=0,
    xy=inCuff?(label.angular_index<0?[0,0]:family.materialXY(label.coordinate_exact,label.angular_index,64)):null,
    oldFloat=xy?family.bump(old,label.side,xy):0;
+  if(label.marker_id&&next.finite_offset!==oldFloat)throw Error("An original marked peak changed its finite height word");
   oldOffsets.push(oldFloat);offsets.push(next.finite_offset);
   if(a.length||b.length)active.push({material_id:label.material_id,label,old_support_markers:a,new_support_markers:b,
    old_finite_offset:oldFloat,new_finite_offset:next.finite_offset,height_fraction_interval:next.fraction_ticks,
