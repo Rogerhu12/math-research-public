@@ -217,3 +217,8 @@
 
 
 [六种硬双迹/逐径均值实返](notes/2026-12-03-six-fixed-meridians-with-actual-hard-cap-traces-and-the-radial-mean-gauss-roots.md)明确核销了所选五个有限支的非零三迹与均值方程数值困难，但未给全闭体；[偶单谐精确正极盘](results/an-exact-even-single-harmonic-polar-cap-with-variable-gaussian-curvature-and-both-normal-balls.md)新增可直接取真实二形、变高斯曲率且有整盘两法球的端几何。根逐式核scalar正规中心、所有Gauss/Codazzi及短测地弦角证明，exact/cap双独核；邻R352与原Smyth文献已对照，未复算其旧盘。
+
+
+### 实际位移的曲率、共同度量与全有符号支持凸内约束
+
+[R938 有限 Cartesian 位移的真实约束](results/R938-convex-constraints-that-control-the-actual-curvature-and-phase-metric-of-an-affine-position-change.md)把新 Gram 写为 `P=L+DᵀD`，对共同 H 和全部有序相位给真实二次矩阵上界／仿射下界。冻结旧度量连接，`|∇⁰dY(v,v)|≤k L(v,v)` 对全部材料方向是凸锥，直接控制新真实法向的主曲率；其分离器是有全局最大性证明的二变量球面二次问题。再用差分微分的谱范数和支持 SOC 保证 `N_Y·A(Y−rN_Y)>0`。整连续材料上成立时可调用既有 transverse-flow 定理给整个半径 r 法管；有限网锥或内近似失败均不冒充连续证明。
