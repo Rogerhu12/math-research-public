@@ -49,10 +49,17 @@ jobs:
         run: |
           d="$TOPIC/scripts/resume_980f70e5"
           node "$d/joint_spatial_interface.cjs" "$RUNNER_TEMP/988d" "$d/parameters/keep-shared-cap/raw-100.json" "$d/parameters/null-original-returns/keep/annulus-final.json" "$RUNNER_TEMP/full-interface.json"
+      - name: Bound the full curvature and support of the inner marked spatial map
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          node "$d/joint_radial_spatial_geometry.cjs" "$RUNNER_TEMP/988d/626.json" "$d/parameters/keep-shared-cap/raw-100.json" "$d/parameters/null-original-returns/keep/annulus-final.json" "$RUNNER_TEMP/inner-geometry.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: held10-988d-spatial-interface-${{ github.run_id }}-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/full-interface.json
+          path: |
+            ${{ runner.temp }}/full-interface.json
+            ${{ runner.temp }}/inner-geometry.json
           if-no-files-found: warn
           retention-days: 60
