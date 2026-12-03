@@ -7,6 +7,7 @@ import re
 import tempfile
 import time
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 from scipy.linalg import orth
@@ -108,11 +109,7 @@ def finished_rule(info,order,n,plan,tol,states):
 
 
 def run(a):
-    from amplitude_free_spline import FreeShell
-    from amplitude_l48_zero_pilot_c813950b import controls
     from q151_geometry import Q151Geometry
-    from resume_amplitude_native_c813950b import offload_compact,trim
-    from run_amplitude import save
     p=json.loads(a.parameters.read_text())
     archived,tr,original,_=read_inputs(a.artifact)
     if (p["source_run"]!=46973500651 or p["source_commit"]!=archived["provenance"]["source_commit"]
@@ -124,20 +121,34 @@ def run(a):
             raise ValueError("geometry checksum differs")
     geom=Q151Geometry.from_cache(a.cache)
     plans=make_plans(geom,archived["G4"]["positive_grid"]["native_quadrature"],p)
+    coarse,fine,new=meridians()
+    if not np.array_equal(p["destination_nodes_t"],fine) or not np.array_equal(p["new_breaks_t"],new):
+        raise ValueError("nonuniform trial-space breaks differ from the request")
+    case=SimpleNamespace(coarse=coarse,fine=fine,plans=plans,
+          spaces=(("uniform_L48x64",None),("central16_L64x64",fine)),
+          source_states={4:original[0]},source_finals={4:archived["G4"]["positive_grid"]},
+          source_inputs=archived["provenance"]["input_sha256"],previous={},extra_scripts=(),
+          provenance={},source_grid="N48",grid="N96")
+    return run_pair(a,p,case)
+
+
+def run_pair(a,p,case):
+    from amplitude_free_spline import FreeShell
+    from amplitude_l48_zero_pilot_c813950b import controls
+    from resume_amplitude_native_c813950b import offload_compact,trim
+    from run_amplitude import save
+    coarse,fine,plans=case.coarse,case.fine,case.plans
     install(plans)
     from amplitude_native_polish import polish_many
     from amplitude_readback import readback_many
     from amplitude_stability import section_diagnostics
-    coarse,fine,new=meridians()
-    if not np.array_equal(p["destination_nodes_t"],fine) or not np.array_equal(p["new_breaks_t"],new):
-        raise ValueError("nonuniform trial-space breaks differ from the request")
     a.out.mkdir(parents=True,exist_ok=True);a.states.mkdir(parents=True,exist_ok=True);a.work.mkdir(parents=True,exist_ok=True)
     started=time.monotonic()
     src=Path(__file__).parent
     files=("run_meridian_local16_c813950b.py","amplitude_meridian_common96_c813950b.py",
       "amplitude_meridian_insert_c813950b.py","amplitude_free_spline.py","amplitude_native_polish.py",
       "amplitude_native_tangent.py","amplitude_readback.py","amplitude_stability.py", "amplitude_native_quadrature.py",
-      "amplitude_native_reference_c813950b.py","amplitude_l48_direction_c813950b.py","q151_geometry.py")
+      "amplitude_native_reference_c813950b.py","amplitude_l48_direction_c813950b.py","q151_geometry.py")+case.extra_scripts
     if a.local_run_id or a.frozen_commit:
         if (not a.local_run_id or not re.fullmatch(r"[-a-zA-Z0-9_.]{1,100}",a.local_run_id)
                 or not re.fullmatch(r"[0-9a-f]{40}",a.frozen_commit or "")):
@@ -149,11 +160,12 @@ def run(a):
             raise ValueError("supply --local-run-id and --frozen-commit outside Actions")
     result=dict(numerical_source=numeric,run=run_id,backend=backend,
                 parameter_sha256=digest(a.parameters),source_state_sha256=p["source_state_sha256"],
-                source_artifact_zip_sha256=p["source_zip_sha256"],source_input_sha256=archived["provenance"]["input_sha256"],
-                script_sha256={s:digest(src/s) for s in files},native_grids=p["expected_grids"],levels={})
+                source_artifact_zip_sha256=p["source_zip_sha256"],source_input_sha256=case.source_inputs,
+                script_sha256={s:digest(src/s) for s in files},native_grids=p["expected_grids"],levels=dict(case.previous))
+    result.update(case.provenance)
     if result["script_sha256"]["amplitude_free_spline.py"]!=p["expected_free_spline_sha256"]:
         raise ValueError("core trial-space implementation differs from the verified knot-insertion QA")
-    previous={}
+    previous=dict(case.previous)
     existing=a.out/"meridian_local16.json"
     if existing.exists():
         if not a.resume:
@@ -170,14 +182,16 @@ def run(a):
         result.update(stage=label,elapsed_s=time.monotonic()-started)
         write(a.out/"meridian_local16.json",result)
         print(json.dumps(dict(stage=label,elapsed_s=result["elapsed_s"])),flush=True)
-    stage("verified_G4_G6_common_N96_axes")
+    stage("verified_G4_G6_common_"+case.grid+"_axes")
     ctrl=dict(kind="fixed",alpha_deg=30.,fraction=0.)
-    tol=p["stationarity_tolerance"];sets={};orig_ref=archived["G4"]["positive_grid"]
-    for label,nn in (("uniform_L48x64",None),("central16_L64x64",fine)):
-        n=48 if nn is None else 64
+    tol=p["stationarity_tolerance"];sets={}
+    first_label,second_label=(item[0] for item in case.spaces)
+    for label,nn in case.spaces:
+        is_source=label==first_label
+        n=len(coarse if is_source else fine)-1
         prev=previous.get(label,{})
         oldrules=prev.get("rules",{})
-        number=9070 if nn is None else 12142
+        number=3*((n-1)*64+6)+28
         sets[label]={}
         for o in (4,6):
             oldrule=oldrules.get("G"+str(o),{})
@@ -194,25 +208,25 @@ def run(a):
         # geometry volume. Only files in this invocation's fresh directory are removed.
         private=tempfile.TemporaryDirectory(dir=work,prefix="constructor-")
         model_cache=Path(private.name)
-        for folder in {Path(k).parts[0] for k in archived["provenance"]["input_sha256"]}:
+        for folder in {Path(k).parts[0] for k in case.source_inputs}:
             (model_cache/folder).symlink_to((a.cache/folder).resolve(),target_is_directory=True)
         m=FreeShell(model_cache,"H150",.6,n,64,quad=4,source_stride=16,family_order=24,frame="polar_caps",
                     gauge_n_angle=1024,control_n_angle=1024,meridian_nodes=nn)
         for cachefile in model_cache.glob("amplitude_geometry_v3_*.npz"):
             cachefile.unlink()
-        if m.n!=(9070 if nn is None else 12142):
+        if m.n!=number:
             raise ValueError("unexpected conditional equilibrium dimension")
         del m.position_basis
         disk=offload_compact(m,work)
         level=result["levels"][label]=dict(coefficients=m.n,basis_signature=m.basis_signature,compact=disk,rules=dict(oldrules))
-        initial=original[0] if nn is None else inject(sets["uniform_L48x64"][4],coarse,fine,64,28)
-        if nn is not None:
-            obs=audit_injection(sets["uniform_L48x64"][4],initial,m,plans[(4,512)])
-            level["injection"]=dict(obs,source_state_sha256=state_sha(sets["uniform_L48x64"][4]),
+        initial=case.source_states[4] if is_source else inject(sets[first_label][4],coarse,fine,64,28)
+        if not is_source:
+            obs=audit_injection(sets[first_label][4],initial,m,plans[(4,512)],coarse,fine)
+            level["injection"]=dict(obs,source_state_sha256=state_sha(sets[first_label][4]),
                                         injected=save(a.states,"Central16_exact_injection",initial))
             oldin=prev.get("injection",{})
             if 4 in sets[label]:
-                if (oldin.get("source_state_sha256")!=state_sha(sets["uniform_L48x64"][4]) or
+                if (oldin.get("source_state_sha256")!=state_sha(sets[first_label][4]) or
                         oldin.get("injected",{}).get("sha256")!=state_sha(initial) or
                         max(map(abs,oldin["energy_change_on_common_G4_J"].values()))>1e-10):
                     raise ValueError("completed refined G4 lacks its original source-to-injected energy check")
@@ -225,7 +239,10 @@ def run(a):
             if order in sets[label]:
                 continue
             plan=plans[(order,512)];cfg={k:v for k,v in plan.config.items() if k not in ("radial_order","peak_angular_rule")}
-            x=initial if order==4 else sets[label][4]
+            if is_source and order in case.source_states:
+                x=case.source_states[order]
+            else:
+                x=initial if order==4 else sets[label][4]
             if np.max(np.abs(m.constraints@x-m.target(30.,0.)))>1e-8 or not m.polar_frame_record(x)["frame_proper"]:
                 raise ValueError("warm state violates proper frame or harmonic controls")
             ref=Reference(m,plan,cfg,a.cache)
@@ -235,10 +252,11 @@ def run(a):
             info=level["rules"]["G"+str(order)]=dict(initial_state_sha256=state_sha(x),
                  initial={k:first[k] for k in ("U_J","Um_J","Ub_J","dU_dqx_N","dU_dqy_N","projected_gradient_dual_norm")},
                  initial_true_reference=raw,original_reference=ref.receipt,chunks=[])
-            if nn is None and order==4:
-                info["N48_to_N96_initial_energy_change_J"]={k:first[k]-orig_ref[k] for k in ("U_J","Um_J","Ub_J")}
-            if nn is not None and order==4:
-                old=result["levels"]["uniform_L48x64"]["rules"]["G4"]["final"]
+            if is_source and order in case.source_finals:
+                src_final=case.source_finals[order]
+                info[case.source_grid+"_to_"+case.grid+"_initial_energy_change_J"]={k:first[k]-src_final[k] for k in ("U_J","Um_J","Ub_J")}
+            if not is_source and order==4:
+                old=result["levels"][first_label]["rules"]["G4"]["final"]
                 dif={k:first[k]-old[k] for k in ("U_J","Um_J","Ub_J")}
                 level["injection"]["energy_change_on_common_G4_J"]=dif
                 level["injection"]["controls"]=controls(m,x)
@@ -307,7 +325,7 @@ def run(a):
         trim()
         (work/disk["stored_as"]).unlink(missing_ok=True)
         private.cleanup()
-    first,last=result["levels"].values()
+    first,last=(result["levels"][k] for k in (first_label,second_label))
     result["adjacent_spatial_observations"]={"G"+str(o):compare(first["rules"]["G"+str(o)]["final"],
                        last["rules"]["G"+str(o)]["final"],p["U_relative_gate"],p["other_relative_gate"]) for o in (4,6)}
     result["scope"]="One conditioned H150/.6 zero-amplitude field on two adjacent radial trial spaces, independently checked at G4 and G6."

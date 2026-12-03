@@ -27,10 +27,15 @@ def inject(x,coarse,fine,m,n_extra):
     return np.r_[dest.ravel(),x[-n_extra:]]
 
 
-def audit(x,y,deep,plans):
+def audit(x,y,deep,plans,source_nodes=None,target_nodes=None):
     from amplitude_free_spline import _basis,_coordinates
     from amplitude_meridian_common96_c813950b import meridians
-    coarse,fine,_=meridians()
+    if source_nodes is None and target_nodes is None:
+        coarse,fine,_=meridians()
+    elif source_nodes is not None and target_nodes is not None:
+        coarse,fine=np.asarray(source_nodes),np.asarray(target_nodes)
+    else:
+        raise ValueError("both trial meshes are required for the insertion audit")
     u=plans.u;m=64;k=28
     if not np.array_equal(x[-k:],y[-k:]):
         raise ValueError("global enrichments differ")
@@ -46,7 +51,7 @@ def audit(x,y,deep,plans):
                 nat=deep.geometry.jets(chart,q,u,side=side)
                 jac=deep.length**2*np.linalg.norm(np.cross(nat[1],nat[2]),axis=-1)
                 weight=(np.outer(ws[lo:lo+len(q)],wu)*jac).ravel()
-                pairs=zip(_basis(t,tq,tqq,u,len(coarse)-1,m),
+                pairs=zip(_basis(t,tq,tqq,u,len(coarse)-1,m,meridian_nodes=coarse),
                           _basis(t,tq,tqq,u,len(fine)-1,m,meridian_nodes=fine),strict=True)
                 for j,(b,c) in enumerate(pairs):
                     v=(b@x[:-k]).reshape(-1,3);d=(c@y[:-k]).reshape(-1,3)-v
