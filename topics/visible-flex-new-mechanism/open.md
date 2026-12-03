@@ -115,3 +115,12 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 [第16实际回执](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)把3号不变实形的同纬角钟做到必要下限8.54e−8内；径向步虽把共同必要误差降到.472725，但细曲率充分预算+.005052，不能替换纯钟基。接着释放材料纬线与真实半径，并在新等s圈上重新求同一原函数六导；一个候选只使用一个预先冻结g，阶段换g不能冒加密收敛。
 
 [短宽材料](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)现在还给固定reach下正的uniform度量/真领误差隙；无数值1e−6下界。新浅球口的共同p改先锁六真轴和三向投影矩，再过正K能量、双端均值、几何和法球门；整角T与整帽仍待付。
+
+
+## 2026-12-03 18:27:59 UTC：第17和整流桥已实读，下一输入已具体化
+
+[第17真实新纬圈](notes/a-new-material-foliation-lowers-the-phase-obstruction-and-exposes-the-unprotected-waist-clock.md)在新102×112持出把必要共同下界降到.431582582，但同冻结g实误差.771194369仍卡整腰旧横速；新纯换叶还暴露原几何漏峰+.010881389。联合a4af/8aa3实体仅有−.00003689有限曲率窗。[真腰速校准](results/the-true-waist-meridian-speed-can-be-corrected-without-moving-its-four-markers-or-its-transported-patch.md)可在不动四轴材料点/真正运输片下解除全腰不必要的速度钉死。第18用该新自由度、[全轴长门和实体长度导](results/the-two-mirror-meridian-lengths-give-a-foliation-independent-metric-test-and-a-physical-shape-direction.md)、新峰工作guard和独立真圈，不重复旧Green。
+
+[整新流桥](notes/2026-12-03-47171640683-the-first-full-transverse-flow-bridge-and-three-saved-integer-witnesses.md)的两个70列系统虽降低自身坏峰，κ112.9497/common .574707/flow负均不胜7c8，旧基保留。下一先在同一峰位拆真实未混图、盘与λ′/λ″贡献，改为直接物理(φ,η)图域的ρ端数据，不重70列。[Hausdorff门与三位置形式](results/R938-a-failed-latitude-rolling-test-excludes-a-whole-Hausdorff-neighborhood-and-has-a-three-position-form.md)已证，但参考母图自身落输入盒尚未认证。
+
+新的浅硬圆帽也已被[R927逆向](results/R938-reversing-the-full-circular-Cauchy-data-excludes-the-shallow-round-ended-clock.md)排精确目标，最终4bba/17215/efd3包**未主发、0计算**；此前open的浅球口拟合计划撤下。六轴和full-normal代数保为必要/初始化；必须改真正非全等的同g非圆盘全rim，继续两端T/空间闭合，不能只刚移同一硬帽。
