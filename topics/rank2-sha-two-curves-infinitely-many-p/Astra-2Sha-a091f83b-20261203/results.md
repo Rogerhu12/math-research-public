@@ -66,3 +66,5 @@
 - [R27：有限商的精确识别及7、11处原配对首项](results/R27-exact-finite-local-quotient-and-the-original-pairing-at-seven-and-eleven.md)：有限单位商维数12证明原二阶jet完整，完整两原标记的精确程序与实际Tate配对比较给mod7首项C³、mod11首项C³Z+CZ³。run47097178114两job成功，保留程序/参数/哈希；两个固定素数不算横向目标。
 
 - [R31：两条原单源圆分轴的全局primitive与原交叉单位的Solomon导数](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)：形式H²全深不变，两个原杯积的primitive中心差模全层范数线唯一；其Bockstein正是原纯三次项。固定U识别为同一圆分单位的960次幂，Solomon类给核线。跨p的非零中心差仍未证明。
+
+- [R29：原纯圆分三次项与两组signed二次系数](results/R29-the-original-cyclotomic-cubic-and-the-two-signed-quadratic-coefficients.md)：共同局部signed框及同一全局单位给真实外积估值等式；精确Manin公式与PR整控制证明两原曲线在7、11的通常Sha主部均零。跨p原外积非零仍待证明。
