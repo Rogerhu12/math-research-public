@@ -7,7 +7,12 @@ const abs=x=>x<0n?-x:x;
 const floor=(a,b)=>a>=0n?a/b:-((-a+b-1n)/b);
 const ceil=(a,b)=>-floor(-a,b);
 const nearest=(a,b)=>a<0n?-floor(-a+b/2n,b):floor(a+b/2n,b);
-function choose(n,k){if(k<0||k>n)return 0n;let z=1n;for(let j=1;j<=k;j++)z=z*BigInt(n+1-j)/BigInt(j);return z;}
+const BINOMIALS=[[1n]];
+function choose(n,k){
+ if(k<0||k>n)return 0n;
+ while(BINOMIALS.length<=n){const last=BINOMIALS.at(-1),next=[1n];for(let j=1;j<last.length;j++)next.push(last[j-1]+last[j]);next.push(1n);BINOMIALS.push(next);}
+ return BINOMIALS[n][k];
+}
 
 function binary64(x){
  if(!Number.isFinite(x))throw Error('Nonfinite polynomial datum');
@@ -43,6 +48,8 @@ class Poly {
  constructor(degree,order,parity,coefficients,remainder=0n){
   if(!Number.isInteger(degree)||!Number.isInteger(order)||degree<0||order<0||![0,1].includes(parity)||coefficients.length!==(degree+1)*(2*order+1)||remainder<0n)
    throw Error('Invalid polynomial ball');
+  const width=2*order+1;
+  while(degree>0&&coefficients.slice(degree*width).every(x=>x===0n)){degree--;coefficients=coefficients.slice(0,(degree+1)*width);}
   this.degree=degree;this.order=order;this.parity=parity;this.a=coefficients;this.error=remainder;
   for(let j=0;j<=degree;j++){
    const middle=j*(2*order+1)+order;
@@ -126,28 +133,44 @@ function differentiateInput(degree,order,parity,words,which){
  throw Error('Unknown exact input derivative');
 }
 
-function bernsteinColumn(p,k){
- const width=2*p.order+1,n=p.degree,lo=[],hi=[];
+const BERNSTEIN_WEIGHTS=new Map();
+function bernsteinWeights(n){
+ if(BERNSTEIN_WEIGHTS.has(n))return BERNSTEIN_WEIGHTS.get(n);
+ let denominator=1n;for(let j=2;j<=n;j++)denominator*=BigInt(j);
+ const rows=[];
  for(let i=0;i<=n;i++){
-  let a=0n,b=0n;
-  for(let j=0;j<=i;j++){
-   const v=p.a[j*width+k+p.order]*choose(i,j),d=choose(n,j);
-   a+=floor(v,d);b+=ceil(v,d);
-  }
-  lo.push(a);hi.push(b);
+  const row=[denominator];
+  // W_ij = (i)_j (n-j)!, so W_ij/n! = choose(i,j)/choose(n,j).
+  for(let j=0;j<i;j++)row.push(row[j]*BigInt(i-j)/BigInt(n-j));
+  rows.push(row);
  }
+ const result={denominator,rows};BERNSTEIN_WEIGHTS.set(n,result);return result;
+}
+function bernsteinRows(p,k){
+ const width=2*p.order+1,{denominator,rows}=bernsteinWeights(p.degree),lo=[],hi=[];
+ for(const row of rows){let sum=0n;for(let j=0;j<row.length;j++)sum+=p.a[j*width+k+p.order]*row[j];lo.push(floor(sum,denominator));hi.push(ceil(sum,denominator));}
+ return [lo,hi];
+}
+function bernsteinColumn(p,k){
+ const [lo,hi]=bernsteinRows(p,k);
  return [lo.reduce((a,b)=>a<b?a:b),hi.reduce((a,b)=>a>b?a:b)];
 }
 function bound(p){
- let sum=p.error;
- for(let k=-p.order;k<=p.order;k++){const [lo,hi]=bernsteinColumn(p,k);sum+=abs(lo)>abs(hi)?abs(lo):abs(hi);}
- return sum;
+ const sums=Array(p.degree+1).fill(p.error);
+ for(let k=0;k<=p.order;k++){
+  const [lo,hi]=bernsteinRows(p,k),factor=k?2n:1n;
+  for(let j=0;j<sums.length;j++)sums[j]+=factor*(abs(lo[j])>abs(hi[j])?abs(lo[j]):abs(hi[j]));
+ }
+ return sums.reduce((a,b)=>a>b?a:b);
 }
 function range(p){
  if(p.parity) {const b=bound(p);return [-b,b];}
- const center=bernsteinColumn(p,0);let rest=p.error;
- for(let k=-p.order;k<=p.order;k++)if(k){const [lo,hi]=bernsteinColumn(p,k);rest+=abs(lo)>abs(hi)?abs(lo):abs(hi);}
- return [center[0]-rest,center[1]+rest];
+ const [lo,hi]=bernsteinRows(p,0),rest=Array(p.degree+1).fill(p.error);
+ for(let k=1;k<=p.order;k++){
+  const [a,b]=bernsteinRows(p,k);
+  for(let j=0;j<rest.length;j++)rest[j]+=2n*(abs(a[j])>abs(b[j])?abs(a[j]):abs(b[j]));
+ }
+ return [lo.map((x,j)=>x-rest[j]).reduce((a,b)=>a<b?a:b),hi.map((x,j)=>x+rest[j]).reduce((a,b)=>a>b?a:b)];
 }
 function endpoint(p,t){
  if(t!==0&&t!==1)throw Error('Endpoint must be zero or one');

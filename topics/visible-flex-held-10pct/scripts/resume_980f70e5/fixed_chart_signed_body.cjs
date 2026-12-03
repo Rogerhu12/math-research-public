@@ -51,11 +51,13 @@ function fixedChartBody(eq,options={}) {
         const physicalEnd=options.physicalEnd??g.at(-1);
         if(!(physicalEnd>g.at(-2)) || Math.abs(physicalEnd-g.at(-1))>Number.EPSILON*Math.max(1,Math.abs(physicalEnd)))
             throw Error('A fixed-domain endpoint extension may cover at most one binary64 ulp.');
-        if(y[0].slice(0,K).some(v=>v!==0))
-            throw Error('This zero-initial-error reader requires the actual free equator M=0.');
         const sin=Array.from({length:K},(_,k)=>Float64Array.from(theta,t=>Math.sin((2*k+2)*t)));
         const cos=Array.from({length:K},(_,k)=>Float64Array.from(theta,t=>Math.cos((2*k+2)*t)));
         const state=new Float64Array(6*n),temp=state.slice();
+        const initialM=y[0].slice(0,K);
+        // R241: for the true free equator a(0)=c(0)=v(0)=0 and b(0)=M(0).
+        // Retain every original input word, including tiny nonzero Newton remnants.
+        if(initialM.some(v=>v!==0))for(let j=0;j<n;j++)for(let k=0;k<K;k++)state[n+j]+=initialM[k]*sin[k][j];
         const stage=Array.from({length:4},()=>state.slice());
         const dre=new Float64Array(n),dim=dre.slice(),dstate=state.slice();
         const sampleDegree=options.sampleDegree??0,sampleSubcells=options.sampleSubcells??1;
@@ -154,6 +156,7 @@ function fixedChartBody(eq,options={}) {
         if(options.onFinish) options.onFinish({state,n,theta});
         return {kind:'finite fixed-reference-angle trial, not a continuous certificate',rays:n,nodes:g.length,steps,
             fullGram:maxGram,distance:maxDistance,tangentD:maxTangent,frameError:maxFrame,measuredC:maxForcing,minJ,minAbsN,meanShift,
+            initial_M_coefficients:Array.from(initialM),
             ...(options.physicalEnd===undefined?{}:{physicalEnd,storedGridEnd:g.at(-1),endpointExtension:physicalEnd-g.at(-1)})};
     };
     reader.supportsDense=true;

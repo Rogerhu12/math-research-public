@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 env:
   TOPIC: topics/visible-flex-held-10pct
-  RULES_READ: 07e9768caca84464d9c47e775efd3d6ceda656c8
+  RULES_READ: 8b8bb7667a28f156b43ae3e515e0d1d5e07dc4ce
 jobs:
   refinement:
     runs-on: ubuntu-24.04
@@ -22,7 +22,7 @@ jobs:
       with:
         fetch-depth: 1
         filter: blob:none
-        sparse-checkout: topics/visible-flex-held-10pct/scripts
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
         persist-credentials: false
     - uses: actions/setup-node@v4
       with:
@@ -34,6 +34,13 @@ jobs:
         artifact-ids: 15673420540
         path: ${{ runner.temp }}/paid-shared-shoulder
         merge-multiple: true
+    - uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: 47015539114
+        artifact-ids: 15679520606
+        path: ${{ runner.temp }}/paid-first-lobatto
+        merge-multiple: true
     - name: Read current original rules and retain actual pull head
       run: |
         set -euo pipefail
@@ -41,7 +48,7 @@ jobs:
         mkdir -p "$P"
         git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
         git worktree add --detach --no-checkout "$RUNNER_TEMP/lobatto-rules" HEAD
-        git -C "$RUNNER_TEMP/lobatto-rules" sparse-checkout set --no-cone /README.md "/$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/lobatto-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
         git -C "$RUNNER_TEMP/lobatto-rules" checkout --detach HEAD
         git -C "$RUNNER_TEMP/lobatto-rules" pull --rebase origin main
         git -C "$RUNNER_TEMP/lobatto-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
@@ -53,7 +60,7 @@ jobs:
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/lobatto-signed"
-        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/lobatto-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/refine_signed_shoulder.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-shared-shoulder" --out "$P" --levels 48:145,48:290,64:145,64:290 --heap 2048
+        python3 -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/lobatto-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- python3 -u "$S/refine_signed_shoulder.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-shared-shoulder" --sixth-paid "$RUNNER_TEMP/paid-first-lobatto" --out "$P" --levels 48:145,48:290,64:145,64:290 --heap 2048
     - uses: actions/upload-artifact@v4
       if: always()
       with:

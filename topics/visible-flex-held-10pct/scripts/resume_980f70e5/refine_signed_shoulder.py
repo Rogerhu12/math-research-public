@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 
 
@@ -30,6 +31,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scripts", type=Path, required=True)
     parser.add_argument("--paid", type=Path, required=True)
+    parser.add_argument("--sixth-paid", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--levels", default="48:145,48:290,64:145,64:290")
     parser.add_argument("--runtime", choices=("node", "deno"), default="node")
@@ -107,6 +109,7 @@ def main():
         field = paid_fields[order] if args.read_paid_only else out / f"{name}-field.json"
         outputs = {}
         check = None
+        recovered = False
         if not args.read_paid_only:
             checkpoint = out / f"{name}-checkpoint.json"
             command = runtime + [str(scripts / "shared_raw_shoulder.cjs")] + common + [
@@ -118,8 +121,23 @@ def main():
                 command += ["--seed", str(checkpoint)]
             else:
                 command += ["--warm-field", str(previous.get(order, paid_fields[order]))]
-            with (out / f"{name}-solve.log").open("w") as log:
-                subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
+            if args.sixth_paid and name == "lobatto48-r145":
+                earned = {
+                    "field": "4f64abbead180b9f7491244145dc0e90cc45500383201240adf383136a0cdf75",
+                    "check": "675db550ffab5ed21057a9b493804e73721633d45d49f8a6e053660504ddefc2",
+                    "edge-jets": "fb73aec8697a09453c351d7d7106da2a86b3cf85f83d6cbfd56ccc50f9326301",
+                }
+                for suffix, expected in earned.items():
+                    source = args.sixth_paid / f"{name}-{suffix}.json"
+                    if sha(source) != expected:
+                        raise ValueError("Paid original Lobatto artifact differs: " + suffix)
+                    shutil.copyfile(source, out / source.name)
+                recovered = True
+                print(json.dumps(dict(recovered=name, artifact=15679520606,
+                                      run=47015539114, original_field_sha256=earned["field"])), flush=True)
+            else:
+                with (out / f"{name}-solve.log").open("w") as log:
+                    subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, check=True)
             check = read(out / f"{name}-check.json")
             saved = read(field)
             if (saved["binding"]["raw"] != identity["curve"] or
@@ -143,6 +161,8 @@ def main():
             body.append(read(out / filename)["numerical"])
         result = dict(name=name, order=order, radial=radial, field_sha256=sha(field), outputs=outputs,
                       original_f=read(field)["field"]["final"]["f"], signed_body=body)
+        if recovered:
+            result["recovered_original_artifact"] = dict(run=47015539114, artifact=15679520606)
         if check:
             result.update(endpoint_l2=check["endpoint_l2"], frame=check["frame"])
         record["stages"].append(result)
