@@ -10,6 +10,7 @@ import json
 import time
 import traceback
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 
@@ -129,9 +130,23 @@ def compare_ring(a,i,bg):
 
 def measure(directory,parent,output,lev):
     a,parentdoc=restore(directory,parent)
-    prof=bal.old.NegativeMaterial(a["controls"],parentdoc["settings"]["waist_order"])
-    bg=bal.CircleBackground(len(a["u"]),parentdoc["settings"]["waist_order"],prof)
-    if not np.array_equal(a["u"],bg.u):raise ValueError("Different complete material circle labels")
+    # Restore the actual nontruncated-waist samples from the parent. Only its
+    # compact curvature derivative, omitted from the archive, is evaluated.
+    u=a["u"];expected=2*np.pi*np.arange(len(u))/len(u)
+    if not np.array_equal(u,expected) or not np.array_equal(a["e"][0],a["true_waist_u"]):
+        raise ValueError("Different complete material circle labels or inlet tangent")
+    k,mi,ni=a["shape"][0].T
+    if min(k)<=0 or max(abs(mi))!=0 or max(abs(ni))!=0 or a["p"][0,0]!=1.:
+        raise ValueError("The retained datum is not the registered flat inlet")
+    local=(u+np.pi/2)%np.pi-np.pi/2
+    scaled=(abs(local)-bal.old.HALF)/bal.old.EPS;inside=abs(scaled)<1
+    nodes,w=np.polynomial.legendre.leggauss(parentdoc["settings"]["waist_order"])
+    mass=w@np.exp(-1/(1-nodes**2))
+    deriv=np.zeros_like(u)
+    deriv[inside]=-np.sign(local[inside])*(bal.old.HIGH-bal.old.B)*np.exp(-1/(1-scaled[inside]**2))/(bal.old.EPS*mass)
+    N0=a["N"][0];z=np.zeros_like(N0);z[:,2]=1.
+    bg=SimpleNamespace(u=u,du=2*np.pi/len(u),k=k,d=deriv,N0=N0,z=z,
+                       Au=a["true_waist_u"]+(deriv/k**2)[:,None]*N0)
     rows=[];pieces=[]
     for i in range(len(a["t"])):
         f,r=compare_ring(a,i,bg);pieces.append(f);rows.append(r)
