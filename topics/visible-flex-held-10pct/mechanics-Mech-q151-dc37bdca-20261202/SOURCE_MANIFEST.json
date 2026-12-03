@@ -755,6 +755,83 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "H020_fixed_sync_actual_original_cycle_complete": {
+      "receipt": "results/contact_h020_fixed_sync_full_cycle_received_4f20805d.json",
+      "receipt_sha256": "e72355a009a15cf98d481e29526f09c52d8261d8ae25872dcce5b3322ddf3329",
+      "lineage": "results/contact_h020_fixed_sync_second_generation_lineage_4f20805d.json",
+      "lineage_sha256": "23d03f38a3c167f20bc9891dd4561483264bd4a5eb048dbf76ee11334694c2fa",
+      "run": 47098040898,
+      "job": 144224211963,
+      "artifact": 15720130586,
+      "ZIP_sha256": "775631c84cc44beb0b3583851e3b28ea7db6ea2cb68d152afabef159ff977ab5",
+      "loaded": 145,
+      "releases": 10,
+      "original_prefixes": [
+        85,
+        45,
+        15
+      ],
+      "new_equilibria_in_this_reception": 0,
+      "full_loop_source_space_qualified": false,
+      "terminal_return0_is_an_existing_release_parent": false
+    },
+    "a90_same64_actual_K49_source_received": {
+      "receipt": "results/free_shell_fold_a90_source64_actual_K49_center_received_4f20805d.json",
+      "receipt_sha256": "e4affd2f15ad737f4a698e5c3d22bc7cdb1c32e333c552a11734bf03df0774ff",
+      "run": 47102319913,
+      "job": 144239042395,
+      "h_mm": 0.014941683861767852,
+      "h_adjacent_relative": 0.0606171707275978,
+      "fixed_section_dimension": 1624,
+      "source_center_pass": true,
+      "h_space_pass": false,
+      "source_side_brackets_verified": false,
+      "angular_peaks_verified": false
+    },
+    "a60_same48_actual_K25_source_received": {
+      "receipt": "results/free_shell_fold_a60_actual_48ring_K21_to_K25_source_received_4f20805d.json",
+      "receipt_sha256": "a4eea28e34359570a42eb3b2d492a67dad709acdcd4249ad893bc3a18d47e739",
+      "run": 47102319913,
+      "job": 144239042243,
+      "h_mm": 0.02086656081068163,
+      "h_adjacent_relative": 0.121256747,
+      "fixed_section_dimension": 832,
+      "source_center_pass": true,
+      "h_space_pass": false,
+      "source_side_brackets_verified": false
+    },
+    "critical_thickness_scope_clarified": {
+      "relative_h_gate": 0.02,
+      "compare_same_control_and_fold_branch": true,
+      "source_equations_fixed_section_and_actual_sides_still_required": true,
+      "energy_at_different_critical_h_is_not_fixed_h_discretization_error": true,
+      "all_fixed_h_curve_strain_and_barrier_gates_unchanged": true
+    },
+    "batch37_actual_source_and_extended_new_direction_requests": {
+      "request": "parameters/extension_jobs_4f20805d_batch37.json",
+      "request_sha256": "b5bd7d584d1fb1e0c548dbaca33a608ad51fd7e0796501ede1b00fb7e43d5318",
+      "jobs": [
+        "H010-alpha5-K41-F1p875-extended-material-actual-parent",
+        "fold-source-a90-actual-K49-to-K65-G3-G5",
+        "fold-source-a30-actual-48ring-K25-to-K33-G3-G5",
+        "fold-source-a60-actual-48ring-K25-to-K33-G3-G5"
+      ],
+      "old_accepted_fields_recomputed": false,
+      "old_deformed_K49_source_H_reassembled": false,
+      "extended_precision_new_directions": 48,
+      "preserved_old_F3p75_coordinates": 1404,
+      "production_sampler_pass_not_yet_claimed": true
+    },
+    "hourly_rules_1235_unchanged": {
+      "UTC": "2026-12-03 12:35:17 UTC",
+      "public_main": "22e66cf2b6a22d59b29e8f0971b0f255539aed7f",
+      "public_README_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_main": "d0ed5ca4ad7a1f73a57afb350decb4a88eff6667",
+      "private_README_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "unchanged": true,
+      "actual_git_pull": false,
+      "next_check_UTC": "2026-12-03 13:35 UTC"
+    },
     "hand80_actual_K16_received": {
       "receipt": "results/contact_F15_80deg_K12_K16_received_4f20805d.json",
       "receipt_sha256": "15c1b10b8b21dc186931398c611b5506344857aed021b6190867a1818e1f185b",
