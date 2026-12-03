@@ -37,7 +37,18 @@ function run(rawPath,geoPath,controlPath,annulus,paidCartesian,out){
  const field=sha(fs.readFileSync(path.join(annulus,"quintic.json"))),paid=read(paidCartesian),canonical="bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9";
  if(field!=="47297f5f5c5a04616143ed35e617bf4c2ebf9f1998099cd7abe4f69381bf157a"||data.identity.canonical!==canonical||paid.identity.canonical!==canonical||paid.identity.field!==field||paid.identity.angles!==1024||paid.identity.splits!==2||paid.identity.sources["common_cap_cartan_full_jet.cjs"]!==ORIGINAL)throw Error("Different paid cap or original finite reader");
  const q=[0,128,256],base=factory(w,data.raw,data.geo,{angles:1024,splits:2})(q.map(j=>j*2*Math.PI/1024),[0,w.radial.length-1]);
- for(let j=0;j<q.length;j++)for(const side of ["inner","outer"])if(JSON.stringify(base.samples[j][side].base)!==JSON.stringify(paid.sides[side].actual[q[j]]))throw Error("Changed paid original Cartesian endpoint bytes");
+ const zero={jets:w.jets.map(n=>n.map(a=>a.map(()=>0))),base_shift:0},original=require("./common_cap_cartan_full_jet.cjs").fullChart(w,data.raw,data.geo,zero,{angles:1024,splits:2,indices:q});
+ const mismatches=[];
+ for(let j=0;j<q.length;j++)for(const side of ["inner","outer"])for(let k=0;k<6;k++)for(let d=0;d<3;d++){
+  const a=base.samples[j][side].base[k][d],b=paid.sides[side].actual[q[j]][k][d],c=original.samples[j][side].base[k][d];
+  if(!Object.is(a,b)||!Object.is(a,c))mismatches.push({j:q[j],side,jet:k,axis:d,adapter:a,paid:b,unmodified:c,paid_difference:a-b,unmodified_difference:a-c});
+ }
+ const diagnostic={identity:data.identity,field,paid_runtime:paid.identity.runtime,current_runtime:{node:process.version,v8:process.versions.v8},q,adapter_equals_unmodified:mismatches.every(x=>Object.is(x.adapter,x.unmodified)),paid_equal:!mismatches.some(x=>!Object.is(x.adapter,x.paid)),mismatches,
+  actual_source_sha256:Object.fromEntries(["common_cap_cartan_full_jet.cjs","raw100_inward_height.cjs","joint_radial_development.cjs","common_cap_quintic_trial.cjs"].map(n=>[n,sha(fs.readFileSync(require.resolve("./"+n)))]))};
+ fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out+".baseline-check.json",JSON.stringify(diagnostic)+"\\n");
+ process.stdout.write(JSON.stringify({baseline_check:diagnostic,source_sha256:sha(fs.readFileSync(__filename))})+"\\n");
+ if(!diagnostic.adapter_equals_unmodified||!diagnostic.paid_equal)throw Error("Changed paid original Cartesian endpoint bytes; exact differences preserved in baseline-check");
+
  const selected=[...new Set([0,...Array.from({length:Math.ceil((w.radial.length-1)/20)},(_,j)=>20*j),w.radial.length-1])].sort((a,b)=>a-b);
  const result=factory(w,data.raw,data.geo,{angles:1024,splits:4})(Array.from({length:128},(_,j)=>j*2*Math.PI/128),selected);
  Object.assign(result,{identity:{...data.identity,field,paid_cartesian:sha(fs.readFileSync(paidCartesian))},transparent_same_node_baseline:true,source_sha256:sha(fs.readFileSync(__filename))});
