@@ -126,3 +126,91 @@ $5472$ 条无向边，Euler 特征数为 $2$。核对内容为：
 这些必要数据没有齐备前，不能以默认桥宽、默认竖移或已付的旧候选代替。
 本条首次发布时尚未输出 bf5e 的完整网格文件；后续实际输出及
 小于 $5$ MB 的文件回读将在本条追加独立记录。
+
+
+## 6. 已实际写入并独立读回的五份测试网格
+
+新增三个文件：
+
+| 文件 | SHA256 |
+|---|---|
+| `registered_family_mesh.cjs` | `3695679e53efda3cd4cf8e5618773771ec97a9b8d8ac41864daeefbaa04ebd6b` |
+| `verify_registered_family_mesh.cjs` | `96a0356452fda89db7d6b40a25592e2bbb399c27fe7fe62da3883738d2726f86` |
+| `check_registered_mesh_io.cjs` | `2352c4d3ba6b70cc15a9598ebbc91e43dfa8470e732feac29b18e2c9571a5b60` |
+
+`registered_family_mesh.cjs` 将原材料点评估器与其实际来源分开。
+正式入口逐项检查原 field、固定度量、分段覆盖、各输入字节摘要、
+实际肩锥接缝证书、真桥宽及共同空间放置。
+其中 `HELD10-CLOSED-SURFACE-LEDGER-v1` 是必须由实际证明文件构成的
+闭图登记，不由网格程序生成；缺项、异场或未闭图不能从正式入口输出。
+
+五份测试使用相同的**合成未标记 provider**，
+实际在 Node 24.22.3 写出 ASCII PLY，再从磁盘完整独立读回。
+云 run `47055978839`、job `144079325594` 全部 success。
+源码冻结于 `3d65c324f8b7350ec22261bff4fe9940719c14a9`。
+执行前在 2026-12-03 07:12:11 UTC 真正执行 `git pull --rebase origin main`，
+快进到 `642fb2bc2ee7f6fe1f32af1fb2d40e482e4f7f70`；
+相对已读规则的两份 README 差异均为空，根与课题 blob 分别仍为
+`b9484a599d60e395cafa7258690df32bca330fc2`、
+`97184886944bc839ebc52d95162523125f9608c8`。
+
+实际工件为
+`held10-registered-material-mesh-check-47055978839-1`，
+artifact `15695411901`，ZIP 267523 字节，SHA256
+
+`677e211a94e6b87e551017df8b9d2c9e15e9696436d6c6d8063d065b72fca6d9`。
+
+每份 PLY 的顶点和面数仍为 $1826/3648$，最大文件为 **304270 字节**。
+完整字节回读再次检查每条边的双向出现、Euler 数 $2$、所有固定材料标签、
+五时相同连通表、单一赤道环、全部固定 cuff 采样、北三南一的原局部图。
+小尺度面的有向行列式使用输出 binary64 字的精确有理数，
+并将 `z_base+marker_z_offset` 保留为两项相加；
+没有因标记高度在合并列中舍入消失而跳过这些三角形。
+独立回读 `mesh.json` 的实际 SHA256 为
+
+`230c4b56997540632d98ae4684ce30f454f8e1ae87d537ed7ba2e412e5a06a2e`。
+
+另外八项结构拒绝检查实际通过：缺少接缝、缺少闭图登记、曲线身份不符、
+覆盖缺段、零桥宽、未完成的 $C^2$ 图、混用 1252/M128 帽场以及缺少原证明文件。
+这些只检验入口分支，不构造或写入一份假证明。
+测试工件有 `SCOPE.txt` 与 `synthetic_only` 标志；其网格不是 bf5e 的成品。
+
+直接复现测试：
+
+```bash
+S=topics/visible-flex-held-10pct/scripts/resume_980f70e5
+node "$S/verify_registered_closed_family.cjs" \
+  "$S/parameters/keep-fixed-marked-metric/definition.json" core-check.json
+node "$S/check_registered_mesh_io.cjs" \
+  "$S/parameters/keep-fixed-marked-metric/definition.json" synthetic-only
+node "$S/verify_registered_family_mesh.cjs" synthetic-only \
+  "$S/parameters/keep-fixed-marked-metric/definition.json"
+```
+
+正式成品入口为
+
+```bash
+node "$S/registered_family_mesh.cjs" complete-original-recipe.json mesh-output
+```
+
+其中 `complete-original-recipe.json` 仍须绑定实际完成的同场闭图，
+不能拿上述测试元数据替代。普通 Node 与会话 V8 的有限三角函数求值可有
+末位差异；本节只使用上述真实 Node 文件的摘要，不混用会话内生成的字节。
+
+## 7. 固定当前候选的共同空间放置
+
+由当前直接端口选定的 binary64 常数
+
+$$
+d=-0.000004567419627697633
+ =-\frac{658234538667}{144115188075855872}
+$$
+
+在本生成配方中作为准确固定参数使用。保持原肩赤道为 $z=0$，
+整枚北侧帽、原锥及其目标共同平移为 $C+d e_z$。
+然后绕 $z=0$ 镜像**未标记**的完整北半面，最后各按原材料 cuff 加入 $3+1$ 标。
+不把肩反向平移后仍沿旧赤道镜像，也不在帽和原锥间重复加 $d$。
+
+这个选择不声称 $d$ 已被证明等于连续角均值；
+同场剩余接缝位差仍由实际端口证明支付。
+R293 原帽的支持下界与原点半径上界在最终合并时分别减、加 $|d|$。
