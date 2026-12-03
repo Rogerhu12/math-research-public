@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "source-H010-phase5-K41-F7p5-to-F3p75",
+      "script": "amplitude_phase_spacing_successor_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "--plan-sha",
+        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
+        "--producer",
+        "47060890303/1/source-H010-phase5-K41-F15-to-F7p5/15697038470/da4d67228fbdaa91d626e01cd0132052cdec7d99274a09ee99944113fc9bacd5",
+        "--max-steps",
+        "60"
+      ]
+    }
+  ]
+}
