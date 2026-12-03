@@ -1,0 +1,39 @@
+{
+  "index": 129,
+  "theta_deg": 75.0,
+  "direction": "decreasing",
+  "x_sha256": "54e4e37c0c322d87cb9ad4219078a65a420f42eceff9893ea6861a4bbdf4a748",
+  "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "evaluated": {
+    "membrane_J": 0.000296167150233896,
+    "bending_J": 0.042981197886294085,
+    "contact_J": 4.746612298647534e-05,
+    "finger_J": 0.0,
+    "total_potential_J": 0.04332483115951446,
+    "drive_torque_Nm": 0.03513168112316312
+  },
+  "value_differences": {
+    "membrane_J": 0.0,
+    "bending_J": 0.0,
+    "contact_J": 0.0,
+    "finger_J": 0.0,
+    "total_potential_J": 0.0,
+    "drive_torque_Nm": 0.0
+  },
+  "grad_inf_scaled": 4.943053804253708e-06,
+  "stored_grad_inf_scaled": 4.943053804271051e-06,
+  "normalized_fixture_residual": 3.6044305606659214e-16,
+  "stored_spectrum": {
+    "converged": true,
+    "least_ritz_curvature": 0.005033154469834766,
+    "half_step_rayleigh": 0.005033154467794909,
+    "eigen_residual": 5.7033867229838056e-08,
+    "negative_resolved": false,
+    "tolerance": 0.0002,
+    "branch_restart_count": 0,
+    "spectral_shift": 2.37,
+    "neutral_or_unresolved": false
+  },
+  "already_saved_releases": [],
+  "new_optimization_performed": false
+}
