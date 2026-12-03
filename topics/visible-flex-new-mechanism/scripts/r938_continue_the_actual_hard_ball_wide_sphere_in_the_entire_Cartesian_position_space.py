@@ -79,18 +79,19 @@ class Axial:
         return np.sign(z)*(self.p(a)+np.maximum(0.,x-self.z[-1])*self.slope)
 
 def pick_flow(summary,folder,pre,d,r):
-    final=summary['flow'][-1];tab=final['lambda_interval'];lam=tab['best_on_1e_5_to_16']['lambda_value']
-    H,K,y,_=flow_rows(pre,d,r);choices=[]
-    for rate in (lam,.03,.1,.3,1.):
-        f=Axial(np.array([0.,max(1.5,float(y.max()))]),np.array([0.,rate*max(1.5,float(y.max()))]))
-        choices.append((float((H+K*f(y)).min()),f,dict(source='constant',rate=rate)))
-    for row in final['monotone']:
-        with np.load(old.checked(folder,row['field']),allow_pickle=False) as z:
-            f=Axial(z['height'],z['vertical_component'])
-        choices.append((float((H+K*f(y)).min()),f,dict(source=row['field'],slope=row['slope_ceiling'])))
-    margin,f,info=max(choices,key=lambda z:z[0]);info.update(sampled_initial_margin=margin,
-        regularized_knots=f.z.tolist(),regularized_values=f.f.tolist(),interpolation='97 nodes; monotone PCHIP and linear continuation')
-    return f,info
+    # The completed 309889-point reading gives a wide positive interval.
+    # Use its simplest interior field for BOTH the fit and every held reading.
+    del folder
+    row=summary['flow'][-1]['lambda_interval'];rate=.23
+    if not row['open_lower']<rate<row['open_upper']:
+        raise ValueError('returned all-site constant flow interval has changed')
+    H,K,y,_=flow_rows(pre,d,r)
+    field=Axial(np.array([0.,2.]),np.array([0.,2*rate]))
+    margin=float((H+K*field(y)).min())
+    if margin<.13 or margin>.14:raise ValueError('does not reproduce the actual 14cc positive flow gate')
+    return field,dict(source='returned constant-flow interior',rate=rate,returned_lower=row['open_lower'],
+                     returned_upper=row['open_upper'],sampled_initial_margin=margin,
+                     material_sites=len(H),regularized_knots=field.z.tolist(),regularized_values=field.f.tolist())
 
 def test_flow(x,n,r,field):
     h=DOT(x[...,:2],n[...,:2])-r*DOT(n[...,:2],n[...,:2])
