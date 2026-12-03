@@ -135,3 +135,6 @@
 
 
 [保持原保护肩的整球直径参数化](results/R938-an-exact-diameter-budget-for-the-whole-clamped-wide-sphere-by-a-radial-map.md)：真实径映射使D<10r，并保留已有X·N≥r的三维径向支撑；完整二阶链式法则明确，度量和曲率仍须新验。[同一已证残差的真实原材料一、二角导](results/R938-enclosing-the-first-material-derivative-of-the-true-Cauchy-exit-with-the-same-certified-mass-residuals.md)提供桥初m_u与n_uu，采用加权导消特征交叉项，不把C0误差求导。
+
+
+[J12真全肩及256原材料出口已经完成有向登记](results/R938-the-true-marked-J12-quartic-shoulder-and-its-completely-enclosed-Cartesian-rim.md)：444个闭时空格全部通过至精确旧档t*=5882007452315891/18014398509481984，全圈真位置/框/二阶导数相对指定参考有明确绝对上界；末端另与独立Cartesian六导档比较。真全肩法条沿用既证.30，整球和真实全角桥延拓仍需完成。
