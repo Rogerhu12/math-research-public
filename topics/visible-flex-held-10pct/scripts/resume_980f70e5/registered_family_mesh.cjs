@@ -41,6 +41,13 @@ const EXPECTED={canonical_curve:"bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906
 const COMPONENTS=["original_meridian","original_deep_1152","original_log_windows_59","polar_macro","inner_cap_bridge","cap_cartan","outer_cap_bridge","finite_collar_90","outer_frenet_lift","original_cone","shoulder_cone_bridge","original_shoulder"];
 function requireText(v,name){if(typeof v!=="string"||!v.trim()||/^(pending|todo|unknown|null|none)$/i.test(v.trim()))throw Error("Required actual "+name);return v;}
 function requireHash(v,name){if(typeof v!=="string"||!/^[0-9a-f]{64}$/.test(v)||/^0+$/.test(v))throw Error("Missing SHA256 for "+name);return v;}
+function positiveExactArcWidth(value,parameters){
+ if(typeof value==="string")return family.compare(value,"0")>0;
+ if(!value||typeof value!=="object"||Array.isArray(value)||value.kind!=="original_S_times_rational")throw Error("Unknown exact arc-width expression");
+ if(Object.keys(value).sort().join(",")!=="W_hex,factor_exact,kind")throw Error("Unexpected exact arc-width fields");
+ if(typeof value.W_hex!=="string"||!/^(-?)0x[0-9a-f]+\.[0-9a-f]*p[+-]?\d+$/i.test(value.W_hex)||parameters.W_hex!==value.W_hex)throw Error("Arc-width square root is not bound to the original W word");
+ return family.compare(value.factor_exact,"0")>0;
+}
 function registryShape(r){
  if(r?.schema!=="HELD10-REGISTERED-CLOSED-FAMILY-v1")throw Error("Registered recipe schema");
  for(const [k,v]of Object.entries(EXPECTED))if(r[k]!==v)throw Error("Changed fixed input "+k);
@@ -57,7 +64,7 @@ function registryShape(r){
  if(!Object.hasOwn(r.inputs,seam.definition_input))throw Error("Unbound shoulder/cone definition");
  if(!seam.parameters||typeof seam.parameters!=="object"||!Object.keys(seam.parameters).length)throw Error("Actual seam parameters required");
  if(!seam.widths_exact||!Object.values(seam.widths_exact).length)throw Error("Actual seam widths required");
- for(const [k,v]of Object.entries(seam.widths_exact))if(family.compare(v,"0")<=0)throw Error("Positive exact actual bridge width "+k);
+ for(const [k,v]of Object.entries(seam.widths_exact))if(!positiveExactArcWidth(v,seam.parameters))throw Error("Positive exact actual bridge width "+k);
  if(!r.placement||typeof r.placement!=="object"||!Object.keys(r.placement).length)throw Error("Actual common spatial placement required");
  return true;
 }
@@ -89,5 +96,5 @@ function run(recipePath,outPath){
  preview_error_ledger:typeof provider.previewErrorLedger==="function"?provider.previewErrorLedger():{scope:"Floating preview evaluations are not claimed to be rigorous vertex enclosures. Consume the original continuous proof separately."}};
  fs.writeFileSync(path.join(outPath,"mesh.json"),JSON.stringify(m,null,2)+"\n");return m;
 }
-module.exports={EXPECTED,COMPONENTS,registryShape,verifyClosure,render,run};
+module.exports={EXPECTED,COMPONENTS,registryShape,verifyClosure,positiveExactArcWidth,render,run};
 if(require.main===module){const [recipe,out]=process.argv.slice(2);if(!recipe||!out)throw Error("Usage: registered_family_mesh.cjs COMPLETE_RECIPE.json OUTDIR");const z=run(recipe,out);process.stdout.write(JSON.stringify({files:z.files,vertices:z.vertices,triangles:z.triangles,closure:z.closure_certificate_sha256})+"\n");}
