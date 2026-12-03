@@ -475,3 +475,5 @@
 - **数值证据：** [新固定材料完整极桥实际返回](notes/2026-12-03-the-actual-compact-bridge-return-and-its-single-polar-rim.md)：真实两轴必要条件通过，末同场加密仍有强Gauss/实际位置大误差和单盘rim开缝；单盘自身正确。已锁全部实际档案，接真正端与固定宽闭图。
 
 - **数值证据：** [三个真实释放材料有限步](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)末旧窗+.03185、I3=989仍未过，真正终态已锁续算；[固定正J9实际兼容失败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)节点Gauss小但Codazzi与真实XYZ极大，非闭等距解。
+
+- [旧长双肩与原高曲率腰不能同时厚](results/R938-the-preserved-long-shoulders-and-the-old-high-curvature-waist-cannot-be-thick-together.md)：真实常曲率高轴在$t=.83$给$x>1.37,z>.839$，两反射点迫$D>3.2$，而原腰迫reach$\le.32$。只排所保留的两片实际肩，不排抽象同度量的其它实现。对应[十二新站实返](notes/2026-12-03-negative-shoulder-crosses-the-old-slope-and-the-horizontal-curvature-margin-changes-sign.md)保留全部输入、输出与成本。
