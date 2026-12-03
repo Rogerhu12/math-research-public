@@ -22,7 +22,8 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 [2fa全Green47081988189](notes/R938-the-actual-normal-step-sphere-in-its-whole-Green-latitudes.md)三个真whole新solve：Ω .350118/.362421/.362066，common .173292/.179253/.179081。97真实闭level×3，原t最大跨度.050969；深极通量差1.30866，未有向，不作连续下界。
 **[840维真五步47083452041/job144173136399](notes/R938-the-sparse-Cartesian-free-pole-design-on-the-actual-complete-wide-sphere.md)**：接受.4/.4/.11/.4/.22；fine phase .13352585、所选新共同g误 .07864564，κ3.669986/D真弦下读3.087372/κD÷10 1.133061、有限弦管比.0979911、support−.0327669。极点真动且分离2.23151；前后不同common定义不能直比，phase同定义实改善。
 state8495/0a81e0059e158ae58e261622cab170e462e91bec2d15c532ecbbd1b717a1d45b；summary40494/e707c45dc980d68c57c61c80b5fa4bec89c4ea05896667f8a12f20ef6fff5e16；art15708095388/5561925/b120fc0ab4594b79fd3c4450a10a4a18c353c81d60b04baeca4dada07f28bc96。三真实图及5方案全存，源c96a9，触发3d50bc3d，0旧拟合。
-**下一整帽连续源已main触发**：kernel49aa95b87d74c98092c65b4f3d30cbf1ae2d7e66/entry262a4901e3646a954e69f8adadb0ea271dfaa53e，cfg2c24d8/wf2a03687。只从0a81真细图与原prefix三径迹冻结一张完整Hermite/Fourier图，31角模＋加密径向，真二维极盘；每次实步重算Bernstein+全角二导半径包络并入活动行。首充分门r=.3005/D≤3.005，非几何最大可行值；旧腰本身D<3.10硬门独记。三held同图；连续真prefix−有限端迹小尾、有向舍入和全远帽reach仍须补。cap已构造真端尾的C²显式修正，待消费实际后继。
+**[完整0a81单图47088400367/job144190529216](notes/R938-the-actual-origin-envelope-and-all-six-trials-on-the-complete-0a81-sphere.md)**：1824维6方向×6幅值均未接受，最终累计0；全部方向保存不重GN。由同一位置导数重建，fine phase .13480886/common .08971031/最佳采样共同 .06315355/κ3.855245；它与旧独立六迹表不同，差别已明列。连续free原点球公式1.54379442、真弦下读D3.08739448，未定向/未计真实夹尾；缩径方向可到1.50806132但其它门不足。art15708164180/24542134/37370d9e9d52f634d814af9171fd62fb6082267c727e08bc01cd6443e950a0c7；summary70691/65d22c80。cap下一读保存6方向作真实κ/相位/弦管的联合预算，放开r而非固定.3005。
+[6fd6实际肩原点球及三迹夹口](results/R938-origin-balls-for-the-genuine-wide-shoulder-and-a-cap-clamped-to-its-actual-traces.md)已证公式，1aa3/ec8723/f2a9新有向脚本已触发63f1e3f9；只积分F_t，不重任何旧框/四门。全帽定向数值及真夹尾的二阶度量/曲率仍开放。
 
 ## 新J12精确温和肩及释放极帽
 
