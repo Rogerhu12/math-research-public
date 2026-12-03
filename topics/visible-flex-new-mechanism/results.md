@@ -267,3 +267,8 @@
 ## 四个实际同步位置步与完整刚体摆位规则
 
 [四步正式实返](notes/R938-four-simultaneous-metric-phase-and-curvature-decreases-on-the-wide-sphere.md)全部降低三项实际预算，当前8b40bc86仍未达度量/曲率要求；仅测小步导致的缺口已识别，未测大步继续。[法向帽凸曲率界](results/R938-a-sharper-convex-curvature-bound-from-the-actual-range-of-the-normal.md)由严格3×3条件保真实法向范围，并用支撑函数和全方向界控制同一位置曲率。[整盘摆位与单一世界桥](results/whole-polar-placement-and-a-single-world-position-bridge-matching-the-two-registered-rim-jets.md)以全盘直径/法带必要条件选刚姿，用两端真位置径向二阶jet给实际C²候选；浸入、固定g及全管仍须完成。
+
+
+## 真正第4完整正曲率极盘的全部法向纤维
+
+[完整区间证书](results/R938-the-true-fourth-expanding-positive-polar-disk-and-its-complete-signed-normal-strip.md)锁定V=.145、τ=.29的精确binary64参数及唯一Smyth射击，2360个真径格、512×80个连续角/偏距格全部通过。整张真盘×[-.30P,.30P]的材料法向映射单射且满秩，包含盘边界。正全支撑、各偏距一次边界图及固定方位球径导>.842112联立。此证只核销该独立极盘；闭载体的两侧桥肩和跨片距离、δE及固定g全族仍待完成。
