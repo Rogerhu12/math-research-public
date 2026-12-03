@@ -1,0 +1,133 @@
+name: Return the same high-response full and half raw words on both original sides
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-common-high-return.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: held10-common-high-return-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  RULES_READ: 955db7cd0fb1c6e72541ac68cf259421b06cb826
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+jobs:
+  original_returns:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: Prepare the original numerical runtimes
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        python -m py_compile "$S/return_common_lobatto_quintic_step.py" "$S/compare_common_continuous_return.py"
+        node --check "$S/read_common_quintic_cartesian.cjs"
+        python -m pip install numpy scipy
+        npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+        "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+    - name: Download only the completed compact common model and original seeds
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47034703263'
+        artifact-ids: '15684029991'
+        path: ${{ runner.temp }}/bf82-common-paid
+        merge-multiple: true
+    - name: Pull current rules separately from the fixed computation sources
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/common-high-return"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$RULES_READ"
+        git worktree add --detach --no-checkout "$RUNNER_TEMP/common-return-rules" HEAD
+        git -C "$RUNNER_TEMP/common-return-rules" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder"
+        git -C "$RUNNER_TEMP/common-return-rules" checkout --detach HEAD
+        git -C "$RUNNER_TEMP/common-return-rules" pull --rebase origin main
+        git -C "$RUNNER_TEMP/common-return-rules" diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        git -C "$RUNNER_TEMP/common-return-rules" rev-parse HEAD > "$P/rules-start.txt"
+        git rev-parse HEAD > "$P/source-head.txt"
+        python -c 'import json,numpy,scipy,sys; print(json.dumps(dict(python=sys.version,numpy=numpy.__version__,scipy=scipy.__version__)))' > "$P/python-runtime.json"
+    - name: Return each complete common trial on its own original shoulder and cap
+      run: |
+        set -euo pipefail
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/common-high-return"
+        python -u "$S/held10_rule_command.py" --repo "$RUNNER_TEMP/common-return-rules" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          python -u "$S/return_common_lobatto_quintic_step.py" \
+          --scripts "$S" --paid "$RUNNER_TEMP/bf82-common-paid" --out "$P" \
+          --deno "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --candidate 1 --heap 2048
+    - name: Preserve the exact necessary full and half trial control words on main
+      if: always()
+      env:
+        HELD10_TASK_TOKEN: ${{ github.token }}
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/common-high-return"
+        S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
+        if ! test -f "$P/full/parameters/keep-shared-shoulder/joint-full72-axis-return.json"; then
+          exit 0
+        fi
+        python - "$P" "$S/parameters" <<'PY'
+        import pathlib,shutil,sys
+        source,target=map(pathlib.Path,sys.argv[1:])
+        for label in ["full","half"]:
+            src=source/label/"parameters"
+            if not src.is_dir():continue
+            dst=target/("common-lobatto48-r64-"+label)
+            for rel in ["keep-shared-shoulder/joint-full72-axis-return.json","keep-shared-cap/joint-full72-axis-return-cap.json"]:
+                to=dst/rel;to.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(src/rel,to)
+        PY
+        git config user.name "Astra-held10-980f70e5"
+        git config user.email "github-actions[bot]@users.noreply.github.com"
+        git add -- "$TOPIC/scripts/resume_980f70e5/parameters/common-lobatto48-r64-full"
+        if test -d "$S/parameters/common-lobatto48-r64-half"; then
+          git add -- "$TOPIC/scripts/resume_980f70e5/parameters/common-lobatto48-r64-half"
+        fi
+        if ! git diff --cached --quiet; then
+          git commit -m "Preserve the same high-response full and half common trial controls"
+        fi
+        HELD10_AUTH=$(printf 'x-access-token:%s' "$HELD10_TASK_TOKEN" | base64 -w0)
+        HELD10_READ="$RULES_READ"
+        while true; do
+          until git pull --rebase origin main; do sleep 5; done
+          git diff "$HELD10_READ" HEAD -- README.md "$TOPIC/README.md" > "$P/publish-readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          HELD10_READ=$(git rev-parse HEAD)
+          if git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $HELD10_AUTH" push origin HEAD:main > "$P/publish-push.txt" 2>&1; then
+            git rev-parse HEAD > "$P/published-controls-head.txt"
+            cat "$P/published-controls-head.txt"
+            break
+          fi
+          if rg -qi 'permission|denied|403|authentication|not accessible' "$P/publish-push.txt"; then
+            cat "$P/publish-push.txt"
+            printf '%s\n' 'Complete exact trial controls are retained in the artifact for the next authorized publication.' > "$P/publish-deferred.txt"
+            break
+          fi
+        done
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-common-high-original-returns-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/common-high-return
+        retention-days: 90
+        compression-level: 0
+        if-no-files-found: error
