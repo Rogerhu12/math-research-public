@@ -7,6 +7,8 @@ import time
 import traceback
 
 import numpy as np
+from scipy.integrate import quad
+from scipy.spatial import cKDTree
 from scipy.interpolate import CubicSpline, make_interp_spline
 from scipy.special import roots_legendre
 import r938_the_fixed_broad_hairpin_receiver_and_its_exact_flat_ruling as mat
@@ -20,8 +22,14 @@ def gauss(cuts,order):
     return ((a[:,None]+b[:,None]+(b-a)[:,None]*z)/2).ravel(),((b-a)[:,None]*w/2).ravel()
 
 
+def distinct(values):
+    q=np.unique(np.asarray(values,dtype=float));t=q[np.r_[True,np.diff(q)>1e-12]]
+    t[-1]=q[-1]
+    return t
+
+
 def cut_grid(rad,h):
-    cuts=np.unique(np.r_[rad.cut,END-.54,END-.02])
+    cuts=distinct(np.r_[rad.cut,END-.54,END-.02])
     out=[cuts[0]]
     for a,b in zip(cuts[:-1],cuts[1:]):
         out.extend(np.linspace(a,b,max(1,int(np.ceil((b-a)/h)))+1)[1:])
@@ -31,7 +39,7 @@ def cut_grid(rad,h):
 def angle_grid(waist,n):
     x=np.r_[np.linspace(0,mat.D/2,n//2+1),mat.A+np.arange(-8,9)/2000,
             np.linspace(1.005,1.01,9)]
-    return np.unique(np.clip(np.r_[np.linspace(0,np.pi/2,n//2+1),
+    return distinct(np.clip(np.r_[np.linspace(0,np.pi/2,n//2+1),
                            waist.sol.sol(np.sort(x))[0],np.pi/2],0,np.pi/2))
 
 
@@ -65,7 +73,7 @@ class Sheet:
             return BB[i]@tab[j]+(B,Bs,P)[i][:,-1:]*rate[j][None,:]
         A,Au,As,Po,Pu,Puu=value(0,0),value(0,1),value(1,0),value(2,0),value(2,1),value(2,2)
         den=1+Au;y=v[:,None]+Pu
-        if not np.iscomplexobj(x) and (np.min(den)<=.012 or np.max(abs(y))>=.998 or
+        if not np.iscomplexobj(x) and (not np.all(np.isfinite(y)) or not np.all(np.isfinite(flatL)) or not np.all(np.isfinite(den)) or np.min(den)<=.012 or np.max(abs(y))>=.998 or
                                         np.min(flatL)<=.015):
             raise ValueError('Nonregular inverse angle or flat ruling')
         r=np.sqrt(1-y*y);phi=v[:,None]*A-Po;co=np.cos(phi);sn=np.sin(phi);w=Puu/r
@@ -128,7 +136,7 @@ class Work:
                  max_abs_Y=float(np.max(abs(d['y']))),smallest_flat_L=float(d['flat'].min()),
                  marked_rim_max=float(np.max(np.linalg.norm(gap,axis=1))),
                  terminal_vector_primitive_max=float(np.max(np.linalg.norm(charge,axis=1))),height=float(height),
-                 disk_pole_z=float(height+R),projected_area=float(actual_area),true_waist_area=self.sheet.waist.area,
+                 disk_pole_z=float(height+pole_rise()),projected_area=float(actual_area),true_waist_area=self.sheet.waist.area,
                  area_error=float(actual_area-self.sheet.waist.area),normal_differential_max=float(kap.max()),
                  marked_rim_max_components=np.max(abs(gap),axis=0).tolist(),
                  normal_differential_scope='reference normal, principal curvature only at exact closure')
@@ -186,7 +194,7 @@ def raw_cloud(sheet,x,cuts,n,order):
     # torsion leads to a genuine position defect; the output never substitutes p*e for X_u.
     a0=np.linspace(0,np.pi/2,n//2+1)
     ax,_=sheet.waist.material(a0)
-    a=np.unique(np.r_[a0,ax,angle_grid(sheet.waist,max(24,n//3))])
+    a=distinct(np.clip(np.r_[a0,ax,angle_grid(sheet.waist,max(24,n//3))],0,np.pi/2))
     aa,xy=mat.angular(a,sheet.waist,sheet.m)
     st,wt=gauss(cuts,order);rr=sheet.rad.fields(st)
     d=sheet.fields(x,rr,aa);_,_,F=vectors(d,a)
@@ -216,6 +224,10 @@ class Closed:
         raw,u,self.height,self.gap,self.gap_angles=raw_cloud(sheet,x,self.s,cfg['cart_angles'],cfg['cart_quad'])
         self.u=u;self.raw=raw
         self.Z=sraw=fixed_spec(raw-self.base(self.s,u)[0])
+        k=np.arange(sraw.shape[1]);odd=k%2==1
+        sraw[:,:,0]=sraw[:,:,0].real*odd[None,:]
+        sraw[:,:,1]=1j*sraw[:,:,1].imag*odd[None,:]
+        sraw[:,:,2]=sraw[:,:,2].real*(~odd)[None,:]
         sraw[0]=0.;sraw[-1]=0.
         zero=np.zeros_like(sraw[0])
         self.sp=make_interp_spline(self.s,sraw,k=5,axis=0,
@@ -248,6 +260,65 @@ class Closed:
 def dot(a,b):return np.sum(a*b,axis=-1)
 
 
+def axis_cap(t):
+    t=np.atleast_1d(np.asarray(t,float))
+    z0=.02;L=.04
+    def one(s):
+        zeta=L*quad(lambda y:float(mat.step(y)),0,s/L,epsabs=2e-14)[0]
+        speed=mat.step(np.asarray(s/L));acc=mat.step(np.asarray(s/L),1)/L
+        p=R*np.cos(zeta/R);v=np.sin(zeta/R)*speed
+        vp=np.cos(zeta/R)*speed**2/R+np.sin(zeta/R)*acc
+        return p,v,vp
+    def rise(s):
+        if s==0:return 0.
+        return quad(lambda y:float(np.sqrt(1-one(y)[1]**2)),0,s,epsabs=3e-13)[0]
+    start_z=rise(L);rows=[]
+    for s in t:
+        if s<=L:
+            p,v,vp=one(s);w=np.sqrt(1-v*v)
+            rows.append((p,rise(s),-v,w,-vp,-v*vp/w))
+        else:
+            ang=min(np.pi/2,(s-L+z0)/R)
+            rows.append((R*np.cos(ang),start_z+R*(np.sin(ang)-np.sin(z0/R)),
+                -np.sin(ang),np.cos(ang),-np.cos(ang)/R,-np.sin(ang)/R))
+    return np.array(rows).T
+
+
+def pole_rise():
+    global _rise
+    if '_rise' not in globals():_rise=float(axis_cap([.04+R*np.pi/2-.02])[1,0])
+    return _rise
+
+
+def profile_jets(t,u,height):
+    p,z,pt,zt,ptt,ztt=axis_cap(t)
+    a=np.stack((np.cos(u),np.sin(u),np.zeros_like(u)),axis=-1)
+    b=np.stack((-np.sin(u),np.cos(u),np.zeros_like(u)),axis=-1)
+    ez=np.array([0.,0.,1.])
+    def world(rad,vert):return rad[:,None,None]*a[None]+vert[:,None,None]*ez
+    return [world(p,z+height),world(pt,zt),p[:,None,None]*b[None],
+            world(ptt,ztt),pt[:,None,None]*b[None],-p[:,None,None]*a[None]]
+
+
+def sampled_ball(points,normals):
+    X=np.vstack((points,points*np.array([1.,1.,-1.])))
+    N=np.vstack((normals,normals*np.array([1.,1.,-1.])))
+    tree=cKDTree(X);dist,idx=tree.query(X,k=min(17,len(X)))
+    best=np.inf;pair=None
+    def take(ids,near):
+        nonlocal best,pair
+        ds=X[near]-X[ids,None,:]
+        sq=dot(ds,ds);den=2*abs(dot(ds,N[ids,None,:]))
+        rad=np.divide(sq,den,out=np.full_like(sq,np.inf),where=(sq>1e-16)&(den>1e-14))
+        i,j=np.unravel_index(np.argmin(rad),rad.shape)
+        if rad[i,j]<best:best=float(rad[i,j]);pair=[int(ids[i]),int(near[i,j])]
+    take(np.arange(len(X)),idx)
+    aa=np.linspace(0,len(X)-1,min(len(X),1100),dtype=int)
+    for start in range(0,len(aa),80):
+        ids=aa[start:start+80];take(ids,np.broadcast_to(aa,(len(ids),len(aa))))
+    return [best,pair]
+
+
 def inspect_closed(model,cfg):
     s=np.sort(np.r_[model.s,(model.s[:-1]+model.s[1:])*.5])
     u=2*np.pi*(np.arange(cfg['held_angles'])+.375)/cfg['held_angles']
@@ -261,11 +332,23 @@ def inspect_closed(model,cfg):
     curv=(abs(tr)+np.sqrt(np.maximum(0,tr*tr-4*kg)))/2
     def extreme(f,method):
         i,j=np.unravel_index(method(f),f.shape);return [float(f[i,j]),float(s[i]),float(u[j])]
-    whole_D=max(2*np.linalg.norm(X,axis=-1).max(),2*abs(model.height+R),
+    pt=np.r_[np.linspace(0,.04,9),np.linspace(.04,.04+R*np.pi/2-.02,70)[1:]]
+    polar=profile_jets(pt,u,model.height);pc,pz,pv,pw,pa,pza=axis_cap(pt)
+    polar_k=max(1/R,float(np.max(abs(pv*pza-pw*pa))),float(np.max(abs(pw[:-1]/pc[:-1]))))
+    whole_D=max(2*np.linalg.norm(X,axis=-1).max(),2*np.linalg.norm(polar[0],axis=-1).max(),
                 2*np.hypot(max(model.sheet.waist.x0,model.sheet.waist.y1),.18))
+    w=model.sheet.waist
+    wa,xy,_=w.material(u);cyl0=np.column_stack((xy,np.zeros_like(u)));cn=np.stack((np.cos(wa),np.sin(wa),np.zeros_like(wa)),axis=-1)
+    seam0=model.jets(np.array([0.,END]),u);true0=model.base(np.array([0.]),u);trueB=profile_jets([0.],u,model.height)
+    errors=[[float(np.linalg.norm(v[i]-tt[k][0],axis=-1).max()) for k,v in enumerate(seam0)] for i,tt in enumerate((true0,trueB))]
+    iU=slice(None,None,max(1,len(u)//80));iS=slice(None,None,max(1,len(s)//70))
+    NN=np.stack((pw[:,None]*np.cos(u),pw[:,None]*np.sin(u),(-pv)[:,None]*np.ones_like(u)),axis=-1)
+    cloud=np.vstack((X[iS,iU].reshape(-1,3),polar[0][::2,iU].reshape(-1,3),cyl0[iU],cyl0[iU]+[0.,0.,.18]))
+    normals=np.vstack((N[iS,iU].reshape(-1,3),NN[::2,iU].reshape(-1,3),cn[iU],cn[iU]))
     return dict(gram=extreme(gram,np.argmax),smallest_relative_metric_eigenvalue=extreme(rank,np.argmin),
        actual_principal_peak=extreme(curv,np.argmax),two_mirror_diameter_lower=float(whole_D),
-       tube_radius_upper_from_curvature=float(1/max(curv.max(),1/R)),true_round_pole_z=model.height+R,
+       sampled_ordered_tangent_ball_ratio=sampled_ball(cloud,normals),true_cap_curvature_max=polar_k,clamped_physical_sixjet_errors=errors,
+       tube_radius_upper_from_curvature=float(1/max(curv.max(),polar_k,max(3.9,w.outer))),true_round_pole_z=model.height+pole_rise(),
        physical_center_and_round_end_twist=float(np.max(np.linalg.norm(model.gap,axis=1))),
        complete_spatial_sphere='one C2 finite position, waist and polar two-jets clamped; rank/injectivity and reach need separate proof')
 
@@ -299,14 +382,20 @@ def main():
                 z['fit']=fit;checkpoint(x,fit['steps'])
                 ck=dict(cc,angles=cc['angles']*2,quad=cc['quad']+2,angle_quad=cc['angle_quad']+1,
                         rad_step=cc['rad_step']/1.6)
-                z['independent']=Work(sh,ck).evaluate(x,True);save()
-                model=Closed(sh,x,cc);z['closed']=inspect_closed(model,cc)
+                try:z['independent']=Work(sh,ck).evaluate(x,True)
+                except (ValueError,FloatingPointError) as err:
+                    z.update(status='held chart failed',held_error=repr(err));previous=None;save();continue
+                save()
+                try:
+                    model=Closed(sh,x,cc);z['closed']=inspect_closed(model,cc)
+                except (ValueError,FloatingPointError) as err:
+                    z.update(status='finite position construction failed',position_error=repr(err));previous=None;save();continue
                 np.savez_compressed(out/(tag+'-closed-position.npz'),s=model.s,u=model.u,coeff=model.Z,
                       controls=x,height=model.height,waist_phase=phase,terminal_gap=model.gap,
                       normal_angle=model.gap_angles,quantity='Cartesian residual, clamped quintic radial interpolant, one-sided real Fourier')
                 z['status']='complete';previous=x;save()
                 print('BROAD_HAIRPIN_CASE',phase,j,z['independent'],z['closed'],flush=True)
-        doc['status']='complete';save()
+        doc['status']='complete' if all(z['status']=='complete' for row in doc['cases'] for z in row['levels']) else 'completed with named held failures';save()
     except Exception as e:
         doc.update(status='partial',exception=repr(e),traceback=traceback.format_exc());save();raise
 
