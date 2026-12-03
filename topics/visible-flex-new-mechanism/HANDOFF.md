@@ -22,7 +22,7 @@ native47090535734/job144197983312已成功推09f4e11d4b4001e4acf7c59bab4f65c8dd8
 **[840维真五步47083452041/job144173136399](notes/R938-the-sparse-Cartesian-free-pole-design-on-the-actual-complete-wide-sphere.md)**：接受.4/.4/.11/.4/.22；fine phase .13352585、所选新共同g误 .07864564，κ3.669986/D真弦下读3.087372/κD÷10 1.133061、有限弦管比.0979911、support−.0327669。极点真动且分离2.23151；前后不同common定义不能直比，phase同定义实改善。
 state0a81e0059e158ae58e261622cab170e462e91bec2d15c532ecbbd1b717a1d45b；art15708095388/5561925/b120fc0ab4594b79fd3c4450a10a4a18c353c81d60b04baeca4dada07f28bc96，全部三图/5方案/summary原签在上链actual note。
 **[完整0a81单图47088400367/job144190529216](notes/R938-the-actual-origin-envelope-and-all-six-trials-on-the-complete-0a81-sphere.md)**：1824维6方向×6幅值均未接受，最终累计0；全部方向保存不重GN。由同一位置导数重建，fine phase .13480886/common .08971031/最佳采样共同 .06315355/κ3.855245；它与旧独立六迹表不同，差别已明列。连续free原点球公式1.54379442、真弦下读D3.08739448，未定向/未计真实夹尾；缩径方向可到1.50806132但其它门不足。art15708164180/24542134/37370d9e9d52f634d814af9171fd62fb6082267c727e08bc01cd6443e950a0c7；summary70691/65d22c80。cap下一读保存6方向作真实κ/相位/弦管的联合预算，放开r而非固定.3005。
-[6fd6实际肩原点球及三迹夹口](results/R938-origin-balls-for-the-genuine-wide-shoulder-and-a-cap-clamped-to-its-actual-traces.md)已证公式，1aa3/ec8723/f2a9新有向脚本已触发63f1e3f9；只积分F_t，不重任何旧框/四门。全帽定向数值及真夹尾的二阶度量/曲率仍开放。
+[6fd6实际保护肩的严格原点球](notes/R938-the-certified-origin-ball-and-the-sampled-focal-radius-of-the-68-protected-wide-shoulder-rings.md)47090131163/job144196567883已全68通过：R<1.427238、D<2.854475、末全角|Xtt|<.426558467143245。art15708794307/12272/bad272bb；零旧框/四门重算。另原采样κ3.2624412提示设计r上端.3065，非严格焦点排除。新3718/5b5e/09f2以原6方向作全物理联合切面已触发6880ecd7；真实夹尾二阶度量/曲率与全远帽法管仍开。
 
 ## 新J12精确温和肩及释放极帽
 
@@ -32,7 +32,8 @@ state0a81e0059e158ae58e261622cab170e462e91bec2d15c532ecbbd1b717a1d45b；art15708
 **[实际两层及真原标复核](notes/R938-two-complete-registered-J12-shoulders-on-the-same-quartic-metric-and-the-inlet-interpolation-error.md)**：47082671684/job144170398008两层全74圈，Gram约1e−11、κ2.777778/D真弦下读2.807265。47085835382/job144181514262在149时间×256同原标号，已去旧np.interp误差，末ΔX1.26e−14、全ΔXuu4.58e−8，Gram7.83e−12/2.52e−11；中点为明确新Hermite图，无全连续证迁移。
 原全4场art15706827205/27142364/8a13c2b2e658266cdce33a6632002c7a24b447054885aec728d56fa6c957c78b；新同标art15707903573/86836/a00528689a29ac6d22d1a75b7e2c728ec67b4640dadf41aa75a34131a15bebe7。fine同标出口32082/6d491f7fe356f9bb53107c4a08f6da169e05d62d61d165d8e39428877a62bd13，真t*=.326517005228893，6jet原u及固定u径导；不可把.327当档点。
 [直接θ平台](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)rho底.36/a=.09/e=.03，真台长>π/2、弦差>.942，承全部quarter标记并完全释放极盘，仍先需wholecircle。
-**全J12真入口＋完整正帽联合源已main**：22303115/f2b65754/8bfccdcc，直接λ=1同标入口，104桥n＋27正盘势＋4真实p控制；训练35×104/盘15，持出81×256/盘43。两Codazzi径积分、全Gauss、全盘MA和全seam同时求解；全盘位置须GW积分，绝不用support势图冒充同材料实体。每6步存真全fields，全部径/纬独立SE3、极点Cart及真实Gram诊断；0旧74/PDE重算。原CNS/DtN和[Hong全盘相位/厚度](results/positive-spherical-caps-with-prescribed-boundary-mean-an-indexed-phase-and-a-full-disk-reach-bound.md)仍为理论工具。真解/全部厚度/δE尚未完成。
+**[首全J12桥＋真全盘实际](notes/R938-the-first-full-J12-bridge-and-positive-disk-fit-returns-a-nonclosed-physical-development.md)**47092037104/job144203214681，33eval/135参数，源22303115；held Gauss5.71837/三口6.01270,.132525,.032778/盘MA .289315/κ5.5088。真实径纬位差.6518、极散布.3550；未闭合，不能从二型或support势图替代同材料位置。signed shear已1.00314但未全清残差。art15711301094/2476584/ca51491c；state71889/6154b472可续，禁止重首33eval。global下一同p/full圈硬配高谐波口＋同Dirichlet盘MA，继续GW实际注册。
+[真同u六jet公式](results/R938-registering-an-entire-true-material-rim-from-one-mirror-meridian-and-the-two-periodic-mass-fields.md)已证，J12新有向首盒零端sqrt失败已修3d3019/2c3ad2/de4d498，0已存格；全时及256标记继续，不转有限六迹精度。
 
 ## 原wide肩：有限连续证与真周期延拓
 
