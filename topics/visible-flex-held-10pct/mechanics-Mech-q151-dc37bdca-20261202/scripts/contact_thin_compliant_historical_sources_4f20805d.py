@@ -88,11 +88,29 @@ def recover(a,plan,receipt):
             if f.parts==('native_source_tiles.npz',) or (len(f.parts)>=3 and f.parts[0]=='branches' and f.parts[1] in plan['correct']
                     and f.suffix in ('.npz','.json')):
                 dst=a.out/f;dst.parent.mkdir(exist_ok=True,parents=True);dst.write_bytes(z.read(zi))
-        for n,record in previous.get('branches',{}).items():
-            check(n in plan['correct'],'Unexpected recovered branch')
-            sf=a.out/'branches'/n/'branch_summary.json'
-            check(digest(sf)==record['summary_sha256'],'Different restored branch summary')
-    receipt['resume']=dict(artifact_id=a.resume_artifact_id,zip_sha256=a.resume_zip_sha256,stage=previous['stage'])
+        registered=previous.setdefault('branches',{})
+        check(set(registered)<=set(plan['correct']),'Unexpected recovered branch')
+        reconciled={}
+        for n in plan['correct']:
+            base=a.out/'branches'/n;sf=base/'branch_summary.json';actual=registered.get(n)
+            if not sf.is_file():
+                check(actual is None,'Archive lacks its registered branch summary')
+                continue
+            head=json.loads(sf.read_bytes());new_sha=digest(sf);expected=actual['summary_sha256'] if actual else None
+            check(head['origin']==plan['states'][n] and head['name']==n and head['producer_sha256']==receipt['producer_sha256'],
+                  'Recovered branch name, native history or producer differs')
+            if new_sha!=expected:
+                check(head['previous_summary_sha256']==expected,'Branch summary is outside the immediately registered update')
+                reconciled[n]=dict(registered=expected,accepted_direct_successor=new_sha)
+            df=base/'branch_details.json'
+            if not df.is_file() or digest(df)!=head['detailed_sha256']:
+                prior=base/'previous_branch_details.json'
+                check(prior.is_file() and digest(prior)==head['detailed_sha256'],'No intact detail matches the signed branch head')
+                shutil.copyfile(prior,df)
+            registered[n]=dict(stage=head['stage'],summary_file=str(sf.relative_to(a.out)),summary_sha256=new_sha,
+                               detailed_sha256=head['detailed_sha256'])
+    receipt['resume']=dict(artifact_id=a.resume_artifact_id,zip_sha256=a.resume_zip_sha256,stage=previous['stage'],
+                           branch_summary_direct_successors=reconciled)
     return frame,previous
 
 
@@ -118,8 +136,18 @@ def correct_one(ctx, name, q, row, ctrl, high, mixed, rule, seed):
     b=dict(schema='q151-actual-compliant-history-source-state-v1',name=name,origin=q,stage='signed native starting field',
            producer_sha256=ctx.producer,contract_id=ctx.identity,initial_source=seed[2])
     def flush():
+        previous_sha=None
+        if summary_file.is_file():
+            previous_sha=digest(summary_file)
+            previous_head=json.loads(summary_file.read_bytes())
+            check(detailed_file.is_file() and digest(detailed_file)==previous_head['detailed_sha256'],
+                  'Branch detail differs before writing its successor')
+            # This single retained version covers the interval between the atomic detail and head writes.
+            backup=root/'previous_branch_details.tmp'
+            shutil.copyfile(detailed_file,backup);os.replace(backup,root/'previous_branch_details.json')
         save(detailed_file,b)
         head={k:v for k,v in b.items() if k not in ('trace','fallback')}
+        head['previous_summary_sha256']=previous_sha
         if 'trace' in b:
             tr=b['trace'];head['correction_steps']=dict(mixed_optimized=tr['predictor_optimized'],fine_optimized=tr['fine_optimized'],
                                                     solver_direction_events=len(tr['optimizations']))
@@ -131,13 +159,41 @@ def correct_one(ctx, name, q, row, ctrl, high, mixed, rule, seed):
         ptr=snapshot(root,x,d,q,ctx.contract,obs['source_rule'],obs)
         b['last_field']={k:ptr[k] for k in ('file','state_sha256','x_sha256','d_sha256','rule')};flush();return ptr
     def finish_spectrum(z,travel):
-        spectrum,cal=ctrl.spectrum(high,z,travel,ctx.guard)
-        check(spectrum['dimension']==623,'Incomplete 621 shell plus two spring coordinates')
-        save(root/'spectrum.json',dict(spectrum=spectrum,material_calibration=cal))
+        specfile=root/'spectrum.json'
+        owner=dict(x_sha256=raw(z),d_sha256=raw(travel),contract_id=ctx.identity,operator=ctrl.operator_identity,
+                   producer_sha256=ctx.producer,rule=high.name)
+        if specfile.is_file():
+            prior=json.loads(specfile.read_bytes())
+            check(prior.get('owner')==owner,'Saved terminal spectrum belongs to a different physical field')
+            spectrum=prior['spectrum']
+        else:
+            spectrum,cal=ctrl.spectrum(high,z,travel,ctx.guard)
+            save(specfile,dict(owner=owner,spectrum=spectrum,material_calibration=cal))
+        check(spectrum['dimension']==623 and abs(spectrum['projected_inf']-b['final']['projected_inf'])<1.e-8,
+              'Incomplete or different 621 shell plus two spring spectrum')
         b['spectrum_head']={k:spectrum[k] for k in ('dimension','classification','active_side_lowest','tolerance','projected_inf')}
-        b['spectrum_sha256']=digest(root/'spectrum.json');b['stage']='complete';flush()
+        b['spectrum_sha256']=digest(root/'spectrum.json')
+        b['same_field_switch_refinement']=spectrum.get('same_discrete_field_refinement')
+        b['stage']='complete';flush()
         return z,travel,json.loads(summary_file.read_bytes())
     first=seed;x=x0.copy();d=d0.copy()
+    progress=root/'progress.json'
+    if progress.is_file():
+        latest=json.loads(progress.read_bytes())
+        keys=('file','state_sha256','x_sha256','d_sha256','rule')
+        current={k:latest[k] for k in keys}
+        prior=old.get('last_field')
+        if current!=prior:
+            check(latest['origin']==q and latest['model_contract']==ctx.contract and
+                  latest['previous']==(prior['state_sha256'] if prior else None) and
+                  latest['file']=='states/'+latest['state_sha256']+'.npz' and latest['rule'] in ('g3t256','g5t512')
+                  and old.get('stage') not in ('complete','stationary source and peak reads saved'),
+                  'Accepted iterate is not the direct child of the registered branch')
+            if prior:
+                check(prior['file']=='states/'+prior['state_sha256']+'.npz' and
+                      digest(root/prior['file'])==prior['state_sha256'],'Missing parent of the newer accepted iterate')
+            b['resumed_direct_state_successor']=dict(parent=latest['previous'],child=latest['state_sha256'])
+            old=dict(old or b,last_field=current,stage='accepted iterate awaiting branch publication')
     if old:
         check(old['origin']==q and old['producer_sha256']==ctx.producer and old['contract_id']==ctx.identity
               and old['initial_source']['x_sha256']==raw(x0),'Different archived branch')
@@ -145,7 +201,9 @@ def correct_one(ctx, name, q, row, ctrl, high, mixed, rule, seed):
         if ptr:
             path=root/ptr['file'];check(digest(path)==ptr['state_sha256'],'Wrong retained physical iterate')
             with np.load(path,allow_pickle=False) as v:x,d,meta=v['x'].copy(),v['d'].copy(),json.loads(v['metadata'].item())
-            check(meta['origin']==q and meta['model_contract']==ctx.contract and ptr['x_sha256']==raw(x)==meta['x_sha256']
+            check(x.shape==(627,) and d.shape==(2,) and meta['rule']==ptr['rule'] and
+                  meta['observed']['x_sha256']==raw(x) and meta['observed']['d_sha256']==raw(d)
+                  and meta['origin']==q and meta['model_contract']==ctx.contract and ptr['x_sha256']==raw(x)==meta['x_sha256']
                   and raw(d)==ptr['d_sha256']==meta['d_sha256'] and
                   all(json.loads((root/'progress.json').read_bytes())[k]==v for k,v in ptr.items()),'Wrong retained source owner or predecessor link')
             if old['stage']=='complete':
@@ -261,7 +319,9 @@ def run(a):
                             contract=contract,report=receipt,flush=flush,guard=guard)
         controls={};native=ShellRule(None,'native16x128')
         for name,(x,d,row) in rows.items():
-            ctrl=LoadedControl(sh,ex,cp,W,p,np.deg2rad(row['theta_deg']),identity);controls[name]=ctrl
+            ctrl=LoadedControl(sh,ex,cp,W,p,np.deg2rad(row['theta_deg']),identity)
+            ctrl.refine_contact_switch=True
+            controls[name]=ctrl
             u,g=sh.energy_gradient(x);v=sh.strains(x)
             details=dict(membrane_J=v['membrane_J'],bending_J=v['bending_J'],shell_J=v['total_J'],min_area_ratio=v['min_area_ratio'],
                      quadrature_strain_extrema={f+'_'+j:v[('mid' if f=='middle' else f)+'_'+j] for f in ('middle','exterior','interior') for j in ('min','max')})
