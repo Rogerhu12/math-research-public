@@ -139,7 +139,7 @@ def run(a):
                       contact_radial=p.contact_radial,contact_angular=p.contact_angular,penalty=p.penalty,
                       A_sha256=raw(A),W_sha256=raw(W),producer_sha256=digest(__file__),axis='finger-pad quadrature')
         identity=sha256(json.dumps(contract,sort_keys=True).encode()).hexdigest()
-        ctrl=LoadedControl(sh,ex,cp,W,p,theta,identity);ctrl.refine_contact_switch=True
+        ctrl=LoadedControl(sh,ex,cp,W,p,theta,identity)
         budget=min(a.kernel_cache_mib,max(0.,shutil.disk_usage(a.grid_dir).free/2**20-512.))
         def rule(nt,order,cap,fraction):
             stream=StreamedShell(sh,SimpleNamespace(geometry=geom),None,'source',nt,None,cap,order,
