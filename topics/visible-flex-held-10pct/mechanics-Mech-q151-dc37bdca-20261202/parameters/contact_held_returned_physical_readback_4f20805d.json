@@ -1,0 +1,32 @@
+{
+  "schema": "q151-complete-physical-held-archive-list-v1",
+  "cases": [
+    {
+      "run": "47050351115",
+      "case": "resume-contact-h020-compliant-sync-L2-releases",
+      "source_sha": "0f7a63930d1f08cea9ebc593bd5810fbbbbaa916",
+      "receipt_path": "results/runs/47050351115/extension-1-resume-contact-h020-compliant-sync-L2-releases/run.json",
+      "receipt_sha256": "2d502ba30fa0d6f62d42b86551dc1beeddf3eead06b3f9d89bd3a6fd4d2221a3",
+      "artifact_id": 15693880404,
+      "zip_sha256": "92b9efcc2e4acb88cd59d534a33a9c53788cb0333d03ddb1d8748f97c7d8ed8d"
+    },
+    {
+      "run": "46979218720",
+      "case": "resume-contact-h060-fixed-free-L2",
+      "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-free-L2/run.json",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea",
+      "artifact_id": 15670344876,
+      "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7"
+    },
+    {
+      "run": "46979218720",
+      "case": "resume-contact-h060-fixed-sync-L2",
+      "source_sha": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+      "receipt_path": "results/runs/46979218720/extension-1-resume-contact-h060-fixed-sync-L2/run.json",
+      "receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d",
+      "artifact_id": 15683447726,
+      "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc"
+    }
+  ]
+}
