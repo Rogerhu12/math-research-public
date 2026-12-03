@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–349。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–350。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -30,3 +30,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R348](results/R348-exact-planar-outer-shoulder-and-its-single-mixed-trace-matching-equation.md) 已给真正全角平面、严格凸非圆测地腰的独立精确外肩，其实际周期空间实现与反射双肩都已构造。与R346真握盘在同一内圈尚余完整奇混合二形函数 $\delta m=0$；这条函数若为零，周期holonomy自动令独立标量为零。现二阶残差是明确非零传递因子乘 $q^2 f_4\sin4\theta$，其他模为 $O(q^3)$，并非已经拼成整盘。正锥对不同正肩的线性Dirichlet-to-Neumann影响有 $2j/\sinh(2jA)$ 的完整高模宽度；这不代替非线性匹配或所需宏幅。
 
 [R349](results/R349-actual-radial-metric-descent-at-every-nonplanar-periodic-waist.md) 为每个R347非平真腰给出了保持正侧和根不动的实际径向metric下降。材料角中 $q=1/c<0,U=h/c$，腰均值伴随的首两个观测jet为 $E_0=2d\langle Uq_\theta\rangle$、$E_1=2e\langle Uq_\theta\rangle+4d\langle qU_\theta^2\rangle$；$d=a^{\prime\prime}(0)>0$。若前者为零，后者对非平腰严格负。尚待控制状态相关支撑宽度、累计C2费用、非退化极限及同一闭面几何；此方向扩大了R347固定metric类，不能直接宣布其已有极小值为平腰。
+
+[R350](results/R350-thick-exact-polar-disks-with-simultaneous-second-and-fourth-height-cancellation.md) 给出F2=F4=0的厚精确极盘，完整余高度为O(q³)于C2，半盘D<3R、曲率<5/R、双侧法球.14R。有限幂环和参考缩放先固定，再取足够小的非零q；全模闭腰和宏幅仍未解决，不得以q随截断趋零的序列替代本题。

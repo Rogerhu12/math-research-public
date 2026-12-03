@@ -600,3 +600,5 @@
 - [R348. 全模真平的精确外肩与唯一奇接缝函数](results/R348-exact-planar-outer-shoulder-and-its-single-mixed-trace-matching-equation.md)：严格正K混合椭圆BVP给完整非圆平面测地腰、真实周期浸入和C2镜像双肩。与R346真极盘的内接只余整奇函数δm，holonomy消标量；二阶为60q²f4/(a_in P4) sin4，其余O(q³)，标量O(q⁴)。尚未接成整面。
 
 - [R349. 每个非平周期腰都有真实径向度量下降](results/R349-actual-radial-metric-descent-at-every-nonplanar-periodic-waist.md)：严格负区紧支变形a(s)、保持全正侧/根/周期，特殊伴随首二腰jet排除非平腰对全部控制驻定；实际小步使λ和m下降。独立三阶符号核差均0；全程收敛、受控C2代价与闭面几何仍待。
+
+- [R350. 厚精确极盘上的二/四真实高度同时消除](results/R350-thick-exact-polar-disks-with-simultaneous-second-and-fourth-height-cancellation.md)：完整二阶Gram与幂环二择给有限参数真零盒，固定.4R肩保符号；F2=F4=0、余高模O(q³)于C2，全半盘D<3R、|κ|<5/R、法球.14R。尚无全模闭合或宏幅。
