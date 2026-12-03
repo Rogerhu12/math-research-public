@@ -159,3 +159,12 @@ R40形式平方补充 push非快进，立即pull --rebase到29c7cb5a4d27e36198d9
 R40形式平方补充 push非快进，立即pull --rebase到94a4825e1ccac7d232948a38179337287726f063，根与题面blob未变。
 
 R40形式平方补充 push非快进，立即pull --rebase到6a4a59db7a61a5a999d30e2e7651f158784be836，根与题面blob未变。
+
+
+## 2026-12-03 19:32 台北：R41 与私库例行同步
+
+R40形式平方补充已推7509505947429edd858bd9d305483ab8d354c3b5，#17评论7376793402。独立核R41 79313b5134bdbdb9944a9ffe37e2093c5679cef6的KS源靶规范、全双迹p-new判定、有限etale实际fiber的Weierstrass根穷尽、中环Laurent式、固定首m=4与全尾估值，及二级项余分支的精确抵消。私库实际pull --rebase到52a25cff858ae84563cc828c29216a6ff1487121，根README blob仍f91824ac60d4bc6180e9920d249caacfde83f714；没有改私库题面或重复QUEUE登记。
+
+R41 push非快进，立即pull --rebase到217a16a2f5dcda0381d2593cc0c3a77a47ae9422，根与题面blob未变。
+
+R41 push非快进，立即pull --rebase到5599c7c25c35b6a4e55c33c9f2ed182437b56fd2，根与题面blob未变。

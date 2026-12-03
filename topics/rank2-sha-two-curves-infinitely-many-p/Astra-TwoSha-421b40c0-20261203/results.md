@@ -195,3 +195,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R40 补充 — 原 signed 系数的完整形式平方
 
 [完整证明](results/R40-supplement-full-formal-square-of-the-original-angular-antiderivatives.md)：对任意全盘解析 G∈H，逐闭盘的留数估计给原长径向系数比趋于 G(0)/a₀，并保留每阶 δ-adic 余项。原 A_geom 的完整形式 germ 精确为 cθ²(1+Z)^λ Rθ(Z)² 的已定标倍数。Rθ 在小权盘收敛，ord A=2 ord Rθ；所有偶阶消失等价对应阶的全盘反差分可解。没有声称全部单位盘整性，仍缺跨 p 排除第二阶。
+
+
+## R41 — 真正 p-new crossed theta 微分及中央环留数
+
+[完整证明](results/R41-p-new-crossed-theta-differential-and-middle-residue.md)：在同一 X₀(p) 全标记对应上，两个零 Hecke 迹权1截面的 crossed KS 微分是全局代数 p-new 尖点微分。源、靶双迹保留 λ²/p 和 dual 的 scalar diamond。唯一实际中环分支 X_t=ρ/X_s 给原 Hadamard 留数 k_b L_pρΣκ_F,mκ_G,mρ^m；匹配原theta时估值恰5。一次原函数的中环项估值4，但其余真分支恰补成 Ma₀I*，因此中环非零不排除 I*=0；p-new类不能直接投向原 good-p E_d。

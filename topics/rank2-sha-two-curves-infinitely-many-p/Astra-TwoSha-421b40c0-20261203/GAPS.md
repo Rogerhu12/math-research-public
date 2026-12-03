@@ -243,3 +243,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R40 形式平方：已付全部阶的原接口
 
 [补充](results/R40-supplement-full-formal-square-of-the-original-angular-antiderivatives.md) 不只给 I*² 的二次项：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)² 完整成立。证明把任何全盘 analytic G 的 Laurent 原函数限制在第一环带稍大的盘，得到 uniformly bounded 的余项；每次 δ 除法再用同一估计。故 ord A≥2r 恰等 Fθ⁰∈δʳH。形式平方已是同一原 Rubin 元，缺口是从真实全局输入排除第二阶解析可解，而非还缺插值同一性。
+
+
+## R41：原跨 theta 乘积已成为真 p-new 微分
+
+[R41](results/R41-p-new-crossed-theta-differential-and-middle-residue.md) 付清两 degeneracy traces、actual中环唯一分支和非零Hadamard留数。单中环的二级原积分项可被其余p条分支抵消，全文明确总量 Ma₀I*。全局 p-new 权二微分在 p 为 Steinberg，而原 E_d 在 p 未分歧；不能把此 class 的非零当 usual 群判据。R40 W 在同一对应上的替换只得到局部解析微分，尚非全局代数。
