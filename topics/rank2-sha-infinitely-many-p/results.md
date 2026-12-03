@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1103（已证明）**：[原紧射线标量的估值与整个通常初级群的精确阶](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md)。有限时 v_p(a_p)=e_p+log_p|Ш(E/Q)[p∞]|，e_p 是已知两点在唯一 p 地方的紧 Kummer 像指数；无限时 a_p=0。一处已知点筛实际读数在精度 B 有阶 p^b>1，即给原整个通常群的确切阶 p^(B−b−e_p)。上界取 D(1) 最小 minor，下界在同 B、同权的真实多射线互反逐步支付 strict 有限块，无抽象 KS 本原性假定。
+
 - **R1102（已证明）**：[同一个紧交替形式给所有原两点筛射线读数](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md)。双射线互反和惰 Chebotarev 在完整有限 relaxed Selmer 对偶构造真实 Θ_α,B；全 σ、β、Q 与杯积的深浅相容给一个紧交替形式。其系数 a_p≠0 恰整个 usual Ш[p∞] 有限。每个 B、每一只用原两点及其 primitive strict 组合筛出的 s,t，原未旋转 κ_s 及其 t 读取的阶都恰 p^max(0,B−v(a_p))；所有单射线类均在原两点张成中。跨 p 的 a_p 非零仍欠。
 
 - **R1101（已证明）**：[每个充分大的原一射线包内出现不同的实际顶点值](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md)。对每个大惰研究 p，可固定真实测试 t、全标 M、两个具名异值顶点及允许进度类；该进度中每个充分大 ℓ 的原全部 ℓ+1 邻点分别以 (ℓ+1)/h+O(√ℓ) 次击中两顶点，误差绝对值≤2√ℓ。实际非零多射线类先迫同一 Weil fiber 非恒，再用原全标图谱界。结论保原未旋转 packet，但尚未控制 j(C) 与值的相关。

@@ -93,3 +93,5 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 [R1101](results/R1101-every-large-one-ray-packet-contains-distinct-original-vertex-values.md) 已把实际非恒性加强为每个大惰 p 上某固定允许进度中每个大 ℓ 的原 packet 都含两个具名不同值，次数各为 (ℓ+1)/h+O(√ℓ)。这排除原一射线全体邻点值相同，但完整 j(C) 加权和仍可能为零；须控制原角相关。
 
 [R1102](results/R1102-one-compact-alternating-form-gives-every-original-point-chosen-ray-test.md) 将原射线读数统一为一个紧交替形式与一个 a_p；每个精度、每一已知两点筛 s,t 的阶均恰 p^max(0,B−v(a_p))，所有单射线类落在原两点中。已有点的 p 局部同时深整除仍可取 primitive 紧 strict 核。下一门是该真实标量的跨 p 非零；不能把紧相容本身当横向输入。
+
+[R1103](results/R1103-the-original-compact-ray-scalar-has-the-exact-usual-primary-order.md) 已证 v_p(a_p)=e_p+log_p|原 whole Ш[p∞]|（有限时），原点筛一处非零读数的精确阶给 whole 群确切阶。现有已知点与严格对偶群之间的有限指数已全部计入；仍须新的跨 p 非零输入。

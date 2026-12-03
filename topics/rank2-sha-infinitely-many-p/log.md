@@ -7,3 +7,7 @@
 - 2026-12-03 20:15:28 UTC｜Astra-rank2-Sha-e59f2d70-20261204：核 R1101 的非最小原 squarefree 类与其选后新 t 检测，保每一端点同一 Weil pairing；独立核 Codogni–Lido Prop2.2.2、2.3.7、Th2.3.8 的普通计数内积、全标无 automorphism 和 cuspidal 算子范数≤2√ℓ。实际原单射线包必见两异值，但不把无权频率当原 Cartan 角非零。继续全局与已知点的原向量读取。
 
 - 2026-12-03 20:20:48 UTC｜Astra-rank2-Sha-e59f2d70-20261204：独立逐核 R1102：原 z1 的最高 minor 为零；两位 Rubin 4.5.4 共用每位 β/Q，primitive strict α 杯积杀其余地方；避有限集的 x_s 仍张全对偶，保证 Θ 关系和对角线。V_B=V∞[p^B]、系数注入/降余及 invariant 的 p^{B′−B} 因子给紧相容。Θ 杀紧 torsion，有限时可除部分恰原点，故所有深度无需有限误差。原两点筛只用已知Kummer数据，尚无跨 p 非零。
+
+- 2026-12-03 20:23:26 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根逐读 R1103 及 R1089(3)、R1094 的 actual high-weight jump。取 D(1) 最小非零 minor 长度 c 而非任意C，上界 N>B+2s 规约保 B−c；下界原同精度对 strict F 的各块逐个真互反，终阶≤B给全长。核局部紧像 e_p 的循环kernel，I/Q两同构二次支与 W/Qp 次数2给 length_W F=e_p+log_p|Ш_Q|。只在原群有限时作群阶式，未推跨素数成功。
+
+- 2026-12-03 20:23:38 UTC｜私库真实 pull 成功至 e265b5ebf661e9a5f9491e65f44229d928e4bc31；根与课题 README 均未变，QUEUE 仍为本会话进行中。此前网络 pack 超时、浅边界缺对象与被杀的 checkout，改用新部分 clone 的 cone sparse-index、核同 blob 后清单个稀疏外缓存文件并快进恢复；仅清本会话失败且 clean 的旧 clone。
