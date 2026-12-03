@@ -1,0 +1,120 @@
+{
+  "schema": "q151-original-H080-fixed-sync-signed-88-to-145-lineage-v1",
+  "origin": {
+    "manifest_sha256": "733f0382258242a52a67c45fc121432ff74345a553c937108836abec80eb6766",
+    "source_run": "46926975423",
+    "case": "contact-h080-fixed-sync-L2",
+    "frozen_source": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "parent_receipt_sha256": "018f7c6c263289f768e3f89f3edffdd7622dac848c2a1f972bde32951e1b4e4a",
+    "artifact_id": 15745522640,
+    "zip_sha256": "d7f56d5321d8ed2cf16acec6ab0ed6ca783db3d7ba8634b156c99208b6f4bef4",
+    "parent_npz_sha256": "c9f555659389baadf6303c0598739e26fbae5b456090f90f3edd7a29ba668d96",
+    "adapter_sha256": "568040f50e6ad9d3f4b41917fb1f43285489abb738967ad0be2894c7e408d4c7"
+  },
+  "completed": {
+    "run": "47149935428",
+    "case": "contact-h080-fixed-sync-L2-actual88-resume",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "job": 144408446712,
+    "artifact_id": 15761737653,
+    "zip_sha256": "af93cd2f154465309fabb8331ad28224a60eb6277553b58a67863386fa4eb2f4",
+    "zip_bytes": 1424079,
+    "official_sha256": "1e8b97fece5cdc793a6102f01750f9aafa2c0a95816946525ea1747ce42d7d9d",
+    "small_output_members": {
+      "contact_held_complete_small.json": {
+        "bytes": 45460,
+        "sha256": "b56c412eafdd30467ed1ee44835d73aa33ce098bdafe39a51fd3f7646d8ec21c"
+      },
+      "contact_held_complete_curve_small.csv": {
+        "bytes": 63956,
+        "sha256": "97bdbf9ce743e6e387540bbd76d2478ddf348d35bd74e540e913aa3fd0211e64"
+      },
+      "held_physical_readback.json": {
+        "bytes": 12223,
+        "sha256": "aa3c2f2f954cbc1e00ce316867d3a41ee22b078359d9f47ad432345bc51af9a4"
+      },
+      "held_physical_loaded.csv": {
+        "bytes": 70941,
+        "sha256": "727a55519252f50864266f777d78c10b6cb1dfa06b8a9cb698f19526a92e6e8f"
+      },
+      "held_physical_release.csv": {
+        "bytes": 5550,
+        "sha256": "0ab47ea2d771ab67bff7427f90d0d364fa22bb5fa73b9b7324cd1dea502622a6"
+      }
+    }
+  },
+  "source_resume_sha256": "065c2c5a955b58a71f8d7af09b188e3d509a64aed3057725a37abf90e67606d7",
+  "fresh_angle_replay_member_sha256": "728bbf4478bf6dcc6d8006ab3f06e9ca1daf2b88c5657b4c34d6a855923ea8d7",
+  "source_last_index": 87,
+  "source_last_x": "f6351c6ebe4cd073a4b279c66d1164aae984c2edd137382fccc9470501a648f9",
+  "source_last_d": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+  "source_last_replay_stationarity": 0.000004020021338718694,
+  "new_solve_in_parent_replay": false,
+  "original_rows_unchanged": 88,
+  "verified_new_edges": 57,
+  "first_new_index": 88,
+  "first_new_angle_deg": 280,
+  "final_x_sha256": "eeab60cf3aa5ca132919a5faa5b55781892c6abdaa8e600a1f026ca3beadcbaa",
+  "first_control_zero_x": "2afe1ed012f6daa524363ad25a8d03809b609fe818b6040edfe944fa3c8319ec",
+  "final_native_observables": {
+    "theta_deg": 0,
+    "C_over_C0": 1.0000000171662324,
+    "amplitude_ratio": 1.0000000171662324,
+    "drive_torque_Nm": 0,
+    "total_potential_J": 5.410864713507162e-17,
+    "plus_force_N": 0,
+    "minus_force_N": 0
+  },
+  "release_selection": {
+    "first45": 9,
+    "first90": 18,
+    "first360": 72,
+    "max_potential": 90,
+    "minimum_full_amplitude": 126
+  },
+  "verified_release_pairs": [
+    [
+      9,
+      "waist"
+    ],
+    [
+      9,
+      "polar"
+    ],
+    [
+      18,
+      "waist"
+    ],
+    [
+      18,
+      "polar"
+    ],
+    [
+      72,
+      "waist"
+    ],
+    [
+      72,
+      "polar"
+    ],
+    [
+      90,
+      "waist"
+    ],
+    [
+      90,
+      "polar"
+    ],
+    [
+      126,
+      "waist"
+    ],
+    [
+      126,
+      "polar"
+    ]
+  ],
+  "saved_releases": 10,
+  "complete": true,
+  "source_note": "The archived source producer verified and preserved 88 original controlled states. Each of 57 appended loading links and ten release links was checked against its signed original shell coefficients x, two fixed finger coordinates and published compact table. The full source NPZ and full cycle are verified by the producer that ran inside Actions."
+}
