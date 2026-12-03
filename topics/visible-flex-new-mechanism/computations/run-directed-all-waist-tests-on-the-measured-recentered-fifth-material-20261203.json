@@ -1,0 +1,57 @@
+{
+  "identity": "Directed all-angle and every-meridian test of the single physical terminal 5f49349e",
+  "source_script": "scripts/r938_validate_the_complete_mixed_waist_window_on_a_frozen_physical_material.py",
+  "source_git_blob": "cb618cb19c850ba2dbb2669ecf6abecc57eed56b",
+  "dependency_blobs": {
+    "scripts/r938_rigorous_normal_tube_on_the_actual_inverse_materials.py": "3d6a34e57f4408614666d7273b2d0aedcc5bd4e2"
+  },
+  "artifacts": {
+    "signed": {
+      "run": 46970630436,
+      "job": 143783942974,
+      "artifact": 15659933808,
+      "bytes": 65294,
+      "sha256": "3ea725e1ebef5ba03e5085a0554ba6bb5d747ddb56ca06d943869322eb626add",
+      "summary_sha256": "7792413fdebdd140ae59700037e09c299c74bd59092854aececf48df11754d13",
+      "state": {
+        "name": "signed_3.npz",
+        "sha256": "e957ae63ca10a249e990077b90d84eeaba0c933954ef5b7fab484a153a78373f"
+      }
+    },
+    "leaf": {
+      "run": 47000151407,
+      "job": 143890244419,
+      "artifact": 15670405914,
+      "bytes": 6324,
+      "sha256": "cb3bfaf84d2f0a20e561f2f097531b7d3c1f2d85e489aa58b2c1b2abe332a91e",
+      "summary_sha256": "5139b35847d2eaead02153a684760bd2b21df2e610b07066f9f7dfd1b9bc0dbe",
+      "state": {
+        "name": "new_leaf_controls_1.npz",
+        "sha256": "7d84287f2bac3730b460e9561ba330047da70c9d1c76c214f0f2691d1de65e7c"
+      }
+    },
+    "terminal": {
+      "run": 47037350679,
+      "job": 144016765592,
+      "artifact": 15687371446,
+      "bytes": 322378,
+      "sha256": "6af320ccddda61f99ed36bdf2df675cff2005aba6dad24da88e814355686e92e",
+      "summary_sha256": "bdd0ce28a646a5c72cf9771b494b7cf7f55f02fe191ae3a70c9c4ef0af06a808",
+      "state": {
+        "name": "accepted-material-1.npz",
+        "sha256": "5f49349efc12dc59c8efbe0656ba66f122d5222b9b3baba0c20a23bc34175ec0"
+      }
+    }
+  },
+  "resolutions": [
+    [
+      24,
+      1536
+    ],
+    [
+      72,
+      4608
+    ]
+  ],
+  "scope": "Only the second accepted fixed primary material. The 112-bit geometric transfer validates two linear columns and the exact smooth primary controls. Necessary exclusions use witnessed diameters, all-test passes use a whole-surface enclosing diameter. No polar shape, adjoint, fit, Cauchy motion, or previously measured root is repeated."
+}
