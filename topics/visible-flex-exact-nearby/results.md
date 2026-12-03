@@ -596,3 +596,5 @@
 - [R346. 固定厚度测地肩与精确极盘的双侧法球余量](results/R346-fixed-width-geodesic-shoulder-and-normal-ball-margin-for-an-exact-polar-disk.md)：Hu右锥长缓冲提供任意预定解析角带，真实Gauss–Codazzi贯穿固定.4肩宽；触发半径的真二模高度恰零、水平support二模非零。全半盘diam<4.2、|κ|<6.1、所有有序点对满足半径.14双侧法球不等式；全高模平腰与.05可见量仍待。
 
 - [R347. 真实正侧对应无条件延拓到整负核心与周期腰](results/R347-unconditional-whole-negative-continuation-of-the-genuine-positive-correspondence.md)：首原生格平方截止核的真顶部/径向原子与负侧实际共漂移磨光消除斜率门，根壳H<.000695、严格负段<.0174；同一metric/两均值/空间周期保持。小H8根输入紧图连续到腰，实际m最小值存在但等号−a(0)尚待；没有宣称闭面。
+
+- [R348. 全模真平的精确外肩与唯一奇接缝函数](results/R348-exact-planar-outer-shoulder-and-its-single-mixed-trace-matching-equation.md)：严格正K混合椭圆BVP给完整非圆平面测地腰、真实周期浸入和C2镜像双肩。与R346真极盘的内接只余整奇函数δm，holonomy消标量；二阶为60q²f4/(a_in P4) sin4，其余O(q³)，标量O(q⁴)。尚未接成整面。
