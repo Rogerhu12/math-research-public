@@ -155,7 +155,7 @@ def run(a):
         save(a.out/'result.json',report)
         keep=('schema','stage','direction','param_sha256','producer_sha256','signed_parent','nesting','embedded_initial',
               'physical_adjacent','final','new_equilibrium_attempts','independent_source','independent_sampling',
-              'endpoint','spectrum_head','signed_G5x512_angular_result','same_readback_K12_to_K16','contact_inclusion','pose_inclusion')
+              'endpoint','spectrum_head','signed_G5x512_angular_result','same_readback_K12_to_K16','contact_inclusion','pose_inclusion','finite_point_gates')
         small={k:report[k] for k in keep if k in report}
         small['result_sha256']=digest(a.out/'result.json')
         save(a.out/'summary.json',small)
@@ -301,8 +301,32 @@ def run(a):
                 coarse_fields['regional_strains'].setdefault(region,{})[k]=r['fine']
             if raw(z)==z_start:
                 final_fields=coarse_fields
+                angular=parent_head['targeted_angular_readback']
                 report['independent_sampling']=dict(reused_identical_physical_field=True,
-                    source=plan['parents'][a.direction]['summary_sha256'],stage='retained signed independent 256-to-512 readback')
+                    source=plan['parents'][a.direction]['summary_sha256'],
+                    angular=dict(original_pass=angular['original_pass'],strict_global_pass=angular['strict_global_2pct']))
+                if angular['reused_48x256']:
+                    prior=parent_detail['angular_parent']['source']
+                    q=BASE/Path(prior['receipt_path']).parent/'output/summary.json'
+                    check(digest(q)==prior['summary_sha256'],'The signed inherited independent radial read differs')
+                    prior_head=json.loads(q.read_bytes())
+                    check(prior_head['rules']['g5t256']['final']['x_sha256']==raw(x),'Different inherited radial field')
+                    radial=prior_head['final_field_readback']['radial']
+                    report['independent_sampling']['radial']=dict(original_pass=radial['original_pass'],
+                        strict_global_pass=all(r['relative_to_fine'] is not None and r['relative_to_fine']<=.02
+                            for r in radial['strict_global'].values()),source=prior['summary_sha256'],grids='24 to 48 rings, 128 angles')
+                else:
+                    stats=cp.value(z,theta,d,p.penalty)[4]
+                    rows=[('loaded',0,{'fingers':stats['fingers']},z,d)]
+                    guard()
+                    _,field=audit_level(fine,rows,24,512,4,False,2,2)
+                    l,r=field[0],final_fields
+                    radial=failures(dict(coarse=l,fine=r,comparison=compare(l,r),regional_comparison=regions(l,r)))
+                    report['independent_sampling']['radial']=dict(original_pass=radial['raw_original_pass'],
+                        failed=radial['raw_original_failed'],strict_global=radial['strict_global'],
+                        strict_global_pass=all(v['relative_to_fine'] is not None and v['relative_to_fine']<=.02
+                           for v in radial['strict_global'].values()),grids='24 to 48 rings, 512 angles')
+
             else:
                 stats=cp.value(z,theta,d,p.penalty)[4]
                 rows=[('loaded',0,{'fingers':stats['fingers']},z,d)]
@@ -334,6 +358,26 @@ def run(a):
             report['spectrum']=spectrum
             report['spectrum_head']={k:spectrum[k] for k in ('classification','dimension','active_side_lowest','tolerance','projected_inf')}
             report['spectrum_head']['cartesian_shell_HVP_relative']=checks
+            space_keys=('drive_torque_Nm','finger_N_0','finger_N_1','membrane_J','bending_J','shell_J','contact_J',
+                        'total_potential_J','C_over_C0','amplitude_ratio','middle_min','middle_max','exterior_min',
+                        'exterior_max','interior_min','interior_max')
+            integration_keys=('membrane_J','bending_J','shell_J','middle_min','middle_max','exterior_min','exterior_max',
+                              'interior_min','interior_max')
+            def failed_items(table,keys):
+                return [k for k in keys if table[k]['relative_to_fine'] is None or table[k]['relative_to_fine']>.02]
+            fails=failed_items(report['physical_adjacent'],space_keys)
+            axes={k:dict(full_stationary=v['stationary'],failed_two_percent=failed_items(v['versus_G5t512'],integration_keys))
+                  for k,v in report['independent_source'].items()}
+            physical=dict(proper_and_stationary=stationary(final,p.gtol),source_axes=axes,
+                          K12_K16_physical_fields=space_keys,K12_K16_failed_two_percent=fails,
+                          K12_K16_fixed_search_pass=axis['raw_original_pass'] and report['same_readback_K12_to_K16']['strict_global_pass'],
+                          independent_search_pass=all(report['independent_sampling'][k]['original_pass'] and
+                              report['independent_sampling'][k]['strict_global_pass'] for k in ('radial','angular')),
+                          positive_K16_spectrum=spectrum['classification']=='resolved_positive')
+            physical['all_listed_finite_point_checks']=bool(physical['proper_and_stationary'] and not fails and
+                all(v['full_stationary'] and not v['failed_two_percent'] for v in axes.values()) and
+                physical['K12_K16_fixed_search_pass'] and physical['independent_search_pass'] and physical['positive_K16_spectrum'])
+            report['finite_point_gates']=physical
             report['stage']='complete';publish()
         finally:
             shell.close()
