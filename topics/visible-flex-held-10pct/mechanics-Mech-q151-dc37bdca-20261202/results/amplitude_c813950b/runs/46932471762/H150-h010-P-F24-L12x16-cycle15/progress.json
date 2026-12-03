@@ -5,14 +5,15 @@
   "level": "P-F24-L12x16",
   "mode": "cycle",
   "label": "H150-h010-P-F24-L12x16-cycle15",
-  "at_utc": "2026-12-03T02:01:06.037444+00:00",
-  "elapsed_s": 367.85840047500005,
+  "at_utc": "2026-12-03T02:04:10.644950+00:00",
+  "elapsed_s": 552.465905345,
   "process_returncode": null,
-  "output_lines": 3,
+  "output_lines": 4,
   "last_output": [
     "{\"event\": \"model\", \"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"unknowns\": 574, \"quadrature_points\": 58880, \"elapsed_s\": 21.274144887924194}",
     "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 0.0, \"C_mm\": 8.977427635821453, \"U_J\": 5.5724036269765694e-30, \"converged\": true}",
-    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 15.0, \"C_mm\": 8.811295929442803, \"U_J\": 6.82993143360127e-05, \"converged\": true}"
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 15.0, \"C_mm\": 8.811295929442803, \"U_J\": 6.82993143360127e-05, \"converged\": true}",
+    "{\"case\": \"H150-h010\", \"level\": \"P-F24-L12x16\", \"branch\": \"forward\", \"alpha\": 30.0, \"C_mm\": 8.278642556521604, \"U_J\": 0.00022833676397775372, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
