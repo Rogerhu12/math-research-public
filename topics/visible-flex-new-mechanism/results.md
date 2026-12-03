@@ -307,3 +307,6 @@
 
 
 [保全部真肩/整非旋转盘的全时厚球与真实图像变化](results/R938-a-complete-thick-sphere-preserving-the-actual-quartic-shoulder-and-an-entire-nonrotational-positive-disk.md)：第三精确输入P=.02、V=−.999999、τ=.14。真水平截面停速到柱，内缩柱/浅盘/偏轴水平盘的凸包加.305球，径图Loewner界保端平滑，形成D<2.98、reach≥.30的完整C²球；两真实旋转纬带刚运两唯一非C²,¹点，其间距平方在两端差8bR*>0。同一全时族满足δmat>.93>.30D及δE>0。自由桥共同g/精化和完成标准所需复现网格仍未付，不是课题完成。
+
+
+[十二个连续整盘摆位与零物理场首返](notes/twelve-positive-world-placements-of-six-complete-polar-donors-and-the-missing-physical-fields.md)：47134550846/job144352962558六原盘的有/无Fermi各组均得到正有限门；全部36物理分支在整数负幂处异常，0位置场。已保存全部参数并单独恢复，不把Actions success当曲率/度量验证。
