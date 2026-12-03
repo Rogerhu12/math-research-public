@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1089（已证明）**：[原权一椭圆单位的一素导数检测整个通常初级群有限](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)。对每个充分大惰性 p，原 Ш[p∞] 有限当且仅当某有限精度 B、某允许辅助素 λ 的真实一素导数非零；其阶 p^b 给指数界 p^(B−b)。反向用同一全局矩阵高权邻近及严格 Selmer 的有限层互反，不假定原群为零。有限时任意充分大 B 有正密度辅助素给阶至少 p^(B−c)；研究素数的无穷性仍欠。
+
 - **R1088（已证明）**：[有限高权截断检测有限性并恢复原整个 usual 群](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)。同一 k_B 的 G_B[p^B] 与 G_B[p^(B−1)] 长度差为原余秩加仍未截完的有限因子数；某 B 时恰2 ⇔ 原 Ш[p∞] 有限。成功后删去两个顶层长度，逐一恢复原有限 p 群；另给阶数少二的真实高权子式估值<B 的等价存在证书。允许原有限群非零，亦不要求原解析二阶导数非零；未证明无穷素数上的成功精度。
 
 - **R1087（已证明）**：[weight-p Bloch–Kato 群的全部 Smith 因子](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)。逐 p^n 的有限 Poitou–Tate 对偶保留全局 H²，给该有限群的每个不变因子；非单位因子个数等于原 usual Sel_p 维数。恰两个因子即付原 Ш[p∞]=0，允许临界值估值大于2。SV 的 dual exponential 非单位 Euler 因子与原 primitive 整导数分开处理；BK 局部维数直接证明。未证明无穷 p 上生成元数恰2，也不把高阶因子当原 Ш。

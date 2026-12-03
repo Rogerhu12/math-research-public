@@ -16,4 +16,4 @@ $$((D_1/D_{137})^2\bar r_{2(p+1)})^2=4((D_1/D_{137})\bar r_{p+1})^2.$$
 
 软件接口来源：[Sage 官方模符号文档](https://doc.sagemath.org/html/en/reference/modsym/sage/modular/modsym/ambient.html)；周期配对见 W. Stein, *Modular Forms, a Computational Approach*, §8.5，[作者公开书稿](https://wstein.org/books/modform/stein-modform.pdf)。所用 Sage 容器 digest 与本课题既有 original-modular-input workflow 相同。程序打印源脚本 SHA-256、run/source 标识与完整小型 JSON 报告的 SHA-256；只登记 run、参数、哈希和结论，不提交可重算输出。
 
-运行编号、状态及输出摘要在收到 Actions 回执后追加。
+运行 [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)，job 144484704923，源提交 a428de05b66e9a16a7830851dbd3d1ba7dd62517；已进入计算，尚无最终结论。

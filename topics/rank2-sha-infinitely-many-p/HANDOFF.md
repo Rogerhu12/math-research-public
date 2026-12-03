@@ -19,6 +19,8 @@
 
 ## 本次新结论
 
+- [R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)：原 weight-one 全椭圆单位的一素导数在某有限精度非零 ⇔ 原 whole usual Ш[p∞] 有限；给其完整指数界及有限时任意深度的辅助素正密度。Rubin 原稿修正 Euler 类与 raw 导数逐项比对；没有将辅助素密度误作研究 p 的无穷性。正在将各 p 分量合为一个真实复合除点导数，并寻找阶的素支撑无界。
+
 - [R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)：在权 k_B=1+(p²−1)p^(B−1) 的同一个有限 BK 群取两相邻截断；长度差 t_B=2 当且仅当该精度已证原整个 usual Ш[p∞] 有限。成功后删去两个顶层 Smith 长度即可恢复整个原有限群。另给一枚阶数少二的真实高权子式的有限充分证书；不要求原 Ш 为零或某二阶导数非零，无穷 p 上存在成功精度仍欠。
 - [R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)：weight-p 的有限 Bloch–Kato 群逐个 Smith 因子等于真实临界矩阵，生成元数恰为原 usual Sel_p 的维数。仅两个生成元就给原 Ш[p∞]=0，不要求临界值估值恰2。较高 Smith 因子没有转移为原 Ш 的结构；无穷素数上的两生成元上界仍欠。局部论证已绕开 Dee arXiv 版维数错字，直接用 BK 正合列证明。
 - [R1086](results/R1086-all-central-square-roots-have-one-common-first-digit-at-every-inert-prime.md)：全部充分大惰性 p 的真实行满足 v(H)=2 当且仅当 v(R_(p+1))=1，且不取估值3。所有无进位高权平方根的归一化首位平方均为同一个平方乘 j²，故多权不能作独立试验。Greenberg 的固定导子定理给这些中央值最终非零，但不控制所需 p 估值；无穷素数仍未证。
@@ -33,10 +35,10 @@
 两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：d993ddab8c267841b94817b0b2fcd8e640ada1c1；真实 pull：2026-12-03 18:12:28 UTC。
+公开已读：cea709f3874ee97a68da4fb6545d1d79c700ce1c；真实 pull：2026-12-03 18:15:57 UTC。
 私库已读：c169fb45455a2976296f6b3a75f7b83a148b1d81；真实 pull：2026-12-03 18:11:39 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
 <!-- RULE_RECEIPTS_END -->
 
-令牌仅命令行临时环境，不入文件、提交或日志。数学计算沿原要求用公开 Actions。新增 `rank2-r1086-exact-central-modsym.yml`，一个 job 顺序检查 p=11、23 的两中央权有理模符号比及 R1086 首位平方关系；本次 push 触发，run 号待回执，见 notes/2026-12-04-r1086-exact-central-modsym.md。不保存可重算大输出。
+令牌仅命令行临时环境，不入文件、提交或日志。数学计算沿原要求用公开 Actions。新增 `rank2-r1086-exact-central-modsym.yml`，一个 job 顺序检查 p=11、23 的两中央权有理模符号比及 R1086 首位平方关系；已触发 run `47171192970`，job `144484704923` 正在执行，见 notes/2026-12-04-r1086-exact-central-modsym.md。不保存可重算大输出。

@@ -47,3 +47,7 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 直接针对有限性的有限高权证书
 
 [R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md) 保留原 weight-one 分支，令 k_B=1+(p²−1)p^(B−1)，在该同一有限 Bloch–Kato 群 G_B 上取 $t_{p,B}=\operatorname{length}G_B[p^B]-\operatorname{length}G_B[p^{B-1}]$。固定 p 的原整个通常 Ш 有限当且仅当某 B 有 t_(p,B)=2；原群可以非零，成功后可完整恢复其不变因子。故此路线尚欠的准确命题是对任意 X，存在惰性 p>X 和某个有限 B，使 t_(p,B)=2。也可换成高权矩阵某个阶数少二的子式估值<B。此处无需统一 B，也无需所选二阶解析导数非零；它消除了前述强单位条件，但尚没有给出对无穷 p 的上界。
+
+## 原权一射线导数的等价缺口
+
+[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 在充分大惰性 p 上把整个通常群有限精确等价为某原始一素椭圆单位导数 κ_(λ,B)≠0，且其阶给原群指数。反向在有限假设下给任意 B>c 的正密度辅助 λ，故没有预选统一精度或原群为零的额外要求。未解命题为：对任意 X，存在惰性 p>X、有限 B 与允许 λ，使同一个原权一导数非零。候选的全 m 除点纤维可将多个 p 的真实投影放在一个辅助导子上；仍须证明该共同类的阶有无界素支撑。辅助导子处自身局部读数为零，不能用那里分歧估价替代全局阶。
