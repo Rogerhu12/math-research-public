@@ -1,0 +1,38 @@
+{
+  "fixed-a60-13-to-23": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a60_down_i12",
+    "points": [
+      "fixed_a60_down_i13",
+      "fixed_a60_down_i14",
+      "fixed_a60_down_i15",
+      "fixed_a60_down_i16",
+      "fixed_a60_down_i17",
+      "fixed_a60_down_i18",
+      "fixed_a60_down_i19",
+      "fixed_a60_down_i20",
+      "fixed_a60_down_i21",
+      "fixed_a60_down_i22",
+      "fixed_a60_down_i23"
+    ],
+    "complete": true
+  },
+  "fixed-a90-13-to-23": {
+    "original_history": "from-full",
+    "initial": "actual_fixed_a90_down_i12",
+    "points": [
+      "fixed_a90_down_i13",
+      "fixed_a90_down_i14",
+      "fixed_a90_down_i15",
+      "fixed_a90_down_i16",
+      "fixed_a90_down_i17",
+      "fixed_a90_down_i18",
+      "fixed_a90_down_i19",
+      "fixed_a90_down_i20",
+      "fixed_a90_down_i21",
+      "fixed_a90_down_i22",
+      "fixed_a90_down_i23"
+    ],
+    "complete": true
+  }
+}

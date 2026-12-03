@@ -1,0 +1,142 @@
+{
+  "contract": "5cc3c40bd49ef255dca5a8fdfaab39adc3ac5983361cb210f42118be83dd87e2",
+  "source": {
+    "official_K17_paths": {
+      "amplitude": {
+        "path_sha256": "ab95159ca683954b7db0d643d254d1884c1af6d3e3cca6c89668ccf0a37418d9",
+        "signature": "11b297d79fc1adcfc3b55ea5debd28842d7f4dd1c596ec028b69059adb0b4384"
+      },
+      "cycle": {
+        "path_sha256": "f77fbcff7e3a2c664432c8950dc9c60d7d92d8493e867303185e010a4a280bb7",
+        "signature": "095b4a068902d109b78347dfbea1325bc7038fd342a8fc4b721edcba62b1118e"
+      }
+    },
+    "archived_L2_anchors": {
+      "full90": {
+        "member": "states/full90/8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4.npz",
+        "x_sha256": "8c0c9cafadbe296826e04aa6a4cd4c44c4c8f9dd7df1e525da2b351dd413d3c4",
+        "npz_sha256": "02b502bfa2dff1fd4acbb08a4a96e575359bb08fc3029b29efa99b38ee15449b",
+        "iteration": 41,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "well30": {
+        "member": "states/well30/f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb.npz",
+        "x_sha256": "f9540bfd32a53ffccff9271c338246e617879636234a216f9a9e0579463f4dbb",
+        "npz_sha256": "57da3db0d238adeab280c0bdeb3b382285d423ad2a48d4de86108f9e5e602b35",
+        "iteration": 18,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "zero90": {
+        "member": "states/zero90/35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c.npz",
+        "x_sha256": "35e1c784d64ab1ba6e7c35dc494be05d6a29feb8a45f1bdca3a9bad37059294c",
+        "npz_sha256": "57c2c9b93e26953f18b679c0b22469bb1c9e159097b9901ed8da3eaf2502e3bf",
+        "iteration": 15,
+        "contract": "4815cff2bfe6ac1289accec9ca89be50dd9854b7c0ac37dd897e92284cfd9c50"
+      },
+      "natural0": {
+        "exact_model_identity": "X=A",
+        "C_mm": 8.977422205948898
+      }
+    },
+    "hierarchy": {
+      "original_globally_free_radial_K": 57,
+      "retained_meridian_columns": 68,
+      "new_meridian_columns": 90,
+      "retained_local_splines": 11,
+      "inserted_actual_source_q": [
+        0.003193683809559081,
+        0.009581051428677243,
+        0.015968419047795404,
+        0.02395262857169311,
+        0.1341347200014814,
+        0.15010313904927683,
+        0.15968419047795407,
+        0.1692652419066313,
+        0.17565260952574946,
+        0.19162102857354488,
+        0.21717049905001753
+      ],
+      "inserted_shoulder_knot_indices": [
+        1,
+        5,
+        9,
+        14,
+        57,
+        62,
+        65,
+        68,
+        70,
+        75,
+        83
+      ],
+      "final_positive_knots": [
+        0.0,
+        0.003193683809559081,
+        0.006387367619118162,
+        0.009581051428677243,
+        0.011177893333456784,
+        0.015968419047795404,
+        0.020758944762134027,
+        0.02395262857169311,
+        0.027096663370528216,
+        0.043838678865351415,
+        0.07664841142941795,
+        0.10539156571544969,
+        0.1341347200014814,
+        0.15010313904927683,
+        0.15968419047795407,
+        0.1692652419066313,
+        0.17565260952574946,
+        0.19162102857354488,
+        0.21717049905001753
+      ],
+      "old_to_Boehm_refined_coefficient_matrix_sha256": "6da5eb544439f7e859da63e4f1c0e8c4515c317d8961ead85c32c29ea1a5f6fa",
+      "appended_complement_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "hierarchical_change_condition": 3.2174563898584028,
+      "old_splines_value_slope_curvature_relative": [
+        4.440892098500626e-16,
+        5.546327119318531e-16,
+        1.0962371445351737e-15
+      ],
+      "analytic_identity_test_coordinates": 219,
+      "source_span_split_required": false,
+      "actual_parent_coefficients_unchanged_in_retained_coordinates": true
+    },
+    "material_ring": [
+      0.0027717919587358225,
+      0.0027717919587358225
+    ]
+  },
+  "operators": {
+    "amplitude_H060_original_to_L2_path_inputs_4f20805d.py": "cf7bc413abf06083b4d22b8cc63e1c173261f25a452017b1ba00ea2b8c1a1dce",
+    "amplitude_H060_L2_path_corrector_4f20805d.py": "f2966309755cc5fbf184e96fe60a24d6de6c66dd781ca2b36ba79164e7704152",
+    "amplitude_source_field_bank_4f20805d.py": "3c2da3d04c816562fed142a508df3fa50134bc64f057d5c1e4c948ff2e6390fb",
+    "amplitude_real_L1_to_L2_three_anchors_4f20805d.py": "575fe2451e61a39188f8428f05a74465f57d89ec76429464b8de1eea0aa4d0c4",
+    "amplitude_L1_to_L2_meridian_basis_4f20805d.py": "d50967caf335c635d7a6ac8492729b010e5d168e31111f97ad69823b4d8ddf0d",
+    "amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6"
+  },
+  "real_native_histories": true
+}
