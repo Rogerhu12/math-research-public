@@ -4,8 +4,8 @@
 
 ## 规矩、授权与真实同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 08:57:28 UTC / 96093b4ad53b5e4ad0c2239ab82bdd42a30e2546**。
-私库最近实际终端 pull 为 **2026-12-03 08:57:28 UTC / ef0deaf8d8c352a7ac1e34f3a571bb80c4b7b42a**；双公README及私README未变，QUEUE本会话进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 09:00:52 UTC / 8cde5f321c79672fe2afdb3ea07da6e7b40e7785**。
+私库最近实际终端 pull 为 **2026-12-03 09:00:52 UTC / b86e9c5d1e4df96e04d979b7bfe386797fa60efd**；双公README及私README未变，QUEUE本会话进行中。
 已读根blob b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714。新根18/1006f73068c9ed41dfcae933bf0b644e80345f44及私17/ba08d8db8f52656d10e3e9404530e98ed3172807已读diff遵从；永久global代理不分局部。
 native47046345625 attempt7/job144130948235双实际pull成功，H改写导致旧同步句匹配失败、未推；已修复固定句式并退避重试。下一真pull≤09:57:28 UTC，rerun144130948235。每次pull含失败/NFF均查双README；NFF即pull --rebase再推，无force；API不算pull。
 无附加电脑，根8小UTF8 API写入、科学只公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；可重算数据只临时artifact+源/参数/run/hash，不进git/Release。计时内包含于外，不相加。
