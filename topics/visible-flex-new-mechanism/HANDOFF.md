@@ -8,7 +8,7 @@
 私库最近实际终端 pull 为 **2026-12-02 23:26:02 UTC / 164d570da31dd5faf172347813c2be4df5ab5a9a**；QUEUE本会话2026-12-02进行中。
 root官读native46987557376/job143845344283：双pull0，23:26:06真push d9ae222c3e79011bef82ffd3e3597cceb26af4a8；科学0，art15664983841/786B ZIP82282d4d2d63668e24df3c3f88ec2002b428dedebabdf0c2a531eab772939f0b。下一actual≤2026-12-03 00:26:04 UTC，不能用API读代pull。
 根7995ed481ede27c17bd5bc67b80604612403a328、题54ea7190110fd3437ef032ea4d51363d401ac264、私根ed9da425aff9f33396e31bb43abfdf086c20f3f7未变。每actual pull包括失败/NFF立查双README；变只读diff并立从新规、记commit。不force；API根8只作小UTF8发表。无附加电脑，科学只公开Actions。
-[完整前态](notes/2026-12-02-state-before-the-effective-negative-shoulder-and-wide-graft.md)保留全部较早哈希、成本、结论与archive链；完整open历史仍有效。新log为log-2026-12-02-late.md，两个旧log冻结保留。内时包含于外时不相加；H<10KB/open<30KB/md<100KB/topic<200MB；root官读独核，并行ultra独审。
+[完整前态](notes/2026-12-02-state-before-the-effective-negative-shoulder-and-wide-graft.md)保留全部较早哈希、成本、结论与archive链；完整open历史仍有效。新log为log-2026-12-03.md，两个旧log及12月2日晚间log冻结保留。内时包含于外时不相加；H<10KB/open<30KB/md<100KB/topic<200MB；root官读独核，并行ultra独审。
 
 ## 完成标准必须同一族同时核
 
@@ -19,6 +19,7 @@ root官读native46987557376/job143845344283：双pull0，23:26:06真push d9ae222
 ce8/46969789619已证闭C²torus真P(|u|≤.015)接入.03肩，D≤9651569049619/4398046511104，实际材料下.65851641017给条件比>.30007409；pre-graft reach≥.22390554614不能移给接后。
 [更宽真接入](results/the-verified-inner-ruling-already-proves-the-six-centimeter-entropy-graft.md)f224用官返036b内整列及8adf：E<.003584、m>.397、2E<m(.02)，原.06整管单射与独立D证仍有效。因此.06已经是新闭C²真载体；不需要等更宽扫描才有存在。接后reach和全共g还未证。
 .03当前quintic已由5e926/46986258544严格排厚：176bit真法曲率下×独立保护带D下>10，5 Gibbs/0 fallback；summary6f2304a9/art15666801607。未访问1600叶不作全盖。新.06的quintic与C∞端点flat两shape首源7ece/c705/a133已root+cap全核发布，首run46996961065；绝不重.03密扫。c456/46986267657整.06ruling另待返。[整宽区间](results/a-continuum-of-wider-closed-tori-with-the-exact-ribbon-and-full-diameter-control.md)0f507已核所有w∈[.06,.11]闭C²、同D界；新mZ>E门同号证明完整，仍无接后reach。
+[全闭torus真实周期流](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)由全外域调和无临界叶与归一化真材料角给出C²全族；保护带完整phase与五标避证点都已付，δmat>.3D和δE>0不再条件于流存在。精确全时Gram由各真叶Q与AC两标量差给出，尚未过1e−6；全族仅有某正reach，未过.1D。
 五标20fab/46982317842严格通过：四点真仿射det非零、第五点两真螺旋运动不同，全时swept有余量；summary828fe525/art15667047464。只给实际标记地址/运动，不替代整闭族共g和全时几何。
 全normal度数b6e92/46988275672已核7324组、44456面全过、整数ray度+1，旧native真实空间嵌入及到entropy parent的normal图由此完成。原float0接触更正永久保留；旧PLphase仅同像且Gram155–294，pinned45790面仅抽象deck。
 [全真实rim定量atlas](results/the-returned-normal-atlas-controls-the-entire-genuine-outer-rim.md)940db给whole intrinsic双Lip和真实连续rim误差球；没有借UV图失真。3b6f/46993242388首144个dyadic outer knots全定位，winding[1,0]两条、无接触、最大ray约.001202；summary5d86e4e4/state43a0769。尚需把真连续rim有向包围。
