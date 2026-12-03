@@ -215,10 +215,10 @@ def run(a,plan,tmp):
     cache=tmp/'G3-tiles'
     cache.mkdir(exist_ok=True)
     safe=set()
-    for chart,(qs,_) in rules[0].axes.items():
+    for chart_name,(qs,_) in rules[0].axes.items():
         for side in (1,-1):
             for i in range(0,len(qs),8):
-                safe.add((chart,side,radial.digest(qs[i:i+8]),radial.digest(rules[0].u)))
+                safe.add((chart_name,side,radial.digest(qs[i:i+8]),radial.digest(rules[0].u)))
     target.coarse_sample_cache=dict(safe=safe,path=cache,bytes=0,
         budget=min(18*1024**3,max(0,shutil.disk_usage(cache).free-3*1024**3)))
     offset=copy(rules[0])
