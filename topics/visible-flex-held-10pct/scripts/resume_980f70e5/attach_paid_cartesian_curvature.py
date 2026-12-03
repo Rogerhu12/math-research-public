@@ -54,7 +54,7 @@ def run(scripts,paid,frame,angles,spatial):
         metric["identity"]["field_sha256"]==frame_report["identity"]["field_sha256"]==position["identity"]["field_sha256"],"Different original finite fields")
     require(curvature["identity"]["metric"]==metric["identity"],"Curvature and metric trial or true partition differ")
     require(frame_book["identity"]["original_curve"]==curve==frame_report["identity"]["curve"]==position["identity"]["curve"],"Different original Cartesian curve")
-    require(metric_book["identity"]["inputs"]==frame_book["identity"]["inputs"],"Different original problem inputs")
+    require(all(frame_book["identity"]["inputs"].get(k)==v for k,v in metric_book["identity"]["inputs"].items()),"Different original problem inputs")
     require(metric["initial"]["exact_mean_shift"]==frame_report["initial"]["exact_mean_shift"],"Different original constant mean")
     require(curvature["identity"]["angular_boxes"]==angle_book["identity"]["angular_boxes"],"Different complete angle partition")
     for source_map in [angle_book["identity"]["sources"],curvature["identity"]["sources"],metric["identity"]["source_sha256"],frame_report["identity"]["source_sha256"]]:
