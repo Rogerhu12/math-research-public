@@ -1,0 +1,285 @@
+{
+  "schema": "q151-actual-outer-ring-residual-reception-v1",
+  "source": {
+    "run": "47149935428",
+    "case": "contact-F15-outgoing80-K24-M12-to-M16",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "run_receipt_sha256": "6270fe7824c25636bf087d6f8867fb4b5069c74a3114222e48f03521f119fbd2",
+    "ring_member": "held_h080cf_ring/material_ring_local_residual.json",
+    "ring_sha256": "6eb60928adacc502a4218129d15d77fc21645112074310ae2f2aeaadeb461b2b",
+    "artifact_id": 15755651309,
+    "zip_sha256": "88308be64ff048b16fac4b11c25a3d8696b83e98ad9ade14bb0869a57c41e402",
+    "zip_bytes": 71197872,
+    "ring_plan_sha256": "b61853a742a1deb23ed49f6d476f3cf269aa19258535922c398154fd4e76d3d0",
+    "reader_sha256": "ff836c8ad5dff3b7f781e894482aea15d5a395bddb1f54e4192c16624b1ab5cd"
+  },
+  "physical_parent": {
+    "run": "47136847566",
+    "case": "contact-H080-compliant-free-270-source-and-actual-K24-pair",
+    "source_sha": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+    "receipt_path": "results/runs/47136847566/extension-1-contact-H080-compliant-free-270-source-and-actual-K24-pair/run.json",
+    "receipt_sha256": "a1d5400633132ee6c32f34186e30b364ca35030a9656bc997f09309480aa6256",
+    "artifact_id": 15744614643,
+    "zip_bytes": 6158292,
+    "zip_sha256": "04e6040f4b4083ac7313ca1ca7fdb5efb10942086325977b3a1d7dc53bb8f8a6",
+    "worker_sha256": "d28013eaac8f7245eb03754dfc0b2b861646c8f9c198f1f81b941dbec483b97e",
+    "summary_member": "compliant_source_summary.json",
+    "summary_sha256": "f3e30b03f0a32b377dfc345f90427bcc0fb5be6613391c1900b37fb7bfebebb5",
+    "endpoint": "states/daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860.npz",
+    "endpoint_sha256": "daa5aa8b9f56ecda4e4e3a9f38dc3780c30b7f2f8d4a84ad6bf7e1791863a860",
+    "x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "d_sha256": "33f7d64755598eff62432a8fa33bc108112955ab1a6518cb3c7d0cb1206cda16"
+  },
+  "figure": {
+    "official_member": "held_h080cf_ring/outer_skin_and_local_residual.png",
+    "sha256": "1e9dbe6646ec35f6cc16ccf83097a04a76198a2452b8ad9516a423618b858dcc",
+    "bytes": 254321,
+    "angular_nodes": 1024
+  },
+  "figure_stage": {
+    "file": "outer_skin_and_local_residual.png",
+    "sha256": "1e9dbe6646ec35f6cc16ccf83097a04a76198a2452b8ad9516a423618b858dcc",
+    "bytes": 254321,
+    "displayed_angular_nodes": 1024,
+    "source": "709bdb22ad117caa114f88cd8626a9fc32231c347ddb3464210fcb4790eba7bb",
+    "background_fit": "outside_both_active_pads_m2"
+  },
+  "source_solves": 0,
+  "source_integrals": 0,
+  "fitted_phase_deg": 8.29494624465713e-11,
+  "phase_only_family_full_shape_rms_mm": 3.354694584186306,
+  "true_two_component_amplitude_ratio": 0.1102512230579482,
+  "two_independent_spring_travels_mm": [
+    9.987480428137989,
+    9.987480428135418
+  ],
+  "sphere_centers_body_mm": [
+    [
+      -72.18109157870126,
+      -7.926895760195467e-15,
+      0
+    ],
+    [
+      72.18109157869868,
+      -2.750452974087137e-15,
+      0
+    ]
+  ],
+  "fingers": {
+    "plus": {
+      "actual_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.011227794642981143,
+        "u": 3.141592653589793
+      },
+      "phase_only_inward_mm": 8.328323371747222,
+      "final_actual_pad_penetration_mm": 0.05042724109322094,
+      "current_outer_body_mm": [
+        -62.23167990596217,
+        2.402578763228327e-11,
+        0.05661670374450016
+      ],
+      "fitted_backgrounds": {
+        "all_ring_m2": {
+          "used_material_nodes": 1024,
+          "low_harmonic_background_mm": 6.595006535399499,
+          "residual_inward_mm": 1.7333168363477238,
+          "fit_rms_mm": 0.887528693007821,
+          "harmonic_contributions_at_peak_mm": [
+            -1.222343957013303,
+            -1.1342038419570634e-12,
+            7.817350492413936
+          ],
+          "fraction_of_phase_only_offset": 0.20812314303594173
+        },
+        "outside_both_active_pads_m2": {
+          "used_material_nodes": 1014,
+          "low_harmonic_background_mm": 6.542756518854416,
+          "residual_inward_mm": 1.7855668528928064,
+          "fit_rms_mm": 0.8746540893946563,
+          "harmonic_contributions_at_peak_mm": [
+            -1.2397623765911145,
+            -1.1288747714388626e-12,
+            7.7825188954466595
+          ],
+          "fraction_of_phase_only_offset": 0.2143969167852097
+        },
+        "all_ring_m4": {
+          "used_material_nodes": 1024,
+          "low_harmonic_background_mm": 7.799868211402337,
+          "residual_inward_mm": 0.528455160344885,
+          "fit_rms_mm": 0.2487194237727651,
+          "harmonic_contributions_at_peak_mm": [
+            -1.222343957013303,
+            -1.1333156635373632e-12,
+            7.817350492413935,
+            -1.0625016512313301e-13,
+            1.2048616760029451
+          ],
+          "fraction_of_phase_only_offset": 0.06345276675226155
+        },
+        "outside_both_active_pads_m4": {
+          "used_material_nodes": 1014,
+          "low_harmonic_background_mm": 7.772810174146616,
+          "residual_inward_mm": 0.5555131976006065,
+          "fit_rms_mm": 0.24410869464570126,
+          "harmonic_contributions_at_peak_mm": [
+            -1.227757192209867,
+            -1.1306511282782629e-12,
+            7.80652564993285,
+            -1.0675829249126354e-13,
+            1.19404171642487
+          ],
+          "fraction_of_phase_only_offset": 0.06670168445729596
+        }
+      },
+      "angular_quadrature_at_fixed_state": {
+        "256_to_512": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 5.329070518200751e-15,
+            "relative_to_fine": 3.0744930219622543e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 2.6645352591003757e-15,
+            "relative_to_fine": 5.042121752319432e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.02145559390131968,
+            "relative_to_fine": 0.0119438476503699
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.01129598216563732,
+            "relative_to_fine": 0.020127079067178057
+          }
+        },
+        "512_to_1024": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 5.329070518200751e-15,
+            "relative_to_fine": 3.0744930219622448e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 4.440892098500626e-15,
+            "relative_to_fine": 8.403536253865649e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.010805181428579225,
+            "relative_to_fine": 0.006051401218091439
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.005719861997101283,
+            "relative_to_fine": 0.010296536647206091
+          }
+        }
+      }
+    },
+    "minus": {
+      "actual_peak_material": {
+        "chart": "shoulder",
+        "side": 1,
+        "q": 0.011227794642981143,
+        "u": 0
+      },
+      "phase_only_inward_mm": 8.328323371749805,
+      "final_actual_pad_penetration_mm": 0.050427241093219166,
+      "current_outer_body_mm": [
+        62.23167990595958,
+        2.6747387860172794e-11,
+        0.056616703742329924
+      ],
+      "fitted_backgrounds": {
+        "all_ring_m2": {
+          "used_material_nodes": 1024,
+          "low_harmonic_background_mm": 6.595006535401767,
+          "residual_inward_mm": 1.7333168363480382,
+          "fit_rms_mm": 0.887528693007821,
+          "harmonic_contributions_at_peak_mm": [
+            -1.222343957013303,
+            1.13420384195706e-12,
+            7.817350492413936
+          ],
+          "fraction_of_phase_only_offset": 0.20812314303591495
+        },
+        "outside_both_active_pads_m2": {
+          "used_material_nodes": 1014,
+          "low_harmonic_background_mm": 6.542756518856674,
+          "residual_inward_mm": 1.7855668528931314,
+          "fit_rms_mm": 0.8746540893946563,
+          "harmonic_contributions_at_peak_mm": [
+            -1.2397623765911145,
+            1.1288747714388592e-12,
+            7.7825188954466595
+          ],
+          "fraction_of_phase_only_offset": 0.21439691678518225
+        },
+        "all_ring_m4": {
+          "used_material_nodes": 1024,
+          "low_harmonic_background_mm": 7.799868211404816,
+          "residual_inward_mm": 0.528455160344989,
+          "fit_rms_mm": 0.2487194237727651,
+          "harmonic_contributions_at_peak_mm": [
+            -1.222343957013303,
+            1.1333156635373598e-12,
+            7.817350492413935,
+            1.062501651231318e-13,
+            1.2048616760029451
+          ],
+          "fraction_of_phase_only_offset": 0.06345276675225436
+        },
+        "outside_both_active_pads_m4": {
+          "used_material_nodes": 1014,
+          "low_harmonic_background_mm": 7.7728101741490905,
+          "residual_inward_mm": 0.5555131976007148,
+          "fit_rms_mm": 0.24410869464570126,
+          "harmonic_contributions_at_peak_mm": [
+            -1.227757192209867,
+            1.1306511282782594e-12,
+            7.80652564993285,
+            1.0675829249126233e-13,
+            1.19404171642487
+          ],
+          "fraction_of_phase_only_offset": 0.06670168445728829
+        }
+      },
+      "angular_quadrature_at_fixed_state": {
+        "256_to_512": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 4.440892098500626e-15,
+            "relative_to_fine": 2.5620775183014035e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 6.217248937900877e-15,
+            "relative_to_fine": 1.1764950755409674e-14
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.02145559390131968,
+            "relative_to_fine": 0.011943847650367764
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.01129598216563732,
+            "relative_to_fine": 0.02012707906717417
+          }
+        },
+        "512_to_1024": {
+          "all_ring_m2": {
+            "absolute_difference_mm": 1.7763568394002505e-15,
+            "relative_to_fine": 1.0248310073205625e-15
+          },
+          "all_ring_m4": {
+            "absolute_difference_mm": 3.552713678800501e-15,
+            "relative_to_fine": 6.722829003091197e-15
+          },
+          "outside_both_active_pads_m2": {
+            "absolute_difference_mm": 0.010805181428575672,
+            "relative_to_fine": 0.006051401218088347
+          },
+          "outside_both_active_pads_m4": {
+            "absolute_difference_mm": 0.005719861997101283,
+            "relative_to_fine": 0.010296536647204082
+          }
+        }
+      }
+    }
+  },
+  "interpretation": "Positive residual is inward of the fitted low-harmonic background. It contains all remaining angular deformation at this material ring, including any distributed higher harmonics. The all-ring and contact-excluded backgrounds and m=4 sensitivity are reported alongside m=2."
+}

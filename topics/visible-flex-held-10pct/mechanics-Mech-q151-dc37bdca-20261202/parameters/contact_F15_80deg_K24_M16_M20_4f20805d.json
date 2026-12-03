@@ -1,0 +1,48 @@
+{
+  "schema": "q151-M16-to-M20-at-signed-K24-outgoing80-v1",
+  "fixed_K": 24,
+  "target_M": 20,
+  "anchor": {
+    "kind": "K24-M16-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "954fb40c222f320dfda89ff0f30a36d290c5f9b643bde181589957fb4cfdcafc",
+    "run": "47149935428",
+    "case": "contact-F15-outgoing80-K24-M12-to-M16",
+    "source_sha": "a501e9c68dbce889a10ad1119beec817c00ce730",
+    "producer_sha256": "dd7fa9b400716e6f6ab1ad5b5abea5b38c2da4995a8c79ea01847f5cf447e2a2",
+    "receipt_path": "results/runs/47149935428/extension-1-contact-F15-outgoing80-K24-M12-to-M16/run.json",
+    "receipt_sha256": "6270fe7824c25636bf087d6f8867fb4b5069c74a3114222e48f03521f119fbd2",
+    "artifact_id": 15755651309,
+    "zip_bytes": 71197872,
+    "zip_sha256": "88308be64ff048b16fac4b11c25a3d8696b83e98ad9ade14bb0869a57c41e402",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "ad049e28ad04706cb95350933bf4d398de12d0beec213d5b17bf397f6aa66e33",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "864f57a5da0aacd1ac01cfc473cd348752b76228a716ea214ad4b3b4bcf99a76",
+    "endpoint": "completed/7e06c097961912ce9e57ac6050f486f845dc38a3289fa644ad409c43436f4314.npz",
+    "endpoint_sha256": "7e06c097961912ce9e57ac6050f486f845dc38a3289fa644ad409c43436f4314",
+    "x_sha256": "f3b31355dcdddb8aa704bb99ed0a56ff84f519de83c7d89998c205865bd92667",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.0007585537421647757,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 16,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "bca7225f10eb5cebe4d49a66df3cae9266752aab572f612f1e5240f8e5a8b46d",
+      "W_sha256": "c21409dc70bbd0f6f0169c94d6aadf8eeec0c901c8950db19902d78a91ea520a"
+    }
+  },
+  "terminal_loader_sha256": "7c7115ad0037feaefd9886a2b43948f74e150221d5eee7116e318e54a547e9b2",
+  "order_map_sha256": "468be7e0ff56e905da8a68d18b9567f7198b8b9d083650b03d556fd7664b47a4",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "scope": "The signed 80-degree K24/M16 field has passed the circumferential force, torque, membrane and bending energies and two-component amplitude comparison. The independently sampled midsurface, outside/compressive and inside/tensile strain peaks differ by 15.86%, 2.014% and 4.237%. Add only circumferential orders 17 to 20, retaining every earlier allowed column and the same G5t512 shell, 96x3072 pad quadrature, 256 penalty and 96x512 face read."
+}
