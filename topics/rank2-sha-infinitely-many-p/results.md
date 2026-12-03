@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1091（已证明）**：[同一射线的二阶二项式矩与指定射线理想类](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md)。原 raw J_λ c_λ 在精度 p^B 有阶 p^b>1 即给 p^(B−⌈b/2⌉)Ш[p∞]=0；先用 parity/CT 的四个方向杀一、二素 squarefree 类，再在真实单位上作 repeated-weight finite–singular 比较。全 m 的两个矩为幂恰是 A∈(σ−1)²V；明确的 x_ℓ=[𝔟/(m)]∈Cl_ℓ(Q(i)(E[m]))[m] 的 p 部分阶 p^a 给同一指数界。其非零素支撑无界仍待证明。
+
 - **R1090（已证明）**：[一个真实复合除点类与两个明确的基域代数整数](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md)。在一次选定的 m|ℓ+1 上取完整除点纤维及一个整 D_m，逐素投影恰为原一素导数，无外来 Euler 因子；非零分量给整个 usual Ш 的指数，亦包括分裂研究素数。两单位的幂阶精确等于 norm-one 增广商的阶，再由显式 Hilbert–90 和降到 Q(i)(E[m]) 的两个整数 R_(ℓ,t) 读取；其理想是指定 capitulation 理想的 m 次幂。尚未证明阶的素支撑无界。
 
 - **R1089（已证明）**：[原权一椭圆单位的一素导数检测整个通常初级群有限](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)。对每个充分大惰性 p，原 Ш[p∞] 有限当且仅当某有限精度 B、某允许辅助素 λ 的真实一素导数非零；其阶 p^b 给指数界 p^(B−b)。反向用同一全局矩阵高权邻近及严格 Selmer 的有限层互反，不假定原群为零。有限时任意充分大 B 有正密度辅助素给阶至少 p^(B−c)；研究素数的无穷性仍欠。

@@ -10,18 +10,20 @@
 
 ## 当前研究
 
-1. CM 超奇异路线：从最后的两中央共振平方类结果继续，核对其完整算术比较，尝试证明所需无穷素数非零。本次 R1086 已排除全部惰性素数的两项相消，并证明所有无进位高权读数首位相同；仍未排除同一个首位在几乎全部素数消失。
-2. 固定级数路线：检查 R1082 的固定有理挠点除子与椭圆对数系数公式，是否可用其真实微分方程取得无穷素数结论；不能把整个级数非零当成第 $p-1$ 项模 $p$ 非零。
-3. 通常 Selmer 路线：保持同一个辅助域上的限制、核限制与 Cassels–Tate 配对，检查辅助群有限与基域可除部分的关系，不将不同域的核与像混用。
-4. 全局代理持续对照目标、兄弟课题和原始文献审视路线。两名局部代理分别做中央值与通常 Selmer；模型按现行根规则指定。
+1. 原 full-m 椭圆单位路线：R1090 的指定代数整数已降到除点域；R1091 的二阶矩进一步给该域射线理想类 x_ℓ 的同素指数界。现在证明该指定类的非零素支撑无界，或相对单位在两个连续增广商中非零；不能以目标空间非零替代指定向量。
+2. CM 超奇异路线：R1086 已证明所有无进位高权读数共用一个首位，不能当独立试验；保留原真实低阶矩和全局高度预算，寻找付得起横向非零的输入。
+3. 通常 Selmer 路线：继续同一 full-m 源、二阶有限–奇异比较与射线理想的 Artin 读数；不同研究素数可共用辅助导子，尚无无界支撑证明。
+4. 专职全局代理持续核对目标、兄弟课题和原始文献；两个局部代理研究原单位格与通常群。模型均按根规则使用 Astra ultra。
 
 前会话报告的固定曲线 $E_{137}:y^2=x^3-137^2x$、$E_{219}$ 与 $389a1$ 的具体前沿、式子、来源均在接手快照。引用未公认来源必须补足本仓库证明。
 
 ## 本次新结论
 
+- [R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md)：原一射线二阶矩非零给整个 usual Ш 的指数 p^(B−⌈b/2⌉)；实际单位的两个连续增广商、显式 x_ℓ=[𝔟/(m)] 射线理想类亦给同素指数界。已补实际 Hilbert–90 finite–singular 比较，不预设未缩放二阶矩下降。当前横向缺口是指定 x_ℓ 的非零主部无界。
+
 - [R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md)：原一素导数统一为先于研究 p 定义的 full-m 除点纤维类 K_ℓ；非零分量给 whole usual 指数，split p 的正向亦已证明。两实际单位、norm-one 增广商及低一整层的两个明确整数 R_(ℓ,t) 给同一个整数阶。未证明其不同素因子无界；当前继续原单位的两次增广可除性和指定 capitulation 向量。
 
-- [R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)：原 weight-one 全椭圆单位的一素导数在某有限精度非零 ⇔ 原 whole usual Ш[p∞] 有限；给其完整指数界及有限时任意深度的辅助素正密度。Rubin 原稿修正 Euler 类与 raw 导数逐项比对；没有将辅助素密度误作研究 p 的无穷性。正在将各 p 分量合为一个真实复合除点导数，并寻找阶的素支撑无界。
+- [R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md)：原 weight-one 全椭圆单位的一素导数在某有限精度非零 ⇔ 原 whole usual Ш[p∞] 有限；给其完整指数界及有限时任意深度的辅助素正密度。Rubin 原稿修正 Euler 类与 raw 导数逐项比对；没有将辅助素密度误作研究 p 的无穷性。各 p 分量已由 R1090 合为真实复合除点导数，继续证明阶的素支撑无界。
 
 - [R1088](results/R1088-a-finite-high-weight-truncation-recovers-the-entire-usual-primary-group.md)：在权 k_B=1+(p²−1)p^(B−1) 的同一个有限 BK 群取两相邻截断；长度差 t_B=2 当且仅当该精度已证原整个 usual Ш[p∞] 有限。成功后删去两个顶层 Smith 长度即可恢复整个原有限群。另给一枚阶数少二的真实高权子式的有限充分证书；不要求原 Ш 为零或某二阶导数非零，无穷 p 上存在成功精度仍欠。
 - [R1087](results/R1087-the-full-weight-p-bloch-kato-group-has-the-smith-factors-of-the-critical-matrix.md)：weight-p 的有限 Bloch–Kato 群逐个 Smith 因子等于真实临界矩阵，生成元数恰为原 usual Sel_p 的维数。仅两个生成元就给原 Ш[p∞]=0，不要求临界值估值恰2。较高 Smith 因子没有转移为原 Ш 的结构；无穷素数上的两生成元上界仍欠。局部论证已绕开 Dee arXiv 版维数错字，直接用 BK 正合列证明。
@@ -34,10 +36,10 @@
 
 ## 规矩、状态和读点
 
-两库部分克隆；真实终端 git 已恢复。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
+两库部分克隆；真实终端 git 已恢复。本次 18:28 UTC 附近一次执行端 502 已退避重试恢复，暂存及提交均未丢失。根 README 的新增全局代理规则已读并执行。公开根/课题 README 全读；私库根及迁移课题 README 全读；open 全读，log 近期和 notes 接续索引已读。私库只改本课题 QUEUE 状态，研究文件只写公开库。至少每小时且发表前真 pull；每次 pull 后比较根及本课题 README，变化则先读差异；每条有意义结论单独 commit/push，非快进立即 pull --rebase 后重推，禁止 force。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：3e683c9f1677f23f3b411e5c75c43a7c48f86046；真实 pull：2026-12-03 18:26:47 UTC。
+公开已读：614e9ae6df26cc662cc15e710ed6fd0eba1db6db；真实 pull：2026-12-03 18:43:32 UTC。
 私库已读：c169fb45455a2976296f6b3a75f7b83a148b1d81；真实 pull：2026-12-03 18:11:39 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。

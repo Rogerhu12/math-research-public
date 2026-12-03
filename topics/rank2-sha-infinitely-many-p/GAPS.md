@@ -55,3 +55,7 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 一个原复合类上的整数阶
 
 [R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 已完成先选辅助 ℓ、后选研究 p 的真实 full-m 源。其每个主分量都保原一素 Euler 导数，两个坐标全局单位的 m 次幂阶与显式整数 R_(ℓ,1),R_(ℓ,2)∈Q(i)(E[m]) 的幂阶相同。若所有成功研究素数有限为 S，则在 ℓ≡3 mod4、对每个奇 p∈S∪S₀ 有 ℓ≡1 modp 的整条射线上，两整数必须是各自基域中的真 m 次幂，两个指定 norm-one 单位都在 (σ−1)V。尚未排除此处的实际幂关系。绝对理想范数本来就是 m 次幂、任意其他理想类可主化、以及目标商非零均不足以证明指定向量非零。
+
+## 同一射线的二阶矩与指定射线类
+
+[R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 用原 usual p-parity 与有限 CT 的配对因子给四个方向，控制一、二素 squarefree 导数，再从原单位直接比较重复二项式权的局部读数。其实际二阶矩的阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0；明确 x_ℓ=[𝔟/(m)] 的 p 主部同样给原群指数。因而无穷素数问题可针对这个指定射线理想，不能只找任意非平凡 ray class。失败迫两个连续 norm-one 差分，并迫 R 的根在所有 ℓ 处同步同余；尚未证明这个更强的实际可除性在任意避除有限素集后必有例外。

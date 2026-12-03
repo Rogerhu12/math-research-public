@@ -6,9 +6,9 @@
 
 [此前完整 open 逐字归档](notes/OPEN-before-fixed-original-tame-source-20261130.md)，含全部旧门、公式、未闭分支与更早归档链；归档不代表其中问题已解决。当前状态见 [HANDOFF](HANDOFF.md)、[新增结论](results.md)、[续四索引](notes/PROOF-INDEX-R1051-R1100-CONTINUATION-4.md)。以下只压缩接续入口，不更改任何原证明或否定结论。
 
-## 原权一的一素导数与横向非零
+## 原权一导数、二阶矩与横向非零
 
-[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 给每个充分大惰性 p 的有限性充要条件：存在某 B、允许辅助 λ，使原全椭圆单位 κ_(λ,B) 非零；阶 p^b 给 p^(B−b)Ш[p∞]=0。仍须证明对任意 X 可取 p>X 有这个实际导数。已有限的固定 p 可在任意充分大 B 找正密度辅助素，此条件结论不提供新的研究 p。[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 已把 full-m 完整纤维做成单一真实 K_ℓ，精确去掉外来 Euler 因子，并用 Q(i)(E[m]) 的两个明确代数整数 R_(ℓ,t) 的 m 次幂阶读取。每个 split 或 inert 非零分量都给原指数；尚未证明其不同素因子无界。现可针对指定 norm-one 单位的增广可除性及其真实 capitulation 理想求非零，不能用任意非零理想类替代。
+[R1089](results/R1089-one-arithmetic-weight-elliptic-unit-derivative-detects-the-entire-usual-primary-group.md) 将每个充分大惰性 p 的 whole usual 有限性等价为某原一素 κ_(λ,B) 非零，阶给指数界。[R1090](results/R1090-one-composite-division-fiber-class-and-two-explicit-integers-detect-the-original-primary-groups.md) 用先于研究 p 的 full-m 完整纤维构造一个真实 K_ℓ，其每个 split 或 inert 非零主部都给原群指数，并降到 Q(i)(E[m]) 的明确整数 R_(ℓ,t)。[R1091](results/R1091-the-second-binomial-moment-and-a-specified-ray-ideal-bound-the-whole-primary-exponent.md) 允许检测原 raw 二阶矩，阶 p^b 给 p^(B−⌈b/2⌉)Ш[p∞]=0；指定 x_ℓ=[𝔟/(m)]∈Cl_ℓ(Q(i)(E[m]))[m] 的 p 部分阶亦给此界。若所有 p|m 失败，则 A∈(σ−1)²V，R 的 m 次根须在所有 ℓ 处同时与 m 同余。当前要证这些指定射线理想的非零素支撑无界。任意非零类、整个目标商非零、复非零单位及固定 p 的辅助素密度均不付此命题。
 
 ## 原超奇异低阶候选已排除
 
