@@ -155,3 +155,10 @@ cb618 / cfg5f6c / wf542fd只消费47037350679的第二接受材料，完整原�
 ### 单个真实整肩首算：新解析三导、全材料二jet与对数开领（2026-12-03）
 
 [303923解析恒等式](results/the-analytic-third-entropy-derivative-and-all-angular-jets-of-the-optimal-ruling-profile.md)和f61691/43e97模块已发布。b5383e6d/45b9885a首次构造K4.15、转折宽.004的一张肩，保原解析外皮；真实可行开集cutoff含A_s/A_ss，高度饱和落在既证.045管内，两个端的对数领及动转折全二jet均读取。384端的q_ss使用新全site三次矩，非旧角差；其余旧投影/Frenet/H不重复。有限全主曲率若失败，按真实最坏标签继续改全纵/横几何，不把平面曲率预算称全厚。
+
+
+### 从两完整场区分通量抵消误差；全角新肩定义已有闭性证明（2026-12-03）
+
+3603cf/f2d38/697cdd只读原152实环，同一LF速度/真实M下比较分拆和完整WENO、独立谱/局部角导、纯背景误差与非线性权交互；另比较实际GW失配和两种径积分，不外插新PDE轨迹。若缺陷确实来自分拆抵消，将用共同离散角导的Codazzi势或新更宽真腰实现强解，不能盲加原离散层。
+
+[9e100全角闭图证明](results/a-global-shoulder-from-regionwise-feasible-rounded-rulings-and-the-original-entropy-exterior.md)补足未采角的实际定义：不可行邻域A=0，所有纵向守卫导数入II，内/外开放领与原真实图接合，整图落在已证单射管并保D上界。它只闭合实体与直径证明，不解决新全曲率/全法管或共同g。
