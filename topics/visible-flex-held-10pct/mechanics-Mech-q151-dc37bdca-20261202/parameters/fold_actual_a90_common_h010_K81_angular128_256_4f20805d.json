@@ -1,0 +1,60 @@
+{
+  "model_plan": "parameters/fold_source_center_4f20805d.json",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "actual_pair": {
+    "producer": "47180386168/1/escape-a90-original64-actual-h010-K65-to-K81/15782467046/c6e15b98f79e6ff17956c104665b14e9324b31e25e6d1d1be206ec55e0b71c92",
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "entry_sha256": "494490eeaf8c7494a3e17f3451b9a6e47cdf06225a8bbda4762c371665192fdc",
+    "report": "wall_results.json",
+    "report_sha256": "6213683f9ec9a278309fcb3a974b70d464155b4b3eba83eee3fd7c90596d6a90",
+    "states": {
+      "saddle": {
+        "field": "points/saddle/G5/states/99fd73d76ce98bb910a449efd1795abd12d11e88ee1e56c3c64f912ab0c14aa6.npz",
+        "npz_sha256": "99fd73d76ce98bb910a449efd1795abd12d11e88ee1e56c3c64f912ab0c14aa6",
+        "x_sha256": "09d3117be0e1ce175761f58fcf5b93cbdf42d73bf0af52d6482ada6bb749b49a",
+        "progress": "points/saddle/G5/progress.json",
+        "progress_sha256": "dd3b86a784fabc450cbf3a7da1b03641255c8b5ff767a96619dadcef43be8fe0",
+        "index": "points/saddle/G5/states/blocks/full_section/index.json",
+        "index_sha256": "054b352fab8c25c95491720a3d05bb22b61edf9bb140a79497214660318094e1"
+      },
+      "minimum": {
+        "field": "points/minimum/G5/states/2d9cf50915c4633dc7c7d92cbfa843ce328a2d24b2a12ca6fe5fdeefb3799052.npz",
+        "npz_sha256": "2d9cf50915c4633dc7c7d92cbfa843ce328a2d24b2a12ca6fe5fdeefb3799052",
+        "x_sha256": "0502c02bf25f692c6acc86eb72ba6b794a822f22f54661d03ee4f0d60627f834",
+        "progress": "points/minimum/G5/progress.json",
+        "progress_sha256": "02d644e1b5de952cd4e0638aafd10fd50bb699c26e4f86ab537bfc61c95c3e45",
+        "index": "points/minimum/G5/states/blocks/full_section/index.json",
+        "index_sha256": "5030723186f3b18c6ba1aa56092c594652e30ec9815a9e111e8cf10b674e97e1"
+      }
+    },
+    "manifest_sha256": "917767829f9019a6582983103f03001fb48383994c8fdcd1ec7dcbaa8ed5b0db"
+  },
+  "existing_H0": {
+    "producer": "47180386168/1/escape-a90-original64-actual-h010-K65-to-K81/15782467046/c6e15b98f79e6ff17956c104665b14e9324b31e25e6d1d1be206ec55e0b71c92",
+    "source_sha": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+    "entry_sha256": "494490eeaf8c7494a3e17f3451b9a6e47cdf06225a8bbda4762c371665192fdc",
+    "manifest_sha256": "917767829f9019a6582983103f03001fb48383994c8fdcd1ec7dcbaa8ed5b0db",
+    "identity": "b3172dd6253d6be1c74bf5da06e99e6ea582a62ac791d942bcf8583a3a7289a4",
+    "matrix_sha256": "63eb4fcbe50b03d500c3319071ceb4a1c9e642c12a3c8b5df16b59c50133bb66",
+    "spatial_output": "K81_natural_reference.json",
+    "spatial_output_sha256": "b06bf21c72296e9db814313385f602706f8ca745f76acb29f0faebdce066b64a",
+    "index_sha256": "99b5720cd6ce7138abb92c12c313c374a2bd219f3b5da7b1c78140c475e5536a"
+  },
+  "operators": {
+    "scripts/fold_true_common_wall_root_inputs_4f20805d.py": "5e3cdf1689236d9555ba342814a9cc3006a9c7e793400a36a77dc9006e06660e",
+    "scripts/fold_original_ring_fixed_wall_branches_4f20805d.py": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "scripts/fold_original_K65_branch_to_wall_inputs_4f20805d.py": "8c71571017e0f04ad02c5f4410ea9b2c08e63c344fc8c66a6d100865f2963a99",
+    "scripts/fold_a90_ring_pair_existing_arrays_4f20805d.py": "7b665d27288094d08445f6e066b0af8e808b30a00b77592909be1236e84ed7b0",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/free_shell_source_angular_half_4f20805d.py": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "scripts/fold_source_blocks_4f20805d.py": "5bf9ef5351f9d6fcb8779dc47d4825b0318051c7266d7ac3dc528a8950f3c267",
+    "scripts/amplitude_radial_finish_4f20805d.py": "ffc54244a8f9ad84581548ebb1ae0d0ca4b336aea3380c43f6383c280e223463",
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/amplitude_radial_equilibrium_4f20805d.py": "fb4436dcedd425a3856973e361a68fe3b3adbfee41ce9d72766f90afdf2e99d6",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5"
+  },
+  "h_mm": 0.01,
+  "K": 81,
+  "degree": 90,
+  "scope": "Read the two signed K81 fields at the same absolute 0.010 mm. Reuse G5 even derivatives and the signed K81 natural metric. Combine odd and even complete gradients before testing stationarity. The deformed spectrum and spatial barrier comparison are independent checks."
+}

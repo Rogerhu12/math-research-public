@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free-75-K24-M8-measured-finer-pads",
+  "script": "contact_thin_fixed_K24_measured_fine_pad_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_free_75_K24_M8_finer_pad_4f20805d.json",
+    "--plan-sha256",
+    "3f307fbe73cec5e0898d8ecf1e95fdf1638801f27f2eba17621757e5f6c9fa5d",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}

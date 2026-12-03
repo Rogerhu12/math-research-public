@@ -1,0 +1,12 @@
+{
+  "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+  "job": "H150-h020-actual-L2-positive-i3-to12",
+  "archive_bytes": 4558025,
+  "source_sha": "ed6927c738519820a4a5e6b411cbbebdbf52cab7",
+  "script_sha256": "a29a43061d9ce6476e2e9e1e536ac51857aaef16b1a808f7f1cb0dd64b5c956c",
+  "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+  "summary_sha256": "7221f1ff966b52a37bcf2afcb802787155d60c2379d9bda7c5efcc5543b15009",
+  "physical_plan": "parameters/amplitude_H150_h020_actual_positive_i3_to12_4f20805d.json",
+  "physical_plan_sha256": "b8d2b838d14337fd9d90782904e2f65c1d10154f429c8d81101a55a3ce2f0991",
+  "result_basename": "free_shell_H150_h020_four_actual_i3_to12_received_4f20805d"
+}

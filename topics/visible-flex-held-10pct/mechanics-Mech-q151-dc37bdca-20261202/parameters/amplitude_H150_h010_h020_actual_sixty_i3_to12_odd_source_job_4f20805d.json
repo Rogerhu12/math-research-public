@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "H150-h010-h020-sixty-actual-i3-to12-shared-odd-orbit",
+      "script": "amplitude_actual_registered_path_groups_source_orbit_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_h010_h020_actual_sixty_i3_to12_odd_source_4f20805d.json",
+        "--plan-sha",
+        "c476a0cecc1efe5fd5418dfa3f0c1f85986c95203154077fb79b521aacbf0bf3",
+        "--minutes",
+        "263"
+      ]
+    }
+  ]
+}

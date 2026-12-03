@@ -525,3 +525,9 @@ D150/.6新增60°、90°共40个双源驻点，五角i1至i23的115个内点及5
 第59批源 `08135df36946e9306a8031418daa6b1d492777b2`、[PR66](https://github.com/Rogerhu12/math-research-public/pull/66)，普通合并 `8256d58f543dd5bdef4c200d7d70c58d652b43f9`，[Actions #65](https://github.com/Rogerhu12/math-research-public/actions/runs/47227661233)。本批手持源 `32229b6a41407d6504792996f381ae974d9ab4f2`、自由壳源 `9f6fd40f088af8c25c1ef4c0ffd021c0c49735aa`，六个新作业与接收的既有实场分开登记。[本批请求](parameters/extension_jobs_4f20805d_batch60.json) · [物量、来源与待核范围](results/extension_progress66_second_cycle_material_release_and_absolute_barriers_4f20805d.json)。
 
 H150/.4固定75°K24、软指270°细垫K20，.6固定80°M28、.8固定同步返310°K16各从真实父取得同面网相邻量。保留全部三层应变、两指力及真实位移、上下源矩和完整本级谱。自由壳登记H150/.6 M13满端双源角、D150三方位60场实角积分以及90°/K81在固定h=.010 mm的真实谷鞍；各自尚未过门的分量保留。0.2 mm第二圈、K16两释放、M13定幅谱、共同h=.005 mm势垒空间与另外48场源角读取均待各自实际返回。
+
+### 2026-12-04 07:35（Asia/Taipei） 第61批，手指接触面积及真实薄壳谷鞍源角
+
+第60批源码 `90a935cdd7d0edbda06301d81ab9f1baadfe82a9` 经PR67普通合并，合并提交 `62c74df5680e84d51814adb2c8e6bcad26ece337`，Actions #66/run47228614340。公开仓23:26 UTC实际pull；私仓23:30 UTC实际pull至 `3392e9fdf8f63944504c4bc19dd8b2dd65021d57`，两仓根README未变。23:31 UTC用两个已有公开快照核对协作者4份结果目录对象和9份笔记对象，路径及Git对象均相同。
+
+同一H150/.8软指270°实场的细指垫手力、幅及三层峰通过，接触面积差3.9272%；本级最低活动侧特征值为正，但两指扰动跨活动集，稳定性仍未决。共同h=.005 mm的K65谷鞍角积分测得85.00380%的垒比，角步对垒的相对影响2.95×10⁻¹¹；鞍中面与内面峰仍超2%。 H150/.2五角各自有i11和i12实场，按本支延拓55个后段控制。首批47个场中的五个中面峰另测512角，含材料迹均过。 [本批6个作业](parameters/extension_jobs_4f20805d_batch61.json)。

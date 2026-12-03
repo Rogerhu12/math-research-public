@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-soft-270-K20-to-K24-on-fine-pads",
+  "script": "contact_soft_K20_K24_same_fine_grid_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_soft_270_K20_K24_on_fine_pads_4f20805d.json",
+    "--plan-sha256",
+    "d6c7899dbe995f7b6d4070d6a5621db100ec87c79176f2f99a45c32efb22d429",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
