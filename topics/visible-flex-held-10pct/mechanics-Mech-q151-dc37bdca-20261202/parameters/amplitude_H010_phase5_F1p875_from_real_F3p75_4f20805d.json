@@ -1,0 +1,33 @@
+{
+  "schema": "q151-phase5-source-F3p75-to-F1p875-v1",
+  "source": "47069575178/1/H010-F3p75-K41-theta256-and-original-two-archive-reception/15701599829/9abe35c350bb687469d70b2cba817c42b128b1e8944ea9c84ea005511016aa24",
+  "source_receipt_sha256": "66a7c77af8f71b75a7a970e64f1912c3eea035f09f1dc3c07aa15edaeefe7c10",
+  "source_theta_sha256": "6796595a6a02d39eadad9a20e5bf0ccce2b51b7352e0b76de10e17851220c58a",
+  "source_script_sha256": "21f6fbb78c46a952b46554485e272b52fe8f812d08e2d0f69a740e6ff01c796e",
+  "member": "states/K41_corrected.npz",
+  "npz_sha256": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7",
+  "x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+  "contract": "5207754ac960a3203bc128462310e7140c803fd303563f6ea12d1c86f388d512",
+  "native": [
+    48,
+    128,
+    41,
+    5
+  ],
+  "spacing": 3.75,
+  "h_mm": 0.1,
+  "degree": 5,
+  "scale": 1,
+  "C0_mm": 8.977422205948898,
+  "material": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "geometry_sha256": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d",
+  "existing_FFT_frozen": true,
+  "scope": "One exact nested refinement of the original 256-mode material phase orbit at fixed H150/h=.1/K41/M5/alpha5 and the original two 48x128 control rings. Check all 48 physical half-step directions in six jets and natural energy. Only correct an actual residual beyond the existing gate.",
+  "new_spacing": 1.875,
+  "single_probe_receipt": "results/free_shell_H010_K41_single_true_F5_received_4f20805d.json",
+  "single_probe_sha256": "740fe7dc54b5939bca1f1b7854e0a8ba6ec878ce8e49bda8eaaaec8b9a71e7b6"
+}
