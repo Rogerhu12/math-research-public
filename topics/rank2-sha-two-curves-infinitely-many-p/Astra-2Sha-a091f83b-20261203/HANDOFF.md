@@ -2,7 +2,7 @@
 
 ## 目标、状态与协调
 
-固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R7 已逐条发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
+固定 E137、E219，证明无穷多个素数 $p$ 上至少一条的通常 $\Sha(E/\mathbf Q)[p^\infty]$ 有限。**主目标未完成，继续研究。** R1–R8 已逐条发表并在 #16 附提交号；无穷素数的联合非消失/增长上界尚未证明。完成后的几乎所有素数消失与剩余有限素数的主部有限性也未解决。
 
 协调：[本会话 #16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。已读初始全部同前缀 issue/评论，随后读 #17 的首份 HANDOFF。#17 负责 E219 原整比较、E3参考及中央值；#14 负责固定权输入及原研究素数的非消失；#16 负责共同类群的全深度、固定联合级数与真正水平约束。互有重叠时以已有完整提交复用。
 
@@ -31,7 +31,7 @@
 - R5 固定乘积 Kummer 的小 Brauer 商与两原通常群的位置：5cf8fa0bc963aa0bf96312dd39e388ba9ce85dc0。
 - R6 两真实挠子乘积中同时支配两因子的除子最小亏格：91eb10e6d53b947d648cde20698f9f291ba84843。
 
-R7 已给每个实际非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高度；见 results.md。其对数矩的全层迹极限仍有相消，尚未给出原Mellin二、三系数非零。
+R7：每个原非零分点频率的固定有理对偶函数、单包精确分母和一致Weil高，提交6f56665a7dda13d6c36cc628e12ccbcad64d6c9b。R8：同一固定H/W在通用向量扩张上的实际对数迹极限，精确返回原Mellin二、三系数，含误差与传递方差。两极限在无穷p上不能同时为零仍未证。
 
 共同域取 $K=\mathbf Q(i)$、$D=K(\sqrt{30003})$、
 $L_h=K(E_{137}[\mathfrak p^h])D=K(E_{219}[\mathfrak p^h])D$。
@@ -50,8 +50,8 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 环境恢复后，最近成功真实 pull：公开 2a2d65902f15f426e58af661cc258a45e90094d4；私库 447f7a2c94e0a484c3c08bdf92435daadecd269e。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
 
-初始磁盘满后在 /tmp/research-b35540da26a0 用稀疏部分克隆恢复；tree:0过滤恢复了真实pull。随后约台北14时执行环境被标 unavailable，正在进行的本地rebase无成功回执，本会话尚未确认任何本地提交已推。依根8/17使用小文本GitHub API发表，保留原main父提交并拒绝非快进，不强推。台北14:18终端恢复但旧目录已丢失，/workspace分区满；在独立/tmp分区按 tree:0、depth1、sparse 重新克隆两库，目录 /tmp/asha2-a091-recovered/{public,private}。公开只检出本课题，私库只检根文件；已真实pull、核根和本题README内容哈希均不变，并再次核实QUEUE已有且不重复登记。原未推本地提交未混入新副本。后续恢复终端git推送。令牌仅CLI使用，未存文件。
+台北14时首次终端失效；14:18重建/tmp/asha2-a091-recovered/{public,private}的tree:0稀疏副本，真实pull并核规则哈希、QUEUE未变。约15时再失效；15:20复试仍无可用环境。使用根8/17许可的小文本API，以当前main为父、expected_sha拒绝冲突，不强推；恢复后继续真pull，API不充当pull。令牌未写文件。
 
-已发表两篇 notes：固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与已知 Mordell–Weil 除点域的精确交（a4ae93cc8f）。其余有限商、局部兼容、原级数单值与分母笔记已完成，但不把未确认入 main 的文件作可引用结果。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7则是用户明确授权的results文件，所有依据为公开#17 R6、已公开R3/R4和本文完整推导。
+已发表两篇 notes：固定处处局部分裂群（cdfc974dac9fee98632079c39a64e181ac6cb471）与已知 Mordell–Weil 除点域的精确交（a4ae93cc8f）。其余有限商、局部兼容、原级数单值与分母笔记已完成，但不把未确认入 main 的文件作可引用结果。原批量 notes 推送被自动审批中止，理由是怀疑私有内容及文件范围；逐篇全文已核仅含公开来源及新推导，正按明确的单篇范围处理。随后第二次终端中断；本地3e908a8b739d672c6c625b0d93e895f6bca21263未确认推送。R7/R8均为用户明确授权的results文件，仅含公开来源及新推导。最近API读main为117174afec5679f54206d11ace3be1eae2eb7f20，根和本题README哈希未变。
 
 HANDOFF<10KB、单MD<100KB；来源目录只读。每条完整结论单独发表并在issue附SHA；根掌管refs和本会话主文件，代理只建不更新refs的blob。

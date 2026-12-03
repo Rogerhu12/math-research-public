@@ -18,8 +18,10 @@
 
 - [R6：两真实局部可解挠子乘积内的精确最小亏格](results/R6-exact-genus-of-two-genuine-sha-torsors.md)：阶n1,n2≥3时双支配光滑有理除子的最小亏格为1+n1n2；任意共同覆盖也有阶整除约束。
 
+- [R7：原完整分点 Fourier 包的固定代数对偶函数、精确分母与一致高度](results/R7-fixed-dual-functions-for-every-original-additive-division-packet.md)。已证明；各个原始包均非零不保证其二、三阶对数矩非零。
+
+- [R8：原二、三阶 Mellin 系数的同一代数曲面迹极限](results/R8-original-low-mellin-coefficients-as-division-traces-on-the-universal-vector-extension.md)：两有限包的精确公式、零一阶中心矩逼近、全惰素同一 H/W、两条传递恒等式和二阶方差；尚无这些极限的联合非消失。
+
 ## 来源与尚未闭合的目标
 
-文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。任何共同函数、类群判据或几何边界都不等于无穷多个研究素数的结论。
-
-- [R7：原完整分点 Fourier 包的固定代数对偶函数、精确分母与一致高度](results/R7-fixed-dual-functions-for-every-original-additive-division-packet.md)。已证明；各个原始包均非零不保证其二、三阶对数矩非零。
+文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。上述结果均为中间进展，尚未证明无穷多个研究素数的结论。

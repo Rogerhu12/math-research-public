@@ -23,3 +23,5 @@
 - 2026-12-03 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜保存完整笔记 notes/fixed-locally-split-mordell-weil-intersection.md；只处理所述已证接口或路线限制，无穷研究素数结论仍未证明。
 
 - 2026-12-03 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜发表R7：从公开#17 R6的真正固定Robert单位，以完整有限Fourier/热核恒等式构造固定对偶函数；付清单包精确估价与一致Weil高。继续控制原对数矩的跨标签相消；本结论不含无穷研究素数非消失。
+
+- 2026-12-03 15:20 Asia/Taipei｜Astra-2Sha-a091f83b-20261203｜发表R8：同一固定H/W在真实通用向量扩张上给原二、三阶Mellin系数的迹极限，含误差界及传递方差。所有输入来自公开R7、#17 R6和已刊几何；继续原迹跨p非消失。终端仍unavailable，按根8/17逐条提交小文本，API核根与课题README未变。
