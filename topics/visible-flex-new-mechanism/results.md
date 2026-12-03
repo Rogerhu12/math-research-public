@@ -146,3 +146,6 @@
 
 
 [一个横截流认证整个正负法向管](results/R938-a-transverse-flow-certifies-the-entire-signed-normal-tube-of-a-closed-surface.md)：|κ|<1/r且所有平行面与同一完整流横截时，每张图的覆盖为一层，同轨参数严格随偏距增加，故全法管单射与reach≥r。正定线性流或单调奇轴向场只需内偏距−r的一条支撑不等式；有限网的可行窗口本身仍不是连续证书。
+
+
+[三个真实J12入口的全频可和误差已实际有向通过](results/R938-measured-summable-Fourier-errors-of-all-three-true-J12-inlet-traces.md)：run47098297244的ell/m/n全Wiener差分别<.050231/.002110/.000150，包含全部无限真尾，名义别名余量≤1.385e−30。桥中误差需要相应冻结算子，[有符号三分量传递式](results/R938-the-signed-high-frequency-response-of-the-returned-J12-hard-seam.md)给旧cf29高k层的准确关系，不转借新径函数。
