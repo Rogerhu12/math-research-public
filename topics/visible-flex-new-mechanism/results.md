@@ -524,3 +524,6 @@
 
 
 - [熵三阶解析导与最优整肩的完整二阶材料微分](results/the-analytic-third-entropy-derivative-and-all-angular-jets-of-the-optimal-ruling-profile.md)：全site三次中心矩经真实对偶Jacobian给D³S；从旧真端六jet恢复q_ss，并隐式求λ_s/λ_ss与全z二导。不把192站差分当原曲面的真纵导；连续厚度仍须另验。
+
+
+- [局部端可行区生成全闭真实肩](results/a-global-shoulder-from-regionwise-feasible-rounded-rulings-and-the-original-entropy-exterior.md)：全角C²守卫将不可行角区留回旧肩，保全部A_s/A_ss；固定高度饱和、双开领和既证单射管给真实闭嵌入、同D上界及保护带不动。若端饱和激活，不借需要公共一阶jet的O(1/M)界。
