@@ -80,7 +80,11 @@ class Fourier:
         self.c=a*(weights*np.exp(-1j*k*origin));self.k=k
 
     def at(self,u,j=0):
-        shape=np.shape(u);u=np.ravel(u)
+        shape=np.shape(u)
+        if len(shape)==2 and shape[0]>1 and np.all(u==u[:1]):
+            v=self.at(u[0],j)
+            return np.broadcast_to(v[...,None,:],(*v.shape[:-1],*shape))
+        u=np.ravel(u)
         a=(self.c*(1j*self.k)**j).reshape(-1,len(self.k))
         # Avoid a full grid-by-modes temporary in the frozen fine reads.
         out=np.empty((len(a),len(u)))
@@ -89,10 +93,6 @@ class Fourier:
             out[:,ids]=(a@np.exp(1j*self.k[:,None]*u[ids])).real
         return out.reshape((*self.c.shape[:-1],*shape))
 
-    def jets(self,index,angle):
-        # All terms are derivatives of the same finite scalar position field.
-        return chain(angle,self.at(angle[0])[index],self.at(angle[0],1)[index],
-                           self.at(angle[0],2)[index])
 
 
 def wrap(v):
@@ -155,16 +155,6 @@ def value(field,angle):
     return np.stack([chain(angle,v[i],d[i],dd[i]) for i in range(3)])
 
 
-def interpolate(x,L,R):
-    # Quintic Hermite interpolant of the endpoint value, first and second traces.
-    h0=[1.,0.,0.,-10.,15.,-6.];h1=[0.,1.,0.,-6.,8.,-3.];h2=[0.,0.,.5,-1.5,1.5,-.5]
-    y=given(1.+0*x[0])-x
-    out=0.
-    for i,h in enumerate((h0,h1,h2)):
-        out=out+product(polynomial(x,h),L[i])+(-1)**i*product(polynomial(y,h),R[i])
-    return out
-
-
 class Bridge:
     """Separate physical flow radius, invariant height and increasing material azimuth."""
     def __init__(self,left,right,t0,t1,options):
@@ -177,7 +167,12 @@ class Bridge:
             reserve=min(center.min(),np.min(E[1]-w*abs(E[2])),np.min(F[1]-w*abs(F[2])))
             if reserve>1e-5:
                 self.width=w;break
-        self.report=dict(sampled_min_height_gap=float((F[0]-E[0]).min()),chosen_width=self.width,
+        self.field_width=options['field_width']
+        FL=left.field.at(angle);FR=right.field.at(angle)
+        while self.field_width>.004 and max(np.max(self.field_width*abs(FL[1])+self.field_width**2*abs(FL[2])/2),
+                    np.max(self.field_width*abs(FR[1])+self.field_width**2*abs(FR[2])/2))>1.3:
+            self.field_width*=.75
+        self.report=dict(field_width=self.field_width,sampled_min_height_gap=float((F[0]-E[0]).min()),chosen_width=self.width,
                          coarse_positive_center_and_rim_speed=float(reserve))
         if self.width is None:raise ValueError('No positive sampled two-ended invariant-height speed')
         self.freq=np.array(options['frequencies']);self.nb=options['radial_modes']
@@ -198,7 +193,7 @@ class Bridge:
         env=product(product(product(x,x),x),product(product(y,y),y))*64.
         return x,U,ph,env
 
-    def jets(self,t,u,z):
+    def jets(self,t,u,z,coordinates=False):
         x,U,ph,env=self.prepare(t,u);one=given(1.+0*x[0]);y=one-x
         def family(offset,freq,angle,sine=False):
             out=given(0*x[0]);rq=x*2-one
@@ -221,9 +216,13 @@ class Bridge:
         eta=l[0]+product(c,x)+product(l[1]-c,j0)+product(l[2],j1)
         eta+=product(r[1]-c,given(0*x[0]+w/2)-k0)-product(r[2],given(0*x[0]+w*w/7)-k1)
         dh,p=family(p,self.freq,ph);eta+=dh
-        z0=interpolate(x,value(self.l.field,ph),value(self.r.field,ph))
+        lf,rf=value(self.l.field,ph),value(self.r.field,ph);sw=smooth(x)
+        z0=product(one-sw,lf[0])+product(sw,rf[0])
+        z0+=product(one-smooth(x/self.field_width),product(x,lf[1])+.5*product(product(x,x),lf[2]))
+        z0+=product(one-smooth(y/self.field_width),-product(y,rf[1])+.5*product(product(y,y),rf[2]))
         dz,p=family(p,self.freq,ph);z0+=dz
         if p!=len(z):raise ValueError('Control layout mismatch')
+        if coordinates:return ph,eta,z0
         M=radial_limit(eta,self.L,self.lam)
         if np.max(z0[0])>5. or np.min(z0[0])< -32.:raise ValueError('Degenerate flow radius or numerical room')
         lr=M-exp(z0);R=exp(lr)
