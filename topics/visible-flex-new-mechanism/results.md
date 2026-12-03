@@ -181,3 +181,10 @@
 [三项真实端迹的连续最大范数Codazzi延拓](results/R938-a-continuous-supremum-norm-Codazzi-extension-from-the-three-true-rim-errors.md)用H¹缩放核与平方可和余项给完整高频全段界，不消耗输入角导。原峰值所需新p常数、低模相容与非线性Gauss不在此引理内。
 
 [原bf5e两闭族全部相位](notes/bf5e-all-material-labels-and-all-phases-are-strictly-below-thirty-percent.md)的材料比严格≤15800000/59594551<.265125。原肩11已付圈加有向角尾及圈间速度、完整帽桥界覆盖整个M；撤下原样转用/延长相位的30%路线，不撤下不同物理输入。实际47104680086及证书费用见note。
+
+
+## 2026-12-03 · 自由经向整体闭合表述与跨赤道正盘
+
+[Volterra共同经向](results/a-free-meridian-volterra-chart-eliminates-the-whole-angular-mean-gauss-and-selects-its-positive-cap.md)由完整给定n解p,v,M,Q,L；两Codazzi与每个真实半径的平均Gauss恒成立，剩完整零均值Gauss和真实端口匹配。P,V决定真材料正盘R/α；真闭左圈使平SE3连接在整柱单值，全部三迹给C²缝。
+
+[跨赤道完整正盘](results/positive-round-material-caps-with-small-shear-extend-across-the-equator-and-fit-expanding-outlets.md)在半转类证明任意0<α<π的局部小剪切Robin分支；包括半球、扩张的出口。证明逐模消核及指数0、极点与完整正盘真实嵌入；不假定当前J12口在定量邻域内，不省全圈和标量匹配及全闭厚度。
