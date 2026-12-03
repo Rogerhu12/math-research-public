@@ -124,17 +124,13 @@ def open_collar(old,new,t,length,d0,m):
     good = (x>0)&(x<1)
     y = x[good]
     u = 1/(1-y)-1/y
-    active = abs(u)<100
     c = expit(u)
-    c1 = np.zeros_like(c); c2 = np.zeros_like(c)
-    ya = y[active]
-    up = 1/(1-ya)**2+1/ya**2
-    upp = 2/(1-ya)**3-2/ya**3
-    ca = c[active]
-    # expit(-u) retains the small tail on the positive side.
-    prod = ca*expit(-u[active])
-    c1[active] = prod*up
-    c2[active] = prod*((1-2*ca)*up*up+upp)
+    log_y = np.log(y); log_one_minus_y = np.log1p(-y)
+    log_gp = -abs(u)-2*np.log1p(np.exp(-abs(u)))
+    log_up = np.logaddexp(-2*log_y,-2*log_one_minus_y)
+    c1 = np.exp(log_gp+log_up)
+    c2 = ((1-2*c)*np.exp(log_gp+2*log_up)
+          +2*(np.exp(log_gp-3*log_one_minus_y)-np.exp(log_gp-3*log_y)))
     chi[good] = c
     cp[good] = -c1*inward[good]/(m*d[good])
     cpp[good] = c2/(m*d[good])**2+c1/(m*d[good]**2)
