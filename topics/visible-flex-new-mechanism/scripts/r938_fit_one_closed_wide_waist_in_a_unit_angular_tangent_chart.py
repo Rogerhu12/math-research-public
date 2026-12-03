@@ -203,6 +203,7 @@ class View:
         self.bulk=(~left)
         rise=smooth(self.t-seed.B,.60)
         self.polar=product(rise,[self.r,-np.ones_like(self.r),np.zeros_like(self.r)])
+        self.polar_quadratic=product(rise,[self.r**2,-2*self.r,2*np.ones_like(self.r)])
 
     def profiles(self,c):
         seed=self.seed
@@ -227,10 +228,13 @@ class View:
         C=c[:2*NROW*MODES].reshape(2,NROW,MODES)
         # Scalar fields and their derivatives are all evaluated before thinning.
         sin=self.sin;co=self.cos;p,z=self.profiles(c)
+        pole_H,pole_a=c[-2:]
+        phi2=-pole_a*pole_H*sin[0]/2-pole_a**2*sin[1]/4
+        phi2u=-pole_a*pole_H*co[0]/2-pole_a**2*co[1]/4
         ph=[];be=[]
         limit=3 if full else 2
         for j in range(limit):
-            ph.append(self.ph[j]+(self.basis[j]@C[0])@sin)
+            ph.append(self.ph[j]+(self.basis[j]@C[0])@sin+self.polar_quadratic[j][:,None]*phi2)
             be.append(self.eth[j]+(self.basis[j]@C[1])@sin+c[-1]*self.polar[j][:,None]*sin[:1])
         phi=ph[0];a=be[0];s=np.tanh(a);w=1/np.cosh(a)
         if np.max(abs(a))>25:raise ValueError("Tangent elevation left the numerical chart")
@@ -250,7 +254,7 @@ class View:
                   centroid_closure=np.max(abs(e.mean(axis=1)),axis=1),
                   field_range=[float(np.max(abs(a))),float(np.max(abs(phi)))])
         if full:
-            dU=1+self.phiu+(self.basis[0]@C[0])@co
+            dU=1+self.phiu+(self.basis[0]@C[0])@co+self.polar_quadratic[0][:,None]*phi2u
             dV=self.ethu+(self.basis[0]@C[1])@co+c[-1]*self.polar[0][:,None]*co[:1]
             eu=vector(-w*s*dV,w*dU,w*w*dV)
             ett=vector(w*((s*s-w*w)*be[1]**2-s*be[2]-ph[1]**2),
@@ -277,6 +281,7 @@ def geometry(data,ix,ju,times,total):
     return X,T,e,N,area,E,F,G,k,eu
 
 def pick_sites(whole,num):
+    if num%4 or whole%num:raise ValueError("Uniform quarter-phase grid must divide the primitive grid")
     return np.arange(0,whole,whole//num,dtype=int)[:num]
 
 def initial():
@@ -326,7 +331,8 @@ def controls_read(c):
                 shape_float_count=int(2*NROW*MODES),center_float_count=NROW,
                 independently_shared_log_radius=c[-8:-3].tolist(),pole_height=float(c[-3]),
                 pole_mean_shape=float(c[-2]),pole_anisotropy=float(c[-1]),
-                pole_intrinsic_K=float(c[-2]**2-c[-1]**2),tail_length=TAIL)
+                pole_intrinsic_K=float(c[-2]**2-c[-1]**2),
+                pole_horizontal_sin2_sin4=[float(-c[-2]*c[-1]/2),float(-c[-1]**2/4)],tail_length=TAIL)
 
 def fit_layout(seed,nrad,nint,nobs):
     s=np.unique(np.r_[np.linspace(0,seed.B,max(9,nrad//3)),seed.A,seed.B,
