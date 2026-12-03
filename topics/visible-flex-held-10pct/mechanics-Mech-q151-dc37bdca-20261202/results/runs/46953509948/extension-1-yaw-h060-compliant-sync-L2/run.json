@@ -1,0 +1,59 @@
+{
+  "attempt": "1",
+  "case": "yaw-h060-compliant-sync-L2",
+  "job": {
+    "args": [
+      "--mode",
+      "yaw",
+      "--source-run",
+      "46926975423",
+      "--source-case",
+      "contact-h060-compliant-sync-L2",
+      "--source-commit",
+      "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "--source-receipt-sha",
+      "780ee237afa96dcb57c06ce375d2de45fe742f48f5e85491b0977ffb320182f0",
+      "--artifact-id",
+      "15642571593",
+      "--zip-sha",
+      "8e2d8c4207ee09dce5acf5aa985cfbaeee9622460232e3a2d86048ddc31c6124",
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--out",
+      "{out}",
+      "--budget-minutes",
+      "300",
+      "--indices",
+      "all",
+      "--curvature-indices",
+      "0,9,18,72"
+    ],
+    "name": "yaw-h060-compliant-sync-L2",
+    "script": "contact_archive_audit_4f20805d.py"
+  },
+  "outputs": {
+    "archive_audit.json": {
+      "bytes": 3133,
+      "sha256": "c5ca462003dd2da235874475294e692d26466e39b003a0aedad06e8a2957ffc6"
+    },
+    "yaw.json": {
+      "bytes": 325525,
+      "sha256": "7cbc795eb7ec127d1271329d26556234085ec95db89146bd161216114d51cd6b"
+    }
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "7b49240be118927c6081ac4eb2e18f1d5bdf4c2ec80c32acf7375c59eb0078b6",
+  "run_id": "46953509948",
+  "script_sha256": "5eb54a8273402758767344f753bae9f41bd1e5dacfaf0bf9ca387dc5030c9911",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "ec322244797d24ce08ba07fecd62ff6b347c6af8"
+}
