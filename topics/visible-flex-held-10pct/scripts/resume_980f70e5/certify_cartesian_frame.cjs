@@ -64,12 +64,12 @@ async function run(args){
   const nextE=E+upq(epsF,width),nextX=X+upq(E+epsX,width)+upq(epsF,width.mul(width).div(new Q(2n)));
   const radiusSquared=values.slice(0,3).map(x=>p.mul(x,x)).reduce(p.add),radiusHat=sqrtUp(max(0n,p.range(radiusSquared)[1])*S);
   const nominalSupport=values.slice(0,3).map((x,j)=>p.mul(x,values[j+9])).reduce(p.add),supportHat=p.range(nominalSupport)[0];
-  const support=supportHat-nextX-p.productUp(radiusHat,nextE),radius=radiusHat+nextX;
-  largestRadius=max(largestRadius,radius);lowestSupport=lowestSupport===null?support:min(lowestSupport,support);E=nextE;X=nextX;last=right;done=ordinal+1;
-  const record={cell:ordinal,original_cell:cell.original_cell,subcell:cell.trial_subcell,left:cell.left,right:cell.right,frame_error:E,position_error:X,frame_residual:epsF,position_residual:epsX,trial_radius_upper:radiusHat,trial_frame_support_lower:supportHat,radius_upper:radius,frame_support_lower:support,scale_bits:240};
+  const supportLower=supportHat-nextX-p.productUp(radiusHat,nextE),radius=radiusHat+nextX;
+  largestRadius=max(largestRadius,radius);lowestSupport=lowestSupport===null?supportLower:min(lowestSupport,supportLower);E=nextE;X=nextX;last=right;done=ordinal+1;
+  const record={cell:ordinal,original_cell:cell.original_cell,subcell:cell.trial_subcell,left:cell.left,right:cell.right,frame_error:E,position_error:X,frame_residual:epsF,position_residual:epsX,trial_radius_upper:radiusHat,trial_frame_support_lower:supportHat,radius_upper:radius,frame_support_lower:supportLower,scale_bits:240};
   fs.writeSync(out,JSON.stringify(record,(_,x)=>typeof x==='bigint'?x.toString():x)+'\n');fs.fsyncSync(out);
   atomic(cp,{identity,cells:done,E,X,largestRadius,lowestSupport,right:pair(last),rows_sha256:sha(rp)});
-  process.stdout.write(JSON.stringify({cell:done,radius:decimal(radius),support:decimal(support,false),frame_error:decimal(E),position_error:decimal(X)})+'\n');
+  process.stdout.write(JSON.stringify({cell:done,radius:decimal(radius),support:decimal(supportLower,false),frame_error:decimal(E),position_error:decimal(X)})+'\n');
  }
  fs.closeSync(out);fs.closeSync(cart.fd);
  const complete=last.cmp(physicalEnd)===0;
