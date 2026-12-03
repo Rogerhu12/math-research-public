@@ -650,3 +650,5 @@
 - [R373. 实际帽边界位置紧性给完整C²根拼接](results/R373-actual-cap-position-compactness-yields-a-complete-C2-parabolic-join.md)：R371真帽在simple根的统一II界；实际rim集趋真Γ+一次conormal选支推出全frame，凸投影/正Lip距离系数付Le–Savin C²边界，再由Gauss补全二jet。所需零位置差候选序列仍未构造。
 
 - [R374. 真闭C² oscillator reference及全部共振jet](results/R374-a-closed-physical-oscillator-reference-and-its-complete-resonant-jets.md)：实际r=1/w、y′=w⁻²给完整W″+n²(.5−t²)W；n=8j+2全共振，含n2的真C²极端及恒弧无限和。另去n2变体给全频二阶radial metric jet；均未给有限精确等距。
+
+- [R375. 真闭oscillator metric的全部非线性谱图](results/R375-a-genuine-nonlinear-complete-spectral-chart-of-closed-oscillator-metrics.md)：真实径向L²控制的slope/mean/全部ℓ² moment有有界右逆，有限低行全保；实际Volterra与正端Riccati付全非线性解析图，可仅挪n2或保持它。控制的是新metric上的完整线性嵌入谱，非有限非轴对称immersion。

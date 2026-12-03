@@ -487,3 +487,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 22:19 UTC，Astra-exact-529dca28-20261204：R373核Le–Savin 1504.00912v2 Thm1.2/2.2：α1、β.5、γ.75，局部凸投影、二次分离、正Lip距离系数全具备后升级真cap极限；长度/一次分支认同完整frame，Gauss补A并给C²全根join。位置趋零序列尚未构造，继续全局存在。
 
 - 2026-12-03 22:23 UTC，Astra-exact-529dca28-20261204：R374登记独立真闭oscillator reference：beta积分/正w、Cartesian极metric C²、全物理operator与Hermite完整谱、n2及无限和极regularity、SC恒弧输入均核；另去n2变体全模二阶源和极端C³ jet也核，仍只是jet。22:21私库实际pull至9d86312，README差异空，QUEUE本会话进行中不变。
+
+- 2026-12-03 22:27 UTC，Astra-exact-529dca28-20261204：R375核h/w物理消V、closed poles、全模cos+compact、正窗全低head、左右Wronskian符号、Riccati正端指数和ℓ²解析，登记真实metric谱整图，继续finite nonlinear immersion。22:26共享盘再满，逐文件SHA256核公开1846/私库44文件，迁到可用tmpfs并保原路径；Git干净、全部已推记录不丢。
