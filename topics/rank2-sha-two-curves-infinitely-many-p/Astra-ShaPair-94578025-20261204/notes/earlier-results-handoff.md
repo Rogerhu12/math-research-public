@@ -28,3 +28,43 @@ R28已推 `e8fd78dfa270c68b10a3340138f45b57851714cb`。R29证明两原elliptic/t
 R29已推 `5b7ed8d5c1878b90d5fffdd226080ebad423e77f`。R30给同一径向正则单位的完整第二壳、log系数新全界和饱和类；不改变原K。R28以后issue评论待21:36 UTC secondary限流退避补发。
 R30已推 `1f3b7dade66e642c7767edde8d75f014005f6eb1`。R31完整原Hall↔MT及单一X₀(32)绝对类；该类非零推出一原usual主部为零，∞p非零仍缺。
 R31已推 `fa892bb24c3fd81c6d9affa4ed675932569758d3`。R32准确c平方类与Witt-Frobenius共同单位分解，使R6同一map在密度1/4普通族上全wild分支、原端点、NP及角逆半径无消取min；未证明原端点∞非零。
+
+
+## 22:14 UTC 交接正文的详细结果列表归档
+
+## 本会新结论
+
+完整证明与逐篇索引见 `results.md`，全部为中间结果。
+
+- R1–R4及补充：同一原非零Kronecker pivot、双Vandermonde、Wronskian线性列缺陷及O(N²)全局excess预算，包括四倍数子式。
+- R5–R11及补充：原整theta/完整p²块、两行四维共同余核、真signed与mixed读数、同一Gaussian避消映射。联合首Bockstein全为1，matched高除性未转成完整Δ增益。
+- R12–R13：原ordinary首壳与Euler/角扩行固定解。全素额外分母次线性不等于raw τ=0；后续R14/R15/R19保全这些区别。
+- R14及补充：原Euler扩行raw τ在U≠0时≥1，U=0时≥1/8；微分后非零Euler项仍给≥1/2，初阶>1（含μ4对称）给≥1。只有纯角微分另核。
+- R15：原ordinary全单位盘检闭角群商全部有限字符二阶零；真实水平两相位逐row保留，full tame不足以付principal支。
+- R16及补充：contact-a真实椭圆log的raw τ=1/(2a)；同一δ²商类任意高contact，但固定r角全有限轨道的ρ≳a^(1/r)，有同商族达到ρ≈T、τ≈T^(−r)，原jet指标aτ=1/2。
+
+- R17：两真映射先经a5⁴=5同构到原E1；固定全局λ_k的真实row替换精确给代数微分系数c_m乘同一Δ，完整support乘积仍付O(N²)预算。bad仅给局部加权小式，未给单因子超额。
+- R18：单曲线原p²块第一Bockstein两分支符号明确，至少2p−O(√p)个正Smith指数恰1；固定两端clogp带无例外，低R11/matching高除性不改变此首层。精确有理证书证两个权四middle值非零。
+
+- R19：R15全部有限字符tests等价于原δβ^(−j)J的导数有整Amice测度；真两相位Hecke把单位壳整逆传到全壳，R9同一微分向量全阶整。p>n的精确共同分母仍保留，proper tame/wild费用未付。
+
+- R20：两原首digit是同一D:v²=1+20u⁸上真实2×2 Cartier矩阵第一行；原Q两输入全大p独立，第二行准确是C_p[Z^(2M)]J_d²/2。两bad迫非零exact differential，未证第一行无穷非零。
+
+- R21：同一原Δ的真实平移系数保ordinary完整基线和O(m log(2+min(N,m)))惰素费用；单moving row首斜率精确Δ，局部T小式仍不等于全局系数高除性。
+
+- R22：原全矩形与固定Smith层精确平移；各非零tame投影/固定外幂Lie半径恰p^(−p/(p²−1))。原R4内有约1/p密度模p²副本，但子矩阵的除性不是完整Δ的超额。
+
+- R23：j=p^h的原中央raw估值恰2v_p(j!)+r_(d,p)h+c；真参考主项全精度已证。usual bad的修正仍仅对数级，未控制完整Δ。
+
+- R20补：原Hasse和两真reduced maps重构两行；node第二位给l₁∈p²，原DP列统一首位和固定cusp真Fourier转移。原归一K/(p²x_*²)≡j_(2p+2)/2；无横向非消失，旧R27首位直接归引。
+
+- R24：全部真中央权首层为D E，usual无限下下一层D² E；全非中央角和raw阶乘/Lucas完整。首位零时K/p³也由同原前两中央系数读出，仍欠无限素集。
+
+- R25：原单变量digit矩阵完整Smith为0^(p−4),1,2,2,2；两个真像相同，任意p²中央替换都不变。j₈非零有严格定值证书，不向双变量Δ外推。
+
+- R25补：每固定p，原中央/全一变量Hankel均有无穷阶达到真实第一Frob半径估值，即使usual bad；不等同R4二变量pivot。
+
+- R26：两原kernel无共同divisorial零，固定分离张量恒等式传递参考的所有深度秩；T≈N/p也成立，原R4仅O(√N)缺列误差，方向不自动给bad增益。
+
+- R27：原ξH的critical指数与标记weighted界给所有N=p^h偶h的真方块。reference全Smith精确；两rank2仅(2p−1)N/p²、联合4N/p²方向可深过O(h)，原R4仅O(√N)误差。深方向总长度未证。
+

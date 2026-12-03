@@ -85,3 +85,5 @@
 - **R33（已证明，中间结果）**：[原完整tame matching投影与九个primitive系数](results/R33-the-full-original-tame-projection-and-nine-primitive-coefficients.md)。在同一digit加权格中，所有正次数原matching条目统一得(s_d−1)(1+min(v_p k,v_p l))+1层；去掉准确临界指数后，全格p⁴条件恰等价九个原B^∘_(pa+b,a+pb)在1≤a+b≤3的指定整除。真实R11基、全部高阶factorial及Frobenius尾均保留，尚未证无穷p违反这些条件。
 
 - **R34（已证明，中间结果）**：[每个偶位原方块的paired数字与真实非单位提升](results/R34-paired-digits-and-actual-nonunit-lifts-on-all-even-boxes.md)。改用原base-p²数字整格，完整paired kernel在有限局部系数环上自由，真fiber为R18同一one-carry算子。每条原曲线在N=p^h偶h中，超过h+λ+2/(p+1)的Smith方向至多(2√(8p)+5)N/p²，R4转换另损O(√N)。这些少数方向的最大深度/总长度未证，未推出usual有限性。
+
+  [R31补充：原quadratic Hall测试的实整除与单个实范数](results/R31-supplement-real-integral-division-and-one-real-order-p-value.md)。在完整循环p群环中准确对称化后，真MT元素整除g+g^(−1)−2；原B₂非零恰等价一个order-p实值的有理范数p赋值恰1。其平方等于含真周期与Gauss因子的全部order-p复L值乘积，不用相对BSD。已核horizontal/模符号分布的原文，均未供应此最小估值。

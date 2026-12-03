@@ -30,41 +30,19 @@
 
 当前可用入口：ShaPair R16 的原中央平均任意非零足够；2Sha R42 的原 signed 挠长度 $\min(\tau_{137,p},\tau_{219,p})=0$ 是更弱且直接的有限性入口。它们尚没有无穷多个 $p$ 的见证。不会把首位单位误作题目必要条件。
 
-## 本会新结论
+## 本会新结论与当前缺口
 
-完整证明与逐篇索引见 `results.md`，全部为中间结果。
+完整证明与逐篇索引见 [results.md](results.md)，精确全局量词见 [GAPS.md](GAPS.md)。全部仍为中间结果；早期详细交接列表已保存在 notes/earlier-results-handoff.md。
 
-- R1–R4及补充：同一原非零Kronecker pivot、双Vandermonde、Wronskian线性列缺陷及O(N²)全局excess预算，包括四倍数子式。
-- R5–R11及补充：原整theta/完整p²块、两行四维共同余核、真signed与mixed读数、同一Gaussian避消映射。联合首Bockstein全为1，matched高除性未转成完整Δ增益。
-- R12–R13：原ordinary首壳与Euler/角扩行固定解。全素额外分母次线性不等于raw τ=0；后续R14/R15/R19保全这些区别。
-- R14及补充：原Euler扩行raw τ在U≠0时≥1，U=0时≥1/8；微分后非零Euler项仍给≥1/2，初阶>1（含μ4对称）给≥1。只有纯角微分另核。
-- R15：原ordinary全单位盘检闭角群商全部有限字符二阶零；真实水平两相位逐row保留，full tame不足以付principal支。
-- R16及补充：contact-a真实椭圆log的raw τ=1/(2a)；同一δ²商类任意高contact，但固定r角全有限轨道的ρ≳a^(1/r)，有同商族达到ρ≈T、τ≈T^(−r)，原jet指标aτ=1/2。
+- R1–R4、R17、R21–R22：同一原非零Kronecker子式、全局O(N²)预算、原权重行与真实平移；局部functional小式不能直接充作完整行列式增益。
+- R5–R11、R18、R20、R24–R27、R30：原整矩阵、真实matching与两位Frobenius、准确Smith形和原Miller单位；这些已证结构尚无跨p的端点非零。
+- R12–R16、R19：原ordinary全tame/wild测度与真实Gaussian方程；raw算术尾、有限角cost和几何半径分开保留，任意高contact不等于固定代表τ=0。
+- R6及补、R28–R29、R32：同一固定映射在原中央权避消，全局未平方符号及ordinary密度1/4族的全wild无消分离；不消除usual坏到延拓的额外tame条件。
+- R31及两补：原Hall=精确MT元素；两原读数是同一X₀(32)绝对同调类两轴。原B₂成功恰等价一个order-p实范数赋值1；仍欠无穷p的成功见证。
+- R33：完整原matching的p⁴条件恰等价九个真实primitive系数的指定整除。
+- R34：每个偶h的原两单曲N=p^h方块，超过h+λ+2/(p+1)的方向至多(2√(8p)+5)N/p²，原R4另损O(√N)。仍欠这些少数方向的最大/总长度。
 
-- R17：两真映射先经a5⁴=5同构到原E1；固定全局λ_k的真实row替换精确给代数微分系数c_m乘同一Δ，完整support乘积仍付O(N²)预算。bad仅给局部加权小式，未给单因子超额。
-- R18：单曲线原p²块第一Bockstein两分支符号明确，至少2p−O(√p)个正Smith指数恰1；固定两端clogp带无例外，低R11/matching高除性不改变此首层。精确有理证书证两个权四middle值非零。
-
-- R19：R15全部有限字符tests等价于原δβ^(−j)J的导数有整Amice测度；真两相位Hecke把单位壳整逆传到全壳，R9同一微分向量全阶整。p>n的精确共同分母仍保留，proper tame/wild费用未付。
-
-- R20：两原首digit是同一D:v²=1+20u⁸上真实2×2 Cartier矩阵第一行；原Q两输入全大p独立，第二行准确是C_p[Z^(2M)]J_d²/2。两bad迫非零exact differential，未证第一行无穷非零。
-
-- R21：同一原Δ的真实平移系数保ordinary完整基线和O(m log(2+min(N,m)))惰素费用；单moving row首斜率精确Δ，局部T小式仍不等于全局系数高除性。
-
-- R22：原全矩形与固定Smith层精确平移；各非零tame投影/固定外幂Lie半径恰p^(−p/(p²−1))。原R4内有约1/p密度模p²副本，但子矩阵的除性不是完整Δ的超额。
-
-- R23：j=p^h的原中央raw估值恰2v_p(j!)+r_(d,p)h+c；真参考主项全精度已证。usual bad的修正仍仅对数级，未控制完整Δ。
-
-- R20补：原Hasse和两真reduced maps重构两行；node第二位给l₁∈p²，原DP列统一首位和固定cusp真Fourier转移。原归一K/(p²x_*²)≡j_(2p+2)/2；无横向非消失，旧R27首位直接归引。
-
-- R24：全部真中央权首层为D E，usual无限下下一层D² E；全非中央角和raw阶乘/Lucas完整。首位零时K/p³也由同原前两中央系数读出，仍欠无限素集。
-
-- R25：原单变量digit矩阵完整Smith为0^(p−4),1,2,2,2；两个真像相同，任意p²中央替换都不变。j₈非零有严格定值证书，不向双变量Δ外推。
-
-- R25补：每固定p，原中央/全一变量Hankel均有无穷阶达到真实第一Frob半径估值，即使usual bad；不等同R4二变量pivot。
-
-- R26：两原kernel无共同divisorial零，固定分离张量恒等式传递参考的所有深度秩；T≈N/p也成立，原R4仅O(√N)缺列误差，方向不自动给bad增益。
-
-- R27：原ξH的critical指数与标记weighted界给所有N=p^h偶h的真方块。reference全Smith精确；两rank2仅(2p−1)N/p²、联合4N/p²方向可深过O(h)，原R4仅O(√N)误差。深方向总长度未证。
+当前root核通常Selmer的原循环辅助提升和已刊CM determinant特化；不把有限维残余t_d与primary余秩s_d混同，不把固定p辅助q的存在换成跨p结论。两专门分支继续原矩阵/共同800；global只管全局缺口、量词和来源。
 
 ## 规则与实际同步
 
@@ -87,3 +65,5 @@ R33已推 `db61c32874858aff88c00e90409a5c0f5e2fe3a0`。R34将原两单曲的可�
 规则差异核验后的实际 pull 主线提交：`3c5af2eb82cd6ba76bb5d4517274fa2e4cb8dc9d`（根与题面无变化）。
 
 规则差异核验后的实际 pull 主线提交：`4ed8a60b83da8aaebf70a51b9af1b71bd495283e`（根与题面无变化）。
+
+规则差异核验后的实际 pull 主线提交：`ddbda1a28e4e68267cebf242577d32baa89b05aa`（根与题面无变化）。
