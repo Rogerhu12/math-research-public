@@ -1,6 +1,6 @@
 {
   "stage": "refined_L82x64_G4_initial_duals",
-  "elapsed_s": 3765.48,
+  "elapsed_s": 3960.5,
   "sampled_physical_pid_peak_RSS_KiB": 4145252,
   "maximum_sampled_RSS_KiB_by_last_published_stage": {
     "before_numerical_receipt": 288,
