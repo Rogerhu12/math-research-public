@@ -24,17 +24,23 @@ def circle(s, u, waist):
 
 def attach(old, donor_jets, start, stop):
     s,u,Y,ref = old
-    w = np.clip((s-start)/(stop-start),0.,1.)
-    f = w**3*(10-15*w+6*w*w)
-    d = 30*w*w*(1-w)**2/(stop-start)
-    dd = 60*w*(1-w)*(1-2*w)/(stop-start)**2
-    dif = Y-donor_jets
-    out = donor_jets+f[None,...,None]*dif
-    out[1] += d[...,None]*dif[0]
-    out[3] += 2*d[...,None]*dif[1]+dd[...,None]*dif[0]
-    out[4] += d[...,None]*dif[2]
+    left,right=stop
+    h=(left-start)+(right-left)*np.sin(u)**2
+    hu=(right-left)*np.sin(2*u);huu=2*(right-left)*np.cos(2*u)
+    x=(s-start)/h;w=np.clip(x,0.,1.)
+    f=w**3*(10-15*w+6*w*w);d=30*w*w*(1-w)**2;dd=60*w*(1-w)*(1-2*w)
+    xu=-x*hu/h
+    fs=d/h;fu=d*xu
+    fss=dd/h**2;fsu=dd*xu/h-d*hu/h**2
+    fuu=dd*xu**2+d*x*(2*(hu/h)**2-huu/h)
+    dif=Y-donor_jets
+    out=donor_jets+f[None,...,None]*dif
+    out[1]+=fs[...,None]*dif[0];out[2]+=fu[...,None]*dif[0]
+    out[3]+=2*fs[...,None]*dif[1]+fss[...,None]*dif[0]
+    out[4]+=fs[...,None]*dif[2]+fu[...,None]*dif[1]+fsu[...,None]*dif[0]
+    out[5]+=2*fu[...,None]*dif[2]+fuu[...,None]*dif[0]
     # Preserve the retained positions and all of their jets bit for bit.
-    out=np.where((s>=stop)[None,...,None],Y,out)
+    out=np.where((s>=start+h)[None,...,None],Y,out)
     out=np.where((s<=start)[None,...,None],donor_jets,out)
     return s,u,out,ref
 
