@@ -638,3 +638,5 @@
 - [R367. 变K正帽的有限差谱完整图与显式曲率预算](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md)：任意已知正参考S0上给任意正rim差半谱及一点phase的真同K帽，difference无零且唯一/phase严格序；固定metric齐次Beltrami启动。显式过半球多项式帽d≤.90时全κ<2.575、长度<2.713，绕数只约束S−S0；尚缺真实肩/完整phase匹配。
 
 - [R368. 同一有限握带真到simple根并保全差绕数](results/R368-the-finite-gripped-belt-reaches-a-true-simple-root-with-the-full-difference-winding.md)：真实SG两脚分离给全circle差系数wind−2；窄化真握弧仍H>2.74/held≥.58。实际变K负肩用对称耗散系统到K=0，再用未除权v方恢复全C∞/周期；新肩真κ<2.5、kh<−.15、|K/kh|<.3。完整正侧稳定相位仍待。
+
+- [R369. 全smooth真内体图的实有限jet Airy返回](results/R369-real-finite-jet-Airy-return-on-the-full-smooth-genuine-chart.md)：负侧real transport、正侧有限Taylor/eikonal残差和真实源纠正，固定一次构造付所有角阶；n^(7/6)后完整列给4/3 tame强余项及直接HS尾低范数连续。同一β窗口的graph域等价，非平waist的mean有限秩全保；完整非线性零仍待。

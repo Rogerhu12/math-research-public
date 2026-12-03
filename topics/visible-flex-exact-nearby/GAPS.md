@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–368。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–369。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -72,3 +72,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R367](results/R367-finite-difference-spectrum-on-variable-curvature-caps-with-an-explicit-budget.md) 用同K凸参考的差谱替代actual Hopf谱，已消“实际绕0无法进入恒K帽”的路线限制：正变K帽的actual Hopf可保绕0，差系数才需global绕0。任意正差谱的全幅真帽图、唯一/phase序与具体κ<2.575/长度<2.713已付。剩余真实变量是整条phase函数和过K=0的同一实际肩，不是再证明一个独立帽存在。
 
 [R368](results/R368-the-finite-gripped-belt-reaches-a-true-simple-root-with-the-full-difference-winding.md) 已把有限握带真实推进到整个simple K=0圈：实际完整差谱非零且global cap frame绕0，所有材料frame/位置周期和短负肩曲率预算已付。负到根不再需要解析腰，也不能再列为未付；真正缺口是从这些同一实际两迹进入正侧stable关系及完整正帽接合。仅有限奇脚配对或辅助正K重组不会付该关系。
+
+[R369](results/R369-real-finite-jet-Airy-return-on-the-full-smooth-genuine-chart.md) 已将R359真实Airy/小除数返回推广到R366整个smooth真解图，保持同一个固定正领圈和固定有限构造。完整4/3强余项有tame高界，HS列尾给实际低operator norm连续，β图域在固定窗口相同。于是不能再以“试探非解析，Airy未定义”作为原路线缺口；当前仍需完整两侧非线性section/真实far selector及实际差额覆盖。

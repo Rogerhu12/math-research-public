@@ -1,11 +1,11 @@
 # 交接：可见振幅的精确闭等距族
 
-会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 21:47 UTC（台北 2026-12-04）。
+会话 **Astra-exact-529dca28-20261204**；更新 2026-12-03 21:49 UTC（台北 2026-12-04）。
 **未达完成标准，持续研究。** 目标：连通闭材料面、一个固定度量、C²连续的精确C²嵌入族；闭固定握区H有内部且diamH≥.2D、未配准像集held≥.05D、含反射δE>0、全时reach≥.03D。母题改成材料位移不取消本题标准。
 
 ## 同步、规则和状态
 
-- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`3b7a82645bda04846ddd3c886fbba0bc079a81f4`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
+- 公开仓库部分克隆、实际pull；根与本题 README 已读提交：`35f348c3ec2b71c1b10f8c4f3bd52e687337c698`。根blob b9484a599d60e395cafa7258690df32bca330fc2，本题blob 7e2b93d66ee7dc61b0962cd6f2545dceb01daf12。
 - 私库21:28 UTC实际pull至`476cc0100d081c8311f51b200a8ab61bf481c398`，README差异空，blob f91824ac60d4bc6180e9920d249caacfde83f714。QUEUE仍是进行中（本会话/2026-12-04），原认领提交a9ed7fcbfb3fdeaf9822ef811e7cabfac13298ed。
 - 每次pull检查两README差异，至少每小时同步；每条结论先pull再push。令牌仅临时CLI环境，不入文件。私库tree:0/depth1/cone+sparse-index；公开库仍部分克隆。21:40读取稿件时执行器短暂断线，继续推导并重试后21:41恢复。20:49共享磁盘满时已在tmpfs核全317268个现有对象后无损压缩公开pack，git与推送恢复；前次执行器中断及私库恢复经过保留在下列归档。
 - 三子代理均gpt-6.2-astra/ultra：full_operator推完整非线性匹配，existence_route推有限恒弧带/变K帽，global_route专做完成标准/全局缺口/外部路线。详细当前缺口见[GAPS](GAPS.md)。每次工具中断后检查代理是否interrupted，并用followup_task恢复。
@@ -23,7 +23,9 @@
 - R361在同一actual member以早负窗C^k nowhere C^(k+1)控制、真实strip对偶和全Lie字/辅助光学矩消掉移动有限余核。必须在共同非线性period图内约化mean；不同左右基点的原始mean行不自动冗余。有限真实列给约化匹配有界线性右逆，尚无有效范数/零点。
 - **R366已得真正非线性内体图**：自身共同漂移J连同两mean保留，角ODE消奇U后为Grushin图；固定一个短正h的Banach逆加全圆translation给全角阶smooth tame。每个trial已是真GC且到全负腰；实际folded回返tame，Hamilton quadratic-error式给精确Ω和全部共轭的局部tame层。腰planarity/其独立mean和空间period、完整物理正帽接缝仍须施加。原r单位b=β、γ=原γ；ds=a_phys γdr，不能拿γ当1/a_phys。自身Φ的top variation含δΦ，不能偷换R357 frozen口。
 
-**下一步**：在R366真解/phase图上完成真实非解析Airy返回与完整匹配的局部可用逆，解决实际非线性差额半径或受控全程继续；每个最终独立ν/height/phase/normalizer/Robin、腰、两mean、位置/标架周期及正则帽都要保留。局部onto不自动包含旧差额。
+- R369已付R366全smooth真图上的实有限jet Airy返回，固定一次构造给4/3 tame强余项和HS低范数连续，同一β窗口graph域一致，非平腰/mean列全保。
+
+**下一步**：在这张真图上完成完整匹配的局部可用逆，解决实际非线性差额半径或受控全程继续；每个最终独立ν/height/phase/normalizer/Robin、腰、两mean、位置/标架周期及正则帽都要保留。局部onto不自动包含旧差额。
 
 ## 独立有限幅路线与已闭小幅对象
 
