@@ -1,6 +1,6 @@
 # 离完成还缺什么
 
-**截至 2026-12-03 17:26 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
+**截至 2026-12-03 18:04 UTC，尚无同一个闭族通过全部条件。** 近跑道形闭球面族已经同时实现宏观材料运动、整像改变和规定厚度；另有很厚的精确同度量小幅闭族。当前缺的是把这两组性质落实在同一族上。[本题七条标准](README.md) · [量的定义](../visible-flexible-closed-surface/README.md) · [跨会话协调 issue #18](https://github.com/Rogerhu12/math-research-public/issues/18)
 
 ## 三个可核销的缺口
 
@@ -112,4 +112,8 @@
 
 三镜半径图有了更小的位移前件。四个真腰轴点已支付全欧氏群配准后的材料位移 $A-B>.942$；在偏轴圆柱上只须保一个材料小盘在整个相位区间扫过的开片。四个各自可辨且仿射独立的标记唯一锁定末姿态；该刚体把未标整像的对称中心移开，故足够小的固定标记给出 $\delta_E>0$。可以释放两条完整供体边以及其余肩、极盘上的空间位置。剩余要求是同一新实形上的全相位公共度量和厚度。第 14 次的未护位置本身在相移下仍同像。[四轴和单平台扫片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)
 
+第 15 次在同一个有限位置函数上保住了真实平台扫片。3 号图的独立网格有 $\max|\kappa|=3.41534$、$\min X\cdot N=.311774$，636 个扫片采样处原位六导差均 $<2.9\times10^{-15}$。第 16 次沿同一实形与同一组纬圈重新分配材料角度，将有限共同度量必要下界由 .519838 降到 .497745597。该纬圈上任意角度重标的下界已达 .497745512，两者只差 $8.6\times10^{-8}$。改动物理半径后必要下界降到 .472725，但细层 $.2(\max|X|)(\max|\kappa|)-1=+.005052$，未通过该题使用的充分曲率预算。由此可以停做这张图上的纯角度优化。仍待实现的是新的纬圈或空间位置在**一个预先冻结的**光滑参考度量下通过全域精化，并在该实形上重新支付几何与标记；工作网拟合后再换参考度量只产生下一个候选。核心缺口 2、3 继续保留。[第 15 次单扫片实形](notes/R938-one-transported-waist-patch-on-the-fourteenth-physical-radius-sphere.md) · [第 16 次同纬圈下界、独立几何与回执](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)
+
 另一路已给出固定光滑 $g$ 上、全程真正等距的整周弯折带，宏观材料位移 $>.695$、带自身法坐标半径至少 .24，且可用两个材料盘封闭并保留带上所有点对的内在距离。新材料内标使任何合格的全程闭嵌入自动改变整像。所需空间帽还要同时满足该固定 $g$、整圈物理二阶迹、全族厚度和直径。第一种窄负曲率接收帽已被真实投影面积恒等式排除：终端曲线要求曲率加权积分 $>1.30$，给定厚度下该帽只能提供 $<.148$。相反腰端的真实全材料弦现把材料下界提高到 $>.828$。同一真弯折带经变号曲率接入平段，可以保到 $|v|\le .49$，此带自身的全时有号法管半径至少 .25。可按 $D\le2.50$ 而全族 reach $\ge.25$ 设计极帽。缺口仍是两个真实二阶边圈到整极的同度量空间实现，以及实现后同一个闭族的厚度和直径。[全周带的关停、平延拓及真实两端材料弦](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md) · [整带、无内在捷径与该窄帽的排除](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)
+
+在这条弯折带上，另一个支付了投影矩的宽帽轮廓也已由全圈 Codazzi 方程严格排除。若主曲率绝对值须小于 $B$ 且正曲率整圈上经纬半径为 $p$，则 $|p''|\le B(1+B\int|p'|)$，其中初腰平均有号法曲率满足 $|\langle p\ell\rangle|=1$。首个收缩脉冲在 $t=.328$ 要求 $|p''|=145/18$，相同材料与厚度只能允许 $<4.68$。这个判别淘汰了一整种固定度量下的全部摆位，避免了原拟合的重复计算。换一个经向轮廓并把两端实位置、整角 Gauss–Codazzi 和跨帽法管同时接上，仍是有效的正向存在问题。[固定宽帽的全圈排除](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)
