@@ -22,7 +22,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 [2fa全Green47081988189](notes/R938-the-actual-normal-step-sphere-in-its-whole-Green-latitudes.md)三个真whole新solve：Ω .350118/.362421/.362066，common .173292/.179253/.179081。97真实闭level×3，原t最大跨度.050969；深极通量差1.30866，未有向，不作连续下界。
 **[840维真五步47083452041/job144173136399](notes/R938-the-sparse-Cartesian-free-pole-design-on-the-actual-complete-wide-sphere.md)**：接受.4/.4/.11/.4/.22；fine phase .13352585、所选新共同g误 .07864564，κ3.669986/D真弦下读3.087372/κD÷10 1.133061、有限弦管比.0979911、support−.0327669。极点真动且分离2.23151；前后不同common定义不能直比，phase同定义实改善。
 state8495/0a81e0059e158ae58e261622cab170e462e91bec2d15c532ecbbd1b717a1d45b；summary40494/e707c45dc980d68c57c61c80b5fa4bec89c4ea05896667f8a12f20ef6fff5e16；art15708095388/5561925/b120fc0ab4594b79fd3c4450a10a4a18c353c81d60b04baeca4dada07f28bc96。三真实图及5方案全存，源c96a9，触发3d50bc3d，0旧拟合。
-**下一整帽连续源已审**：kernel49aa95b87d74c98092c65b4f3d30cbf1ae2d7e66/entry262a4901e3646a954e69f8adadb0ea271dfaa53e，cfg2c24d8/wf2a03687。只从0a81真细图与原prefix三径迹冻结一张完整Hermite/Fourier图，31角模＋加密径向，真二维极盘；每次实步重算Bernstein+全角二导半径包络并入活动行。首充分门r=.3005/D≤3.005，非几何最大可行值；旧腰本身D<3.10硬门独记。三held同图；连续真prefix−有限端迹小尾、有向舍入和全远帽reach仍须补。cap已构造真端尾的C²显式修正，待消费实际后继。
+**下一整帽连续源已main触发**：kernel49aa95b87d74c98092c65b4f3d30cbf1ae2d7e66/entry262a4901e3646a954e69f8adadb0ea271dfaa53e，cfg2c24d8/wf2a03687。只从0a81真细图与原prefix三径迹冻结一张完整Hermite/Fourier图，31角模＋加密径向，真二维极盘；每次实步重算Bernstein+全角二导半径包络并入活动行。首充分门r=.3005/D≤3.005，非几何最大可行值；旧腰本身D<3.10硬门独记。三held同图；连续真prefix−有限端迹小尾、有向舍入和全远帽reach仍须补。cap已构造真端尾的C²显式修正，待消费实际后继。
 
 ## 新J12精确温和肩及释放极帽
 
@@ -32,7 +32,7 @@ state8495/0a81e0059e158ae58e261622cab170e462e91bec2d15c532ecbbd1b717a1d45b；sum
 **[实际两层及真原标复核](notes/R938-two-complete-registered-J12-shoulders-on-the-same-quartic-metric-and-the-inlet-interpolation-error.md)**：47082671684/job144170398008两层全74圈，Gram约1e−11、κ2.777778/D真弦下读2.807265。47085835382/job144181514262在149时间×256同原标号，已去旧np.interp误差，末ΔX1.26e−14、全ΔXuu4.58e−8，Gram7.83e−12/2.52e−11；中点为明确新Hermite图，无全连续证迁移。
 原全4场art15706827205/27142364/8a13c2b2e658266cdce33a6632002c7a24b447054885aec728d56fa6c957c78b；新同标art15707903573/86836/a00528689a29ac6d22d1a75b7e2c728ec67b4640dadf41aa75a34131a15bebe7。fine同标出口32082/6d491f7fe356f9bb53107c4a08f6da169e05d62d61d165d8e39428877a62bd13，真t*=.326517005228893，6jet原u及固定u径导；不可把.327当档点。
 [直接θ平台](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)rho底.36/a=.09/e=.03，真台长>π/2、弦差>.942，承全部quarter标记并完全释放极盘，仍先需wholecircle。
-global下一正向：已有全CNS/gnomonic/DtN原文不重发；Hong全正盘另给大边界H/指数相位/全盘曲率及reach，真正seam须全相位。用新quartic真出口选择到k=1、圆盘半径π/4的新桥+正盘联合问题，Gauss标量与一个真实DtN，未解不计完成。
+global下一正向：已有全CNS/gnomonic/DtN原文不重发；[Hong全正盘](results/positive-spherical-caps-with-prescribed-boundary-mean-an-indexed-phase-and-a-full-disk-reach-bound.md)另给大边界H/指数相位/全盘曲率及reach，真正seam须全相位。用新quartic真出口选择到k=1、圆盘半径π/4的新桥+正盘联合问题，Gauss标量与一个真实DtN，未解不计完成。
 
 ## 原wide肩：有限连续证与真周期延拓
 
@@ -40,7 +40,7 @@ global下一正向：已有全CNS/gnomonic/DtN原文不重发；Hong全正盘另
 [同有限双肩/腰闭法条.3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：原连续BCD＋末缘512格A>.0101435，两门度数+代数增宽，|κ|<2000/601。不转远帽或真正Cauchy像。
 [真周期Cauchy目前严格到.3150](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)：有向891盒47078709083通过354680907115879/1125899906842624；68 V≤.178232/71≤.241480/最后.285322；861盒充分bootstrap不足，不是真爆炸。真嵌入仍只证.18。
 原3072全74冻结场/所有强残量已有；art15706360059/199799/919236ce，summary55337/89f0f103，891系数711329/90255a12。
-成因47084864559/job144178094001只读：source_growth主导；唯改它为sample会全终点V=.0472，**仅诊断**。art15707664712/320457/55778a37；新46ff63b/2238721/5ef97b2只用精确1D p'''/p''分解收紧B,D，必要时只读选定低阶角量；与所有旧有效界交，不重PDE/3K残量/初值证。
+成因47084864559/job144178094001只读：source_growth主导；唯改它为sample会全终点V=.0472，**仅诊断**。art15707664712/320457/55778a37；已main触发新46ff63b/2238721/5ef97b2，只用精确1D p'''/p''分解收紧B,D，必要时只读选定低阶角量；与所有旧有效界交，不重PDE/3K残量/初值证。
 
 ## 全局门与分工
 
