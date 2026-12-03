@@ -3,7 +3,7 @@ const g=require("./joint_positive_annulus_guard.cjs"),{algebra}=require("./joint
 function verify(inside,outer,raw,geo,options={}){
  const original="988d24cabff99e833bb21c13587717870cfa550e5e0aa07bce9caf83c18ba278",oldJet="c0a415ba0c14f4547e745039472dd44d989d8a7addc19da345c2c5fc22b569c4";
  if(!options.test&&(inside.jet!==oldJet||inside.canonical!==original||outer.canonical_curve!==original||outer.exact_radius!=="1283/5000"))throw Error("Different material port");
- const K=options.order||384,H=algebra(K,g),{unit,add,mul,sc,inverse,upper,sup,dsup,primitive}=H,{q,Q,fl,dec,SCALE}=g;
+ const K=options.order||384,H=algebra(K,g),{unit,add,mul,sc,inverse,upper,sup,dsup,d2sup,primitive}=H,{q,Q,fl,dec,SCALE}=g;
  const neg=a=>sc(a,q(-1)),sub=(a,b)=>add(a,b,-1n),sum=xs=>xs.slice(1).reduce((a,b)=>add(a,b),xs[0]);
  const radius=q(1283,5000),R=fl(hex(raw.R_hex)),W=fl(hex(raw.W_hex)),co=geo.coefficients_hex.map(w=>fl(hex(w))),metric=g.metricRange(radius,R,W,co,.2565),E=metric[1],Ep=metric[2].mul(q(2)).div(radius);
  const cv=a=>typeof a==="string"?q(...a.split("/")):typeof a==="number"?fl(a):a;
@@ -28,16 +28,20 @@ function verify(inside,outer,raw,geo,options={}){
  const cr=[0,1,2].map(i=>C(i,1)),cth=[0,1,2].map(i=>sc(C(i,0,1),q(1).div(radius))),dot=(a,b)=>sum(a.map((v,i)=>mul(v,b[i])));
  const normal=[0,1,2].map(i=>sub(mul(cr[(i+1)%3],cth[(i+2)%3]),mul(cr[(i+2)%3],cth[(i+1)%3])));
  const invN=inverse(dot(normal,normal),true),nh=normal.map(a=>mul(a,invN));
- const length=(a,fun)=>a.reduce((z,v)=>z.add(fun(v).pow(2)),q(0)).sqrt(),nTheta=length(nh,dsup),vmax=options.test?q(0):dec(".00000000000511947"),xmax=options.test?q(0):dec(".000000000000850542");
+ const length=(a,fun)=>a.reduce((z,v)=>z.add(fun(v).pow(2)),q(0)).sqrt(),nTheta=length(nh,dsup),nThetaTheta=length(nh,d2sup),vmax=options.test?q(0):dec(".00000000000511947"),xmax=options.test?q(0):dec(".000000000000850542");
  const phaseError=vmax.mul(q(355,226)),phaseDerivative=vmax.mul(q(2)),deltaT=radius.mul(phaseError.add(xmax));
- const err=[[deltaT.mul(q(355,226)),deltaT],...[Xs,Xss].map(v=>[length(v,sup).mul(phaseError),length(v,dsup).mul(phaseError).add(length(v,sup).mul(phaseDerivative))])];
+ const se=dec("1.003"),vtheta=options.test?q(0):dec("1.011").mul(q(400)).mul(dec(".000000001199469")).mul(radius.pow(2).sub(q(9,500).pow(2))).div(q(2)),tangent=T.map(a=>mul(L,a));
+ const step=length(tangent,dsup).mul(phaseError).add(radius.mul(phaseDerivative)).add(radius.sub(q(9,500)).mul(se.mul(vtheta).add(q(20).mul(vmax))));
+ const err=[[deltaT.mul(q(355,226)),deltaT,step],...[Xs,Xss].map(v=>[length(v,sup).mul(phaseError),length(v,dsup).mul(phaseError).add(length(v,sup).mul(phaseDerivative)),length(v,d2sup).mul(phaseError).add(length(v,dsup).mul(phaseDerivative).mul(q(2))).add(length(v,sup).mul(vtheta.add(phaseDerivative.pow(2))))])];
  const number=x=>Number(x.h)/Number(SCALE),records=[];
  for(const [i,d]of [D0,D1,D2].entries()){
-  const a=dot(d,nh),tan=d.map((z,k)=>sub(z,mul(a,nh[k]))),[e,et]=err[i],theta=length(d,dsup).add(et);
+  const a=dot(d,nh),tan=d.map((z,k)=>sub(z,mul(a,nh[k]))),[e,et,ett]=err[i],theta=length(d,dsup).add(et);
+  const nn2=d2sup(a).add(ett).add(nTheta.mul(et).mul(q(2))).add(nThetaTheta.mul(e));
+  const tt2=length(tan,d2sup).add(ett).add(nTheta.mul(et).mul(q(4))).add(nThetaTheta.add(nTheta.pow(2)).mul(e).mul(q(2)));
   const at=d.map(z=>{const value=z.ph?0n:z.c.reduce((a,b)=>a+b,0n);const exact=g.Q.box((value-z.e)*H.B-e.h,(value+z.e)*H.B+e.h);return [exact.l.toString(),exact.h.toString()];});
-  records.push({radial_derivative:i,vector:number(length(d,sup).add(e)),theta:number(theta),normal:number(sup(a).add(e)),normal_theta:number(dsup(a).add(et).add(nTheta.mul(e))),tangent:number(length(tan,sup).add(e)),tangent_theta:number(length(tan,dsup).add(et).add(nTheta.mul(e).mul(q(2)))),components:d.map(z=>number(sup(z).add(e))),origin:at});
+  records.push({radial_derivative:i,vector:number(length(d,sup).add(e)),theta:number(theta),normal:number(sup(a).add(e)),normal_theta_theta:number(nn2),tangent_theta_theta:number(tt2),normal_theta:number(dsup(a).add(et).add(nTheta.mul(e))),tangent:number(length(tan,sup).add(e)),tangent_theta:number(length(tan,dsup).add(et).add(nTheta.mul(e).mul(q(2)))),components:d.map(z=>number(sup(z).add(e))),origin:at});
  }
- return {canonical:inside.canonical,inside:inside.jet,outer_R:outer.exact_radius,order:K,phase_error:number(phaseError),frame_normal_theta:number(nTheta),metric_E:[Number(E.l)/Number(SCALE),number(E)],scale:SCALE.toString(),origin_enclosures:"directed integer endpoints divided by scale",records};
+ return {canonical:inside.canonical,inside:inside.jet,outer_R:outer.exact_radius,order:K,phase_error:number(phaseError),frame_normal_theta:number(nTheta),frame_normal_theta_theta:number(nThetaTheta),metric_E:[Number(E.l)/Number(SCALE),number(E)],scale:SCALE.toString(),origin_enclosures:"directed integer endpoints divided by scale",records};
 }
 module.exports={verify};
 if(require.main===module){

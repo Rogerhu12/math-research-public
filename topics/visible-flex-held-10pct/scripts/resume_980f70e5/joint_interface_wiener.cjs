@@ -24,12 +24,13 @@ function algebra(K,g){
   for(let k=-K;k<=K;k++)if(k){const c=a.c[K+k]*sg;r.c[K+k]=c/BigInt(k);if(c%BigInt(k))rem+=weight[Math.abs(k)];}r.e+=up(rem,P);return r;}
  const upper=a=>g.Q.box(0n,(mag(a)+a.e)*B), sup=a=>g.Q.box(0n,(mag(a,false)+a.e)*B);
  function dsup(a){let s=1024n*a.e;for(let j=0;j<a.c.length;j++)s+=BigInt(Math.abs(j-K))*abs(a.c[j]);return g.Q.box(0n,s*B);}
+ function d2sup(a){let s=2098176n*a.e;for(let j=0;j<a.c.length;j++)s+=BigInt(j-K)**2n*abs(a.c[j]);return g.Q.box(0n,s*B);}
  function inverse(a,sqrt){const z=add(unit,a,-1n),u=upper(z);if(u.h>=g.dec('.15').h)throw Error('Inversion lost small domain');
   let sum=unit,p=unit,coef=g.q(1);for(let k=1;k<=16;k++){p=mul(p,z);if(sqrt)coef=coef.mul(g.q(2*k-1,2*k));sum=add(sum,sc(p,coef));}
   const tail=u.pow(17).div(g.q(1).sub(u));return {...sum,e:sum.e+up(tail.h,B)};}
  function sincos(a){const x=upper(a);if(x.h>=g.dec('.15').h)throw Error('Angle did not decompose about material angle');
   let s=newA(1),c=unit,p=unit,fact=1n;for(let j=1;j<=16;j++){p=mul(p,a);fact*=BigInt(j);const term=sc(p,g.q((j%4<2)?1:-1,fact));if(j%2)s=add(s,term);else c=add(c,term);}
   const er=x.pow(17).div(g.q(fact*17n)).div(g.q(1).sub(x));const rad=up(er.h,B);return [{...s,e:s.e+rad},{...c,e:c.e+rad}];}
- return {K,P,unit,newA,add,sc,mul,series,primitive,upper,sup,dsup,inverse,sincos,mag,B};
+ return {K,P,unit,newA,add,sc,mul,series,primitive,upper,sup,dsup,d2sup,inverse,sincos,mag,B};
 }
 module.exports={algebra};
