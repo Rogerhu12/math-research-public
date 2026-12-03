@@ -1,0 +1,18 @@
+{
+  "name": "fold-source-a30-original-48ring-K49-to-K65-G3-G5",
+  "script": "fold_actual_48ring_K49_to_K65_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/fold_source_a30_real_48ring_K49_to_K65_4f20805d.json",
+    "--request-sha",
+    "4b565d9914a0c5e0671290a75440c4eb7a3c6d1438037c35e4dd52a69f3addc7",
+    "--minutes",
+    "270"
+  ]
+}

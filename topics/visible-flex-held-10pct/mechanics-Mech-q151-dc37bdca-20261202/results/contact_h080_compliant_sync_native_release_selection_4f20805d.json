@@ -1,0 +1,95 @@
+{
+  "schema": "q151-original-held-release-selection-confirmation-v1",
+  "source": {
+    "run": "46926975423",
+    "case": "contact-h080-compliant-sync-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-sync-L2/run.json",
+    "receipt_sha256": "4d68fb985f7b62df5297399d69ed5575ed8f9cd66c15c52d2ea7f6babde9c51d",
+    "artifact_id": 15734418475,
+    "zip_sha256": "140c4179e40cb5fe302c5d13d83c0ef188565464f8fed9cc03d0196da730ce0c"
+  },
+  "formal_archive_reduction_sha256": "04049e7721fb33ded0237d58fe2cafd377d01342395f9650d9771d61bd3d7587",
+  "release_from_indices": [
+    9,
+    18,
+    54,
+    72
+  ],
+  "actual_original_records": [
+    {
+      "from_index": 9,
+      "hand": "waist",
+      "index": 0,
+      "source_x_sha256": "8856348356b63354673cecd675f6719fd48ceaf692ece98891a99431d7985fb3",
+      "spectrum": "positive_at_reported_resolution",
+      "amplitude_ratio": 1.0000000461063512,
+      "energy_J": 3.385337271982548e-15
+    },
+    {
+      "from_index": 9,
+      "hand": "polar",
+      "index": 1,
+      "source_x_sha256": "0f9cb7e57c72043bd17dc2c5260bd247f0c82532707927aa54b45faa54e1009c",
+      "spectrum": "negative_at_reported_resolution",
+      "amplitude_ratio": 1.0000218208091576,
+      "energy_J": 2.7671286215312807e-10
+    },
+    {
+      "from_index": 18,
+      "hand": "waist",
+      "index": 2,
+      "source_x_sha256": "341c90d61085d977b433a708c778a72abbd0cc59df16015b5083a8c728263b50",
+      "spectrum": "positive_at_reported_resolution",
+      "amplitude_ratio": 1.000000009482713,
+      "energy_J": 5.068059256776183e-15
+    },
+    {
+      "from_index": 18,
+      "hand": "polar",
+      "index": 3,
+      "source_x_sha256": "c4360bf1b3bb4a1305a5e03eb1e58ca13ed8b95f732296a5ab6f876a2cfb4175",
+      "spectrum": "neutral_or_unresolved",
+      "amplitude_ratio": 0.9999999333568382,
+      "energy_J": 5.420803806466472e-14
+    },
+    {
+      "from_index": 54,
+      "hand": "waist",
+      "index": 4,
+      "source_x_sha256": "1684d8f3d0d751321ba5f164159febc091a287ec0a5affc0e701aa83ebc51719",
+      "spectrum": "positive_at_reported_resolution",
+      "amplitude_ratio": 0.9999999896584318,
+      "energy_J": 5.739440987930186e-15
+    },
+    {
+      "from_index": 54,
+      "hand": "polar",
+      "index": 5,
+      "source_x_sha256": "2e83ebbd81688c86c390023d1740538ba114435fbcd3d9dae2634a40d261f66a",
+      "spectrum": "neutral_or_unresolved",
+      "amplitude_ratio": 0.99999978588218,
+      "energy_J": 5.343080641435978e-14
+    },
+    {
+      "from_index": 72,
+      "hand": "waist",
+      "index": 6,
+      "source_x_sha256": "25b6a9086bf166ce9d40e2cd37869ad82c318152b7cbcaf47744ee597b569b76",
+      "spectrum": "positive_at_reported_resolution",
+      "amplitude_ratio": 1.0000000198811894,
+      "energy_J": 1.307872466411884e-16
+    },
+    {
+      "from_index": 72,
+      "hand": "polar",
+      "index": 7,
+      "source_x_sha256": "25b6a9086bf166ce9d40e2cd37869ad82c318152b7cbcaf47744ee597b569b76",
+      "spectrum": "neutral_or_unresolved",
+      "amplitude_ratio": 1.0000000198811894,
+      "energy_J": 2.2989996059555607e-16
+    }
+  ],
+  "scope": "All eight release states stored by the native producer are accounted for. The polar release from index 9 carries a resolved negative mode on the original native calculation.",
+  "native_saved_release_records_verified": 8
+}

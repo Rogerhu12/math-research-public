@@ -1,0 +1,48 @@
+{
+  "schema": "q151-M12-to-M16-at-signed-K24-outgoing80-v1",
+  "fixed_K": 24,
+  "target_M": 16,
+  "anchor": {
+    "kind": "K24-M12-terminal-80",
+    "direction": "increasing",
+    "index": 16,
+    "registered_parent_x_sha256": "1083b69b8c18a5a2dcd6606be0be747c666df76e82e0577b64018b865f729fec",
+    "run": "47133821200",
+    "case": "contact-F15-outgoing80-K24-M8-to-M12",
+    "source_sha": "75cafa93971605aa963b4b9a48f4ecf9376acaf7",
+    "producer_sha256": "4eb1b70930725762ce9b1084d7c8bde3856d7cbf0d7b48c65fd82bf4c0fa6e33",
+    "receipt_path": "results/runs/47133821200/extension-1-contact-F15-outgoing80-K24-M8-to-M12/run.json",
+    "receipt_sha256": "551b71a11f7000225e2eb5f845033ab35ff52fe77c9ddba37d19242dfeecb3b1",
+    "artifact_id": 15743534975,
+    "zip_bytes": 41386614,
+    "zip_sha256": "74de69dddd7f3a3f3223ba3aa109c6b7912aab5e5a2ac4e6108624aacee4bf67",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "9a0d3fea635b7d9cf72a95f4d364533498e77d4daff1bc02eeda8ba04d6cff3c",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "af4b214d1e8bc61978c4f22a3a6cdadd08e9ea0919f157315cd9894a49e5bbae",
+    "endpoint": "completed/f27fdd0bb7cf522016272214a638b27b78da1270a022ef43fbb33b102b568ba8.npz",
+    "endpoint_sha256": "f27fdd0bb7cf522016272214a638b27b78da1270a022ef43fbb33b102b568ba8",
+    "x_sha256": "954fb40c222f320dfda89ff0f30a36d290c5f9b643bde181589957fb4cfdcafc",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.0005938884691176114,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 24,
+      "M": 12,
+      "theta_deg": 80,
+      "radial": 96,
+      "angular": 3072,
+      "penalty": 256,
+      "A_sha256": "fe80c6279846e230313320fee4e835b11262c5b508a1d1b441b089324b289041",
+      "W_sha256": "dc647c10512dee96d8ced5814b7153ad6266bc95537a0183f8ac79e94b190a85"
+    }
+  },
+  "terminal_loader_sha256": "380579637b94821fa657cfc7733e54367164aedf12ff5c87fb19c3b3fc58b024",
+  "order_map_sha256": "3b09f93054a9022f1bfe2e76de1ad5fcad5d12482119639440ef775bf9dc4581",
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "peak_read_grid": [
+    96,
+    512
+  ],
+  "scope": "Retain the measured 80-degree K24/M12 field at the same 96x3072 finite-pad quadrature, penalty 256 N/mm^3, upper-patch mean pose and 96x512 global strain read. Shell harmonics 13 to 16 add 576 physical directions to the actual 1809. The measured torque, inner surface tensile peak and phase-family normal offset failed the M8 to M12 comparison."
+}
