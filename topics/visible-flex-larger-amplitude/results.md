@@ -57,3 +57,7 @@
 ## R1307 — 共同无限平权遗漏平方距离势的法向响应
 
 [完整证明](results/R1307-one-flat-weight-misses-the-required-potential-response.md)：当真平弧外r−rc=A h具有有限非零起阶，而P−Pc=A H且H有界C²时，det(g−Hess P)/(K W²)→0，故不能满足精确势方程；统一C²界下也不能全邻域残差趋零。仅排该表达类，不排一般C²解。平扇区局部模型给x√A响应，支持在固定g上增加独立慢势层；不登记为完成。
+
+## R1308 — 实际强镜腰与两真交叉帽的全极 Codazzi 张量
+
+[完整证明](results/R1308-a-continuous-codazzi-tensor-with-the-strong-waist-and-both-actual-crossed-caps.md)：在同一负曲率镜腰的旋转g上，M12实际平腰与两交叉柱面真帽的全部II可由一个整球连续Codazzi张量同时取到。单实H的正负模两端矩有显式统一高模逆，覆盖全部尾及真极；承接R821/R926的已知线性支付。非线性Gauss、闭嵌入与宏幅/厚度仍缺，不以此半步标完成。
