@@ -41,3 +41,5 @@
 - [R15：原二、三阶Mellin矩首位的固定标记算子公式](results/R15-original-low-mellin-digits-as-fixed-marked-operator-values.md)：给M''/p与条件下M'''/p²的实际原点值，完整证明Hopf转移、原截断误差及竖直歧义消失；不含无穷非消失。
 
 - [R16：原两Mordell–Weil群的四个独立混合CM高度](results/R16-four-independent-mixed-cm-heights-on-the-original-mordell-weil-groups.md)：对完全分裂于固定双二次域的充分大p，四个真实高度在Qbar上线性独立；使用固定半阿贝尔群和局部高度互反，未给通常Selmer维数界。
+
+- [R17：两原Robert除子的精确Weil互评与全函数传播](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)：U=ε^(−15360)，完整原卷积函数为R_30003(Z+C)^4，给固定F_s的全阶加权传播及全部好惰p非零混合读数；未付原两Mellin坏条件到该混合值的消失推论。
