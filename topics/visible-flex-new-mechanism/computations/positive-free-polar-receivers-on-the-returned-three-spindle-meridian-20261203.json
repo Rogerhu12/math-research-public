@@ -19,7 +19,7 @@
     },
     {
       "path": "scripts/r938_preserve_strict_gauss_longitude_and_height_through_every_slope_of_one_meridian.py",
-      "blob": "dfcc5f4ab668fe57bb27ec613209566568458a9c"
+      "blob": "ab9b453c069f7a89b8b71a25653255ec5c14c8ea"
     },
     {
       "path": "scripts/r938_jointly_fit_the_positive_normal_coordinates_free_Dirichlet_caps_and_real_pole_positions.py",
@@ -78,7 +78,10 @@
     "height_range": [
       1.03,
       1.24
-    ]
+    ],
+    "shape_budget": 3.98,
+    "shape_weight": 0.6,
+    "frame_weight": 2
   },
   "scope": "One restored meridian, three independently freed positive Dirichlet disks and three clamped real translations. The full angular registered field and one Cartesian position per phase are evaluated. This is a distinct BVP with finite diagnostics and one hard chart mechanism, not a completed motion."
 }
