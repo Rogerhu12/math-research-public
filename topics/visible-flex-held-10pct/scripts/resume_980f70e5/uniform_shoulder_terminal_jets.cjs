@@ -131,7 +131,7 @@ function projectDifferenceBundles(shoulder,target,translation=q(0)){
   const projectionError=[rho[0],rho[1].add(n1.mul(rho[0]).mul(q(2))),rho[2].add(n1.mul(rho[1]).mul(q(4))).add(n2.add(n1.pow(2)).mul(rho[0]).mul(q(2)))];
   const tangentPart=center.map((v,d)=>vectorSub(v,normalPart[d]));
   const all={
-   ambient:differences.map(vectorBound),
+   ambient:differences.map((v,d)=>vectorBound(v).add(shoulder.posterior_vectors?parse(shoulder.posterior_vectors[j][d]):q(0))),
    normal_scalar:scalar.map((v,d)=>v.bound().add(scalarError[d])),
    normal_vector:normalPart.map((v,d)=>vectorBound(v).add(projectionError[d])),
    tangent_vector:tangentPart.map((v,d)=>vectorBound(v).add(projectionError[d])),
