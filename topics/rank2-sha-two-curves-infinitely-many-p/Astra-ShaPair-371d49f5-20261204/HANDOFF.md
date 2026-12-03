@@ -24,21 +24,11 @@
 
 ## 新进展与当前缺口
 
-R4–R5：共同导子800两原首壳空间分离；四次下降保留χ5，实际无特征目标是伴随E_(5d)，不是原E_d。
+R4–R8：共同800首壳保χ5，实际点在伴随E_(5d)；Hall首存活usual类与原固定Hankel的惯性整数基线均已证，尚无额外阶的统一预算。R9给固定纯角向属三对应及指定D的有限域影，未把有限p非零换成原Sha结论。
 
-R6：CH/BDP给共同q两原全Hall点非挠、偶深度和半深度幂次间隙；首存活usual类在q严格。研究素数正下对数密度，每ℓ幂次数量辅助圆；仍未排两行深度同时≥2。
+R10–R11：同一有限Euler/Gaussian方程可取full-tame标量U；余有限原bad迫全素数tau=0、rho有限，两次log整除无条件证U超越。复统一化半径积仍只趋1，未严格>1；优化U_L逐系数趋零，不能交换极限。真原Π_pJ在各p充分深节点非零，起始深度未对p统一。
 
-R7、R8 给原对角有限惰素终止阶及同一实际 pivot 的两变量整除基线；后者必须从预算扣除，尚无剩余二阶预算闭合。完整公式和分母在 results.md 指向的原文件。
-
-R9：固定属三纯角向Γ在7/11的整/有理AJ非零、全部finite条件已付；指定D在167/263有负角色非零配对，脚本和独立JS核过。Γ非挠不等于原cross compact值。
-
-补充文献：Sgobba已刊Artin型平均定理的尾条件不覆盖本题满tame指标；Hexagon 2611.01069所用一般Kummer域GRH不由指定Lean的Dirichlet定理给出。Ellenberg–Logan–Srinivasan 2412.02015 §2的shadow函子性已核，R9另付本对应的HS与specialization，不套大单值群假设。
-
-R10：#52 R13同一anchor在原端点零且joint tame满处满足v_(4/p²)(U)≥0、n-jet负估价≤floor(4n/p²)，全移动尾归一为零；普通角列另付固定列数O(n)费用。proper tame由R11改代表处理。
-
-R11：同一有限Euler/Gaussian方程的full-tame标量U在每个良p与D^-2Pi_fullJ相差整级数。余有限usual-bad给tau=0、rho有限；两次log整除无条件证U超越，额外factorial费O(√n)。仍缺同一U的严格adelic半径积>1。补篇给下界随L趋1，但U_L逐系数趋零；高层补篇证明逐p的Π_pJ在所有充分深本原节点非零，起始深度未对p统一。
-
-R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。补篇证明四路径的v≠p中央项全部为零；同一几何U的通常非阿贝尔Selmer集投影到三个完整通常阿贝尔Selmer空间是双射，故lift-existence本身不约束原Sha。即使p处值非零，#55 R4仍只给∂rank非零，须原Selmer上界或原导数保阶比较。
+R12：四真实属三路径覆盖原MW基，HM归一为Γ_AJ/2，原strict compact值是路径局部primitive减唯一全局finite提升。v≠p皆零；同一非阿贝尔通常Selmer投影却是到全部阿贝尔通常空间的双射。尚缺p处具体差和原群维数上界，几何提升存在本身不约束原Sha。完整证明及早期文献核对均在results/notes。
 
 R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗。
 
@@ -46,23 +36,26 @@ R14：同一common800两原向量与参考的真实Q邻居给整theta平方比�
 
 R15：在原CM整模型核Kato θ-unit的dual exp与BK p²格，得整angular类同深度原Robert根式。两原R的真实平移乘积C经dyadic 2D标记给该同一根域；除子、μ4倍数与smoothing 2−4i均逐项核。残余加法卷积把二权改写为双一权真实平移值，但增加的χa块不是原χb块，原cofactor不自动传过去。仍缺原两行的双线性约束，单个偏移非零非中央导数。
 
-R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。一阶共轭两轴均秩一，单凭奇偶不使它零；原二阶下降障碍由R17正规基补篇直接在上层消去。同Q角向二阶有限–奇异式继续核对。
+R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。一阶共轭两轴均秩一，单凭奇偶不使它零；原二阶下降障碍由R17正规基补篇直接在上层消去。R19已给同一ratio布局的angular非零供给。
 
 R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。其正规基补篇以同一G完整迹的p单位性证明E_(5d)(A)的真轨道整基，通常Sel控制更给Sha(E_(5d)/A)[p∞]=0。分子唯一为J_Q·G且aug J=0，所有非triv角色Glog可消，故坏时J首系数及真B被p^ceil(a/2)整除，无h_p损失；R16族还给J∈I³及两真binomial点全局p整除。仍缺原J的实际非零首系数。
 
 R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±κ12−j(κ1+κ2)，j是同Q真实spin。有限–奇异式及p²残值用精确Teich权付清。可独立选择两个不同Norm的split素，使两互Frobenius为0、κ12有限值非零，故真实二阶矩非零；该布局不是R14单Q图，未给原通常上界。
 
+
+R19：Bley–BKS完整higher norm在真正ratio单Q的I²或双Q的I1²I2²有非零首项；以两独立Kummer行和不同ξ-ray-class行选Q2，绕开self-spin，保留四Gaussian Euler零和双diagonal norm。downstairs指定valuation给显式非零minor。R16族原J mod p无条件I²、共坏I³；还缺angular项与原J的真双源保阶比较。
+
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`，05:40重连后重建两浅部分克隆；本次共享盘再次满，仅迁本会45MB克隆至空闲home并逐文件哈希核验，稳定链接保留。未推提交另以patch存context，草稿保留；两库cone sparse index。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。两库cone sparse index，不清理其他会话数据。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
-- 私库最新实际 pull `e40ce74863ffc6a6ca8df6fe3c71621f2d8ba5fc`（2026-12-04T05:42:04.758378+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
+- 私库最新实际 pull `7a116bb67240e9511e628032e60386ba9dfbd58f`（2026-12-04T06:30:56.947486+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R18 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位 R1–R19 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`b39a2694d910a2c76f64d9919f476bdfcea00ab8`；根与本题 README 差异均为空；检查时间 2026-12-04T06:21:30.382166+08:00。
+最近实际公库 pull/rebase：`ae8ccc6042cf2909a57093c9415d3db71abec81c`；根与本题 README 差异均为空；检查时间 2026-12-04T06:33:57.846990+08:00。
 <!-- LIVE_PULL_END -->

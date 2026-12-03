@@ -52,3 +52,6 @@ R14的[实际点与固定秩一下降](results/R14-supplement-the-actual-paired-
 
 
 R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-orbit-is-an-integral-basis.md)及[通常Selmer控制与伴随Sha消失](results/R17-supplement-usual-selmer-control-and-zero-companion-sha-in-the-actual-ray.md)：同一真实G轨的完整迹是固定非挠基的p单位倍；两CM轴均为正规整基，逐处通常控制给Sha(E_(5d)/A)[p∞]=0。原分子唯一写作J_QG，增广零；在原权零式消G后，坏时J首系数及实际B有p^ceil(a/2)整除，不损局部log高度。R16族的J入I³，真一/二阶点都在上层全局p可除。未证明原J的指定系数非零。
+
+
+- [R19](results/R19-nonzero-leading-angular-coefficients-on-one-or-two-actual-ratio-fields.md)：每个充分大普通p，真实单Q ratio的二阶项非零，或可选第二Q使双ratio全norm的(2,2)项非零。Bley–BKS的真分解群乘积理想保留全部四Euler零，无除轨道度；用两Kummer角色和一个不同ray-class角色独立破行关系，不假设self-spin非零。可在R16同一强符号/Hilbert分裂族实现；未认定该angular项等于原两J的双线性值。

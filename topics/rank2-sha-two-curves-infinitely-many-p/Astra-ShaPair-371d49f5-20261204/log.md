@@ -81,3 +81,12 @@ R17已推b1a09ed1c47aeba100ac62cf1a4073cccaa13b1e；实际pull到29679f4df57ba7f
 R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull/rebase重推；父b3b7af55dab3bbc098ea14f243e6a6b518f7ad76，根题无差。根独立重读R5和R14全部规范并逐段审两代理的参考轨道发现：G实际目标A_(5bd)、两horizontal旧相位、全Q−1迹均保留；e_Q的根仅±1。通常local-control逐处复核，Fp[P] socle维数比较给新辅助域上companion完整primary Sha=0。取消Glog只用于nontrivial χ，非零reference center的基点常数明确落norm理想，未擅自丢掉。R16族也逐项核t²=1、e_Q=±4、D_k的Hasse导数阶，得到两真点在上层p可除。未纳入尚无必要另审的characterwise Gross–Zagier推广。
 
 2026-12-04T06:15:38.587026+08:00：R17补篇本地96cba1a，pull已fetch到c6289c6后promisor取blob遭共享盘满，未当作push成功。检查仅两新增proof文件缺工作副本，提交对象完整；将未推commit导出36,028-byte patch并保存context，仅迁本会45MB两clone到空闲home，逐文件SHA256一致后保稳定链接，恢复HEAD文件。b3b7af55至已fetch origin/main的根/题README差异为空，继续实际pull/rebase和推送。
+
+
+## 2026-12-04 06:33 台北 — 真实 ratio 上的 angular 非零首项
+
+完成 R19 原文与独立审查：Bley 4.2/4.3 的 p-ETNC、BKS 5.3/5.14/5.16 与 Remark 4.13、Bullach–Hofer 2.3(c)逐一核实；R15 class-group supplement 的零 ξ-block 已重读。给单 ratio 二阶或双 ratio (2,2) 真非零，所有 diagonal p 迹不省略。加入 downstairs 指定新除子的非零 minor 公式；不拿 ramified upstairs valuation 模 p 代替。R16 原 first coefficient 无条件为零（r≥1 ⇒ J mod p∈I²），坏时为I³；主入口仍须 genuine two-source comparison。
+
+06:29 再次重连后 home 克隆失去；所有既成结果已推送。现从远端恢复两浅部分克隆到本会 workspace 的新目录，稳定链接保留，不清理其他会话数据；公库恢复 pull c50855f7138b377e531ef422e10c60a69d98a744 的根/题面 blob 均未变。
+
+私库恢复后实际pull 7a116bb67240e9511e628032e60386ba9dfbd58f，2026-12-04T06:30:56.947486+08:00，根README blob不变；只读来源未修改。

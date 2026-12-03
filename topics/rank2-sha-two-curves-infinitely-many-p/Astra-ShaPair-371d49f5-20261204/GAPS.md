@@ -114,3 +114,6 @@ R15的真angular Kato类是原θ-unit的全深度根式，并由两原Robert函�
 在R17的非异常split Q族及R16的指定符号族，真实参考轨的完整迹为固定非挠G0的p单位倍。逐处通常Selmer控制、同一Fp[P]的socle比较证明Sha(E_(5d)/A)[p∞]=0，且E_(5d)(A)在两CM轴上由真G轨给正规整基。原分子Y_F唯一写作J_(d,Q,a)Y_G，J属于K[P]、两p位整、增广为零。原权零式可在全部nontrivial角色取消G的真实局部log，因参考轨的代数独立和unramified/cyclotomic不交已证明其不为零。原usual坏于是迫J的一次系数与真实B被p^ceil(a/2)整除；R16族还迫Jmodp在I³及两binomial点全局p可除。不再另需局部非Wieferich假设或第二点预先下降。
 
 所缺是对无穷不同p，在两原行之一的这个指定有理系数推翻整除。R18计算同Q角向单位的第一矩恒零、第二矩为±κ12−j(κ1+κ2)；different Norm的真二阶非零可用Chebotarev构造，但尚不属单Q toric point轨道，也未保阶接到上述J。参考整基、伴随Sha的消失、angular单位非零均已证明；它们单独仍不限制两条原秩二曲线的usual维数。
+
+
+R19进一步把angular非零供给放在真实ratio场：每大普通p，或者一个Q的二阶系数非零，或者两个相互split的Q给全四Gaussian/双diagonal迹的非零(2,2)系数。其BKS contraction有可指定的 downstairs 非零valuation。原R16族中r≥1无条件迫J mod p∈I²，故其第一矩全局p可除本来成立；共坏增强为I³。当前精确缺口是同一单/双Q标记上的angular首项与两原J的保阶比较；已经不缺可共同选择的angular辅助素数。
