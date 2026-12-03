@@ -783,3 +783,94 @@ SHA256 为
 
 在新完整 ENDPOINT 证明实际返回前，本接口不启动实际重价消费者，
 也不因此声称肩锥桥或完整闭族已完成。
+
+
+## 15. 原 Frenet 可展面的非零径向法向速率
+
+本节保留原 R295 的真正 Frenet 表示和随 $s$ 变化的材料相位。
+内在 $r_s$ 常数不意味着 $n_s=0$；固定物理 $u$ 时原 $\theta$ 一般会变。
+这里给出的只是同一原表示的准确速率公式，可在必要时收紧一般曲面的
+法向输运收费，不把原可展面替换成直母线的材料参数化。
+
+按 R295 的记号，
+
+$$
+c_s=\frac{R+t}{r},\qquad s_n=\frac{bt}{r},\qquad
+u_0=c_s+bs_n,\qquad v_0=bc_s-s_n,
+$$
+
+且 $c_s^2+s_n^2=1$。因此准确有
+
+$$
+v_0=\frac{bR}{r},\qquad u_0^2+v_0^2=1+b^2.
+$$
+
+使用原正分支 $r,J,u_0>0$，原真二形系数为
+
+$$
+L=\frac{Cv_0^2}{rJu_0},\qquad
+m=\frac{Cv_0}{J},\qquad
+n=\frac{Cru_0}{J}.
+$$
+
+在准确正交单位基 $(X_s,X_u/r)$ 中，shape 矩阵是
+
+$$
+\begin{pmatrix}
+L&m/r\\
+m/r&n/r^2
+\end{pmatrix}.
+$$
+
+其行列式准确为零，唯一可能非零的主曲率为
+
+$$
+\kappa=L+n/r^2=\frac{C(1+b^2)}{rJu_0}.
+$$
+
+沿固定真实物理角，Weingarten 公式因此给
+
+$$
+\|n_s\|
+=\sqrt{L^2+(m/r)^2}
+=|\kappa|\frac{|v_0|}{\sqrt{1+b^2}}
+=|\kappa|\frac{R|b|}{r\sqrt{1+b^2}}.
+$$
+
+这通常为非零值；没有删除 $v_0$ 或冻结材料相位。
+如果同一原可展带已有 $|\kappa|\leq K$、$|b|\leq B$、
+$r\geq r_{\min}>0$，则由 $x/\sqrt{1+x^2}$ 的单调性，
+
+$$
+\|n_s\|\leq
+K\,\min\!\left\{1,\frac{RB}{r_{\min}\sqrt{1+B^2}}\right\}.
+$$
+
+因而在法向修补仍使用 cut 处原法向 $n(s_m,u)$ 时，
+
+$$
+|n(s,u)-n(s_m,u)|
+\leq |s-s_m|\sup_{[s_m,s]}\|n_s\|.
+$$
+
+一般桥界中用 $K|s-s_m|$ 支付的切平面泄漏，可以按此更小且仍非零的
+速率支付。原曲率 $K$ 自身、修补的完整一二阶导、平方 Gram 项及所有
+几何费用仍要保持；这条式子不许可将法向输运项设为零。
+若按每个桥子格使用 $r_{\min}$，它必须覆盖从 cut 到该子格的整段，
+不是只覆盖子格局部。
+
+developable_radial_normal_rate.cjs 的 SHA256 为
+bab875fa88b69562afc35db08b91476370ab978dbf825d726053d3a7a7b4d960。
+其接口 radialNormalRate({curvature,bound_b,R,radius_lower})
+仅作准确有理数和 $2^{-240}$ 向上平方根运算。输入 $K,B,R,r_{\min}$
+仍须由同一个实际原可展带的证书提供。
+原 target cache 已保存 $b$ 的完整有向有限表示，可复用它的全角范数；
+不需要重新组合肩部或改变原场。
+
+verify_developable_radial_normal_rate.cjs（SHA256
+edb6af25e932dc2548023fe87e2ac183cb7751a8e7079288f49126d4588a4477）
+的 261 项独立准确核验通过，包括 32 组非零 $b$ 的有理
+$c_s,s_n,R,r,t,u_0,v_0$，准确 rank-one 恒等式、速率平方恒等式和上界，
+以及 $b=0$ 分支及非法正分支输入拒绝。
+本节没有重算实际候选或产生新的实际桥预算；后继消费者若采用，
+须记录其自己的完整输入与费用。
