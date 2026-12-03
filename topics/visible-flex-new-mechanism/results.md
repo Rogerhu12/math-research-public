@@ -370,3 +370,10 @@
 [唯一极盘差替换](notes/2026-12-03-47159232099-the-same-accepted-wide-bridge-with-the-refined-polar-trace.md)使原43保common/phase并换入完整高阶盘；无拟合/ODE。Frenet读无连续误差证。
 [四轴与单运输真片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)证明只需一个完整phase轨迹内圆柱开片给4标δE，材料幅由真四轴保持；完整肩/极盘不是题面硬条件。
 [全纬S,b判据](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)完整支付2π归一、两端phase和仅C²的等弧二jet；真实空间目标可用这两量及变分，几何与pole仍另核。
+
+
+## 2026-12-03：局部真片修补、仅C²的全管必要式与新宽帽
+
+- [真扫片上的局部Green因子控制注册二阶](results/a-small-Green-conformal-factor-on-the-true-waist-patch-controls-its-registered-second-jet.md)：固定真柱片上Δ_hq=1−e^{2q}，局部Poisson估计和镜交点刚姿给全C²误差O(q)，不需外域dq或曲率残差。全域固定g趋零与严格管余量仍未实现。
+- [两个空间两jet测试全局滚动半径](results/R938-two-spatial-two-jets-of-a-material-latitude-test-the-global-rolling-radius.md)：内外法球分离给r²|Ni−Nj|²+2r|d·(Ni+Nj)|≤|d|²。相同纬圈的候选法由同一常数c和二号决定；全c箱严排可转2SAT，只需C²和带误差的真实两jet，不需三阶Frenet。
+- [宽固定极帽支付弯曲腰圈的全部投影矩](results/R938-a-broad-fixed-polar-receiver-pays-all-projected-moments-of-the-moving-closed-hairpin.md)：新ε=0真柱、固定旋转材料、真圆极、全Gauss及三个投影矩有显式全参数场；半帽面积<13.8且不缩带内距离。剩余一个真实相容T及三向末圈积分。原矩种子若冻结前脉冲，在长平段必于s<.346焦化；新求解须改其真实入口。任何合格闭嵌入自动有整像非合同，因内在两极唯一确定腰圈。未宣称空间帽存在。
