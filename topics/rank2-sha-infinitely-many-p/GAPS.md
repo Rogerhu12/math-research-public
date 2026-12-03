@@ -164,3 +164,8 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ## 同一辅助族的解析秩一与whole faithful Sha已无条件接合
 
 [R1122](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)已在每个充分大惰p的原governing辅助族证明全部faithful L函数解析秩一，消除R1118时保留的相交问题。精确whole faithful群为k^d，Q下降为(Z/p)^d，d是原base Sha[p]的完整维数；局部指数e′=1−ε由实际对称对偶同构确定。它实现、而未排除base的未知残余维数，尤其允许可除部分。当前更强目标仍是无穷p的d=0；主README只要求有限，可以改证原κ特征0非零而允许有限非零Sha。两门均未闭，继续真实跨p算术输入。
+
+
+## 原两全局分子的有限差分关系已排
+
+[R1123](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)给真正原两行的Gaussian群环自由性，且固定支撑在全部高height点仍End(A)独立；无须给变动关系系数任何高度上界。剩余是原完整tame平均及Euler积分的增长支撑，尚未证明其零会产生这种有限差分关系。此固定函数的算术输入须继续推进，不能代替主目标。

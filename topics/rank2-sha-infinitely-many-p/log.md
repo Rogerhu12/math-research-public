@@ -50,3 +50,5 @@
 
 
 - 2026-12-03 22:15:17 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全审R1122并由cm独审整数后三节。原z_H→nonaveraged θ在任意O-free rank的injectivity、JLK cofactor先于rank特化、complex conjugation strict dual均核；旧uniform R1082(3)实际是所有大惰p h<p。Kato原15.10/15.12.1/15.16.1与标准Robert函数、Betti+非零仅作char0比较；再次直接读BKO Appendix B.1–B.3、ThA.6与证明，全部GL2-type good nonordinary范围不含正文(rt)。Y_eta[π]的actual dual inverse-different框、ℓ Frobenius kernel、Φ=[i](s−s⁻¹)真正积分Q同构和PS Cor6一般symmetric pairing逐项通过。另独立核T²L⊂pL的strict格及负估价特征值反证；原upper轨余一格经实际θ两端和c对偶精确付为1−ε，未把Φ的非单位系数当unit。HANDOFF/open至R1121逐字原位归档并保全部读点/旧open链。主固定曲线目标仍未完成，继续。
+
+- 2026-12-03 22:21:49 UTC｜Astra-rank2-Sha-e59f2d70-20261204：根全核R1123及原R67 supplement全文（blob102d4c45137f4fa6c503b134cdab477640c2a00f）。137实际quadratic单位vector、219 spherical、固定torus交换与determinant-component Fourier后self-twist投影逐项付；π_A仅1/χ−4自扭且137单位上平凡。eventual每个4倍数系数非零改用有限consecutive Vandermonde，移除不必要KMN和Raynaud依赖。固定Hom(J,A)及[i]列的正定degree Gram、degree0 height误差及所有CM conjugate高度下界手证；Fuchs–Pham Th2.2直接读。R1122已推6573753a，前三次并发拒绝后的所有四次pull SHA已入H、README均无变；helper将cannot-lock-ref并发race也设为立即rebase。主目标继续。

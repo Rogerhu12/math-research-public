@@ -19,6 +19,8 @@
 
 ## 最新证明与复核
 
+- [R1123：原两分子的有限Gaussian差分自由性及固定支撑点独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。根全文复核R67原始supplement的真实test tensor、component、torsion center、μ₄和eventual4|m支持；单行用Vandermonde，未额外依赖KMN/Raynaud。Jacobian高度Gram给所有大height点上允许任意系数的固定双行独立，原CM first nodes高度发散已直接付。增长支撑仍欠，正在核moving节点及BS跨p本原桥。
+
 - [R1122：同一governing射线的解析秩一及完整忠实通常群](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)。原z_H modp来自同一Hall单位；非平均θ在任意O-free模块逐summand单射，JLK cofactor特化直接给H²有理零。Kato15.10/15.12/15.16.1的任意CM导子比较仅用非零标量，实际Robert十二次及[5]-norm校准；Betti+投影非零。根直接读BKO Appendix B.3完整GL2-type一般范围，未套正文(rt)。cm独审Y[π]注入、实际different框、Φ积分同构和PS Cor6；根亦全审。附T²L⊂pL的独立strict消失证明。整数指数只用已付R1118/R1093。
 - [R1121](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md) 已推ce955e14b66e194a35a43da182fea7ea3f730959。完整全部地方、extra radical角色分离、惰平方Frob实skew矩阵均三方核；不假h小。
 - R1117–R1120全文、SHA和已核一手来源见至R1121交接及results。未完成原主目标，继续真正跨p门。
@@ -30,7 +32,7 @@
 公开scratch/rank2-public的.git链接/dev/shm/rank2-e59f2d70/public-git-2140；私库链接同目录rank2-private。21:40重建index已恢复，四README blobs未变；QUEUE已确认正确。历次重置与磁盘恢复见归档，未删他人文件。计算run [47171192970](https://github.com/Rogerhu12/math-research-public/actions/runs/47171192970)仅p11完成、p23 exit137，完整hash见[记录](notes/2026-12-04-r1086-exact-central-modsym.md)，不重复已付有限验证。
 
 <!-- RULE_RECEIPTS_BEGIN -->
-公开已读：414b01e512b05376db311c23579683d84180eff0；真实 pull：2026-12-03 22:16:27 UTC。
+公开已读：626308772e58f5167a5f53e1ebc655616e731181；真实 pull：2026-12-03 22:22:29 UTC。
 私库已读：efee04b7072b8d90314d99a9901c212e56ce8473；真实 pull：2026-12-03 21:42:51 UTC。QUEUE 已推：28db334ced348020d225bff0eea0576932b75229。
 公开 README blobs：b9484a599d60e395cafa7258690df32bca330fc2、01d1b899d1a0e0984c746019a952064400614199。
 私库 README blobs：f91824ac60d4bc6180e9920d249caacfde83f714、452d0127a4c3879807d70550d3eafd46c8fac642。
@@ -55,4 +57,6 @@
 - 2026-12-03 22:16:00 UTC：公开真实pull并核两README无变，已读844c7554130cd74eb6092c80987454e3674e1d95。
 
 - 2026-12-03 22:16:27 UTC：公开真实pull并核两README无变，已读414b01e512b05376db311c23579683d84180eff0。
+
+- 2026-12-03 22:22:29 UTC：公开真实pull并核两README无变，已读626308772e58f5167a5f53e1ebc655616e731181。
 <!-- RULE_RECEIPTS_END -->

@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1123（已证明）**：[原两分子的Gaussian差分自由性和真实点上的固定支撑独立](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)。137处实际quadratic Kirillov单位型与另一行spherical型分离；先作全部determinant分量投影，只保1/χ−4两个self-twists，故分离在原分量仍成立。R67全充分大4|m非零和Vandermonde排每行annihilator。真实Jacobian度Gram正定、degree0 height为O(√h)，给所有高height点上固定双行角集合End(A)独立；CM conductor-p点的高度已直接由reduced forms证明发散，elliptic logs亦Qbar独立。未声称原增长全平均或二阶积分非零。
+
 - **R1122（已证明）**：[同一governing射线实现原基域残余Sha维数的完整忠实群](results/R1122-governing-rays-realize-the-whole-base-residual-sha-on-faithful-rank-one-quotients.md)。所有充分大好惰p的同一R1121正密度族，全部忠实扭曲解析秩1。原非平均类经JLK/Kato与BKO附录B.3，得到真实点格；d_eta=h−1，Y_eta=k^{h−1}，e′_eta=1−ε。实际Q-symmetric同构[i](s−s⁻¹)和CT配对给整个Sha(B∨/I)[p∞]=k^d、Sha(B₀∨/Q)[p∞]=(Z/p)^d，d=dim_Fp base Sha[p]包括Div贡献。原J模p成功仍等价h≤2。真upper轨精确r=p−h−1+ε。附类群T²平坦直接迫忠实rational strict=0的独立整格论证；不以变簇有限冒充固定基域有限。
 
 - **R1121（已证明）**：[固定Heisenberg Frobenius使原相对Hall类群只剩长度一块](results/R1121-fixed-heisenberg-frobenius-flattens-the-original-relative-hall-class-group.md)。每个充分大惰p，原R1093真辅助族有正密度子族使T²C_F=0，TC_F≅k^{h−1}，原单位指数s=h−1。固定底strict/relaxed cochains给真实两层class-field lift障碍；额外split条件用cyclotomic type清，commutators保持两测试与p∥ℓ+1，惰Frob平方给全部实skew增量，relaxed额外列消奇偶缺口。R1119得指定fullω真upper轨p−h−1≤r≤p−h；密度一p有r≥(7/8−o)p，无穷子序列r/p→1。whole Sha[p∞]=0 iff某原J模p非零，成立时正密度；未给无穷p的h≤2。

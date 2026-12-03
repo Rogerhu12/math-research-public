@@ -30,6 +30,8 @@ R1100惰无权Hecke和0；R1101原packet异值、R1107固定Gaussian四元数壳
 
 R1120同一Euler primitive在第二Gaussian中心失算术性，不能以多中心正容量跳过这个条件。Gaussian差分逆未被排除。full-tame CRT当前总degree0；必须保每个真实t-principal part和实际允许分母、计算所有地方净成本。自由短Bézout向量不等于非齐次同余覆盖。全局代理继续真覆盖或原CM点关系的新输入，不转去局部碎片。
 
+[R1123](results/R1123-the-two-original-numerators-remain-independent-under-fixed-gaussian-differences.md)现已排除原两行任何固定有限Gaussian群环关系，并在所有大height的真实节点得到固定双行支撑的End(A)/log独立。允许每点关系系数变化，但支撑固定；继续实际moving节点和增长支撑，不将该结论误用于完整中心积分。
+
 ## 五、原其它分支保持开启
 
 - **E137 proper及中央位。** R1086全部无进位中央平方根同一首位；原v_p(R_{p+1})=1须无穷p，两共振不抵消不等于某首位非零。R1087高权两生成元条件与原Sha[p∞]=0等价，较高Smith因子非原usual因子。
