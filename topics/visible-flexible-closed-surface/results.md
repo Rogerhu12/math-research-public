@@ -81,3 +81,5 @@
 - [R9027：原g中央三重闭Cauchy圈的全角主曲率小于1/2](results/R9027-threefold-central-closed-cauchy-circle.md)（已证明）：真rho/p输入、镜面乘积严格除螺距、含参数与积分误差的整数迹异号，实际嵌入闭圈及全角有理焦界；产生原g正宽等距有边环带，全域闭返仍待。
 
 - [R9033：固定g独立深部加密并保持完整闭族几何](results/R9033-independent-deep-refinement-of-the-complete-fixed-metric-family.md)：旧深部真点≥1.23334730e−14，新完整深域≤8.166582e−15；同D、准确reach、材料界和全时谱误差保留，五时网格真实更新。全深自由表示仍在继续。
+
+- [R9034：固定实际倾角的全模全尾传输逆](results/R9034-an-all-mode-transmission-inverse-with-the-physical-angle-prescribed.md)：以幅度替换自由角度，Schur标量在真支非零；紧有限角区间除有限例外有两侧有界增广逆，仍须完成非线性匹配与几何估计。
