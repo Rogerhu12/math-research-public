@@ -34,7 +34,9 @@ def flux_sweep(H,faces,Q,area,phase,single):
     keep=(a<c)&(Q>0)
     if np.any((a<c)&~keep):raise ValueError("Positive-height triangle with zero or nonfinite gradient")
     levels=np.unique(H);index=np.searchsorted(levels,height);i,j,k=index.T
-    valid=(levels[:-1]>=0)&(levels[1:]<=1)
+    valid=levels[1:]>levels[:-1]
+    undershoot=max(0.,-float(levels[0]));overshoot=max(0.,float(levels[-1])-1.)
+    single=bool(single and undershoot==0 and overshoot==0)
     if not np.any(valid):raise ValueError("No positive interior height slabs")
     logQ=np.zeros(len(faces));logQ[keep]=np.log(Q[keep])
     shift=np.sum((area*Q)[keep]*logQ[keep])/np.sum((area*Q)[keep]);v=logQ-shift
@@ -75,7 +77,7 @@ def flux_sweep(H,faces,Q,area,phase,single):
     flux_integral=np.sum(d*(left[:,0]+right[:,0])/2)
     diag=dict(regular_intervals=int(valid.sum()),all_regular_height_logQ_osc=worst[0],worst_open_height_interval=[
               float(levels[h]),float(levels[h+1])],two_physical_faces=[f0,f1],logQ=[float(logQ[f0]),float(logQ[f1])],
-              shape_independent_angular_steps=nn,finite_height_range=[float(levels[0]),float(levels[-1])],requested_Q_log_sup_upper=worst[0],
+              shape_independent_angular_steps=nn,finite_height_range=[float(levels[0]),float(levels[-1])],negative_overshoot=undershoot,positive_overshoot=overshoot,requested_Q_log_sup_upper=worst[0],
               requested_Q_log_sup_lower=worst[0]/nn if single else None,
               single_PL_leaf_at_all_regular_heights=bool(single),optimal_variance_Gauss8=je8,
               optimal_variance_Gauss16=je16,quadrature_difference=abs(je16-je8),minimum_computed_variance_density=min(neg8,neg16),
