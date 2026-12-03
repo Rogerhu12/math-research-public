@@ -613,7 +613,7 @@
     ]
   },
   "physical_return": {
-    "run": "47129992866",
+    "run": 47129992866,
     "job": 144336753773,
     "artifact": 15733473860,
     "name": "physically-read-returned-cone-directions-47129992866-1",
