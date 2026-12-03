@@ -349,3 +349,9 @@
 
 [实际宏长负肩](results/R938-macroscopic-negative-shoulder-with-an-injective-normal-tube-and-positive-round-disk-area-transport.md)固定新c=.07、t≤.5，真实全周期解可延拓至任何p′<.30：加权两特征导数交叉二次项严格相消。真主曲率≤3.125，t≤.43的所有±.28正常映射联合单射，由共同高度层、极角度数及半径单调证，不是采样点证。真实环面积支付首项ct⁴J且J>8；不将o(t⁴)推至远端，也不移旧D/闭帽。
 [剪切唯一极盘与rim最大曲率](results/R938-the-full-shear-determines-the-positive-round-disk-and-its-largest-curvature-is-on-the-rim.md)证明任意平面正椭圆a的齐次Euler-Robin核仅线性（方向导最大原理+两对径支持+Hopf），得到正圆盘形的全局唯一性和π类任意既有SPD盘附近完整M的局部可解性；近球δL=Hilbert δM。面积均值可先精确代数校准，Simons恒等给真完整盘最大主曲率由一圈L,M决定。没有断言任意大M可解或完整闭体reach通过。
+
+
+### 全闭torus的实际周期材料流与全相Gram公式（2026-12-03）
+
+[完整证明](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)已root、cap、exact三方逐式核。真实宽肩采用全阶flat端点；外域调和无临界叶接真横坐标，全叶归一化角给C²全时闭嵌入流。原保护带完整phase、full O3材料下界>.30007409D与五个互不碰材证的刚运标记给δE>0。任意真实叶点与其phase像的最大绝对log-Gram特征值精确为 |Δlog Q|+2 asinh(A|ΔC|/2)。此式适用于全时；目前没有数值或严格1e−6通过，也没有reach≥.1D。全文明确初始g在每个实际候选冻结后才允许称精化。
+
