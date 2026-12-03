@@ -174,3 +174,10 @@
 ### R938：邻题同一bf5e完整族的全相位上界归约
 
 [同对象完整上界归约](results/the-neighbor-bf5e-all-phase-material-upper-bound-reduces-to-eleven-saved-shoulder-rings.md)固定R298/R300真正bf5e、原材料和全部相位。固定材料标记在同一欧氏注册下相消；全帽和全部肩锥六段桥已由自身连续几何给材料位移<.790，剩原肩只需已付11圈的全角上包及真正径速插补。新入口仅消费114KB预览中的原始Laurent端词和已有真位置误差，不重PDE/框/网。是否严格低于本题.3D等实际有向返回；不移用另一q151输入。
+
+
+## 2026-12-03 · 整周C⁰端迹与原bf5e全相位界
+
+[三项真实端迹的连续最大范数Codazzi延拓](results/R938-a-continuous-supremum-norm-Codazzi-extension-from-the-three-true-rim-errors.md)用H¹缩放核与平方可和余项给完整高频全段界，不消耗输入角导。原峰值所需新p常数、低模相容与非线性Gauss不在此引理内。
+
+[原bf5e两闭族全部相位](notes/bf5e-all-material-labels-and-all-phases-are-strictly-below-thirty-percent.md)的材料比严格≤15800000/59594551<.265125。原肩11已付圈加有向角尾及圈间速度、完整帽桥界覆盖整个M；撤下原样转用/延长相位的30%路线，不撤下不同物理输入。实际47104680086及证书费用见note。
