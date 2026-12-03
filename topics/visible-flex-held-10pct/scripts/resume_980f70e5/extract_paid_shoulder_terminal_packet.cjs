@@ -97,7 +97,8 @@ function extract(metricDir,frameDir,scripts,outfile){
  const body=Array.from({length:6},(_,j)=>traceFromData(sampleData(bodyReader.previous,bh,j),2)),cartesian=Array.from({length:12},(_,j)=>traceFromData(sampleData(cartReader.previous,ch,j),1));
  fs.closeSync(bodyReader.fd);fs.closeSync(cartReader.fd);
  const sourceNames=["extract_paid_shoulder_terminal_packet.cjs","certify_signed_polynomial_trial.cjs","certified_signed_polynomial.cjs","cartesian_polynomial_trial_reader.cjs","keep_macro_variable_anisotropy.cjs","joint_cap_extended_dirichlet.cjs"];
- for(const name of sourceNames.slice(1,5))if(fp.identity.sources[name]&&sha(path.join(scripts,name))!==fp.identity.sources[name])throw Error("Extractor dependency differs from paid frame: "+name);
+ for(const name of sourceNames.slice(1,5))if(!fp.identity.sources[name]||sha(path.join(scripts,name))!==fp.identity.sources[name])throw Error("Extractor dependency differs from paid frame: "+name);
+ for(const name of ["certify_signed_polynomial_trial.cjs","certified_signed_polynomial.cjs"])if(!metric.identity.source_sha256[name]||sha(path.join(scripts,name))!==metric.identity.source_sha256[name])throw Error("Extractor dependency differs from paid metric: "+name);
  const packet={version:"HELD10-PAID-TERMINAL-PACKET-v1",identity:{...EXPECTED,metric_manifest_sha256:sha(path.join(metricDir,"certificate-manifest.json")),frame_manifest_sha256:sha(path.join(frameDir,"frame-manifest.json")),metric_files:mi,frame_files:fi,sources:Object.fromEntries(sourceNames.map(n=>[n,sha(path.join(scripts,n))]))},
  physical_end:pair(physicalEnd),stored_last_node:pair(right),exact_original_polynomial_argument:pair(t),exact_mean_shift:pair(mean),chart_inactive:true,rpp_exact_zero:true,
  radius_center:rr[0].add(rr[1]).div(q(2)).toString(),radius_error:rr[1].sub(rr[0]).div(q(2)).toString(),radial_slope_center:rp[0].add(rp[1]).div(q(2)).toString(),radial_slope_error:rp[1].sub(rp[0]).div(q(2)).toString(),
