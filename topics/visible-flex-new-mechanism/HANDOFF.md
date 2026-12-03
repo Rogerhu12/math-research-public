@@ -30,7 +30,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 原继承p的J12 run47079827061两级仅至60圈，fineκ74.61/Cmin.01314，首厚度必要乘积已在第6圈18.43>10；失败来自实际形状，不是调容差。
 [新p=1+t⁴/64严格肩](results/R938-an-exact-full-J12-waist-shoulder-with-a-quantified-three-tenths-normal-strip.md)证明整t≤.327真存在、嵌入、双肩/腰闭法条.30、|κ|<2.79、D<2.83；也适用下述θ平台，完全不同g。
 **新真实出口run47082671684/job144170398008成功**，192/384两层全74圈，maxGram1.10069e−11/3.06044e−11、κ2.77777779/Dsample2.80726470；summary193043/febfaff9，art15706827205/27142364/8a13c2b2e658266cdce33a6632002c7a24b447054885aec728d56fa6c957c78b。
-出口0 99864/f66404cbd569b6a6771a41644d834bc186bfea9e020827a9acc2b8999fd3f72a；1 203334/52e11025a337f02e480aa879672b238f1c06478636ede56e404763be6156f251。同材料插值C²差仍有X≈2.3e−5/Xuu≈.0017（零时也有），已定位原np.interp折线原标读造成；a48ebab/83d0431/1da8f1新纯后处理已触发，真u有限原函数反演、位置三主迹谱插值再导六jet/初值解析对账，间时明确为新Hermite定义，0旧PDE/SE3。远帽仍未解。
+出口0 99864/f66404cbd569b6a6771a41644d834bc186bfea9e020827a9acc2b8999fd3f72a；1 203334/52e11025a337f02e480aa879672b238f1c06478636ede56e404763be6156f251。[同材料真实后读47085835382/job144181514262](notes/R938-two-complete-registered-J12-shoulders-on-the-same-quartic-metric-and-the-inlet-interpolation-error.md)已剥离旧np.interp误差：149时×256标签末ΔX1.26e−14、全ΔXuu4.58e−8；Gram7.83e−12/2.52e−11。art15707903573/86836/a0052868；两个同标出口31812/b6ede5a2与32082/6d491f7f。中点为明示新Hermite图，无连续证移用。远帽仍未解。
 [直接θ平台腰](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)：rho底.36/a=.09/e=.03，真台长>π/2、弦差>.942、静态reach.34/D<3；一腰盘承全部相位标记，释放极帽，仍须先有全内在圆。[单外张全帽已证总负Gauss面积>.031](results/a-thick-quarter-shift-sphere-with-one-outward-excursion-needs-more-than-point-zero-three-one-negative-Gauss-area.md)，温和肩仅<.0275；完整尾须有额外负量或改变外张结构，不能直接接旧正帽。
 
 ## 原wide肩的连续有限证与真正Cauchy延拓
@@ -38,7 +38,7 @@ native47046345625 attempt9/job144160664010成功推dec5b63c773bbe5aa8d316d7af29b
 [原6fd6连续Gram](results/R938-the-fixed-fine-wide-annulus-has-continuous-Gram-error-below-one-millionth.md)：47055245033全角×74段/151cells严格≤7.711594597450042e−7；cut68≤2.667713731486599e−7。fine921728/6fd6b36e98672f8184b14464a9ddf545f121216c1fd7fdaf6c6e5171dd5311c3，原47049343096 12位置均存，禁止重跑。有限proof加密不等于真同g精化。
 [同有限位置闭法条.3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：原47073687234连续BCD＋47079026721末缘512角A>.0101435，两门度数/代数增宽，含双肩/腰/异偏距；|κ|<2000/601。不转远帽或另一真Cauchy像。
 [真周期Cauchy延拓](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)由891盒有向比较严格到354680907115879/1125899906842624（>.31272）；真嵌入仍只证.18。
-正则C/Y＋SE3源/证明及3072全74场已有；原7104采样比较PASS末V .021368<Cmin.3104，**全时有向47078709083/job144156652612**实际68 V≤.178232、71≤.241480、末通过.285322；861盒充分bootstrap不足，非真爆炸。art15706360059/199799/919236ce；summary55337/89f0f103；全891系数711329/90255a12。exact新仅读两系数表分离forcing/transport等，源d4dc057/cfg165b1eb/wf19a4aa7已main触发；0旧FFT/PDE，诊断混合量非证，再有理由才局部细化。
+正则C/Y＋SE3源/证明及3072全74场已有；原7104采样比较PASS末V .021368<Cmin.3104，**全时有向47078709083/job144156652612**实际68 V≤.178232、71≤.241480、末通过.285322；861盒充分bootstrap不足，非真爆炸。art15706360059/199799/919236ce；summary55337/89f0f103；全891系数711329/90255a12。exact新仅读两系数表分离forcing/transport等，源d4dc057/cfg165b1eb/wf19a4aa7已main触发；0旧FFT/PDE，实际47084864559/job144178094001仅source_growth造成主要差，替此组为sample全终点V=.0472（仅诊断）；actualart15707664712/320457/55778a37。接着只定向收紧D/B代数系数，不重旧场或残差。
 
 ## 全局已证工具与分工
 
