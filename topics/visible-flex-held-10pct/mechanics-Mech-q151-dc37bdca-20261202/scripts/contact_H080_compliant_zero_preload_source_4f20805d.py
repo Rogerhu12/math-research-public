@@ -103,6 +103,15 @@ def run(a):
                 dst=a.out/last['file'];dst.parent.mkdir(exist_ok=True,parents=True)
                 dst.write_bytes(z.read(last['file']))
                 check(digest(dst)==last['state_sha256'],'Different last accepted state')
+                previous_progress=z.read('progress.json');pointer=json.loads(previous_progress)
+                check(all(pointer[k]==last[k] for k in ('file','state_sha256','x_sha256','d_sha256','rule'))
+                      and pointer['origin']==plan['states']['minimum_amplitude'],
+                      'Different signed previous continuation link')
+                (a.out/'progress.json').write_bytes(previous_progress)
+            receipt['resumed_source']=dict(artifact_id=a.resume_artifact_id,zip_sha256=a.resume_zip_sha256,
+                      previous_stage=previous['stage'],last_state_sha256=last['state_sha256'] if last else None,
+                      previous_detailed_sha256=previous['detailed_sha256'])
+            flush()
     with tempfile.TemporaryDirectory(prefix='q151-compliant-source-') as td:
         seen=[Path(n).stem for n in cycle['model_source_sha256'] if Path(n).stem in sys.modules]
         frozen,_=freeze(Path(td),manifest);sys.path.insert(0,str(frozen.resolve()))
