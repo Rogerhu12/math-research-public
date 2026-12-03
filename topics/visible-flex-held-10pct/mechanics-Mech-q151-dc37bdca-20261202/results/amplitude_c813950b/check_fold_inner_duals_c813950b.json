@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "scope": "manufactured fixed section",
+  "thin_inner_tolerance": 7.071067811865476e-07,
+  "compact_dual": 4e-07,
+  "canonical_dual": 9e-07,
+  "actual_thin_dual_gate_pass": false,
+  "baseline_default_pass": true,
+  "unscaled_two_norm_pass": true
+}

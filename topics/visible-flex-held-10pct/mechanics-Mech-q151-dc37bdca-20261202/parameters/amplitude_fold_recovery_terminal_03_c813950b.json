@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "repository": "Rogerhu12/math-research-public",
+  "source_run": 46933018738,
+  "numerical_source": "a5632ad25713a7e468e27670ed8d2e791af59671",
+  "snapshot_commit": "9878c1071ea6d51b6e839d6e3ce46cd92fa4ad7b",
+  "backup_helper_sha256": "2cef677066f8b17db5305c2592bac431f36b92eb9202426dffc92a4ade02f32a",
+  "canonical_G4_integration_sha256": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+  "canonical_G4_peak_sha256": "87a973e48ea1490a5039b97941ad57996c7284f13710b257a0ee7b7a5df685d3",
+  "cases": [
+    {
+      "label": "fold-H150-a45-P-F24-L24x32",
+      "alpha_deg": 45,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939448,
+      "status_sha256": "7039b81571b7f19d164c0021f3214188b3f75fd654db9f3d6db2315b0937ee86",
+      "seed_sha256": "0f6ef9989187aeb4d2760f92024cae0137ce9de371fe308fd1ea39a77d6be63b",
+      "sections_sha256": "3a128e7560e7ac0393b38d0abca7e802c12983ecbf29e6d7ed4a82acb35ac36c",
+      "expected_seeds": 3,
+      "expected_sections": 42,
+      "entry": {
+        "C_mm": 7.247111813809267,
+        "h_mm": 0.03200051490064451,
+        "state_sha256": "3df995fdc7140baf2f3a62fc5db2adfc2f1be69dc2d04e0bd0de4a0d94ad275e"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15671105035,
+        "sha256": "0284e847b7a91850d60d79af4a7302bd070ecf905cdace0844aebefc4abd28a6"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.4,
+          8.55
+        ],
+        "h_mm": [
+          0.01,
+          0.044
+        ],
+        "href_mm": 0.03200051490064451,
+        "reason": "The measured force valley reached h=.0320005 mm at the old .032 lower bound with positive F=.0006252 N. The preceding .0320521-mm stencil has opposite Schur signs across its center. Extend below that finite bound while retaining space on both positive sides; the near-zero radial stiffness does not verify a fold.",
+        "parent_section_index": 40,
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.032,
+          0.135
+        ],
+        "parent_force_N": 0.0006252005523681563,
+        "parent_K_N_per_mm": -1.2116681419249057e-07
+      }
+    },
+    {
+      "label": "fold-H150-a90-P-F24-L12x16",
+      "alpha_deg": 90,
+      "level": "P-F24-L12x16",
+      "job_id": 143646939444,
+      "status_sha256": "34a5a0a85e9178d30d240afe6dbd32f0ba98933722b6bd272eb800f001121104",
+      "seed_sha256": "acf4d914680c539121c5b1f4353daf42f4b1a1617f1f039e890f28238c01933c",
+      "sections_sha256": "3470c6c238c3da0ebd98e60189cd1f33cccaa585a4f5eb76b5e8129463c0822f",
+      "expected_seeds": 3,
+      "expected_sections": 16,
+      "entry": {
+        "C_mm": 7.605060297182335,
+        "h_mm": 0.06285815625933708,
+        "state_sha256": "27e33c9169257c7ed42f50785d01fddca74cd92c2609286fc3a51c61fefe95b6"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15669222794,
+        "sha256": "af13c396fdecf16eb0d561634b0311fa7ae48bbf89c92b4c10cc1d6878085072"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.9,
+          8.2
+        ],
+        "h_mm": [
+          0.048,
+          0.08
+        ],
+        "href_mm": 0.06285815625933708,
+        "reason": "At fixed C=7.60505052 mm the measured forces at h=.0626855919 and .0630375919 mm have opposite signs. The update at .0628581563 mm has very small F and K. Verify the actual two roots, high-amplitude branch return, half-step conditioning and event direction.",
+        "parent_section_index": 15,
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.022,
+          0.11
+        ],
+        "parent_force_N": 3.6139609303110054e-10,
+        "parent_K_N_per_mm": 8.583506125530995e-12
+      }
+    },
+    {
+      "label": "fold-H150-a90-P-F24-L24x32",
+      "alpha_deg": 90,
+      "level": "P-F24-L24x32",
+      "job_id": 143646939487,
+      "status_sha256": "9851e2d6175fb900f6bd9f21ad3ffe1007376b96e5ce046906907d49fe9747fd",
+      "seed_sha256": "58fc9ca05cb67359dc0d222a1fb2e704c932d7937b85d7f983cdd634d7e4d159",
+      "sections_sha256": "ec58d827a30b9b73b2815f0307338647a27634d59df9f27fb158ada9eae96426",
+      "expected_seeds": 3,
+      "expected_sections": 24,
+      "entry": {
+        "C_mm": 7.451336234840291,
+        "h_mm": 0.026874583687007767,
+        "state_sha256": "a816bc87cb676669cfb68dac4421d97c01be5e5e9f572aab26c79c3e810e030b"
+      },
+      "terminal_conclusion": "cancelled",
+      "terminal_artifact": {
+        "id": 15670063144,
+        "sha256": "86612eafe14a8b410a91b68de719c4547255cbd61efefdd0e844aa4b3b56bef9"
+      },
+      "recovery_window": {
+        "C_mm": [
+          6.65,
+          8.6
+        ],
+        "h_mm": [
+          0.008,
+          0.037
+        ],
+        "href_mm": 0.026874583687007767,
+        "reason": "The measured centers at h=.03112415 and .02687458 mm both had positive F and K; F fell from .00159408 to .00086653 N. Extend below the old .022-mm lower bound with a strictly positive bound and scale the residuals. Neither observation proves an original-span root or stable high-lobe minimum.",
+        "parent_section_index": 20,
+        "original_C_fraction_window": [
+          0.66,
+          0.97
+        ],
+        "original_h_mm": [
+          0.022,
+          0.11
+        ],
+        "parent_force_N": 0.0008665303124038579,
+        "parent_K_N_per_mm": 3.5123623383888627e-06
+      }
+    }
+  ],
+  "scope": "Terminal jobs only. True parent fields and local positive search windows. The windows guide the search and do not establish a fold.",
+  "prelaunch_terminal_archive_verification": "worker_verification_pending"
+}

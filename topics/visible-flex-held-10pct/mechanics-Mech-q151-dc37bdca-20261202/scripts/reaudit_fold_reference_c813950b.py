@@ -103,7 +103,12 @@ def run(a):
     observed_sign_probes=set()
     largest=dict(force_N=0.,curvature_N_per_mm=0.)
     verified_count=0
+    href=event.get("positive_scale_h_mm")
+    if href is not None and (not np.isfinite(href) or href<=0
+            or event.get("recovery_window",{}).get("parent",{}).get("h_mm")!=href):
+        raise ValueError("the positive normalization must identify the archived parent thickness")
     for h,group in sorted(by_h.items()):
+        tol=config["stationarity_tolerance"]*(min(1.,(h/href)**1.5) if href else 1.)
         m=copy.copy(model0);s=h/h0
         m.h_mm=h;m.cm=model0.cm*s;m.cb=model0.cb*s**3
         m.__dict__.pop("reference_hessian",None);m.__dict__.pop("_reference_solve",None)
@@ -141,8 +146,7 @@ def run(a):
                     hsha=sparse_sha(H)
                     verified_count+=1
                     ref=metric.audit(m,x,g,real)
-                    if (ref["state_sha256"]!=hs or real["projected_gradient_dual_norm"]>config["stationarity_tolerance"]
-                            or ref["dual"]>config["stationarity_tolerance"]):
+                    if (ref["state_sha256"]!=hs or real["projected_gradient_dual_norm"]>tol or ref["dual"]>tol):
                         raise ValueError("stored state fails a current reference-dual stationarity gate")
                     if with_peaks:
                         row,name=final[hs]
@@ -178,7 +182,7 @@ def run(a):
                         if (abs(real["U_J"]-r["U_J"])>max(1e-10,1e-7*abs(r["U_J"]))
                                 or dF>max(1e-8,1e-7*abs(r["force_N"]))):
                             raise ValueError("re-evaluated original-span energy or reaction differs")
-                        r.update(native_reference_audit=ref,native_tangent_state_sha256=hs,
+                        r.update(native_reference_audit=ref,native_tolerance=tol,native_tangent_state_sha256=hs,
                                  native_tangent_quadrature_identity=G4_SHA256,native_tangent_sha256=hsha,
                                  original_grid_recomputed_force_N=real["radial_force_N"],
                                  original_grid_recomputed_k_N_per_mm=curvature,

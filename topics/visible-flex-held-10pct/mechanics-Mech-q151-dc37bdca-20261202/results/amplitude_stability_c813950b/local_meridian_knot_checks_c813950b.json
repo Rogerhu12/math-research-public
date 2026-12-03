@@ -1,0 +1,65 @@
+{
+  "constructor_compact_stream_gauge_ring_and_cache": true,
+  "status": "passed",
+  "method": "independent tensor-product de Boor and nested Cartesian transfer",
+  "units": "dimensionless manufactured chart jets",
+  "orders": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "meridian_nodes": [
+    -1.0,
+    -0.75,
+    -0.5,
+    -0.25,
+    -0.125,
+    0.0,
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "nodes_sha256": "625ebdaa187ed13505ef9b9cf20f40353385714e2419b3d7cf4cc24e641ede2e",
+  "jet_relative_errors": [
+    5.85801084623523e-16,
+    5.616810127068784e-16,
+    9.25453968994832e-16,
+    7.533776184749389e-16,
+    9.633193773698022e-16,
+    1.4545293378354522e-15
+  ],
+  "insertion_transfer_relative_errors": [
+    4.935499105330332e-12,
+    5.4295925205057936e-12,
+    1.1015765460569298e-11,
+    8.184445924349815e-12,
+    7.0501008329634334e-12,
+    1.956548788673186e-11
+  ],
+  "uniform_exact": true,
+  "same_count_different_knots_reprojected": true,
+  "compact_cells_split_at_knots": true
+}

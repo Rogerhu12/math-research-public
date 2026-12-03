@@ -6,6 +6,7 @@ from pathlib import Path
 
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MaxNLocator
+from matplotlib.transforms import blended_transform_factory
 
 from amplitude_collect import ROOT, compare, digest, emit_csv, load_runs, select_candidates
 from amplitude_plots import ENERGY, STYLE, handle, save, trace
@@ -64,8 +65,12 @@ def panels(case_count, title, caption, handles):
     fig.text(.075, 1-.44/height, caption, fontsize=9.5, va="top")
     fig.legend(handles=handles, loc="upper left", bbox_to_anchor=(.069, 1-.66/height),
                ncol=min(len(handles), 6), borderaxespad=0)
-    fig.subplots_adjust(left=.077, right=.975, top=1-1.18/height, bottom=.53/height,
+    fig.subplots_adjust(left=.132, right=.975, top=1-1.18/height, bottom=.53/height,
                         hspace=.54, wspace=.39)
+    for first_column in axes[:, 0]:
+        # Keep row labels in their own fixed gutter even when tick widths vary by thickness.
+        first_column.yaxis.set_label_coords(
+            .035, .5, transform=blended_transform_factory(fig.transFigure, first_column.transAxes))
     return fig, axes
 
 

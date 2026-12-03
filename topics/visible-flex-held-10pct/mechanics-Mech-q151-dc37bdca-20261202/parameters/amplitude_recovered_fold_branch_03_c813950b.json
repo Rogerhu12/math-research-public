@@ -1,0 +1,23 @@
+{
+  "prior_run": 46933018738,
+  "numerical_source": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "manifest": "amplitude_fold_recovery_terminal_03_c813950b.json",
+  "manifest_sha256": "51fc7a0fd1952ffad9c484b1d8b6d5a2449642fa1cc9b4562378e1e61f42a8b9",
+  "cases": [
+    {
+      "prior_job": 143646939448,
+      "prior_label": "fold-H150-a45-P-F24-L24x32",
+      "state_sha256": "3df995fdc7140baf2f3a62fc5db2adfc2f1be69dc2d04e0bd0de4a0d94ad275e"
+    },
+    {
+      "prior_job": 143646939444,
+      "prior_label": "fold-H150-a90-P-F24-L12x16",
+      "state_sha256": "27e33c9169257c7ed42f50785d01fddca74cd92c2609286fc3a51c61fefe95b6"
+    },
+    {
+      "prior_job": 143646939487,
+      "prior_label": "fold-H150-a90-P-F24-L24x32",
+      "state_sha256": "a816bc87cb676669cfb68dac4421d97c01be5e5e9f572aab26c79c3e810e030b"
+    }
+  ]
+}

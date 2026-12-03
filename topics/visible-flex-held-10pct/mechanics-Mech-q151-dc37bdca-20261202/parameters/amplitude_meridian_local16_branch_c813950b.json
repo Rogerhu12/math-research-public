@@ -1,0 +1,24 @@
+{
+  "source_run": 46973500651,
+  "artifact_id": 15666035590,
+  "requested_old_span_indices": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+  ],
+  "numerical_source": "2a093644f4ee7405dd53f76e1345aa0a66ceddf7",
+  "scope": "One H150/.6, C=0 equilibrium continued from the verified L48 field onto the central 16 refined meridian spans, with common N96 G4/G6 for both spaces."
+}

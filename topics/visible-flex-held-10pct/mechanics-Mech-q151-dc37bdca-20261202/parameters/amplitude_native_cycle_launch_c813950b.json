@@ -1,16 +1,26 @@
 {
   "schema": 1,
-  "request_id": "c813950b-native-cycle-D150-h060-L24-s075-strict-first",
-  "source_ref": "f92840498a5bd4726cc983abe683612c1039e204",
-  "case_id": "D150-h060",
-  "level": "P-F24-L24x32",
+  "request_id": "c813950b-native-cycle-H150-h060-L12-resume-46948623547-b81",
+  "source_ref": "b81f247f780c77423bb5ffa0db5eeb1290f90143",
+  "case_id": "H150-h060",
+  "level": "P-F24-L12x16",
   "step_deg": 7.5,
   "options": {
     "min_step": 0.46875,
     "peak_search": false,
+    "phase_tangent": "refresh",
     "strict_zero_alias": true
   },
-  "resume_run_id": "",
-  "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_f9284049_c813950b.json",
-  "scope": "Sequential native equilibria; 10 accepted steps or 250 minutes per segment; no physical acceptance before refinement gates."
+  "resume_run_id": "46948623547",
+  "software_check_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_c813950b.json",
+  "strict_zero_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_093b3bdc_strict_c813950b.json",
+  "strict_epoch_qa_receipt": "results/amplitude_c813950b/runs/46933018738/fold-H150-a30-P-F24-L12x16/continuation_selfcheck_b81f247f_strict_epoch_c813950b.json",
+  "strict_epoch_qa_sha256": "e5228f048ce155cafc6d42938b3d789d2c3475fb345cba868481ab3a33c80049",
+  "phase_migration_path": "parameters/amplitude_native_cycle_H150h060_L12_from_46948623547_b81_migration_c813950b.json",
+  "phase_migration_sha256": "674c3cb374e084e246ca803c54abe505a9c258cd86804ef1af0c8b80a0747f78",
+  "grid_donor": "results/amplitude_c813950b/native_cap_parameters_0fc_c813950b.json",
+  "grid_donor_sha256": "248218a66b2d0d33c771b4e83b6ce599d7018abfd5d47cb6fdecdde1e19388bf",
+  "parent_artifact_id": 15668627884,
+  "parent_artifact_sha256": "bd5c7e5b8cc2697b84f8df7d6b47128645ec6f49077b4ff1f86d095b5fa69152",
+  "scope": "Continue the sealed native predecessor with the original material grid and retain all prior accepted fields. At most ten new accepted states or 15000 seconds between completed steps."
 }

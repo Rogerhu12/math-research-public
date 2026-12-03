@@ -254,6 +254,21 @@ def run(a):
         param.h_bracket=[min(lo,.95*rh),max(hi,1.05*rh)]
         param.restart_ch=(rc,rh)
         param.pinned_restart=True
+    if getattr(a,"restart_manifest",None):
+        if not pinned or restart is None:
+            raise ValueError("an explicit positive window requires an identified native parent")
+        manifest=json.loads(a.restart_manifest.read_text())
+        case_row=next(v for v in manifest["cases"] if v["alpha_deg"]==a.alpha and v["level"]==a.level)
+        parent=case_row["entry"];win=case_row["recovery_window"]
+        c,h=restart["C_mm"],restart["h_mm"]
+        if parent!={"C_mm":c,"h_mm":h,"state_sha256":pinned}:
+            raise ValueError("manifest parent and hydrated native field differ")
+        cw,hw=win["C_mm"],win["h_mm"]
+        if (not 0<cw[0]<c<cw[1]<model.C0 or not 0<hw[0]<h<hw[1]
+                or win["href_mm"]!=h or not win.get("reason")):
+            raise ValueError("positive conditioning requires two finite intervals around the parent")
+        param.recovery_parent=parent
+        param.C_bracket=cw;param.h_bracket=hw;param.positive_scale_h_mm=h
     windows=[]
     for attempt in range(3):
         result=refine(param,cfg)
@@ -263,6 +278,9 @@ def run(a):
         windows.append(dict(h_bracket_mm=list(param.h_bracket),C_bracket_mm=list(param.C_bracket),
                        status=result["status"],h_mm=result.get("h_mm"),C_mm=result.get("C_mm")))
         dump(a.out/("event_window_%d.json"%attempt),result)
+        if getattr(param,"recovery_parent",None):
+            result["recovery_window"]=dict(win,parent=parent,manifest_sha256=digest(a.restart_manifest))
+            break
         if result["status"]!="no_verified_interior_radial_fold" or "h_mm" not in result:
             break
         h0,h1=param.h_bracket
@@ -293,6 +311,7 @@ if __name__=="__main__":
     parser.add_argument("--out",type=Path,required=True)
     parser.add_argument("--resume",type=Path,help="previous Actions artifact directory containing output/ and states/")
     parser.add_argument("--restart-section-sha256",help="first original-span state to revalidate from the recovered section bundle")
+    parser.add_argument("--restart-manifest",type=Path,help="exact parent and measured positive search window")
     parser.add_argument("--native-jacobian",action="store_true",help="use streaming native third variations in the outer fold corrector")
     parser.add_argument("--minutes",type=float,default=0.,help="preserve a restartable stage after this wall time")
     parser.add_argument("--alpha",type=int,choices=(30,45,60,90),required=True)

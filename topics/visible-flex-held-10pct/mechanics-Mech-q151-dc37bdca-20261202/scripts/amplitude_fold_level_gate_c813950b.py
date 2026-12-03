@@ -19,7 +19,14 @@ def check_event(event,cfg):
     if not rows:
         return False,"missing original-span equilibrated fields"
     known=set()
+    href=event.get("positive_scale_h_mm")
+    if href is not None and (not 0<href<float("inf") or
+            event.get("recovery_window",{}).get("parent",{}).get("h_mm")!=href):
+        return False,"the positive thickness scale does not identify the recovered parent field"
     for row in rows:
+        tol=cfg["stationarity_tolerance"]*(min(1.,(row["h_mm"]/href)**1.5) if href else 1.)
+        if href and row.get("native_tolerance")!=tol:
+            return False,"the reported section tolerance does not match its thickness"
         qa=row.get("native_reference_audit",{})
         inertia=row.get("section_inertia",{})
         hs=qa.get("state_sha256","")
@@ -27,8 +34,8 @@ def check_event(event,cfg):
                 or qa.get("native_quadrature_identity")!=quadrature or qa.get("metric_id")!=reference["id"]
                 or row.get("native_quadrature_identity")!=quadrature or row.get("energy_and_tangent")!="original_span"
                 or qa.get("h_mm")!=row.get("h_mm") or not row.get("native_stationarity_pass")
-                or not (0<=qa.get("dual",float("inf"))<=cfg["stationarity_tolerance"])
-                or not (0<=row.get("projected_residual",float("inf"))<=cfg["stationarity_tolerance"])
+                or not (0<=qa.get("dual",float("inf"))<=tol)
+                or not (0<=row.get("projected_residual",float("inf"))<=tol)
                 or not inertia.get("full_inertia_checked") or inertia.get("negative")!=0 or inertia.get("near_zero")!=0):
             return False,"missing same-state positive original Hessian or either original-gradient dual residual"
         known.add(hs)

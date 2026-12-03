@@ -1,0 +1,81 @@
+name: q151 compare central meridian refinement at one saved equilibrium
+on:
+  push:
+    branches: [main]
+    paths:
+      - topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/amplitude_meridian_local16_launch_c813950b.json
+permissions:
+  contents: write
+  actions: read
+env:
+  TASK_DIR: topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  PYTHONUNBUFFERED: '1'
+  LABEL: local16-H150-h060-a30-zero-commonN96
+jobs:
+  one-point:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          filter: blob:none
+          sparse-checkout: |
+            topics/visible-flex-held-10pct/scripts
+            topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Freeze the one-field request and mechanics
+        run: |
+          set -euo pipefail
+          launch="$TASK_DIR/parameters/amplitude_meridian_local16_launch_c813950b.json"
+          freeze="$(python - "$launch" <<'PY'
+          import json,re,sys
+          d=json.load(open(sys.argv[1]))
+          assert d["source_run"]==46973500651 and d["artifact_id"]==15666035590
+          assert d["requested_old_span_indices"]==list(range(16,32))
+          assert re.fullmatch("[0-9a-f]{40}",d["numerical_source"])
+          print(d["numerical_source"])
+          PY
+          )"
+          git fetch --depth=1 --filter=blob:none --no-tags origin "$freeze"
+          mkdir -p "$RUNNER_TEMP/frozen" "$RUNNER_TEMP/output" "$RUNNER_TEMP/states" "$RUNNER_TEMP/work"
+          donor="$TASK_DIR/results/amplitude_c813950b/runs/46938303361/H150-h060-P-F24-L12x16-S32-a30-native-recovery/oneoff_native_cap_parameters_c813950b_parameters.json"
+          git archive "$freeze" "$TASK_DIR/scripts" "$TASK_DIR/parameters" "$TASK_DIR/requirements.txt" "$donor" topics/visible-flex-held-10pct/scripts | tar -x -C "$RUNNER_TEMP/frozen"
+          echo "NUMERIC_SHA=$freeze" >> "$GITHUB_ENV"
+          echo "FROZEN=$RUNNER_TEMP/frozen/$TASK_DIR" >> "$GITHUB_ENV"
+      - name: Recover the L48 artifact and physical data
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HELD10_GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15666035590/zip" > "$RUNNER_TEMP/source.zip"
+          echo "1a03daf4f1ea7ef16d7045da2db2ad96a6d7ba9228967d15960e0871461f4fe1  $RUNNER_TEMP/source.zip" | sha256sum --check
+          python -m pip install -r "$FROZEN/requirements.txt"
+          python "$FROZEN/scripts/recover_inputs.py" --cache "$RUNNER_TEMP/cache" --archived-basis
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage start --case H150 --level P-F24-local16 --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - name: Compare the two spaces on common positive cells
+        run: |
+          set -euo pipefail
+          python "$FROZEN/scripts/amplitude_cloud_supervisor.py" \
+            --publisher "$GITHUB_WORKSPACE/$TASK_DIR/scripts/amplitude_ci_receipt.py" --case H150 --level P-F24-local16 --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" -- \
+            timeout --signal=TERM --kill-after=20s 310m env GITHUB_SHA="$NUMERIC_SHA" python "$FROZEN/scripts/run_meridian_local16_c813950b.py" \
+            --parameters "$FROZEN/parameters/amplitude_meridian_local16_c813950b.json" --artifact "$RUNNER_TEMP/source.zip" \
+            --cache "$RUNNER_TEMP/cache" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states" --work "$RUNNER_TEMP/work"
+      - name: Publish small equilibrium receipts
+        if: always()
+        run: |
+          python "$TASK_DIR/scripts/amplitude_ci_receipt.py" --stage finish --case H150 --level P-F24-local16 --mode fixed --label "$LABEL" --out "$RUNNER_TEMP/output" --states "$RUNNER_TEMP/states"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: q151-meridian-local16-c813950b-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/output
+            ${{ runner.temp }}/states
+          retention-days: 5
