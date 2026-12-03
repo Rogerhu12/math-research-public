@@ -258,7 +258,23 @@ def run(a):
                 receipt['current_material_locations']=read_locations(fine,z,after['extrema'],stats['fingers'],raw(z))
             receipt['face_adjacent']=difference(old_peaks,peaks);receipt['timing_s']['independent_peaks']=time.monotonic()-tm
             receipt['stage']='stationary field and source axes saved';flush();tm=time.monotonic()
-            spec,checks=ctrl.spectrum(high,z,travel,guard);check(spec['dimension']==825,'Incomplete loaded spectrum')
+            if 'grouped_tangent_sha256' in plan:
+                from contact_grouped_material_tangent_4f20805d import GroupedMaterialTangent
+                check(digest(GroupedMaterialTangent.tangent.__code__.co_filename)==plan['grouped_tangent_sha256'],
+                      'Different grouped material tangent')
+                events=[]
+                def record_tangent(event):
+                    events.append(event)
+                    save(a.out/'grouped_material_tangent_actual.json',dict(x_sha256=raw(z),W_sha256=raw(W),
+                         source_rule=high.name,operator_sha256=plan['grouped_tangent_sha256'],events=events))
+                original=high.stream
+                high.stream=GroupedMaterialTangent(original,record_tangent)
+                try:spec,checks=ctrl.spectrum(high,z,travel,guard)
+                finally:high.stream=original
+                receipt['grouped_material_tangent_sha256']=digest(a.out/'grouped_material_tangent_actual.json')
+            else:
+                spec,checks=ctrl.spectrum(high,z,travel,guard)
+            check(spec['dimension']==825,'Incomplete loaded spectrum')
             save(a.out/'current_fixed_spectrum.json',dict(spectrum=spec,material_calibration=checks))
             receipt['spectrum_head']={k:spec[k] for k in ('dimension','classification','active_side_lowest','tolerance','projected_inf')}
             receipt['spectrum_sha256']=digest(a.out/'current_fixed_spectrum.json');receipt['timing_s']['full_spectrum']=time.monotonic()-tm
