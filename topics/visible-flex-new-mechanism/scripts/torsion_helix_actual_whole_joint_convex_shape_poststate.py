@@ -116,7 +116,7 @@ def make_rows(P,force,J,cloud,data,cs,pairs,h):
 
 def optimize(U,C,anchors,budget):
     m,n=C.shape;acts=[np.full(n,-1,int)];values=[np.zeros(m)];seen={acts[0].tobytes()};history=[]
-    bestupper=np.inf
+    bestupper=np.inf;best_dual=None
     def field(lam):
         coeff=np.tensordot(lam,U,axes=(0,0));d=lam@C
         act=np.full(n,-1,int)
@@ -137,7 +137,11 @@ def optimize(U,C,anchors,budget):
         lam=np.maximum(-lp.ineqlin.marginals,0)
         if not lam.sum()>0:raise ArithmeticError("Missing finite shape support weights")
         lam/=lam.sum();act,v=field(lam)
-        upper=float(lam@v);bestupper=min(bestupper,upper)
+        upper=float(lam@v)
+        if upper<bestupper:
+            bestupper=upper
+            best_dual=dict(iteration=it,row_multipliers=lam.tolist(),oracle_row_gains=v.tolist(),
+                           weighted_support_upper=upper,nonempty_oracle_cubes=int(np.sum(act>=0)))
         history.append(dict(iteration=it,restricted_lower=lower,full_oracle_upper=upper,best_running_upper=bestupper))
         code=act.tobytes()
         if code in seen or upper-lower<=1e-7*(1+abs(upper)) or it==budget:break
@@ -145,7 +149,7 @@ def optimize(U,C,anchors,budget):
     positive=[(i,Q.from_float(float(w))) for i,w in enumerate(weights) if w>0]
     total=sum(w for _,w in positive)
     mix=[(i,w/total) for i,w in positive]
-    return acts,mix,history,(np.stack(values,axis=1)@weights).tolist()
+    return acts,mix,history,(np.stack(values,axis=1)@weights).tolist(),best_dual
 
 
 def mixed_design(P,B,grid,cloud,indices,acts,mix,h):
@@ -232,9 +236,9 @@ def main():
         cloud=hull.TrueCloud(a.cloud);indices=np.arange(0,cloud.n,32);pool=[]
         for h in (Q(1,64),Q(1,32),Q(1,16)):
             B,grid,U,C,kind=make_rows(P,F,val["finite_energy"],cloud,data,curv,pairs,h)
-            acts,mix,trace,gains=optimize(U,C,cloud.display[indices],a.oracle_budget)
+            acts,mix,trace,gains,dual=optimize(U,C,cloud.display[indices],a.oracle_budget)
             chosen=mixed_design(P,B,grid,cloud,indices,acts,mix,h)
-            line=dict(spacing=str(h),protected_lattice_cubes=len(grid),addressed_tests=kind,finite_oracle=trace,
+            line=dict(spacing=str(h),protected_lattice_cubes=len(grid),addressed_tests=kind,finite_oracle=trace,best_support_dual=dual,
                       final_displayed_improvements=gains,restricted_minimum=min(gains),genuine_geometry_selection=chosen is not None)
             report["scales"].append(line)
             if chosen is None:save();continue
