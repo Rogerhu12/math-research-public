@@ -42,24 +42,25 @@
 
 - R33：split λ、p|Nλ−1、p>(Nλ)^0.67的真全部Hall平均，两行在同p同位为unit，且任一普通轴/惰性位的辅助Frob均非1；已付峰值、Gaussian短积计数、范数、固定+1素族。p的分裂型未预定，原B1/B2和I阶≤2未证。
 
+- R31：实际二次norm链给原strict angular regulator，两个anti-219端点各有唯一global finite修正；全away-p原regulator为零，普通p上真antecedent有限。BLZ已刊符号给单属二曲线三重符号公式；两finite修正的值及额外usual核未求。
+
 - R34：对R33同族两种研究p，已刊BSS II+实际first jet给整个上层ψ类群modp维≤p−1；r≥3时真once/twice-divided单位各有非零Kummer像，并有p²构造的一次finite–singular邻边。原base strict测试只见trace(x)=0，不给原usual≤2。
 
-主代理与global独立复核具体类群、finite-complex及局部输入；尚未审完的几何/塔/高度稿只存notes，不登记为结论。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
+已核具体类群、finite-complex与R31实际几何/局部输入；其他塔/高度稿仍存notes。当前未证原命题见 open.md，历史路线账见 GAPS.md。#16 R42、#17 R16等已登记入口直接复用。**尚无满足原usual有限性要求的无限素数见证。**
 
 ## 同步与环境
 
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
-- 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
-- 20:07 UTC评论403后二级限流退避，20:26恢复树/提交，20:46评论恢复，#55已补R27–R30提交号并向#52/#53同步。20:56及21:10尝试终端仍无可用环境。20:54–20:59接口补存Hall/BSS和实际regulator全文notes；逐次lease拒绝均重新读当前树，无force。
+- 19:17–21:23 UTC终端中断，期间以接口逐项保存并核lease。21:23恢复后保留旧R23分支及全部未跟踪notes于stash；远端R23仅多一空行。退出旧中断rebase，切到远端接续分支，公私均已真实pull。共享磁盘满，完整保留两clone搬至`/dev/shm/sha-pair-83a984dc-recovered/rank2-repos`，原路径为symlink，未动其他会话。20:07评论限流已于20:46恢复。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
-public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
-public_pull_utc: 2026-12-03T19:12:08.661366+00:00
-private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
-private_pull_utc: 2026-12-03T18:38:00+00:00
+public_read_commit: d5ce56b7cfc11623ff1c837c7ee9de7d51bbe302
+public_pull_utc: 2026-12-03T21:33:15.559897+00:00
+private_read_commit: 2666e28a7c1b480478b1141764cb2c92a4700b9a
+private_pull_utc: 2026-12-03T21:26:48.584837+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
 public_api_read_commit: 156c5bfbbbcba895a62599bcf11e8775a4619096
-private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T21:14:25Z
+private_api_read_commit: 23fe412ca82d2fa62d9ae397d42a93190a28db83
+api_rule_check_utc: 2026-12-03T21:23:36Z
