@@ -37,3 +37,5 @@
 - **R13（已证明，中间结论）**：[原不变微分的整双Frobenius算子](results/R13-integral-double-frobenius-operators-on-the-original-derivation.md)。证明T=D^p/p、S=(T^p−D)/p的整性与确切标量，并对原log微分给完整降阶；没有从导数方程推出原点常数非零。
 
 - [R14：全部固定阶原标记Cartier多项式的特征零提升](results/R14-fixed-characteristic-zero-functions-for-all-marked-cartier-polynomials.md)：构造唯一固定F_a，保留全部标记残数、全纯项及整个原点纤维，并给原归一微分的完整Cartier公式；后续指定算子值仍待无穷非消失。
+
+- [R15：原二、三阶Mellin矩首位的固定标记算子公式](results/R15-original-low-mellin-digits-as-fixed-marked-operator-values.md)：给M''/p与条件下M'''/p²的实际原点值，完整证明Hopf转移、原截断误差及竖直歧义消失；不含无穷非消失。
