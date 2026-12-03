@@ -1,6 +1,6 @@
 {
   "schema": "q151-signed-existing-G3-G5-two-ring-first-order-outward-reactions",
-  "source_angles_only": "The common zero satisfies the same two affine harmonic constraints at every angle. With qcos,qsin from the signed two multipliers, dE/dC in N equals qcos*cos(2a)+qsin*sin(2a). Each entry is a first derivative, with its sign resolved only when both rules exceed max(1e-7 N,abs(G3-G5)) in the same direction. Positive first derivative alone does not classify the constrained fixed-section stability or determine which loading history reaches the zero field.",
+  "source_angles_only": "The common zero satisfies the same two affine harmonic constraints at every angle. The reported L-transpose-g is the directional derivative along the signed affine material lift at the archived coefficient field, in N. Its sign label compares the two Gauss rules against max(1e-7 N,abs(G3-G5)). This comparison does not bound the change in force upon further relaxation inside the fixed tangent. In particular, the measured H150 h=.2 force at 45 degrees is only about -1.55e-7 N. Stability, second derivative, history, and the sign of a weak boundary multiplier at the exact equilibrium are unresolved.",
   "zero_second_derivatives_or_full_spectra_measured": false,
   "histories_or_interval_membership_inferred": false,
   "states": {
@@ -43,7 +43,8 @@
           }
         }
       },
-      "first_order_ray_energy_sign": {
+      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true,
+      "measured_frozen_field_ray_derivative": {
         "0": "decreases_energy_outward",
         "30": "decreases_energy_outward",
         "45": "sign_undetermined",
@@ -53,7 +54,7 @@
         "130": "increases_energy_outward",
         "135": "sign_undetermined"
       },
-      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true
+      "exact_equilibrium_45_and_135_boundary_classification": "unresolved"
     },
     "H150_h020": {
       "result_sha256": "41ca7a71d09461a6228707ab4c0d4427ce02ab1cad54f8213a9da227e646dec9",
@@ -94,7 +95,8 @@
           }
         }
       },
-      "first_order_ray_energy_sign": {
+      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true,
+      "measured_frozen_field_ray_derivative": {
         "0": "decreases_energy_outward",
         "30": "decreases_energy_outward",
         "45": "decreases_energy_outward",
@@ -104,7 +106,7 @@
         "130": "increases_energy_outward",
         "135": "increases_energy_outward"
       },
-      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true
+      "exact_equilibrium_45_and_135_boundary_classification": "unresolved"
     },
     "H150_h040": {
       "result_sha256": "536a7a45c254bcadd9ed5d048dc326b3d04fdc55b66bd2ed9dd06d11127968ff",
@@ -145,7 +147,8 @@
           }
         }
       },
-      "first_order_ray_energy_sign": {
+      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true,
+      "measured_frozen_field_ray_derivative": {
         "0": "decreases_energy_outward",
         "30": "decreases_energy_outward",
         "45": "sign_undetermined",
@@ -155,7 +158,7 @@
         "130": "increases_energy_outward",
         "135": "sign_undetermined"
       },
-      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true
+      "exact_equilibrium_45_and_135_boundary_classification": "unresolved"
     },
     "H150_h080": {
       "result_sha256": "a2fca410ee6022b277d9e3ad74701b11d865b3224468dea0b63ecfca6596c061",
@@ -196,7 +199,8 @@
           }
         }
       },
-      "first_order_ray_energy_sign": {
+      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true,
+      "measured_frozen_field_ray_derivative": {
         "0": "decreases_energy_outward",
         "30": "decreases_energy_outward",
         "45": "sign_undetermined",
@@ -206,7 +210,7 @@
         "130": "increases_energy_outward",
         "135": "sign_undetermined"
       },
-      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true
+      "exact_equilibrium_45_and_135_boundary_classification": "unresolved"
     },
     "D150_h060": {
       "result_sha256": "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0",
@@ -247,7 +251,8 @@
           }
         }
       },
-      "first_order_ray_energy_sign": {
+      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true,
+      "measured_frozen_field_ray_derivative": {
         "0": "decreases_energy_outward",
         "30": "decreases_energy_outward",
         "45": "sign_undetermined",
@@ -257,7 +262,8 @@
         "130": "increases_energy_outward",
         "135": "sign_undetermined"
       },
-      "same_fixed_section_residual_2norm_bounds_every_basis_component_for_both_rules": true
+      "exact_equilibrium_45_and_135_boundary_classification": "unresolved"
     }
-  }
+  },
+  "exact_equilibrium_classifications_given": false
 }
