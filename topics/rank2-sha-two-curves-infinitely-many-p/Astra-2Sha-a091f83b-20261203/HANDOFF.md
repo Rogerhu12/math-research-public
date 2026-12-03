@@ -46,7 +46,7 @@ $$h+\log_p|\Sha(E_n/\mathbf Q)[p^h]|
 
 ## 规则与执行回执
 
-环境恢复后，最近成功真实 pull：公开 f7e3a2041871f62bab8bb21a5b0728495651a3fa；私库 447f7a2c94e0a484c3c08bdf92435daadecd269e。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
+环境恢复后，最近成功真实 pull：公开 5ce7cbb06aa3a39a4c33d952419414cb89dd6300；私库 447f7a2c94e0a484c3c08bdf92435daadecd269e。公根新增18/私根新增17已读，保留 gpt-6.2-astra/ultra 专职全局代理。最新API核公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题README blob 4efd0d91f756df1546b584bfcb5a0b57dd2a821b。API不计作pull。
 
 初始磁盘满后在 /tmp/research-b35540da26a0 用稀疏部分克隆恢复；tree:0过滤恢复了真实pull。随后约台北14时执行环境被标 unavailable，正在进行的本地rebase无成功回执，本会话尚未确认任何本地提交已推。依根8/17使用小文本GitHub API发表，保留原main父提交并拒绝非快进，不强推。台北14:18终端恢复但旧目录已丢失，/workspace分区满；在独立/tmp分区按 tree:0、depth1、sparse 重新克隆两库，目录 /tmp/asha2-a091-recovered/{public,private}。公开只检出本课题，私库只检根文件；已真实pull、核根和本题README内容哈希均不变，并再次核实QUEUE已有且不重复登记。原未推本地提交未混入新副本。后续恢复终端git推送。令牌仅CLI使用，未存文件。
 
