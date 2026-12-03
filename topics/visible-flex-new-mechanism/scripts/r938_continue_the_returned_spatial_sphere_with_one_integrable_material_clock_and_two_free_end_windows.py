@@ -1,0 +1,180 @@
+"""Continue the actual perspective sphere with a true positive angular clock and variable physical collars."""
+import argparse
+from fractions import Fraction
+import json
+from pathlib import Path
+import time
+import traceback
+
+import numpy as np
+
+import r938_release_a_whole_registered_donor_inside_the_actual_bounded_cartesian_sphere as paid
+import r938_compute_one_positive_angular_clock_from_two_spectral_cones_on_the_same_cartesian_rings as ac
+import r938_vary_both_true_cartesian_collars_and_the_integrable_angular_clock_on_one_bounded_sphere as spatial
+import r938_exchange_metric_and_curvature_rays_after_varying_smooth_end_windows_and_one_global_clock as joint
+import r938_measure_signed_circulation_and_normal_speed_on_returned_complete_cartesian_latitudes as integral
+
+cart,old=paid.cart,paid.old
+
+
+def state(root,name,y,mu,c,clock,gates):
+    return old.record(root/(name+'.npz'),absolute_spatial=y,collar_coefficients=mu,material_clock=c,
+        clock_degree=clock.degree,clock_cells=clock.cells,radial_knots=gates.m.knots,
+        collar_angular_degree=gates.degree,left_widths=gates.widths[0],right_widths=gates.widths[1])
+
+
+def physical(clock,controls,gates,donor,y,mu,groups,disks,disk,cfg,out=None):
+    fields=gates.maps(donor,y,mu,groups,disks)
+    registered,jets,errs=ac.registered_maps(clock,controls,groups,fields)
+    v=paid.assess(registered,jets,gates.m,disk,cfg,out)
+    v['source_six_replay']=errs
+    return v,fields
+
+
+def error_slots(before,after):
+    return {tag:float(after[tag][0]-before[tag][0]) for tag in ('k','common','phase','flow','D_sample_lower')}
+
+
+def row_menu(gates,opt):    
+    for i,rec in enumerate(opt['seed_windows']):
+        mu=np.zeros(gates.n);off=0
+        for g,side in enumerate(('left','right')):
+            widths=gates.widths[g];target=rec[side]
+            block=mu[off:off+gates.counts[g]].reshape(len(gates.basis),len(widths))
+            for j,t in enumerate(target):
+                if t is not None:block[j,int(t)]=rec['fraction']
+            off+=gates.counts[g]
+        yield i,mu
+
+
+def reports(groups,fields,m):
+    return [[integral.signed_rectangles(g,J,m.a,m.b,d1,d2) for d1,d2 in ((2,2),(1,1))]
+            for g,J in zip(groups,fields,strict=True)]
+
+
+def chart_trial(groups,fields,m,clock,c,muopt,v,doc):
+    raw,t,u,station,_=paid.direct.work(groups,fields,paid.Frozen(m),muopt,paid.prior.interest(v,m.a,m.b))
+    profiles=ac.ring_profiles(groups,fields)
+    detail=np.array([[t0,lo,hi,p,(hi**2-lo**2)/(hi**2+lo**2)] for t0,(lo,hi,p) in sorted(profiles.items())])
+    j=int(np.argmax(detail[:,-1]))
+    doc['fixed_leaf_speed_from_every_layout']=dict(peak=detail[j].tolist(),columns=['t','Smin','Smax','P','epsilon'])
+    records=[]
+    for target in muopt['clock_targets']:
+        sub=dict(target=target);doc['clock_cone_solves'].append(sub)
+        try:
+            sites=ac.conic_rows(clock,raw,t,u,profiles,target,muopt['strict_radial_margin'])
+            d,history=ac.angular_step(clock,sites,c,muopt)
+        except ValueError as err:
+            sub['unavailable']=str(err);continue
+        sub['exchange']=history
+        sub['physical_epsilon_range']=[float(sites['local_epsilon'].min()),float(sites['local_epsilon'].max())]
+        for f in muopt['clock_fractions']:
+            cc=(1-f)*c+f*d
+            cert=clock.certificate(cc)
+            if cert['positive']:records.append((target,f,cc,cert))
+    return records
+
+
+def main():
+    ap=argparse.ArgumentParser()
+    for name in ('config','input','out'):ap.add_argument('--'+name,required=True,type=Path)
+    o=ap.parse_args();cfg=json.loads(o.config.read_bytes());opt=cfg['design'];out=o.out;out.mkdir(exist_ok=True,parents=True)
+    start=time.perf_counter_ns();doc=dict(status='entered',previous_PDEs=0,previous_fits=0,
+        previous_LPs=0,clock_cone_solves=[],clock_tests=[],collar_tests=[],coupled=[])
+    def save():
+        doc['science_ns']=time.perf_counter_ns()-start
+        temp=out/'summary.part';temp.write_text(json.dumps(doc,default=old.serial,allow_nan=False)+'\n')
+        temp.replace(out/'summary.json')
+    save()
+    try:
+        # The prior routine only authenticates/recreates b225, its old disk and the original five layouts.
+        groups,disk,m,donor,_,_,_=paid.prepared(cfg,o.input,doc)
+        p=cfg['perspective'];f=o.input/'perspective';receipt=json.loads(paid.digest(f,p['summary']).read_bytes())
+        if receipt['status']!='complete' or receipt['final_state']!=p['state'] or receipt['final']['files']!=p['maps']:
+            raise ValueError('Different final perspective state')
+        with np.load(paid.digest(f,p['state']),allow_pickle=False) as h:
+            if not np.array_equal(h['C_anchor'],donor.C):raise ValueError('Different Cartesian anchor')
+            y=np.r_[h['spatial_weights'],h['donor_weights']]
+        gates=spatial.Collar(m,opt);clock=ac.AngularClock(m,opt['angle_degree'],opt['angle_cells'])
+        doc['physical_windows']=[w.tolist() for w in gates.widths]
+        doc['whole_D_bound']=receipt['continuous_D']
+        support_arc=float(opt['pole_time'])-m.b+gates.extents[1]
+        if support_arc>cfg['bounded_polar_certificate']['covered_through_arc']:
+            raise ValueError('Proposed collar extends beyond the certified disk')
+        rr=Fraction(cfg['bounded_polar_certificate']['upper_radius'])
+        if 2*rr>Fraction(receipt['continuous_D']):raise ValueError('New collar would exceed the proved ball')
+        disks=[gates.parents(g,disk,opt['pole_time']) for g in groups]
+        c=np.zeros(clock.n);mu=np.zeros(gates.n);v,fields=physical(clock,c,gates,donor,y,mu,groups,disks,disk,cfg)
+        sample_errors=[]
+        for ref,J,g in zip(p['maps'],fields,groups,strict=True):
+            with np.load(paid.digest(f,ref),allow_pickle=False) as h:
+                if not np.array_equal(h['t'],g.t) or not np.array_equal(h['material_theta'],g.th):
+                    raise ValueError('Different perspective material sample')
+                sample_errors.append([float(np.max(abs(val-h[k]))) for val,k in zip(J,cart.FIELDS,strict=True)])
+        if np.max(sample_errors)>3e-9 or any(abs(v[k][0]-receipt['final'][k][0])>5e-8 for k in ('common','phase','k','flow','D_sample_lower')):
+            raise ValueError('Continuous position did not recover the five final layouts')
+        doc['old_fields_replay']=sample_errors;doc['parent_metrics']=v
+        doc['parent_circulation']=reports(groups,fields,m);save()
+        seeds=chart_trial(groups,fields,m,clock,c,opt,v,doc)
+        chosen=None
+        for target,frac,cc,cert in seeds:
+            w,_=physical(clock,cc,gates,donor,y,mu,groups,disks,disk,cfg)
+            entry=dict(target=target,fraction=frac,clock_certificate=cert,metrics=w)
+            doc['clock_tests'].append(entry);save()
+            if w['actual_merit']<v['actual_merit']-1e-8 and (chosen is None or w['actual_merit']<chosen[0]):
+                chosen=w['actual_merit'],cc,w,len(doc['clock_tests'])-1
+        doc['chosen_clock']=None
+        if chosen is not None:_,c,v,doc['chosen_clock']=chosen
+        chosen=None
+        for i,z in row_menu(gates,opt):
+            try:w,_=physical(clock,c,gates,donor,y,z,groups,disks,disk,cfg)
+            except (ValueError,np.linalg.LinAlgError) as err:doc['collar_tests'].append(dict(index=i,error=str(err)));save();continue
+            doc['collar_tests'].append(dict(index=i,metrics=w));save()
+            if w['flow'][0]>0 and w['k'][0]<=v['k'][0] and w['actual_merit']<v['actual_merit']-1e-8:
+                if chosen is None or w['actual_merit']<chosen[0]:chosen=w['actual_merit'],z,w,i
+        doc['chosen_collar']=None
+        if chosen is not None:_,mu,v,doc['chosen_collar']=chosen
+        doc['starting_state']=state(out,'positive-clock-and-free-collar-start',y,mu,c,clock,gates);save()
+        for i,priority in enumerate(opt['joint_priorities']):
+            fields=gates.maps(donor,y,mu,groups,disks)
+            raw,t,u,station,rows=joint.core_rows(groups,fields,disks,gates,m,donor,y,mu,opt,v)
+            delta,info=joint.finite_shape_step(raw,t,u,station,rows,clock,c,mu,y,v,opt,priority)
+            row=dict(priority=priority,linear=info,trials=[],previous=v)
+            doc['coupled'].append(row);save()
+            if delta is None:continue
+            dx,dm,dc=delta;dy=donor.increment(dx)
+            row['actual_direction']=old.record(out/f'new-three-block-direction-{i}.npz',absolute_spatial=y,absolute_step=dy,
+                collar_parent=mu,collar_step=dm,clock_parent=c,clock_step=dc,centered_cartesian=dx)
+            best=None
+            for fstep in opt['physical_trials']:
+                zz,proj=donor.project(y+fstep*dy);zmu=np.maximum(0.,mu+fstep*dm);zc=c+fstep*dc
+                # Only round inward at an active simplex face, by a fixed explicitly measured amount.
+                original=zmu.copy();off=0
+                for k,ww in enumerate(gates.widths):
+                    bb=zmu[off:off+gates.counts[k]].reshape(len(gates.basis),len(ww))
+                    for rr0 in bb:
+                        if sum(Fraction.from_float(float(x)) for x in rr0)>1:rr0*=((1.-3e-13)/rr0.sum())
+                    off+=gates.counts[k]
+                cert=clock.certificate(zc);zrow=dict(fraction=fstep,clock=cert,projected_spatial=proj,
+                    max_absolute_collar_round_or_projection=float(abs(zmu-original).max()))
+                row['trials'].append(zrow)
+                if not cert['positive'] or not gates.admissible(zmu):save();continue
+                try:w,_=physical(clock,zc,gates,donor,zz,zmu,groups,disks,disk,cfg)
+                except (ValueError,np.linalg.LinAlgError) as err:zrow['error']=str(err);save();continue
+                zrow['metrics']=w;zrow['physical_difference']=error_slots(v,w);save()
+                if w['flow'][0]<=0 or w['k'][0]>v['k'][0]+1.e-8 or w['actual_merit']>=v['actual_merit']-1e-6:continue
+                if best is None or w['actual_merit']<best[0]:best=w['actual_merit'],zz,zmu,zc,w,fstep
+            row['selected_fraction']=0.
+            if best is not None:_,y,mu,c,v,row['selected_fraction']=best
+            row['selected_state']=state(out,f'after-coupled-stage-{i}',y,mu,c,clock,gates);save()
+        doc['state']=state(out,'complete-position-and-single-angular-clock',y,mu,c,clock,gates)
+        doc['spatial_control_certificate']=donor.certificate(y);doc['clock_certificate']=clock.certificate(c)
+        doc['collar_simplexes_proved']=gates.admissible(mu);save()
+        v,fields=physical(clock,c,gates,donor,y,mu,groups,disks,disk,cfg,out)
+        doc['final']=v;doc['final_circulation']=reports(groups,fields,m)
+        doc['scope']='Same physical position on all stored material samples, exact end jets, global orientation and inherited upper diameter; selected ray, rectangle quadrature, curvature and metric bounds are finite reads.'
+        doc['status']='complete';save()
+    except Exception as err:
+        doc.update(status='partial',error=repr(err),traceback=traceback.format_exc());save();raise
+
+if __name__=='__main__':main()
