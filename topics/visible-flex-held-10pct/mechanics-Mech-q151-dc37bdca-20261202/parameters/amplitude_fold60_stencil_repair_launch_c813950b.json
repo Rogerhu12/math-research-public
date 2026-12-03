@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "numerical_baseline": "afad9d25816e1c064f73c6166780c1a23c99e35b",
+  "controller_source": "cf46f86616c08d6ea5e2e0874388121c7468f7f3",
+  "parameters_sha256": "0c38cf4fbb84f23e79399b89885e1e100eeddcf0c984cd9022f5700bd854f381",
+  "overlay_sha256": {
+    "amplitude_critical_c813950b.py": "83d65134ab03067469f96f47321d3e513d448ec6ccb0d240309b467cd101566c",
+    "repair_fold_stencil_c813950b.py": "0079566d3a0f2289d11200cf5f128363a6d8b824fb1833f0e8e392e4a3218a6c"
+  },
+  "source_run": 47001639212,
+  "source_job": 143946515386,
+  "source_artifact_id": 15683467443,
+  "source_artifact_sha256": "a4f8516017ca3bda1a1f987f5fbbe43a41ea30247e8bf6ebafce713d4f26b686",
+  "reason": "At the upper half thickness step the saved coefficients equalled the center. Its original projected dual met the old gate but the half-step force derivative differed from the native directional derivative by 2.54865 percent. Recheck 2 saved fields at stricter dual tolerance and continue the original event tests."
+}
