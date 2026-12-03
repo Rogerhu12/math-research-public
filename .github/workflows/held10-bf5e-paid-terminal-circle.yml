@@ -21,7 +21,7 @@ jobs:
     steps:
     - uses: actions/checkout@v4
       with:
-        ref: 852fdea8b2cef6350b1ad731e4a26219fedd25ff
+        ref: 33d6bb5ee805992d42d704b1a66f093d87b653b4
         fetch-depth: 1
         filter: blob:none
         sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
@@ -84,7 +84,7 @@ jobs:
         set -euo pipefail
         S="$GITHUB_WORKSPACE/$TOPIC/scripts/resume_980f70e5"
         P="$RUNNER_TEMP/paid-terminal"
-        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); expected={"extract_paid_shoulder_terminal_packet.cjs":"b8415fdf94b401886306970a83862622c5872e752b2b4d5139ddc6b05ee06463","certify_paid_shoulder_terminal.cjs":"2d2eae456244f747c6d41324f9b5db3d4e25217984f4cbee68020fd351ff759e"}; assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==v for n,v in expected.items())' "$S"
+        python3 -c 'import hashlib,pathlib,sys; p=pathlib.Path(sys.argv[1]); expected={"extract_paid_shoulder_terminal_packet.cjs":"3642f33be04ad24983a3eaf47e344f2e6f17b27bdc9a18d079feb33fa30530fd","certify_paid_shoulder_terminal.cjs":"c474ca627e215f6a50e4db2696f8d6797b3351185f83f586a6be4928619e76a2"}; assert all(hashlib.sha256((p/n).read_bytes()).hexdigest()==v for n,v in expected.items())' "$S"
         node --check "$S/extract_paid_shoulder_terminal_packet.cjs"
         node --check "$S/certify_paid_shoulder_terminal.cjs"
         node --max-old-space-size=1024 "$S/extract_paid_shoulder_terminal_packet.cjs" "$RUNNER_TEMP/paid-metric" "$RUNNER_TEMP/paid-frame" "$S" "$P/terminal-packet.json"
