@@ -1,0 +1,33 @@
+{
+  "schema": "q151-contact-fixed-free-sync-completed-inputs-v1",
+  "run_id": 46979218720,
+  "attempt": 1,
+  "source_revision": "394640d9d1a79e4ce556fc6dba7dcfa969b0e94e",
+  "artifacts": {
+    "parent": {
+      "run": 46926975423,
+      "case": "contact-h060-fixed-sync-L2",
+      "archive_id": 15656258014,
+      "zip_sha256": "e481d5dfb7c222b9caa7a1bd69f413625e028f50a726991cc24f9685c56a6635",
+      "receipt_sha256": "0c525261f4d6866b3c27c96a991ba6493bf840d76f316773580e30ddee9cdf23"
+    },
+    "free": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-free-L2",
+      "archive_id": 15670344876,
+      "zip_sha256": "31d53cd70618008583093104232e7a1dfda8a37c1d1818feb5e9b1df20a803e7",
+      "receipt_sha256": "ba8d5644a2b66088f88b654fb59937c1297e72dc5306da85a185af3b2c34cfea"
+    },
+    "sync": {
+      "run": 46979218720,
+      "case": "resume-contact-h060-fixed-sync-L2",
+      "job": 143816586032,
+      "archive_id": 15683447726,
+      "zip_bytes": 1354303,
+      "zip_sha256": "5dbf81292ba92424e11a4bf24ca1cdc850bd8d673da34c67d05a9e68dd8879fc",
+      "receipt_sha256": "1be797bee1abae725f6fb9ab9fa98ff9121d303a2100359f3a684dc6b5bd1b5d"
+    }
+  },
+  "comparison": "sync minus free at identical control index and direction. Released configurations use both original loaded index and released fixture. Energy J, torque Nm, length mm, force N, strains dimensionless.",
+  "binary_reaudit": "The new sync NPZ coefficient bytes are distributed only in the Actions archive; this cloud text analysis checks publisher hashes and the independent readback identities."
+}
