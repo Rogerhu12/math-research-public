@@ -9,7 +9,7 @@
   ],
   "meridian_space": "L2 2985 physical coefficients; original F15 carrier set and freely moving measurement rings",
   "primary_source_rule": "G5 on 855 shoulder spans with 32 cap panels and 128 azimuths",
-  "csv_sha256": "f2271176a621595520774b946f9f7fcc7c8a6b9934cf526531064d660046c302",
+  "csv_sha256": "71145a5fe2f4c970f1969811c3fd37a90df58f8d53adef4250d1eb7ab801e98c",
   "sources": [
     {
       "tag": "S1",
@@ -83,8 +83,9 @@
   "by_angle": {
     "0": {
       "records": 25,
+      "exact_analytic_states": 1,
       "dual_source_stationary": 25,
-      "adjacent_G3_G5_energy_force": 25,
+      "adjacent_G3_G5_energy_force": 24,
       "sampled_energy_minimum_i": 0,
       "sampled_energy_minimum_C_mm": 8.977422205948898,
       "sampled_energy_minimum_J": 0,
@@ -135,6 +136,7 @@
     },
     "30": {
       "records": 25,
+      "exact_analytic_states": 0,
       "dual_source_stationary": 25,
       "adjacent_G3_G5_energy_force": 25,
       "sampled_energy_minimum_i": 12,
@@ -204,6 +206,7 @@
     },
     "45": {
       "records": 25,
+      "exact_analytic_states": 0,
       "dual_source_stationary": 25,
       "adjacent_G3_G5_energy_force": 25,
       "sampled_energy_minimum_i": 24,
@@ -256,6 +259,7 @@
     },
     "60": {
       "records": 25,
+      "exact_analytic_states": 0,
       "dual_source_stationary": 25,
       "adjacent_G3_G5_energy_force": 25,
       "sampled_energy_minimum_i": 24,
@@ -309,6 +313,7 @@
     },
     "90": {
       "records": 25,
+      "exact_analytic_states": 0,
       "dual_source_stationary": 25,
       "adjacent_G3_G5_energy_force": 25,
       "sampled_energy_minimum_i": 24,

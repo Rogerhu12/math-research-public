@@ -51,6 +51,7 @@ export function assemble(plan,read,hash) {
   const base=(deg,i,x,tag,kind)=>({deg,i,C:C0*(1-i/24),x,parent:null,tag,kind,
     qualified:true,energy_force_2pct:true,strain_2pct:true,faces_2pct:true});
   const natural=base(0,0,hash('\0'.repeat(2985*8)),'A','analytic_natural_field');
+  natural.energy_force_2pct=natural.strain_2pct=natural.faces_2pct=null;
   for(const rule of ['G3','G5'])natural[rule]={...Object.fromEntries(phys.map(k=>[k,0])),C_mm:C0,S_mm:0,
     projected_inf:0,old_L1_reference_projected_inf:0};
   points.set(key(0,0),natural);
@@ -102,7 +103,7 @@ export function assemble(plan,read,hash) {
       force.push(g.C_reaction_N);
       lines.push([angle,i,1-i/24,n.C,g.C_mm,g.S_mm,...phys.map(k=>g[k]),c.projected_inf,g.projected_inf,
         c.old_L1_reference_projected_inf,g.old_L1_reference_projected_inf,c.common_tangent_l2_bound,g.common_tangent_l2_bound,
-        Number(n.qualified),Number(n.energy_force_2pct),Number(n.strain_2pct),Number(n.faces_2pct),
+        Number(n.qualified),...([n.energy_force_2pct,n.strain_2pct,n.faces_2pct].map(v=>v==null?'':Number(v))),
         Number(joins),n.tag,n.kind,n.x].map(v=>v??'').join(','));
       previous=n;
     }
@@ -111,7 +112,7 @@ export function assemble(plan,read,hash) {
     for(let i=1;i<25;i++)if(force[i-1]*force[i]<0&&Math.min(Math.abs(force[i-1]),Math.abs(force[i]))>1e-7)
       crossings.push({adjacent_i:[i-1,i],C_mm:[vals[i-1].C,vals[i].C],reactions_N:[force[i-1],force[i]]});
     const min=vals.reduce((best,r)=>r.G5.total_J<best.G5.total_J?r:best);
-    summary[angle]={records:25,dual_source_stationary:vals.filter(r=>r.qualified).length,adjacent_G3_G5_energy_force:vals.filter(r=>r.energy_force_2pct).length,
+    summary[angle]={records:25,exact_analytic_states:vals.filter(r=>r.tag==='A').length,dual_source_stationary:vals.filter(r=>r.qualified).length,adjacent_G3_G5_energy_force:vals.filter(r=>r.energy_force_2pct).length,
       sampled_energy_minimum_i:min.i,sampled_energy_minimum_C_mm:min.C,sampled_energy_minimum_J:min.G5.total_J,
       sampled_minmax_r_N:[Math.min(...force),Math.max(...force)],force_sign_crossings_away_from_roundoff:crossings,
       outward_force_above_1e_7_N_indices:positive,outward_force_below_minus1e_7_N_indices:negative,unjoined_segments:breaks};
