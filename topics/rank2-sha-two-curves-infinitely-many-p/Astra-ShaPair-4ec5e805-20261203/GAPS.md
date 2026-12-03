@@ -212,3 +212,7 @@ $$
 ## R17及本轮交叉审计
 
 R17给原U在真实Artin–Tate整格中的ac Bockstein，非零素集准确为(-30003/p)=+1；R18实际两目标张量的一阶连接是±2β。仍欠两原global低jet同零⇒该U提升的相对类，故没有原Sha上界。较宽global k≤2入口继续保留。#14R30/R31、#16R18/R19及正确素数交集详见 notes/GAPS-supplement-r16-cauchy-nonvanishing.md；六指数已刊工具和原对象不匹配处详见 notes/literature-six-exponentials-original-regulators.md。三个主节点未完成。
+
+## R19 最新原系数入口
+
+#16 R23 的法向 Q 在两原 usually bad 时属于 Z^6。本会 R19 对 r≤5 的真实 mod-p 系数完成单一 j、单一 i 和两个 full tame packet 的严格化简；尚无无穷 p 非零。更新文献/其他会话量词与 HT/GH 相对接口见 notes/GAPS-supplement-r33-r36-r23-r24-bf-audit.md 和 notes/literature-r35-r36-relative-period-interface.md。已付的原 I 深层延拓不再列作缺口；原外边界及指定加权非零仍在。
