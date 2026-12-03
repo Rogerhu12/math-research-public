@@ -91,7 +91,7 @@ def read_half(a,folder,model,x,rule,identity,include_bend_gradient=False):
     q=radial.SplitQuadrature(model,odd,False)
     q.fold_output=base;q.fold_external={};q.fold_coverage={};q.fold_skipped_indices=[];q.fold_cost_log=[]
     q.fold_source_contract=spec
-    acc=dict(gradient=np.zeros_like(x),energy_Nmm=np.zeros(2),peak_abs=np.zeros(3),min_area=np.array([np.inf]))
+    acc=dict(gradient=np.zeros_like(x),energy_Nmm=np.zeros(3),peak_abs=np.zeros(3),min_area=np.array([np.inf]))
     if include_bend_gradient:
         acc['gradient_bend']=np.zeros_like(x)
     def guard():
@@ -105,6 +105,7 @@ def read_half(a,folder,model,x,rule,identity,include_bend_gradient=False):
         view.jets=lambda _:y
         view.forms_at=lambda _:data
         total,g=view.energy_gradient(x)
+        em=float(view.s.invariant(eps,view.Cm)[0].sum())
         if include_bend_gradient:
             bend=copy(view);bend.Cm=0.
             eb,gb=bend.energy_gradient(x)
@@ -112,7 +113,7 @@ def read_half(a,folder,model,x,rule,identity,include_bend_gradient=False):
         else:
             eb=float(view.s.invariant(curv,view.Cb)[0].sum())
         state['gradient']+=g
-        state['energy_Nmm']+=np.array([total,eb])
+        state['energy_Nmm']+=np.array([total,em,eb])
         state['min_area'][0]=min(state['min_area'][0],float(np.min(jac/j0)))
         for k,e in enumerate((eps,eps-sign*view.h*curv/2,eps+sign*view.h*curv/2)):
             u,v,w=e
@@ -121,13 +122,14 @@ def read_half(a,folder,model,x,rule,identity,include_bend_gradient=False):
             state['peak_abs'][k]=max(state['peak_abs'][k],float(np.max(abs(mean)+radius)))
     result,total=blocks.tiles(q,PHASE,x,(),acc,guard,update)
     require(total==556 and all(np.isfinite(v).all() for v in result.values()),'Incomplete or nonfinite odd orbit')
-    es,eb=result['energy_Nmm']/1000.
-    obs=dict(energy_J=float(es),membrane_J=float(es-eb),bending_J=float(eb),min_area_ratio=float(result['min_area'][0]))
+    et,em,eb=result['energy_Nmm']/1000.
+    obs=dict(energy_J=float(em+eb),membrane_J=float(em),bending_J=float(eb),min_area_ratio=float(result['min_area'][0]))
     obs.update({k:float(v) for k,v in zip(PEAKS,result['peak_abs'],strict=True)})
     obs['surface_abs']=max(obs['exterior_abs'],obs['interior_abs'])
     require(obs['min_area_ratio']>0,'Nonpositive material area on the actual odd orbit')
     index=base/'states'/'blocks'/PHASE/'index.json'
     receipt=dict(q.fold_coverage[PHASE],physical_field_sha256=field,source_identity=identity,dimension=len(x),
+        operator_energy_minus_positive_components_J=float(et-em-eb),
         index=str(index.relative_to(a.out)),original_u_sha256=rule.meta['u_sha256'],odd_u_sha256=odd.meta['u_sha256'],
         paired_256_u_sha256=radial.digest(np.arange(256)*2*np.pi/256),angular_weight_per_half=2*np.pi/128,
         numerical_force_sha256=radial.digest(result['gradient']),numerical_bending_force_sha256=(
