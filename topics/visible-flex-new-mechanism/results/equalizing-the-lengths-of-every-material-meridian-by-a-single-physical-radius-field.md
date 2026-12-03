@@ -44,6 +44,35 @@ A positive root is consequently unique. The same implicit argument gives one $C^
 
 There is also a useful sufficient condition for the smaller target $\Lambda=L_{\max}$ of the first construction. Suppose the upper pole is at positive height on the vertical axis, with horizontal tangent plane, and the height function of the embedded sphere has negative definite Hessian there. At that point $Y\cdot d\mathcal T/d\ell$ is the pole height times the second derivative of height along a unit tangent. This is uniformly negative over the tangent directions. By continuity it remains negative on a small full regular annulus approaching the pole, provided the meridian speeds at the pole are nonzero. A nonnegative cutoff in any free such annulus provides $d_*>0$. If that annulus was required to retain a given donor position, one must either release it or verify the response on a different free band.
 
+### A finite size test on the two actual axes
+
+For the shorter and longer mirror arcs write $D_L=L_{\rm long}-L_{\rm short}>0$. Choose two smooth radial displacement fields $V_s,V_l$ supported away from the waist, pole and swept patch. Their supports miss the other mirror axis. Let $\partial_a\mathcal L_s(0)=b_s>0$ and $\partial_a\mathcal L_l(0)=-b_l<0$. Set amplitude limits $A_s,A_l\ge0$. Keep every meridian used below regular. On the longer arc a sufficient second-derivative bound is
+$
+C_l=\int\frac{|(V_l)_t|^2}{|Y_t|-A_l |(V_l)_t|}\,dt,
+$
+with positive denominator. Indeed the exact second derivative of the length integrand in $a$ is $|\Pi_{(Y_t+a(V_l)_t)^\perp}(V_l)_t|^2/|Y_t+a(V_l)_t|$. The longer length decreases throughout the amplitude interval if $A_l C_l<b_l$, and its decrease at $A_l$ is at least $b_l A_l-C_lA_l^2/2$. The shorter length increases by at least $b_s A_s$. Thus
+$
+D_L\le b_s A_s+b_l A_l-C_l A_l^2/2
+$
+guarantees that the two achievable intervals intersect, and the two scalar equations at any common value in their intersection have unique roots. The shorter-only version takes $A_l=0$ without the condition on $b_l$. One may use the actual integrals of the two convex lengths on each interval in place of these one-sided estimates. The amplitudes can obey an independent geometry budget.
+
+Here is one sufficient geometry budget stated entirely on the original sphere. Let $g_0$ be its induced metric; let $R_0=\sup|Y|$, $\sigma_0=\inf Y\cdot N$ and $B_0=\sup|\kappa|$. Assume outward orientation and $\sigma_0>0$. For $j=0,1,2$ take
+$
+d_j=A_s\|\nabla^j V_s\|_\infty+A_l\|\nabla^j V_l\|_\infty ,
+$
+using $g_0$, its Levi-Civita connection and the Euclidean target connection. For the second derivative it suffices to use the supremum over unit quadratic directions. If $d_1<1$, every intermediate $Y'=Y+a_sV_s+a_lV_l$ is regular with induced metric at least $(1-d_1)^2g_0$. The outer normal $N'$ has tangential projection of norm at most $d_1$ onto the original tangent plane: apply $N'\cdot dY=-N'\cdot d(Y'-Y)$ to each $g_0$-unit direction. Along the straight homotopy its normal component stays positive, so $|N'-N|\le\eta(d_1)=\sqrt{2(1-\sqrt{1-d_1^2})}$. The old covariant Hessian of $Y$ in the ambient space is purely normal. Consequently all new principal curvatures have absolute value at most $(B_0+d_2)/(1-d_1)^2$ and
+$
+Y'\cdot N'\ge\sigma_0-d_0-R_0\eta(d_1),\qquad
+\sup|Y'|\le R_0+d_0 .
+$
+In particular, assume for one $\rho>0$ that
+$
+\sigma_0-d_0-R_0\eta(d_1)>\rho,\quad
+\rho(B_0+d_2)<(1-d_1)^2,\quad
+2(R_0+d_0)\le 10\rho .
+$
+The maps $Y'+dN'$ for $|d|\le\rho$ have no focal points. Their supports are positive, so their radial projections are local diffeomorphisms of the closed material sphere onto the unit sphere, hence one-sheeted coverings. At fixed direction $\omega$ their radii increase with $d$, with derivative $1/(\omega\cdot N')>0$. Their material normal fibers are globally disjoint and $\operatorname{reach}(Y')\ge\rho\ge\operatorname{diam}(Y')/10$. A fixed macro witness of amplitude $m$ also retains its required fraction provided $m\ge .6(R_0+d_0)$ and its swept positions and marks are unchanged. These sufficient inequalities may be replaced by sharper checks directly on the actual root. For the full-angle root $a(u)$ use the bounds for the entire displacement $a(u)V$ and its two covariant derivatives, including the derivatives of $a$ given above.
+
 ### One metric component exact on the full angle
 
 On $Z$ set $s(t,u)=\Lambda^{-1}\int_0^t|Z_t|\,dt'$ and retain the same angular label. The partial-arc identity gives $s\in C^2$ and $s_t>0$. Both ends are levels. On the cylinder this is a single coordinate diffeomorphism; in its coordinates $|\partial_s Z|^2=\Lambda^2$ **at every longitude**. A common change of $s$ can replace this constant by one fixed positive function of the new latitude.
