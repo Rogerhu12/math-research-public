@@ -3,8 +3,8 @@
   "sources": [
     [
       "scripts/r938_clamp_the_certified_wide_shoulder_to_a_free_Cartesian_cap_with_a_common_clock.py",
-      "5789910c77d6e3a1e821adc8c46434c7b91d0c90",
-      "51921dd99638947893284b9e238ed5fa5e1d8ab48f67d90a2edc73a8113ede31"
+      "fad684c2bc41450116c33d4fbc8f51494e394b29",
+      "3a039403bf461d8eb02e062547868c5a4c7c38512ce53e138f212a1d2da58190"
     ],
     [
       "scripts/r938_restore_the_fixed_whole_wide_position_and_read_every_quarter_phase.py",
@@ -125,5 +125,15 @@
     ]
   ],
   "scope": "The entire known single-moment physical map is kept to original t=.326517005228893. One new clamped Cartesian cap starts at its genuine physical two-jet, restored from the fixed 188 exterior. The old two fits and the original twelve shoulder re-reads are not repeated. A single prescribed common metric is original on the shoulder and uses a fixed 48-angle quadrature with smooth cutoff on the new cap. Focal, chord and diameter gates are finite readings. Every new reported free-cap derivative is taken from one finite position with the same 3840-label prior. Its difference from the actual continuum input traces at the seam is reported separately from the analytically clamped definition.",
-  "fixed_angular_order": 3840
+  "fixed_angular_order": 3840,
+  "recovered_schema": {
+    "first_run": 47061851687,
+    "job": 144099035025,
+    "source_sha256": "51921dd99638947893284b9e238ed5fa5e1d8ab48f67d90a2edc73a8113ede31",
+    "summary_sha256": "a41f33db64269f03accb12f81f62f347d5c0139079340e339bd3d38690e4e544",
+    "prefix_evaluations": 0,
+    "new_fits": 0,
+    "held": 0,
+    "correction": "The signed field freezes exactly T and peak; the old parent retains its whole original control vector. Match both mathematical input scalars and separately match the complete original parent state."
+  }
 }
