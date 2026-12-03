@@ -152,24 +152,30 @@ def conic_rows(clock,J,t,u,profiles,epsilon,slack):
                 t=t,p=p,lam=lam,local_epsilon=eps,minimum_epsilon=unavoidable)
 
 
-def cone_residuals(site,d):
+def cone_residuals(site,d,z):
     c=site['c']+site['dc']@d;s=site['sigma']+site['ds']@d
     x=s/site['up'];y=c/site['b'];n=np.hypot(x,y)
-    z=s/site['down'];m=np.hypot(1,z)
-    return (n-1.,m-c/site['a']),((x/np.maximum(n,1e-100),y/np.maximum(n,1e-100)),(1/m,z/m))
+    v=s/site['down'];m=np.hypot(z,v)
+    return (n-z,m-c/site['a']),((x/np.maximum(n,1e-100),y/np.maximum(n,1e-100)),(z/m,v/m))
 
 
 def angular_step(clock,site,start,opt):
-    """Exchange cuts of the two SOCs with a bounded, fully integrable angular function."""
-    B=np.asarray(bernstein_transform(clock.degree,clock.cells),float)
-    orientations=-sparse.kron(sparse.eye(clock.model.nr),sparse.csr_matrix(B),format='csr')
-    cuts=[];rhs=[];d=np.array(start,copy=True)
-    trace=[];best=d.copy();best_loss=np.inf
+    """Exchange cuts for one integrable clock and one positive reciprocal circumferential scale."""
+    bern=np.asarray(bernstein_transform(clock.degree,clock.cells),float)
+    orientations=-sparse.kron(sparse.eye(clock.model.nr),sparse.csr_matrix(bern),format='csr')
+    # z=p0/p=1+B(t)g has one value at every physical time on every layout,
+    # and equals one on both nominally protected collars. Here B includes the window.
+    radial=clock.model.radial(site['t'],0);nr=radial.shape[1]
+    cuts=[];rhs=[];d=np.array(start,copy=True);g=np.zeros(nr)
+    trace=[];best=d.copy();best_g=g.copy();best_loss=np.inf
     for iteration in range(opt['angle_exchanges']+1):
-        values,directions=cone_residuals(site,d)
+        z=1+radial@g
+        if np.any(z<=0):raise ValueError('Nonpositive released circumferential scale')
+        values,directions=cone_residuals(site,d,z)
         score=float(max(arr.max() for arr in values))
-        if score<best_loss:best=d.copy();best_loss=score
-        trace.append(dict(iteration=iteration,peak=score,peaks=[float(v.max()) for v in values]))
+        if score<best_loss:best=d.copy();best_g=g.copy();best_loss=score
+        trace.append(dict(iteration=iteration,peak=score,peaks=[float(v.max()) for v in values],
+                          scale_range=[float(z.min()),float(z.max())]))
         if iteration==opt['angle_exchanges']:break
         for k,(arr,(x,y)) in enumerate(zip(values,directions,strict=True)):
             count=min(opt['cone_cuts_each'],len(arr))
@@ -178,19 +184,23 @@ def angular_step(clock,site,start,opt):
             ds=site['ds'][ids];dc=site['dc'][ids]
             if k==0:
                 xs=xx/site['up'][ids];yc=yy/site['b'][ids]
-                mat=xs[:,None]*ds+yc[:,None]*dc;intercept=xs*s+yc*c-1
+                mat=xs[:,None]*ds+yc[:,None]*dc;scale_mat=-radial[ids];intercept=xs*s+yc*c-1
             else:
                 ys=yy/site['down'][ids];ca=1/site['a'][ids]
-                mat=ys[:,None]*ds-ca[:,None]*dc;intercept=xx+ys*s-ca*c
-            cuts.append(sparse.csr_matrix(mat));rhs.append(-intercept)
+                mat=ys[:,None]*ds-ca[:,None]*dc;scale_mat=xx[:,None]*radial[ids];intercept=xx+ys*s-ca*c
+            cuts.append(sparse.csr_matrix(np.column_stack((mat,scale_mat))));rhs.append(-intercept)
         M=sparse.vstack(cuts,format='csr')
         A=sparse.vstack([sparse.hstack([M,-np.ones((M.shape[0],1))]),
-                         sparse.hstack([orientations,sparse.csr_matrix((orientations.shape[0],1))])],format='csr')
+                         sparse.hstack([orientations,sparse.csr_matrix((orientations.shape[0],nr+1))])],format='csr')
         ub=np.r_[np.concatenate(rhs),np.full(orientations.shape[0],1.-opt['theta_derivative_floor'])]
-        radius=opt['angle_coefficient_limit']
-        out=linprog(np.r_[np.zeros(clock.n),1.],A_ub=A,b_ub=ub,
-                    bounds=[(v-radius,v+radius) for v in start]+[(-.35,None)],method='highs')
-        trace[-1]['lp']=out.message
-        if not out.success:break
-        d=out.x[:-1]
+        radius=opt['angle_coefficient_limit'];scale_limit=opt['reciprocal_scale_limit']
+        if not 0<scale_limit<1:raise ValueError('Missing global positive reciprocal-scale guard')
+        result=linprog(np.r_[np.zeros(clock.n+nr),1.],A_ub=A,b_ub=ub,
+                    bounds=[(v-radius,v+radius) for v in start]+[(-scale_limit,scale_limit)]*nr+[(-.35,None)],method='highs')
+        trace[-1]['lp']=result.message
+        if not result.success:break
+        d=result.x[:clock.n];g=result.x[clock.n:-1]
+    trace.append(dict(selected_peak=best_loss,selected_scale_coefficients=best_g.tolist(),
+        selected_physical_p_range=[float((site['p']/(1+radial@best_g)).min()),
+                                   float((site['p']/(1+radial@best_g)).max())]))
     return best,trace
