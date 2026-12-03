@@ -1,0 +1,38 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only the remaining releases and independent readback of the actual h0.2 compliant/synchronous L2 run with 145 saved loaded states and one saved release. Read only the unresolved F90 first-link tail, selected angular counterparts and actual metric roundoff diagnostics, reusing all completed source-span arrays.",
+  "source_parameters": [
+    "parameters/contact_resume_h020_parent_4f20805d.json",
+    "parameters/F90_source_targeted_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "resume-contact-h020-compliant-sync-L2-releases",
+      "script": "contact_resume_h020_4f20805d.py",
+      "args": [
+        "--case",
+        "contact-h020-compliant-sync-L2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "F90-targeted-tail-and-angular-256",
+      "script": "F90_source_targeted_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "90"
+      ]
+    }
+  ]
+}

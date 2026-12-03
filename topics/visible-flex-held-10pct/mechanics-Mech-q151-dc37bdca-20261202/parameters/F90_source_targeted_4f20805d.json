@@ -1,0 +1,56 @@
+{
+  "schema": "q151-F90-targeted-source-plan-v1",
+  "worker_sha256": "4c8933df8450c82dddfa2c4d31044cbb92959b123819a4b995e825eccf9d2585",
+  "original_plan": "parameters/F90_source_span_path_4f20805d.json",
+  "original_plan_sha256": "2ca9595bdb3b022941861c3b32dde00b9252067cd8d9e83e2c686fd6dabd78c5",
+  "source_span_reader_sha256": "05c70d2fec44b6e4301cbdce6445fdc24a202c2e7f26187a511ccb10fe3e1141",
+  "physical_parent": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "prior_quadrature": {
+    "run": 47044728558,
+    "job": 144042716100,
+    "artifact_id": 15689928838,
+    "archive_sha256": "7e6aadd7f2f8401e3cb0aa827042c170868c1baa380208b142fc04422a21b30a",
+    "signed_json_sha256": {
+      "identity.json": "d4b08051c05378c25e772a48b16b3416b14c98abc0924e9a180d559da629ff54",
+      "prefix-000742.json": "640a15dc2703670de3542d2541029e0492d3c1995c1ab7a8bd0eb1f6894e53e4",
+      "complete.json": "a815934fafc915933bf02417857d42bfc94783156d185f04b8d1f5af60e3fc0d"
+    },
+    "numeric_sha256": "300b8bf16eebb9178cc0c0a4c7f7229e716784b6196e564fd52f177ca11adea1"
+  },
+  "source_return_receipt": {
+    "path": "results/F90_source_span_returned_4f20805d.json",
+    "sha256": "321539cfc6a1665f8699892e3284eed6a4774c93c6fc0cc10533c832be6af5e3"
+  },
+  "accepted_direct_90": {
+    "file": "results/runs/46709564962/phase-fine/direct_q151_n512_g4.json",
+    "sha256": "cb08104b7b6eb0a7403a769b170ea05bbab8d36fa7af59746bef096acd0f8757"
+  },
+  "levels": {
+    "G5-n128": "Only first-link t=31/32,63/64,127/128,255/256,511/512, anchors 0 and 1, and Gram diagnostics. Other old samples and zero endpoint come from the signed numerical bank.",
+    "G5-n256": "First link at 17 original and 5 new t, independent zero endpoint, and Gram diagnostics. No interior relaxation or full ray angular sweep."
+  },
+  "accepted_analytic_prescribed_membrane_J": 0,
+  "strict_numerical_membrane_2pct_gate_preserved": true,
+  "argv": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--minutes",
+    "90"
+  ],
+  "previous_targeted_resume_argv": [
+    "--resume-artifact-id",
+    "ID",
+    "--resume-archive-sha256",
+    "OFFICIAL_ZIP_SHA256"
+  ],
+  "actual_numerical_results_generated_by_this_preparation": false
+}
