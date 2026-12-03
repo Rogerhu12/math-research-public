@@ -47,3 +47,5 @@ Dsample始终只是D下界，pair半径是reach上界，样本支撑/κ不是全
 P平领run47212516940 compatible未进入优化：高阶固定h随机Jac.00100779，p列9.35e−9。改阶梯缩h且连续两次≤3e−5才过门禁，仅补跑compatible，support原臂保留。API核fa7580a942f69f88b933050dbc4ea79d1296fb8d两README未变。
 
 原角腰47212684082只有坏seed：谱2.71862/κD81451/pair绝对上界.00108813，QP无接受步。修正φ=A_new^{-1}(A_old(u))、真实角一二导、保旧切向加速度；独立三jet窗口先做完整种子筛选，暂不运行QP，详见[回执与真实修正](notes/2026-12-04-bbc97128-original-angle-waist-seeds.md)。22:07终端重试仍无环境；API规则21efb346755c01effd3b56bb13a98dc61a22fe8b两README不变。log重复导航再压为完整不可变入口。
+
+[真平领共同P/r](notes/2026-12-04-bbc97128-true-flat-onset.md)：47213221723实际world.03238939、帽六jet.0241973、κD10.101、W/D.09897，保0b816001…checkpoint与旧7a69并列。support部分腰真实world203.424，弃其坏图。新C∞物理领helper共同改P/r，先全域signed transport+独立world筛初值；两宽度/σ网格属于新g身份。65KB已结束纯行政manifest审计改固定全文恢复入口，未动科学源/参数或重删旧集合。API规则da27b65c134b9fc54ad15385d5df97dcccc48411两README未变。
