@@ -1,0 +1,53 @@
+{
+  "x_sha256": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+  "source_field": {
+    "member": "points/zero90/states/d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8.npz",
+    "x_sha256": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+    "npz_sha256": "b451c53a2db8a59b2b29c95f63f0f7cb39cf68aa6ac55d7424555426bebd88ce",
+    "iteration": 36
+  },
+  "signed_full_gradient_sha256": "19150643db33e2a1ed83e8a60381271fd3bdac58a5d938b7645b350c3c7bdb61",
+  "original_reported": {
+    "projected_inf": 1.95975172731813e-06,
+    "retained_M9_projected_inf": 1.9597517014632803e-06,
+    "retained_M9_affine_reactions_N": [
+      8.739926196375203,
+      8.408162501666316e-08
+    ]
+  },
+  "current_principal_metric": {
+    "projected_inf": 1.95975172731813e-06,
+    "projected_l2": 1.2749724199230662e-05,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": true,
+    "C_mm": 1.7763568394002505e-15,
+    "S_mm": -1.0021641474832787e-16,
+    "C_over_C0": 1.9786936591031062e-16,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 1.7763568394002505e-15,
+    "pose_error": 1.2802909774012328e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 8.73992617685025,
+    "torque_Nm": 1.7517684209595063e-18,
+    "retained_M9_projected_inf": 1.9597517014632803e-06,
+    "retained_M9_affine_reactions_N": [
+      8.739926196375203,
+      8.408162501666316e-08
+    ],
+    "source_observables": {
+      "energy_J": 0.043761141008557734,
+      "membrane_J": 0.001430056760594408,
+      "bending_J": 0.04233108424796333,
+      "mid_abs": 0.0009484364778416371,
+      "exterior_abs": 0.005114158199136363,
+      "interior_abs": 0.004381452705257368,
+      "min_area_ratio": 0.9992697068602179,
+      "surface_abs": 0.005114158199136363
+    },
+    "complete_and_retained_stationary": true
+  },
+  "retained_metric_sha256": "239c1ab449e19093c5386337100b83d3af0d886cfc7d076ea606047968219590",
+  "retained_metric_is_current_M11_angular_principal_submatrix": true,
+  "original_retained_metric_or_basis_bitwise_equality_claimed": false
+}

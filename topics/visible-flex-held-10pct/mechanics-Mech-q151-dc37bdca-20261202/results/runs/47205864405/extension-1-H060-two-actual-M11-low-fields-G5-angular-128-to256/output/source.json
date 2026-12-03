@@ -1,0 +1,106 @@
+{
+  "contract": "fa56f16c17a33654c45812e6e50185fe6ac9f9ecb17dde949b38aaf0debbfb6c",
+  "plan_sha256": "7f00a4b9aaf30d60038610d94c0c28fe29d6db27b22f3c36e757fc3f1d44525d",
+  "actual_source": {
+    "producer": {
+      "run": "47168598134",
+      "attempt": "1",
+      "case": "H060-three-actual-M9-anchors-to-M11-membrane-peak",
+      "artifact": "15770446732",
+      "ZIP_SHA256": "96862408558014df58a8b47dea2c608ad60b1e1fa7293a6749e062fafceb8e32",
+      "receipt_sha256": "affc953156606fae2894992b27e4a5be955299f652f5de63833f1a7cb2a119c4"
+    },
+    "source_M11_contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b",
+    "natural_source_blocks_reused": 328,
+    "new_natural_matrices": 0,
+    "new_even_source_blocks": 0,
+    "actual_M11_L3_natural_sha256": "666d220a45b5089e32a1829720f78376a091553c5ff7ac2c17e15468f0fe20e7",
+    "actual_M9_L3_principal_sha256": "239c1ab449e19093c5386337100b83d3af0d886cfc7d076ea606047968219590",
+    "retained_M9_L3_indices_in_M11_L3_sha256": "83c08a894f6cabf5279ca5b551e4b796bfefb95272e1b3ce34a89708096ffedf",
+    "original_reported_M9_basis_recomputed_bitwise": false
+  },
+  "original_G5_rule": {
+    "order": 5,
+    "nt": 128,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 32,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 4275,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588
+      },
+      "cap": {
+        "panels": 32,
+        "nodes": 160,
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354
+      }
+    },
+    "u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175"
+  },
+  "odd_G5_rule": {
+    "order": 5,
+    "nt": 128,
+    "source_aligned": true,
+    "original_shoulder_knots": 856,
+    "original_shoulder_knots_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+    "cap_panels": 32,
+    "axes": {
+      "shoulder": {
+        "panels": 855,
+        "nodes": 4275,
+        "edges_sha256": "615715667bac6413e13098fe56e1dbbb065778acfc7e92f6d85a801c23ba6b2b",
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "weights_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997",
+        "q_first": 0.00014981595351801376,
+        "q_last": 1.9161915587412588
+      },
+      "cap": {
+        "panels": 32,
+        "nodes": 160,
+        "edges_sha256": "4718bc9d266ea663bb7cec9db7a571cf969e916075cf0de5898e1b0e10cf6109",
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "weights_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8",
+        "q_first": 0.00043245227262647077,
+        "q_last": 0.29456754772737354
+      }
+    },
+    "u_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+    "angular_weights_sha256": "f453a178b67215c1ee81b7aa1327d32ca2ab418d96b9932797a446b299e6d175",
+    "uniform_256_subset": "odd"
+  },
+  "operator": {
+    "schema": "q151-actual-M11-low-fields-G5-angular-union-v1",
+    "scope": "Read the missing odd-128 G5 material orbit at the two actual M11/L3 well30 and zero90 fields. Preserve original even-128 arrays and original reported projections. Compare both angular rules in the same current complete and retained M9 physical spaces. No new equilibrium, natural matrix, deformed Hessian, spectrum, or stability classification.",
+    "actual_M11_plan": {
+      "path": "parameters/amplitude_H060_two_actual_M11_low_angular_inputs_4f20805d.json",
+      "sha256": "bf423f4cedb9892bb27eceb38afe4eb5e30a91ae35ecfdaade670409e225b67b"
+    },
+    "source_restorer_sha256": "96b84a3a6b51a855d0f2de0118071493cb287fb9f90290ca3bd933663d765471",
+    "half_orbit_core_sha256": "da2d59fbce0c1ccc3c0b64e83411a19f5d31c3b74a37557375bc449e05e9e848",
+    "cases": [
+      "well30",
+      "zero90"
+    ],
+    "thickness_mm": 0.6,
+    "source_stationarity_gate": 2e-05,
+    "adjacent_relative_gate": 0.02,
+    "retained_metric": "Current signed M11/L3 natural matrix restricted to the full 5943-coordinate M9/L3 physical space, with the original M9 reported norms retained separately.",
+    "original_even_source_reintegrated": false
+  },
+  "scope": "Read the missing odd-128 G5 material orbit at the two actual M11/L3 well30 and zero90 fields. Preserve original even-128 arrays and original reported projections. Compare both angular rules in the same current complete and retained M9 physical spaces. No new equilibrium, natural matrix, deformed Hessian, spectrum, or stability classification.",
+  "same_x_only": true,
+  "old_even_integrals_repeated": false,
+  "complete_natural_matrix_restored_not_reassembled": true
+}
