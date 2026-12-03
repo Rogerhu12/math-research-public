@@ -21,7 +21,7 @@ function endpointAxisChange(r,E,height,slope,dh,ds,lattice,N=4096){
 const {calculate}=require("./joint_cap_fine_response.cjs");
 const {polynomialTrace,capTerms}=require("./common_cap_cartesian_development.cjs");
 const {hex,radial,lattice}=require("./raw100_inward_height.cjs");
-function measure(curve,geo,c,measured,modes,nt=256){
+function measure(curve,geo,c,measured,modes,nt=256,modelReader=null){
  const nr=measured.nr;if(measured.nt!==nt||nr%2)throw Error("Different original grid");
  const co=geo.coefficients_hex.map(hex),E=radial(.2566,hex(curve.R_hex),hex(curve.W_hex),co)[0],step=c.polar_delta_hex.map(hex),sc=[2e-5,5e-5,5e-5,5e-5,5e-5,1e-8];let inputs,edge;
  const model=calculate(curve,geo,c,modes,{nr,nt,observeVariation:d=>axisJacobian(d.base,d.radial,d.radii,d.nr,d.nt,d.metric),collectBoundaryData:(v,r)=>{inputs=v;edge=r;}});
@@ -36,7 +36,8 @@ function measure(curve,geo,c,measured,modes,nt=256){
  });
  const truth=measured.results.outer,B=[truth.range_axisX-truth.ref_axisX,truth.range_axisY-truth.ref_axisY],polar=rawRows.slice(0,6),shape=rawRows.slice(6),comp=model.polar_compensation;
  const effective=[B,...shape].map((r,j)=>r.map((x,k)=>x+comp[j].reduce((a,v,i)=>a+v*polar[i][k],0)));
- return {shape_rms:model.original_center_RMS,qr_microunits:model.qr_microunits,shape_modes:modes,units:model.relative_units,polar_compensation:comp,axis_baseline_frozen:B,axis_polar:polar,axis_shape:shape,axis_after_polar_projection:effective,linear_max:Math.max(...variables.map(v=>v.max_linear_residual))};
+ const added=modelReader?modelReader({model,inputs,edge,measured,E,lattice}):{};
+ return {...added,shape_rms:model.original_center_RMS,qr_microunits:model.qr_microunits,shape_modes:modes,units:model.relative_units,polar_compensation:comp,axis_baseline_frozen:B,axis_polar:polar,axis_shape:shape,axis_after_polar_projection:effective,linear_max:Math.max(...variables.map(v=>v.max_linear_residual))};
 }
 if(require.main===module){
  const f=require("node:fs"),path=require("node:path"),crypto=require("node:crypto"),read=p=>JSON.parse(f.readFileSync(p)),sha=p=>crypto.createHash("sha256").update(f.readFileSync(p)).digest("hex");
