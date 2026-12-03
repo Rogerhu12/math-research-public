@@ -60,7 +60,8 @@ jobs:
                   (folder/ref['name']).write_bytes(b)
           PY
       - name: Install fixed numeric libraries
-        run: python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all: numpy==2.3.5 scipy==1.16.3
       - name: Compute complete new orbit maps and joint material metrics
         run: |
           python - <<'PY'
