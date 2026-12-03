@@ -41,3 +41,7 @@
 [R769 完整证明](results/R769-closed-curvature-redistribution-and-complete-unit-meridians.md)
 
 [完整证明/四支输入](notes/2026-11-28-R769-whole-meridian-and-four-complete-launches.md)：同R764初g、真实零/平区倍率1；全预带和标准roll单位速、完整normalized像held≥.88。固定E界却被原跨帽短路排除；新S²全长射击保证每严格内弦有根并释E，实际整帽随积分末点。全圈选根光滑未由度数推出；四原整壳完整拟合另测三g、正相管与全几何。
+
+## R1304 — 曲率有界的两个强赤道输入
+
+[完整证明](results/R1304-two-closed-material-equators-with-twenty-percent-chord-reserve.md)：两个准确正曲率闭赤道的轴差分别>.6233040242607和>.6204259566573；第二者曲率在[.5,3.046077)内，只要未来整闭面D≤3.1021297832865即可支付20%材料下界。第一者整相位刚体商恰等于轴差。闭合及全曲面厚度尚欠；源码给准确有理包围和真实肩方程。
