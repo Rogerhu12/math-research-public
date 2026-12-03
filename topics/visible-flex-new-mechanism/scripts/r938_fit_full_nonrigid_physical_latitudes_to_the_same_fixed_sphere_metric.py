@@ -4,6 +4,7 @@ import json
 import time
 import traceback
 from pathlib import Path
+from fractions import Fraction
 
 import numpy as np
 from scipy.interpolate import BSpline
@@ -104,6 +105,129 @@ def coordinates(family, direction, data, amount):
         _, g = family.material(raw,tt,u[None,:],amount*direction)
         result.append((g['s'],g['clock'],g['Y'],g['ref']))
     return result
+
+
+
+def pole_certificate(family):
+    """Rational Taylor bounds for the old finite pole using its own Bernstein cell."""
+    Q=Fraction.from_float
+    S=family.S; mat=S.mat
+    spline=mat.disk.s
+    cell=np.asarray(spline.c[:,-1])
+    width=Q(float(spline.x[-1]))-Q(float(spline.x[-2]))
+    if width<=0 or len(cell)!=6:raise ValueError('bad last scalar cell')
+    if any(np.any(cell[-j,1:]!=0) for j in (1,2)) or cell[-1,0]!=cell[-2,0]:
+        raise ValueError('pole is not a common zero angular and radial trace')
+    if np.any(cell[-3,4::2]!=0):
+        raise ValueError('non-quadratic even angular pole jet')
+    R2=2*Q(float(cell[-1,0].real))
+    if not Fraction(1259,1000)**2<R2<Fraction(1261,1000)**2:
+        raise ValueError('different physical pole height')
+    g=S.state['green_regular_nodes'][0]
+    if np.ptp(g)!=0:raise ValueError('nonconstant stored pole regular field')
+    x=2*Q(float(g[0]));T=Q(float(mat.total))
+    if abs(x)>8:raise ValueError('pole exponential bound needs a longer tail')
+    term=Fraction(1);lo=term
+    for n in range(1,96):
+        term=term*x/n;lo+=term
+    hi=lo+3**8*abs(term*x/96)
+    alpha=[4*R2*v/T**2 for v in (lo,hi)]
+    if not Fraction(103,100)<alpha[0]<=alpha[1]<Fraction(104,100):
+        raise ValueError('wrong physical slope scale at the old pole')
+    def trace(j):
+        return 20*(Q(float(cell[-1,j].real))-2*Q(float(cell[-2,j].real))+
+                   Q(float(cell[-3,j].real)))/width**2
+    c0,c2=trace(0),trace(2)
+    # Real two-mirror projection cancels sin(2u) and all odd harmonics.
+    wx,wy=c0+c2,c0-c2
+    if max(wx,wy)>=alpha[0]:raise ValueError('old positive pole not certified')
+    bounds=[]
+    for wt in (wx,wy):
+        vals=[(1-wt/a)/H for a in alpha for H in (Fraction(1259,1000),Fraction(1261,1000))]
+        bounds.append([min(vals),max(vals)])
+    small,large=min(bounds[0][0],bounds[1][0]),max(bounds[0][0],bounds[1][0])
+    if not small>Fraction(21,100) or not large>2:
+        raise ValueError('old pole positive-curvature margins were not reproduced')
+    if bounds[0][0]>bounds[1][1]:strong=0
+    elif bounds[1][0]>bounds[0][1]:strong=1
+    else:raise ValueError('old Cartesian strong axis not distinguishable')
+    # Choose an exact dyadic for the new cylinder. Its curvature is independent of
+    # the old radius interpolation and stays within the physically observed pole range.
+    k=2.;H=float(mat.z[-1])
+    if not 1.25<H<1.27:raise ValueError('different cap height')
+    return dict(old_scalar_cell_width_dyadic=str(width),old_pole_R_squared=str(R2),
+        old_original_G0_dyadic=str(x/2),old_angular_wtt_axes=list(map(str,(wx,wy))),
+        alpha_between=['1.03','1.04'],principal_lower_bounds=['.21','2'],
+        principal_bounds_display=[[float(a),float(b)] for a,b in bounds],
+        old_K_lower='21/50',strong_axis=strong,cylinder_k_exact=2,cylinder_height=H)
+
+
+def receiver(s,u,total,ref_scale,certificate):
+    """The complete flat-metric cylinder disk and all its true material derivatives."""
+    s,u=np.broadcast_arrays(s,u)
+    root=np.sqrt(ref_scale);r=root*(total-s)
+    co,si=np.cos(u),np.sin(u)
+    rs=np.full_like(s,-root)
+    x=[r*co,rs*co,-r*si,np.zeros_like(s),-rs*si,-r*co]
+    y=[r*si,rs*si,r*co,np.zeros_like(s),rs*co,-r*si]
+    curved=certificate['strong_axis'];flat=1-curved
+    v=(x,y)[curved];a=(x,y)[flat]
+    k=certificate['cylinder_k_exact'];h=certificate['cylinder_height']
+    cv,sv=np.cos(k*v[0]),np.sin(k*v[0])
+    ret=np.zeros((6,*s.shape,3))
+    ret[...,flat]=np.stack(a);ret[0,...,curved]=sv/k
+    ret[0,...,2]=h-2*np.sin(k*v[0]/2)**2/k
+    for m in (1,2):
+        ret[m,...,curved]=cv*v[m];ret[m,...,2]=-sv*v[m]
+    for m,i,j in ((3,1,1),(4,1,2),(5,2,2)):
+        ret[m,...,curved]=cv*v[m]-k*sv*v[i]*v[j]
+        ret[m,...,2]=-sv*v[m]-k*cv*v[i]*v[j]
+    return ret
+
+
+def cylinder_join(layout,total,ref_scale,certificate,start,end):
+    s,u,Y,ref=layout
+    a,b=start*total,end*total
+    W=receiver(s,u,total,ref_scale,certificate)
+    x=np.clip((s-a)/(b-a),0.,1.)
+    q=x**3*(10+x*(-15+6*x))
+    v=30*x**2*(1-x)**2/(b-a)
+    acc=60*x*(1-x)*(1-2*x)/(b-a)**2
+    G=W-Y
+    J=Y+q[None,...,None]*G
+    J[1]+=v[...,None]*G[0]
+    J[3]+=2*v[...,None]*G[1]+acc[...,None]*G[0]
+    J[4]+=v[...,None]*G[2]
+    inside=s>=b;J[:,inside]=W[:,inside]
+    return (s,u,J,ref)
+
+
+def pole_read(layout,total,end):
+    s,u,W,ref=layout
+    M,e,k,h,r=poses.geometry(W,ref)
+    sel=s>=end*total
+    if not sel.any():raise ValueError('no independent true polar stations')
+    idx=np.unravel_index(np.argmax(np.where(sel,e,-np.inf)),e.shape)
+    return dict(absolute_max_fixed_error=float(e[idx]),s_theta=[float(s[idx]),float(u[idx])],
+        count=int(sel.sum()),max_abs_curvature=float(np.max(k[sel])),
+        min_support=float(np.min(h[sel])),max_radius=float(np.max(r[sel])))
+
+
+def geometric_defect(p):
+    return max(0.,p['curvature_budget'],-p['support_margin']/.30)
+
+
+def receiver_choice(space,layouts,total,ref_scale,cert,opt):
+    trials=[];options=[]
+    for start in opt['receiver_transition_starts']:
+        new=[cylinder_join(q,total,ref_scale,cert,start,opt['support_right_fraction']) for q in layouts]
+        initial,pool,_=measured(space,np.zeros(space.size),new,1.)
+        err=pool['maximum_sample_fixed_metric'];bad=geometric_defect(pool)
+        trials.append(dict(start_fraction=start,five=pool,defect=bad))
+        options.append(((bad>0,bad if bad>0 else err,err),start))
+    _,start=min(options)
+    new=[cylinder_join(q,total,ref_scale,cert,start,opt['support_right_fraction']) for q in layouts]
+    return start,new,trials
 
 
 def spectral(jet, ref):
@@ -234,7 +358,7 @@ def build_rows(space,c,layouts,rho,witness,opt):
     return (np.vstack(jac),np.asarray(values),np.asarray(metric)),cache,counts
 
 
-def separated(space,cache,rho,direction,level,limit):
+def separated(space,cache,rho,direction,level,limit,geometry_limit=0.):
     # Re-evaluate every stored point and both signs of the 2x2 metric/shape
     # pencils in the linearized six-jet model. Eigenvector crossings need
     # new Rayleigh directions at the old base even when old eigenvalues tie.
@@ -263,7 +387,7 @@ def separated(space,cache,rho,direction,level,limit):
             lam,vec=np.linalg.eigh(mat)
             for j in ((0,1) if kind=='metric' else (1,)):
                 value=lam[...,j]
-                crit=abs(value)-level if kind=='metric' else value
+                crit=abs(value)-level if kind=='metric' else value-geometry_limit
                 ids=np.flatnonzero(crit.ravel()>2e-5)
                 if not ids.size:continue
                 ids=ids[np.argsort(crit.ravel()[ids])[-limit:]]
@@ -294,28 +418,31 @@ def separated(space,cache,rho,direction,level,limit):
         rad=pack['radius']
         for kind,val in [('radius',.2*(rad+dot(X,Y)/rad)/rho-1),
                          ('support',1-(pack['support']+dot(N,Y)+dot(X,dN))/rho)]:
-            ids=np.flatnonzero(val.ravel()>2e-5)
+            ids=np.flatnonzero(val.ravel()>geometry_limit+2e-5)
             if not ids.size:continue
             ids=ids[np.argsort(val.ravel()[ids])[-limit:]]
-            excess=float(val.ravel()[ids].max());worst=max(worst,excess);bykind[kind]=max(bykind.get(kind,0.),excess)
+            excess=float(val.ravel()[ids].max())-geometry_limit;worst=max(worst,excess);bykind[kind]=max(bykind.get(kind,0.),excess)
             v0,grad=row_data(J,ref,rho,kind,ids,pack)
             added.append((space.rows(s.ravel()[ids],u.ravel()[ids],grad),v0,np.zeros(len(ids),bool)))
     return added,worst,bykind
 
 
-def step(space,c,layouts,rho,witness,opt,trust):
+def step(space,c,layouts,rho,witness,opt,trust,restore,metric_ceiling):
     (mat,v,met),cache,counts=build_rows(space,c,layouts,rho,witness,opt)
     floors=np.asarray(opt['coefficient_scales'])[None,:]
     scale=np.broadcast_to(floors,(3*space.nr,space.nt)).ravel()*trust
     history=[];last=None
     for iteration in range(opt['cut_iterations']):
-        A=np.column_stack((mat*scale[None,:],-met.astype(float)))
-        sol=linprog(np.r_[np.zeros(space.size),1.],A_ub=A,b_ub=-v,
+        active=(~met) if restore else met
+        lhs=np.where(met,metric_ceiling,0.) if restore else 0.
+        A=np.column_stack((mat*scale[None,:],-active.astype(float)))
+        sol=linprog(np.r_[np.zeros(space.size),1.],A_ub=A,b_ub=lhs-v,
                     bounds=[(-1.,1.)]*space.size+[(0.,None)],method='highs')
         if not sol.success:
             return None,dict(success=False,reason=sol.message,cuts=history,counts=counts)
         direction=scale*sol.x[:-1];level=float(sol.x[-1])
-        added,missing,worst=separated(space,cache,rho,direction,level,opt['add_per_kind_layout'])
+        added,missing,worst=separated(space,cache,rho,direction,metric_ceiling if restore else level,
+            opt['add_per_kind_layout'],level if restore else 0.)
         history.append(dict(lp_objective=level,missing=missing,worst=worst,rows=len(v)))
         last=direction
         if not added:break
@@ -353,6 +480,16 @@ def main():
         past=json.loads(o.pose_return.read_bytes())
         if past['selected_safe_axis_blend']!=.25 or past['status']!='complete':raise ValueError('different actual parent')
         family,direction,data=load_charts(o,cfg);space=Space(family.S.T,opt)
+        cert=pole_certificate(family);rep['old_and_new_exact_polar_data']=cert
+        T,scale2=family.S.T,family.S.pole
+        tail=opt['support_right_fraction'];qrad=np.sqrt(scale2)*T*(1-tail)
+        if abs(tail*T-family.S.right)>3e-14 or not 0<qrad<.25:
+            raise ValueError('receiver does not start at the frozen flat target disk')
+        rep['entire_cylinder_disk']=dict(material_radius=qrad,global_absolute_curvature=2.,
+            normal_offset_open_radius=.5,support_lower=cert['cylinder_height']*np.cos(2*qrad),
+            origin_radius_upper=np.hypot(cert['cylinder_height'],qrad),
+            intrinsic_metric='Exactly dx^2+dy^2; both full polar disks, in the same frozen coordinates.')
+        save()
         if not space.lo>family.S.opt['t0']+2e-4:raise ValueError('new controls touch a protected waist collar')
         # At the new independent original-angle/radial layout restore the actual
         # donor functions and actual inverse label, without interpolating old XYZ.
@@ -363,23 +500,32 @@ def main():
             if parent['held_projection']['sha256']!=base.old.digest(path):raise ValueError('projection digest')
             ws,strength=witness_stations(path,parent['held_mixed_capacity']['peak_bounded_mixed_dual'])
             layouts=coordinates(family,direction,data,amt)
-            one=coordinates(family,direction,[fresh],amt)[0]
+            one_old=coordinates(family,direction,[fresh],amt)[0]
             zero=np.zeros(space.size)
             _,oldpool,_=measured(space,zero,layouts,1.)
             filed=parent['states']['unchanged']['five_grid_geometry']
             if max(abs(oldpool[k]-filed[k]) for k in filed)>2e-9:raise ValueError('original five-grid replay failed')
-            R=.2*oldpool['maximum_sample_radius']
-            cap=min(1/oldpool['maximum_sample_curvature'],oldpool['minimum_sample_support'])
-            rho=(R+cap)/2
-            if rho<=R or rho>=cap:raise ValueError('no strictly feasible sampled constant radius')
+            old_polar=[pole_read(z,T,tail) for z in layouts+[one_old]]
+            joinstart,layouts,receivers=receiver_choice(space,layouts,T,scale2,cert,opt)
+            one=cylinder_join(one_old,T,scale2,cert,joinstart,tail)
+            new_polar=[pole_read(z,T,tail) for z in layouts+[one]]
+            _,seedpool,_=measured(space,zero,layouts,1.)
+            R=.2*seedpool['maximum_sample_radius']
+            cap=min(1/seedpool['maximum_sample_curvature'],seedpool['minimum_sample_support'])
+            rho=np.sqrt(R*cap) if cap>0 else R
             c=zero.copy()
             st=dict(amount=amt,rho=rho,hot_radii=ws.tolist(),actual_mixed_residuals=strength.tolist(),
-                    replayed_geometry=oldpool,iterations=[])
+                    replayed_geometry=oldpool,old_fixed_polar_footprint=old_polar,
+                    new_exact_cylinder_grid_footprint=new_polar,cylinder_join_trials=receivers,
+                    picked_join_start=joinstart,new_seed_geometry=seedpool,iterations=[])
             rep['families'][tag]=st;save()
             for it,trust in enumerate(opt['trust_sizes']):
                 rows,before,_=measured(space,c,layouts,rho)
-                direction2,report=step(space,c,layouts,rho,ws,opt,trust)
-                log=dict(step=it,trust=trust,linear=report,trials=[])
+                oldbad=max(max(row['fixed_rho_signed'].values()) for row in rows)
+                restore=oldbad>0;ceiling=before['maximum_sample_fixed_metric']+opt['restoration_metric_allowance']
+                direction2,report=step(space,c,layouts,rho,ws,opt,trust,restore,ceiling)
+                log=dict(step=it,trust=trust,linear=report,trials=[],objective=('geometry' if restore else 'fixed metric'),
+                    previous_geometry_defect=oldbad)
                 st['iterations'].append(log)
                 if direction2 is None:save();continue
                 log['direction']=base.old.record(out/f'{tag}-direction-{it}.npz',original=c,direction=direction2,
@@ -388,9 +534,10 @@ def main():
                 for frac in opt['fractions']:
                     z=c+frac*direction2;rs,ms,_=measured(space,z,layouts,rho)
                     gmax=max(max(j['fixed_rho_signed'].values()) for j in rs)
-                    passed=gmax<=0 and ms['maximum_sample_fixed_metric']<before['maximum_sample_fixed_metric']-2e-8
+                    passed=(gmax<oldbad-2e-8 and ms['maximum_sample_fixed_metric']<=ceiling) if restore else (
+                        gmax<=0 and ms['maximum_sample_fixed_metric']<before['maximum_sample_fixed_metric']-2e-8)
                     log['trials'].append(dict(fraction=frac,pooled=ms,worst_fixed_geometry=gmax,accepted_by_gate=passed))
-                    if passed:candidates.append((ms['maximum_sample_fixed_metric'],frac,z))
+                    if passed:candidates.append(((gmax if restore else ms['maximum_sample_fixed_metric']),frac,z))
                 if candidates:
                     _,log['selected_fraction'],c=min(candidates,key=lambda v:v[0])
                 else:log['selected_fraction']=0.
@@ -407,6 +554,8 @@ def main():
                 field=store_field(out/f'{tag}-new-independent-physical-field.npz',space,c,one,rho),
                 definition=base.old.record(out/f'{tag}-true-physical-definition.npz',
                    c=c,nineteenth_amount=amt,nineteenth_original=direction,eighteenth_controls=family.z,
+                   selected_join=[joinstart,tail],receiver_curvature=2.,receiver_axis=cert['strong_axis'],
+                   receiver_height=cert['cylinder_height'],reference_pole_scale_squared=scale2,meridian=T,
                    radial_knots=space.knots,frequencies=np.array(space.frequencies),rho=rho))
             save()
         rep['status']='complete';save();print('NONRIGID_LATITUDE_RETURN',json.dumps(rep),flush=True)
