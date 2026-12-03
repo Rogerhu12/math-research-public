@@ -78,3 +78,8 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 - **2026-12-03 08:25 UTC，实际全肩比较**：[47065501016两层mass](notes/R938-the-first-actual-mass-coordinate-comparison-on-the-complete-wide-shoulder.md)都越原cut68，在.3173/.31847才充分标量界不足；全部末端forcing已存，L未失正。将至cut68的连续系数/超解定向；末段用反号源消差或换输入，不重原两读。完整新帽允许选择较早同一真实纬线。
+
+
+### 同一完整J12输入的首次实际全度量
+
+[47074669875](notes/R938-the-first-actual-whole-Green-readings-of-the-finite-spectrum-round-pole-carrier.md)真圆极凸核三层恢复Ω约3.272/3.222/3.216；几何厚度通过，内在同g缺口很大，不能直接套小残差IFT。新的凸芯外球界允许t0=.9且D<3.075/宏厚仍严格；先改变完整帽，后继必须同时释放原非圆平行ring。原wide双场3072已全段采样比较通过且初值全角有向；正常管原60圈全连续已过，68内BCD全正而A仅局部包络不足。以上仍属于不同对象的独立进展。
