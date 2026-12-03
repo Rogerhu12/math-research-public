@@ -99,4 +99,21 @@ function exactCartesianTrace(step=[],radius=b,physicalShift=0){
  const gram=delta(model.g,product(X,X)).map(angularBound),spectral=larger(gram[0].add(gram[1]),gram[1].add(gram[2]));
  const curvature=hs.div(one.sub(eta).pow(2)),xy=dxy.reduce((u,p)=>u.add(pbound(p)),zero),Zmin=binary(1.2312483391024878).add(dz).add(binary(physicalShift)).sub(pbound(X[2])),Zmax=Zmin.add(pbound(X[2]).mul(q(2))),slope=pbound(diff(X[2],0)).add(pbound(diff(X[2],1))).div(one.sub(eta));return {exact_radius:radius.toString(),physical_shift:binary(physicalShift).toString(),jet,macro:{macro_gram:spectral.toString(),horizontal_error:eta.toString(),hessian:hs.toString(),curvature:curvature.toString(),horizontal_position:xy.toString(),vertical_min:Zmin.toString(),vertical_max:Zmax.toString(),horizontal_graph_slope:slope.toString()}};
 }
-if(typeof module!=="undefined")module.exports={inner,exactCartesianTrace};
+// The original 1152-stage/59-window meridian has Cartesian Hessian < 3.015.
+// For H=S5(log(r/r_f)/6), |r H'|<=5/16 and r^2||Hess H||<473/1000.
+function deepGeometry(step=[],physicalShift=0){
+ const [dl,d2,d3,d4,d5,dz]=Array.from({length:6},(_,i)=>binary(step[i]||0));
+ const model=build(d4,d5,lambda.add(dl),p2.add(d2),p3.add(d3)),x=singleton(1,0,one),y=singleton(0,1,one),ss=plus(mult(x,x),mult(y,y));
+ const rot=plus(scale(ss,K.div(q(-2))),scale(mult(ss,ss),K.div(q(6).mul(R.pow(2)))),scale(mult(mult(ss,ss),ss),K.div(q(-30).mul(R.pow(4)))));
+ const P=delta(model.X,[x,y,rot]),bounds=P.map(p=>{let pos=zero,first=zero,second=zero;for(const [key,c]of p){const [i,j]=two(key),n=i+j;if(n<2&&c.n)throw Error("Unexpected deep perturbation");if(!c.n)continue;const a=c.abs();pos=pos.add(a.mul(r0.pow(n)));first=first.add(a.mul(q(n).add(q(5,16))).mul(r0.pow(n-1)));second=second.add(a.mul(q(n*(n-1)).add(q(5*n,8)).add(q(473,1000))).mul(r0.pow(n-2)));}return {pos,first,second};});
+ const rho=r0.add(bounds[0].pos).add(bounds[1].pos),eta=bounds[0].first.add(bounds[1].first),sig=one.sub(eta);
+ if(sig.cmp(q(9999999999n,10000000000n))<=0)throw Error("Deep horizontal Jacobian");
+ const rotationalHessian=q(603,200),hessian=bounds.reduce((z,b)=>z.add(b.second),rotationalHessian),curvature=hessian.div(sig.pow(2));
+ const slope=rotationalHessian.mul(r0).add(bounds[2].first).div(sig),nz=one.sub(slope.pow(2));
+ const rotSize=[...rot].reduce((z,[key,c])=>z.add(c.abs().mul(r0.pow(two(key)[0]+two(key)[1]))),zero),vertical=rotSize.add(rotationalHessian.mul(r0.pow(2)).div(q(2))).add(bounds[2].pos);
+ const origin=binary(1.2312483391024878).add(dz).add(binary(physicalShift)),zlo=origin.sub(vertical),zhi=origin.add(vertical);
+ if(zlo.cmp(one)<=0||nz.cmp(q(999,1000))<=0)throw Error("Deep physical graph");
+ const support=zlo.mul(nz).sub(rho.mul(slope)),radius=zhi.add(rho.pow(2).div(zlo.mul(q(2))));
+ return Object.fromEntries(Object.entries({rotationalHessian,hessian,curvature,horizontal_error:eta,vertical_slope:slope,normal_vertical:nz,support,radius,vertical_min:zlo,vertical_max:zhi}).map(([k,v])=>[k,v.toString()]));
+}
+if(typeof module!=="undefined")module.exports={inner,exactCartesianTrace,deepGeometry};
