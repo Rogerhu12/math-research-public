@@ -1,0 +1,21 @@
+{
+  "schema": "q151-signed-48-ring-branch-anchor-v1",
+  "seed": {
+    "kind": "accepted_source_K17",
+    "case": "zero90",
+    "npz_sha256": "785ab93f07d304272248baa1738e62370af9d7db1917265cff2c48529d8f7f75",
+    "x_sha256": "1a290928d6451331132c3121158081f59a9df527784c87361b38f31baa9fa62f"
+  },
+  "material_control": {
+    "size": "H150",
+    "h_mm": 0.6,
+    "scale": 1,
+    "nr": 48,
+    "nt": 128,
+    "M": 5,
+    "alpha_deg": 90,
+    "target_C_mm": 0,
+    "S_mm": 0
+  },
+  "required_regime": "fixed_amplitude"
+}
