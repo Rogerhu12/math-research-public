@@ -277,3 +277,10 @@
 ## 六张整盘与二十四个真正世界坐标桥
 
 [第九次完整实返](notes/six-whole-polar-donors-and-twenty-four-world-position-bridges-at-both-true-rims.md)复用三张旧盘、生成三张新浅盘，12个固定长度组各测3072离散姿态，全部未过该组必要门；不能外推所有尺度、长度、连续姿态或其他参数化。24个单一实际位置的桥都未过：最小曲率峰23.7111，方向共同度量必要下读最小.878254，所测法弦上限不支持所需厚度。下一直接从完整盘改尺度/摆位/全片球图及真实桥表示，已有全场与旧计算全部保留。
+
+
+## 共同度量的消元与真正大步改善
+
+[十四个全场新步](notes/R938-fourteen-previously-unmeasured-physical-steps-on-two-returned-sphere-directions.md)中12个三项改善，选原末轮j8×.37，8b40→73947af3；没有重解LP/旧PDE。共同误差.04430258849、phase.09200795698、.306κ−1=.08514564926，连续D<3.050381156，尚不合验收。旧共同钟选择引起主要锥高估。[四射线消元](results/R938-projecting-the-common-latitude-metric-into-four-physical-Rayleigh-rays.md)给任一同材料径全部角/全部网共同对角H的严格一维凸最小化、四真实Rayleigh射线的有效几何cut与显式二分误差，使用固定目标ε，连续共同g另需正则性。
+
+[真极盘全形Fourier定理](results/R938-the-whole-registered-expanding-polar-disk-from-scalar-radial-Fourier-equations-and-one-boundary-frame.md)和[球环双端真jet桥](results/an-embedded-world-bridge-with-two-prescribed-rim-jets-in-a-spherical-annulus.md)均已根/双线独审。前者不冒充未计算低模，后者要求端点方位导处处正、整个肩/盘投影域另核，单桥嵌入不给reach。
