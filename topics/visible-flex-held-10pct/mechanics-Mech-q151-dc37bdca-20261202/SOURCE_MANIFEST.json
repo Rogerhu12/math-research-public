@@ -755,6 +755,88 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "batch42_actual_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch42.json",
+      "request_sha256": "10d06a46aefaa9a603eb720e9bc4fd0e4dd8fd3c40c7720c3f75a09439c0706f",
+      "jobs": [
+        "contact-F15-outgoing80-K24-M8-to-M12",
+        "H010-phase5-F1p875-K41-to-K49-registered-transfer-probes",
+        "H060-L2-actual-stalled-phase45-active-section",
+        "fold-source-a45-actual-48ring-K33-to-K49-G3-G5",
+        "fold-source-a30-actual-48ring-K33-to-K49-G3-G5",
+        "H060-L2-true-A-forward-phase-5-10-15"
+      ],
+      "new_job_results_not_yet_claimed": true,
+      "reviewed_new_code_checkpoints": [
+        "34a5d395f37a901a83c13ebab4769a13dc23ad31",
+        "9264650f0ae74de8a9efc41bbeff9e294eef067e",
+        "7c7e98d5838971559e3076acd9678c3a012173e9"
+      ]
+    },
+    "hand_actual_30_M12_and_return_K24": {
+      "outgoing_M12_run": 47114020726,
+      "artifact": 15734561978,
+      "zip_sha256": "bd1d62cf2f646b47d13f46a636c7ad76f148fa4d09e46908d340c32439796f6e",
+      "source_passed": true,
+      "all_space_quantities_passed": false,
+      "return_K24_run": 47106720222,
+      "return_K24_artifact": 15733106856,
+      "actual_field_comparison_pending": true
+    },
+    "H060_two_actual_low_L3_returned": {
+      "run": 47122671430,
+      "artifact": 15730129569,
+      "zip_sha256": "8070e4f0349dbbfc9d46956aed3ab6f2992f5fd81ac40feb77df3d7cd35113da",
+      "source_and_meridian_and_face_read_axes_passed": true,
+      "well_x_sha256": "2468daf77dcc51fd27b33eb12dc9b4aa78ebd94697892cab3b0f24b9140131df",
+      "zero_x_sha256": "dbff12348a432c9b6d558946bcba463c6b0734c5fa82230861802b09ea293eae",
+      "well_U_J": 0.03406582337917876,
+      "zero_U_J": 0.04379475889636094,
+      "angular_displacement_and_deformed_spectrum_pending": true
+    },
+    "other_thickness_actual_L2_source_anchors": {
+      "H_h_mm": [
+        0.1,
+        0.2,
+        0.4,
+        0.8
+      ],
+      "D_h_mm": 0.6,
+      "new_anchors": 10,
+      "all_source_and_quantity_axes_passed": true,
+      "space_and_spectrum_pending": true,
+      "endpoint_gap_is_escape_barrier": false
+    },
+    "fold30_45_K33_actual_received": {
+      "same_material_ring_count": 48,
+      "h_mm": {
+        "a30": 0.02789152319332404,
+        "a45": 0.020618499112917195
+      },
+      "relative_h_K25_K33": {
+        "a30": 0.204118663,
+        "a45": 0.188390433
+      },
+      "h_axis_passed": false
+    },
+    "h080_free_native_loops_actual_received": {
+      "cases": [
+        "fixed_free",
+        "compliant_free"
+      ],
+      "loaded_each": 145,
+      "releases_each": 8,
+      "all_native_full_loops_total": 14,
+      "source_and_spatial_qualification_complete": false
+    },
+    "rules_1435_executor_1455": {
+      "public_readme_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_readme_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "unchanged": true,
+      "API_check_is_not_git_pull": true,
+      "executor": "No usable execution environment",
+      "next_retry_UTC": "2026-12-03 15:25 UTC"
+    },
     "batch40_started_and_phase_interface_failure": {
       "source": "96eb4fb604cf5883e3fcc224fead61cd41172ef0",
       "producer": "aa3a8472cd7ed0a8da9dd622c07c809a09a427b9",
