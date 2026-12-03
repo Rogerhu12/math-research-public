@@ -3,8 +3,10 @@
 The retained position is the actual fine single-moment definition. Its entire
 native prefix and final complete material rim are read from its official
 artifact; neither the old evolution nor either old fit is called. The exterior
-starts with the restored 188-variable position and an exact radial Hermite
-lift of the three physical position traces. Only new clamped spatial fields
+starts with a fixed angular evaluation of the restored 188-variable shape
+and a radial Hermite lift of the Fourier interpolants of the three physical
+position traces. The continuum construction uses the true three traces;
+we measure the finite seam discrepancies separately. Only new clamped spatial fields
 and regular polar height/curvature fields are fitted.
 """
 import argparse
@@ -26,6 +28,7 @@ HEIGHT = (0,2,4,6,8)
 WIDTH = (.53,.32,.18)
 DPLAN = 3.
 NCLOCK = 48
+NREF = 3840
 DOT = old.dot
 NORM = old.norm
 
@@ -71,6 +74,7 @@ def retrieve(cfg, args):
         raise ValueError("Full last rim disagrees with the saved common material")
     ids=dict(definition=rec["definition"],whole_prefix=shared,complete_terminal=terminal,old_whole=case["last_map"],
              restored=fs["frozen"],end=end,old_flat_B=seed.B)
+    ids["frozen_exterior_angular_order"]=NREF
     return seed,c,pre,rim,ids
 
 def sample(values,u,order=0):
@@ -81,9 +85,18 @@ def sample(values,u,order=0):
     return np.real((np.exp(1j*u[:,None]*k)*(1j*k[None,:])**order)@f)
 
 def frozen(seed,c,t,n,ids):
-    view=old.View(seed,t,n);d=view.values(c);p=d["p"];P=p[0,:,None,None];V=p[1,:,None,None]
-    j=np.stack((d["X"],d["T"],P*d["e"],d["TT"],V*d["e"]+P*d["et"],P*d["eu"]))
-    return j[:,:,ids],p.copy()
+    if NREF%n:raise ValueError("Observation grid must divide the frozen angular representation")
+    use=ids*(NREF//n);parts=[];profiles=[]
+    # Define the old exterior once by the real trigonometric interpolants of
+    # its Cartesian X at these 3840 labels, at EVERY continuous radial t.
+    # The analytic radial derivatives commute with that fixed interpolation.
+    # Chunking only bounds memory and does not choose a new spatial grid.
+    for chunk in np.array_split(t,max(1,(len(t)+15)//16)):
+        view=old.View(seed,chunk,NREF);d=view.values(c)
+        X,T,TT=d["X"],d["T"],d["TT"]
+        fields=(X,T,old.periodic(X,1),TT,old.periodic(T,1),old.periodic(X,2))
+        parts.append(np.stack([a[:,use] for a in fields]));profiles.append(d["p"].copy())
+    return np.concatenate(parts,axis=1),np.concatenate(profiles,axis=1)
 
 def addjets(x,y):
     return [a+b for a,b in zip(x,y,strict=True)]
@@ -94,7 +107,7 @@ def rim_lift(seed,c,rim,end,t,n,idx):
     s=t-end
     # Preserve the full primitive space when independently differentiating the
     # old terminal traces; angular thinning happens only after differentiation.
-    original,p=frozen(seed,c,np.array([end]),n,np.arange(n))
+    original,p=frozen(seed,c,np.array([end]),NREF,np.arange(NREF))
     src=original[:,0]
     # Each physical angular frequency keeps its exact boundary two-jet;
     # its escape distance is shorter at high frequency. Thus a true high
@@ -107,20 +120,18 @@ def rim_lift(seed,c,rim,end,t,n,idx):
         for k,ii in enumerate((0,1,3)):
             widths=np.minimum(WIDTH[k],(3.0+2*k)/(1.+kval))
             for b in range(3):
-                if k==0:
-                    f=np.fft.rfft(fields[(0,2,5)[b]],axis=0)
-                elif k==1 and b<=1:
-                    f=np.fft.rfft(fields[(1,4)[b]],axis=0)
-                else:
-                    f=np.fft.rfft(fields[ii],axis=0)*(1j*kval[:,None])**b
-                    if b%2:f[-1]=0.
+                # The only three boundary data are actual Cartesian positions
+                # and their two radial derivatives. All angular derivatives
+                # come from these very same three finite Fourier functions.
+                f=np.fft.rfft(fields[ii],axis=0)*(1j*kval[:,None])**b
+                if b%2:f[-1]=0.
                 for row,(a,bb) in enumerate(((0,0),(1,0),(0,1),(2,0),(1,1),(0,2))):
                     if bb!=b:continue
                     w=old.lift(s[:,None],widths[None,:],k,a)
                     vals=np.fft.irfft(w[:,:,None]*f[None,:,:],n=native,axis=1)
                     answer[row]+=vals[:,::native//len(idx)]
         return answer
-    ans=lift_fields(rim,rim.shape[1])-lift_fields(src,n)
+    ans=lift_fields(rim,rim.shape[1])-lift_fields(src,NREF)
     # A positive common baseline radius and unit radial clock join the original
     # meridian to the old exterior at the level of its first two radius derivatives.
     target=seed.old.at(end)
@@ -337,16 +348,17 @@ def run(args,cfg,out,doc,save):
         save()
     doc["frozen"]=phase.atomic_npz(out/"frozen-new-whole.npz",new=x,base188=c,waist=np.array([.31,.21,.15,.01]),
                          prefix_end=end,clock_order=NCLOCK,mode_odd=AZ,mode_even=HEIGHT,knots=RADIAL,
-                         lift_widths=WIDTH,diameter_design=DPLAN,prefix_definition=identity["definition"]["sha256"])
+                         angular_reference_grid=NREF,lift_widths=WIDTH,diameter_design=DPLAN,prefix_definition=identity["definition"]["sha256"])
     save()
     for ind,(nr,ng,nu) in enumerate(cfg["held"]):
         t=grid(end,seed.total,nr);v=Exterior(seed,c,rim,end,t,ng,nu);d=v.physical(x)
         readings=peaks(v,pre,x,True)
         u=v.u;seam=[float(NORM(d["j"][k,0]-sample(rim[k],u)).max()) for k in range(6)]
         fname=store_map(out,f"held-exterior-{ind}.npz",t,u,d["j"],v.p[0],d["clock"],d["radius_squared"],d["pole"])
-        item=dict(layout=[nr,ng,nu],whole=readings,free_data=fname,seam_six=seam)
+        item=dict(layout=[nr,ng,nu],whole=readings,free_data=fname,seam_six=seam,
+                  seam_comparison="fixed finite Fourier continuation versus independently stored true physical jets; agreement at unsampled points remains uncertified")
         doc["held"].append(item);save()
-        # Finite map equality at the cut is checked against the highest
+        # Finite map mismatch at the cut is checked against the highest
         # material record, including both pure and the mixed second jets.
         item["phase"]=phase.phase_record(out/fname["name"],out,ind)
         item["whole_true_phase"]=max(item["phase"]["quarter_phase_max"],doc["prefix_phase"]["quarter_phase_max"])
@@ -354,6 +366,7 @@ def run(args,cfg,out,doc,save):
         item["independent"]=independent(seed,c,rim,end,x,probe,ng,nu)
         save()
     doc.update(status="completed the fixed-prefix Cartesian whole-map experiment",
+               full_continuous_C2_seam_of_finite_interpolant_proved=False,
                continuous_whole_metric_proved=False,whole_reach_proved=False,shape_marks_applied=False)
     save()
 
