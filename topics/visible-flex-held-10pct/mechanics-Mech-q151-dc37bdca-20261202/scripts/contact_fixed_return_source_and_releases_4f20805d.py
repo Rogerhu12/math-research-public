@@ -174,6 +174,23 @@ def run(a):
                                   held_spectrum=row['spectrum_head'],held_spectrum_refinement=row['same_field_switch_refinement'])
                         if item['complete']:
                             ob=state['observed'];last=state['attempts'][state['chosen']]
+                            state_dir=path.parent
+                            for field in ('state','lowest_mode'):
+                                filename=last[field]
+                                check(Path(filename).name==filename and filename.endswith('.npz') and
+                                      digest(state_dir/filename)==filename[:-4],
+                                      'Missing or different completed release field or mode')
+                            with np.load(state_dir/last['state'],allow_pickle=False) as f:
+                                released,extra=f['x'],f['extra']
+                                check(released.shape==(627,) and extra.shape==((6,) if kind=='polar' else (0,))
+                                      and raw(released)==last['x_sha256']==ob['x_sha256'] and
+                                      raw(extra)==last['extra_sha256']==ob['extra_sha256'],
+                                      'The released field differs from its accepted measured endpoint')
+                            with np.load(state_dir/last['lowest_mode'],allow_pickle=False) as f:
+                                mode=f['mode']
+                                check(mode.shape==(last['spectrum']['dimension'],) and
+                                      mode.size==(627 if kind=='polar' else 621) and np.isfinite(mode).all()
+                                      and abs(np.linalg.norm(mode)-1.)<1.e-8,'Wrong completed release mode')
                             item.update(observed={k:ob[k] for k in ('projected_inf','projected_l2','constraint_residual','proper_pose',
                                 'amplitude_ratio','C_over_C0','shell_J','membrane_J','bending_J','total_potential_J',
                                 'finger_N','finger_travel_mm','pose_rotation_rad','pose_translation_mm','x_sha256','extra_sha256')},
