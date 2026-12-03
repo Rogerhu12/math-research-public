@@ -1,0 +1,229 @@
+{
+  "schema": "q151-real-H060-K17-to-L2-source-segments-v1",
+  "original_native": [
+    "46931697963",
+    "free-all-H150-h060-K17",
+    15645460880,
+    "a1704038d86d6c12ca43a6015be14c9a4c9067b213649c2ee747db97ab418aac"
+  ],
+  "native_manifest_sha256": "f6656ca447b3327325febc66682a3d5b6370a81390f596b9a985d7122bbc6963",
+  "native_path_summary": "results/free_shell_H150_h060_K17_summary_4f20805d.json",
+  "native_path_summary_sha256": "a29ba291211f7ee585c82d191d342ae5ca3ab1d7f58ee767a98c7ad13ee07f9f",
+  "source90_receipt": "results/free_shell_H060_K17_a90_source_profile_receipt_4f20805d.json",
+  "source90_receipt_sha256": "94aafb83bfd4033cb0fae3eeb73cc865f65c2c30bb2f4b72dd4225dce040cf3c",
+  "L2_plan": "parameters/amplitude_H060_three_real_L1_to_L2_4f20805d.json",
+  "L2_plan_sha256": "93a4527999db781891b449ee91e1854ce96c0c83c50ee32e4a2246ea8896554f",
+  "L2_reception": "results/free_shell_H060_three_L1_to_L2_received_4f20805d.json",
+  "L2_reception_sha256": "cb7048887a95be9ec39eb6315f74ef3e8869ac2e17c62dfd07d35b8765de842f",
+  "L2_producer": "47084885064/1/source-H060-three-real-L1-parents-to-local-meridian-L2/15707879642/d5254ec1c1426c648c4f78e1a227c6543ca9f40b51b403006972cae8679aba62",
+  "additional_signed_parents": [
+    {
+      "name": "actual_fixed_a0_down_i1",
+      "producer": "47106720222/1/H060-L2-high-amplitude-source-bank-restored/15720939329/db6f728ad63d8ef7cf293c7fa58f2aa8fa9208606c0f50aab86e8356d8a3f611",
+      "receipt_sha256": "74ac3a95b2d55a4e8e5bc4c881218b319380b12cbca99df93085c65282eff901",
+      "node_document": "points/fixed_a0_down_i1/source_result.json",
+      "document_sha256": "816597513f9f1745a9c63e1e6d46260ea8695dc8a636afb51020660f9e47ca3e",
+      "field_member": "points/fixed_a0_down_i1/states/c1177ad3100e0f76ab59431674d74f98abf94bf65240022bdb19358096325c7f.npz",
+      "npz_sha256": "fb7eb7890cf01d7375d47aaee7f90a57dc2e1265e27244cf48f731a105fd8358",
+      "x_sha256": "c1177ad3100e0f76ab59431674d74f98abf94bf65240022bdb19358096325c7f"
+    },
+    {
+      "name": "actual_fixed_a30_down_i1",
+      "producer": "47106720222/1/H060-L2-high-amplitude-source-bank-restored/15720939329/db6f728ad63d8ef7cf293c7fa58f2aa8fa9208606c0f50aab86e8356d8a3f611",
+      "receipt_sha256": "74ac3a95b2d55a4e8e5bc4c881218b319380b12cbca99df93085c65282eff901",
+      "node_document": "points/fixed_a30_down_i1/source_result.json",
+      "document_sha256": "565d2b48eb621d101fe13d0187a1fc8794755b786705c991c1ce9c94879eb985",
+      "field_member": "points/fixed_a30_down_i1/states/8711c28af21f5097459e9d27723f615ed4a8264bc907d9a547c44a9babaff636.npz",
+      "npz_sha256": "26c8063829fab5a7eaebabb7ffa211f2438eb14cee6c0f5f66a975d5b59e7d11",
+      "x_sha256": "8711c28af21f5097459e9d27723f615ed4a8264bc907d9a547c44a9babaff636"
+    },
+    {
+      "name": "actual_fixed_a60_down_i1",
+      "producer": "47106720222/1/H060-L2-high-amplitude-source-bank-restored/15720939329/db6f728ad63d8ef7cf293c7fa58f2aa8fa9208606c0f50aab86e8356d8a3f611",
+      "receipt_sha256": "74ac3a95b2d55a4e8e5bc4c881218b319380b12cbca99df93085c65282eff901",
+      "node_document": "points/fixed_a60_down_i1/source_result.json",
+      "document_sha256": "1f72594c98dc7454c6da7bda2cd60b3dacbbf1f0e10ecf4b79591ba69a8718e1",
+      "field_member": "points/fixed_a60_down_i1/states/b6ea2396188f39222bb49665ea01222e8ff29df7d3f9bf8cda010e64500ac3af.npz",
+      "npz_sha256": "47b6555b16636685328dc0ff5e68f113d951b6c3be636e8f04cd5bf98fde4dc2",
+      "x_sha256": "b6ea2396188f39222bb49665ea01222e8ff29df7d3f9bf8cda010e64500ac3af"
+    }
+  ],
+  "regional_or_whole_space_convergence_assumed": false,
+  "scope": "H060 original 48-ring K17 lineage, actual common-source L2 states. Continue each genuine i=1 field toward smaller C without re-solving the earlier endpoints. The run stops before the separately assigned original interior point(s); joining independently initialized segments and the opposite direction requires their own observed shape and force comparisons.",
+  "routes": [
+    {
+      "name": "fixed-a0-2-to-11",
+      "kind": "amplitude",
+      "initial": "actual_fixed_a0_down_i1",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a0_down_i2",
+          "degree": 0,
+          "index": 2
+        },
+        {
+          "label": "fixed_a0_down_i3",
+          "degree": 0,
+          "index": 3
+        },
+        {
+          "label": "fixed_a0_down_i4",
+          "degree": 0,
+          "index": 4
+        },
+        {
+          "label": "fixed_a0_down_i5",
+          "degree": 0,
+          "index": 5
+        },
+        {
+          "label": "fixed_a0_down_i6",
+          "degree": 0,
+          "index": 6
+        },
+        {
+          "label": "fixed_a0_down_i7",
+          "degree": 0,
+          "index": 7
+        },
+        {
+          "label": "fixed_a0_down_i8",
+          "degree": 0,
+          "index": 8
+        },
+        {
+          "label": "fixed_a0_down_i9",
+          "degree": 0,
+          "index": 9
+        },
+        {
+          "label": "fixed_a0_down_i10",
+          "degree": 0,
+          "index": 10
+        },
+        {
+          "label": "fixed_a0_down_i11",
+          "degree": 0,
+          "index": 11
+        }
+      ]
+    },
+    {
+      "name": "fixed-a30-2-to-11",
+      "kind": "amplitude",
+      "initial": "actual_fixed_a30_down_i1",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a30_down_i2",
+          "degree": 30,
+          "index": 2
+        },
+        {
+          "label": "fixed_a30_down_i3",
+          "degree": 30,
+          "index": 3
+        },
+        {
+          "label": "fixed_a30_down_i4",
+          "degree": 30,
+          "index": 4
+        },
+        {
+          "label": "fixed_a30_down_i5",
+          "degree": 30,
+          "index": 5
+        },
+        {
+          "label": "fixed_a30_down_i6",
+          "degree": 30,
+          "index": 6
+        },
+        {
+          "label": "fixed_a30_down_i7",
+          "degree": 30,
+          "index": 7
+        },
+        {
+          "label": "fixed_a30_down_i8",
+          "degree": 30,
+          "index": 8
+        },
+        {
+          "label": "fixed_a30_down_i9",
+          "degree": 30,
+          "index": 9
+        },
+        {
+          "label": "fixed_a30_down_i10",
+          "degree": 30,
+          "index": 10
+        },
+        {
+          "label": "fixed_a30_down_i11",
+          "degree": 30,
+          "index": 11
+        }
+      ]
+    },
+    {
+      "name": "fixed-a60-2-to-11",
+      "kind": "amplitude",
+      "initial": "actual_fixed_a60_down_i1",
+      "original_history": "from-full",
+      "points": [
+        {
+          "label": "fixed_a60_down_i2",
+          "degree": 60,
+          "index": 2
+        },
+        {
+          "label": "fixed_a60_down_i3",
+          "degree": 60,
+          "index": 3
+        },
+        {
+          "label": "fixed_a60_down_i4",
+          "degree": 60,
+          "index": 4
+        },
+        {
+          "label": "fixed_a60_down_i5",
+          "degree": 60,
+          "index": 5
+        },
+        {
+          "label": "fixed_a60_down_i6",
+          "degree": 60,
+          "index": 6
+        },
+        {
+          "label": "fixed_a60_down_i7",
+          "degree": 60,
+          "index": 7
+        },
+        {
+          "label": "fixed_a60_down_i8",
+          "degree": 60,
+          "index": 8
+        },
+        {
+          "label": "fixed_a60_down_i9",
+          "degree": 60,
+          "index": 9
+        },
+        {
+          "label": "fixed_a60_down_i10",
+          "degree": 60,
+          "index": 10
+        },
+        {
+          "label": "fixed_a60_down_i11",
+          "degree": 60,
+          "index": 11
+        }
+      ]
+    }
+  ]
+}
