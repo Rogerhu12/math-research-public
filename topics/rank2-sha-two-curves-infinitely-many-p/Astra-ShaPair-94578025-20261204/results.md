@@ -47,3 +47,5 @@
 - **R18（已证明，中间结果）**：[单曲线原惰素块的第一Bockstein](results/R18-first-bockstein-of-each-original-inert-block.md)。真实双carry给两个节点分支的2×2符号；异常degree至多1+√(8p)，故第二Smith层维数≤3+2√(8p)，至少2p−O(√p)正指数恰1。两端clogp带必可逆，原mixed/matching条目额外除性对首层无贡献。附原两权四middle值的严格有理区间脚本。
 
 - **R19（已证明，中间结果）**：[同一纯Gaussian方程的原ordinary整导数](results/R19-integral-ordinary-derivatives-of-the-same-fixed-gaussian-equation.md)。全部R15有限商字符j阶零恰等价于真j次逆的导数具有整有界Amice测度；实际两相位Hecke递推和零球兼容拼接保整到所有壳。R9同一固定微分向量因此全阶整，但p>n最优费用原样保留；三次tame和principal共同Wieferich缺口明确隔离，高contact几何换代表不改善此尾。
+
+- **R17（已证明，中间结果）**：[两真映射的原带权Kronecker子式](results/R17-actual-two-map-weighted-kronecker-minors-in-an-algebraic-coordinate.md)。显式a5⁴=5传回原E1规范；用固定全局λ_k作实际row替换，除以(m−1)!精确得到代数微分系数c_(m−1)乘原非零Δ_N。全support乘积保原O(N²)预算；两usual坏只给真实secondary系数的加权小式，未声称每个因子有额外估值。

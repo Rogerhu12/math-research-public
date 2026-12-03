@@ -54,3 +54,5 @@ R16允许在同一原二次角差分商类中取任意高contact的真实椭圆�
 R18将单曲线原p²块的第二Smith层维数压到O(√p)，并定位非例外edge bands；这仍是无条件几何信息。R11/matching的bad额外除性在首Bockstein中被原image/kernel滤过消去，须给真正higher-Smith或同一增长minor的系统增益，不能把该O(√p)直接比较Selmer余秩。
 
 R19真正关闭ordinary **给定全部字符tests**下同一微分向量的整性问题；在H=Zp×且usual bad时无需仅靠半径估计，该p所有原微分系数已整。还需对残余非满群/深principal群的真实费用及惰素给全局o(n)，因为p>n的最优费用仍是max_{m≤n}(2e_p(m)−v(j_m))_+。R16换成高contact真代表不改变这个微分差分类的尾。
+
+R17已把两原映射的相对代数微分完整support接到同一个原非零Δ，并用固定p无关权组保持全素预算。未闭合的算术步骤是：从所有实际T_p小式证明这些同一全局非零数的充分额外估值；T_p的局部moment系数不是全局代数权，不可直接对小式使用乘积公式。

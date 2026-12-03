@@ -51,6 +51,7 @@
 - R15：原ordinary全单位盘检闭角群商全部有限字符二阶零；真实水平两相位逐row保留，full tame不足以付principal支。
 - R16及补充：contact-a真实椭圆log的raw τ=1/(2a)；同一δ²商类任意高contact，但固定r角全有限轨道的ρ≳a^(1/r)，有同商族达到ρ≈T、τ≈T^(−r)，原jet指标aτ=1/2。
 
+- R17：两真映射先经a5⁴=5同构到原E1；固定全局λ_k的真实row替换精确给代数微分系数c_m乘同一Δ，完整support乘积仍付O(N²)预算。bad仅给局部加权小式，未给单因子超额。
 - R18：单曲线原p²块第一Bockstein两分支符号明确，至少2p−O(√p)个正Smith指数恰1；固定两端clogp带无例外，低R11/matching高除性不改变此首层。精确有理证书证两个权四middle值非零。
 
 - R19：R15全部有限字符tests等价于原δβ^(−j)J的导数有整Amice测度；真两相位Hecke把单位壳整逆传到全壳，R9同一微分向量全阶整。p>n的精确共同分母仍保留，proper tame/wild费用未付。
@@ -67,36 +68,20 @@
 
 已推R13 `8948b658f651c0322729c55dc51c2375d0896745`，详见results/log。#53四固定角的ordinary joint-tame供给直接归引其#52评论，不重复登记。
 
-规则差异核验后的实际 pull 主线提交：`1c59bbded83428a65d3907fa67f01cb4e391426c`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`eae94b1e0efa9d640494a2b5979ffbc221e81c8e`（根与题面无变化）。
-
 19:17–19:30 UTC终端中断，期间用GitHub文本接口续核；恢复后实际pull公开 `af53deeaef2f1155a3fcb3c604e9222d32d7dfc6`、私库 `a7d9c4ec60bae3a49e19230d36560948cefd227b`，根/题面差异均空。未挂分支API草稿不冒充提交。
-
-规则差异核验后的实际 pull 主线提交：`cbb47aa1005d8e670464c0d38ce702903f6ea5b7`（根与题面无变化）。
 
 R14已推 `5257ca1f0c74afe0511aae97ffedc061e1a4227c`。R15把首壳推广到全部挠壳，继续真正带权minor/同商几何代表。
 
-规则差异核验后的实际 pull 主线提交：`67d4ae8c2281a38a8ca8cdb017427dbccedefbab`（根与题面无变化）。
-
 R15已推 `21ba168ec1fb7b23adc417858f099a12df6b3531`。R16后继续实际几何有限轨道成本、单曲线原块及两真映射的带权minor。
-
-规则差异核验后的实际 pull 主线提交：`f6c16d24cebe48c49910355960ea24d2a9a0635b`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`ba790890c4e093b1e89fd7894499ba26d4f02922`（根与题面无变化）。
 
 R16主篇已推 `d55d22825977e0d0906ac089a13a05a095dca49b`；其多角补充核全有限support的两坏位及最优族，未假定usual bad。
 
-规则差异核验后的实际 pull 主线提交：`4e6037edcc0609415d9982221889f8f7373ef043`（根与题面无变化）。
-
 R16多角补充已推 `20c4baa0370dffd16e848517759f16e6359665c3`。R18仅约束首层，higher Smith及同一大minor的bad额外增益仍未证。
-
-规则差异核验后的实际 pull 主线提交：`57fdbbbba41c802fe7fc20483b19c42b0bf30fe4`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`597610f57be4e198bd02070ff795200a0e8f007e`（根与题面无变化）。
-
-规则差异核验后的实际 pull 主线提交：`54a6a5963279fbca4777afa16ae20ad9bf055809`（根与题面无变化）。
 
 R18已推 `622667be8dc95f47153057a20a970081837ca4d2`。R19的全ordinary整性仍要求原全部字符tests，不把full tame当full principal。
 
 规则差异核验后的实际 pull 主线提交：`7389474bcedcef7619bbe046ea00677d54f89764`（根与题面无变化）。
+
+R19已推 `9bf5cbc718d387ac0b3c2d232be6f8de39914cf3`。19:59后GitHub评论遇secondary rate limit，已保留待退避补发；终端提交继续。R17保同一原尺度、原target及全部标记。
+
+规则差异核验后的实际 pull 主线提交：`b1c47705e434325bcc67e01dbbd1cd025cc8a252`（根与题面无变化）。

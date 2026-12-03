@@ -47,3 +47,5 @@
 - 2026-12-04（台北）：R16补充推20c4baa。R18根审R70完整transpose相位、真实两carry、分支输入的低阶滤过及det指数多项式双零计数；精确有理脚本实际通过两middle区间，给r+s≠0；Dickson有理根论排固定edge bands。未从首层上界推higher长度或usual有限性。
 
 - 2026-12-04（台北）：R18推622667b。R19根核原乘法Iwasawa distinguished整除、每有限χ双零、带真实deck因子的微分Hecke shell递推、零球总质量0的整测度拼接及formal唯一性。其同一global微分向量整性强于解析；保留moving p>n与proper分支费用，未声称无穷usual有限性。
+
+- 2026-12-04（台北）：R19推9bf5cbc，issue评论secondary rate limit退避待补。R17根审137的完整紧torus与SL2平均、共同四次商étale局部图；补显式A→E1尺度使raw三角对角1。固定λ加权row公式与原T的全积分分母核清，代数微分全support仍付二次预算；局部小式不充作单因子除性。
