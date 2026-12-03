@@ -1,0 +1,10 @@
+{
+  "source_plan_sha256": "59f9f92149cc5824a501fa2711ea62cbbede9ba53412746fc55c3981351dbabf",
+  "signed_observations": 17,
+  "new_equilibria": 0,
+  "new_field_integrations": 0,
+  "png_sha256": "0b26660889ab5dc3e3aa268d2990fa8d1b589d6deab0ca6b52f9be3740158896",
+  "csv_sha256": "9f36ebc7763f23323f2bc0dd4510dde242369c88f1841cb7d44d5e1fcef52367",
+  "plot_script_sha256": "df6193f367abf3244c4932ad02c9247936e5a1f3618238d632927bec1af1f4b7",
+  "scope": "Already returned original native local folds and source-aligned G3/G5 local centers on the 48- and 64-row native material-control grids. Connections are drawn only at the same angle, rule and material ring. The 2% finer-denominator spatial check for h remains open at every angle."
+}

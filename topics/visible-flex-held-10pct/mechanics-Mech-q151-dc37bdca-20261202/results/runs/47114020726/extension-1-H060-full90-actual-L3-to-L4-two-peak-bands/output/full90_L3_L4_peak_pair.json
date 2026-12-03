@@ -1,0 +1,180 @@
+{
+  "target_x_sha256": "44b602787a1e05b7f4710c0562e8517e0c6aab5cd55897cfb3b6c3f5455707fd",
+  "retained_embedded_x_sha256": "945246343371b1b62773a097f5776b85172a28ea57e1fa16ad4ae316d3c2731b",
+  "target_angular_points": 256,
+  "target_angular_adjacent": {
+    "mid": {
+      "coarse": 0.0018561412364543036,
+      "fine": 0.0018561412364543036,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "exterior": {
+      "coarse": 0.009466347201406197,
+      "fine": 0.009466347201406197,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "interior": {
+      "coarse": 0.00955377447175529,
+      "fine": 0.00955377447175529,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "surface": {
+      "coarse": 0.00955377447175529,
+      "fine": 0.00955377447175529,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    }
+  },
+  "retained_accepted_global_angular_points": 256,
+  "retained_local_angular_points": 256,
+  "retained_new_local_rows_angular_adjacent": {
+    "mid": {
+      "coarse": 0.0018564517408350637,
+      "fine": 0.0018564517408350637,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "exterior": {
+      "coarse": 0.009445305034003672,
+      "fine": 0.009445305034003672,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "interior": {
+      "coarse": 0.00954956621047166,
+      "fine": 0.00954956621047166,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    },
+    "surface": {
+      "coarse": 0.00954956621047166,
+      "fine": 0.00954956621047166,
+      "absolute_difference": 0.0,
+      "relative_to_fine": 0.0,
+      "passes_2pct": true
+    }
+  },
+  "peaks": {
+    "retained_L3": {
+      "mid": {
+        "value": 0.0018564517408350637,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.0,
+        "azimuth_radian": 0.0,
+        "azimuth_deg": 0.0,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "exterior": {
+        "value": 0.009445305034003672,
+        "side": -1,
+        "chart": "shoulder",
+        "q": 0.18363681904964715,
+        "azimuth_radian": 1.5707963267948966,
+        "azimuth_deg": 90,
+        "sampling": "saved_G5_128"
+      },
+      "interior": {
+        "value": 0.00954956621047166,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.03174239760615175,
+        "azimuth_radian": 3.141592653589793,
+        "azimuth_deg": 180,
+        "sampling": "saved_G5_128"
+      },
+      "surface": {
+        "value": 0.00954956621047166,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.03174239760615175,
+        "azimuth_radian": 3.141592653589793,
+        "azimuth_deg": 180,
+        "sampling": "saved_G5_128"
+      }
+    },
+    "L4": {
+      "mid": {
+        "value": 0.0018561412364543036,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.0,
+        "azimuth_radian": 3.141592653589793,
+        "azimuth_deg": 180.0,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "exterior": {
+        "value": 0.009466347201406197,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.17245892571619037,
+        "azimuth_radian": 4.71238898038469,
+        "azimuth_deg": 270.0,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "interior": {
+        "value": 0.00955377447175529,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.031738495469947364,
+        "azimuth_radian": 3.141592653589793,
+        "azimuth_deg": 180.0,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      },
+      "surface": {
+        "value": 0.00955377447175529,
+        "side": 1,
+        "chart": "shoulder",
+        "q": 0.031738495469947364,
+        "azimuth_radian": 3.141592653589793,
+        "azimuth_deg": 180.0,
+        "sampling": "original_ring_q0_and_peak_band_midpoints"
+      }
+    }
+  },
+  "displacement_adjacent": {
+    "mid": {
+      "coarse": 0.0018564517408350637,
+      "fine": 0.0018561412364543036,
+      "absolute_difference": 3.105043807601418e-07,
+      "relative_to_fine": 0.00016728488902777852,
+      "passes_2pct": true
+    },
+    "exterior": {
+      "coarse": 0.009445305034003672,
+      "fine": 0.009466347201406197,
+      "absolute_difference": 2.1042167402524764e-05,
+      "relative_to_fine": 0.002222839174903601,
+      "passes_2pct": true
+    },
+    "interior": {
+      "coarse": 0.00954956621047166,
+      "fine": 0.00955377447175529,
+      "absolute_difference": 4.208261283630485e-06,
+      "relative_to_fine": 0.00044048153911019756,
+      "passes_2pct": true
+    },
+    "surface": {
+      "coarse": 0.00954956621047166,
+      "fine": 0.00955377447175529,
+      "absolute_difference": 4.208261283630485e-06,
+      "relative_to_fine": 0.00044048153911019756,
+      "passes_2pct": true
+    }
+  },
+  "target_angular_pass": true,
+  "retained_expanded_local_angular_pass": true,
+  "reoptimized_old_states": 0,
+  "old_accepted_whole_angular_sweep_recomputed": false,
+  "scope": "Sampled full source G5 meridians, additional rows and row midpoints in both measured peak bands, q=0 and the original material ring. The old L3 whole-domain 128/256 peak receipt is reused; only its newly expanded local rows are read again."
+}

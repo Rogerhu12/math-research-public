@@ -755,6 +755,103 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "a45_own48_actual_K25_source_received": {
+      "receipt": "results/free_shell_fold_a45_actual_48ring_K21_to_K25_source_received_4f20805d.json",
+      "receipt_sha256": "73d5ba666573ef9d65bd3a9d3806b505206080f8dda1241ba3cb8b8ff7002bc9",
+      "run": 47102319913,
+      "job": 144239042518,
+      "artifact": 15722415102,
+      "h_mm": 0.024502827087903554,
+      "adjacent_h_relative": 0.123911387,
+      "source_center_pass": true,
+      "fixed_section_dimension": 832,
+      "source_side_brackets_verified": false,
+      "critical_h_space_pass": false
+    },
+    "H060_actual_L2_high_amplitude_first_intervals": {
+      "receipt": "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.json",
+      "receipt_sha256": "95f85f21e66792b57e98eb127f7afe2f82f2d8ea756cc4f485397f090c83cc19",
+      "csv": "results/free_shell_H060_original48_L2_high_amplitude_intervals_received_4f20805d.csv",
+      "csv_sha256": "0b99d802dc1517c4d012b8fc60ff5279b0b64216ac953ba5a8cfcb9fd7d220c4",
+      "run": 47106720222,
+      "job": 144254473263,
+      "new_points": 8,
+      "all_new_points_source_pass": true,
+      "finite_decrease_angles": [
+        30,
+        45,
+        60,
+        90
+      ],
+      "natural0_finite_step_increases_energy": true,
+      "whole_intervals_certified": false,
+      "complete_fixed_section_stability": false,
+      "space_converged": false
+    },
+    "hand_actual_outgoing30_K24_received": {
+      "receipt": "results/contact_F15_30deg_increasing_K20_K24_received_4f20805d.json",
+      "receipt_sha256": "cb7b9621e94244d845c81c61e46636d7ccc01d3feb8f959951c063d433cefd7b",
+      "run": 47106720222,
+      "job": 144254473324,
+      "artifact": 15722137345,
+      "zip_sha256": "93f277db0f88fa7e383bed39c7bda563785398799dcc65c512ba07be09982a2f",
+      "actual_x_sha256": "b3391daff4e78b9c37498dfa5b7acad4150033d37f72805733479c90b6cb911c",
+      "allowed_dimension": 1233,
+      "projected_inf": 1.1667584402037974e-07,
+      "lowest_active": 0.03697864546288786,
+      "finite_same_model_spectrum_positive": true,
+      "source_axes_and_peak_reading_pass": true,
+      "force_N": 4.165223978519598,
+      "torque_Nm": 0.10613236996679873,
+      "full_space_physics_converged": false
+    },
+    "batch38_actual_hand_azimuth_and_peak_band_source_paths": {
+      "request": "parameters/extension_jobs_4f20805d_batch38.json",
+      "request_sha256": "dbca82384ffd2b60e370d9b5dcb0fe277cc789e867e8d5afdf79bbf03e603d69",
+      "jobs": [
+        "contact-F15-outgoing30-K24-M8-to-M12",
+        "H060-full90-actual-L3-to-L4-two-peak-bands",
+        "fold-source-a45-actual-48ring-K25-to-K33-G3-G5",
+        "H060-L2-fixed-from-i1-a0-30-60",
+        "H060-L2-fixed-from-i1-a45-90"
+      ],
+      "hand_retained_directions": 1233,
+      "hand_added_directions": 576,
+      "hand_target_allowed_dimension": 1809,
+      "L4_retained_coordinates": 3447,
+      "L4_added_coordinates": 264,
+      "L4_target_coordinates": 3711,
+      "new_original_L2_path_points": 61,
+      "old_accepted_equilibria_recomputed": false,
+      "new_numerical_outcomes_claimed": false
+    },
+    "independent_signed_fold_figure_prepared": {
+      "script": "scripts/free_fold_signed_ring_resolution_figure_4f20805d.py",
+      "script_sha256": "df6193f367abf3244c4932ad02c9247936e5a1f3618238d632927bec1af1f4b7",
+      "plan": "parameters/free_fold_original_and_source_ring_resolution_4f20805d.json",
+      "plan_sha256": "59f9f92149cc5824a501fa2711ea62cbbede9ba53412746fc55c3981351dbabf",
+      "observations": 17,
+      "source_and_native_separate": true,
+      "original_material_rings_separate": true,
+      "new_equilibria": 0,
+      "new_field_integrations": 0,
+      "actual_figure_not_yet_claimed": true
+    },
+    "batch37_four_actual_jobs_running": {
+      "source_commit": "07e017c1746cf98e6b35e4b162ed9e604228ea2e",
+      "producer": "db41595e7a5d3b9c9a570fd92867a08fe477dac6",
+      "PR": 41,
+      "run": 47110704060,
+      "run_number": 43,
+      "jobs": {
+        "F1_extended": 144268462203,
+        "a30_K33": 144268462341,
+        "a60_K33": 144268462162,
+        "a90_K65": 144268462434
+      },
+      "last_observed_stage": "Run the requested shell calculation",
+      "no_success_claimed": true
+    },
     "H020_fixed_sync_actual_original_cycle_complete": {
       "receipt": "results/contact_h020_fixed_sync_full_cycle_received_4f20805d.json",
       "receipt_sha256": "e72355a009a15cf98d481e29526f09c52d8261d8ae25872dcce5b3322ddf3329",
