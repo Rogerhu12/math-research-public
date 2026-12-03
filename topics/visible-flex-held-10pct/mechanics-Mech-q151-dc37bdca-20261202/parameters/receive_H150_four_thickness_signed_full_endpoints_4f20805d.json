@@ -1,0 +1,26 @@
+{
+  "schema": "q151-actual-signed-positive-endpoint-reception-v1",
+  "path": "results/runs/47136847566/extension-1-H150-L2-actual-fixed-full-a30-45-60-90",
+  "run": 47136847566,
+  "attempt": 1,
+  "job": 144361235092,
+  "artifact": 15747388747,
+  "ZIP_sha256": "3057101aa92ced1e1cea1bb976d0f8da7551867437c1ea4f711fdd00649b1e32",
+  "zip_bytes": 1407008,
+  "manifest_sha256": "0b37f64d25608cfe49d40f4addc9ac44407495ebf876f56e395383beb0045190",
+  "summary_sha256": "b3693af1233db17a2c74385825dff8c97e9060b5d1e1a4811231c9ae4f206fc5",
+  "producer": "7f035a1fc24e33c055ef054f6f5c5bee353b9d91",
+  "solver_sha256": "90f5027ee98070d5e2f275d511aa50eb9ab38bb17d1e1209225496872147468d",
+  "requested_thicknesses_mm": [
+    0.1,
+    0.2,
+    0.4,
+    0.8
+  ],
+  "angles": [
+    30,
+    45,
+    60,
+    90
+  ]
+}

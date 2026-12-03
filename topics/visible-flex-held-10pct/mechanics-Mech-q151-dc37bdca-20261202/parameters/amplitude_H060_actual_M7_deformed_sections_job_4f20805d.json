@@ -1,0 +1,18 @@
+{
+  "name": "H060-actual-M7-three-complete-deformed-source-sections",
+  "script": "amplitude_actual_M7_deformed_sections_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "parameters/amplitude_H060_actual_M7_deformed_sections_4f20805d.json",
+    "--plan-sha",
+    "15197c8a8f0fa9f18d83ceaa0f61ad069eb63595cb3a82be4a7bf043bcb3cc87",
+    "--minutes",
+    "275"
+  ]
+}
