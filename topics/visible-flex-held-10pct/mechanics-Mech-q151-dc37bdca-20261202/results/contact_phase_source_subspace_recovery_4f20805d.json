@@ -1,0 +1,116 @@
+{
+  "schema": "q151-measured-source-subspace-recovery-v1",
+  "session": "Mech-q151-4f20805d-20261202",
+  "date_utc": "2026-12-03",
+  "scope": "Recovered numerical output from the completed native 8 by 64 source-only representation audit. The old 201 coefficients stay at the front. No equilibrium was computed.",
+  "record_kind": "Transcription of observed completed process output and result JSON, not byte-for-byte restoration of the scratch JSON.",
+  "source_plan": "parameters/contact_phase_halfstep_plan_4f20805d.json",
+  "source_plan_sha256": "fab03392eb06c215f6f008ec77cdcf079ec139c5befd5571acdd9eca8e39ab95",
+  "frozen_model_commit": "d0d27b4c2c5449a3249f6989d2590540999ca405",
+  "native_grid": [
+    8,
+    64
+  ],
+  "h_mm": 0.6,
+  "K": 6,
+  "M": 4,
+  "E_MPa": 1300,
+  "nu": 0.38,
+  "source_angular_nodes": 256,
+  "original_snapshot_spacing_deg": 5,
+  "requested_snapshot_spacing_deg": 2.5,
+  "canonical_sampled_angular_rank": 71,
+  "extra_continuous_source_directions": 24,
+  "retained_directions_relative_to_old": 89,
+  "legacy_dofs": 201,
+  "geometric_tolerance": 1e-7,
+  "training": {
+    "source_unit_operator_relative": 2.1875701442020726e-11,
+    "min_target_singular": 0.999999998861154
+  },
+  "first_plan_probes": {
+    "q_fractions": [
+      0.013,
+      0.227,
+      0.613,
+      0.911
+    ],
+    "u_rad": [
+      0.071,
+      0.517,
+      1.901,
+      3.271,
+      5.922
+    ],
+    "source_71_angles_max_relative": 7.094868032527981e-12,
+    "source_10_heldout_max_relative": 2.5148190365114812e-9,
+    "adjoint_relative": 1.22505679370797e-15,
+    "combined_source_unit_operator_relative": 1.2518600961918714e-8,
+    "min_target_singular": 0.000004327507557881356,
+    "shoulder_unit_operator_relative": 2.128181750613053e-8,
+    "cap_unit_operator_relative": 6.689609242194807e-7,
+    "cap_min_target_singular": 9.661588813370135e-10,
+    "cap_max_source_unit_column_absolute": 5.03530219419945e-14
+  },
+  "extra_material_probes": {
+    "q_fractions": [
+      0.029,
+      0.177,
+      0.411,
+      0.731,
+      0.972
+    ],
+    "u_rad": [
+      0.191,
+      0.741,
+      1.437,
+      2.399,
+      3.913,
+      4.821,
+      5.701
+    ],
+    "source_71_angles_max_relative": 1.0324279937400404e-11,
+    "source_10_heldout_max_relative": 3.3937560209912567e-8,
+    "adjoint_relative": 2.8113946572860275e-15,
+    "combined_source_unit_operator_relative": 3.607589394470432e-10,
+    "min_target_singular": 0.018244149000867422,
+    "cap_unit_operator_relative_by_side": [
+      1.958453404274373e-7,
+      1.9584590513558596e-7
+    ],
+    "cap_min_target_singular": 1.9429332789097596e-9,
+    "cap_max_source_unit_column_absolute_by_side": [
+      6.578329353934898e-14,
+      6.578348605680235e-14
+    ]
+  },
+  "native_design": {
+    "columns": 290,
+    "rows": 110592,
+    "numerical_rank": 285,
+    "rank_threshold": 1.9631403564866216e-10,
+    "largest_singular": 7.994428329308749,
+    "smallest_singular": 1.176677930858102e-12,
+    "max_new_normalized_native_to_independent_relative": 3.233822586181938e-14,
+    "source_unit_space_max_residual": 9.770740677599757e-12
+  },
+  "combined_gate_with_native_rank": false,
+  "all_single_chart_unit_operator_gate": false,
+  "elapsed_seconds": 24.790465093996318,
+  "peak_rss_kib_linux": 323044,
+  "python_exit_original": 0,
+  "physical_equilibria_computed": 0,
+  "physical_convergence_count_added": 0,
+  "subsequent_denser_grid_process": {
+    "exit_code": 137,
+    "runner_status": "unavailable",
+    "nt128_numeric_result": null,
+    "nt256_numeric_result": null
+  },
+  "related_physical_job": {
+    "run_id": 47016983500,
+    "model": "Original 627-DOF F15 mean-pose, H150, h0.6, fixed gap and free lower end. Four bidirectional 25–35 degree paths with 2.5 and 1.25 degree loading steps.",
+    "possible_new_states": 24,
+    "results_used_here": false
+  }
+}

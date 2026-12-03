@@ -1,0 +1,56 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Compute the actual 30-degree contact equilibrium in the old F5 space and a nested analytic-polar enrichment on one common native quadrature, keeping the unresolved full-source representation diagnostic explicit; continue the 57 missing h020 fixed-gap/free-end L2 controls and releases/readback; independently solve K21 from the official native K17 parent and continue to K25. Completed plotting and the lost-payload reconstruction are excluded.",
+  "source_parameters": [
+    "parameters/contact_dense_space_comparison_4f20805d.json",
+    "parameters/contact_resume_h020_parent_4f20805d.json",
+    "parameters/free_shell_H060_full90_native_seed_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "contact-h060-F5-vs-analytic-cap-30deg-common-n8t256",
+      "script": "contact_dense_space_correction_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--nt",
+        "256"
+      ]
+    },
+    {
+      "name": "resume-contact-h020-fixed-free-L2",
+      "script": "contact_resume_h020_4f20805d.py",
+      "args": [
+        "--case",
+        "contact-h020-fixed-free-L2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "source-H060-full90-native-seed-K21-K25",
+      "script": "amplitude_nested_equilibria_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--native-start",
+        "--to-K",
+        "25",
+        "--max-steps",
+        "50"
+      ]
+    }
+  ]
+}

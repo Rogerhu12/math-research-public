@@ -1,0 +1,262 @@
+{
+  "reference": "Natural stress-free H150, PA12 h=.6 mm. Energies are one half of v.T H0 v in joules; H0 is the natural elastic potential Hessian only. This test is independent of the constrained Hessian and contact residual at 30 degrees.",
+  "native": [
+    8,
+    256
+  ],
+  "old_dof": 201,
+  "added_dof": 89,
+  "near_intersection_count": 6,
+  "training_area_ratio": 1.000000000001263,
+  "physical_states_optimized": 0,
+  "norms": {
+    "shoulder": {
+      "membrane": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 70,
+          "eigenvalue_cutoff_Nmm": 1.3008429923180153e-10,
+          "min_target_eigenvalue_Nmm": 4.404962337437458e-12,
+          "max_target_eigenvalue_Nmm": 82.51374669677374,
+          "max_unit_coefficient_error_quadratic_J": 7.74711255412037e-27,
+          "max_individual_error_quadratic_J": 7.73600431052507e-27,
+          "relative_energy_norm_on_resolved_target": 1.1399237680602301e-12
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 1.0961745295063625e-11,
+          "min_target_eigenvalue_Nmm": 0.878998130461305,
+          "max_target_eigenvalue_Nmm": 82.27885337696472,
+          "max_unit_coefficient_error_quadratic_J": 7.756491624058975e-27,
+          "max_individual_error_quadratic_J": 7.743955992502206e-27,
+          "relative_energy_norm_on_resolved_target": 1.1045391819112053e-12
+        }
+      },
+      "bending": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 71,
+          "eigenvalue_cutoff_Nmm": 9.562327429938067e-13,
+          "min_target_eigenvalue_Nmm": 0.11605702420584851,
+          "max_target_eigenvalue_Nmm": 0.606547806341743,
+          "max_unit_coefficient_error_quadratic_J": 5.503485539790499e-25,
+          "max_individual_error_quadratic_J": 5.502702191322675e-25,
+          "relative_energy_norm_on_resolved_target": 8.554644960967933e-11
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 2.170928056076081e-14,
+          "min_target_eigenvalue_Nmm": 0.11759493236359214,
+          "max_target_eigenvalue_Nmm": 0.1629498464065399,
+          "max_unit_coefficient_error_quadratic_J": 5.503485701648417e-25,
+          "max_individual_error_quadratic_J": 5.5034855908674625e-25,
+          "relative_energy_norm_on_resolved_target": 8.544459998648685e-11
+        }
+      },
+      "total": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 71,
+          "eigenvalue_cutoff_Nmm": 1.303124894081173e-10,
+          "min_target_eigenvalue_Nmm": 0.11908745599970698,
+          "max_target_eigenvalue_Nmm": 82.658489963397,
+          "max_unit_coefficient_error_quadratic_J": 5.580834221566931e-25,
+          "max_individual_error_quadratic_J": 5.580062234427926e-25,
+          "relative_energy_norm_on_resolved_target": 2.353468603735564e-11
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 1.0980880093139406e-11,
+          "min_target_eigenvalue_Nmm": 1.0089011663603207,
+          "max_target_eigenvalue_Nmm": 82.42247915943787,
+          "max_unit_coefficient_error_quadratic_J": 5.580926652851977e-25,
+          "max_individual_error_quadratic_J": 5.580925150792485e-25,
+          "relative_energy_norm_on_resolved_target": 9.05195625481391e-12
+        }
+      }
+    },
+    "cap": {
+      "membrane": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 53,
+          "eigenvalue_cutoff_Nmm": 2.865256164759221e-16,
+          "min_target_eigenvalue_Nmm": 4.998623420166622e-23,
+          "max_target_eigenvalue_Nmm": 0.00018174600839338935,
+          "max_unit_coefficient_error_quadratic_J": 3.0996248580822292e-30,
+          "max_individual_error_quadratic_J": 3.099027524259802e-30,
+          "relative_energy_norm_on_resolved_target": 1.6454051079784154e-08
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 2.411728920062247e-17,
+          "min_target_eigenvalue_Nmm": 2.9830409978479527e-10,
+          "max_target_eigenvalue_Nmm": 0.00018102435776184972,
+          "max_unit_coefficient_error_quadratic_J": 3.0996575886467393e-30,
+          "max_individual_error_quadratic_J": 3.098669928604764e-30,
+          "relative_energy_norm_on_resolved_target": 1.2522883327250175e-09
+        }
+      },
+      "bending": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 60,
+          "eigenvalue_cutoff_Nmm": 1.6478612841114203e-16,
+          "min_target_eigenvalue_Nmm": 7.551514706271269e-20,
+          "max_target_eigenvalue_Nmm": 0.00010452545725468253,
+          "max_unit_coefficient_error_quadratic_J": 7.990846022598901e-35,
+          "max_individual_error_quadratic_J": 6.541178168595135e-35,
+          "relative_energy_norm_on_resolved_target": 3.5268971310422174e-10
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 1.3870354982313672e-17,
+          "min_target_eigenvalue_Nmm": 2.1009717360590268e-07,
+          "max_target_eigenvalue_Nmm": 0.00010411087588307393,
+          "max_unit_coefficient_error_quadratic_J": 7.965985308623012e-35,
+          "max_individual_error_quadratic_J": 6.512545582718903e-35,
+          "relative_energy_norm_on_resolved_target": 8.381071388893027e-13
+        }
+      },
+      "total": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 60,
+          "eigenvalue_cutoff_Nmm": 3.6787502167888827e-16,
+          "min_target_eigenvalue_Nmm": 7.605033378747894e-20,
+          "max_target_eigenvalue_Nmm": 0.00023334673388055696,
+          "max_unit_coefficient_error_quadratic_J": 3.0996488590178384e-30,
+          "max_individual_error_quadratic_J": 3.0990514548572992e-30,
+          "relative_energy_norm_on_resolved_target": 6.064231315929376e-08
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 3.097542836343466e-17,
+          "min_target_eigenvalue_Nmm": 3.525275336378288e-07,
+          "max_target_eigenvalue_Nmm": 0.00023250154605867636,
+          "max_unit_coefficient_error_quadratic_J": 3.0996816276751454e-30,
+          "max_individual_error_quadratic_J": 3.0986939360174407e-30,
+          "relative_energy_norm_on_resolved_target": 1.3102086073640246e-10
+        }
+      }
+    },
+    "entire_shell": {
+      "membrane": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 70,
+          "eigenvalue_cutoff_Nmm": 1.3008457405261998e-10,
+          "min_target_eigenvalue_Nmm": 4.4479391157537986e-12,
+          "max_target_eigenvalue_Nmm": 82.51392101831395,
+          "max_unit_coefficient_error_quadratic_J": 7.75020715323748e-27,
+          "max_individual_error_quadratic_J": 7.73910333804933e-27,
+          "relative_energy_norm_on_resolved_target": 1.140154155811187e-12
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 1.0961768341013002e-11,
+          "min_target_eigenvalue_Nmm": 0.8789981424602044,
+          "max_target_eigenvalue_Nmm": 82.27902635984643,
+          "max_unit_coefficient_error_quadratic_J": 7.759586216709445e-27,
+          "max_individual_error_quadratic_J": 7.747054662430812e-27,
+          "relative_energy_norm_on_resolved_target": 1.1047947242955122e-12
+        }
+      },
+      "bending": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 71,
+          "eigenvalue_cutoff_Nmm": 9.562327430230349e-13,
+          "min_target_eigenvalue_Nmm": 0.11605702435944641,
+          "max_target_eigenvalue_Nmm": 0.6065478063602827,
+          "max_unit_coefficient_error_quadratic_J": 5.503485540030209e-25,
+          "max_individual_error_quadratic_J": 5.502702191561981e-25,
+          "relative_energy_norm_on_resolved_target": 8.554638522637061e-11
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 2.1709536054820028e-14,
+          "min_target_eigenvalue_Nmm": 0.11769805152445477,
+          "max_target_eigenvalue_Nmm": 0.1629517641447897,
+          "max_unit_coefficient_error_quadratic_J": 5.5034857018884885e-25,
+          "max_individual_error_quadratic_J": 5.503485591107537e-25,
+          "relative_energy_norm_on_resolved_target": 8.544453556951574e-11
+        }
+      },
+      "total": {
+        "all_71_source": {
+          "directions": 71,
+          "target_energy_gram_rank": 71,
+          "eigenvalue_cutoff_Nmm": 1.3031280430114e-10,
+          "min_target_eigenvalue_Nmm": 0.11908745614216806,
+          "max_target_eigenvalue_Nmm": 82.65868970312935,
+          "max_unit_coefficient_error_quadratic_J": 5.580865208256754e-25,
+          "max_individual_error_quadratic_J": 5.580093224942474e-25,
+          "relative_energy_norm_on_resolved_target": 2.3527993405929402e-11
+        },
+        "discarded_near_intersection": {
+          "directions": 6,
+          "target_energy_gram_rank": 6,
+          "eigenvalue_cutoff_Nmm": 1.0980906491826583e-11,
+          "min_target_eigenvalue_Nmm": 1.0089854545612211,
+          "max_target_eigenvalue_Nmm": 82.42267730796743,
+          "max_unit_coefficient_error_quadratic_J": 5.580957639844232e-25,
+          "max_individual_error_quadratic_J": 5.580956137731846e-25,
+          "relative_energy_norm_on_resolved_target": 9.051706028349055e-12
+        }
+      }
+    }
+  },
+  "physical_energy_check": {
+    "0.001": {
+      "finite_difference_Nmm": [
+        47.35621330250546,
+        0.12063432440513644
+      ],
+      "analytic_Nmm": [
+        47.356213282235586,
+        0.12063432440829455
+      ],
+      "relative": [
+        4.2802985049651684e-10,
+        -2.6179221177417724e-11
+      ]
+    },
+    "0.0001": {
+      "finite_difference_Nmm": [
+        47.356213282931584,
+        0.12063432440819759
+      ],
+      "analytic_Nmm": [
+        47.356213282235586,
+        0.12063432440829455
+      ],
+      "relative": [
+        1.4697077272860748e-11,
+        -8.037853561894907e-13
+      ]
+    }
+  },
+  "plan_geometry_hashes": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "scripts_sha256": {
+    "contact_phase_source_koiter_norm_4f20805d.py": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce",
+    "contact_phase_analytic_source_4f20805d.py": "3e6b42640159891ae3fbbc9d44bf6624967bfa88457b364a16d665ab4c4186d0",
+    "contact_phase_cap_spectrum_4f20805d.py": "56f3661a06c55b4bdf0ede9f97d1a89f7884b6bafdb620291839d979ba920ef9",
+    "contact_phase_source_subspace_stream_4f20805d.py": "801e67284878200e811e34b21e57066f7def80b81e9603b7320d6890d30b8b65",
+    "ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  },
+  "native_sixjet_rank_reference": "contact_phase_analytic_cap_candidate_4f20805d.json",
+  "peak_rss_kib_linux": 186672
+}

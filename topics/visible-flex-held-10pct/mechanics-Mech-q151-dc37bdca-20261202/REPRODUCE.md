@@ -804,3 +804,20 @@ python scripts/amplitude_fold_pair_summary_v2_4f20805d.py --parameters parameter
 第十三批的手持任务`contact_local_angle_paths_4f20805d.py`从完整子artifact15670344876的实际F15/L2场续做：前向25°索引5、返向35°索引137。两种加载步2.5°/1.25°、两方向，共24个新场，保留原壳空间、罚参数、接触积分、冻结优化器和每步稳定性检查；逐态检查点后使用原24×128/48×256读场。四个文件及两个真实anchor的`--verify-only`已执行，回执`contact_local_angle_archive_preflight_4f20805d.json`；这项不冒充新的F2.5空间求解。相邻角步指标用细级分母，膜/弯/总能、幅值、力矩、表面应变及两指力均列出。
 
 同批两项源分片径向任务见`notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md`，独立于已实际执行但未通过径向驻点的uniform pilot。原v1代码/结果保持；v2支持逐块模式、续存检查点与细级分母。只派zero90/well30；full90本地逐块进行。活动参数在`extension_jobs_4f20805d_thirteenth.json`原样归档，共3个物理任务，前批K25不重发。
+
+
+### 11.20 四厚度归档与90°源分片平衡（4f20805d）
+
+h040的333成员、324 NPZ、972原始NPY和父链已实际核验。以下只读取官方归档及已保存小表，无新平衡或再积分：
+
+```bash
+python scripts/free_paths_h040_returned_figures_4f20805d.py --archive "$Q151_H040_ZIP" --out /tmp/q151-h040-returned
+```
+
+已实际生成1296条原生作图记录、h040总/膜/弯图和独立命名的四厚度方位图；旧三张幅值PNG只列哈希，不重复提交。两份h040审计表与原交付SHA逐字相同。输出、软件版本和源脚本见results/free_paths_h040_returned_figures_4f20805d.json；完整来源和原/细分母门见notes/AMPLITUDE_H150_H040_K17_RETURNED_4f20805d.md。
+
+满幅90°新场在源855肩跨度的G3实际纠正、G5独立读回已完成；三能量、三个积分节点应变峰和两级余力通过本项门。恢复完整G5使用amplitude_radial_finish_4f20805d.py（SHA ffc54244…），每8径向点一块，1110块已完；准确命令、原父/新场/16,146字节完整JSON及精简恢复表的不同身份见notes/RADIAL_EQUILIBRIUM_CORRECTION_4f20805d.md。原均匀96→192失败结果不删除。
+
+新增amplitude_nested_equilibria_4f20805d.py保持材料环、体架、M=5及积分规则。原K17新载荷丢失后，--native-start明确从官方旧native父场独立求K21，只复用已通过K17的数表比较；K21→K25才沿实际新场连续，二者与原K17分支是否对应另核；amplitude_nested_spectrum_4f20805d.py只供其真实系数工件返回后核完整切线。本地原载荷恢复遇磁盘满，独立K21启动又以137退出，尚无K21驻点；小中断表保留。第十四批只派native-start模式，原字节恢复模式不重复发云。物理完成与否另看该入口的实际receipt。
+
+h020固定指距自由端的真实父包为artifact15675139739（run46926975423），内部300分钟预算退出124；保留88态至返程285°，只续88号280°至144号0°，再按完整曲线选择释放事件及独立读场。新薄入口contact_resume_h020_4f20805d.py单独固定原清单，不改已验h060恢复器的身份。最新接触空间的512角独立读场及实际状态传递见该批参数与回执，不能用纯表示检查替代新的平衡。
