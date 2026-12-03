@@ -228,10 +228,11 @@ class RegisteredField:
         f=-sn[...,None]*self.et+cs[...,None]*b
         V=f+(self.p[:,None]*As)[...,None]*e
         D0=self.x0+self.C.L*np.einsum('i,iaj->aj',self.wx,V)-self.end
-        H=float(np.clip(self.wa@D0[:,2]/self.wa.sum(),*self.hbounds))
+        optimal_H=float(np.clip(self.wa@D0[:,2]/self.wa.sum(),*self.hbounds))
+        H=getattr(self,'fixed_height',optimal_H)
         gap=D0.copy();gap[:,2]-=H
         return dict(A=A,As=As,j=j,P=P,Y=Y,ya=ya,T=T,N=N,e=e,f=f,V=V,H=H,gap=gap,
-                    actual_controls=c,scale=float(scale))
+                    actual_controls=c,scale=float(scale),optimal_H_on_this_rule=optimal_H)
 
     def residual(self,z):
         w=self.state(z);measure=np.sqrt(self.wx[:,None]*self.wa[None,:]*2/np.pi)
@@ -250,7 +251,7 @@ class RegisteredField:
         integ=lambda b:float(4*self.C.L*np.einsum('i,ia,a',self.wx,b,self.wa))
         return dict(sites=[len(self.x),len(self.a)],min_j=float(j.min()),max_absY=float(abs(Y).max()),
           max_torsion=float(abs(T).max()),rms_torsion=float(np.sqrt(2/np.pi*np.einsum('i,ia,a',self.wx,T*T,self.wa))),
-          rim_position_max=float(np.max(np.linalg.norm(w['gap'],axis=-1))),fitted_pole=w['H'],step_scale=w['scale'],
+          rim_position_max=float(np.max(np.linalg.norm(w['gap'],axis=-1))),fitted_pole=w['H'],optimal_H_on_this_rule=w['optimal_H_on_this_rule'],step_scale=w['scale'],
           shear_skew_max=float(abs(et-te).max()),normal_shape_norm_max=float(np.sqrt(ee*ee+te*te+et*et+tt*tt).max()),
           three_full_projected_vertical_integrals=[self.cap.area+integ(p*j*Y),
                 self.cap.area/self.cap.S**2+integ(vp*j*Y),self.cap.trace+integ(p*j*Y*(ee+tt))])
