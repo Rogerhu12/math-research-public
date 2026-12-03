@@ -103,3 +103,7 @@
 
 
 - **已证明（条件结论）** [转角中的宽曲率平台保住全部四分之一相位的腰柱标记盘](results/a-broad-turning-mass-plateau-supports-the-entire-marked-quarter-phase-with-both-poles-free.md)：新真腰半弦差 >.942、完整种子 reach ≥.34/D<3；若取得整体等距圆，一盘错轴刚体运输使端像非全等，极帽无需保持物理旋转片。
+
+
+- **已证明（计算辅助）** [第68圈及双侧完整肩腰的法向条带半径至少 .3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：同一6fd6位置，端圈512角格全部过；内域只用既有BCD。解析增宽给真实 $|\kappa_i|<2000/601$，涵盖上下肩、腰柱及不同偏距，范围止于两外边圈。
+- **已证明（计算辅助）** [同一真宽腰的周期等距 Cauchy 解延至确定有理时刻](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)：全时空比较通过 $354680907115879/1125899906842624$，后盒不足不视为奇异；嵌入及闭帽仍另证。
