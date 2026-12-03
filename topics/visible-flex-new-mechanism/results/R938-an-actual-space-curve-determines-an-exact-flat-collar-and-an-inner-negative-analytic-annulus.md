@@ -57,3 +57,18 @@ Set $n=p(m^2-p''/p)/L$. The Gauss–Weingarten equations are flat by these exact
 The finite input can be constructed from one complete archived physical tangent array. Take its real trigonometric interpolant $E$ after applying both marked parities: $E_x$ uses odd spatial frequencies with sine, $E_y$ odd frequencies with cosine and $E_z$ even frequencies with sine (component subscripts here denote Cartesian components). Freeze all retained real coefficients as dyadic numbers. If $|E|>0$ everywhere, let $e=E/|E|$. The parities are preserved under normalization. Horizontal components are antiperiodic under a half-turn and the vertical component is odd under reflection. Hence all three components have mean zero exactly. The curve $C=\bar C+p_0\partial_u^{-1}e$, with its periodic primitive of mean zero, is exactly closed, has the physical arclength $p_0\,du$, and is real analytic. Its horizontal center is fixed at the axis and its vertical mean can be taken from the registered entrance. This is a new, precisely defined curve derived from the physical array. Its differences from either older position, including the old meridian velocity and second derivatives, must be measured.
 
 The positivity of $|E|$, $a-|v|$, $j$, and the physical upper curvature bound can be checked on the entire circle; $j$ is affine in $\lambda$ and $\lambda$ increases with $t$. Formula $j=p_0\cos\theta+\lambda(v+\theta_x)$ reduces its all-time lower bound to endpoint checks per angle. The quantity $\cos\theta\,j/L$ is the nonzero principal radius. A uniform positive lower bound on it controls local focal distance of the immersion, not global normal injectivity. The construction reaches neither the original marked waist nor a completed polar disk until those actual physical boundaries have also been matched.
+
+
+For the physical embeddedness test write $Y=Z$, $e_s=Y_u/p$, $T_s=Y_t$ and $Y_h=(Y_x,Y_y,0)$ for the horizontal position. At the spatial circle corresponding to a fixed $t$, require on all labels
+\[
+ (Y_h\times e_s)_z>0,\qquad -Y_h\cdot N_h>0,\qquad
+ Y_h\cdot(\cos x,\sin x,0)>0 .
+\]
+Here $x$ is the generator label, whose degree equals the material angular degree since $y_x>0$. The last inequality gives degree one for the physical azimuth and excludes the vertical axis, since the angle differs from $x$ by strictly less than $\pi/2$ modulo $2\pi$. The first gives a diffeomorphism of each physical circle onto the azimuthal circle. When azimuth is held fixed the derivative of physical height with respect to $t$ is
+\[
+ T_{s,z} - e_{s,z}\frac{(Y_h\times T_s)_z}{(Y_h\times e_s)_z}
+ =\frac{-Y_h\cdot N_h}{(Y_h\times e_s)_z}>0.
+\]
+Hence two different times cannot give the same position at the same azimuth. On a compact strip these conditions give an embedding. They are sufficient pointwise tests on the surface itself and do not establish injectivity of its entire normal neighborhood.
+
+For the stated parity class $C_x(\pi/2)=0$ for the *Cartesian* horizontal $x$ coordinate and $C_y(0)=0$. Thus $C_x(0)=-p_0\int_0^{\pi/2}e_x\,du$ and the single physical entrance contains opposite points separated by $2|C_x(0)|$. If at any regular point on this exact collar the principal radius is strictly smaller than one tenth of this chord, every closed embedded extension containing the collar has insufficient reach. A strictly negative $j$ at a positive time along one generator certifies a prior focus of this particular ruled extension by continuity.
