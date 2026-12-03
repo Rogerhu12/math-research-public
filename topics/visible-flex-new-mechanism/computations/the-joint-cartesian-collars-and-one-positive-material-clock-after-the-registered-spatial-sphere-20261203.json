@@ -3,13 +3,13 @@
   "sources": [
     {
       "path": "scripts/r938_continue_the_returned_spatial_sphere_with_one_integrable_material_clock_and_two_free_end_windows.py",
-      "blob": "eb4a0de3e45ab43c53eb84c9800ff43c313d17a3",
-      "sha256": "b52840ca15928ed8a2e52c163172b6c25b87d39a50217de5aa6fb21d6429fe19"
+      "blob": "76d95c03e96f07753360f852dc65b6605e929869",
+      "sha256": "d6ffc95d65b719820c4b53e30883108f2af8d5bdabe9cddb0197fb0ff9d80322"
     },
     {
       "path": "scripts/r938_exchange_metric_and_curvature_rays_after_varying_smooth_end_windows_and_one_global_clock.py",
-      "blob": "611c61961603ff02e1732daeb9edb5e17fa7c93d",
-      "sha256": "1e8273281c9a3d79a8a4c0b09c9be6473fcaf9d3ab236beb70026ab2003d1bd8"
+      "blob": "7ddf94cfa258da02a70e17fb54a8b0c0bfdcb2d6",
+      "sha256": "05df900373672a2c355317a2f5958b52959982d37f6f78574a1477882bcae929"
     },
     {
       "path": "scripts/r938_vary_both_true_cartesian_collars_and_the_integrable_angular_clock_on_one_bounded_sphere.py",
@@ -711,7 +711,9 @@
     "alpha_step": 0.12,
     "collar_step": 0.22,
     "angle_step": 0.07,
-    "shared_profile_step": 0.14
+    "shared_profile_step": 0.14,
+    "joint_primary_seconds": 240,
+    "joint_secondary_seconds": 150
   },
   "scope": "One returned spatial state, five physical layouts, freely changing Cartesian collars and one positive material clock. Signed circulation is a numerical quadrature. Continuous diameter and angular orientation are certified separately.",
   "perspective": {
