@@ -1,5 +1,6 @@
 """Pay the original Cartesian frame independently of the metric certificate."""
 import argparse
+import gzip
 import hashlib
 import json
 from pathlib import Path
@@ -17,6 +18,81 @@ def read(path):return json.loads(Path(path).read_text())
 def write(path,value):
     path=Path(path);tmp=path.with_name(path.name+".next")
     tmp.write_text(json.dumps(value,indent=2)+"\n");tmp.replace(path)
+
+def recover_paid_trial(paid,parent_sha,scripts,out,identity):
+    """Reuse a complete trial from the known pre-first-row consumer failure.
+
+    The only changed source files may be this orchestration file and the
+    consumer's literal local-variable rename. All scientific words and source
+    files remain bound to the exact parent manifest.
+    """
+    paid=paid.resolve();manifest=paid/"frame-manifest.json"
+    if out==paid or paid in out.parents:raise ValueError("Use a distinct recovery output directory")
+    if sha(manifest)!=parent_sha:raise ValueError("Paid frame manifest SHA differs")
+    parent=read(manifest)
+    if parent.get("stages")!=["checks","trial","partition"] or any(parent.get(k) is not False for k in
+            ["complete_original_frame","actual_surface_support_paid","closed_surface_complete"]) or "frame" in parent:
+        raise ValueError("Recovery is only for a complete trial before the first frame row")
+    if (paid/"frame.json").exists() or (paid/"frame.json.checkpoint.json").exists():
+        raise ValueError("Preserve already-paid frame work with its own exact resume identity")
+    empty=paid/"frame.json.rows.jsonl"
+    if not empty.is_file() or empty.stat().st_size!=0:raise ValueError("Expected exactly zero old frame rows")
+    old=parent["identity"]
+    if {k:v for k,v in old.items() if k!="sources"}!={k:v for k,v in identity.items() if k!="sources"}:
+        raise ValueError("Original inputs, finite problem, or trial parameters changed")
+    allowed={"certify_cartesian_frame.cjs":"bd8d5e27f1137c95b555affcf0f2f6d449ed70ff6ea225d94f1fc09bee866393",
+        "certify_paid_cartesian_frame.py":"abc3c76ed7c55be884cac3b03d9ad10a85ccf70b4e84ebd603318777649817a7"}
+    if old["sources"].keys()!=identity["sources"].keys():raise ValueError("Scientific source set changed")
+    for name,want in old["sources"].items():
+        if name in allowed:
+            if want!=allowed[name]:raise ValueError("Unknown prior consumer or orchestration source")
+        elif identity["sources"][name]!=want:raise ValueError("Frozen scientific source changed: "+name)
+    restored=(scripts/"certify_cartesian_frame.cjs").read_bytes().replace(b"supportLower",b"support")
+    if hashlib.sha256(restored).hexdigest()!=allowed["certify_cartesian_frame.cjs"]:
+        raise ValueError("Consumer changes extend beyond the exact support-variable rename")
+    trial=parent["trial"];partition=parent["partition"]
+    if read(paid/"cartesian.trial.manifest.json")!=trial or read(paid/"cartesian-partition.jsonl.gz.manifest.json")!=partition:
+        raise ValueError("Embedded paid manifests differ")
+    if trial["completed_cells"]!=trial["cells"] or trial["trial_bytes"]!=(paid/"cartesian.trial").stat().st_size or not partition["full_partition"]:
+        raise ValueError("Original trial or true partition is incomplete")
+    if partition["trial_sha256"]!=trial["trial_sha256"] or trial["field_sha256"]!=identity["field_sha256"] or partition["field_sha256"]!=identity["field_sha256"]:
+        raise ValueError("Paid trial, partition and original field differ")
+    with (paid/"cartesian.trial").open("rb") as f:
+        if f.readline()!=b"HELD10-CARTESIAN-TRIAL-v1\n":raise ValueError("Unknown paid trial format")
+        header=json.loads(f.readline())
+    if any(trial.get(k)!=v for k,v in header.items()):raise ValueError("Paid trial header differs from its manifest")
+    context_name=trial["context_file"]
+    if context_name!="cartesian.trial.context.json.gz":raise ValueError("Unexpected trial context path")
+    context_bytes=gzip.decompress((paid/context_name).read_bytes())
+    if hashlib.sha256(context_bytes).hexdigest()!=trial["context_sha256"]:raise ValueError("Paid context changed")
+    context=json.loads(context_bytes)
+    if context["field_sha256"]!=identity["field_sha256"] or context["source_sha256"]!=trial["source_sha256"]:
+        raise ValueError("Original context sources differ")
+    for name,want in trial["source_sha256"].items():
+        if identity["sources"].get(name)!=want:raise ValueError("Paid trial source changed: "+name)
+    expected={"original-field.json":identity["field_sha256"],"cartesian.trial":trial["trial_sha256"],
+        "cartesian-partition.jsonl.gz":partition["artifact_sha256"],"cartesian.trial.readback.json":trial["readback_sha256"]}
+    for name,want in expected.items():
+        if sha(paid/name)!=want:raise ValueError("Paid scientific file changed: "+name)
+    names=list(expected)+[context_name,"cartesian.trial.manifest.json","cartesian-partition.jsonl.gz.manifest.json",
+        "cartesian.trial.checkpoint.json","independent-checks.log","trial.log","partition.log"]
+    hashes={name:sha(paid/name) for name in names}
+    for name in names:
+        dest=out/name
+        if dest.exists():
+            if sha(dest)!=hashes[name]:raise ValueError("Recovery destination differs: "+name)
+        else:shutil.copyfile(paid/name,dest)
+        if sha(dest)!=hashes[name]:raise ValueError("Recovery copy differs: "+name)
+    shutil.copyfile(manifest,out/"paid-frame-manifest.json")
+    shutil.copyfile(paid/"frame.log",out/"paid-frame-failure.log")
+    record={**parent,"identity":identity,"paid_trial_recovery":dict(parent_manifest_sha256=parent_sha,
+        files=hashes,old_consumer_sources=allowed,new_consumer_sources={k:identity["sources"][k] for k in allowed},
+        scientific_words_unchanged=True,old_frame_rows=0,trial_regenerated=False,partition_regenerated=False)}
+    write(out/"frame-manifest.json",record)
+    print(json.dumps(dict(stage="recover_paid_trial",trial_sha256=trial["trial_sha256"],partition_sha256=partition["artifact_sha256"],
+        context_sha256=trial["context_sha256"],cells=partition["cells"],old_frame_rows=0,trial_regenerated=False)),flush=True)
+    return record
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--scripts",type=Path,required=True)
@@ -26,8 +102,11 @@ def main():
     ap.add_argument("--joint",type=Path)
     ap.add_argument("--heap",type=int,default=1024)
     ap.add_argument("--batch",type=int,default=32)
+    ap.add_argument("--paid-trial",type=Path)
+    ap.add_argument("--paid-manifest-sha256")
     a=ap.parse_args()
     if a.heap<256 or a.batch<1:raise ValueError("Invalid resource or batch parameter")
+    if bool(a.paid_trial)!=bool(a.paid_manifest_sha256):raise ValueError("Paid trial and exact parent manifest SHA are required together")
     scripts=a.scripts.resolve();out=a.out.resolve();out.mkdir(parents=True,exist_ok=True)
     if sha(a.field)!=a.field_sha256:raise ValueError("Original field SHA differs")
     pars=scripts/"parameters"
@@ -47,6 +126,10 @@ def main():
     if book.exists():
         record=read(book)
         if record["identity"]!=identity:raise ValueError("Original frame resume identity differs")
+        if a.paid_trial and record.get("paid_trial_recovery",{}).get("parent_manifest_sha256")!=a.paid_manifest_sha256:
+            raise ValueError("Different recovered parent manifest")
+    elif a.paid_trial:
+        record=recover_paid_trial(a.paid_trial,a.paid_manifest_sha256,scripts,out,identity)
     else:
         record=dict(identity=identity,stages=[],complete_original_frame=False,actual_surface_support_paid=False,closed_surface_complete=False)
         write(book,record)
