@@ -2,7 +2,8 @@
 
 The routines act on six derivatives of a SINGLE physical immersion. Repeated
 labels used for a scalar shell must be independently registered at a common
-spatial radius. No inference about other Cartesian deformations is made.
+spatial radius. No inference about other Cartesian deformations is made. For the flow theorem see
+results/R938-a-transverse-flow-certifies-the-entire-signed-normal-tube-of-a-closed-surface.md.
 """
 import numpy as np
 
@@ -74,13 +75,20 @@ def curvature_window(d,psi,b,accel,r):
     bad=pivot<-tol;undec=(np.abs(pivot)<=tol)
     den1=np.maximum(slack_plus,tol);den2=np.maximum(slack_minus,tol)
     low=-k*G1+cross**2/den1-a;high=k*G1-cross**2/den2-a
-    van=np.abs(dp)<1e-13
-    bad|=van&((low>1e-10)|(high< -1e-10))
-    undec|=van&(np.minimum(abs(low),abs(high))<1e-10)
-    bad|=(low>high+tol)
-    valid=~van;ll=np.full(len(s),-np.inf);hh=-ll.copy()
-    ll[valid]=np.minimum(low[valid]/dp[valid],high[valid]/dp[valid])
-    hh[valid]=np.maximum(low[valid]/dp[valid],high[valid]/dp[valid])
+    van=dp==0
+    settled=pivot>tol
+    uncertain_basis=d['stationary']&(d['h']>0)
+    settled&=~uncertain_basis
+    undec|=uncertain_basis
+    bad|=settled&van&((low>1e-10)|(high< -1e-10))
+    undec|=settled&van&(np.minimum(abs(low),abs(high))<1e-10)
+    bad|=settled&(low>high+tol)
+    valid=(~van)&settled
+    ll=np.full(len(s),-np.inf,np.longdouble);hh=-ll.copy()
+    q1=np.asarray(low[valid],np.longdouble)/np.asarray(dp[valid],np.longdouble)
+    q2=np.asarray(high[valid],np.longdouble)/np.asarray(dp[valid],np.longdouble)
+    ll[valid]=np.minimum(q1,q2)
+    hh[valid]=np.maximum(q1,q2)
     ia=int(ll.argmax());ib=int(hh.argmin());lo=float(ll[ia]);hi=float(hh[ib])
     # Recover physical principal curvatures without diagonalizing in a
     # distorted coordinate chart.
