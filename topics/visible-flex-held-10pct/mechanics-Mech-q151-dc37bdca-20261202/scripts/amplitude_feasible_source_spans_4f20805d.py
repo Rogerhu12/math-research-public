@@ -218,7 +218,8 @@ def source_identity(args, plan, detail, xs, geom, rule, blocks_, ts):
     if len(xs)!=25 or len(detail['states'])!=25:
         raise ValueError('Incomplete prescribed F90 ray')
     for i,(s,x) in enumerate(zip(detail['states'],xs,strict=True)):
-        if (s['index']!=i or s['ordinal']!=200+i or s['x_sha256']!=plan['state_x_sha256'][i]
+        expected_parent = plan['state_x_sha256'][i-1] if i else 'initial-from-full-90'
+        if (s['parent']!=expected_parent or s['index']!=i or s['ordinal']!=200+i or s['x_sha256']!=plan['state_x_sha256'][i]
                 or sha(np.ascontiguousarray(x).tobytes())!=s['x_sha256'] or x.shape!=(576,)):
             raise ValueError(f'Frozen path field identity differs at segment {i}')
         records.append({k:s[k] for k in ('ordinal','index','parent','npz_sha256','x_sha256')})
@@ -257,11 +258,20 @@ def summarize(a, ts, reference):
     low,high = [reduced(values,L,m) for m in (n//2,n)]
     first = high['segment_summary'][0]
     own = high['starting_F90_J']
+    bound = high['upper_max_on_quadrature_J']
+    roundoff = 128*np.finfo(float).eps*max(abs(reference),abs(bound))
+    derivative_defect = []
+    for item,curve in zip(high['segment_summary'],d,strict=True):
+        scale=max(float(np.max(abs(curve))),abs(item['E_end_J']-item['E_start_J']))
+        error=item['derivative_integral_defect_J']
+        derivative_defect.append(dict(abs_J=error,scale_J=scale,relative=error/scale if scale else None))
     return dict(temporal=[low,high],component_endpoint_join_max_J=jump,
                 min_area_ratio=a['area_min'].tolist(),min_outward_radial_mm=a['radial_min'].tolist(),
                 F90_jet_abs=a['jet_max'].tolist(),F90_jet_scale=a['jet_scale'].tolist(),
                 component_order=list(COLUMNS),accepted_F90_J=reference,F90_read_minus_reference_J=own-reference,
-                finite_t_upper_minus_accepted_F90_J=high['upper_max_on_quadrature_J']-reference,
+                finite_t_upper_minus_accepted_F90_J=bound-reference,finite_t_upper_minus_same_rule_F90_J=bound-own,
+                reference_roundoff_allowance_J=float(roundoff),finite_rule_under_accepted_reference=bool(bound<=reference+roundoff),
+                normalized_integrated_derivative_defects=derivative_defect,
                 first_link_start_components=values[0,0].tolist(),first_link_end_components=values[0,-1].tolist(),
                 first_link_d_total_sample_J=d[0].tolist(),first_link_d_total_upper_J=first['dE_dt_upper_J'],
                 first_link_all_intervals_nonincreasing=first['dE_dt_upper_J']<=0,
@@ -299,7 +309,11 @@ def complete(folder,n):
         raise ValueError(f'Incomplete level: {folder}')
     if sha(canonical(ident['common']))!=ident['common_sha256'] or sha(canonical(ident['rule']))!=ident['rule_sha256']:
         raise ValueError('Source or quadrature identity differs')
-    return ident,a,doc['summary'],parent
+    ts=np.asarray(ident['common']['t'],dtype=float)
+    verified=summarize(a,ts,ident['common']['F90_J'])
+    if canonical(verified)!=canonical(doc['summary']):
+        raise ValueError('Terminal summary differs from its complete cumulative source')
+    return ident,a,verified,parent
 
 
 def differences(x,y):
@@ -346,7 +360,8 @@ def compare(args,plan,old):
     for key in ('max_upper_J','dE_dt_upper_J','derivative_integral_defect_J'):
         v=[[s[key] for s in z['temporal'][-1]['segment_summary']] for z in (sa,sb)]
         pairs.append((key,*v))
-    fields = ('F90_read_minus_reference_J','finite_t_upper_minus_accepted_F90_J','first_link_end_components',
+    fields = ('F90_read_minus_reference_J','finite_t_upper_minus_accepted_F90_J','finite_t_upper_minus_same_rule_F90_J',
+              'finite_rule_under_accepted_reference','first_link_end_components',
               'first_link_d_total_upper_J','first_link_d_total_sample_J','first_link_all_intervals_nonincreasing')
     source = plan['prior_summary']
     summary=dict(coarse=coarse,fine=fine,sealed_prefix_sha256=[px,py],
