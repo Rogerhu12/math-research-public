@@ -6,16 +6,28 @@ const id=original.ids,old313="d73591152cb7d32f6d80f84b0a6c71625689e4d3f30bcae237
 function read(p,h){const b=fs.readFileSync(p);if(h&&hash(b)!==h)throw Error("Physical input identity: "+p);return JSON.parse(b);}
 function save(p,w){fs.writeFileSync(p+".new",JSON.stringify(w)+"\n");fs.renameSync(p+".new",p);}
 function jet(w){return hash(words(w.jets.flat(2)));}
+// The pinned scientific fields are the parsed JSON files used by every verifier.
+// JSON canonicalizes -0 to +0; retain both identities and reject every other change.
+function saveField(p,w,expected){
+ const before=w.jets.flat(2);if(!before.every(Number.isFinite))throw Error("Nonfinite field");
+ save(p,w);const z=read(p),after=z.jets.flat(2);let signedZeros=0;
+ if(before.length!==after.length)throw Error("Changed serialized field shape");
+ for(let i=0;i<before.length;i++)if(!Object.is(before[i],after[i])){
+  if(!Object.is(before[i],-0)||!Object.is(after[i],0))throw Error("Nonzero JSON word change");signedZeros++;
+ }
+ const receipt={memory_jet:jet(w),stored_jet:jet(z),negative_zero_words:signedZeros,expected_stored_jet:expected};save(p.replace(/\.json$/,"-identity.json"),receipt);
+ if(receipt.stored_jet!==expected)throw Error("Original stored jet "+receipt.stored_jet);return z;
+}
 function run(action,root,out){
  const p=x=>path.join(root,"parameters",x),f=k=>path.join(out,k+".json");
  const raw=read(p("keep-shared-cap/raw-100.json"),id.raw),geo=read(p("null-original-returns/keep/annulus-final.json"),id.geo);
  if(action==="base"){
   const c=read(p("keep-shared-cap/joint-988d-free-equator-axes-cap.json"),id.ctrl),s=read(p("keep-shared-shoulder/joint-cbb-free-equator-axes.json"),id.signed);
-  const w=original.generate(raw,geo,c,s);save(f("313"),w);if(jet(w)!==old313)throw Error("Original 313 jet "+jet(w));return;
+  const w=original.generate(raw,geo,c,s);saveField(f("313"),w,old313);return;
  }
  if(action==="tune"){
   const w=read(f("313"));if(jet(w)!==old313)throw Error("Wrong 313 source");
-  const z=tuned.generate(w,raw,geo,"988d");save(f("626"),z);if(jet(z)!==old626)throw Error("Original 626 jet "+jet(z));
+  const z=saveField(f("626"),tuned.generate(w,raw,geo,"988d"),old626);
   save(f("626-edge"),{metric:id.geo,canonical:id.canonical,jet:old626,radial:z.radial.at(-1),base:z.base,inner:z.inner,outer:z.outer,first:z.jets[0],last:z.jets.at(-1)});return;
  }
  if(action==="outer"){
@@ -33,13 +45,15 @@ function run(action,root,out){
  if(action==="bisect"){
   const w=read(f("626"));if(jet(w)!==old626)throw Error("Wrong marked fine field");
   const seed=tuned.bisectTrial({rat:w.radial,jets:w.jets}),next=eq.collocationTrial(seed,raw,geo,kernel,{angles:256,steps:24}),z={...w,radial:seed.rat,jets:next.jets,bisection:{source:jet(w),history:next.history}};
-  if(z.radial.length!==1253||!z.jets[0][0].every((a,k)=>Object.is(a,w.jets[0][0][k]))||!z.jets.at(-1)[0].every((a,k)=>Object.is(a,w.jets.at(-1)[0][k])))throw Error("Changed heights");
-  save(f("1252"),z);save(f("1252-edge"),{canonical:id.canonical,jet:jet(z),base:z.base,radial:z.radial.at(-1),first:z.jets[0],last:z.jets.at(-1),outer:z.outer});return;
+  if(!z.jets.flat(2).every(Number.isFinite))throw Error("Nonfinite refinement");
+  save(f("1252"),z);const stored=read(f("1252"));
+  if(stored.radial.length!==1253||!stored.jets[0][0].every((a,k)=>Object.is(a,w.jets[0][0][k]))||!stored.jets.at(-1)[0].every((a,k)=>Object.is(a,w.jets.at(-1)[0][k])))throw Error("Changed heights");
+  save(f("1252-edge"),{canonical:id.canonical,jet:jet(stored),base:stored.base,radial:stored.radial.at(-1),first:stored.jets[0],last:stored.jets.at(-1),outer:stored.outer});return;
  }
  if(action==="verify"){
   const z=read(f("1252"));if(z.bisection.source!==old626||z.radial.length!==1253||z.canonical!==id.canonical)throw Error("Wrong third level");const out=spatial.transfer(z,raw,geo);out.target=id.canonical;out.stages=z.bisection;save(f("1252-spatial"),out);console.log(JSON.stringify(out));return;
  }
  throw Error("Expected base, tune, bisect or verify");
 }
-module.exports={run};
+module.exports={run,saveField};
 if(require.main===module){const [action,out]=process.argv.slice(2);run(action,__dirname,out);}
