@@ -1,0 +1,24 @@
+{
+  "jobs": [
+    {
+      "name": "source-H060-K57-three-anchors-local-meridian-L1",
+      "script": "amplitude_local_meridian_anchors_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_three_anchors_local_meridian_4f20805d.json",
+        "--plan-sha",
+        "1574517895d7a595fbe92f85cb5c98e0595af26545989680e73ffca06673c9be",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
+      ]
+    }
+  ]
+}

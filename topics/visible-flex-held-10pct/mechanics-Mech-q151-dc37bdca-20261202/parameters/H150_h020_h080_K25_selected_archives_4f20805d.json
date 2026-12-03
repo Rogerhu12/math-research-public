@@ -1,0 +1,54 @@
+{
+  "schema": "q151-only-new-H020-H080-K25-original-archives-v1",
+  "run": "46931697963",
+  "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+  "grid": [
+    64,
+    128,
+    25,
+    5
+  ],
+  "reference": "results/runs/46709564962/phase-fine/phase_summary_n512_g4.json",
+  "reference_sha256": "12a629540698aae0c058220f24a614842cf926a8f05fb21e01b12b3be7e00071",
+  "reducers": {
+    "scripts/free_paths_recover_returned_case_4f20805d.py": "b8d7e7712a2a66982b314512e531ef0c840b4a3010403c974a6dc24b91765bcf",
+    "scripts/amplitude_case_summary_4f20805d.mjs": "638d3aa0b1206743523f193176395cfc1b53848bbfde0d6d2b96b5ef92bf787f",
+    "scripts/free_paths_D150_first_reception_4f20805d.py": "827787d1290922b95055f45e03169e6f01e711e160619f6910e39eeb68eaad7d",
+    "scripts/free_paths_H150_K25_dual_reception_4f20805d.py": "e1314ab8fb7ae2febddafe1a4de5611bae98eebcdca0d070d7c5b58226c990c3",
+    "scripts/returned_H040_K25_and_A30_K21_4f20805d.py": "4117c4ae2cf055ab67e998d3a260b6401db2e15cee7919d94bb0446d97a5b4e3"
+  },
+  "cases": [
+    {
+      "tag": "h020",
+      "case": "free-all-H150-h020-K25",
+      "publication": "ab521ab8d4399db46cf9d4d3cb2f5bcf44529497",
+      "receipt_path": "results/runs/46931697963/extension-1-free-all-H150-h020-K25/run.json",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "h_mm": 0.2,
+      "job_id": 143649483076,
+      "artifact_id": 15701916697,
+      "artifact_bytes": 3822880,
+      "artifact_sha256": "203819e44e293793fc2fc7248f7be637cdc1c5f9882d33bcbccd30f6009339f5",
+      "artifact_created_utc": "2026-12-03T08:47:37Z",
+      "producer_status_sha256": "548db1ba44a8d2da7369e645df7b7208f0733e3164b001c54439d6c621a0e570",
+      "own_native_C0_check_mm": 8.977425345094577
+    },
+    {
+      "tag": "h080",
+      "case": "free-all-H150-h080-K25",
+      "publication": "c282eb3b1e2f4a87179f5c34120545ca86509f1b",
+      "receipt_path": "results/runs/46931697963/extension-1-free-all-H150-h080-K25/run.json",
+      "run": "46931697963",
+      "revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "h_mm": 0.8,
+      "job_id": 143649483056,
+      "artifact_id": 15700867452,
+      "artifact_bytes": 3821986,
+      "artifact_sha256": "46a3b07cb2d0c682d6918743edf59aa8a3b6a77eb6ad6107743b3b92dfd4503b",
+      "artifact_created_utc": "2026-12-03T08:41:17Z",
+      "producer_status_sha256": "dc3c6c94c56df9aa15486e624b915c0d83ae8500fc39c120cc8fde995071103c",
+      "own_native_C0_check_mm": 8.977425345094577
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "schema": "q151-H040-K25-payloads-and-native-curves-receipt-v1",
+  "producer": "47069575178/1/H010-F3p75-K41-theta256-and-original-two-archive-reception/15701599829/9abe35c350bb687469d70b2cba817c42b128b1e8944ea9c84ea005511016aa24",
+  "original_zip": "491a30a7021beac08fa31c5919d0b6670251c5665a1400cfe27ba827d5508879",
+  "source_run_sha256": "9172c164e8405614a8858e4df9d48ca94c7fc707d555a7ccbb8afea891ab4138",
+  "verified_members": 405,
+  "verified_npz": 396,
+  "verified_payloads": 1188,
+  "verified_parent_links": 396,
+  "verified_chains": 11,
+  "original_registered_space": {
+    "size": "H150",
+    "h_mm": 0.4,
+    "scale": 1,
+    "nr": 64,
+    "nt": 128,
+    "K": 25,
+    "M": 5,
+    "n_coeff": 840,
+    "raw_angles_deg": [
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135,
+      150,
+      165
+    ],
+    "C0_mm": 8.977425345094577
+  },
+  "stationarity_gates": {
+    "amplitude": {
+      "native_stationary": 250,
+      "fine_stationary": 2,
+      "producer_global": 34,
+      "producer_regional": 234,
+      "producer_all_three": 2,
+      "strict_fine_global_pass": 33,
+      "strict_fine_global_fail": 217,
+      "strict_fine_global_undefined": 0,
+      "strict_global_and_producer_region_and_fine": 1
+    },
+    "cycle": {
+      "native_stationary": 146,
+      "fine_stationary": 4,
+      "producer_global": 28,
+      "producer_regional": 122,
+      "producer_all_three": 4,
+      "strict_fine_global_pass": 24,
+      "strict_fine_global_fail": 122,
+      "strict_fine_global_undefined": 0,
+      "strict_global_and_producer_region_and_fine": 0
+    }
+  },
+  "actual_zero_minus_native_well": {
+    "membrane_J": {
+      "coarse": 0.00003971323291235027,
+      "fine": 0.00003971338826514259,
+      "absolute_difference": 1.5535279231657442e-10,
+      "relative_to_fine": 0.000003911849356176224,
+      "native": 0.0000397132329122869
+    },
+    "bending_J": {
+      "coarse": 0.0029868857013333923,
+      "fine": 0.0029880055461742154,
+      "absolute_difference": 0.0000011198448408231143,
+      "relative_to_fine": 0.00037478004090619647,
+      "native": 0.0029868857013299974
+    },
+    "shell_J": {
+      "coarse": 0.0030265989342457417,
+      "fine": 0.003027718934439358,
+      "absolute_difference": 0.000001120000193616244,
+      "relative_to_fine": 0.00036991550994928604,
+      "native": 0.0030265989342422844
+    }
+  },
+  "physical_case_converged": false,
+  "new_field_integrations": 0,
+  "new_equilibrium_solves": 0,
+  "official_case_outputs": {
+    "results/runs/47069575178/extension-1-H010-F3p75-K41-theta256-and-original-two-archive-reception/output/originals/h040/free_shell_H150_h040_K25_archive_audit_4f20805d.json": {
+      "bytes": 33156,
+      "sha256": "893233f19cc1ef12a5f9bcd3a893f0606491648f101cd37585d0835fdc41f45e"
+    },
+    "results/runs/47069575178/extension-1-H010-F3p75-K41-theta256-and-original-two-archive-reception/output/originals/h040/free_shell_H150_h040_K25_curves_4f20805d.csv": {
+      "bytes": 86536,
+      "sha256": "9317690db97651dd2404a348380d6232e0cf02af421398ce6292e74269c339dc"
+    },
+    "results/runs/47069575178/extension-1-H010-F3p75-K41-theta256-and-original-two-archive-reception/output/originals/h040/free_shell_H150_h040_K25_gates_4f20805d.csv": {
+      "bytes": 62533,
+      "sha256": "3d3fc07628a7bdb7914c21eb8872d864bb2448fb278ea3bc5bd56d93e41945db"
+    },
+    "results/runs/47069575178/extension-1-H010-F3p75-K41-theta256-and-original-two-archive-reception/output/originals/h040/free_shell_H150_h040_K25_summary_4f20805d.json": {
+      "bytes": 39449,
+      "sha256": "60a0ab81c053769179c7116792257b4f8a0eb32d745c4ebcac4ea551aae2ca19"
+    }
+  }
+}

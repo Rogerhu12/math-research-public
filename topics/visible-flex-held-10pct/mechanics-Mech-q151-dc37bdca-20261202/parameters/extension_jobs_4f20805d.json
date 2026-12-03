@@ -1,15 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Correct the actual independently selected surface-peak field using its saved physical frame and source gradient. Check theta256 only on the actual F3.75 state, correcting only if nonstationary. The first H040/K25 and alpha30/K21 archive receptions are read-only companions.",
+  "purpose": "Continue only actual parents: the corrected outgoing80 contact field on finer finger quadrature; the three signed H060 K57 anchors in a measured local meridian space; and the authenticated original alpha30/K21 fold center on G3 then G5. Already accepted native solves are not repeated. Three newly returned original archives are read-only companions of the fold job.",
   "source_parameters": [
-    "parameters/contact_F15_nonstationary_surface_peak80_G5_4f20805d.json",
-    "parameters/H010_F3p75_theta256_and_native_reception_job_4f20805d.json",
-    "parameters/H040_K25_A30_K21_first_reception_4f20805d.json"
+    "parameters/contact_F15_outgoing80_stationary_grid_parent_4f20805d.json",
+    "parameters/amplitude_H060_three_anchors_local_meridian_4f20805d.json",
+    "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+    "parameters/H150_h020_h080_K25_selected_archives_4f20805d.json",
+    "parameters/contact_h040_compliant_free_returned_archive_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-F15-outgoing80-source-correction-from-saved-frame",
-      "script": "contact_F15_physical_peak_correct_4f20805d.py",
+      "name": "contact-F15-outgoing80-finer-finger-quadrature",
+      "script": "contact_F15_peak_contact_axis_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -18,22 +20,24 @@
         "--out",
         "{out}",
         "--parent-plan",
-        "{task}/parameters/contact_F15_nonstationary_surface_peak80_G5_4f20805d.json",
+        "{task}/parameters/contact_F15_outgoing80_stationary_grid_parent_4f20805d.json",
         "--parent-plan-sha256",
-        "6e6177b9b0d2dd936e79be714fc0e3c885ff9bf01450dbcef1c16225eea5d163",
+        "efd97646ea4b831ee3c76c5be624ba52eb48b1b8003d98263639ea8285b70d6a",
+        "--fine-radial",
+        "96",
+        "--fine-angular",
+        "3072",
         "--kernel-cache-mib",
         "6500",
         "--tile-rings",
         "4",
         "--minutes",
-        "270",
-        "--state",
-        "outgoing_80"
+        "270"
       ]
     },
     {
-      "name": "H010-F3p75-K41-theta256-and-original-two-archive-reception",
-      "script": "amplitude_phase_F3p75_theta256_4f20805d.py",
+      "name": "source-H060-K57-three-anchors-local-meridian-L1",
+      "script": "amplitude_local_meridian_anchors_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -42,13 +46,49 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_branch_source_H010_phase5_4f20805d.json",
+        "parameters/amplitude_H060_three_anchors_local_meridian_4f20805d.json",
         "--plan-sha",
-        "d4de1a302f09263de1d4b0891358d37ea15cad59d0b743a629fc8ed5c9ab4e31",
-        "--reception-plan",
-        "parameters/H040_K25_A30_K21_first_reception_4f20805d.json",
-        "--reception-plan-sha",
-        "6bf33b7d014c447f7f8ef5a274bfe1cd699d78619438d77db1dd6df7de700819"
+        "1574517895d7a595fbe92f85cb5c98e0595af26545989680e73ffca06673c9be",
+        "--minutes",
+        "255",
+        "--max-steps",
+        "55"
+      ]
+    },
+    {
+      "name": "fold-source-a30-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+        "--plan-sha",
+        "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+        "--K",
+        "21",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--fast-inner-steps",
+        "24",
+        "--pair-rules",
+        "--minutes",
+        "255",
+        "--native-paths-plan",
+        "{task}/parameters/H150_h020_h080_K25_selected_archives_4f20805d.json",
+        "--native-paths-plan-sha",
+        "670ab584cfb6e1cc2ab23c30e9eaa9c48546677de24469b2fb0e2df419d895eb",
+        "--held-archive-plan",
+        "{task}/parameters/contact_h040_compliant_free_returned_archive_4f20805d.json",
+        "--held-archive-plan-sha",
+        "daa97b4bc83bc4da9d31a745214c7824f8b8c088156eb5fea6d2cd6ff2476a74"
       ]
     }
   ]

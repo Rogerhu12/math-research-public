@@ -1,0 +1,58 @@
+{
+  "schema": "q151-H060-local-meridian-source-shoulder-anchors-v1",
+  "locator": "47067350701/1/read-H060-K49-K57-G5-meridian-locations-three-anchors/15700420633/e5d1bef3ab5c016c6e3248f02c8b7662cf907b01679dc8f4d5063387dba896e9",
+  "locator_document_sha256": "53cbb112144ab7dbf247ea1307a0edef0ad6bf50dce20af5e9b29754922b4bc4",
+  "locator_panel_sha256": "21a6434866a71f5b11dff06f2d81266c9cb8e83de829896dad1f880727e26fad",
+  "positive_source_shoulder_knots": [
+    0,
+    0.006387367619118162,
+    0.011177893333456784,
+    0.020758944762134027,
+    0.027096663370528216,
+    0.043838678865351415,
+    0.07664841142941795,
+    0.10539156571544969
+  ],
+  "cases": [
+    {
+      "57": {
+        "producer": "47060890303/1/source-H060-full90-K49-to-K57/15698000855/0b7e134d335919aa69a331edfc518e058b0cc080c662fdcb0d0759dfc5e73564",
+        "document": "full90_K57_equilibrium.json",
+        "receipt_sha256": "ce86a60a61c2c0969a917d682e9522b4d867a6a586ae87107d6d5be36910ab0f",
+        "document_sha256": "f51826e0cc9374fae2a88187f7bee88e4a1030e8b9ccb36e398c9e24d603a387",
+        "npz_sha256": "94bb44ac691844c3109b9f607cd7939b2e72a5e96e0aa9ba4eb6227afbb6bac7",
+        "x_sha256": "49ae6b66c3a57a92ca76232afa5b677f8f36cbd6686595f3a9b50495dc1d0dd3"
+      },
+      "name": "full90",
+      "degree": 90,
+      "target_mm": 8.977422205948898
+    },
+    {
+      "57": {
+        "producer": "47060890303/1/source-H060-well30-K49-to-K57/15698995067/3d5ad057d1a89556cbb9be82c2aa428b694f27b150f31cac3d7de32b15d82303",
+        "document": "branch_levels.json",
+        "receipt_sha256": "190efad26b7d1920678088ddc7a5ff279ae52dd7d86fad24f980063fdd2160bb",
+        "document_sha256": "62c4c3366ad6c03d905d089c8ad22c379e8d07babd67a1348dfd67af9768b29f",
+        "npz_sha256": "2c6a7036e8bee9ac146d0ac6e84034c3be1bba2d8984dd33bde9f3c0997992c9",
+        "x_sha256": "f77629255b6f6464e63bf0aec6a1288324639630456d55dcf2e3209209a9f96f"
+      },
+      "name": "well30",
+      "degree": 30,
+      "target_mm": null
+    },
+    {
+      "57": {
+        "producer": "47060890303/1/source-H060-zero90-K49-to-K57/15697704963/86d5258a48dea7a98756911d73c37a649332c9ae95f6bde978244f861046ab31",
+        "document": "branch_levels.json",
+        "receipt_sha256": "69a265670d2479db4c45cfac280c7493b866200a9b8e5f8a52e882774c66ca2a",
+        "document_sha256": "437c5337527a7481a41da5ddc77881765468f70d4c30214a2c369a1b40da5bb6",
+        "npz_sha256": "ded560c9d9b30a6034ff76672a86f207408194cc43cb84c903d037c84ab64d22",
+        "x_sha256": "1ff70757301af2916f19ae62cd6f37979c575cc6156ea19c8df98361051187a1"
+      },
+      "name": "zero90",
+      "degree": 90,
+      "target_mm": 0
+    }
+  ],
+  "selection": "Each K57 middle-strain maximum is in the first shoulder panel, the full90 surface maximum is near q=.03174 and its largest pointwise change is in q=.0830–.1054. Mirrored compact C2 cubic functions have no kinematic clamping, no q=0 cut and no ring/slope constraints. Farther pointwise differences remain recorded."
+}

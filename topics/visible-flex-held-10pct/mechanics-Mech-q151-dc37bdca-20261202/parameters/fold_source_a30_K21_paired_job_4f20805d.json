@@ -1,0 +1,40 @@
+{
+  "jobs": [
+    {
+      "name": "fold-source-a30-K21-actual-native-G3-G5",
+      "script": "fold_source_native_angle_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/fold_source_a30_K21_actual_native_4f20805d.json",
+        "--plan-sha",
+        "3a0929bf37b1bb1f1286219a0d57f1abe763fe93d16a2031a26211d92edb850f",
+        "--K",
+        "21",
+        "--order",
+        "3",
+        "--mode",
+        "fold",
+        "--fetch-original",
+        "--fast-inner-steps",
+        "24",
+        "--pair-rules",
+        "--minutes",
+        "255",
+        "--native-paths-plan",
+        "{task}/parameters/H150_h020_h080_K25_selected_archives_4f20805d.json",
+        "--native-paths-plan-sha",
+        "670ab584cfb6e1cc2ab23c30e9eaa9c48546677de24469b2fb0e2df419d895eb",
+        "--held-archive-plan",
+        "{task}/parameters/contact_h040_compliant_free_returned_archive_4f20805d.json",
+        "--held-archive-plan-sha",
+        "daa97b4bc83bc4da9d31a745214c7824f8b8c088156eb5fea6d2cd6ff2476a74"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "schema": "q151-held-archived-cycle-spatial-peak-comparisons-v1",
+  "source_run": "47067350701",
+  "source_sha": "26e214359892b2eca348ad584aa619ffc2b0cdd8",
+  "job": 144117707804,
+  "artifact_id": 15702051234,
+  "zip_sha256": "a8400c72b8c8958abd8dad129ea3f15b98ae09aa3ca10aa31be06dab285dccfd",
+  "official_sha256": "c6992d648ea73aed4c8860cadb962ff078f58b7547bc1927970c5e43215b44a5",
+  "cases": {
+    "resume-contact-h020-compliant-free-L2": {
+      "input_sha256": {
+        "held_physical_loaded.csv": "7e90669bc01d9107bc55ce74ed146b365497a6ae5db95576e0a4e0872f6e8250",
+        "held_physical_release.csv": "02f480d2f262a922d4ca0da4870251d46947418d4835b37befddc093c6d40493"
+      },
+      "index_failures": {
+        "loaded": [
+          {
+            "index": 11,
+            "theta_deg": 55,
+            "control": "increasing",
+            "fields": [
+              "surface_max"
+            ]
+          },
+          {
+            "index": 47,
+            "theta_deg": 235,
+            "control": "increasing",
+            "fields": [
+              "surface_max"
+            ]
+          },
+          {
+            "index": 83,
+            "theta_deg": 305,
+            "control": "decreasing",
+            "fields": [
+              "surface_max"
+            ]
+          },
+          {
+            "index": 119,
+            "theta_deg": 125.00000000000001,
+            "control": "decreasing",
+            "fields": [
+              "surface_max"
+            ]
+          }
+        ],
+        "release": []
+      },
+      "envelopes": {
+        "loaded": {
+          "membrane_J": {
+            "coarse": {
+              "value": 0.002174859596738433,
+              "state": "loaded/115"
+            },
+            "fine": {
+              "value": 0.0021732164741360377,
+              "state": "loaded/115"
+            },
+            "abs_difference": 0.000001643122602395207,
+            "relative_to_fine": 0.0007560786612610372,
+            "within_two_percent": true
+          },
+          "bending_J": {
+            "coarse": {
+              "value": 0.00683669269068046,
+              "state": "loaded/56"
+            },
+            "fine": {
+              "value": 0.006850197364228269,
+              "state": "loaded/56"
+            },
+            "abs_difference": 0.000013504673547808793,
+            "relative_to_fine": 0.001971428388082685,
+            "within_two_percent": true
+          },
+          "shell_J": {
+            "coarse": {
+              "value": 0.007161846213828298,
+              "state": "loaded/128"
+            },
+            "fine": {
+              "value": 0.007175150298353605,
+              "state": "loaded/128"
+            },
+            "abs_difference": 0.000013304084525306466,
+            "relative_to_fine": 0.0018541889677710574,
+            "within_two_percent": true
+          },
+          "middle_abs": {
+            "coarse": {
+              "value": 0.002930919176113681,
+              "state": "loaded/115"
+            },
+            "fine": {
+              "value": 0.0029313825405573486,
+              "state": "loaded/115"
+            },
+            "abs_difference": 4.633644436675445e-7,
+            "relative_to_fine": 0.00015807027477875483,
+            "within_two_percent": true
+          },
+          "exterior_abs": {
+            "coarse": {
+              "value": 0.0038139360732128624,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.003814329412027374,
+              "state": "loaded/13"
+            },
+            "abs_difference": 3.9333881451161096e-7,
+            "relative_to_fine": 0.0001031213542467863,
+            "within_two_percent": true
+          },
+          "interior_abs": {
+            "coarse": {
+              "value": 0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          },
+          "surface_min": {
+            "coarse": {
+              "value": -0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": -0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          },
+          "surface_max": {
+            "coarse": {
+              "value": 0.003843485657420803,
+              "state": "loaded/18"
+            },
+            "fine": {
+              "value": 0.003892907631462124,
+              "state": "loaded/18"
+            },
+            "abs_difference": 0.00004942197404132114,
+            "relative_to_fine": 0.012695388311270797,
+            "within_two_percent": true
+          },
+          "surface_abs": {
+            "coarse": {
+              "value": 0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          }
+        },
+        "increasing": {
+          "membrane_J": {
+            "coarse": {
+              "value": 0.0021748594645399056,
+              "state": "loaded/7"
+            },
+            "fine": {
+              "value": 0.0021732163428808027,
+              "state": "loaded/7"
+            },
+            "abs_difference": 0.0000016431216591028877,
+            "relative_to_fine": 0.0007560782728721685,
+            "within_two_percent": true
+          },
+          "bending_J": {
+            "coarse": {
+              "value": 0.00683669269068046,
+              "state": "loaded/56"
+            },
+            "fine": {
+              "value": 0.006850197364228269,
+              "state": "loaded/56"
+            },
+            "abs_difference": 0.000013504673547808793,
+            "relative_to_fine": 0.001971428388082685,
+            "within_two_percent": true
+          },
+          "shell_J": {
+            "coarse": {
+              "value": 0.00716183735550746,
+              "state": "loaded/56"
+            },
+            "fine": {
+              "value": 0.007175141442378717,
+              "state": "loaded/56"
+            },
+            "abs_difference": 0.000013304086871257156,
+            "relative_to_fine": 0.001854191583273731,
+            "within_two_percent": true
+          },
+          "middle_abs": {
+            "coarse": {
+              "value": 0.0029309187699457354,
+              "state": "loaded/7"
+            },
+            "fine": {
+              "value": 0.0029313821379817508,
+              "state": "loaded/7"
+            },
+            "abs_difference": 4.633680360153179e-7,
+            "relative_to_fine": 0.00015807152196620317,
+            "within_two_percent": true
+          },
+          "exterior_abs": {
+            "coarse": {
+              "value": 0.0038139360732128624,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.003814329412027374,
+              "state": "loaded/13"
+            },
+            "abs_difference": 3.9333881451161096e-7,
+            "relative_to_fine": 0.0001031213542467863,
+            "within_two_percent": true
+          },
+          "interior_abs": {
+            "coarse": {
+              "value": 0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          },
+          "surface_min": {
+            "coarse": {
+              "value": -0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": -0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          },
+          "surface_max": {
+            "coarse": {
+              "value": 0.003843485657420803,
+              "state": "loaded/18"
+            },
+            "fine": {
+              "value": 0.003892907631462124,
+              "state": "loaded/18"
+            },
+            "abs_difference": 0.00004942197404132114,
+            "relative_to_fine": 0.012695388311270797,
+            "within_two_percent": true
+          },
+          "surface_abs": {
+            "coarse": {
+              "value": 0.004384385050305864,
+              "state": "loaded/13"
+            },
+            "fine": {
+              "value": 0.004384413157697581,
+              "state": "loaded/13"
+            },
+            "abs_difference": 2.8107391717054064e-8,
+            "relative_to_fine": 0.000006410753436342278,
+            "within_two_percent": true
+          }
+        },
+        "decreasing": {
+          "membrane_J": {
+            "coarse": {
+              "value": 0.002174859596738433,
+              "state": "loaded/115"
+            },
+            "fine": {
+              "value": 0.0021732164741360377,
+              "state": "loaded/115"
+            },
+            "abs_difference": 0.000001643122602395207,
+            "relative_to_fine": 0.0007560786612610372,
+            "within_two_percent": true
+          },
+          "bending_J": {
+            "coarse": {
+              "value": 0.006836691989028679,
+              "state": "loaded/92"
+            },
+            "fine": {
+              "value": 0.006850196660048681,
+              "state": "loaded/92"
+            },
+            "abs_difference": 0.000013504671020001836,
+            "relative_to_fine": 0.001971428221727267,
+            "within_two_percent": true
+          },
+          "shell_J": {
+            "coarse": {
+              "value": 0.007161846213828298,
+              "state": "loaded/128"
+            },
+            "fine": {
+              "value": 0.007175150298353605,
+              "state": "loaded/128"
+            },
+            "abs_difference": 0.000013304084525306466,
+            "relative_to_fine": 0.0018541889677710574,
+            "within_two_percent": true
+          },
+          "middle_abs": {
+            "coarse": {
+              "value": 0.002930919176113681,
+              "state": "loaded/115"
+            },
+            "fine": {
+              "value": 0.0029313825405573486,
+              "state": "loaded/115"
+            },
+            "abs_difference": 4.633644436675445e-7,
+            "relative_to_fine": 0.00015807027477875483,
+            "within_two_percent": true
+          },
+          "exterior_abs": {
+            "coarse": {
+              "value": 0.003813935688513308,
+              "state": "loaded/121"
+            },
+            "fine": {
+              "value": 0.0038143290231681132,
+              "state": "loaded/121"
+            },
+            "abs_difference": 3.933346548051775e-7,
+            "relative_to_fine": 0.0001031202742123386,
+            "within_two_percent": true
+          },
+          "interior_abs": {
+            "coarse": {
+              "value": 0.004384382191027585,
+              "state": "loaded/121"
+            },
+            "fine": {
+              "value": 0.004384410379771514,
+              "state": "loaded/121"
+            },
+            "abs_difference": 2.8188743928479754e-8,
+            "relative_to_fine": 0.000006429312378817232,
+            "within_two_percent": true
+          },
+          "surface_min": {
+            "coarse": {
+              "value": -0.004384382191027585,
+              "state": "loaded/121"
+            },
+            "fine": {
+              "value": -0.004384410379771514,
+              "state": "loaded/121"
+            },
+            "abs_difference": 2.8188743928479754e-8,
+            "relative_to_fine": 0.000006429312378817232,
+            "within_two_percent": true
+          },
+          "surface_max": {
+            "coarse": {
+              "value": 0.003843483086986069,
+              "state": "loaded/126"
+            },
+            "fine": {
+              "value": 0.003892904721544089,
+              "state": "loaded/126"
+            },
+            "abs_difference": 0.00004942163455802029,
+            "relative_to_fine": 0.012695310595327799,
+            "within_two_percent": true
+          },
+          "surface_abs": {
+            "coarse": {
+              "value": 0.004384382191027585,
+              "state": "loaded/121"
+            },
+            "fine": {
+              "value": 0.004384410379771514,
+              "state": "loaded/121"
+            },
+            "abs_difference": 2.8188743928479754e-8,
+            "relative_to_fine": 0.000006429312378817232,
+            "within_two_percent": true
+          }
+        },
+        "release": {
+          "membrane_J": {
+            "coarse": {
+              "value": 0.00009616675097181716,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0000961580857541244,
+              "state": "release/1"
+            },
+            "abs_difference": 8.665217692756006e-9,
+            "relative_to_fine": 0.00009011429069951445,
+            "within_two_percent": true
+          },
+          "bending_J": {
+            "coarse": {
+              "value": 0.0003659113403861649,
+              "state": "release/7"
+            },
+            "fine": {
+              "value": 0.00036645843441211794,
+              "state": "release/7"
+            },
+            "abs_difference": 5.470940259530324e-7,
+            "relative_to_fine": 0.0014929224560779853,
+            "within_two_percent": true
+          },
+          "shell_J": {
+            "coarse": {
+              "value": 0.0004620645001153212,
+              "state": "release/7"
+            },
+            "fine": {
+              "value": 0.00046260293004286585,
+              "state": "release/7"
+            },
+            "abs_difference": 5.384299275446426e-7,
+            "relative_to_fine": 0.0011639137856190199,
+            "within_two_percent": true
+          },
+          "middle_abs": {
+            "coarse": {
+              "value": 0.0007841806568882354,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0007843142531823581,
+              "state": "release/1"
+            },
+            "abs_difference": 1.335962941227285e-7,
+            "relative_to_fine": 0.00017033516040370426,
+            "within_two_percent": true
+          },
+          "exterior_abs": {
+            "coarse": {
+              "value": 0.0014048696843056766,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0014048798378423254,
+              "state": "release/1"
+            },
+            "abs_difference": 1.0153536648830133e-8,
+            "relative_to_fine": 0.0000072273345914226864,
+            "within_two_percent": true
+          },
+          "interior_abs": {
+            "coarse": {
+              "value": 0.0012303192869067756,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0012303192869067756,
+              "state": "release/1"
+            },
+            "abs_difference": 0,
+            "relative_to_fine": 0,
+            "within_two_percent": true
+          },
+          "surface_min": {
+            "coarse": {
+              "value": -0.0010398864509180584,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": -0.0010398927065510917,
+              "state": "release/1"
+            },
+            "abs_difference": 6.255633033282193e-9,
+            "relative_to_fine": 0.000006015652378243546,
+            "within_two_percent": true
+          },
+          "surface_max": {
+            "coarse": {
+              "value": 0.0014048696843056766,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0014048798378423254,
+              "state": "release/1"
+            },
+            "abs_difference": 1.0153536648830133e-8,
+            "relative_to_fine": 0.0000072273345914226864,
+            "within_two_percent": true
+          },
+          "surface_abs": {
+            "coarse": {
+              "value": 0.0014048696843056766,
+              "state": "release/1"
+            },
+            "fine": {
+              "value": 0.0014048798378423254,
+              "state": "release/1"
+            },
+            "abs_difference": 1.0153536648830133e-8,
+            "relative_to_fine": 0.0000072273345914226864,
+            "within_two_percent": true
+          }
+        }
+      },
+      "control_states": {
+        "loaded/115": {
+          "index": 115,
+          "theta_deg": 145,
+          "control": "decreasing",
+          "x_sha256": "98e2a7d8d2bed845f8a34ea8d8f46e4ca40e67f136e271cc2886a282e6645aec"
+        },
+        "loaded/56": {
+          "index": 56,
+          "theta_deg": 280,
+          "control": "increasing",
+          "x_sha256": "0f4d9249c1f79e02c125db0b417aa6dafce7265d40ceef0d2fc1f90238999396"
+        },
+        "loaded/128": {
+          "index": 128,
+          "theta_deg": 80,
+          "control": "decreasing",
+          "x_sha256": "ef77ae3ea7528f9e5195fb1203d513c3e3b62053f00ce56ce24989d2d0ace223"
+        },
+        "loaded/13": {
+          "index": 13,
+          "theta_deg": 65,
+          "control": "increasing",
+          "x_sha256": "f1a5a686c1cb2c01c795ceaa324a7163f4db7c81b0061281eb2fd5865034a657"
+        },
+        "loaded/18": {
+          "index": 18,
+          "theta_deg": 90,
+          "control": "increasing",
+          "x_sha256": "9985b49e8eb9b2586e65d9d4bb148a551091107a1987899e7b68e0b145759f79"
+        },
+        "loaded/7": {
+          "index": 7,
+          "theta_deg": 35,
+          "control": "increasing",
+          "x_sha256": "ebf87a2481f81702023f9fdac19d2cd2ce0404dce1c099f872cbe225e8721421"
+        },
+        "loaded/92": {
+          "index": 92,
+          "theta_deg": 260,
+          "control": "decreasing",
+          "x_sha256": "ded3df53b51c95e26267a28239e532fd8914ffd89177c16f1be0778c6ebd5311"
+        },
+        "loaded/121": {
+          "index": 121,
+          "theta_deg": 115,
+          "control": "decreasing",
+          "x_sha256": "af19144193bae136468adfca2603013da0fec7118d4c9ebcd476a84e11ccade0"
+        },
+        "loaded/126": {
+          "index": 126,
+          "theta_deg": 90,
+          "control": "decreasing",
+          "x_sha256": "0fc2d97af49cc2cbb72542e491c3e5740f4b7db8cc7e7cdeb41fcd35bd978e23"
+        },
+        "release/1": {
+          "index": 1,
+          "theta_deg": 45,
+          "control": "polar",
+          "x_sha256": "0165994c022cdade7eb83de1f9c7a2213805602c8b0ee990535b057296476b5c"
+        },
+        "release/7": {
+          "index": 7,
+          "theta_deg": 360,
+          "control": "polar",
+          "x_sha256": "f06ce67ce39f0bbe8ea7ea2f6525c80baf4b21de3a6871b3813ed8847c724af3"
+        }
+      }
+    }
+  },
+  "scope": "These maxima reselect the controlling saved state separately on each independent sampling grid; the source coefficients stay fixed. Energy, strain and stress equilibrium, hand force, penalty, displacement-space and continuous angular extrema are separate questions. The strain minima are the most compressive event across both physical surfaces."
+}
