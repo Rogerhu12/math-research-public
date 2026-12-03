@@ -57,7 +57,8 @@ def run(a):
         from contact_F15_nested_ritz_4f20805d import audit_field,contact_inclusion,pose_inclusion,embed
         from contact_F15_nested_ritz_4f20805d import coordinate_indices as old_indices,nested_tangent as old_tangent
         from contact_F15_ritz_order_map_4f20805d import coordinate_indices,nested_tangent
-        sources=loaded_sources(frozen,K12['frozen_model'],(FreeShell,Experiment,Contact,Q151Geometry),[])
+        model={Path(k).name:v for k,v in K12['frozen_model'].items() if k.startswith('scripts/') and k.endswith('.py')}
+        sources=loaded_sources(frozen,model,(FreeShell,Experiment,Contact,Q151Geometry),[])
         r['actual_module_sources']=sources;flush();check(sources['actual_files_match_signed'],'Wrong actual physical coefficients')
         p=argparse.Namespace(**K12['parameters']);theta=float(np.deg2rad(K12['theta_deg']))
         check((p.K,p.M,p.h,p.nr,p.nt,p.contact_radial,p.contact_angular,p.gap,p.end,p.penalty,p.gtol)==
