@@ -110,3 +110,7 @@
 
 
 - **已证明** [新 J12／转角平台真腰上的完整温和四次肩](results/R938-an-exact-full-J12-waist-shoulder-with-a-quantified-three-tenths-normal-strip.md)：固定 $p=1+t^4/64$，全圈 $0\le t\le.327$ 精确等距发展；正特征比较及梯度消去给续接，双侧全肩和真柱腰法向条带半径 .30，实际 $|\kappa|<2.79,D<2.83$。这是新输入，闭帽仍未给出。
+
+
+- [完整平柱腰唯一可能极轴](results/a-complete-flat-waist-fixes-the-only-possible-circle-axis-on-a-three-mirror-sphere.md)：三镜非圆球的候选圆轴离散为三个轴；完整开平柱的平移deck排其内部固定极，故原所有完整体只可取z轴。不是存在性定理。
+- [真实有限法图的整圈初值方程](results/R938-a-finite-normal-graph-and-an-angular-initial-value-problem-for-the-complete-cap-metric.md)：精确Schur和零扭闭式、每纬二维ODE/公共λ,k全圈相容、完整周期与极/夹紧退化条件。不是整帽可解证。
