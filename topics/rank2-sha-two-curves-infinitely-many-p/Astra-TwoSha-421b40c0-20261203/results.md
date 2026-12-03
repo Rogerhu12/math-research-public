@@ -375,3 +375,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R68：全深原普通迹的固定挠点留数下降](results/R68-all-depth-original-ordinary-trace-from-fixed-tame-residues.md)。已证明。从 #16 R49 的真实 U 坐标及原 I² 消差，逐 h 消去 generator/frame，七项固定留数数组精确给原 C_h；全部非零 étale 分点的和经分点函数和全局留数定理消去。两原 usual 均无限强迫每行原七项组合含 p^(3h)。
+
+
+- [R68补充：原双 Euler 因子与完整二维除性网格](results/R68-supplement-original-two-euler-factors-and-full-divisibility-grid.md)。已证明。真实 Cartier-dual frame 给唯一 λ_p；formal omission 和整个 étale 核的 exact-depth 分层精确给原两个 Euler，原全 I^(2+δ) 类使每个指定 k,l 系数含 p^((2+δ)h)。l=0 轴保留其 Euler，k=0 列单独算为零，不误用几何级数。
