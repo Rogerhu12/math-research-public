@@ -50,6 +50,19 @@ by the field errors and the unimodular formula. The program enumerates these bou
 
 ## Reproducible finite certificate and its scope
 
-The exact integer checker is [R376-all-frequency-gap.py](R376-all-frequency-gap.py). Its declared demonstration parameters are $M=1,16,256$. It checks the exact continued-fraction matrix and primitive polynomial, encloses every finite near-center in the indicated convergent basis, and covers every remaining frequency by the integer norm lattice. A dedicated public Actions workflow runs these inputs; the run number and output SHA-256 are recorded after completion. Recomputable raw outputs are not committed.
+The exact integer checker is [R376-all-frequency-gap.py](R376-all-frequency-gap.py). Its declared demonstration parameters are $M=1,16,256$. It checks the exact continued-fraction matrix and primitive polynomial, encloses every finite near-center in the indicated convergent basis, and covers every remaining frequency by the integer norm lattice. The dedicated public Actions workflow verified these inputs in [run 47218106975, workflow run 1](https://github.com/Rogerhu12/math-research-public/actions/runs/47218106975), at commit `cdb3599baec6e9cd456e98da835662d73dfcd8f0`; its result was success. Recomputable raw outputs are not committed.
 
 These numerical scan intervals are not asserted to lie beyond the presently nonquantitative starting threshold of the actual R358 half-line. The analytic positive-measure theorem applies to every sufficiently large interval that does lie there. Its complete diagonal gap does not by itself bound the finite Schur inverse, the genuine strong remainder, or the nonlinear output displacement required by R370.
+
+
+### Exact returned examples
+
+The script was invoked as `python3 topics/visible-flex-exact-nearby/results/R376-all-frequency-gap.py 1 16 256`. The SHA-256 of its three-line JSON output, independently recomputed from the retrieved Actions log, is `ad1be3d55d38a09f6e7b79cbe0fbb8d38d0e37feb9de0205b36866a5b31c028f`.
+
+| $M$ | $N$ | $b$ numerator, denominator $536870912$ | $g$ numerator, denominator $4194304$ | finite near-centers | high lattice intervals |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 4943326368 | -607742927 | 201700 | 276 | 108 |
+| 16 | 42018274128 | -8771005937 | 179588 | 1832 | 644 |
+| 256 | 635217438288 | -137627512305 | 176440 | 28648 | 9230 |
+
+For each exact dyadic $b$ in the table, all signed nonzero frequencies and all four Maslov sectors satisfy $|jD_j|\ge g$. In the last example $g>0.0420$. These are complete arithmetic certificates, including the low diagonal; the actual metric scan threshold and the non-diagonal physical operator remain subject to the qualifications above. No raw certificate or Actions output file is stored.
