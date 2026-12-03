@@ -104,3 +104,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 **2026-12-03 11:25 UTC：** 真J12全肩444有向盒和256同标出口已全过，具体精度见[真实出口结果](results/R938-the-true-marked-J12-quartic-shoulder-and-its-completely-enclosed-Cartesian-rim.md)。这项不再列为待证；桥仍需全角函数及其真导数、Gauss方程和闭合极盘。宽腰六个已付方向的三轮真实切面12步均被拒，保留所有方向与新3计划，见[实际记录](notes/R938-three-physical-cutting-planes-on-the-six-paid-whole-cap-directions.md)。下一步换成硬直径径映射和完整X·N支撑，而不是重复旧1824方向。
+
+
+**2026-12-03 11:31 UTC，完整帽实际新状态：** [同一J12正盘与双端硬缝](notes/R938-the-restored-J12-cap-matches-both-full-rims-and-the-polar-disk-but-retains-bridge-curvature-defect.md)已把三缝降至约1e−13、盘MA降至2.1e−5；桥Gauss峰2.83156集中入口后.00474，仍无闭合实体。保存4bfdbe4e/c826c3b4，不重33/24已付迭代，先据实际角谱增加正确Gauss入口导及局部高模自由方向。[真原材料一、二导已完成](notes/R938-J12-quartic-true-second-form-derivatives-at-the-registered-bridge-inlet-20261203.md)，下一消费者只求真正Wiener误差与有限桥输入的全周差。
