@@ -128,7 +128,7 @@ body频率2k、frame频率k，原M/N在准确cut评价，不拿可能差1ulp的�
 1182格/同mean/原R,W/真恒坡与已付metric/frame全部核身份，源码缺项拒绝。
 30次原有限组合逐项保存完整Ball，cache绑定完整packet/phase/源码/运行时。
 工作流 **852ae505**（held10-bf5e-paid-terminal-circle.yml）
-只等frame47052684562 success，再读metric15695486759。
+已触发47063193927，首版852f冻结源extract成功/组合中；早于guard补丁，依赖须核回，勿重算。
 root负责实际端口、六宽C²桥metric/支持/半径/K；**真实回执仍待，不冒接口为完成**。
 
 ## 旧988d工具证与历史恢复
