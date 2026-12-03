@@ -1,0 +1,56 @@
+{
+  "source": {
+    "run": "46926975423",
+    "case": "contact-h080-fixed-free-L2",
+    "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+    "receipt_path": "results/runs/46926975423/extension-1-contact-h080-fixed-free-L2/run.json",
+    "receipt_sha256": "3c11715b4c6ebeb92d3a08228b7bb814cc463c1d6668b38e73fc15ea7572f57d",
+    "artifact_id": 15722124435,
+    "zip_sha256": "dc526afcb9131d18ce0e0b59d50d8f6e2f5474bd156a8b9ce678852d95457abd"
+  },
+  "selection": {
+    "first_45_deg": 9,
+    "first_90_deg": 18,
+    "first_360_deg": 72,
+    "energy_max": 18,
+    "amplitude_min": 54
+  },
+  "original_release_pairs": [
+    [
+      9,
+      "waist"
+    ],
+    [
+      9,
+      "polar"
+    ],
+    [
+      18,
+      "waist"
+    ],
+    [
+      18,
+      "polar"
+    ],
+    [
+      54,
+      "waist"
+    ],
+    [
+      54,
+      "polar"
+    ],
+    [
+      72,
+      "waist"
+    ],
+    [
+      72,
+      "polar"
+    ]
+  ],
+  "missing_pairs": [],
+  "unexpected_pairs": [],
+  "actual_terminal_i144_both": false,
+  "additional_equilibria": 0
+}
