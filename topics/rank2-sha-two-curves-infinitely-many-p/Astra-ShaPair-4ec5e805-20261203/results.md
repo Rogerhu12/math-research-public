@@ -47,3 +47,5 @@
 - **R23（已证明）**：[原法向值的固定水平 Taylor 函数公式](results/R23-original-normal-coefficients-from-fixed-horizontal-taylor-functions.md)。原两 weighted Cartier 列落在同一真实向量扩张截面；W 的逐项微分恒等式消去全部共同 p 阶积分常数，完整收缩先求和为整。进一步在准确分母预算内去掉 LT 参数，直接用固定 J_{d,i}(z) 的普通 Taylor 数和显式有理权给六原法向值。仍须这些指定收缩跨 p 非零。
 
 - **R24（已证明）**：[原交叉单位的完整反圆分轨道与 BF 整格](results/R24-original-cross-unit-orbit-and-integral-beilinson-flach-lattice.md)。两原 tame 除子的实际交叉 H 在双 primitive 分点的首范数为 U⁴；首 p 次反圆分层生成完整 Fp[C_p] 正则模，故其原二次矩非零。补真实 CM Hida 格识别，在密度1/16子集上与原 R20 BF 整系统差Λ单位；单源 tame/系数和完整K₂边界仍分清，未推 usual 上界。
+
+- **R25（已证明）**：[原整分布算子与准确 Frobenius 原函数](results/R25-integral-distributions-and-the-original-frobenius-primitive.md)。真正 Θ^p=𝒟 与整 Artin–Hasse 三因子在归约前消分母；原 κ 将第二除幂算子降一级。首原函数满足 ι(H_{d,1})=−K_d，极阶和固定 trace 消去全部歧义，并准确读 [w^(p³)]K。非零 opposite-divisor 迹仍不能替代O处的原完整法向值。
