@@ -2738,6 +2738,38 @@
           "predecessor_rms_mm": 0.47984485059207127
         }
       ]
+    },
+    {
+      "branch": "forward",
+      "alpha_deg": 22.5,
+      "parent_sha256": "d11f99abc28ea9af0371006fc8fa6821f2061aa6d26e435d6dc183072960791d",
+      "target_deg": 22.5,
+      "outcome": "subdivide",
+      "stage": {
+        "projected_rms_mm": 0.6484373305968214,
+        "predictor_kind": "previous_native_reference_metric_projection",
+        "negative_mode_event": null
+      },
+      "candidates": [
+        {
+          "state": {
+            "file": "H150-h010_P-F24-L24x32_serial_s7.5_3498ac3ce3d3_0006_forward_a22.5000000000_candidate0.npy",
+            "sha256": "e8a3ccdd4f00d8901c79c50012d4f028559ee1cf4b73a2163bfccc80fbb224d6",
+            "coefficients": 2254
+          },
+          "native_U_J": 0.00012404588511655726,
+          "C_mm": 6.931116325634107,
+          "active_zero": false,
+          "native_orientation_kkt_dual": 0.09944229422153841,
+          "native_critical_tangent": null,
+          "native_stationary": false,
+          "native_stable": false,
+          "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+          "source_perturbation_sign": null,
+          "source_perturbation_mm": null,
+          "predecessor_rms_mm": 0.6541265257111674
+        }
+      ]
     }
   ]
 }
