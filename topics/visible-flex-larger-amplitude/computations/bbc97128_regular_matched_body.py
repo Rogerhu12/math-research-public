@@ -17,7 +17,8 @@ class GuardBridge(FixedBridge):
         base=super().build(x,jac);data,_=self.fields(x);S,V=data[1:3];e,r=self.target
         w=np.linalg.norm(V,axis=0);N=np.cross(S.T,V.T).T;area=np.linalg.norm(N,axis=0);N/=np.maximum(area,1e-14)
         def d(i,P):return np.column_stack([P[c,:,None]*self.b[c][i] for c in range(3)])
-        gaps=[.55-w/r,.52-area/(np.sqrt(e)*r)]
+        guide=getattr(self,'angle_speed_guide',1.)
+        gaps=[.55*guide-w/r,.52*guide-area/(np.sqrt(e)*r)]
         if not jac:return np.concatenate((base,8*np.maximum(gaps,0.).ravel()))
         blocks=[-d(2,V/np.maximum(w,1e-14))/r,
                 -(d(1,np.cross(V.T,N.T).T)+d(2,np.cross(N.T,S.T).T))/(np.sqrt(e)*r)]
@@ -72,11 +73,11 @@ def new_raw(path,ref):
     raw=MatchedRaw(path,ref)
     if raw.d.get('cubic_cap_metric',{}).get('reference')!=REF:raise ValueError('wrong whole-world recipe')
     return LayerRaw(raw,Profile(ref,1024))
-def metric(raw,ref,per,nu):
+def metric(raw,ref,per,nu,profile_type=Profile):
     t=np.unique(np.r_[np.linspace(0,1,per*raw.j+1),np.linspace(0,.2,12*raw.j//5+1),
                       1-np.linspace(0,raw.endcap.width,49)/raw.l,1-ref.rho*np.geomspace(.002,1,19)/raw.l])
     u=np.arange(nu)*2*np.pi/nu;S=raw.at(t,u,1,0)/raw.l;V=raw.at(t,u,0,1);SV=raw.at(t,u,1,1)/raw.l
-    P=Profile(ref,2*nu);lo=Profile(ref,nu);worst=-1.;comp=np.zeros(3);changes=np.zeros(2);area=speed=1e20
+    P=profile_type(ref,2*nu);lo=profile_type(ref,nu);worst=-1.;comp=np.zeros(3);changes=np.zeros(2);area=speed=1e20
     for i,q in enumerate(t):
         z=np.array(P.at(q));changes=np.maximum(changes,abs(np.array(lo.at(q))/z-1));e,r=z
         a,b,c=frozen(S[:,i],V[:,i],SV[:,i],z);comp=np.maximum(comp,np.max(abs(np.stack((a,b,c))),axis=1))
@@ -86,8 +87,8 @@ def metric(raw,ref,per,nu):
         area=min(area,np.min(np.linalg.norm(np.cross(S[:,i].T,V[:,i].T),axis=1))/(r*np.sqrt(e)))
     return dict(cubic_fixed_spectral=float(worst),cubic_fixed_ABC=comp.tolist(),peak=list(map(float,station)),reference_grid_change=changes.tolist(),
                 minimum_speed_over_target=float(speed),minimum_area_over_target=float(area))
-def full_audit(raw,ref,per,nu):
-    new=metric(raw,ref,per,nu);g=original_audit(raw,ref,per,nu,False)
+def full_audit(raw,ref,per,nu,profile_type=Profile):
+    new=metric(raw,ref,per,nu,profile_type);g=original_audit(raw,ref,per,nu,False)
     for k in ['fixed_spectral','fixed_ABC','fixed_peak_at','reference_grid_change','target_angles']:g.pop(k)
     return dict(**new,world_geometry=g)
 def model_check(model,z,raw):

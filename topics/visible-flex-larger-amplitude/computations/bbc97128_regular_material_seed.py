@@ -18,7 +18,8 @@ def ck_belt(waist,profile,m=256):
     g,_,kappa=waist.world(theta);one=np.ones_like(theta);zero=0*one
     X=np.vstack((zero,g[0]));U=np.vstack((one,zero,zero));T=np.vstack((zero,g[1]/np.linalg.norm(g[1],axis=0)))
     N=np.cross(U.T,T.T).T;state=np.vstack((X,U,T,N,zero,kappa));L=profile.l
-    ts=np.linspace(0,.095,241);rr=np.asarray([profile.radial(t) for t in ts]);r,rl,rll,a=rr.T
+    end=getattr(profile,'belt_t_end',.095);nref=241 if end==.095 else int(np.ceil(end/.0004))+1
+    ts=np.linspace(0,end,nref);rr=np.asarray([profile.radial(t) for t in ts]);r,rl,rll,a=rr.T
     al=np.gradient(a,ts*L,edge_order=2);al[0]=0
     K=-(rll-rl*al/a)/(r*a*a);K[0]=waist.K
     V=np.column_stack((r,rl/a,a,al,K))
@@ -38,7 +39,8 @@ def ck_belt(waist,profile,m=256):
         return float(peak),e,np.stack((s[:3],L*a*U,L**2*(al*U+a*a*l*N)))
     times=[0.];jets=[facts(0.,state)[2]];facts_last=facts(0.,state)[:2]
     dt=.00008
-    for j in range(1,1101):
+    limit=1100 if end==.095 else int(.93*end/dt)
+    for j in range(1,limit+1):
         t=(j-1)*dt
         try:
             k1=ode(t,state);k2=ode(t+dt/2,state+k1*dt/2);k3=ode(t+dt/2,state+k2*dt/2);k4=ode(t+dt,state+k3*dt)
@@ -51,18 +53,20 @@ def ck_belt(waist,profile,m=256):
     return np.array(times),np.array(jets),dict(end_t=times[-1],accepted_stations=len(times),sampling_angles=m,
                        terminal_principal_abs=facts_last[0],terminal_frame_position_residual=facts_last[1],
                        reference_width=L,reference_t_r_rprime_speed_Gauss=np.column_stack((ts[::8],V[::8,0],V[::8,1],V[::8,2],V[::8,4])).tolist())
-def whole_start(model,ref):
+def whole_start(model,ref,body=None):
+    if body is None:body=ref
     u=np.arange(512)*2*np.pi/512;ext=np.r_[u,2*np.pi];ww=model.waist
     g=ww.world(u)[0];v0=material_grid(np.linalg.norm(g[1],axis=0))[:-1]
     cached={}
     def original(t):
         if t not in cached:
             v=v0+quint(np.clip((t-.23)/.54,0.,1.))[0]*(u-v0)
-            w=np.linalg.norm(ref.at([t],u,0,1)[:,0],axis=0)
+            old=body.raw if body is not ref and ref.l*(1-t)<ref.rho else body
+            w=np.linalg.norm(old.at([t],u,0,1)[:,0],axis=0)
             angle=PchipInterpolator(material_grid(w),ext)(v)
-            cached[t]=ref.at([t],angle)[:,0]
+            cached[t]=old.at([t],angle)[:,0]
         return cached[t]
-    times,js,diag=ck_belt(ww,Profile(ref,512));te=times[-1]
+    times,js,diag=ck_belt(ww,model.reference);te=times[-1]
     if len(times)>1:
         belt=CubicSpline(times,js[:,0],axis=0,bc_type=((1,js[0,1]),(1,js[-1,1])))
     last=periodic(js[-1],v0);h=.0001

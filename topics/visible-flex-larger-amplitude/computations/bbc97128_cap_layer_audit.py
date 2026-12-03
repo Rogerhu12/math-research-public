@@ -24,6 +24,10 @@ def layer_audit(raw,ref):
     cap=ref.endcap;profile=Profile(ref,2048);N,W=np.polynomial.legendre.leggauss(10);rows=[]
     for x in [1e-6,1e-4,.001,.003,.01,.03,.10,.25,.55,.8]:
         d=cap.rho*x;t=1-d/raw.l;x=(raw.l*(1-t))/cap.rho;special=boundary_angles(cap,x)
+        if hasattr(raw.endcap,'transverse'):
+            sec=raw.endcap.transverse;R=cap.rho+d
+            uz=np.arccos(cap.eta/R);uy=np.arcsin(sec.eta/R)
+            special=np.unique(np.r_[special,np.pi/2-boundary_angles(sec,x),np.linspace(uy,uz,9)])
         edges=np.unique(np.r_[np.linspace(0,np.pi/2,49),special]);dl=np.diff(edges);uu=(edges[:-1,None]+.5*dl[:,None]*(1+N)).ravel()
         V=raw.at([t],uu,0,1)[:,0];SV=raw.at([t],uu,1,1)[:,0]/raw.l;w=np.linalg.norm(V,axis=0)
         wq=np.stack((w,np.sum(V*SV,axis=0)/w)).reshape(2,len(dl),len(W))

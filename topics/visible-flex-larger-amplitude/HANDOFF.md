@@ -51,3 +51,5 @@ P平领run47212516940 compatible未进入优化：高阶固定h随机Jac.0010077
 [真平领共同P/r](notes/2026-12-04-bbc97128-true-flat-onset.md)：47213221723实际world.03238939、帽六jet.0241973、κD10.101、W/D.09897，保0b816001…checkpoint与旧7a69并列。support部分腰真实world203.424，弃其坏图。新C∞物理领helper共同改P/r，先全域signed transport+独立world筛初值；两宽度/σ网格属于新g身份。65KB已结束纯行政manifest审计改固定全文恢复入口，未动科学源/参数或重删旧集合。API规则da27b65c134b9fc54ad15385d5df97dcccc48411两README未变。
 
 原角腰修复实run47214275892：旧切向加速度峰69.375，保该项后采样无fold；最佳真seed38eab1eb…（artifact15779851224）谱.0595849、κD14.833、幅样比.201652，宽1.12/.16/.15。现恢复同一完整图再核sixjet，匹配真实腰RMS径速并保K0−.6，只接实际曲率受限步，不重跑30组筛。API核133669502dd792d9edd141d8b17d563231d78015两README无变。
+
+[新交叉帽与负K腰带](notes/2026-12-04-bbc97128-crossed-cap-and-waist-curvature.md)从实际1b5a10…完整best接：真盘两正交柱弓内支集严格互斥（ηy代数sqrt定义），外重合项不忽略。K0由τ半径变化到−1.46779，M12真曲线仍精确13/25幅；固定这张新g后整肩75步。旧70步工作流改手动保留，避免重复运行。API核6573753a8f2cfd53f4e206cc01ae65f5461f941b两README无变。
