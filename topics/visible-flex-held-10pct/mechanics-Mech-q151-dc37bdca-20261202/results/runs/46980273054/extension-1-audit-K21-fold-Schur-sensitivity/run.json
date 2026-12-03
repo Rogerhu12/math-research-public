@@ -1,0 +1,37 @@
+{
+  "attempt": "1",
+  "case": "audit-K21-fold-Schur-sensitivity",
+  "job": {
+    "args": [
+      "--cache",
+      "{cache}",
+      "--grid-dir",
+      "{grid}",
+      "--fd-fraction",
+      ".001",
+      "--out",
+      "{out}/fold_schur_sensitivity.json"
+    ],
+    "name": "audit-K21-fold-Schur-sensitivity",
+    "script": "amplitude_fold_sensitivity_4f20805d.py"
+  },
+  "outputs": {
+    "fold_schur_sensitivity.json": {
+      "bytes": 11516,
+      "sha256": "306c641c030f78a7b74d26a77a4cedeb07fc3c18ffbad72fd517d02442891c8e"
+    }
+  },
+  "request": "topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/parameters/extension_jobs_4f20805d.json",
+  "request_sha256": "29b7b09aa2bf9ba8c24a5dabd1bf4f44579b4f0a7655dd57338443aa3f590936",
+  "run_id": "46980273054",
+  "script_sha256": "06064f5a8707d3ff4744144354757b4479f5457fd365b257a8168a8b79a9a098",
+  "solver_step": "success",
+  "source_fields_sha256": {
+    "15390973981/unjoined-fit-data.npz": "61512aaf2d4ab1524f3a1aef623ac98dca8af438d153145e43d1017156cb0a9e",
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "source_recovery": "success",
+  "source_sha": "d31f753e597af910462f432a9ab6fa67366099b1"
+}
