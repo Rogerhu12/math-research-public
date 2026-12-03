@@ -298,3 +298,6 @@
 
 
 [真浅盘凸Gauss像、相反切球及原位闭凸延拓](results/R938-a-convex-Gauss-image-and-a-rolling-ball-completion-of-each-true-shallow-polar-disk.md)：当p′>2e^(−τ)/(1+e^(−τ))、N_z>0，真边高斯转率正、转数一和度数给全盘Gauss像测地凸；沿短球弧积分S⁻¹得两点支撑≥(1−ξ·η)/κ*。内移点凸包+r球保整盘且边界reach≥r；V=−.95、τ=.14、P=2/3或.37均可r=.30。凸补一般C1,1，未替代带负曲率肩的闭拼合。
+
+
+[同球内真正旋转尾与加速度约束](results/R938-rotation-equivariant-tails-in-the-original-ball-and-their-physical-acceleration-constraints.md)：镜轨有限均值给精确旋转位置，非负径权保持原球及真极C²。给定权及一导，完整双侧2×2曲率条件是二导的闭半空间交（含Schur零枢轴）；固定原角另有必要二次Q检验。若自由更标为真弧长，固定circle Gram恰需Y_t·k_c及横向速度平方S各圈恒定，分别对权一导线性/二次；C²更标用角分部不索三导。须实际积分出全径可行轨，尚无新实体接受。
