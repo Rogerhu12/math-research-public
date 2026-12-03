@@ -108,7 +108,45 @@
       "compact_dual": 1.2423609438007076e-10,
       "native_dual": 1.2431230726391143e-10,
       "operation": "repolished"
+    },
+    {
+      "name": "h_plus_half",
+      "old_state": {
+        "file": "section_055.npy",
+        "sha256": "e8473660d31205384105b567e1b60161f50d8cb028d954a39761734c0f7f51e9",
+        "coefficients": 2254
+      },
+      "new_state": {
+        "file": "repair_section_057.npy",
+        "sha256": "a68ce909f53c677c2a45c1e766b1ee79af8042fb659a7aba75a8d6577b19e719",
+        "coefficients": 2254
+      },
+      "source_stopping_tolerance": 1.3975673356997805e-06,
+      "new_stopping_tolerance": 9.9e-10,
+      "compact_dual": 1.989602540530421e-10,
+      "native_dual": 1.988948443559795e-10,
+      "operation": "repolished"
     }
   ],
-  "stage": "required_field_repolished"
+  "parent_native_reference": {
+    "definition": "natural-A Hessian in the same constrained space; original-span positive weights",
+    "basis_signature": "polar-cubic-v1/24x32/cyl-even-through-24-v1/polar-caps-v1",
+    "control_signature": "polar_caps/cap1024/ring1024",
+    "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+    "h0_mm": 0.06404847012707343,
+    "membrane_matrix_sha256": "608518e1a9c563065ee3f2ab1e3acb381163861f54af3fe0a313446ddf9ecbda",
+    "bending_matrix_sha256": "ba969a0f188756059273c99ddee0ca71d1110fe1854c9c92286b5b6070f04cf8",
+    "id": "310e4b05b7ad4832f6e44f7e4a755b02db90ac394a28bd01f4629dd447fc5a94"
+  },
+  "repair_native_reference": {
+    "definition": "natural-A Hessian in the same constrained space; original-span positive weights",
+    "basis_signature": "polar-cubic-v1/24x32/cyl-even-through-24-v1/polar-caps-v1",
+    "control_signature": "polar_caps/cap1024/ring1024",
+    "native_quadrature_identity": "f9cf5654020990b729baa993b4361cb30f8b3f51582411dee990b38a00db0477",
+    "h0_mm": 0.06404847012707343,
+    "membrane_matrix_sha256": "54968498ce73a2191a95a6e2e0d9962f5ef6d14ed3d2cd81712a71c81fad5152",
+    "bending_matrix_sha256": "df7e670bc7c35f5edac95ec6c1639a404ec7b5a9efbb40fa515effbcf91f722e",
+    "id": "afc71f5dead3d8ba7dedf678c3bc9b48d34494b257d1047eb864cf8f290e84ac"
+  },
+  "stage": "both_stencils_qualified_on_the_original_window"
 }
