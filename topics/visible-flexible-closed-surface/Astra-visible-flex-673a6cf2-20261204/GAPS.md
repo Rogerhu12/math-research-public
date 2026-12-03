@@ -1,6 +1,6 @@
 # 全局缺口与可转用的闭族
 
-2026-12-04。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
+2026-12-03 17:33 UTC。按[本题 README](../README.md)使用同一初始整面直径 $D$ 和包含反射的欧氏运动群。已知结果分布在不同的度量、曲面和参数族上，以下各比例均注明对象。
 
 ## 一、数值完成门的直接候选
 
@@ -16,19 +16,21 @@
 
 [R298 §10、§13](../../visible-flex-held-10pct/results/R298-the-complete-bf5e-marked-closed-family.md) 的实际径网为 706、814、1321 节点，终层用 626 径格的帽、高度角频 192 和动力角模 224 的领等新函数表示。旧层[R225](../../visible-flex-held-10pct/results/R225-strict-whole-disk-refinement-at-the-same-analytic-cone.md)有实点误差下界 $1.5294526383394505\times10^{-8}$，大于终层全域上界的 2500 倍。[R300 §4](../../visible-flex-held-10pct/results/R300-the-fixed-height-lower-curvature-marker-variant.md)将每个旧未标记层 $Y_n$ 都安装同一组标记，各层的全域误差对每个实数时刻恰等于 $\|Y_n^*e-g\|_{L^\infty(g)}$。任意时间划分都给同一个误差。原 1152 深层、59 个窗口、四标及时间范围逐层固定。五个时刻的完整 PLY 各小于 2.40 MB，均有 SHA-256。[生成器与输入](../../visible-flex-held-10pct/results/R294-registered-full-time-family-and-material-mesh-generator.md) · [五个 PLY 的交付记录](https://github.com/Rogerhu12/math-research-public/actions/runs/47092546465/artifacts/15712980003)
 
-**待核的精确解近似解释。** 上述有限层确已跨过预设容差。要从中认定求得某个精确解，须区分可自由精化的嵌入未知量与最后一层的指定补丁。六个极部系数是未知量；[R220](../../visible-flex-held-10pct/results/R220-nonaxisymmetric-fixed-cuff-cap-levels-on-the-original-entire-deep-metric.md)确在同一深域改水平坐标后把原真点误差至少 $5.0576\times10^{-12}$ 降至全深域小于 $2.733\times10^{-12}$。在固定 $g$ 的一般自由嵌入问题上，尚无共同的正误差下界。下段记录不能作为精确极限的一个受限补丁，供本题采用数值结果时说明其范围。
+**本题尚未登记完成。** 上述有限层确已跨过预设容差。要从中认定求得某个精确解，须区分可自由精化的嵌入未知量与最后一层的指定补丁。六个极部系数是未知量；[R220](../../visible-flex-held-10pct/results/R220-nonaxisymmetric-fixed-cuff-cap-levels-on-the-original-entire-deep-metric.md)确在同一深域改水平坐标后把原真点误差至少 $5.0576\times10^{-12}$ 降至全深域小于 $2.733\times10^{-12}$。在固定 $g$ 的一般自由嵌入问题上，尚无共同的正误差下界。下段记录不能作为精确极限的一个受限补丁，供本题采用数值结果时说明其范围。
 
 ## 二、精确固定度量的剩余命题
 
 一个充分命题是找到固定的未标记 $g$ 的静态精确 $C^2$ 闭嵌入 $Y$，满足 R300 配方的平领、端点轴差、全局支撑和曲率余量。R212/R300 的角作用与固定标记随后直接给出精确的完整时间族。另一充分条件是一列同 $g$ 的静态自由嵌入，度量误差趋零，模去刚体运动后在 $C^2$ 中相对紧，且极限保留这些几何条件。只知道度量误差上界与主曲率上界不足以保证二阶导数等度连续。真正的全域有限振幅精确存在仍未证明。
 
-[R293 §5](../../visible-flex-held-10pct/results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md) 在深极部用原旋转图加 $H(r)P(x,y)$，其中 $P$ 来自宏盘表示，$H=1$ 于 $r>r_fe^6$。**受限的唯一性事实。** 若不停用这一补丁且宏盘位置本身有一张跨入深域的实解析极限 $X$，则无法由它延拓一个精确且高度非径向的宏盘。事实上，设 $Z=X+\Delta z(r)e_3$ 为 $H=1$ 段的深图，$\Delta z'$ 是真深坡与宏旋转坡之有号差。在宏开段，准确解有 $X_r\cdot X_\theta=0$，解析性给此式在延拓段亦成立。在深段，$Z_r\cdot Z_\theta=X_r\cdot X_\theta+\Delta z'(X_3)_\theta$。两处目标混合项都是零。[R229](../../visible-flex-held-10pct/results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md) 给宏坡 $w/r=\kappa(1-2r^2/(3R^2)+r^4/(5R^4))$。[深格的原输入与读法](../../visible-flex-held-10pct/scripts/resume_980f70e5/fixed_cuff_modes.py)在 $x=\log(r/r_i)$ 的每个格上用有限 Bernstein 多项式表示 $w/r$。宏坡的两个非零指数项不可能在开格上与多项式恒等。因 $r_fe^6<10^{-5}$，两类坡在上述深段某个开子区间不同，迫 $(X_3)_\theta=0$，再由解析性伸至宏段。这个论证不排独立拟合的深场、非解析的 $C^2$ 极限或一般 $g_\dagger$ 的精确嵌入，也不给自由系数类的数值误差底。可直接向真深度量加入独立的空间修正，并保留真实接口与平领。
+[R293 §5](../../visible-flex-held-10pct/results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md) 在深极部用原旋转图加 $H(r)P(x,y)$，其中 $P$ 来自宏盘表示，$H=1$ 于 $r>r_fe^6$。**受限的唯一性事实。** 若不停用这一补丁且宏盘位置本身有一张跨入深域的实解析极限 $X$，则无法由它延拓一个精确且高度非径向的宏盘。事实上，设 $Z=X+\Delta z(r)e_3$ 为 $H=1$ 段的深图，$\Delta z'$ 是真深坡与宏旋转坡之有号差。在宏开段，准确解有 $X_r\cdot X_\theta=0$，解析性给此式在延拓段亦成立。在深段，$Z_r\cdot Z_\theta=X_r\cdot X_\theta+\Delta z'(X_3)_\theta$。两处目标混合项都是零。[R229](../../visible-flex-held-10pct/results/R229-four-cartesian-levels-on-the-original-fixed-polar-disk-through-018.md) 给宏坡 $w/r=\kappa(1-2r^2/(3R^2)+r^4/(5R^4))$。[深格的原输入与读法](../../visible-flex-held-10pct/scripts/resume_980f70e5/fixed_cuff_modes.py)在 $x=\log(r/r_i)$ 的每个格上用有限 Bernstein 多项式表示 $w/r$。宏坡的两个非零指数项不可能在开格上与多项式恒等。因 $r_fe^6<10^{-5}$，两类坡在上述深段某个开子区间不同，迫 $(X_3)_\theta=0$，再由解析性伸至宏段。对于固定宽度的 Hermite 桥，补偿的一、二阶范数则由原端点差及其角导数线性控制；真实两侧迹若趋合，固定桥宽不妨碍误差趋零。这个深域论证不排独立拟合的深场、非解析的 $C^2$ 极限或一般 $g_\dagger$ 的精确嵌入，也不给自由系数类的数值误差底。可直接向真深度量加入独立的空间修正，并保留真实接口与平领。
+
+正支撑球面还有一个全域等价表述。对未标记 $g$ 求 $w=|Y|^2/2$，置 $s^2=2w-|dw|_g^2>0$、$A=g-\nabla_g^2w$。方程 $\det(g^{-1}A)-K_g s^2=0$ 在整个固定球面求解，原领和材料见证由相应位置条件保留。精确解在一个正交变换之下唯一恢复闭嵌入，$s>\rho$ 及 $\|g^{-1}A\|_{\rm op}<s/\rho$ 保证全管半径至少 $\rho$。在近似解上，$C^0$ 度量误差不控制这一含二阶导数的标量残差；须用同一个 $g$ 独立计算。[完整全局恢复与固定度量线性化](../../visible-flex-new-mechanism/results/an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md) · [有效统一化与近似位置重建](../../visible-flex-new-mechanism/results/effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md) · [Tichy、McDonald、Miller (2014)，式(4)、(5)、(26)](https://arxiv.org/pdf/1411.0975)
 
 [R9030](../results/R9030-original-metric-central-annulus-in-a-thick-closed-body.md) 将原冻结 $g$ 的一条正宽精确环带置入一族已具足够厚度和材料变化的闭面，余下整外域；[R9031](../results/R9031-two-moving-cylinders-exact-common-cauchy-collars.md) 对另一固定 $g$ 付清两座整柱和四个正宽精确邻领，余下两柱间的曲面。R9009、R9011、R9015、R9018、R9022、R9024、R9028 已付若干各自的全管；R9006、R9012、R9017、R9019、R9021 分别排除特定导数、分支、有限时间次数、实际焦点或保曲线类。增加这类固定对象上的分情形不会补足整外域。R9025、R9029 在本次所见正式结果目录缺号，未作已刊结论。
 
 ## 三、更强比例与模型选择
 
-求一个闭族使 $\delta_{\rm mat}\ge.2D$，或使 $\delta_{\rm E}\ge.05D$，并保留完成标准其余条件。R300 的 $2.726\times10^{-76}$ 全相位上界已排除用该固定标记达到第二项。邻题[十一条纬圈与闭面材料全相位上界](../../visible-flex-new-mechanism/notes/bf5e-all-material-labels-and-all-phases-are-strictly-below-thirty-percent.md)对这个对象给出 $\delta_{\rm mat}/D<.265125$；该已刊估计本身尚不判定第一项。另题厚壳和宏幅周期带的结论各自拘于其自由帽闭返。[相邻题交接](../../visible-flex-new-mechanism/HANDOFF.md)
+求一个闭族使 $\delta_{\rm mat}\ge.2D$，或使 $\delta_{\rm E}\ge.05D$，并保留完成标准其余条件。本题 [R9032](../results/R9032-bf5e-all-time-material-and-image-upper-bounds.md) 已对两个固定的 bf5e 族证明全相位 $\delta_{\rm mat}/D<.171259$，并把 R300 整像上界锐化为 $\delta_{\rm E}/D<1.363\times10^{-76}$。因此这两个固定族都达不到上述任一强比例，即使让同一物理动作遍历全部角度。该结果经由[邻题的十一条实际纬圈](../../visible-flex-new-mechanism/notes/bf5e-all-material-labels-and-all-phases-are-strictly-below-thirty-percent.md)恢复全域，而数值完成门的下界仍有效。另题厚壳和宏幅周期带的结论各自拘于其自由帽闭返。[相邻题交接](../../visible-flex-new-mechanism/HANDOFF.md)
 
 [R9001](../results/R9001-exact-closed-flex-with-near-half-reach-ratio.md) 以 Hu 的解析环带定理取得一个精确闭族，任意预给 $\eta>0$ 可使全时 reach/$D>1/2-\eta$，但材料只证严格正。Hu 的 Proposition 2.3、Theorem 2.5 在外平领给 $P=\mathrm{id}$，内盘给 $P=R_\gamma$；半周对称强制同中心。故 $R_{-\theta}PR_\theta=P$，给内盘加杠杆仍逐材料点静止。若仅取消半周条件而保持正定水平发展，则内盘至多有 $P(x)=b+R_\gamma x$，相对运动是平移 $(R_{-\theta}-I)b$，幅度不超过 $2|b|$。反向手性不与该取向保持的发展相容。不同轴向的宏幅双领另有下述小倾角起点。[Boyang Hu, *Smooth isometric bending of a closed sphere* (2026), §§2.3、2.5、3.2](https://hexagonmath.org/pdf/2611.00534v1) · [本题 R470 的偏心领条件构造](../results/R470-eccentric-cuff-exact-closure-and-reach.md)
 
