@@ -21,7 +21,7 @@ bff60d近stadium五标闭族已独立满足全部几何门，环上真实固定�
 真带/五标/闭流给宏幅和整像变化；全量reach与共同g未过。0f507真.11×.045管单射、闭C²及D*=9651569049619/4398046511104可保，新肩不能借接前reach。原19969外点κ峰4.458716，设计预算4.556820，首Φ有789点新超标，故曾保原皮。
 [纯熵外供体/二维肩实返](notes/actual-pure-entropy-outer-donor-and-full-tensor-shoulder-return.md)47047255764/job144050001417：新5916供体、0旧λ/投影/Frenet/H，19392真地址峰6.23495→5.89155→5.49339346，仍6247超标。最终f7d5131ced78b4ee77fdf7d6e50349476d1bdc2dd831d5a96931d55a50f4d689/4494905。无结间/错角/连续II/全法弦证，不机械串微步。
 全补域8862465零判据含真rim通量、period、C²；旧ecf22的J3.59236/PL共同g误差.209非收敛解。原盘locator47045990647从旧19969真谱找873候选、存10，0新根/导数；只是有限顶点gap。
-**原皮保留开片的自由S¹主路已严格排除。** [真实Ω证明](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)47051433264/job144064060040在与旧852站点/更正权同一连通解析torus的disk4真点，256/384bit四变量Kraw均过，完整Gibbs四jet给−15916<dK∧d|∇K|²<−15915。由解析恒等原理，每个原开片都有非零点，无法保它再补自由内在圆作用。固定开片近似保留的C⁰正缺口亦已证，常数未量化，不冒充1e−6数值反证。summary118332B/50e41d06；art15692158591/16395B/21062442。disk0/6含零无对称结论。停止这条保皮静态流路线的机械微步，整皮重做与一般改变像的等距路径仍开。
+**原皮保留开片的自由S¹主路已严格排除。** [真实Ω证明](results/the-original-analytic-entropy-skin-has-a-certified-nonzero-intrinsic-curvature-jacobian.md)47051433264/job144064060040在与旧852站点/更正权同一连通解析torus的disk4真点，256/384bit四变量Kraw均过，完整Gibbs四jet给−15916<dK∧d|∇K|²<−15915。由解析恒等原理，每个原开片都有非零点，无法保它再补自由内在圆作用。固定开片近似保留的C⁰正缺口亦已证，常数未量化，不冒充1e−6数值反证。summary118332B/50e41d06；art15692158591/16395B/21062442。disk0/6含零无对称结论。停止保皮静态流微步，整皮重做与一般等距路径仍开。[有限内在群正向简化](results/finite-intrinsic-symmetry-makes-nonzero-material-motion-an-unmarked-shape-change.md)已证：保原开片的C²闭载体若另有精确同g连续族，δmat>0自动给δE>0，不需再造标记；仍欠这条族和厚度。固定开盘C⁰缺口亦延至两极可动S²作用。
 
 ## B. 宽腰势、真正连续位置与平锥
 
