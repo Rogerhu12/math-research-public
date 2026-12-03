@@ -43,7 +43,7 @@ R10：在#52 R13同一全局anchor、原端点为零且joint tame满的素数集
 
 R11：新 full-tame 标量代表仍属于同一个有限 Euler/Gaussian 方程，在每个良p与 D^-2 Pi_full J 相差整t级数。原某一行余有限 usual-bad ⇒ 该固定标量 tau=0、rho有限；每个充分大普通p的两次log整除迫全盘延拓时原J=0，故无条件超越。其额外 factorial 分母成本O(√n)。尚须同一个标量的严格adelic统一化半径乘积>1；CRT正复半径不够。全向量正尾不被推翻。补篇将全部小p/坏位设整、锚复系数设统一有界，得到半径积下界随L趋1；每个U_L超越但逐系数趋零，仍未越严格阈值。
 
-R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。即使此值非零，#55 R4仅给∂rank非零，仍须原Selmer上界或原导数保阶比较。
+R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=Γ_AJ/2，原严格compact杯积等于路径局部primitive减去唯一全局finite G_f提升的局部值。双finite Selmer消失付清该提升存在且唯一；真正p处差仍须计算，不能只用holomorphic length-two积分或特殊纤维影替代。补篇证明四路径的v≠p中央项全部为零；同一几何U的通常非阿贝尔Selmer集投影到三个完整通常阿贝尔Selmer空间是双射，故lift-existence本身不约束原Sha。即使p处值非零，#55 R4仍只给∂rank非零，须原Selmer上界或原导数保阶比较。
 
 ## 同步、规则与环境
 
@@ -57,5 +57,5 @@ R12：四个真正有理路径覆盖两原MW基；HM原文付清 Lie extension=�
 本目录 results.md 定位 R1–R12 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`b7ab81397f458b091f4be22868f6a5e7d78444aa`；根与本题 README 差异均为空；检查时间 2026-12-04T04:10:28.297317+08:00。
+最近实际公库 pull/rebase：`9f6fca5ecfa8bd2f7ea77db547b7a9483d0adf8b`；根与本题 README 差异均为空；检查时间 2026-12-04T04:25:11.872272+08:00。
 <!-- LIVE_PULL_END -->
