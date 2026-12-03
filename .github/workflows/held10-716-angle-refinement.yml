@@ -1,0 +1,173 @@
+name: Refine only angular evaluation at the unchanged 716 cap input
+on:
+  push:
+    paths:
+      - .github/workflows/held10-716-angle-refinement.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-716-angle-refinement
+  cancel-in-progress: false
+jobs:
+  same-input-angle-refinement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/common-lobatto48-r64-full/
+      - name: Pull and preserve the actual source and rule identities
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/held10-716-angle"
+          HELD10_READ_BEFORE=$(git rev-parse HEAD)
+          git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+          git diff "$HELD10_READ_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md > "$RUNNER_TEMP/held10-716-angle/readme-diff.txt"
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          git rev-parse HEAD > "$RUNNER_TEMP/held10-716-angle/source.txt"
+          sha256sum "$SRC/refine_common_cap_quintic.cjs" "$SRC/read_refined_common_cap_cartesian.cjs" "$SRC/joint_quintic_equation.cjs" "$SRC/common_cap_cartan_full_jet.cjs" >> "$RUNNER_TEMP/held10-716-angle/source.txt"
+          mkdir -p "$RUNNER_TEMP/held10-716-angle-src"
+          cp -a "$SRC/." "$RUNNER_TEMP/held10-716-angle-src/"
+          echo "HELD10_SRC=$RUNNER_TEMP/held10-716-angle-src" >> "$GITHUB_ENV"
+          cat > "$RUNNER_TEMP/held10-716-angle-run-with-rules.sh" <<'SH'
+          #!/usr/bin/env bash
+          set -euo pipefail
+          "$@" &
+          HELD10_CHILD=$!
+          trap 'kill "$HELD10_CHILD" 2>/dev/null || true' EXIT
+          HELD10_NEXT=$((SECONDS+1800))
+          while kill -0 "$HELD10_CHILD" 2>/dev/null; do
+            if (( SECONDS >= HELD10_NEXT )); then
+              HELD10_BEFORE=$(git rev-parse HEAD)
+              git -c remote.origin.partialclonefilter=blob:none -c gc.auto=0 pull --ff-only origin main
+              git diff "$HELD10_BEFORE" HEAD -- README.md topics/visible-flex-held-10pct/README.md >> "$RUNNER_TEMP/held10-716-angle/readme-diff.txt"
+              test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+              test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+              git rev-parse HEAD >> "$RUNNER_TEMP/held10-716-angle/readme-pull-heads.txt"
+              HELD10_NEXT=$((SECONDS+1800))
+            fi
+            sleep 45
+          done
+          wait "$HELD10_CHILD"
+          trap - EXIT
+          SH
+          chmod +x "$RUNNER_TEMP/held10-716-angle-run-with-rules.sh"
+      - name: Select the already returned full common candidate
+        id: artifact
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const run_id = 47037149669;
+            const artifacts = await github.paginate(github.rest.actions.listWorkflowRunArtifacts, {...context.repo, run_id, per_page: 100});
+            const a = artifacts.find(x => x.id === 15686427503 && !x.expired);
+            if (!a || a.digest !== "sha256:4ab9e8ebbfdb48fdc6b08b2f8b78164f79a4a00207bc161bfc689679725971df") throw new Error("Changed original full/half common return artifact");
+            core.setOutput("name", a.name);
+            core.info(JSON.stringify({id:a.id,name:a.name,digest:a.digest,run_id}));
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 47037149669
+          name: ${{ steps.artifact.outputs.name }}
+          path: ${{ runner.temp }}/held10-716-angle-original
+      - name: Restore only this candidate's saved arrays with their original byte identities
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os, json, hashlib, gzip, shutil
+          from pathlib import Path
+          base=Path(os.environ["RUNNER_TEMP"])
+          source=base/"held10-716-angle-original"
+          manifest=json.loads((source/"compressed-files.json").read_text())
+          for name,item in manifest.items():
+              if not name.startswith("full/cap/"):
+                  continue
+              p=source/name
+              zipped=p.with_name(p.name+".gz").read_bytes()
+              assert hashlib.sha256(zipped).hexdigest()==item["gzip_sha256"]
+              data=gzip.decompress(zipped)
+              assert len(data)==item["bytes"] and hashlib.sha256(data).hexdigest()==item["sha256"]
+              p.write_bytes(data)
+          out=base/"held10-716-angle"
+          shutil.copytree(source/"full/cap",out/"annulus")
+          for p in (out/"annulus").glob("*.json.gz"):
+              if p.with_suffix("").exists():
+                  p.unlink()
+          shutil.copytree(source/"full/parameters",out/"parameters")
+          sha=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+          assert sha(out/"annulus/quintic.json")=="3977a0f7e8b4157369b5817fe79ea6c432c0f36578f6f126422f01324436ee40"
+          assert sha(out/"parameters/keep-shared-cap/joint-full72-axis-return-cap.json")=="7a14beb07e49a7dd91a6160b8980ead818c848686b5507bc802f0a33e316686f"
+          assert sha(out/"parameters/keep-shared-shoulder/joint-full72-axis-return.json")=="8221bc0bc40d19c6d624ec3c5b6b57fa4ce20827fd4111681f2dcd55c4c409a0"
+          print(json.dumps({"restored_own_field":sha(out/"annulus/quintic.json"),"original_run":47037149669,"original_artifact":15686427503}))
+          PY
+          npm install --prefix "$RUNNER_TEMP/held10-deno" deno@2.9.6
+          echo "HELD10_DENO=$RUNNER_TEMP/held10-deno/node_modules/deno/deno" >> "$GITHUB_ENV"
+          "$RUNNER_TEMP/held10-deno/node_modules/deno/deno" --version
+      - name: Return the same 626-cell and 96-mode physical problem with 512 angle nodes
+        shell: bash
+        run: |
+          for action in seed return verify; do
+            "$RUNNER_TEMP/held10-716-angle-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/refine_common_cap_quintic.cjs" "$action" \
+              "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+              "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+              "$RUNNER_TEMP/held10-716-angle/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+              "$RUNNER_TEMP/held10-716-angle/annulus" "$RUNNER_TEMP/held10-716-angle/angle512" 2 96 512 24
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-716-angle512-primal-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-716-angle
+          if-no-files-found: error
+          retention-days: 60
+      - name: Read all original Cartesian end jets of the new actual angular layer
+        shell: bash
+        run: |
+          "$RUNNER_TEMP/held10-716-angle-run-with-rules.sh" "$HELD10_DENO" run --allow-all --v8-flags=--max-old-space-size=1024,--expose-gc "$HELD10_SRC/read_refined_common_cap_cartesian.cjs" \
+            "$HELD10_SRC/parameters/keep-shared-cap/raw-100.json" \
+            "$HELD10_SRC/parameters/null-original-returns/keep/annulus-final.json" \
+            "$RUNNER_TEMP/held10-716-angle/parameters/keep-shared-cap/joint-full72-axis-return-cap.json" \
+            "$RUNNER_TEMP/held10-716-angle/angle512" "$RUNNER_TEMP/held10-716-angle/angle512/cartesian.json" 1024 2
+      - name: Compare only the same physical input and untouched exact reference words
+        shell: bash
+        run: |
+          python - <<'PY'
+          import os,json,hashlib,math
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"held10-716-angle"
+          read=lambda p:json.loads(p.read_text())
+          sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          old,new=[read(root/name/"cartesian.json") for name in ["annulus","angle512"]]
+          for key in ["canonical","control","shared","raw","geometry","height_edge","cartesian_edges","angles","splits"]:
+              assert old["identity"][key]==new["identity"][key],key
+          sides={}
+          for name in ["inner","outer"]:
+              a,b=old["sides"][name],new["sides"][name]
+              assert a["theta"]==b["theta"] and a["reference"]==b["reference"]
+              changes=[max(math.sqrt(sum((x-y)**2 for x,y in zip(u[k],v[k]))) for u,v in zip(a["actual"],b["actual"])) for k in range(6)]
+              sides[name]=dict(original_maximum=a["maximum"],refined_maximum=b["maximum"],actual_change_maximum=changes,refined_radial_substep_difference=b["radial_substep_difference"],refined_angular_node_difference=b["angular_node_difference"])
+          report=dict(canonical=old["identity"]["canonical"],source_field=old["identity"]["field"],refined_field=new["identity"]["field"],refinement=new["identity"]["refinement"],original_spatial=read(root/"annulus/continuous-spatial.json"),refined_spatial=read(root/"angle512/continuous-spatial.json"),original_edge=read(root/"annulus/edge.json")["difference_sizes"],refined_edge=read(root/"angle512/edge.json")["difference_sizes"],sides=sides,original_readback_sha256=sha(root/"annulus/cartesian.json"),refined_readback_sha256=sha(root/"angle512/cartesian.json"),scope="Only angular evaluation changes from 256 to 512; original raw, scalar mean, exact Dirichlet functions, 626 cells and 96 cosine order are fixed. Observed Cartesian changes are finite quantities; full continuous rows are separately paid.")
+          (root/"fixed-input-comparison.json").write_text(json.dumps(report,separators=(",",":"))+"\n")
+          print(json.dumps({"stage":"own_716_fixed_input_angle_refinement",**report}))
+          PY
+          sha256sum "$RUNNER_TEMP/held10-716-angle/fixed-input-comparison.json" "$RUNNER_TEMP/held10-716-angle/angle512/quintic.json" "$RUNNER_TEMP/held10-716-angle/angle512/cartesian.json" "$RUNNER_TEMP/held10-716-angle/angle512/continuous-rows.json" "$RUNNER_TEMP/held10-716-angle/angle512/continuous-spins.json" "$RUNNER_TEMP/held10-716-angle/angle512/continuous-spatial.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-716-fixed-input-angle512-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/held10-716-angle
+          if-no-files-found: error
+          retention-days: 60
