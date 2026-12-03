@@ -1,0 +1,85 @@
+{
+  "contract": "490cf8c528e21fe1b9efdba16e0a4090fe658709670ed424e83ba5d7bad313c9",
+  "field": "4a3b283401cb772a1f98cf0d2a67437ebde4d35c299a717b22f485484b18c134",
+  "target": 256,
+  "done": 556,
+  "peaks": {
+    "mid": {
+      "value": 0.000868324791660818,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 1.3008157081270237,
+      "azimuth_deg": 74.53125,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "exterior": {
+      "value": 0.004680350271141329,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "interior": {
+      "value": 0.0042510270959253815,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.17550279357223145,
+      "azimuth_radian": 0.07363107781851078,
+      "azimuth_deg": 4.21875,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "surface": {
+      "value": 0.004680350271141329,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "L4_new_odd_to_256"
+    }
+  },
+  "complete": true,
+  "odd_angle_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+  "total": 556,
+  "combined": {
+    "mid": {
+      "value": 0.0008684557499981725,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 1.325359400733194,
+      "azimuth_deg": 75.9375,
+      "sampling": "saved_G5_128"
+    },
+    "exterior": {
+      "value": 0.004680350271141329,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "interior": {
+      "value": 0.0042510270959253815,
+      "side": -1,
+      "chart": "shoulder",
+      "q": 0.17550279357223145,
+      "azimuth_radian": 0.07363107781851078,
+      "azimuth_deg": 4.21875,
+      "sampling": "L4_new_odd_to_256"
+    },
+    "surface": {
+      "value": 0.004680350271141329,
+      "side": 1,
+      "chart": "shoulder",
+      "q": 0.00014981595351801376,
+      "azimuth_radian": 6.258641614573416,
+      "azimuth_deg": 358.59375,
+      "sampling": "L4_new_odd_to_256"
+    }
+  }
+}
