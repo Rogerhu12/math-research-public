@@ -88,3 +88,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R375](results/R375-a-genuine-nonlinear-complete-spectral-chart-of-closed-oscillator-metrics.md) 已付R374真闭metric的全部径向非线性谱控制：slope/leadingmean/all centeredℓ²可独立选择，low head由正窗analytic independence付全，解析余项真实全频。接下来须解有限非轴对称immersion的非线性余核及极端/握区；不能把改变metric后的线性谱零当有限等距零。
 
 [R376](results/R376-selectable-all-frequency-divisor-gaps-on-the-original-physical-phase.md) 在同一物理Ω15上强化R359算术：真正足够负的β可选全部频统一gap，不再定义性替换有限diagonal。仅付diagonal，不给原强余项范数或Schur逆；实际scan起点非定量，示例M不能冒认已达。继续同解d*→0或全局存在。
+
+[R377](results/R377-a-C2-closed-metric-impedance-chart-for-all-normalized-physical-phases.md)以H¹阻抗给真闭C²metric的全部normalized Jacobi phase解析满射，无额外slope门；未解决有限非轴对称解自身特征漂移产生的全非线性残差，不能将这一新谱图当作闭面存在。
