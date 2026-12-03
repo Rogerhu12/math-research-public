@@ -1,0 +1,121 @@
+name: Fit one globally bounded control net to the two restored shoulders and polar disks
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-r938-bounded-control-net-from-the-earlier-shoulder-to-the-hard-polar-disk-20261203.yml'
+      - 'topics/visible-flex-new-mechanism/computations/complete-sphere-bounded-cartesian-control-net-after-the-five-physical-steps-20261203.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bounded-control-surface:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 95
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      CFG: computations/complete-sphere-bounded-cartesian-control-net-after-the-five-physical-steps-20261203.json
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_one_bounded_control_surface_after_the_five_physical_Cartesian_trials.py
+            /topics/visible-flex-new-mechanism/scripts/r938_bound_a_free_Cartesian_control_net_between_two_actual_closed_surface_collars.py
+            /topics/visible-flex-new-mechanism/scripts/r938_release_the_whole_Cartesian_bridge_from_the_actual_wide_cut_to_the_extended_positive_disk.py
+            /topics/visible-flex-new-mechanism/scripts/r938_solve_shared_velocity_frames_and_signed_curvatures_on_a_free_Cartesian_bridge.py
+            /topics/visible-flex-new-mechanism/scripts/r938_vary_the_spatial_bridge_by_complete_latitude_velocity_and_curvature_equations.py
+            /topics/visible-flex-new-mechanism/scripts/r938_the_velocity_and_curvature_of_a_complete_physical_latitude_in_equal_arclength.py
+            /topics/visible-flex-new-mechanism/scripts/r938_fit_a_complete_wide_sphere_with_the_full_positive_disk_clamped_at_its_physical_rim.py
+            /topics/visible-flex-new-mechanism/scripts/r938_restore_the_positive_nonrotational_polar_disk_as_one_bounded_Cartesian_donor.py
+            /topics/visible-flex-new-mechanism/scripts/r938_join_a_circle_orbit_tail_to_the_actual_wide_sphere_and_solve_its_physical_acceleration.py
+            /topics/visible-flex-new-mechanism/scripts/r938_upgrade_only_the_accepted_disk_trace_and_test_every_returned_spatial_latitude.py
+            /topics/visible-flex-new-mechanism/scripts/r938_continue_the_same_shallow_Smyth_disk_by_radial_series_and_high_order_registered_transport.py
+            /topics/visible-flex-new-mechanism/computations/complete-sphere-bounded-cartesian-control-net-after-the-five-physical-steps-20261203.json
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Authenticate four completed archives and both paid Cartesian field definitions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,subprocess,zipfile
+          from pathlib import Path
+          base=Path(os.environ['PROJECT']);cfg=json.loads((base/os.environ['CFG']).read_bytes())
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          for ref in cfg['sources']:
+              b=(base/ref['path']).read_bytes()
+              assert sha(b)==ref['sha256']
+              assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==ref['blob']
+              compile(b,ref['path'],'exec')
+          for name in ('spatial','disk','width','control_parent'):
+              pin=cfg['control_parent'] if name=='control_parent' else cfg['previous'][name]
+              folder=Path('returned')/name;folder.mkdir(parents=True)
+              z=folder/'paid.zip'
+              cmd=['curl','--fail','--silent','--show-error','--location','--retry','4','--retry-all-errors',
+                   '-H','Authorization: Bearer '+os.environ['GH_TOKEN'],os.environ['GITHUB_API_URL']+'/repos/'+os.environ['GITHUB_REPOSITORY']+'/actions/artifacts/'+str(pin['artifact'])+'/zip']
+              with z.open('wb') as dest:subprocess.run(cmd,stdout=dest,check=True)
+              with z.open('rb') as f:assert z.stat().st_size==pin['zip_bytes'] and hashlib.file_digest(f,'sha256').hexdigest()==pin['zip_sha256']
+              with zipfile.ZipFile(z) as ar:
+                  manifest=[]
+                  files=[pin['summary']]
+                  if name=='control_parent':files.extend([pin['state'],pin['seed'],pin['compromise'],*pin['maps']])
+                  if name=='spatial':files.extend([pin['state'],*pin['maps']])
+                  if name=='disk':files.append(pin['field'])
+                  for ref in files:
+                      matches=[x for x in ar.infolist() if not x.is_dir() and Path(x.filename).name==ref['name']]
+                      assert len(matches)==1
+                      b=ar.read(matches[0]);h=sha(b)
+                      if 'sha256' in ref:assert h==ref['sha256'] and len(b)==ref['bytes']
+                      (folder/ref['name']).write_bytes(b)
+                      manifest.append(dict(name=ref['name'],bytes=len(b),sha256=h))
+              print('BOUNDED_CONTROL_PARENT',name,json.dumps(manifest),flush=True)
+          PY
+      - name: Install fixed numerical libraries
+        run: >-
+          python -m pip install --disable-pip-version-check --only-binary=:all:
+          numpy==2.3.5 scipy==1.16.3
+      - name: Fit the bounded net and measure the complete five physical layouts
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,sys,subprocess,time
+          from pathlib import Path
+          root=Path(os.environ['PROJECT']);p=root/os.environ['CFG'];cfg=json.loads(p.read_bytes())
+          out=Path('control-results');out.mkdir();start=time.perf_counter_ns()
+          code=subprocess.call([sys.executable,str(root/cfg['source']),'--config',str(p),'--input','returned','--out',str(out)])
+          doc=dict(run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],outer_ns=time.perf_counter_ns()-start,
+                   rc=code,source=cfg['sources'][0],config_sha256=hashlib.sha256(p.read_bytes()).hexdigest())
+          sp=out/'summary.json'
+          if sp.exists():
+              raw=sp.read_bytes();d=json.loads(raw)
+              doc.update({k:v for k,v in d.items() if k!='steps'})
+              doc.update(summary_bytes=len(raw),summary_sha256=hashlib.sha256(raw).hexdigest(),steps=[])
+              for st in d.get('steps',[]):
+                  part={k:v for k,v in st.items() if k not in ('trials','baseline')}
+                  part['trials']=[]
+                  for tr in st.get('trials',[]):
+                      small={k:tr[k] for k in ('fraction','state','projected_controls','failed') if k in tr}
+                      if 'metrics' in tr:
+                          small.update({k:tr['metrics'][k] for k in ('common','phase','k','flow','D_sample_lower','joint_score','raw_radius_max')})
+                      part['trials'].append(small)
+                  doc['steps'].append(part)
+          (out/'receipt.json').write_text(json.dumps(doc,allow_nan=False)+'\n')
+          print('RETURNED_BOUNDED_CARTESIAN_NET '+json.dumps(doc,allow_nan=False),flush=True)
+          sys.exit(code)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: actual-bounded-control-net-whole-sphere-${{ github.run_id }}-${{ github.run_attempt }}
+          path: control-results/
+          if-no-files-found: warn
+          retention-days: 7
