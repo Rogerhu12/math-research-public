@@ -224,3 +224,8 @@ R50以两个固定闭点给真整Tate对偶基；所有局部单位而非仅norm
 ## R51：固定有理trace和原ordinary首位
 
 固定原f及F1,F2给纯二次项的完整阶p公式；[π] trace在O的极点由原零矩消失，C2由Σr⁻²消去，第一矩再消log常数。式中保留原U扭点提升与M=pU、L=logU/log(1+p)，非零时经R34给原通常主部零，但尚未证明无穷非零。
+
+
+## R53公开CI触发与规则回执
+
+workflow_dispatch返回Resource not accessible by personal access token；未扩大令牌权限。按已授权的公开仓库计算方式，加入该脚本/workflow路径的main push触发，单job上限10分钟。私库22:31:56成功真实pull到aba6287645b4291e485e727950c44a2b33755d5c，根README及本题README存在性均核，规则未变。公共副本清理旧publisher重叠留下的rebase状态时，先保留HEAD到本会recovery分支，再git rebase --quit，未丢内容或强推。

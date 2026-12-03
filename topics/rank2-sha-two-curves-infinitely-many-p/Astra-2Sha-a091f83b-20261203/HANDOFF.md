@@ -46,11 +46,11 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R50（6eebf7bcd5）：p≡7 mod20 时 z=1 与 primitive ζ5 的真周期线性 Coleman 测试给完整第二 Tate 支的整 Λ 基。对全部局部单位的两个残余读数 A,H，G1 为(1,0)，Gζ 的第二值 ζ^p(1−ζ⁻²)²非零；不除 p 地检测所有原一次、二次项。尚无无穷原非零。
 
-- R51（本次）：固定f,F1,F2给原pure首位的阶p和Σ[fL²−2F1L/M+F2/M²]，精确系数(p−1)χ/(2π)。真实[π] trace在O无极点，唯一C2由Σr⁻²消去；原零、一阶矩消全部log常数。M=pU单位、L=log U/log(1+p)，外和无穷非零未付。
+- R51（34c6ed9cd3）：固定f,F1,F2给原pure首位的阶p和Σ[fL²−2F1L/M+F2/M²]，精确系数(p−1)χ/(2π)。真实[π] trace在O无极点，唯一C2由Σr⁻²消去；原零、一阶矩消全部log常数。M=pU单位、L=log U/log(1+p)，外和无穷非零未付。
 
 ## 当前推进
 
-R53验证脚本/workflow在694a1900ca发布（B=2000、scale=4096），Actions派发接口返回403；正用允许的仓库CI触发方式继续。实跑通过前不登记计算结论。
+R53验证脚本/workflow在694a1900ca发布（B=2000、scale=4096），PAT无Actions手动派发权限；采用已授权的仓库push CI，仅本脚本/workflow变更触发。实跑通过前不登记计算结论。
 
 继续证明无穷p上min(τ137,τ219)=0或原Lang–Witt系统至少一个非零。全深惰/普通公式保留同一原函数、精确norm与所有p^h，避免把目标加强成首位单位。R43–R46全深惰/普通公式已付；继续全深矩的固定函数实现及真正跨p约束。
 
@@ -58,7 +58,7 @@ R53验证脚本/workflow在694a1900ca发布（B=2000、scale=4096），Actions�
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 29d6b6f8843effda06e7d1fa862424205f291917（台北22:29:27）；私库 a5d6a6838a0924944197bf77b62b19bc4012e9ed（台北21:42:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 ff7ecdacf0c349e98044e5db6d2a030de6ac6ad9（台北22:34:01）；私库 aba6287645b4291e485e727950c44a2b33755d5c（台北22:31:56）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 

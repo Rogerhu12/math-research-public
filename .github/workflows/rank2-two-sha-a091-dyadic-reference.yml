@@ -2,6 +2,11 @@ name: Check the fixed common dyadic twist reference
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/rank2-two-sha-a091-dyadic-reference.yml
+      - topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/check-common-dyadic-twist.py
 
 permissions:
   contents: read
@@ -28,4 +33,5 @@ jobs:
           python topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/scripts/check-common-dyadic-twist.py > "$RUNNER_TEMP/common-dyadic-reference.out"
           cat "$RUNNER_TEMP/common-dyadic-reference.out"
           sha256sum "$RUNNER_TEMP/common-dyadic-reference.out"
+
 
