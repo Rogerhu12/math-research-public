@@ -115,3 +115,6 @@ R51已给原两步相对积分及偶壳切向全部常数，裸ω不能穿Gauss�
 
 
 R53已核原κ全部充分大支持指标非零及真实factorial分母。固定多角分母的二次主项与原分子n²log n上界之间没有矛盾；继续查真正残余角色和原usual条件能控制的指标，不把central j(p±1)条件强加非central小order。
+
+
+R54已付同一固定非零正Gaussian theta线、原点formal germ及实际ordinary unit Mellin比较。当前优先核theta群下全柱质量代数化及与原对数矩的有效误差，保留p依赖Igusa单位；不在torsion处非法令logζ=0，也不以逐层非零替代极限非零。

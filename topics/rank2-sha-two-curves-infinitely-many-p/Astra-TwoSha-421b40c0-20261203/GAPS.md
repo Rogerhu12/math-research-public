@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 20:26 台北更新至 R52。原usual判据已付，主目标未完成；当前四项准确缺口如下，旧路线证明与限制保留在后文。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 20:32 台北更新至 R54。原usual判据已付，主目标未完成；当前四项准确缺口如下，旧路线证明与限制保留在后文。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -322,3 +322,8 @@ R50完整普通迹已付；它的全p-root正则化不逐项赋值于log极。�
 ## R53：不能省去原系数的阶乘分母
 
 [R53](results/R53-nonzero-signed-theta-coefficients-and-factorial-denominators.md)证明原κ_m在充分大4倍指标非零，并分别控制large-prime正估价和small-prime负估价。后者确实使真实Weil高度块超二次；前者仅给3n²log n/32+O(n²)上界。因此R47有限角的任意固定二次常数不能靠增大有限输入自动压倒此界。仍需usual反设到非central分子抵消的实际传递；残余角色不匹配另文核查。
+
+
+## R54：固定正theta线已实现，原权导数非零仍待证
+
+[R54](results/R54-fixed-positive-gaussian-theta-section-and-original-ordinary-derivative.md)将原普通signed导数精确写成同一固定非零正theta截面的单位对数矩，全部原tame test、Igusa和Euler因素已付。正在研究该固定线的真实theta群与全层柱质量。即使逐层质量或有限log和非零，也必须另控极限的精确消失；正线次数、Ψ非零、空间Taylor非零均不直接提供这个控制。

@@ -270,3 +270,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R53：真实原系数最终非零及factorial分母
 
 [R53完整证明](results/R53-nonzero-signed-theta-coefficients-and-factorial-denominators.md)。Greenberg刊本Th1和四原角色的准确正号给所有充分大4|m的κ_m≠0；固定A使A^(m+1)m!κ_m整。对(n/2,n]内4倍指标，p>n的正估价总质量≤(3/32)n²log n+O(n²)，而p≤n的负估价总质量/n²趋∞；后者从R49/R50实际普通测度、全部tame Mellin支非恒零与任意有限全射线素集得出。两种高度严格分开，不能以复指数界假定原κ的Weil高度O(m)，也未把有限多角的二次分母质量与n²log n上界倒置。
+
+
+## R54：同一固定正theta截面与原普通导数
+
+[R54完整证明](results/R54-fixed-positive-gaussian-theta-section-and-original-ordinary-derivative.md)。原tame向量可选同degree有限同源和，给固定Gaussian椭圆曲线上的真正正次数theta截面Ψ，规范椭圆formal Taylor系数均在一个数域；活截面非零通过实际局部test及Greenberg证明。原点每个投影向量为零，故R52权导数中的half-det可在该点去掉。RV一般binary lattice测度实现Amice=Ψ(c₀⁻¹log(1+S))的原点formal式，完整普通解析延拓由测度给出；原Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂。原Igusa因子及Gaussian Euler均保留，空间截面非零尚不推出这个Mellin权导数非零。
