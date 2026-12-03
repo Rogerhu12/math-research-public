@@ -250,3 +250,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R50 — 固定Gaussian germ的原普通完整moving Hecke迹
 
 [完整证明](results/R50-ordinary-moving-hecke-trace-of-the-fixed-gaussian-germ.md)：原Hα在首μ_p壳前延为有限log加analytic，原Kθ(0)=0使全p-root norm迹正则化，中心均值精确−log(1+p)Kθ′/logγ，无生成元假设。完整Gaussian ray上(Tp−a_p)H为−barπ log(1+p)Kθ′/logγ，含连接水平支及另p个étale侧支。两个水平项本身的原四阶系数不可能相消，bad时非水平分支必须补偿。证明给真实finite-weight depletion Euler，不把p-adic邻点迹当复侧中心形式算子。
+
+
+## R48 — 固定空间Jacobi双jet与alternate普通权中心归一
+
+[完整证明](results/R48-fixed-jacobi-spatial-jets-and-center-euler-normalization.md)：alternate CM域J的primitive权族由一组固定正定二元格给出；exp(−xy/(4πImτ))修正的Jacobi germ，其(s+m,m)导数精确是Maass升m次的weight1+s值。全部真实tame翻译以明确det半权延拓组合，同一原κ_m对角保持全常数。实际ordinary中心只解析插值Euler-modified值；趋权一的正整数列使非unit Euler项消到任意固定阶。对称延拓的A_p重新定义，未冒充旧A_p；空间变量不被当作两p-adic权变量，未认同辅助轴向导数与原I*。

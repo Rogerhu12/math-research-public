@@ -103,3 +103,6 @@ R49已给普通split的原Kθ′精确usual判据及全盘signed根；继续同�
 
 
 R50已使普通原K′等于固定Hα的完整moving迹；原水平两项不能自行消去。GAPS顶部已按全局代理更新四个准确剩余命题及其量词，仍无无限非零证明。
+
+
+R48固定Jacobi双空间jet和中心Euler均已付；惰I/普通J的轴向family与普通I的R52不同，必须各自保原period/branch，不能跨对象合并两个斜率。

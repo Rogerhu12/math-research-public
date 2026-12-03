@@ -228,3 +228,8 @@ R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19d
 ## 2026-12-03 20:18 台北：R50完整普通移动迹
 
 根全文核0b3611a0bd379ee672678cc60da6a96fac0a2187，修R44链接。复核首μ_p完整log空间、Banach Volkenborn收敛、norm去log后的branch独立、有限free power-map与D^m算子极限、真Katz source/target Tate基、全p个étale侧frame恒等、finite Euler及水平四阶估价。全局代理四项准确缺口已置顶GAPS，最近桥缩短与仍扩同一对象的部分明确区分。原目标未完成，继续真正单Hida支及固定theta线。
+
+
+## 2026-12-03 20:19 台北：R48固定Jacobi双jet
+
+根全审1c5f1c3f8c188ef38d8398385b52cdd240fc0c76，逐式核第一圈V_p返回及Euler、P_L理想格和unit计数、Maass迭代binomial系数、det-normalized真实tame同源因子、2πi与原κ的全部常数、两refinement对称平均的even符号。R50已实际推9e3d5cf80a8504405cc667c5a6a8a08d9ad84c72。未将固定空间生成函数当成二p-adic权family或给未知I*非零。
