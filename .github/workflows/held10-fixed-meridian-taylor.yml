@@ -1,0 +1,56 @@
+name: Enclose the original fixed meridian by consistent rational Taylor jets
+on:
+  push:
+    paths:
+      - .github/workflows/held10-fixed-meridian-taylor.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/certified_meridian_taylor.py
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  enclose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/certified_meridian_taylor.py
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shoulder/fixed-target.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shoulder/physical.json
+      - name: Read current research rules and retain the actual source identity
+        shell: bash
+        run: |
+          git fetch --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/meridian"
+          git rev-parse HEAD > "$RUNNER_TEMP/meridian/source.txt"
+          sha256sum "$TOPIC/scripts/resume_980f70e5/certified_meridian_taylor.py" "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder/fixed-target.json" "$TOPIC/scripts/resume_980f70e5/parameters/keep-shoulder/physical.json" >> "$RUNNER_TEMP/meridian/source.txt"
+      - name: Prove the complete coverage and the common derivative identities
+        shell: bash
+        run: |
+          python "$TOPIC/scripts/resume_980f70e5/certified_meridian_taylor.py" --audit --out "$RUNNER_TEMP/meridian/audit.json" > "$RUNNER_TEMP/meridian/audit-stdout.json"
+      - name: Retain the complete original arc coefficient packets
+        shell: bash
+        run: |
+          python "$TOPIC/scripts/resume_980f70e5/certified_meridian_taylor.py" --left 0 --max-width 1/512 --out "$RUNNER_TEMP/meridian/complete.json"
+          gzip -9 "$RUNNER_TEMP/meridian/complete.json"
+      - name: Exercise the original material chart through the last true breakpoint
+        shell: bash
+        run: |
+          python "$TOPIC/scripts/resume_980f70e5/certified_meridian_taylor.py" --coordinate material --left 159/100 --max-width 1/1024 --out "$RUNNER_TEMP/meridian/material-cone-transition.json"
+          gzip -9 "$RUNNER_TEMP/meridian/material-cone-transition.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-fixed-meridian-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/meridian
+          if-no-files-found: error
+          retention-days: 60
