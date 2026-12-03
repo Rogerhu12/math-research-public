@@ -14,7 +14,7 @@ $\delta_{\rm mat}\ge.1D$、$\delta_{\rm E}>0$（含反射）、reach$\ge.1D$，
 history_v4专职global，不派局部计算。
 [GAPS](notes/Astra-held10-980f70e5-GAPS.md)/[issue19](https://github.com/Rogerhu12/math-research-public/issues/19)
 维护完成量词/跨题范围，主要命题仍1。
-初始根/题/授权/母题/H/log/open/notes已全文读；现R291至§12、R294至§14、R295至§11、R296、R297当前99661899、两轴后验§1–9及global后续已读。
+初始根/题/授权/母题/H/log/open/notes已全文读；现R291至§12、R294至§15、R295至§14、R296–297、两轴后验§1–13、body账本及global后续已读。
 每小时真pull、每次双README只读差/遵从/记完整头；nonFF真rebase再推至成功，每结论即推。
 H<10KB、MD<100KB、题<200MB；数组/网格/逐格证只Actions。
 token仅CLI/env；新代理按根规gpt-6.2-astra/ultra。
@@ -22,21 +22,22 @@ token仅CLI/env；新代理按根规gpt-6.2-astra/ultra。
 
 根独立窄tree:0 clone /home/agent/held10-root-active 最后真pull
 **d08133634f238b47ae6c7371eba579a8c8b7ff24**，双规空差。
-根07:52、08:20、08:55真pull均启动前unavailable；API不冒git。
+根07:52、08:20、08:55、09:26真pull均启动前unavailable；API不冒git。
 旧未推1f264dd6/patch/bundle/全部恢复位置和已记pull至07:55见
 [63f99a83时H](https://github.com/Rogerhu12/math-research-public/blob/63f99a83fc56b8bf087b4326526627527a029ae2/topics/visible-flex-held-10pct/HANDOFF.md)及其旧H链；
 恢复先保护未推对象，再真rebase，旧H/log/index不得覆盖新稿。
 
-已记云pull至08:22及源/恢复账见
-[fe3c8037时H](https://github.com/Rogerhu12/math-research-public/blob/fe3c8037d6e0b74b9e2763cc114c5deb0cbd2f93/topics/visible-flex-held-10pct/HANDOFF.md)。
+已记云pull至08:46及恢复账见
+[4080f687时H](https://github.com/Rogerhu12/math-research-public/blob/4080f687bd49a6c583e8b37020e649531486e9f1/topics/visible-flex-held-10pct/HANDOFF.md)及其旧链。
 新增真实pull（UTC，双规均b948/9718空差）：
 
-- adaptive C0 **7ce5a1946811d51bb488a603bcb420e1732d8d2c**@08:25:44。
-- adapter **3b2b4195ea98ac5f4f591ce95c3531cf39a4bd43**@08:35:02。
-- 两轴BVP **13cabd9e4cd932725a4cbf79e14dacd8094aae7b**@08:36:01。
-- operator/位置原函数 **f93d340dc0cdf70caf3c66e848ffc14cb9d330fb**@08:46:27。
+- mean联合 **02be5ca20e5910328b3647b68469ac64c2c0cfac**@09:02:56。
+- 空间skew **3b2e0ea2f25b302bf79bfd6756fbfc9a3d13839d**@09:10:01。
+- 方向/账本 **115a1c5549dc30343edd5c51b4fe57d111ee06a6**@09:20:10/15。
+- 真桥 **da1bdbaa3df8c34541d9c75a26fb5b5019091014**@09:26:20。
+- χ探针 **ca16b43b666bb9ed04f13202311d62fd6df7e17f**@09:30:06。
 
-长云计算每30分钟真实pull/查双规；08:23:55根API复核原blob无变。
+长云计算每30分钟真实pull/查双规；09:27根API冻结422b5feb9875e937b71caf8d981a0b316affdff9核原blob无变。
 
 ## 固定对象与完成逻辑
 
@@ -56,19 +57,19 @@ R23§7法向层给reach≥min(σ,1/K)，无需新全点对网格门；
 §8已给C²全时连续，无需C³。
 δmat10%不是整像10%，δE只是约1e−76微标所致正数，最终透明说明。
 
-## 当前同一bf5e：完整帽已付
+## 当前同一bf5e：帽已付
 
 canonical **bf5e0d8d767f1eb58a012865a5642cbbc1c88d9ca7d1906af3bbf25af4d7ecb9**；
 肩 **6955b1f150b1e90958d6662dd9a899f49f3006dd580b0ca9fc73d1acde7d59ac**；
 帽 **47297f5f5c5a04616143ed35e617bf4c2ebf9f1998099cd7abe4f69381bf157a**。
 shared/control/jet/rowwords全SHA见R291/R293；
-四小控制已00f235e1永久保存，勿重复参数树。
+原控制已00f235e1永久保存。
 
 [R293](results/R293-the-complete-bf5e-cap-below-the-original-tolerance.md)52cf1ced：
 整帽metric<5.21965e−12、support>1.1823951949、radius<1.277921979、
 未标K<3.283269020、标后K≤3.3264。
 选原外桥1.510409e−12；center/H0更差不拼单项；自己全626/两桥/90领/lift/深核齐。
-run47047430486/art15690814917，完整身份见R293。
+run47047430486/art15690814917。
 帽不再扩候选/重付。
 
 ## 自身肩、真实端口与当前工作
@@ -85,19 +86,16 @@ support≥.45479717244047936905、radius≤1.48986387144734626091、
 K≤3.04939708108368318295；自身轴差≥.299771200788193418520782。
 frame47052684562/art15697753376；空间47063194112/art15697594458；
 ownK47057456205/art15699375599；纯挂接47064693166/art15699286363，
-完整工件摘要见R297。
+工件摘要见R297。
 全SHA/1182覆盖/实际法向转换见R297，不借旧988d。
 
 末E≤3.94596849672264e−10、Z≤7.14212568319019e−10仅C0，
 不得微分/塞weighted C²/当缝下界。账本主因是积分残差，不是2^-240取整。
-geometry的同packet两轴BVP/位置原函数已实际成功：
-47069528444/art15700107683，ZIPaffe74824cd46d8baaab48631dee74181c959b99db49ea878e97ee7969de2deb；
-receipt2a673e4d171414c06e227b4bade02d6ac1be01f26455cbad0494383c981e37e7。
-128有限验证已付删除费返回原256迹：
-Eop≤3.760626585727e−12、居中XY≤5.092376802089e−12、
-居中z≤2.563625440951e−12、vector≤5.701269761724e−12。
-全部body384保留；operator不冒Frobenius，居中不冒旧d0绝对误差。
-下一保空间skew方向/双轴边界，未全肩重求，旧几何不重付。
+原cut角ODE两轴/原函数/空间skew/单位Gram均实际付，见两轴note§1–13：
+空间47073288762/art15703380238；方向47074968983/art15704405365。
+同原256迹Eop≤1.381212346942e−12，居中XY≤1.898762799979e−12、
+z≤1.343844228699e−12；operator不冒Frob/居中不冒旧d0。
+角切向C_ang+τE_A、径向真单位Gram已在root实际消费；全部body384和删除费齐。
 
 原cut ell=7182982917234425/4503599627370496，r约.6156127417。
 桥沿s增加/r减小，真r(s)不由r包围中心改定义。
@@ -113,50 +111,50 @@ d_*=(1/2π)∫[X_z(s_m,u)−C_z(r_m,u)]du，物理u平均；
 支撑减5e−6/半径加5e−6，metric/K不变，g*、原场字不改。
 全时角移/竖直旋转不改变均值，使用同一个常数。
 
-[R295](results/R295-full-circle-original-developable-terminal-series.md)至§11/8facb4b7：
+[R295](results/R295-full-circle-original-developable-terminal-series.md)至§14/5364541e：
 完整原Frenet六jet/物理角、显式C0九jet及N/T投影误差已证。
-Horner e44fb0d3的1278真实核对/独立审计767ef692通过。
-structured模块6a7ea9d7单次Euclidean后验，74准确检查/2拒绝；
-Uniform当前99c7f907按(1+ψθ)零系数作physical-u均值，
-15准确检查/2拒绝；只中心化位置零导竖分量，原角/s导不改。
-只先微分原有限字，后验球不微分。
+Horner、显式九jet/单向量后验、物理均值及分段核均已独立核验；
+Uniform99c7f907按(1+ψθ)零系数中心化位置，不改其他导数。
 
-原端点47063193927/art15698861674 success，
-ZIPda9745eec128d0087de0ab4bd4470211cd9b1b93e6ec376ca76f20bd21d6f816；
-packet7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc。
-冻结852f/首版extract b841/consumer2d2e；后bc23/33d仅强化身份守卫。
-准确cut/mean/原M,N/1182格齐，body2k/frame k。
-18个M/N96+frame256组合余项<3e−15原封保留；
-body384全局Taylor尾放大至1e−3，完整粗回执保留，不冒桥已过。
+原终端47063193927/art15698861674，packet
+7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc。
+同真cut/原M,N/1182格；18个加权组合与12个C0 body缓存逐字复用。
+adaptive47066386239/art15699787220已付全256+剩余字C0尾，
+值误差≤1.248861e−16、先行角导≤3.842381e−14；不微分后验/不冒weighted尾。
+原96/粗Taylor/条件零E/Z记录见R295，非新桥证。
 
-finite C0分裂源d46fedbd：
-原高频先精确取导，以Σ|c_k|k^d支付实角C0尾，低段原组合；
-不删除系数/改场/冒weighted尾。
-首96 cutoff47065830441/art15697844589真实success，
-但b的>96真实尾4.4692e−10仍宽。
-后继47066386239/art15699787220已success，ZIP
-f9989c149c51356a926bc12b8fed8d3c3734f2f87947f7f8734658f3e3df33a2。
-原12 body全选择256；高频剩字全费，值C0误差≤1.248861e−16，
-先行角导C0误差≤3.842381e−14。原18组合/目标/packet逐字复用。
-零E/Z表不是实际证。
-新combined消费源dcd7ae8e/SHA574b3411、workflow02be5ca2，
-实际run47072135879正在运行：复用18+12缓存+实际BVP，
-不重组合/不求原场，输出真均值区间、原九jet、有限中心包。
-真实桥系数严格定义为原ODE真两jet差；有限中心只付界/显示。
+真mean联合47072135879/art15700534383已success，receiptfc6ca133；
+自身d_*准确区间已出，R294§15导出40ee03e3实际绑定。
+原ODE真两jet差是准确桥系数；有限中心只付界/显示。
 
-真端口齐后root付六宽C²桥metric/支持/半径/K。
-global已核：桥若metric≤1e−11、R≤1.49、σ≥.31、K≤3.3，
-即可合D≤2.98、reach≥625/2079>.298、轴差>.2997及四峰识别；
-这是充分预算，不新增门。R2911252完整J六档0接受/当前RHS预测均保，未冒新场。
+**真实桥已付但终容差未达：**47075967508/art15702918801，
+ZIP70a9278ba5dc818a8e6784291191c84b9e92f752819dc70b2c9c70b5a10bd337；
+main receiptb3da4a3ff63dc3a32876d19a2b48bc53a2f8a55fdd8dd660185d9cff7f906cd9，
+桥SHA72a84764e8418817d79802964547b79dfcd95837a08a01386445de6d2f1d2df1。
+同d_*、N0宽1/100000，T0宽8/25且三段quartic层1/64；
+N1/T1/N2/T2均1/100000000、普通Hermite。结束r>.2956127>R。
+120真闭区间/全角metric≤1.83497958648e−11、K≤.559861581921、
+σ≥1.23493458706、R≤1.371174000006。几何过，1e−11未过。
+pure有限a/β/τ全部实付；δ1T≤1.228353e−12。
+global正写R298全闭/全时/全E(3)/reach及ledger；根准备同真实6宽5PLY。
+当前准确图/宽可保持，后续只收紧同图证，不因近目标而收尾。
+
+原body账本47074961171/art15702249189：B99.8053%来自e→v，
+直接v残差只1.75947e−15；chart活跃贡献98.2029%，初值0/舍入/结点非主因。
+runs三格χ=P/(Jr²N²)探针47076606801/art15703692798已返：
+各完整终端费用约旧.62–.64，但非新全域A/B；保全分母导数/advection/Ωχ，
+B另付格内χ，不拿小χ右端代积分。继续同源块有号原函数抵消；
+不保多余的“每个本地子项都下降”门。
+geometry已备只复用有限ρ/K/G/JX、重价外部真A/B的入口，待真正完整新账本。
 
 ## 生成与旧场
 
-[R294](results/R294-registered-full-time-family-and-material-mesh-generator.md)至§14：
+[R294](results/R294-registered-full-time-family-and-material-mesh-generator.md)至§15：
 合成PLY非bf5e成品。
 原primitive/Deno帽/全帽组件已返，身份见R294§8–10。
 真pole=宏常数+原零点偏移−1.5444773238270706…e−13+d一次；不改三lift宽。
 原肩47064155611/art15698861388有4200检查、12ell环/全256频/赤道z逐字0，仍是有限预览。
-runs已备非均匀物理u六jet/准确材料点/真mean参数接口；已实际4626新插值检查，不冒桥证。真宽/证齐后出五时小网格，不重肩/帽。
+runs已备非均匀物理u六jet/准确材料点/真mean，正在接真实特殊T0核；全局ledger齐即5PLY，不重肩/帽。
 旧988d自身metric/K/frame恢复也已success，全身份/范围列R297§7，不转给bf5e。
 
 继续同场端口/桥、全图与全时合账、旧层真实下降和实际网格交付。
