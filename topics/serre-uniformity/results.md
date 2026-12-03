@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1842：完整 CM 整增广基及两水平全消的单位返回**：[R1842](results/R1842-original-integral-CM-ray-basis-and-unit-descending-return.md) 在原完整偶环保最高 $M^{h_\chi}$，以同射线真实素差居中得到 $(M)$ 的 $W$ 基。角向改变生成元给明确的中心首 $p$ 位；沿有理倍数 $b=7$ 改射线，则权 $2p+2$ 的两条水平读数逐臂全消模 $p^2$，实际 CM 特征差为单位。消掉全部增广后可整地归一成完整 CM 恒等算子，故其所有下降分支之和就是原 $\mathcal J$。指定 $MJ_\infty$ 下降迹为单位，whole 前驱的完整下一位仍保留。
+
 - **R1841：固定完整射线仍能张满真实 CM 增广理想**：[R1841](results/R1841-original-fixed-ray-commutators-and-prescribed-CM-return.md) 原 $R=\mathbb T$ 变形的剩余核具有两个实际不共线非对角方向；逐次交换子在所有 $K_0$ 阿贝尔扩张上恒等，却依次读出 $q^{2j}$。Chebotarev 遂在同一 $6p^2$ 生成元射线选真分裂素度，差算子张满 $(M)\subset\kappa[M]/M^{h_\chi}$，两水平臂整同余至 $p^2$。真实整 Hecke 组合可指定任一 CM 返回；链长足够时精确返回原 $w_*$，全部下降差等于其完整 $G_\star-N_y$。尚未求出该非零返回的最终值。
 
 - **R1840：指定真实 CM 前驱的完整下降迹差确非零**：[R1840](results/R1840-original-CM-predecessor-and-complete-descending-difference.md) 在 $h_\chi>\dim e_\chi U$ 的真实支上，原标定 $w_*$ 确属 whole。以 $a_s=2+6s+\sqrt{-3}$ 与 $a_s+6p$ 的两条实际射线选真分裂素度；所有共轭角组成的子群和原全纯低行保证某个指定 $s$ 的水平差 $E_s(w_*)\ne0$。两整 Hecke 像之差在 $p\mathcal M$，故两组全部下降分支差除 $p$ 恰为 $-E_s(w_*)$，保全正 $p$ 补。完整返回的 $N_y$ 仍为零，未知是前驱本身的完整下一行。
