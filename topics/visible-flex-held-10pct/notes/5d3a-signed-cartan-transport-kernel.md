@@ -343,3 +343,35 @@ $-N/[r^3(ED)^{3/2}]$ 以有向平方根区间计算，并检查该完整区间�
 新中心及其全部余量内。九项均已在可用 JavaScript 环境实际通过。
 这些检查仍只是独立实现核对；新一阶核的数值全域结论必须另由
 完整 626 格回执给出。
+
+## 新字段的显式绑定驱动
+
+[`common_bound_signed_transport.cjs`](../scripts/resume_980f70e5/common_bound_signed_transport.cjs)
+是独立入口，直接调用上述冻结一阶核的 `cell`、积分和角算子；
+它不复制或重命名某条旧字段的数值回执。源码 SHA 为
+`89e43e33c3bb3337576541306d1f2f1fdb846b4c075181b3cf99bfcb3f93832d`。
+命令行依次为 `QUINTIC RAW GEO SPINS OUT BINDING [limit]`。
+
+绑定文件必须给出原曲线、完整有限文件、stored jet、原 raw、
+原度量和自身完整角积分的 SHA，以及准确格数。
+其中 `direction_remainder=[n,d]` 和 `domain_certificate`
+记录该字段自身已证明的
+
+$$
+ \sup|BT-A_hN_h-e_\theta|\le\rho:=n/d.
+$$
+
+这是一条必须由调用者另行证明的几何假设；驱动不会仅因为收到一个
+字符串，就自动证明该几何界。对任意这样的 $\rho\ge0$，前文空间式
+的最后项准确替换为 $\rho\int_a^r\|v\|_\infty$，其余证明不变。
+因此其他共同输入可复用通用定理，但必须重新计算自身各格、
+自身角积分及自身几何域，不能借用 5d3a 的数值常数。
+
+输出与恢复状态同时保存驱动源码 SHA、冻结一阶核 SHA 和完整绑定
+文件 SHA；任何一项改变都会拒绝接续旧状态。格数和所有字段身份也
+在入口逐项核对。独立驱动核对
+[`audit_bound_signed_transport.cjs`](../scripts/resume_980f70e5/audit_bound_signed_transport.cjs)
+使用两格准确欧氏平面 $E=1,Z=0$，其准确 $k,v,\delta,e$ 全为零。
+可用 JavaScript 环境的真实执行得到完整两格 Gram 上界为零；
+将绑定中的有限文件 SHA 改为零串后，入口准确拒绝。
+这项核对检验准确零模型与数据契约，不替代新研究字段的完整运行。
