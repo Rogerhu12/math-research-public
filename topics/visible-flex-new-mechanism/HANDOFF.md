@@ -4,8 +4,8 @@
 
 ## 规则与实际同步
 
-公开最近成功的终端 pull／双 README 检查为 **2026-12-03 16:09:09 UTC / 5e38e143d2e6d01b325d081abfee56c3d98d99b5**。
-私库最近实际终端 pull 为 **2026-12-03 16:09:09 UTC / 4ca4cc9666f63b9fe1923136bf785de14f560f84**；QUEUE本会话/2026-12-02进行中。
+公开最近成功的终端 pull／双 README 检查为 **2026-12-03 16:46:16 UTC / 62e4005ab8005d5c6939b4b1496074a9284f4859**。
+私库最近实际终端 pull 为 **2026-12-03 16:46:16 UTC / dad53f8ea2e00f016c5077b343e707f86be40077**；QUEUE本会话/2026-12-02进行中。
 第九次native47090535734/job144397976074成功，push8906724df9e3840f8fceb0ec4fe4af74af29c504，art15748455583/752/c00cadcf。公先pull16:08:58，再私/公16:09:09，3README未变/QUEUE正确；下一真实pull≤17:09:09 UTC，rerun144397976074。上两固定句格式不变。
 根blob b9484a599d60e395cafa7258690df32bca330fc2、题54ea7190110fd3437ef032ea4d51363d401ac264、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变；已读根18/1006f730、私17/ba08d8db差异。每次pull含失败/NFF查README，有变只读差异；NFF即pull --rebase再推直到成功，无force；API不算pull。
 无附加电脑；根8授权小UTF8 API写，科学仅公开Actions。H<10KB/open<30KB/md<100KB/topic<200MB；数组只临时artifact，git留源/参数/run/hash；内费用已含外，数学用美元。已付结论/科学不重做。
