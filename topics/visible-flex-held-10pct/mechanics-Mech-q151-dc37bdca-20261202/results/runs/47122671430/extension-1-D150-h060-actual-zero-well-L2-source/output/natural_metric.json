@@ -1,0 +1,10 @@
+{
+  "contract": "e60cd6fda840a1e0df3b97e00abc5fcf37392ea2207f06f27c461f491d0df203",
+  "one_direct_thickness_mm": 0.6,
+  "source_blocks": 328,
+  "skew": 9.770816414767239e-17,
+  "maximum_native_HVP_relative": 6.199728942426832e-15,
+  "wall_seconds": 200.61744955900002,
+  "physical_matrix_sha256": "1931df62f03dd12bc6930def1dd389232c3be81b19a067c31092e92d76997e1b",
+  "used_as_metric_only": true
+}

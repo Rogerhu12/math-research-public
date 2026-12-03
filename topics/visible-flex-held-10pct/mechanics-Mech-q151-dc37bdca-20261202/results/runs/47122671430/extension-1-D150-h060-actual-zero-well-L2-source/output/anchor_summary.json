@@ -1,0 +1,56 @@
+{
+  "schema": "q151-signed-thickness-L2-anchors-v1",
+  "contract": "80a391866f90ad3d556b2b19b47b61f11252633fc23ea791848336d0dd4be86d",
+  "points": {
+    "D150_h060-zero90": {
+      "result": "points/D150_h060-zero90/point_result.json",
+      "sha256": "59c3ed6eb00d31655e735895e67bf1fc5af868848ea70cb8d4625934e4fe45f0",
+      "field": {
+        "member": "points/D150_h060-zero90/states/d12cf15c89a1792a0e94a43cb3ed48817cbafc5f2b123fa34ea6bf589110f895.npz",
+        "x_sha256": "d12cf15c89a1792a0e94a43cb3ed48817cbafc5f2b123fa34ea6bf589110f895",
+        "npz_sha256": "628422222f9d862037cc4ac501502d93c4125d8d6b9938b8d19ae3da137a4552",
+        "iteration": 30
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    },
+    "D150_h060-well30": {
+      "result": "points/D150_h060-well30/point_result.json",
+      "sha256": "e9dfc0536b1830a8cb4b28b5003fea17624ecd654d19aa282497f06713cb319c",
+      "field": {
+        "member": "points/D150_h060-well30/states/3c4eca09312ce5c21d59058221170ccac88515d95c25110379af1cf87f6344a9.npz",
+        "x_sha256": "3c4eca09312ce5c21d59058221170ccac88515d95c25110379af1cf87f6344a9",
+        "npz_sha256": "4a77a42ee6e9a0c05e6b9359ceb114d10f674e7a8e4015ac81b7db680a1e0ac7",
+        "iteration": 34
+      },
+      "G3_status": "G3_assessed",
+      "same_field_G5_reused": false,
+      "source_stationarity_both": true,
+      "G3_G5_each_physical_face_2pct": {
+        "quadrature_exterior_abs": true,
+        "quadrature_interior_abs": true
+      },
+      "G3_G5_energy_and_force_2pct": true,
+      "G3_G5_membrane_and_cross_surface_peak_2pct": true
+    }
+  },
+  "zero_and_30_degree_phase_well": {
+    "D150_h060": {
+      "G3_well_to_zero_energy_J": 0.00963299238069077,
+      "G5_well_to_zero_energy_J": 0.009632992389986543,
+      "two_actual_source_stationarity_gates": true
+    }
+  },
+  "eligible_for_numerical_continuation": [],
+  "unresolved_numerical_or_physical_states": [],
+  "complete_source_stationarity_all": true,
+  "whole_paths_or_thickness_convergence_inferred": false,
+  "requested_equilibrium_candidates": 2
+}
