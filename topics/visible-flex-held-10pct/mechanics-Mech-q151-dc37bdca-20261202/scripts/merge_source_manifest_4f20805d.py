@@ -106,6 +106,8 @@ RECEIPTS = (
      ('batch58_H020_two_true_held_neighbors', 'batch58_two_held_source_recoveries', 'batch58_D150_remaining_forty_and_five_zero_meetings', 'batch58_thin_native_and_five_peak_recoveries', 'batch58_common_h005_source_angular', 'batch58_M7_saved_complete_spectra_and_canonical_reference', 'batch58_execution_and_scope')),
     ('extension_progress65_native_endpoints_two_releases_and_source_folds_4f20805d.json', '7a2e60d2ba3409e3de970d71d3af0d5ae0fde2e16242cb4470d08a05e9c76528',
      ('batch59_native_sixteen_cycle_endpoints', 'batch59_H020_actual_return_zero_and_two_releases', 'batch59_H080_two_boundary_source_states', 'batch59_H020_fine_pad_neighbors_and_recoveries', 'batch59_actual_M11_low_angular_and_sections', 'batch59_actual_60deg_M7_fold_and_M9', 'batch59_90deg_common_h005_barrier', 'batch59_execution_and_scope')),
+    ('extension_progress66_second_cycle_material_release_and_absolute_barriers_4f20805d.json', '12f76c46ce5b34cd6222a460d681813022218c05500197de8f13fe8bcc6ad805',
+     ('batch60_four_actual_held_space_neighbors', 'batch60_H020_four_second_cycles_and_return_release', 'batch60_full90_M13_source_orbit_and_fixed_section', 'batch60_D150_sixty_measured_source_angles_and_remaining', 'batch60_H150_eight_original_binding_recovery', 'batch60_same_absolute_h010_actual_K81_and_h005_successor', 'batch60_canonical_phase_first_point_implementation', 'batch60_execution_and_scope')),
 )
 
 

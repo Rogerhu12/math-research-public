@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+        "--plan-sha",
+        "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
+        "--minutes",
+        "263"
+      ],
+      "name": "H150-eight-actual-positive-i1-i2-odd-source-corrected-loader",
+      "script": "amplitude_eight_unmeasured_orbits_fixed_binding_4f20805d.py"
+    }
+  ]
+}

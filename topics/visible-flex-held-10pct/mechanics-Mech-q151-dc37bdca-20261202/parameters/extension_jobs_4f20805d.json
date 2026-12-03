@@ -1,19 +1,18 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Three measured held-shell contact follow-ups, the actual 60-degree thin fold at M9, the M11 zero and well complete tangents, and the two unresolved midplane peak angle reads at h=.010 mm.",
+  "purpose": "Measured H150 h0.2 held second cycles and two releases after the actual returned zero, the complete M13 full-amplitude section after angular qualification, common h0.005 true escape barrier at K81, and only the previously unread H eight and D forty odd angular fields.",
   "source_parameters": [
-    "parameters/contact_H020_fixed_free_90_K24_M8_finer_pad_4f20805d.json",
-    "parameters/contact_H020_soft_out295_K16_K20_on_fine_pads_4f20805d.json",
-    "parameters/contact_H020_soft_return295_K16_guarded_fine_pad_4f20805d.json",
-    "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
-    "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
-    "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
-    "parameters/fold_actual_a90_common_h010_G5_midplane_peak512_4f20805d.json"
+    "parameters/contact_H020_four_native_second_cycles_4f20805d.json",
+    "parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+    "parameters/amplitude_D150_actual_a60_a90_forty_half_angles_4f20805d.json",
+    "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
+    "parameters/amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.json",
+    "parameters/fold_actual_a90_common_h005_K65_to_K81_existing_reference_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "contact-H020-fixed-free-90-K24-M8-measured-finer-pads",
-      "script": "contact_thin_fixed_K24_measured_fine_pad_4f20805d.py",
+      "name": "contact-H020-four-actual-return-zero-second-cycle-branches",
+      "script": "contact_H020_actual_second_cycle_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -22,9 +21,27 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_fixed_free_90_K24_M8_finer_pad_4f20805d.json",
+        "{task}/parameters/contact_H020_four_native_second_cycles_4f20805d.json",
         "--plan-sha256",
-        "b39601b05058ae61d473bca39ceed9f7f75d0ad0b4cb9671a4f3ee1a79097883",
+        "eec61512e5f6525d4a094a58b4d8a9e136a89def9378ad267451227677a0418a",
+        "--minutes",
+        "265"
+      ]
+    },
+    {
+      "name": "contact-H020-actual-return-zero-K16-two-releases-and-material-slide",
+      "script": "contact_H020_actual_return_zero_K16_and_release_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "{task}/parameters/contact_H020_return_zero_K16_two_releases_and_material_slide_4f20805d.json",
+        "--plan-sha256",
+        "71e60cbd076d8126a8a4e5acdb633f6f86bf3dc47fcb86aa0c09f31ab4a9fafc",
         "--minutes",
         "270",
         "--kernel-cache-mib",
@@ -34,8 +51,8 @@
       ]
     },
     {
-      "name": "contact-H020-soft-out295-K16-to-K20-on-fine-pads",
-      "script": "contact_soft_history_fine_pad_ritz_successor_4f20805d.py",
+      "name": "D150-forty-actual-a60-a90-i4-to23-odd-source-orbits",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -44,62 +61,14 @@
         "--out",
         "{out}",
         "--plan",
-        "{task}/parameters/contact_H020_soft_out295_K16_K20_on_fine_pads_4f20805d.json",
-        "--plan-sha256",
-        "cbd98e5a33971cd57abe1a948517e601db73224fde8f6ba73d1df61650c061e4",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "contact-H020-soft-return295-K16-fine-pads-guarded-native-band",
-      "script": "contact_thin_soft_measured_fine_pad_guarded_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "{task}/parameters/contact_H020_soft_return295_K16_guarded_fine_pad_4f20805d.json",
-        "--plan-sha256",
-        "5a4952d6afe7f937717297269ff538becc02034b7f061954962533bda170df8a",
-        "--minutes",
-        "270",
-        "--kernel-cache-mib",
-        "6500",
-        "--tile-rings",
-        "4"
-      ]
-    },
-    {
-      "name": "H060-actual-M11-zero90-complete-G5-256-and-G3-section",
-      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+        "parameters/amplitude_D150_actual_a60_a90_forty_half_angles_4f20805d.json",
         "--plan-sha",
-        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
-        "--case",
-        "zero90",
+        "00d7f8b38dda9ec0152ca77e18e0de8732f851f7b139ea2182a46d78d09bab05",
         "--minutes",
-        "268"
+        "263"
       ]
     },
     {
-      "name": "H060-actual-M11-well30-complete-G5-256-and-G3-section",
-      "script": "amplitude_actual_M11_qualified_deformed_sections_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -108,18 +77,36 @@
         "--out",
         "{out}",
         "--plan",
-        "parameters/amplitude_H060_actual_M11_two_qualified_deformed_sections_4f20805d.json",
+        "parameters/amplitude_H150_eight_actual_restored_source_angular_4f20805d.json",
         "--plan-sha",
-        "2c359e6001a1c69e772842f4e67877d63237cd0322fd0fda95651ca97bbc0d9e",
-        "--case",
-        "well30",
+        "e58b193d8461151ce70351a9e7af79e6bd6a30a53d2bf5d4a6fd4277d3626a8f",
         "--minutes",
-        "268"
+        "263"
+      ],
+      "name": "H150-eight-actual-positive-i1-i2-odd-source-corrected-loader",
+      "script": "amplitude_eight_unmeasured_orbits_fixed_binding_4f20805d.py"
+    },
+    {
+      "name": "H060-full90-actual-M13-complete-G5-256-and-G3-fixed-section",
+      "script": "amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_actual_M13_qualified_full90_deformed_section_4f20805d.json",
+        "--plan-sha",
+        "3c602bb794b02b225b79d9a09b4bde591354f1088a4f6594fbc36102beeffe0a",
+        "--minutes",
+        "267"
       ]
     },
     {
-      "name": "fold-a60-actual-original48-K65-M7-to-M9-shared-natural",
-      "script": "fold_a60_original48_actual_M7_to_M9_center_4f20805d.py",
+      "name": "escape-a90-original64-h005-actual-K65-to-K81-stored-reference",
+      "script": "fold_actual_h005_K65_to_K81_existing_reference_4f20805d.py",
       "args": [
         "--cache",
         "{cache}",
@@ -128,29 +115,11 @@
         "--out",
         "{out}",
         "--request",
-        "parameters/fold_source_a60_original48_actual_K65_M7_to_M9_4f20805d.json",
+        "parameters/fold_actual_a90_common_h005_K65_to_K81_existing_reference_4f20805d.json",
         "--request-sha",
-        "7ba83af3ed3f70daba4ae7f6857784d7aa8c3f7b57f05612125e8c6892e3040a",
+        "3d66b1851e3cd9f80a15ac61ca96cbfa360a9cc18989dd2c9813902881a3f4c6",
         "--minutes",
-        "273"
-      ]
-    },
-    {
-      "name": "escape-a90-h010-K65-actual-saddle-well-midplane-peak-256-to512",
-      "script": "fold_actual_wall_midplane_angular_peaks_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}",
-        "--plan",
-        "parameters/fold_actual_a90_common_h010_G5_midplane_peak512_4f20805d.json",
-        "--plan-sha",
-        "1bf4158cc0e7637bd7fc9edb7c18dcb335f4ed0c670be71618bd0a75d29e74f8",
-        "--minutes",
-        "248"
+        "274"
       ]
     }
   ]
