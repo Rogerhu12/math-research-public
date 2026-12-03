@@ -1,0 +1,89 @@
+{
+  "old": {
+    "W_shape": [
+      201,
+      195
+    ],
+    "rank_W": 195,
+    "rank_cutoff": 1.2284998242316576e-13,
+    "least_singular": 0.006449916640652939,
+    "largest_singular": 2.752572811260902,
+    "condition_W": 426.7609900431602,
+    "upper_constraints": 6,
+    "mean_pose_times_W_relative": 3.6302077486907973e-17,
+    "constrained_natural_eig_min_Nmm": 0.13198432887626121,
+    "constrained_natural_eig_max_Nmm": 24037.638323673993,
+    "native_preconditioner_eigenvalue_floor_Nmm": 2.4037638323673995e-09,
+    "denominators_floored": 0,
+    "directions_deleted_by_floor": 0,
+    "all_preconditioner_columns_retained": true
+  },
+  "rich": {
+    "W_shape": [
+      290,
+      284
+    ],
+    "rank_W": 284,
+    "rank_cutoff": 1.3133858262690227e-09,
+    "least_singular": 0.006449916640652938,
+    "largest_singular": 20396.42730268573,
+    "condition_W": 3162277.6601684825,
+    "upper_constraints": 6,
+    "mean_pose_times_W_relative": 1.6808758647647905e-17,
+    "constrained_natural_eig_min_Nmm": -3.162689666259583e-14,
+    "constrained_natural_eig_max_Nmm": 24037.638323674008,
+    "native_preconditioner_eigenvalue_floor_Nmm": 2.4037638323674007e-09,
+    "denominators_floored": 24,
+    "directions_deleted_by_floor": 0,
+    "all_preconditioner_columns_retained": true
+  },
+  "common_native": [
+    8,
+    256
+  ],
+  "physical_states_optimized": 0,
+  "model_sources": {
+    "contact_whitener_subspace_4f20805d.py": "5152ce5e69353c586c17d7b47324c06e70f6432756140ed3c4e42d344f1b680e",
+    "contact_dense_space_correction_4f20805d.py": "f431a46bf320792ccb9fa3a76bda09d1b7384f0e2ed7b9ec862a709262807292",
+    "contact_dense_seed_residual_4f20805d.py": "ccb9b740e6f4ada1faddae153bc59a541632ebd4ec195c0ed8e07d940e1ce05f",
+    "contact_phase_source_koiter_norm_4f20805d.py": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce",
+    "contact_phase_analytic_source_4f20805d.py": "3e6b42640159891ae3fbbc9d44bf6624967bfa88457b364a16d665ab4c4186d0",
+    "free_shell_4f20805d.py": "fd283fd75c3074ea49d5b8e2f29943662d89eab08002035a1597c6d6b724b8bd"
+  },
+  "geometry_inputs": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "old_tangent_to_rich_tangent_max_principal_sine": 5.343127121015287e-16,
+  "actual_old_tangent_to_rich_W_max_principal_sine": 2.643211368262949e-15,
+  "representation_using_actual_W": {
+    "coefficient_euclidean": {
+      "target_dimension": 195,
+      "resolved": 195,
+      "min_target_eigen": 4.160142467137169e-05,
+      "max_target_eigen": 7.576657081292746,
+      "target_rank_cutoff": 3.2805938651227725e-12,
+      "relative_worst_norm": 2.0738320908618598e-15
+    },
+    "natural_koiter": {
+      "target_dimension": 195,
+      "resolved": 195,
+      "min_target_eigen": 0.9999999999993623,
+      "max_target_eigen": 1.0000000000007176,
+      "target_rank_cutoff": 4.329869796041218e-13,
+      "relative_worst_norm": 1.3392624317193633e-13
+    },
+    "area_weighted_sixjet": {
+      "target_dimension": 195,
+      "resolved": 195,
+      "min_target_eigen": 0.00011661502294455497,
+      "max_target_eigen": 7.566453303039923,
+      "target_rank_cutoff": 3.276175761996536e-12,
+      "relative_worst_norm": 1.336884842262439e-14
+    }
+  },
+  "full_spectrum_dimension_from_W": 284,
+  "fd_columns_per_step": 284,
+  "peak_rss_kib_linux": 196140
+}

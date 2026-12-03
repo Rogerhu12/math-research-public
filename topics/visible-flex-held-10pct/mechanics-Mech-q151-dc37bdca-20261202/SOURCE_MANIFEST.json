@@ -1490,7 +1490,120 @@
       "native_seed_amplitude_local_attempts": "results/free_shell_H060_full90_local_space_attempts_4f20805d.json",
       "native_seed_amplitude_new_K21_equilibria_before_cloud": 0,
       "contact_analytic_polar_candidate": "results/contact_phase_analytic_cap_candidate_4f20805d.json",
-      "contact_analytic_polar_candidate_is_complete_F25": false
+      "contact_analytic_polar_candidate_is_complete_F25": false,
+      "published_merge": "61d215769cadac16357d101d06b05bf7d8a561ed",
+      "actual_run_id": 47024586442
+    },
+    "four_thickness_saved_field_comparison": {
+      "source_delivery_commit": "d4bc20dde1218e67245919f3b3a2c09b986439b3",
+      "source_run": 46931697963,
+      "source_revision": "fa0a95e4e175de96e00964c071820d20b799863f",
+      "file_sha256": {
+        "results/free_shell_H150_four_thickness_competitors_4f20805d.csv": "a870134ffcc367da87a5a484bb7c912a84ca32a714ce1f227681f27182682a1c",
+        "results/free_shell_H150_four_thickness_competitors_4f20805d.json": "3df268502829ad264d536fee23ec93a6e7f2aab5064e0ba1f539048b521152b9",
+        "scripts/amplitude_four_thickness_competitors_4f20805d.py": "d7b91d1e2687f5e4b3525f2244643a842a0d190ec80101a44cc518251f9219d8"
+      },
+      "amplitude_pairs_each_quadrature": 6000,
+      "phase_pairs_each_quadrature": 1776,
+      "new_equilibria": 0,
+      "new_integrations": 0,
+      "finite_field_lower_competitors": 0,
+      "whole_case_accepted": false,
+      "endpoint_gap_is_escape_barrier": false
+    },
+    "contact_dense_actual_tangent_and_chord": {
+      "files": {
+        "scripts/contact_phase_source_koiter_norm_4f20805d.py": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce",
+          "sha256": "3fec96cf4da7bfdcfef0c3903b5282c744a2735b85f47c55b98655f50ef1cbce",
+          "bytes": 6457
+        },
+        "results/contact_phase_source_koiter_norm_4f20805d.json": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "d86ce53b6d7648b837a29c7360e1c62ff1f997c9f8188e07c310523697b4b6cc",
+          "sha256": "d86ce53b6d7648b837a29c7360e1c62ff1f997c9f8188e07c310523697b4b6cc",
+          "bytes": 11644
+        },
+        "notes/CONTACT_SOURCE_KOITER_NORM_4f20805d.md": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "829678c5192f0d3e31be120992b23711e1a976c5bd0884423ff43bfad4e618a1",
+          "sha256": "829678c5192f0d3e31be120992b23711e1a976c5bd0884423ff43bfad4e618a1",
+          "bytes": 2364
+        },
+        "scripts/contact_dense_seed_residual_4f20805d.py": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "ccb9b740e6f4ada1faddae153bc59a541632ebd4ec195c0ed8e07d940e1ce05f",
+          "sha256": "ccb9b740e6f4ada1faddae153bc59a541632ebd4ec195c0ed8e07d940e1ce05f",
+          "bytes": 10041
+        },
+        "results/contact_dense_seed_residual_4f20805d.json": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "8f83b0a51373d1d4066d5e507383709f3dd3351067a4647ad0202f847c41902e",
+          "sha256": "8f83b0a51373d1d4066d5e507383709f3dd3351067a4647ad0202f847c41902e",
+          "bytes": 5895
+        },
+        "notes/CONTACT_DENSE_SEED_RESIDUAL_4f20805d.md": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "ca13158de1a347f78c1b7500145710f66e7583e90ae12f70db2af67c6ec1d3fc",
+          "sha256": "ca13158de1a347f78c1b7500145710f66e7583e90ae12f70db2af67c6ec1d3fc",
+          "bytes": 2838
+        },
+        "scripts/contact_whitener_subspace_4f20805d.py": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "5152ce5e69353c586c17d7b47324c06e70f6432756140ed3c4e42d344f1b680e",
+          "sha256": "5152ce5e69353c586c17d7b47324c06e70f6432756140ed3c4e42d344f1b680e",
+          "bytes": 5376
+        },
+        "results/contact_whitener_subspace_4f20805d.json": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "1eb7b49e87ce35ff1a4e153360aa143f870d7cc96baba1126c7882b553017629",
+          "sha256": "1eb7b49e87ce35ff1a4e153360aa143f870d7cc96baba1126c7882b553017629",
+          "bytes": 3563
+        },
+        "notes/CONTACT_WHITENER_SUBSPACE_4f20805d.md": {
+          "source_checkpoint": "631c112072562c37c6324997c43331f63e96c224",
+          "source_sha256": "575ab1dbf1ec270907f39caaf30fc6cf1e13e65a4a760402db437b5e7d8d6768",
+          "sha256": "8a4449247d7ea4241ac23464d6757e6e085cb4188d71af13bb41d1ad87ac5d6a",
+          "bytes": 2118
+        },
+        "scripts/contact_saved_branch_chord_4f20805d.py": {
+          "source_checkpoint": "d497d0109cd48320ebbe7c1a6aa39f4a8a3d0b91",
+          "source_sha256": "6e624531165cec02423ef60a93ca714401cacace8527146ab82c982ec25cc190",
+          "sha256": "6e624531165cec02423ef60a93ca714401cacace8527146ab82c982ec25cc190",
+          "bytes": 10287
+        },
+        "results/contact_saved_branch_chord_4f20805d.json": {
+          "source_checkpoint": "d497d0109cd48320ebbe7c1a6aa39f4a8a3d0b91",
+          "source_sha256": "fd32914736899bc3b7089f638dd5100079a9f85aa9fd4db286daa27595b957a2",
+          "sha256": "fd32914736899bc3b7089f638dd5100079a9f85aa9fd4db286daa27595b957a2",
+          "bytes": 39014
+        },
+        "notes/CONTACT_SAVED_BRANCH_CHORD_4f20805d.md": {
+          "source_checkpoint": "d497d0109cd48320ebbe7c1a6aa39f4a8a3d0b91",
+          "source_sha256": "f8845ece148f18ff9f36bd0bdb8b4d2925afc475b90a4e600d56e84e3992320d",
+          "sha256": "f8845ece148f18ff9f36bd0bdb8b4d2925afc475b90a4e600d56e84e3992320d",
+          "bytes": 3543
+        }
+      },
+      "new_equilibria": 0,
+      "original_admissible_dimension": 195,
+      "candidate_admissible_dimension": 284,
+      "floored_preconditioner_values": 24,
+      "directions_removed_by_floor": 0,
+      "old_tangent_contained_in_candidate": true,
+      "candidate_30_degree_equilibrium_converged": false,
+      "chord_is_minimum_transition_path": false,
+      "complete_hand_case_accepted": false
+    },
+    "old_duplicate_run_cancellation_attempt": {
+      "old_run": 46978155586,
+      "retain_actual_continuation_run": 46979218720,
+      "attempt_utc": "2026-12-03T03:08:57.216254Z",
+      "http_status": 403,
+      "reason": "GitHub API user rate limit exceeded",
+      "cancellation_confirmed": false,
+      "scope": "Three old queued numerical tasks duplicate the same saved-parent contact continuations and K21 readback in the retained run; no source result changed."
     }
   }
 }
