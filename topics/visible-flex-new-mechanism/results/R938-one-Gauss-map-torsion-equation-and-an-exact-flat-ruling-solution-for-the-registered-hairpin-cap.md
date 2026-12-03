@@ -78,6 +78,51 @@ This follows from $X_s|_\alpha=f+H x_s e=f-(B_1/A_1)e$ and the rotation identity
 
 For example at the exact cylindrical limit $a=1,b=Y_0=\phi_0=0$, $x=x_0(\alpha)$ is the inverse turning angle of the actual closed curve, $A_1=1$ and the rulings are vertical. On every *fixed* finite flat extension the roots and their first two angular derivatives are continuous in sufficiently many derivatives of incoming data and of $a,b$. Positivity of $x_{0,\alpha}$, $A_1$ and $H$ is uniform for the compact waist family. Thus a true sufficiently close flat inlet can be transported at all phases on that fixed interval. A flat inlet must first be genuinely reached at an intervening metric with $H_{ss}=0$; simply replacing the old negative outlet by it discards its prescribed second jet. Long extensions need fresh diameter and all-pairs tube estimates.
 
+## A genuine common shutdown for the periodic smooth hairpin
+
+Here is one way to produce the missing flat inlet in this example. Return to the upper half of the strictly positive $\varepsilon$ material at $v=h=.13$. The notation $s$ in this paragraph is outward physical meridional distance from this rim. In its already constructed physical extension $H_{ss}/\varepsilon$ is positive with a uniform lower bound for small $s\ge0$ on the *whole* circle. Fix $s_0>0$ small enough for that open strip, with $2s_0<.015$. Extend the positive function $J_{\rm old}=HH_{ss}/\varepsilon$ smoothly to a bounded positive function $j(s,x)$ for $0\le s\le 2s_0$, equal to $J_{\rm old}$ near zero, by interpolating to a fixed positive constant inside the old open strip. All its angular and radial derivatives of each fixed order have bounds independent of small $\varepsilon$. Choose $\chi(s)$ identically one on an initial subinterval, strictly positive up to $s_*=2s_0$, nonincreasing, and identically zero from $s_*$ onward, with a smooth flat endpoint. Freeze the new material there by
+\[
+       H_{ss}=\frac{\varepsilon\,j(s,x)\chi(s)^2}{H},
+       \qquad H(0,x),H_s(0,x)\ \text{from the old material}.
+\]
+The scalar ordinary equation gives positive smooth $H=1+O(\varepsilon)$, $H_s,H_x=O(\varepsilon)$ with all required finite derivatives on this interval, agrees exactly with the old metric near zero, and is linear in $s$ after $s_*$. This changes the cap design only outside the solved period; in particular it is the same new material for all motion parameters.
+
+The following estimate treats even the nonanalytic smooth angle transitions of our oval. Write $L,M,N_2$ for the coefficients $II_{xx},II_{xs},II_{ss}$ with the original sign of positive waist bending. Let $q=\sqrt{HH_{ss}}=\sqrt\varepsilon\,j^{1/2}\chi$, $N_2=(M^2-q^2)/L$, $V=-M/L$, and let $x=y(s,z)$ follow $y_s=V$ from $y(0,z)=z$. In this paragraph all fields below are composed with that map when differentiated at fixed $z$. Put
+\[
+ G=L y_z,\quad P=1/L,\quad Q=qP,\qquad
+ c_1=H_s/H,\ c_2=H_x/H,\ c_3=HH_s,\quad
+ C=c_1+c_2V+c_3(V^2-Q^2).
+\]
+Direct substitution of the two Codazzi equations gives for $s<s_*$,
+\[
+ \begin{aligned}
+ G_s&=CG, & y_s&=V,\\
+ V_s&=(q/G)Q_z+(q q_x)P^2-(c_1+C)V,\\
+ Q_s&=(q/G)V_z+
+ \left[\frac{\chi'}{\chi}+
+   \frac{j_s+Vj_x}{2j}-C\right]Q,\\
+ P_s&=V_z/G-CP.                                             \tag{5}
+ \end{aligned}
+\]
+In the $V$ equation $q q_xP^2=(j_x/(2j))Q^2$ extends without any division by $\chi$ or $q$. The principal two-by-two block in $(V,Q)$ is symmetric. Differentiating $y$ and $G$ shows $(y_z/G)_s=V_z/G-C y_z/G$, so the last equation preserves $P=y_z/G$. Multiplying it by $q$ gives exactly the displayed $Q$ equation. The equalities hold from the initial data for all $s<s_*$ by scalar uniqueness. At $s=0$ one has $G=L=\widetilde k_\lambda+o(1)>0$, and $(V,Q)=O(\sqrt\varepsilon)$ in each required finite angular norm. These follow from the already solved outgoing strip and the original Gauss formula; a change of sign of the world normal only changes the simultaneous two-form convention.
+
+For detail on regularity, fix an integer $m\ge4$. First solve the symmetric system for $(V,Q,G,y)$ on truncated intervals $s<s_*$. For $G,y$ compare to their initial values (using a lift of $y-z$ on the circle). When $|G|$ is separated from zero and these fields have bounded $H^m$ norms, the usual differentiated periodic energies for the first two equations have no top-order derivative loss: the mixed principal parts $(q/G)\partial_z$ have equal coefficients, while all $z$-derivatives of $j(s,y),q/G,c_i,C$ are bounded by ordinary one-dimensional product estimates. The coefficient $\chi'/\chi$ is independent of $z$ and contributes $(\chi'/\chi)\|\partial_z^i Q\|_2^2\le0$ at every order. Its unbounded absolute value near the cutoff is never placed in an upper energy coefficient. In particular the $V,Q$ norm has derivative at most a fixed multiple of itself in such a bounded neighborhood, since every remaining source has at least one $V$ or $Q$. The $G$ equation changes its own $H^m$ norm by $O(\varepsilon)$ on the fixed interval, with its coefficients depending on bounded $V,Q,y$. The change of $y$ is bounded by the integral of $\|V\|_{H^m}$. Gronwall and the $O(\sqrt\varepsilon)$ inlet therefore close this neighborhood uniformly right up to $s_*$. Taking successively higher orders gives the same conclusions in every prescribed finite derivative order; after the basic $C^1$ bounds close, the higher-order estimates are linear in the highest-order norm. The constants may depend on $m,s_0$ and the frozen cutoff. They are uniform across the compact set of motion parameters.
+
+The equation for $P$ now bounds it and keeps it close to $P(0)$ in any fixed lower derivative norm. Thus $y_z=G P>0$. At the endpoint use $Q=qP$ in the $V$ equation:
+\[
+ (q/G)Q_z=(q/G)\partial_z(qP),\quad
+ (q q_x)P^2=\varepsilon \chi^2(j_x/2)P^2 .
+\]
+These expressions and the equations for $P,G,y$ are smooth up to and through $q=0$ without a singular source. One more bounded angular derivative at a time gives endpoint limits of $y,G,V,P$ and their spatial derivatives, then time derivatives from these regular equations. The endpoint data are actual positive-$L$ Cauchy data, with $N_2=M^2/L$ and all jets matching a *true* following flat region. Smooth flatness of $\chi$ makes the derivatives of the terms containing $q$ vanish at $s_*$. Periodic Gauss–Weingarten integration has the initial spatial monodromy from the closed real rim, so this entire shutdown and its exit have actual periodic frame and position. This is a true transition for $(x,s)$-dependent $H$, not a substitution of the incoming $N_2$ by its flat value. Smooth dependence of the solution on $\lambda$ follows from the same difference energy one order lower; compactness gives a common small $\varepsilon$.
+
+Apply (4) to these exact data for the following flat sleeve out to the fixed absolute waist distance $.18$. The assumed signs in (4) now hold by the uniform $C^2$ convergence to the original cylindrical solution and the positive minimum curvature of the waist. The identical construction is reflected for the lower side. The full genuine belt out to these two new rims has
+\[
+ D_{\rm solved}<2.31,\qquad
+ (X-O_\lambda)\cdot n_{\rm out}>.24,\qquad
+ |X-O_\lambda|<1.155,\qquad r_{\rm normal}\ge .24.
+\]
+Indeed its limiting cylinder has diameter at most $\sqrt{2.275^2+.36^2}<2.304$, maximal radius half of that about $O_\lambda$, both ordered surface-normal balls of radius $.25$, and absolute curvature below $3.96$. Apply the compact all-pairs argument of the preceding periodic-belt result on a fixed small enlargement. This whole extension pays the original metric on the retained belt, the same new $(x,s)$-dependent metric at every phase thereafter, and the full two physical jets at both exits. It still leaves one genuine free cap beyond the two reflected exits. In particular the width of this exact flat piece does not constitute the order-one projected curvature payment excluded for the narrow polar receiver.
+
 ## The complete area budget and a global shape residual
 
 There is an inexpensive independent limit on the allowed size of any new receiver. In a closed sphere of area $\mathcal A$ and reach at least $\rho$, its embedded open normal tube out to distance $r<\rho$ has volume
