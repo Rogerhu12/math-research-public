@@ -40,7 +40,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 | R50 | 原Hα普通完整p-root迹为−p log(1+p)K′/logγ；全ray的(Tp−a_p)Hα为明确同一常数，保留全部非水平支 |
 | R54 | 原普通Kθ′=(1−barπ⁻¹)∫units log(y)/log(1+p)dν̂；ν̂来自同一固定非零正Gaussian theta截面，原Igusa框保留 |
 | R53 | 全部充分大4倍指标κ_m非零；A^(m+1)m!κ_m整，大素正质量≤3n²log n/32+O(n²)，小素负质量超二次；>Bn仍占全部分母主项，却与两原曲线残余惯性不匹配 |
-| R51 | 真两步(p+U_geom²)I=pM I*；偶壳同源切向均值=(1−(−p)^−h)I*，代数切向精确减L₂h/(6e₂h) |
+| R51及补充 | 原两步迹及全偶壳切向值；同一relative divisor有两原E的固定非挠椭圆商，测试微分不同，尚无原I*比较 |
 | R52 | 原普通Kθ′=c₀G₋′(0)(x)，真实tame半det提升的另CM支在原点恒零，全depletion及Igusa框已核 |
 | R48 | alternate CM的原空间双jet来自固定Jacobi germ；真实中心Euler归一与对称延拓保留全部原对角系数 |
 | R49 | 原普通ST测度的unit Mellin给整个原Katz商的规范signed平方根，原K′非零即usual有限 |
@@ -63,9 +63,9 @@ R49已完成普通split原theta的ST有界测度及其完整signed平方；R50�
 - 18:31执行端恢复重新partial clone。最后成功实际 public pull：ae240be29466d31949ae82aac73b19de3e654f9c；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次pull后核根/题差异，至少每小时一次；私库19:32实际pull根blob未变，20:32重试native仍无环境；恢复即补pull，API规则检查继续。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 20:11执行端再次中断（transport恢复超时45秒），native本条未能启动，按根8/17继续API小文本发表；恢复后重取远端。20:12 API核public 558429a716f848fb3b6df9af5c58c38a03e80edb、private 37361dbcc02fd2bcba8eb48059d7f70e1f122789，两根及题blob均未变；此非实际pull。此前18:31已从远端取回两次中断的API进度。旧未发表847dc85不是成功提交，不覆盖其后结果。native副本/tmp/rank2-two-421b40c0-{public,private}。
+- 20:11终端再次中断；按根8/17继续API小文本，恢复后重取远端。API读点不冒充实际pull；此前18:31已取回旧API进度，未发表847dc85不是成功提交。native副本/tmp/rank2-two-421b40c0-{public,private}。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
-最近API public规则回读：d7d964ba2d33dbd1df185546a8dadf69bbefe10a。
+最近API public规则回读：3adbc89c700c871a05e642d8fab6d565e01e0b11。
 
 20:32 private API读点9f660281f5a4e8293c9899f2994229069d228caa，根blob未变；终端pull尝试仍明确无可用环境，此非实际pull。

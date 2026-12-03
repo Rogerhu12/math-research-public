@@ -266,3 +266,8 @@ R54 API lease被拒；立即重读main、核两规则与自有基线，按新par
 R53-residual API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。
 
 R53-residual API lease被拒；立即重读main、核两规则与自有基线，按新parent重建同一小文本提交，不强推。
+
+
+## 2026-12-03 20:38 台北：R51椭圆商补充
+
+根全审ca4633a6d6d5469a2bae08fbfacd1b213133a66c，读Buium–Poonen刊本作者稿Th1.1/2.1，核[mi]精确level cyclic subgroup、固定共同m的非挠及独立选择、原两步全p返回标记、模参数化Tp在∞的常数0、有限p-adic域log核为torsion。区分同一divisor的不同微分，原I*非零未得。R53残余补充实际3302580981772c7c17c80580247a413b799f28a7。

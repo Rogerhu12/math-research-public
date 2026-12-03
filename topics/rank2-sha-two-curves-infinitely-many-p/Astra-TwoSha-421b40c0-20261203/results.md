@@ -280,3 +280,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ### R53补充：大素分母的真实残余角色
 
 [完整证明](results/R53-supplement-high-prime-cyclotomic-mass-and-residual-cm-types.md)。中心归一η_{d,m}=ψ_d^(2m+1)N^-m保固定det；与任一原曲线的p惯性相同只可m≡0,−1 modM，4倍支持仅第一类。projective额外半M对应随p分歧的二次cyclotomic扭，不由另条固定曲线提供。p>Bn仍保R47全部二次主项，B可任意固定、甚至o(log n)；当B>2主质量指标连projective原残余类型也不同。因此需要残余表示相同的转移不能覆盖这批真实分母，但未排除其他算术传递。
+
+
+### R51补充：同一真实相对除子的两原椭圆商
+
+[完整证明](results/R51-supplement-fixed-elliptic-quotients-of-the-original-two-step-divisor.md)。预先固定tame refinement与到两原E_d的模参数化Φ_d，用Buium–Poonen Th2.1选同一固定Gaussian CM中心的固定商点P_d同时非挠。原两步Z_{p,x}在各曲线的精确像为−p(p+1)P_d，所有允许惰p的椭圆log均非零；完整T_p常数在∞直接为零，无须未定torsion。可固定任意有限多个Z[i]独立读数。这是Φ_d*ω_d测试，原ω仍需另作严格比较，未得通常Sha或原I*非零。

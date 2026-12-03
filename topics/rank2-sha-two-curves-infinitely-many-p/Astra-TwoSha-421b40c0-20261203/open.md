@@ -121,3 +121,6 @@ R54已付同一固定非零正Gaussian theta线、原点formal germ及实际ordi
 
 
 R53残余角色补充已付。优先寻找不要求原残余Galois类型相同的真实全球传递，或转向R54固定theta测度；p>Bn主质量处连projective类型相同都失败。
+
+
+R51补充已得同一relative divisor的真实两原曲线固定非挠商点。接着核dyadic level/type及可承载原积分的真实局部系统；无需再构造更多不同weight2非零读数，必须付回原ω。
