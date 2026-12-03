@@ -105,11 +105,16 @@ function run(rawPath,geoPath,controlPath,inputPath,expectedSHA,out,stepsWord="6"
   for(const i of [0,w.jets.length-1])requireThat(encode(trial.jets[i][0])===encode(original.jets[i][0]),"A Newton step changed a fixed boundary height word");
   ledger.accepted_values.push([trial.maximum,trial.minimum_B]);ledger.accepted_steps++;
   w={...original,jets:trial.jets,collocation:{input_jet:identity.parent_stored_jet,cosine_order:M,angular_nodes:angles,maximum_steps:steps,history:ledger.accepted_values,method:"complete original Jacobian GMRES Newton with the original full-angle line search",original_equation:ORIGINAL_F,original_full_jacobian:ORIGINAL_JAC},newton_continuation:{identity,parent_collocation:original.collocation,accepted_steps:ledger.accepted_steps}};
-  save(fieldPath,w);row.output_field=sha(fieldPath);row.output_stored_jet=hash(words(w.jets.flat(2)));save(ledgerPath,ledger);
+  const memory=w.jets.flat(2);save(fieldPath,w);w=read(fieldPath);const stored=w.jets.flat(2);let negativeZeroWords=0;
+  requireThat(memory.length===stored.length,"Saved Newton field changed dimension");
+  for(let j=0;j<memory.length;j++)if(!Object.is(memory[j],stored[j])){requireThat(Object.is(memory[j],-0)&&Object.is(stored[j],0),"Saved Newton field changed a nonzero word");negativeZeroWords++;}
+  save(path.join(out,"quintic-identity.json"),{memory_jet:hash(words(memory)),stored_jet:hash(words(stored)),negative_zero_words:negativeZeroWords});
+  row.output_field=sha(fieldPath);row.output_stored_jet=hash(words(stored));save(ledgerPath,ledger);
   console.log(encode({stage:"original_full_newton_accepted",iteration,step:accepted.step,field:row.output_field,F:trial.maximum,minimum_B:trial.minimum_B}).trim());
   model=null;if(typeof globalThis.gc==="function")globalThis.gc();
  }
  ledger.output_field=sha(fieldPath);ledger.output_stored_jet=hash(words(w.jets.flat(2)));ledger.final=w.collocation.history.at(-1);ledger.below_original_iteration_tolerance=ledger.final[0]<1e-11;ledger.geometrical_field_changed=ledger.output_stored_jet!==identity.parent_stored_jet;
+ const boundary=require("./common_cap_quintic_trial.cjs").boundary(w);save(path.join(out,"edge.json"),boundary);ledger.boundary=boundary.difference_sizes;
  save(ledgerPath,ledger);console.log(encode({stage:"original_full_newton_complete",...ledger}).trim());return ledger;
 }
 if(require.main===module)run(...process.argv.slice(2));
