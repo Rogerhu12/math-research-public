@@ -1,0 +1,79 @@
+{
+  "contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b",
+  "old_x_sha256": "837d55a2afe624d2a1e010a80d700c02a3b5fc2c1e9a6562f389ee313cb91f2a",
+  "embedded_x_sha256": "ad3da22854b60dd706d98243e783ffe80ef7c91af7a7be3c60013b871b203987",
+  "retained_indices_sha256": "83c08a894f6cabf5279ca5b551e4b796bfefb95272e1b3ce34a89708096ffedf",
+  "new_zero_coordinates": 1248,
+  "independent_points": 2432,
+  "native_six_jets_also_checked": true,
+  "six_jet_relative": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "six_jet_absolute": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "adjoint_relative": 6.535675146548813e-15,
+  "control_change_mm": 0.0,
+  "body_gauge_change": 2.168404344971009e-19,
+  "registered_C_S_mm": [
+    0.0,
+    -6.725666870476853e-17
+  ],
+  "M9_same_field_G3_relative": {
+    "total_J": 1.5854824321790216e-16,
+    "membrane_J": 3.033589775461429e-15,
+    "bending_J": 0.0,
+    "quadrature_mid_abs": 0.0,
+    "quadrature_exterior_abs": 6.746826304783644e-16,
+    "quadrature_interior_abs": 0.0
+  },
+  "added_dimension": 1248,
+  "complete_and_retained_linear_dual_l2": [
+    0.05528349514276246,
+    6.823853239240886e-06
+  ],
+  "added_linear_dual_l2_estimate_range": [
+    0.055283431808221074,
+    0.05528355763522426
+  ],
+  "estimate_uses_each_levels_measured_whitening_defect": true,
+  "common_metric_restriction_error_bounded_in_whitened_norm": false,
+  "estimate_used_for_stationarity_or_acceptance": false,
+  "free_C_linear_tangent_interior": false,
+  "retained": {
+    "retained_M9_projected_inf": 1.4543659205025083e-06,
+    "retained_M9_affine_reactions_N": [
+      8.739836678277232,
+      4.774046194651327e-07
+    ]
+  },
+  "expanded": {
+    "projected_inf": 0.01791157290163838,
+    "projected_l2": 0.05528349514276246,
+    "stationarity_gate": 2e-05,
+    "stationarity_pass": false,
+    "C_mm": 0.0,
+    "S_mm": -6.725666870476853e-17,
+    "C_over_C0": 0.0,
+    "active_C_nonnegative": false,
+    "boundary_reaction_N": null,
+    "constraint_error_mm": 6.725666870476853e-17,
+    "pose_error": 1.3312267954646018e-13,
+    "constraint_pose_pass": true,
+    "C_reaction_N": 8.737134134580572,
+    "torque_Nm": 1.17526107183722e-18
+  },
+  "complete_feasible_dimension": 7183,
+  "raw_extra_dual_inf": 2.5543744940946014,
+  "M11_allowed_space_gates_include_new_directions": true
+}

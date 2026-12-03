@@ -1,0 +1,49 @@
+{
+  "contract": "a1f0922be4e44d53f9a89d39587e2e2f9fbba92009878aab3bba01c717762e4b",
+  "points": {
+    "full90": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "points/full90/states/0f9a16bb0ff225822fb6a209ea23c76f6fe9af5b6f9f073247de51b50b3a7f32.npz",
+        "x_sha256": "0f9a16bb0ff225822fb6a209ea23c76f6fe9af5b6f9f073247de51b50b3a7f32",
+        "npz_sha256": "23cadecd61db8a8c0c2b498181d57a96dadec11740c1ea9ee848464ecb1ccab9",
+        "iteration": 68
+      },
+      "G3_source_pass": true,
+      "G5_source_pass": true,
+      "complete": true,
+      "checked_quantities_pass": false,
+      "result_sha256": "b8caf53694390b3700998600b31be8fb14142ccdc5a039a4646fbd2bdfc6f253"
+    },
+    "well30": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "points/well30/states/882d4ab037de1aa0b9687e6e01f51b99e2264c1595f79f03d85388daff0f9f8f.npz",
+        "x_sha256": "882d4ab037de1aa0b9687e6e01f51b99e2264c1595f79f03d85388daff0f9f8f",
+        "npz_sha256": "2148820e9ee1e45c1094dd3fba4c55c1ea71639f8faa707905c41f8aa6844b02",
+        "iteration": 38
+      },
+      "G3_source_pass": true,
+      "G5_source_pass": true,
+      "complete": true,
+      "checked_quantities_pass": true,
+      "result_sha256": "a165a7e3971846d7a1164f8d88dc18fc25106059c9bc5f3793d6c1fed9cf44f4"
+    },
+    "zero90": {
+      "status": "G3_assessed",
+      "field": {
+        "member": "points/zero90/states/d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8.npz",
+        "x_sha256": "d23988c6ea8d97d553e89ef3725fecfebcbacb944e32dbedd409b9c051c4d5e8",
+        "npz_sha256": "b451c53a2db8a59b2b29c95f63f0f7cb39cf68aa6ac55d7424555426bebd88ce",
+        "iteration": 36
+      },
+      "G3_source_pass": true,
+      "G5_source_pass": true,
+      "complete": true,
+      "checked_quantities_pass": true,
+      "result_sha256": "8f05d3c1c68b1161d442198b28f14b69ec5a30e98adb0389c156c17316eebafe"
+    }
+  },
+  "complete": true,
+  "complete_deformed_spectrum_computed": false
+}
