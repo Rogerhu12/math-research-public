@@ -1,0 +1,44 @@
+{
+  "actual": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "role": "saddle",
+    "field": "points/saddle/G5/states/099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6.npz",
+    "x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+    "npz_sha256": "099e4753a96686b569462c072798dc972ba8b4bf03324be204a89e874ca3a1c6",
+    "full_H_index": "5cf29905d59ef365839e1ea9b8e7c71921b44bb6f05e0929db07e556f83ee6e0",
+    "manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767"
+  },
+  "registration": {
+    "nodes": 176,
+    "old_K": 65,
+    "new_K": 81,
+    "old_x_sha256": "3ffcf212b37c2be0778d657b58aa35c38eeb988615924dbb9e06d7fb435bfd66",
+    "embed_x_sha256": "c8b7bd3e4865df941db457cf690131e81af0176a614d355a5a9ea7cd191fbb41",
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material_C_S_mm": [
+      7.623813547730551,
+      -1.0868631573473482e-15
+    ],
+    "ring_delta_mm": 2.2235681591969557e-17,
+    "frame_delta": 1.3119025319978433e-17,
+    "ring_q": [
+      0.002078843969051865,
+      0.002078843969051865
+    ]
+  }
+}

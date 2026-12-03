@@ -1,0 +1,44 @@
+{
+  "actual": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "role": "minimum",
+    "field": "points/minimum/G5/states/1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e.npz",
+    "x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+    "npz_sha256": "1f4c0182a64f2fa0fcc1452ac32f1df38ad6f470b93d0fcc4e37396927b3f63e",
+    "full_H_index": "83b0ed7947d772106a621e19377be752dc421a87a89969440ef7e44ee8f01b2e",
+    "manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767"
+  },
+  "registration": {
+    "nodes": 176,
+    "old_K": 65,
+    "new_K": 81,
+    "old_x_sha256": "cff23b74d52f18e9c5f4579a543aa758cbef92dfd55e20ba50781bae29aac0e3",
+    "embed_x_sha256": "7a2bdc7352ed943de8973abfe6e24a789ae53a8d113e20ab5da0f44119a892f9",
+    "six_jet_absolute": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "material_C_S_mm": [
+      8.837356350685356,
+      -1.1310009206145754e-15
+    ],
+    "ring_delta_mm": 9.662281407348983e-19,
+    "frame_delta": 2.3287084224726595e-18,
+    "ring_q": [
+      0.002078843969051865,
+      0.002078843969051865
+    ]
+  }
+}

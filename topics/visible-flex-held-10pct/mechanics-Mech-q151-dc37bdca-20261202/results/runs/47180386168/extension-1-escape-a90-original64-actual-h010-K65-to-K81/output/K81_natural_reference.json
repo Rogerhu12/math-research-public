@@ -1,0 +1,23 @@
+{
+  "physical_native_axes_match": false,
+  "native_rows": 616,
+  "retained_dimension": 2160,
+  "new_dimension": 528,
+  "actual_original_reference": {
+    "producer": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+    "source_sha": "eae5029b1d3a8e553d48fc6f6e649cce184d64ed",
+    "entry_sha256": "c7ad6a746d23cee0ab9a3e7abaf654005094b1744e25a0caefa4fe64cdebcb49",
+    "manifest_bytes": 180216,
+    "manifest_git_blob_sha1": "af70babe4136a8a84005ea8eba65d83e7f16b8fb",
+    "identity": "59a601363c4c37b09471bff0404adc0a1b66ec5d5032eed30f3994984ed517fc",
+    "matrix_sha256": "6401feaea8a33008a95dc716f4edaba6d1c8bda15570cbd9d4400684c620c798",
+    "material_replay_sha256": "b3a0707876113b04dc3f0da9a601c4d972399679f4444f0ed2c28b37027c5951",
+    "index_sha256": "f203f0fafa5d7dcf61b91714a4e1a0e9f1787c49962d5845af0128c93286ad66",
+    "verified_manifest_sha256": "9e2cc3e91b9742b2cc62338c72157402499c767d5aaab84b15e1a0292f631767",
+    "source_reference_replay_relative": 1.598301089529276e-15
+  },
+  "partial_native_rows_reused": 0,
+  "current_full_probe_relative": 2.101824915658984e-15,
+  "identity": "b3172dd6253d6be1c74bf5da06e99e6ea582a62ac791d942bcf8583a3a7289a4",
+  "matrix_sha256": "63eb4fcbe50b03d500c3319071ceb4a1c9e642c12a3c8b5df16b59c50133bb66"
+}

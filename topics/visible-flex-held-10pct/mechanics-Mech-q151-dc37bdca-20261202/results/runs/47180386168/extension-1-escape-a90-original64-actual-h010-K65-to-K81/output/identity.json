@@ -1,0 +1,8 @@
+{
+  "contract": "a632fa63e10c26c3c3a4ff506bf6fc415ebd77e5442e06a6bc6ba09c807dd040",
+  "model_plan_sha256": "218a997fcb4f6640b2cf177f9af524de2f585f1955b975254f780488020792d8",
+  "role": "fixed absolute wall K65 to K81",
+  "actual_parent": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+  "angle_deg": 90,
+  "M": 5
+}
