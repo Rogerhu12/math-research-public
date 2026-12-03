@@ -126,3 +126,82 @@ def nested_tangent(old, fine, Aold, Wold, Afine, kept, added):
                    new_metric_floor_count=int(np.count_nonzero(values<floor)),
                    Koiter_cross_after=float(np.linalg.norm(old_coordinates.T@H@new_coordinates)))
     return tangent, receipt
+
+
+
+def contact_inclusion(old, fine, cp, x, z, d, theta, p, kept):
+    """Independently rebuild the parent finger bands, then compare all material weights and active nodes."""
+    from contact_waist_4f20805d import Contact, SIGNS, rotate_z
+    old_contact = Contact(old, p.contact_radial, p.contact_angular, p.radius)
+    rotation = rotate_z(np.eye(3), theta).T
+    def active_ids(band, centers, field, thickness, band_number):
+        ri,ui = band.candidates(field, centers@rotation, p.radius, thickness)
+        if not len(ri):
+            return []
+        a = field[:band.nbase].reshape(band.coeff_shape)
+        values=[]
+        for j,(rq,ua) in enumerate(((0,0),(1,0),(0,1))):
+            prod=band.B[rq][ri]*band.H[ua][ui,:,None]
+            harm=np.einsum('amk,mkc->ac',prod,a,optimize=True)
+            values.append(band.ref[j,ri,ui]+harm+band.extra[j][ri,ui]@field[band.nbase:])
+        pos,du,dv=values
+        m=np.cross(du,dv)
+        surf=pos+(band.sign[ri,ui]*thickness/2)[:,None]*m/np.maximum(np.linalg.norm(m,axis=-1),1.e-16)[:,None]
+        world=surf@rotation.T
+        out=[]
+        for i,center in enumerate(centers):
+            used=np.linalg.norm(world-center,axis=1)<p.radius
+            out.extend((band_number,i,int(j),int(k)) for j,k in zip(ri[used],ui[used]))
+        return out
+    if (len(cp.bands)!=len(old_contact.bands) or not np.array_equal(old_contact.rest_centers,cp.rest_centers)
+            or old_contact.short_axis_skin_width_mm!=cp.short_axis_skin_width_mm):
+        raise ValueError('Physical short-axis finger centers or split band count changed')
+    centers=cp.rest_centers.copy()
+    centers[:,1]+=SIGNS*d
+    active_old,active_new=[],[]
+    weight_sum=0.
+    for number,(a,b) in enumerate(zip(old_contact.bands,cp.bands)):
+        for key in ('ref','weights','sign','q','u','side','dq'):
+            if not np.array_equal(getattr(a,key),getattr(b,key)):
+                raise ValueError('Different material contact band '+key)
+        _basis_equal(a,b,old.K)
+        weight_sum+=float(np.sum(b.weights))
+        active_old.extend(active_ids(a,centers,x,old.h,number))
+        active_new.extend(active_ids(b,centers,z,fine.h,number))
+    if active_old!=active_new:
+        raise ValueError('Embedding changes active material nodes')
+    uc,gc,gd,m,st=old_contact.value(x,theta,d,p.penalty)
+    vc,hc,hd,n,sf=cp.value(z,theta,d,p.penalty)
+    gc_error=float(np.linalg.norm(hc[kept]-gc))
+    if (gc_error>2.e-9+1.e-7*np.linalg.norm(gc) or abs(vc-uc)>1.e-9+1.e-7*abs(uc)
+            or not np.allclose(gd,hd,rtol=2.e-8,atol=2.e-9) or not np.isclose(m,n,rtol=2.e-8,atol=2.e-9)):
+        raise ValueError('Signed parent contact energy, reaction or old raw gradient changed')
+    counts=[sum(i==f for _,i,_,_ in active_new) for f in (0,1)]
+    if counts!=[f['active_nodes'] for f in sf['fingers']] or counts!=[f['active_nodes'] for f in st['fingers']]:
+        raise ValueError('Independent active-node extraction disagrees with the production band')
+    cu,hu,du,mu,_=cp.value(z,theta+np.pi,d[::-1],p.penalty)
+    flip=cp.rest_centers@np.diag([-1.,-1.,1.])
+    return dict(material_bands=len(cp.bands),total_reference_weight_mm2=weight_sum,all_band_geometries_and_weights_equal=True,
+            all_old_basis_factors_equal=True,rest_centers_mm=cp.rest_centers.tolist(),
+            short_axis_skin_width_mm=cp.short_axis_skin_width_mm,active_counts=counts,
+            active_material_id_sha256=_raw(np.asarray(active_new,dtype='<i8').reshape(-1,4)),
+            old_contact_energy_Nmm=uc,new_contact_energy_Nmm=vc,embedded_contact_gradient_l2_error=gc_error,
+            peak_angular_fixture_residual_mm=float(np.max(abs(flip-cp.rest_centers[::-1]))),
+            same_field_half_turn=dict(energy_abs_Nmm=float(abs(cu-vc)),full_gradient_l2=float(np.linalg.norm(hu-hc)),
+                                     swapped_finger_max_N=float(np.max(abs(du-hd[::-1]))),torque_abs_Nmm=float(abs(mu-n))))
+
+
+def pose_inclusion(old, fine, ex0, ex, x, z, kept):
+    """Check the proper pose branch and unused whole-body registration coordinates on the identical field."""
+    if not (np.array_equal(old.registration_weights,fine.registration_weights)
+            and np.array_equal(old.registration_template,fine.registration_template)):
+        raise ValueError('The whole-body material registration changed')
+    gauge_error=_relative(fine.gauge[:,kept],old.gauge)
+    old_pose=ex0.pose_branch(x,False)
+    fine_pose=ex.pose_branch(z,False)
+    discrepancy=max(abs(fine_pose[k]-old_pose[k]) for k in ('upper_pose_min_correlation','lower_yaw_correlation'))
+    if gauge_error>1.e-11 or discrepancy>1.e-9 or not old_pose['proper_pose'] or not fine_pose['proper_pose']:
+        raise ValueError('Rigid registration, physical upper pose or lower reporting pose changed')
+    return dict(old_pose=old_pose,embedded_pose=fine_pose,global_gauge_relative=gauge_error,
+                proper_pose_measurements_max_abs_difference=float(discrepancy),registration_weights_identical=True,
+                registration_template_identical=True)

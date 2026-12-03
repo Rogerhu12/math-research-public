@@ -17,7 +17,7 @@ import numpy as np
 from scipy.optimize import minimize
 
 from contact_F15_30deg_fine_4f20805d import BASE, DEFAULT, check, digest, failures, raw, save, snapshot
-from contact_F15_nested_ritz_4f20805d import audit_field, coordinate_indices, embed, nested_tangent
+from contact_F15_nested_ritz_4f20805d import audit_field, contact_inclusion, coordinate_indices, embed, nested_tangent, pose_inclusion
 from contact_F15_ritz_source_inputs_4f20805d import load_parents
 
 
@@ -155,7 +155,7 @@ def run(a):
         save(a.out/'result.json',report)
         keep=('schema','stage','direction','param_sha256','producer_sha256','signed_parent','nesting','embedded_initial',
               'physical_adjacent','final','new_equilibrium_attempts','independent_source','independent_sampling',
-              'endpoint','spectrum_head','signed_G5x512_angular_result','same_readback_K12_to_K16')
+              'endpoint','spectrum_head','signed_G5x512_angular_result','same_readback_K12_to_K16','contact_inclusion','pose_inclusion')
         small={k:report[k] for k in keep if k in report}
         small['result_sha256']=digest(a.out/'result.json')
         save(a.out/'summary.json',small)
@@ -196,6 +196,10 @@ def run(a):
         scaled=A/np.linalg.norm(A,axis=1)[:,None]
         z=embed(x,fine.size,kept)
         z_start=raw(z)
+        report['contact_inclusion']=contact_inclusion(old,fine,cp,x,z,d,theta,p,kept)
+        report['pose_inclusion']=pose_inclusion(old,fine,ex0,ex,x,z,kept)
+        report['stage']='preserved_control_and_material_contact'
+        publish()
         contract=dict(parent_model_contract=old_contract,nested_K=16,M=8,coordinates=831,allowed=825,
                       A_sha256=raw(A),W_sha256=raw(W),added_count=204,source_rule='g5t512',
                       nested_implementation=report['source_sha256'],producer_sha256=digest(__file__))
