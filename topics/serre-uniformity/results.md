@@ -1,5 +1,7 @@
 # 结论索引
 
+- **原负 CM 前驱在全六级七同源球上的增长非零支撑**：[R1828](results/R1828-original-marked-seven-isogeny-support-of-negative-CM-predecessor.md)对v_p(η)>0的真实P_A，even-Hecke和q负块单射给真七邻本征方程。半径R内若4·7^(4R)<p，所有标记碰撞的整四元数两两交换，选共同轴外六支得到至少6·7^(floor(R/2)−1)个非零标记点。每内参数36升点，故P_A及原Z_CM至少c p^(1/8)个非零内节点，deg gcd(P,P_A)≤n−c p^(1/8)。保持全六权与各边单位，未指定某一节点，也未由此断完整N_y非零。
+
 - **实际射影域的一个 Stark 范数与指定类群块的双向幂判据**：[R1827](results/R1827-original-projective-Stark-unit-and-exact-class-group-power-criterion.md)对R1724的实际M/K，取其真实导子、根单位湮灭元a²−Art((a))和一次γ−1，得到真单位U。忠实χ部的完整椭圆单位格由U生成；核OV与Rubin原条件，不要求H_K⊂M也不在p进域反除w_f/h_K。整数幂投影V为全局p次幂，当且仅当Cl(M)/p有原W满商。S_n为空（含整j）迫该幂条件；U^(p²−1)在唯一p位的第一单位槽若非零即排除。尚未证明这些实际U在变化K/M上统一非幂。
 
 - **固定四次的一次除 p Cartier 与全部倍数槽**：[R1826](results/R1826-original-divided-Cartier-periods-and-real-branch-polynomial-test.md)把全列h_(pm−1)/p化为(α+βY²)H dY+d(γYH−βY³H)，由真实LT第q槽证明βh_(p−3)=−1。原U的所有p倍数槽只需固定z=∫H、u=∫Y²H及这三个共同量；其余由真有理函数R_p=M_pH^p给出。R_p加法差的唯一p次根落在十二条固定纤维的简单极空间。还核实全部非平凡实支对应的首一无重根因子次数(p−7)/4；是否整除R1825的J_p仍待，不能由二者次数单独判定。
