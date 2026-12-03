@@ -202,3 +202,6 @@ R68-full-grid：用完整固定数组及跨 p 参考归一研究实际估值上�
 
 
 R67-normal：保留原 W₂ Gauss–Manin 坐标和实际 norm，研究其与固定全球 elliptic map/Miller divisor 的联系；不能用任意 primitive 或仅 special-fiber Frobenius 替代 j_(p+1)/p。
+
+
+R67-common800：在同一A和同一fine source上寻找能约束两指定有限χ第二读数的真实关系。保留 split ℓ 的quadratic Gauss vector，不能换为 spherical 值或任意同target非零投影。

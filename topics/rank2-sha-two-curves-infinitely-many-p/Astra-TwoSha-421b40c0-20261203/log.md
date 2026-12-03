@@ -401,3 +401,8 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 ## 2026-12-03 22:53 台北：R67补充：固定法函数与原惰性读数的椭圆范数
 
 完整核验 actual section、φ²位移整性、J 的四倍角支持、y/X 比较精度、有限平坦 elliptic norm 的下降和四角差、下一位的所需估价蕴含方向；加入同 special fiber 不同 W₂ lift 的精确变标。原文核 Buium Th2.5、Borger–Saha Th9.6–9.7 的范围。 前条R68-full-grid native 015ffa133470760c001c51f2bc912781f6bf30cc，实际pull 4e7c3f3399dcad87c31ef8cb14ab87282c439d03；每次pull核两public规则未变。
+
+
+## 2026-12-03 22:57 台北：R67补充：两原第二周期在同一导子800椭圆曲线上
+
+全文核验同一adjacent product、所有finite导子/epsilon、split双ramified Gauss test、外系数收缩和marked Tp；运行纯integer AFE脚本，以2^60为单位所得E685区间[14846317637212913868,15011050335617448156]、E1095区间[8086543224456333540,8245725102032318968]严格为正。 前条R67-normal native b041912fdb322b4ed7c4c26b9ea81eff1f315476，实际pull a8e5a7167ddd40dc4ae4345a1eca2a1e9b2e812c；每次pull核两public规则未变。

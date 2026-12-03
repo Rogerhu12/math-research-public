@@ -381,3 +381,6 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 
 
 - [R67补充：固定法函数与原惰性读数的椭圆范数](results/R67-supplement-fixed-normal-function-and-divided-elliptic-norm.md)。已证明。固定实际映射的 Frobenius 位移 [p]P+φ²P 给整 L_p；原 Gauss–Manin 坐标 y 的真实 degree-p elliptic norm 四角差为 d₀p(p+1)j_(p+1)，原下一位 j_(p+1)/p 非零足以推出 usual 有限。精确模 p² 变标说明必须保留原 lift。
+
+
+- [R67补充：两原第二周期在同一导子800椭圆曲线上](results/R67-supplement-both-original-secondary-periods-on-the-curve-of-conductor-800.md)。已证明。两个原 numerator 的 toric test 映到同一 A:y²=x³−5x，reference 曲线消去同一相邻 L_(5d)(m−1)。split ℓ 的双 Gauss test、有限相位及真正 contracted map 已付；E685/E1095 的 L′(1)>0 以有理区间证书给出。保留两不同有限角色。

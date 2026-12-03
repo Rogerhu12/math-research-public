@@ -462,3 +462,8 @@ R67 给实际对应原中央 numerator 的 torsion Heegner projection 和非挠�
 ### R67补充：固定法函数与原惰性读数的椭圆范数
 
 原下一位已实现为实际 elliptic norm 的 divided tangent，但其 degree-p 输入依赖原相对 Frobenius 坐标到模 p²。保持整个 special fiber 而改变 lift 能任意改变该下一位，故裸 rank-two Dieudonné module 不足。无穷非零仍待证明。
+
+
+### R67补充：两原第二周期在同一导子800椭圆曲线上
+
+相同辅助 elliptic target 不消除 χ137 与 χ219 的不同有限投影。两个指定第二读数同时为零尚未排除；共同 A 的一条任意非挠 Heegner 点不能代替这两个指定 torsion 投影的第二值。
