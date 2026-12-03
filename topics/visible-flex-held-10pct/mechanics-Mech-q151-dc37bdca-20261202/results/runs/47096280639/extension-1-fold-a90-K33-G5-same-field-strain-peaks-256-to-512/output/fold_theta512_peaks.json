@@ -1,0 +1,248 @@
+{
+  "schema": "q151-K33-G5-same-field-256-to-512-absolute-strain-peaks-v1",
+  "complete": true,
+  "source_contract": "99d22d235197c2822d8cc2088946a00f17f678b7d696d71c10c94faf805494a7",
+  "parent": {
+    "producer": "47067350701/1/fold-source-a90-K33-G3-to-G5-actual-center/15701110800/9acdc8dde2ce51e1967dd518b6ef8bca6884688868fa785bebab411f651bcecc",
+    "receipt_sha256": "10414c10a8f2e6713f132164d86cde153b2fa3edda793ff9f576b88343389380",
+    "document_sha256": "9e5a3897819749d13263321e5e5ef2e045ef75d5aee5954abc76fb7540de4b85",
+    "npz_sha256": "cc7a7fabfc4869726ebbc45f026ae1b1bc17fa8428e89f414ecc48658c3df127",
+    "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+    "K": 33,
+    "order": 5,
+    "h_mm": 0.015847406463374427,
+    "C_mm": 8.329933189429706
+  },
+  "baseline": {
+    "producer": "47088786322/1/fold-a90-K33-G5-same-field-angular-128-to-256/15708614312/4b668d850cd5d3081e06b44f86467f9e70818f63a6fd81c3525fdf5385fb558f",
+    "receipt_sha256": "544cb5b76efcafd0e7ce163d4716793e4a005d23d2dcc0e1c66dff0574a8cfa8",
+    "members_sha256": {
+      "fold_theta256_fixed_field.json": "25360050ac02195b29a2d8edc6c90c17a919f8746817cfe183ee3b280f3e5592",
+      "existing_128_256_traces.json": "48aea13f64230d5b4659b13a87f44467656f97f23f30ce2cd556535493089c4b"
+    }
+  },
+  "baseline_proof": {
+    "run": "47088786322",
+    "attempt": "1",
+    "case": "fold-a90-K33-G5-same-field-angular-128-to-256",
+    "artifact": "15708614312",
+    "ZIP_SHA256": "4b668d850cd5d3081e06b44f86467f9e70818f63a6fd81c3525fdf5385fb558f",
+    "receipt_sha256": "544cb5b76efcafd0e7ce163d4716793e4a005d23d2dcc0e1c66dff0574a8cfa8",
+    "members": {
+      "fold_theta256_fixed_field.json": "25360050ac02195b29a2d8edc6c90c17a919f8746817cfe183ee3b280f3e5592",
+      "existing_128_256_traces.json": "48aea13f64230d5b4659b13a87f44467656f97f23f30ce2cd556535493089c4b"
+    }
+  },
+  "exact_original_axes": {
+    "radial": {
+      "shoulder": {
+        "current_already_identical": true,
+        "q_sha256": "cb47c8e4b7afac81bce45cdfc2f33fd85ff531113a964c6498f7c30f9c3094e3",
+        "w_sha256": "35f0b4113ea44e03b5a100dcc2fbee6062b691a3e45f10706a63c8b323788997"
+      },
+      "cap": {
+        "current_already_identical": true,
+        "q_sha256": "68e166a675e7a1ad014efc8265a05d5c40b74955161fbdb5748a7cbe4169c86d",
+        "w_sha256": "a5f47dbef3bf2b0ce8d063065e90f26455bd241836ebd9dc790291c00e3041b8"
+      }
+    },
+    "even_u_sha256": "2d5f481015930be9c3b131c36bf0f536728672b12c9bdc7be9fdc3b27c9d4743",
+    "odd_u_sha256": "55ee30ef3a857422d1a9e911c0a0ca4266c88837692e40943f5a06a1b5db88c3",
+    "all_u_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+    "both_radial_rules_exact": true
+  },
+  "x_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+  "h_mm": 0.015847406463374427,
+  "C_mm": 8.329933189429706,
+  "C_over_C0": 0.9278755176707016,
+  "original_material_ring_q": [
+    0.002078843969051865,
+    0.002078843969051865
+  ],
+  "source_gauss_order": 5,
+  "original_even_256_grid_sha256": "f6f52d5f9c06b80b16def7e87bcfab3f13813cba36b65ead2d0598394db68631",
+  "new_odd_256_grid_sha256": "d10c511e9b2495057ff7f4fe9f6a0854f2d041203c3d7a5e4bef1807e87e2fa9",
+  "complete_512_grid_sha256": "cbfb737d9172f0800d6ac7d44a0269e0932b3bfc6afc02b03e18bf3516470421",
+  "new_source_blocks": 1110,
+  "minimum_area_ratio": 0.9999105379027488,
+  "comparisons": {
+    "mid_abs": {
+      "saved_256_source_peak": 9.02158336179922e-05,
+      "new_odd256_peak": {
+        "value": 9.032733850571677e-05,
+        "location": {
+          "chart": "shoulder",
+          "side": 1,
+          "source_q": 0.05414280880898637,
+          "azimuth_deg": 259.453125,
+          "source_block": 19,
+          "subset": "odd_of_512"
+        }
+      },
+      "union_512_source_peak": 9.032733850571677e-05,
+      "old_trace_peak": 8.12275260285692e-05,
+      "new_trace_peak": 8.15995033222823e-05,
+      "combined_256_with_traces": 9.02158336179922e-05,
+      "combined_512_with_traces": 9.032733850571677e-05,
+      "source_only_relative_to_fine": 0.0012344533733551826,
+      "combined_absolute_difference": 1.1150488772457756e-07,
+      "combined_relative_to_fine": 0.0012344533733551826,
+      "passes_adjacent_2pct": true
+    },
+    "exterior_abs": {
+      "saved_256_source_peak": 0.00025697361575500105,
+      "new_odd256_peak": {
+        "value": 0.00025733268117403675,
+        "location": {
+          "chart": "shoulder",
+          "side": 1,
+          "source_q": 0.19235802011950992,
+          "azimuth_deg": 82.265625,
+          "source_block": 47,
+          "subset": "odd_of_512"
+        }
+      },
+      "union_512_source_peak": 0.00025733268117403675,
+      "old_trace_peak": 0.00021344487755978024,
+      "new_trace_peak": 0.00021344487756027114,
+      "combined_256_with_traces": 0.00025697361575500105,
+      "combined_512_with_traces": 0.00025733268117403675,
+      "source_only_relative_to_fine": 0.0013953354754535404,
+      "combined_absolute_difference": 3.590654190357089e-07,
+      "combined_relative_to_fine": 0.0013953354754535404,
+      "passes_adjacent_2pct": true
+    },
+    "interior_abs": {
+      "saved_256_source_peak": 0.0002786854967722777,
+      "new_odd256_peak": {
+        "value": 0.00027831087047574046,
+        "location": {
+          "chart": "shoulder",
+          "side": 1,
+          "source_q": 0.28564645922952636,
+          "azimuth_deg": 89.296875,
+          "source_block": 65,
+          "subset": "odd_of_512"
+        }
+      },
+      "union_512_source_peak": 0.0002786854967722777,
+      "old_trace_peak": 0.0001911635328659881,
+      "new_trace_peak": 0.0001911635328660495,
+      "combined_256_with_traces": 0.0002786854967722777,
+      "combined_512_with_traces": 0.0002786854967722777,
+      "source_only_relative_to_fine": 0.0,
+      "combined_absolute_difference": 0.0,
+      "combined_relative_to_fine": 0.0,
+      "passes_adjacent_2pct": true
+    }
+  },
+  "new_equator_and_original_ring_512": [
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": 1,
+      "angular_points": 512,
+      "peaks": {
+        "mid": {
+          "value": 8.145808070526717e-05,
+          "azimuth_deg": 259.453125
+        },
+        "exterior": {
+          "value": 0.00021344487756027114,
+          "azimuth_deg": 270.0
+        },
+        "interior": {
+          "value": 0.00019107284715342724,
+          "azimuth_deg": 260.15625
+        },
+        "both_faces": {
+          "value": 0.00021344487756027114,
+          "azimuth_deg": 270.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.002078843969051865,
+      "side": 1,
+      "angular_points": 512,
+      "peaks": {
+        "mid": {
+          "value": 8.15995033222823e-05,
+          "azimuth_deg": 259.453125
+        },
+        "exterior": {
+          "value": 0.00021338594008037817,
+          "azimuth_deg": 270.0
+        },
+        "interior": {
+          "value": 0.0001911635328660495,
+          "azimuth_deg": 260.15625
+        },
+        "both_faces": {
+          "value": 0.00021338594008037817,
+          "azimuth_deg": 270.0
+        }
+      }
+    },
+    {
+      "trace": "equator",
+      "source_q": 0.0,
+      "side": -1,
+      "angular_points": 512,
+      "peaks": {
+        "mid": {
+          "value": 8.145808070526717e-05,
+          "azimuth_deg": 259.453125
+        },
+        "exterior": {
+          "value": 0.00021344487756027114,
+          "azimuth_deg": 270.0
+        },
+        "interior": {
+          "value": 0.00019107284715342724,
+          "azimuth_deg": 260.15625
+        },
+        "both_faces": {
+          "value": 0.00021344487756027114,
+          "azimuth_deg": 270.0
+        }
+      }
+    },
+    {
+      "trace": "original_ring",
+      "source_q": 0.002078843969051865,
+      "side": -1,
+      "angular_points": 512,
+      "peaks": {
+        "mid": {
+          "value": 8.15995033222823e-05,
+          "azimuth_deg": 259.453125
+        },
+        "exterior": {
+          "value": 0.0002133859400803782,
+          "azimuth_deg": 270.0
+        },
+        "interior": {
+          "value": 0.00019116353286604946,
+          "azimuth_deg": 260.15625
+        },
+        "both_faces": {
+          "value": 0.0002133859400803782,
+          "azimuth_deg": 270.0
+        }
+      }
+    }
+  ],
+  "maximum_surface_abs": 0.0002786854967722777,
+  "all_required_absolute_peaks_adjacent_pass": true,
+  "new_equilibria": 0,
+  "new_deformed_Hessians": 0,
+  "target_512_energy_integrals": 0,
+  "target_512_gradient_integrals": 0,
+  "portability_replay_may_read_original_first_order": true,
+  "accepted_256_center_and_section_unchanged": true,
+  "displacement_space_converged": false,
+  "source_side_brackets_verified": false,
+  "scope": "Only the absolute membrane and separate physical-face peak sampling is refined. Exact old G5 radial nodes and the same physical field are held fixed. The 256 old full-grid peaks are reused and 256 new odd azimuths are read; the four true traces are read at 512. Finite sampled maxima and adjacent differences are not proofs of continuous maxima or a converged fold thickness."
+}

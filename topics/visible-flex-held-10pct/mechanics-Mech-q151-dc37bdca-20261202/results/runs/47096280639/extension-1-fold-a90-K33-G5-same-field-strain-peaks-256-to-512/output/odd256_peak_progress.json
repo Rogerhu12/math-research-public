@@ -1,0 +1,62 @@
+{
+  "schema": "q151-thin-K33-odd256-peak-progress-v1",
+  "contract": "99d22d235197c2822d8cc2088946a00f17f678b7d696d71c10c94faf805494a7",
+  "completed_blocks": 1110,
+  "total_blocks": 1110,
+  "peak": {
+    "mid_abs": {
+      "value": 9.032733850571677e-05,
+      "location": {
+        "chart": "shoulder",
+        "side": 1,
+        "source_q": 0.05414280880898637,
+        "azimuth_deg": 259.453125,
+        "source_block": 19,
+        "subset": "odd_of_512"
+      }
+    },
+    "exterior_abs": {
+      "value": 0.00025733268117403675,
+      "location": {
+        "chart": "shoulder",
+        "side": 1,
+        "source_q": 0.19235802011950992,
+        "azimuth_deg": 82.265625,
+        "source_block": 47,
+        "subset": "odd_of_512"
+      }
+    },
+    "interior_abs": {
+      "value": 0.00027831087047574046,
+      "location": {
+        "chart": "shoulder",
+        "side": 1,
+        "source_q": 0.28564645922952636,
+        "azimuth_deg": 89.296875,
+        "source_block": 65,
+        "subset": "odd_of_512"
+      }
+    }
+  },
+  "minimum_area_ratio": 0.9999105379027488,
+  "chart_sides": [
+    [
+      "cap",
+      -1
+    ],
+    [
+      "cap",
+      1
+    ],
+    [
+      "shoulder",
+      -1
+    ],
+    [
+      "shoulder",
+      1
+    ]
+  ],
+  "complete": true,
+  "result_sha256": "9d8de5d9c5a1d4554c423536ab95e72f73b29fd4590ebedd292b310da11a0bc9"
+}
