@@ -17,7 +17,7 @@ ARM47046345625 attempt6/job144108512138于08:14:15真partial-clone双pull完成�
 bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0135，不能借别的族补齐。真正要同一个整体。
 **主路宽.15的单静态完整上下帽**：真腰A−B>.9323、圆弧R=.31；若整面reach≥.1D则D≤3.1，材料宏幅随之过.3D。需严格余量才能添小标记。
 [完整位置方程](results/R938-a-single-closed-wide-waist-position-with-exact-circumferential-speed-and-free-mirror-axes.md)：全周单位切向闭原函数，从真腰到真极同一XYZ，余两Gram；极强制φ₂=−aHsin2u/2−a²sin4u/4及K0=H²−a²。[一个刚性材料盘](results/one-transported-material-disk-suffices-to-turn-macroscopic-isometric-motion-into-shape-change.md)就足在原全同g宏/厚严格余量下制造δE>0，无须两刚区/五标。
-**[首完整wide已验且不达标](notes/R938-the-actual-complete-wide-waist-and-all-quarter-phase-metric-errors.md)**：47055779241两fit存188controls b69ebc.../3531；47058176406/job144086724681零fit/PDE完成三持出与全角对。相位误差.50039/.51093/.51074，最优公共钟仍.20015/.20356/.20347；κmax约7在近腰t≈.0092，最大Gram约.44在t≈.56。D样点下界2.76322、半弦.935169不能代全D上界；有限法球非reach下界。summary28007/6983a0b0，art15696296657/7171606/403ce5fe。下一新位置保真腰并以E角变化/F为目标及厚度门；不再重复此候选fit/验证。
+[旧188完整wide](notes/R938-the-actual-complete-wide-waist-and-all-quarter-phase-metric-errors.md)47055779241/47058176406已两fit三读：g0phase约.51、公共钟约.2035、κ约7近腰；全数据/回执已归档，不重fit。后续由下述保全肩新帽替代。
 
 **[完整夹紧帽实际47062752065](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md)已返**：两新12-eval fit均取半步，三持出共同g误差.22953/.23584/.23757、实际g0全phase .53335/.54943/.54859；κ=4.471180764在真rim+.018低轴，Dsample2.944688故κD/10=1.31662，厚度仍失败。保护同6fd6全75圈到.326517，finite prefix Gram2.934e−7/κ3.26244；真实角尾修正尚未量化。冻结新8bf5d50b/5895；summary40325/27bd12af；art15698565278/11659164/aba182ff。外24474170601含内23560436602ns。原PDE/旧两fit/旧12位置读均0，不重做此两fit；新源191d3c8/cfgf8b2704/wfba357a2已由8bf存态启动60局部Hermite、真实六jet minimax/同全相位线搜/四法管多项式；待实际回执。
 
@@ -51,6 +51,8 @@ bff60d近stadium闭族独立满足全部几何门，但其实际同g相对差>.0
 [真实全腰精确到.18](results/R938-the-whole-original-wide-waist-develops-exactly-to-point-eighteen-and-four-barriers-can-continue-it.md)：实际gate负log变差J<.097，.022<r,s<6.06与加权梯度线性续接；全角法足单调/定足高度>.6保证上下肩＋真腰整体嵌入。全.3265八侧后验屏障尚待验，不把6fd6有限位置等同精确解。
 
 [C²正则性已补](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：三镜唯一circle/四轴结论适用C²嵌入的C¹度量；Ω=0的真实等距相位由低正则Myers–Steenrod＋联络公式在强C²连续，非零Ω一般共形比较不自动C²。
+
+[转角质量比较](results/R938-a-turning-angle-mass-coordinate-for-comparing-the-whole-true-Cauchy-development-to-the-certified-position.md)：真速度±q/a−B𝒫(rs)，以U/V/logmass三个标量控制全角误差；尖梯度仅乘速度误差，反应指数不含它；镜对称primitive常数π/2，首Ftt非零舍入已纳入。新同6fd6强迫全域两层读待启动。
 
 ## 分工
 
