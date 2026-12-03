@@ -1,0 +1,78 @@
+name: Read the completed bf5e shoulder trial for the registered family
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-shoulder-preview.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-shoulder-preview-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 131beb17395c837bc65810e882c381901e63cf05
+  RULES_READ: 131beb17395c837bc65810e882c381901e63cf05
+jobs:
+  paid_trial_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24.22.3'
+    - name: Freeze the finite read-only consumers
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/registered-shoulder-preview"
+        Q="$RUNNER_TEMP/registered-shoulder-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+        S="$Q/$TOPIC/scripts/resume_980f70e5"
+        node --check "$S/sample_registered_shoulder_trial.cjs"
+        node --check "$S/verify_registered_shoulder_preview.cjs"
+        python3 -m py_compile "$S/prepare_registered_shoulder_preview.py"
+    - name: Read the same completed Cartesian frame
+      uses: actions/download-artifact@v4
+      with:
+        github-token: ${{ github.token }}
+        run-id: '47052684562'
+        artifact-ids: '15697753376'
+        path: ${{ runner.temp }}/paid-bf5e-frame
+        merge-multiple: true
+    - name: Actually pull and check the current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/registered-shoulder-preview/rules-read.txt"
+    - name: Read all original modes and the actual frame error ledger
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/registered-shoulder-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/registered-shoulder-preview"
+        python3 -u "$S/held10_rule_command.py" --repo "$GITHUB_WORKSPACE" --baseline "$RULES_READ" --topic "$TOPIC" --record "$P/rules-periodic.json" -- \
+          python3 -u "$S/prepare_registered_shoulder_preview.py" --scripts "$S" --paid "$RUNNER_TEMP/paid-bf5e-frame" --out "$P/data"
+        mkdir -p "$P/source"
+        cp "$S/sample_registered_shoulder_trial.cjs" "$S/verify_registered_shoulder_preview.cjs" "$S/prepare_registered_shoulder_preview.py" "$P/source/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-registered-shoulder-preview-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/registered-shoulder-preview
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
