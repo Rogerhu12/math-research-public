@@ -131,15 +131,15 @@ def build(d,j,b,pt,pre,r,field,floor,reg,trust,L):
         base=P['M'][...,i]
         jac=diag(np.repeat(inv,nu))@dG[i]-diag(base+int(i!=1))@log
         put('three_common_metric_components',jac,base,(wm*(np.sqrt(2.) if i==1 else 1.)).ravel())
-    G=old.matrix_entries(P['g']);L=np.linalg.inv(np.linalg.cholesky(G));pairs=[]
+    G=old.matrix_entries(P['g']);chol=np.linalg.inv(np.linalg.cholesky(G));pairs=[]
     for i in range(nr):
-        K=L[i,:,None]@G[i,None]@np.swapaxes(L[i],-1,-2)[:,None]
+        K=chol[i,:,None]@G[i,None]@np.swapaxes(chol[i],-1,-2)[:,None]
         ev,evect=np.linalg.eigh(K);peak=ev[...,-1]
         # Retain all scales, not only the worst latitude; keep one extreme
         # from each octant of the first angular tag.
         for jj in np.array_split(np.arange(nu),8):
             z=peak[jj];l,k=np.unravel_index(z.argmax(),z.shape);h=jj[l]
-            w=L[i,h].T@evect[h,k,:,-1];pairs.append((z[l,k],i*nu+h,i*nu+k,form(w)))
+            w=chol[i,h].T@evect[h,k,:,-1];pairs.append((z[l,k],i*nu+h,i*nu+k,form(w)))
     ev=np.array([v[0] for v in pairs]);i=np.array([v[1] for v in pairs]);k=np.array([v[2] for v in pairs])
     sep=np.array([v[3] for v in pairs]);J=combine(dG,sep,k)-diag(ev)@combine(dG,sep,i)
     put('true_ordered_phase',J,ev-1,2.5+2.3*(ev-1)/max(.02,ev.max()-1))
