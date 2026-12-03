@@ -66,3 +66,5 @@
 - 2026-12-03 16:59 台北：R26 全文核毕并发表。实际两marked图的互素同源方块、KS配对的degree-p因子、原微分权及Hecke的det-p full-level分量逐项保留；对所有代数共轭也核零Hecke稳定。完整纤维trace非仅四角对称，仍不直接检出原中央角。继续R27的真实长径向p进极限与Cauchy积分。
 
 - 2026-12-03 17:05 台北：R27 发表原signed长径向p进极限与真Cauchy平均、原unsigned一次平均精确0及无Teich二次平方式。根核radial residue的M因子、首盘primitive不损首位、两次/三次parts的统一Gauss界与实际全标记共轭。17:00再次真实终端重试仍无可用环境；两根和题面API blob均未变，未记作pull。继续same Cauchy功能的非零及原usual群比较。
+
+- 2026-12-03 17:12 台北：R28 发表另一CM诱导的固定Katz横向非零。根逐项核Ferrara Prop2.7/Lem2.9/Def2.10/Th2.11/Th5.5/Cor5.11原文与第24页公式图，保留无限位|·|_v规范；又读Burungale–Hsieh的(ord)和真实插值锥。新结论没有把辅助域Artin值或非零log当原usual Sha结论。

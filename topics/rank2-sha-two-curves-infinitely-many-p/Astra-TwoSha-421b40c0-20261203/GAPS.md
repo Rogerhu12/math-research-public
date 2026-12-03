@@ -123,7 +123,7 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 ## 协作状态
 
-#14 已发表 R1–R27，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
+#14 已发表 R1–R28，#16 已发表 R1–R11，#17 已发表 R1–R12。截至这次核对，尚未得到满足完成标准的无限素数集合。现有证明不使用 RH 或 Dirichlet–GRH；同一行列式中的横向增益与指定整属类的无穷素因子支撑仍是两条不同的入口。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16](https://github.com/Rogerhu12/math-research-public/issues/16) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
 
 ## R23：原中央平方根现在有同一固定截面来源
 
@@ -152,3 +152,9 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 令I_F^raw(t)=∫₀ᵗ F(t')dt'/((1−z)t'U)，I_F*=M⁻¹Σ_C I_F^raw(t_C)。对θ同一signed根，所有carry-free j有v_p R_jM≥1+v_p j，原坏首位时≥2+v_p j；reference分母由完整Fuss–Catalan modp恒等保证非零。特别 limν R_(Mp^ν)/p^ν=−M cθ[bar u^M]Iθ*/a0。此斜率/p的模p值恰为原R_M/p，故单位性足以给usual主部为零；尚未证明非零性本身就给usual主部有限。
 
 对原未开方截面，一次平均I_d*=0精确成立。第二radial primitive给J_d*=CℓMcθ²Iθ*²/a0，所有Teich相位完全抵消；这是中央权族的二阶项，未擅自等同Robert单位的原Mellin二阶。R26使θ的Iraw在整个移动纤维的迹为常数。复formal kernel为Fθ^per(τ)dτ/(k0(τ−i))，是weight1 Cauchy积分，不是固定Jacobian Abel积分。实际p节点B(t_C)=0属于p进period坐标，不能把它未经比较当作complex上半平面的同一period分支。
+
+## R28：另一个CM域的真横向非零，比较尚未接通
+
+原D4表示亦由Jℓ=Q(√−ℓ)的二次λℓ诱导，conductor norm=ℓ。固定Stark商Uℓ=u/σu是全局单位且非根单位。每个p惰Q(i)、(ℓ/p)=−1时，选λ(𝔭)=1、λ(bar𝔭)=−1的定向，Katz真实值为−(2/e)(1−1/p)log_p Uℓ≠0；两ℓ共同密度1/8。它是倒置p后也确切非零的固定Artin输入，无需假设Leopoldt，但未给log估值的统一上界。
+
+此处绝不能只凭同一π就代入R27：在B=IJℓ上，alternate有限character与原ξ_m的θ⁻¹恰抵消，原完整族为L_B(ρ_b^(2m+1)∘N)，不是λℓ的单独族。且p普通CM型来自Jℓ，Gaussian型在其两选定嵌入上权差相反，不落Katz ordinary critical cone。Ferrara的cusp符号、原CM端点及有限向量仍需完整比较。全Cauchy cocycle的注入性也不证明某一CM packet均值非零。

@@ -89,6 +89,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 | R24 | da5e07e50f9575df9d69b8e2c96a337e3cf5db65 |
 | R25 | 96093b4ad53b5e4ad0c2239ab82bdd42a30e2546 |
 | R26 | 59f8e2c07b08eae22437ac7ad0762b59e66fd5ad |
+| R27 | 3cc56221eb01f7c497d05bf8110c1a9f614b57b9 |
 
 ## R25 — theta 的精确零阶、全 Hadamard 恒等与真异角单位
 
@@ -101,3 +102,7 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R27 — 长径向原根的真实 Cauchy 斜率
 
 [R27 完整证明](results/R27-inert-signed-central-slope-and-actual-cauchy-period.md) 在所有carry-free j证明原signed根的v_p≥1+v_p(j)，坏首位时再多一位；包括全部j=p^ν。原 R_(Mp^ν)/p^ν 的精确极限为实际商点Cauchy积分平均 Iθ* 的明确倍数，且除p首位返回原判据。原未开方 F_d 的一次平均 I_d* 精确0，二次 primitive 满足 J_d*=CℓMcθ²Iθ*²/a0，无Teich相位。只非零的积分尚未与原Robert Mellin低阶或通常群作充分比较。
+
+## R28 — 同一 Artin 表示另一诱导的真实横向非零
+
+[R28 完整证明](results/R28-alternate-cm-induction-and-fixed-nonzero-katz-value.md) 把两个固定D4 Artin表示精确写为从Q(√−ℓ)的quadratic character诱导。对应固定Stark商是真全局非挠单位，在p惰Q(i)、(ℓ/p)=−1处，原Katz极限式给 −(2/e)(1−1/p)log_p U≠0；两ℓ共同集密度1/8。所有导子/普通定向/Euler/无限绝对值规范均保留。基变换的固定角色恰抵消，原Gaussian权型又不在该ordinary critical cone；尚无到R27同一Cauchy量的比较。
