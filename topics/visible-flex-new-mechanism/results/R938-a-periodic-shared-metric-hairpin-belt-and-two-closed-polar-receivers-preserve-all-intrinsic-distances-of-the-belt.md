@@ -137,4 +137,46 @@ With the center fixed as above the squared radius $w_\lambda=|X-O_\lambda|^2/2$ 
 \]
 Tangential derivatives of these functions are at the actual periodic labels $x$. In particular $s^2=2w-|\nabla_g w|_g^2=[(X-O_\lambda)\cdot\nu_{\rm out}]^2>.24^2$ on the solved region. With the outward convention $S=d\nu$, the identity $\nabla^2 w=g-s\,II_{\rm out}$ supplies the second fundamental form. The two reflected data sets are identical after translating by $O_\lambda$ in the waist plane. These are genuine exact Cauchy clamps for the [squared-radius equation](an-intrinsic-squared-radius-Darboux-equation-with-convex-thickness-bounds-and-a-registered-cap-correction.md) and the [uniformization reconstruction](effective-uniformization-of-the-squared-radius-metric-restores-a-closed-thick-material-sphere.md). They do not presume that a solution on the remaining cap exists. The orientation of the spherical directional map is fixed by the actual outward normal on the belt.
 
-For the entire closed body the joint targets $|X-O_\lambda|\le1.155$ and reach at least $.231$ would give $D\le2.31$, reach at least $.1D$ and endpoint material displacement greater than $.3D$. Strict support and curvature bounds suitable for a global signed normal-map argument must hold on the new cap as well as the belt. The cap's metric equation over the whole motion and these global inequalities are the unresolved extrinsic requirements.
+For the entire closed body the joint targets $|X-O_\lambda|\le1.155$ and reach at least $.231$ would give $D\le2.31$, reach at least $.1D$ and endpoint material displacement greater than $.3D$. Strict support and curvature bounds suitable for a global signed normal-map argument must hold on the new cap as well as the belt. The cap metric equation and these global inequalities are independent requirements. The following physical test excludes the narrow bump above.
+
+## The full projected Steiner polynomial excludes the particular narrow receiving disks
+
+Fix the world vertical $e_y$, perpendicular to the waist plane. Use the whole upper material half from the *waist*, including its solved belt and the free cap. For any closed embedded completion take the outward unit normal $\nu$ and write $Y=\nu\cdot e_y$. At the waist the enclosed plane oval has exterior normal $\nu$ and its transverse upper tangent is $e_y$. In fact the interior ray at a waist point is the planar ray pointing into the convex oval: the planar Jordan curve, with the reflected two halves, bounds the planar section in an open neighborhood of its boundary. More intrinsically, for any completion under consideration the normal has the exterior *or* the opposite sign all around the waist. Orient the half-cap so its boundary projects as the positively oriented plane oval, and use that oriented surface normal $n$ below. On a sufficiently small collar the projection orientation and the choice $X_v=e_y$ fix $n$ to be the exterior plane normal along the rim (the usual upper hemisphere convention). No global graph property is needed. Write $Y=n\cdot e_y$ and define $\kappa_i$ by $dn=S\,dX$. For sufficiently small real $t$ the immersed parallel $X+tn$ has oriented projected area
+\[
+ \int_{\rm half} [1+t(\kappa_1+\kappa_2)+t^2K]\,Y\,dA_g
+     =A_\lambda+2d\,t+\pi t^2 .
+\]
+Indeed Stokes applied to the plane area primitive converts the projection integral into the signed area of the plane boundary $\gamma_\lambda+t n$. Its unit tangent turns positively through $2\pi$, $n$ is exterior, and its length derivative is $2\pi$; integration from $t=0$ gives the right side. For a $C^2$ immersion its normals are $C^1$, enough for Stokes and the area polynomial. In particular
+\[
+ \int_{\rm half}Y\,dA_g=A_\lambda,\qquad
+ \int_{\rm half}(\kappa_1+\kappa_2)Y\,dA_g=2d,\qquad
+ \int_{\rm half}KY\,dA_g=\pi.                         \tag{1}
+\]
+Equivalently the last relation follows directly by projecting the Gaussian map and applying Stokes to its equatorial normal curve. The first and last coefficients remain the same if one initially makes the opposite choice of boundary orientation and then normalizes the projected area to be positive.
+
+At the terminal hairpin the actual waist area satisfies $A_1<1.175$. In one quadrant $0\le x\le d/2=1.28$ let $X_h(x)=\int_0^x\cos\theta$ be its outward horizontal coordinate. The half-period and the even curvature give four equal quadrant areas, so
+\[
+ A_1=4\int_0^{1.28}X_h(x)\sin\theta(x)\,dx .
+\]
+Before $x=1$ we have $0\le X_h\le X_h(1)<.263$. After it $\theta(1)>1.567$ gives $0\le\cos\theta<.004$, hence $X_h<.265$ through $1.28$. On $[0,1/4]$ use $X_h\le x$ and $\sin\theta\le3.96x$. The integral is less than $4[3.96/(3\cdot4^3)+1.03\cdot .265]<1.175$. For comparison the initial quadrant contributes $1-\sin1$ before $x=1$. Beyond $x=1.01$, $X_h> .958$, $\theta(1.01)<.523$ and $\theta'\le3.96$, so $\int_{1.01}^{1.28}\sin\theta\,dx\ge\cos\theta(1.01)/3.96$. This gives $A_0>1.46$. These areas concern actual plane curves in space for every allowed positive $\varepsilon$.
+
+Any success has $D=\operatorname{diam}F_0(M)\ge4\sin(.5)>1.917$ from the initial labelled waist chord. Its all-time reach would force $|\kappa_i|\le10/D<5.22$. Let $c=R_b^{-2}$. Equation (1) at the final time requires
+\[
+ \int_{\rm half}(K-c)Y\,dA_g=\pi-cA_1>1.30
+ \quad\text{because }R_b>.80 .                         \tag{2}
+\]
+On the solved upper belt $Y\to0$ uniformly and $(K-c)dA_g$ stays uniformly bounded. On either entirely round portion $(K-c)dA_g=0$. On the bump portion, in $(z,u_b)$ coordinates,
+\[
+ \int (K-c)Y\,dA_g=\int[-B''(z-2/3)-B(z-2/3)]Y\,dz\,du_b .
+\]
+Since $|Y_z|\le5.22R_b$ pointwise for an actual physical immersion, integration by parts bounds the absolute value by
+\[
+ 2\pi\left(5.22R_b\ {\rm TV}(B)+\int B\right)
+ \le 2\pi\left(5.22\cdot.83\,\frac{4a^2}{\pi^2}
+                +\frac{a^3}{\pi^2}\right)<.078.
+\]
+The total variation estimate follows from the two complete oscillations of $B_0$ and contraction under unit-mass convolution.
+
+For precision the thin matching zone can be fixed to make its contribution small as well. Use a nonincreasing Gevrey-2 cutoff $\chi(\sigma)$ equal to one on $[0,\eta]$, zero on $[2\eta,\infty)$. Set $G=\chi(\sigma)[H(x,h+\sigma)-H_b(x)\cos(\sigma/R_b)]$ there. For small $\eta,\varepsilon$ the term in brackets is nonnegative increasing, with maximum $O(\varepsilon\eta+\eta^2)$ uniformly. Thus $\int|G_\sigma|d\sigma\le2\max(H-H_b\cos)$, and $\int|G|d\sigma\le2\eta\max(H-H_b\cos)$. Here $(K-c)\,dA_g=(-G_{\sigma\sigma}-cG)\,d\sigma\,dx$. After one integration by parts the seam term is $G_\sigma(0)Y(0)=O(\varepsilon)$ and the interior derivative is bounded by $5.22\int|G_\sigma|$. First choose fixed $\eta$ small enough, then $\varepsilon$ small enough, so the combined match and solved-belt contribution has absolute value $<.05$. All preceding geometry remains valid. Finally the three conformal marks may be fixed sufficiently small in $C^2$ to contribute $<.02$: their curvature measures differ by $-\mu\Delta_g(\sum b_i)dA_g$ and their area elements by $(e^{2\mu\sum b_i}-1)dA_g$. Both bounds hold against any $|Y|\le1$.
+
+The total absolute upper bound is $<.148$, contrary to (2). Consequently the *specified* narrow negative curvature bump, though uniformly nonvanishing and valid for all material distance and marking claims, **cannot** give a completed terminal immersion at the requested curvature budget. In future choices of a receiving metric equations (1) hold at every phase. For a separated rotational modification $H_b(\cos z+B(z))$ they demand enough *integrated* $B'$ or $B$ against normal fields with physical speed bounded by $10/D$. A pointwise negative curvature gate alone misses that obstruction. The periodic common-metric belt, its full physical clamps and the whole all-pairs no-shortcut assertion are unaffected.
