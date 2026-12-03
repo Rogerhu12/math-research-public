@@ -198,6 +198,13 @@ R43实际推送01da64810a294fe6b27cf24ca07d9da44b222f74，#14评论7377363884。
 R46 push非快进/竞态后立即pull --rebase到0b16fcdd62185315f4bfec98a76cdf08dd53de92；根与题面blob未变，继续推送。
 
 
-## 2026-12-03 20:02 台北：R45真Hida修正
+## 2026-12-03 19:59 台北：R45真Hida修正
 
 R46实际推75219b9db128329557c1cb1c9917c63d3ae1d68a。根全审最新版R45 3b6acb916bd5fa4ba8e74d83086cafe514c9f283，核两marked树、canonical往返、深度HT torsor的Pilloni Prop3.1/Th3.2/Prop4.3/6.2、全trace/norm的log系数、每cone Z_A(0)=0及全框标量。公开刊本原文已逐段核，不在首层非法评价family。根补三连续boundary的精确I*恢复式，未补未知非零断言。
+
+
+## 2026-12-03 20:00 台北：R47精确算术大小
+
+R45已实际推cefdf90d30fcb2dbedd3037bcddc86464b574052，#17评论7377446361。根全文核R47 88fc0d9e5757ace4e8d5ad5bdf6f7412ecef11f8；所有Gauss–Manin factorial、GL_n整逆、same-order最小分子、Stewart大素数与每place估价、模函数域的X超越及finite Gaussian translates独立均通过。读Stewart作者站刊本Th1.1 pp294–295、DiVizio7.1.1的精确模数与有限秩前提、Tang3.1完整τ/ρ及uniformization定义。H已压缩保留全部现前沿和规则提交。
+
+R47 push非快进/竞态后立即pull --rebase到ae240be29466d31949ae82aac73b19de3e654f9c；根与题面blob未变，继续推送。

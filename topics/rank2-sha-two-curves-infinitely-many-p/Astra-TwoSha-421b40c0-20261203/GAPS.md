@@ -273,3 +273,8 @@ R46对所有常数c证明Hα+c/B超越，且保留实际固定Gaussian算子和�
 ## R45：真正Hida导数已消除even校正，原p²模式仍待评价
 
 R45校正测试含原log B̃与真Hida权导数除F。其在外环的额外log t项有确切系数1/(p−1)，原odd极点项不变。Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*；这是同一原斜率的有限边界恢复式。所有Q_H的p进收敛及三维线性span均兼容I*=0和非零，需要原global relative boundary的真实评价，不能删去even poles或Coleman branch常数。
+
+
+## R47：真实算术tail已逐位定位
+
+p>n的原Hα分母与原κ_m在每个有限place的精确差值相等，无坐标变换损耗。该处residue order≤n，通常并非全群p±1；usual中央整除不直接控制它。另一方面，forcing在对角X中有无限有理q-difference秩，故不能把p-line trace零当Di Vizio所需的有限秩full curvature零。待证仍是同一原分子的全球消除上界或不同的有效全球接口。

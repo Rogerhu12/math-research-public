@@ -225,3 +225,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R45 — 真ordinary CM权导数与原始校正边界
 
 [完整证明](results/R45-ordinary-cm-weight-derivative-and-corrected-outer-boundaries.md)：在alternate CM域分裂的真实ordinary Hida家族上构造Hodge gauge不变的权1局部导数截面。区分同一未标记树的两个实际determinant分量；Pilloni torsor和深cone上HT刚化给真实U_p递推，第一cone中心值零消去a′项。全Igusa cover的trace/norm严格下降为analytic+log t/(p−1)。它逐层抵消R38全部even Δ-log，而保留原odd I*项，给Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p；三连续边界的明确组合消去A_p并恢复I*。不把未知边界极限或固定有限维序列当作非零证明。
+
+
+## R47 — 大素数算术大小与无限秩Gaussian差分
+
+[完整证明](results/R47-large-prime-arithmetic-size-and-infinite-gaussian-difference-rank.md)：在每个p>n处，Gauss–Manin B/T截断及逆参数变换为整GL_n，故Hα前n项的最大分母精确等于max_m(v(α^m−barα^m)−vκ_m)_+。同order指标必须取所有原分子的最小赋值；Stewart已刊定理给每个大支持指标的真正大素数除子。另原forcing的所有Gaussian乘法平移在C(X)上线性独立，排除直接套有限秩q-difference curvature定理。完整保留André的τ、ρ和亚纯uniformization条件；不把目前的中央整除换成非central大素分母抵消。

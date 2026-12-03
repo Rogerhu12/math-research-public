@@ -2,51 +2,59 @@
 
 ## 问题与状态
 
-固定 E137、E219，证明无穷多个 p 处至少一条的通常 Sha[p∞] 有限；随后对同一条证明几乎所有 p 的 Sha[p]=0 和整个 Sha 有限。**主目标未完成，持续进行中。** 以下均为中间结论。
+固定 E137、E219，证明无穷多个 p 处至少一条的通常 Sha[p∞] 有限；随后对同一条证明几乎所有 p 的 Sha[p]=0 和整个 Sha 有限。**主目标未完成，持续进行中。** 所有已列结论均为中间结果；完整证明及提交见 results.md，未付接口见 GAPS.md。
 
-协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定仓库来源。#16 研究共同级数、Cartier、类群分量和混合高度；#17 研究通常整比较及公共 Coleman 单位。本会话研究固定输入、完整原CM盘、真实角系数和全局边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。逐条证明及历史见 results.md、GAPS.md、log.md。
+协调：[本会话 #14](https://github.com/Rogerhu12/math-research-public/issues/14)、[#16](https://github.com/Rogerhu12/math-research-public/issues/16)、[#17](https://github.com/Rogerhu12/math-research-public/issues/17)。开工已读全部同前缀 issue、其他会话 HANDOFF 和用户指定两库来源。19:35再次查同前缀，仍仅这三issue；19:37读两同行HANDOFF及最新评论。#16侧重原Robert/Kummer及混合高度，#17侧重原通常整比较与Taylor模板。本会话做原theta、全marked CM盘、固定Gaussian输入和真实全球边界。专职全局代理不作局部推导；代理均显式 gpt-6.2-astra / ultra。
 
 ## 首件工作：文献现状
 
-已查 arXiv、已发表文献及作者稿、Hexagon、Zenodo、相关作者公开 GitHub、openai/math，并读私库路线审计两节。在所查范围未找到覆盖本题的完整无限素数证明；不声称穷尽文献。详见 notes/LITERATURE-20261203.md 及后续专题原文核查。
+已查 arXiv、已发表文献及作者稿、Hexagon、Zenodo、相关作者公开 GitHub、openai/math，并读私库路线审计两节。在所查范围未找到覆盖本题的完整无限素数证明；不声称穷尽文献。详见 notes/LITERATURE-20261203.md 和后续专题核查。
 
-- Banwait 2609.08431v1 Thms A/B 为逐 p 判据，Lean ClassicalInputs 未代替算术实例。Coates–Liang–Sujatha I Thm2.2 需逐 p 估价，II Thm1.1 界随 p 增长、Thm1.3 是有限范围。
-- Stein–Wuthrich (2013) 所需高度非退化/主部条件未无条件解决本题。Chang–Xiao 2611.38422v1 是另一曲线的有限范围；Kim 2609.15328v2 的非CM/残余满像条件不符。Castella 广义 Kato 非零不是已证输入；不能倒用含有限 Sha 前提的首项公式。
-- Howe 经典 weight1 裸 cup 为零；Pan 刊本5.3.18的 log Čech lift 保留 N₁ 歧义及真实 geometric Cartan；CHJ/RC 的小斜率域不含 weight1 普通点。详见 notes/weight-one-eichler-shimura-and-relative-cm-primitive.md。
-- 已核 Fuchs–Pham (2016) Thm1.1；R7 因而有固定横向对数独立。同 theta 的 adjoint Katz、Romik、Kronecker、Coleman double-index、Stark、Ferrara 两版本及 Katz 整性均逐项核原文，见 notes 各稿。裸 Gaussian 稳定子/adjoint 值不等于原端点。
-- RH/GRH 的特定 CM theta 读回稿不覆盖本题原 Gaussian 中央角；未用于证明。TomasOrtega/RH 指定 a6ac91a… 若使用仍需核 Lean 主定理及公理。
-- 新核 Cohen 2003 §4.1 的下界线性筛、Bost–Chambert-Loir §§3/6 和 Tang §3.1：固定有限 Gaussian 输入可给 tame 原根素数的加权发散；收敛半径并不替代 A-analytic 算术大小或 André 的系数条件。相关完整新稿正审。
+- Banwait 2609.08431v1 Thms A/B 是逐p判据，Lean ClassicalInputs未代替算术实例。Coates–Liang–Sujatha I Th2.2需逐p估价，II Th1.1界随p增长、Th1.3为有限范围。
+- Stein–Wuthrich所需高度非退化/主部条件未无条件解决本题。Chang–Xiao 2611.38422v1 是另一曲线的有限范围；Kim 2609.15328v2 的非CM/残余满像条件不符。Castella广义Kato非零不是已证输入；不能倒用含有限Sha前提的首项公式。
+- Howe裸weight1 cup为零；Pan刊本5.3.18的log Čech lift保留smooth核及真实geometric Cartan；CHJ/RC小斜率域不含weight1普通点。详见notes/weight-one-eichler-shimura-and-relative-cm-primitive.md。
+- Katz、Rubin、Stein–Wuthrich、同theta的adjoint Katz、Romik、Kronecker、Coleman double-index、Stark、Ferrara两稿及Katz整性均逐项核原文，见notes。裸Gaussian稳定子/adjoint值不等于原端点。Fuchs–Pham Th1.1已用于固定横向对数独立。
+- RH/GRH的特定CM theta读回稿不覆盖原Gaussian中央角，未采用。TomasOrtega/RH指定a6ac91a…若使用仍须核Lean主定理及公理。
+- 新核Halberstam–Richert下界线性筛/B–V、Cohen §4.1、Baker–Wüstholz、Stewart刊本Th1.1、Di Vizio7.1.1、Bost–Chambert-Loir §§3/6、Tang §3.1和6.2.2、Pilloni Prop3.1/Th3.2/Prop4.3/6.2及Katz Serre–Tate2.1。固定角供给、复超越、算术大小与真Hida框分别保留其准确范围。
 
-## 已证结论与当前前沿
+## 已证接口和当前前沿
 
-R1–R32 完整范围和提交见 results.md：固定横向输入、原类群商、饱和范围、真实 theta 来源、整角坐标、全 marked Hecke 迹、原 native 分布及首商端点均已付，未证明主目标。近期：
+R1–R32的固定横向输入、原类群商、饱和范围、真实theta来源、整角坐标、全marked Hecke迹和原native分布见results.md，未证明目标。核心记号：M=p+1，T=tU，X=T/B，F为R23原theta；
+I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 
-| 编号 | 完整结论及限制 | 已发表提交 |
-|---|---|---|
-| R33 | 原 signed 整元逐权精确等于原中央平方，odd 角质量零 | c56f552e5d62b4a4ae17c63ac8940f41805960e8 |
-| R33补充 | usual 无限时每个定义的惰素原中央比 v_p R_{j(p+1)}≥2(1+v_p j) | e62dfb91022674f4de33a2a5db954394bc4bdd8c |
-| R36 | 真实全球面 T_p 原函数常数等于同一 torus-log 功能 | 1c268f15bb86c9e35830558c89da8b6f89197ba7 |
-| R37 | B/U 全 Newton polygon、全盘 primitive 迹及真实深环带边界 | 50ffecb6f4c4de764de2480733f6f8d500af29e5 |
-| R38 | 原 Δ-unit 全角 log 满秩；全部偶壳校正跨层代数线性独立 | 436047110cbff131b1b3d9d25d5fb42216ed0833 |
-| R39 | 对 BFθ 的原边界恰等固定 weight2 Hecke 值，整格和偶递推 | 5d8ae52d185ccbb4f0111e9b254637bdaacec087 |
-| R40 | 唯一全盘角反差分 W(0)=−I*；解析模块短正合及二次可解性 | 91b011bbe17064b91f0aa86f24f91c6bc5de938d |
+**#17 R16校勘全文已读**：8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443。原I*任意非零即通常Sha[p∞]有限，无需再付这座桥。#17 R9普通分裂的同一Katz比和usual零阶比较亦已全文读取。缺的是无穷p的原读数非零。
 
-#17 R16 的校勘版已全文读：8c8a7824d115b1857550c18a98eb55c1c838d168，blob c0283661eb21638efb585cde830ce228317f4443。**原 I* 任意非零即通常 Sha[p∞] 有限**，无需再付这座桥。R33 精确二次系数为原 I*² 的已定标倍数；与 #17 分裂比较合用，两坏反设对全部大素 p、全部定义的原中央权都强迫强整除，横向矛盾仍缺。
+| 结果 | 已付内容 |
+|---|---|
+| R33及补充 | 原signed整元逐权精确为原中央平方；usual无限使每个参考非零的R_{jM}有v_p≥2(1+v_pj)，与#17普通比较覆盖全部大p |
+| R37 | B/U全Newton及实际节点穷尽；原primitive全盘带log延拓，整moving p迹=M I*，保留全部tame/Frob标记 |
+| R38 | U_C=λ_C¹²(1−z_C)，原even校正L₂h全角满秩且跨层Qbar线性独立 |
+| R39 | 对BFθ测试的边界是固定weight2 Hecke值及整格；该测试无odd极点，故不能代替原log测试 |
+| R40及补充 | 唯一全盘反差分W(0)=−I*；H/δⁿ为单Jordan块，完整原signed形式平方与δ-adic坐标相等；bad给二阶全盘可解 |
+| R41 | 真crossed theta weight2微分为p-new，中环留数非零；其余原分支可抵消，无向原good-p曲线的char0投影 |
+| R42 | 真geometric Cartan相对arrow lift，其even smooth Hecke defect恰为L₂h倍数；有限点值不能无刚化下降绝对Čech类 |
+| R44 | 固定数域germ Hα=B⁻¹Σκ_m X^m/(γ^m−1)的整moving迹=−pM I*/(L_p T_source log_pγ)，无原根假设 |
+| R43 | 固定13个Gaussian α的tame原根惰素并集每dyadic区间≫x/log²x，某一固定输入Σlogp/p发散；具体13个素性证书已复算 |
+| R46 | 每个Hα+c/B在C(t)上超越，真实cuspidal投影与Gaussian球面严格正谱排除代数性 |
+| R45 | 真ordinary CM Hida导数逐even壳抵消L₂h；Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p，三边界精确恢复I* |
+| R47 | p>n的真实系数分母由κ_m与γ^m−1逐位精确给出；原forcing在对角X中没有有限秩有理q-difference系统 |
 
-R28/R32/R34 的固定 Stark/Katz 值非零及完整符号、twist、周期比较已付；R35 原 HT 首商和亦非零，误差≥p−O(p/logp)。HT 与原 GH 功能不同；须同时传 cusp divisor、tame/Frobenius 标记、Hodge-line，不能因核相似认同。R36 球面常数尚未等同 I*。
+R40完整形式平方为A_geom/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²；ord A=2 ord Rθ且ord A≥2r等价Fθ⁰∈δʳH，仅已证小权盘收敛。R44在tame满阶且I*=0时消掉全部首奇极，扩大全纯半径至首偶壳；wild满生成另需非Wieferich条件。即使无bad假设也已有该处亚纯延拓，不能直接增加允许亚纯uniformization的André半径。R43不声称正密度或wild生成；R46也未从bad反设推出代数化。
 
-R37 给深边界 O_H=MΣ_{j≤H}p^(2j)I*−Σ r_v logλ_v；R38 用 B̃ 将校正换为 L_{2h}/12，所有 L_{2h} 非零且跨层 Qbar 独立。R39 的 BFθ 测试没有 odd 极点，因而无 I* 项，不能用其固定有限维性替换 log B̃。R41真实 crossed theta 微分已证 p-new，中环留数非零但其余分支可精确抵消；该不同导子空间无向原 good-p 曲线的特征零 Hecke 投影。R42已给真实几何Cartan权的相对arrow lift，其even Hecke defect恰为原L₂h的非零倍；该smooth defect的u⁺像为零，仍非绝对类上的点值功能。R45已用真实ordinary CM Hida权导数构造校正边界：Q_H−Q_(H−1)=M p^(2H)I*−(−p)^H A_p。两个marked树、Pilloni torsor、全HT gauges及annular log t/(p−1)均保留，原odd项不变。三连续边界精确读出I*，但边界或其p²模式尚未算出；有限shell点值不能无刚化下降绝对Čech类。
+R45保持两棵不同marked树，真Pilloni torsor/HT cone与annular log t/(p−1)。原odd贡献不变；Q_H+(p−1)Q_(H−1)−pQ_(H−2)=M²p^(2H−1)I*。边界收敛兼容I*=0和非零，仍要真实relative读数。R47的p>n除子出现在非central小order指标，现有j(p±1)整除不能直接代入。大素分母二次主项/多个固定角同s的gcd控制、统一复半径另稿已核；原κ_s具有factorial小素分母，不能从复C^s界假定Weil高度O(s)。
 
-R40 用实际 Gaussian 主角生成元 γ，在每个闭盘消掉完整 log 轨道，Volkenborn 极限给唯一 W；它满足原 moving T_p=0 且 W(0)=−I*。同一解析空间 H 有短正合列 0→H —δ→ H —ev₀→ C_p→0，H/δⁿH 为单 Jordan 块。I*=0 恰等原投影 Fθ⁰ 存在二阶全盘角反差分；固定有限维代数截面空间容不下 W。尚无无穷 p 的二阶不可解性。完整形式平方补充已付：A_geom(Z)/(C√ℓ)=cθ²(1+Z)^λ Rθ(Z)²，其中 Rθ 是原 H 的 δ-adic 坐标。ord A=2 ord Rθ；ord A≥2r 恰等 Fθ⁰∈δʳH。R44现固定一个Gaussian α，在固定数域上构造未作p投影的Hα。每个好惰p的整条moving Hecke迹精确为−pMI*/(L_pT_s log_pγ)，无原根假设；tame原根且I*=0才消去全部首奇极并把全纯半径延至首偶壳。未把p进延拓迹当Qbar[[t]]的固定中心算子。R43已无条件给固定13个Gaussian输入：每大dyadic区间至少cx/log²x个惰p有一个tame原根，因而某个固定输入的Σlogp/p发散；13个具体素性证书已复算。仅全纯去极，不自动增加André亚纯uniformization或给算术整性。R46已完整证明每个Hα+c/B在C(t)上超越：假设代数给有限指标子群模性，真正cuspidal投影与Gaussian有理同源的unitary球面谱排除有限coboundary；未用误把非尖点权1形式当L²的推理。R43实际提交01da64810a294fe6b27cf24ca07d9da44b222f74；R46为75219b9db128329557c1cb1c9917c63d3ae1d68a。
+正在完成普通split原theta的ST有界测度及其完整signed平方、固定Hα的full moving Hecke迹，以及真holomorphic CM Hida单支tangent。两曲线joint边界必须保留weight1商G/F_i及实际相对端点；不能把weight2 cusp投影当全部原读数。
 
-保留另一充分路径：母题原整属类 α_q 的阶之素因子并集若无穷即可完成；R3/R5/R6 已排除局部浅层/小包/普适高度收缩的假接口，完整圈整商仍未非零。全部未付接口详见 GAPS.md。
+保留另一充分路径：母题原整属类α_q的阶之素因子并集无穷即可完成；R3/R5/R6排除了浅层/小包/普适高度收缩的假接口，完整圈整商未非零。R28/R32/R34固定Stark/Katz值与完整符号比较非零、R35真HT首商非零均已付，但HT与原GH端点须同传cusp divisor、mark和Hodge-line，尚不能认同。R36球面torus-log常数亦未等同原I*。
+
+近期实际提交：R40 91b011bbe17064b91f0aa86f24f91c6bc5de938d；补充7509505947429edd858bd9d305483ab8d354c3b5；R41 5cbd53185eb786d907a15ab7307b8aec15ca9f25；R42 52aa1a3df7620be4f6eb8e97236d1c1019ee72a5；R44 3c5d1528d73347341b261c21ec56da67ef2cc12b；R43 01da64810a294fe6b27cf24ca07d9da44b222f74；R46 75219b9db128329557c1cb1c9917c63d3ae1d68a；R45 cefdf90d30fcb2dbedd3037bcddc86464b574052。每条issue评论给真实提交。
 
 ## 规则、拉取及环境
 
-- 两库均部分克隆并真实 pull。私库 QUEUE 唯一登记提交90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
-- 题 README 已由 #17 在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建；三节原文保持不改。来源目录只读。
-- 18:31 执行端恢复后重新部分克隆。最后成功实际 public pull：0b16fcdd62185315f4bfec98a76cdf08dd53de92；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次实际 pull 后核根/题差异，至少每小时一次；私库19:32实际pull后已核，根blob未变。
-- 已读 public README blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、topic 4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API 核验不记作 pull。
-- native push 非快进立即 pull --rebase 并查规矩，循环到成功，不强推。公开读用无认证；写及私库用授权临时环境凭据，不落盘。首次公开只读附认证被自动审查拒绝后改无认证成功，未绕过拒绝。
-- 两次执行端中断按根8/17改小文本 API 发表，18:31后已从远端取回。旧未发表847dc85不是成功提交，不覆盖其后结果。当前副本 /tmp/rank2-two-421b40c0-{public,private}。
-- 自有 HANDOFF、open、log、GAPS、results、notes、checks 全在本会话目录；每条完整结论单独推并在相关 issue 附真实 SHA。HANDOFF 保持10KB内。
+- 两库均部分克隆并实际pull。私库QUEUE唯一登记90cee728f17893548293549263bc7686ebfdf7a5，状态“进行中（多会话，在 math-research-public）”。
+- 题README由#17在24bb65edc6db7dbb257a0fe05cfba07a200609a0创建，三节原文不改。来源目录只读。
+- 18:31执行端恢复重新partial clone。最后成功实际 public pull：ae240be29466d31949ae82aac73b19de3e654f9c；private pull：52a25cff858ae84563cc828c29216a6ff1487121。每次pull后核根/题差异，至少每小时一次；私库19:32实际pull根blob未变，下一次不晚于20:32。
+- 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
+- push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
+- 两次执行端中断按根8/17用小文本API发表；18:31已从远端取回。旧未发表847dc85不是成功提交，不覆盖其后结果。native副本/tmp/rank2-two-421b40c0-{public,private}。
+- 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
