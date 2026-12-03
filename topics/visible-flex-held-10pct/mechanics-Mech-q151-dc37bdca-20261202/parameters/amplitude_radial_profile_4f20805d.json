@@ -1,0 +1,26 @@
+{
+  "schema": "q151-one-source-curve-production-request-v1",
+  "source_kind": "H150 h0.6 K17/M5, fixed C, nominal alpha90, from-full ordinals 201 through 223 inclusive",
+  "source_plan_sha256": "2ca9595bdb3b022941861c3b32dde00b9252067cd8d9e83e2c686fd6dabd78c5",
+  "driver_sha256": "c74e7c58736d2ce9e302e2b29451b213d91fd6e5807c290ce68d9e05c9ba2abc",
+  "accepted_endpoints_reused": [
+    200,
+    224
+  ],
+  "jobs": [
+    {
+      "name": "source-K17-H060-a90-23-interior",
+      "script": "amplitude_radial_profile_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--minutes",
+        "250"
+      ]
+    }
+  ]
+}
