@@ -1,0 +1,79 @@
+name: Read the paid M48 physical-height continuation checkpoint
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/held10-980f70e5-read-m48-return.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+      - name: Pull and check current rules
+        run: |
+          git pull --rebase origin main
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:topics/visible-flex-held-10pct/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+      - name: Read the original signed arrays and Newton history
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "/repos/$GITHUB_REPOSITORY/actions/artifacts/15669920334/zip" > "$RUNNER_TEMP/ring.zip"
+          python - <<'PY'
+          import ast, hashlib, io, json, os, struct, zipfile
+          from pathlib import Path
+          SHA = lambda b: hashlib.sha256(b).hexdigest()
+          data = (Path(os.environ["RUNNER_TEMP"])/"ring.zip").read_bytes()
+          assert SHA(data) == "f2454552b9ef4387dd65cb656d00fa4e964148bab4b0e14e6b526d7282ee8dd4"
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              paths = z.namelist()
+              p = next(x[:-len("start.json")] for x in paths if x.endswith("ring-return/start.json"))
+              start, log = z.read(p+"start.json"), z.read(p+"history.json")
+              s, h = json.loads(start), json.loads(log)
+              assert s["target"]=="b66712d5c731767174f32106ef5160fbfc50fb3bfc9da20ddd74ef4a2fd1b10e" and s["trial_rows"]==910442
+              out={"archive":SHA(data),"source_target":s["target"],"start":SHA(start),"history":SHA(log),"initial_F":s["trial_F"],"initial_S":s["trial_S"],"initial_D":s["trial_D"],"trials":len(h),"returned":p+"returned.json" in paths}
+              for name in ("last-accepted","last-iterate"):
+                  if p+name+".npz" not in paths:continue
+                  b=z.read(p+name+".npz")
+                  with zipfile.ZipFile(io.BytesIO(b)) as arr:
+                      arow={"sha256":SHA(b)}
+                      for key in ("x","y","dy","fraction","target","Htarget"):
+                          with arr.open(key+".npy") as f:
+                              assert f.read(6)==b"\x93NUMPY"
+                              major,minor=f.read(2)
+                              nh=int.from_bytes(f.read(2 if major==1 else 4),"little")
+                              meta=ast.literal_eval(f.read(nh).decode("latin1"))
+                              if key=="fraction":assert meta["descr"]=="<f8";arow[key]=struct.unpack("<d",f.read())[0]
+                              elif key=="target":assert meta["descr"].startswith("<U");assert f.read().decode("utf-32-le")==s["target"]
+                              else:arow[key+"_shape"]=meta["shape"]
+                      out[name]=arow
+              accepted=[row for row in h if "actual_original_F" in row]
+              if accepted:
+                  a=accepted[-1]
+                  assert a["actual_original_rows"]==910442 and a["actual_original_F"]<2e-9 and a["D"]>0
+                  assert a["goal"]==out["last-accepted"]["fraction"]
+                  out["accepted_original"]={k:a[k] for k in ("goal","actual_original_F","D","all_row_words")}
+              else:assert out["last-accepted"]["fraction"]==0
+              last=h[-1]
+              out["most_recent_trial"]={k:last.get(k) for k in ("start","goal","stop")}
+              out["most_recent_trial"]["newton_count"]=len(last["newton"])
+              if last["newton"]:out["most_recent_trial"]["last_original"]={k:last["newton"][-1].get(k) for k in ("F","D","S","merit","accepted_step")}
+              print(json.dumps(out,sort_keys=True))
+              Path("return.json").write_text(json.dumps(out,indent=2,sort_keys=True)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: held10-read-m48-return-${{ github.run_id }}
+          path: return.json
+          retention-days: 60
