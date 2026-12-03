@@ -72,3 +72,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 - **2026-12-03 08:10 UTC，实际整帽更新**：[完整夹紧帽](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md)47062752065两fit/三持出已完成，共同g约.238，κ4.471在真rim+.018使κDsample/10=1.3166。从冻结8bf5d50b存态做局部位置minimax，不重旧fit；同一实体的完整度量、C²缝与厚度仍开。
+
+
+- **2026-12-03 08:20 UTC，实际47064954150**：[首60局部Hermite](notes/R938-the-two-actual-cap-peaks-and-the-rejected-first-physical-Hermite-step.md)线性降.396但六非零步都被新曲率峰拒，冻结0；从保存plan分离全空间两Loewner违反行/控制真实C²，不重原LP。保护6fd6全部75圈r=.30四门采样均正，新连续包络可推进整个肩的reach。
