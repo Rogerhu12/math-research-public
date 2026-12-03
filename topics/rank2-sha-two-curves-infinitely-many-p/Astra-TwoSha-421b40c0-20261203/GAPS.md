@@ -132,3 +132,6 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [除Frobenius及5p窗口笔记](notes/divided-frobenius-and-the-fifth-multiple-window.md)区别于R12预定整A₀：最低log层除以p的Dwork校正可整，但保dZ/Z的真正形式Frobenius及原函数在更高次数失整，已给首项。原L₃在固定n≡p mod4分量整到5p−1恰等于原c_p∈p⁴；在此条件下5p系数估值精确−4。不能将这个有限窗口升级为g(p)/p→∞的整性。
+
+
+[R20](results/R20-fixed-hecke-hankel-transfer-and-unscaled-determinant-bound.md)给固定α、n、m的真实Hecke-Hankel全条目传递。原H对应的一个DFT秩一项估值至少v(H)−⌊n/M⌋；M|n时精确相等。利用每个惯性分量的整格直接得v_p det≥m−n+min(⌊n/M⌋,v_pH−1)，无需假设原条目整。相较秩二已有v(H)≥2，坏行v(H)≥4在该下界只多一或两位，所有相关素数总额外log增益为O(n)。这已支付一个真实条件矩阵的分母，但未达到标准m²矛盾；后续须扩大实际条件传递或使用不同全局估计。

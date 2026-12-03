@@ -44,6 +44,8 @@
 | R18 | 全部大有理p在同一固定BU核、同一代数权及同一p−χ(p)个实际节点上有逐条目求积；两twist节点逐点兼容 | c29cc9b394fb15db450f47d233c70d79cea608de |
 | R19 | 两原标记函数构造固定混合Miller向量，其原χ30003投影为非零固定倍的最小秩零单位；未投影常数仍精确抵消 | 3a8516974dfa8fe924b9b69b59a810609d41f5ac |
 
+| R20 | 原坏行传到固定Hecke矩阵全条目；含分母有v_p det≥m−n+min(⌊n/M⌋,v_pH−1)，当前额外全素增益仅O(n) | 本次提交 |
+
 ## 正在研究的准确缺口
 
 详见 GAPS.md 和 open.md。#17 的 E219 全深度通常比较 c80fb57f7d2b69bcb598e99595c49a762466a7ed、权 p 残余比较 42f36bc9e398705008683eb9579293ca2c53f692 已全文读；#16 的全素 Phi3 判据已能回到两条原曲线的通常群，仍缺无穷非整除。
@@ -64,4 +66,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R19 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R20 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
