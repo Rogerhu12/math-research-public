@@ -1,0 +1,56 @@
+name: Exact rational budgets of the two newly specified finite-entrance references
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/visible-exact-finite-entrance-reference-budgets-20261203.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PROJECT: topics/visible-flex-new-mechanism
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          filter: blob:none
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /topics/visible-flex-new-mechanism/scripts/r938_exact_rational_budgets_of_two_finite_entrance_references.py
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.14'
+      - name: Check new whole-interval rational budgets
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,runpy,sys,time
+          from pathlib import Path
+          source=Path(os.environ['PROJECT'])/'scripts/r938_exact_rational_budgets_of_two_finite_entrance_references.py'
+          out=Path('result');out.mkdir(exist_ok=True)
+          sys.argv=[str(source),'--out',str(out)]
+          t=time.perf_counter_ns()
+          try:
+              runpy.run_path(str(source),run_name='__main__')
+          finally:
+              receipt=dict(outer_ns=time.perf_counter_ns()-t,source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
+                           commit=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'])
+              f=out/'summary.json'
+              if f.exists():
+                  data=f.read_bytes();d=json.loads(data)
+                  receipt.update(summary_bytes=len(data),summary_sha256=hashlib.sha256(data).hexdigest(),inner_ns=d['inner_ns'],status=d['status'])
+              (out/'receipt.json').write_text(json.dumps(receipt)+'\n')
+              print('ACTUAL_RATIONAL_RECEIPT',json.dumps(receipt),flush=True)
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: finite-reference-rational-budgets-${{ github.run_id }}-${{ github.run_attempt }}
+          path: result/
+          retention-days: 7
