@@ -32,7 +32,7 @@ I=∫FB dlogX，I*为首奇壳M个原标记节点的I均值。
 |---|---|
 | R70 | 原S的真实Kronecker/sigma核、Gaussian对称、连续方子式复上界已付；固定O_d(n)列矩形满行秩并给正Gram。未把任意非零minor当享有连续det的同一上界 |
 | R69及整性补充 | 显式对称整测度的中央整支恒零而全moment determinant恰取双Kummer基线；仅bounded+symmetry+central I⁴无额外Smith增益。原raw S在全部良素（含inert）整，余有限处线性极界；真实跨角额外增益仍缺 |
-| R67共同800 | 两原K均为同一A:y²=x³−5x上指定torsion投影的第二读数；全Gauss finite vector/相邻因子/相位已付，reference685/1095导数有有理证书。不同χ尚无强迫共同非零关系 |
+| R67共同800 | 两原K均为同一A:y²=x³−5x上指定torsion投影的第二读数；全Gauss finite vector/相邻因子/相位已付，reference685/1095导数及相邻权八值有有理证书，两原map恰四阶接触。不同χ尚无共同非零关系 |
 | R68及补充 | 原全h ordinary C_h为固定tame留数数组七项，division kernel全消。真实双Euler/Weil帧识为原二维矩；全I^(2+δ)迫每个原(k,l)网格项含p^((2+δ)h)，含l=0轴；未获水平上界 |
 | R67及补充 | 同一adjacent L-factor的两实际elliptic periods精确恢复原中央平方比；GZ给numerator挠、reference非挠；首层四阶接触给实际Miller除子。原marked Tp使J*分子=0、参考≠0；两次径向留数给(M cθ I*/a₀)²=c_e²(K*/J*)² |
 | R66及补充 | 同一固定V=H¹(O(−D))、原ε和两η给b^(3(p+1))κ_b；fixed surface上的真projective Frob/tautological比值全H²推前=−A_p。moving惯性显式，仍为weighted map |
@@ -60,7 +60,7 @@ R43固定角仅给tame满阶，未给wild生成。R44去首奇极并未增加允
 - 20:49执行端恢复，两库重新partial clone并实际pull。最后成功实际 public pull：281a09e32bd133ae930fec7258b6e5a67c8a0993；private pull：63c68416948583f191d94f9ed6b34da56ee01e54（23:00）。根及题面blob均未变，每次pull继续核差异；私库下次不晚于2026-12-04 00:00。
 - 已读public根blob b9484a599d60e395cafa7258690df32bca330fc2（18条）、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、private根f91824ac60d4bc6180e9920d249caacfde83f714（17条）。API核验不冒充pull。
 - push非快进立即pull --rebase、查规矩、重推，不强推。公读无认证；写和私库只用临时CLI环境凭据，不落盘。首次公读附认证被自动审查拒绝后已改无认证，未绕过。
-- 20:11–20:49及23:18起执行端中断，按根8/17用API逐篇发表小文本；保留最新main父节点、拒绝非快进，不冒称pull。最新API读取main：aa0fbe4ed4b9642e93b30020f22d600df4a3ddbe。恢复后取回并实际pull。
+- 20:11–20:49及23:18起执行端中断，按根8/17用API逐篇发表小文本；保留最新main父节点、拒绝非快进，不冒称pull。最新API读取main：ca73ecf9ed6b6980a441d049e0a88474c5eb1275。恢复后取回并实际pull。
 - 自有HANDOFF/open/log/GAPS/results/notes/checks全在本会话目录；每条完整结论单独推并评论SHA。HANDOFF<10KB，其他MD<100KB。
 
 

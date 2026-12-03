@@ -432,3 +432,5 @@ R53-residual API lease被拒；立即重读main、核两规则与自有基线，
 - 2026-12-03 23:24 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：相邻L5(3)、L15(3)的有理证书给两原elliptic germs恰四阶接触，首层像的真实Miller函数恢复原径向除子；完整证明见 results/R67-supplement-fourth-contact-and-actual-elliptic-miller-divisor.md。嵌入文内的纯Fraction证书在23:18环境中断前已实际运行通过；不保存可重算数表。继续原第二读数的除p首位。
 
 - 2026-12-03 23:24 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：原analytic unit修正含p³，K*/p² modp精确等于−x* j_M/p及x*²[Z^(2M)]J；完整证明见 results/R67-supplement-first-divided-digit-on-the-elliptic-miller-divisor.md。主目标仍未完成，继续原指定投影的无穷非消失。
+
+- 2026-12-03 23:25 Asia/Taipei，Astra-TwoSha-421b40c0-20261203：以纯整数区间证书证明L685(3)、L1095(3)正，原两numerator maps共享A且均恰四阶接触；完整证明见 results/R67-supplement-fourth-contact-on-the-common-conductor-800-curve.md。新增纯整数脚本在环境中断前已实际运行通过；修正此前三篇数学display分隔符，不改证明内容。继续同一A上原无权第二读数。

@@ -11,15 +11,15 @@ The finite vector and the archimedean raise in the proof of R67 give a nonzero l
 The Euler series of the weight-eight eigenform is $\sum a_k k^{-s}$. At odd $k$ coprime to $2n$, sum $(n/k)\operatorname{Re}(u+iv)^7$ over all Gaussian primary generators $u+iv$ of norm $k$, so $v$ is even and $u+v\equiv1\bmod4$. This follows from the primary Gaussian character of $E_1$ and the norm twist $\chi_n$; conjugating the infinity convention leaves this real sum unchanged. If $k$ has no such primary ideal generator or is not coprime to the conductor the term is zero. In these two cases every rational prime dividing $2n$ is entirely omitted in the primitive Hecke Euler product: $2$ ramifies, and a split odd rational divisor of $n$ divides both character conductors. The weight-eight conductor is $32n^2$ because the seventh power preserves the conductor of the original finite character of order dividing four on units. The sign is $+1$, the adjacent sign proved in R67 §1.
 
 At $x=2\pi/\sqrt{32n^2}$, splitting the completed Mellin integral at $1/\sqrt{32n^2}$ and applying its functional equation gives
-$
+$$
    L_n(3)=2\sum_{k\ge1}\frac{a_k}{k^4}
            e^{-kx}P(kx),\qquad P(z)=1+z+z^2/2+z^3/6.
-$
+$$
 The polynomial is the integer-weight incomplete gamma factor $\Gamma(4,z)/6$. Since $|a_k|\le \tau(k)k^{7/2}$ and $\tau(k)\le2\sqrt{k}$, the absolute error after $K$ terms is bounded by $4\sum_{k>K}q_+^k(1+kx_+)^3$, where $x_-<x<x_+$, $q_-<e^{-x}<q_+$. For $k=K+1+j$, $1+kx_+\le (1+(K+1)x_+)(1+1/(K+1))^j$. The exact rational geometric bound used below follows. The bounds on $x$ use $333/106<\pi<22/7$ and $140/99<\sqrt2<99/70$. The alternating exponential series on this interval bounds the two $q$'s. The check proves
-$
+$$
                 23/10<L_5(3)<12/5,\qquad
                     1/6<L_{15}(3)<1/4 .
-$
+$$
 The standard-library computation contains only exact integer and rational operations.
 
 ~~~python
@@ -94,16 +94,16 @@ Take the torsion numerator $s=\ell$, and the honest map $P=d_0(f_{\ell,1}+[i]f_{
 In an integral formal uniformizer $w$ of the target, write $w(P(t))=c t^4(1+O(t))$. Here $c$ is a unit and the entire series is integral, since $P$ is algebraic and the marked chart is smooth. The coordinate $v=t(w(P(t))/(c t^4))^{1/4}$ is integral with integral inverse by formal Hensel and unit tangent. It is an analytic isometry on the full open residue disk, and $w(P(t))=c v^4$ there. The true order-four Gaussian angular action sends $v$ to $iv$ for its generator of tangent $i$: the fourth power is unchanged by invariance of $J_\ell$. This invariance is an equality of maps into the formal group near the center by its characteristic-zero formal logarithm and thereafter on the disk by analytic continuation. Therefore the $M$ first nodes $t_C$ have exactly $M/4$ distinct elliptic images $Q_i=P(t_C)$, each repeated exactly four times; distinct fourth roots in the $v$-coordinate are precisely one such orbit. They are nonzero since $t_C\ne0$. By the full outgoing trace, $4\sum_i Q_i=0$. Multiplication by four is injective on the formal group over this disk for odd $p$, so $\sum_i Q_i=0$. All $Q_i$ are algebraic CM-isogeny images on the fixed elliptic curve.
 
 The elliptic divisor criterion now gives an algebraic Miller function $g_p$ on $A_\ell$, over a finite field of definition of the points in characteristic zero, with
-$
+$$
                (g_p)=\sum_{i=1}^{M/4}[Q_i]-(M/4)[0].
-$
+$$
 Its multiplicative normalization is irrelevant. Define a rational function on the fixed fine source, with the same algebraic data, by
-$
+$$
                          H_p(t)=t^{M(M-1)}\,g_p(P(t))^M .
-$
+$$
 On the disk before the first even shell, it has pole order $M$ at $O$, zero order $M$ at each of the actual first nodes, and no other zeros or poles. Indeed on the residue disk the fiber of $P$ over each $Q_i$ consists of precisely the four specified preimages, where it is unramified; above zero it is ramified of order four at the center. The Gaussian period expression $\Phi=pX^{-M}$ has exactly the same divisor there by R24/R27. Thus after fixing the leading constant, $\Phi/H_p$ is an analytic unit equal to one at the center on the entire pre-even disk. For $V=P_MJ_\ell$, both $Vd\log H_p$ and $Vd\log(\Phi/H_p)$ are regular on the first disk (indeed $V$ vanishes at the center and all first nodes). The actual secondary value at a chosen first node therefore satisfies the exact split
-$
+$$
  K_{*,\ell}=\int_0^{t_C} V\,d\log H_p
                  +\int_0^{t_C} V\,d\log(\Phi/H_p).
-$
+$$
 These are analytic based primitives on the disk; averaging this equality over the marked nodes is also valid. It does not replace $V=P_MJ_\ell$ in either term by a single unaveraged elliptic logarithm. The true algebraic Miller divisor has been realized on the elliptic target itself. A contribution from the analytic unit remains, and no nonzero assertion for $K_{*,\ell}$ at infinitely many primes follows from the divisor equality.
