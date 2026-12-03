@@ -1,0 +1,16 @@
+{
+  "name": "H060-actual-active45-zero-arc-read-including-140",
+  "script": "amplitude_H060_actual_zero_arc_from_phase45_4f20805d.py",
+  "args": [
+    "--plan",
+    "parameters/amplitude_H060_actual_active45_to_140_zero_arc_4f20805d.json",
+    "--plan-sha",
+    "0bb4a82b312daf2781db593ba639a717196d44c0644f9445cbeb327112cedc6f",
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}"
+  ]
+}

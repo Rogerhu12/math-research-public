@@ -1,0 +1,65 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only actual unresolved a60 K49 to K65, inspect the actual reached phase45 zero field across changed controls with saved full gradients, and test five independent same-L2 path junctions at new common amplitudes without re-solving their accepted endpoints.",
+  "source_parameters": [
+    "parameters/fold_source_a60_real_48ring_K49_to_K65_4f20805d.json",
+    "parameters/amplitude_H060_actual_active45_to_140_zero_arc_4f20805d.json",
+    "parameters/amplitude_H060_five_signed_midpoint_meetings_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a60-original-48ring-K49-to-K65-G3-G5",
+      "script": "fold_actual_48ring_K49_to_K65_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_real_48ring_K49_to_K65_4f20805d.json",
+        "--request-sha",
+        "0beef7fecaf6c0c531ce852b4affa951d1844355ac0451e79cb5972ce49bca73",
+        "--minutes",
+        "270"
+      ]
+    },
+    {
+      "name": "H060-actual-active45-zero-arc-read-including-140",
+      "script": "amplitude_H060_actual_zero_arc_from_phase45_4f20805d.py",
+      "args": [
+        "--plan",
+        "parameters/amplitude_H060_actual_active45_to_140_zero_arc_4f20805d.json",
+        "--plan-sha",
+        "0bb4a82b312daf2781db593ba639a717196d44c0644f9445cbeb327112cedc6f",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "H060-five-independent-segments-two-sided-meetings",
+      "script": "amplitude_H060_five_signed_midpoint_meetings_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_H060_five_signed_midpoint_meetings_4f20805d.json",
+        "--plan-sha",
+        "c6c86f6bcd8442225cafdba8bda68ae4b7c8ccb8401550e64d6b0abda7cbfe55",
+        "--minutes",
+        "270",
+        "--max-steps",
+        "65"
+      ]
+    }
+  ]
+}
