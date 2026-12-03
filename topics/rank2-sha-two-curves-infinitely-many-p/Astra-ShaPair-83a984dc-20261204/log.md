@@ -59,3 +59,5 @@
 - 2026-12-04 04:26 台北：完成R27，根用独立BigInt有理数/Q√D脚本复算20项：插值、exact division、disc、原曲线投影、torsion translate、anti点及trace。四函数divisor逐项相加核为2z；给完整一般式和具体原pair，不消掉转移余项。GitHub二级限流后已暂停约19分钟，恢复时仅根串行写入；终端仍不可用，API规则与真实pull分开记录。
 
 - 2026-12-04 04:34 台北：完成R28，根亲读TYZ Th1.4与Stevenhagen3.1/(16)，独立BigInt从原两点重新插值并算全部四anti twist坐标，核平方因子/全部素因子/二套Rédei算法与所有partition，606项全通过。两actual219 twists全Sha有限，但各在不同χ。R27已远端 b8751f65；评论仍遭403，退避至20:45后补回执，不改issue正文绕过评论限流。
+
+- 2026-12-04 04:39 台北：完成R29。独立核F∩G=F[n]=G[n]、73/137标量惯性排全部n≠2、四个Q-isogeny模型的完备性、双cover的V4分支下降及Q(i)/Q√2两型，后者系数精确回R24四个局部障碍。已刊Bruin–Doerksen Lem2.6/Prop2.8逐项读过；不调用不带Q点的torsor归一化。引用#53已登记属三曲线，新增最小genus3结论。R28已推3b43c5f；评论回执待限流退避后补。

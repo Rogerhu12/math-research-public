@@ -38,7 +38,7 @@
 - R1/R2/R4/R8：完整mixed Hom有限Selmer为零，原weight-three Kato类给角向松弛线；实际扩张保持原usual条件，逐深保格检测compact cup。compact值及连接箭头对额外Sha方向的核仍未知。
 - R3/R5/R6/R7/R12/R13：同一F=Q√−150015内两原32旗属包及半属迹，所有原一次导数无条件落原MW Kummer；全好主部给profinite交替双向量。补点局部阶不反推原类阶，联合无限素支撑未证。
 - R9/R10：全usual Selmer的absolute tensor cup全深消失；指定ordinary CM分支原BF角投影全形式阶消失。不能分别外推到compact或惯性/critical-slope分支。
-- R11/R14/R15/R24/R27：relative regulator保留原local lift；219自乘积五链已核，原cross cubic指定sections及rational三共分支genus-two点已排除。R27给实际二次点四函数链及整恒等式4z(P,Q)=−2Tr z(U′,V′)，R28把两个独立原rows送到两个已证analytic rank1、full Sha有限的219扭曲；不同二次特征的anti余项保留，#53属三Γ_*D=2z仍是对应。
+- R11/R14/R15/R24/R27–R29：relative regulator保留原local lift；219自乘积五链已核，原cross cubic指定sections已排除；R29排除所有带Q点、任意正度映两原曲线的genus-two曲线（含全部Q-isogenous models），与#53既有构造合得最小genus=3。R27给实际二次点四函数链及整恒等式4z(P,Q)=−2Tr z(U′,V′)，R28把两个独立原rows送到两个已证analytic rank1、full Sha有限的219扭曲；不同二次特征的anti余项保留，#53属三Γ_*D=2z仍是对应。
 - R16/R17：四原点的规范Heisenberg交换子在全CM torsion底域仍满，但全部原genus导数域已阿贝尔；原compact标记可唯一搬到真double-inert q的tame圈，其值不是原一次类q局部值。
 - R18/R19/R22/R23：原compact阶与实际除点域角向S类群阶精确相乘；two-layer ray重数M=t_at_b−δ−ε，usual s_d=2floor(t_d/2)。两原usual residual群正是同一真CM域conductor-two ray的指定分量，惰位用真均匀化参数证明break=1。local δ已算，ε及跨p上界未算；旧类数阈值归a091/R1。
 - R20/R21：原angular×elliptic的两个真CM成分与Euler因子已核；直接Q或Gaussian阿贝尔res/trace不能给原奇主导数。指定ordinary weight3×2 BF原投影与原Kato类同子模，其消失阶≥1+Sha余秩，是下界。
@@ -61,6 +61,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 5b0157e02920dca020e26984d616bfe49770729a
+public_api_read_commit: 86d4a9ff882a31f7592fbfdc4b1c444bfa5d61fa
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T20:34:12Z
+api_rule_check_utc: 2026-12-03T20:39:36Z
