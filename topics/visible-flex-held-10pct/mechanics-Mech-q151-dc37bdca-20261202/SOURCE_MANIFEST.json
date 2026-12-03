@@ -755,6 +755,103 @@
     "scope": "Exact byte-preserving closing snapshot of only this engineering task's25 workflows. Removed matching originals from active .github/workflows after terminal runs. Historical run workflow versions must be recovered from each run.source_sha, not assumed identical to this closing snapshot."
   },
   "extension_4f20805d": {
+    "hand_H040_compliant_sync_complete_original_archive": {
+      "receipt": "results/contact_h040_compliant_sync_full_cycle_received_4f20805d.json",
+      "receipt_sha256": "fbb21ca2a689f46ee8254617db7842ee55c095c20bd44276060dfb8d175d9596",
+      "loaded": 145,
+      "releases": 10,
+      "all_nine_peak_reading_axes_pass": true,
+      "source_displacement_cycle_qualified": false
+    },
+    "hand_H020_second_ancestor_identity_restored": {
+      "request": "parameters/extension_jobs_4f20805d_batch33.json",
+      "request_sha256": "a745aca9c2730c82fb716108e5481ade6eb4e362d387515470df6cef0b9ab842",
+      "failed_run": 47096280639,
+      "failed_job": 144218072844,
+      "new_physical_states_in_failed_stage": 0,
+      "original_ancestor_commit": "03b785b6bfc87c3f7256bcd1a9edcf1a0739adfa",
+      "original_manifest_sha256": "2376e63535703960bd64bdcdfb36c3385278fda9cea1c4fcdabbb7b562a4acf9",
+      "old_130_states_recomputed": false,
+      "physical_resume_logic_unchanged": true
+    },
+    "hourly_rules_1135_unchanged": {
+      "checked_UTC": "2026-12-03 11:35:19 UTC",
+      "public_main": "a17b626d9255d8c56b007765db12f717965edc01",
+      "public_README_blob": "b9484a599d60e395cafa7258690df32bca330fc2",
+      "private_main": "e554cba4a8cd2d40393540abf1b59481d5a885f7",
+      "private_README_blob": "f91824ac60d4bc6180e9920d249caacfde83f714",
+      "changed": false,
+      "actual_git_pull": false
+    },
+    "fold_a30_same48_K25_actual_source_received": {
+      "receipt": "results/free_shell_fold_a30_actual_48ring_K21_to_K25_source_received_4f20805d.json",
+      "receipt_sha256": "1cc6dd3e1590e7716078948b7e2cd6e8c23c3be8d703e66b60b65497bc2ecdd9",
+      "original_material_ring_count": 48,
+      "h_mm": 0.0335847036069455,
+      "adjacent_h_relative": 0.13661683180000075,
+      "source_center_verified": true,
+      "space_converged": false,
+      "source_side_brackets_verified": false
+    },
+    "H010_F1_sampler_and_original_M7_a45_archive_received": {
+      "receipt": "results/free_shell_H010_actual_F1p875_sampler_M7_and_a45_K25_received_4f20805d.json",
+      "receipt_sha256": "642473314b9268cf2d7e48d4d2089f9c1acadbc600f8318bc48dd69d6d4958d9",
+      "new_equilibria": 0,
+      "original_F1_sampler_gate_changed": false,
+      "M7_fine_stationary": 0,
+      "M7_native_states": 100
+    },
+    "H060_full90_real_L2_to_broad_L3_received": {
+      "receipt": "results/free_shell_H060_full90_real_L2_to_broad_L3_received_4f20805d.json",
+      "receipt_sha256": "38b28531d6bb29f7c4a761798e3c265d6f335b09672f2aca8837ee45ab27f2a1",
+      "actual_new_equilibrium": true,
+      "coordinates_parent": 2985,
+      "coordinates_child": 3447,
+      "energy_components_membrane_peak_and_amplitude_force_adjacent_pass": true,
+      "exterior_and_cross_face_peaks_adjacent_pass": false,
+      "full_L3_stability_assembled": false,
+      "zero_fields_recomputed": false,
+      "zero_L2_B_rms_mm": 0.03473161702946014
+    },
+    "fold_a90_K33_same_field_peak512_received": {
+      "receipt": "results/free_shell_fold_a90_K33_G5_theta512_peaks_received_4f20805d.json",
+      "receipt_sha256": "a93575ed6e5c6478881cc6ce1c33828cc9afd319ed79518a31209f7d1b979b45",
+      "run": 47096280639,
+      "job": 144218072749,
+      "attempt": 1,
+      "source_commit": "eae67ce7f3ac8d071d635bfa90a1abcb99688c82",
+      "request_sha256": "761012d72138841a431bc5bbf2c30a39dba39f4c674d0ad0fac6b2947bfe297c",
+      "script": "scripts/fold_saved_K33_theta512_peaks_4f20805d.py",
+      "script_sha256": "1ef0cead21df791bb14d1336661fcadeb22d208b3f83470d0d877a840154bf68",
+      "plan": "parameters/fold_actual_K33_theta512_peaks_4f20805d.json",
+      "plan_sha256": "87d5eacd5b1318e7d8de1d1c9bdb8c1ba839b3ae0a29041f2006d9b032a74e40",
+      "artifact": 15713258939,
+      "ZIP_bytes": 88533,
+      "ZIP_sha256": "482e4503e48b94946a4fb649bb561d878415ab293757cc979913fb6909292f2f",
+      "official_receipt_sha256": "8175c2c427305657c9edaba5cfa28dd1a025fb14e048a0006da969a200ddc5fe",
+      "raw_output_path": "results/runs/47096280639/extension-1-fold-a90-K33-G5-same-field-strain-peaks-256-to-512/output/fold_theta512_peaks.json",
+      "raw_output_bytes": 9115,
+      "raw_output_sha256": "9d8de5d9c5a1d4554c423536ab95e72f73b29fd4590ebedd292b310da11a0bc9",
+      "source_blocks": 1110,
+      "all_three_absolute_peaks_adjacent_pass": true,
+      "new_equilibria": 0,
+      "new_Hessians": 0,
+      "space_converged": false
+    },
+    "batch34_actual_source_and_peak_followups": {
+      "request": "parameters/extension_jobs_4f20805d_batch34.json",
+      "request_sha256": "f778b7ce03b247b5c8741d48320662ff6ac53356dcdbabb33543882b50f10ca1",
+      "jobs": [
+        "fold-source-a45-actual-48ring-K21-to-K25-G3-G5",
+        "fold-source-a60-actual-48ring-K21-to-K25-G3-G5",
+        "fold-source-a90-actual-K33-to-K49-G3-G5",
+        "H010-alpha5-K41-F1p875-registered-source-actual-parent",
+        "source-H060-real-full90-L2-L3-whole-G5-angular-strain-peaks"
+      ],
+      "old_accepted_states_recomputed": false,
+      "K49_static_recovery_review_commit": "e0ea4d63d13dd42fb41f0cde1678e9ae2b430621",
+      "K49_actual_resume_test_claimed": false
+    },
     "hand_H020_fixed_sync_second_actual_prefix": {
       "receipt": "results/contact_H020_fixed_sync_second_prefix_4f20805d.json",
       "receipt_sha256": "96d052b62c7d6ce19ecb0d777d742591960af882722251043e89afb569837ded",

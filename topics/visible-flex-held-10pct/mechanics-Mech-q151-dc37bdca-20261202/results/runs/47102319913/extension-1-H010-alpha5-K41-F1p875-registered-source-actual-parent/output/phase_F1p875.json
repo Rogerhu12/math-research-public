@@ -1,0 +1,342 @@
+{
+  "schema": "q151-H010-alpha5-phase-density-F1p875-registered-source-v1",
+  "contract": "e90aa588be13563b124ce276e33e72ed400151e56cb1b8b884f8a6b05946ba22",
+  "source": {
+    "run": "47069575178",
+    "attempt": "1",
+    "case": "H010-F3p75-K41-theta256-and-original-two-archive-reception",
+    "artifact": "15701599829",
+    "ZIP_SHA256": "9abe35c350bb687469d70b2cba817c42b128b1e8944ea9c84ea005511016aa24",
+    "receipt_sha256": "66a7c77af8f71b75a7a970e64f1912c3eea035f09f1dc3c07aa15edaeefe7c10",
+    "members": {
+      "theta_check.json": "6796595a6a02d39eadad9a20e5bf0ccce2b51b7352e0b76de10e17851220c58a",
+      "states/K41_corrected.npz": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7"
+    }
+  },
+  "parent_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+  "parent_npz_sha256": "126733d0c2faaa2c325d9a18c2ab715ca60cdf43e3f551ba6caca889ac6f87b7",
+  "h_mm": 0.1,
+  "degree": 5.0,
+  "K": 41,
+  "M": 5,
+  "theta": 256,
+  "embedded_parent_spacing_deg": 3.75,
+  "new_spacing_deg": 1.875,
+  "native_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "original_size": 1404,
+  "expected_additional_directions": 48,
+  "previous_single_exact_F5_reception_sha256": "740fe7dc54b5939bca1f1b7854e0a8ba6ec878ce8e49bda8eaaaec8b9a71e7b6",
+  "status": "changed_source_batch_or_independent_angular_sums_unresolved_at_Gauss_rows",
+  "phase_density_qualified": false,
+  "complete": true,
+  "representation": {
+    "checked_new_half_phases": 48,
+    "raw_displacement_difference_singular_range": [
+      4.586626036240654e-07,
+      0.00022738093443879336
+    ],
+    "retained_phase_grid_deg": 3.75,
+    "candidate_phase_grid_deg": 1.875,
+    "source_fft": 256,
+    "representation_rank": 48,
+    "representation_floor": 1e-11,
+    "numerical_rank_pass": true,
+    "all_previous_coordinates_retained": true,
+    "frequency_mask_sha256_complex": "8545986fd53f7fef76cc909c6a0d94e0d4379eeffa2683c22437327607416479",
+    "old_size": 1404,
+    "new_size": 1452,
+    "change_of_coordinates_sha256": "2cedf2c2d6c5cb4d7138230c33c26e7252f45f0e50019032b4c6b463ce16fad6",
+    "true_phase_orbit": "The original cyclic material Fourier snapshots, including their original cap markers.",
+    "exact_material_q_groups": {
+      "shoulder/1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      },
+      "shoulder/-1": {
+        "native": "9dcd26f7825258ba5dd1d05aa080d28dae8ae50bb36ff58797e427a2483f1789",
+        "other": "ce650795b30767def8151f8836c6e68f8200fd9fee2873cb4493f6ba9c2dee2a",
+        "native_rows": 200,
+        "additional_rows": 5990,
+        "gauss_only_uses_registered_q": true
+      },
+      "cap/-1": {
+        "native": "ebaaa419cc6275f31eed4fae11f4c01218069bc47bbfa11a260fcf6bbd2609ff",
+        "other": "af1d4ea6ff1cfbf11ea1384806e7bbbbb3491d281dd6a892e3d0a0e66aeea745",
+        "native_rows": 32,
+        "additional_rows": 220,
+        "gauss_only_uses_registered_q": true
+      }
+    },
+    "material_sampling": "Complete original native chart and a unique ordered union of remaining physical Gauss and audit coordinates. Native basis and normalized coordinate change are retained."
+  },
+  "source_precision_result_sha256": "42a176857dd3da9afe709f7a6c432c3cd6d3f989edefa27ba0acfa5eafa8fbe8",
+  "previous_mode_transform_equal": true,
+  "physical_transfer": {
+    "raw48_six_jet_worst": 8.42246389074031e-15,
+    "worst_raw_half_degree": 151.875,
+    "old_six_jet_relative": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "independent_all_new_normalized_columns_max": 5.350164525249425e-13,
+    "worst_new_individual_jet_relative": 3.223345900480312e-12,
+    "individual_jet_maxima": [
+      6.143341948776417e-13,
+      1.401046915758796e-13,
+      2.033735283093328e-14,
+      3.223345900480312e-12,
+      5.1459740845448844e-14,
+      5.634469138037471e-13
+    ],
+    "passed": true,
+    "source_x_sha256": "bcce828e449ef42f2c6181f1fe33312bd4f4ff43bff39d4299ba6f4ff2229d6d",
+    "embedded_x_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+    "all_raw_seeds_sha256": "0ff25a099ecaaabf73d97448a9470998ce42125a7b33755dad2b15e93c539911"
+  },
+  "old_sampler": {
+    "max_individual_extra_relative": 9.470950615270315e-10,
+    "worst_enrichment": "phase_176.25",
+    "force_adjoint_relative": 4.2126262969870616e-15,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "new_sampler": {
+    "max_individual_extra_relative": 9.470950615270315e-10,
+    "worst_enrichment": "phase_176.25",
+    "force_adjoint_relative": 2.3125439744154726e-15,
+    "tolerance": 1e-07,
+    "passed": true
+  },
+  "embedded_parent_sha256": "0e4ab434994cf0dcfcb757203ec82964eaf38ae1119e611571cc34485d038dba",
+  "physical_unknowns": 1452,
+  "rebuilt_native_source": {
+    "shoulder/1": {
+      "same": true,
+      "original_sha256": "6521cac6075dd128509929b4c2ef7414b08db7fc6c68fb3100b1ab566db40812",
+      "recomputed_sha256": "6521cac6075dd128509929b4c2ef7414b08db7fc6c68fb3100b1ab566db40812"
+    },
+    "shoulder/-1": {
+      "same": true,
+      "original_sha256": "319b554a4e191f98957350a46bb22c1a73eaca22524fe9713d67e8e00a071165",
+      "recomputed_sha256": "319b554a4e191f98957350a46bb22c1a73eaca22524fe9713d67e8e00a071165"
+    },
+    "cap/1": {
+      "same": true,
+      "original_sha256": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2",
+      "recomputed_sha256": "d2747da16b051e22a3181178d59386a972c2e5c9a63eb444ccaea706bc47e6c2"
+    },
+    "cap/-1": {
+      "same": true,
+      "original_sha256": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59",
+      "recomputed_sha256": "228920eba9f01733b0d9640a8ca4265de214bc12205b32aab50ed5d24a02cf59"
+    }
+  },
+  "changed_batch_source_check": {
+    "checks": {
+      "G3/aligned": {
+        "native_spectrum_source_reconstruction_abs_by_jet": [
+          4.263256414560601e-14,
+          3.552713678800501e-14,
+          5.684341886080802e-14,
+          8.526512829121202e-14,
+          3.552713678800501e-14,
+          9.947598300641403e-14
+        ],
+        "actual_source": "True full G3/G5 256-azimuth production sample, then restriction of its 48 newly returned columns to the selected angular coordinates",
+        "reconstruction_to_actual_absolute_by_jet": [
+          7.37257477290143e-17,
+          4.070149729136e-15,
+          3.1225022567582528e-15,
+          7.468616972487764e-13,
+          1.710281222200294e-13,
+          1.7208456881689926e-13
+        ],
+        "independent_rows": {
+          "shoulder/1": 17,
+          "cap/1": 17,
+          "shoulder/-1": 17,
+          "cap/-1": 17
+        },
+        "angular_nodes": 7,
+        "raw_carrier_absolute_by_jet": [
+          1.0203740576291073e-13,
+          2.9693418600508885e-14,
+          7.061005012384553e-14,
+          6.64062826946992e-14,
+          3.340347346336345e-14,
+          1.7366346162986645e-13
+        ],
+        "normalized_sixjet_max": 2.1736610814181762e-07,
+        "worst_column": 47,
+        "absolute_normalized_by_jet": [
+          2.3621259109297245e-07,
+          1.3480587526730763e-07,
+          2.052227855993391e-07,
+          2.479721631738958e-07,
+          1.2092938059334016e-07,
+          2.031443139134174e-07
+        ],
+        "original_gate": 1e-07,
+        "passed": false
+      },
+      "G5/aligned": {
+        "native_spectrum_source_reconstruction_abs_by_jet": [
+          5.684341886080802e-14,
+          3.552713678800501e-14,
+          5.684341886080802e-14,
+          8.526512829121202e-14,
+          3.552713678800501e-14,
+          9.947598300641403e-14
+        ],
+        "actual_source": "True full G3/G5 256-azimuth production sample, then restriction of its 48 newly returned columns to the selected angular coordinates",
+        "reconstruction_to_actual_absolute_by_jet": [
+          7.367153762039003e-17,
+          4.147141018212505e-15,
+          3.120767533282276e-15,
+          7.186533491865308e-13,
+          1.7313754596681719e-13,
+          1.7208456881689926e-13
+        ],
+        "independent_rows": {
+          "shoulder/1": 17,
+          "cap/1": 17,
+          "shoulder/-1": 17,
+          "cap/-1": 17
+        },
+        "angular_nodes": 7,
+        "raw_carrier_absolute_by_jet": [
+          7.140399595307597e-14,
+          3.261931820380377e-14,
+          5.473612880844492e-14,
+          6.64062826946992e-14,
+          3.168848560761283e-14,
+          1.2392225039560824e-13
+        ],
+        "normalized_sixjet_max": 2.3311505087309552e-07,
+        "worst_column": 47,
+        "absolute_normalized_by_jet": [
+          2.9428336493589055e-07,
+          1.0717093454106663e-07,
+          2.6562042936013637e-07,
+          2.479721631738958e-07,
+          1.0432597731355845e-07,
+          1.8948387223088026e-07
+        ],
+        "original_gate": 1e-07,
+        "passed": false
+      },
+      "G3/half": {
+        "native_spectrum_source_reconstruction_abs_by_jet": [
+          4.263256414560601e-14,
+          3.552713678800501e-14,
+          5.684341886080802e-14,
+          8.526512829121202e-14,
+          3.552713678800501e-14,
+          9.947598300641403e-14
+        ],
+        "actual_source": "True full G3/G5 256-azimuth production sample, then restriction of its 48 newly returned columns to the selected angular coordinates",
+        "reconstruction_to_actual_absolute_by_jet": [
+          2.6686822301088815e-08,
+          1.601209338067743e-08,
+          2.134945784083717e-08,
+          1.6676762048599381e-06,
+          1.0674728926425743e-08,
+          4.2698915681742104e-08
+        ],
+        "independent_rows": {
+          "shoulder/1": 17,
+          "cap/1": 17,
+          "shoulder/-1": 17,
+          "cap/-1": 17
+        },
+        "angular_nodes": 7,
+        "raw_carrier_absolute_by_jet": [
+          7.829819989812224e-14,
+          3.579146132973979e-14,
+          7.691902382458014e-14,
+          6.806819988813665e-14,
+          3.7015782587598935e-14,
+          1.5994861485019778e-13
+        ],
+        "normalized_sixjet_max": 3.0135175624742685e-07,
+        "worst_column": 47,
+        "absolute_normalized_by_jet": [
+          2.1927574674823403e-07,
+          1.2021933705499235e-07,
+          2.308794831962376e-07,
+          1.6672644874484522e-06,
+          1.202219906717826e-07,
+          1.9536322208133947e-07
+        ],
+        "original_gate": 1e-07,
+        "passed": false
+      },
+      "G5/half": {
+        "native_spectrum_source_reconstruction_abs_by_jet": [
+          5.684341886080802e-14,
+          3.552713678800501e-14,
+          5.684341886080802e-14,
+          8.526512829121202e-14,
+          3.552713678800501e-14,
+          9.947598300641403e-14
+        ],
+        "actual_source": "True full G3/G5 256-azimuth production sample, then restriction of its 48 newly returned columns to the selected angular coordinates",
+        "reconstruction_to_actual_absolute_by_jet": [
+          2.6686822301062597e-08,
+          1.6012093380637133e-08,
+          2.134945784085496e-08,
+          7.05095033907082e-07,
+          2.1349457840847653e-08,
+          3.736155122839547e-08
+        ],
+        "independent_rows": {
+          "shoulder/1": 17,
+          "cap/1": 17,
+          "shoulder/-1": 17,
+          "cap/-1": 17
+        },
+        "angular_nodes": 7,
+        "raw_carrier_absolute_by_jet": [
+          7.656613347044633e-14,
+          3.730848675347007e-14,
+          6.154107305296446e-14,
+          6.745813074845766e-14,
+          3.3553626884941926e-14,
+          1.194059031727981e-13
+        ],
+        "normalized_sixjet_max": 2.769365109092562e-07,
+        "worst_column": 47,
+        "absolute_normalized_by_jet": [
+          2.7263354157588797e-07,
+          1.091712855534734e-07,
+          2.588329176451703e-07,
+          7.055991271318069e-07,
+          1.0289934311440736e-07,
+          1.6619435430667482e-07
+        ],
+        "original_gate": 1e-07,
+        "passed": false
+      }
+    },
+    "all_normalized_sources_resolved": false,
+    "scope": "Independent changed material grouping and extended Fourier sums on selected G3/G5 source rows, on both angular rules. The original native four-row check, complete 48 raw-direction and natural-stiffness tests are separate."
+  },
+  "new_equilibrium_claimed": false
+}
