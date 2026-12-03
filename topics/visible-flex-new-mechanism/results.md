@@ -452,3 +452,5 @@
 - **2026-12-03 / 实际新计划及直接恢复**：[释放材料的首线性计划](notes/2026-12-03-released-material-first-plan-and-exact-resume.md)。47013205038首次共同线性分数.802318，四物理残量与真弱窗同约束；新probe因JSON字符串／内存整数谐波键不同而停止。dac95ec6全计划与失败成本已保，尚无实际finite改善，从后态续、不重LP。
 
 - **2026-12-03 / 首真实混合桥官返，未闭合**：[真.5肩、完整桥和单一 spindle](notes/2026-12-03-actual-mild-shoulder-mixed-bridge-and-single-spindle-return.md)。肩位置Gram随层下降但末仍5.3166e−5；末端三迹小而桥Gauss2.4337、单刚rim位置1.34007、pole散1.33492，盘Gram尾6147。完整900a18/e0983/c209e0后态与全部成本保存，继续真正强Gauss/同一盘/自身D。
+
+- **已证明（有明确对称范围）：** [R938：真实两端有向切线与极点高度排除整个原spindle区间](results/R938-the-physical-pole-height-excludes-the-returned-spindle-from-the-global-thickness-target.md)。原真.5肩、桥长.9、固定圆盘开口、两镜/上下反射下，σ∈[0,.70]均不可能reach≥D/10；signed经线过零后积分界给F(3.2)>1.0025，与真实腰焦距矛盾。不排任意非对称实现，不算本题完成。
