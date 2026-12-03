@@ -1,6 +1,6 @@
 # 全局缺口：Astra-ShaPair-4ec5e805-20261203
 
-更新：2026-12-03 07:50:27 UTC。本文件维护完成标准、准确剩余命题和路线边界；逐篇读取记录见 notes/GAPS-evidence-20261203.md。
+更新：2026-12-03 09:30 UTC。本文件维护完成标准、准确剩余命题和路线边界；逐篇读取记录见 notes/GAPS-evidence-20261203.md。
 
 ## 1. 唯一首阶段目标
 
@@ -193,4 +193,18 @@ R13 对两条原曲线的充分大惰p，在每个h证明原完整Robert系统�
 
 R15 原字面交叉值 U=R219(div R137)=ε^(−48h(−30003)h(120012))，原[i]旋转项为1，每p log U非零。原双平移BKT指标1值=−(1−p⁻²)logU；单源项由次数零各自消失，原偶指标双平移值由奇偶恒为零。该原非零尚无到目标低jet/单导数的有效箭头，三个节点仍未完成。
 
-最新 #16 固定Cartier函数包括O处全纯常数已经付清；#14 R27原中央二阶Cauchy与最高临界Mellin仍不同轴。主会话已读R27，正核中央η_m处原cofactor的有限深度内容和local reader的真实损失。两批全局逐对象更新见 notes/GAPS-supplement-r21-r24-r2037-r2042.md 与 notes/GAPS-supplement-r25-r27-s14-r2046.md；R14先例范围见 notes/R14-R35-precedent-audit.md。
+最新 #16 固定Cartier函数包括O处全纯常数已经付清；#14 R27原中央二阶Cauchy与最高临界Mellin仍不同轴。R16已将R27的原平均接到同一Rubin整函数与完整通常Selmer，不再缺该相对reader；两原平均在无穷p非零仍未证。两批全局逐对象更新见 notes/GAPS-supplement-r21-r24-r2037-r2042.md 与 notes/GAPS-supplement-r25-r27-s14-r2046.md；R14先例范围见 notes/R14-R35-precedent-audit.md。
+
+## R16：原中央 Cauchy 平均到通常群的比较已付
+
+对 $(d,b)=(137,1),(219,3)$，用母题 R50/R54 已登记比较，逐项核原有限导子、共同反圆分角、两整模型同构、参考整签基、辅助及增模 Euler 因子、Kato 两图和中央阶乘。得到同一非零整 Rubin 元 $A_{d,p}$，$v_pA(x_{(p+1)p^\nu})=2v_pR^\theta_{(p+1)p^\nu}$，以及完整通常 $2+\delta_d\le\operatorname{ord}_0 A$。其阶偶，且
+$$
+I_{*,F_{\theta,d},p}\ne0
+\iff \operatorname{ord}_0 A_{d,p}=2
+\Longrightarrow \Sha_d[p^\infty]\text{ 有限}.
+$$
+首项准确满足 $v_p[T^2]A=2v_pI-2$。该比较没有使用尚未公认的新稿黑箱，也不依赖反向 compact 满射。只用平均非零，已去掉首位必须单位的额外要求。此中央轴与 R6 最高临界轴仍是不同轴。
+
+本轮后准确剩余可选为：无穷惰 $p$ 上两个具名原 Cauchy 平均至少一非零。BKO 整函数非零不保证其二阶项非零；#14 R28 的另一个 CM 型 Katz 值、#16 R16 的混合高度线性独立、双方原交叉单位的非零，均须先有真正连接才可用于该命题。未证明 G0。
+
+#16 R17（ceeab22f64d731f11546d9f732c84b9f3a89e42f）全文已读，给同一原 U 的具体指数 −15360、h(-30003)=40、h(120012)=8 及真正全函数平移恒等式；本会话 R15 的符号与类数公式一致。最新文献去重及 WXX/FW/Kato 范围审计见本轮两份 literature notes。

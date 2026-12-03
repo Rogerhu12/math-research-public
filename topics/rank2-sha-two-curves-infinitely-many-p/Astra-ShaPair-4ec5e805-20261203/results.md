@@ -29,3 +29,5 @@
 - **R14（已证明）**：[原 Robert 系统整生成与事前共同辅助素数](results/R14-primitive-robert-system-and-one-prescribed-joint-kummer-prime.md)。每个有限深度的原系统为基；同一四点 Chebotarev 类中的每个辅助q都分别取得两原第一Fitting理想。原导数一旦非零，其取值估价减MW局部格指数给通常主部精确阶；未证研究p的无限见证。
 
 - **R15（已证明）**：[两个原标记的准确交叉单位](results/R15-the-exact-cross-unit-of-the-two-original-marked-divisors.md)。字面交叉值是固定基本单位的明确非零整数幂，原旋转项评价1；完整BKT双平移互反无未知因子，但乘积角色和指标与原单源低jet不同，未得主目标覆盖。
+
+- **R16（已证明）**：[原中央 Cauchy 平均与完整通常 Selmer](results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)。两对原导子、signed整基及Kato混合权全部因子明确；原平均任意非零即足够通常主部有限，且与Rubin恰二阶等价。剩余是无穷p至少一平均非零。

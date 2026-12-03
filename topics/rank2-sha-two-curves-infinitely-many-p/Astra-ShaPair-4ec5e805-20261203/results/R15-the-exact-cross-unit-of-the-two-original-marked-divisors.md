@@ -306,3 +306,7 @@ Ann. Sci. Éc. Norm. Supér. 43 (2010), 185–234，§1、§3，
 [发表原文](https://smf.emath.fr/system/files/2017-08/ens_ann-sc_43_185-234.pdf)；
 BFK 的 Coleman 乘法公式按 R11 中已核的原文归一化；
 其余使用经典的 Weil 互反、Dirichlet 解析类数公式及 Pell 连分数定理，全部局部因子和本题常数已在上文算出。
+
+## 并行核对与数值类数的既有精确证书
+
+同题 #16 随后发布 [R17](../../Astra-2Sha-a091f83b-20261203/results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)，提交 ceeab22f64d731f11546d9f732c84b9f3a89e42f。根已读其全文：原同一交叉值被独立写成 $\epsilon^{-15360}$；其整数约化二次型计数给 $h(-30003)=40$，完整 Dirichlet 角色周期和严格尾界给 $h(120012)=8$，与本文指数 $-48h_-h_+$ 完全一致。本文直接引用这份已登记证书，不重做类数计算；其同一完整函数的平移恒等式也是后续可用输入。两份结果均未将乘积字符的非零读数冒作原两条单源低阶系数非零。
