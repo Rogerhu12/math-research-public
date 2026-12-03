@@ -5,3 +5,7 @@
 ## R1 — full mixed finite Selmer and the two relaxed Hom lines
 
 [Full proof](results/R1-full-mixed-finite-selmer-and-relaxed-hom.md). For every p not dividing 2·30003, H_f¹(Q,Hom(V₁₃₇,V₂₁₉))=0; the full dual Tate tensor finite Selmer group is precisely the original cross-unit line. The exact finite–singular sequence has dimensions 2→3→1; the two globally realizable relaxed directions are the odd Artin line and the angular CM line. This identifies the permissible mixed extensions and their local obstruction, without an upper bound on either original usual Sha.
+
+## R2 — one fixed weight-three Kato class on the angular Hom line
+
+[Full proof](results/R2-weight-three-kato-class-on-the-angular-line.md). The fixed CM form θ(ψ₁²χ₃₀₀₀₃) supplies a nonzero global angular Hom class at every good p. In a fixed rational marking its dual exponential is c_g(p²−a_p(g)+χ_{−4}(p))/p², with c_g a fixed nonzero rational number; the numerator is a p-unit for every good p≥11. The Kato convention, Tate twist, rationality, CM applicability and finite conditions away from p are checked. This fixes an arithmetic normalization of R1's angular line, not an individual elliptic Sha bound.
