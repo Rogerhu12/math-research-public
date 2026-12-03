@@ -44,6 +44,8 @@ R9：对一组真实原有理点构造属三V4曲线及第三椭圆商C，原cro
 
 新增文献核对：Sgobba 2026-12-01已刊Artin型平均定理的尾条件不能用于本题满tame指标；Hexagon 2611.01069所假定的一般Kummer复合域Dedekind GRH不由指定Lean的Dirichlet主定理给出，未使用该未公认论证。Ellenberg–Logan–Srinivasan 2412.02015的标准shadow函子性已核原文§2；R9直接写明本对应的HS与specialization证明，不套其大单值群假设。
 
+R9续：同一非零AJ在7/11满足四维角向张量的全部Bloch–Kato有限条件，7的乘法约化单独付清N/φ。真正图在q=167/263有负二次角色，其影与指定D给相反Frobenius线的非零Weil配对；完整local finite–singular函子性已证，仍无原两曲线compact的识别。独立JS精确实现复算全部数据。
+
 ## 同步、规则与环境
 
 - 当前工作副本为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`；工作区 public/private 为其链接。两次 /tmp 清除后已恢复实际部分克隆和 pull，已推提交均保留，未删其他会话数据。
@@ -56,5 +58,5 @@ R9：对一组真实原有理点构造属三V4曲线及第三椭圆商C，原cro
 本目录 results.md 定位 R1–R9 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`4ba83d9ea032f9f3ba0de99c5593991736fcff40`；根与本题 README 差异均为空；检查时间 2026-12-04T03:15:18.589380+08:00。
+最近实际公库 pull/rebase：`e1c9821a942250a6c4faffc3a9b89d5dae05fdf2`；根与本题 README 差异均为空；检查时间 2026-12-04T03:29:39.553255+08:00。
 <!-- LIVE_PULL_END -->

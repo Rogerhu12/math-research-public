@@ -27,3 +27,7 @@
 
 - R8已推 `5dc37cdebf90f65cf6101d66cd99894ab4842cfc`，#53/#52已附SHA。本轮完整读#52 R12 `6c7ea6b`，普通桥与本会草稿重合而不另登记；已评论同步统一角盘及余下全素预算。
 - 03:14（Asia/Taipei）R9本地运行 `python3 verify_R9_original_angular_shadow.py` 成功：有理几何/原点改正、C在11/19的群阶8/24及D阶2/12，两个Frobenius影在47/79阶7/11、群阶56/88均精确断言通过。脚本SHA256 `50f5b273bdcf6865a773027d2a41925527be695cf1264e116d8f4658c430f33e`；不是Actions运行。根全文核几何转移、交点横截性、2主轴修正、HS与残余H0消失，并以H0(V/T)=0修正整到有理的注入论证。
+
+- R9已推 `d41bc0e8a4fae06ae38452eb8181ddb642788513` 并通知#53/#55。本次pull到 `4ba83d9ea032f9f3ba0de99c5593991736fcff40`，根/题README差异为空。
+- 03:17附近终端断连；仍通过GitHub读完母题R1091/R1092及#52 R13，以工具内独立JS完成167/263负角色影和Miller计算，未将读取当pull。03:25终端恢复，/tmp旧脚本消失而workspace保留；将独立JS重建为本会验证源并成功执行。`verify_R9_marked_pairings.js` SHA256 `b1000f1f180f61730366ac32ced3b8b28d692a30ae6c4ccfd967dcf31ba3f7b2`，精确输出生成元61+124δ及108+68δ；不是Actions运行。
+- 根核Niziol1997 Th3.2、Nekovar–Niziol ThA(5–7)及§5.2原文图与Remark5.10；7的单值cokernel排除pφ不动后给Hf。核local finite–singular twist下降、Kummer正线值及全局互反补偿，未声称其为原Kato/compact类。

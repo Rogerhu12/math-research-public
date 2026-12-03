@@ -25,3 +25,5 @@
 - [Pineda Montoya, *Residual indices of finitely generated subgroups: power savings and moment obstructions*](https://hexagonmath.org/abs/2611.01069)，原PDF所用一般Kummer复合域的Dedekind GRH不是给定Lean所证明的Dirichlet GRH。该未公认外部论证未用入本会定理。
 - 指定Lean提交a6ac91a412dcbaab31801355ec5707024a71bf65的Main.lean五条主定理由专职全局代理逐项核名与Statements；后三条的对象是DirichletCharacter，不包含任意Artin/Hecke或Dedekind扩张。不能扩用其范围。
 - [Ellenberg–Logan–Srinivasan, *Certifying nontriviality of Ceresa classes of curves*](https://arxiv.org/abs/2412.02015)，根核原PDF§2 Propositions2.10–2.11、Remark7及§3 Proposition3.3。其shadow收缩、Kummer及specialization是标准函子性；R9在自己的三重h1投影上直接解释其实现，不使用§3.2的GSp大单值群非零定理。
+
+R9局部补篇所用标准p-adic regulator结果已由根读取原文：[Nizioł, Invent.Math.127(1997), Theorem3.2, pp.394–395](https://webusers.imj-prg.fr/~wieslawa.niziol/imagereg.pdf)，适用于11处光滑射影整模型；[Nekovář–Nizioł, arXiv:1309.7620v5, TheoremA(5–7), §5.2](https://arxiv.org/pdf/1309.7620)，经三重h1投影给7处几何AJ的potentially semistable实现。5.9题面H^{i+1}与其上定义、证明图、5.10的H^i不一致，补篇通过TheoremA的明确谱序列说明所用H^3，无需采用排印错行。

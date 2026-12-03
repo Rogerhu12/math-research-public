@@ -19,3 +19,5 @@
 - [R8](results/R8-two-variable-inert-divisibility-on-the-unchanged-pivot.md) 及 [二阶预算补篇](results/R8-supplement-the-second-order-budget-after-the-inert-deduction.md)：在原两变量 sigma 核证明同时含两阶乘的惰素估价，同一实际 pivot 的固定惰p斜率至少4/(p²−1)；将这些真实无条件因子扣除后精确计算总二阶常数及清极复上界。未把未扣基线当作坏素额外增益；尚无剩余预算的次二次界。
 
 - [R9](results/R9-a-fixed-pure-angular-genus-three-correspondence.md) 及 [étale 非零补篇](results/R9-supplement-two-nonzero-etale-realizations-of-the-fixed-cross-correspondence.md)：一条固定属三曲线同时经过原P、Q，第三椭圆商的指定有理除子经纯角向对应Γ映到原cross cycle的两倍；q=47/79的真实Frobenius影证明同一Γ在p=7/11的整与有理AJ均非零，故Γ几何非挠。附精确脚本；没有将此混合类非零换作原通常Sha结论。
+
+R9的进一步已证补充：[全部有限局部条件](results/R9-supplement-finite-local-conditions-for-the-angular-class.md)、[指定D与负角色影的精确配对](results/R9-supplement-the-actual-divisor-and-opposite-frobenius-shadow.md)、[同一全局Γ的局部有限–奇异函子性](results/R9-supplement-the-marked-local-finite-singular-comparison.md)。在q=167/263得到μ7/μ11生成元；二次负角色用twist下降，不能作trace。其全局补偿仍须保留，不能冒认为原usual入口。
