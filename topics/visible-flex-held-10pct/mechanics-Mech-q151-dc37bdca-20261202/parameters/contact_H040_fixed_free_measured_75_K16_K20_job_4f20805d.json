@@ -1,0 +1,22 @@
+{
+  "name": "contact-H040-fixed-free-75-K16-to-K20",
+  "script": "contact_thin_fixed_peak_K16_K20_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H040_fixed_free_measured_75_K16_K20_4f20805d.json",
+    "--plan-sha256",
+    "c6922965b88e38bce54a1717c9ba02ff3778a743a67f0b3cac24cedbe0364498",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ]
+}
