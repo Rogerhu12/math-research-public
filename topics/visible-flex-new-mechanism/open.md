@@ -94,3 +94,8 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 
 #14 [真实Green变分](notes/the-first-fixed-metric-Green-shape-step-improves-the-raw-sphere-but-the-two-rim-correction-is-still-large.md)的.4幅fine raw Gram降1.07779，完整修复仍14.25375/κ119.07；48新强迫已存，0重做。下一仅保[四轴幅和整段运输平台片](results/four-axial-witnesses-and-one-transported-waist-patch-suffice-for-the-marked-radius-sphere.md)，先测真实正方向图再选几何。
 #471592 [唯一新旧盘差lift](notes/2026-12-03-47159232099-the-same-accepted-wide-bridge-with-the-refined-polar-trace.md)保原43共同误差，下一按[全圈S,b充要条件](results/R938-the-normal-velocity-and-curvature-of-all-latitudes-determine-a-common-rotational-metric.md)直接改真实X。角钟须同一函数全六导，FFT积分只供初值；空间纬线必要门/全厚度另核。
+
+
+## 2026-12-03：由最小真片和整圈实形继续
+
+已发布第15次单片新实形（47163271624）与新完整S,b空间步（47163542843），均只恢复前档，等待各自官方全场读数；不重旧Green或旧拟合。真柱片的局部q方程已把小片C²修补降为该片q小；需继续付全域q及全管。全reach的两点必要式现在只需真实两jet及同圈常数c，下一可对原/新已存纬圈一次作有正宽误差盒的整数排除。新宽固定帽的三个投影矩已付，但原前脉冲在长平段s<.346强制焦点；真正首求解必须连同前脉冲一起变，并满足T、整末圈三向注册和实际闭图几何。
