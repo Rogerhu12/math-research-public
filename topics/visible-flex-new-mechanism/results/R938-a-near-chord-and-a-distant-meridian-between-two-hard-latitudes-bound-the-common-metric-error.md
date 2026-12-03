@@ -45,4 +45,14 @@ $$
 $$
 Handle both orientation choices if the gluing permits an angular reversal. A position box of Euclidean radius $\delta_i$ contributes at most $\delta_i+\delta_j$ uncertainty to the chord of its two centers. These statements separate a certificate for all admissible registrations from a diagnostic on one finite ray or a selected numerical material clock.
 
+**Several retained latitudes and phases.** Let $C_0,\ldots,C_m$ be ordered reference circles with unknown meridian coordinates $\rho_0<\cdots<\rho_m$, common to the phases tested. Put $q=\sqrt{(1+\epsilon)/(1-\epsilon)}$ and $s_i=\sqrt{1+\epsilon}\,\rho_i$. For $i<j$, every certified matched far chord or registration-independent Hausdorff lower bound yields $s_j-s_i\ge H_{ij}$. Every certified upper bound $d_{ij}<2r$ on one near chord yields $s_i-s_j\ge -qF_r(d_{ij})$. These observations may come from different embeddings of the *same marked reference metric*. Each individual chord is measured within a single spatial embedding. For an unknown gluing shift use a lower bound valid for every admissible registration. The different numerical bridge candidates in this project are distinct objects and may not be combined as phases without a genuine common-metric assertion.
+
+Use the bounds as directed edge weights, an $H$ edge forward and a $-qF$ edge backward. Include the adjacent zero lower bounds if desired. Feasibility of these weak scalar difference constraints is equivalent to every directed cycle having nonpositive total weight: necessity follows by telescoping, and for sufficiency join a super-source to each node by a zero edge and use the maximum path weight as $s_i$. Removing any cycle cannot decrease a path's weight, so it suffices to take simple paths. This relaxation need not produce a strictly increasing coordinate or an embedding. In particular any cycle with $H_*=\sum H>0$ and $F_*=\sum F>0$ gives
+$$
+ q\ge H_*/F_*,\qquad
+ \epsilon\ge\max\left(0,\frac{H_*^2-F_*^2}{H_*^2+F_*^2}\right).
+ \tag{4}
+$$
+A positive cycle with $F_*=0$ is inconsistent for every $q$. The largest cycle ratio is the exact lower bound on $q$ from this finite system, with $q\ge1$. The lower edges $0\to1\to2$ and one near chord from $2$ back to $0$ already test the *sum* of the two separated widths, even if each individual pair leaves its width unbounded above. One can certify a failure simply by listing a single cycle, its position boxes, the outward lower integers for the far edges and upper bounds for the near edges. No claim of optimality of the search is necessary.
+
 The theorem does not assert that previous archived rim arrays enclose the limiting continuous donor. A cross-circle gap of $2r$ or greater gives no upper bound through this test. Its purpose is to decide what two fixed ends permit before building or refining their free bridge. Integral curves within that bridge, cross-piece normal fibers and the full surface requirements must still be checked separately.
