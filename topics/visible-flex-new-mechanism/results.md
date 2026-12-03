@@ -355,3 +355,9 @@
 
 [完整证明](results/a-global-periodic-material-flow-on-the-actual-closed-torus-with-prescribed-ribbon-phase.md)已root、cap、exact三方逐式核。真实宽肩采用全阶flat端点；外域调和无临界叶接真横坐标，全叶归一化角给C²全时闭嵌入流。原保护带完整phase、full O3材料下界>.30007409D与五个互不碰材证的刚运标记给δE>0。任意真实叶点与其phase像的最大绝对log-Gram特征值精确为 |Δlog Q|+2 asinh(A|ΔC|/2)。此式适用于全时；目前没有数值或严格1e−6通过，也没有reach≥.1D。全文明确初始g在每个实际候选冻结后才允许称精化。
 
+
+
+### 真负肩的有限封帽面积增量（2026-12-03）
+
+[全区证明](results/R938-finite-positive-round-disk-area-transport-on-the-actual-negative-shoulder.md)固定p=1+.07t⁴及新κ≥.30腰，root/exact/cap全文核：用各恒态自身传播速度保真高低扇区，合作线性导数系统给正确四象限单调；正卷积双差的全角非负与独立负剪切项上界给 B′>5.05p′ 到.43、后段>3.94p′。故有完整±.28法管的.43端实际B增>.0119，发展至.5增>.0195。原圆盘面积缺额>.80仍待真实mixed桥支付；没有把入口小o外推为有限时间结论。
+
