@@ -1,4 +1,5 @@
 """A positive gnomonic Dirichlet disk with a single regular Cartesian position field."""
+from math import comb
 import numpy as np
 from scipy.interpolate import BPoly
 from scipy.special import roots_legendre
@@ -12,7 +13,7 @@ def dot(a, b):
 def polynomial_columns(degree, boundary_modes):
     columns = []
     for m in boundary_modes:
-        p = {(m-j, j): float(np.real((1j)**j))*__import__('math').comb(m,j) for j in range(0,m+1,2)}
+        p = {(m-j, j): float(np.real((1j)**j))*comb(m,j) for j in range(0,m+1,2)}
         columns.append(p)
     for i in range(0,degree+1,2):
         for j in range(0,degree+1-i,2):
@@ -161,10 +162,6 @@ class PhysicalDisk:
         N=np.cross(Dr,Du);N=N/np.linalg.norm(N,axis=-1)[:,None]
         self.area=float(np.pi*np.mean(X[:,0]*Du[:,1]-X[:,1]*Du[:,0]))
         self.trace=float(2*np.pi*self.P*np.mean(-Dr[:,2]/self.S))
-        self._normal_modes=np.fft.rfft(N,axis=0)/angles
-        cross=np.cross(Drr,Du)+np.cross(Dr,Dru)
-        Nr=(cross-dot(cross,N)[:,None]*N)/np.linalg.norm(np.cross(Dr,Du),axis=-1)[:,None]
-        self._nr_modes=np.fft.rfft(Nr,axis=0)/angles
 
     def six(self,r,u):
         return np.array([angular(self.data(r,nu=i),u,j)
@@ -176,8 +173,14 @@ class PhysicalDisk:
         return Q
 
     def normal_jet(self,u):
-        N=angular(self._normal_modes,u);Nu=angular(self._normal_modes,u,1)
-        Nr=angular(self._nr_modes,u)
+        _,Dr,Du,Drr,Dru,Duu=self.six(np.array([self.r]),u)[:,0]
+        cross0=np.cross(Dr,Du);den=np.linalg.norm(cross0,axis=-1)
+        if np.min(den)<=1e-10:raise ValueError('Free disk rim lost regularity')
+        N=cross0/den[:,None]
+        Cu=np.cross(Dru,Du)+np.cross(Dr,Duu)
+        Cr=np.cross(Drr,Du)+np.cross(Dr,Dru)
+        Nu=(Cu-dot(Cu,N)[:,None]*N)/den[:,None]
+        Nr=(Cr-dot(Cr,N)[:,None]*N)/den[:,None]
         cross=lambda v:(N[:,0]*v[:,1]-N[:,1]*v[:,0])/(N[:,:2]**2).sum(1)
         return np.arctan2(N[:,1],N[:,0]),cross(Nu),cross(Nr),N[:,2]
 
