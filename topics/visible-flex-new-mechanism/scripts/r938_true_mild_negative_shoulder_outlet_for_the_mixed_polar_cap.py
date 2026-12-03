@@ -199,7 +199,7 @@ def develop(nangle, nominal_steps, order, keep_t, checkpoint):
     state = np.column_stack((kappa, np.zeros((nangle, 2)), e, T, N, X))
     times = np.unique(np.r_[0., keep_t])
     rows = [rim_read(0., state, u, kappa)]
-    arrays = {}
+    arrays = {"t000000_state":state.copy(),"t000000_shape":np.column_stack(state_to_fields(0.,state))}
     total = 0
     for lo, hi in zip(times[:-1],times[1:]):
         count = max(8, int(np.ceil(nominal_steps*(hi-lo)/.5)))
