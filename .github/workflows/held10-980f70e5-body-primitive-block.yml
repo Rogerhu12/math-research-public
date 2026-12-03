@@ -1,0 +1,73 @@
+name: Carry a signed primitive across one paid original cell
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-body-primitive-block.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-body-primitive-block-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 83f6bb76ba9e6bd61ff37678eb3e7b7bc0012262
+  RULES_READ: 83f6bb76ba9e6bd61ff37678eb3e7b7bc0012262
+jobs:
+  selected_primitive_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the already published read-only consumers
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-primitive-block"
+        Q="$RUNNER_TEMP/body-primitive-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and check both current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/body-primitive-block/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$RUNNER_TEMP/body-primitive-block/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-r296
+    - name: Pay one continuous primitive on the exact complete original cell
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/body-primitive-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/body-primitive-block"
+        node --max-old-space-size=4096 "$S/inspect_paid_body_block.cjs" "$RUNNER_TEMP/paid-r296" "$P/primitive" 16,17,18,19
+        cp "$S/inspect_paid_body_block.cjs" "$S/body_radial_primitive_budget.cjs" "$S/certify_signed_polynomial_trial.cjs" "$S/certified_signed_polynomial.cjs" "$S/scaled_chart_body_residual.cjs" "$P/"
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-primitive-block-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-primitive-block
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
