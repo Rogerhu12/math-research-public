@@ -73,3 +73,8 @@ R1085 对同一扩张的旧可除 Ш 计算了每个有限层的全部范数像�
 ## 直接从原除点域普通类群读取
 
 [R1095](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md) 在一个固定 K_N 的完整 ψ_N coinvariant C_N 中读所有 j≤N；u_j 加上唯一可能的局部0/1位后，由p-parity精确得到 usual 因子数2⌈u_j/2⌉。原全初级群有限当且仅当某N有u_N≤2；可允许任意有限非零Ш。这将跨素数输入改为原 ordinary class group 的指定wild coinvariant，尚未证明任意界外存在成功的(p,N)。
+
+
+## 原 E389 的全整点格之后
+
+[R1096](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md) 已完成任意 n=p^m 的原反向纯轴、全整点格和每个中间域的实际点范数，指定 z₀ 的 norm-kernel 类为零。该范数只说明相对 norm-zero 点全可提升，原基域点分量仍严格按扩张次数缩放。原 bad usual 假设未被排除；下一来源必须落在原基域可除 Ш 的非零范数或完整实际角和，不得把变维数辅助阿贝尔簇的类代为本题无穷素数结论。

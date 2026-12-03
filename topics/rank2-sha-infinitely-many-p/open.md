@@ -78,9 +78,9 @@ $$
 $$
  \frac1n\frac{N_s-n}{x}N_tz.
 $$
-[原实际 norm 与全部有限测试](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)已把 $z_0=x^{-1}N_tz$ 的首次 $t$ 障碍对所有真正底层检验杀掉，且 $\delta(z_0)$ 是通常 Sha 类；这尚不使它成为全局 norm。原 $D_s$ 的有限 usual 商与全部 $R_0$ cochain 项均已保留。
+[原实际 norm 与全部有限测试](results/R1084-the-original-one-axis-norm-class-and-all-finite-first-tests.md)的指定 $z_0=x^{-1}N_tz$，在 R1096 按预定精度选出的完整域中现已是全局 U/C₀ norm；其原 norm-kernel 通常 Ш 类为零。原 $D_s$ 的有限 usual 商与全部 $R_0$ cochain 项均保留。
 
-**n=p 的原早行已付，当前门移至全通常群。** 对任意预定有限B，[完整整深选择](results/R1084-the-complete-earlier-local-rows-at-every-prescribed-finite-depth.md)在同一新选完整导子中消去原e全部R0行；[整个积分点](results/R1084-the-whole-original-integrated-point-and-exact-mordell-weil-lattice.md)给真实零范数点及M_U=M_K⊕Zp[G]/ZpNG。导子依赖B，不能外推固定导子无限深，n=p^m的一般原向精度仍按旧文保留。
+**任意 n=p^m 的完整旧行和整点格已付。** [R1096](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md) 在同一新选完整导子中校准整切线到 Z/n，再在完整循环群环杀全旧行；得真正零范数 z 与 M_U=M_K⊕Zp[G]/ZpN_G。所有中间域 whole WC 核恰为原 usual 平面相应子群；F⊂F′ 的点范数精确为 [F′:F]M_K⊕V^{Gal(U/F)}。反向 partial chart 由此直接付清。导子依赖预定有限精度，仍不外推固定导子无限深；须继续寻找原 base-divisible Ш 的非零范数源，或与实际消子不相容的新通常类。
 
 [全有限商阶](results/R1084-the-exact-finite-sha-order-on-the-original-two-block-plane.md)已保可除费用d，给|S_U|=|S_K|p^(2pr−2d)、p²S_U=res S_K及I^p Sha(U)=0。[同一基域WC源与完整CT配对](results/R1084-the-common-ramified-base-pairing-and-both-smith-layers.md)将所有混合C识别为同一完美配对L，两pure源交叉秩δ给两层维数d+2g+2δ与2pr−3d−2g−2δ（g=dim S_K[p]）。[原全严格Selmer群](results/R1084-the-full-ordinary-selmer-subgroup-strict-at-every-original-mark-of-the-plane.md)及其[每个预定整深度](results/R1084-strict-selmer-through-each-prescribed-integral-depth-on-the-original-plane.md)已给真实基Q,v0,v1,Z；[原精度混合点与全usual消子](results/R1084-the-mixed-usual-class-is-an-actual-point-and-annihilates-the-whole-usual-sha.md)进一步给xyα usual即真point，双norm仅一位，选择B≥exp_p(S_K)+2后xy消整个Sha(U)[p∞]。这些实结论仍与bad相容；当前门是用具名来源获得与此精确消子不相容的真实usual类，或在新三标签输入付完整整点格和所有地方条件，不把抽象Smith或额外Frobenius自由当来源。
 

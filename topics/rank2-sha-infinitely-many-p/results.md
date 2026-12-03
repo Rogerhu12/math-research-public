@@ -2,6 +2,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1096（已证明）**：[任意原素数幂的完整反向纯轴、全整点格与全部中间范数](results/R1096-the-complete-prime-power-reverse-axis-and-all-intermediate-point-norms.md)。先把真实切线校准到 Z/n，再于完整 Zp[C_n] 的 I² 中以有限群代数权重杀全旧行，保每个低阶 faithful 因子与全部当地条件。真正 norm-zero z 生成 coaugmentation 整格，M_U=M_K⊕V；每个中间域的 whole WC 核恰为原 usual 平面相应子群，任意 F⊂F′ 的真实点范数为 [F′:F]M_K⊕V^{Gal(U/F)}。指定旧 norm-kernel 类实际为零。导子依赖预定精度，未构造 base-divisible 新范数，也未得无穷研究素数。
+
 - **R1095（已证明）**：[一个原除点域的普通类群恢复所有较浅 usual 截断](results/R1095-one-ordinary-division-field-class-group-recovers-every-truncated-usual-primary-group.md)。在 K_N=Q(i)(E[p^N]) 的 ordinary class group 取完整 ψ_N coinvariant C_N，保留 wild 群不除其阶。若 u_j 为其长度≥j 的因子数，则同一精度的原 usual 因子数精确为 2⌈u_j/2⌉；局部像每步只加0或1，parity唯一补足。某N的u_N≤2 ⇔ 原 whole Ш[p∞]有限，成功即恢复全部非零有限因子。无需高权值或辅助导子，跨 p 的成功精度仍欠。
 
 - **R1094（已证明）**：[原椭圆单位首个非零平方自由步数与真实重复矩障碍](results/R1094-the-first-nonzero-degree-of-the-original-elliptic-unit-system-and-a-real-repeated-ray-defect.md)。指定 raw 系统在任意深度允许时的最小辅助素数数恰 usual 余秩−1，残差层恰 strict Sel_p 维数；高权全 Smith 因子逐步互反提供真实非零类，所有辅助可取有理惰素且后者分裂全部前射线。若原 Ш 可除余秩恰2，存在真实非零三素类，恰给 J₂λD_tD_u 的非零下降缺陷。增加矩阶不能免费越过；未给所需跨 p 余秩上界。

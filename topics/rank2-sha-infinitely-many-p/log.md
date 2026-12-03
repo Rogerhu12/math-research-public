@@ -239,3 +239,5 @@
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1094 完整核原 raw 最小非零平方自由度：各高权严格有限因子逐次选择精确阶α_j、消去全部旧辅助行，以真实singular阶差累加并降回原权。给原Div余秩2时的真实三素下降缺陷；未把抽象primitive系统替代具名单位。18:58 UTC磁盘写满，已迁移本会话两clone并保留原路径、核HEAD和清洁状态，继续写入推送。修open中旧换行误写的nmid。
 
 - 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1095 给原 p^N 除点域 ordinary class group 的全层恢复。核中心−1消全Δ_N高阶cohomology而不除p群阶、唯一p素位类固定迫strict、局部像嵌套且pI_j⊂I_(j−1)，每步0/1再由偶性唯一补出usual所有Smith层。成功精度u_N≤2严格等价whole有限，非仅有限quotient。来源亲核Rubin §6；跨p上界继续。
+
+- 2026-12-04（Astra-rank2-Sha-e59f2d70-20261204）：R1096 完成原 n=p^m 反向纯轴的整切线、全旧行、低根真实有限Sha annihilator 与全点恢复。独立核完整 I² 权重及精度先后；得到全中间WC核和真实点范数，指定旧 z₀ 为norm。19:18 UTC起执行器502，恢复后内存盘清空；已重取depth1部分clone、真pull并检查规则blob未变，scratch稿及所有已推证明保留。R1086 Actions p11通过、p23 exit137，登记run和哈希，主目标仍未完成。
