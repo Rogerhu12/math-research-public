@@ -69,8 +69,13 @@ def packed(o, cfg):
         if not np.array_equal(f['control'],st['control']):
             raise ValueError('different selected cap controls')
     bank = prior.Bank(o,pc,{})
-    if end != st['t'][-1] or st['t'][0] != bank.cut or st['l'].shape != (len(st['t']),1025):
+    if st['t'][0] != bank.cut or st['l'].shape != (len(st['t']),1025):
         raise ValueError('wrong fixed bridge or angular band')
+    hit=np.flatnonzero(st['t']==end)
+    if len(hit)!=1:
+        raise ValueError('selected cap is absent from the full returned meridian')
+    for key in ('t','p','v','acc','l','m','n'):
+        st[key]=st[key][:int(hit[0])+1]
     cap = prior.Positive(capR,alpha,shear/capR,pc)
     if not np.array_equal(cap.modes,modes):
         raise ValueError('different cap basis')
@@ -102,7 +107,9 @@ class Bridge:
             if source[i]-source[fix[-1]] >= cfg['meridian_knot_spacing'] and end-source[i]>=cfg['meridian_knot_spacing']*.55:
                 fix.append(i)
         fix.append(len(source)-1)
-        self.ps = BPoly.from_derivatives(source[fix],np.array([st[k][fix] for k in ('p','v','acc')]).T)
+        knots=np.array([st[k][fix] for k in ('p','v','acc')]).T.copy()
+        knots[0]=[bank.p0,bank.v0,3*bank.tstar**2/16]
+        self.ps = BPoly.from_derivatives(source[fix],knots)
         self.profile_restore = [float(abs(self.ps(source,j)-st[key]).max()) for j,key in enumerate(('p','v','acc'))]
         origin = np.unique(np.r_[bank.old_grid,bank.Bfix,source[fix],source,
                   left+length*np.array([0,.05,.13,.18,.22,.25,.28,.36,.38,.4,.49,.5,.55,.58,.62,.7,.72,.76,.84,.87,.92,1]),
