@@ -71,3 +71,5 @@
 - **R26（已证明，中间结果）**：[两原kernel对参考的所有深度秩传递](results/R26-two-original-kernels-and-all-depth-truncated-rank-transfer.md)。在同一有限椭圆cover上，原两kernel无共同divisorial零；有限张量恒等式D(u)H_ref=Σa(u)b(z)H_d给所有T（含T≈N/p）的真实truncated Smith秩不等式。实际R4选列只损O(√N)。方向和固定张量数均保留，尚无bad强迫的整块rank collapse。
 
 - **R27（已证明，中间结果）**：[原两变量矩阵的每个偶位p进方块](results/R27-all-even-digit-boxes-of-the-original-kronecker-kernels.md)，含[临界指数完整引理](results/R27-lemma-critical-frobenius-exponential.md)。真正ξH=B exp(π(u^p z+u z^p))，原标记B有严格weighted界。每个N=p^h、偶h，no-carry path代换给原reference完整Smith及exact determinant；两原rank2的余维分别(2p−1)N/p²、联合4N/p²，只有这些方向可能超过O(h)深度，原R4转换仅损O(√N)。未估这些深方向的总长度。
+
+- **R28（已证明，中间结果）**：[两条原中央行的全部两列外积及消去上界](results/R28-all-true-central-two-column-minors-and-bounded-cancellation.md)。全部充分大的不同四倍数权之外积非零；在原惰素中央权 j(p+1),k(p+1) 额外消去至多 v_p(h^(p+1)−1)+v_p(j−k)，h为固定非挠Gaussian相位。R24同一双权外积的无条件p²与同时usual无限的p⁴下界均保留，未推出横向矛盾。

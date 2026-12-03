@@ -71,3 +71,5 @@
 - 2026-12-04（台北）：R25 Hankel补推156c5bfbbbcba895a62599bcf11e8775a4619096，已在#52登记。R26根审完整紧fiber u=β的原Gaussian残数与两个不交support、边界极点清除、fractional ideal有限支撑、固定分离张量及每一截断DVR深度的因子秩方向。实际R4转换用同一已缩放无限数组的删除/添列，O(√N)无p/T损失。
 
 - 2026-12-04（台北）：R27根完整核唯一σ临界项、严格反参数与实际torsion的ρ_T分解，后者保S临界因子而非错当overconvergent。digit加权Banach界逐case支付，no-carry原系数矩阵等于偶长path的真实代换；两端digit不折回。真Q_d余核及reference全Smith用同一归一格给出，R4只添删原行列，未称deep总长度已受控。
+
+- 2026-12-04（台北）：远端核R27为2e68c6d596fba483a0a473a071cae0542637e935；R26/R27在#52 comment7392854146登记。R28根复核R6补的真实Q(i)相位、在137处非挠性、惰素共轭等距及LTE；仅注册新的所有大两列非零/消去界，R24的原两深度明确归引。
