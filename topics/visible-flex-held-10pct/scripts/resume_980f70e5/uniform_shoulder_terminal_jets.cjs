@@ -115,7 +115,8 @@ function projectDifferenceBundles(shoulder,target,translation=q(0)){
   const differences=shoulder.bundles[j].map((row,d)=>vectorSub(row,targetBundles[j][d]));
   // Enclose each complete vector error once, then use the operator norm 1 of
   // both orthogonal projections. This avoids counting the same C0 error twice.
-  const rho=differences.map(vectorError),center=differences.map(v=>v.map(x=>x.center()));
+  if(shoulder.posterior_vectors&&(!Array.isArray(shoulder.posterior_vectors[j])||shoulder.posterior_vectors[j].length!==3))throw Error("Incomplete vector posterior bundle");
+  const rho=differences.map((v,d)=>{const extra=shoulder.posterior_vectors?parse(shoulder.posterior_vectors[j][d]):q(0);if(extra.n<0n)throw Error("Negative vector posterior");return vectorError(v).add(extra);}),center=differences.map(v=>v.map(x=>x.center()));
   const scalar=[
    dot(center[0],normal[0]),
    dot(center[1],normal[0]).add(dot(center[0],normal[1])),
