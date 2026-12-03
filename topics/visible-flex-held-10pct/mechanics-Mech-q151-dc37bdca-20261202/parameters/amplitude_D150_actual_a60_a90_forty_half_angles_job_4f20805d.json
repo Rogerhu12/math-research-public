@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "D150-forty-actual-a60-a90-i4-to23-odd-source-orbits",
+      "script": "amplitude_fixed_path_angular_source_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--plan",
+        "parameters/amplitude_D150_actual_a60_a90_forty_half_angles_4f20805d.json",
+        "--plan-sha",
+        "00d7f8b38dda9ec0152ca77e18e0de8732f851f7b139ea2182a46d78d09bab05",
+        "--minutes",
+        "263"
+      ]
+    }
+  ]
+}
