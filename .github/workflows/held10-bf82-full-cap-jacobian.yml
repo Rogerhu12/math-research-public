@@ -1,15 +1,14 @@
 name: Restore bf82 and solve its full continuous cap Jacobian
 on:
-  workflow_run:
-    workflows:
-      - Restore the exact 5d3a field and certify signed Cartan transport
-    types: [completed]
+  push:
+    paths:
+      - .github/workflows/held10-bf82-full-cap-jacobian.yml
   workflow_dispatch:
     inputs:
       restore_run:
         description: Run containing the exact restored 5d3a annulus artifact
         type: string
-        default: "47029259050"
+        default: "47029117340"
         required: true
 permissions:
   contents: read
@@ -19,12 +18,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   actual-bf82-jacobian:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.id == 47029259050
     runs-on: ubuntu-latest
     timeout-minutes: 350
     env:
       SRC: topics/visible-flex-held-10pct/scripts/resume_980f70e5
-      RESTORE_RUN: ${{ github.event.workflow_run.id || inputs.restore_run }}
+      RESTORE_RUN: ${{ inputs.restore_run || '47029117340' }}
     steps:
       - uses: actions/checkout@v4
         with:
