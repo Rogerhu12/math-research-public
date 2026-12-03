@@ -61,7 +61,7 @@ jobs:
       - name: Recover the actual complete angular spin packet
         shell: bash
         run: |
-          "$HELD10_DENO" eval --allow-all --v8-flags=--max-old-space-size=256 '
+          "$HELD10_DENO" eval --v8-flags=--max-old-space-size=256 '
           import {createRequire} from "node:module";const require=createRequire(import.meta.url);
           const fs=require("node:fs"),path=require("node:path"),src=path.resolve(Deno.env.get("SRC"));
           const read=p=>JSON.parse(fs.readFileSync(p)),out=path.join(Deno.env.get("RUNNER_TEMP"),"held10-5d3a/annulus");
