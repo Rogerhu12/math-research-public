@@ -96,6 +96,20 @@ def projected_station(wa,clock,s,angle,cf,origin):
     return vals+product(both,circle-vals)
 
 
+def inside_shoulder(wa,clock,angle,s,knots,coeffs):
+    """First interpolate the uncorrected three radial traces, then impose the analytic waist and hard disk."""
+    j=int(np.clip(np.searchsorted(knots,s,side='right')-1,0,len(knots)-2))
+    length=knots[j+1]-knots[j];x=(s-knots[j])/length
+    vals=[]
+    for i in range(3):
+        raw=np.zeros_like(coeffs[j][0])
+        for side,cf in (('left',coeffs[j]),('right',coeffs[j+1])):
+            for r in range(3):
+                raw+=polar.hermite_weight(x,side,r,i,length,1.)*cf[r]
+        vals.append(raw)
+    return projected_station(wa,clock,s,angle,np.array(vals),coeffs[0])
+
+
 class CompleteTrial:
     def __init__(self,wa,clock,cf,cap,H,L):
         self.wa,self.clock,self.cf,self.cap,self.H,self.L=wa,clock,cf,cap,H,L
