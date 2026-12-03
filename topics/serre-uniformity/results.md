@@ -1,5 +1,7 @@
 # 结论索引
 
+- **R1836：全部原平方 Frobenius 化为两个线性次数多项式**：[R1836](results/R1836-original-global-square-Frobenius-and-common-CM-primitive.md) 在原 $E_0:y^2=x^3+1$ 取 $W=D^{p-2}x$，证明真实 $P=(\beta/3)(W-Z^p)$、$Z=-H^p(I(Y)-I(1)Y^p)$，从而 $S=-B^{-1}\{H^{-q}W+I(Y)^p-I(1)Y^q\}$。$I$ 是明确有限积分，$W=-(B/2)xyP_p(x^3)$ 的次数 $(p-5)/6$ 多项式由一阶递推唯一给出；四原点的 $S(1/b)$ 及 $H_*=t_b-b^2S(1/b)$ 全显式。所有标定在原四挠/六挠点支付，未自由选择准周期或算术位；尚未判四点全部完整深行不相容。
+
 - **R1835：不同度真同源的首 p 位相消及指定水平差**：[R1835](results/R1835-original-two-isogeny-degrees-and-integral-horizontal-difference.md) 取 $a=2+\sqrt{-3}$、$a'=a+6p$ 的真实循环核，第二度 $N'=36p^2+24p+7$ 的全部其它水平、下降与非循环项保留。原权 $2p+2$ 的两水平对相减除 $p$，精确得到 $r\{\nu(3/2-3\theta)A_{y/d}-\nu^{-1}(3/2-3\theta)A_{yd}\}$，其中 $r=6(a^{-1}-\bar a^{-1})\ne0$；未知整周期首位及 Hasse 比的首位消去。固定窗真 whole 可令该差为一；原 Hensel 门遂要求全部余迹/GH/共同 $\delta D$ 的指定总值为负一，尚未证明其不可能。
 
 - **一次新计算（p=983；DONE）**：[四原标记收据](notes/2026-12-04-original-Jp-983-probe.md)。两套原式的三行消元一致，四个实际J值均非零；否定实际平方支自动恒等，仅排本素数四列，不作全素数外推。
