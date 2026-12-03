@@ -48,3 +48,8 @@ $$
 - Boyang Hu，*Smooth isometric bending of a closed sphere*（2026），定理 A、B 及第 2 节。原预印本的非轴对称静态圆盘确有转动对称度量，且有平坦开领，从而能形成周期的真实等距闭族。其定理未给本题两个直径归一化门槛。该方法支持改求一张静态非轴对称曲面；单纯放大整张曲面不会改变三个无量纲比例。[原文](https://hexagonmath.org/2611.00534v1)
 - M. Ghomi、H. Qiu、M. Raffaelli、Y. Zhang，*Nonrigidity of smooth tight surfaces*（2026），定理 1.1 及其后说明。其紧嵌入由支集分离的无穷小弯曲场取正负号得到不可数多个同度量实现。作者明确保留连续一参数族的问题，不能直接把其两个构形作为本题的一段运动。[原文](https://arxiv.org/abs/2611.17269)
 - A. I. Bobenko、T. Hoffmann、A. O. Sageman-Furnas，*Compact Bonnet pairs: isometric tori with the same curvatures*（2025）。所构造的是两张闭浸入，文末仍列出双方均嵌入的问题。该结果不提供嵌入路径或全时法管。[原文](https://doi.org/10.1007/s10240-025-00159-z)
+
+
+## 本轮改变输入的已登记事实
+
+R343已严格证原bf5e固定对数极段的G有第四谐波；约6e−12上界仍真，该固定表达式不会仅靠求值精化趋零。R351给另一小q真闭球和精确相位族，但可用q半径及qU_E/D无数值下界，reach仅证明.143且D<4.7，不能支付本题.1D/20%。R731限制真平整圆端的有限分段解析类，因此当前两条完整求解都改为真实非圆可展极盘。两条源和运行参数见[整面求解笔记](notes/2026-12-04-bbc97128-two-developable-whole-solvers.md)。几何输入余量增加，固定g的整闭解、有效精化与全时厚度命题仍未解决。新负帽/P、Enneper五标只作待实现的全图约束，不冒充已存在闭面。

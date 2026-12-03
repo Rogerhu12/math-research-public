@@ -1,0 +1,62 @@
+name: Visible larger bbc97128 free five-label sphere
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-free-five.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_free_five_sphere.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_weak_cylindrical.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_sparse_free.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_world_metric.py'
+permissions:
+  contents: read
+jobs:
+  free-five-sphere:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Solve one free sphere with five actual material labels
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          script=topics/visible-flex-larger-amplitude/computations/bbc97128_free_five_sphere.py
+          python "$script" seed output/five00.json --k 14 --j 23 | tee output/seed-audit.json
+          python "$script" solve output/five00.json output/five01.json --k 14 --j 23 --amp .55 --steps 60 | tee output/first-solve.jsonl
+          python "$script" audit output/five01.json --per 8 --nu 160 --pairs | tee output/first-audit.json
+          python "$script" solve output/five01.json output/five02.json --k 18 --j 29 --amp .55 --steps 80 | tee output/second-solve.jsonl
+          python "$script" audit output/five02.json --per 8 --nu 192 --pairs | tee output/second-audit.json
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Design calculations. A completed job is not a common-metric or reach certificate.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-free-five-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

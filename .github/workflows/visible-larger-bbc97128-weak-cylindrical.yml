@@ -1,0 +1,97 @@
+name: Visible larger bbc97128 weak body with true cylindrical cap
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-weak-cylindrical.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_weak_cylindrical.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_sparse_free.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_world_metric.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  free-whole-body:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Retrieve exact whole-body inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          items=[(15697753376,'eb339de011025e2a7b3f3f53a62d60b33ec8f3b49c915cfe5e0dfd14cb0954ef','trial'),(15712980003,'24c4611515715582cc79535423abffc743d64ad3d6f12d4c8b9d349bf9103abf','mesh')]
+          for ident,sha,name in items:
+              file=Path('input')/(name+'.zip')
+              for attempt in range(6):
+                  with file.open('wb') as stream:
+                      q=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{ident}/zip'],stdout=stream)
+                  if q.returncode==0 and hashlib.file_digest(file.open('rb'),'sha256').hexdigest()==sha:break
+                  time.sleep(min(5*2**attempt,45))
+              else:raise RuntimeError(f'exact original artifact {ident} unavailable')
+              zipfile.ZipFile(file).extractall(Path('input')/name)
+              print(json.dumps(dict(original_artifact=ident,zip_sha256=sha,bytes=file.stat().st_size)))
+          # Read the already-completed cap calculation through the available cloud runner.
+          file=Path('input/cap-receipt.zip')
+          with file.open('wb') as stream:
+              q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15766285222/zip'],stdout=stream)
+          if q.returncode==0 and hashlib.file_digest(file.open('rb'),'sha256').hexdigest()=='9cee927d5353620a787fd727a55e7878d803dad6497fe742c209abe114d36c7a':
+              z=zipfile.ZipFile(file)
+              for name in sorted(z.namelist()):
+                  if not name.endswith('.json') or name.endswith('manifest.json'):continue
+                  data=json.loads(z.read(name))
+                  if 'material' in data:data['material'].pop('weights',None)
+                  print(json.dumps(dict(actual_cap_artifact=15766285222,file=name,data=data)))
+          PY
+      - name: Fit and continue the actual free closed body
+        shell: bash
+        run: |
+          set -euo pipefail
+          script=topics/visible-flex-larger-amplitude/computations/bbc97128_weak_cylindrical.py
+          python "$script" fit input/trial input/mesh output/00-baseline.json --k 18 --j 24 --cut .10 --scale .85 --curvature .58 --tstar 0 | tee output/00-fit.jsonl
+          source=output/00-baseline.json
+          for amp in .27 .32 .37 .42 .47 .512; do
+            output="output/amplitude${amp}.json"
+            python "$script" solve "$source" "$output" --amp "$amp" --k 18 --j 24 --steps 55 | tee "output/amplitude${amp}-solve.jsonl"
+            source="$output"
+          done
+          python "$script" audit "$source" --per 9 --nu 192 --pairs | tee output/final-audit.json
+
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Design calculations. A completed job is not a common-metric or reach certificate.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-weak-cylindrical-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

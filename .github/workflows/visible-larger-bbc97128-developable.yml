@@ -1,0 +1,66 @@
+name: Visible larger bbc97128 developable whole bridge
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-developable.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_negative_developable_bridge.py'
+permissions:
+  contents: read
+jobs:
+  whole-bridge:
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [free, bent, matched]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Solve the actual whole surface
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          script=topics/visible-flex-larger-amplitude/computations/bbc97128_negative_developable_bridge.py
+          if [ "${{ matrix.arm }}" = free ]; then
+            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --sigmas 0,.04,.1,.22,.4,.65,1 | tee output/solve.jsonl
+          elif [ "${{ matrix.arm }}" = bent ]; then
+            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --bend 2.05 --ramp-bend --rf .86 --chord .38 --cw 3 --sigmas 0,.15,.4,.7,1 --pole-weight .1 | tee output/solve.jsonl
+          else
+            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --matched-lines --source-fans --rf .78 --end-phase 1.5707963267948966 --sigmas 0,.04,.1,.22,.4,.65,1 | tee output/solve.jsonl
+          fi
+
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Design calculations. A completed job is not a common-metric or reach certificate.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-developable-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
