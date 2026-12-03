@@ -224,6 +224,7 @@ def run(a):
                       'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
                       'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py',
                       'contact_released_pose_tangent_4f20805d.py')},
+                    previous_equilibrium_direction_sha256=plan.get('previous_equilibrium_direction_sha256') if plan.get('use_previous_equilibrium_direction',False) else None,
                     measured_shoulder_moment_sha256=(v['shoulder_moment_sha256'] if registered and plan.get('use_registered_shoulder_moments',False) else None),
                     signed_grouped_material_sha256=(v['grouped_code_sha256'] if registered and plan.get('use_registered_grouped_tangent',False) else None),
                     source_assembly_blobs={k:vv['current'] for k,vv in helper_audit.items()},material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
@@ -236,8 +237,14 @@ def run(a):
             hs=MaterialHistory(a.out,physical,a.path_plan_sha256);hs.attach((low,high))
             receipt.update(stage='registered-target',physical_model_sha256=physical,operator=identity,
                            imported_modules=modules,initial_pose_sha_matches=raw(A)==target['A_sha256']);flush()
+            control_class=PathControl
+            if plan.get('use_previous_equilibrium_direction',False):
+                from contact_source_previous_equilibrium_direction_4f20805d import PreviousEquilibriumDirection
+                check(digest(PreviousEquilibriumDirection.solve_candidate.__code__.co_filename)==plan['previous_equilibrium_direction_sha256'],
+                      'Different previous-field direction implementation')
+                control_class=PreviousEquilibriumDirection
             def ctrl(deg):
-                q=PathControl(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
+                q=control_class(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
                 q.fine_material_rule=high
                 q.refine_contact_switch=(p.gap=='fixed')
                 return q
@@ -329,7 +336,9 @@ def run(a):
                     if not row['stability_check'].get('converged',False):flags.append('original unresolved spectrum')
                     origin=dict(index=i,theta_deg=ang,direction=row['direction'],raw_x_sha256=raw(nx[i]),
                                 raw_d_sha256=raw(nd[i]),archive=native_id['zip'])
-                    x,d,record=advance(ctrl(ang),low,high,(x,d,actual),(native_embedded(nx[i]),nd[i],origin),
+                    new_control=ctrl(ang)
+                    if plan.get('use_previous_equilibrium_direction',False):new_control.offer_previous(x,actual)
+                    x,d,record=advance(new_control,low,high,(x,d,actual),(native_embedded(nx[i]),nd[i],origin),
                                      ang,i,flags,known,hs.record,guard,hs.candidates(i),hs.finish)
                     if not record['stationary_on_fine_rule']:
                         put(a.out/('source_unresolved_'+str(i).zfill(3)+'.json'),encoded(record))

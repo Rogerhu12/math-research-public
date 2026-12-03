@@ -65,7 +65,10 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
             entry['mixed_rule_at_seed']=control.read(predictor,seed_x,seed_d)[2]
         def record(tx,td,ob):
             save(index,name,entry['seed_x'],entry['seed_d'],tx,td,ob)
-        fx,fd,tr=candidate(control,predictor,fine,x,d,record,guard)
+        if hasattr(control,'solve_candidate'):
+            fx,fd,tr=control.solve_candidate(predictor,fine,x,d,record,guard)
+        else:
+            fx,fd,tr=candidate(control,predictor,fine,x,d,record,guard)
         actual=tr['final_fine'];entry.update(trace=tr,actual=actual)
         if control.allowed(actual):
             # These shell gradients are still cached at the current candidate. Re-evaluate only
