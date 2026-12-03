@@ -1,19 +1,17 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue the actual h0.2 compliant/free L2 prefix without repeating its 94 stored states; correct the 23 uncompleted source-integrated H150 h0.6 K17/M5 alpha90 amplitude sections while reusing both accepted radial endpoints; read the existing F90 feasible path on G3/G5 and generate only the new h0.8 energy and five-thickness phase figures.",
+  "purpose": "Continue only the actual 85-state h0.2 fixed/sync L2 prefix, preserving all original coefficients and controls. Independently receive the completed D150 K17 artifact and the h0.8 archive, producing only the new D150 energy and six-case phase figures. Existing equilibrium and source-integral jobs retain their own run identities.",
   "source_parameters": [
     "parameters/contact_resume_h020_parent_4f20805d.json",
-    "parameters/amplitude_radial_profile_4f20805d.json",
-    "parameters/F90_source_span_path_4f20805d.json",
-    "parameters/free_paths_small_plot_sources_4f20805d.json"
+    "parameters/free_shell_D150_h060_K17_reception_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "resume-contact-h020-compliant-free-L2",
+      "name": "resume-contact-h020-fixed-sync-L2",
       "script": "contact_resume_h020_4f20805d.py",
       "args": [
         "--case",
-        "contact-h020-compliant-free-L2",
+        "contact-h020-fixed-sync-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
@@ -23,29 +21,12 @@
       ]
     },
     {
-      "name": "source-K17-H060-a90-23-interior",
-      "script": "amplitude_radial_profile_4f20805d.py",
+      "name": "D150-K17-first-reception-H080-archive-audit",
+      "script": "free_paths_D150_first_reception_4f20805d.py",
       "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
         "--out",
         "{out}",
-        "--minutes",
-        "250"
-      ]
-    },
-    {
-      "name": "F90-source-span-g3g5-H150-five-figures",
-      "script": "free_paths_F90_source_span_figures_4f20805d.py",
-      "args": [
-        "--cache",
-        "{cache}",
-        "--grid-dir",
-        "{grid}",
-        "--out",
-        "{out}"
+        "--also-audit-h080"
       ]
     }
   ]

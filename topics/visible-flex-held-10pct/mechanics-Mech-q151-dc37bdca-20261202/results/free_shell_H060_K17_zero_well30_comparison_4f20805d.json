@@ -1,0 +1,121 @@
+{
+  "schema": "q151-h060-zero-to-free-amplitude-30-source-radial-comparison-v1",
+  "run_id": 47016983500,
+  "H_mm": 150,
+  "h_mm": 0.6,
+  "original_material_ring_q": [
+    0.0027717919587358225,
+    0.0027717919587358225
+  ],
+  "original_C0_mm": 8.977422205948898,
+  "original_grid": [
+    48,
+    128,
+    17,
+    5
+  ],
+  "source_rule_orders": [
+    3,
+    5
+  ],
+  "source_shoulder_spans": 855,
+  "angular_points": 128,
+  "cap_panels": [
+    16,
+    32
+  ],
+  "states": [
+    {
+      "case": "zero90",
+      "original_source_ordinal": 224,
+      "original_parent_x_sha256": "8f706d84bafc02694f222b264a0c79c9fdae97519cc586468b1ecff359a0a1cf",
+      "corrected_x_sha256": "1a290928d6451331132c3121158081f59a9df527784c87361b38f31baa9fa62f",
+      "corrected_npz_sha256": "785ab93f07d304272248baa1738e62370af9d7db1917265cff2c48529d8f7f75",
+      "producer_result_sha256": "5897f2714106025ea6de82ad641eca4da4d2c7146c4434e85df497be239dedd6",
+      "producer_run_receipt_sha256": "6d6d0b21fb53a7cbf04dfcdfe0727716e848ef25250a970401619a717fe65ce1",
+      "projected_inf_G3_G5": [
+        1.374724292457774e-7,
+        1.3535878687354064e-7
+      ],
+      "projected_l2_G3_G5": [
+        2.3757585097940288e-7,
+        2.3711697308105004e-7
+      ],
+      "original_native_residual_at_new_field": 0.0034912849052399914,
+      "C_mm": 3.552713678800501e-15,
+      "C_over_C0": 3.9573873182062123e-16,
+      "S_mm": 2.3924734001262294e-17,
+      "torque_Nm": -4.386729489992135e-19,
+      "fixed_C_reaction_N": 9.167770663115231,
+      "G5_total_membrane_bending_J": [
+        0.04669640969926378,
+        0.0004565917871919291,
+        0.04623981791207185
+      ],
+      "G5_mid_outer_inner_node_peak_strain": [
+        0.0003560182179287578,
+        0.005068485345287597,
+        0.005439267357175865
+      ],
+      "largest_six_metric_relative_to_fine": 0.00010025212981954379
+    },
+    {
+      "case": "well30",
+      "original_source_ordinal": 6,
+      "original_parent_x_sha256": "ef701c1f5a5648ce74c660afa4d5a875518341cd24029dd44514567c4bb71012",
+      "corrected_x_sha256": "b9c74745aa040145057986c9d8623e6b77e3c225383881e40061b6ca2616bb8b",
+      "corrected_npz_sha256": "f3d381080ba9f94502c523974756bfe5462deed58ecf14b59c36810eb6439fe8",
+      "producer_result_sha256": "6f0dbb825daea0e1e91bab25eff8365d11087aad5a083269831248e499df28ea",
+      "producer_run_receipt_sha256": "8b61f8cc99fdcda60d36917ef05fcb5e37a7db0ef301aaa49a4e1073ca393a78",
+      "projected_inf_G3_G5": [
+        2.251401266875619e-7,
+        2.2518155349312424e-7
+      ],
+      "projected_l2_G3_G5": [
+        6.123802892590871e-7,
+        6.1224428564617e-7
+      ],
+      "original_native_residual_at_new_field": 0.0028225503009800257,
+      "C_mm": 4.379516289586563,
+      "C_over_C0": 0.4878367296443374,
+      "S_mm": 8.881784197001252e-16,
+      "torque_Nm": 0.07378601282312469,
+      "fixed_C_reaction_N": null,
+      "G5_total_membrane_bending_J": [
+        0.03637813244238127,
+        0.00043105644115096854,
+        0.0359470760012303
+      ],
+      "G5_mid_outer_inner_node_peak_strain": [
+        0.0003815471218471113,
+        0.004377450802282352,
+        0.004768209073230148
+      ],
+      "largest_six_metric_relative_to_fine": 0.00009268393034492532
+    }
+  ],
+  "zero_minus_30_at_actual_fields_J": {
+    "total_J": {
+      "G3": 0.010318277244192979,
+      "G5": 0.010318277256882509,
+      "absolute_difference_J": 1.268952998234596e-11,
+      "relative_to_abs_G5": 1.2298109138210815e-9
+    },
+    "membrane_J": {
+      "G3": 0.000025535346051305916,
+      "G5": 0.000025535346040960567,
+      "absolute_difference_J": 1.0345348709639435e-14,
+      "relative_to_abs_G5": 4.05138379289818e-10
+    },
+    "bending_J": {
+      "G3": 0.010292741898141666,
+      "G5": 0.010292741910841549,
+      "absolute_difference_J": 1.2699882812050589e-11,
+      "relative_to_abs_G5": 1.233867799470766e-9
+    }
+  },
+  "free30_full_projected_dimension": 569,
+  "old_to_new_free30_C_shift_mm": 0.0006095126797820427,
+  "physical_scope": "Independent radial first-variation and six observable checks for two K17/M5 states. The 30-degree amplitude is free. At zero both harmonics are constrained and the geometric orientation is undefined. The energy difference does not locate a saddle or an activation barrier. The true corrected Hessians and trial-space convergence remain open.",
+  "independently_opened_new_npz": false
+}

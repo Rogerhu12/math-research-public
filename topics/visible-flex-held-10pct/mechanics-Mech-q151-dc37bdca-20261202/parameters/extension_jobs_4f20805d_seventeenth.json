@@ -1,0 +1,33 @@
+{
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Continue only the actual 85-state h0.2 fixed/sync L2 prefix, preserving all original coefficients and controls. Independently receive the completed D150 K17 artifact and the h0.8 archive, producing only the new D150 energy and six-case phase figures. Existing equilibrium and source-integral jobs retain their own run identities.",
+  "source_parameters": [
+    "parameters/contact_resume_h020_parent_4f20805d.json",
+    "parameters/free_shell_D150_h060_K17_reception_4f20805d.json"
+  ],
+  "jobs": [
+    {
+      "name": "resume-contact-h020-fixed-sync-L2",
+      "script": "contact_resume_h020_4f20805d.py",
+      "args": [
+        "--case",
+        "contact-h020-fixed-sync-L2",
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}"
+      ]
+    },
+    {
+      "name": "D150-K17-first-reception-H080-archive-audit",
+      "script": "free_paths_D150_first_reception_4f20805d.py",
+      "args": [
+        "--out",
+        "{out}",
+        "--also-audit-h080"
+      ]
+    }
+  ]
+}

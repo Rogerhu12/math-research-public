@@ -1,0 +1,160 @@
+{
+  "schema": "q151-accepted-software-receipts-v1",
+  "run_id": "47036070638",
+  "source_commit": "7603c3045290eab3aa7480c736c01d0dd2ed25ba",
+  "run_receipt_sha256": "f72394b242f06506b9c3963122a4cd7fc726c7f639fcb2e85d9d7cf9694e59f3",
+  "artifact_id": 15689628064,
+  "artifact_advertised_zip_sha256": "30c0c7aa7750da91ec4fb61f9d8784a9972465431204d622cbc21158d2e8a0c6",
+  "compressed_bytes": 9369,
+  "ordered_stages_receipt_sha256": "bf75c52d2dbfd122ec0267165b01e50603f3afa455b6c3ac9a53efbf65edbf36",
+  "all_stages_passed": true,
+  "equilibrium_solves": 0,
+  "stage_results": [
+    {
+      "name": "sync-binary",
+      "source_sha256": {
+        "scripts/contact_fixed_sync_binary_reaudit_4f20805d.py": "7837bd5182972a757383466001f7b327ae259f6087f20687e1c2b9a12f7110d3",
+        "parameters/contact_fixed_free_sync_completed_4f20805d.json": "abb9284bcf3e62a9bc810ba40132c7beab14240b99ddb1ee09acc9ae9ee9fc47"
+      },
+      "result": "sync-binary/contact_fixed_sync_binary_reaudit_4f20805d.json",
+      "sha256": "61e6abdbe5caaaabf01ef8f5515cdf6d4884f88fc75e2d8ed8a4e8dc04b32eee",
+      "passed": true,
+      "child_pass": true,
+      "seconds": 4.016686480000004
+    },
+    {
+      "name": "compact",
+      "source_sha256": {
+        "parameters/contact_compact_backend_check_4f20805d.json": "66184a55b23ddfea1d72c21d112c31c8e199792ac40a68bf882bb34a0f288bf5",
+        "scripts/contact_compact_backend_4f20805d.py": "4403dfbf903ee39d8c834662dc9e526a8b8b498329137be48eadb6f75fa75d46",
+        "scripts/contact_compact_backend_check_4f20805d.py": "9356fb2427da30203cefb8cbffb5bd1b593eed56ec59f09f008c7eff7c052dbc",
+        "scripts/contact_compact_mapped_4f20805d.py": "cb44fb61a3f51279b863a43f0a999b1a83166c5bfdd86d7ea7a2eb6d6c0b6ed8"
+      },
+      "result": "compact/compact-equivalence.json",
+      "sha256": "25f2a7dd01c090a50a54b27a882c603d221c62d6ddf554642803f3c1cdd598c3",
+      "passed": true,
+      "child_pass": true,
+      "seconds": 78.54161699900001
+    }
+  ],
+  "sync_binary": {
+    "independently_read": true,
+    "unchanged_prefix": 87,
+    "continued_links": 58,
+    "release_links": 10,
+    "matched_and_field_gates": {
+      "loaded": {
+        "binary_states": 145,
+        "matched_independent_field_SHA": 145,
+        "passes": 41,
+        "fails": 104,
+        "matched_signed_curve_sha256": "db8bbf285de55e7e40041cd7dde871211a093b63c3cccb7731fb40c134c8d2ea"
+      },
+      "release": {
+        "binary_states": 10,
+        "matched_independent_field_SHA": 10,
+        "passes": 10,
+        "fails": 0,
+        "matched_signed_curve_sha256": "3da24578db3ad5a11466c6b8efdbf644f0abb62f9ae4176e81106239f9168f20"
+      }
+    },
+    "original_unresolved_indices": [
+      15,
+      21,
+      51,
+      57,
+      87,
+      93,
+      123,
+      129
+    ]
+  },
+  "compact": {
+    "result_sha256": "25f2a7dd01c090a50a54b27a882c603d221c62d6ddf554642803f3c1cdd598c3",
+    "passes_equivalence_checks": true,
+    "within_600_MiB": true,
+    "actual_W_ranks": [
+      195,
+      284
+    ],
+    "within_model_solve_count": 0,
+    "all_node_checks": [
+      {
+        "angle_deg": 29.999999999999996,
+        "active_nodes": [
+          47,
+          47
+        ],
+        "full_active_nodes": [
+          47,
+          47
+        ],
+        "projected_gradient_relative": 1.589408421094522e-9,
+        "projected_gradient_abs_inf": 9.199595443374006e-11
+      },
+      {
+        "angle_deg": 35,
+        "active_nodes": [
+          299,
+          326
+        ],
+        "full_active_nodes": [
+          299,
+          326
+        ],
+        "projected_gradient_relative": 2.4760143289859456e-12,
+        "projected_gradient_abs_inf": 3.378295544352405e-10
+      }
+    ],
+    "warm_evaluation_timings": {
+      "201": {
+        "shell_seconds": [
+          0.03244277199999601,
+          0.03174028999998768,
+          0.03222109000000728,
+          0.03214062000000695,
+          0.032141460000019606
+        ],
+        "contact_seconds": [
+          0.022277430000002596,
+          0.022154196000002457,
+          0.02214759500000696,
+          0.022292523000004394,
+          0.02229288300000576
+        ],
+        "total_seconds": [
+          0.05472020199999861,
+          0.05389448599999014,
+          0.05436868500001424,
+          0.05443314300001134,
+          0.054434343000025365
+        ]
+      },
+      "290": {
+        "shell_seconds": [
+          0.04288299499998516,
+          0.04185655700001689,
+          0.042518929999999955,
+          0.04094727500000772,
+          0.040672883999974374
+        ],
+        "contact_seconds": [
+          0.10616741000001184,
+          0.02628503500000079,
+          0.026189271000021108,
+          0.025894299000015053,
+          0.02657842499999674
+        ],
+        "total_seconds": [
+          0.149050404999997,
+          0.06814159200001768,
+          0.06870820100002106,
+          0.06684157400002277,
+          0.06725130899997112
+        ]
+      }
+    },
+    "peak_rss_kib_linux": 323268
+  },
+  "interpretation": "Source and child identities matched their official small receipts. NPZ files were checked by the Actions sync-binary child. Compact equivalence is an operator check and creates no equilibrium."
+}

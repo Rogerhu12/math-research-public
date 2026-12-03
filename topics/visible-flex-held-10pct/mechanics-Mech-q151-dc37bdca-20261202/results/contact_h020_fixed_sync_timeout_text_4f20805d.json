@@ -1,0 +1,81 @@
+{
+  "schema": "q151-original-h020-text-timeout-prefix-v1",
+  "case": "contact-h020-fixed-sync-L2",
+  "source_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "run_id": "46926975423",
+  "run_receipt_sha256": "97059717d3be467d06c14d9c622240f43c1964fae6fa8f92c8393d348f487766",
+  "wrapper_sha256": "3a8b2c517fc4b075fccc4945f443c03b0aa968ca50e16495ef58b24005fa4a5c",
+  "trace_sha256": "e5fac3b733e87a601540428f41f7d6141d68d75ab375258b7d4672c128bbc91c",
+  "artifact_id": 15689905866,
+  "artifact_advertised_zip_sha256": "f59fe03fe5543845ab0eb6cc3a42800d3444cd367ced7d21f76dc8d2e6cfb2c0",
+  "artifact_bytes": 583470,
+  "cycle_sha256": "f58cf465cc7eb0bcfa74323a11c6a82811acb934b6c54dcbf272157032e52bd8",
+  "states_npz_sha256": "b8c9752caf9140484b401415c33c8847cd5d1b77c92d6020f5a02b0bb2aa8f3f",
+  "states_bytes": 495396,
+  "native_raw_x_sha256_from_manifest": "9a4638707b3fc110d419860212e12fcaf463197d4658406a742a13d361b95a95",
+  "native_raw_d_sha256_from_manifest": "e5fa86d863f367b89108b44b23ea6b051f772ee32636442cc4dc9f5de35c44d7",
+  "all_original_trace_rows_examined": 85,
+  "native_stationary_count": 85,
+  "native_nonstationary_indices": [],
+  "native_improper_indices": [],
+  "native_max_grad_inf_scaled": 0.000004966929542127894,
+  "producer_spectral_labels": {
+    "no_resolved_negative": 81,
+    "inconclusive": 4
+  },
+  "other_producer_spectral_rows": [
+    {
+      "index": 13,
+      "theta_deg": 65,
+      "label": "inconclusive"
+    },
+    {
+      "index": 15,
+      "theta_deg": 75,
+      "label": "inconclusive"
+    },
+    {
+      "index": 49,
+      "theta_deg": 245,
+      "label": "inconclusive"
+    },
+    {
+      "index": 51,
+      "theta_deg": 255,
+      "label": "inconclusive"
+    }
+  ],
+  "max_abs_total_energy_decomposition_J": 1.3603349132904063e-18,
+  "max_abs_upper_plus_lower_minus_total_Nm": 8.673617379884035e-19,
+  "max_abs_spring_energy_formula_J": 0,
+  "max_abs_compliant_finger_Euler_N": null,
+  "max_compliant_finger_Euler_excess_over_native_joint_residual": null,
+  "last_state": {
+    "index": 84,
+    "theta_deg": 300,
+    "total_potential_J": 0.005473473964009807,
+    "membrane_J": 0.0022155265119953847,
+    "bending_J": 0.0032396632592716526,
+    "contact_J": 0.000018284192742770095,
+    "finger_J": 0,
+    "drive_torque_Nm": -0.037467475663274095,
+    "upper_drive_torque_Nm": -0.019263757983331662,
+    "lower_drive_torque_Nm": -0.018203717679942433,
+    "grad_inf_scaled": 0.0000033748568754104917,
+    "plus_outward_center_force_N": 1.4291544543787096,
+    "minus_outward_center_force_N": 1.429159152566762,
+    "plus_center_travel_mm": 0,
+    "minus_center_travel_mm": 0,
+    "direction": "decreasing",
+    "producer_stationary": true,
+    "producer_proper": true,
+    "producer_spectral_label": "no_resolved_negative"
+  },
+  "next_index": 85,
+  "next_theta_deg": 295,
+  "remaining_loaded_count": 60,
+  "releases_returned": 0,
+  "independent_readback_returned": false,
+  "original_binary_opened_in_this_check": false,
+  "new_equilibrium_solves": 0
+}
