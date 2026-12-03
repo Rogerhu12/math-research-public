@@ -35,3 +35,5 @@
 - **R12（已证明，中间结论）**：[两次互反与原标记上的有限推前](results/R12-double-reciprocity-on-the-original-fixed-markings.md)。先固定截断再增加层数，完整消去两次原点及移动互素阶群；最终每个原残数乘同一个通用核，保留全部相消问题。
 
 - **R13（已证明，中间结论）**：[原不变微分的整双Frobenius算子](results/R13-integral-double-frobenius-operators-on-the-original-derivation.md)。证明T=D^p/p、S=(T^p−D)/p的整性与确切标量，并对原log微分给完整降阶；没有从导数方程推出原点常数非零。
+
+- [R14：全部固定阶原标记Cartier多项式的特征零提升](results/R14-fixed-characteristic-zero-functions-for-all-marked-cartier-polynomials.md)：构造唯一固定F_a，保留全部标记残数、全纯项及整个原点纤维，并给原归一微分的完整Cartier公式；后续指定算子值仍待无穷非消失。
