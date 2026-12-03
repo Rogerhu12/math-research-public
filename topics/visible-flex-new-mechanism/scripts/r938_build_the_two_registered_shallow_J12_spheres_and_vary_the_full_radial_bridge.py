@@ -155,6 +155,7 @@ class Curvature:
          max_spherical_gradient=np.max(np.hypot(v[...,1],v[...,2])),principal_curvature_peak=k[idx],
          principal_range=[kl.min(),kh.max()],worst_curvature_chart=[self.q[idx],self.phi[idx]],
          worst_support_chart=[self.q[sidx],self.phi[sidx]],height_domain_valid=bool(np.min(v[...,0])>0 and np.max(v[...,0])<np.pi/2),
+         sampled_geometry_used_unclipped_height=bool(np.min(v[...,0])>.05 and np.max(v[...,0])<1.545),
          strict_sampled_shape_gates=bool(np.max(R)<DSTAR and np.min(S)>r and k.max()<1/r and np.max(v[...,0])<1.545 and np.min(v[...,0])>.05))
 
 class Metric:
@@ -199,6 +200,8 @@ class Metric:
             lower=max(lower,float(ep.max()))
         return dict(common_mean_gram_max=rel.max(),common_mean_gram_rms=np.sqrt(np.mean(rel**2)),
                     all_phase_common_necessary_lower=lower,sampled_min_gram_determinant_ratio_to_ring_mean=v.min(),
+                    sampled_min_absolute_gram_determinant=np.min(a*c-b*b),
+                    sampled_metric_used_unclipped_height=bool(np.all((self.BF@np.r_[1,z]>.05)&(self.BF@np.r_[1,z]<1.545))),
                     mean_metric_components=[A[:,0],B[:,0],C[:,0]])
 
 def evaluated(shape,z,clock):
@@ -311,10 +314,16 @@ def run_shape(shape,pre,path,c,checkpoint):
         allz.append((name,candidate.copy()));start=candidate
     def rank(zz):
         tag,z=zz;me=held.summary(z);gm=metric.summary(z)
-        if not me['height_domain_valid']:return 1e9
+        if not (me['sampled_geometry_used_unclipped_height'] and gm['sampled_metric_used_unclipped_height']):return np.inf
         return (max(0,r*me['principal_curvature_peak']-1)+4*max(0,(r-me['minimum_origin_support'])/r)
               +4*max(0,np.max(me['world_radius_range'])-DSTAR)+.25*gm['all_phase_common_necessary_lower'])
-    tag,z=min(allz,key=rank);doc['selected_by_held_geometry']=tag
+    ranked=[(rank(entry),entry) for entry in allz]
+    finite=[row for row in ranked if np.isfinite(row[0])]
+    if not finite:
+        doc.update(selected_by_held_geometry=None,physical_levels=[],status='partial; all stored candidates require clipped heights on held geometry or material nodes')
+        checkpoint('no unclipped physical candidate',doc['status'])
+        return doc
+    _,(tag,z)=min(finite,key=lambda item:item[0]);doc['selected_by_held_geometry']=tag
     doc['physical_levels']=[]
     for label,nt in [('level-one',c['physical_rings']),('level-two',c['physical_fine_rings'])]:
         loc=path/label;loc.mkdir(exist_ok=True)
@@ -347,7 +356,9 @@ def main():
                 desc=dict(branch=i,tag=tag,data=raw);rep['actual_steps'].append(desc);save(tag,desc)
             row=run_shape(shape,pre,out,c,checkpoint);rep['branches'].append(row);save('complete physical branch',
                   dict(branch=i,selected=row['selected_by_held_geometry']))
-        rep['status']='completed both actual shallow-disk placements and independent spatial material checks'
+        rep['status']=('completed both actual shallow-disk placements and independent spatial material checks'
+                       if all(row['physical_levels'] for row in rep['branches']) else
+                       'partial; at least one placement has no unclipped sampled physical candidate')
         save('complete',rep['status'])
         print('TRUE_SHALLOW_RETURN',json.dumps(old.clean(rep),allow_nan=False,separators=(',',':')),flush=True)
     except Exception as exc:
