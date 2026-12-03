@@ -22,46 +22,41 @@
 
 三个前会话 HANDOFF、log 及 #14/#16/#17 全部 issue 评论已分工读取；拟使用结果均读正文。原 #17 R16 的任意非零即通常有限、本题 #14 R67 的同一导子800二次读数、R68–70 的原 Kronecker 数组、#16 R42 的 signed 挠部判据均保留原坐标与角色。全局、文献、固定阵列三子代理按根规则使用 gpt-6.2-astra / ultra；#52 的固定角方程和 #55 的 compact 原严格行直接引用，不重复登记。母题及私库来源只读。
 
-## 新进展与当前缺口
+## 已证中间结果与当前缺口
 
-R4–R8：共同800首壳保χ5，实际点在伴随E_(5d)；Hall首存活usual类与原固定Hankel的惯性整数基线均已证，尚无额外阶的统一预算。R9给固定纯角向属三对应及指定D的有限域影，未把有限p非零换成原Sha结论。
+全部完整证明由 results.md 索引。主目标仍未完成。
 
-R10–R11：同一有限Euler/Gaussian方程可取full-tame标量U；余有限原bad迫全素数tau=0、rho有限，两次log整除无条件证U超越。复统一化半径积仍只趋1，未严格>1；优化U_L逐系数趋零，不能交换极限。真原Π_pJ在各p充分深节点非零，起始深度未对p统一。
+- R1–R3：原固定数组的完整阶乘基线、精确整数范数预算；usual 有限等价于某深度原单项低于4h。尚未证无限素数检测。
+- R4–R6：共同800首层保固定χ5，真实点落E685/E1095；原Hall点共同非挠、偶深度与半深度间隙、研究素数正下密度均证，尚未排两原深度同时≥2。
+- R7–R8：原Hankel惰素精确秩、双阶乘整除和扣除后的二阶预算；剩余复/坏位费用未付清。
+- R9：固定属三cross对应及7/11-adic影非零；全部finite局部条件和指定D影已核，混合非零不等于原usual上界。
+- R10–R11：同一有限Euler方程有full-tame代表；余有限原bad迫真正全素tau=0、rho有限，代表无条件超越。半径积下界仅趋1，优化代表逐系数趋零，未获严格>1。每p充分深原ΠJ非零的起始深度未统一。
+- R12：四真实路径的Γ_AJ/2规范和原strict compact cochain表达；v≠p项皆零。该二步通常Selmer投影覆盖全部阿贝尔usual空间，几何提升本身不约束Sha；尚缺p处差及独立上界。
+- R13：两共轭支完整diagonal norm保原cofactor；第一正ordinary权p−1的m!单位窗已付。#55 R32核单inert Hall中心恒零，相关低阶整除是无条件，paired split主体有效。
+- R14：同一common800真Q邻居给整theta平方、全ordinary权盘及原reference单位。真一阶点通常下降到固定秩一伴随，且每p一个惰r可忠实读取所有Q；原辅助导数非零尚缺。
+- R15：整angular Kato类等于原Robert根式；两原R的真实平移乘积经dyadic 2D标记给同根域。残余双一权卷积的新旧角色不是原cofactor，不能传通常秩。
+- R16：两原Hilbert类域分裂的强Q族使cofactor增r+2而无类群损失；原J mod p无条件I²，共坏I³。两真实共轭轴不因奇偶而消失。
+- R17：真CM T的BSS Fitting、shifted Coleman整数格及任意辅助深度均付；坏时真J首项与点B被p^ceil(a/2)整除。实际参考轨道是两轴正规整基，通常控制更得伴随域Sha[p∞]=0，消去G不损固定对数高度。强R16族两真binomial点全局p可除。
+- R18：同Q两angular Euler零给第一矩0及第二矩±κ12−j(κ1+κ2)，self-spin不自由；不同Norm的真实mixed二阶矩可非零。
+- R19：真单ratio二阶或双ratio(2,2)首项必可非零，兼容R16强族；Bley–BKS完整higher norm、四Euler零及downstairs显式valuation minor均保留。所缺是与原J的比较。
+- R20：真ordinary权零companion满足θg0=f_b,β，完整tame Hida值非零；KLZ平滑类中心恰一次零，唯一相除给真Kato线非零类，已纳入2023更正。
+- R21：LLZ整Gaussian ray相容基和Kato所有有限place的非中央有限性，给真BF水平系统与整cyclotomic除零；generic η(Q)=−1可删额外Artin单位，固定p比例损失不随ray增长。
+- R22：有限除子立方的primitive base读数唯一确定KS；恢复含pure-square的完整最低项，generic实际BF单ratio二阶或双ratio(2,2)项非零。尚无原J因式。
+- R24：固定惰r的central angular配对除reference恰读J137^#⊗J219^#；另用真ramified首项读全部原residual usual Selmer张量。两读数不可直接等同；后者扩张在辅助处不满射原finite条件，不能用Cassels–Tate可除根基。
 
-R12：四真实属三路径覆盖原MW基，HM归一为Γ_AJ/2，原strict compact值是路径局部primitive减唯一全局finite提升。v≠p皆零；同一非阿贝尔通常Selmer投影却是到全部阿贝尔通常空间的双射。尚缺p处具体差和原群维数上界，几何提升存在本身不约束原Sha。完整证明及早期文献核对均在results/notes。
-
-R13：split辅助两共轭支共同取ratio商，完整diagonal真迹保原BKS残余cofactor深度；两个新增divisor维数与类群损失相消。原ordinary全根fiber及标记norm把它送到第一正权p−1，补齐真实m!单位窗。
-
-R14：同一common800两原向量与参考的真实Q邻居给整theta平方比较；新增split局部因子为Q/(Q−1)²，原未归一轨道平方抵消分母，平凡角色差只是整norm元素。参考augmentation在p不整除Imλ时是单位，r≥3迫原线性theta落I²。整普通权盘恒等式同时成立。Hsieh已刊Prop2.1/Lem3.4逐项核对，未漏adjoint因子。补篇证明其真实一阶轨道点在固定E685/E1095上的基域类是strict；每p可选同一惰r忠实检测两类及所有Q。先无条件ordinary下降再取基域MW代表，以p²对数和基域非anomaly证strict，不用残余μ4猜测。此前仍须真实辅助类及p-local非零；R17已消去固定p的后一障碍。双原Robert平移乘积见R15。#55 R32已完整读：单inert Hall中心恒零，R13补篇该段低阶整除改为无条件；paired split主体保留。
-
-R15：在原CM整模型核Kato θ-unit的dual exp与BK p²格，得整angular类同深度原Robert根式。两原R的真实平移乘积C经dyadic 2D标记给该同一根域；除子、μ4倍数与smoothing 2−4i均逐项核。残余加法卷积把二权改写为双一权真实平移值，但增加的χa块不是原χb块，原cofactor不自动传过去。仍缺原两行的双线性约束，单个偏移非零非中央导数。
-
-R16：每个大split p同时选两原Hilbert p-class fields全分裂且λ=−1 modp的Q；新增divisor两维不损类群，原cofactor达r+2、reference两因子均2，usual共坏迫真theta I³及二阶点log∈p²。一阶共轭两轴均秩一，单凭奇偶不使它零；原二阶下降障碍由R17正规基补篇直接在上层消去。R19已给同一ratio布局的angular非零供给。
-
-R17：真T的已刊BSS II Fitting包含给特征零I^r；Flach Prop4.1/Lem4.4核原shifted Robert Coleman函数，p·exp*的整数格无辅助次数损失。同一P=C_(p^a)权盘平方与norm前三系数给真第一点B的局部log深度1+ceil(a/2)，通常下降后B∈p^max(0,ceil(a/2)−h_p)E_(5d)(A)。h_p对固定p有限，a可任意大。其正规基补篇以同一G完整迹的p单位性证明E_(5d)(A)的真轨道整基，通常Sel控制更给Sha(E_(5d)/A)[p∞]=0。分子唯一为J_Q·G且aug J=0，所有非triv角色Glog可消，故坏时J首系数及真B被p^ceil(a/2)整除，无h_p损失；R16族还给J∈I³及两真binomial点全局p整除。仍缺原J的实际非零首系数。
-
-R18：同Q两angular Euler零迫实际全diagonal第一矩为0；第二矩为±κ12−j(κ1+κ2)，j是同Q真实spin。有限–奇异式及p²残值用精确Teich权付清。可独立选择两个不同Norm的split素，使两互Frobenius为0、κ12有限值非零，故真实二阶矩非零；该布局不是R14单Q图，未给原通常上界。
-
-
-R19：Bley–BKS完整higher norm在真正ratio单Q的I²或双Q的I1²I2²有非零首项；以两独立Kummer行和不同ξ-ray-class行选Q2，绕开self-spin，保留四Gaussian Euler零和双diagonal norm。downstairs指定valuation给显式非零minor。R16族原J mod p无条件I²、共坏I³；还缺angular项与原J的真双源保阶比较。
-
-R20：原第二行的真ordinary权零companion满足θg0=f_b,β，完整tame Hida值恰−L_H(f_a,f_b,2)非零。KLZ的angular平滑类在j=0恰一次零，唯一相除得#55 R8 Kato线的非零Qp类；纳入2023更正，不用classical-only特殊化。仍缺ray整比例及原usual上界。
-
-R21：LLZ整ray Hecke相容基把R20扩到真Gaussian水平系统；各ray的平滑中心由Kato非中央有限性为零，整除后得真cyclotomic类。generic η(Q)=−1支可删Artin单位，基域比例的p损失固定且不随ray增长；R16强支尚不能删。
-
-R22：generic真BF有限除子立方由各支primitive base有限值唯一确定；完整最低项（含pure-square）在固定p幂归一后等于R19物理项，故实际单ratio二阶或双ratio(2,2)项非零。尚缺原两J因式或usual上界。
+当前工作：quartic-five共同800真输入的primitive非零与强族Artin单位；原两toric向量在3处标准Rankin局部零的准确范围；允许额外χ3标记的真实比较。R23仍在原文核对，未登记。不得把新角向类或改变局部条件的群作为完成标准。
 
 ## 同步、规则与环境
 
-- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。
+- 稳定工作路径为 `/workspace/scratch/371d49f5c156/checkout-public3` 和 `checkout-private3`。共享盘满/重连后仅恢复本会浅部分克隆；06:29起重建到workspace，已推结果和context草稿均保全。06:36–06:49终端502，原文核对继续并经集成补交两条issue；06:50恢复终端。两库cone sparse index，不清理其他会话数据。07:07私库pull长时无输出，07:16重试100秒超时；未记成功，持续退避同步。
 - 公库根 README blob `b9484a599d60e395cafa7258690df32bca330fc2`，本题 README blob `4efd0d91f756df1546b584bfcb5a0b57dd2a821b`，均已全文读，与最近实际 pull 前后相同。公库最新 pull 的提交和核差时间见下方自动回执。
 - 私库最新实际 pull `7a116bb67240e9511e628032e60386ba9dfbd58f`（2026-12-04T06:30:56.947486+08:00）；根 README blob `f91824ac60d4bc6180e9920d249caacfde83f714`，全文读且无变化。私库19个 BSD 会话 HANDOFF 与指定路线审计由专职全局代理完整读取。
 - 每次实际 pull 后核根/题面 README 差异，至少每小时同步一次；非快进立即 pull --rebase 重推，绝不强推。只改本会话目录；令牌仅进程环境，不入文件。HANDOFF<10KB，单 Markdown<100KB；不提交可重算大数据。
 
 ## 文件与后续接续
 
-本目录 results.md 定位 R1–R22 完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
+本目录 results.md 定位已登记各编号的完整证明，GAPS.md 维护全局量词与缺口，open.md 只写未解决命题；notes/literature-status-20261204.md 是开工文献核对。三个前会话、母题及私库来源只读。其余未审核草稿未登记为结论。
 
 <!-- LIVE_PULL_BEGIN -->
-最近实际公库 pull/rebase：`e77d5ad4567398b1012411f7eb49afed234f3eaf`；根与本题 README 差异均为空；检查时间 2026-12-04T07:04:02.337859+08:00。
+最近实际公库 pull/rebase：`351b810a17c7a153fe1c02596f388052454353e4`；根与本题 README 差异均为空；检查时间 2026-12-04T07:18:51.386798+08:00。
 <!-- LIVE_PULL_END -->

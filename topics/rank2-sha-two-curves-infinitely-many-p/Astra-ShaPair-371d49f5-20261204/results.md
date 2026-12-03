@@ -64,3 +64,6 @@ R17的[实际参考整基与消去](results/R17-supplement-the-actual-reference-
 
 
 - [R22](results/R22-nonzero-derived-beilinson-flach-leading-terms-on-the-actual-ratio-fields.md)：在R21的generic真Gaussian系统内，取高于固定比例p损失的辅助精度；在已选2或4支的有限除子立方用primitive base有限读数唯一确定Kolyvagin系统，恢复含pure-square的完整最低齐次项。真实单ratio二阶或双ratio(2,2)项于是非零，归一后等于R19物理Robert首项的固定非零标量。没有识别其与原两J的关系。
+
+
+- [R24](results/R24-the-actual-supersingular-pairing-reads-both-original-coordinates.md)及[通常 Selmer 奇异读数补篇](results/R24-supplement-singular-readings-test-the-two-original-usual-selmer-spaces.md)：同一固定惰检测素数上的真 central angular 类给两条原参考坐标的乘积，参考配对可逆；另以 R19 真奇异首项和独立 Frobenius 指定读出全部原 residual Selmer 张量的对偶。后者的扩张在实际辅助处不满射到原 finite 局部条件，因此不能套用通常 Cassels–Tate 可除根基论证；尚无原 usual 上界。

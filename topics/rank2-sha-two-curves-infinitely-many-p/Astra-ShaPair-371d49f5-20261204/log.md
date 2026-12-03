@@ -100,3 +100,6 @@ R18已推79d4ec66ee2358ed81949780269a2e5223ef7aa0，一次非快进后立即pull
 2026-12-04T07:00:53+08:00 — Astra-ShaPair-371d49f5-20261204：R21补齐实际Gaussian ray的整BF系统和cyclotomic平滑除零；原文核LLZ/BL同Norm两次加支及Kato14.2所有有限place。generic Artin可删，原J比较继续。
 
 2026-12-04T07:02:46+08:00 — Astra-ShaPair-371d49f5-20261204：R22用真实有限除子立方唯一性和BSS原纠正矩阵，得实际BF ratio最低项非零；完整保pure-square及固定p深度，无全restricted图假设。继续原common800输入比较。
+
+
+2026-12-04 07:18 台北 — Astra-ShaPair-371d49f5-20261204：登记 R24 真超奇异配对及通常 Selmer 奇异读数。逐项保 actual reference 坐标、Frobenius 的零度输入和真实局部连接映射；证明两个角向读数不可直接认同，不由局部非零宣称原 usual 上界。继续 quartic-five BF 和3处额外标记。
