@@ -1,0 +1,98 @@
+name: Read paid body ledger and bind the actual physical mean
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-paid-body-ledger.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-paid-body-ledger-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: 08c90872b9bf8dd5aa82fcf432b960acaf8cefb0
+  RULES_READ: 08c90872b9bf8dd5aa82fcf432b960acaf8cefb0
+jobs:
+  inspect_existing_receipts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the already published read-only consumers
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/paid-body-inspection"
+        Q="$RUNNER_TEMP/paid-body-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and check both current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/paid-body-inspection/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$RUNNER_TEMP/paid-body-inspection/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47048069684
+        artifact-ids: 15695486759
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-r296
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47072135879
+        artifact-ids: 15700534383
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-mean
+    - name: Decompose only the already saved exact posterior ledger
+      run: |
+        set -euo pipefail
+        S="$RUNNER_TEMP/paid-body-source/$TOPIC/scripts/resume_980f70e5"
+        P="$RUNNER_TEMP/paid-body-inspection"
+        python3 "$S/inspect_paid_body_error_ledger.py" "$RUNNER_TEMP/paid-r296" "$P/body"
+        cp "$S/inspect_paid_body_error_ledger.py" "$S/certify_signed_polynomial_trial.cjs" "$S/certified_signed_polynomial.cjs" "$S/scaled_chart_body_residual.cjs" "$P/"
+    - name: Bind the completed true physical-mean receipt
+      if: always()
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import hashlib, os, pathlib, subprocess
+        base = pathlib.Path(os.environ["RUNNER_TEMP"])
+        source = base / "paid-body-source" / os.environ["TOPIC"] / "scripts/resume_980f70e5"
+        candidates = list((base / "paid-mean").rglob("structured-mean-terminal.json"))
+        candidates = [p for p in candidates if hashlib.sha256(p.read_bytes()).hexdigest() == "fc6ca1333d461c4e37e5340621fefc94d761ed2080dd041ec1fd175cc9aa4a38"]
+        if len(candidates) != 1:
+            raise ValueError("Expected exactly the paid actual mean receipt")
+        out = base / "paid-body-inspection" / "mean-placement.json"
+        subprocess.run(["node", str(source / "export_registered_mean_placement.cjs"), str(candidates[0]), str(out)], check=True)
+        for name in ["export_registered_mean_placement.cjs", "registered_family_vertical_placement.cjs"]:
+            (out.parent / name).write_bytes((source / name).read_bytes())
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-paid-body-ledger-and-mean-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/paid-body-inspection
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
