@@ -1,0 +1,84 @@
+{
+  "schema": "q151-thin-fixed-free-K24-M8-fine-pad-v1",
+  "anchor": {
+    "run": "47205864405",
+    "case": "contact-H020-fixed-free-90-K20-to-K24",
+    "source_sha": "213de2bc21412e6ea82751054290292b191b3ab4",
+    "receipt_path": "results/runs/47205864405/extension-1-contact-H020-fixed-free-90-K20-to-K24/run.json",
+    "receipt_sha256": "6648cdf8968bf0fb9644f3901951eba0c8e0fc1dd81388e5004fd2161d6d7d6f",
+    "artifact_id": 15779005932,
+    "zip_bytes": 19773948,
+    "zip_sha256": "639a78db6bf0843c7fe3a8aa5cc1b772694ff8bc265bc3410ee49737acdb81b5",
+    "kind": "registered-radial-peak",
+    "h_mm": 0.2,
+    "index": 18,
+    "theta_deg": 90,
+    "direction": "increasing",
+    "producer_sha256": "dcecf761e38235debd1bbe6d772f37fcc19c2abe005d5e3396fe84192e793ec4",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "f6cbd443897b201f243f20b3b7b01b23743ec15f88a3278f0f0eee8fe758410b",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "4e6fd49d31404e0baf8cccbb6237e8faac265c061c6a2410e7815c98b2770646",
+    "endpoint": "completed/6de67760c274d33d8f48a0d6564d32f805642ee932bb5d04c71df9f8b41e7c0b.npz",
+    "endpoint_sha256": "6de67760c274d33d8f48a0d6564d32f805642ee932bb5d04c71df9f8b41e7c0b",
+    "x_sha256": "b8635cd5ede8f41e1d6e0b851dcf444bbdc075e56b16d8ca6638a87294159878",
+    "d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+    "registered_parent_x_sha256": "e65b1d9dc825e598f54ea792ae27e2a5d0456289525ffd24053aeab5051762cf",
+    "registered_control": {
+      "K": 24,
+      "M": 8,
+      "theta_deg": 90,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "W_sha256": "ca85ce8fc99a56e7c897975f3c31b649d7b97383a8afe6e1dc3ffa7034292b88",
+      "A_sha256": "673c72dacc60284fb67b006602c5800dc5a3de778cfe51f3dc1deffde6d487d4"
+    },
+    "declared_spectrum": {
+      "dimension": 1233,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0010432691252125024,
+      "tolerance": 0.0002,
+      "projected_inf": 1.1059195781371045e-08
+    },
+    "effective_classification": "resolved_positive",
+    "matrix_block_rows": 256,
+    "original_source": {
+      "run": "47024586442",
+      "case": "resume-contact-h020-fixed-free-L2",
+      "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+      "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+      "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+      "artifact_id": 15702469732,
+      "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+      "zip_bytes": 1362568
+    }
+  },
+  "original": {
+    "run": "47024586442",
+    "case": "resume-contact-h020-fixed-free-L2",
+    "source_sha": "61d215769cadac16357d101d06b05bf7d8a561ed",
+    "receipt_path": "results/runs/47024586442/extension-1-resume-contact-h020-fixed-free-L2/run.json",
+    "receipt_sha256": "0f75341b7b95799860e44389c9cb9211b12401d7494d1242255c1d1198419162",
+    "artifact_id": 15702469732,
+    "zip_sha256": "346fdcab0f4158164dd347a4833495dcdce968da00961e7845904b1d95b4f696",
+    "zip_bytes": 1362568
+  },
+  "source_rule": "g5t512",
+  "loader_sha256": "4c58a387150b5fd47d6a0306e20feffc833364fa9bb5b7dbf952713f398d020f",
+  "material_moment_sha256": "76d538d89c0d3981ef22c87c0a91ab33e8a308e27f8097d6a66270231a5dcaf4",
+  "contact_readback_sha256": "63a37e2eaca93f3afbae041cdefc038cabf96330ef80a6f542f2b18cc958143c",
+  "original_pad": [
+    48,
+    1536
+  ],
+  "target_pad": [
+    96,
+    3072
+  ],
+  "matched_face_grid": [
+    48,
+    512
+  ],
+  "scope": "Hold the actual K24/M8 displacement chart, six control means, fixed zero travels and kp=128. Compute the fine-pad residual using the saved material gradient. Correct this actual i18 source field only where the fine-pad residual requires it. Compare source, peaks and complete 1233-dimensional stability for this fixed-gap state."
+}
