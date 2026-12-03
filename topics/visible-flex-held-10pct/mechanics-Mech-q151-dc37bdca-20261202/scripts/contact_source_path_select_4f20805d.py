@@ -2,6 +2,17 @@
 import numpy as np
 from contact_F15_30deg_fine_4f20805d import raw
 from contact_source_predict_correct_4f20805d import candidate,certificate
+from contact_held_signed_terminal_4f20805d import stability
+
+
+POSITIVE=('resolved_positive','positive_by_same_field_matrix_bound',
+          'resolved_positive_by_same_field_common_lower_bound','resolved_positive_at_refined_same_field_probes')
+
+
+def physical_label(spectrum):
+    if 'same_discrete_field_refinement' in spectrum:
+        return stability(spectrum,spectrum['same_discrete_field_refinement'])
+    return spectrum['classification']
 
 
 def work_check(before,after):
@@ -55,7 +66,7 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
             k=(control.operator_identity,raw(fx),raw(fd))
             if proof['method']=='current complete G5x512 material and contact tangent':
                 original=proof['spectrum']
-                known[k]=dict(classification=original['classification'],dimension=original['dimension'],
+                known[k]=dict(classification=physical_label(original),original_classification=original['classification'],dimension=original['dimension'],
                    lambda_min=original['active_side_lowest'],tolerance=original['tolerance'],
                    source_index=index,candidate=name,x_sha256=k[1],d_sha256=k[2],operator_identity=k[0])
         else:
@@ -67,7 +78,7 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
     need=list(flags)
     def classification(entry):
         cert=entry['spectrum']
-        if 'spectrum' in cert:return cert['spectrum']['classification']
+        if 'spectrum' in cert:return physical_label(cert['spectrum'])
         if 'previous' in cert:return cert['previous']['classification']
         return cert['classification']
     primary_ok=control.allowed(primary['actual'])
@@ -75,7 +86,7 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
         w=work_check(pr,dict(theta_deg=theta_deg,actual=primary['actual']));r['work_check']=w
         if w['inspect_both_seeds']:need.append('discrete incremental work')
     else:need.append('actual source precursor did not lead to a stationary field')
-    if classification(primary) not in ('resolved_positive','positive_by_same_field_matrix_bound'):
+    if classification(primary) not in POSITIVE:
         need.append('continuation spectrum unresolved or nonpositive')
     r['dual_seed_reasons']=need
     if need:
@@ -87,7 +98,10 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
                delta_M_Nm=bp['drive_torque_Nm']-ap['drive_torque_Nm'],delta_total_J=bp['total_potential_J']-ap['total_potential_J'],
                delta_C_over_C0=bp['C_over_C0']-ap['C_over_C0'],delta_amplitude_ratio=bp['amplitude_ratio']-ap['amplitude_ratio'],
                both_stationary=True,same_exact_field_and_travel=raw(x)==raw(ax) and raw(d)==raw(ad))
-        if not primary_ok and control.allowed(alternative['actual']):
+        if primary_ok and classification(primary)=='resolved_negative' and control.allowed(alternative['actual']) and classification(alternative) in POSITIVE:
+            x,d,primary=ax,ad,alternative;r['selected_seed']='same_control_native'
+            r['continuity']='The continued state has a resolved negative mode. A distinct stable equilibrium from the archived seed is selected as a restart; the transition path and its dynamics remain undetermined.'
+        elif not primary_ok and control.allowed(alternative['actual']):
             x,d,primary=ax,ad,alternative;r['selected_seed']='same_control_native'
             r['continuity']='Explicit restart from the original native same-control seed after a failed source continuation.'
         else:
@@ -99,8 +113,7 @@ def advance(control,predictor,fine,previous,native,theta_deg,index,flags,known,s
     r['actual']=primary['actual'];r['selected_spectrum_classification']=classification(primary)
     if control.allowed(r['actual']):r['selected_work']=work_check(pr,dict(theta_deg=theta_deg,actual=r['actual']))
     r['stationary_on_fine_rule']=control.allowed(primary['actual'])
-    r['stable_on_fine_rule']=r['stationary_on_fine_rule'] and r['selected_spectrum_classification'] in (
-                                 'resolved_positive','positive_by_same_field_matrix_bound')
+    r['stable_on_fine_rule']=r['stationary_on_fine_rule'] and r['selected_spectrum_classification'] in POSITIVE
     r['sampled_stationary_chain_from_declared_anchor']=bool(pr.get('sampled_stationary_chain_from_declared_anchor',True)
                   and r['stationary_on_fine_rule'] and r['selected_seed']=='source_predecessor')
     r['sampled_positive_chain_from_declared_anchor']=bool(pr.get('sampled_positive_chain_from_declared_anchor',True)

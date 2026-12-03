@@ -31,7 +31,17 @@ def run(a):
           and method['stationarity']==2.e-5 and method['adjacent_relative_to_fine']==.02,
           'Unexpected source rule or physical acceptance')
     native,nx,nd,native_id=native_fields(plan,a.grid_dir/'parent-archives')
-    x,d,initial,spectrum,target,frame,gs=anchor(start,a.grid_dir/'parent-archives')
+    signed_terminal=start['kind'] in ('K20-terminal-30','K16-terminal-80')
+    if signed_terminal:
+        from contact_held_signed_terminal_4f20805d import terminal,stability
+        v=terminal(start,a.grid_dir/'parent-archives')
+        x,d,initial,target,frame=v['x'],v['d'],v['final'],v['control'],v['frame']
+        gs=frame['shell_gradient'];spectrum=dict(v['original_spectrum'])
+        if v['refinement']:spectrum['same_discrete_field_refinement']=v['refinement']
+        check(stability(spectrum,v['refinement']) in ('resolved_positive','resolved_positive_at_refined_same_field_probes',
+              'resolved_positive_by_same_field_common_lower_bound'),'Signed path anchor has no resolved finite-model stability classification')
+    else:
+        x,d,initial,spectrum,target,frame,gs=anchor(start,a.grid_dir/'parent-archives')
     i0=start['index'];indices=plan['indices']
     start_mode=plan.get('sequence_start','registered_endpoint')
     check(start_mode in ('registered_endpoint','verified_natural_zero'), 'Unknown path start')
@@ -62,8 +72,8 @@ def run(a):
         from contact_F15_native_frame_replay_4f20805d import loaded_sources
         from contact_F15_nested_ritz_4f20805d import coordinate_indices,nested_tangent,embed
         from contact_parent_stream_rule_4f20805d import StreamedShell
-        from contact_source_predict_correct_4f20805d import LoadedControl,ShellRule
-        from contact_source_path_select_4f20805d import advance
+        from contact_source_predict_correct_4f20805d import LoadedControl,ShellRule,certificate
+        from contact_source_path_select_4f20805d import advance,physical_label,POSITIVE
         from contact_source_path_sampling_4f20805d import audit
         modules=loaded_sources(frozen,native['model_source_sha256'],(Contact,Experiment,FreeShell,Q151Geometry),before)
         check(modules['actual_files_match_signed'],'Unexpected actual imported mechanics modules')
@@ -72,7 +82,33 @@ def run(a):
             ob=FreeShell(a.cache,p.nr,p.nt,k,p.M,p.h,grid_dir=a.grid_dir);ob._geom=geo
             return ob
         sh12=make(12);ex12=Experiment(sh12,None,p)
-        if target['K']==12:
+        if signed_terminal:
+            check(p.h==.6 and p.gap=='fixed' and p.end=='free' and target['K'] in (16,20) and
+                  v['physics']['geometry']==orig['source_fields_sha256'],'Wrong signed held chart or material surface')
+            for basename,h in v['physics']['model'].items():
+                check(digest(frozen/basename)==h,'Different actual source coefficient implementation '+basename)
+            original_parameters=v['physics']['parameters']
+            check(all(native['parameters'][k]==original_parameters[k] for k in
+                  ('h','K','M','nr','nt','radius','finger_stiffness','gtol','gap','end','hessian_step')),
+                  'Native seed archive and signed terminal use different material or fixture controls')
+            sh=make(target['K']);ex=Experiment(sh,None,p);A=ex.constraint_rows;W=frame['W'];H=sh.reference_stiffness()
+            check(W.shape==(sh.size,sh.size-6) and raw(W)==target['W_sha256'] and
+                  raw(frame['A'])==target['A_sha256'],'Wrong signed held W or physical patch frame')
+            delta=H-frame['H0']
+            metric=np.linalg.norm(W.T@delta@W,2)/max(1.,np.linalg.norm(W.T@frame['H0']@W,2))
+            check(max(np.linalg.norm(A-frame['A'],axis=1)/np.linalg.norm(frame['A'],axis=1))<2.e-10 and
+                  np.linalg.norm(delta)<2.e-8*np.linalg.norm(frame['H0']) and metric<2.e-4,
+                  'Rebuilt physical patch or Koiter metric differs from its saved arrays')
+            replay_spectrum=raw(A)==raw(frame['A']) and raw(H)==raw(frame['H0'])
+            from contact_F15_ritz_order_map_4f20805d import coordinate_indices as adjacent
+            if target['K']==16:kept,_=adjacent(sh12,sh)
+            else:
+                mid=make(16)
+                first,_=adjacent(sh12,mid);second,_=adjacent(mid,sh)
+                kept=second[first];del mid
+            check(len(set(kept.tolist()))==sh12.size,'Incomplete K12 physical injection')
+            def native_embedded(vv):return embed(vv,sh.size,kept)
+        elif target['K']==12:
             sh,ex=sh12,ex12;A,W,H=ex.constraint_rows,frame['W'],sh.reference_stiffness()
             rows=np.linalg.norm(A-frame['A'],axis=1)/np.linalg.norm(frame['A'],axis=1)
             dw=W.T@(H-frame['H0'])@W
@@ -119,23 +155,40 @@ def run(a):
             hs=History(a.out,physical,a.path_plan_sha256)
             receipt.update(stage='registered-target',physical_model_sha256=physical,operator=identity,
                            imported_modules=modules,initial_pose_sha_matches=raw(A)==target['A_sha256']);flush()
-            def ctrl(deg):return LoadedControl(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
+            def ctrl(deg):
+                q=LoadedControl(sh,ex,cp,W,p,float(np.deg2rad(deg)),physical)
+                q.refine_contact_switch=(p.gap=='fixed')
+                return q
             point=ctrl(target['theta_deg'])
             if gs is not None:
                 fields={k:initial[k] for k in ('membrane_J','bending_J','shell_J','min_area_ratio','quadrature_strain_extrema')}
                 high.bind_signed(x,1000*initial['shell_J'],gs,fields)
-            start_eval=point.read(high,x,d)[2]
+            _,registered_gradient,start_eval=point.read(high,x,d)
+            if signed_terminal:
+                gc=cp.value(x,point.theta,d,p.penalty)[1]
+                check(np.allclose(gc,frame['contact_gradient'],rtol=2.e-8,atol=2.e-8) and
+                      np.allclose(registered_gradient,frame['projected_total'],rtol=2.e-8,atol=2.e-8),
+                      'Source terminal replay differs in the saved contact or full admissible gradient')
+
             for k in ('membrane_J','bending_J','shell_J','contact_J','total_potential_J','drive_torque_Nm','C_over_C0','amplitude_ratio'):
                 check(np.isclose(start_eval[k],initial[k],atol=2.e-10,rtol=2.e-7),'Physical anchor replay differs '+k)
             check(point.allowed(start_eval) and np.allclose(start_eval['finger_N'],initial['finger_N'],rtol=2.e-7,atol=2.e-8)
                   and abs(start_eval['projected_inf']-initial['projected_inf'])<=max(5.e-9,.01*p.gtol),
                   'Signed equilibrium or its complete gradient changed')
-            known={}
+            known={};anchor_positive=False
             if replay_spectrum:
-                known[point.operator_identity,raw(x),raw(d)]=dict(classification=spectrum['classification'],dimension=spectrum['dimension'],
+                anchor_positive=physical_label(spectrum) in POSITIVE
+                known[point.operator_identity,raw(x),raw(d)]=dict(classification=physical_label(spectrum),original_classification=spectrum['classification'],dimension=spectrum['dimension'],
                     source_anchor=start['receipt_sha256'],x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
+            elif start_mode=='registered_endpoint':
+                current=certificate(point,high,x,d,known,guard)['spectrum'];label=physical_label(current)
+                anchor_positive=label in POSITIVE
+                receipt['recomputed_registered_anchor_spectrum']=current
+                known[point.operator_identity,raw(x),raw(d)]=dict(classification=label,original_classification=current['classification'],
+                    dimension=current['dimension'],lambda_min=current['active_side_lowest'],tolerance=current['tolerance'],
+                    x_sha256=raw(x),d_sha256=raw(d),operator_identity=point.operator_identity)
             actual=dict(actual=start_eval,theta_deg=target['theta_deg'],endpoint='archived:'+start['endpoint_sha256'],
-                        sampled_stationary_chain_from_declared_anchor=True,sampled_positive_chain_from_declared_anchor=True)
+                        sampled_stationary_chain_from_declared_anchor=True,sampled_positive_chain_from_declared_anchor=anchor_positive)
             signed_x=x.copy();signed_d=d.copy();signed_load=dict(start_eval)
             if start_mode=='verified_natural_zero':
                 # This path genuinely starts from the original relaxed model at zero rotation.
@@ -159,7 +212,7 @@ def run(a):
                 sp=entry.get('spectrum',{});proof=sp.get('spectrum',sp.get('previous'))
                 if proof and entry.get('actual',{}).get('projected_inf',1.)<=p.gtol:
                     key=item['operator_identity'],item['x_sha256'],item['d_sha256']
-                    known[key]=dict(classification=proof['classification'],dimension=proof['dimension'],retained_entry=item['entry'],
+                    known[key]=dict(classification=physical_label(proof),original_classification=proof['classification'],dimension=proof['dimension'],retained_entry=item['entry'],
                                     x_sha256=key[1],d_sha256=key[2],operator_identity=key[0])
             for i in indices:
                 guard()
