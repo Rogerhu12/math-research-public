@@ -43,8 +43,8 @@
 | R17 | 原p+1个惰素同源节点恰为固定周期B的首圈全部简单零点；给真实全条目求积及原微分乘子 | 116f087ce99659395db16e7ac50f6afaf34464c7 |
 | R18 | 全部大有理p在同一固定BU核、同一代数权及同一p−χ(p)个实际节点上有逐条目求积；两twist节点逐点兼容 | c29cc9b394fb15db450f47d233c70d79cea608de |
 | R19 | 两原标记函数构造固定混合Miller向量，其原χ30003投影为非零固定倍的最小秩零单位；未投影常数仍精确抵消 | 3a8516974dfa8fe924b9b69b59a810609d41f5ac |
-
-| R20 | 原坏行传到固定Hecke矩阵全条目；含分母有v_p det≥m−n+min(⌊n/M⌋,v_pH−1)，当前额外全素增益仅O(n) | 本次提交 |
+| R20 | 原坏行传到固定Hecke矩阵全条目；含分母有v_p det≥m−n+min(⌊n/M⌋,v_pH−1)，当前额外全素增益仅O(n) | b6ad9cf621f83f87e5b23650e46cfde1edf930fd |
+| R21 | 同一BU核的正矩及全部非零Hankel；原固定germ真截断Gram的det恰为首系数固定倍，给显式复上界 | 本次提交 |
 
 ## 正在研究的准确缺口
 
@@ -66,4 +66,4 @@
 
 ## 文件
 
-HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R20 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。
+HANDOFF.md、GAPS.md、open.md、log.md、results.md、results/R1—R21 各证明、notes/LITERATURE-20261203.md、checks/tunnell_counts.py。来源目录只读。

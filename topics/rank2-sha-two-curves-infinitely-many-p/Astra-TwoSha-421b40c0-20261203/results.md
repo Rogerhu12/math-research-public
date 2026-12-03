@@ -43,3 +43,5 @@
 - [R19：混合Miller向量的真正非零秩零特征投影](results/R19-mixed-miller-vector-with-a-nonzero-original-rank-zero-projection.md)。已证明。通过原g=f137 f219/f1²的固定偶次非零矩及分离极点同源差分，构造e_D U_h=c₀A_r U_fD，固定scalar非零；原primitive常数被补投影精确抵消。构造本身不传递两个原低阶Mellin坏条件。
 
 - [R20：固定Hecke矩阵的条件传递与含分母det界](results/R20-fixed-hecke-hankel-transfer-and-unscaled-determinant-bound.md)。已证明。真实Fourier惯性格给整个Hankel矩阵的秩一分解、原坏扇区及未缩放的精确估值下界；当前相对秩二基线的保证增益总共O(n)。没有把它当作已完成的跨素数矛盾。
+
+- [R21：正周期核、原截断Gram的非零与复上界](results/R21-positive-period-gram-and-original-truncation-determinants.md)。已证明。Pick表示给无限支持正矩和显式Chebyshev界；任何固定原germ的真Taylor截断矩阵有det=(f_r barf_r)^m·裸核det，故两原曲线有全部阶非零固定矩阵。仍缺对这一矩阵族的足够坏条件秩亏。

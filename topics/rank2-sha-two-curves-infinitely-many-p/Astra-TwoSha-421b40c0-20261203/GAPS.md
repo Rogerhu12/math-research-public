@@ -135,3 +135,6 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 
 
 [R20](results/R20-fixed-hecke-hankel-transfer-and-unscaled-determinant-bound.md)给固定α、n、m的真实Hecke-Hankel全条目传递。原H对应的一个DFT秩一项估值至少v(H)−⌊n/M⌋；M|n时精确相等。利用每个惯性分量的整格直接得v_p det≥m−n+min(⌊n/M⌋,v_pH−1)，无需假设原条目整。相较秩二已有v(H)≥2，坏行v(H)≥4在该下界只多一或两位，所有相关素数总额外log增益为O(n)。这已支付一个真实条件矩阵的分母，但未达到标准m²矛盾；后续须扩大实际条件传递或使用不同全局估计。
+
+
+[R21](results/R21-positive-period-gram-and-original-truncation-determinants.md)在同一超几何BU核上证明g(z)=1−1/(BU)为Pick函数，其正矩测度有无限支持且总质量23/54。因此所有裸Hankel都严格正，有D_m≤(23/54)^m4^{−(m−1)²}。更具体，对任何固定原标记germ F首项f_rt^r，取P_i为真实截断至r+i，则固定系数矩阵−[t^{i+j+2r+2}]P_i·barP_j/(BU)的det**精确**等于(f_r barf_r)^m倍的同一对称裸核det；高Taylor系数由三角基变换完全消去。原两germ的r=1非零已登记，故此族非零与复界均已支付。欠缺的是将两坏块传入这些精确截断条目，并控制丢掉的尾项；不能把R20另一份矩阵的局部界挪来直接使用。
