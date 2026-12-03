@@ -349,3 +349,11 @@
 [R938周期共g整带](results/R938-a-periodic-shared-metric-hairpin-belt-and-two-closed-polar-receivers-preserve-all-intrinsic-distances-of-the-belt.md)构造实际闭合空间带并完整保留原强弯椭圆；两极材料不缩短任何带内距离，三种固有曲率衰减认出等距群。指定a=1/12负K帽虽有非消失负曲率，却被全半帽投影Steiner的面积矩严格排除：所需>1.30，允许<.148。空间帽仍欠。
 [R938固定极IVP外+.25](results/R938-a-quarter-unit-of-positive-meridian-beyond-the-returned-nonrotational-disk.md)以同dyadic W,c真级数控制整个非旋转盘，0<κ<3.172、半径<1.523。有限图/拼接/全管另核。
 [非恒半径叶比较定理](results/a-noncircular-radius-leaf-forces-the-target-metric-for-every-common-phase-comparison.md)给任意共同材料比较阵的量化必要误差；真实Green图在非恒R纬圈的精确整phase共同度量迫q=0。
+
+
+### 两个全球实际返回与空间必要条件
+
+[四输入全h Green](notes/four-complete-Green-reconstructions-of-the-archived-plateau-radius-metrics.md)均未过共同g/保护后厚度。第三fine raw Gram1.21175，保护后15.92091/κ127.17。
+[同极高阶盘及真实外弧](notes/2026-12-03-47154827256-refined-true-polar-exterior-and-the-retained-wide-bridge.md)盘内common8.21e−11，新整桥末common .149759/κ6.40120，劣于原43。
+[真实纬圈曲率预算](results/R938-the-space-curve-of-one-material-latitude-forces-a-whole-ring-curvature-budget.md)用2jet约束全部邻纬/径钟，3阶给单c双分支门。
+[Gauss注册与flat直母线](results/R938-one-Gauss-map-torsion-equation-and-an-exact-flat-ruling-solution-for-the-registered-hairpin-cap.md)给固定g全S²一标量空间闭合充要式与flat段全周期真实积分；全球管另限总面积，未取得最终大帽。
