@@ -107,3 +107,6 @@
 
 - **已证明（计算辅助）** [第68圈及双侧完整肩腰的法向条带半径至少 .3005](results/R938-the-complete-reflected-wide-waist-normal-strip-through-circle-68-has-radius-at-least-0.3005.md)：同一6fd6位置，端圈512角格全部过；内域只用既有BCD。解析增宽给真实 $|\kappa_i|<2000/601$，涵盖上下肩、腰柱及不同偏距，范围止于两外边圈。
 - **已证明（计算辅助）** [同一真宽腰的周期等距 Cauchy 解延至确定有理时刻](notes/R938-the-exact-registered-periodic-Cauchy-solution-continues-through-cut-68-and-beyond.md)：全时空比较通过 $354680907115879/1125899906842624$，后盒不足不视为奇异；嵌入及闭帽仍另证。
+
+
+- **已证明** [新 J12／转角平台真腰上的完整温和四次肩](results/R938-an-exact-full-J12-waist-shoulder-with-a-quantified-three-tenths-normal-strip.md)：固定 $p=1+t^4/64$，全圈 $0\le t\le.327$ 精确等距发展；正特征比较及梯度消去给续接，双侧全肩和真柱腰法向条带半径 .30，实际 $|\kappa|<2.79,D<2.83$。这是新输入，闭帽仍未给出。
