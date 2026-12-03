@@ -23,7 +23,7 @@
 
 12. R17已锚定原两Robert除子的非零Weil互评、完整函数卷积及全s加权传播。混合χ_30003、x^(−1)读数非零不等于原χ_137/χ_219在O的二三阶非零；真实s=0已有两零与混合非零并存，须找高阶特有的额外联系。
 
-已发表R1–R25与#14/#17所引结论均为中间进展。首目标之后，同一曲线几乎所有p的Sha[p]=0和余下主部有限性仍待证明。
+已发表R1–R26与#14/#17所引结论均为中间进展。首目标之后，同一曲线几乎所有p的Sha[p]=0和余下主部有限性仍待证明。
 
 ## 真实四因子对角类
 
@@ -48,3 +48,7 @@ R24给原值在所有大惰p、所有深度的强统一Kummer独立性，以及�
 ## 四枝的同一个真实几何类
 
 [R25](results/R25-the-coherent-four-branch-diagonal-and-its-vanishing-in-both-elliptic-factors.md)在未作最后h特征投影的普通模曲线塔上构造单一对角类。四枝重数模M在A⁴中的常数像恰为(x,y,x+y,x−y)。两个K枝的两目标椭圆分量由真正balanced条件、BSV局部对数及AH紧普通Selmer零定理在中心均零；线性关系再使k′两枝均零。该结论只杀Hecke特征纤维。mM=sA⁴与sM不同，后者商有二维缺口；分枝除s可做，未证明原coherent类共同除s，更未证明任何导后类的无穷非消失。
+
+## 原配对首项的真正全局次级类
+
+[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)将原P的纯C³及首个完整齐次式识别成唯一的全局三重Massey积。一元专化后的实际余子式可除参；两原full relaxed中心等于usual，全部indeterminacy由Kummer正交和单p处H²同构消去。泛有限反圆分角色的原Q有相同规范解释。原U提供半数惰素上的真实圆分Bockstein非零基（另一半可用真p-unit），但未算原Massey类在此基的比例。需要此真实比例在无穷p非零，不能以目标空间同为一维替换。

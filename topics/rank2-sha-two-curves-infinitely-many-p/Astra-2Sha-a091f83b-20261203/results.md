@@ -59,3 +59,5 @@
 - [R24：原Robert除点值的统一Kummer独立性](results/R24-uniform-kummer-independence-of-the-original-robert-values-at-division-points.md)：任意固定个数独立函数的实际值对所有大惰p及所有深度在F^ab×/p^h独立，含两原R及i旋转；每个R的非零标量tame角色数至少floor(log p/(4loglog p))。高度/惯性轨道证明不选择原ω/ω^p，未推出通常Sha有限性。
 
 - [R25：四个CM分支上的同一对角类及其原椭圆分量的中心消失](results/R25-the-coherent-four-branch-diagonal-and-its-vanishing-in-both-elliptic-factors.md)：全普通塔的重数晶格给确切两条分支关系；实际BSV类的四个Hecke特征中心全部零。共同权因子的除法仍受非自由晶格约束，不含导后类非零或通常Sha上界。
+
+- [R26：原法向与中心三次项的规范全局Massey积](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)：精确cochain、完整indeterminacy、真实一元除参及单p处H²给原配对首项的全局解释；原交叉单位给同目标的非零Bockstein基。未证明两者的比例非零或无穷通常有限性。
