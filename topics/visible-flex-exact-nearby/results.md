@@ -586,3 +586,5 @@
 - [R341. 同时消去真实物理低头与运输约束后的完整稀疏高逆](results/R341-simultaneous-physical-and-constraint-pivots-and-complete-sparse-inverse.md)：两个真实96维支点给同一原算子的精确消元；全正负体、额外CG与约束回返均付，保留少于2^773个原实频方向后完整余块距恒等<.036、逆<1.038。保留有符号方块及所有其他行仍待解。
 
 - [R342. 自由旋转度量的宽静态几何靶](results/R342-a-wide-static-geometric-target-with-a-free-rotational-metric.md)：静态真图只需 C0 距 bf5e≤.06、|κ|<8、正支撑>.11及两真实平极盘；独立选新四峰标记后，held>.1795、D<3.10、reach≥4/39、Hdiam>2.24且含反射δE>0。无需保旧指定metric或微标；静态真图存在仍待证。
+
+- [R343. bf5e 原对数帽公式不存在共同相位度量](results/R343-fixed-logarithmic-bf5e-cap-has-no-common-phase-metric.md)：以完整准确多项式、真实二进制λ和非恒定log截止，证明角Gram的第四模在开环不恒零；相位π/4反号，故任何共同参考tensor都不能使该原公式全时精确。此为换空间表示的依据，不排除R342宽窗内新真解。
