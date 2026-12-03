@@ -1,0 +1,50 @@
+{
+  "base_raw": "9ce5681d70b3c0758a3eaaebdb6ca008077865b5e8237abbb27d4fdf7ec6e2f7",
+  "unmarked_metric": "c9ab14177a91a7cd49d5ba95f401032abee0d36fb0c2a9395ab4087d480a5159",
+  "marked_metric": "8cbc474e6fba2c4b536974621eb27e6bc9c84af78ed846acba1cc7548ad78991",
+  "polar_order": [
+    "lambda",
+    "P2",
+    "P3",
+    "P4",
+    "P5",
+    "relative_vertical_offset"
+  ],
+  "planar_order": "signed-final-source-words",
+  "shared_definition": {
+    "file": "../keep-shared-shoulder/joint-full72-axis-return.json",
+    "sha256": "128b71af4189524fd397a62cfcfc8ee36440b7f849820b3264459099e2965f0b"
+  },
+  "complete_cartesian_words_sha256": "2dcb89e94e089b56aa08a29a55b69a910a14248f2fa74aceaa8a28cb9765f30c",
+  "polar_delta_hex": [
+    "-0x1.ab51fd0489b7cp-15",
+    "-0x1.597f5e603d040p-16",
+    "-0x1.0dcb8e063901dp-15",
+    "0x1.7522e91603b13p-30",
+    "0x1.9e15cd820a3ccp-38",
+    "0x1.d3e1bf464cbe6p-23"
+  ],
+  "levels": [
+    [
+      576,
+      256,
+      224,
+      192,
+      3.5e-05
+    ],
+    [
+      1152,
+      256,
+      224,
+      192,
+      3.5e-05
+    ],
+    [
+      1152,
+      512,
+      224,
+      192,
+      3.5e-05
+    ]
+  ]
+}
