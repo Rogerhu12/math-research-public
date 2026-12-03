@@ -108,3 +108,9 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 ### 原长双肩的新实返及严格排除
 
 [十二站实返](notes/2026-12-03-negative-shoulder-crosses-the-old-slope-and-the-horizontal-curvature-margin-changes-sign.md)越过旧$p'=0.30$，说明该截止本身不是崩溃点。但[真实高轴与对反射点](results/R938-the-preserved-long-shoulders-and-the-old-high-curvature-waist-cannot-be-thick-together.md)已使保留原双肩至$t=.83$的任意闭合体满足$D>3.2$、reach$\le.32$。这是该物理分支的完整厚度排除，不能继续延长它期待达标。新短入腰/改物理腰/别的实现仍开放。负水平曲率余量只是充分判据失效，不是此排除证明。
+
+### 真实极端已给缩短中桥的全部边值
+
+[fd53实返](notes/2026-12-03-the-actual-small-polar-end-reaches-the-new-middle-ring.md)已在三个角/径分辨率得到同σ=.19/H=1.17的整个正端和flat外圈。新边界在$t=1.471508820159193$，真X变化4.23e−15；原桥在同标签上仍差约.187。旧二阶导对半网不稳定，不能据其所有数字推严格曲率。该固定物理盘的[C²唯一性](results/R938-the-single-positioned-spindle-forces-the-full-rim-of-the-shortened-middle.md)已用二维弱椭圆唯一延拓和真实直母线证到新rim，不能另选任意rim绕过匹配。
+
+93b22d首发只改[.10,1.47150882]；恢复900a18、0fd96f5a及95945586/988b9030；完整Codazzi lift锁两端三场，双侧独立位置发展匹配中圈。报告真位置Gram/六jet/曲率/法弦，不能把shape Gauss小单独当闭合。整补域联合源码3a2265另保存已求master的完整有限行与行动，等9baa真H/force，不重旧外域。
