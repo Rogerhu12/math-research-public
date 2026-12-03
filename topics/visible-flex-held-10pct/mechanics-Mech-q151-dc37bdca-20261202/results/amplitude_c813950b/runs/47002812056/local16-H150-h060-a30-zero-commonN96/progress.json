@@ -5,12 +5,11 @@
   "level": "P-F24-local16",
   "mode": "fixed",
   "label": "local16-H150-h060-a30-zero-commonN96",
-  "at_utc": "2026-12-03T00:49:46.345983+00:00",
-  "elapsed_s": 1188.082522849,
+  "at_utc": "2026-12-03T00:52:52.008807+00:00",
+  "elapsed_s": 1373.745345734,
   "process_returncode": null,
-  "output_lines": 153,
+  "output_lines": 154,
   "last_output": [
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3040, \"total\": 4481, \"states\": 1, \"elapsed_s\": 196.86033153533936}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3200, \"total\": 4481, \"states\": 1, \"elapsed_s\": 199.7919065952301}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3360, \"total\": 4481, \"states\": 1, \"elapsed_s\": 202.73581838607788}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"shoulder\", \"completed\": 3520, \"total\": 4481, \"states\": 1, \"elapsed_s\": 205.6931450366974}",
@@ -25,7 +24,8 @@
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 0, \"total\": 501, \"states\": 1, \"elapsed_s\": 225.59066486358643}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 160, \"total\": 501, \"states\": 1, \"elapsed_s\": 227.42291736602783}",
     "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 320, \"total\": 501, \"states\": 1, \"elapsed_s\": 229.34554481506348}",
-    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 501, \"states\": 1, \"elapsed_s\": 231.33919548988342}"
+    "{\"event\": \"native_readback\", \"pass_kind\": \"extrema\", \"side\": -1, \"chart\": \"cap\", \"completed\": 480, \"total\": 501, \"states\": 1, \"elapsed_s\": 231.33919548988342}",
+    "{\"stage\": \"uniform_L48x64_G4_stationary\", \"elapsed_s\": 1214.93895227}"
   ],
   "status": "progress only; not acceptance"
 }
