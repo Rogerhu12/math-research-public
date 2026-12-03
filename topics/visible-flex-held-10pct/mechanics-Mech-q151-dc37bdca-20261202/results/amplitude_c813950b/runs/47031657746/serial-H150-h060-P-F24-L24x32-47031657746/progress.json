@@ -5,12 +5,16 @@
   "level": "P-F24-L24x32",
   "mode": "cycle",
   "label": "serial-H150-h060-P-F24-L24x32-47031657746",
-  "at_utc": "2026-12-03T04:47:07.624943+00:00",
-  "elapsed_s": 180.58737587599998,
+  "at_utc": "2026-12-03T04:50:12.939863+00:00",
+  "elapsed_s": 365.9023016350001,
   "process_returncode": null,
-  "output_lines": 1,
+  "output_lines": 5,
   "last_output": [
-    "native_grid_verified 0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01 69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750 previous_full_artifact"
+    "native_grid_verified 0fc668e2ef04ce15330782d73db8ff151b429795a2457c0596458a14b7a26a01 69eda69fb34935d77df3a71cf6b6043fb15431de30e10541ccf1df6ea4198750 previous_full_artifact",
+    "{\"event\": \"accepted_native_angle\", \"branch\": \"forward\", \"alpha_deg\": 127.5, \"C_mm\": 7.024545815273509e-18, \"native_U_J\": 0.046097984150018215, \"state\": \"40ce7666e3df071cb89631dce6defba1d189e01e51cfeb9cf040e8c55a20f9f5\", \"predecessor\": \"40ce7666e3df071cb89631dce6defba1d189e01e51cfeb9cf040e8c55a20f9f5\"}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 0, \"total\": 3500, \"states\": 1, \"elapsed_s\": 3.2869186401367188}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 320, \"total\": 3500, \"states\": 1, \"elapsed_s\": 5.725830793380737}",
+    "{\"event\": \"native_readback\", \"pass_kind\": \"integration\", \"side\": 1, \"chart\": \"shoulder\", \"completed\": 640, \"total\": 3500, \"states\": 1, \"elapsed_s\": 8.06361699104309}"
   ],
   "status": "progress only; not acceptance"
 }
