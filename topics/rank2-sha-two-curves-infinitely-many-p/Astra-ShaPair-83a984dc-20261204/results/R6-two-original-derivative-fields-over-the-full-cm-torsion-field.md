@@ -1,0 +1,35 @@
+# The two genuine derivative Kummer fields are disjoint even over the full CM torsion field
+
+**Proved.** Use $F,H,H_q,X,M,Y_i,W_i,\alpha_i$ and the single fixed exceptional set from [the construction and usual exponent bound](R3-two-original-integral-genus-classes-in-one-ring-class-tower.md), with $i=1,2$ denoting the $137,219$ branches. Take $n=q+1$ and remove the entire primary parts at the fixed excluded primes to obtain $m$. Let $r_i$ be the part of $\operatorname{ord}\alpha_i$ supported on $m$. Let
+$$T=\mathbf Q(i,X_{\mathrm{tors}}),\qquad B_\infty=H_qT.$$
+Here $i$ in $\mathbf Q(i)$ is the Gaussian unit. Adjoin to $B_\infty$ one $m$-division point of each **original** $W_1,W_2$. The two resulting extensions are linearly disjoint and their joint translation group is
+$$X[r_1]\oplus X[r_2].$$
+In particular their joint degree is exactly $(r_1r_2)^2$. This concerns the two individual points on the same elliptic curve and keeps the entire original $q+1$ orbit. It makes no assertion that these degrees exceed one on the Dirichlet progressions avoiding a prescribed finite set.
+
+### Genus actions on the finite-level points
+
+Let $A=\operatorname{Gal}(H_q/F)$, with projection to $\Gamma=\operatorname{Gal}(H/F)$. For $g\in A$, permutation of the true flagged parents and a possible shift on each child's full $C$-orbit give
+$$gU_{\gamma_i}-\gamma_i(g)U_{\gamma_i}\in\delta K.$$
+Here the correction is in $\delta K$ since each individual chosen child has norm zero. In the conjugate part use $gc=cg^{-1}$ and $c\delta K=\delta K$. Thus $gY_i-\gamma_i(g)Y_i\in\delta K$. The derivative commutes with $g$, and $D_C\delta=n-N$; consequently
+$$gW_i-\gamma_i(g)W_i\in nK.$$
+The two $\gamma_i$ are *distinct*. Their quotient on $G_F$ is $\chi_5$: the product of the characters of $137$ and $-219$ corresponds to $-30003$, and $(-30003)\cdot 5=-150015$ is the squareclass of $F$. The quadratic extension $F(\sqrt5)/F$ is nontrivial and belongs to $H$ by genus theory. Also $cW_i=\epsilon_i\sigma W_i\equiv\epsilon_i W_i\bmod nK$ by the construction. Neither assertion requires choosing a group section of $A\to\Gamma$.
+
+Fix $p^j\parallel m$ and write $b_i=v_p(\operatorname{ord}\alpha_i)$. There is a unique $U_i'\in M$ with $W_i=p^{j-b_i}U_i'$, by the original divisibility equivalence and $M[p]=0$. When $b_i>0$, this point is nonzero modulo $pM$. The preceding congruence implies $gU_i'\equiv\gamma_i(g)U_i'\bmod pM$; more precisely the congruence holds modulo $p^{b_i}M$. Therefore the residual Kummer classes of the $U_i'$ with $b_i>0$ are independent in $H^1(H_q,X[p])$. Indeed the Kummer map is injective on $M/pM$, and the action induced by lifts of $g\in A$ on this cohomology group has the respective eigenvalues $\gamma_i(g)$. If both classes occur, choose $g$ nontrivial on $F(\sqrt5)$ and use oddness of $p$.
+
+### Exact translation group for each full primary power
+
+Set $B_p=H_q(i,X[p^j])$. The image of $G_{H_q}$ on $X[p]$ is absolutely irreducible with scalar commutant. At $p$ the ring class field and $F(i)$ are unramified, so the CM inertia calculation in the construction applies over their compositum: it gives the two independent ordinary axes or the supersingular nonsplit Cartan, including the common scalar $-I$. An element of $G_{H_q}$ interchanges the axes, since $i\notin H_q$: the extension $H_q/F$ is unramified at 2, $F$ splits at 2, and $\mathbf Q(i)/\mathbf Q$ ramifies there. These facts also supply $(-I,1)$ in the image on $(X[p^j],i)$ by taking an odd $p$-power of a lift of the common residual scalar. This element is central. The scalar lemma shows restriction to $G_{B_p}$ is injective on $H^1(H_q,X[p])$: in inflation–restriction the kernel is group cohomology of the finite image, killed by the invertible scalar $-2$.
+
+On $G_{B_p}$ the residual classes are homomorphisms. A nonzero image equals $X[p]$ by irreducibility and Galois equivariance. If two classes occur, a proper subdirect product of the two simple modules must be the graph of an equivariant automorphism, which is a scalar. This would contradict their residual independence. The joint residual image is thus the whole product. Choose $R_i$ with $[p^{b_i}]R_i=U_i'$ for $b_i>0$. The image of
+$$G_{B_p}\longrightarrow \bigoplus_{b_i>0}X[p^{b_i}],\qquad h\longmapsto (hR_i-R_i)_i$$
+is an additive subgroup; its projection modulo $p$ is the preceding joint Kummer image since $p^{b_i-1}R_i$ is a $p$-division point of $U_i'$. Nakayama gives surjectivity. The $R_i$ are $p^j$-division points of the original $W_i$, and if $b_i=0$ such a point already belongs to $M$. Writing $L_p=B_p(R_1,R_2)$, the translation image over $B_p$ is exactly $X[p^{b_1}]\oplus X[p^{b_2}]$, with $X[1]=0$.
+
+For the finite field $B_p$, this also gives a simultaneous statement on actual reductions. Among its unramified primes of good reduction away from $p$, the relative density at which each nonzero branch has full order $p^{b_i}$ in $X(k)/p^jX(k)$ is $(1-p^{-2})^{\#\{i:b_i>0\}}$. Indeed $X[p^j]$ is rational there, the unramified finite evaluation of its $p^j$-Kummer class is precisely the translation of Frobenius on $R_i$, and the proportion of elements of full exponent in $(\mathbf Z/p^{b_i})^2$ is $1-p^{-2}$. Apply Chebotarev over the number field $B_p$. No density assertion over an infinite extension is needed.
+
+### Passage to one fixed torsion field at all primes
+
+Over $H_q(i)$ the actions on $X[t]$ commute with all of $\mathbf Z[i]$, for every $t$. The complex torus lattice of $X$ is free of rank one over $\mathbf Z[i]$, hence $X[t]$ is a free rank-one $\mathbf Z[i]/t$-module. All these Galois actions are abelian. In particular $B_\infty/H_q(i)$ is abelian. The field $L_p$ is Galois over $H_q(i)$ because $W_1,W_2$ are rational there and we adjoined all $X[p^j]$ and one $p^j$-division of each.
+
+Put $P=\operatorname{Gal}(L_p/B_p)$. The restriction to $L_p\cap B_\infty$ defines a quotient of $P$ on which conjugation by $\operatorname{Gal}(L_p/H_q(i))$ is trivial, by the abelian property just proved. But a lift over $H_q(i)$ of the Gaussian torsion automorphism acting as $-I$ at length $j$ acts on $P$ by $-1$. Indeed $P$ consists of translations of the two division coordinates, and conjugation acts by the ordinary linear action on torsion. A quotient of the odd group $P$ on which $-1$ acts trivially is zero. Thus $L_p\cap B_\infty=B_p$ and no translation is lost even over the full CM torsion field.
+
+For varying $p\mid m$ these translation groups have pairwise coprime orders, so the finite Galois extensions over $B_\infty$ are mutually linearly disjoint. For each branch, adjoining a division of $W_i$ by $m$ is equivalent to adjoining its divisions by all the full $p^j\parallel m$. One implication follows by multiplication by $m/p^j$; for the other, take integers $u_p$ with $\sum u_p(m/p^j)=1$ and add $u_p$ times the respective $p^j$-division points. The base contains full torsion, so the choice of each division point is immaterial. Combining the primary translation groups gives the stated product for the two branches.

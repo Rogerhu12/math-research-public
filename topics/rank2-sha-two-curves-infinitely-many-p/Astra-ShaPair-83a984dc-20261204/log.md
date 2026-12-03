@@ -11,3 +11,5 @@
 - 2026-12-04 01:47 台北：完成R4，作者、主代理及专职global分别核非deRham period-ring有限条件和端点对偶；得到原usual Selmer真实连接箭头及strict MW行的compact cup表达，未声称该杯积非零。R3经历/tmp空间满导致rebase中断后已恢复并推88b7f20；本会副本迁移workspace，旧路径symlink可用。
 
 - 2026-12-04 01:49 台北：完成R5原32旗Fricke/半属迹整等式；R4已推0fc1171并在#55说明actual usual connecting及未算compact杯积，在#52协调与其共同800输入的可能连接。继续跨p非零，不把半属迹等价当目标完成。
+
+- 2026-12-04 01:51 台北：完成R6：保整genus lift carry后核两原除点域的真阶直积，扩至固定全CM torsion域用−I作用排除阿贝尔交。R5已推3216119。继续寻找原类非零种子而非只传播已知p。

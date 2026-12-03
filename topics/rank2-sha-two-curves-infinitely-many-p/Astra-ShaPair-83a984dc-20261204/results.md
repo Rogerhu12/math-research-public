@@ -21,3 +21,7 @@
 ## R5 — one actual half-genus trace for the joint odd prime support
 
 [Full proof](results/R5-half-genus-trace-on-the-original-fricke-flag.md). The true lattice/32-flag Fricke identity gives, in the same integral coinvariant group, α₁₃₇,q=4(1+τ)U_q, α₂₁₉,q=4(1−τ)U_q and their sum 8U_q. For every odd p, v_p(ord U_q)=max_d v_p(ord α_d,q). The proof cancels the actual cusp translation before passing to the quotient and keeps the exact Artin convention. The original joint support question is now the support question for this particular half-genus trace; no infinitude is asserted.
+
+## R6 — exact joint division fields of the two actual derivatives
+
+[Full proof](results/R6-two-original-derivative-fields-over-the-full-cm-torsion-field.md). For m the full good-primary part of q+1 and r_d the corresponding part of ord α_d,q, adjoining m-divisions of the two actual W_d over H_q Q(i,X_tors) has translation group X[r₁₃₇]⊕X[r₂₁₉] and degree (r₁₃₇r₂₁₉)². Genus-lift carries are retained before reducing at the true orders. No independence between different Cartan torsion fields is assumed. Finite-base Chebotarev simultaneously detects each nonzero order. This does not prove r₁₃₇r₂₁₉>1 for a new research prime.
