@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–376。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–378。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -90,3 +90,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R376](results/R376-selectable-all-frequency-divisor-gaps-on-the-original-physical-phase.md) 在同一物理Ω15上强化R359算术：真正足够负的β可选全部频统一gap，不再定义性替换有限diagonal。仅付diagonal，不给原强余项范数或Schur逆；实际scan起点非定量，示例M不能冒认已达。继续同解d*→0或全局存在。
 
 [R377](results/R377-a-C2-closed-metric-impedance-chart-for-all-normalized-physical-phases.md)以H¹阻抗给真闭C²metric的全部normalized Jacobi phase解析满射，无额外slope门；未解决有限非轴对称解自身特征漂移产生的全非线性残差，不能将这一新谱图当作闭面存在。
+
+[R378](results/R378-finite-material-curvature-waist-and-whole-image-center-displacement.md)消除了新有限材料腰的整像见证风险：只需闭完成保水平π半转，即有H>.58424、held>.15036；帽不可能消去支持函数odd部。它未构造有限闭体，也未支付同解D<2.92/reach；三项必须在同一最终对象落实。
