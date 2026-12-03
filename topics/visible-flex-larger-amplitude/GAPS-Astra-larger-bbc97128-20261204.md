@@ -73,3 +73,7 @@ wholeP第一次的实际world坏峰已用独立signed transport重现，整Jac�
 ## 2026-12-04：R1305 给出真实输入必须变化的原因
 
 [R1305](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)确证原固定g加原平面测地腰的reach/D<.040874。不能保此两者只提高采样/阶数；本次选择移动腰的几何形状而继续保同一个参考g。新腰的实际曲率、真实角周长和Gauss二jet必须逐项付清；全域闭合和固定g下降仍待实际返回。
+
+## 2026-12-04：R1306 关闭原固定 g 加真帽的全部分支
+
+[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)由实际有向帽斜率与一般C²弱Codazzi证明排除原g和原帽的局部接合；新Fejér腰无法修复这个独立障碍。下一完整输入保原真r(d)并改变末领纵速以消K正线性项，同时允许C²非分离角径变化；初始g确实更换，要从明确新g重新做同g精化。有限光滑P径向分支同时去端三/四阶K相容缺陷，但仍须付其余全部闭面条件。

@@ -223,3 +223,5 @@ Run128原46321068599/attempt1四个具体job和family均自然supervisor/worker 
 - 2026-12-04 / Astra-larger-bbc97128：补原g帽口的一次小Arb方向符号审计，独立公开workflow `visible-larger-bbc97128-cap-edge.yml`；只读实际71726662…输入，不重复正在运行的完整matched求解。正号可能给不同于R731解析限定的C²排除，需实际证书与完整证明齐备再登记。API规则读514e6e5d2ba3ffb168432f6bd3eeb12e724a4900。
 
 - 2026-12-04 / Astra-larger-bbc97128：曲率矩阵真实两臂已返并保原工件，改以[自由支撑腰整闭图](notes/2026-12-04-bbc97128-free-support-waist.md)推进：真有限腰和Gauss二jet从首三控制点直接消元，新的整肩和共同度量同时设计，原极盘形状保留。API规则读3c9261936affaff1e670db2969f758b03c24a827。
+
+- 2026-12-04 / Astra-larger-bbc97128：完成并立即发表[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)；实Arb run47208394294给原帽K正斜率，独立C²弱Codazzi排除原g+真帽全部肩/腰延拓。停止重复该已不可能输入，继续实际新帽端g和非分离C²层。API核356c7408b018247735eb232c34c76d0d7c3c1893两README未变。

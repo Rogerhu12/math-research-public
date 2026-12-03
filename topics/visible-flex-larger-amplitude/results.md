@@ -49,3 +49,7 @@
 ## R1305 — 原冻结宽图度量与保留测地平腰的严格厚度排除
 
 [完整证明](results/R1305-the-frozen-wide-metric-and-its-retained-geodesic-waist-exclude-tenth-diameter-reach.md)：对精确原有理腰与其真实角积分旋转参考g*，112位Arb/4096胞证出任意保此测地平腰的C²闭嵌入满足κmaxD>24.46602557，reach/D<.040874。所需D下界仅来自原腰本身，无整球镜像假设；允许刚体定位和弧长起点变化。实run47204243610及源码/原工件/全部SHA入正文。排除仅限指定g*与指定平腰同时保留；移动腰或改g仍开放。
+
+## R1306 — 真卷帽平弧上的正线性 K 排除原冻结 g 的所有 C² 延拓
+
+[完整证明](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)：原wide真实旋转参考g*在真帽外缘的高斯斜率经112bit/128胞有向核为.34344<C<.56126，实run47208394294。C²移动标架的弱Codazzi给平开弧上∫χn=O(sε)，正K≥cs与Gauss定号给相反下界cs/ε，故无C²外延。只需保该g*与该真实帽，腰和全肩可任意改变；不是R731的有限解析限制。必须换帽端g或真实端第二基本形式，不能再对该原g只换腰。

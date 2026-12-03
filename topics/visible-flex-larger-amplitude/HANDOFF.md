@@ -49,3 +49,5 @@ signed angular transport已与真实世界逐点核，完整链Jac~1e-9；[世�
 原帽另开一次仅有向检查：`bbc97128_cap_edge_interval.py`核真实固定g口沿K线性系数，原有理三阶肩jet+真实卷帽角方程，区间含双精度/十进制参数，不重启matched优化。符号待实际返回；若为正须用C² Codazzi判据改变端度量，不能继续只换腰。API核514e6e5d2ba3ffb168432f6bd3eeb12e724a4900规则无变。
 
 [自由支撑腰完整续行](notes/2026-12-04-bbc97128-free-support-waist.md)从47206025779实际design26 step3（2286d5e9…）改完整腰/真二jet，保两真帽；h初1+.26cos2φ−.02cos4φ、λ=.6/v=1，整角K0=−.6，h六系数/λ/v与全部肩同动。上一受限曲率实返两图密谱.00965934/.00848972、κD9.96794/9.99332；仍非固定g收敛。API核3c9261936affaff1e670db2969f758b03c24a827两README无变。
+
+**[R1306](results/R1306-positive-cap-edge-slope-excludes-the-frozen-metric-at-C2.md)已严格证毕并覆盖原固定g换腰分支。** 原真实卷帽有平开弧、原g帽口K'∈(.34344,.56126)；弱Codazzi与Gauss给无任何C²外延，不要求保原腰。47207793130新Fejér腰虽真配κ/Gauss，95步图仍失败；不再攻此原g+原帽，改帽端共同度量并加真正非分离C²角径层。P的设计g不同，亦检查自身端兼容。API规则读356c7408b018247735eb232c34c76d0d7c3c1893。
