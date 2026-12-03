@@ -1,0 +1,22 @@
+{
+  "complete_matrix_fd": [
+    1.5736200502280006e-08,
+    8.771177418296565e-09
+  ],
+  "constrained_skew": 1.0887493644652126e-13,
+  "maximum_block_hvp_error": 1.9529529546047398e-14,
+  "minimum_area_ratio": 0.9999108751466073,
+  "operator_pass": true,
+  "old_w_matrix_work_N_per_mm": 2.641758539187572e-10,
+  "old_w_direct_work_N_per_mm": 2.6417491703185766e-10,
+  "old_w_action_relative": 9.948012917355606e-14,
+  "old_w_positive_negative_absolute_works_N_per_mm": [
+    0.00043481048831363187,
+    -0.00043481022413871344,
+    0.0008696207124523446
+  ],
+  "signed_even_work_N_per_mm": 2.6419441746465775e-10,
+  "previous_even_block_work_N_per_mm": 2.641741407345018e-10,
+  "exact_same_source_nodes": true,
+  "new_odd_azimuth_blocks": 556
+}

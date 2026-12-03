@@ -1,0 +1,524 @@
+{
+  "proof": {
+    "run": "47081293344",
+    "attempt": "1",
+    "case": "fold-source-a90-K33-actual-meridian-and-critical-direction",
+    "artifact": "15705139912",
+    "ZIP_SHA256": "e017f1c1b521771c8e1d5b68fee5ace3d1e7e9605470704776fa4b66066f9b38",
+    "receipt_sha256": "1466ed757edbdff52488100fd9d8183c4913e1661b0e1e60d1b9c5396798dd51",
+    "members": {
+      "thin_fold_meridian.json": "a3ec84f6cb78a7e9ab944320781a9c9d40853bb0bd8821f314c6b2d037baddb6",
+      "recovered_physical_directions.npz": "8ed7760aa1748c495552e9f735914e4a40e12ea7f4eb17478af0e84bca03c672"
+    }
+  },
+  "original_equator_and_ring_128_and_256": [
+    [
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": 1,
+        "angular_points": 128,
+        "peaks": {
+          "mid": {
+            "value": 7.86978267713142e-05,
+            "azimuth_deg": 258.75
+          },
+          "exterior": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.00018710836113455405,
+            "azimuth_deg": 98.4375
+          },
+          "both_faces": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": 0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": 1,
+        "angular_points": 128,
+        "peaks": {
+          "mid": {
+            "value": 7.884888905910566e-05,
+            "azimuth_deg": 78.75
+          },
+          "exterior": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001871939742412875,
+            "azimuth_deg": 278.4375
+          },
+          "both_faces": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": 0.12656142874272863
+      },
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": -1,
+        "angular_points": 128,
+        "peaks": {
+          "mid": {
+            "value": 7.86978267713142e-05,
+            "azimuth_deg": 258.75
+          },
+          "exterior": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.00018710836113455405,
+            "azimuth_deg": 98.4375
+          },
+          "both_faces": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": -0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": -1,
+        "angular_points": 128,
+        "peaks": {
+          "mid": {
+            "value": 7.884888905910565e-05,
+            "azimuth_deg": 78.75
+          },
+          "exterior": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001871939742412875,
+            "azimuth_deg": 278.4375
+          },
+          "both_faces": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": -0.12656142874272863
+      }
+    ],
+    [
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": 1,
+        "angular_points": 256,
+        "peaks": {
+          "mid": {
+            "value": 8.109223958472442e-05,
+            "azimuth_deg": 80.15625
+          },
+          "exterior": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001910728471530592,
+            "azimuth_deg": 80.15625
+          },
+          "both_faces": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": 0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": 1,
+        "angular_points": 256,
+        "peaks": {
+          "mid": {
+            "value": 8.12275260285692e-05,
+            "azimuth_deg": 260.15625
+          },
+          "exterior": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001911635328659881,
+            "azimuth_deg": 260.15625
+          },
+          "both_faces": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": 0.12656142874272863
+      },
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": -1,
+        "angular_points": 256,
+        "peaks": {
+          "mid": {
+            "value": 8.109223958472442e-05,
+            "azimuth_deg": 80.15625
+          },
+          "exterior": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001910728471530592,
+            "azimuth_deg": 80.15625
+          },
+          "both_faces": {
+            "value": 0.00021344487755978024,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": -0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": -1,
+        "angular_points": 256,
+        "peaks": {
+          "mid": {
+            "value": 8.12275260285692e-05,
+            "azimuth_deg": 260.15625
+          },
+          "exterior": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          },
+          "interior": {
+            "value": 0.0001911635328659881,
+            "azimuth_deg": 260.15625
+          },
+          "both_faces": {
+            "value": 0.00021338594007970328,
+            "azimuth_deg": 270.0
+          }
+        },
+        "natural_meridian_arc_from_equator_mm": -0.12656142874272863
+      }
+    ]
+  ],
+  "old_w_equator_and_ring_128_and_256": [
+    [
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": 1,
+        "angular_points": 128,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.080730838501025,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.051373136640504e-05,
+            "azimuth_deg": 67.5
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 8.842582764440808e-05,
+            "azimuth_deg": 98.4375
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.114527185783611e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          7.598181042678398e-10,
+          8.547953456172763e-10
+        ],
+        "tensor_reference": [
+          0.2984206721880331,
+          10.429872364534544
+        ],
+        "tensor_step_relative": [
+          2.5461309322066097e-09,
+          8.195645313205359e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": 0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": 1,
+        "angular_points": 128,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.0807347587908627,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.060892925960493e-05,
+            "azimuth_deg": 247.49999999999997
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 8.857032475639167e-05,
+            "azimuth_deg": 81.5625
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.107071792601747e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.0130907987515592e-09,
+          8.706253495915917e-10
+        ],
+        "tensor_reference": [
+          0.2982547273241525,
+          10.429898746830427
+        ],
+        "tensor_step_relative": [
+          3.396730063059489e-09,
+          8.347399823571333e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": 0.12656142874272863
+      },
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": -1,
+        "angular_points": 128,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.080730838501025,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.051373136640504e-05,
+            "azimuth_deg": 67.5
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 8.842582764440808e-05,
+            "azimuth_deg": 98.4375
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.114527185783611e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          7.598181042678398e-10,
+          8.547953456172763e-10
+        ],
+        "tensor_reference": [
+          0.2984206721880331,
+          10.429872364534544
+        ],
+        "tensor_step_relative": [
+          2.5461309322066097e-09,
+          8.195645313205359e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": -0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": -1,
+        "angular_points": 128,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.0807347587908627,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.060892925960493e-05,
+            "azimuth_deg": 247.49999999999997
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 8.857032475639165e-05,
+            "azimuth_deg": 81.5625
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.107071792601747e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.0130907987515592e-09,
+          8.706253495915917e-10
+        ],
+        "tensor_reference": [
+          0.2982547273241525,
+          10.429898746830427
+        ],
+        "tensor_step_relative": [
+          3.396730063059489e-09,
+          8.347399823571333e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": -0.12656142874272863
+      }
+    ],
+    [
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": 1,
+        "angular_points": 256,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.080730838501025,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.344683752180477e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 9.457516501057562e-05,
+            "azimuth_deg": 99.84375
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.114527185783611e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.1397271529323127e-09,
+          8.943690232854351e-10
+        ],
+        "tensor_reference": [
+          0.30929210362759574,
+          10.429872364534544
+        ],
+        "tensor_step_relative": [
+          3.6849539304909165e-09,
+          8.575071602281762e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": 0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": 1,
+        "angular_points": 256,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.0807347587908627,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.361902019145495e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 9.473031246880998e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.107071792601747e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.1397271459934188e-09,
+          9.022835811833829e-10
+        ],
+        "tensor_reference": [
+          0.30954777629728997,
+          10.429898746830427
+        ],
+        "tensor_step_relative": [
+          3.6819103003305826e-09,
+          8.650933274472877e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": 0.12656142874272863
+      },
+      {
+        "trace": "equator",
+        "source_q": 0.0,
+        "side": -1,
+        "angular_points": 256,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.080730838501025,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.344683752180477e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 9.457516501057562e-05,
+            "azimuth_deg": 99.84375
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.114527185783611e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.1397271529323127e-09,
+          8.943690232854351e-10
+        ],
+        "tensor_reference": [
+          0.30929210362759574,
+          10.429872364534544
+        ],
+        "tensor_step_relative": [
+          3.6849539304909165e-09,
+          8.575071602281762e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": -0.0
+      },
+      {
+        "trace": "original_ring",
+        "source_q": 0.002078843969051865,
+        "side": -1,
+        "angular_points": 256,
+        "peaks": {
+          "radial_displacement_mm_per_mm": {
+            "value": 1.0807347587908627,
+            "azimuth_deg": 270.0
+          },
+          "radial_mid_strain_per_mm": {
+            "value": 8.361902019145444e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_exterior_strain_per_mm": {
+            "value": 9.473031246880953e-05,
+            "azimuth_deg": 80.15625
+          },
+          "radial_interior_strain_per_mm": {
+            "value": 9.107071792601747e-05,
+            "azimuth_deg": 270.0
+          }
+        },
+        "tensor_step_difference": [
+          1.1397271459934188e-09,
+          9.022835811833829e-10
+        ],
+        "tensor_reference": [
+          0.30954777629728997,
+          10.429898746830427
+        ],
+        "tensor_step_relative": [
+          3.6819103003305826e-09,
+          8.650933274472877e-11
+        ],
+        "natural_meridian_arc_from_equator_mm": -0.12656142874272863
+      }
+    ]
+  ],
+  "old_w_signed_block_sum_N_per_mm": 2.641741407345018e-10,
+  "old_w_absolute_block_sum_N_per_mm": 0.0008696207124498872
+}

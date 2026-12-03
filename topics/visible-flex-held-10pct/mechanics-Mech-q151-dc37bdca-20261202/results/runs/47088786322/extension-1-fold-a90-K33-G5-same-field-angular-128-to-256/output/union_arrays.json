@@ -1,0 +1,238 @@
+{
+  "schema": "q151-combined-angular-numerical-arrays-v1",
+  "members": {
+    "H": {
+      "shape": [
+        1104,
+        1104
+      ],
+      "raw_sha256": "5ec407323784355514c52100c725063395b235685229aed81b9660be24ec7fbd",
+      "shards": [
+        {
+          "member": "states/combined256/H-00000000.npz",
+          "start": 0,
+          "stop": 145000,
+          "sha256": "65a9e306242742533cdb08c39ccd892b4be87c5e4a31d5d63f63add9532beee1"
+        },
+        {
+          "member": "states/combined256/H-00145000.npz",
+          "start": 145000,
+          "stop": 290000,
+          "sha256": "8595f95738e06dddc56d7a0de06158f35f43759e947598d4b27b00e5b3eb06b2"
+        },
+        {
+          "member": "states/combined256/H-00290000.npz",
+          "start": 290000,
+          "stop": 435000,
+          "sha256": "5b29a7ae1693bafc9e6a9ca27a0cc1a8baa85c1ec68299e4f7b69c0b768d5490"
+        },
+        {
+          "member": "states/combined256/H-00435000.npz",
+          "start": 435000,
+          "stop": 580000,
+          "sha256": "ded448a68c0c1f8317fa307d759b75c86177720eb806d82a4a589191eab6c4ed"
+        },
+        {
+          "member": "states/combined256/H-00580000.npz",
+          "start": 580000,
+          "stop": 725000,
+          "sha256": "4df3a20211a2c1cf5d60c25ff033e83915213f8d5809b8e27e1af7b0b75aaafc"
+        },
+        {
+          "member": "states/combined256/H-00725000.npz",
+          "start": 725000,
+          "stop": 870000,
+          "sha256": "5b1edbe63ac4209bbbb71d7f6f26f9bb89333ee9e3ae837d127bd5da8c20f56a"
+        },
+        {
+          "member": "states/combined256/H-00870000.npz",
+          "start": 870000,
+          "stop": 1015000,
+          "sha256": "29ea9bbe4287e5bdbf106b3ba185c1477bb56684b446fab133bb166fde62d8ab"
+        },
+        {
+          "member": "states/combined256/H-01015000.npz",
+          "start": 1015000,
+          "stop": 1160000,
+          "sha256": "275f2c648fa16292c50a8d99c584e36d04ea610b6e7d8ab41a42ff241c5411c6"
+        },
+        {
+          "member": "states/combined256/H-01160000.npz",
+          "start": 1160000,
+          "stop": 1218816,
+          "sha256": "872b2f2291072d888a4c48796f23f39d9e9c4533edf61b2d989757b7fe6aa9c3"
+        }
+      ]
+    },
+    "force": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "ab3932685d486b290ad93e18f16df5dfc46531b37abdb9c78aeedaa953c7e0f7",
+      "shards": [
+        {
+          "member": "states/combined256/force-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "a2504402652a6d7ce3fd0014b2818efc2556b7966c63f475ba8bf77681073f70"
+        }
+      ]
+    },
+    "force_bend": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "db4b3ad5311a448a849ecab7538d1c38ae4b7b5da91742d3d6e01329c5201d88",
+      "shards": [
+        {
+          "member": "states/combined256/force_bend-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "3c341abf9c2a3dff49833c81ed0762839d80e8d9ec4cc4cd7dfa090ab673e1b8"
+        }
+      ]
+    },
+    "totals": {
+      "shape": [
+        4
+      ],
+      "raw_sha256": "f74c9efbe32b13f15a225f7262f805a96278d2abeb6bc00aba65db14d9de029c",
+      "shards": [
+        {
+          "member": "states/combined256/totals-00000000.npz",
+          "start": 0,
+          "stop": 4,
+          "sha256": "07153a7060efbc532f36f161d2e3d0b6fc318eda8be99fa661497efd332d6942"
+        }
+      ]
+    },
+    "strain": {
+      "shape": [
+        3
+      ],
+      "raw_sha256": "796c9c443e4739da982613809dda1233e747f65ce0e518a877f07fee4dfdec97",
+      "shards": [
+        {
+          "member": "states/combined256/strain-00000000.npz",
+          "start": 0,
+          "stop": 3,
+          "sha256": "3ef402e78bcc6364b1038947c67bd2d488cae2b4e228df1b2a3c56433f3116d2"
+        }
+      ]
+    },
+    "probe_fd": {
+      "shape": [
+        1104,
+        2
+      ],
+      "raw_sha256": "8e485f6a8159cbe37fe2e3ffaeeb80ce90a5389884748c0fa451ce24052d3017",
+      "shards": [
+        {
+          "member": "states/combined256/probe_fd-00000000.npz",
+          "start": 0,
+          "stop": 2208,
+          "sha256": "5db4fc773431da2ece75ac0c494b196c4d77470887f3962e4b10375aed499fd8"
+        }
+      ]
+    },
+    "eigenvalues": {
+      "shape": [
+        1096
+      ],
+      "raw_sha256": "d457e70c7b3baa5565a7c06fd495bb9ff6bca293e0bff81840ac9a027650e081",
+      "shards": [
+        {
+          "member": "states/combined256/eigenvalues-00000000.npz",
+          "start": 0,
+          "stop": 1096,
+          "sha256": "7e5e7adf585426abf31b5134097693076f6e7b2d2cef99b62843b29f0323b12f"
+        }
+      ]
+    },
+    "x": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "daecea4d71d80f6002ea06b3ac734050e96825e4c30012382635f919695da7b4",
+      "shards": [
+        {
+          "member": "states/combined256/x-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "0ca817ba222661378d1b5c3abec2b1133cde671888e9e0d623b0f8078453f34e"
+        }
+      ]
+    },
+    "radial_lift": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "9e0b61ef297cad7b9df8752aa9067457ec64c8c1263cef560b7515f50df99c5d",
+      "shards": [
+        {
+          "member": "states/combined256/radial_lift-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "f44b4079bad92dce71983d027d10d0124fac20fc1383192b7293c6944b67db4c"
+        }
+      ]
+    },
+    "old_w": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "f3c6c75bdd2c7877d42ded0557709a867a49bea7c0371c73ba58302180da7f6e",
+      "shards": [
+        {
+          "member": "states/combined256/old_w-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "78f9d85e9813a52e4daaeb1bcabd626c275c0b70eebeda417ef6ea0ee9a82e1e"
+        }
+      ]
+    },
+    "fd_probe_directions": {
+      "shape": [
+        1104,
+        2
+      ],
+      "raw_sha256": "45675f7db5ca807f459005f575cdbd463b890029bb71533d66aba144d352480e",
+      "shards": [
+        {
+          "member": "states/combined256/fd_probe_directions-00000000.npz",
+          "start": 0,
+          "stop": 2208,
+          "sha256": "2c519c276753c70272c6e22555cbc625f7c3c79c23ec1dc94f24c10c51c405b2"
+        }
+      ]
+    },
+    "old_w_projected_H": {
+      "shape": [
+        1096
+      ],
+      "raw_sha256": "ccddc1c615587703b4e0d9bb433e4bbfc5c86977043bdf7b42dcba6eaa73a485",
+      "shards": [
+        {
+          "member": "states/combined256/old_w_projected_H-00000000.npz",
+          "start": 0,
+          "stop": 1096,
+          "sha256": "d7ba1a326db9371cc36be5c6c8ddec5ed4fae2e514420763b0c693dc0e534cc5"
+        }
+      ]
+    },
+    "new_w": {
+      "shape": [
+        1104
+      ],
+      "raw_sha256": "622cd995f1ddc01756227c80d91f7b5664bd6487b0ce3e0c1b10742f26a41329",
+      "shards": [
+        {
+          "member": "states/combined256/new_w-00000000.npz",
+          "start": 0,
+          "stop": 1104,
+          "sha256": "477419e7984f57d52ab94383490563c7696ba52978ba54bfbed551cc913af361"
+        }
+      ]
+    }
+  }
+}
