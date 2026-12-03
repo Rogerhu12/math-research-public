@@ -99,6 +99,9 @@ def anchor(q,work):
             frame={n:loadarr(v) for n,v in refs.items()}
             t=detail.get('terminal_gradient_arrays')
             gs=loadarr(t['files']['shell_gradient']) if t else None
+            if t and q['kind']=='K12-penalty':
+                frame['parent_contact_gradient']=loadarr(t['files']['contact_gradient'])
+                frame['parent_projected_total']=loadarr(t['files']['projected_total'])
             if t:check(t['x_sha256']==raw(x) and t['d_sha256']==raw(d) and t['W_sha256']==wanted['W_sha256'],
                        'Saved source gradient belongs to a different field')
         else:raise ValueError('Unknown source anchor format')

@@ -148,6 +148,9 @@ class LoadedControl:
         s=full_loaded_spectrum(hs,physical,self.cp,x,self.theta,d,self.p.penalty,self.W,self.p.hessian_step,
                                self.p.gtol,self.ex.pose_branch(x,self.p.end=='sync')['proper_pose'],
                                spring_stiffness=self.stiffness,guard=guard)
+        if s['classification']=='inconclusive_active_set_switch_at_probe' and getattr(self,'refine_contact_switch',False):
+            from contact_source_switch_bound_4f20805d import refine
+            s['same_discrete_field_refinement']=refine(s,self.cp,x,self.theta,d,self.p.penalty,self.W,step,self.p.gtol,guard,full=full)
         s['material_gradient_geometry_sharing']=dict(unique_control_fields=len(keys),
              shared_geometry_traversals=1,matched_requested_fields=len(used),unmatched_requested_fields=fallbacks,
              raw_base_gradient_l2_error=base_error,elapsed_including_full_spectral_check_s=monotonic()-start,
