@@ -123,3 +123,6 @@
 
 
 - [Hong整个正曲率盘、真实边相位与整盘reach](results/positive-spherical-caps-with-prescribed-boundary-mean-an-indexed-phase-and-a-full-disk-reach-bound.md)：作者Thm7大边均曲率双支；真rim指数−n−2；Codazzi–Simons给全盘κ最大由边h控制；同一短测地滚动球Duhamel给完整含边盘reach≥1/B。所有边II相位必须全圈匹配，跨片法球及整球仍未解；旧CNS/DtN不重述成新定理。
+
+
+[原宽腰精确周期等距浸入到全部原指定负肩出口](results/R938-the-original-broadened-waist-has-an-exact-periodic-development-through-the-entire-returned-negative-shoulder.md)：891个有向盒全部通过，真实末t*=.326517005228893；仅改进1D源增长，没有重算旧PDE或残差。
