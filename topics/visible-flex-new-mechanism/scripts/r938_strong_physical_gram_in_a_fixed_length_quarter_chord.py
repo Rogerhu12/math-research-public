@@ -192,6 +192,8 @@ class LatitudeMap:
             raise ArithmeticError("The selected length root is not transverse")
         self.root_slope = Llam
         self.length_residual = mesh.total(a) - goal
+        if np.min(lam) <= 0 or np.any(abs(self.length_residual) > 2e-12 * np.maximum(1., goal)):
+            raise ArithmeticError("Floating root does not resolve the positive quarter-length constraint")
         lt = (Q * self.pt - mesh.total(dot(tau, S[:, :, TV]))[:, None]) / Llam
         self.lt = lt
         ctq = S[:, :, TV] + times(lt, M[:, :, V])
@@ -250,7 +252,12 @@ class LatitudeMap:
             principal = float(np.max(abs(hh) + np.sqrt(np.maximum(0., hh*hh - kk))))
             radius = 1 / principal if principal > 0 else None
             support = float(np.min(-dot(self.X, unit)[good]))
+        strong_tt = self.strong_rank + self.strong_cross**2
+        strong_op = (abs(strong_tt) + np.hypot(strong_tt, 2 * self.strong_cross)) / 2
         return dict(
+            maximum_relative_Gram_operator_norm=float(np.max(strong_op)),
+            minimum_relative_Gram_determinant=float(np.min(dot(self.perp, self.perp))),
+            physical_determinant_identity_error=float(np.max(abs(area**2-dot(self.perp, self.perp)))),
             true_position_relative_Gram_max=[float(np.max(abs(v))) for v in (E-1, F, G-1)],
             two_strong_rows_max=[float(np.max(abs(v))) for v in (self.strong_cross, self.strong_rank)],
             independent_Gram_identities_max=[float(np.max(abs(E-1-self.strong_rank-self.strong_cross**2))),
