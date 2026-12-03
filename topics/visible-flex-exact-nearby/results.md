@@ -624,3 +624,5 @@
 - [R360. 两个真实宏幅侧的完整物理线性拼接为Fredholm](results/R360-full-physical-linear-matching-of-the-actual-macroscopic-sides-is-Fredholm.md)：左准确小除数graph域、右定独立height全帽；top↔root两方向紧性由真R357/严格正内正则付清，剩余主符号为(gL−gR)−(kL+kR)J，全部finite/mean/period保留。未消实际移动余核，未授非线性零。
 
 - [R361. 同一真实宏幅member消其移动有限余核](results/R361-one-actual-phase-fixed-member-controls-its-moving-finite-cokernel.md)：早负窗C^k且无任何C^(k+1)开段的实际径向metric使所有真对偶switching Lie字消失，sqrt(a″)先剥离phase；辅助真实短轨道/精确holonomy/全频Wronskian迫同一个初covector为零。全物理period图上稠密，R360同一背景有限增广线性onto；未给非线性半径或旧差额纠正。
+
+- [R362. 同一有限强度真负带的固定握区与大法球](results/R362-finite-exact-negative-belt-with-a-fixed-open-grip-and-large-normal-balls.md)：κ=.30、w=.70恒弧卵腰的真实全非线性带，闭H含内部且diam>1.978，偏心半弧度相位的whole-set held≥.55；crop|s|≤10/3全材料对双侧面法球.40，靠延拓s±5与严格凸水平切片的全签法偏移嵌套闭证。仍缺真实闭帽/转肩接合及跨帽全体tube/D。

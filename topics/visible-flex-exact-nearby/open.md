@@ -171,3 +171,5 @@ ASQ28：真实C⁻¹ZB与T_F⁻¹按原序，927自然列只在输出取权；�
 3. **正耦合继续同一全图。** R288/308全32stable与97:100四真自然输入、R319新GΓ/T97四真有符号行整joint<.967338，原99入有限后补<.062269，原99仍保完整双反馈。R292原signed c³²联合负传播只续未完成格，其内已有−P_FhG不得另加R322。原G的R284尾不能替新图；完整新GΓ的CG全部natural、近中原频、独立selected height一次、两mean、反向low仍各按真算子结算。
 4. R276全正unforced t1与R282小H8根紧图/有限readout continuum保原scope；Γ1/Γ2是无限indexed设计，有限纤维不等固定metric，也不给单值连续弧。真正全core/参数与未知高入口、非线性同态迭代和连续选择继续。
 5. 最终ν*/Γ*/η/metric仅一次冻结，Robin/scalar/phase/normalizer/高腰/两mean/位置period/frame/两regular cap须同解；再消费原geometry同η0全core+caps C0≤1e−4及|δν|≤1e−5，交README全部C²精确闭族/H内部逐点固定/held/δE/reach。只有全标准实际完成才收尾。
+
+R362：真恒弧带已付H/held/法球.40；续做混合BVP转肩、普通帽及全闭tube/D，不用非解析腰的CK。

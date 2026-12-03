@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–361。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–362。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -58,3 +58,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R360](results/R360-full-physical-linear-matching-of-the-actual-macroscopic-sides-is-Fredholm.md) 已把R359左返回与同一正侧metric的R353定高右帽真正组成Fredholm线性匹配：两方向根—正缝交叉项紧，物理另一迹的主符号为(gL−gR)−(kL+kR)J且严格椭圆。它保有有限kernel/cokernel与所有标量行；当前待消的正是这个随真背景移动的有限余核，而非再固定一套读数假设满秩。局部线性性质不使既有非线性差额自动落入像。
 
 [R361](results/R361-one-actual-phase-fixed-member-controls-its-moving-finite-cokernel.md) 已消“固定有限读数不能控制移动余核”的缺口：同一真正宏平腰、精确phase、完整首系数避格的member，其真waist/compact metric differential在整个period-compatible物理pair稠密。有限实际列因此杀掉该member的R360约化匹配余核并给有界线性右逆。证据使用有限高径向正则的nowhere更高正则控制、真实strip对偶、全Lie字与辅助光学矩，不假定全幅analytic Fredholm族。真正剩余项为含所有off-shell行的适用非线性逆、实际残差所在像半径或有受控费用的完整继续，继而同解几何移交。
+
+[R362](results/R362-finite-exact-negative-belt-with-a-fixed-open-grip-and-large-normal-balls.md) 换入真正有限振幅的恒圆弧腰：同一实际κ=.30负带已同时给闭固定H直径>1.978、held≥.55和全belt–belt面法球.40。固定片在负区而非极帽，故将来正帽无需平极。但腰非解析，不能直接沿旧解析Cauchy越根；需要真正混合边值转肩与完整普通正帽。若全部新点|z|≥.55、D<9.8且闭体reach≥.03D，则这些已付指标可直接移交。所需全闭Cauchy匹配与cap相关所有法球比较仍开。
