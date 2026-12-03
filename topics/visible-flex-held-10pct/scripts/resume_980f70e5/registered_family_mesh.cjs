@@ -11,9 +11,14 @@ function binaryFraction(x){
  return p>=0?[n<<BigInt(p),1n]:[n,1n<<BigInt(-p)];
 }
 const qa=(a,b)=>[a[0]*b[1]+b[0]*a[1],a[1]*b[1]],qs=(a,b)=>[a[0]*b[1]-b[0]*a[1],a[1]*b[1]],qm=(a,b)=>[a[0]*b[0],a[1]*b[1]];
-function exactOutward(vertices,f){
+function exactOutwardDeterminant(vertices,f){
  const q=f.map(i=>{const v=vertices[i];return [binaryFraction(v.base[0]),binaryFraction(v.base[1]),qa(binaryFraction(v.base[2]),binaryFraction(v.marker_z_offset))];});
- let z=[0n,1n];for(let i=0;i<3;i++)z=qa(z,qm(q[0][i],qs(qm(q[1][(i+1)%3],q[2][(i+2)%3]),qm(q[1][(i+2)%3],q[2][(i+1)%3]))));return z[0]>0n;
+ let z=[0n,1n];for(let i=0;i<3;i++)z=qa(z,qm(q[0][i],qs(qm(q[1][(i+1)%3],q[2][(i+2)%3]),qm(q[1][(i+2)%3],q[2][(i+1)%3]))));return z;
+}
+function exactOutward(vertices,f){return exactOutwardDeterminant(vertices,f)[0]>0n;}
+function faceDiagnostic(mesh,stateIndex,faceIndex){
+ const st=mesh.states[stateIndex],f=mesh.faces[faceIndex],vs=f.map(i=>st.vertices[i]),[a,b,c]=vs.map(v=>v.xyz),ab=b.map((x,i)=>x-a[i]),ac=c.map((x,i)=>x-a[i]),n=[ab[1]*ac[2]-ab[2]*ac[1],ab[2]*ac[0]-ab[0]*ac[2],ab[0]*ac[1]-ab[1]*ac[0]],exact=exactOutwardDeterminant(st.vertices,f);
+ return {schema:"HELD10-FINITE-FACE-DIAGNOSTIC-v1",time_exact:st.time_exact,state_index:stateIndex,face_index:faceIndex,face:f,labels:f.map(i=>mesh.labels[i]),vertices:vs,exact_split_determinant:family.word(...exact),floating_local_cross:n,floating_local_cross_dot_position:n.reduce((q,x,i)=>q+x*a[i],0),edge_lengths:[Math.hypot(...ab),Math.hypot(...ac),Math.hypot(...c.map((x,i)=>x-b[i]))],scope:"Exact determinant of the stored binary coordinates with split marker height; this diagnoses the finite triangle only."};
 }
 function chartCode(l){if(l.side==="equator")return 0;const s=l.side==="south"?-1:1;return s*(l.angular_index<0?3:l.chart==="r"?1:2);}
 function render(mesh,exactFlatRadius){
@@ -23,8 +28,8 @@ function render(mesh,exactFlatRadius){
  marker_definition:family.markerDefinition(),exact_flat_radius:exactFlatRadius,north_rings:mesh.rings.filter(x=>x.side==="north").map(({chart,coordinate_exact})=>({chart,coordinate_exact})),files:[],axes:[],scope:"Finite samples of the registered continuous family. Split z_base plus marker_z_offset preserves the local marker graph. Triangles and five times do not replace whole-domain continuous certificates."};
  const files=[];for(let k=0;k<5;k++){
   const st=mesh.states[k];if(st.vertices.length!==mesh.labels.length)throw Error("Different material labels");
-  for(const f of mesh.faces){const [a,b,c]=f.map(i=>st.vertices[i].xyz),cross=a[0]*(b[1]*c[2]-b[2]*c[1])+a[1]*(b[2]*c[0]-b[0]*c[2])+a[2]*(b[0]*c[1]-b[1]*c[0]);
-   if(cross<=1e-18&&!exactOutward(st.vertices,f))throw Error("A finite preview face is not strictly outward");}
+  for(let fi=0;fi<mesh.faces.length;fi++){const f=mesh.faces[fi],[a,b,c]=f.map(i=>st.vertices[i].xyz),cross=a[0]*(b[1]*c[2]-b[2]*c[1])+a[1]*(b[2]*c[0]-b[0]*c[2])+a[2]*(b[0]*c[1]-b[1]*c[0]);
+   if(cross<=1e-18&&!exactOutward(st.vertices,f)){const error=Error("A finite preview face is not strictly outward");error.face_diagnostic=faceDiagnostic(mesh,k,fi);throw error;}}
   const lines=["ply","format ascii 1.0","comment finite registered material samples; t="+k+"/4","comment exact local z is z_base plus marker_z_offset; merged z is for standard viewers",
   "element vertex "+mesh.labels.length,"property double x","property double y","property double z","property double z_base","property double marker_z_offset","property uint material_id","property char chart","property double material_coordinate","property short angular_index","property uchar marker_id","property uchar axis_id",
   "element face "+mesh.faces.length,"property list uchar int vertex_indices","end_header"];
@@ -90,11 +95,14 @@ function run(recipePath,outPath){
  if(!provider||JSON.stringify(provider.identity)!==JSON.stringify(EXPECTED))throw Error("Provider fixed-field identity mismatch");
  if(!family.same(provider.exactFlatRadius,r.exact_flat_radius))throw Error("Provider changed exact cuff");
  if(provider.closure_certificate_sha256!==r.closure_certificate.sha256)throw Error("Provider not bound to its actual closure");
- const mesh=family.meshStates(provider,r.north_rings,r.angular_count||96,marker),z=render(mesh,r.exact_flat_radius);fs.mkdirSync(outPath,{recursive:true});
+ const mesh=family.meshStates(provider,r.north_rings,r.angular_count||96,marker);fs.mkdirSync(outPath,{recursive:true});
+ const cacheBytes=Buffer.from(JSON.stringify(mesh)+"\n"),cacheGzip=require("node:zlib").gzipSync(cacheBytes),cache={schema:"HELD10-FINITE-MESH-CACHE-v1",file:"finite-mesh-states.json.gz",sha256:sha(cacheBytes),gzip_sha256:sha(cacheGzip),recipe_sha256:sha(recipeBytes),writer_sha256:sha(fs.readFileSync(__filename)),family_sha256:r.family_source_sha256,vertices:mesh.labels.length,faces:mesh.faces.length,scope:"Already evaluated finite points and fixed material labels; reusable for triangle diagnostics without any new original-field solve."};
+ fs.writeFileSync(path.join(outPath,cache.file),cacheGzip);fs.writeFileSync(path.join(outPath,"finite-mesh-cache.json"),JSON.stringify(cache,null,2)+"\n");
+ let z;try{z=render(mesh,r.exact_flat_radius);}catch(error){const failure={message:String(error.message),cache,face_diagnostic:error.face_diagnostic||null};fs.writeFileSync(path.join(outPath,"finite-mesh-failure.json"),JSON.stringify(failure,null,2)+"\n");console.error(JSON.stringify(failure));throw error;}
  for(let i=0;i<z.files.length;i++){const x=z.files[i];fs.writeFileSync(path.join(outPath,x.name),x.content);z.report.files[i].sha256=sha(Buffer.from(x.content,"ascii"));}
  const m={...z.report,registered_recipe_sha256:sha(recipeBytes),registry:r,source_sha256:sha(fs.readFileSync(__filename)),closure_certificate_sha256:r.closure_certificate.sha256,provider_sha256:r.provider.sha256,
  preview_error_ledger:typeof provider.previewErrorLedger==="function"?provider.previewErrorLedger():{scope:"Floating preview evaluations are not claimed to be rigorous vertex enclosures. Consume the original continuous proof separately."}};
  fs.writeFileSync(path.join(outPath,"mesh.json"),JSON.stringify(m,null,2)+"\n");return m;
 }
-module.exports={EXPECTED,COMPONENTS,registryShape,verifyClosure,positiveExactArcWidth,render,run};
+module.exports={EXPECTED,COMPONENTS,registryShape,verifyClosure,positiveExactArcWidth,exactOutward,faceDiagnostic,render,run};
 if(require.main===module){const [recipe,out]=process.argv.slice(2);if(!recipe||!out)throw Error("Usage: registered_family_mesh.cjs COMPLETE_RECIPE.json OUTDIR");const z=run(recipe,out);process.stdout.write(JSON.stringify({files:z.files,vertices:z.vertices,triangles:z.triangles,closure:z.closure_certificate_sha256})+"\n");}
