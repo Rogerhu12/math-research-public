@@ -55,7 +55,7 @@
     },
     {
       "path": "scripts/r938_develop_one_fixed_dirichlet_family_and_reclamp_the_five_returned_spheres.py",
-      "blob": "d248e60e3cd3b56e4c8696c7e800ad871a55bc2f"
+      "blob": "24059349c7b17ae979d9ae419489162856406668"
     }
   ],
   "axis_config": "computations/hairpin-three-spindles-full-registered-torsion-20261203.json",
