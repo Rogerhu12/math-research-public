@@ -1,0 +1,12 @@
+{
+  "indexes": {
+    "full_section": {
+      "completed": 556,
+      "contract_sha256": "6fb440ac6102b944891bc3bf6d6a5e76381484a8bd2aa2f4018b2d59064be144",
+      "path": "states/blocks/full_section/index.json",
+      "sha256": "5d7d649441f859d1db3c0c7a31edcc19f3a9806a9877f172324cb8c4bd2aa047",
+      "total": 556
+    }
+  },
+  "schema": "q151-fold-block-bank-v1"
+}
