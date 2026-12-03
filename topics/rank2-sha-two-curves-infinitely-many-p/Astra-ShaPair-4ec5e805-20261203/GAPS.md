@@ -188,3 +188,9 @@ R13 对两条原曲线的充分大惰p，在每个h证明原完整Robert系统�
 实际权一Robert KS在每个有限深度真为基；对四个固定已知有理点规定的共同Kummer–Chebotarev类，每个辅助q的单个原导数已取得该曲线全部J_h。事前选q不使用未知Sha类。若原取值p估价为v<h，则原通常主部有限，且log_p|Sha[p∞]|=v−r，r为全MW格在原局部点格中的指数估价。
 
 这未提供无穷研究p的任何非零，不能把Chebotarev辅助q的正密度误当研究p的正密度。BB2509.13894v2的秩零TNC确可保原投影order与模p^h增广；准确对象接口与尚欠reader非零见 notes/literature-bullach-burns-original-order.md。
+
+## R15 与最新协作量
+
+R15 原字面交叉值 U=R219(div R137)=ε^(−48h(−30003)h(120012))，原[i]旋转项为1，每p log U非零。原双平移BKT指标1值=−(1−p⁻²)logU；单源项由次数零各自消失，原偶指标双平移值由奇偶恒为零。该原非零尚无到目标低jet/单导数的有效箭头，三个节点仍未完成。
+
+最新 #16 固定Cartier函数包括O处全纯常数已经付清；#14 R27原中央二阶Cauchy与最高临界Mellin仍不同轴。主会话已读R27，正核中央η_m处原cofactor的有限深度内容和local reader的真实损失。两批全局逐对象更新见 notes/GAPS-supplement-r21-r24-r2037-r2042.md 与 notes/GAPS-supplement-r25-r27-s14-r2046.md；R14先例范围见 notes/R14-R35-precedent-audit.md。

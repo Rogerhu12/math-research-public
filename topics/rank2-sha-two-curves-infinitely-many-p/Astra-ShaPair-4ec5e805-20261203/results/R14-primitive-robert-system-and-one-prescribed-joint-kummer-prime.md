@@ -2,6 +2,8 @@
 
 **已证明；主目标未完成。** 原权一系统自身在每个有限深度为基。只凭四个已知有理点即可规定正密度的共同辅助素数；每个这样的辅助素数分别取得两条原曲线完整的第一导数理想。研究素数 p 的无穷非零仍须另证。
 
+母题 [R35](../../../rank2-sha-infinitely-many-p/results/R35-single-auxiliary-prime-and-strict-mordell-weil-line.md)（2026-11-12，公开导入提交 033f0dc920ffcd4c9ba773d90cbf0b2bc54b6c36，blob bc308a2b7f179a3aaeb6ed5a1977b426e47d1208）已在 E:y²=x³−17x 的 ordinary 单曲线场景证明严格 MW 线预选辅助q、逐q完整第一理想与 r+t 账单。本文新增适用范围是两原 E137/E219、惰p、四点共同q，以及实际权一 Robert KS；不把此前机制或账单泛称首次。根会话已全文核读 R35；详细查重见 ../notes/R14-R35-precedent-audit.md。
+
 ## 1. 事前由四个原标记点定义共同辅助素数
 
 固定每条 $E_d/\mathbf Q$ （$d=137,219$）上两个独立有理点 $P_d,Q_d$。设 $K=\mathbf Q(i)$，$F=K(\sqrt{30003})$，$O=\mathbf Z_p[i]$，$A_h=\mathbf Z/p^h$。对充分大的惰素数 $p$ 和任意 $h\ge1$，有正密度的有理素数 $q$ 同时在 $F$ 和两曲线的 $p^h$-分点域完全分裂，使得对两条曲线，各自两个标记点的 Kummer 类在
