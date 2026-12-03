@@ -19,7 +19,7 @@ $$
 
 1. 在无穷多个普通分裂 $p$ 上，证明两个原 Katz 整级数中至少一个的中心阶为二。这在分裂素类上与通常主部有限等价。或者，在无穷多个惰 $p$ 上，证明至少一个原中央 Cauchy 平均 $I_{*,F_{\theta,d}}$ 非零。后者只要求特征零非零，容许任意有限的 $p$ 进估价。[#17 R9](../Astra-ShaPair-4ec5e805-20261203/results/R9-ordinary-integral-katz-ratios-and-cross-weight-central-squares.md)、[#17 R16](../Astra-ShaPair-4ec5e805-20261203/results/R16-central-cauchy-slopes-and-the-original-usual-selmer-group.md)
 2. 对两源联合判据，若原配对 $\mathcal P_p(C,Z)$ 在无穷多个惰 $p$ 具有总次数至多六的非零系数，或 $Q_p=(\mathcal P_p/C)|_{C=0}$ 有次数至多五的非零系数，就得到 (G)。两条曲线同时有正的可除余秩会使这两段系数全部为零。原纯三次项单独非零是更强的充分条件，会使该素数上两条通常主部都有限。[R20](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)、[R23](results/R23-the-actual-cyclotomic-normal-derivative-of-the-mixed-tate-pairing.md)、[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)
-3. 对固定 $U=\epsilon^{-15360}$ 的路线，须证明原两源次级类在无穷多个研究素数上非零。即使同一研究 $p$ 上已给原张量因子的非零 Beilinson–Flach 类，仍须比较**两个不同源的传输之差**与这个类。若一条固定有理单位给出该差的跨 $p$ 实现，且所有比较标度已证非零，则可用一个真正的非零特化判该单位非零。仅在同一维空间中为每个 $p$ 选择比例不能提供此结论。[R17](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)、[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)、[#17 R18](../Astra-ShaPair-4ec5e805-20261203/results/R18-original-beilinson-flach-intersection-and-cross-unit.md)
+3. 对固定 $U=\epsilon^{-15360}$ 的路线，须证明原两源次级类在无穷多个研究素数上非零。即使同一研究 $p$ 上已给原张量因子的非零 Beilinson–Flach 类，仍须比较**两个不同源的传输之差**与这个类。若一条固定有理单位给出该差的跨 $p$ 实现，且所有比较标度已证非零，则可用一个真正的非零特化判该单位非零。R31 已给这个差在 $H^1/\ker\beta_c$ 中与选择无关的定义，且在 $\chi_D(p)=1$ 的惰素情形确定了核的 Solomon $p$-单位生成元。仅在同一维空间中为每个 $p$ 选择比例不能提供此结论。[R31](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)、[R17](results/R17-exact-weil-evaluation-of-the-two-original-robert-divisors.md)、[R26](results/R26-global-massey-products-of-the-original-normal-and-central-cubic.md)、[#17 R18](../Astra-ShaPair-4ec5e805-20261203/results/R18-original-beilinson-flach-intersection-and-cross-unit.md)
 
 截至上述比较，仍没有无限研究素数集合满足其中一项。固定 $p$ 后变化有限阶特征、权、射线辅助素数或除点深度的无穷性，各自保留原有量词。
 
@@ -220,6 +220,31 @@ $$
 
 ## 原整Robert类与规范的两轴差
 
-[R28](results/R28-two-normalized-diagonal-classes-and-the-usual-shafarevich-tate-groups.md)及[原整系统比较](results/R28-original-integral-robert-system-and-quadratic-anticyclotomic-moment.md)在所列正则普通素类给真实BSV类的精确参数除法，正规化中心非零恰等价通常主部有限；完整二变量Robert系统与固定AH平滑类相差整单位。已不缺这两个实际类的识别，仍缺两个原二次加权反圆分Kummer范数在无穷研究素数处不同时消失。
+[R28](results/R28-two-normalized-diagonal-classes-and-the-usual-shafarevich-tate-groups.md)及[原整系统比较](results/R28-original-integral-robert-system-and-quadratic-anticyclotomic-moment.md)在所列正则普通素类给真实BSV类的精确参数除法，正规化中心非零恰等价通常主部有限；完整二变量Robert系统与固定AH平滑类相差整单位。这一纯AH整比较、通常无限时U³整除和首层二次矩现已扩至全部充分大普通分裂p（c78ffd02f37989ad0b5a2bdd8782634534833016）；BSV类等式仍限所列正则素类。已不缺这两个实际类的识别，仍缺两个原二次加权反圆分Kummer范数在无穷研究素数处不同时消失。
 
 [R31](results/R31-two-one-sided-global-primitives-and-the-solomon-derivative-of-the-cross-unit.md)证明两真实单源圆分杯积在全部形式深度都有全球primitive，并将其中心差唯一地放在 $H^1(K,L(1)\chi_D)/\ker\beta_c$。在 $\chi_D(p)=1$ 的惰素，这个商以原 $U$ 为基，核线由同一圆分单位系统的Solomon导出p-unit给出。原纯三次项就是这个规范差的Bockstein。已经不缺primitive的存在、模范数线的唯一性或固定U的非零Bockstein；缺的是该规范差在无穷p非零，或其与一个固定非零有理单位的跨p实现比较。同一中心primitive加相同BF类不能改变此差。
+
+
+## 最新原始比较和它们覆盖的素数
+
+[R27](results/R27-exact-finite-local-quotient-and-the-original-pairing-at-seven-and-eleven.md) 的实际有限局部商在 $7$ 给 $[C^3]\mathcal P\ne0\bmod7$，在 $11$ 给 $[CZ^3]\mathcal P\ne0\bmod11$。它们是两个固定研究素数上的系数。若用其中一个判定假设中的有理下降类非零，须在该素数验证同一条全局比较适用。
+
+[#17 R22](../Astra-ShaPair-4ec5e805-20261203/results/R22-derived-original-beilinson-flach-class-and-mixed-hom-heights.md) 在 $p$ 分裂于 $K=\mathbf Q(i)$ 且 $\chi_D(p)=-1$ 时，从两个原权二形式的 Beilinson–Flach 类给出非零的全局类 $\lambda_p[i]\phi\,s_J\in H^1(\mathbf Q,\operatorname{Hom}(V_{137},V_{219}))$，其中 $J=\mathbf Q(\sqrt{-D})$。其在四个已知点上的混合高度在嵌入的 $\overline{\mathbf Q}$ 上线性独立。这是一个实际的交叉变形，所覆盖的素类包含 R28 的全部普通正则素类。
+
+在 R28 选择的两个权一特征点，$g,h$ 均为 $p$-正则，且各自唯一可能的实二次诱导域 $\mathbf Q(\sqrt{137})$、$\mathbf Q(\sqrt D)$ 均在 $p$ 惰。Bellaïche–Dimitrov 定理 1.1 给这两个最小驯水平的特征曲线芽到权空间的映射为 étale。已有的高斯 CM 族因此给出各自整个形式芽。在两个诱导族的张量积中，具有相同共轭选择的 $(1,1),(j,j)$ 两行与具有相反选择的 $(1,j),(j,1)$ 两行组成两个全芽上的 $G_{\mathbf Q}$-稳定直和项。这是两个同一二次域诱导表示的 Mackey 分解。R28 的两个原椭圆因子分属这两个直和项，交换 $h$ 的稳定化只改变行的标记。将此分解与 $f$ 的任意形变作张量仍是直和。每个实际权切向在这两个直和项之间的扩张类因而为零；改变基底只添共边界。由此，#17 R22 的非零 Hom 类不能作为 R28 任一这样的特征曲线权切向。进一步利用它需要另一个保留真实原行与局部条件的几何比较。[Bellaïche–Dimitrov, Duke Math. J. 165 (2016), 245–266](https://doi.org/10.1215/00127094-3165755)
+
+[#17 R23](../Astra-ShaPair-4ec5e805-20261203/results/R23-original-normal-coefficients-from-fixed-horizontal-taylor-functions.md) 进一步将原六个法向系数写成固定特征零函数 $J_{d,i}(z)$ 的 Taylor 系数的明确收缩。共同的移动竖直截面已消去，所取 Taylor 次数仍含 $p$、$p^2-1$，完整收缩须先在整数格上求和再归约。缺口是原收缩在无穷研究素数上非零。
+
+[#14 R41](../Astra-TwoSha-421b40c0-20261203/results/R41-p-new-crossed-theta-differential-and-middle-residue.md) 的真 $p$-新微分在中环支有精确非零留数，其他支仍可补消至原 $I_*$。[#14 R42](../Astra-TwoSha-421b40c0-20261203/results/R42-singular-weight-isogeny-lift-and-discriminant-hecke-defect.md) 的同源对应确定了判别式的偶壳校正，导数中的其余对数项仍参与原平均。这两条都没有推出原 $I_*$ 的非零性。
+
+## R29、R32–R35：最新实际对象与尚缺的非零
+
+[R29](results/R29-the-original-cyclotomic-cubic-and-the-two-signed-quadratic-coefficients.md)给原纯三次项与两个原signed二次列外积的估值相等，两个sign共用同一整单位归一。精确Manin求和与PR整主猜想、无有限子模已证明7、11上两曲线四个usual primary groups均为零。这是有限两个素数；用小素数判某个跨p固定实现非零，仍须证明同一全局实现确在该素数适用。
+
+[R32](results/R32-integral-two-point-bloch-distribution-for-the-original-smoothed-cup.md)给固定三有理函数的两独立除点纤维整Bloch分布，统一分母不随p、层或点阶变化。其完整边界包含原杯积和两个moving项。两个moving项的共同积是固定U的变点卷积，各自的H因子仍在，不能由共同积直接替换整个次级类。
+
+[R33](results/R33-the-original-normal-as-the-valuation-of-a-canonical-imaginary-quadratic-p-unit.md)在η(p)=−1的惰支构造唯一的全局两正二维盘primitive中心差。原法向Q(T)等于固定J=Q√−30003的反p-unit除子估值乘必非零的Gross对数；该支的纯实单位U既无竖直估值也有零圆分Bockstein。待计算的是前六个真实估值系数的跨p非零。
+
+[R34](results/R34-the-original-two-variable-cofactor-and-one-prime-quadratic-product.md)在全部充分大普通分裂p把实际原global class识别为整微分矩阵的signed maximal minors。usual Sha[p]非零迫所有原残余二次项分别消失，不抹去高余维项。单π核的精确范数及Euler算子的可逆性给单barπ²除点群上的三个原二次加权乘积皆为p幂。任一非幂足以推出整个usual primary group零；这是强于仅有限性的modp充分判据，尚未证明在无穷p触发。原特征零二维低阶条件仍保留。
+
+[R35](results/R35-the-original-cubic-as-two-ramified-hilbert-measures.md)在p≡−1 mod20·137·219的固定正密度素类，把原C³精确写为两个实际moving Hilbert测度的annulus积分。600系数、完整CM twist及第二边的Norm(u)均保留。真正半线性反对称使所有深层环带模p为零，只余非Fp残余斜率的level2双测度差，权由首Witt有限对数明确给出。固定图交数U^600被完整vertical项U^−600抵消；尚未证明剩余积分在无穷p非零。若把其模p值降到固定单位的Fermat商，仍须单独证明所需无穷非Wieferich性质，不能把它当已知。
