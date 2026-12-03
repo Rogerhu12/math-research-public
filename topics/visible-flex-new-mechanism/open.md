@@ -200,3 +200,6 @@ d1c813已核新.11和原.06两形的全局nearest normal graph及全部mixed短�
 ### 2026-12-03：联设计实返后补全真实余环与表示误差
 
 新36d6811/c7a1a4a6均有完整真实存态：两肩优化有降，全部定量标仍远。下一完整analytic外annulus物理叶/H接实际58896e6；同时继续自由shape，使改区曲率和真相位量一起降。7.687e−5保护控制是数值表示误差，接近1e−6前必须恢复真Hermite/Frenet并全域估误差；不把同理论g上近似frame当成功。
+
+
+完整真实外域首计算：source edef28abacf8a9b6bc4bfd6d8f91deff039e150b、cfg61126ef8088e690b8bbe36da0c78818fce6a8455、workflow3fbcbe14fc505f58be2b41dc8798a0089310a683。root全文核，cap旧整体/exact最终独核；原2e45闭合盒上阶30真Frenet逐新缝定址，完整KKT投影与二环有向link，全部正则PL容量与21整叶全phase Q/AC。保存投影/切网/H/叶实际态，真曲面离散误差未证，不能把有限PL门当全连续Gram。下一读实际返回再改形状或叶，禁重旧22fit。
