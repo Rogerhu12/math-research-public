@@ -21,3 +21,5 @@
 - 2026-12-04（台北）：R6推5e8a78d。R7逐核权四CM导子与Jin–Ma–Ono–Soundararajan已刊Lemma2.1，从两切锥不同根模得固定非零结式；Nakayama给联合局部理想余长四，删人工行后仍四。明确中央高除性不直接改变首共同余核。继续原整mixed读数与深层提升。
 
 - 2026-12-04（台北）：R7经非快进重推3cc759c。R6补充核对全局紧环面向量在整个形式盘的标量作用及Hsieh双线性局部公式；相位是两个numerator间的二倍导子差，5处明确共用分量。固定u在全部中央权取两原系数最小赋值，仍无跨p非消失。
+
+- 2026-12-04（台北）：R6补充推67a9280。R8根审原文Tsuji整PD分裂与零节D_p、整Coleman普遍提升、Hopkins–Gross的真framed变形动作；用实际Gaussian étale isogeny及Kodaira–Spencer次数因子独立证明角色。原有限线先在ordinary base进(p,t^p)，再进p倍PD环，故J≥p也保留一层p。只登记实际matched系数，未将其误作Smith余核。

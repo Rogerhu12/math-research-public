@@ -21,3 +21,5 @@
   [R6 补充：同一固定映射的全部中央权](results/R6-supplement-the-same-fixed-map-at-every-central-weight.md)。保留两个 numerator 的完整双线性相位，在所有正中央权同时实现最小赋值；同一个 u 兼容二次端点，例外素集不随权变化。
 
 - **R7（已证明，中间结果）**：[两个原惰素块的四维共同余核](results/R7-original-pair-of-inert-blocks-with-four-dimensional-cokernel.md)。原权四 CM 临界值的已刊不等式给两二次切锥无共同直线；两原 p² 块的联合模 p 余核准确为四维，保留删去补行的秩变化。原 signed 中央位置落在其联合像内，不能把这些位置的高除性直接当成余核障碍。
+
+- **R8（已证明，中间结果）**：[原局部整单位的真实 mixed 读数](results/R8-integral-mixed-readouts-of-the-original-local-units.md)。在完整原整局部格上构造带准确特征的Tsuji零截面算子，原有限Kummer线再给一层p，含J≥p。因而四个匹配位置的原raw系数有至少s_d层，通常无限时整条数字交换置换均有p⁴整除。未把这些单格当成联合余核投影。
