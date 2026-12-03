@@ -61,3 +61,5 @@ R343已严格证原bf5e固定对数极段的G有第四谐波；约6e−12上界�
 宽图47194161338已把局部曲率峰支付回接近10/D，幅度样比.20391981，但共同g差.01415744。R1182与exact-nearby/R342的全局法管条件可直接复用：真实统一support>rho且|κ|<1/rho给reach≥rho；当前support .250149尚低于.1Dsample，不用 sampled pair upper充当该下界。新增fixed-clock源对同一实际参考的固定g做ABC全量测试，同时仍运行放开g的真正设计与腰外h自由度；详见[输入与实回执](notes/2026-12-04-bbc97128-wide-body-and-frozen-metric.md)。
 
 完整径向P程序以原wide整图真材料角初始化；显式新径向g在fixed支保持全部系数，design支才变。MA残差须经(R/W)^4放大控制球面曲率缺陷，并另验实际世界积分/角导/帽口。精确发展与uniform W>rho、|κ|<1/rho若实现，已有R1182/R342付法管；当前没有新达标结果。[完整P源和范围](notes/2026-12-04-bbc97128-whole-potential.md)。
+
+第一次同g fixed-clock最终谱.0526868，非收敛；free设计.00909395有降低但支撑坏。wholeP第一次标量/世界输出也诚实失败，世界谱6.498/1.555。新工作分别查精确嵌套起点、保像材料纬、真卷帽参数，及P同一空间发展的有符号角框transport；全部依据原实际工件，见[回执](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)。

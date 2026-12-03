@@ -42,3 +42,5 @@ R1304两个精确宏幅赤道仅是局部输入；固定cos16肩在|ℓ|≤.4的
 同宽输入另启[多纬材料整面](notes/2026-12-04-bbc97128-orbit-pool-scope.md)：去指定腰幅等式，仅保真实端条件；每步在≥97条实际纬上取fullE3八标与包含真帽的整图样径比，ratio.2007/55步。是g自由设计，Dsample下界和法弦upper的方向不变。负帽joint47194892084已返仍失败（soft/moderate谱.17016/.18771），不重细化这两坏图。API核8c136ae8cbbd68e501aa720f491013150ab8c936规则无差异。
 
 新增[完整P=|X|²/2路线](notes/2026-12-04-bbc97128-whole-potential.md)：同wide整图先真角重采样，再显式选g=L²dt²+r²du²；P两jet用真卷帽非解析lift付，三镜闭S2依R1234发展。固定/设计各45步并独立161×192实际空间积分，报world ABC/帽口/环闭合；MA小不冒充world小，采样κ/support不冒充连续界。法管判据复用R1182/R342。API核0c48f24f13b06e44cebe75f2c6c42c1878a202e2双README未变。
+
+[最新实返与续行](notes/2026-12-04-bbc97128-actual-clock-potential-returns.md)：47196206294 fixed谱.0526868（不收敛），design26谱.00909395但support.2370，saddle谱.05271/κD23.27；47196658352多纬最强仍腰，谱.013465/幅比.200475。47198806249 wholeP fixed/design实际world谱6.498/1.555、帽口.02775/.03978，皆失败。已启严格保原六jet嵌套、design26保像重标、orbit三真帽参数自由；P另用signed transport与这两份实际world逐点对照，核准后才把世界行放进LM。API核6d29c44fdbe6bc6a70db50b1b0e8c1ce92a83855根/topic规未变。

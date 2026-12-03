@@ -1,0 +1,91 @@
+name: Visible larger bbc97128 actual angular transport
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128-potential-transport.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_potential_transport.py'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  continue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [fixed, design]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MALLOC_ARENA_MAX: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy scipy
+      - name: Read the actual scalar state and independently developed map
+        env:
+          ARM: ${{ matrix.arm }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input output
+          python - <<'PY'
+          import hashlib,json,os,subprocess,time,zipfile
+          from pathlib import Path
+          if os.environ['ARM']=='fixed':
+              ident=15769554681;sha='7a71d8b3efb065b284b65c712c8e382e0f3fdad6893b7a52e3ada66d2857bb70'
+              expected=['efa7caff3d3321c17b1f854082cafa4f80010b21fd2f57a389931b3c308b8a68','f3c2bb0e875dd9a4cb402091eb88602bf40e7e3f92bd8b8dd4f74a6a2632c485','e97e7eb2212f2bf1aaf9971e7931cb55c8e7298a77318493b17b0150bca2af6c']
+          else:
+              ident=15770194339;sha='64737b58b0076bf3c6d77c5890973effdc6ab0eb35e8eb5c3f3c192056ff8466'
+              expected=['b0311bdfb13de1cee38e95181f083e7d3b63ad00cbff49e54f36f02f6a821f41','f1dbc1ecfa00d9d35ce14d825be2b98edfa97307e026e6c90aac2218b44f0a8e','812e132952244bbf21966a54cf6eb3d4aac1b9611ea138f238846fcbe94b296a']
+          path=Path('input/actual.zip')
+          for attempt in range(6):
+              with path.open('wb') as f:q=subprocess.run(['gh','api',f'repos/Rogerhu12/math-research-public/actions/artifacts/{ident}/zip'],stdout=f)
+              if q.returncode==0 and hashlib.sha256(path.read_bytes()).hexdigest()==sha:break
+              time.sleep(min(5*2**attempt,45))
+          else:raise RuntimeError('actual potential artifact unavailable')
+          with zipfile.ZipFile(path) as z:
+              for name,digest in zip(['initial.npz','solved.npz','developed.npz'],expected):
+                  candidates=[n for n in z.namelist() if Path(n).name==name]
+                  if len(candidates)!=1:raise RuntimeError('ambiguous actual state')
+                  data=z.read(candidates[0])
+                  if hashlib.sha256(data).hexdigest()!=digest:raise RuntimeError('wrong state')
+                  (Path('input')/name).write_bytes(data)
+          print(json.dumps(dict(run=47198806249,artifact=ident,zip_sha256=sha)))
+          PY
+      - name: Compare signed transport with actual world derivatives
+        shell: bash
+        run: |
+          set -euo pipefail
+          script=topics/visible-flex-larger-amplitude/computations/bbc97128_potential_transport.py
+          python "$script" input/initial.npz --jac-check | tee output/initial-transport.json
+          python "$script" input/solved.npz --world input/developed.npz --jac-check | tee output/actual-transport.json
+      - name: Record actual outputs
+        if: always()
+        run: |
+          python - <<'PY'
+          import hashlib,json,os,platform
+          from pathlib import Path
+          import numpy,scipy
+          out=Path('output');out.mkdir(exist_ok=True)
+          rows=[dict(path=str(p.relative_to(out)),bytes=p.stat().st_size,sha256=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()) for p in sorted(out.rglob('*')) if p.is_file()]
+          data=dict(source_commit=os.environ['GITHUB_SHA'],run_id=os.environ['GITHUB_RUN_ID'],attempt=os.environ['GITHUB_RUN_ATTEMPT'],python=platform.python_version(),numpy=numpy.__version__,scipy=scipy.__version__,files=rows,scope='Comparison on immutable actual potential and world fields; no closed embedding or convergence is claimed.')
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          print(json.dumps(data))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: larger-potential-transport-${{ matrix.arm }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30
