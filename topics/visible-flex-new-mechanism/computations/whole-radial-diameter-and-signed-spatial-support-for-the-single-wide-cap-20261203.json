@@ -3,8 +3,8 @@
   "sources": [
     [
       "scripts/r938_enforce_a_whole_sphere_diameter_by_a_physical_radial_map_and_fit_its_shape.py",
-      "7cf721ab95f3f4adffa736b345016b2901575654",
-      "a00f9236232946553144c1f3d2660e654937bca454a67fe267fb63313ab4fead"
+      "894477c5306fe63085983cc4f983a4dc77782864",
+      "0cbf8a5b3b4489d88868a5acc4ff96abae5c121a2215036b2a9156ade395fc5b"
     ],
     [
       "scripts/r938_balance_the_six_actual_Cartesian_ball_proposals_with_real_phase_and_curvature_cuts.py",
