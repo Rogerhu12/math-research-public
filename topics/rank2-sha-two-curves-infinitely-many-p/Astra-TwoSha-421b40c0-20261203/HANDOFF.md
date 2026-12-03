@@ -58,3 +58,5 @@ R4：实际Y*=L_sY保留各非平凡角及稳定子，O(log q)高度，且所有
 R5：以Baker–Silverman统一高度下界、Hadamard和球体积证明实际有界CM包在各自Q张成中的饱和指数为polylog q；p≥q^epsilon时均p饱和。全p圈的指数仍可为p，即使每个p−2子包都p饱和。R4实际提交85b9c754e5aa5a19d81fb1493bbb1736eb84709a。
 
 第二次中断：2026-12-03约14:43（Asia/Taipei）exec-server再次unavailable；R5本地commit847dc85的publish启动报transport disconnected，没有push回执，远端文件404。按根8/17恢复GitHub小文本发表，不冒充terminal pull/push。后续恢复时从此远端状态同步。现在并行检查固定MW行列式与原二阶Mellin的精确互反律，以及全圈的整饱和输入；未证明主目标。
+
+R5实际发表0a9c38b4b6ad5cfab73d30b995d8a6153b501489。R6用全正整数的范数证明首级最优统一高度因子精确等于1（p≥7），等号仅单位根；原点的实际频谱尚无所需额外上界。最新GAPS汇入#17原共同Mellin零阶接口及跨p文献精确边界。

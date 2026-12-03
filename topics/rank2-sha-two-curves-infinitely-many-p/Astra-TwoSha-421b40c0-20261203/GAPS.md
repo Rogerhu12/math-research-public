@@ -1,6 +1,6 @@
 # 两条固定曲线的全局缺口
 
-2026-12-03 06:25 UTC。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
+2026-12-03 06:46 UTC。通常局部条件指由各地 Mordell–Weil 群的 Kummer 像定义的条件。设 $d\in\{137,219\}$，$D_{d,p}=V_p\Sha(E_d/\mathbb Q)$。固定曲线的 $p$-Selmer 群有限，故 $\Sha[p^\infty]$ 是有限群与有限个 $\mathbb Q_p/\mathbb Z_p$ 的扩张，$D_{d,p}=0$ 等价于整个通常 $p$ 主部有限。
 
 ## 完成标准
 
@@ -17,6 +17,10 @@ $$
 2. #16 R4 把同一固定级数的指定系数与两条曲线**权 $p$** 的 $c_p^+(d)=(\Omega_d^+)^{-p}L(\bar\psi_d^p,p)$ 共同整除联系起来，对所有充分大的有理素数都成立。取第三位时，它测试两值是否同时被 $p^4$ 整除。对分裂素，CLS 的通常群结论对选中的任一曲线适用。惰素方面，母题已经给 E137 的权 $p$ 不等式 $v_pc_p^+(137)\ge\dim_{\mathbb F_p}\operatorname{Sel}_p(E_{137}/\mathbb Q)$；现 #17 R3 已在 E219 本身的共轭权 $p$ 分支直接取得同一估值不等式。故选中哪条曲线都可以收回原通常群；惰素上若估值至多 3，余秩偶性与有限商的 Cassels–Tate 交替配对还给整个 $p$ 主部为零。上项 #17 R2 在 $B=1$ 给权 $p^2$，此处独立评价权 $p$。因此原目标若失败，同一固定级数第三位的指定系数在所有充分大的有理素数处都被 $p$ 整除。仍未证明无限多个 $p$ 的该系数突破整除。全素系数同余只约束一个指定系数，还未给固定代数联络全部 $p$ 曲率算子消失。仅取高斯惰素的论证还另有素理想次数 2、在高斯素理想中 Dirichlet 密度零的问题；这条密度说明不适用于已经延伸到全有理素的系数等价。[#17 R3，42f36bc](https://github.com/Rogerhu12/math-research-public/blob/42f36bc9e398705008683eb9579293ca2c53f692/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R3-e219-weight-p-highest-critical-value-bounds-usual-selmer.md) [#16 R4，a92c52d](https://github.com/Rogerhu12/math-research-public/blob/a92c52d358066d9757881ae46aac87788bfc4f96/topics/rank2-sha-two-curves-infinitely-many-p/Astra-2Sha-a091f83b-20261203/results/R4-all-prime-third-digit-from-the-same-series.md) [母题 E137 权 $p$ 原证明](https://github.com/Rogerhu12/math-research-public/blob/f642e762b971e7a0a0263662598cb3d791df063e/topics/rank2-sha-infinitely-many-p/results/R1082-one-highest-critical-value-bounds-the-whole-residual-selmer-group-at-a-supersingular-gaussian-prime.md)
 
 3. #14 R1 已证明固定 E219 权四的真实中央值非零，原始整数 plus 模符号测试为 $8\bmod 3$。完整平滑保留 $n_0^2-n_0$ 的 3 因子。#17 R1 给两曲线四个移动中央值的余有限特征零非消失。这分别消去了固定横向导数和四个指定实际零的障碍。二者均未界定上述随 $p$ 变化的估价。尤其固定权的一个非零代数数在几乎处处为单位，仍须把它传到目标权及原完整局部条件，才能提供所求 $p$。[#14 R1，f642e76](https://github.com/Rogerhu12/math-research-public/blob/f642e762b971e7a0a0263662598cb3d791df063e/topics/rank2-sha-two-curves-infinitely-many-p/Astra-TwoSha-421b40c0-20261203/results/R1-E219-fixed-transverse-nonvanishing.md) [#17 R1，1ecbd4f](https://github.com/Rogerhu12/math-research-public/blob/1ecbd4f50910fb11fa35e72883bd9c035053bb3e/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R1-greenberg-nonvanishing-of-the-four-fixed-central-values.md)
+
+#17 R4、R5 已把 $(d,b)=(137,1),(219,3)$ 的两对全标记原量分别接入真实平方类。设 $\lambda=d/b$、$M=p+1$，对每个充分大惰素和所有 $1\le j\le p-1$ 同时有 $(R_{jM}/p)^2\equiv j^2\lambda^{2j-2}(R_M/p)^2\bmod p$。因此原第一分点行 $H_d/p^2$ 的首位是一个单位乘 $(R_M/p)^2$；短中央权之间的抵消已排除。每个 $p$ 上所有首位仍可能一齐为零，尚无无限个 $p$ 的非零初值。[#17 R4，9aa887d](https://github.com/Rogerhu12/math-research-public/blob/9aa887db97a6011c66de1e1db91734e30c814036/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R4-e219-e3-matched-central-squareclasses-and-original-row.md) [#17 R5，996bf53](https://github.com/Rogerhu12/math-research-public/blob/996bf5314e7d9cdc3a6fe84cf8485fe6117a0d62/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R5-all-short-central-weights-determine-one-square.md)
+
+#17 R6 另构造固定 $L$ 上的一条有理函数 $R_*$，对所有充分大惰 $p$ 为真正范数不变的 Coleman 单位。其原分支上 Mellin 零阶精确等于两个原零阶的最小值；零阶至多三就给至少一个通常群有限。这个充分条件允许二阶或三阶系数在特征零非零而其首位模 $p$ 为零。固定有理函数的范数恒等、非恒定性或局部矩空间有限维度均未给无限多个 $p$ 的三阶上界。尚须独立证明小阶特化，不能仅引用 $R_*$ 的存在。[#17 R6，119d063](https://github.com/Rogerhu12/math-research-public/blob/119d0638ea05bfd790c5c394cc003e88db9a684e/topics/rank2-sha-two-curves-infinitely-many-p/Astra-ShaPair-4ec5e805-20261203/results/R6-one-fixed-rational-coleman-unit-and-minimum-mellin-order.md)
 
 4. #16 R2 已覆盖普通和超奇异两类素数：在共同 CM 除点域的两种符号上读归一化类群 Hom 长度，误差有界且与深度无关；某层小于 $3h$ 恰好检测该曲线整个通常主部有限。#14 已发表的 R2 的共同完整 $p^n$ 除点域精确商着眼于两个原通常群的全部初等因子。其类数下界为
 $$
@@ -38,14 +42,32 @@ $$
 
 母题另一条 Cartan–Heegner 结果使用 **$K=\mathbb Q(\sqrt{-7})$**，变化的是高斯环类角色 $\eta$ 及相应的模形式 $g_\eta$。它给 136 个标记上的原属 Heegner 点在某些大阶 $\eta$ 中非挠。要用于上项，必须提供到 **$D=\mathbb Q(\sqrt{-959})$** 的 $\alpha_q$ 整商的映射、整饱和及非整除信息；单纯特征零高度为正给不出它们。#14 R3 已证明父属点在原整群中为零，且子层原整类在辅助 $q$ 处的所有深度局部化为零。故优先寻找全局整点格、其他地方的精确检出或整余核的界，不继续加深同一 $q$ 进局部测试。[另一属构造的原文](https://github.com/Rogerhu12/math-research-public/blob/f642e762b971e7a0a0263662598cb3d791df063e/topics/rank2-sha-infinitely-many-p/results/R1082-the-original-137-genus-cartan-heegner-point-at-large-gaussian-orders.md) [#14 R3，ea06557](https://github.com/Rogerhu12/math-research-public/blob/ea06557c57e5144bb1f51a340a39d9457b13c80a/topics/rank2-sha-two-curves-infinitely-many-p/Astra-TwoSha-421b40c0-20261203/results/R3-original-genus-class-is-locally-zero-at-q.md)
 
+#14 R4 还在实际同一曲线和环类域中给出 $L_\sigma Y=(\sigma+\sigma^{-1}-2)Y$，完整保持原复特征支撑、稳定子与高度上界量级，却在整商中为零。因而需要能区分指定 $Y$ 与此邻点的算术输入。[#14 R4，85b9c75](https://github.com/Rogerhu12/math-research-public/blob/85b9c754e5aa5a19d81fb1493bbb1736eb84709a/topics/rank2-sha-two-curves-infinitely-many-p/Astra-TwoSha-421b40c0-20261203/results/R4-height-and-angular-inputs-do-not-detect-the-first-integral-class.md)
+
+## 跨素数的几何比较及其适用范围
+
+Qin 关于从一个素数的主部有限推出整个非特征素部分有限的定理 1.3，基域是有限域上光滑簇的函数域；因而不能从本题的 $2$-下降移植至数域。对应的数域结果要求 $\mathcal X$ 为数环上正则、固有、平坦的模型，泛纤维 $X$ 射影且几何连通。定理 1.2、推论 1.3 给差有限群的正合列
+$
+0\longrightarrow\Sha(\operatorname{Pic}^0 X)\longrightarrow\operatorname{Br}(\mathcal X)\longrightarrow\operatorname{Br}(\bar X)^{G_K}\longrightarrow0.
+$
+纯除子 Tate 猜想约束最右一项。取 $X=E_d$ 时几何 Brauer 群已经为零，算术模型的 Brauer 群差有限群恰为原通常 $\Sha_d$；取两曲线乘积，CM 的几何除子结果同样留下左项。Tankeev 2001 定理 0.3 的算术 Brauer 有限性要求 $H^1(\bar X,\mathcal O)=0$，因而 $\operatorname{Pic}^0 X=0$。在算术模型的平坦拓扑上，$\operatorname{Pic}(\mathcal X)/p^n\to H^2(\mathcal X,\mu_{p^n})$ 的余核恰为 $\operatorname{Br}(\mathcal X)[p^n]$。泛纤维的纯除子类满射、算术 Picard 群有限生成均未给这个算术映射的满射。[Qin，正特征定理 1.3](https://arxiv.org/pdf/2012.01681) [Qin，数域定理 1.2 与推论 1.3](https://arxiv.org/pdf/2103.06910) [Tankeev，定理 0.3](https://doi.org/10.1070/im2001v065n02ABEH000330)
+
+Jossen 的 1-motive Tate 定理为两个已给定的 1-motive 辨认 $\operatorname{Hom}\otimes\mathbb Z_p$ 与两个 Tate 模之间的 Galois 同态。原 Selmer 记录扩张 $0\to V_pE\to W\to\mathbb Q_p\to0$，$[\mathbb Z\to E]$ 给的扩张是有理点的 Kummer 类，张量后在完整 $H^1_f$ 中的余核正是 $V_p\Sha$。对任意这样的 $W$，在每个好且异于 $p$ 的素位 $v$，$\det(1-T\operatorname{Frob}_v\mid W)=(1-T)\det(1-T\operatorname{Frob}_v\mid V_pE)$。任意选取扩张均给相同的 Frobenius 特征多项式，所以通常相容性或纯 Tate 张量比较看不见这些扩张类。[Jossen，*On the arithmetic of 1-motives*，定理 6.0.1](https://www.jossenpeter.ch/PdfDvi/Dissertation.pdf)
+
+Kings 的 CM Tamagawa 数定理 1.1.5 识别固定动机子模与 $R\Gamma(\mathcal O_S,T_pE(k+1))$ 的行列式，精确范围为 $k\ge0$，对应 $L^*(\psi,-k)$。原未扭 $T_pE$ 要 $k=-1$，复中心为 $s=1$。同文定理 1.1.7 的 $H^2$ 有限是固定 $p$ 变化 $k$。其一动机与椭圆 polylog 实现并未给中央权二阶的水平结论。[Kings，定理 1.1.5、1.1.7](https://arxiv.org/pdf/math/0003113)
+
+固定秩二有理点行列式 $P\wedge Q$ 在每个 $p$ 的形式对数收缩 $\log_p(Q)P-\log_p(P)Q$ 都非零；这是无需估值界即可传播的算术对象。若能对所选 CM 扭曲建立秩二动机互反律，比较此收缩与原广义 Kato 类并保留非零因子，便会产生水平非消失。Castella 的 Remark 1.3.1 所用 $(P,Q)$ 是完整 Selmer 空间的一组基，不能以点的基先假定余核消失；其大对角类在 balanced 权重才给经典几何循环，$(2,1,1)$ 落在 unbalanced 边界。固定行列式的相关描述在 Darmon–Rotger 是猜想 3.12。[Castella，第 2、6 页](https://web.math.ucsb.edu/~castella/Kato-Schoen.pdf) [Darmon–Rotger，猜想 3.12](https://www.math.mcgill.ca/~darmon/pub/Articles/Research/67.DR2.5/published.pdf)
+
+具完整 étale 基本群截面的 genus-one 挠子给另一全局对象。对正代数秩的 $E/\mathbb Q$，Çiperiani–Stix 定理 A(3) 给 $\operatorname{Div} H^1(\mathbb Q,E)=\operatorname{Div}\Sha(E/\mathbb Q)$，$\operatorname{Div}$ 是最大可除子群。Harari–Szamuely 定理 1.2 将 Albanese 挠子属于前者刻画成相应基本群扩张有连续截面。对 $E$ 的挠子 $X$，几何基本群已交换，几何 Néron–Severi 群无挠，$\mathrm{Alb}_X^1=X$。因而该曲线某 $p$ 主部无限等价于存在周期 $p$ 且有此完整截面的挠子，在正秩下它自动处处可解。若能封住两条曲线共同出现的全部或几乎全部素周期，便会给原目标；精确所需为其补集无穷。目前没有这种界。选定截面后，抽象扩张已是 $\widehat T(E)\rtimes G_{\mathbb Q}$，重新计算该半直积无法辨认几何周期。[Çiperiani–Stix，定理 A(3)](https://web.ma.utexas.edu/users/mirela/CiperianiStix-BashmakovDivSha.pdf) [Harari–Szamuely，定理 1.2](https://www.imo.universite-paris-saclay.fr/~david.harari/articles/bash5.pdf)
+
 ## 外部文献和协作状态
 
-Burungale–Disegni 固定 $p$ 后变化反圆分角色；Tanaka 2611.39345 Thm 1.1 固定分裂的 $p,\ell$，变化 $\mathbb Z_\ell$ 角色；两种结论都未给两条平凡扭曲分量在无限个研究素数的值。Kezuka–Zagier 将 $\Sha$ 余秩与 $p$ 无关列为猜想。已知 $2$ 主部为零无法排除所有充分大奇素上的同时正余秩。正式 RH/Dirichlet–GRH 输入如在后续使用，须指出指定 Lean 提交上的精确定理及假设；现有上述论证不使用它。
+Burungale–Disegni 固定 $p$ 后变化反圆分角色；Tanaka 2611.39345 Thm 1.1 固定分裂的 $p,\ell$，变化 $\mathbb Z_\ell$ 角色；两种结论都未给两条平凡扭曲分量在无限个研究素数的值。Kezuka–Zagier 将 $\Sha$ 余秩与 $p$ 无关列为猜想。[猜想 1(1) 原文](https://people.mpim-bonn.mpg.de/zagier/files/preprints/BSD_Dichotomy.pdf)。已知 $2$ 主部为零无法排除所有充分大奇素上的同时正余秩。正式 RH/Dirichlet–GRH 输入如在后续使用，须指出指定 Lean 提交上的精确定理及假设；现有上述论证不使用它。
 
 Burungale–Castella–Grossi–Skinner 的 Theorem A 在其普通素、Heegner 及主猜想假设下给某个平方自由乘积 $n$ 的系统类非零。其 Corollary A 精确写出第一个非零指标所需的辅助素因子数为 $\max(r^+,r^-)-1$，其中 $r^\pm$ 是完整 Selmer 群两种共轭特征的余秩。指定的一次导数要求 $n$ 只含一个素因子；若某一余秩是 4，全系统仍可非零且先出现于至少三个。Theorem B 的整除指数另要求满射假设。因而一般 Kolyvagin 系统非零不能替代上面指定整属类的素支持结论。[作者论文，第 2–3 页 Theorem A、Corollary A、Theorem B](https://web.math.ucsb.edu/~castella/Kolyvagin.pdf)
 
 本清单以各会话已发表的完整证明为据。#14 负责整属类素支持及固定权横向输入，#16 负责共同全素系数与其横向上界，#17 已完成 E219 的两种原权接口。当前没有已发表结果把任意有限 $S$ 外的选择变为已知非消失。一个无限集还没有构造出来。[#14](https://github.com/Rogerhu12/math-research-public/issues/14) [#16 权重对账](https://github.com/Rogerhu12/math-research-public/issues/16#issuecomment-7369671202) [#17](https://github.com/Rogerhu12/math-research-public/issues/17)
 
-## R5的准确范围
+## 本会最新整性结论
 
-原有界CM包有真polylog饱和指数上界，含缓增样本；原全p圈仍可能在每个p−2子包均饱和时有指数p。零范数的未除Fourier和本来被π整除，除π后的首位才是原加权导数。一般特征零非挠或prime-to-p阶角色的mod p非消失未付此首位。
+R5（0a9c38b4b6ad5cfab73d30b995d8a6153b501489）给原有界CM包的polylog饱和指数和缓增样本范围；全p圈即使所有p−2子包均饱和仍可指数p。R6把只凭首级整深度的最佳统一高度因子精确算为1，只有单位根取得等号。这些缩小高度方法的可用输入范围，尚未给原完整圈的无限素支持。

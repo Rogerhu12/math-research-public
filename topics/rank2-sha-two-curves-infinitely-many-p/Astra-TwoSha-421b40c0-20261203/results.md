@@ -13,3 +13,5 @@
 - [R4：有界高度、角支撑与首级整类的精确分界](results/R4-height-and-angular-inputs-do-not-detect-the-first-integral-class.md)。已证明。实际邻近点保留原谱、反射和高度量级却有全生成元整见证；另给绝对有界高度的整格模型及统一乘子节省界。它不决定原指定属类。
 
 - [R5：实际有界CM属包的整饱和指数上界](results/R5-bounded-original-cm-packets-are-p-saturated.md)。已证明。秩r、点高≤H的样本指数≤v_r^(-1)(2√(H/c))^r，固定包为polylog q；另给全部p−2子样本都p饱和而全圈指数p的精确模型。原alpha_q非零仍未证明。
+
+- [R6：首级整深度的最佳统一高度因子恰为1](results/R6-no-uniform-height-contraction-at-first-depth.md)。已证明。若p^r<2^((p−1)/2)，任何非零普适整除乘子都不能统一缩小高度；等号仅为单位根旋转。特别覆盖p≥7的r=1。
