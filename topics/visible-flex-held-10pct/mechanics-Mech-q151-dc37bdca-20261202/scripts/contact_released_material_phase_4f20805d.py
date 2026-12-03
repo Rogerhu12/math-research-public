@@ -14,12 +14,13 @@ def shell_potentials(stream, x):
     check(len(stream.u)==512 and np.allclose(stream.u,np.arange(512)*2*np.pi/512,atol=2.e-15,rtol=0),
           'The material slide requires a complete uniform 512-point circle')
     sums=np.zeros((2,len(OFFSETS),2))
-    area_variation=metric_variation=0.
+    area_variation=metric_variation=0.;node_count=0
     sampled_jets={}
     for i in range(len(stream.schedule)):
         stream.guard()
         block,_=stream.block(i)
         y=block.jets(x)
+        node_count+=y.shape[1]*y.shape[2]
         chart,side,q,_=stream.schedule[i]
         tag=f'{chart}/{side}'
         if tag not in sampled_jets:
@@ -50,7 +51,8 @@ def shell_potentials(stream, x):
             sums[0,j]+=np.array([membrane.sum(),bending.sum()])
             sums[1,j]+=2*np.array([membrane[:,::2].sum(),bending[:,::2].sum()])
     return sums/1000.,dict(reference_area_max_relative_range=area_variation,
-                          reference_metric_max_scaled_angular_range=metric_variation,independent_shifted_field_checks=sampled_jets)
+                          reference_metric_max_scaled_angular_range=metric_variation,
+                          integrated_material_points=node_count,independent_shifted_field_checks=sampled_jets)
 
 
 def pad_potentials(sh, cp, x, extra, guard):
@@ -63,7 +65,7 @@ def pad_potentials(sh, cp, x, extra, guard):
     zero=cp.value(x,angle,np.zeros(2),128.,rot,shift_world)
     area_variation=0.
     e=np.zeros(len(OFFSETS)); node_count=np.zeros((len(OFFSETS),2),dtype=int)
-    rows=np.zeros((len(OFFSETS),5,3))
+    rows=np.zeros((len(OFFSETS),5,3));integration_nodes=0
     certificate={'weight_sum':0.}
     native=cp.bands[0];g=sh.grid
     samples=[]
@@ -86,6 +88,7 @@ def pad_potentials(sh, cp, x, extra, guard):
         for i in range(0,len(q),4):
             guard();sl=slice(i,i+4);w=weights[sl];gauge=top[sl]
             if not np.any(w) and not np.any(gauge):continue
+            integration_nodes+=w.size
             block=sh.sample(chart,q[sl],u,side);y=block.jets(x)
             surf=skin(y,sign,sh.h)[0];world=surf@rot.T+shift_world
             area_variation=max(area_variation,float(np.max(np.ptp(w,axis=1)/np.maximum(w.mean(axis=1),1.e-30))))
@@ -123,7 +126,7 @@ def pad_potentials(sh, cp, x, extra, guard):
              registration_cross_skew_mm2=float(np.max(abs(aligned-aligned.T))),
              centroid_residual_mm=float(np.linalg.norm(moved@rigid+t-natural)),correlation_singular_values_mm2=sv.tolist(),
              world_compensation_matrix_error=float(np.linalg.norm(rigid@rigid.T-np.eye(3)))))
-    return e/1000.,dict(initial_original_contact_J=zero[0]/1000.,active_node_counts=node_count.tolist(),
+    return e/1000.,dict(integrated_material_points=integration_nodes,initial_original_contact_J=zero[0]/1000.,active_node_counts=node_count.tolist(),
         fixed_world_centers_mm=centers.tolist(),reference_area_max_relative_range=area_variation,
         per_shift_upper_patch_registering_transform=gauge,
         convention='Rotate/translate shifted material coordinates to register the six upper mean-frame components, and compose the free exterior pose with the exact inverse. Each material point has the same world position after the two transforms.')
@@ -171,9 +174,28 @@ def measure(sh,cp,geom,folder,x,extra,record,guard,high_rule=None,label='K12'):
         errors={name:abs(data[name]['finite_differences']['1'][key]['central_J_per_rad']-derivative)
                 for name in ('g3t512','g5t256')}
         errors['step_halving']=abs(latest['2'][key]['central_J_per_rad']-derivative)
+        rows=data['g5t512']['rows']
+        left,right=[rows[OFFSETS.index(i)] for i in (-1,1)]
+        nt=invariants['g5t512']['integrated_material_points']
+        if key=='contact_J':nt=details['integrated_material_points']
+        if key=='potential_J':nt+=details['integrated_material_points']
+        eps=np.finfo(float).eps
+        gamma=(nt+8)*eps/(1.-(nt+8)*eps)
+        # Linear accumulation of positive component energies bounds summation roundoff;
+        # the zero-shift replay independently tests the physical geometry and formula.
+        if key=='potential_J':
+            scale=sum(abs(r[c]) for r in (left,right) for c in ('membrane_J','bending_J','contact_J'))
+        else:scale=abs(left[key])+abs(right[key])
+        errors['energy_summation_and_subtraction']=(gamma+eps)*scale/(2*right['phase_rad'])
+        lookup={'potential_J':'total_potential_J','membrane_J':'membrane_J','bending_J':'bending_J'}
+        baseline=details['initial_original_contact_J'] if key=='contact_J' else old[lookup[key]]
+        errors['zero_shift_actual_replay']=abs(center[key]-baseline)/right['phase_rad']
+        resolved=bool(abs(derivative)>max(errors.values()) and
+                      min(latest['1'][key]['increment_negative_J'],latest['1'][key]['increment_positive_J'])<
+                      -errors['energy_summation_and_subtraction']*right['phase_rad'])
         estimates[key]=dict(central_J_per_rad=derivative,observed_absolute_differences=errors,
-                            decreasing_side='negative phase' if derivative>0 else 'positive phase' if derivative<0 else None,
-                            sign_above_all_observed_differences=abs(derivative)>max(errors.values()))
+                            decreasing_side=('negative phase' if derivative>0 else 'positive phase') if resolved else None,
+                            candidate_sign_resolved_at_sampled_rule_and_subtraction_precision=resolved)
     return dict(K=sh.K,label=label,derivative_resolution=estimates,x_sha256=raw(x),extra_sha256=raw(extra),recorded_pose=extra.tolist(),
         hand='polar released; both spherical centers fixed and all six world pose coordinates free',
         phase_change='Y_s(q,u)=X(q,u+s), same folded angle on both complete charts, six jets, at fixed unstressed material parameters',

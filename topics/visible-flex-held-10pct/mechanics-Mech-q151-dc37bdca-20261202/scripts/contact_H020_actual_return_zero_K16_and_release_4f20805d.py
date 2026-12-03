@@ -7,6 +7,7 @@ import json
 import os
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import tempfile
 import time
@@ -141,8 +142,33 @@ def run(a):
         prior_polar=signed['prior_releases']['polar'];old_cp=Contact(coarse,p.contact_radial,p.contact_angular,p.radius)
         phase_out=a.out/'released_K12_actual_slide.json'
         try:
-            phase=measure(coarse,old_cp,geom,a.grid_dir,prior_polar['x'],prior_polar['extra'],prior_polar['record'],guard)
-            save(phase_out,phase);receipt['old_released_phase_probe_sha256']=digest(phase_out)
+            phase_owner=dict(plan=a.plan_sha256,helper=digest(measure.__code__.co_filename),x=raw(prior_polar['x']),
+                   extra=raw(prior_polar['extra']),source=parent['summary_sha256'],geometry=prior['geometry'],model=prior['model'],
+                   K=12,M=8,offsets=[-4,-2,-1,0,1,2,4],material_rules=['g3t256','g3t512','g5t256','g5t512'])
+            reg=a.out/'old_released_phase_registration.json'
+            archive_id=a.phase_artifact_id or a.resume_artifact_id
+            expected=a.phase_zip_sha256 if a.phase_artifact_id else a.resume_zip_sha256
+            if archive_id and not reg.is_file():
+                folder=a.grid_dir/'actual-ritz-partial';folder.mkdir(exist_ok=True)
+                archive=folder/(str(archive_id)+'.zip')
+                if not archive.exists():
+                    subprocess.run([sys.executable,str(BASE.parent/'scripts'/'resume_a1252693'/'recover_artifacts.py'),
+                                    '--out',str(folder),str(archive_id)],check=True)
+                check(digest(archive)==expected,'Different previous material-phase inventory')
+                with ZipFile(archive) as z:
+                    if reg.name in z.namelist():
+                        r=json.loads(z.read(reg.name));payload=z.read(phase_out.name)
+                        check(r['owner']==phase_owner and r['sha256']==sha256(payload).hexdigest(),
+                              'Previous shifted-field quadrature belongs to another source or rule')
+                        phase_out.write_bytes(payload);save(reg,r)
+            if reg.is_file():
+                r=json.loads(reg.read_bytes())
+                check(r['owner']==phase_owner and digest(phase_out)==r['sha256'],'Different stored material-phase receipt')
+                receipt['old_released_phase_reused']=True
+            else:
+                phase=measure(coarse,old_cp,geom,a.grid_dir,prior_polar['x'],prior_polar['extra'],prior_polar['record'],guard)
+                save(phase_out,phase);save(reg,dict(owner=phase_owner,sha256=digest(phase_out)))
+            receipt['old_released_phase_probe_sha256']=digest(phase_out)
         except TimeoutError:raise
         except Exception as exc:
             save(a.out/'old_released_phase_failure.json',dict(error=type(exc).__name__,message=str(exc)[:600],
@@ -322,7 +348,9 @@ def main():
     p.add_argument('--plan-sha256',required=True);p.add_argument('--kernel-cache-mib',type=float,default=6500.)
     p.add_argument('--tile-rings',type=int,default=4);p.add_argument('--minutes',type=float,default=270.)
     p.add_argument('--resume-artifact-id',type=int);p.add_argument('--resume-zip-sha256');p.add_argument('--resume-sha256')
+    p.add_argument('--phase-artifact-id',type=int);p.add_argument('--phase-zip-sha256')
     a=p.parse_args()
+    if bool(a.phase_artifact_id)!=bool(a.phase_zip_sha256):p.error('Incomplete earlier material-phase artifact')
     if not (bool(a.resume_artifact_id)==bool(a.resume_sha256)==bool(a.resume_zip_sha256)) or min(a.minutes,a.tile_rings)<=0:
         p.error('Incomplete resume identity or invalid budget')
     try:return run(a)
