@@ -1,0 +1,23 @@
+{
+  "run": 47180386168,
+  "job": 144517788747,
+  "case": "escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+  "path": "results/runs/47180386168/extension-1-escape-a90-original64-K65-h010-to-h005-true-pair-and-ring-observation",
+  "results_commit": "ca0124ff698f1cd962f4be2b43e6def0130f71fb",
+  "source_revision": "e7be9a0dc05b03573d9a55f74bda87aca0af3384",
+  "manifest_bytes": 198512,
+  "manifest_sha256": "2a6d3c3c9cfbae4659763c80c749487036571fff42df304ded9da63d7b7500c0",
+  "artifact": 15772454005,
+  "ZIP_SHA256": "445d67c252db3f14466b8bede235e9698a0f264714ac69d95109a4b0b993a91f",
+  "wall_results_sha256": "6826e12a0de9ada3583326b8bedd94b2681105c3952946300e2046023d856719",
+  "kind": "common_thin_wall",
+  "side": "lower",
+  "K": 65,
+  "degree": 90,
+  "physical_h_mm": 0.005,
+  "parent_h_mm": 0.01,
+  "actual_parent": "47161130215/1/escape-a90-original64-K65-true-saddle-well-h0p010/15759469371/cbcefe76ddf9f86a0300df76210f8c37ec0bf8804753cac9ffb2b7f919030da2",
+  "ring_comparison": "ring_comparison/same_field_two_original_material_rings.json",
+  "result_file": "fold_a90_K65_actual_common_h005_received_4f20805d.json",
+  "source_script_sha256": "74e84922656da5adab0c5a7825fd994f642dcf129d523f3bbdba1083a6420a19"
+}
