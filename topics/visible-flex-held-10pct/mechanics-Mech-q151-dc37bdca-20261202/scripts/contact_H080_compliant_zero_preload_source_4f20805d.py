@@ -48,6 +48,59 @@ def parent_fields(plan,folder):
     return cycle,rows
 
 
+def exchange_half_turn(rows,controls,source,high):
+    """At both archived shell fields change only the specified angle and exchange the two spring coordinates."""
+    from scipy.linalg import lstsq
+    from contact_waist_4f20805d import SIGNS,rotate_z
+    one,two='minimum_amplitude','maximum_energy'
+    c1,c2=controls[one],controls[two]
+    check(abs(abs(c1.theta-c2.theta)-np.pi)<1.e-12 and c1.stiffness==c2.stiffness==1.,
+          'The archived case pair is not a half-turn with the same two elastic fingers')
+    cp=c1.cp;zero=np.zeros(2)
+    def centers(theta,d):
+        c=cp.rest_centers.copy();c[:,1]+=SIGNS*d
+        return c@rotate_z(np.eye(3),theta).T
+    report=dict(rest_centers_mm=cp.rest_centers.tolist(),
+           rest_center_half_turn_swap_error_mm=np.linalg.norm(centers(c1.theta,zero)-centers(c2.theta,zero)[::-1],axis=1).tolist(),
+           case_finger_radius_mm=float(cp.radius),case_each_spring_N_per_mm=c1.stiffness,actual_fields={},
+           scope='The two sphere controls are tested on each unchanged archived shell field with the original directional derivative and finger ordering.')
+    for label,other in ((one,two),(two,one)):
+        x,d,row=rows[label];control=controls[label];swapped=controls[other]
+        base=source[label];_,gs,_=high(x)
+        test=swapped.read(high,x,d[::-1].copy())
+        _,gc,_,_,_=cp.value(x,control.theta,d,control.p.penalty)
+        _,swgc,_,_,_=cp.value(x,swapped.theta,d[::-1],control.p.penalty)
+        observed=base[2];virtual=test[2]
+        gradient=np.r_[test[1][:-2],test[1][-2:][::-1]]-base[1]
+        report['actual_fields'][label]=dict(original_index=row['index'],same_x_sha256=raw(x),
+              from_theta_deg=row['theta_deg'],to_theta_deg=rows[other][2]['theta_deg'],
+              finger_travel_mm=d.tolist(),swapped_finger_travel_mm=d[::-1].tolist(),
+              moved_center_swap_error_mm=np.linalg.norm(centers(control.theta,d)-centers(swapped.theta,d[::-1])[::-1],axis=1).tolist(),
+              total_energy_difference_J=virtual['total_potential_J']-observed['total_potential_J'],
+              contact_energy_difference_J=virtual['contact_J']-observed['contact_J'],
+              spring_energy_difference_J=virtual['finger_J']-observed['finger_J'],
+              shell_source_gradient_reused=raw(gs),raw_shell_force_difference_inf=float(max(abs(swgc-gc))),
+              allowed_623_derivative_difference_inf=float(max(abs(gradient))),
+              allowed_623_derivative_difference_l2=float(np.linalg.norm(gradient)),
+              swapped_net_finger_derivative_difference_N=gradient[-2:].tolist(),
+              swapped_contact_force_difference_N=(np.asarray(virtual['finger_N'])[::-1]-observed['finger_N']).tolist(),
+              swapped_contact_area_difference_mm2=(np.asarray(virtual['finger_area_mm2'])[::-1]-observed['finger_area_mm2']).tolist(),
+              torque_difference_Nm=virtual['drive_torque_Nm']-observed['drive_torque_Nm'])
+    x1,d1,_=rows[one];x2,d2,_=rows[two];delta=x1-x2
+    W=c1.W;z,_,rank,_=lstsq(W,delta,lapack_driver='gelsy');jet=c1.shell.basis.apply(delta)
+    check(rank==621,'Incomplete native chart in the original-history comparison')
+    report['two_original_histories']=dict(indices=[rows[one][2]['index'],rows[two][2]['index']],
+           original_x_sha256=[raw(x1),raw(x2)],identical_shell_coefficients=bool(np.array_equal(x1,x2)),
+           original_d_sha256=[raw(d1),raw(d2)],identical_exchanged_travel=bool(np.array_equal(d1,d2[::-1])),
+           coefficient_difference_l2=float(np.linalg.norm(delta)),allowed_shell_coordinate_difference_l2=float(np.linalg.norm(z)),
+           allowed_reconstruction_error_l2=float(np.linalg.norm(W@z-delta)),exchanged_travel_difference_mm=(d1-d2[::-1]).tolist(),
+           natural_Koiter_difference_Nmm=float(.5*delta@(c1.shell.reference_stiffness()@delta)),
+           sampled_native_six_jet_max_vector_difference=np.max(np.linalg.norm(jet,axis=-1),axis=(1,2)).tolist(),
+           jet_order=['X','Xq','Xu','Xqq','Xqu','Xuu'],jet_grid='original native 16x128',
+           other_source_equilibria_solved=0,history_reused=False)
+    return report
+
+
 def run(a):
     from contact_resume_4f20805d import freeze
     from contact_multiple_source_tiles_4f20805d import evaluate_many
@@ -195,6 +248,12 @@ def run(a):
                         complete_shell_gradient_inf=float(max(abs(read[1][:-2]))),finger_gradient_N=read[1][-2:].tolist(),
                         native_to_source=compare_soft(receipt['states'][k]['native'],read[2]))
             receipt['stage']='two genuine archived fields measured';flush()
+            try:
+                receipt['half_turn_and_exchanged_fingers']=exchange_half_turn(rows,controls,source,high)
+            except Exception as exc:
+                receipt['half_turn_and_exchanged_fingers']=dict(completed=False,error=type(exc).__name__,
+                        message=str(exc)[:350],history_reused=False)
+            flush()
             key='minimum_amplitude';x,d,row=rows[key];ctrl=controls[key];seed=source[key];origin=plan['states'][key]
             def keep(z,dd,obs):
                 ptr=snapshot(a.out,z,dd,origin,contract,obs['source_rule'],obs)

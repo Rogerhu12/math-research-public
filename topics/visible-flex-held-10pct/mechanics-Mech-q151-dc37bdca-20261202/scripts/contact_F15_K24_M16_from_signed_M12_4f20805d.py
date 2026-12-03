@@ -22,6 +22,76 @@ from contact_F15_30deg_fine_4f20805d import BASE,DEFAULT,check,digest,raw,save,s
 from contact_source_path_signed_terminal_4f20805d import terminal,stability
 
 
+def target_frame(a,parent,fine,kept,Wold,A,W,inclusion,preserve):
+    """Retain the actual target W before the first nonlinear step, including its old physical columns."""
+    H=fine.reference_stiffness()
+    refs={}
+    partial=None
+    replay=None
+    if a.resume_artifact_id:
+        folder=a.grid_dir/'actual-ritz-partial';folder.mkdir(exist_ok=True)
+        partial=folder/(str(a.resume_artifact_id)+'.zip')
+        if not partial.exists():
+            subprocess.run([sys.executable,str(BASE.parent/'scripts'/'resume_a1252693'/'recover_artifacts.py'),
+                            '--out',str(folder),str(a.resume_artifact_id)],check=True)
+        check(digest(partial)==a.resume_zip_sha256,'Different partial M16 archive')
+        with ZipFile(partial) as z:
+            saved=json.loads(z.read('ritz_summary.json'))
+            check(saved['parent']==parent and saved['producer_sha256']==digest(__file__)
+                  and saved['inclusion']['old_W_sha256']==raw(Wold) and
+                  saved['inclusion']['fine_allowed']==W.shape[1],'Different saved M16 parent, numerical chart or code')
+            if 'target_frame' in saved:
+                former=saved['target_frame']
+            else:
+                terminal=saved['terminal_arrays']
+                former=dict(saved['target_frame_identity'],files={k:v for k,v in terminal['files'].items()
+                      if k=='A' or k.startswith(('W_rows_','H0_rows_'))})
+            refs=former['files']
+            def get(name,shape):
+                spec=refs[name]
+                check(spec['path']=='reference_arrays/'+name+'.npz','Unexpected target matrix member')
+                data=z.read(spec['path'])
+                check(sha256(data).hexdigest()==spec['npz_sha256'],'Different target matrix block '+name)
+                with np.load(BytesIO(data),allow_pickle=False) as f:value=f['values'].copy()
+                check(value.shape==shape and list(shape)==spec['shape'] and raw(value)==spec['raw_sha256'],
+                      'Wrong target array shape, raw payload or identity')
+                dest=a.out/spec['path'];dest.parent.mkdir(exist_ok=True);dest.write_bytes(data)
+                return value
+            n=fine.size
+            original_A=get('A',A.shape)
+            def restore(key,width):
+                starts=range(0,n,256)
+                names=[key+'_rows_'+str(j) for j in starts]
+                check(set(names)=={k for k in refs if k.startswith(key+'_rows_')},'Incomplete target frame '+key)
+                return np.concatenate([get(name,(min(256,n-j),width)) for j,name in zip(starts,names)])
+            original_W=restore('W',W.shape[1]);original_H=restore('H0',n)
+        check(raw(original_W)==former['W_sha256']==saved['inclusion']['fine_W_sha256'] and
+              raw(original_H)==former['H0_sha256'] and raw(original_A)==former['A_sha256'] and
+              np.array_equal(original_W[kept,:Wold.shape[1]],Wold) and
+              np.count_nonzero(original_W[np.setdiff1d(np.arange(n),kept),:Wold.shape[1]])==0,
+              'The saved target basis lost original directions')
+        da=max(np.linalg.norm(A-original_A,axis=1)/np.linalg.norm(original_A,axis=1))
+        dh=H-original_H
+        relative=float(np.linalg.norm(dh)/max(np.finfo(float).tiny,np.linalg.norm(original_H)))
+        projected=float(np.linalg.norm(original_W.T@dh@original_W,2)/max(1.,np.linalg.norm(original_W.T@original_H@original_W,2)))
+        projected_control=float(np.max(abs((A/np.linalg.norm(A,axis=1)[:,None])@original_W)))
+        check(da<2.e-10 and relative<2.e-8 and projected<2.e-4 and projected_control<1.e-7,
+              'Current physical controls or natural stiffness disagree with the signed target chart')
+        replay=dict(artifact_id=a.resume_artifact_id,zip_sha256=a.resume_zip_sha256,requested_state=a.resume_sha256,
+                    rebuilt_W_sha256=raw(W),signed_W_sha256=raw(original_W),A_row_discrepancy=float(da),
+                    H0_relative_Frobenius=relative,projected_metric_relative=projected,
+                    rebuilt_A_on_signed_W=projected_control)
+        A,W=original_A,original_W
+        inclusion.update(saved['inclusion'])
+        return A,W,former,partial,replay
+    arrays={'A':A}
+    for key,matrix in [('W',W),('H0',H)]:
+        for j in range(0,len(matrix),256):arrays[key+'_rows_'+str(j)]=matrix[j:j+256]
+    refs=preserve(a.out,arrays)
+    frame=dict(files=refs,A_sha256=raw(A),W_sha256=raw(W),H0_sha256=raw(H))
+    return A,W,frame,partial,replay
+
+
 def run(a):
     from contact_resume_4f20805d import freeze
     check(digest(a.parent_plan)==a.parent_plan_sha256,'Wrong actual hand and Ritz parent')
@@ -50,8 +120,10 @@ def run(a):
         save(a.out/'ritz_result.json',r)
         keys=('schema','stage','parent','producer_sha256','old_spectrum','inclusion','reference',
               'fixed_K','coarse_M','target_M','parent_stability_classification','angular_probe','initial','final','iterations','endpoint','hand_adjacent','quantities_adjacent','source_axes',
-              'face_adjacent','face_sampling','face_comparison_sampling','parent_peak_locations','current_peak_locations','same_physical_peak_read_reused','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
+              'target_frame_identity','resumed_target_frame','face_adjacent','face_sampling','face_comparison_sampling','parent_peak_locations','current_peak_locations','same_physical_peak_read_reused','spectrum_head','spectrum_refinement','timing_s','terminal_arrays')
         summary={k:r[k] for k in keys if k in r}
+        if 'target_frame' in r and 'terminal_arrays' not in r:
+            summary['target_frame']=r['target_frame']
         summary['detailed_sha256']=digest(a.out/'ritz_result.json')
         save(a.out/'ritz_summary.json',summary)
     flush()
@@ -107,7 +179,11 @@ def run(a):
         kept,add=coordinate_indices(coarse,fine)
         A=fine.frame(((fine.grid.d<=.1*D)&(fine.grid.side>0))[:,None])
         W,inc=nested_tangent(coarse,fine,frame['A'],W0,A,kept,add)
-        r['inclusion']=inc
+        A,W,saved_frame,partial,replay=target_frame(a,parent,fine,kept,W0,A,W,inc,preserve_arrays)
+        r['target_frame']=saved_frame;r['inclusion']=inc
+        r['target_frame_identity']={k:v for k,v in saved_frame.items() if k!='files'}
+        if replay:r['resumed_target_frame']=replay
+        flush()
         r['material_field']=audit_field(coarse,fine,x,kept)
         ex0.W=W0
         ex=copy(ex0);ex.shell=fine;ex.W=ex.Wrel=W;ex.constraint_rows=A
@@ -178,12 +254,8 @@ def run(a):
             del new_columns,T,physical_columns,norms,extra_force
             z=z0
             if a.resume_artifact_id:
-                folder=a.grid_dir/'actual-ritz-partial';folder.mkdir(exist_ok=True);pack=folder/(str(a.resume_artifact_id)+'.zip')
-                if not pack.exists():
-                    subprocess.run([sys.executable,str(BASE.parent/'scripts'/'resume_a1252693'/'recover_artifacts.py'),
-                                   '--out',str(folder),str(a.resume_artifact_id)],check=True)
-                check(digest(pack)==a.resume_zip_sha256,'Wrong partial Ritz archive')
-                with ZipFile(pack) as zz:b=zz.read('states/'+a.resume_sha256+'.npz')
+                check(partial is not None,'Missing verified frame restart')
+                with ZipFile(partial) as zz:b=zz.read('states/'+a.resume_sha256+'.npz')
                 check(sha256(b).hexdigest()==a.resume_sha256,'Wrong partial Ritz state')
                 with np.load(BytesIO(b),allow_pickle=False) as f:
                     m=json.loads(f['metadata'].item());z=f['x'].copy()
@@ -212,10 +284,9 @@ def run(a):
             uc,gc,gd,m,stats=cp.value(z,theta,d,p.penalty);fit=ex.iso.evaluate(z,theta,stats)
             gsh=high(z)[1];gp=W.T@(gsh+gc)
             check(abs(max(abs(gp))-final['projected_inf'])<1.e-9,'Saved terminal derivative is not the actual fine gradient')
-            arrays=dict(A=A,shell_gradient=gsh,contact_gradient=gc,projected_total=gp)
-            for name,matrix in [('H0',fine.reference_stiffness()),('W',W)]:
-                for first in range(0,len(matrix),256):arrays[name+'_rows_'+str(first)]=matrix[first:first+256]
-            r['terminal_arrays']=dict(files=preserve_arrays(a.out,arrays),x_sha256=raw(z),d_sha256=raw(d),W_sha256=raw(W),H0_sha256=raw(fine.reference_stiffness()))
+            arrays=preserve_arrays(a.out,dict(shell_gradient=gsh,contact_gradient=gc,projected_total=gp))
+            r['terminal_arrays']=dict(files=dict(saved_frame['files'],**arrays),x_sha256=raw(z),d_sha256=raw(d),
+                     W_sha256=saved_frame['W_sha256'],H0_sha256=saved_frame['H0_sha256'])
             r['quantities_adjacent']=compare_values(old,final)
             coeff=z[:fine.basis.size].reshape(fine.basis.shape)
             r['added_azimuthal_coefficient_norms']={str(m):float(np.linalg.norm(coeff[fine.basis.m==m])) for m in range(mo+1,mt+1)}
