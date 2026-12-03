@@ -86,7 +86,15 @@ def level(root,opt,design,times,labels,doc,save):
         piece.unlink()
     save()
     log['final_angular_development']=angular_closure(times[-1],E);save()
-    return dict(wa=wa,mer=mer,coeff=coeffs[-1],jets=np.array(jets),shape=lmn,
+    check_idx=np.unique(np.r_[np.arange(0,len(times)-1,5),len(times)-2])
+    sublabels=(labels[::4]+.37*(2*np.pi/len(labels)))%(2*np.pi)
+    shifted=geom.AngleRead(wa,sublabels,n);midpos=[];midreads=[]
+    for j in check_idx:
+        at=times[j]+.61*(times[j+1]-times[j])
+        V=geom.inside_shoulder(wa,mer,shifted,at,times,coeffs);midpos.append(V)
+        midreads.append(dict(s=float(at),**geom.measures(V[:,None],.25,np.array([mer.data(at)[0]]))))
+    log['independent_interior_position']=midreads;save()
+    return dict(wa=wa,mer=mer,coeff=coeffs[-1],jets=np.array(jets),shape=lmn,midpos=np.array(midpos),
                 theta=E.theta,body=E.body.copy(),origin=origin)
 
 
@@ -169,6 +177,7 @@ def main():
         if len(hh['theta'])!=2*len(lh['theta']):raise ValueError('Independent nesting of original turning labels required')
         err=np.linalg.norm(lh['jets']-hh['jets'],axis=-1)
         doc['registered_refinement']={'each_ring':np.max(err,axis=-1).tolist(),'entire':np.max(err,axis=(0,2)).tolist(),
+            'shifted_radial_and_angular_interior_six':np.linalg.norm(lh['midpos']-hh['midpos'],axis=-1).max(axis=(0,2)).tolist(),
             'same_theta_endpoint_shape':np.max(abs(lh['shape']-hh['shape'][:,::2]),axis=1).tolist(),
             'same_theta_endpoint_body':np.max(np.linalg.norm(lh['body']-hh['body'][:,::2],axis=-1),axis=1).tolist(),
             'same_matched_grid_u_discrepancy':float(np.max(abs(lh['wa'].evaluate(lh['theta'])[0]-hh['wa'].evaluate(hh['theta'][::2])[0])))}
