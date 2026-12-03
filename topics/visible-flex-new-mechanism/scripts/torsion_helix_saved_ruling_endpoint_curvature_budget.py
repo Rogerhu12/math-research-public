@@ -91,12 +91,65 @@ def invert_saved(mapping, source, address):
     symmetric = np.linalg.solve(lower, second_form)
     symmetric = np.linalg.solve(lower, symmetric.transpose(0, 2, 1)).transpose(0, 2, 1)
     kv = np.linalg.eigvalsh((symmetric+symmetric.transpose(0, 2, 1))/2)
-    spectrum_error = float(np.max(abs(np.max(abs(kv), axis=1)-source["k_before"][ids])))
-    if spectrum_error > 3e-5:
+    spectrum_error = (None if "k_before" not in source else
+                      float(np.max(abs(np.max(abs(kv), axis=1)-source["k_before"][ids]))))
+    if spectrum_error is not None and spectrum_error > 3e-5:
         raise ValueError("Recovered original curvatures fail the archived floating comparison")
     return dict(x=x, Xs=xs, Xu=xu, Xss=xss, Xsu=xsu, Xuu=xuu, n=n, kvals=kv), dict(
         recovered_position_error=max_error, recovered_normal_error=normal_error,
         recovered_archived_peak_difference=spectrum_error)
+
+
+def restored_exterior(mapping, args, parent, out):
+    """Separate first-map damage from the untouched entropy surface at each identical stored point."""
+    old, first_map, residual = [], [], []
+    max_position = 0.; max_normal = 0.
+    keys = (*post.BASEKEYS, "x_before", "normal_before", "kvals", "node", "level_residual")
+    for meta in parent["new_exterior_blocks"]:
+        path = args.parts/meta["name"]
+        if path.stat().st_size != meta["bytes"] or post.hull.sha(path) != meta["sha256"]:
+            raise ValueError("Incorrect genuine exterior block")
+        with np.load(path, allow_pickle=False) as z:
+            if str(z["changed_sha"]) != post.EXACT["changed"] or str(z["design_sha"]) != post.EXACT["design"]:
+                raise ValueError("Exterior physical map ancestry differs from the shoulder map")
+            piece = {k:z[k] for k in keys}
+        offset = sum(len(v) for v in old)
+        if not np.array_equal(piece["node"], np.arange(offset, offset+len(piece["x"]))):
+            raise ValueError("Exterior addresses do not match the official order")
+        for first in range(0,len(piece["x"]),256):
+            ids = np.arange(first,min(first+256,len(piece["x"])))
+            previous, check = invert_saved(mapping,piece,ids)
+            old.append(previous["kvals"])
+            first_map.append(piece["kvals"][ids])
+            residual.append(piece["level_residual"][ids])
+            max_position = max(max_position,check["recovered_position_error"])
+            max_normal = max(max_normal,check["recovered_normal_error"])
+    old = np.concatenate(old)
+    first_map = np.concatenate(first_map)
+    residual = np.concatenate(residual)
+    if len(old) != 19969 or len(parent["new_exterior_blocks"]) != 20:
+        raise ValueError("Incomplete genuine exterior atlas")
+    peak = np.max(abs(old),axis=1); after = np.max(abs(first_map),axis=1)
+    reference = parent["changed_exterior_at_saved_analytic_sites"]["largest_diverse"][0]
+    if abs(after.max()-reference["kmax"])>1e-10 or int(np.argmax(after))!=reference["index"]:
+        raise ValueError("Could not recover the published first-map exterior maximum")
+    idx = np.unique(np.r_[np.argsort(-peak)[:5],np.argsort(-after)[:5],
+                         np.argsort(-(after-peak))[:5]])
+    state = post.records(out/"whole_exterior_before_and_after_first_map.npz",
+                         original_principal=old,first_composed_principal=first_map,
+                         original_level_residual=residual,node=np.arange(len(peak)),
+                         source_parent=np.array(PARENT),first_map_sha=np.array(post.EXACT["design"]))
+    return dict(points=len(peak),original_max=float(peak.max()),original_max_index=int(np.argmax(peak)),
+                first_map_max=float(after.max()),first_map_max_index=int(np.argmax(after)),
+                at_first_map_worst_original=float(peak[np.argmax(after)]),
+                largest_increase=float(np.max(after-peak)),largest_increase_index=int(np.argmax(after-peak)),
+                originally_above_target=int(np.sum(peak>BUDGET)),after_above_target=int(np.sum(after>BUDGET)),
+                safe_to_above_target=int(np.sum((peak<=BUDGET)&(after>BUDGET))),
+                maximum_abs_original_level_residual=float(np.max(abs(residual))),
+                recovered_position_vs_archive=max_position,recovered_normal_vs_archive=max_normal,
+                hard_sites=[dict(index=int(j),original_principal=old[j].tolist(),first_map_principal=first_map[j].tolist(),
+                                 original_peak=float(peak[j]),first_map_peak=float(after[j])) for j in idx],
+                paired_spectra=state,scope="Original level-set second jets recovered at the saved approximate physical exterior positions; distinct from the previously proved exact entropy zero-level reach.")
 
 
 def main():
@@ -215,6 +268,8 @@ def main():
                 state[sfx+"_"+name] = arr
             save()
         report["saved_physical_endpoints"] = post.records(out/"all_saved_genuine_ruling_ends.npz", **state)
+        save()
+        report["whole_original_exterior_and_first_map"] = restored_exterior(mapping,args,parent,out)
         report["still_needed_for_longitudinal_candidate_second_jet"] = "q_ss: analytic entropy D^3S at the known ends plus true kappa_s; no angular finite difference substituted."
         report["status"] = "completed; sampled endpoint and planar reachability data, separate from a global curvature or metric pass"
         save()
