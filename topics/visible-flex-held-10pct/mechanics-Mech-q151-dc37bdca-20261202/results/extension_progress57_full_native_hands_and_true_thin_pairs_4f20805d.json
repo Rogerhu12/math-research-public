@@ -18,7 +18,8 @@
     "a90_true_wall_driver_CP": "6bf1ee1eac781c2a19faa144a2088b758e6274d2",
     "a90_K49_actual_h010_pair_CP": "83e1b290bf840fdafc45f68030a6df9ed9e48868",
     "a90_K65_to_K81_same_wall_CP": "eeaf5fa455bc8aab47ce5ca52c5b95fea31d9b15",
-    "all_eight_physical_jobs_reviewed": true
+    "all_eight_physical_jobs_reviewed": true,
+    "final_REPORT_review": "Reviewed against the actual small source receipts; corrected force and travel units separately before merge."
   },
   "prepared_sources": {
     "notes/THICKNESS_AND_PHASE_STATUS_before_batch51_4f20805d.md": {
@@ -37,8 +38,8 @@
       "origin": "session-owned prepared text; source commit is recorded by the ensuing Actions receipt"
     },
     "REPORT.md": {
-      "bytes": 96743,
-      "sha256": "ff6fe6025199f4f9f2cc88a9c7d0dd8e7e47284047b3f87df6a7acb1587793e7",
+      "bytes": 96761,
+      "sha256": "4373c3ba6c618953c1c8a19ce39f3cc609543332733731d850bb6a947a15c3d7",
       "origin": "session-owned prepared text; source commit is recorded by the ensuing Actions receipt"
     },
     "REPRODUCE.md": {

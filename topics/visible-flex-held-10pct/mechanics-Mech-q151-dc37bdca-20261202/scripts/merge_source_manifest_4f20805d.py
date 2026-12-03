@@ -88,7 +88,7 @@ RECEIPTS = (
      ("progress55_actual_receptions", "batch49_actual_successors", "batch49_rules_and_execution",)),
     ("extension_progress56_actual_hand_D150_and_fold_sides_4f20805d.json", "db343ea18f6cb8636f5b9cb48ebdefefef5d26563edbbe49c7831d1b3fab2338",
      ("progress56_actual_receptions", "batch50_actual_successors", "Q4_local_barrier_thickness_slope", "batch50_rules_and_execution",)),
-    ("extension_progress57_full_native_hands_and_true_thin_pairs_4f20805d.json", "78cf68412d4959fcf19fb6ba3edbb53e80683f7f0326fa755b7db9ce696534fa",
+    ("extension_progress57_full_native_hands_and_true_thin_pairs_4f20805d.json", "f8cfad3b59475f8cde91a79d008bde74c2381bb5289883de7075af4b4f3bdd40",
      ("progress57_actual_receptions", "batch51_actual_successors", "M7_six_completed_spectrum_coordinate_recovery", "batch51_rules_and_execution",)),
 )
 
