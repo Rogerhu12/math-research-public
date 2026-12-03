@@ -172,3 +172,5 @@ jobs:
           if-no-files-found: error
 
 # Native synchronization only. Timeout results still pass through the post-pull README checks.
+
+# Fresh-main hourly synchronization request 2026-12-03 00:39 UTC; no scientific rerun.
