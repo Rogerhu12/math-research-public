@@ -1,0 +1,62 @@
+{
+  "schema": "q151-real-returned-parent-followups-v1",
+  "script_sha256": "db3f64b6880387387861794a0a250eab1b93c14306ff3ee0a7656c5b09534b6f",
+  "actual_earlier_producers": [
+    {
+      "run": 47036070638,
+      "artifact": 15690587643,
+      "stage": "90-degree K25 G3 source fold center",
+      "sha256": "c2b4ddab27c9660e8de52dbbf93d9a25dceb1b8a6321f247973b27f6c8041ffd"
+    },
+    {
+      "run": 47024586442,
+      "artifact": 15690975048,
+      "stage": "K21/K25 full90 equilibria",
+      "sha256": "db8abccf2d10fa1b76b17165cc451292c42c4b3ed7da165eeed6e599b8fd3b22"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "fold-source-a90-K25-G5-center",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "fold-G5"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K25-to-K33",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "full90-K33"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K21-K25-tangents",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "full90-tangents"
+      ]
+    }
+  ]
+}

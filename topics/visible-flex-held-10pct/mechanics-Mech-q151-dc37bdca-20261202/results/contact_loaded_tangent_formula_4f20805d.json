@@ -1,0 +1,27 @@
+{
+  "schema": "q151-synthetic-loaded-contact-formula-v1",
+  "method": "Full scalar hyper-dual energy derivatives against differentiated local forces",
+  "synthetic_elements": [
+    {
+      "exterior_sign": -1,
+      "angle_rad": 0.37,
+      "finger": 0,
+      "max_abs_gradient_difference": 2.220446049250313e-16,
+      "max_abs_H_entry_difference": 1.5265566588595902e-16,
+      "max_abs_H_entry": 0.5003597416902446,
+      "max_abs_skew_entry": 1.1102230246251565e-16
+    },
+    {
+      "exterior_sign": 1,
+      "angle_rad": -0.81,
+      "finger": 1,
+      "max_abs_gradient_difference": 2.220446049250313e-16,
+      "max_abs_H_entry_difference": 1.3877787807814457e-16,
+      "max_abs_H_entry": 0.47255738211275183,
+      "max_abs_skew_entry": 5.551115123125783e-17
+    }
+  ],
+  "original_saved_shell_fields_evaluated": 0,
+  "python_kernel_executed": false,
+  "significance": "Checks the algebra independently. Applying the Python kernel to an actual field still requires its producer-gradient and step-halving replay."
+}

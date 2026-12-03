@@ -1,0 +1,79 @@
+{
+  "schema": "q151-two-saved-F15-30degree-parents-v1",
+  "run_id": "47016983500",
+  "source_sha": "cb7c0f6fa433969303214929f76c204219f79c0f",
+  "case": "local-angles-h060-fixed-free-L2-25to35",
+  "receipt_path": "results/runs/47016983500/extension-1-local-angles-h060-fixed-free-L2-25to35/run.json",
+  "receipt_sha256": "4e26a2f16e1aff5ba82db9a1fbb1f29db927aab394e9087daaa62672227431f3",
+  "artifact_id": 15688949018,
+  "zip_sha256": "bea251ea393b0a50ec7e2f21c7782ab18b8d5e27b961a05a0fe24e907212597f",
+  "zip_bytes": 270821,
+  "angle_summary_sha256": "e779b2fed203b92462ed4e14879cf9cb8ab92920a76f786ece70060396ea7cc3",
+  "producer_commit": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+  "frozen_model_manifest": "parameters/contact_resume_parents_4f20805d.json",
+  "frozen_model_manifest_sha256": "761faf751922a01555dd26e94760d409fb72555779c6400b00e9802c4b3dbaae",
+  "parents": {
+    "increasing": {
+      "folder": "increasing-1.25",
+      "index": 4,
+      "source_x_sha256": "fc82605dd525b3aec90a36c1bc302f733445499069b1da388ee6d6f2eaed14c6",
+      "source_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "already_independent_field_gate": false,
+      "native_torque_Nm": 0.1384473013027787,
+      "native_potential_J": 0.014085906201877309
+    },
+    "decreasing": {
+      "folder": "decreasing-1.25",
+      "index": 4,
+      "source_x_sha256": "a4aac2adcc278e4ceeae9a6d2a9dcab2a137867afb56b4d09e22bd9744df0a2e",
+      "source_d_sha256": "374708fff7719dd5979ec875d56cd2286f6d3cf7ec317a3b25632aab28ec37bb",
+      "already_independent_field_gate": false,
+      "native_torque_Nm": 0.05814074253463904,
+      "native_potential_J": 0.013222448168797338
+    }
+  },
+  "rules": {
+    "u24t128": {
+      "kind": "uniform",
+      "radial": 24,
+      "angular": 128,
+      "cap": null,
+      "order": 4
+    },
+    "u48t128": {
+      "kind": "uniform",
+      "radial": 48,
+      "angular": 128,
+      "cap": null,
+      "order": 4
+    },
+    "u48t256": {
+      "kind": "uniform",
+      "radial": 48,
+      "angular": 256,
+      "cap": null,
+      "order": 4
+    },
+    "g3t256": {
+      "kind": "source",
+      "radial": null,
+      "angular": 256,
+      "cap": 16,
+      "order": 3
+    },
+    "g5t256": {
+      "kind": "source",
+      "radial": null,
+      "angular": 256,
+      "cap": 32,
+      "order": 5
+    },
+    "g5t512": {
+      "kind": "source",
+      "radial": null,
+      "angular": 512,
+      "cap": 32,
+      "order": 5
+    }
+  }
+}

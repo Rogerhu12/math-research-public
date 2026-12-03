@@ -23,6 +23,8 @@ RECEIPTS = (
      ("radial_zero90_source_equilibrium", "H020_compliant_free_L2_prefix94", "batch16_actual_prefix_and_radial_path")),
     ("extension_progress22_returns_4f20805d.json", "e34d2842398e952d062edcba865ab656a0ffc5120ed02ab500905f8c7de78fe2",
      ("H020_fixed_sync_L2_prefix85", "D150_K17_first_reception_prepared", "radial_well30_source_equilibrium", "contact_software_and_local_angle_returned")),
+    ("extension_progress23_source_followups_4f20805d.json", "88d9dd8d2849a78651ac3bfad740b4101c6ad64daf4a3436b56f77b867d6cbe4",
+     ("H150_h080_and_D150_archive_verified", "F90_G3_G5_fixed_path_returned", "source_K25_G3_fold_returned", "source_full90_K21_K25_returned", "batch18_actual_parent_followups")),
 )
 
 

@@ -1,32 +1,97 @@
 {
   "session": "Mech-q151-4f20805d-20261202",
-  "purpose": "Continue only the actual 85-state h0.2 fixed/sync L2 prefix, preserving all original coefficients and controls. Independently receive the completed D150 K17 artifact and the h0.8 archive, producing only the new D150 energy and six-case phase figures. Existing equilibrium and source-integral jobs retain their own run identities.",
+  "purpose": "Use only newly returned actual parents: correct the two h0.6 held F15 30-degree branches on G3/G5 source spans with identical physical grip controls and complete tangents; continue the solved K25 source fold to G5; continue the actual K25 full-amplitude field to K33; and read complete K21/K25 source Hessians without equilibrium solves. Receive the completed D150/h0.8 archive audits and F90 fixed-path result without rerunning them.",
   "source_parameters": [
-    "parameters/contact_resume_h020_parent_4f20805d.json",
-    "parameters/free_shell_D150_h060_K17_reception_4f20805d.json"
+    "parameters/contact_F15_30deg_fine_4f20805d.json",
+    "parameters/amplitude_returned_continuations_4f20805d.json"
   ],
   "jobs": [
     {
-      "name": "resume-contact-h020-fixed-sync-L2",
-      "script": "contact_resume_h020_4f20805d.py",
+      "name": "contact-F15-h060-30deg-increasing-source",
+      "script": "contact_F15_30deg_fine_4f20805d.py",
       "args": [
-        "--case",
-        "contact-h020-fixed-sync-L2",
         "--cache",
         "{cache}",
         "--grid-dir",
         "{grid}",
         "--out",
-        "{out}"
+        "{out}",
+        "--direction",
+        "increasing",
+        "--rules",
+        "g3t256,g5t256",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4",
+        "--source-final-check",
+        "radial",
+        "--spectrum"
       ]
     },
     {
-      "name": "D150-K17-first-reception-H080-archive-audit",
-      "script": "free_paths_D150_first_reception_4f20805d.py",
+      "name": "contact-F15-h060-30deg-decreasing-source",
+      "script": "contact_F15_30deg_fine_4f20805d.py",
       "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
         "--out",
         "{out}",
-        "--also-audit-h080"
+        "--direction",
+        "decreasing",
+        "--rules",
+        "g3t256,g5t256",
+        "--kernel-cache-mib",
+        "6500",
+        "--tile-rings",
+        "4",
+        "--source-final-check",
+        "radial",
+        "--spectrum"
+      ]
+    },
+    {
+      "name": "fold-source-a90-K25-G5-center",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "fold-G5"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K25-to-K33",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "full90-K33"
+      ]
+    },
+    {
+      "name": "source-H060-full90-K21-K25-tangents",
+      "script": "amplitude_returned_continuations_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--task",
+        "full90-tangents"
       ]
     }
   ]
