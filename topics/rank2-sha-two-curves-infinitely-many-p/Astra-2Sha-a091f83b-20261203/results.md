@@ -16,6 +16,8 @@
 
 - [R5：固定Kummer曲面Brauer界与两原通常群所在位置](results/R5-fixed-kummer-brauer-and-original-usual-groups.md)：Kummer的Brauer商阶≤16、指数≤4，原Sha奇部保留在乘积的反变代数Brauer中，不能据Kummer界消去。
 
+- [R6：两真实局部可解挠子乘积内的精确最小亏格](results/R6-exact-genus-of-two-genuine-sha-torsors.md)：阶n1,n2≥3时双支配光滑有理除子的最小亏格为1+n1n2；任意共同覆盖也有阶整除约束。
+
 ## 来源与尚未闭合的目标
 
 文献现状见 notes/LITERATURE-20261203.md；精确缺口见 open.md、GAPS.md。任何共同函数、类群判据或几何边界都不等于无穷多个研究素数的结论。
