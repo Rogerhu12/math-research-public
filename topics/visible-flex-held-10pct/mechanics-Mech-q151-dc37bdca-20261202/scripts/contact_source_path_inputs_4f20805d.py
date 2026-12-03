@@ -72,7 +72,7 @@ def anchor(q,work):
             wanted=dict(K=16,M=8,radial=base['parameters']['contact_radial'],angular=base['parameters']['contact_angular'],
                        penalty=base['parameters']['penalty'],theta_deg=base['theta_deg'],W_sha256=k['W_sha256'],A_sha256=k['A_sha256'])
             spec=sm['spectrum_head'];frame={};gs=None
-        elif q['kind'] in ('K12-peak','K12-fine-finger'):
+        elif q['kind'] in ('K12-peak','K12-fine-finger','K12-penalty'):
             k=m['model_contract']
             if q['kind']=='K12-peak':
                 base=k
@@ -82,6 +82,11 @@ def anchor(q,work):
                 refs=sm['frame_identity']['current_reference_arrays'];spec=sm['spectrum_head']
             else:
                 base=k['parent_contract']
+                if q['kind']=='K12-penalty':
+                    check(sm['unchanged_material_contact']['new_penalty']==k['penalty']==2*base['penalty'] and
+                          k['contact_radial']==base['contact_radial'] and k['contact_angular']==base['contact_angular'],
+                          'Doubled-penalty anchor changed its material finger quadrature')
+                    base=base['parent_contract']
                 wanted=dict(K=12,M=8,radial=k['contact_radial'],angular=k['contact_angular'],penalty=k['penalty'],
                             theta_deg=base['theta_deg'],W_sha256=k['W_sha256'],A_sha256=k['A_sha256'])
                 refs=detail['terminal_coordinate_arrays'];spec=sm['spectrum']

@@ -22,8 +22,8 @@ def coordinate_indices(old, fine):
 
 
 def nested_tangent(old, fine, Aold, Wold, Afine, kept, added):
-    """Keep every old allowed column and scale only the 204 appended directions."""
-    if Aold.shape != (6,old.size) or Afine.shape != (6,fine.size) or Wold.shape != (old.size,old.size-6) or len(added)!=204:
+    """Keep every old allowed column and scale only the appended physical directions."""
+    if Aold.shape != (6,old.size) or Afine.shape != (6,fine.size) or Wold.shape != (old.size,old.size-6) or len(added) not in (12,204):
         raise ValueError('Wrong dimensions for the old and fine upper-patch control')
     relative_A = _relative(Afine[:,kept], Aold)
     if relative_A > 1.e-11 or np.linalg.matrix_rank(Aold) != 6:
@@ -57,7 +57,7 @@ def nested_tangent(old, fine, Aold, Wold, Afine, kept, added):
     actual_rank = int(np.linalg.matrix_rank(tangent))
     if actual_rank != fine.size-6 or error > 1.e-7 or not np.array_equal(tangent[kept,:Wold.shape[1]], Wold):
         raise ValueError('A physical allowed direction is missing or changes the old controls')
-    receipt = dict(old_coordinates=old.size, fine_coordinates=fine.size, old_allowed=Wold.shape[1], fine_allowed=actual_rank, added=204,
+    receipt = dict(old_coordinates=old.size, fine_coordinates=fine.size, old_allowed=Wold.shape[1], fine_allowed=actual_rank, added=len(added),
                    old_columns_retained_exact=True, relative_A_restriction=relative_A, relative_H0_restriction=relative_H,
                    control_residual=error, old_W_sha256=_raw(Wold), fine_W_sha256=_raw(tangent),
                    old_metric_min=float(old_values[0]), old_metric_floor=floor_old,

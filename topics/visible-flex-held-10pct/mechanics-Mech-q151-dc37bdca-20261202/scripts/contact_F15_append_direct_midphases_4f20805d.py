@@ -22,7 +22,7 @@ def native_delta(shell,geom,deg):
     return delta
 
 
-def build(old,fine,geom):
+def build(old,fine,geom,progress=None):
     if (old.K!=fine.K or old.M!=8 or fine.M!=8 or old.size!=fine.size or len(old.enrichment)!=15
             or tuple(old.angles)!=tuple(np.arange(15.,180.,15.)) or old.enrichment!=fine.enrichment
             or not all(np.array_equal(a,b) for a,b in zip(old.basis.extra,fine.basis.extra))):
@@ -44,6 +44,7 @@ def build(old,fine,geom):
         norm=float(np.sqrt(inner(v,v)))
         cutoff=1.e-11*max(1.,initial)
         audit[label]=dict(direct_native_norm=initial,orthogonal_complement_norm=norm,original_rank_cutoff=cutoff)
+        if progress is not None:progress(dict(added_native=dict(audit),appended_order=[n for _,n in new_names],pending=label))
         if not norm>cutoff:
             raise ValueError('A requested direct phase field is below the unchanged independent-column criterion: '+label)
         fine.basis.extra.append(v/norm);fine.enrichment.append(label);new_names.append((deg,label))
@@ -53,7 +54,8 @@ def build(old,fine,geom):
     fine._geom=geom
     def arbitrary(this,chart,q,u,side):
         field=old.sample(chart,q,u,side)
-        natural=np.asarray(geom.jets(chart,np.asarray(q),np.asarray(u),alpha=0.,side=side,markers=False))*this.scale*150/geom.height
+        scale=this.scale*150/geom.height
+        natural=np.asarray(geom.jets(chart,np.asarray(q),np.asarray(u),alpha=0.,side=side,markers=False))*scale
         for deg,label in new_names:
             v=physical_delta(this,geom,chart,q,u,side,deg,natural)
             co=this.enrichment_coeff[label]
@@ -125,3 +127,50 @@ def representation(old,fine,geom):
                     smallest_tested_row_source_norm=float(ref.min()))
     return dict(normalized_native_column_relative=errors.tolist(),independent_offgrid=points,
                 normalized_threshold=1.e-7,all_normalized_native_columns_pass=bool(max(errors)<=1.e-7))
+
+
+def complete_allowed(old,fine,Aold,Wold,Anew):
+    from contact_F15_ritz_order_map_4f20805d import nested_tangent
+    if old.K!=fine.K or old.M!=fine.M or fine.size!=old.size+12:
+        raise ValueError('Expected exactly twelve strictly appended physical directions')
+    kept=np.arange(old.size);added=np.arange(old.size,fine.size)
+    W,checks=nested_tangent(old,fine,Aold,Wold,Anew,kept,added)
+    H=fine.reference_stiffness();energies={}
+    for deg in np.arange(7.5,180.,15.):
+        label='phase_'+format(deg,'g');co=fine.enrichment_coeff[label]
+        raw=np.zeros(fine.size)
+        raw[fine.basis.size:fine.basis.size+len(co)]=co
+        incremental=np.zeros_like(raw)
+        incremental[fine.basis.size+len(co)-1]=co[-1]
+        e,ei=float(raw@H@raw),float(incremental@H@incremental)
+        energies[label]=dict(full_source_natural_Koiter_quadratic=e,independent_part_natural_Koiter_quadratic=ei,
+                             ratio=ei/e if e>0 else None)
+    checks['native_koiter_source_and_independent_components']=energies
+    return kept,added,W,checks
+
+
+def same_material_contact(old,fine,cp,x,z,d,theta,p):
+    from contact_waist_4f20805d import Contact
+    from contact_loaded_tangent_4f20805d import visit
+    parent=Contact(old,p.contact_radial,p.contact_angular,p.radius)
+    if not np.array_equal(cp.rest_centers,parent.rest_centers) or len(cp.bands)!=len(parent.bands):
+        raise ValueError('The physical fingertip pose or material bands changed')
+    for a,b in zip(parent.bands,cp.bands):
+        for k in ('ref','weights','sign','q','u','side','dq','B','H'):
+            if not np.array_equal(np.asarray(getattr(a,k)),np.asarray(getattr(b,k))):
+                raise ValueError('Different contact band geometry or Cartesian harmonic factor '+k)
+        for old_extra,new_extra in zip(a.extra,b.extra):
+            if not np.array_equal(old_extra,new_extra[...,:len(old.enrichment)]):
+                raise ValueError('Original enriched contact field is not a literal prefix')
+    lo,clo=visit(parent,x,theta,d,p.penalty,0.,None)
+    hi,chi=visit(cp,z,theta,d,p.penalty,0.,None)
+    if lo!=hi:raise ValueError('Material activation changed under zero-phase embedding')
+    u,g,gd,m,_=parent.value(x,theta,d,p.penalty)
+    v,h,hd,n,_=cp.value(z,theta,d,p.penalty)
+    dev=float(np.linalg.norm(g-h[:old.size]))
+    if (not np.isclose(v,u,rtol=2.e-8,atol=1.e-9) or not np.isclose(n,m,rtol=2.e-8,atol=2.e-9)
+            or not np.allclose(gd,hd,rtol=2.e-8,atol=2.e-9) or dev>2.e-9+1.e-7*np.linalg.norm(g)):
+        raise ValueError('Original fingertip energy, load, torque or retained derivative changed')
+    return dict(material_faces_and_weights_identical=True,old_basis_is_exact_prefix=True,active_nodes=len(lo),
+                old_active=clo['active_set_sha256'],extended_active=chi['active_set_sha256'],
+                old_energy_Nmm=u,fine_energy_Nmm=v,old_torque_Nmm=m,fine_torque_Nmm=n,gradient_embedding_l2=dev)
