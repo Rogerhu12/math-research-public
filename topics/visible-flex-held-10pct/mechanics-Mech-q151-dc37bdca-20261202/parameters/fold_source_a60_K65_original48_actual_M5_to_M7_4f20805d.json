@@ -1,0 +1,58 @@
+{
+  "degree": 60,
+  "original_ring": [
+    48,
+    128
+  ],
+  "K": 65,
+  "M": [
+    5,
+    7
+  ],
+  "fold_plan": "parameters/fold_source_a60_K21_actual_native_4f20805d.json",
+  "fold_plan_sha256": "b3aead648eb66d5c0560e2bd23ddeb71ab1b73d8fa38a6da2e93316535747352",
+  "parent": {
+    "producer": "47141520823/1/fold-source-a60-original-48ring-K49-to-K65-G3-G5/15749463697/6c11e8ae77435b871595141a2ff8396e8b96265210c15592683ebd040c9ebb0f",
+    "receipt_sha256": "13a437d02638d6d16f75e3ca88ba40431f9ce158733057e1efc19ad1d7c6d808",
+    "rule_pair_sha256": "84c2ef76bd3da65bfd99906f7563a8a79891f61d0ca3fb740ad736dad07721d9",
+    "x_sha256": "1f5197d8cabc84e20995da7c083325bcc268b119792f41fd77725012d307c75f",
+    "h_mm": 0.016299967013871635,
+    "C_mm": 8.357269862293279
+  },
+  "stages": {
+    "G3": {
+      "field": "G3/segment-000/states/d358baf3809a5e7978fce55a903bbe50325f75151264f1733c1100da8e9cd996.npz",
+      "npz_sha256": "d358baf3809a5e7978fce55a903bbe50325f75151264f1733c1100da8e9cd996",
+      "progress": "G3/segment-000/progress.json",
+      "progress_sha256": "c5c3e1a8d2846078b0cc4c0d7bf21530c6215200c1792949100b1002fc166a54",
+      "index": "G3/segment-000/states/blocks/full_section/index.json",
+      "index_sha256": "166885e4d15b93a8d520579e3c67dcc20bb5ffb7ed1d9936e1d98aebb4501cff"
+    },
+    "G5": {
+      "field": "G5/segment-000/states/9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153.npz",
+      "npz_sha256": "9ca9234887498896894c97c938d551863d490e34fdc990adcd61af3a0108f153",
+      "progress": "G5/segment-000/progress.json",
+      "progress_sha256": "71059ea43904be4077d049aef7a300108f47a7576ff195c5d3aab6e9c0c61f92",
+      "index": "G5/segment-000/states/blocks/full_section/index.json",
+      "index_sha256": "89a25ac235cd3bb2fcff4f26d31f73c5eebcd05b51d5528622becc1c80871bcb"
+    }
+  },
+  "additional_source": {
+    "scripts/fold_K65_angular_saved_inputs_4f20805d.py": "12abc296d894d66e42a3525e611f0c9453ff2ec3477a6083e15530de34ce730b",
+    "scripts/fold_K65_angular_deformed_border_4f20805d.py": "615afec2250a25612461b218d5375d51fc5d75b0ecbeaaed4af5542641e9d680",
+    "scripts/amplitude_local_angular_order_4f20805d.py": "c8ad9a40d45d515a113aae680249d8160bef4fec19c96cbdc8febc9768c97fe4",
+    "scripts/amplitude_local_meridian_basis_4f20805d.py": "c57a4b8f6165fec641ddb5fe93539bc98563b3cb2fdfe3440baaecd42592dfa6",
+    "scripts/amplitude_multithickness_registered_sweeps_4f20805d.py": "aad8eef60a39ef42d7c88f04e68fa546abe16fb9c78a0420758226f516c9f05e",
+    "scripts/amplitude_angular_M9_reference_border_4f20805d.py": "9fb83097542959a153ac8daf192e8788701b0f4e6eba10c4ca2137126869f6d9",
+    "scripts/fold_actual_K49_to_K65_source_4f20805d.py": "50ffcaaca22d2dbc04891aa8422aa753080d59ff86ab52fe8c516e984ee04cd6",
+    "scripts/fold_theta256_saved_arrays_4f20805d.py": "d51900a1fbc0229260beee9df8f94daa20eafa9f905e9b355d2c727c85b79aa0",
+    "scripts/fold_source_portable_G5_4f20805d.py": "b8675f7cff781a3190704daa08187c4bec274fa2216a9de6cdf6165231150461",
+    "scripts/amplitude_nested_spectrum_4f20805d.py": "75a6d0e026e9fcc6a0fd2ea9482570d5110fa5d49679751d07129eaeef2d65b5",
+    "scripts/fold_K65_original48_angular_inputs_4f20805d.py": "e66a555a5135e8089cea2cd38131fdeab30af073263f4795ba3539aba1e0c87b",
+    "scripts/fold_original48_native_M7_components_4f20805d.py": "94be15da9676b1eb339aac8620451584fd1b1ec0bf280eada06242324ef1fb2d",
+    "scripts/fold_K65_source_M5_to_M7_center_4f20805d.py": "d3d74a2e2571cfe147ab89199ba163741ea2aa07bf315f0539217e718d4106bd",
+    "scripts/fold_native_angle_actual_successor_4f20805d.py": "e53a8139a0e6a053c418490a2fe0535a1c5f1c6823764d041e43ffe1fbf76720",
+    "scripts/fold_source_native_angle_4f20805d.py": "f9ab1b77d2e42114d3efcf45e02be9b831250c9c449730f4c10c8c445ae087d2",
+    "scripts/ritz_tangent.py": "d80ad3365395132d09642b981209a03c9f2a77c749b632358c6f3b2d8ab2422f"
+  }
+}

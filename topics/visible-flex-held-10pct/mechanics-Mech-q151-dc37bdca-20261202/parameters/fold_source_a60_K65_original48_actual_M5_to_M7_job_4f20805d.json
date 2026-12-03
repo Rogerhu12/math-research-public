@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "name": "fold-source-a60-actual-original48-K65-M5-to-M7",
+      "script": "fold_K65_original48_M5_to_M7_center_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--out",
+        "{out}",
+        "--request",
+        "parameters/fold_source_a60_K65_original48_actual_M5_to_M7_4f20805d.json",
+        "--request-sha",
+        "031dfa72c8574828270d640adfae75281d372912c84bacafca30bf78b96e09d1",
+        "--minutes",
+        "278"
+      ]
+    }
+  ]
+}
