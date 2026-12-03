@@ -1,0 +1,20 @@
+{
+  "name": "source-H060-real-full90-L2-to-broad-shoulder-L3",
+  "script": "amplitude_real_L2_to_broad_L3_full90_4f20805d.py",
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--request",
+    "parameters/amplitude_H060_full90_broad_L3_from_real_L2_4f20805d.json",
+    "--request-sha",
+    "893f69eb0003699aa49d1edd03d9259b9615c3c307c6a4e8d5c808eb7d2600a8",
+    "--max-steps",
+    "65",
+    "--minutes",
+    "255"
+  ]
+}
