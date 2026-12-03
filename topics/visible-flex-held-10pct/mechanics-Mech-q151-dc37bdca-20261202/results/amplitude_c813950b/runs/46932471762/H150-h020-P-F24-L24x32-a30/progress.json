@@ -5,15 +5,11 @@
   "level": "P-F24-L24x32",
   "mode": "fixed",
   "label": "H150-h020-P-F24-L24x32-a30",
-  "at_utc": "2026-12-03T03:21:48.176509+00:00",
-  "elapsed_s": 553.656641411,
+  "at_utc": "2026-12-03T03:24:52.166039+00:00",
+  "elapsed_s": 737.646172936,
   "process_returncode": null,
-  "output_lines": 14,
+  "output_lines": 20,
   "last_output": [
-    "{\"event\": \"model\", \"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"unknowns\": 2254, \"quadrature_points\": 233472, \"elapsed_s\": 36.44872426986694}",
-    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 1.0, \"direction\": \"from_A\", \"U_J\": 0.0018967849151232303, \"residual\": 1.2125522741006837e-09, \"converged\": true}",
-    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.95, \"direction\": \"from_A\", \"U_J\": 0.0017897307454733777, \"residual\": 3.304006750553639e-09, \"converged\": true}",
-    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.9, \"direction\": \"from_A\", \"U_J\": 0.0016974193608176654, \"residual\": 2.0234041088461283e-09, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.85, \"direction\": \"from_A\", \"U_J\": 0.001618403020902503, \"residual\": 1.315067024212735e-09, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.8, \"direction\": \"from_A\", \"U_J\": 0.001551537261709522, \"residual\": 9.216075748912537e-10, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.7, \"direction\": \"from_A\", \"U_J\": 0.0014508207074298185, \"residual\": 8.295795515163128e-07, \"converged\": true}",
@@ -23,7 +19,13 @@
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.3, \"direction\": \"from_A\", \"U_J\": 0.0014199336503475106, \"residual\": 2.390293731018323e-07, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.2, \"direction\": \"from_A\", \"U_J\": 0.0014958328715912806, \"residual\": 2.0341462195193485e-07, \"converged\": true}",
     "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.1, \"direction\": \"from_A\", \"U_J\": 0.0016034254926101056, \"residual\": 1.813718305025742e-07, \"converged\": true}",
-    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.0, \"direction\": \"from_A\", \"U_J\": 0.0017423036786490956, \"residual\": 1.6968194807042642e-07, \"converged\": true}"
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.0, \"direction\": \"from_A\", \"U_J\": 0.0017423036786490956, \"residual\": 1.6968194807042642e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.0, \"direction\": \"from_B\", \"U_J\": 0.001742303678649086, \"residual\": 2.1265073311405053e-09, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.1, \"direction\": \"from_B\", \"U_J\": 0.0016034254926101028, \"residual\": 1.3166839313450958e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.2, \"direction\": \"from_B\", \"U_J\": 0.0014958328715912734, \"residual\": 1.3305451931717072e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.3, \"direction\": \"from_B\", \"U_J\": 0.0014199336503474974, \"residual\": 1.4213216949742727e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.4, \"direction\": \"from_B\", \"U_J\": 0.0013763298649151277, \"residual\": 1.6027869647522004e-07, \"converged\": true}",
+    "{\"case\": \"H150-h020\", \"level\": \"P-F24-L24x32\", \"alpha\": 30.0, \"fraction\": 0.5, \"direction\": \"from_B\", \"U_J\": 0.0013659153636320861, \"residual\": 1.9039204956899305e-07, \"converged\": true}"
   ],
   "status": "progress only; not acceptance"
 }
