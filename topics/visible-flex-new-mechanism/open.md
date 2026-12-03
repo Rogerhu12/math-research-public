@@ -69,3 +69,6 @@ c8b83c/12f79b/24d5f源、配置和workflow。512/1024只解新.080001入口，�
 
 
 **2026-12-03 07:54:20 UTC 正向新输入：** 不再拟坏已证宽腰；以6fd6全部连续肩为保护区，外帽由同一Cartesian图的三主迹Hermite续接及夹紧自由XYZ定义。真尾差同时含节点径向求值和角插值，已有明确C²/Gram传递式，须在实际冻结候选上付界。首次两新fit/三持出入口已推，旧科学不重算。
+
+
+- **2026-12-03 08:10 UTC，实际整帽更新**：[完整夹紧帽](notes/R938-the-returned-complete-cap-clamped-to-the-certified-wide-shoulder.md)47062752065两fit/三持出已完成，共同g约.238，κ4.471在真rim+.018使κDsample/10=1.3166。从冻结8bf5d50b存态做局部位置minimax，不重旧fit；同一实体的完整度量、C²缝与厚度仍开。
