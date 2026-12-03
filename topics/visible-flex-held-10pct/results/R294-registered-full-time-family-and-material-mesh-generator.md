@@ -1,12 +1,12 @@
 # R294 — 原材料全时共轭、四标分配与最终生成入口
 
-本条给出当前共同候选的生成接口，不把尚未接齐的肩锥接口称为已闭曲面。
+本条给出当前共同候选的生成接口。§1–15 保留各接线阶段的实际范围；§16–18 已消费完整闭图回执并实际生成同一材料网格的五份 PLY。
 本条首次登记的实际工作是通用生成核心及其独立结构核对；
 没有求解新帽场或肩场，没有物化 R291 §12 的备用方向，也没有新增精化层。
 
 **最新放置见 §14：采用真实物理角均值 $d_*$；先前固定二进制 $d_0$ 仅保留为历史预览。**
 
-最终拟绑定的同一组输入仍为：
+最终绑定的同一组输入为：
 
 | 对象 | SHA256 |
 |---|---|
@@ -637,7 +637,7 @@ $$
 $
 \frac1{2\pi}\int_0^{2\pi}
  [(R_\alpha X(s_m,u-\alpha))_z-
- (R_\alpha C(r_m,u-\alpha))_z],du=d_*.
+ (R_\alpha C(r_m,u-\alpha))_z]\,du=d_*.
 $
 
 因此采用 R212 的原全时共轭时不需重新选择竖移。
@@ -750,3 +750,199 @@ $$
 git pull --rebase origin main 到
 115a1c5549dc30343edd5c51b4fe57d111ee06a6；
 两 README 与§14记录的规则 blob 均无差异。
+
+
+## 16. 实际完整肩锥定义与十二份证明文件的绑定
+
+后继总装采用 [R298](R298-the-complete-bf5e-marked-closed-family.md)
+已经证明的同一闭图，准确肩锥 cut 仍为
+$7182982917234425/4503599627370496$，桥变量是原弧长 $s$。
+六个实际宽度为
+
+| 项 | 准确 $s$ 宽 | 实际核 |
+|---|---|---|
+| 零阶法向 | $1/100000$ | 原 quintic Hermite |
+| 零阶切向 | $8/25$ | 三段 quartic，层参数 $1/64$ |
+| 一阶法向、切向 | 各 $1/100000000$ | 原 quintic Hermite |
+| 二阶法向、切向 | 各 $1/100000000$ | 原 quintic Hermite |
+
+切向零阶核直接消费 segmented_cone_bridge.cjs::exactKernelValues，
+原源 SHA256 为
+139daf7921927efe045f41188acf01579dd71eb528ed5b1b8c113e77f51a53cb；
+没有拿一个 quintic 预览代替实际三段核。
+有限点表也包含其两个准确内结点 $1/64,63/64$ 对应的材料环。
+宽度及核改变的只是本次**正式采用的桥定义**，
+并非修改原已付帽场或肩场。
+
+准确 cut 半径直接绑定原 terminal-packet.json，
+SHA256 为
+7d1b961ce1f08d5494f16c961d19121a7f1e15a074b183ac360c8676fbbdc0cc。
+从其 radius_center、radius_error 得到准确有理区间
+$[r_c-e_r,r_c+e_r]$，并核对 chart_inactive 与 rpp_exact_zero。
+没有使用粗 guard 半径替代这份实际区间，
+也没有用其中心重新定义物理 cut。
+真实桥系数仍是原真 ODE 与原锥的完整 Cartesian 两阶差；
+有限 packet 只用于预览。
+
+完整 proof ledger 的生成源为
+write_bf5e_closed_family_ledger.cjs，
+SHA256
+171c61c55060cd644b28665d23eae64b8a24388963e27bdc0473cd4d33ecfc35；
+该版含原 terminal packet 在内的十二份必要输入。
+对应原 R298 正文 SHA256 为
+da1babfd7e4ec8634a0e9507f4149abfa8236b16c02512cf5b443d8f19674181。
+实际文件检查同时核对原整帽、原两桥、原肩 metric / geometry、
+真物理均值、肩锥桥、独立 review、原 packet 及参数文件。
+mean-placement.json 被逐字重建为 §15 的 40ee03e3…d414。
+
+首次总装 run 47083188546 / job 144172216182 在实际文件环境中通过
+十二项绑定，得到
+
+| 文件 | SHA256 |
+|---|---|
+| closure-ledger.json | 6308eefc4d93dd27094e174528441fa37a8072060e9cf462f18f227e09a31999 |
+| parameters/shoulder-cone-definition.json | b85bdbbaa69365967385620369e138ab7201d5d8e464198621e13394833ba14e |
+
+它随后在有限三角片检查处失败，未生成 PLY。
+工件 15706799640（ZIP
+a0abcde36fe5d3a89ebab52b36b9780e6466df8e17d1adbe5542c41a916d4de1）
+保留这些已成功绑定的文件；失败不抹掉既有记录。
+本版 ledger 的 terminal_tolerance_met 为 false，
+对应当时原桥约 $1.835\,10^{-11}$ 的上界；
+后继若对**同一准确图**证明更锐的界，可以另附新账本，
+不必重生成曲面或网格坐标。
+
+## 17. 真正失败的有限面及共同材料采样修复
+
+为避免重算任何原组件，后继 writer 在检查三角面以前，
+先保存全部已经评价的五时坐标、材料标签和拓扑。
+run 47085130225 / job 144179025638 实际保留
+
+- artifact 15708540653，ZIP
+  3b2c5f064b8b5e998934c0480a20d8fd028643c18f42e0377caa885f073ed468；
+- mesh/finite-mesh-states.json.gz 的解压 SHA256：
+  39478e6cd7e0eac13b37601fbc48d4dd415b07742e241dfbbfbd263c5cb3ef5f；
+- 该 gzip 自身 SHA256：
+  d6d2cf52c86439f53ec517206c446553c3af3bb996fc83d86ba22b629b65be23。
+
+诊断精确定位到 $t=1/4$ 的 face 1971，
+顶点编号为 $[955,1018,1019]$。
+相邻两环的准确材料半径分别为
+
+$$
+r_1=\frac1{100000},\qquad
+r_2=\frac{2951479051793529}{295147905179352825856}.
+$$
+
+它们的 binary64 显示值只相差
+$1.6940658945086007\,10^{-21}$。
+在该时刻和材料角，顶点 955 与 1019 的完整有限坐标逐字相同：
+
+$$
+(8.314696123024186\,10^{-6},
+ -5.555702330189303\,10^{-6},
+ 1.231243993693342).
+$$
+
+因此该面的精确 split-coordinate determinant 为 0，
+其中一条边的长度也为 0。
+这条实际失败是两个几乎重合的采样环在浮点评价后重复，
+不是一个负 determinant 被较宽门槛放过，
+也不是对真实曲面已证定向的反例。
+单独有连续正支撑证明，并不自动保证任意选取的有限三角片非退化。
+
+修复只作用于**有限采样计划**：
+对同一图表中相邻、相差不超过
+$32\,\mathrm{EPS}_{64}\max(|q_1|,|q_2|)$ 的采样标签，
+在五个时刻共同保留一环。
+原标记中心、准确 cut 和原 $r=R$ 端点具有保留优先级。
+本次实际只合并上述一对径环，保留 $r_2$。
+所有准确分支边界与真实几何定义仍在原 provider / 证明中；
+两个不同材料点没有因此在连续曲面上被认作同一点。
+
+新的 material-map.json.gz 完整保存：
+旧材料 ID 到新 ID、所保留原顶点索引、
+被并准确环及保留规则。
+对于省去的采样点，映射明示 same_exact_material_label=false，
+表示有限绘图的代表点；其余标签逐字保持。
+上下两侧同时应用同一环选择，五时共用同一套索引。
+没有逐时删不同顶点，也没有简单翻转或忽略失败面。
+
+replay_registered_finite_mesh.cjs 严格核对上述缓存、原配方、
+原同图 ledger 与材料核心摘要，然后只挑选缓存中的原坐标。
+它不调用任何曲面点评估器、原场求解器或证明生成器。
+实际代码还核对所有边恰有两个反向入射面以及 Euler 特征数；
+随后原 writer 的每面严格朝向与每文件 $5$ MB 门全部照常执行。
+
+| 后继源 | SHA256 |
+|---|---|
+| registered_shoulder_cone_preview.cjs | c65fa7f16d4a7b675f5e146113c7e67d042521f3648335c15db03e0120311a11 |
+| prepare_bf5e_registered_export.cjs | 8bf6e56c43cc9c6cdd029f612904849eddfd9929b77eb6cc83ddb55d4d35b003 |
+| registered_family_mesh.cjs | bfd991bcabe38de667a23d1172cdeb07a12dcd1772a57b31a2160a28e5f37c57 |
+| registered_family_material_plan.cjs | 257b4f233db91dd8f9c68a74a64a94da5529084582f72750e657eead07301bfa |
+| replay_registered_finite_mesh.cjs | 9327541966ea13adf06ad9fd59c8fa8e4ddb97121d2946798504d3b54f67461a |
+
+## 18. 五份实际同材料 PLY 已生成
+
+唯一缓存重放 run 47086231780 / job 144182914317 成功，
+冻结源 d70c8ec04c087999ef3b15a59eaac0f179a0d4a9，
+workflow head cbcfd801404489b32bcb20c557a325e8381765b5。
+实际 Deno 2.9.6 文件执行只消费 §17 的已付缓存。
+输出 artifact 15708997387，
+名称 held10-replayed-bf5e-five-family-meshes-47086231780-1，
+共 3773210 bytes，ZIP SHA256 为
+0318f45d5bbd5273cc6e9a6ffcc867fac94f34fcecc6c7b51cf8eb5cbdcaca9b。
+
+每份 PLY 都有 14018 个顶点、28032 个三角面和 42048 条无向边；
+准确整数 Euler 特征数是 2。
+所有边均有且仅有两个反向入射面，
+五时全部三角面均通过保留的严格外向检查。
+所有文件都保留 z_base 与 marker_z_offset 两列，
+四个原微小标记的配方和材料编号未改。
+
+| 工件内文件 | bytes | SHA256 |
+|---|---:|---|
+| mesh/t-0-of-4.ply | 2397893 | b87e5ba9e3999c987b3cf221ece29f7b180ab9c29a7823b3d27ffa0a0d0af1b2 |
+| mesh/t-1-of-4.ply | 2398431 | 0133566fadec16c6fcf2e298119a5ce24c7d166abb7d312ad23a7b8598b71f4b |
+| mesh/t-2-of-4.ply | 2398463 | bf9eb019032488f4ef09ae69e4afefec095a906879401b88aa038b7ec4c8a7f4 |
+| mesh/t-3-of-4.ply | 2398413 | f5591cc85702bae0d95d09acbdf1add9478feaf2bbbeefa920b14479b3e155ab |
+| mesh/t-4-of-4.ply | 2398136 | f9985ec7841b05edf57084686a6bbbefddf4f2d922f435562e78b9b9010db30c |
+
+每份均严格小于 $5\,000\,000$ bytes。
+mesh/mesh.json 的 SHA256 为
+9a7a464545458063b44954f7d521cf9f354403b1f358022a2dfc3dd776562454，
+mesh/family-recipe.json 为
+7ed28d6217fe73cb40310b6829e218a580010119df7ce3a168330e656c97f42f。
+manifest 绑定同一准确原图、五时共用材料标签、源、
+完整 cache lineage 与原十二文件已验证的 ledger
+6308eefc4d93dd27094e174528441fa37a8072060e9cf462f18f227e09a31999。
+这些都是 Actions 工件中的可重算输出，没有提交到 git 或 Release。
+
+这些网格是已证明连续配方的有限采样，不把三角网格本身称为 $C^2$ 图，
+不从五个时刻外推全时证明，不用有限顶点代替全域支撑、reach 或曲率界。
+显示竖移仍按 §15 的有限中点，真实族定义始终采用 $d_*$。
+原 trial 到真图、放置区间和未付浮点评价误差继续分列；
+本次没有新建一个未付的总顶点误差保证。
+
+为定位可能更锐的连续半径后验，manifest 另记录有限诊断：
+五时最大采样范数约为 $1.489252328222087$，
+在北侧原肩材料环
+$\ell=4631785536285647/4503599627370496$，
+$t=0,u=0$ 的点为
+$(1.1171287710732094,0,0.9848328822472205)$。
+这只是已保存有限点的诊断，不作为连续直径或支撑界。
+
+实际 pull 与两规检查分别为：
+
+- 首次总装：10:09:30 UTC，
+  b7d45465463633b7977fd859a34a05173f5c82b3；
+- 完整缓存诊断：10:21:05 UTC，
+  19b7b7cbf0b6929cc14493762de7a04d5d9a05bb；
+- 实际五份成功输出：10:27:46 UTC，
+  e98969c08f98567104aa62b4e823bfb1bbabc08f。
+
+三次根 README / 课题 README 均仍为
+b9484a599d60e395cafa7258690df32bca330fc2 /
+97184886944bc839ebc52d95162523125f9608c8，差异为空。
+后继同图若只收紧完整误差账本，保留本表五份 PLY 原 SHA，
+只另外绑定新证明，不把证书收紧写成新的物理曲面或新精化层。
