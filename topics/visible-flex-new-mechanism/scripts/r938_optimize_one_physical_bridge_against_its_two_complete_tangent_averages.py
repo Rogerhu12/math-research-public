@@ -43,7 +43,7 @@ def worst(a,count):
 
 
 class Space:
-    def __init__(self,t,u,weights,L,donor,unit_height,lower,cap,params):
+    def __init__(self,t,u,weights,L,donor,unit_height,lower,cap,params,linearize=True):
         self.t,self.u,self.w,self.L=t,u,weights,L
         self.base=donor;self.height=unit_height
         self.pieces=(lower,cap)
@@ -53,7 +53,7 @@ class Space:
         self.shape=(3,self.basis.R[0].shape[1],self.basis.U[0][0].shape[1])
         self.ids=np.indices((len(t),len(u))).reshape(2,-1)
         self.where=tuple(self.ids)
-        self.mats=[self.basis.matrices(a,self.where) for a in range(3)]
+        self.mats=[self.basis.matrices(a,self.where) for a in range(3)] if linearize else []
         self.hh=unit_height.reshape(6,-1,3)
 
     def state(self,x):
@@ -94,6 +94,50 @@ def minimum_quartic(coeff):
     return values[i],Z[i]
 
 
+
+def physical_cloud(S,W,height):
+    """Complete upper surface and its lower reflection, with derivative identities for every point."""
+    xyz=[];normal=[];tangents=[];indices=[];moving=[]
+    def piece(X,T,U,N,idx,dh):
+        xyz.append(X);normal.append(N);tangents.append(np.stack((T,U),axis=1))
+        indices.append(idx);moving.append(dh)
+    X,T,U=(a.reshape(-1,3) for a in W[:3])
+    piece(X,T,U,unit(np.cross(U,T)),np.arange(len(X)),np.zeros(len(X)))
+    for i,p in enumerate(S.pieces):
+        X,T,U=(a.reshape(-1,3).copy() for a in p[:3])
+        X[:,2]+=i*height
+        piece(X,T,U,unit(np.cross(U,T)),np.full(len(X),-1),np.full(len(X),i))
+    Z=np.array([[0.,0.,S.base_pole+height]])
+    piece(Z,np.array([[1.,0.,0.]]),np.array([[0.,1.,0.]]),np.array([[0.,0.,1.]]),np.array([-1]),np.array([1]))
+    X,N,T,idx,dh=map(np.concatenate,(xyz,normal,tangents,indices,moving))
+    flip=np.array([1.,1.,-1.]);sg=np.ones_like(X)
+    return dict(X=np.concatenate((X,X*flip)),N=np.concatenate((N,N*flip)),D=np.concatenate((T,T*flip)),
+                idx=np.tile(idx,2),h=np.tile(dh,2),sg=np.concatenate((sg,sg*flip)))
+
+
+def ball_read(cloud,r,count):
+    X=cloud['X'];N=cloud['N'];tree=cKDTree(X);rows=[];report=[]
+    for sign in (-1.,1.):
+        dst,other=tree.query(X+sign*r*N,k=1)
+        chord=np.linalg.norm(X[other]-X,axis=1)
+        s=int(np.argmin(dst));report.append(dict(sign=sign,margin=float(dst[s]-r),
+            source=X[s].tolist(),target=X[other[s]].tolist(),chord=float(chord[s])))
+        # Self and seam duplicates never give a negative distance-minus-radius, and yield zero covectors.
+        ids=np.flatnonzero(chord>1e-7)
+        if len(ids):
+            ix=ids[worst(-dst[ids],count)]
+            rows.extend(zip(ix.tolist(),other[ix].tolist()))
+    return np.array(sorted(set(rows)),dtype=int).reshape(-1,2),report
+
+
+def pair_columns(S,c,field,ids,v):
+    ids=np.asarray(ids);vec=c['sg'][ids]*v
+    ret=np.zeros((len(ids),S.size));local=c['idx'][ids]
+    pick=local>=0
+    if np.any(pick):ret[pick]=S.world(field,local[pick],vec[pick])
+    if field==0:ret[~pick,-1]=c['h'][ids[~pick]]*vec[~pick,2]
+    return ret
+
 class ConvexModel:
     def __init__(self,space,x,opt):
         self.S,self.opt=space,opt;self.x=x;self.W=space.state(x)
@@ -105,7 +149,10 @@ class ConvexModel:
         self.ain,self.bup=opt['target_norms']
         self.metric_rows=[];self.soft=[];self.hard=[]
         self.rep=[]
+        
         self.geometry_rows()
+        self.cloud=physical_cloud(space,self.W,x[-1]);self.pairs,_=ball_read(self.cloud,opt['r'],opt['pair_rows'])
+        self.add_pairs(self.W,x[-1])
 
     def geometry_rows(self):
         S,W,g,op=self.S,self.W,self.old,self.opt
@@ -138,6 +185,21 @@ class ConvexModel:
         ids=worst(-A,op['geometry_rows'])
         jarea=S.world(2,ids,np.cross(T[ids],N[ids]))+S.world(1,ids,np.cross(N[ids],U[ids]))
         self.hard.append((-jarea,.4*A[ids]))
+
+    def add_pairs(self,W,height):
+        if not len(self.pairs):return
+        S=self.S;r=self.opt['r'];base=self.cloud;now=physical_cloud(S,W,height)
+        i,j=self.pairs.T
+        D=base['X'][j]-base['X'][i];T=base['D'][i]
+        xi=(np.linalg.pinv(T.swapaxes(1,2))@D[...,None])[...,0]
+        d=now['X'][j]-now['X'][i];m=unit(d-np.einsum('pi,pij->pj',xi,now['D'][i]))
+        z=2*r*m-2*D
+        jac=pair_columns(S,base,0,j,z)-pair_columns(S,base,0,i,z)
+        for k in (0,1):jac-=pair_columns(S,base,k+1,i,2*r*m*xi[:,k,None])
+        anchor=D-np.einsum('pi,pij->pj',xi,T)
+        norm2=dot(D,D);off=2*r*dot(m,anchor)-norm2
+        scale=np.maximum(norm2,.0001)
+        self.soft.append((jac/scale[:,None],off/scale,'pair'))
 
     def add_metric(self,evalsep,ids,z):
         S=self.S;g=self.old;sep=evalsep;tidx=ids//S.na
@@ -204,6 +266,8 @@ class ConvexModel:
             if not lp.success:break
             last=lp.x[:-1].copy()
             if sweep+1<op['exchange_sweeps']:
-                try:self.separate(S.state(self.x+last))
+                try:
+                    proposal=S.state(self.x+last)
+                    self.separate(proposal);self.add_pairs(proposal,self.x[-1]+last[-1])
                 except (ValueError,np.linalg.LinAlgError):break
         return last,dict(solves=report,whole_ring_ray_checks=self.rep)
