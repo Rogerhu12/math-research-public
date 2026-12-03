@@ -76,3 +76,13 @@
 - [R34：原整二维余子式与单素点二次乘积](results/R34-the-original-two-variable-cofactor-and-one-prime-quadratic-product.md)：AH整主猜想把实际原类识别为global differential的maximal minors，不忽略高余维；任何Sha[p]非零迫真实全残二次项消失。原π Euler可逆后，单barπ²群上的原二次乘积若非p幂即证整个通常主部零。仍缺无穷非幂。
 
 - [R35：原三次项的两条真Hilbert测度](results/R35-the-original-cubic-as-two-ramified-hilbert-measures.md)：正密度固定射线的原C³有完整双moving环带积分，深层经真实半线性对称模p全消；非有理斜率有level2首Witt精确权。固定U交数的竖直抵消保留，尚无跨p非消失。
+
+- [R36：三变量全局行列式与原Gaussian法向](results/R36-the-three-variable-global-determinant-and-the-original-gaussian-normal.md)（5c1e0f2da4cf59340411068a859b0c8d6c23dee5）：真正J反圆分参数交换两原字符，strict/full行列式在Gaussian平面给原两列det，原Q等于其C导数乘整轴单位；H−rC在选定处非分歧。未给跨p导数非零。
+
+- [R37：原低阶Robert检验的整曲线Lang字符](results/R37-whole-curve-lang-characters-for-the-original-low-order-robert-tests.md)（44237aa026b569df3ad56dbd3041969580203aee）：全部大惰p、任意精度h上保留原角色及周期tame lifts，坏时整曲线字符平凡；全局平凡与每原mark的共同惯性平凡等价。
+
+- [R38：实际首位惯性多项式与原局部幂性](results/R38-the-first-digit-inertia-and-the-original-local-power-test.md)（5ca82a238c70a2908a2731ee1d7f15166c23e9cc）：指定原level2乘积的Hilbert字符给明确AS多项式，Swan为最高非p次数；角权排除unramified线。所有二次乘积为局部p幂恰等价原X_d modp∈I³，未给水平非零。
+
+- [R39：自对偶反圆分平面及原双源挠长度](results/R39-the-self-dual-anticyclotomic-plane-and-the-original-two-source-torsion-length.md)（b18eefa48bbdb560918bc914ed163294487e9949）：真实M上symplectic诱导及Lagrangian使D(0,Z,H)恒零。实际t_p为偶、t_p≥s137+s219−2，且t_p=h137+h219−|b137−b219|、Q=unit·Z^{t_p}h_c。无须h_c非零，t_p≤4即至少一条通常有限；未证无穷p的界。
+
+- [R40：原普通整曲线字符及étale同源特征条件](results/R40-the-ordinary-whole-curve-robert-character-and-its-etale-isogeny-eigencondition.md)（9e4183f6a1ea04fdc37caaf5b1ed0c90815a5660）：原纯轴loc多一阶零，使真实二次乘积来自base局部一维类；唯一可能Swan为p−1。原Frobenius descent排除unramified Kummer线，完整曲线AS式与真实étale [π] trace保留ordinary几何一维；非零即整个通常主部零。尚无无穷p非零。
