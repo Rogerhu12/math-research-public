@@ -1,0 +1,102 @@
+name: Restore the physical 988d annulus and solve its next marked grid
+on:
+  push:
+    paths:
+      - .github/workflows/held10-988d-spatial-bisection.yml
+      - topics/visible-flex-held-10pct/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  calculate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      TOPIC: topics/visible-flex-held-10pct
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /README.md
+            /topics/visible-flex-held-10pct/README.md
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/*.cjs
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/raw-100.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/null-original-returns/keep/annulus-final.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-joint-polar-edge/joint-16.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-cap/joint-988d-free-equator-axes-cap.json
+            /topics/visible-flex-held-10pct/scripts/resume_980f70e5/parameters/keep-shared-shoulder/joint-cbb-free-equator-axes.json
+      - name: Read the current research rules
+        shell: bash
+        run: |
+          git fetch --depth=1 --filter=blob:none origin main
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD:README.md)" = 7995ed481ede27c17bd5bc67b80604612403a328
+          test "$(git rev-parse HEAD:$TOPIC/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+          mkdir -p "$RUNNER_TEMP/988d"
+          git rev-parse HEAD > "$RUNNER_TEMP/988d/source.txt"
+      - name: Identify and pin the distributed Deno engine
+        shell: bash
+        run: |
+          d="$TOPIC/scripts/resume_980f70e5"
+          p="$RUNNER_TEMP/988d"
+          npm view deno time --json > "$RUNNER_TEMP/deno-publication-times.json"
+          ver=$(python - "$RUNNER_TEMP/deno-publication-times.json" <<'PY'
+          import json, re, sys
+          from datetime import datetime
+          cut = datetime.fromisoformat('2026-12-02T23:55:41+00:00')
+          times = json.load(open(sys.argv[1]))
+          candidates = [(datetime.fromisoformat(t.replace('Z','+00:00')), v) for v, t in times.items() if re.fullmatch(r'\d+\.\d+\.\d+', v)]
+          print(max(item for item in candidates if item[0] <= cut)[1])
+          PY
+          )
+          pkg="deno@$ver"
+          npm view "$pkg" dist.integrity > "$p/npm-integrity.txt"
+          printf '%s\n' "$pkg" > "$p/deno-package.txt"
+          npx --yes --package="$pkg" -- deno --version | tee "$p/deno-version.txt"
+          npx --yes --package="$pkg" -- deno run --allow-read "$d/port_runtime_identity.cjs" probe > "$p/physical-fingerprint.json"
+          python -c 'import json,sys; x=json.load(open(sys.argv[1])); assert all(x["math_match"]+x["physics_match"])' "$p/physical-fingerprint.json"
+      - name: Recover the actual 313-cell field from its physical edge
+        shell: bash
+        run: |
+          p="$RUNNER_TEMP/988d"
+          npx --yes --package="$(cat "$p/deno-package.txt")" -- deno run --allow-read --allow-write="$p" "$TOPIC/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs" base "$p"
+      - name: Recover and preserve the pinned 626-cell spatial boundary
+        shell: bash
+        run: |
+          p="$RUNNER_TEMP/988d"
+          npx --yes --package="$(cat "$p/deno-package.txt")" -- deno run --allow-read --allow-write="$p" "$TOPIC/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs" tune "$p"
+      - name: Recover the 90-cell Cartesian collar, analytic outer lift and rational common two-jet
+        shell: bash
+        run: |
+          p="$RUNNER_TEMP/988d"
+          npx --yes --package="$(cat "$p/deno-package.txt")" -- deno run --allow-read --allow-write="$p" "$TOPIC/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs" outer "$p"
+      - name: Save both actual shared interface packets for the coupling calculation
+        uses: actions/upload-artifact@v4
+        with:
+          name: held10-988d-both-ports-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/988d/626-edge.json
+            ${{ runner.temp }}/988d/outer-rational.json
+            ${{ runner.temp }}/988d/deno-version.txt
+          retention-days: 60
+          if-no-files-found: error
+      - name: Solve the genuine 1252-cell problem with the same two heights
+        shell: bash
+        run: |
+          p="$RUNNER_TEMP/988d"
+          npx --yes --package="$(cat "$p/deno-package.txt")" -- deno run --allow-read --allow-write="$p" "$TOPIC/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs" bisect "$p"
+      - name: Verify the continuous three-dimensional annulus
+        shell: bash
+        run: |
+          git fetch --depth=1 --filter=blob:none origin main
+          git diff --exit-code HEAD FETCH_HEAD -- README.md "$TOPIC/README.md"
+          p="$RUNNER_TEMP/988d"
+          npx --yes --package="$(cat "$p/deno-package.txt")" -- deno run --allow-read --allow-write="$p" "$TOPIC/scripts/resume_980f70e5/joint_988d_spatial_bisection.cjs" verify "$p"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: held10-988d-spatial-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/988d/
+          retention-days: 60
+          if-no-files-found: warn
