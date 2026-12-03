@@ -75,6 +75,52 @@ def chart_trial(groups,fields,m,clock,c,muopt,v,doc):
     return records
 
 
+def variation_audit(raw,t,u,rows,clock,c,mu,delta):
+    dx,dm,dc=delta
+    P=rows.cart.P;Q=P-rows.donors[0];D=Q+rows.donors[1]
+    dQ=rows.cart.action(dx)
+    # The unprojected algebraic extension permits centered differences even
+    # at a simplex face. Only actual certified states can enter a line search.
+    ids=np.unique(np.r_[np.arange(0,len(t),max(1,len(t)//19)),
+                         np.unravel_index(np.argmax(abs(cart.shape(raw)[3])),(len(t),2))[0]])
+    base=raw[:,ids];tt=t[ids];uu=u[ids]
+    N,_,_,ev,directions=cart.shape(base)
+    branch=np.argmax(abs(ev),axis=1)
+    ray=directions[np.arange(len(ids)),:,branch]
+    probe=np.column_stack((np.cos(.17*np.arange(len(ids))),np.sin(.17*np.arange(len(ids)))))
+    charge=spatial.kinetic_ray(raw,clock,c,t,u,ids,probe,rows)@np.r_[dx,dm,dc]
+    newden=lambda A,v:np.sum((v[:,0,None]*A[1]+v[:,1,None]*A[2])**2,axis=-1)
+    def curvature(A):
+        normal=cart.shape(A)[0]
+        a,b=ray[:,0,None],ray[:,1,None]
+        return np.einsum('ij,ij->i',normal,a*a*A[3]+2*a*b*A[4]+b*b*A[5])/newden(A,ray)
+    gr=np.empty((len(ids),6,3))
+    for k,(gg,val,tag) in enumerate(cart.shape_rows(base,rows.donor.net)):
+        if tag!='curvature':continue
+        sel=branch==k
+        gr[sel]=gg[sel]*np.where(ev[sel,k,None,None]<0,-1.,1.)/rows.donor.net.radius
+    kp=rows.world(gr,ids)@np.r_[dx,dm]
+    test=np.sin(np.arange(len(ids)*18,dtype=float)*.29).reshape(len(ids),6,3)
+    expected=rows.world(test,ids)@np.r_[dx,dm]
+    log=[]
+    for h in (2e-5,1e-5):
+        vals=[]
+        for sg in (-1.,1.):
+            z=sg*h;L,R=rows.gates.weight_fields(tt,uu,mu+z*dm)
+            V=Q[:,ids]+z*dQ[:,ids]
+            X=V+paid.core.scalar_product(L,P[:,ids]-V)+paid.core.scalar_product(R,D[:,ids]-V)
+            W=ac.changed_material(X,clock.jet(c+z*dc,tt,uu),uu)
+            vals.append((np.einsum('ija,jia->i',test,X),newden(W,probe),curvature(X)))
+        names=('six_position_columns','material_metric_ray','principal_ray_on_the_physical_surface')
+        row={'step':h}
+        for a,b,pred,name in zip(vals[0],vals[1],(expected,charge,kp),names,strict=True):
+            observed=(b-a)/(2*h)
+            row[name]=dict(absolute=float(max(abs(observed-pred))),
+                           relative=float(max(abs(observed-pred)/(1+abs(pred)))))
+        log.append(row)
+    return log
+
+
 def main():
     ap=argparse.ArgumentParser()
     for name in ('config','input','out'):ap.add_argument('--'+name,required=True,type=Path)
@@ -145,6 +191,8 @@ def main():
             dx,dm,dc=delta;dy=donor.increment(dx)
             row['actual_direction']=old.record(out/f'new-three-block-direction-{i}.npz',absolute_spatial=y,absolute_step=dy,
                 collar_parent=mu,collar_step=dm,clock_parent=c,clock_step=dc,centered_cartesian=dx)
+            save()
+            if i==0:row['independent_centered_rays']=variation_audit(raw,t,u,rows,clock,c,mu,delta);save()
             best=None
             for fstep in opt['physical_trials']:
                 zz,proj=donor.project(y+fstep*dy);zmu=np.maximum(0.,mu+fstep*dm);zc=c+fstep*dc
