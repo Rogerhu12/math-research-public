@@ -604,3 +604,5 @@
 - [R350. 厚精确极盘上的二/四真实高度同时消除](results/R350-thick-exact-polar-disks-with-simultaneous-second-and-fourth-height-cancellation.md)：完整二阶Gram与幂环二择给有限参数真零盒，固定.4R肩保符号；F2=F4=0、余高模O(q³)于C2，全半盘D<3R、|κ|<5/R、法球.14R。尚无全模闭合或宏幅。
 
 - [R351. 舍弃侧函数源与完整非线性平腰闭合](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md)：源只在最终舍去正锥，真极盘的全部奇接缝以同一有限Sobolev范数收缩到零；固定非零q得到真闭C2球和精确共同metric族。四固定峰6.2–6.5后D<4.7、Hdiam>1.5、全时reach≥.143、含反射δE>0；held仅严格正，.05门仍待。
+
+- [R352. 原真实解的根迹与完整周期腰角解析](results/R352-angular-analyticity-of-the-genuine-turning-trace-and-whole-periodic-waist.md)：在同一R347真半面上，短正片退化Dirichlet图范数、真实顶端角钟的两阶紧增益及全零模反馈<.14给角平移解析；跨真根后以实特征生成函数传播至全腰，实际Fourier尾指数衰减。带宽仅正，径向控制逆/平腰/宏幅移交仍待。

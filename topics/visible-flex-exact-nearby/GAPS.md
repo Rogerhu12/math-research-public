@@ -1,6 +1,6 @@
 # 可见振幅精确闭族的剩余缺口
 
-截至本会话 R340–351。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
+截至本会话 R340–352。题 README 保留固定握持下的像集 Hausdorff 距离和 $0.03D$ 的 reach。母题于 eeaa0f4ced 改作材料位移；按[改动前的定义](https://github.com/Rogerhu12/math-research-public/blob/2ac52be62b5941b4570cc0a8dcdbd052f9dd1532/topics/visible-flexible-closed-surface/README.md)，$H$ 是可不连通的闭集，有非空内部且全时逐点固定。$D$ 是完整初始像的直径。
 
 ## 原候选的四个命题
 
@@ -38,3 +38,5 @@ bf5e 的固定数学公式也需改动。[R343](results/R343-fixed-logarithmic-b
 [R351](results/R351-discarded-side-controls-and-complete-nonlinear-planar-waist-closure.md) 用最终舍去正锥的完整函数源，先获得全部实际入射频率和径向二模控制的逆，再经两端无源椭圆领圈把真Hu分支的低阶tame连续性提升为固定Sobolev空间中的全算子范连续性。归一化接缝 $(v-T_\alpha(\mathfrak u))/q$ 在同一范数中收缩，$q$ 固定非零，全部高模及独立标量实际消失；真周期极盘与平腰肩缝合并反射成为闭嵌入。安装四个主曲率峰6.2、6.3、6.4、6.5的固定微标后，最终同一族有 $D<4.7$、固定有内点闭握区直径 $>1.5$、全时reach $\ge .143>.03D$、含反射 $\delta_E>0$。其未配准像集位移已证明严格正，但尚无 $.05D$ 下界。
 
 对这一新对象，**全函数闭腰、完整闭嵌入、精确共同metric、固定握区、厚度和严格非同余已不再是缺口**；只剩在同一对象取得有效宏幅，或把全接合方法用到已有宏幅对象。旧R346/R348/R350段记录各自单篇结果当时的范围；它们的闭合任务现由R351完成。原flat17/R347及bf5e另支的义务仍按上文各自保留，不能把R351的小参数与其宏幅混成一个解。
+
+[R352](results/R352-angular-analyticity-of-the-genuine-turning-trace-and-whole-periodic-waist.md) 已给同一原R347零偏移真解在变号圆和整周期腰的正角解析带宽；真实角钟、全部频率与独立零模均保留，不能再把该对象仅有有限角正则性列为缺口。尚无带宽数值下界，故不能直接消费会损失固定指数带宽的矩逆；全奇腰的可达控制、累计metric代价与最终宏幅几何仍须证明。
