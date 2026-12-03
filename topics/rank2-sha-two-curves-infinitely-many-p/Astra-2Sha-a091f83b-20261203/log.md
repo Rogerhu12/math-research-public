@@ -165,3 +165,7 @@ R33推送4dee8404a47912f26576849d7231ea53d319b516，非快进立即rebase后成�
 20:08后私库七次pull重试，出现空失败与index.lock；随后exec-server transport断开，环境标为unavailable。本地R34 commit3bdc070b5141尚未推送，API确认main无R34文件。已用仍可用的GitHub接口核两库main与三README，规则未变，准备把同一篇原证明重新建立在当前main上，以expected_sha且force=false更新。此API核对不假称pull，环境恢复后补真实pull；研究与各代理继续。
 
 Git数据API的update_ref两次返回GraphQL内部错误，读取main未见R34；改用Contents API，R34证明已单篇提交55f101ddffe4b43374cc80b50cfc1f47767f48fd。没有force更新或绕过审批；随后逐文件同步本会元数据。
+
+## 2026-12-03 台北20:22 — R35双测度与GAPS同步
+
+R34证明55f101ddffe4b43374cc80b50cfc1f47767f48fd及元数据均已用REST Contents接口同步；三issue回执7377978186/7377978648/7377979212。R33两issue回执7378037096/7378037626。R35证明68e4bbe3cc40bcd1f180fc0a974f17a696c2a25e已单篇发表：根核H范数常数的special-fiber校准、测度cylinder兼容、第二moving项Norm(u)、600首项标度，以及σ反对称、k层p^(4k−3)和首Witt加法公式。未进行新的有限素数算例。GAPS纳入全局代理1929稿与R29、全普通R28、R32–R35的实际接口，明确所有原剩余非零。
