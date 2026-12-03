@@ -104,7 +104,10 @@ def centers(d,Y,L,Dcap,Dlo,cfg):
     # Relax D and r in opposite directions on each true-diameter interval. All
     # angular pose/phase choices made here are finite and their failures are reported as such.
     x0=Y[:,0];T0=unit(Y[:,1]); X=d['position'];z_d=X[:,:,2];rh2=np.sum(X[:,:,:2]**2,axis=2)
-    absnz=np.abs(d['frame'][:,:,:,2,2]);pr=d['position'][-1];fr=d['frame'][-1]
+    shape=d['frame'].shape
+    if d['frame'].ndim!=4 or shape[:2]!=X.shape[:2] or shape[2:]!=(3,3):
+        raise ValueError('wrong complete disk frame dimensions')
+    absnz=np.abs(d['frame'][:,:,2,2]);pr=d['position'][-1];fr=d['frame'][-1]
     yaw=2*np.pi*np.arange(cfg['yaw_steps'])/cfg['yaw_steps']
     select=np.arange(0,512,cfg['pose_stride']);rows=[];counts={}
     bins=np.linspace(Dlo,Dcap,cfg['diameter_bins']+1)
@@ -260,7 +263,8 @@ def trim(read):
 def analyze(o,base,Y,prefix,ts,cfg,d,path,L,Dcap,Dlo):
     selected,counts=centers(d,Y,L,Dcap,Dlo,cfg)
     res=dict(meridian_length=L,axis_diameter_bins=counts,integrated_old_shoulder_steps=0,
-             support_centers=support_centers(d),physical_new_seeds=[])
+             physical_new_seeds=[])
+    dump(path/'completed-finite-placement.json',dict(selected=[list(q) for q in selected],bins=counts))
     if not selected:
         res['status']='no candidate from sampled diameter and pose window';return res
     ranked=[]
@@ -330,7 +334,15 @@ def main():
                 d,rec['new_donor_development']=shallow(*spec['new_polar_parameters'],path)
                 rec['kind']='new shallow receiving disk'
             rec['physical_disk_sha256']=d['source_sha256']
-            rec['support_center_reads']=support_centers(d)
+            if i==0:
+                checkpoint=cfg['completed_initial_center_checkpoint']
+                if (checkpoint['disk_sha256']!=d['source_sha256'] or
+                    [z['beta'] for z in checkpoint['rows']]!=[.5,.625,.75,.875,1.]):
+                    raise ValueError('wrong completed initial center checkpoint')
+                rec['support_center_reads']=checkpoint['rows']
+                rec['restored_center_checkpoint']={k:v for k,v in checkpoint.items() if k!='rows'}
+            else:
+                rec['support_center_reads']=support_centers(d)
             save('donor',dict(index=i,kind=rec['kind'],centers=rec['support_center_reads']))
             for j,L in enumerate(spec['bridge_lengths']):
                 out=path/('length-'+str(j));out.mkdir(exist_ok=True)
