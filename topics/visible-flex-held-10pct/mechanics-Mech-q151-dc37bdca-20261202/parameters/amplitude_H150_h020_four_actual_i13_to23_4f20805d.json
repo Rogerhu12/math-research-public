@@ -1,0 +1,139 @@
+{
+  "schema": "q151-actual-positive-stepwise-source-curve-v1",
+  "original_anchor_plan": "parameters/amplitude_H150_original48_L2_thickness_anchors_4f20805d.json",
+  "original_anchor_plan_sha256": "7a90dbf8ce76d45ab1b0f9158c1b5207b25a0663e376659625290cddacbabe09",
+  "actual_natural_metric": {
+    "producer": "47122671430/1/H150-four-thicknesses-actual-zero-well-L2-source/15733387332/af58124236ddea7ae26cba31aa4562f177e54e51c994da284feb52e1070049c2",
+    "manifest_sha256": "62ea289c4eeb400ffd121290c09adb13c1203484326aae7fa73d0db8fdf4f8a5",
+    "identity": "6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292",
+    "documents": {
+      "source.json": "3aba756fcc78a47f543ecffe6b8095737a8d252ba6f7fd728e83ec9024f2c09f",
+      "natural_metric.json": "3d7e728d1c59a587b092cfdf3ad91e9f377fcf067b2a7f4bd30db5c5210bd5b1",
+      "reference_matrices/6ac8c68b4a421e8a8281331965de6b300277fa03c64bc123aca8b07de8b2f292/index.json": "518679f10370da9bcd03079e32b93e323da33e315cf25c0581b564570db49c28"
+    }
+  },
+  "case_labels": [
+    "H150_h020"
+  ],
+  "indices": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "degrees": [
+    0,
+    30,
+    45,
+    90
+  ],
+  "incoming": {
+    "H150_h020-a0-i12": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a0-i12/point_result.json",
+      "document_sha256": "ee4190aeff5a5ce60d77431ede9e22467232395697380295eefc122999b81dc5",
+      "field": {
+        "member": "points/H150_h020-a0-i12/states/1f23c2e179ce883e023b60034fdac2ba3e5e3623f5cfba2a607c8efa50381125.npz",
+        "x_sha256": "1f23c2e179ce883e023b60034fdac2ba3e5e3623f5cfba2a607c8efa50381125",
+        "npz_sha256": "9f593e27b75020b44f2db133f22313d4101188ceca15078c8de9b5df9222b1a5",
+        "iteration": 18
+      }
+    },
+    "H150_h020-a30-i12": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a30-i12/point_result.json",
+      "document_sha256": "167a911974bdce11faaae9618929dda8ec49634e1219f3772424c39e1670b12a",
+      "field": {
+        "member": "points/H150_h020-a30-i12/states/782d7d9ecf536ffa2a6e354560dac40748fd1ad83a8ab02c1d6b148b259bc485.npz",
+        "x_sha256": "782d7d9ecf536ffa2a6e354560dac40748fd1ad83a8ab02c1d6b148b259bc485",
+        "npz_sha256": "297954587fbd8c53984d07bab1d0cd1baeef9e4680f4fa9d032b07b183a504cb",
+        "iteration": 35
+      }
+    },
+    "H150_h020-a45-i12": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a45-i12/point_result.json",
+      "document_sha256": "e5ad8f8e8585a1f33585254f6cd70c5433c070647901360618a595b6bc32d2f6",
+      "field": {
+        "member": "points/H150_h020-a45-i12/states/06a731fd3f2417ad1eadb496e7d9602084c6ea950520d491d77fc921986abe87.npz",
+        "x_sha256": "06a731fd3f2417ad1eadb496e7d9602084c6ea950520d491d77fc921986abe87",
+        "npz_sha256": "18b9424daa7898a301e095cdc9cfb7d4a982ef10b52f366810abdb13513e0ca3",
+        "iteration": 37
+      }
+    },
+    "H150_h020-a90-i12": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a90-i12/point_result.json",
+      "document_sha256": "eb5a4fcf180a704d322ff4ba7b0b755c2a5c8eb41aff972938b8df2080747f05",
+      "field": {
+        "member": "points/H150_h020-a90-i12/states/95c16de5f0aa214b280543948f740b65df717ce090cd4ed178eff82b3b927afc.npz",
+        "x_sha256": "95c16de5f0aa214b280543948f740b65df717ce090cd4ed178eff82b3b927afc",
+        "npz_sha256": "e6209b4c6c9dd51184d96abf14f4588059016e7e3be05de2432d6ec7c6cfaa4d",
+        "iteration": 42
+      }
+    }
+  },
+  "secant_earlier": {
+    "H150_h020-a0-i11": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a0-i11/point_result.json",
+      "document_sha256": "000be6047f7edfa5eacf9c0b6684862b7bc6ab5fb5b9ddcbd4351cd3759bcd56",
+      "field": {
+        "member": "points/H150_h020-a0-i11/states/5fc4d77bd2f9cb5e7c3404392b617465adcc52a9b28f2119404c7a28e93a9c08.npz",
+        "x_sha256": "5fc4d77bd2f9cb5e7c3404392b617465adcc52a9b28f2119404c7a28e93a9c08",
+        "npz_sha256": "0d3e7bfb58e669e0efdc8e3fc45be19d02287f8987bd25d9a957f062ad15e49f",
+        "iteration": 20
+      }
+    },
+    "H150_h020-a30-i11": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a30-i11/point_result.json",
+      "document_sha256": "950ac53a354d3a1d95ae3599097b983da1e2f766c51e4fb8d4cdbab445765218",
+      "field": {
+        "member": "points/H150_h020-a30-i11/states/715919acbca36a3640ed9fc3bd2cbdba180cc542035bf9088d9b4d7b8cf05e3a.npz",
+        "x_sha256": "715919acbca36a3640ed9fc3bd2cbdba180cc542035bf9088d9b4d7b8cf05e3a",
+        "npz_sha256": "ed6a8da9d4ed8674df10c148e09f28263511c0b16d7284440c3f09ceaf5f9631",
+        "iteration": 33
+      }
+    },
+    "H150_h020-a45-i11": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a45-i11/point_result.json",
+      "document_sha256": "4a44a3196d8ff86cf7021885f3a06bcd8ecee82c1fd89c3a463512e2c90fedda",
+      "field": {
+        "member": "points/H150_h020-a45-i11/states/1f8ff55d675a80691c7fd9d0cad56be818796e8073593a3c244d2da9a04fe7f3.npz",
+        "x_sha256": "1f8ff55d675a80691c7fd9d0cad56be818796e8073593a3c244d2da9a04fe7f3",
+        "npz_sha256": "1e9fc8adf84acb53bfb474e21b1d1a26c2b41850766ba443b3a9c10a890f3458",
+        "iteration": 37
+      }
+    },
+    "H150_h020-a90-i11": {
+      "producer": "47191054342/1/H150-h020-actual-L2-positive-i3-to12/15783970709/d450e7f31ae591c20ac90037083e1809b1a01867526ec16e50684147dfae9f39",
+      "manifest_sha256": "a77e1564e268935bac74f45944e65f78d6453b4bb2a3b7931fa8e763dd7a38c5",
+      "document": "points/H150_h020-a90-i11/point_result.json",
+      "document_sha256": "d09422906fbae8c79dc915fa12ee2db0ae373ac133e6656d19dd144128913ff7",
+      "field": {
+        "member": "points/H150_h020-a90-i11/states/0f13ef66460eaac092f615fa9822c6f9c5260638752ae87e026c282901566281.npz",
+        "x_sha256": "0f13ef66460eaac092f615fa9822c6f9c5260638752ae87e026c282901566281",
+        "npz_sha256": "f178e0effae768a54811bbccdfdd0aa136e6ff720356782b4125bbce9242afaf",
+        "iteration": 41
+      }
+    }
+  },
+  "original_worker_sha256": "e42dcc7cb53729926296887ca17d23bda0b1e71ffdb2602bc222196d88d25bff",
+  "scope": "Continue the four original 0.2-mm paths from their own signed levels 11 and 12 at the same material controls."
+}
