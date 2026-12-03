@@ -15,6 +15,7 @@
 - Kim 2609.15328v2 Theorem 1.1 的 non-CM/残余满像前件不适用；Castella 原广义 Kato 类非零仍是待证输入。源会话已核的普通主猜想、低余秩逆定理不自动补该非零。
 - 新核 Marannino（RMS 13,70,2026）的非 CM/大像条件；Jia（Acta Arith.224,2026）及 Li–Xu（JNT,2026）的变化反圆分角色/固定 $p$ 高层秩增量，均不控制这两条固定曲线的平凡角色通常主部。
 - 新核 Newton–Thorne（JEMS 25,2023）Theorem 5.5(2) 包含 CM 曲线，适用于本题真实 mixed Hom 的另一个问题；其全局有限局部条件与原两条曲线的 Selmer 群必须区分。
+- 新核Tian–Yuan–Zhang (Asian J.Math.21,2017) Th1.4及Stevenhagen (MPCPS172,2022) Th3.1/(16)，只用于R28两个实际反不变端点。
 - 增量已核Bley/BKS、Bullach–Hofer、Bullach–Macías Castillo的已刊有限层输入；Fuchs–Hsu–Rickards–Schindler–Stange (Acta Arith.222,2026) §3.1/Prop3.8提供真实squarefree辅助素族，已用于R26，未代替原无限研究素结论。
 - 在所查范围没有发现覆盖本题的现成完整证明；这不是穷尽文献的断言。指定 RH/Dirichlet GRH 的五项 Lean 结论只按其复零点范围使用，本轮尚未调用。
 
@@ -37,7 +38,7 @@
 - R1/R2/R4/R8：完整mixed Hom有限Selmer为零，原weight-three Kato类给角向松弛线；实际扩张保持原usual条件，逐深保格检测compact cup。compact值及连接箭头对额外Sha方向的核仍未知。
 - R3/R5/R6/R7/R12/R13：同一F=Q√−150015内两原32旗属包及半属迹，所有原一次导数无条件落原MW Kummer；全好主部给profinite交替双向量。补点局部阶不反推原类阶，联合无限素支撑未证。
 - R9/R10：全usual Selmer的absolute tensor cup全深消失；指定ordinary CM分支原BF角投影全形式阶消失。不能分别外推到compact或惯性/critical-slope分支。
-- R11/R14/R15/R24/R27：relative regulator保留原local lift；219自乘积五链已核，原cross cubic指定sections及rational三共分支genus-two点已排除。R27给实际二次点四函数链及整恒等式4z(P,Q)=−2Tr z(U′,V′)，两anti余项没有被置零；#53属三Γ_*D=2z是对应。
+- R11/R14/R15/R24/R27：relative regulator保留原local lift；219自乘积五链已核，原cross cubic指定sections及rational三共分支genus-two点已排除。R27给实际二次点四函数链及整恒等式4z(P,Q)=−2Tr z(U′,V′)，R28把两个独立原rows送到两个已证analytic rank1、full Sha有限的219扭曲；不同二次特征的anti余项保留，#53属三Γ_*D=2z仍是对应。
 - R16/R17：四原点的规范Heisenberg交换子在全CM torsion底域仍满，但全部原genus导数域已阿贝尔；原compact标记可唯一搬到真double-inert q的tame圈，其值不是原一次类q局部值。
 - R18/R19/R22/R23：原compact阶与实际除点域角向S类群阶精确相乘；two-layer ray重数M=t_at_b−δ−ε，usual s_d=2floor(t_d/2)。两原usual residual群正是同一真CM域conductor-two ray的指定分量，惰位用真均匀化参数证明break=1。local δ已算，ε及跨p上界未算；旧类数阈值归a091/R1。
 - R20/R21：原angular×elliptic的两个真CM成分与Euler因子已核；直接Q或Gaussian阿贝尔res/trace不能给原奇主导数。指定ordinary weight3×2 BF原投影与原Kato类同子模，其消失阶≥1+Sha余秩，是下界。
@@ -51,7 +52,7 @@
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
 - 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
-- 20:07 UTC GitHub内容写入403（二级限流），暂停写入至20:26；期间独立核证明/精确算术并保留待提交文本。20:23再试终端仍无可用环境；API规则三blob未变，真实pull回执保留。
+- 20:07 UTC GitHub评论写入403（二级限流），退避后20:26树/提交/fast-forward成功R27，但评论仍403，评论重试再延后至20:45。期间独立核证明/精确算术并保留待交正文。20:23终端仍无可用环境；API规则三blob未变，真实pull回执保留。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
@@ -60,6 +61,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 31405b19c18282f3ab53666c6ccb32f99b64386f
+public_api_read_commit: 5b0157e02920dca020e26984d616bfe49770729a
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T20:26:00Z
+api_rule_check_utc: 2026-12-03T20:34:12Z

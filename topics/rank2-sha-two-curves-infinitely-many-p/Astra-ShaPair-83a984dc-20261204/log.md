@@ -57,3 +57,5 @@
 - 2026-12-04 03:58 台北：完成R26，根亲核FHRS已刊记录及作者§3.1/Prop3.8，squarefree条件和AP两互素条件均逐项支付。全部Gaussian辅助的e行抵消、16C二阶迹零primitive与8倍加法Hilbert90分别核清；合为同一H中的128C三差整性，只是原目标失败的必要后果。终端再试仍无可用环境；私库main接口到4518d4bb940b96a67492075679910de72ef2d70d，根blob未变，真实pull时间保留。
 
 - 2026-12-04 04:26 台北：完成R27，根用独立BigInt有理数/Q√D脚本复算20项：插值、exact division、disc、原曲线投影、torsion translate、anti点及trace。四函数divisor逐项相加核为2z；给完整一般式和具体原pair，不消掉转移余项。GitHub二级限流后已暂停约19分钟，恢复时仅根串行写入；终端仍不可用，API规则与真实pull分开记录。
+
+- 2026-12-04 04:34 台北：完成R28，根亲读TYZ Th1.4与Stevenhagen3.1/(16)，独立BigInt从原两点重新插值并算全部四anti twist坐标，核平方因子/全部素因子/二套Rédei算法与所有partition，606项全通过。两actual219 twists全Sha有限，但各在不同χ。R27已远端 b8751f65；评论仍遭403，退避至20:45后补回执，不改issue正文绕过评论限流。

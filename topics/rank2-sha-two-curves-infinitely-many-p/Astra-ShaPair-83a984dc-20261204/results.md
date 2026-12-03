@@ -109,3 +109,7 @@
 ## R27 — an actual quadratic transfer of an original mixed symbol
 
 [Proof](results/R27-an-actual-quadratic-transfer-of-an-original-mixed-symbol.md). Cubic interpolation on the R24 genus-two curve produces a specified quadratic point with traces −2P and −2Q. Four explicit functions give 2z(U,V)=0 upstairs and the integral original relation 4z(P,Q)=−2Tr z(U+P,V+Q). The two anti-invariant points are explicitly fixed, including signs; an independent 20-assertion BigInt certificate checks all coordinates, factors and traces. The transferred mixed symbol remains an actual correction, not a proved zero or an original Sha bound.
+
+## R28 — two original rows and two actual analytic-rank-one endpoints
+
+[Proof and complete finite certificates](results/R28-two-original-rows-to-two-analytic-rank-one-twists.md). Two independent original E137 points paired with the same E219 point admit the R27 transfer to distinct real quadratic fields. Both actual anti-219 twists have analytic rank one and finite full Sha by the published Tian–Yuan–Zhang criterion; the complete genus-parity sums have 9 and 3 odd terms. An independent 606-assertion exact verifier reconstructs all four twist coordinates and checks all divisor parities by both Rédei matrices and discriminantal enumeration. The two anti characters remain different; their correction terms have not been identified with an original usual Selmer bound.
