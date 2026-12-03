@@ -1,7 +1,7 @@
 {
   "identity": "One newly constructed actual material shoulder, on the original analytic exterior, from all 384 returned endpoint jets",
   "source_script": "scripts/torsion_helix_build_a_genuine_ruling_shape_from_the_actual_ends.py",
-  "source_git_blob": "43e97c6ae0bbe55aef5c4878961dc82227dc53bf",
+  "source_git_blob": "f70cb465dc65802ddbddcb79c7af87af5e650c2f",
   "dependency_blobs": {
     "scripts/torsion_binormal_closed_orbit_scan.py": "dcc24cc0681146f8c517eace340e3052e6539eb8",
     "scripts/torsion_bm_helix_corridor_continuation.py": "b5906f3a462abfd8497282cebbb7add3565ad620",
