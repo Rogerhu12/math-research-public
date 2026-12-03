@@ -197,3 +197,7 @@ R43推c05b380a37ab80eb6e7085ee5b70f2db2d172b49，真实pull读37ee3fea16faf00dc0
 ## 2026-12-03 21:29:23（台北）
 
 R45经真实pull三次超时后第四次成功，已推2ff0491f437d4edc8e24dbfdaad37cd571b989b3；核根与题README未变，读点3623fec151d12020ea28f6b46f640fef6d569ba7。R45已同步三issue。完成R46完整CW单位、全深étale/Fourier公式及共同Frob比较，读Wiles刊本原定义并复读R28真原帧。#17 R30 43ec7d1f全文读：η=−的原规范bν已获lagged Hilbert式，不沿用缺此支的旧条目；仍无水平非零。
+
+## 2026-12-03 21:36:25（台北）
+
+R46遇一次非快进，立即真实pull--rebase后已推58755013ebf966db13868ccf16ea193b78b94551，规则未变，读点6d5f71e34dfd0e7b49346c8e218cbc2b608a19bc；三issue评论7380011723/7380012172/7380012590。完成R47完整finite Kummer首break与实际高Swan系数计算。其K1恒零是原rank2局部线条件的后果；已排除把它当坏素附加约束。继续全h一次Witt的primitive线性测试及固定代数source的全局传播。

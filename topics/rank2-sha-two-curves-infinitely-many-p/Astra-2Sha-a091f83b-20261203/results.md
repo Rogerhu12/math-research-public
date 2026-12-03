@@ -98,3 +98,5 @@
 - [R45：普通原反对角乘积与分离线性权](results/R45-the-full-ordinary-anticyclotomic-product-and-separated-linear-weights.md)：R45把普通原loc的aX²+bXY+cY²精确接到完整高度pencil：a=c，det(J)c=det(M)ν⁻，ν⁻=a−b+c≠0恰等价通常主部有限。全原矩形上的B(ℓu−ℓv)及ℓuℓv权逐h读取ν⁻及b，不丢p整除的分解指数；pure为零时混合项仍可检测。ν⁻与#14 Kθ′仅比较零集，不混同独立周期。无穷p的非零尚未证明。
 
 - [R46：固定有理函数的原普通étale与Fourier检验](results/R46-one-fixed-rational-function-and-the-ordinary-etale-fourier-test.md)：R46以固定f_d=Dlog R_d及共同f=f137/137+f219/219，给原ordinary纯/混合二次系数的逐h étale trace及Igusa Fourier式。CW坐标的整单位用显式theta平移商证明；primitive depletion为1−π⁻¹σ，混合ℓ(x)保留而不误换成D²log。χ137(p)≠χ219(p)的普通素集密度1/4，两个原ν⁻在互补Frob符号整线上，单个C_h在某h非零恰等价至少一个usual有限。原p²及全层扭点、归一帧、分母与全部权保留，水平非零未付。
+
+- [R47：finite Kummer线迫原一次高Swan系数恒零](results/R47-the-finite-kummer-line-forces-the-first-high-swan-coefficient-to-vanish.md)：R47证明两原rank2曲线的K1=g(p²+p−1)=a⁻¹φ([z^p]Jd,1)在每个大惰p恒为0。原一次折叠权精确下降为usual有限Kummer点，p-division扩张唯一break=1；其真实AS多项式至多线性，而x^p权的高项是非零单位乘K1^p，故强制零。相应固定特征零内临界L值由绝对收敛Euler积非零，只是其归一值被p整除，不是新的坏素判据。

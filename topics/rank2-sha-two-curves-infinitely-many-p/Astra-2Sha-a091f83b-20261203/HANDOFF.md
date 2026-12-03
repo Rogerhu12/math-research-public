@@ -18,7 +18,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 已发表的原对象比较
 
-逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R46已发表或随本次单篇提交。
+逐条正文、出处及提交号见results.md、#16和GAPS.md；R30尚未发表。其余R1–R29、R31–R47已发表或随本次单篇提交。
 
 - R1–R15：共同除点域、通常Sha全深度比较、固定联合级数、双互反及原标记算子已付；跨p非零未付，低阶jet不等于完整p曲率。
 - R16–R19、R22、R25：实际mixed高度的Qbar线性独立、U=ε^−15360和原R30003卷积、BSV及四中心零已付。R18素集是R16子集；共同晶格二维缺口未补。
@@ -42,7 +42,9 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 - R45（2ff0491f437d4edc8e24dbfdaad37cd571b989b3）：原普通loc=aX²+bXY+cY²有a=c；完整高度pencil给det(J)c=det(M)ν⁻，ν⁻=a−b+c非零⇔通常有限。ν⁻=2(1−χ/π)ν_pure−b；全原矩形的反对角二次权及分离一次×一次权逐h读取ν⁻、b。pure退化时保留混合检测；跨p非零未付。
 
-- R46（本次）：固定f=DlogR137/137+DlogR219/219给全h的原étale与Igusa Fourier读数，CW整单位在文内证明。density1/4 ordinary异Frob符号使两分量不相消；原C_h某h非零⇔至少一个usual有限。固定f不恒定未推出水平非零。
+- R46（58755013ebf966db13868ccf16ea193b78b94551）：固定f=DlogR137/137+DlogR219/219给全h的原étale与Igusa Fourier读数，CW整单位在文内证明。density1/4 ordinary异Frob符号使两分量不相消；原C_h某h非零⇔至少一个usual有限。固定f不恒定未推出水平非零。
+
+- R47（本次）：真实一次原折叠乘积来自finite Kummer点，division扩张break=1，AS最多线性。x^p测试高项迫K1=g(p²+p−1)=a⁻¹φ([z^p]Jd,1)对每个大惰p恒零。相应特征零内临界值非零而p整除，不能当作新非消失门。
 
 ## 当前推进
 
@@ -52,7 +54,7 @@ DMM JPAA230(2026)108222只给原类群与有限Selmer维数差至多1。Tajima I
 
 ## 规则与真实pull回执
 
-最近成功真实 pull：公开 6d5f71e34dfd0e7b49346c8e218cbc2b608a19bc（台北21:31:32）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
+最近成功真实 pull：公开 9e0f43199214660941fca500df80fc15079f8fd5（台北21:39:50）；私库 043ecdcd08b138501ac7dbb937da2cb00fbc5a6c（20:51:46）。公根18条、私根17条均已读。公根blob b9484a599d60e395cafa7258690df32bca330fc2、本题4efd0d91f756df1546b584bfcb5a0b57dd2a821b、私根f91824ac60d4bc6180e9920d249caacfde83f714均未变。至少每小时pull并核规则；API读点不计pull。
 
 副本在/workspace/scratch/b35540da26a0/rank2-two-sha-a091/{public,private}。20:13–20:50环境停机期间用Contents API逐篇发表，记录见log。恢复后保留重复R34本地3bdc070b...在原分支，从已发表基点建整合分支并真实pull；私库确认无git进程后清掉旧index.lock，启用cone sparse index及仅根文件，两库第一次重试均成功。
 
