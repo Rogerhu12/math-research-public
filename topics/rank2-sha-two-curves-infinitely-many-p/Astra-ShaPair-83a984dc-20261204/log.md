@@ -63,3 +63,10 @@
 - 2026-12-04 04:39 台北：完成R29。独立核F∩G=F[n]=G[n]、73/137标量惯性排全部n≠2、四个Q-isogeny模型的完备性、双cover的V4分支下降及Q(i)/Q√2两型，后者系数精确回R24四个局部障碍。已刊Bruin–Doerksen Lem2.6/Prop2.8逐项读过；不调用不带Q点的torsor归一化。引用#53已登记属三曲线，新增最小genus3结论。R28已推3b43c5f；评论回执待限流退避后补。
 
 - 2026-12-04 04:45 台北：完成R30。根逐式核simple h marker、原f的residue与Z代数化、固定域trace-one两矩等价、ray-affine式及O(sqrt X)条带计数；37项BigInt certificate独立通过，包含原dyadic和两5轴全部phases及mu4。另核lambda≡−1 mod两d、dyadic primary的精确b=−c：原five-kernel norm使marker poles消掉，gh留数消余项；得到每个大ordinary p的真实双admissible ray两行unit。没有将该mark的非零反推原低矩或Hall平凡部分。20:45终端再试仍无可用环境；R29已推5b6d0e72，评论限流仍按20:45之后补发。
+
+
+## 2026-12-03T21:01:48Z — R32 and recovered coordination
+
+Published the exact single-inert auxiliary Hall identity after independent root review of the marked CRT sum, BKT's completed zeta normalization and Rohrlich's local Gauss factors. The mother R1082 original odd sign is explicitly credited; its derivative theorem is not reclaimed. R25's class-group implication remains true, but this auxiliary family's B1/B2 divisibilities are now known unconditional. Updated index/open/HANDOFF accordingly.
+
+Comments recovered at20:46 UTC: #55 receipt7391766923 carries R27–R30; #53 receipt7391790055 and #52 receipt7391796182 coordinate the exact scope. Terminal retry20:56 again reported no usable execution environment; no new actual pull is claimed. Root/topic rule blobs remain unchanged at 677bad199f45d806ac3de9fa7c4a582dbed09d40. Private API receipt remains separate from the last real pull. Four Hall/BSS working notes were saved at2a9b6f85d62891d3170cc2fa1b1a3a48e2c600d3, three global notes at595d8590f9f92836ef85b9347588f3d6c53ad6f0, and five geometric notes at2aab4ed104f02a6cc356337b89813b1598f65a15; only independently reviewed assertions enter numbered results.

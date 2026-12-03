@@ -19,15 +19,9 @@
 
 ## 已读接续与分工
 
-已读两库根 README 全部规矩、本题 README、三前会话 HANDOFF/log/open；#14/#16/#17 的 87/94/131 条评论共312条分工逐条读完，正文均已读。母题 README/HANDOFF/open 和本次实际引用的 R1082 原文件、私库19份 HANDOFF、路线审计两节均已核。#14 最新 R67–R70 增量保留，不能仅按旧交接的 R66 截止。
+已读两库根规则、本题 README、三前会话 HANDOFF/log/open；#14/#16/#17 的87/94/131条评论共312条分工逐条读完。母题 README/HANDOFF/open、实际引用的R1082/R1084原文件、私库19份HANDOFF、路线审计两节已核。#14增量保留至R70。新会#52（94578025）、#53（371d49f5）的HANDOFF、issue及本会实际引用正文已读；20:58再次核母R1082长Hall点迹与#17 R30，均不同于本会单inert Robert单位。
 
-开工期间另有 #52（94578025）与 #53（371d49f5）加入，正文与当时评论均已读；#52 的 HANDOFF 已读，#53 的 HANDOFF 当时尚未检得，随后已于其发表后全文读取。二者在做 R67 共同800及 R68–R70；#52 主代理另做原 $D=-959$ 单属类。为免重复，本会明确负责：
-
-1. 原四维 mixed Hom/Tate tensor 的 Bloch–Kato 有限群及 $p$ 处放宽的全局方向；检查能否给原通常群施加实际约束。
-2. 新共同 Heegner 场 $F=\mathbf Q(\sqrt{-150015})$ 的两个完整属包，分别用 $\chi_{137},\chi_{-219}$。两秩一补曲线 $E_{1095},E_{685}$ 的严格导数可引用 #14 R67；必须重新付共同场的全旗、符号及通常整比较。
-3. 研究同一个环类点格中两原类阶的素支撑联合无限，允许最后再选研究素数；共同对象和新判据自身不算完成。
-
-当前global子代理核固定域迹与留数，literature子代理核原Robert/finite determinant和Hall投影，pair子代理核实际二次转移与local regulator。新代理均按根要求显式 gpt-6.2-astra / ultra。主代理负责 refs、提交、主文件及 issue。
+本会分工为原mixed Hom/compact与usual约束、共同F=Q√−150015的两完整属包、实际原Robert/Hall及二次transfer；#52/#53继续共同800、R68–R70与其几何输入。当前global核原单位/有限复形，literature核Hall低阶和固定残域，pair核actual regulator与有限修正。三个新代理均显式gpt-6.2-astra/ultra；主代理负责审稿、refs、主文件和issue。
 
 ## 已证结果与当前缺口
 
@@ -40,7 +34,7 @@
 - R16/R17：四原点的规范Heisenberg交换子在全CM torsion底域仍满，但全部原genus导数域已阿贝尔；原compact标记可唯一搬到真double-inert q的tame圈，其值不是原一次类q局部值。
 - R18/R19/R22/R23：原compact阶与实际除点域角向S类群阶精确相乘；two-layer ray重数M=t_at_b−δ−ε，usual s_d=2floor(t_d/2)。两原usual residual群正是同一真CM域conductor-two ray的指定分量，惰位用真均匀化参数证明break=1。local δ已算，ε及跨p上界未算；旧类数阈值归a091/R1。
 - R20/R21：原angular×elliptic的两个真CM成分与Euler因子已核；直接Q或Gaussian阿贝尔res/trace不能给原奇主导数。指定ordinary weight3×2 BF原投影与原Kato类同子模，其消失阶≥1+Sha余秩，是下界。
-- R25：同一实际辅助q的原binomial Robert矩B1、B2受usual维数控制；真finite determinant、原first jet和全部投影已二审。p∥q+1时两content各恰一层p，第二矩只添独立剩余类约束。
+- R25/R32：finite determinant和原first jet的usual维数蕴含仍成立；新R32把单inert q的原Hall投影精确化为根数−1的中心L值，故其char0恒零。所有k<p的B_k无条件被p^{v_p(q+1)}整除，B1/B2 content恰此阶，单inert低矩不能再作临界秩区分。其余Gaussian辅助需独立分析。
 - R26：约束扩到任意Gaussian辅助。已刊squarefree筛给≫X/log^(3/2)X个split ℓ，其ℓ−1奇部仅含避任有限集的普通素数。若原目标失败，同一整数环两行均有(σ−1)^3W_d=128C f_d(Sℓ)，W_d整；尚未证明这些真三差整原像不可能同时存在。
 
 - R30：原函数的固定5-torsion迹一标记与留数给D_d/λ=c_d barλ−b_ray，c_d≠0经两prime field完整精确证书。筛族有无限同一ordinary p、同一素位使两原相关同时非零；μ4平均另有更强固定ray公式D_d⁴/λ=c_d⁴(barλ+1)，对每个充分大ordinary p给无穷真实双admissible辅助且所有p上位同时unit。剩余Hall平凡投影、原B1/B2仍未付，不能认作usual成功素数。
@@ -52,7 +46,7 @@
 - 已读规则 blob：公根 b9484a599d60e395cafa7258690df32bca330fc2；题面4efd0d91f756df1546b584bfcb5a0b57dd2a821b；私根 f91824ac60d4bc6180e9920d249caacfde83f714。每次实际 pull 后核差异，至少每小时重试实际拉取。
 - 公私 partial clone 在 `/workspace/scratch/83a984dcaa3f/rank2-repos/{public,private-root}`。经历过运行时重置和满盘导致的 rebase 中断，均从已存提交恢复；未删除其他会话文件。详细回执见 log。
 - 2026-12-03 19:17 UTC 起 exec-server 持续502，随后环境标为 failed。R22 已远端确认；R23 本地提交 1cf131b 未完成推送，全文从既有记录恢复复核后通过接口补交。改用仍可用的 GitHub 接口保存、核验原规则；API读取与真实 pull 分别记录，不把前者冒充后者。恢复后保留本地未推内容，按远端相同结果处理重放，再真实 pull/rebase。
-- 20:07 UTC GitHub评论写入403（二级限流），退避后20:26树/提交/fast-forward成功R27，但评论仍403，评论重试再延后至20:45。期间独立核证明/精确算术并保留待交正文。20:45终端重试仍无可用环境；API规则三blob未变，真实pull回执保留。
+- 20:07 UTC评论403后二级限流退避，20:26恢复树/提交，20:46评论恢复，#55已补R27–R30提交号并向#52/#53同步。20:56再次尝试终端仍无可用环境。20:54–20:59接口补存Hall/BSS和实际regulator全文notes；逐次lease拒绝均重新读当前树，无force。
 - 只提交自己目录的研究小文本/必要脚本；每篇完整结论单独发布。CLI非快进立即 pull --rebase 重推；接口提交保留当前全树并仅作 fast-forward 更新，拒绝后重新读取当前树，绝不 force。HANDOFF<10KB、单MD<100KB；凭据不入文件。
 
 public_read_commit: c24353fa1f882c9c6219b8c7d81e74b4ec96c91f
@@ -61,6 +55,6 @@ private_read_commit: dd5d61e92deff7ae3603f053e9511db2281352bc
 private_pull_utc: 2026-12-03T18:38:00+00:00
 private_rule_blob: f91824ac60d4bc6180e9920d249caacfde83f714
 
-public_api_read_commit: 8fe82c50dcdac7acd0cf79b991753da808ba1fea
+public_api_read_commit: 6a00b4be7c699ccbdcfe62569e5edec0961b9b60
 private_api_read_commit: 976f2bcc29ac28fb876a7c66ad3905a898014b72
-api_rule_check_utc: 2026-12-03T20:45:34Z
+api_rule_check_utc: 2026-12-03T21:01:48Z
