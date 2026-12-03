@@ -1,0 +1,39 @@
+{
+  "schema": "q151-F15-measured-K20-to-K24-v1",
+  "target_K": 24,
+  "anchor": {
+    "kind": "K20-terminal-30",
+    "direction": "increasing",
+    "index": 6,
+    "run": "47094511658",
+    "case": "contact-F15-30deg-increasing-K16-to-K20",
+    "source_sha": "319f0453993b4b1b15a5e3800e167d5c93f48230",
+    "producer_sha256": "fa24963769d7cc3a526e77bde46534c80ed8627d35ebc96659f6a75e9ea353df",
+    "receipt_path": "results/runs/47094511658/extension-1-contact-F15-30deg-increasing-K16-to-K20/run.json",
+    "receipt_sha256": "8c7d6816fac0282a7bbbbb7b57e686f4edb01aa0eca2bd3a6bf9814a4fddef48",
+    "artifact_id": 15716032035,
+    "zip_bytes": 14201064,
+    "zip_sha256": "bc7c9440a7d043614e41d2b34840e65ba3fc24d3eb8191eb685432fd9fb4ccf2",
+    "summary_member": "order20_summary.json",
+    "summary_sha256": "7308d14180a9a6e09cbc90764af318897f5dcd7d572d6a14573ab74643e95712",
+    "detailed_member": "order20_result.json",
+    "detailed_sha256": "5fb972036be56ddb6dcf1afff024b44cde711f0fe53f87c5d4923ac40df1fe84",
+    "endpoint": "completed/3f8fe285d5f4bddc63373c8af9c5154f0147d08aa2915d338c5cbce1f18b0662.npz",
+    "endpoint_sha256": "3f8fe285d5f4bddc63373c8af9c5154f0147d08aa2915d338c5cbce1f18b0662",
+    "x_sha256": "240f30c3e188168b3b09e97056962fd553e0124ca90264bd62a6f329acd0311a",
+    "spectrum_classification": "resolved_positive",
+    "lowest_active_side": 0.03621679701799353,
+    "spectrum_tolerance": 0.0002,
+    "registered_control": {
+      "K": 20,
+      "M": 8,
+      "theta_deg": 30,
+      "radial": 48,
+      "angular": 1536,
+      "penalty": 128,
+      "A_sha256": "0ddcd407920142632649d257661a9e2efc782525a97ef14aa4b66e186fa9e7b1",
+      "W_sha256": "7318093c793c34b7eb4a3501b9be73ce36bd001d34620e17c10874b487e17446"
+    }
+  },
+  "scope": "Only four radial Cartesian orders are added to this measured equilibrium. Material source, phase fields, upper mean control, finger model, penalty and control angle are fixed. A changed equilibrium receives its own fine source residual, peak sampling and full spectrum."
+}
