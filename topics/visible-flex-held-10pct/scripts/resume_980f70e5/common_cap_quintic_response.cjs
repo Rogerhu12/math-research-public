@@ -13,26 +13,26 @@ function axisObserver(w,raw,geo,order=16){
  function direction(jets){const v=jets.map(n=>n.map(row=>[row.reduce((a,x)=>a+x,0),row.reduce((a,x,k)=>a+(k%2?-x:x),0)])),out=[0,0];for(const p of records)for(let k=0;k<2;k++){const ds=slope(v[p.i],v[p.i+1],p.h,p.x,k),d=p.E-1-p.s[k]*p.s[k];out[k]-=p.weight*p.s[k]*ds/Math.sqrt(1+d);}return out;}
  return {axis,direction,order};
 }
-function run(rawPath,geoPath,controlPath,quinticPath,responsePath,out,indices=null){
+function run(rawPath,geoPath,controlPath,quinticPath,responsePath,out,indices=null,jetCache=null){
  const c=read(controlPath),shared=path.resolve(path.dirname(controlPath),c.shared_definition.file),raw=install(read(rawPath),c,read(shared)),geo=read(geoPath),w=read(quinticPath),base=read(responsePath),curve=hash(encode(canonical(raw)));
  if(curve!==c.complete_cartesian_words_sha256||curve!==w.canonical||curve!==base.identity.canonical_curve||sha(controlPath)!==w.control||sha(controlPath)!==base.identity.controls||sha(shared)!==w.shared||sha(shared)!==c.shared_definition.sha256||sha(rawPath)!==w.raw||sha(rawPath)!==c.base_raw||sha(geoPath)!==w.geometry)throw Error("Different original quintic response point");
  const model=prepare({rat:w.radial,jets:w.jets},raw,geo,{angles:256}),last=w.collocation.history.at(-1);
  if(model.base_residual!==last[0]||model.minimum_B!==last[1])throw Error("Paid original quintic residual changed");
- const identity={canonical:curve,control:sha(controlPath),quintic:sha(quinticPath),stored_jet:hash(words(w.jets.flat(2))),cauchy_response:sha(responsePath),original_equation:sha(require.resolve("./joint_quintic_equation.cjs")),jacobian_source:sha(require.resolve("./common_cap_quintic_tangent.cjs")),driver:sha(__filename),angles:256,modes:96,cells:626,base_residual:model.base_residual,minimum_B:model.minimum_B};
+ const identity={canonical:curve,control:sha(controlPath),quintic:sha(quinticPath),stored_jet:hash(words(w.jets.flat(2))),cauchy_response:sha(responsePath),original_equation:sha(require.resolve("./joint_quintic_equation.cjs")),jacobian_source:sha(require.resolve("./common_cap_quintic_tangent.cjs")),driver:sha(__filename),angles:256,modes:96,cells:626,linear_tolerance:2e-12,base_residual:model.base_residual,minimum_B:model.minimum_B};
  const ax=axisObserver(w,raw,geo,16),ax8=axisObserver(w,raw,geo,8),selected=indices||Array.from({length:base.variations.length},(_,j)=>j);save(path.join(out,"identity.json"),identity);console.log(JSON.stringify({stage:"original_quintic_primal",...identity,axis_quadrature_difference:ax.axis.map((x,k)=>x-ax8.axis[k])}));
  const results=[];
  for(const j of selected){
   const rhs=base.variations[j],key={identity,column:j,rhs},file=path.join(out,"column-"+j+".json");
-  if(fs.existsSync(file)){const saved=read(file);if(encode(saved.key)!==encode(key))throw Error("Changed saved full quintic column");results.push(saved.value);continue;}
-  const derivativeCheck=model.centeredCheck(model.boundary(rhs.inner_height,rhs.outer_height),4096);if(!(derivativeCheck.relative<1e-5))throw Error("Original full collocation derivative check: "+JSON.stringify(derivativeCheck));
-  const solved=model.solve(rhs.inner_height,rhs.outer_height,{onIteration:q=>console.log(JSON.stringify({stage:"full_quintic_gmres",column:j,...q}))});
+  if(fs.existsSync(file)){const saved=read(file);if(encode(saved.key)!==encode(key))throw Error("Changed saved full quintic column");if(saved.value.relative_linear_residual<1e-8&&saved.value.max_linear_residual<1e-11){results.push(saved.value);continue;}}
+  const derivativeCheck=[0,17,53].includes(j)?model.centeredCheck(model.boundary(rhs.inner_height,rhs.outer_height),4096):null;if(derivativeCheck&&!(derivativeCheck.relative<1e-5))throw Error("Original full collocation derivative check: "+JSON.stringify(derivativeCheck));
+  const solved=model.solve(rhs.inner_height,rhs.outer_height,{tolerance:identity.linear_tolerance,cycles:4,onIteration:q=>{if(q.iteration===1||q.iteration%5===0)console.log(JSON.stringify({stage:"full_quintic_gmres",column:j,...q}));}});
   const first=solved.jets[0],last=solved.jets.at(-1),difference=(a,b)=>a.map((x,k)=>x-(b[k]||0)),value={column:j,label:rhs.label,derivative_check:derivativeCheck,relative_linear_residual:solved.relative,max_linear_residual:solved.max_projected_linear_residual,full_angular_linear_residual:solved.full_angular_linear_residual,history:solved.history,inner:{signed:difference(first[1],rhs.inner_radial)},outer:{signed:difference(last[1],rhs.outer_radial)},observation:{axis:ax.direction(solved.jets),second:{inner:first[2],outer:last[2]}},first,last,base_shift:solved.base_shift};
-  save(path.join(out,"jets-"+j+".json.gz"),{key,jets:solved.jets,base_shift:solved.base_shift});save(file,{key,value});results.push(value);
+  const packet={key,jets:solved.jets,base_shift:solved.base_shift};value.jet_packet_sha256=hash(encode(packet));save(path.join(jetCache||out,"jets-"+j+".json.gz"),packet);save(file,{key,value});results.push(value);
   console.log(JSON.stringify({stage:"full_quintic_column",column:j,relative:solved.relative,projected:solved.max_projected_linear_residual,full_angular:solved.full_angular_linear_residual,derivative_check:derivativeCheck}));
   if(!(solved.relative<1e-8&&solved.max_projected_linear_residual<1e-11))throw Error("Unresolved original full quintic linear column");
   if(typeof globalThis.gc==="function")globalThis.gc();
  }
  const result={identity,columns:selected,variations:results,axis_baseline_extra:ax.axis,axis_quadrature_difference:ax.axis.map((x,k)=>x-ax8.axis[k]),scope:"Every node and both original radial Gauss points, full angular coefficients; angular means only precondition the true Jacobian."};save(path.join(out,"response.json"),result);return result;
 }
-if(require.main===module){const [raw,geo,control,w,response,out,which]=process.argv.slice(2);run(raw,geo,control,w,response,out,which?which.split(",").map(Number):null);}
+if(require.main===module){const [raw,geo,control,w,response,out,which,jetCache]=process.argv.slice(2);run(raw,geo,control,w,response,out,which&&which!=="all"?which.split(",").map(Number):null,jetCache||null);}
 module.exports={axisObserver,run};

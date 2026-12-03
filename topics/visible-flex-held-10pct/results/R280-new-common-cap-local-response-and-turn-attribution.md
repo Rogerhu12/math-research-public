@@ -60,10 +60,10 @@ Cauchy 端口和原始帽场。4096 点的完整发展报告须与保存报告�
 `common_cap_axial_variations.endpointAxisChange` 在 `(H,S)` 上取
 方向 `(0,g)`，得到四分之一转角的一阶变化
 
-\[
+$$
  D_S\Delta\phi[\,g\,]
  =-4.5928927385258883\times10^{-11}.
-\]
+$$
 
 它与实际转角变化的差约为 `4.16e-16`。由此，在本次保存的有限
 场上，剩余转角由实际 DN 斜率差主导。把角积分从 4096 加到 8192，
@@ -213,49 +213,4 @@ quintic 初猜、输出目录；`verify` 接相同前三项和输出目录。
 `e3b7bf9f7f259b110b2246bd63309bdc2985d394e5aa53f636155ab184c2e08d`
 和 `815e78360a5edb38b765e72debf152fba538fcc06c6662af1984c88e5d2635a5`。
 
-## 9. 全部原五次方程行的真正 Jacobian 首列
-
-`common_cap_quintic_tangent.cjs` 核对原方程完整源码
-`5366e9bdb6c45ae4b0344a5e3a05e12904ad1fdb1e50256d666a4802438c0fb0`
-后，暴露其已付场和原行求值，不再求 primal。原程序采用
-$u=-z_{\rm rel}$。记 $s=u_r,a=u_{rr},t=u_\theta,
- tt=u_{\theta\theta},m=u_{r\theta},V=rm-t$，其方程为
-
-\[
-F=\frac{Ett+rs}{r^2}a-
-\frac{prs\,tt+EV^2+pr^2-pt^2}{r^4}.
-\]
-
-真正的矩阵自由导数为
-
-\[
-\delta F=B\delta a+
-\left(\frac a r-\frac{p\,tt}{r^3}\right)\delta s+
-\left(\frac{Ea}{r^2}-\frac{ps}{r^3}\right)\delta tt-
-\frac{2EV}{r^3}\delta m+
-\frac{2EV+2pt}{r^4}\delta t.
-\]
-
-全部节点及两 Gauss 点保留完整 256 点角依赖，用原 FFT 规则
-投回 97 系数。原角均值块只预条件 GMRES，完整混合项和角变
-系数从未删除。首末高度及唯一均值安装均列入线性问题。
-
-在保存的 5d3a 626 格场上，基值残差与正支下界逐字复现
-`1.563402879378728e-11`、`0.18687089830201906`。首个 z24 方向
-通过原非线性求值程序的中心差检查，相对误差
-`5.659743167538324e-12`；GMRES 11 步后相对残差
-`1.588543712053726e-10`，保留系数的最大线性残差
-`3.779412540365669e-13`。包含未投回高频的完整角节点残差为
-`2.4693536952774416e-12`，明确保留，未将投影解冒作连续方程
-已严格成立。16/8 点逐格 Gauss 轴积分的基值差均为
-`-1.3552527156068805e-19`，仍只是局部模型的核对。
-
-| 项目 | SHA256 |
-|---|---|
-| `common_cap_quintic_tangent.cjs` | `6c1190f6c8f3f76e8b8894630999056f2a918c80596d1d5ec1c01e80d09ca9af` |
-| `common_cap_quintic_response.cjs` | `ff1754c3c89240efe8825d0a2cd809b1fc3f42e9fcefe6a70efc24da6845a973` |
-| 首列报告 | `093a91a9a67d5a6d8210a6b8c28f038120bd70080f8390fa5ea3f619396ca6c3` |
-| 首列汇总 | `5ae80393345ef7a37ffcb296bff6da711ea14654f92ffe78d325b007009c60cd` |
-
-完整径向方向 jet 另存压缩工件。后续继续完成真实算子的全矩阵，
-不会把首列当成全矩阵或任务完成。
+原五次方程完整 Jacobian 的证明和后续全矩阵转入 [R284](R284-full-quintic-jacobian-at-the-new-common-input.md)。
