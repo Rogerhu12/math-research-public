@@ -214,3 +214,64 @@ $$
 这个选择不声称 $d$ 已被证明等于连续角均值；
 同场剩余接缝位差仍由实际端口证明支付。
 R293 原帽的支持下界与原点半径上界在最终合并时分别减、加 $|d|$。
+
+
+## 8. 原旋转深核高度已按原字恢复
+
+为生成实际深核顶点，读取了原已付 keep 工件 `15604015282`
+（run `46877970582`）。本次下载的 ZIP 摘要实际核为
+`9d823e866fc458dfc7e21b1e15a520b5cee46f8f69e254960238430727eba53f`。
+只从 `checkpoint-columns.tgz::annulus/geometry-001.json` 取出需要的原 JSON，
+其字节 SHA256 严格等于
+`80c24803e6f149743bd1f71e247acb3478ae9266e8fd1cc58f1984fb87ad3f30`。
+原深证书仍为 `e6f243400a8fbd3e432ee25dd1a01ad9dc0aa55d7ca9feb3d1c75e1c0aeaacdb`。
+
+新增适配源 `read_original_polar_primitive.py` 的 SHA256 为
+
+`156547d311a8e38697362e00b82eae3c896cc38af52a4af07ff3d734aa17392a`。
+
+它复用 [R209](R209-original-metric-rotational-polar-core.md) 的原始积分算法：
+每个 log 窗中解精确有理多项式恒等式 $2P+P'/h=a$，在有向指数区间
+上计算端点差；真正 1152 级微观模板的剩余积分仍保留为它已有的正高度区间。
+没有重求原场，没有把微观模板改成平盘，也没有据此登记新精化层。
+
+设
+
+$$
+J(r)=K\left(\frac{r^2}{2}-\frac{r^4}{6R^2}
+                    +\frac{r^6}{30R^4}\right),\qquad
+I(r)=\int_r^{r_0}w(q)\,dq .
+$$
+
+与当前宏多项式**零常数项**衔接的旋转高度为
+$Z_{\rm rot}(r)=-J(r_0)+I(r)$。因此不得把 $I(0)$ 本身再次叠加到
+已经按宏零点归一的极高。实际 140 位有向计算给出
+
+$$
+I(0)=2.0168949251912076\ldots\times10^{-11},\qquad
+Z_{\rm rot}(0)=-1.5444773238270706\ldots\times10^{-13},
+$$
+
+两端均保留精确有理包围；包围宽
+$<6.798\times10^{-69}$。当前六极宏常数、此原旋转偏移及本条 §7 的
+公共放置 $d$ 分别只使用一次。
+
+取样表含 17 个固定半径、原 59 个 log 窗的来源以及真 cuff 和原 native cut
+的有向包围。其原各分段的定义仍沿 R220/R228/R229：
+$H=S_5(\log(r/\rho_*)/6)$，$\rho_*$ 是原真 cuff，
+不把预览所选的较小平盘半径变成新的物理 cut。
+
+实际云 run `47057850863`、job `144085617220` success；
+执行前在 2026-12-03 07:26:05 UTC 真正 pull 到
+`e08d2f8e6139a9f9bd73fa28b0ec59a9dbe69cbe`，两 README 差异仍为空。
+工件 `held10-original-polar-primitive-47057850863-1`，
+artifact `15694394588`，ZIP 28571 字节，SHA256
+
+`723c6f293748991108c2f7f36611cd6b204759e244923d5733288164782d8d8d`。
+
+`data/primitive-preview.json` 的 SHA256 为
+
+`2ae66f1f15d978f9a77ea06d77f2cbdb37f04383121bf7650bf9746cb7d98fb9`。
+
+工件内保留 `data/original-geometry.json`、`data/original-deep.json` 和完整源。
+后续采样直接消费这个小包，不再为这份原 JSON 下载旧大包。
