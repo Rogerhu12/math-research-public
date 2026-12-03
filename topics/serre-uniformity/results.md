@@ -1,5 +1,7 @@
 # 结论索引
 
+- **非主周期头的实际秩扣减与指定 Hecke 斜率预算**：[R1811](results/R1811-original-nonprincipal-period-head-rank-defect-and-Hecke-slope-budget.md)在原 I=(x,z) 格上由共同首根迫每个非主局部头的两个实际乘子同时入极大理想，得 rank(Γ₋|I/pI)≤d₊−Σf_j；指定泛特征值满足 Σ(1−v_pλ)₊≤该余秩。d₊2的余一支仅准一个共同低斜率1−1/t，余零支给Γ₋∈p(I:I)及两个完整周期乘积分别整除。非主两生成元读出同一δ的两条完整下一位，秩2f_j时对该局部因子充要。全GH、critical、双上尾和正p补保留，未证指定总值非零，主I支不外推。
+
 - **保完整tame标记的全域参数与固定分歧点Cartier迹**：[R1810](results/R1810-original-global-tame-parameter-exact-Cartier-kernel-and-fixed-trace.md)以原八分歧点和真正a_λ≡[λ] modp²、≡1 mod8(p+1)构造全域P，保完整μ_{p²−1}到q²；P=X+uX^q+vX^{q(p+1)−p}的全部角变化逐槽相消，第一角边界由同Δ₁消。双Cartier无全纯余项，原D_b支撑固定且P值零；所有极纤维的逆像求和经真实同源迹改为八固定点核。泛点W(Z)^{1/p}先严格相消成有理函数再施Cartier，原标记/逆Frobenius/末槽均保。实际窗只删A_T的p与q+p−1两槽；没有据运输或留数断定四c共同零已排。
 
 - **整坏p除p、全部whole前像与同一二层迹核**：[R1809](results/R1809-original-integral-divided-inert-Hecke-operator-and-the-common-second-layer-trace-kernel.md)完整W非普通格L使原C_p/p整定；真尖相位由全部good交换与q²本原性锁定，返回恰−q(1+pd₁)，保even单位修正。原全部whole均有整pure的q前像，故(9a)以一次pN真实槽读取同一Ny；整核/余核各一条CM、其余2n个Smith因子为单位。fixed-P可提升支只保实际L₂(aqY)及全正p补，非主/无该行仍用真整前驱。第二高度的CM正则部准确为−R/(3P₀²P)−logG−τ；与1755二层整迹合成R(1+θ)核，两个完整GH/critical/两同号upper全保，尚未证指定总值非零。
