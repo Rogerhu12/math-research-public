@@ -1,5 +1,11 @@
 # 结果索引
 
+## 2026-12-03 22:47 UTC：同肩16k真精化、首整桥实返及全对锥二次损失
+
+- **数值记录：** [同一负肩16384新层](notes/2026-12-03-47216830443-one-new-refinement-of-the-identical-relieved-shoulder.md)，run47216830443末全角Gram4.4630246e−7、κ3.3912324、独立闭合约1e−12；跨层二阶差仍未封闭，正在同参数下一32768层。
+- **完整实际失败与新分支：** [六初形、十二LP及二十八试幅](notes/2026-12-03-47219606984-six-whole-bridge-seeds-and-four-actual-physical-steps.md)，run47219606984原分支仅一步1/16，持出仍Gram>1、κ>37和负法球；同端局部化形把两网κ降至8.03/8.46，尚未达标。保留真实对象继续，不重复旧求解。
+- **已证明的条件工具：** [全部有向法球与冻结切向系数的精确差及二次损失](results/R938-the-frozen-ordered-normal-and-metric-cones-lose-only-quadratic-room-near-a-true-thick-bridge.md)，含全近对、极点/接缝和固定g director。只给真厚等距桥附近的局部完备性，不证明当前可行初体连到目标。
+
 ## 2026-12-03 22:09 UTC：旧硬扇严格排除、新完整负肩与真实三联合步
 
 - **已证明：** [连续二形的质量坐标传播及原g硬扇厚度排除](results/R938-a-mass-coordinate-carries-an-exact-circular-sector-of-any-C2-immersion-through-negative-curvature.md)，run47210764951在整个见证区间Dκ>10.11913，原硬扇从任短正领仍达此处；所有同一旧g、同一硬扇的精确完成不合厚度。
