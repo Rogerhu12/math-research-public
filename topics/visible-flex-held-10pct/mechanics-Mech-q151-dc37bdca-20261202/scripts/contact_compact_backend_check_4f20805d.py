@@ -15,6 +15,8 @@ import numpy as np
 from q151_ritz import D
 
 model=back.model
+REFERENCE_RECEIPT_SHA256='8f83b0a51373d1d4066d5e507383709f3dd3351067a4647ad0202f847c41902e'
+SOURCE_PLAN_SHA256='fab03392eb06c215f6f008ec77cdcf079ec139c5befd5571acdd9eca8e39ab95'
 
 
 def relative(a,b):
@@ -118,11 +120,18 @@ def main():
     a=parse.parse_args();a.nt=256
     a.out.parent.mkdir(parents=True,exist_ok=True)
     a.grid_dir.mkdir(parents=True,exist_ok=True)
+    model.check(model.sha(a.reference_result)==REFERENCE_RECEIPT_SHA256,'The frozen dense F5 reference receipt differs')
     ref=json.loads(a.reference_result.read_text())
+    for script,expected in ref['scripts_sha256'].items():
+        model.check(model.sha(model.HERE/script)==expected,'The physical dense reference source differs: '+script)
     planfile=model.BASE/'parameters/contact_phase_halfstep_plan_4f20805d.json'
+    model.check(model.sha(planfile)==SOURCE_PLAN_SHA256,'The frozen F5 source plan differs')
     plan=json.loads(planfile.read_text())
     with tempfile.TemporaryDirectory() as temp:
         p,row,x,d,parent=model.unpack_parent(a,plan,Path(temp))
+        model.check(parent==ref['source'] and row['index']==ref['source_index']==3 and
+                    model.rawsha(x)==ref['source_x_sha256'] and model.rawsha(d)==ref['source_d_sha256'],
+                    'The frozen parent case, 30-degree field or finger coordinates differ')
         out=dict(stage='source',source=parent,index=3,x_sha256=model.rawsha(x),d_sha256=model.rawsha(d),
             scripts_sha256={k:model.sha(model.HERE/k) for k in (Path(__file__).name,'contact_compact_backend_4f20805d.py','contact_compact_mapped_4f20805d.py','contact_dense_seed_residual_4f20805d.py','contact_dense_space_correction_4f20805d.py','contact_phase_analytic_source_4f20805d.py')},
             reference_result_sha256=model.sha(a.reference_result),physical_states_optimized=0)
@@ -199,7 +208,6 @@ def main():
             rich_upper_constraint=norm((A/np.linalg.norm(A,axis=1)[:,None])@xr),
             old_rich_common_energy_difference_J=float((initial_assembly['u']-seed['u'])/1000),
             old_rich_common_gradient_relative=relative(initial_assembly['g'],seed['g'][:old.size]))
-        model.check(ref['source_x_sha256']==model.rawsha(x),'Saved dense-gradient receipt has a different source')
         seedcheck=out['seed']
         seedcheck['matches_saved_physical_readback']=bool(
             np.isclose(seedcheck['potential_J'],stored['potential_J'],rtol=2.e-8,atol=2.e-10) and
