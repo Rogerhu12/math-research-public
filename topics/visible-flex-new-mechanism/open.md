@@ -142,3 +142,7 @@ R520厚精确小柔性仍欠宏材与可算系数；R940B/C、Cubic全时间分�
 ### 2026-12-03：真实闭XYZ的镜轴区间失败与旧双侧桥的代码失败已回
 
 82eb/47026554237实际末两层是同一map f377f7f3，112bit真镜标签直接排1e−6（tt −.82194875、uu −.55277748）；[完整回报](notes/R938-the-direct-Cartesian-macro-waist-fit-fails-at-a-verified-physical-mirror-label.md)。93b22/47025970179在首次目标点云索引异常，0接受/0完整物理层；[回报及修复范围](notes/2026-12-03-the-first-shortened-middle-stopped-before-its-first-update.md)。886fc仅修索引供新g，不重跑原p已严格排除的厚目标。
+
+### 2026-12-03：真正新径向材料的两条物理轴与单一正时钟
+
+[共同钟证明](results/R938-one-common-positive-clock-for-two-physical-mirror-meridians-and-their-true-polar-traces.md)从真实Gauss轴推出六个线性位置/半径/时长矩，正密度有限精确修正及满秩局部稠密性；R=.31/b=.21保留条件宏下>.93。5c266/3070/3ff6仅一新输入，含真负扇域、两轴主曲率、所有采样有向经线/纬线必要门、统一H与真实极端新t；全flat g_t/tt从实际m_u恢复。100+70eval/第三层冻结；只消费fd53的95945586与988b9030，不重旧解。通过双轴必要门后仍须求全角两强场/完整嵌入与全时法管。
