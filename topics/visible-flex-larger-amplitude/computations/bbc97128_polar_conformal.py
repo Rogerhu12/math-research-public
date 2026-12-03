@@ -91,6 +91,8 @@ class Polar:
                 rows.append((h*nm+iy).ravel());cols.append((i*nm+ix).ravel());data.append(v.T.ravel())
         size=self.nr*nm
         A=sparse.coo_matrix((np.concatenate(data),(np.concatenate(rows),np.concatenate(cols))),shape=(size,size)).tocsc()[nm:,nm:]
+        if getattr(self,"retain_operator",False):
+            self.operator=A;self.rule=(t,u,wt,B,D,co,si)
         rhs=np.zeros(size-nm);rhs[-nm]=1
         x=spsolve(A,rhs);self.coeff=np.r_[np.zeros(nm),x].reshape(self.nr,nm)
         return float(abs(A@x-rhs).max())

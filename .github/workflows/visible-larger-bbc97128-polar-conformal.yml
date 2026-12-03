@@ -1,10 +1,6 @@
 name: Visible larger bbc97128 pole-normalized conformal chart
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - '.github/workflows/visible-larger-bbc97128-polar-conformal.yml'
-      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_polar_conformal.py'
 permissions:
   contents: read
   actions: read
