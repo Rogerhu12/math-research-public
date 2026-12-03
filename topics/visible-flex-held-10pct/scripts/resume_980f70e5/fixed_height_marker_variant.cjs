@@ -60,7 +60,7 @@ function supportKernel(){
    const b=t.pow(4);fractions.push(b);entries.push({marker:j+1,status:"inside",normalized_gap_ticks:[String(gap.l),String(gap.h)],height_fraction_ticks:[String(b.l),String(b.h)]});
   }
   if(fractions.length>1)throw Error("The distinct marker supports overlap at a material point");
-  const b=fractions[0]||zero,midNumerator=(b.l+b.h)*h[0],midDenominator=2n*S*h[1],value=Number(midNumerator)/Number(midDenominator),sign=label.side==="south"?-1:1;
+  const b=fractions[0]||zero,midNumerator=(b.l+b.h)*h[0],midDenominator=2n*S*h[1],value=b.l===S&&b.h===S?family.number(d.markers[0].height):Number(midNumerator)/Number(midDenominator),sign=label.side==="south"?-1:1;
   if(!Number.isFinite(value)||value<0||(b.l>0n&&value===0))throw Error("A nonzero marker height was lost in finite display");
   return{entries,fraction_ticks:[String(b.l),String(b.h)],finite_offset:sign*value};
  }
