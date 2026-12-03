@@ -54,7 +54,7 @@ jobs:
           import hashlib,json,os,subprocess,time,zipfile
           from pathlib import Path
           data={
-              'support-waist':(47214275892,144639514309,15779851224,'seed.json','c7918c0822dc499bdc59070b74c75edaad94e6f276d53057b095e87434d754bf','38eab1ebf77533ca4280fdd3e80abad64802e3abe4d9f0b42bab69033c168611')}
+              'support-waist':(47215479626,144643740738,15779947057,'step5.json','186aae76000f4cfa7a0b26857244f3867bbc7cfa42a205356ecbd73ae847533c','e8d807e6126a9ffc645313f17ef08e60fffee4675f99d8ea313c7728d02b94c1')}
           run,job,artifact,name,za,fa=data[os.environ['ARM']]
           archive=Path('warm/zip');source=Path('warm/source.json')
           for it in range(6):
@@ -73,10 +73,10 @@ jobs:
           Path('output/input.json').write_text(json.dumps(receipt,indent=2)+'\n')
           print(json.dumps(receipt))
           PY
-      - name: Continue the actual screened map with its physical meridian speed
+      - name: Compare and vary the true waist material-clock acceleration
         run: |
           set -euo pipefail
-          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --match-radial-speed --steps 6 | tee output/local-waist.jsonl
+          python "$TOPIC_CODE/bbc97128_original_angle_waist.py" warm/source.json output/maps --source-sha "$(cat warm/sha)" --free-clock-acceleration --steps 8 | tee output/local-waist.jsonl
       - name: Hash numeric records and complete candidate maps
         if: always()
         run: |

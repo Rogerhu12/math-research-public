@@ -6,6 +6,7 @@ from pathlib import Path
 from types import MethodType,SimpleNamespace
 import numpy as np
 from scipy import sparse
+from scipy.integrate import cumulative_simpson
 from bbc97128_arclength_clock import clock
 from bbc97128_curvature_constrained import convex_step
 from bbc97128_free_polar_audit import Raw
@@ -15,6 +16,7 @@ from bbc97128_weak_free_cap import FreeCap
 from bbc97128_weak_orbit_pool import OrbitModel,sha
 
 CLOCK_CACHE={}
+DRIFT_CACHE={}
 HERMITE=[[1,0,0,-10,15,-6],[0,1,0,-6,8,-3],[0,0,.5,-1.5,1.5,-.5]]
 def hs(rad,width):
     widths=np.broadcast_to(np.asarray(width,dtype=float),(3,));vals=np.zeros((3,3,len(rad)))
@@ -27,9 +29,10 @@ def hs(rad,width):
     return vals
 
 class Lift:
-    def __init__(self,raw,initial,params,width,signs,old_clock=True,keep_tangent=True,groups=(1,1,1)):
+    def __init__(self,raw,initial,params,width,signs,old_clock=True,keep_tangent=True,groups=(1,1,1),mix=0.,free_mix=False):
         self.raw=raw;self.h0=np.asarray(initial);self.v=np.array(params);self.width=np.broadcast_to(width,(3,)).copy()
         self.signs=signs;self.cache={};self.keep_tangent=keep_tangent;self.groups=np.array(groups)
+        self.mix=float(mix);self.free_mix=free_mix
         self.clock=None
         if old_clock:
             token=raw.cf[:,:,0].tobytes()
@@ -52,6 +55,33 @@ class Lift:
         total=cdf[idx]+.5*part*(wq@weights)
         U=Raw.at(self.raw,[0.],u,0,1)[:,0];UU=Raw.at(self.raw,[0.],u,0,2)[:,0];w=np.linalg.norm(U,axis=0)
         return 2*np.pi*cycles+total/self.mean,w/self.mean,np.sum(U*UU,axis=0)/(w*self.mean)
+    def old_drift(self,u):
+        raw=self.raw;L=raw.l
+        def second(q,angular=False):
+            at=lambda a,b:Raw.at(raw,[0.],q,a,b)[:,0]/L**a
+            V,S,B=at(0,1),at(1,1),at(2,1);w=np.linalg.norm(V,axis=0)
+            dot=lambda a,b:np.sum(a*b,axis=0)
+            ws=dot(V,S)/w
+            wss=(dot(S,S)+dot(V,B)-ws*ws)/w
+            if not angular:return wss
+            V1,S1,B1=at(0,2),at(1,2),at(2,2);wu=dot(V,V1)/w
+            wsu=(dot(V1,S)+dot(V,S1)-ws*wu)/w
+            return wss,(2*dot(S,S1)+dot(V1,B)+dot(V,B1)-2*ws*wsu-wss*wu)/w
+        key=(L,raw.cf[:,:,:3].tobytes())
+        if key not in DRIFT_CACHE:
+            def table(size,order):
+                nodes,ww=np.polynomial.legendre.leggauss(order);du=2*np.pi/size
+                q=du*(np.arange(size)[:,None]+.5*(nodes+1))
+                return nodes,ww,du,np.r_[0.,np.cumsum(.5*du*(second(q.ravel()).reshape(q.shape)@ww))]
+            nodes,ww,du,cdf=table(1024,12);_,_,_,verification=table(512,16)
+            if len(DRIFT_CACHE)>6:DRIFT_CACHE.clear()
+            DRIFT_CACHE[key]=(nodes,ww,du,cdf,float(abs(cdf[::2]-verification).max()))
+        nodes,ww,du,cdf,err=DRIFT_CACHE[key];self.drift_quadrature=err
+        uq=u%(2*np.pi);n=np.minimum(np.floor(uq/du).astype(int),len(cdf)-2)
+        part=uq-n*du;q=(n*du)[:,None]+.5*part[:,None]*(nodes+1)
+        integ=np.floor(u/(2*np.pi))*cdf[-1]+cdf[n]+.5*part*(second(q.ravel()).reshape(q.shape)@ww)
+        r2=cdf[-1]/(2*np.pi);alpha,a1,a2=self.old_angle(u);wss,wssu=second(u,True)
+        return (integ-r2*alpha)/self.mean,(wss-r2*a1)/self.mean,(wssu-r2*a2)/self.mean
     def fields(self,u,derivative=False):
         u=np.asarray(u,dtype=float);key=(u.tobytes(),derivative)
         if key in self.cache:return self.cache[key]
@@ -77,7 +107,8 @@ class Lift:
         tau=np.sum(B*oldT,axis=0);taup=np.sum(Bp*oldT+B*Tp,axis=0)
         taupp=np.sum(Bpp*oldT+2*Bp*Tp+B*Tpp,axis=0)
         if not self.keep_tangent:tau,taup,taupp=0*tau,0*taup,0*taupp
-        def head(v):
+        drift=self.old_drift(u) if self.mix!=0 or (derivative and self.free_mix) else (0*tau,0*tau,0*tau)
+        def head(v,mix):
             h,speed,lam=v[:-2],v[-2],v[-1];rad=h*(1-k*k)
             a=h@cp;b=-(h*k)@sp;c=rad@cp;d=-(rad*k)@sp;e=-(rad*k*k)@cp
             out=np.zeros((3,3,3,len(u)))
@@ -86,13 +117,16 @@ class Lift:
             out[1,0,0]=speed
             out[2,0]=lam*c*n;out[2,1]=lam*(d*n+c*tang)*p1
             out[2,2]=lam*(((e-c)*n+2*d*tang)*p1**2+(d*n+c*tang)*p2)
-            out[2,0]+=tau*tang
-            out[2,1]+=taup*tang-tau*p1*n
-            out[2,2]+=(taupp-tau*p1*p1)*tang-(2*taup*p1+tau*p2)*n
+            b,bp,bpp=[(1-mix)*old+mix*h[0]*new for old,new in zip((tau,taup,taupp),drift)]
+            out[2,0]+=b*tang
+            out[2,1]+=bp*tang-b*p1*n
+            out[2,2]+=(bpp-b*p1*p1)*tang-(2*bp*p1+b*p2)*n
             return out
-        target=head(self.v)
+        target=head(self.v,self.mix)
         if derivative:
-            result=np.stack([head(self.v+e)-target for e in np.eye(len(self.v))],axis=-1)
+            columns=[head(self.v+e,self.mix)-target for e in np.eye(len(self.v))]
+            if self.free_mix:columns.append(head(self.v,self.mix+1.)-target)
+            result=np.stack(columns,axis=-1)
         else:
             result=target-original
         result*=self.groups.reshape((3,)+(1,)*(result.ndim-1))
@@ -109,7 +143,7 @@ class LocalRaw(CurvedRaw):
         pars=np.array([float(F(x)) for x in d['params']]);self.params=pars
         width=[float(F(x)) for x in d['widths']] if 'widths' in d else float(F(d['width']))
         self.lift=Lift(self,np.array([float(F(x)) for x in d['initial_h']]),pars,width,d['signs'],
-            old_clock=d.get('old_clock',False),keep_tangent=d.get('keep_tangent',False),groups=d.get('groups',(1,1,1)))
+            old_clock=d.get('old_clock',False),keep_tangent=d.get('keep_tangent',False),groups=d.get('groups',(1,1,1)),mix=float(F(d.get('clock_drift_mix','0'))))
     def at(self,t,u,ds=0,du=0):
         t=np.atleast_1d(t);x=super().at(t,u,ds,du)
         mask=self.l*t<self.lift.width.max()
@@ -129,6 +163,20 @@ class LocalRaw(CurvedRaw):
         h=list(map(F,self.d['original_angle_waist']['params'][:-2]))
         return (2*sum(h[1::2]))**2
 
+def waist_drift_read(path):
+    raw=LocalRaw(path);n=1536;u=np.arange(n)*2*np.pi/n;L=raw.l
+    V=raw.at([0.],u,0,1)[:,0];S=raw.at([0.],u,1,1)[:,0]/L
+    B=Raw.at(raw,[0.],u,2,1)[:,0]/L**2+raw.lift.fields(u)[2,1]
+    dot=lambda a,b:np.sum(a*b,axis=0)
+    w=np.linalg.norm(V,axis=0);ws=dot(V,S)/w;wss=(dot(S,S)+dot(V,B)-ws*ws)/w
+    grid=np.r_[u,2*np.pi]
+    prim=lambda a:cumulative_simpson(np.r_[a,a[0]],x=grid,initial=0.)
+    I,Is,Iss=prim(w),prim(ws),prim(wss);r=I[-1]/(2*np.pi);r1=Is[-1]/(2*np.pi);r2=Iss[-1]/(2*np.pi)
+    alpha=I[:-1]/r;a1=(Is[:-1]-r1*alpha)/r;a2=(Iss[:-1]-r2*alpha-2*r1*a1)/r
+    goal=raw.lift.old_drift(u)[0];gap=a2-goal
+    return dict(actual_clock_ss_peak=float(abs(a2).max()),original_clock_ss_peak=float(abs(goal).max()),
+                difference_peak=float(abs(gap).max()),difference_RMS=float(np.mean(gap*gap)**.5),
+                old_drift_cumulative_check=raw.lift.drift_quadrature)
 def audit(path,per,nu,pairs=False):
     raw=LocalRaw(path);t=np.unique(np.r_[np.linspace(0,1,per*raw.j+1),1-np.linspace(0,raw.endcap.width,41)/raw.l,
                                       np.linspace(0,raw.lift.width.max()/raw.l,35)])
@@ -147,7 +195,9 @@ def audit(path,per,nu,pairs=False):
     kk=2*np.arange(len(h));rho=(h*(1-kk*kk))@np.cos(kk[:,None]*np.linspace(0,np.pi/2,1025))
     out=dict(D_sample=D,delta8_over_Dsample=gap/D,delta8=gap,exact_gap2=str(raw.gap2()),arc_spectral=float(g[ig]),
              kappa_times_D=float(max(curve.max(),abs(kcap).max())*D),support_sample=float(dot(P,N).min()),
-             arc_station=[float(t[ig//nu]),float(u[ig%nu])],kappa_station=[float(t[ik//nu]),float(u[ik%nu])],
+             arc_station=[float(t[ig//nu]),float(u[ig%nu])],arc_components=[float(abs(e).max()),float(abs(f).max())],
+             peak_components=[float(e[ig]),float(f[ig])],clock_drift_mix=raw.lift.mix,
+             kappa_station=[float(t[ik//nu]),float(u[ik%nu])],
              waist_K_error=float(np.max(abs(K[:nu]+lam/(v*v)))),waist_speed_error=float(np.max(abs(np.sqrt(E[:nu])/raw.l-v))),
              K0=-lam/(v*v),h=h.tolist(),v=v,lambda_out=lam,rho_min=float(rho.min()),rho_max=float(rho.max()),
              rho_lower=float(rho.min()-np.pi/4096*np.sum(abs(kk*h*(1-kk*kk)))),
@@ -167,7 +217,7 @@ class Family:
         w=Waist(model,raw,5)
         self.free=w.f;self.signs=w.signs[1:];self.native=model.initial(raw)
         self.initial=np.array([.9,.26,-.02,0,0,0]);self.groups=(1,1,1)
-        self.old_clock=True;self.keep_tangent=True
+        self.old_clock=True;self.keep_tangent=True;self.clock_drift_mix=0.;self.free_mix=False;self.mix_scale=4.
         self.scale=np.r_[1,.7,.23,.1,.055,.035,.7,2.]
     def write(self,z,p,path):
         zz=self.native.copy();zz[self.free]=z;OrbitModel.write(self.m,zz,path)
@@ -175,14 +225,16 @@ class Family:
         d['original_angle_waist']=dict(initial_h=list(map(small,self.initial)),params=list(map(small,p)),
                                        widths=[small(x) for x in np.broadcast_to(self.width,(3,))],signs=self.signs,reader='LocalRaw',
                                        groups=list(self.groups),old_clock=self.old_clock,keep_tangent=self.keep_tangent)
+        if self.free_mix or self.clock_drift_mix!=0.:d['original_angle_waist']['clock_drift_mix']=small(self.clock_drift_mix)
         d['witness_t']='0'
         Path(path).write_text(json.dumps(d,separators=(',',':'))+'\n')
     def chart(self,z,p):
         b=self.m;q=copy(b);zz=self.native.copy();zz[self.free]=z
-        n=len(p);q.xp=np.r_[b.xp+b.T@zz,np.zeros(n)]
-        q.T=sparse.block_diag((b.T[:,self.free],sparse.diags(self.scale)),format='csr')
+        n=len(p)+int(self.free_mix);q.xp=np.r_[b.xp+b.T@zz,np.zeros(n)]
+        scale=np.r_[self.scale,self.mix_scale] if self.free_mix else self.scale
+        q.T=sparse.block_diag((b.T[:,self.free],sparse.diags(scale)),format='csr')
         q.prow=np.r_[b.prow,np.zeros(n)]
-        lift=Lift(self.raw,self.initial,p,self.width,self.signs,self.old_clock,self.keep_tangent,self.groups)
+        lift=Lift(self.raw,self.initial,p,self.width,self.signs,self.old_clock,self.keep_tangent,self.groups,self.clock_drift_mix,self.free_mix)
         def ring(inst,t,settings):
             r,ids=CurvedModel.ring(inst,t,settings)
             if inst.l*t>=max(self.width):return r,ids
@@ -199,11 +251,13 @@ class Family:
         q.amap[0,3,len(z):len(z)+len(h)]=sy*sgn*self.scale[:-2]
         return q
     def check_chart(self,z,p,path):
-        rng=np.random.default_rng(7129);d=rng.normal(size=len(z)+len(p));d*=.003/abs(d).max()
+        rng=np.random.default_rng(7129);d=rng.normal(size=len(z)+len(p)+int(self.free_mix));d*=.003/abs(d).max()
         q=self.chart(z,p);ep=3e-5
-        vals=[]
+        vals=[];mix0=self.clock_drift_mix
         for sign in (1,-1):
-            self.write(z+sign*ep*d[:len(z)],p+sign*ep*self.scale*d[len(z):],path);vals.append(LocalRaw(path))
+            self.clock_drift_mix=mix0+(sign*ep*d[-1]*self.mix_scale if self.free_mix else 0.)
+            self.write(z+sign*ep*d[:len(z)],p+sign*ep*self.scale*d[len(z):len(z)+len(p)],path);vals.append(LocalRaw(path))
+        self.clock_drift_mix=mix0
         _,u=vals[0],q.u;report=[]
         for t in (0.,.08,.23,.6,1.):
             ring,ids=q.ring(t,q.settings);bmat=q.T[ids,:]@d;parts=np.split(bmat,np.cumsum(ring.nc)[:-1])
@@ -261,7 +315,8 @@ def main():
     a.add_argument('--source-sha',required=True);a.add_argument('--steps',type=int,default=6)
     a.add_argument('--width',type=float,default=.79);a.add_argument('--screen-only',action='store_true')
     a.add_argument('--resume-widths',help='three physical widths from an audited seed screen')
-    a.add_argument('--match-radial-speed',action='store_true');args=a.parse_args()
+    a.add_argument('--match-radial-speed',action='store_true');a.add_argument('--free-clock-acceleration',action='store_true')
+    args=a.parse_args()
     if sha(args.source)!=args.source_sha:raise ValueError('wrong complete input')
     raw=CurvedRaw(args.source);dest=Path(args.out);dest.mkdir(parents=True,exist_ok=True)
     m=FreeCap(raw,SimpleNamespace(k=raw.k,j=raw.j,orbits=80,dsamp=85,usamp=32,ratio=.2,weight=0.),
@@ -274,6 +329,7 @@ def main():
         family.width=tuple(float(F(x)) for x in retained['widths'])
         family.old_clock=retained.get('old_clock',False);family.keep_tangent=retained.get('keep_tangent',False)
         p=np.array([float(F(x)) for x in retained['params']])
+        family.clock_drift_mix=float(F(retained.get('clock_drift_mix','0')))
     if args.resume_widths:family.width=tuple(map(float,args.resume_widths.split(',')))
     if args.screen_only:screen(family,z,p,dest,raw)
     path=dest/'seed.json';family.write(z,p,path)
@@ -300,6 +356,12 @@ def main():
         if best is None:raise RuntimeError('no screened map has positive sampled support and regular area')
         _,p,family.width,data=best;path.write_bytes(data)
         print(json.dumps(dict(stage='selected_radial_speed',speed=p[-2],K0=-p[-1]/p[-2]**2,widths=family.width,sha=sha(path))),flush=True)
+    if args.free_clock_acceleration:
+        family.free_mix=True;mix0=family.clock_drift_mix;tmp=dest/'clock.tmp'
+        for mix in (mix0,.25,.5,1.):
+            family.clock_drift_mix=mix;family.write(z,p,tmp);g=audit(tmp,10,256)
+            print(json.dumps(dict(stage='clock_gauge_on_actual_step',mix=mix,whole=g,waist_drift=waist_drift_read(tmp))),flush=True)
+        family.clock_drift_mix=mix0;tmp.unlink()
     family.check_chart(z,p,dest/'check.tmp')
     seed=LocalRaw(path);uu=np.linspace(.017,2*np.pi-.017,73)
     edge=max(family.width)/raw.l;far=np.unique(np.r_[edge,np.linspace(edge+.001,1,9)])
@@ -324,19 +386,24 @@ def main():
         if d is None:break
         if not np.isfinite(d).all() or max(abs(d))>1.003*obj.trust*geom['D_sample']:
             print(json.dumps(dict(stage='infeasible_qp_trust_box',peak=float(max(abs(d))))),flush=True);break
-        best=score(geom);pick=None;trials=[]
+        best=score(geom);pick=None;trials=[];current_mix=family.clock_drift_mix
         for alpha in (.08,.2,.4,.65,1.):
-            zz=z+alpha*d[:len(z)];pp=p+alpha*family.scale*d[len(z):];K0=-pp[-1]/pp[-2]**2
+            zz=z+alpha*d[:len(z)];pp=p+alpha*family.scale*d[len(z):len(z)+len(p)]
+            family.clock_drift_mix=current_mix+(alpha*family.mix_scale*d[-1] if family.free_mix else 0.)
+            K0=-pp[-1]/pp[-2]**2
             if pp[-2]<.65 or not (-1.05<=K0<=0.):continue
             f=dest/'trial.tmp';family.write(zz,pp,f);g=audit(f,8,nu)
             trials.append(dict(alpha=alpha,gram=g['arc_spectral'],delta=g['delta8_over_Dsample'],kD=g['kappa_times_D'],
-                               supportD=g['support_sample']/g['D_sample'],K0=K0,rho_min=g['rho_min']))
-            if g['rho_lower']>.27 and score(g)<best-1e-8:
-                best=score(g);pick=(alpha,zz,pp,g,f.read_bytes())
+                               supportD=g['support_sample']/g['D_sample'],K0=K0,rho_min=g['rho_min'],rho_lower=g['rho_lower'],
+                               mix=family.clock_drift_mix,EF=g['arc_components'],peak_EF=g['peak_components']))
+            if g['rho_lower']>=.1*g['D_sample'] and g['delta8_over_Dsample']>=.2 and score(g)<best-1e-8:
+                best=score(g);pick=(alpha,zz,pp,g,f.read_bytes(),family.clock_drift_mix)
         (dest/'trial.tmp').unlink(missing_ok=True)
         print(json.dumps(dict(stage='trials',step=it+1,rows=trials,accepted=pick[0] if pick else None)),flush=True)
+        family.clock_drift_mix=current_mix
         if not pick:break
-        _,z,p,geom,data=pick;path=dest/f'step{it+1}.json';path.write_bytes(data)
+        _,z,p,geom,data,family.clock_drift_mix=pick;path=dest/f'step{it+1}.json';path.write_bytes(data)
     whole=audit(path,12,max(240,10*raw.k));pair=audit(path,3,max(96,4*raw.k),True)
-    print(json.dumps(dict(stage='final',selected=path.name,sha=sha(path),whole=whole,pair_upper=pair['pair_upper'])),flush=True)
+    print(json.dumps(dict(stage='final',selected=path.name,sha=sha(path),whole=whole,pair_upper=pair['pair_upper'],
+                          waist_drift=waist_drift_read(path) if args.free_clock_acceleration else None)),flush=True)
 if __name__=='__main__':main()
