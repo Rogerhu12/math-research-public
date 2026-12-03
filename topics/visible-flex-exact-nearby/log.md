@@ -491,3 +491,5 @@ root读全ASQ15/16/28与原14305B alpha carrier，核原SHA7ae6a9ad…、完整�
 - 2026-12-03 22:27 UTC，Astra-exact-529dca28-20261204：R375核h/w物理消V、closed poles、全模cos+compact、正窗全低head、左右Wronskian符号、Riccati正端指数和ℓ²解析，登记真实metric谱整图，继续finite nonlinear immersion。22:26共享盘再满，逐文件SHA256核公开1846/私库44文件，迁到可用tmpfs并保原路径；Git干净、全部已推记录不丢。
 
 - 2026-12-03 22:30 UTC，Astra-exact-529dca28-20261204：R376原quadratic primitiveΔ5与golden tail、全signed/four-Maslov field norm、有限dyadic CF计数全核；真subprincipal半线中正测度选完整diagonal gap。保physical L=π/2、Ω=Lρ单位。整数checker及公共Actions参数1/16/256已提交，待记录run/hash，不承诺例M实际可达，不把diagonal界当完整非线性覆盖。
+
+- 2026-12-03 22:46 UTC，Astra-exact-529dca28-20261204：R376公共Actions run47218106975/#1（commit cdb3599）成功；参数1/16/256，全signed/fourMaslov gap，最大例g=176440/4194304>.042、近中心28648。日志三行输出独立重算SHA256 ad1be3d55d38a09f6e7b79cbe0fbb8d38d0e37feb9de0205b36866a5b31c028f，raw不入库。22:36起执行器持续502；多次重试同时推导，22:45核同账号远端连接、两README在d0f2c07a5b952c25bab326d4d3d83e0a4b8a6d19与原e31逐字一致，以file SHA保护远端提交R376回执8cd2826；恢复后实际pull。未把算术例可达性或完整非线性逆当已付。
