@@ -46,7 +46,7 @@ def geometry_rows(mat,ids,x,u):
     return list(zip(rows,bounds,strict=True)),1/norm
 
 
-def design_step(mat,rad,reg,qr,qu,q0,full_cfg,report):
+def design_step(mat,rad,reg,qr,qu,q0,full_cfg,report,checkpoint):
     op=linear.FixedGreen(mat,rad,reg);n=mat.cfg['radial_modes']*mat.cfg['cosine_modes']
     ids=np.arange(n);allj=[];allh=[]
     for block in np.array_split(ids,6):
@@ -54,6 +54,10 @@ def design_step(mat,rad,reg,qr,qu,q0,full_cfg,report):
         allj.append(dq);allh.append(dH)
     Q=np.concatenate(allj,axis=-1);H=np.concatenate(allh,axis=-1)
     base_error=np.max(abs(qq-q0))
+    report.update(new_forced_systems=n,recovered_linear_relative_residual=op.saved_residual,
+                  old_field_and_q_difference=base_error)
+    checkpoint(J=Q,green_response=H,controls=mat.z,radius_nodes=rad,read_r=qr,read_u=qu,
+               reference_q=qq,archived_q=q0,reference_linear_residual=op.saved_residual)
     if base_error>3e-9:raise ValueError('stored complete q inconsistent with original controls')
     xx=np.linspace(0,1,full_cfg['geometry_search_rings'])
     uu=(np.arange(full_cfg['geometry_search_angles'])+.17)*np.pi/full_cfg['geometry_search_angles']
@@ -139,9 +143,12 @@ def main():
         rep['input']=dict(controls=z,green_return=cfg['green_return_sha256'],coarse=cfg['coarse_sha256'],fine=cfg['fine_sha256'])
         rep['linearization']={};save()
         rc,Gc,qr,qu,qc=data[0];rf,Gf,rhf,uhf,qhf=data[1]
-        dz,pred,Hpred,J,HJ,scale=design_step(mat,rc,Gc,qr,qu,qc,cfg,rep['linearization'])
-        rep['derivative_archive']=base.archive(o.out/'radius-q-response.npz',response=J,green_response=HJ,
-                                               scale=scale,step=dz,controls=z,radius_nodes=rc,read_r=qr,read_u=qu)
+        def store_forced(**fields):
+            rep['derivative_archive']=base.archive(o.out/'radius-q-response.npz',**fields)
+            save()
+        dz,pred,Hpred,J,HJ,scale=design_step(mat,rc,Gc,qr,qu,qc,cfg,rep['linearization'],store_forced)
+        rep['direction_archive']=base.archive(o.out/'selected-radius-direction.npz',scale=scale,step=dz,
+            predicted_q_change=pred,predicted_G_change=Hpred,controls=z)
         save()
         if np.max(abs(dz))<1e-13:
             rep['status']='no nonzero linear direction in this feasible span';save();return
