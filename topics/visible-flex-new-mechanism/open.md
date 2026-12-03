@@ -106,3 +106,12 @@ cap负责宽腰完整位置，exact负责真实同标误差与新源互审，glo
 旧broad的固定p首正K坡被整周期Codazzi均值必要式严格排除， prepared 7d093/498db5/66d03/b919从未首发，0该计算；不要继续该p的任何角控或细化。新p必须先付平均/两端/正K转角时钟与全高度、直径、面积门。
 
 宽桥新7c8确使common/phase/κ同时下降至.137728/.319271/5.203448，但t1.475空间圈二阶门已越10/Dlow；两代整数positive-width检验47166003050待root官读，后接原真极盘a≤.5来替换受阻圈，勿把旧8幅再跑。单片第15候选3细共同g必要.519838、κ3.415344、支撑.311774、R1.463267；目标厚度有窄采样窗口而无连续证。第16直接共同变真实半径exp(f)及一个正材钟已首发f068cd74，保持真片/极开领，等待全实际，不靠改参考g宣称精化。
+
+
+## 2026-12-03 18:10 UTC：旧圈的严格排除与真正新输入
+
+[90组两jet正宽盒](notes/2026-12-03-47166003050-opposed-balls-exclude-positive-width-material-latitude-jet-boxes-on-both-returned-bridges.md)的官回执已经根核。两代宽桥 t=1.3、7c8的 t=1.368214 在最大 (1e−4,1e−3,1e−2) 盒、r=.28 全24个c箱排除。保±1.41双极就有D≥2.82，必须释放这些真实空间整圈；t=1.526619各盒仍未决。以[加权流坐标图桥](results/R938-an-embedded-hard-ended-annular-bridge-in-the-coordinates-of-the-thickness-flow.md)连接旧7c8的较早左口与 a≈.4866 真正正盘，检查同一全形的曲率、流和整纬共同g；不要只修 t=1.475。
+
+[第16实际回执](notes/R938-arclength-nearly-attains-the-fixed-leaf-obstruction-on-the-registered-sphere.md)把3号不变实形的同纬角钟做到必要下限8.54e−8内；径向步虽把共同必要误差降到.472725，但细曲率充分预算+.005052，不能替换纯钟基。接着释放材料纬线与真实半径，并在新等s圈上重新求同一原函数六导；一个候选只使用一个预先冻结g，阶段换g不能冒加密收敛。
+
+[短宽材料](results/R938-the-mean-latitude-shape-excludes-the-short-broad-pulse-before-any-spatial-fit.md)现在还给固定reach下正的uniform度量/真领误差隙；无数值1e−6下界。新浅球口的共同p改先锁六真轴和三向投影矩，再过正K能量、双端均值、几何和法球门；整角T与整帽仍待付。
