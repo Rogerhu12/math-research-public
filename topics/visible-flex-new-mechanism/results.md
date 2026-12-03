@@ -467,3 +467,5 @@
 - **已证明：** [每个已认证native面上的真正定曲面元](results/a-positive-curved-surface-element-on-each-certified-native-face-of-the-exterior.md)。严格normal-foot导数、Jπ=(m·n)/det A_T、真梯度与能量张量、共享边trace及变Q的coarea。只用原native法向与全域degree界，不用新XYZ弦面法向；切域/数值求积/同g收敛另需。
 
 - **已证明：** [R938 指定小非圆盘穿过整个正K过渡和长平环](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)：固定新g与σ=.21，解析Wiener控制给真实全过渡，精确锥展开给全部长平环；整紧图含边界reach>.36，两极片互距>2.02。中桥/全族仍开放。
+
+- **已证明：** [R938 固定宽真实二阶极缝及全材料Gram积分界](results/R938-a-fixed-width-physical-two-jet-polar-join-and-an-integrated-Gauss-bound-for-the-whole-material-Gram.md)：单一物理盘三真迹可固定宽闭C² map，正交传输给完整Gauss/Codazzi缺陷的角框和位置积分界，连同rim角导数控制全域Gram；另需嵌入/全管。指定正端文末已加实际拟合全参数盒统一reach>.26。
