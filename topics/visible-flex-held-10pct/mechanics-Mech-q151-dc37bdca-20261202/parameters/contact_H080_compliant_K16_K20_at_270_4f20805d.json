@@ -1,0 +1,66 @@
+{
+  "schema": "q151-H080-compliant-source-K16-to-K20-saved-minimum-amplitude-v1",
+  "anchor": {
+    "run": "47151843517",
+    "case": "contact-H080-compliant-free-270-K12-to-K16",
+    "source_sha": "a7dc32cd46f217ea1019c38fe56e5561e845e92a",
+    "receipt_path": "results/runs/47151843517/extension-1-contact-H080-compliant-free-270-K12-to-K16/run.json",
+    "receipt_sha256": "00097b66bb9faf183519d7ba7844ef5b8e539eaf76a378d391c654ff5a06a237",
+    "artifact_id": 15752203417,
+    "zip_bytes": 9668383,
+    "zip_sha256": "a2a715ed740f84229e070ed161c227b2d4e5f3358bfb48bdf59e6c5fba9f0f70",
+    "kind": "H080-compliant-source-K16",
+    "index": 54,
+    "theta_deg": 270,
+    "direction": "increasing",
+    "worker_sha256": "d8acf495e63f37cac5f808d16a6d9634f81f485caecc7067c67c5ef423e37ded",
+    "summary_member": "ritz_summary.json",
+    "summary_sha256": "7047d7ab1dd96766576e66c2fce07b3b67ba2f7bcec1b8049bf4a5cdc2dfbbb0",
+    "detailed_member": "ritz_result.json",
+    "detailed_sha256": "8fb9c7f1657db0282c7ad9fa6140bf6176e688db5e8fc59ab8da4cb4366cb2da",
+    "spectrum_member": "current_soft_spectrum.json",
+    "spectrum_sha256": "16e4ea33f9553ee499835ac8576c936d2b7a2325e12c1df5352209d9b516e810",
+    "endpoint": "completed/0a67187a1fc5bbaff7a920c58a2f10446217184bb29632d1607c03f0c7083db8.npz",
+    "endpoint_sha256": "0a67187a1fc5bbaff7a920c58a2f10446217184bb29632d1607c03f0c7083db8",
+    "x_sha256": "a4688352df539de2a0254ee69044014175b04a0c39ae03f677b6b39894840ed8",
+    "d_sha256": "8122910224573f61e1d5a71de7d56b337cea7210f8fead140b20df32286c5cc2",
+    "registered_source_x_sha256": "7f3c6feedbae4bfc7941a047adb434cda3655dcbab39705c9629ca863e935c88",
+    "declared_source_spectrum": {
+      "dimension": 827,
+      "classification": "resolved_positive",
+      "active_side_lowest": 0.0023764659038389285,
+      "tolerance": 0.0002,
+      "projected_inf": 1.4776237122759994e-8
+    },
+    "target_frame_identity": {
+      "A_sha256": "f4da835b7c153f5e2f00f73631bd80b1a3893e369d9c8936483b49e4a4d05164",
+      "W_sha256": "63b97e04de897db8644a39424a5fbcb3c0ef64fa54d2ea4d1d813537d8db34ec",
+      "H0_sha256": "7d4325866f3c3df8fb58b0199212c35a16a3e5c92f9df0c020612f1ed3379a34"
+    },
+    "original_source": {
+      "run": "46926975423",
+      "case": "contact-h080-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h080-compliant-free-L2/run.json",
+      "receipt_sha256": "dbde884b4e6eba92d5be9695682377a1d02232d19802d638b0151df384fc9591",
+      "artifact_id": 15723762624,
+      "zip_sha256": "90f1ae960c35295b6c838bf859595ec1a7d33fb1a0fda5d3e9f0d89615c11491",
+      "zip_bytes": 1333681
+    }
+  },
+  "old_K": 16,
+  "target_K": 20,
+  "fixed_M": 8,
+  "primary_rule": "g5t512",
+  "peak_read_grid": [
+    48,
+    512
+  ],
+  "old_full_allowed": 827,
+  "target_full_allowed": 1031,
+  "location_reader_sha256": "e510a6f30b933191dd782e1398a624d8a56562e1f77d8e6b3f8b008fb9ad8ad7",
+  "scope": "Use the actual positive 827-dimensional K16 field. Add only 204 shell directions on the same material shell grid and retain both independent spring directions, original finger quadrature and stiffness, signed control and G5 source. The K12-to-K16 amplitude, membrane and physical strain discrepancies triggered this physical neighbor.",
+  "loader_sha256": "02b7bec080396b9489c4c4aa0cdbe2117b4f0504ea831b3f1ab0f3cd3b4595be",
+  "target_frame_helper_sha256": "9edb6ddc119c0111e37f139263f55733503d61d0510c6ba16a9f06b0853389c3",
+  "half_turn_operator_sha256": "fe0d7590547c994548dd4e000ed7c045e34c3c2a7352dc9b3798e446a7579c13"
+}
