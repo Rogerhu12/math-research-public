@@ -320,7 +320,6 @@ def run(a):
         controls={};native=ShellRule(None,'native16x128')
         for name,(x,d,row) in rows.items():
             ctrl=LoadedControl(sh,ex,cp,W,p,np.deg2rad(row['theta_deg']),identity)
-            ctrl.refine_contact_switch=True
             controls[name]=ctrl
             u,g=sh.energy_gradient(x);v=sh.strains(x)
             details=dict(membrane_J=v['membrane_J'],bending_J=v['bending_J'],shell_J=v['total_J'],min_area_ratio=v['min_area_ratio'],
