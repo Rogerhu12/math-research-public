@@ -465,3 +465,5 @@
 
 - **已证明：** [联合凸形状锥的材料方差、主曲率和有序法弦导数](results/the-convex-anchor-shape-cone-tests-the-material-curvature-and-double-normal-derivatives-together.md)。每真实锚列的三类导数均仿射于锚，支持函数和LP对偶给同一场的有限maximin；重复主曲率需全切向矩阵，后验有限重读不充连续reach。
 - **已证明：** [每个已认证native面上的真正定曲面元](results/a-positive-curved-surface-element-on-each-certified-native-face-of-the-exterior.md)。严格normal-foot导数、Jπ=(m·n)/det A_T、真梯度与能量张量、共享边trace及变Q的coarea。只用原native法向与全域degree界，不用新XYZ弦面法向；切域/数值求积/同g收敛另需。
+
+- **已证明：** [R938 指定小非圆盘穿过整个正K过渡和长平环](results/R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md)：固定新g与σ=.21，解析Wiener控制给真实全过渡，精确锥展开给全部长平环；整紧图含边界reach>.36，两极片互距>2.02。中桥/全族仍开放。
