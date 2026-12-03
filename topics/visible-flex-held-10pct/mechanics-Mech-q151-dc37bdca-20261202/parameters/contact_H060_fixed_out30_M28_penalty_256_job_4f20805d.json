@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--cache",
+    "{cache}",
+    "--grid-dir",
+    "{grid}",
+    "--out",
+    "{out}",
+    "--plan",
+    "{task}/parameters/contact_H060_fixed_out30_M28_penalty_256_4f20805d.json",
+    "--plan-sha256",
+    "8d8995051b07a74406ec666dc9f3ff3bfc669ed4a1a989f37863a06134286f75",
+    "--minutes",
+    "270",
+    "--kernel-cache-mib",
+    "6500",
+    "--tile-rings",
+    "4"
+  ],
+  "name": "contact-H060-fixed-out30-M28-kp128-to-256-same-fine-pads",
+  "script": "contact_H060_30_M28_fixed_penalty_256_4f20805d.py"
+}
