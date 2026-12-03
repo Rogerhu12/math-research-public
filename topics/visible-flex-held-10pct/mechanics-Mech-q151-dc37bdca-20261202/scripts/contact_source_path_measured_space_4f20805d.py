@@ -48,9 +48,18 @@ def old_model(contract,kind,theta,step):
               and original['theta_deg']==theta and original['rule']=='g5t512','Broken physical pad or penalty history')
         src=original['original_source']
         return dict(model=src['model'],geometry=src['physical_geometry'],parameters=src['parameters'])
-    src=root['parent_contract']
-    check(src['K']==12 and src['M']==8 and src['h_mm']==root['h_mm'] and src['gap']==root['gap']
-          and src['end']==root['end']=='free' and tuple(src['contact'][:3])==step,'Broken same-fixture K12 to K16 history')
+    held_h=contract['h_mm']
+    gap=contract['gap'];end=contract['end']
+    check(contract['K'] in (16,20) and end=='free','Unsupported original radial chart')
+    for k in range(contract['K'],12,-4):
+        check(root['K']==k and root['M']==8 and root['h_mm']==held_h and root['gap']==gap and root['end']==end
+              and root['theta_deg']==theta and root['source_rule']=='g5t512'
+              and (root['contact_radial'],root['contact_angular'],root['penalty'])==step,
+              'Changed measured radial order, angle or contact parameters')
+        root=root['parent_contract']
+    src=root
+    check(src['K']==12 and src['M']==8 and src['h_mm']==held_h and src['gap']==gap
+          and src['end']==end and tuple(src['contact'][:3])==step,'Broken original native-to-source radial history')
     return dict(model=src['model'],geometry=src['geometry'],native=src['source'])
 
 
@@ -84,8 +93,9 @@ def endpoint(q,native,identity,folder):
                   and m==sm['target_M'] and sm['coarse_M']==m-4 and m in (12,16,20) and
                   not soft and p['h']==.6,'Different fixed-finger angular enrichment')
         else:
-            check(k==sm['target_K']==16 and m==sm['fixed_M']==8 and sm['old_K']==12
-                  and sm['schema'] in ('q151-loaded-compliant-radial-Ritz-actual-source-v1','q151-thin-fixed-radial-Ritz-actual-source-v1')
+            check(k==sm['target_K'] and k in (16,20) and m==sm['fixed_M']==8 and sm['old_K']==k-4
+                  and ((soft and sm['schema']=='q151-loaded-compliant-radial-Ritz-actual-source-v1') or
+                       (not soft and k==16 and sm['schema']=='q151-thin-fixed-radial-Ritz-actual-source-v1'))
                   and model['h_mm']==p['h'] and model['gap']==p['gap'] and model['end']==p['end'],
                   'Different measured radial enrichment')
         step=(model['contact_radial'],model['contact_angular'],model['penalty'])
@@ -103,6 +113,33 @@ def endpoint(q,native,identity,folder):
         head=sm['spectrum_head'];ref=sm.get('spectrum_refinement',sm.get('spectrum_switch_refinement'))
         check(head==detail['spectrum_head']==q['declared_spectrum'] and head['dimension']==allowed and
               stability(head,ref)==q['effective_classification'],'Different registered loaded spectrum')
+        if 'spectrum' in detail:
+            complete_spectrum=detail['spectrum']
+            spectrum_member=q['detailed_member']
+        else:
+            spectrum_member='current_soft_spectrum.json' if soft else 'current_fixed_spectrum.json'
+            check(run['outputs'][spectrum_member]['sha256']==sm['spectrum_sha256'],'Different signed whole-matrix spectrum')
+            complete_spectrum=json.loads(member(z,run,spectrum_member))['spectrum']
+        eigen=np.asarray(complete_spectrum['sorted_eigenvalues'])
+        check(all(complete_spectrum[key]==value for key,value in head.items()) and eigen.shape==(allowed,)
+              and np.isfinite(eigen).all() and (np.diff(eigen)>=0).all() and eigen[0]==head['active_side_lowest']
+              and complete_spectrum.get('same_discrete_field_refinement')==ref,'Incomplete or different original admissible spectrum')
+        spectrum_evidence=dict(member=spectrum_member,sha256=run['outputs'][spectrum_member]['sha256'],
+                               actual_eigenvalue_count=allowed,first=float(eigen[0]),last=float(eigen[-1]))
+        assembly='original'
+        grouped_sha=None
+        if 'grouped_material_tangent_sha256' in sm:
+            trace_name='grouped_material_tangent_actual.json'
+            check(run['outputs'][trace_name]['sha256']==sm['grouped_material_tangent_sha256'],'Different signed tangent assembly trace')
+            trace=json.loads(member(z,run,trace_name));events=trace['events'];status=events[-1]['status']
+            check(trace['x_sha256']==raw(x) and trace['W_sha256']==model['W_sha256'] and trace['source_rule']=='g5t512'
+                  and status in ('complete','grouped tangent rejected; original implementation used'),
+                  'Tangent method was not registered at the actual measured anchor')
+            if status=='complete':
+                check(events[-1]['physical_dimension']==len(x) and events[-1]['allowed_dimension']==allowed-2*soft
+                      and any(t.get('status')=='initial complete multi-block matrix checked' for t in events),
+                      'Missing measured complete-block calibration')
+                assembly='grouped';grouped_sha=trace['operator_sha256']
         data=sm['terminal_arrays'];refs=data['files']
         def read(name,shape):
             item=refs[name]
@@ -131,13 +168,29 @@ def endpoint(q,native,identity,folder):
               and raw(frame['W'])==data['W_sha256']==model['W_sha256'] and raw(frame['H0'])==data['H0_sha256']
               and np.allclose(pred,frame['projected_total'],rtol=2.e-8,atol=2.e-9),'Physical loaded derivative or chart differs')
         face_grid=sm.get('face_comparison_grid',sm.get('face_comparison_sampling',{}).get('fine',[48,512]))
+        coordinates=detail.get('current_peak_coordinates')
+        if coordinates is None:
+            parent=sm['parent']
+            check(q['kind']=='registered-angular-peak' and sm.get('same_physical_peak_read_reused')==parent['summary_sha256']
+                  and sm['current_peak_locations']['reused_from_parent_x_sha256']==parent['x_sha256'],
+                  'Missing measured surface coordinates or their verified source')
+            coarse_count=3*(2*sm['coarse_M']+1)*k;fine_count=n-15
+            check(np.count_nonzero(x[coarse_count:fine_count])==0 and
+                  raw(np.r_[x[:coarse_count],x[fine_count:]])==parent['x_sha256'],'Unchanged angular field has different material coefficients')
+            old_run,old_archive=archive(parent,folder)
+            with old_archive as old_pack:
+                old_detail=json.loads(member(old_pack,old_run,parent['detailed_member']))
+                check(old_run['outputs'][parent['detailed_member']]['sha256']==parent['detailed_sha256']
+                      and old_detail['final']['x_sha256']==parent['x_sha256'],'Different earlier physical peak read')
+                coordinates=old_detail['current_peak_coordinates']
         faces=dict(fine_envelope={key:v['fine'] for key,v in sm['face_adjacent'].items()},face_sampling=sm['face_sampling'],
-                   peak_coordinates=detail['current_peak_coordinates'],physical_fingers=detail['current_hand'],grid=face_grid,
+                   peak_coordinates=coordinates,physical_fingers=detail['current_hand'],grid=face_grid,
                    separate_source_axes=sm['source_axes'],x_sha256=raw(x),d_sha256=raw(d),source_equilibrium=obs,
                    source_check='Actual signed material, two independent source gradients and registered face grids reused at identical controls and coefficients.',
                    signed_physical_read=dict(run=q['run'],summary=q['summary_sha256'],detail=q['detailed_sha256']))
     return dict(x=x,d=d,final=obs,control=controls,frame=frame,physics=physics,original_spectrum=head,refinement=ref,
-                face_grid=face_grid,signed_read=faces)
+                face_grid=face_grid,signed_read=faces,spectrum_archive=spectrum_evidence,
+                material_assembly=assembly,grouped_code_sha256=grouped_sha)
 
 
 def operator_sources(registration,producer):

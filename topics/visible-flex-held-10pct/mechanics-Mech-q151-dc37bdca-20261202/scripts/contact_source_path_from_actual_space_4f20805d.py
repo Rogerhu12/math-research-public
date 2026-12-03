@@ -118,6 +118,13 @@ def run(a):
                   np.linalg.norm(delta)<2.e-8*np.linalg.norm(frame['H0']) and metric<2.e-4,
                   'Rebuilt physical patch or Koiter metric differs from its saved arrays')
             replay_spectrum=helper_match and raw(A)==raw(frame['A']) and same_h0
+            if registered:
+                receipt['actual_signed_matrix_evidence']=v['spectrum_archive']
+                assembly=v['material_assembly']
+                if assembly=='grouped' and not plan.get('use_registered_grouped_tangent',False):
+                    # Same physical quadrature, different numerical contraction. Never declare an identical replay.
+                    replay_spectrum=False
+                receipt['source_anchor_material_contraction']=assembly
             from contact_F15_nested_ritz_4f20805d import audit_field
             count=len(sh12.basis.m)
             check(np.array_equal(sh.basis.m[:count],sh12.basis.m) and tuple(sh12.angles)==tuple(sh.angles) and
@@ -170,14 +177,28 @@ def run(a):
             return StreamedShell(sh,SimpleNamespace(geometry=geo),None,'source',c['angular'],None,c['cap_panels'],
                                  c['order'],a.grid_dir,share*budget,a.tile_rings,guard)
         low=ShellRule(stream('predictor',.34),'g3t256')
-        high=ShellRule(MaterialTangentCache(stream('fine',.66)),'g5t512')
+        fine_stream=stream('fine',.66)
+        if registered and plan.get('use_registered_grouped_tangent',False):
+            from contact_grouped_material_tangent_4f20805d import GroupedMaterialTangent
+            signed_sha=v['grouped_code_sha256']
+            check(v['material_assembly']=='grouped' and signed_sha and digest(GroupedMaterialTangent.tangent.__code__.co_filename)==signed_sha,
+                  'Cannot reuse a differently assembled recorded spectrum')
+            counters={'complete':0,'fallback':0}
+            def grouped_event(ob):
+                if ob['status']=='complete':counters['complete']+=1
+                elif ob['status'].startswith('grouped tangent rejected'):counters['fallback']+=1
+                receipt['grouped_material_assemblies']=dict(counters,last_event=ob,implementation_sha256=signed_sha);flush()
+            fine_stream=GroupedMaterialTangent(fine_stream,grouped_event)
+        high=ShellRule(MaterialTangentCache(fine_stream),'g5t512')
         try:
             identity=dict(geometry=orig['source_fields_sha256'],model_sources=native['model_source_sha256'],h_mm=p.h,
                     path_implementation_sha256={name:digest(Path(__file__).parent/name) for name in (
                       Path(__file__).name,'contact_source_path_measured_space_4f20805d.py','contact_source_path_measured_reads_4f20805d.py',
                       'contact_source_face_axes_4f20805d.py','contact_source_path_select_4f20805d.py','contact_source_predict_correct_4f20805d.py',
                       'contact_source_material_tangent_reuse_4f20805d.py','contact_source_cycle_closure_4f20805d.py',
-                      'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py')},
+                      'contact_source_releases_measured_4f20805d.py','contact_source_release_measured_control_4f20805d.py',
+                      'contact_released_pose_tangent_4f20805d.py')},
+                    signed_grouped_material_sha256=(v['grouped_code_sha256'] if registered and plan.get('use_registered_grouped_tangent',False) else None),
                     source_assembly_blobs={k:vv['current'] for k,vv in helper_audit.items()},material=dict(E_MPa=1300.,nu=.38),native_nr=p.nr,native_nt=p.nt,K=target['K'],M=target['M'],
                     source_angles=list(sh.angles),frozen_W=raw(W),physical_A=raw(A),source_rule=high.stream.rule,
                     contact_grid=[p.contact_radial,p.contact_angular],weights=[raw(b.weights) for b in cp.bands],

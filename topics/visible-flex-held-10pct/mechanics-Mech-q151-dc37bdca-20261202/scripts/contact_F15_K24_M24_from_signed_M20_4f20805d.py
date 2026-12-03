@@ -331,6 +331,24 @@ def run(a):
     return 0
 
 
+def read_synchronous_fixture(a):
+    dest=a.out/'held_h080_sync_constraint';dest.mkdir(parents=True,exist_ok=True)
+    script=BASE/'scripts/contact_H080_free_to_synchronous_field_4f20805d.py'
+    plan=BASE/'parameters/contact_H080_free_to_synchronous_field_4f20805d.json'
+    status=dict(new_source_integrals=0,new_equilibria=0)
+    try:
+        check(digest(script)=='43ab798e519de3eddcb03c4028d6191114d165c3fa45dc80f3cd8aaef0ad8cf8' and
+              digest(plan)=='d03b566956996d88d8cb41b49e3b92c507448398725a33b8d4852d0bbce8d32e',
+              'Different signed independent H.8 synchronous constraint comparison')
+        start=time.monotonic()
+        got=subprocess.run([sys.executable,str(script),'--cache',str(a.cache),'--grid-dir',str(a.grid_dir),
+              '--out',str(dest),'--plan',str(plan),'--plan-sha256',digest(plan)],check=False,timeout=600)
+        status.update(completed=got.returncode==0,returncode=got.returncode,elapsed_s=time.monotonic()-start)
+    except Exception as exc:
+        status.update(completed=False,error=type(exc).__name__,message=str(exc)[:400])
+    save(dest/'independent_stage.json',status)
+
+
 def main():
     pr=argparse.ArgumentParser(description=__doc__)
     for name in ('out','cache','grid-dir','parent-plan'):pr.add_argument('--'+name,type=Path,required=True)
@@ -338,6 +356,7 @@ def main():
     pr.add_argument('--kernel-cache-mib',type=float,default=6500.);pr.add_argument('--tile-rings',type=int,default=4)
     pr.add_argument('--screen-only',action='store_true',help='Read the complete enriched derivative and per-harmonic physical directions without relaxing')
     pr.add_argument('--resume-artifact-id',type=int);pr.add_argument('--resume-zip-sha256');pr.add_argument('--resume-sha256')
+    pr.add_argument('--read-H080-sync-row',dest='read_h080',action='store_true')
     a=pr.parse_args()
     if min(a.minutes,a.tile_rings)<=0 or not (bool(a.resume_artifact_id)==bool(a.resume_zip_sha256)==bool(a.resume_sha256)):
         pr.error('Invalid physical run budget or resume identity')
@@ -347,6 +366,10 @@ def main():
         save(a.out/'failure_small.json',dict(type=type(err).__name__,message=str(err)[:600],
              frames=[dict(file=Path(k.filename).name,line=k.lineno,function=k.name) for k in traceback.extract_tb(err.__traceback__)[-6:]]))
         raise
+    finally:
+        if a.read_h080:
+            try:read_synchronous_fixture(a)
+            except Exception as exc:print('Independent H.8 constraint read:',type(exc).__name__,str(exc)[:300],flush=True)
 
 
 if __name__=='__main__':sys.exit(main())
