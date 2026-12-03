@@ -38,6 +38,8 @@ native47046345625 attempt6/job144108512138于08:14:17推ed60860da71f8c806b51e6b6
 [三镜唯一圆作用](results/three-mirrors-select-the-only-conformal-waist-circle-and-preserve-four-true-material-marks.md)：真平腰排除其他连通等距群，四轴在真Green图为1,i,−1,−i；λ角波动Ω给g0全误差e^Ω−1、最佳common误差tanh(Ω/2)。
 [C²正则性](results/the-three-mirror-waist-criterion-and-strong-phase-continuity-for-a-C2-embedding.md)：上述精确判据适用C²嵌入/C¹metric；Ω=0的真实相位强C²连续。一般非等距共形比较不自动C²。
 
+[全域面积矩实体可控](results/finite-global-area-moments-in-the-three-mirror-chart-are-physically-controllable-and-detect-all-latitudes.md)：全部三镜非轴球多项式矩零⇔真λ径向；任意有限全球矩与有限腰谐矩可同时由可改平buffer的真实形变满射。正多项式核给全域sup尾，统一强C²紧性/几何严格余量＋任意阶可行列才给真整解；尚未构造该列，远区控制可能指数病态，需整帽自由形。
+
 ## 已排与保留的其他整体
 
 旧188整图47055779241/47058176406的phase约.51、公共约.203、κ约7，已被8bf保肩图替换，不重旧fit。[旧图三Green](notes/R938-the-three-returned-bipolar-metric-readings-of-the-same-complete-wide-position.md)47061338130三解已成：Ω读.3781/.3828/.3832、最佳common必要读约.189。47063058443纯0solve恢复summary16412/42bef7e9，原内2717191966ns、原外未返回不造；3场art15697492975，恢复art15698860289。有限元/极区未证连续，不借换标声称修复。
