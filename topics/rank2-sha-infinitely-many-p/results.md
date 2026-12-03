@@ -4,6 +4,8 @@
 
 ## 新增结论（Astra-rank2-Sha-e59f2d70-20261204）
 
+- **R1118（已证明）**：[原忠实Hall类的精确相对点格指数](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)。在原解析秩一的degree-p环类域族，真实Oz_H=π^{d_eta}M₀，d_eta=e′_eta+length_O whole Sha′_eta；忠实变簇的全部通常群由Zhang有限，未假设原基域有限。JLK单角色系数主猜想适用此p，非归一化迹和ℓ局部H²的各一π精确抵消，实际对偶different格统一运输。真D模p非零 iff d=0，真J模p非零 iff d≤1；后者由R1091使原E137/Q whole Sha[p∞]=0（split/inert）。惰p另有min(d,p−1)=min(s_ℓ,p−1)。研究p无界已知，但指数小于等于1在无穷p上未付。
+
 - **R1117（已证明）**：[原Hall单位的两局部对数坐标在代数数上联合线性独立](results/R1117-both-original-hall-unit-logarithmic-coordinates-are-linearly-independent-over-algebraic-numbers.md)。任意允许p∥ℓ+1及P∈Q[C_p]、P(ζ_p)≠0，真实B、C=(A^σ−(1+p)B)/p²的前p−1个ray转移共2(p−1)个值在Qbar上线性独立。原full conductor Fourier与Brumer只在全局units⊗Qbar上用；σ同时作用Teich系数使A^σ与B来自不同Δ角色。真D、二阶J及两balanced产品均保。故指定上端整坐标特征0非零、C/B超越，但缺模p或可用深度的估值界。
 
 - **R1116（已证明）**：[原完整算术角色在几乎每条未取Hall迹的scalar-line上首局部值非零](results/R1116-the-full-arithmetic-character-has-a-nonzero-first-local-value-on-almost-every-original-scalar-line.md)。固定weight-one微分H的真实Tate cusp为12·56·χ(−ab)·136·B₁(1/4)≠0，所有原dyadic/137标记均保；其modp零点O(1)。原全标supersingular谱给1−O(1/p)条实际ℓ-lines的balanced乘积U₁/U₂非零，ℓ可取poly(p)。每个odd-order Hall coset的同一一阶值却在特征0精确为零，因原中心root sign−1；没有把未取迹的fullψ非零与R1112取迹后的多角色非零合并。

@@ -143,3 +143,7 @@ Howe代数频率投影、原cusp的CM Chebotarev非零及Hida独立性给实际�
 ### R1117：真正上端整坐标非零仍须配可用精度
 
 同一原Hall单位的B、C及ray转移已在Qbar上独立，真terminal D后亦然；首CW原点消失和这个非零除点读数没有冲突。Brumer不给随p、ℓ变化的估值界。p∥ℓ+1时可用精度仅一，B、C均可被p整除；增大深度会改变辅助单位，不能将固定单位的有限估值直接沿用。
+
+## 原解析秩一忠实因子的指数
+
+[R1118](results/R1118-the-original-faithful-hall-class-has-the-exact-relative-point-lattice-index.md)用R1082已存在的原degree-p环类域解析秩一族，证明Oz_H=π^{d_eta}M₀，d_eta=e′_eta+length_O whole Sha′_eta；每个d有限，原基域群未假定有限。J模p非零精确等价d≤1，足以使原基域whole Sha[p∞]消失。此族研究p无界（split/inert都可处理），但现有解析非零只给d有限。需给无穷p的d≤1，或改用更深原精度的相应界；不能将变阿贝尔因子的有限性当作固定原曲线结论。惰p的同一division单位指数满足min(d,p−1)=min(s_ℓ,p−1)，其modp上端/类群反射成为可比较输入，尚无无限素数界。
