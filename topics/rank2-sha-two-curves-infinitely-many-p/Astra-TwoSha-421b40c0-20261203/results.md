@@ -185,3 +185,8 @@ R21 补充：在原完整 raw germ 与共轭均整、首系数为单位的好素
 ## R39 — 原primitive对代数测试的精确weight2 Hecke边界
 
 [完整证明](results/R39-exact-weight-two-hecke-boundaries-for-the-original-primitive.md)：任意固定权1 A给外边界为原FA的cyclic Hecke sphere和。特别A=Fθ时⟨I,BFθ⟩_{D_H}=−T_{p^{2H}}(Fθ²)(E0)，单壳Σr_C²=(T_{p^{2h}}−T_{p^{2h−2}})(Fθ²)(E0)。完整保留λ²/p^n、非cyclic子群与scalar diamond；固定曲线H¹(Z)上整Hecke作用使所有值属于独立p,h的有限生成Z模，偶序列有固定p有限递推。没有将此无odd极点测试替代R38的log边界。
+
+
+## R40 — 唯一全盘角反差分与原始斜率
+
+[完整证明](results/R40-unique-whole-disk-angular-antiderivative-and-original-slope.md)：实际 Gaussian 主角生成元的全轨道 Volkenborn 平均在每个严格闭盘消去全部 log 极，唯一全盘解析反差分 W 满足 W(0)=−I* 与完整原 moving T_p=0。同一解析模块 H 有 δ 单射、像恰为 ev₀ 的核，故 H/δⁿH 是一个长度 n 的 Jordan 块。原 I*=0 恰等原投影 theta 具有二阶全盘反差分；usual 无限只给这一必要条件。固定有限维代数截面空间不能容纳此 W，仍须真正的全局跨 p 控制。

@@ -233,3 +233,8 @@ Kazalicki–Scholl 定理 2.1、5.1 对整全纯权五尖点 Fourier 系数及�
 ## R39：一类真实边界已进入固定全球Hecke模
 
 [R39](results/R39-exact-weight-two-hecke-boundaries-for-the-original-primitive.md) 保留同一I，给⟨I,BFθ⟩_{D_H}=−T_{p^{2H}}(Fθ²)(E0)。所有这些值及Σr_C²位于一个固定有限生成Z模，故充分大p均整；在固定p有Hecke偶递推。此BFθ测试全盘解析，无odd节点留数，因此边界没有MIθ*项。R38的logB̃有全部odd极点，其边界span无界，尚无将这两个功能等同的依据。正在审R40原角Volkenborn除极和全盘差分H模块；它能精确保留Iθ*，但global落点仍须完整证明。
+
+
+## R40：原端点已变成唯一全盘解析反差分的常数
+
+[R40](results/R40-unique-whole-disk-angular-antiderivative-and-original-slope.md) 已证明完整 marked 角平均在每个闭盘的 log 极精确抵消，唯一 W_γ 满足 δ_γ W_γ=logγ·Fθ⁰、W_γ(0)=−I*，并保留实际源共轭的 moving Hecke 迹。对全盘零 Hecke 迹空间 H，δ 为单射，cokernel 恰 ev₀；所有有限阶商为同一 Jordan 块。于是 I*=0 等价 δ²Z=(logγ)²Fθ⁰ 的全盘解析可解性。这个具体可解性与原 usual 无限相容，尚未证明其在无穷 p 不可能。有限维固定代数 germ 空间不能容纳 W；绝对 Čech 类还受真实 smooth coboundary 歧义。下一条全球研究是固定 α 而非随 p 的 γ：其固定特征零差分解具有真正 p-adic 整条 Hecke 迹约束，但各 p 商点均离开原 formal center，不能未经比较把该迹当一个 Qbar[[t]] 算子。
