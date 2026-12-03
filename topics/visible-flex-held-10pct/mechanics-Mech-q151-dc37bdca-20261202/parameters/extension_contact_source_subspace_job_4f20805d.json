@@ -1,18 +1,24 @@
 {
-  "name": "contact-source-F5-nested-rank-t64-t128-t256",
-  "script": "contact_phase_source_subspace_stream_4f20805d.py",
-  "args": [
-    "--cache",
-    "{cache}",
-    "--grid-dir",
-    "{grid}",
-    "--plan",
-    "{task}/parameters/contact_phase_halfstep_plan_4f20805d.json",
-    "--out",
-    "{out}/source_subspace.json",
-    "--nt",
-    "64",
-    "128",
-    "256"
+  "session": "Mech-q151-4f20805d-20261202",
+  "purpose": "Measure native 64/128/256 azimuthal identifiability with frozen old F5 coefficients and the retained physical source-only Fourier directions; zero equilibrium optimizations.",
+  "jobs": [
+    {
+      "name": "contact-source-F5-nested-rank-t64-t128-t256",
+      "script": "contact_phase_source_subspace_stream_4f20805d.py",
+      "args": [
+        "--cache",
+        "{cache}",
+        "--grid-dir",
+        "{grid}",
+        "--plan",
+        "{task}/parameters/contact_phase_halfstep_plan_4f20805d.json",
+        "--out",
+        "{out}/source_subspace.json",
+        "--nt",
+        "64",
+        "128",
+        "256"
+      ]
+    }
   ]
 }
