@@ -8,7 +8,7 @@
 
 [本次更新前完整open/HANDOFF/log](https://github.com/Rogerhu12/math-research-public/tree/09be3eb50c9a589b36673568a6346871fab2e3cc/topics/visible-flex-larger-amplitude)：open 17864B/Git901b5d0d4d1584a3c97f2c531c6ecf40ca7958bb，H 9710B/Git9e58e3267b628447b4dd4de79160ea9f7318e398，log 15999B/Git4586e56d10f586c1f4272e5048b86222d4d259d4。[更早完整历史](https://github.com/Rogerhu12/math-research-public/tree/a2b58d9726170876460b8897db9b00e5a1f5490e/topics/visible-flex-larger-amplitude)逐字保原始问题、限定、父件和未决责任。**这里只更新过时进度、合并重复导航；所有旧未完成问题仍有效，未撤回或取消任何科学任务。** 原证明/源参/独立输入/失败原位，[完整逐条索引](results/INDEX-after-R874.md)。
 
-科学可在实际可用的执行环境进行；完整固定输入的精化与全域要求不减，不新增自定准入流程。原“只在Actions”和对已知失败对象机械跑满预算是前会话工作安排，不是根README授权约束；本次不延续。先metadata；<100KB非binary文本整读，未知/大件不以片段冒小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根15仅退已完可复算派生件，保完整源参、独立输入、实际run、whole身份及恢复；活父/prepared/未知保护。
+CI按根第13条及本题迁移说明使用本公开仓库的GitHub Actions；本会话已有本地探索明确标来源，现已接入同一源码/参数的公开Actions运行。完整固定输入的精化与全域要求不减，不新增自定准入流程。对已知失败对象机械跑光旧预算不产生新解，原断点保留可恢复。先metadata；<100KB非binary文本整读，未知/大件不以片段冒小件。题≤200MB、H<10KB、open<30KB、MD<100KB。根15仅退已完可复算派生件，保完整源参、独立输入、实际run、whole身份及恢复；活父/prepared/未知保护。
 
 ## 必须同时兑现的完成目标
 

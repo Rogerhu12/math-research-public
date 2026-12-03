@@ -1,0 +1,107 @@
+name: Visible larger bbc97128 fixed inputs
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/visible-larger-bbc97128.yml'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_amplitude_seed.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128-shoulder-parameters.json'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_constructive_candidate.py'
+      - 'topics/visible-flex-larger-amplitude/computations/bbc97128_constructive_static.json'
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  fixed-inputs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: topics/visible-flex-larger-amplitude/computations
+          filter: blob:none
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical runtime
+        run: python -m pip install numpy scipy
+      - name: Evaluate the same three shoulder resolutions
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p output
+          task_dir=topics/visible-flex-larger-amplitude/computations
+          for degree in 64 96 128; do
+            python "$task_dir/bbc97128_amplitude_seed.py" \
+              --target "$task_dir/bbc97128-shoulder-parameters.json" \
+              --seed positive --scale .55 --degree "$degree" \
+              --step .0001 --stop .475 > "output/shoulder-K${degree}.jsonl"
+          done
+      - name: Retrieve the actual old shoulder and mesh inputs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p input
+          python - <<'PY'
+          import hashlib, subprocess, time, zipfile
+          from pathlib import Path
+          inputs = [
+              (15697753376, 'eb339de011025e2a7b3f3f53a62d60b33ec8f3b49c915cfe5e0dfd14cb0954ef', 'shoulder'),
+              (15712980003, '24c4611515715582cc79535423abffc743d64ad3d6f12d4c8b9d349bf9103abf', 'family'),
+          ]
+          for identifier, expected, name in inputs:
+              path = Path('input') / (name + '.zip')
+              for attempt in range(6):
+                  with path.open('wb') as stream:
+                      result = subprocess.run(['gh', 'api', f'repos/Rogerhu12/math-research-public/actions/artifacts/{identifier}/zip'], stdout=stream)
+                  if result.returncode == 0 and hashlib.file_digest(path.open('rb'), 'sha256').hexdigest() == expected:
+                      break
+                  time.sleep(min(5 * 2**attempt, 45))
+              else:
+                  raise RuntimeError(f'Could not retrieve exact original artifact {identifier}')
+              with zipfile.ZipFile(path) as archive:
+                  archive.extractall(Path('input') / name)
+          PY
+      - name: Evaluate the fixed closed comparison and regenerate its five meshes
+        shell: bash
+        run: |
+          set -euo pipefail
+          task_dir=topics/visible-flex-larger-amplitude/computations
+          python "$task_dir/bbc97128_constructive_candidate.py" audit input/shoulder \
+            --nx 441 --nu 153 > output/closed-comparison-audit.json
+          python "$task_dir/bbc97128_constructive_candidate.py" mesh input/family/bundle/mesh \
+            output/mesh > output/closed-comparison-meshes.json
+      - name: Record actual output hashes and runtime
+        if: always()
+        shell: bash
+        run: |
+          python - <<'PY'
+          import hashlib, json, os, platform
+          from pathlib import Path
+          import numpy, scipy
+          output = Path('output')
+          output.mkdir(exist_ok=True)
+          files = [{'path': str(p.relative_to(output)), 'bytes': p.stat().st_size,
+                    'sha256': hashlib.file_digest(p.open('rb'), 'sha256').hexdigest()}
+                   for p in sorted(output.rglob('*')) if p.is_file()]
+          manifest = {'source_commit': os.environ['GITHUB_SHA'], 'run_id': os.environ['GITHUB_RUN_ID'],
+                      'attempt': os.environ['GITHUB_RUN_ATTEMPT'], 'python': platform.python_version(),
+                      'numpy': numpy.__version__, 'scipy': scipy.__version__, 'files': files,
+                      'scope': 'Fixed numerical inputs. The closed comparison has a known metric violation and is not a completed solution.'}
+          (output / 'manifest.json').write_text(json.dumps(manifest, indent=2) + '\n')
+          print(json.dumps(manifest, indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: visible-larger-bbc97128-${{ github.run_id }}-${{ github.run_attempt }}
+          path: output/
+          retention-days: 30

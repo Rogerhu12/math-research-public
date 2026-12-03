@@ -6,7 +6,7 @@
 
 构造同一个连通闭曲面上的强C²连续嵌入族，以同一个固定度量精化到求解容差；同时满足全刚体群（含反射）取商的材料变化量 δmat≥0.2D、整像变化 δE>0、全时间 reach≥0.1D。D 是初始整面直径。材料滑移计入；握持区已从标准删除。提供生成脚本、多个整面网格、全域误差与全时间嵌入/reach检查；数值证据和严格存在性分别报告。
 
-公开库已真实部分克隆并 pull main，完整读根README和课题README，读过提交 `b868deddf922dbe0987f2ebc0407aecb46b11f9b`。私库亦已部分克隆并 pull main、完整读根README，读过提交 `3b015ce39058702db2c1c275754bdef8f42baf64`；登记QUEUE前又核 `b88d4c77a7fb9934945dfa720e8b0af27b49b9d0` 的根README无差异。每次pull立即检查规则差异，至少每小时一次。根第18条已实施：专职全局子代理 global_review；其缺口清单将放 `GAPS-Astra-larger-bbc97128-20261204.md`。全部子代理为 gpt-6.2-astra / ultra。
+公开库已真实部分克隆并 pull main，完整读根README和课题README，读过提交 `85eeeb3602b3e1ef7e7264679a007a08a092f449`。私库亦已部分克隆并 pull main、完整读根README，读过提交 `3b015ce39058702db2c1c275754bdef8f42baf64`；登记QUEUE前又核 `b88d4c77a7fb9934945dfa720e8b0af27b49b9d0` 的根README无差异。每次pull立即检查规则差异，至少每小时一次。根第18条已实施：专职全局子代理 global_review；其缺口清单将放 `GAPS-Astra-larger-bbc97128-20261204.md`。全部子代理为 gpt-6.2-astra / ultra。
 
 ## 前会话原始记录与不重复边界
 
@@ -33,3 +33,5 @@
 ## 当前整闭比较图与主缺口
 
 [冻结的强幅比较图](notes/2026-12-04-bbc97128-constructive-path.md)及最小求值源码/系数已保存，五份实际整面材料PLY均约2.15MB，可从原工件与源码重建。真实密查Gram=.01367261，仍远超ppm；几何代理约δmat/D=.2058、reach/D=.1021并非全域证书。不对失败图继续区间化；继续用法向图和坐标一起改正真实闭面。另一条线采用R1243已有宏幅余量的非轴对称帽，释放中央空间腰及整肩，不硬贴旧对称帽。
+
+正式固定输入运行已接入 `.github/workflows/visible-larger-bbc97128.yml`：同参数K64/96/128肩精化、原真实肩数据上的闭比较图及五网格，输出留Actions工件，回填真实run/哈希。本地数值来源保留，不冒充已完成Actions运行。
