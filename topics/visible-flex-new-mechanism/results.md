@@ -477,3 +477,5 @@
 - **数值证据：** [三个真实释放材料有限步](notes/2026-12-03-three-finite-released-material-steps-from-the-actual-joint-plan.md)末旧窗+.03185、I3=989仍未过，真正终态已锁续算；[固定正J9实际兼容失败](notes/2026-12-03-the-positive-J9-return-fails-Codazzi-and-closed-position.md)节点Gauss小但Codazzi与真实XYZ极大，非闭等距解。
 
 - [旧长双肩与原高曲率腰不能同时厚](results/R938-the-preserved-long-shoulders-and-the-old-high-curvature-waist-cannot-be-thick-together.md)：真实常曲率高轴在$t=.83$给$x>1.37,z>.839$，两反射点迫$D>3.2$，而原腰迫reach$\le.32$。只排所保留的两片实际肩，不排抽象同度量的其它实现。对应[十二新站实返](notes/2026-12-03-negative-shoulder-crosses-the-old-slope-and-the-horizontal-curvature-margin-changes-sign.md)保留全部输入、输出与成本。
+
+- [单一定位的spindle迫出缩短中桥的全部边界](results/R938-the-single-positioned-spindle-forces-the-full-rim-of-the-shortened-middle.md)：对真实C²等距实现，把Darboux差写成连续一致椭圆主项和有界drift的二维散度方程，应用Alessandrini Thm1.1；flat rank-one Gauss map给真实直母线并用内在测地线唯一性。推出同盘的全部正端与flat六jet相同，仍须中桥闭合/全reach。[首实回收](notes/2026-12-03-the-actual-small-polar-end-reaches-the-new-middle-ring.md)提供实际边界。
