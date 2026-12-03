@@ -1,0 +1,3616 @@
+{
+  "scope": "finite global material sampling and local minimization on the actual natural q151 outer skin",
+  "height_mm": 150.0,
+  "sphere_radius_mm": 10.0,
+  "scale_mm_per_model_unit": 60.88067725470119,
+  "source_sha256": {
+    "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/contact_natural_escape_4f20805d.py": "4c20a18dc9d8dc27bb96750bd35402e01ef44f2ba84b74fee1e7c503eb8b4a3a",
+    "/home/runner/work/math-research-public/math-research-public/topics/visible-flex-held-10pct/mechanics-Mech-q151-dc37bdca-20261202/scripts/q151_geometry.py": "56834750742c1fe53230b4da86162ad7bf211415b5c2559d70cb60107de3b38d"
+  },
+  "input_sha256": {
+    "15391484434/tensor.npz": "8a22e8937614ee28c619a33ca5a3c5afa95e1cb581bdb6c92a9a315a01decc07",
+    "15391678210/cap-field.npz": "0f843b2eff12fefc130f98cb6086d5b57ae8ae403507a7413e7007e49b2cbf77",
+    "joined/cartesian-cap-basis.npz": "96e791d463e1a2a6647ceccb3ffe1ea1f1303bfdcb2e1ae09f806cc14654958e"
+  },
+  "zero_floor_mm": 1e-07,
+  "candidate_window_mm": 0.5,
+  "candidate_budget": 48,
+  "refinement_factors": [
+    1,
+    2
+  ],
+  "base_uniform_radial_panels": 32,
+  "base_angular_nodes": 128,
+  "thicknesses": [
+    {
+      "thickness_mm": 0.2,
+      "centers_mm": [
+        [
+          5.314185951940093e-15,
+          61.89361115056327,
+          0.0
+        ],
+        [
+          -1.5954795282247804e-14,
+          -61.89361115056327,
+          0.0
+        ]
+      ],
+      "pads": [
+        {
+          "sign": 1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.314185951940093e-15,
+                      51.89361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.732166689940452e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.176960669346254e-08,
+            "adjacent_closest_curvature_relative_change": 5.978521583611456e-06,
+            "contact_point_mm": [
+              5.314185951940093e-15,
+              51.89361115056327,
+              0.0
+            ],
+            "outward_normal": [
+              6.123233995736766e-17,
+              1.0,
+              -0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09902475076783274,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11151843732843773,
+                    -0.09999660874000962
+                  ],
+                  [
+                    0.0,
+                    -0.09999660874000962,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09902475076783274,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.01152243114040212
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09902475076783274,
+                  0.11151843732843773
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010331611158402296,
+                "waist_section_outward_convex_curvature_per_mm": 0.01152243114040212,
+                "waist_section_convex_radius_mm": 86.78724028070877,
+                "osculating_circle_prediction_per_mm": 0.010331940420036089
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09951311113272251,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11152143280179744,
+                    -0.09999915215262253
+                  ],
+                  [
+                    0.0,
+                    -0.09999915215262253,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09951311113272251,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011522431294882726
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09951311113272251,
+                  0.11152143280179744
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.01033185822592994,
+                "waist_section_outward_convex_curvature_per_mm": 0.011522431294882726,
+                "waist_section_convex_radius_mm": 86.787239117157,
+                "osculating_circle_prediction_per_mm": 0.01033194054424407
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09975674193057231,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11152218170774413,
+                    -0.09999978803613974
+                  ],
+                  [
+                    0.0,
+                    -0.09999978803613974,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09975674193057231,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011522431333505561
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09975674193057231,
+                  0.11152218170774413
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010331919995536634,
+                "waist_section_outward_convex_curvature_per_mm": 0.011522431333505561,
+                "waist_section_convex_radius_mm": 86.78723882624884,
+                "osculating_circle_prediction_per_mm": 0.010331940575298224
+              }
+            ]
+          }
+        },
+        {
+          "sign": -1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.17609023726186,
+                    "cap_-1": 76.17609023726186
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5954795282247804e-14,
+                      -51.89361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1196500069821354e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.176960665182918e-08,
+            "adjacent_closest_curvature_relative_change": 5.9785215795819015e-06,
+            "contact_point_mm": [
+              -1.5954795282247804e-14,
+              -51.89361115056327,
+              0.0
+            ],
+            "outward_normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -1.8369701987210297e-16,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09902475076783274,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11151843732849143,
+                    0.09999660874003369
+                  ],
+                  [
+                    0.0,
+                    0.09999660874003369,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09902475076783274,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011522431140407673
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09902475076783274,
+                  0.11151843732849143
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.01033161115840231,
+                "waist_section_outward_convex_curvature_per_mm": 0.011522431140407671,
+                "waist_section_convex_radius_mm": 86.78724028066696,
+                "osculating_circle_prediction_per_mm": 0.01033194042004055
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09951311113272251,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11152143280185134,
+                    0.09999915215264671
+                  ],
+                  [
+                    0.0,
+                    0.09999915215264671,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09951311113272251,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011522431294888278
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09951311113272251,
+                  0.11152143280185134
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010331858225929927,
+                "waist_section_outward_convex_curvature_per_mm": 0.011522431294888277,
+                "waist_section_convex_radius_mm": 86.78723911711518,
+                "osculating_circle_prediction_per_mm": 0.010331940544248535
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09975674193057231,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11152218170774413,
+                    0.09999978803613976
+                  ],
+                  [
+                    0.0,
+                    0.09999978803613976,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09975674193057231,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011522431333505561
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09975674193057231,
+                  0.11152218170774413
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010331919995536579,
+                "waist_section_outward_convex_curvature_per_mm": 0.01152243133350556,
+                "waist_section_convex_radius_mm": 86.78723882624885,
+                "osculating_circle_prediction_per_mm": 0.010331940575298222
+              }
+            ]
+          }
+        }
+      ],
+      "sampled_max_xy_radius_mm": [
+        76.4922467513086,
+        76.4922467513086
+      ],
+      "test_far_translation_mm": 110.0,
+      "sampled_far_rotation_clearance_lower_bound_mm": 23.507753248691387,
+      "horizontal_line_escape_numerically_clear": true
+    },
+    {
+      "thickness_mm": 0.4,
+      "centers_mm": [
+        [
+          5.32030918593583e-15,
+          61.99361115056327,
+          0.0
+        ],
+        [
+          -1.5973164984235014e-14,
+          -61.99361115056327,
+          0.0
+        ]
+      ],
+      "pads": [
+        {
+          "sign": 1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.32030918593583e-15,
+                      51.99361115056327,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.736467053386259e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.169943807254885e-08,
+            "adjacent_closest_curvature_relative_change": 5.9779000978781e-06,
+            "contact_point_mm": [
+              5.32030918593583e-15,
+              51.99361115056327,
+              0.0
+            ],
+            "outward_normal": [
+              6.123233995736766e-17,
+              1.0,
+              -0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09899661695641698,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11150517700730891,
+                    -0.09999660897549895
+                  ],
+                  [
+                    0.0,
+                    -0.09999660897549895,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09899661695641698,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011509169783893117
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09899661695641698,
+                  0.11150517700730891
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010320947650856435,
+                "waist_section_outward_convex_curvature_per_mm": 0.011509169783893117,
+                "waist_section_convex_radius_mm": 86.8872402420792,
+                "osculating_circle_prediction_per_mm": 0.010321276542725685
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09949899778292667,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11150817169994298,
+                    -0.09999915221149377
+                  ],
+                  [
+                    0.0,
+                    -0.09999915221149377,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09949899778292667,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011509169934179348
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09949899778292667,
+                  0.11150817169994298
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010321194437721115,
+                "waist_section_outward_convex_curvature_per_mm": 0.011509169934179346,
+                "waist_section_convex_radius_mm": 86.88723910750947,
+                "osculating_circle_prediction_per_mm": 0.01032127666358998
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09974967371411834,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11150892041069066,
+                    -0.09999978805085066
+                  ],
+                  [
+                    0.0,
+                    -0.09999978805085066,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09974967371411834,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011509169971753245
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09974967371411834,
+                  0.11150892041069066
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010321256137159188,
+                "waist_section_outward_convex_curvature_per_mm": 0.011509169971753243,
+                "waist_section_convex_radius_mm": 86.88723882384939,
+                "osculating_circle_prediction_per_mm": 0.010321276693807935
+              }
+            ]
+          }
+        },
+        {
+          "sign": -1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.30882384719281,
+                    "cap_-1": 76.30882384719281
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5973164984235014e-14,
+                      -51.99361115056327,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1209401160158778e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.169943803091549e-08,
+            "adjacent_closest_curvature_relative_change": 5.9779000938443345e-06,
+            "contact_point_mm": [
+              -1.5973164984235014e-14,
+              -51.99361115056327,
+              0.0
+            ],
+            "outward_normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -1.8369701987210297e-16,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09899661695641698,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.1115051770073492,
+                    0.09999660897551702
+                  ],
+                  [
+                    0.0,
+                    0.09999660897551702,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09899661695641698,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.01150916978389728
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09899661695641698,
+                  0.1115051770073492
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010320947650856421,
+                "waist_section_outward_convex_curvature_per_mm": 0.01150916978389728,
+                "waist_section_convex_radius_mm": 86.88724024204777,
+                "osculating_circle_prediction_per_mm": 0.010321276542729033
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09949899778292667,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11150817169996988,
+                    0.0999991522115058
+                  ],
+                  [
+                    0.0,
+                    0.0999991522115058,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09949899778292667,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011509169934182124
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09949899778292667,
+                  0.11150817169996988
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010321194437721185,
+                "waist_section_outward_convex_curvature_per_mm": 0.011509169934182125,
+                "waist_section_convex_radius_mm": 86.8872391074885,
+                "osculating_circle_prediction_per_mm": 0.010321276663592215
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09974967371411834,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11150892041069012,
+                    0.0999997880508504
+                  ],
+                  [
+                    0.0,
+                    0.0999997880508504,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09974967371411834,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011509169971753243
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09974967371411834,
+                  0.11150892041069012
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010321256137159215,
+                "waist_section_outward_convex_curvature_per_mm": 0.011509169971753243,
+                "waist_section_convex_radius_mm": 86.88723882384939,
+                "osculating_circle_prediction_per_mm": 0.010321276693807935
+              }
+            ]
+          }
+        }
+      ],
+      "sampled_max_xy_radius_mm": [
+        76.59224656848333,
+        76.59224656848333
+      ],
+      "test_far_translation_mm": 110.0,
+      "sampled_far_rotation_clearance_lower_bound_mm": 23.407753431516653,
+      "horizontal_line_escape_numerically_clear": true
+    },
+    {
+      "thickness_mm": 0.6,
+      "centers_mm": [
+        [
+          5.326432419931567e-15,
+          62.09361115056326,
+          0.0
+        ],
+        [
+          -1.5991534686222227e-14,
+          -62.09361115056326,
+          0.0
+        ]
+      ],
+      "pads": [
+        {
+          "sign": 1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.326432419931567e-15,
+                      52.09361115056326,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.740767416832067e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.162944364562772e-08,
+            "adjacent_closest_curvature_relative_change": 5.977281473026589e-06,
+            "contact_point_mm": [
+              5.326432419931567e-15,
+              52.09361115056326,
+              0.0
+            ],
+            "outward_normal": [
+              6.123233995736766e-17,
+              1.0,
+              -0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09896848670875025,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149194717373606,
+                    -0.09999660921040979
+                  ],
+                  [
+                    0.0,
+                    -0.09999660921040979,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09896848670875025,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011495938917701502
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09896848670875025,
+                  0.11149194717373606
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310306132659236,
+                "waist_section_outward_convex_curvature_per_mm": 0.011495938917701502,
+                "waist_section_convex_radius_mm": 86.98724020359879,
+                "osculating_circle_prediction_per_mm": 0.01031063465565952
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09948488532416289,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149494108780188,
+                    -0.099999152270244
+                  ],
+                  [
+                    0.0,
+                    -0.099999152270244,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09948488532416289,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011495939063832434
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09948488532416289,
+                  0.11149494108780188
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310552639558102,
+                "waist_section_outward_convex_curvature_per_mm": 0.011495939063832434,
+                "waist_section_convex_radius_mm": 86.9872390978582,
+                "osculating_circle_prediction_per_mm": 0.010310634773209905
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09974260572042834,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149568960384275,
+                    -0.09999978806553383
+                  ],
+                  [
+                    0.0,
+                    -0.09999978806553383,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09974260572042834,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.0114959391003623
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09974260572042834,
+                  0.11149568960384275
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310614269001747,
+                "waist_section_outward_convex_curvature_per_mm": 0.0114959391003623,
+                "waist_section_convex_radius_mm": 86.98723882144473,
+                "osculating_circle_prediction_per_mm": 0.010310634802595196
+              }
+            ]
+          }
+        },
+        {
+          "sign": -1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.44156679058152,
+                    "cap_-1": 76.44156679058152
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.5991534686222227e-14,
+                      -52.09361115056326,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.12223022504962e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.162944372889445e-08,
+            "adjacent_closest_curvature_relative_change": 5.977281481102358e-06,
+            "contact_point_mm": [
+              -1.5991534686222227e-14,
+              -52.09361115056326,
+              0.0
+            ],
+            "outward_normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -1.8369701987210297e-16,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09896848670875025,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149194717376291,
+                    0.09999660921042183
+                  ],
+                  [
+                    0.0,
+                    0.09999660921042183,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09896848670875025,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011495938917704276
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09896848670875025,
+                  0.11149194717376291
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310306132659236,
+                "waist_section_outward_convex_curvature_per_mm": 0.011495938917704276,
+                "waist_section_convex_radius_mm": 86.9872402035778,
+                "osculating_circle_prediction_per_mm": 0.010310634655661751
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09948488532416289,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149494108782852,
+                    0.09999915227025594
+                  ],
+                  [
+                    0.0,
+                    0.09999915227025594,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09948488532416289,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011495939063835208
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09948488532416289,
+                  0.11149494108782852
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310552639558115,
+                "waist_section_outward_convex_curvature_per_mm": 0.01149593906383521,
+                "waist_section_convex_radius_mm": 86.98723909783719,
+                "osculating_circle_prediction_per_mm": 0.01031063477321214
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09974260572042834,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11149568960362667,
+                    0.09999978806543688
+                  ],
+                  [
+                    0.0,
+                    0.09999978806543688,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09974260572042834,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011495939100340096
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09974260572042834,
+                  0.11149568960362667
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010310614269001844,
+                "waist_section_outward_convex_curvature_per_mm": 0.011495939100340096,
+                "waist_section_convex_radius_mm": 86.98723882161276,
+                "osculating_circle_prediction_per_mm": 0.010310634802577334
+              }
+            ]
+          }
+        }
+      ],
+      "sampled_max_xy_radius_mm": [
+        76.69224638565805,
+        76.69224638565805
+      ],
+      "test_far_translation_mm": 110.0,
+      "sampled_far_rotation_clearance_lower_bound_mm": 23.307753614341934,
+      "horizontal_line_escape_numerically_clear": true
+    },
+    {
+      "thickness_mm": 0.8,
+      "centers_mm": [
+        [
+          5.332555653927303e-15,
+          62.193611150563264,
+          0.0
+        ],
+        [
+          -1.6009904388209436e-14,
+          -62.193611150563264,
+          0.0
+        ]
+      ],
+      "pads": [
+        {
+          "sign": 1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 1.5707963267948966,
+                    "surface_point_mm": [
+                      5.332555653927303e-15,
+                      52.193611150563264,
+                      0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 3.745067780277874e-15,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.155962289922101e-08,
+            "adjacent_closest_curvature_relative_change": 5.9766657114628575e-06,
+            "contact_point_mm": [
+              5.332555653927303e-15,
+              52.193611150563264,
+              0.0
+            ],
+            "outward_normal": [
+              6.123233995736766e-17,
+              1.0,
+              -0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -6.123233995736766e-17,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09894036002483243,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11147874772266947,
+                    -0.09999660944473202
+                  ],
+                  [
+                    0.0,
+                    -0.09999660944473202,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09894036002483243,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738436790992
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09894036002483243,
+                  0.11147874772266947
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.0102996865358643,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738436790993,
+                "waist_section_convex_radius_mm": 87.08724016528792,
+                "osculating_circle_prediction_per_mm": 0.010300014690885559
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09947077375643096,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11148174086024738,
+                    -0.09999915232883082
+                  ],
+                  [
+                    0.0,
+                    -0.09999915232883082,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09947077375643096,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738578798366
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09947077375643096,
+                  0.11148174086024738
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010299932763491684,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738578798366,
+                "waist_section_convex_radius_mm": 87.0872390882774,
+                "osculating_circle_prediction_per_mm": 0.010300014805145932
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09973553794950217,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11148248918217865,
+                    -0.09999978808019444
+                  ],
+                  [
+                    0.0,
+                    -0.09999978808019444,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09973553794950217,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738614300115
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09973553794950217,
+                  0.11148248918217865
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010299994323114584,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738614300117,
+                "waist_section_convex_radius_mm": 87.08723881902549,
+                "osculating_circle_prediction_per_mm": 0.010300014833710949
+              }
+            ]
+          }
+        },
+        {
+          "sign": -1,
+          "distances": {
+            "sphere": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "line": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "plus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            },
+            "minus_x": {
+              "levels": [
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                },
+                {
+                  "sampled_clearance_mm": -1.4210854715202013e-14,
+                  "chart_sample_minima_mm": {
+                    "shoulder_1": -1.4210854715202013e-14,
+                    "shoulder_-1": -1.4210854715202013e-14,
+                    "cap_1": 76.57431902449542,
+                    "cap_-1": 76.57431902449542
+                  },
+                  "local_grid_candidates": 2,
+                  "unrefined_candidate_count": 0,
+                  "abnormal_optimizations": 0,
+                  "unverified_endpoint_gradients": 0,
+                  "endpoint_projected_gradient_tolerance": 1e-06,
+                  "best": {
+                    "clearance_mm": 0.0,
+                    "chart": "shoulder",
+                    "side": -1,
+                    "q": 0.0,
+                    "u_rad": 4.71238898038469,
+                    "surface_point_mm": [
+                      -1.6009904388209436e-14,
+                      -52.193611150563264,
+                      -0.0
+                    ],
+                    "optimal_x_shift_mm": 0.0,
+                    "projected_objective_gradient_inf": 1.1235203340833623e-14,
+                    "refined_endpoint": false,
+                    "optimizer_success": true,
+                    "optimizer_message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+                  }
+                }
+              ],
+              "adjacent_abs_change_mm": 0.0,
+              "adjacent_relative_change": null,
+              "zero_comparison_uses_absolute_floor": true,
+              "adjacent_magnitude_pass": true,
+              "all_eligible_candidates_refined": true,
+              "all_endpoint_KKT_checks_pass": true,
+              "status": "no_overlap_resolved_at_tangency"
+            }
+          },
+          "local_equator": {
+            "adjacent_closest_curvature_abs_change_per_mm": 6.155962282983207e-08,
+            "adjacent_closest_curvature_relative_change": 5.976665704726095e-06,
+            "contact_point_mm": [
+              -1.6009904388209436e-14,
+              -52.193611150563264,
+              0.0
+            ],
+            "outward_normal": [
+              -1.8369701987210297e-16,
+              -1.0,
+              0.0
+            ],
+            "direct_gap_gradient": [
+              0.0,
+              -1.8369701987210297e-16,
+              0.0
+            ],
+            "axis_x_tangent_alignment": 1.0,
+            "initial_sphere_clearance_mm": 0.0,
+            "curvature_levels": [
+              {
+                "step_mm": 0.08,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09894036002483243,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11147874772272344,
+                    0.09999660944475622
+                  ],
+                  [
+                    0.0,
+                    0.09999660944475622,
+                    0.09999680015359183
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09894036002483243,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738436796544
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09894036002483243,
+                  0.11147874772272344
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.0102996865358643,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738436796544,
+                "waist_section_convex_radius_mm": 87.08724016524582,
+                "osculating_circle_prediction_per_mm": 0.010300014690890025
+              },
+              {
+                "step_mm": 0.04,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09947077375643096,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11148174086024712,
+                    0.09999915232883069
+                  ],
+                  [
+                    0.0,
+                    0.09999915232883069,
+                    0.09999920000959989
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09947077375643096,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738578798363
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09947077375643096,
+                  0.11148174086024712
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010299932763491698,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738578798364,
+                "waist_section_convex_radius_mm": 87.08723908827741,
+                "osculating_circle_prediction_per_mm": 0.01030001480514593
+              },
+              {
+                "step_mm": 0.02,
+                "sphere_gap_H_per_mm": [
+                  [
+                    0.09973553794950217,
+                    0.0,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.11148248918201714,
+                    0.09999978808012203
+                  ],
+                  [
+                    0.0,
+                    0.09999978808012203,
+                    0.09999980000060002
+                  ]
+                ],
+                "projected_cylinder_gap_material_H_per_mm": [
+                  [
+                    0.09973553794950217,
+                    0.0
+                  ],
+                  [
+                    0.0,
+                    0.011482738614283462
+                  ]
+                ],
+                "material_sphere_gap_curvature_eigen_per_mm": [
+                  0.09973553794950217,
+                  0.11148248918201714
+                ],
+                "local_closest_sphere_distance_x_curvature_per_mm": 0.010299994323114528,
+                "waist_section_outward_convex_curvature_per_mm": 0.011482738614283464,
+                "waist_section_convex_radius_mm": 87.08723881915178,
+                "osculating_circle_prediction_per_mm": 0.01030001483369755
+              }
+            ]
+          }
+        }
+      ],
+      "sampled_max_xy_radius_mm": [
+        76.79224620283277,
+        76.79224620283277
+      ],
+      "test_far_translation_mm": 110.0,
+      "sampled_far_rotation_clearance_lower_bound_mm": 23.207753797167214,
+      "horizontal_line_escape_numerically_clear": true
+    }
+  ],
+  "tensor_grid_sizes_by_level": [
+    {
+      "shoulder": [
+        881,
+        128
+      ],
+      "cap": [
+        35,
+        128
+      ]
+    },
+    {
+      "shoulder": [
+        1766,
+        256
+      ],
+      "cap": [
+        67,
+        256
+      ]
+    }
+  ]
+}
