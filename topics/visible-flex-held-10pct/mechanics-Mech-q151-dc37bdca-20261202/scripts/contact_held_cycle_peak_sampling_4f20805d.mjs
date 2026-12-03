@@ -47,8 +47,10 @@ function envelope(records){
 
 function extract(official,entries,hash){
   const receipt=JSON.parse(official);
-  assert.equal(receipt.run_id,'47063973325');
-  assert.equal(hash(official),'1dae13ba84b89b961e6d6ecb88304b71dc20c5d48024c582e45929956ae27648');
+  const known={
+    '47063973325':{sha:'1dae13ba84b89b961e6d6ecb88304b71dc20c5d48024c582e45929956ae27648',job:144106169589,artifact:15699346118,zip:'483bbe8f72e37a9096b1d55f669b7abd4414e4bb32d1c0b4b07b2a4e9e01eebb'},
+    '47067350701':{sha:'c6992d648ea73aed4c8860cadb962ff078f58b7547bc1927970c5e43215b44a5',job:144117707804,artifact:15702051234,zip:'a8400c72b8c8958abd8dad129ea3f15b98ae09aa3ca10aa31be06dab285dccfd'}};
+  const src=known[receipt.run_id];assert.ok(src);assert.equal(hash(official),src.sha);
   const cases={};
   for(const [name,text] of entries){
     const parts=name.split('/');
@@ -85,7 +87,7 @@ function extract(official,entries,hash){
     }
   }
   return {schema:'q151-held-archived-cycle-spatial-peak-comparisons-v1',source_run:receipt.run_id,source_sha:receipt.source_sha,
-    job:144106169589,artifact_id:15699346118,zip_sha256:'483bbe8f72e37a9096b1d55f669b7abd4414e4bb32d1c0b4b07b2a4e9e01eebb',
+    job:src.job,artifact_id:src.artifact,zip_sha256:src.zip,
     official_sha256:hash(official),cases,
     scope:'These maxima reselect the controlling saved state separately on each independent sampling grid; the source coefficients stay fixed. Energy, strain and stress equilibrium, hand force, penalty, displacement-space and continuous angular extrema are separate questions. The strain minima are the most compressive event across both physical surfaces.'};
 }

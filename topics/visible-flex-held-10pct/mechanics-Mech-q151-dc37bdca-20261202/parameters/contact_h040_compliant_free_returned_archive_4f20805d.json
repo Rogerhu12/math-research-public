@@ -1,0 +1,14 @@
+{
+  "schema": "q151-complete-physical-held-archive-list-v1",
+  "cases": [
+    {
+      "run": "46926975423",
+      "case": "contact-h040-compliant-free-L2",
+      "source_sha": "8107bf2058b0a19ba98825ade2fe11a7da122696",
+      "receipt_path": "results/runs/46926975423/extension-1-contact-h040-compliant-free-L2/run.json",
+      "receipt_sha256": "314394c4fe9d62e148e783115ef9aa59f3b4a1fa8e183f446fc8759fc7b5ada2",
+      "artifact_id": 15700952625,
+      "zip_sha256": "b55871d092f45d492afbfd1c78e617c77bbe121d76055714f389fe5a8fe95df7"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "stage": {
+    "name": "receive-only-H020-H080-K25-original-archives",
+    "script": "returned_H150_K25_selected_cases_4f20805d.py",
+    "args": [
+      "--out",
+      "{out}",
+      "--plan",
+      "parameters/H150_h020_h080_K25_selected_archives_4f20805d.json",
+      "--plan-sha",
+      "670ab584cfb6e1cc2ab23c30e9eaa9c48546677de24469b2fb0e2df419d895eb"
+    ]
+  }
+}
