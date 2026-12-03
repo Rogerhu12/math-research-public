@@ -4,6 +4,8 @@
 本条首次登记的实际工作是通用生成核心及其独立结构核对；
 没有求解新帽场或肩场，没有物化 R291 §12 的备用方向，也没有新增精化层。
 
+**最新放置见 §14：采用真实物理角均值 $d_*$；先前固定二进制 $d_0$ 仅保留为历史预览。**
+
 最终拟绑定的同一组输入仍为：
 
 | 对象 | SHA256 |
@@ -603,3 +605,77 @@ $$
 当前两源已保存并通过语法读取；尚未拿一份尚未完成的桥回执来运行最终总装，
 也没有创建带 `complete_unmarked_c2_surface:true` 的替代证明。
 实际运行只应在所用 R295 桥自身付清后登记其文件身份和五份网格。
+
+## 14. 后继采用的真实均值竖移与有限显示值分离
+
+本节按 [R295 §11](R295-full-circle-original-developable-terminal-series.md)
+正式更新最终候选的放置定义：
+
+$$
+d_* = \frac1{2\pi}\int_0^{2\pi}
+ [X_z(s_m,u)-C_z(r_m,u)]\,du.
+$$
+
+这里 $X$ 是保持原赤道 $z=0$ 的真实肩解，$C$ 是**未平移**
+的同原锥。旧 §7、§10–12 中的 binary64 $d_0$ 及相应显示极点高度
+是已经执行过的历史预览，继续保留其原身份；它们不再冒作采用的真实均值。
+原帽、collar、原锥、肩场以及未平移的所有组件表都不需重求。
+
+R295 已从同图旧完整位置差界推出
+
+$$
+|d_*-d_0|<1.238\times10^{-9},\qquad |d_*|<5\times10^{-6}.
+$$
+
+最终严格几何应按 $d_*$ 自身区间付费；
+角向 BVP 对减去物理均值后的误差，不能用作对旧 $d_0$ 的绝对误差。
+完整候选仍未因本节的参数接线自动变成已完成闭图。
+
+新 `registered_family_vertical_placement.cjs` 定义
+`true_terminal_physical_mean_difference` 参数类型：
+绑定同 canonical、同肩字段、准确 cut、原 `du/(2*pi)` 平均、
+原 terminal packet 摘要、实际 mean 消费源摘要及相应证明文件。
+回执的 `placement.interval` 两个有理端点确定区间；
+packet 和 source 字段还需逐字核对。
+连续定义始终是上述积分，而非该区间的中点。
+
+网格的 `finite_preview_value_exact` 取区间中点，准确半宽另列为
+`exact_parameter_uncertainty_radius`。
+`registered_original_family_provider.cjs` 与
+`registered_shoulder_cone_preview.cjs` 已共用这个绑定值；
+后者的有限差和总装外移使用同一显示值，避免把两种放置混在一个端口里。
+旧有理竖移仍作为明确的历史分支可复现，不能接受一个居中后验冒充旧分支的证明。
+
+### 准确桥对这个常数的依赖
+
+以下是连续表达式的恒等式，不包含浮点评价误差。
+固定采用的六个桥宽及原参考单位法向，记端口正交投影为
+$\Pi_N,\Pi_T$，其中 $\Pi_N+\Pi_T=I$。
+两个零阶 Hermite 截止核记为 $H_{0,N},H_{0,T}$；
+在桥外延方向上均取 $[0,1]$ 中的值。
+竖移只改变零阶差 $\delta_0$，不改变两个 $s$ 导数差。
+故以同宽度比较两常数 $d,d'$ 的准确桥时，
+
+$$
+\widetilde Y_{d'}-\widetilde Y_d
+=(d'-d)[I-H_{0,N}\Pi_N-H_{0,T}\Pi_T]e_z.
+$$
+
+方括号在法线和切平面上的特征值分别是
+$1-H_{0,N},1-H_{0,T}$，都属于 $[0,1]$，因此其 operator 范数不超过 $1$。
+于是准确连续位置对 $d$ 的改变量至多为 $|d'-d|$。
+帽及未修正锥段也满足这个界，肩段完全不变；
+镜像、绕 $z$ 轴旋转及固定材料标记不会放大此位置差。
+这只说明**该参数本身**的区间费用，不能把未付的 Fourier 插值、
+原 trial、浮点旋转或完整顶点误差一并设为零。
+
+| 当前接线源 | SHA256 |
+|---|---|
+| `registered_family_vertical_placement.cjs` | `d066af25f1c4b4595057bf786696fc5633ae564d3397e360ffa36c7661063a03` |
+| `registered_original_family_provider.cjs` | `7ad9391d189b6ceca643dadd824f00338d8dbc045c9d12603323f35671753e31` |
+| `registered_shoulder_cone_preview.cjs` | `5939aa2a48d9e437c5ed75c7aec201347ccbb933333e325b287ad18fd3526bfa` |
+
+本次真实 V8 检查只核对了两个有理端点的准确中点/半宽、
+旧 $d_0$ 分支逐字保存及反向区间拒绝，共 $5$ 项。
+新的同场 mean/centered 联合回执及最终桥尚待其实际运行；
+没有以这个参数检查替代它们，也未生成新的 bf5e 闭图网格。
