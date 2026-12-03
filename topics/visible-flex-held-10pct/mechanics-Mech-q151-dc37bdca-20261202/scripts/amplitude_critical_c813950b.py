@@ -557,12 +557,27 @@ class Corrector:
                 raise BranchFailure("the archived restart section must be interior to its positive search window")
         else:
             z0=np.clip(z0,.01,.99)
-        fit=least_squares(scaled,z0,bounds=([0.,0.],[1.,1.]),jac=jac,
-                          max_nfev=cfg["max_corrector_evaluations"],ftol=1e-11,xtol=1e-10,gtol=1e-10)
+        archived=getattr(self.args,"certify_archived_center",None)
+        if archived is None:
+            fit=least_squares(scaled,z0,bounds=([0.,0.],[1.,1.]),jac=jac,
+                              max_nfev=cfg["max_corrector_evaluations"],ftol=1e-11,xtol=1e-10,gtol=1e-10)
+        else:
+            from types import SimpleNamespace
+            pair_ch=tuple(self.initial_ch)
+            if (not getattr(self.args,"native",False) or not getattr(self.args,"pinned_restart",False)
+                    or tuple(archived["C_h_mm"])!=pair_ch or pair_ch not in self.cache
+                    or len(archived["parent_event_sha256"])!=64 or
+                    self.cache[pair_ch][1].get("native_tangent_state_sha256")!=archived["qualified_center_sha256"]):
+                raise ValueError("fixed-coordinate verification requires an identified requalified native parent")
+            # The previously fitted controls are tested at every original fold gate.
+            # Leave their fit untouched so all eight archived perturbations stay comparable.
+            fit=SimpleNamespace(x=z0,nfev=0)
         c,h=coords(fit.x)
         x,r=self.section(c,h)
         result=dict(corrector_evaluations=int(fit.nfev),C_mm=float(c),h_mm=float(h),
                     force_N=r["force_N"],k_N_per_mm=r["k_N_per_mm"],section_inertia=r["section_inertia"])
+        if archived is not None:
+            result["archived_center_verification"]=dict(archived)
         force_factor=min(1.,h/href) if href else 1.
         if href:
             result.update(positive_scale_h_mm=href,optimization_residual_N=scaled(fit.x).tolist(),
