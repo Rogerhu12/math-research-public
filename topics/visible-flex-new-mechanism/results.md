@@ -26,3 +26,6 @@
 
 
 - [单一物理矩位置的整圈有符号Gram后验](results/R938-a-whole-circle-signed-Gram-estimate-for-the-returned-physical-shape-moment.md)：完整Gauss残差与双时间原函数先组合、独立补真实κ尾及节点替换误差，再以双Bernstein控制全角/全时；固定6fd6b36定义，充分界失败不作存在性反证。
+
+
+- [两个真实平口的精确直纹实际返回](notes/R938-the-actual-exact-developables-and-their-nonfinite-first-directed-covers.md)：新定义/完整六jets已返，整带包围非有限未过；独立指定点严格排宽1/128厚度与1/64无焦点延伸，保留更短和改形后续。
