@@ -1,5 +1,7 @@
 # 结论索引
 
+- **唯一低 Hecke 域的整分离与原非主粘合分类**：[R1814](results/R1814-original-low-Hecke-eigenfield-integral-splitting-and-gluing.md)在d₊2、余秩1且有正低斜率时，唯一t次全歧K的交格/投影像均为O_K分式理想；归一∧^t的整Fitting投影证两格相等，故K谱幂等元真在(I:I)。低K落非主处且投影非极大时只准t3/4，原局部序恰W+π²O_K；极大且t≥3时恰O_K×_κW，真周期及Γ₊/Γ₋阶均锁定，并有≤12p真实Hecke槽检测。保低域在主处、t2极大边界和无低值支；未付完整下一位非零。
+
 - **原成窗互补 Hilbert 角与四点浅比的无界基数**：[R1813](results/R1813-original-growing-complementary-Hilbert-angles-and-four-point-shallow-ratios.md)保原LT参数，以U−αX=G^p给双Cartier的完整原除子单极式。最短格留数、Appell统一极阶和整分母付全部8≤j≤κlogp/loglogp及k=p+1−j的两侧参考单位，全球Hilbert互反给准确O_j=O_k=0，不需互补角色类群消失。四原非挠点的高浅比由Kronecker留数与有限单位理想证不同剩余值数趋∞。两侧仍共用原H_*，深行的原q阶平移与q−(j−2)p−1卷积均保；未证深行不相容，仅限原四输入r=p。
 
 - **非主剩余头的算术轨道与两条实际 Hecke 特征线**：[R1812](results/R1812-original-arithmetic-orbits-of-nonprincipal-Hecke-heads.md)从原饱和whole的真实半线性下降及对偶相容性，证非主剩余次数f_j、轨长s须满足gcd(f_j,f/s)=1；原ζ₃使f偶，d₊2因此排除唯一二次剩余域非主处。r_M=n且两处一次非主时，原I/pI各分成x循环部与z的单头，Γ₋和真负period的实际乘子张满两处socle特征线（除固定有限p）。不把裸x,z宣为算术固定，不从两线独立断指定下一位非零。
