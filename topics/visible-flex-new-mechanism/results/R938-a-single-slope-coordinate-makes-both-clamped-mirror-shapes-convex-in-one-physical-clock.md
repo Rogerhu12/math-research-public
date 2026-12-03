@@ -80,6 +80,46 @@ and
 \]
 Taking \(\int w\delta q_i=0\) and zero two-jets of the changes at the endpoints preserves (1) and (5) exactly when the two clock traces are held. A finite change of \(q_i\) still requires the **actual** positional moments for those new angles in the convex clock problem. A linearized residual from (6) cannot substitute for that re-evaluation.
 
+
+## Exact five-moment correction inside strict geometric margins
+
+Suppose the two \(q_i\) have been fixed, with their correct angle integrals. Include the five prescribed right-end integrands in a vector
+\[
+ F(y)=(v,\sin\theta_H,\cos\theta_H,\sin\theta_L,\cos\theta_L)^T .
+\]
+Here choose the common pole height \(H\) and radius \(\rho\) before correction. If \(H\) was a design variable, its current value may be retained. Let \(b\) be the vector of desired changes in \(p,r_H,z_H,r_L,z_L\) including that height, and let \(e=b-\int_0^1 F\lambda_0\) be the residual of a positive trial clock with the correct end jets. Take five interior \(C^\infty\), nonnegative, disjointly supported functions \(\psi_j\), normalized by \(\int\psi_j=1\), and set
+\[
+ M_{aj}=\int F_a\psi_j,\quad
+ \gamma=M^{-1}e,\quad
+ \lambda=\lambda_0+\sum_j\gamma_j\psi_j .
+ \tag{7}
+\]
+If \(M\) is invertible, this is an **exact** correction of all five physical moments. There is no nonlinear remainder because \(q_i,\theta_i\) are held throughout (7). Let \(C=\|M^{-1}\|_{\infty\to\infty}\|e\|_\infty\), \(B=\max_j\|\psi_j\|_\infty\), \(S=5C\), and \(V=\|v\|_\infty\). Disjoint supports give \(\|\delta\lambda\|_\infty\le BC\) and \(\|\delta\lambda\|_1\le S\). From (2) we have simultaneously \(|\delta p|\le VS\), \(\|\delta X_i\|\le S\) on the whole middle. Therefore the exact correction leaves the listed constraints valid if their following trial lower margins exceed the corresponding quantities:
+\[
+\begin{array}{c|c}
+ \lambda_0,\ \lambda_0-\rho w q_i & BC\\
+ p,\ p q_i-\rho & VS,\ V S\|q_i\|_\infty\quad\text{respectively}\\
+ 5\rho-\|X_i\| & S\\
+ \pi p/2-\|d\| & (2+\pi V/2)S .
+\end{array}
+\]
+Each such test only needs to cover affected stations. The attached pieces have not moved, and no bump meets either endpoint. Keeping a *specified* duration as well requires appending \(1\) as a sixth integrand and a sixth bump; in the bound for \(S\) replace five by six. More generally the same calculation applies to any full-row-rank choice of these moments after eliminating a free common translation. At a trial given by intervals an upper bound for \(C\) can be obtained by enclosing the five integrals in each column, checking nonsingularity of the resulting matrix family and bounding the true five errors. A sampled singular value or sampled strict margins by themselves do not carry this conclusion.
+
+The independence required by (7) is **generic among the positive angular inputs with their true end traces and two angle moments fixed**. More precisely, in any compactly contained open interval on which \(v\ne0\), the property of having five evaluation vectors spanning \(\mathbb R^5\) is open and dense under smooth interior changes of \(\theta_H,\theta_L\), in any fixed finite \(C^s\) topology for smooth inputs. Fix five distinct points of that interval. At each, let its two angles independently range over arbitrarily small open intervals about their current values. A scalar functional vanishing on every evaluation vector in this open rectangle would satisfy
+\[
+ a v(y_j)+b\sin\theta_H+c\cos\theta_H+d\sin\theta_L+f\cos\theta_L=0 .
+\]
+Varying the first angle gives \(b=c=0\); varying the second gives \(d=f=0\); \(v(y_j)\ne0\) gives \(a=0\). Each rectangle thus spans all five dimensions. Choose one vector at each of the five points successively outside the span already chosen. Realize those angle values with arbitrarily small smooth bumps at mutually disjoint points. In terms of (1) set \(\delta q_i=-(\delta\theta_i)'/w\); the perturbations are supported away from \(w=0\), preserve positivity if small, preserve \(\int wq_i\) exactly and preserve all end jets. Nonzero determinant is open. Taking nonnegative unit-mass bumps sufficiently close to those five points gives a nonsingular integral matrix by convergence to the evaluation vectors.
+
+For the six-row fixed-duration version allow the six points to be chosen within the interval. On any smaller nonempty open subinterval the possible rows \((1,v,\sin\theta_H,\cos\theta_H,\sin\theta_L,\cos\theta_L)\) collectively span \(\mathbb R^6\): the same angular argument leaves only \(a+bv\), which cannot vanish identically since \(v\) is strictly decreasing there. Choose a new row and point in each of six disjoint subintervals. The same compact perturbation and determinant argument applies. Generic rank gives neither an inverse bound at a specified proposed input nor the existence of a trial clock satisfying the other physical requirements.
+
+When the same \(g\) is additionally required to have a rotational comparison immersion with both absolute principal curvatures at most \(1/\rho\), its middle can be written \((p\cos u,p\sin u,z)\), \(z_t=\sqrt{1-v^2}\). Its two curvature magnitudes are \(\sqrt{1-v^2}/p\) and \(w/(\lambda\sqrt{1-v^2})\). Its exact local curvature budget adds two affine constraints to this same clock:
+\[
+ p\ge \rho\sqrt{1-v^2},\qquad
+ \lambda\sqrt{1-v^2}\ge\rho w .
+\]
+Under (7) the corresponding sufficient original margins are \(VS\) and \(BC\sup\sqrt{1-v^2}\). These curvature statements concern the rotational middle. Its global normal tube, as well as that of any non-axisymmetric physical realization, still depends on the full positioned surface.
+
 ## Relation to the two physical inputs
 
 The right rim can be supplied by the actual translated spindle endpoint in [the full positive-end construction](R938-the-actual-small-spindle-closes-the-entire-positive-ramp-and-outer-flat-annulus.md) or an independently realized endpoint in the same orientation. A completed left interface with the required \(p,v,Z\) and positional jets is required to apply (5). A partial negative-curvature development which stops at \(p_{tt}>0\), or whose complete terminal circle is absent, does not supply such an interface. If it is followed by a transition to a genuine flat end, the traces must be taken from that transition's actual terminal ring.
