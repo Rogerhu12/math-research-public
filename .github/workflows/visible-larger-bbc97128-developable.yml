@@ -7,12 +7,13 @@ on:
       - 'topics/visible-flex-larger-amplitude/computations/bbc97128_negative_developable_bridge.py'
 permissions:
   contents: read
+  actions: read
 jobs:
   whole-bridge:
     strategy:
       fail-fast: false
       matrix:
-        arm: [free, bent, matched]
+        arm: [soft, moderate, matched-check]
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
@@ -20,6 +21,7 @@ jobs:
       OMP_NUM_THREADS: '1'
       MALLOC_ARENA_MAX: '1'
       PYTHONDONTWRITEBYTECODE: '1'
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,18 +32,43 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install numpy scipy
-      - name: Solve the actual whole surface
+      - name: Retrieve the actual weak bridge checkpoint
+        if: matrix.arm != 'matched-check'
         shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p warm output
+          python - <<'PY'
+          import hashlib,json,subprocess,time,zipfile
+          from pathlib import Path
+          path=Path('warm/checkpoint.zip')
+          expected='078ef596a05af95ce394cede41518d31f1e91e0e39c4909995607978e595e512'
+          for attempt in range(6):
+              with path.open('wb') as f:
+                  q=subprocess.run(['gh','api','repos/Rogerhu12/math-research-public/actions/artifacts/15766784632/zip'],stdout=f)
+              if q.returncode==0 and hashlib.file_digest(path.open('rb'),'sha256').hexdigest()==expected:break
+              time.sleep(min(5*2**attempt,45))
+          else:raise RuntimeError('actual bridge checkpoint artifact unavailable')
+          zipfile.ZipFile(path).extractall('warm')
+          state=Path('warm/solve/state_0.04000.npz')
+          sha=hashlib.file_digest(state.open('rb'),'sha256').hexdigest()
+          if sha!='a3a429a7854727fcb9529a9b507ff951427b5c42632d6c38ed312ea8e90655c6':raise RuntimeError('wrong state')
+          print(json.dumps(dict(run=47192585365,artifact=15766784632,zip_sha256=expected,state_sha256=sha)))
+          PY
+      - name: Continue with joint actual material witnesses
+        shell: bash
+        env:
+          ARM: ${{ matrix.arm }}
         run: |
           set -euo pipefail
           mkdir -p output
           script=topics/visible-flex-larger-amplitude/computations/bbc97128_negative_developable_bridge.py
-          if [ "${{ matrix.arm }}" = free ]; then
-            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --sigmas 0,.04,.1,.22,.4,.65,1 | tee output/solve.jsonl
-          elif [ "${{ matrix.arm }}" = bent ]; then
-            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --bend 2.05 --ramp-bend --rf .86 --chord .38 --cw 3 --sigmas 0,.15,.4,.7,1 --pole-weight .1 | tee output/solve.jsonl
+          if [ "$ARM" = soft ]; then
+            python "$script" --out output/solve --start warm/solve/state_0.04000.npz --K 5 --J 7 --nt 29 --nu 36 --iters 35 --sigmas .04,.05,.065,.08,.10 --pose-levels 0,.22,.50,.76,1 --predict-pose --rf .76 --offset .28 --tilt .42 --bend .65 --ramp-bend --joint .435 --jw 12 --gauge 0 --pole-weight 0 --kmax 4.55 --width 2.15 | tee output/solve.jsonl
+          elif [ "$ARM" = moderate ]; then
+            python "$script" --out output/solve --start warm/solve/state_0.04000.npz --K 5 --J 7 --nt 29 --nu 36 --iters 35 --sigmas .04,.075,.12,.18,.24,.30 --pose-levels 0,.17,.36,.57,.78,1 --predict-pose --rf .80 --offset .26 --tilt .38 --bend 1.10 --ramp-bend --joint .475 --jw 12 --gauge 0 --pole-weight 0 --kmax 4.55 --width 2.24 | tee output/solve.jsonl
           else
-            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 22 --matched-lines --source-fans --rf .78 --end-phase 1.5707963267948966 --sigmas 0,.04,.1,.22,.4,.65,1 | tee output/solve.jsonl
+            python "$script" --out output/solve --K 4 --J 7 --nt 25 --nu 32 --iters 12 --matched-lines --source-fans --sigmas 0,.02 --rf .78 --gauge 0 --pole-weight 0 | tee output/solve.jsonl
           fi
 
       - name: Record actual outputs

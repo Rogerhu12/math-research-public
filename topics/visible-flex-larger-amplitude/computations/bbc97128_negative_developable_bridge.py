@@ -150,7 +150,7 @@ def trig(u,k,d):
 
 class Bridge:
     def __init__(self,sigma,args,nt,nu,K=None,J=None):
-        self.s=sigma; self.a=args; self.nt=nt; self.nu=nu
+        self.s=sigma; self.a=args; self.witness=[]; self.nt=nt; self.nu=nu
         self.K=args.K if K is None else K; self.J=args.J if J is None else J
         self.L=args.L; self.t=t=np.linspace(0,1,nt); self.u=u=np.arange(nu)*2*np.pi/nu
         sp=BSpline(np.r_[np.zeros(6),np.arange(1,self.J)/self.J,np.ones(6)],np.eye(self.J+5),5)
@@ -233,8 +233,7 @@ class Bridge:
         rr=R+self.L*cumulative_trapezoid(np.cos(th),t,initial=0)
         zz=-self.L*cumulative_trapezoid(np.sin(th),t,initial=0)
         z=np.r_[P0+zz[-1]*N0,np.log(self.a.rf),np.zeros(11)]
-        if MATCHED:
-            z[7]+=.05; z[11]-=.05
+        z[4:7]=END_PHASE*N0
         target=P0+np.interp(self.t,t,rr)[:,None,None]*ray(self.u)+np.interp(self.t,t,zz)[:,None,None]*N0
         co=np.linalg.lstsq(self.D[0],target.reshape(-1,3)-self.base[0]-self.endpoint(z)[0],rcond=1e-11)[0].T
         return np.r_[co.ravel(),z]
@@ -257,8 +256,11 @@ class Bridge:
         pr=np.vstack([X@self.dirs.T,self.frontpr,z[:3]@self.dirs.T]); ia=pr.argmax(0); ib=pr.argmin(0)
         ii=np.arange(len(ia)); width=pr[ia,ii]-pr[ib,ii]; wr=ww*np.maximum(0,width-self.a.width)
         cb=chord_bound(z,self.a.bend); deficit=max(0,self.a.chord-cb); pw=self.a.pole_weight
+        mat_hinge=np.zeros(2)
+        if self.witness:
+            mat_hinge=self.a.jw*np.maximum(0,self.a.live_joint-weighted_joint(self.s,z,self.a.bend,self.witness))
         if not grad:
-            return np.r_[E/e-1+gw*(e-1),G/g-1,f,kr,wr,pw*(z[:3]-P1),self.a.cw*deficit]
+            return np.r_[E/e-1+gw*(e-1),G/g-1,f,kr,wr,pw*(z[:3]-P1),self.a.cw*deficit,mat_hinge]
         ep=1e-6; eye=np.eye(15)
         P=np.stack([(self.endpoint(z+ep*b)-self.endpoint(z-ep*b))/(2*ep) for b in eye],axis=-1)
         def lin(j,p):
@@ -291,7 +293,12 @@ class Bridge:
         pc=np.zeros((3,len(v))); pc[:,-15:-12]=pw*np.eye(3); dc=np.zeros((1,len(v)))
         if deficit:
             dc[0,-15:]=[-self.a.cw*(chord_bound(z+ep*b,self.a.bend)-chord_bound(z-ep*b,self.a.bend))/(2*ep) for b in eye]
-        return np.vstack([*js,dk,dw,pc,dc])
+        jm=np.zeros((2,len(v)))
+        if np.any(mat_hinge):
+            derivative=np.array([(weighted_joint(self.s,z+ep*d,self.a.bend,self.witness)-
+                 weighted_joint(self.s,z-ep*d,self.a.bend,self.witness))/(2*ep) for d in eye]).T
+            active=mat_hinge>0; jm[active,-15:]=-self.a.jw*derivative[active]
+        return np.vstack([*js,dk,dw,pc,dc,jm])
 
     def rings(self,v):
         z=v[-15:]; rf=np.exp(z[3]); u=self.u; fields=self.fields(v)
@@ -342,24 +349,36 @@ class Bridge:
             end_peak_k=float(bendk),min_area=float(min(ar)),seammax=seam,second_pole=z[:3].tolist(),
             flat_radius=FLAT,rf=float(rf),bend_controls=z[7:].tolist(),end_chord_bound=float(chord_bound(z,self.a.bend)))
 
-def finite_material(sigma,z,bend,both=False):
+def anchor_points(sigma,z,bend,both):
     u=np.arange(32)*np.pi/16
     def points(a):
         q=[P0,front(R/2,u+a,sigma)[0][0],front(R,u+a,sigma)[0][0],z[:3]]
         if both:
             q.extend([end_jet(r*np.exp(z[3]),u[::2]+a,z,bend)[0][0] for r in (.52,1.)])
         return np.vstack(q)
-    x,y=points(0),points(np.pi/2); out=[]
+    return points(0),points(np.pi/2)
+
+def procrustes(w,x,y,parity):
+    a=x-w@x; b=y-w@y; U,s,V=np.linalg.svd(a.T@(w[:,None]*b)); d=np.ones(3)
+    d[-1]=parity*np.linalg.det(U@V); rot=(U*d)@V; err=np.sum((a@rot-b)**2,axis=1)
+    return -w@err,-err
+
+def finite_material(sigma,z,bend,both=False,weights=False):
+    x,y=anchor_points(sigma,z,bend,both); out=[]
     for parity in (1,-1):
         def test(w):
-            a=x-w@x; b=y-w@y; U,s,V=np.linalg.svd(a.T@(w[:,None]*b)); d=np.ones(3)
-            d[-1]=parity*np.linalg.det(U@V); rot=(U*d)@V; err=np.sum((a@rot-b)**2,axis=1)
-            return -w@err,-err
+            return procrustes(w,x,y,parity)
         m=len(x); fit=minimize(test,np.full(m,1/m),jac=True,method='SLSQP',bounds=[(0,1)]*m,
             constraints={'type':'eq','fun':lambda w:w.sum()-1,'jac':lambda w:np.ones_like(w)},
             options={'ftol':2e-12,'maxiter':150})
-        w=np.maximum(0,fit.x); w/=w.sum(); out.append(float(np.sqrt(max(0,-test(w)[0]))))
+        w=np.maximum(0,fit.x); w/=w.sum()
+        out.append(w if weights else float(np.sqrt(max(0,-test(w)[0]))))
     return out
+
+def weighted_joint(sigma,z,bend,weights):
+    x,y=anchor_points(sigma,z,bend,True)
+    return np.array([np.sqrt(max(0,max(-procrustes(seed[j],x,y,parity)[0] for seed in weights)))
+                     for j,parity in enumerate((1,-1))])
 
 def audit_cloud(x,n,reach):
     h=ConvexHull(x).vertices; D=float(distance.pdist(x[h]).max())
@@ -386,11 +405,12 @@ def write_ply(path,x,nu):
 def main():
     p=argparse.ArgumentParser(description=__doc__); p.add_argument('--out',default='negative-developable')
     p.add_argument('--sigmas',default='0,.04,.1,.22,.4,.65,1'); p.add_argument('--start')
-    p.add_argument('--ramp-bend',action='store_true'); p.add_argument('--reach-all',action='store_true')
+    p.add_argument('--ramp-bend',action='store_true'); p.add_argument('--pose-levels')
+    p.add_argument('--predict-pose',action='store_true'); p.add_argument('--ramp-chord',action='store_true'); p.add_argument('--reach-all',action='store_true')
     for key,df in [('K',4),('J',7),('nt',25),('nu',32),('iters',22)]:
         p.add_argument('--'+key,type=int,default=df)
     for key,df in [('L',1.46),('rf',.70),('bend',0.),('chord',0.),('cw',2.5),('kw',.10),('kmax',4.8),
-                   ('gauge',.04),('ww',1.8),('width',2.10),('pole-weight',.3),('flat-buffer',.09)]:
+                   ('gauge',.04),('offset',0.),('tilt',0.),('joint',0.),('jw',8.),('ww',1.8),('width',2.10),('pole-weight',.3),('flat-buffer',.09)]:
         p.add_argument('--'+key,type=float,default=df)
     p.add_argument('--matched-lines',action='store_true'); p.add_argument('--source-fans',action='store_true')
     p.add_argument('--end-phase',type=float,default=None)
@@ -400,11 +420,17 @@ def main():
     out=Path(a.out); out.mkdir(parents=True,exist_ok=True)
     if a.rf<=lower or a.L<=0 or not 0<=a.flat_buffer<.5:
         raise ValueError('invalid trial geometry')
-    sigmas=[float(s) for s in a.sigmas.split(',')]; v=None; bend=a.bend
+    sigmas=[float(s) for s in a.sigmas.split(',')]; v=None; bend=a.bend; chord=a.chord
+    levels=[float(x) for x in a.pose_levels.split(',')] if a.pose_levels else sigmas
+    if len(levels)!=len(sigmas) or any(not 0<=x<=1 for x in levels):
+        raise ValueError('one pose level in [0,1] is required per sigma')
+    old_eta=0.; start_rf=None; base_c=None; base_q=None
     for j,sigma in enumerate(sigmas):
         if not 0<=sigma<=1:
             raise ValueError('sigma outside [0,1]')
-        a.bend=bend*sigma if a.ramp_bend else bend
+        eta=levels[j]; a.bend=bend*eta if a.ramp_bend else bend
+        a.chord=chord*eta if a.ramp_chord or a.ramp_bend else chord
+        a.live_joint=a.joint*eta
         b=Bridge(sigma,a,a.nt,a.nu)
         if v is None:
             if a.start:
@@ -412,11 +438,31 @@ def main():
                 if abs(float(q['L'])-a.L)>1e-12:
                     raise ValueError('reuse the saved meridional scale when refining a state')
                 oldargs=copy(a); oldargs.source_fans=bool(q['source_fans']) if 'source_fans' in q else False
-                old=Bridge(sigma,oldargs,a.nt,a.nu,int(q['K']),int(q['J'])); z=ov[-15:]
-                tar=old.fields(ov)[0]-b.base[0]-b.endpoint(z)[0]
+                oldargs.bend=float(q['bend']) if 'bend' in q else 0.
+                beta,matched=END_PHASE,MATCHED
+                END_PHASE=float(q['end_phase']) if 'end_phase' in q else 0.
+                MATCHED=bool(q['matched_lines']) if 'matched_lines' in q else False
+                old=Bridge(sigma,oldargs,a.nt,a.nu,int(q['K']),int(q['J'])); old_x=old.fields(ov)[0]
+                z=ov[-15:].copy(); delta_beta=beta-END_PHASE
+                z[4:7]=(Rotation.from_rotvec(z[4:7])*Rotation.from_rotvec(delta_beta*N0)).as_rotvec()
+                END_PHASE,MATCHED=beta,matched
+                tar=old_x-b.base[0]-b.endpoint(z)[0]
                 co=np.linalg.lstsq(b.D[0],tar,rcond=1e-11)[0].T; v=np.r_[co.ravel(),z]
             else:
                 v=b.guess()
+        if start_rf is None:
+            start_rf=float(np.exp(v[-12])); base_c=v[-15:-12].copy(); base_q=Rotation.from_rotvec(v[-11:-8])
+        if a.predict_pose:
+            de=eta-old_eta; v[-15:-12]+=de*a.offset*EA
+            v[-12]=np.log(np.clip(np.exp(v[-12])+de*(a.rf-start_rf),lower+.001,1.14))
+            v[-11:-8]=(Rotation.from_rotvec(-de*a.tilt*EB)*Rotation.from_rotvec(v[-11:-8])).as_rotvec()
+        old_eta=eta
+        if a.live_joint>0:
+            design=v[-15:].copy(); design[:3]=base_c+eta*a.offset*EA
+            design[3]=np.log(start_rf+eta*(a.rf-start_rf))
+            design[4:7]=(Rotation.from_rotvec(-eta*a.tilt*EB)*base_q).as_rotvec()
+            design[7:]=0
+            b.witness=[finite_material(sigma,z,a.bend,True,True) for z in (design,v[-15:])]
         mu=1e-3
         for it in range(a.iters):
             res=b.energy(v); J=b.energy(v,True); h=J.T@J; g=J.T@res; del J
@@ -446,6 +492,7 @@ def main():
             rep['phase_samples'].append(dict(alpha=alpha,sample_D=D,sample_reach_upper=r))
             if last:
                 write_ply(out/('phase_%d.ply'%ph),xx,fine.nu)
+        rep['pose_level']=eta; rep['requested_joint']=a.live_joint; rep['requested_chord']=a.chord
         rep['end_phase']=END_PHASE; rep['matched_lines']=MATCHED; rep['source_fans']=a.source_fans
         rep['trial_bend']=a.bend; rep['cap_parameter_R']=R; rep['cap_parameter_y0']=Y
         print(json.dumps(rep,allow_nan=False),flush=True)
