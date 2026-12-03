@@ -182,3 +182,7 @@ $$
 #17 R16所引初版7a32a4…的平滑因子已在8c8a7824d115b1857550c18a98eb55c1c838d168原位校正为q²+q（母题R1067§100），非q²+q⁻¹；q≡1 modp保证其单位，原中央Cauchy有限性入口不变。
 
 [R21](results/R21-one-residue-for-the-original-joint-local-tate-coefficients.md)完成了R20全有限Hilbert公式的单O留数表达。K=((R137∘[−p]/R137^(p²)−1)/p) modp的极点仍在原固定标记、阶O(p²)；原群环≤6系数的高有限差分消去这些残数。其余O、T0两残数相等，抵消Y商映射的度二。真实常数配对的因子、算术Artin符号、原残余角色、无除轨道度的迹均已保留；四次Cartier后仍是特定p依赖算子值，不含无穷非消失。
+
+## 四个真正CM分支的算术投影
+
+[R22](results/R22-transverse-theta-branches-and-the-original-ordinary-projection.md)补齐同一不规则权一h的四CM枝：T5和T11分别检测K与k′，原Up补出缺的一阶方向。去p Hecke像只有共同常数及一个一阶和的关系，二三阶独立。原两Gaussian分支的f投影严格互为Y↔Y⁻¹，阶至少二；一个实际非零的q级数切向量被同一f投影消去。这不强迫单支偶性或三阶消失，也不把Katz有限阶Artin简单零换成原椭圆因子的零阶上界。Hsieh§3.7及Cor3.13的经典权一插值域已逐字核对；2处超出原sf/c1≤1的测试使用R18已展开的c1=2证明。

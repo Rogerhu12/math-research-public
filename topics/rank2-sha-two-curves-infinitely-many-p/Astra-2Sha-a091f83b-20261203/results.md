@@ -51,3 +51,5 @@
 - [R20：两个原Robert单位的联合局部Iwasawa–Tate配对](results/R20-joint-local-tate-pairing-of-the-two-original-robert-units.md)：完整原函数等同、两种真实CM扭曲和通常Kummer正交性给配对阶数至少s137+s219−1；同时无限时至少七阶。给保留全部角色和下降因子的有限Hilbert公式，尚无六阶以内系数的无穷非消失。
 
 - [R21：原双源局部配对低阶系数的单个留数公式](results/R21-one-residue-for-the-original-joint-local-tate-coefficients.md)：逐层Hilbert符号由Steinberg关系、精确常数配对及原标记消去化至O处有限germ；四次Cartier降核。角色和符号全部保留，仍无实际留数的无穷非零。
+
+- [R22：横截theta分支及原普通投影](results/R22-transverse-theta-branches-and-the-original-ordinary-projection.md)：T5、T11、Up给四CM枝及去p Hecke像，二三阶在各枝独立；真实非零权一切向量的原f投影为零，两Gaussian枝的完整投影互为参数反演。全部原坏点测试、Katz角色及权一插值已核，未给通常Sha上界。

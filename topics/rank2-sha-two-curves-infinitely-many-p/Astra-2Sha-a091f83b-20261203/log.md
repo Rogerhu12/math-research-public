@@ -99,3 +99,7 @@ R18在0ada922f3003c790832aaf7196772cb43642be34推送成功；每次非快进立�
 ### 2026-12-03 18:19（Asia/Taipei）— R21 原Hilbert读数的单留数
 
 R20实际推送ae5d6d4883df351b9574925e21040c19eab80a2d；真实pull读取077609293656b7f56671e9890d73ee7524db8cff，根和本题README未变，已在#16/#14/#17分别评论7375031550、7375032005、7375032351。逐式复核R21的Steinberg正负号、两次范数、严格LT参数和μ_p子域、深度p的Artin–Schreier符号、tame轨道迹、有限差分消Sa及四次Cartier。只发布公式及完整证明，不声称其实际非零。
+
+### 2026-12-03 18:25（Asia/Taipei）— R22 真实分支及原投影
+
+R21实际提交d4091469ab7712ca7164af261a93dcaef7eba5f9，最后真实pull ae7beef6a5810b4b3a78da4a8b6f679bc364e1a2后两README未变；三issue评论7375181874、7375182307、7375182662。审Betina–Dimitrov已刊Theorem C后biquadratic四枝原段、Hsieh§3.1/3.7的经典权一域、§3.6权twist、3处IIa和2处已付额外测试；逐项核T5/T11、Up非零对数、去p代数完整像、四Katz角色及两Gaussian支变量反演。原cohomology类和高度之间的低阶非消失尚未证明。
