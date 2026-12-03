@@ -1,0 +1,91 @@
+name: Read the three completed primitive component reports
+'on':
+  push:
+    branches: [main]
+    paths: [.github/workflows/held10-980f70e5-body-primitive-details.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: held10-body-primitive-details-980f70e5
+  cancel-in-progress: false
+env:
+  TOPIC: topics/visible-flex-held-10pct
+  FROZEN_SOURCE: b6a1982aad9252ed894e0e64fb0392e7d357b392
+  RULES_READ: b6a1982aad9252ed894e0e64fb0392e7d357b392
+jobs:
+  selected_primitive_only:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: main
+        fetch-depth: 1
+        filter: blob:none
+        sparse-checkout: topics/visible-flex-held-10pct/scripts/resume_980f70e5
+        persist-credentials: false
+    - uses: actions/setup-node@v4
+      with:
+        node-version: '24'
+    - name: Freeze the already published read-only consumers
+      run: |
+        set -euo pipefail
+        P="$RUNNER_TEMP/body-primitive-probe"
+        Q="$RUNNER_TEMP/body-primitive-source"
+        mkdir -p "$P"
+        git fetch --no-tags --depth=1 --filter=blob:none origin "$FROZEN_SOURCE"
+        git worktree add --detach --no-checkout "$Q" "$FROZEN_SOURCE"
+        git -C "$Q" sparse-checkout set --cone --sparse-index "$TOPIC/scripts/resume_980f70e5"
+        git -C "$Q" checkout --detach "$FROZEN_SOURCE"
+    - name: Actually pull and check both current rules
+      run: |
+        set -euo pipefail
+        git pull --rebase origin main
+        git diff --exit-code "$RULES_READ" HEAD -- README.md "$TOPIC/README.md"
+        test "$(git rev-parse HEAD:README.md)" = b9484a599d60e395cafa7258690df32bca330fc2
+        test "$(git rev-parse HEAD:"$TOPIC"/README.md)" = 97184886944bc839ebc52d95162523125f9608c8
+        git rev-parse HEAD | tee "$RUNNER_TEMP/body-primitive-probe/rules-read.txt"
+        date -u +%Y-%m-%dT%H:%M:%SZ | tee "$RUNNER_TEMP/body-primitive-probe/rules-read-time.txt"
+    - uses: actions/download-artifact@v4
+      with:
+        repository: Rogerhu12/math-research-public
+        github-token: ${{ github.token }}
+        run-id: 47076606801
+        artifact-ids: 15703692798
+        merge-multiple: true
+        path: ${{ runner.temp }}/paid-three-primitive
+    - name: Read saved component and frequency bounds without recomputation
+      run: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import json, os, pathlib, hashlib
+        root=pathlib.Path(os.environ["RUNNER_TEMP"])/"paid-three-primitive"
+        summary=list(root.rglob("summary.json"))
+        assert len(summary)==1 and hashlib.sha256(summary[0].read_bytes()).hexdigest()=="d4b54312042a20386e68ae04f024e293e36f32b76eea59004b3b705174619800"
+        answer=[]
+        for i in [12,18,19]:
+            paths=list(root.rglob("cell-"+str(i)+".json"))
+            assert len(paths)==1
+            row=json.loads(paths[0].read_text())
+            report={"cell":i,"file_sha256":hashlib.sha256(paths[0].read_bytes()).hexdigest(),"branches":[]}
+            for branch in row["branches"]:
+                components={}
+                for kind in ["e","v"]:
+                    components[kind]=[{"whole":q["whole"]["display"],"center":q["center"]["display"],"remainder":q["uniform_remainder"]["display"],"degree":q["degree"],"order":q["order"],"bands":[{"k":z["laurent_k"],"bound":z["bound"]["display"]} for z in q["bands"]]} for q in branch["original_components"][kind]]
+                report["branches"].append(components)
+            answer.append(report)
+            print(json.dumps(report))
+        out=pathlib.Path(os.environ["RUNNER_TEMP"])/"body-primitive-probe"/"saved-component-details.json"
+        out.write_text(json.dumps(answer,indent=2)+"\n")
+        print(json.dumps({"saved_components_sha256":hashlib.sha256(out.read_bytes()).hexdigest()}))
+        PY
+    - uses: actions/upload-artifact@v4
+      if: always()
+      with:
+        name: held10-body-primitive-details-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/body-primitive-probe
+        retention-days: 90
+        compression-level: 6
+        if-no-files-found: error
